@@ -7,36 +7,30 @@ credit: ours
 ---
 # Cumulative word check forms
 
-Teacher copy. Show only the reading word and its sentence during the private reading turn. Cover them before dictation. Run five turns at each of six stations. Give each reader up to 30 seconds and each changeover up to ten seconds. Save the first response, then use the five-minute regroup and retry. Use Form B for an absent pupil. Use another form if the class already read a listed word in this skill.
+Teacher copy. Show only the reading word and its sentence during the private reading turn. Cover them before dictation. Run five turns at each of six stations. Give each reader up to 30 seconds and each changeover up to ten seconds. Keep sound private. Screen all forms against prior encounters. Use the same unseen form across stations. If a child needs the alternate, reserve a separate private turn on day 136. Leave familiar or unheard readings pending.
 
-## Form A
+Cut the word and sentence apart. Show the word first, then its sentence. Close both before dictating that word on line 1. Give a cue on a different ending, then repeat with the retry on line 2. Save both takes and spellings separately from the announcement.
 
-| Word on the reading card | Sentence on the reading card |
-|---|---|
-| collection | The collection grew after the class found more notes. |
-| revision | This revision moves the question to the top. |
-| activity | The activity begins with a quiet reading. |
-| partial | A partial list leaves out some names. |
-| location | The location appears beside the title. |
+## First reading
 
-Dictate the next two words on the numbered slip. Say each word, read its sentence, then say the word again.
+redistribution
 
-1. **Selection.** We made a selection after looking at all the choices.
-2. **Division.** The division separated the upper and lower shelves.
+---
 
-## Form B
+The redistribution of tickets gave each group a share.
 
-| Word on the reading card | Sentence on the reading card |
-|---|---|
-| inspection | The inspection started after the room closed. |
-| invention | The invention kept the flap open. |
-| visibility | The fog reduced visibility near the field. |
-| official | The official notice appeared on the board. |
-| decision | The decision came after a second look. |
+## Alternate
 
-Dictate:
+miscalculation
 
-1. **Prevention.** The cover helps with the prevention of spills.
-2. **Expansion.** The expansion added an extra shelf.
+---
 
-Treat word reading and spelling as separate evidence. Look for sounds, syllables and parts before meaning. Review the pattern on a different released word. File diagnostic notes without a unit component mark.
+A miscalculation left our team one chair short.
+
+## Retry
+
+overproduction
+
+---
+
+We stored extra copies after a week of overproduction.

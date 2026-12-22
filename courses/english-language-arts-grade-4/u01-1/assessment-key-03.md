@@ -23,7 +23,7 @@ Answer: uses a marked detail. Record actual speaker, date, behavior and support;
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
 
-Samples: Observer: uses a marked detail. | I did not study the reading.
+Example: Observer: uses a marked detail.
 
 Wrong: I did not study the reading. (J).
 
@@ -37,7 +37,7 @@ Answer: waits for the cue. Record actual speaker, date, behavior and support; pa
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
 
-Samples: Observer: waits for the cue. | Talks over an unfinished turn.
+Example: Observer: waits for the cue.
 
 Wrong: Talks over an unfinished turn. (K).
 
@@ -51,7 +51,7 @@ Answer: Performs the assigned action: facilitator invites the next speaker, evid
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank | Score only the assigned action. A questioner's own follow-up belongs under the question item. Reuse role evidence only when it shows the current assigned action.
 
-Samples: Observer: the questioner invites a peer to ask about what was said. | The questioner asks a follow-up but never invites a peer to ask.
+Example: Observer: the questioner invites a peer to ask about what was said.
 
 Wrong: The questioner asks a follow-up but never invites a peer to ask. (AK).
 
@@ -65,7 +65,7 @@ Answer: Asks a specific follow-up about a peer's stated idea, reading, writing o
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank | Score how the child's own question clarifies a specific preceding contribution, regardless of role.
 
-Samples: Observer: the child asks which part of the peer's visual shows the detail just described. | The child asks only what page it is.
+Example: Observer: the child asks which part of the peer's visual shows the detail just described.
 
 Wrong: The child asks only what page it is. (AH).
 
@@ -79,7 +79,7 @@ Answer: answers the actual question with relevant evidence. Record actual speake
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
 
-Samples: Observer: answers the actual question with relevant evidence. | Gives no response to a specific question.
+Example: Observer: answers the actual question with relevant evidence.
 
 Wrong: Gives no response to a specific question. (AI).
 
@@ -93,7 +93,7 @@ Answer: connects a contribution to a peer's actual idea. Record actual speaker, 
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
 
-Samples: Observer: connects a contribution to a peer's actual idea. | I like basketball.
+Example: Observer: connects a contribution to a peer's actual idea.
 
 Wrong: I like basketball. (L).
 
@@ -107,7 +107,7 @@ Answer: names a heard idea and explains changed or confirmed understanding. Reco
 
 Look for: one component | ten-minute window: at most six missing spoken components, 45 seconds each; reuse eligible days 33/37 samples after feedback/revision; unheard stays blank
 
-Samples: Observer: names a heard idea and explains changed or confirmed understanding. | My first answer is best; nothing else matters.
+Example: Observer: names a heard idea and explains changed or confirmed understanding.
 
 Wrong: My first answer is best; nothing else matters. (M).
 
@@ -119,8 +119,8 @@ Prompt: Reading 9, purpose: scored from your reading. Write nothing here.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
+Look for: Use the marked passages or matching individual records from the preceding ten days. Record the actual passage, date and support. Leave missing evidence pending.
 
-Samples: The Missing Line prose: I read to find what Ben wants. He hopes Mina will pass without seeing his unfinished poem. Verse: I read to find what is missing. His ending still needs words. Earlier Williams profile: I read to learn about his work. He wrote and cared for patients. Earlier XXII: I read to picture the scene. A wet red wheelbarrow is beside white chickens. | Ben has finished his poem already.
+Example: The Missing Line prose: I read to find what Ben wants. He hopes Mina will pass without seeing his unfinished poem. Verse: I read to find what is missing. His ending still needs words. Earlier Williams profile: I read to learn about his work. He wrote and cared for patients. Earlier XXII: I read to picture the scene. A wet red wheelbarrow is beside white chickens.
 
 Wrong: Ben has finished his poem already. (O).

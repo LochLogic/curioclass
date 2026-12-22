@@ -10,7 +10,7 @@ use: "Study setting and source-note components on day 36. Reuse the source tag w
 days: "36 to 37"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: 2026-12-20
 ---
 
 <!-- reading-text:start -->
@@ -28,9 +28,9 @@ The view helps a listener picture where Maren settles while Mom is at work.
 ## Short quotation and source tag
 
 “a place with a view of the road”
-<!-- reading-text:end -->
 
-Source: Curio Class, *The Next Harvest*, “Kale”.
+Source: Curio Class, *The Next Harvest*, “Kale.”
+<!-- reading-text:end -->
 
 ## Use notes
 

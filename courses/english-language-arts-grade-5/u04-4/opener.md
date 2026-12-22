@@ -14,3 +14,5 @@ Keep the B1, B2 and C copies separate. Offer independent print first where readi
 On 141 keep oral turns private and out of earshot. Put five pupils at each of six stations. Use one four-minute turn per child for purpose, two short readings, meaning, a reading check and changeover. Match each to the actual successive prose record. Keep first and corrected evidence with written cues. Use pending status for missing samples and incomplete range evidence.
 
 Print the media effects sheet, quotation sheet, discussion card and scene notes. Keep the three-form practice card separate from the reserved lines and packets. Give written cues in the response slots and collect independent corrections on the dates in the record.
+
+Give pump-opening.md on day 143 before the request to the steward. Stop before Ren returns to the group.

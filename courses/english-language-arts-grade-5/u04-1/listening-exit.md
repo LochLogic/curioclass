@@ -5,7 +5,7 @@ unit: 4.1
 version: draft, not yet taught
 credit: Public domain, official U.S. government testimony. Reading and display notes by Curio Class.
 text_id: g5-u4-08
-use: Day 125 exit only. Teacher reads the paragraph while pupils view the two grids.
+use: Day 125 exit only. Read paragraph 2 aloud first. Show only the displays and captions to pupils.
 ---
 # Opening statement on western drought
 

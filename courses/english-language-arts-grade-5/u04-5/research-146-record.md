@@ -8,7 +8,7 @@ teacher_note: Keep the first response and collect the dated correction on day 14
 ---
 # Independent research
 
-Where did you find answers about supply and protection?
+Give one supply fact from print and one protection fact from the screen. Label the heading and search term you used.
 
 | Copy | Fact | Route to the fact |
 |---|---|---|
@@ -23,7 +23,7 @@ What do three sources show about supply, drought pressure and protection?
 | __________________ | __________________ | __________________________ |
 | __________________ | __________________ | __________________________ |
 
-Write a finding in your own words. List the sources you used.
+Summarize your dated findings in your own words. List every source you used.
 
 ____________________________________________________________
 

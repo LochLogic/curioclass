@@ -15,13 +15,13 @@ Never use these completed responses as practice models.
 
 ## s01-X06b
 
-Text: g4-u1-01; Part 3 November 12 before Then I tried a pocket; isolated label choice, not another exit
+Text: g4-u1-01; Part 3 November 12 before Then I tried a pocket; independent location, not another exit
 
-Prompt: Before the pocket passage, choose the comparison using like: treasure chest; real ship.
+Prompt: Which comparison uses like? Mark the words.
 
-Answer: Treasure chest is the explicit comparison; a real ship is absent.
+Answer: Mark ?our display box was like a treasure chest? or the identifying phrase ?like a treasure chest.?
 
-Look for: Treasure chest is the explicit comparison; a real ship is absent. | Accept other supported responses. | Shape: recognize one supplied comparison, not an explanation | collect independently with the first November 12 span before any answer-bearing comparison practice or example
+Look for: Treasure chest is the explicit comparison; a real ship is absent. | Accept other supported responses. | Shape: locate a simile before any labels | collect independently with the first November 12 span before any answer-bearing comparison practice or example
 
 Samples: Treasure chest is the explicit comparison; a real ship is absent. | A real ship.
 

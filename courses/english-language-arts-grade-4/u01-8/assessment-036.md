@@ -31,3 +31,49 @@ Explain how paragraph 2's first sentence develops paragraph 1.
 Response: ________________________________________
 
 __________________________________________________
+
+## Saved work
+
+Reading 36, purpose: scored from your reading. Write nothing here.
+
+Reading 36, phrasing: scored from your reading. Write nothing here.
+
+Reading 36, confirm: scored from your reading. Write nothing here.
+
+Topic introduction, 36b: scored from your retained work. Write nothing here.
+
+Grouping and useful format, 36b: scored from your retained work. Write nothing here.
+
+Development, 36b: scored from your retained work. Write nothing here.
+
+Links, 36b: scored from your retained work. Write nothing here.
+
+Precise language, 36b: scored from your retained work. Write nothing here.
+
+Conclusion, 36b: scored from your retained work. Write nothing here.
+
+Task, purpose and audience, 36b: scored from your retained work. Write nothing here.
+
+Revision process, 36b: scored from your versions. Write nothing here.
+
+Complete thought, 36b: scored from your convention slips. Write nothing here.
+
+Fragment repair, 36b: scored from your convention slips. Write nothing here.
+
+Run-on repair, 36b: scored from your convention slips. Write nothing here.
+
+Proper-name capitals, 36b: scored from your convention slips. Write nothing here.
+
+Sentence-opening capital, 36b: scored from your convention slips. Write nothing here.
+
+Speech comma, 36b: scored from your convention slips. Write nothing here.
+
+Speech quotation marks, 36b: scored from your convention slips. Write nothing here.
+
+Text quotation comma, 36b: scored from your convention slips. Write nothing here.
+
+Text quotation marks, 36b: scored from your convention slips. Write nothing here.
+
+Reference consultation, 36b: scored from your convention slips or a later dated check. Write nothing here.
+
+Accurate spelling, 36b: scored from your convention slips or a later dated check. Write nothing here.

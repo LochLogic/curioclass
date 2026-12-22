@@ -10,4 +10,4 @@ teacher_note: Open after the isolated read. Record connected reading and strateg
 
 Geothermal heat comes from within Earth.
 
-The thermographic image shows temperature differences.
+The thermographic image shows differences in heat.

@@ -14,11 +14,6 @@ teacher_note: Give Dad, Ren and the aunt in context from the released lines only
 
 **Poem.** “Give it time.”
 
-Which note best fits the words?
-
-- [ ] Each speaker addresses someone. The request in the play names a task.
-- [ ] Each speaker gives the same advice to a member of the family.
-
-Mark a phrase that supports your choice.
+Which line suits a request to the steward? Underline one clue.
 
 ____________________________________________________________

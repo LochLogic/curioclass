@@ -8,7 +8,7 @@ teacher_note: Distribute only with the day 85 exit. Use these prompts in the Exi
 ---
 # Exit box
 
-Which detail shows why Robinson had to think about who could play?
+Which detail supports the new responsibility?
 
 ____________________________________________________
 

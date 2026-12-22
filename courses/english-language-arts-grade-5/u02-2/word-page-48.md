@@ -44,9 +44,9 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
 | Print entry | Digital entry |
 |---|---|
-| Copy the meaning of plot from the print entry. __________________ | Copy the meaning of plot from the digital entry. __________________ |
+| Record both meanings of plot from the print entry. __________________ | Record both meanings of plot from the digital entry. __________________ |
 | Copy the pronunciation of plot from the print entry. __________________ | Copy the pronunciation of plot from the digital entry. __________________ |
-| Copy the meaning of microhabitat from the print entry. __________________ | Copy the meaning of microhabitat from the digital entry. __________________ |
+| Record the meaning of microhabitat from the print entry. __________________ | Record the meaning of microhabitat from the digital entry. __________________ |
 | Copy the pronunciation of microhabitat from the print entry. __________________ | Copy the pronunciation of microhabitat from the digital entry. __________________ |
-| Copy the meaning of reconstruct from the print entry. __________________ | Copy the meaning of reconstruct from the digital entry. __________________ |
+| Record the meaning of reconstruct from the print entry. __________________ | Record the meaning of reconstruct from the digital entry. __________________ |
 | Copy the pronunciation of reconstruct from the print entry. __________________ | Copy the pronunciation of reconstruct from the digital entry. __________________ |

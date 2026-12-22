@@ -19,7 +19,7 @@ Give N9 alone. Collect or lock A09a-action, A09a-infer, A09b-theme, A09b-summary
 Day 13: launch five, writing ten, discussion thirty, feedback fifteen.
 Writing: stated request two, confidence inference two, connected description six.
 Use N13 first today and the familiar N9 baseline. Remove the supplied story map.
-Hear six groups of five minutes: one 45-second contribution per child, 75 seconds for missing exchanges.
+Hear six groups of five minutes: one 45-second contribution per child, 45 seconds for one missing component and 30 seconds for notes.
 Reuse actual earlier components, written feedback and revised preparation. Paper cannot prove speech.
 Revise writing day 14 and judge day 15. Finalize eligible oral components day 14.
 
@@ -28,6 +28,7 @@ Topic/grouping eight, development ten, links six, precision five, close six shar
 Use N9/N13 for the new unfamiliar-reader task. Revise day 18; judge day 19.
 Each day also has the thirty-minute skills block. No reteaching during assessment feedback.
 
+Ask “Keep your plan, feedback, earlier draft and revision together. Explain one change you made after feedback.”
 Day 27 retains the essay revision and earlier convention slips: forty minutes total.
 Feedback was day 26; score the retained revision day 36. Never score new feedback immediately.
 Day 29 hears five assigned word-probe readers within Word work; others await existing rotations.
@@ -35,7 +36,7 @@ Day 30: poem revision thirty-five, process explanation five. Earlier feedback is
 Day 34: The Last Token twenty, presentation revision twenty, process explanation five, feedback fifteen.
 Use the text's fixed live reading/staging. Two paper figures replace recording; acting is optional.
 Keep teacher performance directions separate from student reading copies.
-Give only the two prose leaves first. Save the action, inference and narration responses before releasing verse or scene or giving any performance. Next, give verse and scene for the form and evidence questions. Then read aloud and stage the scene for the oral and staging questions. Judge the connection between the chosen feature and what it does for the story. Carry forward the accuracy judgment from A34b-form and record an inaccurate feature there only. If the saved response omits the detail or claim needed for this judgment, leave it pending.
+Give both prose leaves first for action and inference. Add The Tray for narration. Save the action, inference and narration responses before releasing verse or scene or giving any performance. Next, give verse and scene for the form and evidence questions. Then read aloud and stage the scene for the oral and staging questions. Judge the connection between the chosen feature and what it does for the story. Carry forward the accuracy judgment from A34b-form and record an inaccurate feature there only. If the saved response omits the detail or claim needed for this judgment, leave it pending.
 
 Day 35: Dust of Snow and The Lunch Table share twenty-five written-response minutes. Use the retained N9, The Last Token and Dust of Snow judgments and actual support notes for range. Leave a missing genre or support record pending.
 Use the whole poem and all three story paragraphs, preserving punctuation and line breaks.
@@ -54,6 +55,12 @@ Use separate lined paper where needed; the source reading copies are separate fr
 ## Day 7 records
 
 s01-A07-meaning.
+
+## Listening cues
+
+On days 9 and 17 ask “Why read these lines? What do they tell you?” Then say “Read the marked prose and verse twice so I can follow the meaning.” Finish with “Check one word against its letters and meaning. Read that part again.” Keep a dated row for each part.
+
+For day 13 ask “What inspires Ben? Use one prepared detail from The Tray or A Whole Afternoon.” Save the peer’s words alongside the reply. Use one remaining turn for a missing component.
 
 ## Day 9 records
 

@@ -8,6 +8,12 @@ teacher_note: Day 88 only. Keep folded until 88E. The separate edit is for 88F. 
 ---
 # Tense card
 
-A team practiced yesterday. It is ready now. Tomorrow's game depends on the rain stopping.
+Yesterday | team practice
+
+Now | team ready
+
+Tomorrow | game only if rain stops
+
+## Separate edit
 
 Yesterday the players arrived early and the coach rolls out the equipment.

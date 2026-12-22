@@ -4,6 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Cut apart. Hold all later cards until the independent mark has been collected. Give P6-4 before the Rossetti match.
 ---
 # Section 1.2 choice cards
 
@@ -18,6 +19,14 @@ Match repeated ending to Frost or the notebook heading.
 My choice or repair: ________________________________________
 
 ## Day 6
+
+Use the opening of November 12.
+
+Which comparison uses like? Mark the words.
+
+---
+
+## Day 6 after collection
 
 Match simile to the phrase using like in Rossetti.
 

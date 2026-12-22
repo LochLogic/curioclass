@@ -105,7 +105,7 @@ Prompt: Mark familiar parts in returning and carefully.
 
 Answer: re-turn-ing; care-ful-ly. Base turn/care, prefix re- and suffixes ing/ful/ly.
 
-Look for: five-minute paper probe within ten Word work minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech
+Look for: five-minute paper probe in the last five Independent reading minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech | Shape: Mark parts of two unseen words.
 
 Samples: re / turn / ing; care / ful / ly | care / ful / y
 
@@ -115,11 +115,11 @@ Wrong: care / ful / y (AL).
 
 Text: Self-contained task; original probe sentence: After returning, I placed the torn page carefully beside my notebook.
 
-Prompt: Read returning and carefully alone and in the printed sentence.
+Prompt: Read each word alone. Now read the sentence.
 
 Answer: Read every letter and familiar part, preserving returning and carefully; then confirm meaning in the printed sentence.
 
-Look for: five-minute paper probe within ten Word work minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech
+Look for: five-minute paper probe in the last five Independent reading minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech | Shape: Read fresh words alone and in context.
 
 Samples: Observer: both whole words decoded fully alone and in the sentence. | Says caring for carefully without reading every part.
 
@@ -129,16 +129,15 @@ Wrong: Says caring for carefully without reading every part. (H).
 
 Text: g4-u1-01; February 3: The rehearsal, taught day 11
 
-Prompt: February 3: Visitors ask questions; Ben practices with Dad; Tansy sleeps.
-Select two connected actions.
+Prompt: In February 3, Ben feels unprepared. Which setback and later action show this?
 
-Answer: Visitors ask questions; Ben practices with Dad to prepare for real questions.
+Answer: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order.
 
-Look for: Visitors ask questions; Ben practices with Dad to prepare for real questions.
+Look for: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order.
 
-Samples: Visitors ask questions; Ben practices with Dad to prepare for real questions. | Visitors ask questions; Tansy sleeps.
+Samples: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order. | Ben is always lazy, so he never practices.
 
-Wrong: Visitors ask questions; Tansy sleeps. (D).
+Wrong: Ben is always lazy, so he never practices. (D).
 
 ## s01-P14-4
 

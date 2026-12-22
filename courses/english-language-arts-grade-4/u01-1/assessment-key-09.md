@@ -15,7 +15,7 @@ Never use these completed responses as practice models.
 
 ## s01-A27-reference
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Dated draft and day 25 reference slip or later real spelling check.
 
 Prompt: Reference consultation, 27: scored from your convention slips or a later dated check. Write nothing here.
 
@@ -23,13 +23,13 @@ Answer: documents checking genuinely doubtful spelling. These teacher-only illus
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
 
-Samples: I checked inspiration and corrected it. | I guessed inspirashun without checking.
+Example: I checked inspiration and corrected it.
 
 Wrong: I guessed inspirashun without checking. (X).
 
 ## s01-A27-spelling
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Dated draft and day 25 reference slip or later real spelling check.
 
 Prompt: Accurate spelling, 27: scored from your convention slips or a later dated check. Write nothing here.
 
@@ -37,7 +37,7 @@ Answer: The final spelling is correct for the word the child intended in the dra
 
 Look for: Keep the student's draft sentence with the slip. Identify the intended word there and check its final spelling. Entry choice and documentation belong under reference. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
 
-Samples: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works. | I checked but kept inspirashun.
+Example: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works.
 
 Wrong: I checked but kept inspirashun. (AL).
 
@@ -51,7 +51,7 @@ Answer: names subject for unfamiliar reader. Other grounded responses work.
 
 Look for: names subject for unfamiliar reader | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: Williams combines writing with another kind of work. | Seeds. Mountains.
+Example: Williams combines writing with another kind of work.
 
 Wrong: Seeds. Mountains. (AE).
 
@@ -65,7 +65,7 @@ Answer: groups related facts; headings/visuals only if useful. Other grounded re
 
 Look for: groups related facts; headings/visuals only if useful | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: The first body paragraph groups career facts. The second groups poem features. | Life facts and poem details are scattered without grouping.
+Example: The first body paragraph groups career facts. The second groups poem features.
 
 Wrong: Life facts and poem details are scattered without grouping. (N).
 
@@ -79,7 +79,7 @@ Answer: develops with accurate facts, details, examples or quotations. Other gro
 
 Look for: develops with accurate facts, details, examples or quotations | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: Biography reports medical practice; poem divides object words. | A patient ordered Williams to write the poem.
+Example: Biography reports medical practice; poem divides object words.
 
 Wrong: A patient ordered Williams to write the poem. (O).
 
@@ -93,7 +93,7 @@ Answer: uses a phrase that gives the actual relationship. Other grounded respons
 
 Look for: uses a phrase that gives the actual relationship | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: Williams notices everyday subjects. For example, his poem describes a wheelbarrow. | He worked as a doctor because the poem has short lines.
+Example: Williams notices everyday subjects. For example, his poem describes a wheelbarrow.
 
 Wrong: He worked as a doctor because the poem has short lines. (P).
 
@@ -107,7 +107,7 @@ Answer: Uses a precise word of any fitting part of speech and at least one corre
 
 Look for: Uses a precise word of any fitting part of speech and at least one correctly used poetry term. | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: Red wheelbarrow and white chickens are precise images. | Things do things.
+Example: Red wheelbarrow and white chickens are precise images.
 
 Wrong: Things do things. (Q).
 
@@ -121,7 +121,7 @@ Answer: returns to explanation without an unrelated new topic. Other grounded re
 
 Look for: returns to explanation without an unrelated new topic | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: The poem invites close attention to everyday objects. | Trucks are best.
+Example: The poem invites close attention to everyday objects.
 
 Wrong: Trucks are best. (R).
 
@@ -135,20 +135,20 @@ Answer: Explains source context a reader new to the work needs to understand an 
 
 Look for: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows. | Written feedback 26, independent revision 27, score 36. Outside-class audit of retained work; no new sitting on day 36.
 
-Samples: The writer explains what an unfamiliar reader needs to know about a source example. | A source example assumes that the reader already knows the poem.
+Example: The writer explains what an unfamiliar reader needs to know about a source example.
 
 Wrong: A source example assumes that the reader already knows the poem. (N).
 
 ## s01-A36b-process
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Day 27 essay versions, dated feedback and explanation of a change.
 
 Prompt: Revision process, 36b: scored from your versions. Write nothing here.
 
-Answer: Plan, draft, dated written feedback, later meaningful independent revision and editing are retained.
+Answer: The child explains a change made in response to feedback. Verify it against the dated plan, draft, written note and later independent revision.
 
 Look for: eligible day 27 revision after day 26 feedback, score 36 | no new day 36 writing
 
-Samples: Observer: revision groups facts after the written grouping note. | I recopied the same words neatly.
+Example: After the grouping note, I moved the two lines about rhythm together.
 
 Wrong: I recopied the same words neatly. (S).

@@ -11,7 +11,7 @@ Teacher only. Open the key after the initial work is collected. Use unrelated re
 
 ## s04-A140A
 
-Independent check. Illustration and recording score, both measurements.
+Independent check. Two Readings, pail illustration.
 
 Ruler placement in the pail clarifies what Leena measured. Pale dawn light makes the picture calm. Parallel marks give the image balance. In audio, two pauses clarify the repeated checks, the even voice suggests patience, and steady pulses make rhythm. For 140a, credit one image detail with its explained effect.
 
@@ -19,7 +19,7 @@ Ruler placement in the pail clarifies what Leena measured. Pale dawn light makes
 
 ## s04-A140B
 
-Independent check. Recording score, first and second excerpt paragraphs; matching story paragraphs.
+Independent check. Two Readings, paragraphs 4 and 5.
 
 “The water in the pail was two inches deep” reports the measurement. “She lifted the ruler, wiped it, and lowered it again” supports the inference that Leena was careful because she repeated the measurement.
 
@@ -44,7 +44,7 @@ The water in the pail was two inches deep, so the storm brought rain. The tube l
 
 ## s04-A141A
 
-Independent check. Three views at dawn; separate six-line audio score.
+Independent check. Separate six-line performance for Two Readings.
 
 Separate panels distinguish pail and tube; the drop shows the faulty instrument leaked. The brightening sky suggests hope. Alternating short and long marks make a visual pattern. Stress on “cracked” highlights the cause. Rising pitch on “see” signals discovery. Repeated three-beat lines give musical balance. For 141a, credit one performance detail with its explained effect.
 
@@ -60,11 +60,11 @@ The dusty culvert is dry and seems to need water. Holding its breath suggests st
 
 ## s04-A141C
 
-Independent check. A Penny of Light, stanza 2, lines 5–6.
+Independent check. A Penny of Light, stanza 1, lines 1 to 4.
 
-The grate is a metal cover with openings. “Through iron squares I see the leaves below” shows the openings in the cover, so the meaning of rubbing into shreds does not fit.
+Grandpa’s bank keeps money safe. The roots beside the culvert point to the edge of a watercourse, where roots can grow. Accept another physical clue distinguishing the two senses.
 
-- Error N. The leaves are being shredded.
+- Error N. The speaker makes a deposit.
 
 ## s04-A141D
 
@@ -129,7 +129,7 @@ Both children protect what matters after observing new evidence. Water erases th
 
 Independent check. The upper path dialogue; A note from the river line 1; Two columns first request.
 
-“Let’s check” uses a contraction in a brief invitation between siblings. “Please submit the measurements” uses formal courtesy for an official at a public meeting. “O river, keep your counsel” speaks figuratively to the river. All address someone or something; the audience and purpose explain the different language.
+“Let's check” uses a contraction in a brief invitation between siblings. “Please submit the measurements” uses formal courtesy for an official at a public meeting. “O river, keep your counsel” speaks figuratively to the river. All address someone or something; the audience and purpose explain the different language.
 
 - Error U. The sibling sounds less intelligent.
 
@@ -140,3 +140,11 @@ Independent check. Where the sound stopped paragraph 2; The upper path paragraph
 Label Where the sound stopped and quote “The pipe there made no sound.” Label The upper path and quote “As we watched, water slipped over my fresh line and erased its thinnest end.” Explain that the water continued rising. Accept other exact, correctly labeled evidence serving the same purposes.
 
 - Error J. The water erased the whole chalk line.
+
+## Skills 142
+
+Dictate inspection and formation with print covered. Then show audition. Accept aud·i·tion, a tryout for a part. Allow another sound division that keeps the target part.
+
+## Skills 143
+
+Dictate biography and instruction with print covered. Then show invisible. Accept in·vis·ible, impossible to see. Allow another sound division that keeps the target part.

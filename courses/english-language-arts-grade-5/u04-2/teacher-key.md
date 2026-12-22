@@ -90,3 +90,27 @@ Yes, Maya, we can help. No, we should not rinse the bucket here. It drains to th
 - Error F. No we should not rinse the bucket here.
 - Error G. Yes, Maya we can help.
 - Error H. It drains to the pond doesn't it?
+
+## Private cumulative word turns
+
+On 135 use redistribution (ree-dis-truh-BYOO-shun). Reserve miscalculation (mis-kal-kyuh-LAY-shun) for an unseen alternate. After an ending cue on a different word, use overproduction (oh-ver-pruh-DUK-shun). Hear each word alone, then in context. Accept regional variants preserving the syllables. Compare spelling with the covered form. Leave prior exposure or a missing turn pending.
+
+## Skills 130
+
+Dictate hydration and hydropower with print covered. Then show hydroplane. Accept hydro·plane, slide on a sheet of water. Allow another sound division that keeps the target part.
+
+## Skills 131
+
+Dictate division and action with print covered. Then show irrigation. Accept ir·ri·gat·ion, bringing water to crops. Allow another sound division that keeps the target part.
+
+## Skills 132
+
+Dictate quality and official with print covered. Then show protection. Accept pro·tect·ion, the act of keeping something safe. Allow another sound division that keeps the target part.
+
+## Skills 133
+
+Dictate decision and material with print covered. Then show pollution. Accept pol·lut·ion, harmful matter in the air or water. Allow another sound division that keeps the target part.
+
+## Skills 134
+
+Dictate condition and essential with print covered. Then show allocation. Accept al·lo·cat·ion, a share set aside for a purpose. Allow another sound division that keeps the target part.

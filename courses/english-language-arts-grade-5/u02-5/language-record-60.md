@@ -8,19 +8,13 @@ teacher_note: Collect both responses before opening the separate anchor-text exi
 ---
 # Language record 60
 
-1. Which letters helped you pronounce a long word?
+1. What advice does “Look before you leap” give?
 
    ______________________________________________
 
    ______________________________________________
 
-2. What advice does “Look before you leap” give?
-
-   ______________________________________________
-
-   ______________________________________________
-
-3. Write a sentence with “keep an eye on” about checking notes.
+2. Write a sentence with “keep an eye on” about checking notes.
 
    ______________________________________________
 

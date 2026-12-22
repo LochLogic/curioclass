@@ -15,7 +15,7 @@ Connect a paragraph to a diagram by tracing one arrow and reading the neighborin
 
 ## Prepare and listen
 
-Keep the overview, armor, poison, camouflage and mimicry leaves in separate stacks. Use registered Bodies That Protect and the saved federal selections. Print a current selection within the 350-word leaf limit at 14 point. Keep the original wording and punctuation. Give independent checks their own reading leaf. Keep the P44, reference cards, dictation blanks and teacher's word-probe key apart until collection. The same local copy replaces an unavailable live page.
+Keep the overview, armor, poison, camouflage and mimicry leaves in separate stacks. Use Bodies That Protect and the saved federal selections. Print a current selection within the 350-word leaf limit at 14 point. Keep the original wording and punctuation. Give independent checks their own reading leaf. Keep Quills and Shelter, reference cards, dictation blanks and teacher's word-probe key apart until collection. The same local copy replaces an unavailable live page.
 
 There is no scored readiness check. On day 39 collect the familiar retrieval evidence in the regular opening. On day 44 collect first attempts and give written feedback before the later independent correction. Use the roster to hear the five due children in a fifteen-minute partner rereading block, up to two teacher minutes each. Partners reread for phrases and expression. Reuse matching dated evidence. Keep unobserved speech and reading blank.
 

@@ -22,8 +22,7 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-In Hope, warm suggests comfort during trouble.
-Mark the false claim: The poem gives a measured temperature.
+In Hope, does warm suggest comfort or a measured temperature? Mark one.
 
 Response: ________________________________________
 

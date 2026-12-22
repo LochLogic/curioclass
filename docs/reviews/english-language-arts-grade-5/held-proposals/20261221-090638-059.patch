@@ -1,0 +1,1264 @@
+diff --git a/courses/english-language-arts-grade-5/u01-2/d009.md b/courses/english-language-arts-grade-5/u01-2/d009.md
+index 78efd2baf..ce7e9e9d8 100644
+--- a/courses/english-language-arts-grade-5/u01-2/d009.md
++++ b/courses/english-language-arts-grade-5/u01-2/d009.md
+@@ -72,9 +72,9 @@ Use individual paper copies with identical masks.
+ **Skip.** Omit the class practice.
+ 
+ - **35 min. Assessment.** Keep the definition sentence covered. Let your child read and complete both sides alone. Give the entry only for the last two questions. Take the pages before uncovering the sentence.
+-- **5 min. Compare.** Look at the guide together.
++- **1 min. Compare.** Look at the guide together.
+   **Say.** “Which words helped you check your idea?” Expect a phrase from one of the readings.
+-- **10 min. Retry.** Offer one matching fresh card. Let your child try it alone. Save both attempts and leave one written suggestion for tomorrow.
++- **4 min. Retry.** Offer one matching fresh card. Let your child try it alone. Save both attempts and leave one written suggestion for tomorrow.
+ 
+ ### Shorter or longer
+ 
+diff --git a/courses/english-language-arts-grade-5/u01-2/d012.md b/courses/english-language-arts-grade-5/u01-2/d012.md
+index 0d2bd09fc..3549b9c8b 100644
+--- a/courses/english-language-arts-grade-5/u01-2/d012.md
++++ b/courses/english-language-arts-grade-5/u01-2/d012.md
+@@ -49,7 +49,7 @@ Log title, date, purpose and detail without scoring.
+ 
+ #### 10 min. Set-up
+ 
+-Return commented notes. Everyone revises one source tag. Assign two finders, two questioners and one summarizer per group. Review waiting. Distribute closed excerpts. Allow all eight released packets.
++Return commented notes. Everyone revises one source tag. Assign two evidence-finders, two questioners and one summarizer per group. Review waiting. Distribute closed excerpts. Allow all eight released packets.
+ 
+ #### 35 min. Groups: Check
+ 
+@@ -65,7 +65,7 @@ All write 12D alone in the final three minutes. Collect before restoring the clo
+ 
+ #### 15 min. Exit ticket: Response
+ 
+-Compare with the assessment key for five minutes. Match day 12 response cards. Use Cause for error G, Evidence for A, B, BF or L, and the corresponding talk card for AK, AL, V or AM. Retry independently for ten. Use the teacher response card key. File separately.
++During visits flag oral priorities. After collection read criteria aloud for five minutes. Each child chooses one card. Match G to Cause, A, B, BF or L to Evidence and AK, AL, V or AM to talk cards. Confirm choices during ten independent retry minutes. Keep keys private. File separately.
+ 
+ ### Other rooms
+ 
+@@ -77,10 +77,10 @@ Give everyone identical masked paper copies.
+ 
+ **Skip.** Omit the class rotation.
+ 
+-- **35 min. Assessment.** Give back the note with one suggestion. Let your child revise it, read the new pages and write alone. Use the four oral directions. Trade questions and build on the replies. Leave the last written idea to your child.
++- **28 min. Assessment.** Return the commented note. Give two minutes to read and eighteen for A through C alone. Begin a five-minute exchange by revising the note. Use the four oral directions. Give three minutes for D alone.
+   **Say.** “What did hearing another idea add?” Expect a conclusion that names a contribution.
+ - **5 min. Compare.** Collect the paper before looking at the guide together.
+-- **10 min. Retry.** Give one fresh card. Save both attempts. Leave a suggestion for the next reading.
++- **7 min. Retry.** Give one fresh card. Save both attempts. Leave a suggestion for the next reading.
+ 
+ ### Shorter or longer
+ 
+diff --git a/courses/english-language-arts-grade-5/u01-2/key-response-cards.md b/courses/english-language-arts-grade-5/u01-2/key-response-cards.md
+index b124a4236..0350f8a8a 100644
+--- a/courses/english-language-arts-grade-5/u01-2/key-response-cards.md
++++ b/courses/english-language-arts-grade-5/u01-2/key-response-cards.md
+@@ -23,7 +23,7 @@ Use after the check responses have been collected. Give a fresh retry by compone
+ - Cause. The low flag was difficult to see, so Lina moved it higher.
+ - Evidence. Moving a bright lamp closer to the book supports the claim about needing light.
+ - Prepare. Line A gives the model detail.
+-- Role and turn. The reader, questioner or summarizer matches the student's agreed role.
++- Role and turn. Match evidence-finder, questioner or summarizer to the agreed role. The finder points to a marked detail. Use the observed group action for the assessment.
+ - Reply. Accept a question tied to the partner's reason, such as “Where does the smaller sign fit?”
+ - Conclusion. Test the poster from the reader's position or make its writing easier to see.
+ 
+diff --git a/courses/english-language-arts-grade-5/u01-2/response-cards-day12.md b/courses/english-language-arts-grade-5/u01-2/response-cards-day12.md
+index 5d268cc40..97da3cde2 100644
+--- a/courses/english-language-arts-grade-5/u01-2/response-cards-day12.md
++++ b/courses/english-language-arts-grade-5/u01-2/response-cards-day12.md
+@@ -33,7 +33,9 @@ Write the letter for the line about the model.
+ 
+ Circle your agreed role.
+ 
+-Reader    Questioner    Summarizer
++Evidence-finder    Questioner    Summarizer
++
++Wait your turn. As evidence-finder, point to a detail you marked.
+ 
+ ### Reply and conclusion
+ 
+diff --git a/courses/english-language-arts-grade-5/u01-4/d022.md b/courses/english-language-arts-grade-5/u01-4/d022.md
+index ac0b7a3e5..b4f86d0fc 100644
+--- a/courses/english-language-arts-grade-5/u01-4/d022.md
++++ b/courses/english-language-arts-grade-5/u01-4/d022.md
+@@ -75,8 +75,8 @@ Use identical individual paper sets.
+ 
+ - **35 min. Assessment.** Give the story and directions. Let your child work alone. Hand over the Peas paragraph at C3 and each language strip at its letter.
+   **Say.** “Where will you put each response?” Expect a separate numbered space for each prompt.
+-- **5 min. Look back.** Collect the work. Choose one point from the guide together.
+-- **10 min. Try again.** Give one matching card. Save both attempts. Leave a written suggestion for tomorrow.
++- **1 min. Look back.** Collect the work. Choose one point from the guide together.
++- **4 min. Try again.** Give one matching card. Save both attempts. Leave a written suggestion for tomorrow.
+ 
+ ### Shorter or longer
+ 
+diff --git a/courses/english-language-arts-grade-5/u01-5/d026.md b/courses/english-language-arts-grade-5/u01-5/d026.md
+index 9366efb7f..bcf0a9290 100644
+--- a/courses/english-language-arts-grade-5/u01-5/d026.md
++++ b/courses/english-language-arts-grade-5/u01-5/d026.md
+@@ -47,7 +47,7 @@ Hide all references. Give everyone the folded Skills slip. Read “Day 26 spelli
+ 
+ #### 3 min. Warm-up: Word choice
+ 
+-Review dialogue, words spoken by characters, and audience, the listeners. Use the question about trying the form at the end of Tomatoes. [[s01-P26-cue3]] Scan all labels. Review sequence as order and revise as changing meaning or organization.
++Review dialogue, words spoken by characters, and audience, the listeners. Use the question about trying the form just before Tal buckles his belt in Tomatoes. [[s01-P26-cue3]] Scan all labels. Review sequence as order and revise as changing meaning or organization.
+ 
+ #### 7 min. Teach: Evidence
+ 
+@@ -73,7 +73,7 @@ Use 20 minutes for two evidence paragraphs. Move tagged evidence slips to the gr
+ 
+ #### 8 min. Exit ticket: Kale
+ 
+-Give everyone the Kale exchange and Article 1’s second sentence and the Unit half slip only now. Read “Explain what their choices show about sharing information, using a quotation from each text.” Allow one short paragraph with both quotations inside it. Check how each quotation supports an idea. Give the explainer gloss only after collection. Everyone writes alone. Scan and collect all slips before restoring the passage.
++Give everyone the Kale exchange and Article 1’s second sentence and the Unit half slip only now. Read “Explain what their choices show about sharing information, using a quotation from each text.” Allow one short paragraph with both quotations inside it. Check how Maren’s impulse and Mom’s pause support one message through both quotations. Use day 28 A2 and A3 for grouping and links. Give the explainer gloss only after collection. Everyone writes alone. Scan and collect all slips before restoring the passage.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-1/d046.md b/courses/english-language-arts-grade-5/u02-1/d046.md
+index 269616a6a..9637e9c47 100644
+--- a/courses/english-language-arts-grade-5/u02-1/d046.md
++++ b/courses/english-language-arts-grade-5/u02-1/d046.md
+@@ -43,7 +43,7 @@ Rotate partners through print and managed copies in two five-minute rounds. Use
+ 
+ #### 6 min. Partners: Heading test
+ 
+-Test whether the nest heading alone explains the help offered. Compare its outline with the February preparation steps. Review the discussion moves. In fifteen pairs take two rounds of 45 seconds each way. First share marked details. Then question a line and answer with another detail. Listen to one pair. Collect everyone's dated conclusion for the folder. Allow a private exchange.
++Test whether the nest heading alone explains the help offered. Find a detail the heading omits and point to its location. Review the discussion moves. In fifteen pairs take two rounds of 45 seconds each way. First share marked details. Then question a line and answer with another detail. Listen to one pair. Collect everyone's dated conclusion for the folder. Allow a private exchange.
+ 
+ #### 10 min. Exit ticket: Two searches
+ 
+@@ -65,7 +65,7 @@ Choose the nest section or the burst lines. Log a detail that narrows what the o
+ 
+ #### 3 min. Exit ticket: Skills
+ 
+-Give the Skills box and dictate structure and formation. Cover the lines before opening the second prompt. Check every response and collect slips and logs. After collection say structure again for the arrangement of ideas in a text.
++Check personal word logs before issue. Give the Skills box and dictate deconstructs and conforms. Cover the lines before opening the second prompt. Check every response and collect slips and logs. After collection review structure for the arrangement of ideas in a text.
+ 
+ ### Other rooms
+ 
+@@ -79,8 +79,8 @@ Keep unscored board work in notebooks. Use identical paper sections without scre
+ 
+ - **12 min. Read.** Return the notes. Read about the bursts and nest places. Hide the shortcut passage.
+   **Say.** “Show what a hollow offers.” Expect a place for eggs or young.
+-- **14 min. Sort.** Compare the nest outline with preparation steps. Let your child make the index and retry a missed syllable.
+-- **10 min. Exit ticket.** Open the three heading choices. Give the slip and comparison box. Dictate structure and formation before opening the word fold. [[s02-X46]] [[s02-X46b]] [[s02-X46S1]] [[s02-X46S2]]
++- **14 min. Sort.** Find a nest detail missing from the heading. Let your child make the index and retry a missed syllable.
++- **10 min. Exit ticket.** Open the three heading choices. Give the slip and comparison box. Dictate deconstructs and conforms before opening the word fold. [[s02-X46]] [[s02-X46b]] [[s02-X46S1]] [[s02-X46S2]]
+ 
+ ### Shorter or longer
+ 
+@@ -118,7 +118,7 @@ Use protection, dependence or comparison in a dated note. Keep the title.
+ 
+ **Compare outlines**
+ 
+-Test the heading against the full section. Contrast its arrangement with February’s preparation steps.
++Test the heading against the full section. Where did you find a detail missing from the heading?
+ 
+ Record what the heading left out.
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-2/cold-a-responses.md b/courses/english-language-arts-grade-5/u02-2/cold-a-responses.md
+index 4bb8cc9fd..beff45a82 100644
+--- a/courses/english-language-arts-grade-5/u02-2/cold-a-responses.md
++++ b/courses/english-language-arts-grade-5/u02-2/cold-a-responses.md
+@@ -6,9 +6,14 @@ version: draft, not yet taught
+ credit: ours
+ check: end
+ stretch: 2
++room: line
+ ---
+ # Day 49 assessment responses
+ 
++## Student
++
++Use separate lined paper for longer answers. Number each answer to match its question.
++
+ ## Items
+ 
+ [[s02-A49A1]]
+diff --git a/courses/english-language-arts-grade-5/u02-2/d049.md b/courses/english-language-arts-grade-5/u02-2/d049.md
+index 9141c3bf6..a059edfef 100644
+--- a/courses/english-language-arts-grade-5/u02-2/d049.md
++++ b/courses/english-language-arts-grade-5/u02-2/d049.md
+@@ -65,8 +65,8 @@ Use paper and note the format. Keep the hollow reading separate from A.
+ 
+ **Skip.** Leave out classroom rotations.
+ 
+-- **40 min. Assessment.** Correct yesterday’s summary. Read all four leaves silently. Give the page. Allow twelve minutes for A, ten for B and thirteen for C. Collect all work before talking.
+-- **10 min. Respond.** Use the hollow paragraph for another try.
++- **38 min. Assessment.** Correct one line. Read all four leaves silently. Give the page and lined paper. Allow eleven minutes for A, nine for B and thirteen for C. Collect all work before talking.
++- **2 min. Respond.** Use the hollow paragraph for another try.
+   **Say.** “Show a line about shelter.” Expect the hollow that protects chicks.
+ 
+ ### Shorter or longer
+diff --git a/courses/english-language-arts-grade-5/u02-3/d054.md b/courses/english-language-arts-grade-5/u02-3/d054.md
+index 2c816c556..8a94d4f48 100644
+--- a/courses/english-language-arts-grade-5/u02-3/d054.md
++++ b/courses/english-language-arts-grade-5/u02-3/d054.md
+@@ -39,19 +39,19 @@ Review the ten-minute catch-up group and three individual first readings. Across
+ 
+ #### 3 min. Exit ticket: Skills
+ 
+-Dictate geology and geographical to all. Hide the numbered lines and open the second prompt. Scan every independent response. Collect slips and logs unscored.
++Check word logs first. Dictate geology and geophysical. Hide the numbered lines and open the second prompt. Scan every independent response. Collect slips and logs unscored.
+ 
+ #### 10 min. Warm-up: Preparation
+ 
+ Return all marked day 53 assessment work and outstanding day 51 discussion cues. Give everyone five minutes to correct one notebook priority alone on One correction. Show: mark the page. Check the revised component against its source. At eleven misses run parallel repairs by heading, aspect, paraphrase or title. Save original and correction. Verify B for both aspects across E and both historical selections. Verify C for titled restatements, supported explanation and matching formats. Use these checks for E and F without another task. Score corrected notebook evidence once and retain it for days 78 and 80.
+ 
+-Give five minutes to flag a prepared line, assign roles and agree to yield on signal. Use the coded record for private listening notes. Keep role cards fixed during this exchange. Give each pupil a copy of the corrected notes and readings. Keep E1 and E2 at one sentence each and E3 at two.
++Give five minutes to flag a prepared line, assign roles and agree to yield on signal. Use the coded record for private listening notes. Cover the switch direction. Keep roles fixed through both rounds. Seat the facilitator first and the summarizer last. Give each pupil a copy of the corrected notes and readings. Keep E1 and E2 at one sentence each and E3 at two.
+ 
+ #### 35 min. Groups: Discussion
+ 
+-Use six groups of five. Give the question on side one. On the recorded route start together. Allow five minutes for A and five for B, each with five 45-second turns plus changes. The facilitator invites, the finder locates a passage, the questioner probes, the connector links and the summarizer gathers ideas. Observe the duties and yielding throughout. Give C ten minutes for five linked questions and five separate replies, 45 seconds each plus transitions. Ask the next speaker and answer the previous one. Allow ten minutes for independent D on paper, citing the actual exchange.
++Use six groups of five. Give the question on side one. Keep the other groups out of hearing on the live route. On the recorded route start together. Allow five minutes for A and five for B, each with five 45-second turns plus changes. The facilitator invites, the finder locates a passage, the questioner probes, the connector links and the summarizer gathers ideas. Observe the duties and yielding throughout. Give C ten minutes for five linked questions and five separate replies, 45 seconds each plus transitions. Start with the last speaker’s brief spoken proposal. Each asks the preceding speaker about their proposal, then repeats their own proposal for the next listener. Each answers the question addressed to them in the reply round. Allow ten minutes for independent D on paper, citing the actual exchange.
+ 
+-Without six permitted recordings, hear groups one through three in consecutive 7½-minute windows. Start from a peer’s silently read note. Give five 45-second turns combining a prepared proposal with a question on the preceding idea. Then give five separate 45-second elaborating replies. Observe roles and turns within both rounds. Groups four through six discuss concurrently for D. Save their speech for live observation tomorrow. A group outside its window rereads its corrected notes and E and marks the line it will bring; after its window it completes the private discussion record. Allow 2½ minutes total for switches and five for individual D.
++For live observation take six groups in turn, 250 seconds each. Allow ten seconds for the last speaker to voice a source idea. Moving clockwise, each pupil asks the previous speaker about that idea and gives a prepared proposal for the next speaker to hear, 20 seconds each. In a second round each answers the question addressed to them with a supporting detail, 20 seconds each. Check roles and yielding throughout. Allow 40 seconds per group for notes and changes. Waiting groups reread privately. Afterward log the exchange. Give everyone five minutes for D.
+ 
+ On both routes collect D before uncovering G and the rest of E2 and E3. Give five minutes for everyone to read and answer G alone. Collect every paper before restoring E1.
+ 
+@@ -70,7 +70,7 @@ With one recorder use the live schedule. Keep a private roster of actual contrib
+ **Skip.** Leave out group changes.
+ 
+ - **5 min. Assessment correction.** Give yesterday’s cue. Have your child correct one part alone.
+-- **20 min. Discuss.** Trade proposals and questions. Answer each other in separate turns.
++- **20 min. Discuss.** Say your proposal first. Trade linked questions about each other’s proposals. Give separate replies.
+   **Say.** “Build on my question.” Expect a new detail that answers you.
+ - **10 min. Write.** Let your child write about the exchange. Collect that work before opening the last question and remaining passages.
+ - **5 min. Respond.** Try the March record together.
+@@ -85,7 +85,7 @@ Offer written directions, large print and neutral transcription. Record assistan
+ 
+ ### Tomorrow
+ 
+-Allow six recordings × 20 minutes for listening and 30 × 120 seconds (60 minutes) for written work, Skills and dated cues. Return Skills in day 55 Recall. Return every discussion component before Recording return. After independent correction mark each component 2 accurate and supported, 1 partial or 0 absent or contradicted after an opportunity. Keep the original. Flag an unsupported conclusion or a claim about weather that ignores surface differences. Hear the remaining three groups on 55 across Recording return and Independent reading. Give new cues before 56.
++Allow six recordings × 20 minutes for listening and 30 × 120 seconds (60 minutes) for written work, Skills and dated cues. Return Skills in day 55 Recall. Return every discussion component before Recording return. After independent correction mark each component 2 accurate and supported, 1 partial or 0 absent or contradicted after an opportunity. Keep the original. Flag an unsupported conclusion or a claim about weather that ignores surface differences. Use day 55 for corrections only. Date a separate fresh exchange for missed observations.
+ 
+ ### Credit
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-3/opener.md b/courses/english-language-arts-grade-5/u02-3/opener.md
+index 13840240e..15b66b168 100644
+--- a/courses/english-language-arts-grade-5/u02-3/opener.md
++++ b/courses/english-language-arts-grade-5/u02-3/opener.md
+@@ -17,4 +17,4 @@ Bring the question-and-note sheets, aspect fold, prepared source menu and separa
+ 
+ For the notebook and discussion, show only the first sentence of E1 and E2 and the first two sentences of E3. After individual conclusions, uncover the rest of E2 and E3 for the final question.
+ 
+-Use pupil codes on recordings and keep them in restricted school storage. For day 54, six groups of five can work concurrently. With no recorder, observe three groups live and reserve the other three for day 55. A prepared source, performed role, linked question and reply, and individual conclusion are separate evidence. Permit a private pass. Return written cues and keep corrections with the dated originals.
++Use pupil codes on recordings and keep them in restricted school storage. For day 54, six groups of five can work concurrently. Without recorders hear all six groups live before the final passage opens. Use day 55 for corrections. A prepared source, performed role, linked question and reply, and individual conclusion are separate evidence. Permit a private pass. Return written cues and keep corrections with the dated originals.
+diff --git a/courses/english-language-arts-grade-5/u02-4/cold-c-responses.md b/courses/english-language-arts-grade-5/u02-4/cold-c-responses.md
+index 1cc1ebb5a..0b43c690b 100644
+--- a/courses/english-language-arts-grade-5/u02-4/cold-c-responses.md
++++ b/courses/english-language-arts-grade-5/u02-4/cold-c-responses.md
+@@ -6,9 +6,14 @@ version: draft, not yet taught
+ credit: ours
+ check: end
+ stretch: 2
++room: line
+ ---
+ # Day 58 assessment responses
+ 
++## Student
++
++Use separate lined paper for longer answers. Number each answer to match its question.
++
+ ## Items
+ 
+ [[s02-A58A1]]
+diff --git a/courses/english-language-arts-grade-5/u02-4/d055.md b/courses/english-language-arts-grade-5/u02-4/d055.md
+index c7ab85e4b..12b7bc87d 100644
+--- a/courses/english-language-arts-grade-5/u02-4/d055.md
++++ b/courses/english-language-arts-grade-5/u02-4/d055.md
+@@ -23,7 +23,7 @@ Keep the teacher key private. Set six restricted recording stations by pupil cod
+ 
+ Hand back day 54 assessment sheets, written cues and coded records to everyone. Use the One correction sheet independently for one marked paper component or show a prepared source for a spoken repair. For eleven similar misses run matching repairs in parallel. Use six stations for five 45-second segments each, with 75 seconds for setup. Have a partner supply the actual question or reply as needed. Keep both versions under school retention rules. Check the repaired line or observed move before scoring.
+ 
+-On the live route keep yesterday’s groups and roles. Hear groups four through six across this part and Independent reading. Use yesterday’s limited readings and the same question about protecting records. Start with a peer’s note. Each speaker gives a prepared proposal and linked question in 45 seconds, then an elaborating reply in a separate 45 seconds. Check role and yield throughout. Hear group four’s five proposals and first reply now. Pause there after 4½ minutes. Keep the actual discussion with any revised conclusion.
++For live repairs keep roles fixed and cover the switch direction. Hear up to six individual repairs of 40 seconds each plus ten seconds to switch. A partner may repeat the actual question within the turn. Record the change beside the original.
+ 
+ #### 7 min. Teach: Teller
+ 
+@@ -41,7 +41,7 @@ Review perspective, a way of seeing or thinking. Use the spoken column of Story
+ 
+ Give everyone eight minutes within the first eighteen to read released part one. Follow events up to the empty path. Keep later folds closed. Mark Isa’s response to the sound challenge and add it to the map. Record support. Finish a paper correction while waiting.
+ 
+-On the live route hear the remaining 24 turns. Take group four’s four remaining replies in three minutes, then groups five and six for 7½ minutes each. Group four reads after speaking. Group six reads first. Group five reads before and after its window, keeping a place marker. With one recorder use the same two slots for thirty short repairs as needed. Date longer private turns separately.
++In those eighteen minutes hear up to 24 other live repairs, 40 seconds each plus five to switch. Keep a place marker for each reader. Date longer private turns separately. Leave first observations pending for a fresh exchange.
+ 
+ In the last five minutes take up to four from the prior conclusion check. Trace one conclusion to the contributions actually heard. Others write a dated sentence about a sound Isa can pick out.
+ 
+@@ -94,7 +94,7 @@ Offer a public pass, private talk, enlarged print and a neutral scribe. Note ass
+ 
+ ### Tomorrow
+ 
+-Allow 30 × 60 seconds (30 minutes) for both exits and cues. Use 2 met, 1 partly met or 0 not yet per component. Return story feedback in day 56 Return for teller, challenge or audience and Skills in Recall. For the discussion allow 30 × 90 seconds more for correction review and written cues. Score corrected evidence only. Return late speakers’ cues before 56. Hear up to ten private repairs in Context and five in Independent reading. Leave absences pending.
++Allow 30 × 60 seconds (30 minutes) for both exits and cues. Use 2 met, 1 partly met or 0 not yet per component. Return story feedback in day 56 Return for teller, challenge or audience and Skills in Recall. For the discussion allow 30 × 90 seconds more for correction review and written cues. Score corrected evidence only. Return follow-up cues before 56. Hear up to ten private repairs in Context and five in Independent reading. Leave absences pending.
+ 
+ ### Credit
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-8/d076.md b/courses/english-language-arts-grade-5/u02-8/d076.md
+index f522dc1fa..01484acfa 100644
+--- a/courses/english-language-arts-grade-5/u02-8/d076.md
++++ b/courses/english-language-arts-grade-5/u02-8/d076.md
+@@ -56,7 +56,7 @@ Rehearse offline. Book missing online turns.
+ **Skip.** Leave group turns and online corrections for school.
+ 
+ - **25 min. Assessment.** Give your child the sealed leaf and both Language sides. Leave the passage open. Let your child work alone. Collect everything before discussing the writing.
+-- **10 min. Read.** Read the practice strip and Facts Behind My Story together. Point to the page titles.
++- **5 min. Read.** Read the practice strip and Facts Behind My Story together. Point to the page titles.
+   **Say.** “What helps a reader find the fact again?” Expect a title and a place on that page.
+ - **10 min. Prepare.** Give back yesterday’s note and comments. Let your child correct the marked part. Put both copies beside the story.
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-9/d080.md b/courses/english-language-arts-grade-5/u02-9/d080.md
+index 9ee1fba7e..82aab74fd 100644
+--- a/courses/english-language-arts-grade-5/u02-9/d080.md
++++ b/courses/english-language-arts-grade-5/u02-9/d080.md
+@@ -15,7 +15,7 @@ leans_on: docs/courses/english-language-arts-grade-5/s02.md; docs/courses/englis
+ 
+ ### Before class
+ 
+-Keep the teacher key, convention strip key and word probe key private. Pair each inventory with dated originals and feedback. Use the reference sections only to locate work. Keep all marks on the Unit 2 record sheet. Prepare the Unit 2 record sheet, continuation and individual device logs. Keep earlier versions intact.
++Keep all keys private. Pair each inventory with dated originals and feedback. Use the reference sections only to locate work. Keep all marks on the Unit 2 record sheet. Prepare the continuation and device logs. Keep earlier versions intact.
+ 
+ ### The day
+ 
+@@ -23,7 +23,7 @@ Keep the teacher key, convention strip key and word probe key private. Pair each
+ 
+ Locate saved work only. Review the day 75 word and discussion records and corrected day 76 language work during filing. Use five minutes for files and optional local reading in fifteen pairs, 45 seconds each. Include the corrected revision. In five more model placing Observation Route beside a movement. Each writer chooses that diagram or Forest Feeding Links, positions it and explains a caption. Leave sharing and design unmarked.
+ 
+-Give eight minutes to locate observation and protection research. Take seven to trace dependence and protection through the three forest sources, note, finished wording and titles. Check three federal tags and invention labels. Take five for short and sustained writing across audiences.
++Give eight minutes to locate observation and protection research. In seven trace the corrected day 77 story note from dependence in 01 and protection in 03 to three tagged facts in 02. Check titles and invention labels. Date missing work for follow-up. Take five for short and sustained writing across audiences.
+ 
+ #### 10 min. Together: Words
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-9/d083.md b/courses/english-language-arts-grade-5/u02-9/d083.md
+index 58ea245f2..64c3e5f50 100644
+--- a/courses/english-language-arts-grade-5/u02-9/d083.md
++++ b/courses/english-language-arts-grade-5/u02-9/d083.md
+@@ -15,13 +15,13 @@ leans_on: docs/courses/english-language-arts-grade-5/frame.md; docs/courses/engl
+ 
+ ### Before class
+ 
+-Keep the teacher key private. Sort day 81 and day 82 records by first difficulty. Use actual folder notes to choose reading or writing groups. Leave missing cold work open. Give one private cue. Hold the final paragraph of What we could show with the half slips. Check for prior use in alternate reading.
++Keep the teacher key private. Sort day 81 and day 82 records by first difficulty. Keep A to C oral records. Track missing story, crop sequence, habitat comparison, chart and composition separately. Label reading and writing groups folder practice. Give one private cue. Hold the final paragraph of What we could show with the half slips. Check for prior use in alternate reading.
+ 
+ ### The day
+ 
+ #### 8 min. Return
+ 
+-Allow four minutes per day's packet. Route error A to Words, error B to Partners and error C to the word reading group. Return the day 81 and day 82 assessment notes privately. Let readers mark the part to try again. Date missing evidence separately. Someone without a mark chooses a folder goal. Review evidence, the line or page that shows an idea is true. Keep the original visible.
++Allow four minutes per day's packet. Route error A to Words, error B to Partners and error C to the word reading group. Return the day 81 and day 82 assessment notes privately. Let readers mark the part to try again. Date missing evidence separately. A folder goal guides practice only. After the missing independent checks, return one specific reading or writing cue and schedule a retry on a separate unused passage. Keep winter decisions open until then. Review evidence, the line or page that shows an idea is true. Keep the original visible.
+ 
+ #### 12 min. Teach: What a reader can find
+ 
+@@ -53,13 +53,13 @@ In the last ten minutes everyone tries a new caption for the two patches describ
+ 
+ #### 15 min. Partners: Another listener
+ 
+-Review partner rereading with a feedback card. Model reading the post phrase in one breath and give a cue for error B during the opening two minutes. Use the first paragraph of The next marks. Give two minutes to set a purpose and mark a phrase. In fifteen pairs each reader takes three 45-second passes with 15 seconds of feedback each time. Check words, then pace and expression, then check meaning after decoding. Keep a private route available.
++Review partner rereading with a feedback card. Model reading the post phrase in one breath and give a cue for error B during the first minute. Use the first paragraph of The next marks. Give one minute to set a purpose and mark a phrase. In fifteen pairs each reader takes three 45-second passes with 15 seconds of feedback each time. Check words, then pace and expression, then check meaning after decoding. Keep a private route available.
+ 
+-Give four minutes to repeat the routine on the first stanza of Room at the Table with two 30-second passes and 30 seconds of feedback each way. Use three minutes to record a word confirmed or corrected and its meaning. Hear one pair at a time. Record only observed changes.
++Give four minutes to repeat the routine on the first stanza of Room at the Table with two 30-second passes and 30 seconds of feedback each way. Allow one minute for changes and two to log a word confirmed or corrected and its meaning. Hear one pair at a time. Record only observed changes.
+ 
+ #### 10 min. Exit ticket
+ 
+-Open the final paragraph and give [[sC-X83]] alone. Allow two minutes to read, six to answer and two to collect slips and update the groups. Preserve the first attempt. If a child has already read the passage, keep the new caption decision as practice.
++Open the final paragraph and give [[sC-X83]] alone. Allow two minutes to read, six to answer and two to collect slips and update the groups. Preserve the first attempt. If a child already read the passage, use the caption for practice. Keep the independent retry pending until a new ending and matching claim are available.
+ 
+ #### 5 min. Share: Next reading
+ 
+@@ -71,14 +71,14 @@ Use folded paper to mask the last paragraph. Read only the directions aloud. Off
+ 
+ ### At home
+ 
+-**Swap.** Be the listening partner. Use folded paper for the hidden paragraph.
++**Swap.** Be the listening partner. Check whether your child already read the ending. Fold it out of view.
+ 
+ **Skip.** Leave group changes and folder setup for school.
+ 
+ - **10 min. Review.** Look at the returned cue. Read the opening of The Route Card and copy the words about doubt.
+   **Say.** “What changed for the narrator?” Expect a different view of the tree.
+ - **20 min. Practice.** Read the two sketch sections and E3. Try the suggested route. Listen to two readings of one paragraph and one stanza. Invite a new caption.
+-- **10 min. Exit ticket.** Open the final paragraph. Give [[sC-X83]] alone. Keep both pages together.
++- **10 min. Exit ticket.** Open the final paragraph. Give [[sC-X83]] alone. Label a familiar ending practice. Keep both pages together.
+ 
+ ### Shorter or longer
+ 
+@@ -90,7 +90,7 @@ Keep place and condition on separate strips. Point to the word being checked wit
+ 
+ ### Tomorrow
+ 
+-Allow thirty minutes after class, one minute per pupil. Mark the slip 2 for an accurate quotation and sound decision, 1 for one part, 0 for neither after opportunity. Date the next group using the observed retry. Return the slip with a two-minute correction in day 84 Return. Day 84 begins leadership and biography with historical context.
++Allow thirty minutes after class, one minute per pupil. Mark only first encounters. File prior readers’ slips as practice and date a fresh opportunity separately. Give 2 for an accurate quotation and sound decision, 1 for one part, 0 for neither after opportunity. Date the next practice group from the observed retry. Pass each slip and its paragraph to day 84. Return the slip with a two-minute correction in day 84 Return. Day 84 begins leadership and biography with historical context.
+ 
+ ### Credit
+ 
+diff --git a/courses/english-language-arts-grade-5/u03-1/d084.md b/courses/english-language-arts-grade-5/u03-1/d084.md
+index de1d09e43..1f2389dc6 100644
+--- a/courses/english-language-arts-grade-5/u03-1/d084.md
++++ b/courses/english-language-arts-grade-5/u03-1/d084.md
+@@ -41,7 +41,7 @@ Check everyone's copied action against the request. Recopy any changed word. Rev
+ 
+ #### 21 min. On your own: Return
+ 
+-For five minutes take readers who missed the witness clue. Sort writer and date slips by event and later record. Lina handed out a card. Omar checked later records. If eleven miss, model for all. Allow five minutes for individual corrections, including two to return and correct the day 83 exit ticket. Match the readers to the action in the final paragraph of What we could show. Repair the quotation without changing the first copy.
++For five minutes take readers who missed the witness clue. Sort writer and date slips by event and later record. Lina handed out a card. Omar checked later records. If eleven miss, model for all. Allow five minutes for individual corrections, including two to return and correct the day 83 exit ticket. Keep prior readers’ slips unscored. Match the readers to the action in the returned paragraph of What we could show. Repair the quotation without changing the first copy.
+ 
+ Skip 46 until day 115. Read 50 through 62 alone, masking future club and hiring outcomes. Mark the jump in time. Review evidence, the line or page that shows an idea is true. Save a dated note linking Mack's medal to the race. Place a possible employment record beside it. Reuse the Unit 1 text link if available.
+ 
+diff --git a/courses/english-language-arts-grade-5/u03-6/d111.md b/courses/english-language-arts-grade-5/u03-6/d111.md
+index 3d5296db4..02e79a43a 100644
+--- a/courses/english-language-arts-grade-5/u03-6/d111.md
++++ b/courses/english-language-arts-grade-5/u03-6/d111.md
+@@ -9,7 +9,7 @@ engine: text; skills
+ blocks: Unit 60; Skills 30
+ exit: half
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 3, unit 3, lesson 1, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s03.md; docs/courses/english-language-arts-grade-5/u03-6.md; courses/english-language-arts-grade-5/u03-6/opener.md; courses/english-language-arts-grade-5/u03-1/record.md; courses/english-language-arts-grade-5/u03-1/passage-release-record.md; courses/english-language-arts-grade-5/u03-6/source-chart.md; courses/english-language-arts-grade-5/u03-6/passage-cover-log.md; courses/english-language-arts-grade-5/u03-6/digital-source-turn-log.md; courses/english-language-arts-grade-5/u03-6/exit-111.md; courses/english-language-arts-grade-5/u03-1/skills-lines.md; courses/english-language-arts-grade-5/u03-1/practice-record.md; courses/english-language-arts-grade-5/texts/g5-u3-05.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md
++leans_on: docs/courses/english-language-arts-grade-5/s03.md; docs/courses/english-language-arts-grade-5/u03-6.md; courses/english-language-arts-grade-5/u03-6/opener.md; courses/english-language-arts-grade-5/u03-1/record.md; courses/english-language-arts-grade-5/u03-1/passage-release-record.md; courses/english-language-arts-grade-5/u03-6/source-chart.md; courses/english-language-arts-grade-5/u03-6/passage-cover-log.md; courses/english-language-arts-grade-5/u03-6/digital-source-turn-log.md; courses/english-language-arts-grade-5/u03-6/exit-111.md; courses/english-language-arts-grade-5/u03-1/skills-lines.md; courses/english-language-arts-grade-5/u03-1/practice-record.md; courses/english-language-arts-grade-5/texts/g5-u3-05.md; courses/english-language-arts-grade-5/texts/g5-u3-01.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md
+ ---
+ # Day 111: What did the pitcher choose?
+ 
+@@ -27,7 +27,7 @@ Return the day 109 exit ticket, the written task on the comma and day 110's asse
+ 
+ #### 5 min. Teach: Biography reading
+ 
+-Review biography, factual life writing, distinct from a poem speaker. Review integrate and paraphrase on the page. Read Jim Abbott: Choosing a Method, 05 line 26. Review the source tag, keeping a paragraph or line beside the note. Model one print entry under a question about method. Write “Glove shifts to the throwing hand after the pitch.” Add the full title, line 26 and print. Check against the sentence.
++Review biography, factual life writing, distinct from a poem speaker. Review integrate and paraphrase on the page. Read Jim Abbott: Choosing a Method, 05 line 26. Review the source tag, keeping a paragraph or line beside the note. Show a supplied locator, Jim Abbott: Choosing a Method, print, line 26. Follow it to the glove step. Check that the title and number take readers to that step.
+ 
+ #### 11 min. Together: Fielding
+ 
+@@ -37,11 +37,11 @@ Show: mark the page. [[s03-P111-2]] Scan every mark. Return to the catch and thr
+ 
+ #### 10 min. On your own: Return
+ 
+-Keep the original. Give five minutes to the group from the last slips, or everyone at 11 of 30. Use one contrast and written cues for other needs. Allow five minutes for independent corrections. For error AJ mark the end of an opening clause in “When the gate opened, we entered.” For error L compare a repeated claim with a reason tied to an action. Match the clause and comma cues to the 109 paragraph. Correct that spot and one priority in the 110 opinion on dated paper. Keep the changed reason or link and a distinct edit for 122.
++Keep the original. Give five minutes to the group from the last slips, or everyone at 11 of 30. Use one contrast and written cues for other needs. Allow five minutes for independent corrections. For C compare the honor in 01 line 452 with the separate hiring decision in 456. Repair the false cause. Check the linking clause separately. Judge the comma only in X109b for AJ. For error L compare a repeated claim with a reason tied to an action. Match the clause and comma cues to the 109 paragraph. Correct that spot and one priority in the 110 opinion on dated paper. Keep the changed reason or link and a distinct edit for 122.
+ 
+ #### 20 min. On your own: Research
+ 
+-Before any example about walks, say “Use your source chart. Include the title and line.” Give [[s03-P111N]] on 38. Collect that entry separately. Run the first five device turns, three minutes each plus one to switch. Observe each pupil locate a titled passage and log a note and line from the managed copy. Date the action. Everyone uses print outside their turn. Have the first pupil locate 38 while the others use print. Investigate method and opportunity on separate charts. Mark volunteered experience separately. Save the titles and notes.
++Head one chart Jim Abbott: Choosing a Method, line 38. Offer two claims, “A walk can put a batter on base without a hit” and “No batter can reach base.” Ask [[s03-P111N]] Have readers mark the supported claim and flag its sentence. Collect the marked chart. Run the first five device turns, three minutes each plus one to switch. Observe each pupil locate a titled passage and log a note and line from the managed copy. Date the action. Everyone uses print outside their turn. Have the first pupil locate 38 while the others use print. Investigate method and opportunity on separate charts. Mark volunteered experience separately. Save the titles and notes.
+ 
+ #### 4 min. Partners: Wall practice
+ 
+@@ -78,7 +78,7 @@ With one managed device, use the scheduled turns. Without it, use titled paper c
+ **Skip.** Leave digital research and reading conferences for school.
+ 
+ - **8 min. Return.** Hand back the written advice. Keep the original as your child corrects one place alone.
+-- **18 min. Read.** Use the school leaves and a chart. Tag one glove step.
++- **18 min. Read.** Use the school leaves and a chart. Check the glove detail at line 26. On line 38 compare reaching base by a walk with nobody reaching base. Have your child flag the supported claim.
+   **Say.** “What does the wall let Abbott practice?” Expect moving the glove before the ball returns.
+ - **6 min. Exit ticket.** Give lines 44 and 46. Your child completes [[s03-X111]] and [[s03-X111a]] alone on the same slip.
+ 
+diff --git a/courses/english-language-arts-grade-5/u03-6/d112.md b/courses/english-language-arts-grade-5/u03-6/d112.md
+index 8cf7a38ab..ae36946c3 100644
+--- a/courses/english-language-arts-grade-5/u03-6/d112.md
++++ b/courses/english-language-arts-grade-5/u03-6/d112.md
+@@ -33,7 +33,7 @@ Show: jot. [[s03-P112-1]] Inspect every label. If actors blur, point to the dire
+ 
+ #### 10 min. On your own: Return
+ 
+-Keep the original. Give five minutes to the group from the last slips, or everyone at 11 of 30. Use one contrast and written cues for other needs. Allow five minutes for independent corrections. For error Y check what counts as a hit. For error AF close 26 and restate one action, then reopen and compare. For error AG follow a line back to its own title. Correct the interview and walk notes independently. Keep both versions.
++Keep the original. Give five minutes to the group from the last slips, or everyone at 11 of 30. Use one contrast and written cues for other needs. Allow five minutes for independent corrections. For error Y check what counts as a hit. For error AF close 26 and restate one action, then reopen and compare. For error AG follow a line back to its own title. Correct the interview notes and marked walk claim independently. Keep both versions.
+ 
+ #### 25 min. On your own: Research
+ 
+diff --git a/courses/english-language-arts-grade-5/u03-7/d116.md b/courses/english-language-arts-grade-5/u03-7/d116.md
+index e860e3170..3572fe4b5 100644
+--- a/courses/english-language-arts-grade-5/u03-7/d116.md
++++ b/courses/english-language-arts-grade-5/u03-7/d116.md
+@@ -44,7 +44,7 @@ Use paper covers. On one screen reveal only the current passage.
+ 
+ **Skip.** Leave conferences and word study for school.
+ 
+-- **40 min. Assessment.** Keep the corrected day 115 version safe. Your child works alone on the other copy using the practice directions. Save today's writing separately.
++- **35 min. Assessment.** Keep the corrected day 115 version safe. Your child works alone on the other copy using the practice directions. Save today's writing separately.
+ - **5 min. File.** Match the earlier feedback to the dated pages. Send those pages and the change slip back.
+ 
+ ### Shorter or longer
+diff --git a/courses/english-language-arts-grade-5/u03-7/d117.md b/courses/english-language-arts-grade-5/u03-7/d117.md
+index 76cff1584..862cc3f28 100644
+--- a/courses/english-language-arts-grade-5/u03-7/d117.md
++++ b/courses/english-language-arts-grade-5/u03-7/d117.md
+@@ -48,7 +48,7 @@ Use paper covers. On one screen reveal only the current passage.
+ 
+ **Skip.** Leave group reading and word study for school.
+ 
+-- **40 min. Assessment.** Protect day 115. Give the written note and working copy for 25 minutes alone. Allow five minutes to trace the chart and ten to locate actual changes.
++- **35 min. Assessment.** Protect day 115. Give the written note and working copy for 25 minutes alone. Allow five minutes to trace the chart and five to locate actual changes.
+   **Say.** “Where can I see the change?” Expect a place in each dated version.
+ - **5 min. File.** Return the original, cue, change slip and new practice separately.
+ 
+diff --git a/courses/english-language-arts-grade-5/u03-8/d119.md b/courses/english-language-arts-grade-5/u03-8/d119.md
+index ce0040822..435547b7d 100644
+--- a/courses/english-language-arts-grade-5/u03-8/d119.md
++++ b/courses/english-language-arts-grade-5/u03-8/d119.md
+@@ -29,7 +29,7 @@ Return day 118's assessment on the D response sheet with individual written feed
+ 
+ Reread 01 line 270. Say “Brooklyn had more than a scout's report. Robinson played through a difficult season and led his league in batting.” Repeat with a pause after report. Review how order and pace help listeners hear the change.
+ 
+-Read just the first two sentences of 01 line 136. Draw second and third base with a dot between them. “That dot could mean anything. I'll write shortstop beside it. Now I can point to where the player stands while I speak.” Leave the ball out of the picture.
++Read just the first two sentences of 01 line 136. Draw second and third base with a dot between them. “That dot could mean anything. I'll write shortstop beside it. Now I can point to where the player stands while I speak.” Tell a teammate “He plays shortstop.” Tell a visiting panel “The shortstop stands between second and third base.” Point to the label. A new listener may need the location. Leave the ball out of the picture.
+ 
+ #### 6 min. Together: A throw
+ 
+@@ -51,7 +51,7 @@ Select one idea the visitor needs to see. Give each writer a display sheet for a
+ 
+ #### 6 min. Partners: Audience feedback
+ 
+-In fifteen pairs exchange captions. Monitor three minutes of simultaneous written feedback. Name one place a newcomer could lose the thread. Give each speaker 45 seconds to share a finding with the feature visible. Use 90 seconds to exchange written display cues. Date both notes separately. Each first version stays in the folder unscored.
++In fifteen pairs exchange captions. Monitor three minutes of simultaneous written feedback. Name one place a newcomer could lose the thread. Give each speaker 45 seconds to share a finding twice with the feature visible. Address a teammate, then a visiting panel. Explain a term the visitors may need. Use 90 seconds to exchange written display cues. Date both notes separately. Each first version stays in the folder unscored.
+ 
+ #### 8 min. Exit ticket: A new sport
+ 
+diff --git a/courses/english-language-arts-grade-5/u03-8/d120.md b/courses/english-language-arts-grade-5/u03-8/d120.md
+index 322e6e97b..c085f428f 100644
+--- a/courses/english-language-arts-grade-5/u03-8/d120.md
++++ b/courses/english-language-arts-grade-5/u03-8/d120.md
+@@ -3,7 +3,7 @@ day: 120
+ course: english-language-arts-grade-5
+ unit: 3.8
+ version: draft 1, not ready, not yet taught
+-materials: Per room: teacher key, board, written cues, dictionaries, managed recorders, headphones, unit record sheet, passage release record, discussion listening tally, passage cover log, rehearsal and discussion record, word transfer record, private word transfer key, protected rehearsal files, practice and Skills record. Per student: student page, pencil, notebook, folder, paper board, released reading leaves, discussion notes, source chart, audience planning slip, visitor caption sheet, display sheet, written feedback slip, private word reading prompts, numbered word dictation slip, day 119 exit response slip, day 120 exit response slip, Skills response lines, word strategy response.
++materials: Per room: teacher key, board, written cues, dictionaries, managed recorders, headphones, unit record sheet, passage release record, discussion listening tally, passage cover log, rehearsal and discussion record, word transfer record, private word transfer key, protected rehearsal files, practice and Skills record. Per student: student page, pencil, notebook, folder, paper board, released reading leaves, discussion notes, source chart, audience planning slip, visitor caption sheet, display sheet, written feedback slip, private word reading prompts, numbered word dictation slip, day 119 exit response slip, day 120 exit response slip, Skills response lines, word strategy response, corrected display packet, corrected visitor caption.
+ print: Per student: One side. Use the day 120 exit response slip as the only half ticket. Issue or reuse student page, pencil, notebook, folder, paper board, released reading leaves, discussion notes, source chart, audience planning slip, visitor caption sheet, display sheet, written feedback slip, private word reading prompts, numbered word dictation slip, day 119 exit response slip, day 120 exit response slip, Skills response lines, word strategy response. Per room: teacher key, board, written cues, dictionaries, managed recorders, headphones, unit record sheet, passage release record, discussion listening tally, passage cover log, rehearsal and discussion record, word transfer record, private word transfer key, protected rehearsal files, practice and Skills record.
+ engine: skills; writing
+ blocks: Skills 30; Unit 60
+@@ -53,11 +53,11 @@ Show: mark the page. Inspect every pause. Read the opening clause as a unit. If
+ 
+ #### 5 min. On your own: Preparation
+ 
+-Pull the group from yesterday's exit. At 11 of 30 address one common issue as children work. For error V distinguish decoration from a helpful label. For error C trace the claimed cause in the passage. Have everyone apply written advice to the display and explanation independently. File a separate brief ticket retry. Confirm the priority speakers.
++Pull the group from yesterday's exit. At 11 of 30 address one common issue as children work. For error V distinguish decoration from a helpful label. For error C trace the claimed cause in the passage. Have everyone apply written advice to the display and explanation independently. File the corrected display packet with both versions and feedback. File a separate brief ticket retry. Confirm the priority speakers.
+ 
+ #### 10 min. On your own: Caption revision
+ 
+-Revise the caption from the written cue. For error P supply context for a newcomer. Save the first version, note and dated independent correction separately for 122. Begin checking word files against the roster.
++Revise the caption from the written cue. For error P supply context for a newcomer. Keep the corrected visitor caption for 122 with its separate first version and dated note. Begin checking word files against the roster.
+ 
+ #### 9 min. On your own: File preparation
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-1/d124.md b/courses/english-language-arts-grade-5/u04-1/d124.md
+index d2d168faf..94203ee7b 100644
+--- a/courses/english-language-arts-grade-5/u04-1/d124.md
++++ b/courses/english-language-arts-grade-5/u04-1/d124.md
+@@ -23,7 +23,7 @@ Keep the private section 4.1 item key with you. Check the passage release record
+ 
+ #### 5 min. Warm-up: Return and Hook
+ 
+-Return day 123 feedback privately for presentation groups 4 to 6 and the other saved work. Continue day 120's concern for a new listener. Reopen day 78 and day 113 research. Log missing actions by child and date. If a folder is missing, supply “Ice stores freshwater. 06, ice row.” Show the opening table. Check each underlined credit on the table sheet. Review week 25 from the day 121 card if present. Otherwise give the meanings aloud.
++Return day 123's assessment privately for presentation groups 4 to 6 and the other saved work. Continue day 120's concern for a new listener. Reopen day 78 and day 113 research. Log missing actions by child and date. If a folder is missing, supply “Ice stores freshwater. 06, ice row.” Show the opening table. Check each underlined credit on the table sheet. Review week 25 from the day 121 card if present. Otherwise give the meanings aloud.
+ 
+ Send the note. Preview drought, a stretch of unusually dry weather, farm uncertainty and distinct tribal rights. A watershed sends water toward one shared outlet. A reservoir holds water for later use. Say the terms and connect each to supply. Keep discussion on sources.
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-2/d135.md b/courses/english-language-arts-grade-5/u04-2/d135.md
+index f4efb3d15..07ba6dddd 100644
+--- a/courses/english-language-arts-grade-5/u04-2/d135.md
++++ b/courses/english-language-arts-grade-5/u04-2/d135.md
+@@ -14,7 +14,7 @@ leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/englis
+ 
+ ### Before class
+ 
+-Prepare five pupils per station and a private checklist. Keep the private section 4.2 item key and passage release record. Seal punctuation. Screen all word forms against prior encounters. Separate word and sentence. Prepare six sound-isolated local stations, coded files and headphones. Only teacher and speaker hear playback.
++Keep keys and release records private. Seal punctuation. Screen word forms for prior encounters. Separate word and sentence. Prepare six isolated local stations with headphones, codes and private checklists, five pupils each. Restrict playback to teacher and speaker.
+ 
+ ### The day
+ 
+@@ -28,7 +28,7 @@ At six stations record five private readers each. Allow 30 seconds plus ten to s
+ 
+ #### 20 min. On your own: Choice reading
+ 
+-Choose released 06 or 07. Review the reading log. Give ten minutes to the fluency group from Skills misses, three to separate one-minute first reads from unseen Recording a Quiet Plot lines and seven to conferences, including one minute returning s04-X134a and s04-X134b privately. Date gaps.
++Choose released 06 or 07. Review the reading log. Give ten minutes to the fluency group, three to individual one-minute first reads on unseen Recording a Quiet Plot lines and seven to conferences. Privately return s04-X134a spelling and s04-X134b meaning cues in one conference minute. Date gaps.
+ 
+ #### 10 min. On your own: Punctuation
+ 
+@@ -36,7 +36,7 @@ Open the sealed student page. Collect the series after four minutes and the othe
+ 
+ #### 30 min. Rotation: Recording
+ 
+-Allow five minutes for setup. Run five four-minute turns per station including switches. Ask [[s04-A135B]] before [[s04-A135A]]. Record both versions, familiar first. Save by date and code. Waiting pupils review released sources quietly. Verify files for five minutes. Hear a failed station’s five speakers live in parallel with working stations. Date pending recordings for day 136 completion. For a full outage, hear five live and book the rest privately.
++Allow five minutes for setup. Run five four-minute turns per station including switches. Ask [[s04-A135B]] then [[s04-A135A]]. Record both, familiar first. Save by date and code. Others review sources. Verify files for five minutes. Hear one failed station live. Date separate four-minute first recordings for every missing pair of deliveries. A full outage needs five waves across six restored stations, twenty minutes.
+ 
+ #### 15 min. On your own: Response
+ 
+@@ -44,7 +44,7 @@ Allow five minutes for a private checklist. Return s04-X134 and editing cues for
+ 
+ ### Other rooms
+ 
+-Use private live turns with annotated scripts. Book outstanding audio on day 136.
++Keep live notes. Reserve day 136 for retakes.
+ 
+ ### At home
+ 
+@@ -66,7 +66,7 @@ Allow private delivery and accessible print.
+ 
+ ### Tomorrow
+ 
+-After class allow four minutes each, 120 minutes for thirty. Hear all clips, check conventions and write cues. Verify corrected s04-A129A and s04-A129B once, 0 to 2 each. Return today’s four unscored components on day 136 for independent correction and full retakes before day 140 verification.
++Before 136 budget 300 minutes for thirty pupils, three per written response and two per delivery, two of each. Add 120 minutes for word takes, spelling and cues. Return all four unscored for correction. Verify on 140. Separately allow 180 minutes to verify both corrected day 129 responses once, 0 to 2 each.
+ 
+ ### Credit
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-2/teacher-key.md b/courses/english-language-arts-grade-5/u04-2/teacher-key.md
+index b75fd547f..6a413d911 100644
+--- a/courses/english-language-arts-grade-5/u04-2/teacher-key.md
++++ b/courses/english-language-arts-grade-5/u04-2/teacher-key.md
+@@ -93,7 +93,7 @@ Yes, Maya, we can help. No, we should not rinse the bucket here. It drains to th
+ 
+ ## Private cumulative word turns
+ 
+-On 135 use redistribution (ree-dis-truh-BYOO-shun). Reserve miscalculation (mis-kal-kyuh-LAY-shun) for an unseen alternate. After an ending cue on a different word, use overproduction (oh-ver-pruh-DUK-shun). Hear each word alone, then in context. Accept regional variants preserving the syllables. Compare spelling with the covered form. Leave prior exposure or a missing turn pending.
++On 135 use redistribution (ree-dis-truh-BYOO-shun). Reserve overreaction (oh-ver-ree-AK-shun) for an unseen alternate. After an ending cue on a different word, use overproduction (oh-ver-pruh-DUK-shun). Hear each word alone, then in context. Accept regional variants preserving the syllables. Compare spelling with the covered form. Leave prior exposure or a missing turn pending.
+ 
+ ## Skills 130
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-2/word-check-forms.md b/courses/english-language-arts-grade-5/u04-2/word-check-forms.md
+index beaa79f9d..7b61fde01 100644
+--- a/courses/english-language-arts-grade-5/u04-2/word-check-forms.md
++++ b/courses/english-language-arts-grade-5/u04-2/word-check-forms.md
+@@ -21,11 +21,11 @@ The redistribution of tickets gave each group a share.
+ 
+ ## Alternate
+ 
+-miscalculation
++overreaction
+ 
+ ---
+ 
+-A miscalculation left our team one chair short.
++His overreaction surprised the rest of the team.
+ 
+ ## Retry
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-3/d136.md b/courses/english-language-arts-grade-5/u04-3/d136.md
+index aa569cd4f..45bbdb98f 100644
+--- a/courses/english-language-arts-grade-5/u04-3/d136.md
++++ b/courses/english-language-arts-grade-5/u04-3/d136.md
+@@ -39,7 +39,7 @@ Show: mark the page. Check every mark for Jo’s action. If children mark only a
+ 
+ #### 10 min. On your own: Recording completion
+ 
+-Run full announcement retakes at six stations, five turns of up to 90 seconds including switches. Save within each turn. Use the remaining time for private booking. Keep original, cue and revision together. Everyone spends at least three minutes choosing and rereading released farm prose during this part. Start a different character response while waiting.
++Reserve this block for corrections to recorded work. Schedule missing first recordings separately in four-minute slots. Run full announcement retakes at six stations, five turns of up to 90 seconds including switches. Save within each turn. Use the remaining time for private booking. Keep original, cue and revision together. Everyone spends at least three minutes choosing and rereading released farm prose during this part. Start a different character response while waiting.
+ 
+ #### 16 min. On your own: Story map
+ 
+@@ -67,7 +67,7 @@ Show: boards, then say together. Check every stress mark. Reblend misses and mod
+ 
+ #### 17 min. On your own: Choice reading and Words
+ 
+-Screen cumulative word forms for prior encounters. Minutes 1 to 5, give absentees unseen miscalculation alone, then its sentence at six stations. Allow five turns each at 30 seconds plus ten to switch. Close print and dictate on the dictation slip. Cue a missed ending with irrigation. Minutes 6 to 10, repeat with unused overproduction. Keep familiar forms pending. Listen privately after class and give written feedback.
++Screen cumulative word forms for prior encounters. Minutes 1 to 5, give absentees unseen overreaction alone, then its sentence at six stations. Allow five turns each at 30 seconds plus ten to switch. Close print and dictate on the dictation slip. Cue a missed ending with irrigation. Minutes 6 to 10, repeat with unused overproduction. Keep familiar forms pending. Listen privately after class and give written feedback.
+ 
+ Minutes 11 to 13, the next six prose readers record a short released map passage simultaneously. Save a first reading, written partner cue on phrasing, second take and meaning. Minutes 14 to 16, hear three others for one minute each on individually unseen lines of Recording a Quiet Plot. Date a conference cue. While waiting, review the reading log. File in minute 17. Enter date, title, purpose, detail and meaning from the earlier choice.
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-3/d137.md b/courses/english-language-arts-grade-5/u04-3/d137.md
+index eb55496c0..3a1cac889 100644
+--- a/courses/english-language-arts-grade-5/u04-3/d137.md
++++ b/courses/english-language-arts-grade-5/u04-3/d137.md
+@@ -9,7 +9,7 @@ exit: half
+ materials: Per room: unit record sheet, passage release record, private recording roster, private section 4.3 item key. Per student: text and image notes, exit response sheet 137, farm released 136, farm exit 136, farm released 137, river pictures 1 3, river picture 4, successive prose recordings, Unit 4 word study response box. Supply pencils, paper, folders, boards and released readings. Use six local recording stations with headphones, private feedback cards and accessible art.
+ print: Use exit response sheet 137 as the sole half slip, enlarged within the half sheet. Suppress the duplicate generated ticket. Separate the Exit box strips. One student page each. Issue or reuse one of each listed copy. Per room: unit record sheet, passage release record, private recording roster, private section 4.3 item key. Per student: text and image notes, exit response sheet 137, farm released 136, farm exit 136, farm released 137, river pictures 1 3, river picture 4, successive prose recordings, Unit 4 word study response box.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 2, lesson 2, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-3.md; courses/english-language-arts-grade-5/u04-3/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/passage-release-record.md; courses/english-language-arts-grade-5/u04-2/recording-roster.md; courses/english-language-arts-grade-5/u04-3/text-image-note.md; courses/english-language-arts-grade-5/u04-3/exit-137.md; courses/english-language-arts-grade-5/u04-3/teacher-key.md; courses/english-language-arts-grade-5/u04-3/farm-released-136.md; courses/english-language-arts-grade-5/u04-3/farm-exit-136.md; courses/english-language-arts-grade-5/u04-3/farm-released-137.md; courses/english-language-arts-grade-5/u04-3/river-pictures-1-3.md; courses/english-language-arts-grade-5/u04-3/river-picture-4.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-3.md; courses/english-language-arts-grade-5/u04-3/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/passage-release-record.md; courses/english-language-arts-grade-5/u04-2/recording-roster.md; courses/english-language-arts-grade-5/u04-3/text-image-note.md; courses/english-language-arts-grade-5/u04-3/exit-137.md; courses/english-language-arts-grade-5/u04-3/teacher-key.md; courses/english-language-arts-grade-5/u04-3/farm-released-136.md; courses/english-language-arts-grade-5/u04-3/farm-exit-136.md; courses/english-language-arts-grade-5/u04-3/farm-released-137.md; courses/english-language-arts-grade-5/u04-3/river-pictures-1-3.md; courses/english-language-arts-grade-5/u04-3/river-picture-4.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md; courses/english-language-arts-grade-5/texts/g5-u4-03.md
+ ---
+ # Day 137: What the pencil shows
+ 
+@@ -17,7 +17,7 @@ leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/englis
+ 
+ ### Before class
+ 
+-Keep the private section 4.3 item key with you. Check the passage release record. Insert yesterday’s leaf passage at the break in farm released 137. Hold Jo’s greeting, the fall and spring ending and the later illustrated companion. Hide all of page four, even thumbnails. Pair privately across reading levels. Assign six new prose readers, each with a partner at a separate screened station. Explain local storage.
++Keep the private section 4.3 item key with you. Match the picture leaves to Along One River and check the release record. Insert yesterday’s leaf passage at the break in farm released 137. Hold Jo’s greeting, the fall and spring ending and the later illustrated companion. Hide all of page four, even thumbnails. Pair privately across reading levels. Assign six new prose readers, each with a partner at a separate screened station. Explain local storage.
+ 
+ ### The day
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-3/d138.md b/courses/english-language-arts-grade-5/u04-3/d138.md
+index 537cdd109..022793859 100644
+--- a/courses/english-language-arts-grade-5/u04-3/d138.md
++++ b/courses/english-language-arts-grade-5/u04-3/d138.md
+@@ -9,7 +9,7 @@ exit: half
+ materials: Per room: unit record sheet, passage release record, private recording roster, private section 4.3 item key. Per group: ranch sequence strips. Per student: farm released 136, farm released 137, river pictures 1 3, ranch released 138, rivers opening, rivers complete, successive prose recordings, Unit 4 word study response box. Supply pencils, paper, folders, boards and released readings. Prepare six local recording stations with headphones and feedback cards.
+ print: Print one half slip per pupil. Separate both Exit box strips before class. One student page each. Issue or reuse one of each listed copy. Per room: unit record sheet, passage release record, private recording roster, private section 4.3 item key. Per group: ranch sequence strips. Per student: farm released 136, farm released 137, river pictures 1 3, ranch released 138, rivers opening, rivers complete, successive prose recordings, Unit 4 word study response box.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 2, lesson 3, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-3.md; courses/english-language-arts-grade-5/u04-3/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/passage-release-record.md; courses/english-language-arts-grade-5/u04-2/recording-roster.md; courses/english-language-arts-grade-5/u04-3/sequence-strips.md; courses/english-language-arts-grade-5/u04-3/teacher-key.md; courses/english-language-arts-grade-5/u04-3/farm-released-136.md; courses/english-language-arts-grade-5/u04-3/farm-released-137.md; courses/english-language-arts-grade-5/u04-3/river-pictures-1-3.md; courses/english-language-arts-grade-5/u04-3/ranch-released-138.md; courses/english-language-arts-grade-5/u04-3/rivers-opening.md; courses/english-language-arts-grade-5/u04-3/rivers-complete.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-3.md; courses/english-language-arts-grade-5/u04-3/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/passage-release-record.md; courses/english-language-arts-grade-5/u04-2/recording-roster.md; courses/english-language-arts-grade-5/u04-3/sequence-strips.md; courses/english-language-arts-grade-5/u04-3/teacher-key.md; courses/english-language-arts-grade-5/u04-3/farm-released-136.md; courses/english-language-arts-grade-5/u04-3/farm-released-137.md; courses/english-language-arts-grade-5/u04-3/river-pictures-1-3.md; courses/english-language-arts-grade-5/u04-3/ranch-released-138.md; courses/english-language-arts-grade-5/u04-3/rivers-opening.md; courses/english-language-arts-grade-5/u04-3/rivers-complete.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md; courses/english-language-arts-grade-5/texts/g5-u4-04.md
+ ---
+ # Day 138: What the stones remember
+ 
+@@ -17,7 +17,7 @@ leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/englis
+ 
+ ### Before class
+ 
+-Keep the private section 4.3 item key with you. Follow the passage release record for every format. Cut and shuffle ranch sequence strips. Seal the trailer ending and the complete June 1921 poem. Keep the opening separate. Preview threatened cattle, possible separation and historical racial language. Offer a private alternative. Assign the final six prose readers and partners privately. Keep coded files local.
++Keep the private section 4.3 item key with you. Follow the passage release record for every format. Cut and shuffle ranch sequence strips. Seal the trailer ending and the complete June 1921 poem. Check the opening against the June edition. Keep it separate. Preview threatened cattle, possible separation and historical racial language. Offer a private alternative. Assign the final six prose readers and partners privately. Keep coded files local.
+ 
+ ### The day
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-4/d140.md b/courses/english-language-arts-grade-5/u04-4/d140.md
+index 773e78090..43f1bfca5 100644
+--- a/courses/english-language-arts-grade-5/u04-4/d140.md
++++ b/courses/english-language-arts-grade-5/u04-4/d140.md
+@@ -53,7 +53,7 @@ Perform live. If materials are missing, use anchor practice and leave evidence p
+ **Skip.** Leave recording makeups out.
+ 
+ - **35 min. Assessment.** Give the story alone, then the picture. Your child completes the four parts in order without help. Collect both sheets and the page before performing.
+-- **10 min. Response.** Use the checklist and a released picture.
++- **5 min. Response.** Use the checklist and a released picture.
+   **Say.** “Which part could you point to?” Expect a visible detail.
+ 
+ ### Shorter or longer
+diff --git a/courses/english-language-arts-grade-5/u04-4/d143.md b/courses/english-language-arts-grade-5/u04-4/d143.md
+index 68163afe1..947d09e4f 100644
+--- a/courses/english-language-arts-grade-5/u04-4/d143.md
++++ b/courses/english-language-arts-grade-5/u04-4/d143.md
+@@ -9,7 +9,7 @@ exit: half
+ materials: Per room: unit record sheet, passage release record, poem performances and images, private section 4.4 item key. Per group: discussion moves chart. Per student: narrator and scene notes, three forms comparison card, farm released 136, farm exit 136, farm released 137, ranch released 138, ranch released 139, rain poem openings, rain poem endings, farm coda, ranch coda, farm greeting, voices exit, pump opening, Unit 4 word study response box. Supply pencils, paper, folders, boards and released readings. Set out ten group envelopes and private feedback cards.
+ print: Print one half slip each. Separate the Exit box strips. Use the complete poems only after collection. One student page each. Issue or reuse one of each listed copy. Per room: unit record sheet, passage release record, poem performances and images, private section 4.4 item key. Per group: discussion moves chart. Per student: narrator and scene notes, three forms comparison card, farm released 136, farm exit 136, farm released 137, ranch released 138, ranch released 139, rain poem openings, rain poem endings, farm coda, ranch coda, farm greeting, voices exit, pump opening, Unit 4 word study response box.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 2, lesson 8, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-4.md; courses/english-language-arts-grade-5/u04-4/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/passage-release-record.md; courses/english-language-arts-grade-5/u04-2/discussion-card.md; courses/english-language-arts-grade-5/texts/g5-u4-05.md; courses/english-language-arts-grade-5/u04-4/scene-notes.md; courses/english-language-arts-grade-5/u04-4/three-forms-card.md; courses/english-language-arts-grade-5/u04-4/teacher-key.md; courses/english-language-arts-grade-5/u04-3/farm-released-136.md; courses/english-language-arts-grade-5/u04-3/farm-exit-136.md; courses/english-language-arts-grade-5/u04-3/farm-released-137.md; courses/english-language-arts-grade-5/u04-3/ranch-released-138.md; courses/english-language-arts-grade-5/u04-3/ranch-released-139.md; courses/english-language-arts-grade-5/u04-3/rain-poem-openings.md; courses/english-language-arts-grade-5/u04-3/rain-poem-endings.md; courses/english-language-arts-grade-5/u04-4/farm-coda.md; courses/english-language-arts-grade-5/u04-4/ranch-coda.md; courses/english-language-arts-grade-5/u04-4/farm-greeting.md; courses/english-language-arts-grade-5/u04-4/voices-exit.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-4.md; courses/english-language-arts-grade-5/u04-4/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/passage-release-record.md; courses/english-language-arts-grade-5/u04-2/discussion-card.md; courses/english-language-arts-grade-5/texts/g5-u4-05.md; courses/english-language-arts-grade-5/u04-4/scene-notes.md; courses/english-language-arts-grade-5/u04-4/three-forms-card.md; courses/english-language-arts-grade-5/u04-4/teacher-key.md; courses/english-language-arts-grade-5/u04-3/farm-released-136.md; courses/english-language-arts-grade-5/u04-3/farm-exit-136.md; courses/english-language-arts-grade-5/u04-3/farm-released-137.md; courses/english-language-arts-grade-5/u04-3/ranch-released-138.md; courses/english-language-arts-grade-5/u04-3/ranch-released-139.md; courses/english-language-arts-grade-5/u04-3/rain-poem-openings.md; courses/english-language-arts-grade-5/u04-3/rain-poem-endings.md; courses/english-language-arts-grade-5/u04-4/farm-coda.md; courses/english-language-arts-grade-5/u04-4/ranch-coda.md; courses/english-language-arts-grade-5/u04-4/farm-greeting.md; courses/english-language-arts-grade-5/u04-4/voices-exit.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u2-quiet-plot.md; courses/english-language-arts-grade-5/u04-4/pump-opening.md
+ ---
+ # Day 143: Who is listening at the pump?
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-4/d144.md b/courses/english-language-arts-grade-5/u04-4/d144.md
+index 598f4eeee..d06991dbf 100644
+--- a/courses/english-language-arts-grade-5/u04-4/d144.md
++++ b/courses/english-language-arts-grade-5/u04-4/d144.md
+@@ -57,7 +57,7 @@ Use individual print. Allow the paper to stay beside each reader. If C is missin
+ **Skip.** Leave earlier school records out.
+ 
+ - **35 min. Assessment.** Give both new stories, the poem and the play. Your child reads and answers all four parts alone. Use the separate sheet for quotations. Collect everything.
+-- **10 min. Response.** Let your child complete the checklist. Return to an earlier scene.
++- **5 min. Response.** Let your child complete the checklist. Return to an earlier scene.
+   **Say.** “Whose thought can you point to at the shed?” Expect Eli’s doubt.
+ 
+ ### Shorter or longer
+diff --git a/courses/english-language-arts-grade-5/u04-5/d146.md b/courses/english-language-arts-grade-5/u04-5/d146.md
+index 8f481756a..7c2dea93d 100644
+--- a/courses/english-language-arts-grade-5/u04-5/d146.md
++++ b/courses/english-language-arts-grade-5/u04-5/d146.md
+@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
+ materials: Per room: unit record sheet, locator and device log, section release and private turn log, six research devices. Per student: research source chart, dictation slip, day 146 cold print excerpts, day 146 cold searchable excerpt, independent research response sheet. Provide paper, folders, pencils and released choices.
+ print: One student page each. Side 2 incorporates the independent research response sheet. Print once and hold separately until Setup. Load only the bounded search excerpt. Issue or reuse one copy each as listed. Per room: unit record sheet, locator and device log, section release and private turn log, six research devices. Per student: research source chart, dictation slip, day 146 cold print excerpts, day 146 cold searchable excerpt, independent research response sheet.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 3, lesson 2, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-5.md; courses/english-language-arts-grade-5/u04-5/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/source-chart.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses\english-language-arts-grade-5/u04-5/source-146-print.md; courses\english-language-arts-grade-5/u04-5/source-146-search.md; courses\english-language-arts-grade-5/u04-5/research-146-record.md; courses\english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses\english-language-arts-grade-5/texts/g5-u4-06.md; courses\english-language-arts-grade-5/texts/g5-u4-07.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-5.md; courses/english-language-arts-grade-5/u04-5/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/source-chart.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses/english-language-arts-grade-5/u04-5/source-146-print.md; courses/english-language-arts-grade-5/u04-5/source-146-search.md; courses/english-language-arts-grade-5/u04-5/research-146-record.md; courses/english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u4-07.md
+ ---
+ # Day 146: A route another reader can follow
+ 
+@@ -55,7 +55,7 @@ Use indexed paper. Date missing searches for day 147 Planning.
+ **Skip.** Omit group turns.
+ 
+ - **35 min. Assessment.** Give the cleared copies. Your child completes Side 2 alone. Collect it before talking. If unavailable, sort released notes instead.
+-- **10 min. Response.** Use the checklist. Point to one released note.
++- **5 min. Response.** Use the checklist. Point to one released note.
+   **Say.** “Can I find this again?” Expect a heading or matching search word.
+ 
+ ### Shorter or longer
+diff --git a/courses/english-language-arts-grade-5/u04-5/d147.md b/courses/english-language-arts-grade-5/u04-5/d147.md
+index 08abcac6f..9b8969ffa 100644
+--- a/courses/english-language-arts-grade-5/u04-5/d147.md
++++ b/courses/english-language-arts-grade-5/u04-5/d147.md
+@@ -23,7 +23,7 @@ Keep the private section 4.5 exit key with you. Check the section release and pr
+ 
+ #### 5 min. Warm-up: Return
+ 
+-Return day 146's assessment sheet, the independent research response sheet, checklist and written cue. Correct the route, missing aspect, paraphrase or list independently. Scan each marked change for s04-A146A through s04-A146C. File both versions for day 152. Keep substitute practice separate.
++Return day 146's assessment sheet, the independent research response sheet, checklist and written cue. Correct the route, missing aspect, paraphrase or list independently. Scan each marked change for s04-A146A through s04-A146C. File both versions for day 152. Keep substitute practice separate. If day 146 used practice, have each writer repair a locator or restate one released detail from 06 or 07. Date all three checks as pending for day 152. Keep the corrected practice apart.
+ 
+ #### 5 min. Together: Retrieval
+ 
+@@ -45,15 +45,15 @@ Form fifteen pairs. Give each reader 45 seconds to point out where a proposal so
+ 
+ #### 10 min. Exit ticket: X147
+ 
+-If registered and unseen, first issue the held stormwater reading, held pavement route diagram and day 147 opinion half slip together. Give a minute to read and nine for s04-X147 alone. Collect all openings and ordered reasons. Otherwise keep this pending and let children sort other released reason slips without a mark.
++Check Rain on a Paved Stretch and Where Rain Goes against the release log. If registered, linked to the item and unseen, first issue the held stormwater reading, held pavement route diagram and day 147 opinion half slip together. Give a minute to read and nine for s04-X147 alone. Collect all openings and ordered reasons. Otherwise keep this pending and let children sort other released reason slips without a mark.
+ 
+ #### 3 min. Warm-up: Grammar
+ 
+-Review sentence combining from two familiar prose statements. Find the board and waiting lines in 01 Part 2. Give [[s04-P147-1]] on boards. Check that every join preserves both the possibility and which plants wait. Check each board now. The corrected practice stays in the folder on a notebook sheet.
++Review sentence combining from two familiar prose statements. Find the board and waiting lines in 01 Part 2. Give [[s04-P147-1]] on boards. Check that every join preserves both the possibility and which plants wait. For a changed meaning underline if and would. Compare nearby and farther plants. Retry without a mark. Check each board now. The corrected practice stays in the folder on a notebook sheet.
+ 
+ #### 9 min. Together: Words
+ 
+-Review familiar parts. Mark letter sounds and syllables, then blend adaptation, calculation, observation, evaporation and discovery alone. Find the stress before the final syllable in observation. Read “Our observation led to a discovery. The calculation showed evaporation. The adaptation helped.”
++Review the ending of publication. Mark letter sounds and syllables, then blend adaptation, calculation, observation, evaporation and discovery alone. Find the stress before the final syllable in observation. Read “Our observation led to a discovery. The calculation showed evaporation. The adaptation helped.”
+ 
+ Show: boards, then say together. Check each split and restore a lost beat. Model again and rescan if half or fewer succeed. Read allocation in the 07 glossary. Use “The farmer planned irrigation” separately, keeping the later rule sentence closed. Confirm meaning after decoding. Cover print. Dictate observation and evaporation, then “We made an observation.” Add a third numbered notebook line.
+ 
+@@ -67,7 +67,7 @@ Spend two minutes marking a cause clause on the page. Use the remaining time to
+ 
+ #### 3 min. Exit ticket: Skills
+ 
+-Review two dictated spellings and a separate word division with meaning. Read [[s04-X147a]] aloud. Dictate publication and imagination on the numbered blanks. Collect every strip before uncovering reconsider. Collect every split and meaning. Accept both spellings in either order and a defensible division with equivalent meaning.
++Review two dictated spellings and a separate word division with meaning. Read [[s04-X147a]] aloud. Check word logs. Dictate ventilation and imagination on the numbered blanks. Collect every strip before uncovering reconsider. Collect every split and meaning. Accept both spellings in either order and a defensible division with equivalent meaning.
+ 
+ ### Other rooms
+ 
+@@ -94,7 +94,7 @@ Review evidence, the line or page that shows an idea is true. Keep bills private
+ 
+ ### Tomorrow
+ 
+-For thirty allow 180 seconds per Unit response and 30 per Skills pair, 105 minutes after class. Give everyone written cues. Mark first Unit responses met, partly or not yet. Return s04-X147 in day 148 Return before drafting support. Run parallel retries for eleven similar misses. Return s04-X147a and s04-X147b in Words for grouping.
++For thirty allow 180 seconds per Unit response and 30 per Skills pair, 105 minutes after class. Give everyone written cues. Mark only eligible Unit responses met, partly or not yet. In day 148 Return give back s04-X147 or, if pending, a practice cue before drafting support. Run parallel retries for eleven similar misses. Return s04-X147a and s04-X147b in Words for grouping.
+ 
+ ### Credit
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-6/d150.md b/courses/english-language-arts-grade-5/u04-6/d150.md
+index d3bde0067..cd27e8e4c 100644
+--- a/courses/english-language-arts-grade-5/u04-6/d150.md
++++ b/courses/english-language-arts-grade-5/u04-6/d150.md
+@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
+ materials: Per room: unit record sheet, locator and device log, section release and private turn log, section 4.6 opener, private section 4.6 check key. Per student: dictation slip, held community opinion choices, lined writing pages. Supply thirty writing devices or paper, pencils, folders, boards and released reading.
+ print: One student page each. Hold the student page with the choice packet until planning. Keep the earlier essay in a different folder. Issue or reuse one copy each as listed. Per room: unit record sheet, locator and device log, section release and private turn log, section 4.6 opener, private section 4.6 check key. Per student: dictation slip, held community opinion choices, lined writing pages.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 3, lesson 6, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses\english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses\english-language-arts-grade-5/u04-6/opener.md; courses\english-language-arts-grade-5/u04-6/source-150.md; courses\english-language-arts-grade-5/u04-6/teacher-key.md; courses\english-language-arts-grade-5/texts/g5-u4-06.md; courses\english-language-arts-grade-5/texts/g5-u4-07.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses/english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses/english-language-arts-grade-5/u04-6/source-150.md; courses/english-language-arts-grade-5/u04-6/teacher-key.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u4-07.md
+ ---
+ # Day 150: A new choice for the school
+ 
+@@ -52,7 +52,7 @@ With fewer devices use paper and schedule full private writing turns.
+ 
+ **Skip.** Omit the class file check.
+ 
+-- **45 min. Assessment.** Give the cleared choices and the two new passages. Have your child plan briefly and write the new essay alone. Without the choices use an earlier topic for practice.
++- **35 min. Assessment.** Give the cleared choices and both new passages. Allow five minutes to read and plan. Give thirty for a short independent essay with a source list. Without the choices use an earlier topic for practice.
+ - **5 min. Response.** Collect the draft. Write one suggestion for tomorrow.
+   **Say.** “Where will you keep your list?” Expect it beside the draft.
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-6/d151.md b/courses/english-language-arts-grade-5/u04-6/d151.md
+index 5d8338920..8f181733f 100644
+--- a/courses/english-language-arts-grade-5/u04-6/d151.md
++++ b/courses/english-language-arts-grade-5/u04-6/d151.md
+@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
+ materials: Per room: unit record sheet, locator and device log, section release and private turn log, private section 4.6 check key. Per student: dictation slip, sealed spelling and lookup sheet, lined writing pages, class dictionaries or entry pages. Supply writing devices for each writer or paper, folders, pencils, boards and day 150 drafts with their sources.
+ print: One student page each. Side 2 incorporates the sealed spelling and lookup sheet. Print separately, once only. Hold it with dictionaries until the last six minutes of Revision. Issue or reuse one copy each as listed. Per room: unit record sheet, locator and device log, section release and private turn log, private section 4.6 check key. Per student: dictation slip, sealed spelling and lookup sheet, lined writing pages, class dictionaries or entry pages.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 3, lesson 7, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses\english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses\english-language-arts-grade-5/u04-6/spelling-151.md; courses\english-language-arts-grade-5/u04-6/teacher-key.md; courses\english-language-arts-grade-5/texts/g5-u4-06.md; courses\english-language-arts-grade-5/texts/g5-u4-07.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses/english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses/english-language-arts-grade-5/u04-6/spelling-151.md; courses/english-language-arts-grade-5/u04-6/teacher-key.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u4-07.md
+ ---
+ # Day 151: A change your reader can follow
+ 
+@@ -56,7 +56,7 @@ Use paper when machines are scarce. Book a full private save and revision sittin
+ 
+ **Skip.** Leave out class reading turns.
+ 
+-- **40 min. Assessment.** Return your note and yesterday's sources. Your child revises alone. Give the spelling sheet and dictionary only for the final six minutes.
++- **35 min. Assessment.** Return your note and yesterday's sources. Your child revises alone. Give the spelling sheet and dictionary only for the final six minutes.
+ - **5 min. Response.** Collect both pieces. Put the first and changed versions together.
+   **Say.** “Where did you use my note?” Expect your child to point to a change in meaning or order.
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-6/d152.md b/courses/english-language-arts-grade-5/u04-6/d152.md
+index c50594628..40d79c355 100644
+--- a/courses/english-language-arts-grade-5/u04-6/d152.md
++++ b/courses/english-language-arts-grade-5/u04-6/d152.md
+@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
+ materials: Per room: unit record sheet, section release and private turn log, private section 4.6 check key. Per student: dictation slip, leaflet drafting and revision sheet, independent illustration response sheet, lined writing pages, held illustration companion, dated announcement drafts. Supply pencils, feedback cards, folders and writing devices or paper.
+ print: One student page each. Side 2 incorporates the independent illustration response sheet. Print separately once. Hold it with the picture. Supply individual leaflet frames and dated sources. Issue or reuse one copy each as listed. Per room: unit record sheet, section release and private turn log, private section 4.6 check key. Per student: dictation slip, leaflet drafting and revision sheet, independent illustration response sheet, lined writing pages, held illustration companion, dated announcement drafts.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 3, lesson 8, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses\english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses\english-language-arts-grade-5/u04-6/leaflet-152.md; courses\english-language-arts-grade-5/u04-6/visual-response-152.md; courses\english-language-arts-grade-5/u04-6/teacher-key.md; courses\english-language-arts-grade-5/texts/g5-u4-03.md; courses\english-language-arts-grade-5/texts/g5-u4-06.md; courses\english-language-arts-grade-5/texts/g5-u4-07.md; courses\english-language-arts-grade-5/u04-5/source-146-print.md; courses\english-language-arts-grade-5/u04-5/source-146-search.md; courses\english-language-arts-grade-5/u04-6/source-150.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses/english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses/english-language-arts-grade-5/u04-6/leaflet-152.md; courses/english-language-arts-grade-5/u04-6/visual-response-152.md; courses/english-language-arts-grade-5/u04-6/teacher-key.md; courses/english-language-arts-grade-5/texts/g5-u4-03.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u4-07.md; courses/english-language-arts-grade-5/u04-5/source-146-print.md; courses/english-language-arts-grade-5/u04-5/source-146-search.md; courses/english-language-arts-grade-5/u04-6/source-150.md
+ ---
+ # Day 152: A route for readers and a picture for a story
+ 
+@@ -52,7 +52,7 @@ Point to individual print copies. Save paper stages.
+ 
+ **Skip.** Omit the class rotation.
+ 
+-- **45 min. Assessment.** Allow 25 minutes for a short leaflet, your note and a change. Use released pages if needed. Give the new story and picture separately. Your child works alone before feedback.
++- **35 min. Assessment.** Allow twenty minutes for a short leaflet, your note and a change. Use released pages if needed. Give the new story and picture for fifteen minutes. Your child works alone before feedback.
+   **Say.** “What does your reader learn from the route?” Expect where the water goes.
+ - **5 min. Response.** Check for a picture detail and effect. Let your child revise alone.
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-6/d153.md b/courses/english-language-arts-grade-5/u04-6/d153.md
+index f93304adf..77e50e600 100644
+--- a/courses/english-language-arts-grade-5/u04-6/d153.md
++++ b/courses/english-language-arts-grade-5/u04-6/d153.md
+@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
+ materials: Per room: unit record sheet, locator and device log, section release and private turn log, private section 4.6 check key. Per student: dictation slip, leaflet drafting and revision sheet, independent illustration response sheet, cold literary companion, cold federal companion. Supply six managed devices, drafts, pencils, reading portfolios and folders.
+ print: One student page each. Separate Side 2 into four strips. Issue each at its turn. Print student passages only, stories together, verse with scene, federal passage separately. Issue or reuse one copy each as listed. Per room: unit record sheet, locator and device log, section release and private turn log, private section 4.6 check key. Per student: dictation slip, leaflet drafting and revision sheet, independent illustration response sheet, cold literary companion, cold federal companion.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 3, lesson 9, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses\english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses\english-language-arts-grade-5/u04-6/leaflet-152.md; courses\english-language-arts-grade-5/u04-6/visual-response-152.md; courses\english-language-arts-grade-5/u04-6/teacher-key.md; courses\english-language-arts-grade-5/texts/g5-u4-literary-153.md; courses\english-language-arts-grade-5/texts/g5-u4-federal-153.md; courses\english-language-arts-grade-5/texts/g5-u4-06.md; courses\english-language-arts-grade-5/texts/g5-u4-07.md; courses\english-language-arts-grade-5/texts/g5-u4-01.md; courses\english-language-arts-grade-5/texts/g5-u4-02.md; courses\english-language-arts-grade-5/texts/g5-u4-03.md; courses\english-language-arts-grade-5/texts/g5-u4-05.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-6.md; courses/english-language-arts-grade-5/u04-6/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-1/device-turn-log.md; courses/english-language-arts-grade-5/u04-2/dictation-slip.md; courses/english-language-arts-grade-5/u04-5/release-and-turn-log.md; courses/english-language-arts-grade-5/u04-6/leaflet-152.md; courses/english-language-arts-grade-5/u04-6/visual-response-152.md; courses/english-language-arts-grade-5/u04-6/teacher-key.md; courses/english-language-arts-grade-5/texts/g5-u4-literary-153.md; courses/english-language-arts-grade-5/texts/g5-u4-federal-153.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u4-07.md; courses/english-language-arts-grade-5/texts/g5-u4-01.md; courses/english-language-arts-grade-5/texts/g5-u4-02.md; courses/english-language-arts-grade-5/texts/g5-u4-03.md; courses/english-language-arts-grade-5/texts/g5-u4-05.md
+ ---
+ # Day 153: Publish for a reader, then read on your own
+ 
+@@ -50,7 +50,7 @@ Book missing file actions privately. Use paper meanwhile.
+ 
+ **Skip.** Leave out the rotation.
+ 
+-- **45 min. Assessment.** Spend twenty minutes revising and sharing privately. Leave a comment for your child to answer. Give the new readings one page at a time for independent work.
++- **35 min. Assessment.** Spend ten minutes revising and sharing privately. Leave a comment for your child to answer. Give the new readings one page at a time for independent work.
+   **Say.** “Which note changed your explanation?” Expect a note and its change.
+ - **5 min. Response.** Collect the reading work. Give back yesterday's picture note for one last look.
+ 
+diff --git a/courses/english-language-arts-grade-5/u04-7/d156.md b/courses/english-language-arts-grade-5/u04-7/d156.md
+index 65fc475ee..2c30a43c7 100644
+--- a/courses/english-language-arts-grade-5/u04-7/d156.md
++++ b/courses/english-language-arts-grade-5/u04-7/d156.md
+@@ -6,7 +6,7 @@ version: draft 1, not ready, not yet taught
+ materials: Per room: unit record sheet, private section 4.7 item key, private recording roster, pending private turn log, six local recording stations. Per student: day 156 practice source slip, writing folder index, panel feedback and retry sheet. Supply headsets, privacy screens, folders, pencils, boards, displays and released readings.
+ print: One student page each. Use source-slip-156 once after speaking. Keep feedback sheets separate. Supply individual visuals and one roster per panel. Issue or reuse one copy each as listed. Per room: unit record sheet, private section 4.7 item key, private recording roster, pending private turn log, six local recording stations. Per student: day 156 practice source slip, writing folder index, panel feedback and retry sheet.
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 4, unit 3, lesson 12, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+-leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-7.md; courses/english-language-arts-grade-5/u04-7/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses\english-language-arts-grade-5/u04-7/teacher-key.md; courses\english-language-arts-grade-5/u04-7/recording-roster.md; courses\english-language-arts-grade-5/u04-7/pending-turn-log.md; courses\english-language-arts-grade-5/u04-7/source-slip-156.md; courses\english-language-arts-grade-5/u04-7/writing-folder-index.md; courses\english-language-arts-grade-5/u04-7/panel-feedback-156.md; courses\english-language-arts-grade-5/texts/g5-u4-03.md; courses\english-language-arts-grade-5/texts/g5-u4-06.md; courses\english-language-arts-grade-5/texts/g5-u4-07.md; courses\english-language-arts-grade-5/texts/g5-u4-08.md
++leans_on: docs/courses/english-language-arts-grade-5/s04.md; docs/courses/english-language-arts-grade-5/u04-7.md; courses/english-language-arts-grade-5/u04-7/opener.md; courses/english-language-arts-grade-5/u04-1/record.md; courses/english-language-arts-grade-5/u04-7/teacher-key.md; courses/english-language-arts-grade-5/u04-7/recording-roster.md; courses/english-language-arts-grade-5/u04-7/pending-turn-log.md; courses/english-language-arts-grade-5/u04-7/source-slip-156.md; courses/english-language-arts-grade-5/u04-7/writing-folder-index.md; courses/english-language-arts-grade-5/u04-7/panel-feedback-156.md; courses/english-language-arts-grade-5/texts/g5-u4-03.md; courses/english-language-arts-grade-5/texts/g5-u4-06.md; courses/english-language-arts-grade-5/texts/g5-u4-07.md; courses/english-language-arts-grade-5/texts/g5-u4-08.md
+ ---
+ # Day 156: Help a listener follow the water
+ 
+@@ -52,7 +52,7 @@ Classmates can rehearse both roles. Book missing audiences or recordings private
+ 
+ - **35 min. Assessment.** Hear the report and reply. Use the planning sheet and visual. Allow time to prepare and try both versions. Give the source slip after speaking. Let your child answer alone.
+   **Say.** “What did that feature help me understand?” Expect a link to the main idea.
+-- **10 min. Response.** Return one note. Hear the changed phrase and read the reflection together.
++- **5 min. Response.** Return one note. Hear the changed phrase and read the reflection together.
+ 
+ ### Shorter or longer
+ 
+diff --git a/docs/courses/english-language-arts-grade-5/s01.md b/docs/courses/english-language-arts-grade-5/s01.md
+index 0f80a4312..09f0d752d 100644
+--- a/docs/courses/english-language-arts-grade-5/s01.md
++++ b/docs/courses/english-language-arts-grade-5/s01.md
+@@ -391,7 +391,7 @@ Print each row as a response card: its registered repair and fresh retry below b
+ 
+ | | The error or first idea | What it shows | Source | Fresh retry and key |
+ |---|---|---|---|---|
+-| A | A copied quotation changes the source's words. | Treating quotation as approximate. Repair: Compare each word with the source. | From memory, anticipated classroom error. | Copy exactly: "The pond froze overnight." Key: all five words and punctuation match. |
++| A | A copied quotation changes the source's words. | Treating quotation as approximate. Repair: Compare each word with the source. | From memory, anticipated classroom error. | Copy exactly: "The pond froze overnight." Key: match all four words. Check punctuation separately. |
+ | B | An inference is unwarranted by the text. | Treating a possibility as evidence. Repair: Link the claim to a specific detail. | From memory, anticipated classroom error. | "Nia tested the ice with a stick before stepping." Infer caution, citing tested before stepping; being fearless is unsupported. |
+ | C | A detail is presented as the entire main idea. | Confusing support with the larger message. Repair: Group details under an encompassing idea. | From memory, anticipated classroom error. | "Dry leaves catch sparks. Clearing leaves reduces fire risk." Main idea: clearing dry leaves helps prevent fires; sparks are support. |
+ | D | Only one of two main ideas is identified. | Stopping at the first organizing claim. Repair: Label two supported idea groups. | From memory, anticipated classroom error. | "Shade cools seedlings; mulch retains water. Fences block rabbits; nets block birds." Key: protect growth conditions and prevent animal damage, each supported. |
+diff --git a/docs/courses/english-language-arts-grade-5/s02.md b/docs/courses/english-language-arts-grade-5/s02.md
+index 971e0a6ee..336e4b7cc 100644
+--- a/docs/courses/english-language-arts-grade-5/s02.md
++++ b/docs/courses/english-language-arts-grade-5/s02.md
+@@ -477,8 +477,8 @@ We will read about El Yunque, research forest protection and write an evidence-b
+ | 51 | 51 | Application | Discuss why rainforest study matters and revise a supported explanation. | SL.5.1a; SL.5.1b; SL.5.1c; SL.5.1d; RI.5.3; RF.5.3a; L.5.6; W.5.10; SL.5.1; RF.5.3 | Read: g5-u2-01, g5-u2-02, g5-u2-03. Formal discussion; teacher observes preparation, roles, elaboration and conclusions. Base design: G5M2U1L10. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Week 11 word list: source; paraphrase; summarize; aspect; relevant; locate; digital; efficient. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. Hear one group in depth. Hear three other groups on 52 and the last two on 53 for a 45-second private sample per child. |
+ | 52 | 52 | Application | Investigate different ways people protect El Yunque using several sources. | RI.5.7; W.5.7; W.5.8; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4 | Read: g5-u2-01, g5-u2-02, g5-u2-03. Supervised search follows teacher-chosen source practice; 10-minute search-model bridge because social studies unit 10 starts school day 147. Base design: G5M2U1L11. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. If browsing is unavailable, provide identical titled print selections and record digital navigation pending. Open only the named official result during the model. |
+ | 53 | 53 | Check | Assess locating, paraphrasing and listing sources in forest research. | RI.5.7; W.5.7; W.5.8 | Read: g5-u2-packet-e for assessment; g5-u2-02 for the two federal selections. 35-minute independent research notebook on several aspects using print and digital sources; final 15 minutes prepare the assessed discussion from completed notes. One combined assessment with day 54, with written feedback after day 53, correction in day 54's preparation, and day 54's final 15 minutes the response. Base design: G5M2U1L12. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk; the assessment supplies the independent check; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. Ordinary word study, vocabulary, partner rereading and brief written work are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. Use registered cold packet E plus the named federal selections. If the managed view is unavailable, use identical print leaves and record digital navigation pending. |
+-| 54 | 54 | Check | Assess a research discussion and explain which protection idea the sources support. | SL.5.1a; SL.5.1b; SL.5.1c; SL.5.1d; W.5.7; W.5.8; RI.5.3; SL.5.1 | Read: g5-u2-packet-e and corrected notes for discussion; g5-u2-01 for partner rereading. 35-minute discussion, six recorded groups of five: each child uses prepared notes, carries a role, elaborates through a question/answer and gives a conclusion with sources. Final 15 minutes feedback and retry for the combined days 53 to 54 assessment; no action campaign. Base design: G5M2U1L13. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk; the assessment supplies the independent check; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. Ordinary word study, vocabulary, partner rereading and brief written work are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. Use six private group recordings or live observation of three groups here, with the remaining three groups reached live on 55. Score only after dated feedback and correction. |
+-| 55 | 55 | Understanding | Read the first adventure story and explain how its narrator shapes events. | RL.5.6; RL.5.10; L.5.3b; RF.5.3a; L.5.6; W.5.10; RF.5.3 | Read: g5-u2-05. Read first half of g5-u2-05; retrieve e4-narration-pov and unit 1 story-map; name varieties of English respectfully, not as errors. Base design: G5M2U2L1. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. If no recording is possible, finish three previously unheard discussion groups in Independent reading. Record only actual evidence and return written feedback before 56. |
++| 54 | 54 | Check | Assess a research discussion and explain which protection idea the sources support. | SL.5.1a; SL.5.1b; SL.5.1c; SL.5.1d; W.5.7; W.5.8; RI.5.3; SL.5.1 | Read: g5-u2-packet-e and corrected notes for discussion; g5-u2-01 for partner rereading. 35-minute discussion, six recorded groups of five: each child uses prepared notes, carries a role, elaborates through a question/answer and gives a conclusion with sources. Final 15 minutes feedback and retry for the combined days 53 to 54 assessment; no action campaign. Base design: G5M2U1L13. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk; the assessment supplies the independent check; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. Ordinary word study, vocabulary, partner rereading and brief written work are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. Use six private group recordings or live observation of all six groups before G. Start with a voiced proposal and direct each question to the preceding speaker. Score only after dated feedback and correction. |
++| 55 | 55 | Understanding | Read the first adventure story and explain how its narrator shapes events. | RL.5.6; RL.5.10; L.5.3b; RF.5.3a; L.5.6; W.5.10; RF.5.3 | Read: g5-u2-05. Read first half of g5-u2-05; retrieve e4-narration-pov and unit 1 story-map; name varieties of English respectfully, not as errors. Base design: G5M2U2L1. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek geo and related four- and five-syllable words; retrieve bio and struct. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. Without recordings, hear short repairs in Recording return and Independent reading. Record only actual evidence and return written feedback before 56. |
+ | 56 | 56 | Understanding | Finish the first story and interpret sensory and figurative language. | RL.5.4; RL.5.6; L.5.5a; L.5.5b; RF.5.3a; L.5.6; W.5.10; RF.5.3 | Read: g5-u2-05. Read second half of g5-u2-05; child is safe and found within the day; sensory detail connected to the scientist's evidence. Base design: G5M2U2L2. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek meter and therm in word families; retrieve graph and photo inside the longer combinations. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Week 12 word list: narrator; perspective; sensory; setting; genre; theme; contrast; similarly. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. |
+ | 57 | 57 | Understanding | Read the paired adventure and compare approaches to the shared theme. | RL.5.9; RL.5.6; L.5.3b; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4 | Read: g5-u2-06, g5-u2-05. Read all of g5-u2-06 in two in-school reading blocks within this day; retrieve e4-traditional-tales; compare theme, topic, events and language varieties in stories of one genre. Base design: G5M2U2L3. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek meter and therm in word families; retrieve graph and photo inside the longer combinations. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. |
+ | 58 | 58 | Check | Assess narrator influence and same-genre comparison on withheld passages. | RL.5.1; RL.5.4; RL.5.6; RL.5.9; L.5.3b | Read: g5-u2-pair-c for assessment; released g5-u2-05 and g5-u2-06 for practice. 35-minute comparison on two new complete companion adventures; final 15 minutes feedback and retry; initial language-variety comparison recorded for continued work in unit 4. Base design: G5M2U2L4. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach Greek meter and therm in word families; retrieve graph and photo inside the longer combinations. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk; the assessment supplies the independent check; words met before, during and after reading. Sensitivity: Puerto Rico, hurricane experience and a child briefly lost, preview with a different-reading route; child safe and found within the day. Ordinary word study, vocabulary, partner rereading and brief written work are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. Use registered cold pair C. A pupil can choose a quiet reading privately; record unmatched C evidence pending. Restore the masked image in 05 after collection. |
+diff --git a/docs/courses/english-language-arts-grade-5/s03.md b/docs/courses/english-language-arts-grade-5/s03.md
+index 2a4d640d1..6d360c292 100644
+--- a/docs/courses/english-language-arts-grade-5/s03.md
++++ b/docs/courses/english-language-arts-grade-5/s03.md
+@@ -436,7 +436,7 @@ We will read athletes' lives, compare accounts and explain leadership with evide
+ | 108 | 108 | Check | Assess an independent opinion essay using several sources. | W.5.1a; W.5.1b; W.5.1c; W.5.1d; RI.5.9; W.5.4; W.5.9b; W.5.1 | Read: g5-u3-01, g5-u3-02, g5-u3-03, g5-u3-04. 35-minute independent second reason and conclusion with complete essay considered; response follows on day 109 within the base peer-critique slot. Base design: G5M3U2L13. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Mix unstressed vowels and suffix changes in opinion vocabulary; compare plausible spellings with a reference. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+ | 109 | 109 | Application | Use peer critique to strengthen clause links and logical reason order. | W.5.1b; W.5.1c; W.5.5; L.5.2b; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4 | Read: g5-u3-01, g5-u3-02, g5-u3-03, g5-u3-04. 15-minute targeted response to day 108 plus 30-minute critique and rewrite; this is the assessment's response time. Base design: G5M3U2L14. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Mix unstressed vowels and suffix changes in opinion vocabulary; compare plausible spellings with a reference. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+ | 110 | 110 | Check | Assess independent opinion revision for precise links and supported reasons. | W.5.1a; W.5.1b; W.5.1c; W.5.1d; W.5.5; W.5.1 | Read: g5-u3-01, g5-u3-02, g5-u3-03, g5-u3-04. 30-minute revision; final 20 minutes feedback and retry; save essay and process record for the closing assessment. Base design: G5M3U2L15. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Mix unstressed vowels and suffix changes in opinion vocabulary; compare plausible spellings with a reference. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+-| 111 | 111 | Understanding | Read Jim Abbott's biography and gather source-based leadership notes. | W.5.7; W.5.8; RI.5.9; RF.5.3a; L.5.6; W.5.10; RF.5.3; W.5.1; W.5.5 | Read: g5-u3-05. Read Jim Abbott text in full; facts and the athlete's own terms for disability; no imitation or disability simulation. Base design: G5M3U3L1. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach multi- and related word combinations; retrieve geo, bio and graph. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Week 23 word list: biography; integrate; paraphrase; disability; leadership; achievement; comparison; similarly. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
++| 111 | 111 | Understanding | Read Jim Abbott's biography and gather source-based leadership notes. | W.5.7; W.5.8; RI.5.9; RF.5.3a; L.5.6; W.5.10; RF.5.3; W.5.1; W.5.5 | Read: g5-u3-05. Return to 01 lines 452 and 456 for the false cause. Read the released Abbott selections, keeping the scheduled holds for 114 and 115. Review facts and the athlete's own terms for disability; no imitation or disability simulation. Base design: G5M3U3L1. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach multi- and related word combinations; retrieve geo, bio and graph. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Week 23 word list: biography; integrate; paraphrase; disability; leadership; achievement; comparison; similarly. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+ | 112 | 112 | Application | Research Roberto Clemente and Wilma Rudolph using the short biographies. | W.5.7; W.5.8; RI.5.9; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4 | Read: g5-u3-05. Read Clemente and Rudolph texts in full; sort paraphrases by leadership aspect and retain source lines. Base design: G5M3U3L2. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach multi- and related word combinations; retrieve geo, bio and graph. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+ | 113 | 113 | Application | Compare several athletes and select a focus for an informative essay. | RI.5.9; W.5.7; W.5.8; RF.5.3a; L.5.6; W.5.10; RF.5.3 | Read: g5-u3-01, g5-u3-05. Use Robinson plus at least two short biographies; integrate several texts even when the essay compares two athletes. Base design: G5M3U3L3. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach multi- and related word combinations; retrieve geo, bio and graph. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+ | 114 | 114 | Application | Plan a focused informative comparison with evidence from several texts. | W.5.2a; W.5.2b; RI.5.9; L.5.1e; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4 | Read: g5-u3-01, g5-u3-05. Return to the unit 1 essay model; correlative conjunctions clarify similarities and differences. Base design: G5M3U3L4. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Teach multi- and related word combinations; retrieve geo, bio and graph. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+@@ -444,7 +444,7 @@ We will read athletes' lives, compare accounts and explain leadership with evide
+ | 116 | 116 | Check | Assess comparing leaders through an informative essay, first part. | W.5.2a; W.5.2b; W.5.2c; W.5.2d; W.5.2e; RI.5.9; RI.5.3; W.5.2 | Read: g5-u3-01, g5-u3-05. 40-minute independent comparison; multi-day source assessment kept as two days, not merged. Base design: G5M3U3L6. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Decode and spell longer presentation words using the cumulative routine, including stress-shifting suffixes. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Week 24 word list: multimedia; display; pace; context; formal; audience; purpose; specifically. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+ | 117 | 117 | Check | Complete the informative comparison and act on assessment feedback. | W.5.2a; W.5.2b; W.5.2c; W.5.2d; W.5.2e; RI.5.9; W.5.5; W.5.2 | Read: g5-u3-01, g5-u3-05. Final 20 minutes feedback and retry for days 116 and 117; retain source chart as evidence of integration. Base design: G5M3U3L7. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Decode and spell longer presentation words using the cumulative routine, including stress-shifting suffixes. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+ | 118 | 118 | Check | Plan a multimedia presentation and verify accounts and spoken arguments. | RI.5.6; RI.5.8; SL.5.3 | Read: g5-u3-01, g5-u3-02, g5-u3-03, g5-u3-04, g5-u3-05. Retrieve e4-presenting and e4-formal-informal within presentation planning; 25-minute independent verification: 15 minutes comparing printed accounts/support and ten minutes hearing an argument and summarizing its points with reasons/evidence; 30-minute presentation plan; use earlier opinion and comparison portfolios for closing verification on day 122. Base design: G5M3U3L8. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Decode and spell longer presentation words using the cumulative routine, including stress-shifting suffixes. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Presentation planning is preparation, not scored speaking evidence; SL.5.4 to 6 are assessed on days 121 and 123. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+-| 119 | 119 | Understanding | Create purposeful visual displays for the athlete presentation. | SL.5.4; SL.5.5; W.5.6; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4; W.5.4 | Read: g5-u3-01, g5-u3-05. Use a diagram, image or sound only when it strengthens a main idea; teacher-managed files and no student accounts. Base design: G5M3U3L9. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Decode and spell longer presentation words using the cumulative routine, including stress-shifting suffixes. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
++| 119 | 119 | Understanding | Create purposeful visual displays for the athlete presentation. | SL.5.4; SL.5.5; SL.5.6; W.5.6; RF.5.3a; L.5.6; W.5.10; RF.5.4a; RF.5.4b; RF.5.4c; RF.5.3; RF.5.4; W.5.4 | Read: g5-u3-01, g5-u3-05. Use a diagram, image or sound only when it strengthens a main idea; teacher-managed files and no student accounts. Practice adapting the same finding for a teammate and a visiting panel. Base design: G5M3U3L9. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Decode and spell longer presentation words using the cumulative routine, including stress-shifting suffixes. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+ | 120 | 120 | Application | Rehearse the presentation and adapt speech from group to class context. | SL.5.4; SL.5.5; SL.5.6; SL.5.1a; SL.5.1b; SL.5.1c; SL.5.1d; RF.5.3a; L.5.6; W.5.10; SL.5.1; RF.5.3 | Read: g5-u3-01, g5-u3-05. Formal source-based critique; assessable rehearsal shows conversational and formal versions with clear pace and logical sequence. Base design: G5M3U3L10. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Decode and spell longer presentation words using the cumulative routine, including stress-shifting suffixes. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Cumulative word check uses 5 of the 10 word-study minutes: unfamiliar words in isolation and context, spelling, then same-week regroup and retry. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. |
+ | 121 | 121 | Check | Assess multimedia presentations in small groups with individual speaking evidence. | SL.5.4; SL.5.5; SL.5.6; RI.5.9 | Read: g5-u3-01, g5-u3-05. Five-minute group presentations with each child speaking and explaining one media choice; teacher hears half the groups, remaining groups on day 123. Base design: G5M3U3L11. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Transfer geo and struct plus known syllable types to water-domain words; vocabulary meaning follows accurate reading. 20 minutes independent reading with log and teacher conferences; new required anchor reading stays in school. Week 25 word list: watershed; drought; reservoir; usable; freshwater; resource; distribution; evidence. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+ | 122 | 122 | Check | Create the final leadership display and verify opinion and integration evidence. | W.5.1a; W.5.1b; W.5.1c; W.5.1d; RI.5.9; SL.5.5; W.5.1 | Read: g5-u3-01, g5-u3-02, g5-u3-03, g5-u3-04, g5-u3-05. 25-minute individual portfolio verification of opinion organization, ordered facts, clause links, conclusion and several-source integration; 30-minute display creation, no new full essay. Base design: G5M3U3L12. Skills block: 10 minutes explicit long-word reading and spelling, isolated words then sentences and anchor passages; Transfer geo and struct plus known syllable types to water-domain words; vocabulary meaning follows accurate reading. 5 minutes grammar retrieval on an anchor sentence and 15 minutes partner rereading with feedback on accuracy, understanding, pace, expression and self-correction after decoding. Daily partner talk and a written exit ticket on the day's text; words met before, during and after reading. Sensitivity: racism, segregation and disability, preview accounts; no slurs displayed or read aloud, no role play or imitation; athletes' own identity terms. Ordinary word study, vocabulary, partner rereading and exit writing are practice, not additional assessment samples; use the scope and sequence evidence key only for listed codes. Each child writes how one completed display feature strengthens the presentation main idea for SL.5.5; no new spoken-performance claim. Evidence key: ask every part of each listed code through its named task or explicitly identified saved record; parent codes add no unsampled parts. |
+diff --git a/docs/courses/english-language-arts-grade-5/s04.md b/docs/courses/english-language-arts-grade-5/s04.md
+index 784cc8e7a..f266af608 100644
+--- a/docs/courses/english-language-arts-grade-5/s04.md
++++ b/docs/courses/english-language-arts-grade-5/s04.md
+@@ -195,7 +195,7 @@ Written feedback has two sources for every row: the child's checklist against th
+ | Components | Made | Written feedback and revision | Scored |
+ |---|---|---|---|
+ | 129a and b | 129 | Checklist in day 129's response block, teacher note after class; revise in day 130's first five minutes. | 135 |
+-| 135a to d | 135 | Checklist in day 135's response block, teacher note after class; re-record or re-edit in day 136's first five minutes. | 140 |
++| 135a to d | 135 | Checklist in day 135's response block, teacher note after class; edit or repair a short clip in the first five minutes of 136. Use ten minutes of Recording completion for retakes. Book missing first recordings separately, four minutes per pupil. | 140 |
+ | 140a to d | 140 | Checklist in day 140's response block, teacher note after class; revise within day 141's response block. | 141 |
+ | 141a to f | 141 | Checklist in day 141's response block, teacher note after class; revise analysis or rereading in day 142's first five minutes, reusing the corrected prose entry. | 144 |
+ | 144a to d | 144 | Checklist in day 144's response block, teacher note after class; revise in day 145's first five minutes. | 146 |
+diff --git a/docs/courses/english-language-arts-grade-5/u01-2.md b/docs/courses/english-language-arts-grade-5/u01-2.md
+index 0d5031a87..753437300 100644
+--- a/docs/courses/english-language-arts-grade-5/u01-2.md
++++ b/docs/courses/english-language-arts-grade-5/u01-2.md
+@@ -56,7 +56,7 @@ Print the official Article 13 and filed explainer side by side on day 9. Each sp
+ 
+ Use “Quote a right in Article 1. Explain how its closing appeal fits the crew’s response.” Require an exact right and a justified link to the appeal. Print the closed Green Beans and Cucumbers passages for 12A to D with the final appeal of Article 1 for 12B. Supply “All human beings are born free and equal in dignity and rights.” Pair it with the closing appeal, keeping the reason clause masked. Release the matching final gloss after collection. For 12E add the child's revised day 11 note. Children can revisit all eight released packets.
+ 
+-- Shape: 12A1 identifies and quotes the requested record change. Do not model this request.
++- Shape: 12A1 explains the difficulty tracking job changes and quotes the requested change. Do not model this request.
+ - Shape: 12A2 infers a future change from Mom's words. Do not predict her decision during rehearsal.
+ - Shape: 12E1 draws explicitly on preparation. Leave question and quotation selection to the speaker.
+ - Shape: 12E2 carries a role under the agreed turn rule. No scripted turns on cards.
+@@ -214,9 +214,9 @@ Check. “I can use prepared evidence and show what a discussion adds.” Tools:
+ - **7 min. Partners: Partner rereading.** Three short reads each. Familiar practice leaves.
+ - **6 min. On your own: Familiar reading.** Read a released paragraph independently. Underline a useful phrase.
+ - **2 min. Exit ticket: Reading log.** Write an unscored line for a reader who missed the passage. No additional assessment.
+-- **10 min. Set-up.** Review agreed logistics and distribute closed excerpts. Students retrieve day 11 notes with feedback and revise one tag. Assign evidence-finder, questioner or summarizer.
++- **10 min. Set-up.** Review agreed logistics and distribute closed excerpts. Students retrieve day 11 notes with feedback and revise one tag. Assign two evidence-finders, two questioners and a summarizer. Match the AL retry to the assigned role.
+ - **35 min. Groups: Check.** Read check-leaf-day12.md silently for two minutes of 12A. For the next 30 minutes visit six groups of five in turn. Use each five-minute visit for 12E. Each child starts with a revised day 11 note. Allow 35 seconds each across a linked question, response and elaboration round, ten each for conclusions and 75 seconds total for handovers and recording. Mark each role and contribution. Outside its visit each group has 25 minutes. Allow eight for independent 12A quotations and reasoning, five each for 12B and C and seven more for 12E peer discussion. Keep those seven together on the longer side of the visit. The first group can start with its day 11 tags. All write 12D independently in the final three minutes.
+-- **15 min. Exit ticket: Response.** Five minutes for the assessment key and ten for a fresh response card. Keep its separate teacher key at hand. Keep first responses separate. After class give dated written feedback for day 13.
++- **15 min. Exit ticket: Response.** After collection read criteria aloud for five minutes. Each child selects a matching card. Confirm choices during ten minutes of independent retry. Keep its separate teacher key at hand. Keep first responses separate. After class give dated written feedback for day 13.
+ 
+ **Shape: 12A.** Quote the stated recordkeeping problem and infer how the meeting may change Mom's approach. Day 11 uses an assigned exchange about the roof, without discussing the crew's response or exposing the check excerpts.
+ **Shape: 12B.** Independently choose and quote a relevant Article 1 phrase for a new episode. Practice sorts supplied text references without composing this article link.
+diff --git a/docs/courses/english-language-arts-grade-5/u01-5.md b/docs/courses/english-language-arts-grade-5/u01-5.md
+index d668d10fc..3d626c0de 100644
+--- a/docs/courses/english-language-arts-grade-5/u01-5.md
++++ b/docs/courses/english-language-arts-grade-5/u01-5.md
+@@ -158,7 +158,7 @@ Application. Write. “I can group evidence that explains a theme.” Tools: Non
+ - **30 min. On your own: Return and evidence.** Use ten for E25 or P25. For each group, draft from a character's exact words or a narrative detail. Include accurate quotations from both kinds of text. Connect article wording to the explanation with the matching explainer. Link within and across groups using words, phrases and clauses. Work privately.
+ - **5 min. Partners: Links.** Ask what a connector means here. Try especially and in contrast orally in different positions. Save the dated paragraphs unjudged.
+ - **8 min. Exit ticket: Kale.** E26. Open the address exchange with Article 1's second sentence, including the reserved reason and conscience clause. Give the explainer gloss only after collection. If official wording is pending, hold the item and retain the other work.
+-**Shape: E26.** Produce one paragraph that reasons from a reserved novel span and a released declaration line. Practice sorts other quotations and chooses links. Keep the address span and the student draft out of judged practice.
++**Shape: E26.** Produce one paragraph that reasons from a reserved novel span and a released declaration line. Practice sorts other quotations and chooses links. Keep the address span and the student draft out of judged practice. Check the link between both choices and one message here. Use 28A2 and A3 for grouping and transitions.
+ **Shape: S26.** Spell two dictated words, then divide and gloss inactivity. Practice blends other examples with visible support. Keep this word and its definition off cards.
+ 
+ ## Day 27
+diff --git a/docs/courses/english-language-arts-grade-5/u02-1.md b/docs/courses/english-language-arts-grade-5/u02-1.md
+index bbdbf8412..d69127b94 100644
+--- a/docs/courses/english-language-arts-grade-5/u02-1.md
++++ b/docs/courses/english-language-arts-grade-5/u02-1.md
+@@ -80,7 +80,7 @@ The skeleton also assigns last teaching for 49B, 49C and 78B here. Unit-plan own
+   **Shape:** S44 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+ - **S45.** biologist, biographies. bi-o-fu-el, fuel made from living or once-living material. Count repeated spellings as retention. Check third words against prior sections, pupil logs and reserved end items before issue. Say “Day 45 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of biofuel.”
+   **Shape:** S45 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+-- **S46.** structure, formation. trans-for-ma-tion, a change of form. Say “Day 46 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of transformation.” After collection say structure again for the arrangement of ideas in a text.
++- **S46.** deconstructs, conforms. de-for-ma-tion, a change in shape. Screen against personal logs before issue. Say “Day 46 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of deformation.” After collection say structure again for the arrangement of ideas in a text.
+   **Shape:** S46 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+ - **S47.** construct, reform. un-formed, without a definite shape. Say “Day 47 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of unformed.”
+   **Shape:** S47 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+@@ -199,13 +199,13 @@ Understanding. “I can use headings and explain why authors arrange information
+ - **9 min. Teach: Source choices.** Model testing one heading against one need across print 01 and a managed 03. Read only the June bursts and the nest-cavity section. Explain why one versus two callers remains unknown. Keep rain and the conditions column for 51.
+ - **10 min. Together: Organization.** Review habitat, consumer, producer and decomposer. Arrange a hollow shortage and response. Show: jot. If pupils choose by a signal word, outline the whole section. Review how chronology, comparison, cause and effect, and problem and solution differ.
+ - **20 min. On your own: Independent source hunt.** Hear due 41 overflow for five minutes, up to six at 45 seconds. Pull the prior note group for five. In two rotations of five minutes on fifteen managed screens, index released 02 storm and 03 nest material beside paper. Sort by purpose and use protection, dependence or comparison in a note. Review re in repaint as again.
+-- **6 min. Partners: Heading test.** Ask whether an assigned heading alone settles the question. Contrast the arrangement of one released section with packet 2.
++- **6 min. Partners: Heading test.** Ask whether an assigned heading alone settles the question. Locate an omitted detail in the nest section. Save the comparison for the Reading box.
+ - **10 min. Exit ticket: Two searches.** Release the June opening, shortcut section without its closing overview and Welcome menu for X46 through X46c. Take headings and comparison.
+ 
+ - **3 min. Warm-up: Recall.** Mark struct in constructed. Scan all responses. Use two minutes to set a purpose and locate a starting line for independent reading.
+ - **9 min. Together: Word study.** Show: boards. Recall struct meaning build and form meaning shape. Map constructed, instruct, instructor, form and forming. Check all boards, then say together. Reblend the missed part. Use the first five minutes for the P45 cue and a fresh blend on constructed. Others map that family independently. Dictate instruct, forming, then “A line is forming.”
+ - **15 min. On your own: Independent reading.** Read a released selection and log one line. Finish outstanding turns in the separate Unit conference.
+-- **3 min. Exit ticket: Skills.** S46. Day 46 spelling. Write the two words you hear. Give the syllable breaks and meaning of transformation. Print only numbered spelling blanks. Reveal the second prompt afterward. File the log and collect all slips.
++- **3 min. Exit ticket: Skills.** S46. Day 46 spelling. Write the two words you hear. Give the syllable breaks and meaning of deformation. Print only numbered spelling blanks. Reveal the second prompt afterward. File the log and collect all slips.
+ 
+ **Shape:** Match two questions to sources and compare how each builds its answer. Practice checking one heading against one information need.
+ 
+diff --git a/docs/courses/english-language-arts-grade-5/u02-3.md b/docs/courses/english-language-arts-grade-5/u02-3.md
+index 7535a9981..287677bed 100644
+--- a/docs/courses/english-language-arts-grade-5/u02-3.md
++++ b/docs/courses/english-language-arts-grade-5/u02-3.md
+@@ -72,7 +72,7 @@ Last teaching also supports 78C to E, 80B and 80C. Unit-plan owners administer t
+   **Shape:** S52 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+ - **S53.** geologist, geographic. ge-o-sci-ence, the study of Earth. Say “Day 53 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of geoscience.”
+   **Shape:** S53 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+-- **S54.** geology, geographical. ge-og-ra-pher, someone who studies places. Say “Day 54 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of geographer.”
++- **S54.** geology, geophysical. Screen both against word logs. ge-og-ra-pher, someone who studies places. Say “Day 54 spelling. Write the two words you hear.” After dictation ask “Give the syllable breaks and meaning of geographer.”
+   **Shape:** S54 tests hidden spellings and a new division with meaning. Keep these three forms out of guided work today.
+ 
+ ## 4. Expected errors and first ideas
+@@ -99,7 +99,7 @@ A question-and-note folder carries the source menu into the notebook and discuss
+ 
+ On paired days spend two opening minutes on grammar. In the next 15 minutes model a phrase in minute 1. Across levels, give both partners three 30-second readings each with a 30-second cue after each reading in minutes 2 to 7. Check accuracy, pace, expression, meaning and self-correction. Run the ten-minute group of six in minutes 2 to 11, including partner passes, mapping, blending, spelling and phrasing. Rotate five focus readers for two minutes of feedback each within it. Other pupils do grammar in minutes 8 to 10, then reread. Hear three other pupils individually in minutes 12 to 14 while the group finishes grammar. Reserve minute 15 for switching. Collect the separate three-minute Skills slip afterward. On other days use two opening minutes, fifteen solo and three for the slip and log. In solo practice take the ten-minute group, three first reads and two minutes for moves. On Friday offer choice and take the fluency group. For each first read take one minute on an individually unread, released nonassessment span of up to 100 words from g5-u2-01, 03, 05 or 06 or released g4-u1-01. Log spans and leave missing samples pending. Keep all required first reading in school. No speed score.
+ 
+-**Live route for 54.** Without six permitted recordings, hear groups one to three in consecutive 7½-minute windows. Five 45-second turns per group combine a prepared proposal and a question about the preceding idea. Start with a peer’s prepared note read silently. Give each a separate 45-second elaborating reply. Observe roles and turn agreements during those exchanges. Groups four to six conduct the same discussion in parallel for their paper conclusions. A group outside its window rereads corrected notes and E and marks the line it will bring; after its window it completes the private discussion record. Allow 2½ minutes for setup and switches across all windows and ten minutes together at the end for written D and G, five each. Keep D tied to actual discussion. Hold the same single question for all groups, “Which choice would best protect these records?” Mark unheard speech pending. Repeat the two live turns for groups four to six on 55, retaining any revised conclusion. Return those new cues before 56. No recording is needed for this route.
++**Live route for 54.** For live observation take six groups in turn, 250 seconds each. Allow ten seconds for the last speaker to voice a source idea. Moving clockwise, each pupil asks the previous speaker about that idea and gives a prepared proposal for the next speaker to hear, 20 seconds each. In a second round each answers the question addressed to them with a supporting detail, 20 seconds each. Check roles and yielding throughout. Allow 40 seconds per group for notes and changes. Waiting groups reread privately. Afterward log the exchange. Give everyone five minutes for D. Use the single question “Which choice would best protect these records?” Observe all groups before releasing G. Schedule a fresh private exchange for absent speakers.
+ 
+ ## Day 52
+ 
+@@ -146,8 +146,8 @@ Check. “I can use my notes and build on what others say.” Tools: None.
+ - **8 min. On your own: Grammar and rereading.** Stagger three grammar minutes around the group as scheduled above. In 01 packet 2, distinguish because from after. Use four minutes to find a line and note why the phrasing fits. Allow one minute to switch.
+ - **3 min. Exit ticket: Skills.** S54. Day 54 spelling. Write the two words you hear. Give the syllable breaks and meaning of geographer. Print only numbered spelling blanks. Reveal the second prompt afterward. File the log and collect all slips.
+ 
+-- **10 min. Warm-up: Preparation.** First five minutes for independent correction of marked 53. Show the changed component. Check the link to its source. Assign the five roles and agree to yield the floor. Retain both versions for 54E and F.
+-- **35 min. Groups: Discussion.** Use corrected notes and packet E. Record six private groups of five concurrently. Give 54A and B five minutes each, with five 45-second turns per group in each. For C give ten minutes, five questions and five replies at 45 seconds apiece. D takes ten minutes including individual written review of two ideas and a conclusion. On both routes uncover the rest of E2 and E3 only for the five minutes of independent G on paper. Restore all of E after collection. Observe roles throughout. E and F reuse corrected work.
++- **10 min. Warm-up: Preparation.** First five minutes for independent correction of marked 53. Show the changed component. Check the link to its source. Assign the five roles and agree to yield the floor. Cover the switch direction for this exchange and its repairs. Retain both versions for 54E and F.
++- **35 min. Groups: Discussion.** Use corrected notes and packet E. Record six private groups of five concurrently. Give 54A and B five minutes each, with five 45-second turns per group in each. For C give ten minutes, five questions and five replies at 45 seconds apiece. Start with the last speaker’s voiced proposal. Ask the preceding speaker a linked question and repeat your proposal for the next speaker. Then answer the question directed to you. D takes ten minutes including individual written review of two ideas and a conclusion. On both routes uncover the rest of E2 and E3 only for the five minutes of independent G on paper. Restore all of E after collection. Observe roles throughout. E and F reuse corrected work.
+ - **15 min. Exit ticket: Response.** Give five minutes of pen-down feedback and ten for an independent retry on a different released 01 record. Save originals. Give written cues before 55 and score only after correction.
+ **Shape:** Use prepared evidence in live talk. Observe a role and turn agreement in a live exchange. Ask a live linked question. Elaborate in a live reply. Synthesize actual peer contributions. Audit the saved notebook. Verify the saved trail. Explain how checking location prevents mistaking a surface difference for a monthly change.
+ 
+@@ -170,7 +170,7 @@ Offer written directions for spoken instructions, wide writing spaces and a neut
+ 
+ ## 10. Two rooms
+ 
+-A parent takes the other discussion role and logs the child’s independent acts. With one screen, project the supervised search, then let children navigate individually when available. Saved titled pages serve offline. Without recorders use the live turns on 54 and 55. With one recorder use the same private schedule.
++A parent takes the other discussion role and logs the child’s independent acts. With one screen, project the supervised search, then let children navigate individually when available. Saved titled pages serve offline. Without recorders hear all six groups live on 54. Reserve 55 for repairs. With one recorder use the same private schedule.
+ 
+ ## 11. Not in this section, and still to make
+ 
+diff --git a/docs/courses/english-language-arts-grade-5/u02-4.md b/docs/courses/english-language-arts-grade-5/u02-4.md
+index 001fcca22..e8bce43a8 100644
+--- a/docs/courses/english-language-arts-grade-5/u02-4.md
++++ b/docs/courses/english-language-arts-grade-5/u02-4.md
+@@ -103,10 +103,10 @@ On paired days spend two opening minutes on grammar. In the next 15 minutes mode
+ 
+ Understanding. “I can explain what Isa’s telling lets me know.” Tools: None.
+ 
+-- **5 min. Warm-up: Recording return.** Show a paper correction from 54 or the marked source for a private turn. Six stations handle five 45-second repairs each in 3:45. For the live route continue the same six groups from 54. Hear groups four to six, five pupils each, two turns each. Start the first six of these 30 turns now. Combine evidence with a question in the first and elaborate in the reply. Check roles and yields. Allow the break after group four’s first reply. Save conclusions against the actual exchange.
++- **5 min. Warm-up: Recording return.** Show a paper correction from 54 or the marked source for a private turn. Six stations handle five 45-second repairs each in 3:45. For live repairs retain roles and cover the switch instruction. Take six 40-second corrections with ten seconds each for changes. Keep the original and repair together.
+ - **7 min. Teach: Teller.** Retrieve first versus third person and section 1.3’s challenge map. Review the teller of 05 through Isa’s names and who uses each. Mark the two erased boxes as an explicit detail. Start the story map with the challenge of hearing ticks above a rumble.
+ - **10 min. Together: Family exchange.** Compare family speech with guide directions by listener and purpose. Show: jot. Check which name Isa chooses and why. If children equate her with every speaker, separate Mami’s words from Isa’s thought. Model exact copying on the paper boxes.
+-- **23 min. On your own: Independent reading.** Read the released first half of 05, about eight minutes. Mark a challenge and a response. On the live route hear the remaining 24 turns from 54 in 18 minutes. Other pupils finish a paper correction while waiting. With one recorder use the same capacity for 30 short corrections across both slots. Take the last five for the previous group and cue anyone needing a longer private redo.
++- **23 min. On your own: Independent reading.** Read the released first half of 05, about eight minutes. Mark a challenge and a response. Hear up to 24 remaining live repairs in 18 minutes, 40 seconds each plus five to switch. Other pupils finish a paper correction while waiting. With one recorder use the same capacity for 30 short corrections across both slots. Take the last five for the previous group and cue anyone needing a longer private redo.
+ - **5 min. Partners: Inference.** Use the two name clues to test an inference about how Isa wants to sound. Keep the bend choice and the note hidden. Use Isa’s name choices as released inference practice only.
+ - **10 min. Exit ticket: Private choice.** Open the three held fragments of part 1 for X55 and X55b. Preserve the 58 image mask. Return feedback on new live turns before 56.
+ 
+@@ -115,7 +115,7 @@ Understanding. “I can explain what Isa’s telling lets me know.” Tools: Non
+ - **15 min. On your own: Independent reading.** Read a released selection and log one line. Offer Friday choice among released sources.
+ - **3 min. Exit ticket: Skills.** S55. Day 55 spelling. Write the two words you hear. Give the syllable breaks and meaning of geographically. Print only numbered spelling blanks. Reveal the second prompt afterward. File the log and collect all slips.
+ 
+-**Live correction after 55.** Give written cues before 56. If all fifteen late speakers need correction, take ten private 45-second turns during the first eight minutes of 56 Context, then five during the first five minutes of Skills Independent reading. This leaves five minutes for the 55 group in Context and ten for the Skills group. Take the three cold reads in the last three minutes of Context on this route. Date extended or absent turns separately.
++**Live correction after 55.** Give written cues before 56. If fifteen speakers need further correction, take ten private 45-second turns during the first eight minutes of 56 Context, then five during the first five minutes of Skills Independent reading. This leaves five minutes for the 55 group in Context and ten for the Skills group. Take the three cold reads in the last three minutes of Context on this route. Date extended or absent turns separately.
+ 
+ **Shape:** Explain access to a private choice and compare the purposes of spoken and written words. Use the opening family exchange and an unresolved sightline for instruction. Keep the case and completed map off practice pages.
+ 
+diff --git a/docs/courses/english-language-arts-grade-5/u02-9.md b/docs/courses/english-language-arts-grade-5/u02-9.md
+index 7a3126f8e..98847658e 100644
+--- a/docs/courses/english-language-arts-grade-5/u02-9.md
++++ b/docs/courses/english-language-arts-grade-5/u02-9.md
+@@ -68,7 +68,7 @@ Bring the marked 76 language response, the revised source note, the earlier draf
+ |---|---|---|
+ | 80A | Corrected 78F and 79A. Inspect actual two-page sitting, internet interaction and saved story and note. One substantive page (AI). A paper exchange presented as online interaction (X). | Shape: Verify dated device actions. Cover, contents, image and local presentation carry no mark. |
+ | 80B | Corrected 53B and 78D. Several sources for observation and protection. Only one aspect investigated (AB). | Shape: Audit existing inquiry aspects. No new research project. |
+-| 80C | Corrected notes, finished paraphrase and titled list. Distinguish relevant experience if used from print and digital evidence. An unmarked copy (H). An unlisted source (I). | Shape: Verify source-to-note-to-finished work. Keep the answer example private. |
++| 80C | Corrected notes, finished paraphrase and titled list. Trace the day 77 story note through dependence in 01 and protection in 03 to three separately cited facts in 02. Check invention labels. Distinguish relevant experience if used from print and digital evidence. An unmarked copy (H). An unlisted source (I). | Shape: Verify source-to-note-to-finished work. Keep the answer example private. |
+ | 80D | Corrected 77A. Situated teller and natural sequence. “It happened there” (Q). | Shape: Inspect the saved opening and order within A. No new opening. |
+ | 80E | Corrected 77B. Dialogue, description and pacing develop the response. Every action gets the same space (R). | Shape: Inspect the saved turning point. No new response scene. |
+ | 80F | Corrected 77C. Fitting time words, phrases and clauses. Only “then” at each step (S). | Shape: Inspect links in the saved story. No transition drill used as evidence. |
+diff --git a/docs/courses/english-language-arts-grade-5/u03-6.md b/docs/courses/english-language-arts-grade-5/u03-6.md
+index 640a8f765..f4fc23e63 100644
+--- a/docs/courses/english-language-arts-grade-5/u03-6.md
++++ b/docs/courses/english-language-arts-grade-5/u03-6.md
+@@ -91,10 +91,10 @@ Use the first ten solo minutes for Return. Pull a group from the last work for a
+ Understanding. Read information. “I can record what a source shows about someone's choices.” Students hold dated writing and the new chart. Tool: None.
+ 
+ - **4 min. Warm-up: From opinion to inquiry.** Return the 109 and 110 cues. Scan each marked link between a reason and its support. Ask what a reader could learn from watching a pitcher field a ball.
+-- **5 min. Teach: Biography reading.** Review “biography: factual life writing, distinct from a poem speaker” from grade 4 section 1.5 day 18. Recall integrate and paraphrase. Read 05:26 and model tagging one glove step with title and line.
++- **5 min. Teach: Biography reading.** Review “biography: factual life writing, distinct from a poem speaker” from grade 4 section 1.5 day 18. Recall integrate and paraphrase. Read 05:26 and check a supplied title and line against the glove step.
+ - **11 min. Together: Fielding.** Read 28, the professional selection sentences only in 34, then 38 and 40. Clarify disability, leadership and achievement in context. Model the difference between a hit and an out. Show: mark the page. Scan everyone's evidence of a fielder's job. Reread the catch and throw sentence if pupils point only to the pitcher. Distinguish a comparison from a fact and try similarly in a note.
+-- **10 min. On your own: Return.** Match the 109 clause or comma cue to the original. Correct the day 110 opinion privately on a dated copy. Keep the changed reason or link and a separate edit for 122.
+-- **20 min. On your own: Research.** Use print and the managed rotation. Take P111N on 05:38 before modeling any walk example. Say “Use your source chart. Include the title and line.” “What does a walk show about reaching base in a no-hitter?” Look for reaching base without a hit, with title and line. Give a written cue for 112. Investigate method and opportunity on the chart. Mark any volunteered experience separately.
++- **10 min. On your own: Return.** For C separate the honor in 01:452 from hiring in 456 and repair the explanation. Check the opening clause separately and AJ only on the X109b comma. Correct the day 110 opinion privately on a dated copy. Keep the changed reason or link and a separate edit for 122.
++- **20 min. On your own: Research.** Use print and the managed rotation. Take P111N on 05:38 before modeling any walk example. Supply the chart title and line. Ask “What does a walk show about reaching base in a no-hitter?” Choose between reaching base without a hit and nobody reaching base. Flag the supporting sentence. Reserve independent restatement and attribution for the interviews. Give a written cue for 112. Investigate method and opportunity on the chart. Mark any volunteered experience separately.
+ - **4 min. Partners: Wall practice.** Exchange the question about the wall and trace the answer to 28. Collect both conclusions.
+ - **6 min. Exit ticket: Interviews.** First issue 05:44 and 46. Allow two minutes to read and four to write X111 and X111a. Collect before releasing the college sentence of 34 and 48. Save 32 and the flag and pitching sentences of 34.
+   - Half slip s03-X111. What opportunity did Abbott credit to his university?
+diff --git a/docs/courses/english-language-arts-grade-5/u03-8.md b/docs/courses/english-language-arts-grade-5/u03-8.md
+index 9d8f512c4..e4da44d93 100644
+--- a/docs/courses/english-language-arts-grade-5/u03-8.md
++++ b/docs/courses/english-language-arts-grade-5/u03-8.md
+@@ -119,12 +119,12 @@ Check. “I can compare what two accounts show and explain what supports an argu
+ Understanding. Speak and listen. “I can make a display that helps a visitor understand one idea.” Students hold the chart and source leaves. Tool: None.
+ 
+ - **4 min. Warm-up: Visitor knowledge.** Hand back D feedback and audience slips. Scan each mark beside a term a newcomer might need explained.
+-- **6 min. Teach: Display model.** Reread 01:270. Model a short ordered finding with one descriptive detail, then phrase it again at a clear pace. From 01:136 locate the shortstop between second and third. Model a single position label.
++- **6 min. Teach: Display model.** Reread 01:270. Model a short ordered finding with one descriptive detail, then phrase it again at a clear pace. From 01:136 locate the shortstop between second and third. Model a single position label. Name the position for a teammate, then explain the location to a visiting panel.
+ - **6 min. Together: A throw.** Give the location sheet for P119L. Collect before discussing the labels. “What makes the clearer label useful to a visitor?” Show: jot. Check each explanation against the destination of the throw. Revisit position and destination if needed. B names first base. Return the written cue on 120.
+ - **10 min. On your own: Return.** Take the group from the latest check and planning notes. Address one shared issue from 115 to 118 for five minutes at 11 of 30, using a separate released example. Allow five minutes for private corrections. For an audience miss, add one missing definition.
+ - **12 min. On your own: Visitor caption.** Write about 100 words for visitors unfamiliar with Robinson or baseball. Recommend one leadership quality, group two reasons, include facts and an accurate quotation from among at least three texts, link with a clause and conclude.
+ - **8 min. On your own: Display making.** Make one source-labeled feature on paper or in a managed file. Write how it develops the idea. Allow one three-minute pending source lookup per device. Record the passage and date.
+-- **6 min. Partners: Audience feedback.** Give three minutes for simultaneous written caption feedback with teacher monitoring. Allow 45 seconds each to practice a finding with the feature. Exchange written display cues in the remaining 90 seconds. Keep both products unscored for 120.
++- **6 min. Partners: Audience feedback.** Give three minutes for simultaneous written caption feedback with teacher monitoring. Within 45 seconds per speaker give the finding with the feature first to a peer and then to a panel, clarifying a term for visitors. Exchange written display cues in the remaining 90 seconds. Keep both products unscored for 120.
+ - **8 min. Exit ticket: A new sport.** First issue 05:88 to 92. Allow three minutes to read, five to draw and explain individually on X119 and X119a. Complete Rudolph's life in school.
+   - Half slip s03-X119. Draw and label how people helped Rudolph move from basketball to track.
+   - Half slip s03-X119a. Explain how one label helps your visitor.
+diff --git a/docs/courses/english-language-arts-grade-5/u03-9.md b/docs/courses/english-language-arts-grade-5/u03-9.md
+index b3954b2ca..0666a5f9a 100644
+--- a/docs/courses/english-language-arts-grade-5/u03-9.md
++++ b/docs/courses/english-language-arts-grade-5/u03-9.md
+@@ -20,7 +20,7 @@ Receive 118's independent check, day 121's first three group scores and both rec
+ 
+ ### Day 122
+ 
+-Use 25 minutes for student portfolio organization, a four-part opinion checklist and one unscored proposed change. Use five minutes within the display block for F. Verify eligible evidence from dated work after class. Give each student four checklist lines: “Where is my opinion?” “How are my reasons ordered?” “Which clause links my ideas?” “How does my ending fit?” Then ask “What would I change?” Keep this last answer unscored.
++Use 25 minutes for student portfolio organization, a four-part opinion checklist and one unscored proposed change. Use five minutes within the display block for F. Verify eligible evidence from dated work after class. Supply three folder guides for locating saved evidence. Give each student four checklist lines: “Where is my opinion?” “How are my reasons ordered?” “Which clause links my ideas?” “How does my ending fit?” Then ask “What would I change?” Keep this last answer unscored.
+ 
+ | Item | Evidence and private key | Shape and reservation |
+ |---|---|---|
+diff --git a/docs/courses/english-language-arts-grade-5/u04-2.md b/docs/courses/english-language-arts-grade-5/u04-2.md
+index 63e9d2db2..6da30cd40 100644
+--- a/docs/courses/english-language-arts-grade-5/u04-2.md
++++ b/docs/courses/english-language-arts-grade-5/u04-2.md
+@@ -56,7 +56,7 @@ Shape: revise one fresh visitor message for meaning, punctuation and spelling. P
+ 
+ - Primary, redistribution. “The redistribution of tickets gave each group a share.” Accept ree-dis-truh-BYOO-shun in both readings.
+   Shape: decode an unseen prefixed noun before using context and spelling it. Model with released words only.
+-- Sealed alternate, miscalculation. “A miscalculation left our team one chair short.” Accept mis-kal-kyuh-LAY-shun in both readings. Keep private for 136 if unused.
++- Sealed alternate, overreaction. “His overreaction surprised the rest of the team.” Accept oh-ver-ree-AK-shun in both readings. Keep private for 136 if unused.
+   Shape: read the whole word and confirm it in an unseen sentence before spelling. Never preview the shortage.
+ - Fresh retry, overproduction. “We stored extra copies after a week of overproduction.” Accept oh-ver-pruh-DUK-shun in both readings. Give a cue on a different released ending first.
+   Shape: apply the repaired division to a different base, then read in context and spell from hearing. Never model the retry word.
+@@ -205,8 +205,8 @@ Check. “I can report clearly, adapt for listeners and edit punctuation.” Stu
+ - **10 min. Together: Words.** Use the field 3 primary for five minutes. At six stations five pupils each read for 30 seconds with up to ten seconds to change places. Each reads an unfamiliar word alone and in a sentence. Waiting pupils cannot hear. Cover the print before a short dictation. Each wave takes 200 seconds at most. Allow 100 seconds to close cards and dictate. In the other five minutes give a 40-second ending cue on a released word, then repeat the 200-second rotation with the fresh retry and allow one minute for spelling. Save first response, cue and correction. For absentees keep the alternate and retry sealed until their own turns. Use the screened alternate for makeups. If both were heard, hold the first reading pending. Dictation uses numbered blanks only.
+ - **20 min. On your own: Choice reading.** Log and confer. Book any missing word turns by pupil and date. Use protected parallel stations or actual private teacher turns. Use ten minutes for the fluency group, three for first reads and seven for conferences.
+ - **10 min. On your own: Punctuation.** Collect 135c and d in four and six minutes.
+-- **30 min. Rotation: Recording.** Six stations each serve five pupils in four-minute slots. Record the conversational version before the formal 45 to 60 second announcement. Save each by pupil and date. Use the remaining ten minutes for setup and file checks. Each four-minute turn includes both deliveries, with the familiar explanation first. Hear all 30 clips after class and give each speaker a written cue. For a failed station, hear its five pupils privately in the same four-minute turns and log recordings still due on 136.
+-- **15 min. On your own: Response.** Use five minutes for the checklist and ten for separate letter retries or filing. In those ten return the X134 editing cues and original message privately. Allow two minutes for correction, then eight for check retries or filing. Give written teacher cues after class and route independent revision and full retakes to 136. Verify the corrected 129 records once after class.
++- **30 min. Rotation: Recording.** Six stations each serve five pupils in four-minute slots. Record the conversational version before the formal 45 to 60 second announcement. Save each by pupil and date. Use the remaining ten minutes for setup and file checks. Each four-minute turn includes both deliveries, with the familiar explanation first. Hear both deliveries from each speaker. For a failed station hear five privately. Book separate four-minute first recordings for missing deliveries. A full outage takes twenty minutes across six restored stations.
++- **15 min. On your own: Response.** Use five minutes for the checklist and ten for separate letter retries or filing. In those ten return the X134 editing cues and original message privately. Allow two minutes for correction, then eight for check retries or filing. Give written teacher cues after class and route independent revision and full retakes to 136. Before 136 allow 300 minutes for two written responses and two deliveries per pupil, then 120 for word checks and cues. Verify corrected 129 separately in 180 minutes.
+ 
+ **Before class.** Set out the private teacher key and keep it with the teacher. Use punctuation-card.md, recording-roster.md and local stations. Use the field 3 private cards and a separate numbered dictation slip.
+ 
+diff --git a/docs/courses/english-language-arts-grade-5/u04-3.md b/docs/courses/english-language-arts-grade-5/u04-3.md
+index 68f894a55..96f316fc0 100644
+--- a/docs/courses/english-language-arts-grade-5/u04-3.md
++++ b/docs/courses/english-language-arts-grade-5/u04-3.md
+@@ -83,7 +83,7 @@ Understanding, read literature. “I can explain how Ada's response and words su
+ - **10 min. Exit ticket: X136.** Issue the reserved farm passage and collect X136. Then return its adjacent lines to the class reading copy.
+ - **1 min. Warm-up: Word parts.** Scan each prefix in multistep.
+ - **9 min. Together: Homographs.** Contrast an object and “I object.” Verify both stresses in a dictionary. Map and blend object, suspect, rebel, reject, desert. Show: boards, then say together. Check every stress mark. Reblend a missed part before reading in context. Cover print. Dictate object and rebel, then “I object to the delay.”
+-- **17 min. On your own: Choice reading and Words.** Give absentees the unused sealed miscalculation card from section 4.2 field 3 after checking prior encounters in the first five minutes here, using its isolated reading, sentence and closed-card spelling on numbered blanks. Keep a familiar form pending. Follow a missed ending with a cue and the unused overproduction retry at the same stations in minutes 6 to 10. Give written feedback after private listening. After word work run six three-minute prose recordings in parallel. With both word rounds, use minutes 11 to 13 for prose, 14 to 16 for first reads and 17 for logs. Keep the written partner cue, two takes and meaning response. Continue the choice begun during recording completion. Log title and meaning. Without makeups, start the recordings immediately and run the ten-minute group afterward. Hear three one-minute first reads and confer. If makeups are needed, run the ten-minute decoding group during independent farm reading instead of here.
++- **17 min. On your own: Choice reading and Words.** Give absentees the unused sealed overreaction card from section 4.2 field 3 after checking prior encounters in the first five minutes here, using its isolated reading, sentence and closed-card spelling on numbered blanks. Keep a familiar form pending. Follow a missed ending with a cue and the unused overproduction retry at the same stations in minutes 6 to 10. Give written feedback after private listening. After word work run six three-minute prose recordings in parallel. With both word rounds, use minutes 11 to 13 for prose, 14 to 16 for first reads and 17 for logs. Keep the written partner cue, two takes and meaning response. Continue the choice begun during recording completion. Log title and meaning. Without makeups, start the recordings immediately and run the ten-minute group afterward. Hear three one-minute first reads and confer. If makeups are needed, run the ten-minute decoding group during independent farm reading instead of here.
+ - **3 min. Exit ticket: Skills.** Dictate produce and contest. Then give conduct intact for an independent split and meaning. Collect every paper. Key: con·duct, to lead or direct.
+ 
+ **Before class.** Set out the private teacher key and keep it with the teacher. Use farm-released-136.md and story-map.md. Issue farm-exit-136.md only at collection.
+diff --git a/docs/courses/english-language-arts-grade-5/u04-5.md b/docs/courses/english-language-arts-grade-5/u04-5.md
+index b149158e9..3d6f6988c 100644
+--- a/docs/courses/english-language-arts-grade-5/u04-5.md
++++ b/docs/courses/english-language-arts-grade-5/u04-5.md
+@@ -54,7 +54,7 @@ Shape: check the entire new paragraph by marking a link or deletion and replacin
+ **Skills exits.** Review grade 4 section 2.5's two dictated spellings and a separate word division with meaning. Collect every slip and return one cue for grouping. Dictate onto numbered blanks before revealing the intact third word. Accept a defensible split and equivalent meaning. Keep each set out of guided work. First readings and slips guide practice only.
+ 
+ - 145. Dictate social and inspect. Key for revisit: re·vis·it, go back to a place.
+-- 147. Dictate publication and imagination. Key for reconsider: re·con·sid·er, think about again.
++- 147. Dictate ventilation and imagination. Key for reconsider: re·con·sid·er, think about again.
+ - 148. Dictate population and comparison. Key for unforgettable: un·for·get·t·able, impossible to forget. Mark the doubled t in spelling without adding a beat.
+ - 149. Dictate transportation and education. Key for disorganized: dis·or·gan·iz·ed, lacking order.
+ 
+@@ -123,7 +123,7 @@ Shape: s04-A146C. From multiple sources, save paraphrased notes, a finding and a
+ 
+ Application, write. “I can plan an opinion with reasons that follow from sources.” Students hold their notes and own draft. Tool: None.
+ 
+-- **5 min. Warm-up: Return.** Correct 146a to c from the checklist and teacher note. Check each marked change. File notes, finding, locators and source list together for 152.
++- **5 min. Warm-up: Return.** Correct 146a to c from the checklist and teacher note. After substitute practice, correct one locator or paraphrase on released 06 or 07 instead. Date the missing check for 152. Check each marked change. File notes, finding, locators and source list together for 152.
+ - **5 min. Together: Retrieval.** Release O'Toole's sentence linking farms, food production and rural communities. Retrieve the section 3.3 argument-map on paper. Show: jot. Check every point, reason and fact. He wants to preserve farms. Farms produce food, and rural communities depend on that production. Accept other supported connections. Keep his reservoir argument separate. Group misses for Planning.
+ - **35 min. On your own: Planning.** Pull the retrieval group for ten minutes to model the map on a different released argument. Allow five more for an independent map on a fresh paragraph. Others order evidence slips. Hear the last six day 145 locator turns in five minutes after the model. Plan the drain essay using released 06 river context and 07 on why flow matters to the Colorado River Indian Tribes. Label and date each source. Distinguish school proposals from historical accounts. Draft the opening. For missed searches, six devices each take five two-minute turns starting after minute 15. Use the last ten for five two-minute starts per device on the digital draft or date a full authoring turn.
+ - **5 min. Partners: Planning.** Exchange opening lines. Give each writer 45 seconds to point out where a proposal might sound like a reported fact. Keep each draft unjudged.
+@@ -132,7 +132,7 @@ Application, write. “I can plan an opinion with reasons that follow from sourc
+ - **9 min. Together: Words.** Blend adaptation, calculation, observation, evaporation and discovery. Show: boards, then say together. Check each split and restore a missing syllable. Read allocation and irrigation in released portions of 07. Dictate observation and evaporation, then “We made an observation.”
+ - **6 min. Partners: Partner rereading.** Model phrasing on a short released 07 passage. Give each partner three 30-second reads and a 45-second feedback turn. The teacher starts the ten-minute group.
+ - **9 min. On your own: Grammar and rereading.** Spend two minutes marking a cause clause. Write the meaning and mark a phrase change. Finish four group minutes, then three first reads. Check corrections from print.
+-- **3 min. Exit ticket: Skills.** Dictate publication and imagination. Uncover reconsider for division and meaning. File every slip.
++- **3 min. Exit ticket: Skills.** Dictate ventilation and imagination. Uncover reconsider for division and meaning. File every slip.
+ 
+ **Shape:** s04-X147. Recommend a surface using a new runoff route diagram and the reserved infiltration passage. Practice orders reasons for the drain essay. Keep the pavement diagram and infiltration evidence sealed.
+ 
+warning: in the working copy of 'courses/english-language-arts-grade-5/u01-4/d022.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u02-4/d055.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u02-8/d076.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u02-9/d080.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u02-9/d083.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-3/d136.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-4/d140.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-4/d143.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-4/d144.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-5/d146.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-6/d150.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-6/d151.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/english-language-arts-grade-5/u04-6/d152.md', LF will be replaced by CRLF the next time Git touches it

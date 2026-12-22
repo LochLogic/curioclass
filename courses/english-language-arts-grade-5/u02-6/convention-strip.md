@@ -42,7 +42,7 @@ ______________________________________________
 7. Mark the work's title.
 8. Check the title's spelling in the reference.
 9. Mark the exact words from the source.
-10. Add a conclusion that follows the evidence.
+10. Close the explanation using both facts about the shelter.
 
 ______________________________________________________
 

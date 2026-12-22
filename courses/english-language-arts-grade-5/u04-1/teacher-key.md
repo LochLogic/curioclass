@@ -13,7 +13,7 @@ Teacher only. Open the key after the initial work is collected. Use unrelated re
 
 Written exit. Table continued, Lakes, fresh and Rivers, freshwater column.
 
-In the freshwater grid, a whole cell represents one hundredth of all freshwater. Point to about 0.26 cell for fresh lakes and 0.006 cell for rivers. Label both and say that together these two surface stores fill less than one cell. Accept an inset or approximate marks with exact labels.
+One cell stands for one hundredth of all freshwater. Label fresh lakes 0.26 of a cell and rivers 0.006 of a cell. Together they occupy less than one cell, so only a small share lies in these readily reached surface stores. Accept approximate pointers with exact labels. Access alone does not establish drinking safety.
 
 - Error A. Fresh lakes fill 0.007 of a freshwater cell.
 
@@ -68,3 +68,23 @@ Independent check. Final sentence, contrast after retain.
 Keep or hold. Covered soil stays damp while bare soil loses water.
 
 - Error B. Very large.
+
+## Skills 124
+
+Dictate geologist and instruction with print covered. Then show infrastructure. Accept infra·struct·ure, basic systems such as roads and pipes. Allow another sound division that keeps the target part.
+
+## Skills 125
+
+Dictate structure and geology with print covered. Then show constructive. Accept con·struct·ive, helpful for making improvements. Allow another sound division that keeps the target part.
+
+## Skills 126
+
+Dictate hydration and hydraulic with print covered. Then show dehydrate. Accept de·hydr·ate, remove water from something. Allow another sound division that keeps the target part.
+
+## Skills 127
+
+Dictate aqueduct and hydropower with print covered. Then show rehydrate. Accept re·hydr·ate, put water back into something. Allow another sound division that keeps the target part.
+
+## Skills 128
+
+Dictate hydrant and aquatics with print covered. Then show hydrofoil. Accept hy·dro·foil, a wing that lifts a boat as it moves through water. Allow another sound division that keeps the target part.
