@@ -9,7 +9,7 @@ credit: ours
 
 Students finish the research, take the test on day 112, and repair one idea on day 113.
 
-**Before day 109.** Staple a Research pack for each student. It holds the new leaves for that student's topic, the Research record and the Report sheet. Take back the market pages and the practice leaves before students start. Give each student their own Question slip. On day 109 students leave part 3.5, the source list, and part 7.2 blank. They write both on day 110.
+**Before day 109.** Clip together one packet for each student. It holds the new leaves for that student's topic, the Research record and the Report sheet. Do not staple the Report sheet, because partners read it alone on day 110. Take back the market pages and the practice leaves before students start. Give each student their own Question slip. On day 109 students leave part 3.5, the source list, and part 7.2 blank. They write both on day 110.
 
 **After day 109.** Circle at most three cues on each Feedback slip, about 60 to 80 minutes for thirty. Write no answers on the slip. Do not score the first tries.
 

@@ -7,9 +7,9 @@ credit: ours
 ---
 # Research record
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student hr { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }</style>
 
-Name ______________________________ Topic ______________________________
+Name ______________________ Topic ______________________
 
 Short phrases are fine. Point to lines by letter, such as A1. Change your answers in a second color on days 110 and 111.
 

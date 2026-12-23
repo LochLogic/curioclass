@@ -601,5 +601,6 @@ from_day,to_day,what,where,minutes,error,note
 109,110,s08-P109-2,own,0,O,Checked in class. Stays in the folder. No class time of its own.
 110,111,s08-P110-1,own,0,O,Checked in class. Stays in the folder. No class time of its own.
 110,111,s08-P110-2,own,0,J,Checked in class. Stays in the folder. No class time of its own.
-111,112,s08-P111-1,own,0,M,Checked in class. Stays in the folder. No class time of its own.
-111,112,s08-P111-2,own,0,M,Checked in class. Stays in the folder. No class time of its own.
+111,113,s08-P111-1,Return,0,M,In the folder. The finding goes back with the report. No class time of its own.
+111,113,s08-P111-2,Return,0,M,In the folder. The finding goes back with the report. No class time of its own.
+113,114,s08-P113-1,own,0,S,Checked in class. Stays in the folder. No class time of its own.
