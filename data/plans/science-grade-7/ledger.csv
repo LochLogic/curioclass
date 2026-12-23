@@ -270,12 +270,12 @@ science-grade-7,u06-4,,model,bathtub card: stock rises while input exceeds remov
 science-grade-7,u06-4,,case,invented oil-field and gas-field maps (day 143),invented for practice,planned,
 science-grade-7,u06-4,,case,"invented resource map: river-gravel gold, salt bed, sandy aquifer, hillside soil (day 145)",invented for practice,planned,
 science-grade-7,u06-4,,case,"exit cases: coal Region Q, Town V water use, copper by volcanoes, cleared forest, dry inland basin (days 143 to 147)",exit only; never reuse in practice,planned,
-science-grade-7,u06-5,,term,baseline; criterion; tradeoff (days 152 to 153),criterion is review of science-grade-6 u05-3 day 124; planned only,planned,yes
-science-grade-7,u06-5,,term,criteria and constraints,review of science-grade-6 u05-3 day 124 and science-grade-7 unit 5 design checklist; planned only; day 152,planned,no
-science-grade-7,u06-5,,case,invented household profiles: heating and food waste (day 150),supplied only; no student home data,planned,
-science-grade-7,u06-5,,case,invented catchment records: power supply and tree planting (day 151),invented for practice,planned,
-science-grade-7,u06-5,,routine,"decision table: criterion, measured outcome, tradeoff (day 153)",,planned,
-science-grade-7,u06-5,,case,"exit cases: Plan P input cut, Household R, paved lots, rain garden, levee and wetland (days 149 to 153)",exit only,planned,
+science-grade-7,u06-5,152,term,baseline and trade-off (days 152 and 153),criterion is review of science-grade-6 u05-3 day 124; planned only; review: baseline science-grade-4 u04-1 day 59; trade-off day 38,written,yes
+science-grade-7,u06-5,152,term,criteria and constraints,review of science-grade-6 u05-3 day 124 and science-grade-7 unit 5 design checklist; planned only; day 152; review of days 33 and 107,written,no
+science-grade-7,u06-5,150,case,invented household profiles: heating and food waste (day 150),supplied only; no student home data,written,
+science-grade-7,u06-5,151,case,invented catchment records: power supply and tree planting (day 151),invented for practice; invented for practice; sizes near source 151A,written,
+science-grade-7,u06-5,153,routine,"decision table: criterion, two numbers, better plan, what the town gives up (day 153)",used again day 154,written,
+science-grade-7,u06-5,149,case,"exit cases: Plans P and Q, Household R, paved lots, gym ditch, river wall and wetland (days 149 to 153)",exit only; invented for practice; exit only,written,
 science-grade-7,u06-6,,term,pilot; aquifer; recharge (days 154 to 155),groundwater is review of science-grade-6 u04-5 day 113; planned only,planned,yes
 science-grade-7,u06-6,,investigation,school-runoff monitoring and reduction method with bucket pilot or invented pilot record (days 154 to 156),,planned,
 science-grade-7,u06-6,,case,"exit cases: gravel strips Plan W, street trees result (days 154 and 156)",exit only,planned,
@@ -478,11 +478,11 @@ science-grade-7,u06-4,,case,equal towns with different energy use and growing to
 science-grade-7,u06-4,,model,"coin model: 8 packets of infrared energy leave the ground, one flip for each packet that a gas absorbs",review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer,planned,
 science-grade-7,u06-4,,case,"solar, volcanic and gas records alongside sea ice and snowpack",day 147 invented cause sort and water links for practice,planned,
 science-grade-7,u06-4,,case,"M1 century record of warming, atmospheric gases, solar output, eruptions and combustion","day 148 invented for practice, assessment only",planned,
-science-grade-7,u06-5,,case,forest and ocean uptake changes on the air stock graph,day 149 invented for practice,planned,
-science-grade-7,u06-5,,case,matched untreated and planted catchments across three storms,days 151 and 153 invented sediment series for practice,planned,
-science-grade-7,u06-5,,case,parking-lot drain monitoring and reduction design,day 152 invented for practice,planned,
-science-grade-7,u06-5,,case,"two drought plans compared for monitoring, reduction and resilience",day 153 invented for practice,planned,
-science-grade-7,u06-5,,routine,test an approach rating against a criterion using a matching measure and units,review of science-grade-7 u05-5; planned only; day 153 decision table,planned,
+science-grade-7,u06-5,149,case,forest and ocean uptake changes on the air stock graph,day 149 invented for practice; invented for practice; Case A near the shares in source 149A,written,
+science-grade-7,u06-5,151,case,matched bare and planted hills across three storms,"days 151 and 153 invented sediment series for practice; invented for practice; mud in grams, day 151 only",written,
+science-grade-7,u06-5,152,case,parking-lot drain monitoring and reduction design,day 152 invented for practice; invented for practice,written,
+science-grade-7,u06-5,153,case,"two drought plans compared for monitoring, reduction and resilience",day 153 invented for practice; invented for practice,written,
+science-grade-7,u06-5,153,routine,test an approach rating against a criterion using a matching measure and units,review of science-grade-7 u05-5; planned only; day 153 decision table; review of science-grade-7 u05-5,written,
 science-grade-7,u06-6,,case,"E1 aquifer community, wetland and lower-use alternative","day 155 invented for practice, assessment only",planned,
 science-grade-7,u06-6,,case,"E2 schoolyard sediment export, vegetated strip and roof tank","days 154 to 156 invented for practice, withhold paired pilot results until day 155",planned,
 science-grade-7,u06-6,,case,"E3 four-region mineral veins, trapped oil, pumped gravel layer and soil profiles","day 157 invented for practice, assessment only",planned,
@@ -810,3 +810,4 @@ science-grade-7,u05-2,105,case,lawn and garden insect count with unfair differen
 science-grade-7,u05-2,106,case,"lake water drop, grebe nests and a boat dock","exit s05-X106 day 106, invented for practice",written,
 science-grade-7,u05-2,107,case,"sports field on a butterfly meadow, fixed budget","exit s05-X107 day 107, invented for practice",written,
 science-grade-7,u05-5,125,none,"practice and scored day: the two plans are tested once more with counters and clips, then the orchard plans are scored",,written,
+science-grade-7,u06-5,153,term,resilience: how well a town keeps going when trouble comes,taught day 153,written,yes

@@ -208,7 +208,7 @@ from_day,to_day,what,where,minutes,error,note
 126,128,s05-E4,On your own,2,D,Each student fixes two starred boxes across the five papers. A right answer to every letter is on the cards in Together.
 127,128,s05-E5,On your own,2,A,Each student fixes two starred boxes across the five papers. A right answer to every letter is on the cards in Together.
 128,129,s05-X128,Warm-up,1,D,A written line on the slip. A right answer is read aloud.
-128,143,s06-R1,Warm-up,3,,"The 7-minute Launch finishes this response. Three lists: names the resources, says which one is replaced, names a harm. Not graded."
+128,143,s06-R1,Warm-up,3,,"Two minutes in the Warm-up and the 5-minute Launch. With item 1, that makes the ten-minute response."
 129,130,s06-X129,Warm-up,2,A,A right question is read aloud.
 130,131,s06-X130,Warm-up,2,D,A right two-part model is drawn on the board.
 131,132,s06-X131,Warm-up,2,A,The four right marks and the reason for sentence 4 are read aloud.
@@ -223,3 +223,10 @@ from_day,to_day,what,where,minutes,error,note
 140,141,s06-X140,Warm-up,2,C,A right answer is read aloud with the energy path from the ground.
 141,142,s06-X141,Warm-up,2,B,"Two right answers are read aloud, each with its years."
 142,143,s06-X142,On your own,5,,"Returned with one written line. A right answer is read aloud with both rates, and the group marks equal steps of 100 years."
+143,144,s06-X143,Warm-up,2,,A right answer to both parts is read aloud. The group (error F) works in On your own.
+149,150,s06-X149,Warm-up,2,E,A right answer to both plans is read aloud. The group works with a tub drawing in On your own.
+150,151,s06-X150,Warm-up,2,,A right answer is read aloud with both yearly numbers. The group changes each saving to a year in On your own.
+151,152,s06-X151,Warm-up,2,L,A right answer is read aloud with the water numbers. The group sorts measuring from acting in On your own.
+152,153,s06-X152,Warm-up,2,M,A right answer to both parts is read aloud. The group finds a matched place in On your own.
+144,145,s06-X144,Warm-up,2,,A right answer to both parts is read aloud. The group (error J) works in On your own.
+145,146,s06-X145,Warm-up,2,,A right answer is read aloud. The group (error F) works in On your own.

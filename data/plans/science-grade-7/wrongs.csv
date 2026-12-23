@@ -1008,7 +1008,7 @@ s06-P139-2,"11 percent, from 8 divided by 72.",,,,Divides by the new count. No u
 s06-P139-3,"Starting value 401, a rise of 31 percent.",,,,"Uses the new value, and reads the difference as a percent. No unit 6 letter."
 s06-P139-4,"Down 13 percent, from 190 divided by 1,450.",,,,Divides by the new value. No unit 6 letter.
 s06-P139-5,"Methane: up 116, then up 61.",,,,Writes the difference and not the percent. No unit 6 letter.
-s06-P139-6,"Water per person last, because it went down.",,,,Orders by direction and not by size. No unit 6 letter.
+s06-P139-6,"Population, up 14. Carbon dioxide, up 8. Methane, up 3. Water per person, down 32.",,,,"Orders with up and down as signs, so the fall comes last. The question counts a fall as a change. No unit 6 letter."
 s06-P139-7,"Nothing is missing, because all three went up.",,,B,Records that rise together taken as proof of a cause.
 s06-P139-8,"Methane rose more, because 116 is bigger than 24.",,,,Compares numbers with different units. No unit 6 letter.
 s06-X139,"20 percent, from 10 divided by 50.",,,,Divides by the new value. No unit 6 letter.
@@ -1052,3 +1052,90 @@ s06-P142-7,Temperatures are rising because carbon dioxide and temperature both w
 s06-P142-7,The Sun got brighter.,,,C,Does not fit the record of the Sun.
 s06-P142-8,"The student is right, because it always goes up and down.",,,,Leaves out how fast the change is. No unit 6 letter.
 s06-X142,"The past warming was faster, because 4 is more than 1.",,,,Compares the amounts and not the rates. No unit 6 letter.
+s06-P143-1,"No, because the panels use the sunlight up.",,,,Takes the use of sunlight for a supply that shrinks. No unit 6 letter.
+s06-P143-2,"Yes, because oil keeps forming.",,,G,Leaves out how slowly it forms.
+s06-P143-3,"Rock B is circled, because it is deep underground.",,,F,Takes depth as enough for any deposit.
+s06-P143-4,The oil moves up before heat and pressure make it.,,,,Puts the movement before the making. No unit 6 letter.
+s06-P143-5,"Drill deeper, because gas is lower down.",,,F,Gas is taken to be under every place.
+s06-P143-6,A river of gas ran under the ground until it got to well 1.,,,,Leaves out the living things and the layers. No unit 6 letter.
+s06-P143-7,No sea life was ever there.,,,,The map shows the same dark mudstone under well 3. No unit 6 letter.
+s06-P143-8,"It will not run out, because new gas is forming.",,,G,New gas is taken to keep up with the pumping.
+s06-X143,(a) Coal is everywhere if you dig deep enough. (b) No.,,,F,Coal is taken to be under every place.
+s06-X143,"(b) Yes, because new coal keeps forming.",,,G,New coal is taken to keep up with the digging.
+s06-X143,(a) Coal is everywhere if you dig deep enough.,,,F,Coal is taken to be under every place.
+s06-P149-1,I got some wrong.,,,,Names no part of the answer. No unit 6 letter.
+s06-P149-2,“Was the summer of 1998 the hottest one?”,,,A,Still asks about one event.
+s06-P149-3,"The Sun did get brighter, but only a little.",,,C,Keeps the Sun as the cause.
+s06-P149-3,"The gases rose too, so they are the cause.",,,B,Gives the match and no mechanism.
+s06-P149-4,More evaporation means more rain in every place.,,,D,Leaves out the movement of the vapor.
+s06-P149-5,"c: 1, because a flood is a sign of warming.",,,A,One event taken as proof of a trend.
+s06-P149-6,Oxygen.,,,,Mixes up what goes in and what comes out in photosynthesis. No unit 6 letter.
+s06-P149-7,"Case B: 94, 88, 82.",,,E,Takes away what leaves and forgets what enters.
+s06-P149-8,Case B goes down from 100.,,,E,Shows more uptake as a fall in the amount.
+s06-P149-9,"Case B, because the forest takes in more.",,,E,Looks only at what leaves.
+s06-P149-10,"The visitor is right, because 6 is more than 5.",,,E,Compares two uptakes and not uptake with what enters.
+s06-P149-11,"Nothing, because the numbers are exact.",,,,Takes a model for the real world. No unit 6 letter.
+s06-X149,"Plan P goes down by 3, because less carbon enters.",,,E,A cut in what enters taken as a fall in the amount.
+s06-X149,"Plan Q goes down by 4, because more leaves than before.",,,E,Compares two uptakes and not uptake with what enters.
+s06-P150-1,"Down, because the tap is lower.",,,E,A cut in what enters taken as a fall in the amount.
+s06-P150-2,"1,200 plants.",,,,Multiplies and does not share out. No unit 6 letter.
+s06-P150-3,Yes.,,,J,"Goes by the number of people, and gives no reason."
+s06-P150-4,"Hill Street: heat less is rank 1, because 240 is the biggest number printed.",,,,Ranks numbers that cover different times. No unit 6 letter.
+s06-P150-5,"It should be the same, because both have four people.",,,J,Goes by the number of people and not by the use of each home.
+s06-P150-6,"Row 3: 5,400, because each home still uses 2.7.",,,J,Leaves out the change in the number of homes.
+s06-P150-7,Each home must be using more.,,,J,Looks at only one of the two causes.
+s06-P150-8,"600 tonnes is a lot, so the problem is solved.",,,,Gives a size with nothing to compare it with. No unit 6 letter.
+s06-P150-8,"It is only 1 percent, so it does nothing.",,,,Takes a small part for zero. No unit 6 letter.
+s06-X150,"The lights, because 150 is more than 45.",,,,Compares a month with a year. No unit 6 letter.
+s06-X150,"The bus, because 45 times 12 is 540.",,,,Uses 12 months and not the 10 school months. No unit 6 letter.
+s06-P151-1,"The second tap, because 400 is more than 10.",,,,Compares a week with a year. No unit 6 letter.
+s06-P151-2,"The ground with plants, because plants push the water off.",,,,Turns the effect of plants around. No unit 6 letter.
+s06-P151-3,"a: 100,000 tonnes.",,,,Reads the amount before the program and not the change. No unit 6 letter.
+s06-P151-4,One tree does nothing.,,,,Takes a small effect for none. No unit 6 letter.
+s06-P151-5,"180 homes, from 600 times 0.3.",,,,Multiplies and does not divide. No unit 6 letter.
+s06-P151-6,Trees: 8 grams of mud.,,,M,Gives one number with nothing to compare it with.
+s06-P151-7,"The student is right, because science picks the biggest number.",,,K,Takes a choice for a finding.
+s06-P151-8,The test makes the stream cleaner.,,,L,Takes measuring for fixing.
+s06-X151,"The river is safe now, because the city measures it.",,,L,Takes measuring for fixing.
+s06-X151,One house can do the same if it tries hard.,,,,Leaves out the size of the area. No unit 6 letter.
+s06-P152-1,It keeps the river low.,,,L,Takes measuring for fixing.
+s06-P152-2,a: constraint. b: criterion.,,,,Swaps the two words. No unit 6 letter.
+s06-P152-3,Nothing.,,,,Gives no reason. No unit 6 letter.
+s06-P152-4,The gauge shows less water.,,,L,Uses the measuring tool as the action.
+s06-P152-5,Drain B is a spare in case A breaks.,,,M,Does not use B as a comparison.
+s06-P152-6,"Result 1 worked, because 6,000 is less than 9,000 last month.",,,M,Compares two different storms and leaves out Drain B.
+s06-P152-7,1: put in a gauge.,,,L,Plans a measurement and no action.
+s06-P152-7,5: compare with how it looks now.,,,M,No matched place and no number.
+s06-P152-8,It is good.,,,,Names no part of the design. No unit 6 letter.
+s06-X152,(a) If the field looks nicer. (b) A picture.,,,M,No measurement and no matched comparison.
+s06-X152,(a) The puddles. (b) A dry day.,,,M,Compares a storm with no storm.
+s06-P153-1,There is no other reason. The tank works.,,,M,Does not check the size of the storm.
+s06-P153-2,a: value. b: consequence.,,,,Swaps the two words. No unit 6 letter.
+s06-P153-3,"1 is R, because the meters save water.",,,L,Takes measuring for fixing.
+s06-P153-4,"Row 3: Plan A, because it is the better plan.",,,K,Uses an opinion and not the criterion.
+s06-P153-5,"Row 3: B, 140 against 125; gives up nothing.",,,,Leaves out the trade-off. No unit 6 letter.
+s06-P153-6,"Plan A, because saving water is the right thing to do.",,,K,Uses a value in place of the criterion.
+s06-P153-7,"Science is right, so the town has nothing to decide.",,,K,Takes a choice for a finding.
+s06-P153-8,I like Plan B too.,,,,Says a favorite and checks nothing. No unit 6 letter.
+s06-X153,"Plan T, because science says that nature is best.",,,K,Uses a value in place of the criterion.
+s06-X153,"Plan S, and the town gives up nothing.",,,,Leaves out the trade-off. No unit 6 letter.
+s06-P144-1,"That is right, because oil keeps forming.",,,G,New oil is taken to keep up with the pumping.
+s06-P144-2,Measure the mud in the stream every week.,,,L,Measuring is taken for protecting.
+s06-P144-3,Only more people could do it.,,,J,The use per person is left out.
+s06-P144-4,"Fish Bay: 1,020, then 1,520, then 2,020.",,,,Adds and does not multiply. No unit 6 letter.
+s06-P144-5,Mill Town must have lost some people.,,,J,Only the number of people is taken to change a total.
+s06-P144-6,"Nothing else could do it, because the table shows the catch.",,,B,Records that change together taken as proof of a cause.
+s06-P144-7,"I agree, because more people always means more harm.",,,J,Only the number of people is used.
+s06-P144-8,"Counting protects the fish, because people know the number.",,,L,Measuring is taken for protecting.
+s06-P144-9,"2 M, because science says what a town should do.",,,K,Science is taken to choose what people should do.
+s06-X144,"(a) The town did not take more water, because the number of people is the same.",,,J,The use per person is left out.
+s06-X144,(b) The town measured the river too little.,,,L,Measuring is taken to change the river.
+s06-P145-1,"Nothing changes, because the village has the same number of people.",,,J,The use per person is left out.
+s06-P145-2,"The paved lot, because more water runs there.",,,,Mixes up running off and soaking in. No unit 6 letter.
+s06-P145-3,The water soaked into the ground and turned into salt.,,,,Water is taken to turn into salt. No unit 6 letter.
+s06-P145-4,A: gold is in every river if you look long enough.,,,F,Gold is taken to be in every place.
+s06-P145-5,A big underground lake with no sand.,,,,Groundwater is taken for a lake. No unit 6 letter.
+s06-P145-6,"River E has gold too, but no one has dug deep enough.",,,F,Gold is taken to be in every place.
+s06-P145-7,"That is right, because rain brings new soil.",,,I,New soil is taken to form right away.
+s06-X145,"Copper is everywhere, and people just found it there first.",,,F,Copper is taken to be under every place.
+s06-X145,A river carried the copper up to the volcanoes.,,,,"Uses the river from the gold case, and has it flow uphill. No unit 6 letter."
