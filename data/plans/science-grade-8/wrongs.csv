@@ -262,7 +262,7 @@ s02-P33-3,4 centimeters,,,J,Measures from the bottom to the top. Draw an arrow f
 s02-P33-4,Pair 1: 4 and 10 millimeters.,,,J,Measures from the bottom to the top of each curve.
 s02-P33-5,The curve stops at 2.,,,,Copies the first graph. Check each point against the numbers. No unit 2 letter.
 s02-P33-6,The tip shakes twice as fast.,,,B,Joins farther with faster. Both curves take 1 second.
-s02-P33-7,Window pane: 50 micrometers. Door: 80 micrometers.,,,J,Measures from the bottom to the top.
+s02-P33-7,Window pane: 60 micrometers. Door: 80 micrometers.,,,J,Measures from the bottom to the top.
 s02-X33,12 millimeters and 3 millimeters.,,,J,Measures from the bottom to the top. Part (b) can still be right.
 s02-X33,"They are the same, because they look equally tall.",,,,Does not read the numbers on the side axis. No unit 2 letter.
 s02-P33-1,The range is 13. 9 is 15 from 6.,,,,Adds in place of taking away. No unit 2 letter.
@@ -297,3 +297,46 @@ s02-X36,X: 12. Y: 20.,,,,Gives the count for 0.05 second. The choice of Y can st
 s02-P35-2,A higher sound.,,,B,Joins amplitude with pitch.
 s02-P35-2,5 and 15.,,,,Gives the count for 0.1 second. Ten of these make one second. No unit 2 letter.
 s02-P35-4,Cards 2 and 3.,,,B,Picks the two cards with the larger amplitude.
+s02-P37-1,"It doubles, because the speed doubles.",,,,"Multiply each speed by itself, and compare 4 with 16. No unit 2 letter."
+s02-P37-2,"Yes, yes, yes.",,,,Gives no reason. Ask what makes the student think so. No unit 2 letter.
+s02-P37-3,The buzzer shook the block.,,,,Tells about the near side. Ask what happened on the far side. No unit 2 letter.
+s02-P37-4,"Air path: speaker, nothing, wrap.",,,,Air is a material too. Ask what is between the speaker and the wrap. No unit 2 letter.
+s02-P37-5,Nothing: no sound; our class.,,,,The class had no vacuum. Ask who said it. No unit 2 letter.
+s02-P37-6,Sound travels when there is air.,,,,Leaves out wood and water. Check the first two rows of the table. No unit 2 letter.
+s02-X37,The air carried bits of the bell outside.,,,I,Has matter travel from the source to the sensor.
+s02-X37,"The bell stopped shaking, so there was no sound.",,,,The page says the bell shakes the same way the whole time. Comment: “Read what the bell does.” No unit 2 letter.
+s02-X37,Sound needs a material to travel.,,,,"True, but it uses neither reading. Ask which numbers show it. No unit 2 letter."
+s02-P38-1,They got bigger.,,,,Particles keep their size. Ask how their motion changed. No unit 2 letter.
+s02-P38-2,A box packed full of dots.,,,,Shows a solid or a liquid. Redraw a few molecules with space between them. No unit 2 letter.
+s02-P38-3,The first particle goes to the end of the row.,,,I,Sends the particle along with the push.
+s02-P38-4,Solid: can. Best card: E.,,,,"Card E shows particles, and nobody tested sound there. Look for a card with a result. No unit 2 letter."
+s02-P38-5,One dot has an arrow from the speaker to the window.,,,I,Sends a particle across the gap.
+s02-P38-5,The empty box has a few dots in it.,,,,An empty space has no particles. Rub them out. No unit 2 letter.
+s02-X38,The iron particles run to the other end.,,,I,Sends the particles along with the tap.
+s02-X38,Sound needs air or iron.,,,,"Fits this record, but it is only a list. Ask what air and iron have in common. No unit 2 letter."
+s02-P39-1,A longer arrow on cart 2.,,,,The two forces are always the same size. This is a repair from day 10. No unit 2 letter.
+s02-P39-2,"A mark, with no reason.",,,,Ask what makes the student think so. No unit 2 letter.
+s02-P39-3,My coil ended at the far end.,,,I,Mixes up the coil with the squeeze. Watch only the tape on the next push.
+s02-P39-4,"Coils 1 and 2 are both to the right at moment 2, and all five at moment 5.",,,I,Lets the coils pile up. Each coil goes back when the squeeze has passed.
+s02-P39-5,One long arrow for both.,,,I,Sends the coil along with the energy.
+s02-P39-6,The sound.,,,,The squeeze stands for the sound. Ask what the squeeze goes through. No unit 2 letter.
+s02-X39,"All the dots are at the right end, and E has a long arrow to the right.",,,I,"Sends the particles along with the energy, in both parts. Count it once."
+s02-X39,The dots go up and down in a wavy line.,,,,Draws a graph or a water surface. Ask which way the tap pushes. No unit 2 letter.
+s02-P40-1,5 joules.,,,,Takes away only the 4. Add the 2 joules in the floor too. No unit 2 letter.
+s02-P40-2,It rides along in the band.,,,I,Sends the particle along with the band.
+s02-P40-3,1 is transmitted. 3 is reflected.,,,,Swaps two words. Transmitted goes through to the other side. No unit 2 letter.
+s02-P40-4,The opening’s arrow bounces back.,,,,The first number for the opening is 0. Read what that column says. No unit 2 letter.
+s02-P40-5,The lining’s arrow for 7 goes on into the next booth.,,,,That energy stays in the lining. End the arrow inside. No unit 2 letter.
+s02-P40-6,"The hard panel, because it sends back 7.",,,,Uses the wrong column. Ask which number reaches the next booth. No unit 2 letter.
+s02-P40-6,"The lining, because it destroys 7 units.",,,H,Loses the energy. Ask where the 7 units are now.
+s02-X40,P travels down the hall with the band.,,,I,Sends the particle along with the band.
+s02-X40,"6 units, and they are gone.",,,H,The number is right. Says that absorbed energy is lost.
+s02-P41-1,I would draw it neater.,,,,Changes how it looks. Ask what the model says about the gap. No unit 2 letter.
+s02-P41-2,"Trembles, jumps, still.",,,,Gives no reason. Ask what the towel does to the energy. No unit 2 letter.
+s02-P41-3,The sound got louder.,,,,Tells about the speaker. Write what the rice did. No unit 2 letter.
+s02-P41-4,"An arrow from the speaker to the rice, with no air.",,,,Leaves out the air. Ask what the speaker touches. No unit 2 letter.
+s02-P41-5,The larger one was a higher sound.,,,B,Mixes up amplitude with pitch. The tone was the same each time.
+s02-P41-6,Dots with arrows that run into the window.,,,I,Sends the particles across the gap.
+s02-X41,Air particles fly from the buzzer to the skin.,,,I,Sends the particles across the gap.
+s02-X41,"The skin still moves, because the buzzer still shakes.",,,,Keeps the source and forgets the gap. Ask what is between them now. No unit 2 letter.
+s02-P40-4,Hard panel: 9.,,,,Leaves out the 1 unit that went into the panel. No unit 2 letter.

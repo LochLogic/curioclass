@@ -329,18 +329,18 @@ science-grade-8,u02-2,36,model,"wave-source model: rest, vibration, waveform, lo
 science-grade-8,u02-2,34,investigation,"clamped ruler at two overhangs, counted from a slow-motion clip or a printed record",day 34; teacher operates; record invented,written,
 science-grade-8,u02-2,32,case,"mirror path with the lamp's light stopped, repair of the unit 1 readiness item",day 32; review of science-grade-8 u01-5 day 26,written,
 science-grade-8,u02-2,36,case,"X32-X36 exits: cello body, drum skin on two scales, tank wave, refrigerator hum, two strings",days 32 to 36; invented for practice; exit only,written,
-science-grade-8,u02-3,,term,medium: the material that a sound travels through,days 37 to 41; new,planned,yes
+science-grade-8,u02-3,38,term,medium: the material that a sound travels through,days 37 to 41; new; day 38; new,written,yes
 science-grade-8,u02-3,,term,compression: a place where particles are squeezed close together,day 40; new,planned,yes
-science-grade-8,u02-3,,term,"reflect, absorb, transmit, for sound","day 40; review of science-grade-6 u01-2 day 10, first used for sound",planned,no
-science-grade-8,u02-3,,model,particles pass energy to neighbors and stay near their own places,"days 38 to 41; review of science-grade-4 u03-2 day 45, now with particles",planned,
-science-grade-8,u02-3,,model,"particles in a solid, a liquid and a gas, and an empty gap",day 38; review of science-grade-7 u01-3 day 15,planned,
-science-grade-8,u02-3,,model,"energy account at a wall: reflected, absorbed and transmitted parts add up",day 40; sound share of MS-PS4-2,planned,
+science-grade-8,u02-3,40,term,"reflect, absorb, transmit, for sound","day 40; review of science-grade-6 u01-2 day 10, first used for sound",written,yes
+science-grade-8,u02-3,38,model,particles pass energy to neighbors and stay near their own places,"days 38 to 41; review of science-grade-4 u03-2 day 45, now with particles",written,
+science-grade-8,u02-3,38,model,"particles in a solid, a liquid and a gas, and an empty gap",day 38; review of science-grade-7 u01-3 day 15,written,
+science-grade-8,u02-3,40,model,"energy account at a wall: reflected, absorbed and transmitted parts add up",day 40; sound share of MS-PS4-2,written,
 science-grade-8,u02-3,,investigation,"buzzer felt through a block and a bag of water, and a short gap of air over a wrapped bowl",day 37; teacher holds the buzzer; no ear contact,planned,
-science-grade-8,u02-3,,investigation,taped spring: follow one coil or follow the squeeze,day 39; teacher operates,planned,
-science-grade-8,u02-3,,investigation,"three predictions with rice: small amplitude, larger amplitude, towel between",day 41; teacher operates,planned,
-science-grade-8,u02-3,,text,one sentence from an archived NASA question page: no sound in empty space,day 37; credit on the page,planned,
-science-grade-8,u02-3,,case,"practice booth: hard panel, soft lining and opening, 10 units each",day 40; invented for practice; no soundproof claim,planned,
-science-grade-8,u02-3,,case,"X37-X41 exits: bell in a jar, iron railing, water tank particles, hallway alarm and curtain, buzzer and drum skin",days 37 to 41; invented for practice; exit only,planned,
+science-grade-8,u02-3,39,investigation,taped spring: follow one coil or follow the squeeze,day 39; teacher operates,written,
+science-grade-8,u02-3,41,investigation,"three predictions with rice: small amplitude, larger amplitude, towel between",day 41; teacher operates; day 41; teacher operates; both levels quiet,written,
+science-grade-8,u02-3,37,text,one sentence from an archived NASA question page: no sound in empty space,day 37; credit on the page,written,
+science-grade-8,u02-3,40,case,"practice booth: hard panel, soft lining and opening, 10 units each",day 40; invented for practice; no soundproof claim,written,
+science-grade-8,u02-3,41,case,"X37-X41 exits: bell in a jar, iron railing, water tank particles, hallway alarm and curtain, buzzer and drum skin",days 37 to 41; invented for practice; exit only,written,
 science-grade-8,u02-4,,term,receptor: a part that responds to one kind of input and sends a signal,"days 42 and 43; review of science-grade-6 u01-3 day 13, extended to sound, smell and touch",planned,no
 science-grade-8,u02-4,,term,hair cell: a cell in the ear that moves with sound and starts an electrical signal,day 42; new,planned,yes
 science-grade-8,u02-4,,term,"nerve and signal: the message to the brain is electrical, not the sound itself",day 42; review of science-grade-6 u06-2 day 144,planned,no
@@ -365,3 +365,7 @@ science-grade-8,u02-1,31,term,"vibration: a motion to one side of a rest positio
 science-grade-8,u02-1,31,skill,"read and plot displacement against time for one point, with plus and minus sides of rest",day 31; model numbers; review of science-grade-8 u01-3 day 13 for equal steps,written,
 science-grade-8,u02-1,31,case,"X27-X31 exits: boat horn and plastic sheet, soft and loud speaker note, wooden and steel bar, gong and wood block, ringing steel bell record",days 27 to 31; invented for practice; exit only,written,
 science-grade-8,u02-2,36,case,"days 32 to 36 practice: string plucked four times, box lid, glass, window pane, door, cord and rope waves, four cards, two plucked bands, toaster boundary",days 32 to 36; invented for practice,written,
+science-grade-8,u02-3,37,term,vacuum: a space with no material in it,day 37; new,written,yes
+science-grade-8,u02-3,40,term,"compression: a crowded place in the air, where particles are squeezed close together","day 40; new sense, not squeezing rock in science-grade-6 u04-3 day 103",written,yes
+science-grade-8,u02-3,41,model,sound model with crowded bands in the gap and a moving receiver,day 41; extends the model of days 27 and 28,written,
+science-grade-8,u02-3,37,investigation,"buzzer felt through a block and a bag of water, and a quiet speaker above a wrapped bowl","day 37; teacher holds both; no ear contact; shows that it gets through, not how much",written,
