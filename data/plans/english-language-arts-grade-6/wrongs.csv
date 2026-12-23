@@ -561,3 +561,22 @@ s03-X66a,Both of them say a tornado is certain.,,,A,"A possible event is called 
 s03-X66b,It sounds serious.,,,W,No words are copied from either place.
 s03-X67a,"The ad, because it sounds sure.",,,C,A confident voice is taken as a reason to believe.
 s03-X67b,It never misses.,,,W,"The claim is copied, and nothing from the ad shows what is missing."
+s03-X68a,I want to talk about heat.,,,X,starts over and leaves the partner out
+s03-X68b,How cold will it get?,,,W,"neither page helps, and no detail is given"
+s03-Q69o,A useful notice should be close to the action.,,,E,one word is changed and the rest is copied
+s03-Q69c,Nothing. You can search for it.,,,S,a title alone is taken as enough
+s03-Q69d,That the gadget works.,,,C,an exact quotation is taken as proof
+s03-Q69e,"Yes, if the wind is strong.",,,W,no words from the page
+s03-X69a,"Quotation marks are right, and the gaps in the entry are empty.",,,S,only the printed title and address stand
+s03-X69b,Meteorologists often rely on large computer programs (National Severe Storms Laboratory).,,,E,one word is swapped and the rest is copied
+s03-X69b,Big programs help judge if tornadoes could form.,,,R,the idea has no credit
+s03-Q70b,When will the rain reach town?,,,D,still asks for the time
+s03-Q70d,"Neither one, because forecasts are guesses.",,,W,no words from the page
+s03-Q70f,I kept “what day will the next blizzard come?” because I want to know.,,,D,keeps a demand that no page can meet
+s03-X70a,What day will hail hit my street?,,,D,keeps the date that no page can give
+s03-X70b,They grow differently.,,,W,no page is named and no detail is given
+s03-Q71a,In the left box: Mara felt that it was her fault.,,,U,a guess is written as something that happens
+s03-Q71b,"One, because rain does that.",,,M,a story detail is used as evidence about real storms
+s03-Q71c,It rained at noon.,,,I,an expected line is read as something seen
+s03-X71a,The storm will reach us before supper.,,,U,a prediction is called something seen
+s03-X71b,The farm log proves that the storm will reach them.,,,M,a story log is used as scientific proof
