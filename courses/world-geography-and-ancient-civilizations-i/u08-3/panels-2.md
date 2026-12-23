@@ -9,6 +9,8 @@ credit: ours
 
 <style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
 
+Use this page for Part 2.
+
 ## Page 3
 
 Turn this page over when your teacher starts part 2.
