@@ -19,6 +19,7 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 151 (s04-X151b), Exit box.** Invented for practice. Envelope: "Water Group, 8 Elm Road, Maple Grove NH 03000." Ask: Write the last line again with its comma.
 
+<!-- keyread: choices s04-X152 -->
 - **Day 152 (s04-X152), individual slip.** Invented for practice. Reader: "I need the step's purpose before the invitation." Source: "Staff inspect a cover to find damage." Ask: Write one letter sentence that gives the purpose.
 
 - **Day 152 (s04-X152b), Exit box.** Invented for practice. Words: "cover" and "care". Ask: Write a sentence that says which word is an abstract noun.

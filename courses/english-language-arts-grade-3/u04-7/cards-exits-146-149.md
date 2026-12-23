@@ -20,4 +20,4 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 148 (s04-X148), individual slip.** Invented for practice. Source: "Workers check the gate handle each week. A stiff handle can stop the gate from closing." Ask: Write a short script piece. Give a beginning and the handle fact. Join the fact to why it matters with a link word. End with a closing.
 
-- **Day 149 (s04-X149), individual slip.** Invented for practice. Cue plan: "Read aloud [slow down], then hurry the last fact." Peer: "I lost that fact." Ask: Write the plan line again so the listener keeps the last fact.
+- **Day 149 (s04-X149), individual slip.** Invented for practice. Cue plan: "Read aloud [slow down], then hurry the last fact." Peer: "I lost that fact." Ask: Write the plan line again so the listener keeps the last fact. Put your cue in brackets.
