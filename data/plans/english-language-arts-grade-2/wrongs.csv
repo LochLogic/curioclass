@@ -386,7 +386,7 @@ s03-A54,Cub.,,,T,the vowel sound is misread
 s03-A55,Reads oak as ock.,,,T,the vowel team is read as a short vowel
 s03-A56,Reads some like home.,,,AM,an irregular word is read as if it were regular
 s03-A57,Reads done like bone.,,,AM,an irregular word is read as if it were regular
-s03-A58,Reads the same wrong word again.,,,S,no word is corrected from its letters
+s03-A58,Reads two or more words wrong again on the reread.,,,S,no word is corrected from its letters
 s03-A59,Names a word that was never misread.,,,S,no word was fixed from its letters
 s03-A59b,The picture told me the word.,,,S,the word is taken from the picture
 s03-A60,Says nothing; the notes were copied from the neighbor.,,,D,copying with no own contribution
@@ -476,7 +476,7 @@ s03-X104,I fly to a pink flower. Pollen sticks to my body.,,,B,the sentences are
 s03-X104,On the pink flower.,,,O,a fragment
 s03-X104,I went to a flower.,,,Z,no detail
 s03-X105,Points to Butterflies sleep at night.,,,C,a fact in neither source
-s03-X105b,Points to Source A.,,,C,a source that does not give the fact
+s03-X105b,Points to nectar.,,,C,"the label names what the butterfly drinks, not the dust in the drawing"
 s03-X106,Pollen sticks to body.,,,O,"a fragment, the plan words said in a row"
 s03-X106,A moth eats the pollen.,,,C,a fact the plan words do not give
 s03-X107,A dusk bug rests on the plant.,,,S,dusty is read from its first letters

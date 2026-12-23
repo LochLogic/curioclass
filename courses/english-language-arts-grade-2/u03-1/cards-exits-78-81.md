@@ -12,7 +12,7 @@ Read one prompt at a time. Announce invented cases. Keep each new card covered u
 
 ## Day 78
 
-- **s03-X78v2.** Reread aloud twice the first paragraph of A Butterfly Visits (Butterflies visit in the daytime); say first that probes means pokes in to look. Say: "Use so or because to join what the butterfly probes the flower for with the reason it wants that."
+- **s03-X78v2.** Reread aloud twice the first paragraph of A Butterfly Visits (Butterflies visit in the daytime); say first that probes means pokes in to look. Say: "What does the butterfly want from the flower, and why does it want it? Use so or because."
 - **s03-X78bv2.** Reread aloud twice article 01-c, paragraph 4 (A big difference). Say: "Say the word for an animal like the butterfly that moves pollen between plants."
 - **s03-X78F.** Say "rattle." Read "I hear a rattle." Repeat "rattle." Write the word you hear. Child slip: Write the missing word. I hear a ____.
 

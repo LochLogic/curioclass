@@ -21,7 +21,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 ## Day 105
 
 - **s03-X105.** This card is invented for practice. Show the sources. Source A: "A butterfly sips nectar with a long tongue." Source B: "Pollen sticks to its body when it lands." Show two poster lines: "Butterflies sleep at night." "Pollen sticks to its body." Say: "Point to the line the sources support."
-- **s03-X105b.** Same lines. Show two labels: "Source A" and "Source B". Say: "Point to the source that backs that line."
+- **s03-X105b.** Now show a drawing: a butterfly on a flower, with yellow dust on its body and an empty label line pointing to the dust. Show two labels: "pollen" and "nectar". Say: "Point to the label for this part of the drawing." Keep the drawing covered until s03-X105 is answered.
 - **s03-X105F.** Say "lockable." Read "The box is lockable." Repeat "lockable." Write the word you hear. Child slip: Write the missing word. The box is ____.
 
 Each child points twice on a personal copy. Check the line and label separately.
