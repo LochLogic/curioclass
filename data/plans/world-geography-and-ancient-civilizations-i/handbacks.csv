@@ -741,3 +741,5 @@ from_day,to_day,what,where,minutes,error,note
 146,147,s11-P146-5,own,0,,Checked in class. Stays in the folder. No class time of its own.
 147,148,s11-P147-4,own,0,,Checked in class. Stays in the folder. No class time of its own.
 148,149,s11-P148-5,own,0,,Checked in class. Stays in the folder. No class time of its own.
+150,151,s11-P150-4,own,0,U,Checked in class. Stays in the folder. No class time of its own.
+151,152,s11-P151-3,own,0,F,Checked in class. Stays in the folder. No class time of its own.

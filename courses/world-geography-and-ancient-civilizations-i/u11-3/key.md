@@ -27,6 +27,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P150-3** My jar and my city page make me ask what people painted. The mural card could show that. Row 4 of the Report check. Tick or circle it on day 151. Accept any source on the list with a question that fits it. (G)
 
+**s11-P150-4** The tile, because it was made and used at that time. The label was written much later by someone who studied the tile. (U)
+
 **s11-X150** Record C, because the seeds were found inside the rooms. Accept that a picture shows an idea and seeds are the plants themselves. The letter alone earns no credit. (G)
 
 **s11-X150b** No. Record B got its words from Record A. Accept that B copied, or that nobody looked at the pot again. (F)
@@ -34,6 +36,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 **s11-P151-1** Moche potters had special skills. The water jar and the city page both support this. Row 5 of the Report check. Tick or circle it on day 152. The two sources must not copy each other. (F)
 
 **s11-P151-2** They cannot show how the potters were treated. Accept any real gap that fits the student’s idea. (T)
+
+**s11-P151-3** When each maker worked separately, and neither one copied the other. Accept that a copy adds nothing new. (F)
 
 **s11-X151** People here made cloth. Loom weights lay in one room, and the list names weavers next door. Score two parts, the claim and the two details. Details with no claim earn one part. (F T)
 

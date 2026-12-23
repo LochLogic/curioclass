@@ -9,7 +9,7 @@ credit: ours
 
 Each student writes a short report on one society, Maya, Moche or Nazca. The report answers the unit question. It is written on lined paper over five days, and it is 250 to 350 words long.
 
-**Before day 149.** Print the section 11.3 pack once for each student and staple it. It holds Your report, Three societies, Report map and time line, Source log, and The worn tile.
+**Before day 149.** Print the section 11.3 pack once for each student and staple it. It holds the day 149 student page, Your report, Three societies, Report map and time line, Source log, The worn tile, and the student pages for days 150 and 151, in that order.
 
 **Before day 150.** Print the source packs, one kind for each society. Each student gets only the pack for the chosen society. Print about 12 of each, because you will not know the count until day 149.
 
