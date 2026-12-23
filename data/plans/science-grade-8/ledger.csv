@@ -312,3 +312,45 @@ science-grade-8,u01-4,22,case,product E4: three cardboard cushions and a supplie
 science-grade-8,u01-4,22,case,"exit: three foam box inserts, smooth and ridged, where the thickest does not fit","invented for practice, exit day 22",written,
 science-grade-8,u01-5,25,case,"assessment: museum trolley and rigid stop, with and without a bumper, 12 and 7 newtons",invented for practice; held for day 25,written,
 science-grade-8,u01-5,25,investigation,assessment: plan a net force test and a mass test for the museum trolley,review of science-grade-8 u01-2 day 8,written,
+science-grade-8,u02-1,,term,vibration: a back-and-forth motion past a rest position,"days 30 and 31; review of science-grade-1 u04-1 day 28, now with a rest position and a record",planned,no
+science-grade-8,u02-1,,model,"sound model: source, gap and receiver, with marks for observed and idea to test","days 27 to 41; first drawn day 27, boundary and energy arrows day 28",planned,
+science-grade-8,u02-1,,routine,"question board in three columns: Source, Gap, Receiver",day 28; answered days 36 to 41,planned,
+science-grade-8,u02-1,,investigation,"quiet speaker near a wrapped bowl: rice before, during and after","day 27; teacher holds the speaker, six tables",planned,
+science-grade-8,u02-1,,material,"sound kit: wrapped bowl and rice, rubber band on a box, ruler, spoon on a string","days 27 to 31; goggles, no ears against anything",planned,
+science-grade-8,u02-1,,skill,read a graph of displacement against time for one point,day 31; model numbers,planned,
+science-grade-8,u02-1,,case,"X27-X31 exits: boat horn and plastic sheet, soft and loud horn, wooden and steel bar, gong and wood block, steel bell record",days 27 to 31; invented for practice; exit only,planned,
+science-grade-8,u02-2,,term,waveform: the curve through the points of a sound record,day 32; new,planned,yes
+science-grade-8,u02-2,,term,amplitude: the distance from rest to a top,"days 32 to 36; review of science-grade-4 u03-1 day 42, now read from numbered axes",planned,yes
+science-grade-8,u02-2,,term,"wavelength: the distance from one top to the next, read from a distance graph","day 34; review of science-grade-4 u03-1 day 42, now with numbers",planned,yes
+science-grade-8,u02-2,,term,frequency: the number of whole vibrations in one second,"days 34 to 36; new sense, not how often storms or floods occur",planned,yes
+science-grade-8,u02-2,,term,"pitch: how high or low a sound is, set by its frequency",day 35; new,planned,yes
+science-grade-8,u02-2,,model,one wave shown two ways: displacement against time and displacement against distance,day 34,planned,
+science-grade-8,u02-2,,model,"wave-source model: rest, vibration, waveform, louder and higher",day 36; used to day 44,planned,
+science-grade-8,u02-2,,investigation,"clamped ruler at two overhangs, counted from a slow-motion clip or a printed record",day 34; teacher operates; record invented,planned,
+science-grade-8,u02-2,,case,"mirror path with the lamp's light stopped, repair of the unit 1 readiness item",day 32; review of science-grade-8 u01-5 day 26,planned,
+science-grade-8,u02-2,,case,"X32-X36 exits: cello body, drum skin on two scales, tank wave, refrigerator hum, two strings",days 32 to 36; invented for practice; exit only,planned,
+science-grade-8,u02-3,,term,medium: the material that a sound travels through,days 37 to 41; new,planned,yes
+science-grade-8,u02-3,,term,compression: a place where particles are squeezed close together,day 40; new,planned,yes
+science-grade-8,u02-3,,term,"reflect, absorb, transmit, for sound","day 40; review of science-grade-6 u01-2 day 10, first used for sound",planned,no
+science-grade-8,u02-3,,model,particles pass energy to neighbors and stay near their own places,"days 38 to 41; review of science-grade-4 u03-2 day 45, now with particles",planned,
+science-grade-8,u02-3,,model,"particles in a solid, a liquid and a gas, and an empty gap",day 38; review of science-grade-7 u01-3 day 15,planned,
+science-grade-8,u02-3,,model,"energy account at a wall: reflected, absorbed and transmitted parts add up",day 40; sound share of MS-PS4-2,planned,
+science-grade-8,u02-3,,investigation,"buzzer felt through a block, a bag of water and a container of air",day 37; teacher holds the buzzer; no ear contact,planned,
+science-grade-8,u02-3,,investigation,taped spring: follow one coil or follow the squeeze,day 39; teacher operates,planned,
+science-grade-8,u02-3,,investigation,"three predictions with rice: small amplitude, larger amplitude, towel between",day 41; teacher operates,planned,
+science-grade-8,u02-3,,text,one sentence from an archived NASA question page: no sound in empty space,day 37; credit on the page,planned,
+science-grade-8,u02-3,,case,"practice booth: hard panel, soft lining and opening, 10 units each",day 40; invented for practice; no soundproof claim,planned,
+science-grade-8,u02-3,,case,"X37-X41 exits: bell in a jar, iron railing, water tank particles, hallway alarm and curtain, buzzer and drum skin",days 37 to 41; invented for practice; exit only,planned,
+science-grade-8,u02-4,,term,receptor: a part that responds to one kind of input and sends a signal,"days 42 and 43; review of science-grade-6 u01-3 day 13, extended to sound, smell and touch",planned,no
+science-grade-8,u02-4,,term,hair cell: a cell in the ear that moves with sound and starts an electrical signal,day 42; new,planned,yes
+science-grade-8,u02-4,,term,"nerve and signal: the message to the brain is electrical, not the sound itself",day 42; review of science-grade-6 u06-2 day 144,planned,no
+science-grade-8,u02-4,,term,memory: information the brain stores and uses later,"days 42 to 45; review of science-grade-4 u06-2 day 101, now stored by the brain and not the sense organ",planned,yes
+science-grade-8,u02-4,,model,"ear added to the sound model: eardrum, small bones, hair cells, nerve, brain","day 42; review of science-grade-8 u01-2 day 11, the touch path",planned,
+science-grade-8,u02-4,,model,"energy against amplitude at one frequency: twice the amplitude, four times the energy","days 43 and 44; model numbers, no formula",planned,
+science-grade-8,u02-4,,skill,join two sources and state one limit of a source,days 42 and 43; P1 on day 43,planned,
+science-grade-8,u02-4,,text,"source cards H, V, S and B on hearing, sight, smell and the brain",days 42 and 43; H and B return with E2 on day 45,planned,
+science-grade-8,u02-4,,investigation,"bead lane: three bends of one clamped ruler, three trials each","day 44; teacher operates; distance is a sign of energy, not joules",planned,
+science-grade-8,u02-4,,case,"product P1: a garden visitor's four inputs, a step and a memory","day 43; mended day 44, then frozen",planned,
+science-grade-8,u02-4,,case,"assessment: rubber inspection strip and detector (E1), inspection booth tone (E2)",invented for practice; held for day 45,planned,
+science-grade-8,u02-4,,routine,"repair cards by error letter, with a recheck","day 46; review of science-grade-8 u01-5, planned only",planned,
+science-grade-8,u02-4,,case,"X42-X44 exits: kettle path, cook and smoke, wave tank paddle",days 42 to 44; invented for practice; exit only,planned,
