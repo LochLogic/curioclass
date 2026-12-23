@@ -459,7 +459,6 @@ sc2-E13,We could fix the fountain ourselves.,,,Z,an unsafe step taken alone
 sc2-E13,Only grown-ups can help.,,,Z,a class taken to have no safe way to help
 sc2-X96a,It is a tiny flag at the cove.,,,M,"the mark taken as the thing itself, key skipped"
 sc2-X96a,Selects the tent as the ramp mark.,,,M,"a symbol guessed, key skipped"
-sc2-X96b,I think the lamp helps boats.,,,V,a claim with no evidence from the card
 sc2-X96b,Circles On the pier.,,,x,Location alone does not show that boats see the light.
 s01-P1-1,Big for every card.,,,G,misses the smaller fact to find
 s01-P1-2,There is glue.,,,A,states a detail without asking
@@ -746,3 +745,6 @@ s03-X29b,Brave leaders help others reach safety.,,,P,the covered model's closing
 s08-X82,"Jun earns by selling, because shelving books is work.",,,A,work with no pay taken for a way of earning
 s04-E8,Joins an office to drives the bus.,,,D,a hired helper's job taken for an elected office's
 s05-E10,"Circles the mountain, because north is the top of the page.",,,C,north taken as the page top
+sc2-X96c,"I think the lamp helps boats, because it is on the pier.",,,x,Where the lamp is does not show how it helps boats.
+sc2-E11,The other way lost the vote.,,,x,"The vote tells how we picked, not what ran short. Ask what we did not have enough of."
+sc1-E1b,How warm should a tortoise home be?,,,C,The question is said again instead of a fact to look up.
