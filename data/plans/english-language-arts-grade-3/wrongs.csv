@@ -1108,7 +1108,7 @@ s04-X120,"Fresh water is safe to drink, so the sign is not needed.",,,AL,treats 
 s04-X120,I like the sign because it is nice.,,,M,liking alone
 s04-X120,The sign talks about a bay and a creek.,,,L,no opinion stated
 s04-X120,"Yes, because visitors like boats and the beach.",,,A,reasons that do not use the sign
-s04-X120,"Yes, because the sign names salt water and a safe creek.",,,O,no closing sentence
+s04-X120,"Yes, because the sign names salt water and fresh water.",,,O,no closing sentence
 s04-X121v2,It can carry litter.,,,B,a small detail as the idea
 s04-X121v2,The lake water is safe to drink.,,,AL,a claim about safety the part does not make
 s04-X122v2,Flocculation,,,E,reverses the order of the arrows
@@ -1128,10 +1128,10 @@ s04-X126v2,A is about supply and B is about rain.,,,F,"differences only, no shar
 s04-X127v2,Fixing a leaky pipe helps.,,,B,one example as the whole idea (any single example of the part)
 s04-X127v2,Turn off the tap and fix the pipe.,,,C,the examples listed with no joining idea
 s04-X128,"Access, because the note names a creek.",,,AQ,filed under the wrong category
-s04-X128,"Pollution, because the fish died.",,,A,a fact the note does not state
+s04-X128,"Solutions, because the paint was cleaned up.",,,A,a fact the note does not state
 s04-X129v2,Boreholes are deep wells with pumps.,,,C,restates the first sentence with no link
 s04-X129v2,"More people used the sources, so the boreholes broke down.",,,E,reverses cause and result
-s04-X130,Yes.,,,AJ,yes alone or a yes-or-no question where detail was asked
+s04-X130,Yes.,,,AJ,"yes alone, or a yes-or-no question that asks for no detail"
 s04-X130,I like swimming in the stream.,,,AH,changes the subject
 s04-X131,They stands for particles.,,,I,Names what is caught instead of what catches it.
 s04-X132,A is about a tap and B is about a pond.,,,F,"a shared point only, no choice"
@@ -1173,8 +1173,8 @@ s04-A7,A pipe is damaged. A list is posted. Everyone can see it.,,,C,details lis
 s04-A8,Slowly is an adverb.,,,G,names the class with no job
 s04-A9,The workers checks the pump.,,,H,a verb that does not match a plural subject
 s04-A9,The workers check the pump. It reports the damage.,,,I,a pronoun that does not match the plural noun
-s04-A10,Why prefer prevention? The basket stops all litter from entering.,,,AU,contradicts the passage
-s04-A10,Why a sign? Visitors like clean streams.,,,A,an unstated reason as evidence
+s04-A10,Why did the basket keep all litter out of the water?,,,AU,contradicts the passage
+s04-A10,Why do visitors like clean streams?,,,A,asks for a reason the passage never states
 s04-A11,The author thinks litter baskets should come first.,,,J,the reader's judgment given to the author
 s04-A12,A place to keep money.,,,D,a familiar meaning that does not fit
 s04-A13,The residents grab the stream.,,,K,the nonliteral phrase read as a physical action
@@ -1276,7 +1276,7 @@ s04-X153b,I read it fast with no stop.,,,Z,rushes past the meaning boundary
 s04-X154v2,The stirring step makes the clumps big enough to sink.,,,B,one step given as the idea
 s04-X154v2,Workers can skip a step.,,,A,a claim the part does not state
 s04-X155,Water flow again.,,,AA,a fragment
-s04-X155,"The repair mattered, pause here, because water flows.",,,AB,a spoken cue inside the message
+s04-X155,The repair made it rain. The rain filled the drain.,,,A,a result the source does not state
 s04-X156,The table.,,,AJ,a source without the detail asked for
 s04-X156,I think waiting is bad.,,,AF,a preference with no studied evidence
 s04-P120-1,"reflekt, explane, wauter, sorce",,,x,spells by sound alone
@@ -1655,7 +1655,7 @@ c1-A78s,says a different word and goes on,,,R,guessed from the first letters
 c1-A79a,Do you like carts?,,,A,"a liking, not a question the words answer"
 c1-A79a,Who built the library?,,,A,a question the article cannot answer
 c1-A79b,The cart is fast.,,,E,a detail the article does not give
-c1-A79b,Volunteers help.,,,G,no words copied from the article
+c1-A79b,They help a lot.,,,G,no words copied from the article
 c1-A79c,The cart has 120 books.,,,B,"one detail, not the main idea"
 c1-A79c,It is about a cart.,,,B,"a topic, not an idea"
 c1-A79d,The cart has eight stops.,,,E,a detail with no link to the main idea
@@ -1740,16 +1740,16 @@ c2-A157L1,It tells who ran.,,,AG,the function named wrongly
 c2-A157L1,It is a noun.,,,AG,the word named wrongly
 c2-A157L2,The childs carried the boxs.,,,AF,plurals formed by adding s to both
 c2-A157L2,The child carried the box.,,,AF,plurals not formed
-c2-A157L3,Bravery.,,,AG,a word with no sentence
-c2-A157L3,He is bravery.,,,AG,the word used as the wrong kind of word
+c2-A157L3,Courage.,,,AG,a word with no sentence
+c2-A157L3,He is courage.,,,AG,the word used as the wrong kind of word
 c2-A157L4,jumped and rided,,,AF,a regular ending put on an irregular verb
 c2-A157L4,jump and ride,,,AF,the past tense not formed
 c2-A157L5,"walked, walked, walked",,,AF,one tense used three times
 c2-A157L5,"walking, walks, walked",,,AF,tenses out of place
-c2-A157L6,The girl runs. Mia lost their hat.,,,AF,only one mistake fixed
-c2-A157L6,The girls runs. Mia lost her hat.,,,AF,verb left wrong
-c2-A157L7,"more tall, most fast",,,AH,more and most used where an ending fits
-c2-A157L7,"tallest, faster",,,AH,the two forms swapped
+c2-A157L6,The girl runs. The boys ate his own lunches.,,,AF,only one mistake fixed
+c2-A157L6,The girls runs. The boys ate their own lunches.,,,AF,verb left wrong
+c2-A157L7,"more old, most fast",,,AH,more and most used where an ending fits
+c2-A157L7,"oldest, faster",,,AH,the two forms swapped
 c2-A157L8,I like the shelf. It is nice.,,,AG,no joining word
 c2-A157L8,The shelf is big and because it is red.,,,AG,joining words misused
 c2-A157L9,A book. A big book. A red book.,,,AG,"phrases, not sentences"
@@ -1764,8 +1764,8 @@ c2-A157L13,Tess book,,,AJ,no apostrophe
 c2-A157L13,Tesss book,,,AJ,the apostrophe left out
 c2-A157L14,freind,,,AK,the mistake left as it was
 c2-A157L14,frend,,,AK,a new misspelling
-c2-A157L15,"stoped, hopped",,,AK,the spelling rules swapped
-c2-A157L15,"stopped, hopeed",,,AK,the rule for hope missed
+c2-A157L15,"claped, racced",,,AK,the spelling rules swapped
+c2-A157L15,"clapped, raceed",,,AK,the rule for race missed
 c2-A157L16,bus,,,AK,guide words misused
 c2-A157L16,bolt,,,AK,guide words misused
 c2-A157r1,reads the first word and says the ending means nothing,,,T,affix meaning missing or from another affix
