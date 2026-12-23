@@ -4,7 +4,7 @@ course: science-grade-7
 unit: 6.6
 version: draft
 credit: ours
-teacher_note: Copy the two sheets eight times and cut each one on the dashed line. That makes eight sets of four cards. Collect the cards after the day 158 answer check.
+teacher_note: Copy the two sheets eight times, on one side only, and cut each one on the dashed line. That makes eight sets of four cards. Collect the cards after the day 158 answer check.
 ---
 # Unit 6 answer cards
 
