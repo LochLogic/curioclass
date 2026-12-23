@@ -17,10 +17,10 @@ Teacher only. Keep apart from the child pieces (packet-check-2-day-94.md); never
   - Answer: The water reached the second fence post by noon. Also accept: it rained; boats were taken up the hill.
   - Wrong: Both say eleven boats. (error N, a detail only the Notice says taken as in both)
 - **E2** asks: On the Letter and the Notice, write one detail only the Letter says.
-  - Answer: Dessa Orr stood on the bridge at dawn and watched the river climb, or the bridge keeper helped boats up the hill.
+  - Answer: Dessa Orr stood on the bridge at dawn and watched the river climb, or she helped boats up the hill. Also accept: it rained for two days; nine boats. Rain or boats with no number is in both accounts, so it is not yet seen.
   - Wrong: The Letter says the water reached the second fence post. (error N, a shared detail taken as only the Letter)
 - **E3** asks: On the Letter and the Notice, write one thing the two accounts say differently, and what each says.
-  - Answer: Days of rain: two in the Letter, three in the Notice; or boats: nine in the Letter, eleven in the Notice.
+  - Answer: Days of rain: two in the Letter, three in the Notice; or boats: nine in the Letter, eleven in the Notice. Also accept how each teller knew: the Letter's writer watched from the bridge, and the Notice's writer was told by a neighbor.
   - Wrong: Both say the second fence post. (error O, no difference found)
   - Wrong: The Notice is wrong. (error O, a difference taken as a lie)
 - **E4** asks: On the Letter, circle yes or no: did the teller have their own way of knowing about the flood.
