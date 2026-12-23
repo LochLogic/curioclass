@@ -680,3 +680,27 @@ s03-T3b,"The formal line said again, word for word",,,P,
 s03-T1c,Loose facts with no path to an answer,,,N,
 s03-T2c,Holds up a picture of a storm and says nothing about it,,,O,
 s03-T3c,"The formal line said again, word for word",,,P,
+s04-Q87e,He wrote a letter to London.,,,A,tells what he did and stops there
+s04-Q87e,He was a genius.,,,J,no place in the profile is given
+s04-X87a,Her name is Asha and she is a reader.,,,A,names her and stops
+s04-X87a,She compared three copies.,,,A,repeats what she did
+s04-X87b,Because she is a careful person.,,,J,no detail from the opening
+s04-Q88e,"He wrote a letter, then he read the names, then he went to Egypt.",,,A,"events in a row, with nothing said about what each adds"
+s04-Q88e,He was very smart and never gave up.,,,J,no place in the profile
+s04-X88a,It is about Luis and a mark.,,,A,names the subject and stops
+s04-X88b,It says he grouped the marks.,,,A,repeats the sentence with nothing about what it adds
+s04-Q89c,"Yes, *that* has *hat* in it, so it means something you wear.",,,D,a familiar piece settles the whole word
+s04-Q89e,It is about three members of the crew.,,,B,"the topic, with nothing about its job"
+s04-X89a,It is about a child who carved on a box.,,,B,"the topic, with nothing about its job"
+s04-X89b,Somebody who makes things.,,,D,nothing from the part *glyph*
+s04-Q90b,It means writing.,,,D,the root alone; *re-* is left out
+s04-X90a,It is about clay.,,,B,"the topic, with nothing about chapter 1"
+s04-X90b,The tablet was full of postscript.,,,D,any writing at all; *post-* is left out
+s04-Q91a,"I guessed right, so I didn't look.",,,F,no check
+s04-Q91b,"Meaning 1, having the power to decide.",,,E,"the first meaning, with no look at the chapter"
+s04-X91a,It is about matching copies.,,,B,"the title, with no problem named"
+s04-X91b,"Meaning 2, sending a page by telephone line. It was in the entry.",,,E,no look at the passage
+s04-X91b,"My guess was a sketch, and that is fine.",,,F,no check
+s04-Q92f,The last chapter is about letters.,,,B,"the topic, with nothing about chapter 1"
+s04-X92a,It is about signs for sounds.,,,A,names the subject and explains no example
+s04-X92b,It adds a chapter called Sounds.,,,B,the title does all the work
