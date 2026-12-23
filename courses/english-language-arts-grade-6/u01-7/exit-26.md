@@ -4,9 +4,11 @@ course: english-language-arts-grade-6
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold for day 26 Exit ticket. Print one half slip per student. Collect the first response. Print a paper response route. Use individual files for typing and record access separately.
+teacher_note: Release only in Exit ticket on day 26. Use the large-print or accessible copy of the same words.
 ---
-# Two ways to address an audience
+# Day 26 exit ticket
+
+Name: ____________________________    Date: ______________
 
 **To a friend.** Ari says, “Me and Jo was checking.”
 
@@ -14,18 +16,14 @@ teacher_note: Hold for day 26 Exit ticket. Print one half slip per student. Coll
 
 Ari and Jo found a blank label.
 
-How could Ari use the minutes to check the wording for a committee update?
+**L.6.1e.** How could Ari use the minutes to check the wording for a committee update?
 
-____________________________________________________________________________
+| Your explanation |
+|---|
+| <br><br><br><br><br>&nbsp; |
 
-____________________________________________________________________________
+**L.6.1e.** What two-sentence committee update would you write as Ari?
 
-____________________________________________________________________________
-
-What two-sentence committee update would you write as Ari?
-
-____________________________________________________________________________
-
-____________________________________________________________________________
-
-____________________________________________________________________________
+| Your two sentences |
+|---|
+| <br><br><br><br><br><br>&nbsp; |

@@ -57,10 +57,10 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s01-X21,repair,5,E,"Numbers: 1 for E, order two events from chapters 15 and 16; 2 for a missing time or place."
 22,23,s01-X22,repair,5,H,"Numbers: 1 for H, 2 for B, 3 for a missing detail or next step."
 23,24,s01-X23a s01-X23b,repair,5,J,"Numbers: 1 for J, 2 for P or Q, 3 for F or a missing reason."
-24,25,s01-X24a s01-X24b,repair,5,K,Return the role and intensive slips. Match case to its job or remove emphasis to locate the subject.
-25,26,s01-X25,repair,5,N,"Return first paper or file with one written cue. Name the intended speaker, plural owners or unclear referent."
-26,27,s01-X26a s01-X26b,repair,5,O,Return the private explanation and update. Cue audience fit or the subject form. Keep pending digital acts separate.
-27,28,s01-X27a s01-X27b,repair,5,J,"Numbers: 1 for J, 2 for F, 3 for Q."
+24,25,s01-X24a s01-X24b,repair,5,K,"Numbers: 1 for K, 2 for L, 3 for an empty blank."
+25,26,s01-X25,repair,5,N,"Numbers: 1 for M, 2 for W, 3 for N, 4 for a line left out."
+26,27,s01-X26a s01-X26b,repair,5,O,"Numbers: 1 for O, 2 for K, 3 for a missing part or no particular words to check."
+27,28,s01-X27a s01-X27b,repair,5,J,"Numbers: 1 for J, 2 for F or a missing reason, 3 for Q."
 28,29,s01-X28a1 s01-X28a2 s01-X28b1 s01-X28b2,repair,5,C,"Numbers: 1 for C, 2 for E, 3 for A or a missing action. Underlined words are the reading cue. The cards return to the teacher for private readings."
 29,30,s01-X29,repair,5,B,"Numbers: 1 for B, 2 for V or a source left out. The ticket travels inside the N1 folder."
 30,32,s01-X30,hand-back,0,J,A caret marks where the reason belongs. The ticket sits under the N1 story in the hand-back stack.
@@ -68,7 +68,7 @@ from_day,to_day,what,where,minutes,error,note
 20,23,P7 missing private discussion contexts,feedback,10,,Use the given prepared detail and cue. Hear two groups of five in five minutes each while classmates exchange written feedback.
 20,23,P7 third private discussion group,approach,5,,Use the first five minutes for up to one more group of five. Save the context and date or carry the pending evidence.
 22,23,dated N1 first draft and adult comments,repair,0,,"The one question was left beside the starred lines in class, for twelve writers on day 21 and eighteen on day 22. Students read it in the same return."
-23,24,"dated N1 draft, comments and revision plan",revise,0,,Attach both written comments and keep the reasons for the change with the first version.
+23,24,"dated N1 draft, comments and revision plan s01-Q23o s01-Q23a s01-Q23b s01-Q23c s01-Q23d s01-Q23e",revise,0,,Attach both written comments and keep the reasons for the change with the first version.
 26,27,"pending N1 files, publication, comments and replies",respond,0,,Log the actual school digital act. Keep paper as language evidence where school access is pending.
 27,29,day 27 held language samples and written cues,retry,5,,Give the written cue and only the matched independent card. Finish longer written retries during Synthesis.
 27,29,dated P4 private first turns and spoken retries,synthesis,15,,"Nineteen 45-second turns: eleven first turns, then up to eight retries. Carry the rest to days 35, 36 and 40."
@@ -86,3 +86,8 @@ from_day,to_day,what,where,minutes,error,note
 34,35,s02-X34a s02-X34b,warm-up,5,B,"Numbers: 1 for a topic alone (A), 2 for a judging word (B), 3 for a missing part."
 35,36,s02-X35a s02-X35b,warm-up,5,E,"Numbers: 1 for a mixed-up word part (E), 2 for a topic alone (A), 3 for a missing limit."
 36,37,s02-X36a s02-X36b,warm-up,5,C,"Numbers: 1 for a figure taken literally (C), 2 for a judging word (B), 3 for a word left out."
+37,38,s02-X37a s02-X37b,warm-up,2,F,"Numbers: 1 for a topic or purpose alone (F), 2 for a sentence that makes no request, 3 for a missing part."
+38,39,s02-X38a s02-X38b repair number,warm-up,3,G,"The number is on the day 39 student page, with a job from released lines. Numbers: 1 for support that cannot hold the claim (G), 2 for a literal picture (C), 3 for a loaded word called neutral (D), 4 for a missing part. The ticket waits, because fussy returns on day 39."
+38,40,s02-X38a s02-X38b,warm-up,1,,The ticket itself comes back clipped to the day 39 ticket. Look over it and keep it.
+39,40,s02-X39a s02-X39b,warm-up,3,H,"Numbers: 1 for a quotation with no explanation (H), 2 for a promise called proven (G), 3 for a literal picture or a missed insult (C, D), 4 for a missing part."
+40,41,s02-X40a s02-X40b,warm-up,5,P,"Numbers: 1 for a partner's view that was changed (P), 2 for a promise called proven (G), 3 for a missing part."

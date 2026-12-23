@@ -13,7 +13,7 @@ Students arrive with a story map, one drafted moment and a plan for the ending. 
 
 ## What you read, and when
 
-You read about five lines of every draft, the lines its writer has starred, and leave one question beside them. It takes about a minute each. Twelve writers get theirs during the quiet drafting on day 21, and eighteen on day 22. On day 23 you look at one line of each revision plan. No drafts go home with you. Whole stories are read when they are finished on day 27.
+You read about five lines of every draft, the lines its writer has starred, and leave one question beside them. It takes about a minute each. Twelve writers get theirs during the quiet drafting on day 21, and eighteen on day 22. On day 23 you look at one line of each revision plan. No drafts go home with you. You read whole stories in class on days 28 to 31.
 
 ## Words to know
 
