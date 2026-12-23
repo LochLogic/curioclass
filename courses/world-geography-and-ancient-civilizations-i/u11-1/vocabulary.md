@@ -19,7 +19,7 @@ credit: ours
 | 144 | Longitude | How far east or west a place is. Say it second. |
 | 145 | Altitude | How high a place is above the level of the sea. |
 | 145 | River basin | All the land whose water flows into one river. |
-| 145 | Gift of nature | Something useful that people did not make, such as fish or grass. |
+| 145 | Gift of nature | Something useful that people did not make, such as a river. |
 | 146 | Deforestation | Clearing forest so that land can be used another way. |
 | 146 | Habitat | The place where a plant or animal finds what it needs. |
 | 146 | Runoff | Water that flows over the land after rain. It can carry soil. |

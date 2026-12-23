@@ -9,7 +9,7 @@ credit: ours
 
 Students take the assessment on day 155. On day 156 they repair one part of their work and tell why.
 
-**Before day 155.** Print one copy of Evidence, pages 1 to 3, and Evidence, pages 4 and 5, for each student. Print at full size. Do not staple the two sets together. Print the student page as two sheets, Parts 3 and 4 on one and Part 5 on the other. Have the answer strip ready.
+**Before day 155.** Print one copy of Evidence, pages 1 and 2, Evidence, page 3, and Evidence, pages 4 and 5, for each student. Print at full size. Staple page 3 behind pages 1 and 2. That is the first set, pages 1 to 3. Do not staple pages 4 and 5 to it. Print the student page as two sheets, Parts 3 and 4 on one and Part 5 on the other. Have the answer strip ready.
 
 **On day 155.** Students hand in Evidence, pages 1 to 3, and then the Parts 3 and 4 sheet, as each is done. They may ask for a sheet back. Students who finish early draw a map of a place they know. It has no mark.
 

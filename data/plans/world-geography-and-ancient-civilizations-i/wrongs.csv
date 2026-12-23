@@ -1141,7 +1141,6 @@ s11-X143,The ocean is the Atlantic Ocean.,,,I,Use only for this misconception. C
 s11-X143,The mountains are the Maya mountains.,,,A,Use only for this misconception. Credit supported alternatives.
 s11-X143b,"Maya homelands are in the Andes, but the map is too small.",,,A,Use only for this misconception. Credit supported alternatives.
 s11-P144-1,French Guiana is counted as a country.,,,P,Use only for this misconception. Credit supported alternatives.
-s11-P144-2,Yes. Every place with a border is a country.,,,P,Use only for this misconception. Credit supported alternatives.
 s11-P144-3,"Santiago is at 71° S, 33° W.",,,Q,Use only for this misconception. Credit supported alternatives.
 s11-P144-4,Santiago is east of Buenos Aires.,,,I,Use only for this misconception. Credit supported alternatives.
 s11-X144,"Guayaquil is the capital, because its dot is bigger.",,,B,Use only for this misconception. Credit supported alternatives.
@@ -1227,3 +1226,7 @@ s11-E6-5,"One source repeats the other, so it is proved.",,,F,Use only for this 
 s11-E6-5,My sources show how everyone lived.,,,T,Use only for this misconception. Credit supported alternatives.
 s11-E6-6,The report is a list of facts.,,,H,Use only for this misconception. Credit supported alternatives.
 s11-E6-7,My only weakness is spelling.,,,O,Use only for this misconception. Credit supported alternatives.
+s11-P143-4,It shows which government rules each place.,,,,No letter. Correct it in class.
+s11-P144-5,You say longitude first.,,,Q,Use only for this misconception. Credit supported alternatives.
+s11-P146-5,The farmers plant it again right away.,,,,No letter. Correct it in class.
+s11-P144-2,"Neither. Each one has a border, so each one is a country.",,,P,Use only for this misconception. Credit supported alternatives.

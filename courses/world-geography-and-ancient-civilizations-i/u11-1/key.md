@@ -23,7 +23,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P144-1** The names match Map 3. Students check their own names against Map 3. Write only one cue. (P)
 
-**s11-P144-2** No. The key shows that it is a territory, and France governs it. Accept that it is part of France. (P)
+**s11-P144-2** Tamsa. Another country governs it, so it is not a country, even with a border. Accept that Orvel governs itself, so Orvel is the country. The name alone earns no credit. (P)
 
 **s11-P144-3** Santiago is at about 33° S, 71° W. Accept 33 or 34 for the latitude and 70 or 71 for the longitude. S and W are needed. (Q)
 

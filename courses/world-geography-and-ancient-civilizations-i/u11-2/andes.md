@@ -42,13 +42,3 @@ No writing by either people is on these pages. We read the things they made.
 *University of Missouri museum, and OpenStax.*
 
 *Summaries by Curio Class.*
-
-<div style="page-break-before:always"></div>
-
-## Side 3. A worn tile
-
-This case is made up.
-
-**Tile label.** Floor tile, about 900 years old. One corner is worn smooth.
-
-**Room survey, 2010.** A team measured the room. The tile lay beside the only door, with its smooth corner toward the opening.
