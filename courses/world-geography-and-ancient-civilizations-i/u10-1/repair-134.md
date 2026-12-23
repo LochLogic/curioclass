@@ -7,7 +7,7 @@ credit: ours
 ---
 # Second try 134
 
-These cases are made up.
+The cases with a letter are made up.
 
 **A.** A map shows a bay on the west side of a peninsula and a sea on the east side. A student writes one name on both. What should the student do?
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Second try 133
 
-These cases are made up.
+The cases for E and K are made up.
 
 **E.** A museum sign says, “This people vanished long ago.” A dance group from that people posted a video last week. Fix the sign.
 

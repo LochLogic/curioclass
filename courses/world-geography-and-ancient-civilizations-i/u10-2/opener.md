@@ -21,7 +21,7 @@ Students make a map of a real storm from a table of numbers. They check it, fini
 
 **After day 136.** Mark the exit slips that evening, about 10 minutes for thirty. The final map has three marks and takes about 30 seconds with a clear copy of the whole Finished storm map. That is 15 minutes for thirty. No one needs the score before day 142, so mark ten maps on each of the evenings of days 137, 138 and 139.
 
-**With care.** This storm was real. It came ashore in Nicaragua, close to Bilwi, and the National Hurricane Center counts 130 deaths in Nicaragua and Honduras. If a student asks, say so plainly and calmly. Do not call it exciting. The line shows where the center was. It does not show who was hurt.
+**With care.** This storm was real. It came ashore in Nicaragua, close to Bilwi, and the National Hurricane Center’s report gives 130 deaths in Nicaragua and Honduras, from news reports. If a student asks, say so plainly and calmly. Do not call it exciting. The line shows where the center was. It does not show who was hurt.
 
 **Before day 141.** Keep the clean finished map for any student whose own map is not done.
 
