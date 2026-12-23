@@ -22,7 +22,7 @@ Blizzards are dangerous winter storms that are a combination of blowing snow and
 
 **visibilities:** how far people can see &nbsp;&nbsp; **accompany:** come along with
 
-**1. SL.6.1.** How would you restate your partner's evidence to them?
+**1. SL.6.1.** How would you restate your partner's evidence to them in your own words?
 
 | What you would say |
 |---|

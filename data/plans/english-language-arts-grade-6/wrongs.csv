@@ -630,3 +630,39 @@ s03-Q79e,Now forecasters always know.,,,K,a guarantee
 s03-X79a,I read the comment. (The line is the same.),,,T,posting and reading are not a revision
 s03-X79a,"Fog is thick. As a result, heat alerts are orange.",,,H,one idea does not cause the other
 s03-X79b,It just sounds right.,,,H,no relationship from the page
+s03-Q80o,"C, A, B",,,N,the ending comes before the question
+s03-Q80b,It looked nice.,,,O,the display is praised and not used
+s03-Q80c,Nothing changed.,,,P,misses the change of voice
+s03-Q80e,"Three facts from three parts, in no order",,,N,nothing leads to the next fact
+s03-Q80g,A big cloud with no words,,,O,a picture that explains nothing
+s03-Q80f,Precipitation: when it precipitates.,,,P,the same word again
+s03-Q80j,I only heard “radar.”,,,Q,the end of the line was lost
+s03-X80a,Grows. Falls. Melts. Ice.,,,N,steps in no order
+s03-X80a,Two balls of ice with no labels,,,O,a picture that explains nothing
+s03-X80b,Hail is frozen precipitation that can grow to very large sizes.,,,P,"the page’s own sentence, said again"
+s03-Q81a,A large storm cloud with no words,,,O,decoration
+s03-Q81d,I only heard the start.,,,Q,the end of the line was lost
+s03-X81a,Brief shower → strong wind,,,O,the display still says something the entry does not
+s03-X81b,"Brief, intense snow showers accompanied by strong, gusty winds.",,,P,the entry read out again
+s03-P1,"None of the pages gives a date, so I will guess.",,,D,
+s03-P2,"The ad sounds certain, so it is my strongest source.",,,C,
+s03-P3,"Winter Types, as the whole entry",,,S,
+s03-P4,Snow is frozen. Wind moves. Some snow fell yesterday.,,,F,
+s03-P5,Visibility drops because it is reduced.,,,G,
+s03-P6,Snow fell yesterday; therefore my report has three headings.,,,H,
+s03-P7,The radar echo is tomorrow’s forecast.,,,I,
+s03-P8,"Buy it, this gadget is awesome!",,,J,
+s03-P9,The gadget will catch every storm.,,,K,
+s03-P10,I posted it and left it.,,,T,
+s03-T1,Loose facts with no path to an answer,,,N,
+s03-T2,Holds up a picture of a storm and says nothing about it,,,O,
+s03-T3,"The formal line said again, word for word",,,P,
+s03-Q82o,The storm is sure to come in both.,,,A,a watch read as certain
+s03-Q82a,A heart that weighs a gram.,,,V,the part is guessed and not checked
+s03-Q82b,"It was 10:30, therefore it was closer.",,,H,a link of cause between two times
+s03-Q82c,Reflected: thought about.,,,AA,an everyday sense that does not fit
+s03-Q82d,"Therefore, because it sounds formal.",,,H,chosen for its sound
+s03-Q82f,The listener lost the last two words.,,,Q,the voice fell away
+s03-X82a,Cleaning off the dust,,,AA,the everyday sense
+s03-X82b,"Showers vary, therefore flurries are light.",,,H,a link of cause for a difference
+s03-X82b,"Showers will cover the ground, but flurries won’t.",,,K,possible has become certain

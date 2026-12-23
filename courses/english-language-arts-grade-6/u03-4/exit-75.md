@@ -20,7 +20,7 @@ The hail falls when the thunderstorm's updraft can no longer support the weight 
 
 **updraft:** rising air &nbsp;&nbsp; **colliding with:** bumping into
 
-**1. W.6.2c, W.6.2e, W.6.2f.** Revise this into a formal explanation with a clear link and a conclusion the page supports.
+**1. W.6.2c, W.6.2e, W.6.2f.** Revise it formally in your own words, with a clear link and a supported conclusion.
 
 | Your explanation |
 |---|

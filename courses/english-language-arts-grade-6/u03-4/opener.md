@@ -43,4 +43,4 @@ The next day starts with a minute on one part of the missed page, and then the m
 
 ## Set out
 
-Print the sitting record once for yourself. You also need lined paper for the drafts, sticky notes or paper strips for anyone working without a device, and a dictionary on each table on day 77.
+Print the sitting record twice for yourself, since one sheet holds fifteen names. You also need lined paper for the drafts, sticky notes or paper strips for anyone working without a device, and a dictionary on each table on day 77.

@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 3.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Print one for the class. Fill in the first four columns while students type on day 78, and the last two that evening and on day 79. It goes with the portfolios on day 81.
+teacher_note: Print two for a class of thirty, since one sheet holds fifteen names. Fill in the first four columns while students type on day 78, and the last two that evening and on day 79. It goes with the portfolios on day 81.
 ---
 # Sitting record, day 78
 
