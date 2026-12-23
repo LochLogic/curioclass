@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-10 U9-13 U9-18 U9-20 U9-21
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X135** The marchers showed national leaders that many people demanded jobs and freedom. Or Hamer told party officials in public how Black voters were shut out. The 1964 Act protected fair treatment in public places and jobs. The 1965 Act protected voting.
+**X135** The marchers showed national leaders that many people demanded jobs and freedom. Or Hamer told party officials in public how Black voters were shut out. The 1964 Act protected fair treatment in public places and jobs. The 1965 Act protected voting. For the 1964 Act, accept the right not to be treated unfairly because of race or sex.
 
 Contrast: The 1964 Act guaranteed complete equality. (A) Later dates prove the march caused both laws. (F)
 

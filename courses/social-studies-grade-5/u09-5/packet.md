@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-02 U9-03 U9-06 U9-08 U9-09 U9-
 All are summaries.
 
 A. Park and library histories: Laws separated schools by race and limited Black people's jobs and learning.
-Taxes, tests and Ku Klux Klan threats blocked voting. Mobs murdered Black people.
+Taxes, tests and Ku Klux Klan threats blocked voting. White supremacists murdered Black people.
 Black churches hosted meetings. Black newspapers exposed injustice.
 
 B. Terrell, 1898: Black women's clubs organized kindergartens despite severe obstacles.

@@ -12,9 +12,9 @@ Name ____________   Date ____________   Access support ____________
 
 Use shown, shown with help or not yet seen for each component. Keep private.
 
-Q1 separation ___ opportunity ___ voting ___ violence ___
+Q1 separation ___ opportunity ___ voting ___ reason for violence ___
 
-Churches ___ clubs ___ newspapers ___ resistance ___
+How each helped: churches ___ clubs ___ newspapers ___
 
 Q2 demand ___ 14th ___ 15th ___ split ___ later work ___
 
