@@ -2,23 +2,31 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:49
 RIPPLE: none
 
-A second name, Ana, now stands beside Sami, so "who" is a real choice. Day, home part, plan and data agree.
+The change puts the sampled child ahead of the partner talk. On disk: the pair is heard before the others exchange, partner out of earshot. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | No finding. | - |
+| none | | | |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 0 SOFT
 
-**For the layer above:** None.
+## Late leans
+This day uses only what the unit has taught by now. The overlaps (ek-describe-aloud, ek-retell, ek-narrate) are taught here directly.
 
-**For the lower layers:** None.
+## For the layer above
+None.
 
-**Checked:** Minutes: 1 for the opening, two children on both prompts at 45 seconds each is 3, 1 to clear, 5 in all. u02-1.md:81 and :373 agree with items.csv and wrongs.csv (wrongs 117 and 118, error K).
+## For the lower layers
+None.
 
-| Exit | Taught | Not copyable |
+## Checked
+- Exit order and minutes: two children x two prompts x 45 s = 3 min + 1 min, 4 of 5.
+- Who hears what first: the pair is heard before the others exchange, partner out of earshot.
+- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+
+| Exit | Taught (file:line) | Not copyable: places looked |
 |---|---|---|
-| s02-X49a, X49b | d049.md:30 and :38 find who and where a story starts from two clues | Two people and two places are heard and shown with equal weight. The later place, the gym, is the last one heard, so echoing the end is wrong. |
+| day 49, courses/english-language-development-grades-k-to-2/u02-1/d049.md:46-48 | courses/english-language-development-grades-k-to-2/u02-1/d049.md:28-38 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:49": {"courses/english-language-development-grades-k-to-2/u02-1/d049.md": "91070c81e0159c45"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:49": {"courses/english-language-development-grades-k-to-2/u02-1/d049.md": "e6eb83541a6bee77"}} -->

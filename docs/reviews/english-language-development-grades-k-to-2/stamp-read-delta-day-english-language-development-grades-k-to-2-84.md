@@ -2,24 +2,31 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:84
 RIPPLE: none
 
-The day hears the last ten on all four turns and opens feedback only after all four, as the opener and record now say.
+The change puts the sampled child ahead of the partner talk. On disk: each child is visited alone; the strip is covered for the echo and uncovered only for the because turn. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | No finding. | - |
+| none | | | |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 0 SOFT
 
-**For the layer above:** None.
+## Late leans
+This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
 
-**For the lower layers:** None.
+## For the layer above
+None.
 
-**Checked:** Visit arithmetic: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten children = 20 minutes. d084.md:28 and :30, u03-1/record.md and u03-1/opener.md:47 agree. s03.md:68 and :69 hold both keys, and wrongs 234 and 235 match them (L and E).
+## For the lower layers
+None.
 
-| Exit | Taught | Not copyable |
+## Checked
+- Exit order and minutes: ten visits x (10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 s) = 20 min; day 2 + 20 + 6 + 2 = 30.
+- Who hears what first: each child is visited alone; the strip is covered for the echo and uncovered only for the because turn.
+- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+
+| Exit | Taught (file:line) | Not copyable: places looked |
 |---|---|---|
-| s03-We | d067.md:30, :34 and :42 say one part and hand it straight back | This is an echo turn by design. The scored part is giving back the right day's weather in words, and the strip carries dates only. |
-| s03-Wf | d068.md:30 to :46 join a choice to a reason with because; coat and shade choices at :38 | Frames are down, the strip has pictures and dates, and the adult gives no choice or reason. The rehearsed coat and shade choices are not asked for. |
+| day 84, courses/english-language-development-grades-k-to-2/u03-1/d084.md:28 | courses/english-language-development-grades-k-to-2/u03-1/d083.md:26-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:84": {"courses/english-language-development-grades-k-to-2/u03-1/d084.md": "9421e1ed690b3baf"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:84": {"courses/english-language-development-grades-k-to-2/u03-1/d084.md": "bd4e4f8fbcabc280"}} -->
