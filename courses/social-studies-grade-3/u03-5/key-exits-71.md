@@ -39,7 +39,7 @@ Card notes (what the fresh cards show): on the Fresh Map Card the arrow points t
 - **P71d** asks: Fresh Source Card. Name a detail that shows the pool is busy.
   - Answer: A detail copied from the fresh card, such as how many swam.
   - Wrong: The pool is nice. (error x, a liking in place of a detail)
-- **X71** asks: Fresh Card for your group. Write a new answer to the idea on your sheet.
+- **X71** asks: Exit Card for your group. Write a new answer to the idea on your check 1 sheet.
   - Answer: A new answer that fixes the marked idea, from the fresh card.
   - Wrong: The same answer again. (error x, a copy is taken to be a fix)
 - **X71b** asks: Write one detail from the card that shows your new answer is right.

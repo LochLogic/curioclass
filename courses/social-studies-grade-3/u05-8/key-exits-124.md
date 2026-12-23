@@ -40,7 +40,7 @@ What the cards show (for marking P124d and X124):
 - **P124d** asks: Fresh Pair Card. Name a detail from Source 1 that supports the claim.
   - Answer: A detail copied from Source 1 of the fresh pair.
   - Wrong: The fair is fun. (error x, a liking in place of a detail)
-- **X124** asks: Group Card. Write a new answer to the idea on your sheet.
+- **X124** asks: Exit Card for your group. Write a new answer to the idea on your check 2 sheet.
   - Answer: A new answer that fixes the marked idea, from the Exit Card.
   - Wrong: The same answer again. (error x, a copy is taken to be a fix)
 - **X124b** asks: Write one detail on the Exit Card that supports your new answer.
