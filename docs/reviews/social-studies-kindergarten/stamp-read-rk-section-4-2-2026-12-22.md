@@ -1,0 +1,10 @@
+STATUS: PASS
+RIPPLE: none
+Read in full: the plan, opener, pairs page, response rows, cards, keys, drawings and chart sheets. Both photographs were opened.
+Changed: two real photographs on the pairs page, each above a space for a teacher's today picture; spoken labels; keys rewritten to what is visible; what stayed may be a purpose or a thing seen in both.
+The keys fit the pictures: jars and cans on a table and no shelf; two children, road, fence, fields and pails and no school. No old shelf wording is left. Plan, cards, keys, items, sources.csv rows 39B to 39D and days 38 to 40 agree. Makers, places, dates and rights match the source rows; the rights pages were not opened again.
+People stay first: nobody is described by looks, and one scene never stands for everyone. The today photographs are openly marked as not made, with what to use. The printed page was not rendered.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-kindergarten:4.2": {"courses/social-studies-kindergarten/u04-2/cards-day40.md": "32d23f7204bded0c", "courses/social-studies-kindergarten/u04-2/cards-exit-37-38.md": "f9c5abbbe1e8c18f", "courses/social-studies-kindergarten/u04-2/key-check-39.md": "1ce78806131e2941", "courses/social-studies-kindergarten/u04-2/key-day40.md": "141652e73be1c511", "courses/social-studies-kindergarten/u04-2/key-exits-37-38.md": "bdd8508df104d136", "courses/social-studies-kindergarten/u04-2/key-sheet-drawings-and-stand-in.md": "98cc82742eee01f7", "courses/social-studies-kindergarten/u04-2/key-sheet-then-now-chart.md": "02f187fe9fcc8c78", "courses/social-studies-kindergarten/u04-2/opener.md": "a49870a033c005f1", "courses/social-studies-kindergarten/u04-2/pairs-one-farm-and-today.md": "41f65f626f524e28", "courses/social-studies-kindergarten/u04-2/pairs-page.md": "68d50f8544384bea", "courses/social-studies-kindergarten/u04-2/response-rows.md": "72af654fb0ceb2d8", "courses/social-studies-kindergarten/u04-2/sheet-drawings-and-stand-in.md": "d9059081a38687f4", "courses/social-studies-kindergarten/u04-2/sheet-then-now-chart.md": "2d686ff17d8f8204", "docs/courses/social-studies-kindergarten/u04-2.md": "f12a4ecfc32f1075"}} -->

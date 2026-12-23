@@ -1,0 +1,11 @@
+STATUS: PASS
+RIPPLE: none
+What changed: the Harbor chronicle's faith line, the day 24 site account, the 5a, 5e and 5f answers and shapes, prompts 3a and 5fi, and the length line for the day 24 test.
+Read: the diff, plan u02-4 in full, day 24 in full, case22, cases-24, the opener, the try key, the unit 2 rows and items.csv.
+The mended line, "follow the frame's end-of-unit test rule on the check," now agrees with s02 (about 440 printed words) and DEFAULTS.md. No other word limit for the test is left.
+The sealed master now has the 3a and 5fi wording of items.csv, and the 5a shape fits the strips used on days 19 and 20. The new site account gives the same evidence in s02, the plan, cases-24 and items.csv. The six parts add up to 40 minutes.
+Conversion is shown with no force implied, and the case is labeled made up.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:2.4": {"courses/world-geography-and-ancient-civilizations-i/u02-4/case22.md": "6726b16ec2cf777e", "courses/world-geography-and-ancient-civilizations-i/u02-4/case23.md": "b9d7e4d62f470922", "courses/world-geography-and-ancient-civilizations-i/u02-4/cases-24.md": "0765382ee0d4efdc", "courses/world-geography-and-ancient-civilizations-i/u02-4/details.md": "0d8c9387242cba82", "courses/world-geography-and-ancient-civilizations-i/u02-4/groups.md": "72c2c705c6ce8376", "courses/world-geography-and-ancient-civilizations-i/u02-4/market.md": "37591ddbe218e5ef", "courses/world-geography-and-ancient-civilizations-i/u02-4/opener.md": "8f1234bbbb57f251", "courses/world-geography-and-ancient-civilizations-i/u02-4/repair22.md": "83723a897e6b28b5", "courses/world-geography-and-ancient-civilizations-i/u02-4/repair23.md": "7acaf0ce3d6de95c", "courses/world-geography-and-ancient-civilizations-i/u02-4/shelf.md": "21cc29c3a4e8701a", "courses/world-geography-and-ancient-civilizations-i/u02-4/sources-24.md": "04ce5114331ce1aa", "courses/world-geography-and-ancient-civilizations-i/u02-4/try-key.md": "0e45680075221a30", "courses/world-geography-and-ancient-civilizations-i/u02-4/try.md": "78cc06d5b0373df0", "docs/courses/world-geography-and-ancient-civilizations-i/u02-4.md": "64e449217fe1c94f"}} -->

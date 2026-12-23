@@ -1,0 +1,15 @@
+---
+piece: blank
+course: library-and-research-skills-grade-2
+unit: 2.1
+version: draft
+credit: Curio Class
+teacher_note: One for the teacher on day 7, then one per pair, kept in the pair envelope from day 8. Fold the bottom part back until day 9. Put the cards away before the exit on days 7 and 8 and after the exit on day 9.
+---
+# Find it. Credit it.
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" width="100%" height="150" role="img" aria-label="Four steps from the catalog to the shelf"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(75 50) scale(1)"><path d="M-43 -28 Q-20 -36 0 -22 Q20 -36 43 -28 V25 Q20 17 0 31 Q-20 17 -43 25 Z M0 -22 V31" fill="#ffdf85" /></g><text x="75" y="120" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Look it up.</text><rect x="180" y="28" width="90" height="46" rx="6" fill="white" /><text x="225" y="59" font-family="Arial" font-size="24" fill="#102833" stroke="none" text-anchor="middle">560</text><g transform="translate(278 70) scale(0.8)"><path d="M-14 12 L8 -10 14 -4 -8 18 -17 20Z" fill="#ffdf85" /></g><text x="228" y="120" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Copy the label.</text><rect x="345" y="14" width="66" height="72" rx="6" fill="#cfe9f5" /><text x="378" y="58" font-family="Arial" font-size="24" fill="#102833" stroke="none" text-anchor="middle">560</text><text x="378" y="120" font-family="Arial" font-size="19" fill="#102833" stroke="none" text-anchor="middle">Find the number.</text><rect x="490" y="14" width="76" height="72" rx="6" fill="#badbc0" /><text x="528" y="58" font-family="Arial" font-size="24" fill="#102833" stroke="none" text-anchor="middle">VAL</text><text x="528" y="120" font-family="Arial" font-size="19" fill="#102833" stroke="none" text-anchor="middle">Then the letters.</text><path d="M150 14 V130 M306 14 V130 M455 14 V130" fill="none" stroke-dasharray="7 7" stroke-width="2"/></g></svg></div>
+
+Look it up. Copy the label. Find the number, then the letters.
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 130" width="100%" height="130" role="img" aria-label="Title by author"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 6 H596" fill="none" stroke-dasharray="7 7" stroke-width="2"/><rect x="40" y="30" width="220" height="60" rx="6" fill="#ffdf85" /><text x="150" y="68" font-family="Arial" font-size="26" fill="#102833" stroke="none" text-anchor="middle">title</text><text x="300" y="68" font-family="Arial" font-size="26" fill="#102833" stroke="none" text-anchor="middle">by</text><rect x="340" y="30" width="220" height="60" rx="6" fill="#badbc0" /><text x="450" y="68" font-family="Arial" font-size="26" fill="#102833" stroke="none" text-anchor="middle">author</text><text x="300" y="120" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Credit the book.</text></g></svg></div>

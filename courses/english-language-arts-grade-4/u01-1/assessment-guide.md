@@ -14,7 +14,7 @@ First attempts receive written feedback. Score only the retained eligible later 
 
 Day 9: ten minutes directions, thirty-five written responses, fifteen written feedback.
 Within the response: action four, inference four, theme five, summary five and evidence five with N9 only. Forms follow for twelve minutes.
-Give N9 alone. Collect or lock A09a-action, A09a-infer, A09b-theme, A09b-summary and A09d before handing out P9 and S9 for A09c. Later independent revision is day 10; judgment day 11.
+Give N9 alone. Collect or lock A09a-action, A09a-infer, A09b-theme, A09b-summary and A09d before handing out P9 and S9 for A09c. Later independent revision is day 10; judgment days 10 and 11.
 
 Day 13: launch five, writing ten, discussion thirty, feedback fifteen.
 Writing: stated request two, confidence inference two, connected description six.
@@ -25,14 +25,14 @@ Revise writing day 14 and judge day 15. Finalize eligible oral components day 14
 
 Day 17: launch ten, one paragraph thirty-five, written feedback fifteen.
 Topic/grouping eight, development ten, links six, precision five, close six share the sitting.
-Use N9/N13 for the new unfamiliar-reader task. Revise day 18; judge day 19.
+Use N9/N13 for the new unfamiliar-reader task. Revise day 18; judge days 18 and 19.
 Each day also has the thirty-minute skills block. No reteaching during assessment feedback.
 
 Ask “Keep your plan, feedback, earlier draft and revision together. Explain one change you made after feedback.”
 Day 27 retains the essay revision and earlier convention slips: forty minutes total.
 Feedback was day 26; score the retained revision day 36. Never score new feedback immediately.
 Day 29 hears five assigned word-probe readers within Word work; others await existing rotations.
-Day 30: poem revision thirty-five, process explanation five. Earlier feedback is day 29; judge day 31.
+Day 30: poem revision thirty-five, process explanation five. Earlier feedback is day 29; judge days 30 and 31.
 Day 34: The Last Token twenty, presentation revision twenty, process explanation five, feedback fifteen.
 Use the text's fixed live reading/staging. Two paper figures replace recording; acting is optional.
 Keep teacher performance directions separate from student reading copies.

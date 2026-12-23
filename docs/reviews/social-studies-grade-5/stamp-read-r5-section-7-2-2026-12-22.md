@@ -1,0 +1,9 @@
+STATUS: PASS
+RIPPLE: none
+Changed: keys X100, X101, X103 and X104, the X102 wording, and plan stems.
+Read: the diff, those lines in place, items.csv and s07.md.
+Holds: the stems match, and X102 is faithful to the Apess text quoted in s07.md. Force is named as force, and living nations are named as living.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-5:7.2": {"courses/social-studies-grade-5/u07-2/appeals.md": "6dac9cfd4568b84b", "courses/social-studies-grade-5/u07-2/arrows.md": "ba332ff99603c166", "courses/social-studies-grade-5/u07-2/change.md": "32e92f3cf78a422c", "courses/social-studies-grade-5/u07-2/civic.md": "0971541079111c9a", "courses/social-studies-grade-5/u07-2/events.md": "b67637acb637e49d", "courses/social-studies-grade-5/u07-2/key-100-1.md": "de90de7dbc144ca5", "courses/social-studies-grade-5/u07-2/key-101-1.md": "f9e704b9c3d13ed4", "courses/social-studies-grade-5/u07-2/key-102-1.md": "fcd89e05c95dc1a3", "courses/social-studies-grade-5/u07-2/key-103-1.md": "649421b031de283e", "courses/social-studies-grade-5/u07-2/key-104-1.md": "25b3f0b74f9eba51", "courses/social-studies-grade-5/u07-2/law.md": "c3031848eea24b39", "courses/social-studies-grade-5/u07-2/opener.md": "e1fc43d8675a7cca", "courses/social-studies-grade-5/u07-2/voice-102.md": "8d192b8b9c7c9ae5", "courses/social-studies-grade-5/u07-2/voice-104.md": "95753547a607a862", "courses/social-studies-grade-5/u07-2/x100.md": "340932908301913d", "courses/social-studies-grade-5/u07-2/x101.md": "9e6740aec630324c", "courses/social-studies-grade-5/u07-2/x102.md": "2b31d55e99d169ff", "courses/social-studies-grade-5/u07-2/x103.md": "88c469ed36608a35", "courses/social-studies-grade-5/u07-2/x104.md": "b0116748f2d8105c", "docs/courses/social-studies-grade-5/u07-2.md": "a47ab996f9980863"}} -->

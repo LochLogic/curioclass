@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 9.5
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit. Print at actual size (100 percent), and measure one figure on the copy.
+---
+# Exit slip, day 146
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .04in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 146 exit</p><p style="margin:.03in 0 .02in">This shape has two pairs of parallel sides. Two sides are labeled 3 4/5 centimeters and 2 3/5 centimeters.</p><p style="margin:.03in 0 .02in">Find the perimeter. Show your work.</p><div style="margin-top:.05in"><svg role="img" aria-label="A parallelogram. The bottom side and the left side are labeled." width="9.00cm" height="3.40cm" viewBox="0 0 9.00 3.40" style="flex:none;display:block"><polygon points="3.600,2.750 7.400,2.750 8.700,0.498 4.900,0.498" fill="none" stroke="#000" stroke-width="0.05"/><text x="5.500" y="3.250" font-size="0.42" text-anchor="middle" font-family="sans-serif">3 4/5 centimeters</text><text x="4.050" y="1.724" font-size="0.42" text-anchor="end" font-family="sans-serif">2 3/5 centimeters</text></svg></div><div style="border:1px solid #000;height:1.45in;margin-top:.05in"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.14in;line-height:1.1"><strong>Perimeter:</strong></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .04in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 146 exit</p><p style="margin:.03in 0 .02in">This shape has two pairs of parallel sides. Two sides are labeled 3 4/5 centimeters and 2 3/5 centimeters.</p><p style="margin:.03in 0 .02in">Find the perimeter. Show your work.</p><div style="margin-top:.05in"><svg role="img" aria-label="A parallelogram. The bottom side and the left side are labeled." width="9.00cm" height="3.40cm" viewBox="0 0 9.00 3.40" style="flex:none;display:block"><polygon points="3.600,2.750 7.400,2.750 8.700,0.498 4.900,0.498" fill="none" stroke="#000" stroke-width="0.05"/><text x="5.500" y="3.250" font-size="0.42" text-anchor="middle" font-family="sans-serif">3 4/5 centimeters</text><text x="4.050" y="1.724" font-size="0.42" text-anchor="end" font-family="sans-serif">2 3/5 centimeters</text></svg></div><div style="border:1px solid #000;height:1.45in;margin-top:.05in"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.14in;line-height:1.1"><strong>Perimeter:</strong></div></div>

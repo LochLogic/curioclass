@@ -1,0 +1,20 @@
+STATUS: PASS
+
+# World Geography and Ancient Civilizations I, section 9.3: read of the changes (2026-12-22)
+
+## FIRM
+None.
+
+## The changes
+- **s09-X126b.** key.md and the `answer` and `steps` cells in items.csv match word for word. The added answers, buying and selling gold or salt and control of the trade between them, are right by the history note on the Ghana sheet. The listed mistake T is still refused.
+- **sources.csv, 125G6hms.** Now ends "No student fact rests on it alone." That is true of day 125.
+
+## SOFT
+1. **docs/courses/world-geography-and-ancient-civilizations-i/day-skeletons/d126.md, line 89** still prints the old X126b key. Refresh it with the tool that makes it. No teacher page uses it.
+
+## Not checked
+The unchanged pieces.
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:9.3": {"courses/world-geography-and-ancient-civilizations-i/u09-3/axum.md": "13637a3a2df2a1a8", "courses/world-geography-and-ancient-civilizations-i/u09-3/ghana.md": "4c7496db6d43f11b", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-124.md": "cafc208f07ceede7", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-125.md": "b4df2c9caa76bd40", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-126.md": "4e71bcdc3c08d178", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-127.md": "7b4a86fa90257479", "courses/world-geography-and-ancient-civilizations-i/u09-3/key.md": "04e5f3fbba8e07e4", "courses/world-geography-and-ancient-civilizations-i/u09-3/kilwa.md": "6a0cc4256ec4d22e", "courses/world-geography-and-ancient-civilizations-i/u09-3/opener.md": "fca7d9af6b080254", "courses/world-geography-and-ancient-civilizations-i/u09-3/private-126.md": "2abe7326a1fe36ae", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-125.md": "dd716457fba667f0", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-126.md": "8cacb3b479969013", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-127.md": "e10f54449e11eaff", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-128.md": "2fd042b568999fe0", "courses/world-geography-and-ancient-civilizations-i/u09-3/towns.md": "02880b2729b4daa2", "courses/world-geography-and-ancient-civilizations-i/u09-3/vocabulary.md": "5b580acbee803a6a", "docs/courses/world-geography-and-ancient-civilizations-i/u09-3.md": "e2b8f5329f3e7bf6"}} -->
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:9.3": {"courses/world-geography-and-ancient-civilizations-i/u09-3/axum.md": "13637a3a2df2a1a8", "courses/world-geography-and-ancient-civilizations-i/u09-3/ghana.md": "4c7496db6d43f11b", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-124.md": "cafc208f07ceede7", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-125.md": "b4df2c9caa76bd40", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-126.md": "4e71bcdc3c08d178", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-127.md": "7b4a86fa90257479", "courses/world-geography-and-ancient-civilizations-i/u09-3/key.md": "04e5f3fbba8e07e4", "courses/world-geography-and-ancient-civilizations-i/u09-3/kilwa.md": "6a0cc4256ec4d22e", "courses/world-geography-and-ancient-civilizations-i/u09-3/opener.md": "fca7d9af6b080254", "courses/world-geography-and-ancient-civilizations-i/u09-3/private-126.md": "2abe7326a1fe36ae", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-125.md": "dd716457fba667f0", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-126.md": "8cacb3b479969013", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-127.md": "e10f54449e11eaff", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-128.md": "2fd042b568999fe0", "courses/world-geography-and-ancient-civilizations-i/u09-3/towns.md": "02880b2729b4daa2", "courses/world-geography-and-ancient-civilizations-i/u09-3/vocabulary.md": "5b580acbee803a6a", "docs/courses/world-geography-and-ancient-civilizations-i/u09-3.md": "e2b8f5329f3e7bf6"}} -->

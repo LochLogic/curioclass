@@ -9,9 +9,9 @@ credit: ours
 
 Day __________  Group __________  Passage and genre ____________________
 
-Give each reader one 45-second explanation. Keep the day 123 independent response beside this record. Use the unit record scale. Keep revisions in the folder as practice.
+Give each reader one 45-second explanation. Keep the day 123 independent response beside this record. Use the unit record scale. Keep this group sheet with your records and copy a cue onto the child’s own paper. Keep revisions in the folder as practice.
 
-| Reader | Words or action cited | Inference explained | Help | Next move |
+| Reader | Words or action cited | Inference explained | Help | Cue, if any |
 |---|---|---|---|---|
 | | | | | |
 | | | | | |

@@ -7,12 +7,12 @@ credit: ours
 ---
 # Retry Bank
 
-Made up. A dry year leaves a landing far from the channel. Desert travelers still arrive.
+This case is made up. It is a dry year, and the river is low. The landing, where boats load food, is now far from the water. Travelers still arrive from the desert.
 
 **AB** What changed at the landing?
 
-**B** How could planners adapt?
+**B** What could the people who plan the harvest do now?
 
-**I** What do arrivals tell you about desert protection?
+**I** What do the travelers tell you about how well a desert protects a place?
 
-Evidence ____________________________________________
+Write your answer on your student page.
