@@ -15,7 +15,7 @@ Your sheet for day 127.
 
 | Town | What we know | When |
 |---|---|---|
-| Kumbi Saleh, in ancient Ghana | Al-Bakri heard of two towns about six miles apart. Muslims lived in one. It had twelve mosques. The king lived in the other. | 1000s |
+| Kumbi Saleh, in ancient Ghana | Al-Bakri heard of two towns about six miles apart. Muslims lived in one. It had twelve mosques. The king lived in the other, which had a mosque too. | 1000s |
 | Gao | It was a trading town before Muslim merchants came. Local leaders ran it. Later many of them became Muslim. Gravestones with Arabic writing are from about 1100 to 1300. | 600s to 1300s |
 | Timbuktu | Scholars, students and book sellers lived there. | 1300s to 1500s |
 
@@ -37,7 +37,7 @@ ______________________________________________________________
 
 ## Side 2. People who were forced to cross
 
-Caravans did not only carry goods. Traders also forced people to cross the Sahara. Many of them had been captured in wars and raids. They walked in the caravans, and traders sold them more than once along the way. Many were women who were made to work in homes. Others had to carry loads.
+Caravans did not only carry goods. Traders also forced people to cross the Sahara. Many of them had been captured in wars and raids. They walked in the caravans, and traders sold them more than once along the way. Some were women who were made to work in homes. Others had to carry loads.
 
 **Enslavement** means forcing a person to live and work without freedom. A merchant paid another merchant. The enslaved person was not asked and was not paid.
 

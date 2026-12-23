@@ -641,3 +641,5 @@ from_day,to_day,what,where,minutes,error,note
 125,126,s09-P125-3,own,0,U,Checked in class. Stays in the folder. No class time of its own.
 126,127,s09-P126-4,own,0,x,Checked in class. Stays in the folder. No class time of its own.
 127,128,s09-P127-3,own,0,V,Checked in class. Stays in the folder. No class time of its own.
+128,129,s09-P128-4,own,0,,Checked in class. Stays in the folder. No class time of its own.
+129,131,s09-P129-2,own,0,,Checked in class. Stays in the folder. No class time of its own.

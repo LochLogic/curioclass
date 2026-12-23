@@ -886,7 +886,7 @@ s09-P125-1,Arab settlers brought the whole culture with them.,,,H,Use only for t
 s09-P125-2,Yes. One ship brought them straight from China.,,,V,Use only for this misconception. Credit supported alternatives.
 s09-X126,"The X is on the south coast, in today’s Ghana.",,,I,Use only for this misconception. Credit supported alternatives.
 s09-X126,"The X is at Timbuktu, because it was the capital.",,,R,Use only for this misconception. Credit supported alternatives.
-s09-X126b,They owned every mine in Africa.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-X126b,"Al-Bakri says so, so every king in Africa taxed gold this way.",,,T,Use only for this misconception. Credit supported alternatives.
 s09-P126-1,"Al-Bakri’s report, and it tells about every town in Africa.",,,T,Use only for this misconception. Credit supported alternatives.
 s09-P126-2,It proves that every town in Africa sold ivory.,,,T,Use only for this misconception. Credit supported alternatives.
 s09-P126-3,"Yes, if the kingdom grew rich.",,,J,Use only for this misconception. Credit supported alternatives.
@@ -1121,3 +1121,5 @@ s09-P124-3,"He stayed in one city, so only that city heard about it.",,,x,Use on
 s09-P125-3,Islam began on the coast of East Africa.,,,U,Use only for this misconception. Credit supported alternatives.
 s09-P126-4,Egypt made the iron and sent it to Meroe.,,,x,Use only for this misconception. Credit supported alternatives.
 s09-P127-3,One merchant carried it all the way.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-P128-4,The first scientists made it all up.,,,x,Any other wrong answer. Credit supported alternatives.
+s09-P129-2,The Greeks made up every letter alone.,,,x,Any other wrong answer. Credit supported alternatives.

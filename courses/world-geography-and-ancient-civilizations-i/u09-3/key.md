@@ -27,7 +27,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P125-2** No. They could pass from port to port on different ships. Accept maybe, if the student says that the dishes alone cannot tell. (V)
 
-**s09-X126** The X is south of the Sahara and north of the gold, near the border of Mauritania and Mali. Accept any X in southern Mauritania or western Mali. (I R)
+**s09-X126** The X is south of the Sahara and north of the gold, near the border of Mauritania and Mali. Accept any X in southern Mauritania or western Mali, north of the gold. (I R)
 
 **s09-X126b** They taxed the traders who came through. Accept a fee, a trade in salt, or the rule that let the king keep the nuggets. (T)
 
