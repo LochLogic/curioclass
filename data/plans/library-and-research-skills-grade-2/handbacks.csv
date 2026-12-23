@@ -83,3 +83,21 @@ from_day,to_day,what,where,minutes,error,note
 13,14,sC-E13-4,Fix,0,E,Returned at the start in a folder. The four tables work at the same time on one missed step.
 13,14,sC-E13-5,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
 14,15,sC-X14a sC-X14b sC-X14c sC-X14d,Warm-up,0,,"Mark after class. Day 15 hands back day 14's exit ticket in its folder, with the check sheet, to take home."
+26,27,s04-X26a s04-X26b s04-X26c s04-X26d s04-X26e s04-X26f,Put away,0,,"Give each child the folded retry slip to take home as the check sheets come in, never before the check."
+27,28,sC-E27-1a,Fix,8,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-1b,Fix,0,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-1b,Fix,0,G,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-2a,Fix,0,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-2b,Fix,0,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-2b,Fix,0,G,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-3,Fix,0,H,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-4,Fix,0,J,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-4,Fix,0,K,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-4,Fix,0,L,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-5a,Fix,0,M,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-5b,Fix,0,N,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-6,Fix,0,O,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-6,Fix,0,P,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-7,Fix,0,I,Returned at the start in a folder. The five tables work at the same time on one missed step.
+28,29,sC-X28a sC-X28b sC-X28c sC-X28d sC-X28e sC-X28f sC-X28g sC-X28h,Return,3,,Mark after class on day 28. Return in the folder with the check sheets. Children who still need the step get a last try. All of it goes home on day 29.
+29,29,sC-X29a sC-X29b sC-X29c,Take it home,0,,Read during the last partner turns and clean-up. The sheet goes home the same day.
