@@ -217,7 +217,8 @@ def test_small():
     ok('typed underscore lines are answer lines, dividers are not', out.count('class="write"') == 2 and out.count('<hr') == 5, out)
     many = lambda n, c: lesson.lines_style('<hr class="write">' * n, c)
     ok('a long answer sheet closes up, never in K to 2', 'in; }' not in many(9, 'science-grade-5') and not many(0, 'science-grade-5') and '.32in' in many(10, 'science-grade-5')
-       and '.28in' in many(16, 'science-grade-5') and 'in; }' not in many(20, 'math-grade-2'))
+       and '.28in' in many(16, 'science-grade-5') and '.student h3 { margin' in many(16, 'science-grade-5')
+       and '.student h3 { margin' not in many(15, 'science-grade-5') and 'in; }' not in many(20, 'math-grade-2'))
     li = lesson.markdown.markdown(lesson.typed_lines('- Who: %s\n- Where: %s\n- Page __' % ('_' * 20, '_' * 40)))
     got = lesson.fill_lines(li)
     ok('labelled blanks one under another get room, at the same length', got.count('class="fill"') == 3
