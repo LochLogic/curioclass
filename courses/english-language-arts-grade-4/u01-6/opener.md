@@ -47,6 +47,8 @@ For days 23 to 26 choose trios who have yet to open the other profile. Hold its 
 
 Return papers on dates in handbacks.csv. One earliest need receives five Opening minutes; others use one workshop group or independent choices. Days 18 and 28 reserve ten Return and repair minutes: five instruction, five correction. Reserve exit passages for their named task; use Williams career paragraphs for teaching. Day 19 collects a separate Rossetti inference, day 22 a fragment repair, and day 26 a relevance critique. Their extra-records pages print the exact stems. No teacher repair group runs during listening. Give written individual draft feedback after class, ready before revision.
 
+Day 27 slips. Has it: copy the changed words and add “Add a link” or “Exact word”. Part of it, a real change that misses the note or has no explanation: “Which note does this answer?” or “Tell what changed”. Not yet, only recopying, spelling fixes or no change: “Answer the note”. List names for day 28's group.
+
 ## Before class and materials
 
 Print the current reading and half slip from exit-cards.md, inspection-cards.md and record.md. Keep inspection-key.md, exit-key.md and u01-1/assessment-key.md private. Set out pencils, folders, source tags and spelling references. Use convention-slips.md, convention-key.md and revision.md. File the first attempt with the later version.

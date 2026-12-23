@@ -10,7 +10,7 @@ credit: ours
 
 Date __________  Group __________  Reader or passage ___________________
 
-| Student | Ready with a located detail | Role and turn | Question asked | Linked reply | Idea reviewed | Next move |
+| Student | Ready with a located detail | Role and turn | Question asked | Linked reply | Idea reviewed | Cue, if any |
 |---|---|---|---|---|---|---|
 | | | | | | | |
 | | | | | | | |

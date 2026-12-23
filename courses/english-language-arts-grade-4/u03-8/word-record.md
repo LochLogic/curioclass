@@ -17,4 +17,4 @@ Date __________  Reader ____________________
 
 Use the unit record scale. Record the actual words heard. Leave missing evidence blank.
 
-Next move _____________________________________
+Cue, if any _____________________________________

@@ -32,7 +32,7 @@ AA: compare opposites; AJ: compare intensity. H/I/X/AL use letters, phrasing and
 Day 7 gives written feedback on a taught-poem meaning record; day 8 independently revises,
 day 9 finalizes. It is not cold reading. Day 9's fresh collection uses 35 minutes;
 written feedback takes fifteen. No reteaching or scored correction in that feedback part.
-Day 10 holds the ten-minute instruction/revision route; judgment follows on day 11.
+Day 10 holds the ten-minute instruction/revision route; judgment follows on days 10 and 11.
 
 ## Daily arrangements
 
