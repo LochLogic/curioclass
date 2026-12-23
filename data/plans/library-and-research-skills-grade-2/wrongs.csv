@@ -165,3 +165,43 @@ sC-X14c,Which bicycle will I get when I grow up?,,,D,No book could settle it.
 sC-X14c,Do bicycles have bells?,,,E,Asks without a question word.
 sC-X14d,Which shoe will I lose tomorrow?,,,D,Still about what will happen to my own shoes.
 sC-X14d,I lost my shoe.,,,C,Tells instead of asking.
+sC-E27-1a,Map,,,F,"It shows places, not what a word means."
+sC-E27-1a,Children’s magazine,,,F,"It has new stories, not word meanings."
+sC-E27-1b,I like the flower.,,,G,Liking only.
+sC-E27-1b,It is about sewing.,,,F,"On the topic, with no link to a meaning."
+sC-E27-2a,Children’s encyclopedia,,,F,"It might tell about buses, but not where these stops are."
+sC-E27-2a,Picture dictionary,,,F,"It shows what bus means, not where the stops are."
+sC-E27-2b,It is about buses.,,,F,"On the topic, with no link to where the stops are."
+sC-E27-2b,I like maps.,,,G,Liking only.
+sC-E27-3,Big Hats,,,H,Maker missing.
+sC-E27-3,Rosa Finn,,,H,Title missing.
+sC-E27-3,Big Hats by Eve Hale,,,H,Joins a title to another book’s maker.
+sC-E27-4,"Fourth, 664 HAR",,,J,Misses the last letter.
+sC-E27-4,"First, 641 HAL",,,K,Right letters under the wrong number.
+sC-E27-4,"Second, 641 HAR",,,L,Matches the other entry.
+sC-E27-5a,Two o’clock to Who,,,M,A time note sent to the wrong question.
+sC-E27-5a,King and cook to When,,,M,A people note sent to the wrong question.
+sC-E27-5b,I like kings.,,,N,"A preference, not a link to the question."
+sC-E27-5b,Because it says king.,,,N,"Reads the note again, with no link to the question."
+sC-E27-6,four,,,O,One side only.
+sC-E27-6,six,,,O,One side only.
+sC-E27-6,Monday,,,P,A matching detail marked as a difference.
+sC-E27-7,Left,,,I,Accepts the copied sentence as own words.
+sC-X28a,Map,,,F,"It shows places, not how this cook learned."
+sC-X28a,Picture dictionary,,,F,"It shows what cook means, not how this one learned."
+sC-X28b,I like food.,,,G,Liking only.
+sC-X28b,It is about cooks.,,,F,"On the topic, with no link to this cook."
+sC-X28c,My Robot,,,H,Maker missing.
+sC-X28c,Cal Ives,,,H,Title missing.
+sC-X28d,Right,,,I,Accepts the copied sentence as own words.
+sC-X28e,"First, 636 DUK",,,J,Misses the last letter.
+sC-X28e,"Fourth, 798 DUN",,,K,Right letters under the wrong number.
+sC-X28e,"Third, 798 DUK",,,L,Matches the other entry.
+sC-X28f,Windmill to Who,,,M,A place note sent to the wrong question.
+sC-X28f,Bus driver to Where,,,M,A people note sent to the wrong question.
+sC-X28g,I like the lake.,,,N,"A preference, not a link to the question."
+sC-X28h,green,,,O,One side only.
+sC-X28h,nine,,,P,A matching detail marked as a difference.
+sC-X29a,I know more.,,,Q,Nothing is named.
+sC-X29b,Good at it.,,,Q,No step is named.
+sC-X29c,Nothing yet,,,Q,No wonder is shown yet.
