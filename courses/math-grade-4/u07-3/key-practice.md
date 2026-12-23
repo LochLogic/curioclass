@@ -27,7 +27,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 ## Teacher: day 110, Repair and New Numbers
 
-**Repair boxes, with keys.** Each box shows the right example first, then the wrong one from field 4. For error D the right example is 6 × 215 = 1,200 + 60 + 30, beside 12 + 6 + 30. For error E it is 14 × 32 = 300 + 20 + 120 + 8, beside 300 + 8.
+**Repair boxes, with keys.** Each box shows the right example first, then the wrong one. For error D the right example is 6 × 215 = 1,200 + 60 + 30, beside 12 + 6 + 30. For error E it is 14 × 32 = 300 + 20 + 120 + 8, beside 300 + 8.
 
 - Error A, retry: start at 20, and add 6 each time. Draw a jump for each count. Write five terms. They are 20, 26, 32, 38 and 44.
 - Error B, retry: start at 5, and add 7 each time. Write five terms. Write odd or even under each one, and tell why. They are 5, 12, 19, 26 and 33: odd, even, odd, even, odd, because 7 adds one that has no partner.
