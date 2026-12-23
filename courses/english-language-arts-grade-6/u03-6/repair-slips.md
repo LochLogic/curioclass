@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 3.6
 version: draft, not yet taught
 credit: ours
-teacher_note: Room set for day 85. Print six copies, cut by number and share in twos. Key: 1, most of what a model gives a forecaster is a map (National Severe Storms Laboratory). 2, the laboratory's section on computer forecast models, which tells how a forecast is made and sells nothing. 3, all of these measure the weather, and the model starts from their numbers. 4, the echo was west of the ridge at 10:30, and by 11:00 it was closer. 5, forecasters use experience and knowledge to fine-tune a forecast. 6, rain could reach town by noon if the patch holds together and keeps moving east. 7, the question, then 10:30, then 11:00, then what they show. 8, 10:30, west of the ridge, then an arrow to 11:00, closer to the ridge. 9, twice a day people send up balloons that measure the weather. 10, the partner can say eleven back. Accept other wordings that do the same job.
+teacher_note: Room set for day 85. Print six copies, cut by number and share in twos. Key: 1, a model usually gives its answer in words and pictures, and most of the pictures are maps (National Severe Storms Laboratory). 2, the laboratory's section on computer forecast models, which tells how a forecast is made and sells nothing, listed as “undated.” 3, all of these measure the weather, and the model starts from their numbers. 4, the echo was west of the ridge at 10:30, and by 11:00 it was closer. 5, forecasters use experience and knowledge to fine-tune a forecast. 6, radar showed the echo closer to the ridge at 11:00, and rain could reach town by noon if the patch holds together and keeps moving east. 7, the question, then 10:30, then 11:00, then what they show. 8, 10:30, west of the ridge, then an arrow to 11:00, closer to the ridge. 9, twice a day people send up balloons that measure the weather. 10, the partner can say eleven back. Accept other wordings that do the same job.
 ---
 # Day 85 repair slips
 
@@ -30,7 +30,7 @@ A writer put, “Balloons. Satellites. Aircraft. Ships.” The model page says t
 
 ### 6. How sure?
 
-The timeline says, “Rain could reach town if the patch holds together and keeps moving east.” A writer put, “Rain will reach town at noon.” **Mend** the line so that it promises no more than the timeline does.
+At 11:00 radar showed the echo closer to the ridge. For noon the timeline says, “Rain could reach town if the patch holds together and keeps moving east.” A writer put, “Radar shows that rain will reach town at noon.” **Mend** the line. Keep what radar showed apart from what could happen, and promise no more than the timeline does.
 
 ### 7. What comes first?
 
