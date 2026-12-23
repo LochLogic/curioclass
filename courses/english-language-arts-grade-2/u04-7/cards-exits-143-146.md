@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.7
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 143 to 146
 
@@ -41,7 +42,7 @@ Keep the printed labels on the choices. Accept a mark on the choice or its label
 
 Hear all 30 in seat order, 14 seconds per turn including marks. Allow 10 minutes for Topic including reading and response.
 
-- **Day 145 (s04-X145).** This card is invented for practice. Read aloud twice: "Our class should make a suggestion box. A box can hold good ideas." Show two ending strips. A: "Let us make a suggestion box." B: "A box can hold good ideas." Say: "Mark the ending that finishes the opinion."
+- **Day 145 (s04-X145).** This card is invented for practice. Read aloud twice: "Our class should make a suggestion box. A box can hold good ideas." Show two ending strips. A: "A box can hold good ideas." B: "Let us make a suggestion box." Say: "Mark the ending that finishes the opinion."
 - **Day 145 (s04-X145b).** Same card. Say: "Say the draft again, joining the reason to the opinion with a link word."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -54,7 +55,7 @@ Keep the printed labels on the choices. Accept a mark on the choice or its label
 
 Hear all 30 in seat order, 14 seconds per turn including marks. Allow 10 minutes for Topic including reading and response.
 
-- **Day 146 (s04-X146v2).** Reread aloud twice the experts paragraph of Room Without Sprays. Show strips: A "Find out what the pest is." B "Change what drew it." C "Accept a few holes." Say: "Mark the step right before B."
+- **Day 146 (s04-X146v2).** Reread aloud twice the experts paragraph of Room Without Sprays. Show strips: A "Accept a few holes." B "Change what drew it." C "Find out what the pest is." Say: "Mark the step right before B."
 - **Day 146 (s04-X146bv2).** Same paragraph. Say: "Say why finding out the pest comes before changing what drew it."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.

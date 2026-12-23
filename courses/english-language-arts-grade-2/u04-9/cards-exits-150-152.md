@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.9
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 150 to 152
 
@@ -15,7 +16,7 @@ Keep the printed labels on the choices. Accept a mark on the choice or its label
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 150 (s04-X150v2).** Reread aloud twice the paragraph of Flowers Through the Seasons that gives the first reason. Show three strips: A "Bees wake up hungry in early spring." B "Early flowers bloom, so more bees can eat." C "There are more bees later in the year." Say: "Mark the strip that comes right after the early flowers."
+- **Day 150 (s04-X150v2).** Reread aloud twice the paragraph of Flowers Through the Seasons that gives the first reason. Show three strips: A "Bees wake up hungry in early spring." B "There are more bees later in the year." C "Early flowers bloom, so more bees can eat." Say: "Mark the strip that comes right after the early flowers."
 - **Day 150 (s04-X150bv2).** Same paragraph. Say: "Say why early flowers come before more bees later."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -28,7 +29,7 @@ Keep the printed labels on the choices. Accept a mark on the choice or its label
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 151 (s04-X151).** This card is invented for practice. Read aloud twice: "Before: Our poster is nice. Written feedback: Say what makes it nice. After: Our poster has a red kite in the corner. A listener asks: Why did you change the first sentence?" Show two answer strips. A: "I changed it to say what makes the poster nice." B: "To say." Say: "Mark the answer that is a whole sentence."
+- **Day 151 (s04-X151).** This card is invented for practice. Read aloud twice: "Before: Our poster is nice. Written feedback: Say what makes it nice. After: Our poster has a red kite in the corner. A listener asks: Why did you change the first sentence?" Show two answer strips. A: "To say." B: "I changed it to say what makes the poster nice." Say: "Mark the answer that is a whole sentence."
 - **Day 151 (s04-X151b).** Same card. A second listener asks: "What did you put in the new sentence?" Say: "Answer the listener in a whole sentence."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.

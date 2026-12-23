@@ -708,7 +708,7 @@ s04-A108,Says it is right because it starts the same.,,,Q,a first letter supplie
 s04-A109,famus for the word that needs the changed pattern,,,R,the taught spelling pattern is not transferred
 s04-A110,The generus child saw a walrus.,,,R,the taught spelling pattern is not transferred
 s04-A111,viruss is left as it was.,,,S,the spelling is not checked with the reference
-s04-X138,sentence B,,,X,near words treated as the same: tossed taken for set
+s04-X138,sentence A,,,X,near words treated as the same: tossed taken for set
 s04-X138,both marked,,,X,near words treated as the same
 s04-X138b,tossed,,,X,the word of the other sentence; set and tossed are treated as the same
 s04-X142,strip 1,,,K,the reason has no linking word
@@ -718,10 +718,10 @@ s04-X143v2,the picture of the bare soil just sown,,,Z,the step before the waitin
 s04-X143bv2,Because it is next.,,,Z,"order stated, no connection"
 s04-X143bv2,Because it is on the list.,,,Z,"order stated, no connection"
 s04-X144b,The mat is blue.,,,J,an irrelevant fact given as the help
-s04-X145,strip B,,,L,the reason is said again and no ending is added
+s04-X145,strip A,,,L,the reason is said again and no ending is added
 s04-X145b,Our class should make a suggestion box. A box can hold good ideas.,,,K,the reason has no linking word
 s04-X145b,Our class should make a suggestion box because I like blue.,,,J,a reason that is not on the card
-s04-X146v2,step C (accept a few holes in the leaves),,,Z,the order is guessed with no connection
+s04-X146v2,step A (accept a few holes in the leaves),,,Z,the order is guessed with no connection
 s04-X146bv2,Because it is next.,,,Z,"order stated, no connection"
 s04-X146bv2,Because it is on the list.,,,Z,"order stated, no connection"
 s04-X147,only the first word capitalised and no commas,,,,capitals and commas not seen
@@ -735,13 +735,13 @@ s04-X149bv2,the two voices swapped,,,C,the playful and busy voices are on the wr
 s04-X150v2,strip A (bees wake up hungry in early spring),,,Z,the order is guessed with no connection
 s04-X150bv2,Because it is next.,,,Z,"order stated, no connection"
 s04-X150bv2,Because it is on the list.,,,Z,"order stated, no connection"
-s04-X151,strip B,,,P,a requested sentence is a fragment
+s04-X151,strip A,,,P,a requested sentence is a fragment
 s04-X151b,A red kite.,,,P,a requested sentence is a fragment
 s04-X151b,Because.,,,P,a requested sentence is a fragment
 s04-X151b,It is my packet.,,,W,the answer ignores the question
 s04-X152v2,leave and leaf,,,,two words that start alike inside a line are taken for the end rhyme
 s04-X152bv2,Stem and them rhyme.,,,O,a sound device is named without its effect
-s04-X157,fact B,,,J,a fact that does not help the choice
+s04-X157,fact A,,,J,a fact that does not help the choice
 s04-X157b,We should set a shallow water dish. Pollinators need a safe place to sip.,,,K,the reason has no linking word
 s04-X157b,Because they sip.,,,P,a requested sentence is a fragment
 s04-X157b,We should set a shallow water dish because it is round.,,,J,fact B given as the reason
