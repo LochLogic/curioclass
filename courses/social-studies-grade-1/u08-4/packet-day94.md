@@ -29,7 +29,7 @@ A landform map, made up. Key box: brown rings are a mountain, a blue band with a
 
 ## Item 7: the day 52 map
 
-Each child's day 52 map, revised on day 53 and saved for today. Look-fors: the land and water are where the photographs show; each symbol has one meaning in the key; north is shown; at least two places; one place is named east or west of another. Check the saved day 54 direction evidence with the map. Record a missing statement as not yet seen.
+Each child's day 52 map, revised on day 53 and saved for today. Look-fors, in key order: the land and water are where the photographs show; each symbol has one meaning in the key; north is shown and one place is named east or west of another. The map needs at least two places. Use the saved day 54 answer for east or west. A token placed east of a place counts. Record a missing statement as not yet seen.
 
 ## Check 2 record sheet, teacher only
 
