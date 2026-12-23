@@ -80,5 +80,6 @@ from_day,to_day,what,where,minutes,error,note
 13,14,sC-E13-3b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
 13,14,sC-E13-4,Fix,0,C,Returned at the start in a folder. The four tables work at the same time on one missed step.
 13,14,sC-E13-4,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,E,Returned at the start in a folder. The four tables work at the same time on one missed step.
 13,14,sC-E13-5,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
-14,14,sC-X14a sC-X14b sC-X14c sC-X14d,Exit ticket,0,,Mark after class and return each slip in its closed folder the same day.
+14,15,sC-X14a sC-X14b sC-X14c sC-X14d,Warm-up,0,,"Mark after class. Day 15 hands back day 14's exit ticket in its folder, with the check sheet, to take home."
