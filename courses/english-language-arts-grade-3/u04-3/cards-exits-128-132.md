@@ -13,7 +13,7 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 128 (s04-X128b), Exit box.** Invented for practice. Use the note on your slip. Ask: Write the word from the note that shows its category.
 
-- **Day 129 (s04-X129v2), individual slip.** This is from Water Paths in Kitui County. It says: "Some boreholes, or deep wells, had broken down. So more people used the sources that still worked, and waiting times grew." Ask: Write one sentence that links the boreholes to the sources with so or because.
+- **Day 129 (s04-X129v2), individual slip.** This is from Water Paths in Kitui County. It says: "Some boreholes, or deep wells, had broken down." It also says: "... more people used the sources that still worked, and waiting times grew." Ask: Write one sentence that links the boreholes to the sources with so or because.
 
 - **Day 130 (s04-X130), individual slip.** Invented for practice. A partner says: "Litter can hurt a stream." Ask: Write one question to ask your partner for more detail.
 

@@ -7,14 +7,12 @@ credit: ours
 ---
 # Choose a link
 
-*Invented for practice.*
+Look back at Cucumbers, paragraphs 2 to 7.
 
-The small flag hangs straight. The large flag touches the floor.
+Tal wants to leave right then. ___, Maren wants to ______________________________.
 
-Which link shows a difference in how the two flags hang?
+Which link shows the difference in what they want?
 
 A. especially
 
 B. in contrast
-
-______________________________

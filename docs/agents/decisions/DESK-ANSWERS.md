@@ -2987,6 +2987,14 @@ lanes", "The lanes") and ENGINES.md.
 - **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
   reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
   most side subjects have had no blind key read to catch it.
+- **Answer keys before new units** (Cory, 2026-12-22: "please implement all your improvements and recommendations"): a
+  stream finishes the units it has started, then clears its answer keys before starting more. Narrows the 2026-12-11
+  rule that days do not wait for keys. A grade can land with keys open but is not called done.
+- **A Codex pass is final for landing only** (Cory, same answer): narrows the 2026-12-21 rule; the key pass decides done.
+- **Use the pool well by the reset, not quickly** (Cory, same answer): replaces the pace set earlier the same day.
 - **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
   spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
   the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.
+- **Course check days need their own key read** (the lead, 2026-12-22): a unit's key pass does not cover check questions
+  given on days that belong to no unit. About 1,250 of 1,720 had no read. They are read with `keyread.py pack <course> C`,
+  `keyread.py count` now shows them, and a course is not called done while any is unread. Found by the side stream.

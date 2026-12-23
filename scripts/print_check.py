@@ -17,14 +17,21 @@ checks. Each failure is one line, `FAIL <path>: <what>`. `--compare` prints the 
 and exits 1 when there are any: CI runs this script in the base commit's worktree too, so a page that already
 failed does not fail the pull request. Exits 2 when Chrome is missing, so a skip is never silent.
 """
-import os, re, subprocess, sys, tempfile
+import os, re, subprocess, sys, tempfile, zlib
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lesson  # noqa: E402
 
 ROOT = lesson.ROOT
-SAMPLE_DAYS, SAMPLE_CHECKS = 40, 60   # every Nth day and check when lesson.py changed
+SAMPLE_DAYS, SAMPLE_CHECKS = 40, 15   # about one in N days and checks when lesson.py changed
+
+
+def sampled(p, n):
+    """True for about one page in n, chosen by its path. Base and head then print the same pages. Every Nth of the list
+    did not: a change that added a day moved every later pick, and an old fault on a page only head printed counted
+    as new (PR 1889, science 7 day 4, 2026-12-22)."""
+    return zlib.crc32(p.relative_to(ROOT).as_posix().encode()) % n == 0
 
 
 def pick(files):
@@ -41,8 +48,8 @@ def pick(files):
             pieces.update(p for p in (lesson.COURSES / m[1]).glob('u*/record*.md'))
     if 'scripts/lesson.py' in files or 'scripts/print_check.py' in files:
         pieces.update(lesson.COURSES.glob('*/u*/record*.md'))
-        days.update(lesson.day_files()[::SAMPLE_DAYS])
-        pieces.update([p for p in lesson.piece_files() if p.stem.startswith('check')][::SAMPLE_CHECKS])
+        days.update(p for p in lesson.day_files() if sampled(p, SAMPLE_DAYS))
+        pieces.update(p for p in lesson.piece_files() if p.stem.startswith('check') and sampled(p, SAMPLE_CHECKS))
     return sorted(days), sorted(pieces)
 
 

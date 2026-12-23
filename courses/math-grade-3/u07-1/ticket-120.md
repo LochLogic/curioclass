@@ -16,7 +16,7 @@ Loop lengths in inches. One X per loop.
 
 
 
-Use Ticket 120. What lengths belong on a list of all loops longer than eight inches?
+Use Ticket 120. List the length of every loop longer than eight inches. Write one length for each loop.
 
 
 

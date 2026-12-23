@@ -1,0 +1,20 @@
+STATUS: PASS
+RIPPLE: yes. d014 to d016 print word-cards.md and sign-inspection.md; the added rows and moved heading need only a rebuild, no wording change on the days. s01.md day list shows the days.csv day 16 note.
+Nodes read: section, english-language-arts-grade-4 1.4 (u01-4.md and its 19 pieces)
+
+Read against s01.md (reservations, retrieval, assessment and error fields), days.csv, items.csv, wrongs.csv, skills-sequence.csv and the entries of A Notebook of Small Things the section uses. Day pages opened only to settle release order and timing. No hard fault found: every question can be answered from its named stanza, keys are right, and the exits are taught before they are asked.
+
+| file:line or item | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| u01-4.md, inventory in field 3 | SOFT | Text-dependent counts were stale (28/46); items.csv flags 44. | Now 14 (10/12), 15 (9/9), 16 (12/12), 17 (13/13). Total 44/46. |
+| u01-4/word-cards.md | SOFT | Day 14 names audience, organize and aspect; the cards left them out. | Three rows added in the plan's own words. |
+| u01-4/sign-inspection.md | SOFT | The day 16 misplaced-detail exercise sat above the Day 16 heading. | Heading moved above it. |
+| u01-4/choice-key-02.md, s01-P14-7 | SOFT | The sample and wrong answer differed from items.csv and wrongs.csv. | Both now read "A title without a reading detail." |
+| days.csv day 16 note | SOFT | Says day 16 introduces reader, purpose and form; the section teaches them day 14 and retrieves them day 16. | For the layer above: note change listed. |
+
+Counts: 0 FIRM, 5 SOFT (one is for the layer above).
+CSV changes for the lead: days.csv day 16, note (4-full-fixes.jsonl). Also consider adding W.4.2c, W.4.2d and W.4.4 to the day 14 codes, since K14-2, P14-2 and K14-1 teach them; not listed as a change because it alters the standards map.
+Fixed and re-checked: 1 inventory (recounted from needs_text), 2 word cards, 3 sign sheet heading, 4 the P14-7 key.
+Checked / not checked: all key prompts and answers match items.csv word for word; reading leaves match the source text line for line; day minutes total 60 and 30; D17a parts total 35; teacher turns fit; spelling words and splits match skills-sequence.csv. Not checked: figure art, quotations from grade 3 plans, a rebuilt page.
+
+<!-- read-hashes {"section:english-language-arts-grade-4:1.4": {"courses/english-language-arts-grade-4/u01-4/choice-cards.md": "e6cb3fc462b54942", "courses/english-language-arts-grade-4/u01-4/choice-key-01.md": "30d76ab963f8039f", "courses/english-language-arts-grade-4/u01-4/choice-key-02.md": "19b90fd5cb1d8af8", "courses/english-language-arts-grade-4/u01-4/choice-key-03.md": "07e6cf7608e1e89b", "courses/english-language-arts-grade-4/u01-4/choice-key.md": "221dde31aaaf0c21", "courses/english-language-arts-grade-4/u01-4/exit-cards.md": "970de2fa1083f4e5", "courses/english-language-arts-grade-4/u01-4/exit-key.md": "25373ae9595a5113", "courses/english-language-arts-grade-4/u01-4/opener.md": "f54e4d19cfb310b7", "courses/english-language-arts-grade-4/u01-4/pattern-key.md": "396dac92593d69c0", "courses/english-language-arts-grade-4/u01-4/pattern-probe.md": "85c269fab3838bf0", "courses/english-language-arts-grade-4/u01-4/reading-014.md": "231716075d85925c", "courses/english-language-arts-grade-4/u01-4/reading-015.md": "a670eaee5540a5bd", "courses/english-language-arts-grade-4/u01-4/reading-016-may.md": "7790669d913ddaef", "courses/english-language-arts-grade-4/u01-4/reading-016.md": "59b57d1aaba03c9a", "courses/english-language-arts-grade-4/u01-4/sign-inspection.md": "68d1a25be705c828", "courses/english-language-arts-grade-4/u01-4/word-boxes.md": "387263ef5f5038f4", "courses/english-language-arts-grade-4/u01-4/word-cards.md": "13732e3568944788", "courses/english-language-arts-grade-4/u01-4/word-key.md": "5a11ce6e658ce77d", "courses/english-language-arts-grade-4/u01-4/writing-feedback.md": "52dd4c62e04b9e4c", "docs/courses/english-language-arts-grade-4/u01-4.md": "4b44431e3b64bde8"}} -->

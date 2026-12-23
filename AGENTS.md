@@ -128,6 +128,10 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
 - **Fixes never align down.** A fix makes the lower page fit the higher one. Before a fix changes what an item, day or
   plan line tests, quote the days.csv goal and the plan line above it; if the fix would make it test less, change how
   it is printed instead or stop and list it for the lead (key reads, social studies grades 2 to 4).
+- **Keys before new units** (Lemay, 2026-12-22). A stream finishes the units it has started, then brings its written
+  units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
+  `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
+  calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
 - **Key reads** (the blind solve of every check item, scripts/keyread.py) run as a loop per unit, recipe in
   COURSE-RUN.md stage 5: prep checks first (printday, keypages, keyprep), round 1 reads every item with the blocking
   bar, fixes go through a page delta read before the blind reread of only the changed items, a unit still failing
@@ -158,7 +162,7 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
   In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
-  final: `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  final for landing, and only a key pass makes the unit done (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
   "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
   never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
   (later.csv L220).

@@ -4,10 +4,10 @@ course: english-language-arts-grade-5
 unit: 2.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Keep sealed until Exit. Use this leaf for the half ticket or print its source together with the generated stems.
+teacher_note: Keep sealed until Exit. Give with the matching half slip. Collect the slip before discussing the reading.
 ---
 
-# Exit ticket 69
+# Reading leaf 69
 
 **The Survey Route**
 
@@ -18,15 +18,3 @@ By the time they reached the start, he and his aunt were arguing about whose sho
 **Beginning to change**
 
 You know the usual thing. It happened again.
-
-1. Rewrite this as Gabriel’s first-person beginning after the survey.
-
-______________________________________________________
-
-______________________________________________________
-
-2. Which source detail makes your beginning believable?
-
-______________________________________________________
-
-______________________________________________________

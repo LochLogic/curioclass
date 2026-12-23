@@ -365,3 +365,4 @@ from_day,to_day,what,where,minutes,error,note
 158,159,s09-P158-spare s09-P158-retry-3,Warm-up,0,,Include the jump retry and any spare-story work with X158 in the first minute. Keep a clean spare for day 160. No reteaching.
 159,160,s09-X159 s09-X159b,Response,1,O,"Deliver within the first minute of Response, then start parallel repair and revision."
 159,160,s09-S s09-Q1 s09-Q2 s09-Q3 s09-Q4 s09-Q5 s09-Q6 s09-Q7 s09-Q8 s09-Q9 s09-Q10a s09-Q10b s09-Q11 s09-Q12 s09-Q13 s09-Q14,Response,9,,"Return all story, picture and equation pages with written feedback. The first parallel round includes this return and the exit return. Follow with B/D/O and date revisions. Keep originals."
+66,67,s04-P66-match,Return,0,D,"Return privately together with s04-X66, inside that row's five minutes. No added minutes."

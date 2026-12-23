@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Check sheet, day 138 (O1, the reason a writer gives)
 

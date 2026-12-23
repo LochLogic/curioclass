@@ -22,7 +22,7 @@ Allow 60 minutes each for Topic and Foundations. On teaching days, check each ch
 - Day 93. Topic uses boards. Foundations uses try it on the signal.
 - Day 94. Topic uses boards. Foundations uses try it on the signal.
 
-T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again.
+T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns and one point. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again. Then: “Show me the page where the tree changes.”
 
 T2 takes six new children per day from 91 through 95. Observe joining at evidence. Use six private 30-second turns each. Ask what the reading is mostly about, then for two details. Invite a question about a tree user. Ask the detail question below. Read the unclear sentence, invite a request for clarification, then ask what the words mean. Accept an accurate restatement or point. Mark each response separately.
 

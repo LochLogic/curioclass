@@ -8,7 +8,7 @@ teacher_note: Distribute only with the day 98 exit. Use these prompts in the Exi
 ---
 # Exit box
 
-What do both writers need readers to distinguish?
+Show the shared concern in a short heading.
 
 ____________________________________________________
 

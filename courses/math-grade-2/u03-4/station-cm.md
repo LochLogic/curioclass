@@ -15,7 +15,7 @@ Unit: centimeters.
 About how long is this short card in centimeters?
 
 
-<div style="width:32%;height:25px;box-sizing:border-box;border:2px solid black;padding-left:4px;margin:1px 0 4px;white-space:nowrap">Card</div><div style="display:flex;gap:9px;margin:5px 0"><div style="box-sizing:border-box;border:1.5px solid black;height:38px;width:100%;padding:3px;margin:4px 0">Estimate</div><div style="box-sizing:border-box;border:1.5px solid black;height:38px;width:100%;padding:3px;margin:4px 0">Known length</div></div>
+<div style="width:32%;height:25px;box-sizing:border-box;border:2px solid black;padding-left:4px;margin:1px 0 4px;white-space:nowrap">Card</div><div style="display:flex;gap:9px;margin:5px 0"><div style="box-sizing:border-box;border:1.5px solid black;height:38px;width:100%;padding:3px;margin:4px 0">Estimate</div><div style="box-sizing:border-box;border:1.5px solid black;height:38px;width:100%;padding:3px;margin:4px 0">Benchmark length</div></div>
 
 
 How would you measure this short card?

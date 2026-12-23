@@ -1,4 +1,5 @@
 data/plans/reads.csv merge=union
+data/plans/context-reads.csv merge=union
 data/plans/*/item-reads.csv merge=union
 data/plans/stamps.csv merge=union
 data/plans/later.csv merge=union

@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 3: final three Skills minutes after X03. Day 4: two Independent reading minutes after X04. Print only the current record; both are paper Exit boxes.
+teacher_note: Day 3: three Independent reading minutes (first three for final two listeners, last three for others) after X03. Day 4: Independent reading minutes two and three after X04. Print only the current record; both are paper Exit boxes.
 ---
 # Separate independent records
 

@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 On the day of the winter concert, Rose came to school with a drum almost as big as she was. She carried it sideways through the door and set it beside her chair.
 
 "We have a small problem," said the music teacher. "Your drum covers the entire first row."
@@ -29,6 +30,7 @@ The teacher raised both arms. A hundred people waited for the opening sound.
 Rose lifted a padded stick and gave the drum a gentle tap. A deep note filled every corner of the room. From somewhere in the first row came a tiny voice.
 
 "That was the small sound," whispered Luis. "Wait for the big one."
+<!-- reading-text:end -->
 
 ## Source
 

@@ -19,6 +19,7 @@ import markdown
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import plan  # noqa: E402
+import practice_label  # noqa: E402
 import vocabulary  # noqa: E402
 
 ROOT = plan.ROOT
@@ -193,6 +194,22 @@ def piece_notes(d):
     return out
 
 
+def made_up(d):
+    """K to 2 and math: the children's pages of this day whose "Invented for practice" label the build takes off (practice_label)."""
+    course = d['path'].parent.parent.name
+    if not practice_label.teacher_only(course, grade(course)):
+        return []
+    out = ['the student page'] if practice_label.ANY.search(d['student'] + d.get('asks', '')) else []
+    for x in leans(d):
+        q = ROOT / x
+        if x.startswith('courses/') and x.endswith('.md') and q.exists() and not re.match(r'd\d{3}$', q.stem):
+            pc = parse_piece(q)
+            if pc and pc['head'].get('piece') in ('blank', 'check', 'facts') and not teacher_key(q.stem, pc['title']) \
+                    and practice_label.ANY.search(pc['body']):
+                out.append(practice_label.strip(pc['title']).strip(' .') or q.stem)
+    return out
+
+
 def optional(d):
     return [x[len(WHEN):].strip() for x in leans(d) if x.lower().startswith(WHEN)]
 
@@ -243,10 +260,10 @@ def sheet_labels(d, items):
     out = {}
     for rel in (x.strip() for x in d['head'].get('leans_on', '').split(';')):
         sp = ROOT / rel
-        if not rel.startswith('courses/') or sp.suffix != '.md' or not sp.is_file() or sp.stem.startswith('key') or re.match(r'd\d{3}$', sp.stem):
+        if not rel.startswith('courses/') or sp.suffix != '.md' or not sp.is_file() or re.match(r'd\d{3}$', sp.stem):
             continue
         pc = parse_piece(sp)
-        if not pc or pc['head'].get('piece') != 'blank':
+        if not pc or pc['head'].get('piece') != 'blank' or teacher_key(sp.stem, pc['title']):
             continue
         body = pc['body']
         for i in ends:
@@ -1116,11 +1133,43 @@ def nkey(i):
 def put(path, text, encoding='utf-8'):
     """Write a built file only when its text changed, so an unchanged page keeps its date and its PDF is not
     printed again."""
+    if practice_label.CHILD_FILE.search(path.name):   # the "Invented for practice" label is the teacher's
+        course = path.parent.parent.name
+        text = practice_label.child_page(path, text, grade(course), course)
     if not (path.exists() and path.read_text(encoding=encoding) == text):
         path.write_text(text, encoding=encoding)
 
 
+def young(course):
+    """Kindergarten to grade 2 (a grade or a K-2 band)."""
+    if not course:
+        return False
+    if 'k-to-2' in course:
+        return True
+    g = grade(course)
+    return g is not None and g <= 2
+
+
+# "Invented for practice" means nothing to a child of 5 to 8 (grade 2 teacher review, Lemay 2026-12-14): in K-2 it
+# never prints on a page or is read aloud. The fact stays honest in the files (the label rule binds the writing);
+# only the printed and spoken words drop it.
+_INVENTED = [
+    re.compile(r'\s*Say:? [“"](?:This (?:card|picture|story|sheet) is )?[Ii]nvented for practice\.?[”"]'),
+    re.compile(r'(?:(?<=>)|(?<=^)|(?<=[.:!?] ))\s*(?:This (?:card|picture|story|sheet) is )?[Ii]nvented for practice'
+               r'(?:\.\s*|(?=<))', re.M),
+]
+
+
+def unlabel(body):
+    new = body
+    for rx in _INVENTED:
+        new = rx.sub('', new)
+    return re.sub(r'<p[^>]*>\s*</p>', '', new) if new != body else body
+
+
 def page(title, body, cls):
+    if young(WORD_AT[0]):
+        body = unlabel(body)
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
             'content="width=device-width,initial-scale=1"><title>%s</title><style>%s</style></head>'
             '<body class="%s">%s</body></html>' % (html.escape(title), CSS, cls, body))
@@ -1217,11 +1266,80 @@ def typed_lines(text):
     return re.sub(r'_{2,}', lambda m: m[0] if any(x <= m.start() < y for x, y in skip) else run(m), text)
 
 
+BOX = {'{sketch}': 'sketch', '{work}': 'sketch work', '{small}': 'sketch small', '{tall}': 'sketch tall'}
+
+
+def boxes(text):
+    """The layout codes of a page as the boxes they stand for."""
+    for code, cls in BOX.items():
+        text = text.replace(code, '<div class="%s"></div>' % cls)
+    return text
+
+
+def in_sentence(text, at, end=None):
+    """A [[id]] at `at` stands inside a sentence ("Read [[id]] once"), so its question goes in quotes. Not when it
+    starts a line or follows a bold label ("**Ask.** [[id]]"); ids in a row read as the first one does. With `end`,
+    what follows counts too: "[[id]], alone, on paper" is a sentence."""
+    if end is not None and re.match(r'[ \t]*(?:[,;]|[a-z])', text[end:end + 20]):
+        return True
+    before = text[text.rfind('\n', 0, at) + 1:at]
+    before = re.sub(r'(?:\[\[[A-Za-z0-9-]+\]\]\s*)+$', '', before)
+    return bool(re.search(r'(?:[A-Za-z0-9]\w*|\]\]),?\s+$', before))
+
+
+def id_lists(text):
+    """A line of ids alone ("[[a]] [[b]] [[c]]") is a list of questions to read: one to a line."""
+    return re.sub(r'^[ \t]*((?:\[\[[A-Za-z0-9-]+\]\][ \t,]*){2,})\r?$',
+                  lambda m: '\n' + '\n'.join('%d. [[%s]]' % (k + 1, r) for k, r in enumerate(REF.findall(m[1]))) + '\n',
+                  text, flags=re.M)
+
+
+def in_words(i, again=False):
+    """A question set inside a sentence: its own words on one line. A long one named before on the page (`again`)
+    gives its last sentence, which is what it asks, or its opening words when that sentence is long or bare."""
+    q = re.sub(r'\s+', ' ', stem(i)).strip()
+    if not again or len(q.split(' ')) <= 25:
+        return q
+    last = re.split(r'(?<=[.?!:])["”)]*\s+(?=[A-Z"“])', q)[-1]
+    return '... ' + last if 4 <= len(last.split(' ')) <= 25 else ' '.join(q.split(' ')[:10]).rstrip('.,;:') + ' ...'
+
+
+def one_stop(text, byid):
+    """"Item: [[id]]." with a question that ends its own sentence: the full stop after the mark goes."""
+    return re.sub(r'(\[\[([A-Za-z0-9-]+)\]\])\.(?!\.)', lambda m: m[1] if m[2] in byid and re.search(
+        r'[.?!]\W*$', stem(byid[m[2]])) else m[0], text)
+
+
+COMMENT = re.compile(r'<!--.*?-->', re.S)
+
+
+def piece_questions(body, items, student):
+    """A piece's [[id]] as its question's own words, never its answer (191 student sheets printed the bare code,
+    2026-12-22). A student's sheet prints it as the student page does; a teacher's or a story quotes it in a
+    sentence. A note to the writers (<!-- [[id]] -->) is left alone."""
+    byid = {i['item_id']: i for i in items}
+    body = one_stop(body, byid)
+    notes = [m.span() for m in COMMENT.finditer(body)]
+
+    def sub(m):
+        i = byid.get(m[1])
+        if not i or any(a <= m.start() < b for a, b in notes):
+            return m[0]
+        if student:
+            return part_lines(frac_blanks(stacked(stem(i)), i))
+        return '“%s”' % in_words(i) if in_sentence(m.string, m.start()) else stem(i)
+    return REF.sub(sub, body)
+
+
 def md(text, items, teacher=False):
     """Day-file markdown to HTML. [[id]] prints the question, upright (and on the teacher page its answer; on a
     student page its fractions stacked); [[steps:id]] prints the worked steps from the row, the same cell the
     display reveals."""
     byid = {i['item_id']: i for i in items}
+    named = set()
+    text = one_stop(text, byid)
+    if teacher:
+        text = id_lists(text)
 
     def sub(m):
         i = byid.get(m[1])
@@ -1229,11 +1347,13 @@ def md(text, items, teacher=False):
             return m[0]
         if not teacher:
             return part_lines(frac_blanks(stacked(stem(i)), i))
-        # an id inside a sentence prints a short label, not the whole stem and answer, which broke the sentence
-        # (Algebra II expert, 2026-11-18, finding 11); the key gives the item in full
-        ls = m.string.rfind('\n', 0, m.start()) + 1
-        if re.search(r'(?:[A-Za-z]\w*|\]\]),?\s+$', m.string[ls:m.start()]) and not re.search(r'\*\*\s*$', m.string[ls:m.start()]):
-            return 'item **%s**' % m[1].split('-', 1)[-1]
+        # an id inside a sentence prints its question in quotes and leaves the answer to the key: the whole stem with
+        # its answer broke the sentence (Algebra II expert, 2026-11-18, finding 11), and a bare "item X1a" told a
+        # teacher nothing (grade 2 teacher review, 2026-12-14)
+        again = m[1] in named
+        named.add(m[1])
+        if in_sentence(m.string, m.start()):
+            return '“%s”' % in_words(i, again)
         return stem(i) + (' **[%s]**' % i['answer'] if i['answer'] else '')
 
     def sub_steps(m):
@@ -1258,9 +1378,7 @@ def md(text, items, teacher=False):
     # [[word:<sense>|shown]]: highlighted when the word table has a printable row for the page's band, else plain (4.I)
     text = vocabulary.render(text, WORD_AT[0], WORD_AT[1]) if WORD_AT[0] else vocabulary.WORD.sub(
         lambda m: m[2] or vocabulary.shown_from(m[1]), text)
-    text = REF.sub(sub, text).replace('{sketch}', '<div class="sketch"></div>').replace(
-        '{work}', '<div class="sketch work"></div>').replace('{small}', '<div class="sketch small"></div>').replace(
-        '{tall}', '<div class="sketch tall"></div>')
+    text = boxes(REF.sub(sub, text))
     text = re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>' % (len(m[0]) * 0.45), text)
     return tables(keep_drawings(text, lambda x: markdown.markdown(x, extensions=['tables', 'sane_lists'])))
 
@@ -2162,8 +2280,26 @@ def branch_only(d, rows):
             - {(i['code'], p) for i in rows if i['item_id'] in hit for p in plan.partset(i)})
 
 
+_PIECE_FILE = re.compile(r'(?<![/\w.-])`?([a-z0-9][a-z0-9-]*)\.md`?(?![\w/-])')
+
+
+def piece_titles(text, folder):
+    """A piece named by its file ("Hand out hook-dots.md") prints by its title ("Hand out *Hook dots*"): file names
+    read as jargon to a teacher (grade 2 teacher review, 2026-12-14). A path with folders (Leans on) is left alone."""
+    def sub(m):
+        f = folder / (m[1] + '.md')
+        if not f.is_file():   # a piece of another section of the course ("record.md from section 1.1")
+            f = next(iter(sorted(folder.parent.glob('*/%s.md' % m[1]))), f)
+        if not f.is_file() or re.fullmatch(r'd\d{3}', m[1]):
+            return m[0]
+        t = re.search(r'^# (.+)$', f.read_text(encoding='utf-8'), re.M)
+        return '*%s*' % t[1].strip() if t else m[0]
+    return _PIECE_FILE.sub(sub, text)
+
+
 def header_table(d, row, parts, tt, side=frozenset()):
-    h = d['head']
+    h = dict(d['head'])
+    h['print'] = piece_titles(h.get('print', ''), d['path'].parent).replace('*', '')
     ps = '; '.join('%s (%s) %s%s' % (p['code'], p['part'], p['text'],
                                      ' (on a branch or Longer only)' if (p['code'], p['part']) in side else '') for p in parts)
     cells = [('Day', '%s, section %s, %s day' % (h['day'], h['unit'], KIND_WORD.get(row['kind'], row['kind'].lower()))),
@@ -2176,7 +2312,8 @@ def header_table(d, row, parts, tt, side=frozenset()):
                % (d['path'].stem, sum(p[0] for p in home_parts(d))))] if 'At home' in d['secs'] else []) + [
              ('Leans on', '; '.join(x for x in leans(d) if not x.lower().startswith(WHEN)) or 'nothing'),
              ] + ([('Uses when it exists', '; '.join(optional(d)))] if optional(d) else []) + (
-             [('Piece notes', '; '.join(piece_notes(d)))] if piece_notes(d) else []) + [
+             [('Piece notes', '; '.join(piece_notes(d)))] if piece_notes(d) else []) + (
+             [('Invented for practice', '; '.join(made_up(d)))] if made_up(d) else []) + [
              ('Version', h['version']), ('Credit', h['credit'])]
     return '<table class="meta">%s</table>' % ''.join(
         '<tr><td>%s</td><td>%s</td></tr>' % (html.escape(a), html.escape(b)) for a, b in cells)
@@ -2299,6 +2436,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
         end = []
     pk = {(i['code'], p) for i in (end or mine) for p in plan.partset(i)}   # a cell may name several: "f, g"
     parts = [p for p in parts_all if (p['code'], p['part']) in pk]
+    d['asks'] = ' '.join(i['stem'] for i in (end or mine))   # for made_up(): the label may stand in a question
     out = OUT / course / d['path'].parent.name
     out.mkdir(parents=True, exist_ok=True)
     name = d['path'].stem
@@ -2321,7 +2459,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     warn = ('<p class="warn">Not ready to teach: %s missing.</p>' % html.escape(', '.join(gone))) if gone else ''
     side = branch_only(d, mine) if not end else set()
     tb = '<h1>%s</h1><p>Teacher page</p>%s%s%s%s%s' % (html.escape(title), warn, header_table(d, row, parts, tt, side),
-                                                       md(teacher_prose(d), items, teacher=True), iep_fit(row, end or mine),
+                                                       md(piece_titles(teacher_prose(d), d['path'].parent), items, teacher=True), iep_fit(row, end or mine),
                                                        foot)
     put(out / (name + '-teacher.html'), page(title + ': teacher page', tb, 'teacher'), encoding='utf-8')
     sb = student_html(d, course, items)
@@ -2639,6 +2777,8 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
                 if not qm:   # an unquoted Ask ("**Ask.** What went in? Expect: ...") is its own question (probe 4)
                     uq = re.match(r'\s*([^"?\n]{3,240}\?)', m[3])
                     qs = [uq[1]] if uq else []
+                    if uq and '[[' in uq[1]:   # "**Ask.** [[id]] Let everyone try ...?": the question named, in its words
+                        qs = [stem(byid[r]) for r in REF.findall(uq[1]) if r in byid]
                 for a, b in zip(qm, qm[1:]):
                     gap = m[3][a.end():b.start()]
                     if (b[1].rstrip().endswith('?') and b[1] not in qs and
@@ -3042,6 +3182,12 @@ def part_of(i):
     return '%s%s%s' % (i['code'], ' (%s)' % i['part'] if i.get('part') else '', ', ' + i['practice'] if i.get('practice') else '')
 
 
+def teacher_key(name, title):
+    """A piece file named key... is the teacher's key and never prints for a child. One exception: a file named exactly
+    keys whose title is not about a key is a sheet about keys (the computer's keyboard, or a map's)."""
+    return name.startswith('key') and (name != 'keys' or bool(re.search(r'\bkeys?\b', title, re.I)))
+
+
 def print_sides(src):
     """Print the student page to PDF with headless Chrome and count its sides. A PDF newer than its page is
     counted as it stands; a fresh print that matches the old PDF but for its dates leaves the old file alone, so an
@@ -3068,13 +3214,16 @@ def print_sides(src):
     if not pdf.exists():
         return 'page count not checked (Chrome wrote nothing)'
     time.sleep(0.3)   # let Chrome finish the file
-    new = undated(pdf.read_bytes())
-    if final.exists() and undated(final.read_bytes()) == new:
-        pdf.unlink()
-        os.utime(final)   # the same PDF: keep its bytes, mark it current
-    else:
-        pdf.write_bytes(new)
-        os.replace(pdf, final)
+    try:   # two runs may print the same page at once: the loser says so, and the course goes on
+        new = undated(pdf.read_bytes())
+        if final.exists() and undated(final.read_bytes()) == new:
+            pdf.unlink()
+            os.utime(final)   # the same PDF: keep its bytes, mark it current
+        else:
+            pdf.write_bytes(new)
+            os.replace(pdf, final)
+    except OSError:
+        return 'page count not checked (another run was printing this page)'
     return count_sides(final)
 
 
@@ -3089,7 +3238,11 @@ def undated(b):
 
 def count_sides(pdf):
     from pypdf import PdfReader
-    n = len(PdfReader(str(pdf)).pages)
+    from pypdf.errors import PyPdfError
+    try:
+        n = len(PdfReader(str(pdf)).pages)
+    except (OSError, PyPdfError):   # another run replaced or locked the file while it was read
+        return 'page count not checked (the PDF could not be read)'
     return '%d side(s)%s' % (n, '' if n <= 2 else ' FAIL: more than two')
 
 
@@ -3285,19 +3438,23 @@ def build_piece(p, items, wrongs, errors):
     out = OUT / course / p['path'].parent.name
     out.mkdir(parents=True, exist_ok=True)
     name, kind, title = p['path'].stem, h['piece'], p['title']
+    if re.fullmatch(r'd\d{3}-key', name):   # a piece named like the day's own key page would replace it
+        name = name[:-4] + '-teacher-key'
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
-    mdh = lambda t: keep_drawings(typed_lines(t), lambda x: markdown.markdown(x, extensions=['tables']))
+    mdh = lambda t: keep_drawings(typed_lines(boxes(t)), lambda x: markdown.markdown(x, extensions=['tables']))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
+    if kind in ('opener', 'family', 'story', 'blank'):
+        body = piece_questions(body, items, kind == 'blank' and not teacher_key(name, title))
     if kind == 'story':
         body = art_in(body, course, p['path'], out)
     if kind in ('opener', 'family', 'story'):   # prose for the teacher or family: a blank is never bold (sheets keep theirs)
         put(out / (name + '.html'), page(title, '<h1>%s</h1>%s%s' % (
             html.escape(title), mdh(blanks(body)), unit_foot(h, course, name)), 'teacher'), encoding='utf-8')
         return out
-    if kind == 'blank' and name.startswith('key'):   # a key written as a blank is the teacher's: print it as a key,
+    if kind == 'blank' and teacher_key(name, title):   # a key written as a blank is the teacher's: print it as a key,
         # never on the student path (science K plan reads, 2026-12-01: 124 key files printed as student sheets)
         put(out / (name + '-key.html'), page(title, '<h1>%s</h1>%s%s' % (
             html.escape(title), mdh(body), unit_foot(h, course, name)), 'key'), encoding='utf-8')
@@ -3310,6 +3467,11 @@ def build_piece(p, items, wrongs, errors):
         return out
     if kind == 'sheet':   # a page for the teacher: the preset's link, then the piece's own notes
         g = preset(h)
+        if not g and not h.get('preset'):   # no preset named: the page as written, for the teacher to copy from (social
+            # studies 5 unit 3, 2026-12-22: eight sheets the lessons name crashed here and were missing from the site)
+            put(out / (name + '.html'), page(title, '<h1>%s</h1>%s%s' % (
+                html.escape(title), mdh(blanks(body)), unit_foot(h, course, name)), 'teacher'), encoding='utf-8')
+            return out
         url = 'https://curioclass.org' + g['url']
         put(out / (name + '.html'), page(title, '<h1>%s</h1><p><b>Make and print it:</b> <a href="%s">%s</a>. '
             'Each press of New sheet gives a fresh sheet and its key; print one sheet per student and the key for '
@@ -3424,8 +3586,10 @@ def build_piece(p, items, wrongs, errors):
 
     def asked(i):
         return facts_list(i)[0] + '.' if facts_list(i) else stacked(stem(i))
+    at = {i['item_id']: k + 1 for k, i in enumerate(rs)}     # a check names its question by the number printed below
+    lead = REF.sub(lambda m: 'Question %d is below.' % at[m[1]] if m[1] in at else m[0], section(body, 'Student') or '')
     sb = '<h1>%s</h1><p>Name ______________________ Date __________</p>%s%s%s' % (
-        html.escape(title), mdh(section(body, 'Student') or ''), ''.join(
+        html.escape(title), mdh(lead), ''.join(
             '<p>%d. %s</p>%s%s' % (k + 1, asked(i), figure(fig_view(i['figure'], 'student'), 0.5) if i.get('figure') else '', room(i))
             for k, i in enumerate(rs)), foot)
     put(out / (name + '-student.html'), page(title, sb, 'student'), encoding='utf-8')
@@ -3750,6 +3914,8 @@ def self_test():
     assert words('<STYLE type="text/css">\nh1 { margin: 0 }\n</STYLE >Two words') == 2
     assert words('<script>var x = 1;</script><!-- a note -->One') == 1
     assert words('If a < b and c > d, say so.') == 8
+    assert teacher_key('keys', 'Repair key') and teacher_key('key-101-1', 'At the desk') and not teacher_key('keys', 'At the desk')
+    assert count_sides(ROOT / 'no-such.pdf').startswith('page count not checked')
     assert words('**Bold** and _____ blanks | 42 |') == 3
     svg = '<p>One</p><svg viewBox="0 0 9 9">'+ '<g><rect width="3" height="3"/><circle r="2"/></g></svg>\n\nTwo'
     plain = lambda x: markdown.markdown(x, extensions=['tables'])
@@ -3845,7 +4011,7 @@ def main(a):
         fails = check_piece(pc, items)
         note = ''
         if not fails and pc['head'].get('piece') in ('check', 'facts', 'blank') and CHROME.exists() \
-                and not (pc['head'].get('piece') == 'blank' and p.stem.startswith('key')):   # keys print as keys
+                and not (pc['head'].get('piece') == 'blank' and teacher_key(p.stem, pc['title'])):   # keys print as keys
             out = build_piece(pc, items, wrongs, errors)
             note = ', student page ' + print_sides(out / (p.stem + '-student.html'))
             if 'FAIL' in note:

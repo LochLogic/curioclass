@@ -8,7 +8,7 @@ teacher_note: Distribute only with the day 109 exit. Use these prompts in the Ex
 ---
 # Exit box
 
-Where does your introductory clause end?
+Mark its end with a comma.
 
 ____________________________________________________
 

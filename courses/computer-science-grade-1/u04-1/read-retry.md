@@ -24,7 +24,7 @@ Which screen is safe to leave for the next player?
 
 ## Flags
 
-Show how the two flag strings compare.
+Use your counts and descriptions. Show how the two flag strings match. Show how they are different.
 
 ## Skater
 

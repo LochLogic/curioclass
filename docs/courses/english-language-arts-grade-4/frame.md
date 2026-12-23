@@ -230,8 +230,8 @@ assessment (inside the unit's days).
 Left out: module 4, unit 3, one of lessons 5 and 6 (merged); module 3, unit 1, one of lessons 4 and 5 and module 3,
 unit 2, lessons 11 and 12 become the 3 myth days (unit 3 stays 39 days). The base text's Life Science companion module
 (module-2-life-science) is not selected: it is a science module designed to run beside module 2, not an ELA module;
-the animal-defenses module supplies the year's research, informative writing and branching narrative, and Curio
-Class science grade 4 teaches the science. The base text's second 60-minute block is not mapped lesson by lesson: it
+the animal-defenses module supplies the year's research, informative writing and branching narrative, and
+Curio Class science grade 4 teaches the science. The base text's second 60-minute block is not mapped lesson by lesson: it
 has five parts (independent reading; additional work with complex text; fluency with grammar, usage and mechanics;
 writing practice; word study and vocabulary). Word study, fluency, sentence-combining warm-ups and independent reading become
 the 30-minute skills block; additional work with complex text and writing practice are carried by the module

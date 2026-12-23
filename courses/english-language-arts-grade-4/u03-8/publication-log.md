@@ -19,3 +19,7 @@ Date __________  Group __________
 | | | | | |
 
 Record the observed action and its date. Use the same unit record scale for evidence that is marked. A paper exchange can preserve the writing and the reader’s comment. Record any digital action still due. Confirm that the version moved through the class’s existing delivery route.
+
+New reader ____________________
+
+Change for that reader ________________________________________

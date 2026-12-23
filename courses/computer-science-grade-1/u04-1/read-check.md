@@ -24,7 +24,7 @@ The next pair needs a turn. Mark what keeps them out of this account.
 
 ## Towers
 
-Show one comparison using both tower records.
+Use your counts and descriptions. Show how the towers match. Show how they are different.
 
 ## Fox
 

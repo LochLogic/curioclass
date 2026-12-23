@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.3
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit sheets, days 129 to 131
 
@@ -19,8 +20,8 @@ Sheets E129 to E131 name pages; they go with a page of the unit's own texts, rea
 ## Day 130 sheet E130: page 6 again, for its reasons
 
 **Read again:** page 6 of Trees Help Our Community.
-**Cards:** a box that already holds the point, two arrows, and four reason cards: watch the birds hop; hear the birds sing; I like birds; The bird is brown.
-**Ask:** "Which two reasons does the writer give?" Right: the hop and sing cards. Wrong: I like birds or The bird is brown (C).
+**Cards:** a box that already holds the point, two arrows, and four reason cards: The bird is brown; hear the birds sing; I like birds; watch the birds hop.
+**Ask:** "Which two reasons does the writer give? Two cards will be left over." Right: the hop and sing cards. Wrong: I like birds or The bird is brown (C).
 
 ## Day 131 sheet E131: page 1 of Planting Together and page 5 of Wangari and the Tree Planters
 

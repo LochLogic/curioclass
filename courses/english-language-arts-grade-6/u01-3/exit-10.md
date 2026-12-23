@@ -8,14 +8,24 @@ teacher_note: Release only in Exit ticket on day 10. Use the large-print or acce
 ---
 # Day 10 exit ticket
 
+Name: ____________________________    Date: ______________
+
 (1) Tari wanted every photograph displayed.
 (2) Jo said two labels were guesses.
 (3) Tari moved those photographs to a table headed Questions.
 
 **Writing slip.** What happened to the photographs, in your own neutral summary?
 
-__________________________________________
-
-__________________________________________
+| Your answer |
+|---|
+| <br><br><br><br><br>&nbsp; |
 
 **Partner card.** What do you make of Tari’s choice?
+
+Talk first. Then write what your partner meant, and read it back to them.
+
+| My partner’s idea, in my words |
+|---|
+| <br><br><br><br>&nbsp; |
+
+My partner says this is what they meant:  yes / not quite    Partner’s name: ________________

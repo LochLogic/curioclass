@@ -183,7 +183,7 @@ s01-P16-2,A 1.5-centimeter strip.,,,C,Confuses the bar count with centimeters. T
 s01-P16-2,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-P16-3,Mexico lies inside the country Yucatán.,,,E,Accept equivalent supported wording. Corrects political category and containment using the new inset; Saskatchewan is reminder only.
 s01-P16-3,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-P16-4,A Native nation must be a United States state.,,,L,"Accept equivalent supported wording. Corrects the general nation/country confusion, without inventing a Native nation or asking about a child."
+s01-P16-4,A Native nation must be a United States state.,,,L,Accept equivalent supported wording. Corrects the general nation/country confusion.
 s01-P16-4,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-P16-4,Native nations have no government today.,,,F,The government reference describes present self-government.
 s01-P16-5,Latitude measures east/west from prime meridian.,,,P,Accept equivalent supported wording. Repairs reference labels without reproducing an assessment point.
@@ -234,6 +234,7 @@ s02-X35,Two titles prove it.,,,N,Source titles replace details. Compare the stim
 s02-X35,Everyone gains.,,,F,Everyone in a country gains or loses together. Compare the stimulus; judge content separately from English grammar.
 s02-X36,A liking proves a fact.,,,C,Printed preference is factual proof. Compare the stimulus; judge content separately from English grammar.
 s02-X36,This evidence proves an unrelated claim.,,,D,Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar.
+s02-X36,A record showing only that books left Canada on April 30.,,,D,A sending date cannot show an April arrival. Compare the stimulus; judge content separately from English grammar.
 s02-E1,This evidence proves an unrelated claim.,,,D,Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar.
 s02-E1,Every person does the same thing.,,,I,One sample describes everyone. Compare the stimulus; judge content separately from English grammar.
 s02-E2a,Pretty pictures only.,,,J,Decoration determines usefulness. Compare the stimulus; judge content separately from English grammar.
@@ -1556,3 +1557,4 @@ s05-P98-R,All these communities vanished.,,,M,Use a reminder only. Keep retrieva
 s05-P99-R,100 kilometers.,,,x,Use a reminder only. Keep retrieval unscored.
 s05-P100-R,It established everyone's consent.,,,B,Use a reminder only. Keep retrieval unscored.
 s05-P101-R,Their government disappeared.,,,M,Use a reminder only. Keep retrieval unscored.
+s04-X60-1,How did arrivals affect people on shore?,,,x,Repeats the directions and names no part of life. Judge evidence separately from spelling; permit dictation.

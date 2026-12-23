@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.6
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Check sheet, day 143 (D1 and T1)
 
@@ -13,4 +14,4 @@ The check uses two pages heard once and never worked: page 1 of Reading Under th
 
 **Information page, Wangari and the Tree Planters page 1.** Each child asks a partner one question about it and answers the partner's (for example "Where is Kenya?": on the east side of Africa, beside the Indian Ocean).
 
-Before the token rounds say, without naming the place, "Show where it is on the map." A child who asks what is meant hears "Kenya" and says back where it is. Asking and answering are marked apart for each page. Marks: shown, shown with help, not yet seen.
+Before the token rounds say, without naming the place, "Show where it is on the map." First ask, "What do you need to know to do it?" Only then, a child who asks what is meant hears "Kenya" and says back where it is. Asking and answering are marked apart for each page. Marks: shown, shown with help, not yet seen.
