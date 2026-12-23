@@ -662,7 +662,7 @@ s04-A74,The camel is inpatient.,,,R,the taught spelling pattern is not transferr
 s04-A75,sevven is left as it was.,,,S,the spelling is not checked with the reference
 s04-A76,Reads another word that starts with the same letter.,,,Q,a first letter supplies a guess
 s04-A76,Reads a different word for the printed word.,,,AE,the printed word is read incorrectly
-s04-A77,Points to the first letter only.,,,Q,a first letter supplies a guess
+s04-A77,Points to the g or the n only.,,,Q,letters that say their expected sound are chosen
 s04-A77,Sounds the word out letter by letter and says a sound the word does not have.,,,AE,the printed word is read incorrectly
 s04-A78,Reads it alone and misses it in the passage.,,,AE,the printed word is read incorrectly
 s04-A79,The plate is too strong to break.,,,AB,the answer contradicts the passage
@@ -752,7 +752,7 @@ c1-A75c,The floor is dry.,,,R,"one detail or nothing, not the topic"
 c1-A75d,"says it is fine without looking back, after reading cashes for catches",,,C,a misread left unchecked
 c1-A75e,reads each word on its own at one pitch with a stop between,,,B,"word by word, no phrasing"
 c1-A75f,says spin for spine,,,D,a long vowel said short
-c1-A75g,says wast for waist,,,D,a vowel team said as two letters
+c1-A75g,says wast for waist,,,D,a vowel team given the wrong sound
 c1-A75h,says jab for jabbed,,,E,an ending dropped
 c1-A75i,says breed for bread,,,F,the usual sound used for an unusual one
 c1-A75j,"says sho-e for shoe, letter by letter",,,G,an unusual word sounded out
@@ -763,7 +763,7 @@ c1-A76c,They are hooks.,,,R,"one detail or nothing, not the topic"
 c1-A76d,"says it is fine without looking back, after reading cot for coat",,,C,a misread left unchecked
 c1-A76e,reads each word on its own at one pitch with a stop between,,,B,"word by word, no phrasing"
 c1-A76f,says strid for stride,,,D,a long vowel said short
-c1-A76g,says stree for stray,,,D,a vowel team said as two letters
+c1-A76g,says stree for stray,,,D,a vowel team given the wrong sound
 c1-A76h,says hem for hemmed,,,E,an ending dropped
 c1-A76i,says sweet for sweat,,,F,the usual sound used for an unusual one
 c1-A76j,"says sky for ski, from the first letters",,,G,an unusual word sounded out or swapped for another
@@ -784,7 +784,7 @@ c1-A76u,"on Friday, to the park",,,N,one right thing and one the message did not
 c1-A76u,to the pond,,,N,one thing only
 c1-X77a,reads each word on its own at one pitch,,,B,"word by word, no phrasing"
 c1-X77a,says a loud croak,,,T,"a detail from the text, but not what they saw"
-c1-X77b,"says host for hoist, the i dropped",,,D,a vowel team said as two letters
+c1-X77b,"says host for hoist, the i dropped",,,D,a letter of the vowel team dropped
 c1-X77c,says snap for snapped,,,E,an ending dropped
 c1-X77d,"says pinnt for pint, letter by letter",,,G,an unusual word sounded out
 c1-X77e,builds clok for cloak,,,H,the build stops at the sound and misses the pattern
@@ -797,7 +797,7 @@ c2-A158d,"says slats for slates, from the first letters",,,A,"a word from its fi
 c2-A158e,says it is fine without looking back,,,C,a misread left unchecked
 c2-A158f,reads each word on its own at one pitch with a stop between,,,B,"word by word, no phrasing"
 c2-A158g,"says plan for plank, the k dropped",,,D,a vowel pattern or letter dropped
-c2-A158h,"says sprall, to rhyme with pal, for sprawl",,,D,a vowel team said as two letters
+c2-A158h,"says sprall, to rhyme with pal, for sprawl",,,D,a vowel team given the wrong sound
 c2-A158i,says tadpol for tadpole,,,D,a long vowel or part dropped
 c2-A158j,says impart for imprint,,,W,a prefix dropped or read as part of another word
 c2-A158k,says hurry for hurries,,,E,an ending dropped or changed
@@ -811,7 +811,7 @@ c2-A159d,"says paper for puddle, from the first letters",,,A,"a word from its fi
 c2-A159e,says it is fine without looking back,,,C,a misread left unchecked
 c2-A159f,reads each word on its own at one pitch with a stop between,,,B,"word by word, no phrasing"
 c2-A159g,"says blim for blimp, the p dropped",,,D,a vowel pattern or letter dropped
-c2-A159h,says baw for bawl,,,D,a vowel team said as two letters
+c2-A159h,says baw for bawl,,,D,the last sound dropped
 c2-A159i,says inhal for inhale,,,D,a long vowel or part dropped
 c2-A159j,says distant for disgust,,,W,a prefix dropped or read as part of another word
 c2-A159k,says dim for dimmed,,,E,an ending dropped or changed
