@@ -279,13 +279,13 @@ science-grade-7,u06-5,,case,"exit cases: Plan P input cut, Household R, paved lo
 science-grade-7,u06-6,,term,pilot; aquifer; recharge (days 154 to 155),groundwater is review of science-grade-6 u04-5 day 113; planned only,planned,yes
 science-grade-7,u06-6,,investigation,school-runoff monitoring and reduction method with bucket pilot or invented pilot record (days 154 to 156),,planned,
 science-grade-7,u06-6,,case,"exit cases: gravel strips Plan W, street trees result (days 154 and 156)",exit only,planned,
-science-grade-7,u05-4,,term,predation: one organism eats another; prey counts fall as predator counts rise,first taught day 115,planned,yes
-science-grade-7,u05-4,,term,competition: two populations use the same scarce resource; no fighting needed,first taught day 115,planned,yes
-science-grade-7,u05-4,,term,mutual benefit: both partners gain from an interaction,first taught day 117; unit plan row s05 mutualism,planned,yes
-science-grade-7,u05-4,,term,predator (an animal that hunts other animals for food),review of science-grade-3 u04-1 day 59,planned,no
+science-grade-7,u05-4,115,term,predation: one organism eats another; prey counts fall as predator counts rise,first taught day 115,written,yes
+science-grade-7,u05-4,115,term,competition: two populations use the same scarce resource; no fighting needed,first taught day 115,written,yes
+science-grade-7,u05-4,117,term,mutual benefit: both partners gain from an interaction,first taught day 117; unit plan row s05 mutualism,written,yes
+science-grade-7,u05-4,115,term,predator (an animal that hunts other animals for food),review of science-grade-3 u04-1 day 59,written,no
 science-grade-7,u05-4,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; unit 4 forest web planned only,planned,no
-science-grade-7,u05-4,,case,"X115-X119 exits: meadow beetles, mountain lake trout, thrush and vine, wetland herons, meadow path and violets",invented for practice; exit only,planned,
-science-grade-7,u05-4,,routine,small-change audit: trace a chain and mark each link evidence or no evidence yet,day 119; used again day 121,planned,
+science-grade-7,u05-4,119,case,"X115-X119 exits: seed-eating beetles in two plots, mountain lake trout, thrush and vine, lemmings and foxes, hill trail and violets",invented for practice; exit only,written,
+science-grade-7,u05-4,119,routine,small-change audit: trace a chain and mark each link evidence or no evidence yet,day 119; used again day 121; used again day 121,written,
 science-grade-7,u05-5,,term,"ecosystem service: pollination, soil and water benefits people get from ecosystems",first taught day 121,planned,yes
 science-grade-7,u05-5,,term,criterion and constraint,review of science-grade-7 u05 day 107 criteria; planned only,planned,no
 science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, squash bee, hedge nests, oak woodlot, bamboo row, hill grazing",invented for practice; exit only,planned,
@@ -460,15 +460,15 @@ science-grade-7,u04-5,,case,duckweed starch under different light and carbon dio
 science-grade-7,u04-5,,case,"shorebird shading, dried wetland pool and runoff prevention versus relocation","day 96 readiness only, invented for practice, responses days 100 and 101",planned,
 science-grade-7,u05-3,,case,"matched pond enclosures at three food levels with grazer gains, original survivors and totals including young","day 113 M1, invented for practice, reserved for the mid-unit assessment",planned,
 science-grade-7,u05-3,,case,"pond outlet change, shoreline nursery loss and insect decline with a comparison pond and temperature rival","day 113 M2, invented for practice, reserved for the mid-unit assessment",planned,
-science-grade-7,u05-4,,case,X114 farm feed and the claim of endless herd growth,"day 114 fresh check only, invented for practice",planned,
-science-grade-7,u05-4,,model,forest feeding routes and matter returned to soil,review of science-grade-7 u04-5 day 92; retrieved and used again in section 5.4,planned,
-science-grade-7,u05-4,,case,eight years of farm rat and owl counts beside forest fruit eaters sharing scarce fruit,"day 115, invented for practice",planned,
-science-grade-7,u05-4,,term,prey: an animal hunted for food by a predator,"day 115, used in feeding comparisons",planned,yes
-science-grade-7,u05-4,,case,grassland and mangrove interaction prediction cards with outcomes held back,"day 116, invented for practice",planned,
-science-grade-7,u05-4,,term,disperse: carry seeds away from the parent plant,"day 117, compare how far different fruit eaters move seeds",planned,yes
-science-grade-7,u05-4,,case,"rainforest ape and tree records comparing travel distance, seed size and sprouting","day 117, invented for practice",planned,
-science-grade-7,u05-4,,model,paper population card model with access to food marked on land grids,"review of science-grade-7 u05-3 day 109, counters and clips; used again in section 5.4",planned,
-science-grade-7,u05-4,,investigation,"matched resource trials for soil water, clearing or a competitor and a forest corridor test","days 118 and 119, invented for practice, pool repeated whole-card counts",planned,
+science-grade-7,u05-4,114,case,"X114 island ponies, extra hay and the claim of endless herd growth","day 114 fresh check only, invented for practice",written,
+science-grade-7,u05-4,115,model,forest feeding routes and matter returned to soil,review of science-grade-7 u04-5 day 92; retrieved and used again in section 5.4; review of science-grade-7 u04-5 day 92,written,
+science-grade-7,u05-4,115,case,eight years of farm rat and owl counts beside forest fruit eaters sharing scarce fruit,"day 115, invented for practice; invented for practice",written,
+science-grade-7,u05-4,115,term,prey: an animal hunted for food by a predator,"day 115, used in feeding comparisons",written,yes
+science-grade-7,u05-4,116,case,"grassland and mangrove interaction predictions, four changes","day 116, invented for practice; invented for practice",written,
+science-grade-7,u05-4,117,term,disperse: carry seeds away from the parent plant,"day 117, compare how far different fruit eaters move seeds",written,yes
+science-grade-7,u05-4,117,case,"rainforest ape and tree records comparing travel distance, seed size and sprouting","day 117, invented for practice; invented for practice",written,
+science-grade-7,u05-4,118,model,paper population card model with access to food marked on land grids,"review of science-grade-7 u05-3 day 109, counters and clips; used again in section 5.4; counters and clips of day 109; the land map is on day 119",written,
+science-grade-7,u05-4,118,investigation,"matched trials for a dry year and new fruit eaters, and a forest path test","days 118 and 119, invented for practice, pool repeated whole-card counts; days 118 and 119, invented for practice",written,
 science-grade-7,u05-5,,text,"farmer and researcher accounts for mixed farms, plantations and forest strips","day 120, unit field 10 source to check, invented fallback labeled and read aloud",planned,
 science-grade-7,u05-5,,term,"biodiversity: the variety of living things, compared here by counting different species","day 121, distinguish from the number of individuals",planned,yes
 science-grade-7,u05-5,,term,pollination as pollen transfer,"review of science-grade-4 u06-3 day 108, applied to services on day 121",planned,no
@@ -805,3 +805,4 @@ science-grade-7,u05-2,106,term,rival cause: a second cause that could also expla
 science-grade-7,u05-2,106,skill,"compares a change with its start as a percent, and weighs a rival cause with a record",,written,
 science-grade-7,u05-2,107,skill,"writes measurable criteria and science, community and money constraints for a land-use problem",review of science-grade-7 day 33 constraint and day 26 criteria,written,
 science-grade-7,u05-2,107,routine,"Unit 5 criteria chart, kept to day 125",,written,
+science-grade-7,u05-4,114,case,woodlice under one log; bats in two valleys after a rockfall,"repair cases, invented for practice",written,
