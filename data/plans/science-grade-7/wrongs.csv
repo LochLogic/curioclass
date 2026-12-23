@@ -684,7 +684,7 @@ s05-P111-8,They ran out of food.,,,,Names the thing that was left over. No unit 
 s05-P111-9,Nothing else matters.,,,B,Sees no other limit.
 s05-X111,The mice grew bigger instead.,,,A,Body size in place of the count.
 s05-X111,"Extra food should make it rise forever, so the count is wrong.",,,B,Food read as growth without end.
-s05-P112-1,Water.,,,,Names the resource that is plentiful. No unit 5 letter.
+s05-P112-1,Grass.,,,,Names the resource that is plentiful. No unit 5 letter.
 s05-P112-2,"A title, a picture and an ending.",,,,Names parts of a report. No unit 5 letter.
 s05-P112-3,"The third point is at 12, so the line keeps rising.",,,B,Draws a rise that the record does not show.
 s05-P112-4,More food made each counter bigger.,,,A,Size in place of the count.
