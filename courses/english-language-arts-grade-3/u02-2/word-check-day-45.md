@@ -11,7 +11,7 @@ Keep the card private. Allow 30 turns of 30 seconds each including changes durin
 
 ## Reader card
 
-1. For kindness, slowly and readable, say what each ending adds to its word.
+1. Read kindness, slowly and readable aloud. Then say what each ending adds to its word.
 2. Read this sentence aloud: Frog's action needed revision.
 3. Read this sentence aloud: Frog said the rain was enough.
 

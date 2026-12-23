@@ -31,7 +31,7 @@ The group reached the reading corner. Ben clipped the checked plan beside the do
 
    ____________________________________________
 
-3. Read P92. Write the narrator's judgment, Ada's judgment and your own judgment of checking.
+3. Read P92. Write the narrator's judgment, Ada's judgment and your own judgment of checking with a reason.
 
    ____________________________________________
 

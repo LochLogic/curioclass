@@ -13,6 +13,6 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 134 (s04-X134), individual slip.** Invented for practice. First paragraph: "First a net lifts big leaves from a pond. Next a rake pulls out the weeds." Second paragraph: "The writer says a pond needs both jobs. Leaves and weeds are different kinds of mess." Ask: Write a response to the writer. Say if you agree. Give two reasons with a link word. Finish with a closing sentence.
 
-- **Day 135 (s04-X135), individual slip.** Invented for practice. Sentence: "Staff keep an eye on the pond gauge each day." Ask: Say in your own words what keep an eye on means here.
+- **Day 135 (s04-X135), individual slip.** Invented for practice. Sentence: "Staff keep an eye on the pond gauge each day." Ask: Write in your own words what keep an eye on means here.
 
 - **Day 136 (s04-X136), individual slip.** Invented for practice. Line: "One goose stands by the gate. Two ____ stand by the gate." Ask: Write the word that fits the gap.
