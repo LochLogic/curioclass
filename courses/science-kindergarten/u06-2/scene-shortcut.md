@@ -3,6 +3,7 @@ piece: story
 course: science-kindergarten
 unit: 6.2
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # The shortcut scene (days 60 and 61)

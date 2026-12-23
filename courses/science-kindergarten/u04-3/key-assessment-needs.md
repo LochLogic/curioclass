@@ -37,7 +37,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
 - **N4a** asks: Invented for practice. Three meal tags are mixed up: seeds, a lettuce leaf, and rice and fish. Use the meal records. Match each tag to the one who ate it there.
   - Answer: Seeds to the mouse, the lettuce leaf to the turtle, rice and fish to the child.
   - Wrong: Puts the seeds with the turtle. (no letter, a first-try wrong order; not yet seen, no letter)
-- **N4b** asks: Do the mouse, the turtle and the child all eat the same? Touch yes or no.
+- **N4b** asks: Do the mouse, the turtle and the child all eat the same? Touch yes or no, then show me and tell me how you know.
   - Answer: No. The meal tags differ. Touching yes is error D.
   - Wrong: Touches yes: they all eat the same. (error D, misses the different foods)
 

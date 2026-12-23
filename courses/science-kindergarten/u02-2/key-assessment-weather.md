@@ -23,8 +23,8 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
 - **W1a** asks: Here is one day in September in Denver, made from another observer's record. Touch every weather picture that is true for this day in the afternoon.
   - Answer: Cloudy, rainy and windy, from the day square's afternoon record. Touching sunny as well is not yet seen, no letter: the afternoon record has no sunny picture.
   - Wrong: Touches only one weather picture. (no letter, a day has more than one weather; no register letter fits, record not yet seen)
-- **W1b** asks: Here are the rainy days of that September, one square each. Touch each rainy day once, and say the last number.
-  - Answer: Six rainy days: each square touched once, last number six.
+- **W1b** asks: Here are the rainy days of that September, one square each. Touch each rainy day once. Count as you touch, and say how many.
+  - Answer: Six rainy days: each square touched once, and the child says there are six.
   - Wrong: Says seven, with a square touched twice. (error B, counts a date twice)
 - **W2** asks: Here are three days in Denver, each with a morning picture and an afternoon picture, made from another observer's record. Is the afternoon the warmer time on all three days? Touch yes or no.
   - Answer: No: on one of the three days the afternoon was cooler.
@@ -33,7 +33,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
   - Answer: September: its row is longer, six squares against two.
   - Wrong: Touches October. (no letter, a matching slip or a guess; no register letter fits, record not yet seen)
 - **W3b** asks: Show me how you know.
-  - Answer: The squares of the two rows are matched one to one, and four September squares are left over.
+  - Answer: Any true way of showing that September has more: the squares of the two rows matched one to one with four September squares left over, both rows counted (six and two), or the longer row pointed to when both start together.
   - Wrong: Says the later month has more. (no letter, a reason that does not use the squares; no register letter fits, record not yet seen, or shown with help once the squares are matched)
 
 <!-- end keys -->
