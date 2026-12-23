@@ -3019,3 +3019,8 @@ lanes", "The lanes") and ENGINES.md.
   What a check shows is never cut to save minutes. All times are estimates until a teacher has tried them.
 - **Main may reuse a pull request's gate run** (Cory, 2026-12-23): only when every file is identical, the run is green and
   under a day old, and it ran every gate. Otherwise every gate runs. Deploys upload only documents that changed (PR 1895).
+- **What counts as an answer given away** (Cory, 2026-12-23: "Adopt the rule"): a hard fault only when the child can copy
+  the answer to that same question, or it was just said. On a daily check with a new example or situation, notes, a class
+  model or a definition in view is a small point and never blocks a grade. Unit and course checks: notes away unless the
+  page says otherwise. Narrows the 2026-12-22 entry above. No retroactive work (Cory, same day): passed pages and keys
+  stand, and "put it away" lines already printed stay.

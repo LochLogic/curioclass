@@ -41,7 +41,8 @@ AGENTS.md first.
    - Nothing is scored twice. If a child's own question, display, graph or earlier answer has an error, score it
      once. Judge later answers against the child's own work.
    - Every scoring step rests on something someone is asked or told to do, and the evidence is kept.
-   - Nothing printed gives the answer away. That includes labels, samples, other items and nearby text.
+   - Nothing printed gives the answer to that same question. That includes labels, samples, other items and nearby text.
+     On a daily check with a new example, notes, a model or a definition may stay in view (AGENTS.md, "What a read fails on").
    - The item tests its day's goal. Student words suit the grade. Each item asks for one thing. Sentences in items for
      grades 3 to 5 have 15 words at most.
    Look for the same fault in the unit's other check items. Fix clear cases only in items that already need a new
