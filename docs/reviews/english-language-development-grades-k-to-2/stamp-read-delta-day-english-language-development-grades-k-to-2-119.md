@@ -2,23 +2,26 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:119
 RIPPLE: none
 
-The heard account now has three facts, so the child must choose the one that tells a job. Passing on a heard job is the skill scored here.
+The reading now holds one job, one greeting and one distractor about the grass. “What job can you tell our new listener about?” has one answer, the cones.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | No finding. | - |
+| none | none | No findings. | None. |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 0 SOFT
 
-**For the layer above:** None.
+## For the layer above
+Nothing.
 
-**For the lower layers:** None.
+## For the lower layers
+Nothing.
 
-**Checked:** Minutes: 6 voices at 45 seconds is 4:30 of 6. u05-1.md:50 and :188, s05.md:79, home part and data agree (wrongs 383 and 384, both error B).
+## Checked
+Minutes 5+4+10+5+6 = 30. Six at 45 s = 4.5. The home exit, the section plan line, the items.csv answer, steps and samples, and wrongs.csv all agree with the day page.
 
-| Exit | Taught | Not copyable |
+| Exit | Taught or practised (file:line) | Not copyable: places looked |
 |---|---|---|
-| s05-X119 | d119.md:26 and :30 put the work after the worker's name; :34 returns the action | The job is heard beside a greeting and a fact about the grass. Repeating the last sentence is wrong. Pictures are cleared. |
+| X119 | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u05-1/d119.md:26,34 | Lines 42 and 60; pictures put away. The action is heard once because relaying it is the skill; the child must choose it over the grass. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:119": {"courses/english-language-development-grades-k-to-2/u05-1/d119.md": "b0aa079166df22fb"}} -->

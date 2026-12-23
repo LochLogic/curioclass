@@ -2,23 +2,31 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:96
 RIPPLE: none
 
-The last pull is now told as "little by little", so the child must turn a heard description into slowly.
+The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, out of partners' hearing, while the other 24 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| d096.md:42 and :60, u04-1.md:55 | SOFT | "Little by little" is not used before the exit. A newcomer can still reach the answer because the line sets it against "quickly". | In a later pass, mime "little by little" once with the box in Partners, away from the sled. |
+| none | | | |
 
-**Counts:** FIRM 0, SOFT 1.
+Counts: 0 FIRM, 0 SOFT
 
-**For the layer above:** None.
+## Late leans
+This day runs without the later science lesson: days before 100 do not use it, and warmth days work from what the children felt.
 
-**For the lower layers:** None.
+## For the layer above
+None.
 
-**Checked:** scene96.md drawing: the same sled at the left and then the right in both rows, with no speed marks, so the picture does not hand over the answer. Minutes: 6 voices at 45 seconds plus 90 seconds is 6. The plan, home part and data agree (wrong 333, error O).
+## For the lower layers
+None.
 
-| Exit | Taught | Not copyable |
+## Checked
+- Exit order and minutes: six children x 45 s = 4 min 30 s of 6.
+- Who hears what first: the six are heard privately, out of partners' hearing, while the other 24 trade.
+- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+
+| Exit | Taught (file:line) | Not copyable: places looked |
 |---|---|---|
-| s04-X96 | d096.md:30 sorts slow and fast by ear; :34 "We pulled the box slowly" | The line says "quickly" for the first pull only. "Slowly" is not spoken at the exit; hands stay still. |
+| day 96, courses/english-language-development-grades-k-to-2/u04-1/d096.md:42 | courses/english-language-development-grades-k-to-2/u04-1/d096.md:26-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:96": {"courses/english-language-development-grades-k-to-2/u04-1/d096.md": "aae5ffe15752973c"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:96": {"courses/english-language-development-grades-k-to-2/u04-1/d096.md": "0f6dd866fe46d050"}} -->

@@ -2,23 +2,31 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:34
 RIPPLE: none
 
-The exit question now asks for Kit's last move, and the answer has to be picked out of four sentences and two named children. The day, home part, plan, items and wrongs all carry the same story and question.
+The change puts the sampled child ahead of the partner talk. On disk: one pair is taken aside and each child is heard alone, partner out of earshot. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | No finding. | - |
+| none | | | |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 0 SOFT
 
-**For the layer above:** None.
+## Late leans
+This day uses only what the unit has taught by now. The overlaps (ek-describe-aloud, ek-retell, ek-narrate) are taught here directly.
 
-**For the lower layers:** None.
+## For the layer above
+None.
 
-**Checked:** print.md drawing: three separate scenes, one child with a leaf, one pressing it on paper, one with the finished print. u02-1.md:53 and :188 agree. Minutes: 45 seconds for the passage plus two voices at 45 seconds is 2:15 of 3. items.csv and wrongs.csv rows (wrongs 98 and 99) name Rae's move and the wrong actor, both error K.
+## For the lower layers
+None.
 
-| Exit | Taught | Not copyable |
+## Checked
+- Exit order and minutes: 2 min 15 s of 3.
+- Who hears what first: one pair is taken aside and each child is heard alone, partner out of earshot.
+- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+
+| Exit | Taught (file:line) | Not copyable: places looked |
 |---|---|---|
-| s02-X34 | d034.md:30 and :38 follow one named actor through a story and separate closing turns; :42 matches a name to the move | Heard passage gives both children's moves with equal weight; the last sentence belongs to Rae, so repeating the end is wrong. Nothing on the student page. |
+| day 34, courses/english-language-development-grades-k-to-2/u02-1/d034.md:46 | courses/english-language-development-grades-k-to-2/u02-1/d034.md:28-38 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:34": {"courses/english-language-development-grades-k-to-2/u02-1/d034.md": "d20f60bcf35e37b1"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:34": {"courses/english-language-development-grades-k-to-2/u02-1/d034.md": "fb39064475da2dc9"}} -->

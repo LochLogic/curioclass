@@ -2,24 +2,31 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:83
 RIPPLE: none
 
-The day now names both added turns with their seconds, in the same order as the days on each side.
+The change puts the sampled child ahead of the partner talk. On disk: each child is visited alone. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | No finding. | - |
+| none | | | |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 0 SOFT
 
-**For the layer above:** None.
+## Late leans
+This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
 
-**For the lower layers:** None.
+## For the layer above
+None.
 
-**Checked:** Visit arithmetic: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten children = 20 minutes. Whole day 2 + 7 + 20 + 1 = 30. The error letters sorted at d083.md:44 include E and L, which the two added turns can show. s03.md:64 has the new Explain row; days.csv agrees.
+## For the lower layers
+None.
 
-| Exit | Taught | Not copyable |
+## Checked
+- Exit order and minutes: warm-up 7 min; ten visits x 120 s = 20 min; day 2 + 7 + 20 + 1 = 30.
+- Who hears what first: each child is visited alone.
+- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+
+| Exit | Taught (file:line) | Not copyable: places looked |
 |---|---|---|
-| s03-We | d067.md:30, :34 and :42 say one part and hand it straight back | This is an echo turn by design. The scored part is giving back the right day's weather in words, and the strip carries dates only. |
-| s03-Wf | d068.md:30 to :46 join a choice to a reason with because; coat and shade choices at :38 | Frames are down, the strip has pictures and dates, and the adult gives no choice or reason. The rehearsed coat and shade choices are not asked for. |
+| day 83, courses/english-language-development-grades-k-to-2/u03-1/d083.md:26-44 | courses/english-language-development-grades-k-to-2/u03-1/d083.md:26-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:83": {"courses/english-language-development-grades-k-to-2/u03-1/d083.md": "fb46bf73bb8b9b8b"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:83": {"courses/english-language-development-grades-k-to-2/u03-1/d083.md": "2f16430980cfd750"}} -->
