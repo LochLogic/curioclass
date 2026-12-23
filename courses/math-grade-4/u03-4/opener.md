@@ -34,4 +34,4 @@ Keep the class record of crayon lengths from day 40. Put the paper rulers and st
 
 ## Marking
 
-The assessed plot and the packet are marked as the Unit 3 Record says. On the packet, circle only the drawings and reasons that are not shown. Circle only the parts that are not shown, and write one short note on the first reason that is not. Show the short answers only after the packets are returned on day 44.
+The assessed plot and the packet are marked as the Unit 3 Record says. On the packet, circle only the drawings and reasons that are not shown. On the plot, circle only the parts that are not shown. On each paper, write one short note on the first reason that is not. Show the short answers only after the packets are returned on day 44.
