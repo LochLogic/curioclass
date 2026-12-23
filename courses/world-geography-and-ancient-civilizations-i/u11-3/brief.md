@@ -21,7 +21,7 @@ Choose one: Maya, Moche or Nazca. Write 250 to 350 words on lined paper. On day 
 |---|---|---|
 | 1 | Show where and when your society lived. Use a map and a time line. | |
 | 2 | Tell about towns or cities, farming, public beliefs and things that people made. Use evidence for each one. | |
-| 3 | Credit at least three sources. Write about living people in their own dated source. | |
+| 3 | Credit at least three sources: one object from the time, one later account, and living people in their own dated source. | |
 | 4 | Show how questions about two sources led you to one more source. | |
 | 5 | Tell where two sources agree and what they cannot show. | |
 | 6 | Put your explanation in order. Use reasons, details and at least one number. | |
