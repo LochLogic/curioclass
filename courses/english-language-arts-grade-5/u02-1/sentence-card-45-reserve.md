@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Open after the isolated read. Record connected reading and strategy separately.
 ---
-# Private sentence card 45-reserve
+# Sentence card 45-reserve
 
 The biochemist studied proteins.
 
