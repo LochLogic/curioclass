@@ -81,3 +81,9 @@ day,idea,kind,note
 80,"Each copy holds the same tens and ones, so the tens and the ones can be counted apart.",picture is enough,A tape with every part cut into tens and ones.
 81,The second step uses the answer from the first step.,picture is enough,"A tape for the first step, then an amount taken off."
 82,Ten copies of a digit fill one unit of the next place.,moves,Each digit is copied ten times and moves one place.
+83,"More small units fit in the same length, so the count is larger.",many tries,One strip stepped off with two units.
+84,One scale can carry kilometers and meters for the same distance.,picture is enough,A line with kilometers above and meters below.
+85,"One kilogram holds 1,000 grams, not 100.",hidden,A gram is too small to count out one by one.
+86,"The amount in the story is the whole tape, and the unknown is one part.",picture is enough,A tape of equal parts with the larger amount on the whole.
+87,Each foot or pound splits into a ten and some ones.,picture is enough,A tape with every part cut into 10 and 2.
+88,"A minute holds 60 seconds, so 3 minutes 20 seconds is not 320 seconds.",picture is enough,One bar of 60 for each minute and a short bar for the extra seconds.
