@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Give after the guided words; collect before the sentence card. Check earlier exposure and record the isolated read.
 ---
-# Private word card 45
+# Word card 45
 
 microbiologist
 

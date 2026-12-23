@@ -21,7 +21,7 @@ Ruler placement in the pail clarifies what Leena measured. Pale dawn light makes
 
 Independent check. Two Readings, paragraphs 4 and 5.
 
-“The water in the pail was two inches deep” reports the measurement. “She lifted the ruler, wiped it, and lowered it again” supports the inference that Leena was careful because she repeated the measurement.
+“The water in the pail was two inches deep” reports the measurement. “She lifted the ruler, wiped it, and lowered it again” supports the inference that Leena was careful because she repeated the measurement. Accept another exact quotation that shows careful checking, such as how she crouched to the water.
 
 - Error J. She washed the ruler and lowered it.
 
@@ -29,7 +29,7 @@ Independent check. Two Readings, paragraphs 4 and 5.
 
 Independent check. Complete story, opening expectation through the corrected record.
 
-Careful observation can overturn a first conclusion. Leena finds a zero in the gauge but measures water in the pail. She tests the tube, finds its crack and changes the watering decision with her aunt.
+Careful observation can overturn a first conclusion. Leena finds a zero in the gauge but measures water in the pail. She tests the tube, finds its crack and changes the watering decision with her aunt. Accept another theme the events support, such as not trusting a first answer.
 
 - Error K. Water is the theme.
 - Error L. Leena solved the problem in the best story ever.
@@ -38,7 +38,7 @@ Careful observation can overturn a first conclusion. Leena finds a zero in the g
 
 Independent check. Independent story, pail measurement and subsequent leak test.
 
-The water in the pail was two inches deep, so the storm brought rain. The tube leaked from a crack when Leena tested it, explaining why the gauge showed zero.
+The water in the pail was two inches deep, so the storm brought rain. The tube leaked from a crack when Leena tested it, explaining why the gauge showed zero. Also accept the crack and the leak as the two details.
 
 - Error AQ. The empty tube proves it never rained.
 
@@ -78,7 +78,7 @@ State the purpose before reading. After reading, explain a meaning linked to it.
 
 Private oral observation. New poem, both takes; pupil’s dated prose passage, cue and corrected take from 132–141.
 
-Listen for accurate words, an understandable pace and phrasing responsive to the meaning in both successive poem takes. Match to the pupil’s successive prose evidence and the partner's cue. Record missing prose as pending if it cannot be collected in the scheduled slot.
+Listen for accurate words, an understandable pace and phrasing responsive to the meaning in both successive poem takes. Allow two slips in a take that keep the meaning, and any slip the reader fixes. Match to the pupil’s successive prose evidence and the partner's cue. Record missing prose as pending if it cannot be collected in the scheduled slot.
 
 - Error P. Keeps substituting a different word.
 - Error Q. Reads straight through every meaningful pause.
@@ -95,7 +95,7 @@ Demonstrate reading the letters or word parts first and use surrounding words to
 
 Written exit. 01 Part 2 fall and spring coda; 02 Part 2 final three trailer and trough paragraphs.
 
-Both adapt under drought pressure and care for what remains. Ada remembers saving peppers for Jo and later asks Dad to draw the far bend; her first-person account shows expanding regard for her neighbor. The outside narrator reports Eli's private hope to see the calf once more and shows him checking on the remaining cattle. Moving spring first would reveal Ada's later priorities before readers saw them develop.
+Both adapt under drought pressure and care for what remains. Ada remembers saving peppers for Jo and later asks Dad to draw the far bend; her first-person account shows expanding regard for her neighbor. The outside narrator reports Eli's private hope to see the calf once more and shows him checking on the remaining cattle. Moving spring first would reveal Ada's later priorities before readers saw them develop. Accept another value that each story’s events support.
 
 - Error S. Eli tells what Mara secretly hopes.
 - Error T. One uses I and the other uses he.
@@ -104,7 +104,7 @@ Both adapt under drought pressure and care for what remains. Ada remembers savin
 
 Written exit. 01 Part 1 Jo’s greeting to Vale; At the Pump final line; Rain Ledger middle stanza final two lines.
 
-Jo asks a familiar neighbor about waiting with “You all waiting for word too?” Ren asks friends to make space with “Scoot over a bit, will you?” Both use familiar direct speech. In Rain Ledger the paired “I left” lines repeat with a measured rhythm as the speaker reflects on waiting for rain.
+Jo asks a familiar neighbor about waiting with “You all waiting for word too?” Ren asks friends to make space with “Scoot over a bit, will you?” Both use familiar direct speech. In Rain Ledger the paired “I left” lines repeat with a measured rhythm as the speaker reflects on waiting for rain. Accept another supported reading of the poem’s words.
 
 - Error U. Scoot sounds unintelligent.
 - Error J. The speaker says, “I paid for rain.”
@@ -129,7 +129,7 @@ Both children protect what matters after observing new evidence. Water erases th
 
 Independent check. The upper path dialogue; A note from the river line 1; Two columns first request.
 
-“Let's check” uses a contraction in a brief invitation between siblings. “Please submit the measurements” uses formal courtesy for an official at a public meeting. “O river, keep your counsel” speaks figuratively to the river. All address someone or something; the audience and purpose explain the different language.
+“Let's check” uses a contraction in a brief invitation between siblings. “Please submit the measurements” uses formal courtesy for an official at a public meeting. “O river, keep your counsel” speaks figuratively to the river. All address someone or something; the audience and purpose explain the different language. Accept another true similarity, such as each speaker asking someone to do something.
 
 - Error U. The sibling sounds less intelligent.
 

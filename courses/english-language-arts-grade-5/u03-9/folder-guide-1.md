@@ -7,7 +7,7 @@ credit: ours
 ---
 # Opinion, caption and language
 
-Use the headings to find earlier work. Write only on your checklist.
+Use the headings to find earlier work. Write only on your checklist. Your teacher marks each lettered line.
 
 - **A.** <!-- item: s03-A122A --> Scored from opening in the final corrected opinion. Write nothing here.
 - **B.** <!-- item: s03-A122B --> Scored from reasons in the final corrected opinion. Write nothing here.

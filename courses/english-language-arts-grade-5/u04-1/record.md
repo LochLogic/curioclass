@@ -46,7 +46,7 @@ Print one roster for the room. Walk while the class checks from the key, and loo
 | 152 | A152A to A152E | One sentence that names the focus | | |
 | 152 | A152F, A152G | Every source used is on the list | | |
 | 152 | A152H | A picture detail with what it adds | | |
-| 153 | A153A, A153B | A change of idea, order or explanation | | |
+| 153 | A153A, A153B | A change that answers the cue | | |
 | 153 | A153C to A153F | Only the first teller shares thoughts | | |
 | 154 | X154 | A feature tied to a fact | | |
 | 155 | X155, X155B | A detail beside each point; an audible line | | |

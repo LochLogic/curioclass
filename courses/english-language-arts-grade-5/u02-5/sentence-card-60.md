@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Open after the isolated read. Record connected reading and strategy separately.
 ---
-# Private sentence card 60
+# Sentence card 60
 
 Geothermal heat comes from within Earth.
 

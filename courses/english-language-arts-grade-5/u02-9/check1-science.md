@@ -17,7 +17,7 @@ Read all three sources first. Look back as often as you like. Short answers are 
 
 ## 1
 
-How long does one pumpkin flower stay open? Copy the sentence that tells you.
+How long does one pumpkin flower stay open? Copy the sentence that tells you. Use quotation marks.
 
 ___________________________________________________________
 
