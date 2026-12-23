@@ -17,19 +17,19 @@ Mansa Musa ruled Mali. In 1324 he stopped in Cairo, in Egypt, on his pilgrimage 
 
 **Account A.** D. T. Niane, a West African historian, 1984
 
-| | |
-|---|---|
-| **1** ____ | In Cairo, Musa gave away so much gold that its price stayed low for a long time. |
-| **2** ____ | It was said that 60,000 porters went with him, and 500 servants with golden staffs. The numbers are probably too high, but they give an idea of his power. |
-| **3** ____ | What matters most is that he built ties of trade and learning with the lands he crossed. |
+**1** ____ In Cairo, Musa gave away so much gold that its price stayed low for a long time.
+
+**2** ____ It was said that 60,000 porters went with him, and 500 servants with golden staffs. The numbers are probably too high, but they give an idea of his power.
+
+**3** ____ What matters most is that he built ties of trade and learning with the lands he crossed.
 
 **Account B.** A textbook by four historians, 2022
 
-| | |
-|---|---|
-| **4** ____ | Old accounts tell of 60,000 soldiers, 500 captives and 100 camel loads of gold. |
-| **5** ____ | The sultan of Egypt welcomed Musa with respect. |
-| **6** ____ | Musa gave so many gifts that gold lost value in Cairo. The price did not recover for twelve years. |
+**4** ____ Old accounts tell of 60,000 soldiers, 500 captives and 100 camel loads of gold.
+
+**5** ____ The sultan of Egypt welcomed Musa with respect.
+
+**6** ____ Musa gave so many gifts that gold lost value in Cairo. The price did not recover for twelve years.
 
 **Which old writer stands behind each line?** Write **U** for al-Umari, **K** for Ibn Khaldun or **S** for al-Sa'di. A line may have two letters. Leave a line blank if it is the historian's own judgment.
 

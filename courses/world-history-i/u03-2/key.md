@@ -31,9 +31,9 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Day 36
 
-**s03-X36** Any question about who gained, paid, worked or lost at the market. For example: Did the potters keep what they earned? Who took a share of the sales? (M, G)
+**s03-X36** Any question about who gained, paid, worked or lost at the market. For example: Did the potters keep what they earned? Who took a share of the sales? (G)
 
-**s03-X36b** The market did not help everyone in the same way, because the king took one pot in ten from the people who made or sold them. The answer goes against the claim and uses the detail about the pots. (G, P)
+**s03-X36b** The market did not help everyone alike, because the king took one pot in ten from the people who made or sold them. The answer goes against the claim and uses the detail about the pots. (G, P)
 
 **s03-P36-1** The sentence takes the reader's point seriously and gives a reason for the claim. For example: Traders did choose, but the winds decided when they could go.
 

@@ -25,11 +25,13 @@ Write your question before you turn over. Then choose a source.
 
 **What makes a counterclaim fair?** A **counterclaim** is a claim that goes against yours. A fair one has a reason that a careful reader could hold.
 
-| | An example from day 33 |
-|---|---|
-| **Claim** | Sunni Ali made Songhai strong. |
-| **Fair counterclaim** | Al-Sa'di says that he killed and shamed scholars. |
-| **Answer** | That was a great harm, and it should be told. Still, his army took Timbuktu and Jenne, and Songhai grew rich. |
+*An example from day 33*
+
+**Claim.** Sunni Ali made Songhai strong.
+
+**Fair counterclaim.** Al-Sa'di says that he killed and shamed scholars.
+
+**Answer.** That was a great harm, and it should be told. Still, his army took Timbuktu and Jenne, and Songhai grew rich.
 
 **Fair or not fair?** The claim is, "Trade made Timbuktu a city of books." Write F or N beside each counterclaim.
 
