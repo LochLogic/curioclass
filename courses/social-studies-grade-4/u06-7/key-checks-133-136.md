@@ -12,7 +12,7 @@ Teacher only. Keep separate from child pages.
 
 One scale per component: shown, shown with help, not yet seen. Leave unobserved blank. Access alone is not content help. No points or totals.
 
-Use the atlas layers at the same size as the outline. Accept small differences in hand copying. For the source labels, use the dates on the supplied cards. A guide can change after a card is made.
+Use the atlas layers at the same size as the outline. Accept small differences in hand copying. Accept equivalent supported wording. For the source labels, use the dates on the supplied cards. A guide can change after a card is made.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -34,7 +34,7 @@ Use the atlas layers at the same size as the outline. Accept small differences i
   - Answer: Park visitors and history readers. The page invites readers to explore the park.
   - Wrong: Only railroad workers in 1867, because it is about them. (error Q, Topic is substituted for intended readers)
 - **E134-A3** asks: Infer Source A's purpose using one printed clue.
-  - Answer: To include overlooked Chinese builders in railroad history. Its stated inclusive-history aim supports this.
+  - Answer: To include overlooked Chinese builders in railroad history. The card says the park aims to include overlooked builders. Accept also: to bring people to the park, with the invitation to explore it as the clue. A purpose with no clue from Source A is not enough.
   - Wrong: To order workers to strike. (error R, A later account is mistaken for a command during the event)
 - **E134-B1** asks: Label Source B's maker and update date.
   - Answer: Library of Congress; November 18, 2026. This is the account date, not the event date.
@@ -67,7 +67,7 @@ Use the atlas layers at the same size as the outline. Accept small differences i
   - Answer: The repair log says the bridge opened; its paint color does not support carts crossing.
   - Wrong: Blue paint proves carts can cross. (error W, Color does not establish access)
 - **X135-M** asks: Draw a matching scale bar for the enlarged map. Use the Exit box.
-  - Answer: A 2-centimeter bar labeled 28 kilometers. The source bar is 1 centimeter; the whole map doubles.
+  - Answer: A 2-centimeter bar labeled 28 kilometers. The source bar is 1 centimeter; the whole map doubles. Accept any bar that shows 14 kilometers for each centimeter, such as 1 centimeter labeled 14 kilometers. A 1-centimeter bar labeled 28 kilometers does not match the enlarged map.
   - Wrong: A 2-centimeter bar labeled 56 kilometers. (error M, Same region enlarged; ground distance has not doubled)
 - **X135-G** asks: Explain what the Birch Crossing records support about settlement.
   - Answer: The ferry connected farms to market; access may help explain new homes after it opened. Individual motives remain unknown.
