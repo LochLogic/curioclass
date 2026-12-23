@@ -67,3 +67,23 @@ The course has three scored day 29 items: sC-X29a, sC-X29b and sC-X29c. They are
 | sC-X28f | Windmill and lake to Where, bus driver to Who | same | OK | u03-1/d015 Teach 1 |
 | sC-X28g | A lake is a place | fits | OK | u03-1/d015 Teach 3 |
 | sC-X28h | green and blue | same | OK, small 3 | u03-1/d016:42 |
+
+## Pages changed around read items
+
+I read each whole page and its diff (lib2-c27b.diff) after my items were closed.
+
+### u04-1/d027.md
+
+Fine. Every question, reading order and time for the child is the same ("Allow 90 seconds" is the old minute and a half). The other changes are teacher housekeeping: the saved class counts, a child who was away does both sheets before day 28, and a dot by the answer to fix. The dot goes on after class, so it cannot help on day 27. Nothing is given away.
+
+### u04-1/d028.md
+
+Fine. A robot book now covers a child who missed both credit parts, which settles small finding 2. Children redo the answer with the dot on the old sheet, which is not one of the scored slips. On the crab slip the teacher now leaves out every line with "by", which settles small finding 1. The question to the child is the same, and the child can still see those lines.
+
+### u04-1/end-retry-bus.md
+
+Fine. Only the teacher note changed: the reports are read once, as on d028.md. This settles small finding 3. The reports and the question are the same.
+
+### u04-1/end-retry-crab.md
+
+Fine. Only the teacher note changed, and it agrees with d028.md. The book page, both children's pages and the question are the same.
