@@ -10,7 +10,7 @@ teacher_note: Curio Class rendering. Issue only to the assigned group after clos
 
 At Appomattox in April 1865, Lee surrendered his army to Grant.
 
-Which side gave up? Explain how the leaders' names tell you.
+Which side's army gave up? Explain how the leaders' names tell you.
 
 ____________________________________________
 
