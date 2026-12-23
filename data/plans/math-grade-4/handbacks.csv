@@ -191,3 +191,28 @@ from_day,to_day,what,where,minutes,error,note
 110,112,s07-X110,Groups,2,,The product part. Returned inside the course check.
 111,112,sC-E111a sC-E111b sC-E111c sC-E111d sC-E111e sC-E111f sC-E111g sC-E111h sC-E111i sC-E111j sC-E111k sC-E111l sC-E111m sC-E111n sC-E111o sC-E111p sC-E111q sC-E111r sC-E111s sC-E111t sC-E111u,Groups,8,,The check comes back with one box name at the top.
 112,113,sC-X112,Warm-up,1,,Students put the slip in their folders as they sit down. The warm-up product is the repair for everyone.
+128,129,s09-X128,Warm-up,4,A,
+129,130,s09-X129,Warm-up,4,L,
+130,131,s09-X130,Warm-up,4,M,
+131,132,s09-X131,Warm-up,4,B,
+132,133,s09-X132,Warm-up,4,P,
+133,134,s09-X133,Warm-up,4,D,
+134,135,s09-X134,Warm-up,4,C,
+135,136,s09-X135,Warm-up,4,T,
+136,137,s09-X136,Warm-up,4,C,
+137,138,s09-X137,Warm-up,4,V,
+138,139,s09-X138,Warm-up,4,E,
+139,140,s09-X139,Warm-up,4,W,
+140,141,s09-X140,Warm-up,4,X,
+141,142,s09-X141,Warm-up,4,I,
+142,143,s09-X142,Warm-up,4,H,
+143,144,s09-X143,Warm-up,4,Y,
+144,145,s09-X144,Warm-up,4,G,
+146,147,s09-X146,On your own,8,AB,
+146,147,s09-E2a s09-E2b,Warm-up,5,,
+147,148,s09-E3a s09-E3b s09-E3c s09-E3d,Set-up,5,,
+147,149,s09-X147,sort,5,AB,
+148,149,s09-E4a s09-E4b s09-E5a s09-E5b s09-E5c s09-E5d s09-E6a s09-E6b s09-E7a s09-E7b s09-E7c s09-E7d s09-E7e s09-E7f,repair,14,,
+149,150,s09-X149,Warm-up,4,X,
+145,146,s09-X145,Warm-up,4,AA,
+145,146,s09-E1a s09-E1b s09-E1c,Warm-up,4,,Returned with a note. Students revise one part.
