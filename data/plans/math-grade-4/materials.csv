@@ -260,7 +260,7 @@ Rectangles in Smaller Units,93,93,student folder,student,,no
 "Exit slip, day 92",92,92,student folder,student,Handed back on day 93.,no
 "Exit slip, day 93",93,93,student folder,student,"One to a page, not cut. Handed back on day 95, inside the packet.",no
 "Exit slip, day 95",95,95,student folder,student,"15 pages, two slips to a page. Handed back on day 96.",no
-Unit 6 assessment packet,94,94 95,private folder,student,"30 copies, two sides, landscape. Returned on day 95 with a note.",yes 95
+Unit 6 assessment packet,94,94 95,private folder,student,"30 copies, two sheets, one side each, landscape. Returned on day 95 with circles and one letter.",yes 95
 "Unit 6 assessment packet, large print",94,94 95,private folder,student,"For students who need large print. Part A, two sides.",yes 95
 "Unit 6 assessment packet, large print, part B",94,94 95,private folder,student,For students who need large print. Two sides.,yes 95
 "Unit 6 assessment packet, large print, part C",94,94 95,private folder,student,For students who need large print. One side.,yes 95
@@ -315,7 +315,7 @@ Repair and New Numbers,110,110 112,student folder,student,,no
 "Exit slip, day 107",107,107,student folder,student,"15 pages, two slips to a page. Handed back on day 108.",no
 "Exit slip, day 108",108,108,student folder,student,"15 pages, two slips to a page. Handed back on day 110.",no
 "Exit slip, day 110",110,110 111 112,student folder,student,"15 pages, two slips to a page. Handed back on day 111.",no
-Unit 7 assessment packet,109,109 110 112,private folder,student,"30 copies, two sides. Returned on day 110 with a note.",yes 110
+Unit 7 assessment packet,109,109 110 112,private folder,student,"30 copies, two sheets, one side each, landscape. Returned on day 110 with circles and one letter.",yes 110
 "Unit 7 assessment packet, large print",109,109 110 112,private folder,student,"For students who need large print. Part A, two sides.",yes 110
 "Unit 7 assessment packet, large print, part B",109,109 110 112,private folder,student,For students who need large print. Two sides.,yes 110
 Unit 7 Record,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 112,teacher folder,room,,no
@@ -327,7 +327,7 @@ Boards,96,96 97 98 99 100 101 102 103 104 105 106 107 108,student desk,student,"
 Scrap paper,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110 112,student desk,student,,no
 Grid paper,98,98 100 101,teacher folder,student,Hand-drawn squares serve.,no
 Plain paper,109,109,student desk,student,,no
-Second-color pencils,110,110,student desk,student,,no
+Second-color pencils,110,110 112,student desk,student,,no
 Four Parts sheet,104,104,student folder,student,,no
 Math folder,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110 111 112,desks,student,Unit 7. Practice pages and returned slips go in.,no
 Wall list,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112,classroom wall,room,Unit 7. Turned to the wall for each exit.,no
@@ -371,12 +371,12 @@ Repair and New Numbers,127,127 128 129,student folder,student,,no
 "Exit slip, day 124",124,124,student folder,student,"15 pages, two slips to a page. Handed back on day 125.",no
 "Exit slip, day 125",125,125,student folder,student,"15 pages, two slips to a page. Handed back on day 127.",no
 "Exit slip, day 127",127,127 128 129,student folder,student,"15 pages, two slips to a page. Handed back on day 128.",no
-Packing Decisions,125,125 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
-"Packing Decisions, large print",125,125 127,private folder,student,For students who need large print. Two sides.,yes 127
-Unit 8 assessment packet,126,126 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
-"Unit 8 assessment packet, large print",126,126 127,private folder,student,"For students who need large print. Part A, two sides.",yes 127
-"Unit 8 assessment packet, large print, part B",126,126 127,private folder,student,For students who need large print. Two sides.,yes 127
-"Practice Key, Section 8.3",122,122 123 124 125 127,teacher folder,room,,no
+Packing Decisions,125,125 127,private folder,student,"30 copies, two sheets, one side each. Returned on day 127 with a note.",yes 127
+"Packing Decisions, large print",125,125 127,private folder,student,"For students who need large print. Two sheets, one side each.",yes 127
+Unit 8 assessment packet,126,126 127,private folder,student,"30 copies, two sheets, one side each. Returned on day 127 with a note.",yes 127
+"Unit 8 assessment packet, large print",126,126 127,private folder,student,"For students who need large print. Part A, two sheets, one side each.",yes 127
+"Unit 8 assessment packet, large print, part B",126,126 127,private folder,student,"For students who need large print. Two sheets, one side each.",yes 127
+"Practice Key, Section 8.3",122,122 123 124 125 126 127,teacher folder,room,,no
 Scrap paper,122,122 123 124 125,student desk,student,,no
 Plain paper,126,126,student desk,student,,no
 Lined paper,127,127,student desk,student,,no
@@ -557,3 +557,4 @@ Math folder,153,153 154 155 156,desks,student,Put away on days 153 and 154. Laid
 Wall list,153,153 154 155 156,classroom wall,room,Turned to the wall for the check and for each exit.,no
 Scrap paper,155,155 156,student desk,student,Two sheets a student each day.,no
 Second-color pencils,155,155 156,student desk,student,For checking and fixing returned pages.,no
+"Unit 8 assessment packet, third sheet",126,126 127,private folder,student,"30 copies, one side. Goes with the first two sheets. courses/math-grade-4/u08-3/assessment-packet-b.md",yes 127

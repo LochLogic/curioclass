@@ -141,3 +141,84 @@ math-grade-5,s10,,term,graph,seeded from m5-graph-points words (stage 4 fix 2026
 math-grade-5,s10,,term,plot,seeded from m5-graph-points words (stage 4 fix 2026-11-24),planned,yes
 math-grade-5,s10,,term,point,seeded from m5-graph-points words (stage 4 fix 2026-11-24),planned,yes
 math-grade-5,s10,,term,first quadrant,seeded from m5-graph-points words (stage 4 fix 2026-11-24),planned,yes
+math-grade-5,u01-1,,term,volume,Day 1. The amount of space a solid takes up.,planned,yes
+math-grade-5,u01-1,,term,solid,"Day 1. A shape that takes up space, such as a stack of cubes.",planned,yes
+math-grade-5,u01-1,,term,layer,Day 1. One flat level of cubes in a solid; equal layers from day 3.,planned,yes
+math-grade-5,u01-1,,term,unit cube,Day 2. A cube with every edge 1 unit long.,planned,yes
+math-grade-5,u01-1,,term,cubic unit,Day 2. The volume of one unit cube.,planned,yes
+math-grade-5,u01-1,,term,pack,"Day 2. Fill a solid with unit cubes, no gaps and no overlaps.",planned,yes
+math-grade-5,u01-1,,term,gap,Day 2. An empty place that is still part of the space.,planned,yes
+math-grade-5,u01-1,,term,right rectangular prism,Day 3. Box shape with equal layers; prism for short.,planned,yes
+math-grade-5,u01-1,,term,prism,Day 3. Short name for right rectangular prism.,planned,yes
+math-grade-5,u01-1,,term,square unit,review of math-grade-3 u02-1 day 24 [square unit]. Beside cubic unit on days 1 and 2.,planned,no
+math-grade-5,u01-1,,term,cube,review of math-grade-2 u06-1 day 96 [cube]. Counted once each on days 1 to 4.,planned,no
+math-grade-5,u01-1,,term,face,review of math-grade-2 u06-1 day 96 [face]. Three faces of a corner cube on day 4.,planned,no
+math-grade-5,u01-1,,model,array,review of math-grade-4 u01-1 day 1 [Turnable multiplication array]. One layer of a prism on days 1 to 4.,planned,
+math-grade-5,u01-1,,model,Layer drawing,"Days 1 to 4. One grid for each layer, from the bottom up.",planned,
+math-grade-5,u01-1,,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 1 to 4.",planned,
+math-grade-5,u01-1,,model,List of partial products,review of math-grade-4 u07-2 day 105 [List of partial products]. 13 times 4 on day 3.,planned,
+math-grade-5,u01-1,,material,Unit cube kit,"Fifteen bags of 24 equal cubes and 48 more, used through the unit.",planned,
+math-grade-5,u01-1,,investigation,Build and Order,"Day 1. Six solids of 11, 16, 15, 17, 16 and 18 cubes. Hook uses 12.",planned,
+math-grade-5,u01-1,,investigation,Pack and Count,"Day 2. True and false counts: 22, 18 with a gap, 14 with a wrong unit, 20 counted as 21.",planned,
+math-grade-5,u01-1,,investigation,Match the Layers,"Day 3. Prisms of 126, 50, 56 and 108 matched to layer expressions.",planned,
+math-grade-5,u01-1,,investigation,Hidden Cubes,"Day 4. Prisms of 64, 63, 100 and 108 from equal layers. MP7.",planned,
+math-grade-5,u01-1,,case,s01-X1 readiness check on area,"Reserved exit, day 1. One unit square, 2 rows of 7, and a faulty covering with 8 tiles.",planned,
+math-grade-5,u01-1,,case,s01-X2 solid of 13 cubes,"Reserved exit, day 2. Layers of 8 and 5. Why one cube is one cubic unit.",planned,
+math-grade-5,u01-1,,case,s01-X3 five layers of 3 by 7,"Reserved exit, day 3. Expression and what each number counts.",planned,
+math-grade-5,u01-1,,case,s01-X4 prism 6 by 2 by 4,"Reserved exit, day 4. Volume 48; 5 hidden cubes in the bottom layer.",planned,
+math-grade-5,u01-2,,term,base,Day 5. The face chosen for the first area.,planned,yes
+math-grade-5,u01-2,,term,height,Day 5. The edge that goes straight away from the base.,planned,yes
+math-grade-5,u01-2,,term,edge length,Day 5. The length of one edge of a prism.,planned,yes
+math-grade-5,u01-2,,term,formula,"Day 5. V = l x w x h and V = b x h, with b the area of the base.",planned,yes
+math-grade-5,u01-2,,term,expression,Day 6. Numbers and operation signs with no equal sign.,planned,yes
+math-grade-5,u01-2,,term,evaluate,Day 6. Find the value of an expression.,planned,yes
+math-grade-5,u01-2,,term,cubic centimeter,Day 7. Volume of a cube with edges of 1 centimeter.,planned,yes
+math-grade-5,u01-2,,term,cubic inch,Day 7. Volume of a cube with edges of 1 inch.,planned,yes
+math-grade-5,u01-2,,term,cubic foot,Day 7. Volume of a cube with edges of 1 foot.,planned,yes
+math-grade-5,u01-2,,term,parentheses,review of math-grade-3 u04-2 day 71 [parentheses]. Group a sum or two factors on day 6.,planned,no
+math-grade-5,u01-2,,term,times as many,review of math-grade-4 u06-1 day 77 [times as many]. Compare expressions without calculating on day 6.,planned,no
+math-grade-5,u01-2,,model,area-model,review of math-grade-3 u02-2 day 27 [Area model]. The gridded base gives the first product on day 5.,planned,
+math-grade-5,u01-2,,term,layer,review of math-grade-5 u01-1 [layer]. planned only. The base area counts one layer on day 5.,planned,no
+math-grade-5,u01-2,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit]. planned only. Named units on day 7.,planned,no
+math-grade-5,u01-2,,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 5 to 7.",planned,
+math-grade-5,u01-2,,model,List of partial products,review of math-grade-4 u07-2 day 105 [List of partial products]. 14 times 3 on day 5.,planned,
+math-grade-5,u01-2,,investigation,Name the Edges,"Day 5. Bare prisms of 70, 150, 108 and 120, one way each and a partner check.",planned,
+math-grade-5,u01-2,,investigation,Expression Match,"Day 6. Prisms of 160, 90 and 66 and word instructions of 80 and 39.",planned,
+math-grade-5,u01-2,,investigation,Four Cubic Units,"Day 7. A real box in centimeters and inches, a closet of 112 cubic feet, 40 kit cubes.",planned,
+math-grade-5,u01-2,,case,s01-X5 prism 8 by 2 by 5,"Reserved exit, day 5. Both formulas give 80.",planned,
+math-grade-5,u01-2,,case,s01-X6 box made 8 longer,"Reserved exit, day 6. (12 + 8) x 7 x 4 = 560, and three times 14 x 23 x 9.",planned,
+math-grade-5,u01-2,,case,s01-X7 drawn base 7 by 4 and height 5 centimeters,"Reserved exit, day 7. 140 cubic centimeters; the same number of cubic inches is more space.",planned,
+math-grade-5,u01-3,,term,additive,Day 8. Student word from the progression; first said as "the volumes add.",planned,yes
+math-grade-5,u01-3,,term,non-overlapping,Day 8. Parts that touch but share no space.,planned,yes
+math-grade-5,u01-3,,term,total volume,Day 8. The sum of the volumes of the parts.,planned,yes
+math-grade-5,u01-3,,term,composed,Day 8. Made of two prisms joined together.,planned,yes
+math-grade-5,u01-3,,term,brackets,Day 10. Same job as parentheses.,planned,yes
+math-grade-5,u01-3,,term,braces,Day 10. Same job as parentheses.,planned,yes
+math-grade-5,u01-3,,term,interpret,Day 10. Tell what an expression or a group means.,planned,yes
+math-grade-5,u01-3,,term,parentheses,review of math-grade-3 u04-2 day 71 [parentheses]. Beside brackets and braces on day 10.,planned,no
+math-grade-5,u01-3,,term,prism,review of math-grade-5 u01-1 [prism]. planned only. Two prisms make one solid on days 8 to 10.,planned,no
+math-grade-5,u01-3,,term,height,review of math-grade-5 u01-2 [height]. planned only. A level cut changes the height of the top part on day 8.,planned,no
+math-grade-5,u01-3,,term,expression,"review of math-grade-5 u01-2 [expression]. planned only. Two cuts, two expressions on day 9.",planned,no
+math-grade-5,u01-3,,model,area-model,review of math-grade-5 u01-2 [area-model]. planned only. Base rectangles for each part on days 8 to 10.,planned,
+math-grade-5,u01-3,,model,Level cut and upright cut,Days 8 and 9. One straight cut splits a stepped solid into two prisms.,planned,
+math-grade-5,u01-3,,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 8 to 10.",planned,
+math-grade-5,u01-3,,investigation,Cut and Add,"Day 8. Stepped solids of 28, 34, 54 and 105 with the cut drawn.",planned,
+math-grade-5,u01-3,,investigation,Two Cuts,"Day 9. Stepped solids of 33, 82 and 124 cut in two ways, and a mistake of 148. MP3.",planned,
+math-grade-5,u01-3,,investigation,Grouping and Solids,"Day 10. Expressions of 120, 99, 108 and 90; solids of 160, 200 and 120.",planned,
+math-grade-5,u01-3,,case,s01-X8 stepped solid of 128,"Reserved exit, day 8. 6, 4, 4, 2 and 8.",planned,
+math-grade-5,u01-3,,case,s01-X9 stepped solid of 200,"Reserved exit, day 9. 7, 5, 4, 3 and 8, two cuts and a reason.",planned,
+math-grade-5,u01-3,,case,s01-X10 base areas 12 and 8 with height 7,"Reserved exit, day 10. [12 + 8] x 7 = 140.",planned,
+math-grade-5,u01-4,,term,formula,review of math-grade-5 u01-2 [formula]. planned only. Choose the one that fits on day 11.,planned,no
+math-grade-5,u01-4,,term,brackets,review of math-grade-5 u01-3 [brackets]. planned only. Warm-up on day 11 and item 7 on day 13.,planned,no
+math-grade-5,u01-4,,term,non-overlapping,review of math-grade-5 u01-3 [non-overlapping]. planned only. Task Q on day 12.,planned,no
+math-grade-5,u01-4,,model,area-model,review of math-grade-5 u01-2 [area-model]. planned only. Chosen freely on days 11 and 12.,planned,
+math-grade-5,u01-4,,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing]. planned only. Day 11 warm-up and item 3 on day 13.,planned,
+math-grade-5,u01-4,,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 11 and 12.",planned,
+math-grade-5,u01-4,,investigation,Boxes for 24 cubes,"Day 11. Six boxes, turned boxes counted once.",planned,
+math-grade-5,u01-4,,investigation,Town container model,"Day 12. 7 by 2 by 2 with 3 by 2 by 2 on top, 40 cubic meters. MP4.",planned,
+math-grade-5,u01-4,,case,Task P storage tray,"Assessment, day 11, revised day 12. 72 cubic centimeters. MP5.",planned,
+math-grade-5,u01-4,,case,Task Q town container,"Assessment, day 12, scored day 13. 36 cubic meters.",planned,
+math-grade-5,u01-4,,case,"Unit check items 1, 2, 3, 7 and 8","Assessment, day 13. Two sheets.",planned,
+math-grade-5,u01-4,,case,s01-X11 shed with floor area 48,"Reserved exit, day 11. 336 cubic feet.",planned,
+math-grade-5,u01-4,,case,s01-X12 container 12 by 3 by 4,"Reserved exit, day 12. 144 cubic meters and one assumption.",planned,
+math-grade-5,u01-4,,case,s01-X14 four repair questions,"Reserved exit, day 14. 27; 84; 220; 115.",planned,
