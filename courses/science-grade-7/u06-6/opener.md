@@ -23,11 +23,11 @@ Write the points in the Unit 6 class record.
 
 ## Hearing 30 spoken turns
 
-Each student speaks alone for up to 45 seconds, and the change takes 15 seconds. That is one minute a student. Fourteen students speak at the end of day 155, and sixteen on day 156 while the class writes. Anyone who is absent speaks on day 157. Choose a table where you can see the class and where no one at a desk can hear, and ask for a quiet voice. Call students who have finished first. On day 155, take each page as its writer stops. The speaker uses a clean copy of the record and brings no notes. Listen for a claim, a number and a link between them. The turn gets a tick and has no points. Never judge how a student sounds.
+Each student speaks alone for up to 45 seconds, and the change takes 15 seconds. That is one minute a student. Fourteen students speak at the end of day 155, and sixteen on day 156 while the class writes. Anyone who is absent speaks on day 157. Choose a table where you can see the class and where no one at a desk can hear, and ask for a quiet voice. Call students who have finished first. On day 155, take each page as its writer stops. The speaker uses a clean copy of the record and brings no notes. Listen for a claim, a number and a link between them. Put a dot in the class record beside each student you hear, and add the tick if you heard all three. The turn has no points. Never judge how a student sounds.
 
 ## When the marking falls
 
-Allow for 30 students about 55 minutes after day 154 (the plans and slips), 90 after day 155, 130 after day 156 and 100 after day 157. The last three fall on three evenings in a row, and day 158 needs all of them.
+Allow for 30 students about 55 minutes after day 154 (the plans and slips), 90 after day 155, 130 after day 156 and 100 after day 157. The last three fall on three evenings in a row, and day 158 needs the scored papers. The day 156 exit slips can wait until after day 157. If time is short, score each paper and put the star first.
 
 ## Keep the pilot covered until day 155
 
