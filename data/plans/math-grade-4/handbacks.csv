@@ -211,8 +211,8 @@ from_day,to_day,what,where,minutes,error,note
 146,147,s09-X146,On your own,8,AB,
 146,147,s09-E2a s09-E2b,Warm-up,5,,
 147,148,s09-E3a s09-E3b s09-E3c s09-E3d,Set-up,5,,
-147,149,s09-X147,sort,5,AB,
+147,149,s09-X147,sort,10,AB,
 148,149,s09-E4a s09-E4b s09-E5a s09-E5b s09-E5c s09-E5d s09-E6a s09-E6b s09-E7a s09-E7b s09-E7c s09-E7d s09-E7e s09-E7f,repair,14,,
 149,150,s09-X149,Warm-up,4,X,
 145,146,s09-X145,Warm-up,4,AA,
-145,146,s09-E1a s09-E1b s09-E1c,Warm-up,4,,Returned with a note. Students revise one part.
+145,146,s09-E1a s09-E1b s09-E1c,Warm-up,4,,Returned with a dot. Students revise one part.
