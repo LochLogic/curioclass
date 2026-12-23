@@ -2,15 +2,11 @@ STATUS: PASS
 Line: delta unit:science-grade-7:6
 RIPPLE: none
 
-Read the "Daily evidence" change against the exits in items.csv. "Except day 156" is right: s06-X156 asks for a choice with a reason, a trade-off, a gap and a next measurement. The exits for days 133, 138, 142 and 153 have two parts at most, and day 148 reuses M1. The rest of s06.md did not change since the last read, so I read it again only where these days touch it.
+Read the changed line, the day 156 exit key, against s06-X156 in items.csv and the X156 line in u06-6.md. All three now accept keeping the plan with a fitting reason. This closes the SOFT fault in the last read. The stamp tool also prints older changes to this plan, from before 0bd5e9128; those were not read again here.
 
-| file:line | FIRM or SOFT | issue | exact fix |
-|---|---|---|---|
-| docs/courses/science-grade-7/s06.md:108 | SOFT | The day 156 exit key says only "revise the shield's placement". items.csv steps and u06-6.md now also accept keeping the plan with a fitting reason. | After the first sentence of the key add: "Keeping it with a fitting reason also counts." |
+No findings.
 
-## For the lower layers
-
-None.
+FIRM: none. For the lower layers: none.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:science-grade-7:6": {"docs/courses/science-grade-7/s06.md": "858993e1332b30f8"}} -->
+<!-- read-hashes {"unit:science-grade-7:6": {"docs/courses/science-grade-7/s06.md": "0abe3b51c5d34b1e"}} -->
