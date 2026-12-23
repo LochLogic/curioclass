@@ -85,8 +85,8 @@ s01-X20d,Aprons are fun.,,,D,no topic that explains anything
 s01-X20f,Pegs are good.,,,F,says the word and gives no meaning
 s01-X20g,Aprons are red.,,,G,an ending that does not follow from the facts
 s01-X21,Read in a rush with no pause at the line ends.,,,O,rushing hides the meaning
-s01-X22v2,From a shop.,,,A,a place the paragraph does not name
-s01-X22v2,The pupils grow it.,,,A,contradicts the paragraph
+s01-X22v2,"A, the world map.",,,N,a fact the paragraph does not say and that tells nothing schools do
+s01-X22v2,"B, because the children grow the food.",,,A,a reason the paragraph contradicts
 s01-X23v2,Both articles say pupils have four meals.,,,A,contradicts 02-b
 s01-X23v2,The diagram shows no meals.,,,A,contradicts the diagram
 s01-X24,A hard box with a lid.,,,E,the meaning contradicts the card
@@ -232,8 +232,8 @@ s02-X56,Calm.,,,U,an adjective is chosen for an action
 s02-X56b,Cheerfully.,,,U,an adverb is chosen for a thing
 s02-X57v2,The skull Joseph found.,,,C,the focus of the other paragraph is given for this one
 s02-X58,Buckled again.,,,H,a prefix meaning is mistaken
-s02-X59v2,Rob is skipping.,,,P,the ending is not named; the opening is repeated
-s02-X59v2,Rob trips on a rock.,,,P,"a middle event is given as the ending, so the start is not finished"
+s02-X59v2,Rob is skipping.,,,A,the ending is not named; the opening is repeated
+s02-X59v2,Rob trips on a rock.,,,A,"a middle event is given as the ending, so the start is not finished"
 s02-X60,While Pru holds the lamp.,,,AD,a sentence is incomplete
 s02-X60b,Leo painted a door.,,,AD,the sentence is repeated with no detail added
 s02-X60b,a red door,,,AD,"a group of words is given, not a whole sentence"
@@ -277,7 +277,7 @@ s03-X80v2,Reads pale as pal.,,,T,the silent-e vowel is read short
 s03-X80v2,Reads nectar as nature.,,,S,a word is guessed from its first letters instead of read
 s03-X80bv2,Because the flowers are pale.,,,C,the paragraph links the visit to the flowers opening after dark
 s03-X80bv2,Because bats carry seeds at night.,,,A,seed travel is mistaken for the visit for nectar
-s03-X81,Points to the arrow that goes into the first flower.,,,C,the arrow does not match the words of the card
+s03-X81,"Points to arrow 1, from the first flower to the bee.",,,C,the arrow does not match the words of the card
 s03-X81b,The bee flies home.,,,C,the card does not say the bee goes home
 s03-X81b,Seeds fly.,,,A,seeds are named where the card names pollen
 s03-X82,I just know it.,,,AB,no strategy is named
@@ -438,11 +438,11 @@ s03-A99,The bee is sad because it is alone.,,,AP,a meaning the words do not supp
 s03-A99b,The bee is scared at the end.,,,AP,a meaning the words do not support
 s03-A100,Nectar. Pollen. Flying. Next flower.,,,B,steps listed with no links
 s03-A101,"Names a picture, not the word on the card.",,,S,a picture guess replaces decoding
-s03-A101,Reads the first vowel as a short vowel.,,,T,a taught long vowel is misread
+s03-A101,"Reads siren with a short i, as sirr-en.",,,T,a taught long vowel is misread
 s03-A102,"Names a picture, not the word on the card.",,,S,a picture guess replaces decoding
-s03-A102,Reads the first vowel as a short vowel.,,,T,a taught long vowel is misread
+s03-A102,"Reads cider with a short i, as sid-er.",,,T,a taught long vowel is misread
 s03-A103,"Names a picture, not the word on the card.",,,S,a picture guess replaces decoding
-s03-A103,Reads the first vowel as a short vowel.,,,T,a taught long vowel is misread
+s03-A103,"Reads bacon with a short a, as back-on.",,,T,a taught long vowel is misread
 s03-A104,Pollen. Flowers. A bee. Legs.,,,B,disconnected facts
 s03-A104,A story with events but no descriptive detail.,,,Z,no descriptive detail
 s03-A104,A story told too softly to hear.,,,AA,inaudible
@@ -476,7 +476,7 @@ s03-X104,I fly to a pink flower. Pollen sticks to my body.,,,B,the sentences are
 s03-X104,On the pink flower.,,,O,a fragment
 s03-X104,I went to a flower.,,,Z,no detail
 s03-X105,Points to Butterflies sleep at night.,,,C,a fact in neither source
-s03-X105b,Points to night.,,,C,a label for the fact the sources do not give
+s03-X105b,Points to Source A.,,,C,a source that does not give the fact
 s03-X106,Pollen sticks to body.,,,O,"a fragment, the plan words said in a row"
 s03-X106,A moth eats the pollen.,,,C,a fact the plan words do not give
 s03-X107,A dusk bug rests on the plant.,,,S,dusty is read from its first letters
@@ -487,7 +487,7 @@ s03-X109,What is your favorite color?,,,M,a question that does not ask about the
 s03-X109,I like beetles.,,,L,"a remark, not a question"
 s03-X110,The beetle came to the flower.,,,Z,said again with no new word
 s03-X110b,The slowly beetle came to the flower.,,,R,a word for the coming is put on the beetle
-s03-X111,The second line.,,,Z,the choice leaves out what a stranger needs to be told
+s03-X111,The first line.,,,Z,the choice leaves out what a stranger needs to be told
 s03-X111b,The other is bad English.,,,X,a home way of talking is ranked as inferior
 s03-X111b,Because it is first.,,,Z,no reason about the listener
 s03-X112,The hedge view.,,,V,the drawing does not show what the story says
@@ -509,9 +509,9 @@ s03-X118b,Nothing.,,,Z,no change for the listener
 s03-A119,"Names a picture, not the word on the card.",,,S,a picture guess replaces decoding
 s03-A120,"Names a picture, not the word on the card.",,,S,a picture guess replaces decoding
 s03-A121,"Names a picture, not the word on the card.",,,S,a picture guess replaces decoding
-s03-A119,Reads the first vowel as a short vowel.,,,T,a taught long vowel is misread
-s03-A120,Reads the first vowel as a short vowel.,,,T,a taught long vowel is misread
-s03-A121,Reads the first vowel as a short vowel.,,,T,a taught long vowel is misread
+s03-A119,Reads hotel with a short o in ho.,,,T,a taught long vowel is misread
+s03-A120,"Reads bonus with a short o, as bon-us.",,,T,a taught long vowel is misread
+s03-A121,"Reads float with a short o, as flot.",,,T,a taught long vowel is misread
 s04-X119v2,"the grasshopper asking, the ants handing out grain, the wings",,,A,the first two events are swapped against the story
 s04-X119v2,"the wings, the ants handing out grain, the grasshopper asking",,,A,the last event is put first
 s04-X119bv2,The wings are last because that picture is the biggest.,,,A,"the order is taken from the picture, not from the story"

@@ -29,7 +29,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 
 ## Day 111
 
-- **s03-X111.** This card is invented for practice. Say two lines: "Let me tell you about the moth's visit." and "The moth went there, you know." Say: "Which line would you use to open a talk for a visitor who has not seen your poster?"
+- **s03-X111.** This card is invented for practice. Say two lines: "The moth went there, you know." and "Let me tell you about the moth's visit." Say: "Which line would you use to open a talk for a visitor who has not seen your poster?"
 - **s03-X111b.** Same two lines. Say: "Say why that line suits the visitor."
 - **s03-X111F.** Say "drawn." Read "The line is drawn." Repeat "drawn." Write the word you hear. Child slip: Write the missing word. The line is ____.
 
@@ -38,7 +38,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 
 ## Day 112
 
-- **s03-X112.** This card is invented for practice. Read the plan line: "Then the bee hung under the leaf while the rain tapped." Describe two drawings: a close view of the bee's feet gripping the leaf, and a wide view of the whole hedge. Say: "Say which drawing would help a listener."
+- **s03-X112.** This card is invented for practice. Read the plan line: "Then the bee hung under the leaf while the rain tapped." Describe two drawings: a wide view of the whole hedge, and a close view of the bee's feet gripping the leaf. Say: "Say which drawing would help a listener."
 - **s03-X112b.** Same plan line and drawings. Say: "Say why."
 
 Foundations ends with the individual written check. Collect one sheet per child.

@@ -18,7 +18,7 @@ Show the feeling with a gesture.
 
 ## Day 118
 
-- **s03-X118.** This card is invented for practice. Say: "Hey, wait till you hear this!" Say: "Say that line again so it suits a class visitor you do not know."
+- **s03-X118.** This card is invented for practice. Say: "Hey, wait till you hear this!" Say: "Say that line again so a class visitor you do not know can tell what is coming."
 - **s03-X118b.** Same line. Say: "Say what you added for the visitor."
 
 Use 15 seconds for the card, 45 per speaker for both prompts and 15 to scan. Indicate the added topic with a gesture.

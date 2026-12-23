@@ -25,7 +25,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 ## Day 86
 
 - **s03-X86.** This card is invented for practice. Read aloud: "A slug crawls onto a leaf." Say: "Say one describing word for the slug."
-- **s03-X86b.** Same card. Say: "Say one describing word for how the slug crawls."
+- **s03-X86b.** Same card. Say: "Say one word ending in -ly that tells how the slug crawls."
 - **s03-X86F.** Say "muzzle." Read "The dog has a long muzzle." Repeat "muzzle." Write the word you hear. Child slip: Write the missing word. The dog has a long ____.
 
 Indicate thing or action with the matching card while giving each word.

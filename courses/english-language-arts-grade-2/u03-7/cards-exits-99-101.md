@@ -12,7 +12,7 @@ Read one prompt at a time. Announce invented cases. Keep each new card covered u
 
 ## Day 99
 
-- **s03-X99.** This card is invented for practice. Read aloud twice: "A moth visits a flower at night. Its body touches the pollen. It flies to a new flower and some pollen stays there." Say: "Say one sentence that tells what a paragraph about this moth is about."
+- **s03-X99.** This card is invented for practice. Read aloud twice: "A moth visits a flower at night. Its body touches the pollen. It flies to a new flower and some pollen stays there." Say: "Say one sentence to start a paragraph about this moth. Tell what it does for flowers."
 
 Sweep across the whole card for the topic.
 
@@ -25,6 +25,6 @@ Point to the added detail in the source.
 ## Day 101
 
 - **s03-X101.** This card is invented for practice. Show the caption: "A moth rests on the lach." Show the entry: "latch: a catch that holds a gate shut." Say: "Use the entry. Say the word the way it should be spelled, letter by letter."
-- **s03-X101b.** Same caption and entry. Say: "Say which letter the caption was missing."
+- **s03-X101b.** Same caption and entry. Say: "Say which letter the caption was missing and where it goes."
 
 Build the spelling with letter cards and lift the missing letter.
