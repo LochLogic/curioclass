@@ -39,7 +39,7 @@ A slightly different approach is taken in the warning process for hazards that a
 
 Forecasters use this computer-generated output in combination with conceptual models and statistical output to come up with a most likely solution.
 
-**hinges on:** depends on &nbsp;&nbsp; **numerical weather models:** computer programs that work out what the air may do next
+**hinges on:** depends on &nbsp;&nbsp; **numerical weather models:** forecasts made by a computer
 
 ## Page 3
 
