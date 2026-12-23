@@ -30,12 +30,13 @@ morning. Every stream was asked to push its work and put a "Restart here" block 
 worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
 train (landing); (2) ELA keys for grades 3 to 5 (kindergarten to grade 2 pass); (3) the other keys;
 (4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
-At about 19:10, some 205 of 236 started units had a passing key, up from 121 at 17:05, counted in the streams' own
-worktrees; about 220 of 1,742 course check questions still had no read, nearly all in ELA grades 3 to 5.
-**Landing, as of 19:50:** PR 1890 is on main. Next is `lead/train-15` (SEL, social studies 4 and 5, PE K to 2, ELA course
-checks), tonight if its gates pass. The first train of the morning is `lead/side-reads-11` (ELD, health, SEL days 48 and 49,
-library, PE marks, computer science 1, career): all final reads filed, lock and trust clean, seven course gates still to run.
-Details: `S:/CurioClass/_scratch/push-2026-12-22/ready/lead-morning-batch.md`.
+At about 20:45, 225 of 242 written units had a passing key (the retired math-4 pilot is not a course and is no longer
+counted; library now is). The other 17: ELA grade 4 unit 4, grade 5 units 3 and 4, grade 6 units 1 and 2, grade 11 unit 1;
+math grade 4 (5) and grade 2 unit 1 (held); science 7 unit 6, World Geography unit 9, and the first units of US history I,
+World history I and Algebra II, which wait for days that are not written.
+**Landing, as of 20:45:** PR 1891 (`lead/train-17`) is in its gate. The morning train is already built by the landing session:
+`lead/morning-2` if science comes back clean, else `lead/morning-1`. Both hold `lead/side-reads-11`, whose seven course gates
+show nothing new. Details: `S:/CurioClass/_scratch/push-2026-12-22/ready/lead-morning-batch.md`.
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
 [pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
