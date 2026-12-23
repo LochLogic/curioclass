@@ -11,7 +11,7 @@ s01-A5c,a36f6544bbea1e70,8337ac1f421b33ff,english-language-arts-kindergarten-u01
 s01-A5d,d148d1a9e1c71391,2f5a6b343cc2e3d9,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-A5e,124d26830bb81f30,5285c466fbb0c1af,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-A5f,82b3bece30239b7c,b2c74c70f72e1ac0,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
-s01-A6,83025ad4fd8dc38b,8508dc111e090bc1,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
+s01-A6,83025ad4fd8dc38b,94ee7c4e815c7d5e,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-1/puppet-scenes.md=be3b0c44298fc1c14.607221936042f946
 s01-A6b,f51a8e790aaf11ec,7757050c03e5bb54,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-A6c,2a10d43a913c3c38,74ae99dce1a42436,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-B1,04d6c4721ffe5733,48fa4698d03f26d1,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-5/book-kind-cards.md=be3b0c44298fc1c14.4b7cd5831d92f973; courses/english-language-arts-kindergarten/u01-6/battery-cards.md=be3b0c44298fc1c14.4f627f0b65f9fb81
@@ -38,7 +38,6 @@ s01-B2c,ec8b9fe491c2e1a3,4eab7eae096aa62d,english-language-arts-kindergarten-u01
 s01-B2d,f8fa841bb3097293,30953c5de78b1349,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-B3,34b538d992627510,911518e6066dab84,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/battery-cards.md=be3b0c44298fc1c14.4f627f0b65f9fb81
 s01-B4,72dd4181e62b8b56,1dd4997bbf243488,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/battery-cards.md=be3b0c44298fc1c14.4f627f0b65f9fb81
-s01-B5,7fc91db8c92adf79,233fdefd5545db65,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/battery-cards.md=be3b0c44298fc1c14.4f627f0b65f9fb81
 s01-B6,4caf38bfeab2a803,689b406b6cebc8c6,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/battery-cards.md=be3b0c44298fc1c14.4f627f0b65f9fb81; courses/english-language-arts-kindergarten/u01-6/d028.md=be3b0c44298fc1c14.76310be3fbf7f1bb
 s01-B7,5cea759cd9ba1e21,f1d65e54db6690e3,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/d028.md=be3b0c44298fc1c14.76310be3fbf7f1bb
 s01-B7b,9190de6d6b78b50f,fa718230ee6a130c,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/d028.md=be3b0c44298fc1c14.76310be3fbf7f1bb
@@ -76,6 +75,7 @@ s01-T1b,cf4b2e0339c41d47,508931403631b90b,english-language-arts-kindergarten-u01
 s01-T1c,cffbca76496718dd,4ebae0cf07e20c75,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-T2,cc08fdb55c250138,3bafd60ff95a2fef,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-T2b,845d61d519356bd2,161bba58891f245b,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
+s01-T3,5634c679ce4bde6b,ef4022edba7979ff,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-7/detail-cards.md=be3b0c44298fc1c14.5b330ebb3adccd2f
 s01-T3b,d580e97631049f9b,ae7d0bf2c4e18c0c,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-T4,d9453cd57a554205,5aafb4a192c0b545,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-T4b,bb8cae5b8c93123c,e0b65f7ede6fcce6,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
@@ -91,6 +91,7 @@ s01-V4,570a43b575e29481,4b0a819981f2ac04,english-language-arts-kindergarten-u01-
 s01-V4b,56fd004287627190,c468a9d1e14018fb,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-7/word-relationship-cards.md=be3b0c44298fc1c14.17caf5653680df25
 s01-V4c,c54fc22000ffb4b8,a0a0a79185371504,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-7/word-relationship-cards.md=be3b0c44298fc1c14.17caf5653680df25
 s01-V5,7ef21cb6a7966160,17feff29219eacf1,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
+s01-V6,d4cadb096a7e189e,7efe2a765e0fac35,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,
 s01-V6b,ad2b386f68a30a06,9ef4f5a4092457f5,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-V7,e46169d6d927d693,32afeb8eb08ab61e,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-V7b,463e7b2d97e23dc5,cbc8fd6caab8d4b5,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
@@ -98,12 +99,12 @@ s01-X1,6f5a4fe7498f62b0,00a548dfbffd544a,english-language-arts-kindergarten-u01-
 s01-X10,ade6c29c3a427909,10e00f2e9863ce47,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/card-10.md=be3b0c44298fc1c14.a16bd3e257f8d678
 s01-X10b,74831ccca29c51ec,025ffcf395e245f2,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/card-10.md=be3b0c44298fc1c14.a16bd3e257f8d678; courses/english-language-arts-kindergarten/u01-3/cards-exits-9-14.md=be3b0c44298fc1c14.36a62ac302a4c36f
 s01-X10f,2ab21b7c9c18020f,de37215218de8b4a,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
-s01-X11,a6d16d4c67e055a5,f8a9180ec959b350,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/card-11.md=be3b0c44298fc1c14.ee0656c55b830af0
+s01-X11,d7aff2833fa89536,f8a9180ec959b350,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-3/card-11.md=be3b0c44298fc1c14.ee0656c55b830af0; courses/english-language-arts-kindergarten/u01-3/cards-exits-9-14.md=be3b0c44298fc1c14.e89769dccc6657c2
 s01-X11b,41e5b0e120ce483c,9ce4b376a9e1099d,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/card-11.md=be3b0c44298fc1c14.ee0656c55b830af0; courses/english-language-arts-kindergarten/u01-3/cards-exits-9-14.md=be3b0c44298fc1c14.f1ab19e857d8283d
 s01-X11f,06000d7b3b81b9d1,0c244310e06cdf94,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-1/map-frame.md=be3b0c44298fc1c14.36c2097f02d77a7d
 s01-X12,62f9d386f3f87524,979e7e59116eca2e,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/card-12.md=be3b0c44298fc1c14.52ed36223255e7b1
 s01-X12b,7a0b9c1d59ceb5b0,7e09f0d1177cbb1e,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/cards-exits-9-14.md=be3b0c44298fc1c14.a5794b4471825009
-s01-X12f,23d3712c58a7b542,8db984a7f4b01f1f,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
+s01-X12f,2c1dde393c41890d,8db984a7f4b01f1f,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-3/cards-exits-9-14.md=be3b0c44298fc1c14.e89769dccc6657c2; courses/english-language-arts-kindergarten/u01-3/word-cards.md=be3b0c44298fc1c14.2451438b4ecc571f
 s01-X13,338a5652a26419aa,72466e3e210386cb,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/band-leader.md=be3b0c44298fc1c14.ad0419fddd3781b7; courses/english-language-arts-kindergarten/u01-3/card-13.md=be3b0c44298fc1c14.7ee2adaef545ac15
 s01-X13b,022eed56c89bda6c,4d340f53a68a3da2,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-3/band-leader.md=be3b0c44298fc1c14.ad0419fddd3781b7; courses/english-language-arts-kindergarten/u01-3/card-13.md=be3b0c44298fc1c14.7ee2adaef545ac15; courses/english-language-arts-kindergarten/u01-3/cards-exits-9-14.md=be3b0c44298fc1c14.c3499e7bf3cc9db8
 s01-X13f,a3baa8be4b1d1c8e,fa1cd790d5b6bf06,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
@@ -125,11 +126,14 @@ s01-X21v2,e668fb4a589eeb6d,4badac57b54ab6ef,english-language-arts-kindergarten-u
 s01-X22f,a52860e87929e185,8ef3fec3f81b98fd,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-X22v2,5bde479f6cd3cf4b,cd7dda876c0451e7,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.0e4ce66be080c9d8
 s01-X23f,689997acd8afd232,0d5da3e7996d988f,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
+s01-X23v2,ecae5b5e2857f041,e90b035f64b1526b,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.f98c8657f6b55892
 s01-X24,c13f105295f5afb1,cd983df2dedaf679,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.0e4ce66be080c9d8
 s01-X24f,89ebbc99a563b13e,3662db821ed73c4f,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
+s01-X25av2,76e4a5f3f88cbd10,bb732f9346ddd807,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.f98c8657f6b55892
+s01-X25bv2,41333ae01273147a,87345a7b84949ead,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.f98c8657f6b55892
 s01-X25cv2,7ac6e7cc90ba6d87,4e52e39129f9d849,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.0e4ce66be080c9d8; courses/english-language-arts-kindergarten/u01-5/credit-page.md=be3b0c44298fc1c14.52396d3e37fb319d
 s01-X25f,d2e2a947adca43cd,8c58bbe1eb8f74db,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
-s01-X26,bf505c4672480d73,cbc749610c027b37,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/cards-exits-26-30.md=be3b0c44298fc1c14.52305716157063b8
+s01-X26,bf505c4672480d73,36a58fb24f547254,english-language-arts-kindergarten-u01-20261222-7,2026-12-22,courses/english-language-arts-kindergarten/u01-6/cards-exits-26-30.md=be3b0c44298fc1c14.52305716157063b8
 s01-X26f,718bc77b795cbcee,6c0dad7bcdad1f9f,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
 s01-X27,2b2b28c4ce36b1c5,0dee24eee5014609,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,courses/english-language-arts-kindergarten/u01-6/cards-exits-26-30.md=be3b0c44298fc1c14.52305716157063b8
 s01-X27f,ef25a174024d0bc4,cae110d288f08816,english-language-arts-kindergarten-u01-20261222-6,2026-12-22,
