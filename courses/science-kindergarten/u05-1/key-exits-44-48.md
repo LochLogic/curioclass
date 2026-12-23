@@ -69,11 +69,11 @@ Read the invented prompts from the cards. All thirty show each response on signa
 
 - **X48a** asks: Invented for practice. A wooden garden step sits in the sun, and the same kind of step sits in the shade, both put out at the same time. Touch the one you think feels warmer.
   - Answer: The sunny step, from the pattern the class found. Touching the shaded step is not yet seen and has no error letter.
-  - Wrong: Touches the shaded step. (no letter, expects the shade to be warmer; shown with help)
+  - Wrong: Touches the shaded step. (no letter, expects the shade to be warmer; not yet seen)
 - **X48b** asks: Invented for practice. Two tubs of water sit side by side, one in the sun and one in the shade. Look at what is drawn over each tub. Cards: the sunny water warmer, the shaded water warmer, about the same. Touch the card that says what the marks show.
   - Answer: About the same: the two marks match. Touching sunny warmer or shaded warmer turns a tie into a warmer one and is not yet seen, no letter. Saying water cannot warm in the sun is error B.
   - Wrong: Says water cannot warm in the sun. (error B, turns a tie into a denial)
-  - Wrong: Touches the sunny water warmer. (no letter, turns a tie into a warmer one; not yet seen, no letter)
+  - Wrong: Touches the sunny water warmer. (no letter, turns a tie into a warmer one; not yet seen)
 - **X48c** asks: Invented for practice. Two matching wooden fence posts, one in the sun and one in the shade. Look at what is drawn over each post. Finish the sentence: the sun ___ the post.
   - Answer: Warms, from the marks on the two posts. Saying the sun does not warm the post is error A.
   - Wrong: The sun does not warm the post. (error A, denies the pattern the marks show)

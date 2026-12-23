@@ -5,7 +5,7 @@ unit: 1.2
 version: draft, not yet taught
 credit: ours
 ---
-# Teacher key: Fresh case cards (day 9, not scored)
+# Teacher key: Fresh case cards (day 9)
 
 Teacher only. Never print this page; it answers the printed piece [cards-day9-fresh](cards-day9-fresh.md).
 
