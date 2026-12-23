@@ -27,7 +27,7 @@ The final reader is never the writer.
 **Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
 unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 and 17
 (cold read, final reads left), and ELA 6 unit 2 whole (PR #1903). The Dashboard now shows every written section, and a
-grade close is green only when its sample read passed: twelve show red and need a re-read (L272). First jobs now: the
+grade close is green only when its sample read passed: twelve show red and need a re-read (L272). Six of them have no open fault left. First jobs now: the
 trusted final reads of ELA 6 unit 2 (L258) and visual arts 16 and 17 (L263), then visual arts 18 and 19 (L263), then the
 twelve grade closes. Where the night notes below differ, this paragraph and later.csv win.
 
