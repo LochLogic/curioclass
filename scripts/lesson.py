@@ -1291,15 +1291,18 @@ class WriteLines(markdown.extensions.Extension):
         md.parser.blockprocessors.register(Rule(md.parser), 'hr', 50)
 
 
-def many_lines(body, course):
-    """The style of a long answer sheet from grade 3 up, so it keeps to two sides: ten answer lines or more print .32 in
-    apart and sixteen or more .28 (college rule), with less space round its headings, paragraphs and foot."""
+def lines_style(body, course):
+    """The style of a sheet with answer lines: less space round its headings and foot, so the foot alone does not take
+    another page. From grade 3 up a long sheet closes further to keep to two sides: ten lines or more print .32 in
+    apart and sixteen or more .28 (college rule), with closer paragraphs."""
     n = body.count('<hr class="write')
-    if n < 10 or young(course):
+    if not n:
         return ''
-    return ('<style>.student hr.write, .student hr.write.middle { margin-top: %sin; } body.student { line-height: %s; } '
-            '.student h2 { margin-top: .6em; } .student p { margin: .3em 0; } .student .foot { margin-top: .4em; }</style>'
-            % (('.28', '1.34') if n >= 16 else ('.32', '1.45')))
+    css = '.student h2 { margin-top: .6em; } .student .foot { margin-top: .3em; }'
+    if n >= 10 and not young(course):
+        css += (' .student hr.write, .student hr.write.middle { margin-top: %sin; } body.student { line-height: %s; } '
+                '.student p { margin: .3em 0; }' % (('.28', '1.34') if n >= 16 else ('.32', '1.45')))
+    return '<style>%s</style>' % css
 
 
 BOX = {'{sketch}': 'sketch', '{work}': 'sketch work', '{small}': 'sketch small', '{tall}': 'sketch tall'}
@@ -3500,7 +3503,7 @@ def build_piece(p, items, wrongs, errors):
         hs = '<style>body.student { font-size: 11pt; line-height: 1.35; } body.student img { max-height: 2.5in; max-width: 100%; }</style>'             if (grade(course) or 0) >= 9 else ''
         sheet = mdh(body, WriteLines(course))
         put(out / (name + '-student.html'), page(title, '%s<h1>%s</h1>%s%s' % (
-            many_lines(sheet, course) + hs, html.escape(title), sheet, unit_foot(h, course, name)), 'student'))
+            lines_style(sheet, course) + hs, html.escape(title), sheet, unit_foot(h, course, name)), 'student'))
         return out
     if kind == 'sheet':   # a page for the teacher: the preset's link, then the piece's own notes
         g = preset(h)
