@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-On day 18 students use forces and energy to explain a phone that cracked inside its case. On day 19 they agree on a criterion and two constraints, and they plan a fair test. On day 20 they roll a cart into three cushions and compare supplied peak forces. On day 21 they choose with a decision matrix. Day 22 tests shape and thickness, and students score four cushions on their own.
+On day 18 students use forces and energy to explain a phone that cracked inside its case. On day 19 they agree on a criterion and two constraints, and they plan a fair test. On day 20 they roll a cart into three cushions and compare supplied peak forces. On day 21 they choose with a decision matrix. Day 22 tests shape and thickness, and students judge four cushions on their own.
 
 ## What to know before you teach
 
@@ -33,7 +33,7 @@ A median is the middle number when three results are in order. Two cushions can 
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" width="640" role="img" aria-label="A lane from the side. A cardboard ramp runs from two books down to the floor, with one book under its middle. A cart with a small foam stand-in on its front rolls toward a cushion that is taped to a closed box of books." font-family="Helvetica" font-size="14" fill="#111"><line x1="20" y1="140" x2="700" y2="140" stroke="#111" stroke-width="2"/><path d="M60 116 L330 138" fill="none" stroke="#111" stroke-width="5"/><rect x="30" y="118" width="60" height="11" fill="#ccc" stroke="#111"/><rect x="30" y="129" width="60" height="11" fill="#ccc" stroke="#111"/><text x="60" y="160" text-anchor="middle">two books</text><rect x="180" y="128" width="46" height="11" fill="#ccc" stroke="#111"/><text x="203" y="160" text-anchor="middle">one book</text><text x="200" y="60" text-anchor="middle">cardboard ramp</text><line x1="200" y1="66" x2="190" y2="110" stroke="#111"/><rect x="520" y="60" width="110" height="80" fill="#eee" stroke="#111" stroke-width="2"/><text x="575" y="104" text-anchor="middle">box of books</text><rect x="492" y="104" width="28" height="36" fill="#bbb" stroke="#111"/><text x="505" y="94" text-anchor="end">cushion</text><rect x="370" y="103" width="70" height="26" fill="#fff" stroke="#111"/><circle cx="383" cy="134" r="5" fill="#fff" stroke="#111"/><circle cx="427" cy="134" r="5" fill="#fff" stroke="#111"/><rect x="440" y="107" width="14" height="18" fill="#fff" stroke="#111"/><text x="447" y="60" text-anchor="middle">foam stand-in</text><line x1="447" y1="66" x2="447" y2="104" stroke="#111"/><text x="400" y="160" text-anchor="middle">cart</text></svg>
 
-Set up six lanes, with two for each cushion. Each lane needs a cardboard ramp 1.5 meters long. Rest its top on two books, about 6 centimeters high, and put one book under its middle. Put tape along both sides of the lane. Set a closed box of books just past the foot of the ramp, as the stop. Tape the cushion to the box, with its middle level with the foam stand-in. Tape a piece of foam about 2 centimeters across to the front of the cart. It stands for the thing you protect. Mark the ramp 40 and 80 centimeters up from its foot.
+Set up six lanes, with two for each cushion. Each lane needs a cardboard ramp 1.5 meters long. Rest its top on two books, about 6 centimeters high, and put one book under its middle. Put tape along both sides of the lane. Set a closed box of books just past the foot of the ramp, as the stop. Tape the cushion to the box, with its middle level with the foam stand-in. Tape one rice bag to the top of the cart, and a piece of foam about 2 centimeters across to its front. It stands for the thing you protect. Mark the ramp 40 and 80 centimeters up from its foot.
 
 ## The cushions
 
@@ -42,7 +42,7 @@ Set up six lanes, with two for each cushion. Each lane needs a cardboard ramp 1.
 Every cushion is 10 centimeters by 10 centimeters. One layer is about 1 centimeter high and counts as one piece. Cushions of two layers are 2 centimeters thick. Tape the layers together at two corners. Make two of each.
 
 - **Foam.** Cut squares from a foam sheet 1 centimeter thick. Use a craft knife with no students in the room.
-- **Folded cardboard.** Cut a strip 10 by 20 centimeters. Fold it back and forth, like a paper fan, every centimeter.
+- **Folded cardboard.** Use box cardboard about 3 millimeters thick for every cardboard cushion. Cut a strip 10 by 20 centimeters, so that the folds run along the ridges inside the cardboard. Fold it back and forth, like a paper fan, every centimeter.
 - **Cardboard frame.** Cut a strip 1 by 40 centimeters. Crease it every 10 centimeters, and tape it into a square that stands on its edge. Cut one more strip, 1 by 14 centimeters, and tape it on its edge from corner to corner, so that the cart meets cardboard in the middle. It counts as part of the same piece. Every frame layer gets one. Turn the second layer so that the two strips make an X.
 - **Flat cardboard.** Tape three flat squares in a stack for one layer. Each cushion has two layers, so two cushions need twelve squares.
 - **Thicker stack.** Tape four layers of folded cardboard in a stack, 4 centimeters high. Two stacks need eight strips, which you fold on day 17.
@@ -58,7 +58,7 @@ Every day needs the student page and an exit ticket on paper. Add these:
 - Day 19: a response board and marker for each student, and one sheet of chart paper.
 - Day 20: six lanes, six cushions, goggles and wipes, one print of the peak table, and the graphs print from day 14.
 - Day 21: a response board and marker for each student. Each group needs a foam scrap and two squares of cardboard.
-- Day 22: the lanes again, with the flat, folded and thicker cushions, goggles and wipes, a response board and marker for each student, the peak table and the graphs print.
+- Day 22: the lanes again, with the flat, folded and thicker cushions, goggles and wipes, the peak table and the graphs print.
 
 ## Safety
 

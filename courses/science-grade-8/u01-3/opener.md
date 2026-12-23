@@ -38,7 +38,7 @@ Every day needs the student page and an exit ticket on paper. Add these:
 - Day 14: response boards, and one print of the graphs to show. Keep its second side until day 20.
 - Day 15: two matching sheets of scrap paper for each student.
 - Day 16: response boards, one print of the friction drawing, chart paper, and the day 6 records from the folders.
-- Day 17: a plastic ruler and a look-back slip for each student.
+- Day 17: a plastic ruler and a look-back slip for each student. For you: cardboard and a paper cutter, for eight strips that day 22 uses.
 
 ## Safety
 
