@@ -12,7 +12,7 @@ Name: ____________________________    Date: ______________
 
 **To a friend.** Ari says, “Me and Jo was checking.”
 
-**Official minutes.** Sal and I were checking the chairs.
+**Official minutes (the written notes of a meeting).** Sal and I were checking the chairs.
 
 Ari and Jo found a blank label.
 

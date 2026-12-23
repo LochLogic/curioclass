@@ -12,7 +12,7 @@ Name: ____________________________    Date: ______________
 
 (1) A visitor offered a photograph to help identify an uncertain date.
 
-(2) The club checked its stamped envelope.
+(2) The club checked the postmark on its envelope.
 
 **W.6.3e.** What ending follows from what the envelope can show, and includes a detail you could see, hear, or feel?
 

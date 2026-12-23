@@ -20,7 +20,7 @@ ______________________________________________________________________
 |---|
 | <br><br><br><br><br><br><br>&nbsp; |
 
-**9. How can the excerpt and map help the musicians weigh a rehearsal room, and what can they not promise? Cite both.**
+**9. How can the excerpt and map help the musicians choose a rehearsal room, and what can they not promise? Cite both.**
 
 Show where each idea comes from: a paragraph, the grid or the caption.
 

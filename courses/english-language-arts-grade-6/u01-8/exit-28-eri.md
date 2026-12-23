@@ -16,6 +16,8 @@ Name: ____________________________    Date: ______________
 
 A slash marks a phrase break.
 
+Fill in the two boxes. Then write the theme.
+
 | First action | Changed action |
 |---|---|
 | <br><br><br><br><br>&nbsp; | <br><br><br><br><br>&nbsp; |

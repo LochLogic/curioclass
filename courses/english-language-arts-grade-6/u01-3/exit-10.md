@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 (2) Jo said two labels were guesses.
 (3) Tari moved those photographs to a table headed Questions.
 
-**Writing slip.** What happened to the photographs, in your own neutral summary?
+**Writing slip.** How would you summarize all three sentences about the photographs without giving your opinion?
 
 | Your answer |
 |---|

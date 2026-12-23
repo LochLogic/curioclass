@@ -20,8 +20,8 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br><br><br><br><br><br><br>&nbsp; |
 
-**L.6.3a.** What does one sentence change help the reader notice?
+**L.6.3a.** How did you change the pattern of one sentence, and what does that help the reader notice?
 
-| One change and what it does |
+| One pattern change and what it does |
 |---|
 | <br><br><br><br><br>&nbsp; |
