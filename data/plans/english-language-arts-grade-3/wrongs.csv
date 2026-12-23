@@ -1435,10 +1435,10 @@ s04-P137-3,"reserch, evedence",,,x,words spelled by sound
 s04-P137-4,"They, It",,,x,the pronoun does not match the noun
 s04-P137-6,1,,,x,the wrong section
 s04-P137-7,Both say water.,,,F,"a shared word, not a shared idea"
-s04-P137-8,It rained harder.,,,x,a reason the card does not give
-s04-P137-9,At the roof.,,,x,the diagram read wrongly
-s04-P137-10,The diagram.,,,x,the wrong feature
-s04-P137-11,Inspecting first.,,,x,the order reversed
+s04-P137-8,Rain reached the tank before the workers cleared the channel.,,,E,reverses the order of the steps
+s04-P137-9,The picture shows a tank.,,,AN,an illustration used without its words
+s04-P137-10,Searches soil and says it answers the channel question.,,,A,claims a result with no evidence
+s04-P137-11,The tank filled before the clearing.,,,E,reverses the order
 s04-P137-12,water,,,L,"a topic, not one of the issues"
 s04-P138-1,"agenst, anser",,,x,words spelled by sound
 s04-P138-2,"equipement, helpfull",,,x,the suffix spelled wrongly
@@ -1448,6 +1448,9 @@ s04-P138-8,stops,,,x,the opposite meaning
 s04-P138-9,I will skip watering the beans today.,,,x,the character's quoted line given to the narrator
 s04-P138-14,all four ticked on a plan with one reason,,,x,a look-for ticked that the plan does not meet
 s04-P138-16,the end of a plan,,,x,part of the meaning circled
+s04-P138-17,A television station.,,,D,a familiar meaning that does not fit
+s04-P138-18,"Still blocked, because un adds more.",,,AT,ignores the meaning of the word part
+s04-P138-19,Adding more leaves.,,,AT,ignores the known base word
 s04-P139-1,"thot, strait",,,x,words spelled by sound
 s04-P139-2,"boxs, foxs",,,AO,a plain -s where -es is needed
 s04-P139-3,exp|lanation info|rmation,,,x,chunks cut in the wrong places
@@ -1457,6 +1460,8 @@ s04-P139-7,Water is wet.,,,L,a statement with no opinion
 s04-P139-8,Demand is the best.,,,M,no source fact given
 s04-P139-9,a singular noun circled,,,x,a singular noun circled
 s04-P139-12,"Some places keep rain, for example I like rain.",,,M,liking in place of an example
+s04-P139-14,The television sense.,,,D,a familiar meaning that does not fit
+s04-P139-15,The narrator wants to skip watering.,,,AM,a character's view made the narrator's
 s04-P140-1,"hart, erly",,,x,words spelled by sound
 s04-P140-2,"unfare, unclere",,,x,the base respelled
 s04-P140-3,a title and no date,,,x,a part of the line missing
