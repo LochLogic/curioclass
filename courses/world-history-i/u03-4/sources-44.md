@@ -12,8 +12,8 @@ Ask of each: who is speaking, through whom, and for which readers?
 
 **Source F. Mongke Khan speaks to William of Rubruck, Karakorum, 1254.** Mongke was the Great Khan at Karakorum
 when Rubruck came; at his court Christians, Muslims and Buddhists debated before the Khan's secretaries (Rockhill,
-pp. 228 to 235). Rubruck, a Franciscan friar sent from France, wrote his report for King Louis IX; the Khan's words
-reached him through an interpreter. Translated by W. W. Rockhill (1900), pp. 235 to 236. Public domain.
+pp. 228 to 235). Rubruck, a Franciscan friar who carried a letter from King Louis IX of France, wrote his report for
+the king; the Khan's words reached him through an interpreter. Translated by W. W. Rockhill (1900), pp. 235 to 236. Public domain.
 
 > "We Moal," he said, "believe that there is only one God, by whom we live and by whom we die, and for whom we have an
 > upright heart." ... "But as God gives us the different fingers of the hand, so he gives to men divers ways."

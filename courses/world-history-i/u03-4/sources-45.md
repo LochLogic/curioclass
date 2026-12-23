@@ -64,7 +64,8 @@ Same book and translation, pp. 323 to 335. Public domain.
 > sultan orders a gift to be presented to Dugha and he is given a purse containing two hundred mithqals of gold dust
 > and is informed of the contents of the purse before all the people.
 
-Gloss: Dugha was the sultan's interpreter and a griot, a keeper and singer of history; *calabashes*, dried gourds.
+Gloss: Dugha was the sultan's interpreter and a griot, a keeper and singer of history; *the women and girls*, Dugha's four
+wives and about a hundred enslaved girls, Ibn Battuta says; *calabashes*, dried gourds.
 
 <div style="border-bottom:1px dashed black;margin:12px 0"></div>
 

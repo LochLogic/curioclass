@@ -12,7 +12,7 @@ Open each sheet with `view`, naming the item with `--for`. All are in courses/wo
 |---|---|
 | s03-X42-v2, s03-X43-v2, s03-X44-v2 | nothing: the case is in the question; paper to sketch or draw on |
 | s03-X46-v2 | the class parallel timeline (sample below); the source sheets are put away |
-| s03-A1-v2, s03-A2a, s03-A2b-v2, s03-A6 | the assessment paper only; the folders and option sheets are with the teacher |
+| s03-A1-v2, s03-A2a, s03-A2b-v2, s03-A6 | the assessment paper only; the packet stays covered until Side 2; the folders and option sheets are with the teacher |
 | s03-A2-v2 | the student's folder (sample below); the student writes nothing on the day |
 | s03-A2d | the assessment paper; the last part is judged from the revised closing claim (sample below) |
 | s03-A3-v2 | sources-45.md, the goods cards |
@@ -39,6 +39,7 @@ Sample for checking keys only. Not class data. Each entry is a band on one year 
 | China | Yuan dynasty | 1271 to 1368 |
 
 The timeline shows no routes or arrows. In the review, this student paired Han China with Mali.
+On day 43 the class paired Mali with the Yuan dynasty.
 
 ## For s03-A2-v2: a sample student's folder
 
