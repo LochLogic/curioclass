@@ -61,7 +61,7 @@ Hold back these pictures. Draw the choices on separate cards per child. On signa
 - Park. Draw fountain, path and swings along a curve. Include yesterday's complete ten, noon and two path at the same stick and today's first two dots. Children point to the two earlier dots in order.
 - Draw the three lids in prompt order. Children act out the leaf falling and the bird reaching.
 - Draw the mother and foal and the three details. Children point to one shared and one different feature.
-- Draw the two streamer scenes and the two arrows. Children show with their hands whether anything touched the streamer. This is an invented case, separate from the actual confetti tests.
+- Draw the two streamer scenes and the two arrows. The streamer hangs from the stand, with a clear gap between it and the drum and between it and the tapping hand. Children show with their hands whether the drum or a hand touched the streamer. For a child who cannot see the picture, describe the gap. This is access, not help. This is an invented case, separate from the actual confetti tests.
 
 **c1-X37a.** Invented for practice. A shadow stick stands in a park. At 10 o'clock the dot is by the fountain, and at noon it is by the path. Touch where the 2 o'clock dot will be: by the fountain, by the path, or by the swings. Then point to the first two dots in order.
 
@@ -69,4 +69,4 @@ Hold back these pictures. Draw the choices on separate cards per child. On signa
 
 **c1-X37c.** Invented for practice. A horse and her foal are pictured; the mother has a plain face. Pip says the foal is an exact copy of its mother. Touch the picture that shows Pip is wrong: four hooves and a tail on both, a white star on the foal's face, or both standing in one field. Then point to one thing that matches and one that differs.
 
-**c1-X37d.** Invented for practice. A paper streamer hangs on a stand close above a drum head. With the drum quiet the streamer hangs still. With the drum tapped firmly it flutters. The picture shows a gap all around the streamer. Two arrow cards lie beside the records. Touch the arrow these records help show: it shakes, so it sounds; or it sounds, so it makes things shake. Then show with your hands whether anything touched the streamer.
+**c1-X37d.** Invented for practice. A paper streamer hangs on a stand close above a drum head. With the drum quiet the streamer hangs still. With the drum tapped firmly it flutters. Two arrow cards lie beside the records. Touch the arrow these records help show: it shakes, so it sounds; or it sounds, so it makes things shake. Then look at the picture again. Show with your hands whether the drum or a hand touched the streamer.
