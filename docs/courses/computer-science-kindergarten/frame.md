@@ -80,8 +80,7 @@ Course `computer-science-kindergarten` (catalogue id `cs-k12`), kindergarten, on
   sitting with unseen items, never the unit's own anchor: a whole-class paper task of about 15 minutes (glue or lay
   picture cards in order, circle the first wrong arrow, sort a new card set, place picture answers on a graph mat)
   collected from every child, plus one spoken answer per child heard in five groups of six while the others finish the
-  paper task, about 4 minutes a group for 30 children; groups not reached are heard in the first 10 minutes of the
-  respond day, at every session length, still one sitting's evidence. Each item asks every part of its id (a tool
+  paper task, about 4 minutes a group for 30 children (5 on day 12); groups not reached are heard at the start of the respond day, before any feedback, still one sitting's evidence. Day 13 hears its two groups in minutes 3 to 13. In a 20-minute period day 12's last three groups are heard in one extra session before day 13. Each item asks every part of its id (a tool
   matched to a job and a person, a picture algorithm followed, a dot drawn where the robot is after each card,
   devices at home, at school and at work). Each owned id has its own look-for: a "make" id (EK-PRO-PD-04) is met by a child arranging a sequence,
   a "describe" or "explain" id (EK-ALG-IM-03, EK-SOC-HU-15) by a spoken answer, a "pose a question" id (EK-DAT-DI-09)
