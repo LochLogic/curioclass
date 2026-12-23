@@ -25,7 +25,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E2-2** a is A, b is M, c is N. Score each one. (B)
 
-**s07-E2-3** He led people out of slavery and gave them laws. Accept either reason alone. The words of 2.2 copied alone earn no credit. (B)
+**s07-E2-3** He led people out of slavery and gave them laws. Accept either reason alone. (B)
 
 **s07-E2-4** The exact route. Accept that the journeys happened, or when they happened. (M)
 
@@ -115,7 +115,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **An index to fix.** P, Paul wrote it. Z, Exodus is in the Hebrew Bible and the Old Testament. G, Christians keep Genesis in the Old Testament. AC, salvation is a belief, being saved from sin through Jesus. Accept any true reason.
 
-**Museum label.** O, Rome’s. A Roman governor gave the order. Accept any true reason, such as that Rome ruled there.
+**Museum label.** O, Roman. Accept Rome’s. A Roman governor gave the order. Accept any true reason, such as that Rome ruled there.
 
 **Two teachings.** K, both ask people to care for others. One is a farm rule and one is a general rule. T, for example, “Leviticus tells farmers what to leave, and Matthew tells everyone how to act.”
 
