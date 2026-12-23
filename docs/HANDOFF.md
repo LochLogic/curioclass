@@ -30,18 +30,13 @@ morning. Every stream was asked to push its work and put a "Restart here" block 
 worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
 train (landing); (2) ELA keys for grades 3 to 5 (kindergarten to grade 2 pass); (3) the other keys;
 (4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
-At about 21:45 every written unit of ELA K to 5, math K, 1 and 3, science K to 6 and social studies K to 5 passed its key read,
-course checks included, and so did ELA grade 6 unit 1, math grade 4 units 1 to 8 and World Geography I units 1 to 9. Open: ELA
-grade 6 unit 2 (days 41 to 43 need page reads first); math grade 2 unit 1 (held); science 7 unit 6; World Geography unit 10; and
-ELA grade 11, US history I, World history I and Algebra II, which wait for days that are not written.
-**Landing, as of 21:45:** PR 1892 (`lead/morning-4`) is open with auto-merge on. Next: `lead/next-1` (ELA 4 and 5, science
-course checks, science 7 unit 5), its checks running. Then math K, 1 and 4 (`lead/push-math`, ready note to come), World
-Geography I, and `lead/side-reads-13` (ELA 6 and 11; this branch), which first needs `lead/push-ela-grade-5` merged in and two gates.
-**Morning order:** (1) look at PR 1892 and main's gate; (2) read "Restart here" at the top of each
-`S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`; (3) `git status` in each worktree and reread anything half-written;
-(4) open `lead/next-1`; (5) start the streams again. ELA starts with L244: about 105 of 160 grade 4 days ask for over 15 minutes
-of marking after class; pilot on days 81 to 86 and 160, then the whole grade, and a rule line for AGENTS.md.
-**Dashboard:** 19.8% of all pieces done before the push, 22.9% after PR 1891 (`dashtally.py` in the same folder counts it).
+At about 20:45, 225 of 242 written units had a passing key (the retired math-4 pilot is not a course and is no longer
+counted; library now is). The other 17: ELA grade 4 unit 4, grade 5 units 3 and 4, grade 6 units 1 and 2, grade 11 unit 1;
+math grade 4 (5) and grade 2 unit 1 (held); science 7 unit 6, World Geography unit 9, and the first units of US history I,
+World history I and Algebra II, which wait for days that are not written.
+**Landing, as of 20:45:** PR 1891 (`lead/train-17`) is in its gate. The morning train is already built by the landing session:
+`lead/morning-2` if science comes back clean, else `lead/morning-1`. Both hold `lead/side-reads-11`, whose seven course gates
+show nothing new. Details: `S:/CurioClass/_scratch/push-2026-12-22/ready/lead-morning-batch.md`.
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
 [pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
