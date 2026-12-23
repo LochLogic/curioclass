@@ -33,7 +33,7 @@ Each student writes a short report on one society, Maya, Moche or Nazca. The rep
 
 **After day 153.** Mark the exit slips. Then look through the drafts for any of rows 1, 2, 4, 5 and 6 with no tick or circle, and fill them in. Together that is about 15 minutes.
 
-**After day 154.** Score the reports, about 30 seconds each, 15 minutes for thirty. A ticked row gets its mark. Read again only the rows that were circled, and the lines that the student underlined on day 154. Fill in row 3 or 7 for any desk you did not reach. Then mark eighteen of the day 154 exit slips, 8 minutes. The other twelve wait for the evening of day 155.
+**After day 154.** Score the reports, about 30 seconds each, 15 minutes for thirty. A ticked row gets its mark. Read again the rows that were circled, and the lines that the student underlined on day 154. Check that each of the four parts in row 2 has a true detail. Fill in row 3 or 7 for any desk you did not reach. Then mark the thirty day 154 exit slips, 13 minutes.
 
 **With care.** Keep Maya, Moche and Nazca people apart. Keep a people of long ago apart from people today. No student speaks as a member of any people. Do not send students to search online for art from these societies.
 

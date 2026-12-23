@@ -702,13 +702,13 @@ from_day,to_day,what,where,minutes,error,note
 151,152,s11-X151b,own,0,T,Returned with X151 on the same slip.
 152,153,s11-P152-1,own,0,H,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
 152,153,s11-X152,own,5,H,Private contrast and independent retry.
-153,154,s11-P153-1,Warm-up,0,T,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
-153,154,s11-P153-2,Warm-up,0,O,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+153,154,s11-P153-1,Warm-up,0,T,"Ticked or circled with row 7 of the Report check on day 154, during On your own."
+153,154,s11-P153-2,Warm-up,0,O,"Ticked or circled with row 7 of the Report check on day 154, during On your own."
 153,154,s11-X153,Warm-up,4,F,Private contrast and independent retry.
 153,154,s11-X153b,Warm-up,0,O,Returned with X153 on the same slip.
 154,156,s11-P154-1,Return,0,T,Peer notes go back with the report. No mark.
-154,156,s11-X154,Return,0,T,Marked on the evenings of days 154 and 155.
-154,156,s11-X154b,Return,0,G,Marked on the evenings of days 154 and 155.
+154,156,s11-X154,Return,0,T,Marked on the evening of day 154.
+154,156,s11-X154b,Return,0,G,Marked on the evening of day 154.
 155,156,s11-E1-1,Return,1,I,Return together in five minutes. Repair one priority in the groups.
 155,156,s11-E1-2,Return,1,I,Return together in five minutes. Repair one priority in the groups.
 155,156,s11-E1-3,Return,1,J,Return together in five minutes. Repair one priority in the groups.

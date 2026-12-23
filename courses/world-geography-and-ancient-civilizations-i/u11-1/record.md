@@ -11,7 +11,7 @@ rows: 30
 
 Private copy for __________  Access support __________
 
-Mark each component separately. Use 1 for secure without help and 0 for needs work, and write a note when part of an answer is right. Leave untried cells blank. Charge an error once. Keep each original and record the new evidence separately. Rows E6-1 to E6-7 are the report. A row gets a tick or a circle in class on days 149 to 153, and its mark on day 154. Each short question on the assessment has one mark.
+Mark each component separately. Use 1 for secure without help and 0 for needs work, and write a note when part of an answer is right. Leave untried cells blank. Charge an error once. Keep each original and record the new evidence separately. Rows E6-1 to E6-7 are the report. A row gets a tick or a circle in class on days 150 to 154, and its mark on the evening of day 154. Each short question on the assessment has one mark.
 
 | Evidence | First marks | Written cue | Retry and date | Still open |
 |---|---|---|---|---|

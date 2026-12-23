@@ -69,7 +69,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **Society lines for the report.** Use the lines in the section 11.3 key.
 
-**Scoring the report.** Seven rows, one mark each. A row that was ticked in class gets its mark. Read again only the circled rows and the underlined words. Do not mark length, spelling or neatness.
+**Scoring the report.** Seven rows, one mark each. A row that was ticked in class gets its mark. Row 2 also needs a true detail in each of its four parts. Read again the circled rows and the underlined words. Do not mark length, spelling or neatness.
 
 ## Retry cards
 
