@@ -12,7 +12,7 @@ teacher_note: This is a child’s one fresh slip on day 12. Give only the assign
 
 A box asks for a photo.
 
-Draw what happens from here. In the last box, show how the adult helps.
+Draw what happens from here. Draw one step in each box.
 
 {sketch}
 
