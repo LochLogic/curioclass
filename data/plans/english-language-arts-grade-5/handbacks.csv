@@ -911,17 +911,17 @@ from_day,to_day,what,where,minutes,error,note
 81,83,sC-A81V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 81,83,sC-A81U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 81,83,sC-A81C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
-81,83,sC-A81-quote,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-infer,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-compare,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-word,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-simile,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-metaphor,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-opening,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-turn,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-challenge,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-theme,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
-81,83,sC-A81-summary,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-quote,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-infer,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-compare,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-word,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-simile,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-metaphor,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-opening,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,83,sC-A81-turn,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet carries marks and one circled number.
+81,84,sC-A81-challenge,Hook,0,,Goes back at the day 84 Hook. The sheet carries one cue in words. Children mark one place to try again in Return.
+81,84,sC-A81-theme,Hook,0,,Goes back at the day 84 Hook. The sheet carries one cue in words. Children mark one place to try again in Return.
+81,84,sC-A81-summary,Hook,0,,Goes back at the day 84 Hook. The sheet carries one cue in words. Children mark one place to try again in Return.
 82,83,sC-A82I,Return,4,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82S,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82M,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
@@ -930,24 +930,24 @@ from_day,to_day,what,where,minutes,error,note
 82,83,sC-A82V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
-82,83,sC-A82-quote,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-infer,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-main,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-summary,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-relate,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-intact,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-generation,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-structure,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-sources,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-solve,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-story,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
-82,83,sC-A82-open,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
-82,83,sC-A82-group,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
-82,83,sC-A82-develop,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
-82,83,sC-A82-link,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
-82,83,sC-A82-words,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
-82,83,sC-A82-close,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
-82,83,sC-A82-evidence,Return,0,,"Goes back on day 83. Fifteen sets of paragraphs go back in Return and fifteen, marked during the captions, in Share. Each carries one cue in words."
+82,83,sC-A82-quote,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-infer,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-main,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-summary,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-relate,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-intact,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-generation,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-structure,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-sources,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,83,sC-A82-solve,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet carries marks and one circled number.
+82,84,sC-A82-story,Hook,0,,Goes back at the day 84 Hook with its mark.
+82,84,sC-A82-open,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
+82,84,sC-A82-group,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
+82,84,sC-A82-develop,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
+82,84,sC-A82-link,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
+82,84,sC-A82-words,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
+82,84,sC-A82-close,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
+82,84,sC-A82-evidence,Hook,0,,Goes back at the day 84 Hook. Each set carries one cue in words. Children mark one place to try again in Return.
 83,84,sC-X83,Return,2,D,Return the slip with its paragraph and correct the quotation independently. Keep prior readers unscored. Never use this slip as missing winter evidence.
 84,85,s03-X84S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
 84,85,s03-X84S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
