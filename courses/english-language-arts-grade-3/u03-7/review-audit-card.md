@@ -14,7 +14,7 @@ Print one for each child, two sides. Silent, with the dated folder open. The dir
 2. Reasons. Read your review. Copy one reason that supports your opinion.
 3. Links. Read your review. Circle the word or phrase that links your opinion to a reason.
 4. Closing. Read your review. Mark the closing and say who might like the books.
-5. Process. Compare your draft and revision. Write one change that helps a reader.
+5. Process. Compare your draft and revision. How does one change from your feedback help a reader?
 6. Organization. Read your review. Mark grouped reasons and the sentence on why to try the series.
 7. Title. Write the title with capitals as a title needs: a series for every reader.
 
