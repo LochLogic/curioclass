@@ -21,7 +21,7 @@ People who live and work on this land know a great deal about it, and they need 
 
 ## Errors to watch
 
-B says that one good condition is enough. D says that a small change has only a small effect. E says that two things that happen together prove a cause. I gives a goal that cannot be measured. K lets the biggest yield decide everything. L puts a judgment about people in place of what the record shows.
+Error B looks at one good condition and forgets the other limits. Error D says that a small change has only a small effect. Error E says that two things that happen together prove a cause. Error I gives a goal that cannot be measured. Error K lets the biggest yield decide everything. Error L puts a judgment about people in place of what the record shows.
 
 ## Supplies and safety
 
