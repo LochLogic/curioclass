@@ -205,8 +205,8 @@ Day 155 uses Steps for i to l, Name for m and n, Compare for o and p and Clock f
 | 5 | 3.NBT.A.3 | 120 hooks.  | Match each part to the model again. |
 | 6 | 3.OA.D.8 | About 190 hooks.  | Match each part to the model again. |
 | 7 | 3.OA.D.8 | h = 3 × 40 + 67 = 187. Include both actions, a letter and the solution. | X. Check the model against each label. |
-| 8 | 3.OA.D.8 | Sample with 30 squares gives 4 × 20 − 30 = 50 clips. Use the actual floor area with a starting stock of eighty. | X. Check the model against each label. |
-| 9 | 3.OA.D.8 | For 30 squares, 80 − 30 = 50. For 32, expect about 50. Use a nearby multiple of ten and compare with the exact balance. | Z. Check the model against each label. |
+| 8 | 3.OA.D.8 | Sample with 32 squares gives 4 × 20 − 32 = 48 clips. Use the actual floor area with a starting stock of eighty. | X. Check the model against each label. |
+| 9 | 3.OA.D.8 | For 32 squares, 80 − 30 = 50, close to 48. Use a nearby multiple of ten and compare with the exact balance. | Z. Check the model against each label. |
 | Exit | 3.OA.D.8 | 293 − 7 × 30 = 83 labels, near 290 − 210 = 80. Accept 83 with any sensible rounded check tied to it. | X. Trace the unused part of the tape. |
 
 ## Day 158
