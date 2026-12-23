@@ -31,9 +31,11 @@ Each folder takes about eight minutes, or 240 for thirty. Spread it over three e
 | Step | Evening | What to do | Time for thirty |
 |---|---|---|---|
 | 1 | 80 | Copy marks already on the Unit 2 record, from the list below. | two minutes each, 60 minutes |
-| 2 | 80 | Judge the essay for S and Y. Judge the discussion record for T1 to T4. Check the device log for A and the dated pieces for I. | two minutes each, 60 minutes |
-| 3 | 81 | Read the corrected story once. Judge D to H and R. The same look settles A77A to A77E. | 150 seconds each, 75 minutes |
-| 4 | 82 | Read the source note, its back and the research. Judge B and C. | 90 seconds each, 45 minutes |
+| 2 | 80 | Judge the essay for S and Y. Judge the discussion record for T1 to T4. Check the device log for A and the dated pieces for I. If a comment, reply or save changed on day 80, open it in the exchange. The same look settles A78F and A79A1 to A79A3. | two minutes each, 60 minutes |
+| 3 | 81 | Read the corrected story once, then look at its marked changes. Judge D to H and R. The same look settles A77A to A77F. | 150 seconds each, 75 minutes |
+| 4 | 82 | Read the source note, its back and the research. Judge B and C. The same look settles A78D and A78E1 to A78E3. | 90 seconds each, 45 minutes |
+
+**Marks from days 77 to 79.** In the feedback look on those evenings, write A77F and every day 78 and day 79 mark on the record. Put only cues on the work. If the child corrects an answer, judge it again and date the new mark. If not, the first mark stands. Steps 2 to 4 cover the pieces they open. For A78A to A78C2 and A79B to A79D3, collect corrected answers on day 80 apart from the folder. Judge them on the evening of day 84, 60 seconds a child, 30 minutes for thirty.
 
 Copy a mark only if you made it on the corrected work. If the correction is newer than the mark, or a mark is missing, judge the saved piece. Leave a mark blank if the work is still due. For P and L1 to L3, copy the mark for the first try, even if a correction is newer. When a closing mark covers several earlier marks, copy it only if they are all the same. If they differ, judge the saved piece with the closing key.
 

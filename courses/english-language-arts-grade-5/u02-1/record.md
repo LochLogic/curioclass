@@ -122,4 +122,4 @@ Use the same scale for each response. Leave check-day practice unscored.
 - Return the day 75 discussion, last word probe and source note before day 76.
 - Return day 76 language work before day 77 and give the opening five minutes to correction.
 - Return day 77 revision feedback before day 78. Preserve the original typing record even if saving needs a correction.
-- Return day 78 and 79 evidence before day 80. Use the 25-minute response block for corrections, then score the corrected folio. The display and new image work are unscored.
+- Return day 78 and 79 evidence before day 80. Use the 25-minute response block for corrections, then score the corrected folio in the steps in the section 2.9 opener. The display and new image work are unscored.
