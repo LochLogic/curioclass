@@ -15,6 +15,6 @@ If you like, cut a paper strip and measure one length with it. Then fold the str
 
 ## Spanish
 
-Estamos aprendiendo a comparar cantidades multiplicando. Una fila de 6 tiene 3 veces tanto como una fila de 2. También mediremos una cosa con dos unidades. Una unidad más pequeña necesita un número mayor.
+Estamos aprendiendo a comparar cantidades multiplicando. Una fila de 6 tiene 3 veces la cantidad de una fila de 2. También mediremos una cosa con dos unidades. Una unidad más pequeña necesita un número mayor.
 
 Si quieren, corten una tira de papel y midan un largo con ella. Luego doblen la tira por la mitad y midan otra vez con la mitad. Pregunte: «¿Por qué el segundo número es mayor?». Su hijo o hija puede responder en cualquier idioma, con palabras, con un dibujo o con las manos. No se necesita una regla. No hace falta ir rápido. No se necesita nada sobre dinero ni sobre el hogar. No hay que enviar nada a la escuela.

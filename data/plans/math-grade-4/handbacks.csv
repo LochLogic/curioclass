@@ -136,3 +136,20 @@ from_day,to_day,what,where,minutes,error,note
 86,87,s06-X86,On your own,8,B,Small group.
 86,87,s06-X86,On your own,0,D,Inside the same small group.
 86,87,s06-X86,On your own,0,E,Inside the same small group.
+88,89,s06-X88,On your own,8,E,Small group.
+88,89,s06-X88,On your own,0,D,Inside the same small group.
+88,89,s06-X88,On your own,0,F,Inside the same small group.
+89,90,s06-X89,On your own,8,G,Small group.
+89,90,s06-X89,On your own,0,B,Inside the same small group.
+90,91,s06-X90,On your own,8,D,Small group.
+90,91,s06-X90,On your own,0,E,Inside the same small group.
+90,91,s06-X90,On your own,0,A,Inside the same small group.
+90,91,s06-X90,On your own,0,C,Inside the same small group.
+91,92,s06-X91,On your own,8,H,Small group.
+91,92,s06-X91,On your own,0,G,Inside the same small group.
+91,92,s06-X91,On your own,0,D,Inside the same small group.
+91,92,s06-X91,On your own,0,E,Inside the same small group.
+92,93,s06-X92,On your own,8,A,Small group.
+92,93,s06-X92,On your own,0,C,Inside the same small group.
+92,93,s06-X92,Warm-up,4,A,"Whole class repair, after the slips are read."
+92,93,s06-X92,Warm-up,0,C,Inside the shared four-minute repair.
