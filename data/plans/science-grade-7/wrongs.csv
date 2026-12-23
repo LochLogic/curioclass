@@ -1139,3 +1139,25 @@ s06-P145-6,"River E has gold too, but no one has dug deep enough.",,,F,Gold is t
 s06-P145-7,"That is right, because rain brings new soil.",,,I,New soil is taken to form right away.
 s06-X145,"Copper is everywhere, and people just found it there first.",,,F,Copper is taken to be under every place.
 s06-X145,A river carried the copper up to the volcanoes.,,,,"Uses the river from the gold case, and has it flow uphill. No unit 6 letter."
+s06-P150-4,"Lake Road: heat less is rank 1, because 60 is the biggest number printed.",,,,Ranks numbers that cover different times. No unit 6 letter.
+s06-P146-1,"That is right, but it is hard to reach.",,,F,Ore is taken to be under every place.
+s06-P146-2,Both take carbon dioxide out of the air.,,,,Has respiration the wrong way around. No unit 6 letter.
+s06-P146-3,"It goes down, because the tap was turned down.",,,E,A smaller flow in is taken to make the stock fall.
+s06-P146-4,"Round 2 ends at 21, because less fuel was burned.",,,E,A smaller flow in is taken to make the stock fall.
+s06-P146-5,The carbon in the air went down in round 2.,,,E,A smaller flow in is taken to make the stock fall.
+s06-P146-6,An arrow from the Sun to the air for carbon.,,,C,"Sunlight is energy, and no carbon comes from it."
+s06-P146-7,"21, because the change is 1.",,,,Adds the change and leaves out the flows. No unit 6 letter.
+s06-P146-8,"Nothing is wrong, because more carbon means a hotter year.",,,A,One year is taken for the trend.
+s06-X146,"(b) The amount goes down, because the arrow got smaller.",,,E,A smaller flow is taken to mean a smaller stock.
+s06-X146,(a) The path from the Sun changed.,,,C,The Sun is put in place of the carbon path.
+s06-P150-3,"Yes, because both have four people.",,,J,Goes by the number of people and not by the use of each home. A fair first idea.
+s06-P147-1,"Yes, because less goes in.",,,E,A smaller flow in is taken to make the stock fall.
+s06-P147-2,"The cool cup, because cold air is dry.",,,,Has the result the wrong way around. No unit 6 letter.
+s06-P147-3,"The Sun: N, F.",,,C,Takes the Sun’s ups and downs for a lasting rise.
+s06-P147-4,The two curves match.,,,B,A match is given with no mechanism.
+s06-P147-5,Box 1: carbon dioxide lets more sunlight in.,,,C,Extra sunlight is put in place of the energy path.
+s06-P147-6,"The Sun got brighter, and people made it a little worse.",,,C,The Sun is given as the main cause.
+s06-P147-7,Is it bad that the river is warmer?,,,,A question that no measurement can answer. No unit 6 letter.
+s06-P147-8,"It does prove it, because the stream dried up.",,,A,One event is taken for a trend.
+s06-X147,"More evaporation means more rain, so the lake should grow.",,,D,Water that evaporates is taken to fall again in the same place.
+s06-X147,"Carbon dioxide lets more sunlight in, and it dries the lake.",,,C,Extra sunlight is put in place of the energy path.

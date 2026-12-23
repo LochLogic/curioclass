@@ -207,7 +207,7 @@ from_day,to_day,what,where,minutes,error,note
 126,128,s05-X126,Warm-up,2,E,Held over the day 127 check. A right answer is read aloud.
 126,128,s05-E4,On your own,2,D,Each student fixes two starred boxes across the five papers. A right answer to every letter is on the cards in Together.
 127,128,s05-E5,On your own,2,A,Each student fixes two starred boxes across the five papers. A right answer to every letter is on the cards in Together.
-128,129,s05-X128,Warm-up,1,D,A written line on the slip. A right answer is read aloud.
+128,129,s05-X128,Warm-up,1,D,A written line on the slip. A right answer is read aloud. Look for errors D and E.
 128,143,s06-R1,Warm-up,3,,"Two minutes in the Warm-up and the 5-minute Launch. With item 1, that makes the ten-minute response."
 129,130,s06-X129,Warm-up,2,A,A right question is read aloud.
 130,131,s06-X130,Warm-up,2,D,A right two-part model is drawn on the board.
@@ -230,3 +230,5 @@ from_day,to_day,what,where,minutes,error,note
 152,153,s06-X152,Warm-up,2,M,A right answer to both parts is read aloud. The group finds a matched place in On your own.
 144,145,s06-X144,Warm-up,2,,A right answer to both parts is read aloud. The group (error J) works in On your own.
 145,146,s06-X145,Warm-up,2,,A right answer is read aloud. The group (error F) works in On your own.
+146,147,s06-X146,Warm-up,2,,A right answer to both parts is read aloud. The group (error E) works in On your own.
+147,149,s06-X147,On your own,5,D,Held over the check. The group (error D) corrects the slip on day 149.
