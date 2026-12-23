@@ -52,7 +52,7 @@ Use shown, shown with help or not yet seen for each child on each item. Leave un
 
 **s02-X62a** The picture of the arrow from the sun to the moon. Watch for a lamp inside the moon.
 
-**s02-X62b** A finished sentence such as "The moon reflects sunlight" or "The moon is bright.". Watch for moon bright.
+**s02-X62b** A finished sentence that uses the source line, such as "The moon reflects sunlight" or "The moon is bright because it reflects sunlight." Watch for moon bright, or for a sentence that leaves out the sunlight.
 
 **s02-X62c** Ana, with a capital A. Watch for ana.
 
