@@ -1,0 +1,33 @@
+STATUS: PASS
+RIPPLE: none
+Nodes read: day:english-language-arts-kindergarten:28, day:english-language-arts-kindergarten:73, day:english-language-arts-kindergarten:77, day:english-language-arts-kindergarten:78, day:english-language-arts-kindergarten:79, day:english-language-arts-kindergarten:158, day:english-language-arts-kindergarten:159, day:english-language-arts-kindergarten:160, section:english-language-arts-kindergarten:2.9, section:english-language-arts-kindergarten:2.10, section:english-language-arts-kindergarten:3.1, section:english-language-arts-kindergarten:4.8, unit:english-language-arts-kindergarten:3, unit:english-language-arts-kindergarten:4
+
+No FIRM fault. No page was edited by this reader.
+
+| Place | Weight | What | Exact fix |
+|---|---|---|---|
+| `s03.md`, the T1 days sentence | SOFT | The new T1 days (85, 88, 89, 90 and 92) are right, but the same sentence keeps the return to 07 "on days 88 to 90", and the day 92 page also speaks of a story return. | Check the day 92 minutes, then change to "on days 88 to 90 and 92" if the same five minutes apply. |
+| `s04.md`, unit 4 exits introduction | SOFT, older than this diff | It says every child marks one of three pictures. The exits of days 134, 140, 145 and 155 are spoken or sketched, as their new rows correctly say. | Say "marks a picture, speaks or sketches, as the row says". |
+
+## What was checked
+
+- **Check day pages (77, 78, 79, 158, 159, 160).** The student sides print no dictated word, sound or answer. Each still has a short direction telling the child what to do.
+- **Day 79, wig to ham,** and **day 158, tip and tap to lip and lap:** item, card, key and day page agree. No old word is left on the check pages.
+- **Day 73:** words are heard before pictures are shown, in the item, exit card, day page and section plan. Minutes unchanged.
+- **Day 28:** the sum holds, 225 seconds for each of eight turns plus two minutes of strips is 32 minutes.
+- **Section 3.1:** the new response days (P on 83, A on 82) match the day pages.
+- **Unit 4:** the rewritten exit rows (134, 140, 141, 144, 145, 146, 149, 155) match their items and exit cards.
+- No em dash in the unit and section plans. No fix made a question easier than its goal.
+
+## Not checked
+
+- The copy of the day 28 sentence in `u01-6.md`.
+- `s04.md` shapes table against the new rows, line by line.
+- Printed look of the pages, the figures, and web sources.
+
+## Correction to the unit C key report of 2026-12-22
+
+That report says a search found none of the held cards' names outside the check days. That is wrong for Meg (c2-X160e), who is also a character in `gk-u3-cr5` ("A Hen for Meg") and `gk-u4-cr4`. Search hits in the exit cards of days 133 to 139 were not followed up. For Meg it is a shared name only, not a reused passage. The key result does not change.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"day:english-language-arts-kindergarten:28": {"courses/english-language-arts-kindergarten/u01-6/d028.md": "549c3a984d5594b3"}, "day:english-language-arts-kindergarten:73": {"courses/english-language-arts-kindergarten/u02-9/d073.md": "f435daea818d217f"}, "day:english-language-arts-kindergarten:77": {"courses/english-language-arts-kindergarten/u02-10/d077.md": "9e321885275bd2db"}, "day:english-language-arts-kindergarten:78": {"courses/english-language-arts-kindergarten/u02-10/d078.md": "4648cc95107adba9"}, "day:english-language-arts-kindergarten:79": {"courses/english-language-arts-kindergarten/u02-10/d079.md": "385b19d49a6535b5"}, "day:english-language-arts-kindergarten:158": {"courses/english-language-arts-kindergarten/u04-8/d158.md": "0554241c1929ec77"}, "day:english-language-arts-kindergarten:159": {"courses/english-language-arts-kindergarten/u04-8/d159.md": "e897aae1086c0322"}, "day:english-language-arts-kindergarten:160": {"courses/english-language-arts-kindergarten/u04-8/d160.md": "0d28f286f93fa905"}, "section:english-language-arts-kindergarten:2.9": {"courses/english-language-arts-kindergarten/u02-9/cards-exits-70-73.md": "43069b8c295c7372", "courses/english-language-arts-kindergarten/u02-9/opener.md": "a1918688c90a91ec", "docs/courses/english-language-arts-kindergarten/u02-9.md": "207e1a72266f5553"}, "section:english-language-arts-kindergarten:2.10": {"courses/english-language-arts-kindergarten/u02-10/cards-check-77-78.md": "492d4bec28a78acc", "courses/english-language-arts-kindergarten/u02-10/cards-exits-76.md": "fc123844b2bf9421", "courses/english-language-arts-kindergarten/u02-10/e1-strip-sets.md": "4b127f988d225807", "courses/english-language-arts-kindergarten/u02-10/o1-group-list.md": "1e7cba94bb6d1890", "courses/english-language-arts-kindergarten/u02-10/opener.md": "9f4d4521e4196283", "docs/courses/english-language-arts-kindergarten/u02-10.md": "2f968dfaa50c58d1"}, "section:english-language-arts-kindergarten:3.1": {"courses/english-language-arts-kindergarten/u03-1/cards-exits-80-84.md": "a6f1fc6e5ee4bbfe", "courses/english-language-arts-kindergarten/u03-1/family.md": "3b8002ac22593d2b", "courses/english-language-arts-kindergarten/u03-1/labelled-note-page.md": "aab8764b49532067", "courses/english-language-arts-kindergarten/u03-1/opener.md": "eb40909f88c96f26", "courses/english-language-arts-kindergarten/u03-1/picture-sort-cards.md": "9e876a906a48c305", "courses/english-language-arts-kindergarten/u03-1/record.md": "0adc2185056302b8", "courses/english-language-arts-kindergarten/u03-1/research-cycle-pictures.md": "d01acd933dd3f6dc", "docs/courses/english-language-arts-kindergarten/u03-1.md": "2ecc7c8e42e3a0eb"}, "section:english-language-arts-kindergarten:4.8": {"courses/english-language-arts-kindergarten/u04-8/audio-plan-sheet-155.md": "f492b135028601be", "courses/english-language-arts-kindergarten/u04-8/cards-check-158-159.md": "0d5bcda33293995c", "courses/english-language-arts-kindergarten/u04-8/cards-exits-155-157.md": "dacfaf28da04f133", "courses/english-language-arts-kindergarten/u04-8/check-card-152.md": "1b31f0c2b2e16fd3", "courses/english-language-arts-kindergarten/u04-8/f7-card-155.md": "1963496af0ca8e4b", "courses/english-language-arts-kindergarten/u04-8/key-cards-check-158-159.md": "a2584569f34d1bfc", "courses/english-language-arts-kindergarten/u04-8/model-cards-157.md": "d898318309b23abd", "courses/english-language-arts-kindergarten/u04-8/observation-sheet-152-156.md": "2301fd641545f5c0", "courses/english-language-arts-kindergarten/u04-8/opener.md": "02cce16184aeafdb", "docs/courses/english-language-arts-kindergarten/u04-8.md": "ba70ddbe073273f9"}, "unit:english-language-arts-kindergarten:3": {"docs/courses/english-language-arts-kindergarten/s03.md": "2104c20d4a13ecab"}, "unit:english-language-arts-kindergarten:4": {"docs/courses/english-language-arts-kindergarten/s04.md": "2b3e6abce78f548f"}} -->
