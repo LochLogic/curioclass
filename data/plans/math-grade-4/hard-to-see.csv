@@ -135,3 +135,8 @@ day,idea,kind,note
 147,Sides that match on a fold have the same length.,moves,A paper triangle folded on its line of symmetry.
 148,The assessment shows what each student can do alone.,none,No new idea.
 149,"One mistake can be named, fixed and tried on a new figure.",picture is enough,A right example beside one that is not right.
+128,"A line goes on past the edge of the paper, and a drawing cannot show that.",hidden,"Line EF with two arrows, beside a path that stops at the edge."
+129,"Two lines that lean toward each other meet, even when the drawing stops before they do.",hidden,"Lines c and d, drawn longer until they cross."
+130,"Each side of a shape is a part of a ray, so there is an angle at each corner.",hidden,A straight edge laid along two sides of a triangle.
+131,"Two angles are equal when their openings match, even if one is drawn with longer rays.",moves,"An angle on thin paper, laid vertex on vertex over the same angle with longer rays."
+132,The same angle is the same fraction of a turn on a small circle and on a large one.,moves,"A ray that turns around the center, and two circles that share one center."

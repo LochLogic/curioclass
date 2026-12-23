@@ -365,12 +365,12 @@ Scrap paper,119,119 120 121,student desk,student,,no
 Two Solutions,122,122,student folder,student,,no
 Rectangle Decisions,123,123,student folder,student,,no
 Letters and Estimates,124,124,student folder,student,,no
-Repair and New Numbers,127,127,student folder,student,,no
+Repair and New Numbers,127,127 128,student folder,student,,no
 "Exit slip, day 122",122,122,student folder,student,"15 pages, two slips to a page. Handed back on day 123.",no
 "Exit slip, day 123",123,123,student folder,student,"15 pages, two slips to a page. Handed back on day 124.",no
 "Exit slip, day 124",124,124,student folder,student,"15 pages, two slips to a page. Handed back on day 125.",no
 "Exit slip, day 125",125,125,student folder,student,"15 pages, two slips to a page. Handed back on day 127.",no
-"Exit slip, day 127",127,127,student folder,student,"15 pages, two slips to a page. Handed back on day 128.",no
+"Exit slip, day 127",127,127 128 129,student folder,student,"15 pages, two slips to a page. Handed back on day 128.",no
 Packing Decisions,125,125 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
 "Packing Decisions, large print",125,125 127,private folder,student,For students who need large print. Two sides.,yes 127
 Unit 8 assessment packet,126,126 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
@@ -397,22 +397,22 @@ Course Check 2 Key and Record,111,111 112,teacher folder,class,"1 copy, for the 
 Fix and Go Further 2,112,112,math folder,student,"30 copies, two sides. courses/math-grade-4/u07-3/fix-and-go-further-two.md",no
 "Exit slip, day 112",112,112,teacher folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 113. courses/math-grade-4/u07-3/exit-112.md",no
 Second-color pencils,127,127,student desk,student,,no
-"Points, Lines and Rays",128,128,student folder,student,,no
+"Points, Lines and Rays",128,128 129 130,student folder,student,,no
 "Exit slip, day 128",128,128,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 129. courses/math-grade-4/u09-1/exit-128.md",no
-Meet or Never Meet,129,129,student folder,student,,no
+Meet or Never Meet,129,129 130,student folder,student,,no
 "Exit slip, day 129",129,129,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 130. courses/math-grade-4/u09-1/exit-129.md",no
-Find the Angles,130,130,student folder,student,,no
+Find the Angles,130,130 131,student folder,student,,no
 "Exit slip, day 130",130,130,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 131. courses/math-grade-4/u09-1/exit-130.md",no
-Compare Openings,131,131,student folder,student,,no
+Compare Openings,131,131 132,student folder,student,,no
 "Exit slip, day 131",131,131,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 132. courses/math-grade-4/u09-1/exit-131.md",no
 Part of a Turn,132,132,student folder,student,,no
 "Exit slip, day 132",132,132,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 133. courses/math-grade-4/u09-1/exit-132.md",no
 "Practice Key, Section 9.1",128,128 129 130 131 132,teacher folder,room,,no
 Boards,128,128 129 130 131 132,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
 Scrap paper,128,128 129 130 131 132,student desk,student,,no
-Straight edge,128,128 129,student desk,student,"A ruler, or the edge of a folded sheet.",no
-Paper corner,129,129 130 131,math folder,student,A scrap of paper folded twice. Kept for the whole unit.,no
-Thin paper,131,131,teacher folder,room,One angle drawn on it for the tracing.,no
+Straight edge,128,128 129 130 131 132,student desk,student,"A ruler, or the edge of a folded sheet.",no
+Paper corner,129,129 130 131 132,math folder,student,A scrap of paper folded twice. Kept for the whole unit.,no
+Thin paper,131,131,teacher folder,room,"Two sheets: one angle drawn on one of them, and one for a tracing at the board.",no
 Paper circle,132,132,student desk,student,"A round coffee filter or paper plate, or a circle traced from a cup.",no
 One Degree at a Time,133,133,student folder,student,,no
 "Exit slip, day 133",133,133,student folder,student,"15 pages, two slips to a page. Handed back on day 134.",no
@@ -424,11 +424,10 @@ Sketch and Check,136,136,student folder,student,,no
 "Exit slip, day 136",136,136,student folder,student,"15 pages, two slips to a page. Handed back on day 137.",no
 "Name It, Draw It",137,137,student folder,student,,no
 "Exit slip, day 137",137,137,student folder,student,"15 pages, two slips to a page. Handed back on day 138.",no
-Paper protractor,134,134 135 136 137,student folder,student,Full size. Check one against a paper corner before class.,no
-Large protractor,134,134 135 136 137,classroom,room,Drawn on the board or a large sheet. Covered for every exit.,no
-Ten-degree circle,133,133,student desk,pair,A circle with a mark at every ten degrees.,no
+Paper protractor,134,134 135 136 137,student folder,student,"Printed on Paper Protractor, three to a page, 11 pages with spares. Print at 100 percent and test one as the opener says. Kept through day 148.",no
+Large protractor,134,134 135 136 137,classroom,room,"Drawn once on a large sheet, as the opener shows. Covered for every exit.",no
+Ten-degree circle,133,133,student folder,pair,"Printed on One Degree at a Time, side 2. A circle with a mark at every ten degrees.",no
 Boards,133,133 134 135 136 137,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
-Scrap paper,135,135 136 137,student desk,student,,no
 "Practice Key, Section 9.2",133,133 134 135 136 137,teacher folder,room,,no
 Parts and Wholes,138,138,student folder,student,,no
 "Exit slip, day 138",138,138,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 139. courses/math-grade-4/u09-3/exit-138.md",no
@@ -485,4 +484,14 @@ Unit 9 family note,128,128,sent home,student,,no
 Shape Folds,145,145 146 149,teacher folder,student,Saved part of the unit assessment. Full size.,yes 146
 "Angles and Turns, large print",148,148 149,teacher folder,student,For students who need large print.,yes 149
 Checking sheet for the sketch,146,146,teacher folder,room,"One sheet for the teacher, with rays at 122 and 126 degrees from the start ray.",no
-Colored pencil,149,149,supply box,student,For marking the short answers of the test.,no
+Colored pencil,146,146 147 148 149,supply box,student,For revising a part in a different color and for marking the short answers of the test.,no
+Repair and New Figures key,149,149,teacher folder,room,"1 copy, for the teacher only. courses/math-grade-4/u09-5/key-repair.md",no
+Day 149 board key,149,149,teacher folder,room,"Short answers with box numbers, for the teacher to write on the board. courses/math-grade-4/u09-5/key-board.md",no
+Scrap paper,133,133 134 135 136 137,student desk,student,Plain sheets. Three or four a student each day.,no
+Paper circle,133,133,classroom,room,The folded circle from day 132.,no
+Paper corner,135,135 136 137,student folder,student,"Folded on day 129. Used to test for a right angle, and on the exit of day 135.",no
+Straight edge,134,134 135 136 137,student desk,student,"A ruler, or the edge of a folded sheet. Stays out for the exits of days 134 to 137.",no
+Scissors,134,134,classroom,student,To cut out the paper protractor. Two students can share a pair.,no
+Thin paper,136,136,teacher desk,room,"One sheet with a ray and two marks, laid over the sketches on the day 136 slips.",no
+Section 9.2 family note,133,133,student folder,student,Sent home before day 133. courses/math-grade-4/u09-2/family.md,no
+Tape,134,134 135 136 137,teacher desk,room,To put the large protractor on the board.,no
