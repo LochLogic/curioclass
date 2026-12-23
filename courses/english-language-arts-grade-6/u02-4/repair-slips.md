@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 2.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Room set for day 46. Print six copies, single-sided, cut by number and share in twos. Key: 1, the king presents himself as someone who protects weaker people. 2, take out wonderful; he calls himself an exalted prince. 3, an old copy can mislead people, so a dated official copy helps. 4, crowded notices are hard to search through. 5, it praises him. 6, a prologue opens a work. 7, being called by gods gives him the right to rule in the eyes of a reader.
+teacher_note: Room set for day 46. Print six copies, single-sided, cut by number and share in twos. Key: 1, the king presents himself as someone who protects weaker people. 2, take out wonderful; he calls himself an exalted prince. 3, an old copy can mislead people, so a dated official copy helps. 4, the king wants readers to think that his kingdom is steady and will last. 5, it praises him. 6, a prologue opens a work. 7, being called by gods gives him the right to rule in the eyes of a reader.
 ---
 # Day 46 repair slips
 
@@ -20,9 +20,9 @@ The king writes, “Hammurabi, the exalted prince.” A reader's summary says, �
 
 Imani Cole tells of a draft rule that gave three days. The council had voted for five. A reader wrote, “The draft said three and the vote said five.” **Add** *so* and finish the thought.
 
-### 4. Find what really happens
+### 4. Say what the picture means
 
-Hugo Reyes writes that “the notices will become a thicket.” A reader wrote, “Bushes will grow on the board.” **Tell** what Reyes thinks will happen to people at the board.
+The king writes of a kingdom “whose foundations are laid so solidly as those of heaven and earth.” A reader wrote, “The builders dug very deep holes.” **Tell** what the king wants us to think about his kingdom.
 
 ### 5. Listen for praise or blame
 

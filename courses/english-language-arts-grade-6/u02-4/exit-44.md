@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 2.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Give out face down in the last half minute of reading time on day 44, for names and dates only. Turn over when the exit ticket begins. A student who was away on day 44 takes it on day 46, minutes 4 to 9, before any ticket comes back.
+teacher_note: Give out in the last half minute of reading time on day 44, for names and dates only. Answers begin once the opening and the feature are put away. A student who was away on day 44 takes it on day 46, minutes 4 to 9, with the opening put away and apart from the talk.
 ---
 # Day 44 exit ticket
 
