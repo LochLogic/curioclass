@@ -21,7 +21,7 @@ credit: ours
 
 **Day 24 (s01-X24v2).** Read The Same Job in Books on the Move again. What two things does each book carrier do?
 
-**Day 25 (s01-X25).** Invented for practice. Read: "The art club made two clay bowls and six clay cups today." Two labeled bars show 2 and 6, and a drawing shows both kinds. Ask: How many cups and bowls were made, and how many more cups than bowls?
+**Day 25 (s01-X25).** Invented for practice. Read: "The art club made two clay bowls and six clay cups today." Two labeled bars show 2 and 6, and a drawing shows both kinds. Ask: How many more cups than bowls were made? Show the two numbers you used.
 
 Bowls  ■ ■
 
