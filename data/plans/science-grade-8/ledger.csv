@@ -218,7 +218,7 @@ science-grade-8,u01-2,,term,newton: the unit for the size of a force,day 8,plann
 science-grade-8,u01-2,,term,net force: what is left when the forces on one object are put together,days 8 and 9,planned,yes
 science-grade-8,u01-2,,term,balanced forces leave motion as it was; unbalanced forces change it,day 9,planned,yes
 science-grade-8,u01-2,,term,Newton's third law: two objects push on each other with equal forces in opposite directions,day 10,planned,yes
-science-grade-8,u01-2,,term,reference frame: what a motion is measured against,day 9,planned,yes
+science-grade-8,u01-2,8,term,reference frame: what a motion is measured against,day 9; day 8,written,yes
 science-grade-8,u01-2,,term,touch receptor: responds to a push on the skin and sends messages to the brain,day 11; review of science-grade-6 u01-3 day 13,planned,no
 science-grade-8,u01-2,,routine,"fair test: keep the same, change one thing, watch one thing",day 8; review of science-grade-7 u05-3 day 109,planned,
 science-grade-8,u01-2,,investigation,"cart pulled with different forces and two masses, times over two stretches",days 8 and 9,planned,
@@ -268,3 +268,19 @@ science-grade-8,u01-1,5,model,first collision model revised with a boundary and 
 science-grade-8,u01-1,6,investigation,"three cart bumps, three tries each: still cart, loaded cart, rice bag",day 6; record used again on day 16,written,
 science-grade-8,u01-1,6,term,"no change seen: your eyes found nothing, which is not the same as no change",day 6,written,no
 science-grade-8,u01-1,6,case,"X1 to X6 exits: metal bottle and path, baskets on wheels, flowerpots, suitcase and curb, curling stone and foam, soft wheel and rubber block","invented for practice, days 1 to 6; exits only",written,
+science-grade-8,u01-2,7,term,micrometer: one thousandth of a millimeter,day 7,written,yes
+science-grade-8,u01-2,7,term,deform: to change shape,review of science-grade-6 u04-3 day 102,written,no
+science-grade-8,u01-2,7,case,hard block pressed 2 micrometers and let go; ruler on two books; thumb in clay,"record invented for practice, day 7",written,
+science-grade-8,u01-2,8,term,newton: the unit of force,day 8,written,yes
+science-grade-8,u01-2,8,term,net force: what is left when pushes both ways are put together,day 8,written,yes
+science-grade-8,u01-2,8,term,fair test: change one thing and keep the rest the same,review of science-grade-7 u05-3 day 109,written,no
+science-grade-8,u01-2,8,investigation,"tool trial: kitchen scale, stopwatch over 0.50 meter, force scale at a steady 0.30 newton",day 8,written,
+science-grade-8,u01-2,9,term,"balanced forces: two equal and opposite forces on one object, net force 0, motion stays the same",day 9,written,yes
+science-grade-8,u01-2,9,investigation,"leveled ramp: no pull, then 0.30 newton for one second with one bag and with two",day 9; times over 0.50 meter,written,
+science-grade-8,u01-2,10,term,Newton's third law: two touching objects push each other with equal and opposite forces,day 10,written,yes
+science-grade-8,u01-2,10,investigation,"two linked force scales, then loaded and empty cart bumps",day 10,written,
+science-grade-8,u01-2,10,model,"force record of two carts at 0 to 40 milliseconds, with one arrow on each cart, 1 centimeter per newton","invented for practice, day 10; used again on day 11",written,
+science-grade-8,u01-2,11,term,touch receptor: a sensor in the skin that responds to being pressed,review of science-grade-6 u01-3 day 13,written,no
+science-grade-8,u01-2,11,model,"touch in four boxes: skin, receptors, messages, brain",day 11,written,
+science-grade-8,u01-2,11,model,"collision model with two carts apart, one arrow each and a shape change on each",day 11; partners use it on day 12,written,
+science-grade-8,u01-2,11,case,"X7 to X11 exits: hand cart and steel door, raft, gliding disk, bins on wheels, crate and padded gate, swimmer and pool wall","invented for practice, days 7 to 11; exits only",written,
