@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:computer-science-grade-1:1,docs/courses/computer-science-grade-1/s01.md,fa31cac0db62221c,2026-12-22,docs/reviews/computer-science-grade-1/stamp-read-delta-unit-computer-science-grade-1-1.md,Claude final read (Opus 5.6),pass,delta,docs/courses/computer-science-grade-1/s01.md@03f4a79e34aa18dc,ss:computer-science-grade-1=docs/courses/computer-science-grade-1/scope-and-sequence.md@cd2dace9e2a7983d; data/plans/computer-science-grade-1/days.csv@949bdc651044433f,,final
