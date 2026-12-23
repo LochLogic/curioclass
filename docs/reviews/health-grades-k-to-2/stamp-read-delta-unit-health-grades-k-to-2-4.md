@@ -2,35 +2,39 @@ STATUS: PASS
 Line: delta unit:health-grades-k-to-2:4
 RIPPLE: none
 
-The unit now records each helper, sign and safety moment by part, uses the three marking words, and gives the day 23 wrong answer as covering the vape with a toy. That matches the pictures, the key and the rows. The unit 3 handoff is now called planned, not done.
+Fran's booster question and Sol's caregiver agree with the lower copies.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/health-grades-k-to-2/s04.md:39 | SOFT | The retrieval row still uses the old word "Partial". | Shown with help |
+| docs/courses/health-grades-k-to-2/s04.md:57 | SOFT | The prompts at :57, :59 and :61 use older wording than the section stems. Same task, same key | Copy the section stems |
+| docs/courses/health-grades-k-to-2/s04.md:71 | SOFT | Goal map at :71 and :72 words two exits in an older way | Copy the exit wording |
 
-Counts: FIRM 0, SOFT 1.
+## Counts
 
-For the layer above: Nothing.
+FIRM 0, SOFT 2.
 
-For the lower layers: Nothing.
+## For the layer above
 
-Checked:
+None.
 
-- Files on disk against the packet: 5 of 5 changed lines found in the files as the packet gives them.
-- Day 24: 2 + 7 + 1 + 11 + 4 + 5 = 30. Scan 30 x 8 s = 4 minutes. Marking 30 x 45 s = about 23 minutes.
-- Two links show the helper step, one is shown with help, none is not yet seen: s04.md:52, u04-1.md:172, key-guide.md:12 and d024.md agree.
-- Error D on day 23 agrees at s04.md:73, u04-1.md:35, key-prompts.md:42, items.csv:194 and wrongs.csv:108. Carrying the finds is still error D in item 4.
-- Day list equals days.csv.
+## For the lower layers
 
-| Item | (1) Taught before it is asked | (2) Not copyable: what is in view at the exit |
+None.
+
+## Checked
+
+s04.md read against key-fair.md:38, :52 and key-guide.md:24, :56.
+
+| Exit question | 1. Taught | 2. Not copyable, place looked |
 |---|---|---|
-| E23 (miss only) | u04-1.md:156 to 158, leave it and tell | Cards down before day 23 practice, u04-1.md:94 |
+| E5 (Sol) | d023.md:35 | covers in d024-covers.md |
+| E8 (Fran) | d022.md:31 (booster with a belt) | covers in d024-covers.md |
 
-Health and safety lines whose words changed:
+Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
 
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| s04.md:73 (what counts as wrong) | Carrying it to the adult because it looks lost | Covering it with a toy to hide it. Both are handling the find. The right answer, leave it and tell, did not change. | kept |
+## Late leans
+
+None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:health-grades-k-to-2:4": {"docs/courses/health-grades-k-to-2/s04.md": "6e4e1a4e1be8b776"}} -->

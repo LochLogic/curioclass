@@ -2,32 +2,42 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:32
 RIPPLE: none
 
-The page drops "Both are thirsty" and "Two thirsty friends". The question asks what keeps both well, so nothing needed is lost.
+Every scene states only the situation. Two blanks ask for both steps when Kai is sick. The printed panels match the lines.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/health-grades-k-to-2/u06-1/d032.md:26 | SOFT | The teacher page counts 453 words. DEFAULTS.md:5 says 450. The change made it shorter, and the check-day limit in scripts/lesson.py is 500, so nothing fails. | Trim three words, for example "Everyone retries with feedback for one minute" to "Everyone retries for one minute". |
+| courses/health-grades-k-to-2/u06-1/d032.md | SOFT | Teacher prose is 453 words. The page is a few words over the course default of 450 (DEFAULTS.md:5) and well under the script cap. | Trim three words if the page is opened again |
 
-**Counts.** FIRM 0, SOFT 1.
+## Counts
 
-**For the layer above.** DEFAULTS.md:5 says 450 for every day and scripts/lesson.py allows 500 on a check day. One of them should say so.
+FIRM 0, SOFT 1.
 
-**For the lower layers.** none.
+## For the layer above
 
-**Checked**
+Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
 
-Page caps: frame.md gives no number (its lines 98 to 112 only say children read nothing alone beyond a pictured word card), so the numbers used are DEFAULTS.md:5 and :7, 450 teacher words and 60 student words, counted with scripts/lesson.py (At home block apart). Teacher 453, student 14. Minutes 3+4+7+4+4+3+5=30. Item 6 is three responses x 45 s = 2.25 min inside 4.
+## For the lower layers
 
-Health and safety lines whose words changed:
+None.
 
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| d032.md:61, cup and sun | Two friends stop for a drink at the sunny kite field. Both are thirsty. They have one cup. | Two friends stop for a drink at the sunny kite field. They have one cup. | Kept. |
-| d032.md:85 | Two thirsty friends, one cup, sunny field. | Two friends, one cup, sunny field. | Kept. |
+## Checked
 
-| Question | Taught before it is asked (file:line) | Places looked at the exit, and result |
+Minutes 3+4+7+4+4+3+5=30. Germs 3+2+2=7. Protections 90+75+75 seconds = 4. Friends 3 x 45 seconds inside 4. Marking 30 x 2 = 60.
+
+| Exit question | 1. Taught | 2. Not copyable, place looked |
 |---|---|---|
-| 6, one cup | u06-1/d029.md:37, 43, 53; d030.md:41 | d032.md Side 1 (two goal lines only), folded panels opened one at a time, symbol sets (unordered, refreshed each time), practice cues removed at d032.md:22, day 31 feedback held until collection. None gives the answer. |
+| E1, E2 | d029.md:37 to :39 | practice cues removed d032.md:22 |
+| E3 | d029.md:43; d030.md:47 | d032.md:22 |
+| E4 | d030.md:41 | d032.md:22 |
+| E4b | d030.md:53 | d032.md:22, folds closed :30 |
+| E5a to E5c | d031.md:41 | d032.md:22 |
+| E6 | d029.md:43; d031.md:41 | d032.md:22 |
+
+Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
+
+## Late leans
+
+None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:health-grades-k-to-2:32": {"courses/health-grades-k-to-2/u06-1/d032.md": "4dabc613c5ff5bf3"}} -->

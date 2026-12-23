@@ -2,37 +2,39 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:52
 RIPPLE: none
 
-Only the retry for error D changed, in class and At home. It now asks what the adult could do, without saying "help", after the papers are in. The three check items are untouched.
+The three check stems ask what to do and why, and no line tells the answer. The error D cue shows Listen, Book and Bag, and a child's own idea of getting help still counts.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No finding. | None. |
+| courses/health-grades-k-to-2/u10-1/d052.md | SOFT | Teacher prose is 486 words, over the course default of 450 and under the 500 cap for a check day. It was already 486 before this change | Trim when the page is next opened |
 
-Counts: FIRM 0, SOFT 0.
+## Counts
 
-For the layer above: Nothing.
+FIRM 0, SOFT 1.
 
-For the lower layers: Nothing.
+## For the layer above
 
-Checked:
+Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
 
-- Files on disk against the packet: 3 of 3 changed lines found in the files as the packet gives them.
-- 5 + 12 + 8 + 5 = 30. Warm-up 0.5 + 1 + 0.5 + 3. Items 3 + 5 + 4. Marking 1 + 1 + 6. Response 1 + 1.5 + 1 + 1.5.
-- Teacher prose 486 (assessment cap 500), home 170 (cap 170), before class 27, student 31.
-- d052.md:54 to 56 agrees with u10-1.md:87, retry.md:8 and handbacks.csv:238.
+## For the lower layers
 
-| Item | (1) Taught before it is asked | (2) Not copyable: what is in view at the exit |
+None.
+
+## Checked
+
+Minutes 5+12+8+5=30. Check 3+5+4=12. Scan 30 x 4 seconds = 2, bank 30 x 12 seconds = 6. Marking 30 x 40 seconds = 20.
+
+| Exit question | 1. Taught | 2. Not copyable, place looked |
 |---|---|---|
-| 1 | d051.md:45 | Scripts and slips enclosed d052.md:36. Four even portraits. |
-| 2 | d051.md:39, 47, 59 to 61 | Same. The scene tells what happened, not what Lee says or whether to tell. |
-| 3 | d051.md:43 to 45 | Same. retry.md is sealed until collection. |
+| E1 (Ren) | d051.md:45; d052.md:30 | scripts put away d052.md:36 |
+| E2 (Lee) | d051.md:39, :47 | d052.md:36, Secret scrap covered :43 |
+| E3 (Sol) | d051.md:43, :45 | d052.md:36, retry.md sealed |
 
-Health and safety lines whose words changed:
+Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
 
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| d052.md:54 and 56 | contrast Listen with Bag / each points to how the leader could help | show Kay listening / each points to what the leader could do | kept |
-| d052.md:70 | Show how each adult could help. | Show what each adult could do. | kept |
+## Late leans
+
+None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:health-grades-k-to-2:52": {"courses/health-grades-k-to-2/u10-1/d052.md": "e681e38e402ace6a"}} -->

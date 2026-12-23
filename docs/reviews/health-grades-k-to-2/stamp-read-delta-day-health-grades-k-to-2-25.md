@@ -2,32 +2,37 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:25
 RIPPLE: none
 
-Two small changes, both sound. The page clears everything before the exit, and the question about the hug still has one answer, Jo.
+Dev pulls away, and the line says it did not hurt. The feeling is not named. Telling without hurt and never at fault are both taught before the exit.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/health-grades-k-to-2/u05-1/d025.md:41 | SOFT | Jo's script is modeled here without the name "telling line", which the day 26 check then uses in its prompt. | Say “This is Jo's telling line” before reading the script, if the teacher word cap allows (the page is at 449 of 450), or do it on day 26. |
+| none | | No fault found | |
 
-**Counts.** FIRM 0, SOFT 1.
+## Counts
 
-**For the layer above.** none.
+FIRM 0, SOFT 0.
 
-**For the lower layers.** none.
+## For the layer above
 
-**Checked**
+Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
 
-Page caps: frame.md gives no number (its lines 98 to 112 only say children read nothing alone beyond a pictured word card), so the numbers used are DEFAULTS.md:5 and :7, 450 teacher words and 60 student words, counted with scripts/lesson.py (At home block apart). Teacher 449, student 13. Minutes 2+5+3+8+5+7=30. Six 45 s echoes = 4.5 min inside the 8. Exit question E25 and its row (items.csv:216) agree with the plan.
+## For the lower layers
 
-Health and safety lines whose words changed:
+None.
 
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| d025.md:57 | Clear aids. | Clear everything. | Kept. Stronger clearing before the exit. |
-| d025.md:74 | Who decides if Jo wants a hug? | Who gets to decide about the hug? | Kept. Expected answer is still Jo. |
+## Checked
 
-| Question | Taught before it is asked (file:line) | Places looked at the exit, and result |
+Minutes 2+5+3+8+5+7=30. Partners 1+1.5+4.5+1=8. Exit 1+3+1+2=7. Marking 30 x 20 seconds = 10. Teacher prose 449 words, home 169 words of 170.
+
+| Exit question | 1. Taught | 2. Not copyable, place looked |
 |---|---|---|
-| E25, Dev | u05-1/d025.md:37, 39, 41, 47 | Side 1 heading (line 98) says a child can tell if a touch feels wrong, and line 57 clears it. cloud.md has pictures only. Clear. |
+| X25 | d025.md:37 to :41 | everything cleared d025.md:57, cloud.md shows mixed symbols |
+
+Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
+
+## Late leans
+
+None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:health-grades-k-to-2:25": {"courses/health-grades-k-to-2/u05-1/d025.md": "5b42caced71ee413"}} -->
