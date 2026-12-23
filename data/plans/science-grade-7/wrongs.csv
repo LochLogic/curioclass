@@ -608,7 +608,7 @@ s05-P99-2,The soil.,,,,Not the meaning of dry mass.
 s05-P99-3,A photo of one thin orangutan and a story about palms.,,,E,One sighting taken as a test.
 s05-P99-3,The mass of the orangutans.,,,A,Body size read as population size.
 s05-P99-4,Count the palms twice.,,,,Says nothing about where orangutans went.
-s05-P99-5,I would choose the one that sounds right.,,,,No result named.
+s05-P99-5,The counts would be the same either way.,,,,Names no result that counts for or against.
 s05-P99-6,"Nothing. The palms came, so it was the palms.",,,E,No rival considered.
 s05-X99,Weigh the deer near the highway.,,,A,Individual size read as population size.
 s05-X99,A photo of a deer by the road.,,,E,One association taken as a test.
@@ -638,9 +638,127 @@ s05-P101-7,"Plan B, because the oil is far from here.",,,,Moving read as protect
 s05-P101-8,"Clearing, then fewer orangutans.",,,C,No physical step or link shown.
 s05-P101-9,"Either one, just protect it better.",,,I,No reason that could be checked.
 s05-P101-10,I know it is true.,,,,No record.
-s05-P101-11,Make the forest better.,,,I,A goal with nothing that can be measured.
+s05-P101-11,Make the forest better.,,,I,A goal with no action.
 s05-P101-12,Nothing. It will surely work.,,,,Claims more than the record shows.
 s05-P101-E1,"The small one, because it is closer to the village.",,,,Reason unrelated to what the animals need.
 s05-P101-E2,Nothing else happens. It is a small patch.,,,,Stops at the cleared patch.
 s05-X101,(a) Fish ate the insects. (b) Plant the hillside again.,,,C,Drops the physical change.
-s05-X101,(a) The soil fills their spaces. (b) Make the stream better.,,,I,A goal with nothing that can be measured.
+s05-X101,(a) The soil fills their spaces. (b) Make the stream better.,,,I,A goal with no action.
+s05-P108-1,Help the orangutans more.,,,I,A goal with nothing that can be measured.
+s05-P108-2,5 °C for each gram.,,,,"Divides 10 by 2, one number from each test. No unit 5 letter."
+s05-P108-3,"C 0.7, D 0.4, E 1, F 2.",,,,Divides the area by the count. No unit 5 letter.
+s05-P108-4,"Lowest 6, highest 40.",,,,Reads the raw counts. No unit 5 letter.
+s05-P108-5,"25, 20 and 30.",,,,Copies the counts. No unit 5 letter.
+s05-P108-6,"Thirty is the most, so it is full.",,,,Reads the highest count as a fixed limit. No unit 5 letter.
+s05-P108-7,Fruit trees make the orangutans bigger.,,,A,Reads a count as the size of an animal.
+s05-P108-8,Nothing. The table proves it is the fruit.,,,E,"Two things that go together, read as proof of a cause."
+s05-X108,(a) A's rabbits must be smaller to fit.,,,A,Body size in place of the area.
+s05-X108,"(b) B has more land, so its rabbits will keep increasing.",,,B,Land read as growth without end.
+s05-X108,"(b) Meadow B, because 150 is more.",,,,Compares the raw counts. No unit 5 letter.
+s05-P109-1,"Valley 2, because 9 is more than 8.",,,,Compares the raw counts. No unit 5 letter.
+s05-P109-2,They were exactly the same.,,,,Takes the model for the real thing. No unit 5 letter.
+s05-P109-3,The number of clips.,,,,Names the one thing that is changed. No unit 5 letter.
+s05-P109-4,"12 clips: 6 starters alive, 0 young, 6 in all, 0 clips left.",,,,"Shares two clips to everyone first, which breaks the feeding rule. No unit 5 letter."
+s05-P109-5,The number of counters at the start.,,,,"Reads a result, or a broken rule, as the change. No unit 5 letter."
+s05-P109-6,The counters got bigger with more food.,,,A,Size in place of the count.
+s05-P109-7,"Pair 1, because it ate too much.",,,,Misreads the feeding order. No unit 5 letter.
+s05-P109-8,Counters need food.,,,,Names something the model does show. No unit 5 letter.
+s05-X109,"Box 2 will have bigger beetles, but the same number.",,,A,Body size in place of the count.
+s05-X109,"Box 2, and it will keep increasing forever.",,,B,Food read as growth without end.
+s05-P110-1,2 milligrams.,,,A,The size of one animal in place of the count.
+s05-P110-2,The cells make new atoms.,,,,The unit 3 error of making atoms. No unit 5 letter.
+s05-P110-3,There will be more clips.,,,,"Changes the food, which stays the same. No unit 5 letter."
+s05-P110-4,"12 clips: 2 starters alive, 1 young, 3 in all.",,,,A miscount. No unit 5 letter.
+s05-P110-5,Nothing stayed the same.,,,,"Looks at which pair lived, not at the counts. No unit 5 letter."
+s05-P110-6,There were more caterpillars with more leaves.,,,A,A mass record read as a count.
+s05-P110-7,(3) P,,,A,The mass of one animal read as a population.
+s05-P110-8,"No, because the plants are smaller.",,,A,Body size in place of the count.
+s05-P110-9,One trial is enough to prove it.,,,E,One result taken as proof.
+s05-X110,"Population change, because the goats got heavier.",,,A,Mass in place of the count.
+s05-P111-1,Individual growth.,,,A,A change in count read as growth.
+s05-P111-2,It needed more light.,,,,Names an input that was plentiful. No unit 5 letter.
+s05-P111-3,It will go up forever.,,,B,Food read as growth without end.
+s05-P111-4,"6 starters alive, 6 young, 12 in all.",,,B,Gives a pair a second young for extra food.
+s05-P111-5,Water for 9: 12 in all.,,,B,Counts only the food and leaves out the water limit.
+s05-P111-6,More clips gave more counters.,,,B,Expects more food always to give more.
+s05-P111-7,The extra food was bad.,,,,Invents a cause the rule does not have. No unit 5 letter.
+s05-P111-8,They ran out of food.,,,,Names the thing that was left over. No unit 5 letter.
+s05-P111-9,Nothing else matters.,,,B,Sees no other limit.
+s05-X111,The mice grew bigger instead.,,,A,Body size in place of the count.
+s05-X111,"Extra food should make it rise forever, so the count is wrong.",,,B,Food read as growth without end.
+s05-P112-1,Water.,,,,Names the resource that is plentiful. No unit 5 letter.
+s05-P112-2,"A title, a picture and an ending.",,,,Names parts of a report. No unit 5 letter.
+s05-P112-3,"The third point is at 12, so the line keeps rising.",,,B,Draws a rise that the record does not show.
+s05-P112-4,More food made each counter bigger.,,,A,Size in place of the count.
+s05-P112-5,More food made more caterpillars.,,,A,A mass record read as a count.
+s05-P112-6,"Food, then bigger animals, then population.",,,A,Goes through size and not through the count.
+s05-P112-7,"It stays the same, because food only changes their size.",,,A,Food tied to size and not to the count.
+s05-X112,(a) More food always makes a population grow without end.,,,B,Food read as growth without end.
+s05-X112,(a) The hares on P got fatter.,,,A,Body size in place of the count.
+s05-M1,"(c) The grazers got bigger, so the population got bigger.",,,A,Size of one animal in place of the count.
+s05-M1,(c) With more and more food the population will grow forever.,,,B,Food read as growth without end.
+s05-M2,"(a) The plants died, so the insects died. The water had nothing to do with it.",,,C,Leaves out the nonliving change.
+s05-M2,(c) Two plots are too few to matter.,,,D,A small change read as a small effect.
+s05-M2,"(d) The student is right, because it was measured at the same time.",,,E,Two things in one record read as cause.
+s05-P102-1,"Make the pond much, much cleaner.",,,I,Still nothing to measure.
+s05-P102-2,The crushing made the oil.,,,,Unit 4 work on processing. No unit 5 letter.
+s05-P102-3,"Fewer fields, because the crop makes less.",,,,Reverses the comparison.
+s05-P102-4,Oil palm 36. Sunflower 7.2. Soybean 6.,,,,Multiplies 12 by the yield.
+s05-P102-5,3.6 fields.,,,,Multiplies 12 by 0.3.
+s05-P102-6,Oil palm: 2.7 tonnes. Soybean: 16 tonnes.,,,,Divides the fields by the yield.
+s05-P102-7,"It tells you everything, because it shows which crop is best.",,,K,Lets yield alone decide.
+s05-P102-8,Nothing. The most oil wins.,,,K,Lets yield alone decide.
+s05-X102,"It is only one switch, so the effect is small.",,,D,Judges the size of the effect by the size of the change.
+s05-X102,"It will not. Crop B makes sweetener too, and that is all that counts.",,,K,Lets the product alone decide.
+s05-P103-1,"Only 2 fields, so it hardly matters.",,,D,Counts one small change and stops.
+s05-P103-2,"It keeps making food, because it has plenty of light.",,,B,Reads one plentiful resource as enough.
+s05-P103-3,"Very well, because it is hot.",,,B,One condition read as enough.
+s05-P103-4,/ only in row 3.,,,,Reads the range as the hottest row only.
+s05-P103-5,"E1, A3, B3, C3, E3, F3, A4, C4 and F4.",,,B,"Counts E1, which has rain but is too cold, and F3, which has no rain reading."
+s05-P103-6,All of them.,,,,Does not check F4.
+s05-P103-7,Oil palms like to be near the forest.,,,,No condition named.
+s05-P103-8,"Nothing is wrong. It is warm, so oil palm will grow well.",,,B,One condition read as enough.
+s05-P103-9,No question. Both marks mean that it is fine.,,,K,Lets growing well decide everything.
+s05-X103,"Place 3, because it has the most rain.",,,B,One resource read as enough.
+s05-X103,"Place 1, because it is warm.",,,B,One condition read as enough.
+s05-P104-1,"Yes, because it is warm enough.",,,B,One condition read as enough.
+s05-P104-2,Nothing. The label says so.,,,,Unit 4 work on sources. No unit 5 letter.
+s05-P104-3,"Worker: underlines nothing, because a worker has no say.",,,L,A judgment put in place of what the account says.
+s05-P104-4,Farmer: needs to stop farming.,,,L,"A judgment, not a need in the account."
+s05-P104-5,They all need more oil palm.,,,K,Puts the crop in place of a need.
+s05-P104-6,Yes. Farmers who grow oil palm are bad.,,,L,A judgment read as evidence.
+s05-P104-7,Does the worker own the land?,,,,The account already answers it.
+s05-X104,(a),,,K,Lets one output decide.
+s05-X104,(b),,,B,Reads one resource as growth without limit.
+s05-X104,(d),,,L,A choice that the account does not make.
+s05-P105-1,1,,,K,Lets one output decide.
+s05-P105-1,3,,,L,A choice that the account does not make.
+s05-P105-2,Nothing did. The leaves just disappeared.,,,,Unit 4 work on decomposers. No unit 5 letter.
+s05-P105-3,The number of beetles.,,,,That is what is compared.
+s05-P105-4,"1, 3, 4 and 6",,,,Keeps the two records that do not match.
+s05-P105-5,"They found fewer beetles, so they must be wrong.",,,,"Drops a record for its result, not for how it was made."
+s05-P105-6,"North: beetles 50, then 4.",,,,Uses record 3.
+s05-P105-7,"Count only the shaded plots, because snails like shade.",,,E,Drops the comparison.
+s05-P105-8,"(a) Nothing. The shade was lost, so that was the cause. (b) None.",,,E,No other cause considered.
+s05-X105,"(a) They are different places, so count only the garden. (b) Do not reach in.",,,E,Drops the comparison.
+s05-X105,(a) Count for 10 minutes in both. (b) Reach in quickly.,,,,Keeps the risk. No unit 5 letter.
+s05-P106-1,Dig only by the pond.,,,E,Drops the comparison.
+s05-P106-2,"The flat one, because food slides along it faster.",,,,Unit 3 work on the lining. No unit 5 letter.
+s05-P106-3,"Fell by 3. About 7 percent, from 3 out of 45.",,,,"Compares with the end, not the start."
+s05-P106-4,It could not. Six plots is too few to matter.,,,D,Judges the effect by the size of the change.
+s05-P106-5,"Yes. The leaves were raked that year, so that was the cause.",,,E,Two things that happen together taken as proof.
+s05-P106-6,Nothing. The logs are proved to be the cause.,,,E,One record taken as proof.
+s05-P106-7,"No arrow, because the oil palms already explain it.",,,E,No other cause considered.
+s05-P106-8,A record that agrees with it.,,,,Could not count against the arrow.
+s05-X106,"Only an arrow from the dock, because 10 cm is too small to matter.",,,D,Judges the effect by the size of the change.
+s05-X106,"Only an arrow from the dock, because it opened that year.",,,E,Two things that happen together taken as proof.
+s05-P107-1,"Yes, because 5 cm is tiny.",,,D,Judges the effect by the size of the change.
+s05-P107-2,1,,,I,Takes the measure of success as the limit.
+s05-P107-3,Whether they are happy enough.,,,I,Nothing to measure.
+s05-P107-4,Forest animals: make life better for them.,,,I,No number or measure.
+s05-P107-5,Everyone should stop buying palm oil.,,,L,Gives a judgment and a solution in place of the problem.
+s05-P107-6,(1) criterion (2) constraint (3) criterion,,,I,Accepts a goal with nothing to measure.
+s05-P107-7,"Nobody. It is good for nature, so it is good for everyone.",,,L,Puts a value in place of an effect on people.
+s05-X107,(a) Make it good for butterflies. (b) The budget.,,,I,No number or measure.
+s05-X107,(a) At least two games a week. (b) Butterflies matter more than sport.,,,L,A value in place of a limit.
+s05-P109-1,"West Valley, because it has more land.",,,,Compares only the areas. No unit 5 letter.

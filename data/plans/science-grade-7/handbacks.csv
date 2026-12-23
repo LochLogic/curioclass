@@ -174,3 +174,16 @@ from_day,to_day,what,where,minutes,error,note
 99,100,s05-X99,Warm-up,2,A,A good record is read aloud.
 100,101,s05-X100,Warm-up,2,C,A good explanation is read aloud.
 101,102,s05-X101,Warm-up,5,I,"A good answer is read aloud, and a goal gets a measure."
+108,109,s05-X108,Warm-up,2,A,A right answer is read aloud with its two divisions.
+109,110,s05-X109,Warm-up,2,A,A right prediction is read aloud.
+110,111,s05-X110,Warm-up,2,A,A right answer is read aloud with both numbers.
+111,112,s05-X111,Warm-up,2,B,A right explanation is read aloud.
+112,114,s05-X112,Warm-up,2,B,Held over the day 113 check. A right sentence is read aloud.
+113,114,s05-M1,Groups,10,A,Fix the starred part and add the numbers that support it. Everyone hears a right answer.
+113,114,s05-M2,Groups,10,D,Fix the starred part and add the numbers that support it. Everyone hears a right answer.
+102,103,s05-X102,Warm-up,2,D,A right answer is read aloud.
+103,104,s05-X103,Warm-up,2,B,A right answer is read aloud.
+104,105,s05-X104,Warm-up,2,K,"The right letter is read aloud, with the words that show it."
+105,106,s05-X105,Warm-up,2,E,A right answer to each part is read aloud.
+106,107,s05-X106,Warm-up,2,D,A right model is drawn on the board.
+107,108,s05-X107,Warm-up,2,I,A right answer to each part is read aloud.

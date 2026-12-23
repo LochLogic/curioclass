@@ -13,13 +13,13 @@ Day 97 reads two maps of one rainforest area and a count of orangutans, all inve
 
 ## What the evidence shows
 
-A population is how many of one kind live in one area. It is a count, not the size of one animal. Two records that change together raise a question, and they do not yet show a cause. People use land for many reasons, and the class studies what the records show without blaming anyone. Surveys in Borneo have found orangutans in small patches of forest inside oil palm farms, and the researchers say the animals still need natural forest.
+On day 100 the penguin and the killdeer are real, and the other animals are invented. A population is how many of one kind live in one area. It is a count, not the size of one animal. Two records that change together raise a question, and they do not yet show a cause. People use land for many reasons, and the class studies what the records show without blaming anyone. Surveys in Borneo have found orangutans in small patches of forest inside oil palm farms, and the researchers say the animals still need natural forest.
 
 The model on the wall grows over the unit. A question mark on an arrow means that no record has checked it yet.
 
 ## Errors to watch
 
-A says that the size of one animal is the size of a population. B says that one resource lets a population grow forever. C says that only living things matter. E says that two things that happen together prove a cause. I gives a goal that cannot be measured. L puts a judgment about people in place of a link or a question.
+Error A says that the size of one animal is the size of a population. Error B says that one resource lets a population grow forever. Error C says that only living things matter. Error E says that two things that happen together prove a cause. Error I gives a goal that cannot be measured. Error L puts a judgment about people in place of a link or a question.
 
 ## Supplies and safety
 
