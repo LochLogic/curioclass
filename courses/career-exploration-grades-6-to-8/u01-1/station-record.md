@@ -1,6 +1,6 @@
 ---
 piece: blank
-teacher_note: Private teacher copy. M means meets and N means not yet after retry. Entry includes pay, source and year. Watch each partner's sort on the screen before the next sort begins, and keep both rows together. Initials never count; mark an unseen operation pending. Note each privacy step. Use the last column for access only. Mark paper operation begun or unresolved work pending. Arrange an observed turn at the Pathways device check.
+teacher_note: Private teacher copy. M means meets and N means not yet after retry. Entry includes pay, source and year. Watch each partner's sort on the screen before the next sort begins, and keep both rows together. Initials never count; mark an unseen operation pending. Note each privacy step, a personal detail kept out and why. A copied card line is N. Use the last column for access only. Mark paper operation begun or unresolved work pending. Arrange an observed turn at the Pathways device check.
 course: career-exploration-grades-6-to-8
 unit: 1.1
 stretch: 1
