@@ -2,26 +2,23 @@ STATUS: PASS
 Line: delta day:english-language-arts-grade-6:33
 RIPPLE: none
 
-Minutes 6 to 15 now finish the unit 1 marking. The materials and leans_on lines list what that needs, and two extras were cut. It agrees with days 31 and 32 and section 1.8.
+The day now gives the leftover day 31 marking a place in the quiet reading, names the record and leaves it needs, and tightens four lines. The parent changed the second exit question to ask what both words mean. All of it runs and agrees.
 
 | Where (file:line) | FIRM or SOFT | Finding | Fix |
 |---|---|---|---|
-| d033.md:12 | SOFT | "numbered answer leaves still to mark" could be read as only the unmarked leaves. The new answers from day 32 are on the back of the numbered leaves. | "day 31 leaves still to mark, day 32 numbered leaves with the new answers" |
+| none | | | |
 
-Counts: 0 FIRM, 1 SOFT.
-
-For the layer above: none
-
-For the lower layers: none. Section 2.1, a layer above this day, does not mention the marking in minutes 6 to 15. Section 1.8 does, so nothing contradicts.
-
+Counts: 0 FIRM, 0 SOFT.
+For the layer above: section 2.1's Day 33 paragraph does not mention the leftover marking in minutes 6 to 15; section 1.8 (line 176) and day 32 do. No contradiction.
+For the lower layers: none
 Checked:
-- Thirty new answers at 15 seconds take 7 and a half minutes, which leaves about two for the last leaves.
-- The group gets minutes 1 to 5 and the hands come at minute 16, so the teacher is in one place at a time.
-- The day totals 50 minutes: 5, 10, 8, 17, 5 and 5.
-- A student who still owes the day 32 exit writes it before seeing the hints on Side 1.
-- Every file in leans_on exists and every item id is in items.csv.
-
-Fixed and re-checked: none (read only).
+- Marking: 30 new answers at 15 seconds is 7.5 minutes, plus three or four leaves at 40 seconds, about 10 minutes. It starts after the five-minute group and ends before the minute 16 hands.
+- Day 32 (line 121) hands over the same work, minutes and times. Its leaves are collected by the teacher, so they are at hand.
+- Period: 5 + 10 + 8 + 17 + 5 + 5 = 50.
+- Both added leans_on files exist.
+- X33b: page, plan and items.csv use the same words and ask for both key scores. The student page, packet and dictionaries, which explain both words, are put away before the exit.
+- The Tomorrow scoring agrees with both keys and wrongs.csv.
+Fixed and re-checked: none, no file edited.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-arts-grade-6:33": {"courses/english-language-arts-grade-6/u02-1/d033.md": "775b0d1ee085c609"}} -->
+<!-- read-hashes {"day:english-language-arts-grade-6:33": {"courses/english-language-arts-grade-6/u02-1/d033.md": "888bfe3940765723"}} -->
