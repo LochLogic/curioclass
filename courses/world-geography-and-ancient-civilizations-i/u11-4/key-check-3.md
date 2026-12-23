@@ -16,7 +16,7 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 | Time, day 159 | B, A, F, D, G |
 | Explanation, day 160 | X, AR, R |
 
-**Part 5 of the Unit 11 test.** Its letters are in the Unit 11 record. A student with no letter from the first three groups can use one of them. For U, use AL. For F, use AM. For G or T, use O.
+**Part 5 of the Unit 11 test.** Its letters are in the Unit 11 record. A student with no letter from the first three groups can use one of them. For U, use AL. For F, use AH. For G or T, use O.
 
 ## Day 157
 
@@ -52,7 +52,7 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-E158-6** For example, by about 400 BCE, Nabataeans were trading along desert roads. Petra grew because main roads met there. Channels and tanks caught the little rain, so many people could live in the city. In time, ships carried goods faster and for less money, so fewer traders may have used the roads. Look for the right order, a date, two details and at least one reason. Score 1 if one of these is missing. (X)
 
-**sC-E158-7** For example, my part about water is strong. The channels and tanks were cut into rock, so people can still study them. Accept a date, a number or a fact from the card, with a reason that it helps. Score 1 for evidence with no reason. (AR)
+**sC-E158-7** For example, my part about water is strong. The channels were cut into rock, so people can still study them. Accept a date, a number or a fact from the card, with a reason that it helps. Score 1 for evidence with no reason. (AR)
 
 **sC-E158-8** For example, all my facts come from one card, and it was written in our time. A letter from a trader in Petra could help. Accept that the card gives no date for the change to ships, with a source that fits. Score 1 for a weakness with no source. (AR)
 
@@ -70,7 +70,7 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-X159** People in Cole made cloth. The trader wrote that Cole sold cloth, and the diggers found 60 weaving weights. Score 1 for a detail from only one source. (AM)
 
-**sC-X159b** No. The map shows that big towns and rivers go together. Something else, such as good soil or a road, could also help a town grow. Score 1 for “no” with no reason. (AQ)
+**sC-X159b** No. The map shows that small farms and windy hills go together. Something else, such as poor soil or no road, could also keep a farm small. Score 1 for “no” with no reason. (AQ)
 
 ### Side 2, day 159, made-up cases
 
@@ -114,4 +114,4 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-X160** For example, I added that main roads met at Petra, because it tells why traders came. Look for a real change and a detail from Card 2. Accept a reason for keeping an answer, with a detail. Score 1 for a change with no detail. (AR)
 
-**sC-X160b** For example, the Han began to rule in 206 BCE, before Muhammad moved in 622 CE. They are about 830 years apart. The BCE event always comes first. Accept a total within 100 years of adding the two dates. Score 1 for the right order with no number. (A)
+**sC-X160b** For example, Hatshepsut ruled Egypt about 1470 BCE, before Muhammad moved in 622 CE. They are about 2,100 years apart. The BCE event always comes first. Accept a total within 100 years of adding the two dates. Score 1 for the right order with no number. (A)

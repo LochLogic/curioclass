@@ -144,7 +144,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Answer: The find supports Norse presence; later-recorded sagas report regional encounters, including conflict.
   - Wrong: The pin proves every saga episode. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E2c** asks: Name one thing still unproved about a meeting at this camp.
-  - Answer: Whether a meeting happened at this camp. Accept who took part; neither record identifies a modern nation.
+  - Answer: Whether a meeting happened at this camp. Accept who took part, when it happened or what happened; neither record identifies a modern nation.
   - Wrong: The camp proves a meeting at this exact place. (error U, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E3a** asks: Trace both routes on F's map.
   - Answer: Columbus: Spain, Canaries, Bahamas/Caribbean. Cartier: France, Gulf, St. Lawrence River.

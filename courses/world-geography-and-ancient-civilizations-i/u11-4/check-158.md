@@ -36,8 +36,8 @@ credit: ours
 
 Petra is in what is now Jordan. The Nabataeans built it. They were once a people who moved from place to place.
 
-- By about 400 BCE, Nabataeans were trading along desert roads. Camels carried the goods, and Petra stood where main roads met.
-- Only about 6 inches of rain falls in a year. The Nabataeans cut channels and water tanks into the rock. They also built dams to hold back floods.
+- By about 400 BCE, Nabataeans were trading along desert roads. Groups of traders carried the goods, and Petra stood where main roads met.
+- Only about 6 inches of rain falls in a year. The Nabataeans cut channels into the rock and built water tanks. They also built dams to hold back floods.
 - The water works could serve more than 30,000 people.
 - In 106 CE, Rome made Petra part of its empire.
 - In time, ships could carry goods by sea. The sea was faster and cost less than the desert roads.
