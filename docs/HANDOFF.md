@@ -32,6 +32,10 @@ train (landing); (2) ELA keys for grades 3 to 5 (kindergarten to grade 2 pass); 
 (4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
 At about 19:10, some 205 of 236 started units had a passing key, up from 121 at 17:05, counted in the streams' own
 worktrees; about 220 of 1,742 course check questions still had no read, nearly all in ELA grades 3 to 5.
+**Landing, as of 19:50:** PR 1890 is on main. Next is `lead/train-15` (SEL, social studies 4 and 5, PE K to 2, ELA course
+checks), tonight if its gates pass. The first train of the morning is `lead/side-reads-11` (ELD, health, SEL days 48 and 49,
+library, PE marks, computer science 1, career): all final reads filed, lock and trust clean, seven course gates still to run.
+Details: `S:/CurioClass/_scratch/push-2026-12-22/ready/lead-morning-batch.md`.
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
 [pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
