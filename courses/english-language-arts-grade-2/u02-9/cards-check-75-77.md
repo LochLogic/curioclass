@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: C
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Days 75 to 77 check cards (teacher only, unseen until the day)
 
@@ -16,11 +17,11 @@ Say each time: "These cards are made up for practice." Print "invented for pract
 **Word cards.**
 - Long and short vowels: trot, snip, spine, scrape, flake.
 - Vowel teams: waist, scowl, brook, delight, groan.
-- Endings: mopped, hugging, stirring, dotted, chased.
-- Patterns that do not always sound the same: blind, scold, bread, thread, growl.
+- Endings: jabbed, sagging, stirring, dotted, chased.
+- Patterns that do not always sound the same: kinder, jolt, bread, thread, growl.
 - Words with an unusual part: love, shoe, sugar, ocean, pear.
 
-**Written station, all thirty children.** Words to dictate, twice each: sway, praise, loan, moist, shrimp, clasp. Fix-it strip: "The colt ran through the medow. It had a sore cheak." (the two wrong spellings are medow and cheak).
+**Written station, all thirty children.** Words to dictate, twice each: sway, sprain, roast, moist, shrimp, clasp. Fix-it strip: "The colt ran through the medow. It had a sore cheak." (the two wrong spellings are medow and cheak).
 
 ## Day 76, set B
 
@@ -28,8 +29,8 @@ Say each time: "These cards are made up for practice." Print "invented for pract
 
 **Word cards.**
 - Long and short vowels: stride, shrug, blaze, stump, pave.
-- Vowel teams: stray, seam, greed, throat, stew.
-- Endings: napped, skimmed, gripped, freed, bakes.
+- Vowel teams: stray, seam, greed, throat, brew.
+- Endings: hemmed, skimmed, gripped, freed, bakes.
 - Patterns that do not always sound the same: rind, sweat, wealth, dread, frown.
 - Words with an unusual part: shove, couple, steak, cousin, ski.
 
@@ -48,8 +49,8 @@ Read each selection twice. Give each child only the story and article, one at a 
 Use the day 77 key. Ask every child for one question in private. In Foundations hear one assigned reading or word card per child. Give all three tile words to everyone. Show only the child text or word list at the turn. Read the directions below aloud. Keep the note and tile list hidden.
 
 - Reading card: "Moss and Uri walked to the creek. A loud croak came from the reeds. They tiptoed closer and saw a green frog."
-- R1, vowel words: strike, spoil, mouth, howl, sneeze.
-- R2, endings: snapped, jogging, tiptoed, bobbing, dotting.
+- R1, vowel words: strike, hoist, mouth, prowl, sneeze.
+- R2, endings: snapped, tugging, tiptoed, bobbing, dotting.
 - R3, unusual words: bolt, pint, comb, yolk, salt.
 - Tile words, said once each: cloak, stoop, croon.
 - Short note, read aloud twice: "Remy found the class rabbit under the slide at recess. The rabbit was eating a clover leaf."
