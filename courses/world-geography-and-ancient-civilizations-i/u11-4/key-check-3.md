@@ -114,4 +114,4 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-X160** For example, I added that main roads met at Petra, because it tells why traders came. Look for a real change and a detail from Card 2. Accept a reason for keeping an answer, with a detail. Score 1 for a change with no detail. (AR)
 
-**sC-X160b** For example, Hatshepsut ruled Egypt about 1470 BCE, before Muhammad moved in 622 CE. They are about 2,100 years apart. The BCE event always comes first. Do not accept the day 158 pair, 206 BCE and 622 CE. Accept a total within 50 years of adding the two dates. Score 1 for the right order with no number or a wrong number. (A)
+**sC-X160b** For example, Hatshepsut ruled Egypt about 1470 BCE, before Muhammad moved in 622 CE. They are about 2,100 years apart. The BCE event always comes first. Do not accept the day 158 pair, 206 BCE and 622 CE. Accept the two dates added, exact or rounded to hundreds. The total must be more than the BCE date. Score 1 for the right order with no number or a wrong number. (A)
