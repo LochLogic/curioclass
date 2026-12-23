@@ -1,0 +1,12 @@
+---
+piece: blank
+course: math-grade-4
+unit: 6.4
+version: draft, not yet taught
+credit: ours
+---
+# Unit 6 Assessment, large print, part B
+
+<style>body { font-size: 18pt; }</style>
+
+<div style="font-size:18pt;line-height:1.3"><p style="margin:0 0 .12in">Name <span class="blank" style="width:3.00in"></span> Date <span class="blank" style="width:1.60in"></span></p><div style="break-inside:avoid;margin:0 0 0.10in"><p style="margin:0 0 .03in">(d) Invented for practice. A gray set has 14 squares. An orange set has 25 more. Write an equation. Find how many are in the orange set. Tell why you chose to add, subtract, multiply or divide.</p><div style="border-bottom:1px solid #000;height:0.50in;box-sizing:border-box;padding-top:0.20in;line-height:1.1"><strong>Equation:</strong></div><div style="border-bottom:1px solid #000;height:0.50in;box-sizing:border-box;padding-top:0.20in;line-height:1.1"><strong>Orange squares:</strong></div><div style="border-bottom:1px solid #000;height:0.50in;box-sizing:border-box;padding-top:0.20in;line-height:1.1"><strong>Why:</strong></div><div style="border-bottom:1px solid #000;height:0.50in;box-sizing:border-box;padding-top:0.20in;line-height:1.1"></div></div><div style="page-break-before:always"></div><div style="break-inside:avoid;margin:0 0 0.10in"><p style="margin:0 0 .03in"><b>3.</b> (a) Look at each row. Circle the larger unit. Write how many of the smaller unit make one of the larger unit. Then change the amount.</p><table style="table-layout:fixed;font-size:18pt;width:100%;margin:.03in 0"><tr><th style="height:.3in;width:34%">Circle the larger</th><th>1 larger = how many smaller</th><th>Change the amount</th></tr><tr><td style="height:0.56in">kilometer &nbsp;&nbsp; meter</td><td></td><td>15 kilometers =</td></tr><tr><td style="height:0.56in">meter &nbsp;&nbsp; centimeter</td><td></td><td>7 meters =</td></tr><tr><td style="height:0.56in">kilogram &nbsp;&nbsp; gram</td><td></td><td>4 kilograms =</td></tr><tr><td style="height:0.56in">pound &nbsp;&nbsp; ounce</td><td></td><td>5 pounds =</td></tr><tr><td style="height:0.56in">liter &nbsp;&nbsp; milliliter</td><td></td><td>3 liters =</td></tr><tr><td style="height:0.56in">hour &nbsp;&nbsp; minute</td><td></td><td>6 hours =</td></tr><tr><td style="height:0.56in">minute &nbsp;&nbsp; second</td><td></td><td>8 minutes =</td></tr><tr><td style="height:0.56in">foot &nbsp;&nbsp; inch</td><td></td><td>4 feet =</td></tr></table></div></div>
