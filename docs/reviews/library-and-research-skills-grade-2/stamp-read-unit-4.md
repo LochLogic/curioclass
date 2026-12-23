@@ -1,7 +1,9 @@
 STATUS: PASS
 Line: unit library-and-research-skills-grade-2 4
 
-Fourth look, at the text on disk after another reader's points went in. No fault stands, FIRM or SOFT. The printed interview now has twelve facts, and the two new bee lines repeat no picture leaf (line 97). It says that repeats are fine, which agrees with day 22 of the section. Item 5 now credits "Can you tell us more about the sticks?" in both plans (line 43), a fair change because day 21 teaches that frame. The day 21 supplies list the wilting plants picture (line 98). The unit no longer says to name the audience again on day 23, but the section still does it in that day's Warm-up, so nothing is lost.
+Fifth look, at the text on disk after line 50 changed. No fault stands, FIRM or SOFT. Line 50 now gives day 22's 8 minutes for questions as 1 to teach, 4 alone and 3 in trios, which matches the section plan and still adds to 25. Nothing else in the unit plan changed.
+
+The unit also agrees with the section's other new lines. Line 88 gives day 26 5 minutes for the wall, self-check and new wonder, and the section now splits them 3 and 2. Line 46 still fits day 24. If the section drops the spoken stars and wishes, item 3 is marked on the child's slip that same day, so all three day 24 items are still taken. The printed interview at line 97 answers all eight questions the section lists for day 22.
 
 ## Exits
 
@@ -16,7 +18,7 @@ Fourth look, at the text on disk after another reader's points went in. No fault
 
 ## Minutes
 
-- Day 22: 2 + 3 + 8 + 9 + 3 = 25. Interviews: 10 × 50 seconds + 40 seconds = 9 minutes.
+- Day 22: 2 + 3 + 8 + 9 + 3 = 25, with the 8 as 1 + 4 + 3. Interviews: 10 × 50 seconds + 40 seconds = 9 minutes.
 - Day 23: 2 + 2 + 1 + 3 + 3 + 3 + 5 + 4 + 2 = 25.
 - Day 24: 1 + 3 + 15 = 19 working. 90 seconds + 6 × 45 seconds = 6 minutes. 30 × 16 seconds + 1 minute = 9 minutes.
 - Day 25: 3 + 1 + 15 = 19 working. A trio: 45 + 30 + 15 = 90 seconds.
@@ -29,7 +31,7 @@ The two days.csv timing notes, for days 22 and 25, are with the lead and are not
 
 ## Checked and not checked
 
-Checked: the whole unit plan and section plan on disk, the list of changes, and the day rows, DEFAULTS.md, ENGINES.md, voice.txt and progression rows from the first read. No outside page is named as a source of facts, so none was opened. Not checked: the host courses' own plans, and the 1,600-word limit itself.
+Checked this time: lines 36 to 54, 88 and 97, the list of changes, and section days 21, 22, 24 and 26. Checked earlier: the whole unit plan and section plan, and the day rows, DEFAULTS.md, ENGINES.md, voice.txt and progression rows from the first read. No outside page is named as a source of facts, so none was opened. Not checked: the host courses' own plans, and the 1,600-word limit itself.
 
 ## Late leans
 
@@ -42,4 +44,4 @@ Checked: the whole unit plan and section plan on disk, the list of changes, and 
 
 None open.
 
-<!-- read-hashes {"unit:library-and-research-skills-grade-2:4": {"docs/courses/library-and-research-skills-grade-2/s04.md": "53c9f72dab0f75f2"}} -->
+<!-- read-hashes {"unit:library-and-research-skills-grade-2:4": {"docs/courses/library-and-research-skills-grade-2/s04.md": "91002121bc55d17f"}} -->
