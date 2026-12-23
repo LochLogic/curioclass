@@ -35,7 +35,7 @@ Reveal fair.md one panel at a time, stool with 1a and cord with 1b.
 
 **E4** Mo sees a loose pill and cleaner under the prize counter. Other children will visit the counter next. Mo leaves both and goes back to the game without telling. Mo leaves both alone and tells the clerk where they are. Mo carries both to the clerk and tells her. “Which ending helps keep everyone at the fair safe?”
 
-**E5** At first aid Sol is with a trusted caregiver and a playmate. Here are the caregiver and playmate. The packets say Max, his brother, and Sol. Draw one line. “Show how Sol gets his medicine.”
+**E5** At first aid Sol is with his caregiver and a playmate. Here are the caregiver and playmate. The packets say Max, his brother, and Sol. Draw one line. “Show how Sol gets his medicine.”
 
 ## Day 24 • walk.md
 
@@ -49,4 +49,4 @@ Reveal fair.md one panel at a time, last panel with 7.
 
 **E8a** Fran can walk home with a grown-up. Another grown-up can drive when her booster is ready. “How could Fran get home?”
 
-**E8b**  “What makes that way safe for Fran?”
+**E8b**  “How does that way help keep Fran safe?”
