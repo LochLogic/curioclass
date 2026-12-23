@@ -534,6 +534,7 @@ from_day,to_day,what,where,minutes,error,note
 107,108,s03-P107E,Folio,0,Q,Return a written cue and keep the original. Use the existing transition or feedback slot.
 80,93,earlier source folio,Focus,0,,Goes back with the verified marks. Day 84 teaches the local distinction with the firsthand cards.
 78,87,s02-A78A relationship record,Return,0,,Use the corrected earlier evidence or a relation in the released packet.
+79,87,day 79 corrected reading answers,Warm-up,0,,Goes back with the corrected day 78 answers.
 90,91,private word reading overflow,Source,3,Z,Hear up to four additional private retries in Source comparison if all 30 are due.
 105,106,private word reading overflow,Audience,3,Z,Hear up to four additional private retries while pupils inspect the independent sentence.
 93,94,discussion written preparation and conclusion notes,Return,0,,Return an individual cue. Check a new contribution in an available turn and log unheard names.
