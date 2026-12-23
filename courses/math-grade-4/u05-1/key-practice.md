@@ -50,7 +50,7 @@ For the teacher only. Show a day’s answers after students have tried the work.
 - Problem 1: finish 70,000 = &#95;&#95; × 7,000; 90,000 = 10 × &#95;&#95;; &#95;&#95; = 10 × 80,000. Key: 10; 9,000; 800,000.
 - Problem 2: finish 200,000 ÷ 20,000 = &#95;&#95;; 4,000 ÷ &#95;&#95; = 10. Key: 10; 400.
 - Problem 3: write 132,200 in expanded form. Key: 100,000 + 30,000 + 2,000 + 200.
-- Problem 4: true or false? Fix it if it is false: 400,000 = 10 × 4,000. Key: false; 400,000 = 10 × 40,000 or 40,000 = 10 × 4,000.
+- Problem 4: true or false? Fix it if it is false: 400,000 = 10 × 4,000. Key: false; 400,000 = 10 × 40,000 or 40,000 = 10 × 4,000. Accept any true fix, such as 400,000 = 100 × 4,000.
 - Problem 5: how many groups of 4,000 are in 40,000? Key: 10.
 - Finished early: finish 1,000,000 ÷ &#95;&#95; = 10. Key: 100,000.
 
