@@ -538,3 +538,53 @@ math-grade-4,u09-2,,case,s09-X137 97 degrees,"Reserved exit, day 137. Obtuse, th
 math-grade-4,u09-2,,skill,Measure an angle from zero on the starting ray,Alone on day 134.,planned,
 math-grade-4,u09-2,,skill,Draw a perpendicular pair with a protractor,Alone on day 135.,planned,
 math-grade-4,u09-2,,skill,Sketch an angle of a given number of degrees,Alone on day 136.,planned,
+math-grade-4,u09-3,,term,straight angle,"Day 139. Half of a full turn, 180 degrees, from one side of a line to the other.",planned,yes
+math-grade-4,u09-3,,term,overlap,Day 138. Two angles overlap when they cover the same place.,planned,yes
+math-grade-4,u09-3,,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. A whole of 90 degrees on day 139.",planned,no
+math-grade-4,u09-3,,term,full turn,"review of math-grade-4 u09-1 [full turn], planned only. A whole of 360 degrees on day 139.",planned,no
+math-grade-4,u09-3,,term,perpendicular,"review of math-grade-4 u09-2 [perpendicular], planned only. Four angles of 90 degrees on day 140.",planned,no
+math-grade-4,u09-3,,term,protractor,"review of math-grade-4 u09-2 [protractor], planned only. Used to check after the equation, days 138 to 140.",planned,no
+math-grade-4,u09-3,,model,Paper angle pieces that fill a whole,"Day 138. Vertex on vertex, side by side, with no overlap.",planned,
+math-grade-4,u09-3,,model,Straight edge laid on a crossing line,Day 140. It shows the two parts that make 180 degrees.,planned,
+math-grade-4,u09-3,,notation,part + n = whole for angles,"Day 138. A letter for the unknown, through day 140.",planned,
+math-grade-4,u09-3,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 92,263 and 2,622; facts on day 139.",planned,
+math-grade-4,u09-3,,investigation,Parts and Wholes,"Day 138. Wholes, parts and one angle inside another.",planned,
+math-grade-4,u09-3,,investigation,Name the Whole,"Day 139. Right, straight and full turns, and a pointer.",planned,
+math-grade-4,u09-3,,investigation,Where Lines Cross,Day 140. Three equations from one measure.,planned,
+math-grade-4,u09-3,,case,"s09-X138 95, 39 and 26 degrees","Reserved exit, day 138. 56 and 121.",planned,
+math-grade-4,u09-3,,case,"s09-X139 109, and 125 with 98","Reserved exit, day 139. 71 and 137.",planned,
+math-grade-4,u09-3,,case,s09-X140 lines that cross at 74 degrees,"Reserved exit, day 140. 106 and 74.",planned,
+math-grade-4,u09-3,,skill,Write and solve an equation for part of an angle,Alone on day 138.,planned,
+math-grade-4,u09-3,,skill,Name the whole when no label shows it,Alone on day 139.,planned,
+math-grade-4,u09-3,,skill,Find the angles where two lines cross,Alone on day 140.,planned,
+math-grade-4,u09-4,,term,perpendicular sides,Day 141. Two sides of a shape that meet at a right angle.,planned,yes
+math-grade-4,u09-4,,term,right triangle,"Day 142. A triangle with a right angle, however it is turned.",planned,yes
+math-grade-4,u09-4,,term,trapezoid,Day 143. A quadrilateral with at least one pair of parallel sides.,planned,yes
+math-grade-4,u09-4,,term,parallelogram,Day 143. A quadrilateral with two pairs of parallel sides.,planned,yes
+math-grade-4,u09-4,,term,rhombus,"review of math-grade-3 u08-1 day 137. Four equal sides, beside the other names on day 143.",planned,no
+math-grade-4,u09-4,,term,rectangle,review of math-grade-3 u08-1 day 134. Four right angles on day 143.,planned,no
+math-grade-4,u09-4,,term,square,review of math-grade-3 u08-1 day 134. Four right angles and four equal sides on day 143.,planned,no
+math-grade-4,u09-4,,term,quadrilateral,review of math-grade-3 u08-1 day 135. The largest group on day 143.,planned,no
+math-grade-4,u09-4,,term,line of symmetry,Day 144. A fold line where the two parts match exactly.,planned,yes
+math-grade-4,u09-4,,term,parallel,"review of math-grade-4 u09-1 [parallel], planned only. Sides that never meet, on days 141 and 143.",planned,no
+math-grade-4,u09-4,,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. Tested in shapes on days 141 to 143.",planned,no
+math-grade-4,u09-4,,model,Shape cards with angle measures,"Day 141. Eight cards, used through day 145.",planned,
+math-grade-4,u09-4,,model,Chart of names and meanings,Day 143. Covered for every exit and saved product.,planned,
+math-grade-4,u09-4,,model,Folded cut-out shape,Day 144. A leaf that matches and a Z shape that does not.,planned,
+math-grade-4,u09-4,,model,Paper corner for a right angle,"review of math-grade-4 u09-1 [Paper corner for a right angle], planned only. Tests angles in shapes on days 141 to 143.",planned,
+math-grade-4,u09-4,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 33,742 and 64,303; facts on days 141 and 144.",planned,
+math-grade-4,u09-4,,routine,Which one does not belong?,Day 143. Four expressions; any true reason counts.,planned,
+math-grade-4,u09-4,,investigation,In or Out,"Day 141. Three shapes, sorted by sides and angles.",planned,
+math-grade-4,u09-4,,investigation,Find the Right Triangles,"Day 142. Five triangles, turned.",planned,
+math-grade-4,u09-4,,investigation,Every Name That Fits,Day 143. Six names and their meanings.,planned,
+math-grade-4,u09-4,,investigation,Fold and Match,"Day 144. Kite and letters, tested by a fold.",planned,
+math-grade-4,u09-4,,investigation,Every Line,"Day 145. Letters, a triangle and half a shape.",planned,
+math-grade-4,u09-4,,case,"s09-X141 shapes J, K and L","Reserved exit, day 141. Angle of 65 degrees.",planned,
+math-grade-4,u09-4,,case,s09-X142 four unmarked triangles,"Reserved exit, day 142. A and C.",planned,
+math-grade-4,u09-4,,case,s09-X143 parallelogram 6 cm by 3 cm,"Reserved exit, day 143. Three names fit.",planned,
+math-grade-4,u09-4,,case,s09-X144 triangle with lines m and n,"Reserved exit, day 144. Line m.",planned,
+math-grade-4,u09-4,,case,s09-X145 double arrow,"Reserved exit, day 145. Two lines.",planned,
+math-grade-4,u09-4,,case,Shape Folds,"Saved product, day 145. Square 4, rectangle 2, parallelogram 0.",planned,
+math-grade-4,u09-4,,skill,Sort shapes by sides and by an angle size,Alone on day 141.,planned,
+math-grade-4,u09-4,,skill,Identify right triangles however they are turned,Alone on day 142.,planned,
+math-grade-4,u09-4,,skill,Find every line of symmetry in a shape,Alone on day 145.,planned,
