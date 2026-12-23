@@ -1,0 +1,9 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-R1 s01-R2,Groups,1,B,Questions 1 and 2 marked after class on day 1.
+1,2,s01-R3 s01-R4,Together,2,,Answers held up and counted; the right answer is read aloud.
+1,5,s01-X1,Groups,7,A,The first model is revised in a new color. Error A is not corrected before day 10.
+2,3,s01-X2,Warm-up,2,F,A right answer to each part is read aloud.
+3,4,s01-X3,Warm-up,2,,A right answer to each part is read aloud.
+4,5,s01-X4,Warm-up,2,,A right answer to each part is read aloud.
+5,6,s01-X5,Warm-up,2,,A right answer to each part is read aloud.
+6,7,s01-X6,Warm-up,2,K,A right answer to each part is read aloud.

@@ -1,0 +1,46 @@
+item_id,shown,compute,value,error,note
+s01-R1,"The rolling ball stops, so its energy is gone.",,,F,Leaves out where the energy went.
+s01-R2,Equal pushes make the sled stop.,,,B,Takes balanced pushes to mean no motion.
+s01-R3,"They push the same, because the balls are identical.",,,,Looks at the ball and leaves out its speed. No unit 1 letter.
+s01-R4,The energy was in the paper rider.,,,,Puts the energy in the thing that was moved. No unit 1 letter.
+s01-P1-1,Phone A cracked because its screen is cracked.,,,,Repeats the result and names no cause. No unit 1 letter.
+s01-P1-2,The floor pushed harder because the phone broke.,,,A,Takes damage as a sign of the bigger push. Not corrected before day 10.
+s01-P1-3,"C: The cart was too slow, so a push is fine.",,,,Puts a better result before the rule. No unit 1 letter.
+s01-X1,A drawing of the bottle alone.,,,,Leaves out the second object. The student adds the path on day 5. No unit 1 letter.
+s01-P2-1,The arrow starts on the car and points at the box.,,,,Draws the path of the car and not the push on the box. No unit 1 letter.
+s01-P2-2,"The parcel stays at the 1 second mark, because the pushes are equal.",,,B,Takes balanced pushes to mean no motion.
+s01-P2-3,"The book stops, so its energy is used up.",,,F,Leaves out where the energy went.
+s01-P2-4,"It stops, because the engines cancel out.",,,B,Takes balanced pushes to mean no motion.
+s01-P2-5,"They had the same energy, because the cans match.",,,,Leaves out the speed. No unit 1 letter.
+s01-P2-6,"In picture 1 there is no energy, because nothing moves.",,,,Leaves out stored energy. No unit 1 letter.
+s01-P2-7,"Truck A, because a slow push lasts longer.",,,,Does not use speed to compare the energy. No unit 1 letter.
+s01-P2-8,It was stored in the leaf.,,,,Puts the energy in the thing that was moved. No unit 1 letter.
+s01-X2,The energy is gone.,,,F,Leaves out where the energy went.
+s01-X2,The arrow starts on the full basket.,,,,Draws the path of the full basket and not the push on the empty one. No unit 1 letter.
+s01-P3-1,Goal: it gets warm.,,,,The goal has no measure. No unit 1 letter.
+s01-P3-2,"Food goes in, and nothing comes out.",,,,Leaves out the output. No unit 1 letter.
+s01-P3-3,A. Different: one handle broke.,,,,Gives the result as the difference. No unit 1 letter.
+s01-P3-4,O: The jar broke because glass is weaker.,,,,Marks a cause as observed. No unit 1 letter.
+s01-P3-5,Ask people if they agree.,,,,Opinions are not a measurement. No unit 1 letter.
+s01-X3,(a) Different: pot A cracked.,,,,Gives the result as the difference. No unit 1 letter.
+s01-X3,"(b) Someone observed it, because the pot cracked.",,,,Takes the damage as a measurement of the push. No unit 1 letter.
+s01-P4-1,"(b) O, because the corner is bent.",,,,Marks a cause as observed. No unit 1 letter.
+s01-P4-2,Collisions are loud.,,,,A statement and not a question. No unit 1 letter.
+s01-P4-3,We would measure how strong the crash is.,,,,“Strong” has no number or unit yet. No unit 1 letter.
+s01-P4-4,Does a really big cart make a really bad crash?,,,,“Big” and “bad” still have no measure. No unit 1 letter.
+s01-P4-5,Keep the speed the same when speed is the thing you test.,,,D,Holds still the one thing that should change.
+s01-X4,"(a) 1 and 2, because a price is easy to measure.",,,,Leaves out whether the price changes the collision. No unit 1 letter.
+s01-X4,(b) 4 does not fit because all suitcases are well made.,,,,Does not see that “well made” has no measure. No unit 1 letter.
+s01-P5-1,How very strong the phone is.,,,,Still has no number or unit. No unit 1 letter.
+s01-P5-2,Watch the crash.,,,,Names no time and nothing to look for. No unit 1 letter.
+s01-P5-3,The still cart did nothing until it moved.,,,,Leaves out what changed when they touched. No unit 1 letter.
+s01-P5-4,Everyone watches the rolling cart one time.,,,,"Nobody watches the other object, and one roll could be odd by luck. No unit 1 letter."
+s01-P5-5,Nothing can go wrong.,,,,Names no problem. No unit 1 letter.
+s01-X5,Watch what happens.,,,,Names no time and nothing to look for. No unit 1 letter.
+s01-P6-1,Watch the ball carefully.,,,,Still says nothing about what or when. No unit 1 letter.
+s01-P6-2,Look harder.,,,,Uses the same eyes with no finer tool. No unit 1 letter.
+s01-P6-3,Bump 3: the bag got hit.,,,,Tells the event and not the change in motion or shape. No unit 1 letter.
+s01-P6-4,"The rice bag, because it has a dent.",,,,Uses shape to answer a question about motion. No unit 1 letter.
+s01-P6-5,"The still cart, because it moved.",,,,Uses motion to answer a question about shape. No unit 1 letter.
+s01-P6-6,The cart did not change shape at all.,,,K,Takes “no change seen” to mean “no change.”
+s01-X6,The rubber block did not change shape at all.,,,K,Takes “no change seen” to mean “no change.”
