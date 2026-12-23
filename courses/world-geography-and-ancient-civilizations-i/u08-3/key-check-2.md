@@ -100,7 +100,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **AC** No. The road bends, so the trip is longer than the line. Accept a careful “it could only be longer.”
 
-**AD** Quill is about 600 kilometers from Nemm. Accept 550 to 700.
+**AD** Quill is at 10° S, 22° W, about 600 kilometers from Nemm. Accept 550 to 700. Score 1 for one of the two.
 
 ## Day 117
 

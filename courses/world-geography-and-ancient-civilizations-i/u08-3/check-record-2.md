@@ -1,11 +1,10 @@
 ---
-piece: record
+piece: blank
 course: world-geography-and-ancient-civilizations-i
 unit: 8.3
 version: draft
 credit: ours
 stretch: C
-rows: 30
 ---
 # Course check 2 record
 
