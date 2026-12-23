@@ -19,7 +19,7 @@ A day square for 4 September 2024 showing its afternoon record: a cloud, rain dr
 ## W1b: the rainy days of September
 
 Rain squares in a row with date numerals: 4, 5, 15, 17, 21 and 22 September 2024.
-**Spoken:** "Here are the rainy days of that September, one square each. Touch each rainy day once. Count as you touch, and say how many."
+**Spoken:** "Here are the rainy days of that September, one square each. Touch each rainy day once and count aloud. How many rainy days are there?"
 
 ## W2: three days, morning and afternoon
 

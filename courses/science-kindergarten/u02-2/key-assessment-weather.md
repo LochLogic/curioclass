@@ -23,7 +23,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
 - **W1a** asks: Here is one day in September in Denver, made from another observer's record. Touch every weather picture that is true for this day in the afternoon.
   - Answer: Cloudy, rainy and windy, from the day square's afternoon record. Touching sunny as well is not yet seen, no letter: the afternoon record has no sunny picture.
   - Wrong: Touches only one weather picture. (no letter, a day has more than one weather; no register letter fits, record not yet seen)
-- **W1b** asks: Here are the rainy days of that September, one square each. Touch each rainy day once. Count as you touch, and say how many.
+- **W1b** asks: Here are the rainy days of that September, one square each. Touch each rainy day once and count aloud. How many rainy days are there?
   - Answer: Six rainy days: each square touched once, and the child says there are six.
   - Wrong: Says seven, with a square touched twice. (error B, counts a date twice)
 - **W2** asks: Here are three days in Denver, each with a morning picture and an afternoon picture, made from another observer's record. Is the afternoon the warmer time on all three days? Touch yes or no.
