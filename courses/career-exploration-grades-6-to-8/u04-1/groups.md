@@ -38,11 +38,11 @@ Do only your assigned letter. Cover the first try.
 | G | Save 40 units at 15 cents each. Cents ___ Dollars ___ |
 | P | A school uses 160 units at 11 cents. Next month use stays 160 and the price is 8 cents. Which quantity changed? Find both bills. |
 | B | Job X pays $22 an hour at night with a long ride. Job Y pays $19 by day, nearby. Name two things besides pay to compare. |
-| C | A posting says "Greenhouse helper. Paid training on site. No degree." Underline what it asks for at entry. Is college needed? |
+| C | A posting says "Greenhouse helper. Paid training on site. No degree." Underline what it says about training and school. Is college needed? |
 | D | A trainee reads solar logs on a screen indoors. Does the task require climbing a pole? |
 | I | Leaves clog a pond. Cross out the action that will not help: skim leaves, paint the dock. |
 | K | A packer must seal boxes at the depot. Can this be done from home? |
-| Q | A worker collects eggs by a motor. Name the Agriculture branch. |
+| Q | A worker collects eggs near a motor. Name the Agriculture branch. |
 | L | A machine now mixes a baker's dough. Name one new duty to learn. |
 | N | A tablet replaces order slips. A worker says "I'll try harder." Write one action and who could help. |
 | O | A plan has a changed Agriculture line, an unchanged Energy line and a changed outlook line. Which line is missing? |
