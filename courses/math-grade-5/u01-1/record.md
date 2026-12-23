@@ -23,7 +23,7 @@ If an earlier number is wrong, judge the later parts by the student’s own numb
 
 For the assessment, give each column 2 or 0. Write an error letter beside a 0. Leave a blank part blank. Reading aloud, large print or a scribe does not lower a mark. Write “help” beside a mark if the student had help with the math.
 
-- **The Storage Tray, columns 4 and 5.** Fill these on the evening of day 11. On day 12, read only the revised part. Write its new mark beside the first one, and cross out the error letter if the part is now right.
+- **The Storage Tray, columns 4 and 5.** Fill these on the evening of day 11. On day 12, read only the revised part. Write its new mark beside the first one, and cross out the error letter if the part is now right. If it is still 0 with a new error, cross out the old letter and write the new one.
 - **The Town Container, column 6.** Fill this on day 13.
 - **The drawing and the reasons in items 1 and 2, and the comparison in item 8.** Fill these on day 13.
 - **The short answers in items 1, 2, 3, 7 and 8.** Fill these on the evening of day 14, from the answers that students checked. An answer written in color does not count.
