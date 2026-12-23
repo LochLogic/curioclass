@@ -19,16 +19,16 @@ Keep the items and their answers out of sight until the assessment is over.
 
 ## Before day 54
 
-Copy the packet on two sides at 100 percent, and the large-print copies for students who need them. Set out one sheet of plain paper and a straight edge for each student. Read the day 53 exits the evening before. Cover the wall list and the chart.
+Copy packet part A on one side and part B on two sides, at 100 percent. For students who need large print, copy parts A and B on two sides and part C on one side. Set out one sheet of plain paper and a straight edge for each student. Read the day 53 exits the evening before. Cover the wall list and the chart.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
-| 54 | Unit 4 assessment packet | Plain paper, straight edges |
+| 54 | Unit 4 assessment packet, parts A and B | Plain paper, straight edges |
 | 55 | Repair and New Numbers, exit slip | Returned packets, Square Boards, second-color pencils |
 
 ## Errors to watch
 
-- **Day 55.** The letter at the top of each packet names the student's repair box. Groups are joining (A, B, C), names (D, E), points (F) and comparing (G, H).
+- **Day 55.** The letter at the top of part A of each packet names the student's repair box. Groups are joining (A, B, C), names (D, E), points (F) and comparing (G, H).
 
 ## Marking
 
