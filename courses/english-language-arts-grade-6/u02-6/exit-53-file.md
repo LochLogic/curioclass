@@ -30,4 +30,4 @@ Keep the request and the careful public voice. Type here:
 
 **W.6.6.** Save your revision as a new file. Put your name and the date in the file name.
 
-Leave this first file as it was.
+You made that file at the start, so save it once more. The file named “Exit 53” stays as it was.

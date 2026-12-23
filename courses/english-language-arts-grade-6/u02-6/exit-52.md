@@ -16,7 +16,7 @@ Posting helped two readers find the rule. Fussy opponents should be ignored. The
 
 **W.6.1e.** Revise the passage for the council.
 
-| Keep the evidence and the sentence about opponents. Keep a formal voice from first to last. End with a request that follows from the evidence. |
+| Keep the evidence, and still mention the opponents. Keep a formal voice from first to last. End with a request that follows from the evidence. |
 |---|
 | <br><br><br><br><br><br><br><br>&nbsp; |
 
