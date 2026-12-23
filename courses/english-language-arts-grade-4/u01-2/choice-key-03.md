@@ -15,17 +15,17 @@ Never use these completed responses as practice models.
 
 ## s01-P6-9
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; November 7, stanza 4; November 12, stanza 2
 
-Prompt: Read pancake and daydream in chunks. Cover and spell daydream. Check its letters in the dictionary.
+Prompt: In November 7, find the place a visitor can stand to read Leila's letters. In November 12, find the word that tells where Ben looked and saw folded cards. Read both words in chunks. Cover and spell the first. Check it in the dictionary.
 
-Answer: pan/cake has a silent-e second syllable; day/dream uses ay and ea vowel teams. Spell daydream and compare its letters with the reference.
+Answer: door/way ends with the vowel team ay; in/side ends with silent e. Spell doorway and compare its letters with the reference.
 
-Look for: pan/cake has a silent-e second syllable; day/dream uses ay and ea vowel teams. Spell daydream and compare its letters with the reference.
+Look for: door/way ends with the vowel team ay; in/side ends with silent e. Spell doorway and compare its letters with the reference.
 
-Samples: pan/cake has a silent-e second syllable; day/dream uses ay and ea vowel teams. Spell daydream and compare its letters with the reference. | Read daydream as dad ram.
+Samples: door/way; in/side | Read doorway as dorry.
 
-Wrong: Read daydream as dad ram. (H).
+Wrong: Read doorway as dorry. (H).
 
 ## s01-P6-10
 
@@ -127,17 +127,17 @@ Wrong: A copied assessment response. (x).
 
 ## s01-P7-7
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; December 2, stanza 2; December 19, last stanza
 
-Prompt: Read pancake and raincoat in chunks. Cover and spell pancake. Check the dictionary.
+Prompt: In December 2, find the word that tells how the box still looked. In the last stanza of December 19, find where the window drawing goes. Read both words in chunks. Cover and spell the second. Check the dictionary.
 
-Answer: pan/cake; rain/coat. Read both vowel teams; compare pancake with the reference letter by letter.
+Answer: paint/ed has the vowel team ai; be/side ends with silent e. Compare beside with the reference letter by letter.
 
-Look for: pan/cake; rain/coat. Read both vowel teams; compare pancake with the reference letter by letter.
+Look for: paint/ed has the vowel team ai; be/side ends with silent e. Compare beside with the reference letter by letter.
 
-Samples: pan/cake; rain/coat. Read both vowel teams; compare pancake with the reference letter by letter. | Read raincoat as ran cot.
+Samples: paint/ed; be/side | Read painted as panted.
 
-Wrong: Read raincoat as ran cot. (H).
+Wrong: Read painted as panted. (H).
 
 ## s01-P7-8
 

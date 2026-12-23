@@ -2,28 +2,34 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:23
 RIPPLE: none
 
-Read day 23 in full with the section and unit plans and its rows. The Nia reading no longer says she keeps the beat: the teacher taps it and the children name it.
+The three asks come in separate beats. One pair is heard and the other partner opens the second question, so each has a first answer.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| none | none | No finding. | None. |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts (FIRM 0, SOFT 0)
 
-**For the layer above:** none.
+## For the layer above
 
-**For the lower layers:** none.
+None.
 
-**Checked**
+## For the lower layers
 
-- Parts 3 + 3 + 1 + 5 + 3 + 5 = 20. Exit 90 + 90 + 90 + 30 s = 5 min.
-- The yellow hat stays in the reading, so error A can still show. Teacher prose 293 words, at home 145.
+None.
 
-| Exit | Taught or practiced before | Places looked for a giveaway | Result |
+## Late leans
+
+None.
+
+## Checked
+
+Day 3+3+1+5+3+5 = 20. Exit 90+2x45+2x45+30 = 300 s. At home 147 teacher words.
+
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
 |---|---|---|---|
-| X23a | d023.md:34, 46, 50 | nia.md lower row, reading | Clear; unchanged |
-| X23b | d023.md:34, 46, 50 | nia.md top row, print reading, student page | Skill not named |
-| X23c | d023.md:34, 46, 50 | cart reading | Loss not stated; unchanged |
+| s03-X23a: Pick something for Nia to study. | Spinning wheel or feather. | u03-1/d023.md:34 | Scan is of held points before talk (:54). |
+| s03-X23b: Tell me one thing Nia does well.; s03-X23c: What might Nia miss? | Keeps the beat.; Leading the next lap. | u03-1/d023.md:34, :46, :50 | The skill is tapped and not named; the due lap and the cart are facts from which the loss is inferred; key hidden (:24). |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:23": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/d023.md": "26adce48540fc6cf"}} -->
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:23": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/d023.md": "f3c4ee150eb01153"}} -->

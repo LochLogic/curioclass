@@ -33,8 +33,8 @@ Wrong examples are said by a puppet, never by a child. Weather places are shown 
 
 ## Supplies
 
-Chart paper, the place pictures for the five-place chart, the story-map in three boxes, retell cards, the six question picture cards, un- and re- action cards, real things (a box, a cup, a bow), the pages and story in large print, the exit cards and the unit record sheet.
+Chart paper, the place pictures for the five-place chart, the story-map in three boxes, retell cards, the six question picture cards, un- and re- action cards, real things (a pouch or box, a ribbon), the pages and story in large print, the exit cards and the unit record sheet.
 
 ## A room with nothing
 
-Draw the chart on a large sheet of scrap paper. Fold three index cards a pair for first, next and last. Use a real box, cup and string.
+Draw the chart on a large sheet of scrap paper. Fold three index cards a pair for first, next and last. Use a real box and string.

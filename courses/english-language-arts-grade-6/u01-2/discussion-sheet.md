@@ -9,16 +9,18 @@ credit: ours
 
 **Goal** __________________________________   **Deadline** ____________
 
-**Facilitator** __________   **Evidence-finder** __________   **Questioner** __________
+**Facilitator** ______________________________
 
-**Turn agreement** ___________________________________________________
+**Evidence-finders** ______________________   **Questioners** ______________________
+
+**How we take turns** ___________________________________________________
 
 **My detail and location** ____________________________________________
 
 **My question or reason** _____________________________________________
 
-**What my partner meant** ____________________________________________
+**What one speaker meant** ___________________________________________
 
-**Words my partner confirmed or corrected** ___________________________
+**What the speaker confirmed or corrected** ____________________________
 
-**Next preparation cue** _____________________________________________
+**One thing to prepare better next time** _______________________________

@@ -8,12 +8,14 @@ teacher_note: Release only in Exit ticket on day 3. Use the large-print or acces
 ---
 # Day 3 exit ticket
 
+Name: ____________________________    Date: ______________
+
 (1) Lio’s paper model kept falling.
 (2) He listened to a younger child’s suggestion and widened its base.
 (3) The model stood through the exhibition.
 
-**RL.6.2.** How does one quotation help explain what the outcome suggests about whose ideas matter?
+**RL.6.2.** What does the ending suggest about whose ideas matter? Use one quotation to explain.
 
-__________________________________________
-
-__________________________________________
+| Your answer |
+|---|
+| <br><br><br><br><br><br><br><br>&nbsp; |

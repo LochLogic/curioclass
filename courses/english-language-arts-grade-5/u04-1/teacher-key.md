@@ -13,7 +13,7 @@ Teacher only. Open the key after the initial work is collected. Use unrelated re
 
 Written exit. Table continued, Lakes, fresh and Rivers, freshwater column.
 
-In the freshwater grid, a whole cell represents one hundredth of all freshwater. Point to about 0.26 cell for fresh lakes and 0.006 cell for rivers. Label both and say that together these two surface stores fill less than one cell. Accept an inset or approximate marks with exact labels.
+One cell stands for one hundredth of all freshwater. Label fresh lakes 0.26 of a cell and rivers 0.006 of a cell. Together they occupy less than one cell, so only a small share lies in these readily reached surface stores. Accept approximate pointers with exact labels. Access alone does not establish drinking safety.
 
 - Error A. Fresh lakes fill 0.007 of a freshwater cell.
 
@@ -68,3 +68,23 @@ Independent check. Final sentence, contrast after retain.
 Keep or hold. Covered soil stays damp while bare soil loses water.
 
 - Error B. Very large.
+
+## Skills 124
+
+Dictate geologist and instruction with print covered. Then open the water table opening. Accept per·ma·nent, lasting all year or for a long time. Allow another sound division that keeps the word parts whole.
+
+## Skills 125
+
+Dictate structure and geology with print covered. Then open the water table opening. Accept es·ti·mate, a careful guess that is close but not exact. Allow another sound division that keeps the word parts whole.
+
+## Skills 126
+
+Dictate hydration and hydraulic with print covered. Then open the account openings. Accept es·tab·lish·ed, set up in a way that is official. Allow another sound division that keeps the word parts whole.
+
+## Skills 127
+
+Dictate aqueduct and hydropower with print covered. Then open accounts 127. Accept pro·duct·ive, able to grow or make a lot. Allow another sound division that keeps the word parts whole.
+
+## Skills 128
+
+Dictate hydrant and aquatics with print covered. Then open search 128. Accept re·cov·er·ed, got back so it could be used again. Allow another sound division that keeps the word parts whole.

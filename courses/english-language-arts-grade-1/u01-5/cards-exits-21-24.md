@@ -13,9 +13,11 @@ Read only the prompt. Keep these directions in your hand. Give each child the na
 
 This card is invented for practice. Read aloud: "Our paper scraps scatter. A tray with low sides holds things in." Show three pictures: scraps staying together; a cat asleep on a chair; books standing in a row. Ask: "Which job could a tray with low sides help with?" Every child points and holds the choice.
 
-Scraps gathered inside a low tray, a sleeping cat and upright books.
+Scraps gathered together in one pile with no tray, a sleeping cat and upright books.
 
 ## Day 22 (s01-X22)
+
+<!-- keyread: choices s01-X22 -->
 
 This card is invented for practice. Read aloud, four sentences: "Our box holds chalk. Its sides keep pieces together. Its lid keeps dust inside. The box helps us tidy." Ask: "Point to the closing sentence and say it." Every child answers individually.
 

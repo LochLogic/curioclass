@@ -29,7 +29,7 @@ morning. Every stream was asked to push its work and put a "Restart here" block 
 `S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`. In the morning: read those blocks, run `git status` in each
 worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
 train (landing); (2) ELA keys, kindergarten to grade 5, where no unit had a passing key at 17:05; (3) the other keys;
-(4) new units. Questions for Lemay are on the Review Desk: `q-tools-forward-1`, `q-ssk-photos-1`, `q-pe-mark-words-1`.
+(4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
 At 17:05, 121 of 232 written units had a passing key, counted in the streams' own worktrees.
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
@@ -44,6 +44,9 @@ The work is split into ten sessions; who owns what, and the rules they share, ar
    Sonnet writes one more, with the ten added checks in its brief. Count: `S:/CurioClass/_scratch/push-2026-12-22/SONNET-VERDICT.md`.
 4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
    keep up with. If not, Opus writes and Sonnet does the fixes.
+
+**A unit's key pass does not cover course check days** (found 2026-12-22, later.csv L238): `keyread.py count` lists their
+unread questions, about 1,250 of 1,720. Read them with `keyread.py pack <course> C` before calling a course done.
 
 **Answer keys come before new units** (Lemay, 2026-12-22). On 2026-12-22 only 74 of 225 written units had a current key pass
 (65 failed, 43 incomplete, 35 never read, 8 changed). Each stream finishes the units it has started, then clears its keys;

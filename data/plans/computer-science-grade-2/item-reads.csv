@@ -18,8 +18,9 @@ s01-P1a1,9e2bab0d81a33f20,1595e44592422e6b,computer-science-grade-2-u01-20261220
 s01-P1a2,0cd64919c1dcd6c0,a6d3377f3e3cc0dc,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/kiosk.md=be3b0c44298fc1c14.de3a40e1cf59cfa2; courses/computer-science-grade-2/u01-1/tags.md=be3b0c44298fc1c14.b9bffb63c9c914c8
 s01-P1b,6d42de44b4777c8c,0075e5ddcb8a12b5,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/kiosk.md=be3b0c44298fc1c14.8fb8fa80745ef53d
 s01-P1c,39517ce8c132c928,09d92a773c3aed20,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/kiosk.md=be3b0c44298fc1c14.eb3936e4f46f8c2d
-s01-P2a,f55b94df5746d440,dbc3795609a7adb0,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/guide.md=be3b0c44298fc1c14.3e16e452302ad674
-s01-P2b,2b59537ad6a6ba4b,94b651b112eaa3ad,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/guide.md=be3b0c44298fc1c14.9357481991d4ae55
+s01-P2a,f55b94df5746d440,dbc3795609a7adb0,computer-science-grade-2-u01-20261222-1,2026-12-22,courses/computer-science-grade-2/u01-1/guide.md=be3b0c44298fc1c14.3e16e452302ad674
+s01-P2b,2b59537ad6a6ba4b,94b651b112eaa3ad,computer-science-grade-2-u01-20261222-1,2026-12-22,courses/computer-science-grade-2/u01-1/guide.md=be3b0c44298fc1c14.9357481991d4ae55
+s01-P2c,8f70949f37279162,dc75460ad11bb0d5,computer-science-grade-2-u01-20261222-1,2026-12-22,courses/computer-science-grade-2/u01-1/guide.md=be3b0c44298fc1c14.be8848f9aec751c7
 s01-P3a,30566ffc3008f82b,63173bddc5f66c45,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/ribbon.md=be3b0c44298fc1c14.db6cc46a4b945cec
 s01-P3b,9a09e81ee652cf44,d61e2cca4eeae6ce,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/ribbon.md=be3b0c44298fc1c14.2c50e999d450187f
 s01-P3c,833bf875da4c4efa,367948a3642bd65f,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/ribbon.md=be3b0c44298fc1c14.b401bc5ccc7af7a3
@@ -33,11 +34,15 @@ s01-X3c,a9e32d34aceb2d5f,6925e50da7275619,computer-science-grade-2-u01-20261220-
 s01-X4a,326d1d80d24e6f09,57e56016ca322b7f,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/invite.md=be3b0c44298fc1c14.c36834dfeb5f2a9d
 s01-X4b,05c6129e368b22cd,14181711e67c74f1,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/invite.md=be3b0c44298fc1c14.24c4970f3774ba1b
 s01-X4c,cd660b737209ec7c,7f5f17f6446b9d99,computer-science-grade-2-u01-20261220-1,2026-12-20,courses/computer-science-grade-2/u01-1/invite.md=be3b0c44298fc1c14.47f2c3bcae3660f3
-s02-E1,4739e98b7ea9103e,2971937eefe72878,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/fence.md=be3b0c44298fc1c14.dd42064ad5829320
-s02-E2,65b0de0d2526d484,e771acee85073be2,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/printmap.md=be3b0c44298fc1c14.78607848051e7355
-s02-E3,730965649c03544b,4ac2b93763f06fb8,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/notice.md=be3b0c44298fc1c14.c2713b307dfc025d
-s02-E4,4e37070bb51d4384,29df35226e136419,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/seats.md=be3b0c44298fc1c14.2ec1c0e915192af2
+s02-E1,4739e98b7ea9103e,cdf63a9b0ea13854,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d011.md=be3b0c44298fc1c14.a8dce2bfce092395; courses/computer-science-grade-2/u02-1/fence.md=be3b0c44298fc1c14.dd42064ad5829320
+s02-E2,65b0de0d2526d484,4396b9b508e09156,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d011.md=be3b0c44298fc1c14.a8dce2bfce092395; courses/computer-science-grade-2/u02-1/printmap.md=be3b0c44298fc1c14.78607848051e7355
+s02-E3,730965649c03544b,fd43d8d50f4a8e9d,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d011.md=be3b0c44298fc1c14.a8dce2bfce092395; courses/computer-science-grade-2/u02-1/notice.md=be3b0c44298fc1c14.c2713b307dfc025d
+s02-E4,4e37070bb51d4384,ab9bf9bef84552d5,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d011.md=be3b0c44298fc1c14.a8dce2bfce092395; courses/computer-science-grade-2/u02-1/seats.md=be3b0c44298fc1c14.2ec1c0e915192af2
+s02-P12-X2,e8836a118efeda1b,dfdc53e99c194618,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d012.md=be3b0c44298fc1c14.d9b006547f9943ca
+s02-P12-X3,2bfe34f5201f07db,f94f3f7983acc34b,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d012.md=be3b0c44298fc1c14.d9b006547f9943ca
+s02-P12-X4,43137102b9dba1d3,661478000205e6d4,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d012.md=be3b0c44298fc1c14.d9b006547f9943ca
 s02-X10,94c86a02f53e3f3c,2aadf319af9ccdbe,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/players.md=be3b0c44298fc1c14.4473ddb12a3d5522
+s02-X12,9caae07304b2fc9a,730535e36738a138,computer-science-grade-2-u02-20261222-1,2026-12-22,courses/computer-science-grade-2/u02-1/d012.md=be3b0c44298fc1c14.d9b006547f9943ca
 s02-X7,e9c164576b0f2f4e,e952890839cc2ffd,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/trace.md=be3b0c44298fc1c14.9480d7982445b3ff
 s02-X8,415af4fd0109b7d8,535e8454f1cd5c01,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/swap.md=be3b0c44298fc1c14.b67d6336b5cf1009
 s02-X9,3a2c74918da8ec4b,199a76bac7c57625,computer-science-grade-2-u02-20261220-1,2026-12-20,courses/computer-science-grade-2/u02-1/greet.md=be3b0c44298fc1c14.b30793b1e3a88e88

@@ -8,20 +8,20 @@ teacher_note: Private guide. Display assessment portions only during key review.
 ---
 # Unit 8 | Later components
 
-**Q4a** Kentucky remained in the Union, outside the designated rebellious areas. Credit application of the scope rule even if Q3b misstated it. Record a repeated scope gap once.
+**Q4a** The order covered only areas in rebellion. Kentucky stayed in the Union, so it was not one of them. If the child names areas in rebellion, also accept that Lincoln did not want Kentucky to leave the Union. Saying only that Kentucky was loyal repeats the question. Accept the Confederate states for areas in rebellion.
 
-**Q4b** 13th banned slavery nationally except punishment after conviction. 14th secured citizenship by birth or naturalization here under United States jurisdiction, due process and equal protection. 15th protected Black men's voting against denial for race, color or previous enslavement. It did not bar sex exclusions. Accept phrases and mark provisions separately.
+**Q4b** 13th: enslaved people became free across the country. Limit: it allowed forced work as punishment after conviction for a crime. 14th: any two of citizenship, equal protection and due process from the states. Limit: it did not promise the vote. 15th: Black men could not be kept from voting because of race. Limit: it left out women. Accept another true limit, such as: the 13th did not give the vote, the 14th did not make every Native person a citizen, or the 15th did not stop violence or other rules that kept Black men from voting. Phrases are enough. Citizenship covered people born or naturalized here and under United States jurisdiction. The child does not have to say so. Accept “Black men could vote” as the 15th change.
 
-**Q4c** Freed people sought the chance to buy homes because insecure land access threatened independence. Accept possible dependence on large landowners. No proof of a final decision.
+**Q4c** Without land of their own, they could have to live on and work other people's land. Large landowners could then control their work, pay or homes. Accept having to depend on former enslavers. E shows what people asked for. It does not show what the president decided. Accept that they could not farm for themselves or count on keeping a home.
 
-**Q5** War changed legal rights faster than daily life. Lasting freedom required organizing and enforcement. Accept the central relationship in the child's own words.
+**Q5** New laws were not enough by themselves. For freedom to last, people had to organize and the government had to protect their rights. Accept either people's action or government protection as what more was needed. A copied sentence or a list of topics does not count. Also accept that much more work was still needed, with no example.
 
-**Q6a** Norfolk Black citizens publicly argued for voting rights to defend their freedoms. Accept appeal or organized demand.
+**Q6a** Writing to the public could win supporters who would press lawmakers to act. Accept other sound ways a public letter could help. Do not credit a claim that this letter alone caused the 15th Amendment.
 
-**Q6b** Earlier laws already enabled Black participation like Chesnut's service. Adding constitutional protection against racial voting restrictions helped Black men choose representatives and participate in government. Accept links to officeholding without attributing his first election to the amendment.
+**Q6b** Governments could no longer keep Black men from voting because of race. Black voters could keep choosing leaders, including men such as Chesnut. Some Black men had voted and held office before 1870. Do not credit a claim that the amendment caused Chesnut's election. O does not give the date.
 
-**Q7a** Slavery drove secession and war. Emancipation changed legal status but left independence uncertain. Accept defensible supported alternatives covering causes and changes.
+**Q7a** Slavery was the reason states left and war came. The war ended slavery, but people still had to work for independent lives. Accept other claims the sources can support, if they answer both why the war happened and what it changed. Saying that freedom was unfinished is not required here. Do not count a gap from Q1c again.
 
-**Q7b** G opposes limits on territorial slavery. E asks to purchase land. Accept other accurate relevant details, including fears of Republican power and dependence. Credit details already in the answer.
+**Q7b** G: the delegates feared Republican power, or they opposed limits on slavery in the territories. E: freed people asked the president for a way to buy land. One correct detail from each is enough. Credit details already in the answer above.
 
-**Q7c** Opposition to limits shows why delegates sought secession. The appeal for land shows freedom still required ways to live independently. Accept sound links to the child's selections. Do not rescore selection or earlier land inference.
+**Q7c** The delegates fought limits on slavery, so G shows what secession defended. Freed people still needed land, so E shows that the end of slavery did not settle everything. Accept any sound link to the child's claim. Judge the links here, not the choice of details, and do not count a gap from Q4c again.

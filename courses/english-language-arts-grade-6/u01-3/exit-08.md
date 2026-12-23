@@ -8,6 +8,8 @@ teacher_note: Release only in Exit ticket on day 8. Use the large-print or acces
 ---
 # Day 8 exit ticket
 
+Name: ____________________________    Date: ______________
+
 **Tuesday’s survey**
 
 North is at the top.
@@ -25,12 +27,12 @@ North is at the top.
 
 **RI.6.1.** Which marked site had deeper water?
 
-__________________________________________
-
-__________________________________________
+| Your answer |
+|---|
+| <br><br><br>&nbsp; |
 
 **RI.6.1.** How well does the survey support calling the orchard knee-deep all Tuesday?
 
-__________________________________________
-
-__________________________________________
+| Your answer |
+|---|
+| <br><br><br><br><br>&nbsp; |

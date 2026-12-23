@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 What can you look for on a trail inside a building? In our town hall, guests follow a trail of clues. It leads from the front door to a hidden message. Every clue describes a detail of the building itself.
 
 A useful clue must last longer than a single day. A clue about a red chair may fail as soon as someone moves the chair. A pattern in the floor is likely to stay in the same place for a much longer time.
@@ -21,6 +22,7 @@ The trail maker also has to think about where a guest will stand. A colored wind
 Before the trail opens, two friends try it out on their own. One records every place where several answers seem possible. The other checks whether the next clue can be reached without using stairs.
 
 Their notes help the maker improve the trail. For example, a clue about a round window might send visitors toward either end of a long room. Adding a detail about the blue glass in the center of the circle could lead both friends to the same place. They test the new clue on the next pair of guests.
+<!-- reading-text:end -->
 
 ## Sources
 

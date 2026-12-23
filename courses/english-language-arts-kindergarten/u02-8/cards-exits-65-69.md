@@ -11,7 +11,7 @@ Days 67 and 68 use pages of the unit's own read-alouds, read aloud again; they a
 
 ## Day 65
 
-**Story card:** "At the school gate, hot sun shines on Mina and her aunt. They step under a tree. Mina feels glad it is cool." Three boxes: who, where, what happens. Six plan cards: Mina and her aunt; a bicycle; the school gate; the park; they step under the tree; the sun alone. **Ask:** "Put the plan cards in their boxes." Six children: "Which words told you?"
+**Story card:** "At the school gate, hot sun shines on Mina and her aunt. They step under a tree. Mina feels glad it is cool." Three boxes: who, where, what happens. Six plan cards: Mina and her aunt; a bicycle; the school gate; the park; they step under the tree; the sun alone. **Ask:** "Put one card in each box. Three cards will be left over." Six children: "Which words told you?"
 
 ## Day 66
 
@@ -23,7 +23,7 @@ Days 67 and 68 use pages of the unit's own read-alouds, read aloud again; they a
 
 ## Day 68
 
-**Story page:** section 4, page 2, of Yusuf and the Parcel (texts/gk-u2-03.md), read aloud again, words only. **Item a:** five pictures: Yusuf hears a rumble and presses his nose to the window; the plow pushes the snow to the side; the big flakes turn small; the orange light alone; the lamp post alone. "Which three pictures show things that happen in the story?" **Item b:** the same three pictures. "Put them in the order the words tell."
+**Story page:** section 4, page 2, of Yusuf and the Parcel (texts/gk-u2-03.md), read aloud again, words only. **Item a:** five pictures: the big flakes turn small; the orange light alone; Yusuf hears a rumble and presses his nose to the window; the lamp post alone; the plow pushes the snow to the side. "Which three pictures show things that happen in the story?" **Item b:** the same three pictures. "Put them in the order the words tell."
 
 ## Day 69
 
@@ -32,7 +32,7 @@ Days 67 and 68 use pages of the unit's own read-alouds, read aloud again; they a
 ## Key (teacher)
 
 - Day 65: Mina and her aunt in who; the school gate in where; they step under the tree in what happens. Not yet: the bicycle as who (G); the park as where (H); the sun alone as the event (I).
-- Day 66: The drawing shows the gray hat and tiny umbrella. For the oral answer accept a card detail or a detail identified as imagined, such as a smile. Mark the drawing and the oral response separately (D, A).
+- Day 66: The drawing shows the gray hat and tiny umbrella. For the oral answer accept any new detail the child would add, such as rain drops falling from Puff or a smile; a detail claimed to be on the card does not count. Mark the drawing and the oral response separately (D, A).
 - Day 67: a, the kitchen window on a rainy afternoon; not yet: the sunny morning or the bus shelter (H). b, a complete sentence with where or when ("Priya kneels by the kitchen window on a rainy afternoon."); not yet: the short sentence again (AF); "kitchen window" (AE).
 - Day 68: a, Yusuf at the window, the plow pushes the snow, the flakes turn small; not yet: the orange light alone or the lamp post alone as an event (I). b, in that order; not yet: the plow before the rumble (AH).
 - Day 69: a, Ona grinning and waving; not yet: the hill alone (AG). b, a question about a missing detail ("Who does Ona wave to?"); not yet: "What is for lunch?" (AW).

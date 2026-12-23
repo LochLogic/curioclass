@@ -11,7 +11,7 @@ use: Release at X124 only.
 
 ### Table continued
 
-| Water source | Percent of freshwater | Percent of total water |
+| Water source | Freshwater (parts of 100) | All water (parts of 100) |
 | --- | ---: | ---: |
 | Lakes, fresh | 0.26 | 0.007 |
 | Lakes, saline | | 0.006 |

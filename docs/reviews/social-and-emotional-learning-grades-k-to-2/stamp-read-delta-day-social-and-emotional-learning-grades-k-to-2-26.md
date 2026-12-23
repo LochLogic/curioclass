@@ -2,28 +2,34 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:26
 RIPPLE: none
 
-Read day 26 in full. The helpers are no longer announced as nearby; the teacher points and reads teacher, friend and Jo alone. Jo.md says where to point for alone.
+Silent air taps with eyes down keep the rhythm from passing between tables, and the scan fits.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| none | none | No finding. | None. |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts (FIRM 0, SOFT 0)
 
-**For the layer above:** none.
+## For the layer above
 
-**For the lower layers:** none.
+None.
 
-**Checked**
+## For the lower layers
 
-- Parts 4 + 2 + 1 + 5 + 5 + 3 = 20. Exit 45 + 45 + 15 + 60 + 15 s = 3 min.
-- Teacher prose 298 words, at home 130. The home swap sketches boat and people apart, so the same choice works there.
+None.
 
-| Exit | Taught or practiced before | Places looked for a giveaway | Result |
+## Late leans
+
+None.
+
+## Checked
+
+Day 4+2+1+5+5+3 = 20. Exit 45+45+15+6x10+15 = 180 s. At home 132 teacher words.
+
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
 |---|---|---|---|
-| X26a | d026.md:34 to 40 | jo.md, reading | Clear |
-| X26b | d026.md:34, 42, 46 | jo.md portraits, Work time cards (hidden), student page | "Jo alone" offered evenly |
-| X26c | d026.md:50 | jo.md drum | Clear; unchanged |
+| s03-X26a: Show Jo's first move.; s03-X26b: Show who Jo could ask. | Reach for tape.; Friend or teacher. | u03-2/d026.md:34 | Positions are held and scanned together; helpers read evenly (:58). |
+| s03-X26c: Show the drummer how to try the clap tip. | Two spaced taps. | u03-2/d026.md:36, :50 | The drum card shows the signal, not spacing; taps make no sound and other tables look at laps (:58). |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:26": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d026.md": "8273d73b32ae8c80"}} -->
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:26": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d026.md": "8e623cf13cc03c00"}} -->

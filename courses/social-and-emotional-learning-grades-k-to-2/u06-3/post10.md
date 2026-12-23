@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Goal left. Result right. Each needs a stamp. What shows how it went?
+teacher_note: Goal left. Result right. Each needs a stamp. Which letter shows how it went?
 ---
 # Post office 10
 

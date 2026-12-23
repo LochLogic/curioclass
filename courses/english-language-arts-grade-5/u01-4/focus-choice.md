@@ -7,12 +7,12 @@ credit: ours
 ---
 # Choose an opening
 
-*Invented for practice.*
+Look back at the paragraph in Cabbage where the table moves. It begins “They took the bowls off.”
 
-- Jia cleared the middle of the workbench.
-- Luis put the handles where everyone could reach them.
+- Who decides how far to turn?
+- Who says where the chairs go?
 
-Which opening fits the evidence?
+Which opening fits what happens?
 
-- Both students made the workbench easier to use.
-- Both students chose a snack to bring.
+- Maren lets other people make choices about the move.
+- Maren decides each step of the move.

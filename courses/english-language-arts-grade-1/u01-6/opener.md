@@ -44,5 +44,5 @@ Shown, shown with help, not yet seen. A child may pass. The observation sheet an
 Keep this key out of view. Say the word twice. Read the sentence on the slip with the word in place. Collect one slip per child. Accept equivalent details grounded in the passage. Record the support used.
 
 - **Day 25.** s01-X25. The sheet with the raised edge. For s01-X25-2, dictate **hubs**. Compare each sound in order.
-- **Day 26.** s01-X26. A change to the sides that lets a hand reach in: lower the sides, or open the front or top. For s01-X26-2, dictate **tags**. Compare each sound in order.
+- **Day 26.** s01-X26. A change to the sides that lets a hand reach in: lower the sides, or cut an opening in one side (the front). For s01-X26-2, dictate **tags**. Compare each sound in order.
 - **Day 27.** s01-X27v2. It lets the farmer stand up tall, so the farmer does not bend over all day. For s01-X27-2, dictate **dips**. Compare each sound in order.

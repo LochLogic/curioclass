@@ -63,7 +63,6 @@ s02-X45,beside the stool,,,AA,the bird's place given for the pail
 s02-X47,"a door, or wind, with no answer to who",,,F,the answer does not tell who
 s02-X47,no reply to the partner's second question,,,AS,the talk stops after one exchange
 s02-X48,boats,,,F,a thing with no weather told
-s02-X48,draws something other than the detail told,,,D,the drawing does not show the detail
 s02-X49bv2,the blanket,,,I,"a minor object, not the event"
 s02-X49bv2,the grapes,,,I,"a minor object, not the event"
 s02-X50bv2,to the park,,,H,"a place from an earlier page, not where they go now"
@@ -113,7 +112,7 @@ s02-G1c,two box,,,Y,plural es left off
 s02-G1d,a time offered for where,,,Z,the information a question word asks for is confused
 s02-G1d,a person offered for when,,,Z,the information a question word asks for is confused
 s02-G1e,says on the table for a bag placed under it,,,AA,the position word is reversed
-s02-P1a,em for the first sound,,,N,the letter name is given for the first sound
+s02-P1a,em for the first sound,,,AY,the letter name is given for the first sound
 s02-P1a,e for the middle sound,,,O,the wrong middle vowel
 s02-P1a,t for the last sound,,,P,the wrong final sound
 s02-P1b1,says the three sounds again with no word,,,Q,the sounds are not joined
@@ -182,7 +181,7 @@ s02-X68bv2,the plow before Yusuf hears the rumble,,,AH,events out of order
 s02-X69a,marks the hill alone,,,AG,the character reaction is omitted
 s02-X69b,asks What is for lunch?,,,AW,the question does not develop the card
 s02-X70a,marks the door and rain with no people,,,G,the place stands in for the character
-s02-X70a,marks Rafa and Mum at the beach,,,H,the wrong setting
+s02-X70a,marks Rafa and Mom at the beach,,,H,the wrong setting
 s02-X70b,names only the door,,,G,no person named
 s02-X70b,names the beach,,,H,the wrong setting
 s02-X71a,the lunch inside before the rain begins,,,AH,events out of order
@@ -201,7 +200,6 @@ s03-X81bv2,"says two facts side by side, for example: Grass. Flowers.",,,A,a lis
 s03-X82av2,marks the rolling truck or the rock,,,B,an arrow to something the words do not give as the reason
 s03-X82bv2,says because it is big,,,D,a reason the reading does not give
 s03-X82bv2,says because it moves,,,P,moving taken as proof of life
-s03-X82bv2,says It needs water. It grows. with no joining,,,A,two facts left unjoined
 s03-X83a,marks the deep-water whale,,,B,a drawing that does not show the stated detail
 s03-X83a,marks the whale with no word,,,C,a topic left unnamed
 s03-X83b,says It eats fish,,,D,a fact the reading does not give
@@ -343,7 +341,7 @@ s03-R99c,hands back the animal piece unchanged after the written feedback,,,AA,t
 s03-X102a,"The giraffe lying down asleep: ""Where does a giraffe sleep?""",,,E,a question the card cannot answer
 s03-X102a,"The acacia tree in the dark: ""What does the acacia look like at night?""",,,E,a question the card cannot answer
 s03-X102b,"says to ask a friend or guess, without the card",,,D,not from the source
-s03-X103av2,The same branch and bird with no arrow,,,A,facts named but not joined
+s03-X103av2,The branch and bird with no arrow,,,A,facts named but not joined
 s03-X103av2,The squirrel at the nest instead of the songbird,,,B,the picture does not show the stated detail
 s03-X103bv2,names the branches and the bird but not how they go together,,,A,facts named but not joined
 s03-X104a,The big white flower with no label strip,,,C,the topic is not named
@@ -361,21 +359,21 @@ s03-X108b,"points to the sentence about green, sharp leaves",,,E,a fact that doe
 s03-X111av2,The oak alone in summer,,,J,a picture of the tree again
 s03-X111av2,The bird at a birdhouse far from the tree,,,D,the page does not say it
 s03-X111bv2,"says words about the oak alone, not the birds",,,J,"the tree again, not who depends on it"
-s03-X112a,"Strip (b), ""Beeches are the best trees.""",,,D,"an opinion, not in the source"
-s03-X112a,"Strip (c), ""Wild turkeys gobble loudly.""",,,D,the card does not say it
+s03-X112a,"Strip (a), ""Beeches are the best trees.""",,,D,"an opinion, not in the source"
+s03-X112a,"Strip (b), ""Wild turkeys gobble loudly.""",,,D,the card does not say it
 s03-X113a,Draw a bigger aspen,,,J,the drawing does not carry the detail
 s03-X113a,A beaver asleep in a lodge with no link,,,A,facts named but not joined
 s03-X113b,points to the leaves sentence,,,J,the drawing does not carry the detail
 s03-X114a,"Note (1), ""Ash seeds have no wings.""",,,D,the card says the opposite
 s03-X114a,"Note (2), ""Rabbits eat ash leaves.""",,,D,the card does not say it
 s03-X114b,points to the winged-seeds sentence for note (3),,,AI,a fact credited to the wrong source
-s03-X115av2,"Explanation (b), facts listed with no link",,,A,facts named but not joined
+s03-X115av2,"Explanation (a), facts listed with no link",,,A,facts named but not joined
 s03-X115av2,"Explanation (c), no tree named",,,C,the topic is not named
 s03-X115bv2,"says ""maple"" and ""people"" only",,,A,facts named but not joined
-s03-X116a,"Strip (b), ""Persimmons are orange.""",,,E,"a fact about the tree, no dependent"
-s03-X116a,"Strip (c), ""Opossums like to climb.""",,,D,the card does not say it
+s03-X116a,"Strip (a), ""Persimmons are orange.""",,,E,"a fact about the tree, no dependent"
+s03-X116a,"Strip (b), ""Opossums like to climb.""",,,D,the card does not say it
 s03-X116b,points to the orange sentence,,,E,"a fact about the tree, no dependent"
-s03-X117av2,The maple with water and light and no squirrel,,,A,"one half only, not joined"
+s03-X117av2,"The maple with water, air and light and no squirrel",,,A,"one half only, not joined"
 s03-X117av2,A squirrel with seeds and no maple,,,A,"one half only, not joined"
 s03-X117bv2,"names only what the maple needs, not who depends on it",,,E,a fact about the tree alone
 s03-X118a,The mangrove with no fish,,,A,"one half only, not joined"
@@ -587,7 +585,7 @@ c2-Y13b,"Says a fact, not a question.",,,J,a statement is given for a question
 c2-Y14b,Says nothing.,,,J,no clarification is asked
 c2-Y15b,Tells about a game at home.,,,J,the text is replaced by what the child knows
 c2-Y16b,Draws a house.,,,O,the drawing leaves the topic
-c1-X79a,Says wi and g.,,,G,a sound is dropped
+c1-X79a,Says ha and m.,,,G,a sound is dropped
 c1-X79b,Writes ru.,,,L,a sound is left out
 c1-X79c,Gives the sound for the name.,,,A,a sound is given for a name
 c1-X79d,Tells about a pup at home.,,,J,the text is replaced by what the child knows
@@ -607,7 +605,7 @@ s02-X50bv2,at night,,,A,a time the story does not give
 s02-X51av2,"Yes, all clouds are white",,,A,an answer the page does not support
 s02-X51av2,"No, with no detail from the page",,,A,the answer gives no evidence from the page
 s02-X52bv2,"Tomas packs the blanket, then he jumps out of bed",,,J,events retold out of order
-s02-X52bv2,"Tomas jumps out of bed, with nothing after",,,x,one event only; no register letter names a one-event retell
+s02-X52bv2,"Tomas jumps out of bed, with nothing after",,,AV,one event only
 s02-X56d,A seal naps.,,,AF,repeats the sentence without expanding it
 s02-X56d,On the rock.,,,AE,a fragment: the where is said without the sentence
 s02-X66av2,draws a cloud with neither detail,,,D,the drawing does not show the details the card gives
@@ -701,7 +699,7 @@ s01-B14c,The writing team.,,,I,Author and illustrator roles are reversed.
 s01-B14d,Says the sentences.,,,I,Author and illustrator roles are reversed.
 s01-B3,Calls h en.,,,AA,A taught letter is given another letter's name.
 s01-B4,Starts on the right.,,,H,Print is followed from right to left.
-s01-B5,"Yes, the same letters always say the same word.",,,F,Reordering letters is thought to leave the spoken word unchanged.
+s01-B5,Nothing. The same letters always say the same word.,,,F,Reordering letters is thought to leave the spoken word unchanged.
 s01-B6,One box per letter.,,,G,Every letter is counted as a separate word.
 s01-B7,Names the requested letter tee and writes T.,,,AA,The spoken name confirms the confusion.
 s01-B8,t for the first sound,,,O,A different letter is written for a taught sound.
@@ -723,7 +721,7 @@ s01-T1,Only the bean bag as the topic.,,,K,One detail is named as the whole topi
 s01-T1b,Adds a boat sailing away.,,,A,An answer replaces the heard text with an unrelated idea.
 s01-T2,I have a toy.,,,E,A statement is offered when a question is needed.
 s01-T2b,A doll sings.,,,A,An answer replaces the heard text with an unrelated idea.
-s01-T3,Points to down only.,,,AD,A practice text's explicit movement is reversed.
+s01-T3,Points to the bean bag.,,,B,A chosen picture shows a different moment or action from the words.
 s01-T3b,Says the ball never rises despite the upward arrow.,,,AD,A practice text's explicit movement is reversed.
 s01-T4,It is a spring.,,,E,A statement is offered when a question is needed.
 s01-T4b,It only rolls sideways.,,,A,An answer replaces the heard text with an unrelated idea.
@@ -800,7 +798,7 @@ s01-X10f,Points to t.,,,AA,Points to a after w.
 s01-P11-2,Chooses t.,,,O,Holds up a.
 s01-X11f,Selects A.,,,O,Holds up T.
 s01-P12-2,Points inside hard.,,,G,Touches the space after the first hard.
-s01-X12f,Chooses toys from the picture.,,,S,Indicates I.
+s01-X12f,Points to toys.,,,S,Indicates I.
 s01-P13-2,Chooses march from its first letter.,,,S,Points to my.
 s01-X13f,Guesses cart.,,,S,Indicates my.
 s01-P14-2,Selects p.,,,AA,Selects h.
@@ -866,10 +864,10 @@ s02-X70F,/d/,,,N,A different initial sound was given.
 s02-X71F,/z/,,,N,A different initial sound was given.
 s02-X72F,/s/,,,N,A different initial sound was given.
 s02-X73F,/v/,,,N,A different initial sound was given.
-s03-X80F,/s/,,,x,Listen again for the two letters representing one sound.
-s03-X81F,/t/,,,x,Listen again for the two letters representing one sound.
-s03-X82F,/k/,,,x,Listen again for the two letters representing one sound.
-s03-X83F,/sh/,,,x,Listen again for the two letters representing one sound.
+s03-X80F,/s/,,,x,Listen again to the very first sound.
+s03-X81F,/t/,,,x,Listen again to the very first sound.
+s03-X82F,/k/,,,x,Listen again to the very first sound.
+s03-X83F,/sh/,,,x,Listen again to the very first sound.
 s03-X84F,Rebuilds do sound by sound.,,,S,Remap the remembered part and reread in a sentence.
 s03-X85F,rim,,,U,Reread the middle letter with its short sound.
 s03-X88F,yim,,,U,Reread the middle letter with its short sound.

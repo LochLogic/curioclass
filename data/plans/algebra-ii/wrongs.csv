@@ -33,7 +33,7 @@ s01-E2,(a) a(n) = a(n-1) - 4 with no a(1),,,D,gives the recurrence without the s
 s01-E2,(a) a(4) = 3,19-4*4,3,C,counts four changes from n = 1 instead of three
 s01-E3,The total is 36,9*2**2,36,F,"gives the last contribution, T(2), as the accumulated total"
 s01-E3,"T(n) = 9(2)^n is still correct, and 60 is a mistake in counting",,,E,keeps the model after contradictory new data
-s01-E4,(c) h(n) = 12n + 3,12*2+3,27,H,uses the output change without dividing by the three input steps
+s01-E4,(c) h(n) = 18n + 1,18*2+1,37,H,uses the output change without dividing by the three input steps
 s01-E4,(d) k(n) = 10(2)^n,10*2**3,80,C,counts from n = 0 when the first term is at n = 1
 s01-E4,(d) k(n) = 10(4)^(n-1),10*4**2,160,J,uses the ratio over two input steps as the ratio for one step
 s01-K1-1,6 moves,2*3,6,x,doubles the 2-disk count and forgets the move of the biggest disk; no register letter

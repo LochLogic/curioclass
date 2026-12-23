@@ -1,0 +1,12 @@
+---
+piece: blank
+course: math-grade-4
+unit: 2.3
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit slip, day 21
+
+<div style="height:4.5in;box-sizing:border-box;overflow:hidden;font-size:14pt;break-inside:avoid"><p style="margin:0">Name <span class="blank" style="width:3.4in"></span> &nbsp; Day 21 exit</p><p style="margin:.05in 0 0;line-height:1.18">Invented for practice. Two paper strips have the same length. One has 4/5 marked. The other has 8/12 marked. Which mark is farther along? Make the numerators match. Give an equation, a drawing and a reason.</p><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong>Equation:</strong></div><p style="margin:.05in 0 0">Drawing:</p><div style="border:1px solid #000;height:1.1in"></div><div style="border-bottom:1px solid #000;height:0.32in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong>Farther mark:</strong></div><div style="border-bottom:1px solid #000;height:0.32in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong>Reason:</strong></div><div style="border-bottom:1px solid #000;height:0.27in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong></strong></div></div>
+<div style="height:4.5in;box-sizing:border-box;overflow:hidden;font-size:14pt;break-inside:avoid;border-top:1px dashed #000;padding-top:.12in"><p style="margin:0">Name <span class="blank" style="width:3.4in"></span> &nbsp; Day 21 exit</p><p style="margin:.05in 0 0;line-height:1.18">Invented for practice. Two paper strips have the same length. One has 4/5 marked. The other has 8/12 marked. Which mark is farther along? Make the numerators match. Give an equation, a drawing and a reason.</p><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong>Equation:</strong></div><p style="margin:.05in 0 0">Drawing:</p><div style="border:1px solid #000;height:1.1in"></div><div style="border-bottom:1px solid #000;height:0.32in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong>Farther mark:</strong></div><div style="border-bottom:1px solid #000;height:0.32in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong>Reason:</strong></div><div style="border-bottom:1px solid #000;height:0.27in;box-sizing:border-box;padding-top:.1in;line-height:1.1"><strong></strong></div></div>

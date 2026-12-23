@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Letters lie loose. Make a one-step plan.
+teacher_note: Letters lie loose. Show a goal and one step.
 ---
 # Post office 9
 

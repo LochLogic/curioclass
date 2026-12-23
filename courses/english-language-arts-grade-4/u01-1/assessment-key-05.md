@@ -23,7 +23,7 @@ Answer: states a purpose and explains actual passage meaning. Record actual word
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: states a purpose and explains an actual passage detail. | Gives a claim absent from the assigned passage.
+Example: Observer: states a purpose and explains an actual passage detail.
 
 Wrong: Gives a claim absent from the assigned passage. (A).
 
@@ -37,7 +37,7 @@ Answer: reads prose and poetry accurately with meaningful pace/expression on suc
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings. | Observer: ignores phrase and sentence boundaries.
+Example: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings.
 
 Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
@@ -51,7 +51,7 @@ Answer: checks letters and context to confirm or correct, then rereads. Record a
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: checks all printed parts and context, then rereads. | Substitutes another word without checking letters.
+Example: Observer: checks all printed parts and context, then rereads.
 
 Wrong: Substitutes another word without checking letters. (H).
 
@@ -65,7 +65,7 @@ Answer: states a purpose and explains actual passage meaning. Record actual word
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: states a purpose and explains an actual passage detail. | Gives a claim absent from the assigned passage.
+Example: Observer: states a purpose and explains an actual passage detail.
 
 Wrong: Gives a claim absent from the assigned passage. (A).
 
@@ -79,7 +79,7 @@ Answer: reads prose and poetry accurately with meaningful pace/expression on suc
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings. | Observer: ignores phrase and sentence boundaries.
+Example: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings.
 
 Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
@@ -93,7 +93,7 @@ Answer: checks letters and context to confirm or correct, then rereads. Record a
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: checks all printed parts and context, then rereads. | Substitutes another word without checking letters.
+Example: Observer: checks all printed parts and context, then rereads.
 
 Wrong: Substitutes another word without checking letters. (H).
 
@@ -107,6 +107,6 @@ Answer: states a purpose and explains actual passage meaning. Record actual word
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: states a purpose and explains an actual passage detail. | Gives a claim absent from the assigned passage.
+Example: Observer: states a purpose and explains an actual passage detail.
 
 Wrong: Gives a claim absent from the assigned passage. (A).

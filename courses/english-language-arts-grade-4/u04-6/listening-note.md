@@ -9,8 +9,10 @@ credit: ours
 
 My name _______________________  Speaker _______________________
 
-Record one reason you heard and the evidence the speaker gave.
+Record one reason your assigned speaker gave.
 
 Reason ________________________________________________________
+
+Record one detail the speaker offered to support that reason.
 
 Evidence ______________________________________________________

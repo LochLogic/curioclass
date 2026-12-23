@@ -14,7 +14,7 @@ Review sentence combining from grade 4. Check that the same events and actors su
 
 ## Before class
 
-Set out the dated diagnostic draft, the editor practice text, the device log and the sealed exit leaves. Keep the three word probe cards and key separate. Dictate the words before showing print. Check the prior word logs and retain spelling, each actual oral reading and strategy evidence separately. On day 75, use a new practice passage for the managed exchange before releasing the exit and keep the discussion record distinct from source-note and device evidence.
+Set out the dated diagnostic draft, the editor practice text, the device log and the sealed exit leaves. Keep both cards private and hold word-key-75.md for staff. Hear isolated words before sentences. Collect all cards before dictation. Give the strategy slip after spelling. Check the prior word logs and retain spelling, each actual oral reading and strategy evidence separately. On day 75, use a new practice passage for the managed exchange before releasing the exit and keep the discussion record distinct from source-note and device evidence.
 
 ## Classroom device and paper routes
 

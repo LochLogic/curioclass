@@ -14,21 +14,16 @@ Coverture generally gave husbands control of wives' property.
 
 Chart 74 Invented for practice
 
-1. Printer publishes criticism of Congress.  
-2. 1791 farmer keeps musket at home.  
-3. Peacetime housing of soldiers without homeowner consent.  
-4. Shop search warrant names no place.  
-5. Same government retries acquitted man for same crime.  
-6. Theft defendant requests counsel and speedy public trial.  
-7. Neighbors request federal jury, $50 common-law debt.  
-8. Huge bail for a minor offense.  
-9. Unlisted right declared lost.  
-10. Congress sets a town library's hours.  
-
-Timeline 74 Invented for practice
-
-Invented for practice. Your timeline runs from 1800 to 1840 in equal 10-year spaces. Place a mill (1804), a bridge (1815), a school (1822) and a library (1838).  
-Invented for practice. A road was built from 1806 to 1812. A ferry ran from 1814 to 1820. A market ran from 1809 to 1830. Name two that went on at the same time, with the years they shared.  
+1. Shop search warrant names no place.  
+2. Unlisted right declared lost.  
+3. Printer publishes criticism of Congress.  
+4. Huge bail for a minor offense.  
+5. 1791 farmer keeps musket at home.  
+6. Congress sets a town library's hours.  
+7. Theft defendant requests counsel and speedy public trial.  
+8. Peacetime housing of soldiers without homeowner consent.  
+9. Same government retries acquitted man for same crime.  
+10. Neighbors request federal jury, $50 common-law debt.  
 
 Amendment summaries
 

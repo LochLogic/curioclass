@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 4.6
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, section 4.6
 
@@ -11,7 +12,7 @@ Teacher copy. Keep keys covered. Draw the choices on the board in a mixed order 
 
 ## Day 145
 
-**s04-X145av2.** Reread aloud page 2 of Marks Outside. Show three pictures: a bird flying through a big gap between marks, five windows with dots, lines and tape, a smiling child. Say: "Which picture shows the writer's reason?" Take every child's response.
+**s04-X145av2.** Reread aloud page 2 of Marks Outside. Show three pictures: five windows with dots, lines and tape, a bird flying through a big gap between marks, a smiling child. Say: "Which picture shows the writer's reason?" Take every child's response.
 
 Key. The bird flying through the big gap: marks go close together because a bird flies through a big gap. Watch for the five windows with dots, lines and tape (C) / the smiling child (AA).
 
@@ -37,7 +38,7 @@ Key. The shirt with no sleeves. Watch for a shirt with long sleeves (F).
 
 **s04-X146b.** This card is invented for practice. Show the card and read it aloud: "A girl yelps. Yesterday she yelped." Say: "Say how yelps and yelped are alike." Take every child's response.
 
-Key. "Both come from yelp." Watch for They are different words (G).
+Key. "Both come from yelp." (Saying both have yelp in them also counts.) Watch for They are different words (G).
 
 **s04-X146c.** Show page 3 of Birds Help Animals, the picture of the hawk, the crow and the raccoon. Say: "Say why animals need birds." Take every child's response.
 

@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 3.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Hand out the separate D1 to D3 leaf. Read D4 twice from the private script. Keep the cold first response and later independent correction separate.
+teacher_note: Use this as the day 118 student page. Print each item once. Hand out the separate D1 to D3 leaf. Read D4 twice from the private script. Keep the cold first response and later independent correction separate.
 ---
 # Day 118 response sheet
 
@@ -22,15 +22,15 @@ Caretaker’s account __________________________________________________________
 
 How does the example support the first proposal about seeds?
 
-Point _______________________ Reason _________________________
+How the example fits ______________________________________________
 
-Detail ____________________________________________________________
+____________________________________________________________
 
 How does the example support the second proposal about flowers?
 
-Point _______________________ Reason _________________________
+How the example fits ______________________________________________
 
-Detail ____________________________________________________________
+____________________________________________________________
 
 ## D4
 

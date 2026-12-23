@@ -8,6 +8,8 @@ teacher_note: Release only in Exit ticket on day 13. Use the large-print or acce
 ---
 # Paz reader card
 
+Name: ____________________________    Date: ______________
+
 (1) While the dough rested, / Paz set out a tray.
 (2) When the dough sprang back, / Paz covered it again.
 
@@ -17,6 +19,6 @@ A slash shows where a phrase ends.
 
 **Write.** How would you summarize Paz’s response without judging it?
 
-______________________________
-
-______________________________
+| Your summary |
+|---|
+| <br><br><br><br><br><br><br><br>&nbsp; |

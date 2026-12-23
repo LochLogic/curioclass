@@ -9,12 +9,13 @@ credit: Curio Class original writing, CC BY 4.0.
 
 Teacher: print only the current day. Keep covered until the exit part.
 Half-sheet ticket; no teacher key on this master.
+Print exit-map-47.svg and exit-map-48.svg separately, at their stated size.
 
 ## Day 47: held form
 
 Name: __________________
 
-Use the separate exit-map-47.svg. Print at its stated size.
+Use Exit map 47.
 
 <!-- item: s04-X47a -->
 Mark Trenton and Saratoga on Exit map 47.
@@ -34,7 +35,7 @@ ________________________________________________________________
 
 Name: __________________
 
-Use the separate exit-map-48.svg. Print at its stated size.
+Use Exit map 48.
 
 <!-- item: s04-X48a -->
 Mark Valley Forge and Yorktown on Exit map 48.
@@ -55,7 +56,7 @@ ________________________________________________________________
 Name: __________________
 
 <!-- item: s04-X49a -->
-Route card: French equipment reaches American forces. Spanish supplies feed forces fighting Britain along the Gulf. Dutch merchants supply arms. Explain why winning alone is an inadequate account.
+Route card: French equipment reaches American forces. Spanish supplies feed forces fighting Britain along the Gulf. Dutch merchants supply arms. Why is 'the Americans won by themselves' not the whole story?
 
 ________________________________________________________________
 
@@ -72,23 +73,22 @@ ________________________________________________________________
 
 Name: __________________
 
-Packet E50, original factual summaries, not quotations.
+Packet E50: Original summaries.
 The Oneida Indian Nation describes allies helping American forces at Oriskany in 1777.
-The Bay of Quinte ancestry account reports British alliance after initial neutrality.
-That ancestry detail remains browser check; omit it from scoring until confirmed.
+Most Haudenosaunee nations supported Britain. The Oneida are Haudenosaunee too.
 Free and enslaved Black participants fought on both sides. Service did not ensure freedom.
 Made-up households: one supports Britain; another avoids both armies for safety.
-Credits: s04-X50O; s04-X50B; s04-bay-browser. Modern facts only; household cases invented.
+Sources: Oneida Indian Nation; National Park Service; Shirley Ann Wilson Moore.
 
 <!-- item: s04-X50a -->
-Use Packet E50 to correct this claim: Ancestry decided sides. All colonists supported independence. Native nations all supported Britain. Every Black fighter was enslaved and gained freedom.
+Each sentence below is false. For each one, write what was true and the Packet E50 fact that corrects it. A. Ancestry decided sides. B. All colonists supported independence. C. Native nations all supported Britain. D. Every Black fighter was enslaved and gained freedom.
 
 ________________________________________________________________
 
 ________________________________________________________________
 
 <!-- item: s04-X50b -->
-Explain why avoiding armies does not establish indifference.
+The second household in Packet E50 avoided both armies. Someone says, "They did not care about the war." Use the packet to explain why that is not proved.
 
 ________________________________________________________________
 
@@ -101,7 +101,7 @@ Name: __________________
 Profiles E51, original factual summaries.
 George III opposed independence, supporting continued British authority during the war.
 Madison helped propose the 1786 Annapolis meeting to discuss commercial problems.
-Credits: s04-X51G; s04-X51M. Facts only; wording ours.
+Sources: Royal Household; National Archives.
 
 <!-- item: s04-X51 -->
 Using Profiles E51, compare the leaders' actions and effects.

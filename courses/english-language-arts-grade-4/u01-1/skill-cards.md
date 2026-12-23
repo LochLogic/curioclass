@@ -9,25 +9,25 @@ credit: ours
 
 ## Day 1
 
-Read sunset and robot. Mark their syllables. Check the spelling of latch in the reference.
+In the second gate try, find the word that tells when Ben caught the gate. Mark its syllables. Then find the word that names the loose part. Check its spelling in the reference.
 
 Chunks and correction: ________________________________________
 
 ## Day 2
 
-Read cabin and hotel. Mark their syllables. Check notebok against notebook. Correct it.
+In September 7, find what Omar says the shelf is waiting for. Then find where Ben tries to put noises. Mark the syllables in both words. Check notebok against Ben's word in line 2 of September 4. Correct it.
 
 Chunks and correction: ________________________________________
 
 ## Day 3
 
-Read music and basket. Mark syllables. Check the spelling of notebook against the reference.
+In October 2, find when Ben watches the doorstop. In October 12, find what the sleeves swallow. Mark the syllables in both words. Then check your spelling of the thing where Ben writes three questions in October 16.
 
 Chunks and correction: ________________________________________
 
 ## Day 4
 
-Read tulip and rabbit. Mark syllables. Check the spelling of latch against the reference.
+In October 16, find what Leila draws with a folded corner. In XXII, find the birds beside the wheelbarrow. Mark the syllables in both words. Then check your spelling of the loose gate part in September 4.
 
 Chunks and correction: ________________________________________
 

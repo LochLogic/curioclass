@@ -7,13 +7,15 @@ credit: ours
 ---
 # Essay plan
 
+Use your own research. File this working copy in your folder.
+
 Name ____________________________  Date __________
 
 Reader ______________________    Purpose __________________________
 
 Topic _____________________________________________________________
 
-| My heading | Details that belong together | Source locations |
+| Working idea | Details that belong together | Notes to revisit |
 |---|---|---|
 | __________________ | _________________________ | __________________ |
 | __________________ | _________________________ | __________________ |

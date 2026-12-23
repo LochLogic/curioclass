@@ -2,37 +2,25 @@ STATUS: PASS
 Line: delta unit:physical-education-grades-k-to-2:10
 RIPPLE: none
 
-The changed lines of unit 10 were read cold with the plan, rows and days below them. They agree with u10-1.md and the pages for days 109 to 111, including where items 5, 6 and 7 are now asked.
+The feeling question moves from the day 109 watch to the check days, day 109 keeps the cheer and the restart, item 1 names the waist to chest window, and the check-day minutes are rewritten. The plan holds together and agrees with the frame and days.csv.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| d107.md:14, d108.md:14 | SOFT | Pre-existing below the unit: reminder visits "first three runs" against four runs in u10-1.md:156-158. | "across the four warm-up runs on the tossing side" |
+No findings.
 
-## Counts
+Counts: 0 FIRM, 0 SOFT.
 
-FIRM 0, SOFT 1.
+For the layer above: days.csv, day 109, `shows` names the toss items only, though its note now says both conduct marks (s10-E6, s10-E7) are recorded that day. Soft: the two could be named there.
+For the lower layers: none
 
-## For the layer above
+Checked:
+- Day 109: 4 + 4 + 4 + 6 + 7 = 25 seconds, plus 7 = 32. Thirty turns are 16 minutes, six changes of 10 seconds are 1 more, so 17 of 18 minutes.
+- Check days: 30 + 60 + 5 x 45 = 315 seconds a group, 15:45 for three groups, 1:15 spare of 17. A visit: 5 x 3 + 4 x 3 + 3 = 30, plus 15. Time outside the own group: 17:00 less 5:15 = 11:45. Both day clocks total 30.
+- About five minutes a group matches the exception for unit 10 in the frame. Conduct recorded on the last Fluency day and carried, and the feeling question asked in the check, match the frame row for unit 10.
+- Day list rows 109, 110 and 111 match days.csv, S3.2.2 on day 109 included.
+- Items 1, 2, 5, 6 and 7 match items.csv in wording and key. The waist to chest window is now asked for in the stem.
+- Marking words fit DEFAULTS.md: shown, shown with help, not yet seen.
+- The safety paragraph is unchanged. The new lines keep others in view, on personal spots and facing away. The second ball stays at the mark.
 
-Frame check table (frame.md about line 73) says two to three minutes a group. Unit 10 gives 5:15 a group, three groups a day over two days, and this fits. Align the frame wording when it is next opened.
-
-## For the lower layers
-
-No change needed because of this edit.
-
-## Checked
-
-Item 5 sits on 110 and 111 and items 6 and 7 are carried from 109 in the unit, section, day pages, rows and record. 109: 32 s x30=16 min, +60 s=17 of 18 min. 110 and 111: 315 s x3=15:45 of 17 min.
-
-| Question | Taught or practised first at | Not copyable: place looked |
-|---|---|---|
-| E1 underhand toss | d102 to d109 (cues d102:43) | No footprints or cards out, others face away (d110:40, d111:42) |
-| E2 opposite foot | d102:43 | Same |
-| E5 feeling | d103:41, d108:51 | Portraits sealed, shields folded (d110:40, d111:42) |
-| E6 kind words | d103:43 to 57 | Next child out of earshot (d109:51) |
-| E7 taking turns | d106:41 to 55 | Same (d109:51) |
-
-Rendered art was not judged (text and labels only). Source pages were not opened live. Nothing was tried in a room.
+Fixed and re-checked: none. This reader edits nothing. The gate and the unit plan checker were not run.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:physical-education-grades-k-to-2:10": {"docs/courses/physical-education-grades-k-to-2/s10.md": "ea2f5257f95d4eac"}} -->
+<!-- read-hashes {"unit:physical-education-grades-k-to-2:10": {"docs/courses/physical-education-grades-k-to-2/s10.md": "9572e4a852486fd7"}} -->
