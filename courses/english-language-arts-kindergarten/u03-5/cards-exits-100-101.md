@@ -17,7 +17,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 **Topic b.** On the same reading, ask every child, "What will you say when you share the comparison?"
 
-**Foundations F.** Show these words on separate cards in mixed order without pictures. was, his. Read the words. No second turn.
+**Foundations F.** Show these words on separate cards in mixed order without pictures. was, his. Read the words. Read them right away, without sounding out. No second turn.
 
 ## Day 101 card E101
 

@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 3.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Check cards: C1 (the trunk page), T1 and P1
 

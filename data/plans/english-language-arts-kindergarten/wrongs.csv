@@ -200,7 +200,6 @@ s03-X81bv2,"says two facts side by side, for example: Grass. Flowers.",,,A,a lis
 s03-X82av2,marks the rolling truck or the rock,,,B,an arrow to something the words do not give as the reason
 s03-X82bv2,says because it is big,,,D,a reason the reading does not give
 s03-X82bv2,says because it moves,,,P,moving taken as proof of life
-s03-X82bv2,says It needs water. It grows. with no joining,,,A,two facts left unjoined
 s03-X83a,marks the deep-water whale,,,B,a drawing that does not show the stated detail
 s03-X83a,marks the whale with no word,,,C,a topic left unnamed
 s03-X83b,says It eats fish,,,D,a fact the reading does not give
@@ -865,10 +864,10 @@ s02-X70F,/d/,,,N,A different initial sound was given.
 s02-X71F,/z/,,,N,A different initial sound was given.
 s02-X72F,/s/,,,N,A different initial sound was given.
 s02-X73F,/v/,,,N,A different initial sound was given.
-s03-X80F,/s/,,,x,Listen again for the two letters representing one sound.
-s03-X81F,/t/,,,x,Listen again for the two letters representing one sound.
-s03-X82F,/k/,,,x,Listen again for the two letters representing one sound.
-s03-X83F,/sh/,,,x,Listen again for the two letters representing one sound.
+s03-X80F,/s/,,,x,Listen again to the very first sound.
+s03-X81F,/t/,,,x,Listen again to the very first sound.
+s03-X82F,/k/,,,x,Listen again to the very first sound.
+s03-X83F,/sh/,,,x,Listen again to the very first sound.
 s03-X84F,Rebuilds do sound by sound.,,,S,Remap the remembered part and reread in a sentence.
 s03-X85F,rim,,,U,Reread the middle letter with its short sound.
 s03-X88F,yim,,,U,Reread the middle letter with its short sound.

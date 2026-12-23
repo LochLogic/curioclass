@@ -26,7 +26,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 **Topic b.** On the same reading, ask every child, "Show me the line."
 
-**Foundations F.** Show these words on separate cards in mixed order without pictures. are, with, will. Read the words. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
+**Foundations F.** Show these words on separate cards in mixed order without pictures. are, with, will. Read the words. Read them right away, without sounding out. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 117 card E117
 

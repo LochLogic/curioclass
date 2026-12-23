@@ -49,7 +49,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 **Topic b.** On the same reading, ask every child, Which words tell us that time went by?
 
-**Foundations F.** Show these words on separate cards in mixed order without pictures. to, do. Read the words. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
+**Foundations F.** Show these words on separate cards in mixed order without pictures. to, do. Read the words. Read them right away, without sounding out. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Key (teacher)
 
@@ -75,7 +75,7 @@ Record a, b and F separately for all 30. Use shown, shown with help or not yet s
 
 - **a.** The tree with arrows in for water, air and light, and a seed beside it. Watch for choosing the rolling truck or the rock (B).
 
-- **b.** it needs water, air and light, it grows and it makes seeds (one need or one thing it does is enough). Watch for saying because it is big (D). says because it moves (P). says It needs water. It grows. with no joining (A).
+- **b.** it needs water, air and light, it grows and it makes seeds (one need or one thing it does is enough). Watch for saying because it is big (D). says because it moves (P).
 
 - **F.** /ch/. Watch for /k/ (first sound).
 
