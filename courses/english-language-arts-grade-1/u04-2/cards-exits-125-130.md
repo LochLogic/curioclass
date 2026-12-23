@@ -70,7 +70,7 @@ Key. Such as: each child goes to a place, then finds a bird on the ground. Watch
 
 Key. Such as: Ben runs to the gate; Nia walks to the bench. Watch for Ben walks to the bench (AB).
 
-**s04-X127d.** Show page 11 of Ben and the Bird with the last line covered. Say: "Say what Ms. Torres tells them to do, the way she says it." Take every child's response.
+**s04-X127d.** Show page 11 of Ben and the Bird. Read the last line of page 11 aloud once, then cover it. Say: "Say what Ms. Torres tells them to do, the way she says it." Take every child's response.
 
 Key. Stay back and keep it quiet, said in order with a pause between the two parts and a kind voice. Watch for all the words in one rush with no pause (x).
 

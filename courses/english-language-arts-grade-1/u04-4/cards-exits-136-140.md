@@ -84,7 +84,7 @@ Key. The page with the clear-floor reason. Watch for the page that repeats I lik
 
 Key. "A clear floor keeps feet safe." Watch for Red is nice (B).
 
-**s04-X140c.** This card is invented for practice. The same card stays in view; read it again if the child asks: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Say: "Say a question you would ask this writer. Start with I wonder." Take every child's response.
+**s04-X140c.** This card is invented for practice. The same card stays in view; read it again if the child asks: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Say: "Say a kind question you would ask this writer. Start with I wonder." Take every child's response.
 
 Key. Such as: "I wonder why we should tidy up." Watch for that page is bad (x) / I like red too (B).
 
