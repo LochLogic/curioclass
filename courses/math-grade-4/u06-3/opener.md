@@ -17,15 +17,15 @@ Sixths added to sixths are sixths; the size of the part does not change. Prices 
 
 ## Before day 89
 
-Copy Time and Price Stories and the two-sided exit sheet at 100 percent. Lay out the day 88 sheets and list the small group. Before day 93, take the unit table off the wall and put each student’s six sheets in a folder.
+Copy Time and Price Stories and the two-sided exit sheet at 100 percent. Lay out the day 88 sheets and list the small group. Before day 93, turn the wall list to face the wall, and put each student’s six sheets in a folder.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
 | 89 | Time and Price Stories | exit sheet, two sides; colored pencils |
-| 90 | Weight and Volume Problems | exit sheet, two sides; rulers |
-| 91 | Fraction Lengths and Yards | exit sheet, two sides; rulers; a yard strip of paper |
-| 92 | Around the Edge | exit slip, grid paper, rulers |
-| 93 | Rectangles in Smaller Units | exit slip, each student’s folder of six sheets |
+| 90 | Weight and Volume Problems | exit sheet, two sides; rulers; colored pencils |
+| 91 | Fraction Lengths and Yards | exit sheet, two sides; rulers; colored pencils; a yard strip of paper |
+| 92 | Around the Edge | exit slip, grid paper, rulers, colored pencils |
+| 93 | Rectangles in Smaller Units | exit slip, grid paper, rulers, each student’s folder of six sheets |
 
 ## Teacher: errors to watch
 
