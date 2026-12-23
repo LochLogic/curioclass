@@ -1123,6 +1123,7 @@ table { border-collapse: collapse; width: 100%; margin: .4em 0; } th, td { borde
 .foot { font-size: 9pt; margin-top: 1em; border-top: 1px solid #000; padding-top: .3em; }
 .blank.fblank { width: .8in; height: 1.6em; }   /* a line holding one stands about 2em: room for a stacked fraction */
 .student hr.write { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }   /* an answer line: room to write above it */
+.fill { white-space: nowrap; } .fill::before { content: ""; display: inline-block; height: .29in; }   /* a labelled blank: a line about .36 in tall */
 .student hr.write.early { margin-top: .5in; } .student hr.write.middle { margin-top: .375in; }
 """
 
@@ -1289,6 +1290,22 @@ class WriteLines(markdown.extensions.Extension):
                 if typed >= 4 and new:   # lines before this one in the block are parsed first, so it is the last
                     new[-1].set('class', cls)
         md.parser.blockprocessors.register(Rule(md.parser), 'hr', 50)
+
+
+FILL = re.compile(r'(?:(?:&#95;)+(?:&#8203;)?)+')
+
+
+def fill_lines(h):
+    """Labelled blanks set one under another ("Where it happens: ____") in a list or one paragraph printed .28 in apart,
+    too close to write on. Each long blank there is marked, and the print style makes its line taller; the words and the
+    length of the blank do not change (L242, 2026-12-22)."""
+    def one(m):
+        runs = [r for r in FILL.finditer(m[0]) if r[0].count('&#95;') >= 12]
+        if len(runs) < 2 or m[1] == 'p' and not re.search(r'&#95;\s*(?:<br ?/?>)?\s*\n', m[0]):
+            return m[0]
+        return FILL.sub(lambda r: '&#8203;'.join('<span class="fill">%s</span>' % x for x in r[0].split('&#8203;') if x)
+                        if r[0].count('&#95;') >= 12 else r[0], m[0])
+    return re.sub(r'<(ul|ol|p)>.*?</\1>', one, h, flags=re.S)
 
 
 def lines_style(body, course):
@@ -3501,7 +3518,7 @@ def build_piece(p, items, wrongs, errors):
     if kind == 'blank':   # a student sheet printed as written (its markup may lay out boxes), with the foot line
         # grades 9 to 12 read source sheets at 11 point, images held to a third of a page (fixer, social studies probe, 2026-11-15)
         hs = '<style>body.student { font-size: 11pt; line-height: 1.35; } body.student img { max-height: 2.5in; max-width: 100%; }</style>'             if (grade(course) or 0) >= 9 else ''
-        sheet = mdh(body, WriteLines(course))
+        sheet = fill_lines(mdh(body, WriteLines(course)))
         put(out / (name + '-student.html'), page(title, '%s<h1>%s</h1>%s%s' % (
             lines_style(sheet, course) + hs, html.escape(title), sheet, unit_foot(h, course, name)), 'student'))
         return out
