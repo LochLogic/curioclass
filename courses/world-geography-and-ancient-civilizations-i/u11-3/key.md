@@ -45,17 +45,23 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P152-1** Moche people could grow food in a dry place because they built canals. Row 6 of the Report check. Tick or circle it on day 153. Accept so, since or as a result. (H)
 
+**s11-P152-2** It mattered because more people could borrow books. Accept any effect on people. (H)
+
 **s11-X152** Canals carried water to the fields, so farmers grew extra grain. Potters received some of the grain, so they had time to make pots. Score two parts, the order and one link that tells why. The three lines in order with no link earn one part. (H)
 
 **s11-P153-1** Someone might say pots tell us nothing. I would reply that a mold shows how potters worked. The reply needs a detail or a reason. (T)
 
 **s11-P153-2** The jar was made at that time, so it shows the potter’s own work. Only one source tells about farming. Do not count the agreement or the limit from row 5 again. Row 7 of the Report check. Tick or circle it on day 154. (O)
 
+**s11-P153-3** A detail from each source, with its credit. Accept a clear answer to the question, a reply to someone who disagrees, or one thing that the sources cannot show. (H)
+
 **s11-X153** No. It was traced from Picture A. Accept that B copies A, or that nobody looked at a new object. (F)
 
 **s11-X153b** It says that all families had plenty, but the picture shows only the ruler’s baskets. Accept that it needs evidence from ordinary homes, that a ruler may have wanted to look rich, or that it uses only one real source. (O T)
 
 **s11-P154-1** The jar shows skilled work. It is uncertain who used the jar. (T)
+
+**s11-P154-2** How many people there could write. Accept any real gap, such as who used the jar or what most people wrote. (T)
 
 **s11-X154** They may have come over the pass. We do not know if anyone crossed there with them. Score two parts. Accept “from the highlands” for the first part. Accept who brought them, when or why for the second. (T)
 

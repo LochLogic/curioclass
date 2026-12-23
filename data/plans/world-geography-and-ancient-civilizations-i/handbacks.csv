@@ -706,7 +706,7 @@ from_day,to_day,what,where,minutes,error,note
 153,154,s11-P153-2,Warm-up,0,O,"Ticked or circled with row 7 of the Report check on day 154, during On your own."
 153,154,s11-X153,Warm-up,4,F,Private contrast and independent retry.
 153,154,s11-X153b,Warm-up,0,O,Returned with X153 on the same slip.
-154,156,s11-P154-1,Return,0,T,Peer notes go back with the report. No mark.
+154,156,s11-P154-1,Return,0,T,"Checked in class. Stays in the folder with the peer notes, and students take it out on day 156. No mark."
 154,156,s11-X154,Return,0,T,Marked on the evening of day 154.
 154,156,s11-X154b,Return,0,G,Marked on the evening of day 154.
 155,156,s11-E1-1,Return,1,I,Return together in five minutes. Repair one priority in the groups.
@@ -743,3 +743,6 @@ from_day,to_day,what,where,minutes,error,note
 148,149,s11-P148-5,own,0,,Checked in class. Stays in the folder. No class time of its own.
 150,151,s11-P150-4,own,0,U,Checked in class. Stays in the folder. No class time of its own.
 151,152,s11-P151-3,own,0,F,Checked in class. Stays in the folder. No class time of its own.
+152,153,s11-P152-2,own,0,H,Checked in class. Stays in the folder. No class time of its own.
+153,154,s11-P153-3,Warm-up,0,H,Checked in class. Stays in the folder. No class time of its own.
+154,156,s11-P154-2,Return,0,T,Checked in class. Stays in the folder. No class time of its own.

@@ -13,7 +13,7 @@ credit: ours
 
 **The question.** What can surviving evidence tell us about this society’s life, and what remains uncertain?
 
-Choose one: Maya, Moche or Nazca. Write 250 to 350 words on lined paper. Hand in the report, the map and time line, and the source log on day 154.
+Choose one: Maya, Moche or Nazca. Write 250 to 350 words on lined paper. On day 154, hand in the report, this sheet, the map and time line, and the source log.
 
 **Report check**
 
