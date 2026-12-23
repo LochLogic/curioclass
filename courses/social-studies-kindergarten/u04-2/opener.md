@@ -37,7 +37,7 @@ A photograph is a picture taken at the time; our comparison drawings were made l
 
 ## Supplies
 
-Large prints with the records read aloud, a ridged cardboard stand-in with no sharp edges, blank charts, paper, crayons, tokens, the class calendar and the label cards. A child who cannot see gets a neutral spoken description of each picture and tactile outlines. Demonstrate dry; no child works any appliance.
+Large prints with the records read aloud, a ridged cardboard stand-in with no sharp edges, blank charts, paper, crayons, tokens, the class calendar and the label cards. Before copying the day 39 pairs page, get two present-day photographs: a refrigerator shelf, and a school sidewalk with a crossing. A child who cannot see gets a neutral spoken description of each picture and tactile outlines. Demonstrate dry; no child works any appliance.
 
 ## A room with nothing
 

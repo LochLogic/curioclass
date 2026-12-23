@@ -23,6 +23,8 @@ Canned Goods shows food put up in jars and cans, on a table. Compare with the co
 
 Going to School shows two children walking on a road beside a fence and fields, carrying pails. No school is in the picture; its label says where they are going. Compare the road with today's sidewalk and crossing. Children still go to school.
 
-Accept any true visible clue with a learning tied to it, such as the hands at work, the big metal pot, the road or the pails, and a limit to that scene, place or moment. An object named alone is not yet a learning. No person in a today picture is not a change in the work.
+For what stayed, accept one true thing: a purpose or a thing seen in both pictures. There is still a road; children still go to school; there are still jars, or still food. Accept the token on either picture when the child shows or says what stayed.
 
-Credit a claim for either change with the named photograph and a reason that compares the pictured work. A ranking alone gives no reason. Record continuity with comparison only. Note help and leave unheard answers open.
+Accept any true visible clue with a learning tied to it, such as the hands at work, the big metal pot, the road or the pails, and a limit to that scene, place or moment. An object named alone is not yet a learning. Repeating the label ("they are going to school") is not yet a clue: ask once "What do you see that tells you?" A second person is faint in the Canned Goods background; accept that clue when a learning is tied to it. No person in a today picture is not a change in the work.
+
+Credit a claim for either change with the named photograph, a detail from it, and a reason that says what the work is then and now. A ranking alone gives no reason. Record continuity with comparison only. Note help and leave unheard answers open.

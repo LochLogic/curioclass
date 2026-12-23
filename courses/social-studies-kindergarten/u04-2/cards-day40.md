@@ -29,7 +29,7 @@ Move: name the changed tool and its continuing purpose, then a reason from the p
 
 Keep these separate from group practice. At the start of On your own read the block text and the assigned picture prompts. Read the records of the old prints by maker, place, month and year only, then say the label, the food photograph or the going to school photograph. Every child works alone. The teacher uses the saved day 39 choices only for the remaining private explanations.
 
-For missed comparisons give the hand-carrying picture, a wheeled chair cart and purpose symbols for moving, making and washing. For a missed source give a clean copy of the other old print from the pairs page. Offer pointers, this scene and everyone symbols, and action pictures for putting food in jars, walking, growing food or riding. Use a blank for another response. Stick placements on the child's mat. Other children illustrate the block text independently.
+For missed comparisons give the hand-carrying picture, a wheeled chair cart and purpose symbols for moving, making and washing. For a missed source give a clean copy of the other old print from the pairs page. Offer pointers, this scene and everyone symbols, and action pictures for putting food in jars, walking, carrying pails, using a big pot, working by hand, growing food or riding. Use a blank for another response. Stick placements on the child's mat. Other children illustrate the block text independently.
 
 At the exit reread the text and give everyone shuffled block cards and a music show card with a three-month strip. Collect all secured placements, including any assigned comparison and source work. Use key-day40.md.
 
