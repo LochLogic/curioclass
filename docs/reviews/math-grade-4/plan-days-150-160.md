@@ -62,7 +62,7 @@ Prompt at the top of each side: "Stack the numbers. Write every exchange." Each 
 | Item | Answer, form 1 | Answer, form 2 | Look for | Wrong answers to name |
 | :-- | :-- | :-- | :-- | :-- |
 | B1 (a) | 9/12 | 10/12 | Every part is cut, white parts too, into pieces that look equal. The fraction is right. | 9/4 or 3/12 (form 2: 10/6 or 5/12): D |
-| B1 (b) | There are 3 times as many parts. Each is one third as big. The shaded part covers the same space. | 2 times as many; half as big; the same space. | The number is told: 3 times as many, or from 4 to 12 (form 2: 2 times, or from 6 to 12). "More" alone is not enough. The size is told, and "smaller" is enough. Any true reason is told, such as: nothing was added or taken away, the shaded space is the same, or there are more parts and each is smaller to match. | "There are more parts, so it is more": D |
+| B1 (b) | There are 3 times as many parts. Each is one third as big. The shaded part covers the same space. | 2 times as many; half as big; the same space. | A true number tells the change, such as 3 times as many, from 4 to 12, or 8 more (form 2: 2 times as many, from 6 to 12, or 6 more). "More" alone is not enough. The size is told, and "smaller" is enough. Any true reason is told, such as: nothing was added or taken away, the shaded space is the same, or there are more parts and each is smaller to match. | "There are more parts, so it is more": D |
 | B1 (c) | 2/5 | 3/4 | Groups of 2 are circled across the bar. The fraction is right. | 2/10 or 4/5 (form 2: 3/8 or 6/4): D |
 
 **B2. Which bed? (4.NF.A.2).** Form 1: "Two garden beds are the same size. Beans fill 5/8 of bed 1. Peas fill 7/12 of bed 2." Form 2: 5/6 and 8/10.
@@ -297,7 +297,7 @@ Each exit is a new case, not the day's practice with new numbers. Every one is a
 - **sC-X157 (4.NBT.B.5).** "(a) Find 49 × 63. Show your work. (b) Find it again in a different way. Which way was shorter for you? Tell why."
   - **Key.** (a) 3,087. Such as 2,400 + 120 + 540 + 27, or 50 × 63 − 63 = 3,150 − 63. (b) A second true way that gives 3,087, and any reason that fits the work.
   - **Wrong.** 3,101 for 50 × 63 − 49, one group of the wrong size taken away: error V. 2,427, only two of the four parts: error O.
-  - **Sort by.** 3,087 twice. Pile 1 has two ways, and a reason for the shorter one. Pile 2 has 3,087, but the second way or the reason is missing. Pile 3 has another product.
+  - **Sort by.** 3,087 twice. Pile 1 has two ways, and a reason that points to the work for the shorter one. Pile 2 has 3,087, but the second way or the reason is missing. Pile 3 has another product.
   - **Shape.** The child chooses the way and checks one with the other. In practice each way is named for the child or chosen from two. Never use a factor of 49 or 63 on this day.
 - **sC-X158 (4.NBT.B.6).** "Invented for practice. Kai finds 5,238 ÷ 6. He writes 870, remainder 18. (a) Tell what is wrong. (b) Write the right answer. Then write a multiplication equation that checks it."
   - **Key.** (a) 18 is more than 6, so Kai can make 3 more groups of 6. (b) 873. 6 × 873 = 5,238.
