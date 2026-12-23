@@ -1,11 +1,13 @@
 STATUS: PASS
 Line: days library-and-research-skills-grade-2 13-14
 
-Read: days 13 and 14, all eleven mid-*.md pieces (pictures rendered and looked at), their rows, the frame and scope lines for the mid-year check, days 3, 5 and 12 in full with the unit 1 and 2 items and exit slips. The first read found one FIRM and four SOFT. All five are mended in the text now on disk, which this report describes. I read both changed pages again and found no lost step and no answer given away.
+Read: days 13 and 14, all eleven mid-*.md pieces (pictures rendered and looked at), their rows, the frame and scope lines for the mid-year check, days 3, 5 and 12 in full with the unit 1 and 2 items and exit slips. The first read found one FIRM and four SOFT. All five are mended in the text now on disk, which this report describes. I read both pages again after each set of changes, the last being lib2-c3.diff, and found no lost step and no answer given away. One small SOFT is open.
 
 Short paths: d013, d014 and mid-* are in courses/library-and-research-skills-grade-2/u02-1/. CSV files are in data/plans/library-and-research-skills-grade-2/.
 
-No open findings.
+| Where | FIRM or SOFT | What is wrong | Exact fix |
+|---|---|---|---|
+| d014.md:31 | SOFT | Day 13 now counts a step done only with help as the first step to mend. No slip is named for a question asked only with help, so the teacher must guess between *Bicycles* and *Shoes*. | See the last table |
 
 ## How each first finding was mended
 
@@ -24,9 +26,16 @@ No open findings.
 - The other trims on day 14 (:54, :77, :86, :92) keep their sense.
 - mid-panel2, rendered: the "Children's encyclopedia" label is whole, with clear space at the left. It is one size smaller than its neighbors, which does not point to the answer.
 
+- d013.md:66, a child who finishes later gets day 12's ticket only after finishing, so it is not in hand during the check.
+- d013.md:84, that child closes the sheet and does not write while the whale lines are read, so those lines cannot be copied into panel 4.
+- d013.md:92, blank and helped steps now lead to a table. d014.md:31 gives a child with no question the *Bicycles* slip.
+- d014.md:40 and :44, the teacher holds up the table pictures and children match "the one on the check sheet". The sense is clear.
+- d014.md:34, :52, :65, :87 and :100 keep their steps. Line 100 now says the folders go home on day 15.
+- d014.md:28 ("each marked check sheet"), :77 ("Give each the slip that fits") and :100 ("the mid-year sheet's class counts") are shorter and mean the same.
+
 ## Counts
 
-Day 13: 0 FIRM, 0 SOFT. Day 14: 0 FIRM, 0 SOFT.
+Day 13: 0 FIRM, 0 SOFT. Day 14: 0 FIRM, 1 SOFT.
 
 ## Scored questions
 
@@ -43,7 +52,7 @@ Day 13: 0 FIRM, 0 SOFT. Day 14: 0 FIRM, 0 SOFT.
 
 ## Following the papers
 
-- Day 13: children hold the check sheet and later scrap paper. Early finishers close the sheet. Day 12's slip is held by the teacher and handed out only as each closed sheet is collected. A child still writing skips Point and finishes later that day, before any talk about answers. That child can hear the two whale lines read, which shows a question's shape but not one about ants.
+- Day 13: children hold the check sheet and later scrap paper. Early finishers close the sheet. Day 12's slip is held by the teacher and handed out only as each closed sheet is collected. A child still working closes the sheet during Point, does not write, and finishes later that day, before any talk about answers. The teacher keeps that child's day 12 slip until then.
 - Day 14: the slip stays closed until the cards, table pictures and repair pages are gone and the check sheet is shut. All slips are read aloud, and none answers another.
 - Children who missed nothing go to Two kinds, find two kinds for the dog question, draw them, and take *Shoes*. Every child has a slip that fits.
 
@@ -73,6 +82,8 @@ The final printed layout and fold positions of the assembled check sheet, the ga
 
 ## Every fix
 
-None open.
+| File | Exact old words | Exact new words |
+|---|---|---|
+| u02-1/d014.md:31 | for telling, a missing question word or no question at all. | for telling, a missing question word, no question at all or a question asked with help. |
 
-<!-- read-hashes {"day:library-and-research-skills-grade-2:13": {"courses/library-and-research-skills-grade-2/u02-1/d013.md": "b8cdb0b63a2404ba"}, "day:library-and-research-skills-grade-2:14": {"courses/library-and-research-skills-grade-2/u02-1/d014.md": "cde41335eb832335"}} -->
+<!-- read-hashes {"day:library-and-research-skills-grade-2:13": {"courses/library-and-research-skills-grade-2/u02-1/d013.md": "e044229f9383f857"}, "day:library-and-research-skills-grade-2:14": {"courses/library-and-research-skills-grade-2/u02-1/d014.md": "4189e3d0a3215d77"}} -->
