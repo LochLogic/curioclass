@@ -1,7 +1,7 @@
 STATUS: PASS
 Line: unit library-and-research-skills-grade-2 3
 
-This report describes s03.md as it stood on disk at 22:00 on 2026-12-22, after two rounds of fixes from this reader. No FIRM or SOFT point remains. Gathering and retrieval fit their parts on days 15 to 17, all 30 children answer each exit at once on paper, day 16 teaches the same-moment check for counts and measurements before its exit, and the fresh day 18 exit has its own three minutes and supplies. The day 19 keys are sound, every day adds up to 25 minutes, and every fact opened is carried by its named source. Nothing needs a change to a standard, a code, a days.csv goal or the frame. The later rounds were rereads by the reader who wrote the fixes, not new cold reads.
+This report describes s03.md as it stood on disk at 22:20 on 2026-12-22. It was reread whole at 22:17, and the four sentences changed since then were read in place. No FIRM or SOFT point remains. Every full and short day adds up. No cut leaves a gap: mat feedback, fresh cases, source makers, the day 20 cycle pictures and handing out are each still covered by another line. The day 19 keys are sound, and the widened keys for items 1 and 2 are right. Nothing needs a change to a standard, a code, a days.csv goal or the frame. The rereads were by the reader who wrote the earlier fixes, not new cold reads.
 
 File: ROOT/docs/courses/library-and-research-skills-grade-2/s03.md
 
@@ -33,11 +33,11 @@ Register letters A to H and L agree with the assessment. I, J and K agree with d
 | 15 | 4 + 5 + 3 + 6 + 2 + 5 = 25 | Fits. Teach and Together 8, alone 6. |
 | 16 | 5 + 6 + 3 + 6 + 5 = 25 | Fits. Gathering 3 and retrieval 3 overlap by one minute while covers are held up. Alone 6. |
 | 17 | 5 + 6 + 6 + 3 + 5 = 25 | Fits. Gather 3, retrieval 2 + 3, sort 3, heights alone 6, makers 3, exit 2, collect 3. |
-| 18 | 3 + 2 + 5 + 3 + 4 + 3 + 2 + 3 = 25 | Fits. Fifteen cues at 8 seconds are 2 minutes, during writing. One minute of mat repair leaves 2 for two 45-second sharing turns. Short session: 2 + 2 + 5 + 3 + 4 + 2 + 2 = 20. |
+| 18 | 3 + 2 + 5 + 3 + 5 + 3 + 4 = 25 | Fits. Alone: judge 1, read 1, write 3. Fifteen cues at 8 seconds are 2 minutes, during writing. Share: mat fix 1, two 45-second turns. Exit ticket: reflect 1 1/2, collect 2 1/2. |
 | 19 | 3 + 17 + 2 + 3 = 25 | Fits. Short session: 2 + 15 + 2 = 19, one spare. |
 | 20 | 3 + 5 + 10 + 4 + 3 = 25 | Fits. Short session: 2 + 5 + 7 + 4 + 2 = 20. |
 
-The short day 17 also fits: gather 3, retrieval 3, heights 6, makers 3, exit 5 make 20. Records: 30 at 15 seconds is 7.5 minutes, as stated. Day 19 marking: 30 in 20 minutes is 40 seconds each.
+Short sessions of 20 minutes: day 15 is 3 + 5 + 3 + 5 + 4 = 20. Day 16 is 4 + 5 + 2 + 5 + 4 = 20. Day 17 is gather 2, retrieval 3, heights 6, makers 3, exit 2 and collect 2, which is 18 with 2 spare. Day 18 is 2 + 2 + 5 + 3 + 6 + 2 = 20, the sixth minute alone for the mat. Records: 30 at 15 seconds is 7.5 minutes, as stated. Day 19 marking: 30 in 20 minutes is 40 seconds each.
 
 ## Facts
 
@@ -58,12 +58,13 @@ u03-1.md can carry out this plan. It must now change here:
 
 - Day 16: Teach is 5 minutes and Partners 1. The unit plan has Teach 6 and no Partners.
 - Day 15: *Turtle in the Woods* does not say that box turtles commonly live 25 to 30 years or that more than 50 is an old age.
-- Day 18: On your own is 5 and Exit ticket 4. The unit plan gives 4 to judge and credit, then 2 to reflect and 3 to collect.
 - Item 2 in field 3: the accepted matches omit "I looked" and "open flowers."
 - Field 11: it cites the opening paragraph of The Water Cycle. It is the second.
 - Day 17: Together now holds the end of the heading search and the sort. Comparing the garden heights moves to On your own, alone, then a partner check. The section still compares in Together and uses On your own for the returned day 16 slip, so that repair needs a new place.
 - Day 16 exit: add the one class question, "What would your check show?", before slips are collected.
-- Its private written exit slips, the day 16 shell outlines, the fresh day 18 flag set and the 15 mat cues already match the unit plan. Keep them.
+- If day 17 is lost: the section gives 4 minutes to find and note and fixes the mat in the last minute alone. The unit plan keeps 5 and starts the 4 1/2 minute replacement practice with a one-minute mat fix.
+- Short sessions: the section has them only for days 19 and 20. Days 15 to 18 need the unit plan's 20-minute versions.
+- Its day 18 part minutes, its private written exit slips, the day 16 shell outlines, the fresh day 18 flag set and the 15 mat cues already match the unit plan. Keep them.
 
 ## Late leans
 
@@ -82,4 +83,4 @@ Checked: the unit plan in full, then every changed passage with its surroundings
 |---|---|---|---|
 | none | | | |
 
-<!-- read-hashes {"unit:library-and-research-skills-grade-2:3": {"docs/courses/library-and-research-skills-grade-2/s03.md": "eb606b24fb1a0a71"}} -->
+<!-- read-hashes {"unit:library-and-research-skills-grade-2:3": {"docs/courses/library-and-research-skills-grade-2/s03.md": "daf571481981baa8"}} -->
