@@ -61,7 +61,7 @@ Repair and New Numbers,25,25 26,folder,student,"30 copies, two sides. This sheet
 "Exit slip, day 22",22,22,teacher stack,student,"15 pages, two half slips to a page. courses/math-grade-4/u02-3/exit-22.md",no
 "Exit slip, day 23",23,23,teacher stack,student,"15 pages, two half slips to a page. courses/math-grade-4/u02-3/exit-23.md",no
 "Exit slip, day 25",25,25,teacher stack,student,"15 pages, two half slips to a page. courses/math-grade-4/u02-4/exit-25.md",no
-Unit 2 assessment packet,24,24 25,private folder,student,"30 copies of the day 24 student page. Read and circled after day 24, returned with a note on day 25. The one rewritten reason is scored after day 25.",yes 25
+Unit 2 assessment packet,24,24 25 26,private folder,student,"30 copies of the day 24 student page, on two sheets. Read and circled on day 24, returned with a note on day 25. The one rewritten reason is scored on day 25, and the marks go on the record on day 26.",yes 25
 Plain paper,24,24,teacher stack,student,30 sheets for drawings on the assessment.,no
 Straightedges,24,24,a bin,student,30. No kit: the edge of a folded sheet.,no
 Practice Key 2.1,9,9 10 11 12 13,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-1/key-practice.md",no
@@ -87,7 +87,7 @@ Fraction Stories,39,39 40,private folder,student,"30 copies, two sides. The asse
 Measure to Eighths,40,40 41,math folder,student,"30 copies, two sides, printed at 100 percent. The paper ruler is cut from the foot of the back. courses/math-grade-4/u03-3/measure-to-eighths.md",no
 Leaf Lengths,41,41 42,math folder,student,"30 copies, two sides. Twig Plot is on the back, used on day 42. courses/math-grade-4/u03-4/leaf-lengths.md",no
 Strip Plot,42,42 43,private folder,student,"30 copies, one side. The assessed plot. Returned on day 43 to improve the circled part. courses/math-grade-4/u03-4/assessed-plot.md",yes 43
-Unit 3 assessment packet,43,43 44,private folder,student,"30 copies, two sides. Returned on day 44 with a note. The one rewritten reason is scored after day 44. courses/math-grade-4/u03-4/assessment-packet.md",yes 44
+Unit 3 assessment packet,43,43 44,private folder,student,"30 copies, two sheets, one side each. Returned on day 44 with a note. The one rewritten reason is scored on day 44. courses/math-grade-4/u03-4/assessment-packet.md",yes 44
 "Unit 3 assessment packet, large print",43,43 44,private folder,student,Copies for students who need large print. Same items in the same order. courses/math-grade-4/u03-4/assessment-packet-large.md,yes 44
 Repair and New Numbers,44,44 45 46,math folder,student,"30 copies, two sides. courses/math-grade-4/u03-4/repair-and-new-numbers.md",no
 "Exit slip, day 26",26,26,Unit 3 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 27. courses/math-grade-4/u03-1/exit-26.md",no
@@ -208,7 +208,7 @@ Family note,58,58,goes home,student,English and Spanish. Paper copies only for h
 "Practice Key, Section 5.2",64,64 65 66 67 68 69,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u05-2/key-practice.md,no
 "Practice Key, Section 5.3",70,70 71 72 73 74,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u05-3/key-practice.md,no
 "Practice Key, Section 5.4",76,76,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u05-4/key-practice.md,no
-Unit 5 assessment packet,75,75 76 77,private folder,student,"30 copies, two sides, landscape. Returned on day 76 with a note. courses/math-grade-4/u05-4/assessment-packet.md",yes 76
+Unit 5 assessment packet,75,75 76 77,private folder,student,"30 copies, two sheets, one side each, landscape. Returned on day 76 with a note. courses/math-grade-4/u05-4/assessment-packet.md",yes 76
 "Unit 5 assessment packet, large print",75,75 76,private folder,student,"Copies for students who need large print. Part A, two sides. courses/math-grade-4/u05-4/assessment-packet-large.md",yes 76
 "Unit 5 assessment packet, large print, part B",75,75 76,private folder,student,Goes with the large-print packet. Two sides. courses/math-grade-4/u05-4/assessment-packet-large-b.md,yes 76
 Repair and New Numbers,76,76 77,math folder,student,"30 copies, two sides, boxes A to H. Print at 100 percent. courses/math-grade-4/u05-4/repair-and-new-numbers.md",no

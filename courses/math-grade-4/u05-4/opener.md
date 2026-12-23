@@ -17,7 +17,7 @@ Score each column 2 or 0. Write an error letter beside a 0. A short answer keeps
 
 ## Before day 75
 
-Copy the Unit 5 Assessment on two sides, landscape. Make the large print copy, parts A and B, for students who need it. Lay out one sheet of plain paper for each student. Keep packets in a private folder. Cover the word wall. Put Place Boards and rulers away.
+Copy the Unit 5 Assessment on two sheets, one side each, landscape. Make the large print copy, parts A and B, for students who need it. Lay out one sheet of plain paper for each student. Keep packets in a private folder. Cover the word wall. Put Place Boards and rulers away.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
