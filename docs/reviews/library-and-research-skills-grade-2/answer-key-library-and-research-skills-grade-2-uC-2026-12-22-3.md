@@ -34,3 +34,7 @@ None. school_year.py lists two late leans in unit 3 and one overlap in unit 4. N
 | sC-X29a | Frogs live in water, but they live on land too. | One chart idea and what the child thinks now | match |
 | sC-X29b | Check. I look in another book to see if it says the same thing. | One step and something the child does in it | match |
 | sC-X29c | I wonder how frogs breathe under water. | Any one wonder, or told that it is private | match |
+
+## Pages changed around read items
+
+courses/library-and-research-skills-grade-2/u04-1/d029.md, read whole with its diff after this run closed. Nothing changes what a child is asked, and nothing gives an answer away. The three questions, the turtle model and the order (alone first, then partners) are the same. "Find something you did well" replaces "Find something you fixed" at the start; it names no step and no action, so the child still has to choose and tell both for sC-X29b. Children called to the teacher's table now bring the year sheet, which helps them finish sC-X29a. The sheets are now checked during partner talk and clean-up, after the children have worked alone. Small finding 1 is fixed in wrongs.csv:205 and 206.

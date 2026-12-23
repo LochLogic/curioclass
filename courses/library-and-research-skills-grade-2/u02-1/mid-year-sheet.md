@@ -6,6 +6,8 @@ version: draft
 credit: Curio Class
 audience: teacher
 ---
+<style>.student p { font-size: 11pt; line-height: 1.3; margin: .3em 0; } .student h1 { margin: 0 0 .2em; }</style>
+
 # Mid-year sheet | Private
 
 **Unit 2 class counts from day 11.** Copy them here. They are not scored again.
@@ -30,6 +32,11 @@ audience: teacher
 | 10 | | | | | | | | | | |
 | 11 | | | | | | | | | | |
 | 12 | | | | | | | | | | |
+
+<div style="break-before:page"></div>
+
+| Seat | 1a | 1b | 2a | 2b | 3a | 3b | 4 | 5 | Step | Try |
+|---|---|---|---|---|---|---|---|---|---|---|
 | 13 | | | | | | | | | | |
 | 14 | | | | | | | | | | |
 | 15 | | | | | | | | | | |
