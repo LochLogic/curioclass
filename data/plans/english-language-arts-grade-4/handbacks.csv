@@ -293,91 +293,91 @@ from_day,to_day,what,where,minutes,error,note
 75,76,s02-X75,Launch,0,,Return the written note during launch. Carry substantial repair to day 77.
 75,77,s02-X75,Response,5,,Use one of the four five-minute response groups. Assign each child only one gap.
 76,77,D76 second-branch feedback,Independent,10,,Use the existing ten-minute independent revision; score after revision.
-81,82,s03-X81 s03-R81-gist,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-82,83,s03-X82 s03-R82-display,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-83,84,s03-X83,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+81,82,s03-X81 s03-R81-gist,repair,10,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+82,83,s03-X82 s03-R82-display,repair,10,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+83,84,s03-X83,repair,6,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 83,84,s03-X83-detail,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-84,85,s03-X84 s03-R84-category,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+84,85,s03-X84 s03-R84-category,repair,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 84,85,day 84 source notebook with written feedback,repair,5,,"Inside the same ten-minute repair slot, revise the day 84 notebook using the written move. Save all versions."
 85,86,"day 84 notebook, feedback and day 85 revision",assessment,10,,"This is the existing A86a and A86b audit time, five minutes each."
-85,87,s03-X85 s03-R85-theme,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+85,87,s03-X85 s03-R85-theme,repair,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 85,102,unjudged Greek trial map,Warm-up,0,,Use nonreserved T7 notes for comparison with the newly released Anansi passages.
-86,87,s03-A86a s03-A86b s03-A86b-sources s03-A86c s03-A86d s03-A86e,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+86,87,s03-A86a s03-A86b s03-A86b-sources s03-A86c s03-A86d s03-A86e,repair,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 86,88,second day 86 assessment priority,repair,5,,Alternate only; use the same receiving repair and one focus per child.
-87,88,s03-X87 s03-R87-idea,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-88,89,s03-X88,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+87,88,s03-X87 s03-R87-idea,repair,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+88,89,s03-X88,repair,6,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 88,89,s03-X88-judgment,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-89,90,s03-X89 s03-R89-source,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+89,90,s03-X89 s03-R89-source,repair,10,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 89,90,s03-P89-decode s03-P89-dictation,Word,10,,Return dictation to all and feedback to the six actually heard. Inspect for five minutes and correct independently for five.
 89,92,s03-P92-decode first turns for group 2,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
 89,93,s03-P93-decode first turns for group 3,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
 89,94,s03-P94-decode first turns for group 4,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
 89,96,s03-P96-decode first turns for group 5,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
-90,92,s03-X90 s03-R90-question s03-P90-reply,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+90,92,s03-X90 s03-R90-question s03-P90-reply,repair,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 90,93,second day 90 priority,repair,3,,"Alternate within the part, one priority per child."
-91,92,s03-A91a s03-A91b s03-A91c s03-A91d,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+91,92,s03-A91a s03-A91b s03-A91c s03-A91d,repair,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 91,93,second day 91 assessment priority,repair,3,,"Alternate within the part, one priority per child."
-92,93,s03-X92,repair,2,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+92,93,s03-X92,repair,2,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 92,93,s03-P92-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 92,93,s03-X92-effect,repair,2,AI,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-93,94,s03-X93,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+93,94,s03-X93,repair,6,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 93,94,s03-P93-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 93,94,s03-X93-progressive,repair,4,G,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-94,95,s03-X94,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+94,95,s03-X94,repair,6,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 94,95,s03-P94-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 94,95,s03-X94-phrase,repair,4,U,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-95,96,s03-X95 s03-C95-ownership s03-P95-claim,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-96,97,s03-X96,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+95,96,s03-X95 s03-C95-ownership s03-P95-claim,repair,10,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+96,97,s03-X96,repair,6,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 96,97,s03-P96-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 96,97,s03-X96-detail,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-97,100,s03-X97,repair,4,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+97,100,s03-X97,repair,4,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 97,101,second day 97 priority,repair,2,,"Alternate, within the same one-priority repair slot."
-98,100,s03-A98a s03-A98b s03-A98c s03-A98d,repair,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+98,100,s03-A98a s03-A98b s03-A98c s03-A98d,repair,3,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 98,101,second day 98 priority,repair,2,,"Alternate, within the same one-priority repair slot."
-99,100,s03-A99a s03-A99b s03-A99b-example s03-A99c s03-A99d s03-A99e s03-A99e-reply s03-A99f s03-A99g s03-A99h s03-A99i s03-A99j,repair,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+99,100,s03-A99a s03-A99b s03-A99b-example s03-A99c s03-A99d s03-A99e s03-A99e-reply s03-A99f s03-A99g s03-A99h s03-A99i s03-A99j,repair,3,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 99,101,second day 99 priority,repair,2,,"Alternate, within the same one-priority repair slot."
-100,101,s03-X100,repair,4,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-101,102,s03-X101 s03-R101-decision,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+100,101,s03-X100,repair,4,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+101,102,s03-X101 s03-R101-decision,repair,4,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 101,102,s03-X101-time,repair,3,AB,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 101,102,s03-X101-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-102,103,s03-X102 s03-R102-summary,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
-103,104,s03-X103 s03-R103-pattern,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
-104,105,s03-X104,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
+102,103,s03-X102 s03-R102-summary,repair,10,,"Return each named response privately, with a cue word where it needs work. Retry one priority with a different taught example."
+103,104,s03-X103 s03-R103-pattern,repair,10,,"Return each named response privately, with a cue word where it needs work. Retry one priority with a different taught example."
+104,105,s03-X104,repair,10,,"Return each named response privately, with a cue word where it needs work. Retry one priority with a different taught example."
 104,105,first word-probe feedback and second oral group,Word,5,,"Use the first five minutes for private written feedback. While classmates apply it, hear six new readers for 45 seconds each. The four later groups include all 24 children still due."
 104,106,third day 104 oral word group,analysis,5,,Hear six previously unheard readers for 45 seconds each and reserve thirty seconds for handover. Others do the scheduled independent word work.
 104,107,fourth day 104 oral word group,work,5,,Hear six previously unheard readers for 45 seconds each and reserve thirty seconds for handover. Others do the scheduled independent word work.
 104,109,last day 104 oral word group,analysis,5,,Hear six previously unheard readers for 45 seconds each and reserve thirty seconds for handover. Others do the scheduled independent word work.
 104,114,discussion follow-up for children not heard on 104,critique,0,,The day 114 observed critique gives every child a speaking turn in its existing 48 minutes. Day 104 written notes do not count as heard evidence.
-105,106,s03-X105 s03-R105-opinion,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
-106,107,s03-X106,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+105,106,s03-X105 s03-R105-opinion,repair,10,,"Return each named response privately, with a cue word where it needs work. Retry one priority with a different taught example."
+106,107,s03-X106,repair,6,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 106,107,s03-X106-detail,repair,4,B,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 107,109,s03-X107 s03-R107-notes,repair,5,,"Return both responses within the ten-minute slot shared with day 108. After the five-minute return, each child retries one priority."
-108,109,s03-A108a s03-A108b s03-A108b-counts s03-A108c s03-A108c-limit,repair,5,,"Share the ten-minute repair with day 107. Return each child’s written feedback, then use the last five minutes for one independent retry based on either day."
-109,110,s03-X109 and unjudged source-labeled notes,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+108,109,s03-A108a s03-A108b s03-A108b-counts s03-A108c s03-A108c-limit,repair,5,,"Share the ten-minute repair with day 107. Return each paper with its cue, then use the last five minutes for one independent retry based on either day."
+109,110,s03-X109 and unjudged source-labeled notes,repair,4,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 109,110,s03-X109-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 109,110,s03-X109-comma,repair,3,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 110,111,s03-X110,repair,6,,Return a cue about two distinct reasons and the details supporting them. Retry one priority on a different case.
 110,111,s03-X110-sources,repair,4,K,Return a separate location cue. Match each source to its reason during repair.
-111,112,s03-X111,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
-112,113,s03-X112,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
-113,114,s03-X113,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+111,112,s03-X111,repair,10,,"Return each named response privately, with a cue word where it needs work. Retry one priority with a different taught example."
+112,113,s03-X112,repair,10,,"Return each named response privately, with a cue word where it needs work. Retry one priority with a different taught example."
+113,114,s03-X113,repair,4,,"Return each named line, with a cue word where it needs work, in the shared block. Use the different taught example for one priority retry per child."
 113,114,two unjudged paragraphs and written comments,critique,0,,"Waiting groups receive the teacher feedback, revise one meaning point and retain both dated versions during the existing critique block."
 113,114,s03-X113-phrase,repair,3,U,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 113,114,s03-X113-comma,repair,3,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-114,115,s03-X114 s03-R114-question,feedback,5,,"After the assessment work has been collected, return the sentence and the private observation record in the first five minutes of Written feedback. Note a later priority if needed."
-115,118,s03-A115-process s03-A115a s03-A115b s03-A115c s03-A115d s03-A115-theme s03-A115-word s03-A115-word-fruitless s03-A115e,Response,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Keep the earlier process evidence distinct from new practice revisions.
+114,115,s03-X114 s03-R114-question,feedback,5,,"After the assessment work has been collected, return the ending, with any cue for the question on the same slip, in the first five minutes of Written feedback. Note a later priority if needed."
+115,118,s03-A115-process s03-A115a s03-A115b s03-A115c s03-A115d s03-A115-theme s03-A115-word s03-A115-word-fruitless s03-A115e,Response,3,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Keep the earlier process evidence distinct from new practice revisions.
 115,118,s03-A115a-why,Response,1,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 115,118,s03-A115c-action,Response,1,AB,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 116,117,s03-A116a s03-A116b and continued essay,continuation,0,,Carry the unchanged draft to the continuation. Keep the assessed introduction and reasons.
-116,118,s03-A116a s03-A116b s03-A116c s03-A116d s03-A116d-differ,Response,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Give written essay feedback after the day 117 continuation.
-117,118,s03-A117a s03-A117b s03-A117c s03-A117d s03-A117e s03-A117e-example s03-A117f s03-A117g s03-A117h,Response,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-118,119,s03-X118,repair,5,,Return the dated sentence with a written comment and reserve the first five-minute response round for its priority or the child’s more urgent need.
+116,118,s03-A116a s03-A116b s03-A116c s03-A116d s03-A116d-differ,Response,5,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Give written essay feedback after the day 117 continuation.
+117,118,s03-A117a s03-A117b s03-A117c s03-A117d s03-A117e s03-A117e-example s03-A117f s03-A117g s03-A117h,Response,10,,Return every named piece with a cue word only on a line that needs work. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+118,119,s03-X118,repair,5,,Return the dated sentence with a cue word where it needs work and reserve the first five-minute response round for its priority or the child’s more urgent need.
 119,120,s03-A119a s03-A119b s03-A119c s03-A119c-reply s03-A119d s03-A119e s03-A119e-evidence s03-A119f s03-A119g s03-A119h s03-A119h-part s03-A119i s03-A119j s03-A119k s03-A119l s03-A119m,Source,5,,Return private records and repair one source-related priority in Source retrieval. Keep other priorities and unobserved criteria in the record.
 119,128,retained day 119 discussion entries,Discussion,3,,Use one documented role or linked-response need to select a faulty turn. Keep missing evidence blank.
 120,121,s04-X120 s04-R120-times,repair,1,,Return both marks together. Use a different source to check an unanswered question or locate evidence of two times. Give one repair priority per child.
-121,122,s04-X121,repair,5,,Return the original paper with one written next move. Match a different action to an evidence-based character inference.
+121,122,s04-X121,repair,5,,Return the original paper with a cue word where it needs work. Match a different action to an evidence-based character inference.
 122,125,s04-X122 s04-X122-pause,repair,1,,"Return both marks together. On a different line, match voice to narration or a pause to its written boundary. Give one repair priority per child."
-123,124,s04-A1-action s04-A1-infer s04-A2-character s04-A2-evidence s04-A3-word s04-A3-idiom s04-A4-delivery s04-A5-opposite s04-A5-nuance s04-A4-stress s04-A4-effect s04-A3-allusion,Feedback,5,,Return the dated originals and mark one criterion to read privately. Keep revised versions separate. Return the three A4 marks with the same original. Keep one priority.
+123,124,s04-A1-action s04-A1-infer s04-A2-character s04-A2-evidence s04-A3-word s04-A3-idiom s04-A4-delivery s04-A5-opposite s04-A5-nuance s04-A4-stress s04-A4-effect s04-A3-allusion,Feedback,5,,Return the dated originals and put a cue word on one line to reread privately. Keep revised versions separate. Return the A4 responses with the same original. Keep one priority.
 123,125,s04-A1-action s04-A1-infer s04-A2-character s04-A2-evidence s04-A3-word s04-A3-idiom s04-A4-delivery s04-A5-opposite s04-A5-nuance s04-A4-stress s04-A4-effect s04-A3-allusion,repair,2,,Reteach one shared need on a new fragment. Keep the original check scored separately. Consider the A4 marks together when choosing the shared repair.
 124,125,s04-B1-conference s04-B1-range s04-B2-purpose s04-B2-phrasing s04-B2-correction,repair,2,,"Return conference and due reading feedback privately. Repair one recorded need, or date the next observation."
 125,126,s04-X125 s04-X125-pronoun s04-X125-adverb s04-R125-theme,repair,1,,"Return all marks together. On a different scene, repair one summary, relative form or theme-evidence link per child."
@@ -387,28 +387,28 @@ from_day,to_day,what,where,minutes,error,note
 129,130,s04-C1-compare s04-C1-explicit s04-C1-infer s04-C1-support s04-C-reading-purpose s04-C-reading-phrasing s04-C-reading-correction s04-C1-information,repair,4,,Return the original C1 responses and the due reading note. Reteach one shared need on a different pair. Keep both comparison marks visible and separate.
 130,131,s04-X130 s04-X130-pronoun,repair,5,,"Return both marks together. On a new scene, link a message to an action or match a relative pronoun to a person. Give one priority per child."
 131,132,s04-X131 s04-X131-adverb,repair,5,,"Return both marks together. On a different scene, use context to interpret a saying or link a relative adverb to a place. Give one priority per child."
-132,133,s04-X132,repair,5,,"Return the summary with a cue about uncertainty, comparison or filing. Retry one rating or unsupported claim on a different fragment."
+132,133,s04-X132,repair,5,,"Return the summary with a cue word where it needs work. Retry one rating or unsupported claim on a different fragment."
 133,134,s04-X133,repair,5,,Return this marked response privately. Correct a literal reading using a detail in another scene.
 134,135,s04-X134 s04-R134-listening,repair,1,,"Return both marks together. On a different scene, repair a topic-only statement or link to an actual partner comment. Give one priority per child."
 134,135,day 134 word pattern probe s04-P134-spell-1 s04-P134-spell-2 s04-P134-parts-1 s04-P134-parts-2,Pattern,10,,Return both numbered responses. Reteach the observed pattern for five minutes using a different worked word. Retry with the two fresh oral words named in section 4.3. Use field 3 for the four marks and the fresh retry. Collect dictation before issuing the word card.
 135,136,s04-X135 s04-X135-clause,repair,5,,"Return both marks together. On a different scene, remove an opinion from a summary or match a relative form to its antecedent. Give one priority per child."
-136,138,s04-X136,repair,1,,Return the original paper with one written next move. Repair one evidence link on a new fragment. Share the slot with day 137 priorities.
+136,138,s04-X136,repair,1,,Return the original paper with a cue word where it needs work. Repair one evidence link on a new fragment. Share the slot with day 137 priorities.
 137,138,s04-D1-change s04-D1-infer s04-D1-theme s04-D1-evidence s04-D1-summary s04-D2-opportunity s04-D2-idiom s04-D2-paper s04-D2-access s04-D2-caution s04-D3-who s04-D3-whose s04-D3-whom s04-D3-which s04-D3-that s04-D3-where s04-D3-when s04-D3-why s04-D-reading-purpose s04-D-reading-phrasing s04-D-reading-correction s04-D2-allusion s04-D2-adage,repair,4,,Return marked criteria privately. Repair one need with a fresh fragment. Use a different allusion or adage for repair.
 138,139,s04-X138,repair,5,,Return the evidence. Locate a misplaced detail in a different fragment.
-138,139,unjudged evidence-plan feedback,introduction,3,,Return one written next move before the child starts the private draft. Keep original and newer versions.
-139,140,s04-X139,repair,5,,Return the original paper with one written next move. Find missing context in a different opening fragment.
+138,139,unjudged evidence-plan feedback,introduction,3,,Return the plan with its written suggestion before the child starts the private draft. Keep original and newer versions.
+139,140,s04-X139,repair,5,,Return the original paper with a cue word where it needs work. Find missing context in a different opening fragment.
 140,141,s04-X140 s04-X140-link s04-X140-precision,repair,5,,"Return all marks together. On a fresh fragment, repair one evidence connection, linking choice or vague action verb per child."
 140,141,unjudged body-draft feedback,Feedback,10,,"Read the day 140 comment beside the original. Revise one component. Store first draft, comment and revision together."
-141,143,s04-X141,repair,1,,Return the original paper with one written next move. Check one theme statement against a different ending after the independent day 142 check.
+141,143,s04-X141,repair,1,,Return the original paper with a cue word where it needs work. Check one theme statement against a different ending after the independent day 142 check.
 142,143,s04-E-reading-purpose s04-E-reading-phrasing s04-E-reading-correction s04-E1-message s04-E1-summary s04-E1-topic s04-E1-detail s04-E1-links s04-E1-precision s04-E1-close s04-E1-reader s04-E1-inference s04-E1-relevance,repair,4,,Return the individually marked components. Select one priority per child and leave later needs dated.
 142,144,s04-E1 secondary feedback,repair,2,,Use the remaining priority only when the day 143 response called for it.
 143,144,s04-X143 s04-R143-question,repair,3,,"Return both marks together. On a different source, repair one note-to-source link or source-answerable question per child."
 144,145,s04-X144,repair,4,,Return this marked response privately. Use an unrelated pair to connect two details without claiming an unobserved result.
-144,145,s04-P144-claim1,repair,1,,Return the isolated judgment with a source limit marked.
+144,145,s04-P144-claim1,repair,1,,Return the marked copy of C with a cue word where it needs work. Cross out a result the archive cannot establish.
 145,147,s04-X145,repair,2,,Return after F1. Give one next move about listener background or a claim’s reach.
 145,147,s04-R145-register,repair,1,,Return the six observed records privately. Mark the wording used and the next listener move.
 145,147,s04-R145-register makeup turns,discussion,20,,Hear the remaining 24 children in 18 speaking minutes and two handover minutes using the same released instructional paragraph.
-145,147,s04-P145-credit1 s04-P145-name2,repair,1,,Return each isolated judgment with one different-case repair priority.
+145,147,s04-P145-credit1 s04-P145-name2,repair,1,,Return both short tasks with a cue word on a line that needs work.
 146,147,s04-F1-aspects s04-F1-notes s04-F1-integrate s04-F1-support s04-F1-outreach s04-F1-sources,repair,4,,Return notes and explanation. Repair one source or aspect criterion with a different case. Return the aspect and notes pairs together with their original work.
 146,148,s04-F1 secondary feedback,repair,2,,"Use only an unresolved priority remaining after day 147, with a fresh fragment."
 147,148,s04-R145-register completed observations,repair,1,,Return the 24 completed individual marks from day 147 privately alongside other feedback.
@@ -419,7 +419,7 @@ from_day,to_day,what,where,minutes,error,note
 150,154,s04-X150 s04-X150-punctuation s04-R150-close,repair,2,,"Return all marks together after the checks. On a different message, repair one relative form, punctuation effect or related close per child."
 151,154,s04-G1-compare s04-G2-precision s04-G2-punctuation s04-G2-register s04-G2-process s04-G1-information,repair,2,,Return the actual comparison and writing criteria privately and choose one common priority. Return the two G1 marks together.
 152,154,s04-H-reading-purpose s04-H-reading-phrasing s04-H-reading-correction s04-H1-register s04-H1-report s04-H1-media s04-H2-contrast s04-H3-listening s04-H3-evidence,repair,2,,Return individual observed criteria and paper notes privately. Preserve actual register evidence for day 156. Return both lines of the same H3 peer note.
-153,154,s04-I1-script s04-I1-relative s04-I1-precision s04-I1-punctuation s04-I1-register s04-I1-relative-adverb,repair,2,,Return the script with one written move. Share repair time with days 151 and 152. Return the two relative-form marks on the same script.
+153,154,s04-I1-script s04-I1-relative s04-I1-precision s04-I1-punctuation s04-I1-register s04-I1-relative-adverb,repair,2,,Return the script with a cue word where it needs work. Share repair time with days 151 and 152. Return the two relative-form marks on the same script.
 153,155,days 151 to 153 secondary feedback,repair,3,,Choose an unresolved priority from actual evidence after day 154. Use one fresh component.
 154,155,s04-X154 s04-R154-register,repair,3,,Return both marks together. Use an unrelated fragment to repair one organization or shared-context explanation. Keep the reserved narrative paragraph closed.
 155,159,s04-X155 s04-X155-time s04-X155-dialogue,repair,2,,"Return all marks together in the requested later slot. On a different source, repair one source detail, time cue or invented-dialogue label per child."
@@ -563,66 +563,66 @@ from_day,to_day,what,where,minutes,error,note
 77,80,s02-X77,Reading and writing,0,AH,Read after class. Writers showing AH join the day 80 writing group. No new mark.
 77,80,s02-P77-spell1 s02-P77-spell2,Word repair,0,N,Read after class. A missed ending joins the day 80 Word repair spelling group. No new mark.
 80,81,sC-X80-source,Background bridge,0,,Return the revision slip privately. Check the title and location against the leaf. Do not rescore winter work.
-81,82,s03-P81-spell1 s03-P81-spell2 s03-P81-parts s03-P81-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-82,83,s03-P82-spell1 s03-P82-spell2 s03-P82-parts s03-P82-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-83,84,s03-P83-spell1 s03-P83-spell2 s03-P83-parts s03-P83-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-84,85,s03-P84-spell1 s03-P84-spell2 s03-P84-parts s03-P84-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-85,87,s03-P85-spell1 s03-P85-spell2 s03-P85-parts s03-P85-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-87,88,s03-P87-spell1 s03-P87-spell2 s03-P87-parts s03-P87-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-88,89,s03-P88-spell1 s03-P88-spell2 s03-P88-parts s03-P88-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-89,90,s03-P89-spell1 s03-P89-spell2 s03-P89-parts s03-P89-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-90,92,s03-P90-spell1 s03-P90-spell2 s03-P90-parts s03-P90-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-92,93,s03-P92-spell1 s03-P92-spell2 s03-P92-parts s03-P92-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-93,94,s03-P93-spell1 s03-P93-spell2 s03-P93-parts s03-P93-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-94,95,s03-P94-spell1 s03-P94-spell2 s03-P94-parts s03-P94-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-95,96,s03-P95-spell1 s03-P95-spell2 s03-P95-parts s03-P95-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-96,97,s03-P96-spell1 s03-P96-spell2 s03-P96-parts s03-P96-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-97,100,s03-P97-spell1 s03-P97-spell2 s03-P97-parts s03-P97-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-100,101,s03-P100-spell1 s03-P100-spell2 s03-P100-parts s03-P100-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-101,102,s03-P101-spell1 s03-P101-spell2 s03-P101-parts s03-P101-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
-102,103,s03-P102-spell1 s03-P102-spell2 s03-P102-parts s03-P102-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-103,104,s03-P103-spell1 s03-P103-spell2 s03-P103-parts s03-P103-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-104,105,s03-P104-spell1 s03-P104-spell2 s03-P104-parts s03-P104-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-105,106,s03-P105-spell1 s03-P105-spell2 s03-P105-parts s03-P105-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-106,107,s03-P106-spell1 s03-P106-spell2 s03-P106-parts s03-P106-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-107,109,s03-P107-spell1 s03-P107-spell2 s03-P107-parts s03-P107-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-109,110,s03-P109-spell1 s03-P109-spell2 s03-P109-parts s03-P109-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-110,111,s03-P110-spell1 s03-P110-spell2 s03-P110-parts s03-P110-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-111,112,s03-P111-spell1 s03-P111-spell2 s03-P111-parts s03-P111-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-112,113,s03-P112-spell1 s03-P112-spell2 s03-P112-parts s03-P112-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-113,114,s03-P113-spell1 s03-P113-spell2 s03-P113-parts s03-P113-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-114,118,s03-P114-spell1 s03-P114-spell2 s03-P114-parts s03-P114-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
-105,106,private reading group from day 105,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
-106,107,private reading group from day 106,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
-107,109,private reading group from day 107,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
-109,110,private reading group from day 109,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
-120,121,s04-S120-spell1 s04-S120-spell2 s04-S120-parts s04-S120-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-121,122,s04-S121-spell1 s04-S121-spell2 s04-S121-parts s04-S121-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-122,125,s04-S122-spell1 s04-S122-spell2 s04-S122-parts s04-S122-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-125,126,s04-S125-spell1 s04-S125-spell2 s04-S125-parts s04-S125-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-126,127,s04-S126-spell1 s04-S126-spell2 s04-S126-parts s04-S126-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-127,128,s04-S127-spell1 s04-S127-spell2 s04-S127-parts s04-S127-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-128,130,s04-S128-spell1 s04-S128-spell2 s04-S128-parts s04-S128-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-130,131,s04-S130-spell1 s04-S130-spell2 s04-S130-parts s04-S130-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-131,132,s04-S131-spell1 s04-S131-spell2 s04-S131-parts s04-S131-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-132,133,s04-S132-spell1 s04-S132-spell2 s04-S132-parts s04-S132-sense,Skills,1,,Return both review spellings and both analysis marks privately. Check one pattern at the board.
-133,134,s04-S133-spell1 s04-S133-spell2 s04-S133-parts s04-S133-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-134,135,s04-S134-spell1 s04-S134-spell2 s04-S134-parts s04-S134-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-135,136,s04-S135-spell1 s04-S135-spell2 s04-S135-parts s04-S135-sense s04-P135-spell-1 s04-P135-spell-2 s04-P135-parts-1 s04-P135-parts-2,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-136,138,s04-S136-spell1 s04-S136-spell2 s04-S136-parts s04-S136-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-138,139,s04-S138-spell1 s04-S138-spell2 s04-S138-parts s04-S138-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-139,140,s04-S139-spell1 s04-S139-spell2 s04-S139-parts s04-S139-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-140,141,s04-S140-spell1 s04-S140-spell2 s04-S140-parts s04-S140-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-141,143,s04-S141-spell1 s04-S141-spell2 s04-S141-parts s04-S141-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-143,144,s04-S143-spell1 s04-S143-spell2 s04-S143-parts s04-S143-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-144,145,s04-S144-spell1 s04-S144-spell2 s04-S144-parts s04-S144-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-145,147,s04-S145-spell1 s04-S145-spell2 s04-S145-parts s04-S145-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-147,148,s04-S147-spell1 s04-S147-spell2 s04-S147-parts s04-S147-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-148,149,s04-S148-spell1 s04-S148-spell2 s04-S148-parts s04-S148-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-149,150,s04-S149-spell1 s04-S149-spell2 s04-S149-parts s04-S149-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-150,151,s04-S150-spell1 s04-S150-spell2 s04-S150-parts s04-S150-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-151,154,s04-S151-spell1 s04-S151-spell2 s04-S151-parts s04-S151-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
-155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the four marks with one pattern cue.
+81,82,s03-P81-spell1 s03-P81-spell2 s03-P81-parts s03-P81-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+82,83,s03-P82-spell1 s03-P82-spell2 s03-P82-parts s03-P82-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+83,84,s03-P83-spell1 s03-P83-spell2 s03-P83-parts s03-P83-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+84,85,s03-P84-spell1 s03-P84-spell2 s03-P84-parts s03-P84-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+85,87,s03-P85-spell1 s03-P85-spell2 s03-P85-parts s03-P85-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+87,88,s03-P87-spell1 s03-P87-spell2 s03-P87-parts s03-P87-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+88,89,s03-P88-spell1 s03-P88-spell2 s03-P88-parts s03-P88-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+89,90,s03-P89-spell1 s03-P89-spell2 s03-P89-parts s03-P89-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+90,92,s03-P90-spell1 s03-P90-spell2 s03-P90-parts s03-P90-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+92,93,s03-P92-spell1 s03-P92-spell2 s03-P92-parts s03-P92-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+93,94,s03-P93-spell1 s03-P93-spell2 s03-P93-parts s03-P93-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+94,95,s03-P94-spell1 s03-P94-spell2 s03-P94-parts s03-P94-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+95,96,s03-P95-spell1 s03-P95-spell2 s03-P95-parts s03-P95-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+96,97,s03-P96-spell1 s03-P96-spell2 s03-P96-parts s03-P96-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+97,100,s03-P97-spell1 s03-P97-spell2 s03-P97-parts s03-P97-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+100,101,s03-P100-spell1 s03-P100-spell2 s03-P100-parts s03-P100-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+101,102,s03-P101-spell1 s03-P101-spell2 s03-P101-parts s03-P101-sense,Word,0,,"Return the Skills slip privately, with any part to fix circled, within the scheduled word group. Retry one priority."
+102,103,s03-P102-spell1 s03-P102-spell2 s03-P102-parts s03-P102-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+103,104,s03-P103-spell1 s03-P103-spell2 s03-P103-parts s03-P103-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+104,105,s03-P104-spell1 s03-P104-spell2 s03-P104-parts s03-P104-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+105,106,s03-P105-spell1 s03-P105-spell2 s03-P105-parts s03-P105-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+106,107,s03-P106-spell1 s03-P106-spell2 s03-P106-parts s03-P106-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+107,109,s03-P107-spell1 s03-P107-spell2 s03-P107-parts s03-P107-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+109,110,s03-P109-spell1 s03-P109-spell2 s03-P109-parts s03-P109-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+110,111,s03-P110-spell1 s03-P110-spell2 s03-P110-parts s03-P110-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+111,112,s03-P111-spell1 s03-P111-spell2 s03-P111-parts s03-P111-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+112,113,s03-P112-spell1 s03-P112-spell2 s03-P112-parts s03-P112-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+113,118,s03-P113-spell1 s03-P113-spell2 s03-P113-parts s03-P113-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+114,118,s03-P114-spell1 s03-P114-spell2 s03-P114-parts s03-P114-sense,Word,0,,"Return the Skills slip privately in the scheduled word block, with any part to fix circled. Fix a circled part first."
+105,106,private reading group from day 105,Repair,0,Q,"Return each of the six readers’ private word note. Retry the difficult part privately."
+106,107,private reading group from day 106,Repair,0,Q,"Return each of the six readers’ private word note. Retry the difficult part privately."
+107,109,private reading group from day 107,Repair,0,Q,"Return each of the six readers’ private word note. Retry the difficult part privately."
+109,110,private reading group from day 109,Repair,0,Q,"Return each of the six readers’ private word note. Retry the difficult part privately."
+120,121,s04-S120-spell1 s04-S120-spell2 s04-S120-parts s04-S120-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+121,122,s04-S121-spell1 s04-S121-spell2 s04-S121-parts s04-S121-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+122,125,s04-S122-spell1 s04-S122-spell2 s04-S122-parts s04-S122-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+125,126,s04-S125-spell1 s04-S125-spell2 s04-S125-parts s04-S125-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+126,127,s04-S126-spell1 s04-S126-spell2 s04-S126-parts s04-S126-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+127,128,s04-S127-spell1 s04-S127-spell2 s04-S127-parts s04-S127-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+128,130,s04-S128-spell1 s04-S128-spell2 s04-S128-parts s04-S128-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+130,131,s04-S130-spell1 s04-S130-spell2 s04-S130-parts s04-S130-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+131,132,s04-S131-spell1 s04-S131-spell2 s04-S131-parts s04-S131-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+132,133,s04-S132-spell1 s04-S132-spell2 s04-S132-parts s04-S132-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+133,134,s04-S133-spell1 s04-S133-spell2 s04-S133-parts s04-S133-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+134,135,s04-S134-spell1 s04-S134-spell2 s04-S134-parts s04-S134-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+135,136,s04-S135-spell1 s04-S135-spell2 s04-S135-parts s04-S135-sense s04-P135-spell-1 s04-P135-spell-2 s04-P135-parts-1 s04-P135-parts-2,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+136,138,s04-S136-spell1 s04-S136-spell2 s04-S136-parts s04-S136-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+138,139,s04-S138-spell1 s04-S138-spell2 s04-S138-parts s04-S138-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+139,140,s04-S139-spell1 s04-S139-spell2 s04-S139-parts s04-S139-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+140,141,s04-S140-spell1 s04-S140-spell2 s04-S140-parts s04-S140-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+141,143,s04-S141-spell1 s04-S141-spell2 s04-S141-parts s04-S141-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+143,144,s04-S143-spell1 s04-S143-spell2 s04-S143-parts s04-S143-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+144,145,s04-S144-spell1 s04-S144-spell2 s04-S144-parts s04-S144-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+145,147,s04-S145-spell1 s04-S145-spell2 s04-S145-parts s04-S145-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+147,148,s04-S147-spell1 s04-S147-spell2 s04-S147-parts s04-S147-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+148,149,s04-S148-spell1 s04-S148-spell2 s04-S148-parts s04-S148-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+149,150,s04-S149-spell1 s04-S149-spell2 s04-S149-parts s04-S149-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+150,151,s04-S150-spell1 s04-S150-spell2 s04-S150-parts s04-S150-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+151,154,s04-S151-spell1 s04-S151-spell2 s04-S151-parts s04-S151-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,"Return the Skills slip privately, with any part to fix circled. Fix a circled part first."
+155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the Skills slip with any part to fix circled.
 157,159,sC-A157-relative sC-A157-progress sC-A157-modals sC-A157-order sC-A157-place sC-A157-boundaries sC-A157-choices sC-A157-capitals sC-A157-quotes sC-A157-join,Language,6,,"Return the ten edits together. Locate one missed feature, repair it and compare the two versions. Keep the spelling record for Word work."
 158,160,sC-A158-task sC-A158-open sC-A158-develop sC-A158-link sC-A158-words sC-A158-close sC-A158-source,How much can a source prove?,4,,"Return the explanation with its one cue. Scores may follow later. Replaces or joins the existing 158 to 160 row, which names the same paper."

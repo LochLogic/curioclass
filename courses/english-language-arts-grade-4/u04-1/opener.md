@@ -17,4 +17,15 @@ Review the discussion moves chart: mark a detail, listen, ask for detail, link, 
 
 Use the individual rereading record for the five due readers. Each has two minutes within the 15-minute partner block. Use matching observations from the previous ten days when available. Keep accuracy, phrasing, meaning and contextual correction visible. A paper note shows what a child wrote. Use observed turns for speaking and reading evidence.
 
+On ordinary days sort each exit by the one thing the page names. Write a cue word only on a line that needs work, and circle any part to fix on a Skills slip.
+
+On days 123 and 124 sort each response by what it decides, and give each child one cue word.
+
+- A1 names a change Maya makes: she moves her claim to Questions, adds a question mark or draws a second column. The next line names something she values, such as checking or being truthful, and ties it to her action. Cue “What did she do?” or “What matters?”
+- A2 names a trait and gives two true details. Mark the trait explanation, then mark whether both details support it. Cue “Trait?” or “Two details?”
+- A3 says eager means excited, or wanting very much, to open the tin. The saying means claiming the writer said or meant something she did not. The Atlas line says the job feels like a heavy burden and ties it to Atlas holding up the sky. Cue “Meaning?”, “Who said it?” or “Heavy?”
+- A4 says the voice rises on Ruth to match the question mark. The stressed words are Only an initial. The effect is that an initial is not enough to tell who wrote the letter. Cue “Which mark?”, “Which words?” or “How sure?”
+- A5 gives reluctant. The word alone is enough. The next line says impatient adds trouble waiting. Cue “Opposite?” or “What is added?”
+- In the conference the child names a line about whether Maya can name the writer and says why it helps. An initial does not prove the writer is Ruth. Cue “Which line?”, “Why?” or “How sure?”
+
 Return written work privately. A detail can support an inference without proving it. If a claim goes too far, mark the actual words and test a different claim. When delivery does not match the text, repair one pause or emphasis on a different line.
