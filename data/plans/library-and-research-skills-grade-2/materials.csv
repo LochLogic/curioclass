@@ -1,7 +1,7 @@
 material,made_day,used_days,kept_in,per,note,scored
 pencils and crayons,1,1 2 3 4 5 6,private folder,student,"Add scrap paper, folders and familiar symbol boards.",no
 private record,1,1 2 3 4 5 6,section envelope,room,Keep folded. Discard after response.,no
-wonder board,1,1 2 4 6,section envelope,room,Post screened copies only. Cover for checks.,no
+wonder board,1,1 2 4 6 13,section envelope,room,Post screened copies only. Cover for checks.,no
 winter foldout,1,1,section envelope,room,Fold right strip back before showing.,no
 skill card,1,1 2 3 4 6,private folder,student,Wall copy too. Hide before private checks.,no
 board card,1,1 2,private folder,student,Return with closing slip.,no
@@ -118,6 +118,6 @@ retry slips,26,26,private folder,student,One assigned slip only.,no
 family note,26,26,private folder,student,Send home with the marked papers.,no
 mid-year check sheet,13,13 14 15,private folder,student,"One sheet, two sides, five panels. Return on day 14. Send home on day 15.",no
 mid-year sheet,13,13 14,section envelope,room,"Private. Unit 2 class counts on top, seat rows below. Keep only class counts after day 14.",no
-mid-year table pictures,14,14,section envelope,group,One for the room and one per table. Take away before the fresh try.,no
+mid-year table pictures,13,13 14,section envelope,group,Copy the small pictures from it after day 13. One for the room and one per table. Take away before the fresh try.,no
 mid-year repair page,14,14,section envelope,group,Folded so each table sees one part. Take away before the fresh try.,no
 mid-year retry slips,14,14 15,private folder,student,One assigned slip only. Mark after class on day 14. Send home on day 15.,no

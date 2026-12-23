@@ -26,6 +26,8 @@ An information book could help with sunflower heights. Why?
 
 “I like the yellow border.”
 
+“It is about flowers.”
+
 “It shows how tall they grow.”
 
 Which one tells how it helps?
