@@ -19,6 +19,6 @@ Send instructions. __________
 
 France and the United States • Treaty • 1803 • Article I in brief
 
-France agreed to pass its claimed rights over Louisiana to the United States.
+The agreement covers rights over Louisiana that France claimed.
 
 Maker __________    Place and clue __________________________________

@@ -216,7 +216,7 @@ U5 adult hall,70,70,private teacher folder,room,courses/social-studies-grade-5/u
 U5 adult held,71,71 72 74,private teacher folder,room,courses/social-studies-grade-5/u05-4/adult-held.md. Adult only. Release selections only on the named day.
 U5 readiness,60,60 61 63,private teacher folder,room,courses/social-studies-grade-5/u05-1/readiness.md. Adult only. Release selections only on the named day.
 U5 paper and pencils,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,source folder,student,"Allow extra lined space, cut strips before class. Keep all work private."
-U5 rulers,72,72 75,source folder,student,Use with equal intervals.
+U5 rulers,72,72 74 75,source folder,student,Use with equal intervals.
 U5 exit slips,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,Half slip each day. Use source sheets as response space where supplied. Release the second prompt on day 72 only with the timeline.
 U5 returned work,60,60 61 62 63 64 65 66 67 68 69 70 71 72 75,private folder,student,Collect responses individually. Return with a private cue on the named handback day. Keep assessments until 75.
 U5 private move,75,75,source folder,student,courses/social-studies-grade-5/u05-4/private-move.md. Cut one assigned strip for each retry. Use blank timeline for handoff.
