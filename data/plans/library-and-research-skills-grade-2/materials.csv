@@ -27,12 +27,11 @@ repair cards,6,6,section envelope,group,Pass one comparison.,no
 owl sheet,6,6,private folder,student,One row only.,no
 retry masters,6,6,private folder,student,One fresh slip only. Mark privately and return in closed folder after class.,no
 family note,1,1,private folder,student,Send home.,no
-"pencils, crayons and boards",7,7 8 9 10 11 12,private folder,student,Add scrap paper and folders.,no
 private record,7,7 8 9 10 11 12,section envelope,room,Keep folded. Discard after day 12.,no
 shelf-key sheet,7,7 8 10 12,section envelope,room,For the adult only.,no
 fossil read-aloud,7,7,section envelope,room,Read once.,no
-class catalog,7,7 8 9 10,section envelope,pair,Pair envelope.,no
-skill card,7,7 8 9,section envelope,pair,Credit part folded back until day 9. Collect after the day 9 exit.,no
+class catalog,7,7 8 10,section envelope,pair,Pair envelope.,no
+skill card,7,7 8 9 10,section envelope,pair,Credit part folded back until day 9. Collect after the day 9 exit and keep away on day 10.,no
 eight small books,7,7 10 12,section envelope,room,Two shelves of eight. Views shut until day 10 except the whole leaf.,no
 shelf labels,7,7,private folder,student,The whole child page. Children tear them apart.,no
 Rock Steps foldout,7,7 8,private folder,student,Exit only. Return on day 8.,no
@@ -46,12 +45,13 @@ clay page,9,9 12,section envelope,room,Two folded halves.,no
 exit cover,9,9 12,private folder,student,Exit only. Keep the first line.,no
 extra book copies,10,10,section envelope,pair,Behind the shelf copy.,no
 clue rows,10,10,section envelope,pair,Cut 15 rows.,no
-kind cards from unit 1,10,10,section envelope,pair,From day 3.,no
 cycle pictures,10,10 12,section envelope,pair,Out after sharing.,no
 search page,10,10 12,private folder,student,The whole child page. Keep the first view and detail.,no
 gallery page,10,10 12,private folder,student,Judge the first finished page once.,no
 folded assessment sheet,11,11 12,private folder,student,"One sheet, two sides, six panels.",no
 task and repair pictures,12,12,section envelope,group,Take away before the fresh try.,no
-extension spines,12,12,section envelope,group,Extension only.,no
+extension spines,12,12,section envelope,group,For story order repair and extension.,no
 retry slips,12,12,private folder,student,One assigned slip only.,no
-family note,7,7,private folder,student,Send home.,no
+family note,12,12,private folder,student,Send home with the marked work.,no
+source kinds,7,7 10,section envelope,student,The source kinds from day 3.,no
+pencils,7,7 8 9 10 11 12,private folder,student,"Add boards, crayons, scrap paper and folders.",no
