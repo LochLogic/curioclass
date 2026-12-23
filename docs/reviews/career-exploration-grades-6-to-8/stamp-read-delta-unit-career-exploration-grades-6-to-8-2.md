@@ -2,25 +2,27 @@ STATUS: PASS
 Line: delta unit:career-exploration-grades-6-to-8:2
 RIPPLE: none
 
-The repair minutes, day plans, short path minutes and split questions changed. All minutes add up and the changed questions agree at every layer.
+The day 18 repair, the folded feedback days, items Q1, Q2, Q3 and Q5, the exit shapes for days 17 to 27 and errors O and T changed. The keys hold and the parts agree with each other and with the days. The change passes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Fix |
 |---|---|---|---|
-| docs/courses/career-exploration-grades-6-to-8/s02.md:95 | SOFT | The Q1b key begins "For the claim, look for", but the prompt asks for a warning. | Change "Q1b: For the claim, look for a valid" to "Q1b: Look for a valid". |
-| docs/courses/career-exploration-grades-6-to-8/s02.md:95 | SOFT | The two wrong answers follow the Q1b sample with no part label. The second one belongs to Q1a. | Change "lunch counts” (F). “Thirty-five percent more jobs here” (A)." to "lunch counts” (Q1b, F). “Thirty-five percent more jobs here” (Q1a, A)." |
-| docs/courses/career-exploration-grades-6-to-8/s02.md:143 | SOFT | The register goes from Q to T. R and S exist only in the section plan. | Add after the Q row: "R and S are section additions, listed in section 2.1." |
+| docs/courses/career-exploration-grades-6-to-8/s02.md:95 | SOFT | Q1b looks for a numerical comparison, but this prompt asks only about the pattern and its limits. The student item s02-Q1b already asks for one. | Old: "What warning about automatic ordering follows from this school's pattern and its limits?" New: "What warning about automatic ordering follows from this school's pattern and its limits? Use a numerical comparison." |
 
-Counts: 0 FIRM, 3 SOFT.
+Counts: 0 FIRM, 1 SOFT.
 For the layer above: none
 For the lower layers: none
 Checked:
-- Repair: 2 + 2 + 6 = 10. The section and day 18 give the same ten minutes.
-- Regular days, each 45: day 18, 5+5+6+20+4+5. Day 23, 5+20+15+5. Day 28, 4+11+11+12+7. Day 29, 3+8+7+8+4+4+3+5+3. Day 30, 5+18+9+3 = 35, plus 10.
-- Shorter days, each 45: day 17, 4+8+15+13+5. Day 19, 3+10+8+15+4+5. Day 20, 3+16+8+13+5. Day 25, 3+17+5+15+5.
-- Q2: $4 with 16 sales gives $64, 15 gives $60, and $3 with 17 gives $51. Q3: shortages of 9 and 2.
-- Q1 to Q5 compared in unit plan, section plan, items.csv, case sheets, day 29 and the key. Errors O and T, and exits 17 to 27, agree.
-- Not checked: live source pages. Federal and other outside figures were compared between files only.
-Fixed and re-checked: none
+- Q2: $3 at 17 sales is $51, short of $63. $4 at 17 is $68. At $4, 15 sales are $60 and 16 are $64. Key $4 and 16 holds.
+- Q3a: pads 13 less 4 is 9 short, notebooks 9 less 7 is 2 short.
+- Q1b: 77 and 79 both exceed 62 and 68.
+- Q5: a trade-off asks for both the benefit and the risk, as days.csv does. Its miss is now error T, which is in the register and in a day 30 group.
+- Error O (supplies all get used) matches the day 24 exit and the day 25 return.
+- Day 18 repair: 10 less 6 is 4, and 2 + 2 + 6 = 10 minutes. The example does not reuse the readiness figures.
+- Day 28: 4 + 11 + 11 + 12 + 7 = 45. Day 29: 3 + 8 + 7 + 8 + 4 + 4 + 3 + 5 + 3 = 45. Day 30: 5 + 18 + 9 + 3 = 35, plus 10 for readiness.
+- Folded days 17, 20 and 25 match the shorter path paragraph.
+- New exit shapes for days 17 to 27 match the items.csv exits.
+
+Fixed and re-checked: none. Gate and unitplan.py check: not run (the read rules bar the gate).
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:career-exploration-grades-6-to-8:2": {"docs/courses/career-exploration-grades-6-to-8/s02.md": "872b5daa3b780770"}} -->
+<!-- read-hashes {"unit:career-exploration-grades-6-to-8:2": {"docs/courses/career-exploration-grades-6-to-8/s02.md": "35087f6f872764ab"}} -->

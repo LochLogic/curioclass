@@ -2,25 +2,26 @@ STATUS: PASS
 Line: delta unit:physical-education-grades-k-to-2:10
 RIPPLE: none
 
-The feeling question moves from the day 109 watch to the check days, day 109 keeps the cheer and the restart, item 1 names the waist to chest window, and the check-day minutes are rewritten. The plan holds together and agrees with the frame and days.csv.
+Encouragement and kindness are watched on 109 and carried. The feeling question moves to 110 and 111, for five children at once. The toss request says "Use the toss we practiced." The plan holds together.
 
-No findings.
+| Where (file:line) | FIRM or SOFT | Finding | Fix |
+|---|---|---|---|
+| none | | | |
 
 Counts: 0 FIRM, 0 SOFT.
 
-For the layer above: days.csv, day 109, `shows` names the toss items only, though its note now says both conduct marks (s10-E6, s10-E7) are recorded that day. Soft: the two could be named there.
-For the lower layers: none
+For the layer above: none.
+
+For the lower layers: none.
 
 Checked:
-- Day 109: 4 + 4 + 4 + 6 + 7 = 25 seconds, plus 7 = 32. Thirty turns are 16 minutes, six changes of 10 seconds are 1 more, so 17 of 18 minutes.
-- Check days: 30 + 60 + 5 x 45 = 315 seconds a group, 15:45 for three groups, 1:15 spare of 17. A visit: 5 x 3 + 4 x 3 + 3 = 30, plus 15. Time outside the own group: 17:00 less 5:15 = 11:45. Both day clocks total 30.
-- About five minutes a group matches the exception for unit 10 in the frame. Conduct recorded on the last Fluency day and carried, and the feeling question asked in the check, match the frame row for unit 10.
-- Day list rows 109, 110 and 111 match days.csv, S3.2.2 on day 109 included.
-- Items 1, 2, 5, 6 and 7 match items.csv in wording and key. The waist to chest window is now asked for in the stem.
-- Marking words fit DEFAULTS.md: shown, shown with help, not yet seen.
-- The safety paragraph is unchanged. The new lines keep others in view, on personal spots and facing away. The second ball stays at the mark.
+- Changed scope row 109: codes, note, minutes (3+4+20+2+1 = 30), turn (25 seconds plus 7), items 6 and 7 recorded that day. No change needed.
+- Changed scope rows 110 and 111: "about five minutes a group", "personal spots in view", items 1, 2 and 5 asked, 6 and 7 carried, marking words (shown, shown with help, not yet seen). No change needed.
+- Group time: 30+60+5x45 = 315 seconds. Three groups take 15:45 of the 17 minutes.
+- Item 1 has the same words in the plan, items.csv, section day 111 and both pages. It names the catch height, which is the task, and none of the cues.
+- Whole day list, days 102 to 112: kind, goal, codes and note against days.csv by script. All the same.
 
-Fixed and re-checked: none. This reader edits nothing. The gate and the unit plan checker were not run.
+Fixed and re-checked: none
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:physical-education-grades-k-to-2:10": {"docs/courses/physical-education-grades-k-to-2/s10.md": "9572e4a852486fd7"}} -->
+<!-- read-hashes {"unit:physical-education-grades-k-to-2:10": {"docs/courses/physical-education-grades-k-to-2/s10.md": "f6c79385b5896474"}} -->
