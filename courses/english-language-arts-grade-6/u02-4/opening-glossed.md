@@ -21,7 +21,7 @@ When Anu the Sublime, King of the Anunaki, and Bel, the lord of Heaven and earth
 | **Anu, Bel, Marduk, Ea, Shamash** | Gods named by the king. Marduk was the god of the city of Babylon. Shamash was the sun god, linked with justice. |
 | **Anunaki, Igigi** | groups of gods |
 | **illustrious** | famous |
-| **the black-headed people** | The name the people of Sumer used for themselves. Sumer is now the south of Iraq. It says nothing about race or color. |
+| **the black-headed people** | The name the people of Sumer used for themselves. Sumer was in the south of what is now Iraq. It says nothing about race or color. |
 | **further** | help forward |
 
 Credit: *The Code of Hammurabi*, translated by L. W. King, 1915. US public domain. Notes by Curio Class.

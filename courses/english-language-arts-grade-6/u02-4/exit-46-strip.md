@@ -10,7 +10,7 @@ teacher_note: Front half of the day 46 exit ticket. Give it out in the last minu
 
 Name: ____________________________    Date: ______________
 
-Listen twice. Write a few words for each claim you hear.
+Listen twice. Write a few words for each claim you hear. **Support** means that a reason or evidence backs the claim. **Gap** means that nothing you heard backs it.
 
 **SL.6.3.** From hearing, mark the support or gap for each claim.
 

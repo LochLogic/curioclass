@@ -16,7 +16,7 @@ Name: ____________________________    Date: ______________
 | (2) Two heard yesterday's reading. | |
 | (3) No dispute will return. | |
 
-**RI.6.6.** Mark any support or gap beside the lines. Then tell the speaker's main idea and purpose in full sentences, using *preserve*.
+**RI.6.6.** Mark any support or gap beside the lines. Then explain the speaker's main idea and purpose in full sentences, using *preserve*.
 
 | Your answer |
 |---|
