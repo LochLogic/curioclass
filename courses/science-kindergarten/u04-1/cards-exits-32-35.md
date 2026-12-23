@@ -21,10 +21,10 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 
 ## Day 33
 
-**Cards.** A sunflower being watered and a goat drinking at a trough.
-**Spoken 33a:** "Invented for practice. Cards: a sunflower being watered and a goat drinking at a trough. Tell me one thing both of them need."
-**Picture.** Two sunflower pots, both watered. One stands in the light and looks green. The other stands in a closed box and looks pale and bent.
-**Spoken 33b:** "Invented for practice. Two sunflower pots, both watered. One stands in the light. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well. Then show me what that pot gets that the other pot does not."
+**Cards.** A watering can tipped over a sunflower in a pot, with drops falling on the soil. A goat with its mouth in a trough of water.
+**Spoken 33a:** "Invented for practice. Two cards: a sunflower in a pot and a goat at a trough. Look at what is happening on each card. Tell me one thing both of them need."
+**Picture.** Two sunflower pots, both watered. One stands on a sunny windowsill and looks green. The other stands in a closed box and looks pale and bent.
+**Spoken 33b:** "Invented for practice. Two sunflower pots, both watered. One stands on a windowsill. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well. Then show me what that pot gets that the other pot does not."
 
 **Response.** Name the shared need and show it by gesture, picture or pointing to both uses. Then touch one pot and point out its surroundings.
 

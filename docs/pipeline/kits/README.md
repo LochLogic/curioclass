@@ -18,4 +18,4 @@ Rules: what differs by subject lives in the profile and the documents it names (
 a template. A pilot's lessons go into the template so every subject gets them. Section, day and key kits stay in
 docs/pipeline/kit/ (coursegen.py, core subjects) until the social studies kit lock lifts; they move here next.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.

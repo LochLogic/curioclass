@@ -7,8 +7,8 @@ credit: P1, F1 and F2 are public domain; the P2 caption translation is CC BY (Br
 ---
 # Day 45 source packet
 
-Reserved for the end-of-unit assessment: do not show it before day 45. F1 and F2 are cut out as separate cards and
-folded shut; open only the one you choose for A5b. The packet comes back to you on day 46. The excerpt preserves the translator’s account. Ellipses mark omissions.
+Use this packet for the end-of-unit assessment. F1 and F2 are separate cards, folded shut with the title showing: read
+both titles, then open only the one you choose for A5b. The packet comes back to you on day 46. The excerpt preserves the translator’s account. Ellipses mark omissions.
 
 **P1. Ibn Battuta, Taghaza, 1352.** Ibn Battuta crossed the Sahara from Sijilmasa (in today's Morocco) to Mali and
 dictated his travels in 1355, for readers in Morocco; translated by H. A. R. Gibb (1929), pp. 317 to 323. Public domain.
@@ -40,9 +40,11 @@ Gloss: *Musse Melly*, Mansa Musa; *Guinea*, the European name for West Africa; *
 **S. A statement written for this assessment (ours).** Saharan wealth depended on connections between places, and
 distant mapmakers associated Mali with gold.
 
-- - - - - - - - - - fold here - - - - - - - - - -
+<div style="page-break-before:always;border-bottom:1px dashed black">Cut on each dashed line. Fold each card so only its title shows.</div>
 
-**F1 (cut out and fold shut). Ibn Battuta, arriving at Walata, 1352.** Same book and translation, pp. 317 to 323. Public domain. Ibn Battuta says the merchants left their goods under guard in the square before visiting the deputy (paraphrase).
+**F1. Ibn Battuta arrives at Walata, a trading town, 1352.**
+
+Same book and translation, pp. 317 to 323. Public domain. Ibn Battuta says the merchants left their goods under guard in the square before visiting the deputy (paraphrase).
 
 > ... the sultan's representative there was one Farba Husayn,
 > "farba" meaning deputy [in their language]. ...
@@ -50,10 +52,11 @@ distant mapmakers associated Mali with gold.
 > archway, with his guards before him carrying lances and bows in their hands, and the headmen of the Massufa behind
 > him.
 
-- - - - - - - - - - fold here - - - - - - - - - -
+<div style="border-bottom:1px dashed black;margin:12px 0"></div>
 
-**F2 (cut out and fold shut). Ibn Battuta, a festival at the court of Mali, 1352 to 1353.** Same book and
-translation, pp. 323 to 335. Public domain.
+**F2. Ibn Battuta at a festival at the court of Mali, 1352 to 1353.**
+
+Same book and translation, pp. 323 to 335. Public domain.
 
 > A chair is placed for Dugha to sit on. He plays on an instrument made of reeds, with some small calabashes at its
 > lower end, and chants a poem in praise of the sultan, recalling his battles and deeds of valour. The women and
@@ -61,9 +64,10 @@ translation, pp. 323 to 335. Public domain.
 > sultan orders a gift to be presented to Dugha and he is given a purse containing two hundred mithqals of gold dust
 > and is informed of the contents of the purse before all the people.
 
-Gloss: Dugha was the sultan's interpreter and a griot, a keeper and singer of history; *calabashes*, dried gourds.
+Gloss: Dugha was the sultan's interpreter and a griot, a keeper and singer of history; *the women and girls*, Dugha's four
+wives and about a hundred enslaved girls, Ibn Battuta says; *calabashes*, dried gourds.
 
-- - - - - - - - - - fold here - - - - - - - - - -
+<div style="border-bottom:1px dashed black;margin:12px 0"></div>
 
 **Goods cards for A3 (ours).**
 

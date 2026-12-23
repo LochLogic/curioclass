@@ -7,18 +7,18 @@ credit: ours
 ---
 # Retry Flax
 
-Made up.
+This case is made up.
 
 Pharaoh → order → temple priest
 
 Farmers → flax → weaving artisans
 
-Scribes record deliveries. A captive under ownership is forced to work. A free person owes temporary duty. Both have lodging.
+Scribes record the deliveries. An enslaver claims to own one captive and forces that person to work. A free person owes work for a short time. Both are given a place to sleep.
 
 **Y** How do power and supplies connect the groups?
 
-**D** Which evidence distinguishes service from enslavement?
+**D** What in the evidence shows the difference between service and enslavement?
 
-**L** What does lodging prove about choice?
+**L** Both people have a place to sleep. What does that prove about choice?
 
-Evidence ____________________________________________
+Write your answer on your student page.

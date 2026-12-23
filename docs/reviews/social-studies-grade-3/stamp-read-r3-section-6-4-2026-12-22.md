@@ -1,0 +1,9 @@
+STATUS: PASS
+RIPPLE: none
+Changed: Confirm Card A now says the library is "up the page from" the school, not north of it; the check 3 key takes any one real power for governor and President, wider wording for consent, the number alone for E1e, and only a detail that tells when for E4b and E4c.
+Read the whole key, packet-check3, cards-day140 and key-exits-140, and matched every stem and answer to items.csv.
+Holds: the card no longer hands over the direction, and its key (north, by the arrow) still follows. The claim is about when the market moved, so a stall count does not support it. The dates match Sources A and B.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:6.4": {"courses/social-studies-grade-3/u06-4/cards-day133.md": "8385f3b2064fb28a", "courses/social-studies-grade-3/u06-4/cards-day134.md": "8550d7d0cd2e04bf", "courses/social-studies-grade-3/u06-4/cards-day136-fresh.md": "91e3d85dec9ed405", "courses/social-studies-grade-3/u06-4/cards-day139.md": "4be464c11a1888a2", "courses/social-studies-grade-3/u06-4/cards-day140.md": "0aeffc92408c3728", "courses/social-studies-grade-3/u06-4/cards-exits-133-136.md": "6ab353b8e940043f", "courses/social-studies-grade-3/u06-4/key-check3.md": "6750980a85e76150", "courses/social-studies-grade-3/u06-4/key-day135.md": "d1a4b669c69125ab", "courses/social-studies-grade-3/u06-4/key-exits-133-136.md": "f4c46a975060c522", "courses/social-studies-grade-3/u06-4/key-exits-139.md": "56ad9848d6f7cbbd", "courses/social-studies-grade-3/u06-4/key-exits-140.md": "7f33a581413125f0", "courses/social-studies-grade-3/u06-4/opener.md": "ea7ca1dddbf9ed50", "courses/social-studies-grade-3/u06-4/packet-check3.md": "29c03162b3c94a97", "courses/social-studies-grade-3/u06-4/packet-day135.md": "7831acc960eb6ecb", "courses/social-studies-grade-3/u06-4/written-moves-day136.md": "1ba77cfc0806828d", "docs/courses/social-studies-grade-3/u06-4.md": "6c13f48fa806fffa"}} -->

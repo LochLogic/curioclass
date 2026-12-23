@@ -174,7 +174,7 @@ load data as you browse, and the reader prints the open view only.
   however large the curriculum grows). The documents (one `course.json` per course, one JSON per unit with
   documents; days live inside their unit's JSON) are stored in the R2 bucket beside the pictures (Cory, 2026-11-19):
   dist/.assetsignore keeps them out of the asset upload, scripts/sync_media.py uploads changed ones and deletes
-  removed ones (data/docs-manifest.txt, by content hash), and worker/index.js serves them at the same addresses.
+  removed ones (by content hash, against a list kept in the bucket at state/docs-manifest.txt), and worker/index.js serves them at the same addresses.
   The page asks for `?v=<build hash>`, so each copy caches for a year and a new build is never stale. The host cap
   counts uploaded files only (scripts/check_site.py skips what .assetsignore keeps back).
 - **Built by** scripts/front_office.py on every build.

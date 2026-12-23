@@ -14,21 +14,21 @@ Record each independent exit and assessment component on the same scale. Enter *
 
 Keep the student's original work, dated feedback and later correction together. Use the discussion and rereading records for actual individual observations. Reading prose does not establish evidence for poetry. A used printed source documents print research. Mark digital work when the child actually uses the digital source.
 
-Write the item ID and one specific next move on the returned piece. If several items need attention, choose one priority at the named repair. Keep all other needs in the student's dated record.
+Write a short cue on the returned piece only where a line needs work. If several items need attention, choose one priority at the named repair. Keep all other needs in the student's dated record.
 
 ## Record by item
 
-Copy this grid for a group or assessment day. Use one row per student and item.
+Copy this grid for a group or assessment day. Use one row per child. Write the item IDs across the top. Use a second copy for more than six items.
 
 Date __________  Day __________  Group __________
 
-| Student | Item ID | Mark | Evidence or support used | Written next move | Return day |
-|---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+| Student | ID | ID | ID | ID | ID | ID | Cue, if any | Support used |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |

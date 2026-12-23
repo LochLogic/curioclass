@@ -45,12 +45,12 @@ Keep dates, purpose/meaning, successive prose/verse accuracy and phrasing, and a
 
 ## Feedback and judgment
 
-D9: feedback 9, independent revision 10, judgment 11, return 12.
+D9: feedback 9, independent revision 10, judgment 10 and 11, return 12.
 D13 writing: feedback 13, revision 14, judgment 15, return 16.
 D13 oral record: eligible actual evidence and revised preparation finalized 14.
-D17: feedback 17, revision 18, judgment 19, return 20.
+D17: feedback 17, revision 18, judgment 18 and 19, return 20.
 D27 essay/conventions: feedback 26, revision 27, judgment 36, return 37.
-D30 poem: feedback 29, revision 30, judgment 31, return 32.
+D30 poem: feedback 29, revision 30, judgment 30 and 31, return 32.
 D34a: feedback 33, revision 34, judgment 36, return 37.
 D34b/D35a/D36a reading: feedback on collection day, revision 37,
 judgment after class 38, return 39 during Notebook.

@@ -66,7 +66,6 @@ s01-X4b,f50a4eb7aa60d101,e926a244cfb849e9,science-grade-5-u01-20261222-1,2026-12
 s01-X5,967f16b341aaac39,55276479505edff4,science-grade-5-u01-20261222-1,2026-12-22,
 s01-X6,99976a52458880f1,ba95ca241aa22ba9,science-grade-5-u01-20261222-1,2026-12-22,
 s01-X7,8857424821a43367,6c7d0a50ef135b20,science-grade-5-u01-20261222-1,2026-12-22,
-s01-X8,9d9a3ba8b87d809f,6aac3ac949e65760,science-grade-5-u01-20261222-2,2026-12-22,courses/science-grade-5/u01-3/exit-8.md=be3b0c44298fc1c14.d32b6c5235ccd6cd
 s01-X9,fd2db0935f4727c6,16ef27c8b525122e,science-grade-5-u01-20261222-1,2026-12-22,courses/science-grade-5/u01-3/exit-9.md=be3b0c44298fc1c14.d72a916d36122217
 s02-E1,41a1d0d78b483a16,74ff3d5dd5bba348,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-6/assessment-39.md=be3b0c44298fc1c14.d66c707031f8215a; courses/science-grade-5/u02-6/d039.md=be3b0c44298fc1c14.dbad9e5914f1525f
 s02-E2,85d80b864de5efaf,6c89b8ffc95321b0,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-6/assessment-40.md=be3b0c44298fc1c14.697e260471577309; courses/science-grade-5/u02-6/d040.md=be3b0c44298fc1c14.051c8d9a6780fcba
@@ -89,7 +88,6 @@ s02-X28,cb0acee53602fd6f,9f8627cc9d0b35aa,science-grade-5-u02-20261222-1,2026-12
 s02-X29,4571fc14924e1bad,23c9d445b3a4dccd,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-3/exit-29.md=be3b0c44298fc1c14.bf57e30d467273fe
 s02-X30,fffe9554f494641c,a2f82544258c925a,science-grade-5-u02-20261222-2,2026-12-22,courses/science-grade-5/u02-3/exit-30.md=be3b0c44298fc1c14.e03a060e1f690b6a
 s02-X31,9417a06083e2551d,64ca8beda7e2ddae,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-3/exit-31.md=be3b0c44298fc1c14.98fba1fab157becc
-s02-X32,4f0f49873d618505,4b3da541798abbbc,science-grade-5-u02-20261222-2,2026-12-22,courses/science-grade-5/u02-4/exit-32.md=be3b0c44298fc1c14.4bd4f8dfb334424b
 s02-X33,63261dd5765e760a,16503540a508ae8b,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-4/exit-33.md=be3b0c44298fc1c14.c4c1875b56541bc3
 s02-X34,307ce372e79f055a,521dd680d5ad2e75,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-5/exit-34.md=be3b0c44298fc1c14.4d09b93566d65ca0
 s02-X35,fedefbf53d566e7f,bf8439476aac5185,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-5/exit-35.md=be3b0c44298fc1c14.5daac4942b339c71
@@ -230,3 +228,5 @@ s06-X113,b0b812721c890b26,6c9f4820eb832638,science-grade-5-u06-20261222-1,2026-1
 s06-X114-1,4a1faf0b89e665b9,1249b1a665d35067,science-grade-5-u06-20261222-1,2026-12-22,courses/science-grade-5/u06-5/d114.md=be3b0c44298fc1c14.d6b33cb9592599eb; courses/science-grade-5/u06-5/held-exits.md=b2ac7fbf4b0bd3828.5f66b11fc707435a
 s06-X114-2,f43d97aae7615bf5,cb0ea1143c4d982e,science-grade-5-u06-20261222-1,2026-12-22,courses/science-grade-5/u06-5/held-exits.md=b2ac7fbf4b0bd3828.7c02f4cf608bce5a
 c5-E119-plan,02f33c42a3c5a028,7498c32b786f3e66,science-grade-5-uc-20261222-4,2026-12-22,courses/science-grade-5/u06-6/d119.md=be3b0c44298fc1c14.15d0626606045dfc
+s01-X8,c5ed1cc5d5a980ba,6aac3ac949e65760,science-grade-5-u01-20261222-1,2026-12-22,courses/science-grade-5/u01-3/exit-8.md=be3b0c44298fc1c14.b629e316582f9e1a
+s02-X32,a8a197d6bb14d923,4b3da541798abbbc,science-grade-5-u02-20261222-1,2026-12-22,courses/science-grade-5/u02-4/exit-32.md=be3b0c44298fc1c14.49499c4b4f693129

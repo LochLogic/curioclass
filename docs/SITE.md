@@ -111,7 +111,8 @@ Live at https://curioclass.org since 2026-10-23. Served by Cloudflare Workers st
 
 **From GitHub (since 2026-12-01):** `.github/workflows/site.yml` deploys every push to `main` that passes the gate,
 with no step on the home PC. The gate job runs `gate.py --all` on the pushed commit and on the commit that is live
-(the `live` tag) and fails only on new failing lines; a commit that fails stays on `main` but is not deployed. The
+(the `live` tag) and fails only on new failing lines (when the merged pull request already ran every gate on exactly
+these files, main compares that run instead of making it again: `scripts/gate_reuse.py`); a commit that fails stays on `main` but is not deployed. The
 deploy job fetches the Reading Room pictures from the live site (`scripts/fetch_media.py`; `library/*/art/` is not in
 git), runs `lesson.py build`, builds with `--library --closet --courses` (course pages upload only for the
 courses listed in `course_pages.SHOWN_COURSES`), runs `check_site.py`, `sync_media.py` and `wrangler deploy`, then moves the

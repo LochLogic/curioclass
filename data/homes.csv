@@ -6,7 +6,6 @@ Gemini.*,never-touch,Cory,,a credential for tool work; never open
 data/closet/words/**,source,Word Wall build,check_words.py,Word Wall data; deferred (not a focus; editable when a plan needs it)
 closet/words/**,source,Word Wall build,,Word Wall pages; deferred
 data/media-manifest.txt,state,scripts/sync_media.py,,R2 media manifest; changed only by its script
-data/docs-manifest.txt,state,scripts/sync_media.py,,R2 docs manifest; changed only by its script
 **ela-6**,blind,none,,retired pilot; never opened by any writer
 docs/reviews/*reconcile*,blind,none,,old reconcile reports; never opened by any writer
 **math-4**,pilot,lead,gate.py --course math-4,the math 4 pilot; blind to the plan briefs; open to math course runs (Cory 2026-11-20); kept in the gate's scope but left out of the index (data/index.db) until the pilot retires

@@ -25,7 +25,3 @@ in words only.
 > declaration treats the election as the last proof of a danger to slavery, not as the danger itself. The
 > declaration speaks for the convention's delegates, not for every South Carolinian, so it shows the leaders'
 > reasons, not the whole state's.
-
-**What changed.** The claim now says who (the convention), when (December 1860) and why it matters (it is the
-seceders' own reason). The counterclaim is stated at its strongest before it is answered. A limit is named. One
-change is words only: "seceded from the Union" became "left the Union."

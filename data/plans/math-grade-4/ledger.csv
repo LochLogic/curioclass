@@ -466,143 +466,176 @@ math-grade-4,u08-3,126,case,Unit 8 assessment items 1 to 8,"Reserved for days 12
 math-grade-4,u07-3,111,case,Course check 2 items,"Reserved for day 111. 304,070, 60,508, 285,190 with 281,930, 745,962, 57,630, 386,475 + 257,068, 704,020 − 358,647, 91,204 − 36,875 labels, 8 × 2,635, 46 × 37, 6 times 17 meters, 84 kilograms and 7 times, 72 and 9 beads, 16 cups and 5 more, 5, 9 and 12 hours, 15 pounds.",written,
 math-grade-4,u07-3,112,investigation,Fix and Go Further 2,"Day 112. One box of five from the course check, then four digits gone from a sum, one whole exchanged in 9 1/8 − 5 5/8, and a story of the student's own.",written,
 math-grade-4,u07-3,112,case,"sC-X112 a path 3 times as long as 2,318 meters","Reserved exit, day 112. 6,954 meters, compared with 7 kilometers.",written,
-math-grade-4,u09-1,,term,point,"Day 128. One exact place, shown by a labeled dot.",planned,yes
-math-grade-4,u09-1,,term,segment,Day 128. A straight path with two endpoints.,planned,yes
-math-grade-4,u09-1,,term,ray,Day 128. It has one endpoint and goes on in one direction.,planned,yes
-math-grade-4,u09-1,,term,line,Day 128. It has no endpoints and goes on in both directions.,planned,yes
-math-grade-4,u09-1,,term,endpoint,"review of math-grade-3 u07-1 [endpoint]. Where a segment or a ray stops, on day 128.",planned,no
-math-grade-4,u09-1,,term,parallel,"Day 129. Lines that never meet, however far they go on.",planned,yes
-math-grade-4,u09-1,,term,intersecting,"Day 129. Lines that meet, on the page or when drawn longer.",planned,yes
-math-grade-4,u09-1,,term,right angle,"review of math-grade-3 u08-1 day 134. Two lines that cross at square corners on day 129, and one of three sizes on day 131.",planned,no
-math-grade-4,u09-1,,term,square corner,review of math-grade-3 u08-1 day 134. Tested with a folded paper corner on days 128 and 129.,planned,no
-math-grade-4,u09-1,,term,quadrilateral,"review of math-grade-3 u08-1 day 135. Four sides in common, on day 128.",planned,no
-math-grade-4,u09-1,,term,angle,Day 130. Two rays that start at the same point.,planned,yes
-math-grade-4,u09-1,,term,vertex,Day 130. The point where the two rays of an angle start.,planned,yes
-math-grade-4,u09-1,,term,acute angle,Day 131. An opening smaller than a right angle.,planned,yes
-math-grade-4,u09-1,,term,obtuse angle,Day 131. An opening larger than a right angle and not yet a straight line.,planned,yes
-math-grade-4,u09-1,,term,full turn,Day 132. A ray goes all the way around and comes back to where it began.,planned,yes
-math-grade-4,u09-1,,term,arc,Day 132. The part of the circle between the two rays.,planned,yes
-math-grade-4,u09-1,,term,fourths,"review of math-grade-2 u06-2 day 97. A paper circle folded twice, on day 132.",planned,no
-math-grade-4,u09-1,,term,unit fraction,review of math-grade-3 u06-1 day 93. One equal part of a circle on day 132.,planned,no
-math-grade-4,u09-1,,model,Paper corner for a right angle,"Day 129. A scrap of paper folded twice, laid in an opening. Kept in the folder.",planned,
-math-grade-4,u09-1,,model,Tracing laid over an angle,"Day 131. Vertex on vertex, to compare openings.",planned,
-math-grade-4,u09-1,,model,Paper circle with equal turns,Day 132. A folded circle and a ray that turns from its center.,planned,
-math-grade-4,u09-1,,model,Paper fold and overlay for equal shares,review of math-grade-2 u06-2 day 97. A circle folded in fourths on day 132.,planned,
-math-grade-4,u09-1,,notation,"Arrow: goes on; ray QS, endpoint first",Day 128.,planned,
-math-grade-4,u09-1,,notation,"Angle ABC, vertex in the middle",Day 130. An arc marks the opening.,planned,
-math-grade-4,u09-1,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 32,365, 888 and 85,202; facts on days 129, 131 and 132.",planned,
-math-grade-4,u09-1,,routine,Describe it so a partner can draw it,"Day 128. A hidden figure in the hook, and figures from words in Partners.",planned,
-math-grade-4,u09-1,,investigation,"Points, Lines and Rays","Day 128. Four objects to name, draw and find.",planned,
-math-grade-4,u09-1,,investigation,Meet or Never Meet,Day 129. Pairs of lines and a gate.,planned,
-math-grade-4,u09-1,,investigation,Find the Angles,"Day 130. Vertex, two rays and a three-letter name.",planned,
-math-grade-4,u09-1,,investigation,Compare Openings,Day 131. Six angles and a four-sided shape.,planned,
-math-grade-4,u09-1,,investigation,Part of a Turn,"Day 132. Equal shares, then turns.",planned,
-math-grade-4,u09-1,,case,s09-X128 four objects and an open figure,"Reserved exit, day 128. Ray TV and line UW.",planned,
-math-grade-4,u09-1,,case,"s09-X129 slanted line m, and lines c and d","Reserved exit, day 129. One parallel, one that crosses, one test.",planned,
-math-grade-4,u09-1,,case,s09-X130 zigzag T U V W,"Reserved exit, day 130. Angles at U and V.",planned,
-math-grade-4,u09-1,,case,s09-X131 angles C and D,"Reserved exit, day 131. C right, D acute, no change.",planned,
-math-grade-4,u09-1,,case,s09-X132 turn of 3/8,"Reserved exit, day 132.",planned,
-math-grade-4,u09-1,,skill,"Draw and label a point, a segment, a ray and a line",Alone on day 128.,planned,
-math-grade-4,u09-1,,skill,Name an angle by three letters and by its two rays,Alone on day 130.,planned,
-math-grade-4,u09-1,,skill,Write a turn as a fraction of a full turn,Alone on day 132.,planned,
-math-grade-4,u09-2,,term,degree,Day 133. One of the 360 equal turns in a full turn.,planned,yes
-math-grade-4,u09-2,,term,one-degree turn,Day 133. A turn of 1/360 of a full turn.,planned,yes
-math-grade-4,u09-2,,term,protractor,Day 134. A tool that measures the opening of an angle in degrees.,planned,yes
-math-grade-4,u09-2,,term,scale,Day 134. A row of numbers on a protractor. The right one has zero on the starting ray.,planned,yes
-math-grade-4,u09-2,,term,starting ray,"Day 134. The ray that lies on zero, marked with a dot.",planned,yes
-math-grade-4,u09-2,,term,perpendicular,Day 135. Lines that cross at a right angle of 90 degrees.,planned,yes
-math-grade-4,u09-2,,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. Exactly 90 degrees on days 133, 135 and 137.",planned,no
-math-grade-4,u09-2,,term,acute angle,"review of math-grade-4 u09-1 [acute angle], planned only. Less than 90 degrees, from day 134.",planned,no
-math-grade-4,u09-2,,term,obtuse angle,"review of math-grade-4 u09-1 [obtuse angle], planned only. More than 90 and less than 180 degrees, from day 134.",planned,no
-math-grade-4,u09-2,,term,full turn,"review of math-grade-4 u09-1 [full turn], planned only. 360 one-degree turns on day 133.",planned,no
-math-grade-4,u09-2,,term,arc,"review of math-grade-4 u09-1 [arc], planned only. Marked again on day 133.",planned,no
-math-grade-4,u09-2,,term,vertex,"review of math-grade-4 u09-1 [vertex], planned only. Under the center mark of the protractor from day 134.",planned,no
-math-grade-4,u09-2,,term,parallel,"review of math-grade-4 u09-1 [parallel], planned only. Beside perpendicular on day 135.",planned,no
-math-grade-4,u09-2,,model,Circle with a mark at every 10 degrees,Day 133. A ray turns through some of the spaces.,planned,
-math-grade-4,u09-2,,model,Number line beside a protractor,"Days 134 and 135. Three fourths first, then degrees. Not drawn on day 136.",planned,
-math-grade-4,u09-2,,model,Paper corner for a right angle,"review of math-grade-4 u09-1 [Paper corner for a right angle], planned only. Checks 90 degrees on day 135.",planned,
-math-grade-4,u09-2,,notation,48 degrees written as a word,"Day 133. The word degrees is written out, and no sign is used.",planned,
-math-grade-4,u09-2,,notation,n/360 for a turn of n degrees,"Day 133. Named, never added or subtracted.",planned,
-math-grade-4,u09-2,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 42,844, 117 and 84,343; facts on day 134.",planned,
-math-grade-4,u09-2,,routine,"Name it, then measure it","Day 134. Acute or obtuse comes before every measure, through day 137.",planned,
-math-grade-4,u09-2,,investigation,One Degree at a Time,"Day 133. Turns, degrees and fractions of a full turn.",planned,
-math-grade-4,u09-2,,investigation,Measure from Zero,Day 134. Two scales and small marks.,planned,
-math-grade-4,u09-2,,investigation,Exactly 90,Day 135. Measures and perpendicular lines.,planned,
-math-grade-4,u09-2,,investigation,Sketch and Check,Day 136. From a number to an angle.,planned,
-math-grade-4,u09-2,,investigation,"Name It, Draw It","Day 137. Sorting by measure, then drawing.",planned,
-math-grade-4,u09-2,,case,s09-X133 48 degrees,"Reserved exit, day 133. 48 turns, 48/360.",planned,
-math-grade-4,u09-2,,case,s09-X134 64 degrees,"Reserved exit, day 134. Starting ray points right.",planned,
-math-grade-4,u09-2,,case,"s09-X135 103 degrees, and lines f and g","Reserved exit, day 135. Line g is perpendicular to line e.",planned,
-math-grade-4,u09-2,,case,s09-X136 sketch 57 degrees,"Reserved exit, day 136. Ray MN points left.",planned,
-math-grade-4,u09-2,,case,s09-X137 97 degrees,"Reserved exit, day 137. Obtuse, then two drawings.",planned,
-math-grade-4,u09-2,,skill,Measure an angle from zero on the starting ray,Alone on day 134.,planned,
-math-grade-4,u09-2,,skill,Draw a perpendicular pair with a protractor,Alone on day 135.,planned,
-math-grade-4,u09-2,,skill,Sketch an angle of a given number of degrees,Alone on day 136.,planned,
-math-grade-4,u09-3,,term,straight angle,"Day 139. Half of a full turn, 180 degrees, from one side of a line to the other.",planned,yes
-math-grade-4,u09-3,,term,overlap,Day 138. Two angles overlap when they cover the same place.,planned,yes
-math-grade-4,u09-3,,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. A whole of 90 degrees on day 139.",planned,no
-math-grade-4,u09-3,,term,full turn,"review of math-grade-4 u09-1 [full turn], planned only. A whole of 360 degrees on day 139.",planned,no
-math-grade-4,u09-3,,term,perpendicular,"review of math-grade-4 u09-2 [perpendicular], planned only. Four angles of 90 degrees on day 140.",planned,no
-math-grade-4,u09-3,,term,protractor,"review of math-grade-4 u09-2 [protractor], planned only. Used to check after the equation, days 138 to 140.",planned,no
-math-grade-4,u09-3,,model,Paper angle pieces that fill a whole,"Day 138. Vertex on vertex, side by side, with no overlap.",planned,
-math-grade-4,u09-3,,model,Straight edge laid on a crossing line,Day 140. It shows the two parts that make 180 degrees.,planned,
-math-grade-4,u09-3,,notation,part + n = whole for angles,"Day 138. A letter for the unknown, through day 140.",planned,
-math-grade-4,u09-3,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 92,263 and 2,622; facts on day 139.",planned,
-math-grade-4,u09-3,,investigation,Parts and Wholes,"Day 138. Wholes, parts and one angle inside another.",planned,
-math-grade-4,u09-3,,investigation,Name the Whole,"Day 139. Right, straight and full turns, and a pointer.",planned,
-math-grade-4,u09-3,,investigation,Where Lines Cross,Day 140. Three equations from one measure.,planned,
-math-grade-4,u09-3,,case,"s09-X138 95, 39 and 26 degrees","Reserved exit, day 138. 56 and 121.",planned,
-math-grade-4,u09-3,,case,"s09-X139 109, and 125 with 98","Reserved exit, day 139. 71 and 137.",planned,
-math-grade-4,u09-3,,case,s09-X140 lines that cross at 74 degrees,"Reserved exit, day 140. 106 and 74.",planned,
-math-grade-4,u09-3,,skill,Write and solve an equation for part of an angle,Alone on day 138.,planned,
-math-grade-4,u09-3,,skill,Name the whole when no label shows it,Alone on day 139.,planned,
-math-grade-4,u09-3,,skill,Find the angles where two lines cross,Alone on day 140.,planned,
-math-grade-4,u09-4,,term,perpendicular sides,Day 141. Two sides of a shape that meet at a right angle.,planned,yes
-math-grade-4,u09-4,,term,right triangle,"Day 142. A triangle with a right angle, however it is turned.",planned,yes
-math-grade-4,u09-4,,term,trapezoid,Day 143. A quadrilateral with at least one pair of parallel sides.,planned,yes
-math-grade-4,u09-4,,term,parallelogram,Day 143. A quadrilateral with two pairs of parallel sides.,planned,yes
-math-grade-4,u09-4,,term,rhombus,"review of math-grade-3 u08-1 day 137. Four equal sides, beside the other names on day 143.",planned,no
-math-grade-4,u09-4,,term,rectangle,review of math-grade-3 u08-1 day 134. Four right angles on day 143.,planned,no
-math-grade-4,u09-4,,term,square,review of math-grade-3 u08-1 day 134. Four right angles and four equal sides on day 143.,planned,no
-math-grade-4,u09-4,,term,quadrilateral,review of math-grade-3 u08-1 day 135. The largest group on day 143.,planned,no
-math-grade-4,u09-4,,term,line of symmetry,Day 144. A fold line where the two parts match exactly.,planned,yes
-math-grade-4,u09-4,,term,parallel,"review of math-grade-4 u09-1 [parallel], planned only. Sides that never meet, on days 141 and 143.",planned,no
-math-grade-4,u09-4,,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. Tested in shapes on days 141 to 143.",planned,no
-math-grade-4,u09-4,,model,Shape cards with angle measures,"Day 141. Eight cards, used through day 145.",planned,
-math-grade-4,u09-4,,model,Chart of names and meanings,Day 143. Covered for every exit and saved product.,planned,
-math-grade-4,u09-4,,model,Folded cut-out shape,Day 144. A leaf that matches and a Z shape that does not.,planned,
-math-grade-4,u09-4,,model,Paper corner for a right angle,"review of math-grade-4 u09-1 [Paper corner for a right angle], planned only. Tests angles in shapes on days 141 to 143.",planned,
-math-grade-4,u09-4,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 33,742 and 64,303; facts on days 141 and 144.",planned,
-math-grade-4,u09-4,,routine,Which one does not belong?,Day 143. Four expressions; any true reason counts.,planned,
-math-grade-4,u09-4,,investigation,In or Out,"Day 141. Three shapes, sorted by sides and angles.",planned,
-math-grade-4,u09-4,,investigation,Find the Right Triangles,"Day 142. Five triangles, turned.",planned,
-math-grade-4,u09-4,,investigation,Every Name That Fits,Day 143. Six names and their meanings.,planned,
-math-grade-4,u09-4,,investigation,Fold and Match,"Day 144. Kite and letters, tested by a fold.",planned,
-math-grade-4,u09-4,,investigation,Every Line,"Day 145. Letters, a triangle and half a shape.",planned,
-math-grade-4,u09-4,,case,"s09-X141 shapes J, K and L","Reserved exit, day 141. Angle of 65 degrees.",planned,
-math-grade-4,u09-4,,case,s09-X142 four unmarked triangles,"Reserved exit, day 142. A and C.",planned,
-math-grade-4,u09-4,,case,s09-X143 parallelogram 6 cm by 3 cm,"Reserved exit, day 143. Three names fit.",planned,
-math-grade-4,u09-4,,case,s09-X144 triangle with lines m and n,"Reserved exit, day 144. Line m.",planned,
-math-grade-4,u09-4,,case,s09-X145 double arrow,"Reserved exit, day 145. Two lines.",planned,
-math-grade-4,u09-4,,case,Shape Folds,"Saved product, day 145. Square 4, rectangle 2, parallelogram 0.",planned,
-math-grade-4,u09-4,,skill,Sort shapes by sides and by an angle size,Alone on day 141.,planned,
-math-grade-4,u09-4,,skill,Identify right triangles however they are turned,Alone on day 142.,planned,
-math-grade-4,u09-4,,skill,Find every line of symmetry in a shape,Alone on day 145.,planned,
-math-grade-4,u09-5,,term,perimeter,review of math-grade-4 u06-3 day 92. Fraction side lengths on days 146 and 147.,planned,no
-math-grade-4,u09-5,,term,line of symmetry,"review of math-grade-4 u09-4 [line of symmetry], planned only. Shows equal sides on days 146 and 147.",planned,no
-math-grade-4,u09-5,,term,right triangle,"review of math-grade-4 u09-4 [right triangle], planned only. Assessed on day 147.",planned,no
-math-grade-4,u09-5,,term,perpendicular sides,"review of math-grade-4 u09-4 [perpendicular sides], planned only. Assessed on day 147.",planned,no
-math-grade-4,u09-5,,model,Paper triangle folded on its line of symmetry,Day 147. Shows two equal sides.,planned,
-math-grade-4,u09-5,,model,Shape with some sides labeled,Days 146 and 147. Unlabeled sides are known from the shape.,planned,
-math-grade-4,u09-5,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Day 149, 60,300 - 8,457 = 51,843.",planned,
-math-grade-4,u09-5,,investigation,Around the Shape,"Day 146. Rhombus, rectangle and trapezoid with fraction sides.",planned,
-math-grade-4,u09-5,,investigation,The Missing Side,Day 147. Triangle and rectangles.,planned,
-math-grade-4,u09-5,,investigation,"Repair and New Figures, unit 9",Day 149. Nine repair boxes and three sets.,planned,
-math-grade-4,u09-5,,case,Measure and Sketch,"Saved product, day 146. 68 and 124 degrees.",planned,
-math-grade-4,u09-5,,case,Shape Sort,"Saved product, day 147. Five tilted shapes.",planned,
-math-grade-4,u09-5,,case,Angles and Turns,"Unit packet, day 148. Four items.",planned,
-math-grade-4,u09-5,,case,s09-X146 parallelogram 3 4/5 by 2 3/5,"Reserved exit, day 146. 12 4/5 centimeters.",planned,
-math-grade-4,u09-5,,case,s09-X147 kite with perimeter 19,"Reserved exit, day 147. 5 3/4 centimeters.",planned,
-math-grade-4,u09-5,,case,"s09-X149 lines AB and CD, 81 degrees","Reserved exit, day 149. 99 degrees.",planned,
-math-grade-4,u09-5,,skill,Find a perimeter with fraction sides and unlabeled equal sides,Alone on day 146.,planned,
-math-grade-4,u09-5,,skill,Find a missing side from a perimeter and a line of symmetry,Alone on day 147.,planned,
+math-grade-4,u09-1,128,term,point,"Day 128. One exact place, shown by a labeled dot.",written,yes
+math-grade-4,u09-1,128,term,segment,Day 128. A straight path with two endpoints.,written,yes
+math-grade-4,u09-1,128,term,ray,Day 128. It has one endpoint and goes on in one direction.,written,yes
+math-grade-4,u09-1,128,term,line,Day 128. It has no endpoints and goes on in both directions.,written,yes
+math-grade-4,u09-1,128,term,endpoint,"review of math-grade-3 u07-1 [endpoint]. Where a segment or a ray stops, on day 128.",written,no
+math-grade-4,u09-1,129,term,parallel,"Day 129. Lines that never meet, however far they go on.",written,yes
+math-grade-4,u09-1,129,term,intersecting,"Day 129. Lines that meet, on the page or when drawn longer.",written,yes
+math-grade-4,u09-1,129,term,right angle,"review of math-grade-3 u08-1 day 134. Two lines that cross at square corners on day 129, and one of three sizes on day 131.",written,no
+math-grade-4,u09-1,128,term,square corner,review of math-grade-3 u08-1 day 134. Tested with a folded paper corner on days 128 and 129.,written,no
+math-grade-4,u09-1,128,term,quadrilateral,"review of math-grade-3 u08-1 day 135. Four sides in common, on day 128.",written,no
+math-grade-4,u09-1,130,term,angle,Day 130. Two rays that start at the same point.,written,yes
+math-grade-4,u09-1,130,term,vertex,Day 130. The point where the two rays of an angle start.,written,yes
+math-grade-4,u09-1,131,term,acute angle,Day 131. An opening smaller than a right angle.,written,yes
+math-grade-4,u09-1,131,term,obtuse angle,Day 131. An opening larger than a right angle and not yet a straight line.,written,yes
+math-grade-4,u09-1,132,term,full turn,Day 132. A ray goes all the way around and comes back to where it began.,written,yes
+math-grade-4,u09-1,132,term,arc,Day 132. The part of the circle between the two rays.,written,yes
+math-grade-4,u09-1,132,term,fourths,"review of math-grade-2 u06-2 day 97. A paper circle folded twice, on day 132.",written,no
+math-grade-4,u09-1,132,term,unit fraction,review of math-grade-3 u06-1 day 93. One equal part of a circle on day 132.,written,no
+math-grade-4,u09-1,129,model,Paper corner for a right angle,"Day 129. A scrap of paper folded twice, laid in an opening. Kept in the folder.",written,
+math-grade-4,u09-1,131,model,Tracing laid over an angle,"Day 131. Vertex on vertex, to compare openings.",written,
+math-grade-4,u09-1,132,model,Paper circle with equal turns,Day 132. A folded circle and a ray that turns from its center.,written,
+math-grade-4,u09-1,132,model,Paper fold and overlay for equal shares,review of math-grade-2 u06-2 day 97. A circle folded in fourths on day 132.,written,
+math-grade-4,u09-1,128,notation,"Arrow: goes on; ray QS, endpoint first",Day 128.,written,
+math-grade-4,u09-1,130,notation,"Angle ABC, vertex in the middle",Day 130. An arc marks the opening.,written,
+math-grade-4,u09-1,129,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 32,365, 888 and 85,202; facts on days 129, 131 and 132.",written,
+math-grade-4,u09-1,128,routine,Describe it so a partner can draw it,"Day 128. A hidden figure in the hook, and figures from words in Partners.",written,
+math-grade-4,u09-1,128,investigation,"Points, Lines and Rays","Day 128. Four objects to name, draw and find.",written,
+math-grade-4,u09-1,129,investigation,Meet or Never Meet,Day 129. Pairs of lines and a gate.,written,
+math-grade-4,u09-1,130,investigation,Find the Angles,"Day 130. Vertex, two rays and a three-letter name.",written,
+math-grade-4,u09-1,131,investigation,Compare Openings,Day 131. Six angles and a four-sided shape.,written,
+math-grade-4,u09-1,132,investigation,Part of a Turn,"Day 132. Equal shares, then turns.",written,
+math-grade-4,u09-1,128,case,s09-X128 four objects and an open figure,"Reserved exit, day 128. Ray TV and line UW.",written,
+math-grade-4,u09-1,129,case,"s09-X129 slanted line m, and lines c and d","Reserved exit, day 129. One parallel, one that crosses, one test.",written,
+math-grade-4,u09-1,130,case,s09-X130 zigzag T U V W,"Reserved exit, day 130. Angles at U and V.",written,
+math-grade-4,u09-1,131,case,s09-X131 angles C and D,"Reserved exit, day 131. C right, D acute, no change.",written,
+math-grade-4,u09-1,132,case,s09-X132 turn of 3/8,"Reserved exit, day 132.",written,
+math-grade-4,u09-1,128,skill,"Draw and label a point, a segment, a ray and a line",Alone on day 128.,written,
+math-grade-4,u09-1,130,skill,Name an angle by three letters and by its two rays,Alone on day 130.,written,
+math-grade-4,u09-1,132,skill,Write a turn as a fraction of a full turn,Alone on day 132.,written,
+math-grade-4,u09-2,133,term,degree,Day 133. One of the 360 equal turns in a full turn.,written,yes
+math-grade-4,u09-2,133,term,one-degree turn,Day 133. A turn of 1/360 of a full turn.,written,yes
+math-grade-4,u09-2,134,term,protractor,Day 134. A tool that measures the opening of an angle in degrees.,written,yes
+math-grade-4,u09-2,134,term,scale,Day 134. A row of numbers on a protractor. The right one has zero on the starting ray.,written,yes
+math-grade-4,u09-2,134,term,starting ray,"Day 134. The ray that lies on zero, marked with a dot.",written,yes
+math-grade-4,u09-2,135,term,perpendicular,Day 135. Lines that cross at a right angle of 90 degrees.,written,yes
+math-grade-4,u09-2,133,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. Exactly 90 degrees on days 133, 135 and 137.; review of math-grade-4 u09-1 [right angle]. Exactly 90 degrees on days 133, 135 and 137.",written,no
+math-grade-4,u09-2,134,term,acute angle,"review of math-grade-4 u09-1 [acute angle], planned only. Less than 90 degrees, from day 134.; review of math-grade-4 u09-1 [acute angle]. Less than 90 degrees, from day 134.",written,no
+math-grade-4,u09-2,134,term,obtuse angle,"review of math-grade-4 u09-1 [obtuse angle], planned only. More than 90 and less than 180 degrees, from day 134.; review of math-grade-4 u09-1 [obtuse angle]. More than 90 and less than 180 degrees, from day 134.",written,no
+math-grade-4,u09-2,133,term,full turn,"review of math-grade-4 u09-1 [full turn], planned only. 360 one-degree turns on day 133.",written,no
+math-grade-4,u09-2,133,term,arc,"review of math-grade-4 u09-1 [arc], planned only. Marked again on day 133.",written,no
+math-grade-4,u09-2,134,term,vertex,"review of math-grade-4 u09-1 [vertex], planned only. Under the center mark of the protractor from day 134.; review of math-grade-4 u09-1 [vertex]. Under the center mark of the protractor from day 134.",written,no
+math-grade-4,u09-2,135,term,parallel,"review of math-grade-4 u09-1 [parallel], planned only. Beside perpendicular on day 135.; review of math-grade-4 u09-1 [parallel]. Beside perpendicular on day 135.",written,no
+math-grade-4,u09-2,133,model,Circle with a mark at every 10 degrees,Day 133. A ray turns through some of the spaces.,written,
+math-grade-4,u09-2,134,model,Number line beside a protractor,"Days 134 and 135. Three fourths first, then degrees. Not drawn on day 136.",written,
+math-grade-4,u09-2,135,model,Paper corner for a right angle,"review of math-grade-4 u09-1 [Paper corner for a right angle], planned only. Checks 90 degrees on day 135.; review of math-grade-4 u09-1 [Paper corner for a right angle]. Checks 90 degrees on day 135.",written,
+math-grade-4,u09-2,133,notation,48 degrees written as a word,"Day 133. The word degrees is written out, and no sign is used.",written,
+math-grade-4,u09-2,133,notation,n/360 for a turn of n degrees,"Day 133. Named, never added or subtracted.",written,
+math-grade-4,u09-2,133,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 42,844, 117 and 84,343; facts on day 134.",written,
+math-grade-4,u09-2,134,routine,"Name it, then measure it","Day 134. Acute or obtuse comes before every measure, through day 137.",written,
+math-grade-4,u09-2,133,investigation,One Degree at a Time,"Day 133. Turns, degrees and fractions of a full turn.",written,
+math-grade-4,u09-2,134,investigation,Measure from Zero,Day 134. Two scales and small marks.,written,
+math-grade-4,u09-2,135,investigation,Exactly 90,Day 135. Measures and perpendicular lines.,written,
+math-grade-4,u09-2,136,investigation,Sketch and Check,Day 136. From a number to an angle.,written,
+math-grade-4,u09-2,137,investigation,"Name It, Draw It","Day 137. Sorting by measure, then drawing.",written,
+math-grade-4,u09-2,133,case,s09-X133 48 degrees,"Reserved exit, day 133. 48 turns, 48/360.",written,
+math-grade-4,u09-2,134,case,s09-X134 64 degrees,"Reserved exit, day 134. Starting ray points right.",written,
+math-grade-4,u09-2,135,case,"s09-X135 103 degrees, and lines f and g","Reserved exit, day 135. Line g is perpendicular to line e.",written,
+math-grade-4,u09-2,136,case,s09-X136 sketch 57 degrees,"Reserved exit, day 136. Ray MN points left.",written,
+math-grade-4,u09-2,137,case,s09-X137 97 degrees,"Reserved exit, day 137. Obtuse, then two drawings.",written,
+math-grade-4,u09-2,134,skill,Measure an angle from zero on the starting ray,Alone on day 134.,written,
+math-grade-4,u09-2,135,skill,Draw a perpendicular pair with a protractor,Alone on day 135.,written,
+math-grade-4,u09-2,136,skill,Sketch an angle of a given number of degrees,Alone on day 136.,written,
+math-grade-4,u09-3,139,term,straight angle,"Day 139. Half of a full turn, 180 degrees, from one side of a line to the other.",written,yes
+math-grade-4,u09-3,138,term,overlap,Day 138. Two angles overlap when they cover the same place.,written,yes
+math-grade-4,u09-3,139,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. A whole of 90 degrees on day 139.; review of math-grade-4 u09-1 [right angle]. A whole of 90 degrees on day 139.",written,no
+math-grade-4,u09-3,139,term,full turn,"review of math-grade-4 u09-1 [full turn], planned only. A whole of 360 degrees on day 139.; review of math-grade-4 u09-1 [full turn]. A whole of 360 degrees on day 139.",written,no
+math-grade-4,u09-3,140,term,perpendicular,"review of math-grade-4 u09-2 [perpendicular], planned only. Four angles of 90 degrees on day 140.; review of math-grade-4 u09-2 [perpendicular]. Four angles of 90 degrees on day 140.",written,no
+math-grade-4,u09-3,138,term,protractor,"review of math-grade-4 u09-2 [protractor], planned only. Used to check after the equation, days 138 to 140.; review of math-grade-4 u09-2 [protractor]. Used to check after the equation, days 138 to 140.",written,no
+math-grade-4,u09-3,138,model,Paper angle pieces that fill a whole,"Day 138. Vertex on vertex, side by side, with no overlap.",written,
+math-grade-4,u09-3,140,model,Straight edge laid on a crossing line,Day 140. It shows the two parts that make 180 degrees.,written,
+math-grade-4,u09-3,138,notation,part + n = whole for angles,"Day 138. A letter for the unknown, through day 140.",written,
+math-grade-4,u09-3,138,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 92,263 and 2,622; facts on day 139.",written,
+math-grade-4,u09-3,138,investigation,Parts and Wholes,"Day 138. Wholes, parts and one angle inside another.",written,
+math-grade-4,u09-3,139,investigation,Name the Whole,"Day 139. Right, straight and full turns, and a gate.",written,
+math-grade-4,u09-3,140,investigation,Where Lines Cross,Day 140. Three equations from one measure.,written,
+math-grade-4,u09-3,138,case,"s09-X138 95, 39 and 26 degrees","Reserved exit, day 138. 56 and 121.",written,
+math-grade-4,u09-3,139,case,"s09-X139 109, and 125 with 98","Reserved exit, day 139. 71 and 137.",written,
+math-grade-4,u09-3,140,case,s09-X140 lines that cross at 74 degrees,"Reserved exit, day 140. 106 and 74.",written,
+math-grade-4,u09-3,138,skill,Write and solve an equation for part of an angle,Alone on day 138.,written,
+math-grade-4,u09-3,139,skill,Name the whole when no label shows it,Alone on day 139.,written,
+math-grade-4,u09-3,140,skill,Find the angles where two lines cross,Alone on day 140.,written,
+math-grade-4,u09-4,141,term,perpendicular sides,Day 141. Two sides of a shape that meet at a right angle.,written,yes
+math-grade-4,u09-4,142,term,right triangle,"Day 142. A triangle with a right angle, however it is turned.",written,yes
+math-grade-4,u09-4,143,term,trapezoid,Day 143. A quadrilateral with at least one pair of parallel sides.,written,yes
+math-grade-4,u09-4,143,term,parallelogram,Day 143. A quadrilateral with two pairs of parallel sides.,written,yes
+math-grade-4,u09-4,143,term,rhombus,"review of math-grade-3 u08-1 day 137. Four equal sides, beside the other names on day 143.",written,no
+math-grade-4,u09-4,143,term,rectangle,review of math-grade-3 u08-1 day 134. Four right angles on day 143.,written,no
+math-grade-4,u09-4,143,term,square,review of math-grade-3 u08-1 day 134. Four right angles and four equal sides on day 143.,written,no
+math-grade-4,u09-4,143,term,quadrilateral,review of math-grade-3 u08-1 day 135. The largest group on day 143.,written,no
+math-grade-4,u09-4,144,term,line of symmetry,Day 144. A fold line where the two parts match exactly.,written,yes
+math-grade-4,u09-4,141,term,parallel,"review of math-grade-4 u09-1 [parallel], planned only. Sides that never meet, on days 141 and 143.; review of math-grade-4 u09-1 [parallel]. Sides that never meet, on days 141 and 143.",written,no
+math-grade-4,u09-4,141,term,right angle,"review of math-grade-4 u09-1 [right angle], planned only. Tested in shapes on days 141 to 143.; review of math-grade-4 u09-1 [right angle]. Tested in shapes on days 141 to 143.",written,no
+math-grade-4,u09-4,141,model,Shape cards with angle measures,"Day 141. Eight cards, used through day 145.",written,
+math-grade-4,u09-4,143,model,Chart of names and meanings,Day 143. Covered for every exit and saved product.,written,
+math-grade-4,u09-4,144,model,Folded cut-out shape,Day 144. A leaf that matches and a Z shape that does not.,written,
+math-grade-4,u09-4,141,model,Paper corner for a right angle,"review of math-grade-4 u09-1 [Paper corner for a right angle], planned only. Tests angles in shapes on days 141 to 143.; review of math-grade-4 u09-1 [Paper corner for a right angle]. Tests angles in shapes on days 141 to 143.",written,
+math-grade-4,u09-4,141,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 33,742 and 64,303; facts on days 141 and 144.",written,
+math-grade-4,u09-4,143,routine,Which one does not belong?,Day 143. Four expressions; any true reason counts.,written,
+math-grade-4,u09-4,141,investigation,In or Out,"Day 141. Three shapes, sorted by sides and angles.",written,
+math-grade-4,u09-4,142,investigation,Find the Right Triangles,"Day 142. Five triangles, turned.",written,
+math-grade-4,u09-4,143,investigation,Every Name That Fits,Day 143. Six names and their meanings.,written,
+math-grade-4,u09-4,144,investigation,Fold and Match,"Day 144. Kite and letters, tested by a fold.",written,
+math-grade-4,u09-4,145,investigation,Every Line,"Day 145. Letters, a triangle and half a shape.",written,
+math-grade-4,u09-4,141,case,"s09-X141 shapes J, K and L","Reserved exit, day 141. Angle of 65 degrees.",written,
+math-grade-4,u09-4,142,case,s09-X142 four unmarked triangles,"Reserved exit, day 142. A and C.",written,
+math-grade-4,u09-4,143,case,s09-X143 parallelogram 6 cm by 3 cm,"Reserved exit, day 143. Three names fit.",written,
+math-grade-4,u09-4,144,case,s09-X144 triangle with lines m and n,"Reserved exit, day 144. Line m.",written,
+math-grade-4,u09-4,145,case,s09-X145 double arrow,"Reserved exit, day 145. Two lines.",written,
+math-grade-4,u09-4,145,case,Shape Folds,"Saved product, day 145. Square 4, rectangle 2, parallelogram 0.",written,
+math-grade-4,u09-4,141,skill,Sort shapes by sides and by an angle size,Alone on day 141.,written,
+math-grade-4,u09-4,142,skill,Identify right triangles however they are turned,Alone on day 142.,written,
+math-grade-4,u09-4,145,skill,Find every line of symmetry in a shape,Alone on day 145.,written,
+math-grade-4,u09-5,146,term,perimeter,review of math-grade-4 u06-3 day 92. Fraction side lengths on days 146 and 147.,written,no
+math-grade-4,u09-5,146,term,line of symmetry,"review of math-grade-4 u09-4 [line of symmetry], planned only. Shows equal sides on days 146 and 147.; review of math-grade-4 u09-4 [line of symmetry]. Shows equal sides on days 146 and 147.",written,no
+math-grade-4,u09-5,147,term,right triangle,"review of math-grade-4 u09-4 [right triangle], planned only. Assessed on day 147.; review of math-grade-4 u09-4 [right triangle]. Assessed on day 147.",written,no
+math-grade-4,u09-5,147,term,perpendicular sides,"review of math-grade-4 u09-4 [perpendicular sides], planned only. Assessed on day 147.; review of math-grade-4 u09-4 [perpendicular sides]. Assessed on day 147.",written,no
+math-grade-4,u09-5,147,model,Paper triangle folded on its line of symmetry,Day 147. Shows two equal sides.,written,
+math-grade-4,u09-5,146,model,Shape with some sides labeled,Days 146 and 147. Unlabeled sides are known from the shape.,written,
+math-grade-4,u09-5,149,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Day 149, 60,300 - 8,457 = 51,843.",written,
+math-grade-4,u09-5,146,investigation,Around the Shape,"Day 146. Rhombus, rectangle and trapezoid with fraction sides.",written,
+math-grade-4,u09-5,147,investigation,The Missing Side,Day 147. Triangle and rectangles.,written,
+math-grade-4,u09-5,149,investigation,"Repair and New Figures, unit 9",Day 149. Nine repair boxes and three sets.,written,
+math-grade-4,u09-5,146,case,Measure and Sketch,"Saved product, day 146. 68 and 124 degrees.",written,
+math-grade-4,u09-5,147,case,Shape Sort,"Saved product, day 147. Five tilted shapes.",written,
+math-grade-4,u09-5,148,case,Angles and Turns,"Unit packet, day 148. Four items.",written,
+math-grade-4,u09-5,146,case,s09-X146 parallelogram 3 4/5 by 2 3/5,"Reserved exit, day 146. 12 4/5 centimeters.",written,
+math-grade-4,u09-5,147,case,s09-X147 kite with perimeter 19,"Reserved exit, day 147. 5 3/4 centimeters.",written,
+math-grade-4,u09-5,149,case,"s09-X149 lines AB and CD, 81 degrees","Reserved exit, day 149. 99 degrees.",written,
+math-grade-4,u09-5,146,skill,Find a perimeter with fraction sides and unlabeled equal sides,Alone on day 146.,written,
+math-grade-4,u09-5,147,skill,Find a missing side from a perimeter and a line of symmetry,Alone on day 147.,written,
+math-grade-4,u09-3,138,notation,° for degrees on a drawing,"Day 138. The word degrees stays in sentences, and the small raised circle labels an angle in a figure.",written,
+math-grade-4,u09-5,150,investigation,Strips for the Wall,"Day 150. Joining, cutting and combining strips; three ways to make 4 feet.",written,
+math-grade-4,u09-5,150,case,sC-X150 a sign of 5 3/12 yards with 3 ribbons of 11/12 yard,"Reserved exit, day 150. 33/12 and 2 6/12.",written,
+math-grade-4,u09-5,150,skill,"Join, cut and compare fraction lengths in one problem",Alone on day 150.,written,
+math-grade-4,u09-5,151,investigation,"Write, Then Solve","Day 151. A story for a difference of mixed numbers, a story for tenths and hundredths, and an order.",written,
+math-grade-4,u09-5,151,case,sC-X151 a toy car that rolls 2 3/10 and 1 48/100 meters,"Reserved exit, day 151. 3.78, less than 3.8.",written,
+math-grade-4,u09-5,151,skill,"Write a fraction story with one whole, a question and units",Alone on day 151.,written,
+math-grade-4,u09-5,152,investigation,Name Each Exchange,"Day 152. Two subtractions and a sum with the standard algorithm, and one difference found two ways.",written,
+math-grade-4,u09-5,152,case,"sC-X152 3,748 visitors out of 50,206","Reserved exit, day 152. 46,458.",written,
+math-grade-4,u09-5,152,skill,Say what each exchange in a subtraction became,Alone on day 152.,written,
+math-grade-4,u09-5,157,investigation,Choose a Way,"Day 157. Two products in four parts, and two products in a chosen way with a reason.",written,
+math-grade-4,u09-5,157,case,sC-X157 49 × 63 found in two ways,"Reserved exit, day 157. 3,087.",written,
+math-grade-4,u09-5,157,skill,"Choose four parts or a near ten for a product, and say why",Alone on day 157.,written,
+math-grade-4,u09-5,158,investigation,Divide and Prove It,"Day 158. Two quotients, a wrong quotient to check, and a number found from its quotient.",written,
+math-grade-4,u09-5,158,case,"sC-X158 Kai writes 870, remainder 18, for 5,238 ÷ 6","Reserved exit, day 158. 873.",written,
+math-grade-4,u09-5,158,skill,Check a quotient and a remainder with one equation,Alone on day 158.,written,
+math-grade-4,u09-5,159,investigation,Two Towns,"Day 159. Invented prices in Pine Town and Lake Town, cards left for a door, and one total.",written,
+math-grade-4,u09-5,159,case,sC-X159 a box of chalk at $7 and $160 to spend,"Reserved exit, day 159. $21, 22 boxes and $6 left.",written,
+math-grade-4,u09-5,159,skill,Say what a remainder counts in a story,Alone on day 159.,written,
+math-grade-4,u09-5,160,investigation,My Problem,"Day 160. A story problem written for a classmate, with its answer on the back.",written,
+math-grade-4,u09-5,160,case,"sC-X160 4 boxes of 126 beads, 168 used, 7 jars","Reserved exit, day 160. 48.",written,
+math-grade-4,u09-5,160,skill,Write a story problem with two or three steps and one question,Alone on day 160.,written,
+math-grade-4,u09-5,150,term,mixed number,review of math-grade-4 u03-2 [mixed number]. Lengths joined and cut on day 150.,written,no
+math-grade-4,u09-5,151,term,decimal,"review of math-grade-4 u04-2 [decimal]. Three flights in meters, day 151.",written,no
+math-grade-4,u09-5,152,term,exchange,"review of math-grade-4 u05-3 [exchange]. Each small number in a subtraction is named, day 152.",written,no
+math-grade-4,u09-5,153,case,"Course Check 3 items, parts A to C","Reserved for day 153. 47,586 + 38,947; 265,738 + 94,685; 8,407 + 36,995; 72,314 − 28,659; 500,300 − 164,825; 90,042 − 7,586; 5/8 and 7/12; 5 3/8 + 2 7/8 feet; 9 1/6 − 3 5/6 yards; 7 × 5/6; 0.37, 1.09, 0.3, 0.83; 0.6 and 0.57; 4/5 and 0.65.",written,
+math-grade-4,u09-5,154,case,"Course Check 3 items, parts D to G","Reserved for day 154. 4,283 × 7; 58 × 34; 4,228 ÷ 7; 8,365 ÷ 3; 16 trays of 34 plants, 68 given and 155 more, boxes of 8; 23 by 8 feet; 387 square feet with a side of 9; 88 meters around with a side of 27.",written,
+math-grade-4,u09-5,155,investigation,Correct the Record,"Day 155. One box of five from the check, then six lines of a new greenhouse record, some true and some not.",written,
+math-grade-4,u09-5,155,case,sC-X155 three sides of 7/10 meter and a roll of 2.05 meters,"Reserved exit, day 155. 21/10, no.",written,
+math-grade-4,u09-5,155,skill,"Correct a record of fractions and decimals, and tell what went wrong",Alone on day 155.,written,
+math-grade-4,u09-5,156,investigation,Fix and Go Further 3,"Day 156. One box of five from the check, one unit 9 question, then 4 trucks of 1,245 pots and 2,780 more, and rows of 9.",written,
+math-grade-4,u09-5,156,case,sC-X156 28 rows of 36 chairs with 879 people,"Reserved exit, day 156. 1,008 and 129.",written,
+math-grade-4,u09-5,156,skill,Fix one step in an operation and name what to practice next,Alone on day 156.,written,
