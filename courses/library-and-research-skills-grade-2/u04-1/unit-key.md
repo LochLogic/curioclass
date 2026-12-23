@@ -32,7 +32,7 @@ Letters: six exchanges have one A pair and one B pair. One circle has A, B and C
 | Care spare | Straw goes around the plants. | They looked after the plants. |
 | Bee A | It flew over the tall flowers. | The bee flew. |
 | Bee B | It flew around the basket. | The bee flew by flowers. |
-| Bee C | It flew through the arch. | The bee flew by flowers. |
+| Bee C | It flew through, or under, the arch. | The bee flew by flowers. |
 | Bee spare | It flew under the bench. | The bee flew. |
 
 Details in the last column are true but not new. The striped fence is true but answers neither class question. Every page’s credit is *School Flowers and Their Visitors* by Curio Class.

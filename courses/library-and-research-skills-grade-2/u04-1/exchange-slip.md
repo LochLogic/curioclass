@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: One per child on day 24. Fold on the lines so only the top part shows until Star and wish. Read each question aloud. Children sketch in the top box before anyone speaks. For the star and the wish, the child rings one step in each row, and a few words or a sketch go on the line. The slip works the same when nobody speaks.
+teacher_note: One per child on day 24. Fold on the lines so only the top part shows until Star and wish. Read each question aloud. Children sketch in the top box before anyone speaks. For the star and the wish, every child rings one step in each row and adds a word or sketch alone, before anyone speaks. The slip works the same when nobody speaks.
 ---
 # What their poster taught me
 
