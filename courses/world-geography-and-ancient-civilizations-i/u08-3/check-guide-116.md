@@ -15,7 +15,7 @@ Find your letter. Read what the answer may say. Then go back to your own answer 
 
 | Letter | The answer may say | Look again |
 |---|---|---|
-| **W** | “The fire came first.” | Write the date beside each event. In BCE, the bigger number is the earlier one. Can something that happens later cause something earlier? |
+| **W** | “The fire came first,” or “A, D, B, C.” | If the events have dates, write them. In BCE, the bigger number is the earlier one. If there are no dates, number the steps. Ask what had to happen before each one. Can something that happens later cause something earlier? |
 | **X** | “This happened. Then this happened.” | Put a finger between two of your steps. What did the first one let people do, or stop them from doing? Write that with “because” or “so.” |
 | **Y** | “People in Kanesh had to rebuild.” | Name one thing that moved between the two cities. Now stop it. Who in the other city notices first? |
 | **O** | “Yes, it changed everyone.” | Find the words on Card 1 that tell which people it is about. Who is not on the card? |

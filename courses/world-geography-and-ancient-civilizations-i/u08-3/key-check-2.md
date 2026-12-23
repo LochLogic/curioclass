@@ -20,9 +20,9 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 ## Day 114
 
-**sC-E114-1** C, B, D, A. (W)
+**sC-E114-1** C, B, D, A. Accept A, C, B, D, because Card 1 says that silver paid for more cloth. (W)
 
-**sC-E114-2** For example, D and then A. The merchant sold the cloth for silver, so he had silver to send home. Accept C and then B, because the cloth had to be made before donkeys could carry it, or B and then D, because buyers in Kanesh could not buy the cloth until it got there. Score 1 for two steps in order with no reason. (X)
+**sC-E114-2** For example, D and then A. The merchant sold the cloth for silver, so he had silver to send home. Accept C and then B, because the cloth had to be made before donkeys could carry it, or B and then D, because buyers in Kanesh could not buy the cloth until it got there. Accept A and then C, because the silver paid for what the family needed to make more cloth. Score 1 for two steps in order with no reason. (X)
 
 **sC-E114-3** For example, the merchants may not be able to sell cloth in Kanesh. Then they have less silver to send home. Then the family has less to spend on food or on wool for new cloth. Accept other linked steps that reach Assur, such as the family looking for another town that will buy its cloth, or a man of the family being hurt and sending nothing. Score 1 for one step, or for steps that are not linked. (Y)
 
@@ -30,7 +30,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **sC-E114-5** The merchants were living in Kanesh by about 1900 BCE. The fire came later, around 1835 BCE. A later event cannot cause an earlier one. Score 1 for both dates with no word about which came first. (W)
 
-**sC-E114-6** No. For example, the card tells only about families who sold cloth in Kanesh, and other families may have done other work. Accept that the card does not say what happened in Assur after the fire. (O)
+**sC-E114-6** No. For example, the card tells only about families who sold cloth in Kanesh, and other families may have done other work. Accept that the card does not say what happened in Assur after the fire. Accept that the card does not tell what happened to the enslaved people in these homes. (O)
 
 **sC-E114-7** About 33° N, 52° E. Accept 32° to 34° N and 51° to 53° E. Accept either order if each number has the right letter. Score 1 if both numbers are right but a letter is missing. (Z)
 
@@ -42,7 +42,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **sC-E114-11** No, probably not. A road bends, for example around mountains or to reach other towns, so the trip is longer than the straight line. Accept that this map shows no roads, so it cannot tell us. (AC)
 
-**sC-E114-12** For example, Shiraz is at about 30° N, 53° E. It is about 350 kilometers south of Isfahan. Accept 29° to 31° N and 52° to 54° E. Accept about 680 kilometers south of Tehran, 1,100 southeast of Tabriz or 990 southwest of Mashhad, each within 50 kilometers. Score 1 if one sentence is right. (AD)
+**sC-E114-12** For example, Shiraz is at about 30° N, 53° E. It is about 350 kilometers south of Isfahan. Accept 29° to 31° N and 52° to 54° E. Accept about 680 kilometers south of Tehran, 1,100 southeast of Tabriz or 990 southwest of Mashhad. Allow 50 kilometers either way for Isfahan and 100 for the others. Score 1 if one sentence is right. (AD)
 
 **For the teacher.** Trade between Assur and Kanesh started again later, after the fire. The card does not say this, so do not expect it in an answer.
 
@@ -62,11 +62,11 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **sC-E115-7** For example, his family had kept a journal of old deals. He had it read aloud, so he could show what people from Egypt paid in the past, even though those people were gone. Score 1 for “he had the journal read” with no word about how it helped. (AJ)
 
-**sC-E115-8** For example, people who trade or live near each other can learn each other’s letters. Etruscan writers may have learned theirs from Greek settlers, because the letters are almost the same. Score 1 for “the letters are almost the same” with no word about people learning from people. (AK)
+**sC-E115-8** A person could copy the letters from it, or use it to teach someone else, even with no Greek writer there. Score 1 for a detail from the card with no way to learn. (AK)
 
 **sC-E115-9** No. It is one tablet from one rich person’s tomb. It does not show how many other people could read. (O)
 
-**sC-E115-10** For example, I think that the prince had more power. He told Wenamun, “And thou also shalt bring something for me.” The trees were not cut until Egypt sent goods, so Wenamun had to wait and pay. Accept Wenamun if a detail supports it, such as that Egypt’s goods made the prince glad and led him to send 300 men. Look for a claim, one correct detail and a reason. Score 1 if one of the three is missing. (T)
+**sC-E115-10** For example, I think that the prince had more power. He told Wenamun, “And thou also shalt bring something for me.” The 300 men were not sent until Egypt’s goods came, so Wenamun had to wait and pay. Accept Wenamun if a detail supports it, such as that Egypt’s goods made the prince glad and led him to send 300 men. Look for a claim, one correct detail and a reason. Score 1 if one of the three is missing. (T)
 
 **sC-E115-11** For example, their names, whether they were paid, whether they had a choice, or what they thought. (R)
 
@@ -90,7 +90,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **Y** For example, no new nets come to Tovik, so the fishers there catch less fish. Accept that they look for another net maker, or learn to make nets.
 
-**O** No. The card tells only about fishers who use nets from Oster. Accept that the ferry could be fixed, or that other people in Tovik do other work.
+**O** No. The box tells only about fishers who use nets from Oster. Accept that the ferry could be fixed, or that other people in Tovik do other work.
 
 **Z** Quill is at 10° S, 22° W. Accept either order if each number has the right letter.
 
@@ -100,7 +100,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **AC** No. The road bends, so the trip is longer than the line. Accept a careful “it could only be longer.”
 
-**AD** For example, Quill is southeast of Nemm. Accept any true fact from the map.
+**AD** Quill is about 600 kilometers from Nemm. Accept 550 to 700.
 
 ## Day 117
 
@@ -110,7 +110,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **sC-P117-3** For example, the road may have helped the baker sell more bread. The book shows 20 loaves before and 60 after. A road can bring more people to the shop. Accept a claim that the road is not the only possible cause, with the numbers and a reason.
 
-**sC-X117** For example, the weavers met the crew every summer, so they could ask how the dye was made. Accept that the crew brought someone who knew how, brought written steps, or brought plants for the dye. Score 1 for “they saw the cloth” with no way to learn. (AI)
+**sC-X117** For example, the traders played the game in the winter, so people in Marra could watch, join in and learn the rules. Accept that a trader taught the rules or left a drum and someone to show its use. Score 1 for a meeting with no way to learn, such as “the traders came.” (AI)
 
 **sC-X117b** One sentence from a corrected answer, with the words that support it underlined. A short phrase is fine. The words may be a detail from a card or the question, or a reason, such as “a storyteller would use things that readers knew.” Score 1 for a card sentence copied with no answer to the question. A student with nothing to correct may use the strongest answer. (T)
 

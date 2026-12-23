@@ -16,7 +16,7 @@ credit: ours
 - Kanesh was a city in what is now Turkey. Assur was far to the southeast, in what is now Iraq.
 - Merchants from Assur were living in Kanesh by about 1900 BCE. Many had left their families in Assur.
 - Donkeys carried cloth and tin from Assur to Kanesh. The trip took about six weeks.
-- Many women in Assur wove cloth. Men in their families sold it in Kanesh for silver.
+- Many women in Assur wove cloth, together with enslaved people in their homes. Men in the families sold it in Kanesh for silver.
 - Families in Assur used silver from Kanesh to buy food and to make more cloth.
 - Mines near Kanesh gave copper. Workers there melted copper together with tin to make bronze.
 - Around 1835 BCE, a fire destroyed Kanesh. It may have been an act of war.

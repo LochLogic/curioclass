@@ -13,7 +13,7 @@ credit: ours
 
 **Card 2. Wenamun in Byblos**
 
-Byblos was a Phoenician port. The text below was written in Egypt on papyrus. Egypt was divided then, and it was not as strong as before. The trip is set around 1090 BCE. Scholars do not agree on whether this is a true report or a story.
+Byblos was a Phoenician port. The text below was written in Egypt on papyrus. Egypt was divided then, and it was not as strong as before. The trip is set around 1080 BCE. Scholars do not agree on whether this is a true report or a story.
 
 The text is told as if a man named Wenamun were speaking. He has come from Egypt to get wood for the boat of Amun-Re, a god whom many Egyptians worshipped. The prince of Byblos answers him.
 
@@ -25,7 +25,7 @@ Then the prince speaks about Egypt.
 
 Later, goods come from Egypt.
 
-> Papyrus: 500 rolls; Ox-hides: 500; Rope: 500 (coils); Lentils: 20 measures; Fish: 30 measures . . . The prince rejoiced, and detailed 300 men and 300 oxen, placing overseers over them, to have the trees felled.
+> . . . Papyrus: 500 rolls; Ox-hides: 500; Rope: 500 (coils); Lentils: 20 measures; Fish: 30 measures . . . The prince rejoiced, and detailed 300 men and 300 oxen, placing overseers over them, to have the trees felled.
 
 **Words.** *Thou* means you, and *shalt* means must. *Laden* means loaded. *His fathers* are the rulers in his family before him. A *deben* is a weight. *Artisanship* is skill in making things. *My place of abode* is where I live. *Detailed* means sent to work. *Overseers* are bosses. *Felled* means cut down.
 
