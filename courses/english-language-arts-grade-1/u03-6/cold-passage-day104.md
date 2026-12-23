@@ -15,6 +15,6 @@ Read on day 104 only; the class has never heard it. Keep it covered until the ch
 
 Picture under the text: a penguin swimming under water, its wings stretched out like flippers.
 
-Three pictures for s03-A22v2, cut apart, each alone in a box: the penguin's wings; the water alone; the penguin's feet.
+Three pictures for s03-A22v2, cut apart, each alone in a box: the water alone; the penguin's wings; the penguin's feet.
 
 Facts checked against NOAA National Ocean Service, "Can penguins fly?" (penguins cannot fly in the air; their wings are built for swimming), https://oceanservice.noaa.gov/facts/penguinsfly.html (sources.csv g1-u3-f5, checked 2026-11-20), and Animal Diversity Web, University of Michigan Museum of Zoology, "Sphenisciformes" (stiff wings modified as flattened flippers, used to swim underwater; prey includes small fish such as anchovies, squid and krill), https://animaldiversity.org/accounts/Sphenisciformes/ (sources.csv g1-u3-f47, checked 2026-11-24). "Short" was cut: neither page says the wings are short. The unit texts do not teach penguins.

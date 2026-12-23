@@ -23,6 +23,6 @@ Reread aloud the watering can paragraph of Tools on the Farm, then show the arti
 
 ## Day 4 (s01-X4)
 
-This card is invented for practice. Read aloud: "A whisk is a kitchen tool. Its wires mix the eggs." Show two pictures: a whisk, and a spoon. Say: "Ask one question the card answers about the whisk, then tell what a whisk is: its kind and its use." Every child answers individually.
+This card is invented for practice. Read aloud: "A whisk is a kitchen tool. Its wires mix the eggs." Show two pictures: a whisk, and a spoon. Say: "Ask one question the card answers about the whisk." Then say: "Tell what a whisk is: its kind and its use." Every child answers individually.
 
 Whisk and spoon.

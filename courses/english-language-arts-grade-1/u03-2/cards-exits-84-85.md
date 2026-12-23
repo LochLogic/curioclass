@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 84 to 85
 
@@ -17,9 +18,9 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 85
 
-**s03-X85av2** Show today's printed screen. Show three pictures: the menu choice Feet with its bird icon, the menu choice Beaks with its bird icon, the cover of Feet That Help. Say: "Point to the menu choice and icon that lead you to the fact about webbed feet." Every child marks the choice independently.
+**s03-X85av2** Show today's printed screen. Show three pictures: the menu choice Beaks with its bird icon, the menu choice Feet with its bird icon, the cover of Feet That Help. Say: "Point to the menu choice and icon that lead you to the fact about webbed feet." Every child marks the choice independently.
 
-**s03-X85bv2** Reread aloud the part that choice opens, Feet for Swimming. Say: "What does this page tell you about the duck's feet?" Every child answers independently. Have each child show the foot detail and action.
+**s03-X85bv2** Reread aloud the part that choice opens, Feet for Swimming. Say: "Tell me two things this page says about the duck's feet." Every child answers independently. Have each child show the foot detail and action.
 
 ## Teacher key
 
@@ -30,5 +31,5 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X84-F Read "Pat has a backpack." Then dictate **backpack** alone.
 
 - s03-X85av2 The menu choice Feet and its bird icon.
-- s03-X85bv2 Skin joins the duck's toes; the feet push the water, so the duck swims.
+- s03-X85bv2 Two of: the feet are webbed; skin joins the duck's toes; the feet push the water; the duck swims with them.
 - s03-X85-F Read "A catfish can swim." Then dictate **catfish** alone.

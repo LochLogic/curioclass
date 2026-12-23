@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Cycle 12 sample for day 83, teacher copy
 

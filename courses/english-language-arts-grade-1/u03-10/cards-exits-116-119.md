@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.10
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 116 to 119
 
@@ -15,7 +16,7 @@ Use only for a fresh try. Read this invented page aloud. Page 1 has the contents
 
 ## Day 116
 
-**s03-X116a** This card is invented for practice. Show the card and read it aloud: "A gannet has a long, pointed bill. It dives into the sea to catch fish." Show two pictures: the gannet, a fish alone. Say: "Which picture should answer a riddle with these clues?" Every child marks the choice independently.
+**s03-X116a** This card is invented for practice. Show the card and read it aloud: "A gannet has a long, pointed bill. It dives into the sea to catch fish." Show two pictures: a fish alone, the gannet. Say: "Which picture should answer a riddle with these clues?" Every child marks the choice independently.
 
 **s03-X116b** This card is invented for practice. The same card stays in view. Say: "Say the first clue, without the bird's name." Every child answers independently. Have each child show the first clue without naming the bird.
 
@@ -29,7 +30,7 @@ Use only for a fresh try. Read this invented page aloud. Page 1 has the contents
 
 ## Day 118
 
-**s03-X118av2** Read aloud from the Feathers part of Duck at the Pond, page 2: "Down feathers lie close to the duck's body. Down helps keep the duck warm. The outer feathers keep water out." Show two pictures: the duck's feathers, the duck's beak. Say: "Which picture shows the part these words are about?" Every child marks the choice independently.
+**s03-X118av2** Read aloud from the Feathers part of Duck at the Pond, page 2: "Down feathers lie close to the duck's body. Down helps keep the duck warm. The outer feathers keep water out." Show two pictures: the duck's beak, the duck's feathers. Say: "Which picture shows the part these words are about?" Every child marks the choice independently.
 
 **s03-X118bv2** The Feathers part stays in view. Say: "Say the label for the part." Every child answers independently. Have each child add the label to a quick sketch.
 

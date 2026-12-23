@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.4
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Cycle 14 sample for day 93, teacher copy
 
