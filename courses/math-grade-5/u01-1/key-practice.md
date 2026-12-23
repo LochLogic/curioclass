@@ -26,7 +26,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 ## Teacher: day 2, Pack and Count
 
 - **Solid E.** Yes. 8 + 8 + 6 = 22 cubic units.
-- **Solid F.** No. The true volume is 18 cubic units. One place is empty, and it is part of the space.
+- **Solid F.** No. The true volume of the box is 18 cubic units. One place is empty, and it is part of the space in the box.
 - **Solid G.** No. The true volume is 14 cubic units. The unit is wrong.
 - **Solid H.** No. The true volume is 20 cubic units. One cube has two numbers, 11 and 12.
 - **Finished early.** Any layers that hold 17 cubes in all.

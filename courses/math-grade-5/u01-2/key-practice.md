@@ -32,6 +32,6 @@ For the teacher only. Show the answers after students have tried the work. Accep
 - **Problem 1.** The two students at a table should have edges within 1 centimeter of each other. If they do not, both measure again. The unit is cubic centimeters.
 - **Problem 2.** The number is smaller than in problem 1. The unit is cubic inches.
 - **Problem 3.** 4 × 4 × 7 = 112 cubic feet.
-- **Problem 4.** 40 of our cubes, or 40 of our cubic units. “40 cubic centimeters” is wrong, because the cube has its own size.
+- **Problem 4.** 40 of our cubes, or 40 of our cubic units. “40 cubic centimeters” is wrong, unless your cubes have edges of 1 centimeter.
 - **Finished early.** The volume stays the same for the same three edges.
 - **Data cards.** Card 1 is 50 × 4 = 200 cubic inches. Card 2 is 11 × 2 × 10 = 220 cubic feet.
