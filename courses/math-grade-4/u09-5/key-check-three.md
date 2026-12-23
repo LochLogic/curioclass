@@ -69,7 +69,7 @@ Put marks straight on the class record. When a whole item is right, write one 2 
 | :-- | :-- | :-- | :-- | :-- |
 | D1 | 28,000 + 1,400 + 560 + 21 = 29,981 | 12,000 + 4,200 + 240 + 36 = 16,476 | Every partial product is true and is shown, most often these four, and the total is right. A labeled rectangle or equations both count. | 28 + 14 + 56 + 21 = 119 (form 2: 12 + 42 + 24 + 36 = 114): N. A total with a part missing: O |
 | D2 (a) | 1,500 + 200 + 240 + 32 = 1,972 | 2,400 + 180 + 280 + 21 = 2,881 | True parts and the total, shown with a labeled rectangle or with equations. Two parts count, such as 58 × 30 and 58 × 4. | 1,532 (form 2: 2,421), only two of the four parts: O |
-| D2 (b) | 240 = 8 × 30: the 8 ones in 58 and the 3 tens in 34. | 180 = 60 × 3: the 6 tens in 67 and the 3 ones in 43. | The two numbers make one of the student's own parts. Each is matched to its place in a factor. | 24 = 8 × 3, "from 58 and 34" (form 2: 18 = 6 × 3): N |
+| D2 (b) | 240 = 8 × 30: the 8 ones in 58 and the 3 tens in 34. | 180 = 60 × 3: the 6 tens in 67 and the 3 ones in 43. | The two numbers make one of the student's own parts. Each is matched to its place in a factor, or named as the whole factor. | 24 = 8 × 3, "from 58 and 34" (form 2: 18 = 6 × 3): N |
 
 ### Part E, two quotients
 
@@ -77,7 +77,7 @@ Put marks straight on the class record. When a whole item is right, write one 2 
 | :-- | :-- | :-- | :-- | :-- |
 | E1 | 600 + 4 = 604 | 900 + 6 = 906 | The quotient is right, and at least two steps or a rectangle show it. | 64 (form 2: 96): S |
 | E2 (a) | 2,788, remainder 1 | 2,417, remainder 2 | The quotient and the remainder are right, and the steps show them. | 2,787, remainder 4 (form 2: 2,416, remainder 5): T. 278, remainder 1 (form 2: 241, remainder 2): S |
-| E2 (b) | 3 × 2,788 + 1 = 8,365 | 3 × 2,417 + 2 = 7,253 | One true equation with the student's own numbers. If those numbers do not give the dividend, count an honest check that says so. | 3 × 2,788 = 8,365 (form 2: 3 × 2,417 = 7,253), the remainder left out: T |
+| E2 (b) | 3 × 2,788 + 1 = 8,365 | 3 × 2,417 + 2 = 7,253 | One true equation with the student's own numbers, or two, with the product first and then the remainder added. If those numbers do not give the dividend, count an honest check that says so. | 3 × 2,788 = 8,365 (form 2: 3 × 2,417 = 7,253), the remainder left out: T |
 | E2 (c) | 1 is less than 3. | 2 is less than 3. | The remainder is compared with the size of a group. The student’s own remainder counts when it is less than 3. | None |
 
 ### Part F, one project problem

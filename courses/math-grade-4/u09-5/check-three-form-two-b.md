@@ -21,7 +21,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.50in;box-sizing:border-box;padding-top:0.20in;line-height:1.1"><strong>New fraction:</strong></div>
 
-<p style="margin:0.15in 0 .03in;line-height:1.25"><b>(b)</b> Tell how the number of parts changed. Tell how the size of each part changed. Tell why the full amount did not change.</p>
+<p style="margin:0.15in 0 .03in;line-height:1.25"><b>(b)</b> Tell how the number of parts changed. Tell how the size of each part changed. Tell why the shaded amount did not change.</p>
 
 <div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.15in;line-height:1.1"></div>
 
