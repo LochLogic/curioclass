@@ -11,7 +11,7 @@ These three days close the unit. Students write one judgment with four sources, 
 
 **Before day 97.** Print Four voices and a chart for each student. Put away finished charts and the paragraphs from day 96. Print Two lines about Jesus and keep it out of sight.
 
-**Before day 98.** Print the student page and both Evidence sheets for each student. Staple the two Evidence sheets into one booklet. Do not use any of its maps, cards or cases before the assessment. Ask students to open the last page only when they reach Part 8.
+**Before day 98.** Print the assessment as three sets, on one side of the paper only. Set 1 is Evidence, page 1. Set 2 is Side 1 of the student page with Evidence, pages 2 and 3. Set 3 is Side 2 of the student page with Evidence, page 4. Collect each set before you give out the next one, because later pages give away earlier answers. Do not use any of the maps, cards or cases before the assessment.
 
 **Before day 99.** Mark the assessment and the two day 97 papers. Put one priority letter on each student’s record. Print the repair guides and the retry cards that you need. Give each student one card.
 

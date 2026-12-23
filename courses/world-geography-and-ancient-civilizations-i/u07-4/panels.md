@@ -11,7 +11,7 @@ credit: ours
 
 Name ______________________________
 
-## Page 1
+## Page 1 (Set 1, one side only)
 
 **1.1** Write each number in a circle on its own map. Map A: 1 Egypt, 2 Mesopotamia, 3 Hittite heartland. Map B: 4 ancient Israel. Map C: 5 Greece, 6 Asia Minor, 7 Palestine. Some circles stay empty.
 
@@ -27,7 +27,7 @@ Name ______________________________
 
 <div style="page-break-before:always"></div>
 
-## Page 2
+## Page 2 (Set 2, one side only)
 
 **2.1** On Map D, draw three arrows for the journeys in the Hebrew Bible. Number them. 1. Abraham’s family travels to Canaan. 2. Jacob’s family moves away because there is no food. 3. Much later, their descendants leave and head back.
 

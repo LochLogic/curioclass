@@ -575,3 +575,6 @@ from_day,to_day,what,where,minutes,error,note
 95,96,s07-P95-3,own,0,Y,Checked in class and returned with the exit. No class time of its own.
 96,97,s07-P96-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
 96,97,s07-P96-4,own,0,x,Checked in class and returned with the exit. No class time of its own.
+97,98,s07-P97-1,Set-up,0,x,Checked in class. Stays in the folder. No class time of its own.
+97,98,s07-P97-2,Set-up,0,x,Checked in class. Stays in the folder. No class time of its own.
+99,100,s07-P99-1,opening,0,x,Checked in class. Stays in the folder. No class time of its own.

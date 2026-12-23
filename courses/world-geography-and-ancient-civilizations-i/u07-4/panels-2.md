@@ -11,7 +11,7 @@ credit: ours
 
 Name ______________________________
 
-## Page 3
+## Page 3 (Set 2, one side only)
 
 **Commandment, for Part 4.** Exodus 20:16, from the Hebrew Bible.
 
@@ -41,7 +41,7 @@ a. ______ b. ______ c. ______ d. ______
 
 <div style="page-break-before:always"></div>
 
-## Page 4
+## Page 4 (Set 3, one side only)
 
 **8.1** On Map F, label the Red Sea, Mecca and Medina.
 
