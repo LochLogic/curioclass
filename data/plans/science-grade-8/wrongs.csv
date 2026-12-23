@@ -340,3 +340,46 @@ s02-P41-6,Dots with arrows that run into the window.,,,I,Sends the particles acr
 s02-X41,Air particles fly from the buzzer to the skin.,,,I,Sends the particles across the gap.
 s02-X41,"The skin still moves, because the buzzer still shakes.",,,,Keeps the source and forgets the gap. Ask what is between them now. No unit 2 letter.
 s02-P40-4,Hard panel: 9.,,,,Leaves out the 1 unit that went into the panel. No unit 2 letter.
+s02-P42-1,Bread goes in and disappears.,,,,Leaves out the step and the output. Ask where the small molecules go. No unit 2 letter.
+s02-P42-2,They let the sunlight in.,,,,Names the wrong input. Ask what goes through a hole and what goes through a clear layer. No unit 2 letter.
+s02-P42-3,The brain feels the towel.,,,,Starts at the end of the path. Ask what the towel touches first. No unit 2 letter.
+s02-P42-4,Nerve: shakes.,,,F,Sends the shaking along the nerve.
+s02-P42-5,It tells us everything about eyes.,,,,Leaves out a limit. Ask what you still want to know. No unit 2 letter.
+s02-P42-6,Hearing: sound goes along the nerve to the brain.,,,F,Sends the sound along the nerve.
+s02-P42-6,Every row says light.,,,E,Gives every receptor the same input.
+s02-P42-7,The ear stores what it heard.,,,G,Gives the job of the brain to the ear.
+s02-P42-8,Dogs hear louder sounds.,,,B,Mixes up pitch with loudness.
+s02-P42-9,Card S does not show that the brain is told about the smell.,,,,The card does say that. Ask the pair to read the quoted words again. No unit 2 letter.
+s02-X42,(b) The sound goes in the ear and down the nerve.,,,F,Sends the sound along the nerve.
+s02-X42,(a) “Air particles pass the energy on.”,,,,Marks a right step as wrong. Ask what the air does on day 41. No unit 2 letter.
+s02-P43-1,10 millimeters,,,J,Reads from the bottom to the top.
+s02-P43-2,They both respond to signals.,,,E,Gives both receptors the same input.
+s02-P43-3,Prediction: 16 millijoules.,,,D,Doubles the energy when the amplitude doubles. Mend it from the table.
+s02-P43-4,A point at 4 and 4.,,,,Reads the wrong number for 4 millimeters. Go back to the table. No unit 2 letter.
+s02-P43-5,"A straight line, because both numbers go up.",,,D,Treats the rise as equal steps.
+s02-P1,(a) All four receptors respond to the same thing.,,,E,Gives every receptor the same input.
+s02-P1,(b) The eye remembered the path.,,,G,Gives the memory to the eye.
+s02-X43,(b) The nose remembered it.,,,G,Gives the memory to the nose.
+s02-X43,(a) The nose sees the smoke.,,,E,Gives smell receptors the input for the eye.
+s02-P44-1,6 vibrations per second,,,,Reads the count and leaves out the time. Ask how many in one second. No unit 2 letter.
+s02-P44-2,Keep the bend the same.,,,,Keeps the one thing that we change. No unit 2 letter.
+s02-P44-3,The middle column has the second trial.,,,,Takes the second result and not the middle one. Put the three in order first. No unit 2 letter.
+s02-P44-4,The points are joined to make one straight line from 0 to 48.,,,D,Makes the rise look equal at every step.
+s02-P44-5,"2 times, because the amplitude is 2 times.",,,D,Gives the energy the same change as the amplitude.
+s02-P44-6,The air flies across the street and hits the window.,,,I,Sends the particles across the gap.
+s02-X44,(b) 4 times the amplitude and 4 times the energy.,,,D,Gives the energy the same change as the amplitude.
+s02-X44,(a) The amplitude and the energy.,,,,Names what changed. Ask which columns have one number all the way down. No unit 2 letter.
+s02-E1a,(b) Amplitude: 6 millimeters.,,,J,Reads from the bottom to the top.
+s02-E1a,(b) Frequency: 3 vibrations per second.,,,,Counts the vibrations and leaves out the time. Three vibrations take 0.6 second. No unit 2 letter.
+s02-E1b,(b) Wavelength: 0.2 second.,,,C,Takes the time between tops from the first graph.
+s02-E1b,(b) Wavelength: 8 centimeters.,,,,"Measures half a wave, from a top to the next bottom. No unit 2 letter."
+s02-E1c,"(b) 2 times, and 3 times.",,,D,Gives the energy the same change as the amplitude.
+s02-E1d,(a) The particle flies from the strip to the detector.,,,I,"Sends the particle across the gap. It loses only the two points for the motion, if the energy still goes through the air to the detector."
+s02-E2,(a) The tone goes along the nerve to the brain.,,,F,Sends the sound along the nerve.
+s02-E2,(b) That is right. The ear remembers the tone.,,,G,Gives the memory to the ear.
+s02-X46,"The same answer again, copied from day 45.",,,,Does not mend the mistake. Point to the letter and the back of the card. No unit 2 letter.
+s02-P46-1,The arrow on the ball is longer.,,,,Makes the pair unequal. Go back to day 10. No unit 2 letter.
+s02-P46-2,"The same mistake, in the new case.",,,,Shows that the repair did not hold. List the student for the day 47 Warm-up. No unit 2 letter.
+s03-R1,The comb is a magnet.,,,,Calls the second pull magnetic. Repaired on day 48.
+s03-R2,The ball falls at one speed.,,,,Leaves out the change in speed. Repaired on day 48.
+s03-R3,The fan makes its own energy.,,,,Leaves out the cell. Repaired on day 48.

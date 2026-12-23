@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
 Cart kit,5,5 6 8 9 10 13 20 22 24,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
-Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
-Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
+Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
+Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
 Phone drawing,1,1 3,teacher folder,class,"phone-drawing.md, shown and not handed out.",no
 Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on side 1, six scenes and a signature on side 2. Kept all year.",no
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
 Question board,4,4 7 8 10 15 16 17 18 20 22 25,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
 Sticky notes,4,4 12 28,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40,supply shelf,student,One board and one marker for each student.,no
+Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -16,7 +16,7 @@ Force scale,8,8 9 10,supply shelf,group of five,"Reads a pull up to 2.5 newtons 
 Thin string,8,8 9,supply shelf,group of five,Two meters for each group. It joins the front of the cart to the force scale.,no
 Kitchen scale,8,8,supply shelf,group of five,"Reads the mass of a loaded cart in grams, up to at least 1 kilogram.",no
 Folded paper for leveling,9,9,supply shelf,group of five,"A stack of folded paper under the start end of the ramp and a stack half as high under its middle, changed until a gently started cart rolls at a steady speed.",no
-Plastic ruler,7,7 13 17 25 26 33 34,supply shelf,student,"Thirty, with steps of 1 millimeter. Pressed lightly with one finger across two books.",no
+Plastic ruler,7,7 13 17 25 26 33 34 45 46,supply shelf,student,"Thirty, with steps of 1 millimeter. Pressed lightly with one finger across two books.",no
 Books for the ruler bridge,7,7,classroom shelf,pair,"Any two books of the same thickness for each pair, 30 in all.",no
 Lump of clay,7,7,teacher table,class,About the size of an egg. The teacher presses a thumb into it.,no
 Printed cart record,8,8 9 10,teacher folder,class,"cart-record.md. Two copies, for a group whose cart jams or a room with no carts. Invented for practice.",no
@@ -49,16 +49,16 @@ Quiet speaker,26,27 37 41,teacher table,class,"One small speaker that plays a st
 Tuning fork and ball,26,29 30,teacher table,class,"One tuning fork, and one table-tennis ball that hangs on a thread. Day 30 uses only the fork. Kept until day 41.",no
 Truck drawing,27,27,teacher folder,class,"truck-window.md, shown and not handed out.",no
 Model card,27,27 29 30,teacher folder,class,"model-card.md. Side 1 is a speaker beside a bowl, and side 2 is three sound makers. Predictions, used only when a sound maker does not work or there is no kit.",no
-Unit 2 question board,28,28 29 30 36 37 38 39,classroom wall,class,"Chart paper with three columns: Source, Gap, Receiver. Covered before each exit ticket. Stays up until day 44.",no
-First sound model,27,28 41,unit folder,student,Side 2 of the day 27 student page. Not marked. Kept until day 44.,no
-Sound model page,28,31 36 38 41,unit folder,student,Side 2 of the day 28 student page. It gains a vibrating speaker on day 31. Not marked. Kept until day 44.,no
+Unit 2 question board,28,28 29 30 36 37 38 39 42 44,classroom wall,class,"Chart paper with three columns: Source, Gap, Receiver. Covered before each exit ticket. Stays up until day 44.",no
+First sound model,27,28 41 44,unit folder,student,Side 2 of the day 27 student page. Not marked. Kept until day 44.,no
+Sound model page,28,31 36 38 41 42 44,unit folder,student,Side 2 of the day 28 student page. It gains a vibrating speaker on day 31. Not marked. Kept until day 44.,no
 Day 29 plan,29,29 30,unit folder,student,Side 2 of the day 29 student page.,no
 Day 30 observations,30,31,unit folder,student,The table on side 1 of the day 30 student page.,no
 Right graphs for day 31,32,32,teacher folder,class,"right-graphs-31.md. The two records of the day 31 exit ticket drawn as graphs. Shown in the day 32 Warm-up, and not before every exit ticket is in.",no
 Clamped ruler,33,34,teacher table,class,"Two plastic rulers alike, two table clamps and two strips of card, one ruler with 24 centimeters hanging out and one with 12, at the side end of the table, pointing at a wall. Clamped after class on day 33. Only the teacher bends them, by 2 centimeters at most.",no
 Ruler record,33,34,teacher folder,class,"ruler-record.md. Two model graphs, 3 and 12 vibrations in half a second. Invented for practice. Covered until predictions are written.",no
 Day 35 student page,35,36 37,unit folder,student,Four waveform cards on side 1. The small group marks cards 1 and 2 on day 36. Not marked.,no
-Class source chart,36,36,classroom wall,class,"Chart paper with four headings: Rest position, Vibration, Waveform, and Louder or higher. Covered before each exit ticket. Stays up until day 44.",no
+Class source chart,36,36 44,classroom wall,class,"Chart paper with four headings: Rest position, Vibration, Waveform, and Louder or higher. Covered before each exit ticket. Stays up until day 44.",no
 Path kit,36,37,supply shelf,group of five,"Six kits, made after class on day 36. Each has a strong zipper bag half full of water, sealed and checked for leaks, in a tray, and one wooden block about 10 centimeters across. The wrapped bowl comes from the sound kit.",no
 Battery buzzer,36,37,teacher table,class,"One small battery buzzer that shakes in the hand. Only the teacher holds it, and keeps it dry.",no
 Path records,37,37 41,teacher folder,class,"path-records.md, two invented records. Shown only when there is no kit or a test does not work.",no
@@ -70,3 +70,10 @@ Foam pad,39,40,supply shelf,class,One soft foam pad about as big as the end of t
 Right drawing for day 39,39,40,teacher folder,class,right-drawing-39.md. Shown in the day 40 Warm-up.,no
 Folded towel,40,41,supply shelf,class,"One small, thin towel, folded once, laid flat across the front of the speaker for the third test.",no
 Distance card,40,41,supply shelf,group of five,"One strip of card about 3 centimeters wide for each table, to check the gap between the speaker and the wrap.",no
+Source cards,42,42 43 44,teacher folder,pair,"source-cards.md, six cards on one side. Fifteen sheets, collected each day and kept for next year.",no
+Garden page,43,43 44,teacher folder,student,"Side 2 of the day 43 student page. Comments on two parts after day 43, mended in the day 44 Warm-up, then not changed. Scored after class on day 51.",yes 51
+Bead lane,43,44,supply shelf,class,"One plastic ruler on its long edge, clamped between two wooden blocks, with about 20 centimeters hanging out. One wooden bead at least 4 centimeters across, a cloth lane of about 1.5 meters, a measuring tape, a tray and a strip of card with marks at 1, 2 and 3 centimeters. Only the teacher bends and lets go.",no
+Bead record,43,44,teacher folder,class,"bead-record.md, invented numbers. Shown one row at a time when a trial does not work.",no
+Unit 2 end papers,45,45 46,teacher folder,student,"The day 45 student page and item-5.md, clipped together. One letter and one item number in pencil. Collected again on day 46. Items 1 and 2 are scored after class on day 47, item 3 on day 48, item 4 on day 49, item 5 on day 50.",yes 50
+Unit 2 repair card,45,46 47,teacher folder,student,"Four cards: motion for errors A, I and J, graphs for B, C and D, senses for E, F and G, materials for H. One card for each student, copied after the papers are sorted.",no
+Answers for day 46,44,46 47 48 49 50,teacher folder,class,"end-answers.md, teacher only. Side 1 is copied on clear film to score the graphs. Shown in the last two minutes of Partners on day 46.",no
