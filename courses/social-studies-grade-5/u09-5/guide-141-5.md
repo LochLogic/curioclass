@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-02 U9-03 U9-06 U9-08 U9-09 U9-
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**Q5** Delayed rules prompted a sit-in. Protest and a delegation helped secure regulations. Their pressure targeted the very delay officials resolved.
+**Q5** Officials delayed the rules, so the law could not be enforced and organizers protested. Officials then signed the rules. The protest kept pressure on the officials who were holding the rules back. Dates alone do not explain this. Accept the delegation as another cause. The protest need not be the only cause.
 
 Contrast: The dates prove causation. (F) The sit-in alone produced every later gain. (M)
 

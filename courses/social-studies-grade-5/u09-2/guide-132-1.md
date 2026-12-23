@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-08 U9-09 U9-10 U9-11 U9-14 U9-15 U9-
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X132** Some states allowed women's votes earlier. National protection against sex discrimination did not eliminate racist intimidation.
+**X132** Some states already let women vote, so the first woman could vote under her state's law. The 19th Amendment barred denying votes because of sex. It did not stop threats and barriers based on race.
 
 Contrast: No woman voted before 1920. (D) Sex protection ended every racial barrier. (A)
 

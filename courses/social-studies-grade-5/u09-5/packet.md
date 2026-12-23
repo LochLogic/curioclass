@@ -7,26 +7,28 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-02 U9-03 U9-06 U9-08 U9-09 U9-
 ---
 # Rights: law and life
 
-A. Historian, park and library records: Laws separated schools and restricted jobs and learning.
-Taxes, tests and Ku Klux Klan threats blocked voting. Mobs murdered people.
-Churches hosted meetings. Newspapers exposed injustice.
+All are summaries.
 
-B. Terrell, 1898, paraphrased: Black women's clubs organized kindergartens despite severe obstacles.
+A. Park and library histories: Laws separated schools by race and limited Black people's jobs and learning.
+Taxes, tests and Ku Klux Klan threats blocked voting. Mobs murdered Black people.
+Black churches hosted meetings. Black newspapers exposed injustice.
+
+B. Terrell, 1898: Black women's clubs organized kindergartens despite severe obstacles.
 
 C. Archives history: An 1871 petition sought women's votes.
-The 14th established citizenship, not women's suffrage. The 15th protected against racial voting discrimination.
-Advocates disagreed over supporting it without women's inclusion.
+14th Amendment: People born under US authority are citizens.
+15th Amendment: Votes cannot be denied because of race.
+Some advocates supported the 15th. Others opposed it.
 
-D. Women organizers, 1966, paraphrased: Employment discrimination remained despite legal protections.
+D. Women organizers, 1966: Employment discrimination remained despite legal protections.
 Organizers demanded enforcement and equal participation, including for Black women.
 
-E. 19th Amendment, 1920, paraphrased: Citizens' votes cannot be denied because of sex.
-Historian context: Racist tests and intimidation continued.
+E. 19th Amendment, 1920: Citizens' votes cannot be denied because of sex.
+Historians: Racist tests and intimidation continued.
 
-F1. Movement archive: Greensboro students stayed at a segregated counter in 1960.
-Others joined. Sit-ins spread.
+F1. Movement archive: In 1960, Black students in Greensboro stayed at a segregated lunch counter.
 
-F2. Cone's participant account, 2013, paraphrased: Section 504 borrowed earlier civil rights protections.
-Delayed rules prompted disabled organizers' sit-in. They learned sit-ins from Black civil rights work.
-Black Panthers supplied meals. Protest and a delegation helped secure the 1977 rules.
-The goal was enforceable disability protection. The 1990 law was separate.
+F2. Cone, participant, 2013: Section 504 banned disability discrimination. It borrowed from earlier civil rights law.
+Officials delayed its enforcement rules. Disabled organizers held a sit-in, learned from Black civil rights work.
+Black Panthers brought meals. Officials signed the rules in 1977.
+Cone credits the protest and a delegation.

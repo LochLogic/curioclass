@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-04 U9-05 U9-08 U9-09 U9-14 U9-15 U9-
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X131** Both sought women's suffrage. The 14th established citizenship without securing women's votes. They differed over accepting the 15th's race protection without sex protection.
+**X131** Both wanted women to vote. The 14th made women born here citizens but did not secure their votes. The 15th named race and left out sex. One advocate supported it anyway. The other opposed it because it left women out.
 
 Contrast: Every advocate agreed. (C) The 14th already secured women's votes. (K)
 

@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-13 U9-24 U9-31 U9-35 U9-36 U9-38 U9-
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X137** Rules put an earlier law into effect in 1977. The 1990 law was broader. Disabled participants decided their next steps.
+**X137** The rules put Section 504 into effect so it could be enforced. The 1990 law reached more places, such as businesses that do not get federal money. Disabled participants led, because they chose the next steps themselves.
 
 Contrast: They were the same law. (E) Only nondisabled helpers made decisions. (H)
 
