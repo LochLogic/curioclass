@@ -13,6 +13,10 @@ credit: ours
 
 <div style="break-inside:avoid"><p style="margin:.08in 0 .02in"><b>3.</b> (b) Invented for practice. Two sheets of paper are different sizes. One has 0.75 of its area shaded. The other has 0.8 of its area shaded. Can you tell which shaded area is larger? Tell why or why not.</p>
 
-<div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div>
+<div style="border-bottom:1px solid #000;height:.55in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div>
 
-<div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div></div></div>
+<div style="border-bottom:1px solid #000;height:.55in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div>
+
+<div style="border-bottom:1px solid #000;height:.55in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div>
+
+<div style="border-bottom:1px solid #000;height:.55in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div></div></div>
