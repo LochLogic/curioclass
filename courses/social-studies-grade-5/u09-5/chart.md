@@ -9,7 +9,7 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-02 U9-03 U9-06 U9-08 U9-09 U9-
 
 | Feature | Evidence |
 | --- | --- |
-| Legal model | ____________________________ |
-| Method in both | ____________________________ |
-| Alliance | ____________________________ |
-| Leaders and goal | ____________________________ |
+| Legal idea borrowed | ____________________________ |
+| Method, F1 and F2 | ____________________________ |
+| Allies' help | ____________________________ |
+| Leaders and goals, F1 and F2 | ____________________________ |

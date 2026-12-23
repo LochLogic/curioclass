@@ -10,10 +10,10 @@ credit: Curio Class original writing, CC BY 4.0.
 
 Before class, print assessment.md and the small assessment-map.svg at matched size. Do not print this page for children.
 Keep teacher-key.md separate. Source labels identify original factual renderings, not quotations.
-A uses s04-58A; B uses s04-58B. P uses s04-58P1/P2 and s04-bay-browser.
+A uses s04-58A; B uses s04-58B. P uses s04-58P1/P2 and s04-six-nations.
 L uses s04-58L1/L2; R uses s04-58R1/R2/R3/R4; F is invented.
 M uses public-domain Census modern boundaries, not historic political borders.
-Bay of Quinte ancestry remains browser check. Record that component not yet seen until confirmed.
+Label the map "Map M" when it is printed apart from the packet.
 Q1 five minutes; Q2 seven; Q3 three; Q4 two; Q5a four; Q5b three; Q6 three; Q7 nine.
 Q7a is one minute; Q7b-e share one paragraph in eight minutes, not four paragraphs.
 Allow phrases, arrows, large print and private dictation. Neutral reading fits each item's minutes.

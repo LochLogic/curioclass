@@ -11,11 +11,11 @@ Made up for practice
 
 Equipment changes • One worker in one hour
 
-Old tool 4 fittings / Better tool 7 fittings
+Old tool 11 fittings / Better tool 16 fittings
 
 Skill changes • One worker in one hour
 
-Before lessons 10 fittings / After lessons 14 fittings
+Before lessons 13 fittings / After lessons 20 fittings
 
 ## Separate pay decisions
 
