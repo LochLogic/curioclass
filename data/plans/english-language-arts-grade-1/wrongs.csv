@@ -44,7 +44,7 @@ s01-A9,Do you have a sofa?,,,A,"a question about home, not the story"
 s01-A10,Jo pulls it out.,,,A,"the person who brings the flashlight, not the one who pulls"
 s01-A10,The sofa.,,,A,not a person in the story
 s01-A11v2,Kofi and Gran are in the kitchen.,,,D,a place from another text
-s01-A12v2,The basket hangs down. Then the bell rings.,,,E,the strap event is left out
+s01-A12v2,The basket hangs down. Then the bell rings.,,,E,only two events are shown
 s01-A13v2,"Gran tells page 12, because she laughs.",,,F,calls the acting character the teller
 s01-A14v2,Kofi says it.,,,F,gives the speech to the teller
 s01-A15v2,The basket has a flower.,,,C,a pictured detail with no word detail
@@ -88,7 +88,7 @@ s01-A47v2,The bell goes thunk. Then it rings.,,,E,the screwdriver events are lef
 s01-A48v2,"Gran tells page 9, because she talks.",,,F,calls the speaking character the teller
 s01-A49v2,Kofi says it.,,,F,gives the speech to the teller
 s01-A50v2,He smiles.,,,C,a pictured detail with no word detail
-s01-A51v2,word symbol on the red fact,,,AI,gives a picture fact to the words
+s01-A51v2,word symbol on the edge of the field fact,,,AI,gives a picture fact to the words
 s01-A52v2,It is red.,,,C,a pictured detail with no word detail
 s01-A53,speaks over a partner,,,AD,interrupts
 s01-A54,an unrelated new subject,,,AE,does not build on the partner's comment
@@ -97,6 +97,8 @@ s01-A56,asks again what the speaker already answered,,,AG,ignores the speaker's 
 s01-X21,It is a tray.,,,AA,a name with no fact
 s01-X21,The tray is blue.,,,C,a picture fact the words do not give
 s01-X21,It carries markers.,,,A,a detail that is not on the card
+s01-X21,the cat asleep on a chair,,,A,a picture with no tie to the card
+s01-X21,the books standing in a row,,,A,a picture with no tie to the card
 s01-X22,Its lid keeps dust inside.,,,AC,stops after the lid fact and does not close the job
 s01-X22,Chalk is for writing.,,,A,a detail that is not on the card
 s01-X23,It is good.,,,AA,a judgment with no fact
@@ -108,6 +110,8 @@ s01-X24,It is a good pocket.,,,AA,a judgment with no fact
 s01-X25,A new sheet is nice.,,,AA,a judgment with no fact
 s01-X25,The box is brown.,,,C,a picture fact the words do not give
 s01-X25,A lid would stop them.,,,A,a detail that is not on the card
+s01-X25,the longer sheet,,,A,a change that is not on the card
+s01-X25,the bluer sheet,,,C,a picture change the words do not support
 s01-X26,Make it nicer.,,,AA,a judgment with no fact
 s01-X26,Color it red.,,,C,a picture change with no fact behind it
 s01-X26,Make it bigger.,,,A,a change with no fact behind it
