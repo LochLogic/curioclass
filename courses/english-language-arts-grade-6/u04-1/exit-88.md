@@ -18,7 +18,7 @@ At first Luis could identify only one repeated mark. For example, he circled tha
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**2. W.6.9b.** What does the last sentence add to our picture of Luis?
+**2. W.6.9b.** In your own words, what does the last sentence add to our picture of Luis?
 
 | Your answer |
 |---|

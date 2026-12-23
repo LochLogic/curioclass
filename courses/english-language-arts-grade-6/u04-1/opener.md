@@ -60,7 +60,7 @@ A student names a person and thinks that explains how the writer builds the pers
 
 - **Day 86.** The ticket is taken on day 87, in the work students do on their own, with you as the partner.
 - **Days 87 to 91.** The next day begins with a minute or two on the missed part, if the ticket needs it, and then the missed ticket. The new page waits, because its examples would help.
-- **Day 88.** The long response is written in the reading time on day 90, and you read it that evening.
+- **Day 88.** The rest of the profile is read in the reading time on day 90. The long response is written in the reading time on day 91, and you read it that evening.
 - **Day 92.** Day 93 begins with chapter 4 and the missed ticket.
 
 ## Words that need care

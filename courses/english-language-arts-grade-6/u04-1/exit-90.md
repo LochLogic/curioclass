@@ -26,7 +26,7 @@ A maker presses a stick into soft clay. The marks stay when the clay dries. Afte
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**2. L.6.4b.** Use *postscript* in a sentence that shows what the word means.
+**2. L.6.4b.** Use *postscript* in your own sentence, not about a tablet, that shows what the word means.
 
 | Your answer |
 |---|
