@@ -33,7 +33,7 @@ The earlier-grade Smith case remains teaching only. Retain supplied source promp
 Day 25: directions one minute, neutral sources five, assessment thirty, collection four.
 Q1 four; Q2 four; Q3 four; Q4 three; Q5 two; Q6 three; Q7 three; Q8 six; Q9 one.
 Subletters separate asks within those allocations. Q8 selection and argument share one response.
-The historical source sheet prints separately. Prompts and response space fit two student sides.
+The day 25 student page prints the sources, prompts and response space on two sides.
 Read remaining context panels neutrally within their item allocation; never supply the reasoning.
 Students retrieve law effects, Georgia's place as last colony, and abolition effects from instruction.
 Withhold all assessment wording, sources and map layout until day 25.
