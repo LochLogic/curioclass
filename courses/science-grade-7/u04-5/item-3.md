@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Finish your evidence record. Use your draft, the question on it and sources A, B and C. If a box on your draft already answers the whole question, write 'see draft.'
+Finish your evidence record. Use your draft, the question on it and sources A, B and C. If a box on your draft already answers the whole question on this page, write 'see draft.'
 
 **(a) Name the natural resource. Explain how it is changed into the plastic. Name one property that the plastic has and the sugar does not.**
 
