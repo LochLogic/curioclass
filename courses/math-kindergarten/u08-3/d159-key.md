@@ -1,5 +1,5 @@
 ---
-piece: record
+piece: story
 course: math-kindergarten
 unit: C
 stretch: C

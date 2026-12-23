@@ -46,7 +46,7 @@ A ruler or the edge of a folded sheet makes a straight edge. The paper corner is
 
 ## Marking
 
-About 10 minutes a day for 30 exits, at 20 seconds a slip. Each day page names the one thing to sort by.
+About 10 to 15 minutes a day for 30 exits, at 20 to 30 seconds a slip. Each day page names the one thing to sort by.
 
 ## Exits
 
