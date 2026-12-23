@@ -88,10 +88,10 @@ group pictures,20,20,section envelope,pair,One page makes two sets. Children tea
 turtle repair page,20,20,section envelope,group,Take away before the fresh try.,no
 retry slips,20,20 21,private folder,student,One assigned slip only. Return on day 21.,no
 family note,20,20,private folder,student,Send home with the marked papers.,no
-pencils,21,21 22 23 24 25 26,private folder,student,"Add crayons, scrap paper and folders. Days 23, 24 and 25 also need tape.",no
+pencils,21,21 22 23 24 25 26 27 28 29,private folder,student,"Add crayons, scrap paper and folders. Days 23, 24 and 25 also need tape.",no
 private record,21,21 22 23 24 25 26,section envelope,room,"Keep folded. Copy class counts, then discard after day 26.",no
 unit-key sheet,21,21 22 23 24 25 26,section envelope,room,For the adult only. It holds the station replies and the letter plan.,no
-wonder board,21,21 26,section envelope,room,Post the class wonder on day 21. Cover it for the day 25 and day 27 checks.,no
+wonder board,21,21 26 27 29,section envelope,room,Post the class wonder on day 21. Cover it for the day 25 and day 27 checks.,no
 pots poster,21,21 26,section envelope,room,Fold so the helper stays hidden until read.,no
 build sheet,21,21,private folder,student,The whole child page. Children tear the notes.,no
 word pictures,21,21 22 23,section envelope,room,Cover during each exit.,no
@@ -108,16 +108,23 @@ credit strips,23,23 24,section envelope,pair,Children tear four strips.,no
 poster draft,23,23 24 25 26,section envelope,pair,The template on poster paper. Tick one question after class on day 23. Cover it on day 25 except for display fixes.,yes 24
 picture leaf,23,23 24 26,private folder,student,"Exit only. Plant care or bee, by the pair’s letter. The finding goes in the poster and the picture stays beside it.",yes 24
 exchange slip,24,24 26,private folder,student,Fold in three. Star and wish stay covered. Return on day 26.,no
-cycle pictures,24,24 26,section envelope,room,The unit 3 page. The same five steps are on each slip. Cover until the star and wish.,no
+cycle pictures,24,24 26 27 29,section envelope,room,"The unit 3 page. The same five steps are on each slip. Cover until the star and wish, and for the day 27 check.",no
 seed shelf sheet,25,25 26,private folder,student,Day 25 only. Folded shut. Return on day 26.,no
 tray card,25,25,section envelope,room,One for the station.,no
 group pictures,26,26,section envelope,pair,One page makes two sets. Children tear it in half.,no
 pots repair page,26,26,section envelope,group,Take away before the fresh try.,no
 vine page,26,26,section envelope,group,Fresh try only. Fold the drawing behind for the drawing task.,no
-retry slips,26,26,private folder,student,One assigned slip only.,no
+retry slips,26,26 27,private folder,student,One assigned slip only. Return folded at the end of day 27.,no
 family note,26,26,private folder,student,Send home with the marked papers.,no
 mid-year check sheet,13,13 14 15,private folder,student,"One sheet, two sides, five panels. Return on day 14. Send home on day 15.",no
 mid-year sheet,13,13 14,section envelope,room,"Private. Unit 2 class counts on top, seat rows below. Keep only class counts after day 14.",no
 mid-year table pictures,13,13 14,section envelope,group,Copy the small pictures from it after day 13. One for the room and one per table. Take away before the fresh try.,no
 mid-year repair page,14,14,section envelope,group,Folded so each table sees one part. Take away before the fresh try.,no
 mid-year retry slips,14,14 15,private folder,student,One assigned slip only. Mark after class on day 14. Send home on day 15.,no
+year-end check sheets,27,27 28 29,private folder,student,"Two sheets, two sides each, seven panels. Return on day 28. Send home on day 29.",no
+year-end sheet,27,27 28 29,section envelope,room,"Private. Unit 4 class counts on top, seat rows below. Throw the seat rows away after day 29.",no
+year-end table pictures,27,27 28,section envelope,group,Copy the small pictures from it after day 27. One for the room and one per table. Take away before the fresh try.,no
+year-end repair page,28,28 29,section envelope,group,"Two copies, cut on the lines so each table gets one part. Take away before the fresh try. Keep one set for day 29’s last try.",no
+year-end retry slips,28,28 29,private folder,student,One assigned slip only. Mark after class on day 28. Send home on day 29.,no
+my year sheet,29,29,private folder,student,"One side, folded in half. Goes home the same day.",no
+grade 3 note,29,29,section envelope,room,"Class counts only, no names. Give it to the grade 3 teacher.",no
