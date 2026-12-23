@@ -14,8 +14,8 @@ On these three days each student picks one topic, writes questions, and learns t
 | Day | What each student does | Minutes alone on the project |
 |---|---|---|
 | 105 | Picks a topic and writes questions | 9 |
-| 106 | Reads three practice leaves | 14 |
-| 107 | Tests the leaves and takes a credited note | 15 |
+| 106 | Reads three practice leaves | 14 to 24 |
+| 107 | Tests the leaves and takes a credited note | 14 to 24 |
 | 108 | Narrows the question | 15 |
 | 109 | Fills in the record and drafts report parts 3.1 to 3.4 from new leaves | 32 |
 | 110 | Revises, then writes the source list, part 3.5, and part 7.2 | 15 |

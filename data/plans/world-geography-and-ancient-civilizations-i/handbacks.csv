@@ -597,3 +597,7 @@ from_day,to_day,what,where,minutes,error,note
 108,109,s08-P108-1,own,0,I,Checked in class. Stays in the folder. No class time of its own.
 108,109,s08-P108-2,own,0,G,Checked in class. Stays in the folder. No class time of its own.
 108,109,s08-P108-3,own,0,M,Checked in class. Stays in the folder. No class time of its own.
+109,110,s08-P109-1,own,0,O,Checked in class. Stays in the folder. No class time of its own.
+109,110,s08-P109-2,own,0,O,Checked in class. Stays in the folder. No class time of its own.
+110,111,s08-P110-1,own,0,O,Checked in class. Stays in the folder. No class time of its own.
+110,111,s08-P110-2,own,0,J,Checked in class. Stays in the folder. No class time of its own.

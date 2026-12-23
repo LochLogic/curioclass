@@ -7,7 +7,7 @@ credit: ours
 ---
 # Practice leaves: A year of 365 days
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student hr { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }</style>
 
 These leaves are for practice. Mark them as you read.
 
@@ -17,7 +17,7 @@ Herodotus tells readers in Greece about Egypt. For this part he asked Egyptian p
 
 He writes long after Egyptians began to count the year this way.
 
-**Leaf B (practice). Egyptian civil calendar, 2009.** An article by Juan Antonio Belmonte, who studies ancient astronomy, page 116. Our summary.
+**Leaf B (practice). Egyptian civil calendar, 2009.** An article by Juan Antonio Belmonte, who studies ancient astronomy, pages 116 to 117. Our summary.
 
 The Egyptian year had three seasons. Their names mean flood, winter and summer.
 
