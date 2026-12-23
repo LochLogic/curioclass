@@ -167,3 +167,10 @@ from_day,to_day,what,where,minutes,error,note
 67,68,c1-E67d c1-E67e c1-E67f,On your own,5,C,Second group. It also takes check errors D and E.
 67,68,c1-E67g c1-E67h,On your own,5,F,"Third group. It also takes check error G, going over the limit."
 68,69,c1-X68,Warm-up,0,,"A written line only, folded inside the day 66 slip. No class time."
+96,98,s04-E2,Warm-up,1,,Item 2 is handed back with its last score.
+96,98,s04-E4,Warm-up,1,,Item 4 is handed back with its last score.
+97,98,s05-X97,Warm-up,2,L,One good question is read aloud.
+98,99,s05-X98,Warm-up,2,L,One good arrow is drawn on the board.
+99,100,s05-X99,Warm-up,2,A,A good record is read aloud.
+100,101,s05-X100,Warm-up,2,C,A good explanation is read aloud.
+101,102,s05-X101,Warm-up,5,I,"A good answer is read aloud, and a goal gets a measure."
