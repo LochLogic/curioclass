@@ -25,4 +25,4 @@ Give 2 when every look-for is there, 1 when some are, and 0 when none is. If a p
 | **9** (W.6.2f) | The ending follows from the facts and goes no further | The gadget will catch every storm (error K). |
 | **10** (W.6.6) | Three pages typed in one sitting on the day 78 record; a shared copy; a later copy that a comment changed | Pages from several days added together (error L), or a post that never changed (error T). |
 
-For line 10 use the sitting record from day 78, and don't ask for any new typing. A question that never changed can earn a 2 on line 1 when the pages do answer it and the student says so.
+For line 10 use the sitting record from day 78, and don't ask for any new typing. If the typing stopped short of three pages, or there was no device, write **open** and the number of pages typed. That is not a low score, and a 2 still needs a full sitting on another day. Pages added together from several days are error L, as the table says. A question that never changed can earn a 2 on line 1 when the pages do answer it and the student says so.

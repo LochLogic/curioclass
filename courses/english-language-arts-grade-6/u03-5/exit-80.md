@@ -29,7 +29,7 @@ Name: ____________________________    Date: ______________
 
 <div style="break-before: page"></div>
 
-**2. SL.6.6.** How would you explain one difference to a friend, in everyday words?
+**2. SL.6.6.** How would you explain to a friend, in everyday words, one difference in how they form?
 
 | What you would say |
 |---|

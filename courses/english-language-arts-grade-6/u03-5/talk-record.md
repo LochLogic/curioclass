@@ -12,7 +12,7 @@ teacher_note: Teacher only. Print two copies, for thirty students. Eight are hea
 
 - **T1. Findings (SL.6.4).** Facts come in an order that answers the question. They fit the point and have a source that can be named. The speaker turns to listeners, or uses another agreed signal. Every word can be heard and made out. A 0 or 1 often sounds like loose facts (error N) or lost words (error Q).
 - **T2. Display (SL.6.5).** The speaker uses labels to show how two parts fit together, and gets it right. Holding up a picture isn't enough (error O).
-- **T3. Answer (SL.6.6).** The answer fits the question, keeps to the evidence and sounds like talk between classmates. Repeating the formal line isn't enough (error P). A soft voice belongs in T1.
+- **T3. Answer (SL.6.6).** The answer fits the question, gives evidence, names its source and sounds like talk between classmates. Repeating the formal line isn't enough (error P). A soft voice belongs in T1.
 
 An accent, a dialect or a home language never lowers a score.
 

@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 3.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Give out in the last minute of the partner reading, for names. The note is invented. Practice only, with no score. A student who was away on day 82 takes it in reading time on day 85. Days 83 and 84 are for talks.
+teacher_note: Give out in the last minute of the partner reading, for names. The note is invented. Practice only, with no score. A student who was away on day 82 takes it first on day 85, before the others go back or any pair is shown. Days 83 and 84 are for talks.
 ---
 # Day 82 exit ticket
 
@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 
 **A student's rough note (invented):** Flurries are light. Showers vary in intensity.
 
-**1. RI.6.4, L.6.6.** Use the words around it to tell what *dusting* means in the first entry.
+**1. RI.6.4, L.6.6.** Tell what *dusting* means in the first entry, and name a word near it that shows you.
 
 | Your answer |
 |---|

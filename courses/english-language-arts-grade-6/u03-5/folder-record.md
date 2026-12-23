@@ -8,7 +8,7 @@ teacher_note: Teacher only. Two copies hold thirty students. One score a box. Ke
 ---
 # Unit 3 folder record
 
-2 is all there, 1 is partly there, 0 is missing. Write **open** for work that an absence left undone.
+2 is all there, 1 is partly there, 0 is missing. Write **open** for work that an absence, a missing device or a typing time that ran out left undone.
 
 **The lines of the list:** 1 question, 2 sources, 3 notes, 4 order, 5 facts, 6 links, 7 words, 8 voice, 9 ending, 10 typing and sharing.
 

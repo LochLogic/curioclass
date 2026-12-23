@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 
 **1. W.6.2c, W.6.5, W.6.6.** Revise the link in response to the comment.
 
-| The line before | The line now |
+| The words before | The words now |
 |---|---|
 | <br><br><br><br><br>&nbsp; | <br><br><br><br><br>&nbsp; |
 
