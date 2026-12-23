@@ -1,21 +1,21 @@
 STATUS: PASS
 Line: days library-and-research-skills-grade-2 21-26
 
-This is the fourth read, brought up to date after one more edit, on the text as it stands now. I read every changed line in place: day 24, day 25 line 44, the arch keys, u04-1.md and s04.md. Unchanged text rests on my earlier reads. No FIRM finding stands. Day 24 runs in its minutes for 30 children, with a few seconds taken from the next part as the plan allows. Every scored mark is made before talk. No SOFT point is left open. F1 to F4 and the S names are the first round's, T1 and T2 the second's, F5 and T3 to T5 the third's, and U1 the fourth's.
+This is the fifth read, on the text as it stands now. I read the new diff and every changed line in place, all of day 23, the changed parts of days 21, 22, 24 and 26, the changed pieces and the data rows. Unchanged text rests on my earlier reads. No FIRM finding stands. Day 24 runs in its minutes for 30 children, with a few seconds taken from the next part as the plan allows. Every scored mark is made before talk. The new fixes are right, day 23 still fits its minutes, and none of them gives an answer away. One small SOFT point is open, on the poster draft. F1 to F4 and the S names are the first round's, T1 and T2 the second's, F5 and T3 to T5 the third's, U1 the fourth's, and V1 is new.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| none | | | No finding stands. | |
+| courses/library-and-research-skills-grade-2/u04-1/template.md:17 against d023.md:68 | SOFT | page and piece differ | Day 23 now asks for the reply “with a picture,” and the s04-E1 key needs a picture that matches a finding. The poster still prints “in words or a picture,” so a pair may follow it and leave the picture out. | V1. |
 
 ## Counts
 
-FIRM 0, SOFT 0.
+FIRM 0, SOFT 1.
 
 | Day | FIRM | SOFT |
 |---|---|---|
 | 21 | 0 | 0 |
 | 22 | 0 | 0 |
-| 23 | 0 | 0 |
+| 23 | 0 | 1 (V1) |
 | 24 | 0 | 0 |
 | 25 | 0 | 0 |
 | 26 | 0 | 0 |
@@ -40,6 +40,10 @@ FIRM 0, SOFT 0.
 | T5, arch key | items.csv s04-X23 and s04-E2 answer and steps, unit-key.md:35 | Fixed. All take “through, or under” |
 | U1, late plan lost the ringed step | d024.md:98, s04-E3a and s04-E3b keys | Fixed. Each child rings both steps alone and adds words or sketches |
 | Other readers' points | d025.md:44 with u04-1.md:180; u04-1.md:207 with s04-X26c; u04-1.md:230 | Agree. The two askers think first and then whisper, a repeat of what was used is error F, and each child has two turns |
+| Fifth round, day 23 | d023.md:54, 68, 78; eight leaf notes; s04-X23 | Right. No reply states a new page's action, and tearing comes after the answers are made |
+| Fifth round, frames and tape | d022.md:70 with days.csv day 22 holds; d024.md:18 with days.csv and materials.csv:91 | Agree |
+| Fifth round, “Nice colors” and “cover the picture” | d026.md:62, look-again.md:57, opener.md:32, errors.csv, u04-1.md:70 | Agree in all five |
+| Fifth round, other pieces and rows | answer-strip.md:7, interview.md:17 and 27, retry-ask.md:17, d021.md:39, supplies for days 22 to 26 | Right. The listener line on retry-ask.md is used only after the child has answered |
 
 ## Minutes for 30 children and one adult
 
@@ -47,8 +51,11 @@ FIRM 0, SOFT 0.
 |---|---|---|
 | 21 warm-up, 3 min | 30 slips x 3 s = 90 s while children tear, then about 80 s for the recall and the question | Fits, tight |
 | 22 frames, 3 min | 10 trios x 18 s = 180 s | Fits with no slack |
-| 22 interview, 9 min | 10 x 50 = 500 s, 40 s left for welcome, clearing and moves | Fits, because the adult now walks and children stay seated |
+| 22 interview, 9 min | 10 x 50 = 500 s, 40 s left for welcome, moves and putting frames and cards away | Fits, because the adult now walks and children stay seated |
 | 22 exit, 3 min | 45 + 3 x 45 = 180 s; strips are gathered after class | Fits, with a few seconds over for asking |
+| 23 search and sort, 6 min | Search 180 s. Sort: box names 5 s, ten replies at 5 to 8 s = 50 to 80 s, one note 40 s, laying notes 20 s, tracing 30 s = 145 to 175 of 180 s | Fits, tight. Reading replies without their questions keeps it safe |
+| 23 draft, 5 min | 120 + 180 s. The picture can come from the sketch made in the first two minutes | Fits |
+| 23 exit, 6 min | 60 s for cards, folders and the leaf, 180 s alone, then 10 s to tear and 110 s for 15 posters and packs, about 7 s a pair | Fits, tight |
 | 24 gather, 3 min | 15 pairs x 12 s = 180 s; the whisper takes about 6 s | Fits |
 | 24 exchange, 3 min | 90 + 2 x 45 = 180 s | Fits with no slack |
 | 24 star and wish, 3 min | 90 + 2 x 45 = 180 s. Uncovering and reading five step names and two questions add about 20 s | Fits, about 20 s over, which the plan takes from the next part (u04-1.md:165) |
@@ -124,6 +131,8 @@ Not checked: the gate, printed page breaks, the script's own word count, anythin
 
 ## Every fix
 
-None.
+| Finding | File | Exact old words | Exact new words |
+|---|---|---|---|
+| V1 | courses/library-and-research-skills-grade-2/u04-1/template.md:17 | **What our gardener told us, in words or a picture** | **What our gardener told us, with a picture** |
 
-<!-- read-hashes {"day:library-and-research-skills-grade-2:21": {"courses/library-and-research-skills-grade-2/u04-1/d021.md": "6d8ec0790873d23b"}, "day:library-and-research-skills-grade-2:22": {"courses/library-and-research-skills-grade-2/u04-1/d022.md": "e38b19843c98eab1"}, "day:library-and-research-skills-grade-2:23": {"courses/library-and-research-skills-grade-2/u04-1/d023.md": "5d79e93b205d51e6"}, "day:library-and-research-skills-grade-2:24": {"courses/library-and-research-skills-grade-2/u04-1/d024.md": "9130d2d2257a1a5d"}, "day:library-and-research-skills-grade-2:25": {"courses/library-and-research-skills-grade-2/u04-1/d025.md": "ea46351d5e9a4a9a"}, "day:library-and-research-skills-grade-2:26": {"courses/library-and-research-skills-grade-2/u04-1/d026.md": "9974a9f9f03db5eb"}} -->
+<!-- read-hashes {"day:library-and-research-skills-grade-2:21": {"courses/library-and-research-skills-grade-2/u04-1/d021.md": "f68a54fd9bc2e9e7"}, "day:library-and-research-skills-grade-2:22": {"courses/library-and-research-skills-grade-2/u04-1/d022.md": "b76c6398dfe854ce"}, "day:library-and-research-skills-grade-2:23": {"courses/library-and-research-skills-grade-2/u04-1/d023.md": "e1e94c5094184f69"}, "day:library-and-research-skills-grade-2:24": {"courses/library-and-research-skills-grade-2/u04-1/d024.md": "cb994b85cdaa5bba"}, "day:library-and-research-skills-grade-2:25": {"courses/library-and-research-skills-grade-2/u04-1/d025.md": "ea46351d5e9a4a9a"}, "day:library-and-research-skills-grade-2:26": {"courses/library-and-research-skills-grade-2/u04-1/d026.md": "3275b82976d9ebe2"}} -->

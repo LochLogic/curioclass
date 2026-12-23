@@ -53,3 +53,26 @@ None. The job names no list. Both items are read aloud, take a sketch, and need 
 |---|---|---|---|
 | s04-X23 | Pass, all eight pages | No | Yes, unit 2 d009.md line 46, d023.md line 41 |
 | s04-E2 | Pass, all six pages | No | Yes, unit 2 d009.md lines 46 to 49, d023.md line 61 |
+
+## Pages changed around read items
+
+Read after the blind run was closed, with the reveal, the keys and the diff in view.
+
+### courses/library-and-research-skills-grade-2/u04-1/interview.md (s04-X23, s04-E1)
+
+The third column heading in both tables changed from "Then a trio could ask" to "Another question with a reply here". No question, reply or credit changed, and the teacher holds the card.
+
+- **s04-X23 holds.** The card still names none of the eight new details, and the credit it should not get is unchanged.
+- **s04-E1 holds.** The replies the poster can use, such as "I water the pots when the soil feels dry," and the credit "Practice gardener interview, written by Curio Class" still match the key. I judged this item from the page and its key, not from a cold solve.
+
+Nothing is given away, contradicted or stranded. No reopen.
+
+### courses/library-and-research-skills-grade-2/u04-1/retry-ask.md (s04-X26c)
+
+One line was added below the sketch space: "My listener writes my words here." I had not read this item cold, so this judges the change only.
+
+- It gives nothing away. It names no question word and no detail about the tie.
+- It strands nothing. The question and sketch space are unchanged. The line has a use in d026.md line 75, where the listener writes the speaker's exact words. That comes after two minutes alone behind folders (line 70) and after the slips are folded (line 71), so the child has already answered.
+- It does not contradict the key, which takes a question word or sign with a detail.
+
+No reopen.
