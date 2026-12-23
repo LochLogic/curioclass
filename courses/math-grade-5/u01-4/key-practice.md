@@ -11,7 +11,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 ## Teacher: day 11, The Storage Tray
 
-- Read every sheet tonight. Put one dot at the first part that misses a look-for. Write a question of a few words beside it, and do not fix it. Write 2 or 0 for every part.
+- Read every sheet tonight. Put one dot at the first part that misses a look-for. Write a question of a few words beside it, and do not fix it. Write 2 or 0 for every part, with an error letter beside each 0. Leave a blank part blank.
 - **(a)** One choice, with a true reason, such as “The drawing shows the cubes I cannot see.” “Because it is easy” is not shown.
 - **(b)** 24 cubes in the bottom layer and 3 layers, or other equal layers that fill the tray. A drawing of every layer counts, and so does one layer with “3 layers” beside it.
 - **(c)** V = l × w × h is 6 × 4 × 3 = 72. V = b × h is 24 × 3 = 72 cubic centimeters. Another face may be the base.
@@ -20,7 +20,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 ## Teacher: day 12, what to read
 
-- Read only the revised part of The Storage Tray. Write its new mark beside the first one. A part that is now right gets 2 and “shown after feedback”, and its error letter is crossed out. On the sheet, circle each part that is still 0 or blank.
+- Read only the revised part of The Storage Tray. Write its new mark beside the first one. A part that is now right gets 2 and “shown after feedback”, and its error letter is crossed out. If the part is still 0 with a new error, cross out the old letter and write the new one. On the sheet, circle each part that is still 0 or blank.
 - Sort the exits at 10 seconds each. Leave The Town Container for day 13.
 
 ## Teacher: day 13, The Town Container
@@ -30,7 +30,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 - **(c)** 5 × 3 × 2 + 2 × 3 × 1 = 30 + 6 = 36 cubic meters.
 - **(d)** One true thing that the model leaves out or makes simple, such as thin walls, straight sides or an empty container. “I assumed it is correct” is not shown.
 - On the paper, circle each part that is 0 or blank.
-- Judge (c) by the student’s own correct edges. The partner’s note is not scored.
+- If the edges in (b) are wrong, judge (c) by the student’s own edges. The partner’s note is not scored.
 
 ## Teacher: day 13, reasons to read
 
@@ -42,9 +42,9 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 ## Teacher: day 13, the repair letter
 
-- Write one letter at the top of sheet 1. Use the first letter on the student’s row that is not crossed out, from item 1 to item 8.
+- Write one letter at the top of sheet 1. Look at items 1 and 2 first, then items 4, 5, 6 and 8. Use the first letter that is not crossed out.
 - If there is no letter but a part you read is blank, use the letter for that part. Do the same if a part is 0 and no listed error fits. Item 1 is A, and item 2 is B. The Storage Tray (b) and (e) are C, and (c) and (d) are D. The Town Container (b) and (c) are E. Question 5(b) is H.
-- The Storage Tray (a) and The Town Container (a) and (d) have no letter. The student works on them in the last five minutes of “On your own”.
+- The Storage Tray (a) and The Town Container (a) and (d) have no letter. The student works on them in “On your own: improve one part” on day 14.
 - If there is still no letter, write nothing.
 
 ## Teacher: day 14, board key
