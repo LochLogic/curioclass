@@ -7,4 +7,10 @@ credit: Curio Class original, CC BY 4.0.
 ---
 # Retry J
 
-Made up for practice. A class plans a reading rack. Its record shows it assembled the rack yesterday.
+Made up for practice. A class keeps a record of its reading rack.
+
+Monday. We will build a rack.
+
+Tuesday. The shelves are screwed together.
+
+Wednesday. Books will go on it soon.

@@ -18,7 +18,7 @@ Teacher only. Use the Year-end record for each component. Accept equivalent reas
 
 ## Day 144
 
-**sC-A144.** Free and enslaved Black people learned to read in both periods. A shows both groups at the Bray School. B shows Peake teaching both despite the law. Look for a specific continuity grounded in each account.
+**sC-A144.** Free and enslaved Black people learned to read in both periods. A shows both groups at the Bray School. B shows Peake teaching both despite the law. Look for a specific continuity grounded in each account. Accept a claim about learning, about teaching, or that slavery continued. It may cover free people, enslaved people or both. A claim that only one group could learn, or that everyone could, is not supported.
 
 **sC-B144.** Opportunities expanded. A describes one school serving free and enslaved children. B shows that Peake had to teach in secret. D describes a statewide system that still separated children by race. E shows thousands of Black students enrolled by 1877. Look for a change claim, explained A and B details and at least one later link. Accept other supported arguments. Enrollment alone cannot establish daily attendance or equality.
 
