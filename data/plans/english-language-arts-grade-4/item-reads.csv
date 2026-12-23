@@ -773,7 +773,7 @@ s03-X111,0795a51b5d943855,7d920115b7b53bdf,english-language-arts-grade-4-u03-202
 s03-X112,2aae2908c10d9305,97a946eace4fa387,english-language-arts-grade-4-u03-20261222-3,2026-12-22,courses/english-language-arts-grade-4/u03-7/d112.md=be3b0c44298fc1c14.364ddfc95af31847; courses/english-language-arts-grade-4/u03-7/history-112.md=be3b0c44298fc1c14.1e7dbba61882d928
 s03-X113,df1af7cc57f61c20,e44de3c0f6f00ab9,english-language-arts-grade-4-u03-20261222-3,2026-12-22,courses/english-language-arts-grade-4/u03-7/history-113.md=be3b0c44298fc1c14.90c00ae653495e49
 s03-X113-comma,890a4f59fa2eabc1,1b9c7b08010c4996,english-language-arts-grade-4-u03-20261222-3,2026-12-22,courses/english-language-arts-grade-4/u03-7/d113.md=be3b0c44298fc1c14.46ef6ec3887569c3; courses/english-language-arts-grade-4/u03-7/history-113.md=be3b0c44298fc1c14.90c00ae653495e49
-s03-X113-phrase,07e0cc0a82b613e0,e317b02faf39dc4b,english-language-arts-grade-4-u03-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u03-7/d113.md=be3b0c44298fc1c14.46ef6ec3887569c3; courses/english-language-arts-grade-4/u03-7/history-113.md=be3b0c44298fc1c14.90c00ae653495e49
+s03-X113-phrase,07e0cc0a82b613e0,111d002051e24d12,english-language-arts-grade-4-u03-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u03-7/d113.md=be3b0c44298fc1c14.46ef6ec3887569c3
 s03-X114,6a50766208dd4849,3540c4ff773c7d7e,english-language-arts-grade-4-u03-20261222-3,2026-12-22,courses/english-language-arts-grade-4/u03-5/borrowing.md=be3b0c44298fc1c14.46caeb66b7e15b37; courses/english-language-arts-grade-4/u03-5/funding.md=be3b0c44298fc1c14.1f3ea36eb68411a6; courses/english-language-arts-grade-4/u03-7/d114.md=be3b0c44298fc1c14.91d45bf3d379f160
 s03-X118,9b2182421cf99685,7923ba4546c9785f,english-language-arts-grade-4-u03-20261222-3,2026-12-22,courses/english-language-arts-grade-4/u03-8/d118.md=be3b0c44298fc1c14.9e07aca73a1097f7; courses/english-language-arts-grade-4/u03-8/history-118.md=be3b0c44298fc1c14.69c2531dc637f1cc
 s03-X81,e2b73378402ea095,bd143233bf7f2481,english-language-arts-grade-4-u03-20261222-3,2026-12-22,courses/english-language-arts-grade-4/u03-1/dates-5.md=be3b0c44298fc1c14.789f6ffa2abefa3f; courses/english-language-arts-grade-4/u03-1/history-0-8.md=be3b0c44298fc1c14.4a844d66611622b2; courses/english-language-arts-grade-4/u03-1/timeline-footer.md=be3b0c44298fc1c14.161b86ca03bbde3b
@@ -814,13 +814,14 @@ s04-B1-range,5edbc992f24fde8f,be8e51474d9d9e40,english-language-arts-grade-4-u04
 s04-B2-correction,b7b8a52c655cf8d3,6a4b59d67cff6c0e,english-language-arts-grade-4-u04-20261222-4,2026-12-22,
 s04-B2-phrasing,2256006eca3975b9,3ac376bdf644fd54,english-language-arts-grade-4-u04-20261222-4,2026-12-22,
 s04-B2-purpose,12533ff3d32985d6,b185a85a4515e858,english-language-arts-grade-4-u04-20261222-4,2026-12-22,
-s04-C-reading-correction,3b44b08f3dd671ea,228693cb50b54180,english-language-arts-grade-4-u04-20261223-1,2026-12-23,
-s04-C-reading-phrasing,5c2d43c274d2883a,bbbbc0a04cb95da3,english-language-arts-grade-4-u04-20261223-1,2026-12-23,
-s04-C-reading-purpose,c9838d2bf70ae935,1df41f439ddfc36f,english-language-arts-grade-4-u04-20261223-1,2026-12-23,
-s04-C1-compare,4cdce4528a289a74,a41a58dd54298dfd,english-language-arts-grade-4-u04-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
-s04-C1-explicit,94fde3270e9f92c5,34a95e539c77d42a,english-language-arts-grade-4-u04-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
-s04-C1-infer,67e588911c8dc5bc,273df7f283668a29,english-language-arts-grade-4-u04-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
-s04-C1-support,4cb206b40b8e3c40,eac0cbbc5f3a626f,english-language-arts-grade-4-u04-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
+s04-C-reading-correction,8b95246fef4fa3fc,228693cb50b54180,english-language-arts-grade-4-u04-20261223-2,2026-12-23,
+s04-C-reading-phrasing,1b343a46f3d3b321,bbbbc0a04cb95da3,english-language-arts-grade-4-u04-20261223-2,2026-12-23,
+s04-C-reading-purpose,9055d7edabd34184,1df41f439ddfc36f,english-language-arts-grade-4-u04-20261223-2,2026-12-23,
+s04-C1-compare,de18a057e9205cdb,a41a58dd54298dfd,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
+s04-C1-explicit,5494456a300db817,34a95e539c77d42a,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
+s04-C1-infer,0e6233b36b6f4259,273df7f283668a29,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
+s04-C1-information,114e36abea74957e,25059a84b4543036,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
+s04-C1-support,903f38dc61187b74,eac0cbbc5f3a626f,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-2/d129.md=be3b0c44298fc1c14.fc43b70af44d8313
 s04-D-reading-correction,04b317f9de67d17f,a617935d3721275c,english-language-arts-grade-4-u04-20261222-4,2026-12-22,
 s04-D-reading-phrasing,d0648bc66908f934,bbbbc0a04cb95da3,english-language-arts-grade-4-u04-20261222-4,2026-12-22,
 s04-D-reading-purpose,69be787c441d28ea,8238d6476277949c,english-language-arts-grade-4-u04-20261222-4,2026-12-22,
@@ -863,8 +864,8 @@ s04-F1-notes,3440943f75fcfd67,40dde06099cd8ff2,english-language-arts-grade-4-u04
 s04-F1-outreach,c5ae7aa8d19cb6b6,b40926d25d7f2fca,english-language-arts-grade-4-u04-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u04-5/d146.md=be3b0c44298fc1c14.7c0aa1f430a31f8f
 s04-F1-sources,7b80f79df36a5b5c,330d7a84c6371858,english-language-arts-grade-4-u04-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u04-5/d146.md=be3b0c44298fc1c14.7c0aa1f430a31f8f; courses/english-language-arts-grade-4/u04-5/research-notes.md=be3b0c44298fc1c14.c1a7b48871ae51e4
 s04-F1-support,f57370baf1b26152,c4301946349d163a,english-language-arts-grade-4-u04-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u04-5/d146.md=be3b0c44298fc1c14.7c0aa1f430a31f8f
-s04-G1-compare,18384a9a21bca73a,9e92b7bf0583aaa5,english-language-arts-grade-4-u04-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
-s04-G1-information,38c097334dd2c99b,ee55d31496fb9efe,english-language-arts-grade-4-u04-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
+s04-G1-compare,c06d5016921f9ad1,9e92b7bf0583aaa5,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
+s04-G1-information,991834ce67f1b475,ee55d31496fb9efe,english-language-arts-grade-4-u04-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
 s04-G2-precision,6dc3410de3ce7645,1a5af2c82fbd5bcb,english-language-arts-grade-4-u04-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
 s04-G2-process,cdfcd0e15fd849d7,20a263f3aa0a9635,english-language-arts-grade-4-u04-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
 s04-G2-punctuation,109759b26b319e59,8d14e8ddffdd08e2,english-language-arts-grade-4-u04-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u04-6/d151.md=be3b0c44298fc1c14.452d1e73463c2829
@@ -1130,6 +1131,7 @@ sC-A79-note-a,2d8f92fc36ffd9ea,45ca3ad38d3b048b,english-language-arts-grade-4-uc
 sC-A79-note-b,89b697979ff63d95,ab07502d91b110ee,english-language-arts-grade-4-uc-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u02-7/check1-account-page3.md=be3b0c44298fc1c14.9ff48c51d9045ce3
 sC-A79-note-c,4014a0310323d323,d9f62cb1a6f46b84,english-language-arts-grade-4-uc-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u02-7/check1-account-page3.md=be3b0c44298fc1c14.cec250e3a5355b81
 sC-A79-note-d,6e40976dbff59ea9,7d91731246385f1f,english-language-arts-grade-4-uc-20261223-1,2026-12-23,courses/english-language-arts-grade-4/u02-7/check1-account-page3.md=be3b0c44298fc1c14.4e761f5e3f2d1cd2
+sC-A79-order,5734d647c51cc038,581d921d2f3f37d2,english-language-arts-grade-4-uc-20261223-2,2026-12-23,courses/english-language-arts-grade-4/u02-7/check1-account-page3.md=be3b0c44298fc1c14.8add996e0c5fc950
 sC-A79-parts,d43c0fff6782bdb5,c8e48391f2df8f2a,english-language-arts-grade-4-uc-20261222-4,2026-12-22,
 sC-A79-reference,de1cc2a58b5c267c,ed1bb97ad9566238,english-language-arts-grade-4-uc-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u02-7/d079.md=be3b0c44298fc1c14.512783908742151a
 sC-A79-rfa,e6cc063839a1618d,457d1172269a71c7,english-language-arts-grade-4-uc-20261222-4,2026-12-22,courses/english-language-arts-grade-4/u02-7/d077.md=be3b0c44298fc1c14.c8802f6daa63c1e1
