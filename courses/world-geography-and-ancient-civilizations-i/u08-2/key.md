@@ -25,7 +25,14 @@ Teacher only. Mark a part 1 when the student shows it without help, and 0 when i
 
 **Two studies of the market** Bell measured gaps and looked at the ground. Reed read schedules and reports. Reed tells more about time, and Bell tells more about place. Both think the gaps helped carts bring goods in. (F H)
 
-**Practice leaves** Marks will differ. A good note uses the student’s own words and names the maker. (I J)
+**Practice leaves** Marks will differ. A good note uses the student’s own words and names the maker. (I J) In each set, Leaf A is the primary source, and Leaves B and C are secondary. Herodotus lived long after the Egyptian calendar began. A student may say that he is not a primary source for its beginning.
+
+These lines are examples of what the writers care about and of an idea that they may share. “None yet” is also right when the student tells what each writer cares about.
+
+- **Letters.** The textbook authors care about ships, trade and who could read. Steele cares about how writing differed from region to region. Both may think that alphabets were used in more than one place around the sea.
+- **A year of 365 days.** Belmonte cares about the stars and about running the country. Wassef cares about a calendar that his church keeps. Both write about three seasons, and both say that the beginning is not certain.
+- **Counting by sixties.** O’Connor and Robertson care about how the numbers work. Lombardi cares about measuring the day. Both may think that people improved a tool over time.
+- **Algebra.** O’Connor and Robertson care about al-Khwarizmi’s life and work. Heeffer cares about old copies and their words. Both write about algebra in Arabic books.
 
 **Second try 105** R, the student counted bars. The distance is 70 km. S, 12° S, 41° W. Q, the gate from 610 BCE, because BCE years count down.
 

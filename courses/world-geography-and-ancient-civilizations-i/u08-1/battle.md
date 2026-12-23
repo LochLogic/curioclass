@@ -32,7 +32,7 @@ credit: ours
 | <br><br><br> | <br><br><br> | <br><br><br> |
 | Why? <br><br><br> | Why? <br><br><br> | How sure are you? <br><br><br> |
 
-**1.** Why did it matter that the army could cross two rivers?
+**1.** Why did it matter that the army could cross two rivers before the battle?
 
 ____________________________________________________
 

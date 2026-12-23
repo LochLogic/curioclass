@@ -11,13 +11,13 @@ credit: ours
 
 Pick one. You will read about it for the next few days.
 
-**Letters.** A small set of letters passed from Phoenicia to Greece and on to Italy. Many languages use letters from that family today.
+**Letters.** People in ancient Phoenicia wrote with a small set of letters. You met these letters in Unit 6.
 
-**A year of 365 days.** People in ancient Egypt used a calendar with a set number of days. A living community still counts the year in a related way.
+**A year of 365 days.** People in ancient Egypt had a calendar with the same number of days in every year. You met it in Unit 5.
 
-**Counting by sixties.** Scribes in ancient Mesopotamia wrote numbers in groups of sixty. Look at any clock and you can still find sixties.
+**Counting by sixties.** Scribes in ancient Mesopotamia wrote numbers in groups of sixty. We mostly count in groups of ten.
 
-**Algebra.** In the early 800s, a scholar in Baghdad wrote a book for solving everyday problems with numbers. We still use a word from its title.
+**Algebra.** In the early 800s, al-Khwarizmi, a scholar in Baghdad, wrote a book on a part of math that we call algebra.
 
 I choose ______________________________
 

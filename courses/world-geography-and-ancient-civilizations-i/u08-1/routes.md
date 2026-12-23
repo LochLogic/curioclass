@@ -23,11 +23,19 @@ Traders also carried textiles, spices, grain and fruit. They had to learn the la
 
 ## Side 2
 
-**A small silk coat, 700s CE.** This coat was made for a child, long after the time of the map. The outside is silk, probably woven in Sogdia, in what is now Uzbekistan. The lining is silk from China. Rows of ducks stand inside rings of white dots. Silks from Sogdia were known for this design. (Cleveland Museum of Art, 1996.2.1. This drawing is ours.)
+**A small silk coat, 700s CE.** This coat was made for a child, perhaps a Tibetan prince, long after the time of the map. The outside is silk, probably woven in Sogdia, in what is now Uzbekistan. The lining is silk from China. Two ducks face each other inside each ring of white dots. Silks from Sogdia were known for this design. (Cleveland Museum of Art, 1996.2.1. This drawing is ours.)
 
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="130" viewBox="0 0 560 130" style="max-width:100%;height:auto" role="img"><g font-family="Arial" font-size="16" fill="#172635"><circle cx="100" cy="65" r="52" fill="#f6efdc" stroke="#7e3520" stroke-width="2"/><circle cx="100" cy="65" r="44" fill="none" stroke="#172635" stroke-width="6" stroke-dasharray="0 12" stroke-linecap="round"/><path d="M76 62q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="1.5"/><path d="M119 42l12 4l-12 4" fill="#7e3520"/><circle cx="280" cy="65" r="52" fill="#f6efdc" stroke="#7e3520" stroke-width="2"/><circle cx="280" cy="65" r="44" fill="none" stroke="#172635" stroke-width="6" stroke-dasharray="0 12" stroke-linecap="round"/><path d="M256 62q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="1.5"/><path d="M299 42l12 4l-12 4" fill="#7e3520"/><circle cx="460" cy="65" r="52" fill="#f6efdc" stroke="#7e3520" stroke-width="2"/><circle cx="460" cy="65" r="44" fill="none" stroke="#172635" stroke-width="6" stroke-dasharray="0 12" stroke-linecap="round"/><path d="M436 62q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="1.5"/><path d="M479 42l12 4l-12 4" fill="#7e3520"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="130" viewBox="0 0 560 130" style="max-width:100%;height:auto" role="img"><circle cx="100" cy="65" r="52" fill="#7e3520"/><circle cx="100" cy="65" r="45" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="0 11.78" stroke-linecap="round"/><circle cx="100" cy="65" r="38" fill="#f6efdc"/><g transform="translate(80 68) scale(.6)"><path d="M-24 -3q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="2"/><path d="M19 -23l12 4l-12 4" fill="#7e3520"/></g><g transform="translate(120 68) scale(-.6 .6)"><path d="M-24 -3q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="2"/><path d="M19 -23l12 4l-12 4" fill="#7e3520"/></g><circle cx="280" cy="65" r="52" fill="#7e3520"/><circle cx="280" cy="65" r="45" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="0 11.78" stroke-linecap="round"/><circle cx="280" cy="65" r="38" fill="#f6efdc"/><g transform="translate(260 68) scale(.6)"><path d="M-24 -3q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="2"/><path d="M19 -23l12 4l-12 4" fill="#7e3520"/></g><g transform="translate(300 68) scale(-.6 .6)"><path d="M-24 -3q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="2"/><path d="M19 -23l12 4l-12 4" fill="#7e3520"/></g><circle cx="460" cy="65" r="52" fill="#7e3520"/><circle cx="460" cy="65" r="45" fill="none" stroke="#fff" stroke-width="7" stroke-dasharray="0 11.78" stroke-linecap="round"/><circle cx="460" cy="65" r="38" fill="#f6efdc"/><g transform="translate(440 68) scale(.6)"><path d="M-24 -3q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="2"/><path d="M19 -23l12 4l-12 4" fill="#7e3520"/></g><g transform="translate(480 68) scale(-.6 .6)"><path d="M-24 -3q18 34 44 6l-2-22q-2-12-13-9q-8 4-4 14q-4 10-25 11Z" fill="#d8e8f0" stroke="#172635" stroke-width="2"/><path d="M19 -23l12 4l-12 4" fill="#7e3520"/></g></svg>
 
 **1.** Find Antioch. List each city that one line joins to it. Write “land” or “sea” beside each city.
+
+____________________________________________________
+
+<br>
+
+____________________________________________________
+
+<br>
 
 ____________________________________________________
 
@@ -36,5 +44,13 @@ ____________________________________________________
 ____________________________________________________
 
 **3.** Circle one thing on the coat that you can see. What does the label tell you that the drawing cannot?
+
+____________________________________________________
+
+<br>
+
+____________________________________________________
+
+<br>
 
 ____________________________________________________

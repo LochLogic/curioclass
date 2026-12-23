@@ -21,7 +21,7 @@ Teacher only. Mark a part 1 when the student shows it without help, and 0 when i
 
 **s08-P100-1** Greek writers gave some of the letters a new job and used them for vowels. Accept Latin writers, who used some letters in new ways, or Etruscan people. Any true change counts.
 
-**s08-P101-1** Ana. She could have taken another road, and she picked the bridge. Beto had no other way, because the guards had shut the roads.
+**s08-P101-1** Ana. Every road was open on Monday, so she could have taken another one, and she picked the bridge. Beto had no other way on Tuesday, because the guards had shut the other roads. Accept either reason: that Ana could have gone another way, or that Beto could not.
 
 **s08-P101-2** For example, the road carried messages, and Alexander’s army broke into Tyre. Accept any true difference with one detail about the road and one about the army. A student may add that the Persian kings used force too.
 
@@ -41,7 +41,7 @@ Teacher only. Mark a part 1 when the student shows it without help, and 0 when i
 
 **Linked routes** 1, Rome by sea, Alexandria by sea and Bactra by land. 2, some words, numbers, or a way to measure and weigh. 3, the ducks, the rings or the dots can be seen. The label tells when and where the silk was made and that the lining came from China. (A K L)
 
-**Roads and armies** 1, messages, officials and travelers moved on the road. The army demanded entry, and later ships. 2, orders and news reached officials quickly, and payments could travel. 3, people in Sidon let Alexander in, and its ships then served him. Tyre refused, and many of its people were killed or enslaved. Sidon had an army at its gate, so its choice was not fully free. (B C)
+**Roads and armies** 1, messages, officials and travelers moved on the road. The army demanded entry, and later ships. Accept entry alone. 2, orders and news reached officials quickly, and payments could travel. 3, people in Sidon let Alexander in, and its ships then served him. Tyre refused, and many of its people were killed or enslaved. Sidon had an army at its gate, so its choice was not fully free. (B C)
 
 **The battle at Gaugamela** Before, for example, Darius gathers an army, or Alexander crosses the rivers. Battle, Alexander wins. After, Babylon and Susa give up. The defeat left those cities without the king’s army. 1, without crossing, the army could not reach the battlefield. 2, leaders might have welcomed a new ruler, so the battle may not be the only cause. 3, any arrow with a fair doubt. (D P O)
 

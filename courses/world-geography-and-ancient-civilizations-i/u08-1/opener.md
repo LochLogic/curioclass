@@ -13,7 +13,7 @@ These five days open unit 8. Students follow goods, words and designs along land
 
 **Before days 101 to 104.** Mark the last exit tickets and list the small group. Print that day's exit sheet and keep it out of sight. For day 104, cut one plain strip of paper for each student.
 
-**With care.** Conquest means that people were killed, enslaved or driven out. Say so plainly, name who did it, and name the people it was done to. Trade that came later does not make it right. Enslaved people were forced. Greek, Persian, Phoenician, Indian, Central Asian and Chinese people all made choices along these routes, so no people is only a stop on someone else's road. Lebanese, Iranian, Iraqi and Uzbek people, and others, live in these places today. No student should be asked to speak for them. Do not act out a battle or a surrender.
+**With care.** Conquest means that people were killed, enslaved or driven out. Say so plainly, name who did it, and name the people it was done to. Trade that came later does not make it right. Enslaved people were forced. Greek, Persian, Phoenician, Indian, Central Asian and Chinese people all made choices along these routes, so no people is only a stop on someone else's road. Lebanese, Iranian, Iraqi, Uzbek and Tibetan people, and others, live in these places today. No student should be asked to speak for them. Do not act out a battle or a surrender.
 
 **What we do not know.** Ancient writers disagree about who fled first at Gaugamela. Tell students so. The lines on our maps are simple. They show links and not exact paths.
 
