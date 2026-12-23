@@ -16,24 +16,41 @@ Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it hol
 
 | Job | Model |
 |---|---|
-| Writing days, first fixes, answer key repairs | Sonnet 5.6, once it passes the test in step 3 |
+| Writing days | Opus 5.6, for now (the test in step 3) |
+| Fixes from a reader's exact list, table and data edits | Sonnet 5.6 |
 | Cold final reads, unit plans, sensitive history, hard calls | Opus 5.6 |
 | Copying, filing, simple checks | Haiku 5.5, or a script |
 | A second opinion on a big design choice | Fable 5.2, sparingly |
 
 The final reader is never the writer.
 
-The work is split into nine sessions; who owns what, and the rules they share, are in
+**Restart here (written 2026-12-22, about 17:45 MST).** Usage may run out around midnight, and Lemay resets it in the
+morning. Every stream was asked to push its work and put a "Restart here" block at the top of its own state file,
+`S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`. In the morning: read those blocks, run `git status` in each
+worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
+train (landing); (2) ELA keys, kindergarten to grade 5, where no unit had a passing key at 17:05; (3) the other keys;
+(4) new units. Questions for Lemay are on the Review Desk: `q-tools-forward-1`, `q-ssk-photos-1`, `q-pe-mark-words-1`.
+At 17:05, 121 of 232 written units had a passing key, counted in the streams' own worktrees.
+
+The work is split into ten sessions; who owns what, and the rules they share, are in
 [pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
 
 1. Check that PR 1882 and PR 1881 (health) merged; both had their gate findings fixed on 2026-12-22 about 12:10.
 2. Finish what is half done (the list in the next section).
 3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
    wrote either. Compare the faults found and the total tokens, fixes included.
+   First result, 2026-12-22: Opus writes, Sonnet fixes. The later count is closer than the first comparison: about 1.2 hard
+   faults a day in Sonnet's one section, about 0.9 in Opus's ten batches. One section is too few to settle it, so
+   Sonnet writes one more, with the ten added checks in its brief. Count: `S:/CurioClass/_scratch/push-2026-12-22/SONNET-VERDICT.md`.
 4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
    keep up with. If not, Opus writes and Sonnet does the fixes.
 
-Nothing in tools is built, removed or reshaped until Lemay approves a design.
+**Answer keys come before new units** (Lemay, 2026-12-22). On 2026-12-22 only 74 of 225 written units had a current key pass
+(65 failed, 43 incomplete, 35 never read, 8 changed). Each stream finishes the units it has started, then clears its keys;
+the arts unit plans go on. The live count: `python -X utf8 scripts/keyread.py count`.
+
+Nothing in tools is built, removed or reshaped until every unit plan is written and Lemay approves a design
+(Lemay, 2026-12-22).
 
 ## Started early, 2026-12-22 morning (read before starting the push)
 

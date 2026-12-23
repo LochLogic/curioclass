@@ -2980,3 +2980,18 @@ lanes", "The lanes") and ENGINES.md.
 - **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
 - **Correction, grade 4 math sub-ready days** (the lead, 2026-12-22, L42): one per unit and 9 units, so 9 a year. The
   2026-11-12 naming entry's 18 is wrong; the glossary was right.
+- **Tool building waits for the unit plans** (Cory, 2026-12-22: "yes, keep tool building paused until the unit plans are
+  written"): keeps the 2026-12-09 wait. The other open picks in the combined tools study (lead/push-tools) are not answered.
+- **Math grade 2 unit 1 stays held** (Cory, 2026-12-22): until the teacher reader answers on the second draft; her
+  comments may come in over the next few days (later.csv L213).
+- **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
+  reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
+  most side subjects have had no blind key read to catch it.
+- **Answer keys before new units** (Cory, 2026-12-22: "please implement all your improvements and recommendations"): a
+  stream finishes the units it has started, then clears its answer keys before starting more. Narrows the 2026-12-11
+  rule that days do not wait for keys. A grade can land with keys open but is not called done.
+- **A Codex pass is final for landing only** (Cory, same answer): narrows the 2026-12-21 rule; the key pass decides done.
+- **Use the pool well by the reset, not quickly** (Cory, same answer): replaces the pace set earlier the same day.
+- **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
+  spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
+  the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.

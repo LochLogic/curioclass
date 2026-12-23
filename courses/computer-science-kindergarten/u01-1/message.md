@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 5 student page. Read the four rows, globe then lock each time. Cover them. The puppet at left introduces three choices to its right. Circle where the animal goes. Circle where the tree goes. Circle where the address goes. Circle where the password goes. Circle one picture.
+teacher_note: Day 5 student page. Read the four rows, globe then lock each time. Cover them. The puppet at left introduces three choices to its right. Circle the animal’s group. Circle where the tree goes. Circle where the address goes. Circle where the password goes. Circle the best choice.
 ---
 # A puppet’s page
 
