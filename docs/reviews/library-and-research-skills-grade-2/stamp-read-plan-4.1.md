@@ -1,22 +1,24 @@
 STATUS: PASS
 Line: section library-and-research-skills-grade-2 4.1
 
-Fourth look, at the text on disk after another reader's points went in. No fault stands, FIRM or SOFT. The part minutes did not change, and every day adds to 25. On day 22 the nine waiting trios now sketch a reply they could use, and pencils go down for the last exchange, so everyone can watch the one that E22 asks about (line 123). A trio may repeat a question that day. This does not clash with error F, which is scored only at the day 25 station and on day 26. Item 5's wider key matches the unit (line 54). The new day 26 prompt for D asks for a step, and its key fits (line 200). On day 24 the exit can finish any pair the nine minutes missed (line 160).
+Fifth look, at the text on disk after a "Shared shape" line went in on days 21, 22, 23, 24 and 26. No fault stands, FIRM or SOFT. Each new line was checked against its day's parts and its exit, and all five are true (lines 101, 118, 138, 158 and 192). In each, the practice differs from the exit, and no line gives away an answer. They are notes for the writer and take no class time. The line numbers in this report match the new text.
+
+The rest is as at the fourth look. The part minutes did not change, and every day adds to 25. On day 22 the nine waiting trios now sketch a reply they could use, and pencils go down for the last exchange, so everyone can watch the one that E22 asks about (line 127). A trio may repeat a question that day. This does not clash with error F, which is scored only at the day 25 station and on day 26. Item 5's wider key matches the unit (line 54). The new day 26 prompt for D asks for a step, and its key fits (line 210). On day 24 the exit can finish any pair the nine minutes missed (line 168).
 
 ## Exits
 
 | Item | Taught at | Answer seen or heard before | Solved key |
 |---|---|---|---|
-| E21 | Lines 102, 105 | No. Each child's cues are saved before a partner speaks | Two different questions the caretaker could answer. Sound |
-| E22 | Lines 119, 123 | No. The private mark comes first and is what is judged | The person and the act in the last exchange. Sound |
-| E23 | Lines 138 to 141 | No. The leaves stay shut and repeat no page or reply | A long spout to the roots, B cloth clipped to a frame, C guard around the stem. Bee A over tall flowers, B around a basket, C through an arch. Sound |
-| 1 pair product | Lines 102, 141, 156 | No | One book finding, one interview finding, a matching picture, two credits. Sound |
-| 2 and E24 | Line 140 | No. Listeners sketch before talk | As E23, for the other pair's leaf. Sound |
-| 3 look back | Line 140 | No. The speaker marks the step first | A step that went well, a step to change. Sound |
-| 4 | Line 140, day 24 | No | Folding paper into packets, or a dot on pea packets. Sound |
-| 5 | Lines 102, 121, 123 | No. Waiting trios are out of hearing | Two planned questions and a follow-up on a reply. "Can you tell us more about the sticks?" counts. Sound |
-| 6 | Line 124 | No. Each child names a different member | A member and a true act. Sound |
-| Day 26, six tasks | Line 186 | No. The first response is saved before talk | A tie to the fence. *Vine Watch* by the garden club. A new question about the tie. Either event. A step to do better at the next check. Drew the loop or showed where the tie went. All sound |
+| E21 | Lines 104, 107 | No. Each child's cues are saved before a partner speaks | Two different questions the caretaker could answer. Sound |
+| E22 | Lines 123, 127 | No. The private mark comes first and is what is judged | The person and the act in the last exchange. Sound |
+| E23 | Lines 144 to 147 | No. The leaves stay shut and repeat no page or reply | A long spout to the roots, B cloth clipped to a frame, C guard around the stem. Bee A over tall flowers, B around a basket, C through an arch. Sound |
+| 1 pair product | Lines 104, 147, 164 | No | One book finding, one interview finding, a matching picture, two credits. Sound |
+| 2 and E24 | Line 146 | No. Listeners sketch before talk | As E23, for the other pair's leaf. Sound |
+| 3 look back | Line 146 | No. The speaker marks the step first | A step that went well, a step to change. Sound |
+| 4 | Line 146, day 24 | No | Folding paper into packets, or a dot on pea packets. Sound |
+| 5 | Lines 104, 125, 127 | No. Waiting trios are out of hearing | Two planned questions and a follow-up on a reply. "Can you tell us more about the sticks?" counts. Sound |
+| 6 | Line 128 | No. Each child names a different member | A member and a true act. Sound |
+| Day 26, six tasks | Line 196 | No. The first response is saved before talk | A tie to the fence. *Vine Watch* by the garden club. A new question about the tie. Either event. A step to do better at the next check. Drew the loop or showed where the tie went. All sound |
 
 ## Minutes
 
@@ -44,7 +46,7 @@ Checked: the whole section plan and unit plan on disk, the list of changes, and 
 
 - Picture leaves, book versions, role strips, folds, checklist and the retry page are not made.
 - Day 21 leans on the flower show report and schedule, and day 23 on the box mat and credit line. Those units are planned, not taught.
-- With a real visitor a spare leaf may be needed between days 22 and 23. Line 229 now lists one care leaf and one bee leaf to make, with keys.
+- With a real visitor a spare leaf may be needed between days 22 and 23. Line 239 now lists one care leaf and one bee leaf to make, with keys.
 - Only day 21 names a part to drop if class runs late, and that part, Partners, holds 2 minutes, half a minute under a tenth of the day. Days 22, 23 and 26 say none and give the reason. Days 24 and 25 are assessment.
 - On day 26 up to six prompts are read by group in one minute. It fits only if each is read once.
 - Children do not plan a question of their own before day 21's exit. They finish two question frames.
@@ -53,4 +55,4 @@ Checked: the whole section plan and unit plan on disk, the list of changes, and 
 
 None open.
 
-<!-- read-hashes {"section:library-and-research-skills-grade-2:4.1": {"docs/courses/library-and-research-skills-grade-2/u04-1.md": "c8025600e8039407"}} -->
+<!-- read-hashes {"section:library-and-research-skills-grade-2:4.1": {"docs/courses/library-and-research-skills-grade-2/u04-1.md": "241047725932a8a9"}} -->
