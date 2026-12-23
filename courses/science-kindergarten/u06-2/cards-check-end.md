@@ -14,12 +14,14 @@ Held back. Not shown, handled or taught from before day 62. Plain black line dra
 - **Water cards.** A sparrow at a puddle, a seedling under a watering can, a child drinking from a cup, a smooth pebble.
 - **Light pair.** Two bean plants, both with a water drop: one on a bright shelf and green, one in a closed cupboard and pale.
 - **Meal cards.** A goose with pondweed, a hedgehog with a beetle, a child with an apple, a bean plant in soil. Three meal cards: pondweed, a beetle, an apple. For N4 show the goose, the hedgehog and the child alone, without their food.
-- **Meadow map.** A sunny wet bank by a stream, grassy, with a hollow in its side; a dark cave; a dry stony top; a stand of trees; a house on the hill. Small marks beside each place show what it gives: the bank a sun, a drop, a swirl for air, a hatched patch for soil and a grass tuft; the cave a swirl only; the stony top a sun and a swirl; the trees a swirl, a soil patch and deep shade, no drop and no grass. Cards to place: a bean plant, a hare, people. Leave all connections blank. Supply loose paper strips to draw lines from cards to resources. Give each child a separate map with all three cards. Keep all 30 intact until recorded.
+- **Meadow map.** A sunny wet bank by a stream, grassy, with a hollow in its side; a dark cave; a dry stony top; a stand of trees; a house on the hill. Small marks beside each place show what it gives: the bank a sun, a drop, a swirl for air, a hatched patch for soil, a grass tuft and a small arch for the hollow; the cave a swirl only; the stony top a sun and a swirl; the trees a swirl, a soil patch and deep shade, no drop and no grass. Cards to place: a bean plant, a hare, people. Leave all connections blank. Supply loose paper strips to draw lines from cards to resources. Give each child a separate map with all three cards. Keep all 30 intact until recorded.
 - **Class transfer.** A lunchroom bin full of hardly used paper towels. The same transfer as unit 6 paper work; never a litter task.
 
 ## Day 63: change and the class chart
 
 - **Change cards.** A young tree between two fence boards, then a thicker trunk with the boards pushed apart, and a bird-on-the-fence card. A tree trunk with smooth bark, then a woodpecker pecking a round hole in it, chips falling below. Two shed plans: one on a bare gravel patch, one beside five small trees cut down.
+## Teacher: making the class chart
+
 - **Class year weather chart.** Copy up to ten windy squares from a month unused for counting in unit 2, two months of rainy squares with different totals, and three day pairs with one cooler afternoon and at least one warmer afternoon. Use actual dates and matching picture scales. Include loose arrows for comparing each pair. Label totals above ten. Write the key before class. If necessary use a local observer's actual dated record and say whose chart the copy shows. If no suitable record exists, leave unsupported observations open. Never substitute invented observations.
 
 ## Day 64 return and sort

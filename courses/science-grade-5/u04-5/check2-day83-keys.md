@@ -21,7 +21,7 @@ Meets: A: sun is a star, much nearer by minutes versus years. Thirteen and twent
 ## c2-E83-light
 Choose farther/fainter and ray R. Same output spreads over more area farther away, delivering less to an equal patch. Link controlled evidence to the much nearer sun appearing brighter. No J/K brightness ranking from distance alone.
 
-Look-fors: farther lamp fainter with readings | R spreads light | less per equal patch | nearer sun brighter
+Look-fors: farther lamp fainter with readings | R spreads light, so less reaches each equal patch | nearer sun brighter
 
 Meets: Farther/fainter; R. Four versus sixteen supports spreading light and less per equal patch farther away. The much nearer sun appears brighter. | Not yet: Distance cannot change apparent brightness at fixed output. (error Y)
 

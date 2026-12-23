@@ -256,15 +256,15 @@ c1-M57a,"Draws the river, the lake and the ocean with no hill or flat land aroun
 c1-M57a,Draws every part but adds no key.,,,B,a mark needs its key; shown with help
 c1-M57b,Draws the arrow running up the river and the hill.,,,C,water is taken to run uphill
 c1-M57c,"Says the model shows everything, like a copy of the place.",,,D,a model is taken for the place itself
-c1-S57a,"Touches the fair poster as well, because it is fun.",,,E,a liked page is taken for a source about water
-c1-S57a,Touches only the map card and says the map is enough.,,,G,the caption is left out; shown with help
+c1-S57a,"Circles the fair poster as well, because it is fun.",,,E,a liked page is taken for a source about water
+c1-S57a,Circles only the map card and says the map is enough.,,,G,the caption is left out; shown with help
 c1-S57b,Says only the river is water and leaves out the snow and the ice.,,,F,solid water is not counted as water
 c1-S57c,Says only what the map shows and that the caption adds nothing.,,,G,the second source is not used
 c1-H57a,"Says stayed changed, because the ice has a different shape from the snowball.",,,H,a different outline is taken for a change that stayed
 c1-H57b,"Says returned, because it cooled.",,,I,cooling is taken always to restore
 c1-H57c,Answers yes because the snowball came back.,,,I,cooling is taken always to restore
 c1-H57c,Uses only the snowball record.,,,x,one record is used; shown with help
-c1-F58a,Touches only the card whose change looks biggest.,,,K,size is taken for speed
+c1-F58a,Circles only the card whose change looks biggest.,,,K,size is taken for speed
 c1-F58b,"Says none changed slowly, because the ridge looked the same every day.",,,J,looking the same is taken for not changing
 c1-F58e,"Says the ridge is rocky and has sharp points, with no words about time.",,,K,the words that tell how fast or slow are not used
 c1-F58c,"Says it did not change, because it looked the same all week.",,,J,looking the same is taken for not changing
@@ -275,7 +275,7 @@ c1-B58b,"Says H does nothing poorly, because it lost the least soil.",,,L,a chos
 c1-B58c,Says J does well because it lost the least soil.,,,x,"the numbers are misread, H lost less; shown with help"
 c1-B58d,"Says J does nothing poorly, because it uses the least path.",,,L,a chosen design is taken to have no weakness
 c1-W58a,"Chooses by a favorite or by how the material looks, not by the numbers.",,,M,the job and the tests are not used
-c1-W58c,"Writes how the strip looks or a favorite, with no numbers.",,,M,the job and the tests are not used
+c1-W58c,"Writes how the cover looks or a favorite, with no numbers.",,,M,the job and the tests are not used
 c1-W58b,Says the mat grows like roots.,,,x,a model is taken for the living thing; shown with help
 c1-X59a,Touches the arrow over the hill.,,,C,water is taken to run uphill
 c1-X59b,"Touches the poster, because picnics are fun.",,,E,a liked page is taken for a source about water
