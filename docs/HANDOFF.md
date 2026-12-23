@@ -12,11 +12,11 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 
 ## The push from 2026-12-22 13:00 MST: Claude only
 
-Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it holds up. Codex lanes stay off until Lemay's word.
+Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Lemay's word.
 
 | Job | Model |
 |---|---|
-| Writing days | Opus 5.6, for now (the test in step 3) |
+| Writing days | Opus 5.6 (Sonnet was tested and makes about twice the hard faults) |
 | Fixes from a reader's exact list, table and data edits | Sonnet 5.6 |
 | Cold final reads, unit plans, sensitive history, hard calls | Opus 5.6 |
 | Copying, filing, simple checks | Haiku 5.5, or a script |
@@ -24,37 +24,20 @@ Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it hol
 
 The final reader is never the writer.
 
-**Restart here (written 2026-12-22, about 17:45 MST).** Usage may run out around midnight, and Lemay resets it in the
-morning. Every stream was asked to push its work and put a "Restart here" block at the top of its own state file,
-`S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`. In the morning: read those blocks, run `git status` in each
-worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
-train (landing); (2) ELA keys for grades 3 to 5 (kindergarten to grade 2 pass); (3) the other keys;
-(4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
-At about 21:45 every written unit of ELA K to 5, math K, 1 and 3, science K to 6 and social studies K to 5 passed its key read,
-course checks included, and so did ELA grade 6 unit 1, math grade 4 units 1 to 8 and World Geography I units 1 to 9. Open: ELA
-grade 6 unit 2 (days 41 to 43 need page reads first); math grade 2 unit 1 (held); science 7 unit 6; World Geography unit 10; and
-ELA grade 11, US history I, World history I and Algebra II, which wait for days that are not written.
-**Landing, as of 21:45:** PR 1892 (`lead/morning-4`) is open with auto-merge on. Next: `lead/next-1` (ELA 4 and 5, science
-course checks, science 7 unit 5), its checks running. Then math K, 1 and 4 (`lead/push-math`, ready note to come), World
-Geography I, and `lead/side-reads-13` (ELA 6 and 11; this branch), which first needs `lead/push-ela-grade-5` merged in and two gates.
-**Morning order:** (1) look at PR 1892 and main's gate; (2) read "Restart here" at the top of each
-`S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`; (3) `git status` in each worktree and reread anything half-written;
-(4) open `lead/next-1`; (5) start the streams again. ELA starts with L244: about 105 of 160 grade 4 days ask for over 15 minutes
-of marking after class; pilot on days 81 to 86 and 160, then the whole grade, and a rule line for AGENTS.md.
-**Dashboard:** 19.8% of all pieces done before the push, 22.9% after PR 1891 (`dashtally.py` in the same folder counts it).
+**Restart here (written 2026-12-23, @@TIME@@ MST).** The night run stopped on purpose near the end of the weekly pool. The
+pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:
+
+1. Look at the open pull requests and at main's last gate and deploy. @@LANDING@@
+2. Read "Restart here" at the top of each `S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`, run `git status` in
+   each worktree, and reread anything half-written before building on it.
+3. Start the streams again: finish started units and their keys before a new unit.
+
+**What passed:** @@PASSED@@
+**What is open:** @@OPEN@@
+**Dashboard:** 19.8% of all pieces done before the push, @@DASH@@ (`dashtally.py` in the push folder counts it).
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
 [pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
-
-1. Check that PR 1882 and PR 1881 (health) merged; both had their gate findings fixed on 2026-12-22 about 12:10.
-2. Finish what is half done (the list in the next section).
-3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
-   wrote either. Compare the faults found and the total tokens, fixes included.
-   First result, 2026-12-22: Opus writes, Sonnet fixes. The later count is closer than the first comparison: about 1.2 hard
-   faults a day in Sonnet's one section, about 0.9 in Opus's ten batches. One section is too few to settle it, so
-   Sonnet writes one more, with the ten added checks in its brief. Count: `S:/CurioClass/_scratch/push-2026-12-22/SONNET-VERDICT.md`.
-4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
-   keep up with. If not, Opus writes and Sonnet does the fixes.
 
 **A unit's key pass does not cover course check days** (found 2026-12-22, later.csv L238): `keyread.py count` lists their
 unread questions, about 1,250 of 1,720. Read them with `keyread.py pack <course> C` before calling a course done.
@@ -66,29 +49,11 @@ the arts unit plans go on. The live count: `python -X utf8 scripts/keyread.py co
 Nothing in tools is built, removed or reshaped until every unit plan is written and Lemay approves a design
 (Lemay, 2026-12-22).
 
-## Started early, 2026-12-22 morning (read before starting the push)
+## Left from the morning of 2026-12-22
 
-Work stopped about 09:25 MST, before the reset. State notes: `S:/CurioClass/_scratch/curriculum-2026-12-22/STATE-*.md`.
-Nothing on a `wip/` branch or marked "WIP, unread" has had a reader; do not merge it before one.
+The early jobs (J1, J4, J5, D1, PRs 1881 and 1882) all landed. What was left over is listed here:
 
-- **This branch, PR 1882:** reads and key fixes for the courses worked on 2026-12-22. Its gate failed (run 51108412031) on
-  three findings, all fixed in the commit that adds this line: (1) social studies 4 `u06-5/key-teacher.md` was stale after
-  an items.csv key edit, so `keypages.py build` was run (run it after every key edit); (2) science 2 day 61's exit
-  question changed after sign-off, the day was read again and only its mark refreshed (`day_version.py stamp` re-dates
-  every day of a course: keep only the rows really read); (3) `lint.py` counted "colours" inside a file path, and now
-  skips full paths, as `us_spelling.py` already did. Next: see that its gate passes, then merge.
-- **J1, lesson pages with missing questions:** `lead/j1-publishing`, no pull request. Next step is at the end of STATE-J1.md.
-- **J4, lane work:** math landed (PR 1880). Health (PR 1881) failed on one line, a quote mark saved as "?" in
-  `u09-1.md`; fixed 2026-12-22 about 12:10, main merged in cleanly, auto-merge on, new gate running (worktree `_work/j4h`). Then `lead/j4-sel` (no pull request), library 1410, PE 1580.
-- **J5, wrong facts:** `lead/j5-facts`, no pull request. The social studies 5 check ran; science 6 was stopped. New reads
-  are due for social studies 5 section 7.2 with day 103, and science 6 section 4.2 with day 100.
-- **D1, science 7 section 3.1 (days 42 to 46):** read and passing on `unit/science-grade-7-u03`. It lands with the rest of
-  unit 3, because the course gate fails while days 47 to 66 have no items.
-- **D2, world geography section 5.4 (days 68 to 70):** `unit/world-geography-and-ancient-civilizations-i-u05`, unmerged.
-- **World geography test lengths:** `unit/world-geography-i-test-lengths`. Units 4 and 7 are cut to fit but unread; unit 5
-  stopped part way (last commit).
-- **Half-done key fixes:** `wip/key-fixes-2026-12-22` has social studies 4 units 1, 2 and 4, computer science
-  kindergarten, and the first science 4 plan edits. English language arts 3 keys were not changed.
+@@LEFT@@
 
 ## State now (re-baselined 2026-12-21, after the burn)
 
@@ -220,9 +185,7 @@ The working plan is [pipeline/shared/plan-docs/2026-12-22-forward-plan.md](pipel
 (approved by Cory, 2026-12-21): its job queue, working rules and stop signs. Every course still runs by
 [COURSE-RUN.md](COURSE-RUN.md), lowest grade first.
 
-1. **At the Claude reset (2026-12-22, 13:00 MST):** start the jobs by hand from
-   [their briefs](pipeline/shared/plan-docs/2026-12-22-job-briefs.md) ("Start order"). Seven lane pull requests have
-   merge conflicts; auto-merge is off on the two held ones (ELD #1581, ELA #1652).
+1. **Now:** the push at the top of this page.
 2. **Kit 21 is written** (pipeline/kit/voice.txt, `scripts/kit21.py`)**:** one pilot section each in science 7 and World Geography I, then widen. ELA 6 waits for
    the ELA lane to land; math 4 waits for the math lane to land and grade 3 to close.
 3. **Beside the writing:** the backlog's course fixes, one pass per course (later.csv L216, L217).
