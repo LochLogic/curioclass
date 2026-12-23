@@ -7,18 +7,18 @@ credit: ours
 ---
 # Retry Port
 
-Made up. Port officials commissioned a quay sign for merchants in 410 BCE. It praises safe voyages. A student copied it in class in 2010. A harbor team reported finds to researchers in 2020. It described anchor remains from 300 BCE. A quay is a landing.
+This case is made up. In 410 BCE, port officials ordered a sign for a quay, which is a landing for ships. The sign told merchants that voyages from the port were safe. In 2010, a student copied the sign in class. In 2020, a team that had dug at the harbor wrote a report for researchers. The report described anchors from 300 BCE.
 
-**AG** Whose work is each layer, when, where, for whom and why?
+**AG** Name the sign, the copy, the anchors and the report. For each one, tell who made it, when, where, for whom and why. Write “unknown” where you need to.
 
-**AH** What can these records establish about safety in 410 BCE?
+**AH** Can these records prove that voyages in 410 BCE were safe? Can they prove that voyages were dangerous? Explain.
 
-**H** What remains useful in the praise?
+**H** The sign was made to praise the port. What can you still learn from it?
 
-**R** How independent is the copy?
+**R** Does the student’s copy give you a second witness? Explain.
 
-**S** Can the anchors confirm those voyages?
+**S** Can the anchors prove what happened on those voyages? Explain.
 
-**V** Which record from 410 BCE might test losses reported by sailors?
+**V** Sailors are missing from this story. What record from 410 BCE could tell you about ships that were lost?
 
-Evidence ____________________________________________
+Write your answer on your student page.

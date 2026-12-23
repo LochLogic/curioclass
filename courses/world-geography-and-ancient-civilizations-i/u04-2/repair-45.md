@@ -5,7 +5,7 @@ unit: 4.2
 version: draft
 credit: ours
 ---
-# Private practice 45
+# Second try 45
 
 Made-up cases. Use one row. Fold the right column away until you try alone.
 
