@@ -73,3 +73,6 @@ s01-E7c,21,11+5*2,21,F,Multiplies only the second number.
 s01-E7c,18,11+5+2,18,G,Adds all three numbers.
 s01-E8a,6 × 27 + 15,6*27+15,177,F,The sum has no grouping.
 s01-E8b,Five more,,,H,"Reads ""times as large"" as ""more""."
+s01-P1-1,"B, because it is taller.",,,,"Compares height, not cubes. Move the cubes of B back into A. No letter fits."
+s01-P7-1,9 + 11 × 4 = 53,9+11*4,53,F,The sum has no grouping.
+s01-P10-1,5 + 15 × 6 = 95,5+15*6,95,F,The sum has no grouping.
