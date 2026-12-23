@@ -1,13 +1,13 @@
 STATUS: PASS
 Line: unit library-and-research-skills-grade-2 3
 
-This report describes s03.md as it stood on disk at 22:20 on 2026-12-22. It was reread whole at 22:17, and the four sentences changed since then were read in place. No FIRM or SOFT point remains. Every full and short day adds up. No cut leaves a gap: mat feedback, fresh cases, source makers, the day 20 cycle pictures and handing out are each still covered by another line. The day 19 keys are sound, and the widened keys for items 1 and 2 are right. Nothing needs a change to a standard, a code, a days.csv goal or the frame. The rereads were by the reader who wrote the earlier fixes, not new cold reads.
+This report describes s03.md as it stood on disk at 23:07 on 2026-12-22. It was reread whole at 22:17, and the sentences changed since then were read in place. No FIRM point. Item 2 now says "Mark what you will do next," which is clear for the grade and matches u03-1.md and the key. One leftover word in that key is SOFT. Every full and short day adds up. No cut leaves a gap: mat feedback, fresh cases, source makers, the day 20 cycle pictures and handing out are each still covered by another line. The day 19 keys are sound, and the widened keys for items 1 and 2 are right. Nothing needs a change to a standard, a code, a days.csv goal or the frame. The rereads were by the reader who wrote the earlier fixes, not new cold reads.
 
 File: ROOT/docs/courses/library-and-research-skills-grade-2/s03.md
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| none | | | No open point | |
+| s03.md:47 | SOFT | wording | The direction now says "Mark," but the key in the same row still says "tick check a third source." Only the teacher sees it. | Fix 1, in field 5 |
 
 ## Exits
 
@@ -18,7 +18,7 @@ File: ROOT/docs/courses/library-and-research-skills-grade-2/s03.md
 | Day 17 exit, Al Cruz page | Day 16 makers and purposes, day 17 round | No | Al Cruz, selling, because it has a price or tells you to take a packet. Key right. |
 | Day 18 exit, third-source note | Day 16 | No, the set is fresh | How the third page accounts for the difference, plus title and maker. K and J are named. Key right. |
 | Day 19 item 1 | Days 15, 17, 18 | No | At the door, under the clock: Where. Six drawings, nine books: How many. Reason must link note to box. Key right. |
-| Day 19 item 2 | Days 16 to 18 | No | Match: noon, vine, gate, "I looked," open flowers. Differ: two and three. Tick a third source. The key accepts every sound match. |
+| Day 19 item 2 | Days 16 to 18 | No | Match: noon, vine, gate, "I looked," open flowers. Differ: two and three. Mark check a third source, any kind of mark. The key accepts every sound match. |
 | Day 19 item 3 | Days 16 to 18 | Names are printed, and tracing them is the skill | Ren Moss, tell a story. Kite Museum, teach. Key right. |
 | Day 16 retrieval | Unit 2 | Covers in view, by design | Both credit lines right. |
 | Day 17 retrieval | Grade 1, unit 2 | No | Height, in both notes. Right. |
@@ -54,17 +54,9 @@ Short sessions of 20 minutes: day 15 is 3 + 5 + 3 + 5 + 4 = 20. Day 16 is 4 + 5 
 
 ## For the layer below
 
-u03-1.md can carry out this plan. It must now change here:
+u03-1.md was rewritten after this list was first made. It now carries the unit plan's part minutes, box turtle age, item 2 matches, class question on day 16, round order on day 17, short sessions and water source. It was checked only for these points, not read whole. One difference is left:
 
-- Day 16: Teach is 5 minutes and Partners 1. The unit plan has Teach 6 and no Partners.
-- Day 15: *Turtle in the Woods* does not say that box turtles commonly live 25 to 30 years or that more than 50 is an old age.
-- Item 2 in field 3: the accepted matches omit "I looked" and "open flowers."
-- Field 11: it cites the opening paragraph of The Water Cycle. It is the second.
-- Day 17: Together now holds the end of the heading search and the sort. Comparing the garden heights moves to On your own, alone, then a partner check. The section still compares in Together and uses On your own for the returned day 16 slip, so that repair needs a new place.
-- Day 16 exit: add the one class question, "What would your check show?", before slips are collected.
 - If day 17 is lost: the section gives 4 minutes to find and note and fixes the mat in the last minute alone. The unit plan keeps 5 and starts the 4 1/2 minute replacement practice with a one-minute mat fix.
-- Short sessions: the section has them only for days 19 and 20. Days 15 to 18 need the unit plan's 20-minute versions.
-- Its day 18 part minutes, its private written exit slips, the day 16 shell outlines, the fresh day 18 flag set and the 15 mat cues already match the unit plan. Keep them.
 
 ## Late leans
 
@@ -81,6 +73,6 @@ Checked: the unit plan in full, then every changed passage with its surroundings
 
 | No. | Line | Exact old words | Exact new words |
 |---|---|---|---|
-| none | | | |
+| 1 | 47 | tick check a third source. | mark check a third source. |
 
-<!-- read-hashes {"unit:library-and-research-skills-grade-2:3": {"docs/courses/library-and-research-skills-grade-2/s03.md": "daf571481981baa8"}} -->
+<!-- read-hashes {"unit:library-and-research-skills-grade-2:3": {"docs/courses/library-and-research-skills-grade-2/s03.md": "6150aa0e09f3e34b"}} -->
