@@ -2,33 +2,33 @@ STATUS: PASS
 Line: delta day:library-and-research-skills-grade-1:5
 RIPPLE: none
 
-The class page and the home page both give the added line, and the home page now names the part that holds the pointing question.
+The new spoken line is short, fair and clear. The assessment runs in its minutes with one adult.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No fault found in the change or what it touches. | None. |
+| none | | | |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-For the layer above: None.
+**For the layer above.** None.
 
-For the lower layers: None.
-
-## Checked
-
-- 3 + 8 + 1 + 2 + 8 + 3 = 25 minutes.
-- Walk: 30 x 15 + 30 = 480 seconds.
-- Home: 18 + 7 = 25 minutes.
-
-| Exit | Taught or practised before (file:line) | Not copyable: where I looked |
-|---|---|---|
-| s01-E1 to s01-E4 | courses/library-and-research-skills-grade-1/u01-1/d001.md:31 and 35; d002 paired sheets; courses/library-and-research-skills-grade-1/u01-1/d003.md:31 and 37 | Outline has no inner detail. Full picture, strips and side 2 stay hidden until the sheets are in. The new line names no detail. Clear. |
+**For the lower layers.** None.
 
 ## Late leans
 
-- `g1-story-or-fact-book` on `ela:e1-stories-and-information` (week 7): (d) it stands as written. Day 3 models the two kinds of book itself.
-- `g1-what-i-know` on `ela:e1-shared-research` (week 7): (d) it stands as written. Day 1 models the know and wonder boxes.
-- `g1-what-i-know` on `science:s1-parent-offspring` (week 24): (d) it stands as written. The plan saves that host for unit 4.
+`g1-story-or-fact-book` and `g1-what-i-know` name ELA `e1-stories-and-information` and `e1-shared-research` (from week 7) and science `s1-parent-offspring` (week 24). The unit calls these weak and teaches both moves itself on days 1 and 3, so a child can do the work without them.
+
+**Checked**
+
+- Minutes: 3+8+1+2+8+3 = 25.
+- Whisper walk: 30 children x 15 seconds + 30 = 480 seconds.
+- Pointing: 30 x 3 = 90 seconds after 30 seconds of reading = 2 minutes.
+- Words by the course checker's own count: teacher page 353 of 375, at home 147 of 170.
+- "doesn't show" is said the same way in the class part and at home (courses/library-and-research-skills-grade-1/u01-1/d005.md:61).
+
+| Exit | Taught | Not copyable |
+|---|---|---|
+| s01-E1 to E4 | grade 1 day 1 (know and wonder), day 3 (book choice and why) | courses/library-and-research-skills-grade-1/u01-1/d005.md:37: the picture opens after collection; points and whispers are private |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:library-and-research-skills-grade-1:5": {"courses/library-and-research-skills-grade-1/u01-1/d005.md": "84c45916c97406fd"}} -->

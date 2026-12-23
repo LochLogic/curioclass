@@ -2,39 +2,35 @@ STATUS: PASS
 Line: delta day:library-and-research-skills-kindergarten:3
 RIPPLE: none
 
-The third pair is heard privately before pairs address the puppets, only those two are marked, and retries are unmarked. This matches the section and the record. The On your own trim changes no step.
+Read again in full on disk after the change. The third pair is heard alone before partners talk, and only that pair is marked. Children who only told get an unmarked retry and join the next day's small group. It can be taught in its minutes with one adult.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/library-and-research-skills-kindergarten/u01-1/d003.md:50 | SOFT | The exit uses all 240 seconds, leaving none for the reveal and prompt. | Change "Last 90 seconds" to "Last minute" (one word fewer, page is at the 375 cap), together with section line 70. |
+| courses/library-and-research-skills-kindergarten/u01-1/d003.md:50 | SOFT | The exit fills its four minutes exactly, with nothing left for uncovering the picture. | Uncover it as the part before ends. |
+| courses/library-and-research-skills-kindergarten/u01-1/d003.md:50 | SOFT | Days 1 and 2 say the retries are private. Day 3 does not. | "eye-signaled children retry privately, unmarked". To hold 375 words, drop "yourself" from "post cards yourself." |
 
-Counts: 0 FIRM, 1 SOFT
+Counts: 0 FIRM, 2 SOFT.
 
-## For the layer above
+**For the layer above.** None.
 
-See the section report on the retry block.
-
-## For the lower layers
-
-None.
+**For the lower layers.** None.
 
 ## Late leans
 
-The exit budget was the one close call. It sums to exactly 4 minutes with no named time for revealing pictures and saying the prompt. I leaned PASS because a kindergarten question takes a few seconds of a 45 second turn, signals fit inside the turn, and the retry block can shrink without touching a mark.
+`k-class-inquiry` (weeks 1 to 6) meets ELA `ek-shared-research` only from week 16. The library days teach the ask, find, share, reflect cycle themselves on day 3, so a child can do unit 1 without it.
 
-## Checked
+**Checked**
 
-The file on disk matches the "+" side of the packet.
+- Minutes: 5+3+3+7+4+3 = 25.
+- Exit: 30 think + 2 children x 15 = 30 + 2 turns x 45 = 90 + 90 for up to six retries x 15. Total 240 seconds = 4 minutes.
+- Alone part: 2 minutes with the group + 4 x 45 + 1 to file = 6 of 7 minutes.
+- Words by the course checker's own count: teacher page 375 of 375, at home 139 of 170.
+- The page agrees with the plan at docs/courses/library-and-research-skills-kindergarten/u01-1.md:70 and the record at courses/library-and-research-skills-kindergarten/u01-1/record.md:14.
+- A question fits the item key and a statement alone does not, so a sound answer is not marked wrong.
 
-Exit: 30 s think + 2 x 15 s third pair + 2 x 45 s turns + 90 s retries = 240 s = 4 min. Retries hold 6 children at 15 s.
-
-Day: 5+3+3+7+4+3 = 25. Warm-up tries: 4 x 30 s = 2 min of 5. On your own: 2 min group + 4 x 45 s + 1 min to file = 6 of 7. Teacher words by lesson.py: 375 of 375.
-
-Section line 70, the three day pages (d001:54, d002:48, d003:50) and record.md:14 agree: only the third pair is marked, it is heard before partner talk, retries are unmarked, unheard turns stay blank, eye-signaled children go to the next small group.
-
-| Exit | Taught or practised first | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| s01-X3 | courses/library-and-research-skills-kindergarten/u01-1/d003.md:28, 42, 46 | Card hidden (line 30), board and strips covered (line 46); puppet.md has no caption; student page has no question about the print |
+| s01-X3 | courses/library-and-research-skills-kindergarten/u01-1/d003.md:28 | The puppet and print are new and hidden until now. The puppet speaks only the prompt. The marked pair speaks before any partner talk. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:library-and-research-skills-kindergarten:3": {"courses/library-and-research-skills-kindergarten/u01-1/d003.md": "13cfd50f7474694c"}} -->

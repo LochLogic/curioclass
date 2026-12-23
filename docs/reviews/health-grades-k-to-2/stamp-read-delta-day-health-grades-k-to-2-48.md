@@ -2,36 +2,22 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:48
 RIPPLE: none
 
-The safe list now includes washing hands, which Theo's goal already used. All seven choices named in the key are read aloud on the day.
+The day teaches the safe list, models Theo's promise, lets pairs practice and then clears the cards before Luz. Hand washing is now on the spoken list, which matches Theo's own goal and the key.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/health-grades-k-to-2/u09-1/d048.md:35 | SOFT | The teacher says “the safe list”; the exit asks for “our class safe list”. | “Point along the class safe list.” |
-| courses/health-grades-k-to-2/u09-1/d048.md:35 | SOFT | Quiet rest is an eighth spoken line beside seven pictured choices. The key does accept it. | Join it to the screen break: “Take a screen break for time to rest. Quiet rest can help us feel ready.” |
+| courses/health-grades-k-to-2/u09-1/d048.md:57 | SOFT | Luz's question says “Pick a habit from our class safe list,” but the cards are cleared at line 55. A child who forgot the list has nothing to pick from. | Say whether the mixed picture symbols with the seven habits stay out. If so add “Point to the mixed habit pictures, no effects.” |
+| courses/health-grades-k-to-2/u09-1/d048.md:35 | SOFT | “Get enough sleep to pay attention” is close to the sample answer for 48b. A child can repeat it. | Change the spoken line to “Get enough sleep to feel rested.” |
 
-## Counts
+**Counts.** FIRM 0, SOFT 2.
 
-FIRM 0, SOFT 2.
+**For the layer above.** None.
 
-## For the layer above
+**For the lower layers.** None.
 
-None.
+**Checked.** Minutes 5+4+3+8+5+5 = 30. Partner block 1+4.5+1+1.5 = 8. Teacher words 449 of 450. Items s09-P48-1 to 5, X48a and X48b agree with key.md, record.md and scripts.md. Washing, sleep, water, rest and asking for help are taught at lines 33 to 37, before E48.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Warm-up 1 + 1.5 + 2.5 = 5. Exit 1 + 3 + 1 = 5. Day 5 + 4 + 3 + 8 + 5 + 5 = 30. Marking 30 slips x 1 minute = 30.
-
-| Exit touched | Taught | Not copyable (where looked) |
-|---|---|---|
-| X48a, X48b Luz | courses/health-grades-k-to-2/u09-1/d048.md:35; docs/courses/health-grades-k-to-2/u09-1.md:127 | Cards are removed (line 51) and Luz is a new scene. The list was practice and is put away; any of its habits earns credit |
-
-## Late leans
-
-None.
+**Late leans.** None. The goal helper and steps come on day 49 and E48 does not ask for them.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:health-grades-k-to-2:48": {"courses/health-grades-k-to-2/u09-1/d048.md": "c83b980be7421de4"}} -->

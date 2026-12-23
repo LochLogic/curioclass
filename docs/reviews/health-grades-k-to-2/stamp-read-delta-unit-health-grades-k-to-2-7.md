@@ -2,35 +2,21 @@ STATUS: PASS
 Line: delta unit:health-grades-k-to-2:7
 RIPPLE: none
 
-Items 4, 5 and 7 now carry the page questions. A grown-up first is still the only right answer for the parking lot.
+Items 5 and 7 now match the page a child sees. The parking lot scene leaves the decision open and Asha's plan has the same frame everywhere.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| None | | | |
+| (none) | | No finding. | |
 
-## Counts
+**Counts.** FIRM 0, SOFT 0.
 
-FIRM 0, SOFT 0.
+**For the layer above.** None.
 
-## For the layer above
+**For the lower layers.** None.
 
-None.
+**Checked.** Item 5 agrees in s07.md:60, d038.md:42, lot.md and items.csv. Item 7 agrees in s07.md:62, u07-1.md and items.csv. Day 37 minutes 2+6+5+12.5+4.5 = 30. Day 38 minutes 2+10+2+11+5 = 30. Hearings 10 on day 37, 8 on day 38, 12 in class routines = 30 children.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Day 38 is 2+10+2+11+5 = 30. The words match d038.md:40, :42 and :48, and items.csv.
-
-| Exit touched | Taught | Not copyable (where looked) |
-|---|---|---|
-| 4, 5, 7 | docs/courses/health-grades-k-to-2/u07-1.md:145, :163 and :126 | d038.md and its sheet |
-
-## Late leans
-
-None.
+**Late leans.** None. SEL grade 1 unit 9 uses the help words after this unit and is not needed here.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:health-grades-k-to-2:7": {"docs/courses/health-grades-k-to-2/s07.md": "283d80475faffa46"}} -->

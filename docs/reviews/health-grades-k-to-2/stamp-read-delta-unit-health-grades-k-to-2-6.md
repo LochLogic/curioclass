@@ -2,36 +2,21 @@ STATUS: PASS
 Line: delta unit:health-grades-k-to-2:6
 RIPPLE: none
 
-Items 4b, 5b and 6 and the day 29 goal line now match the page questions. The answers they look for did not change.
+The two changes fit the unit. 4b asks for a plan with a reason, and the wrong answer in 5b now comes from the announcement the children just heard.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/health-grades-k-to-2/s06.md:60 | SOFT | “First I'll tell ___” hands over the telling step. The helper, staying home and the reason are still the child's. | Same as in the section: “First I'll ___” if telling is to be scored. |
-| docs/courses/health-grades-k-to-2/s06.md:64 | SOFT | The plan asks “What would help them both stay well? Tell why.”; the page asks “What would help both friends stay well? ‘I'd ___ because ___.’” Same meaning. | Copy the page words. |
+| docs/courses/health-grades-k-to-2/s06.md:60 | SOFT | “To protect friends” gives part of the reason. The look-for still wants germs, but does not say that repeating the question is not enough. | Add “Protecting friends alone repeats the question.” |
 
-## Counts
+**Counts.** FIRM 0, SOFT 1.
 
-FIRM 0, SOFT 2.
+**For the layer above.** None.
 
-## For the layer above
+**For the lower layers.** None.
 
-None.
+**Checked.** Day 32 minutes 3+4+7+4+4+3 = 25, then 5 = 30. 4b agrees with u06-1.md:39 and items.csv. 5b wrong answer agrees with items.csv and wrongs.csv. The unit read whole with 6.1, day 32, morning.md and judge.md. Error H is taught on day 30.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Day 32 is 3+4+7+4+4+3+5 = 30 in the section plan. Item rows, wrongs.csv and the section agree on “Turn down the announcement”.
-
-| Exit touched | Taught | Not copyable (where looked) |
-|---|---|---|
-| 4b, 5b, 6 | docs/courses/health-grades-k-to-2/u06-1.md:87, :108 and :125 | morning.md, judge.md, drink.md |
-
-## Late leans
-
-None.
+**Late leans.** None. The late lean list for the course (`school_year.py pack`) prints nothing.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:health-grades-k-to-2:6": {"docs/courses/health-grades-k-to-2/s06.md": "65bafd711394d6b3"}} -->

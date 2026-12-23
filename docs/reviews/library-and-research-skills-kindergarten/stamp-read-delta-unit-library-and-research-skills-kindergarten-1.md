@@ -2,33 +2,30 @@ STATUS: PASS
 Line: delta unit:library-and-research-skills-kindergarten:1
 RIPPLE: none
 
-The unit now marks the first completed day 4 drawing on day 4 and notes any revision apart from it. The daily pages, the section plan and the record sheet say the same.
+The unit change keeps the day 4 drawing score apart from the later revision and matches the section, the days and the rows. The unit does not itself order marks after partner talk; that fault sits in the section and days 1 to 3.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No fault found in the change or what it touches. | None. |
+| none | | | |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-For the layer above: None.
+**For the layer above.** None.
 
-For the lower layers: None.
-
-## Checked
-
-- Day 4: 3 + 2 + 4 + 10 + 3 + 3 = 25 minutes.
-- Day 6: 3 + 10 + 9 + 3 = 25 minutes.
-- Record sheet holds the first drawing mark from day 4, with the revision kept separate.
-
-| Exit | Taught or practised before (file:line) | Not copyable: where I looked |
-|---|---|---|
-| s01-X1 | courses/library-and-research-skills-kindergarten/u01-1/d001.md:32 to 47 (Teach, Together, On your own) | Board strips are put by, cards hidden, only the pod picture is shown. No question is printed on it. Clear. |
-| s01-X2 | courses/library-and-research-skills-kindergarten/u01-1/d002.md:32 (Together), after day 1 Teach | Teacher key, warm-up aids and packets. Only the new picture is shown. Clear. |
-| s01-X3 | courses/library-and-research-skills-kindergarten/u01-1/d003.md:26 and 38 (Warm-up and Together) | Cycle pictures covered, puppets hold the new picture only. Clear. |
+**For the lower layers.** Section 1.1 and days 1 to 3 fail on marking after partner talk. See their reports.
 
 ## Late leans
 
-- `k-class-inquiry` on `ela:ek-shared-research` (week 16): (d) it stands as written. Day 3 teaches the four pictures itself, so a child can do the work without the later lesson.
+`k-class-inquiry` (weeks 1 to 6) meets ELA `ek-shared-research` only from week 16. The library days teach the ask, find, share, reflect cycle themselves on day 3, so a child can do unit 1 without it.
+
+**Checked**
+
+- Day 4 = 25. Day 5: 3+15+4+3 = 25. Day 6: 3+10+9+3 = 25.
+- Drawing score and revision rule agree with docs/courses/library-and-research-skills-kindergarten/u01-1.md, days 4 and 5, days.csv and the record sheet.
+
+| Exit | Taught | Not copyable |
+|---|---|---|
+| Unit assessment, days 4 and 5 | days 1 to 3, the question move | Answers given privately under each child's own cover |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:library-and-research-skills-kindergarten:1": {"docs/courses/library-and-research-skills-kindergarten/s01.md": "9f191244c71bd538"}} -->

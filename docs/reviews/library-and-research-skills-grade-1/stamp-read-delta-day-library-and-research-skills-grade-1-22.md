@@ -2,31 +2,32 @@ STATUS: PASS
 Line: delta day:library-and-research-skills-grade-1:22
 RIPPLE: none
 
-The return now checks each finding against the page and uses the feeding link as one example. That fits the wider day 21 key.
+The changed lines read clearly and the search, trios and exit fit their minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No fault found in the change or what it touches. | None. |
+| none | | | |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-For the layer above: None.
+**For the layer above.** None.
 
-For the lower layers: None.
-
-## Checked
-
-- Return: 2 x 45 seconds heard inside 5 minutes.
-- Day: 5 + 3 + 5 + 5 + 3 + 4 = 25 minutes.
-- The day 22 exit did not change.
-
-| Exit | Taught or practised before (file:line) | Not copyable: where I looked |
-|---|---|---|
-| s04-X21 | courses/library-and-research-skills-grade-1/u04-1/d021.md:33, 39 and 45 | Joey model and page steps hidden. The robin page is the evidence. Sketches face the teacher. Clear. |
+**For the lower layers.** None.
 
 ## Late leans
 
-None.
+Science `s1-parent-offspring` runs in weeks 24 to 26, later than day 22. The printed animal set supplies every fact needed, so a child can do the unit without it.
+
+**Checked**
+
+- Minutes: 5+3+5+5+3+4 = 25.
+- Exit: 120 for reading, two marks and the page turn + 2 x 60 partner rounds = 240 seconds; scan 15 x 4 = 60 a round.
+- Search: 60 + 120 + 120 = 300 seconds. Trios: 3 x 45 + 45 = 180.
+- Words by the course checker's own count: teacher page 374 of 375, at home 124 of 170.
+
+| Exit | Taught | Not copyable |
+|---|---|---|
+| Day 22 exit | courses/library-and-research-skills-grade-1/u04-1/d022.md:32 | Question and contents line are marked before the guide opens or partners show |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:library-and-research-skills-grade-1:22": {"courses/library-and-research-skills-grade-1/u04-1/d022.md": "19af10fc91b0caa8"}} -->
