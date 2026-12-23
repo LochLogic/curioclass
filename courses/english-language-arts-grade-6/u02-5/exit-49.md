@@ -16,13 +16,13 @@ Name: ____________________________    Date: ______________
 (2) A visitor compared it with a signed copy.
 (3) Both matched.
 
-**W.6.1a.** Write a claim with one organized reason.
+**W.6.1a.** Write a claim about checking a notice, with one clear reason.
 
 | Your answer |
 |---|
 | <br><br><br><br><br><br>&nbsp; |
 
-**W.6.1b.** Tell how a detail supports it.
+**W.6.1b.** Tell how a detail from the case supports your claim.
 
 | Your answer |
 |---|

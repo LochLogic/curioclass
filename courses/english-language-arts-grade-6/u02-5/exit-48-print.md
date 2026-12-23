@@ -16,6 +16,6 @@ A receipt records what was handed over. Its dated amount can be checked.
 
 **W.6.1.** Plan a formal council argument about posting from both sources.
 
-| Notes are enough. |
+| Notes are enough. Say what one source does not show, and end with what the council should do. |
 |---|
 | <br><br><br><br><br><br><br><br><br><br><br><br><br>&nbsp; |
