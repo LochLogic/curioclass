@@ -2,24 +2,28 @@ STATUS: PASS
 Line: delta unit:career-exploration-grades-6-to-8:4
 RIPPLE: none
 
-The repair, day minutes, short path minutes and several assessment questions changed. The arithmetic is right and the wording agrees across layers.
+The guide date, the carried models, the readiness repair, the wording of items 1 to 8, both P1 samples and the source rows changed. The arithmetic and keys hold and the unit agrees with its day rows. The change passes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Fix |
 |---|---|---|---|
-| docs/courses/career-exploration-grades-6-to-8/s04.md:96 | SOFT | "during the slowdown" points to a slowdown the prompt has not named. | Change "Demand for oil fell during the slowdown." to "Demand for oil fell during the 2020 slowdown." Make the same change on the June sheet and in items.csv. |
-| docs/courses/career-exploration-grades-6-to-8/s04.md:89 | SOFT | The two wrong answers for item 3 are not labeled by part, though the parts are scored separately. | Change "town” (A)." to "town” (3b, A)." and "US” (H)." to "US” (3b, H)." |
+| none | none | none | none |
 
-Counts: 0 FIRM, 2 SOFT.
+Counts: 0 FIRM, 0 SOFT.
 For the layer above: none
-For the lower layers: Day 49 prints the 2022 census counts 251 and 451 (courses/career-exploration-grades-6-to-8/u04-1/d049.md:100). The unit (s04.md:175) and section (u04-1.md:150) say to verify them in a browser first. Do that check or carry the condition to the day page.
+For the lower layers: none
 Checked:
-- Repair: 3 + 3 + 4 = 10 in unit, section and day 49.
-- Regular days, each 45: day 49, 7+8+7+10+5+4+4. Day 50, 4+6+5+16+6+8 in the section and 4+6+22+8+5 in the unit. Day 57, 3+4+12+16+5+5. Day 58, 5+15+10+5+10.
-- Shorter days, each 45: day 48, 3+13+8+13+5+3. Day 50, 2+10+6+22+5, with 22 = 5+10+4+3. Day 51, 3+13+6+9+10+4. Day 53, 4+5+20+5+6+5.
-- Item 1: October 16 to November 15 is 30 days, 12 radishes. Item 2: $18, $24, 30 kWh, $6. Carrots: 140 days, 14 plants, 21 days. August: $54, 60 kWh, $10.80. Hires: 766,000.
-- Items 1 to 8 compared in unit plan, section plan, items.csv, student sheets, day 57 and the key.
-- Not checked: live source pages. Federal and other outside figures were compared between files only.
-Fixed and re-checked: none
+- Item 1: two rows of six is 12. October 16 plus 30 days is November 15. Radishes fit the 6 inch rows and 1 inch gaps, and beets fail on time and space. The prompt asks for crop, date, count, time and spacing.
+- Item 2: 150 at $0.12 is $18, 120 at $0.20 is $24, 25% of 120 is 30 kWh, and 30 at $0.20 is $6.
+- Items 3, 7 and 8: each part asks for what its look-fors score, and the split labels match items.csv.
+- Items 4, 5 and 6: the prompts give the needed counts, dates and the hands-on task, and the keys follow.
+- P1 planting: January 8 to May 28, 2026 is 140 days, above the 120 day upper limit. Five and nine plants make 14. The weak sample, May 7 to May 28, is 21 days.
+- P1 utilities: 300 at $0.18 is $54, 20% is 60 kWh, and that saves $10.80. This matches keys.md.
+- Repair: 61 less 52 is 9 kWh, and 3 + 3 + 4 = 10 minutes. The May and June readiness figures stay reserved.
+- Day 54 hires: 4,819,000 less 4,053,000 is 766,000, as in keys.md.
+- Day 56: 5 + 10 + 8 + 15 + 7 = 45. Day 57: 3 + 4 + 12 + 16 + 5 + 5 = 45. Day 58: 5 + 15 + 10 + 5 + 10 = 45.
+- No "2025 Florida guide" wording is left in the course's unit 4 plans or pages. The outside sources were not opened.
+
+Fixed and re-checked: none. Gate and unitplan.py check: not run (the read rules bar the gate).
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:career-exploration-grades-6-to-8:4": {"docs/courses/career-exploration-grades-6-to-8/s04.md": "14c32c7fbd0ae9cb"}} -->
+<!-- read-hashes {"unit:career-exploration-grades-6-to-8:4": {"docs/courses/career-exploration-grades-6-to-8/s04.md": "6bd9fb70a1e2d7e1"}} -->

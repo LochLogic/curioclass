@@ -2,24 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:84
 RIPPLE: none
 
-The day hears the last ten on all four turns and opens feedback only after all four, as the opener and record now say.
+The echo turn is clean: the teacher names the real weather, covers the strip, asks, then uncovers for the reason.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | No finding. | - |
+| courses/english-language-development-grades-k-to-2/u03-1/d084.md:28 | SOFT | The page gives We before Wf but does not say what the plans say, that the named day is one the child has not pointed to. | Add "Choose a day the child has not just pointed to." |
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 1 SOFT.
 
-**For the layer above:** None.
+For the layer above: none.
 
-**For the lower layers:** None.
+For the lower layers: none.
 
-**Checked:** Visit arithmetic: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten children = 20 minutes. d084.md:28 and :30, u03-1/record.md and u03-1/opener.md:47 agree. s03.md:68 and :69 hold both keys, and wrongs 234 and 235 match them (L and E).
+Checked:
 
-| Exit | Taught | Not copyable |
-|---|---|---|
-| s03-We | d067.md:30, :34 and :42 say one part and hand it straight back | This is an echo turn by design. The scored part is giving back the right day's weather in words, and the strip carries dates only. |
-| s03-Wf | d068.md:30 to :46 join a choice to a reason with because; coat and shade choices at :38 | Frames are down, the strip has pictures and dates, and the adult gives no choice or reason. The rehearsed coat and shade choices are not asked for. |
+| Check | Result |
+|---|---|
+| Taught before asked | Echo d072:30, reason d068:30, labels d080:30. |
+| Not copyable | The strip is covered for the echo and feedback opens only after all four oral turns (d084:28 and 30). |
+| Minutes and numbers | 2+20+6+2=30. 10 x 120 s = 20. Scribing 6 x 45 s = 4.5 in 6. |
+| Teacher words | 493 of 500 |
+
+Late leans: See section.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:84": {"courses/english-language-development-grades-k-to-2/u03-1/d084.md": "9421e1ed690b3baf"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:84": {"courses/english-language-development-grades-k-to-2/u03-1/d084.md": "bd4e4f8fbcabc280"}} -->

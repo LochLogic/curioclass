@@ -2,23 +2,26 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:96
 RIPPLE: none
 
-The last pull is now told as "little by little", so the child must turn a heard description into slowly.
+The speed of the last pull has to be worked out from "little by little".
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| d096.md:42 and :60, u04-1.md:55 | SOFT | "Little by little" is not used before the exit. A newcomer can still reach the answer because the line sets it against "quickly". | In a later pass, mime "little by little" once with the box in Partners, away from the sled. |
+No findings.
 
-**Counts:** FIRM 0, SOFT 1.
+Counts: 0 FIRM, 0 SOFT.
 
-**For the layer above:** None.
+For the layer above: none.
 
-**For the lower layers:** None.
+For the lower layers: none.
 
-**Checked:** scene96.md drawing: the same sled at the left and then the right in both rows, with no speed marks, so the picture does not hand over the answer. Minutes: 6 voices at 45 seconds plus 90 seconds is 6. The plan, home part and data agree (wrong 333, error O).
+Checked:
 
-| Exit | Taught | Not copyable |
-|---|---|---|
-| s04-X96 | d096.md:30 sorts slow and fast by ear; :34 "We pulled the box slowly" | The line says "quickly" for the first pull only. "Slowly" is not spoken at the exit; hands stay still. |
+| Check | Result |
+|---|---|
+| Taught before asked | Slow as moving little by little and fast as quickly: d095:30; d096:30. |
+| Not copyable | The word "slowly" is not in the reading; cards are cleared. |
+| Minutes and numbers | 5+6+8+5+6=30. Exit 4.5+1.5=6. |
+| Teacher words | 434 of 450 |
+
+Late leans: None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:96": {"courses/english-language-development-grades-k-to-2/u04-1/d096.md": "aae5ffe15752973c"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:96": {"courses/english-language-development-grades-k-to-2/u04-1/d096.md": "0f6dd866fe46d050"}} -->

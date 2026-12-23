@@ -2,23 +2,26 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:99
 RIPPLE: none
 
-The heard lines now give only silence and a bell. The child must read the two pushes and say why the bell rang.
+The bell gives the result by ear and the pictures give the push.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| none | - | No finding. | - |
+No findings.
 
-**Counts:** FIRM 0, SOFT 0.
+Counts: 0 FIRM, 0 SOFT.
 
-**For the layer above:** None.
+For the layer above: none.
 
-**For the lower layers:** None.
+For the lower layers: none.
 
-**Checked:** scene99.md drawing: first a hand with one short arrow and a ball that stops before the bell, then a hand with three arrows and a ball touching it. Minutes: 6 voices at 45 seconds plus 90 seconds is 6. u04-1.md:61 and :281, home part and data agree (wrong 336, error C).
+Checked:
 
-| Exit | Taught | Not copyable |
-|---|---|---|
-| s04-X99 | d098.md:26 to :34 link a harder push to a farther stop; d099.md:26 and :30 trace back from the stop to the hand | No push is described aloud. The arrows are the evidence to read, and the reason still has to be put into words. |
+| Check | Result |
+|---|---|
+| Taught before asked | d098:30, d099:30, practised at 34. |
+| Not copyable | The reading does not name either push (d099:42). |
+| Minutes and numbers | 5+6+8+5+6=30. Exit 4.5+1.5=6. |
+| Teacher words | 425 of 450 |
+
+Late leans: None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:english-language-development-grades-k-to-2:99": {"courses/english-language-development-grades-k-to-2/u04-1/d099.md": "db8ab52e5c30c325"}} -->
+<!-- read-hashes {"day:english-language-development-grades-k-to-2:99": {"courses/english-language-development-grades-k-to-2/u04-1/d099.md": "fdcdd917f224c009"}} -->

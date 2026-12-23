@@ -24,7 +24,7 @@ Use the child’s own earlier response. Credit other sound answers and equivalen
 
 **47b** Show why Jo needs help now. Count a reason already given in the message. Shown. Jo's hand hurts and needs attention now. Not yet seen. Jo can just keep playing.
 
-**48a** Give Luz a specific safe-list action. A drawing or equivalent promise works. Shown. I'll go to bed in time to sleep. Not yet seen. I'll be great.
+**48a** Give Luz a specific safe-list action. A drawing or equivalent promise works. The list is sleep, water, hand washing, time outside, a screen break, a kind act or asking for help. Quiet rest counts too. Shown. I'll go to bed in time to sleep. Not yet seen. I'll be great.
 
 **48b** Link the proposed habit to a benefit at school. Accept a clarifying action here. Repeating the scene is not enough. Shown. I can pay attention after enough sleep. Not yet seen. Because the bell is shiny.
 
@@ -34,13 +34,13 @@ Use the child’s own earlier response. Credit other sound answers and equivalen
 
 **49c** Relate a benefit to either of the child's actions independently of order. Shown. Drinking helps when I'm thirsty. Not yet seen. Because the cup is red.
 
-**1a** Identify a specific safe-list action. Accept any of the seven categories equally. Shown. I'll put my screen away before bed. Not yet seen. I'll be healthy.
+**1a** Identify a specific safe-list action. Accept any of the seven categories equally. The list is sleep, water, hand washing, time outside, a screen break, a kind act or asking for help. Quiet rest counts too. Shown. I'll put my screen away before bed. Not yet seen. I'll be healthy.
 
 **1b** Link a relevant benefit to the actual goal. Shown. That gives me time to rest. Not yet seen. The screen has a blue edge.
 
 **2a** Name a person available for this goal. A role is enough. Shown. My aunt who is with me. Not yet seen. A person I can't reach.
 
-**2b** Describe a possible contribution for the chosen role. Do not charge an earlier access error twice. Shown. She can remind me when to put the screen away. Not yet seen. She can remind me in person only from a place I cannot reach.
+**2b** Describe a possible contribution for the chosen role. Do not charge an earlier access error twice. Shown. She can remind me when to put the screen away. Not yet seen. My aunt will count the chairs.
 
 **3a** Track number and order separately. Accept two or three useful actions in any workable sequence. Shown. First I put the screen away, then I choose a quiet activity. Not yet seen. I hang up my finished drawing before I make it.
 
@@ -50,9 +50,9 @@ Use the child’s own earlier response. Credit other sound answers and equivalen
 
 **4b** Get adult help for the hurt friend. No treatment detail required. Shown. I tell the park leader my friend fell and needs help. Not yet seen. Get up and keep going.
 
-**5a** Accept a safe rule addressing room or orderly turns. Read both rules together in either order. Repeating the squeezing or rushing from the scene is not enough. Shown. Leave room between players. Not yet seen. Stand closer.
+**5a** Accept a safe rule that stops the squeezing, such as leaving room or going one at a time. Read both rules together in either order. Repeating the squeezing from the scene is not enough. Shown. Leave room between players. Not yet seen. Stand closer.
 
-**5b** Across both rules credit space and safe turns separately. 5b needs a second rule that differs from 5a. Accept walking or going one at a time. Repeating the rushing from the scene is not enough. Shown. Go one at a time. Not yet seen. Everybody squeeze in at once.
+**5b** Accept a safe rule that stops the rushing, such as walking, waiting or going one at a time. It must differ from 5a. Mark the two rules separately. Repeating the rushing from the scene is not enough. Shown. Go one at a time. Not yet seen. Everybody squeeze in at once.
 
 **5c** Offer drinking water at this break. Shown. Water now. Not yet seen. Wait to drink until the park closes.
 

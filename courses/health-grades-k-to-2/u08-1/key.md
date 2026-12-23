@@ -28,11 +28,11 @@ Adult only. Credit equivalent marks, signs and dictation in any language. One fi
 
 **1** Connect safe water to protection from sickness from harmful germs. A group effect covers Lian. An effect told for Lian alone counts unless the child rules others out. For “So they know it’s safe” ask “Safe from what?” Shown. They are less likely to get sick from germs in the water. Not yet seen. Only Lian gets protection.
 
-**2** Show less smoke reaching everyone as they breathe. Shown. They all breathe less smoke. Not yet seen. Both rooms are just as smoky.
+**2** Show less smoke reaching everyone, as they breathe or in their eyes. Shown. They all breathe less smoke. Not yet seen. Both rooms are just as smoky.
 
 **3** Show how keeping cars out protects players from being hit. Shown. Cars cannot hit them as they play on the closed block. Not yet seen. Cars driving among players keep them safe.
 
-**4a** Identify less sleep or staying up late despite the usual wake time. Shown. Tess had less time to sleep. Not yet seen. The lantern looks pretty.
+**4a** Identify less sleep or staying up late despite the usual wake time. For “She made a lantern” ask “What did that change?” Shown. Tess had less time to sleep. Not yet seen. The lantern looks pretty.
 
 **4b** Credit a plausible next-morning effect of the identified influence. Accept an implied short night. Do not rescore 4a. Shown. Tess might feel sleepy. Not yet seen. Tess has a lantern.
 
