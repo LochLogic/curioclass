@@ -28,6 +28,6 @@ ______________________________________________________________________
 | <br><br>&nbsp; | <br><br>&nbsp; | |
 | <br><br>&nbsp; | <br><br>&nbsp; | |
 
-**16.** Which backing was counted, and which is only a reason? In the last column write **C** for counted, or **R** for a reason only.
+**16.** Which backing was counted, and which is only a reason? In the last column write **C** for counted, or **R** for a reason only. If you wrote *nothing*, leave that box blank.
 
 **17.** Your dated writing is already in your folder. There is nothing new to write here.
