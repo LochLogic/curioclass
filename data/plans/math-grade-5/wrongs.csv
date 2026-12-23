@@ -76,3 +76,5 @@ s01-E8b,Five more,,,H,"Reads ""times as large"" as ""more""."
 s01-P1-1,"B, because it is taller.",,,,"Compares height, not cubes. Move the cubes of B back into A. No letter fits."
 s01-P7-1,9 + 11 × 4 = 53,9+11*4,53,F,The sum has no grouping.
 s01-P10-1,5 + 15 × 6 = 95,5+15*6,95,F,The sum has no grouping.
+s01-P12-1,33 cubic units,,,B,Leaves out the empty place.
+s01-P11-1,"B, because it is longer.",,,,"Compares length, not cubes. Count the cubes in each layer. No letter fits."
