@@ -44,3 +44,50 @@ s01-P6-4,"The rice bag, because it has a dent.",,,,Uses shape to answer a questi
 s01-P6-5,"The still cart, because it moved.",,,,Uses motion to answer a question about shape. No unit 1 letter.
 s01-P6-6,The cart did not change shape at all.,,,K,Takes “no change seen” to mean “no change.”
 s01-X6,The rubber block did not change shape at all.,,,K,Takes “no change seen” to mean “no change.”
+s01-P7-1,It means that the carts did not change shape.,,,K,Takes “no change seen” to mean “no change.”
+s01-P7-2,"Yes, because 2 is more than 1.",,,,Compares the numbers and leaves out the units. No unit 1 letter.
+s01-P7-3,"Points at 0, 2 and 2.",,,,Reads a surface that sprang back as one that stayed pressed in. No unit 1 letter.
+s01-P7-4,"The side stays on the line in all three pictures, because a block is hard.",,,K,Trusts how hard the block looks over the record.
+s01-P7-5,"Desk: it cannot change shape, so it fits in no box.",,,K,Takes “no change seen” to mean “no change.”
+s01-P7-6,"Only the bottle has a dashed line, because the path is hard.",,,K,Leaves out a change that nobody saw.
+s01-P7-7,It shows that the path changed by 2 micrometers.,,,,Uses a record of one thing as a measurement of another. No unit 1 letter.
+s01-P7-8,20 micrometers is 20 millimeters: yes.,,,,Leaves out the change of unit. No unit 1 letter.
+s01-X7,Steel is too hard to change shape.,,,K,Trusts the eye over the finer record.
+s01-X7,"(b) Yes, because 4 is less than 6.",,,,Takes part of the way back to be all the way back. No unit 1 letter.
+s01-P8-1,"No, because steel does not change shape.",,,K,Trusts how hard steel looks over the record.
+s01-P8-2,0.7 newton,,,,Adds the sizes and leaves out the directions. No unit 1 letter.
+s01-P8-2,-0.3 newton,,,,Gives the bigger push the minus sign. No unit 1 letter.
+s01-P8-3,Time: 1.8,,,,Leaves out the unit. No unit 1 letter.
+s01-P8-4,"Change: the pull, and add a bag each time.",,,D,"Changes two things, so nobody can tell which one mattered."
+s01-P8-5,Repeats make the stopwatch exact.,,,,Repeats show the spread. They do not change the tool. No unit 1 letter.
+s01-P8-6,It looks good.,,,,Names no line that was checked. No unit 1 letter.
+s01-X8,(a) Change the pull and the load.,,,D,Changes two things at once.
+s01-X8,(a) Measure how well it moves.,,,,Names no measure and no unit. No unit 1 letter.
+s01-P9-1,Then pull the empty skateboard with 2 newtons.,,,,"Now the test changes the pull, but the question is about mass. No unit 1 letter."
+s01-P9-2,Circles the second run in every row.,,,,Takes the middle column to be the middle time. No unit 1 letter.
+s01-P9-3,"0.20, 0.40, 0.60, 0.40, 0.30",,,,Copies the speed at the end and leaves out the start. No unit 1 letter.
+s01-P9-4,"With no net force, the cart stops.",,,B,Takes balanced forces to mean no motion.
+s01-P9-4,"With more mass, the speed changes more.",,,C,Reverses what mass does.
+s01-P9-5,"Keep the same: nothing, pull harder for the heavy cart.",,,D,Changes the pull with the mass.
+s01-X9,(a) In test 1 it stops.,,,B,Takes balanced forces to mean no motion.
+s01-X9,(b) The heavier disk speeds up more.,,,C,Reverses what mass does.
+s01-P10-1,"The cart is still at the 0 second mark, because the pushes are equal.",,,B,Takes balanced forces to mean no motion.
+s01-P10-2,Loaded.,,,A,Takes the heavier cart to push harder.
+s01-P10-3,"1.00 and 0, because only one of us pulled.",,,A,Expects one side to have no force.
+s01-P10-4,"Bump 2: the loaded cart, because it was hit.",,,,"Uses who was hit, and not how much the motion changed. No unit 1 letter."
+s01-P10-5,"0, +1, +2, +1, 0",,,A,Gives the heavier cart a smaller force.
+s01-P10-6,"The arrow on the lighter cart is longer, because it changed more.",,,A,Uses the change in motion as the size of the force.
+s01-P10-7,The second cart pushed harder.,,,A,Uses the change in motion as the size of the force.
+s01-P10-7,"The second cart should change more, because it is heavier.",,,C,Reverses what mass does.
+s01-X10,The full bin pushes harder.,,,A,Uses the change in motion as the size of the force.
+s01-X10,(a) Both arrows are on the empty bin.,,,J,Puts the pair on one object.
+s01-P11-1,"I made the arrow on the bottle longer, because it got the dent.",,,A,Takes damage as a sign of the bigger push.
+s01-P11-2,The skin knows that the handle is soft.,,,I,Gives the brain’s work to the skin.
+s01-P11-3,2: The receptors decide what the thing is.,,,I,Gives the brain’s work to the receptors.
+s01-P11-4,Both say that memories can last for years.,,,,Only text B says this. No unit 1 letter.
+s01-P11-5,The hand remembers how soft the handle was.,,,I,Gives the brain’s work to the skin.
+s01-P11-6,"Both arrows are on the first cart, so they cancel.",,,J,Puts the pair on one object.
+s01-P11-6,The heavier cart has the longer arrow.,,,A,Takes the heavier cart to push harder.
+s01-X11,"(a) The gate pushes harder, because it is heavy.",,,A,Takes the heavier object to push harder.
+s01-X11,(a) Both arrows are on the crate.,,,J,Puts the pair on one object.
+s01-X11,(b) The skin knows that it is rough.,,,I,Gives the brain’s work to the skin.
