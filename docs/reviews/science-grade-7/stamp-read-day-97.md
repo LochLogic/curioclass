@@ -1,21 +1,14 @@
 STATUS: PASS
 Line: days science-grade-7 97-97
 
-Read at commit 1bfdf6827, diff from cdc5f1e86. 0 FIRM, 0 SOFT.
+Read at commit 1d3f359aa: the change since ce5ed75eb, the parts of the page around it, the unit 5 family note, and the family note row in materials.csv. This is a read of the change, not a new read of the whole day. 0 FIRM, 0 SOFT.
 
-- **Day 97: PASS.**
+- The note is copied (Before class), printed (header) and sent home (Exit ticket: "The family note goes home today."). The three agree.
+- materials.csv lists day 97 for the family note.
+- The note exists at courses/science-grade-7/u05-1/family.md. The English and the Spanish say the same thing. Nothing in it gives away X97, and nothing comes back to school.
+- One more sheet to copy fits in the 8 minutes of preparation. The sentence adds no class time that matters.
+- Printed again: two student sides, and the slip fits (pv97r/). kit21: 0 failures.
 
-## What was checked
+Substitute: yes. "The family note goes home today."
 
-| Change | Judgment |
-| --- | --- |
-| Before class: `List the names from the "not yet" slips (error D)` | Right. Day 96 says, "Not yet" sends the energy round with the atoms (error D). Unit 4's error D is "Energy cycles through an ecosystem." The handback row for X96 names D too. Unit 5 has a different error D, but the words "day 96 slip" just before it show which list is meant. |
-| Warm-up: `Hand back the day 96 exit tickets.` | Right. Before class folds each slip with its one written line, and the Warm-up is where it returns. |
-
-The student page did not change. Page and slip were printed again and fit: two sides, one half slip. kit21: 0 failures.
-
-## Browser checks
-
-None.
-
-<!-- read-hashes {"day:science-grade-7:97": {"courses/science-grade-7/u05-1/d097.md": "c13e0e0c8d22a591"}} -->
+<!-- read-hashes {"day:science-grade-7:97": {"courses/science-grade-7/u05-1/d097.md": "a517ec0556ad83c1"}} -->

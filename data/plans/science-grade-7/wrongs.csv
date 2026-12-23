@@ -1007,3 +1007,48 @@ s06-P138-5,Yes for all three causes.,,,B,A possible cause taken as a measured on
 s06-P138-4,Three solid arrows.,,,B,A possible cause taken as a measured one.
 s06-P134-10,The lamp cup lost water and the other cup lost none.,,,,Misses that the cooler water evaporates too. No unit 6 letter.
 s06-P134-9,"The cups leave out nothing, because water is water.",,,B,A small model taken as proof about the whole system.
+s06-P139-1,"Nothing, because groundwater never runs out.",,,H,Groundwater taken as a supply without limit.
+s06-P139-2,"11 percent, from 8 divided by 72.",,,,Divides by the new count. No unit 6 letter.
+s06-P139-3,"Starting value 401, a rise of 31 percent.",,,,"Uses the new value, and reads the difference as a percent. No unit 6 letter."
+s06-P139-4,"Down 13 percent, from 190 divided by 1,450.",,,,Divides by the new value. No unit 6 letter.
+s06-P139-5,"Methane: up 116, then up 61.",,,,Writes the difference and not the percent. No unit 6 letter.
+s06-P139-6,"Water per person last, because it went down.",,,,Orders by direction and not by size. No unit 6 letter.
+s06-P139-7,"Nothing is missing, because all three went up.",,,B,Records that rise together taken as proof of a cause.
+s06-P139-8,"Methane rose more, because 116 is bigger than 24.",,,,Compares numbers with different units. No unit 6 letter.
+s06-X139,"20 percent, from 10 divided by 50.",,,,Divides by the new value. No unit 6 letter.
+s06-X139,"10 percent, because 50 minus 40 is 10.",,,,Reads the difference as a percent. No unit 6 letter.
+s06-P140-1,"Down 25 percent, with a circle around 160.",,,,Divides by the new value. No unit 6 letter.
+s06-P140-2,Cold moves from the air into the pack.,,,,Cold taken for a thing that moves. No unit 6 letter.
+s06-P140-3,A new arrow that starts at the Sun.,,,,Follows the sunlight and not the infrared energy. No unit 6 letter.
+s06-P140-4,"Nitrogen and oxygen, because there is the most of them.",,,,Goes by the amount and not by what the gas absorbs. No unit 6 letter.
+s06-P140-5,"Air 2: 2 packets to space, with the 4 that passed straight through left out.",,,,Leaves out the energy that was not absorbed. No unit 6 letter.
+s06-P140-6,"More leaves for space, because there is more gas to carry it.",,,,Reads the table the wrong way around. No unit 6 letter.
+s06-P140-7,More arrows from the Sun in picture B.,,,C,Puts the warming down to more sunlight.
+s06-P140-8,Because there is too little nitrogen.,,,,Goes by the amount and not by what the gas absorbs. No unit 6 letter.
+s06-P140-9,"An arrow to the sea, because all water shrinks when it gets warmer.",,,,"The sea has gone up, as the day 136 record shows. No unit 6 letter."
+s06-X140,"It warms, because the Sun gets brighter.",,,C,Puts the change in the energy that comes in.
+s06-X140,"It warms, because gas Q lets more sunlight in.",,,,Changes the sunlight and not the energy that leaves the ground. No unit 6 letter.
+s06-X140,"It stays the same, because the energy passes through.",,,,Uses the description of gas R. No unit 6 letter.
+s06-P141-1,It turns into sunlight.,,,,Mixes up the energy that comes in and the energy that leaves. No unit 6 letter.
+s06-P141-2,"Yes, because it was a record summer.",,,A,One event taken as a trend.
+s06-P141-3,M for all six.,,,B,Two things that change together taken as a mechanism.
+s06-P141-4,"The Sun has high points, so it caused the warming.",,,C,Reads a short swing as a lasting rise.
+s06-P141-5,Carbon dioxide went up and then the temperature went up.,,,B,Repeats the match and gives no mechanism.
+s06-P141-5,More sunlight gets in through the carbon dioxide.,,,,Changes the sunlight and not the energy that leaves. No unit 6 letter.
+s06-P141-6,A steeper curve.,,,B,"Looks for a better match, and not for a mechanism or another cause."
+s06-P141-7,“Is the Sun hot?”,,,,No record over time could answer it. No unit 6 letter.
+s06-P141-7,“Was there a big eruption in 1991?”,,,A,Asks about one event.
+s06-P141-8,One day of measuring the Sun.,,,A,One day cannot show a trend.
+s06-X141,"No record is needed. Both rose together, so the plant did it.",,,B,A match taken as proof.
+s06-X141,The hot summer of 1998 shows it.,,,A,One event taken as a trend.
+s06-X141,How much warm water the plant poured out.,,,,Tests the plant and not a natural cause. No unit 6 letter.
+s06-P142-1,"Nothing more, because both went up.",,,B,A match taken as proof.
+s06-P142-2,"The very warm year, because it is the highest.",,,A,One year taken as a trend.
+s06-P142-3,About 100 years.,,,,Leaves out that the scale counts thousands of years. No unit 6 letter.
+s06-P142-4,It is about the same as the old peaks.,,,,Does not compare the line with the scale. No unit 6 letter.
+s06-P142-5,"Past 70, recent 110.",,,,Compares the amounts and not the rates. No unit 6 letter.
+s06-P142-6,Temperatures are rising because carbon dioxide and temperature both went up.,,,B,A match with no mechanism.
+s06-P142-6,The Sun got brighter.,,,C,Does not fit the record of the Sun.
+s06-P142-7,"The student is right, because it always goes up and down.",,,,Leaves out how fast the change is. No unit 6 letter.
+s06-P142-8,How cold Antarctica was in the past.,,,,The graph does show this. No unit 6 letter.
+s06-X142,"The past warming was faster, because 4 is more than 1.",,,,Compares the amounts and not the rates. No unit 6 letter.
