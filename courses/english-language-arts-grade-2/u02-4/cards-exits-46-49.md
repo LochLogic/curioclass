@@ -24,7 +24,7 @@ Each writes the first answer on the ticket. Read later prompts aloud only. Every
 - **s02-X47bv2.** Use the same source. Ask "Which feature shows that trace is a key word?"
 - **s02-X47cv2.** Use the same source. Ask "Which feature tells what the right-hand picture shows?"
 
-Display article A, page 1. Number subheading, bold print and caption 1 to 3. After each ask every child shows the feature number and points to the exact spot. Scan every choice before resetting. Mark E for a wrong route.
+Display article A, page 1. Number caption, subheading and bold print 1 to 3. After each ask every child shows the feature number and points to the exact spot. Scan every choice before resetting. Mark E for a wrong route.
 
 **s02-XF47.** Dictate twice: "Look at the hind legs." Repeat "hind." Say: "Build the word with your letter cards." Everyone reveals at once. Check each row.
 
