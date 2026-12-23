@@ -1,5 +1,5 @@
 ---
-piece: teacher
+piece: opener
 audience: teacher
 course: social-studies-grade-5
 unit: 3.2
