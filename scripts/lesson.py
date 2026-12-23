@@ -1122,6 +1122,8 @@ table { border-collapse: collapse; width: 100%; margin: .4em 0; } th, td { borde
 .sketch.work { height: 0.8in; } .sketch.small { height: 0.5in; } .sketch.tall { height: 1.5in; } .slip .sketch { height: 1.0in; } .slip .sketch.tall { height: 1.1in; } .slip.half .sketch.tall { height: 1.0in; } .slip .fig svg { max-height: 1.2in; }
 .foot { font-size: 9pt; margin-top: 1em; border-top: 1px solid #000; padding-top: .3em; }
 .blank.fblank { width: .8in; height: 1.6em; }   /* a line holding one stands about 2em: room for a stacked fraction */
+.student hr.write { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }   /* an answer line: room to write above it */
+.student hr.write.early { margin-top: .5in; } .student hr.write.middle { margin-top: .375in; }
 """
 
 
@@ -1264,6 +1266,40 @@ def typed_lines(text):
     skip = [m.span() for m in LEFT_ALONE.finditer(text)]
     skip += [m.span() for m in re.finditer(r'^[\s>*+-]*_{3,}[ \t]*$', text, re.M)]
     return re.sub(r'_{2,}', lambda m: m[0] if any(x <= m.start() < y for x, y in skip) else run(m), text)
+
+
+class WriteLines(markdown.extensions.Extension):
+    """On a student sheet a line of only underscores (four or more) is an answer line, <hr class="write">, which the
+    print style gives room to write. "---", "***", "___" and a typed <hr> stay thin dividers between cards and
+    questions. Markdown made one tag of them all, so answer lines printed about a sixth of an inch apart on 900 sheets
+    (L242, 2026-12-22)."""
+    def __init__(self, course):
+        super().__init__()
+        g = grade(course) or 0   # K to 2 half an inch, grades 3 to 5 three eighths, then .32
+        self.cls = 'write' + (' early' if young(course) else ' middle' if 3 <= g <= 5 else '')
+
+    def extendMarkdown(self, md):
+        cls = self.cls
+
+        class Rule(markdown.blockprocessors.HRProcessor):
+            def run(self, parent, blocks):
+                had, typed = set(parent.iter('hr')), self.match[0].count('_')
+                super().run(parent, blocks)
+                new = [x for x in parent.iter('hr') if x not in had]
+                if typed >= 4 and new:   # lines before this one in the block are parsed first, so it is the last
+                    new[-1].set('class', cls)
+        md.parser.blockprocessors.register(Rule(md.parser), 'hr', 50)
+
+
+def many_lines(body, course):
+    """The style of a long answer sheet from grade 3 up, so it keeps to two sides: ten answer lines or more print .32 in
+    apart and sixteen or more .28 (college rule), with less space round its headings, paragraphs and foot."""
+    n = body.count('<hr class="write')
+    if n < 10 or young(course):
+        return ''
+    return ('<style>.student hr.write, .student hr.write.middle { margin-top: %sin; } .student { line-height: %s; } '
+            '.student h2 { margin-top: .6em; } .student p { margin: .3em 0; } .student .foot { margin-top: .4em; }</style>'
+            % (('.28', '1.34') if n >= 16 else ('.32', '1.45')))
 
 
 BOX = {'{sketch}': 'sketch', '{work}': 'sketch work', '{small}': 'sketch small', '{tall}': 'sketch tall'}
@@ -3443,7 +3479,7 @@ def build_piece(p, items, wrongs, errors):
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
-    mdh = lambda t: keep_drawings(typed_lines(boxes(t)), lambda x: markdown.markdown(x, extensions=['tables']))
+    mdh = lambda t, *more: keep_drawings(typed_lines(boxes(t)), lambda x: markdown.markdown(x, extensions=['tables', *more]))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind in ('opener', 'family', 'story', 'blank'):
@@ -3462,8 +3498,9 @@ def build_piece(p, items, wrongs, errors):
     if kind == 'blank':   # a student sheet printed as written (its markup may lay out boxes), with the foot line
         # grades 9 to 12 read source sheets at 11 point, images held to a third of a page (fixer, social studies probe, 2026-11-15)
         hs = '<style>body.student { font-size: 11pt; line-height: 1.35; } body.student img { max-height: 2.5in; max-width: 100%; }</style>'             if (grade(course) or 0) >= 9 else ''
+        sheet = mdh(body, WriteLines(course))
         put(out / (name + '-student.html'), page(title, '%s<h1>%s</h1>%s%s' % (
-            hs, html.escape(title), mdh(body), unit_foot(h, course, name)), 'student'))
+            many_lines(sheet, course) + hs, html.escape(title), sheet, unit_foot(h, course, name)), 'student'))
         return out
     if kind == 'sheet':   # a page for the teacher: the preset's link, then the piece's own notes
         g = preset(h)
