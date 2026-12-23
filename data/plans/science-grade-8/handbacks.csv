@@ -83,7 +83,7 @@ from_day,to_day,what,where,minutes,error,note
 42,43,s02-X42 small group,Warm-up,4,F,"Students write a new path from a ringing bell to the brain, and draw a line where the shaking ends."
 43,44,s02-P1,Warm-up,5,,Comments on two parts: a check mark or a star. Students mend the page from the source cards. It is scored after class on day 51.
 43,44,s02-X43,Warm-up,2,,"Not graded. Checked in class. A right answer is read aloud, and students mend their own."
-43,44,s02-X43 put a star,On your own,5,G,They read card B again and write what stored a smell.
+43,44,s02-X43 put a circle,On your own,5,G,They read card B again and write what stored a smell.
 43,44,s02-X43 matched the wrong input,On your own,5,E,"They match four inputs with four receptors, in the same small group."
 44,45,s02-X44,Warm-up,3,,"Not graded. Three piles. A right answer is read aloud, and students mend their own."
 45,46,s02-E1a,On your own,11,,"One letter and one item number on each paper. Students mend one item, in one block of 11 minutes for all five items. The right answers are shown in Partners."
@@ -96,9 +96,9 @@ from_day,to_day,what,where,minutes,error,note
 46,48,s03-R1,Teach,2,,Taught to the whole class if more than one third miss it.
 46,48,s03-R2,Teach,2,,Taught to the whole class if more than one third miss it.
 46,48,s03-R3,Teach,2,,Checked in class on day 48.
-47,48,s02-E1a score,Warm-up,0,,The score goes back the day after it is written.
-47,48,s02-E1b score,Warm-up,0,,The score goes back the day after it is written.
-48,49,s02-E1c score,Warm-up,0,,The score goes back the day after it is written.
-49,50,s02-E1d score,Warm-up,0,,The score goes back the day after it is written.
-50,51,s02-E2 score,Warm-up,0,,The score goes back the day after it is written.
-51,52,s02-P1 score,Warm-up,0,,The score goes back the day after it is written.
+47,48,s02-E1a score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
+47,48,s02-E1b score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
+48,49,s02-E1c score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
+49,50,s02-E1d score,Warm-up,0,,"The score goes back the day after it is written, with the sheet for items 1 to 4."
+50,51,s02-E2 score,Warm-up,0,,"The score goes back the day after it is written, with the item 5 sheet."
+51,52,s02-P1 score,Warm-up,0,,"The score goes back the day after it is written, with the garden page."
