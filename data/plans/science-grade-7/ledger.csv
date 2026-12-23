@@ -276,9 +276,9 @@ science-grade-7,u06-5,150,case,invented household profiles: heating and food was
 science-grade-7,u06-5,151,case,invented catchment records: power supply and tree planting (day 151),invented for practice; invented for practice; sizes near source 151A,written,
 science-grade-7,u06-5,153,routine,"decision table: criterion, two numbers, better plan, what the town gives up (day 153)",used again day 154,written,
 science-grade-7,u06-5,149,case,"exit cases: Plans P and Q, Household R, paved lots, gym ditch, river wall and wetland (days 149 to 153)",exit only; invented for practice; exit only,written,
-science-grade-7,u06-6,,term,pilot; aquifer; recharge (days 154 to 155),groundwater is review of science-grade-6 u04-5 day 113; planned only,planned,yes
-science-grade-7,u06-6,,investigation,school-runoff monitoring and reduction method with bucket pilot or invented pilot record (days 154 to 156),,planned,
-science-grade-7,u06-6,,case,"exit cases: gravel strips Plan W, street trees result (days 154 and 156)",exit only,planned,
+science-grade-7,u06-6,,term,pilot and aquifer (day 155),groundwater is review of science-grade-6 u04-5 day 113; planned only,planned,yes
+science-grade-7,u06-6,,investigation,"schoolyard mud: a plan and a test, with a printed pilot record (days 154 to 156)",,planned,
+science-grade-7,u06-6,,case,"exit cases: gravel strips Plan W, covered lamp and moths (days 154 and 156)",exit only,planned,
 science-grade-7,u05-4,115,term,"predation: one organism eats another; predator counts rise after prey counts rise, then prey counts fall",first taught day 115,written,yes
 science-grade-7,u05-4,115,term,competition: two populations use the same scarce resource; no fighting needed,first taught day 115,written,yes
 science-grade-7,u05-4,117,term,mutual benefit: both partners gain from an interaction,first taught day 117; unit plan row s05 mutualism,written,yes
@@ -812,3 +812,11 @@ science-grade-7,u05-2,107,case,"sports field on a butterfly meadow, fixed budget
 science-grade-7,u05-5,125,none,"practice and scored day: the two plans are tested once more with counters and clips, then the orchard plans are scored",,written,
 science-grade-7,u06-5,153,term,resilience: how well a town keeps going when trouble comes,taught day 153,written,yes
 science-grade-7,u06-4,147,case,warm gym at a dance; river beside a town that got warmer; one dried stream,invented for practice,written,
+science-grade-7,u06-6,154,case,"bare schoolyard, plant strip or roof tank, two matched plots","invented for practice; E2 case, days 154 to 156",written,
+science-grade-7,u06-6,154,case,"exit cases: gravel strips on a bus lane; covered lamp and moths; own open question (days 154, 156, 158)",invented for practice; exit only,written,
+science-grade-7,u06-6,155,case,aquifer town with a spring-fed wetland and new taps,invented for practice; E1 only,written,
+science-grade-7,u06-6,155,term,pilot: a small first test,taught day 155,written,yes
+science-grade-7,u06-6,156,case,"two pilot storms on the plant strip, one with a path around the end",invented for practice; E2 only,written,
+science-grade-7,u06-6,157,case,"four cuts through the ground: metal, oil, groundwater, soil",invented for practice; E3 only,written,
+science-grade-7,u06-6,158,routine,"last model with five arrows, each with a day or a record",ends unit 6,written,
+science-grade-7,u06-6,155,term,aquifer: rock or gravel that holds groundwater,taught day 155 in the record,written,yes
