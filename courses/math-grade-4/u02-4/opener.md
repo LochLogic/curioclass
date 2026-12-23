@@ -21,7 +21,7 @@ Day 24 is the unit assessment. Students work alone on six items. On day 25 they 
 
 ## Getting ready
 
-Copy the packet, plain paper and large print copies for day 24. Keep strips and word lists out of view. Copy Repair and New Numbers and the exit slip for day 25. Cut 55 blank strips.
+Copy the packet, plain paper and large print copies for day 24. Keep strips and word lists out of view. Copy Repair and New Numbers and the exit slip for day 25. Cut 60 blank strips.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

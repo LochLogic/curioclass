@@ -16,7 +16,7 @@ For the teacher only. Show the short answers after students have tried the work.
 | A | 1/4 |
 | B | 5/6 |
 | C | 1/2 = 5/10, so 1/2 is greater |
-| D | 2/6 and 9/12 |
+| D | 2/6 and 15/18 |
 | E | 7/8 is greater; eighths are larger |
 | F | The first strip is more than twice as long as the second |
 | G | 3/10 &lt; 1/2 |
