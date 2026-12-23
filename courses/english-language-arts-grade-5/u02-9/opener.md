@@ -18,7 +18,7 @@ Set aside the sealed B leaves and the two complete D adventures. Prepare matchin
 
 ## The winter check after this section
 
-Days 81 and 82 are the winter check. Children read three things they have never seen: the story The Dock Knot, two articles and a chart. Keep these leaves and both packets closed until their day. Do not use pear trees, dock knots, squash bees or pumpkin fields as examples in days 77 to 80. The packets go back on day 83 with one answer circled. The writing goes back on day 84. The day 81 sheet and the day 82 paragraphs each carry one cue. The short story answer carries only its mark. Cue the part that matters most. For answers 9 to 11 ask “How did he change?”, “What lesson?”, “Two details?” or “Problem, turn or ending?” For the paragraphs ask “Main point?”, “Same topic?”, “Which fact?”, “What does it prove?”, “Linking word?”, “Exact word?” or “Last sentence?” If nothing needs work, name one strong detail.
+Days 81 and 82 are the winter check. Children read three things they have never seen: the story The Dock Knot, two articles and a chart. Keep these leaves and both packets closed until their day. Do not use pear trees, dock knots, squash bees or pumpkin fields as examples in days 77 to 80. Both packets go back on day 83 with one answer circled. The source packet has only page 2 marked then. Page 1 goes back on day 89. The paragraphs go back on day 86. The day 81 sheet and the short story answer go back on day 89. The day 81 sheet and the day 82 paragraphs each carry one cue. The short story answer carries only its mark. Cue the part that matters most. For answers 9 to 11 ask “How did he change?”, “What lesson?”, “Two details?” or “Problem, turn or ending?” For the paragraphs ask “Main point?”, “Same topic?”, “Which fact?”, “What does it prove?”, “Linking word?”, “Exact word?” or “Last sentence?” If nothing needs work, name one strong detail.
 
 ## Making and keeping evidence
 
@@ -26,21 +26,29 @@ Record the earlier typing, actual online collaboration and saved publication as 
 
 ## Marking the day 80 folder
 
-Each folder takes about eight minutes, or 240 for thirty. Spread it over three evenings. The marks go back on day 84.
+Each folder takes about three and a half minutes, or 105 for thirty. Most earlier marks are already on the record, so nothing is copied. The work is spread over days 80 to 92, and the marks go back on day 93. On days 77 to 79 the feedback look sets the first marks.
 
-| Step | Evening | What to do | Time for thirty |
+| Step | When | What to do | Time for thirty |
 |---|---|---|---|
-| 1 | 80 | Copy marks already on the Unit 2 record, from the list below. | two minutes each, 60 minutes |
-| 2 | 80 | Judge the essay for S and Y. Judge the discussion record for T1 to T4. Check the device log for A and the dated pieces for I. If a comment, reply or save changed on day 80, open it in the exchange. The same look settles A78F and A79A1 to A79A3. | two minutes each, 60 minutes |
-| 3 | 81 | Read the corrected story once, then look at its marked changes. Judge D to H and R. The same look settles A77A to A77F. | 150 seconds each, 75 minutes |
-| 4 | 82 | Read the source note, its back and the research. Judge B and C. The same look settles A78D and A78E1 to A78E3. | 90 seconds each, 45 minutes |
+| 1 | Day 80, in class | Mark I from the dated pieces. Look down the record and tab any piece with a blank, a newer correction, or marks that differ. | 40 seconds each, 20 minutes |
+| 2 | Day 80, after class | Judge the starred day 78 and day 79 reading answers again. | 30 seconds each, 15 minutes |
+| 3 | After class on day 80, ten folders, and day 87, twenty | Look only at the parts of the story and the exchange or save that changed on day 80. Judge those parts of D to H, R and A again. | 30 seconds each, 15 minutes |
+| 4 | Day 87, after class | Judge the tabbed pieces with the closing key. | about 20 seconds each, 10 minutes |
+| 5 | Day 89, fourteen folders in class and sixteen after | Read the source note, its back and the research. Judge B and C. The same look settles A78D and A78E1 to A78E3. | 45 seconds each, 23 minutes |
+| 6 | Day 89 after class, fourteen folders, and day 92 in class, sixteen | Look through the essay for S and Y. | 45 seconds each, 23 minutes |
 
-**Marks from days 77 to 79.** In the feedback look on those evenings, write A77F and every day 78 and day 79 mark on the record. Put only cues on the work. If the child corrects an answer, judge it again and date the new mark. If not, the first mark stands. Steps 2 to 4 cover the pieces they open. For A78A to A78C2 and A79B to A79D3, collect corrected answers on day 80 apart from the folder. Judge them on the evening of day 84, 60 seconds a child, 30 minutes for thirty.
+**Marks from days 77 to 79.** In the feedback look on those evenings, write A77A to A77F, A80R and every day 78 and day 79 mark on the record. Put only cues on the work. If the child corrects an answer, judge it again and date the new mark. If not, the first mark stands. Step 2 covers A78A to A78C2 and A79B to A79D3, which children hand in apart from the folder. If a story has no change, step 3 takes only a glance.
 
-Copy a mark only if you made it on the corrected work. If the correction is newer than the mark, or a mark is missing, judge the saved piece. Leave a mark blank if the work is still due. For P and L1 to L3, copy the mark for the first try, even if a correction is newer. When a closing mark covers several earlier marks, copy it only if they are all the same. If they differ, judge the saved piece with the closing key.
+**Marks that already stand.** The closing marks below take the earlier marks beside them. Leave their day 80 cells empty. Tab a piece in step 1 if you made the mark before its last correction, or if a mark is missing. Leave the closing mark open, with a date beside it, if the work is still due. For P and L1 to L3, the mark for the first try stands, even if a correction is newer. When a closing mark covers several earlier marks, it stands only if they are all the same. If they differ, tab the piece and judge it with the closing key. Write that new mark in the day 80 cell. T stays open until the day 61 pair turn is on the record.
 
-| Closing marks | Copy from |
+| Closing marks | Take the mark from |
 |---|---|
+| A | A78F and A79A1 to A79A3 |
+| D to H | A77A to A77E |
+| T1 | A54A and P75DA |
+| T2 | A54B and P75DB |
+| T3 | A54C1, A54C2, P75DC1 and P75DC2 |
+| T4 | A54D1, A54D2, P61D and P75DD |
 | Q1 to Q5 | A67A to A67E |
 | M1 to M3 | A67G1 to A67G3 |
 | L1, L2, L3, L4 | P75WI, P75WC, P75WS, P75WM |
