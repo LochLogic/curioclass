@@ -137,7 +137,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
 - **E1d** asks: Explain how the four source kinds strengthen history together.
   - Answer: Material presence, mapped geography, printed portrayal and reported exchange answer different historical questions.
   - Wrong: Object, map, drawing, journal. (error S, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E2a** asks: Describe the Norse voyagers and their Atlantic route.
+- **E2a** asks: Describe the Norse voyagers, their Atlantic route and about when they sailed.
   - Answer: Seafarers from northern Europe traveled through Iceland and Greenland to Atlantic North America around 1000.
   - Wrong: They were the first people here. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E2b** asks: Explain how A's find and saga note differ as encounter evidence.

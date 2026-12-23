@@ -1,0 +1,32 @@
+item_id,shown,compute,value,error,note
+s01-X1a,They bend.,,,C,Report only.
+s01-X1b,The pod rolled out.,,,C,Report only.
+s01-X2,I see tracks.,,,C,Report only.
+s01-X2,Which tracks will I like best when I grow up?,,,D,Future taste.
+s01-X2,Can tracks show toes?,,,E,Missing question word.
+s01-X3,Park calendar,,,A,Topic without needed evidence.
+s01-X3,Trail guide,,,A,Topic without needed evidence.
+s01-X4,Near the bench.,,,F,Incomplete or reversed relation.
+s01-X4,Past the tree on the outside.,,,F,Incomplete or reversed relation.
+s01-E1a,Picture dictionary for the word bridge,,,A,Topic without needed evidence.
+s01-E1b,I like the picture.,,,B,Preference only.
+s01-E1b,It has the same topic.,,,A,Topic without needed evidence.
+s01-E2a,Map for digging places,,,A,Topic without needed evidence.
+s01-E2b,I like the picture.,,,B,Preference only.
+s01-E2b,It has the same topic.,,,A,Topic without needed evidence.
+s01-E3a,Map of a beaver pond,,,A,Topic without needed evidence.
+s01-E3b,I like the picture.,,,B,Preference only.
+s01-E3b,It has the same topic.,,,A,Topic without needed evidence.
+s01-E4,Spiders make webs.,,,C,Report only.
+s01-E4,Which spider will I like best when I grow up?,,,D,Future taste.
+s01-E4,Can spiders spin webs?,,,E,Missing question word.
+s01-E5,Which bird will be my favorite when I grow up?,,,D,Future taste.
+s01-X6a,Clay pots are round.,,,C,Report only.
+s01-X6a,Can pots break?,,,E,Missing question word.
+s01-X6a,Which pot will I like next year?,,,D,Future taste.
+s01-X6b,Which pot will I like next year?,,,D,Future taste.
+s01-X6b,My pot is blue.,,,C,Report only.
+s01-X6c,Clay word list,,,A,Topic without needed evidence.
+s01-X6d,I like the picture.,,,B,Preference only.
+s01-X6d,It mentions clay.,,,A,Topic without needed evidence.
+s01-X6e,It touches the brush.,,,F,Incomplete or reversed relation.

@@ -38,4 +38,4 @@ Five cards, kept for day 43. Each card ends "Made by Curio Class". Plain black l
 
 ## Sorting, day 31
 
-Show one finger for adapt, two for change the land or three for both. Wait for the next card.
+Show one finger for change the land, two for adapt or three for both. Wait for the next card.

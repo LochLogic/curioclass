@@ -4,7 +4,7 @@ course: math-grade-3
 unit: 8.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use only at the exit. 
+teacher_note: Use only at the exit. Give a folded paper corner.
 ---
 # Ticket 136
 

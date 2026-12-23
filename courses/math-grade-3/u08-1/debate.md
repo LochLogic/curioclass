@@ -18,6 +18,6 @@ Test __________ My marks
 
 <svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="35mm" viewBox="0 0 160 35" role="img" aria-label="Work space" fill="none" stroke="black" stroke-width=".55"><rect x="1" y="1" width="158" height="33"/></svg>
 
-Change the short base of an uneven shape.
+Change the short top of an uneven shape.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="36mm" viewBox="0 0 160 36" role="img" aria-label="Work space" fill="none" stroke="black" stroke-width=".55"><rect x="1" y="1" width="158" height="34"/></svg>

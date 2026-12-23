@@ -12,7 +12,7 @@ Original summaries of real records, not quotations.
 
 ## A
 
-Parks Canada: Norse bronze cloak pin in a dwelling's cooking pit, L'Anse aux Meadows. Later-recorded Norse sagas report regional encounters and conflict.
+Parks Canada: Norse bronze cloak pin in a dwelling's cooking pit, L'Anse aux Meadows camp, around 1000. Later-recorded Norse sagas report regional encounters and conflict.
 
 s04-CAMP/SAGA: paraphrase only.
 

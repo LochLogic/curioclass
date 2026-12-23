@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 3.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Read all three directions to both groups before conferences. Point to the unit, the covered tool and the blank grid. Start eight cohort A conferences at minute 10 and seven cohort B conferences at minute 26.
+teacher_note: Read all three directions to both groups before conferences. Point to one station’s reference strip, its covered tool and the blank plot grid. Start eight cohort A conferences at minute 10 and seven cohort B conferences at minute 26.
 ---
 # Station directions
 

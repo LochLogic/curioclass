@@ -20,7 +20,7 @@ A maker joins 51 cm and 39 cm.
 <div style="box-sizing:border-box;border:1.5px solid black;height:32px;width:100%;padding:3px;margin:4px 0">First action</div>
 
 
-A maker joins 52 cm and 38 cm.
+A maker joins 54 cm and 36 cm.
 
 <div style="box-sizing:border-box;border:1.5px solid black;height:32px;width:100%;padding:3px;margin:4px 0">First action</div>
 
@@ -30,7 +30,7 @@ A maker adds 31 cm, then 16 cm, to 19 cm.
 <div style="box-sizing:border-box;border:1.5px solid black;height:32px;width:100%;padding:3px;margin:4px 0">First action</div>
 
 
-A trim is 33 cm. Its match is 17 cm longer.
+A trim is 28 cm. Its match is 22 cm longer.
 
 <div style="box-sizing:border-box;border:1.5px solid black;height:32px;width:100%;padding:3px;margin:4px 0">First action</div>
 

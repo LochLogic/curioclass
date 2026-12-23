@@ -78,8 +78,10 @@ async function message(request, env) {
   if (d.website) return reply(200, { ok: true });  // the hidden trap field: only robots fill it in
   const text = String(d.message || '').trim();
   const kind = KINDS.includes(d.kind) ? d.kind : 'feedback';
-  const role = ROLES.includes(d.role) ? d.role : '';
-  const email = String(d.email || '').trim();
+  const said = String(d.role || '').toLowerCase();
+  const role = ROLES.includes(said) ? said : '';
+  // A student's email is never taken: the page hides the field, and this drops one that arrives anyway.
+  const email = role === 'student' ? '' : String(d.email || '').trim();
   const page = String(d.page || '').slice(0, 200);
   if (text.length < 2) return reply(400, { ok: false, error: 'Write a message first.' });
   if (text.length > 2000) return reply(400, { ok: false, error: 'Please keep it under 2,000 characters.' });

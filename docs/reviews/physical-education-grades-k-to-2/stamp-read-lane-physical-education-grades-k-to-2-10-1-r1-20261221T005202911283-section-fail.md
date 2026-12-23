@@ -1,0 +1,49 @@
+STATUS: FAIL  
+Line: section physical-education-grades-k-to-2 10.1
+
+I read the complete section plan, all 11 accompanying pieces, the unit plan, applicable course rules, linked data and lesson requirements. The section has a coherent progression from supported practice to independent performance, with separate evidence for accuracy, form and conduct. It needs another writing round before the final read. The principal faults concern the one-lane schedule, independent response work, assessment consistency and the coverage of the response exit.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u10-1.md:148–158,255–257 | FIRM | timing | The one-lane version of day 108 gives each pair ten seconds of practice, 45 seconds of independent movement and five seconds to change. The same plan requires six 20-second coached visits during practice and assigns the retry to the pair's visit. The 15 visits already consume 15 × 60 = 900 seconds. Even with the six children in different pairs, their visits need at least another 6 × 10 = 60 seconds. Coaching during independent evidence would invalidate it. | Give each pair 20 seconds of coached practice, 35 seconds for the two independent movement sequences and five seconds to change. The main schedule already budgets 15 seconds per movement sequence. Allow the remaining five seconds for the reversal. Keep the social prompts at closure. |
+| u10-1.md:306–311 | FIRM | engine | Day 112 applies the paired response-round routine inside the eight-minute On your own block. Subtract the 30-second contrast, two 45-second paired retries and one minute of cooling. At most 8 − 0.5 − 1.5 − 1 = 5 minutes remain for independent work, below the six-minute course floor. A shared count also requires a partner. | Give the third round its own routine. Use 30 seconds for the contrast, 4.5 minutes of individual portrait interpretation or independent restart responses, two minutes of individual fresh attempts and one minute of cooling. Keep paired count repair in Groups. This gives 6.5 minutes independently. |
+| u10-1.md:43–45,307–311 | FIRM | lost | The response rounds assign changes to rolling, catching, feeling recognition, encouragement and counting as well as tossing and restarting. The only exit choices assess a send or a respectful restart. A child assigned to distinguish the two pictured feelings, for example, cannot demonstrate that change through either keyed exit. | Specify which adjustment each child takes to the exit. Give everyone a send or restart adjustment during the rounds, including children whose earlier repair concerns another feature. Retain their separate conduct and practice observations. Alternatively add corresponding parallel exit variants and ledger entries for the other assigned changes. |
+| u10-1.md:295; s10.md:42,50–51 | FIRM | content | The unit requires the same assessment prompts on both days. The section supplies different wording for both day 111 requests. The second forms preserve the intended action but contradict the explicit common-prompt requirement. | Use the day 110 verbal prompts on day 111. Keep the second unused mark, separate item IDs and second group allocation. Update the corresponding item stems together. |
+| u10-1.md:241–242 | SOFT | engine | The five-minute On your own part explicitly starts the shared pair game, including role changes and a joint count. The movement engine permits partner practice, so the activity itself is appropriate. Its role label misdescribes the work. | Label both game periods Partners, or reserve the first five minutes for individual force selection against floor targets before beginning the shared game. Keep the observed restart with the previous exit group. |
+| u10-1.md:273 | SOFT | timing | The eight timed actions in the day 109 watch total 4 + 4 + 3 + 4 + 3 + 4 + 4 + 4 = 30 seconds. The plan saves at most ten seconds per group for interruptions and helper changes. Four intervening changes alone would have 2.5 seconds each if they consumed that allowance. The schedule has little resilience. | State where the departing helper goes and where the finisher takes position. Preposition the portraits and use the group briefing for the full situation wording. Reserve the margin explicitly for safe changes and incomplete turns. |
+| u10-1.md:345 | SOFT | other | The closing line mixes historical checking dates with an unexplained instruction about documented reads and a reference to “plan read C.” It does not tell the teacher or writer what remains to verify. | Retain the source links and local-verification instruction. Remove the unexplained read reference and date instruction, or replace them with an explicit reference to source rows 10A through 10F. |
+| record.md:8–15,29–39 | SOFT | other | The written form asks for one copy per five and a daily watch copy for each day. The generated record configuration also requests 30 rows. The printing instructions do not distinguish the five-child working grids from the class-wide generated record. | Specify six working grids per observation day and one class-wide record for transfer. Tell the teacher which pages to duplicate. |
+
+Counts: 4 FIRM, 4 SOFT.
+
+Data fixes for the lead:
+
+- `items.csv:389`, `s10-E1r`, change `stem` to `From this spot, send five gentle underhand tosses your partner can catch.`
+- `items.csv:390`, `s10-E2r`, change `stem` to `With the ball down, show which foot goes forward.`
+- Preserve both IDs and the mark-2 context. Increment both item versions and the affected day version.
+- `items.csv:383`, `s10-P105-1`, complete the missing second sample. Suggested `samples` value is `For a short toss, marks the ground before the rim. | For a short toss, marks the landing beyond the far rim.` Keep the actual landing as the reference.
+- No new response-exit rows are necessary if the first correction proposed for day 112 is used.
+
+For the layer above:
+
+- `s10.md:91` assigns six seconds to both knowledge requests, responses and ticks. The day 110 requests contain 15 words together. At an illustrative 150 words per minute, reading alone takes six seconds. Provide a longer allowance for the separate responses, using part of the existing two-minute reserve. For example, four extra seconds per child cost 15 × 4 = 60 seconds per check day. Preserve the five sends and collect the hand and foot indications separately. This is a timing recommendation based on an explicit planning assumption, not a measured classroom reading rate.
+
+For the layers below:
+
+- Correct the day 108 one-lane visit, day 109 spoken watch timing, day 111 assessment wording and day 112 independent work and exit routing.
+- Restore the missing error-specific handoffs identified in the days report.
+- Keep the day 113 reminder obligation in place when that page is written.
+
+Checked / not checked:
+
+- Read all 11 section pieces, including the original SVG descriptions and geometry, for factual and instructional agreement. No picture-key contradiction found. Artwork quality and rendered layout were outside this read.
+- Checked the relevant days, items, wrong answers, error register, materials, handbacks, standard parts, source mapping and course ledger entries. Checked both shorter-calendar routes.
+- `dayshape.py shape` confirmed the 30-minute block, movement engine and six-minute Respond floor. Both verbose reports returned zero section-plan findings for 10.1. The day report's three findings concern unit 7.
+- The original lesson check stopped because the read-only sandbox supplied no writable temporary directory. A rerun with browser printing disabled reported zero failures on all 11 pieces and all 11 days. The repository-wide command exited 1 outside the filtered results. `frame.py check` returned zero failures.
+- Verified the indicator coverage against the [2024 National Physical Education Standards](https://shapeamerica.org/standards/pe/new-pe-standards/), activity-room precautions against the [Nova Scotia Physical Education Safety Guidelines, page 296](https://curriculum.novascotia.ca/sites/default/files/documents/resource-files/Physical%20Education%20Safety%20Guidelines%20%282021%29%20EN.pdf#page=308), and warm-weather precautions against [CDC heat guidance](https://www.cdc.gov/heat-health/about/index.html).
+- Checked the home-support purposes against [Childhelp](https://www.childhelphotline.org/) and the [988 Lifeline](https://988lifeline.org/). The teacher disclosure wording agrees with the health approach.
+- The error register identifies its anticipated errors as from memory. The lesson timings and activity targets are original, untested estimates. I did not observe a class, inspect individual medical plans or verify historical source-access dates.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:physical-education-grades-k-to-2:10.1": {"courses/physical-education-grades-k-to-2/u10-1/faces.md": "aaae3a307226107d", "courses/physical-education-grades-k-to-2/u10-1/family.md": "2732da07f0617f29", "courses/physical-education-grades-k-to-2/u10-1/first.md": "c634238254b09b6b", "courses/physical-education-grades-k-to-2/u10-1/landing.md": "5d1c32bf310f2c92", "courses/physical-education-grades-k-to-2/u10-1/lanes.md": "cc4a3b30bbe0a893", "courses/physical-education-grades-k-to-2/u10-1/movement.md": "508f1ed79bd71447", "courses/physical-education-grades-k-to-2/u10-1/opener.md": "0639467c2c189c78", "courses/physical-education-grades-k-to-2/u10-1/record.md": "44382fda3c1d23d5", "courses/physical-education-grades-k-to-2/u10-1/return.md": "e3c7755d6bc80a06", "courses/physical-education-grades-k-to-2/u10-1/second.md": "a8cabab3ac0fa9cb", "courses/physical-education-grades-k-to-2/u10-1/waiting.md": "152677270802b3d1", "docs/courses/physical-education-grades-k-to-2/u10-1.md": "b438bba159d638bb"}} -->

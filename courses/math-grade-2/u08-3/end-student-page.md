@@ -48,5 +48,5 @@ body.student {font-size:18pt;line-height:1.18}
 <circle cx="109" cy="166" r="5" fill="#111" stroke="#111" stroke-width="1.8"/>
 <circle cx="131" cy="166" r="5" fill="#111" stroke="#111" stroke-width="1.8"/>
 <circle cx="153" cy="166" r="5" fill="#111" stroke="#111" stroke-width="1.8"/>
-</svg><p>What addition equation counts this array?</p><div class="box">Equation</div><p>Mark the objects each addend counts.</p>
+</svg><p>Use one addend for each whole row or each whole column. What addition equation counts this array?</p><div class="box">Equation</div><p>Mark the objects each addend counts.</p>
 </div>

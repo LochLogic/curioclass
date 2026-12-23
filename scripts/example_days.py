@@ -6,35 +6,16 @@
     python -X utf8 scripts/example_days.py accept     save today's pages as the correct ones (read each one first)
 
 scripts/fixtures/example-days/<name>/ holds day.md and items.csv (the rows the day names) as they stood on 2026-12-21, so
-a later course edit never moves the test, and page.html, the published page. The first pages were saved **with the faults
-in them**: they are the "before" picture. J1 fixes the publisher, reads the 12 new pages, runs `accept`, then adds
-`check` and `faults` to the gate.
+a later course edit never moves the test, and page.html, the published page. The first pages were saved with the faults
+in them (164 on 12 pages); the ones there now were read and accepted 2026-12-22. `faults` also builds each day's printed
+teacher and student pages and looks for the faults publish_check.py knows. The gate runs `check` and `faults`.
 """
-import csv
-import html
-import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 HOME = ROOT / 'scripts' / 'fixtures' / 'example-days'
-MARK = re.compile(r'\[\[(?:[a-z]+:)?([\w-]+)[^\]]*\]\]')
-FAULTS = (('raw layout code', re.compile(r'\{[a-z][a-z-]*(?:[ :=][^}\n]*)?\}')),
-          ('question mark left as a code', re.compile(r'\[\[[^\]]*\]\]')),
-          ('shape outside its picture', re.compile(r'</svg>\s*<(?:rect|circle|line|path|text|polygon|ellipse|g)\b')))
-
-
-def plain(s):
-    return re.sub(r'[^a-z0-9]+', ' ', html.unescape(re.sub(r'<[^>]+>|\{[a-z][^}]*\}', ' ', s)).lower()).strip()
-
-
-def lost(d, page):
-    """How many questions the day names whose words are not on its page (the first eight words are looked for)."""
-    with open(d / 'items.csv', encoding='utf-8', newline='') as f:
-        stems = {r['item_id']: plain(r['stem']) for r in csv.DictReader(f)}
-    text, ids = plain(page), set(MARK.findall((d / 'day.md').read_text(encoding='utf-8')))
-    return sum(1 for i in ids if stems.get(i) and ' '.join(stems[i].split()[:8]) not in text), len(ids & set(stems))
 
 
 def pages():
@@ -42,6 +23,15 @@ def pages():
     import front_office_docs as fod
     dirs = sorted(p for p in HOME.iterdir() if (p / 'day.md').exists())
     return [(d, fod.day_doc(d / 'day.md')['h'].strip() + '\n') for d in dirs]
+
+
+def printed(d, items):
+    """The printed teacher and student pages of one frozen day, as lesson.py sets them."""
+    import lesson
+    day = lesson.parse(d / 'day.md')
+    rows = list(items.values())
+    return (lesson.md(lesson.teacher_prose(day), rows, teacher=True),
+            lesson.md(day['student'], rows), day['student'])
 
 
 def main(a):
@@ -61,10 +51,18 @@ def main(a):
                 bad += 1
                 print('FAIL example day %s: the published page changed' % d.name)
         else:
-            gone, named = lost(d, out)
-            hits = [('of %d questions missing' % named, gone)] + [(n, len(rx.findall(out))) for n, rx in FAULTS]
-            bad += sum(k for _, k in hits)
-            print('%s: %s' % (d.name, '; '.join('%d %s' % (k, n) for n, k in hits if k) or 'no known fault'))
+            import front_office_docs as fod
+            import publish_check as pc
+            items = fod.items_for(d / 'day.md', '')
+            source = (d / 'day.md').read_text(encoding='utf-8')
+            teach, student, drawn = printed(d, items)
+            hits = ['question missing: ' + r for r in pc.lost(source, out, items)]
+            hits += ['%s: %s' % x for x in pc.page_faults(out, source)]
+            hits += ['printed teacher page: %s: %s' % x for x in pc.page_faults(teach)]
+            hits += ['printed student page: %s: %s' % x for x in pc.page_faults(student, drawn, student=True)]
+            bad += len(hits)
+            for h in hits:
+                print('FAIL example day %s: %s' % (d.name, h))
     print('example days: 12 pages, %s' % ('saved' if a[0] == 'accept' else '%d %s' % (
         bad, 'changed' if a[0] == 'check' else 'faults')))
     return 1 if bad else 0
