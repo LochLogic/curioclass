@@ -5,17 +5,19 @@ unit: 7.4
 version: draft, not yet taught
 credit: ours
 ---
-# Check 2 packet, day 94: two accounts of one flood (kept back until day 94)
-
-Nothing here is taught before day 94. Read each account aloud once, then again if asked. Say first: "These accounts are made up." Every card prints "invented for practice" and "Made by Curio Class" in small letters. Plain black line drawing on white. Every completed model in the room is covered.
+# Check 2 packet, day 94: two accounts of one flood
 
 ## Account 1: the Letter
 
-**Picture:** A bridge over a river and a woman standing on it. Read aloud: Dessa Orr kept the footbridge at Sallow Ford, a town made up for practice. She writes: It rained for two days. At dawn I stood on the bridge and watched the river climb. By noon the water reached the second fence post. I helped nine boats up the hill.
+Dessa Orr kept the footbridge at Sallow Ford, a town made up for practice. She writes: It rained for two days. At dawn I stood on the bridge and watched the river climb. By noon the water reached the second fence post. I helped nine boats up the hill.
+
+<p style="font-size:9pt">Invented for practice. Made by Curio Class.</p>
 
 ## Account 2: the Notice
 
-**Picture:** A printed town notice and a desk, far from the river, with a neighbor talking to the clerk. Read aloud: Joss Harrow, the town clerk, wrote this notice for the Sallow Ford paper. He was upriver that week. He writes: A neighbor told me it rained for three days. The water reached the second fence post by noon. Eleven boats were taken up the hill.
+Joss Harrow, the town clerk, wrote this notice for the Sallow Ford paper. He was upriver that week. He writes: A neighbor told me it rained for three days. The water reached the second fence post by noon. Eleven boats were taken up the hill.
+
+<p style="font-size:9pt">Invented for practice. Made by Curio Class.</p>
 
 <div style="break-before:page;font-size:11pt">
 <h2>Check 2 record sheet, teacher copy</h2>
@@ -53,3 +55,16 @@ Nothing here is taught before day 94. Read each account aloud once, then again i
 <tr style="height:0.24in"><td></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td></td></tr>
 </table>
 </div>
+
+<!-- TEACHER-ONLY BLOCK: begins -->
+
+## TEACHER ONLY
+
+Nothing here is taught before day 94. Read each account aloud once, then again if asked. Say first: "These accounts are made up." Every card prints "invented for practice" and "Made by Curio Class" in small letters. Plain black line drawing on white. Every completed model in the room is covered.
+
+Read each account aloud. The pictures, not yet drawn:
+
+- **Account 1: the Letter.** A bridge over a river and a woman standing on it.
+- **Account 2: the Notice.** A printed town notice and a desk, far from the river, with a neighbor talking to the clerk.
+
+<!-- TEACHER-ONLY BLOCK: ends -->
