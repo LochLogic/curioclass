@@ -16,4 +16,4 @@ Contrast: They sought exactly the same school ruling. (E) The later date alone p
 
 **P138** Job listings served the farmworker community.
 
-Contrast: Only school officials needed the listings. (E)
+Contrast: Only school officials needed the listings. Ask who reads job openings to find work.

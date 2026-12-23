@@ -10,7 +10,7 @@ check: readiness
 # Unit 2 readiness, day 14
 Teacher: administer once on day 14, not again on day 15.
 Use these same IDs as the previous unit's readiness-next.md.
-Teach routes and harbor connections as new on day 16.
+On day 16 review the routes from grade 3 and teach the harbor connections as new.
 
 Name: __________________
 This idea may be new. Show what you can work out.
