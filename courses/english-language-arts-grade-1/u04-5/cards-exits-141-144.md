@@ -18,7 +18,7 @@ Key. The sandbox. Watch for the lid alone (Y) / the shovel alone (Y).
 
 **s04-X141b.** This card is invented for practice. The same card stays in view; read it again if the child asks: "Rafi's page is about the sandbox. It says, 'The sandbox is wide. The sandbox has a lid.' Rafi ends, 'The sandbox helps us dig at recess.'" Say: "Say one fact from Rafi's page." Take every child's response.
 
-Key. "The sandbox is wide." or "The sandbox has a lid." Watch for Sandboxes are the best (X).
+Key. Such as: "The sandbox is wide," "The sandbox has a lid," or "The sandbox helps us dig at recess." Watch for Sandboxes are the best (X).
 
 **s04-X141c.** Show page 2 of Windows Birds Can See, the picture of the lit building at night. Say: "What pulls birds toward windows at night?" Take every child's response.
 
@@ -32,13 +32,13 @@ Key. deep Watch for dep (x).
 
 ## Day 142
 
-**s04-X142av2.** Read aloud page 3 of Marks Outside. Show three pictures: birds flying past a dark building at night, children with paper windows, an empty room. Say: "Which picture shows the writer's reason?" Take every child's response.
+**s04-X142av2.** Read aloud page 3 of Marks Outside. Show three pictures: children with paper windows, birds flying past a dark building at night, an empty room. Say: "Which picture shows the writer's reason?" Take every child's response.
 
 Key. The birds flying past the dark building: with the lights off, birds are not pulled toward the glass. Watch for children with paper windows (C) / an empty room (AA).
 
 **s04-X142bv2.** Page 3 of Marks Outside stays open; reread it if the child asks. Say: "Say what the writer wants." Take every child's response.
 
-Key. Turn off lights that are not needed at night. Watch for Windows are big (AA).
+Key. Such as: turn off lights that are not needed at night. Using paper windows, not real glass, also counts. Watch for Windows are big (AA).
 
 **s04-X142c.** Show page 3 of Windows Birds Can See, the picture of the window with dots. Say: "What do the dots tell the bird?" Take every child's response.
 
@@ -52,7 +52,7 @@ Key. sunny Watch for sunni (x).
 
 ## Day 143
 
-**s04-X143a.** This card is invented for practice. Show the card and read it aloud: "A class asks how to keep marbles from rolling off a table. The first note says, 'A low rim keeps marbles in.' It has a page tag: marble tray book, page 2. The second note says, 'Marbles are round.' It has no page tag." Show three pictures: the first note with its page tag, the second note with no tag, a blank note. Say: "Which note names its page?" Take every child's response.
+**s04-X143a.** This card is invented for practice. Show the card and read it aloud: "A class asks how to keep marbles from rolling off a table. The first note says, 'A low rim keeps marbles in.' It has a page tag: marble tray book, page 2. The second note says, 'Marbles are round.' It has no page tag." Show three pictures: the second note with no tag, the first note with its page tag, a blank note. Say: "Which note names its page?" Take every child's response.
 
 Key. The first note. Watch for the second note, which has no page tag (W).
 
@@ -72,7 +72,7 @@ Key. treetop Watch for tretop (x).
 
 ## Day 144
 
-**s04-X144av2.** Reread aloud page 3 of Nests Need Space and page 3 of Windows Birds Can See. Show three pictures: people standing far back from a nest tree, a window with dots, an empty nest. Say: "Which picture shows what the nest page asks people to do?" Take every child's response.
+**s04-X144av2.** Reread aloud page 3 of Nests Need Space and page 3 of Windows Birds Can See. Show three pictures: a window with dots, an empty nest, people standing far back from a nest tree. Say: "Which picture shows what the nest page asks people to do?" Take every child's response.
 
 Key. The people standing far back from the nest tree. Watch for the window with dots (AA) / an empty nest (AA).
 

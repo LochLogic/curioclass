@@ -12,7 +12,7 @@ Teacher copy. Keep keys covered. Draw the choices on the board in a mixed order 
 
 ## Day 136
 
-**s04-X136a.** This card is invented for practice. Show the card and read it aloud: "Quiet voices matter. I think children should use quiet voices because they help everyone listen. Let us use quiet voices." Show three pictures: children using quiet voices, a child shouting, a child alone at a plain desk. Say: "Which picture shows what this writer wants?" Take every child's response.
+**s04-X136a.** This card is invented for practice. Show the card and read it aloud: "Quiet voices matter. I think children should use quiet voices because they help everyone listen. Let us use quiet voices." Show three pictures: a child shouting, children using quiet voices, a child alone at a plain desk. Say: "Which picture shows what this writer wants?" Take every child's response.
 
 Key. Children using quiet voices. Watch for a child alone at a plain desk (AA) / a child shouting (AA).
 
@@ -22,7 +22,7 @@ Key. "they help everyone listen" Watch for Quiet voices matter (C) / the writer 
 
 **s04-X136c.** This card is invented for practice. The same card stays in view; read it again if the child asks: "Quiet voices matter. I think children should use quiet voices because they help everyone listen. Let us use quiet voices." Say: "What does the ending do?" Take every child's response.
 
-Key. It goes back to the topic and says what to do: use quiet voices. Watch for it adds a new topic (AA).
+Key. It goes back to the topic and says what to do: use quiet voices. Either part counts. Watch for it adds a new topic (AA).
 
 **s04-X136d.** This card is invented for practice. The same card stays in view; read it again if the child asks: "Quiet voices matter. I think children should use quiet voices because they help everyone listen. Let us use quiet voices." Say: "What is this writer's topic?" Take every child's response.
 
@@ -36,7 +36,7 @@ Key. play Watch for pla (x).
 
 ## Day 137
 
-**s04-X137a.** This card is invented for practice. Show the card and read it aloud: "A draft reads: Keep the stairs clear. I think this helps. The source reads: A bag left on the stairs can make a child fall." Show three pictures: a child tripping on a bag on the stairs, a smiling child on the stairs, a bag in a cupboard. Say: "Which source picture gives a reason that matches the draft?" Take every child's response.
+**s04-X137a.** This card is invented for practice. Show the card and read it aloud: "A draft reads: Keep the stairs clear. I think this helps. The source reads: A bag left on the stairs can make a child fall." Show three pictures: a smiling child on the stairs, a bag in a cupboard, a child tripping on a bag on the stairs. Say: "Which source picture gives a reason that matches the draft?" Take every child's response.
 
 Key. A child tripping on a bag on the stairs. Watch for a smiling child on the stairs (B) / a bag in a cupboard (AA).
 
@@ -64,7 +64,7 @@ Key. The page with a closing added. Watch for the same page copied again (N) / a
 
 Key. "Please shut the door." Watch for Stairs are fun (AA).
 
-**s04-X138c.** This card is invented for practice. Show the card and read it aloud: "The source page shows a wet shirt, a clean brush and a closed paint pot. A writer's page reads: Wash your brush after painting. I think so because wet paint can stain a shirt." Show three pictures: a shirt with a paint stain, a clean brush, a closed paint pot. Say: "Which source picture shows the writer's reason?" Take every child's response.
+**s04-X138c.** This card is invented for practice. Show the card and read it aloud: "The source page shows a wet shirt, a clean brush and a closed paint pot. A writer's page reads: Wash your brush after painting. I think so because wet paint can stain a shirt." Show three pictures: a clean brush, a shirt with a paint stain, a closed paint pot. Say: "Which source picture shows the writer's reason?" Take every child's response.
 
 Key. The shirt with a paint stain. Watch for a clean brush (C) / a closed paint pot (AA).
 
@@ -76,17 +76,17 @@ Key. show Watch for sho (x).
 
 ## Day 140
 
-**s04-X140a.** This card is invented for practice. Show the card and read it aloud: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Show three pictures: a page with the clear-floor reason added, a page that repeats I like red, a page with a red drawing only. Say: "Which revised page shows a reason from the page?" Take every child's response.
+**s04-X140a.** This card is invented for practice. Show the card and read it aloud: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Show three pictures: a page that repeats I like red, a page with a red drawing only, a page with the clear-floor reason added. Say: "Which revised page shows a reason from the page?" Take every child's response.
 
 Key. The page with the clear-floor reason. Watch for the page that repeats I like red (B) / a page with a red drawing only (AA).
 
-**s04-X140b.** This card is invented for practice. The same card stays in view; read it again if the child asks: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Say: "What would you write to support the opinion?" Take every child's response.
+**s04-X140b.** This card is invented for practice. The same card stays in view; read it again if the child asks: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Say: "What would you write from the class page to support the opinion?" Take every child's response.
 
 Key. "A clear floor keeps feet safe." Watch for Red is nice (B).
 
 **s04-X140c.** This card is invented for practice. The same card stays in view; read it again if the child asks: "A writer wrote: Tidy up. I like red. The class page reads: A clear floor keeps feet safe." Say: "Say a question you would ask this writer. Start with I wonder." Take every child's response.
 
-Key. "I wonder what the class page says." Watch for that page is bad (x) / I like red too (B).
+Key. Such as: "I wonder why we should tidy up." Watch for that page is bad (x) / I like red too (B).
 
 **Foundations.** Read "We see the moon at night."
 

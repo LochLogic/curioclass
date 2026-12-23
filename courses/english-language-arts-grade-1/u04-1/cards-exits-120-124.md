@@ -14,7 +14,7 @@ Teacher copy. Keep keys covered. Draw the choices on the board in a mixed order 
 
 Hand out the Topic ticket at exit. Let children complete the first sentence with a drawing alone. Each child lays their own three-box map over the lower box, matches the headings and stars the problem. Collect both pieces. Keep the spelling box on side 2 covered until the end of Foundations. Mark all 30 tickets and spelling boxes separately and return them on day 121.
 
-**s04-X120av2.** Reread page 3 of Ben and the Bird aloud. Show three pictures: Dad crouching a few steps from the robin, Dad picking the robin up, Dad digging in the garden. Say: "Which picture shows what Dad does?" Take every child's response.
+**s04-X120av2.** Reread page 3 of Ben and the Bird aloud. Show three pictures: Dad picking the robin up, Dad crouching a few steps from the robin, Dad digging in the garden. Say: "Which picture shows what Dad does?" Take every child's response.
 
 Key. Dad crouching a few steps from the robin: he looks from a few steps away and does not reach for it. Watch for Dad picking the robin up (AB) / Dad digging in the garden (AB).
 
@@ -24,7 +24,7 @@ Key. Dad does not know how to fix a bird's wing; a trained helper has learned ho
 
 **s04-X120c.** Ask aloud. "Draw to finish: A person can help a bird in need by ____."
 
-Key. A person calls a grown-up or a helper for the bird. Watch for a child picking the bird up (x).
+Key. A person helps a bird in a safe way, such as calling a grown-up or a helper, or staying back and not touching it. Watch for a child picking the bird up (x).
 
 **s04-X120d.** Ask aloud. "Star Ben's problem on your map: Who ___ Where/when ___ What happens"
 
@@ -40,7 +40,7 @@ Key. cart Watch for cat (x).
 
 Hand out the Topic ticket at exit. Keep the spelling box on side 2 covered until the end of Foundations. Mark all 30 tickets and spelling boxes separately and return them on day 122.
 
-**s04-X121a.** This card is invented for practice. Show the card and read it aloud: "The cook carries a kit, a bag holding tools for baking." Show three pictures: a tool bag with a rolling pin and a bowl, a kitten, a cardboard box. Say: "Which picture shows the kit?" Take every child's response.
+**s04-X121a.** This card is invented for practice. Show the card and read it aloud: "The cook carries a kit, a bag holding tools for baking." Show three pictures: a kitten, a cardboard box, a tool bag with a rolling pin and a bowl. Say: "Which picture shows the kit?" Take every child's response.
 
 Key. The tool bag. Watch for a kitten (E) / a cardboard box (AA).
 
@@ -62,7 +62,7 @@ Key. horn Watch for hon (x).
 
 Hand out the Topic ticket at exit. Keep the spelling box on side 2 covered until the end of Foundations. Mark all 30 tickets and spelling boxes separately and return them on day 123.
 
-**s04-X122av2.** Reread page 6 of Ben and the Bird aloud. Show three picture strips: the dog pulls toward the robin, then Ben steps in its path; Ben steps in its path, then the dog pulls; the dog sniffing the robin. Say: "Which strip shows the two events in order?" Take every child's response.
+**s04-X122av2.** Reread page 6 of Ben and the Bird aloud. Show three picture strips: Ben steps in its path, then the dog pulls; the dog pulls toward the robin, then Ben steps in its path; the dog sniffing the robin. Say: "Which strip shows the two events in order?" Take every child's response.
 
 Key. The dog pulls toward the robin, then Ben steps in front of it and asks the girl to keep it back. Watch for Ben steps in, then the dog pulls (AC) / the dog sniffing the robin (AB).
 
@@ -84,13 +84,13 @@ Key. yard Watch for yad (x).
 
 Hand out the Topic ticket at exit. Keep the spelling box on side 2 covered until the end of Foundations. Mark all 30 tickets and spelling boxes separately and return them on day 124.
 
-**s04-X123av2.** Reread page 5 of Nia Calls for Help aloud. Show three pictures: the helper kneeling and lifting the dove in a towel, Nia lifting the dove, Nia and the helper driving away. Say: "Which picture shows what the helper does?" Take every child's response.
+**s04-X123av2.** Reread page 5 of Nia Calls for Help aloud. Show three pictures: Nia lifting the dove, Nia and the helper driving away, the helper kneeling and lifting the dove in a towel. Say: "Which picture shows what the helper does?" Take every child's response.
 
 Key. The helper kneeling by the dove and lifting it in a soft towel. Watch for Nia lifting the dove (AB) / Nia and the helper driving away (AB).
 
 **s04-X123bv2.** Page 5 stays open; reread it if the child asks. Say: "Which event makes Nia smile?" Take every child's response.
 
-Key. The helper takes the dove to the center to rest, so the dove is safe. Watch for Nia likes soccer (AA) / the dove flies away (AB).
+Key. Such as: the helper takes the dove to the center to rest, the dove is in careful hands, or the helper says it is breathing well and they called the right people. Watch for Nia likes soccer (AA) / the dove flies away (AB).
 
 **s04-X123cv2.** Page 5 stays open. Ask aloud. "Draw what Nia does while the helper lifts the dove."
 
@@ -106,17 +106,17 @@ Key. sport Watch for spot (x).
 
 Hand out the Topic ticket at exit. Keep the spelling box on side 2 covered until the end of Foundations. Mark all 30 tickets and spelling boxes separately and return them on day 125.
 
-**s04-X124av2.** Reread page 9 of Ben and the Bird and the last lines of page 2 of Nia Calls for Help aloud. Show three pictures: each child keeping their hands back from a bird, a robin beside a dove, Nia drawing in the dirt. Say: "Which comparison picture fits?" Take every child's response.
+**s04-X124av2.** Reread page 9 of Ben and the Bird and the last lines of page 2 of Nia Calls for Help aloud. Show three pictures: a robin beside a dove, each child keeping their hands back from a bird, Nia drawing in the dirt. Say: "Which comparison picture fits?" Take every child's response.
 
 Key. Each child keeps their hands back from the bird, though each wanted to help it with their hands. Watch for a robin beside a dove (A) / Nia drawing in the dirt (AB).
 
-**s04-X124bv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing the same about Ben and Nia here?" Take every child's response.
+**s04-X124bv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing the same about what Ben and Nia want or do here?" Take every child's response.
 
-Key. Each child wanted to pick up or help the bird with their hands, and each did not. Watch for both birds are gray (A).
+Key. Such as: each child wanted to pick up or help the bird with their hands, and each did not touch it. Watch for both birds are gray (A).
 
-**s04-X124cv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing different about Ben and Nia here?" Take every child's response.
+**s04-X124cv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing different about what Ben and Nia do or feel here?" Take every child's response.
 
-Key. Ben feels glad he did not pick it up; Nia's heart feels fast. Watch for Nia picks the dove up (AB).
+Key. Such as: Ben feels glad he did not pick it up, and Nia's heart feels fast. Watch for Nia picks the dove up (AB).
 
 **s04-X124dv2.** Page 9 of Ben and the Bird stays open. Ask aloud. "Draw one thing Ben does while he waits on page 9."
 

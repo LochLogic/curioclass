@@ -240,6 +240,7 @@ s02-X60a,an empty bright sky,,,E,a picture the notebook line does not support
 s02-X60b,Stars,,,H,"one word, not a finished sentence"
 s02-X62a,a lamp inside the moon,,,E,a claim the source line does not make
 s02-X62b,moon bright,,,H,a fragment
+s02-X62b,The moon is bright.,,,,"a finished sentence that leaves out the source line; record which, no error letter"
 s02-X62c,ana,,,Q,the name left in lowercase
 s02-X62d,no mark at the end,,,R,the sentence has no end mark
 s02-X62e,a border of stars,,,G,a drawing that does not help a listener
@@ -322,23 +323,23 @@ s03-A19,I like birds. They are fun.,,,E,a liking in place of a fact
 s03-A19,A sparrow has a thick beak. It cracks seeds. And then...,,,F,a list with no closing
 s03-A20,"a border and a drawing, with no fact",,,G,decoration in place of a located fact
 s03-A21,it eats worms (a feeding claim no source makes),,,B,an unsupported feeding claim
-s03-A22v2,the soft ground alone,,,A,the place named as the main topic
-s03-A22v2,the heron's beak,,,A,a part this section does not name
+s03-A22v2,the water alone,,,A,the place named as the main topic
+s03-A22v2,the penguin's feet,,,A,a part the text does not tell about
 s03-A23v2,it flies high,,,B,a fact the part does not give
 s03-A24v2,the cover picture only,,,D,the cover picked in place of a text feature
 s03-A24bv2,the cover picture only,,,D,the cover picked in place of a text feature
 s03-A25,cub,,,x,reads the u short and ignores the final e
 s03-A26,thes,,,M,the final e left out
-s03-A27v2,the branch alone,,,A,a detail picked in place of the main topic
+s03-A27v2,the tree alone,,,A,a detail picked in place of the main topic
 s03-A28v2,the feathers keep it warm,,,B,a fact this part does not give
 s03-A29v2,the cover picture only,,,D,the cover picked in place of a text feature
 s03-A30,three parts in cupcake,,,H,"counts the vowel letters u, a and e instead of vowel sounds"
 s03-A31,"a word said from a picture or a guess, not blended",,,I,a word guessed instead of blended from its parts
 s03-A32,wave for waving,,,J,the ending left off when reading
-s03-A33,three parts in cupcake,,,H,"counts the vowel letters u, a and e instead of vowel sounds"
+s03-A33,three parts in flagpole,,,H,"counts the vowel letters a, o and e instead of vowel sounds"
 s03-A34,"a word said from a picture or a guess, not blended",,,I,a word guessed instead of blended from its parts
 s03-A35,rake for raking,,,J,the ending left off when reading
-s03-A36,three parts in cupcake,,,H,"counts the vowel letters u, a and e instead of vowel sounds"
+s03-A36,three parts in mudslide,,,H,"counts the vowel letters u, i and e instead of vowel sounds"
 s03-A37,"a word said from a picture or a guess, not blended",,,I,a word guessed instead of blended from its parts
 s03-A38,tape for taping,,,J,the ending left off when reading
 s03-A39,hat,,,x,picks the word with the short vowel sound
@@ -451,7 +452,7 @@ s04-X131cv2,they are both about baby birds,,,S,a likeness given when a differenc
 s04-X132av2,the nest on a ledge with a check mark,,,AA,a picture of the other side's point
 s04-X132av2,the hawk with a pigeon,,,AA,a picture of a different page
 s04-X132bv2,hawks hunt pigeons,,,C,a fact from another page taken as this side's reason
-s04-X133av2,the same pictures under the wrong pages,,,C,a reason given to the wrong point
+s04-X133av2,the tree under Stay back and the parent bird under Nest boxes,,,C,a reason given to the wrong point
 s04-X133av2,a plain blue nest,,,C,an unrelated fact taken as a reason
 s04-X133bv2,there are few holes,,,C,the other point's reason
 s04-X133cv2,getting close scares the parents,,,C,the other point's reason
@@ -592,8 +593,8 @@ s04-X153av2,two children in green shirts,,,A,a look named where what the childre
 s04-X153av2,an empty gate,,,AA,a picture that does not return to the pages
 s04-X154av2,the nest box alone,,,Y,one detail taken for the whole topic
 s04-X154av2,the coat hook,,,AA,a picture that does not return to the pages
-s04-X125d,Nia pointing at the dove,,,x,the picture from the page before anyone phones
-s04-X125d,the woman with the dove,,,AC,the picture from the page after the phone call
+s04-X125d,Nia waiting,,,x,"the picture of waiting, not of the phone call"
+s04-X125d,the helper arriving,,,AC,the picture from after the phone call
 s04-X126c,pick the robin up,,,AB,an action the page never gives; Ms. Torres says stay back
 s04-X126c,give it water,,,AB,an action the page never gives; no food or water
 s04-X127d,all the words in one rush with no pause,,,x,the words are right but there is no phrasing
