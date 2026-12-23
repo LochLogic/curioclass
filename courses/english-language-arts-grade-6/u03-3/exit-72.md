@@ -22,7 +22,7 @@ Hailstones are formed when raindrops are carried upward by thunderstorm updrafts
 
 <div style="break-before: page"></div>
 
-**1. W.6.2a, W.6.4.** Write a new heading that names the topic and shows how you would organize the report.
+**1. W.6.2a, W.6.4.** Write a heading, not the readers' question, that names the topic and shows your plan.
 
 | Your heading |
 |---|
