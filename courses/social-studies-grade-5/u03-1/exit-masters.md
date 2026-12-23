@@ -50,15 +50,11 @@ Panel A: War ended in 1763. Britain still owed debts and paid defense costs.
 
 Panel B: The Proclamation reserved western lands for Native nations. It restricted settlement and private land purchases.
 
+The first question is in the covered Exit box on the student page. The half slip holds the second one only.
+
 ## Day 29 half slip
 
 Name: __________________
-
-Explain why Britain sought revenue after the war.
-
-________________________________________________
-
-________________________________________________
 
 Explain why Britain restricted western settlement.
 
