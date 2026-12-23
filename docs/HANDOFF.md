@@ -27,13 +27,23 @@ The final reader is never the writer.
 **Restart here (written 2026-12-23, @@TIME@@ MST).** The night run stopped on purpose near the end of the weekly pool. The
 pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:
 
-1. Look at the open pull requests and at main's last gate and deploy. @@LANDING@@
+1. Look at the open pull requests and at main's last gate and deploy. The night's last content train
+   is `lead/final-train`, and this records pull request is the very last; if either is still open, its gate failed: read
+   the "New failures" step first. Main's own gate now reuses the pull request's run (`scripts/gate_reuse.py`, PR #1895),
+   so main is ready in about 6 minutes.
 2. Read "Restart here" at the top of each `S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`, run `git status` in
    each worktree, and reread anything half-written before building on it.
 3. Start the streams again: finish started units and their keys before a new unit.
 
-**What passed:** @@PASSED@@
-**What is open:** @@OPEN@@
+**What passed:** answer keys went from 74 of 225 written units with a current pass to 243 of 255, with none failing. The
+eight never read are the old grade 4 math pilot (`math-4`, seven) and ELA 6 unit 2; US History I unit 5, World History I
+unit 3 and ELA 11 unit 1 are part-written; math grade 2 unit 1 changed and is held. The course check days have 3 unread
+questions left (library kindergarten and grade 1). Landed and signed: World Geography I units 1 to 11, library grade 2,
+theater 1 to 15, visual arts 1 to 15.
+**What is open:** data/plans/later.csv, L242 to L268. First jobs: ELA 6 unit 2 (L258) and science 8 unit 1 (L257), both
+part-written and landing only when whole; math 4's lighter marking needs a new reader (L244); two social studies 5 exit
+pages do not print (L260); arts plans left are theater 16 to 20 and visual arts 16 to 19 (L263). Math grade 2 unit 1 waits
+for the teacher reader (L213).
 **Dashboard:** 19.8% of all pieces done before the push, @@DASH@@ (`dashtally.py` in the push folder counts it).
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
@@ -53,7 +63,13 @@ Nothing in tools is built, removed or reshaped until every unit plan is written 
 
 The early jobs (J1, J4, J5, D1, PRs 1881 and 1882) all landed. What was left over is listed here:
 
-@@LEFT@@
+Nothing is left outside the list: every open point is a row in data/plans/later.csv. Work kept off main on purpose:
+`lead/side-reads-15` (ELA 6 unit 2, signed through day 43), `lead/push-checks-ela-44`, `lead/push-science` (science 8),
+`lead/push-math-marking` (math 4), `hold/eld-3-to-5-uncut-2026-12-22` (L267), `hold/ela-uncut` and `hold/math-uncut` (L223),
+`claude/lane-runner-reads` (L265), and PR #1324 (L213). The 11 `lane/*` branches are on the owner's PC only: GitHub
+deleted each one when its last pull request merged, and their content is on main.
+
+The tools study is in [pipeline/shared/tools-study-2026-12/STUDY.md](pipeline/shared/tools-study-2026-12/STUDY.md).
 
 ## State now (re-baselined 2026-12-21, after the burn)
 
