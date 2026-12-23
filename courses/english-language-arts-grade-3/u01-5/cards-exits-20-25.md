@@ -9,7 +9,7 @@ credit: ours
 
 **Day 20 (s01-X20).** These five notes are invented for practice. Notes: Water the herbs. Pick ripe berries. Pull the weeds. Carry the berries to the kitchen. Turn the soil. Ask: Write two groups. Give each group a heading that says its purpose.
 
-**Day 21 (s01-X21).** Invented for practice. Read: "A den is a sheltered home for a fox. This den has two doors, one on each side of the hill." Ask: Explain this den to a younger reader.
+**Day 21 (s01-X21).** Invented for practice. Read: "A den is a sheltered home for a fox. This den has two doors, one on each side of the hill." Ask: Explain this den to a younger reader. Say what a den is and how its two doors help the fox.
 
 **Day 21 (s01-X21b).** Read aloud after students turn the ticket over. Everyone writes on the back. Invented for practice. Read: "The wren builds its nest in spring." "The wren feeds its chicks bugs." Ask: Join the two facts into one sentence with a link word.
 
@@ -21,7 +21,7 @@ credit: ours
 
 **Day 24 (s01-X24v2).** Read The Same Job in Books on the Move again. What two things does each book carrier do?
 
-**Day 25 (s01-X25).** Invented for practice. Read: "The art club made two clay bowls and six clay cups today." Two labeled bars show 2 and 6, and a drawing shows both kinds. Ask: How many more cups than bowls did the club make?
+**Day 25 (s01-X25).** Invented for practice. Read: "The art club made two clay bowls and six clay cups today." Two labeled bars show 2 and 6, and a drawing shows both kinds. Ask: How many cups and bowls were made, and how many more cups than bowls?
 
 Bowls  ■ ■
 

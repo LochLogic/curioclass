@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 1 to 4
 
-**Day 1 (s01-X1v2).** Read page 3 again and look at its picture. What stands between Lia and the landing? Answer in one sentence, using the words or the picture.
+**Day 1 (s01-X1v2).** Read page 3 again and look at its picture. What covers the path between Lia and the landing? Answer in one sentence, using the words or the picture.
 
 **Day 2 (s01-X2).** Write the sentence you hear once. It is about one baker. Check your spelling.
 
