@@ -248,13 +248,13 @@ science-grade-8,u01-4,,routine,"fair test: keep the same, change one thing, watc
 science-grade-8,u01-4,20,investigation,"five cushions on a box: watch what crushes, read supplied peak forces at three speeds","days 20 and 22; peak numbers invented, not measured",written,
 science-grade-8,u01-4,20,material,"cushion kit: foam pad, folded cardboard, cardboard frame, flat cardboard, thicker folded stack, foam stand-in",days 20 to 24; teacher cuts,written,
 science-grade-8,u01-4,,case,"X18-X22 exits: glass jars and paper, clay tiles, cork pad and straw mat, lens box, smooth and ridged foam inserts",days 18 to 22; invented for practice; exit only,planned,
-science-grade-8,u01-5,,term,combine: join a tested feature from each of two designs,day 23,planned,no
-science-grade-8,u01-5,,skill,use a stakeholder comment to choose and draw one change,day 23,planned,
-science-grade-8,u01-5,,investigation,matched retest of three joined cushions against each original at the same speed,"day 24; teacher rolls, supplied peak numbers",planned,
-science-grade-8,u01-5,,model,"joined collision model: equal forces, shape change, energy passed on, a cushion that lowers the peak","day 24; review of science-grade-8 u01-1, planned only",planned,
-science-grade-8,u01-5,,case,"boxed lamp with felt wrap, double wrap, corner braces and air pouch",day 23; invented for practice,planned,
-science-grade-8,u01-5,,case,"X23-X24 exits: bike basket bottle holder, parcel sleeve with four sheets",days 23 and 24; invented for practice; exit only,planned,
-science-grade-8,u01-5,,skill,"unit 2 readiness: water-wave height and spacing; lamp, mirror and eye light path",day 26; review of science-grade-4 u03-1 day 42,planned,
+science-grade-8,u01-5,23,term,combine: join a tested feature from each of two designs,day 23; taught day 23,written,yes
+science-grade-8,u01-5,23,skill,use a stakeholder comment to choose and draw one change,day 23; day 23; the comments are invented,written,
+science-grade-8,u01-5,24,investigation,matched retest of three joined cushions against each original at the same speed,"day 24; teacher rolls, supplied peak numbers",written,
+science-grade-8,u01-5,24,model,"joined collision model: equal forces, shape change, energy passed on, a cushion that lowers the peak","day 24; review of science-grade-8 u01-1, planned only",written,
+science-grade-8,u01-5,23,case,"boxed lamp with felt wrap, double wrap, corner braces and air pouch",day 23; invented for practice,written,
+science-grade-8,u01-5,23,case,"X23-X24 exits: bike basket bottle holder, parcel sleeve with four sheets",days 23 and 24; invented for practice; exit only,written,
+science-grade-8,u01-5,26,skill,"unit 2 readiness: water-wave height and spacing; lamp, mirror and eye light path",day 26; review of science-grade-4 u03-1 day 42,written,
 science-grade-8,u01-1,1,routine,"year safety sheet: nine rules read aloud, checked and signed; freeze on the word Stop",day 1; kept all year,written,
 science-grade-8,u01-1,1,model,first collision model: bottle and path at the moment they touch,day 1; revised day 5,written,
 science-grade-8,u01-1,2,term,"force arrow: starts on the thing pushed, points the way the push goes",review of science-grade-5 u04-1 day 62,written,no
@@ -310,3 +310,5 @@ science-grade-8,u01-4,21,case,exit: a lens box with a bubble sheet and a flat fi
 science-grade-8,u01-4,22,investigation,"shape and thickness: flat against folded at one thickness, folded against a thicker folded stack at one shape","day 22; peak numbers invented, not measured",written,
 science-grade-8,u01-4,22,case,product E4: three cardboard cushions and a supplied thick foam stack judged by the class limits,"made on day 22, revised on day 24",written,
 science-grade-8,u01-4,22,case,"exit: three foam box inserts, smooth and ridged, where the thickest does not fit","invented for practice, exit day 22",written,
+science-grade-8,u01-5,25,case,"assessment: museum trolley and rigid stop, with and without a bumper, 12 and 7 newtons",invented for practice; held for day 25,written,
+science-grade-8,u01-5,25,investigation,assessment: plan a net force test and a mass test for the museum trolley,review of science-grade-8 u01-2 day 8,written,

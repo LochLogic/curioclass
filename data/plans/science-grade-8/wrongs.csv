@@ -182,3 +182,34 @@ s01-P22-2,Shape: flat and thicker folded.,,,D,Compares two cushions that differ 
 s01-P22-3,A sketch of the cart only.,,,,Leaves out the cushion. No unit 1 letter.
 s01-E4,"(d) I choose the foam stack, because it looks best.",,,G,Chooses by liking and leaves out the limit on thickness.
 s01-X22,"(b) A, because it is the best one.",,,G,Leaves out the limit on thickness.
+s01-P23-1,It was fine.,,,,Names no line to mend. No unit 1 letter.
+s01-P23-2,The mass was kept the same.,,,D,Names the thing that was changed.
+s01-P23-3,"The air pouch ranks 1, because its peak is lowest.",,,G,Leaves out the limit on pieces.
+s01-P23-4,"True here, because the pouch is thickest and lowest.",,,D,Compares two designs that differ in more than thickness.
+s01-P23-5,We just use the wrap.,,,H,Keeps one design and adds nothing.
+s01-P23-6,"It looks strong, so it passes.",,,G,Checks no limit.
+s01-P23-7,I make it a nicer color.,,,G,Answers neither comment.
+s01-P23-8,"It will meet everything, because I made it.",,,G,Gives no result.
+s01-X23,(a) Use sleeve K.,,,H,Keeps one design and adds nothing.
+s01-X23,(a) Use the one that looks better.,,,G,Chooses by liking.
+s01-P24-1,It doubles.,,,E,Treats twice the speed as twice the energy.
+s01-P24-2,I want it to look strong.,,,G,Names no criterion.
+s01-P24-3,"Mine worked, because 2 is less than 5.",,,D,Compares two different speeds.
+s01-P24-4,The floor pushed harder on phone A than phone A pushed on it.,,,A,Makes one push of the pair bigger.
+s01-E5,"(b) I keep the foam as it is, because it won.",,,H,Keeps one winner and adds nothing.
+s01-E1d,(b) It works because the cushion pushes less than the stand-in does.,,,A,Makes one force of the pair smaller.
+s01-X24,(a) Use the pad.,,,H,Keeps one design and adds nothing.
+s01-X24,"(a) The frame, because I like it.",,,G,Chooses by liking.
+s01-X24,"(a) The pad and the frame, with three sheets and two.",,,G,Breaks the limit of four sheets.
+s01-E1,"(a) A long arrow on the trolley and a short one on the stop, because the stop pushes harder.",,,A,Makes one force of the pair bigger.
+s01-E1,"(a) Both arrows are on the trolley, and they cancel.",,,J,Puts the pair on one object.
+s01-E2,(a) I change the force and the mass together.,,,D,Changes two things at once.
+s01-E2,(h) Zero net force: the trolley stops.,,,B,Says that balanced forces stop an object.
+s01-E2,(h) Bigger mass: the speed changes more.,,,C,Reverses the effect of mass.
+s01-E3,"Graph B: twice the speed gives twice the energy, so 4 meters per second gives 16 joules.",,,E,Treats the curve as a straight line.
+s01-E3,"Graph B: 2, 8 and 18 are one line apart.",,,L,Numbers the axis in steps that are not equal.
+s01-P26-1,"Nowhere. It stopped, so the energy is gone.",,,F,Lets the energy vanish.
+s01-X26,(a) No change. (b) My cushion is already the best one.,,,H,Keeps one design unchanged.
+s01-X26,(a) I make it blue. (b) It looks better.,,,G,Changes it by liking.
+s02-R1,The taller wave has its tops farther apart.,,,,Changes the wavelength together with the amplitude. Repaired on day 28.
+s02-R2,"The eye still sees the lamp, because the light bends around the card.",,,,Lets light bend around a card. Repaired on day 32.
