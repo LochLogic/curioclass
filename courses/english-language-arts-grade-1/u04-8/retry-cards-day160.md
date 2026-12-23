@@ -16,9 +16,9 @@ Return both checks and scan every board before the groups meet. Practice only wi
 
 **Teacher prompt for vowel pattern.** Retry card 160a, a fresh word card made up for practice: float, steep, bright, snail, burnt. Say: "Read each word."
 
-**Card 160b, two-syllable words.** sunfish, napkin, pinecone, handmade.
+**Card 160b, two-syllable words.** sunfish, dishpan, pinecone, handmade.
 
-**Teacher prompt for two syllables.** Retry card 160b, fresh: sunfish, napkin, pinecone, handmade. Say: "Read each word, then clap its parts."
+**Teacher prompt for two syllables.** Retry card 160b, fresh: sunfish, dishpan, pinecone, handmade. Say: "Read each word, then clap its parts."
 
 **Card 160c, passage.** "Jo has a kite. The wind lifts it high in the sky. Jo runs and runs. The kite dips and rises. Jo is very glad." Picture: a child running with a kite.
 
