@@ -300,18 +300,18 @@ science-grade-7,u06-1,130,model,class water-system model poster: water and energ
 science-grade-7,u06-1,129,case,two community accounts on the student page: Navajo Nation drought and Ellicott City flooding,"day 129; teacher summary from unit plan field 10 pages, no quotations; fallback two invented towns; real records; sources 129A to 129F",written,
 science-grade-7,u06-1,132,case,"Arizona and Maryland state temperature and precipitation records, 1901 to 2020","day 132; unit plan field 10 source row, numbers source to check; real records; sources 132A and 132B",written,
 science-grade-7,u06-1,133,case,"X129-X133 exits: Pine Hollow spring, Lake Tamsin, four T or E sentences, Lake Corran ice days, Mill Run paving",E129 to E133; invented for practice; exit only,written,
-science-grade-7,u06-2,134,investigation,"lamp and matched cup evaporation demonstration, readings at 0, 10, 20, 30 minutes read aloud, each student graphs","day 134; balance step checked day before, printed record as fallback; review of science-grade-7 unit 1 room balance and science-grade-7 u02-2 probe thermometer, planned only; day 134; teacher only at the tray; spare record in the opener",written,
+science-grade-7,u06-2,134,investigation,"warm and cool matched cup evaporation test, readings at 0, 10, 20, 30 minutes read aloud, each student graphs",day 134; teacher only at the tray; spare record in the opener; review of science-grade-7 unit 1 scale and science-grade-7 u02-2 probe thermometer,written,
 science-grade-7,u06-2,134,term,evaporation,"review of science-grade-6 u02-2 day 27, days 134, 135; planned only; review of science-grade-6 u02-2 day 27, days 134, 135",written,no
 science-grade-7,u06-2,136,term,recharge: water refilling the ground from rain and snowmelt,"taught day 136, used day 138",written,yes
 science-grade-7,u06-2,135,model,moisture transport: vapor carried by moving air falls where air rises and cools,"day 135; review of science-grade-6 u03-4 circulation tray, planned only; day 135, a loop of air from the side; review of science-grade-6 u03-4",written,
 science-grade-7,u06-2,136,case,"June snow, September Arctic sea ice and sea level records, and an invented groundwater record (90, 80, 70 cubic meters)","day 136; unit plan field 10 source rows, numbers source to check; day 136; sources 136A to 136C",written,
 science-grade-7,u06-2,138,case,"X134-X138 exits: sun and shade dishes, sea, plain and mountain map, Ardel Mountain snow, Holt Reservoir, Sorrel Valley wells","E134 to E138, day 138; invented for practice; exit only",written,
-science-grade-7,u06-3,,skill,"percent change applied to gas, population and use records","day 139; review of grade 7 math percent increase, days 47 to 68, planned only",planned,
-science-grade-7,u06-3,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,"taught day 140; review of science-grade-7 s06 planned row, planned only",planned,yes
-science-grade-7,u06-3,,term,correlation and mechanism,taught day 141,planned,yes
-science-grade-7,u06-3,,model,paper carbon input and output cards with matching temperature cards,day 140; energy-balance tool spec only,planned,
-science-grade-7,u06-3,,case,"Mauna Loa carbon dioxide, global methane, water-use table, Dome C ice-core records","days 139, 141, 142; unit plan field 10 source rows, numbers source to check",planned,
-science-grade-7,u06-3,,case,"exit cases, invented for practice: valley gas 40 to 50 parts per billion, gases Q and R, Cape Linnet sea warming, lake-mud warming record",E139 to E142,planned,
+science-grade-7,u06-3,139,skill,"percent change applied to gas, population and use records","day 139; review of grade 7 math percent increase, days 47 to 68, planned only; day 139; divide by the starting value; review of math days 47 to 68",written,
+science-grade-7,u06-3,140,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,"taught day 140; review of science-grade-7 s06 planned row, planned only; taught day 140, used days 141, 142, 146",written,yes
+science-grade-7,u06-3,141,term,correlation and mechanism,"taught day 141; taught day 141, used day 142",written,yes
+science-grade-7,u06-3,140,model,"coin model: 8 packets of infrared energy leave the ground, one flip for each packet that a gas absorbs","day 140; energy-balance tool spec only; day 140; three airs; heads out to space, tails back to the ground",written,
+science-grade-7,u06-3,139,case,"Mauna Loa carbon dioxide, global methane, United States population and water per person, 1985, 2000, 2015","days 139, 141, 142; unit plan field 10 source rows, numbers source to check; day 139; real; sources 139A to 139C",written,
+science-grade-7,u06-3,142,case,"X139-X142 exits: valley gas 40 to 50 parts per billion, gases Q and R, Cape Linnet sea warming, lake-mud warming record",E139 to E142; invented for practice; exit only,written,
 science-grade-7,u05-1,,term,population: the number of one kind of organism living in one area at one time,taught day 97; not the size of any one animal,planned,yes
 science-grade-7,u05-1,,term,"land use: what people use an area of land for, such as forest, farm or town",day 97,planned,yes
 science-grade-7,u05-1,,model,class forest model (food web and matter cycling),"review of science-grade-7 u04-5, planned only; retrieved day 97",planned,
@@ -484,7 +484,7 @@ science-grade-7,u06-4,,model,"linked rock and plate model: interior energy, melt
 science-grade-7,u06-4,,case,town electricity choice between locally mined coal and wind,review of science-grade-7 u05-6; planned only; day 143 response to readiness,planned,
 science-grade-7,u06-4,,case,"cut hillside, soil in a stream, stream insects",review of science-grade-7 u05-1; planned only; day 144 retrieval,planned,
 science-grade-7,u06-4,,case,equal towns with different energy use and growing town with steady fish catch per person,day 144 invented comparison tables for practice,planned,
-science-grade-7,u06-4,,model,paper carbon input and output cards with matching temperature cards,review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer,planned,
+science-grade-7,u06-4,,model,"coin model: 8 packets of infrared energy leave the ground, one flip for each packet that a gas absorbs",review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer,planned,
 science-grade-7,u06-4,,case,"solar, volcanic and gas records alongside sea ice and snowpack",day 147 invented cause sort and water links for practice,planned,
 science-grade-7,u06-4,,case,"M1 century record of warming, atmospheric gases, solar output, eruptions and combustion","day 148 invented for practice, assessment only",planned,
 science-grade-7,u06-5,,case,forest and ocean uptake changes on the air stock graph,day 149 invented for practice,planned,
@@ -807,3 +807,5 @@ science-grade-7,u05-5,120,case,"salmon stream record with a closed gate, drafted
 science-grade-7,u06-1,133,term,statewide record and local record,,written,yes
 science-grade-7,u06-2,137,case,"Navajo Nation and Ellicott City, six facts sorted into warming or another cause","day 137; real; sources 135A, 135D, 135E, 137A to 137C",written,
 science-grade-7,u06-2,138,case,river delta with a water mark 20 cm higher and a sea 6 cm higher; well and dam,day 138; invented for practice,written,
+science-grade-7,u06-3,141,case,"global temperature, carbon dioxide and output of the Sun, yearly, 1950 to 2018","days 141, 142; real; sources 139A, 141A, 141B",written,
+science-grade-7,u06-3,142,case,"Dome C ice core, 800,000 years of carbon dioxide and Antarctic temperature; rates 1 and 55 parts per million every 100 years","day 142; real; sources 139A, 142A, 142B",written,

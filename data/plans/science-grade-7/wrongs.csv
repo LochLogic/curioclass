@@ -961,10 +961,7 @@ s06-X133,"Paving and floods both went up, so that proves it.",,,B,A match and no
 s06-P134-1,"There is no other cause, because both changed together.",,,B,Two matching changes taken as proof.
 s06-P134-2,Make both cups hot.,,,,Takes away the one change that the test is about. No unit 6 letter.
 s06-P134-3,"Neither cup, because water only leaves when it boils.",,,,Boiling taken for the only way that water leaves. No unit 6 letter.
-s06-P134-4,"Mass lost under the lamp from minute 10 to minute 20, in place of from minute 0.",,,,Subtracts from the last reading and not from minute 0. No unit 6 letter.
-s06-P134-5,"Changed: the lamp, the water and the place.",,,,"Lists more than one change, so the test would not be fair. No unit 6 letter."
 s06-P134-6,The lost water goes through the bottom of the cup.,,,,Leaves out evaporation into the air. No unit 6 letter.
-s06-P134-7,"Nothing, because the cup under the lamp still loses water.",,,B,Skips the comparison that tests the cause.
 s06-P134-8,One line that joins dots and X marks.,,,,Mixes the two cups in one line. No unit 6 letter.
 s06-X134,(b) Nothing. It proves that warming dries out regions.,,,B,Two dishes taken as proof about a whole region.
 s06-P135-1,It shows that windy towns are always dry.,,,B,A small test taken as proof about a whole town.
@@ -1005,7 +1002,6 @@ s06-X138,"Pumping cannot matter, because groundwater never runs out.",,,H,Ground
 s06-X133,The state record shows that more rain caused the floods.,,,,Gives a cause that the state record does not support. No unit 6 letter.
 s06-P138-5,Yes for all three causes.,,,B,A possible cause taken as a measured one.
 s06-P138-4,Three solid arrows.,,,B,A possible cause taken as a measured one.
-s06-P134-10,The lamp cup lost water and the other cup lost none.,,,,Misses that the cooler water evaporates too. No unit 6 letter.
 s06-P134-9,"The cups leave out nothing, because water is water.",,,B,A small model taken as proof about the whole system.
 s06-P139-1,"Nothing, because groundwater never runs out.",,,H,Groundwater taken as a supply without limit.
 s06-P139-2,"11 percent, from 8 divided by 72.",,,,Divides by the new count. No unit 6 letter.
@@ -1029,9 +1025,13 @@ s06-P140-9,"An arrow to the sea, because all water shrinks when it gets warmer."
 s06-X140,"It warms, because the Sun gets brighter.",,,C,Puts the change in the energy that comes in.
 s06-X140,"It warms, because gas Q lets more sunlight in.",,,,Changes the sunlight and not the energy that leaves the ground. No unit 6 letter.
 s06-X140,"It stays the same, because the energy passes through.",,,,Uses the description of gas R. No unit 6 letter.
+s06-P134-4,"Mass lost by the warm cup from minute 10 to minute 20, in place of from minute 0.",,,,Subtracts from the last reading and not from minute 0. No unit 6 letter.
+s06-P134-5,"Changed: the water, the cup and the place.",,,,"Lists more than one change, so the test would not be fair. No unit 6 letter."
+s06-P134-7,"Nothing, because the warm cup still loses water.",,,B,Skips the comparison that tests the cause.
+s06-P134-10,"The warm cup lost water, and cool water does not evaporate.",,,,Misses that the cooler water evaporates too. No unit 6 letter.
 s06-P141-1,It turns into sunlight.,,,,Mixes up the energy that comes in and the energy that leaves. No unit 6 letter.
 s06-P141-2,"Yes, because it was a record summer.",,,A,One event taken as a trend.
-s06-P141-3,M for all six.,,,B,Two things that change together taken as a mechanism.
+s06-P141-3,M for all five.,,,B,Two things that change together taken as a mechanism.
 s06-P141-4,"The Sun has high points, so it caused the warming.",,,C,Reads a short swing as a lasting rise.
 s06-P141-5,Carbon dioxide went up and then the temperature went up.,,,B,Repeats the match and gives no mechanism.
 s06-P141-5,More sunlight gets in through the carbon dioxide.,,,,Changes the sunlight and not the energy that leaves. No unit 6 letter.
@@ -1046,9 +1046,9 @@ s06-P142-1,"Nothing more, because both went up.",,,B,A match taken as proof.
 s06-P142-2,"The very warm year, because it is the highest.",,,A,One year taken as a trend.
 s06-P142-3,About 100 years.,,,,Leaves out that the scale counts thousands of years. No unit 6 letter.
 s06-P142-4,It is about the same as the old peaks.,,,,Does not compare the line with the scale. No unit 6 letter.
-s06-P142-5,"Past 70, recent 110.",,,,Compares the amounts and not the rates. No unit 6 letter.
-s06-P142-6,Temperatures are rising because carbon dioxide and temperature both went up.,,,B,A match with no mechanism.
-s06-P142-6,The Sun got brighter.,,,C,Does not fit the record of the Sun.
-s06-P142-7,"The student is right, because it always goes up and down.",,,,Leaves out how fast the change is. No unit 6 letter.
-s06-P142-8,How cold Antarctica was in the past.,,,,The graph does show this. No unit 6 letter.
+s06-P142-5,How cold Antarctica was in the past.,,,,The graph does show this. No unit 6 letter.
+s06-P142-6,"Past 70, recent 110.",,,,Compares the amounts and not the rates. No unit 6 letter.
+s06-P142-7,Temperatures are rising because carbon dioxide and temperature both went up.,,,B,A match with no mechanism.
+s06-P142-7,The Sun got brighter.,,,C,Does not fit the record of the Sun.
+s06-P142-8,"The student is right, because it always goes up and down.",,,,Leaves out how fast the change is. No unit 6 letter.
 s06-X142,"The past warming was faster, because 4 is more than 1.",,,,Compares the amounts and not the rates. No unit 6 letter.

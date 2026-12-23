@@ -222,4 +222,4 @@ from_day,to_day,what,where,minutes,error,note
 139,140,s06-X139,Warm-up,2,,"A right answer is read aloud with both steps: the difference, then divide by 40."
 140,141,s06-X140,Warm-up,2,C,A right answer is read aloud with the energy path from the ground.
 141,142,s06-X141,Warm-up,2,B,"Two right answers are read aloud, each with its years."
-142,143,s06-X142,Warm-up,2,,Returned with one written line. A right answer is read aloud with both rates.
+142,143,s06-X142,On your own,5,,"Returned with one written line. A right answer is read aloud with both rates, and the group marks equal steps of 100 years."
