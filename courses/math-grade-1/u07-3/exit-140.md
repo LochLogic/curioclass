@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 7.3
 version: draft 1, not yet taught
 credit: ours
-teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Read the labels before collecting the first response. Then uncover the pair for comparing.
+teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Read the labels before collecting the first response. Keep the lower half folded under until then; unfold it for comparing.
 ---
 # Exit ticket 140
 

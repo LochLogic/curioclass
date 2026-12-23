@@ -26,7 +26,7 @@ body.student{font-size:18pt;line-height:1.17}
 <p>Stars</p><p style="letter-spacing:.19em">★★★★★★★★★★★★★★</p>
 <p>Moons</p><p style="letter-spacing:.19em">☾☾☾☾☾</p>
 <p>Claim &nbsp; The number of star votes is odd.</p>
-<p>Fix the star claim with pair marks.</p><p>My label &nbsp; Odd &nbsp; Even</p>
+<p>Check the star claim. Mark pairs and circle Odd or Even.</p><p>My label &nbsp; Odd &nbsp; Even</p>
 <p>Which double equation counts the star votes?</p><div class="space" style="height:1.65em"></div></div>
 <div class="panel"><p><b>Fact card</b></p><svg xmlns="http://www.w3.org/2000/svg" width="105" viewBox="0 0 105 160" role="img" aria-label="Equal rows of dots."><circle cx="17" cy="16" r="7"/><circle cx="52" cy="16" r="7"/><circle cx="87" cy="16" r="7"/><circle cx="17" cy="48" r="7"/><circle cx="52" cy="48" r="7"/><circle cx="87" cy="48" r="7"/><circle cx="17" cy="80" r="7"/><circle cx="52" cy="80" r="7"/><circle cx="87" cy="80" r="7"/><circle cx="17" cy="112" r="7"/><circle cx="52" cy="112" r="7"/><circle cx="87" cy="112" r="7"/><circle cx="17" cy="144" r="7"/><circle cx="52" cy="144" r="7"/><circle cx="87" cy="144" r="7"/></svg>
 <p>Claim &nbsp; 5 + 3 = 8 counts the dots.</p>

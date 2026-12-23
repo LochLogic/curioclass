@@ -19,7 +19,7 @@ body.student{font-size:18pt;line-height:1.2}
 @media print{.next{break-before:page}}
 </style>
 
-<div class="cc"><p><b>Roll</b> &nbsp; 1000 cm</p><p>Old name &nbsp; One hundred</p><p>Name &nbsp; ________________________</p><p>Old sum &nbsp; 1 + 0 + 0 + 0</p><p>Expanded form &nbsp; ___________________</p></div>
+<div class="cc"><p><b>Roll</b> &nbsp; 1000 cm</p><p>Old name &nbsp; One hundred</p><p>Name &nbsp; ________________________</p><p>Old sum &nbsp; 1 + 0 + 0 + 0</p><p>Expanded form &nbsp; ______ + ______ + ______ + ______</p></div>
 
 <div class="cc"><p><b>Class votes</b> &nbsp; 605</p><p>Old values &nbsp; 6 ones, 0 ones, 5 ones</p><div class="row"><div>6 is worth <span class="slot"></span></div><div>0 is worth <span class="slot"></span></div><div>5 is worth <span class="slot"></span></div></div></div>
 

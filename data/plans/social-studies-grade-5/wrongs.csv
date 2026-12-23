@@ -762,7 +762,7 @@ s07-X100b,Legal permission means everyone agreed.,,,J,Compare with the correspon
 s07-X101,The Court ordered removal.,,,A,Compare with the corresponding idea in the key.
 s07-X101,The treaty proves everyone left willingly.,,,J,Compare with the corresponding idea in the key.
 s07-X102,They claimed control over every nation's land.,,,B,Compare with the corresponding idea in the key.
-s07-X103,Everyone chose a pleasant trip.,,,J,Compare with the corresponding idea in the key.
+s07-X103,Everyone chose to move.,,,J,Compare with the corresponding idea in the key.
 s07-X103b,All followed a single march.,,,K,Compare with the corresponding idea in the key.
 s07-X103b,The nations ceased to exist.,,,C,Compare with the corresponding idea in the key.
 s07-X104,Everyone in each group agreed.,,,D,Compare with the corresponding idea in the key.
@@ -848,8 +848,8 @@ s07-R112FQ,Leaving out names means his whole account is false.,,,F,Check this co
 s07-R112OP,The earlier action had nothing to do with equal treatment.,,,O,Check this component separately. Accept equivalent supported answers.
 s07-R112HUT,They asked. A lamp appeared.,,,H,Check this component separately. Accept equivalent supported answers.
 s07-R112Other,I am done.,,,x,Check this component separately. Accept equivalent supported answers.
-s08-X113a,Which color do I like?,,,G,Mark only this gap. Accept equivalent supported reasoning.
-s08-X113b,I enjoy battle stories.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X113a,Which color do I like?,,,L,Mark only this gap. Accept equivalent supported reasoning.
+s08-X113b,I enjoy battle stories.,,,L,Mark only this gap. Accept equivalent supported reasoning.
 s08-X114,Lincoln founded the whole party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
 s08-X114,The party dispute had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
 s08-X115,They wanted only lower taxes.,,,A,Mark only this gap. Accept equivalent supported reasoning.

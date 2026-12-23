@@ -22,7 +22,7 @@ Is this a square? Circle yes or no.
 
 ## 2
 
-Keep this shape whole in a bigger design.
+Draw this two-triangle square inside a bigger design. Keep it whole.
 
 <pre style="font: 16pt/1.2 monospace;">┌──────┐
 │╲     │

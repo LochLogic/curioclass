@@ -1,9 +1,116 @@
 material,made_day,used_days,kept_in,per,note,scored
 private record,1,1 2 3 4 5 6 7 8 9 10 11 12 13,closed folder,room,"record.md, keep observations private.",no
-flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
 bubble picture,1,1 2 3,picture folder,room,"bubble.md, cover before each exit.",no
 jump card,2,2 3 7 8,picture folder,room,"jump.md, one cue at a time.",no
 station pictures,3,3,picture folder,room,"stations.md, cut apart.",no
 travel pictures,4,4 5 6 7 8,picture folder,room,"travel.md, hold gallop and slide until day 6.",no
 turn card,6,6 8 10 13,envelope,pair,turn.md or a blank scrap. Keep still for requests.,no
 drum,5,5 7 9 10,equipment shelf,room,Clap instead and pair with hand signals.,no
+statue roster,14,14 15 16 17 18 19 20 21 22 23,record.md in closed folder,room,Use existing supplies or draw on scrap.,no
+space ring,14,14 17,u01-1/bubble.md in picture folder,room,Use existing supplies or draw on scrap.,no
+statue cards,14,14 15 16 19,poses.md in picture folder,room,Use existing supplies or draw on scrap.,no
+soft places,15,15 16 22 23,equipment area,group,"Five secure mat, fixed carpet or dry even grass places. Use five fixed wall places on hard ground.",no
+move cards,17,17 18 19,moves.md in picture folder,room,Use existing supplies or draw on scrap.,no
+hidden card,16,16,hidden.md in closed sleeve,room,Use existing supplies or draw on scrap.,no
+cue slips,20,20 21,slips.md in private folder,student,Use existing supplies or draw on scrap.,no
+side picture,22,22,side.md in closed sleeve,room,Private. Make five screened copies if needed.,no
+front picture,23,23,front.md in separate sleeve,room,Use existing supplies or draw on scrap.,no
+steady support,14,14 15 16 17 18 19 20 21 22 23,clear wall or braced chair,student,One dedicated space per child needing support.,no
+ball record,24,24 25 26 27 28 29 30 31 32 33 34,private folder,room,record.md. Teacher ratings only. Carry day 31 marks unchanged.,no
+lane marks,24,24 25 26 27 28 29 30 31 32 33 34,flat nonslip places,room,marks.md templates or floor seams. Secure flush. Keep check destinations covered until called.,no
+practice balls,24,24 25 26 27 28 29 30 31 32 33 34,pair places,pair,Soft latex-free balls or snug sock balls. Keep five baseline balls for checks.,no
+space picture,24,24,picture folder,room,Reuse courses/physical-education-grades-k-to-2/u01-1/bubble.md.,no
+roll card,24,24 25 28 29 34,practice sleeve,room,roll.md. Cover before exits.,no
+equipment pictures,24,24 25 34,practice sleeve,room,equipment.md. Cut apart and show singly.,no
+cone pairs,25,25 27 30,outside paths,group,One gate per lane or two floor seams. Days 27 and 30 on short path.,no
+scarves,26,26 27,dry basket,pair,Light cloth or paper scarves.,no
+catch card,26,26 27 28 29 34,practice sleeve,room,catch.md. Show for practice only.,no
+rebound ball,26,26 27 28 29 30 31,dry indoor lane,room,Reserve through day 31. Test before use. Keep in reserve during nonbounce sessions.,no
+bottle pins,28,28 30 31,off walking routes,group,One clean uncapped plastic bottle per lane or upright paper target. Day 31 on short path.,no
+feedback slips,30,30 31 34,private folder,student,slips.md. Draw and read a cue on day 30. Retry on day 31. Use a fresh slip on day 34.,no
+station boxes,31,31 32 33 34 68 69 70,beside lanes,room,Five side bins. Add receiving boxes for checks. Change boxes for repair.,no
+feed supply,32,32 33,sending line,room,Fifteen soft feeds of the practiced type plus five retained rolls. With fifteen total return rolls before feeds.,no
+privacy screens,32,32 33,response spots,student,"Five screens with loose blank shapes, drawing scraps, pencils and familiar communication symbols.",no
+foot record,35,35 36 37 38 39 40 41 42 43 44 68 69 70,private folder,group,record.md. One per five plus extra rows for retries. Carry unscored to days 43 and 44.,no
+soft kick balls,35,35 36 37 38 39 40 41 42 68 69 70,side bins,pair,Fifteen plus fifteen snug sock balls for the hook. Reserve matching sets of five for kicks and taps.,no
+lane markers,35,35 36 37 38 39 40 41 42,side bins,room,"Secure flat marks for five starts, goals, patches, protected bays and review spots. Hide check marks until use.",no
+equipment picture copy,35,35,practice sleeve,room,Reuse courses/physical-education-grades-k-to-2/u03-1/equipment.md for the equipment routine.,no
+kick card,35,35 36 37 38 39 42,practice sleeve,room,kick.md. Show from the side.,no
+tap card,37,37 38 39 42,practice sleeve,room,tap.md. Show the inside edge.,no
+cone symbols,39,39,marker box,group,cones.md. One set per lane on fixed cones or taped paper.,no
+foot slips,39,39 42,private folder,student,slips.md. Cut three sheets per round. Collect after reading.,no
+arrow picture,41,41,closed folder,room,arrow.md. Show privately after kicks. Raise the outlines for touch if needed.,no
+midyear roster,43,43 44 45 123 124 125,teacher folder,group,"Private grid of five names with date, access and feedback. Use nine cue columns in kindergarten. Start a fresh grid with six columns for grade 1.",no
+station shapes,43,43 44,teacher folder,room,"Five sets of flush moon, star and two roof outlines. Keep covered until use.",no
+reminder slips,45,45,teacher folder,student,Fold a scrap with a single drawn cue. Read privately during movement.,no
+paddle record,46,46 47 48 49 50 51 52 53 54 55 56 57 58 59 68 69 70,private folder,room,Six copies for five names each. Record observations directly.,no
+bay marks,46,46 47 48 49 50 51 52 53 54 55 56 57 58 59,floor kit,room,"Flush tape, covered destination marks and separate review spots. Uncover only at use.",no
+short paddles,46,46 47 48 49 50 53 54 55 56 57 58 59 68 69 70,side rack,pair,Fifteen with secure grips. Set out five at once. Use on 50 for tee repair only.,no
+covered floats,46,46 47 48 55 56 59,adult bin,student,Thirty light latex-free balls or adult-prepared cloth-covered balloons after allergy checks. Include repairs.,no
+soft sends,46,46 48 49 50 51 52 53 54 55 56 57 58 59 68 69 70,side bins,room,Soft balls or snug socks. Stage 25 for tee checks plus separate toss supplies. Carry in pairs on 46.,no
+cone tees,48,48 49 50 53 54 55 56 57 58 59 68 69 70,lane ends,room,Five stable reachable tees. Include short path and repair rounds.,no
+rebound balls,50,50 51 52 53 54 55 56 57 58 59 68 69 70,separate bins,room,Five matched to first tries and five different for day 50. Keep sets separate.,no
+wide targets,51,51 52 53 54 55 56 57 58 59 68 69 70,target bin,room,"Five wall sections, flat mats and separate upright check target. Keep destinations covered.",no
+fitted ropes,46,46 51 52 53 54 55 56 57 58 59 68 69 70,size rack,room,"Show one on 46. Eight suitable ropes for one station, five in use at most. Check fit each turn.",no
+paddle card,46,46 47 48 49 53 54 55 59,picture folder,room,paddle.md for guided work only.,no
+goal steps card,53,53 54 55 59,picture folder,room,goal.md for guided choice. On 55 show only after the free interval.,no
+station pictures,53,53 54 55 59,picture folder,room,stations.md. Separate the panels and show only the current practice object.,no
+equipment pictures copy,46,46 59,picture folder,room,Reuse courses/physical-education-grades-k-to-2/u03-1/equipment.md for handling practice.,no
+kick card copy,46,46,picture folder,room,Recall courses/physical-education-grades-k-to-2/u04-1/kick.md with empty hands.,no
+catch card copy,49,49 50,picture folder,room,Use courses/physical-education-grades-k-to-2/u03-1/catch.md for ready hands.,no
+roll card copy,51,51,picture folder,room,Recall courses/physical-education-grades-k-to-2/u03-1/roll.md before demonstrating the toss.,no
+moving record,60,60 61 62 63 64 65 66 67 68 69,private file,room,record.md. Carry the existing stop mark once and knowledge unscored.,no
+circuit boundaries,60,60 61 62 63 64 65 66 67,side bin,room,"Cones or flat tape, with separate response spots out of peer view.",no
+effort strip,60,60 61 62 63 64 65 67,picture folder,student,effort.md. Response choices only.,no
+safe-space and body cues,60,60 61 62 63 64,picture folder,room,cues.md. Cover for exits.,no
+activity sort cards,61,61 62 64,picture folder,pair,sort.md. Cut apart. Rotate single active pictures as stations.,no
+station recall slip,62,62,private folder,student,recall.md. Hold until exit.,no
+face slip pencils,62,62 66,tray,student,Put outside lanes.,no
+ball stations,63,63,picture folder,pair,ball.md. Change one picture at a time.,no
+circuit rebound balls,63,63,side bin,pair,One per pair or mime.,no
+home-activity card,64,64,take-home folder,student,home.md and family.md go together.,no
+two-row face slip,66,66,private folder,student,round.md. Hold until movement.,no
+retry pictures,67,67,picture folder,room,retry.md. Reveal only after recall. Cut apart.,no
+year-end roster,68,68 69 70,teacher folder,group,"Five names, date, access, cue columns, one early option, next cue and day 66 reference. For private feedback only on day 70.",no
+dock marks,68,68 69 70,marker bin,room,"Flush tape for five dots in separate dock squares, river edges, two choice spots per lane and broad boat outlines. Change to separate roads and roundhouses on day 70.",no
+movement roster,71,71 72 73 74 75 76 77 78 79 80,private folder,group,"record.md per five. Keep baseline, conduct and replies private.",no
+space markers,71,71 72 73 74 75 76 77 78 79 80,boundary bin,room,Six visible areas with five places each. Use existing lines or clear landmarks.,no
+whole body cue,71,71 72 73 74,practice folder,room,cues.md. Read aloud. Hide for exits and withdraw before day 75.,no
+owl scene,71,71,closed envelope,room,owl.md only at exit.,no
+review pictures,72,72 73 74,practice folder,room,stations.md. Show only current jobs. Remove before every exit.,no
+dance scarves,73,73 74 75 76 77 78 80,prop bin,pair,One scarf or short paper strip. Trade on stop or trace in air.,no
+effort faces strip,73,73,private folder,student,Reuse courses/physical-education-grades-k-to-2/u06-1/effort.md privately.,no
+den scene,75,75,closed envelope,room,fox.md only at exit.,no
+active break note,75,75,take-home folder,student,family.md in both languages.,no
+choice prompt,76,76,practice folder,room,Read only the first rung of courses/physical-education-grades-k-to-2/u05-1/goal.md. Move to 77 on the short path.,no
+wall slip,77,77 78 79,covered wall,student,wall.md or scrap and crayon. Mix unsigned work. Keep private choices apart. Cover before day 78.,no
+travel record,81,81 82 83 84 85 86 87 88 89 90 123 124,private folder,room,record.md. Six copies per grid. Keep baseline and individual adjustments.,no
+route markers,81,81 82 83 84 85 86 87 88 89 90,equipment bin,room,"Cones and flat tape. New dots on 81, flags on 82, offset boundaries on 83, separate branches on 86, offset gates on 88 and fresh loops on 89.",no
+travel card,81,81 82 83 86 125,practice envelope,pair,travel.md. Hide before exits.,no
+lane sketch,82,82,practice envelope,room,lane.md. Read tip aloud.,no
+travel scarf,85,85 88 89 90,cloth bag,student,Share one per pair on 85 and 88. Teacher uses one on 89. Give each child one on 90.,no
+class map,87,87,practice envelope,room,map.md and marker. Remove before the exit.,no
+turn sheet,87,87 88,private folder,student,turn.md. Cut off arrow before distribution. Attach with a removable tab. Return flat privately on 88.,no
+privacy screens,85,85 86 87 88 89 90,side table,group,Five screened reply places facing teacher outside traffic. Use staggered sightlines if needed.,no
+soft lane ball,85,85,bin,pair,Use a rolled sock if needed.,no
+movement-word pictures,84,84 85 86,practice envelope,room,words.md. Read one panel at a time. Withdraw both cards after 86.,no
+shift record,91,91 92 93 94 95 96 97 98 99 100 101 123 124,private file,group,record.md per five. Keep dated evidence and baseline private.,no
+floor spaces,91,91 92 93 94 95 96 97 98 99 100 101,equipment area,room,Secure nonslip mats or permitted soft ground. One manageable mat for paired deliveries.,no
+shift card,91,91 92 93 97 125,picture folder,pair,shift.md. Read one cue aloud.,no
+station pictures,93,93 95,picture folder,room,stations.md. Show only the current symbol.,no
+flat boundaries,94,94 95 96 98 99 100 101,floor kit,room,Still ropes or flat string and existing stripes. Five separate lanes in practice.,no
+landing card,94,94 95 97,picture folder,pair,landing.md. Model on a spot.,no
+turn ropes,96,96 97 98,rope rack,room,Five fitted skipping ropes only with clearance and permission.,no
+turn pictures,96,96,picture folder,room,turn.md. Discuss the two mistakes separately.,no
+support trace,97,97,drawing tray,student,trace.md or scrap paper and pencil. Give feedback on the next link.,no
+dance record,136,136 137 138 139 140 141 142 143 144 145 146 147 148 149,private folder,group,record.md and pencil. Six named sets and extra observation grids.,no
+dance spaces,136,136 137 138 139 140 141 142 143 144 145 146 147,teacher folder,room,spaces.md. Use clear seams for travel. Live taps or drum.,no
+ear and leader card,136,136 137 138 139 140 141 142 147,practice envelope,room,cues.md. Hide before evidence.,no
+paper scarves,137,137 138 140 143 144 145 146 147,tray,student,Short intact strips or scarves. Five individual check scarves plus station strips. Day 140 on short path.,no
+scarf card,137,137 138 140 147,practice envelope,room,scarf.md. Day 140 for folded practice.,no
+trail slip,137,137,private folder,student,trail.md and pencil or finger trace.,no
+bell flash,137,137,pocket,room,Plain back of a sheet. Exit only.,no
+circle card,139,139 140 147,practice envelope,room,circle.md. Check teaching context before naming.,no
+heel card,141,141 142 147,practice envelope,room,heels.md. Check teaching context before naming.,no
+dance check card,145,145 146,closed envelope,room,check.md. At the first station task only. Read taught names aloud.,no
+private dance slip,146,146 147,folded by name,student,slip.md. Mark one priority and sketch one strength after the checks.,no

@@ -43,11 +43,11 @@ Check all 30 sets. Keep each response separate. Record only what the child shows
 
 **X45a.** A token on a star. Each star stands for one state, fifty today. Not a stripe.
 
-**X45b.** The old flag law gives no reason for the colors, so it does not say blue stands for fairness. A child who adds that people say what colors stand for is credited, but it is not required.
+**X45b.** The old flag law gives no reason for the colors, so it does not say blue stands for fairness. A child who adds that people say what colors stand for is credited, but it is not required. A child who says the law only named the colors, and so did not say blue means fairness, meets.
 
 **X46a.** Circles the eagle on the seal.
 
-**X46b.** Leaders picked the bald eagle for the Great Seal, a bird that lives only in North America. The page says so. Either taught reason, leaders picked it or it lives only in North America, meets.
+**X46b.** Leaders picked the bald eagle for the Great Seal, a bird that lives only in North America. The page says so. Either taught reason, leaders picked it or it lives only in North America, meets. "People say it shows strength" alone does not yet meet: ask, What else does our page say?
 
 **X46c.** Any question the page can answer, such as Who picked it? The child points to the page.
 

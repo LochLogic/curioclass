@@ -47,8 +47,8 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Answer: Tucson, Pima County, Arizona, United States, North America. Kinds: city, county, state, country, continent.
   - Wrong: Pima County contains Arizona. (error E, Does not meet the geographic or source look-for)
   - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
-- **P11-E** asks: Explain whether Card N's nation must be an independent country.
-  - Answer: No. Citizen Potawatomi Nation has its own government today within the United States.
+- **P11-E** asks: Where does Card N's nation govern? Explain whether it must be an independent country.
+  - Answer: It governs in Oklahoma, within the United States. No, it does not have to be an independent country. It has its own constitution and government today.
   - Wrong: Every nation must be an independent country. (error L, Does not meet the geographic or source look-for)
   - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
   - Wrong: Citizen Potawatomi Nation has government only in the past. (error F, Card N describes government today, not only the past)

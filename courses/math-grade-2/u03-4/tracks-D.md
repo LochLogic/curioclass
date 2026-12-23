@@ -10,7 +10,7 @@ teacher_note: Give both unmarked verified tracks and a centimeter ruler. The pic
 
 <style>body.student {font-size:18pt} .student h1 {font-size:22pt;margin-bottom:.2em} .student p {margin:.35em 0} .student table {font-size:18pt} </style>
 
-Two cardboard tracks.
+Two cardboard tracks. Measure each one in centimeters.
 
 How much longer is the long track than the other track? Color the extra part on the long track.
 

@@ -10,7 +10,7 @@ teacher_note: Use the generated half slip only. Collect one independent response
 
 **s02-X36**
 
-Made-up article: Canadian books reached Mexico in April. They are the best books. Could a dated shipping record verify the April shipment? Explain using its needed details.
+Made-up article: Canadian books reached Mexico in April. They are the best books. Could a dated shipping record verify the April arrival? Explain what the record must show.
 
 _________________________________________________________________
 

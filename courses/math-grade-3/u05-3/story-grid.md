@@ -4,7 +4,7 @@ course: math-grade-3
 unit: 5.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold until item 2. For gaps give only the matching scene.
+teacher_note: Hold until item 2. On day 90 the full sheet stays in the folder. Students use only the scenes with circled spaces.
 ---
 # Story Grid
 

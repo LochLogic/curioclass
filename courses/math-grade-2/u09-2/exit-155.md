@@ -27,5 +27,5 @@ body.student {font-size:18pt;line-height:1.15}
 <div class="u9">
 <p>Invented for practice.</p><!-- item s09-X155 -->
 <section class="task"><p>What is 58 plus 26?</p><div class="box" style="min-height:1.25em">Answer</div></section><hr style="border:1px dashed #333"><p>858 + 26</p><!-- item s09-X155b -->
-<section class="task"><p>Show how your first sum helps with this sum.</p><div class="box" style="min-height:2.5em">Hundreds                 Tens                 Ones</div></section>
+<section class="task"><p>Show how your first sum helps with this sum.</p><div class="box" style="min-height:4.2em;display:grid;grid-template-columns:1fr 1fr 1fr"><span>Hundreds</span><span>Tens</span><span>Ones</span></div></section>
 </div>
