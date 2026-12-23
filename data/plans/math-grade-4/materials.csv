@@ -457,9 +457,9 @@ Protractor,141,141 142 143 144 145,math folder,student,Kept for every exit.,no
 Shape cards,141,141 142 143 144 145,teacher folder,pair,"Cards 1 to 8, two sheets a set. Cut before day 141, as the opener shows.",no
 Chart of names,143,143 144 145,classroom wall,room,Written by the teacher from the opener. Covered for every exit and for Shape Folds.,no
 Z shape,144,144 145,teacher folder,room,"Cut before class, 12 cm tall and 10 cm wide.",no
-Around the Shape,146,146,student folder,student,,no
-Measure and Sketch,146,146 147 148 149,teacher folder,student,Saved part of the unit assessment. Full size.,yes 147
-The Missing Side,147,147,student folder,student,,no
+Around the Shape,146,146,teacher folder,room,"One copy. The problems go on one large sheet, or the page is shown. Students work on scrap paper.",no
+Measure and Sketch,146,146 147 149,teacher folder,student,Saved part of the unit assessment. Full size.,yes 147
+The Missing Side,147,147,teacher folder,room,"One copy. The problems go on one large sheet, or the page is shown. Students work on scrap paper.",no
 Shape Sort,147,147 148 149,teacher folder,student,Saved part of the unit assessment. Full size.,yes 148
 Angles and Turns,148,148 149,teacher folder,student,The unit packet.,yes 149
 Repair and New Figures,149,149,student folder,student,Three fronts with one back.,no
@@ -470,11 +470,11 @@ Repair and New Figures,149,149,student folder,student,Three fronts with one back
 Paper protractor,146,146 147 148 149,student folder,student,Full size.,no
 Student rulers,146,146 147 148 149,student desk,student,A folded straight edge stands in.,no
 Paper corner,147,147 148 149,student folder,student,,no
-Paper triangle,147,147,teacher folder,room,"Sides 5 1/2, 5 1/2 and 4 1/2 centimeters, or larger.",no
+Paper triangle,147,147,teacher folder,room,Two equal sides. Folded and cut from one sheet of paper.,no
 Boards,146,146 147,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
-Scrap paper,146,146 147 149,student desk,student,,no
+Scrap paper,146,146 147 149,student desk,student,Two sheets a student on days 146 and 147.,no
 Every Line,145,145,student folder,student,,no
-"Exit slip, day 145",145,145,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 146. courses/math-grade-4/u09-4/exit-145.md",no
+"Exit slip, day 145",145,145,student folder,student,"On the back of Shape Folds, 30 sheets. Print at 100 percent. Handed back on day 146. courses/math-grade-4/u09-4/exit-145.md",no
 Wall list,128,128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149,classroom wall,room,Unit 9. Turned to the wall for each exit.,no
 Math folder,128,128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 149,desks,student,Unit 9. Practice pages and returned slips go in.,no
 Unit 9 Record,128,128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149,teacher folder,room,,no
@@ -500,5 +500,5 @@ Second-color pencils,139,139,teacher desk,student,"One for each student in the s
 Thin paper,144,144 145,student desk,student,Two sheets a student each day. Any paper that shows a line through it.,no
 Scissors,144,144,teacher desk,room,"One pair, for the teacher. Cuts the Z shape and half a leaf.",no
 Thin paper,146,146,student desk,student,Two sheets a student. Any paper that shows a line through it.,no
-Large letter X,146,146,teacher folder,room,"One, drawn with a ruler from two 8 cm segments that cross at their middles, taller than wide. The small group traces it.",no
-"Chart of names, covered",146,146 147 148 149,teacher desk,room,"The chart from day 143. Covered for the saved parts, the packet and the exits.",no
+Chart of names,146,146 147 148 149,teacher desk,room,"The chart from day 143. Covered for the saved parts, the packet and the exits.",no
+Large protractor,146,146 147 148,teacher desk,room,The class protractor from section 9.2. Covered for the saved parts and the packet.,no

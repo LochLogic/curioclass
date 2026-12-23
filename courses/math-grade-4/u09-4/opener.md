@@ -33,7 +33,7 @@ Print one copy each of Board Figures and the Practice Key.
 | 142 | Find the Right Triangles | exit slip, boards, scrap paper, rulers, one set of shape cards, Board Figures |
 | 143 | Every Name That Fits | exit slip, boards, scrap paper, rulers, shape cards, a large sheet for the chart, Board Figures |
 | 144 | Fold and Match | exit slip, boards, scrap paper, thin paper, rulers, shape cards, scissors for you, the Z shape, Board Figures |
-| 145 | Every Line and Shape Folds, on two separate sheets | exit slip, boards, scrap paper, thin paper, rulers, shape cards, the Z shape, Board Figures |
+| 145 | Every Line; Shape Folds, with the exit on its back | boards, scrap paper, thin paper, rulers, shape cards, the Z shape, Board Figures |
 
 The paper corners and the protractors stay in the math folders. Thin paper is any paper that shows a line through it, such as tracing paper or thin copy paper.
 
@@ -58,7 +58,7 @@ Do not fold a square, a rectangle or a parallelogram that is not a rhombus in th
 
 ## Absent students
 
-A student who was absent the day before sits with the small group in On your own, and does problem 1 of the missed page with you. The student takes today's exit. The missed exit is not made up, and its cell on the record stays blank. The page for day 145 tells what to do when a student misses Shape Folds.
+A student who was absent the day before sits with the small group in On your own, and does problem 1 of the missed page with you. The student takes today's exit. The missed exit is not made up. The day 145 page tells what to do about Shape Folds.
 
 ## Teacher: errors to watch
 
@@ -71,10 +71,6 @@ A student who was absent the day before sits with the small group in On your own
 - AA: stops after the first line of symmetry.
 - W and X come from section 9.3. They are repaired on day 141.
 
-## Marking
+## Marking and exits
 
-Plan on 10 to 15 minutes a day for 30 students. Each day page names the one thing to look for first. On day 145 you sort the exits in class, and Shape Folds takes about 15 minutes after class.
-
-## Exits
-
-Read each exit aloud once. Students keep a ruler, the paper corner and the protractor. Turn the wall list to face the wall. Do not say what a word means, and do not point to a side or an angle. On days 141 to 144, sort the slips into three piles: has it, nearly, not yet. The piles choose the next day's small group.
+Plan on 10 to 15 minutes a day for 30 students. Each day page names what to look for first. Read each exit aloud once. Turn the wall list to face the wall. Do not say what a word means, and do not point to a side or an angle.
