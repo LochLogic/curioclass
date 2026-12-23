@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**2. Then talk.** How would you describe Neri’s response to Bo?
+**2. Then talk.** How would you describe Neri’s response to Bo? Point to a sentence, take turns, and add a reason or a question.
 
 | What my partner meant |
 |---|
