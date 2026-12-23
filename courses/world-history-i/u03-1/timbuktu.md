@@ -24,15 +24,15 @@ Your sheet for day 33.
 
 - First, travelers by land and by river met there. They stored goods.
 - Then it became a market. Traders came from Wagadu, and later from every region.
-- Scholars and rich families moved there. Some had roots in Egypt and Morocco.
+- Scholars and rich families moved there from many lands, such as Egypt and Morocco.
 
-**Mansa Musa.** He went to Mecca in 1324. On his way home he took Timbuktu. He had a palace and a great mosque built there.
+**Mansa Musa.** He went to Mecca in 1324. On his way home he took Timbuktu. He had a palace and a great mosque built there. Al-Sa'di says that the first imams, or prayer leaders, of this mosque were Black scholars.
 
-**The builder of Sankoré.** Sankoré was a mosque where scholars taught. Al-Sa'di says that people told him a rich woman paid to build it, because she wished to do good. He did not know her name or the date.
+**The builder of Sankoré.** Sankoré was a mosque where scholars taught. Al-Sa'di says that people told him a rich woman paid to build it, because she wished to do good. He gives no name, and he did not know the date.
 
-**A teacher who lent his books.** Ahmad Baba, a scholar of Timbuktu, wrote about his teacher, Muhammad Baghayogho, who lived in the 1500s. Baghayogho bought books and paid to have others copied. He lent his rarest books, even to students he did not know. He never asked for them back.
+**A teacher who lent his books.** Ahmad Baba, a scholar of Timbuktu, wrote about his teacher, Muhammad Baghayogho, who lived in the 1500s. Baghayogho bought books and paid to have others copied. He lent his rarest books, even to students he did not know. He never asked for them back. In 2003 his family opened a library in Timbuktu.
 
-*Summaries by Curio Class from al-Sa'di, Tarikh al-Sudan, in the French translation of 1900, and from the Tombouctou Manuscripts Project, University of Cape Town.*
+*Summaries by Curio Class from al-Sa'di, Tarikh al-Sudan, in the French translation of 1900, the Tombouctou Manuscripts Project, University of Cape Town, and Mukhtar bin Yahya al-Wangari, a member of Baghayogho's family.*
 
 
 <div style="page-break-before:always"></div>
@@ -53,6 +53,6 @@ Your sheet for day 33.
 
 **What is in the books?** A **manuscript** is a text written by hand. Timbuktu's scholars copied books and wrote their own, about faith and many other subjects.
 
-**The families today.** Families in Timbuktu have kept manuscripts for hundreds of years, and they still do. In 2012 armed groups took over the city. Abdel Kader Haidara looks after his family's library, the Mamma Haidara Library. He led people who carried more than 200,000 manuscripts from 36 libraries to safety, by boat and by truck. Other owners hid their books in the city.
+**The families today.** Families in Timbuktu have kept manuscripts for hundreds of years, and they still do. When France ruled the area, some hid their books so that Europeans would not take them away. In 2012 armed groups took over the city. Abdel Kader Haidara looks after his family's library, the Mamma Haidara Library. To keep the books safe, he led people who carried more than 200,000 manuscripts from 36 libraries to the city of Bamako, by boat and by truck. Other owners hid their books in the city.
 
-*Summary by Curio Class from the Hill Museum and Manuscript Library.*
+*Summary by Curio Class from the Hill Museum and Manuscript Library and from Abdel Kader Haidara.*

@@ -20,13 +20,13 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P31-3** Hereditary rule: power passes within the ruler's family. Dynasty: a family that rules one after another. Kingdom: a land with one king or queen. Empire: one government over several peoples or lands. Feudal society: land held in return for service. Accept any wording with the same meaning.
 
-**s03-P31-4** In Mali it passed from Musa to his brother at one point. In Takadda it would pass to the sultan's sister's sons. The word lets us compare who inherits power in different places. Accept how families keep power, or who counts as an heir.
+**s03-P31-4** In Mali, Musa's brother Suleyman ruled some time after him. In Takadda it would pass to the sultan's sister's sons. The word lets us compare who inherits power in different places. Accept how families keep power, or who counts as an heir.
 
 ## Day 32
 
 **s03-X32** Any two that fit: he taxes goods that pass through Dara; he takes fees in the market towns or makes them send tribute; he buys iron or cloth and sells it on for more; traders pay him to keep the road safe. (I)
 
-**s03-X32b** They were taken by force and lost their freedom. They were listed with goods, to be sold. Accept captured, taken from home, enslaved, or made to walk. The answer must be about people and must name force or lost freedom. (J)
+**s03-X32b** They were taken by force and lost their freedom. They were listed with goods, to be sold. Accept captured, taken from home, enslaved, or made to walk. The answer must be about people and must name force or lost freedom. The word captives alone is not enough. (J)
 
 **s03-P32-1** They meet at the desert's edge or at wells and oases, where there is water. Accept that they cross only on certain routes, or travel in groups with camels.
 
@@ -64,7 +64,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P34-2** The line goes from Great Zimbabwe to Sofala and up the coast to Kilwa. Merchants then sold the gold across the ocean. Cloth, beads or porcelain came back. (C)
 
-**s03-P34-3** Any two: Axum was earlier, was on the Red Sea, had one king, and its kings became Christian. The Swahili towns were later, were on the Indian Ocean, each had its own ruler, and many people were Muslim. Each difference needs both sides, said or clearly meant. (H)
+**s03-P34-3** Any two: Axum was earlier, was on the Red Sea, had one king, and its king Ezana became Christian. The Swahili towns were later, were on the Indian Ocean, each had its own ruler, and many people were Muslim. Each difference needs both sides, said or clearly meant. (H)
 
 **s03-P34-4** Under the stone town was an older African town with the same plan. Accept the row of earth mosques that goes back to the 700s, if the student says that the town was already there. (K)
 
@@ -74,7 +74,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Five words for power.** Case 4 is an empire. The order for a council means that rule does not pass by birth alone. Accept a student who says so.
 
-**Gold, salt and people.** The salt line goes south from the salt mines, and the gold line goes north from the goldfields. Underline “made to go with it.” Circle the missing names, homes or words.
+**Gold, salt and people.** The salt line goes south from the salt mines, and the gold line goes north from the goldfields. Underline “made to go with it.” Circle “six hundred.”
 
 **Timbuktu: trade, rulers and books.** T is for the travelers and traders. R is for Mansa Musa, Sunni Ali, Askia Muhammad and Askia Daoud. S is for al-Sa'di, Ahmad Baba and Baghayogho. F is for the rich woman, Abdel Kader Haidara and the families.
 

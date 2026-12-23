@@ -1,13 +1,14 @@
 # Directions for key reads: World History I, unit 3
 
-For the blind key read of days 31 to 34 and 42 to 46, the only days of the unit with written pages: the exits of days
-31 to 34, 42, 43, 44 and 46, the practice of days 31 to 34, and the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no
+For the blind key read of days 31 to 36 and 42 to 46, the only days of the unit with written pages: the exits of days
+31 to 36, 42, 43, 44 and 46, the practice of days 31 to 36, and the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no
 answer and does not say how anything is scored.
 
 ## What the student has at each item
 
 Open each sheet with `view`, naming the item with `--for`. The sheets of days 31 to 34 are in
-courses/world-history-i/u03-1/. The others are in courses/world-history-i/u03-4/.
+courses/world-history-i/u03-1/, and those of days 35 and 36 are in courses/world-history-i/u03-2/. The others are in
+courses/world-history-i/u03-4/.
 
 | Item | What is open |
 |---|---|
@@ -21,6 +22,13 @@ courses/world-history-i/u03-1/. The others are in courses/world-history-i/u03-4/
 | s03-P32-4, s03-P32-5 | gold-salt-people.md, Side 2 |
 | s03-P33-2, s03-P33-3, s03-P33-4, s03-P33-5 | timbuktu.md, both sides |
 | s03-P34-2, s03-P34-3, s03-P34-4, s03-P34-5 | two-coasts.md, both sides; for s03-P34-2 say where the line goes |
+| s03-X35, s03-X35b | nothing is needed: the case is in the first question, and both questions are on one ticket |
+| s03-X36, s03-X36b | nothing is needed: the case is in the questions, and both are on one ticket |
+| s03-P35-1, s03-P36-1 | nothing: they look back to days 12 and 13, which have no written pages yet |
+| s03-P35-2, s03-P35-3, s03-P35-4, s03-P35-5, s03-P35-6 | two-historians.md, both sides |
+| s03-P36-2 | two-historians.md, both sides, and more-sources.md, Side 1 only |
+| s03-P36-3 | more-sources.md, Side 2: read only the source you chose |
+| s03-P36-4 | two-historians.md and more-sources.md, both sides of each |
 | s03-X42-v2, s03-X43-v2, s03-X44-v2 | nothing: the case is in the question; paper to sketch or draw on |
 | s03-X46-v2 | the class parallel timeline (sample below); the source sheets are put away |
 | s03-A1-v2, s03-A2a, s03-A2b-v2, s03-A6 | the assessment paper only; the packet stays covered until Side 2; the folders and option sheets are with the teacher |

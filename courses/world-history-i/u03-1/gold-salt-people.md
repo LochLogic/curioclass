@@ -21,7 +21,7 @@ Your sheet for day 32.
 |---|---|---|
 | When | At its height in the early 1000s | From about 1235; at its height in the 1300s |
 | Who | The Soninke, who called it Wagadu | The Mande, led at first by Sundiata Keita |
-| Gold | Bought gold from the south and sold salt there. Chiefs near the mines ruled the goldfields. | Had its capital near a new goldfield. Let the gold producers partly rule themselves if they sent gold. |
+| Gold | Bought gold from the south and sold salt there. Local rulers near the mines held the goldfields. | Had its capital near a new goldfield. Let the gold producers partly rule themselves if they sent gold. |
 | Trade | Taxed goods, such as copper, that crossed its land. | Took trading towns, such as Timbuktu, Gao and Jenne. |
 
 **Tribute** is goods or money that a weaker people must send to a stronger ruler. A **caravan** is a group that crosses the desert together.
@@ -39,11 +39,12 @@ Your sheet for day 32.
 
 *Both: summaries by Curio Class from World History, Volume 1, OpenStax, 2022.*
 
-**Ibn Battuta, 1353.** He was a traveler from Morocco who wrote in Arabic for readers at home. He visited Takadda, a town that sold copper.
+**Ibn Battuta, 1353.** He was a traveler from Morocco. He told his story in Arabic to a writer at home. He visited Takadda, a town that sold copper.
 
 - Enslaved men and women dug the copper there and melted it.
+- He bought an enslaved woman there himself. Later he let the seller cancel the sale.
 - He left Takadda in a large caravan. About six hundred enslaved girls and women were made to go with it.
-- For three days there was no water. Then came fifteen days of desert with a little water, and more weeks of travel after that.
+- For three days there was no water. Then came fifteen days of desert that did have water, and more weeks of travel after that.
 - He gives a number for the girls and women. He gives no names.
 
 *Summary by Curio Class from Ibn Battuta, in the French translation of 1858.*

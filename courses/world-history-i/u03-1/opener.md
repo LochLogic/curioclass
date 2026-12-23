@@ -17,7 +17,9 @@ Students learn five words for power. Then they meet Ghana, Mali, Songhai, Axum, 
 
 **With care.** Say "enslaved people," and say what was done to them: they were captured, sold, and forced to walk, sail and work. Never list people with goods without saying so. Do not act out a sale, a raid or a march. Do not ask any student to speak for a group. Any student may pass in talk.
 
-**Living peoples.** The Soninke, Mande, Songhai, Tuareg, Swahili and Shona peoples live today. So do the families who keep Timbuktu's manuscripts. Use the present tense for them.
+**What may come up.** "Africans sold their own people": people then saw themselves as Soninke, Mande or people of Lamlam, not as one people, and rulers and merchants chose to do this. "Which slave trade was worse?": we do not rank them; unit 6 compares how they worked. "Is this about Islam?": people of several faiths bought and sold people, and Muslim scholars such as Ahmad Baba wrote against enslaving free Muslims. If a student is upset, let the student step away, and check in privately.
+
+**Living peoples.** The Soninke, Mande, Songhai, Tuareg, Swahili and Shona peoples live today. So do the peoples of Ethiopia and Eritrea, where Ge'ez is still used in church. So do the families who keep Timbuktu's manuscripts. Use the present tense for them.
 
 **In their own terms.** Tell what each state did and why it worked. Do not measure it against Europe. People in Africa founded and ruled every place in this section. Imported goods show trade.
 
