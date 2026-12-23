@@ -19,7 +19,7 @@ Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line f
 
 Prompt: Reading 36, phrasing: scored from your reading. Write nothing here.
 
-Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
+Answer: reads prose and poetry accurately (one or two slips are fine if the meaning holds) with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
