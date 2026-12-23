@@ -5,6 +5,6 @@ unit: 1.3
 version: draft, not yet taught
 credit: ours
 ---
-# Private reading line
+# Reading line for day 15
 
 The sign faded into obscurity.
