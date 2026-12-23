@@ -257,19 +257,19 @@ science-grade-7,u02-3,38,case,"exit cases, invented for practice: lunch-box warm
 science-grade-7,u02-4,40,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial","day 40; The partner's change is added to the team's own day 39 device, so both paired teams run the same combined device. Questions go back on the sheet.",written,
 science-grade-7,u02-4,41,case,"wax-model cooling compartment, ammonium chloride dissolution, invented for practice",day 41 items 1 and 2 only; never in teaching; Assessment transfer only. Unit 3 readiness is separate.,written,
 science-grade-7,u02-4,40,case,"exit cases, invented for practice: device on a cloth pad, instructions missing the water amount","E39, E40; Set complete day 40. Missing compartment volume is the day 40 exit.",written,
-science-grade-7,u06-4,,term,fossil fuel: carbon from living things buried and pressed over millions of years (day 143),,planned,yes
-science-grade-7,u06-4,,term,deposit (day 143),,planned,yes
-science-grade-7,u06-4,,term,"per-person use: resource used by each person, beside population (day 144)",,planned,yes
-science-grade-7,u06-4,,term,carbon stock and carbon flow: stored amount against yearly rate (day 146),,planned,yes
-science-grade-7,u06-4,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-6 u04-5 day 114; planned only; day 143 retrieve,planned,no
-science-grade-7,u06-4,,model,plate-model,review of science-grade-6 s04; planned only; days 143 and 145,planned,
-science-grade-7,u06-4,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u03-4 and u04-1; planned only; day 146,planned,no
-science-grade-7,u06-4,,model,lifetime strip: formation time against extraction time (day 143),,planned,
-science-grade-7,u06-4,,model,carbon model with input-output cards and arrow widths (day 146),,planned,
-science-grade-7,u06-4,,model,bathtub card: stock rises while input exceeds removal (day 146),,planned,
-science-grade-7,u06-4,,case,invented oil-field and gas-field maps (day 143),invented for practice,planned,
-science-grade-7,u06-4,,case,"invented resource map: river-gravel gold, salt bed, sandy aquifer, hillside soil (day 145)",invented for practice,planned,
-science-grade-7,u06-4,,case,"exit cases: coal Region Q, Town V water use, copper by volcanoes, cleared forest, dry inland basin (days 143 to 147)",exit only; never reuse in practice,planned,
+science-grade-7,u06-4,143,term,fossil fuel: carbon from living things buried and pressed over millions of years (day 143),day 143 maps and steps,written,yes
+science-grade-7,u06-4,143,term,deposit (day 143),"teacher word; students say ""place""",written,yes
+science-grade-7,u06-4,144,term,"use per person: the amount for each one, beside the number of people (day 144)",day 144 Launch,written,yes
+science-grade-7,u06-4,146,term,carbon stock and carbon flow: stored amount against yearly rate (day 146),day 146 Launch and rounds,written,yes
+science-grade-7,u06-4,143,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-6 u04-5 day 114; planned only; day 143 retrieve; review of grade 6; day 143 item 3,written,no
+science-grade-7,u06-4,145,model,plate-model,review of science-grade-6 s04; planned only; days 143 and 145; review of grade 6; day 143 Together and day 145 place A,written,
+science-grade-7,u06-4,146,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u03-4 and u04-1; planned only; day 146; review of units 3 and 4; day 146 item 2 and rounds,written,no
+science-grade-7,u06-4,143,model,lifetime strip: formation time against extraction time (day 143),one box is 80 years,written,
+science-grade-7,u06-4,146,model,"carbon counters: 20 units in the air, three rounds of in and out, then arrows on a picture (day 146)","invented numbers, real paths",written,
+science-grade-7,u06-4,146,model,tub with water running in and out: the stock rises while more goes in than comes out (day 146),day 146 Launch,written,
+science-grade-7,u06-4,143,case,invented oil-field and gas-field maps (day 143),invented for practice,written,
+science-grade-7,u06-4,145,case,"cut through the land: river-gravel gold, salt bed, groundwater in sand, hillside soil (day 145)",invented for practice,written,
+science-grade-7,u06-4,147,case,"exit cases: coal Region Q, Town V water use, copper by volcanoes, cut forest, shrinking lake (days 143 to 147)",exit only; never reuse in practice,written,
 science-grade-7,u06-5,152,term,baseline and trade-off (days 152 and 153),criterion is review of science-grade-6 u05-3 day 124; planned only; review: baseline science-grade-4 u04-1 day 59; trade-off day 38,written,yes
 science-grade-7,u06-5,152,term,criteria and constraints,review of science-grade-6 u05-3 day 124 and science-grade-7 unit 5 design checklist; planned only; day 152; review of days 33 and 107,written,no
 science-grade-7,u06-5,150,case,invented household profiles: heating and food waste (day 150),supplied only; no student home data,written,
@@ -470,14 +470,14 @@ science-grade-7,u05-6,127,case,E5 seed tray water trials and seabird nesting pai
 science-grade-7,u05-6,128,case,town electricity choice between locally mined coal and wind,"invented for practice, day 128 unit 6 readiness only, repair day 143",written,
 science-grade-7,u05-6,128,term,renewable: naturally replenished on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",written,no
 science-grade-7,u05-6,128,term,nonrenewable: finite supply not replaced on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",written,no
-science-grade-7,u06-4,,term,renewable: naturally replenished on human timescales,review of science-grade-4 u02-4 day 31; day 143 readiness response,planned,no
-science-grade-7,u06-4,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",review of science-grade-6 u04-3 day 107; days 143 and 145,planned,
-science-grade-7,u06-4,,case,town electricity choice between locally mined coal and wind,review of science-grade-7 u05-6; planned only; day 143 response to readiness,planned,
-science-grade-7,u06-4,,case,"cut hillside, soil in a stream, stream insects",review of science-grade-7 u05-1; planned only; day 144 retrieval,planned,
-science-grade-7,u06-4,,case,equal towns with different energy use and growing town with steady fish catch per person,day 144 invented comparison tables for practice,planned,
-science-grade-7,u06-4,,model,"coin model: 8 packets of infrared energy leave the ground, one flip for each packet that a gas absorbs",review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer,planned,
-science-grade-7,u06-4,,case,"solar, volcanic and gas records alongside sea ice and snowpack",day 147 invented cause sort and water links for practice,planned,
-science-grade-7,u06-4,,case,"M1 century record of warming, atmospheric gases, solar output, eruptions and combustion","day 148 invented for practice, assessment only",planned,
+science-grade-7,u06-4,143,term,renewable: naturally replenished on human timescales,review of science-grade-4 u02-4 day 31; day 143 readiness response; review of grade 4; day 143 Warm-up,written,no
+science-grade-7,u06-4,145,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows","review of science-grade-6 u04-3 day 107; days 143 and 145; review of grade 6; days 143 and 145, in words only",written,
+science-grade-7,u06-4,143,case,town electricity choice between locally mined coal and wind,review of science-grade-7 u05-6; planned only; day 143 response to readiness; day 128 page returned on day 143,written,
+science-grade-7,u06-4,144,case,"cut hillside, soil in a stream, stream insects",review of science-grade-7 u05-1; planned only; day 144 retrieval; day 144 item 2 looks back to unit 5,written,
+science-grade-7,u06-4,144,case,"Fish Bay, steady fish per person, and Mill Town, energy per person cut by half",day 144 invented comparison tables for practice; invented for practice,written,
+science-grade-7,u06-4,146,model,"coin model: 8 packets of infrared energy leave the ground, one flip for each packet that a gas absorbs",review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer; day 146 Share tells carbon arrows from the energy arrows of day 140,written,
+science-grade-7,u06-4,147,case,"solar, volcanic and gas records alongside sea ice and snowpack",day 147 invented cause sort and water links for practice; day 147 real table of three causes; the chain ends in snow and rivers,written,
+science-grade-7,u06-4,148,case,"M1 century record of warming, atmospheric gases, solar output, eruptions and combustion","day 148 invented for practice, assessment only; invented for practice, assessment only",written,
 science-grade-7,u06-5,149,case,forest and ocean uptake changes on the air stock graph,day 149 invented for practice; invented for practice; Case A near the shares in source 149A,written,
 science-grade-7,u06-5,151,case,matched bare and planted hills across three storms,"days 151 and 153 invented sediment series for practice; invented for practice; mud in grams, day 151 only",written,
 science-grade-7,u06-5,152,case,parking-lot drain monitoring and reduction design,day 152 invented for practice; invented for practice,written,
@@ -811,3 +811,4 @@ science-grade-7,u05-2,106,case,"lake water drop, grebe nests and a boat dock","e
 science-grade-7,u05-2,107,case,"sports field on a butterfly meadow, fixed budget","exit s05-X107 day 107, invented for practice",written,
 science-grade-7,u05-5,125,none,"practice and scored day: the two plans are tested once more with counters and clips, then the orchard plans are scored",,written,
 science-grade-7,u06-5,153,term,resilience: how well a town keeps going when trouble comes,taught day 153,written,yes
+science-grade-7,u06-4,147,case,warm gym at a dance; river beside a town that got warmer; one dried stream,invented for practice,written,

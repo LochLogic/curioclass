@@ -1064,7 +1064,6 @@ s06-X143,(a) Coal is everywhere if you dig deep enough. (b) No.,,,F,Coal is take
 s06-X143,"(b) Yes, because new coal keeps forming.",,,G,New coal is taken to keep up with the digging.
 s06-X143,(a) Coal is everywhere if you dig deep enough.,,,F,Coal is taken to be under every place.
 s06-P149-1,I got some wrong.,,,,Names no part of the answer. No unit 6 letter.
-s06-P149-2,“Was the summer of 1998 the hottest one?”,,,A,Still asks about one event.
 s06-P149-3,"The Sun did get brighter, but only a little.",,,C,Keeps the Sun as the cause.
 s06-P149-3,"The gases rose too, so they are the cause.",,,B,Gives the match and no mechanism.
 s06-P149-4,More evaporation means more rain in every place.,,,D,Leaves out the movement of the vapor.
@@ -1079,8 +1078,6 @@ s06-X149,"Plan P goes down by 3, because less carbon enters.",,,E,A cut in what 
 s06-X149,"Plan Q goes down by 4, because more leaves than before.",,,E,Compares two uptakes and not uptake with what enters.
 s06-P150-1,"Down, because the tap is lower.",,,E,A cut in what enters taken as a fall in the amount.
 s06-P150-2,"1,200 plants.",,,,Multiplies and does not share out. No unit 6 letter.
-s06-P150-3,Yes.,,,J,"Goes by the number of people, and gives no reason."
-s06-P150-4,"Hill Street: heat less is rank 1, because 240 is the biggest number printed.",,,,Ranks numbers that cover different times. No unit 6 letter.
 s06-P150-5,"It should be the same, because both have four people.",,,J,Goes by the number of people and not by the use of each home.
 s06-P150-6,"Row 3: 5,400, because each home still uses 2.7.",,,J,Leaves out the change in the number of homes.
 s06-P150-7,Each home must be using more.,,,J,Looks at only one of the two causes.
@@ -1161,3 +1158,9 @@ s06-P147-7,Is it bad that the river is warmer?,,,,A question that no measurement
 s06-P147-8,"It does prove it, because the stream dried up.",,,A,One event is taken for a trend.
 s06-X147,"More evaporation means more rain, so the lake should grow.",,,D,Water that evaporates is taken to fall again in the same place.
 s06-X147,"Carbon dioxide lets more sunlight in, and it dries the lake.",,,C,Extra sunlight is put in place of the energy path.
+s06-M1,"(f) It can, because the flood came after the warming.",,,A,One event is taken as proof of a trend.
+s06-M1,"(c) Carbon dioxide and temperature went up together, so that proves it.",,,B,A match is given with no mechanism.
+s06-M1,"(d) The Sun got brighter, and that is the main cause.",,,C,The record shows no lasting rise in the output of the Sun.
+s06-M1,(e) More evaporation means more rain in every place.,,,D,Vapor is taken to fall again where it left.
+s06-M1,(a) Did a big storm happen?,,,,No measurement here can test a cause of the warming. No unit 6 letter.
+s06-P149-2,“Was there a big eruption in 1991?”,,,A,Asks about one event.
