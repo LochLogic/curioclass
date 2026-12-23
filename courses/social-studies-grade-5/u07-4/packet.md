@@ -8,38 +8,33 @@ teacher_note: Sealed until day 111. Curio Class renderings. Read originals from 
 ---
 # Evidence
 
-**S** Cherokee government predates its bilingual newspaper. In 1832 the Supreme Court heard a case about Georgia's laws in Cherokee territory.
+**S** Worcester v. Georgia, 1832. Georgia's laws on Cherokee land.
 
 **T** Separate treaties cost nations land by 1810.
 
 **M** Mashpee Assembly, June 1833. Members chose their own town officers.
 
-**Routes** West ← Mississippi River ← Southeast, approximate phases
-
-Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Seminole through 1842
+**Routes** Forced west, about: Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Seminole through 1842
 
 **J** Jackson, 1830. Removal would enrich states.
 
 **R** Cherokee petitioners, 1836. Homes threatened, treaty unapproved by nation.
 
-**C** Georgia extended its laws over Cherokee land. More settlers wanted that land.
+**C** Georgia extended laws over Cherokee land settlers wanted.
 
 **Milestones** NJ 1804 · RI 1784 · NY 1799 · NH 1783
 
 VT 1777 · CT 1784 · PA 1780 · MA 1783
 
-**Later** CT: slavery ended 1848. NJ: people still in bondage 1860. NY: slavery ended 1827.
+**Later** CT ended slavery 1848, NY 1827. NJ people still enslaved 1860.
 
-**Map** 1850s schematic, north up. F free state, / slavery legal.
+**Map** 1850s. F free, / slavery legal.
 
-    F Iowa       F Illinois
-    / Arkansas   / Tennessee
-    / Louisiana  / Mississippi
+    F Illinois
+    / Arkansas   / Mississippi
 
 **Thomas Hunter** Schooner, 1835 manifest. Noah Nelson, enslaved, Norfolk to New Orleans.
 
-**Roles** Tubman · Truth · Douglass
-
 **D** Douglass, 1845 antislavery narrative after escape. Facing white listeners burdened him before speech flowed.
 
-**Park** Invented. Residents contest park exclusion in court and broadcast their rally live.
+**Park** Invented. Residents contest park exclusion in court, broadcast rally live.
