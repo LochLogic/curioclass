@@ -588,3 +588,23 @@ math-grade-4,3,courses/math-grade-4/u03-4/assessed-plot.md,2026-12-22,s03-E2a,,d
 math-grade-4,3,courses/math-grade-4/u03-4/assessment-packet.md,2026-12-22,s03-E6 s03-E7,,docs/reviews/math-grade-4/page-delta-math-grade-4-u03-2026-12-22-c.md
 math-grade-4,3,courses/math-grade-4/u03-4/assessment-packet-large-b.md,2026-12-22,s03-E6 s03-E7,,docs/reviews/math-grade-4/page-delta-math-grade-4-u03-2026-12-22-c.md
 math-grade-4,3,courses/math-grade-4/u03-4/exit-44.md,2026-12-22,s03-X44,,docs/reviews/math-grade-4/page-delta-math-grade-4-u03-2026-12-22-c.md
+math-grade-4,3,courses/math-grade-4/u03-4/exit-44.md,2026-12-22,s03-X44 s03-R1,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-1/exit-45.md,2026-12-22,s04-X45,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-2/exit-53.md,2026-12-22,s04-X53,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-3/assessment-packet-b.md,2026-12-22,s04-E2b s04-E3a s04-E3b,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-3/assessment-packet-large-b.md,2026-12-22,s04-E2b s04-E3a,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-3/assessment-packet-large-c.md,2026-12-22,s04-E3b,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-3/assessment-packet-large.md,2026-12-22,s04-E1a s04-E1b s04-E1c,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,4,courses/math-grade-4/u04-3/assessment-packet.md,2026-12-22,s04-E1a s04-E1b,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,5,courses/math-grade-4/u05-3/exit-71.md,2026-12-22,s05-X71,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,5,courses/math-grade-4/u05-4/assessment-packet-large-b.md,2026-12-22,s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,5,courses/math-grade-4/u05-4/assessment-packet-large.md,2026-12-22,s05-E2a s05-E2b s05-E2d,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,5,courses/math-grade-4/u05-4/assessment-packet.md,2026-12-22,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E2d s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,5,courses/math-grade-4/u05-4/exit-76.md,2026-12-22,s05-X76 s05-R1,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,6,courses/math-grade-4/u06-2/exit-86.md,2026-12-22,s06-X86,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,6,courses/math-grade-4/u06-3/exit-90.md,2026-12-22,s06-X90,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,6,courses/math-grade-4/u06-4/assessment-packet-large-b.md,2026-12-22,s06-E2d s06-E3a,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,6,courses/math-grade-4/u06-4/assessment-packet-large-c.md,2026-12-22,s06-E3b,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,6,courses/math-grade-4/u06-4/assessment-packet-large.md,2026-12-22,s06-E1a,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,6,courses/math-grade-4/u06-4/assessment-packet.md,2026-12-22,s06-E1a s06-E1b s06-E2b s06-E2c s06-E2d s06-E3a s06-E3b s06-E3c,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
+math-grade-4,7,courses/math-grade-4/u07-1/exit-98.md,2026-12-22,s07-X98,,docs/reviews/math-grade-4/context-read-math-grade-4-u03-u07-2026-12-22.md
