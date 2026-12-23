@@ -198,7 +198,7 @@ from_day,to_day,what,where,minutes,error,note
 43,44,s02-X43,Launch,0,Q,Return the line with a cue word where it needs work. Share the receiving part's existing allocation.
 43,45,s02-X43 delayed correction,Return,0,,The cue word came back on 44. Fix the line in the first five minutes of Notebook. Share the different-case slot with D44.
 44,45,D44 paper components and dictation,Return,5,,Give written moves; hold five minutes for independent correction. Judge on 46 after revision.
-44,45,D44 formative spelling hand-back,Word,0,,Return the dictation check with a wrong spelling or missing lookup circled. Show only different words for group inspection.
+44,45,D44 formative spelling hand-back,Word,0,,The dictation check came back in Return with a wrong spelling or missing lookup circled. Fix it first in Independent reading. Show only different words for group inspection.
 44,46,D44 eligible revised samples,Return,0,,"Retain the original, written move and independent correction. Judge after class."
 44,62,D44l first five independent reread records,Partner,10,,Two minutes per due child from the collection order. Use prior written feedback; reuse matching fluency evidence.
 45,46,s02-X45,Return,5,C,Return the line with a cue word where it needs work. Independent retry uses a different case.

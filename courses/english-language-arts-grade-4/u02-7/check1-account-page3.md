@@ -15,7 +15,7 @@ Use the account again. Read Four Notes from Room 9.
 
 ## 12
 
-How is How a Poetry Book Is Made put together? Use two details to show it.
+How does the writer organize the account “How a Poetry Book Is Made”? Use two details to show it.
 
 ___________________________________________________________
 
