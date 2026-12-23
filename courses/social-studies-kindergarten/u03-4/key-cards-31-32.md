@@ -19,7 +19,7 @@ Teacher only. Keep this sheet apart from the pictures. Read each child's fixed m
 
 - E4. Shelf between chart and sink. Next to both, or right of the chart and left of the sink, also meets. Both places must be named.
 - E4b. Hooks left of door with sun up. Pointing left with the left arrow counts.
-- For E4 and E4b, missing a reference is error E. Reversal is error F.
+- For E4, missing a reference is error E. For E4b, left alone counts. For either, reversal is error F.
 - E5 and E5b. Door by the hooks. Any top-wall place is far from the door.
 - E6 and E6b. Room map, then a contrast between the room and all of Earth. An error about what the globe can show goes to Maps, error G.
 - E7 and E7b. Both show land and water. The map is flat and the globe round. The map shows all the land at once and the globe has to be turned also meets. Both show the whole Earth, so that is not a difference. Accept another accurate comparison.

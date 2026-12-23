@@ -23,7 +23,7 @@ Make the park and key as described. Supply two tokens and loose matching symbols
 
 **sc2-E1.** Invented for practice, a pretend class, Room 12, said to be made up. The teacher reads: First the children put the crayons in the box. Next they sit on the rug for the goodbye song. Then they line up at the door. Last they wave goodbye. Four shuffled picture cards of those events, all the same size. Mark: put one, two, three and four dots to show the order.
 
-**sc2-E2.** The same four Room 12 cards, now in the right order. Spoken: What happened just before the children lined up? Use a time word, such as first or next.
+**sc2-E2.** The same four Room 12 cards, now in the right order. Spoken: What happened just before the children lined up? Use a time word, such as next, then or before.
 
 **sc2-E3.** A made-up read-aloud, one actor in each scene. The teacher reads: Tavi the turtle packs a bag. Tavi climbs the hill. Tavi eats a snack at the top. Tavi walks home. Four shuffled picture cards. Mark: put one, two, three and four dots to show the order.
 
@@ -59,7 +59,7 @@ For E17 read the two holiday names only. Offer mixed pictures from the familiar 
 
 **sc2-E14b.** The same clay turtle and clay house, clay for only one. Spoken: Why did you pick that one?
 
-**sc2-E15.** Two cards, invented for practice: a pretend sign painter paid by a shop to paint its sign, and customers paying at the shop counter. Spoken: The shop pays the sign painter. Where does the shop get the money to pay? Tell who gives the shop money, and what for.
+**sc2-E15.** Two cards, invented for practice: a pretend sign painter paid by a shop to paint its sign, and customers paying at the shop counter. Spoken: The shop pays the sign painter. Where does the shop get the money to pay? Tell who pays the shop, and what they are paying for.
 
 **sc2-E16.** Two new scene cards, invented for practice. Card one: a girl gives tokens to a stall worker who hands her a jar. Card two: a boy hands a paper fish to a girl who hands him a paper shell, both smiling. Mark: put a dot on the trade.
 

@@ -19,6 +19,6 @@ Teacher only. Keep separate. Use the last grid of the check 1 record sheet. At r
 
 ## Exit ticket for everyone
 
-X33a. The shell is between the plant and the stone. Next to both, or right of the plant and left of the stone, also meets. Both must be named. Pointing at the shell alone leaves the relationship open. X33a2 needs right of the plant from the fixed viewpoint. Check each message separately. Missing a reference goes to error E and reversing direction to error F.
+X33a. The shell is between the plant and the stone. Next to both, or right of the plant and left of the stone, also meets. Both must be named. Pointing at the shell alone leaves the relationship open. X33a2. The stone is right of the plant, with the page this way up. Right alone, or the right arrow alone, counts, because the question names the plant. Check each message separately. For X33a, missing a reference goes to error E. For either question, reversing direction goes to error F.
 
 Mark content help separately from access. Date evidence on the check 1 sheet. Keep a pass open. Carry at most one outstanding card per child into the private turns on days 34 to 36. Check a direction reversal while orienting the strip on day 34.
