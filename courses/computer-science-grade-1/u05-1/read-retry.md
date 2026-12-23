@@ -14,7 +14,7 @@ Say “We made up these people and places for practice.” Read or sign every la
 
 needs.md and helpers.md
 
-Give the four loose pictures for each scene. Name them “camera, player, scanner, scale.”
+Give the four loose pictures for each scene. Name them “scanner, camera, scale, player.”
 
 - “A resident wants to see outside without opening the door.” “Place a helper beside this picture. (Door)”
 - “A pupil wants to hear a recorded story at the listening table.” “Place a helper beside this picture. (Listening table)”
