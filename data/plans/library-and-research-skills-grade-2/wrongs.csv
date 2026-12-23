@@ -103,3 +103,40 @@ s03-X20e,To sell a brush,,,H,Nothing is for sale.
 s03-X20f,The paint pots stand in a row.,,,I,Copies the sentence.
 s03-X20g,Mel,,,J,Title missing.
 s03-X20h,Two lamps that look the same,,,K,Shows two lamps but not how the reports fit.
+s04-X21,What game do you play?,,,E,Leaves the garden topic.
+s04-X21,A wet pot!,,,H,Names a thing and asks for nothing.
+s04-X21,What would you ask? The puddle.,,,H,A topic with no missing information.
+s04-X22,The second asker,,,G,Names a person with no action.
+s04-X22,The first asker asked how to check the soil,,,J,The second asker asked that.
+s04-X23,The fence has stripes. School Flowers and Their Visitors by Curio Class,,,A,"True and credited, but it does not answer the class question."
+s04-X23,A sketch of the guard with no credit,,,B,"Fitting detail, but the source is missing."
+s04-X23,Guard around the stem. Practice gardener interview,,,I,The detail came from the book page.
+s04-X23,A drawing of a ball,,,K,Does not show what happened.
+s04-E1,Our sign is green,,,A,"True, but it does not answer the class question."
+s04-E1,Two findings and one credit,,,B,One source is missing.
+s04-E1,The two credits switched,,,I,Each finding names the other source.
+s04-E1,Water when dry beside a drawing of a ball,,,K,The picture matches neither finding.
+s04-E2,Great colors!,,,C,Praises the look.
+s04-E2,It went through the basket,,,L,The path goes around the basket.
+s04-E2,Tied it to a stake,,,L,"The page shows a guard, not a tie."
+s04-E3a,Our drawing is beautiful,,,D,"Rates the art, not a step."
+s04-E3b,Make our picture prettier,,,D,"Changes the art, not a step."
+s04-E4,Pretty picture,,,C,Praises the look.
+s04-E4,Dots mean beans,,,L,The dot marks peas.
+s04-E5a,What games do you play?,,,E,Leaves the trays.
+s04-E5a,The rows,,,H,Names a topic and asks for nothing.
+s04-E5b,"How do you tell the rows apart?, just after that was told",,,F,The reply already settled it.
+s04-E6,Our group helped,,,G,No person and no action.
+s04-E6,Names the wrong asker,,,J,Gives one child’s question to another.
+s04-X26a,A bell,,,A,"True in the note, but it does not show the support."
+s04-X26a,A vine with no fence,,,K,The picture leaves out what the note says.
+s04-X26b,Vine Watch,,,B,The maker is missing.
+s04-X26b,"Vine Watch, by the bell",,,I,The bell did not make the note.
+s04-X26c,What game do you like?,,,E,Leaves the tie.
+s04-X26c,What did you use?,,,F,The helper already said string.
+s04-X26c,String,,,H,Names a thing and asks for nothing.
+s04-X26d,Lovely sketch,,,C,Praises the look.
+s04-X26d,The vine broke,,,L,The note does not say that.
+s04-X26e,Nice lines,,,D,"Rates the art, not a step."
+s04-X26f,Recorder,,,G,A job name with no action.
+s04-X26f,Tied it,,,J,The other helper tied it.
