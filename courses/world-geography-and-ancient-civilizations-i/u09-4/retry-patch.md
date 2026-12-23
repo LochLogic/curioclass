@@ -12,4 +12,4 @@ A made-up park has the same size as a made-up farm. The park is near the North P
 Answer only the question with your letter. Write on your student page.
 
 - **C.** Why does the park look bigger?
-- **N.** You put this map on a screen and change its colors. Which is bigger now, the park or the farm? Tell how you know.
+- **N.** You put this map on a screen and change its colors. Which is bigger now, the park or the farm? Tell how you know. What does this map still get wrong?

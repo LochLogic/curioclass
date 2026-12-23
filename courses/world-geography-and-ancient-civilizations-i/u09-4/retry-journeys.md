@@ -22,5 +22,5 @@ Answer only the question with your letter. Write on your student page.
 - **V.** A glass bead from India is found in an African village far from the sea. Did one trader have to carry it all the way? Explain.
 - **I.** A guidebook says, “Visit the country of Ghana to see where the kings of ancient Ghana ruled.” What is wrong with that?
 - **R.** A sign says, “The kings of ancient Ghana ruled from Timbuktu.” Fix the sign.
-- **J.** A report says, “Selling people paid for the harbor, so it was right.” What would you write back?
-- **AA.** A captain writes, “I paid a fair price, so I did no wrong.” Who had no say? What does the captain leave out?
+- **J.** A report says, “Money from selling enslaved people paid for the harbor, so it was right.” What would you write back?
+- **AA.** A captain carries enslaved people across the sea. The captain writes, “I paid a fair price, so I did no wrong.” Who had no say? What does the captain leave out?

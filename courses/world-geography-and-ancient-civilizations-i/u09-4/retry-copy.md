@@ -14,6 +14,6 @@ credit: ours
 Answer only the question with your letter. Write on your student page.
 
 - **K.** A made-up family says, “Great-grandmother hid our old books in a clay jar.” What can this story help us learn? How could someone check it?
-- **AC.** A made-up reader says, “The label proves that al-Rasmuki lived in Timbuktu.” What is wrong with that?
+- **AC.** A made-up reader says, “The label is in writing, so the person who wrote it must have met al-Rasmuki.” What is wrong with that?
 - **S.** The label is in writing. Name one thing that it does not tell about the students.
 - **T.** A made-up reader says, “Everyone in West Africa used this book.” Fix the sentence.

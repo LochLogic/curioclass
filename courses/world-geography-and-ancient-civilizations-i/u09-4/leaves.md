@@ -24,6 +24,7 @@ Use these on day 129. They come from different times.
 
 Check that you have
 
+- your answer, which is divided, connected or both
 - two connections, each with its leaf and its time
 - one barrier
 - who was harmed, and how

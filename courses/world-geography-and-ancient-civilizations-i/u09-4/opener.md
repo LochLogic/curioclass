@@ -24,7 +24,7 @@ Students compare told and written records, answer the unit question, take the en
 | 5 | 7 | Page 5 |
 | 6 | 9 | Page 5 for 6.1, then page 6 |
 
-**Before day 131.** Mark the test and the two day 129 papers. Write each letter with its question number. Choose one letter for each student and pull that guide and one retry card.
+**Before day 131.** Mark the test and the two day 129 papers. Write each letter with its question number. A blank answer gets the first letter that the key lists. Choose one letter for each student and pull that guide and one retry card.
 
 | Letter | Guide | Retry card |
 |---|---|---|
