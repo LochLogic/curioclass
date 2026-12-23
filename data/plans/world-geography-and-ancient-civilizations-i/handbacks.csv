@@ -651,3 +651,88 @@ from_day,to_day,what,where,minutes,error,note
 137,138,s10-P137-3,own,0,F,Checked in class. Stays in the folder. No class time of its own.
 139,140,s10-P139-3,own,0,P,Checked in class. Stays in the folder. No class time of its own.
 140,142,s10-P140-2,Return,0,C,Checked in class. Stays in the folder. Returned inside the unit repair.
+142,143,s10-P142-1,Warm-up,0,,Hand back with the day 142 slips at the start of unit 11.
+143,144,s11-P143-1,own,0,I,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+143,144,s11-P143-2,own,0,I,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+143,144,s11-P143-3,own,0,J,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+143,144,s11-X143,own,5,I,Private contrast and independent retry.
+143,144,s11-X143b,own,0,A,Returned with X143 on the same slip.
+144,145,s11-P144-1,own,0,P,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+144,145,s11-P144-2,own,0,P,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+144,145,s11-P144-3,own,0,Q,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+144,145,s11-P144-4,own,0,I,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+144,145,s11-X144,own,5,B,Private contrast and independent retry.
+144,145,s11-X144b,own,0,Q,Returned with X144 on the same slip.
+145,146,s11-R145,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+145,146,s11-P145-1,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+145,146,s11-P145-2,own,0,S,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+145,146,s11-P145-3,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+145,146,s11-X145,own,5,K,Private contrast and independent retry.
+145,146,s11-X145b,own,0,K,Returned with X145 on the same slip.
+146,147,s11-P146-1,own,0,D,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+146,147,s11-P146-2,own,0,T,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+146,147,s11-P146-3,own,0,L,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+146,147,s11-P146-4,own,0,R,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+146,147,s11-X146,own,5,D,Private contrast and independent retry.
+146,147,s11-X146b,own,0,L,Returned with X146 on the same slip.
+147,148,s11-P147-1,own,0,E,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+147,148,s11-P147-2,own,0,T,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+147,148,s11-P147-3,own,0,M,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+147,148,s11-X147,own,5,T,Private contrast and independent retry.
+147,148,s11-X147b,own,0,E,Returned with X147 on the same slip.
+148,149,s11-P148-1,own,0,N,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+148,149,s11-P148-2,own,0,T,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+148,149,s11-P148-3,own,0,N,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+148,149,s11-P148-4,own,0,F,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+148,149,s11-X148,own,5,N,Private contrast and independent retry.
+148,149,s11-X148b,own,0,M,Returned with X148 on the same slip.
+149,150,s11-R149,own,0,F,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+149,150,s11-P149-1,own,0,A,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+149,150,s11-P149-2,own,0,G,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+149,150,s11-X149,own,5,G,Private contrast and independent retry.
+149,150,s11-X149b,own,0,G,Returned with X149 on the same slip.
+150,151,s11-P150-1,own,0,F,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+150,151,s11-P150-2,own,0,U,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+150,151,s11-P150-3,own,0,G,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+150,151,s11-X150,own,5,G,Private contrast and independent retry.
+150,151,s11-X150b,own,0,F,Returned with X150 on the same slip.
+151,152,s11-P151-1,own,0,F,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+151,152,s11-P151-2,own,0,T,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+151,152,s11-X151,own,5,F,Private contrast and independent retry.
+151,152,s11-X151b,own,0,T,Returned with X151 on the same slip.
+152,153,s11-P152-1,own,0,H,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+152,153,s11-X152,own,5,H,Private contrast and independent retry.
+153,154,s11-P153-1,Warm-up,0,T,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+153,154,s11-P153-2,Warm-up,0,O,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+153,154,s11-X153,Warm-up,4,F,Private contrast and independent retry.
+153,154,s11-X153b,Warm-up,0,O,Returned with X153 on the same slip.
+154,156,s11-P154-1,Return,0,T,Peer notes go back with the report. No mark.
+154,156,s11-X154,Return,0,T,Marked during the sitting on day 155.
+154,156,s11-X154b,Return,0,G,Marked during the sitting on day 155.
+155,156,s11-E1-1,Return,1,I,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E1-2,Return,1,I,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E1-3,Return,1,J,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E2-1,Return,1,I,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E2-2,Return,1,P,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E2-3,Return,0,B,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E2-4,Return,0,Q,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E3-1,Return,0,S,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E3-2,Return,0,K,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E3-3,Return,0,K,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E4-1,Return,0,D,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E4-2,Return,0,L,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E4-3,Return,0,R,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E4-4,Return,0,T,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E5-1,Return,0,U,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E5-2,Return,0,F,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E5-3,Return,0,T,Return together in five minutes. Repair one priority in the groups.
+155,156,s11-E5-4,Return,0,G,Return together in five minutes. Repair one priority in the groups.
+154,156,s11-E6-1,Return,0,A,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-2,Return,0,N,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-3,Return,0,E,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-4,Return,0,G,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-5,Return,0,F,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-6,Return,0,H,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-7,Return,0,O,One mark on the Report check. Returned with the report and the log.
+156,159,s11-X156,Return,0,,Read after class. Hand back when check 3 is returned.
+156,159,s11-X156b,Return,0,,Read after class. Hand back when check 3 is returned.
