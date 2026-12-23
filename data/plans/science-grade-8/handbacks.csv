@@ -1,0 +1,49 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-R1 s01-R2,Groups,1,B,Questions 1 and 2 marked after class on day 1.
+1,2,s01-R3 s01-R4,Together,2,,Answers held up and counted; the right answer is read aloud.
+1,5,s01-X1,Groups,7,A,The first model is revised in a new color. Error A is not corrected before day 10.
+2,3,s01-X2,Warm-up,2,F,A right answer to each part is read aloud.
+3,4,s01-X3,Warm-up,2,,A right answer to each part is read aloud.
+4,5,s01-X4,Warm-up,2,,A right answer to each part is read aloud.
+5,6,s01-X5,Warm-up,2,,A right answer to each part is read aloud.
+6,7,s01-X6,Warm-up,2,K,A right answer to each part is read aloud.
+7,8,s01-X7,Warm-up,2,K,A right answer to each part is read aloud.
+8,9,s01-X8,Warm-up,2,D,A right answer to each part is read aloud.
+9,10,s01-X9,Warm-up,2,B,A right answer to each part is read aloud. Heavier means a bigger change (error C) is repaired in the same small group.
+10,11,s01-X10,Warm-up,2,A,A right answer to each part is read aloud. Both arrows on one bin (error J) goes to the same small group.
+11,12,s01-X11,Warm-up,2,J,A right answer to each part is read aloud. Skin alone does the knowing (error I) is repaired in the same small group.
+12,13,s01-X12,Warm-up,2,A,A right answer is read aloud. Forces that cancel (error J) are repaired in the same small group.
+13,14,s01-X13,Warm-up,2,L,The right graph is shown from the graphs to show.
+14,15,s01-X14,Warm-up,2,E,A right answer to each part is read aloud.
+15,16,s01-X15,Warm-up,2,F,A right answer to each part is read aloud.
+16,18,s01-X16,Warm-up,1,F,"A right answer to each part is read aloud. Day 17 is an assessment, so the slips wait one day."
+17,18,s01-M1,On your own,3,A,"Marked after class on day 17. A right answer is on the board, and each student mends one line. Unequal or canceling forces (errors A and J) are repaired in the day 18 Warm-up small group."
+17,19,s01-M2,On your own,3,D,Marked after class on day 18. A right plan is on the board. Errors B and C are repaired in the day 19 Warm-up small group too.
+17,20,s01-M3,On your own,4,E,Marked after class on day 19. The right graphs are on the board. Numbers at equal gaps (error L) are mended from them. A graph A marked after day 20 is mended on day 22 from the same print.
+18,19,s01-X18,Warm-up,2,A,"A right answer to each part is read aloud, and students mend their own slip. Unequal forces (error A) are repaired in the day 19 On your own part."
+19,20,s01-X19,Warm-up,2,,"Two right answers are read aloud, and students mend their own slip. Students with no number in their lines are helped in the day 20 On your own part."
+20,21,s01-X20,Warm-up,2,,A right answer is read aloud. Students who missed a median or a range are the small group in the day 21 On your own part.
+21,22,s01-X21,Warm-up,1,G,A right answer to (a) is read aloud. The answer to (b) is read in the Launch after the new results. Students who chose by liking or missed a limit (error G) are the small group in the same Warm-up.
+22,23,s01-X22,Warm-up,2,G,A right answer is read aloud. Students who left out the limit (error G) are helped in the day 23 On your own part.
+22,23,s01-E4,Warm-up,2,G,"Each student reads the starred lines and writes one thing to mend. The page is mended and handed in on day 24, and it is scored after class on day 31."
+23,24,s01-X23,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip. The teacher stops beside each student who kept one design (error H) in the same Warm-up."
+22,23,s01-P22-1,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
+22,23,s01-P22-2,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
+22,23,s01-P22-3,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
+22,24,s01-E4,Warm-up,6,G,"Each student mends the starred lines and hands the page in. A right ranking is read aloud in the Launch, after the page is collected."
+24,25,s01-X24,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip."
+24,25,s01-E5,Warm-up,4,H,Each student mends the starred lines and hands the page in.
+24,25,s01-E1d,Warm-up,4,A,Each student mends the starred lines and hands the page in.
+25,26,s01-E1,On your own,3,A,The paper goes back with one letter and one item number on it. Each student writes a better answer to one item on a new sheet. A right answer is read aloud in Partners.
+25,26,s01-E2,On your own,3,D,The paper goes back with one letter and one item number on it. A right answer is read aloud in Partners.
+25,26,s01-E3,On your own,3,E,The paper goes back with one letter and one item number on it. The two right graphs are shown in Partners.
+26,27,s01-X26,Warm-up,2,H,"The day 26 student page goes back. A right change with a test result is read aloud, and students mend their own. It is not scored. Side 2 stays on the page for days 28 and 32, and no answer to it is read yet."
+26,27,s01-P26-1,Warm-up,0,F,"It goes back on the same page. Its answer was shown in Partners on day 26. If Partners was left out, read the answer now."
+26,27,second box of the repair card,Warm-up,5,,"Item 3 on the same page. Students who still have the old mistake get five minutes with the teacher, while the others write one more reason for their design change. If Partners was left out on day 26, the right answers to E1, E2 and E3 are shown here, and students check the second box they did at home."
+26,28,s02-R1,unit 2 opening,10,,Students who missed the equal spacing or the different heights label two new waves. More than one third missing makes it whole class.
+26,32,s02-R2,unit 2 opening,10,,"Students who missed the light path trace a new lamp, mirror and eye with a new card in the way."
+25,28,s01-E1 score,Warm-up,0,,Item 1 and the day 24 drawing go back with a score. They were scored after class on day 27.
+25,29,s01-E2 score,Warm-up,0,,Item 2 goes back with a score. It was scored after class on day 28.
+25,31,s01-E3 score,Warm-up,0,,Item 3 goes back with a score. Graph B was scored after class on day 29 and graph A on day 30.
+22,32,s01-E4 score,Warm-up,0,,The day 22 judgment goes back with a score. It was scored after class on day 31.
+24,32,s01-E5 score,Warm-up,0,,The day 24 joined cushion goes back with a score. It was scored after class on day 31.
