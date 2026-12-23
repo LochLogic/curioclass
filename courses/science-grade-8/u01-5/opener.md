@@ -21,18 +21,18 @@ Thicker is not always better. In the lamp record, the double wrap does worse tha
 
 The peak forces are invented for a model, and the pages say so. Your own rolls show only what crushes.
 
-Students finish some work after they first hand it in. The day 22 judgment is mended on day 24, and the day 24 page is mended on day 25. After that the pages do not change. Score them after days 27 to 30, one item a day.
+Students finish some work after they first hand it in. The day 22 judgment is mended on day 24, and the day 24 page is mended on day 25. After that the pages do not change. Score them with the assessment after class on days 27 to 31, one job a day. The day 25 page lists the jobs.
 
 ## Errors to watch
 
 | What a student says | What to do |
 |---|---|
 | "Join them? I would just use the wrap" (error H). | Ask what the other design does well. Days 23, 24 and 26. |
-| "The thickest one is best, even if it does not fit" (error G). | Cross out what breaks a limit first. Days 23 and 26. |
+| "The thickest one is best, even if it does not fit" (error G). | Cross out what breaks a limit first. Days 23, 24 and 26. |
 | "The cushion feels a smaller force than the cart" (error A). | Draw the two apart with equal arrows. Days 24 and 26. |
 | "Twice the speed, twice the energy" (error E). | Multiply each speed by itself. Days 24 and 26. |
 
-All twelve letters of the unit have a part on a repair card for day 26.
+All twelve letters of the unit have a part on a repair card for day 26. Three mistakes do not show on the day 25 papers: energy that disappears (error F), skin that does the work of the brain (error I) and a hard thing that never changes shape (error K). Use those parts only if you saw the mistake in class.
 
 ## Supplies
 
@@ -40,9 +40,9 @@ Every day needs the student page. Add these:
 
 - The week before: collect ten small empty boxes, about as big as a tea box.
 - Day 23: ten mock-up kits. Each has one small empty box, two soft strips of felt or foam, two strips of thin cardboard, and tape. Cut 20 soft strips and 20 cardboard strips on a paper cutter, all 5 by 20 centimeters. Students fold the cardboard strips.
-- Day 24: one lane from section 1.4, with goggles and wipes. Use the six foam, folded cardboard and frame cushions that you already own. Tape them into three joined cushions, one of each pair. You need no new cardboard. Print one retest table, and take out the peak table and the day 20 results.
+- Day 24: one lane from section 1.4, with goggles and wipes. Use the six foam, folded cardboard and frame cushions that you already own. Tape them into three joined cushions, one of each pair, and keep them in a closed box until students have drawn their own. You need no new cardboard. Print one retest table, and take out the peak table and the day 20 results.
 - Day 25: a plastic ruler for each student, and something to cover each wall display.
-- Day 26: one repair card for each student, copied after you sort the papers, and one copy of the answers.
+- Day 26: one repair card for each student, copied after you sort the papers, and one copy of the answers in a closed folder. Put out squared paper and rulers.
 
 ## Safety
 

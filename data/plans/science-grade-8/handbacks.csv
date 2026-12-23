@@ -25,17 +25,20 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s01-X20,Warm-up,2,,A right answer is read aloud. Students who missed a median or a range are the small group in the day 21 On your own part.
 21,22,s01-X21,Warm-up,1,G,A right answer to (a) is read aloud. The answer to (b) is read in the Launch after the new results. Students who chose by liking or missed a limit (error G) are the small group in the same Warm-up.
 22,23,s01-X22,Warm-up,2,G,A right answer is read aloud. Students who left out the limit (error G) are helped in the day 23 On your own part.
-22,23,s01-E4,Warm-up,2,G,"Each student reads the starred lines and writes one thing to mend. The page is mended and handed in on day 24, and it is scored after day 30."
+22,23,s01-E4,Warm-up,2,G,"Each student reads the starred lines and writes one thing to mend. The page is mended and handed in on day 24, and it is scored after class on day 31."
 23,24,s01-X23,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip. The teacher stops beside each student who kept one design (error H) in the same Warm-up."
 22,23,s01-P22-1,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,23,s01-P22-2,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,23,s01-P22-3,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,24,s01-E4,Warm-up,6,G,"Each student mends the starred lines and hands the page in. A right ranking is read aloud in the Launch, after the page is collected."
 24,25,s01-X24,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip."
-24,25,s01-E5,Warm-up,5,H,Each student mends the starred lines and hands the page in.
+24,25,s01-E5,Warm-up,4,H,Each student mends the starred lines and hands the page in.
 24,25,s01-E1d,Warm-up,4,A,Each student mends the starred lines and hands the page in.
-25,26,s01-E1,On your own,3,A,The paper goes back with one letter on it. Each student writes a better answer to one item on a new sheet. A right answer is read aloud in Partners.
-25,26,s01-E2,On your own,3,D,The paper goes back with one letter on it. A right answer is read aloud in Partners.
-25,26,s01-E3,On your own,3,E,The paper goes back with one letter on it. The two right graphs are shown in Partners.
+25,26,s01-E1,On your own,3,A,The paper goes back with one letter and one item number on it. Each student writes a better answer to one item on a new sheet. A right answer is read aloud in Partners.
+25,26,s01-E2,On your own,3,D,The paper goes back with one letter and one item number on it. A right answer is read aloud in Partners.
+25,26,s01-E3,On your own,3,E,The paper goes back with one letter and one item number on it. The two right graphs are shown in Partners.
+26,27,s01-X26,Warm-up,2,H,"The day 26 student page goes back. A right change with a test result is read aloud, and students mend their own. It is not scored. Side 2 stays on the page for days 28 and 32, and no answer to it is read yet."
+26,27,s01-P26-1,Warm-up,0,F,"It goes back on the same page. Its answer was shown in Partners on day 26. If Partners was left out, read the answer now."
+26,27,second box of the repair card,Warm-up,5,,"Item 3 on the same page. Students who still have the old mistake get five minutes with the teacher, while the others write one more reason for their design change. If Partners was left out on day 26, the right answers to E1, E2 and E3 are shown here, and students check the second box they did at home."
 26,28,s02-R1,unit 2 opening,10,,Students who missed the equal spacing or the different heights label two new waves. More than one third missing makes it whole class.
 26,32,s02-R2,unit 2 opening,10,,"Students who missed the light path trace a new lamp, mirror and eye with a new card in the way."

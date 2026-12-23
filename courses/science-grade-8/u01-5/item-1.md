@@ -11,11 +11,11 @@ Name ______________________ Date __________
 
 ## 1
 
-Invented for practice. A museum trolley carries an instrument. It rolls right and hits a rigid stop. In a model, the peak force is 12 newtons with no bumper. It is 7 newtons when a bumper on the front of the trolley compresses, and then the instrument stays whole.
+Invented for practice. A museum trolley carries an instrument. It rolls right and hits a rigid stop. In a model, the peak force is 12 newtons with no bumper. It is 7 newtons with a soft bumper on the front of the trolley.
 
-(a) Draw the trolley and the stop apart, at one moment while they touch. Show the force on each one, with its direction and its size.
+(a) Draw the trolley and the stop apart, at the moment of the peak force with the bumper. Show the force on each one, with its direction and its size.
 
-(b) Explain how the bumper can protect the instrument. Say what happens to the bumper, and use both peak forces.
+(b) Explain how the bumper can protect the instrument. Say what happens to the bumper, what that does to the time of the stop, and how both peak forces show the protection.
 
 **(a)** Your drawing:
 

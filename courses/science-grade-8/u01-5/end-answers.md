@@ -7,7 +7,7 @@ credit: ours
 ---
 # Answers for day 26 (teacher only)
 
-For the teacher. Show these in the last four minutes of Partners, and not before.
+Keep this sheet in a closed folder. Show it only in the last four minutes of Partners.
 
 ### Side 1: the two energy graphs
 
