@@ -27,7 +27,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X92** Officials should not go looking for Christians. Accept that Christians had to be accused and proved guilty first. The emperor’s sentence copied word for word earns no credit. (Q)
 
-**s07-X92b** It is one emperor’s answer to one governor, so other places and times may have been different. Accept any one of place, time or writer. Accept a missing voice only when the student says that other people or places might tell it differently. (H)
+**s07-X92b** It is one emperor’s answer to one governor, so other places and times may have been different. Accept any one of place, time or writer when the student says that it is only one, or that others may have been different. Accept a missing voice only when the student says that other people or places might tell it differently. The line about Trajan and Pliny copied from the sheet with no reason earns no credit. (H)
 
 **s07-P92-1** People carried a letter there and read it aloud. The groups had different members and did not agree about shared meals. Accept travelers who told it by mouth. Accept any fitting reason in the student’s words, such as different customs, or that more people who were not Jewish joined. A line copied word for word earns no credit. (AE AA H)
 
