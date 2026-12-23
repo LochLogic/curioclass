@@ -27,7 +27,7 @@ Check every point and drawing. During Partners hear three pairs, 20 seconds per 
 
 Return all seven marks privately with a picture cue. Group by first miss. Match the need, follow the hand or act the job. Reset the message pair. Find a shared step and a changed one. Compare print and screen. Hide all models.
 
-Retry only misses. Doorbell camera, audio player, barcode scanner. Independently accept a resident checking outside, pupil playing a story or seller scanning a coupon. Paper before phone. A moving spot from library to bridge shows location. Accept other possible functions. Return private cues after all linked turns at closing. Keep gains and remaining needs with day 28.
+Retry only misses. Doorbell camera, audio player, barcode scanner. Independently accept a resident seeing who is at the door, pupil playing bird sounds or seller scanning a jar. Paper before phone. A moving spot from library to bridge shows location. Accept other possible functions. Return private cues after all linked turns at closing. Keep gains and remaining needs with day 28.
 
 ## Teacher background for the comparisons
 
