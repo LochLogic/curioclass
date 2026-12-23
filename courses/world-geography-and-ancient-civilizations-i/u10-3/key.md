@@ -89,6 +89,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. One mark. It needs one true detail from each line. Two details that differ, in the student’s own words, earn credit, with or without a joining word. Lines copied word for word earn no credit. (C K L)
 
+**s10-P142-1** They used some of the letters for vowels. The letters still stood for sounds. Accept that they kept many of the letter shapes or their order.
+
 **s10-X142** I changed my answer about the storm map, because the line shows only the center. Accept a specific change, or a reason for keeping the answer, with evidence from a sheet, a map or a retry card.
 
 **s10-X142b** I am not sure how families farm there today. A newer page from MASTA could help. Accept one real open question from the unit and a fitting source.
@@ -117,18 +119,18 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **Turned map.** A, 1. It is between Central America and the islands. N, 2. It is south and west of Central America. Accept south or west. G, the Panama Canal. People dug it. Number 3 is the Yucatan Peninsula.
 
-**Three places to sort.** B, Santo Domingo is the city. El Salvador is the country. Hispaniola is the island.
+**Three places to sort.** B from 2.1, Costa Rica, and then Honduras. B from 2.2 or 2.4, Santo Domingo is the city. El Salvador is the country. Hispaniola is the island.
 
-**Map line.** H, 3 centimeters, because 240 ÷ 80 = 3.
+**Map line.** H from 1.3, 3 centimeters, because 240 ÷ 80 = 3. H from 2.3, degrees tell where a place is, and they do not tell kilometers. Accept that Orr is farther north. H from 3.4, the 3 is a latitude and not a temperature. Fenn is close to the equator, so it is warm all year.
 
 **A high flat place.** C, wet fields can grow food, and the train can carry it to buyers. I, rain does not come from a volcano.
 
-**May reports.** D, two dated storm symbols, the town with another symbol, and a key. The storm moved north and east.
+**May reports.** D, two dated storm symbols, the town with another symbol, a title and a key. Look for May 7 at 20° N, 68° W, May 8 at 21° N, 67° W and the town at 22° N, 67° W.
 
-**A finished map.** J, no, the map shows only where the center was. A rain gauge could tell. M, no, it shows only one storm, and others may go other ways.
+**A finished map.** J from 4.1, August 3. The line does not go through Tarn. J from any other question, no, the map shows only where the center was. A rain gauge could tell. M, no, it shows only one storm, and others may go other ways.
 
 **An island’s name.** E, Kalinago people live on the island and use the name today. K, the name belongs to Kalinago people. O, whether the page is still right this year.
 
 **A ferry request.** F, the owner wants the board to pay for a boat and may leave out the cost or other ways to cross. L, no. She did not see it, so a source from 1924 is needed. P, pay records or what workers said.
 
-**Across the water.** C, the ferry lets people get there, and people choose to teach and learn weaving.
+**Across the water.** C, the ferry lets people get there, and people choose to teach and learn weaving. If nothing needs repair, for example, a talk with a weaver could show what weaving means to that person. It could not show what every member thinks.
