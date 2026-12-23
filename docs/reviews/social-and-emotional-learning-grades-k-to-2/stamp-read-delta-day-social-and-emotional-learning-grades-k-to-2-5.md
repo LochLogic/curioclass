@@ -2,38 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:5
 RIPPLE: none
 
-Second read of this node, after the fixes named in the first report. The brush share is now 20 seconds each, which frees 20 seconds to read the puzzle line and plan. It matches the section.
+The exit sum closes and the plan and day agree. First speakers only are heard, so a repeated message is never evidence.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| - | - | No findings | - |
+| none | none | No finding. | None. |
 
-## Counts
-
-0 FIRM, 0 SOFT.
+Counts (FIRM 0, SOFT 0)
 
 ## For the layer above
 
-Nothing.
+None.
 
 ## For the lower layers
 
-Nothing.
-
-## Checked
-
-- Read the whole file on disk, the layers above it and its rows in days.csv and items.csv. The packet shows no change in the layer above.
-- Day: 5 + 1 + 5 + 6 + 3 = 20 min.
-- Exit: 40 + 20 + 90 + 30 = 180 s of 180.
-- Partners: 2 x 90 + 120 = 300 s of 300.
-
-| Exit | Taught or practised (file:line) | Not copyable: where I looked |
-|---|---|---|
-| E5 message | courses/social-and-emotional-learning-grades-k-to-2/u01-2/d005.md:44 | Puzzle card, hidden cues and the brush share, which is for another skill |
+None.
 
 ## Late leans
 
-None. `school_year.py pack` prints nothing for this course, and `school_year.py check` lists no late lean that touches this node.
+None.
+
+## Checked
+
+Day 5+1+5+6+3 = 20. Exit 2x20+20 to listen+2x45+30 = 180 s. At home 131 teacher words.
+
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
+|---|---|---|---|
+| s01-X5: Bo wants to play too. Tell me Bo's message for the puppet. | A request to join the game. | u01-2/d005.md:44 | Cues hidden first; the scene gives the wish, not a request in words; the puzzle picture carries no speech. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:5": {"courses/social-and-emotional-learning-grades-k-to-2/u01-2/d005.md": "e2ab0e27ebf07dd8"}} -->

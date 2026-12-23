@@ -2,15 +2,13 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:34
 RIPPLE: none
 
-On your own now has the child show two ways to help alone. The two ways were taught and practised that day, and the number asked fits the time.
+The helper's job is seen and not said. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| none | none | No finding | none |
 
-## Counts
-
-FIRM 0, SOFT 0
+**Counts.** FIRM 0, SOFT 0.
 
 ## For the layer above
 
@@ -20,15 +18,17 @@ Nothing.
 
 Nothing.
 
+## Late leans
+
+None.
+
 ## Checked
 
-- 4+2+1+5+5+3 = 20 min. Teach 3 x 40 = 120 s. Partners 3 x 90 + 30 = 300 s. On your own 1+1+2+1 = 5.
-- Teacher 296 words, home 120.
-- The exit scene says the doorway is now clear. It does not say who moved the mats or how.
+296 teacher words (cap 300), 120 at-home words (cap 170). Class 20 minutes, home 16 minutes. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
 
-| Exit | (1) Taught before asked | (2) Not copyable: where I looked |
-|---|---|---|
-| 34 (thank the doorway helper) | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37 ("Thank you for hanging our pictures!") | Bank signs are loose with no joined message; the model names a different job; cues hidden at :51. |
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s04-X34 "How could the puppet thank the helper for what they did?" | Thanks for clearing the way. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37, courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:59, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:34": {"courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md": "e860379112618351"}} -->

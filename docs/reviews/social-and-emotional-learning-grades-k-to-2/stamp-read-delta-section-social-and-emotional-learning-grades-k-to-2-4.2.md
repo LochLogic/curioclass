@@ -2,32 +2,52 @@ STATUS: PASS
 Line: delta section:social-and-emotional-learning-grades-k-to-2:4.2
 RIPPLE: none
 
-The bean plant note is cured in all three copies. It now says "Say the plant drooped. Do not name the helper's job." Two small gaps in the plan remain from the last report. The files on disk were judged.
+I read the whole section, the unit above it and its picture notes, key, pages and rows. The changed checks agree with them, and the answers stay with the child.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/social-and-emotional-learning-grades-k-to-2/u04-2.md:28 | SOFT | The item row and wrong-answer row accept "thanks for holding up the plant". The plan does not list it. | After "Thanks for tying up our plant." add "or thanks for holding up the plant". |
-| docs/courses/social-and-emotional-learning-grades-k-to-2/u04-2.md:44 | SOFT | The plan says show the wheel repair but does not carry the spoken scene line. | Add: Read "Our wagon had a loose wheel. Here is a helper." |
+| data/plans/social-and-emotional-learning-grades-k-to-2/items.csv:158 | SOFT | Item 5b: a child who circles the torn kite answers the stem as asked but is marked not yet seen. | Ask "What clue on Lee gives you that idea? Circle it." in row, plan, key and page. |
 
-## Counts
-
-FIRM 0, SOFT 2
+**Counts.** FIRM 0, SOFT 1.
 
 ## For the layer above
 
-The day 35 sample at docs/courses/social-and-emotional-learning-grades-k-to-2/s04.md:86 is about chalk games. The exit is about chalk paths.
+Nothing.
 
 ## For the lower layers
+
+Nothing.
+
+## Late leans
 
 None.
 
 ## Checked
 
-bean.md:7, materials.csv:148 and sources.csv:113 carry the same new note. No copy of the old note is left. items.csv:152 and wrongs.csv:186 agree with the plan's key.
+The day minutes in the plan match the pages, each 20 minutes in class. Stems on the pages come from the rows, so they cannot differ. I compared the section checks, printed key, wrong answers and handback rows with the pages and picture notes. The days in this list that belong here are tabled below.
 
-| Exit | Taught (file:line) | Copy check (place looked) |
-|---|---|---|
-| 36 (bean plant thank-you) | u04-2/d034.md:37, d035.md:52 | Picture rendered: the tie shows only in the drawing. The spoken line and the note say only that the plant drooped |
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s04-X34 "How could the puppet thank the helper for what they did?" | Thanks for clearing the way. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37, courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:59, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X35 "What could the puppet say next?" | Do you like chalk paths? | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:39, courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d035.md:56, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X36 "Add your thank-you to our class picture." | Thanks for tying up our plant. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37, courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d036.md:41, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E4a "Show what a bystander could do." | Brings the grown-up puppet over. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:43, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d036.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E4b "Show how a bystander could help here." | Brings the grown-up puppet over. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:43, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:35, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E5a "Which feeling might fit Lee?" | Sad. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:39, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:95, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E5b "Circle what gives you that idea." | Drooping shoulders with sad. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:39, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:97, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E6a "What does Val want?" | Val wants red paint. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d032.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:99, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E6b "What does Jo want?" | Jo wants water. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d032.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:101, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E7 "What could a bystander do?" | Ask if they are OK. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:43, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:103, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E8 "What could the class say to the helper?" | Thank you for fixing our wheel. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:109, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E9 "Which next move checks the puppet’s idea?" | Ask Ren whether they would like to build. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:113, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E10 "What can another reader do because of the gap?" | Slide a book out. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:41 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:115, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38a "What feeling fits a clue on the actor?" | Maybe upset from the frown. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38b "What does the first actor want?" | The bent crown. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d032.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38c "What does the other actor want?" | The fallen prop. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d032.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38d "Show a way to care." | Gets a grown-up. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38e "Thank the helper for the job." | Thanks for laying spots. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:49, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38f "What could the puppet say?" | Want to dance? | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:49, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-X38g "How do the spots help?" | Show room for both figures to move. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d038.md:49, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"section:social-and-emotional-learning-grades-k-to-2:4.2": {"courses/social-and-emotional-learning-grades-k-to-2/u04-2/actors.md": "92ed6a550b8e6747", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/bank.md": "ede5e4270740c2c2", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/bean.md": "c6bb6958ced097de", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/build.md": "c094df759b868c85", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/chalk.md": "2553115e5af0fae0", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/dance.md": "1a585357c2c00198", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/elbow.md": "9798333757a010cc", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/fair.md": "9123bd46d555bd7d", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/games.md": "9df1bb955518dd44", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/gameset.md": "bead4686dbe705ed", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/jobs.md": "7d3887469e4533cf", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/key.md": "89c0b0b8ce5231fa", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/lee.md": "796fc984ef0bbe25", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/library.md": "2ac5592a0ed54c17", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/lids.md": "b775fb9745273e44", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/mats.md": "9e0debd5bce5a923", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/music.md": "be9ad13192be6ca2", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/opener.md": "a6173d5be609189e", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/poster.md": "847989c9cc0b46bb", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/retry.md": "3ff9bff06d61f12c", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/ride.md": "88ba4055190895c1", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/self.md": "3abd6836024d7415", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/shelf.md": "ab62ea957e83cc4b", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/slip.md": "38b2cc177fc349c7", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/studio.md": "ab240114ec94d74c", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/wagon.md": "914c13d3b487e417", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/wind.md": "2c9779340c21f602", "courses/social-and-emotional-learning-grades-k-to-2/u04-2/wrist.md": "a56c704d12095c81", "docs/courses/social-and-emotional-learning-grades-k-to-2/u04-2.md": "c3063d6174ce30d6"}} -->

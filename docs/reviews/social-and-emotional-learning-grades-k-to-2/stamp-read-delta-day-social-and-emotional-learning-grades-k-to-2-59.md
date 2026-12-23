@@ -2,25 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:59
 RIPPLE: none
 
-The set-up line is new and “Fewer hoops than scarves” is now credited, which is the same true comparison (3 hoops, 5 scarves).
+The rows are named and the comparison is not. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u06-2/d059.md:14 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 1.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 299 of 300, home 148 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: partners 120+60+2x90+60=420 s, 7 min. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| X59 | d057:37 to 51, d058:43, d059:41 to 45 | Picture 59 shows three hoops over five scarves; no totals or comparison word printed |
+## Late leans
+
+None. Matching and comparing votes up to ten uses the kindergarten math sorting and counting unit, which comes earlier, and day 57 shows the pairing again.
+
+## Checked
+
+299 teacher words (cap 300), 148 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 5+2+3+7+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s06-X59 "How do these votes compare?" | More scarves than hoops. | courses/social-and-emotional-learning-grades-k-to-2/u06-2/d057.md:37, courses/social-and-emotional-learning-grades-k-to-2/u06-2/d058.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-2/d059.md:51, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:59": {"courses/social-and-emotional-learning-grades-k-to-2/u06-2/d059.md": "68249efc0eb92699"}} -->

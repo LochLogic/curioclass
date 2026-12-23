@@ -2,15 +2,13 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:37
 RIPPLE: none
 
-Item 8 now says the wagon had a loose wheel and shows a helper. The hand on the wheel is in the drawing, so the child still has to name what the helper did.
+The changed scenes for items 5, 6, 8 and 10 keep the clue, wants, job and purpose for the child to say. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:97 | SOFT | The stem does not limit the circle to Lee, so circling the torn kite is an honest answer marked not yet seen. | Change row s04-E5b to "What clue on Lee gives you that idea? Circle it." |
 
-## Counts
-
-FIRM 0, SOFT 0
+**Counts.** FIRM 0, SOFT 1.
 
 ## For the layer above
 
@@ -20,15 +18,25 @@ Nothing.
 
 Nothing.
 
+## Late leans
+
+None.
+
 ## Checked
 
-- 4+3+1+9+3 = 20 min. 3 pairs x 60 s. 6 asks x 90 s = 9 min. After class 240 x 10 s = 40 min.
-- Teacher 299 words, home 144.
-- Rendered wagon picture: helper, wheel and wagon are clear. "Our wagon" (page) and "Our class wagon" (unit) mean the same thing.
+299 teacher words (cap 300), 144 at-home words (cap 170). Class 20 minutes, home 20 minutes. Minutes: 4+3+1+9+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
 
-| Exit | (1) Taught before asked | (2) Not copyable: where I looked |
-|---|---|---|
-| 8 (wheel) | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37, d035.md:52 | Pages and cards covered; loose bank keeps thanks and repair signs apart; wagon.md:7 tells the teacher not to name the job. |
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s04-E4b "Show how a bystander could help here." | Brings the grown-up puppet over. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:43, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:35, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E5a "Which feeling might fit Lee?" | Sad. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:39, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:95, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E5b "Circle what gives you that idea." | Drooping shoulders with sad. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:39, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:97, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E6a "What does Val want?" | Val wants red paint. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d032.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:99, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E6b "What does Jo want?" | Jo wants water. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:41, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d032.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:101, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E7 "What could a bystander do?" | Ask if they are OK. | courses/social-and-emotional-learning-grades-k-to-2/u04-1/d031.md:43, courses/social-and-emotional-learning-grades-k-to-2/u04-1/d033.md:44 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:103, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E8 "What could the class say to the helper?" | Thank you for fixing our wheel. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:37 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:109, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E9 "Which next move checks the puppet’s idea?" | Ask Ren whether they would like to build. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:113, its picture note, the student page and the cards on show at that moment: answer not found |
+| s04-E10 "What can another reader do because of the gap?" | Slide a book out. | courses/social-and-emotional-learning-grades-k-to-2/u04-2/d034.md:41 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md:115, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:37": {"courses/social-and-emotional-learning-grades-k-to-2/u04-2/d037.md": "01085becd2d170e6"}} -->

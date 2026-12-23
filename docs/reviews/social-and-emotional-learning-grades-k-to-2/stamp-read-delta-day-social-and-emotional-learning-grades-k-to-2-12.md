@@ -2,31 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:12
 RIPPLE: none
 
-The exit asks what the puppet can do first and no longer says stop. Waiting tables now look down, so they do not copy. The text on disk matches the packet's "+" side.
+The scene names the want and not the calm step. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:60 | SOFT | The day also teaches "Can you help me?" (line 40). A child may answer with an ask or a balloon hand. The key takes "any visible halt" but does not name these. | Add to items.csv:33 steps: An ask or balloon hand with the figure held back counts too. |
+| none | none | No finding | none |
 
-## Counts
-
-FIRM 0, SOFT 1
+**Counts.** FIRM 0, SOFT 0.
 
 ## For the layer above
 
-days.csv:13 says every session opens with the routine (unit report).
+Nothing.
 
 ## For the lower layers
+
+Nothing.
+
+## Late leans
 
 None.
 
 ## Checked
 
-| Exit | Taught (file:line) | Copy check (place looked) |
-|---|---|---|
-| X12 | d012.md:36, 40, 44 to 56 | stamp.md, paper figure. Step card covered (d012.md:56). Other tables look down (line 60) |
+300 teacher words (cap 300), 111 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 5+2+2+5+3+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
 
-5+2+2+5+3+3 = 20. Exit 30 + 6 x 20 + 30 = 180 s. Partners 90 + 90 + 120 s. Teacher page 300 words (cap 300), home 113.
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s02-X12 "Show what the puppet can do first." | Holds the figure back at the pad. | courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:40, courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:52 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:60, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:12": {"courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md": "3881995bb690515a"}} -->

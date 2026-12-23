@@ -2,27 +2,34 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:22
 RIPPLE: none
 
-The file on disk matches the packet. The change removes the office line from the helper model, makes the water message clear ("No" in place of "Wait"), gives the second child the opposite last move, and has both partners sign under covers for scarf and bowling. All of it can run and nothing gives an answer away.
+The two water lines differ, so the second partner cannot copy the first last move. The keeper of found things is no longer named in the repair.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u02-3/d022.md:51 | SOFT | "Scarf or bowling, both sign answers under covers" is clipped and can be misread. | "For scarf or bowling, both sign answers under covers (30 seconds)." |
+| none | none | No finding. | None. |
 
-Counts: 0 FIRM, 1 SOFT.
+Counts (FIRM 0, SOFT 0)
 
-For the layer above: none.
+## For the layer above
 
-For the lower layers: the "Shown" sample for sC-X22a in items.csv covers only the first child. Add "Next child paddles both arms after the pass."
+None.
+
+## For the lower layers
+
+None.
+
+## Late leans
+
+None.
 
 ## Checked
 
-Minutes: 4 + 5 + 3 + 4 + 4 = 20. Return: 1 minute plus 2 x 45 seconds = 2.5 of 4. Partners: 2 exchanges x 2 x 45 seconds = 3 of 3. Exit: 30 + 2 x 45 + 60 + 60 seconds = 4 of 4. Hearing: 3 pairs x 15 seconds = 45 seconds a round, which fits each turn. Teacher prose: 296 words, cap 300. The goal, kind and school day match days.csv.
+Day 4+5+3+4+4 = 20. Exit 30+2x45+60+60 = 240 s; three pairs x 15 s = 45 s inside each turn. At home 136 teacher words.
 
-| Exit | Taught (courses/social-and-emotional-learning-grades-k-to-2/) | Not copyable: where I looked |
-|---|---|---|
-| sC-X22a | u01-1/d003.md:48, again at u02-3/d022.md:35 | Student page row 1 shows water and a spoon only. The second child gets the opposite last move. |
-| sC-X22b | u01-1/d003.md:44 (lost items to office) | The model at d022.md:36 names nurse and teacher only. Portraits carry no labels, cards are hidden, both answer under covers. |
-| sC-X22c | u01-2/d004.md:41, u01-2/d006.md:40, again at u02-3/d022.md:37 | Cards hidden (d022.md:43). The row shows Zed, a ball and pins. Both answer under covers. |
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
+|---|---|---|---|
+| sC-X22a: Show the last move on your spoon turn. | Makes the last move after receiving the talking object. | u02-3/d022.md:35 | The holder line changes for the second turn (:53). |
+| sC-X22b: Point to the keeper of found things.; sC-X22c: How could Kai ask for a part in this game? | Office staff, right portrait.; A request to join the bowling game. | u02-3/d022.md:36, :37; u01-1/d003.md:44 | Both partners sign under covers before anyone speaks (:51); the staff list is read evenly; the bowling scene gives a wish only. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:22": {"courses/social-and-emotional-learning-grades-k-to-2/u02-3/d022.md": "7f6e9586f8be1462"}} -->

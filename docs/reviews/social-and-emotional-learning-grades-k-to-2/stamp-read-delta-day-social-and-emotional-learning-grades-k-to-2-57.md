@@ -2,25 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:57
 RIPPLE: none
 
-The only change is the set-up line. Both piles are still named and neither is favored.
+The tray is moved in the scene and who gains is left to the picture. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u06-2/d057.md:14 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 1.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 299 of 300, home 145 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: partners 30+3x90=300 s, 5 min. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| X57 | d057:39, 47 | Picture 57 shows both spaces, no words; the sort mats name both piles and mark neither |
+## Late leans
+
+None. Matching and comparing votes up to ten uses the kindergarten math sorting and counting unit, which comes earlier, and day 57 shows the pairing again.
+
+## Checked
+
+299 teacher words (cap 300), 145 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 5+3+1+5+3+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s06-X57 "Where does this choice belong?" | Good for me and you. | courses/social-and-emotional-learning-grades-k-to-2/u06-2/d057.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-2/d057.md:55, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:57": {"courses/social-and-emotional-learning-grades-k-to-2/u06-2/d057.md": "474378dd53d2871a"}} -->

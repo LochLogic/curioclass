@@ -2,25 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:60
 RIPPLE: none
 
-The only change is the set-up line. The stem states the goal, so the listed miss (repeating the goal, H) stays a real miss.
+Hooks, a shelf and floor spaces are named evenly, and no step is picked. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md:14 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 1.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 298 of 300, home 108 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: partners 3x90+30=300 s, 5 min. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| X60 | d060:37 to 49 | Picture 60 shows bags, hooks, shelf and desks. Hooks are visible as places; the move is not shown or said |
+## Late leans
+
+None. Matching and comparing votes up to ten uses the kindergarten math sorting and counting unit, which comes earlier, and day 57 shows the pairing again.
+
+## Checked
+
+298 teacher words (cap 300), 108 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 5+3+1+5+3+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s06-X60 "The class wants clear aisles. What step could help?" | Hang bags on hooks. | courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md:35, courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md:45 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md:53, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:60": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md": "ba67fb969b9917b6"}} -->

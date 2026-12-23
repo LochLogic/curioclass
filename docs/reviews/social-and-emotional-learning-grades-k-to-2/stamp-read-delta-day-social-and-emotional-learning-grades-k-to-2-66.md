@@ -2,26 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:66
 RIPPLE: none
 
-“Mime hold, then tape” makes “the next pocket job” answerable, which it was not before. The key (checker) follows. The exit is untouched.
+The class mimes hold and tape, and the next job is left for the child. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u07-1/d066.md:37 | SOFT | The reteach now stops at “try a ticket.” The plan (u07-1.md:75) says to mime it and repeat, so children who missed get no second try. | “try a ticket and ask again.” |
-| courses/social-and-emotional-learning-grades-k-to-2/u07-1/d066.md:14 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 2.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 262 of 300, home 121 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: warm-up 60+180+60=300 s; partners 3x90+30+3x45+45=480 s, 8 min. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| X66 | d065:39, d066:33, 41 | Picture 66: crate, a big and a small block, listening puppet, blank strip. No stacking shown |
+## Late leans
+
+None. The talk turns match the grade 1 English language arts talk rules of the same weeks, and day 65 models them on the page.
+
+## Checked
+
+262 teacher words (cap 300), 121 at-home words (cap 170). Class 20 minutes, home 16 minutes. Minutes: 5+1+8+3+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s07-X66 "Put the big blocks on the bottom. What could the puppet say back?" | Then the little ones can go on top. | courses/social-and-emotional-learning-grades-k-to-2/u07-1/d065.md:41, courses/social-and-emotional-learning-grades-k-to-2/u07-1/d066.md:41 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u07-1/d066.md:51, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:66": {"courses/social-and-emotional-learning-grades-k-to-2/u07-1/d066.md": "d4503254e6af988d"}} -->

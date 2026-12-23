@@ -2,38 +2,46 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:19
 RIPPLE: none
 
-The set-up line now says "naming or showing no steps". It agrees with s02.md:44 and u02-3.md:177, and it stops a teacher from modeling still hands, which would show the 5a answer. The class still opens with the breath, as the scope says. The breath gives no scored answer: 5a credits the hold, 4 is resting hands against a reach, and item 1 already has the card with both steps. The file on disk was judged.
+Every check question reads cold and the opening breath names no steps. I read the whole page with the section and unit above it.
+
+The packet is older than the file on disk. I judged the current file, read directly.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md:61 | SOFT | The home part has no breath, though the class opening has one. The scope rule is about sessions, so this is not a contradiction. | After "Hum or clap as chosen." add "Take one balloon breath, naming or showing no steps." Home goes from 159 to 168 words of 170. |
+| none | none | No finding | none |
 
-## Counts
-
-FIRM 0, SOFT 1
+**Counts.** FIRM 0, SOFT 0.
 
 ## For the layer above
 
-None. The scope's rule is kept.
+Nothing.
 
 ## For the lower layers
+
+Nothing.
+
+## Late leans
 
 None.
 
 ## Checked
 
-- 4+3+10+3 = 20. Jo 10 + 5 x 8 + 10 = 60 s. Item 5 20 + 6 x 8 + 52 = 120 s. The rest 2 x 90 + 5 x 60 = 480 s. Marks 30 x 30 s = 15 min after class. Home 5+12+3 = 20.
-- Teacher page 320 words (a Check day has its own higher cap), home 159.
-- Page order 2, 3, 5, 4, 6 to 9 is the same on page, key and day.
-- Stems and keys for 1b, 4, 5a, 5b and 7 match items.csv and wrongs.csv.
+320 teacher words (cap 500, a Check day), 159 at-home words (cap 170). Class 20 minutes, home 20 minutes. Minutes: 4+3+10+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
 
-| Exit | Taught (file:line) | Copy check (place looked) |
-|---|---|---|
-| 1 (Jo) | u02-2/d012.md:36 to 52, d013.md:42 to 54, d014.md:35 | The card with both steps is allowed for this item, so the opening breath adds nothing. Table six faces outward (d019.md:33) |
-| 5a | u02-2/d012.md:36 to 52, d013.md:46 | Scored on the hold. Opening breath names and shows no step. Models cleared (d019.md:29), 5b and 4 covered (d019.md:41), 5a prints no words on page.md |
-| 4 | u02-2/d012.md:36 to 52 | Resting hands against a reach. 5b is now covered first (d019.md:41) |
-| 2a to 3b | u02-1/d009 to d011 | Chart not on show (d019.md:29) |
-| 6 to 9 | d015 to d017 | Second panel under scrap until 6 (d019.md:12) |
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s02-E1b "Jo's paper crown slips off. Show Jo's two calm steps before picking it up." | Pauses then shows one gentle breath. | courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:40, courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:52 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md:33, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E2a "How does Tali feel?" | Sad, third symbol. | courses/social-and-emotional-learning-grades-k-to-2/u02-1/d009.md:44, courses/social-and-emotional-learning-grades-k-to-2/u02-1/d010.md:46 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E2b "Mark the clue on Tali's face." | A tear. | courses/social-and-emotional-learning-grades-k-to-2/u02-1/d009.md:44, courses/social-and-emotional-learning-grades-k-to-2/u02-1/d010.md:46 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E3a "Which feeling goes here?" | Happy, first symbol. | courses/social-and-emotional-learning-grades-k-to-2/u02-1/d010.md:46, courses/social-and-emotional-learning-grades-k-to-2/u02-1/d011.md:49 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E3b "Which picture tells why?" | Boat reaching the other side, right. | courses/social-and-emotional-learning-grades-k-to-2/u02-1/d010.md:46, courses/social-and-emotional-learning-grades-k-to-2/u02-1/d011.md:49 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E5a "Show what the puppet can do first to give itself time to choose." | Holds the puppet still. | courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:40, courses/social-and-emotional-learning-grades-k-to-2/u02-2/d012.md:52 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E5b "Pick the strip with a safe next move." | B, ask for a turn after pausing. | courses/social-and-emotional-learning-grades-k-to-2/u02-2/d014.md:47 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E4 "Pick the picture that shows what Mika can do right away to stop." | Right, hands still on the table. | courses/social-and-emotional-learning-grades-k-to-2/u02-2/d014.md:47 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E6 "The sign means ‘ready, go.’ Pick the strip where Lio starts at the right time." | Right, begins drawing at the first sign. | courses/social-and-emotional-learning-grades-k-to-2/u02-3/d015.md:37, courses/social-and-emotional-learning-grades-k-to-2/u02-3/d015.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E7 "First put the counters in the bowl. Next put the work mat in the basket. Pick the strip that does both steps in that order." | Left, counters then mat. | courses/social-and-emotional-learning-grades-k-to-2/u02-3/d015.md:37, courses/social-and-emotional-learning-grades-k-to-2/u02-3/d015.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E8 "Ada has one peg left. There is still sand in the timer. Which picture shows ‘eyes on my work’?" | Left, fitting the last peg. | courses/social-and-emotional-learning-grades-k-to-2/u02-3/d016.md:39, courses/social-and-emotional-learning-grades-k-to-2/u02-3/d016.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-E9 "Lee can do napkins or cups. Which strip shows Lee making a choice and trying it?" | Right, Lee chooses cups and sets one out. | courses/social-and-emotional-learning-grades-k-to-2/u02-3/d016.md:39, courses/social-and-emotional-learning-grades-k-to-2/u02-3/d016.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md and its picture note, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:19": {"courses/social-and-emotional-learning-grades-k-to-2/u02-3/d019.md": "c95e0e2afdafbbe8"}} -->

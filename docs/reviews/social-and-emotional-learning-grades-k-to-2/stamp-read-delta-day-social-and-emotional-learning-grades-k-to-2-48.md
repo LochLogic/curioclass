@@ -2,15 +2,13 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:48
 RIPPLE: none
 
-The scene now says "Here is a new puppet." The child must see that it has no pocket, which the picture shows. The rule and the reason are both left to the child, in class and at home.
+The unfair rule is given and both the new rule and its reason are left to the child. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| none | none | No finding | none |
 
-## Counts
-
-FIRM 0, SOFT 0
+**Counts.** FIRM 0, SOFT 0.
 
 ## For the layer above
 
@@ -20,17 +18,19 @@ Nothing.
 
 Nothing.
 
+## Late leans
+
+None. The page explains Ghana and Ampe itself on day 46, so it does not wait for the social studies kindergarten traditions unit that runs in the same weeks.
+
 ## Checked
 
-- 4+1+3+11+1 = 20 min. Slips 90 + 90 s = 3 min. Play 1 min + 12 x 50 s = 11 min. Each visit 10 + 15 + 15 + 10 = 50 s. After class 60 x 8 s = 8 min.
-- Teacher 296 words of 300, home 144 of 170.
-- Item rows 188 and 189, wrongs.csv and key agree. The first answer is covered before 1b is asked.
+296 teacher words (cap 300), 144 at-home words (cap 170). Class 20 minutes, home 16 minutes. Minutes: 4+1+3+11+1, 12 pairs at 50 seconds are 10 minutes. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
 
-| Exit | (1) Taught before asked | (2) Not copyable: where I looked |
-|---|---|---|
-| 1a, 1b / 10a, 10b (open rule, why) | courses/social-and-emotional-learning-grades-k-to-2/u05-3/d046.md:37 and :39, d047.md:31, d048.md:33 | Rule cards and poster: poster is opened after slips close (d048.md:51), covered on day 49 (d049.md:29). Practice rules are shirts, hats and paint, never pockets or stars. |
-| 2 / 9 (stand with, tell) | courses/social-and-emotional-learning-grades-k-to-2/u05-3/d046.md:37 and :43, d047.md:33 | Stand-with card withdrawn (d048.md:25). Drum and sock slips show three people apart, with no route drawn. |
-| 3 / 7 (breath, want, fair end) | courses/social-and-emotional-learning-grades-k-to-2/u05-2/d042.md:37, d043.md:39 and :43, d045.md:43 | Screens up, partner silent, no hints (d048.md:55, d049.md:33). The loose bank is mixed. |
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s05-X48 "What rule could the train center use instead?" | Anyone can take a turn driving. | courses/social-and-emotional-learning-grades-k-to-2/u05-3/d046.md:37, courses/social-and-emotional-learning-grades-k-to-2/u05-3/d046.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u05-3/d048.md:45, its picture note, the student page and the cards on show at that moment: answer not found |
+| s05-X48b "What problem does your rule fix?" | Players without pockets were left out. | courses/social-and-emotional-learning-grades-k-to-2/u05-3/d046.md:37, courses/social-and-emotional-learning-grades-k-to-2/u05-3/d046.md:39 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u05-3/d048.md:45, its picture note, the student page and the cards on show at that moment: answer not found |
+| s05-E3 "Show how your puppet can work this out." | Pauses for breath, signs I want it and offers turns. | courses/social-and-emotional-learning-grades-k-to-2/u05-2/d042.md:37, courses/social-and-emotional-learning-grades-k-to-2/u05-2/d043.md:43 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u05-3/d048.md:55, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:48": {"courses/social-and-emotional-learning-grades-k-to-2/u05-3/d048.md": "099d20ce3d1c29a7"}} -->

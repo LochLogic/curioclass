@@ -2,25 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:54
 RIPPLE: none
 
-The only change is the set-up line. Scene, stem, key, item row and wrong row agree.
+The scene names the open jar and leaves the result to the child. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u06-1/d054.md:14 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 1.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 289 of 300, home 132 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: partners 4x90+60=420 s, 7 min. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| X54 | d053:35, d054:39 to 45 | Picture 54 (open jar, lid beside it) shows the start only; decision card covered; key held apart |
+## Late leans
+
+None. Matching and comparing votes up to ten uses the kindergarten math sorting and counting unit, which comes earlier, and day 57 shows the pairing again.
+
+## Checked
+
+289 teacher words (cap 300), 132 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 5+2+7+3+3. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s06-X54 "Finish this thought. If Tavi leaves the paint jar open, then ___." | The paint might dry. | courses/social-and-emotional-learning-grades-k-to-2/u06-1/d053.md:35, courses/social-and-emotional-learning-grades-k-to-2/u06-1/d054.md:37 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-1/d054.md:49, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:54": {"courses/social-and-emotional-learning-grades-k-to-2/u06-1/d054.md": "10c7c19629d21c62"}} -->

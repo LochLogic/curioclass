@@ -2,28 +2,35 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:62
 RIPPLE: none
 
-The only change is the set-up line. Item 1 accepts any part of the real result that shows it, and the key, item row and wrong row agree.
+Both asks point to a picture without saying what it shows. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| items.csv s06-X62b (stem) | SOFT | “Brings a mat for Nell to sit on” names Nell as affected. Including Bo and leaving Pip out still have to be worked out. | “Bo sets a mat down. Nell is standing beside it. Pip is reading at another table.” Change plan and page with it. |
-| courses/social-and-emotional-learning-grades-k-to-2/u06-3/d062.md:14 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 2.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 289 of 300, home 117 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: warm-up 60+45+45+30=180 s; 12 pairs x 45 + 60 = 600 s, 10 min. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| X62 | d061:33, d062:35 to 37 | Result sheet is the class goal and snapshot, no mark on it |
-| X62b | d061:41, d062:31 | Sheet has empty circle and three loose portraits. Stem says the mat is for Nell (see SOFT) |
-| E3 | d054:41, d056:45 | Next cards show starts only |
+## Late leans
+
+None. Matching and comparing votes up to ten uses the kindergarten math sorting and counting unit, which comes earlier, and day 57 shows the pairing again.
+
+## Checked
+
+289 teacher words (cap 300), 117 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 3+1+3+10+3, 12 pairs at 45 seconds are 9 minutes and 1 to change. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s06-X62 "What shows whether we reached our goal?" | On a miss, marks one object left out. | courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md:49, courses/social-and-emotional-learning-grades-k-to-2/u06-3/d061.md:45 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-3/d062.md:41, its picture note, the student page and the cards on show at that moment: answer not found |
+| s06-X62b "Bo brings a mat for Nell to sit on. Pip is reading at another table. Show who Bo's choice touches." | Bo and Nell inside, Pip outside. | courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md:35, courses/social-and-emotional-learning-grades-k-to-2/u06-3/d061.md:41 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-3/d062.md:41, its picture note, the student page and the cards on show at that moment: answer not found |
+| s06-E3 "Show how the puppet could decide." | Stop. Think. The roof might bend. Choose. Sets the block beside it. | courses/social-and-emotional-learning-grades-k-to-2/u06-1/d053.md:35, courses/social-and-emotional-learning-grades-k-to-2/u06-1/d054.md:41 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u06-3/d062.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:62": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d062.md": "59027445057cd982"}} -->

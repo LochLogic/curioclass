@@ -2,38 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:69
 RIPPLE: none
 
-Second read of this node, after the fixes named in the first report. The children now point and answer inside the two minutes, so the pictures have time. The teacher still names no move.
+The scene line now names Jo and nothing else, so the child has to find the useful act and its moment in the pictures.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| - | - | No findings | - |
+| none | none | No finding. | None. |
 
-## Counts
-
-0 FIRM, 0 SOFT.
+Counts (FIRM 0, SOFT 0)
 
 ## For the layer above
 
-Nothing.
+None.
 
 ## For the lower layers
 
-Nothing.
-
-## Checked
-
-- Read the whole file on disk, the layers above it and its rows in days.csv and items.csv. The packet shows no change in the layer above.
-- Day: 5 + 2 + 6 + 4 + 3 = 20 min.
-- Exit: 2 + 1 = 3 min, the same as docs/courses/social-and-emotional-learning-grades-k-to-2/u07-2.md:107.
-- Partners: 2 scenes x 2 exchanges x 90 s = 6 min.
-
-| Exit | Taught or practised (file:line) | Not copyable: where I looked |
-|---|---|---|
-| E69 Jo | courses/social-and-emotional-learning-grades-k-to-2/u07-2/d069.md:33 and :45 | Jo pictures and the slip. Models are hidden |
+None.
 
 ## Late leans
 
-None. `school_year.py pack` prints nothing for this course, and `school_year.py check` lists no late lean that touches this node.
+None.
+
+## Checked
+
+Day 5+2+6+4+3 = 20. Partners two scenes x two exchanges x 90 s = 6 min. Exit 2+1 = 3 min. Slips 30x20 s = 10 min after class. At home 128 teacher words.
+
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
+|---|---|---|---|
+| s07-X69: It's cleanup time. Give Jo one line about what went well. | You matched the blocks to their picture at cleanup. | u07-2/d069.md:33, :45, :47 | Teacher script (:57), print line (:14), home line (:71) and card note all bar naming the moves; bubble is empty; models hidden (:51); the bend example is a different act. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:69": {"courses/social-and-emotional-learning-grades-k-to-2/u07-2/d069.md": "f888443625cc6425"}} -->

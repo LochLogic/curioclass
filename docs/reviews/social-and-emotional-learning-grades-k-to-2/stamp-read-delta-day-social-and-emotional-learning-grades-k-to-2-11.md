@@ -2,32 +2,34 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:11
 RIPPLE: none
 
-The Kit line now says only "Look what just happened." The slip shows a flash and a frightened face, so the cause has to be read from the picture. The text on disk matches the packet's "+" side.
+Kit's clue and reason must be found in the picture. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u02-1/d011.md:57 | SOFT | Kit covers both ears in the picture. The key does not say whether that counts as a face clue. | Add to items.csv:31 steps: Covered ears count too. |
+| none | none | No finding | none |
 
-## Counts
-
-FIRM 0, SOFT 1
+**Counts.** FIRM 0, SOFT 0.
 
 ## For the layer above
 
-None.
+Nothing.
 
 ## For the lower layers
+
+Nothing.
+
+## Late leans
 
 None.
 
 ## Checked
 
-| Exit | Taught (file:line) | Copy check (place looked) |
-|---|---|---|
-| X11a | d009, d010, d011.md:43 to 49 | kit.md slip, no words. Kit is covered until the exit (d011.md:25) |
-| X11b | d009.md:46 to 57, d010, d011.md:33 to 53 | Same slip, both halves blank. Sol and Paz panels cleared (d011.md:53) |
+299 teacher words (cap 300), 133 at-home words (cap 170). Class 20 minutes, home 15 minutes. Minutes: 5+2+6+3+4. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
 
-5+2+6+3+4 = 20. Partners 2 x 180 s. On your own 2 x 80 s = 160 of 180. Exit 60 + 180 s. After class 30 x 10 s = 5 min. Teacher page 299 words, home 135.
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s02-X11a "Mark one clue on Kit's face." | Wide eyes. | courses/social-and-emotional-learning-grades-k-to-2/u02-1/d009.md:44, courses/social-and-emotional-learning-grades-k-to-2/u02-1/d010.md:46 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-1/d011.md:57, its picture note, the student page and the cards on show at that moment: answer not found |
+| s02-X11b "Give Kit an ‘I feel ___ because ___’ picture message." | A scared face beside a lightning bolt. | courses/social-and-emotional-learning-grades-k-to-2/u02-1/d009.md:44, courses/social-and-emotional-learning-grades-k-to-2/u02-1/d010.md:46 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u02-1/d011.md:57, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:11": {"courses/social-and-emotional-learning-grades-k-to-2/u02-1/d011.md": "44b9c5508350d39e"}} -->

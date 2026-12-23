@@ -2,37 +2,33 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:20
 RIPPLE: none
 
-The lantern beats are shown without telling the safe move, and the tidy line says only where lanterns belong.
+The spare lanterns now give the tidy prompt something to put away, and each repair leads to a single matching prompt.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| - | - | No findings | - |
+| u02-3/d020.md:10 | SOFT | Line 12 calls for two spare paper lanterns, but the materials line does not list them. | Add "two spare paper lanterns" to materials. |
 
-## Counts
-
-0 FIRM, 0 SOFT.
+Counts (FIRM 0, SOFT 1)
 
 ## For the layer above
 
-Nothing.
+None.
 
 ## For the lower layers
 
-Nothing.
-
-## Checked
-
-- Read the whole file on disk, the layers above it and its rows in days.csv and items.csv. The packet shows no change in the layer above.
-- Groups: 2 x 3 min = 6 min. On your own: 2 x 3 min = 6 min.
-- Exit: 1 + 3 = 4 min. All children respond at once.
-
-| Exit | Taught or practised (file:line) | Not copyable: where I looked |
-|---|---|---|
-| R20 beats | courses/social-and-emotional-learning-grades-k-to-2/u02-3/d020.md:33 to :44 | Lantern scene and screen. Two spare lanterns on the mat show the need, and no stand is pointed to |
+None.
 
 ## Late leans
 
-Two from `school_year.py check` touch unit 2 (`pack` prints nothing for this course): `k-sa-name-feelings` leans on health feeling words (health unit 3, week 14) and `k-sm-calm-down` leans on the health calm-body steps (week 15). Not a fault: feeling words are taught here on days 9 to 11 and "stop, breathe" on day 12, each before it is asked.
+None.
+
+## Checked
+
+Day 4+6+6+4 = 20. Two visits x 3 min = 6 in each block. Exit 1+3 = 4 min. At home 147 teacher words.
+
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
+|---|---|---|---|
+| s02-X20a: Show the puppet's calm steps.; s02-X20b: Show a safe way to get it back.; s02-X20c: Show a feeling that fits.; s02-X20d: Point to a face clue.; s02-X20e: Why might the puppet feel sad?; s02-X20f: Show the start.; s02-X20g: Show the finish.; s02-X20h: Show the tidy order for mat and lanterns.; s02-X20i: Start the job you pick for the puppet. | Pause then mime a balloon breath.; Lifts it gently or asks for help.; Points to the sad face.; Points to the drooping mouth.; It lost sight of the lantern.; Lifts the lantern on the sign.; Places the last lantern.; Stows spare lanterns then clears the mat.; Begins carrying or hanging a lantern. | u02-3/d020.md:37, :38, :39, :40 | Only the assigned scene is shown; the hiding is silent (:53); stand and mat lines state the job, not the order; answers are simultaneous. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:20": {"courses/social-and-emotional-learning-grades-k-to-2/u02-3/d020.md": "26c717dafafffa8f"}} -->

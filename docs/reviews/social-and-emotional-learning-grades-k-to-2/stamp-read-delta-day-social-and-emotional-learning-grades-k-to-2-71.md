@@ -2,32 +2,36 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:71
 RIPPLE: none
 
-Panel 3 now names only Uma, Uma and Cam. The adult strip carries all four prompts word for word as in the item rows.
+Uma and Cam are named and their moves are not. I read the whole page with the section and unit above it.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/social-and-emotional-learning-grades-k-to-2/u07-2/view3.md | SOFT | The key wants the corner held while Cam taped. Uma pressing and Cam taping are in separate views and no line links them, and the corner is still curled in view 2. A child can infer it from the order, and the key credits any useful Uma action in its moment, so the item runs. | Draw the corner flat under Uma's hand in view 2. |
-| courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:12 | SOFT | The set-up line speaks of “the exit”. On this day the questions are the four panels and the exit is the close. | “When a panel is read” on this day. |
-| courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:68 | SOFT | The home page lists “the scrap, the corner and Cam's tape”, the things the school page no longer names in words. | “Say ‘Here is Uma. Here is Uma again. Here is Cam.’ Point to each.” |
-| courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:12 | SOFT | The set-up line is clear, never tells the adult to give the answer and helps a child who loses the thread. It does not cover a child who cannot see the picture: names alone leave that child without the cue the exit rests on. | Add: “For a child who cannot see the picture, say what is drawn without saying what it means.” Move other print-line text if room is tight. |
+| none | none | No finding | none |
 
-**Counts.** FIRM 0, SOFT 4.
+**Counts.** FIRM 0, SOFT 0.
 
-**For the layer above.** None.
+## For the layer above
 
-**For the lower layers.** None.
+Nothing.
 
-**Checked (with the numbers)**
+## For the lower layers
 
-File on disk matches the packet plus side. Teacher words 294 of 300, home 158 of 170. Parts sum to 20 min. Arithmetic, one adult and 30 children: 4 trios x 60 + 60 = 300 s; four panels x (20+90+10) = 480 s; close 120+120=240 s; six plus four trios cover all 30 children. Plan, page, piece note, key, item row and wrong row compared for each exit below. Pictures rendered and looked at.
+Nothing.
 
-| Exit | Taught or practised before | Not copyable: where I looked |
-|---|---|---|
-| E1 | d065:39 to 53, d066:33, 41, d067:33, 41 | Covers and bins are fresh; practice trios use other covers; cues hidden |
-| E4 (unit 7) | d065:39 to 53, d066:33, 41 | View 1: Paz, signs, paint shelf. No reply shown |
-| E5 (unit 7) | d065:43, d066:37, 43, d067:43 to 49 | View 2: broken path. Loose spaces blank, job names read out of work order |
-| E6 (unit 7) | d068:37, 43, d069:33 to 47 | View 3: three separate views, no words. d071:47 now names people only |
-| E7 (unit 7) | d068:39, 49, 53, d069:45 to 51 | View 4: blocks and two empty spots, nothing shared out |
+## Late leans
+
+None. The talk turns match the grade 1 English language arts talk rules of the same weeks, and day 65 models them on the page.
+
+## Checked
+
+294 teacher words (cap 300), 158 at-home words (cap 170). Class 20 minutes, home 20 minutes. Minutes: 3+5+8+4, a trio turn of 6+3x18 seconds is 1 minute and four panels at 2 minutes are 8. The plan, page, printed key, item rows, wrong-answer rows, handback rows and picture notes were compared.
+
+| Question | Answer | 1. Taught | 2. Not copyable, places looked |
+|---|---|---|---|
+| s07-E4 "Paz says, ‘Put the art signs by the paint shelf so people can find it.’ What could Bo say back?" | The sign can show where the paint is. | courses/social-and-emotional-learning-grades-k-to-2/u07-1/d065.md:41, courses/social-and-emotional-learning-grades-k-to-2/u07-1/d066.md:41 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:43, its picture note, the student page and the cards on show at that moment: answer not found |
+| s07-E5 "The paper path to the toy shed is in two pieces. Show the team's job plan." | The holder steadies the ends, the taper joins them and the checker runs the toy over the join. | courses/social-and-emotional-learning-grades-k-to-2/u07-1/d065.md:43, courses/social-and-emotional-learning-grades-k-to-2/u07-1/d067.md:49 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:45, its picture note, the student page and the cards on show at that moment: answer not found |
+| s07-E6 "What could Cam tell Uma went well?" | You held the corner flat while I taped it. | courses/social-and-emotional-learning-grades-k-to-2/u07-2/d068.md:37, courses/social-and-emotional-learning-grades-k-to-2/u07-2/d069.md:45 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:47, its picture note, the student page and the cards on show at that moment: answer not found |
+| s07-E7 "The puppet team has a box of blocks. Each builder needs an equal share. Speaking as the new teammate, tell what you can bring to help." | I can count out the same number for each builder. | courses/social-and-emotional-learning-grades-k-to-2/u07-2/d068.md:39, courses/social-and-emotional-learning-grades-k-to-2/u07-2/d069.md:51 | scene line at courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md:49, its picture note, the student page and the cards on show at that moment: answer not found |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:71": {"courses/social-and-emotional-learning-grades-k-to-2/u07-2/d071.md": "38b2d8090b5d534c"}} -->
