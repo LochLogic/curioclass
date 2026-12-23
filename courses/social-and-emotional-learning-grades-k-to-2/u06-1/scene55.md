@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Sam tests the lid before carrying the box. Ari rests a lid on top and sets off first. Follow each strip from the left. Why did one way work better for carrying counters?
+teacher_note: This is Sam's trip. This is Ari's trip. Do not describe the lids. Follow each strip from the left. Why did one way work better for carrying counters?
 ---
 # Picture 55
 

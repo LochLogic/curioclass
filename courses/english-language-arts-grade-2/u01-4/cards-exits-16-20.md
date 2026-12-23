@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 1.4
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit prompts, section 1.4
 
@@ -15,7 +16,7 @@ Teacher copy. Keep covered until the ticket. Use one prompt per child. For a pap
 - **Foundations 17 (s01-XF17).** Dictate twice: “The baby can cry.” Repeat “cry.” Each child spells it alone with letter cards. Collect every strip. Key: cry. Mark Q for a missed spelling pattern.
 - **Foundations 18 (s01-XF18).** Dictate twice: “Watch the bird fly.” Repeat “fly.” Each child spells it alone with letter cards. Collect every strip. Key: fly. Mark Q for a missed spelling pattern.
 - **Foundations 19 (s01-XF19).** Dictate twice: “The moon is bright.” Repeat “bright.” Each child spells it alone with letter cards. Collect every strip. Key: bright. Mark Q for a missed spelling pattern.
-- **Day 20 (s01-X20).** This card is invented for practice. For a child with no recorded letter. Read aloud twice: "Pupils save used envelopes in a box. They draw on the blank backs." Printed feedback: "End by explaining what saving the envelopes helps pupils do." Say: "Say an ending for the draft so that a listener understands."
+- **Day 20 (s01-X20).** This card is invented for practice. For a child with no recorded letter, or any letter but A, D, F or G. Read aloud twice: "Pupils save used envelopes in a box. They draw on the blank backs." Printed feedback: "End by explaining what saving the envelopes helps pupils do." Say: "Say an ending for the draft so that a listener understands."
 - **Day 20 (s01-X20av2).** For a child whose recorded letter is A. Reread aloud twice the 02-b paragraph that begins "One school in the town." Say: "What do children earn when they come?"
 - **Day 20 (s01-X20d).** This card is invented for practice. For a child whose recorded letter is D. Read aloud twice: "Pupils hang aprons on pegs. A peg is a small hook. Each apron has its own peg." Say: "Say a first sentence that tells what a paragraph about this card explains."
 - **Day 20 (s01-X20f).** This card is invented for practice. For a child whose recorded letter is F. Read aloud twice: "Pupils hang aprons on pegs. A peg is a small hook. Each apron has its own peg." Say: "Tell me what a peg is, using the card."

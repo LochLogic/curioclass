@@ -110,21 +110,21 @@ s01-X22,"Visitors read the park sign. Ducks are protected, which means kept safe
 s01-X23,Rinse. Dry. Shelf.,,,K,short reminders with no explanation or closing
 s01-X23b,The class pet is a hamster.,,,J,the closing is about another topic
 s01-X24v2,It sells books to readers.,,,A,"the section says borrow, not sell"
-s01-X24v2,It is about a road and a river.,,,B,a topic with no point
+s01-X24v2,It is about a road and a waterway.,,,B,a topic with no point
 s01-X25,Six more.,,,Z,a bar height is read as the difference
 s01-X25,Four more bowls.,,,Z,the bars are read with the labels swapped
 s01-X26v2,A teacher came to teach him.,,,A,neither line names a teacher or school
 s01-X26v2,He wanted to learn.,,,W,the context is not used to explain the event
 s01-X30,Noor looks. Noor passes.,,,K,no name or explanation for the reader
 s01-X30,Her coach told Noor to look first.,,,A,the strip names no coach
-s01-X31,He sets his boots by the door and puts his bottle in a boot.,,,H,the details are listed with no reason
+s01-X31,He sets his cleats by the door and puts his bottle in a cleat.,,,H,the details are listed with no reason
 s01-X31,He gets ready so his coach lets him play.,,,A,the strip names no coach
 s01-X32,She checks. She packs.,,,K,a younger reader is given no reason
 s01-X32,A packing list tells Rosa the day of the trip.,,,A,the strip does not say so
 s01-X33,"Tomas checks the wall card. Also, he eats a big lunch.",,,I,Also joins a fact the strip lacks
 s01-X33,"Tomas checks the wall card, so he runs to the pool.",,,A,running is not in the strip
 s01-X34,The rain was heavy that day.,,,J,the closing is about a new topic
-s01-X34,Pia ties a ribbon round her recorder.,,,K,the strip is restated with no point
+s01-X34,Pia ties a ribbon around her recorder.,,,K,the strip is restated with no point
 s01-X35,I read well.,,,W,nothing about the passage is explained
 s01-P35-1,My picture is pretty.,,,Y,the display is not tied to the passage
 s01-X36,I will copy it out again.,,,M,recopying is not a revision
@@ -319,7 +319,8 @@ s02-A46v2,All three paragraphs are in time order.,,,Z,a connection named without
 s02-A47v2,Still water in a pond.,,,D,a meaning that ignores the sentence clue
 s02-A48,Relevant means a color.,,,D,a meaning that ignores the clue
 s02-A49,The habitat is its skin color.,,,D,a word used against its meaning
-s02-A50,It chases prey for miles.,,,A,a claim the panel does not make
+s02-A50,What do frogs do?,,,W,a question about all frogs that the panel cannot answer
+s02-A50b,It chases prey for miles.,,,A,a claim the panel does not make
 s02-A51,Dry-season facts mixed through the feeding sentences.,,,AA,related facts left ungrouped
 s02-A52,The frog feeds only on plants.,,,A,a fact the panel does not give
 s02-A53,"The frog strikes, also I have a lunch plan.",,,AB,a link between unrelated ideas
@@ -486,8 +487,8 @@ s02-P48-9,Over here called the heron.,,,U,speech with no marks or comma
 s02-P48-9,"""Over here"" called the heron.",,,U,no comma before the closing marks
 s02-P48-10,Frog went.,,,P,an event with nothing said or felt
 s02-P48-10,Her leap was most higher.,,,N,an invalid comparison form
-s02-X48b,Stay close said the first frog.,,,U,speech with no marks or comma
-s02-X48b,"""Stay close"" said the first frog.",,,U,no comma before the closing marks
+s02-X48b,Put a period at the end.,,,U,speech with no marks or comma
+s02-X48b,"""Hide here"" said the first frog.",,,U,no comma before the closing marks
 s02-P49-1,most carefully,,,N,the form for three or more kept for two
 s02-P49-1,more carefullier,,,N,an invalid comparison form
 s02-P49-3,(a),,,AG,a part used as a sentence
@@ -769,7 +770,7 @@ s03-X115,The Cat On The Garden Wall,,,AM,capitalizes the small word on
 s03-X116,Drawer pencils window.,,,AF,"a fragment, not a retelling"
 s03-X116,Wren opens the drawer. Orin counts the pencils. What is for lunch?,,,V,ends with a new question instead of closing the scene
 s03-X117,big,,,AA,guesses a word from the first letter and the sentence
-s03-X117,en-orm-ous,,,AI,divides the word so a chunk cannot be blended
+s03-X117,en-or-m-ous,,,AI,divides the word so a chunk cannot be blended
 s03-X117b,"Say speaks softly, then the line.",,,AE,speaks the direction as if it were a line of speech
 s03-X117b,Softly.,,,AF,a fragment that does not say what is done or left unsaid
 s03-X118,scary,,,AA,guesses a word from the first letter and the sentence
@@ -1107,7 +1108,7 @@ s04-X120,"Fresh water is safe to drink, so the sign is not needed.",,,AL,treats 
 s04-X120,I like the sign because it is nice.,,,M,liking alone
 s04-X120,The sign talks about a bay and a creek.,,,L,no opinion stated
 s04-X120,"Yes, because visitors like boats and the beach.",,,A,reasons that do not use the sign
-s04-X120,"Yes, because the sign names salt water and a safe creek.",,,O,no closing sentence
+s04-X120,"Yes, because the sign names salt water and fresh water.",,,O,no closing sentence
 s04-X121v2,It can carry litter.,,,B,a small detail as the idea
 s04-X121v2,The lake water is safe to drink.,,,AL,a claim about safety the part does not make
 s04-X122v2,Flocculation,,,E,reverses the order of the arrows
@@ -1127,10 +1128,10 @@ s04-X126v2,A is about supply and B is about rain.,,,F,"differences only, no shar
 s04-X127v2,Fixing a leaky pipe helps.,,,B,one example as the whole idea (any single example of the part)
 s04-X127v2,Turn off the tap and fix the pipe.,,,C,the examples listed with no joining idea
 s04-X128,"Access, because the note names a creek.",,,AQ,filed under the wrong category
-s04-X128,"Pollution, because the fish died.",,,A,a fact the note does not state
+s04-X128,"Solutions, because the paint was cleaned up.",,,A,a fact the note does not state
 s04-X129v2,Boreholes are deep wells with pumps.,,,C,restates the first sentence with no link
 s04-X129v2,"More people used the sources, so the boreholes broke down.",,,E,reverses cause and result
-s04-X130,Yes.,,,AJ,yes alone or a yes-or-no question where detail was asked
+s04-X130,Yes.,,,AJ,"yes alone, or a yes-or-no question that asks for no detail"
 s04-X130,I like swimming in the stream.,,,AH,changes the subject
 s04-X131,They stands for particles.,,,I,Names what is caught instead of what catches it.
 s04-X132,A is about a tap and B is about a pond.,,,F,"a shared point only, no choice"
@@ -1172,8 +1173,8 @@ s04-A7,A pipe is damaged. A list is posted. Everyone can see it.,,,C,details lis
 s04-A8,Slowly is an adverb.,,,G,names the class with no job
 s04-A9,The workers checks the pump.,,,H,a verb that does not match a plural subject
 s04-A9,The workers check the pump. It reports the damage.,,,I,a pronoun that does not match the plural noun
-s04-A10,Why prefer prevention? The basket stops all litter from entering.,,,AU,contradicts the passage
-s04-A10,Why a sign? Visitors like clean streams.,,,A,an unstated reason as evidence
+s04-A10,Why did the basket keep all litter out of the water?,,,AU,contradicts the passage
+s04-A10,Why do visitors like clean streams?,,,A,asks for a reason the passage never states
 s04-A11,The author thinks litter baskets should come first.,,,J,the reader's judgment given to the author
 s04-A12,A place to keep money.,,,D,a familiar meaning that does not fit
 s04-A13,The residents grab the stream.,,,K,the nonliteral phrase read as a physical action
@@ -1199,7 +1200,7 @@ s04-A29,Only one piece written in one sitting.,,,X,one sitting offered as sustai
 s04-A30,A neat copy with no change.,,,T,a clean copy treated as revision
 s04-A31,sheeps,,,R,a regular -s on an irregular plural
 s04-A32,The tank is an idea noun.,,,S,an object named as an idea
-s04-A33,Cedar Bay OR 97100,,,Y,no comma between the city and the state
+s04-A33,Stone Hill OR 97200,,,Y,no comma between the city and the state
 s04-A34,river,,,AK,guesses a long word from its first letter
 s04-A35,said read to rhyme with paid,,,AS,a regular sound pattern applied to an irregular word
 s04-A36,I read because the book says everyone loves rain.,,,A,a reason the text never states
@@ -1275,7 +1276,7 @@ s04-X153b,I read it fast with no stop.,,,Z,rushes past the meaning boundary
 s04-X154v2,The stirring step makes the clumps big enough to sink.,,,B,one step given as the idea
 s04-X154v2,Workers can skip a step.,,,A,a claim the part does not state
 s04-X155,Water flow again.,,,AA,a fragment
-s04-X155,"The repair mattered, pause here, because water flows.",,,AB,a spoken cue inside the message
+s04-X155,The repair made it rain. The rain filled the drain.,,,A,a result the source does not state
 s04-X156,The table.,,,AJ,a source without the detail asked for
 s04-X156,I think waiting is bad.,,,AF,a preference with no studied evidence
 s04-P120-1,"reflekt, explane, wauter, sorce",,,x,spells by sound alone
@@ -1434,10 +1435,10 @@ s04-P137-3,"reserch, evedence",,,x,words spelled by sound
 s04-P137-4,"They, It",,,x,the pronoun does not match the noun
 s04-P137-6,1,,,x,the wrong section
 s04-P137-7,Both say water.,,,F,"a shared word, not a shared idea"
-s04-P137-8,It rained harder.,,,x,a reason the card does not give
-s04-P137-9,At the roof.,,,x,the diagram read wrongly
-s04-P137-10,The diagram.,,,x,the wrong feature
-s04-P137-11,Inspecting first.,,,x,the order reversed
+s04-P137-8,Rain reached the tank before the workers cleared the channel.,,,E,reverses the order of the steps
+s04-P137-9,The picture shows a tank.,,,AN,an illustration used without its words
+s04-P137-10,Searches soil and says it answers the channel question.,,,A,claims a result with no evidence
+s04-P137-11,The tank filled before the clearing.,,,E,reverses the order
 s04-P137-12,water,,,L,"a topic, not one of the issues"
 s04-P138-1,"agenst, anser",,,x,words spelled by sound
 s04-P138-2,"equipement, helpfull",,,x,the suffix spelled wrongly
@@ -1447,6 +1448,9 @@ s04-P138-8,stops,,,x,the opposite meaning
 s04-P138-9,I will skip watering the beans today.,,,x,the character's quoted line given to the narrator
 s04-P138-14,all four ticked on a plan with one reason,,,x,a look-for ticked that the plan does not meet
 s04-P138-16,the end of a plan,,,x,part of the meaning circled
+s04-P138-17,A television station.,,,D,a familiar meaning that does not fit
+s04-P138-18,"Still blocked, because un adds more.",,,AT,ignores the meaning of the word part
+s04-P138-19,Adding more leaves.,,,AT,ignores the known base word
 s04-P139-1,"thot, strait",,,x,words spelled by sound
 s04-P139-2,"boxs, foxs",,,AO,a plain -s where -es is needed
 s04-P139-3,exp|lanation info|rmation,,,x,chunks cut in the wrong places
@@ -1456,6 +1460,8 @@ s04-P139-7,Water is wet.,,,L,a statement with no opinion
 s04-P139-8,Demand is the best.,,,M,no source fact given
 s04-P139-9,a singular noun circled,,,x,a singular noun circled
 s04-P139-12,"Some places keep rain, for example I like rain.",,,M,liking in place of an example
+s04-P139-14,The television sense.,,,D,a familiar meaning that does not fit
+s04-P139-15,The narrator wants to skip watering.,,,AM,a character's view made the narrator's
 s04-P140-1,"hart, erly",,,x,words spelled by sound
 s04-P140-2,"unfare, unclere",,,x,the base respelled
 s04-P140-3,a title and no date,,,x,a part of the line missing
@@ -1654,7 +1660,7 @@ c1-A78s,says a different word and goes on,,,R,guessed from the first letters
 c1-A79a,Do you like carts?,,,A,"a liking, not a question the words answer"
 c1-A79a,Who built the library?,,,A,a question the article cannot answer
 c1-A79b,The cart is fast.,,,E,a detail the article does not give
-c1-A79b,Volunteers help.,,,G,no words copied from the article
+c1-A79b,They help a lot.,,,G,no words copied from the article
 c1-A79c,The cart has 120 books.,,,B,"one detail, not the main idea"
 c1-A79c,It is about a cart.,,,B,"a topic, not an idea"
 c1-A79d,The cart has eight stops.,,,E,a detail with no link to the main idea
@@ -1739,16 +1745,16 @@ c2-A157L1,It tells who ran.,,,AG,the function named wrongly
 c2-A157L1,It is a noun.,,,AG,the word named wrongly
 c2-A157L2,The childs carried the boxs.,,,AF,plurals formed by adding s to both
 c2-A157L2,The child carried the box.,,,AF,plurals not formed
-c2-A157L3,Bravery.,,,AG,a word with no sentence
-c2-A157L3,He is bravery.,,,AG,the word used as the wrong kind of word
+c2-A157L3,Courage.,,,AG,a word with no sentence
+c2-A157L3,He is courage.,,,AG,the word used as the wrong kind of word
 c2-A157L4,jumped and rided,,,AF,a regular ending put on an irregular verb
 c2-A157L4,jump and ride,,,AF,the past tense not formed
 c2-A157L5,"walked, walked, walked",,,AF,one tense used three times
 c2-A157L5,"walking, walks, walked",,,AF,tenses out of place
-c2-A157L6,The girl runs. Mia lost their hat.,,,AF,only one mistake fixed
-c2-A157L6,The girls runs. Mia lost her hat.,,,AF,verb left wrong
-c2-A157L7,"more tall, most fast",,,AH,more and most used where an ending fits
-c2-A157L7,"tallest, faster",,,AH,the two forms swapped
+c2-A157L6,The girl runs. The boys ate his own lunches.,,,AF,only one mistake fixed
+c2-A157L6,The girls runs. The boys ate their own lunches.,,,AF,verb left wrong
+c2-A157L7,"more old, most fast",,,AH,more and most used where an ending fits
+c2-A157L7,"oldest, faster",,,AH,the two forms swapped
 c2-A157L8,I like the shelf. It is nice.,,,AG,no joining word
 c2-A157L8,The shelf is big and because it is red.,,,AG,joining words misused
 c2-A157L9,A book. A big book. A red book.,,,AG,"phrases, not sentences"
@@ -1763,8 +1769,8 @@ c2-A157L13,Tess book,,,AJ,no apostrophe
 c2-A157L13,Tesss book,,,AJ,the apostrophe left out
 c2-A157L14,freind,,,AK,the mistake left as it was
 c2-A157L14,frend,,,AK,a new misspelling
-c2-A157L15,"stoped, hopped",,,AK,the spelling rules swapped
-c2-A157L15,"stopped, hopeed",,,AK,the rule for hope missed
+c2-A157L15,"claped, racced",,,AK,the spelling rules swapped
+c2-A157L15,"clapped, raceed",,,AK,the rule for race missed
 c2-A157L16,bus,,,AK,guide words misused
 c2-A157L16,bolt,,,AK,guide words misused
 c2-A157r1,reads the first word and says the ending means nothing,,,T,affix meaning missing or from another affix
@@ -1926,73 +1932,73 @@ s01-SK34,catchable (no parts or meaning),,,P,"Read the chunks, blend and check t
 s01-SK34,"drinkable, second word left blank",,,x,Map the missed sound or affix again before dictating a different word.
 s02-P40-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P40-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P40-83,Writes the words but gives no meaning for weakness.,,,F,spells both words independently
+s02-P40-83,Writes the words but gives no meaning for weakness.,,,F,no meaning given for the word
 s02-P41-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P41-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P41-83,Writes the words but gives no meaning for traction.,,,F,spells both words independently
+s02-P41-83,Writes the words but gives no meaning for traction.,,,F,no meaning given for the word
 s02-P42-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P42-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P42-83,Writes the words but gives no meaning for addition.,,,F,spells both words independently
+s02-P42-83,Writes the words but gives no meaning for addition.,,,F,no meaning given for the word
 s02-P43-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P43-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P43-83,Writes the words but gives no meaning for construction.,,,F,spells both words independently
+s02-P43-83,Writes the words but gives no meaning for construction.,,,F,no meaning given for the word
 s02-P44-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P44-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P44-83,Writes the words but gives no meaning for explanation.,,,F,spells both words independently
+s02-P44-83,Writes the words but gives no meaning for explanation.,,,F,no meaning given for the word
 s02-P45-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P45-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P45-83,Writes the words but gives no meaning for projection.,,,F,spells both words independently
+s02-P45-83,Writes the words but gives no meaning for projection.,,,F,no meaning given for the word
 s02-P48-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P48-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P48-83,Writes the words but gives no meaning for passion.,,,F,spells both words independently
+s02-P48-83,Writes the words but gives no meaning for passion.,,,F,no meaning given for the word
 s02-P49-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P49-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P49-83,Writes the words but gives no meaning for expansion.,,,F,spells both words independently
+s02-P49-83,Writes the words but gives no meaning for expansion.,,,F,no meaning given for the word
 s02-P50-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P50-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P50-83,Writes the words but gives no meaning for explosion.,,,F,spells both words independently
+s02-P50-83,Writes the words but gives no meaning for explosion.,,,F,no meaning given for the word
 s02-P54-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P54-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P54-83,Writes the words but gives no meaning for settlement.,,,F,spells both words independently
+s02-P54-83,Writes the words but gives no meaning for settlement.,,,F,no meaning given for the word
 s02-P55-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P55-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P55-83,Writes the words but gives no meaning for improvement.,,,F,spells both words independently
+s02-P55-83,Writes the words but gives no meaning for improvement.,,,F,no meaning given for the word
 s02-P56-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P56-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P56-83,Writes the words but gives no meaning for humorous.,,,F,spells both words independently
+s02-P56-83,Writes the words but gives no meaning for humorous.,,,F,no meaning given for the word
 s02-P57-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P57-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P57-83,Writes the words but gives no meaning for thunderous.,,,F,spells both words independently
+s02-P57-83,Writes the words but gives no meaning for thunderous.,,,F,no meaning given for the word
 s02-P58-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P58-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P58-83,Writes the words but gives no meaning for jealous.,,,F,spells both words independently
+s02-P58-83,Writes the words but gives no meaning for jealous.,,,F,no meaning given for the word
 s02-P59-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P59-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P59-83,Writes the words but gives no meaning for refreshment.,,,F,spells both words independently
+s02-P59-83,Writes the words but gives no meaning for refreshment.,,,F,no meaning given for the word
 s02-P62-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P62-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P62-83,Writes the words but gives no meaning for humming.,,,F,spells both words independently
+s02-P62-83,Writes the words but gives no meaning for humming.,,,F,no meaning given for the word
 s02-P63-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P63-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P63-83,Writes the words but gives no meaning for skating.,,,F,spells both words independently
+s02-P63-83,Writes the words but gives no meaning for skating.,,,F,no meaning given for the word
 s02-P64-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P64-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P64-83,Writes the words but gives no meaning for tugging.,,,F,spells both words independently
+s02-P64-83,Writes the words but gives no meaning for tugging.,,,F,no meaning given for the word
 s02-P67-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P67-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P67-83,Writes the words but gives no meaning for puppies.,,,F,spells both words independently
+s02-P67-83,Writes the words but gives no meaning for puppies.,,,F,no meaning given for the word
 s02-P68-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P68-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P68-83,Writes the words but gives no meaning for families.,,,F,spells both words independently
+s02-P68-83,Writes the words but gives no meaning for families.,,,F,no meaning given for the word
 s02-P69-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P69-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P69-83,Writes the words but gives no meaning for hurries.,,,F,spells both words independently
+s02-P69-83,Writes the words but gives no meaning for hurries.,,,F,no meaning given for the word
 s02-P70-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P70-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P70-83,Writes the words but gives no meaning for empties.,,,F,spells both words independently
+s02-P70-83,Writes the words but gives no meaning for empties.,,,F,no meaning given for the word
 s02-P73-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P73-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P73-83,Writes the words but gives no meaning for restless.,,,F,spells both words independently
+s02-P73-83,Writes the words but gives no meaning for restless.,,,F,no meaning given for the word
 s02-P45-84,"rest, rested, will rest",,,M,"uses the past, present and future in order"
 s02-P67-84,"leafs, childs",,,AE,changes both plural forms
 s02-P69-10,Both give a home.,,,AA,Treats two body details as a body and a home.

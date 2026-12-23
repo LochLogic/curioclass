@@ -12,4 +12,4 @@ A flood is any relatively high streamflow overtopping the natural or artificial 
 
 Placing floods in context allows society to address such issues as the risk to life and property, and to study and understand the environmental benefits of floods. Trying to place contextual framework around floods is where such terms as "100-year flood" came into being.
 
-**Source.** U.S. Geological Survey, *Floods and Recurrence Intervals*, 2018. Public domain. <https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals>
+**Source.** U.S. Geological Survey, *Floods and Recurrence Intervals*, 2018. Public domain. One sentence is left out. <https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals>

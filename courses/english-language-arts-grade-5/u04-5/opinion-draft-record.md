@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 4.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Use for the pupil’s own unjudged draft. Pair it with blank lined paper.
+teacher_note: Use for the pupil’s own practice draft. Pair it with blank lined paper.
 ---
 # My opinion draft
 
@@ -19,7 +19,7 @@ ____________________________________________________________
 
 **Draft file or page** _____________________
 
-**Written cue**
+**Cue**
 
 ____________________________________________________________
 

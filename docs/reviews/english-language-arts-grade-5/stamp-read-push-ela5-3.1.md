@@ -1,0 +1,18 @@
+STATUS: PASS
+RIPPLE: none
+Nodes read: section:english-language-arts-grade-5:3.1 day:english-language-arts-grade-5:84 day:english-language-arts-grade-5:85 day:english-language-arts-grade-5:86 day:english-language-arts-grade-5:87 day:english-language-arts-grade-5:88 day:english-language-arts-grade-5:89
+
+Read the pack, the changed parts of days 84 to 87 and 89, day 88 whole, the tense card, u03-1.md changes and the cited lines of g5-u3-01. Every changed question can be answered with its line open, needs that line, and has one good answer at the place named. Day 88 E and F, the card, the section plan and s03.md agree. The tense repair taught on day 86 stands ahead of the day 86 ticket and the day 88 check.
+
+| file:line or item | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| s03-A88E1 to E6, courses/english-language-arts-grade-5/u03-1/d088.md | SOFT | Three sentences and three time notes in 3 minutes, now with a look-up in line 156, is about 50 written words after 20 seconds of reading. F needs far less than its 3. | Keep the 6 minutes in total. If a class runs over, let E take 4 and F take 2, in d088, u03-1.md and s03.md together. |
+| s03-A88F with s03-A88E3 | SOFT | The second blank, spectators, is already printed in E3 and on the card. The scored verb repair is untouched and the first blank still needs line 156. | None needed. A later edit could move the second blank to another word in line 156. |
+
+Counts: 0 FIRM, 2 SOFT.
+CSV changes for the lead: none
+Fixed and re-checked: none
+Checked / not checked: Checked every changed question against its text line, sentence, answer and wrong example, the release of that line before use, the dictated words against the day page, and the section plan rows. Not checked: unchanged questions, the CSV gate, built pages.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-5:3.1": {"courses/english-language-arts-grade-5/u03-1/choice-reading-log.md": "8f9212f3897cd8fa", "courses/english-language-arts-grade-5/u03-1/event-line.md": "00a397c9b0850dd8", "courses/english-language-arts-grade-5/u03-1/exit-box-85.md": "53e68be5aa40b54e", "courses/english-language-arts-grade-5/u03-1/family.md": "192a6ded1fff6bee", "courses/english-language-arts-grade-5/u03-1/firsthand-cards.md": "43b840aaf6031af5", "courses/english-language-arts-grade-5/u03-1/opener.md": "a48509d4a0eeb274", "courses/english-language-arts-grade-5/u03-1/passage-release-record.md": "beddf7913548725f", "courses/english-language-arts-grade-5/u03-1/practice-record.md": "eedb5c46294302e6", "courses/english-language-arts-grade-5/u03-1/quotation-and-main-idea-chart.md": "1e780208253a9305", "courses/english-language-arts-grade-5/u03-1/record.md": "bdddef4e1f9c45b2", "courses/english-language-arts-grade-5/u03-1/skills-lines.md": "6ccfc79202044584", "courses/english-language-arts-grade-5/u03-1/tense-check-card.md": "c250891e464fcd81", "docs/courses/english-language-arts-grade-5/u03-1.md": "12cb7390218a5430"}, "day:english-language-arts-grade-5:84": {"courses/english-language-arts-grade-5/u03-1/d084.md": "f7ad2d3828d321dd"}, "day:english-language-arts-grade-5:85": {"courses/english-language-arts-grade-5/u03-1/d085.md": "93d367d37b72e4ed"}, "day:english-language-arts-grade-5:86": {"courses/english-language-arts-grade-5/u03-1/d086.md": "4192c87b53675bed"}, "day:english-language-arts-grade-5:87": {"courses/english-language-arts-grade-5/u03-1/d087.md": "d8d7c7a73e693d8d"}, "day:english-language-arts-grade-5:88": {"courses/english-language-arts-grade-5/u03-1/d088.md": "3c9e5640ada4d0f6"}, "day:english-language-arts-grade-5:89": {"courses/english-language-arts-grade-5/u03-1/d089.md": "ba3e33f89a0065e7"}} -->

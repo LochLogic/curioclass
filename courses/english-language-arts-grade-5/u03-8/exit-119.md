@@ -8,7 +8,11 @@ teacher_note: Print two half slips per sheet. Issue this response space only wit
 ---
 # Day 119 exit ticket
 
-Draw how people helped Rudolph move from basketball to track.
+Passage sheet 05:88 to 92.
+
+
+
+Draw and label how people helped Rudolph move from basketball to track.
 
 <div style="height: 1.65in; border: 1px solid black;"></div>
 

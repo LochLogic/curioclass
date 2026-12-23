@@ -4,11 +4,11 @@ course: english-language-arts-grade-5
 unit: 4.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Keep the first response and collect the dated correction on day 147. Use additional lined space for a longer response.
+teacher_note: The child checks this sheet from the printed key on day 146 and fixes one answer in another color. Use additional lined space for a longer response.
 ---
 # Independent research
 
-Where did you find answers about supply and protection?
+Give one supply fact from print and one protection fact from the screen. Label the heading and search term you used.
 
 | Copy | Fact | Route to the fact |
 |---|---|---|
@@ -23,7 +23,7 @@ What do three sources show about supply, drought pressure and protection?
 | __________________ | __________________ | __________________________ |
 | __________________ | __________________ | __________________________ |
 
-Write a finding in your own words. List the sources you used.
+Summarize your dated findings in your own words. List every source you used.
 
 ____________________________________________________________
 

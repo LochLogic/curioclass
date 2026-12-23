@@ -107,7 +107,10 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files of the layer read that contradict each other or
   the layer above, or a ladder gap. A weaker exit, an exit passable by pointing, or taste is SOFT and never fails a
-  read (Cory, 2026-12-01).
+  read (Cory, 2026-12-01). An answer given away is FIRM in a page read too, as in a key read (Lemay, 2026-12-08): the
+  scored answer was just said in the scene line, the stem or a cause already named, or is printed on something the
+  child holds. Reading a picture, retelling or acting out is the skill itself and passes. The final reader lists each
+  scored question with where it is taught and where they looked for its answer.
 - **Layers align up** (Lemay, 2026-12-03). The progression is the top; frame, scope and sequence, unit plans and days
   align up to it in that order. A read of a layer may consider the layers below but never fails it for disagreeing
   with them: that disagreement is the lower page's fault, listed for its own read, and a fix changes the lower page,
@@ -125,6 +128,10 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
 - **Fixes never align down.** A fix makes the lower page fit the higher one. Before a fix changes what an item, day or
   plan line tests, quote the days.csv goal and the plan line above it; if the fix would make it test less, change how
   it is printed instead or stop and list it for the lead (key reads, social studies grades 2 to 4).
+- **Keys before new units** (Lemay, 2026-12-22). A stream finishes the units it has started, then brings its written
+  units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
+  `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
+  calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
 - **Key reads** (the blind solve of every check item, scripts/keyread.py) run as a loop per unit, recipe in
   COURSE-RUN.md stage 5: prep checks first (printday, keypages, keyprep), round 1 reads every item with the blocking
   bar, fixes go through a page delta read before the blind reread of only the changed items, a unit still failing
@@ -155,7 +162,7 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
   In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
-  final: `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  final for landing, and only a key pass makes the unit done (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
   "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
   never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
   (later.csv L220).

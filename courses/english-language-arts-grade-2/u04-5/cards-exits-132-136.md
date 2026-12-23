@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 132 to 136
 
@@ -28,7 +29,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 133 (s04-X133v2).** Read aloud twice the paragraph about water in A Place to Live. Show two picture cards: tiny mosquito wrigglers in old water; a bee standing on a stone in the dish. Say: "Mark the picture that shows why the article says to change the water."
+- **Day 133 (s04-X133v2).** Read aloud twice the paragraph about water in A Place to Live. Show two picture cards: a bee standing on a stone in the dish; tiny mosquito wrigglers in old water. Say: "Mark the picture that shows why the article says to change the water."
 - **Day 133 (s04-X133bv2).** Same paragraph. Say: "Say the reason the article gives for changing the water."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -54,7 +55,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 14 seconds per turn including marks. Allow 10 minutes for Topic including reading and response.
 
-- **Day 135 (s04-X135).** This card is invented for practice. Read aloud twice: "Our school hallway has a slippery floor. Children run in it. A sign could remind everyone to walk." Show two strips: a strip with spaces for a topic, an opinion, two reasons and an ending; a strip with a topic label only. Say: "Mark the strip that could hold a complete opinion from this card."
+- **Day 135 (s04-X135).** This card is invented for practice. Read aloud twice: "Our school hallway has a slippery floor. Children run in it. A sign could remind everyone to walk." Show two strips: a strip with a topic label only; a strip with spaces for a topic, an opinion, two reasons and an ending. Say: "Mark the strip that could hold a complete opinion from this card."
 - **Day 135 (s04-X135b).** Same card. Say: "Say one sentence for the opinion strip that gives the opinion and a reason, using because."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -67,7 +68,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 14 seconds per turn including marks. Allow 10 minutes for Topic including reading and response.
 
-- **Day 136 (s04-X136).** This card is invented for practice. Read aloud twice: "A window box holds herbs that stay green in winter. A visitor says it will help a winter cook." Show two picture cards: green herbs in snow; bare soil. Say: "Mark the picture that supports the opinion."
+- **Day 136 (s04-X136).** This card is invented for practice. Read aloud twice: "A window box holds herbs that stay green in winter. A visitor says it will help a winter cook." Show two picture cards: bare soil; green herbs in snow. Say: "Mark the picture that supports the opinion."
 - **Day 136 (s04-X136b).** Same card. Say: "Say a reason that supports the opinion."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.

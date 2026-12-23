@@ -13,13 +13,13 @@ Delete the unsupported March 4 note: Ben keeps earlier drafts; every draft is de
 
 My choice or repair: ________________________________________
 
-Replace things in the sign model with a more precise noun.
+The last sign in January 17 uses the word things. Replace things with a more precise noun that fits this display.
 
 My choice or repair: ________________________________________
 
 ## Day 15
 
-Choose a related sign ending: Help visitors read. Or: My lunch is cold.
+An explanation is about January 17. Choose its related ending: These words let visitors choose. Or: This space lets Ben turn.
 
 My choice or repair: ________________________________________
 
@@ -29,10 +29,15 @@ My choice or repair: ________________________________________
 
 ## Day 16
 
-Find the misplaced detail: poem-card cover; sign instructions; lunch temperature.
+Notes to explain the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
+Check the entry. Find the misplaced detail.
 
 My choice or repair: ________________________________________
 
-Order these folder labels: revision; plan; feedback; draft.
+Match these January 17 pieces to plan, draft, feedback and revision. Then put them in order.
+Mina's question instead of steps.
+Leila's drawing of three steps.
+It sounded like homework.
+Ben's four-step invitation.
 
 My choice or repair: ________________________________________

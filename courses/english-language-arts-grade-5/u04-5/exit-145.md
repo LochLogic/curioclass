@@ -8,7 +8,7 @@ teacher_note: Issue at Exit with the held leaves. Use this as the half slip in p
 ---
 # Protecting a supply
 
-What finding about protecting the supply can you support from both sources?
+What finding about protecting the supply can you support from both sources? Use Two Reports About Protecting a Supply. Label both sources and headings with dates.
 
 Source and heading 1 __________________________________________________
 

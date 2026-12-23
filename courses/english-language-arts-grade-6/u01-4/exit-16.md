@@ -8,6 +8,8 @@ teacher_note: Release only in Exit ticket on day 16. Use the large-print or acce
 ---
 # Day 16 exit ticket
 
+Name: ____________________________    Date: ______________
+
 **Library slip.** Returned in the drop box. Time emptied: noon.
 
 **Story.** Jo needed to know whether the book had come back before morning class. She went to ask the librarian.
@@ -16,6 +18,6 @@ teacher_note: Release only in Exit ticket on day 16. Use the large-print or acce
 
 **W.6.9b.** How would you revise the draft using both sources?
 
-__________________________________________
-
-__________________________________________
+| Your new version |
+|---|
+| <br><br><br><br><br><br><br><br><br><br>&nbsp; |

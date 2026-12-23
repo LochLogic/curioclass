@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show just one toy behind a screen. Use boat then bus on day 48, animal then wagon on day 49. Two puppets reach for this one toy. Adult puppet says “I want that toy!” Give silent turns with mime or loose signs and no partner help.
+teacher_note: Show just one toy behind a screen. Use boat then bus on day 48, animal then wagon on day 49. Two puppets reach for this one toy. Adult puppet says “Give me that toy!” Give silent turns with mime or loose signs and no partner help.
 ---
 # Behind the screen
 

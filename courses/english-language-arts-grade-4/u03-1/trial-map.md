@@ -8,13 +8,21 @@ teacher_note: Keep this unjudged note in the dated folder. Use only nonreserved 
 ---
 # Story-map
 
-Choose one labor you have read.
+Map the stables labor from today’s reading.
 
 Who? _______________________________________________
 
 Where and when? ______________________________________
 
 What happens? ________________________________________
+
+______________________________________________________
+
+Task ___________________ Obstacle ___________________
+
+Solution _____________________________________________
+
+How does the challenge with Atlas differ?
 
 ______________________________________________________
 

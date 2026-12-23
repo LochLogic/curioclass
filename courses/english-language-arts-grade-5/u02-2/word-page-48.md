@@ -16,7 +16,7 @@ We reconstructed our broken model, building it again.
 
 We marked the patch’s microhabitat, the small place where its beetles lived.
 
-1. What does plot mean in the first sentence?
+1. What is a plot in February’s first paragraph? Tell how the cover differed at the two plots.
 
    ______________________________________________
 
@@ -24,11 +24,11 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
    ______________________________________________
 
-3. What does microhabitat mean in the last sentence?
+3. Tell what microhabitat means in the last sentence. Which place named at the end of July’s first paragraph fits it?
 
    ______________________________________________
 
-4. Which nearby words helped you work out microhabitat?
+4. Which words in February’s first paragraph tell you what a plot is there?
 
    ______________________________________________
 
@@ -36,7 +36,7 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
    ______________________________________________
 
-6. What does re mean in reconstructed?
+6. Find the word in July’s first sentence that starts like reconstructed. What does re mean in both words?
 
    ______________________________________________
 
@@ -44,9 +44,9 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
 | Print entry | Digital entry |
 |---|---|
-| Copy the meaning of plot from the print entry. __________________ | Copy the meaning of plot from the digital entry. __________________ |
+| Record both meanings of plot from the print entry. __________________ | Record both meanings of plot from the digital entry. __________________ |
 | Copy the pronunciation of plot from the print entry. __________________ | Copy the pronunciation of plot from the digital entry. __________________ |
-| Copy the meaning of microhabitat from the print entry. __________________ | Copy the meaning of microhabitat from the digital entry. __________________ |
+| Record the meaning of microhabitat from the print entry. __________________ | Record the meaning of microhabitat from the digital entry. __________________ |
 | Copy the pronunciation of microhabitat from the print entry. __________________ | Copy the pronunciation of microhabitat from the digital entry. __________________ |
-| Copy the meaning of reconstruct from the print entry. __________________ | Copy the meaning of reconstruct from the digital entry. __________________ |
+| Record the meaning of reconstruct from the print entry. __________________ | Record the meaning of reconstruct from the digital entry. __________________ |
 | Copy the pronunciation of reconstruct from the print entry. __________________ | Copy the pronunciation of reconstruct from the digital entry. __________________ |

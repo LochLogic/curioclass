@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-02 U9-04 U9-05 U9-09 U9-10 U9-15
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X130** People moved for jobs or safety. Newspapers shared opportunities, or groups helped people confront racism.
+**X130** They left few jobs and harsh treatment for factory work or more safety in the North. A newspaper could tell them where to find work. A church or aid group could help them find homes or stand together against racism. One helper is enough. Copying its line from the card does not explain the help.
 
 Contrast: Black communities waited for outsiders to act. (B) Moving ended every racial barrier. (A)
 

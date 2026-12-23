@@ -8,7 +8,7 @@ teacher_note: After the private oral turn, let each pupil keep the word list whi
 ---
 # Word strategy 45
 
-1. Which letters helped you read one word?
+1. Day 45. Which letter or letters gave you which sound?
 
    _______________________________________
 
@@ -16,6 +16,6 @@ teacher_note: After the private oral turn, let each pupil keep the word list whi
 
    _______________________________________
 
-3. What does one meaningful part of that word tell you?
+3. Day 45. What does one meaningful part of your word mean?
 
    _______________________________________

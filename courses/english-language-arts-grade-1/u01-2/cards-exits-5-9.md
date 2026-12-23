@@ -11,7 +11,7 @@ Read only the prompt. Keep these directions in your hand. Give each child the na
 
 ## Day 5 (s01-X5)
 
-Say: "Wipe, wipe, wipe, little sponge. Wipe the table clean." (invented for practice) and ask: "Say it back the way a sponge would wipe." Every child answers individually.
+Say: "Wipe, wipe, wipe, little sponge. Wipe the table clean." (invented for practice) and ask: "Say it back the way a sponge would wipe, with a steady beat." Every child answers individually.
 
 ## Day 6 (s01-X6)
 

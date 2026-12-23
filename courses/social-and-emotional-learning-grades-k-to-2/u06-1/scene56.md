@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Here is a paper boat. The paper boat won't float. What could the puppet wonder?
+teacher_note: The arrow points down. The paper boat won't float. What could the puppet wonder?
 ---
 # Picture 56
 

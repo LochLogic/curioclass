@@ -15,7 +15,7 @@ Never use these completed responses as practice models.
 
 ## s01-A36b-spelling
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Dated draft and day 25 reference slip or later real spelling check.
 
 Prompt: Accurate spelling, 36b: scored from your convention slips or a later dated check. Write nothing here.
 
@@ -23,7 +23,7 @@ Answer: The final spelling is correct for the word the child intended in the dra
 
 Look for: Keep the student's draft sentence with the slip. Identify the intended word there and check its final spelling. Entry choice and documentation belong under reference. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting | accept documented confirmation or correction
 
-Samples: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works. | I checked but kept inspirashun.
+Example: Confirmed inspiration against the entry and kept it. A change from inspirashun to inspiration also works.
 
 Wrong: I checked but kept inspirashun. (AL).
 
@@ -35,9 +35,9 @@ Prompt: Revise your poem using yesterday's written feedback. Keep the earlier ve
 
 Answer: A meaningful change responds to the day 29 written feedback; both versions are kept.
 
-Look for: Substantive response to day 29 written feedback; retain earlier and revised versions. A30-process alone scores the explanation. | Product uses 35 of the shared 40 minutes; separate process response uses five. | Shape: independent revision of own extended poem.
+Look for: Substantive response to day 29 written feedback; retain earlier and revised versions. A30-process alone scores the explanation. | Product uses 35 of the shared 40 minutes; separate process response uses five.
 
-Samples: First version: The thing shines. Day 29 feedback: Name what shines. Revised version: Rain beads shine on the rail. | I recopied the same words in colored pencil.
+Example: First version: The thing shines. Day 29 feedback: Name what shines. Revised version: Rain beads shine on the rail.
 
 Wrong: I recopied the same words in colored pencil. (S).
 
@@ -51,7 +51,7 @@ Answer: Images/order suit the chosen purpose and reader.
 
 Look for: same eligible revision, no added sitting, score 31 | Component record scored from saved work; students write nothing.
 
-Samples: Rain beads on the rail gives a visible subject. | The thing does things.
+Example: Rain beads on the rail gives a visible subject.
 
 Wrong: The thing does things. (Q).
 
@@ -63,9 +63,9 @@ Prompt: Revise how your presentation connects a source to your poem, using day 3
 
 Answer: The revised presentation makes a meaningful source and poem connection that responds to day 33's written feedback. A34a-process alone scores the explanation of the change.
 
-Look for: Meaningful source and poem connection responds to day 33's written feedback; the explanation of the change is scored only in A34a-process. | Product uses 20 of shared 25 minutes; process uses five. | Shape: independent presentation revision.
+Look for: Meaningful source and poem connection responds to day 33's written feedback; the explanation of the change is scored only in A34a-process. | Product uses 20 of shared 25 minutes; process uses five.
 
-Samples: My revised presentation puts the source words beside the poem line they changed. | I changed the border but kept the unexplained claim.
+Example: My revised presentation puts the source words beside the poem line they changed.
 
 Wrong: I changed the border but kept the unexplained claim. (S).
 
@@ -79,7 +79,7 @@ Answer: Dara slides the token and steps out of line; another explicit action fro
 
 Look for: actual action from either prose version; no location required | four-minute action/inference pair | feedback 34, revise 37, score 38 | save with both prose versions only, before other versions or performance
 
-Samples: Dara slides her token to the child and steps out of line. | She pushes the child.
+Example: Dara slides her token to the child and steps out of line.
 
 Wrong: She pushes the child. (O).
 
@@ -93,7 +93,7 @@ Answer: Accept a plausible feeling supported by a different detail from the one 
 
 Look for: plausible feeling and distinct actual detail from either prose version | same four-minute pair | save with both prose versions only, before other versions or performance
 
-Samples: She seems conflicted: she wants another turn and grips the token. | She is angry because Ivo insults her.
+Example: She seems conflicted: she wants another turn and grips the token.
 
 Wrong: She is angry because Ivo insults her. (A).
 
@@ -107,7 +107,7 @@ Answer: One accurate structural feature from each form. Examples: prose paragrap
 
 Look for: one accurate feature from each form; no locations, rhythm or meter required | six minutes | feedback 34, revise 37, score 38 | begin after the prose answers are saved
 
-Samples: Prose narrates in paragraphs; verse rhymes light/white; scene labels cast and directed actions. | Narrow print alone makes a poem.
+Example: Prose narrates in paragraphs; verse rhymes light/white; scene labels cast and directed actions.
 
 Wrong: Narrow print alone makes a poem. (E).
 
@@ -117,11 +117,11 @@ Text: g4-u1-01 g4-u1-lt; The Tray (N9), lines 1 to 8, and The Last Token, third-
 
 Prompt: Read the boy's first-person account in The Tray. Compare it with the third-person account in The Last Token. What does each narrator reveal, and what detail shows it?
 
-Answer: The version told by Dara gives her wish for another turn. The version about Dara adds Ivo's smile and leaves out that wish. Accept any accurate comparison of access using a detail from each telling. Pronoun labels are optional.
+Answer: Ben hides his hands and asks who saw the spill, suggesting worry. The outside narrator shows Dara sliding her token and Ivo smiling without stating their thoughts. Accept any accurate comparison of access using a detail from each telling. Pronoun labels are optional.
 
-Look for: compare information available in the two actual tellings | name or clearly identify each telling | pronoun labels optional | four minutes with only both prose leaves before release of the other versions
+Look for: compare information available in the two actual tellings | name or clearly identify each telling | pronoun labels optional | four minutes with N9 and the third-person prose before verse and scene
 
-Samples: The boy asks who saw the spill. The other narrator shows Ivo smiling after Dara gives him the token. | The boy must be the real author because he says I.
+Example: The boy asks who saw the spill. The other narrator shows Ivo smiling after Dara gives him the token.
 
 Wrong: The boy must be the real author because he says I. (F).
 
@@ -135,7 +135,7 @@ Answer: Stress on last token reflects scarcity; the pause before stepped out can
 
 Look for: heard voice linked to description | part of six-minute performance pair | begin after the prose answers are saved
 
-Samples: Stressing last token highlights that she has no other token. | The reader stresses the stolen prize in the prose.
+Example: Stressing last token highlights that she has no other token.
 
 Wrong: The reader stresses the stolen prize in the prose. (O).
 
@@ -149,6 +149,6 @@ Answer: Standing/gripping follows direction 1. Sliding before the question ends 
 
 Look for: actual action/direction link | fixed staging; no required acting | feedback 34, revise 37, score 38 | begin after the prose answers are saved
 
-Samples: Standing with token matches direction 1. Early sliding conflicts with direction 2. | Sliding early follows the direction to wait.
+Example: Standing with token matches direction 1. Early sliding conflicts with direction 2.
 
 Wrong: Sliding early follows the direction to wait. (G).

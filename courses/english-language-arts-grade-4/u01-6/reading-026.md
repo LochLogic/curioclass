@@ -10,5 +10,3 @@ teacher_note: Release only with day 26 exit. Print in 14-point type, at most two
 
 The speaker pauses near woods. Snow falls, and the horse shakes its bells.
 Then the speaker remembers obligations.
-
-Weak close: Now this essay will explain garden tools.

@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 Rosa stood back to admire her display of clay bowls. She had finished just in time for the first customers. She had arranged the smallest bowls along the front edge of the table. The larger ones rose behind them like a range of colorful hills.
 
 The trouble began when a woman in a blue jacket asked to see the bowl with the swimming fish. Rosa reached for the large green bowl in the center. The woman pointed to a much smaller one almost hidden behind it.
@@ -23,6 +24,7 @@ For the rest of the morning, Rosa watched the hands of people who stopped at her
 During lunch she packed half the bowls into the boxes beneath the table. She spread the remaining pieces apart until she could reach around each one with both hands.
 
 The next visitor picked up a bowl. He turned it over. There was the small blue fish Rosa had painted underneath. Soon three people were comparing the secret designs on the bottoms of their bowls. Rosa slipped an empty box out from under the table and filled it with wrapping paper.
+<!-- reading-text:end -->
 
 ## Sources
 

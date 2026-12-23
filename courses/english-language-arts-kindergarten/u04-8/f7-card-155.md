@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.8
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # F7 vowel match
 

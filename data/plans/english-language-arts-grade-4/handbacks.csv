@@ -1,319 +1,345 @@
 from_day,to_day,what,where,minutes,error,note
 1,2,s01-X01 role notes,Opening,5,Q,Return dated feedback; one component repair only.
+1,2,s01-K1-1 s01-R1 s01-R2 s01-P1-1 s01-P1-2 s01-P1-3 s01-P1-4 s01-P1-5 s01-P1-6 s01-P1-7,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
+1,2,s01-P1-spell1 s01-P1-spell2 s01-P1-parts s01-P1-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+1,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
 2,3,s01-X02,Opening,5,A,One component repair; log lines returned in same part.
 2,3,s01-X02,Choice workshop,5,O,Alternative route for invented claims; no duplicate repair.
 2,3,s01-P2-2 inspected log lines,Opening,0,,Return with exit; no extra repair minutes.
+2,3,s01-P2-1 s01-R3 s01-K2-1 s01-P2-2 s01-P2-3 s01-P2-4 s01-P2-5 s01-P2-6 s01-P2-7,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
+2,3,s01-P2-spell1 s01-P2-spell2 s01-P2-parts s01-P2-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
 3,4,s01-X03,Opening,5,A,Supported feeling repair on a different taught passage.
 3,4,s01-P3-2 s01-P3-3 s01-P3-4 choice work,Choice workshop,5,C,"Alternative component group, including event and invented-claim repairs; no additional group."
 3,4,s01-X03,Choice workshop,0,C,Same five-minute group as collected choice work; not a second duty.
+3,4,s01-P3-1 s01-R4 s01-K3-1 s01-P3-2 s01-P3-3 s01-P3-4 s01-P3-5 s01-P3-6 s01-P3-7,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
+3,4,s01-X03b,Opening,0,C,Return with s01-X03. One common repair only; summary needs share the existing Choice workshop group.
+3,4,s01-P3-spell1 s01-P3-spell2 s01-P3-parts s01-P3-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
 4,5,s01-X04 role notes,Opening,5,Y,One image-meaning repair; return rhythm record with the same papers.
 4,5,s01-X04,Choice workshop,5,Y,Alternative figurative phrase group; no duplicate repair.
 4,5,s01-P4-X1,Choice workshop,0,E,"Returned with s01-X04; line-ending repair shares the existing five-minute feature group, not another group."
-4,12,teacher role record and written role feedback,Choice workshop,0,,Day 4 samples children 13 to 24 in six two-minute pair exchanges. Retain actual components and written feedback for day 12 revision.
-5,6,s01-X05,Opening,5,A,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-6,7,s01-X06 s01-X06b s01-X06c,Opening,5,Y,"Return pocket exit, isolated comparison choice and separate relationship Exit box. One earliest repair only; alternative relationship needs share the existing Choice workshop group."
-7,8,s01-X07,Choice,5,Z,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-8,10,s01-X08,Return,0,E,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-10,11,s01-X10,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-11,12,s01-X11,Opening,5,F,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-12,14,s01-X12,Opening,5,D,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-14,15,s01-X14,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-15,16,s01-X15,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-16,18,s01-X16,Return,0,N,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
-6,7,s01-X06c,Choice,5,AA,Alternative five-minute relationship group; return Exit box here. No child gets duplicate repair.
-7,8,s01-A07-meaning,Opening,5,Y,"Return written feedback; independent revision, no model answer."
-8,9,revised s01-A07-meaning,Feedback,0,,Finalize after revision; return privately with feedback.
-9,10,s01-A09a-action s01-A09a-infer s01-A09b-theme s01-A09b-summary s01-A09c s01-A09d,Return,10,A,"Five minutes targeted teaching on another taught case, five independent revision. X08 shares this route. Score after class day 11."
-11,12,finalized day 9 written assessment,Opening,0,,Return finalized revised work with existing papers; no additional repair.
-1,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
-4,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
-8,12,"actual role record, written feedback and role notes",Choice,0,,Revise preparation from dated written feedback; keep earlier actual question/answer/role evidence. No extra full performance.
-10,12,"actual role record, written feedback and role notes",Choice,0,,"Revise preparation from dated written feedback. Keep actual role evidence. For question, answer, link and review, keep the partner remark and the child's own live move. Repeated card lines stay in practice."
-13,14,all s01-A13 written components,Return,10,A,"Five minutes teach on different taught fragments, five independently revise. Oral record finalized separately from actual samples and revised notes."
-13,14,s01-A13c oral component record,Return,0,,"Finalize prepared record from actual observations, feedback and revised notes, not presumed speech."
-15,16,finalized day 13 written assessment,Opening,0,,Return after day 15 judgment; no second correction sitting.
-14,15,s01-P14-probe-paper s01-P14-probe-oral,Word,5,H,Correct/extend from written feedback. Remaining oral samples use only existing missing-component conferences; no paper-to-oral inference.
-17,18,all s01-A17 components and s01-X16,Return,10,AE,"Five instruction on earliest need using sign faults, five independent revision. Score retained D17a after class day 19."
-19,20,finalized day 17 paragraph,Opening,0,,Return privately with current papers; retain component/support record.
-9,12,s01-A09-RF actual reading feedback,Opening,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-17,19,s01-A17-RF actual reading feedback,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-27,28,s01-A27-RF actual reading feedback,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-34,37,s01-A34-RF actual reading feedback,Feedback,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-35,37,s01-A35-RF actual reading feedback,Feedback,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-36,37,s01-A36-RF actual reading feedback,Feedback,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-26,27,essay draft and convention slips with written feedback,Writing,0,S,Day 27 existing 40-minute revision task holds all components; no added task. Retain for day 36 audit.
-27,36,eligible revised essay/process and convention components,Folder,0,,Retained work scored outside instruction; no new writing sitting.
-29,30,poem draft and written feedback; reserved word probe feedback,Poem,0,S,"Poem revision fits existing 40-minute task. Pattern correction uses existing Word work, no additional screen."
-31,32,finalized day 30 revision record,Opening,0,,Return judgment after independent revision; no new score for day 30 feedback.
-33,34,presentation version and written feedback,Presentation,0,S,Revise in existing 25-minute revision part. Retain eligible version for day 36.
-34,36,s01-A34a retained presentation revision,Folder,0,S,Outside-instruction audit of feedback-eligible revision; no added sitting.
-34,37,day 34 reading responses and written component feedback,Feedback,0,,Shared five-minute return for all three sets; independent revision fits the same 25-minute correction part.
-35,37,day 35 reading responses and written component feedback,Feedback,0,,Shared five-minute return for all three sets; independent revision fits the same 25-minute correction part.
-36,37,day 36 reading responses and written component feedback,Feedback,0,,Shared five-minute return for all three sets; independent revision fits the same 25-minute correction part.
-34,37,"all end reading sets, common return route",Feedback,5,,"One shared five-minute return, not five per set."
-37,38,"revised day 34/35/36 responses, eligible prepared talk/role notes and folder",Feedback,0,,Finalize reading corrections after class day 38; live presentation judged only from scheduled actual observations.
-38,39,unit 1 finalized end-component/support record and dated folder,Notebook,0,,Return with the existing written next step during Notebook. No added oral turn or extra repair lesson.
-1,2,s01-K1-1 s01-R1 s01-R2 s01-P1-1 s01-P1-2 s01-P1-3 s01-P1-4 s01-P1-5 s01-P1-6 s01-P1-7,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
-2,3,s01-P2-1 s01-R3 s01-K2-1 s01-P2-2 s01-P2-3 s01-P2-4 s01-P2-5 s01-P2-6 s01-P2-7,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
-3,4,s01-P3-1 s01-R4 s01-K3-1 s01-P3-2 s01-P3-3 s01-P3-4 s01-P3-5 s01-P3-6 s01-P3-7,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
 4,5,s01-P4-1 s01-K4-1 s01-P4-2 s01-P4-3 s01-R5 s01-P4-4 s01-P4-5 s01-P4-6 s01-P4-7 s01-P4-8 s01-P4-9 s01-P4-10 s01-P4-X1,Opening,0,,Return all inspected practice alongside the existing exit return. Dated private notebook work remains unjudged; no extra repair minutes.
+4,5,s01-P4-spell1 s01-P4-spell2 s01-P4-parts s01-P4-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+4,12,"actual role record, written feedback and role notes",Choice,0,,"Children 7 to 12, three pairs. Return the dated feedback for revision of one preparation note. Keep actual speech separate."
+5,6,s01-X05,Opening,5,A,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
 5,6,s01-P5-1 s01-P5-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-6,7,s01-P6-1 s01-P6-2 s01-P6-3,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-7,8,s01-P7-1 s01-P7-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-8,10,s01-P8-1 s01-P8-2,Return,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-10,11,s01-P10-1 s01-P10-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-11,12,s01-P11-1 s01-P11-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-12,14,s01-P12-1 s01-P12-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-14,15,s01-P14-1 s01-P14-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-15,16,s01-P15-1 s01-P15-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-16,18,s01-P16-1 s01-P16-2,Return,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-29,30,s01-A29-word oral decoding and word-part feedback,Word,5,H,"Correction/extension uses existing ten-minute Word work, no extra screen. Remaining oral samples only in existing rotations."
 5,6,s01-K5-1 s01-P5-4 s01-P5-5 s01-P5-6 s01-P5-7 s01-P5-8,Opening,0,,Return inspected practice with existing papers. Private notebook drafts stay unjudged in folders; no extra repair time.
-6,7,s01-P6-4 s01-K6-1 s01-P6-5 s01-P6-6 s01-P6-7 s01-P6-8 s01-P6-9 s01-P6-10,Opening,0,,Return inspected practice with existing papers. Private notebook drafts stay unjudged in folders; no extra repair time.
-10,11,s01-X10 unheard oral components,Independent,18,,"Hear remaining 24 children at 45 seconds each. Use the retained January 9 sheet, Dream Variation and day 10 preparation. Record actual speech and return private written feedback. January 13 opens only after all X10 turns."
-3,4,s01-X03b,Opening,0,C,Return with s01-X03. One common repair only; summary needs share the existing Choice workshop group.
-19,20,finalized s01-A17 paragraph,Opening,0,,Return the retained paragraph after day 19 judgment; no new sitting.
-19,20,s01-X19,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-20,21,s01-X20,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-21,22,s01-X21,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-22,23,s01-X22-1 s01-X22-2,Opening,5,,Return the independent student-page Exit box and half-sheet slip together with dated feedback. One earliest repair only; other needs use the existing workshop group.
-23,24,s01-X23,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-24,25,s01-X24,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-25,26,s01-X25,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-26,28,s01-X26-1 s01-X26-2,Return,0,,"Return the half slip and independent student-page Exit box together with D27 feedback. Same ten-minute Return and repair allocation, no extra sitting."
-28,29,s01-X28,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-29,31,s01-X29,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-31,32,s01-X31,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-32,33,s01-X32 s01-P32-1 s01-P32-folder,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-33,37,s01-X33,Feedback,0,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-18,19,s01-P18-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-19,20,s01-P19-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-20,21,s01-P20-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-21,22,s01-P21-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-22,23,s01-P22-1 s01-P22-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-23,24,s01-P23-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-24,25,s01-P24-1 s01-P24-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-25,26,s01-P25-1 s01-P25-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-26,28,s01-P26-1,Return,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-28,29,s01-P28-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-29,31,s01-P29-1 s01-P29-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-31,32,s01-P31-1 s01-P31-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-32,33,s01-P32-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-33,37,s01-P33-1,Feedback,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-37,38,s01-P37-1,Feedback,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-38,39,s01-P38-1,Notebook,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-24,26,s01-C24-name s01-C24-opening s01-C24-speech s01-C24-text,Choice,0,,"Prepared written feedback in existing workshop. No corrected answer; revise independently 27, judge 36."
-25,26,s01-C25-sentence s01-C25-fragment s01-C25-runon s01-C25-reference s01-C25-spelling,Choice,0,,"Prepared written feedback in existing workshop. No corrected answer; revise independently 27, judge 36."
-21,23,source-tagged notes,Folder,0,,Unjudged notes support private planning.
-24,27,capitalization and quotation slips with day 26 feedback,Writing,0,,Independent revision 27; retain with essay for 36.
-25,27,sentence and reference slips with day 26 feedback,Writing,0,,Independent revision 27; retain with essay for 36.
-27,28,D27 essay and convention feedback with X26,Return,10,S,"Five instruction on a different taught fault, five independent correction. Keep day 27 version for day 36."
-30,31,s01-A30 poem and corrected s01-A29-word samples,Opening,0,,Judge eligible retained revision after class; missing probe hearings only in existing reading rotations.
-32,33,explanation draft and source/visual plan,Finish,0,,"Teacher prepares feedback after 33, ready before 34."
-33,34,discussion preparation and actual observed components with feedback,Presentation,0,,Revised preparation retained with day 33 exchanges for D38b; paper never proves speech.
-36,37,eligible essay and presentation revision judgment,Feedback,0,,Return outside-class audit with end-reading feedback.
-18,19,s01-R10,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
-22,23,s01-R11,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
-31,32,s01-R12,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
 5,6,s01-P5-R1,Opening,0,,Self-checked practice stays in folders; inspect alongside returned choices only.
+5,6,s01-P5-spell1 s01-P5-spell2 s01-P5-parts s01-P5-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+6,7,s01-X06 s01-X06b s01-X06c,Opening,5,Y,"Return pocket exit, isolated comparison choice and separate relationship Exit box. One earliest repair only; alternative relationship needs share the existing Choice workshop group."
+6,7,s01-X06c,Choice,5,AA,Alternative five-minute relationship group; return Exit box here. No child gets duplicate repair.
+6,7,s01-P6-1 s01-P6-2 s01-P6-3,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
+6,7,s01-P6-4 s01-K6-1 s01-P6-5 s01-P6-6 s01-P6-7 s01-P6-8 s01-P6-9 s01-P6-10 s01-P6-11,Opening,0,,Return inspected practice with existing papers. Private notebook drafts stay unjudged in folders; no extra repair time.
+6,7,s01-P6-spell1 s01-P6-spell2 s01-P6-parts s01-P6-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+7,8,s01-X07,Choice,5,Z,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+7,8,s01-A07-meaning,Opening,5,Y,"Return written feedback; independent revision, no model answer."
+7,8,s01-P7-1 s01-P7-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
 7,8,s01-P7-3 s01-P7-4 s01-P7-5 s01-P7-6 s01-P7-7 s01-P7-8 s01-P7-9 s01-P7-10,Choice workshop,0,,Self-checked work stays in folders; no extra judged practice or repair group.
+7,8,s01-P7-spell1 s01-P7-spell2 s01-P7-parts s01-P7-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+8,9,revised s01-A07-meaning,Feedback,0,,Finalize after revision; return privately with feedback.
+8,10,s01-X08,Return,0,E,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+8,10,s01-P8-1 s01-P8-2,Return,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
 8,10,s01-P8-3 s01-K8-1 s01-P8-4 s01-P8-5 s01-P8-6 s01-P8-7 s01-P8-8 s01-P8-9 s01-P8-10 s01-P8-11,Return and repair,0,,"Self-checked work stays in folders; inspected choices return with X08, no new repair minutes."
+8,10,s01-P8-spell1 s01-P8-spell2 s01-P8-parts s01-P8-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+8,12,"actual role record, written feedback and role notes",Choice,0,,"Children 13 to 24, six pairs. Return the dated feedback for revision of one preparation note. Keep actual speech separate."
+9,10,s01-A09a-action s01-A09a-infer s01-A09b-theme s01-A09b-summary s01-A09c s01-A09d,Return,10,A,"Five minutes targeted teaching on another taught case, five independent revision. X08 shares this route. Score after class day 11."
 9,10,s01-P9-1 s01-P9-2 s01-P9-3 s01-P9-4,Return and repair,0,,Unjudged retrieval stays in folders; assessment first attempts and notes return in the existing route.
+9,12,s01-A09-RF-purpose s01-A09-RF-phrasing s01-A09-RF-confirm,Opening,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
+10,11,s01-X10,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+10,11,s01-P10-1 s01-P10-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
+10,11,s01-X10 unheard oral components,Independent,18,,"Hear remaining 24 children at 45 seconds each. Use the retained January 9 sheet, Dream Variation and day 10 preparation. Record actual speech and return private written feedback. January 13 opens only after all X10 turns."
+10,11,s01-P10-spell1 s01-P10-spell2 s01-P10-parts s01-P10-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+10,11,s01-P10-3 s01-P10-4 s01-P10-5 s01-P10-6 s01-P10-7 s01-P10-8,Opening,0,,Return with the scheduled written notes.
+10,12,"actual role record, written feedback and role notes",Choice,0,,"Revise preparation from dated written feedback. Keep actual role evidence. For question, answer, link and review, keep the partner remark and the child's own live move. Repeated card lines stay in practice."
 10,12,day 10 role feedback sheet,Choice workshop,0,,Revise role targets in the existing day 12 Choice workshop; no added group or repair minutes.
-12,13,day 12 role feedback sheet targets,Launch,0,,Written targets returned with existing directions; no new repair or response model.
+11,12,s01-X11,Opening,5,F,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+11,12,finalized day 9 written assessment,Opening,0,,Return finalized revised work with existing papers; no additional repair.
+11,12,s01-P11-1 s01-P11-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
 11,12,day 11 s01-X10 actual listening feedback,Opening,0,,Return private written feedback from day 11 actual exchanges only. Keep any unheard turn pending.
 11,12,day 9 written corrections judged after class day 11,Opening,0,,Return finalized written feedback with existing day 12 handbacks; no additional repair or screen.
-14,15,s01-P14-3 s01-P14-4 s01-P14-5 s01-K14-1 s01-K14-2,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
-14,15,partner rereading actual observation notes,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
+11,12,s01-P11-spell1 s01-P11-spell2 s01-P11-parts s01-P11-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+11,12,s01-K11-1 s01-P11-3 s01-P11-4 s01-P11-5 s01-P11-6 s01-P11-9,Opening,0,,Return with the scheduled written notes.
+12,13,day 12 role feedback sheet targets,Launch,0,,Written targets returned with existing directions; no new repair or response model.
+12,14,s01-X12,Opening,5,D,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+12,14,s01-P12-1 s01-P12-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
+12,14,s01-P12-spell1 s01-P12-spell2 s01-P12-parts s01-P12-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+12,14,s01-K12-1 s01-P12-3 s01-P12-5 s01-P12-6 s01-P12-7 s01-P12-9,Opening,0,,Return with the scheduled written notes.
+13,14,all s01-A13 written components,Return,10,A,"Five minutes teach on different taught fragments, five independently revise. Oral record finalized separately from actual samples and revised notes."
+13,14,s01-A13c oral component record,Return,0,,"Finalize prepared record from actual observations, feedback and revised notes, not presumed speech."
+13,14,s01-A13a-stated s01-A13a-infer s01-A13b s01-A13b-evidence s01-A13c-prep s01-A13c-turn s01-A13c-role s01-A13c-question s01-A13c-answer s01-A13c-link s01-A13c-review s01-P13-2,Return,0,,Return with the scheduled written notes.
+14,15,s01-X14,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+14,15,s01-P14-probe-paper s01-P14-probe-oral,Independent,5,H,Correct/extend from written feedback. Remaining oral samples use only existing missing-component conferences; no paper-to-oral inference.
+14,15,s01-P14-1 s01-P14-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
+14,15,s01-P14-3 s01-P14-4 s01-P14-5 s01-K14-1 s01-K14-2,Opening,0,,"Return the setback and response with the other selections. For D, trace an unsupported trait to an action."
+14,15,s01-P14-6 partner rereading actual observation notes s01-P14-7,Opening,0,,Return the January 24 log and observed reading notes together at Opening.
+14,15,s01-P14-spell1 s01-P14-spell2 s01-P14-parts s01-P14-sense,Earlier,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+14,16,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 6 to 10, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
+14,18,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 11 to 15, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
+14,19,s01-P14-probe-oral pending samples,On your own,5,,"Hear five pending one-minute samples during the ten-minute Reread, replacing optional commentary. Whole Williams/XXII reading needs about five minutes. Partner rereading retains ten listening plus three independent inference minutes."
+14,21,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 21 to 25, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
+14,22,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 26 to 30, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
+15,16,s01-X15,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+15,16,finalized day 13 written assessment,Opening,0,,Return after day 15 judgment; no second correction sitting.
+15,16,s01-P15-1 s01-P15-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
 15,16,s01-P15-3 s01-K15-1 s01-K15-2 s01-P15-5,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
+15,16,s01-P15-6 s01-P15-4,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
+15,16,s01-P15-spell1 s01-P15-spell2 s01-P15-parts s01-P15-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+16,18,s01-X16,Return,0,N,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
+16,18,s01-P16-1 s01-P16-2,Return,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
 16,18,s01-P16-3 s01-R8 s01-R9 s01-P16-4 s01-P16-6,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
-15,16,s01-P15-6,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
-16,18,s01-P16-8 s01-P16-9,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
+16,18,s01-P16-8 s01-P16-9 s01-P16-7,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
+16,18,s01-P16-spell1 s01-P16-spell2 s01-P16-parts s01-P16-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
+17,18,all s01-A17 components and s01-X16,Return,10,AE,"Five instruction on earliest need using sign faults, five independent revision. Score retained D17a after class day 19."
+17,18,s01-A17-topic s01-A17-groups s01-A17-develop s01-A17-links s01-A17-precise s01-A17-close s01-A17-audience s01-A17-evidence s01-P17-2,Return,0,,Return with the scheduled written notes.
+17,19,s01-A17-RF-purpose s01-A17-RF-phrasing s01-A17-RF-confirm,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
+18,19,s01-P18-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+18,19,s01-R10,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
+18,19,s01-X18-2,Opening,5,,Return both classifications privately. Repair one need using another case.
+19,20,finalized day 17 paragraph,Opening,0,,Return privately with current papers; retain component/support record.
+19,20,finalized s01-A17 paragraph,Opening,0,,Return the retained paragraph after day 19 judgment; no new sitting.
+19,20,s01-X19,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+19,20,s01-P19-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 19,20,s01-P19-2,Opening,0,,Return grammar selection with the existing papers.
-21,22,s01-P21-2,Opening,0,,Return capital selection with the existing papers.
+19,20,s01-X18-1 separate inference record,Opening,0,,"Returned with the exit, sharing its single priority repair rather than adding another repair. Other unmet letters use the receiving Choice workshop or the ten-minute Return and repair."
+19,22,day 19 actual reading feedback and next five due records,Partner rereading,0,,Five times two minutes inside the existing fifteen; reuse matching ten-day observations.
+20,21,s01-X20,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+20,21,s01-P20-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 20,21,s01-P20-2 actual discussion feedback for six observed contributors,Opening,0,,Written feedback on observed components only; paper reflection is not speech evidence.
 20,26,"day 20 pending discussion observation, next six children",Discussion,0,,"Use existing rotating-six listening window; forty-five seconds each, four-and-a-half minutes already inside Discussion. No extra screen."
 20,33,"day 20 pending discussion components, remaining eighteen children",Formal discussion,0,,Use existing six groups of five; retain actual components only. No additional sitting.
-19,22,day 19 actual reading feedback and next five due records,Partner rereading,0,,Five times two minutes inside the existing fifteen; reuse matching ten-day observations.
-22,24,day 22 actual reading feedback and remaining due rotation,Partner rereading,0,,Continue existing five-reader windows; unheard components remain pending. No new sitting.
-26,28,s01-P26-listen s01-R26 actual discussion feedback,Return,0,,Return written reflection and feedback for six heard children with existing X26/D27 work. Unheard oral components stay blank.
-26,33,s01-R26 remaining discussion observations,Discussion,0,,"Continue the other twenty-four within existing six-group window; actual eligible records only, no added turns or inferred speech."
-24,27,day 24 actual reading feedback and remaining due rotation,Partner rereading,0,,Continue only missing components within the existing five-reader window; reuse matching ten-day evidence. No extra sitting and no inferred speech.
-27,29,day 27 pending reading components,Partner rereading,0,,Continue only missing components within the existing five-reader window; reuse matching ten-day evidence. No extra sitting and no inferred speech.
-31,32,new first-hearing s01-A29-word notes,Word,5,H,Only newly heard children independently correct before any judgment. Existing ten-minute block; no new hearing.
-32,33,s01-P32-listen actual rehearsal notes and all source notes,Opening,0,,Return unjudged notes with X32; paper cannot prove unheard speech. Other children have later scheduled discussion turns.
-14,16,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 6 to 10, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
-14,18,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 11 to 15, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
-14,19,s01-P14-probe-oral pending samples,Reread,5,,"Hear five pending one-minute samples during the ten-minute Reread, replacing optional commentary. Whole Williams/XXII reading needs about five minutes. Partner rereading retains ten listening plus three independent inference minutes."
-14,21,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 21 to 25, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
-14,22,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 26 to 30, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
-30,31,s01-A30-process,Opening,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
-34,36,s01-A34a-process,Folder,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
-36,37,s01-A34a-process finalized record,Feedback,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
-29,31,s01-A29-word pending actual decoding,Independent,5,,"Hear children 6 to 10, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
-29,32,s01-A29-word pending actual decoding,Word,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
-29,33,s01-A29-word pending actual decoding,Independent,5,,"Hear children 16 to 20, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
-29,34,s01-A29-word pending actual decoding,Word,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
-29,37,s01-A29-word pending actual decoding,Independent,5,,"Hear children 26 to 30, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
-31,32,s01-A29-word later-group written feedback,Word,0,,Shares the existing five-minute new first-hearing s01-A29-word notes correction route in Word work; no additional duty. Retain actual written feedback and independent oral correction.
-32,33,s01-A29-word later-group written feedback,Word,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
-33,34,s01-A29-word later-group written feedback,Word,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
-34,37,s01-A29-word later-group written feedback,Word,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
-37,38,s01-A29-word later-group written feedback,Independent,5,,Hear five actual independent corrections within twenty Independent reading minutes. Word work retains its root retrieval. Score only eligible revised evidence after the actual turn.
-19,20,s01-X18-1 separate inference record,Opening,0,,"Returned with the exit, sharing its single priority repair rather than adding another repair. Other unmet letters use the receiving Choice workshop or the ten-minute Return and repair."
+21,22,s01-X21,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+21,22,s01-P21-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+21,22,s01-P21-2,Opening,0,,Return capital selection with the existing papers.
+21,23,source-tagged notes,Folder,0,,Unjudged notes support private planning.
+22,23,s01-X22-1 s01-X22-2,Opening,5,,Return the independent student-page Exit box and half-sheet slip together with dated feedback. One earliest repair only; other needs use the existing workshop group.
+22,23,s01-P22-1 s01-P22-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+22,23,s01-R11,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
 22,23,s01-X22-2 separate fragment record,Opening,0,,"Returned with the exit, sharing its single priority repair rather than adding another repair. Other unmet letters use the receiving Choice workshop or the ten-minute Return and repair."
+22,24,day 22 actual reading feedback and remaining due rotation,Partner rereading,0,,Continue existing five-reader windows; unheard components remain pending. No new sitting.
+23,24,s01-X23,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+23,24,s01-P23-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+24,25,s01-X24,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+24,25,s01-P24-1 s01-P24-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+24,26,s01-C24-name s01-C24-opening s01-C24-speech s01-C24-text,Choice,0,,"Prepared written feedback in existing workshop. No corrected answer; revise independently 27, judge 36."
+24,27,capitalization and quotation slips with day 26 feedback,Writing,0,,Independent revision 27; retain with essay for 36.
+24,27,day 24 actual reading feedback and remaining due rotation,Partner rereading,0,,Continue only missing components within the existing five-reader window; reuse matching ten-day evidence. No extra sitting and no inferred speech.
+25,26,s01-X25,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+25,26,s01-P25-1 s01-P25-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+25,26,s01-C25-sentence s01-C25-fragment s01-C25-runon s01-C25-reference s01-C25-spelling,Choice,0,,"Prepared written feedback in existing workshop. No corrected answer; revise independently 27, judge 36."
+25,27,sentence and reference slips with day 26 feedback,Writing,0,,Independent revision 27; retain with essay for 36.
+26,27,essay draft and convention slips with written feedback,Writing,0,S,Day 27 existing 40-minute revision task holds all components; no added task. Retain for day 36 audit.
+26,28,s01-X26-1 s01-X26-2,Return,0,,"Return the half slip and independent student-page Exit box together with D27 feedback. Same ten-minute Return and repair allocation, no extra sitting."
+26,28,s01-P26-1,Return,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+26,28,s01-P26-listen s01-R26 actual discussion feedback,Return,0,,Return written reflection and feedback for six heard children with existing X26/D27 work. Unheard oral components stay blank.
 26,28,s01-X26-2 separate relevance record,Return,0,,"Returned with the exit, sharing its single priority repair rather than adding another repair. Other unmet letters use the receiving Choice workshop or the ten-minute Return and repair."
-18,19,s01-X18-2,Opening,5,,Return the independent student-page Exit box and half-sheet slip together with dated feedback. One earliest repair only; other needs use the existing workshop group.
+26,33,s01-R26 remaining discussion observations,Discussion,0,,"Continue the other twenty-four within existing six-group window; actual eligible records only, no added turns or inferred speech."
+27,28,s01-A27-RF actual reading feedback,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
+27,28,D27 essay and convention feedback with X26,Return,10,S,"Five instruction on a different taught fault, five independent correction. Keep day 27 version for day 36."
+27,29,day 27 pending reading components,Partner rereading,0,,Continue only missing components within the existing five-reader window; reuse matching ten-day evidence. No extra sitting and no inferred speech.
+27,36,eligible revised essay/process and convention components,Folder,0,,Retained work scored outside instruction; no new writing sitting.
+28,29,s01-X28,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+28,29,s01-P28-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+28,29,s01-P28-folder,Opening,0,,Return the dated plan privately before drafting. No score.
+29,30,poem draft and written feedback; reserved word probe feedback,Poem,0,S,"Poem revision fits existing 40-minute task. Pattern correction uses existing Word work, no additional screen."
+29,30,s01-A29-word oral decoding and word-part feedback,Word,5,H,"Correction/extension uses existing ten-minute Word work, no extra screen. Remaining oral samples only in existing rotations."
+29,30,s01-P29-folder,Poem,0,,Return the draft with day 29 written feedback before independent revision.
+29,31,s01-X29,Opening,5,,"Return original work. For a copy, privately cue another object and a revealing action. Use O only for invented evidence."
+29,31,s01-P29-1 s01-P29-2,Opening,0,,Return both marks. Contrast figurative warmth with a measured temperature after attempts.
+29,31,s01-A29-word pending actual decoding,Independent,5,,"Hear children 6 to 10, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
+29,32,s01-A29-word pending actual decoding,Choice,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
+29,33,s01-A29-word pending actual decoding,Independent,5,,"Hear children 16 to 20, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
+29,34,s01-A29-word pending actual decoding,Independent,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
+29,37,s01-A29-word pending actual decoding,Independent,5,,"Hear children 26 to 30, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
+30,31,s01-A30 poem and corrected s01-A29-word samples,Opening,0,,Judge eligible retained revision after class; missing probe hearings only in existing reading rotations.
+30,31,s01-A30-process,Opening,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
+31,32,finalized day 30 revision record,Opening,0,,Return judgment after independent revision; no new score for day 30 feedback.
+31,32,s01-X31,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+31,32,s01-P31-1 s01-P31-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+31,32,s01-R12,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
+31,32,new first-hearing s01-A29-word notes,Independent,5,H,Hear children 6 to 10 retry privately in minutes 1 to 5 of Independent reading and Word work.
+31,32,s01-A29-word later-group written feedback,Independent,0,,Shares the existing five-minute new first-hearing s01-A29-word notes correction route in Word work; no additional duty. Retain actual written feedback and independent oral correction.
+31,32,s01-P31-folder,Opening,0,,Private return with existing feedback. Keep drafts unjudged. Record only speech actually heard.
+32,33,s01-X32 s01-P32-1 s01-P32-folder,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+32,33,s01-P32-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+32,33,explanation draft and source/visual plan,Finish,0,,"Teacher prepares feedback after 33, ready before 34."
+32,33,s01-P32-listen actual rehearsal notes and all source notes,Opening,0,,Return unjudged notes with X32; paper cannot prove unheard speech. Other children have later scheduled discussion turns.
+32,33,s01-A29-word later-group written feedback,Independent,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
+33,34,presentation version and written feedback,Presentation,0,S,Revise in existing 25-minute revision part. Retain eligible version for day 36.
+33,34,discussion preparation and actual observed components with feedback,Presentation,0,,Revised preparation retained with day 33 exchanges for D38b; paper never proves speech.
+33,34,s01-A29-word later-group written feedback,Independent,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
+33,37,s01-P33-talk,Feedback,0,,Return actual discussion observations privately.
+33,37,s01-X33,Feedback,0,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
+33,37,s01-P33-1,Feedback,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+34,36,s01-A34a retained presentation revision,Folder,0,S,Outside-instruction audit of feedback-eligible revision; no added sitting.
+34,36,s01-A34a-process,Folder,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
+34,37,s01-A34-RF actual reading feedback,Feedback,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
+34,37,day 34 reading responses and written component feedback,Feedback,0,,Shared five-minute return for all three sets; independent revision fits the same 25-minute correction part.
+34,37,"all end reading sets, common return route",Feedback,5,,"One shared five-minute return, not five per set."
+34,37,s01-A29-word later-group written feedback,Word,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
+35,37,s01-A35-RF actual reading feedback,Feedback,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
+35,37,day 35 reading responses and written component feedback,Feedback,0,,Shared five-minute return for all three sets; independent revision fits the same 25-minute correction part.
+36,37,s01-A36-RF actual reading feedback,Feedback,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
+36,37,day 36 reading responses and written component feedback,Feedback,0,,Shared five-minute return for all three sets; independent revision fits the same 25-minute correction part.
+36,37,eligible essay and presentation revision judgment,Feedback,0,,Return outside-class audit with end-reading feedback.
+36,37,s01-A34a-process finalized record,Feedback,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
+37,38,"revised day 34/35/36 responses, eligible prepared talk/role notes and folder",Feedback,0,,Finalize reading corrections after class day 38; live presentation judged only from scheduled actual observations.
+37,38,s01-P37-1,Feedback,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+37,38,s01-A29-word later-group written feedback,Independent,5,,Hear five actual independent corrections within twenty Independent reading minutes. Word work retains its root retrieval. Score only eligible revised evidence after the actual turn.
+37,38,s01-R37-folder s01-R37-talk s01-F37-direction s01-F37-source s01-F37-form s01-F37-meaning s01-F37-teller s01-F37-role s01-F37-sentence s01-F37-link s01-F37-end s01-R37-priority,Feedback,0,,Private return with existing feedback. Keep drafts unjudged. Record only speech actually heard.
+38,39,unit 1 finalized end-component/support record and dated folder,Notebook,0,,Return with the existing written next step during Notebook. No added oral turn or extra repair lesson.
+38,39,s01-P38-1,Notebook,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+38,40,Unit 1 discussion and presentation record,Formal,0,,Use its actual component evidence to set the first discussion repair.
 39,40,s02-X39,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+39,40,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
 40,41,s02-X40,Return,5,L,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+40,41,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
 41,42,s02-X41,Return,5,B,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
 42,43,s02-X42,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-43,44,s02-X43,Launch,0,Q,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
-45,46,s02-X45,Return,5,C,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-46,47,s02-X46,Return,5,P,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-47,49,s02-X47,Return,0,U,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
-49,50,s02-X49,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-50,51,s02-X50,Return,5,Q,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-51,52,s02-X51,Return,5,J,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-52,53,s02-X52,Return,5,AJ,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-53,54,s02-X53,Return,5,L,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-54,55,s02-X54,Return,5,E,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-55,57,s02-X55,Return,0,T,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
-57,58,s02-X57,Return,5,T,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-58,59,s02-X58,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-59,60,s02-X59,Return,5,W,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-60,61,s02-X60,Return,5,Y,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-60,61,s02-X60-word,Return,0,F,Return with X60 in the same slot. Share one priority repair per child.
-61,62,s02-X61,Launch,0,AP,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
-38,40,Unit 1 discussion and presentation record,Formal,0,,Use its actual component evidence to set the first discussion repair.
 42,43,s02-R42-organization,Return,0,,Return beside X42. Assign only one priority.
+43,44,s02-X43,Launch,0,Q,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
 43,45,s02-X43 delayed correction,Return,0,,"After written move on 44, share the different-case inspection slot with D44."
 44,45,D44 paper components and dictation,Return,5,,Give written moves; hold five minutes for independent correction. Judge on 46 after revision.
-44,46,D44 eligible revised samples,Return,0,,"Retain the original, written move and independent correction. Judge after class."
 44,45,D44 formative spelling hand-back,Word,0,,Return the dictation check; show only different words for group inspection.
+44,46,D44 eligible revised samples,Return,0,,"Retain the original, written move and independent correction. Judge after class."
 44,62,D44l first five independent reread records,Partner,10,,Two minutes per due child from the collection order. Use prior written feedback; reuse matching fluency evidence.
+45,46,s02-X45,Return,5,C,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+45,46,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+46,47,s02-X46,Return,5,P,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+47,49,s02-X47,Return,0,U,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
 47,49,D44l day 47 written word-reading moves,Partner,0,,Return individual written moves in the next existing listening slot if still pending. Actual corrections wait until assigned dates.
+47,49,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+47,62,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
 48,49,D48 paper and listening components,Return,5,,Use five minutes for independent first-attempt correction. Retain all versions.
 48,50,D48 eligible revised samples,Return,0,,Judge the original and correction with written feedback after class.
-49,50,Discussion preparation notes,Prepare,0,,Bring located notes and written next steps.
-50,51,s02-X50-oral remaining 24 turns,Independent,18,,Hear 24 at 45 seconds each while classmates read. The six actually recorded on 50 are not repeated.
-50,51,s02-X50-oral first six feedback,Return,0,,Return the six observed children's written move with the paper exit.
+49,50,s02-X49,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+49,50,Discussion preparation notes,Prepare,0,,Return the preparation note in Teach before the exchange.
+49,50,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+49,64,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
+50,51,s02-X50,Return,5,Q,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+50,51,s02-X50-oral remaining 24 turns,Independent,18,,Hear 24 at 45 seconds each. Return their written moves privately on 52.
+50,51,s02-X50-oral first six feedback,Independent,0,,Return sealed comments to the first six only after collecting the final turn.
+50,51,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+51,52,s02-X51,Return,5,J,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
 51,52,s02-X50-oral remaining written feedback,Return,0,,Return written moves for the 24 additional recorded turns. Share one priority with X51.
+52,53,s02-X52,Return,5,AJ,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+52,53,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+52,67,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
+53,54,s02-X53,Return,5,L,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+54,55,s02-X54,Return,5,E,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
 54,55,S54 original and criterion feedback,Return,5,,Independently correct one strategy from the dated feedback. Preserve both versions to judge later.
+54,55,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+54,69,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
+55,57,s02-X55,Return,0,T,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
 55,57,s02-R55-source,Return,0,,Return beside X55. Share one priority in the same inspection.
+55,57,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
 56,57,D56 research and reference components,Return,5,,Five minutes for independent corrections; preserve both versions and feedback.
 56,58,D56 eligible revised research,Return,0,,"Judge after class once the original, feedback and independent correction are present."
+57,58,s02-X57,Return,5,T,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+57,58,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+57,72,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
+58,59,s02-X58,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+58,59,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+59,60,s02-X59,Return,5,W,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
 59,60,Day 59 pattern probe feedback,Return,0,,Return the written move with X59. Inspect a different pattern response.
 59,60,Expert draft teacher comments,Exchange,0,,Return dated adult written comments before independent cohort revision.
-60,61,Day 60 discussion and expert draft feedback,Return,0,,Return written feedback before later independent discussion and draft work.
-60,62,Cohort A prepared digital essay,Feedback,0,,Save the prepared revised essay in the first feedback rotation when needed. Audit actual publication.
-61,62,"Typing, spelling and revision evidence",Feedback,0,,Preserve the actual device and revised reference record alongside the paper version.
-61,63,s02-X61 follow-up repair,Return,0,,"After the written move on 62, select one priority alongside D62. Use a different quotation."
-62,63,D62 explanation feedback,Return,10,,"Use the shared D62/X61 return: five minutes inspect one gap, then five minutes independently correct. File for day 64."
-62,64,D62 eligible revised explanation and digital record,Return,0,,Judge after independent revision with actual device evidence dated separately.
-70,71,D70 independent introduction feedback,Return,5,,Give written moves; independently revise one component.
-70,72,D70 eligible revised introduction,Return,0,,"Judge after checking original, dated feedback and revision."
-74,75,D74 cold transfer feedback,Return,5,,Use the common five-minute inspection shared with X74; each child works on one priority. Retain the independently corrected response for judgment on day 76.
-74,75,s02-A75h adjective sample feedback,Editing,5,,Collect before any model. Day 75's first editing interval holds independent revision.
-74,76,D74 eligible revised transfer,Launch,0,,Keep revisions and feedback in the folder. Judge after class.
-76,77,D76 second-branch feedback,Independent,10,,Use the existing ten-minute independent revision; score after revision.
-39,40,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-40,41,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-45,46,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-47,49,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-49,50,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-50,51,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-52,53,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-54,55,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-55,57,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-57,58,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-58,59,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
 59,60,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-60,61,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
-47,62,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
-49,64,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
-52,67,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
-54,69,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
-57,72,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
 59,74,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
+60,61,s02-X60,Return,5,Y,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
+60,61,s02-X60-word,Return,0,F,Return with X60 in the same slot. Share one priority repair per child.
+60,61,Day 60 discussion and expert draft feedback,Return,0,,Return written feedback before later independent discussion and draft work.
+60,61,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
+60,62,Cohort A prepared digital essay,Feedback,0,,Save the prepared revised essay in the first feedback rotation when needed. Audit actual publication.
+61,62,s02-X61,Launch,0,AP,Return dated feedback with the existing papers. Share the receiving part's existing allocation.
+61,62,"Typing, spelling and revision evidence",Feedback,0,,Preserve the actual device and revised reference record alongside the paper version.
+61,62,s02-X61-spelling,Launch,0,N,Return with X61's written move in the same slot. A substantial repair joins the day 63 Return and repair.
+61,63,s02-X61 follow-up repair,Return,0,,"After the written move on 62, select one priority alongside D62. Use a different quotation."
+62,63,D62 explanation feedback,Return,5,,Return written cues and revise independently for five minutes. Keep X61 in the same slot.
+62,64,D62 eligible revised explanation and digital record,Return,0,,Judge after independent revision with actual device evidence dated separately.
 63,64,s02-X63,Return,10,,"Trace the printed fork, then correct the route that went to the wrong ending. Use five minutes for inspection and five for the independent correction."
-64,65,s02-X64,Return,10,,"Check the mechanism in the source, then revise one part of the encounter. Use five minutes for inspection and five for the independent correction."
-65,66,s02-X65,Return,10,,"Find a generic or unsupported detail, then replace it using the located paragraph. Use five minutes for inspection and five for the independent correction."
-66,67,s02-X66,Return,10,,"Check which event must happen first, then correct the sequence or the false mechanism. Use five minutes for inspection and five for the independent correction."
-67,68,s02-X67,Return,10,,"Compare the ending with the actual defense, then revise the event that fails to follow. Use five minutes for inspection and five for the independent correction."
-68,69,s02-X68,Return,10,,"Inspect the event order, then connect the critique to what the researcher observed. Use five minutes for inspection and five for the independent correction."
-69,70,s02-X69,Launch,0,,Return the written move as students receive the day 70 directions. Save the repair for day 71.
-69,71,s02-X69,Return,5,,Use one priority per child alongside the returned introduction. Identify the missing participant or setting and independently revise the opening.
-71,72,s02-X71,Return,10,,"Inspect the speech boundary, then independently correct the punctuation. Use five minutes for inspection and five for the independent correction."
-72,73,s02-X72,Return,10,,"Check how the speech responds to the scene, then independently revise the line. Use five minutes for inspection and five for the independent correction."
-73,74,s02-X73,regrouping,10,,Inspect a different example for five minutes and independently correct for five. Use one priority per child.
-73,74,s02-X73-detail,regrouping,0,AB,Return with X73 in the same slot. Use one priority per child.
 63,64,Day 63 listening and written annotations,Return,0,,Hear six on 63. Return written next steps to the other 24 children alongside X63.
+64,65,s02-X64,Return,10,,"Check the mechanism in the source, then revise one part of the encounter. Use five minutes for inspection and five for the independent correction."
 64,65,Day 64 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-65,66,Day 65 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-66,67,Day 66 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-67,68,Day 67 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-69,70,Day 69 written folder responses,Launch,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-71,72,Day 71 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-72,73,Day 72 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-73,74,Day 73 written folder responses,regrouping,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
 64,68,D64 informative introduction,folder,0,,Retain the exact source wording and location. Annotate after class if needed for the day 72 revision.
+65,66,s02-X65,Return,10,,"Find a generic or unsupported detail, then replace it using the located paragraph. Use five minutes for inspection and five for the independent correction."
+65,66,Day 65 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
+66,67,s02-X66,Return,10,,"Check which event must happen first, then correct the sequence or the false mechanism. Use five minutes for inspection and five for the independent correction."
+66,67,Day 66 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
+67,68,s02-X67,Return,10,,"Compare the ending with the actual defense, then revise the event that fails to follow. Use five minutes for inspection and five for the independent correction."
+67,68,Day 67 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
+68,69,s02-X68,Return,10,,"Inspect the event order, then connect the critique to what the researcher observed. Use five minutes for inspection and five for the independent correction."
 68,69,Day 68 plan and individual discussion feedback,Return,0,,Return individual written moves within the X68 repair. Give one priority per child.
 68,72,D64 source-quotation written feedback,Source-quotation,5,,Use the named five-minute revision part; retain the exact attribution and punctuation for D75l.
 68,75,D68 discussion record for D75m to p,Folder,0,,Audit actual individual evidence after class. A group mark does not establish any child's performance.
+69,70,s02-X69,Launch,0,,Return the written move as students receive the day 70 directions. Save the repair for day 71.
+69,70,Day 69 written folder responses,Launch,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
+69,71,s02-X69,Return,5,,Use one priority per child alongside the returned introduction. Identify the missing participant or setting and independently revise the opening.
+70,71,D70 independent introduction feedback,Return,5,,Give written moves; independently revise one component.
+70,72,D70 eligible revised introduction,Return,0,,"Judge after checking original, dated feedback and revision."
+71,72,s02-X71,Return,10,,"Inspect the speech boundary, then independently correct the punctuation. Use five minutes for inspection and five for the independent correction."
+71,72,Day 71 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
 71,72,s02-R71-purpose,Return,0,,Return with X71; each child uses the shared ten-minute repair for one priority.
-72,73,"First-branch links, ending, precision and dialogue feedback",Eligible,20,,"Use the named independent revision slot. Retain dated original, feedback and revision for D74a/b/l and D75k."
+72,73,s02-X72,Return,10,,"Check how the speech responds to the scene, then independently revise the line. Use five minutes for inspection and five for the independent correction."
+72,73,Day 72 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
+72,73,"First-branch links, ending, precision and dialogue feedback",Eligible,20,,"Use the twenty minutes for eligible revision and folder work. Keep original, note and revision together."
+73,74,s02-X73,regrouping,10,,Inspect a different example for five minutes and independently correct for five. Use one priority per child.
+73,74,s02-X73-detail,regrouping,0,AB,Return with X73 in the same slot. Use one priority per child.
+73,74,Day 73 written folder responses,regrouping,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
 73,74,Eligible first-branch revisions for D74a/b/l,revision,0,,Audit only the dated versions independently revised after the day 72 feedback.
 73,75,Eligible direct speech for D75k,Folder,0,,Use the dated day 72 collection and day 73 independent correction.
+74,75,D74 cold transfer feedback,Return,5,,Use the common five-minute inspection shared with X74; each child works on one priority. Retain the independently corrected response for judgment on day 76.
+74,75,s02-A75h adjective sample feedback,Editing,5,,Collect before any model. Day 75's first editing interval holds independent revision.
 74,75,s02-X74,Return,5,,Use the five-minute independent correction after the common inspection shared with D74. Choose one priority per child.
 74,75,s02-X74-end,Return,0,W,Return with X74 in the same slot. Choose one priority per child.
+74,76,D74 eligible revised transfer,Launch,0,,Keep revisions and feedback in the folder. Judge after class.
 75,76,s02-X75,Launch,0,,Return the written note during launch. Carry substantial repair to day 77.
 75,77,s02-X75,Response,5,,Use one of the four five-minute response groups. Assign each child only one gap.
+76,77,D76 second-branch feedback,Independent,10,,Use the existing ten-minute independent revision; score after revision.
 81,82,s03-X81 s03-R81-gist,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 82,83,s03-X82 s03-R82-display,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 83,84,s03-X83,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+83,84,s03-X83-detail,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 84,85,s03-X84 s03-R84-category,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-85,87,s03-X85 s03-R85-theme,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-86,87,s03-A86a s03-A86b s03-A86b-sources s03-A86c s03-A86d s03-A86e,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-87,88,s03-X87 s03-R87-idea,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-88,89,s03-X88,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-89,90,s03-X89 s03-R89-source,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-90,92,s03-X90 s03-R90-question s03-P90-reply,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-91,92,s03-A91a s03-A91b s03-A91c s03-A91d,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-92,93,s03-X92,repair,2,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-93,94,s03-X93,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-94,95,s03-X94,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-95,96,s03-X95 s03-C95-ownership s03-P95-claim,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-96,97,s03-X96,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-97,100,s03-X97,repair,4,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-98,100,s03-A98a s03-A98b s03-A98c s03-A98d,repair,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-99,100,s03-A99a s03-A99b s03-A99b-example s03-A99c s03-A99d s03-A99e s03-A99e-reply s03-A99f s03-A99g s03-A99h s03-A99i s03-A99j,repair,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-100,101,s03-X100,repair,4,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
-101,102,s03-X101 s03-R101-decision,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-108,109,s03-A108a s03-A108b s03-A108b-counts s03-A108c s03-A108c-limit,repair,5,,"Share the ten-minute repair with day 107. Return each child’s written feedback, then use the last five minutes for one independent retry based on either day."
-115,118,s03-A115-process s03-A115a s03-A115b s03-A115c s03-A115d s03-A115-theme s03-A115-word s03-A115-word-fruitless s03-A115e,Response,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Keep the earlier process evidence distinct from new practice revisions.
-116,118,s03-A116a s03-A116b s03-A116c s03-A116d s03-A116d-differ,Response,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Give written essay feedback after the day 117 continuation.
-117,118,s03-A117a s03-A117b s03-A117c s03-A117d s03-A117e s03-A117e-example s03-A117f s03-A117g s03-A117h,Response,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 84,85,day 84 source notebook with written feedback,repair,5,,"Inside the same ten-minute repair slot, revise the day 84 notebook using the written move. Save all versions."
 85,86,"day 84 notebook, feedback and day 85 revision",assessment,10,,"This is the existing A86a and A86b audit time, five minutes each."
-85,102,unjudged Greek trial map,Read,0,,Use nonreserved T7 notes for comparison with the newly released Anansi passages.
+85,87,s03-X85 s03-R85-theme,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+85,102,unjudged Greek trial map,Warm-up,0,,Use nonreserved T7 notes for comparison with the newly released Anansi passages.
+86,87,s03-A86a s03-A86b s03-A86b-sources s03-A86c s03-A86d s03-A86e,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 86,88,second day 86 assessment priority,repair,5,,Alternate only; use the same receiving repair and one focus per child.
+87,88,s03-X87 s03-R87-idea,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+88,89,s03-X88,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+88,89,s03-X88-judgment,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+89,90,s03-X89 s03-R89-source,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 89,90,s03-P89-decode s03-P89-dictation,Word,10,,Return dictation to all and feedback to the six actually heard. Inspect for five minutes and correct independently for five.
-90,93,second day 90 priority,repair,3,,"Alternate within the part, one priority per child."
-91,93,second day 91 assessment priority,repair,3,,"Alternate within the part, one priority per child."
 89,92,s03-P92-decode first turns for group 2,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
-92,93,s03-P92-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 89,93,s03-P93-decode first turns for group 3,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
-93,94,s03-P93-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 89,94,s03-P94-decode first turns for group 4,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
-94,95,s03-P94-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
 89,96,s03-P96-decode first turns for group 5,Word,5,,Reserve five Word work minutes. Six private 45-second turns and thirty seconds to change readers. Use one unmodeled parallel word sharing struct. Record only actual reading.
+90,92,s03-X90 s03-R90-question s03-P90-reply,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+90,93,second day 90 priority,repair,3,,"Alternate within the part, one priority per child."
+91,92,s03-A91a s03-A91b s03-A91c s03-A91d,repair,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+91,93,second day 91 assessment priority,repair,3,,"Alternate within the part, one priority per child."
+92,93,s03-X92,repair,2,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+92,93,s03-P92-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
+92,93,s03-X92-effect,repair,2,AI,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+93,94,s03-X93,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+93,94,s03-P93-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
+93,94,s03-X93-progressive,repair,4,G,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+94,95,s03-X94,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+94,95,s03-P94-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
+94,95,s03-X94-phrase,repair,4,U,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+95,96,s03-X95 s03-C95-ownership s03-P95-claim,repair,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+96,97,s03-X96,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
 96,97,s03-P96-decode written feedback,Word,1,,Hand the group its private feedback at the existing word slot. Continue the scheduled work.
+96,97,s03-X96-detail,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+97,100,s03-X97,repair,4,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 97,101,second day 97 priority,repair,2,,"Alternate, within the same one-priority repair slot."
+98,100,s03-A98a s03-A98b s03-A98c s03-A98d,repair,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 98,101,second day 98 priority,repair,2,,"Alternate, within the same one-priority repair slot."
+99,100,s03-A99a s03-A99b s03-A99b-example s03-A99c s03-A99d s03-A99e s03-A99e-reply s03-A99f s03-A99g s03-A99h s03-A99i s03-A99j,repair,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
 99,101,second day 99 priority,repair,2,,"Alternate, within the same one-priority repair slot."
-116,117,s03-A116a s03-A116b and continued essay,continuation,0,,Carry the unchanged draft to the continuation. Keep the assessed introduction and reasons.
-119,120,day 119 final assessment record and written priorities,Source,5,,Return private records and repair one source-related priority in Source retrieval. Keep other priorities and unobserved criteria in the record.
+100,101,s03-X100,repair,4,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+101,102,s03-X101 s03-R101-decision,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+101,102,s03-X101-time,repair,3,AB,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+101,102,s03-X101-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 102,103,s03-X102 s03-R102-summary,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 103,104,s03-X103 s03-R103-pattern,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 104,105,s03-X104,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
@@ -324,81 +350,279 @@ from_day,to_day,what,where,minutes,error,note
 104,114,discussion follow-up for children not heard on 104,critique,0,,The day 114 observed critique gives every child a speaking turn in its existing 48 minutes. Day 104 written notes do not count as heard evidence.
 105,106,s03-X105 s03-R105-opinion,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 106,107,s03-X106,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+106,107,s03-X106-detail,repair,4,B,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 107,109,s03-X107 s03-R107-notes,repair,5,,"Return both responses within the ten-minute slot shared with day 108. After the five-minute return, each child retries one priority."
+108,109,s03-A108a s03-A108b s03-A108b-counts s03-A108c s03-A108c-limit,repair,5,,"Share the ten-minute repair with day 107. Return each child’s written feedback, then use the last five minutes for one independent retry based on either day."
 109,110,s03-X109 and unjudged source-labeled notes,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-110,111,s03-X110,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
+109,110,s03-X109-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+109,110,s03-X109-comma,repair,3,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+110,111,s03-X110,repair,6,,Return a cue about two distinct reasons and the details supporting them. Retry one priority on a different case.
+110,111,s03-X110-sources,repair,4,K,Return a separate location cue. Match each source to its reason during repair.
 111,112,s03-X111,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 112,113,s03-X112,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 113,114,s03-X113,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
 113,114,two unjudged paragraphs and written comments,critique,0,,"Waiting groups receive the teacher feedback, revise one meaning point and retain both dated versions during the existing critique block."
-114,115,s03-X114 s03-R114-question,feedback,5,,"After the assessment work has been collected, return the sentence and the private observation record in the first five minutes of Written feedback. Note a later priority if needed."
-118,119,s03-X118,repair,5,,Return the dated sentence with a written comment and reserve the first five-minute response round for its priority or the child’s more urgent need.
-83,84,s03-X83-detail,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-88,89,s03-X88-judgment,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-92,93,s03-X92-effect,repair,2,AI,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-93,94,s03-X93-progressive,repair,4,G,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-94,95,s03-X94-phrase,repair,4,U,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-96,97,s03-X96-detail,repair,4,C,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-101,102,s03-X101-time,repair,3,AB,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-101,102,s03-X101-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-106,107,s03-X106-detail,repair,4,B,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-109,110,s03-X109-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-109,110,s03-X109-comma,repair,3,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-110,111,s03-X110-sources,repair,4,K,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 113,114,s03-X113-phrase,repair,3,U,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 113,114,s03-X113-comma,repair,3,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+114,115,s03-X114 s03-R114-question,feedback,5,,"After the assessment work has been collected, return the sentence and the private observation record in the first five minutes of Written feedback. Note a later priority if needed."
+115,118,s03-A115-process s03-A115a s03-A115b s03-A115c s03-A115d s03-A115-theme s03-A115-word s03-A115-word-fruitless s03-A115e,Response,3,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Keep the earlier process evidence distinct from new practice revisions.
 115,118,s03-A115a-why,Response,1,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 115,118,s03-A115c-action,Response,1,AB,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+116,117,s03-A116a s03-A116b and continued essay,continuation,0,,Carry the unchanged draft to the continuation. Keep the assessed introduction and reasons.
+116,118,s03-A116a s03-A116b s03-A116c s03-A116d s03-A116d-differ,Response,5,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry. Give written essay feedback after the day 117 continuation.
+117,118,s03-A117a s03-A117b s03-A117c s03-A117d s03-A117e s03-A117e-example s03-A117f s03-A117g s03-A117h,Response,10,,Return every named piece or private record with one written move. The listed days share the receiving slot: five minutes inspect and five minutes independent retry for one priority per child. Use a different taught example for the retry.
+118,119,s03-X118,repair,5,,Return the dated sentence with a written comment and reserve the first five-minute response round for its priority or the child’s more urgent need.
+119,120,s03-A119a s03-A119b s03-A119c s03-A119c-reply s03-A119d s03-A119e s03-A119e-evidence s03-A119f s03-A119g s03-A119h s03-A119h-part s03-A119i s03-A119j s03-A119k s03-A119l s03-A119m,Source,5,,Return private records and repair one source-related priority in Source retrieval. Keep other priorities and unobserved criteria in the record.
+119,128,retained day 119 discussion entries,Discussion,3,,Use one documented role or linked-response need to select a faulty turn. Keep missing evidence blank.
 120,121,s04-X120 s04-R120-times,repair,1,,Return both marks together. Use a different source to check an unanswered question or locate evidence of two times. Give one repair priority per child.
 121,122,s04-X121,repair,5,,Return the original paper with one written next move. Match a different action to an evidence-based character inference.
 122,125,s04-X122 s04-X122-pause,repair,1,,"Return both marks together. On a different line, match voice to narration or a pause to its written boundary. Give one repair priority per child."
+123,124,s04-A1-action s04-A1-infer s04-A2-character s04-A2-evidence s04-A3-word s04-A3-idiom s04-A4-delivery s04-A5-opposite s04-A5-nuance s04-A4-stress s04-A4-effect s04-A3-allusion,Feedback,5,,Return the dated originals and mark one criterion to read privately. Keep revised versions separate. Return the three A4 marks with the same original. Keep one priority.
+123,125,s04-A1-action s04-A1-infer s04-A2-character s04-A2-evidence s04-A3-word s04-A3-idiom s04-A4-delivery s04-A5-opposite s04-A5-nuance s04-A4-stress s04-A4-effect s04-A3-allusion,repair,2,,Reteach one shared need on a new fragment. Keep the original check scored separately. Consider the A4 marks together when choosing the shared repair.
+124,125,s04-B1-conference s04-B1-range s04-B2-purpose s04-B2-phrasing s04-B2-correction,repair,2,,"Return conference and due reading feedback privately. Repair one recorded need, or date the next observation."
 125,126,s04-X125 s04-X125-pronoun s04-X125-adverb s04-R125-theme,repair,1,,"Return all marks together. On a different scene, repair one summary, relative form or theme-evidence link per child."
 126,127,s04-X126 s04-R126-context,repair,1,,"Return both marks together. On a different source, repair a claim or distinguish a historical detail from the claim. Give one priority per child."
 127,128,s04-X127 s04-R127-language,repair,1,,"Return both marks together. On a different case, repair source access or explain the effect of a mark. Give one priority per child."
 128,130,s04-X128 s04-X128-barrier,repair,1,,"Return both marks together. On a different statement, locate an explicit barrier or check the limit of a claim. Share the priority slot with day 129 records."
+129,130,s04-C1-compare s04-C1-explicit s04-C1-infer s04-C1-support s04-C-reading-purpose s04-C-reading-phrasing s04-C-reading-correction s04-C1-information,repair,4,,Return the original C1 responses and the due reading note. Reteach one shared need on a different pair. Keep both comparison marks visible and separate.
 130,131,s04-X130 s04-X130-pronoun,repair,5,,"Return both marks together. On a new scene, link a message to an action or match a relative pronoun to a person. Give one priority per child."
 131,132,s04-X131 s04-X131-adverb,repair,5,,"Return both marks together. On a different scene, use context to interpret a saying or link a relative adverb to a place. Give one priority per child."
-132,133,s04-X132,repair,5,,Return the original paper with one written next move. Remove one personal rating or unsupported detail from a fresh fragment.
+132,133,s04-X132,repair,5,,"Return the summary with a cue about uncertainty, comparison or filing. Retry one rating or unsupported claim on a different fragment."
 133,134,s04-X133,repair,5,,Return this marked response privately. Correct a literal reading using a detail in another scene.
 134,135,s04-X134 s04-R134-listening,repair,1,,"Return both marks together. On a different scene, repair a topic-only statement or link to an actual partner comment. Give one priority per child."
+134,135,day 134 word pattern probe s04-P134-spell-1 s04-P134-spell-2 s04-P134-parts-1 s04-P134-parts-2,Pattern,10,,Return both numbered responses. Reteach the observed pattern for five minutes using a different worked word. Retry with the two fresh oral words named in section 4.3. Use field 3 for the four marks and the fresh retry. Collect dictation before issuing the word card.
 135,136,s04-X135 s04-X135-clause,repair,5,,"Return both marks together. On a different scene, remove an opinion from a summary or match a relative form to its antecedent. Give one priority per child."
 136,138,s04-X136,repair,1,,Return the original paper with one written next move. Repair one evidence link on a new fragment. Share the slot with day 137 priorities.
+137,138,s04-D1-change s04-D1-infer s04-D1-theme s04-D1-evidence s04-D1-summary s04-D2-opportunity s04-D2-idiom s04-D2-paper s04-D2-access s04-D2-caution s04-D3-who s04-D3-whose s04-D3-whom s04-D3-which s04-D3-that s04-D3-where s04-D3-when s04-D3-why s04-D-reading-purpose s04-D-reading-phrasing s04-D-reading-correction s04-D2-allusion s04-D2-adage,repair,4,,Return marked criteria privately. Repair one need with a fresh fragment. Use a different allusion or adage for repair.
 138,139,s04-X138,repair,5,,Return the evidence. Locate a misplaced detail in a different fragment.
+138,139,unjudged evidence-plan feedback,introduction,3,,Return one written next move before the child starts the private draft. Keep original and newer versions.
 139,140,s04-X139,repair,5,,Return the original paper with one written next move. Find missing context in a different opening fragment.
 140,141,s04-X140 s04-X140-link s04-X140-precision,repair,5,,"Return all marks together. On a fresh fragment, repair one evidence connection, linking choice or vague action verb per child."
-141,143,s04-X141,repair,1,,Return the original paper with one written next move. Check one theme statement against a different ending after the independent day 142 check.
-119,128,retained day 119 discussion entries,Discussion,3,,Use one documented role or linked-response need to select a faulty turn. Keep missing evidence blank.
-123,124,s04-A1 to A5 original literary responses s04-A4-delivery s04-A4-stress s04-A4-effect,Feedback,5,,Return the dated originals and mark one criterion to read privately. Keep revised versions separate. Return the three A4 marks with the same original. Keep one priority.
-123,125,s04-A1 to A5 priority from original responses s04-A4-delivery s04-A4-stress s04-A4-effect,repair,2,,Reteach one shared need on a new fragment. Keep the original check scored separately. Consider the A4 marks together when choosing the shared repair.
-124,125,s04-B1 and B2 individual evidence,repair,2,,"Return conference and due reading feedback privately. Repair one recorded need, or date the next observation."
-129,130,s04-C1 and due reading record s04-C1-compare s04-C1-information,repair,4,,Return the original C1 responses and the due reading note. Reteach one shared need on a different pair. Keep both comparison marks visible and separate.
-134,135,day 134 word pattern probe s04-P134-spell-1 s04-P134-spell-2 s04-P134-parts-1 s04-P134-parts-2,Pattern,10,,Return both numbered responses. Reteach the observed pattern for five minutes using a different worked word. Retry with the two fresh oral words named in section 4.3. Use field 3 for the four marks and the fresh retry. Collect dictation before issuing the word card.
-137,138,s04-D1 to D3 and due reading record,repair,4,,Return marked criteria privately. Repair one need with a fresh fragment. Use a different allusion or adage for repair.
-138,139,unjudged evidence-plan feedback,introduction,3,,Return one written next move before the child starts the private draft. Keep original and newer versions.
 140,141,unjudged body-draft feedback,Feedback,10,,"Read the day 140 comment beside the original. Revise one component. Store first draft, comment and revision together."
-142,143,"s04-E1 essay components, summary and reading entries",repair,4,,Return the individually marked components. Select one priority per child and leave later needs dated.
-146,147,"s04-F1 investigation, notes, integration and support s04-F1-aspects s04-F1-outreach s04-F1-notes s04-F1-sources",repair,4,,Return notes and explanation. Repair one source or aspect criterion with a different case. Return the aspect and notes pairs together with their original work.
-151,154,s04-G1 and G2 comparison and script audit s04-G1-compare s04-G1-information,repair,2,,Return the actual comparison and writing criteria privately and choose one common priority. Return the two G1 marks together.
-152,154,s04-H1 to H3 and reading observations s04-H3-listening s04-H3-evidence,repair,2,,Return individual observed criteria and paper notes privately. Preserve actual register evidence for day 156. Return both lines of the same H3 peer note.
-153,154,s04-I1 script and language criteria s04-I1-relative s04-I1-relative-adverb,repair,2,,Return the script with one written move. Share repair time with days 151 and 152. Return the two relative-form marks on the same script.
-156,159,"s04-J1 release, language and retained evidence s04-J1-release s04-J1-grouping s04-J1-terms s04-J1-evidence-term s04-J1-spelling s04-J1-spelling-second s04-J1-portfolio s04-J1-portfolio-extended",repair,4,,Return privately after the cold checks. Use the requested Return and repair slot for one priority. Do not infer technology or oral evidence that is missing. Return each pair of marks with its original work in this single route.
-143,144,s04-X143 s04-R143-question,repair,3,,"Return both marks together. On a different source, repair one note-to-source link or source-answerable question per child."
+141,143,s04-X141,repair,1,,Return the original paper with one written next move. Check one theme statement against a different ending after the independent day 142 check.
+142,143,s04-E-reading-purpose s04-E-reading-phrasing s04-E-reading-correction s04-E1-message s04-E1-summary s04-E1-topic s04-E1-detail s04-E1-links s04-E1-precision s04-E1-close s04-E1-reader s04-E1-inference s04-E1-relevance,repair,4,,Return the individually marked components. Select one priority per child and leave later needs dated.
 142,144,s04-E1 secondary feedback,repair,2,,Use the remaining priority only when the day 143 response called for it.
+143,144,s04-X143 s04-R143-question,repair,3,,"Return both marks together. On a different source, repair one note-to-source link or source-answerable question per child."
 144,145,s04-X144,repair,4,,Return this marked response privately. Use an unrelated pair to connect two details without claiming an unobserved result.
-144,145,unsupported-claim practice,repair,1,,Return the isolated judgment with a source limit marked.
+144,145,s04-P144-claim1,repair,1,,Return the isolated judgment with a source limit marked.
 145,147,s04-X145,repair,2,,Return after F1. Give one next move about listener background or a claim’s reach.
 145,147,s04-R145-register,repair,1,,Return the six observed records privately. Mark the wording used and the next listener move.
 145,147,s04-R145-register makeup turns,discussion,20,,Hear the remaining 24 children in 18 speaking minutes and two handover minutes using the same released instructional paragraph.
-145,147,inference and audience practice,repair,1,,Return each isolated judgment with one different-case repair priority.
+145,147,s04-P145-credit1 s04-P145-name2,repair,1,,Return each isolated judgment with one different-case repair priority.
+146,147,s04-F1-aspects s04-F1-notes s04-F1-integrate s04-F1-support s04-F1-outreach s04-F1-sources,repair,4,,Return notes and explanation. Repair one source or aspect criterion with a different case. Return the aspect and notes pairs together with their original work.
+146,148,s04-F1 secondary feedback,repair,2,,"Use only an unresolved priority remaining after day 147, with a fresh fragment."
 147,148,s04-R145-register completed observations,repair,1,,Return the 24 completed individual marks from day 147 privately alongside other feedback.
 147,148,s04-X147,repair,4,,Return this marked response privately. Use a different card to repair factual support or audience context.
-146,148,s04-F1 secondary feedback,repair,2,,"Use only an unresolved priority remaining after day 147, with a fresh fragment."
 148,149,s04-X148 s04-R148-language,repair,4,,"Return both marks together. On a different fragment, repair one support explanation or punctuation effect per child."
 149,150,s04-X149 s04-X149-support,repair,4,,"Return both marks together. On a different card, repair one opening’s context or distinguish a fact from a repeated opinion. Give one priority per child."
 149,150,unjudged introduction feedback,revision,3,,Use one written comment in the existing own revision block; retain comment and original.
 150,154,s04-X150 s04-X150-punctuation s04-R150-close,repair,2,,"Return all marks together after the checks. On a different message, repair one relative form, punctuation effect or related close per child."
-154,155,s04-X154 s04-R154-register,repair,3,,Return both marks together. Use an unrelated fragment to repair one organization or shared-context explanation. Keep the reserved narrative paragraph closed.
+151,154,s04-G1-compare s04-G2-precision s04-G2-punctuation s04-G2-register s04-G2-process s04-G1-information,repair,2,,Return the actual comparison and writing criteria privately and choose one common priority. Return the two G1 marks together.
+152,154,s04-H-reading-purpose s04-H-reading-phrasing s04-H-reading-correction s04-H1-register s04-H1-report s04-H1-media s04-H2-contrast s04-H3-listening s04-H3-evidence,repair,2,,Return individual observed criteria and paper notes privately. Preserve actual register evidence for day 156. Return both lines of the same H3 peer note.
+153,154,s04-I1-script s04-I1-relative s04-I1-precision s04-I1-punctuation s04-I1-register s04-I1-relative-adverb,repair,2,,Return the script with one written move. Share repair time with days 151 and 152. Return the two relative-form marks on the same script.
 153,155,days 151 to 153 secondary feedback,repair,3,,Choose an unresolved priority from actual evidence after day 154. Use one fresh component.
+154,155,s04-X154 s04-R154-register,repair,3,,Return both marks together. Use an unrelated fragment to repair one organization or shared-context explanation. Keep the reserved narrative paragraph closed.
 155,159,s04-X155 s04-X155-time s04-X155-dialogue,repair,2,,"Return all marks together in the requested later slot. On a different source, repair one source detail, time cue or invented-dialogue label per child."
 155,159,unjudged narrative comment,repair,2,,Read one teacher comment and mark a place to improve in the retained own scene.
-61,62,s02-X61-spelling,Launch,0,N,Return with X61's written move in the same slot. A substantial repair joins the day 63 Return and repair.
+156,159,s04-J1-release s04-J1-detail s04-J1-links s04-J1-terms s04-J1-close s04-J1-precision s04-J1-punctuation s04-J1-register s04-J1-oral-record s04-J1-process-record s04-J1-digital s04-J1-spelling s04-J1-portfolio s04-J1-grouping s04-J1-evidence-term s04-J1-spelling-second s04-J1-portfolio-extended,repair,4,,Return privately after the cold checks. Use the requested Return and repair slot for one priority. Do not infer technology or oral evidence that is missing. Return each pair of marks with its original work in this single route.
+18,19,s01-P18-spell1 s01-P18-spell2 s01-P18-parts s01-P18-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+19,20,s01-P19-spell1 s01-P19-spell2 s01-P19-parts s01-P19-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+20,21,s01-P20-spell1 s01-P20-spell2 s01-P20-parts s01-P20-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+21,22,s01-P21-spell1 s01-P21-spell2 s01-P21-parts s01-P21-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+22,23,s01-P22-spell1 s01-P22-spell2 s01-P22-parts s01-P22-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+23,24,s01-P23-spell1 s01-P23-spell2 s01-P23-parts s01-P23-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+24,25,s01-P24-spell1 s01-P24-spell2 s01-P24-parts s01-P24-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+25,26,s01-P25-spell1 s01-P25-spell2 s01-P25-parts s01-P25-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+26,28,s01-P26-spell1 s01-P26-spell2 s01-P26-parts s01-P26-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+28,29,s01-P28-spell1 s01-P28-spell2 s01-P28-parts s01-P28-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+29,31,s01-P29-spell1 s01-P29-spell2 s01-P29-parts s01-P29-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+31,32,s01-P31-spell1 s01-P31-spell2 s01-P31-parts s01-P31-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+32,33,s01-P32-spell1 s01-P32-spell2 s01-P32-parts s01-P32-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+33,37,s01-P33-spell1 s01-P33-spell2 s01-P33-parts s01-P33-sense,Feedback,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+34,37,s01-P34-spell1 s01-P34-spell2 s01-P34-parts s01-P34-sense,Feedback,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+18,19,s01-K18-3,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+24,25,s01-K24-1 s01-K24-2 s01-K24-3,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+27,28,s01-K27-1 s01-K27-2,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+28,29,s01-F28-1 s01-K28-1 s01-K28-2,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+29,31,s01-K29-1,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+31,32,s01-F31-1 s01-K31-1,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+32,33,s01-F32-1 s01-K32-1,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+34,37,s01-K34,Feedback,0,,Return checked choices privately with the scheduled notes. No additional group.
+37,38,s01-F37-degree,Feedback,0,,Return checked choices privately with the scheduled notes. No additional group.
+18,19,s01-W18 s01-K18-1 s01-K18-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+19,20,s01-W19 s01-K19-1 s01-K19-2 s01-K19-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+20,21,s01-W20 s01-K20-1 s01-K20-2 s01-K20-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+21,22,s01-W21 s01-K21-1 s01-W21-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+22,23,s01-W22 s01-K22-1 s01-K22-2 s01-K22-3 s01-W22-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+23,24,s01-W23 s01-K23-R1 s01-K23-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+24,25,s01-W24 s01-K24-R1 s01-K24-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+25,26,s01-W25 s01-K25-R1 s01-K25-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+26,28,s01-W26-1 s01-W26-2 s01-K26-R1 s01-K26-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+27,28,s01-W27-1 s01-W27-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+28,29,s01-W28 s01-W28-2 s01-W28-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+29,31,s01-W29-1,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+30,31,s01-W30-1,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+31,32,s01-W31 s01-W31-2 s01-W31-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+32,33,s01-W32 s01-W32-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+33,37,s01-W33,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+34,37,s01-W34,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+35,37,s01-W35,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+36,37,s01-W36,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+37,38,s01-W37 s01-W37-affix s01-W37-review,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+38,39,s01-W38,Notebook,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+33,34,s01-P33-folder,Presentation,0,,Return the dated presentation copy and day 33 written feedback before revision. No score for the draft.
+37,38,s01-X37-1,Feedback,0,,Return the exit ticket with P37 and check the phrase cue. No score.
+44,45,s02-A44a-fact s02-A44a-infer s02-A44b-idea s02-A44b-summary s02-A44c s02-A44d-refuge s02-A44d-quills s02-A44e s02-A44f s02-A44g s02-A44h-sense s02-A44h-print s02-A44h-digital s02-A44i s02-A44j s02-A44k s02-A44m,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+48,49,s02-A48a-arrow s02-A48a-scale s02-A48a-comparison s02-A48a-diagram-contribution s02-A48a-graph-contribution s02-A48b-idea s02-A48b-summary s02-A48c-1 s02-A48c-2 s02-A48c-3 s02-A48c-4 s02-A48d-listen s02-A48d-count,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+56,57,s02-A56a-questions s02-A56a-body s02-A56a-setting s02-A56a-protection s02-A56b s02-A56c-integration s02-A56c-reason s02-A56d s02-A56e s02-A56f-print s02-A56f-digital s02-A56f-sense,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+62,63,s02-A62a s02-A62b s02-A62c s02-A62d s02-A62e s02-A62f s02-A62g s02-A62h s02-A62i s02-A62j-can s02-A62j-may s02-A62j-must s02-A62k,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+50,51,s02-X50-oral,Independent,0,,Use the scheduled 18 minutes for the remaining 24 turns. Release no feedback until all have spoken.
+54,55,s02-S54-sense s02-S54-clue s02-S54-root s02-S54-print s02-S54-digital,Return,0,,Use the second five minutes of Return and notebook for independent correction.
+48,50,D48c revised structures,Prepare and reflection,5,,Use the first five minutes of Prepare and reflection. Retain the revision for 74.
+59,61,Expert essay after day 60 written feedback,Exchange,0,,Revise independently in the existing rotation before the day 62 judgment.
+51,55,Revised research notes,Return,0,,Use written feedback on earlier entries before completing the notebook.
+57,61,Essay plan and revisions,Exchange,0,,Use the day 60 written note to revise the planned grouping independently.
+60,61,Device work record and response,Exchange,0,,"Retain the dated comment, changes and typed versions."
+40,50,Discussion turns and reflection,Formal,0,,Apply the individual written note in the next observed exchange.
+60,68,Discussion preparation and reflections,Warm-up,0,,Use day 60 written feedback before the independent turns.
+44,45,s02-A44l s02-A44n-a s02-A44n-b s02-A44n-c,Return,0,,Return dated private cues only for heard components. Use the next assigned turn for correction.
+62,63,s02-A62l-a s02-A62l-b s02-A62l-c,Return,0,,Return dated private cues only for heard components. Use the next assigned turn for correction.
+39,40,s02-P39-spell1 s02-P39-spell2 s02-P39-parts s02-P39-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+40,41,s02-P40-spell1 s02-P40-spell2 s02-P40-parts s02-P40-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+41,42,s02-P41-spell1 s02-P41-spell2 s02-P41-parts s02-P41-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+42,43,s02-P42-spell1 s02-P42-spell2 s02-P42-parts s02-P42-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+43,45,s02-P43-spell1 s02-P43-spell2 s02-P43-parts s02-P43-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+45,46,s02-P45-spell1 s02-P45-spell2 s02-P45-parts s02-P45-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+46,47,s02-P46-spell1 s02-P46-spell2 s02-P46-parts s02-P46-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+47,49,s02-P47-spell1 s02-P47-spell2 s02-P47-parts s02-P47-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+49,50,s02-P49-spell1 s02-P49-spell2 s02-P49-parts s02-P49-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+50,51,s02-P50-spell1 s02-P50-spell2 s02-P50-parts s02-P50-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+51,52,s02-P51-spell1 s02-P51-spell2 s02-P51-parts s02-P51-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+52,53,s02-P52-spell1 s02-P52-spell2 s02-P52-parts s02-P52-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+53,54,s02-P53-spell1 s02-P53-spell2 s02-P53-parts s02-P53-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+54,55,s02-P54-spell1 s02-P54-spell2 s02-P54-parts s02-P54-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+55,57,s02-P55-spell1 s02-P55-spell2 s02-P55-parts s02-P55-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+57,58,s02-P57-spell1 s02-P57-spell2 s02-P57-parts s02-P57-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+58,59,s02-P58-spell1 s02-P58-spell2 s02-P58-parts s02-P58-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+59,60,s02-P59-spell1 s02-P59-spell2 s02-P59-parts s02-P59-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+60,61,s02-P60-spell1 s02-P60-spell2 s02-P60-parts s02-P60-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+61,63,s02-P61-spell1 s02-P61-spell2 s02-P61-parts s02-P61-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+44,45,s02-A44l-parts,Return,0,,Return privately for the first reader. Later first turns receive their own private written move on collection day.
+59,60,s02-P59-probe1,Return,0,,Return privately with the scheduled papers. Share the existing priority repair.
+59,60,s02-P59-probe2,Return,0,,Return privately with the scheduled papers. Share the existing priority repair.
+56,57,s02-A56b-list,Return,0,,Return privately with the scheduled papers. Share the existing priority repair.
+70,71,s02-A70a s02-A70b s02-A70c s02-A70d,Return,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
+74,75,s02-A74a s02-A74b s02-A74c-idea s02-A74c-summary s02-A74d s02-A74e-pores s02-A74e-preserve s02-A74f s02-A74g s02-A74h s02-A74i s02-A74j s02-A74k s02-A74l s02-A74m-a s02-A74m-b s02-A74m-c s02-A74g-oral,Return,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
+75,76,s02-A75a s02-A75b s02-A75c s02-A75d s02-A75e s02-A75f s02-A75g s02-A75h s02-A75i s02-A75j s02-A75k s02-A75l s02-A75m s02-A75n s02-A75o s02-A75p s02-A75q,Launch,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
+76,77,s02-A76a s02-A76b s02-A76c s02-A76d s02-A76e s02-A76f s02-A76g,Groups,0,,Return all seven dated notes during Response. Use the scheduled independent revision before judgment.
+63,64,s02-P63-spell1 s02-P63-spell2 s02-P63-parts s02-P63-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+64,65,s02-P64-spell1 s02-P64-spell2 s02-P64-parts s02-P64-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+65,66,s02-P65-spell1 s02-P65-spell2 s02-P65-parts s02-P65-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+66,67,s02-P66-spell1 s02-P66-spell2 s02-P66-parts s02-P66-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+67,68,s02-P67-spell1 s02-P67-spell2 s02-P67-parts s02-P67-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+68,69,s02-P68-spell1 s02-P68-spell2 s02-P68-parts s02-P68-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+69,71,s02-P69-spell1 s02-P69-spell2 s02-P69-parts s02-P69-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+71,72,s02-P71-spell1 s02-P71-spell2 s02-P71-parts s02-P71-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+72,73,s02-P72-spell1 s02-P72-spell2 s02-P72-parts s02-P72-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+73,74,s02-P73-spell1 s02-P73-spell2 s02-P73-parts s02-P73-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+74,75,s02-P74-spell1 s02-P74-spell2 s02-P74-parts s02-P74-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+75,77,s02-P75-spell1 s02-P75-spell2 s02-P75-parts s02-P75-sense,Word,5,,Return all four marks privately. Retry one priority in the scheduled group.
+39,40,s02-P39-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+40,41,s02-P40-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+41,42,s02-P41-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+41,42,Armor summary feedback,Return,0,,Return privately with the written next step. Share the existing inspection time.
+42,43,s02-P42-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+43,45,s02-P43-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+45,46,s02-P45-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+46,47,s02-P46-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+47,49,s02-P47-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+49,50,s02-P49-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+50,51,s02-P50-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+51,52,s02-P51-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+52,53,s02-P52-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+53,54,s02-P53-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+54,55,s02-P54-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+55,57,s02-P55-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+57,58,s02-P57-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+58,59,s02-P58-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+59,60,s02-P59-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+60,61,s02-P60-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+60,61,s02-P60-retry-root,Return,0,,Return with the existing written cue. Use the same priority repair.
+60,61,s02-P60-retry-sense,Return,0,,Return with the existing written cue. Use the same priority repair.
+61,62,s02-P61-inspect,Launch,0,,Return with the existing written cue. Use the same priority repair.
+78,80,sC-A78-stated sC-A78-infer sC-A78-explain sC-A78-theme sC-A78-summary sC-A78-character sC-A78-form sC-A78-narrator sC-A78-simile sC-A78-metaphor sC-A78-idiom sC-A78-proverb sC-A78-opposite sC-A78-degree sC-A78-open sC-A78-develop sC-A78-link sC-A78-words sC-A78-close,Reading and writing,20,,"Return marked packets and the paragraphs with one cue. Writing scores may follow later. Replaces the existing 78 to 80 row for literary responses, which names the same papers."
+79,80,sC-A79-stated sC-A79-infer sC-A79-explain sC-A79-main sC-A79-support sC-A79-summary sC-A79-how sC-A79-gathering sC-A79-manuscript sC-A79-diagram sC-A79-adds sC-A79-order sC-A79-note-a sC-A79-note-b sC-A79-note-c sC-A79-note-d,Reading and writing,10,,"Return pages with one cue and the marks for page 3. Replaces the existing 79 to 80 row for information responses, which names the same papers."
+79,80,sC-A79-parts sC-A79-line sC-A79-spell sC-A79-reference,Word repair,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening. Apply the move to the returned work in Independent word repair.
+78,80,sC-A78-rfa sC-A78-rfb sC-A78-rfc,Fluency,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
+79,80,sC-A79-rfa sC-A79-rfb sC-A79-rfc,Fluency,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
+80,81,sC-X80,Word work,2,,Return the annotated day 80 exit ticket at the start of word work. Check the ending privately before the new root.
+157,159,sC-A157-access sC-A157-focus sC-A157-info sC-A157-reasons sC-A157-evidence sC-A157-both sC-A157-trick sC-A157-theme sC-A157-pattern,Groups,2,,"Return the reading packet with its feedback; the three piles from answers 5, 6 and 9 choose the groups."
+158,159,sC-A158-alone sC-A158-context,Word work,6,,"Return the private note from the one spring turn. Group by omitted prefix, base or ending. Practice with other words only. No second collection."
+159,160,sC-X159,Opening,2,,Return the day 159 exit ticket privately. Have the writer locate both complete thoughts before checking the comma. No new grade.
+158,159,sC-A158-rfa sC-A158-rfb sC-A158-rfc,Partner rereading,2,,"Return one private cue, retaining original dates and titles. Day 152 was filing only. Apply the cue without another spring sample."
+77,80,s02-X77,Reading and writing,0,AH,Read after class. Writers showing AH join the day 80 writing group. No new mark.
+77,80,s02-P77-spell1 s02-P77-spell2,Word repair,0,N,Read after class. A missed ending joins the day 80 Word repair spelling group. No new mark.
+80,81,sC-X80-source,Background bridge,0,,Return the revision slip privately. Check the title and location against the leaf. Do not rescore winter work.
+81,82,s03-P81-spell1 s03-P81-spell2 s03-P81-parts s03-P81-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+82,83,s03-P82-spell1 s03-P82-spell2 s03-P82-parts s03-P82-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+83,84,s03-P83-spell1 s03-P83-spell2 s03-P83-parts s03-P83-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+84,85,s03-P84-spell1 s03-P84-spell2 s03-P84-parts s03-P84-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+85,87,s03-P85-spell1 s03-P85-spell2 s03-P85-parts s03-P85-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+87,88,s03-P87-spell1 s03-P87-spell2 s03-P87-parts s03-P87-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+88,89,s03-P88-spell1 s03-P88-spell2 s03-P88-parts s03-P88-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+89,90,s03-P89-spell1 s03-P89-spell2 s03-P89-parts s03-P89-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+90,92,s03-P90-spell1 s03-P90-spell2 s03-P90-parts s03-P90-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+92,93,s03-P92-spell1 s03-P92-spell2 s03-P92-parts s03-P92-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+93,94,s03-P93-spell1 s03-P93-spell2 s03-P93-parts s03-P93-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+94,95,s03-P94-spell1 s03-P94-spell2 s03-P94-parts s03-P94-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+95,96,s03-P95-spell1 s03-P95-spell2 s03-P95-parts s03-P95-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+96,97,s03-P96-spell1 s03-P96-spell2 s03-P96-parts s03-P96-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+97,100,s03-P97-spell1 s03-P97-spell2 s03-P97-parts s03-P97-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+100,101,s03-P100-spell1 s03-P100-spell2 s03-P100-parts s03-P100-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+101,102,s03-P101-spell1 s03-P101-spell2 s03-P101-parts s03-P101-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+102,103,s03-P102-spell1 s03-P102-spell2 s03-P102-parts s03-P102-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+103,104,s03-P103-spell1 s03-P103-spell2 s03-P103-parts s03-P103-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+104,105,s03-P104-spell1 s03-P104-spell2 s03-P104-parts s03-P104-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+105,106,s03-P105-spell1 s03-P105-spell2 s03-P105-parts s03-P105-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+106,107,s03-P106-spell1 s03-P106-spell2 s03-P106-parts s03-P106-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+107,109,s03-P107-spell1 s03-P107-spell2 s03-P107-parts s03-P107-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+109,110,s03-P109-spell1 s03-P109-spell2 s03-P109-parts s03-P109-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+110,111,s03-P110-spell1 s03-P110-spell2 s03-P110-parts s03-P110-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+111,112,s03-P111-spell1 s03-P111-spell2 s03-P111-parts s03-P111-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+112,113,s03-P112-spell1 s03-P112-spell2 s03-P112-parts s03-P112-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+113,114,s03-P113-spell1 s03-P113-spell2 s03-P113-parts s03-P113-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+114,118,s03-P114-spell1 s03-P114-spell2 s03-P114-parts s03-P114-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+105,106,private reading group from day 105,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+106,107,private reading group from day 106,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+107,109,private reading group from day 107,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+109,110,private reading group from day 109,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+120,121,s04-S120-spell1 s04-S120-spell2 s04-S120-parts s04-S120-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+121,122,s04-S121-spell1 s04-S121-spell2 s04-S121-parts s04-S121-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+122,125,s04-S122-spell1 s04-S122-spell2 s04-S122-parts s04-S122-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+125,126,s04-S125-spell1 s04-S125-spell2 s04-S125-parts s04-S125-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+126,127,s04-S126-spell1 s04-S126-spell2 s04-S126-parts s04-S126-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+127,128,s04-S127-spell1 s04-S127-spell2 s04-S127-parts s04-S127-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+128,130,s04-S128-spell1 s04-S128-spell2 s04-S128-parts s04-S128-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+130,131,s04-S130-spell1 s04-S130-spell2 s04-S130-parts s04-S130-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+131,132,s04-S131-spell1 s04-S131-spell2 s04-S131-parts s04-S131-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+132,133,s04-S132-spell1 s04-S132-spell2 s04-S132-parts s04-S132-sense,Skills,1,,Return both review spellings and both analysis marks privately. Check one pattern at the board.
+133,134,s04-S133-spell1 s04-S133-spell2 s04-S133-parts s04-S133-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+134,135,s04-S134-spell1 s04-S134-spell2 s04-S134-parts s04-S134-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+135,136,s04-S135-spell1 s04-S135-spell2 s04-S135-parts s04-S135-sense s04-P135-spell-1 s04-P135-spell-2 s04-P135-parts-1 s04-P135-parts-2,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+136,138,s04-S136-spell1 s04-S136-spell2 s04-S136-parts s04-S136-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+138,139,s04-S138-spell1 s04-S138-spell2 s04-S138-parts s04-S138-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+139,140,s04-S139-spell1 s04-S139-spell2 s04-S139-parts s04-S139-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+140,141,s04-S140-spell1 s04-S140-spell2 s04-S140-parts s04-S140-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+141,143,s04-S141-spell1 s04-S141-spell2 s04-S141-parts s04-S141-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+143,144,s04-S143-spell1 s04-S143-spell2 s04-S143-parts s04-S143-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+144,145,s04-S144-spell1 s04-S144-spell2 s04-S144-parts s04-S144-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+145,147,s04-S145-spell1 s04-S145-spell2 s04-S145-parts s04-S145-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+147,148,s04-S147-spell1 s04-S147-spell2 s04-S147-parts s04-S147-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+148,149,s04-S148-spell1 s04-S148-spell2 s04-S148-parts s04-S148-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+149,150,s04-S149-spell1 s04-S149-spell2 s04-S149-parts s04-S149-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+150,151,s04-S150-spell1 s04-S150-spell2 s04-S150-parts s04-S150-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+151,154,s04-S151-spell1 s04-S151-spell2 s04-S151-parts s04-S151-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the four marks with one pattern cue.
+157,159,sC-A157-relative sC-A157-progress sC-A157-modals sC-A157-order sC-A157-place sC-A157-boundaries sC-A157-choices sC-A157-capitals sC-A157-quotes sC-A157-join,Language,6,,"Return the ten edits together. Locate one missed feature, repair it and compare the two versions. Keep the spelling record for Word work."
+158,160,sC-A158-task sC-A158-open sC-A158-develop sC-A158-link sC-A158-words sC-A158-close sC-A158-source,How much can a source prove?,4,,"Return the explanation with its one cue. Scores may follow later. Replaces or joins the existing 158 to 160 row, which names the same paper."

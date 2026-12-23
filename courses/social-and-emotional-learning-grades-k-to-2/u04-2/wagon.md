@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 4.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: The helper fixes the loose wheel.
+teacher_note: Say the wheel was loose. Do not name the helper's job.
 ---
 # Class wagon
 

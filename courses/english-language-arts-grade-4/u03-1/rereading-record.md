@@ -9,12 +9,14 @@ credit: ours
 
 Date ____________________ Passage and location ____________________ Group ______
 
-| Reader | Purpose | Meaning | Successive prose readings | Successive poetry readings | Context check or correction |
-|---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+Form ____________________  Use separate copies for prose and poetry.
 
-For successive readings, record accuracy, pace and expression separately in the matching form's cell. Record what the child decoded and how rereading confirmed or corrected the word. Use the unit record scale on each observed criterion. Leave unfinished criteria blank.
+| Reader | Purpose | Meaning | Passes | Accuracy | Pace | Expression | Context check |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+| | | | | | | | |
+| | | | | | | | |
+| | | | | | | | |
+| | | | | | | | |
+
+For successive readings, record accuracy, pace and expression separately on the matching sheet. Record what the child decoded and how rereading confirmed or corrected the word. Use the unit record scale on each observed criterion. Leave unfinished criteria blank.

@@ -16,4 +16,4 @@ teacher_note: “I dare you to go past the gate.” Mark the reply first. Then s
 
 What does the other puppet say?
 
-Where does the puppet walk?
+What does the puppet do next?

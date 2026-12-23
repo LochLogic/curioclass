@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Len has the tub. Val places a block right away on the upper strip. Di turns two blocks to compare their bases before placing one on the lower strip. Read across. The mitten is in the box. The window is open. Read one at a time. Len tips an open tub of beads. What might happen next? Mark the moment a builder checks before placing a block. One mitten is in the puppet box. What do you wonder? Miri's paper keeps blowing off the desk. Show one fix Miri can do.
+teacher_note: Len has the tub. Val is on the upper strip. Di is on the lower strip. Read across. The mitten is in the box. The window is open. Read one at a time. Len tips an open tub of beads. What might happen next? Mark the moment a builder checks before placing a block. One mitten is in the puppet box. What do you wonder? Miri's paper keeps blowing off the desk. Show one fix Miri can do.
 ---
 # 4 to 7
 

@@ -48,8 +48,6 @@ Send u04-1/family.md on 44; it includes adult-student choice and school-rule lan
 Fifteen pairs each take concurrent 45-second turns. On 46 the teacher hears a rotating six within six minutes.
 Record who was heard; no promise of thirty public turns. All remaining children submit paper.
 If web access fails in class, use these printed checked renderings. No visitor or unopened photo is required.
-The Bay of Quinte ancestry detail remains browser check; teach opened Oneida/Onondaga evidence meanwhile.
-Never treat that fallback as verification of the Bay of Quinte account.
 One child at home uses the adult as partner and the same paper evidence.
 No projector: point at the printed source. No printer: copy the exact current stem and source on paper.
 Keep keys and future forms hidden in every room.

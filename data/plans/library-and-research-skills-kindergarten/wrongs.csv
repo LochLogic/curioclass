@@ -22,7 +22,7 @@ s01-P4-1,It is wet.,,,A,Names what is visible.
 s01-P4-2,It's curly.,,,A,Describes it.
 s01-P6-2,At the very top of the hat.,,,C,Shows the tip instead of the tucked end.
 s02-X7,Tugs at the middle of the edge.,,,L,Lift just one page at either free corner and lay it over gently.
-s02-X8,Fact book.,,,B,Accept story book or any indication of a made-up story.
+s02-X8,Fact book.,,,B,"The bell sings, so the story is made up."
 s02-X9,Points at the fork.,,,D,Indicate only the comb box in either layout.
 s02-P10-1,Shows only the puddle page.,,,H,Indicate any detail on each open spread. Keep both first ticks and note later looks separately. Unscored.
 s02-P10-2,Draws only the boots.,,,I,Any answering fact from the water page with a picture or dictated label. Accept one word. Ignore penmanship. Unscored.
@@ -85,7 +85,7 @@ sC-X30-2,I liked the tree.,,,x,Names a topic instead of a step.
 s03-X15,It lives in a valley.,,,A,Gives another detail from this reading.
 s03-X15,Wildflowers.,,,B,Not in this reading.
 s03-X16,It swims.,,,A,Gives another detail from this reading.
-s03-X16,It’s round.,,,B,Not in this reading.
+s03-X16,It’s pointy.,,,B,Not in this reading.
 s03-P17-1,Tail labeled fluffy tail.,,,A,Gives another detail from this reading.
 s03-P17-1,Carrot labeled carrot.,,,B,Not in this reading.
 s03-X17,Brown fur alone.,,,A,Gives another detail from this reading.
@@ -97,7 +97,7 @@ s03-X19,A fish as food.,,,B,Not in this reading.
 s03-P15-1,Moves the sail bin.,,,x,"Slide the boot bin toward the reader, wherever it sits."
 s03-P15-2,It goes into a burrow.,,,A,Listen for wildflowers in the second sentence. Accept flowers or a clear equivalent.
 s03-P15-2,I think it eats beans.,,,B,Listen for wildflowers in the second sentence. Accept flowers or a clear equivalent.
-s03-P15-3,Which flowers does it eat?,,,A,"Accept a question about the place the tortoise goes, including a clear fragment."
+s03-P15-3,Which flowers does it eat?,,,A,The burrow line does not answer this.
 s03-P16-1,Returns the drum book to the cloud bin.,,,x,"Match the spine picture to the bin. Cloud for Rain on the Ground, drum for Milo's Rain Walk."
 s03-P16-2,I like that box.,,,x,Accept naming or pointing between the matching spine and bin pictures.
 s03-P16-3,Just guess again.,,,B,Use the words in the giraffe book. Accept a request to read or hear it again.
@@ -105,7 +105,7 @@ s03-P16-4,It has patches.,,,A,Accept fruit or a phrase about eating fruit.
 s03-P16-4,Beans.,,,B,Accept fruit or a phrase about eating fruit.
 s03-P16-5,It has stripes.,,,A,Accept grass or the tips of grass.
 s03-P16-6,It packs in mud.,,,A,Accept water plants or an equivalent description.
-s03-P16-6,It eats sticks.,,,B,Accept water plants or an equivalent description.
+s03-P16-6,It eats sticks.,,,A,This page uses sticks for the dam.
 s03-P17-2,Touches the sharing hands.,,,x,Indicate the ask bubble.
 s03-P17-3,Touches the question bubble.,,,x,Indicate the find picture.
 s03-P17-4,Chooses only a fluffy tail.,,,A,"Before reading, mime eating to show the kind of answer. After listening, look for clover in the first sketch. No extra oral retell."

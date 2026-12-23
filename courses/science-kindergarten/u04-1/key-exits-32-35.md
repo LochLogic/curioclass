@@ -36,7 +36,7 @@ Day 35. Touch one bush. Name the food and keep a finger on the food pictured.
 - **X33a** asks: Invented for practice. Cards: a sunflower being watered and a goat drinking at a trough. Tell me one thing both of them need.
   - Answer: Water (a drink). Saying the goat needs water but the sunflower does not is error A. Any true need both share, such as water, is shown.
   - Wrong: Says only the goat needs water and plants do not drink. (error A, misses the common water need)
-- **X33b** asks: Invented for practice. Two sunflower pots, both watered. One stands in the light. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well. Then show me what that pot gets that the other pot does not.
+- **X33b** asks: Invented for practice. Two sunflower pots, both watered. One stands on a windowsill. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well. Then show me what that pot gets that the other pot does not.
   - Answer: The pot in the light; it gets light and the boxed pot does not. Touching the boxed pot, or saying both look well because both were watered, is error B.
   - Wrong: Touches the boxed pot and says both look well because both were watered. (error B, water alone keeps a plant well)
 

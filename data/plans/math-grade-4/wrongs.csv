@@ -1,0 +1,140 @@
+item_id,shown,compute,value,error,note
+s01-X1,5 is a multiple of 65.,,,C,The factor and the multiple have changed places.
+s01-X1,The other side is 60.,65-5,60,,Subtracts 65 − 5. Build rows of 5 and count the rows. No letter fits.
+s01-X2,"1 and 54, 2 and 27, 3 and 18 only.",1*54|2*27|3*18,54|54|54,A,"Stops after 3 and never tests 4, 5, 6 and 7."
+s01-X2,"1 and 54, 2 and 27, 3 and 18, 6 and 9, 9 and 6.",9*6,54,B,Counts the turned rectangle as a new pair.
+s01-X3,1 is prime.,,,E,One factor is taken for two.
+s01-X3,2 is composite because it is even.,,,F,Even is used in place of counting factors.
+s01-X3,41 is prime. I tested 2.,,,A,"The kind is right, but the search stops too soon."
+s01-X4,"Yes, 72 is close enough.",3*24,72,D,Accepts a close multiple when nothing may be left over.
+s01-X5,Card 22 flips on turns 22 and 44.,22*1|22*2,22|44,G,Lists multiples of 22 where its factors are needed.
+s01-X5,"Card 22 flips on turns 1, 2 and 11.",22/22|22/11|22/2,1|2|11,H,"Leaves out 22 itself. With three flips, face up fits the student’s own list."
+s01-X6,"1 and 88, 2 and 44, 4 and 22 only.",1*88|2*44|4*22,88|88|88,A,"Stops at 4 and never tests 5, 6, 7 and 8."
+s01-X6,"Yes, 88 is close to 90.",9*10,90,D,Accepts a close multiple of 9.
+s01-X8,1 and 93 only.,1*93,93,A,Stops before testing 3.
+s01-X8,"1 and 93, 3 and 31, 31 and 3.",31*3,93,B,Counts the turned pair as new.
+s01-E1a,1 and 77 only.,1*77,77,A,Stops before testing 7.
+s01-E1a,"1 and 77, 7 and 11, 11 and 7.",11*7,77,B,Counts the turned pair as new.
+s01-E1b,I tested 2 and 3 and stopped.,,,A,The search stops before 8.
+s01-E1c,"Composite, because 77 is big.",,,,The size of a number does not decide. Ask for its factors. No letter fits.
+s01-E2a,6 is a multiple of 84.,,,C,The factor and the multiple have changed places.
+s01-E2b,14 is a multiple of 84.,,,C,The factor and the multiple have changed places.
+s01-E3a,"No, 80 is the closest and 6 are left.",86-2*40,6,,Stops at 40 groups. Keep making groups of 2. No letter fits.
+s01-E3b,"Yes, 84 is close enough.",7*12,84,D,Accepts a close multiple when nothing may be left over.
+s01-E4a,Prime. I tested 2 and 3.,,,A,"The kind is right, but 4, 5, 6 and 7 are not tested."
+s01-E4b,"Composite, because 2 is even.",,,F,Even is used in place of counting factors.
+s01-E4c,"Prime, because only 1 works.",,,E,One factor is taken for two.
+s01-E5a,27 and 54.,27*1|27*2,27|54,G,Lists multiples of 27 where its factors are needed.
+s01-E5a,"1, 3 and 9.",27/27|27/9|27/3,1|3|9,H,Leaves out 27 itself.
+s01-E5b,"I know 3 × 9, so I am done.",3*9,27,A,Gives a known fact in place of a search.
+s02-X9,8/12 of the two rectangles is shaded.,8/(6+6),2/3,H,Calls both rectangles one whole.
+s02-X9,8/6 is marked at the seventh mark past 0.,7/6,7/6,B,Counts the mark at 0 as the first sixth.
+s02-X9,"The rectangles are cut into six parts of clearly different sizes, each labeled 1/6.",,,A,Parts that are not equal are counted as sixths.
+s02-X10,3/10 > 3/8 because 10 is more than 8.,3/10>3/8,False,E,Takes the larger denominator for the larger part.
+s02-X10,The size of the whole does not matter.,,,F,Leaves out the common whole.
+s02-X10,"11/12 < 8/12, with the words ""11 twelfths is more"".",11/12<8/12,False,G,The sign is turned around beside right words.
+s02-X11,3/10 is written at 3/5.,3/10,3/10,D,Changes the parts in the whole and keeps the count.
+s02-X11,The tenths are as long as the fifths.,,,J,The cut is not tied to part size.
+s02-X12,7/6 is marked at 1.,6/6,1,B,Counts the mark at 0 as the first sixth.
+s02-X12,"Each twelfth is as long as a sixth, so 14/12 is twice as far.",,,J,The cut is not tied to part size.
+s02-X12,7/12 is shown at the same point.,7/12,7/12,D,Only the parts in the whole changed.
+s02-X13,9/8 is marked at 1.,9/9,1,H,Calls all nine parts the whole.
+s02-X13,"9/8 < 1, with the words ""9/8 is more than 1"".",9/8<1,False,G,The sign is turned around beside right words.
+s02-X13,"Eight marks are made from 0 to 1, so the line shows ninths.",1/9,1/9,B,Counts marks in place of spaces.
+s02-X14,15/12,5*3/12,5/4,D,Only the shaded count changed.
+s02-X14,5/36,5/(12*3),5/36,D,Only the parts in the whole changed.
+s02-X14,The pieces are the same size as before.,,,J,The cut is not tied to part size.
+s02-X15,44/10,11*4/10,22/5,D,Only the count changed.
+s02-X15,11/40,11/(10*4),11/40,D,Only the parts in the whole changed.
+s02-X15,Each new part is as long as a tenth.,,,J,The cut is not tied to part size.
+s02-X16,All four sentences are right; the pieces stay the same size.,,,J,Agrees that a cut leaves part size alone.
+s02-X16,False. 17/6 is not 34/12.,17/6==34/12,True,,No letter: doubts the true equation. Count the twelfths in one sixth on a strip.
+s02-X17,57/8,19*3/8,57/8,D,Only the count changed.
+s02-X17,19/24,19/(8*3),19/24,D,Only the parts in the whole changed.
+s02-X17,The parts stay the same size.,,,J,The multiplier is not tied to a cut.
+s02-X18,6/12,(18/3)/12,1/2,D,Only the count was divided.
+s02-X18,18/4,18/(12/3),9/2,D,Only the parts in the whole were divided.
+s02-X19,"They are equal, because both are one part away from 1.",11/12==7/8,False,I,The same count of missing parts is taken for the same gap.
+s02-X19,"7/8 > 11/12, because a twelfth is larger than an eighth.",7/8>11/12,False,E,The larger denominator is taken for the larger part.
+s02-X19,The length of the strips does not matter.,,,F,Leaves out the common whole.
+s02-X20,5/4 = 5/8,5/(4*2),5/8,D,Only the parts in the whole changed.
+s02-X20,"5/4 > 11/8, with the words ""ten eighths is fewer"".",5/4>11/8,False,G,The sign is turned around beside right words.
+s02-X21,"8/12 is farther, because 12 is more than 10.",8/12>4/5,False,E,The larger denominator is taken for the larger part.
+s02-X21,4/5 = 8/5,4*2/5,8/5,D,Only the count changed.
+s02-X21,4/5 = 4/10,4/(5*2),2/5,D,Only the parts in the whole changed.
+s02-X22,11/12 = 11/60 and 4/5 = 4/60,11/60|4/60,11/60|1/15,D,Only the denominators changed.
+s02-X23,7/6 < 9/10 < 13/12,7/6<9/10,False,C,Orders by the numerators.
+s02-X23,"9/10 > 13/12 > 7/6, with the words ""9/10 is least"".",9/10>13/12,False,G,The signs are turned around beside right words.
+s02-X25,8/10,(16/2)/10,4/5,D,Only the count was divided.
+s02-X25,"16/10 > 5/3, with the words ""16/10 is less"".",16/10>5/3,False,G,The sign is turned around beside right words.
+s02-E1a,"13 of 20 parts are shaded, as one whole.",13/20,13/20,H,Calls both wholes one whole.
+s02-E1a,The parts are clearly different sizes.,,,A,Parts that are not equal are counted as tenths.
+s02-E1b,26/10,13*2/10,13/5,D,Only the count changed.
+s02-E1b,13/20,13/(10*2),13/20,D,Only the parts in the whole changed.
+s02-E1c,26/20 has more pieces of the same size as before.,,,J,The cut is not tied to part size.
+s02-E2a,No. 15/6 = 5/6.,(15/3)/6,5/6,D,Only the count was divided.
+s02-E2a,The line stops at 1 with all 15 parts inside it.,6/6,1,H,Calls all the parts one whole.
+s02-E2b,22/12 = 11/12,(22/2)/12,11/12,D,Only the count was divided.
+s02-E2b,22/12 = 22/6,22/(12/2),11/3,D,Only the parts in the whole were divided.
+s02-E3,"4/10 > 7/12, with 4/10 to the left on the line.",4/10>7/12,False,G,The sign is turned around beside a right line.
+s02-E3,"7/12 is less, because twelfths are smaller.",7/12<4/10,False,E,Uses part size and ignores the count.
+s02-E4,"They are equal, because both are more than 1/2.",7/10==3/4,False,I,A shared side of a benchmark is taken for equality.
+s02-E4,"7/10 = 7/40 and 3/4 = 3/40, so 7/10 > 3/4.",7/40|3/40,7/40|3/40,D,Only the denominators changed.
+s02-E4,"7/10 > 3/4, because 7 is more than 3.",7/10>3/4,False,C,Judges by the numerators.
+s02-E5,"14/10 > 7/4, because 14 is more than 7.",14/10>7/4,False,C,Judges by the numerators.
+s02-E5,"14/10 > 14/8, because tenths are larger than eighths.",14/10>14/8,False,E,The larger denominator is taken for the larger part.
+s02-E6,"Yes, because 2/3 is greater than 3/5.",2/3>3/5,True,F,The order of the numbers is taken to order marks on unknown wholes.
+s03-X26,11 × 1/11,11*1/11,1,G,
+s03-X26,an outline around all 11 parts,,,x,The whole is taken to be all the parts.
+s03-X27,9/54,9/54,1/6,B,
+s03-X27,9/9,9/9,1,G,
+s03-X27,6 × 1/9,6*1/9,2/3,x,The count and the size of a part are swapped.
+s03-X28,14/14,14/14,1,G,
+s03-X28,14/140,14/140,1/10,B,
+s03-X29,10/12,10/12,5/6,B,
+s03-X29,7/6,(2+5)/6,7/6,I,
+s03-X30,7/8,(4+3)/8,7/8,I,
+s03-X30,12/32,12/32,3/8,B,
+s03-X31,25/60,25/60,5/12,B,
+s03-X31,10/12,(5+5)/12,10/12,I,
+s03-X31,25 and 26,,,x,The count of twelfths is read as whole meters.
+s03-X32,4/8 + 5/8 and 5/8 + 4/8,5/8+4/8,9/8,D,Each equation is true. The groups are the same.
+s03-X32,4/4 + 5/4,4/4+5/4,9/4,A,
+s03-X33,3 3/6,3+3/6,7/2,C,
+s03-X33,3 9/12,3+9/12,15/4,A,
+s03-X34,4 1/8 inches,23/8+10/8,33/8,H,
+s03-X35,2 3/10,2+3/10,23/10,F,
+s03-X35,2 7/10,2+7/10,27/10,E,
+s03-X35,4 7/10,3+17/10,47/10,x,The two lengths are added. The unknown is not the cut.
+s03-X36,9 3/12,(6+11/12)+(2+4/12),37/4,H,
+s03-X36,55/24,55/24,55/24,A,
+s03-X37,3 3/5,3+3/5,18/5,F,
+s03-X37,3 2/5,3+2/5,17/5,E,
+s03-X38,2 4/6,2+4/6,8/3,E,Part (a).
+s03-X38,3 5/8,3+5/8,29/8,E,Part (b).
+s03-X38,2 2/6,2+2/6,7/3,F,Part (a).
+s03-X38,3 3/8,3+3/8,27/8,F,Part (b).
+s03-X38,7 in part (a),25/6+17/6,7,H,
+s03-X39,9/12 meter,14/12-5/12,9/12,x,The loss is taken away a second time.
+s03-X39,"No, the jugs are different sizes",,,x,The jugs are taken as the wholes.
+s03-X39,7/10 liter,(4+3)/(5+5),7/10,A,
+s03-X40,a mark that does not halve the space,,,K,
+s03-X40,1 3/4 inches,1+3/4,7/4,x,Read to the nearest fourth.
+s03-X41,10/16,(3+7)/(8+8),10/16,A,
+s03-X41,marks with uneven spaces,,,K,
+s03-X42,6 5/8,6+(2+3)/(4+4),53/8,A,
+s03-X44,8/12,8/12,2/3,B,
+s03-R1,70¢ and 2¢,1+25+25+10+5+4,70,x,The dollar is counted as one cent.
+s03-E1,5 7/12,31/12+20/12+16/12,67/12,H,
+s03-E2a,four dots,,,J,The repeated length gets one dot.
+s03-E2a,uneven eighths,,,K,
+s03-E2b,5 5/16,5+5/16,85/16,A,
+s03-E2c,1 3/8 inches,1+3/8,11/8,x,"Another pair of lengths, or a slip in renaming."
+s03-E3,17/20,17/20,17/20,A,
+s03-E4,10/12 + 9/12 and 9/12 + 10/12,9/12+10/12,19/12,D,
+s03-E5a,5 5/10,5+5/10,11/2,C,
+s03-E5b,4 7/12,4+7/12,55/12,E,
+s03-E5b,4 5/12,4+5/12,53/12,F,
+s03-E6,13 × 1/13,13*1/13,1,G,
+s03-E7,28/48,28/48,7/12,B,
+s03-E8,16/10,(7+9)/10,16/10,I,

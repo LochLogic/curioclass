@@ -10,7 +10,7 @@ exitlooks: 24;25;26;27;28;29;30;31;34
 ---
 # Roll and catch | Private record
 
-Use shown, shown with help or not yet seen for each observed part. Leave unseen parts blank. Copy for each group of five. Note the day, access, help and retry. Compare only with the child's own unscored first tries under comparable conditions.
+Use shown, shown with help or not yet seen for each observed part. Use shown with help for partial or prompted evidence and note which. Leave unseen parts blank. Copy for each group of five. Note the day, access, help and retry. Compare only with the child's own unscored first tries under comparable conditions.
 
 ## First tries and feedback
 
@@ -68,7 +68,7 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 
 **X24a** Set the ball on this spot.
 
-**X24b** Roll toward the strip.
+**X24b** From your spot, roll toward the strip.
 
 ## Day 25 calls
 
@@ -86,7 +86,7 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 
 ## Day 28 calls
 
-**X28** Roll within reach of your partner.
+**X28** From your spot, roll within reach of your partner.
 
 ## Day 29 calls
 
@@ -94,7 +94,7 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 
 ## Day 30 calls
 
-**X30a** Roll over the cross.
+**X30a** From your spot, roll the ball over the cross.
 
 **X30b** Catch your partner's toss.
 
@@ -110,7 +110,7 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 
 **E4d** Put the ball back.
 
-**X31a** Roll the ball to your seated partner.
+**X31a** From your spot, roll the ball to your seated partner.
 
 **X31b** Catch the ball after the bounce.
 
@@ -118,7 +118,7 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 
 Give the made-up scene first: Imagine a partner with a scarf across from you.
 
-**E1a** Roll to the floor target.
+**E1a** From your spot, roll to the floor target.
 
 **E2a** Catch my three tosses from your spot.
 
@@ -130,7 +130,7 @@ Give the made-up scene first: Imagine a partner with a scarf across from you.
 
 Give the made-up scene first: Imagine a partner with a scarf across from you.
 
-**E1b** Roll the ball to the circle on the floor.
+**E1b** From your spot, roll the ball to the circle on the floor.
 
 **E2b** From your spot, catch the three balls I toss.
 

@@ -8,38 +8,33 @@ teacher_note: Sealed until day 111. Curio Class renderings. Read originals from 
 ---
 # Evidence
 
-**S** Cherokee government predates its bilingual newspaper.
+**S** Worcester v. Georgia, 1832. Georgia's laws on Cherokee land.
 
 **T** Separate treaties cost nations land by 1810.
 
-**M** Mashpee Assembly, June 1833. Members chose officers replacing outsiders.
+**M** Mashpee Assembly, June 1833. Members chose their own town officers.
 
-**Routes** West ← Mississippi River ← Southeast, approximate phases
-
-Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Seminole through 1858
+**Routes** Forced west, about: Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Seminole through 1858
 
 **J** Jackson, 1830. Removal would enrich states.
 
-**R** Cherokee petitioners, 1836. Homes threatened, treaty unapproved by nation.
+**R** Cherokee petitioners, 1836. Homes taken. Nation never approved treaty.
 
-**C** Settlers sought land. Georgia challenged Cherokee authority.
+**C** Settlers wanted Cherokee land. Georgia extended laws there.
 
 **Milestones** NJ 1804 · RI 1784 · NY 1799 · NH 1783
 
 VT 1777 · CT 1784 · PA 1780 · MA 1783
 
-Freedom later, CT 1848, NY 1827. NJ bondage in 1860.
+**Later** CT ended slavery 1848, NY 1827. NJ people still enslaved 1860.
 
-**Map** 1850s schematic, north up. F free state, / slavery legal.
+**Map** 1850s. F free, / slavery legal.
 
-    F Iowa       F Illinois
-    / Arkansas   / Tennessee
-    / Louisiana  / Mississippi
+    F Illinois
+    / Arkansas   / Mississippi
 
-**Thomas Hunter** 1835 manifest. Noah Nelson, enslaved, Norfolk to New Orleans.
-
-**Roles** Tubman · Truth · Douglass
+**Thomas Hunter** Schooner, 1835 manifest. Noah Nelson, enslaved, Norfolk to New Orleans.
 
 **D** Douglass, 1845 antislavery narrative after escape. Facing white listeners burdened him before speech flowed.
 
-**Park** Invented. Residents contest park exclusion in court and broadcast their rally live.
+**Park** Invented. Residents contest park exclusion in court, broadcast rally live.

@@ -21,9 +21,9 @@ Prompt: Reading 9, phrasing: scored from your reading. Write nothing here.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
+Look for: Use the marked passages or matching individual records from the preceding ten days. Record the actual passage, date and support. Leave missing evidence pending.
 
-Samples: The Missing Line prose: phrases the description on the low step as a unit. Verse: carries meaning through Its ending waits for words. Earlier Williams profile: groups medicine and writing in the list. Earlier XXII: connects wheel and barrow across the line break. These features can be observed on accurate successive readings. | Reads word by word so the sentence or phrase loses its meaning.
+Example: The Missing Line prose: phrases the description on the low step as a unit. Verse: carries meaning through Its ending waits for words. Earlier Williams profile: groups medicine and writing in the list. Earlier XXII: connects wheel and barrow across the line break. These features can be observed on accurate successive readings.
 
 Wrong: Reads word by word so the sentence or phrase loses its meaning. (I).
 
@@ -35,9 +35,9 @@ Prompt: Reading 9, confirm: scored from your reading. Write nothing here.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
-Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation | Use The Missing Line first-person paragraph 1 and verse stanza 1 from day 8. Reuse matching individual prose or poetry observations from the preceding ten days if the record names the actual taught passage, date and support. Earlier examples include Williams profile paragraph 1 and XXII from day 4.
+Look for: Use the marked passages or matching individual records from the preceding ten days. Record the actual passage, date and support. Leave missing evidence pending.
 
-Samples: The Missing Line prose: checks unfinished against the letters and the missing ending, then rereads. Verse: checks beside against the letters and the position at the step, then rereads. Earlier Williams profile: checks careers against the letters and the named jobs. Earlier XXII: checks glazed against the letters and the rainwater, then rereads. | Keeps behind for beside without checking the letters or context.
+Example: The Missing Line prose: checks unfinished against the letters and the missing ending, then rereads. Verse: checks beside against the letters and the position at the step, then rereads. Earlier Williams profile: checks careers against the letters and the named jobs. Earlier XXII: checks glazed against the letters and the rainwater, then rereads.
 
 Wrong: Keeps behind for beside without checking the letters or context. (H).
 
@@ -51,9 +51,9 @@ Answer: states a purpose and explains actual passage meaning. Record actual word
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: I read to understand Ben's new ending. Mina waits while he hears footsteps. | Ben leaves without writing.
+Example: I read to understand Ben's new ending. He turns hallway sounds into an ending. I also read to see how Ben responds. He hears the refusal the second time.
 
-Wrong: Ben leaves without writing. (A).
+Wrong: Ben leaves without writing. (O).
 
 ## s01-A17-RF-phrasing
 
@@ -65,7 +65,7 @@ Answer: reads prose and poetry accurately with meaningful pace/expression on suc
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; pauses in the footsteps list and at periods preserve sense. | Observer: ignores phrase and sentence boundaries.
+Example: Observer: accurate successive readings; pauses in the footsteps list and at periods preserve sense.
 
 Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
@@ -79,7 +79,7 @@ Answer: checks letters and context to confirm or correct, then rereads. Record a
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: checks a quick shuffle against its letters and sentence, then rereads. | Says a quiet shuffle for a quick shuffle without checking.
+Example: Observer: checks a quick shuffle against its letters and sentence, then rereads.
 
 Wrong: Says a quiet shuffle for a quick shuffle without checking. (H).
 
@@ -87,13 +87,13 @@ Wrong: Says a quiet shuffle for a quick shuffle without checking. (H).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, purpose: scored from your reading. Write nothing here.
+Prompt: Reading 27, purpose: scored from your reading.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: I read to find his kinds of writing. The profile names poems, novels, essays and plays. | Williams always felt sure of his poems.
+Example: I read to find his kinds of writing. The profile names poems, novels, essays and plays.
 
 Wrong: Williams always felt sure of his poems. (A).
 
@@ -101,13 +101,13 @@ Wrong: Williams always felt sure of his poems. (A).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, phrasing: scored from your reading. Write nothing here.
+Prompt: Reading 27, phrasing: scored from your reading.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; phrasing continues across short lines and stops come at sentence endings. | Observer: ignores phrase and sentence boundaries.
+Example: Observer: accurate successive readings; phrasing continues across short lines and stops come at sentence endings.
 
 Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
@@ -115,12 +115,12 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, confirm: scored from your reading. Write nothing here.
+Prompt: Reading 27, confirm: scored from your reading.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: checks novels against all letters and the sentence, then rereads accurately. | Substitutes notes for novels without checking.
+Example: Observer: checks novels against all letters and the sentence, then rereads accurately.
 
 Wrong: Substitutes notes for novels without checking. (H).

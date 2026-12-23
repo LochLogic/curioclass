@@ -16,7 +16,7 @@ Credit fitting messages in any language or mode. Support English separately if t
 
 **s07-X67** A hand pins the moving end. Picture 67. Any stabilizing move works, including pressing both ends flat. Credit a directed drawing.
 
-**s07-X68** You got everyone a brush before painting. Picture 68. Identify a useful setup action in its moment. Showing the brushes ready at the places as painting starts works.
+**s07-X68** You got everyone a brush before painting. Picture 68. Identify a useful setup action in its moment. Showing the brushes ready at the places as painting starts works. “You set up” alone is not yet. Ask “What did Lee do?”
 
 **s07-X69** You matched the blocks to their picture at cleanup. Picture 69. Credit any useful action situated in the scene, including highlighting how Jo cleared the table. Allow a picture in the bubble.
 

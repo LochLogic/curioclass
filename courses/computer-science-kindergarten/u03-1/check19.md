@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Start the loose star in square three from the left. Shift to square two after the first run. Cover the empty box until then.
+teacher_note: Start the loose star in square three from the left. Shift to square two after the first run. Keep the empty box covered until the child has pointed, then uncover it for the drawing.
 ---
 # Long bridge
 

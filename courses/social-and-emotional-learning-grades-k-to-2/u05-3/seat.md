@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: A puppet wants to sit beside others listening to a story in the library. Mark the request first. Use the pictures for the clue.
+teacher_note: A puppet wants to sit here. Mark the request first. Use the pictures for the clue.
 ---
 # 6 · Library
 

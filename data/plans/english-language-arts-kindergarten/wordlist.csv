@@ -92,7 +92,7 @@ unit,word,text_id,week,when
 2,before,gk-u2-02,11,before
 2,after,gk-u2-02,11,before
 2,unpack,gk-u2-02,11,before
-2,refill,gk-u2-02,11,before
+2,replay,gk-u2-02,11,before
 2,retie,gk-u2-02,11,before
 2,room,gk-u2-02,11,before
 2,observer,gk-u2-02,11,before
@@ -125,7 +125,7 @@ unit,word,text_id,week,when
 2,duck,gk-u2-02,15,before
 2,window,gk-u2-02,11,before
 2,precut,gk-u2-02,11,before
-2,refilled,gk-u2-02,11,before
+2,unpacked,gk-u2-02,11,before
 2,plan,gk-u2-02,13,before
 2,detail,gk-u2-02,14,before
 2,question,gk-u2-02,14,before

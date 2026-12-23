@@ -8,7 +8,7 @@ teacher_note: Play or read the full opening in the Exit block. Collect the first
 ---
 # Listen for two supported points
 
-What two points does Touton support in this passage?
+What two points does Touton support in paragraph four? Give one supporting detail for each point.
 
 | Point | Detail that supports it |
 |---|---|

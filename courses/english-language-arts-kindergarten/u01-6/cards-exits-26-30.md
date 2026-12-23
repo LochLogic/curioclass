@@ -11,6 +11,8 @@ Each card is marked by every child and goes with a spoken question heard from th
 
 ## Day 26 card: Pip's pick
 
+**Say:** "A xylophone has bars."
+
 **Say, as Pip:** "My pick is the xylophone. I like how it chimes."
 
 **Picture:** Pip the puppet beside an empty label box with the words Pip's pick under it, read aloud.
