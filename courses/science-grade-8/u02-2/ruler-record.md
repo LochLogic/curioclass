@@ -1,5 +1,5 @@
 ---
-piece: master
+piece: blank
 course: science-grade-8
 unit: 2.2
 version: draft
