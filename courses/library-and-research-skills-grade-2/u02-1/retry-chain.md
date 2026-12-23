@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 2.1
 version: draft
 credit: Curio Class
-teacher_note: This is a child’s one fresh slip on day 12. Give only the assigned slip. Read the title, the maker and the sentence. Then cover only the sentence with a strip of paper.
+teacher_note: This is a child’s one fresh slip on day 12. Give only the assigned slip. Say, “A clasp is the part that holds a chain closed.” Read the title, the maker and the sentence. Then cover only the sentence with a strip of paper.
 ---
 # A page from a book
 

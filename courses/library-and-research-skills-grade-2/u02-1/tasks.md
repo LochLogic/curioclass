@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 2.1
 version: draft
 credit: Curio Class
-teacher_note: One for the room and one per table on day 12. Children match the mark on their returned work to a picture.
+teacher_note: One for the room and one per table on day 12. Children match the mark on their returned work to a picture. After the sort, fold each table’s copy so that only that table’s picture shows.
 ---
 # Four tables
 

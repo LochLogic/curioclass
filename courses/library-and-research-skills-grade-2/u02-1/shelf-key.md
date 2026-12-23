@@ -35,3 +35,18 @@ Keep this sheet with you. Children never see it.
 | Rock Colors | Cut face, page 2 | A gold center. Dots stand for gold in the picture. | Gold in the middle. |
 
 The answering page comes first in four books and second in four, so the page number is no clue. Each finished page also needs a credit with the title and the maker.
+
+## Read aloud on day 10
+
+Read each row in one voice while the books are shut. Do not say which page answers.
+
+| Book | Our reader asks | Page 2 | Page 3 |
+|---|---|---|---|
+| Leaf Prints | How many points show on the leaf’s edge? | Whole leaf | Edge |
+| Track in Stone | How many toe marks show? | Toe shapes | Size |
+| Shell Ridges | Where is the chip inside the shell? | Back | Inside |
+| Stone Layers | Which band is widest? | Side | Surface |
+| Pebble Shapes | What shape is the biggest pebble? | Colors | Outlines |
+| Fern Marks | Which way does the tip bend? | Tip | Stem |
+| Sand Lines | What shape do the lines make? | Grains | Lines |
+| Rock Colors | What color is the center? | Cut face | Outside |
