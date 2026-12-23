@@ -23,7 +23,7 @@ Name: ____________________________    Date: ______________
 
 | Where it is | |
 |---|---|
-| File name | <br>&nbsp; |
+| File name, with your name and the date | <br>&nbsp; |
 | A classmate can open it | ☐ yes &nbsp;&nbsp; ☐ not yet, because ______________________ |
 
 Any part still on paper is clipped to this ticket: ☐ yes &nbsp;&nbsp; ☐ nothing left
