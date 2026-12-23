@@ -19,7 +19,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br>&nbsp; |
 
-**Story card.** What line opens Sana’s next episode, showing who, when or where, and that she is ready?
+**Story card.** What line opens her next episode and shows who, a time or place, and that she is ready?
 
 Narrator: ____________________    Purpose: ____________________
 
