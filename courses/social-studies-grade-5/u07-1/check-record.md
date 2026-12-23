@@ -24,7 +24,7 @@ Q2b J setting ___ R setting ___ no excuse ___
 
 Q3 milestones with years. VT ___ PA ___ MA ___ NH ___ RI ___ CT ___ NY ___ NJ ___
 
-Delay NY ___ CT ___ NJ ___ regional change ___
+Delay NY ___ CT ___ NJ ___   Change in North ___ South and West ___
 
 Foreign ban ___ internal sale ___ family harm ___
 

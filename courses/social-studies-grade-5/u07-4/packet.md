@@ -8,11 +8,11 @@ teacher_note: Sealed until day 111. Curio Class renderings. Read originals from 
 ---
 # Evidence
 
-**S** Cherokee government predates its bilingual newspaper.
+**S** Cherokee government predates its bilingual newspaper. In 1832 the Supreme Court heard a case about Georgia's laws in Cherokee territory.
 
 **T** Separate treaties cost nations land by 1810.
 
-**M** Mashpee Assembly, June 1833. Members chose officers replacing outsiders.
+**M** Mashpee Assembly, June 1833. Members chose their own town officers.
 
 **Routes** West ← Mississippi River ← Southeast, approximate phases
 
@@ -22,13 +22,13 @@ Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Se
 
 **R** Cherokee petitioners, 1836. Homes threatened, treaty unapproved by nation.
 
-**C** Settlers sought land. Georgia challenged Cherokee authority.
+**C** Georgia extended its laws over Cherokee land. More settlers wanted that land.
 
 **Milestones** NJ 1804 · RI 1784 · NY 1799 · NH 1783
 
 VT 1777 · CT 1784 · PA 1780 · MA 1783
 
-Freedom later, CT 1848, NY 1827. NJ bondage in 1860.
+**Later** CT: slavery ended 1848. NJ: people still in bondage 1860. NY: slavery ended 1827.
 
 **Map** 1850s schematic, north up. F free state, / slavery legal.
 
@@ -36,7 +36,7 @@ Freedom later, CT 1848, NY 1827. NJ bondage in 1860.
     / Arkansas   / Tennessee
     / Louisiana  / Mississippi
 
-**Thomas Hunter** 1835 manifest. Noah Nelson, enslaved, Norfolk to New Orleans.
+**Thomas Hunter** Schooner, 1835 manifest. Noah Nelson, enslaved, Norfolk to New Orleans.
 
 **Roles** Tubman · Truth · Douglass
 
