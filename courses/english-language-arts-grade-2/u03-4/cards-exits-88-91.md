@@ -12,9 +12,9 @@ Read one prompt at a time. Announce invented cases. Keep each new card covered u
 
 ## Day 88
 
-- **s03-X88.** This exit is invented for practice. Give two cards. Card 1 (text): "A bean seed sleeps in a dry jar. When it gets wet, it swells. Then a tiny root pushes out." Card 2 (picture of a bean seed in damp soil; caption): "Water and warmth help a seed wake up." Read card 1 aloud twice and read the caption. Say: "Write one note, in a few words, that answers: What does a bean seed need to start growing?" Child slip: Write one short note on what a bean seed needs to start growing.
+- **s03-X88.** This exit is invented for practice. Give two cards. Card 1 (text): "A bean seed sleeps in a dry jar. When it gets wet, it swells. Then a tiny root pushes out." Card 2 (picture of a bean seed in damp soil; caption): "Water and warmth help a seed wake up." Read card 1 aloud twice and read the caption. Say: "Write one note, in a few words, that answers: What does a bean seed need to start growing?" Child slip: Write one short note, in a few words, on what a bean seed needs to start growing.
 - **s03-X88b.** Same cards. Say: "Say where you found your note."
-- **s03-X88F.** Say "sack." Read "Fill the sack with sand." Repeat "sack." Write the word you hear. Child slip: Fill the ____ with sand.
+- **s03-X88F.** Say "sack." Read "Fill the sack with sand." Repeat "sack." Write the word you hear. Child slip: Write the missing word. Fill the ____ with sand.
 
 Collect the independent note in the first box. Each child says its tag and signals the matching card number.
 Use a fresh slip per child for the word. Keep it hidden until dictation.
