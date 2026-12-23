@@ -565,10 +565,10 @@ s08-X148,5208c23b58c43354,89ad67a4c1ead51e,math-kindergarten-u08-20261213-1,2026
 s08-X149,2aa2d32373c3332f,8b27723fd0e73044,math-kindergarten-u08-20261213-1,2026-12-13,courses/math-kindergarten/u08-3/exit-149.md=be3b0c44298fc1c14.9944a5a2051cd46c
 s08-X150,06548224e28a7c8f,43f6f5a5c4472b87,math-kindergarten-u08-20261213-1,2026-12-13,courses/math-kindergarten/u08-3/exit-150.md=be3b0c44298fc1c14.bb48a4563ab758bf
 s08-X151,276468bd40d6a190,1453a3718b322ed7,math-kindergarten-u08-20261213-1,2026-12-13,courses/math-kindergarten/u08-3/d151.md=be3b0c44298fc1c14.6f88a1fbb21cd2c4; courses/math-kindergarten/u08-3/exit-151.md=be3b0c44298fc1c14.018e8648ae6174e7
-sC-E152-A,2796cdb960a83010,79cadd3b28dd88b8,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
-sC-E152-C,2796cdb960a83010,1d320b58fd6e47bb,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E152-A,2796cdb960a83010,70d6bb15759f0e12,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E152-C,2796cdb960a83010,3361e8368a2134b0,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
 sC-E152-D,945757843ca88827,925ef553631b186b,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
-sC-E152-L,2796cdb960a83010,6f654b7ba9b5acfe,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E152-L,2796cdb960a83010,8219964bd56b44b2,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
 sC-E152-N01,1a0d5cef5885804b,1d94cafe0d5fb9cd,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
 sC-E152-N02,1a0d5cef5885804b,9423a2ec4235b5d4,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
 sC-E152-N03,1a0d5cef5885804b,84d556c9b8f12692,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
@@ -590,12 +590,17 @@ sC-E152-N18,1a0d5cef5885804b,6b72ecf36ff3a908,math-kindergarten-uc-20261222-1,20
 sC-E152-N19,1a0d5cef5885804b,ef1c052100e2293b,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
 sC-E152-N20,1a0d5cef5885804b,f7f73b5812d9b839,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
 sC-E152-N21,1a0d5cef5885804b,05e60bb713ca1b14,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
-sC-E152-O,cbc0b6ce0576066f,99d6945092e3f44b,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
-sC-E152-S,2796cdb960a83010,8360f66f8b033f5f,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
-sC-E152-T,80b7fb09e7c07f73,4f0dc2afbd45807a,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E152-O,cbc0b6ce0576066f,f66c0ff535fa6a37,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E152-S,2796cdb960a83010,4c72daafb8096622,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E152-T,80b7fb09e7c07f73,a090830c6680e4c5,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d152.md=be3b0c44298fc1c14.0bc209f39cbe6a82
+sC-E153-A,8e840a71c9db4041,3a4f0fbf4d84d27a,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.707bdcc087ba9536
 sC-E153-B,8b028406d5ab559a,ddc508819d617795,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.5e81e119e54fa667
+sC-E153-C,5f8fd7fb8d373e0e,40a6ad43018c3cab,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.707bdcc087ba9536
+sC-E153-F,9a54879cc6af5651,3aa2da333792d340,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.707bdcc087ba9536
+sC-E153-L,cc5c106b696527b4,99b267bb09db0174,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.707bdcc087ba9536
 sC-E153-P,fdb24638a58454ba,220174363436dcba,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.5e81e119e54fa667
 sC-E153-Q,110a9ecbea6226b3,ca75af1d267d0ef8,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.5e81e119e54fa667
+sC-E153-W,d0c4559dc8d11d1a,47a1b98a24cb55de,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d153.md=be3b0c44298fc1c14.707bdcc087ba9536
 sC-E84-1,970ac5e4c2c610c2,aa0a85cac5b06cbc,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/cards-84-86.md=be3b0c44298fc1c14.ade72c73fc159ecc; courses/math-kindergarten/u04-5/d084.md=be3b0c44298fc1c14.c820e8597565c59f
 sC-E84-10,0ffb737f8a4908fc,62c6dbe6ab4464ba,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/cards-84-86.md=b26bd8c9306ee6598.ade72c73fc159ecc; courses/math-kindergarten/u04-5/d084.md=be3b0c44298fc1c14.c820e8597565c59f
 sC-E84-2,176ea95e2c5d8b62,15d36f1faba73f8b,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/cards-84-86.md=bbf0cf855196faf26.ade72c73fc159ecc; courses/math-kindergarten/u04-5/d084.md=be3b0c44298fc1c14.c820e8597565c59f
@@ -627,14 +632,27 @@ sC-E85-L6,b10029912106463c,5bd787ce99800ffa,math-kindergarten-uc-20261222-1,2026
 sC-E85-L7,d5c87850cf83a9ca,b4257d2b46e3a683,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d085.md=be3b0c44298fc1c14.507822bc3340f440
 sC-E85-L8,6d70efe0d3e334b6,8c72f9f00477ee6e,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d085.md=be3b0c44298fc1c14.507822bc3340f440
 sC-E85-L9,226c4caf3463505c,c2babfa8a4544a79,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d085.md=be3b0c44298fc1c14.507822bc3340f440
+sC-X154-1,de33a5e2f37e25dd,a29cc809dd4a6900,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d154-ticket-a.md=be3b0c44298fc1c14.68ad87ba8e000b08
+sC-X154-2,6bc6624908721576,24ca1bc0f6192327,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d154-ticket-b.md=be3b0c44298fc1c14.cf92daf48f200221
+sC-X154-3,9eed0aad64b0fb29,c988c7e07aab8f9d,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d154-ticket-c.md=be3b0c44298fc1c14.948016bf18d9f0e4
+sC-X154-4,188db96cf110b534,628f42a7e13149a0,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d154-ticket-d.md=be3b0c44298fc1c14.016ddbd44c0aea43
+sC-X154-5,b415d672996b86ac,357bcee56ad440d4,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d154-ticket-e.md=be3b0c44298fc1c14.6b89ad4e4c28b216
+sC-X155-1,6213948727feba99,c116cb74fc9f9486,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d155-ticket-a.md=be3b0c44298fc1c14.0cf50f85dc915650
+sC-X155-2,a32d5d49793c4245,75c4e14e73264a80,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d155-ticket-b.md=be3b0c44298fc1c14.502ebc2fca083745
+sC-X155-4,d60f9a6b1aa1dc29,16558952f67504b2,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d155-ticket-d.md=be3b0c44298fc1c14.358ea8d1eb7794db
+sC-X155-5,22c95b9aef2a49aa,e17767fad86320b3,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d155-ticket-e.md=be3b0c44298fc1c14.9dbe9497d2537d0b
+sC-X155-6,94665c7b7f26677e,4e6dcf328a191189,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d155-ticket-f.md=be3b0c44298fc1c14.c728cb5f7518c343
+sC-X155-7,a11912949cf49a35,2b9ab8b6333518ab,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d155-ticket-g.md=be3b0c44298fc1c14.51cc47367455aa2c
 sC-X155-8,d89ee038b2965958,509ccdcd420c2e41,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d155.md=be3b0c44298fc1c14.fa4a8ca8277dc50e
+sC-X156,5daf18a7706ae0ed,f07e0bebb6a4bbe7,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d156.md=be3b0c44298fc1c14.b8a4c8c9c67977fa
 sC-X157,7d62c04a2a2bf6f1,d1c80a4e1e6d4f75,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d157.md=be3b0c44298fc1c14.889d07a5b63565a3
 sC-X158,43ef4404ddd8815a,e38bf548299939e6,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d158-ticket.md=be3b0c44298fc1c14.19ae8d5577a7e8d6; courses/math-kindergarten/u08-3/d158.md=be3b0c44298fc1c14.0ea38391e06c5270
-sC-X159,0d91a988aa15cfa4,d577129e60eb34f3,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d159-ticket.md=be3b0c44298fc1c14.d5b5d877c67d9853; courses/math-kindergarten/u08-3/d159.md=be3b0c44298fc1c14.25d68c6ef9e33f18
+sC-X159,0d91a988aa15cfa4,cd291be1e8c8ceb9,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u08-3/d159-ticket.md=be3b0c44298fc1c14.777642e45231d8f8
 sC-X160,380a013aebd80509,bfc8666e84687c97,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u08-3/d160-ticket.md=be3b0c44298fc1c14.4eed6b3a4f8788fe; courses/math-kindergarten/u08-3/d160.md=be3b0c44298fc1c14.63d94580afca1b28
+sC-X86-compare,098d52739dd24994,4513040bc529870b,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u04-5/exit-86.md=bdfe2a89046c9d800.c2b95ad48457415e
 sC-X86-count,965b87ee2bf669ff,44ffdec0eb593bff,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d086.md=be3b0c44298fc1c14.10d33a1eabba0eed; courses/math-kindergarten/u04-5/exit-86.md=bbb68ec6f624d4ff7.5bd0fd530b63d599
 sC-X86-fewer,16fc3e4d7b982617,13e4ec5a53c99c60,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d086.md=be3b0c44298fc1c14.10d33a1eabba0eed; courses/math-kindergarten/u04-5/exit-86.md=b096d62c8e90113b4.3515cdc558c60670
 sC-X86-move,8ff470d8e92fefa8,b95dfc967caa1747,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d086.md=be3b0c44298fc1c14.10d33a1eabba0eed; courses/math-kindergarten/u04-5/exit-86.md=bd7893e386eeb9214.7c9be69c32bd5840
 sC-X86-next,30e5c38241cab135,cfe6c0b5813f680c,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d086.md=be3b0c44298fc1c14.10d33a1eabba0eed; courses/math-kindergarten/u04-5/exit-86.md=b35a18a1fadfaf01a.44191496a1966ccb
 sC-X86-stop,cd791ebb16570bfa,f78c9308ee96f372,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d086.md=be3b0c44298fc1c14.10d33a1eabba0eed; courses/math-kindergarten/u04-5/exit-86.md=b584c061e2f4b3198.d2d25f6d9bbd670a
-sC-X86-symbol,c8f06fbc73ba3b74,f9683e98dd2c4e07,math-kindergarten-uc-20261222-1,2026-12-22,courses/math-kindergarten/u04-5/d086.md=be3b0c44298fc1c14.10d33a1eabba0eed; courses/math-kindergarten/u04-5/exit-86.md=bc5dbc761c980499e.001db9693b61f532
+sC-X86-symbol,c8f06fbc73ba3b74,5cf7d8d9a9987951,math-kindergarten-uc-20261222-2,2026-12-22,courses/math-kindergarten/u04-5/exit-86.md=bc5dbc761c980499e.001db9693b61f532

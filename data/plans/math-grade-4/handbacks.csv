@@ -99,3 +99,30 @@ from_day,to_day,what,where,minutes,error,note
 74,76,s05-X74,Groups,2,,Returned inside the day 75 packet.
 75,76,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E2d s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,On your own,9,,Short answers are marked first. One reason or label with a note is rewritten.
 76,77,s05-X76 s05-R1,Warm-up,4,,
+56,57,sC-E56a sC-E56b sC-E56c sC-E56d sC-E56e sC-E56f sC-E56g sC-E56h sC-E56i sC-E56j sC-E56k sC-E56l sC-E56m sC-E56n sC-E56o sC-E56p,Groups,8,,The packet comes back with one box name at the top.
+57,58,sC-X57,Warm-up,1,,Students read the note as they sit down. Nothing is repaired.
+77,78,s06-X77,Warm-up,2,,
+78,79,s06-X78,Warm-up,2,,
+79,80,s06-X79,Warm-up,2,,
+80,81,s06-X80,Warm-up,2,,
+81,82,s06-X81,Warm-up,2,,
+82,83,s06-X82,Warm-up,2,,
+83,84,s06-X83,Warm-up,2,,
+84,85,s06-X84,Warm-up,2,,
+85,86,s06-X85,Warm-up,2,,
+86,87,s06-X86,Warm-up,2,,
+87,88,s06-X87,Warm-up,2,,
+88,89,s06-X88,Warm-up,2,,
+89,90,s06-X89,Warm-up,2,,
+90,91,s06-X90,Warm-up,2,,
+91,92,s06-X91,Warm-up,2,,
+92,93,s06-X92,Warm-up,2,,
+84,85,s06-P1,Warm-up,5,,Returned with a note; the student improves it in a different color.
+86,87,s06-P2,Warm-up,5,,Returned with a note; the student improves it in a different color.
+88,89,s06-P4,Warm-up,5,,Returned with a note; the student improves it in a different color.
+89,90,s06-P3 s06-P6,Warm-up,5,,Returned with a note; the student improves it in a different color.
+90,91,s06-P5,Warm-up,5,,Returned with a note; the student improves it in a different color.
+91,92,s06-P7,Warm-up,5,,Returned with a note; the student improves it in a different color.
+92,93,s06-P1 s06-P2 s06-P3 s06-P4 s06-P5 s06-P6 s06-P7,On your own,10,,The record is put in order in a folder and collected; it is scored that night.
+93,95,s06-X93,Groups,2,,Returned inside the day 94 packet.
+94,95,s06-E1a s06-E1b s06-E2a s06-E2b s06-E2c s06-E2d s06-E3a s06-E3b s06-E3c,On your own,9,,"Short answers are marked first. One sentence, tape or reason with a note is rewritten."
