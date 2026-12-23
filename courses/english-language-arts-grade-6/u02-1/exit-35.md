@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**L.6.4b.** How do *inscribed* and *phonetic* help show what readers learned and what they did not?
+**L.6.4b.** What do *inscribed* and *phonetic* mean here, and how do they help show what readers learned and what they did not?
 
 | Your answer |
 |---|

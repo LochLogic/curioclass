@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 (2) Three visitors used its stated opening time yesterday.
 (3) Its useful wording deserves a place by the gate.
 
-**RI.6.1.** What does the writer want? Cite the sentence that says so.
+**RI.6.1.** What does the writer want? Cite the sentence that says so outright.
 
 | Your answer |
 |---|

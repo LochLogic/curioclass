@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**RI.6.4.** How do *record* and *tablet* help explain it?
+**RI.6.4.** What do *record* and *tablet* mean here, and how do they help explain that idea?
 
 | Your answer |
 |---|
