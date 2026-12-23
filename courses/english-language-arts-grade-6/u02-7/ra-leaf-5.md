@@ -30,4 +30,4 @@ ______________________________________________________________________
 
 **16.** Which backing was counted, and which is only a reason? In the last column write **C** for counted, or **R** for a reason only.
 
-**17.** Your dated writing is already in your folder. There is nothing new to write here. **18.** Your word-part answer from day 35 is already in your folder. There is nothing new to write here.
+**17.** Your dated writing is already in your folder. There is nothing new to write here.

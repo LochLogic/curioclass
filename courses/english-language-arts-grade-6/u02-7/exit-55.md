@@ -28,6 +28,6 @@ Name: ____________________________    Date: ______________
 
 **W.6.4.** Why does that change help council readers?
 
-| Say what they know now, or what they can decide. |
+| Think about the reader’s note. Say what they know now, or what they can decide. |
 |---|
 | <br><br><br><br>&nbsp; |

@@ -14,12 +14,12 @@ Give 2 when every look-for is there, 1 when some are, and 0 when none is or the 
 |---|
 | **1.** Is a whole idea about the rule, not a topic; covers more than one paragraph. **Like this:** A rule has to stay both safe and within reach, even while something is being repaired. Accept another whole idea that covers more than one paragraph. |
 | **2.** Gives two details with their paragraphs; says how each one shows the idea. **Like this:** A temporary copy with the same wording hung by the gate during the repair (1). Comparing it with the signed version caught a missing word (2). Accept other details, such as leaving the temporary notice up (3). |
-| **3.** Covers the record or signed rule and the checking of copies; keeps opinion out; is two sentences. **Like this:** While its noticeboard is repaired, Vale hangs a checked copy of the park rule by the gate. The clerk checks the repaired board before the copy comes down. |
+| **3.** Covers at least two of these: the kept rule, the checking, the copies people read; keeps opinion out; is two sentences. **Like this:** While its noticeboard is repaired, Vale hangs a checked copy of the park rule by the gate. The clerk checks the repaired board before the copy comes down. |
 
 | **Second leaf** |
 |---|
-| **4.** Explains the first word as it is used in the article; explains the second; explains the third. **Like this:** *archive*, a collection of kept records; *window*, something that let people see the rule while the board was away; *timid*, lacking courage, said as blame. |
-| **5.** All three labels are right. **Like this:** *archive*, technical; *window*, figurative; *timid*, connotative. |
+| **4.** Explains the first word as it is used in the article; explains the second; explains the third. **Like this:** *archive*, a collection of kept records; *window*, something that let people see the rule while the board was away; *timid*, lacking courage, said as blame. “Lacking courage” is enough, because question 5 scores the attitude. |
+| **5.** The first label is right; the second is right; the third is right. **Like this:** *archive*, technical; *window*, figurative; *timid*, connotative. |
 
 | **Third leaf** |
 |---|

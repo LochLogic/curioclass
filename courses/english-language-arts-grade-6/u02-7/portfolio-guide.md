@@ -26,4 +26,4 @@ Give 2 when every look-for is there, 1 when some are, and 0 when none is.
 
 Row 1 is the whole of W.6.1. It gets no score of its own. Read rows 3 to 7 together and ask whether they add up to one recommendation.
 
-A true fact that does not help its reason earns 1 in row 4. Law 122 shows that the text of the king values a record. It does not show how people were treated. In row 10, a voice that never broke earns the same 2 as a break that was mended. Count a loose ending only in row 7 and a slip of voice only in row 6. If a paper is missing because of an absence, note that and do not guess.
+A true fact that does not help its reason earns 1 in row 4. Law 122 shows that the text of the king values a record. It does not show how people were treated. In row 10, a voice that never broke earns the same 2 as a break that was mended. In row 8, do not count a loose ending or a slip of voice. Those belong to rows 7, 6 and 10. If a paper is missing because of an absence, note that and do not guess.

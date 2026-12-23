@@ -14,12 +14,12 @@ Give 2 when every look-for is there, 1 when some are, and 0 when none is or the 
 |---|
 | **1.** Is a whole idea about the rule, not a topic; covers more than one paragraph. **Like this:** Keeping a rule current takes a record of its changes and a check of the copies people read. Accept another whole idea that covers more than one paragraph. |
 | **2.** Gives two details with their paragraphs; says how each one shows the idea. **Like this:** The register keeps each version with its date, so readers can tell what changed (1). Checking found the old time still up at the east entrance (2). Accept other details, such as the kept old version (3). |
-| **3.** Covers the record or signed rule and the checking of copies; keeps opinion out; is two sentences. **Like this:** Fen records each version of a rule with its date. Helpers change the displayed notices, and a check finds one with the old time. |
+| **3.** Covers at least two of these: the kept rule, the checking, the copies people read; keeps opinion out; is two sentences. **Like this:** Fen records each version of a rule with its date. Helpers change the displayed notices, and a check finds one with the old time. |
 
 | **Second leaf** |
 |---|
-| **4.** Explains the first word as it is used in the article; explains the second; explains the third. **Like this:** *register*, the official record of the rules; *thread*, the line of steps from the first proposal to the approved rule, which a reader can follow; *meddlesome*, getting in the way where you are not wanted, said as blame. |
-| **5.** All three labels are right. **Like this:** *register*, technical; *thread*, figurative; *meddlesome*, connotative. |
+| **4.** Explains the first word as it is used in the article; explains the second; explains the third. **Like this:** *register*, the official record of the rules; *thread*, the line of steps from the first proposal to the approved rule, which a reader can follow; *meddlesome*, getting in the way where you are not wanted, said as blame. “Interfering” is enough, because question 5 scores the attitude. |
+| **5.** The first label is right; the second is right; the third is right. **Like this:** *register*, technical; *thread*, figurative; *meddlesome*, connotative. |
 
 | **Third leaf** |
 |---|
