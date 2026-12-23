@@ -72,6 +72,8 @@ __________________________________________________
 
 ## Saved work
 
+**The teacher marks these. Write nothing here.**
+
 Reading 34, purpose: scored from your reading. Write nothing here.
 
 Reading 34, phrasing: scored from your reading. Write nothing here.

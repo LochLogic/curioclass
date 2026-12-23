@@ -5,7 +5,7 @@ author: "Charles Dickens"
 year: 1842
 kind: "informational"
 form: "firsthand travel account, excerpts"
-word_count: 235
+word_count: 242
 use: "Cold reading for the year-end check, day 157; source for the explanation on day 158 and its revision on day 160"
 days: "157, 158, 160"
 first_day: 157
@@ -15,7 +15,7 @@ rights_checked: "2026-12-22"
 
 ## Reading notes
 
-Keep this out of every lesson, home page and practice before day 157. The four parts are exact excerpts from chapters 9 and 10 of American Notes, in the order of the book. Ellipses mark cuts inside a part. The single quotation marks belong to the book. The scenes with spitting, drink and undressing in the same chapter are left out. The writer is an English visitor and a paying passenger. His pleasure in the trip is his own judgment. He does not describe the people who dug the canal or the Native Nations whose homelands it crossed.
+Keep this out of every lesson, home page and practice before day 157. The four parts are exact excerpts from chapters 9 and 10 of American Notes, in the order of the book. Ellipses mark cuts inside a part. The British spelling travelling and the single quotation marks belong to the book. The scenes with spitting, drink and undressing in the same chapter are left out. The writer is an English visitor and a paying passenger. His pleasure in the trip is his own judgment. He does not describe the people who dug the canal or the Native Nations whose homelands it crossed.
 
 Word count includes everything inside the reading markers, headings and word help included. No numerical reading-level result is claimed. Sensitivity and expert text reads are pending.
 
@@ -40,9 +40,9 @@ It was somewhat embarrassing at first, too, to have to duck nimbly every five mi
 
 **Part 4. Looking back**
 
-... there was much .... which I heartily enjoyed at the time .... the gliding on at night, so noiselessly .... the shining out of the bright stars undisturbed by noise of wheels or steam .... all these were pure delights.
+... there was much in this mode of travelling which I heartily enjoyed at the time .... the gliding on at night, so noiselessly .... the shining out of the bright stars undisturbed by noise of wheels or steam .... all these were pure delights.
 
-**Word help.** *helm*: the place where a boat is steered. *tiers*: rows, one above another. *descried*: saw. *microscopic*: very tiny.
+**Word help.** *helm*: the place where a boat is steered. *tiers*: rows, one above another. *descried*: saw. *microscopic*: very tiny. *mode*: way.
 <!-- reading-text:end -->
 
 ## Sources

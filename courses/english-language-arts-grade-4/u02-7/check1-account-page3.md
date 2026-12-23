@@ -47,7 +47,7 @@ ___________________________________________________________
 
 ## 16
 
-How do the ideas in Note D fit together? Show it with one event from the note.
+How do the ideas in Note D fit together? Use two events to show it.
 
 ___________________________________________________________
 

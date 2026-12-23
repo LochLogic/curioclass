@@ -47,4 +47,4 @@ I put a small star beside my arrow.
 
 ## Loose notes
 
-My poem: The Quiet Arrow. A pencil points instead of a voice. Ben points back to the islands. Leila reads about muddy boots. Ben has words in his head but stays quiet.
+Pretend you wrote this poem: The Quiet Arrow. A pencil points instead of a voice. Ben points back to the islands. Leila reads about muddy boots. Ben has words in his head but stays quiet.
