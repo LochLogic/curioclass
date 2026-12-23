@@ -31,7 +31,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Day 36
 
-**s03-X36** Any question about who gained, paid, worked or lost at the market. For example: Did the potters keep what they earned? Who took a share of the sales? (G)
+**s03-X36** Any question that the report does not answer and a source could, such as who gained, paid, worked or lost at the market. For example: Did the potters keep what they earned? Who took a share of the sales? (G)
 
 **s03-X36b** The market did not help everyone alike, because the king took one pot in ten from the people who made or sold them. The answer goes against the claim and uses the detail about the pots. (G, P)
 
@@ -41,11 +41,11 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P36-3** One true detail from the chosen source, and yes, no or partly. For example: Source 1 says that Musa had to borrow from merchants. It answers my question. (G)
 
-**s03-P36-4** Either side can be right. The paragraph has four parts: a claim; a detail with its source named; a counterclaim that a careful reader could hold; and an answer that gives a reason. Help can rest on his welcome in Cairo, his ties with other lands, or the new interest in Mali. Hurt can rest on the spent gold, the loan, or the Mande keepers who blame him.
+**s03-P36-4** Either side can be right. The paragraph has four parts: a claim; a detail with its source named; a counterclaim that a careful reader could hold; and an answer that gives a reason. Help can rest on his welcome in Cairo, his ties with other lands, the new interest in Mali, or the houses for pilgrims in oral tradition. Hurt can rest on the special payments, the spent gold, the loan, or the Mande keepers who blame him.
 
 ## Sheets
 
-**Two historians, three old writers.** Line 1 is U. Line 2 is S. Line 3 is blank, since it is Niane's own judgment. Line 4 is S for the 60,000 and the 500, and U for the 100 loads. Lines 5 and 6 are U. Neither account uses Ibn Khaldun's numbers, so K is never needed. If you have time: the two writers heard from different people, and each person counted or remembered in a different way.
+**Two historians, three old writers.** Line 1 is U. Line 2 is S, because only al-Sa'di gives those numbers on this sheet. Niane himself took them from another Arabic text, translated in 1913. Line 3 is blank, since it is Niane's own judgment. Line 4 is S for the 60,000 and the 500, and U for the 100 loads. Lines 5 and 6 are U. No line on the sheet uses Ibn Khaldun's numbers, so K is never needed. If you have time: the two writers heard from different people, and each person counted or remembered in a different way.
 
 **Musa's gold: three more sources.** The fair counterclaims are b and d. The others give no reason. If you have time: no, or probably not. Al-Umari heard about it from an official in Cairo. Ibn Battuta tells it with the tomb in Timbuktu and does not say who told him, so nobody can be sure.
 

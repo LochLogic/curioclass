@@ -31,7 +31,7 @@ Write your question before you turn over. Then choose a source.
 
 **Fair counterclaim.** Al-Sa'di says that he killed and shamed scholars.
 
-**Answer.** That was a great harm, and it should be told. Still, his army took Timbuktu and Jenne, and Songhai grew rich.
+**Answer.** That was a great harm, and it should be told. Still, my claim is about strength, not about whether he was good. His army took Timbuktu and Jenne.
 
 **Fair or not fair?** The claim is, "Trade made Timbuktu a city of books." Write F or N beside each counterclaim.
 
@@ -54,8 +54,8 @@ In Timbuktu there was a tomb of Siraj al-Din, a rich merchant from Egypt. Musa h
 
 **Source 3. Keepers of Mande oral tradition**
 
-The Mande peoples live in West Africa today. Some of them keep their history by telling it aloud. Niane reports that these keepers rarely speak of Musa. Some of them blame him for wasting the kingdom's treasure. This is Niane's short report. It is not the keepers' own words.
+The Mande peoples live in West Africa today. Some of them, such as the jeliw, also called griots, keep their history by telling it aloud. Niane reports that these keepers rarely speak of Musa. Some of them blame him for wasting the kingdom's treasure and for leaving the ways of his ancestors. Niane also reports an oral tradition that Musa bought land and houses in Cairo and Mecca for pilgrims from his part of Africa. This is Niane's short report. It is not the keepers' own words.
 
-**One more line from Niane.** After the journey, Egypt, North Africa, Portugal and the trading cities of Italy took more and more interest in Mali.
+**Two more lines from Niane.** Before the journey, Musa followed custom and collected special payments from every province and trading town. After it, Egypt, North Africa, Portugal and the trading cities of Italy took more and more interest in Mali.
 
 *Summaries by Curio Class from the French translations of al-Umari, 1927, and Ibn Battuta, 1858, and from General History of Africa, volume IV, UNESCO, 1984.*

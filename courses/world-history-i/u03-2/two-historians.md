@@ -13,9 +13,9 @@ Your sheet for days 35 and 36.
 
 ## Side 1. Two modern accounts
 
-Mansa Musa ruled Mali. In 1324 he stopped in Cairo, in Egypt, on his pilgrimage to Mecca. Both accounts below were written more than 600 years later.
+Mansa Musa ruled Mali. In 1324 he stopped in Cairo, in Egypt, on his pilgrimage to Mecca. This journey, the hajj, is a duty of Islam for those who are able. Both accounts below were written more than 600 years later.
 
-**Account A.** D. T. Niane, a West African historian, 1984
+**Account A.** D. T. Niane, a historian from Guinea, in West Africa, 1984
 
 **1** ____ In Cairo, Musa gave away so much gold that its price stayed low for a long time.
 
@@ -31,7 +31,7 @@ Mansa Musa ruled Mali. In 1324 he stopped in Cairo, in Egypt, on his pilgrimage 
 
 **6** ____ Musa gave so many gifts that gold lost value in Cairo. The price did not recover for twelve years.
 
-**Which old writer stands behind each line?** Write **U** for al-Umari, **K** for Ibn Khaldun or **S** for al-Sa'di. A line may have two letters. Leave a line blank if it is the historian's own judgment.
+**Which old writer gives what each line says?** Write **U** for al-Umari, **K** for Ibn Khaldun or **S** for al-Sa'di. A line may have two letters. Leave a line blank if it is the historian's own judgment.
 
 **Words**
 
@@ -50,7 +50,7 @@ All three wrote in Arabic.
 |---|---|---|---|
 | **Who and when** | He worked for the sultan of Egypt. He wrote his book in the 1340s. | He was a historian. He was still writing in the 1390s. | He was a scholar of Timbuktu. He wrote in the 1600s. |
 | **Who told him** | People in Cairo who had met Musa: an official, merchants and a guide. | A man he trusted, who had traveled with Musa on the way home. An interpreter for Mali's people in Cairo. | He does not say who gave him the numbers. |
-| **What he wrote** | Musa set out with 100 loads of gold. The sultan stood up to greet him. He gave gold to every court official. | He brought 80 loads of gold dust. Twelve thousand young enslaved women carried his goods. | He had 60,000 men with him. When he rode, 500 enslaved people went before him, each with a golden rod. |
+| **What he wrote** | Musa set out with 100 loads of gold. At first Musa would not visit the sultan. He said that he had come for the pilgrimage and nothing else. The sultan stood up to greet him. He gave gold to every court official. | He brought 80 loads of gold dust. Twelve thousand young enslaved women carried his goods. | He calls Musa a pious and just king. Musa had 60,000 men with him. When he rode, 500 enslaved people went before him, each with a golden rod. |
 
 **Al-Umari on the price of gold.** Before Musa came, a small weight of gold was worth 25 silver coins or more. Then the price fell to 22 or less. He wrote, "It has been so for twelve years."
 
