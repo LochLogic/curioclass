@@ -11,7 +11,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Questions
 
-**s07-W97** Look for a judgment about how much was shared, one detail from each card, a fair answer to another view and one limit. For example: They shared a lot, but not everything. Genesis tells of a covenant with Abraham and his family. Paul says that people who belong to Christ are Abraham’s family too. The Qur’an calls Abraham an upright man who gave himself to God. In Mark, Jesus teaches people to give God what is God’s, so all of them honor one God. Someone might say that one shared name makes them the same. But Paul ties the family to Christ, and the Qur’an does not. These cards cannot show how every person lived. A judgment for mostly shared, mostly different or both is right when details support it. (K T)
+**s07-W97** Look for a judgment about how much was shared, one detail from each card, a fair answer to another view and one limit. For example: They shared a lot, but not everything. Genesis tells of a covenant with Abraham and his family. Paul says that people who belong to Christ are Abraham’s family too. The Qur’an calls Abraham an upright man who gave himself to God. In Mark, Jesus teaches people to give God what is God’s, so each card speaks of God. Someone might say that one shared name makes them the same. But Paul ties the family to Christ, and the Qur’an does not. These cards cannot show how every person lived. A judgment for mostly shared, mostly different or both is right when details support it. (K T)
 
 **s07-X97** In John, Thomas calls Jesus God. In the Qur’an, he is a messenger, not God. Both honor him. Name the community or the scripture for each view. Accept Christians and Muslims. Accept other true links, such as both calling him important or sent by God. Copying the two lines without telling the difference earns half. (K T)
 
@@ -37,7 +37,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E4-1** There is one God. (AF)
 
-**s07-E4-2** Both. The same law binds everyone. Accept that each person answers for what they say. Both without a reason earns half. (D W)
+**s07-E4-2** Both. The same law binds everyone. Accept that each person answers for what they say. Score two parts, both and the reason. (D W)
 
 **s07-E4-3** A lie could hurt someone who matters. Accept fairness, respect or being made in God’s image. (D)
 
@@ -53,17 +53,17 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E6-1** Jewish people. Accept his Jewish disciples. (F)
 
-**s07-E6-2** More people who were not Jewish joined. Groups had different beliefs and practices. Score each reason. Accept different beliefs and different practices as two reasons. (AA)
+**s07-E6-2** More people who were not Jewish joined. Groups had different beliefs and practices. Score each reason. Accept different beliefs and different practices as two reasons. Card P’s words copied alone earn no credit. (AA)
 
-**s07-E6-3** People like Paul traveled, taught and sent letters. Accept travel, letters or trade routes and roads. (AE)
+**s07-E6-3** People like Paul traveled, taught and sent letters. Accept travel, letters or trade routes and roads. Card P’s words copied alone earn no credit. (AE)
 
 **s07-E6-4** Some punished or killed them. It was not the same everywhere or all the time. Score two parts, the punishment and the change by place or time. Accept for the second part any true limit, such as an emperor who told officials not to look for Christians. (Q)
 
-**s07-E7-1** He lived in Galilee under Roman rule. He taught people to love their neighbors. Accept Judaea, Jewish community or Rome ruled. Accept love God, or give to God what is God’s. (F)
+**s07-E7-1** He lived in Galilee under Roman rule. He taught people to love their neighbors. Score each sentence. Accept Judaea, Jewish community or Rome ruled. Accept love God, or give to God what is God’s. (F)
 
 **s07-E7-2** Rome’s. (O)
 
-**s07-E7-3** He is the messiah, and salvation comes through him. Accept that he rose from death as extra. Both words must have a sensible meaning. (AC)
+**s07-E7-3** He is the messiah, and salvation comes through him. Accept that he rose from death as extra. Both words must have a sensible meaning. Score each word. (AC)
 
 **s07-E7-4** a is N, b is X, c is O, d is X. Score each one. (G P)
 
@@ -71,9 +71,9 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E8-2** North. (V)
 
-**s07-E9-1** Judaism and Islam both teach one God. Deuteronomy says that the Lord is one, and the Qur’an says “the One.” Accept Christianity with one God, or a history link supported by a detail. Copying two lines without telling what is shared earns half. (K U)
+**s07-E9-1** Judaism and Islam both teach one God. Deuteronomy says that the Lord is one, and the Qur’an says “the One.” Accept Christianity with one God, or a history link supported by a detail. Score two parts, the shared point and the card detail. Two copied lines with no shared point earn only the detail. (K U)
 
-**s07-E9-2** Christians believe that Jesus is the Word who is God. Muslims do not. The Qur’an says that God has no child. Accept that Jewish people do not share the belief about Jesus, or that the scriptures are different. Copying two lines without telling the difference earns half. (K T)
+**s07-E9-2** Christians believe that Jesus is the Word who is God. Muslims do not. The Qur’an says that God has no child. Accept that Jewish people do not share the belief about Jesus, or that the scriptures are different. Score two parts, the difference and the card detail. Two copied lines with no difference earn only the detail. (K T)
 
 **s07-E10-1** The bar runs from about 570 to 632 CE. Accept ends within about 30 years. (R)
 
@@ -111,9 +111,11 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Palace witness.** D, tell the truth. The same law binds a prince, and the neighbor has worth. AF, the Israelites’ law taught one God. W, the king had to keep the law, and people believed that it came from God.
 
-**Rebuilding record.** C, Persia conquered Babylon, and King Cyrus let people go home and build. Either the return or the permission earns credit with Persia or Cyrus named. E, law, prayer and shared life went on. N, many Jewish people still lived in Galilee.
+**Rebuilding record.** C, Persia conquered Babylon, and King Cyrus let people go home and build. Either the return or the permission earns credit with Persia or Cyrus named. For the order, Babylon destroys the temple, it is built again, then Rome destroys it. E, law, prayer and shared life went on. N, many Jewish people still lived in Galilee.
 
-**An index to fix.** P, Paul wrote it. Z, Exodus is in the Hebrew Bible and the Old Testament. G, Christians keep Genesis in the Old Testament. AC, salvation is a belief, being saved from sin through Jesus. O, a Roman governor gave the order. Accept any true reason.
+**An index to fix.** P, Paul wrote it. Z, Exodus is in the Hebrew Bible and the Old Testament. G, Christians keep Genesis in the Old Testament. AC, salvation is a belief, being saved from sin through Jesus. Accept any true reason.
+
+**Museum label.** O, Rome’s. A Roman governor gave the order. Accept any true reason, such as that Rome ruled there.
 
 **Two teachings.** K, both ask people to care for others. One is a farm rule and one is a general rule. T, for example, “Leviticus tells farmers what to leave, and Matthew tells everyone how to act.”
 

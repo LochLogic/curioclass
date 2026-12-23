@@ -17,6 +17,8 @@ These cases are made up, but the events in the record are real.
 
 **C.** What happened at the question mark? Tell who made it possible.
 
+**C.** Put these in order: the temple is built again, Babylon destroys it, Rome destroys it.
+
 **E.** Long after the second temple fell, a teacher opens a school for Jewish law. Someone says, “There is nothing left to teach.” What would you answer?
 
 **N.** A letter from 200 CE comes from a Jewish teacher in Galilee. Someone says, “It must be fake. They had all gone.” What would you answer?

@@ -57,7 +57,7 @@ a. ______ b. ______ c. ______ d. ______
 
 **Qur’an 112.** Scripture of Muslims. “He is Allah, the One! Allah, the eternally Besought of all! He begetteth not nor was begotten. And there is none comparable unto Him.” “Allah” is the Arabic word for God. **Besought** means asked for help. **Begetteth not** means has no child.
 
-*Bible: Updated World English Bible, 66-book edition, public domain. Qur’an: English by Marmaduke Pickthall, 1930, public domain.*
+*Bible: Updated World English Bible, 66-book edition, public domain. Qur’an, part of the verse: English by Marmaduke Pickthall, 1930, public domain.*
 
 **10.1** On the timeline, draw a bar for Muhammad’s life. **10.2** Mark the hijra on the timeline with an H.
 
