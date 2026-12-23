@@ -48,7 +48,7 @@ Hear fifteen privately on day 39 and the other fifteen on day 40 using the saved
 
 **John Vachon. Nebraska. October 1938. The going to school photograph.**
 
-<p style="font-size:8pt;margin:0">Photograph: Library of Congress, Prints and Photographs Division, Farm Security Administration / Office of War Information Collection, fsa.8a03638. Film border trimmed by Curio Class.</p>
+<p style="font-size:8pt;margin:0">Photograph: Library of Congress, Prints and Photographs Division, Farm Security Administration / Office of War Information Collection, fsa.8a03638. No known restrictions. Film border trimmed by Curio Class.</p>
 
 **Today, an example**
 
