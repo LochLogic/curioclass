@@ -14,7 +14,7 @@ Give 2 when every look-for is there, 1 when some are, and 0 when none is. If a p
 
 | On the list | Look for | Not yet |
 |---|---|---|
-| **1** (W.6.7) | The first question and the final one can both be seen, with a reason for the change or for keeping it; three or more agency pages feed the answer | No page gives a date, so the writer guesses one (error D). |
+| **1** (W.6.7) | The first question and the final one can both be seen, with a reason for the change or for keeping it; three or more agency pages feed the answer | The question still asks for a date that no page gives, and the writer guesses one (error D). |
 | **2** (W.6.8) | Who made each page and why, for every source, the gadget ad too; a page in print and a page on a screen | The ad sounds certain, so it is the strongest source (error C). |
 | **3** (W.6.8) | Exact words sit in quotation marks; own words are truly new; both have credits; the source list lets a reader find each page | One swapped word (error E), no credit (error R), or a title alone (error S). |
 | **4** (W.6.2a) | The opening names the topic; facts are grouped by kind or by cause and effect; headings and a chart help a reader follow | A pile of true facts (error F). |

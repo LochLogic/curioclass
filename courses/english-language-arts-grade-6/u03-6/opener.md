@@ -22,7 +22,7 @@ Every student gets one return note on day 85, with a cue from the folder and a c
 | Slip | The cue | What went wrong |
 |---|---|---|
 | **1** | Whose words? | One word swapped (error E), no credit (error R) or a title alone (error S) |
-| **2** | Which page? | A seller trusted (error C), a date guessed (error D) or a story used as proof (error M) |
+| **2** | Which page? | A seller trusted (error C), a question kept that no page can answer (error D) or a story used as proof (error M) |
 | **3** | What does it show? | A pile of facts (error F), or a topic repeated (error G) |
 | **4** | Does the link fit? | A link that doesn't match the two ideas (error H) |
 | **5** | Is it a report? | A sales line or a chatty one (error J) |
