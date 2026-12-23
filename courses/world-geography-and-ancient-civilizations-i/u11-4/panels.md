@@ -13,15 +13,15 @@ Name ______________________________
 
 ## Page 1
 
-**1.1** [[s11-E1-1]] Two numbers are extra.
+**1.1** Look at Map A. Write the number of each place. Two numbers are extra.
 
 South America ____  Atlantic Ocean ____  Pacific Ocean ____
 
 Isthmus of Panama ____  Andes ____  Cape Horn ____  Amazon River ____
 
-**1.2** [[s11-E1-2]] ______________________________
+**1.2** Look at the key of Map A. Which ocean is closest to the longest row of high mountains? ______________________________
 
-**1.3** [[s11-E1-3]] ______________________________
+**1.3** A line on a map is 4 centimeters long. One centimeter stands for 250 kilometers. How many kilometers long is the real distance? ______________________________
 
 **Map A.** Key: ▲ high mountains. Blue line: river.
 
@@ -31,15 +31,15 @@ Isthmus of Panama ____  Andes ____  Cape Horn ____  Amazon River ____
 
 ## Page 2
 
-**2.1** [[s11-E2-1]] Some numbers are extra.
+**2.1** Look at Map B. Write the number of each country. Some numbers are extra.
 
 Argentina ____  Bolivia ____  Brazil ____  Chile ____
 
 Colombia ____  Ecuador ____  Peru ____  Venezuela ____
 
-**2.2** [[s11-E2-2]] ______________________________
+**2.2** Find French Guiana on Map B. Write its number, and tell which country governs it. ______________________________
 
-**2.3** [[s11-E2-3]]
+**2.3** Write capital or other city beside each name. Use Map B.
 
 Lima ______________ Brasília ______________ São Paulo ______________
 

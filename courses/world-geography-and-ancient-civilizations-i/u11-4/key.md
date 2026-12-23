@@ -23,7 +23,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-E2-3** Lima, capital. Brasília, capital. São Paulo, other city. Three words. (B)
 
-**s11-E2-4** Lima is at about 12° S, 77° W, on Peru’s west coast. One mark. It needs both parts. Accept “by the Pacific Ocean.” S and W are needed. (Q)
+**s11-E2-4** Lima is at about 12° S, 77° W, on Peru’s west coast. One mark. It needs both parts. Accept “by the ocean.” S and W are needed. (Q)
 
 **s11-E3-1** The valley is much higher. Accept altitude, or 1,800 meters above sea level compared with 150. (S)
 
@@ -60,6 +60,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 **s11-E6-6** The parts follow an order, a reason joins at least two of them, and one number is used and credited. (H)
 
 **s11-E6-7** The report gives another view with a reply, one strength and one weakness of the evidence. The strength and the weakness must be new. The two sources that agree and the limit from row 5 do not count again. Accept a strength such as an object made at that time. Accept a weakness such as another missing voice, one source for a big claim, or dates that do not agree. (O)
+
+**s11-P156-1** What was the sisters’ work like at night? Accept any question about the sisters, their work or the people they helped. (G)
 
 **s11-X156** I changed my answer about the forest, because the card says that 6 more were cleared. Accept a specific change, or a reason for keeping the answer, with a detail from a card, a map or a source.
 

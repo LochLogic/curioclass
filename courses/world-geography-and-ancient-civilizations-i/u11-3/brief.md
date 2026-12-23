@@ -19,12 +19,12 @@ Choose one: Maya, Moche or Nazca. Write 250 to 350 words on lined paper. On day 
 
 | Row | What a finished report does | Ready? |
 |---|---|---|
-| 1 | [[s11-E6-1]] | |
-| 2 | [[s11-E6-2]] | |
-| 3 | [[s11-E6-3]] | |
-| 4 | [[s11-E6-4]] | |
-| 5 | [[s11-E6-5]] | |
-| 6 | [[s11-E6-6]] | |
-| 7 | [[s11-E6-7]] | |
+| 1 | Show where and when your society lived. Use a map and a time line. | |
+| 2 | Tell about towns or cities, farming, public beliefs and things that people made. Use evidence for each one. | |
+| 3 | Credit at least three sources. Write about living people in their own dated source. | |
+| 4 | Show how questions about two sources led you to one more source. | |
+| 5 | Tell where two sources agree and what they cannot show. | |
+| 6 | Put your explanation in order. Use reasons, details and at least one number. | |
+| 7 | Answer someone who disagrees. Then tell one strength and one weakness of your explanation. Do not use your row 5 ideas again. | |
 
 Your teacher ticks or circles a row in class. When you change a circled row, underline your new words.
