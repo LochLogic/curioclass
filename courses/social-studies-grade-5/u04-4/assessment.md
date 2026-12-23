@@ -45,7 +45,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q2c.** Describe Valley Forge's winter and its effect.
+**Q2c.** Describe Valley Forge's winter and how soldiers improved there.
 
 ________________________________________________
 
@@ -69,7 +69,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q5a2.** Explain one weakness and its effect on the plan.
+**Q5a2.** Explain one weakness of the league and its effect.
 
 ________________________________________________
 

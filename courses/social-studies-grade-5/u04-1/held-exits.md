@@ -27,7 +27,7 @@ ________________________________________________________________
 Name: __________________
 
 <!-- item: s04-X45a -->
-Congress, July 1776: The king controlled judges' jobs and pay. Explain the grievance's argument for separation and protection under law.
+Congress, July 1776: The king controlled judges' jobs and pay. How could this hurt people's protection in court? Why did Congress say it was a reason to separate? What does the rule of law require of a king?
 
 ________________________________________________________________
 

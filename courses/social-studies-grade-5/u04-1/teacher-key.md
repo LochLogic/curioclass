@@ -57,8 +57,8 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 45
 
-- **X45a** asks: Congress, July 1776: The king controlled judges' jobs and pay. Explain the grievance's argument for separation and protection under law.
-  - Answer: Congress accuses the king of threatening independent judgment. It argues that repeated abuses justify separation and legal restraints on rulers.
+- **X45a** asks: Congress, July 1776: The king controlled judges' jobs and pay. How could this hurt people's protection in court? Why did Congress say it was a reason to separate? What does the rule of law require of a king?
+  - Answer: If the king controls judges' jobs and pay, judges may do what he wants, so courts may not protect people fairly. Congress said repeated wrongs like this were a reason to separate. Under the rule of law, a king must follow the law too.
   - Wrong: Any royal command is lawful. (error J, Obedience is mistaken for legal restraints)
 - **X45b** asks: Connect that argument to equality, natural rights, and consent.
   - Answer: People have equal human standing and inherent rights. Government should protect those rights through agreement of the governed. A king who controls judges can take away those rights without that agreement. Independence alone does not prove equal protection.
@@ -272,7 +272,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Trenton: surprise American victory over Hessian troops, reviving prospects in 1776. Saratoga: British surrender in 1777 encouraged the 1778 French alliance.
   - Wrong: Trenton encouraged the formal French alliance instead of Saratoga. (error Y, Reverses consequences)
   - Wrong: French help began only after Saratoga. (error K, Earlier supplies preceded alliance)
-- **Q2c** asks: Describe Valley Forge's winter and its effect.
+- **Q2c** asks: Describe Valley Forge's winter and how soldiers improved there.
   - Answer: The 1777 to 1778 winter camp had shortages and illness. Training helped the army act together more effectively and keep going. Accept either way of naming the training effect.
   - Wrong: Valley Forge was a battle won by cold weather. (error C, Confuses camp with battle)
 - **Q2d** asks: Describe Yorktown's siege and its result.
@@ -296,7 +296,7 @@ The optional public-rule alternative does not establish the omitted historical c
 - **Q5a1** asks: Give one shared purpose you learned for the states' league. Use R to show what they kept.
   - Answer: States wanted to cooperate, for example to defend one another, while keeping most of their own power.
   - Wrong: No government existed before the Constitution. (error F, The Articles established national government)
-- **Q5a2** asks: Explain one weakness and its effect on the plan.
+- **Q5a2** asks: Explain one weakness of the league and its effect.
   - Answer: Congress depended on state contributions rather than taxing residents directly, making shared obligations unreliable. Alternatively unanimous amendments let one state block needed changes; not every ordinary decision required unanimity.
   - Wrong: Congress could levy national taxes on residents. (error T, Misstates power)
   - Wrong: Every ordinary decision required unanimous approval. (error O, Confuses amendment with ordinary votes)
