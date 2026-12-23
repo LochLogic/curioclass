@@ -26,16 +26,16 @@ Record the earlier typing, actual online collaboration and saved publication as 
 
 ## Marking the day 80 folder
 
-Each folder takes about three and a half minutes, or 105 for thirty. Most earlier marks are already on the record, so nothing is copied. The work is spread over days 80 to 92, and the marks go back on day 93. On days 77 to 79 the feedback look sets the first marks.
+Each folder takes about six minutes, or three hours for thirty. Most earlier marks are already on the record, so nothing is copied. The work is spread over days 80 to 92, and the marks go back on day 93. On days 77 to 79 the feedback look sets the first marks.
 
 | Step | When | What to do | Time for thirty |
 |---|---|---|---|
-| 1 | Day 80, in class | Mark I from the dated pieces. Look down the record and tab any piece with a blank, a newer correction, or marks that differ. | 40 seconds each, 20 minutes |
+| 1 | Day 80, in class | Look down the record for a blank, a newer correction, or marks that differ. Put a tab on the record sheet and name the piece, since the folders are in use. Mark I last, from the short and long pieces children lay out in the final five minutes. | 30 seconds a record and 10 for I, 20 minutes |
 | 2 | Day 80, after class | Judge the starred day 78 and day 79 reading answers again. | 30 seconds each, 15 minutes |
 | 3 | After class on day 80, ten folders, and day 87, twenty | Look only at the parts of the story and the exchange or save that changed on day 80. Judge those parts of D to H, R and A again. | 30 seconds each, 15 minutes |
-| 4 | Day 87, after class | Judge the tabbed pieces with the closing key. | about 20 seconds each, 10 minutes |
-| 5 | Day 89, fourteen folders in class and sixteen after | Read the source note, its back and the research. Judge B and C. The same look settles A78D and A78E1 to A78E3. | 45 seconds each, 23 minutes |
-| 6 | Day 89 after class, fourteen folders, and day 92 in class, sixteen | Look through the essay for S and Y. | 45 seconds each, 23 minutes |
+| 4 | After class on day 87, five folders, day 90, eight, and day 91, seventeen | Judge the tabbed pieces with the closing key, about two pieces a folder. | two minutes each, 60 minutes |
+| 5 | Day 89, six folders in class and sixteen after, and day 90 after class, eight | Read the source note, its back and the research. Judge B and C. The same look settles A78D and A78E1 to A78E3. | 90 seconds each, 45 minutes |
+| 6 | Day 92, sixteen folders in class and fourteen after | Look through the essay for S and Y. | 45 seconds each, 23 minutes |
 
 **Marks from days 77 to 79.** In the feedback look on those evenings, write A77A to A77F, A80R and every day 78 and day 79 mark on the record. Put only cues on the work. If the child corrects an answer, judge it again and date the new mark. If not, the first mark stands. Step 2 covers A78A to A78C2 and A79B to A79D3, which children hand in apart from the folder. If a story has no change, step 3 takes only a glance.
 
