@@ -20,7 +20,7 @@ Mara wrote: “The fence ribbon hung still at breakfast. At noon it pulled strai
 |---|
 | <br><br><br><br>&nbsp; |
 
-**2. W.6.9a.** How far do those two details support her prediction as scientific evidence?
+**2. W.6.9a.** What do those two details show, and how far do they support her prediction as scientific evidence? Say why.
 
 | Your answer |
 |---|

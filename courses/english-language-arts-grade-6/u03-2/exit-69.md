@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 3.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Give out in the last minute of Find my source, for names. Keep the passage out of sight until then. A student who was away on day 69 looks at the three notes on Side 1 of the day 69 page for a minute with an adult, and then takes this at the start of day 70. The day 70 leaves repeat some of its words, so they wait until it is in.
+teacher_note: Give out in the last minute of Find my source, for names. Keep the passage out of sight until then. A student who was away on day 69 looks at the three notes on Side 1 of the day 69 page for a minute with an adult, and then takes this at the start of day 70. The day 70 page shows a finished entry and the day 70 leaves repeat some of this passage, so both wait until it is in.
 ---
 # Day 69 exit ticket
 
