@@ -79,7 +79,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-E6-3** Many scholars studied there. Accept its mosques and schools, copying books, its place near the Niger River, or trade in salt. Gold or books for sale, copied from the card, earns no credit. (R)
 
-**s09-E6-4** Card M shows that one port sold a little ivory. Accept any fix that says only that some ivory was traded, at one port, in East Africa or in Africa. Accept that the card does not prove this, or that ivory was only one good or only a little. A fix that still calls ivory the main trade earns no credit, even if it names one place or one time. Changing “proves” to a word like “shows” and leaving the rest the same earns no credit. (T S)
+**s09-E6-4** Card M shows that one port sold a little ivory. A right fix claims no more than the card shows. Accept a sentence that keeps to some ivory, a little ivory or ivory as one good, at one port, in East Africa or in Africa. Accept a sentence that says the card does not prove the claim. Give no credit if the new sentence still claims that ivory was the main trade or that it was traded everywhere in Africa. Changing “proves” to a word like “shows” and leaving the rest the same earns no credit. (T S)
 
 **s09-E6-5** No. They were forced. Accept that the people were not free to say no or that the traders got the money. A bare no earns the first of two marks. (AA J)
 
