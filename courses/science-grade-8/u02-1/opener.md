@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-On day 27 students hear about a truck whose music shook a window. They watch rice jump near a quiet speaker, and draw a first model. On day 28 they build a question board with three columns, Source, Gap and Receiver, and add energy to the model. On day 29 they try a rubber band, a ruler and a spoon, and plan a fair comparison. On day 30 they carry it out and look for patterns. On day 31 they plot model records of a motion that is too small to see, and give it a name: vibration.
+On day 27 students hear about a truck whose music shook a window. They watch rice jump near a quiet speaker, and draw a first model. On day 28 they build a question board with three columns, Source, Gap and Receiver, and add energy to the model. On day 29 they try a rubber band, a ruler and a spoon, and plan a fair comparison. On day 30 every table tests three makers, keeps the rest the same, and looks for patterns. On day 31 they plot model records of a motion that is too small to see, and give it a name: vibration.
 
 ## What to know before you teach
 
@@ -21,7 +21,7 @@ Students will have ideas about what is in the gap. Do not settle them in this se
 
 A ruler that hangs well over a table edge shakes about 5 to 30 times a second. A shorter one that buzzes shakes faster still. That is too fast to count, so nobody counts.
 
-The word amplitude waits for day 33, and pitch waits for day 35. If a student uses either word, say, "Good. We will come to that," and go on.
+On day 28, students use wavelength and amplitude for water waves, which is review. For sound, amplitude waits for day 33, and pitch waits for day 35. If a student uses either word for a sound, say, "Good. We will come to that," and go on.
 
 ## Errors to watch
 
