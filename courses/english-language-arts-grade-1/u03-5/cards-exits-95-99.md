@@ -45,7 +45,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 Accept equivalent evidence from the named part. Keep each mark separate. For a spelling, check the sounds in order and then the conventional spelling.
 
 - s03-X95av2 The heron's long beak.
-- s03-X95bv2 It is long, or it catches the fish when the heron strikes fast.
+- s03-X95bv2 Any one detail of the part, such as: it is long; the heron stands still in shallow water; it catches the fish when the heron strikes fast.
 - s03-X95-F Read "Jake can make it." Then dictate **make** alone.
 
 - s03-X96av2 The duck's beak.

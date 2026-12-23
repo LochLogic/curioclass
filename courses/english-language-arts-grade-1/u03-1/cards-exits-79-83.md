@@ -49,7 +49,7 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X79-F Read "We had a picnic." Then dictate **picnic** alone.
 
 - s03-X80av2 The label beak.
-- s03-X80bv2 The duck dips its beak in the mud; the beak strains the mud and water out and keeps bits of food.
+- s03-X80bv2 The duck dips its beak in the mud; the beak strains the mud and water out and keeps bits of food, which the duck eats.
 - s03-X80-F Read "Put it in the basket." Then dictate **basket** alone.
 
 - s03-X81av2 Page 2, the heading Long Beaks for Fish.

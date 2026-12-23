@@ -43,7 +43,7 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X108-F Read "Luke has a flute." Then dictate **flute** alone.
 
 - s03-X109av2 The label wing on the foot.
-- s03-X109bv2 Webbed foot, or feet.
+- s03-X109bv2 Webbed foot, foot or feet.
 - s03-X109-F Read "Pete baked cakes." Then dictate **baked** alone.
 
 - s03-X110a The woodcock.

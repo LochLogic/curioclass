@@ -41,5 +41,5 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X113-F Read "Dave rides a safer bike." Then dictate **safer** alone.
 
 - s03-X114av2 The contents line Wings Push the Air, page 2.
-- s03-X114bv2 The words push the air (this helps lift the bird up).
+- s03-X114bv2 The words push the air, or helps lift the bird up.
 - s03-X114-F Read "Mike rides the bike." Then dictate **rides** alone.

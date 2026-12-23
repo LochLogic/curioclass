@@ -43,7 +43,7 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X100-F Read "Mike rides a bike." Then dictate **bike** alone.
 
 - s03-X101a The toucan's beak.
-- s03-X101b A toucan's beak helps it get food.
+- s03-X101b A toucan's beak helps it get food. Or: it helps it reach fruit.
 - s03-X101-F Read "Dave hid a dime." Then dictate **dime** alone.
 
 - s03-X102a The beak holding small fish.

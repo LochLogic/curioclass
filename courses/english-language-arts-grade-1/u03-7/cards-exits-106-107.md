@@ -31,9 +31,9 @@ The swallow card is the fresh card for the retry only: it is read once before th
 Accept equivalent evidence from the named part. Keep each mark separate. For a spelling, check the sounds in order and then the conventional spelling.
 
 - s03-X106a The beak holding a fish.
-- s03-X106b Points to the label H1 and the sentence.
+- s03-X106b Points to the label H1 and the sentence The edges help it grip fish.
 - s03-X106-F Read "Duke ate a pancake." Then dictate **pancake** alone.
 
 - s03-X107av2 The heron standing still in the water.
-- s03-X107bv2 It stands very still, it waits for a fish, or it strikes with its beak.
+- s03-X107bv2 It stands very still, it waits for a fish, it strikes with its beak, or it catches the fish.
 - s03-X107-F Read "Pete hums tunes." Then dictate **tunes** alone.

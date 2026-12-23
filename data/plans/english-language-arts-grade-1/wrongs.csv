@@ -559,7 +559,7 @@ s04-A79,says only sun for sunset,,,V,decoding stopped after the first part
 s04-A80,I like blue.,,,B,a liking with no position or reason
 s04-A81,Birds are nice.,,,X,praise in place of facts
 s04-A82,names the Observatory as the whole topic,,,Y,a detail named as the main topic
-s04-A83,a note with no page named,,,W,a research fact with no named page
+s04-A83,a page with no note of the child's own,,,,no contribution to the shared question
 s04-A84,an unlabeled invented fact,,,W,a fact with no named source page
 s04-A85,a detail the account does not give (the boxes were put up in a park),,,AB,an event or detail the account does not give
 s04-X141a,the lid alone,,,Y,one detail taken for the whole topic
