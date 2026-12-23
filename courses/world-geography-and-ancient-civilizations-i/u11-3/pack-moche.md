@@ -17,7 +17,7 @@ credit: ours
 
 **Source 2. A museum guide.** Moche society lasted from about 200 to 750 CE. It had several groups with their own leaders. People built large canal systems to water fields in the coastal desert. They also built huge pyramids of mud brick.
 
-*University of Missouri museum, guide to Moche art, 2021.*
+*University of Missouri museum, guide to Moche art. Posted 2021.*
 
 <div style="page-break-before:always"></div>
 
