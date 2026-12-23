@@ -645,7 +645,6 @@ s05-P101-E2,Nothing else happens. It is a small patch.,,,,Stops at the cleared p
 s05-X101,(a) Fish ate the insects. (b) Plant the hillside again.,,,C,Drops the physical change.
 s05-X101,(a) The soil fills their spaces. (b) Make the stream better.,,,I,A goal with no action.
 s05-P108-1,Help the orangutans more.,,,I,A goal with nothing that can be measured.
-s05-P108-2,5 °C for each gram.,,,,"Divides 10 by 2, one number from each test. No unit 5 letter."
 s05-P108-3,"C 0.7, D 0.4, E 1, F 2.",,,,Divides the area by the count. No unit 5 letter.
 s05-P108-4,"Lowest 6, highest 40.",,,,Reads the raw counts. No unit 5 letter.
 s05-P108-5,"25, 20 and 30.",,,,Copies the counts. No unit 5 letter.
@@ -655,7 +654,6 @@ s05-P108-8,Nothing. The table proves it is the fruit.,,,E,"Two things that go to
 s05-X108,(a) A's rabbits must be smaller to fit.,,,A,Body size in place of the area.
 s05-X108,"(b) B has more land, so its rabbits will keep increasing.",,,B,Land read as growth without end.
 s05-X108,"(b) Meadow B, because 150 is more.",,,,Compares the raw counts. No unit 5 letter.
-s05-P109-1,"Valley 2, because 9 is more than 8.",,,,Compares the raw counts. No unit 5 letter.
 s05-P109-2,They were exactly the same.,,,,Takes the model for the real thing. No unit 5 letter.
 s05-P109-3,The number of clips.,,,,Names the one thing that is changed. No unit 5 letter.
 s05-P109-4,"12 clips: 6 starters alive, 0 young, 6 in all, 0 clips left.",,,,"Shares two clips to everyone first, which breaks the feeding rule. No unit 5 letter."
@@ -728,9 +726,6 @@ s05-P104-4,Farmer: needs to stop farming.,,,L,"A judgment, not a need in the acc
 s05-P104-5,They all need more oil palm.,,,K,Puts the crop in place of a need.
 s05-P104-6,Yes. Farmers who grow oil palm are bad.,,,L,A judgment read as evidence.
 s05-P104-7,Does the worker own the land?,,,,The account already answers it.
-s05-X104,(a),,,K,Lets one output decide.
-s05-X104,(b),,,B,Reads one resource as growth without limit.
-s05-X104,(d),,,L,A choice that the account does not make.
 s05-P105-1,1,,,K,Lets one output decide.
 s05-P105-1,3,,,L,A choice that the account does not make.
 s05-P105-2,Nothing did. The leaves just disappeared.,,,,Unit 4 work on decomposers. No unit 5 letter.
@@ -761,4 +756,8 @@ s05-P107-6,(1) criterion (2) constraint (3) criterion,,,I,Accepts a goal with no
 s05-P107-7,"Nobody. It is good for nature, so it is good for everyone.",,,L,Puts a value in place of an effect on people.
 s05-X107,(a) Make it good for butterflies. (b) The budget.,,,I,No number or measure.
 s05-X107,(a) At least two games a week. (b) Butterflies matter more than sport.,,,L,A value in place of a limit.
-s05-P109-1,"West Valley, because it has more land.",,,,Compares only the areas. No unit 5 letter.
+s05-P109-1,"West Valley, because 12 is more than 10.",,,,Compares the raw counts. No unit 5 letter.
+s05-X104,A,,,K,Lets one output decide.
+s05-X104,B,,,B,Reads one resource as growth without limit.
+s05-X104,D,,,L,A choice that the account does not make.
+s05-P108-2,4 °C for each gram.,,,,"Divides 12 by 3, one number from each test. No unit 5 letter."
