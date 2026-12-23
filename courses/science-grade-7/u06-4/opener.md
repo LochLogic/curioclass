@@ -39,7 +39,7 @@ Error F says that a fuel or an ore is under every place. Error G says that coal 
 
 ## Supplies and safety
 
-These are paper days. They use printed pages, ten calculators, response boards, ten cups with 26 counters each, the poster, the question board and one sticky note. Counters stay on the desks. Some families work with coal, oil or gas. Talk about rock, time and carbon, and never ask what a family burns, buys or eats.
+These are paper days. They use printed pages, ten calculators, response boards, ten cups with 27 counters each, the poster, the question board and one sticky note. Counters stay on the desks. Some families work with coal, oil or gas. Talk about rock, time and carbon, and never ask what a family burns, buys or eats.
 
 Day 148 takes about 95 minutes to mark before day 149.
 
