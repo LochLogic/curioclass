@@ -27,9 +27,9 @@ The final reader is never the writer.
 **Restart here (written 2026-12-23, 02:13 MST).** The night run stopped on purpose near the end of the weekly pool. The
 pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:
 
-1. Look at the open pull requests and at main's last gate and deploy. The night's last content train
-   is `lead/final-train`, and this records pull request is the very last; if either is still open, its gate failed: read
-   the "New failures" step first. Main's own gate now reuses the pull request's run (`scripts/gate_reuse.py`, PR #1895),
+1. Look at the open pull requests and at main's last gate and deploy. The night's last content
+   train (PR #1896) and the records (PR #1897) landed at 02:55; one small records pull request followed.
+   Main's own gate now reuses the pull request's run (`scripts/gate_reuse.py`, PR #1895),
    so main is ready in about 6 minutes.
 2. Read "Restart here" at the top of each `S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`, run `git status` in
    each worktree, and reread anything half-written before building on it.
@@ -40,7 +40,7 @@ eight never read are the old grade 4 math pilot (`math-4`, seven) and ELA 6 unit
 unit 3 and ELA 11 unit 1 are part-written; math grade 2 unit 1 changed and is held. The course check days have 3 unread
 questions left (library kindergarten and grade 1). Landed and signed: World Geography I units 1 to 11, library grade 2,
 theater 1 to 15, visual arts 1 to 15.
-**What is open:** data/plans/later.csv, L242 to L268. First jobs: ELA 6 unit 2 (L258) and science 8 unit 1 (L257), both
+**What is open:** data/plans/later.csv, L244 to L269. First jobs: ELA 6 unit 2 (L258) and science 8 unit 1 (L257), both
 part-written and landing only when whole; math 4's lighter marking needs a new reader (L244); two social studies 5 exit
 pages do not print (L260); arts plans left are theater 16 to 20 and visual arts 16 to 19 (L263). Math grade 2 unit 1 waits
 for the teacher reader (L213).
