@@ -9,7 +9,7 @@ credit: ours
 
 Students meet living Maya, Quechua and Aymara people first, through what their own groups publish. Then they ask what old books, stones, jars and ground designs can tell, and what they cannot.
 
-**Before day 147.** Print the section 11.2 pack once for each student and staple it. It holds Maya people, then and now, Early life in the Andes, and First look at a worn tile. Print eight copies of Second try 147.
+**Before day 147.** Print the section 11.2 pack once for each student and staple it. It holds the day 147 student page, Maya people, then and now, Early life in the Andes, and First look at a worn tile, in that order. Have the day 146 exit slips ready to hand back. Print eight copies of Second try 147.
 
 **Before day 148.** Print eight copies of Second try 148.
 
