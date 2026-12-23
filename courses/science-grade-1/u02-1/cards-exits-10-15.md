@@ -21,7 +21,7 @@ Keep each new case hidden until its exit. Read one item at a time exactly as pri
 
 **Item s02-X11b.** Invented for practice. The same pea shoot picture. Touch the part that faces the light. Cards: roots; leaves; flower.
 
-**Item s02-X11c.** Invented for practice. Three pictures of a pea shoot on a sill. In picture one, on Monday morning, the lamp is on the left and the shoot is straight. In picture two, on Monday afternoon, the lamp is now on the right and the shoot is still straight. Picture three is covered. The lamp stayed on the right until Thursday. Touch the picture of the shoot on Thursday. Cards: still straight; leaning to the right.
+**Item s02-X11c.** Invented for practice. Three pictures of a pea shoot on a sill. In picture one, on Monday morning, the lamp is on the left and the shoot is straight. In picture two, on Monday afternoon, the lamp is now on the right and the shoot is still straight. Picture three is covered. The lamp stayed on the right until Thursday. Move your finger along the pictures in day order. Then touch the picture of the shoot on Thursday. Cards: still straight; leaning to the right.
 
 All trace the dates before showing their choice.
 
