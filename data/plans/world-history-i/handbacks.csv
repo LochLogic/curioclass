@@ -24,3 +24,11 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s03-X35b,own,0,F,on the same slip: what a book adds to a witness
 36,37,s03-X36,own,5,G,section 3.3 writes the repair: turn the name of a source into a question
 36,37,s03-X36b,own,0,P,"on the same slip: name who gained and who paid, with a detail"
+37,38,s03-X37,own,5,D,Second try 38: a market does not cancel a burned town
+37,38,s03-X37b,own,0,E,on the same slip: a number from a late writer
+38,39,s03-X38,own,5,C,Second try 39: a map with one arrow
+38,39,s03-X38b,own,0,O,on the same slip: beads that change hands
+39,40,s03-X39,own,5,H,Second try 40: put two years under the right dynasty
+39,40,s03-X39b,own,0,E,on the same slip: what a book can and cannot teach
+40,41,s03-X40,own,5,E,"Second try 41: seen, or told"
+40,41,s03-X40b,own,0,E,on the same slip: what a note adds for its readers

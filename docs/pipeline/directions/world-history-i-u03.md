@@ -1,13 +1,14 @@
 # Directions for key reads: World History I, unit 3
 
-For the blind key read of days 31 to 36 and 42 to 46, the only days of the unit with written pages: the exits of days
-31 to 36, 42, 43, 44 and 46, the practice of days 31 to 36, and the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no
-answer and does not say how anything is scored.
+For the blind key read of unit 3, days 31 to 46: the exits of days 31 to 44 and 46, the practice of days 31 to 41, and
+the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no answer and does
+not say how anything is scored.
 
 ## What the student has at each item
 
 Open each sheet with `view`, naming the item with `--for`. The sheets of days 31 to 34 are in
-courses/world-history-i/u03-1/, and those of days 35 and 36 are in courses/world-history-i/u03-2/. The others are in
+courses/world-history-i/u03-1/, and those of days 35 and 36 are in courses/world-history-i/u03-2/. The sheets of
+days 37 to 41 are in courses/world-history-i/u03-3/. The others are in
 courses/world-history-i/u03-4/.
 
 | Item | What is open |
@@ -29,6 +30,20 @@ courses/world-history-i/u03-4/.
 | s03-P36-2 | two-historians.md, both sides, and more-sources.md, Side 1 only |
 | s03-P36-3 | more-sources.md, Side 2: read only the source you chose |
 | s03-P36-4 | two-historians.md and more-sources.md, both sides of each |
+| s03-X37, s03-X37b | nothing is needed: the case is in the questions, and both are on one ticket |
+| s03-X38, s03-X38b | nothing is needed: the case is in the questions, and both are on one ticket |
+| s03-X39, s03-X39b | nothing is needed: the case is in the questions, and both are on one ticket |
+| s03-X40, s03-X40b | nothing is needed: the case is in the questions, and both are on one ticket |
+| s03-X41, s03-X41b | nothing is needed: the case is in the questions, and both are on one ticket |
+| s03-P37-1, s03-P38-1, s03-P39-1, s03-P40-1, s03-P41-1 | nothing: they look back to days 2, 8, 3, 24 and 28, which have no written pages yet |
+| s03-P37-2 | conquests.md, Side 1, the table |
+| s03-P37-3, s03-P37-4, s03-P37-5, s03-P37-6 | conquests.md, both sides |
+| s03-P38-2 | roads.md, Side 1, with a strip of paper to measure against the scale bar |
+| s03-P38-3, s03-P38-4, s03-P38-5, s03-P38-6 | roads.md, both sides |
+| s03-P39-2, s03-P39-3, s03-P39-4, s03-P39-5 | two-dynasties.md, both sides |
+| s03-P40-2, s03-P40-3, s03-P40-4, s03-P40-5 | travelers.md, both sides. Choose one traveler and keep to him |
+| s03-P41-2 | right-to-rule.md, Side 1, with the chart, which the student has just filled in with a partner: fill it in first |
+| s03-P41-3, s03-P41-4, s03-P41-5, s03-P41-6 | right-to-rule.md, both sides |
 | s03-X42-v2, s03-X43-v2, s03-X44-v2 | nothing: the case is in the question; paper to sketch or draw on |
 | s03-X46-v2 | the class parallel timeline (sample below); the source sheets are put away |
 | s03-A1-v2, s03-A2a, s03-A2b-v2, s03-A6 | the assessment paper only; the packet stays covered until Side 2; the folders and option sheets are with the teacher |
