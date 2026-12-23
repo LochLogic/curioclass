@@ -24,6 +24,11 @@ Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Le
 
 The final reader is never the writer.
 
+**Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
+unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 and 17
+(cold read, final reads left). First job now: ELA 6 unit 2, section 2.7, on `lead/ela6-unit2` (L258). Then visual arts 18
+and 19 (L263). Where the night notes below differ, this paragraph and later.csv win.
+
 **Restart here (written 2026-12-23, 02:13 MST).** The night run stopped on purpose near the end of the weekly pool. The
 pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:
 
@@ -45,8 +50,8 @@ part-written and landing only when whole; math 4's lighter marking needs a new r
 pages do not print (L260); arts plans left are theater 16 to 20 and visual arts 16 to 19 (L263). Math grade 2 unit 1 waits
 for the teacher reader (L213).
 
-**Before picking up science 8 or ELA 6 unit 2:** run `git revert 7b119058b` on the new branch first. That commit took both
-out of the last train, so a plain merge of their branches silently leaves the pages out (L257, L258).
+**ELA 6 unit 2 lives on `lead/ela6-unit2`:** its pages are already back there, so do not run the revert of `7b119058b` again.
+A plain merge of the older branches leaves the pages out (L258).
 
 **Dashboard:** 19.8% of all pieces done before the push, 25.05% after it (`dashtally.py` in the push folder counts it).
 
@@ -68,8 +73,8 @@ Nothing in tools is built, removed or reshaped until every unit plan is written 
 The early jobs (J1, J4, J5, D1, PRs 1881 and 1882) all landed. What was left over is listed here:
 
 Nothing is left outside the list: every open point is a row in data/plans/later.csv. Work kept off main on purpose:
-`lead/side-reads-15` (ELA 6 unit 2, signed through day 43), `lead/push-checks-ela-44`, `lead/push-science` (science 8),
-`lead/push-math-marking` (math 4), `hold/eld-3-to-5-uncut-2026-12-22` (L267), `hold/ela-uncut` and `hold/math-uncut` (L223),
+`lead/side-reads-15` (ELA 6 unit 2, signed through day 43), `lead/push-checks-ela-44` and `lead/ela6-unit2` (all of it),
+`hold/eld-3-to-5-uncut-2026-12-22` (L267), `hold/ela-uncut` and `hold/math-uncut` (L223),
 `claude/lane-runner-reads` (L265), and PR #1324 (L213). The 11 `lane/*` branches are on the owner's PC only: GitHub
 deleted each one when its last pull request merged, and their content is on main.
 
