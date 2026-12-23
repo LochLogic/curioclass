@@ -21,15 +21,15 @@ In 3 1/4 = 2 + 4/4 + 1/4, one whole is written as four fourths. The amount is th
 
 ## Before day 32
 
-Keep the Fraction Strips page and the blank strips from day 26. Each student needs one blank strip on days 32 and 37. Draw the board lines before days 33, 34 and 37. Copy each day's sheet and exit slip the day before.
+Keep the Fraction Strips page and the blank strips from day 26. Each student needs one blank strip on days 32 and 37. The small group needs ten on day 36. Draw the board lines before days 33, 34 and 37. Copy each day's sheet and exit slip the day before.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
 | 32 | Break It Apart | 30 blank strips |
 | 33 | Mixed Numbers | Two board lines |
 | 34 | Take Away, Count Up | A board line |
-| 35 | Open One Whole | Ten blank strips |
-| 36 | Two Ways to Subtract | Boards |
+| 35 | Open One Whole | Boards |
+| 36 | Two Ways to Subtract | Boards, ten blank strips |
 | 37 | Exchange One Whole | 30 blank strips |
 
 ## Errors to watch

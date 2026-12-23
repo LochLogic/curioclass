@@ -18,3 +18,39 @@ code,part,verb,text,stretch,unit
 4.NF.B.4c,a,solve,stories that multiply a fraction by a whole number,3,3.1
 4.MD.B.4,a,make,"a line plot of lengths in halves, fourths and eighths",3,3.3
 4.MD.B.4,b,solve,addition and subtraction problems from a line plot,3,3.4
+4.NF.C.5,a,express,a fraction with denominator 10 as one with denominator 100,4,4.1
+4.NF.C.5,b,add,two fractions with denominators 10 and 100,4,4.1
+4.NF.C.6,a,use,decimal notation for fractions with denominators 10 or 100,4,4.2
+4.NF.C.7,a,compare,"two decimals to hundredths by size, recording >, = or <, with reasons",4,4.2
+4.NF.C.7,b,recognize,that a comparison of decimals holds only for the same whole,4,4.2
+4.NBT.A.1,a,recognize,that a digit in one place is ten times what it is one place to the right,5,5.1
+4.NBT.A.2,a,read and write,"multi-digit numbers in numerals, number names and expanded form",5,5.1
+4.NBT.A.2,b,compare,"two multi-digit numbers by place, recording >, = or <",5,5.2
+4.NBT.A.3,a,round,multi-digit whole numbers to any place,5,5.2
+4.NBT.B.4,a,add,multi-digit whole numbers with the standard algorithm,5,5.3
+4.NBT.B.4,b,subtract,multi-digit whole numbers with the standard algorithm,5,5.3
+4.OA.A.1,a,interpret,a multiplication equation as a comparison,6,6.1
+4.OA.A.1,b,represent,a verbal statement of multiplicative comparison as a multiplication equation,6,6.1
+4.OA.A.2,a,solve,multiply or divide to solve word problems involving multiplicative comparison,6,6.1
+4.OA.A.2,b,distinguish,multiplicative comparison from additive comparison,6,6.1
+4.MD.A.1,a,know,the relative sizes of units within one system,6,6.2
+4.MD.A.1,b,express,a measurement in a larger unit in terms of a smaller unit,6,6.2
+4.MD.A.1,c,record,measurement equivalents in a two-column table,6,6.2
+4.MD.A.2,a,solve,"word problems about distance, time, liquid volume, mass and money with the four operations",6,6.3
+4.MD.A.2,b,include,"simple fractions or decimals, and larger units changed to smaller units",6,6.3
+4.MD.A.2,c,show,measured quantities on diagrams with a measurement scale,6,6.3
+4.OA.C.5,a,generate,a number or shape pattern that follows a given rule,7,7.1
+4.OA.C.5,b,identify,features of a pattern that the rule does not state,7,7.1
+4.OA.C.5,c,explain,informally why a feature goes on,7,7.1
+4.NBT.B.5,a,multiply,"a number of up to four digits by a one-digit number, using place value and properties",7,7.2
+4.NBT.B.5,b,multiply,"two two-digit numbers, using place value and properties",7,7.2
+4.NBT.B.5,c,illustrate and explain,"the calculation with equations, rectangular arrays or area models",7,7.2
+4.NBT.B.6,a,find,whole-number quotients and remainders with up to four-digit dividends and one-digit divisors,8,8.1
+4.NBT.B.6,b,illustrate and explain,"the calculation with equations, rectangular arrays or area models",8,8.1
+4.OA.A.3,a,solve,multistep word problems with whole numbers using the four operations,8,8.3
+4.OA.A.3,b,interpret,remainders in a word problem,8,8.3
+4.OA.A.3,c,represent,a problem with an equation that has a letter for the unknown,8,8.3
+4.OA.A.3,d,assess,the reasonableness of an answer with mental computation and estimation,8,8.3
+4.MD.A.3,a,apply,the area formula for rectangles,8,8.1
+4.MD.A.3,b,apply,the perimeter formula for rectangles,8,8.3
+4.MD.A.3,c,find,"an unknown side, seeing the formula as an equation with an unknown factor",8,8.1

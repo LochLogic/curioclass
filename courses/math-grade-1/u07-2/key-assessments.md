@@ -11,7 +11,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-AR1-sort.** Which one is a triangle? The first, closed scalene triangle only. Look for three straight sides that join. Read position without naming the chosen figure. Error A: Rejects the closed triangle because it is tilted. Error B: Marks the open figure. Error C: Marks the closed figure with the arc.
 
-**s07-AR1-sort-feature.** Mark the parts that make it a triangle. Marks all three straight sides and their joined endpoints. Use the same reserved card after the first choice is recorded. Error C: Marks a curved edge as an acceptable straight side.
+**s07-AR1-sort-feature.** Mark the parts that make it a triangle. Marks all three straight sides and their joined endpoints. Use the same reserved card after the first choice is recorded. Marks along all three sides that run to the corners show the joins too. Error C: Marks a curved edge as an acceptable straight side.
 
 **s07-AR1-nondef.** Cross out the things that can change in a triangle. Crosses out color, turn and size. Read the icon labels in order. The closed straight-sided boundary still defines membership. Error A: Leaves turn as required because a triangle must stand up.
 
@@ -21,7 +21,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-AR1-feature.** Mark what makes your drawing a triangle. Marks three straight sides that meet to close the outline. Judge marked attributes on that child’s own drawing. Error C: Counts a curved mark as a straight side.
 
-**s07-AR1-color.** Give your triangle a new color. Changes color with one stroke and retains the triangle. The stroke can be anywhere inside the original tracing. Error A: Says changing its color stops it being a triangle.
+**s07-AR1-color.** Give your triangle a new color. Changes color with one stroke and retains the triangle. One stroke or more counts, anywhere inside the original tracing. Error A: Says changing its color stops it being a triangle.
 
 **s07-AR1-size.** Make a smaller copy here. A smaller closed three-straight-sided outline on the loose card. No exact scale is required. Keep this paper with the original outline. Error A: Says a smaller copy cannot be a triangle.
 

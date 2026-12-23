@@ -19,7 +19,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-AS1-r4.** Mark a quarter of this rectangle. Marks any one of the four triangles. A center line and one diagonal in each half make four matching triangles; any one is a quarter. Stacking checks it. Error E: Marks a small corner of one triangle and calls all the shares equal.
 
-**s07-AS1-rsize.** Circle the smaller share on the rectangle pair. The marked quarter of the rectangle. Both rectangles match. Compare only the marked pieces. Error I: Circles the half because a quarter has the larger share count.
+**s07-AS1-rsize.** Circle the smaller share on the rectangle pair. The marked quarter of the rectangle. Both rectangles match. Any one of the four small triangles counts, marked or not. Error I: Circles the half because a quarter has the larger share count.
 
 **s07-AS1-halves.** The whole circle is two ___. Halves. Read the sentence with the blank and accept the placed word or a word label.
 
@@ -27,7 +27,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-AS1-quarter.** What is another name for that share? One quarter of after one fourth of, or the reverse. Score only an alternate name after saving the first label. Accept the single word or the alternate phrase card.
 
-**s07-AS1-why.** How can you show why your circled piece is smaller? Divides the half along its symmetry line into two equal fourths of the same circle. Accept the valid dividing mark or exact neutral transcription. The wholes stay the same size. Error I: Says that the fourth is larger because four is more than two.
+**s07-AS1-why.** How can you show why your circled piece is smaller? Divides the half along its symmetry line into two equal fourths of the same circle. Accept the valid dividing mark, or the child's exact words, such as “Two fourths fit in the half” or “The same circle is cut into more equal shares, so each one is smaller.” Accept the same reasons for the rectangle pair. “Four is more than two” alone does not show why. The wholes stay the same size. Error I: Says that the fourth is larger because four is more than two.
 
 **s07-AR4-ah-read.** What time does this first clock show? Nine o’clock. Hear the individual read. Accept nine when it clearly denotes the hour. Error G: Calls it twelve o’clock from the long hand.
 

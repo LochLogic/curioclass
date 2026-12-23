@@ -29,7 +29,7 @@ How many squares will the tag show when the strips go in?
 
 Five strips contribute fifty; the original four ones remain.
 
-Shown: Marks 84, with a sketch showing eight tens and four ones. Not yet seen: Marks 39 after adding five singles (C).
+Shown: Marks 84. Not yet seen: Marks 39 after adding five singles (C).
 
 - 39 (C). Treats the five added strips as five singles.
 

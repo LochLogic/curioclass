@@ -21,14 +21,14 @@ In unit 2 students multiplied both numbers of a fraction, and the amount stayed 
 
 ## Before day 26
 
-Cut 176 blank strips, 1 inch wide, from 16 sheets of letter paper. Each student needs a math folder with the Fraction Strips page, and a dry-erase board or a sheet of paper. Copy each day's sheet and exit slip the day before. Put the unit's words on a wall list, each with a picture: unit fraction, factor, product, tape diagram. Send the family note.
+By the end of day 26, cut 176 blank strips, 1 inch wide, from 16 sheets of letter paper. Each student needs a math folder with the Fraction Strips page, and a dry-erase board or a sheet of paper. Copy each day's sheet and exit slip the day before. Put the unit's words on a wall list, each with a picture: unit fraction, factor, product, tape diagram. Send the family note.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
 | 26 | Count the Parts | Boards |
 | 27 | Stories and Tapes | Boards, ten blank strips |
 | 28 | Unit Fraction Patterns | Boards, strips pages |
-| 29 | Groups of Parts | 30 blank strips |
+| 29 | Groups of Parts | Boards, strips pages, 32 blank strips |
 | 30 | Same Total, Different Groups | Boards, a second color |
 | 31 | Equal Group Stories | Boards |
 

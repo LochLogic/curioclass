@@ -1077,3 +1077,45 @@ science-grade-7,5,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-ke
 science-grade-7,5,key,2026-12-22,fail,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u05-2026-12-22-2.md,science-grade-7-u05-20261222-2,not settled: s05-P100-E1
 science-grade-5,C,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-uC-2026-12-22-E119.md,science-grade-5-uc-20261222-4,
 science-grade-7,5,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u05-2026-12-22-3.md,science-grade-7-u05-20261222-3,
+math-grade-4,4,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u04-2026-12-22.md,math-grade-4-u04-20261222-1,"not settled: s04-E1a, s04-E1c, s04-E3a, s04-X47, s04-X51"
+math-grade-4,4,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u04-2026-12-22-b.md,math-grade-4-u04-20261222-2,not settled: s04-E3a
+math-grade-4,4,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u04-2026-12-22-c.md,math-grade-4-u04-20261222-3,
+math-grade-4,3,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u03-2026-12-22-e.md,math-grade-4-u03-20261222-4,
+math-grade-4,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22.md,math-grade-4-u05-20261222-1,"not settled: s05-E1b, s05-E4d, s05-X68, s05-X71, s05-X73"
+math-kindergarten,C,key,2026-12-22,fail,yes,docs/reviews/math-kindergarten/answer-key-math-kindergarten-uC-2026-12-22.md,math-kindergarten-uc-20261222-1,"not settled: sC-E153-A, sC-E153-C, sC-E153-F, sC-E153-L, sC-E153-W, sC-X154-2, sC-X154-3, sC-X154-4, sC-X154-5, sC-X155-1, sC-X155-2, sC-X155-3, sC-X155-4, sC-X155-6, sC-X155-7, sC-X156, sC-X86-compare; not solved: sC-X154-1, sC-X155-5"
+math-grade-4,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-b.md,math-grade-4-u05-20261222-2,"not settled: s05-E2a, s05-X68, s05-X71"
+math-grade-1,C,key,2026-12-22,fail,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-uC-2026-12-22.md,math-grade-1-uc-20261222-1,"not settled: sC-E147-18, sC-X149-count"
+math-grade-4,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-c.md,math-grade-4-u05-20261222-3,not settled: s05-X73
+math-grade-4,4,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u04-2026-12-22-d.md,math-grade-4-u04-20261222-4,
+math-kindergarten,C,key,2026-12-22,fail,yes,docs/reviews/math-kindergarten/answer-key-math-kindergarten-uC-2026-12-22-b.md,math-kindergarten-uc-20261222-2,not settled: sC-X155-3
+math-grade-1,C,key,2026-12-22,pass,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-uC-2026-12-22-b.md,math-grade-1-uc-20261222-2,
+math-grade-4,5,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-d.md,math-grade-4-u05-20261222-4,
+math-kindergarten,C,key,2026-12-22,fail,yes,docs/reviews/math-kindergarten/answer-key-math-kindergarten-uC-2026-12-22-c.md,math-kindergarten-uc-20261222-3,"not settled: sC-E153-A, sC-X155-5"
+math-grade-4,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-e.md,math-grade-4-u05-20261222-5,not settled: s05-X74
+math-grade-4,C,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-uC-2026-12-22.md,math-grade-4-uc-20261222-1,"not settled: sC-E56l, sC-E56m"
+math-grade-4,6,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u06-2026-12-22.md,math-grade-4-u06-20261222-1,"not settled: s06-E2a, s06-E2b, s06-P2, s06-P5, s06-P6, s06-X81, s06-X89, s06-X91, s06-X92, s06-X93"
+math-kindergarten,C,key,2026-12-22,fail,yes,docs/reviews/math-kindergarten/answer-key-math-kindergarten-uC-2026-12-22-d.md,math-kindergarten-uc-20261222-4,"not settled: sC-E153-A, sC-X155-5"
+math-grade-4,C,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-uC-2026-12-22-b.md,math-grade-4-uc-20261222-2,
+math-grade-4,6,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u06-2026-12-22-b.md,math-grade-4-u06-20261222-2,
+math-grade-4,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-f.md,math-grade-4-u05-20261222-6,not settled: s05-X74
+math-kindergarten,C,key,2026-12-22,pass,yes,docs/reviews/math-kindergarten/answer-key-math-kindergarten-uC-2026-12-22-e.md,math-kindergarten-uc-20261222-5,
+math-grade-4,5,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-g.md,math-grade-4-u05-20261222-7,
+math-grade-4,5,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u05-2026-12-22-h.md,math-grade-4-u05-20261222-9,
+math-grade-4,6,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u06-2026-12-22-c.md,math-grade-4-u06-20261222-3,"not settled: s06-E2c, s06-E2d"
+math-grade-4,6,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u06-2026-12-22-d.md,math-grade-4-u06-20261222-4,
+math-grade-4,7,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u07-2026-12-22-a.md,math-grade-4-u07-20261222-1,"not settled: s07-X105, s07-X108, s07-X99"
+math-grade-4,6,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u06-2026-12-22-e.md,math-grade-4-u06-20261222-5,
+math-grade-4,8,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u08-2026-12-22-a.md,math-grade-4-u08-20261222-1,"not settled: s08-E3b, s08-E3c, s08-E6b, s08-E8b, s08-X116, s08-X118, s08-X123, s08-X125"
+math-grade-4,7,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u07-2026-12-22-b.md,math-grade-4-u07-20261222-2,not settled: s07-E3c
+math-grade-4,C,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-uC-2026-12-22-c.md,math-grade-4-uc-20261222-3,"not settled: sC-E111q, sC-E111r, sC-X112"
+math-grade-4,8,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u08-2026-12-22-b.md,math-grade-4-u08-20261222-2,"not settled: s08-E4b, s08-X123"
+math-grade-4,7,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u07-2026-12-22-c.md,math-grade-4-u07-20261222-3,
+math-grade-4,C,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-uC-2026-12-22-d.md,math-grade-4-uc-20261222-4,
+math-grade-4,8,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u08-2026-12-22-c.md,math-grade-4-u08-20261222-3,
+math-grade-1,7,key,2026-12-22,incomplete,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u07-2026-12-22.md,math-grade-1-u07-20261222-2,
+math-grade-1,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u05-2026-12-22.md,math-grade-1-u05-20261222-1,"not settled: s05-AP5-link, s05-X100, s05-X104"
+math-grade-1,7,key,2026-12-22,fail,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u07-2026-12-22-p2.md,math-grade-1-u07-20261222-3,not settled: s07-X139b
+math-grade-1,7,key,2026-12-22,fail,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u07-2026-12-22-p3.md,math-grade-1-u07-20261222-4,not settled: s07-AS1-why
+math-grade-1,5,key,2026-12-22,fail,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u05-2026-12-22-r2.md,math-grade-1-u05-20261222-2,not settled: s05-X109
+math-grade-1,7,key,2026-12-22,pass,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u07-2026-12-22-r2.md,math-grade-1-u07-20261222-5,
+math-grade-1,5,key,2026-12-22,pass,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u05-2026-12-22-r3.md,math-grade-1-u05-20261222-3,
