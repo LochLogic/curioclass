@@ -416,26 +416,26 @@ math-grade-4,u07-3,107,case,s07-X107 6 × 274,"Reserved exit, day 107. 1,644 wit
 math-grade-4,u07-3,108,case,s07-X108 38 rolls of 45 meters,"Reserved exit, day 108. 1,710 meters.",written,
 math-grade-4,u07-3,110,case,"s07-X110 5 × 1,738; start at 2 and add 9","Reserved exit, day 110. 8,690; 2, 11, 20, 29.",written,
 math-grade-4,u07-3,109,case,Unit 7 assessment items 1 to 4,"Reserved for day 109. Start at 7 and add 5; square, square, triangle; 2,306 × 4 = 9,224; 34 × 26 = 884.",written,
-math-grade-4,u08-1,,term,remainder,Day 116. What is left when no more equal groups can be made. Smaller than the divisor.,planned,yes
-math-grade-4,u08-1,,term,partial quotient,Day 118. A number of groups taken away in one step.,planned,yes
-math-grade-4,u08-1,,term,quotient,review of math-grade-3 u04-1 day 64. Its meaning changes with the question on day 113.,planned,no
-math-grade-4,u08-1,,term,multiple,"review of math-grade-4 u01-1 day 1. Tens times a divisor, on each side of a dividend, on day 114.",planned,no
-math-grade-4,u08-1,,model,Area model,"review of math-grade-3 u02-2 day 27. An unknown side on day 115, and one region for each partial quotient on day 118.",planned,
-math-grade-4,u08-1,,model,Base-ten groups beside an equation,"review of math-grade-4 u07-2 [Base-ten groups beside an equation]; planned only. Sharing with an exchange on day 116, and hundreds on day 117.",planned,
-math-grade-4,u08-1,,notation,Check equation: total = divisor × quotient + remainder,Day 116. No R after an equals sign.,planned,
-math-grade-4,u08-1,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 74,333, 21,547, 3,746 and 66,210; facts on days 114 and 117.",planned,
-math-grade-4,u08-1,,investigation,Share or Group,Day 113. One question for each story; one wrong meaning to fix.,planned,
-math-grade-4,u08-1,,investigation,Close to the Quotient,Day 114. Products of tens on each side.,planned,
-math-grade-4,u08-1,,investigation,Unknown Side,"Day 115. An area, a side and an equation with a letter.",planned,
-math-grade-4,u08-1,,investigation,Share and Exchange,Day 116. Printed tens and ones; one unfinished share.,planned,
-math-grade-4,u08-1,,investigation,Share Larger Numbers,"Day 117. Hundreds, tens and ones; one false claim.",planned,
-math-grade-4,u08-1,,investigation,Partial Quotients,"Day 118. A side line, then records to finish and compare.",planned,
-math-grade-4,u08-1,,case,s08-X113 135 beads and 5,"Reserved exit, day 113. 27 bags, or 27 beads in each.",planned,
-math-grade-4,u08-1,,case,s08-X114 430 ÷ 8,"Reserved exit, day 114. Between 50 and 60, closer to 50.",planned,
-math-grade-4,u08-1,,case,"s08-X115 area 136, side 8","Reserved exit, day 115. 17 feet.",planned,
-math-grade-4,u08-1,,case,s08-X116 76 ÷ 4,"Reserved exit, day 116. 19, with 36 ones shared.",planned,
-math-grade-4,u08-1,,case,s08-X117 435 ÷ 3,"Reserved exit, day 117. 145, with two exchanges.",planned,
-math-grade-4,u08-1,,case,s08-X118 738 ÷ 6,"Reserved exit, day 118. 123.",planned,
+math-grade-4,u08-1,116,term,remainder,Day 116. What is left when no more equal groups can be made. Smaller than the divisor.,written,yes
+math-grade-4,u08-1,118,term,partial quotient,Day 118. A number of groups taken away in one step.,written,yes
+math-grade-4,u08-1,113,term,quotient,review of math-grade-3 u04-1 day 64. Its meaning changes with the question on day 113.,written,no
+math-grade-4,u08-1,114,term,multiple,"review of math-grade-4 u01-1 day 1. Tens times a divisor, on each side of a dividend, on day 114.",written,no
+math-grade-4,u08-1,115,model,Area model,"review of math-grade-3 u02-2 day 27. An unknown side on day 115, and one region for each partial quotient on day 118.",written,
+math-grade-4,u08-1,116,model,Base-ten groups beside an equation,"review of math-grade-4 u07-2 [Base-ten groups beside an equation]. Sharing with an exchange on day 116, and hundreds on day 117.",written,
+math-grade-4,u08-1,116,notation,Check equation: total = divisor × quotient + remainder,Day 116. No R after an equals sign.,written,
+math-grade-4,u08-1,113,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 74,333, 21,547, 3,746 and 66,210; facts on days 114 and 117.",written,
+math-grade-4,u08-1,113,investigation,Share or Group,Day 113. One question for each story; one wrong meaning to fix.,written,
+math-grade-4,u08-1,114,investigation,Close to the Quotient,Day 114. Products of tens on each side.,written,
+math-grade-4,u08-1,115,investigation,Unknown Side,"Day 115. An area, a side and an equation with a letter.",written,
+math-grade-4,u08-1,116,investigation,Share and Exchange,Day 116. Printed tens and ones; one unfinished share.,written,
+math-grade-4,u08-1,117,investigation,Share Larger Numbers,"Day 117. Hundreds, tens and ones; one false claim.",written,
+math-grade-4,u08-1,118,investigation,Partial Quotients,"Day 118. A side line, then records to finish and compare.",written,
+math-grade-4,u08-1,113,case,s08-X113 135 beads and 5,"Reserved exit, day 113. 27 bags, or 27 beads in each.",written,
+math-grade-4,u08-1,114,case,s08-X114 430 ÷ 8,"Reserved exit, day 114. Between 50 and 60, closer to 50.",written,
+math-grade-4,u08-1,115,case,"s08-X115 area 136, side 8","Reserved exit, day 115. 17 feet.",written,
+math-grade-4,u08-1,116,case,s08-X116 76 ÷ 4,"Reserved exit, day 116. 19, with 36 ones shared.",written,
+math-grade-4,u08-1,117,case,s08-X117 435 ÷ 3,"Reserved exit, day 117. 145, with two exchanges.",written,
+math-grade-4,u08-1,118,case,s08-X118 738 ÷ 6,"Reserved exit, day 118. 123.",written,
 math-grade-4,u08-2,,term,divisor,review of math-grade-3 u04-1 day 64. The remainder is compared with it on day 119.,planned,no
 math-grade-4,u08-2,,model,Place value chart,review of math-grade-3 u03-1 day 39. Holds a zero in a quotient on day 121.,planned,
 math-grade-4,u08-2,,model,Area model,"review of math-grade-3 u02-2 day 27. Drawn by the student, with the leftover outside, on day 119.",planned,
