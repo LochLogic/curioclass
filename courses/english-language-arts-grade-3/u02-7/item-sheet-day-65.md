@@ -56,7 +56,7 @@ Items 3 to 6 are about your own day 65 paragraph; write them on your paragraph p
 
    ____________________________________________
 
-10. Panel C: What does prey mean in Panel C?
+10. Panel C: What does prey mean?
 
    ____________________________________________
 
