@@ -25,7 +25,7 @@ Days 49 to 51, and item b of day 52, use pages of the unit's own texts, read alo
 
 **Information page:** page 3 of Clouds. **Item a:** "Are all clouds the same? Use the page to tell me how you know."
 
-**Story page:** page 5 of The Picnic Plan. Three pictures, shuffled: Tomas unpacks the basket; Tomas spreads the blanket on the floor; Tomas puts out the plates and cups. **Item b:** "Put the pictures in the order they happen."
+**Story page:** page 5 of The Picnic Plan. Three pictures, shuffled: Tomas puts out the plates and cups; Tomas unpacks the basket; Tomas spreads the blanket on the floor. **Item b:** "Put the pictures in the order they happen."
 
 ## Day 52 (practice only)
 

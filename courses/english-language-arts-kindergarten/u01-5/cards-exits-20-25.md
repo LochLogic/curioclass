@@ -51,9 +51,9 @@ Each card or strip is marked by every child and goes with a spoken question hear
 
 ## Day 25 strip: three books, a back cover and two makers
 
-**Read, holding up each book:** page 5 of The Magic Bow; the first two lines of the poem Toy Clues; page 3 of Attributes of Toys. **Picture strip:** the three covers in a row, each in a ring.
+**Read, holding up each book:** page 5 of The Magic Bow; the first two lines of the poem Toy Clues; page 3 of Attributes of Toys. **Picture strip:** three pictures in a row, each in a ring: the cover of The Magic Bow; an open page with short lines of squiggles stacked and a small teddy bear at the side, for the poem; the cover of Attributes of Toys.
 
-**Mark:** circle the cover of the information book. **Spoken, to the day's six:** "What kind of book is your circled one?"
+**Mark:** circle the cover of the information book. **Spoken, to the day's six:** "How can you tell it is that kind of book?"
 
 **Then show Attributes of Toys** with its front cover, its title page and page 9, and its back cover turned over beside them. **Picture strip:** page 9; the outside back; the title page.
 
@@ -68,10 +68,10 @@ Each card or strip is marked by every child and goes with a spoken question hear
 - Day 20: Mira and Kiko with the lion. Accept a question about what Mira does, says or feels on page 8. “Why does Mira let Kiko play?” The zoo game is B and “Mira is nice” without a question is E.
 - Day 21: Mira with her tongue poking out. Spoken: "her tongue poked out" or "thinking hard". Not yet: the road with no one there (B); "Mira is crying" (A).
 - Day 22: Mira laying a new block. Spoken: "she hummed her tune" or "began a new bit at the end". Not yet: the zoo group (B); "Mira does not like her friends" (A).
-- Day 23: the child stacking blocks with a friend. Spoken: they keep trying, or they ask each other for help. Not yet: the people with heads down (B); "they get the bow back" (A).
+- Day 23: the child stacking blocks with a friend. Spoken: anything the people do on page 8, such as they keep on trying, they ask each other for help, they learn amazing things or they go home. Not yet: the people with heads down (B); "they get the bow back" (A).
 - Day 24: the boy rolling a ball down the ramp with a second child waiting. Spoken: a question about a word, such as "What is a ramp?" or "What does sends mean?" Not yet: two children both rolling (B); "I know a ramp" (E).
-- Day 25, books: Attributes of Toys; an information book. Not yet: the poem Toy Clues, the short lines that go together (J).
-- Day 25, back cover: the outside back; it is on the outside, on the other side from the front. Not yet: page 9 (AC).
+- Day 25, books: Attributes of Toys; it tells facts about toys. Not yet: the poem Toy Clues, the short lines that go together (J).
+- Day 25, back cover: the outside back; it is on the outside, on the other side from the front, or it is plain with no title. Not yet: page 9 (AC).
 - Day 25, credit lines: the art team line; the writing team made the words. Not yet: the writing team line for the pictures (I).
 
 Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.

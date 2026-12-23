@@ -13,7 +13,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 89 card E89
 
-**Topic a.** Read page 4 of We Depend on Trees aloud twice with its picture covered; the class reads this chant on day 95. Ask: Which picture group shows the topic with one detail? Children point to strip E89: a tree with an arrow to a family picking its apples; a family with a basket and a small tree far off; a sun with no tree.
+**Topic a.** Read page 4 of We Depend on Trees aloud twice with its picture covered; the class reads this chant on day 95. Ask: Which picture group shows the topic with one detail? Children point to strip E89: a family with a basket and a small tree far off; a tree with an arrow to a family picking its apples; a sun with no tree.
 
 **Topic b.** Say to each child, Ask me one question about who needs the tree on this page.
 
@@ -25,11 +25,11 @@ In three minutes read and collect private choices for a. Every child points or s
 
 **Topic b.** On the same reading, ask every child, What does the squirrel get, and which words say so?
 
-**Foundations F.** Show these words on separate cards in mixed order without pictures. at, has. Read the words. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
+**Foundations F.** Show these words on separate cards in mixed order without pictures. at, has. Read the words. Read them right away, without sounding out. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 91 card E91
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E91: "A small owl sleeps in a hollow tree during the day. The hollow tree is the owl's resting place." Three pictures: an owl inside a hollow in a tree trunk; an owl on a bare branch at night; an owl flying at night. Ask: "Which drawing would add an accurate detail to the notebook?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E91: "A small owl sleeps in a hollow tree during the day. The hollow tree is the owl's resting place." Three pictures: an owl on a bare branch at night; an owl flying at night; an owl inside a hollow in a tree trunk. Ask: "Which drawing would add an accurate detail to the notebook?"
 
 **Topic b.** On the same reading, ask every child, "Which words in the reading support your drawing?"
 
@@ -45,7 +45,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 93 card E93
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E93: "This text is about a birch tree. Its bark peels in thin, papery pieces." Three pictures: a birch tree with peeling bark, labeled birch; the same drawing with no label; a stack of paper, labeled paper. Ask: "Which labeled drawing would teach this to a friend?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E93: "This text is about a birch tree. Its bark peels in thin, papery pieces." Three pictures: a birch tree with peeling bark and no label; a birch tree with peeling bark, labeled birch; a stack of paper, labeled paper. Ask: "Which labeled drawing would teach this to a friend?"
 
 **Topic b.** On the same reading, ask every child, "What fact will you dictate?"
 
@@ -53,7 +53,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 94 card E94
 
-**Topic a.** Read page 3 of The Sugar Maple aloud twice with its picture covered; the class first reads The Sugar Maple on day 103. Say two notes from it: a maple seed twirls down; a squirrel eats the seed. Ask: Which one picture shows both notes together? Children point to strip E94: a squirrel holding a winged seed under a maple; a winged seed alone; a squirrel on bare ground.
+**Topic a.** Read page 3 of The Sugar Maple aloud twice with its picture covered; the class first reads The Sugar Maple on day 103. Say two notes from it: a maple seed twirls down; a squirrel eats the seed. Ask: Which one picture shows both notes together? Children point to strip E94: a winged seed alone; a squirrel on bare ground; a squirrel holding a winged seed under a maple.
 
 **Topic b.** On the same reading, ask every child, What sentence joins the two notes?
 

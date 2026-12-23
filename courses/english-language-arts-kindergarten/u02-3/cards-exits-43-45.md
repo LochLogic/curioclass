@@ -17,16 +17,16 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Day 44 card C44 and picture P44: clear and under
 
-**Read:** "The window is clear. I can see a bird." **Picture:** a window with a bird outside, nothing blocking it. **Item a pictures:** a glass of water you can see through; a blue sky with no clouds. **Spoken, item a:** "Which picture shows what clear means here?"
+**Read:** "The window is clear. I can see a bird." **Picture:** a window with a bird outside, nothing blocking it. **Item a pictures:** a glass jar with a toy car showing inside it; a blue sky with no clouds. **Spoken, item a:** "Which picture shows what clear means here?"
 
 **P44:** a boot under a bed. **Item b:** "Tell me where the boot is."
 
 ## Day 45 picture P45: where things are
 
-**Picture:** a cat on a stool, a pail under the stool, a bird beside the stool. **Mark:** place a counter on the pail. **Spoken, to the day's six:** "Tell me where the pail is."
+**Picture:** a cat on a stool, a pail under the stool, a bird beside the stool. **Mark:** may place a counter on the pail (not scored). **Spoken, to the day's six:** "Tell me where the pail is."
 
 ## Key (teacher)
 
 - Day 43: item a, in the evening; not yet: "the farmer" or "at the barn" (Z). Item b, any question about a person ("Who looks at the sky?" "Who brings the cows in?"); not yet: "Who is in the evening?" (Z).
-- Day 44: item a, easy to see through; not yet: "no clouds" alone (AC). Item b, under the bed; not yet: "on the bed" (AA).
+- Day 44: item a, the glass jar (easy to see through); not yet: "no clouds" alone (AC). Item b, under the bed; not yet: "on the bed" (AA).
 - Day 45: under the stool; not yet: "on the stool" or "beside the stool" (AA).

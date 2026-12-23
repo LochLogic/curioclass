@@ -39,5 +39,5 @@ Sheet C41 goes with pages of the day's own text, read aloud again; it is not mad
 
 - Day 39: item a, "frogs"; not yet "two frog" (X). Item b, "peaches"; not yet "two peach" (Y). Mark the two apart.
 - Day 40: "The girl waits under the porch roof." Not yet: "The girl waits." again (AF); "Under the porch roof." alone (AE).
-- Day 41: item a, clouds (where rain and snow come from); not yet: tiny drops or the window (B). Item b, the snowflakes; not yet: the rain or the flag (A, not what the words say).
+- Day 41: item a, rain and snow, or that rain and snow fall from clouds, or clouds (a child may point to the gray clouds picture); not yet: tiny drops or the window (B). Item b, the snowflakes; not yet: the rain or the flag (A, not what the words say).
 - Day 42: a statement, a question, an answer and a follow-up, taking turns. Not yet: both talk at once (AR); the pair stops after one question and answer (AS).

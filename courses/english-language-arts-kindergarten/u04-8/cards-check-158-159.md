@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: C
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Check and retry cards, days 158 to 160
 
