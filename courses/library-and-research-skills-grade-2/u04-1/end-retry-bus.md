@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: This is a child’s one fresh slip on day 28. Give only the assigned slip. Read both reports twice in the same voice.
+teacher_note: This is a child’s one fresh slip on day 28. Give only the assigned slip. Read both reports in the same voice.
 ---
 # The morning bus
 

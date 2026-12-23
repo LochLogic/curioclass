@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: This is a child’s one fresh slip on day 28. Give only the assigned slip. Read the book page and both children’s words in the same voice. Say, “Both children name the book.” Do not read the source lines aloud, because another child may be writing a credit.
+teacher_note: This is a child’s one fresh slip on day 28. Give only the assigned slip. Read the book page and both children’s words in the same voice. Say, “Both children name the book.” Do not read any line with “by” aloud, because another child may be writing a credit.
 ---
 # A crab book
 

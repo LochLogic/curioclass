@@ -22,7 +22,7 @@ In our library course this year, the class looked for sources, found books by ca
 | Puts a note where it answers | | |
 | Says why the note goes there | | |
 | Marks what two reports say differently | | |
-| Shares a finding on a poster (unit 4) | | |
+| Tells what another poster taught (unit 4) | | |
 | Asks a person and adds a new idea (unit 4) | | |
 | Says what changed, a strong step and a wonder (day 29) | | |
 
