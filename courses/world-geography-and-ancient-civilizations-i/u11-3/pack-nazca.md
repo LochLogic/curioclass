@@ -17,7 +17,7 @@ credit: ours
 
 **Source 2. A museum guide.** Nazca people lived in very dry river valleys. They built channels under the ground, called puquios, to bring water to fields. Many still carry water today. Scholars think that the whale was one of their gods.
 
-*University of Missouri museum, guide to Nazca art.*
+*University of Missouri museum, guide to Nazca art, 2021.*
 
 <div style="page-break-before:always"></div>
 

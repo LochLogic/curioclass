@@ -13,11 +13,11 @@ Read the card that you chose in your log.
 
 **Card 5. A whale two ways.** In 2013, researchers found a whale design on the ground. It is about 200 feet long. It looks like whales that are painted on Nazca pots.
 
-*University of Missouri museum, guide to Nazca art.*
+*University of Missouri museum, guide to Nazca art, 2021.*
 
 **Card 6. Birds on pots and ground.** Birds are common on Nazca pots. They are common among the ground designs too. People made a design by moving dark stones, so that light sand showed.
 
-*University of Missouri museum, guide to Nazca art.*
+*University of Missouri museum, guide to Nazca art, 2021.*
 
 **Card 7. A meeting place.** Cahuachi was a place for ceremonies. People came from many villages and then went home. The Nazca may have been a group of important families who worked together.
 

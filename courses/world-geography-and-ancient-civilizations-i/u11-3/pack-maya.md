@@ -13,7 +13,7 @@ credit: ours
 
 **Source 1. A painted pot.** Made by a Maya artist. Stairs and columns show the front of a palace. People stand before a king. Glyphs give their names and the king’s title. Some signs have worn away.
 
-*Library of Congress, notes on a palace scene vase.*
+*Library of Congress, notes on a palace scene vase. No date is given.*
 
 **Source 2. A history book.** Between about 250 and 900 CE there were about forty Maya city-states. Each had its own rulers. Farmers raised maize, squash, beans and cacao. One Maya calendar had 260 days and another had 365. People used them together to set dates for ceremonies.
 

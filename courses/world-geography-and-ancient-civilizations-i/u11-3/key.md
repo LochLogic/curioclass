@@ -31,7 +31,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-X150** Record C, because the seeds were found inside the rooms. Accept that a picture shows an idea and seeds are the plants themselves. The letter alone earns no credit. (G)
 
-**s11-X150b** No. Record B got its words from Record A. Accept that B copied, or that nobody looked at the pot again. (F)
+**s11-X150b** No. Record B got its words from Record A. A “no” alone earns no credit. Accept that B copied, or that nobody looked at the pot again. (F)
 
 **s11-P151-1** Moche potters had special skills. The water jar and the city page both support this. Row 5 of the Report check. Tick or circle it on day 152. The two sources must not copy each other. (F)
 
