@@ -28,7 +28,7 @@ Mina counts 38 books on one shelf and 29 books on another. How many books are on
 
 **Answer.** 67 books. 30 + 20 = 50, 8 + 9 = 17, 50 + 17 = 67.
 
-Accept a single linked record with 67 books and a method that accounts for the new ten, by like units or adding on. Read the story and question aloud.
+Accept a single linked record with 67 books and a method that accounts for the new ten, by like units or adding on. Any other true way counts, such as 38 + 30 = 68 and 68 − 1 = 67. Read the story and question aloud.
 
 Shown: Marks ten of the seventeen loose ones into a new strip and records 67 books. Not yet seen: Marks 57, leaving out the ten represented by the circled group (A).
 
