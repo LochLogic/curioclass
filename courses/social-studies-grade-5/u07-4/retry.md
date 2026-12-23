@@ -17,7 +17,7 @@ What does this show about governing today?
 What does this show about the timing of removals?
 
 **A** Cherokee Nation history. Georgia jailed Worcester for living in Cherokee territory without a state license.
-Explain what it decided about Georgia's authority.
+Explain what the Supreme Court decided about Georgia's authority.
 
 **M** Invented rule. Only people born after today gain release when they become adults.
 Why would people remain unfree this year?

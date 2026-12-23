@@ -18,9 +18,9 @@ teacher_note: Sealed until day 111. Curio Class renderings. Read originals from 
 
 **J** Jackson, 1830. Removal would enrich states.
 
-**R** Cherokee petitioners, 1836. Homes threatened, treaty unapproved by nation.
+**R** Cherokee petitioners, 1836. Homes taken. Nation never approved treaty.
 
-**C** Georgia extended laws over Cherokee land settlers wanted.
+**C** Settlers wanted Cherokee land. Georgia extended laws there.
 
 **Milestones** NJ 1804 · RI 1784 · NY 1799 · NH 1783
 
