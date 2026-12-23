@@ -139,7 +139,7 @@ Tool counts here leave out tools that sit on shared topics (last table). "Spec" 
 | Media Arts, grades 9 to 12 |  | no | shared page only | no | yes | 19 | 3 | 0 / 3 / 0 |
 | Music, grades 9 to 12 |  | no | shared page only | no | yes | 19 | 4 | 0 / 3 / 1 |
 | Theater, grades 9 to 12 |  | no | shared page only | no | yes | 15 | 3 | 0 / 3 / 0 |
-| Visual Arts, grades 9 to 12 |  | no | shared page only | no | yes | 17 | 4 | 0 / 4 / 0 |
+| Visual Arts, grades 9 to 12 |  | no | shared page only | no | yes | 18 | 4 | 0 / 4 / 0 |
 
 ## Health and PE (8 courses)
 

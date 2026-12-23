@@ -52,8 +52,9 @@ Course `library-and-research-skills-kindergarten` (catalog id `library-k`), kind
   judge, use, share, reflect) are met at K depth inside the four pictures: judge, with help, is choosing the fact
   book over the story book for the question at the find step (unit 2's sort); use is drawing the found fact at the
   share step. Grades 1 and 2 say when judge becomes its own picture.
-- **Evidence.** Daily: the teacher's observation of the one named skill per child on a class checklist kept by the
-  teacher and thrown away at the end of the unit, plus the child's drawing or spoken answer (APPROACH.md, K to 2).
+- **Evidence.** Daily: the teacher's observation of the one named skill, for the children whose turn it is that day,
+  on a class checklist kept by the teacher and thrown away at the end of the unit; every child is observed before the
+  unit ends; plus the child's drawing or spoken answer (APPROACH.md, K to 2).
   End-of-unit assessment: a talk-and-point task on a case not seen before, in one of three forms whose time a unit
   plan shows: a circle round (each child takes a turn while the others listen, about 30 seconds a child, about 15
   minutes for 30); a whisper walk (the teacher reads once to the circle, then walks round and each child whispers
