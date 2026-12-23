@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 1.6
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit prompts, section 1.6
 
@@ -11,7 +12,7 @@ Teacher copy. Keep covered until the ticket. Use one prompt per child. For a pap
 
 - **Day 27 (s01-X27).** This card is invented for practice. Read aloud twice: "Pupils use a whiteboard to practice letter shapes. They wipe it clean before writing another letter. Each pupil has a marker on a string." Say: "Say one fact page for our book from this card, in your own words, then say the card sentence it comes from."
 - **Foundations 27 (s01-XF27).** Dictate twice: “The dog has a long tail.” Repeat “tail.” Each child spells it alone with letter cards. Collect every strip. Key: tail. Mark Q for a missed spelling pattern.
-- **Day 28 (s01-X28).** This card is invented for practice. Read aloud twice: "Pupils use a stencil to trace letters. A stencil is a thin sheet with a letter shape cut out of it." Say: "Say the caption for a picture of a stencil, using the card."
+- **Day 28 (s01-X28).** This card is invented for practice. Read aloud twice: "Pupils use a stencil to trace letters. A stencil is a thin sheet with a letter shape cut out of it." Say: "Say a caption for a picture of a stencil that tells what a stencil is. Use the card."
 - **Foundations 28 (s01-XF28).** Dictate twice: “I rubbed my hands with foam.” Repeat “foam.” Each child spells it alone with letter cards. Collect every strip. Key: foam. Mark Q for a missed spelling pattern.
 - **Day 29 (s01-X29).** This card is invented for practice. Read aloud twice the draft: "Pupils stand wet umbrellas open by the door. Drips fall onto a cloth on the floor." Printed peer suggestion: "Explain what the cloth helps." Say: "Say an ending that follows from the draft."
 - **Foundations 29 (s01-XF29).** Dictate twice: “The flowers are in a row.” Repeat “row.” Each child spells it alone with letter cards. Collect every strip. Key: row. Mark Q for a missed spelling pattern.
