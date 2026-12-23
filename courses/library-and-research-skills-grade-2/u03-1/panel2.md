@@ -14,7 +14,7 @@ Underline a detail that matches in both.
 
 Circle what the reports say differently.
 
-Tick what you will do next.
+Mark what you will do next.
 
 <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 130" width="100%" height="130" role="img" aria-label="Three choices"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="60" y="6" width="26" height="26" rx="2" fill="white" /><text x="104" y="27" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="start">Use the first number.</text><rect x="60" y="48" width="26" height="26" rx="2" fill="white" /><text x="104" y="69" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="start">Check a third source.</text><rect x="60" y="90" width="26" height="26" rx="2" fill="white" /><text x="104" y="111" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="start">Use the bigger number.</text></g></svg></div>
 

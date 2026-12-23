@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 3.1
 version: draft
 credit: Curio Class
-teacher_note: Day 19 assessment sheet, page 2, right half. Fold shut until called. Read the whole page, then each question and its choices.
+teacher_note: Day 19 assessment, second sheet, back. Fold shut until called. Read the whole page, then each question and its choices.
 ---
 # Panel 4
 

@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 3.1
 version: draft
 credit: Curio Class
-teacher_note: One per pair in the day 17 envelope. Tear the two notes apart and fold each one down the middle. Keep them folded until you ask for the height.
+teacher_note: One per pair in the day 17 envelope. Fold the sheet down the middle and leave it in one piece. Pairs tear the two notes apart in the Warm-up and keep them folded until you ask for the height.
 ---
 # Two garden notes
 

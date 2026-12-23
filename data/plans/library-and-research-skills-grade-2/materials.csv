@@ -58,11 +58,11 @@ source kinds,7,7 10,section envelope,student,The source kinds from day 3.,no
 pencils,7,7 8 9 10 11 12,private folder,student,"Add boards, crayons, scrap paper and folders.",no
 pencils,15,15 16 17 18 19 20,private folder,student,Add scrap paper and folders.,no
 private record,15,15 16 17 18 19 20,section envelope,room,Keep folded. Discard after day 20.,no
-unit-key sheet,15,15 16 17 19,section envelope,room,For the adult only.,no
-pack-key sheet,18,18,section envelope,room,For the adult only.,no
+unit-key sheet,15,15 16 17 18 19,section envelope,room,For the adult only. Day 18 only on the shorter path.,no
+pack-key sheet,18,18 19,section envelope,room,For the adult only. Day 19 only with the kept rain panel.,no
 opening page,15,15,section envelope,room,Read once.,no
 turtle books,15,15 16 20,section envelope,pair,One folded set. Hide before each exit.,no
-turtle mat,15,15,private folder,student,The whole child page. Children tear the notes. One more copy is the class mat.,no
+turtle mat,15,15 16 18,private folder,student,The whole child page. Children tear the notes. One more copy is the class mat.,no
 skill card,15,15 16 17,section envelope,pair,Teacher holds it on days 15 and 16. Collect after day 17.,no
 duck slip,15,15 16,private folder,student,Exit only. Return on day 16.,no
 cycle pictures,15,15 16 18 19 20,section envelope,room,Keep the fifth picture folded back until day 16. Covered on day 19.,no

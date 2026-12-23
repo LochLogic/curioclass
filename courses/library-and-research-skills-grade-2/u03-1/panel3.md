@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 3.1
 version: draft
 credit: Curio Class
-teacher_note: Day 19 assessment sheet, page 2, left half. Print panels 3 and 4 side by side or on one more side. Fold shut until called. Read the cover, then each question and its choices.
+teacher_note: Day 19 assessment, second sheet, front. Print panel 4 on the back. Fold shut until called. Read the cover, then each question and its choices.
 ---
 # Panel 3
 

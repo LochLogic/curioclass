@@ -42,6 +42,6 @@ Who made the whole work? What does it do for a reader?
 
 ## Credit
 
-<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 52" width="100%" height="52" role="img" aria-label="Two strips"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="270" height="44" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="139" y="34" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="middle">by Mina Vale</text><rect x="326" y="4" width="270" height="44" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="461" y="34" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="middle">Turtle at the Pond</text></g></svg></div>
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 52" width="100%" height="52" role="img" aria-label="Two strips"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="270" height="44" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="139" y="34" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="middle">Turtle at the Pond</text><rect x="326" y="4" width="270" height="44" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="461" y="34" font-family="Arial" font-size="22" fill="#102833" stroke="none" text-anchor="middle">by Mina Vale</text></g></svg></div>
 
 One part is not enough. Join the two parts. Read them back.
