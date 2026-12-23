@@ -100,30 +100,47 @@ day 46 exit strip,46,46 47,teacher folder,student,courses/english-language-arts-
 day 46 exit print,46,46 47,teacher folder,student,courses/english-language-arts-grade-6/u02-4/exit-46-print.md; released only after the strip is in.
 M-B reserve set,45,45 46 47,teacher folder,room,"courses/english-language-arts-grade-6/u02-4/mb-article.md, courses/english-language-arts-grade-6/u02-4/mb-leaf-1.md, courses/english-language-arts-grade-6/u02-4/mb-leaf-2.md, courses/english-language-arts-grade-6/u02-4/mb-leaf-3.md and courses/english-language-arts-grade-6/u02-4/mb-reference.md; sealed, only for a student away on both days."
 away card,46,46 47,teacher folder,room,courses/english-language-arts-grade-6/u02-4/away-card.md; goes with four numbered envelopes.
-numbered envelopes,46,46 47,teacher folder,room,Four school envelopes for one absent student.
 day 47 exit release copy,47,47 48,teacher folder,student,courses/english-language-arts-grade-6/u02-5/exit-47.md
 day 48 exit strip,48,48 49,teacher folder,student,courses/english-language-arts-grade-6/u02-5/exit-48-strip.md
 day 48 exit print,48,48 49,teacher folder,student,courses/english-language-arts-grade-6/u02-5/exit-48-print.md; released only after the strip is marked. The strip stays on the desk.
-Cole editorial packet,37,37 38 39 40 48 49 50 51 52 53,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-03.md, the first editorial only; two leaves, printed once for the unit."
-Reyes editorial packet,38,38 39 40 48 49 50 51 52 53,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-03.md, the second editorial only; two leaves, printed once for the unit."
-town talk packet,41,41 48 49 50 51 53,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-04.md, the talk only; one leaf, printed once for the unit. Hold it until the second hearing is over."
-Babylon feature packet,33,33 34 36 37 44 46 47 48 49 50 53,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-01.md; four leaves, printed once for the unit."
-stone feature packet,35,35 36 38 48 49 50 53,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-02.md; four leaves, printed once for the unit."
-first law packet,47,47 48 49 50 53,reading folder,student,"courses/english-language-arts-grade-6/u02-5/laws-42-to-48.md and courses/english-language-arts-grade-6/u02-5/laws-53-to-60.md; two leaves, printed once and kept until the end of the unit."
-second law packet,48,48 49 50 53,reading folder,student,"courses/english-language-arts-grade-6/u02-5/laws-104-to-107.md and courses/english-language-arts-grade-6/u02-5/laws-120-to-229.md; two leaves, printed once and kept until the end of the unit."
 scribe story packet,42,42 43 44 46 52,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-05.md, the four story sections only; printed once for the unit with a wide margin. Leave off the teaching notes and the model."
 argument model sheet,42,42 43 44 46 52,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-05.md, What two short questions do, with courses/english-language-arts-grade-6/texts/g6-u2-law122.md below it. Give it out only after the whole story has been read."
 argument guide,42,42 43 44 46 48 49 52,reading folder,student,"courses/english-language-arts-grade-6/u02-3/argument-guide.md; one copy serves the scribe story, the town council argument and the one after it."
-reading log,1,1 5 7 8 9 10 11 14 15 16 20 21 25 26 28 29 30 31 32 35 36 40 41 44 46 50 51,reading folder,student,reading-log.md; include supported and independent logs.
-class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 29 30 31 32 40 41 43 44 46 48 49 50 51 52 53,teacher folder,room,record.md
 day 49 exit release copy,49,49 50,teacher folder,student,courses/english-language-arts-grade-6/u02-5/exit-49.md
-day 48 council plan,48,49 50 51 52 53,teacher folder,student,"Side 2 of the day 48 student page. Kept by the teacher on the nights of days 48 to 53, and clipped to the draft from day 49."
-A2 draft,49,50 51 52 53,teacher folder,student,"Written on day 49 on lined paper or a school device. Never erased. Kept by the teacher every night, unmarked and unscored until day 56."
-day 50 changes sheet,50,50 51 52 53,teacher folder,student,"One sheet of lined paper, dated, clipped to the draft. Holds the partner's cue and the new version marked 50."
-day 51 changes sheet,51,51 52 53,teacher folder,student,"One sheet of lined paper, dated, clipped to the draft. New versions marked 51."
-day 52 changes sheet,52,52 53,teacher folder,student,"One sheet of lined paper, dated, clipped to the draft. New ending marked 52."
 day 50 exit release copy,50,50 51,teacher folder,student,courses/english-language-arts-grade-6/u02-6/exit-50.md
 day 51 exit release copy,51,51 52,teacher folder,student,courses/english-language-arts-grade-6/u02-6/exit-51.md
 day 52 exit release copy,52,52 53,teacher folder,student,courses/english-language-arts-grade-6/u02-6/exit-52.md
 day 53 exit file,53,53,teacher folder,room,courses/english-language-arts-grade-6/u02-6/exit-53-file.md; typed into a file and put in the class folder for the exit only.
-day 53 paper exits,53,53,teacher folder,student,"courses/english-language-arts-grade-6/u02-6/exit-53-paper.md; only for students without a device, and five spares."
+Babylon feature packet,33,33 34 36 37 44 46 47 48 49 50 53 54 55 56,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-01.md; four leaves, printed once for the unit."
+stone feature packet,35,35 36 38 48 49 50 53 54 55,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-02.md; four leaves, printed once for the unit."
+first law packet,47,47 48 49 50 53 54 55,reading folder,student,"courses/english-language-arts-grade-6/u02-5/laws-42-to-48.md and courses/english-language-arts-grade-6/u02-5/laws-53-to-60.md; two leaves, printed once and kept until the end of the unit."
+second law packet,48,48 49 50 53 55,reading folder,student,"courses/english-language-arts-grade-6/u02-5/laws-104-to-107.md and courses/english-language-arts-grade-6/u02-5/laws-120-to-229.md; two leaves, printed once and kept until the end of the unit."
+Cole editorial packet,37,37 38 39 40 48 49 50 51 52 53 55,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-03.md, the first editorial only; two leaves, printed once for the unit."
+Reyes editorial packet,38,38 39 40 48 49 50 51 52 53 55,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-03.md, the second editorial only; two leaves, printed once for the unit."
+town talk packet,41,41 48 49 50 51 53 55,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-04.md, the talk only; one leaf, printed once for the unit. Hold it until the second hearing is over."
+reading log,1,1 5 7 8 9 10 11 14 15 16 20 21 25 26 28 29 30 31 32 35 36 40 41 44 46 50 51 55 56 58,reading folder,student,reading-log.md; include supported and independent logs.
+class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 29 30 31 32 40 41 43 44 46 48 49 50 51 52 53 54 55 56 58,teacher folder,room,record.md
+day 48 council plan,48,49 50 51 52 53 55 56,teacher folder,student,"Side 2 of the day 48 student page. Kept by the teacher on the nights of days 48 to 53, and clipped to the draft from day 49."
+A2 draft,49,50 51 52 53 55 56,teacher folder,student,"Written on day 49 on lined paper or a school device. Never erased. Kept by the teacher every night, unmarked and unscored until day 56."
+day 50 changes sheet,50,50 51 52 53 55 56,teacher folder,student,"One sheet of lined paper, dated, clipped to the draft. Holds the partner's cue and the new version marked 50."
+day 51 changes sheet,51,51 52 53 55 56,teacher folder,student,"One sheet of lined paper, dated, clipped to the draft. New versions marked 51."
+day 52 changes sheet,52,52 53 55 56,teacher folder,student,"One sheet of lined paper, dated, clipped to the draft. New ending marked 52."
+day 53 paper exits,53,53 54,teacher folder,student,"courses/english-language-arts-grade-6/u02-6/exit-53-paper.md; only for students without a device, and five spares."
+marked day 53 exit,53,54,teacher folder,student,"The student's saved day 53 exit file, printed after class on one sheet with one cue, or the paper form."
+day 54 exit release copy,54,54 55,teacher folder,student,courses/english-language-arts-grade-6/u02-7/exit-54.md
+day 55 exit release copy,55,55 56,teacher folder,student,courses/english-language-arts-grade-6/u02-7/exit-55.md; on paper for everyone.
+A2 final version,55,55 56,teacher folder,student,"The argument closed on day 55, printed or on taped paper, clipped on top of its dated papers. Scored on the evenings of days 65 to 71 with courses/english-language-arts-grade-6/u02-7/portfolio-guide.md. Given back on day 72."
+day 56 exit release copy,56,56 58,teacher folder,student,courses/english-language-arts-grade-6/u02-7/exit-56.md; no score.
+argument index sheets,56,56,teacher folder,room,courses/english-language-arts-grade-6/u02-7/argument-index.md; only for students who need more room.
+form A article and editorial,57,57 58,teacher folder,student,courses/english-language-arts-grade-6/u02-7/ra-article.md and courses/english-language-arts-grade-6/u02-7/ra-editorial.md; counted back in on day 57.
+form A answer leaves,57,57,teacher folder,student,"The day 57 student page in two single-sided leaves, courses/english-language-arts-grade-6/u02-7/ra-leaf-3.md, courses/english-language-arts-grade-6/u02-7/ra-leaf-4.md and courses/english-language-arts-grade-6/u02-7/ra-leaf-5.md. The third and fourth leaves go back in day 65 reading time."
+marked form A leaves,57,58,teacher folder,student,"The first, second and fifth leaves, with one cue."
+form A reference slip,57,57,teacher folder,student,"courses/english-language-arts-grade-6/u02-7/ra-reference.md; issued word only, face down until the guesses are written."
+form A statement,57,57 58,teacher folder,room,"courses/english-language-arts-grade-6/u02-7/ra-script.md; teacher only, never handed out."
+unit 2 test guide,57,57,teacher folder,room,"courses/english-language-arts-grade-6/u02-7/test-guide-a-1.md, courses/english-language-arts-grade-6/u02-7/test-guide-a-2.md, courses/english-language-arts-grade-6/u02-7/test-guide-b-1.md, courses/english-language-arts-grade-6/u02-7/test-guide-b-2.md. Also needed on days 61 to 64."
+unit 2 end record,57,57 58,teacher folder,room,courses/english-language-arts-grade-6/u02-7/end-record.md and courses/english-language-arts-grade-6/u02-7/portfolio-record.md; two copies of each. Also needed through day 72.
+form B reserve set,57,57 58,teacher folder,room,"courses/english-language-arts-grade-6/u02-7/rb-article.md, courses/english-language-arts-grade-6/u02-7/rb-editorial.md, courses/english-language-arts-grade-6/u02-7/rb-leaf-1.md, courses/english-language-arts-grade-6/u02-7/rb-leaf-2.md, courses/english-language-arts-grade-6/u02-7/rb-leaf-3.md, courses/english-language-arts-grade-6/u02-7/rb-leaf-4.md, courses/english-language-arts-grade-6/u02-7/rb-leaf-5.md, courses/english-language-arts-grade-6/u02-7/rb-reference.md, courses/english-language-arts-grade-6/u02-7/rb-script.md; sealed until a student who was away needs it."
+numbered envelopes,46,46 47 58,teacher folder,room,Six school envelopes for one absent student on day 58; four are enough on day 46.
+day 58 repair slips,58,58,teacher folder,room,"courses/english-language-arts-grade-6/u02-7/repair-slips.md; seven slips, six copies of each."
+day 58 away card,58,58,teacher folder,room,courses/english-language-arts-grade-6/u02-7/away-card.md; goes with six numbered envelopes.
+day 58 exit release copy,58,58,teacher folder,student,courses/english-language-arts-grade-6/u02-7/exit-58.md; goes back in day 61 reading time.
