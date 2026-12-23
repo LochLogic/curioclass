@@ -10,7 +10,7 @@ exitlooks: 71;72;73;74;75;76;77;78
 ---
 # Moving and feeling | Private record
 
-Copy per five. Use shown, shown with help or not yet seen for observed tries. Record partial evidence literally and identify any prompt. Access supports preserve independence. Leave unheard or restricted tries open with a reason and a new date.
+Copy per five. Use shown, shown with help or not yet seen for observed tries. Use shown with help for partial or prompted evidence. Record it literally and identify any prompt. Access supports preserve independence. Leave unheard or restricted tries open with a reason and a new date.
 
 ## Day 71 and daily watch
 

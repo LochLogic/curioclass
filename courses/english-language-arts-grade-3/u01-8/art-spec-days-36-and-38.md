@@ -21,6 +21,10 @@ credit: ours
 
 ## Day 38 tale picture (text g3-u1-04, The Foolish, Timid Rabbit; item s01-A59)
 
-- **Picture.** One new original plain line drawing with one flat color, thick lines, no shading. A long crowd of rabbits, a deer, a fox and an elephant runs along a path, mouths open and eyes wide. In front of them, on a small rise, the Lion stands still with his head up and his tail low. No text in the picture. No caption. No motion lines, so the item asks what the crowd and the calm Lion add, not what a drawing trick adds.
+- **Picture.** One new original plain line drawing with one flat color, thick lines, no shading. A long crowd of rabbits, a deer, a fox and an elephant runs along a path, mouths open and eyes wide. In front of them, on a small rise, the Lion stands still with his head up and his tail low. No text in the picture. No caption. No motion lines.
 - **Image description.** "A crowd of frightened animals runs along a path toward a Lion who stands calm on a small rise."
 - Not a copy of any older illustration of the tale.
+
+## Teacher note
+
+The picture has no motion lines so that the item asks what the crowd and the calm Lion add, not what a drawing trick adds.

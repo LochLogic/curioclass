@@ -13,13 +13,6 @@ Name: ____________________
 
 **s02-X32**
 
-Invented for practice. Hedge plants grow in light, air and damp soil. Thrushes eat their berries. Decomposers break down dead leaves. Model how these organisms meet different needs, including matter returning for plant use.
+Invented for practice. Hedge plants grow in light, air and damp soil. Thrushes eat their berries. Decomposers break down dead leaves. Model how these organisms meet different needs, including matter returning for plant use. Show gases and water going into and out of the organisms.
 
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
-
+<div class="sketch" style="height: 2.0in"></div>

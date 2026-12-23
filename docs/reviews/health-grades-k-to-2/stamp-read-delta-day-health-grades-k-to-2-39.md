@@ -2,38 +2,22 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:39
 RIPPLE: none
 
-Row 12 now shows two cup designs and asks who can pick. The key (the child) is the only fair answer.
+The day runs as written. The line for row 9 is now neutral, so the child chooses the teacher without being told that the teacher is the trusted one.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/health-grades-k-to-2/u07-1/d039.md:72 | SOFT | Home page asks "Can Vic choose a color?", the class prompt P39-1 asks "Can Vic choose a ribbon alone?" | Use the class wording |
+| courses/health-grades-k-to-2/u07-1/d039.md:44 | SOFT | Row 7 offers “tell a trusted guide.” The word trusted still praises one of two choices, the same thing that was fixed in row 9. | Read “Stop telling or tell the guide.” |
+| courses/health-grades-k-to-2/u07-1/d039.md:45 | SOFT | Row 8 also has two choices, so one mark is weak evidence by itself. | Keep it, and judge the skill with rows 9 and 10 together. |
 
-## Counts
+**Counts.** FIRM 0, SOFT 2.
 
-FIRM 0, SOFT 1.
+**For the layer above.** None.
 
-## For the layer above
+**For the lower layers.** None.
 
-Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
+**Checked.** Minutes 2+20+3+5 = 30. Seven rows at 2 minutes and six at 1 = 20. Teacher words 442, 0 failures. All 13 rows rendered and match the spoken order. Keys sC-E39a to E39m read against pictures and script.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Minutes 2+20+3+5=30. Seven rows at 2 and six at 1 = 20. Tally 30 seconds + 30 x 5 seconds = 3. Teacher prose 442 words.
-
-| Exit question | 1. Taught | 2. Not copyable, place looked |
-|---|---|---|
-| E39 row 12 | d036.md:55 to :61 | cards and key hidden d039.md:22, rows covered :34 |
-| E39 row 3 | d031.md:41 | d039.md:22 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
-
-## Late leans
-
-None.
+**Late leans.** None. Units 6 and 7 come first.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:39": {"courses/health-grades-k-to-2/u07-1/d039.md": "e95c9446efd5395d"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:39": {"courses/health-grades-k-to-2/u07-1/d039.md": "2996a4fad7e57653"}} -->

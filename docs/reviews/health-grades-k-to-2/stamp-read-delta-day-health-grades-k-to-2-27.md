@@ -2,39 +2,21 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:27
 RIPPLE: none
 
-Oz states only that it is too bright, Mai only closes the path, Tia only drinks. The child makes each match.
+“Two grown-ups are near” tells the child both people are adults and does not point to the helper. The scattered blocks show a real place to stop. Nothing gives a mark away.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | No fault found | |
+| (none) | | No finding. | |
 
-## Counts
+**Counts.** FIRM 0, SOFT 0.
 
-FIRM 0, SOFT 0.
+**For the layer above.** None.
 
-## For the layer above
+**For the lower layers.** None.
 
-Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
+**Checked.** Minutes 2+20+3+5 = 30. Rows 4+4, then four at 2 minutes and four at 1 minute = 20. Teacher words 441, 0 failures. Rendered row 5 (Paz with a menu, Mai with the barrier and cart), row 6 (hand, ear, book), row 7 (book, blocks on the path, seat) and row 8 (dry, rinse, soap, wet, scrub). Keys sC-E27a to E27j fit the pictures.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Minutes 2+20+3+5=30. Rows 4+4, four at 2, four at 1 = 20. Tally 30 seconds + 30 x 5 seconds = 3. Teacher prose 437 words.
-
-| Exit question | 1. Taught | 2. Not copyable, place looked |
-|---|---|---|
-| E27d (Oz) | d017.md:37 (kind means showing care) | rows covered d027.md:34, scraps cleared :30 |
-| E27e (Mai) | d019.md:37; d025.md:41 | rows covered d027.md:34 |
-| E27i, E27j (Tia) | d008.md:29 | rows covered d027.md:34 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
-
-## Late leans
-
-None.
+**Late leans.** None. Unit 5 is private and the day keeps its items out.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:27": {"courses/health-grades-k-to-2/u05-1/d027.md": "5c9582e96b30086c"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:27": {"courses/health-grades-k-to-2/u05-1/d027.md": "f0cef9332dca2404"}} -->

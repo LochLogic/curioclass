@@ -10,7 +10,7 @@ exitlooks: 24;25;26;27;28;29;30;31;34
 ---
 # Roll and catch | Private record
 
-Use shown, shown with help or not yet seen for each observed part. Leave unseen parts blank. Copy for each group of five. Note the day, access, help and retry. Compare only with the child's own unscored first tries under comparable conditions.
+Use shown, shown with help or not yet seen for each observed part. Use shown with help for partial or prompted evidence and note which. Leave unseen parts blank. Copy for each group of five. Note the day, access, help and retry. Compare only with the child's own unscored first tries under comparable conditions.
 
 ## First tries and feedback
 

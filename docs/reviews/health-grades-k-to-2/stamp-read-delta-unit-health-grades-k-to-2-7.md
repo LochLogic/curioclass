@@ -2,38 +2,21 @@ STATUS: PASS
 Line: delta unit:health-grades-k-to-2:7
 RIPPLE: none
 
-The unit prompts and cues match the section. The order refuse if safe, leave, tell, tell the next adult is intact.
+Items 5 and 7 now match the page a child sees. The parking lot scene leaves the decision open and Asha's plan has the same frame everywhere.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/health-grades-k-to-2/s07.md:62 | SOFT | Item 7 prompt words the Asha question in another way than the section and the page | Use "What plan makes sense for Asha? 'Asha could ___ because ___.'" |
+| (none) | | No finding. | |
 
-## Counts
+**Counts.** FIRM 0, SOFT 0.
 
-FIRM 0, SOFT 1.
+**For the layer above.** None.
 
-## For the layer above
+**For the lower layers.** None.
 
-None.
+**Checked.** Item 5 agrees in s07.md:60, d038.md:42, lot.md and items.csv. Item 7 agrees in s07.md:62, u07-1.md and items.csv. Day 37 minutes 2+6+5+12.5+4.5 = 30. Day 38 minutes 2+10+2+11+5 = 30. Hearings 10 on day 37, 8 on day 38, 12 in class routines = 30 children.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Day 37 plan 2+6+5+12.5+4.5=30, with 10 hearings x 75 seconds = 12.5.
-
-| Exit question | 1. Taught | 2. Not copyable, place looked |
-|---|---|---|
-| Item 4 | d035.md:39 to :43 | d038.md:22 |
-| Item 7 | d034.md:45 | d038.md:22 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
-
-## Late leans
-
-None.
+**Late leans.** None. SEL grade 1 unit 9 uses the help words after this unit and is not needed here.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:health-grades-k-to-2:7": {"docs/courses/health-grades-k-to-2/s07.md": "214012d91b58f3a0"}} -->
+<!-- read-hashes {"unit:health-grades-k-to-2:7": {"docs/courses/health-grades-k-to-2/s07.md": "283d80475faffa46"}} -->

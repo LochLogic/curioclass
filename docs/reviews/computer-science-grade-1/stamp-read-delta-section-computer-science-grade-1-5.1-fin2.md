@@ -1,0 +1,22 @@
+STATUS: PASS
+Line: delta section:computer-science-grade-1:5.1
+RIPPLE: yes. Day 32 only: its spoken retry (s05-X32d), key and picture page take the new jobs. I read day 32 in full on the current text and it agrees. Days 29, 30 and 31 are not touched.
+
+Read: the first diff, commit 089f2222b, both versions of cs1-last.txt, and the current text of the changed pieces (key-town, pairs, read-retry), u05-1.md, s05.md, needs, helpers, the s05-X32 rows, the day 32 ledger rows, day 32 and the redrawn picture page.
+
+Verdict: the change holds. The spoken retry asks about new jobs, so the needs read for the matches do not say them. The section plan, teacher key, item row, ledger rows, reading sheet and pictures agree. The plan and both keys now take bird sounds or music. The unit plan names the places and devices for this retry but not the jobs, so nothing above is contradicted.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| build/lessons/computer-science-grade-1/u05-1/read-retry-student.html:29 | SOFT | old print copy | The built reading sheet (local output, not in git) still prints the earlier naming order. The source is right. | Rebuild the page before anyone prints it. |
+
+## What the change was tested for
+
+- Giving an answer away: the needs say see outside, hear a recorded story and read stripes on a coupon. The new jobs are who is at the door, bird sounds and a jar. The door is the closest pair, and the key now says to ask what the picture shows if a child only repeats a need, then mark that reply. "If asked, name what is drawn: a person on the screen, a bird, a jar" names objects, not jobs. The four names are said as "scanner, camera, scale, player", which does not follow the order of the needs.
+- The pictures: in each scene one child reaches toward the device, and a six year old can tell user and job. They stay sealed until the matches are locked, in class and At home.
+- The three ledger rows for day 32 now give the match and the silent picture apart, as the plan does.
+
+Not checked: the unchanged pieces beyond what days 30 and 32 use, the PDFs, and the outside sources. The gate was not run.
+
+<!-- read-hashes {"section:computer-science-grade-1:5.1": {"courses/computer-science-grade-1/u05-1/actions.md": "c9de7f90f240d630", "courses/computer-science-grade-1/u05-1/cameras.md": "508670a990ea814d", "courses/computer-science-grade-1/u05-1/comfort.md": "58c98502a2e84424", "courses/computer-science-grade-1/u05-1/curtain.md": "218bccfcfa0dbd23", "courses/computer-science-grade-1/u05-1/devices.md": "dd452a37ecd6e3c7", "courses/computer-science-grade-1/u05-1/family.md": "eadbdd9ae6e3a4a1", "courses/computer-science-grade-1/u05-1/flap.md": "735ff7f83f4461d5", "courses/computer-science-grade-1/u05-1/fork.md": "96ca6cc1cb97203e", "courses/computer-science-grade-1/u05-1/helpers.md": "4eb94c21f3d439c5", "courses/computer-science-grade-1/u05-1/journey.md": "bba787a293242bab", "courses/computer-science-grade-1/u05-1/key-town.md": "0c294b1e423b5251", "courses/computer-science-grade-1/u05-1/lake.md": "9b66e2593543cc39", "courses/computer-science-grade-1/u05-1/links.md": "38b014a1e895f7d8", "courses/computer-science-grade-1/u05-1/marks.md": "8e648701f9458b71", "courses/computer-science-grade-1/u05-1/methods.md": "5a2d343f188c0a82", "courses/computer-science-grade-1/u05-1/needs.md": "0a00b7f0b620349d", "courses/computer-science-grade-1/u05-1/opener.md": "ca6b33d9927f7d0d", "courses/computer-science-grade-1/u05-1/pairs.md": "e7a3ca3842b7b1c7", "courses/computer-science-grade-1/u05-1/phones.md": "3b0e82c2aa0aa2a9", "courses/computer-science-grade-1/u05-1/read-check.md": "2baf6bd20ead0d10", "courses/computer-science-grade-1/u05-1/read-retry.md": "834beb1b379a0dca", "courses/computer-science-grade-1/u05-1/read.md": "75b2c57462d092d7", "courses/computer-science-grade-1/u05-1/recall.md": "5f19a33b21400b66", "courses/computer-science-grade-1/u05-1/record.md": "176305e410f505f6", "courses/computer-science-grade-1/u05-1/review.md": "6b831d122ce353cc", "courses/computer-science-grade-1/u05-1/silent.md": "5c1f0e697275acbb", "courses/computer-science-grade-1/u05-1/street.md": "947afb09d26889ce", "courses/computer-science-grade-1/u05-1/strip.md": "856ce9b7da65998d", "courses/computer-science-grade-1/u05-1/tower.md": "c78e2b9f81eb6185", "docs/courses/computer-science-grade-1/u05-1.md": "68adf1e118af5f0b"}} -->
+<!-- read-kind delta -->

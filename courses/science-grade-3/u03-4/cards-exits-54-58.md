@@ -16,7 +16,7 @@ Invented for practice. (a) Cress seedlings, matched but for water. With enough w
 
 ## Day 54
 
-Invented for practice. (a) Bean seedlings, matched but for light. In bright light: 12 and 13 centimeters. In dim light: 5 and 6. (b) A dog opened a gate latch after watching its owner. Its puppies, never shown, do not. (c) Two photographs of one sunflower kind. One by a south fence: tall. One by a north corner: short. A child says the fence made it taller. For each, tell what it shows. For (a), use the heights and tell what was kept the same. For (b), tell what the dog might have learned and what the puppies did. For (c), can the photographs show that the fence made the plant taller? Name one other thing that could differ between the spots.
+Invented for practice. (a) Bean plants grown for eight weeks, matched but for light. In bright light: 12 and 13 centimeters. In dim light: 5 and 6. (b) A dog opened a gate latch after watching its owner. Its puppies, never shown, do not. (c) Two photographs of one sunflower kind. One by a south fence: tall. One by a north corner: short. A child says the fence made it taller. For each, tell what it shows. For (a), use the heights and tell what was kept the same. For (b), tell what the dog might have learned and what the puppies did. For (c), can the photographs show that the fence made the plant taller? Name one other thing that could differ between the spots.
 
 ## Day 58
 

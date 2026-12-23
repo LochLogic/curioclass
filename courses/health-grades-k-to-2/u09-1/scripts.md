@@ -12,7 +12,7 @@ teacher_note: Read one line at a time.
 
 Say “These stories are made up for practice.” Read or sign each line. Wait for each private mark. Cover each panel before the next. Use courses/health-grades-k-to-2/u09-1/symbols.md as loose mixed vocabulary throughout. Accept drawing on blank paper or record signs and points verbatim. Use the day's half slip for the first two exit marks and its Exit box for any others. The two extra sessions each have their own slip.
 
-Day 49 before Ren, use courses/health-grades-k-to-2/u09-1/frame.md in duplicate. “Uma has a studio day at school. What could Uma try?” Offer a private voluntary plan instead. “Show the benefit.” “Add a helper.” “Show how they help.” “Draw two or three actions in order.” “Add when we will check.” On day 50 use the revised copy for 1 to 3 only. If missing, offer a fresh frame and repeat the Uma setup. Close it before 4. Use separate covered spaces for 4 to 6.
+Day 49 before Ren, use courses/health-grades-k-to-2/u09-1/frame.md in duplicate. “Uma has a studio day at school. Pick a habit from our class safe list. What could Uma try?” Offer a private voluntary plan instead. “Show the benefit.” “Add a helper.” “Show how they help.” “Draw two or three actions in order.” “Add when we will check.” On day 50 use the revised copy for 1 to 3 only. If missing, offer a fresh frame and repeat the Uma setup. Close it before 4. Use separate covered spaces for 4 to 6.
 
 Day 46. courses/health-grades-k-to-2/u09-1/fran.md
 
@@ -34,7 +34,7 @@ Day 48. courses/health-grades-k-to-2/u09-1/luz.md
 
 “Luz wants a good school day.”
 
-48a “What could Luz plan to do? Start ‘I will…’”  
+48a “Pick a habit from our class safe list. What could Luz plan to do? Start ‘I will…’”  
 48b “How could that help Luz at school?”
 
 Day 49. courses/health-grades-k-to-2/u09-1/ren.md
@@ -84,8 +84,8 @@ Day 50. courses/health-grades-k-to-2/u09-1/square.md
 
 “At the park chalk game players squeeze together and rush past each other to get to a square.”
 
-5a “Give a rule for this game.”  
-5b “What different rule would help too?”
+5a “Players squeeze together. What rule would help?”  
+5b “Players rush past each other. What different rule would help?”
 
 Day 50. courses/health-grades-k-to-2/u09-1/break.md
 

@@ -21,7 +21,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-5
 ## Day 6
 
 - **X6** asks: Invented for practice. Pip guessed that only a strong pull starts a sled. We tried it, and a gentle pull started the sled too, so Pip will test again. Card: a sled on a start tape. Say Pip's next test: I change one thing, ___. I keep ___ the same.
-  - Answer: One thing changes, how hard the pull is (which way does not test the claim); the same sled, start and way are kept, and the gentle-pull try is kept too.
+  - Answer: One thing changes, how hard the pull is (which way does not test the claim); the same sled, start, mat and way are kept, and the gentle-pull try is kept too.
   - Wrong: Says Pip changes the sled and the pull. (error A, changes two things, so the test is not fair)
   - Wrong: Throw away the gentle-pull try, Pip was right. (error E, drops a result that disagrees with the guess)
 

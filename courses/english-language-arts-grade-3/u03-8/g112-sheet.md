@@ -5,6 +5,7 @@ unit: 3.8
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s03-A43 -->
 # G112 sheet (days 112, 114 and 115)
 
 Print one for each child, two sides. Made on day 112 as a distinct grammar record, collected, returned with the teacher's written feedback, revised on day 115; the fresh lines on the back are scored then. The first version stays beside the revision.

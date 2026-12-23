@@ -24,7 +24,7 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 **Cards.** A sunflower being watered and a goat drinking at a trough.
 **Spoken 33a:** "Invented for practice. Cards: a sunflower being watered and a goat drinking at a trough. Tell me one thing both of them need."
 **Picture.** Two sunflower pots, both watered. One stands in the light and looks green. The other stands in a closed box and looks pale and bent.
-**Spoken 33b:** "Invented for practice. Two sunflower pots, both watered. One stands in the light. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well."
+**Spoken 33b:** "Invented for practice. Two sunflower pots, both watered. One stands in the light. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well. Then show me what that pot gets that the other pot does not."
 
 **Response.** Name the shared need and show it by gesture, picture or pointing to both uses. Then touch one pot and point out its surroundings.
 
@@ -33,7 +33,7 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 **Cards.** A goat eating grass and a sunflower being watered.
 **Spoken 34a:** "Invented for practice. Cards: a goat eating grass and a sunflower being watered. Touch the one that eats."
 **Picture.** A cow with hay and a cat with fish. Cards: yes, no.
-**Spoken 34b:** "Invented for practice. A cow with hay and a cat with fish. Do the cow and the cat eat the same? Touch yes or no."
+**Spoken 34b:** "Invented for practice. A cow with hay and a cat with fish. Do the cow and the cat eat the same? Touch yes or no, then show me how you know."
 
 **Response.** Touch the eater. Next show a yes or no card and point out the two foods.
 
