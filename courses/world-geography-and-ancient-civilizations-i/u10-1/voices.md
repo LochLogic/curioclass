@@ -17,7 +17,7 @@ credit: ours
 
 **Card 2. Kalinago people.** Kalinago people live on the island of Dominica. They share the land of the Kalinago Territory together. It is on the coast that faces the Atlantic Ocean. People there make crafts from what the forest gives, and they build canoes.
 
-*From the Kalinago Territory’s page. No date is given.*
+*From the Kalinago Territory’s pages. No date is given.*
 
 **Card 3. Lenca people.** COPINH is a Lenca organization in Honduras. Lenca communities started it on March 27, 1993. It says that it protects “our rivers, our mountains, our culture and our rights.”
 
@@ -37,4 +37,4 @@ credit: ours
 
 *A simplified sketch by Curio Class, after Natural Earth data.* *The lines point to places named on the cards. They do not show every place where people live.*
 
-A map maker chose this map. The peoples on it chose the words on the cards. Read one card, and ask who is speaking and for whom.
+A map maker chose this map. A group from each people wrote the page behind each card. Read one card, and ask who is speaking and for whom.

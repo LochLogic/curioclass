@@ -9,7 +9,7 @@ credit: ours
 
 These cases are made up.
 
-**A.** A map shows a bay on the west side of a peninsula and a lake sea on the east side. A student writes one name on both. What should the student do?
+**A.** A map shows a bay on the west side of a peninsula and a sea on the east side. A student writes one name on both. What should the student do?
 
 **B.** A list says, “Countries: Ovar, Port Ovar, Long Island.” On the map, Ovar has a border, Port Ovar is a dot, and Long Island is land in the sea. Which one is a country? How do you know?
 

@@ -15,6 +15,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-P132-2** It cannot tell what they call themselves or what matters to them. Accept language, history, laws or choices. (C)
 
+**s10-P132-3** It shows borders, countries, capitals or cities. It does not show what language people speak, what laws they make or what they choose. Accept any true pair. (C)
+
 **s10-X132** Taíno people. The news is about Borikén, the Taíno name for Puerto Rico. Accept ruling out the other three places. Accept a clue remembered from Card 1. Accept Taino without the accent. The name alone earns no credit for how the student knows. (E K)
 
 **s10-P133-1** The labels match Maps 2 and 3. Students check their own labels against Maps 2 and 3. Write only one cue. (B N)
@@ -22,6 +24,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 **s10-P133-2** 4 × 30 = 120 kilometers. Accept 30 + 30 + 30 + 30. Accept 120 km. (H)
 
 **s10-P133-3** Map 2, because it shows borders. Accept “the political map.” (B)
+
+**s10-P133-4** A scale bar tells how far a length on the map is on the ground. With north at the top, east is on the right and west is on the left. Accept an arrow that points another way, if east and west fit it. (N H)
 
 **s10-X133** The Caribbean Sea is the water north of Panama. The canal is the line that crosses Panama. Score each label by itself. (A N)
 
@@ -43,10 +47,12 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **Two blank maps.** Check with Maps 2 and 3.
 
+**No ferry, day 134.** Any choice that fits, such as another boat, a new job or a move.
+
 **Lark and other places, side 2.** 1, way 2, because the pass is low. 2, buyers and sellers meet there, so there is work. 3, for example, a tunnel, a bus or a person with no load who is in a hurry.
 
 ## Second tries
 
-**133.** E, the people live today, and a dance group posted last week. K, it can tell what one cook in one village eats or says.
+**133.** E, the people live today, and a dance group posted last week. K, it can tell what one cook in one village eats or says. No letter, the clues on Card 4 are the name MASTA, or Honduras and Nicaragua.
 
-**134.** A, find the name of each water and write two names. B, Ovar, because it has a border. G, a canal, because workers dug it. H, 100 kilometers. N, left.
+**134.** A, find the name of each water and write two names. B, Ovar, because it has a border. G, a canal, because workers dug it. H, 100 kilometers. N, left. No letter, Havana is on the north coast of Cuba.

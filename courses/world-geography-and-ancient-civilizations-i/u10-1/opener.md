@@ -15,9 +15,9 @@ These three days open unit 10. Students meet four peoples through their own publ
 
 **Before day 133.** Print eight copies of Second try 133.
 
-**Before day 134.** Print eight copies of Second try 134. Ask students to bring back both maps. Print one clean Two blank maps for each student.
+**Before day 134.** Print eight copies of Second try 134. Copy side 1 of Two blank maps on the back of each day 134 student page.
 
-**With care.** Taíno, Kalinago, Lenca and Miskitu people live today. Use the names that they use. Older books say Carib and Miskito, so students may meet those words. Talk about each people in the present tense. Never ask a student about their own family or ancestors. Leave out prayers and ceremonies. If a student says that a people is gone, point to the date on the card.
+**With care.** Taíno, Kalinago, Lenca and Miskitu people live today. Use the names that they use. Older books say Carib and Miskito, so students may meet those words. Talk about each people in the present tense. Never ask a student about their own family or ancestors. Leave out prayers and ceremonies. If a student says that a people is gone, read the last sentence of Card 1 together.
 
 **Made up.** The island of Lark, its map and the two towns are made up. Say so each time.
 
