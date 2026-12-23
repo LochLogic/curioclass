@@ -13,12 +13,12 @@ Plain paper,7,7,paper tray,student,"30 sheets, one a student, for drawing during
 Unit 1 assessment packet,7,7 8,private folder,student,"30 copies of the day 7 student page. Read and circled after day 7, returned with a note on day 8. The one rewritten reason is scored after day 8.",yes 8
 Repair and New Numbers,8,8,folder,student,"30 copies, two sides. This sheet is the day 8 student page. courses/math-grade-4/u01-2/repair-and-new-numbers.md",no
 Colored pencil,8,8 25,supply box,student,"30, any color that is not the color of the first answer.",no
-Scrap paper,1,1 2 3 4 5 6 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 25,paper tray,student,"A few sheets a student. Warm-up sums, the lists for 48 and 60 on day 8, and work for students who finish early.",no
+Scrap paper,1,1 2 3 4 5 6 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 25 26 27 28 29 30 31,paper tray,student,"A few sheets a student. Warm-up sums, the lists for 48 and 60 on day 8, and work for students who finish early.",no
 Unit 1 Record,1,1 2 3 4 5 6 7 8,teacher folder,room,One copy for the teacher. courses/math-grade-4/u01-1/record.md,no
 "Practice Key, Section 1.1",1,1 2 3,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u01-1/key-practice.md,no
 "Practice Key, Section 1.2",4,4 5 6 8,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u01-2/key-practice.md,no
 Family note,1,1,goes home,student,"30 copies, English and Spanish. courses/math-grade-4/u01-1/family.md",no
-Wall list,1,1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23,classroom wall,room,One sheet of chart paper. The teacher writes each new word beside a labeled rectangle in class. Turned to the wall for each exit.,no
+Wall list,1,1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 29 30 31,classroom wall,room,One sheet of chart paper. The teacher writes each new word beside a labeled rectangle in class. Turned to the wall for each exit.,no
 "Exit slip, day 1",1,1,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 2. courses/math-grade-4/u01-1/exit-01.md",no
 "Exit slip, day 2",2,2,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 3. courses/math-grade-4/u01-1/exit-02.md",no
 "Exit slip, day 3",3,3,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 4. courses/math-grade-4/u01-1/exit-03.md",no
@@ -26,11 +26,11 @@ Wall list,1,1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23,classroom 
 "Exit slip, day 5",5,5,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 6. courses/math-grade-4/u01-2/exit-05.md",no
 "Exit slip, day 6",6,6,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 8. courses/math-grade-4/u01-2/exit-06.md",no
 "Exit slip, day 8",8,8,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 9. courses/math-grade-4/u01-2/exit-08.md",no
-Math folder,1,1 2 3 4 5 6 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23,desks,student,"30, one a student. Students write their names on them on day 1. Practice pages and returned slips go in.",no
+Math folder,1,1 2 3 4 5 6 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 29 30 31,desks,student,"30, one a student. Students write their names on them on day 1. Practice pages and returned slips go in.",no
 Blank fraction strips,9,9 10 11 12 13 14 15 16 21 22 24 25,table trays,table,"Strips 1 inch wide, all one length: the teacher cuts 220 before day 9, and 60 on day 24 for day 25. No kit: fold paper.",no
 Dry-erase boards,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22 23,desks,student,"30. A sheet protector over card with a dry-erase marker, or scrap paper held up.",no
 Name and Draw,9,9,folder,student,"30 copies, two sides. This sheet is the day 9 student page. courses/math-grade-4/u02-1/name-and-draw.md",no
-Fraction Strips page,10,10 11 19 20 22 23,folder,student,"30 copies, two sides, with Which Is Greater? on the back. Put away for every exit. courses/math-grade-4/u02-1/fraction-strips.md",no
+Fraction Strips page,10,10 11 19 20 22 23 26 28 29,folder,student,"30 copies, two sides, with Which Is Greater? on the back. Put away for every exit. courses/math-grade-4/u02-1/fraction-strips.md",no
 Cut the Line,11,11,folder,student,"30 copies, one side. This sheet is the day 11 student page. courses/math-grade-4/u02-1/cut-the-line.md",no
 Line Stacks,12,12,folder,student,"30 copies, two sides. This sheet is the day 12 student page. courses/math-grade-4/u02-1/line-stacks.md",no
 How Far From the Benchmark?,13,13,folder,student,"30 copies, two sides. This sheet is the day 13 student page. courses/math-grade-4/u02-1/how-far-from-the-benchmark.md",no
@@ -68,7 +68,7 @@ Practice Key 2.1,9,9 10 11 12 13,teacher folder,room,"One copy, for the teacher.
 Practice Key 2.2,14,14 15 16 17 18,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-2/key-practice.md",no
 Practice Key 2.3,19,19 20 21 22 23,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-3/key-practice.md",no
 Practice Key 2.4,25,25,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-4/key-practice.md",no
-Unit 2 Record,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25,teacher folder,room,One copy. courses/math-grade-4/u02-1/record.md,no
+Unit 2 Record,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26,teacher folder,room,One copy. courses/math-grade-4/u02-1/record.md,no
 Unit 2 family note,9,9,teacher folder,student,Sent the usual way; a paper copy only where needed. courses/math-grade-4/u02-1/family.md,no
 Count the Parts,26,26,math folder,student,"30 copies, one side. courses/math-grade-4/u03-1/count-the-parts.md",no
 Stories and Tapes,27,27,math folder,student,"30 copies, two sides. courses/math-grade-4/u03-1/stories-and-tapes.md",no
@@ -114,7 +114,7 @@ Practice Key 3.3,38,38 39 40,teacher folder,room,"One copy, for the teacher only
 Practice Key 3.4,41,41 42,teacher folder,room,"One copy, for the teacher only. courses/math-grade-4/u03-4/key-practice.md",no
 Unit 3 Record,26,26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44,teacher folder,room,One copy for the teacher. courses/math-grade-4/u03-1/record.md,no
 Unit 3 family note,26,26,goes home,student,"Sent the usual way, English and Spanish. courses/math-grade-4/u03-1/family.md",no
-Blank strips,26,27 29 32 37 44,one box,room,"176 strips, 1 inch wide, cut from 16 sheets of letter paper before day 27. No kit: students fold scrap paper of one size.",no
+Blank strips,26,26 27 29 32 37 44,one box,room,"176 strips, 1 inch wide, cut from 16 sheets of letter paper before day 27. No kit: students fold scrap paper of one size.",no
 Dry-erase boards,26,26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42,one stack,student,"30 boards, or sheet protectors over card, or a sheet of paper held up.",no
 Used crayons,40,40,one tub,table,"15 crayons longer than 2 inches, one a pair. Two are the same length. No kit: folded paper strips.",no
 "Loose strips, 1 7/8 inches",40,40,teacher stack,student,"30 strips cut to the 1 7/8 mark of the printed ruler, one a student for the exit.",no
@@ -127,3 +127,38 @@ Second-color pencils,40,40 43 44,one tub,student,A second color for improving a 
 "Unit 3 assessment packet, large print, part B",43,43 44,private folder,student,Goes with the large-print packet. courses/math-grade-4/u03-4/assessment-packet-large-b.md,yes 44
 Index cards for the partner pair cards,10,10,tables,student,"60 cards, two a student, for the partner pairs.",no
 Index cards for the sort cards,13,13 23,envelopes,table,"180 blank index cards, 12 a pair. Fronts are written on day 13, backs on day 23.",no
+"Shade and Name, with the Square Board",45,45 46 47 48 49 50 55,math folder,student,"30 copies, two sides, and four spares. The Square Board side slides into a sheet protector. Print at 100 percent. courses/math-grade-4/u04-1/shade-and-name.md",no
+Tenths Into Hundredths,46,46,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-1/tenths-into-hundredths.md",no
+Past One,47,47,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-1/past-one.md",no
+Thin Cards and Coins,48,48,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-1/thin-cards-and-coins.md",no
+Decimal Names,49,49,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-2/decimal-names.md",no
+"Same Amount, Two Decimals",50,50,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-2/same-amount-two-decimals.md",no
+Meter Points,51,51,math folder,student,"30 copies, two sides, printed sideways at 100 percent. courses/math-grade-4/u04-2/meter-points.md",no
+Order Them,52,52,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-2/order-them.md",no
+Mixed Names,53,53,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-2/mixed-names.md",no
+Unit 4 assessment packet,54,54 55,private folder,student,"30 copies, printed at 100 percent. Returned on day 55 with a note. courses/math-grade-4/u04-3/assessment-packet.md",yes 55
+"Unit 4 assessment packet, large print",54,54 55,private folder,student,Copies for students who need large print. Part A. courses/math-grade-4/u04-3/assessment-packet-large.md,yes 55
+"Unit 4 assessment packet, large print, part B",54,54 55,private folder,student,Goes with the large-print packet. courses/math-grade-4/u04-3/assessment-packet-large-b.md,yes 55
+Repair and New Numbers,55,55,math folder,student,"30 copies, two sides. courses/math-grade-4/u04-3/repair-and-new-numbers.md",no
+"Exit slip, day 45",45,45,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 46. courses/math-grade-4/u04-1/exit-45.md",no
+"Exit slip, day 46",46,46,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 47. courses/math-grade-4/u04-1/exit-46.md",no
+"Exit slip, day 47",47,47,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 48. courses/math-grade-4/u04-1/exit-47.md",no
+"Exit slip, day 48",48,48,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 49. courses/math-grade-4/u04-1/exit-48.md",no
+"Exit slip, day 49",49,49,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 50. courses/math-grade-4/u04-2/exit-49.md",no
+"Exit slip, day 50",50,50,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 51. courses/math-grade-4/u04-2/exit-50.md",no
+"Exit slip, day 51",51,51,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 52. courses/math-grade-4/u04-2/exit-51.md",no
+"Exit slip, day 52",52,52,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 53. courses/math-grade-4/u04-2/exit-52.md",no
+"Exit slip, day 53",53,53,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Marked that evening and returned inside the packet on day 55. courses/math-grade-4/u04-2/exit-53.md",no
+"Exit slip, day 55",55,55,Unit 4 folder,student,"15 pages, two slips to a page. Hold until the exit. Read before day 57. courses/math-grade-4/u04-3/exit-55.md",no
+Unit 4 Record,45,45 46 47 48 49 50 51 52 53 54 55,teacher folder,room,One copy for the teacher. courses/math-grade-4/u04-1/record.md,no
+Family note,45,45,goes home,student,"30 copies, English and Spanish. courses/math-grade-4/u04-1/family.md",no
+"Practice Key, Section 4.1",45,45 46 47 48,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u04-1/key-practice.md,no
+"Practice Key, Section 4.2",49,49 50 51 52 53,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u04-2/key-practice.md,no
+"Practice Key, Section 4.3",55,55,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u04-3/key-practice.md,no
+Boards,45,45 46 47 48 49 50,desks,student,"30. A sheet protector over card with a dry-erase marker, or a sheet of paper held up.",no
+Place value chart,49,49 50 51 52,classroom wall,room,"One sheet of paper with ones, tenths and hundredths, drawn by the teacher.",no
+Meter stick,51,51,teacher desk,room,"One, to lay beside the board line. No kit: draw the line with 1 meter marked.",no
+Scrap paper,45,45 46 47 48 49 50 51 52 53,paper tray,student,Warm-up sums and work for students who finish early.,no
+Plain paper,54,54,teacher stack,student,30 sheets for drawings on the assessment.,no
+Straight edge,54,54,one tub,student,30. A card with a straight side works.,no
+Second-color pencils,55,55,one tub,student,A second color for improving a reason.,no
