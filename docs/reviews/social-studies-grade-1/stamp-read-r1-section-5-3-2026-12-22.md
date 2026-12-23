@@ -1,0 +1,8 @@
+STATUS: PASS
+RIPPLE: none
+Changed: E10 in the day 54 key also takes the bridge or the river beside it as north of Reed, and the wrong answer now circles the mountain, not the lake. Read the E8 to E15 key block, the map C layout, day 54 and the E10 rows.
+Holds: map C's arrow points to the right edge, so north is right. Reed is in the left half, with the river, bridge and fields to its right. The mountain is straight up the page from Reed, so it is the page-top mistake; the lake is below Reed and never was. The key matches items.csv and wrongs.csv.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-1:5.3": {"courses/social-studies-grade-1/u05-3/cards-exits-52-55.md": "22788a9900e5bf96", "courses/social-studies-grade-1/u05-3/cards-repairs-and-fresh-tries.md": "42150a339160446c", "courses/social-studies-grade-1/u05-3/key-exits-52-55.md": "ccb4fbdd7daa3433", "courses/social-studies-grade-1/u05-3/key-map-another-place-and-feedback-cards.md": "17d09bd5d4145c40", "courses/social-studies-grade-1/u05-3/key-packet-day54.md": "5008c3dd7b31b773", "courses/social-studies-grade-1/u05-3/key-pictures-park-set-and-map-page.md": "7abb028fc35c168a", "courses/social-studies-grade-1/u05-3/key-sheet-claim-frame-unit5.md": "23fb7d9bc33b1b5d", "courses/social-studies-grade-1/u05-3/map-another-place-and-feedback-cards.md": "4e085c7368ef0eaa", "courses/social-studies-grade-1/u05-3/opener.md": "3f989fb45c29fd75", "courses/social-studies-grade-1/u05-3/packet-day54.md": "37a6bd63f6bf862b", "courses/social-studies-grade-1/u05-3/pictures-park-set-and-map-page.md": "68d3041b3eff5fea", "courses/social-studies-grade-1/u05-3/sheet-claim-frame-unit5.md": "5982b1531202fd38", "docs/courses/social-studies-grade-1/u05-3.md": "dff7e386e13256d8"}} -->
