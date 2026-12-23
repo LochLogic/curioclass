@@ -21,7 +21,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.55in;box-sizing:border-box;padding-top:0.21in;line-height:1.1"></div>
 
-<p style="margin:0.2in 0 .03in;line-height:1.25">(b) Card B says: <span style="white-space:nowrap">60,000 + 500</span> + 8. Write the number with digits. Then write it in words.</p>
+<p style="margin:0.2in 0 .03in;line-height:1.25">(b) Card B says: 60,000 + 500 + 8. Write the number with digits. Then write it in words.</p>
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"><strong>Digits:</strong></div>
 
@@ -31,7 +31,7 @@ credit: ours
 
 <div style="page-break-before:always"></div>
 
-<p style="margin:0in 0 .03in;line-height:1.25"><b>1. (c)</b> Write 285,190 and 281,930 with &gt;, = or &lt; between them. Name the place that decides.</p>
+<p style="margin:0in 0 .03in;line-height:1.25"><b>1. (c)</b> Write 285,190 and 281,930 with >, = or < between them. Name the place that decides.</p>
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"><strong>Comparison:</strong></div>
 

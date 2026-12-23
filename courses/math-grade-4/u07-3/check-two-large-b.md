@@ -11,13 +11,13 @@ credit: ours
 
 <div style="font-size:19pt;line-height:1.25"><p style="margin:0 0 .15em">Name <span class="blank" style="width:3in"></span> Date <span class="blank" style="width:1.6in"></span></p>
 
-<div style="display:flex;gap:.35in;align-items:flex-start"><div style="width:48.5%"><p style="margin:0.1in 0 .03in;line-height:1.25"><b>3. (a)</b> Use the standard algorithm. <span style="white-space:nowrap">386,475 + 257,068</span>.</p>
+<div style="display:flex;gap:.35in;align-items:flex-start"><div style="width:48.5%"><p style="margin:0.1in 0 .03in;line-height:1.25"><b>3. (a)</b> Use the standard algorithm. 386,475 + 257,068.</p>
 
 <div style="height:4.2in"></div>
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"><strong>Sum:</strong></div>
 
-</div><div style="width:48.5%"><p style="margin:0.1in 0 .03in;line-height:1.25">(b) Use the standard algorithm. <span style="white-space:nowrap">704,020 − 358,647</span>.</p>
+</div><div style="width:48.5%"><p style="margin:0.1in 0 .03in;line-height:1.25">(b) Use the standard algorithm. 704,020 − 358,647.</p>
 
 <div style="height:4.2in"></div>
 

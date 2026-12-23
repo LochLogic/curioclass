@@ -11,7 +11,7 @@ credit: ours
 
 <div style="font-size:19pt;line-height:1.25"><p style="margin:0 0 .15em">Name <span class="blank" style="width:3in"></span> Date <span class="blank" style="width:1.6in"></span></p>
 
-<p style="margin:0.1in 0 .03in;line-height:1.25"><b>6. (e)</b> Show or tell how “5 more” than 16 is different from “5 times as many” as 16.</p>
+<p style="margin:0.1in 0 .03in;line-height:1.25"><b>6. (e)</b> Show or tell how “5 more cups” is different from “5 times as many cups.”</p>
 
 <div style="height:1.2in"></div>
 

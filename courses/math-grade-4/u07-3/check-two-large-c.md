@@ -11,7 +11,7 @@ credit: ours
 
 <div style="font-size:19pt;line-height:1.25"><p style="margin:0 0 .15em">Name <span class="blank" style="width:3in"></span> Date <span class="blank" style="width:1.6in"></span></p>
 
-<p style="margin:0.1in 0 .03in;line-height:1.25"><b>4. (a)</b> The rectangle shows <span style="white-space:nowrap">8 × 2,635</span>. One number above it is gone. Write that number on the line. Then write the product in each part.</p>
+<p style="margin:0.1in 0 .03in;line-height:1.25"><b>4. (a)</b> The rectangle shows 8 × 2,635. One number above it is gone. Write that number on the line. Then write the product in each part.</p>
 
 <p style="margin:0;line-height:1.2">The rectangle is not to scale.</p>
 
@@ -23,7 +23,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.55in;box-sizing:border-box;padding-top:0.21in;line-height:1.1"></div>
 
-<p style="margin:0.12in 0 .03in;line-height:1.25">(c) Add the parts to find <span style="white-space:nowrap">8 × 2,635</span>.</p>
+<p style="margin:0.12in 0 .03in;line-height:1.25">(c) Add your products. Write the total.</p>
 
 <div style="height:0.6in"></div>
 
@@ -31,13 +31,13 @@ credit: ours
 
 <div style="page-break-before:always"></div>
 
-<p style="margin:0in 0 .03in;line-height:1.25"><b>5. (a)</b> Find <span style="white-space:nowrap">46 × 37</span>. Use a rectangle or equations. Show every partial product.</p>
+<p style="margin:0in 0 .03in;line-height:1.25"><b>5. (a)</b> Find 46 × 37. Use a rectangle or equations. Show every partial product.</p>
 
 <div style="height:2.6in"></div>
 
 <div style="border-bottom:1px solid #000;height:0.5in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>46 × 37 =</strong></div>
 
-<p style="margin:0.15in 0 .03in;line-height:1.25">(b) Choose one of your partial products. Write the two numbers you multiplied to get it. Tell where each number comes from in 46 and 37.</p>
+<p style="margin:0.15in 0 .03in;line-height:1.25">(b) Choose one of your partial products. Write the two numbers you multiplied to get it. Tell where each number comes from in the two factors.</p>
 
 <div style="border-bottom:1px solid #000;height:0.55in;box-sizing:border-box;padding-top:0.21in;line-height:1.1"><strong>Two numbers:</strong></div>
 

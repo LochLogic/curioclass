@@ -21,7 +21,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.08in;line-height:1.1"></div>
 
-<p style="margin:0.14in 0 .03in;line-height:1.25">(b) Card B says: <span style="white-space:nowrap">60,000 + 500</span> + 8. Write the number with digits. Then write it in words.</p>
+<p style="margin:0.14in 0 .03in;line-height:1.25">(b) Card B says: 60,000 + 500 + 8. Write the number with digits. Then write it in words.</p>
 
 <div style="border-bottom:1px solid #000;height:0.5in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Digits:</strong></div>
 
@@ -29,7 +29,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.08in;line-height:1.1"></div>
 
-<p style="margin:0.14in 0 .03in;line-height:1.25">(c) Write 285,190 and 281,930 with &gt;, = or &lt; between them. Name the place that decides.</p>
+<p style="margin:0.14in 0 .03in;line-height:1.25">(c) Write 285,190 and 281,930 with >, = or < between them. Name the place that decides.</p>
 
 <div style="border-bottom:1px solid #000;height:0.5in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Comparison:</strong></div>
 
@@ -55,13 +55,13 @@ credit: ours
 
 <div style="page-break-before:always"></div>
 
-<div style="display:flex;gap:.35in;align-items:flex-start"><div style="width:48.5%"><p style="margin:0in 0 .03in;line-height:1.25"><b>3. (a)</b> Use the standard algorithm. <span style="white-space:nowrap">386,475 + 257,068</span>.</p>
+<div style="display:flex;gap:.35in;align-items:flex-start"><div style="width:48.5%"><p style="margin:0in 0 .03in;line-height:1.25"><b>3. (a)</b> Use the standard algorithm. 386,475 + 257,068.</p>
 
 <div style="height:2.3in"></div>
 
 <div style="border-bottom:1px solid #000;height:0.4in;box-sizing:border-box;padding-top:0.06in;line-height:1.1"><strong>Sum:</strong></div>
 
-<p style="margin:0.2in 0 .03in;line-height:1.25">(b) Use the standard algorithm. <span style="white-space:nowrap">704,020 − 358,647</span>.</p>
+<p style="margin:0.2in 0 .03in;line-height:1.25">(b) Use the standard algorithm. 704,020 − 358,647.</p>
 
 <div style="height:2.6in"></div>
 

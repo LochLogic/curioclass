@@ -35,7 +35,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.55in;box-sizing:border-box;padding-top:0.21in;line-height:1.1"><strong>Other shelf:</strong></div>
 
-<p style="margin:0.2in 0 .03in;line-height:1.25">(e) Show or tell how “5 more” than 16 is different from “5 times as many” as 16.</p>
+<p style="margin:0.2in 0 .03in;line-height:1.25">(e) Show or tell how “5 more cups” is different from “5 times as many cups.”</p>
 
 <div style="height:1.0in"></div>
 
