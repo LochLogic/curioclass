@@ -240,4 +240,7 @@ from_day,to_day,what,where,minutes,error,note
 156,158,s06-X156,Warm-up,2,L,Held over the day 157 check. A right answer is read aloud.
 156,158,s06-E2,On your own,3,M,A star on one box. A right answer to every letter is on the cards in Together.
 157,158,s06-E3,On your own,3,H,A star on one box. A right answer to every letter is on the cards in Together.
-158,160,s06-X158,Any free minute,1,K,One written line. The slip has no score.
+158,160,s06-X158,Warm-up,1,K,"One written line, and a right answer read aloud. The slip has no score."
+159,160,c2-E159a c2-E159b c2-E159c,On your own,5,H,First group. It also takes check errors I and C.
+159,160,c2-E159d c2-E159e c2-E159f,On your own,5,J,Second group. It also takes check error K.
+159,160,c2-E159g c2-E159h,On your own,5,L,Third group. It also takes check error M.
