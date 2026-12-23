@@ -32,7 +32,7 @@ Keep these teacher directions separate from children's choices. Before class dra
 
 ## Day 55
 
-**X55a.** Draw the failed send, with the flap light aimed up at the ceiling and not at the low card by the friend, and three fixes. Do not read this line aloud. Everyone signals one.
+**X55a.** Draw the failed send, with the flap light aimed up at the ceiling and not at the low card by the friend, and three fixes. Do not read this line aloud. Everyone signals one. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
 
 "Invented for practice. A pictured trial of the flap light failed: the friend marked a different card. Look at what happened. The first picture: aim the light down at the low card. The second picture: shout louder. The third picture: change the message. Touch the step to fix."
 

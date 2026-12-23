@@ -27,7 +27,7 @@ All trace the dates before showing their choice.
 
 ## Day 12
 
-**Picture 12a, not read aloud.** The joined leaf is held up on its stem and tilted toward the window. The fallen leaf lies flat on the sill.
+**Picture 12a, not read aloud.** The joined leaf is held up on its stem and tilted toward the window. The fallen leaf lies flat on the sill. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
 
 **Item s02-X12a.** Invented for practice. Here are two leaves of a vine by a window. Look at each leaf. Touch the leaf that the plant can use to face the light.
 

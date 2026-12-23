@@ -26,7 +26,7 @@ Keep these teacher directions separate from children's choices. Before class dra
 
 ## Day 49
 
-**X49a.** Draw two cups joined by a long straight string, its ends taped inside the cups; a small box with its paper top lying off beside it; a flashlight with a cardboard flap taped flat over the whole lens. Do not read this line aloud. Collect all choices before revealing the next prompt.
+**X49a.** Draw two cups joined by a long straight string, its ends taped inside the cups; a small box with its paper top lying off beside it; a flashlight with a cardboard flap taped flat over the whole lens. Do not read this line aloud. Collect all choices before revealing the next prompt. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
 
 "Invented for practice. Three pictures of message devices. First: two cups and a string. Second: a small box and its paper top. Third: a flashlight and a cardboard flap. Look at how each one is put together. Touch the one that could send a message now."
 

@@ -30,7 +30,7 @@ Sketch each record and read the choices in order. Cover the whole missing look. 
 
 **s01-X8a.** Invented for practice. A sun strip shows a cornfield on the left, a tall pine in the middle and a train station on the right. At look one the sun is low above the cornfield. Look two is covered. At look three the sun is lower above the train station. Touch where the sun was at look two. Cards: low above the cornfield; high above the tall pine; lower above the train station.
 
-**Picture 8b, not read aloud.** A pale moon high over a bridge in a bright sky, with a clock at two.
+**Picture 8b, not read aloud.** A pale moon high over a bridge in a bright sky, with a clock at two. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
 
 <!-- keyread: choices s01-X8b -->
 

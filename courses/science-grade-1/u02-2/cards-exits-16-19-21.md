@@ -13,7 +13,7 @@ For day 16, copy the original plan one into the drawing box on the half ticket b
 
 ## Day 16
 
-**Pictures 16a, not read aloud.** Plan one: wide root-like feet that end above the table. Plan two: wide root-like feet that rest on the table.
+**Pictures 16a, not read aloud.** Plan one: wide root-like feet that end above the table. Plan two: wide root-like feet that rest on the table. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
 
 **Item s02-X16a.** Invented for practice. Two paper lighthouse plans, both with wide root-like feet. Look at where the feet end in each plan. Touch the plan whose feet can hold it up. Cards: plan one; plan two.
 
