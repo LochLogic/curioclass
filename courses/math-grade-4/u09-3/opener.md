@@ -33,7 +33,7 @@ Copy Parts and Wholes and the exit slip for day 138 at 100 percent. Cut the slip
 
 ## Test one page
 
-Print one copy of Where Lines Cross at 100 percent, with "fit to page" turned off. On side 2, the level line in problem 4 should be about 11.2 centimeters long, and angle u should measure 72 degrees. If the line is shorter, fix the print setting before you copy any class set. A page that prints small still has true angles, but its rays may not reach the marks on a protractor.
+Print one copy of Where Lines Cross at 100 percent, with "fit to page" turned off. On side 2, the level line in problem 4 should be about 11.2 centimeters long, and angle u should measure 61 degrees. If the line is shorter, fix the print setting before you copy any class set. A page that prints small still has true angles, but its rays may not reach the marks on a protractor.
 
 Board Figures has one side for each day. It shows the drawings that you put on the board, with their numbers and letters and with no answers. Copy a figure large, or show it with a projector. A sketch by eye is close enough, because the numbers are written on it.
 
