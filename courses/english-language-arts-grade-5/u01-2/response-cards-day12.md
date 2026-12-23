@@ -33,7 +33,7 @@ Write the letter for the line about the model.
 
 Circle your agreed role.
 
-Reader    Questioner    Summarizer
+Evidence-finder    Questioner    Summarizer
 
 ### Reply and conclusion
 
