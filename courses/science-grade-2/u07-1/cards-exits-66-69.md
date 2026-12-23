@@ -20,9 +20,9 @@ Prepare one set per child. Give children only the current picture and cut choice
 | There are no worms here. | Pip did not see worms and some may be hiding. |
 |---|---|
 
-**Picture b.** On bare ground show a dandelion, a snail, an ant and a stone.
+**Picture b.** On bare ground show a dandelion, a snail, an ant and a stone. Do not say what the card shows.
 
-**Say.** Look at a patch card from a one-minute survey. It shows a dandelion, a snail and an ant on the ground, and a stone. Draw each living thing the card shows on your inventory line.
+**Say.** Look at a patch card from a one-minute survey. Draw each living thing the card shows on your inventory line.
 
 ## Day 67
 

@@ -164,7 +164,6 @@ s01-X3a,e67109d7fccf25a6,b9250dc2c13832f1,science-grade-1-u01-20261223-1,2026-12
 s01-X4c,f0f97fc9a80ec7b4,cd4e7120028380a4,science-grade-1-u01-20261223-1,2026-12-23,courses/science-grade-1/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.59bd0a136c9b338f
 s01-X5c,2fb9ee10fcb7b8e5,4498b22c76463a05,science-grade-1-u01-20261223-1,2026-12-23,courses/science-grade-1/u01-2/cards-exits-5-6.md=be3b0c44298fc1c14.72ff878e9d0a189f
 s01-X8b,775af9df4ec96e3b,ab61c3c236a2317b,science-grade-1-u01-20261223-1,2026-12-23,courses/science-grade-1/u01-2/cards-day8-fresh.md=be3b0c44298fc1c14.5f77a6a2d2727dfd
-s02-X12a,d8b9a59369138e57,7491e47367e2d22b,science-grade-1-u02-20261223-1,2026-12-23,courses/science-grade-1/u02-1/cards-exits-10-15.md=be3b0c44298fc1c14.cdabf3307931ee70
 s02-X16a,ca78ce91529ae143,94b1c60d9c21bb15,science-grade-1-u02-20261223-1,2026-12-23,courses/science-grade-1/u02-2/cards-exits-16-19-21.md=be3b0c44298fc1c14.4728b4a194efbdc4
 s02-X18a,e7f4bc42b9b9ef7a,5ba0966384c64825,science-grade-1-u02-20261223-1,2026-12-23,courses/science-grade-1/u02-2/cards-exits-16-19-21.md=be3b0c44298fc1c14.6beb49d3afabca24
 s03-X22a,78366e6e5743a533,5e14ee524d0b3a8f,science-grade-1-u03-20261223-1,2026-12-23,courses/science-grade-1/u03-1/cards-exits-22-27.md=be3b0c44298fc1c14.142f6b70a69921a6
@@ -183,4 +182,5 @@ s06-X51a,47b378b7905ebccc,bdba7bd12942f124,science-grade-1-u06-20261223-1,2026-1
 s06-X55a,668a836f5205ca8c,e65df214b9b0d6d7,science-grade-1-u06-20261223-1,2026-12-23,
 s08-X65a,c8f8df96c5d3a47b,cbb5c425cd3d0b61,science-grade-1-u08-20261223-1,2026-12-23,courses/science-grade-1/u08-1/strips-exits-63-65.md=be3b0c44298fc1c14.5398235d7cd84453
 s02-X18b,5dab194661bdf22c,e5eec04c8d090e6a,science-grade-1-u02-20261223-2,2026-12-23,courses/science-grade-1/u02-2/cards-exits-16-19-21.md=be3b0c44298fc1c14.4a849f45777dad99
-s08-X9a,5a5a2485361f9628,85b8e2b07513220a,science-grade-1-u08-20261223-2,2026-12-23,courses/science-grade-1/u08-1/strips-exits.md=be3b0c44298fc1c14.1d5f78b6e7b3e75b
+s02-X12a,f2b891ddee499cc5,7491e47367e2d22b,science-grade-1-u02-20261223-1,2026-12-23,courses/science-grade-1/u02-1/cards-exits-10-15.md=be3b0c44298fc1c14.45dbd5bca14f563a
+s08-X9a,dcf31f3569dd06ad,d8808544365aa6c3,science-grade-1-u08-20261223-1,2026-12-23,courses/science-grade-1/u08-1/strips-exits.md=be3b0c44298fc1c14.1d5f78b6e7b3e75b

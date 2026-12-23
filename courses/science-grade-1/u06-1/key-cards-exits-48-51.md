@@ -18,5 +18,5 @@ Check every child on every prompt. Scan one held response at a time across the r
 - X50a. Third, touching blocks. A gap suggests error E. Record overlap separately.
 - X50b. Five fingers for five crayons counted once each.
 - X50c. Two, message. Keep wait at both marks. Hands move apart to show that only distance changes.
-- X51a. Second pair. Only distance changes. First suggests error D.
+- X51a. Second pair. Only distance changes there. In the first pair the signal changes too. Choosing the first pair suggests error D.
 - X51b. Third, same device and signal farther away. Look for moving only the mark. Stopping suggests error C and changing the signal suggests error D.

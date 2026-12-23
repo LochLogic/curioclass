@@ -50,9 +50,9 @@ Keep these teacher directions separate from children's choices. Before class dra
 
 ## Day 51
 
-**X51a.** Draw both pairs. First pair: the same card at both marks, but a different signal at the farther mark. Second pair: the same card and the same signal at both marks. Do not read this line aloud. All signal a pair and say and show what changed.
+**X51a.** Draw both pairs. First pair: the same card at both marks, but a different signal at the farther mark. Second pair: the same card and the same signal at both marks. Do not read this line aloud. All signal a pair, and then say and show what is wrong with the other pair.
 
-"Invented for practice. Here are two pictured trial pairs, each with a near mark and a farther mark. Look at the card and the signal the sender uses at each mark. Touch the pair that shows whether distance changes what the friend gets. Then say what changed in that pair."
+"Invented for practice. Here are two pictured trial pairs, each with a near mark and a farther mark. Look at the card and the signal the sender uses at each mark. Touch the pair that shows whether distance changes what the friend gets. Then say what is wrong with the other pair."
 
 **X51b.** Draw the three next steps. All signal one and say and show what changes.
 
