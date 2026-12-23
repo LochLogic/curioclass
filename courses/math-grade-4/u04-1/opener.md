@@ -21,14 +21,14 @@ A dime is one tenth of a dollar. It is not one cent. A penny is one hundredth of
 
 ## Before day 45
 
-Copy Shade and Name with the Square Board on its other side, on two sides, at 100 percent. Each student needs a math folder, a sheet protector and a dry-erase marker, or a sheet of paper. Copy each day's sheet and exit slip the day before. Put the unit's words on a wall list, each with a picture: tenth, hundredth, equal. Send the family note on day 45.
+Copy Shade and Name with the Square Board on its other side, on two sides, at 100 percent. Each student needs a math folder, a sheet protector and a dry-erase marker, or a sheet of paper. Copy each day's sheet and exit slip the day before. Hang an empty wall list. The words go on it in class, each with a picture: tenth, hundredth and equal on day 45, and decimal point on day 48. Send the family note on day 45.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
 | 45 | Shade and Name, with the Square Board | Sheet protectors |
 | 46 | Tenths Into Hundredths | Square Boards |
 | 47 | Past One | Square Boards, two lists on the board |
-| 48 | Thin Cards and Coins | Boards, drawn coins |
+| 48 | Thin Cards and Coins | Square Boards, drawn coins |
 
 ## Errors to watch
 
