@@ -1170,9 +1170,25 @@ def unlabel(body):
     return re.sub(r'<p[^>]*>\s*</p>', '', new) if new != body else body
 
 
+_NOT_TEXT = re.compile(r'(<(style|script)\b.*?</\2\s*>|<[^>]*>)', re.S | re.I)
+_MIXED_FRAC = re.compile(r'(?<![\d.,/])(\d+)(<span class="frac"><span>[^<]*</span><span>[^<]*</span></span>)')
+
+
+def keep_mixed(body):
+    """Keep a whole number and its fraction on one line (L248): "2 3/8 meters" split at a line end reads as 3/8.
+    A typed one gets a no-break space, a stacked one a no-break span. Tags, styles and scripts are left alone."""
+    out, at = [], 0
+    for m in _NOT_TEXT.finditer(body):
+        out += [re.sub(r'(?<![\d.,/])(\d+) (?=\d+/\d+(?![\d/]))', '\\1\u00a0', body[at:m.start()]), m[0]]
+        at = m.end()
+    out.append(re.sub(r'(?<![\d.,/])(\d+) (?=\d+/\d+(?![\d/]))', '\\1\u00a0', body[at:]))
+    return _MIXED_FRAC.sub(r'<span style="white-space:nowrap">\1\2</span>', ''.join(out))
+
+
 def page(title, body, cls):
     if young(WORD_AT[0]):
         body = unlabel(body)
+    body = keep_mixed(body)
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
             'content="width=device-width,initial-scale=1"><title>%s</title><style>%s</style></head>'
             '<body class="%s">%s</body></html>' % (html.escape(title), CSS, cls, body))
@@ -4121,6 +4137,10 @@ def self_test():
                 ['Read [[s01-X6a]]. Return each slip tomorrow.'], ['[[s01-X6a]] Do not return each slip.'],
                 ['[[s01-X6a]] Return each slip if time allows.'], ['[[s01-X6b]] Return each slip.']):
         assert not back(*bad), bad
+    assert keep_mixed('<p>cut 2 3/8 meters, 3/8 of 4, 12 of 3/4</p>') == '<p>cut 2\u00a03/8 meters, 3/8 of 4, 12 of 3/4</p>'
+    assert keep_mixed('<style>a{flex:1 1/2}</style><i title="2 3/8">x</i>') == '<style>a{flex:1 1/2}</style><i title="2 3/8">x</i>'
+    assert keep_mixed(stacked('6 3/4 in')).startswith('<span style="white-space:nowrap">6<span class="frac">')
+    assert keep_mixed(stacked('3/4 in')) == stacked('3/4 in')
     print('lesson.py self-test: ok')
     return 0
 
@@ -4134,6 +4154,9 @@ def main(a):
         raise SystemExit(__doc__)
     if a[0] == 'build' and any(not x.startswith('-') for x in a[1:]):
         raise SystemExit('lesson.py build takes no page names: it builds every course (2026-11-30). Nothing was built.')
+    if a[0] == 'check' and len(a) > 1:   # it used to check every course and never say so (L246)
+        raise SystemExit('lesson.py check takes no names: it checks every course. For one course, or some of its days, '
+                         'use lesson_course.py. Nothing was checked.')
     bad = 0
     files = day_files()
     for c in sorted({p.parent.parent.name for p in files}):
