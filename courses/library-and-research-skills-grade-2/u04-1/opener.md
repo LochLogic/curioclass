@@ -29,7 +29,7 @@ If children ask about real plants, these facts come from sources we checked. A b
 |---|---|---|
 | The child puts the color of the sign on the poster. | A | Read the class question over the note and ask whether it answers. |
 | The child leaves out the credit. | B | Trace the finding back to the cover or the speaker, then add the credit. |
-| The child says, “Nice colors!” about a poster. | C | Cover the border and follow the information. |
+| The child says, “Nice colors!” about a poster. | C | Cover the picture and follow the information. |
 | The child gives a star to the drawing. | D | Move the star from the art to a step, such as checking. |
 | The child asks the gardener about a game. | E | Point to the garden topic and change the question. |
 | The child asks what was just answered. | F | Cross out what the reply settled and ask what is still open. |

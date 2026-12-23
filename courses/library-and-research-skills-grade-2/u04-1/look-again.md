@@ -54,7 +54,7 @@ The helper said, “I put a number on each.” What can we ask now?
 
 What did the poster teach?
 
-<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 44" width="100%" height="44" role="img" aria-label="Two cards side by side"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="292" height="40" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="148" y="29" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Nice border!</text><rect x="306" y="2" width="292" height="40" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="452" y="29" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Each pot has a number.</text></g></svg></div>
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 44" width="100%" height="44" role="img" aria-label="Two cards side by side"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="292" height="40" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="148" y="29" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Nice colors!</text><rect x="306" y="2" width="292" height="40" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="452" y="29" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Each pot has a number.</text></g></svg></div>
 
 What did the poster say?
 

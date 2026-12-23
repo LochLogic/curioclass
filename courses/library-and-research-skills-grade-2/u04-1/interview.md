@@ -14,7 +14,7 @@ Say this credit aloud first. Then read in role, one line for each question.
 
 ## About the bee
 
-| If a trio asks | Read only this | Then a trio could ask |
+| If a trio asks | Read only this | Another question with a reply here |
 |---|---|---|
 | Where did the bee land? | I left flowers growing by the gate. I saw a bee land on the white flowers. | How long did it stay? |
 | How long did it stay? | It stayed on one bloom while I counted to ten. | Where did it go next? |
@@ -24,7 +24,7 @@ Say this credit aloud first. Then read in role, one line for each question.
 
 ## About plant care
 
-| If a trio asks | Read only this | Then a trio could ask |
+| If a trio asks | Read only this | Another question with a reply here |
 |---|---|---|
 | How do you know when to water? | I water the pots when the soil feels dry. | How do you check the soil? |
 | How do you check the soil? | I touch the soil with one finger to check. | Why do you turn the pots? |

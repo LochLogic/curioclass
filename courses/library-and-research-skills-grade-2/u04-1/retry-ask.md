@@ -14,4 +14,6 @@ What more could you ask about the tie?
 
 {sketch}
 
+My listener writes my words here. ________________________________
+
 We made up this page for practice.
