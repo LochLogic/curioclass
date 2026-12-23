@@ -65,11 +65,11 @@ Give courses/social-studies-grade-5/u05-4/x72.md with the half slip. Use the ite
 
 ## Day 73
 
-Give courses/social-studies-grade-5/u05-4/packet-73.md with the student page. Use P for Q1 and Q1b, H for Q2 and Q2b, T for Q3a, Q3b, Q3bd and Q3c and R for Q4 and Q4b. Say “Use short phrases or arrows. You can use a line more than once.”
+Give courses/social-studies-grade-5/u05-4/packet-73.md with the student page. Use P for Q1 and Q1b, H for Q2 and Q2b, T for Q3a, Q3b, Q3bd and Q3c and R for Q4 and Q4b. Say “Work alone. Keep the sources beside you. Use phrases, arrows or short sentences. Use the numbered lines in P for the table. The promise has its own space.” Say that H and the modern schooling and crossing situations in T are made up.
 
 ## Day 74
 
-Give courses/social-studies-grade-5/u05-4/packet-74.md with the student page. Use W for Q5. For Q6a use the congressional proposal route with state legislatures. Use Chart 74 and the amendment summaries for Q6b. Use A, B and IV for all Q7 prompts. Use Q7claim, Q7find, Q7cite and Q7c together as directions for a single paragraph. Say “Write one paragraph for the last argument. You may refer to your earlier answers.”
+Give courses/social-studies-grade-5/u05-4/packet-74.md with the student page. Use W for Q5. Use Chart 74 and the amendment summaries for Q6b. Use A, B and IV for all Q7 prompts. Use Q7claim, Q7find, Q7cite and Q7c together as directions for a single paragraph. Give a ruler for Q8. Say “Work alone. The ten cases in Chart 74 are made up. The timeline and the road, ferry and market are made up too. Use your ruler for the timeline. The summaries are for reference throughout. Use the space with the matching case number. Turn over after case three. The last four directions go together in one paragraph.”
 
 ## Day 75
 

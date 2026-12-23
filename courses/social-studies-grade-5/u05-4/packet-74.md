@@ -25,11 +25,6 @@ Chart 74 Invented for practice
 9. Unlisted right declared lost.  
 10. Congress sets a town library's hours.  
 
-Timeline 74 Invented for practice
-
-Invented for practice. Your timeline runs from 1800 to 1840 in equal 10-year spaces. Place a mill (1804), a bridge (1815), a school (1822) and a library (1838).  
-Invented for practice. A road was built from 1806 to 1812. A ferry ran from 1814 to 1820. A market ran from 1809 to 1830. Name two that went on at the same time, with the years they shared.  
-
 Amendment summaries
 
 I. Religion, speech, press, peaceable assembly, petitions.  

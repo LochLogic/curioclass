@@ -11,49 +11,39 @@ credit: Curio Class original writing, CC BY 4.0. Historical excerpts are public 
 
 Invented for practice. Congress passes a coinage bill. The President rejects it. Both houses reconsider. Explain how Congress can pass this bill over the objection.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
 ## R75-2
 
-Invented for practice. An unmarried shop owner controls her property. A national document promises liberty without granting equal property rights. Explain why this ownership does not establish equal national guarantees.
+Invented for practice. In 1790 an unmarried woman owns a shop. A classmate says this proves the original Constitution gave all women equal property rights. Give two reasons the classmate is wrong.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
 ## R75-3
 
-Invented for practice. Congress proposes through two-thirds of each house. Give the missing state threshold and who ratifies on the Bill of Rights route.
+Invented for practice. Congress proposes a change by two-thirds of each house. On the Bill of Rights route, who must ratify it and how many must agree? Include the President's role.
 
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
-_______________________________________
-
----
+<div style="break-before:page"></div>
 
 ## R75-3a
 
 Invented for practice. State legislatures complete ratification. What vote did each house need to propose this change?
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
 ## R75-4
 
-Invented for practice. Ninth Amendment in brief. Listing some rights does not cancel other rights people keep. Explain what this provision protects.
+Invented for practice. An official says the Constitution does not list this right, so people lost it. Use the Ninth Amendment to explain what is wrong with this reasoning.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
@@ -61,6 +51,4 @@ _______________________________________
 
 Invented for practice. A headline says peaceable-assembly protection also protects violent attacks. Correct the headline using the provision's limit.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
