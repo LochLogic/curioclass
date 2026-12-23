@@ -1,0 +1,137 @@
+item_id,task,key,run,date,pages
+s01-A13,1de21c9195fc90a9,58d3da76820acbac,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d019.md=be3b0c44298fc1c14.5a03a978ac601fa0
+s01-A14,8566a6bc001efd26,67db184a47af3876,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/check-day-19-art-spec.md=be3b0c44298fc1c14.815c701380ac1ae2; courses/english-language-arts-grade-3/u01-4/d019.md=be3b0c44298fc1c14.5a03a978ac601fa0
+s01-A15,69b7d1c5e178e09a,c11b15f001fa45d9,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d019.md=be3b0c44298fc1c14.5a03a978ac601fa0
+s01-A16,a5653db440b49a2e,bf86ab99f1c040b8,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d019.md=be3b0c44298fc1c14.5a03a978ac601fa0
+s01-A17,93c5b5b0ab106fd7,d794419b0ad40b3e,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d019.md=be3b0c44298fc1c14.5a03a978ac601fa0
+s01-A18,6724a5df94f89ffd,1846fc35b1ec6d84,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d019.md=be3b0c44298fc1c14.5a03a978ac601fa0
+s01-A19,1746b824d72e4593,9ece635fbdc85e5c,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A2,a529b47cba8be823,8c1f5919358b6868,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d009.md=be3b0c44298fc1c14.beb0cc7e5c9412d1
+s01-A20,e59b61186e734e5c,402fda42f1373ca7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A21,e59fe3247ba6cdd2,bfd5091170f01fc6,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/audit-card-day-24.md=be3b0c44298fc1c14.5fb37709fe03a681; courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A22,31a67ac6553a5210,e200e0365c44083e,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/audit-card-day-24.md=be3b0c44298fc1c14.5fb37709fe03a681; courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A23,d676fe3dc1f69e65,1692b12d17e68352,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/audit-card-day-24.md=be3b0c44298fc1c14.5fb37709fe03a681; courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A24,5d3ea2b0cbf03a91,09b8d15bc2ab9a0f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/audit-card-day-24.md=be3b0c44298fc1c14.5fb37709fe03a681; courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A25,4752d5f6b8df7fda,2898128c43959ff7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/audit-card-day-24.md=be3b0c44298fc1c14.5fb37709fe03a681; courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A26,36886c601ea01c43,316b1894c631ba09,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/audit-card-day-24.md=be3b0c44298fc1c14.5fb37709fe03a681; courses/english-language-arts-grade-3/u01-5/d024.md=be3b0c44298fc1c14.718a47e4e9c16b66
+s01-A27,305495957581105f,e8bdaaac3d56dd04,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d028.md=be3b0c44298fc1c14.e928614ecf365f4d
+s01-A28,d392d177f754e164,8dbb089548a774d1,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d028.md=be3b0c44298fc1c14.e928614ecf365f4d
+s01-A29,b1f753836ca3bc91,ddca65d9a67ebd3f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d028.md=be3b0c44298fc1c14.e928614ecf365f4d
+s01-A3,54758c834826e8e8,756739722e977e6b,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d009.md=be3b0c44298fc1c14.beb0cc7e5c9412d1
+s01-A30,93db906f8e45d60b,95c8bb8dd0a7bf7a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d028.md=be3b0c44298fc1c14.e928614ecf365f4d
+s01-A31,cc5f7f12273e03e3,e38b72bb9fd734a4,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d028.md=be3b0c44298fc1c14.e928614ecf365f4d
+s01-A32,c3632f5d5258422e,004fe55a7c2c8a5a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d028.md=be3b0c44298fc1c14.e928614ecf365f4d
+s01-A33,018c83ec821706e1,51465e90d3405aa7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/word-check-day-30.md=be3b0c44298fc1c14.75208e305394d695
+s01-A34,6fa443340a9a5cf6,30e5c78b76876ca7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/word-check-day-30.md=be3b0c44298fc1c14.75208e305394d695
+s01-A35,f7d70cba3f6c4500,c62285deede978d9,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/recording-picture-set-and-signup-day-34.md=be3b0c44298fc1c14.c791994f6c06c498; courses/english-language-arts-grade-3/u01-8/d035.md=be3b0c44298fc1c14.acb6392dddfd8514
+s01-A36,564e188b66137db3,e547a7b795f44a11,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/recording-picture-set-and-signup-day-34.md=be3b0c44298fc1c14.c791994f6c06c498; courses/english-language-arts-grade-3/u01-8/d035.md=be3b0c44298fc1c14.acb6392dddfd8514
+s01-A38,dfef8f8b144e1964,475464cb742fa9b2,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/recording-picture-set-and-signup-day-34.md=be3b0c44298fc1c14.c791994f6c06c498; courses/english-language-arts-grade-3/u01-8/d035.md=be3b0c44298fc1c14.acb6392dddfd8514
+s01-A39,c6c1722c25c1ac74,5c12f078766d9037,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A4,81d19581702308de,3a666352ff4a4ee2,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d009.md=be3b0c44298fc1c14.beb0cc7e5c9412d1
+s01-A40,6fa52d5f9efc1783,d37eed37899cec37,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A41,66056344f2af32bc,b403ede88918c8e5,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A42,4732a42869e15d2b,9f3d45609888d710,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A43,09f1546f2af71269,667ea7d866cb05ac,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/art-spec-days-36-and-38.md=be3b0c44298fc1c14.d65ec7c675974c37; courses/english-language-arts-grade-3/u01-8/d036.md=be3b0c44298fc1c14.278db91a32b566b1
+s01-A44,cc1dc4a70e9ec62e,0f8b1f86257f02c3,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A45,fc972b113471ff12,95226c7b09612d57,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A46,083c98fab9dc6c98,3466b5931a69f1e5,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A47,5457f0a8645abdd8,3c6e9a7fdc8b604a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A48,5e058bb66387cc09,ba6e60bb340255fa,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A49,13aeb47d0c7659e5,c6537405b2079b73,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A5,7bcc9d8cfac181b3,ab86dc1af4fd66aa,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d009.md=be3b0c44298fc1c14.beb0cc7e5c9412d1
+s01-A50,3c8dd0c69ada4907,177fc037bc1e2ede,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A51,d9789062ea9326f8,9687f33a6497f383,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/plan-frame-day-30.md=be3b0c44298fc1c14.0bcece96d5e6bada; courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A52,eded81d4befff1d3,ff68e1151ae85d1b,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A53,8380c24543d48069,07b5c66b9db5f1fb,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A54,be807d1ac50c171b,9a1760be996cd535,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A55,292585fde21e8432,0ddaffbc66d0ed08,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d037.md=be3b0c44298fc1c14.56b23f98c5cae1d7
+s01-A56,9f0a0c2b98b79bfb,19f5dbeac3d84cad,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A57,8411aa4dd99018cb,8836e0d1d6046e8f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A58,af13bc5fe4f8f02e,788f54abde02f7be,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A6,ed44009b2c7bf4b2,ba2fed065a62f6a0,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d013.md=be3b0c44298fc1c14.4b76d1a5afd271e8
+s01-A60,cff09a1cf339aa08,80d3d51e396e03af,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A61,9bdc22eecfe7b849,4d1835b52b8dbae5,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A62,b44e781e8d993f49,1a7ca526611ece6f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/art-spec-days-36-and-38.md=be3b0c44298fc1c14.d65ec7c675974c37; courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A63,02bbaa3f428d76d4,d6a6ba017642cbec,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A64,aacdefadb3074bf2,dd209206ad98a253,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A65,141a9b5d7bda8405,702da9d1ba81b99a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A66,93ea6833bdedab20,342f208251ef48a0,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A67,6918cabb949cf789,c17c03a07f984833,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A68,26a5e859412102da,600f878932241513,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A69,34c703625a6722eb,6c88ee8dd688f88b,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A7,bcd2c7066e8c84f8,435c0cc45e0e6db4,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d013.md=be3b0c44298fc1c14.4b76d1a5afd271e8
+s01-A70,43b550f833b43cad,12dfabbdba9d0861,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-A71,d5081b3a5eb66c86,00e0f8548cd4e976,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/bookmark-strip-day-38.md=be3b0c44298fc1c14.1ad3185f2cfc95c2; courses/english-language-arts-grade-3/u01-8/d038.md=be3b0c44298fc1c14.bc00763998308bde
+s01-A72,41236b5c70f8cc1a,8a7fc1fac2ded688,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/plan-frame-day-30.md=be3b0c44298fc1c14.0bcece96d5e6bada; courses/english-language-arts-grade-3/u01-8/d036.md=be3b0c44298fc1c14.278db91a32b566b1
+s01-A8,ae0e912aef814d0a,8dc0084d0f7e4ab5,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d013.md=be3b0c44298fc1c14.4b76d1a5afd271e8
+s01-A9,c41898c9df7b2cc9,1645395624eb4deb,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d013.md=be3b0c44298fc1c14.4b76d1a5afd271e8
+s01-SK1,5f3c47b95481d632,3387ce2963889c80,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/d001.md=be3b0c44298fc1c14.1d0b81f220b1ec8a
+s01-SK10,8ee77a0baf18ce5e,253d1508df1946c5,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d010.md=be3b0c44298fc1c14.c9b43975cb0ce91a
+s01-SK11,cd5535bb4b97a32f,c68285cd49337c3f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d011.md=be3b0c44298fc1c14.ac4b38a63c79c084
+s01-SK12,76efcffe24e6c20d,b297295382d3173f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-3/d012.md=be3b0c44298fc1c14.c31819a9847bd621
+s01-SK14,4cf5c1697c05b9c9,3cab76bfb973b258,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d014.md=be3b0c44298fc1c14.d8381bc68b16c69b
+s01-SK15,dba6c489fdd855bd,5fe47e69e418cc86,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d015.md=be3b0c44298fc1c14.bd05ea4f177f4ee5
+s01-SK16,5f621482a6510490,ef1a7a55720486c8,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d016.md=be3b0c44298fc1c14.d164686ce740c561
+s01-SK17,132e0bf99427bfb8,0565c52c3331d242,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d017.md=be3b0c44298fc1c14.37311338531c874b
+s01-SK18,55018173c0917313,f955e256cb7d1516,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/d018.md=be3b0c44298fc1c14.d22d48b281d0f5a6
+s01-SK2,bfd12e72a31f9af6,0a9a3d492f05829a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/d002.md=be3b0c44298fc1c14.438ae98cf4ce7f9c
+s01-SK20,d5435692544ce18c,04aab02ac7362ba6,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/d020.md=be3b0c44298fc1c14.bce62136b1f82061
+s01-SK21,89bab4ee38b56a74,41235f1a4f6b42df,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/d021.md=be3b0c44298fc1c14.9fc6262ba56dc3f8
+s01-SK22,e3b34626e91068f6,cbd2e5ff31bb4ce4,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/d022.md=be3b0c44298fc1c14.e3b0c44298fc1c14
+s01-SK23,87374e188d0fe519,4411241ae8093165,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/d023.md=be3b0c44298fc1c14.912ad977e66fae37
+s01-SK26,8cdc1e9b301a4807,ea6ec1509a656fdd,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d026.md=be3b0c44298fc1c14.fd70f0a6a3520b59
+s01-SK27,5ec7ffd78daa94a1,866db30d8f6df622,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/d027.md=be3b0c44298fc1c14.962ba9196106b7ba
+s01-SK3,388e58b3437f648d,407ec86a0236dff0,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/d003.md=be3b0c44298fc1c14.49962b9d7d47e316
+s01-SK30,8e225b0a49c74802,a681e6b8e751f6ca,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/d030.md=be3b0c44298fc1c14.0acc34048cae2589
+s01-SK31,ea7e1f5b3c3eb46b,1d025e5e5dba4307,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/d031.md=be3b0c44298fc1c14.40503ec85f732ddc
+s01-SK32,a95426d3ff792e75,90983ac3d7ec79e9,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/d032.md=be3b0c44298fc1c14.4d8c000679df4d7f
+s01-SK33,a2484b176dc01618,a0553b939befc40c,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/d033.md=be3b0c44298fc1c14.e68d2a18bdd02572
+s01-SK34,4d4a2530c0cf1bfc,4534d412fff5d229,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/d034.md=be3b0c44298fc1c14.2105b867a9b7546c
+s01-SK4,418cf7fb20343ec6,888d6dacae5ec009,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/d004.md=be3b0c44298fc1c14.e72940530b3acffd
+s01-SK5,e5ac9e4631f75443,b7e913a5955dc518,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d005.md=be3b0c44298fc1c14.d2a7752e5aa91518
+s01-SK6,f0b0c9e871b9d8dd,35cd89ac45db3aaa,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d006.md=be3b0c44298fc1c14.20c0a7cf455c01f8
+s01-SK7,14d46af00d905f50,801291cd1b382f72,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d007.md=be3b0c44298fc1c14.d18176ae0885eed0
+s01-SK8,bd04539a87b0804c,63fa384da5f3238c,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/d008.md=be3b0c44298fc1c14.a7b1f597d7edb4fc
+s01-X10v2,3c09d0b441200099,9ffc4f566e1c9780,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-X11v2,69ee2196c949eb80,94495023cff8c976,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-X12v2,259e1049fb3e22ac,d2d71c4fe1797e05,english-language-arts-grade-3-u01-20261222-4,2026-12-22,
+s01-X14v2,c16be8b7c451886d,e11842a77fdc6a1f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/cards-exits-14-19.md=be3b0c44298fc1c14.250ea04d590e129e
+s01-X15v2,65a9de64d6866c32,1d0b2d71e51e6044,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/cards-exits-14-19.md=be3b0c44298fc1c14.3e2d733ae995f90b
+s01-X16,77e9ab57d8b577d7,59cf67f0950c4d8f,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/cards-exits-14-19.md=be3b0c44298fc1c14.f491806fb10276a0
+s01-X17,67d8e252f1714b6d,b09633b4eaa159bb,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/cards-exits-14-19.md=be3b0c44298fc1c14.6fa6c927f47d7364
+s01-X18v2,5885166a674d8927,2df3810cc3582847,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/cards-exits-14-19.md=be3b0c44298fc1c14.6424b225573a5c8c
+s01-X19,0ee83e6b4113f0d2,abacadd475db77f7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-4/cards-exits-14-19.md=be3b0c44298fc1c14.e0d234b5a56e4b02
+s01-X1v2,0212e315dc372eda,a0b9ac52368d63ed,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.6770a151f14a3236
+s01-X2,17d8e558f912e16e,74dc3726db4059a7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.78cf5a5540a77e6f
+s01-X20,fc1b586034e420db,c3bb78301bde8fe7,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.307744b86c82b98d; courses/english-language-arts-grade-3/u01-5/note-strips-and-frame-day-20.md=be3b0c44298fc1c14.aeb94bd48302283f
+s01-X21b,d0ce407173a3455e,5745843e6643d551,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.71bc249f5812ad69
+s01-X22,b215f6f93f78ca25,e58e42b7822a59e0,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.96085152e96ba8e9
+s01-X23,d0c4dbe426e593e4,f2de108764152d74,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.b3d6561b0b736196
+s01-X23b,83733681da2f3315,63e2d4f9bccdadf8,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.659da0592c5ad0da
+s01-X24v2,09c829d2254a13ca,a74e1621d1092133,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.716a3d826e159250
+s01-X25b,85cbcf4667c942d7,b902d836be9eaf67,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-5/cards-exits-20-25.md=be3b0c44298fc1c14.999c4b777367039c
+s01-X26b,d1a360dec1709989,016e3a6e8a1c7f12,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md=be3b0c44298fc1c14.becbd01b59828ee0
+s01-X26v2,f4b109abf7427f30,c3630a3209c17a51,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md=be3b0c44298fc1c14.2f80872c17e073bb
+s01-X27v2,1806479f5dc28ec4,c0a17dc7bed1a323,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md=be3b0c44298fc1c14.6bb20d8b5988fabd; courses/english-language-arts-grade-3/u01-6/voice-and-retelling-chart-day-27.md=be3b0c44298fc1c14.a60f594159b56eb0
+s01-X28v2,c204e0944ec10823,4cbf4cb330987d26,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md=be3b0c44298fc1c14.1fb539854bb4fe08
+s01-X29,8145e065ed038dc0,68d723e5550e30fa,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md=be3b0c44298fc1c14.6dc934d296709ee2; courses/english-language-arts-grade-3/u01-6/strategy-menu-day-29.md=be3b0c44298fc1c14.5173c728a273883c
+s01-X29b,c2b5f4a965f2c5fc,27b7f9aa6f9eedee,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md=be3b0c44298fc1c14.d2f7ee45dc6c584d; courses/english-language-arts-grade-3/u01-6/strategy-menu-day-29.md=be3b0c44298fc1c14.5173c728a273883c
+s01-X3,b1ddff0fc7368fc4,5fb577204788d240,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.da2e8c10020fb66f
+s01-X30,391b61c33758cf9a,ed68c01ba64a225c,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.8e0396be0400c277; courses/english-language-arts-grade-3/u01-7/plan-frame-day-30.md=be3b0c44298fc1c14.0bcece96d5e6bada
+s01-X30b,4ef48a4993d5c974,497f22348abac6c8,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.7b0f0409936f37b7; courses/english-language-arts-grade-3/u01-7/plan-frame-day-30.md=be3b0c44298fc1c14.0bcece96d5e6bada
+s01-X31,4853374915b9661f,fbcf10ead2e21482,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.15c0782c957a3de5
+s01-X31b,17ac8e2612581f74,cd353f0c95425d9a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.f33deb0167d0aaa0
+s01-X32,6c43d86432145df9,56f9c7b7a6972a12,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.bb6c41b81b647fed
+s01-X33,7905e6568be74db3,df508e196b324965,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.0ad6e82638395db3
+s01-X34,8327daad7e2486c0,aa3d510e17df492d,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.f9a327646058f3cd
+s01-X34b,30243ebbcb4a8d24,3a0b15fcaedcc85e,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/cards-exits-30-34.md=be3b0c44298fc1c14.cbc1375575836a93
+s01-X36,cdf3c7e3d5a1a1f7,a00b75c4f80cb874,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/plan-frame-day-30.md=be3b0c44298fc1c14.0bcece96d5e6bada; courses/english-language-arts-grade-3/u01-8/cards-exits-35-39.md=be3b0c44298fc1c14.0725ce9b9f8c577c
+s01-X37,bc443a7a50fcd9a5,b081a46071bbe805,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/cards-exits-35-39.md=be3b0c44298fc1c14.4df8da3f8cfbb186
+s01-X39,4f6261d4e447dce1,a19b57c5efe931b4,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/cards-exits-35-39.md=be3b0c44298fc1c14.1b9b59c7b3c8539d; courses/english-language-arts-grade-3/u01-8/d039.md=be3b0c44298fc1c14.89ad5d7d8129c38a
+s01-X39b,dbf56d297a17668f,61cf57b34661ba73,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-7/plan-frame-day-30.md=be3b0c44298fc1c14.0bcece96d5e6bada; courses/english-language-arts-grade-3/u01-8/bookmark-strip-day-38.md=be3b0c44298fc1c14.1ad3185f2cfc95c2; courses/english-language-arts-grade-3/u01-8/cards-exits-35-39.md=be3b0c44298fc1c14.63bd5bf38c9c9418; courses/english-language-arts-grade-3/u01-8/d039.md=be3b0c44298fc1c14.89ad5d7d8129c38a
+s01-X39c,ab4767b8cc34b168,f146d94fbf3e06d4,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-8/cards-exits-35-39.md=be3b0c44298fc1c14.4a350e13f7aae574; courses/english-language-arts-grade-3/u01-8/d039.md=be3b0c44298fc1c14.89ad5d7d8129c38a
+s01-X4v2,6fb5ef221ed1ccff,661e845fa5966353,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.eeab84a4819e8526
+s01-X5v2,cd1675aa6604abf7,414e724bf38e87c4,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/cards-exits-5-9.md=be3b0c44298fc1c14.140ea84337ec177f
+s01-X6v2,63f5338e3ff9a7ff,036b78b8edd03085,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/cards-exits-5-9.md=be3b0c44298fc1c14.82f10439d9a8f395
+s01-X7v2,268f7c717b5e08a6,4ed666815328594a,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/cards-exits-5-9.md=be3b0c44298fc1c14.af38b23d5a19d546
+s01-X8v2,235079c586607a5d,1e8cbb5f640ee3a3,english-language-arts-grade-3-u01-20261222-4,2026-12-22,courses/english-language-arts-grade-3/u01-2/cards-exits-5-9.md=be3b0c44298fc1c14.6d19596252934619
