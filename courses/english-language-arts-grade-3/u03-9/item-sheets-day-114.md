@@ -7,7 +7,7 @@ credit: ours
 ---
 # Item sheets, day 114
 
-Print the five panels on one page, then the items on a second page, for each child. Silent. The directions are read silently in the first three minutes of the first item. Read an item aloud on request, never a panel. Item 1 and the exit read the P114t panel. Item 4 uses the child's two-book map as well as the panels.
+Print the five panels on one page, then the items on a second page, for each child. Silent. The directions are read silently in the first three minutes of the first item. Read an item aloud on request, never a panel. Item 1 and the exit read the P114t panel. Item 5 uses the child's two-book map as well as the panels.
 
 ## Panel P114t (two books, transfer)
 
@@ -50,15 +50,19 @@ On the playground in spring Ben wants one team game for everyone. Ada asks who w
 
    ____________________________________________
 
-2. Read P114v. Write your judgment, Ben's and the narrator's.
+2. Read P114v. Write what Ben and the narrator think of Ada's delay. Add your own view with a reason.
 
    ____________________________________________
 
-3. Read the P114 panel. Write a question it answers, then copy the answering phrase. Then write what the author thinks about settings, and your own view.
+3. Read the P114 panel. Write a question it answers, then copy the answering phrase.
 
    ____________________________________________
 
-4. Read P114c and P114d. Write one likeness and one difference for theme, setting and plot.
+4. Read P114. Write what the author thinks about settings, then your own view.
+
+   ____________________________________________
+
+5. Read P114c and P114d. Write one likeness and one difference for theme, setting and plot.
 
    ____________________________________________
 

@@ -19,7 +19,7 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 34
 
-- **s02-X34v2.** Read the first three pages of The Park Cart aloud twice. Ask "What does the beginning of The Park Cart introduce?"
+- **s02-X34v2.** Read the first three pages of The Park Cart aloud twice. Ask "What does the beginning of The Park Cart introduce: who is in it, and what starts?"
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 
@@ -27,7 +27,7 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 35
 
-- **s02-X35.** This card gives true facts about a real person. Read aloud twice: "Mary Anning said she learned fossil collecting from her father. She became a fossil collector and dealer. Many people who knew fossils wanted her advice." Ask "Write a question the facts about Mary answer."
+- **s02-X35.** This card gives true facts about a real person. Read aloud twice: "Mary Anning said she learned fossil collecting from her father. She became a fossil collector and dealer. Many people who knew fossils wanted her advice." Ask "Write a who, what, where, when, why or how question that the facts about Mary answer."
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 

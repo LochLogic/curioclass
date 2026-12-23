@@ -204,7 +204,7 @@ town text How a Town Cleans Its Water,134,134 142 146 147 149 150 151 152,folder
 word card,135,135,room,room,"five words for the oral sample: build, heard, famous, development, important"
 word record,135,135 136 153 154 156,teacher folder,room,"the misses on the word check, by pattern, for the repair on 136"
 "exit cards, days 137 to 141",137,137 138 139 140 141,teacher folder,room,"the five exit cards, printed ""invented for practice""; piece courses/english-language-arts-grade-3/u04-5/cards-exits-137-141.md"
-card Channel Checks,137,137 138,folder,child,"g3-u4-c137, printed on side 2 of the day 137 page; kept in the folder for the day 154 checks"
+card Channel Checks,137,137 138 139,folder,child,"g3-u4-c137, printed on side 2 of the day 137 page; kept in the folder for the day 154 checks"
 "exit cards, days 142 to 145",142,142 143 144 145,teacher folder,room,"the exit cards, printed ""invented for practice"", with the second card for day 142; piece courses/english-language-arts-grade-3/u04-6/cards-exits-142-145.md"
 peer look-for strip,143,143 145,folder,pair,the partner fills the link word heard and the relationship; piece courses/english-language-arts-grade-3/u04-6/peer-look-for-strip.md
 device log,148,148 149 151 153 156,teacher folder,room,"one row for each child: text typed, file saved, question asked; light use, practice with feedback"

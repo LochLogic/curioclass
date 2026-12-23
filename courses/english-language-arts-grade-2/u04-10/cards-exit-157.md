@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.10
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 155 to 157
 
@@ -25,7 +26,7 @@ Keep the printed labels on the choices. Accept a mark on the choice or its label
 
 Hear all 30 in seat order, 14 seconds per turn including marks. Allow 10 minutes for Topic including reading and response.
 
-- **Day 157 (s04-X157).** This card is invented for practice. Read aloud twice: "Choice: set a shallow water dish with stones by the school bed. A: Pollinators need a safe place to sip. B: The dish is round." Show the two facts on strips. Say: "Mark the fact that helps the choice."
+- **Day 157 (s04-X157).** This card is invented for practice. Read aloud twice: "Choice: set a shallow water dish with stones by the school bed. A: The dish is round. B: Pollinators need a safe place to sip." Show the two facts on strips. Say: "Mark the fact that helps the choice."
 - **Day 157 (s04-X157b).** Same card. Say: "Say one sentence with an opinion, a link word and the fact that helps."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
