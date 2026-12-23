@@ -7,7 +7,7 @@ credit: ours
 ---
 # Retry Research
 
-Read the three leaves you were given. They are about a topic that is new to you. Answer only the question for your letter.
+Read the three leaves you were given. They are about a topic that is new to you. Answer only the question for your letter. A number from 3.1 to 8.2 beside N or O is a question number on your Report sheet or Research record.
 
 **E** Name one group that passed this on and one thing that changed.
 

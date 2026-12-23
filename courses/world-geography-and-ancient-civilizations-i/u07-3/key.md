@@ -31,7 +31,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X95b** They give to help people who are in need. Comments only, no score. Accept that God asks it, that wealth is a trust, or that it shows care. (AD)
 
-**s07-P95-1** It warns people who push away orphans and do not care about feeding the poor. Giving is a way to help those people. A copied line from the passage earns credit only when the student links it to giving. (AD)
+**s07-P95-1** It warns people who push away orphans and do not care about feeding the poor. Giving is a way to help orphans and people in need. A copied line from the passage earns credit only when the student links it to giving. (AD)
 
 **s07-P95-2** Pay the neighbor for the loss. Accept pay with grain.
 

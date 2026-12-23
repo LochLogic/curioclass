@@ -9,6 +9,8 @@ credit: ours
 
 <style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
 
+Name ______________________________
+
 ## Page 1
 
 **Map 1.** Four links from different times. N ↑ On K, solid lines go by land and dashed lines go by sea. Other line styles only tell links apart. Paths are simple.

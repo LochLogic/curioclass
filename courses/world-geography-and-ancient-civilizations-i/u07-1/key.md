@@ -17,7 +17,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P85-1** The card says that the family lived in Haran, but it cannot prove it alone. Accept any sentence that keeps the account and limits the proof. Accept a sentence that names what else we would need. (L U)
 
-**s07-P85-2** The same land had different names at different times. A reader might think that they were all used at once. Accept Israel and Judah for the earlier map and Palestine for the later one as details. (A)
+**s07-P85-2** The same land had different names at different times. A reader might think that they were all used at once, or that one name was always used. Accept Israel and Judah for the earlier map and Palestine for the later one as details. (A)
 
 **s07-X86** Abraham’s arrow goes from Haran to Canaan. Moses’s arrow goes from Egypt toward Canaan. Accept an arrow that starts in Mesopotamia and passes Haran. Accept a Moses arrow that ends before Canaan. Score each arrow with its label. (B)
 

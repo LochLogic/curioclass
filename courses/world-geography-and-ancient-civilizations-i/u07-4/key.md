@@ -31,7 +31,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E3-1** Let each person decide. Accept any answer about living with the difference or being sure for oneself. Card P’s last sentence copied word for word earns no credit. (U)
 
-**s07-E3-2** They did not all keep the same special days. Paul’s sentences copied word for word earn no credit. (H)
+**s07-E3-2** They did not all keep the same special days. Card P’s words copied word for word earn no credit, the note above the quote too. (H)
 
 **s07-E3-3** What every Christian did. Accept any true limit, such as which side was larger or whether a belief is true. (L)
 
@@ -57,7 +57,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E6-3** People like Paul traveled, taught and sent letters. Accept travel, letters or trade routes and roads. Card P’s words copied alone earn no credit. (AE)
 
-**s07-E6-4** Some punished or killed them. It was not the same everywhere or all the time. Score two parts, the punishment and the change by place or time. Accept for the second part any true limit, such as an emperor who told officials not to look for Christians. (Q)
+**s07-E6-4** Some punished or killed them. One emperor told officials not to look for Christians, so it was not the same all the time. Score two parts, the punishment and the change by place or time. Accept for the second part any true change by place or time. Saying only that it changed earns nothing for the second part. (Q)
 
 **s07-E7-1** He lived in Galilee under Roman rule. He taught people to love their neighbors. Score each sentence. Accept Judaea, Jewish community or Rome ruled. Accept love God, or give to God what is God’s. (F)
 
@@ -79,7 +79,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-E10-2** H is at 622 CE, inside the bar. Judge the H against the student’s own bar. It belongs near the end. (X)
 
-**s07-E10-3** They believe it is God’s message. (Y)
+**s07-E10-3** They believe it is God’s message. “It is their scripture” alone earns no credit, because the belief that it is God’s message is the reason asked for. (Y)
 
 **s07-E10-4** Profession of faith is d, prayer is a, giving is f, fasting is b, pilgrimage is c. Score each one. (AD)
 
