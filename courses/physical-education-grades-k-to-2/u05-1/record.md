@@ -10,7 +10,7 @@ exitlooks: 46;47;48;49;50;51;52;53;54;55;56;59
 ---
 # Strike, bounce, toss, choose | Private record
 
-Copy for each group of five. Use shown, shown with help or not yet seen. Leave unseen or restricted actions blank. Record access separately from prompting. Record changes in support next to each cue. Compare each child only with their own first try.
+Copy for each group of five. Use shown, shown with help or not yet seen. Use shown with help for partial or prompted evidence and note which. Leave unseen or restricted actions blank. Record access separately from prompting. Record changes in support next to each cue. Compare each child only with their own first try.
 
 ## First tries, unscored
 

@@ -10,7 +10,7 @@ exitlooks: 35;36;37;38;39;40;42
 ---
 # Feet on the ball | Private record
 
-Copy for each five. Use shown, shown with help or not yet seen. Leave unseen actions blank. Note help and access on each watch. Compare only with the same child's first tries under matching conditions.
+Copy for each five. Use shown, shown with help or not yet seen. Use shown with help for partial or prompted evidence and note which. Leave unseen actions blank. Note help and access on each watch. Compare only with the same child's first tries under matching conditions.
 
 ## Unscored first tries and practice
 
@@ -99,7 +99,7 @@ Which cone will you aim for?
 
 ## Day 41 calls
 
-**E1** Kick the still ball toward the goal.
+**E1** Kick the still ball toward the goal the way we practiced.
 
 The arrow shows which way the ball will go.
 
