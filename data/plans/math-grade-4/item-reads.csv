@@ -76,7 +76,7 @@ s03-X44,16a2b5b32efa9dda,ac73dc067a84aa33,math-grade-4-u03-20261222-1,2026-12-22
 s04-E1a,c8682fd3bf8c2b4a,d23e74b86942e81d,math-grade-4-u04-20261222-2,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-large.md=be3b0c44298fc1c14.621cee909ffeacb5; courses/math-grade-4/u04-3/assessment-packet.md=be3b0c44298fc1c14.b8e7fa77e37e2653
 s04-E1b,45ab5b5f07cf2b62,9e000d7ee9daa295,math-grade-4-u04-20261222-1,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-large.md=be3b0c44298fc1c14.9f2e84536153cd17; courses/math-grade-4/u04-3/assessment-packet.md=be3b0c44298fc1c14.6cfd92919af40163
 s04-E1c,507593173fdad0b4,57876d5793e389dd,math-grade-4-u04-20261222-3,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-large.md=be3b0c44298fc1c14.d05e664bb1c8bf48; courses/math-grade-4/u04-3/assessment-packet.md=be3b0c44298fc1c14.c253ce71218575ec
-s04-E2a,36c4837c29ab19dc,d92293495d0a02df,math-grade-4-u04-20261222-3,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-b.md=be3b0c44298fc1c14.440b8b0f301d409f; courses/math-grade-4/u04-3/assessment-packet-large-b.md=be3b0c44298fc1c14.e1cb22ef01492ae7
+s04-E2a,36c4837c29ab19dc,f717a5b1b12b19f1,math-grade-4-u04-20261222-4,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-b.md=be3b0c44298fc1c14.462ce867c6dae3da; courses/math-grade-4/u04-3/assessment-packet-large-b.md=be3b0c44298fc1c14.12ffdf6bdd6268a7
 s04-E2b,afe85d3ab6c550d8,f5898ad2faf89486,math-grade-4-u04-20261222-3,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-b.md=be3b0c44298fc1c14.c4f22cd4c00b8e14; courses/math-grade-4/u04-3/assessment-packet-large-b.md=be3b0c44298fc1c14.b887c75f02a579ed
 s04-E3a,06470888d755dc96,30dd9502d6084fb4,math-grade-4-u04-20261222-3,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-b.md=be3b0c44298fc1c14.bb34be99ea37f4cb; courses/math-grade-4/u04-3/assessment-packet-large-b.md=be3b0c44298fc1c14.70aee2a15bf514a6
 s04-E3b,8f0a7910f07f8fc5,3872f334b78e2819,math-grade-4-u04-20261222-3,2026-12-22,courses/math-grade-4/u04-3/assessment-packet-b.md=be3b0c44298fc1c14.5110938963e2c8f9; courses/math-grade-4/u04-3/assessment-packet-large-c.md=be3b0c44298fc1c14.96218a35c2bc1e7a
@@ -92,30 +92,32 @@ s04-X53,cae4fa9c5efc8d57,e87d7afb4d803f1e,math-grade-4-u04-20261222-1,2026-12-22
 s04-X55,88fe36493e253236,4e1a2acde3974727,math-grade-4-u04-20261222-1,2026-12-22,courses/math-grade-4/u04-3/exit-55.md=be3b0c44298fc1c14.8636c32aa2cd6dcb
 s05-E1a,f8fcc32214b281e8,5d447003f14f0ca7,math-grade-4-u05-20261222-1,2026-12-22,
 s05-E1b,7fb0aad96515fe1e,303ab7ffe525b083,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large.md=be3b0c44298fc1c14.efaf6438df7477b3; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.5bff7e44e17ad67f
+s05-E2a,52514737fbd5a901,955efb849fc1d8d1,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large.md=be3b0c44298fc1c14.3728509bd4d9ca1a; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.a0a2953db120c905
 s05-E2b,f445dee3373dae03,d837282f3fb9ea7e,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large.md=be3b0c44298fc1c14.128ffb8480675c00; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.d0a19d69897e3418
 s05-E2c,544e24297d182238,af1949ef96e8182c,math-grade-4-u05-20261222-1,2026-12-22,
-s05-E2d,2a4a4dabfb10faa3,913c6b08cb6c73f0,math-grade-4-u05-20261222-1,2026-12-22,
+s05-E2d,2a4a4dabfb10faa3,de482f48d80075a5,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large.md=be3b0c44298fc1c14.efaf6438df7477b3; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.5bff7e44e17ad67f
 s05-E3a,35279c8428fe3229,a25da06ec8b39406,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.217d143c46756e75; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.eb1fb63736c800e9
-s05-E3b,f52431822a79cabb,8b154531faff94cb,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.620610e2a121ca86; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.59da59de7125e464
+s05-E3b,f52431822a79cabb,0a0bd4eb8c833501,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.56db7e6863e34118; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.959b5bb25d42482c
 s05-E3c,3c79683268d1578c,f5dbcd709ae72e91,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.a2fb320a9bede90c; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.4d016e843122cc42
 s05-E4a,118125193387e7c7,182c4060545bafae,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.182adde28a9c971f; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.5bff7e44e17ad67f
 s05-E4b,1c6783af4713d85e,95385c7cfe921674,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.182adde28a9c971f; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.5bff7e44e17ad67f
-s05-E4c,1346e239dfe32137,4c8e998fdb811176,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.7e900aea5caf08b4; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.7a964da6eb26a1e9
+s05-E4c,1346e239dfe32137,a8dcfceef7b383b7,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.7e900aea5caf08b4; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.7a964da6eb26a1e9
 s05-E4d,229d9c57ffc95d2c,7f21c1839efbe814,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-4/assessment-packet-large-b.md=be3b0c44298fc1c14.581835cf92fc4107; courses/math-grade-4/u05-4/assessment-packet.md=be3b0c44298fc1c14.190ab2bcfbc28bf0
-s05-R1,0d3a2d7fe80e84df,f3e9f180943da1d4,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-4/exit-76.md=be3b0c44298fc1c14.bd838ff3abf0151c
-s05-X58,7eb54279efd11ea0,3833685d85f2cbef,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-1/exit-58.md=be3b0c44298fc1c14.b218ac76ed92ebec
-s05-X59,68398f81fc2b58de,97040488cc1f9717,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-1/exit-59.md=be3b0c44298fc1c14.342d9d8ea49574d0
-s05-X60,d9f6d108f03baf50,92bebbb0474eff52,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-1/exit-60.md=be3b0c44298fc1c14.05ef16ae18da69bf
-s05-X61,652687984f69a2f4,fa8add610314eb44,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-1/exit-61.md=be3b0c44298fc1c14.407d7a606155d8e3
-s05-X62,3dcdd9dd67a15136,5a9e2d2384da5b43,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-1/exit-62.md=be3b0c44298fc1c14.ee0a0cac0b78ce25
+s05-R1,0d3a2d7fe80e84df,411b426c17d8ab52,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-4/exit-76.md=be3b0c44298fc1c14.bd838ff3abf0151c
+s05-X58,7eb54279efd11ea0,a0626a6359385a85,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-1/exit-58.md=be3b0c44298fc1c14.b218ac76ed92ebec
+s05-X59,68398f81fc2b58de,74f5d0cb2bf810e5,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-1/exit-59.md=be3b0c44298fc1c14.342d9d8ea49574d0
+s05-X60,d9f6d108f03baf50,9874e2268bdbf4e1,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-1/exit-60.md=be3b0c44298fc1c14.05ef16ae18da69bf
+s05-X61,652687984f69a2f4,85e1e5b194619ee0,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-1/exit-61.md=be3b0c44298fc1c14.407d7a606155d8e3
+s05-X62,3dcdd9dd67a15136,25427e991527e90f,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-1/exit-62.md=be3b0c44298fc1c14.ee0a0cac0b78ce25
 s05-X63,db970dd25f5ebfcd,8af430e673d34c69,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-1/exit-63.md=be3b0c44298fc1c14.4c7c075309a79f4f
-s05-X64,7b95bde6080a10af,f5460af1a50eb440,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-2/exit-64.md=be3b0c44298fc1c14.389b2616aeb45cde
+s05-X64,7b95bde6080a10af,f49ad667b0f18cc7,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-2/exit-64.md=be3b0c44298fc1c14.389b2616aeb45cde
 s05-X65,e9bdaf69b2cadeff,0e85f0fb70b0a795,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-2/exit-65.md=be3b0c44298fc1c14.6f60fa7caef817ea
 s05-X66,56743a0538fca80b,e1fb4970bd18b320,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-2/exit-66.md=be3b0c44298fc1c14.8ec036145d946277
-s05-X67,9744e2994d61c34e,ecae057396d39d80,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-2/exit-67.md=be3b0c44298fc1c14.c1eb121efe2f36f5
-s05-X69,ca23bfd5addde120,266afe4bb92d9663,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-2/exit-69.md=be3b0c44298fc1c14.24dabd69db8a7d10
+s05-X67,9744e2994d61c34e,cf344bafbb22b73e,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-2/exit-67.md=be3b0c44298fc1c14.c1eb121efe2f36f5
+s05-X68,4313f14242dcf5d8,7df0888716c63f3d,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-2/exit-68.md=be3b0c44298fc1c14.2275e35d7f087350
+s05-X69,ca23bfd5addde120,47d83339ef60a8fa,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-2/exit-69.md=be3b0c44298fc1c14.24dabd69db8a7d10
 s05-X70,6e13407a9852603b,c93132f3fa4c4cfa,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-3/exit-70.md=be3b0c44298fc1c14.990ce379c4cbbab9
-s05-X72,6c9955a8da4aee11,28f1464d7deb816f,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-3/exit-72.md=be3b0c44298fc1c14.bac3c1a43d5f997a
-s05-X73,c9b3da7da4fa73da,a54c8ee97353d2e5,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-3/exit-73.md=be3b0c44298fc1c14.ea104a5780b1ba96
+s05-X71,b2c7eca04c2d6a81,3cc7d9d1828ce719,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-3/exit-71.md=be3b0c44298fc1c14.fdcaced9ccda7ecb
+s05-X72,6c9955a8da4aee11,02869b5f35f0b579,math-grade-4-u05-20261222-3,2026-12-22,courses/math-grade-4/u05-3/exit-72.md=be3b0c44298fc1c14.bac3c1a43d5f997a
 s05-X74,70832a2a76bb5bb2,276bd6834aa6db2c,math-grade-4-u05-20261222-1,2026-12-22,courses/math-grade-4/u05-3/exit-74.md=be3b0c44298fc1c14.04f6955c2251cbd4
 s05-X76,1537130fad8cd243,38af537f63d09a3b,math-grade-4-u05-20261222-2,2026-12-22,courses/math-grade-4/u05-4/exit-76.md=be3b0c44298fc1c14.bd838ff3abf0151c
