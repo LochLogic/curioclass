@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 10.3 teacher key
 
-Teacher only. Score what the question asks for, and nothing more. Give credit for any answer that means the same. Letters name a likely mistake. Use one only when the answer shows that mistake.
+Teacher only. Score what the question asks for, and nothing more. Give credit for any answer that means the same. Letters name a likely mistake. On daily work, use one only when the answer shows that mistake. On the test, a blank takes the first letter, only to pick a card.
 
 ## Questions
 
@@ -21,13 +21,13 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-R138** I would check records from ordinary homes, because the king chose the words to praise himself. Accept who made it, when, for whom, why or what is left out. Accept a named kind of evidence from homes, graves or workers. (P)
 
-**s10-P138-1** It does not say whether the people understood him or agreed. Accept that they did not share a language, that people already lived there, or that we do not hear from the people themselves. (F)
+**s10-P138-1** It does not say whether the people understood him or agreed. Accept that they did not share a language, that people already lived there, or that we do not hear from the people themselves. Accept a fact from side 2, such as that settlers later took land by force. Then ask which events Columbus could have known about in February 1493. (F)
 
-**s10-P138-2** It shows that Taíno people live and speak for themselves today. It cannot show by itself what happened on one day in 1492. Accept any event that the writers did not see, or what every Taíno person thinks. (L E)
+**s10-P138-2** It shows that Taíno people live and speak for themselves today. It cannot show by itself what happened on one day in 1492. Accept anything true that the page cannot show by itself, such as an event that the writers did not see, how many Taíno people there are, or how every Taíno person lives or thinks. (L E)
 
 **s10-X138** The agent needs the cargo to leave on time, so the letter blames the fishing boats. Accept that the agent leaves out why the fishers need the berths. The answer must join the job to the words of the letter. (F)
 
-**s10-X138b** A letter from a fisher in 1910. Accept a dock record, a photo of the dock, a newspaper report that quotes fishers, or a fisher’s diary, all from about 1910. (L F)
+**s10-X138b** A letter from a fisher in 1910. Accept a dock record, a photo of the dock, a newspaper report that quotes fishers, or a fisher’s diary, all from about 1910. Accept a person only with a way that the words reached us, such as a letter. (L F)
 
 **s10-P139-1** COPINH brings communities together to defend rivers and mountains. MASTA sets steps for outsiders who want to use Miskitu land. Accept that COPINH answers a call to defend life, land and dignity, or that MASTA wants whole communities to be asked. Accept a likeness, such as that both protect land, if each card gives a detail. (K)
 
@@ -59,33 +59,33 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-E2-3** Antigua and Barbuda 4. Barbados 7. Dominica 1. Grenada 8. Saint Kitts and Nevis 6. Saint Lucia 3. Saint Vincent and the Grenadines 9. Trinidad and Tobago 2. Number 5 is extra. It is Martinique, a part of France. (N H)
 
-**s10-E2-4** Haiti is on the west side, and the Dominican Republic is on the east side. Score the two countries with their sides together. (B N)
+**s10-E2-4** Haiti is on the west side, and the Dominican Republic is on the east side. Score the two countries with their sides together. Accept left for west and right for east. (B N)
 
-**s10-E3-1** The valley is flat enough to build on, and the river gives water. One mark. It needs both land and water. Accept that steep land is hard to farm or build on. “It is gentle” alone is on the card and earns no credit, because the answer must say what people can do there. (C)
+**s10-E3-1** The valley is flat enough to build on, and the river gives water. One mark. It needs both land and water. Accept that steep land is hard to farm or build on. “It is gentle” alone is on the card and earns no credit, because the answer must say what people can do there. Accept farming for the land, and drinking, fishing, travel or watering crops for the water. (C)
 
 **s10-E3-2** The rich soil makes farm work possible. Accept the river with fishing or watering crops. Accept the rain with growing crops. (C)
 
 **s10-E3-3** Trucks can carry their food to the cities to sell. Accept people who travel to work, or buyers who come to the valley. (C)
 
-**s10-E3-4** It is near the equator, so it is warm all year. Accept tropical if the student adds warm or no cold winter. (H)
+**s10-E3-4** It is near the equator, so it is warm all year. Accept tropical, warm all year or no cold winter. “It is near the equator” alone earns no credit, because it does not tell about the climate. (H)
 
 **s10-E3-5** An eruption could cover the farms with ash. Accept a flood from heavy rain. Accept any real harm to people, homes, farms or the highway, such as a road washed out by rain. Naming the danger alone earns no credit. (I C)
 
-**s10-E4-1** Bilwi. Accept Puerto Cabezas. A student whose map was not finished uses a clean copy. (J)
+**s10-E4-1** Bilwi. Accept Puerto Cabezas. A student whose map was not finished, or had a dot or a town in the wrong place, uses a Finished storm map. (J)
 
 **s10-E4-2** The map shows only one storm, and the next one could go another way. Accept that the map shows the past. (M D)
 
 **s10-E5-1** Kalinago L. Lenca J. Miskitu M. Taíno K. Four letters. (K E)
 
-**s10-E5-2** Kalinago people make canoes. They also share their land. One mark. It needs two details. Accept any detail from the unit that fits the people, such as Miskitu fishing, small fields or language, Lenca work to protect rivers and mountains, or Taíno art and language lessons. (K O)
+**s10-E5-2** Kalinago people make canoes. They also share their land. One mark. It needs two details. Details from Cards J to M, Line 1 or Line 2 earn no credit. Accept any detail from the unit that fits the people, such as Miskitu fishing, small fields or language, Lenca work to protect rivers and mountains, or Taíno art and language lessons. (K O)
 
 **s10-E5-3** a. no. b. no. c. yes. Three lines. (E K O)
 
-**s10-E6-1** He wanted the reader to think that the trip would make money. Accept that it was worth paying for, or that he should be paid to go again. (F)
+**s10-E6-1** He wanted the reader to think that the trip would make money. Accept that it was worth paying for, that the trip was a success, that the islands could make Spain rich, or that he should be paid to go again. Copying “great commerce and profit” earns no credit. (F)
 
-**s10-E6-2** What they thought about him and his ships. Accept their names for themselves, their beliefs, their rules or why they traded. (F)
+**s10-E6-2** What they thought about him and his ships. Accept anything true about the islanders that Line 1 does not say, such as their names for themselves, language, beliefs, rules or homes, what they carried, whom they traded with or why, or that he took some of them captive. That they used canoes, went among the islands or traded earns no credit, because Line 1 says so. (F)
 
-**s10-E6-3** They share their life and respect each other. Accept working together or making decisions together. Copying Line 2 earns no credit. (C)
+**s10-E6-3** They share their life and respect each other. One idea is enough. Accept working together or making decisions together. Copying Line 2 earns no credit. (C)
 
 **s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. One mark. It needs one true detail from each line. Two details that differ, in the student’s own words, earn credit, with or without a joining word. Lines copied word for word earn no credit. (C K L)
 
@@ -121,7 +121,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **Three places to sort.** B from 2.1, Costa Rica, and then Honduras. B from 2.2 or 2.4, Santo Domingo is the city. El Salvador is the country. Hispaniola is the island.
 
-**Map line.** H from 1.3, 3 centimeters, because 240 ÷ 80 = 3. H from 2.3, degrees tell where a place is, and they do not tell kilometers. Accept that Orr is farther north. H from 3.4, the 3 is a latitude and not a temperature. Fenn is close to the equator, so it is warm all year.
+**Map line.** H from 1.3, 5 centimeters, because 400 ÷ 80 = 5. H from 2.3, degrees tell where a place is, and they do not tell kilometers. Accept that Orr is farther north. H from 3.4, the 3 is a latitude and not a temperature. Fenn is close to the equator, so it is warm all year.
 
 **A high flat place.** C, wet fields can grow food, and the train can carry it to buyers. I, rain does not come from a volcano.
 

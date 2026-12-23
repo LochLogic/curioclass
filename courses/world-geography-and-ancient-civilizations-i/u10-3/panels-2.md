@@ -11,7 +11,7 @@ credit: ours
 
 Name ______________________________
 
-## Page 3
+## Page 3, for Parts 2 and 3
 
 **2.3** Use the table to find each country on Map C. Write its number. One number is extra.
 
@@ -40,7 +40,7 @@ Name ______________________________
 
 <div style="page-break-before:always"></div>
 
-## Page 4
+## Page 4, for Parts 5 and 6
 
 **Cards for Part 5**
 
@@ -66,13 +66,15 @@ c. A paper from 2012 cannot tell how every family lives today. ______
 
 **Part 6**
 
+Write your answers on the student page.
+
 **Line 1.** Christopher Columbus wrote this in 1493. He wrote to a royal official who had helped to pay for the trip. “These” means canoes. **Ply their traffic** means carry goods to trade. **Commerce** means trade.
 
 > “And with these, they navigate through all those islands, which are numberless, and ply their traffic.”
 
 Later he tells the reader to expect “great commerce and profit.”
 
-**Line 2.** MASTA wrote this in October 2012, for Miskitu communities and for outsiders who want to work on their land. **Collective** means done by people together.
+**Line 2.** MASTA wrote this more than 500 years after Line 1. It wrote for Miskitu communities and for outsiders who want to work on their land. **Collective** means done by people together.
 
 > “collective life framed by mutual respect”
 

@@ -17,4 +17,4 @@ The cases for C, K and O are made up.
 
 **No letter.** COPINH is a group in the highlands of Honduras. MASTA is a group in the east of Honduras, near the coast. Which people does each group speak for? Look at Three cards.
 
-Answer the question for your letter in your notebook. Leave this sheet on the table.
+Answer the question for your letter in your notebook, or on Side 2 on day 142. Leave this sheet on the table.

@@ -11,7 +11,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Questions
 
-**s10-P135-1** Five dated centers and three settlements are in the right places, the line goes in date order, and the key explains each symbol. Check one thing in class, the September 2 dot. Tick it, or circle the row number in the table. No score. (D N)
+**s10-P135-1** Five dated centers and three settlements are in the right places, the line goes in date order, and the key explains each symbol. Check one thing in class, the September 2 dot. Tick it, or circle the September 2 row in the table. No score. (D N)
 
 **s10-P135-2** Latitude comes first. It tells how far north or south a place is. Longitude tells how far east or west it is. The X is where the 9° N line and the 55° W line cross. (N)
 
@@ -29,7 +29,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-X136** Both towns are on the coast, south of the path. The path stays out at sea. Accept near, below or on the land side for south. Score the towns together. An answer about only one town earns no credit. (J)
 
-**s10-X136b** No. The line shows only the center. Wind and rain can reach far from it. Accept that the map has no record of wind, rain or damage. A bare no earns no credit. (J M)
+**s10-X136b** No. The line shows only the center. Wind and rain can reach far from it. Accept that the map has no record of wind, rain or damage, that it proves only that the center stayed at sea, or that it stops at July 9. A bare no earns no credit. (J M)
 
 ## Sheets
 

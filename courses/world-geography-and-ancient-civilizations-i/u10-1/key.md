@@ -11,7 +11,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Questions
 
-**s10-P132-1** On Card 3, COPINH speaks for Lenca communities. Accept any card. The speaker is the group that the card names. A map maker or Curio Class is not the speaker. (K)
+**s10-P132-1** On Card 3, COPINH speaks for Lenca communities. Accept any card. On Card 2, accept the Kalinago Territory’s page. The speaker is the group that the card names. A map maker or Curio Class is not the speaker. (K)
 
 **s10-P132-2** It cannot tell what they call themselves or what matters to them. Accept anything true about the people that the map does not show, such as language, history, laws, work or choices. (C)
 
@@ -33,11 +33,11 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-R134** River land grows food, and ships can carry it to people who will buy it. Accept any link from water or a port to food, trade or jobs. (C)
 
-**s10-P134-1** The ground at the dock is flat, and the ferry brings boats and customers. Score two parts, the land and the ferry. Accept spring water for the land part. (C)
+**s10-P134-1** The ground at the dock is flat, and the ferry brings boats and customers. Score two parts, the land and the ferry. Accept “closer to the spring” for the land part. (C)
 
 **s10-P134-2** No. A hurricane forms over warm ocean water. An eruption comes from inside the earth. (I)
 
-**s10-X134** Rain helps crops grow, and ships can carry the crops away to sell. That gives people jobs. Score two parts, what the rain does and what the port does for work. The words on the card alone earn no credit. (C)
+**s10-X134** Rain helps crops grow, and ships can carry the crops away to sell. That gives people jobs. Score two parts, what the rain does and what the port does for work. Accept food to eat or sell for the rain part. The words on the card alone earn no credit. (C)
 
 **s10-X134b** It could wreck the port, so no ship could load the crops. Accept damage to crops, the road, ships or homes, if the answer says what happens to work. “It could reach the island” is on the card and earns no credit. (I)
 

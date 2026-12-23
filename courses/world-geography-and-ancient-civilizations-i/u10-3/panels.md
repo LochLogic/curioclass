@@ -11,7 +11,7 @@ credit: ours
 
 Name ______________________________
 
-## Page 1
+## Page 1, for Part 1
 
 **1.1** Look at Map A. Write the number of each place. Some circles are extra.
 
@@ -26,7 +26,7 @@ Yucatan Peninsula ____ Panama Canal ____ Pacific Ocean ____
 
 <div style="page-break-before:always"></div>
 
-## Page 2
+## Page 2, for Part 2
 
 Some numbers and one letter are extra. A line joins a number to its place.
 
