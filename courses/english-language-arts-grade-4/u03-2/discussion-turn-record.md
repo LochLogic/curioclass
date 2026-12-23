@@ -17,7 +17,7 @@ Date __________ Group __________ Readings ________________________
 | | | | | |
 | | | | | |
 
-| Student | One written move | Day returned |
+| Student | Cue, if any | Day returned |
 |---|---|---|
 | | | |
 | | | |

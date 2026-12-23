@@ -1,0 +1,9 @@
+STATUS: PASS
+RIPPLE: none
+Read in full: the plan, opener, cards, keys, sheets, read-alouds and family page.
+Changed: E34a and its card now read two facts aloud before the ordering: the butterfly comes out of the chrysalis; the caterpillar makes the chrysalis.
+Plan, card, item s04-X34a, the unit 4 row and day 34 carry the same words. A child who has never seen the insects can now reason the order, and the facts come out of time order, so the order itself is not told. The key is unchanged and right.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-kindergarten:4.1": {"courses/social-studies-kindergarten/u04-1/cards-day34.md": "6eb811a25331986b", "courses/social-studies-kindergarten/u04-1/cards-exit-34-36.md": "4a76a9b7c98ebe32", "courses/social-studies-kindergarten/u04-1/family.md": "ff97ec30161f83e4", "courses/social-studies-kindergarten/u04-1/key-exits-34-36.md": "ab18e66bac3bd4e6", "courses/social-studies-kindergarten/u04-1/key-sheet-dated-picture-log.md": "1c7007ea10836d69", "courses/social-studies-kindergarten/u04-1/key-sheet-hook-washing.md": "d8d811acfa53287f", "courses/social-studies-kindergarten/u04-1/key-sheet-room9-strip.md": "a6c727e85e358db7", "courses/social-studies-kindergarten/u04-1/opener.md": "91f10665ae3ab01b", "courses/social-studies-kindergarten/u04-1/readaloud-a-house-is-built.md": "f223e29ba8f6c993", "courses/social-studies-kindergarten/u04-1/readaloud-ria-and-the-ball.md": "b0ee5fc2626c8869", "courses/social-studies-kindergarten/u04-1/record.md": "52133300d1ba2a67", "courses/social-studies-kindergarten/u04-1/sheet-dated-picture-log.md": "689afd6d80e84702", "courses/social-studies-kindergarten/u04-1/sheet-hook-washing.md": "cdb00d910b8933c9", "courses/social-studies-kindergarten/u04-1/sheet-room9-strip.md": "1f9af92400ab0367", "docs/courses/social-studies-kindergarten/u04-1.md": "4cab333d38c38ab0"}} -->
