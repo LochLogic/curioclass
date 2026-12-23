@@ -39,7 +39,7 @@ Read each exact stem from the key without showing answers. Prepare loose choices
 
 - a. Draw Pell Hollow with a pond between low hills. Its stream passes the right hill to the ocean. Show two arrows from the pond, one over the hill and one along the low way. A friend chose the high arrow. Arrows: high / low. Reasons: water runs downhill / water climbs hills / water stays level.
 - b. Show the keyed map with a lake and snowfield beside a poster listing favorite picnic spots by name only. Leave out directions and water locations on the poster. Read the full question from the key. Choices: map / poster.
-- c. Pip says heating and cooling always undo each other. Show a juice pop melting and freezing solid again beside batter cooked to a pancake and cooled, still a pancake. Records: pop / pancake. Evidence: solid again / still cooked after cooling / liquid when warm.
+- c. Pip says heating and cooling always undo each other. Say once, before the choice cards, "The pancake card is the batter record." Show a juice pop melting and freezing solid again beside batter cooked to a pancake and cooled, still a pancake. Records: pop / pancake. Evidence: solid again / still cooked after cooling / liquid when warm.
 - d. Show matched wind tests with a limit of 7 cm lost per run. Read the full question from the key. Choices: fence P (6, 6) / fence Q (3, 8).
 
 Cut out one copy of the final sheet per child. Keep the case sets separate. Give only the assigned retry and then each exit set in turn. Dotted letters mark evidence choices.

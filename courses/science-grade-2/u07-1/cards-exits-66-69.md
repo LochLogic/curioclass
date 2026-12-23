@@ -32,7 +32,7 @@ Prepare one set per child. Give children only the current picture and cut choice
 
 ## Day 68
 
-**Pictures a.** Garden bed: a tall flower, a worm and a sparrow. Path edge: a worm and moss. Draw the worm identically in the garden and beside the path. Do not name the pictures aloud. Include each of the following choices as its own picture tile.
+**Pictures a.** Garden bed: a tall flower, a worm and a sparrow. Path edge: a worm and moss. Draw the worm identically in the garden and beside the path. Do not name the pictures on the two cards aloud. Read the choice tiles. Include each of the following choices as its own picture tile.
 
 **Say.** Look at two cards. Card X is a garden bed. Card Y is a path edge. Touch the kind that is on both cards.
 

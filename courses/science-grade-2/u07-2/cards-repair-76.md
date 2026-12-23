@@ -38,7 +38,7 @@ Give each child only their assigned choices. Keep each letter with its choices. 
 Read each full stem from the key or ticket. Keep choices together by letter. For b and d make two sets per letter, a decision and the observation used as evidence. File one of each.
 
 - a. Show four tubes and three boards as a shelter, then the same seven pieces as a bench. Do not say they are the same. Nothing new / more boards / new tubes.
-- b. Gelatin dessert. Yes / no. Evidence labels: firm at first / warm liquid / firm after chilling.
+- b. Gelatin dessert. Draw the bowl firm, then runny, then firm. Yes / no. Evidence labels: firm at first / warm liquid / firm after chilling.
 - c. Pea control in sun with water. Sun without water / dark without water / dark with water. Keep the later results hidden until all choices are filed.
 - d. Two weeks later. Yes / no. Evidence labels: green, 7 cm / limp, 4 cm.
 - e. Use the first plant record and day 75 together. Read the paper ticket aloud. Accept accurate accounts of no clear gain. If a record is missing, leave the comparison pending and flag the missing record in the folder.
