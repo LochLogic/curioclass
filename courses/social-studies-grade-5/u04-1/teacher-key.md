@@ -57,8 +57,9 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 45
 
-- **X45a** asks: Congress, July 1776: The king controlled judges' jobs and pay. How could this hurt people's protection in court? Why did Congress say it was a reason to separate? What does the rule of law require of a king?
-  - Answer: If the king controls judges' jobs and pay, judges may do what he wants, so courts may not protect people fairly. Congress said repeated wrongs like this were a reason to separate. Under the rule of law, a king must follow the law too.
+- **X45a** asks: Congress, July 1776: The king controlled judges' jobs and pay. Explain how this could hurt people's protection in court. Give the reason Congress said the colonies could separate. Tell what the rule of law requires of a king.
+  - Answer: If the king controls judges' jobs and pay, judges may do what he wants, so courts may not protect people fairly. Congress said the king kept harming the rights that government should protect, so the colonies could separate. Under the rule of law, a king must follow the law too.
+  - Note: The second mark needs a reason. Accept repeated wrongs, harm to rights that government should protect, or rule without the people's consent. Writing only that it was a reason to separate repeats the question and earns no mark.
   - Wrong: Any royal command is lawful. (error J, Obedience is mistaken for legal restraints)
 - **X45b** asks: Connect that argument to equality, natural rights, and consent.
   - Answer: People have equal human standing and inherent rights. Government should protect those rights through agreement of the governed. A king who controls judges can take away those rights without that agreement. Independence alone does not prove equal protection.

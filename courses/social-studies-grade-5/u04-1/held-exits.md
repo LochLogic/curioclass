@@ -27,7 +27,7 @@ ________________________________________________________________
 Name: __________________
 
 <!-- item: s04-X45a -->
-Congress, July 1776: The king controlled judges' jobs and pay. How could this hurt people's protection in court? Why did Congress say it was a reason to separate? What does the rule of law require of a king?
+Congress, July 1776: The king controlled judges' jobs and pay. Explain how this could hurt people's protection in court. Give the reason Congress said the colonies could separate. Tell what the rule of law requires of a king.
 
 ________________________________________________________________
 
