@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 4.2
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit slip, day 50
+
+<div style="height:4.5in;box-sizing:border-box;overflow:hidden;font-size:13pt;break-inside:avoid"><p style="margin:0">Name <span class="blank" style="width:3.4in"></span> &nbsp; Day 50 exit</p><p style="margin:.05in 0 0;line-height:1.2">Look at 0.4, 0.04 and 0.40. (a) Two of them are equal. Write them with an equals sign.</p><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div><p style="margin:.05in 0 0;line-height:1.2">(b) Use fractions to tell why they are equal. Tell why the other one is not.</p><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>Why they are equal:</strong></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>Why the other is not:</strong></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div></div>
+
+<div style="height:4.5in;box-sizing:border-box;overflow:hidden;font-size:13pt;break-inside:avoid;border-top:1px dashed #000;padding-top:.12in"><p style="margin:0">Name <span class="blank" style="width:3.4in"></span> &nbsp; Day 50 exit</p><p style="margin:.05in 0 0;line-height:1.2">Look at 0.4, 0.04 and 0.40. (a) Two of them are equal. Write them with an equals sign.</p><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div><p style="margin:.05in 0 0;line-height:1.2">(b) Use fractions to tell why they are equal. Tell why the other one is not.</p><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>Why they are equal:</strong></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>Why the other is not:</strong></div><div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div></div>

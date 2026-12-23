@@ -19,7 +19,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-X133b.** Draw a turned triangle. A closed three-straight-sided triangle turned from the first. Accept any perceptibly different orientation. Error C: Draws a bowed side and treats it as straight.
 
-**s07-X133c.** Mark what both triangles need. Marks the closed joins and the three straight sides of both drawings. Read the paired paper marks or record an exact pointing response on that paper.
+**s07-X133c.** Mark what both triangles need. Marks the closed joins and the three straight sides of both drawings. Read the paired paper marks or record an exact pointing response on that paper. Marks along all three sides that run to the corners show the joins too.
 
 **s07-X133d.** Show something that can change. Indicates a different turn, size or color. Accept a small sketch or a one-word label. Both remain triangles. Error A: Crosses out the turned drawing because it cannot be a triangle.
 

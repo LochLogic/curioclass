@@ -24,7 +24,7 @@ Keep the class record of crayon lengths from day 40. Put the paper rulers and st
 | 41 | Leaf Lengths, Twig Plot on the back | Paper rulers, class record |
 | 42 | Twig Plot, then Strip Plot | Straight edge cards |
 | 43 | Unit 3 Check | Plain paper, straight edges |
-| 44 | Repair and New Numbers | Strips, lines, scales, colored pencils |
+| 44 | Repair and New Numbers | Blank strips, paper rulers, scrap paper, colored pencils |
 
 ## Errors to watch
 
@@ -34,4 +34,4 @@ Keep the class record of crayon lengths from day 40. Put the paper rulers and st
 
 ## Marking
 
-The assessed plot and the packet are marked as the Unit 3 Record says. Circle only the parts that are not shown, and write one short note on the first reason that is not. Show the short answers only after the packets are returned on day 44.
+The assessed plot and the packet are marked as the Unit 3 Record says. On the packet, circle only the drawings and reasons that are not shown. On the plot, circle only the parts that are not shown. Write one short question beside the circled part of the plot. On the packet, write one short note on the first reason that is not shown. Show the short answers only after the packets are returned on day 44.
