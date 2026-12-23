@@ -28,7 +28,7 @@ Day 64 words ___________________________________________________
 
 ## Day 66
 
-Record each observation once. Item 2 is shown when 2a, 2b and 2c are all there, and shown with help when only some are. Leave an honest no-change report open. Note which signal brought the stop, any delay and change from the child's own baseline. Keep practice conduct separate. Carry the stop forward once on days 68 and 69. Carry knowledge unscored.
+Record each observation once. Item 2 is shown when 2a, 2b and 2c are all there, and shown with help when a fair try at all three gives only some. Leave an honest no-change report open, never shown with help or shown. Note which signal brought the stop, any delay and change from the child's own baseline. Keep practice conduct separate. Carry the stop forward once on days 68 and 69. Carry knowledge unscored.
 
 |Child|1 recall|3 stop|Change|2a|2b|2c report|Help or pending|
 |---|---|---|---|---|---|---|---|
