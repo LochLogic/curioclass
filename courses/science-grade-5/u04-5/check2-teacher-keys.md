@@ -14,7 +14,7 @@ Teacher only. Keep apart from every student packet. Use check2-record.md scale, 
 For day 83, read and print check2-day83-keys.md. For day 84, read and print check2-day84-keys.md.
 
 ## c2-E82-measure
-Accept a personally obtained reading at the instrument step, labeled g, cm or mL, plus an accurate observed property. Supplied readings cannot show personal measurement.
+Accept a personally obtained reading at the instrument step, labeled g, mm, cm or mL, plus an accurate observed property. Supplied readings cannot show personal measurement.
 
 Look-fors: personal measuring action | sample and standard unit | accurate property observation
 

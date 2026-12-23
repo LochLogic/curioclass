@@ -762,7 +762,7 @@ c5-E118-coast,Moving sand is rock breaking.,,,AG,Calls transport weathering rath
 c5-E118-life,"Crab and grass, with no water connection.",,,AF,Explains living things but omits the ocean system.
 c5-E118-air,Invisible air cannot interact.,,,AH,Rejects an interacting system because it cannot be seen.
 c5-E118-all,Every salt share is ocean.,,,AI,Confuses all salt water with its ocean subset.
-c5-E118-all,Both bars are fresh-water shares.,,,AJ,Uses the wrong whole.
+c5-E118-all,All three bars are fresh-water shares.,,,AJ,Uses the wrong whole.
 c5-E118-fresh,"Ice holds 6,870 of every 10,000 all-water shares.",,,AJ,Changes the fresh-only whole to all water.
 c5-E118-fresh,The 120 shares are only lakes and rivers.,,,AK,Deletes other stores from the remainder.
 c5-E118-inset,Draw equally long bars on different axes.,,,AM,Different scales hide unequal quantities.
