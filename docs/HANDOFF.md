@@ -44,6 +44,10 @@ theater 1 to 15, visual arts 1 to 15.
 part-written and landing only when whole; math 4's lighter marking needs a new reader (L244); two social studies 5 exit
 pages do not print (L260); arts plans left are theater 16 to 20 and visual arts 16 to 19 (L263). Math grade 2 unit 1 waits
 for the teacher reader (L213).
+
+**Before picking up science 8 or ELA 6 unit 2:** run `git revert 7b119058b` on the new branch first. That commit took both
+out of the last train, so a plain merge of their branches silently leaves the pages out (L257, L258).
+
 **Dashboard:** 19.8% of all pieces done before the push, 25.05% after it (`dashtally.py` in the push folder counts it).
 
 The work is split into ten sessions; who owns what, and the rules they share, are in
