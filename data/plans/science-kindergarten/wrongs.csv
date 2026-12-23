@@ -259,7 +259,7 @@ c1-W1,Touches square 6 twice and says seven.,,,F,counts one square twice
 c1-W2,Says afternoons are always warmer.,,,G,makes a rule that the records contradict
 c1-W3,Touches the shorter row because its squares are bigger.,,,,a comparison miss; sorts to no group
 c1-F1,Asks what the weather was yesterday.,,,L,asks the forecast about the past
-c1-F2,Touches a part of the page that does not answer the question.,,,,"a part chosen for another question; no register letter, record shown with help"
+c1-F2,Touches a part of the page that does not answer the question.,,,,"a part chosen for another question; no register letter, record not yet seen, or shown with help after a prompt"
 c1-F4,Says the page means the storm must come.,,,H,takes a forecast for a guarantee
 c1-F4,Says every town has the same storms.,,,I,ignores the town rows
 c1-F3,Touches stay out until thunder.,,,J,waits for danger before getting ready

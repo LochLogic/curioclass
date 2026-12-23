@@ -167,3 +167,45 @@ from_day,to_day,what,where,minutes,error,note
 67,68,c1-E67d c1-E67e c1-E67f,On your own,5,C,Second group. It also takes check errors D and E.
 67,68,c1-E67g c1-E67h,On your own,5,F,"Third group. It also takes check error G, going over the limit."
 68,69,c1-X68,Warm-up,0,,"A written line only, folded inside the day 66 slip. No class time."
+96,98,s04-E2,Warm-up,1,,Item 2 is handed back with its last score.
+96,98,s04-E4,Warm-up,1,,Item 4 is handed back with its last score.
+97,98,s05-X97,Warm-up,2,L,One good question is read aloud.
+98,99,s05-X98,Warm-up,2,L,One good arrow is drawn on the board.
+99,100,s05-X99,Warm-up,2,A,A good record is read aloud.
+100,101,s05-X100,Warm-up,2,C,A good explanation is read aloud.
+101,102,s05-X101,Warm-up,5,I,"A good answer is read aloud, and a goal gets a measure."
+108,109,s05-X108,Warm-up,2,A,A right answer is read aloud with its two divisions.
+109,110,s05-X109,Warm-up,2,A,A right prediction is read aloud.
+110,111,s05-X110,Warm-up,2,A,A right answer is read aloud with both numbers.
+111,112,s05-X111,Warm-up,2,B,A right explanation is read aloud.
+112,114,s05-X112,Warm-up,2,B,Held over the day 113 check. A right sentence is read aloud.
+113,114,s05-M1,Groups,10,A,Fix the starred part and add the numbers that support it. Everyone hears a right answer.
+113,114,s05-M2,Groups,10,D,Fix the starred part and add the numbers that support it. Everyone hears a right answer.
+102,103,s05-X102,Warm-up,2,D,A right answer is read aloud.
+103,104,s05-X103,Warm-up,2,B,A right answer is read aloud.
+104,105,s05-X104,Warm-up,2,K,"The right letter is read aloud, with the words that show it."
+105,106,s05-X105,Warm-up,2,E,A right answer to each part is read aloud.
+106,107,s05-X106,Warm-up,2,D,A right model is drawn on the board.
+107,108,s05-X107,Warm-up,2,I,A right answer to each part is read aloud.
+114,115,s05-X114,Warm-up,2,B,A right correction is read aloud.
+115,116,s05-X115,Warm-up,2,F,A right answer is read aloud with the counts from both plots.
+116,117,s05-X116,Warm-up,2,G,A right prediction and its reason are read aloud.
+117,118,s05-X117,Warm-up,2,H,Both gains are read aloud.
+118,119,s05-X118,Warm-up,2,C,"The steps are read aloud, from the rain to the foxes."
+119,120,s05-X119,Warm-up,2,D,A right chain is drawn on the board with the last arrow circled.
+120,121,s05-X120,Warm-up,2,K,The way that meets the criterion is read aloud with both counts.
+121,122,s05-X121,Warm-up,2,D,What the families lose and the name of the service are read aloud.
+122,123,s05-X122,Warm-up,2,L,A right piece of evidence is read aloud.
+123,124,s05-X123,Warm-up,2,L,The value choice and the reason are read aloud.
+124,125,s05-X124,Warm-up,2,I,One limit with a number is read aloud.
+125,126,s05-X125,Warm-up,1,K,A right answer is read aloud with its number and criterion.
+122,124,s05-W122,On your own,1,I,"Drafts go back with a star and a few words, just before item 2."
+120,126,s05-W120,On your own,3,D,"Drafts go back with a star and a few words, just before item 4."
+123,128,s05-E1,On your own,1,F,"Each student fixes two starred boxes across the five papers, then the group checks the paper against its answer card. A right answer to every letter is on the cards in Together."
+124,128,s05-E2,On your own,1,I,"Each student fixes two starred boxes across the five papers, then the group checks the paper against its answer card. A right answer to every letter is on the cards in Together."
+125,128,s05-E3,On your own,1,K,"Each student fixes two starred boxes across the five papers, then the group checks the paper against its answer card. A right answer to every letter is on the cards in Together."
+126,128,s05-X126,Warm-up,2,E,Held over the day 127 check. A right answer is read aloud.
+126,128,s05-E4,On your own,2,D,Each student fixes two starred boxes across the five papers. A right answer to every letter is on the cards in Together.
+127,128,s05-E5,On your own,2,A,Each student fixes two starred boxes across the five papers. A right answer to every letter is on the cards in Together.
+128,129,s05-X128,Warm-up,1,D,A written line on the slip. A right answer is read aloud.
+128,143,s06-R1,Warm-up,3,,"The 7-minute Launch finishes this response. Three lists: names the resources, says which one is replaced, names a harm. Not graded."

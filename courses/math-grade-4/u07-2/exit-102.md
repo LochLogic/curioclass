@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 7.2
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit slip, day 102
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 102 exit</p><p style="margin:.03in 0 .02in">(a) Write 7 × 58 as tens plus ones. Use two smaller products. Find 7 × 58.</p><div style="border-bottom:1px solid #000;height:0.46in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Equation:</strong></div><div style="border-bottom:1px solid #000;height:0.46in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Product:</strong></div><p style="margin:.03in 0 .02in">(b) Write each number the 7 multiplies. Tell why.</p><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Numbers:</strong></div><div style="border-bottom:1px solid #000;height:0.46in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Why:</strong></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 102 exit</p><p style="margin:.03in 0 .02in">(a) Write 7 × 58 as tens plus ones. Use two smaller products. Find 7 × 58.</p><div style="border-bottom:1px solid #000;height:0.46in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Equation:</strong></div><div style="border-bottom:1px solid #000;height:0.46in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Product:</strong></div><p style="margin:.03in 0 .02in">(b) Write each number the 7 multiplies. Tell why.</p><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Numbers:</strong></div><div style="border-bottom:1px solid #000;height:0.46in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Why:</strong></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div></div>

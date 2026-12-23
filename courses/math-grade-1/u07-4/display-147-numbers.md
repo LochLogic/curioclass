@@ -34,7 +34,7 @@ Invented for practice.
 
 ## 5
 
-Show how you add 45 + 27. Draw tens and ones, then write the total.
+Show how you add 45 + 27. Draw tens and ones. Circle ten ones if they make a new ten. Then write the total.
 
 <pre style="font: 16pt/1.3 monospace;">45 + 27 = ┌───┐
           └───┘</pre>

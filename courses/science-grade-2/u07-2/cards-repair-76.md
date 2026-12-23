@@ -14,7 +14,7 @@ Teacher guide. Keep the key private. Read the exact card prompts from the day ke
 
 Draw 1 stick, 2 change arrow, 3 cup and ruler, 4 plant records. Check each child's signal privately against the next step before groups begin. Use the cup for a child ready to extend a plan.
 
-## Repair strips
+## Teacher: repair strips
 
 Copy only the needed strip per pair. A child working alone can point and explain quietly. Use earlier cards only for these steps.
 
@@ -38,9 +38,9 @@ Give each child only their assigned choices. Keep each letter with its choices. 
 Read each full stem from the key or ticket. Keep choices together by letter. For b and d make two sets per letter, a decision and the observation used as evidence. File one of each.
 
 - a. Four tubes and three boards form a shelter, then a bench. Nothing new / more boards / new tubes.
-- b. Gelatin dessert. Yes / no. Evidence labels: firm at first / liquid when warmed / firm after chilling.
+- b. Gelatin dessert. Yes / no. Evidence labels: firm at first / warm liquid / firm after chilling.
 - c. Pea control in sun with water. Sun without water / dark without water / dark with water. Keep the later results hidden until all choices are filed.
-- d. Two weeks later. Yes / no. Evidence labels: watered pea, 7 cm and green / dry pea, 4 cm and limp.
+- d. Two weeks later. Yes / no. Evidence labels: green, 7 cm / limp, 4 cm.
 - e. Use the first plant record and day 75 together. Read the paper ticket aloud. Accept accurate accounts of no clear gain. If a record is missing, leave the comparison pending and flag the missing record in the folder.
 
 Cut out one copy of the final sheet per child. Keep the case sets separate. Give only the assigned retry and then each exit set in turn. Dotted letters mark evidence choices.
@@ -53,9 +53,9 @@ Cut out one copy of the final sheet per child. Keep the case sets separate. Give
 <p><b>i</b> Invented for practice, not scored. Three okra seedlings: one with sun and water is green and firm; one with sun and no water is limp; one with water in the dark is pale and leaning. Touch the one that got what a plant needs.</p>
 <p><b>j</b> Invented for practice, not scored. Two cards about our chard seedling: our dated record, measured 5 centimeters, and an invented card that says 8 centimeters. Touch the card that is stronger evidence about our seedling.</p>
 <p><b>a</b> Invented for practice, not scored. Four cardboard tubes and three flat boards make a shelter. The same pieces make a bench. Touch what the bench needs that the shelter did not have: nothing new, more boards, or new tubes.</p>
-<p><b>b</b> Invented for practice, not scored. A bowl of gelatin dessert is firm. A grown-up warms it and it is liquid. It cools in the fridge and is firm again. Pip says heating always changes a thing for good. Touch yes or no: is Pip right?</p>
+<p><b>b</b> Invented for practice, not scored. A bowl of gelatin dessert is firm. A grown-up warms it and it is liquid. It cools in the fridge and is firm again. Pip says heating always changes a thing for good. Touch yes or no: is Pip right? Then touch the card that shows it.</p>
 <p><b>c</b> Invented for practice, not scored. We want to know whether a pea seedling needs water. The control is sun and water. Touch the seedling to add: sun and no water, dark and no water, or dark and water.</p>
-<p><b>d</b> Invented for practice, not scored. After two weeks the sun-and-water pea is 7 centimeters and green. The sun-and-no-water pea is 4 centimeters and limp. Pip says the pea needs no water because it is still alive. Touch yes or no: is Pip right?</p>
+<p><b>d</b> Invented for practice, not scored. After two weeks the sun-and-water pea is 7 centimeters and green. The sun-and-no-water pea is 4 centimeters and limp. Pip says the pea needs no water because it is still alive. Touch yes or no: is Pip right? Then touch the card that shows it.</p>
 </div>
 
 <div style="break-before:page;font-size:18pt;line-height:1.15">

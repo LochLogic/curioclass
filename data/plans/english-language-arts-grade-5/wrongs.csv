@@ -155,7 +155,7 @@ s01-A41C9,Tomas has clear a shelf.,,,AU,Uses the base word after has.
 s01-A41C10,They will have fill the low shelf by noon.,,,AU,Uses the base verb after will have.
 s01-A41C11,Tried is first because Mira does it.,,,T,Reverses the order in the scene.
 s01-A41C12,Both verbs tell about a time before she came.,,,x,Misses that the second verb is about now.
-s01-A41C13,"If Tomas keeps the door unlatched, Mira carried the box yesterday.",,,T,Puts the result before the condition.
+s01-A41C13,"If Tomas keeps the door unlatched, Mira carried the box yesterday.",,,AV,The verbs in the two parts do not fit together.
 s01-A41C14,"Then Tomas offers to share the load, and Mira lowered the box.",,,AV,Leaves offers in a past story.
 s01-A41C15,Nor keep the door unlatched; or the second.,,,AW,Swaps the partner words.
 s01-A41C16,Tomas slides books clears a shelf and holds the door.,,,AX,Leaves the series with no commas.
@@ -380,14 +380,14 @@ s02-A80Q4,The thing does stuff.,,,O,Error O in the W.5.2d component. Apply only 
 s02-A80Q5,Another forest is bigger.,,,P,Error P in the W.5.2e component. Apply only when the response shows this error.
 s02-A67G1,No meaning is explained.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
 s02-A80M1,No meaning is explained.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
-s02-A67G2,Keeps reading remanded for remained.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
-s02-A80M2,Keeps reading remanded for remained.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A67G2,"Leaves three or more words wrong in each reading, such as remanded for remained.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A80M2,"Leaves three or more words wrong in each reading, such as remanded for remained.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
 s02-A67G3,Guesses from the topic.,,,AD,Error AD in the RF.5.4c component. Apply only when the response shows this error.
 s02-A80M3,Guesses from the topic.,,,AD,Error AD in the RF.5.4c component. Apply only when the response shows this error.
 s02-A66F1,To get the words over with.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
 s02-A66F2,They both say to hurry.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
-s02-A66G1,Keeps reading remanded for remained.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
-s02-A66G2,Reads hurried as hurt on both tries.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A66G1,"Leaves three or more words wrong in each reading, such as remanded for remained.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A66G2,"Leaves three or more words wrong on both tries, such as hurt for hurried.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
 s02-A66H,I guessed from the picture.,,,AD,Error AD in the RF.5.4c component. Apply only when the response shows this error.
 s02-A67F,Returns the same draft as revised.,,,W,Error W in the W.5.5 component. Apply only when the response shows this error.
 s02-A72A,"After that, it happened again.",,,Q,Error Q in the W.5.3a component. Apply only when the response shows this error.
@@ -829,7 +829,7 @@ s04-A153B,Hands in only a paper copy.,,,AG,Use the matching unit repair on a fre
 s04-A153C,Both narrators know what everyone thinks.,,,S,Use the matching unit repair on a fresh example.
 s04-A153D,One has letters and one has seeds.,,,T,Use the matching unit repair on a fresh example.
 s04-A153E,Rey refuses to shelter the seedlings.,,,AR,Use the matching unit repair on a fresh example.
-s04-A153F,The park’s decision made truck deliveries too expensive and too slow.,,,AS,Use the matching unit repair on a fresh example.
+s04-A153F,"Because the park ruled out trucks first, trucks became too costly and too slow.",,,AS,Use the matching unit repair on a fresh example.
 s04-A156A,The key fact is whispered and cannot be heard.,,,C,Use the matching unit repair on a fresh example.
 s04-A156B,The balloons are there to look cheerful.,,,AP,Use the matching unit repair on a fresh example.
 s04-A156C,"It is our usual spot, you know.",,,D,Use the matching unit repair on a fresh example.
@@ -1017,7 +1017,7 @@ s02-X44S1,"biologica, biodiversity",,,AD,Check all letters and spoken parts.
 s02-X44S2,"o·ver·lap·ping, standing far apart",,,Z,Point back to the sentence and test the meaning there.
 s02-X45S1,"biologis, biographies",,,AD,Check all letters and spoken parts.
 s02-X45S2,"a·vail·a·ble, used up",,,Z,Point back to the sentence and test the meaning there.
-s02-X46S1,"deconstrucs, conforms",,,AD,Check the last consonants in deconstructs. Retry a fresh base with an ending.
+s02-X46S1,"structur, formation",,,AD,Check all letters and spoken parts.
 s02-X46S2,"un·an·swered, solved",,,Z,Point back to the sentence and test the meaning there.
 s02-X47S1,"construc, reform",,,AD,Check all letters and spoken parts.
 s02-X47S2,"sim·pli·fied, made harder",,,Z,Point back to the sentence and test the meaning there.
@@ -1033,7 +1033,7 @@ s02-X52S1,"geograph, geological",,,AD,Check all letters and spoken parts.
 s02-X52S2,"im·me·di·ate, far in the future",,,Z,Point back to the sentence and test the meaning there.
 s02-X53S1,"geologis, geographic",,,AD,Check all letters and spoken parts.
 s02-X53S2,"in·tend·ed, chosen by accident",,,Z,Point back to the sentence and test the meaning there.
-s02-X54S1,"geolog, geophysical",,,AD,Give a practice cue on the missing ending at Recall.
+s02-X54S1,"geolog, geographical",,,AD,Give a practice cue on the missing ending at Recall.
 s02-X54S2,"cor·rect·ed, left with its mistake",,,Z,Point back to the sentence and test the meaning there.
 s02-X55S1,"geologica, geography",,,AD,Check all letters and spoken parts.
 s02-X55S2,"in·tro·duce, say goodbye",,,Z,Point back to the sentence and test the meaning there.
@@ -1116,8 +1116,8 @@ s02-P61-breaths,The gate moves as she breathes.,,,x,Unscored. Check the source w
 s02-P63-light,The wings lift and blue appears.,,,x,Unscored. Check the source words and try again.
 s02-P64-sounds,The version with only clacks.,,,x,Unscored. Check the source words and try again.
 s02-P65-notice,He has a long time to study every color.,,,x,Unscored. Check the source words and try again.
-sC-A81I,Reads calculation for miscalculation.,,,A,Track every syllable from the first letter.
-sC-A81S,Reads calculation for miscalculation.,,,A,Keep the whole ending when reading the sentence.
+sC-A81I,Reads communication for miscommunication.,,,A,Track every syllable from the first letter.
+sC-A81S,Reads communication for miscommunication.,,,A,Keep the whole ending when reading the sentence.
 sC-A81M,I guessed from the first letter.,,,A,"Check sound, syllable and meaningful part together."
 sC-A81P,To finish quickly.,,,C,Choose what a listener should understand.
 sC-A81R,Breaks every phrase into single words on both passes.,,,B,Group words around the action.
@@ -1367,7 +1367,7 @@ sC-P160Y,You could show either a picture nor a caption.,,,x,Pair the joining wor
 sC-P160L,I saw the rack table and photograph.,,,x,Separate the named objects.
 sC-P160Q,I read The Caption by the Door.,,,x,Check both sides of a short story title.
 sC-P160R,"No Lee the class found three slips, didn’t it?",,,x,"Check the reply, the name and the tag."
-s02-A80C,The note gives only the dependence and never investigates protection.,,,AB,Only one aspect is traced. Check the protection evidence from 03 alongside 01 and the federal tags.
+s02-A80C,The note gives only the dependence and never investigates protection.,,,AB,"Only one aspect is traced. Check the protection evidence in the source the child names, and the federal tags."
 sC-A157RN,The Spare Light has a lantern. The Last Ribbon has a ribbon.,,,x,"The student names an object from each story and leaves out the teller. Ask who is telling, and what that teller can know."
 sC-A157RK,Both stories show that it is dark.,,,x,The student repeats the topic given in the question. Send the student back to one paragraph in each story to find what that story adds.
 sC-A157RT,Always bring a good lantern.,,,x,"The lesson fits one story only, and is about gear. Ask what both children did after things went wrong."
@@ -1384,7 +1384,7 @@ sC-A157L,It shows a surprise.,,,E,Find the object and its location.
 sC-A157O,It connects the two actions.,,,E,Listen for the reaction.
 sC-A157D,"forgot, tell, will go",,,E,Check the helping verbs against each time.
 sC-A157T,"ties, was, came, found",,,E,"Mark yesterday, now and the possible future."
-sC-A157H,Joss stared at the map and winds a scrap around his thumb. He tells Mr. Okoro it is wrong.,,,E,Keep both actions in the stated past.
+sC-A157H,Joss stared at the map and winds a scrap around his thumb. He tells Mr. Okoro it is wrong.,,,E,Keep every verb in the same time.
 sC-A157Y,The teller could either say the lantern had broken nor tell the truth.,,,E,Check both halves of the pair.
 sC-A157A,"Joss tied the ribbon stared at the map, and told Mr. Okoro.",,,F,Find the three things.
 sC-A157B,"When, the lantern blinked out Aunt Delfina asked for the spare.",,,F,Find the whole opening clause.

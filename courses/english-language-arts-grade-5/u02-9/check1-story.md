@@ -17,7 +17,7 @@ Read the whole story first. Look back as often as you like. Short answers are fi
 
 ## 1
 
-What did Dario do with the rope before he moved? Copy the sentence that tells you.
+What did Dario do with the rope before he moved? Copy the sentence that tells you. Use quotation marks.
 
 ___________________________________________________________
 

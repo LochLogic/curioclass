@@ -21,7 +21,7 @@ Record the source and heading for each fact. If the cold copy cannot be issued, 
 
 ## s04-X147
 
-Choose pervious pavement. It lets some rain soak through toward the ground. That can slow the water flowing over the surface toward the drain.
+Choose pervious pavement. It lets some rain soak through toward the ground. That can slow the water flowing over the surface toward the drain. A rain garden is also accepted with two reasons from the reading and diagram.
 
 Look for the position and two logically ordered, text-supported reasons. If the cold copy cannot be issued, use released material for practice and leave this response pending.
 

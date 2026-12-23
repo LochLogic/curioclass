@@ -7,7 +7,7 @@ credit: ours
 ---
 # Discussion, comparison and research
 
-Use the headings to find earlier work. Write only on your checklist.
+Use the headings to find earlier work. Write only on your checklist. Your teacher marks each lettered line.
 
 - **P1.** <!-- item: s03-A122P1 --> Scored from discussion preparation record. Write nothing here.
 - **P2.** <!-- item: s03-A122P2 --> Scored from discussion roles record. Write nothing here.
