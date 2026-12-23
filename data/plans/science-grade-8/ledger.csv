@@ -239,14 +239,14 @@ science-grade-8,u01-3,,skill,"one written collision explanation joining forces, 
 science-grade-8,u01-3,,case,"X12-X16 exits: ferry and floating dock, 4 meters per second table, 10-kilogram table, model train, sliding parcel",days 12 to 16; invented for practice; exit only,planned,
 science-grade-8,u01-4,,term,"criterion: what success looks like, with a number to check",days 18 and 19; review of science-grade-7 u05-2 day 107,planned,no
 science-grade-8,u01-4,,term,constraint: a limit that a design may not break,days 18 and 19; review of science-grade-7 u05-2 day 107,planned,no
-science-grade-8,u01-4,,term,peak force: the largest force during a bump,day 19,planned,yes
-science-grade-8,u01-4,,term,decision matrix: a table that judges every design by the same criteria and constraints,day 21,planned,yes
-science-grade-8,u01-4,,term,trade-off: gaining on one criterion and losing on another,day 22; review of science-grade-7 u02-3 day 38,planned,no
-science-grade-8,u01-4,,model,"a cushion that crushes takes longer to stop an object, so the peak force is lower",day 21; used to day 26,planned,
-science-grade-8,u01-4,,routine,"ranking rule: cross out designs that break a constraint, check the criterion, lowest median first, fewer pieces breaks a tie",days 21 to 24,planned,
+science-grade-8,u01-4,19,term,peak force: the largest force during a bump,"day 19; new, taught in Launch, day 19",written,yes
+science-grade-8,u01-4,21,term,decision matrix: a table that judges every design by the same criteria and constraints,"day 21; new, taught in Together, day 21",written,yes
+science-grade-8,u01-4,21,term,trade-off: gaining on one criterion and losing on another,"day 22; review of science-grade-7 u02-3 day 38; review of science-grade-7 u02-3 day 38, day 21",written,no
+science-grade-8,u01-4,21,model,"a cushion that crushes takes longer to stop an object, so the peak force is lower",day 21; used to day 26,written,
+science-grade-8,u01-4,21,routine,"ranking rule: cross out designs that break a constraint, check the criterion, lowest median first, fewer pieces breaks a tie",days 21 to 24,written,
 science-grade-8,u01-4,,routine,"fair test: keep the same, change one thing, watch one thing","day 19; review of science-grade-8 u01-2, planned only",planned,
-science-grade-8,u01-4,,investigation,"five cushions on a box: watch what crushes, read supplied peak forces at three speeds","days 20 and 22; peak numbers invented, not measured",planned,
-science-grade-8,u01-4,,material,"cushion kit: foam pad, folded cardboard, cardboard frame, flat cardboard, thicker folded stack, foam stand-in",days 20 to 24; teacher cuts,planned,
+science-grade-8,u01-4,20,investigation,"five cushions on a box: watch what crushes, read supplied peak forces at three speeds","days 20 and 22; peak numbers invented, not measured",written,
+science-grade-8,u01-4,20,material,"cushion kit: foam pad, folded cardboard, cardboard frame, flat cardboard, thicker folded stack, foam stand-in",days 20 to 24; teacher cuts,written,
 science-grade-8,u01-4,,case,"X18-X22 exits: glass jars and paper, clay tiles, cork pad and straw mat, lens box, flat and folded inserts",days 18 to 22; invented for practice; exit only,planned,
 science-grade-8,u01-5,,term,combine: join a tested feature from each of two designs,day 23,planned,no
 science-grade-8,u01-5,,skill,use a stakeholder comment to choose and draw one change,day 23,planned,
@@ -298,3 +298,15 @@ science-grade-8,u01-3,17,case,"mid-unit assessment: scenery cart, library box, t
 science-grade-8,u01-3,12,material,"mass and energy table: 0.20, 0.40 and 0.60 kilogram at 0.50 meter per second give 0.025, 0.050 and 0.075 joule","calculated, days 12 to 14",written,
 science-grade-8,u01-3,13,material,"speed and energy table: 0.50, 1.00 and 1.50 meters per second at 0.20 kilogram give 0.025, 0.100 and 0.225 joule","calculated, days 13 and 14",written,
 science-grade-8,u01-3,15,material,two tracks: 0.200 joule falls to 0.162 on smooth and 0.050 on rough; bump account 0.025 to 0.001 and 0.008,"calculated, invented for practice, day 15",written,
+science-grade-8,u01-4,18,case,"three phone cases: thin and hard cracks the screen, thick and soft squashes, hard with an air gap bends a corner","invented for practice, day 18",written,
+science-grade-8,u01-4,18,term,criterion and constraint,"review of science-grade-7 land-use plan, day 18",written,no
+science-grade-8,u01-4,18,case,exit: a glass jar in crumpled paper on a van floor,"invented for practice, exit day 18",written,
+science-grade-8,u01-4,19,case,exit: clay tiles sent to an art show,"invented for practice, exit day 19",written,
+science-grade-8,u01-4,19,routine,"class criterion and constraints: median peak at most 6 newtons, at most 4 centimeters thick, at most 6 pieces",on the wall from day 19 to day 24,written,
+science-grade-8,u01-4,20,routine,"median and range of three results: put them in order, take the middle one, then highest take away lowest; a small range means steady",day 20; median and range are review of grade 6 math,written,
+science-grade-8,u01-4,20,case,"exit: cork pad and straw mat, one steady and one not","invented for practice, exit day 20",written,
+science-grade-8,u01-4,21,case,"three made-up pads: two tie at a median of 5 newtons, and one has too many pieces","invented for practice, day 21",written,
+science-grade-8,u01-4,21,case,exit: a lens box with a bubble sheet and a flat fiber slab,"invented for practice, exit day 21",written,
+science-grade-8,u01-4,22,investigation,"shape and thickness: flat against folded at one thickness, folded against a thicker folded stack at one shape","day 22; peak numbers invented, not measured",written,
+science-grade-8,u01-4,22,case,product E4: three cardboard cushions and a supplied thick foam stack judged by the class limits,"made on day 22, revised on day 24",written,
+science-grade-8,u01-4,22,case,"exit: three box inserts, flat and folded, where the thickest does not fit","invented for practice, exit day 22",written,

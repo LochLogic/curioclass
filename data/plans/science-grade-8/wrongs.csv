@@ -146,3 +146,39 @@ s01-P17-1,I will try harder.,,,,Names no item and no step. No unit 1 letter.
 s01-M2,(a) Push harder and add books at the same time.,,,D,Changes two things at once.
 s01-M2,"(h) With zero net force, the box stops.",,,B,Takes balanced forces to mean no motion.
 s01-M2,(h) A bigger mass changes speed more.,,,C,Reverses what mass does.
+s01-P18-1,"“No added land” is a criterion, because it is important.",,,,Takes a limit for a sign of success. No unit 1 letter.
+s01-P18-2,Criterion: it is a good bag.,,,,Leaves out anything that could be checked. No unit 1 letter.
+s01-P18-3,"Only the case pushed, because the phone is the one that broke.",,,A,Takes damage as a sign of the bigger push.
+s01-P18-4,The arrow on the phone is shorter in the soft case.,,,A,Makes the pair unequal because one thing is soft.
+s01-P18-5,"The phone stopped, so the energy was gone.",,,F,Leaves out where the energy went.
+s01-P18-6,"The soft case helped, because the phone did not push on it.",,,A,Leaves out one push of the pair.
+s01-P18-7,Which cushion is nicest?,,,,Leaves out anything that a test could measure. No unit 1 letter.
+s01-X18,"(a) The arrow on the jar is shorter, because the paper is soft.",,,A,Makes the pair unequal because one thing is soft.
+s01-X18,"(b) The jar stopped, so the energy is gone.",,,F,Leaves out the squashed paper.
+s01-P19-1,"The forward arrow is longer, because the cart is moving.",,,B,Thinks that steady motion needs a net force.
+s01-P19-2,"It stays the same, because it was steady.",,,,Leaves out the new net force. No unit 1 letter.
+s01-P19-3,The cushion works well.,,,,Gives nothing that anyone could check. No unit 1 letter.
+s01-P19-4,At least 6 newtons.,,,,Turns “at most” into “at least.” No unit 1 letter.
+s01-P19-5,Change the cushion and make the cart heavier.,,,D,Changes two things at once.
+s01-X19,(a) The tiles look good.,,,,How would you check it? Leaves out the number. No unit 1 letter.
+s01-P20-1,"The arrow on the stop is smaller, because the stop did not move.",,,A,Reads the size of the force from the motion.
+s01-P20-2,"They cancel, so nothing changes.",,,J,Adds forces that act on two things.
+s01-P20-3,Foam only.,,,,Leaves out two of the cushions. No unit 1 letter.
+s01-P20-4,They all stopped the cart.,,,,Tells about the cart and not about the cushion. No unit 1 letter.
+s01-P20-5,"Foam: median 4, because 4 is written in the middle.",,,,Skips putting the results in order. No unit 1 letter.
+s01-P20-6,The peak is the same at each speed.,,,,Reads only one column. No unit 1 letter.
+s01-X20,"Cork pad: median 12, because 12 is written in the middle.",,,,Skips putting the results in order. No unit 1 letter.
+s01-P21-1,The brain works it out before the messages travel.,,,I,Leaves out how the message reaches the brain.
+s01-P21-2,"The flat cardboard, because it is the strongest.",,,,Takes a stiff thing for a good cushion. No unit 1 letter.
+s01-P21-3,"Pad C ranks 1, because its peak is the lowest.",,,G,Leaves out the limit on pieces.
+s01-P21-4,"Folded cardboard fails, because 6 is the limit.",,,,Reads “at most 6” as “less than 6.” No unit 1 letter.
+s01-P21-5,I choose the foam because it feels nice.,,,G,Chooses by liking and not by the numbers.
+s01-P21-6,"They are the same, because both are cardboard.",,,,Looks at the material and leaves out the structure. No unit 1 letter.
+s01-P21-7,"Down, because thick is always better.",,,,Gives a rule and no reason. No unit 1 letter.
+s01-X21,"(a) The slab, because it is neater.",,,G,Chooses by liking and leaves out the limit on the peak.
+s01-X21,"(b) The peak stays the same, because it is the same slab.",,,,Leaves out the change in structure. No unit 1 letter.
+s01-P22-1,It is four times as much.,,,E,Uses the speed pattern for mass.
+s01-P22-2,Shape: flat and thicker folded.,,,D,Compares two cushions that differ in two ways.
+s01-P22-3,A sketch of the cart only.,,,,Leaves out the cushion. No unit 1 letter.
+s01-E4,"(d) I choose the foam stack, because it looks best.",,,G,Chooses by liking and leaves out the limit on thickness.
+s01-X22,"(b) A, because it is the best one.",,,G,Leaves out the limit on thickness.

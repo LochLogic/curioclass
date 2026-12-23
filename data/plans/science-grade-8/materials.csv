@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
-Cart kit,5,5 6 8 9 10 13,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
-Impact goggles,1,1 5 6 8 9 10 13,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
-Goggle wipes,1,1 5 6 8 9 10 13,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
+Cart kit,5,5 6 8 9 10 13 20 22,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
+Impact goggles,1,1 5 6 8 9 10 13 20 22,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
+Goggle wipes,1,1 5 6 8 9 10 13 20 22,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
 Phone drawing,1,1 3,teacher folder,class,"phone-drawing.md, shown and not handed out.",no
 Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on side 1, six scenes and a signature on side 2. Kept all year.",no
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
-Question board,4,4 7 8 10 15 16 17,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
+Question board,4,4 7 8 10 15 16 17 18 20 22,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
 Sticky notes,4,4 12,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10 12 13 14 16,supply shelf,student,One board and one marker for each student.,no
+Response board and marker,2,2 10 12 13 14 16 19 21 22,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -23,8 +23,17 @@ Printed cart record,8,8 9 10,teacher folder,class,"cart-record.md. Two copies, f
 Touch explanation,11,11,unit folder,student,"One sheet of lined paper, with the revised collision model on the back. Kept for unit 2 and not marked.",no
 Cart models drawn on day 11,11,12,unit folder,student,The back of the touch explanation. Partners check the arrows on day 12.,no
 Paper cup,13,13,supply shelf,class,One light cup that stands upside down on the lane. A cart pushes it. Keep a second cup ready.,no
-Graphs to show,14,14 20,teacher folder,class,"graphs.md. Side 1 is the right graph for the day 13 exit ticket, shown on day 14. Side 2 has the right graphs for item 3 of the mid-unit assessment, shown on day 20 and not before.",no
+Graphs to show,14,14 19 20,teacher folder,class,"graphs.md. Side 1 is the right graph for the day 13 exit ticket, shown on day 14. Side 2 has the right graphs for item 3 of the mid-unit assessment, shown on day 20 and not before.",no
 Scrap paper to drop,15,15,supply shelf,student,"Two matching sheets for each student, 60 in all. One stays flat, and one is crumpled.",no
 Friction drawing,16,16,teacher folder,class,"friction-drawing.md. A wheel and a track, drawn much bigger than life, before and after rubbing. Shown and not handed out.",no
-Class energy model,16,16 17 24,classroom wall,class,Chart paper with the rolling cart in the middle and one arrow for each place its energy goes. Covered before an exit ticket. Used again on day 24.,no
+Class energy model,16,16 17 18 24,classroom wall,class,Chart paper with the rolling cart in the middle and one arrow for each place its energy goes. Covered before an exit ticket. Used again on day 24.,no
 Look-back slip,17,17,unit folder,student,look-back.md. Three marks and one next step. Not scored.,no
+Colored pencil,7,7 18 19 20,supply shelf,student,"Thirty, in any color that is not gray. Students mend the day 17 sheet with it, so that the first answer in plain pencil can still be read.",no
+Class criteria chart,19,19 20 21 22 24,classroom wall,class,Chart paper: median peak force at most 6 newtons at 0.60 meter per second; at most 4 centimeters thick; at most 6 pieces. Covered before each exit ticket.,no
+Cushions,19,19 20 21 22 24,supply shelf,class,"Ten cushions, 10 centimeters by 10 centimeters: two foam, two folded cardboard and two cardboard frames, cut after class on day 18; two flat cardboard and two thicker folded stacks, cut after class on day 20. The section opener shows how to make them. Kept for day 24.",no
+Box of books,20,20 22,classroom shelf,group of five,"A closed, taped box of books, just past the foot of the ramp. It is the stop, and a cushion is taped to it. Six for the class.",no
+Foam stand-in,20,20 22,supply shelf,group of five,"A piece of foam about 2 centimeters across, taped to the front of the cart. It stands for the thing that the cushion protects.",no
+Peak table,20,20 22,teacher folder,class,"peak-table.md. Side 1 is for day 20, and side 2 is for day 22 and not before. Cover the rows with strips of paper. The numbers are invented for a model cart.",no
+Day 20 results,20,21 24,unit folder,student,The tables on side 2 of the day 20 student page.,no
+Pressing set,21,21,supply shelf,group of five,"One foam scrap and two flat squares of cardboard, left from cutting the cushions. Students fold one square like a fan.",no
+Judgment of four cushions,22,22 23 24,teacher folder,student,"E4, on side 2 of the day 22 student page. Comments are written after class on day 22. Students read them on day 23 and mend the page on day 24. It is scored after day 30.",yes 30
