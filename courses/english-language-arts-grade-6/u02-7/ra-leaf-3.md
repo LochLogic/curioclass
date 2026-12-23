@@ -28,7 +28,7 @@ Now turn over the slip, or open a dictionary.
 
 The clerk in Fen also keeps an **anemograph** (uh-NEM-uh-graf), which left a jagged line on paper as the wind rose and fell.
 
-**New word.** Use a word part you know to work out the word in bold.
+**New word.** Close the dictionary. Use a word part you know to work out the word in bold.
 
 | Word part I know | What the part means | What the word means here |
 |---|---|---|
