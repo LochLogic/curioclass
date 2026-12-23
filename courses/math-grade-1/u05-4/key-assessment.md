@@ -77,7 +77,7 @@ Shown: Links ten of the thirteen loose ones to the eighth strip; keeps three loo
 
 How does your writing show the ten you made?
 
-**Answer.** A link from the child's pictured exchanged ten to a true written step from the original P5.
+**Answer.** A link from the child's pictured exchanged ten to the written step that holds it in the original P5. An adding slip in that step is marked in P5 only, not here.
 
 Hear roster 1 to 15 on day 108 and 16 to 30 on day 109. Retain one oral link per child; the child may speak, sign or point without writing.
 
