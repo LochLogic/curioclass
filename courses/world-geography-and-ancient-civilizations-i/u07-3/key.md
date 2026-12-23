@@ -37,7 +37,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P95-3** They believe that it is the word of God. Accept God’s message or a revelation. (Y)
 
-**s07-X96** They have different beliefs about Jesus. All three teach that there is one God. Accept different scriptures, different accounts of Abraham or a historical link, such as Christianity beginning among Jewish people. Honoring Abraham is printed in the note, so it earns no credit as the other thing. (K T)
+**s07-X96** They have different beliefs about Jesus. All three teach that there is one God. Accept different scriptures, different accounts of Abraham or a historical link, such as Christianity beginning among Jewish people. Honoring Abraham is printed in the note, so it earns no credit as the other thing. “They are three religions” does not yet tell how they differ. (K T)
 
 **s07-P96-1** The number of Muslims grew by more than the number of Christians. The table cannot tell how people practice their faith. Accept any true comparison and anything that the survey did not ask. (AG T)
 
