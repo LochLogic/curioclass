@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.8
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 108 to 111
 
@@ -11,7 +12,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 108
 
-**s03-X108av2** Read aloud three short parts. Story, Mina at the Window, page 4: "The sparrow held on tight. Its toes curled around the branch." Poem, Wing Clues: "Four toes grip a branch up high." Article, Feet That Help: "The toes grip a branch. The sparrow can perch and not fall." Show two pictures: the sparrow's toes gripping a branch, the branch alone. Say: "Which picture shows what all three parts are about?" Every child marks the choice independently.
+**s03-X108av2** Read aloud three short parts. Story, Mina at the Window, page 4: "The sparrow held on tight. Its toes curled around the branch." Poem, Wing Clues: "Four toes grip a branch up high." Article, Feet That Help: "The toes grip a branch. The sparrow can perch and not fall." Show two pictures: the branch alone, the sparrow's toes gripping a branch. Say: "Which picture shows what all three parts are about?" Every child marks the choice independently.
 
 **s03-X108bv2** The three parts stay in view. Say: "Tell me one thing the article part says." Every child answers independently. Have each child sketch one article fact.
 
@@ -23,13 +24,13 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 110
 
-**s03-X110a** This card is invented for practice. Show the card and read it aloud: "Source U: A woodcock has eyes set far back on its head. Source V: The eyes help it watch for danger." Show two pictures: the woodcock, a plant on the ground. Say: "Which expert-bird picture fits both sources?" Every child marks the choice independently.
+**s03-X110a** This card is invented for practice. Show the card and read it aloud: "Source U: A woodcock has eyes set far back on its head. Source V: The eyes help it watch for danger." Show two pictures: a plant on the ground, the woodcock. Say: "Which expert-bird picture fits both sources?" Every child marks the choice independently.
 
 **s03-X110b** This card is invented for practice. The same card stays in view. Say: "Which source tells what the eyes help it do? Say U or V." Every child answers independently. Have each child record the source letter.
 
 ## Day 111
 
-**s03-X111av2** Show Wings in Motion. Read aloud from Wide Wings Glide: "An eagle has big, wide wings. It can glide on air that rises." Show two pictures: the eagle gliding high, the eagle on a branch. Say: "Which picture matches this fact?" Every child marks the choice independently.
+**s03-X111av2** Show Wings in Motion. Read aloud from Wide Wings Glide: "An eagle has big, wide wings. It can glide on air that rises." Show two pictures: the eagle on a branch, the eagle gliding high. Say: "Which picture matches this fact?" Every child marks the choice independently.
 
 **s03-X111bv2** Wings in Motion stays in view. Say: "Point to the contents line for this fact." Every child answers independently. Have each child mark the contents line on a personal copy.
 
@@ -42,7 +43,7 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X108-F Read "Luke has a flute." Then dictate **flute** alone.
 
 - s03-X109av2 The label wing on the foot.
-- s03-X109bv2 Webbed foot, or feet.
+- s03-X109bv2 Webbed foot, foot or feet.
 - s03-X109-F Read "Pete baked cakes." Then dictate **baked** alone.
 
 - s03-X110a The woodcock.

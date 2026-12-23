@@ -21,7 +21,7 @@ Hear the topic, two details and the detail answer from each child while classmat
 - **Line of print:** She is to the hut and I do the mud. Her pup has a mop.
 - **Information card:** A bat sleeps in a cave. It hangs upside down to rest. A bat can fly at night. Ask: Where does a bat sleep?
 - **Drawing.** Show the animal with its name and one fact.
-- **Change pair.** tip and tap.
+- **Change pair.** lip and lap.
 - **Spellings.** Dictate fog, zig, hub. For the separate vowel task, show individual printed cards a, e, i, o and u. Check short and long against this child’s dated record. Prompt only the missing associations.
 - **Story card (read twice):** Lin the duck fell in the mud. A goat pulled her out. Lin said thank you. Ask: Tell me one thing that happened in the story.
 
