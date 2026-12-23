@@ -18,7 +18,7 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-X5,On your own,0,H,Inside the same small group.
 6,8,s01-X6,Groups: return and sort,2,A,Return with the packet. Day 7 stays independent. Use the exit with the packet to choose the repair letter.
 6,8,s01-X6,Groups: return and sort,0,D,Inside the same return.
-7,8,s01-E1a s01-E1b s01-E1c s01-E2a s01-E2b s01-E3a s01-E3b s01-E4a s01-E4b s01-E4c s01-E5a s01-E5b,Groups: return and sort,8,,"Return the packet with circled parts, one short note and a repair letter. Students rewrite the reason that has a note in the next part."
+7,8,s01-E1a s01-E1b s01-E1c s01-E2a s01-E2b s01-E3a s01-E3b s01-E4a s01-E4b s01-E4c s01-E5a s01-E5b,Groups: return and sort,8,,Return the packet with circled parts and a repair letter. Students rewrite the first reason that has a circle in the next part.
 7,8,Repair box A,Groups: one repair,10,A,Four groups work at the same time for ten minutes.
 7,8,Repair box B,Groups: one repair,0,B,Four groups work at the same time for ten minutes.
 7,8,Repair box C,Groups: one repair,0,C,Four groups work at the same time for ten minutes.
@@ -44,7 +44,7 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s02-X21,Warm-up,5,E,
 22,23,s02-X22,Warm-up,5,D,
 23,25,s02-X23,Groups,5,C,Returned with the day 24 packets.
-24,25,Unit 2 assessment packet,Groups,5,,Notes and short answers. No reason is re-taught before the rewrite.
+24,25,Unit 2 assessment packet,Groups,5,,"Circles, one letter and short answers. No reason is re-taught before the rewrite."
 24,25,Unit 2 assessment packet,On your own,10,,"The rewritten reason, collected before repair."
 25,26,s02-X25,Warm-up,5,,Written feedback and revision; then the day 24 component scores are final.
 26,27,s03-X26,Warm-up,4,G,
@@ -64,9 +64,9 @@ from_day,to_day,what,where,minutes,error,note
 39,40,s03-X39,Warm-up,0,,Inside the same warm-up.
 40,41,s03-X40,Warm-up,4,K,
 41,42,s03-X41,Warm-up,3,A,
-42,43,s03-E2a s03-E2b s03-E2c,Set-up,3,,The assessed plot. Students improve the circled part before the packet.
+42,43,s03-E2a s03-E2b s03-E2c,Set-up,3,,"The assessed plot. Students improve the circled part before the packet, with questions on the board."
 42,44,s03-X42,Groups,5,,Returned inside the day 43 packet.
-43,44,s03-E3 s03-E4 s03-E5a s03-E5b s03-E6 s03-E7 s03-E8,On your own,10,,Short answers are marked first. One reason with a note is rewritten.
+43,44,s03-E3 s03-E4 s03-E5a s03-E5b s03-E6 s03-E7 s03-E8,On your own,10,,Short answers are marked first. The first circled reason is rewritten.
 44,45,s03-X44,Warm-up,2,B,Return the slips. A gap is repaired in the unit 4 warm-ups.
 44,45,s03-R1,Warm-up,1,,The money check shapes the unit 4 opening.
 45,46,s04-X45,Warm-up,4,A,
@@ -78,7 +78,7 @@ from_day,to_day,what,where,minutes,error,note
 51,52,s04-X51,Warm-up,4,F,
 52,53,s04-X52,Warm-up,4,G,
 53,55,s04-X53,Groups,5,,Returned inside the day 54 packet.
-54,55,s04-E1a s04-E1b s04-E1c s04-E2a s04-E2b s04-E3a s04-E3b,On your own,10,,Short answers are marked first. One reason with a note is rewritten.
+54,55,s04-E1a s04-E1b s04-E1c s04-E2a s04-E2b s04-E3a s04-E3b,On your own,10,,Short answers are marked first. The first circled reason is rewritten.
 55,57,s04-X55,Groups,2,,The slip is read before day 57 and returned then.
 58,59,s05-X58,Warm-up,4,H,
 59,60,s05-X59,Warm-up,4,B,
@@ -97,7 +97,7 @@ from_day,to_day,what,where,minutes,error,note
 72,73,s05-X72,Warm-up,5,G,
 73,74,s05-X73,Warm-up,4,H,
 74,76,s05-X74,Groups,2,,Returned inside the day 75 packet.
-75,76,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E2d s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,On your own,9,,Short answers are marked first. One reason or label with a note is rewritten.
+75,76,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E2d s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,On your own,9,,Short answers are marked first. The first circled reason or label is rewritten.
 76,77,s05-X76 s05-R1,Warm-up,4,,
 56,57,sC-E56a sC-E56b sC-E56c sC-E56d sC-E56e sC-E56f sC-E56g sC-E56h sC-E56i sC-E56j sC-E56k sC-E56l sC-E56m sC-E56n sC-E56o sC-E56p,Groups,8,,The packet comes back with one box name at the top.
 57,58,sC-X57,Warm-up,1,,Students read the note as they sit down. Nothing is repaired.

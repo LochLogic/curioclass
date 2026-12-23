@@ -19,4 +19,4 @@ This sheet is for the teacher. Keep it in the teacher folder. Sheet 1 is for exi
 
 Write an error letter beside a 1 or a 0. Reading aloud, large print or a scribe does not lower a mark. Write "help" beside a mark if the student had help with the math.
 
-After day 7, circle only what is not shown. After day 8, write the final marks. A circled reason can earn a new mark from the day 8 rewrite. A short answer keeps its day 7 mark, because the key was on the board.
+On day 7, circle only what is not shown. A dot beside a circle means partly shown. After day 8, write the final marks. Students check 1a and 5a on day 8, so see that each check or x is true. A circled reason can earn a new mark from the day 8 rewrite. A short answer keeps its day 7 mark, because the key was on the board.

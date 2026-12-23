@@ -19,4 +19,4 @@ This sheet is for the teacher. Keep it in the teacher folder. The first sheet is
 
 On the assessment sheets, give each column 2 or 0 only. Write an error letter beside a 0. Reading aloud, large print or a scribe does not lower a mark. Write "help" beside a mark if the student had help with the math.
 
-After day 75, circle only what is not shown. A circled reason or label can earn a new mark from the day 76 rewrite. A short answer keeps its day 75 mark, because the key was shown. After day 76, write the final marks.
+On day 75, circle on the packet only what is not shown, and leave these sheets empty. Students check the short answers on day 76, so see that each check or x is true. A circled reason or label can earn a new mark from the day 76 rewrite. A short answer keeps its day 75 mark, because the key was shown. After day 76, write the final marks.
