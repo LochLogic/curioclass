@@ -22,7 +22,7 @@ ______________________________________________________________________
 
 **9. How can the excerpt and map help the musicians choose a rehearsal room, and what can they not promise? Cite both.**
 
-Show where each idea comes from: a paragraph, the grid or the caption.
+Show where each idea comes from: a paragraph, the grid, the key or the caption.
 
 | |
 |---|
