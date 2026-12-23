@@ -15,7 +15,9 @@ folder. For each piece of a section: its printed pages. For each unit and sectio
     - an answer printed with its question on a student page
     - no page looked at at all
 """
+import contextlib
 import html
+import io
 import re
 import sys
 import tempfile
@@ -148,7 +150,10 @@ def self_test():
     assert lost('Read [[a-1]].', '<p>Read.</p>', {'a-1': {'stem': 'How many are left?'}}) == ['a-1']
     two = {'a-1': {'stem': 'How many?'}, 'a-2': {'stem': 'Draw 3 +'}}
     assert lesson.one_stop('Item: [[a-1]]. Then [[a-2]]. [[a-1]]...', two) == 'Item: [[a-1]] Then [[a-2]]. [[a-1]]...'
-    assert check([]) == 1                             # looking at nothing is a failure
+    said = io.StringIO()                              # kept off the output, where the gate would read its FAIL as ours
+    with contextlib.redirect_stdout(said):
+        assert check([]) == 1                         # looking at nothing is a failure
+    assert 'FAIL publish check: it looked at no page' in said.getvalue()
     import front_office                               # noqa: F401
     import front_office_docs as fod
     day = ('Read [[s01-X1]] once. **Ask.** [[s01-X1]]\n\nReturn day 1\'s s01-X1, please.\n\nWork [[s01-X1]] {small}\n\n'
