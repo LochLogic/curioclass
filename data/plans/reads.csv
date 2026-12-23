@@ -785,3 +785,5 @@ science-grade-3,C,key,2026-12-22,fail,partial,docs/reviews/science-grade-3/answe
 science-grade-5,C,key,2026-12-22,fail,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-uC-2026-12-22.md,science-grade-5-uc-20261222-1,"not settled: c1-E42a, c1-E43a, c1-E43c, c2-E82-liquid, c2-E82-measure, c2-E82-metal, c2-E82-mineral, c2-E82-powder, c2-E83-light, c2-E83-size, c5-E118-fresh, c5-E118-inset, c5-E118-life, c5-E118-limit, c5-E118-model, c5-E119-plan, c5-E119-status, c5-X120"
 science-grade-2,C,key,2026-12-22,pass,yes,docs/reviews/science-grade-2/answer-key-science-grade-2-uC-2026-12-22-2.md,science-grade-2-uc-20261222-2,
 science-grade-4,C,key,2026-12-22,incomplete,yes,docs/reviews/science-grade-4/answer-key-science-grade-4-uC-2026-12-22-2.md,science-grade-4-uc-20261222-2,"not solved: C-E41-record, C-E76-record"
+science-kindergarten,C,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-uC-2026-12-22-2.md,science-kindergarten-uc-20261222-2,
+science-grade-1,C,key,2026-12-22,fail,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-uC-2026-12-22-2.md,science-grade-1-uc-20261222-2,"not settled: c1-V36a, c1-V36c"
