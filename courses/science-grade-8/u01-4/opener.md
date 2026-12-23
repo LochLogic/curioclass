@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-On day 18 students use forces and energy to explain a phone that cracked inside its case. On day 19 they agree on a criterion and two constraints, and they plan a fair test. On day 20 they press a cart into three cushions and compare supplied peak forces. On day 21 they choose with a decision matrix. Day 22 tests shape and thickness, and students score four cushions on their own.
+On day 18 students use forces and energy to explain a phone that cracked inside its case. On day 19 they agree on a criterion and two constraints, and they plan a fair test. On day 20 they roll a cart into three cushions and compare supplied peak forces. On day 21 they choose with a decision matrix. Day 22 tests shape and thickness, and students score four cushions on their own.
 
 ## What to know before you teach
 
@@ -37,15 +37,15 @@ Set up six lanes, with two for each cushion. Each lane needs a cardboard ramp 1.
 
 ## The cushions
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 116" width="640" role="img" aria-label="One layer of each cushion, seen from the edge: a plain foam block, a zigzag of cardboard, an open cardboard frame, and three flat squares in a stack." font-family="Helvetica" font-size="14" fill="#111"><text x="80" y="20" text-anchor="middle">Foam</text><rect x="20" y="60" width="120" height="22" fill="#ddd" stroke="#111"/><text x="80" y="104" text-anchor="middle">about 1 cm high</text><text x="250" y="20" text-anchor="middle">Folded cardboard</text><path d="M190 82 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22" fill="none" stroke="#111" stroke-width="3"/><text x="250" y="104" text-anchor="middle">about 1 cm high</text><text x="420" y="20" text-anchor="middle">Cardboard frame</text><path d="M360 82 V60 H480 V82 Z" fill="none" stroke="#111" stroke-width="3"/><text x="420" y="104" text-anchor="middle">about 1 cm high</text><text x="590" y="20" text-anchor="middle">Flat cardboard</text><rect x="530" y="60.0" width="120" height="7.4" fill="#fff" stroke="#111"/><rect x="530" y="67.4" width="120" height="7.4" fill="#fff" stroke="#111"/><rect x="530" y="74.8" width="120" height="7.4" fill="#fff" stroke="#111"/><text x="590" y="104" text-anchor="middle">about 1 cm high</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 256" width="640" role="img" aria-label="One layer of each cushion, seen from the edge: a plain foam block, a zigzag of cardboard, a cardboard frame, and three flat squares in a stack. Below, a front view of the frame: a square with one strip from corner to corner." font-family="Helvetica" font-size="14" fill="#111"><text x="80" y="20" text-anchor="middle">Foam</text><rect x="20" y="60" width="120" height="22" fill="#ddd" stroke="#111"/><text x="80" y="104" text-anchor="middle">about 1 cm high</text><text x="250" y="20" text-anchor="middle">Folded cardboard</text><path d="M190 82 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22 l10 -22 l10 22" fill="none" stroke="#111" stroke-width="3"/><text x="250" y="104" text-anchor="middle">about 1 cm high</text><text x="420" y="20" text-anchor="middle">Cardboard frame</text><path d="M360 82 V60 H480 V82 Z" fill="none" stroke="#111" stroke-width="3"/><text x="420" y="104" text-anchor="middle">about 1 cm high</text><text x="590" y="20" text-anchor="middle">Flat cardboard</text><rect x="530" y="60.0" width="120" height="7.4" fill="#fff" stroke="#111"/><rect x="530" y="67.4" width="120" height="7.4" fill="#fff" stroke="#111"/><rect x="530" y="74.8" width="120" height="7.4" fill="#fff" stroke="#111"/><text x="590" y="104" text-anchor="middle">about 1 cm high</text><rect x="370" y="124" width="100" height="100" fill="none" stroke="#111" stroke-width="3"/><line x1="370" y1="224" x2="470" y2="124" stroke="#111" stroke-width="3"/><text x="420" y="246" text-anchor="middle">frame, front view</text></svg>
 
 Every cushion is 10 centimeters by 10 centimeters. One layer is about 1 centimeter high and counts as one piece. Cushions of two layers are 2 centimeters thick. Tape the layers together at two corners. Make two of each.
 
 - **Foam.** Cut squares from a foam sheet 1 centimeter thick. Use a craft knife with no students in the room.
 - **Folded cardboard.** Cut a strip 10 by 20 centimeters. Fold it back and forth, like a paper fan, every centimeter.
-- **Cardboard frame.** Cut a strip 1 by 40 centimeters. Crease it every 10 centimeters, and tape it into a square that stands on its edge.
+- **Cardboard frame.** Cut a strip 1 by 40 centimeters. Crease it every 10 centimeters, and tape it into a square that stands on its edge. Cut one more strip, 1 by 14 centimeters, and tape it on its edge from corner to corner, so that the cart meets cardboard in the middle. It counts as part of the same piece. Every frame layer gets one.
 - **Flat cardboard.** Tape three flat squares in a stack.
-- **Thicker stack.** Tape four layers of folded cardboard in a stack, 4 centimeters high.
+- **Thicker stack.** Tape four layers of folded cardboard in a stack, 4 centimeters high. Fold four of the eight strips for the two stacks before day 18.
 
 The foam, folded and frame cushions are for day 20. The flat and thicker ones are for day 22. The folded pair serves both days. Keep them all for day 24.
 
