@@ -2,19 +2,19 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:38
 RIPPLE: none
 
-Rafi's stem no longer tells the steps, and the cue no longer promises a second helper. Uma and Max ask for the whole plan.
+The second cue now says the grown-up, and the ball scene says the child wants the ball back. Both agree with the unit plan and item rows. The safe answer is still to ask a grown-up first.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | No fault found | |
+| courses/health-grades-k-to-2/u07-1/d038.md:116 | SOFT | The page goal “I can get help.” leans toward one box in 5a, though 5b needs the other. | If a sheet is reprinted, use “I can show what to do.” |
 
 ## Counts
 
-FIRM 0, SOFT 0.
+FIRM 0, SOFT 1.
 
 ## For the layer above
 
-Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
+None.
 
 ## For the lower layers
 
@@ -22,21 +22,16 @@ None.
 
 ## Checked
 
-Minutes 2+10+2+11+5=30. Hearings 8 x 75 seconds + 1 = 11. Heard over the days 10+8+12=30 children. Exit 2+1.5+1.5=5. Teacher prose 444 words.
+Check 0.5 + 1.5 + 3 + 0.5 + 0.5 + 2 + 2 = 10. Hearings eight x 75 seconds + 1 = 11. Day 2 + 10 + 2 + 11 + 5 = 30.
 
-| Exit question | 1. Taught | 2. Not copyable, place looked |
+| Exit touched | Taught | Not copyable (where looked) |
 |---|---|---|
-| E3a, E3b (Inez) | d033.md:47, :51 | cards, key and feedback hidden d038.md:22 |
-| E4 (Rafi) | d035.md:39 to :43 | d038.md:22 |
-| E5 | d036.md:39 to :61 | d038.md:22 |
-| E6 | d036.md:39; d037.md:34 | d038.md:22 |
-| E7 (Asha) | d034.md:45 | tiles unlabelled, d038.md:22 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
+| E4 Rafi | docs/courses/health-grades-k-to-2/u07-1.md:145 (stop, repeat, move away, try another adult) | Line 40 and the sheet: the cues give the pressure and never the next step |
+| E5a ball | docs/courses/health-grades-k-to-2/u07-1.md:163 (“Do I need a grown-up?”) | Line 42 and the sheet: both boxes are read, and either may repeat |
 
 ## Late leans
 
 None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:38": {"courses/health-grades-k-to-2/u07-1/d038.md": "f8e02b4fe59f5b71"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:38": {"courses/health-grades-k-to-2/u07-1/d038.md": "e7c73ebe032a97cd"}} -->

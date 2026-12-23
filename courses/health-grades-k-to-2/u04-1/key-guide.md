@@ -21,7 +21,7 @@ Scan the strip in four minutes, eight seconds per child. Two links show the help
 
 **X20c** A direct appeal for relevant help can convey the need too. Accept gesture or drawing. Feedback only across all three.
 
-**X21a** Indicate the decision about following the ball while still inside. Record unsafe proposals separately and reteach. For “I have a choice” alone, ask “To do what?”
+**X21a** Credit stopping or waiting inside, or naming both staying and going out as the choice. Running after the ball by itself is not yet seen: record it as unsafe and reteach. For “I have a choice” alone, ask “To do what?”
 
 **X21b** Credit traffic danger independently of the first response. For “the road” alone, ask “What is on the road?”
 

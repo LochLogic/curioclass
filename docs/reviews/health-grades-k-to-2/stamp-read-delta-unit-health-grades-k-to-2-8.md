@@ -2,11 +2,11 @@ STATUS: PASS
 Line: delta unit:health-grades-k-to-2:8
 RIPPLE: none
 
-The packet is older than the disk here too and I judged the file. The unit table carries the new water question and the same key.
+Items 1 to 4 and 6 now carry the page questions, and item 2 adds less smoke in the eyes, sourced at row 8L (CDC).
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/health-grades-k-to-2/s08.md:50 | SOFT | Prompts at :50, :51, :53 and :54 paraphrase the section stems. Same task, same key | Copy the section stems |
+| docs/courses/health-grades-k-to-2/s08.md:55 | SOFT | Item 7 says “to give visitors more kinds of food”; the page says “for more kinds of food”. | “What could you add for more kinds of food?” |
 
 ## Counts
 
@@ -22,18 +22,15 @@ None.
 
 ## Checked
 
-s08.md:49 read against u08-1.md:38 and row I405.
+Day 45 is 2+6+4+5+6+2+5 = 30. sources.csv line 96, row 8L, read.
 
-| Exit question | 1. Taught | 2. Not copyable, place looked |
+| Exit touched | Taught | Not copyable (where looked) |
 |---|---|---|
-| Item 1 | d041.md:37 | stem names no germ or illness |
-| Item 2 | d041.md:43 | no clean air cue in the scene |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
+| 1 to 4, 6 | docs/courses/health-grades-k-to-2/u08-1.md:108, :109, :111, :123 and :154 | checkscript.md, adult only |
 
 ## Late leans
 
 None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:health-grades-k-to-2:8": {"docs/courses/health-grades-k-to-2/s08.md": "77e5abf0124dfe10"}} -->
+<!-- read-hashes {"unit:health-grades-k-to-2:8": {"docs/courses/health-grades-k-to-2/s08.md": "bb8407ac61693ced"}} -->

@@ -2,39 +2,30 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:27
 RIPPLE: none
 
-Oz states only that it is too bright, Mai only closes the path, Tia only drinks. The child makes each match.
+The changed lines take answers out of the scene lines (rows 4, 5 and 9) and out of the door story. The file matches the packet. The day can be taught as written, agrees with its row in days.csv, and holds nothing unsafe for a child.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | No fault found | |
+| courses/health-grades-k-to-2/u05-1/d027.md:118 | SOFT | Mai, a grown-up, is drawn exactly like Dev, the child at line 104. Paz is drawn exactly like Jo, the child at line 108. The spoken line does say "Two grown-ups are near". | Draw Paz and Mai with a grown-up mark, such as a white badge on the shirt. |
 
-## Counts
+Counts: FIRM 0, SOFT 1.
 
-FIRM 0, SOFT 0.
+For the layer above: none.
 
-## For the layer above
+For the lower layers: none.
 
-Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
+Checked
+- Minutes: 2 + 20 + 3 + 5 = 30. Rows: 2 at 4 min, 4 at 2 min, 4 at 1 min = 20. Row turns: 2 x 45 s = 90 s inside 2 min. Collection: 30 s + 30 x 5 s = 3 min. Return: 30 x 45 s = 22.5 min, stated as 23.
+- Signs, looked at on all ten rows: the open hand is only keeping safe, the ear only listening, the book only reading, the arrows only helps and hurts. The washing tiles use a different, flat hand. The scattered blocks lie between two path lines.
+- Rows 4, 5, 7 and 9 and the door story agree with items.csv and wrongs.csv.
 
-## For the lower layers
-
-None.
-
-## Checked
-
-Minutes 2+20+3+5=30. Rows 4+4, four at 2, four at 1 = 20. Tally 30 seconds + 30 x 5 seconds = 3. Teacher prose 437 words.
-
-| Exit question | 1. Taught | 2. Not copyable, place looked |
+| Exit touched | Taught at | Copyable? Places looked |
 |---|---|---|
-| E27d (Oz) | d017.md:37 (kind means showing care) | rows covered d027.md:34, scraps cleared :30 |
-| E27e (Mai) | d019.md:37; d025.md:41 | rows covered d027.md:34 |
-| E27i, E27j (Tia) | d008.md:29 | rows covered d027.md:34 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
-
-## Late leans
-
-None.
+| sC-E27d | u03-1/d017.md:45 | No. Row 4 line, picture, blank box |
+| sC-E27e | u04-1/d019.md:35 | No. Row 5 line and picture. Row 6 is still covered |
+| sC-E27g | u04-1/d021.md:39 | No. Row 7 line and picture |
+| sC-E27i | u02-1/d009.md:37 | No. Row 9 line and picture |
+| sC-E27j | u02-1/d007.md:35 | No. Row 9 no longer says thirsty |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:27": {"courses/health-grades-k-to-2/u05-1/d027.md": "5c9582e96b30086c"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:27": {"courses/health-grades-k-to-2/u05-1/d027.md": "f0cef9332dca2404"}} -->

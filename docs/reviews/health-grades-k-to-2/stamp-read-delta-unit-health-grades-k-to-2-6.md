@@ -2,12 +2,12 @@ STATUS: PASS
 Line: delta unit:health-grades-k-to-2:6
 RIPPLE: none
 
-The unit prompts ask the same tasks as the section with the same keys.
+Items 4b, 5b and 6 and the day 29 goal line now match the page questions. The answers they look for did not change.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/health-grades-k-to-2/s06.md:62 | SOFT | The sample miss (also row W169) says a child "turns down the music", but the scene is now an announcement | Change to "turns down the announcement" |
-| docs/courses/health-grades-k-to-2/s06.md:60 | SOFT | Prompts at :60, :61 and :64 paraphrase the section stems | Copy the section stems |
+| docs/courses/health-grades-k-to-2/s06.md:60 | SOFT | “First I'll tell ___” hands over the telling step. The helper, staying home and the reason are still the child's. | Same as in the section: “First I'll ___” if telling is to be scored. |
+| docs/courses/health-grades-k-to-2/s06.md:64 | SOFT | The plan asks “What would help them both stay well? Tell why.”; the page asks “What would help both friends stay well? ‘I'd ___ because ___.’” Same meaning. | Copy the page words. |
 
 ## Counts
 
@@ -23,18 +23,15 @@ None.
 
 ## Checked
 
-s06.md:60 to :73 read against u06-1.md.
+Day 32 is 3+4+7+4+4+3+5 = 30 in the section plan. Item rows, wrongs.csv and the section agree on “Turn down the announcement”.
 
-| Exit question | 1. Taught | 2. Not copyable, place looked |
+| Exit touched | Taught | Not copyable (where looked) |
 |---|---|---|
-| Item 4b | d030.md:53 | d032.md:22 |
-| Item 6 | d029.md:43; d031.md:41 | d032.md:22 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
+| 4b, 5b, 6 | docs/courses/health-grades-k-to-2/u06-1.md:87, :108 and :125 | morning.md, judge.md, drink.md |
 
 ## Late leans
 
 None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:health-grades-k-to-2:6": {"docs/courses/health-grades-k-to-2/s06.md": "0885b896339aeae3"}} -->
+<!-- read-hashes {"unit:health-grades-k-to-2:6": {"docs/courses/health-grades-k-to-2/s06.md": "65bafd711394d6b3"}} -->

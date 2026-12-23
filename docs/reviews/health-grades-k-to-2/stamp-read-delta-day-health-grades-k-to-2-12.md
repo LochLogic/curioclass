@@ -2,19 +2,19 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:12
 RIPPLE: none
 
-Rows 5 and 8 lost their cue words. Keys still fit and no other option is sound.
+Three spoken lines changed. Each one takes away a hint: rows 5, 6 and 8 no longer say friend, hardly time to sleep, or settle down. The questions still work from the pictures.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/health-grades-k-to-2/u02-1/d012.md:44 | SOFT | Row 9 option "Quiet helps Mina settle" names quiet straight after the row 8 choice. Row 8 is finished and covered by then | None needed; keep rows covered |
+| None | | | |
 
 ## Counts
 
-FIRM 0, SOFT 1.
+FIRM 0, SOFT 0.
 
 ## For the layer above
 
-Nothing that blocks this day. Wording drift in the plan is logged in the section and unit reports.
+None.
 
 ## For the lower layers
 
@@ -22,18 +22,17 @@ None.
 
 ## Checked
 
-Minutes 3+20+3+4=30. Row 2 at 4 minutes and eight rows at 2 = 20. Teacher prose 446 words.
+Nine rows, four minutes for one and two for each of the other eight = 20. Day 3 + 20 + 3 + 4 = 30.
 
-| Exit question | 1. Taught | 2. Not copyable, place looked |
+| Exit touched | Taught | Not copyable (where looked) |
 |---|---|---|
-| E12 row 5 | d001.md:35 (friends) | rows covered d012.md:34 |
-| E12 row 8 | d004.md:37 | rows covered d012.md:34, scraps cleared :30 |
-
-Copies compared: plan, day page, printed key, items.csv, wrongs.csv, handbacks.csv and picture notes. Health lines for this course are in health-lines.md in this folder, 133 rows, none moved.
+| E12e seat for someone | docs/courses/health-grades-k-to-2/u01-1.md:107 and :109 (body, mind and friends) | Line 40 and the student page: heart, cloud and rings all offered |
+| E12f Mina | docs/courses/health-grades-k-to-2/u02-1.md:165 (helps and hurts) | Line for row 6: the scene states what Mina does, no longer the effect |
+| E12h buzzing toy | docs/courses/health-grades-k-to-2/u02-1.md:131 (quiet steps before sleep) | Row 8 names wish, switch off and louder with equal weight |
 
 ## Late leans
 
 None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:12": {"courses/health-grades-k-to-2/u02-1/d012.md": "113c867be7411afb"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:12": {"courses/health-grades-k-to-2/u02-1/d012.md": "eb102d1eacb22522"}} -->

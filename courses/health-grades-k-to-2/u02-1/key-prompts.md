@@ -24,8 +24,8 @@ Read each question alone. For printed choices point in order to circle, square, 
 
 **X7.** “Kit is on an orchard trip. Here's Kit's empty cup.”
 
-- X7a. “What everyday drink goes in the cup?”
-- X7b. “Why that drink?”
+- X7a. “What drink does Kit's body need most every day?”
+- X7b. “How does that drink help Kit?”
 
 **X8.** “Bo sits before a ribbon game, plays with ribbons for a long time, then puts them away.”
 
@@ -42,9 +42,9 @@ Read each question alone. For printed choices point in order to circle, square, 
 
 **X10.** “Teo builds at block club every day. Teo always drinks sugary punch there. Here is Teo at the workbench.”
 
-- X10a. “Which side fits drinking punch every day?”
+- X10a. “Which side fits drinking punch every day? Helps, hurts.”
 - X10b. “Why put it there?”
-- X10c. “Show one habit Teo could start at club.”
+- X10c. “Show one habit from our list that Teo could start at club. Washing, water, a sleep routine, time outside.”
 - X10d. “How would that habit help?”
 
 **E1.** “Luca is going to the park.”
@@ -65,9 +65,9 @@ Read each question alone. For printed choices point in order to circle, square, 
 **E3.** “At dance practice, Noa has a bottle to fill.”
 
 - E3a. “What everyday drink goes in Noa's bottle? Lemonade with sugar, plain water, sugary punch.”
-- E3b. “Why that drink at dance practice? Bottle looks bright, body needs water, dance ends sooner.”
+- E3b. “How does that drink help Noa at dance practice? Bottle looks bright, body needs water, dance ends sooner.”
 
-**E4.** “Val is at a library picnic. Here are squash, a frosted cookie, green beans, a plum and a tangerine.”
+**E4.** “Val is at a library picnic. Here are squash, a frosted cookie, beans, a plum and a tangerine.”
 
 - E4a. “Pick two fruits or vegetables of different colors. Circle for your first pick. Square for your next pick.”
 - E4b. “Name the color of your first pick. Green, pink, orange, purple.”
