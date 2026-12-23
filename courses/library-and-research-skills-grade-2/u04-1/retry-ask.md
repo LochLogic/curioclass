@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: This is a child’s one fresh slip on day 26. Give only the assigned slip. Say, “A new helper tied up a vine.” Read the helper’s words aloud, then the question. The child marks a question word and the detail alone, then folds the slip. Read the folded question yourself before it is shared.
+teacher_note: This is a child’s one fresh slip on day 26. Give only the assigned slip. Whisper, “A new helper tied up a vine.” Read the helper’s words aloud, then the question. The child marks a question word and the detail alone, then folds the slip. Read the folded question yourself before it is shared.
 ---
 # Fresh try: the new helper
 

@@ -36,7 +36,7 @@ Who said, “I match the number to a name on my list”?
 
 ## Question
 
-Which one asks for something we do not know yet?
+Which one asks a question?
 
 <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 44" width="100%" height="44" role="img" aria-label="Two cards side by side"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="292" height="40" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="148" y="29" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Pot labels</text><rect x="306" y="2" width="292" height="40" rx="0" fill="white" stroke-dasharray="7 7" stroke-width="2"/><text x="452" y="29" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">How did you label them?</text></g></svg></div>
 

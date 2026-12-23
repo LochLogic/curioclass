@@ -46,7 +46,7 @@ These come from memory, not from a study.
 
 Print the kit once. The room needs one copy each of the *Our Pots* poster, the word pictures and the pictures to remember with. You hold the interview. Each trio shares a skill card and a question frame on day 22. Each pair then shares one book, one box mat, one sheet of credits and one poster sheet.
 
-Choose the plant care pages or the bee pages for day 23 and print only that set. Give books and new pages by letter, so that no two pairs who trade posters on day 24 have the same letter. With 15 pairs, use letter A for seven pairs, B for seven and C for one. That is 14 new pages of A, 14 of B and 2 of C. Children tear their own notes and strips, so you cut nothing. Keep the sheet called unit-key with you.
+Choose the plant care pages or the bee pages for day 23 and print only that set. Give books and new pages by letter, so that no two pairs who trade posters on day 24 have the same letter. With 15 pairs, use letter A for seven pairs, B for seven and C for one. That is 14 new pages of A, 14 of B and 2 of C. Children tear their own notes and strips, so you cut nothing. Keep the sheet called unit-key with you. On day 26, if no poster is ready to hang, use the *Our Pots* poster for the wall.
 
 ## The person children ask
 

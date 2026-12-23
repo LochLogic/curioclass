@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: This is a child’s one fresh slip on day 26. Give only the assigned slip. Read the note aloud. Say, “Check the drawing against the note once.” Wait, then read the question. A child may act a step instead of writing it.
+teacher_note: This is a child’s one fresh slip on day 26. Give only the assigned slip. Whisper the note to this child. Say, “Check this page once.” Wait, then read the question. A child may act a step instead of writing it.
 ---
 # Fresh try: check it
 

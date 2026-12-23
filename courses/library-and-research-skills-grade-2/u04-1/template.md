@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: One per pair, on poster paper, for days 23 to 26. Read the words aloud. Fold the bottom part behind on day 23. After class, read both new folds and tick one question for each draft. Read the tick aloud, in private, on day 24. Leave the top space blank until the exit is over.
+teacher_note: One per pair, on poster paper, for days 23 to 26. Write the class question on the master before you copy it. Read the words aloud. Fold the bottom part behind on day 23. After class, read both new folds and tick one question for each draft. Read the tick aloud, in private, on day 24. Leave the top space blank until the exit is over.
 ---
 # Our poster for garden visitors
 

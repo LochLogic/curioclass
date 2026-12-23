@@ -18,7 +18,7 @@ A reply our poster could use
 
 Who said it? ________________________________
 
-A visitor could use this because ________________________________
+A garden visitor could use this because ________________________________
 
 <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 16" width="100%" height="16" role="img" aria-label="A line to fold or tear"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 8 H596" fill="none" stroke-dasharray="7 7" stroke-width="2"/></g></svg></div>
 

@@ -44,7 +44,7 @@ Details in the last column are true but not new. The striped fence is true but a
 | How to tell rows or trays apart | I use a stick for each row. |
 | What is on the sticks, or more about them | I write the seed name on it. |
 | Where the trays stay | I keep the trays by the window. |
-| When you water them | I water them when the soil feels dry. |
+| When you water them | I water them early in the morning. |
 | What is in the trays | I planted bean seeds in rows. |
 | How long the seeds take | I am still waiting for some of them. |
 | Anything else about the trays | I have not checked that yet. |
