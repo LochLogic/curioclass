@@ -157,7 +157,7 @@ Family note,45,45,goes home,student,"30 copies, English and Spanish. courses/mat
 "Practice Key, Section 4.3",55,55,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u04-3/key-practice.md,no
 Boards,45,45 46 47 48 49 50 52 53 55 57,desks,student,"30. A sheet protector over card with a dry-erase marker, or a sheet of paper held up.",no
 Place value chart,49,49 50 51 52,classroom wall,room,"One sheet of paper with ones, tenths and hundredths, drawn by the teacher.",no
-Meter stick,51,51,teacher desk,room,"One, to lay beside the board line. No kit: draw the line with 1 meter marked.",no
+Meter stick,51,51 63,teacher desk,room,"One, to lay beside the board line. No kit: draw the line with 1 meter marked.",no
 Scrap paper,45,45 46 47 48 49 50 51 52 53 55 57,paper tray,student,Warm-up sums and work for students who finish early.,no
 Plain paper,54,54,teacher stack,student,30 sheets for drawings on the assessment.,no
 Straight edge,54,54 56,one tub,student,30. A card with a straight side works.,no
@@ -203,7 +203,7 @@ Large Number Stories,74,74,math folder,student,"30 copies, two sides. Print at 1
 "Exit slip, day 74",74,74 76,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-74.md",no
 "Exit slip, day 76",76,76,Unit 5 folder,student,"15 pages, two sides, two slips to a side. Hold until the exit. Print at 100 percent. courses/math-grade-4/u05-4/exit-76.md",no
 Unit 5 Record,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76,teacher folder,room,One copy for the teacher. courses/math-grade-4/u05-1/record.md,no
-Family note,58,58,goes home,student,"30 copies, English and Spanish. courses/math-grade-4/u05-1/family.md",no
+Family note,58,58,goes home,student,English and Spanish. Paper copies only for homes that need one. courses/math-grade-4/u05-1/family.md,no
 "Practice Key, Section 5.1",58,58 59 60 61 62 63,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u05-1/key-practice.md,no
 "Practice Key, Section 5.2",64,64 65 66 67 68 69,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u05-2/key-practice.md,no
 "Practice Key, Section 5.3",70,70 71 72 73 74,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u05-3/key-practice.md,no
