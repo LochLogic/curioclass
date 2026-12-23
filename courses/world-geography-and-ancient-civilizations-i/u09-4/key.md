@@ -67,7 +67,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-E5-4** Some crossed the ocean to trade or to live there, and they shared their faith. Accept travel on trade ships, marriages, teaching, holy people who are still honored at their shrines, or ties between Muslim communities. Accept that some were taken there by force and kept their faith. Do not ask for a number of people who became Muslim. (U H)
 
-**s09-E5-5** The line goes from inland Africa to Kilwa, across to India and on to China. The Xs are at Kilwa and India. Accept any sensible sea path and any two stops on a coast. Score three marks, the coast of East Africa, a stop or coast on the way across Asia, and the two stops. (V)
+**s09-E5-5** The line goes from inland Africa to Kilwa, across to India and on to China. The Xs are at Kilwa and India. Accept any sensible sea path and any two stops on a coast. Score three marks. The line starts in inland Africa and reaches a coast of Africa. It goes on by sea and ends in China. The two Xs are on coasts along the line. A line that ends before China does not earn the second mark. (V)
 
 **s09-E5-6** Gold left. Cloth came in. Score two marks, one for each good. Out: accept ivory, tortoiseshell, rhinoceros horn, spices or ambergris. In: accept porcelain, silk, beads, glass, metal tools or spices. Accept any other good that a source from this unit supports. People are not goods. If a student names enslaved people, write a private note and score the other part. (V)
 
@@ -79,7 +79,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-E6-3** Many scholars studied there. Accept its mosques and schools, copying books, its place near the Niger River, or trade in salt. Gold or books for sale, copied from the card, earns no credit. (R)
 
-**s09-E6-4** Card M shows that one port sold a little ivory. Accept any fix that names one place or one time. Accept that the card does not prove this, or that ivory was only one good or only a little. Changing “proves” to a word like “shows” and leaving the rest the same earns no credit. (T S)
+**s09-E6-4** Card M shows that one port sold a little ivory. Accept any fix that says only that some ivory was traded, at one port, in East Africa or in Africa. Accept that the card does not prove this, or that ivory was only one good or only a little. A fix that still calls ivory the main trade earns no credit, even if it names one place or one time. Changing “proves” to a word like “shows” and leaving the rest the same earns no credit. (T S)
 
 **s09-E6-5** No. They were forced. Accept that the people were not free to say no or that the traders got the money. A bare no earns the first of two marks. (AA J)
 
