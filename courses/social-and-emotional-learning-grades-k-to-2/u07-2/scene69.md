@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 7.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Jo turns a spare card over. Jo slides the blocks below the block picture. Now the table is clear.
+teacher_note: Here is Jo. Point to each picture in order. Do not name the moves.
 ---
 # Picture 69
 

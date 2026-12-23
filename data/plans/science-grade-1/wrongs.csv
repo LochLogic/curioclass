@@ -3,7 +3,7 @@ s01-P1-1,Touches the cloudy picture.,,,x,touches the picture seen once
 s01-X1a,"The sun stays put, so nothing changed.",,,A,treats the sun as staying in one place
 s01-X1a,Touches the post and says it moved.,,,x,the post is the same on both cards
 s01-X1b,Draws the pole and the sun but no shadow.,,,x,"leaves out the shadow, the part the account is about"
-s01-X1b,Draws no arrow from the sun to the ground.,,,x,leaves out the arrow
+s01-X1b,Draws no arrow for the sun's light.,,,x,leaves out the arrow
 s01-X2a,"Touches the sun on the right, where the shadow is.",,,x,"names the side of the shadow, not the side of the sun"
 s01-X2a,Touches the sun straight above the bench.,,,x,"a shadow would then lie under the bench, not to its right"
 s01-X2b,Middle: it stays.,,,A,expects the shadow to stay where it was

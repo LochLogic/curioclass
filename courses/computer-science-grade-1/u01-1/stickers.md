@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Half slip. Fold the drawing inward. A sticker maker asks to copy your pretend sign-in picture code for everyone’s stickers. Read aloud. What's your plan for handling that request? Sketch in the empty space before partner talk.
+teacher_note: Half slip. Fold the drawing inward. A sticker maker asks to copy your pretend sign-in picture code for everyone’s stickers. Read aloud. What's your plan for handling that request? Tell what you do first and what you do next. Sketch in the empty space before partner talk.
 ---
 # Blank stickers
 

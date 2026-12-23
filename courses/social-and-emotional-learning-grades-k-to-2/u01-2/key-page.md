@@ -27,7 +27,7 @@ After all five rows give feedback using Office staff
 
 ## 5
 
-Uncover only row 5. “Ari draws on the way to school. At school, Ari greets the children and puts the drawing in a cubby with Ari’s picture.” Show Ari’s striped headband. Read “Ms. Lin’s class by the cubbies. Ari drawing. Ms. Fox’s class next door.” Sweep back across the row. Say “Circle one.”
+Uncover only row 5. “Ari draws on the way to school. At school, Ari greets the children and puts the drawing in a cubby with Ari’s picture.” Show Ari’s striped headband. Read “Ms. Lin’s class. Ari drawing. Ms. Fox’s class.” Sweep back across the row. Say “Circle one.”
 
 Circle the group Ari is part of.
 
@@ -43,7 +43,7 @@ After all five rows give feedback using Can I play trains with you?
 
 ## 7
 
-Uncover only row 7. “Tess holds the door while Kim carries a box.” Read “I saw your yellow shirt.” “I saw you hold the door.” “I saw you carry the box.” Sweep back across the row. Say “Circle one.”
+Uncover only row 7. “Here is Tess. Here is Kim.” Point to each picture. Read “I saw your yellow shirt.” “I saw you hold the door.” “I saw you carry the box.” Sweep back across the row. Say “Circle one.”
 
 Pick what Kim can say to name Tess's helpful action.
 

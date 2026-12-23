@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 7.4
 version: draft 1, not yet taught
 credit: ours
-teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. All children mark paper. Separately ask the spoken cue in the key, once each to names 19 to 24. Use 45 seconds per child while peers finish.
+teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. All children mark paper. Separately ask the spoken cue in the key, once each to names 19 to 24. Use about 20 seconds per child while peers finish.
 ---
 # Exit ticket 141
 

@@ -16,7 +16,7 @@ Gate log. Open 7:38 a.m.
 
 
 
-Use Ticket 126. Show elapsed minutes with jumps.
+Use Ticket 126. Show elapsed minutes with jumps. Label your answer with its unit.
 
 
 

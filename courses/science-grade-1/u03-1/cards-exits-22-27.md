@@ -15,7 +15,7 @@ A different kind of plant from the maple. The parent EP has an oval blade with a
 
 Each child places dots beside matching parts and names the match, then lays and tapes the loose blades on the line.
 
-**Item s03-X22a.** Spoken: "Point to something that is the same on the parent plant and its young."
+**Item s03-X22a.** Spoken: "Point to something about the leaf that is the same on the parent plant and its young."
 
 **Item s03-X22b.** Spoken: "Lay the three blades with their bases together on the tape line, from shortest to longest."
 

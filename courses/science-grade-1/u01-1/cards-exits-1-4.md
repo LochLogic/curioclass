@@ -49,7 +49,7 @@ Use the half-sheet exit ticket for every drawing. Collect all 30.
 
 **s01-X2a.** Invented for practice. A school bench sits in a yard with its shadow on the ground to its right. Touch where the sun is. Cards: the sun on the left of the bench; the sun on the right of the bench; the sun straight above the bench.
 
-**s01-X2c.** Invented for practice. A new gate post stands by the fence. You will mark the tip of its shadow three times today. Say when you will look.
+**s01-X2c.** Invented for practice. A new gate post stands by the fence. You will mark the tip of its shadow three times today. Say your plan: when you will look, and where the post will be each time.
 
 Draw one fixed post and four time pictures for arrival, late morning, after lunch and late afternoon. Each child whispers a plan and signals three choices, one at a time. Scan all at each beat. Accept other spaced times shown with a gesture.
 

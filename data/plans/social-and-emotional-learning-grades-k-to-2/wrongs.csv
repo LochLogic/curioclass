@@ -109,13 +109,13 @@ s02-P17-2,Points to the cleanup tray instead.,,,x,The next space is beside the l
 s02-P18-1,Shows the balloon before stopping.,,,B,An easy breath after a pause also works. Offer gestures first.
 s02-P18-2,Points under a full tray.,,,x,Accept any clear place large enough to begin.
 sC-E211,Calls “Hoo!” during the gap before the pass.,,,C,The voice stopped but the spoon has not arrived.
-sC-E211,Waits for the spoon but says “I skipped listening.”,,,L,Check attention separately from the pass.
+sC-E211,Waits for the spoon but says “Moo!”,,,L,Check attention separately from the pass.
 sC-E212,Office staff,,,M,Confuses used-up clay with lost property.
 sC-E212,Nurse,,,E,No one needs help with a hurt.
 sC-E213,“I’m fishing now.”,,,A,Announces entry.
 sC-E213,“Can I keep the rod?”,,,I,Asks only for equipment.
 sC-X22a,Rows before the handoff.,,,C,Starts on the voice alone.
-sC-X22a,"After the pass, mimes swimming instead.",,,L,Misses the changed message.
+sC-X22a,"After the pass, mimes the first move instead.",,,L,Misses the changed message.
 sC-X22b,Teacher,,,F,Treats found property like class supplies.
 sC-X22b,Nurse,,,E,A found scarf is not a hurt.
 sC-X22c,“I’m in charge of the pins.”,,,A,Takes a role without asking.
@@ -162,7 +162,7 @@ s03-X30f,A fresh poster alone.,,,E,Gives only a benefit.
 s03-X30g,I can alone.,,,F,Offers words alone.
 s03-X30h,Finish alone.,,,G,Rules out a helper.
 s03-X30i,First try.,,,H,Explicitly denies earlier attempts.
-s03-X30i,Brush tip.,,,L,Exchanges the two causes.
+s03-X30i,The friend's tip.,,,L,Exchanges the two causes.
 s03-X30i,Drink.,,,M,Picks the unrelated event.
 s03-X30j,The tip did nothing.,,,I,Explicitly denies help.
 s03-X30j,Many tries alone.,,,L,Exchanges the two causes.
@@ -180,10 +180,10 @@ s03-P28-2,Reaches first and pauses later.,,,x,"Use the calm card. Accept a gentl
 s04-X31,Scared linked only to the tall slide.,,,A,"Accept any plausible link, including excited with wide eyes. Teaching only."
 s04-X32a,Bea wants the hat.,,,B,Accept the object or a fitting action. Judge this panel alone.
 s04-X32b,Max wants the boot.,,,B,Accept the object or a fitting action. Judge this panel alone.
-s04-X33,Points to the finger and stops.,,,C,A check-in by sign or voice counts. Moving close alone is unclear.
-s04-X34,Thank you alone.,,,D,Credit thanks naming or picturing stacking or moving mats. Teaching only.
+s04-X33,Points to the finger and stops.,,,C,A check-in by sign or voice counts. Moving close alone is unclear. Ask “What happens next?”
+s04-X34,Thank you alone.,,,D,"Credit thanks naming or picturing stacking or moving mats, or clearing the way. “I can get through” alone is not yet. Teaching only."
 s04-X35,You hate paths.,,,E,"Accept a direct question about liking or playing chalk paths, including pointing a question symbol from puppet to child and path. A vague invitation needs clarification."
-s04-X36,Thanks with no act.,,,D,Instruction only. Accept a thanks sign and a drawing of the tie around the stem. Read before assembly.
+s04-X36,Thanks with no act.,,,D,Instruction only. Accept a thanks sign and a drawing of the tie around the stem or thanks for holding up the plant. Read before assembly.
 s04-P36-X2,You’ll sit out.,,,E,"Instruction only. Credit a question about joining the pictured game, including a question sign directed to the newcomer with the ribbon game. An object offer alone leaves play unclear."
 s04-P36-X3,Only puts the cap back.,,,F,"Instruction only. Accept any plausible benefit, including keeping ink off belongings."
 s04-E4a,Only names the hurt.,,,C,Accept a check-in sign or words or a move to fetch help. Watch once per child across both days. Keep separate from the page.
@@ -201,7 +201,7 @@ s04-X38b,The prop.,,,B,Unscored private retry. Accept reaching for the crown.
 s04-X38c,The crown.,,,B,Unscored private retry. Accept picking up the prop.
 s04-X38d,Points to the chin only.,,,C,Unscored private retry. Accept checking in too.
 s04-X38e,Thanks alone.,,,D,Unscored private retry. Credit any thanks identifying the act.
-s04-X38f,You will watch.,,,E,Unscored private retry. Ask the newcomer directly about dancing.
+s04-X38f,You will watch.,,,E,Unscored private retry. Ask the newcomer directly about dancing or joining.
 s04-X38g,Stay on spots.,,,F,Unscored private retry. Accept a fitting benefit of spacing.
 s04-P31-1,Points to the frown.,,,x,Accept tracing or naming a smile. Match visible features only.
 s04-P32-1,Chooses the grin.,,,x,Accept any chart match with a similar mouth or a traced frown.
@@ -215,13 +215,13 @@ s05-X40,Races ahead.,,,E,A pause or shorter steps to keep the line together also
 s05-X41,Calls across the office.,,,F,Accept a soft question audible nearby.
 s05-X42,Refuses but stays.,,,H,Credit any clear refusal followed by a walk to the teacher. Record the two moves separately.
 s05-X42,Walks to help silently.,,,M,Credit any clear refusal followed by a walk to the teacher. Record the two moves separately.
-s05-X43,I keep it.,,,C,"Either order, sharing or drawing together works if both use the chalk."
+s05-X43,I keep it.,,,C,"Either order, sharing or drawing together works if both use the chalk. “I want it” again is not yet."
 s05-X44,Refuses but stays behind the shed.,,,H,Accept a signed refusal and a traced walk to help. Check each move.
 s05-X44,Walks away to help silently.,,,M,Accept a signed refusal and a traced walk to help. Check each move.
-s05-X45,Asks first.,,,G,A breath gesture works. Check the opening order only.
-s05-X45,Breathes and offers turns without a want.,,,L,A breath gesture works. Check the opening order only.
+s05-X45,Asks first.,,,G,"A breath gesture works. Check the opening order only. Stop, then breath fills both boxes correctly: ask privately “What does it say next?” and credit the want."
+s05-X45,Breathes and offers turns without a want.,,,L,"A breath gesture works. Check the opening order only. Stop, then breath fills both boxes correctly: ask privately “What does it say next?” and credit the want."
 s05-X46,Only players with two buttons.,,,A,Accept any open way to share one scoop.
-s05-X47,Both pairs jump.,,,K,Accept linked beat marks or a coordinated gesture.
+s05-X47,Both pairs jump.,,,K,"Accept linked beat marks or a coordinated gesture. Both need partners also works. For “both use hands”, ask “How do the partners move?”"
 s05-X48,Only bigger pockets.,,,A,Item 1a. Any open turn system works. Teaching only.
 s05-X48b,The train looks nicer.,,,J,Item 1b. Credit recognition of the barrier independently of the proposed fix. Teaching only.
 s05-P48-X2,Stands beside the player and stops.,,,B,Item 2. Check position and adult help separately. Teaching only.
@@ -244,7 +244,7 @@ s05-E9,Stands beside the player without telling.,,,B,Check position and report o
 s05-E10a,Only blue stars.,,,A,Accept any open turns without token limits.
 s05-E10b,Stars look pretty.,,,J,A blocked player without a token suffices regardless of the replacement.
 s05-E11a,They move exactly alike.,,,O,Accept another accurate action contrast across the pictures.
-s05-E11b,Both pairs clap.,,,K,"Accept any shared coordination shown, regardless of the difference answer."
+s05-E11b,Both pairs clap.,,,K,"Accept any shared coordination shown, regardless of the difference answer. Both need partners also works. For “both use hands”, ask “How do the partners move?”"
 s05-X50a,Only long scarves.,,,A,Unscored private retry. Accept any open rule.
 s05-X50b,The blanket looks nice.,,,J,Unscored private retry. Accept pointing to the player without the required scarf.
 s05-X50c,Stands beside the player only.,,,B,Unscored private retry. Accept signals for both steps.
@@ -258,7 +258,7 @@ s05-X50f,One player stacks them all.,,,D,Unscored private retry. Either starts. 
 s05-X50g,Races away.,,,E,Unscored private retry. Accept a look back or waiting.
 s05-X50h,Looks away and loses the guide.,,,N,Unscored private retry. Accept tracking the guide by sound.
 s05-X50i,Calls over the storyteller.,,,F,Unscored private retry. Use quiet nearby volume.
-s05-X50j,Both pairs jump.,,,K,Unscored private retry. Accept coordination on a beat.
+s05-X50j,Both pairs jump.,,,K,Unscored private retry. Accept coordination on a beat. Both need partners also works.
 s05-X50k,They move exactly alike.,,,O,Unscored private retry. Accept another accurate action contrast.
 s05-P39-1,Starts speaking over Mina.,,,x,Accept any sign of listening until Mina finishes. No eye contact needed.
 s05-P39-2,Grabs immediately.,,,x,Accept still hands then a hand opening and closing.
@@ -274,7 +274,7 @@ s05-P47-1,Chooses a different hat color.,,,A,Credit entry for the bareheaded pup
 s05-P41-2,Turns to the crowd and loses the guide.,,,N,Accept following the sound of the guide or a tactile cue.
 s05-P45-2,Says no but stays on the bench.,,,H,Accept a spoken or signed refusal and any figure walk to help. Check the moves separately.
 s05-P48-1,Lets the puppet join under Green shirts only.,,,x,Accept moving the puppet only under the open rule. Show the two rules separately.
-s05-P45-2,Walks away without refusing.,,,M,Check for a spoken or signed refusal before the walk.
+s05-P45-2,Walks away without refusing.,,,M,Accept a spoken or signed refusal and any figure walk to help. Check the moves separately.
 sC-E511,Holds still and finishes there.,,,B,Omits the second step.
 sC-E511,Shows a breath and then stops.,,,P,Reverses the sequence.
 sC-E512,Marks the clean floor.,,,D,Denies the tracks.
@@ -283,7 +283,7 @@ sC-E513,Picks a clean floor as the reward.,,,G,Names a gain.
 sC-E513,The floor looks nice again.,,,G,Describes the benefit of the repair.
 sC-E514,Only says “I can do it!”,,,H,No action.
 sC-E514,Just says “a finished flag.”,,,Q,No start shown.
-sC-E515,Chooses the crayon alone.,,,J,A supply cannot answer.
+sC-E515,Chooses Min alone.,,,J,Min has no one to ask.
 sC-E515,Says “the flag” alone.,,,J,Names the work.
 sC-E516,Names only the rocket.,,,K,Gives the object.
 sC-E516,Says only “paper.”,,,K,Names the material.
@@ -319,11 +319,11 @@ s06-X57,"Not, Jo got no extra space.",,,F,Accept this pile on either side. No re
 s06-X57,"Not, only Jo moved it.",,,J,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
 s06-X57,Not.,,,,Wrong placement. Record without an error letter unless the child gives a clear explanation. Ask privately before choosing a contrast.
 s06-X58,Points only at the blocked pencil.,,,D,"Accept any feasible change that opens a reach, including going around. Read the trace or private account."
-s06-X59,Same number because the ends match.,,,E,Accept indicating scarves or joining three pairs with two scarves left. Counts optional.
+s06-X59,Same number because the ends match.,,,E,Accept indicating scarves or joining three pairs with two scarves left. Counts optional. “Fewer hoops than scarves” is right too.
 s06-X60,Have clear aisles.,,,H,"Accept any workable action toward clearing the aisle, including sliding bags under desks."
 s06-X61,Kim alone.,,,G,Both and only those two.
 s06-X61,All three.,,,K,Both and only those two.
-s06-X62,Marks only the goal.,,,H,"Item 1. Use the actual snapshot. Accept any exception on a miss or the whole completed arrangement on success, books in baskets with spots clear or chairs tucked. Feedback only."
+s06-X62,Marks only the goal.,,,H,"Item 1. Use the actual snapshot. Accept any part of the result that shows it, such as an object left out, the baskets, the tucked chairs or the whole result picture. Feedback only."
 s06-X62b,Bo alone inside.,,,G,Item 2. Judge circle membership only. Feedback only.
 s06-X62b,All inside.,,,K,Item 2. Judge circle membership only. Feedback only.
 s06-E3,Moves straight to a choice.,,,I,"Observe once on day 62 or 63. Require independent ordered cues by voice or sign with a pause, plausible prediction and linked move. Credit alternatives such as a cup tipping so move inward, a wet sign so set sponge aside, a falling wall so roll away."
@@ -332,10 +332,10 @@ s06-E4,Draws only the starting tilt.,,,A,"Any plausible effect of tipping, even 
 s06-E5,Marks Val starting first.,,,B,Require the comparison moment. A builder name alone is insufficient.
 s06-E6,There is a mitten.,,,C,"Any question about an unknown here works, including a where sign linked to the missing mate."
 s06-E7,The paper blows away.,,,D,Accept any doable fix such as moving away from the draft.
-s06-E8,Bells win because the row is longer.,,,E,"Accept four complete pairs, matching counts or a tie sign."
+s06-E8,Bells win because the row is longer.,,,E,"Accept four complete pairs, matching counts or a tie sign. For “Play both”, ask “How do you know?” and accept a tie."
 s06-E9a,Good for me and you because Kit has it all.,,,F,Record the placement alone before covering. Both need chalk. Use F only with evidence of one-sided thinking.
-s06-E9b,Only one puppet moved.,,,J,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
-s06-E9b,Kit has plenty so both are fine.,,,F,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
+s06-E9b,Only one puppet moved.,,,J,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once. “Kit pulled the tub” alone repeats me. Ask “What happened then?”
+s06-E9b,Kit has plenty so both are fine.,,,F,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once. “Kit pulled the tub” alone repeats me. Ask “What happened then?”
 s06-E10,Ren alone.,,,G,Include all three and leave the painter out.
 s06-E10,All four inside.,,,K,Include all three and leave the painter out.
 s06-E11,Get pieces together / have pieces together.,,,H,"Accept any reachable end with a helpful action, including cars together by parking them on a shelf."
@@ -343,7 +343,7 @@ s06-P55-1,Draws a broken route and says the fast try wins.,,,B,Check meeting edg
 s06-P58-1,Points only to the open hole.,,,D,Accept a finger trace of the repair.
 s06-P60-1,Draws only the desired end twice.,,,H,Accept either pictured target with a feasible contributing move drawn beside it.
 s06-X64a,Stuff more in at once.,,,I,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Indicate the ordered cues, possible result and choice."
-s06-X64b,The sack splits.,,,A,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any possible consequence works."
+s06-X64b,The hook has the cloth.,,,A,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any possible consequence works."
 s06-X64c,Marks the quick stamp.,,,B,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Locate the check itself."
 s06-X64d,It is closed.,,,C,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any question about an unknown works."
 s06-X64e,It is torn.,,,D,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any workable repair counts."
@@ -355,7 +355,7 @@ s06-X64h,Only one moved the lamp.,,,J,"Unscored private retry, one assigned pane
 s06-X64i,Clerk alone.,,,G,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
 s06-X64i,All three including the cook.,,,K,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
 s06-X64j,Letters together / have them together.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Link a reachable goal and an action."
-s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Look for the unstamped letter outside the stamped row in the result on the right."
+s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Look for the unstamped letter outside the stamped row in the result on the right. For a stamped letter on the right, ask “Did every letter get a stamp?”"
 s06-P53-1,Moves Jo on without stopping.,,,x,Accept directing the puppet to stop and breathe or tracing the gesture.
 s06-P53-2,Only red shirts can play.,,,x,Accept an open rule that includes the newcomer regardless of shirt color.
 s06-P54-1,Kit grabs it.,,,A,Accept a plausible result such as the spool rolling away.
@@ -370,7 +370,7 @@ s06-P62-1,Places Kit alone before the wall.,,,G,Include Kit and each person who 
 s07-X65,I have a hat.,,,B,"Picture 65. Accept any response using the length or reach idea, including a short streamer ending in the gap with a head shake. A nod alone leaves the link unclear."
 s07-X66,I like music.,,,B,Picture 66. Show a link to the proposed arrangement. A different layer order shown as a counterproposal works too.
 s07-X67,Adds a second car tester instead of steadying the road.,,,C,"Picture 67. Any stabilizing move works, including pressing both ends flat. Credit a directed drawing."
-s07-X68,Nice!,,,D,Picture 68. Identify a useful setup action in its moment. Showing the brushes ready at the places as painting starts works.
+s07-X68,Nice!,,,D,Picture 68. Identify a useful setup action in its moment. Showing the brushes ready at the places as painting starts works. “You set up” alone is not yet. Ask “What did Lee do?”
 s07-X69,Cool!,,,D,"Picture 69. Credit any useful action situated in the scene, including highlighting how Jo cleared the table. Allow a picture in the bubble."
 s07-X70,You're nice.,,,D,"Picture 70. Credit a specific useful move in context, including moving the ribbon out of the way to close the box."
 s07-E1,Traces the proposed wheels and replies before the speaker finishes.,,,A,"Watch once on day 70 or 71. Mark waiting through the final word or sign separately from using the actual proposal. Accept disagreement, a linked sign or a change based on the idea. Moving alone is ambiguous. Ignore sorting accuracy."

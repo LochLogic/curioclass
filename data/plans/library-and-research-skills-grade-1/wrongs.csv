@@ -1,0 +1,135 @@
+item_id,shown,compute,value,error,note
+s01-X1,is always purple,,,A,False claim.
+s01-X2a,It plays by itself when you look at it.,,,A,False claim.
+s01-X2b,It has a strap.,,,C,Statement only.
+s01-X3a,Pumpkin Seed Parade,,,D,Tale chosen for a fact question.
+s01-X3b,I like the colors.,,,E,Preference without a useful link.
+s01-X4,Keep the end on the path.,,,F,Conflict left in place.
+s01-E1,Snails have wings.,,,A,False claim.
+s01-E1,Copy of the outline alone.,,,B,No added detail.
+s01-E2,I like snails.,,,C,Statement only.
+s01-E3,Nico on the Move,,,D,Tale chosen for a fact question.
+s01-E4,I like that cover.,,,E,Preference without a useful link.
+s01-X6a,Clocks dream.,,,A,False claim.
+s01-X6b,It ticks.,,,C,Statement only.
+s01-X6c,Clock Takes a Nap,,,D,Tale chosen for a fact question.
+s01-X6d,I like the art.,,,E,Preference without a useful link.
+s02-X7,Around the trunk,,,A,Different question.
+s02-X7,Across the trunk,,,A,Different question.
+s02-X8a,Making the box,,,A,Different question.
+s02-X8a,Carrying the box,,,A,Different question.
+s02-X8b,Packing list with 15,,,B,Crosses to another line.
+s02-X9a,Calls with the offer visible.,,,D,Alert before closing.
+s02-X9b,I closed it. I won't tell anyone.,,,G,No alert.
+s02-X10a,Tip,,,H,No entry shown.
+s02-X10a,Stone,,,H,No entry shown.
+s02-X10b,There is water near it.,,,H,No entry shown.
+s02-E1a,Planting seeds,,,A,Different question.
+s02-E1a,Flowers opening,,,A,Different question.
+s02-E1b,Seeds forming with 6,,,B,Crosses to another line.
+s02-E2,By the gate,,,C,Related detail misses the question.
+s02-E2,By the wall,,,C,Related detail misses the question.
+s02-E3a,"Tell, close, no blame",,,D,Alert before closing.
+s02-E3a,Close only,,,G,No alert.
+s02-E3b,"Tell, close, no blame",,,D,Alert before closing.
+s02-E3b,Close only,,,G,No alert.
+s02-E4,Name alone,,,E,School omitted.
+s02-E4,School alone,,,F,Name omitted.
+s02-X12a,Flying,,,A,Different question.
+s02-X12b,12,,,B,Crosses to another line.
+s02-X12c,Tail stripe,,,C,Related detail misses the question.
+s02-X12d,Signal first,,,D,Alert before closing.
+s02-X12d,Close only,,,G,No alert.
+s02-X12e,Name alone,,,E,School omitted.
+s02-X12e,School alone,,,F,Name omitted.
+sC-E13-1,Blocks sing by themselves.,,,A,Imaginary ability offered as fact.
+sC-E13-1,Only the square outline.,,,B,Copies the cue with no new detail.
+sC-E13-2,I like blocks.,,,C,Tells a preference instead of asking.
+sC-E13-3,The Tunnel Express,,,D,The ride is about a tunnel but offers no building directions.
+sC-E13-4,I like the train.,,,E,Preference alone gives no use for the feature.
+sC-X14a,Beads can talk.,,,A,Treats pretend speech as real.
+sC-X14b,It has stripes.,,,C,Reports a visible detail.
+sC-X14c,Bead on the Run,,,D,Follows the runaway character instead of looking for a way to secure the end.
+sC-X14d,The cover is pretty.,,,E,No link to keeping beads on.
+sC-E28-1a,Music,,,F,Chooses another part of the show.
+sC-E28-1b,Lights with 12,,,G,Moves to a different line.
+sC-E28-2a,Kit Moss,,,H,Uses the writer as the book name.
+sC-E28-2b,Clay Pots,,,I,Uses the book name as the writer.
+sC-E28-3a,Mittens tell jokes.,,,A,Gives an imaginary power as fact.
+sC-E28-3a,Just the outline again.,,,B,Adds no remembered detail.
+sC-E28-3b,My drawing is a mitten.,,,C,Names the object without asking.
+sC-E28-4,"Tell, close, no blame",,,J,Alerts before closing.
+sC-X29a,Paths,,,F,A route through the park does not identify the water.
+sC-X29b,23,,,G,Crosses from Paths to the Pond line.
+sC-X29c,May Fox,,,H,Selects the maker.
+sC-X29d,Sand Art,,,I,Selects the title.
+sC-X29e,Socks can sing.,,,A,Gives an imaginary ability.
+sC-X29f,These are socks.,,,C,Names the object.
+sC-X29g,"Tell first, then close, then no blame",,,J,Reverses the first two actions.
+sC-X30,I liked the book.,,,C,Gives an opinion without asking.
+s03-X15,Points to the bird and leaves it sideways.,,,E,Watch the assigned holder action.
+s03-X16b,Jo only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X16a,Loop only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X16c,Loop alone on an otherwise complete note.,,,F,Check delivery against the child’s note. Do not count a prior omission again. Mark the strip separately from directly heard speech.
+s03-X17a,The tag is under its foot.,,,A,Accept equivalent signs or a precise point. Record the sketch separately from heard speech.
+s03-X17b,By Kim West alone.,,,F,Accept equivalent complete credit. Keep strip evidence separate from heard words.
+s03-X17b,Tag by Ren Hill.,,,F,Accept equivalent complete credit. Keep strip evidence separate from heard words.
+s03-X18a,Gray in the chest opening.,,,A,Use one route only. For the loose cup replace the mural prompt with “What mix would make this cup hold together?” Judge advice against the chosen page.
+s03-X18a,Dry grass alone holds the cup firm.,,,A,Use one route only. For the loose cup replace the mural prompt with “What mix would make this cup hold together?” Judge advice against the chosen page.
+s03-X18b,Building a Cup alone for the cup.,,,F,Accept equivalent full credit. Compare the attached note with its cover separately. Do not infer speech from it.
+s03-X18c,My helper was nice.,,,B,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-X18c,Credits the finder for a label made solely by the teller.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-E1,It rests on the ground on the side card.,,,A,Check the child’s own view. Accept equivalent aided or home-language accounts.
+s03-E1,It is a flat mat on the cutaway.,,,A,Check the child’s own view. Accept equivalent aided or home-language accounts.
+s03-E2,My helper was nice.,,,B,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-E2,Credits the dealer for holding a tray steadied only by someone else.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-E3,Robin Vale only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-E4,An Oriole's Nest Site only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X20a,The leaf hides the whole bird.,,,A,Match the visible projection.
+s03-X20b,My helper was nice.,,,B,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-X20b,Names a bystander as the lifter.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-X20c,Jules Sol only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X20d,A Nest in a Tree only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-P15-1,Just make it up.,,,x,Point to the folded bird book or describe looking inside for a detail. Accept another relevant source.
+s03-P16-1,The mouse is up in the tree.,,,A,Accept any detail on the mouse spread when the paper reaches the speaker.
+s03-P17-1,Lia Day.,,,x,Accept Bo Lee on the mouse cover. For the retry accept Ada Pine on the gate cover.
+s03-P18-1,Nest places for the colors.,,,x,Match the choice to the question. Use Feathers for colors or Materials for the nest mix.
+s04-X21,I love it.,,,D,"A preference alone gives no finding. Accept any accurate detail from the words or picture, including the size comparison. Clarify a lone label privately."
+s04-X22a,Both choices marked with no question selected.,,,A,Either single choice on the Warm Toys menu. Keep it for both later moves.
+s04-X22b,Bed legs for underneath.,,,A,Underneath takes Bed lining 13. Over at night takes Bed top 12. If the first mark is unclear establish the intended question neutrally.
+s04-X22c,Marked Bed top for night but points to Bed lining on 13.,,,G,"For underneath show Bed lining on 13, for over show Bed top on 12. Credit a correct recovery or following the child’s own marked line to its heading."
+s04-X23a,Only the red dish.,,,A,A feeding spoon standing in a jar.
+s04-X23b,No label.,,,B,"Any fitting part name on the actual sketch, even dish after a wrong choice."
+s04-X23c,Dip alone.,,,H,Identify Dip and Curio Class in clear roles. Accept loose copies or recognizable spelling.
+s04-X24a,It’s great!,,,I,Identify any actual strength of the ramp page.
+s04-X24b,Do more.,,,E,"Any specific, kind addition that helps a reader follow the food."
+s04-X24b,You're messy.,,,F,"Any specific, kind addition that helps a reader follow the food."
+s04-X25a,Cute!,,,D,Any finding supported by the warmer spread.
+s04-X25b,Fix things.,,,E,"Accept any specific, kind change that helps a reader understand either view or how the views go together."
+s04-X25b,You're no good.,,,F,"Accept any specific, kind change that helps a reader understand either view or how the views go together."
+s04-E1,Drawing and sentence show adults eating seeds.,,,A,"One page with a feeding detail, fitting label and sentence naming crop milk or special milk the parents make. Accept equivalent language, movable words or dictation."
+s04-E1,Correct picture and sentence without a label.,,,B,"One page with a feeding detail, fitting label and sentence naming crop milk or special milk the parents make. Accept equivalent language, movable words or dictation."
+s04-E2,Star in an empty corner.,,,C,"A mark locating a real strength such as the label, arrow, accurate picture, sentence or source line."
+s04-E3,I liked it.,,,D,"Any supported finding from the penguin page, independent of the star."
+s04-E4,Make it better.,,,E,"Any specific, kind addition that helps a reader understand this page."
+s04-E4,You are bad at drawing.,,,F,"Any specific, kind addition that helps a reader understand this page."
+s04-X27a,Only a worm from the earlier book.,,,A,An insect from the new reading.
+s04-X27b,Blank label.,,,B,"A fitting word for the food drawn, even after an earlier miss."
+s04-X27c,Only names the parents.,,,A,A sentence about robins bringing insects. Credit sentence construction using the child’s own food after an earlier selection error.
+s04-X27d,Bare margin.,,,C,"Any useful diagram detail, label or sentence."
+s04-X27e,I like that.,,,D,Any supported detail from the unmarked display.
+s04-X27f,Do better.,,,E,"Any specific, kind addition that helps a reader understand this page."
+s04-X27f,You're bad.,,,F,"Any specific, kind addition that helps a reader understand this page."
+s04-P21-1,Which pencil is mine?,,,x,Accept a shared inquiry into how animals care for young.
+s04-P21-2,Just do better.,,,E,Accept a specific way to help a reader.
+s04-P21-3,I like birds.,,,D,Take a care idea or a question. Keep guesses open until the book supplies evidence.
+s04-P21-4,On the ground.,,,A,Find the place shown under Pouch.
+s04-P21-5,Use just the picture.,,,H,Match both credit entries with the front of Milk for a Joey.
+s04-P22-1,Do babies need help?,,,x,Accept a supported idea about animal parents. Leave uncertain ideas open.
+s04-P22-2,I like birds.,,,x,Accept a question about animal care.
+s04-P22-3,Food for where the egg rests.,,,A,Accept a point to the answering detail in the picture or tracked words. A point to the animal alone needs clarification.
+s04-P23-1,Just How Animal Parents Help.,,,H,Accept the full spoken credit for the guide or its signed equivalent.
+s04-P24-1,Reflect.,,,x,Choose Ask to start the cycle.
+s04-P24-2,Share before Find.,,,x,After Ask select Find. Continue with Share and Reflect.
+s04-P25-1,Everything is nice.,,,I,Accept a clear point to the egg outline or other useful feature.
+s04-P25-2,I just like it.,,,x,Accept a point to the useful change in the child's work.

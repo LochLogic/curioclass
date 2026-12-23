@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Keep apart from packet-check2.md. Score each part once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part by name (sources, timeline, treaty, claim), not a total. Spelling and handwriting are not scored.
 
-- Day 122 marking notes. For the bridge question, look for the builder's firsthand account and the museum's later account. A date alone cannot settle the source's role.
+- Day 122 marking notes. For the bridge question, look for the builder's firsthand account and the museum's later account. For E1d, the child says that the builder was there or wrote it when the bridge was built. For E1e, 'It was written in 2021' earns full credit, because that is long after the bridge opened. 'It is old' and 'It is about the bridge' do not earn credit.
 - Day 123 read-aloud notes. A treaty is an agreement between nations. Cede means give up. The nation is named by its own name, the Makah Tribe, and it lives at Neah Bay today. Say plainly that Source A is our wording of the 1855 treaty and Source B is our wording of the Makah Tribe's own page.
 - For E3c, a child may say how this changed Makah life, in the card's words.
 
@@ -29,7 +29,7 @@ Collect every child's paper. Record any help separately. On day 124 return a cir
   - Answer: Secondary.
   - Wrong: Primary. (error x, a source about the topic taken as primary whatever its date)
 - **E1e** asks: Source B, the bridge. Write why you chose that.
-  - Answer: The museum wrote it in 2021, long after the bridge was built.
+  - Answer: The museum wrote it in 2021, long after the bridge was built. The year 2021 alone is enough.
   - Wrong: It is about the bridge. (error x, a source about the topic taken as primary whatever its date)
 - **E1c** asks: Write one question you could ask Source A.
   - Answer: Any question the diary page could help answer, such as who helped build the bridge or why it was built.
@@ -50,13 +50,13 @@ Collect every child's paper. Record any help separately. On day 124 return a cir
   - Answer: Their rights to land; the United States agreed to pay for it.
   - Wrong: Their whaling rights. (error x, what was kept named as what was given up)
 - **E3b** asks: Source A. What right did the Makah keep?
-  - Answer: The right to fish and to hunt whales and seals at their usual places.
+  - Answer: The right to fish, or to hunt whales or seals. Any one of these earns full credit. The treaty says 'at their usual places'; the child does not have to say so.
   - Wrong: To make laws for the United States. (error x, a right not in the source)
 - **E3c** asks: Source B. What did agents, missionaries and teachers try to change?
   - Answer: Makah ways of life.
   - Wrong: The weather. (error x, a fact not in the source)
-- **E4** asks: Write a claim: what did the Makah want to keep in the treaty?
-  - Answer: They kept the right to fish and to hunt whales and seals at their usual places.
+- **E4** asks: Write a claim. How did life by the sea shape what the Makah kept?
+  - Answer: The Makah fished and hunted whales and seals, so they kept the right to do it. Accept any claim that ties their life by the sea to a right they kept.
   - Wrong: I like whales. (error x, a liking given as a claim)
 - **E4b** asks: Name one detail from Source A that supports your claim.
   - Answer: The treaty says the Makah keep the right to fish and hunt whales and seals at their usual places.

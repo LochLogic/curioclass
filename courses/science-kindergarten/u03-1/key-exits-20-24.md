@@ -54,7 +54,7 @@ On day 20 check the ball placement. On day 21 read both places together. On day 
 
 ## Day 24
 
-- **X24a** asks: Invented for practice. Pip's toy truck rolled straight past a card bumper that sat beside its path with a clear gap, and missed the garage square. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___.
+- **X24a** asks: Invented for practice. Pip's toy truck rolled straight past a card bumper that sat beside its path, and missed the garage square. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___.
   - Answer: Move the bumper onto the truck's path so the truck touches it, because in the picture the truck went by without touching.
   - Wrong: I move the bumper closer to the path, with a gap. (error D, a nearby bumper is taken as the cause of the turn)
   - Wrong: Says make the truck go faster. (no letter, changes the truck, not the bumper; no register letter fits, record not yet seen, or shown with help after a prompt)

@@ -2978,3 +2978,32 @@ lanes", "The lanes") and ENGINES.md.
 - **Two marketing gates** (Cory, 2026-12-21): tools may be promoted once the study names the ones that fit any design.
   Courses keep the older rule. This changes the 2026-11-24 rule for tools only.
 - **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
+- **Correction, grade 4 math sub-ready days** (the lead, 2026-12-22, L42): one per unit and 9 units, so 9 a year. The
+  2026-11-12 naming entry's 18 is wrong; the glossary was right.
+- **Tool building waits for the unit plans** (Cory, 2026-12-22: "yes, keep tool building paused until the unit plans are
+  written"): keeps the 2026-12-09 wait. The other open picks in the combined tools study (lead/push-tools) are not answered.
+- **Math grade 2 unit 1 stays held** (Cory, 2026-12-22): until the teacher reader answers on the second draft; her
+  comments may come in over the next few days (later.csv L213).
+- **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
+  reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
+  most side subjects have had no blind key read to catch it.
+- **Answer keys before new units** (Cory, 2026-12-22: "please implement all your improvements and recommendations"): a
+  stream finishes the units it has started, then clears its answer keys before starting more. Narrows the 2026-12-11
+  rule that days do not wait for keys. A grade can land with keys open but is not called done.
+- **A Codex pass is final for landing only** (Cory, same answer): narrows the 2026-12-21 rule; the key pass decides done.
+- **Use the pool well by the reset, not quickly** (Cory, same answer): replaces the pace set earlier the same day.
+- **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
+  spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
+  the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.
+- **Course check days need their own key read** (the lead, 2026-12-22): a unit's key pass does not cover check questions
+  given on days that belong to no unit. About 1,250 of 1,720 had no read. They are read with `keyread.py pack <course> C`,
+  `keyread.py count` now shows them, and a course is not called done while any is unread. Found by the side stream.
+- **Two old photographs, kindergarten social studies unit 4** (Cory, 2026-12-22, card q-ssk-photos-1): yes to one file
+  each from the Library of Congress. Both are saved, under 0.3 MB. The Canned Goods key named shelves the picture does not
+  show, so a key about a picture is not passed until its reader has seen the picture.
+- **PE and arts marking words** (Cory, 2026-12-22, card q-pe-mark-words-1): the PE progression notes for kindergarten to
+  grade 2 change to "shown, shown with help or not yet seen", nothing else in them. The card counted 5 rows; there are 6.
+  Done with the next edit that reopens the PE scope (L240). The arts rows stay as they are for now.
+- **Units not written yet are skipped by plan.py** (the lead, 2026-12-22): a unit is skipped only when it has no
+  parts.csv row, every items.csv row it has is a readiness question, and it has no day page. The last day of a unit
+  gives readiness questions for the next, which made every day of the unwritten unit fail as "no exit question".

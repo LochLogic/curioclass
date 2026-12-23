@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show one row at a time. First Ampe player claps, jumps and lands. Read again for the second. The seated player raises a ribbon at the dot. Read again for the next ribbon player.
+teacher_note: Show one row at a time. First Ampe player claps, jumps and lands. Read again for the second. The seated player raises a ribbon. Read again for the next ribbon player.
 ---
 # Two pairs
 

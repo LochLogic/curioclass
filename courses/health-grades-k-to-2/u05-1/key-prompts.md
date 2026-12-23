@@ -15,7 +15,7 @@ Say on each day, “These stories are made up for practice. Point privately. You
 
 courses/health-grades-k-to-2/u05-1/cloud.md
 
-“Dev is at the library. Someone squeezed Dev's shoulder. It felt wrong. It didn't hurt.” Name the speech box, person by an ear, finger at lips, book, outward arrows, star and barred star separately as “speaking,” “a listening grown-up,” “quiet,” “book,” “wanting space,” “hurt,” “no hurt.” Read “I'll ___ because ___.”
+“Dev is at the library. Someone squeezed Dev's shoulder. Dev pulled away. It didn't hurt.” Name the speech box, person by an ear, finger at lips, book, outward arrows, star and barred star separately as “speaking,” “a listening grown-up,” “quiet,” “book,” “wanting space,” “hurt,” “no hurt.” Read “I'll ___ because ___.”
 
 How could Dev finish that thought?
 
@@ -31,7 +31,7 @@ What should Ari do about the touch?
 
 courses/health-grades-k-to-2/u05-1/portraits.md
 
-Indicate one portrait at a time from the left. “This visitor waves to Ari every day. The visitor has never heard Ari ask for help.” “This teacher heard Ari report a spill and blocked the wet spot.” “This is the grown-up who asked Ari to keep the touch secret.”
+Indicate one portrait at a time from the left. “This visitor waves to Ari every day. The visitor has never heard Ari ask for help.” “This grown-up heard Ari report a spill and blocked the wet spot.” “This is the grown-up who asked Ari to keep the touch secret.”
 
 Who has shown Ari they will help?
 
@@ -41,7 +41,7 @@ courses/health-grades-k-to-2/u05-1/bubble.md
 
 “A grown-up pulled Ari close by the shoulders. Ari wanted room.” Name the cup, outward arrows, inward arrows, tall mark and heart with cup separately as “painting,” “wanting space,” “pulling close,” “needing help now,” “wanting paint.”
 
-Give Ari's whole message asking for help about what happened.
+Give Ari's telling line.
 
 ## Day 26 • s05-E2a
 
@@ -57,12 +57,12 @@ courses/health-grades-k-to-2/u05-1/reason.md
 
 “Lou promised to keep a welcome song a surprise until tomorrow's library visit. The person holding Lou's arm asked Lou to keep the hold secret.” Name the bent arm, clock, lips, notes, fork, portrait, speech box and crossed calendar separately as “arm,” “now,” “quiet,” “song,” “body choice,” “grown-up,” “telling,” “canceled visit.”
 
-The visit is canceled. Why can Lou still tell a helper about the hold even if the song stays a surprise?
+The visit is canceled. The song stays a surprise. Why is the hold different?
 
 ## Day 26 • s05-E3
 
 courses/health-grades-k-to-2/u05-1/next.md
 
-“Later, Ari told one grown-up. That grown-up walked away without helping.” Indicate the lower portrait. “Here is another grown-up who listens and helps.”
+“Later, Ari told one grown-up. That grown-up walked away without helping.” Indicate the lower portrait. “Another grown-up Ari trusts is nearby.”
 
 Show what Ari could do next.

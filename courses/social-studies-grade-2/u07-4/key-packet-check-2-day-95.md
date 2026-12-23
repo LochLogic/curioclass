@@ -17,13 +17,13 @@ Teacher only. Keep apart from the child pieces (packet-check-2-day-95.md); never
   - Answer: Two dry summers, so the crops failed.
   - Wrong: They wanted a new school. (error Q, a cause not on the card)
 - **E7** asks: Show one effect of the move on Dellmouth.
-  - Answer: The cannery jobs were filled, or the town opened a second school room.
+  - Answer: One effect on Dellmouth, such as: more people lived there, or the town grew; the cannery got workers; or the town opened a second school room. Accept words or a labeled drawing.
   - Wrong: The hills got dry. (error R, a cause named as an effect)
 - **E8** asks: Write a claim about why Dellmouth grew, with two facts from the cards.
   - Answer: A claim with two facts, such as Dellmouth grew because a cannery needed workers and more boats tied up at the dock.
   - Wrong: Dellmouth grew because it is nice. (error S, a liking with no facts)
 - **E9** asks: Write which card each of your two facts came from.
-  - Answer: The cannery fact from the Move Card; the boats fact from the Ledger Card.
+  - Answer: The right card for each fact, in the same order as the facts in item 8. For the sample claim: the cannery fact from the Move Card, the boats fact from the Ledger Card. If both facts are on one card, naming that card twice is right.
   - Wrong: I read it somewhere. (error T, no card named)
 - **E10** asks: Who made this set of cards? _____________.
   - Answer: Curio Class.

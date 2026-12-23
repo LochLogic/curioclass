@@ -28,7 +28,7 @@ Explain how the four source kinds strengthen history together.
 
 ________________________________________________________________
 
-Describe the Norse voyagers and their Atlantic route.
+Describe the Norse voyagers, their Atlantic route and about when they sailed.
 
 ________________________________________________________________
 

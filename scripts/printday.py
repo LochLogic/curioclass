@@ -42,6 +42,7 @@ def units(course):
 
 def check(course, only=None):
     out = []
+    check.read = 0
     for u in units(course):
         if only and u != str(int(only)):
             continue
@@ -55,6 +56,7 @@ def check(course, only=None):
                 printed.setdefault(i, set()).add(page)
         for r in items:
             i, d = r['item_id'], r['day']
+            check.read += 1
             f = day_file(course, d)
             if f is None:
                 continue                                   # day not written yet: nothing to check
@@ -86,6 +88,7 @@ def main(a):
     if a[:1] == ['check'] and len(a) in (2, 3):
         lines = check(*a[1:])
         print('\n'.join(lines) if lines else 'printday %s: every check item prints on a page of its own day' % a[1])
+        print('printday %s: %d item(s) read' % (a[1], check.read))
         return 1 if lines else 0
     raise SystemExit(__doc__)
 

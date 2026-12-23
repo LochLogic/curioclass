@@ -37,8 +37,8 @@ Read the invented prompts from the cards. All thirty show each response on signa
 
 ## Day 45
 
-- **X45a** asks: Invented for practice. Pip has two bowls of wood chips. Pip will put one in the sun and one in the shade to find out what the sun does. Say what Pip keeps the same.
-  - Answer: Pip keeps the same chips (the material) and puts both bowls out at the same time. Only sun or shade changes. Using one bowl of chips and one of sand, or putting one out earlier, is error C or G.
+- **X45a** asks: Invented for practice. Pip has two empty bowls and a heap of wood chips. Pip will put one bowl in the sun and one in the shade to find out what the sun does. Say two things Pip keeps the same: one about what is in the bowls, and one about when they go out.
+  - Answer: Pip keeps the same chips (the material) and puts both bowls out at the same time. Using one bowl of chips and one of sand, or putting one out earlier, is error C or G.
   - Wrong: Says one bowl of chips and one bowl of sand. (error C, compares unlike materials)
   - Wrong: Says put the shady bowl out later. (error G, compares unequal times out)
 - **X45b** asks: Invented for practice. The left card shows one bowl of sand in the sun and one in the shade, put out at the same moment. The right card shows a sunny bowl put out in the morning beside a shady bowl put out later. Touch the pair that is fair.
@@ -62,7 +62,7 @@ Read the invented prompts from the cards. All thirty show each response on signa
   - Wrong: Says to leave it beside the bench because it is nearer. (error D, a cover beside the patch does not shade it)
   - Wrong: Says to paint it because it is prettier. (error E, takes looks for the job)
 - **X47b** asks: Same picture, with the awning now over the bench. Point to the part of the awning that keeps the sunlight off.
-  - Answer: The roof over the bench. Pointing to the stripes, because the colors do it, is error E.
+  - Answer: The roof over the bench. Saying the stripes or colors do the job is error E.
   - Wrong: Points to the stripes and says the colors do it. (error E, takes looks for the job)
 
 ## Day 48

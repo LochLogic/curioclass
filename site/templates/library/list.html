@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import book, crumbs %}
 {% block title %}{{ title }} · Reading Room · Curio Class{% endblock %}
+{% block description %}{{ title }} in the Curio Class Reading Room. {{ lede }}{% endblock %}
 {% block main %}
 <div class="wrap">
   {{ crumbs(trail) }}

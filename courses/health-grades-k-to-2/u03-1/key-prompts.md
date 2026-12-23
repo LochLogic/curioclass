@@ -72,7 +72,7 @@ check.md then d018.md student page.
 - 3. In the circle, Jo is still telling about a bird. Show what a listener does while Jo is talking.
 - 4a. [Show the empty lunch setting. Give the line once.] At lunch Lee says “My napkin fell by the bench.” What would you say back to Lee?
 - 5. A classmate says Teo’s torn picture looks silly and laughs. [Cover the classmate.] Teo moves away. Show one kind thing you'd do for Teo.
-- 6.  How might those words make Teo feel?
+- 6.  How might the classmate’s words make Teo feel?
 - 7.  Who could Teo go to at school for help?
 - 8a. [Collect 5 to 7.] You could make room for Teo at your table or ask a trusted adult for help. Which would you try first for Teo?
 - 8b.  Why start there?

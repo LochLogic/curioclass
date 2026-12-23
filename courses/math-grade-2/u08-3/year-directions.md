@@ -48,9 +48,9 @@ Give only a pencil and the student page from courses/math-grade-2/u08-3/d145.md.
 - sC-145F5 “Find 14 + 2 mentally.”
 - sC-145F6 “Find 20 − 9 mentally.”
 
-Collect the facts. Show courses/math-grade-2/u08-3/year-claims.md. Read “Favorite sky picture. Each picture stands for one vote. Stars. Moons. Claim. The number of star votes is odd.” Say “Circle the label that fits.”
+Collect the facts. Show courses/math-grade-2/u08-3/year-claims.md. Read “Favorite sky picture. Each picture stands for one vote. Stars. Moons. Claim. The number of star votes is odd.” Keep the double question covered with plain paper until the pair marks and label are done.
 
-- sC-145P “Fix the star claim with pair marks.”
+- sC-145P “Check the star claim. Mark pairs and circle Odd or Even.”
 - sC-145D “Which double equation counts the star votes?”
 
 Read “Fact card. Claim. Five plus three equals eight counts the dots.”
@@ -96,7 +96,7 @@ After the estimate, give L and M and both inch and centimeter rulers.
 
 For pictures use the assigned panel from courses/math-grade-2/u08-3/year-pictures.md. For Coins say “May has a quarter, dime, nickel and three pennies. May spends fifteen cents on a paper hat.” Read only the matching cue.
 
-- sC-147C “How much play money is left in cents?”
+- sC-147C “How much play money is left in cents? Use the money sign that fits.”
 - sC-147S “Divide this flag into thirds.”
 - sC-147O “Show with pairs whether the kite count is odd.”
 - sC-147R “Write a row equation counting only uncrossed dots.”

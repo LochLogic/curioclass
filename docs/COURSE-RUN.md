@@ -189,7 +189,8 @@ way:
      <node>"`), not after every round.
 - **Retool:** after the probe only; then the kit is frozen for the grade.
 - **Keys after days** (Lemay, 2026-12-11; kit 18): a unit's key read runs after its days, on the printed day pages,
-  after the KEYPREP step. Days do not wait for a key pass; a Codex key read is a contributor read, and Claude's key
+  after the KEYPREP step. A unit's own days do not wait for its key pass, but the next unit does
+  (Lemay, 2026-12-22; AGENTS.md, "Keys before new units"); a Codex key read is a contributor read, and Claude's key
   loop turns the unit green. Queues made before kit 18 keep the old order (key read first; days wait for its pass).
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before

@@ -18,9 +18,9 @@ Contrast: Passengers freely chose it. (L) Constitutional protection prevented th
 
 Contrast: Communities did nothing. (B)
 
-**R142C** These signatures support women's votes, contradicting the claim that everyone rejected them.
+**R142C** Family members signed a petition for women's votes, so some of them did support it.
 
-Contrast: All supporters opposed women's votes. (C)
+Contrast: Nobody in the family wanted women to vote. (C)
 
 **R142K** No. The clause defines membership without naming any voting protection.
 

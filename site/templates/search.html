@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 {% block title %}Search · Curio Class{% endblock %}
+{% block description %}Search every Curio Class tool, topic, worksheet and printable by topic, grade or standard.{% endblock %}
 {% block robots %}<meta name="robots" content="noindex">{% endblock %}
 {% block main %}
 <div class="wrap">
   <div class="page-head"><h1>Search</h1><p>Search by topic, tool name, grade, subject, play style or standard code. Searching happens on your device.</p></div>
   <form class="search" role="search" style="margin-top:20px" onsubmit="return false">
     <label class="sr-only" for="q">Search tools</label>
-    <input id="q" name="q" type="search" placeholder="Try fractions, volcano, Grade 3 or MS-PS1-4" autofocus>
+    <input id="q" name="q" type="search" placeholder="Try times tables, 3rd grade or MS-PS1-4" autofocus>
     <button>Search</button>
   </form>
   <p class="count" id="count" role="status" aria-live="polite" style="margin-top:16px"></p>
@@ -14,15 +15,14 @@
 </div>
 {% endblock %}
 {% block scripts %}
+<script src="/assets/find-words.js"></script>
 <script>
 (async () => {
   const q = document.getElementById('q'), out = document.getElementById('results'), count = document.getElementById('count');
   const data = await fetch('/search-index.json').then(r => r.json());
   const esc = s => s.replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-  // Words, not substrings (Astra review, 2026-12-13: "grade 1" found grade 12, and 80 of 3,048 results showed).
-  // A term matches a word that starts with it; a number or a single letter must match a whole word.
-  const split = s => s.toLowerCase().split(/[\s,;()·|]+/).filter(Boolean);
-  data.forEach(d => { d.words = split([d.t, d.s, d.f, d.w, d.c, d.d].join(' ')); d.span = span(d.g); });
+  const { split, ask, word, found, rank } = CurioFind;   // site/assets/find-words.js: everyday words, grades, plurals
+  data.forEach(d => { d.title = split(d.t); d.words = split([d.t, d.s, d.f, d.w, d.c, d.d].join(' ')); d.span = span(d.g); });
   function span(g) {   // "Grade 3" -> [3, 3]; "Grades K-2" -> [0, 2]; "Kindergarten" -> [0, 0]; "All grades" -> all
     const n = x => x.toLowerCase() === 'k' ? 0 : +x;
     let m = /grades? (k|\d+)(?:-(k|\d+))?/i.exec(g || '');
@@ -30,17 +30,16 @@
     if (/kindergarten/i.test(g || '')) return [0, 0];
     return [0, 12];
   }
-  const hit = (d, t) => /^\d+$|^.$/.test(t) ? d.words.includes(t) : d.words.some(w => w.startsWith(t));
   // Some codes are stored by cluster (3.NF.A), so a full code (3.NF.A.1) that finds nothing falls back to its cluster.
   const widen = t => {
-    while (/^[a-z0-9-]+(\.[a-z0-9-]+){2,}$/.test(t) && !data.some(d => hit(d, t))) t = t.replace(/\.[a-z0-9-]+$/, '');
+    while (/^[a-z0-9-]+(\.[a-z0-9-]+){2,}$/.test(t) && !data.some(d => word(d, t))) t = t.replace(/\.[a-z0-9-]+$/, '');
     return t;
   };
   const PAGE = 80;
   let hits = [], shown = 0;
   const show = () => {
     out.insertAdjacentHTML('beforeend', hits.slice(shown, shown + PAGE).map(d =>
-      '<a href="' + d.u + '"><b>' + esc(d.t) + '</b>' + (d.b ? ' <span class="tag built">Ready</span>' : '') +
+      '<a href="' + d.u + '"><b>' + esc(d.t) + '</b>' + (d.b ? ' <span class="tag built">Ready</span>' : ' <span class="tag">Planned</span>') +
       '<small>' + [d.g, d.s, d.f, d.w].map(esc).join(' · ') + '</small></a>').join(''));
     shown += PAGE;
     more.hidden = shown >= hits.length;
@@ -50,15 +49,16 @@
   out.after(more);
   more.addEventListener('click', show);
   const run = () => {
-    let text = q.value.toLowerCase(), grade = null;
-    // "grade 3", "grade k" or "kindergarten" is a grade filter: band tools (Grades 3-5) count too
-    text = text.replace(/\bgrades? (k|\d{1,2})\b|\bkindergarten\b/, (m, g) => { grade = g === undefined ? 0 : g === 'k' ? 0 : +g; return ' '; });
-    const terms = split(text).map(widen);
+    const { wants, grades } = ask(q.value);
+    wants.forEach(w => w.forEach(way => way.forEach((t, i) => { way[i] = widen(t); })));
     out.innerHTML = ''; shown = 0;
-    if (!terms.length && grade === null) { count.textContent = ''; more.hidden = true; return; }
-    hits = data.filter(d => terms.every(t => hit(d, t)) && (grade === null || (d.span[0] <= grade && grade <= d.span[1])))
-      .sort((a, b) => b.b - a.b || (a.f === 'Topic') - (b.f === 'Topic'));
+    if (!wants.length && !grades) { count.textContent = ''; more.hidden = true; return; }
+    hits = data.filter(d => wants.every(w => found(d, w)) && (!grades || (d.span[0] <= grades[1] && grades[0] <= d.span[1])));
+    // live tools and sheets first; then pages whose title says it; topics after the things to use
+    hits.forEach(d => { d.rank = rank(d, wants); });
+    hits.sort((a, b) => b.b - a.b || b.rank - a.rank || (a.f === 'Topic') - (b.f === 'Topic'));
     const ready = hits.filter(d => d.b && d.f !== 'Topic').length;
+    if (!hits.length) { count.textContent = 'Nothing found. Try fewer words, a topic such as fractions, or a grade such as 3rd grade.'; more.hidden = true; return; }
     count.textContent = hits.length + (hits.length === 1 ? ' result' : ' results') + (ready ? ', ' + ready + ' ready to use' : '');
     show();
   };

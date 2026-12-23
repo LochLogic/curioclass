@@ -8,22 +8,14 @@ teacher_note: Sealed until packet reading. Place beside tasks.
 ---
 # Sources
 
-G. Georgia secession delegates, 1861. They feared Republican power and opposed territorial slavery limits.
+G. Georgia secession delegates, 1861. They feared Republican power. They opposed limits on slavery in the territories.
 
-E. Edisto representatives, 1865. They sought to buy land, fearing dependence on large landowners.
+E. Edisto freed people to the president, 1865. They asked for a way to buy land.
 
-N. Norfolk Black citizens, 1865. They publicly demanded votes for protection.
+N. Norfolk Black citizens to the public, 1865. They demanded the vote.
 
 O. Chesnut signed a petition and later served in South Carolina's legislature.
 
-H. Written by Curio Class for this task
+H. By Curio Class
 
-War transformed laws faster than daily life. Abolition and amendments protected freedom and rights. Violence and weaker enforcement threatened gains. Lasting freedom needed enforcement and Black organizing.
-
-Proclamation, 1863. Designated rebellious areas.
-
-13th, 1865. Slavery prohibited except punishment after conviction.
-
-14th, 1868. Citizenship covers people born or naturalized here, subject to United States jurisdiction. States owe persons due process and equal protection.
-
-15th, 1870. Voting cannot be denied because of race, color or previous enslavement. Sex is unlisted.
+The war changed laws quickly. Violence and weak government protection kept many Black Americans from using their rights. Black communities kept organizing. A written right was only a beginning.

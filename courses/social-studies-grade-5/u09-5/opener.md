@@ -9,7 +9,7 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-02 U9-03 U9-05 U9-06 U9-08 U9-
 
 Close filled charts. A claim answers the question. Reasoning shows how a detail supports that claim. Have partners check one arrow each. Keep the display unscored. Hold exit feedback through the assessment.
 
-For 141 print the source leaf and generated questions once. Place the four-row space under Q4. Supply lined paper. Read credits neutrally. Keep the packet sealed until distribution. Allow five minutes to read and 8, 5, 3, 6, 4 and 9 minutes for responses. Collect before discussion. Allow 120 minutes for thirty papers plus thirty for the prior exit, untested.
+For 141 print the source leaf and generated questions once. Place the four-row space under Q4. Supply lined paper. Read credits neutrally. Keep the packet sealed until distribution. Allow five minutes to read and 8, 7, 3, 6, 4 and 7 minutes for responses. Collect before discussion. Allow 120 minutes for thirty papers plus thirty for the prior exit, untested.
 
 On 142 return one private extract and written cue. Address not yet seen before shown with help. Group by legal scope, agency, movements or reasoning. Hold four meetings at most. Each takes three minutes for contrast and two for practice. Finish the last during independent marking. Seal all fresh branches until practice closes. Give one branch per child. Collect the note with it. Carry open needs privately to the course record.
 

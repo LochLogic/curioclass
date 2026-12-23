@@ -26,7 +26,7 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-X5,Warm-up,2,F,"draw the boundary round pouch and gas, then count again"
 5,7,s01-P5-1 s01-P5-2 s01-P5-3 s01-P5-4 s01-P5-5,On your own,1,,First five minutes of independent work. Read the marked comment on what crossed the boundary and flag any question. Use the next five for the safe test sort and the last five for E6 support or independent review.
 6,7,s01-X6,On your own,3,J,"two coded closed cases, equal mass, different gases; what else must be compared"
-6,7,s01-X6,On your own,2,C,"trace 0.8 g leaving the vessel, 0.6 g reaching the collector and 0.2 g escaping through the leak"
+6,7,s01-X6,On your own,2,C,"trace 0.8 g leaving the vessel and 0.6 g reaching the collector; the other 0.2 g is in the tube, out through the leak or some in each"
 6,7,s01-P6-1 s01-P6-3 s01-P6-4,On your own,2,,First five minutes of independent work. Read the marked comment on why the mass record leaves gas identity open and flag any question. Use the next five for the safe test sort and the last five for E6 support or independent review.
 7,8,s01-X7,Warm-up,5,H,Compare same odor with different densities.
 8,9,s01-X8,Warm-up,3,D,Trace recovery and compare profiles.
@@ -85,14 +85,85 @@ from_day,to_day,what,where,minutes,error,note
 39,40,Rebuild record,Warm-up,5,,Written feedback and revision. Continue in Launch.
 40,41,revised Rebuild record,On your own,0,,Score once before class as s02-E3.
 40,41,s02-X40,On your own,0,F,Private written repair after assessment with day 41 feedback.
-41,42,s02-E1,Launch,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
-41,42,s02-E2,Launch,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
-41,42,s02-E3,Launch,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
+41,42,s02-E1,Warm-up,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
+41,42,s02-E2,Warm-up,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
+41,42,s02-E3,Warm-up,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
 41,43,Unit 3 readiness profiles,Warm-up,5,,Unit 3 opening repair per s03 field 4.
-41,43,Unit 3 readiness new substances,Together: item 2,10,,Unit 3 opening repair per s03 field 4.
+41,43,Unit 3 readiness new substances,Launch,10,,Unit 3 opening repair per s03 field 4.
 41,58,Unit 3 readiness matter movement,Warm-up,3,,Unit 3 opening repair per s03 field 4.
 41,43,Unit 3 readiness finish profiles,Launch,5,,Continue the day 41 paper repair.
-41,58,Unit 3 readiness reconnect cycle,Launch,3,,Continue the day 41 paper repair.
-41,58,Unit 3 readiness repair route,Together: close the readiness response,4,,Continue the day 41 paper repair.
+41,58,Unit 3 readiness reconnect cycle,Launch,2,,Continue the day 41 paper repair.
+41,58,Unit 3 readiness repair route,Launch,3,,Students who passed write what the drawing leaves out.
 27,28,s02-P27-1,Warm-up,0,,Return the prediction with the written task on the same page.
 39,40,s02-P39-1,Warm-up,0,,On the returned Rebuild record. Use its existing feedback and revision time once.
+42,43,s03-X42,On your own,5,,Small group draws one labeled arrow. Whole class if many.
+43,44,s03-X43,Warm-up,3,,Loop whole molecules. The nearly pile meets in On your own.
+44,45,s03-X44,Warm-up,3,,Join one record to an explanation. The not yet pile meets in On your own.
+44,45,s03-W44,Warm-up,0,,Read in class against the look-fors. Goes back in the folder with no score.
+45,46,s03-X45,Warm-up,3,,Count the atoms in a closed box. The not yet pile meets in On your own.
+46,47,s03-X46,Warm-up,5,,Follow matter across a boundary.
+47,48,s03-X47,Warm-up,3,,Match conditions on a trial sheet. The not yet pile meets in On your own.
+48,49,s03-X48,Warm-up,3,F,Name what a living intestine has that the tube does not.
+49,50,s03-X49,Warm-up,3,C,Ask where the leftover material goes.
+50,51,s03-X50,Warm-up,3,C,Ask where the starch atoms went.
+51,52,s03-X51,Warm-up,3,A,Loop whole molecules.
+52,53,s03-X52,Warm-up,5,C,Count the atoms in a two-sugar breakup again. Keep the count table from day 52.
+53,55,s03-X53,Warm-up,5,E,Draw the route from the intestine to the blood to the muscles.
+54,55,s03-E1,Launch,10,,Fix the starred part in a second color. Not scored again. Whole class together if over a third missed the same part.
+54,55,s03-X54,On your own,5,F,Name what living lining has that the membrane does not. Not scored.
+55,56,s03-X55,Warm-up,5,,Count a smooth edge and a bumpy edge over the same squares. The not yet pile meets in On your own.
+56,57,s03-X56,Warm-up,5,E,Follow the blood to two other parts of the body. The not yet pile meets in On your own.
+56,57,s03-W56,Warm-up,0,,Read in class against the look-fors. Goes back in the folder with no score.
+57,58,s03-X57,On your own,5,E,Connect the lining to what reaches the cells.
+58,59,s03-X58,Warm-up,3,D,Circle what can hold a carbon atom.
+59,60,s03-X59,Warm-up,3,C,Find the rest of the toast in the tank.
+60,61,s03-X60,Warm-up,5,D,Put the carbon in a product and keep energy separate.
+61,62,s03-X61,Warm-up,3,E,Draw the blood loop that joins lungs and muscle.
+62,63,s03-X62,Warm-up,5,,"Trace oxygen in and carbon dioxide out. Errors D and G are repaired on day 66, after item 3."
+63,66,s03-E3,On your own,7,D,Fix the starred part in a second color. Not scored again.
+64,66,s03-E4,On your own,7,E,Fix the starred part in a second color. Not scored again.
+64,66,s03-X64,Groups,5,,Read your slip again and keep it beside you for Ari's last model. Not scored.
+65,66,s03-E2,On your own,6,B,Fix the starred part in a second color. Not scored again.
+66,69,s03-X66,Warm-up,5,E,Trace food through the blood to one cell. Days 67 and 68 are the course check and its response.
+62,66,s03-X62,On your own,,D,"Repaired in the small group, after item 3 is in."
+62,66,s03-X62,On your own,,G,"Repaired in the small group, after item 3 is in."
+68,70,s04-R1,Warm-up,2,A,Light is energy; air and water are the matter. The Launch goes on with this repair.
+68,70,s04-R2,Launch,5,,Follow energy from sunlight to the leaf to the caterpillar.
+68,70,s04-R3,Together,10,E,"Carry matter through decomposers, soil and air to a new leaf."
+69,70,s04-X69,Warm-up,3,B,Find the arrow that should be dashed. Students with no plant link retrace the cow in the On your own small group.
+70,71,s04-X70,Warm-up,3,B,Draw matter and energy arrows for a fern.
+71,72,s04-X71,Warm-up,3,H,Name a record that could test a confident claim.
+72,73,s04-X72,Warm-up,3,,Name the change and one constant in a new plan.
+73,74,s04-X73,Warm-up,3,A,Compare a gain with a soil loss.
+74,75,s04-X74,On your own,5,B,Use the atom table: what could light put in it?
+75,76,s04-X75,On your own,5,B,"Compare tubes A and C: both had light, and only the tube with leaf pieces changed."
+76,77,s04-X76,On your own,5,B,"The empty box had the same light, and its oxygen did not go up."
+77,78,s04-X77,On your own,5,B,Trace the gas through an opening; draw light as a dashed arrow from above.
+78,79,s04-X78,On your own,5,B,Run the counters with half the carbon dioxide.
+79,80,s04-X79,On your own,5,B,Run 1 water with extra light turns.
+80,81,s04-X80,On your own,5,B,Ask which atoms lamp light has.
+81,83,s04-X81,Together,5,A,"Ask how much of the 40 g could have come from the soil. Day 82 has no coaching, so this waits for day 83."
+82,83,s04-E1,Together,5,B,"Fix the starred part and add the reading that supports it, or say how we know for conserved atoms, or what was not measured for a limit. Not scored again. Whole class first if over a third had a star on the same part."
+83,84,s04-X83,Warm-up,5,B,"Leaves made the sugar earlier, from carbon dioxide and water."
+84,85,s04-X84,Warm-up,5,C,Ask what used the oxygen in the dark box.
+85,86,s04-X85,Warm-up,5,C,Mark the mitochondrion in the dark cell and follow the stored sugar to it.
+86,87,s04-X86,Warm-up,5,I,Follow one carbon atom out of the seed in carbon dioxide.
+87,88,s04-X87,Warm-up,5,A,Point to the mass table: the seed halves went down while the young plant went up.
+88,89,s04-X88,Warm-up,5,F,Ask which property is different at the same temperature.
+89,90,s04-X89,Warm-up,5,F,Ask which step gives new properties.
+90,91,s04-X90,Warm-up,4,H,"Ask what test the card gives. For error G, ask what the glue is made of."
+90,91,s04-W90,Warm-up,1,G,Students read the one question on the draft. The teacher keeps the draft until day 94.
+91,92,s04-X91,Warm-up,5,E,"Name the bodies, the air and the soil as the places where the apple atoms are now. For error I, matter does not turn into energy."
+92,93,s04-X92,Warm-up,4,D,Matter goes back to the water and the mud. Energy does not go back.
+93,96,s04-E2,On your own,5,D,Fix the starred box in colored pencil. Everyone hears the answers in Together before the last score.
+94,96,s04-E3,Warm-up,2,G,"Returned with its last score. The teacher visits the desks on the item 3 list, and everyone hears the answers in Together."
+94,96,s04-W94,On your own,0,D,Names on the day 94 list join group 3 if they are in no group yet.
+95,96,s04-E4,On your own,10,B,Fix the starred box in colored pencil. Everyone hears the answers in Together before the last score.
+96,97,s04-X96,Warm-up,0,D,"A written line only, folded inside. No class time."
+96,100,s05-R1,Launch,10,,Shade keeps the strong sun off the chick.
+96,101,s05-R2,Launch,10,,"The insects lost the water that they live in, so the plan must give it back."
+96,101,s05-R3,Together,10,,Sending dirty water farther away does not stop it.
+67,68,c1-E67a c1-E67b c1-E67c,On your own,5,A,"First group. It also takes check error B, a count that does not match."
+67,68,c1-E67d c1-E67e c1-E67f,On your own,5,C,Second group. It also takes check errors D and E.
+67,68,c1-E67g c1-E67h,On your own,5,F,"Third group. It also takes check error G, going over the limit."
+68,69,c1-X68,Warm-up,0,,"A written line only, folded inside the day 66 slip. No class time."

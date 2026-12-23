@@ -5,7 +5,7 @@ unit: 10.1
 stretch: 10
 version: draft 1
 credit: ours
-teacher_note: After collection only. Cut apart. Only the adult shows the pressure card. For error D, show Listen, Help and Bag on symbols.md. After Sol's line ask “What could the leader do to help Sol?” Each child points. Listening or getting help offers support. A bag alone gives no reason. Give feedback, then retry with the office line below, including in private practice. Show only the line that matches the portrait.
+teacher_note: After collection only. Cut apart. Only the adult shows the pressure card. For error D, show Listen, Book and Bag on symbols.md. After Sol's line ask “What could the leader do for Sol?” Each child points. Listening offers support. So does a child's own idea of getting help. A book or bag alone gives no reason. Give feedback, then retry with the office line below, including in private practice. Show only the line that matches the portrait.
 ---
 
 # After school

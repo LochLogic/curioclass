@@ -12,13 +12,13 @@ Invented for practice.
 
 Storms. Six of seven intense tropical storms crossed warm water during a recurring warm season. Possible tracks spread farther apart when steering winds changed.
 
-Ash. Swelling ground and increased small earthquakes appeared together before two eruptions. They also appeared together once without eruption. No observation specifies a future earthquake date.
+Ash. Swelling ground and increased small earthquakes appeared together before two eruptions. They also appeared together once without eruption.
 
 Warning path
 
 Seabed sensor → buoy → relay → warning center → community receivers
 
-The first pressure reading of the event comes after onset. The buoy forwards it.
+Quake began at 11:02. First pressure change recorded at 11:05. The buoy forwarded that reading.
 
 Route map
 

@@ -31,19 +31,19 @@ Collect every child's paper. Record any help separately. On day 139 return a cir
   - Answer: East. The arrow points up and the school is right of the river.
   - Wrong: South. (error x, right of the page taken as south)
 - **E1e** asks: About how many bars apart are the school and the town hall?
-  - Answer: About 4 bars.
+  - Answer: About 4 bars. The number alone is enough.
   - Wrong: 4 steps. (error x, bars counted as footsteps)
 - **E2** asks: Name one job a mayor or Select Board does for a town.
   - Answer: Any real town job: makes town policy, proposes the town budget or picks a town manager.
   - Wrong: The mayor makes laws for the country. (error x, level mixed up)
 - **E2b** asks: Name one power a state governor has.
-  - Answer: Leads the state executive branch and carries out the state laws.
+  - Answer: Any one real power of a governor: carries out the state's laws, leads the state's executive branch, signs a plan for a state road or bridge, or signs state bills into law. One power earns full credit. Deciding court cases does not.
   - Wrong: The governor decides court cases. (error x, executive and courts mixed)
 - **E2c** asks: Name one power the President has.
-  - Answer: Leads the executive branch and carries out the country laws.
+  - Answer: Any one real power of the President: carries out the country's laws, leads the executive branch, leads the armed forces, or signs bills into law. One power earns full credit. Writing the laws or deciding court cases does not.
   - Wrong: The President writes the laws. (error x, executive and legislative mixed)
 - **E2d** asks: What does consent of the governed mean?
-  - Answer: People have a say in how they are governed.
+  - Answer: People have a say in how they are governed, or they agree to how decisions are made, or the government gets its power from the people.
   - Wrong: The leader decides alone. (error x, consent taken to mean a leader choosing)
 - **E2e** asks: Name one way people in our town or state give consent.
   - Answer: They vote for their leaders (or vote on a question).
@@ -64,11 +64,13 @@ Collect every child's paper. Record any help separately. On day 139 return a cir
   - Answer: It moved in May 1924 (a claim both sources support).
   - Wrong: I like markets. (error x, a liking given as a claim)
 - **E4b** asks: Source A. Name one detail that supports your claim.
-  - Answer: The clerk wrote that the market moved on May 3 and that 40 stalls moved.
+  - Answer: The clerk wrote that the market moved to the new pier on May 3. '40 stalls moved' alone does not earn credit: it does not tell when.
   - Wrong: The book says 38 stalls. (error x, a detail from the other source)
+  - Wrong: Forty stalls moved. (error x, a true detail that does not support the claim)
 - **E4c** asks: Source B. Name one detail that supports your claim.
-  - Answer: The book says the market moved in May 1924 with 38 stalls.
+  - Answer: The book says the market moved in May 1924. '38 stalls moved' alone does not earn credit: it does not tell when.
   - Wrong: The clerk says 40 stalls. (error x, a detail from the other source)
+  - Wrong: Thirty-eight stalls moved. (error x, a true detail that does not support the claim)
 - **E5** asks: Name one fact where Source A and Source B agree.
   - Answer: Both say the market moved to the pier in May 1924.
   - Wrong: Both say 40 stalls. (error x, a difference named as agreement)

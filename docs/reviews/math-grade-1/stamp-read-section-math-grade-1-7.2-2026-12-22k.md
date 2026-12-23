@@ -1,0 +1,12 @@
+STATUS: PASS
+
+Node: math-grade-1 section 7.2.
+
+Checked: corner-check-cards printed fresh, 8 shapes drawn, marks match day 134 and leave the shared shape line true (single outlines, one change each). The exit's five-figure family is not shown in practice. Day 133's tilt and turn match its item keys.
+
+SOFT: none for the section; one At home note is in days-math-grade-1-133-150.md.
+
+RIPPLE: none
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:math-grade-1:7.2": {"courses/math-grade-1/u07-2/corner-check-cards.md": "9e72091f85866d19", "courses/math-grade-1/u07-2/corner-guide.md": "6c3fb11580503ea3", "courses/math-grade-1/u07-2/exit-132.md": "4d8e31361024aa75", "courses/math-grade-1/u07-2/exit-133.md": "a9cee07efa954339", "courses/math-grade-1/u07-2/exit-134.md": "11e21217a5d55048", "courses/math-grade-1/u07-2/exit-135.md": "9dc3367cdaf2f1e3", "courses/math-grade-1/u07-2/exit-136.md": "3e795d7001530bae", "courses/math-grade-1/u07-2/exit-box-132.md": "9ed514132bf1b41e", "courses/math-grade-1/u07-2/exit-box-133.md": "53cf90779754d044", "courses/math-grade-1/u07-2/exit-box-135.md": "e14a7f2981212347", "courses/math-grade-1/u07-2/exit-box-136.md": "7300a6f72e1b2ce6", "courses/math-grade-1/u07-2/exit-stock-135.md": "4211dd7500d27d86", "courses/math-grade-1/u07-2/first-whole-practice.md": "9fe0cca30a818c2d", "courses/math-grade-1/u07-2/flat-construction-mat.md": "307b017392a3d2cc", "courses/math-grade-1/u07-2/flat-piece-labels.md": "200b6e222c6b61e7", "courses/math-grade-1/u07-2/key-assessments.md": "1eea4e897d6a5b23", "courses/math-grade-1/u07-2/key-exits.md": "8b7dd9af3a71b2d8", "courses/math-grade-1/u07-2/key-practice.md": "491bc08375fb005c", "courses/math-grade-1/u07-2/motif-practice-cards.md": "5b7322497cc525ee", "courses/math-grade-1/u07-2/opener.md": "59549fc52be959c9", "courses/math-grade-1/u07-2/partial-outline-practice.md": "e82517631e423a3f", "courses/math-grade-1/u07-2/r1-attribute-record.md": "70bf3c26b20f5a49", "courses/math-grade-1/u07-2/r1-strips.md": "a798b4a4b2d3c8a6", "courses/math-grade-1/u07-2/r2-flat-record.md": "7b6f32f770c24d11", "courses/math-grade-1/u07-2/r2-flat-stock.md": "0329ea66a337dd79", "courses/math-grade-1/u07-2/r2-solid-record.md": "543c40962da03d5e", "courses/math-grade-1/u07-2/triangle-detective-cards.md": "bf26c691fba2922d", "courses/math-grade-1/u07-2/triangle-practice-strips.md": "8f83c77a2fe6e026", "docs/courses/math-grade-1/u07-2.md": "e177be146bba7620"}} -->

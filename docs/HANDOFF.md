@@ -16,24 +16,55 @@ Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it hol
 
 | Job | Model |
 |---|---|
-| Writing days, first fixes, answer key repairs | Sonnet 5.6, once it passes the test in step 3 |
+| Writing days | Opus 5.6, for now (the test in step 3) |
+| Fixes from a reader's exact list, table and data edits | Sonnet 5.6 |
 | Cold final reads, unit plans, sensitive history, hard calls | Opus 5.6 |
 | Copying, filing, simple checks | Haiku 5.5, or a script |
 | A second opinion on a big design choice | Fable 5.2, sparingly |
 
 The final reader is never the writer.
 
-The work is split into nine sessions; who owns what, and the rules they share, are in
+**Restart here (written 2026-12-22, about 17:45 MST).** Usage may run out around midnight, and Lemay resets it in the
+morning. Every stream was asked to push its work and put a "Restart here" block at the top of its own state file,
+`S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`. In the morning: read those blocks, run `git status` in each
+worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
+train (landing); (2) ELA keys for grades 3 to 5 (kindergarten to grade 2 pass); (3) the other keys;
+(4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
+At about 21:55 every written unit of ELA K to 5, math K, 1 and 3, science K to 6 and social studies K to 5 passed its key read,
+course checks included, and so did ELA grade 6 unit 1, math grade 4 units 1 to 8 and World Geography I units 1 to 9. Open: ELA
+grade 6 unit 2 (days 41 to 43 need page reads first); math grade 2 unit 1 (held); science 7 unit 6; World Geography unit 10; and
+ELA grade 11, US history I, World history I and Algebra II, which wait for days that are not written.
+**Landing, as of 21:55:** PR 1892 (`lead/morning-4`) is open with auto-merge on. Next: `lead/next-1` (ELA 4 and 5, science
+course checks, science 7 unit 5), its checks running. Then math K, 1 and 4 (`lead/push-math`, ready note to come), World
+Geography I, and `lead/side-reads-13` (ELA 6 and 11; this branch), which first needs `lead/push-ela-grade-5` merged in and two gates.
+**Morning order:** (1) look at PR 1892 and main's gate; (2) read "Restart here" at the top of each
+`S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`; (3) `git status` in each worktree and reread anything half-written;
+(4) open `lead/next-1`; (5) start the streams again. ELA starts with L244: about 105 of 160 grade 4 days ask for over 15 minutes
+of marking after class; pilot on days 81 to 86 and 160, then the whole grade, and a rule line for AGENTS.md.
+**Dashboard:** 19.8% of all pieces done before the push, 22.9% after PR 1891 (`dashtally.py` in the same folder counts it).
+
+The work is split into ten sessions; who owns what, and the rules they share, are in
 [pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
 
 1. Check that PR 1882 and PR 1881 (health) merged; both had their gate findings fixed on 2026-12-22 about 12:10.
 2. Finish what is half done (the list in the next section).
 3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
    wrote either. Compare the faults found and the total tokens, fixes included.
+   First result, 2026-12-22: Opus writes, Sonnet fixes. The later count is closer than the first comparison: about 1.2 hard
+   faults a day in Sonnet's one section, about 0.9 in Opus's ten batches. One section is too few to settle it, so
+   Sonnet writes one more, with the ten added checks in its brief. Count: `S:/CurioClass/_scratch/push-2026-12-22/SONNET-VERDICT.md`.
 4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
    keep up with. If not, Opus writes and Sonnet does the fixes.
 
-Nothing in tools is built, removed or reshaped until Lemay approves a design.
+**A unit's key pass does not cover course check days** (found 2026-12-22, later.csv L238): `keyread.py count` lists their
+unread questions, about 1,250 of 1,720. Read them with `keyread.py pack <course> C` before calling a course done.
+
+**Answer keys come before new units** (Lemay, 2026-12-22). On 2026-12-22 only 74 of 225 written units had a current key pass
+(65 failed, 43 incomplete, 35 never read, 8 changed). Each stream finishes the units it has started, then clears its keys;
+the arts unit plans go on. The live count: `python -X utf8 scripts/keyread.py count`.
+
+Nothing in tools is built, removed or reshaped until every unit plan is written and Lemay approves a design
+(Lemay, 2026-12-22).
 
 ## Started early, 2026-12-22 morning (read before starting the push)
 

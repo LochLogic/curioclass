@@ -164,6 +164,24 @@ The year deliberately includes testable questions about data (unit 3), revised m
 
 Literacy is carried within existing time: unit 1 RST.6-8.3, RST.6-8.7 and WHST.6-8.1; unit 2 RST.6-8.7, RST.6-8.4 and WHST.6-8.2; unit 3 RST.6-8.3, RST.6-8.9 and WHST.6-8.1; unit 4 RST.6-8.7, RST.6-8.9 and WHST.6-8.8; unit 5 RST.6-8.1, RST.6-8.2, WHST.6-8.8 and WHST.6-8.2; unit 6 WHST.6-8.1, RST.6-8.7 and WHST.6-8.9. None becomes an additional owned progression row or day.
 
+## Practice and crosscutting concept coverage
+
+Each cell lists the course days on which students do the practice or reason with the concept, read from the unit plans and days.csv as written; a label in passing does not count, and "none" means no day in that row is written to use it. Respond days count only where the plan says what students do. The course-level check and response days have their own row.
+
+Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Using Models; I, Planning and Carrying Out Investigations; D, Analyzing and Interpreting Data; Mth, Using Mathematics and Computational Thinking; E, Constructing Explanations and Designing Solutions; A, Engaging in Argument from Evidence; O, Obtaining, Evaluating, and Communicating Information. Crosscutting concepts: Pat, Patterns; CE, Cause and Effect; Sc, Scale, Proportion, and Quantity; Sys, Systems and System Models; EM, Energy and Matter; SF, Structure and Function; SC, Stability and Change.
+
+| Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Contact forces (days 1 to 26) | 4, 19 | 1, 3, 5, 11, 16, 17 | 5, 6, 8, 9, 17, 19, 20, 22, 25 | 7, 10, 12 to 14, 17, 20 to 22, 25 | 13, 14, 23 | 12, 14, 16, 18, 21 to 25 | 21, 23, 25 | 11 | 20 | 11 | 12 to 14, 17, 20, 25 | 3, 5, 10, 15, 16, 25 | 14, 15 | 21, 22, 24 | 9, 16, 17, 25 |
+| 2. Sound waves (days 27 to 46) | 28 | 27, 35, 36, 38 to 40, 42, 45 | 29, 30, 37, 41, 44 | 30 to 34, 37, 44, 45 | 33 to 35, 44, 45 | 35, 36 | 45 | 42, 43, 45 | 30 to 36, 40, 44, 45 | 42, 43, 45 | none | 42 | 39, 41, 43 to 45 | 42 | none |
+| 3. Forces at a distance (days 47 to 74) | 50, 63, 64, 69, 73 | 47, 53, 56 to 59, 65, 71 to 74 | 49, 51, 53 to 55, 60 to 62, 64 to 68, 70 | 52, 56, 60, 68 to 71, 73 | 68 | 58, 59 | 53, 57 to 59, 62, 63, 66, 72, 73 | none | 56, 69, 73 | 50 to 56, 62 to 64, 67 to 70, 73 | none | 57, 60, 71, 73 | 52, 57 to 63, 65 to 67, 71 to 73 | none | none |
+| 4. Earth in space (days 77 to 104) | 80, 81 | 77, 81 to 83, 88 to 91, 94 to 97, 99, 101 to 103 | 85 | 79, 84, 86, 92, 93, 98, 99, 103 | 98 | 86, 87, 95, 96 | 98, 100, 103 | 98 | 79, 80, 82, 84, 87 to 90, 97 | 103 | 96, 98, 99, 102, 103 | 77, 99 to 103 | 97, 103 | 92 to 95, 97, 103 | none |
+| 5. Genetics (days 105 to 131) | 107, 122 | 105, 110, 112 to 117, 119 to 121, 125, 126, 129, 130 | 122 | 108, 109, 111, 118, 123, 128, 130 | 117, 118, 120, 121 | 109, 116, 124, 126 to 130 | 128 | 118 to 120, 129, 130 | 111, 115, 117 | 109, 110, 114, 115, 117, 121, 126 to 130 | 115 | 112, 113, 115, 121 | 114 | 107, 112 to 116, 121, 123, 129, 130 | none |
+| 6. Natural selection and common ancestry (days 132 to 158) | 135 | 132, 146 to 149, 154 | 145 | 134, 138, 139, 141 to 145, 149, 150, 153, 156, 157 | 146, 148 to 150, 157 | 132, 139 to 144, 147, 150 to 154, 157 | 136, 137, 154, 155, 157 | none | 138 to 140, 142, 143, 147, 149, 155 to 157 | 136, 137, 145 to 147, 150, 151, 157 | 134, 152, 154 | 147 | none | 136, 140, 141 | 145, 147, 153, 154 |
+| Course checks and responses (days 75, 76, 159, 160) | none | 159 | 75 | 75 | 75 | none | 159 | 159 | 75, 159 | none | 75 | 159 | 75 | 159 | 75 |
+
+Gaps: every one of the eight practices and seven crosscutting concepts has at least one day in a unit.
+
 ## Band-completion reservations
 
 This matrix checks the [middle-school practice elements](https://www.nextgenscience.org/sites/default/files/MS%20Practices%20Combined.pdf) and [crosscutting progression](https://www.nextgenscience.org/sites/ngss/files/Appendix%20G%20-%20Crosscutting%20Concepts%20FINAL.edited.pdf), read 2026-11-15, against earlier day records and this course. F and G labels below are local bullet indices, not the occurrence suffixes in the performance-expectation table. The short labels identify the obligations; the evidence column is the original Curio Class task reservation. An earlier location identifies a teaching opportunity, not a claim that unwritten lessons have demonstrated it. All 51 practice and 25 crosscutting reservations have a grade 8 location; an earlier reservation is never substituted for missing grade 8 development.

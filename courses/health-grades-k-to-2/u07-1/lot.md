@@ -5,7 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft 1
 credit: ours
-teacher_note: Keep covered until E5a. A child is deciding whether to get their ball from a busy parking lot.
+teacher_note: Keep covered until E5a. A child wants to get their ball back from a busy parking lot.
 ---
 
 # Day 38

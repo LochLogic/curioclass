@@ -21,7 +21,7 @@ Invented for practice.
 
 
 
-Use Ticket 129. Show the red cart’s actual load using the two readings you need.
+Use Ticket 129. Show the red cart’s actual load using the two readings you need. Include the unit.
 
 
 

@@ -23,7 +23,13 @@ Name two source kinds for deciding whether bicycle trade helps everyone.
 
 _________________________________________________________________
 
-Choose two of D, E and F that pass both tests. Test 1: they show different groups' views. Test 2: each gives its maker, kind and date. Write each letter with its group.
+Choose two of D, E and F that pass both tests. Test 1: they show different groups' views. Test 2: each gives its maker, kind and date. Write each letter with the group that made it.
+
+_________________________________________________________________
+
+**Q3.**
+
+Classify C's statements as checkable claim or opinion.
 
 _________________________________________________________________
 
@@ -43,11 +49,7 @@ Explain how F's purpose limits its evidence.
 
 _________________________________________________________________
 
-**Q3.**
-
-Classify C's statements as checkable claim or opinion.
-
-_________________________________________________________________
+**Q3, continued.**
 
 Check C's location claim against A and B.
 

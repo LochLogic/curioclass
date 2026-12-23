@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 8.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Read every cue and label aloud. Use this as the only paper half slip. Keep the key in the teacher folder. Point to the row starts and count box. Say: Each start is an empty row. Put every vane in just one row. The count box shows where your row count ends.
+teacher_note: Read every cue and label aloud. Use this as the only paper half slip. Keep the key in the teacher folder. Point to the row starts and count box. Say: Each start is an empty row. Put every vane in just one row. Put the total number of vanes in the box.
 ---
 
 # Exit ticket
@@ -44,5 +44,5 @@ body.student {font-size:18pt;line-height:1.18}
 <path d="M31,96 l11,4 l-13,11 z" fill="none" stroke="#111" stroke-width="1.5"/>
 <path d="M133,91 l11,4 l-13,11 z" fill="none" stroke="#111" stroke-width="1.5"/>
 <path d="M82,106 l11,4 l-13,11 z" fill="none" stroke="#111" stroke-width="1.5"/>
-</svg><p>Show how you counted your rows.</p><div class="box">Count</div>
+</svg><p>Show how you counted all the vanes, one row at a time.</p><div class="box">Count</div>
 </div>

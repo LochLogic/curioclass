@@ -22,7 +22,7 @@ Use as a read-aloud guide. Draw the pictures described below on separate cards i
 **Everyone shows.** Say the plan and act it out. Point to what goes in each bowl and mime setting each down. Hold the finish. Then point to a pair and signal left or right.
 
 **Picture 45a.** One card: two empty bowls drawn side by side, one under a small sun and one under a shadow, with a drawn heap of wood chips beside them. No clocks, no second material.
-**Spoken 45a.** "Invented for practice. Pip has two bowls of wood chips. Pip will put one in the sun and one in the shade to find out what the sun does. Say what Pip keeps the same."
+**Spoken 45a.** "Invented for practice. Pip has two empty bowls and a heap of wood chips. Pip will put one bowl in the sun and one in the shade to find out what the sun does. Say two things Pip keeps the same: one about what is in the bowls, and one about when they go out."
 **Picture 45b.** The left card: one bowl of sand in the sun and one in the shade, put out together, the same small clock beside each. The right card: a sunny bowl of sand with a clock showing a morning hour, beside a shady bowl with a clock showing a later hour.
 **Spoken 45b.** "Invented for practice. The left card shows one bowl of sand in the sun and one in the shade, put out at the same moment. The right card shows a sunny bowl put out in the morning beside a shady bowl put out later. Touch the pair that is fair."
 
