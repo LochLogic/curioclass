@@ -1,7 +1,7 @@
 STATUS: PASS
 Line: section library-and-research-skills-grade-2 4.1
 
-Third look, at the text on disk after the second fixes. No fault stands, FIRM or SOFT. The four section edits from the second read are in place. Line 60 now allows the teammate round that day 22 runs. Line 11 says what the teacher does with a personal question at the station. The day 23 Warm-up hands out the reply sheet (line 136). Letters H to L point to the unit register (line 81). Every day adds to 25 in at most six parts.
+Fourth look, at the text on disk after another reader's points went in. No fault stands, FIRM or SOFT. The part minutes did not change, and every day adds to 25. On day 22 the nine waiting trios now sketch a reply they could use, and pencils go down for the last exchange, so everyone can watch the one that E22 asks about (line 123). A trio may repeat a question that day. This does not clash with error F, which is scored only at the day 25 station and on day 26. Item 5's wider key matches the unit (line 54). The new day 26 prompt for D asks for a step, and its key fits (line 200). On day 24 the exit can finish any pair the nine minutes missed (line 160).
 
 ## Exits
 
@@ -14,9 +14,9 @@ Third look, at the text on disk after the second fixes. No fault stands, FIRM or
 | 2 and E24 | Line 140 | No. Listeners sketch before talk | As E23, for the other pair's leaf. Sound |
 | 3 look back | Line 140 | No. The speaker marks the step first | A step that went well, a step to change. Sound |
 | 4 | Line 140, day 24 | No | Folding paper into packets, or a dot on pea packets. Sound |
-| 5 | Lines 102, 121, 123 | No. Waiting trios are out of hearing | Two planned questions and a follow-up on a reply. Sound |
+| 5 | Lines 102, 121, 123 | No. Waiting trios are out of hearing | Two planned questions and a follow-up on a reply. "Can you tell us more about the sticks?" counts. Sound |
 | 6 | Line 124 | No. Each child names a different member | A member and a true act. Sound |
-| Day 26, six tasks | Line 186 | No. The first response is saved before talk | A tie to the fence. *Vine Watch* by the garden club. A new question about the tie. Either event. A change to a checking step. Drew the loop or showed where the tie went. All sound |
+| Day 26, six tasks | Line 186 | No. The first response is saved before talk | A tie to the fence. *Vine Watch* by the garden club. A new question about the tie. Either event. A step to do better at the next check. Drew the loop or showed where the tie went. All sound |
 
 ## Minutes
 
@@ -44,13 +44,13 @@ Checked: the whole section plan and unit plan on disk, the list of changes, and 
 
 - Picture leaves, book versions, role strips, folds, checklist and the retry page are not made.
 - Day 21 leans on the flower show report and schedule, and day 23 on the box mat and credit line. Those units are planned, not taught.
-- With a real visitor the leaf may need redrawing between days 22 and 23.
-- Day 22 has no part to drop if class runs late. Day 21's Partners holds 2 minutes, half a minute under a tenth of the day.
+- With a real visitor a spare leaf may be needed between days 22 and 23. Line 229 now lists one care leaf and one bee leaf to make, with keys.
+- Only day 21 names a part to drop if class runs late, and that part, Partners, holds 2 minutes, half a minute under a tenth of the day. Days 22, 23 and 26 say none and give the reason. Days 24 and 25 are assessment.
 - On day 26 up to six prompts are read by group in one minute. It fits only if each is read once.
 - Children do not plan a question of their own before day 21's exit. They finish two question frames.
 
 ## Fixes
 
-None open. Every row from the first and second reads is on disk.
+None open.
 
-<!-- read-hashes {"section:library-and-research-skills-grade-2:4.1": {"docs/courses/library-and-research-skills-grade-2/u04-1.md": "560cce85c8eeecf1"}} -->
+<!-- read-hashes {"section:library-and-research-skills-grade-2:4.1": {"docs/courses/library-and-research-skills-grade-2/u04-1.md": "c8025600e8039407"}} -->
