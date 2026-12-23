@@ -249,14 +249,14 @@ Rectangles in Smaller Units,93,93,student folder,student,,no
 "Exit slip, day 81",81,81,student folder,student,Handed back on day 82.,no
 "Exit slip, day 82",82,82,student folder,student,Handed back on day 83.,no
 "Exit slip, day 83",83,83,student folder,student,Handed back on day 84.,no
-"Exit sheet, day 84, with the saved problem",84,84 93,teacher folder,student,"Saved problem on the front, exit on the back. Handed back on day 85.",yes 93
+"Exit sheet, day 84, with the saved problem",84,84 93,teacher folder,student,"Two sheets, one side each: the saved problem, then the exit. Both are handed back on day 85. The saved problem is collected again for day 93, and the exit goes into the math folder.",yes 93
 "Exit slip, day 85",85,85,student folder,student,Handed back on day 86.,no
-"Exit sheet, day 86, with the saved problem",86,86 93,teacher folder,student,"Saved problem on the front, exit on the back. Handed back on day 87.",yes 93
+"Exit sheet, day 86, with the saved problem",86,86 93,teacher folder,student,"Two sheets, one side each: the saved problem, then the exit. Both are handed back on day 87. The saved problem is collected again for day 93, and the exit goes into the math folder.",yes 93
 "Exit slip, day 87",87,87,student folder,student,Handed back on day 88.,no
-"Exit sheet, day 88, with the saved problem",88,88 93,teacher folder,student,"Saved problem on the front, exit on the back. Handed back on day 89.",yes 93
-"Exit sheet, day 89, with the saved problem",89,89 93,teacher folder,student,"Saved problem on the front, exit on the back. Handed back on day 90.",yes 93
-"Exit sheet, day 90, with the saved problem",90,90 93,teacher folder,student,"Saved problem on the front, exit on the back. Handed back on day 91.",yes 93
-"Exit sheet, day 91, with the saved problem",91,91 93,teacher folder,student,"Saved problem on the front, exit on the back. Handed back on day 92.",yes 93
+"Exit sheet, day 88, with the saved problem",88,88 93,teacher folder,student,"Two sheets, one side each: the saved problem, then the exit. Both are handed back on day 89. The saved problem is collected again for day 93, and the exit goes into the math folder.",yes 93
+"Exit sheet, day 89, with the saved problem",89,89 93,teacher folder,student,"Two sheets, one side each: the saved problems, then the exit. Both are handed back on day 90. The saved problems are collected again for day 93, and the exit goes into the math folder.",yes 93
+"Exit sheet, day 90, with the saved problem",90,90 93,teacher folder,student,"Two sheets, one side each: the saved problem, then the exit. Both are handed back on day 91. The saved problem is collected again for day 93, and the exit goes into the math folder.",yes 93
+"Exit sheet, day 91, with the saved problem",91,91 93,teacher folder,student,"Two sheets, one side each: the saved problem, then the exit. Both are handed back on day 92. The saved problem is collected again for day 93, and the exit goes into the math folder.",yes 93
 "Exit slip, day 92",92,92,student folder,student,Handed back on day 93.,no
 "Exit slip, day 93",93,93,student folder,student,"One to a page, not cut. Handed back on day 95, inside the packet.",no
 "Exit slip, day 95",95,95,student folder,student,"15 pages, two slips to a page. Handed back on day 96.",no

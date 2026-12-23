@@ -117,13 +117,13 @@ from_day,to_day,what,where,minutes,error,note
 90,91,s06-X90,Warm-up,2,,
 91,92,s06-X91,Warm-up,2,,
 92,93,s06-X92,Warm-up,2,,
-84,85,s06-P1,Warm-up,5,,Returned with a note; the student improves it in a different color.
-86,87,s06-P2,Warm-up,5,,Returned with a note; the student improves it in a different color.
-88,89,s06-P4,Warm-up,5,,Returned with a note; the student improves it in a different color.
-89,90,s06-P3 s06-P6,Warm-up,5,,Returned with a note; the student improves it in a different color.
-90,91,s06-P5,Warm-up,5,,Returned with a note; the student improves it in a different color.
-91,92,s06-P7,Warm-up,5,,Returned with a note; the student improves it in a different color.
-92,93,s06-P1 s06-P2 s06-P3 s06-P4 s06-P5 s06-P6 s06-P7,On your own,10,,The record is put in order in a folder and collected; it is scored that night.
+84,85,s06-P1,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+86,87,s06-P2,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+88,89,s06-P4,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+89,90,s06-P3 s06-P6,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+90,91,s06-P5,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+91,92,s06-P7,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+92,93,s06-P1 s06-P2 s06-P3 s06-P4 s06-P5 s06-P6 s06-P7,On your own,10,,"The record is put in order in a folder and collected. Most of it is scored in class, and the rest after class."
 93,95,s06-X93,Groups,2,,Returned inside the day 94 packet.
 94,95,s06-E1a s06-E1b s06-E2a s06-E2b s06-E2c s06-E2d s06-E3a s06-E3b s06-E3c,On your own,9,,"Short answers are marked first. One circled sentence, tape or reason is rewritten."
 77,78,s06-X77,Warm-up,0,I,Inside the shared four-minute repair.

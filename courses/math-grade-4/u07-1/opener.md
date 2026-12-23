@@ -36,7 +36,7 @@ Copy Growing Rows and the exit slip for day 96. Cut the slips. Lay out the day 9
 
 ## Marking
 
-About 15 minutes a day for 30 exits. Day 97 is about 10 minutes. Day 100 is about 20 minutes, with the facts sample.
+About 15 minutes a day for 30 exits. Day 97 is about 10 minutes. Day 100 is about 15 minutes. Half of the facts samples are read during the exit, and the rest after class.
 
 ## Exits
 
