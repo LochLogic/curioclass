@@ -7,7 +7,7 @@ credit: ours
 ---
 # Old routes across sand and sea
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student hr { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }</style>
 
 Your sheet for day 118. Use it beside Map 2.
 
@@ -37,3 +37,7 @@ Mark one place that looks hard to cross. Mark one place where people may have fo
 *Map 3. A closer look at East Africa. The dotted lines show the Great Rift Valley. Gray lines are borders today. A simplified sketch by Curio Class, after Natural Earth coastlines.*
 
 Three countries touch Lake Victoria. Which ones?
+
+---
+
+---

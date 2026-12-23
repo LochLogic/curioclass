@@ -9,7 +9,7 @@ credit: ours
 
 These four days open unit 9. Students find Africa’s regions and features, read degrees and symbols, learn why some maps shrink Africa, and make a keyed map and a graph.
 
-**Before day 118.** Hand back the day 117 work in the Warm-up. Make the section 9.1 pack for each student. It holds five sheets, printed on both sides and stapled: Africa, near and far; Old routes across sand and sea; Reading a political map; Two flat maps of one round Earth; and Rain and markets in a made-up basin. Post the question board.
+**Before day 118.** List the students who still need help with maps after day 117. Make the section 9.1 pack for each student. It holds five sheets, printed on both sides and stapled: Africa, near and far; Old routes across sand and sea; Reading a political map; Two flat maps of one round Earth; and Rain and markets in a made-up basin. Post the question board.
 
 **Before days 119 to 121.** Print the exit sheet for each day and keep it out of sight. Mark yesterday’s exit tickets and list the small group.
 

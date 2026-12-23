@@ -7,7 +7,7 @@ credit: ours
 ---
 # Two flat maps of one round Earth
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student hr { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }</style>
 
 Your sheet for day 120.
 
@@ -19,9 +19,15 @@ Your sheet for day 120.
 
 *A simplified sketch by Curio Class, after Natural Earth coastlines.*
 
-Each red patch covers the same area on the globe. A **projection** is a way to show a round Earth on a flat map. On the globe, Africa is about 14 times as large as Greenland.
+Each dark patch covers the same area on the globe. A **projection** is a way to show a round Earth on a flat map. On the globe, Africa is about 14 times as large as Greenland.
 
 What does each map keep true? What does it change?
+
+---
+
+---
+
+---
 
 
 <div style="page-break-before:always"></div>
@@ -39,6 +45,15 @@ What does each map keep true? What does it change?
 
 *Made up for practice by Curio Class.*
 
-1. Mark each kind of trail on the map with its own symbol. Make a key.
-2. Draw a bar for each trail on a grid. Start at zero. Use equal steps. Label both axes.
-3. Check each mark against the table.
+**The map.** Mark each kind of trail on the map with its own symbol. Make a key.
+
+| Symbol | What it means |
+|---|---|
+| | |
+| | |
+
+**The graph.** Draw a bar for each trail on this grid. Start at zero. Use equal steps. Label both axes.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="222" viewBox="0 0 520 222" style="max-width:100%;height:auto" role="img"><path d="M80 188H480" stroke="#152534" stroke-width="2"/><path d="M80 170H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 152H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 134H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 116H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 98H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 80H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 62H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 44H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 26H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 8H480" stroke="#7a8a96" stroke-width="0.8"/><path d="M80 6V188" stroke="#152534" stroke-width="2"/></svg>
+
+**The check.** Check each mark against the table.

@@ -17,11 +17,15 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P118-2** The caravan route looks hard in the Sahara. The land map shows a wide desert there, and the route map shows a long line across it. Accept the sea route, a mountain area or any other place that the maps support. One detail from each map is enough.
 
+**s09-P118-3** The lakes were larger, and more plants grew there. Accept that people or animals could find water and food in places that are dry now.
+
 **s09-X119** The capital is at 10° N, 2° W, north of the other city. Score two parts, the degrees and the direction. Accept the names Tam and Rill. Accept degrees written in words. Accept two sentences. (Z B M Y)
 
 **s09-P119-1** Pell is at 4° N, 8° E. Fenn is at 8° S, 4° E. Pell is the capital. (B Z M)
 
 **s09-P119-2** It is about 1,400 kilometers from Pell to Fenn. Accept any number from 1,250 to 1,550 with the unit.
+
+**s09-P119-3** Point P is south of the equator and east of the prime meridian. Accept south and east. (Z B)
 
 **s09-X120** No. The sizes and shapes are the same on both maps. Accept that both use the same projection or that both stretch the north. A bare no earns the first of two marks. (N C)
 
@@ -29,11 +33,15 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P120-2** The map shows where each trail is. Accept any true difference, such as how trails lie next to each other or which direction to walk. (D)
 
+**s09-P120-3** Lom is farther west. The W tells that it is west of the prime meridian, and Kett is east of it.
+
 **s09-X121** The Site J bar reaches 350 and has a square. The Site K bar reaches 950 and has an open circle. Accept a bar that ends within half a space of its value. Score four marks, two heights and two symbols. (D W)
 
 **s09-P121-1** There is more rain near the coast. Accept that rain goes up from Site A to Site D. Accept a true comparison of two sites with their numbers. (D)
 
 **s09-P121-2** A good road could bring sellers all year. Accept any sensible cause, such as a port, a river, more people or a choice that the town made. (W)
+
+**s09-P121-3** The canals carried river water to fields that were dry. Accept that farmers could grow more food, or that extra food fed people in the cities, when the answer tells about water for crops.
 
 ## Sheets
 

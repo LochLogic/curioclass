@@ -13,7 +13,7 @@ Your sheet for day 121.
 
 ## Side 1. The map
 
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190" style="max-width:100%;height:auto" role="img"><rect x="1" y="1" width="518" height="188" fill="#f6efdc" stroke="#172635"/><g font-family="Arial" font-size="16" fill="#182f45"><path d="M430 0C445 60 425 120 440 190H520V0Z" fill="#d8e8f0" stroke="#115f88"/><path d="M40 95 436 95" fill="none" stroke="#115f88" stroke-width="3"/><circle cx="80" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="80" y="66" text-anchor="middle">A</text><circle cx="180" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="180" y="66" text-anchor="middle">B</text><circle cx="280" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="280" y="66" text-anchor="middle">C</text><circle cx="380" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="380" y="66" text-anchor="middle">D</text><text x="20" y="170">dry inland</text><text x="320" y="170">wet coast</text><text x="455" y="100">sea</text><path d="M500 54V32" stroke="#152534" stroke-width="2"/><path d="M495 34L500 25L505 34Z"/><text x="494" y="21">N</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190" style="max-width:100%;height:auto" role="img"><rect x="1" y="1" width="518" height="188" fill="#f6efdc" stroke="#172635"/><g font-family="Arial" font-size="16" fill="#182f45"><path d="M430 0C445 60 425 120 440 190H520V0Z" fill="#d8e8f0" stroke="#115f88"/><path d="M40 95 436 95" fill="none" stroke="#115f88" stroke-width="3"/><circle cx="80" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="80" y="66" text-anchor="middle">A</text><circle cx="180" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="180" y="66" text-anchor="middle">B</text><circle cx="280" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="280" y="66" text-anchor="middle">C</text><circle cx="380" cy="95" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="380" y="66" text-anchor="middle">D</text><text x="20" y="170">inland</text><text x="320" y="170">coast</text><text x="455" y="100">sea</text><path d="M500 54V32" stroke="#152534" stroke-width="2"/><path d="M495 34L500 25L505 34Z"/><text x="494" y="21">N</text></g></svg>
 
 | Site | Rainfall in a year | Market |
 |---|---|---|
@@ -28,6 +28,8 @@ Fill each circle with a pattern for its rainfall. Put a symbol for the market be
 
 | Pattern or symbol | What it means |
 |---|---|
+| | |
+| | |
 | | |
 | | |
 | | |
