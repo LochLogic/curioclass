@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 3.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show only behind the screen to the first twelve pairs.
+teacher_note: Show only behind the screen to the first twelve pairs. For “Luz alone” point to Luz.
 ---
 # Luz
 

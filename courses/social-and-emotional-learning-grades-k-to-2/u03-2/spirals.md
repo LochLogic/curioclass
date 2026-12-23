@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 3.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Prepare six sets. Cut two large paper disks along the curves. Gently hook the outer ends together. Cut the lower feedback symbols apart and mark privately after both turns.
+teacher_note: Prepare six sets. Give each child a fresh one. Set each aside after its turn. Cut two large paper disks along the curves. Gently hook the outer ends together. Cut the lower feedback symbols apart and mark privately after both turns. Set a movable figure beside the spirals as the puppet. For “Puppet alone” point to it.
 ---
 # Paper spirals
 

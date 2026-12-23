@@ -18,7 +18,7 @@ Give three spaces and loose arrows. Keep the second sheet folded shut. Choose by
 
 **X20c** “Try your plan.” Follow each actual card, one square along the nose or one pivot in place. A working run goes right, faces down and advances down.
 
-**X20d** “Mark the first card that goes wrong.” On the unfolded copy mark slot two. Otherwise, on the child's own strip, mark the earliest difference from forward, right turn, forward, including a gap.
+**X20d** “Mark the first spot that needs a change.” On the unfolded copy mark slot two. Otherwise, on the child's own strip, mark the earliest difference from forward, right turn, forward, including a gap.
 
 **X20e** “Fix that place.” Feedback only. Restore the required card at the first difference. On the copy replace left with right.
 

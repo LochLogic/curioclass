@@ -1,7 +1,5 @@
 # Scope and sequence: English Language Development, grades K to 2
 
-> **Held on C11 (Cory 2026-11-26, Desk q-eld-scope-1).** A draft, written before the ELD C11 gate passed (docs/courses/eld/STANDARD.md section 6). It has had no expert read or fix pass; the read, fix, unit plans and days wait until C11 passes, and the read then runs on this draft.
-
 Course `english-language-development-grades-k-to-2`, a band course of three grade years, 480 days (160 a year), written
 2026-11-26 from the frame (docs/courses/english-language-development-grades-k-to-2/frame.md) under Cory's call "do the
 rest of the scopes and sequences". The days live in data/plans/english-language-development-grades-k-to-2/days.csv; this
@@ -204,7 +202,8 @@ they share weeks with other after-core checks (frame For the lead, item 5).
   drop the second rebuild; end-of-unit checks spread the 30 talk tasks over the two days before, the two Check days and
   the first ten minutes of the Respond day (where the talk task tells about the check's new text, each day's group
   before the check first takes the heard part and its interpretive item with the teacher); course-level checks spread theirs over the two
-  Check days and the first ten minutes of the Respond day.
+  Check days and the first ten minutes of the Respond day. In a year that is both short and on this period, a fold-in
+  round that lands on a day of end-of-unit talk tasks waits until the last talk task of that day is heard.
 - **Leave-out bridge rule:** where a fold-in day is dropped, the next day opens with its cards (the partner round or
   the sentence cards), so a later day that uses those cards still has them.
 - **Newcomer strand:** an added 20-day period a year with the ELD teacher, outside the 160 days (frame For the lead,

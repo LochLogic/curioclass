@@ -1,5 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 private record,1,1 2 3 4 5 6 7 8 9 10 11 12 13,closed folder,room,"record.md, keep observations private.",no
+flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13 113 114 115 116 117 118 119 120 121 122 123 124 125 148 149 150,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
 bubble picture,1,1 2 3,picture folder,room,"bubble.md, cover before each exit.",no
 jump card,2,2 3 7 8,picture folder,room,"jump.md, one cue at a time.",no
 station pictures,3,3,picture folder,room,"stations.md, cut apart.",no
@@ -25,6 +26,7 @@ equipment pictures,24,24 25 34,practice sleeve,room,equipment.md. Cut apart and 
 cone pairs,25,25 27 30,outside paths,group,One gate per lane or two floor seams. Days 27 and 30 on short path.,no
 scarves,26,26 27,dry basket,pair,Light cloth or paper scarves.,no
 catch card,26,26 27 28 29 34,practice sleeve,room,catch.md. Show for practice only.,no
+light balls,26,26 120 148 149 150,separate basket,student,Light latex-free soft balls for five active children. No balloons.,no
 rebound ball,26,26 27 28 29 30 31,dry indoor lane,room,Reserve through day 31. Test before use. Keep in reserve during nonbounce sessions.,no
 bottle pins,28,28 30 31,off walking routes,group,One clean uncapped plastic bottle per lane or upright paper target. Day 31 on short path.,no
 feedback slips,30,30 31 34,private folder,student,slips.md. Draw and read a cue on day 30. Retry on day 31. Use a fresh slip on day 34.,no
@@ -103,6 +105,36 @@ landing card,94,94 95 97,picture folder,pair,landing.md. Model on a spot.,no
 turn ropes,96,96 97 98,rope rack,room,Five fitted skipping ropes only with clearance and permission.,no
 turn pictures,96,96,picture folder,room,turn.md. Discuss the two mistakes separately.,no
 support trace,97,97,drawing tray,student,trace.md or scrap paper and pencil. Give feedback on the next link.,no
+send record,102,102 103 104 105 106 107 108 109 110 111 112 123 124,private folder,group,record.md per five. Carry day 109 cheer and restart ratings once. Include scrap for private feedback.,no
+lane kit,102,102 103 104 105 106 107 108 109 110 111 112,equipment bin,pair,"Soft ball, flat tape and optional hoop. Reserve spare balls for watched sends. See lanes.md.",no
+movement cards,102,102 103 104 105 106 107 108 112 125,practice folder,pair,movement.md cut apart. Hide before exits and before 109.,no
+practice faces,103,103 104 108 109 112 125,practice folder,student,faces.md uncut. Fold the last row back until 112. On 109 use familiar faces only during the shorter opening.,no
+waiting portrait,103,103,separate envelope,room,waiting.md for E103a only.,no
+landing slip,105,105 106,private folder,student,landing.md and pencil. Return for adjustment.,no
+return portrait,108,108,separate envelope,room,return.md for E108d only.,no
+watch portraits,110,110 111,private envelope,room,first.md then second.md for item 5 only. One set is shown to one group at a time. Keep with five sheets of stiff paper folded once as shields.,no
+bounce record,113,113 114 115 116 117 118 119 120 121 122 148 149,private folder,room,record.md in six sets. Carry forward unscored.,no
+ball lanes,113,113 114 115 116 117 118 119 120 121 122 148 149 150,equipment bin,pair,"lanes.md, two bouncing balls and one light soft ball per pair. Reserve two light balls for simultaneous solos. Flat marks.",no
+bounce card,113,113 114 115 118 119 120 122 150,practice folder,room,bounce.md,no
+tap card,116,116 117 118 119 120 122 150,practice folder,room,tap.md,no
+effort pictures,115,115,practice folder,room,effort.md,no
+calm card,115,115 116 117 118 119 120 122 150,sheet pocket,student,calm.md,no
+cue pocket,115,115 116 117 118 119 120 122,private folder,student,pocket.md and pencil. Fold bottom up and secure sides. Return sketch on 116. Add practice cue on 119.,no
+mat portrait,123,123 124,teacher folder,room,One unlabeled face drawn as directed. Use only at the partner spot in both sittings.,no
+circuit record,126,126 127 128 129 130 131 132 133 134 135 148 149,private binder,room,"record.md per five, pencil and clock. Keep baseline and conduct entries separate.",no
+circuit spots,126,126 127 128 129 130 131 132 133 134 135 148 149 150,floor kit,room,"lanes.md, personal marks, cones, seams, paper and tape. Water available.",no
+station balls,127,127 128 129 131 132 133 134 135 148 149 150,side bins,room,"Soft rolling balls, soft backstop and spares for five turns. Paper goal for kicking. Separate starts for assessment.",no
+short paddle set,128,128 129 131 132 133 134 135 148 149 150,parked tray,room,Light short paddles and low stable tees. Check grip before use.,no
+pulse card,126,126 127 128 129 130 131 132 135,practice envelope,room,pulse.md. Use the jump picture on 126 for recall only.,no
+private faces,126,126 127 128 129 130 131 132 135,folded folder,student,Reuse courses/physical-education-grades-k-to-2/u06-1/effort.md. Choose privately.,no
+cue slip,126,126 127 128 130 135,private folder,student,slip.md and pencil. Fold after each practice retry. New copy for return.,no
+log picture,126,126,closed envelope,room,log.md for the exit only.,no
+foot pictures,127,127 129 131 132 135 150,practice envelope,room,Reuse courses/physical-education-grades-k-to-2/u04-1/kick.md and courses/physical-education-grades-k-to-2/u04-1/tap.md. Show only the task in use.,no
+strike pictures,128,128 129 131 132 135 150,practice envelope,room,Recall courses/physical-education-grades-k-to-2/u11-1/tap.md on 128. Reuse courses/physical-education-grades-k-to-2/u05-1/paddle.md.,no
+march calendar,130,130 131 132 135 150,practice envelope,room,calendar.md. Cover before exits.,no
+observation fold,131,131,child keeps,student,panels.md and pencil. On shortest path supply fresh paper on 133 instead.,no
+plain outline,134,134 135,individual folder,student,outline.md if needed for pointing. Use a clean copy for repair.,no
+circuit answer folds,134,134,private envelope,student,"answers.md, cut apart. Pencil and private identifier on backs. Both covered slips at each spot before class. Collect folded as spots clear.",no
 dance record,136,136 137 138 139 140 141 142 143 144 145 146 147 148 149,private folder,group,record.md and pencil. Six named sets and extra observation grids.,no
 dance spaces,136,136 137 138 139 140 141 142 143 144 145 146 147,teacher folder,room,spaces.md. Use clear seams for travel. Live taps or drum.,no
 ear and leader card,136,136 137 138 139 140 141 142 147,practice envelope,room,cues.md. Hide before evidence.,no
@@ -114,3 +146,19 @@ circle card,139,139 140 147,practice envelope,room,circle.md. Check teaching con
 heel card,141,141 142 147,practice envelope,room,heels.md. Check teaching context before naming.,no
 dance check card,145,145 146,closed envelope,room,check.md. At the first station task only. Read taught names aloud.,no
 private dance slip,146,146 147,folded by name,student,slip.md. Mark one priority and sketch one strength after the checks.,no
+harbor grid,148,148 149 150,teacher folder,group,"Private grid per five with date, names, access, ten calls, help, who spoke and priority. Pencil and clock. Use marks for feedback only.",no
+harbor scenes,148,148 149,teacher folder,room,Teacher draws two separate unlabeled pictures of one child each as directed. Show one at a time.,no
+games record,151,151 152 153 154 155 156 157 158 159 160,private folder,group,record.md and pencil per five. Private ratings and access dates.,no
+route marks,151,151 152 153 154 155 156 157 158 159 160,teacher kit,room,"Flat tape, chalk or existing lines. Keep water and writing tools off routes.",no
+place map,151,151 152 153 155 157 160,teacher kit,room,map.md or globe. Put away before evidence.,no
+turn sign,151,151 152 155 157 158 159 160,teacher kit,room,caller.md cut and mounted back to back outside the lane. Live signal only.,no
+lane card,151,151 152 155 157 160,teacher kit,room,lane.md with travel cues. Hide for checks.,no
+ring card,153,153 155 157 160,teacher kit,room,ring.md for demonstration only.,no
+chaser picture,153,153,teacher kit,room,chaser.md held separately for the exit.,no
+choice card,154,154 156 157 160,teacher kit,room,choice.md. Offer two spots.,no
+calm-down card,154,154 155 156 157 160,teacher kit,room,calm.md. Offer privately.,no
+goal steps card,156,156 157 160,teacher kit,room,goal.md. Cover the second rung until the preview.,no
+star and wish card,157,157 158 159 160,private folder,student,"reflection.md and pencil. Written cue after 157, return and revise on 158, score once after 159. Save for 173 and 235.",yes 159
+game invitation,157,157,private folder,student,book.md optional adult page. No student response.,no
+movement slip,159,159 160,private folder,student,slip.md with pencil. Add private picture feedback on reverse after all responses.,no
+year pictures,160,160,teacher kit,room,year.md. Cover before fresh retries.,no

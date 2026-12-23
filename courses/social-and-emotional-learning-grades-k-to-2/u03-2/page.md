@@ -11,7 +11,7 @@ teacher_note: Day 29 student page. Read the teacher copy. Cover later rows and u
 <div style="line-height:1.15">
 <!-- item: s03-E2 -->
 <div style="break-inside:avoid;padding-top:.3em">
-Inez puts red pencils with red, and blue with blue. Mark the part that shows the skill.
+Look at the picture of Inez. Mark the part that shows the skill.
 <strong style="display:block">2. What is Inez good at?</strong>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 82" width="432" height="82" style="display:block;width:100%;max-width:6.3in;height:auto;margin:auto"><g stroke="#172c43" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="212" height="78" rx="2" fill="white"/><text x="8" y="31" font-family="Arial" font-size="21" stroke="none" fill="#172c43">2</text><g transform="translate(42 0) scale(1)"><path d="M9 66V52Q23 39 37 52V66Z" fill="#174aae"/><circle cx="23" cy="29" r="17" fill="#ffe2c6"/><path d="M6 29Q5 5 26 10Q42 12 40 26L21 18L6 29Z" fill="#172c43"/><path d="M17 29v2M29 29v2M19 36q4 3 8 0" fill="none"/></g><g transform="translate(116 6) scale(1)"><g transform="translate(0 10) scale(1)"><path d="M0 0H30L36 4L30 8H0Z" fill="#cd2424"/></g><g transform="translate(0 23) scale(1)"><path d="M0 0H30L36 4L30 8H0Z" fill="#cd2424"/></g><g transform="translate(0 36) scale(1)"><path d="M0 0H30L36 4L30 8H0Z" fill="#cd2424"/></g><g transform="translate(50 10) scale(1)"><path d="M0 0H30L36 4L30 8H0Z" fill="#174aae"/></g><g transform="translate(50 23) scale(1)"><path d="M0 0H30L36 4L30 8H0Z" fill="#174aae"/></g><g transform="translate(50 36) scale(1)"><path d="M0 0H30L36 4L30 8H0Z" fill="#174aae"/></g></g></g></g></svg>
 </div>
@@ -29,7 +29,7 @@ Ari pulls a book out fast and bends its cover. The class game is about to start.
 </div>
 <!-- item: s03-E4b -->
 <div style="break-inside:avoid;padding-top:.3em">
-Game start. Later play. Cross out time or sketch a cost.
+Game start. Later play. You can cross out or draw.
 <strong style="display:block">4b. Show what Ari might give up by telling.</strong>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 246 432 82" width="432" height="82" style="display:block;width:100%;max-width:6.3in;height:auto;margin:auto"><g stroke="#172c43" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"><g transform="translate(0 246) scale(1)"><rect x="2" y="2" width="212" height="78" rx="2" fill="white"/><text x="12" y="48" font-family="Arial" font-size="22" stroke="none" fill="#172c43">Start</text><g transform="translate(104 8) scale(1)"><rect x="2" y="8" width="54" height="45" rx="2" fill="white"/><circle cx="16" cy="22" r="6" fill="#f38778"/><circle cx="42" cy="38" r="6" fill="#559fea"/><path d="M29 9V53M2 30H56" fill="none"/></g></g><g transform="translate(216 246) scale(1)"><rect x="2" y="2" width="212" height="78" rx="2" fill="white"/><text x="12" y="48" font-family="Arial" font-size="22" stroke="none" fill="#172c43">Later</text><g transform="translate(104 8) scale(1)"><rect x="2" y="8" width="54" height="45" rx="2" fill="white"/><circle cx="16" cy="22" r="6" fill="#f38778"/><circle cx="42" cy="38" r="6" fill="#559fea"/><path d="M29 9V53M2 30H56" fill="none"/></g></g></g></svg>
 </div>

@@ -71,8 +71,9 @@ year's part of this file (its units and its two course-level checks) is that yea
   against the S3 behavior the unit's Ends names (recorded during practice, with no extra rotation). Growth is the
   change against the child's own baseline, never a rank. Units of 10 days or fewer end with one check day; longer
   units with two, so the teacher sees every child (six groups of five, two to three minutes a group while the others
-  work at stations). A one-day check holds one skill task watched in the rotation and a short knowledge prompt asked
-  of the same group in the same visit; where a unit names a second skill task, it is the closure watch of the unit's
+  work at stations; in unit 10, about five minutes a group while the others step on personal spots in view, because
+  each child tosses five times, shows the stepping foot and names a feeling). A one-day check holds one skill task watched in
+  the rotation and a short knowledge prompt asked of the same group in the same visit; where a unit names a second skill task, it is the closure watch of the unit's
   last Fluency day, carried as a mark, or the scope writer gives the unit a second check day from its Fluency days.
   An indicator that asks for several in-place practice tasks (S1.2.6 to S1.2.14) rests on at least two tasks of it:
   the end task and a second task recorded at the owning unit's last Fluency day as its closure watch, named on the
