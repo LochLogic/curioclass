@@ -36,6 +36,8 @@ Use L36a and b and V36a to c. Keep the photograph with its credit. Attach each c
 
 ## Day 37
 
+## Teacher: day 37 repair and practice
+
 On each day 35 and 36 sheet attach a sketch of the relevant evidence with a short picture comment. For a complete answer ask for the evidence again. Return the two sheets in order. Use the yard choices gate, bench, slide for the opening recall. Correct the direction from the earlier dots before sorting.
 
 Make these picture strips with one move per letter. A partner points to the evidence, the other shows the change, then they trade jobs.

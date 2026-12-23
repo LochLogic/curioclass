@@ -20,6 +20,8 @@ Held back. Not shown, handled or taught from before day 62. Plain black line dra
 ## Day 63: change and the class chart
 
 - **Change cards.** A young tree between two fence boards, then a thicker trunk with the boards pushed apart, and a bird-on-the-fence card. A tree trunk with smooth bark, then a woodpecker pecking a round hole in it, chips falling below. Two shed plans: one on a bare gravel patch, one beside five small trees cut down.
+## Teacher: making the class chart
+
 - **Class year weather chart.** Copy up to ten windy squares from a month unused for counting in unit 2, two months of rainy squares with different totals, and three day pairs with one cooler afternoon and at least one warmer afternoon. Use actual dates and matching picture scales. Include loose arrows for comparing each pair. Label totals above ten. Write the key before class. If necessary use a local observer's actual dated record and say whose chart the copy shows. If no suitable record exists, leave unsupported observations open. Never substitute invented observations.
 
 ## Day 64 return and sort
