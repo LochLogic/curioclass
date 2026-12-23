@@ -30,7 +30,7 @@ Your sheet for day 33.
 
 **The builder of Sankoré.** Sankoré was a mosque where scholars taught. Al-Sa'di says that people told him a rich woman paid to build it, because she wished to do good. He gives no name, and he did not know the date.
 
-**A teacher who lent his books.** Ahmad Baba, a scholar of Timbuktu, wrote about his teacher, Muhammad Baghayogho, who lived in the 1500s. Baghayogho bought books and paid to have others copied. He lent his rarest books, even to students he did not know. He never asked for them back. In 2003 his family opened a library in Timbuktu.
+**A teacher who lent his books.** Ahmad Baba, a scholar of Timbuktu, wrote about his teacher, Muhammad Baghayogho, who lived in the 1500s. Baghayogho bought books and had others copied. He lent his rarest books, even to students he did not know. He never asked for them back. In 2003 his family opened a library in Timbuktu.
 
 *Summaries by Curio Class from al-Sa'di, Tarikh al-Sudan, in the French translation of 1900, the Tombouctou Manuscripts Project, University of Cape Town, and Mukhtar bin Yahya al-Wangari, a member of Baghayogho's family.*
 
