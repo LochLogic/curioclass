@@ -15,7 +15,7 @@ Prepare answers alone. For spoken parts take turns in pairs. Write the speakerâ€
 
 **Write (s02-X48).** Invented for practice. Card: "Three frogs heard a crack. One spoke. The other two moved." Ask: Revise "The other two moved" so a reader sees how they moved. Use more or most.
 
-**Say (s02-X48b).** Same card. Ask: Say one line the frog who spoke might say, and who said it. Then say where its comma and quotation marks go.
+**Say (s02-X48b).** Same card. Ask: Say where the comma and quotation marks go in this line: Hide here said the first frog.
 
 ## Day 49
 

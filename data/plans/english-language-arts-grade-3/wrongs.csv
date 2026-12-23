@@ -319,7 +319,8 @@ s02-A46v2,All three paragraphs are in time order.,,,Z,a connection named without
 s02-A47v2,Still water in a pond.,,,D,a meaning that ignores the sentence clue
 s02-A48,Relevant means a color.,,,D,a meaning that ignores the clue
 s02-A49,The habitat is its skin color.,,,D,a word used against its meaning
-s02-A50,It chases prey for miles.,,,A,a claim the panel does not make
+s02-A50,What do frogs do?,,,W,a question about all frogs that the panel cannot answer
+s02-A50b,It chases prey for miles.,,,A,a claim the panel does not make
 s02-A51,Dry-season facts mixed through the feeding sentences.,,,AA,related facts left ungrouped
 s02-A52,The frog feeds only on plants.,,,A,a fact the panel does not give
 s02-A53,"The frog strikes, also I have a lunch plan.",,,AB,a link between unrelated ideas
@@ -486,8 +487,8 @@ s02-P48-9,Over here called the heron.,,,U,speech with no marks or comma
 s02-P48-9,"""Over here"" called the heron.",,,U,no comma before the closing marks
 s02-P48-10,Frog went.,,,P,an event with nothing said or felt
 s02-P48-10,Her leap was most higher.,,,N,an invalid comparison form
-s02-X48b,Stay close said the first frog.,,,U,speech with no marks or comma
-s02-X48b,"""Stay close"" said the first frog.",,,U,no comma before the closing marks
+s02-X48b,Put a period at the end.,,,U,speech with no marks or comma
+s02-X48b,"""Hide here"" said the first frog.",,,U,no comma before the closing marks
 s02-P49-1,most carefully,,,N,the form for three or more kept for two
 s02-P49-1,more carefullier,,,N,an invalid comparison form
 s02-P49-3,(a),,,AG,a part used as a sentence

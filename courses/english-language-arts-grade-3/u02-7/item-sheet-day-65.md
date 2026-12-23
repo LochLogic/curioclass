@@ -16,7 +16,7 @@ Print one sheet for each child, ruled. Print "invented for practice" in small le
 >
 > During cold, dry months, temporary ponds disappear. The frog stays buried underground until rains return.
 
-Items 2 to 5 are about your own day 65 paragraph; write them on your paragraph page.
+Items 3 to 6 are about your own day 65 paragraph; write them on your paragraph page.
 
 ## Then answer
 
@@ -24,42 +24,46 @@ Items 2 to 5 are about your own day 65 paragraph; write them on your paragraph p
 
    ____________________________________________
 
-2. Write your paragraph with the feeding facts and the dry-season facts in separate groups.
+2. Answer your question from item 1. Use words from Panel C.
 
    ____________________________________________
 
-3. In your paragraph, define prey and add details only from Panel C.
+3. Write your paragraph with the feeding facts and the dry-season facts in separate groups.
 
    ____________________________________________
 
-4. In your paragraph, join two related feeding facts with a linking word.
+4. In your paragraph, define prey and add details only from Panel C.
 
    ____________________________________________
 
-5. Write the closing sentence of your horned frog paragraph.
+5. In your paragraph, join two related feeding facts with a linking word.
 
    ____________________________________________
 
-6. Panel C: Write what the frog does when the ponds disappear.
+6. Write the closing sentence of your horned frog paragraph.
 
    ____________________________________________
 
-7. Panel C: How do the "insect comes near" and "waiting" sentences connect?
+7. Panel C: Write what the frog does when the ponds disappear.
 
    ____________________________________________
 
-8. Panel C: How does the second paragraph connect to the first?
+8. Panel C: How do the "insect comes near" and "waiting" sentences connect?
 
    ____________________________________________
 
-9. Panel C: What does prey mean in Panel C?
+9. Panel C: How does the second paragraph connect to the first?
 
    ____________________________________________
 
-10. Panel C: What does temporary mean in temporary ponds? Use the sentence to explain.
+10. Panel C: What does prey mean in Panel C?
 
    ____________________________________________
 
-11. Write one sentence about the horned frog with prey, relevant and a place phrase.
+11. Panel C: What does temporary mean in temporary ponds? Use the sentence to explain.
+
+   ____________________________________________
+
+12. Write one sentence about the horned frog with prey, relevant and a place phrase.
 
    ____________________________________________

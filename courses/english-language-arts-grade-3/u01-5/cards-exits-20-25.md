@@ -29,4 +29,4 @@ Cups   ■ ■ ■ ■ ■ ■
 
 One square stands for one piece.
 
-**Day 25 (s01-X25b).** Read aloud after students turn the ticket over. Everyone writes on the back. Invented for practice. Read: "Fin is a goldfish. Fin eats flakes. Fin swims in a bowl. My bike is red." The note says: Your last sentence is about another topic. Ask: Which closing sentence fixes the note? A: "My bike is fast." B: "Fin has food and a bowl to live in." C: "Fin is a fish." Give the letter. Say why.
+**Day 25 (s01-X25b).** Read aloud after students turn the ticket over. Everyone writes on the back. Invented for practice. Read: "Fin is a goldfish. Fin eats flakes. Fin swims in a bowl. My bike is red." The note says: Your last sentence is about another topic. Close with what your facts show. Ask: Which closing sentence fixes the note? A: "My bike is fast." B: "Fin has food and a bowl to live in." C: "Fin is a fish." Give the letter. Say why.

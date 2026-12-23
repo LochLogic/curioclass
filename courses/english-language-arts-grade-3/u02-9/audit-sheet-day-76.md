@@ -7,7 +7,7 @@ credit: ours
 ---
 # Audit sheet, day 76
 
-Print one sheet for each child. The fable is Part 2 of g3-u2-05, read from the text of the day; the sheet holds only the prompts. Print "invented for practice" in small letters at the foot.
+Print one copy for the room. Children answer on the day 76 student page. The fable is Part 2 of g3-u2-05, read from the text of the day; the sheet holds only the prompts. Print "invented for practice" in small letters at the foot.
 
 1. In your day 52 tale, show the narrator, situation and ordered events.
 
