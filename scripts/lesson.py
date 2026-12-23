@@ -1311,7 +1311,7 @@ def fill_lines(h):
 def lines_style(body, course):
     """The style of a sheet with answer lines: less space round its headings and foot, so the foot alone does not take
     another page. From grade 3 up a long sheet closes further to keep to two sides: ten lines or more print .32 in
-    apart and sixteen or more .28 (college rule), with closer paragraphs."""
+    apart and sixteen or more .28 (college rule), with closer headings and paragraphs."""
     n = body.count('<hr class="write')
     if not n:
         return ''
@@ -1319,6 +1319,8 @@ def lines_style(body, course):
     if n >= 10 and not young(course):
         css += (' .student hr.write, .student hr.write.middle { margin-top: %sin; } body.student { line-height: %s; } '
                 '.student p { margin: .3em 0; }' % (('.28', '1.34') if n >= 16 else ('.32', '1.45')))
+        if n >= 16:
+            css += ' .student h2, .student h3 { margin: .3em 0 0; } .student p { margin: .15em 0; }'
     return '<style>%s</style>' % css
 
 
