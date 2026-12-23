@@ -1297,7 +1297,7 @@ def many_lines(body, course):
     n = body.count('<hr class="write')
     if n < 10 or young(course):
         return ''
-    return ('<style>.student hr.write, .student hr.write.middle { margin-top: %sin; } .student { line-height: %s; } '
+    return ('<style>.student hr.write, .student hr.write.middle { margin-top: %sin; } body.student { line-height: %s; } '
             '.student h2 { margin-top: .6em; } .student p { margin: .3em 0; } .student .foot { margin-top: .4em; }</style>'
             % (('.28', '1.34') if n >= 16 else ('.32', '1.45')))
 
