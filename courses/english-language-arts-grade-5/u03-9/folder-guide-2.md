@@ -7,7 +7,7 @@ credit: ours
 ---
 # Reading and word study
 
-Use the headings to find earlier work. Write only on your checklist.
+Use the headings to find earlier work. Write only on your checklist. Your teacher marks each lettered line.
 
 - **G.** <!-- item: s03-A122G --> Scored from earlier evidence quotation record. Write nothing here.
 - **H.** <!-- item: s03-A122H --> Scored from earlier two-idea summary record. Write nothing here.

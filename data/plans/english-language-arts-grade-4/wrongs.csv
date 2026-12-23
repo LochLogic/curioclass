@@ -696,14 +696,14 @@ s03-R89-source,Hall saw the crews digging.,,,AH,Use the matching register repair
 s03-X90,Hall discusses trade. The history discusses workers.,,,AD,Use the matching register repair.
 s03-R90-question,What is your favorite boat?,,,M,Use the matching register repair.
 s03-P89-decode,Guesses obstacle from the sentence without reading obstruction.,,,Q,Use the matching register repair.
-s03-P89-dictation,Leaves an uncertain spelling unchecked.,,,Y,Use the matching register repair.
+s03-P89-dictation,obstrucsion,,,Y,Use the matching register repair.
 s03-X92,Holding the stake follows the stage direction.,,,AI,Observed response misses this task: In the script Ben takes his hand off the stake and picks up the boat. In the performance he keeps holding the stake.
 s03-X93,He is nice.,,,F,Observed response misses this task: Ben realizes Ada was thinking about the start of the journey. He stops counting trips until he knows what the blocks mean and sets only one block beside the boat. Accept a supported description of that response.
 s03-X94,It is a nice place.,,,F,"Observed response misses this task: The gust lifts a corner of the map, so Ada catches it."
 s03-X95,The script and the reading give Ben the same number of apples.,,,AI,Use the matching register repair.
 s03-C95-ownership,There talk is in the kitchen.,,,V,Finds the place but keeps a place word where ownership is meant.
-s03-X96,They want the canal.,,,H,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt. Accept also the land that people had pledged, worth more than a million dollars."
-s03-X96,Toll payments already paid the debt.,,,B,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt. Accept also the land that people had pledged, worth more than a million dollars."
+s03-X96,They want the canal.,,,H,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt. Accept also the land that people had pledged. With more gifts expected, it would be worth more than a million dollars."
+s03-X96,Toll payments already paid the debt.,,,B,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt. Accept also the land that people had pledged. With more gifts expected, it would be worth more than a million dollars."
 s03-X97,One text has a map. One has a homeland.,,,AD,Observed response misses this task: Ben takes the family's question beyond its own fence. The history shows why other people and Nations have their own concerns about land: the Onondaga Nation describes care for its homeland across generations. Accept another connection grounded in both texts that keeps the family's perspective distinct.
 s03-X97,The play family speaks for the Onondaga Nation.,,,C,Observed response misses this task: Ben takes the family's question beyond its own fence. The history shows why other people and Nations have their own concerns about land: the Onondaga Nation describes care for its homeland across generations. Accept another connection grounded in both texts that keeps the family's perspective distinct.
 s03-X100,"A character says I in the play, so both versions have first-person narrators.",,,AJ,Takes a character’s spoken I as the teller of the stage direction.
@@ -851,13 +851,13 @@ s04-R134-listening,I ignored my partner and kept my first answer.,,,O,Use the ma
 s04-A1-action,She proves that Ruth wrote the letter.,,,A,Use the matching repair in the unit error register.
 s04-A1-infer,It matters to Maya that R. proves the writer is Ruth.,,,A,Use the matching repair in the unit error register.
 s04-A2-character,She is nice because I like her.,,,A,Use the matching repair in the unit error register.
-s04-A2-evidence,She is brave. No action from the scene is needed.,,,A,Use the matching repair in the unit error register.
+s04-A2-evidence,She is brave.,,,A,Use the matching repair in the unit error register.
 s04-A3-word,Afraid to open the tin.,,,F,Use the matching repair in the unit error register.
 s04-A3-idiom,Put pieces of paper in the writer’s mouth.,,,F,Use the matching repair in the unit error register.
 s04-A5-opposite,Keen is the opposite.,,,P,Use the matching repair in the unit error register.
 s04-A5-nuance,Both words have exactly the same meaning.,,,P,Use the matching repair in the unit error register.
 s04-B1-conference,The initial by itself proves Ruth wrote it.,,,A,Use the matching repair in the unit error register.
-s04-B1-range,This one short scene proves grade-band reading across every genre.,,,S,Use the matching repair in the unit error register.
+s04-B1-range,Files only the new copy and leaves out the first answer.,,,S,Use the matching repair in the unit error register.
 s04-C1-explicit,He states he certified the amendment.,,,AG,Use the matching repair in the unit error register.
 s04-C1-infer,His wording proves that every legislator agreed.,,,A,Use the matching repair in the unit error register.
 s04-C1-support,The House was closely divided because it was divided.,,,M,Use the matching repair in the unit error register.
@@ -879,48 +879,48 @@ s04-D3-that,The invitation who Maya reread was to a meeting.,,,H,Uses a form for
 s04-D3-where,The display is the place when Maya added a question about barriers.,,,H,Uses the time form for a place.
 s04-D3-when,That was the moment where Grandmother glanced at the growing pile of sources.,,,H,Uses the place form for a time.
 s04-D3-why,The reason whom Maya changed the title is that the invitation did not say who could register.,,,H,Uses a form for a person to describe a reason.
-s04-B2-purpose,The child sounds the words without explaining the passage.,,,AD,Use the matching repair in the unit error register.
+s04-B2-purpose,"I read it all, but I do not know what happened.",,,AD,Use the matching repair in the unit error register.
 s04-B2-phrasing,"Finishes faster, but runs across stops and changes the meaning.",,,Q,Use the matching repair in the unit error register.
-s04-B2-correction,Guesses the word from the picture without checking its letters.,,,R,Use the matching repair in the unit error register.
-s04-C-reading-purpose,The child sounds the words without explaining the passage.,,,AD,Use the matching repair in the unit error register.
+s04-B2-correction,Guesses a word that does not match the letters and reads on.,,,R,Use the matching repair in the unit error register.
+s04-C-reading-purpose,"I read it all, but I do not know what happened.",,,AD,Use the matching repair in the unit error register.
 s04-C-reading-phrasing,"Finishes faster, but runs across stops and changes the meaning.",,,Q,Use the matching repair in the unit error register.
-s04-C-reading-correction,Guesses the word from the picture without checking its letters.,,,R,Use the matching repair in the unit error register.
-s04-D-reading-purpose,The child sounds the words without explaining the passage.,,,AD,Use the matching repair in the unit error register.
+s04-C-reading-correction,Guesses a word that does not match the letters and reads on.,,,R,Use the matching repair in the unit error register.
+s04-D-reading-purpose,"I read it all, but I do not know what happened.",,,AD,Use the matching repair in the unit error register.
 s04-D-reading-phrasing,"Finishes faster, but runs across stops and changes the meaning.",,,Q,Use the matching repair in the unit error register.
-s04-D-reading-correction,Guesses the word from the picture without checking its letters.,,,R,Use the matching repair in the unit error register.
-s04-E-reading-purpose,The child sounds the words without explaining the passage.,,,AD,Use the matching repair in the unit error register.
+s04-D-reading-correction,Guesses a word that does not match the letters and reads on.,,,R,Use the matching repair in the unit error register.
+s04-E-reading-purpose,"I read it all, but I do not know what happened.",,,AD,Use the matching repair in the unit error register.
 s04-E-reading-phrasing,"Finishes faster, but runs across stops and changes the meaning.",,,Q,Use the matching repair in the unit error register.
-s04-E-reading-correction,Guesses the word from the picture without checking its letters.,,,R,Use the matching repair in the unit error register.
-s04-H-reading-purpose,The child sounds the words without explaining the passage.,,,AD,Use the matching repair in the unit error register.
+s04-E-reading-correction,Guesses a word that does not match the letters and reads on.,,,R,Use the matching repair in the unit error register.
+s04-H-reading-purpose,"I read it all, but I do not know what happened.",,,AD,Use the matching repair in the unit error register.
 s04-H-reading-phrasing,"Finishes faster, but runs across stops and changes the meaning.",,,Q,Use the matching repair in the unit error register.
-s04-H-reading-correction,Guesses the word from the picture without checking its letters.,,,R,Use the matching repair in the unit error register.
+s04-H-reading-correction,Guesses a word that does not match the letters and reads on.,,,R,Use the matching repair in the unit error register.
 s04-E1-message,The theme is old objects.,,,E,Use the matching repair in the unit error register.
 s04-E1-summary,Everyone comes to the same interpretation after hearing the recording.,,,AG,Use the matching repair in the unit error register.
-s04-E1-topic,Lists three unrelated events.,,,K,Use the matching repair in the unit error register.
-s04-E1-detail,Invents a visitor who takes the original home.,,,AG,Use the matching repair in the unit error register.
-s04-E1-links,Uses because to connect unrelated events.,,,L,Use the matching repair in the unit error register.
-s04-E1-precision,Calls all three records letters.,,,J,Use the matching repair in the unit error register.
-s04-E1-close,Ends with a prize that no scene reports.,,,N,Use the matching repair in the unit error register.
-s04-E1-reader,Begins You know which note I mean.,,,AB,Use the matching repair in the unit error register.
-s04-E1-inference,Reports an inferred motive as a stated fact.,,,AG,Use the matching repair in the unit error register.
-s04-E1-relevance,Offers a quotation in isolation.,,,AF,Use the matching repair in the unit error register.
+s04-E1-topic,There was a recording. Maya was bored. Lunch was good.,,,K,Use the matching repair in the unit error register.
+s04-E1-detail,Then a visitor took the torn note home.,,,AG,Use the matching repair in the unit error register.
+s04-E1-links,Theo saved a copy because Maya ate supper.,,,L,Use the matching repair in the unit error register.
+s04-E1-precision,Maya did things with all the letters.,,,J,Use the matching repair in the unit error register.
+s04-E1-close,At the end everyone won a prize.,,,N,Use the matching repair in the unit error register.
+s04-E1-reader,You know which note I mean.,,,AB,Use the matching repair in the unit error register.
+s04-E1-inference,"Maya was scared, and the story says so.",,,AG,Use the matching repair in the unit error register.
+s04-E1-relevance,“Theo opened the class recording.”,,,AF,Use the matching repair in the unit error register.
 s04-F1-integrate,The only fact is that there was a newsletter.,,,I,Use the matching repair in the unit error register.
 s04-F1-support,Every resident changed how they handled food scraps.,,,AC,Use the matching repair in the unit error register.
 s04-G2-precision,Did stuff tells what the volunteers did.,,,J,Use the matching repair in the unit error register.
 s04-G2-punctuation,Punctuation makes no difference.,,,AH,Use the matching repair in the unit error register.
 s04-G2-register,The same wording fits every listener.,,,AI,Use the matching repair in the unit error register.
 s04-G2-process,I copied the same wording more neatly.,,,T,Use the matching repair in the unit error register.
-s04-H1-register,The child assumes that the same wording fits both listener groups.,,,AI,Use the matching repair in the unit error register.
+s04-H1-register,Uses the same wording for both listeners.,,,AI,Use the matching repair in the unit error register.
 s04-H1-report,Facts come in an order that makes the point difficult to follow.,,,K,Use the matching repair in the unit error register.
-s04-H1-media,Unrelated decoration is offered as support.,,,U,Use the matching repair in the unit error register.
+s04-H1-media,Shows a sticker that has nothing to do with the point.,,,U,Use the matching repair in the unit error register.
 s04-H2-contrast,Informal language is always wrong.,,,AA,Use the matching repair in the unit error register.
 s04-I1-script,You know what the group did.,,,AB,Use the matching repair in the unit error register.
 s04-I1-precision,Did things describes the work clearly.,,,J,Use the matching repair in the unit error register.
 s04-I1-punctuation,More exclamation marks always help.,,,AH,Use the matching repair in the unit error register.
 s04-I1-register,I chose formal language only because there were more people.,,,AI,Use the matching repair in the unit error register.
 s04-J1-detail,Our classroom announcement fixed a town problem.,,,AC,Use the matching repair in the unit error register.
-s04-J1-links,Because connects facts with no causal relation.,,,L,Use the matching repair in the unit error register.
-s04-J1-close,The closing announces an unobserved community result.,,,N,Use the matching repair in the unit error register.
+s04-J1-links,The beds were raised because we wrote a release.,,,L,Use the matching repair in the unit error register.
+s04-J1-close,"Because of our release, no one in town is hungry now.",,,N,Use the matching repair in the unit error register.
 s04-J1-precision,Did stuff is precise enough.,,,J,Use the matching repair in the unit error register.
 s04-J1-punctuation,The mark has no possible effect.,,,AH,Use the matching repair in the unit error register.
 s04-J1-register,Only the number of readers matters.,,,AI,Use the matching repair in the unit error register.
@@ -1382,16 +1382,16 @@ s02-K77-limit,All.,,,Y,Find porcupinefish with longer spines. Read the word befo
 s02-K77-power,The shell lets it roll into a tight ball.,,,AK,Return to the marked words and inspect the missed detail.
 s02-K77-whole,Only g remains.,,,AM,Return to the marked words and inspect the missed detail.
 s02-K77-check,cover,,,AM,Return to the marked words and inspect the missed detail.
-sC-A78-rfa,Names a place without giving a purpose or explaining a detail.,,,,"Match a purpose with an idea located in the actual passage. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
+sC-A78-rfa,I read it because it was my turn. It is about a place.,,,,"Match a purpose with an idea located in the actual passage. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
 sC-A78-rfb,Skips pointed on both tries and breaks the phrase after A.,,,,"Record both prose and verse across readings. Keep accuracy, suitable pace and expression visible. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
 sC-A78-rfc,Reads shorter for shelter and continues despite the mismatch.,,,,"Observe a check against print and meaning followed by a reread. Accept confirmation without an error. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
-sC-A79-rfa,Names a place without giving a purpose or explaining a detail.,,,,"Match a purpose with an idea located in the actual passage. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
+sC-A79-rfa,I read it because it was my turn. It is about a place.,,,,"Match a purpose with an idea located in the actual passage. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
 sC-A79-rfb,Skips pointed on both tries and breaks the phrase after A.,,,,"Record both prose and verse across readings. Keep accuracy, suitable pace and expression visible. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
 sC-A79-rfc,Reads shorter for shelter and continues despite the mismatch.,,,,"Observe a check against print and meaning followed by a reread. Accept confirmation without an error. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
 sC-A79-parts,"Reads numbered, omitting mis.",,,,"Hear both intact words. Look for sound, syllable and meaningful part evidence, including both endings. Accept natural speech differences."
 sC-A79-line,Reads packing without re in the second line.,,,,Check the letters and syllables through each base and affix. Record actual readings. Retain a missed part for feedback.
 sC-A79-spell,batchs,,,,The ending -s alone is missing the sound at the end. Say the word slowly and listen for two beats.
-sC-A79-reference,Writes batches again without showing a lookup.,,,,Require the headword and correct final spelling. Accept a correction with the first attempt retained.
+sC-A79-reference,My final spelling is batches.,,,,Require the headword and correct final spelling. Accept a correction with the first attempt retained.
 sC-P80-profile,He went to school.,,,,Use a detail showing that both kinds of work continued.
 sC-P80-group,A. His birthplace.,,,,Locate the writing decision in section 2. A location alone does not develop that heading.
 sC-X80,benchs,,,,"Check the whole base and ending. If needed, trace the final sound and find the plural entry. Give feedback during the exit ticket. No screening score."
@@ -1400,7 +1400,7 @@ sC-A157-entry,I looked up trip and kept my other spelling.,,,,Look for the headw
 sC-A158-alone,Reads claimed for unclaimed.,,,,"Record accurate whole words and observed use of letters, syllables and meaningful parts. Accept natural pronunciation differences."
 sC-A158-context,Replaces misdirected with directed in the first sentence.,,,,Listen for both complete words in the new setting. Distinguish an omission from a self-correction.
 sC-X159,Landon recruited help and volunteers built the beds.,,,,"Each half can stand alone, so a comma goes before and."
-sC-X160,A blank note gives the next teacher no information about support.,,,,File the actual note beside the chosen sample. Accept a request to read independently or a dictated note.
+sC-X160,I like recess best. Bye!,,,,File the actual note beside the chosen sample. Accept a request to read independently or a dictated note.
 sC-A158-rfa,I wanted to find a date. It says exactly when the beds were built.,,,,Match the stated purpose to a supported idea in the actual selection. The example uses the third sentence of the day 154 span.
 sC-A158-rfb,"Skips cannot both times, changing the meaning.",,,,"Use the original readings for accuracy, appropriate pace and expression over successive tries. Preserve the separate earlier verse observation. Prose alone cannot show verse reading."
 sC-A158-rfc,Keeps planning for planting without checking the printed letters.,,,,Use an observed confirmation or correction. Look for checking letters against the surrounding meaning and rereading as needed. Do not require a mistake.
@@ -1615,7 +1615,7 @@ s04-S120-parts,"arrangement, arran|gement",,,R,Finds the word but breaks it acro
 s04-S120-sense,a row of things on a shelf,,,F,"Takes the sense of objects set in order, not a family plan."
 s04-S121-spell1,stoped,,,X,Check spelling separately.
 s04-S121-spell2,swiming,,,X,Check spelling separately.
-s04-S121-parts,"waving, wa|ving",,,R,Finds the word but breaks it across its parts.
+s04-S121-parts,"waving, wavi|ng",,,R,Finds the word but breaks it across its parts.
 s04-S121-sense,saying hello with a hand,,,F,Takes the greeting sense. A banner has no hand.
 s04-S122-spell1,rideing,,,X,Check spelling separately.
 s04-S122-spell2,bakeing,,,X,Check spelling separately.
@@ -1627,7 +1627,7 @@ s04-S125-parts,"hurried, hur|rie|d",,,R,Finds the word but breaks it across its 
 s04-S125-sense,stopped to rest,,,F,Names an action that does not fit the change to slowing down.
 s04-S126-spell1,colect,,,X,Check spelling separately.
 s04-S126-spell2,protekt,,,X,Check spelling separately.
-s04-S126-parts,"separated, sepa|rated",,,R,Finds the word but breaks it across its parts.
+s04-S126-parts,"separated, sepa|r|ated",,,R,Finds the word but breaks it across its parts.
 s04-S126-sense,sorted into groups,,,F,Takes the sorting sense. One sheet broke along a fold.
 s04-S127-spell1,awei,,,X,Check spelling separately.
 s04-S127-spell2,arround,,,X,Check spelling separately.
@@ -1643,7 +1643,7 @@ s04-S130-parts,"uncertainty, unc|ert|ainty",,,R,Finds the word but breaks it acr
 s04-S130-sense,being completely sure,,,F,Misses what un- does to the meaning.
 s04-S131-spell1,biografy,,,X,Check spelling separately.
 s04-S131-spell2,autograf,,,X,Check spelling separately.
-s04-S131-parts,"accusation, accu|sat|ion",,,R,Finds the word but breaks it across its parts.
+s04-S131-parts,"accusation, acc|usa|tion",,,R,Finds the word but breaks it across its parts.
 s04-S131-sense,a kind offer of help,,,F,Misses the blame Maya felt.
 s04-S132-spell1,visable,,,X,Check spelling separately.
 s04-S132-spell2,audishun,,,X,Check spelling separately.
@@ -1659,7 +1659,7 @@ s04-S134-parts,"appointment, app|oint|ment",,,R,Finds the word but breaks it acr
 s04-S134-sense,being chosen for a job,,,F,Takes the sense of being named to a job.
 s04-S135-spell1,discription,,,X,Check spelling separately.
 s04-S135-spell2,formashun,,,X,Check spelling separately.
-s04-S135-parts,"decorative, deco|rat|ive",,,R,Finds the word but breaks it across its parts.
+s04-S135-parts,"decorative, deco|rati|ve",,,R,Finds the word but breaks it across its parts.
 s04-S135-sense,telling when to come,,,F,"Names the job of the printed time, not the border."
 s04-S136-spell1,projekt,,,X,Check spelling separately.
 s04-S136-spell2,prezent,,,X,Check spelling separately.
@@ -1695,7 +1695,7 @@ s04-S145-parts,"recruited, rec|ruit|ed",,,R,Finds the word but breaks it across 
 s04-S145-sense,paid for a grant,,,F,Uses the nearby grant detail in place of the word.
 s04-S147-spell1,transpourt,,,X,Check spelling separately.
 s04-S147-spell2,autograf,,,X,Check spelling separately.
-s04-S147-parts,"independently, inde|pen|dently",,,R,Finds the word but breaks it across its parts.
+s04-S147-parts,"independently, ind|epend|ently",,,R,Finds the word but breaks it across its parts.
 s04-S147-sense,together with the first article,,,F,Reverses the sense. The articles share one report.
 s04-S148-spell1,struckture,,,X,Check spelling separately.
 s04-S148-spell2,yuniform,,,X,Check spelling separately.

@@ -829,7 +829,7 @@ s04-A153B,Hands in only a paper copy.,,,AG,Use the matching unit repair on a fre
 s04-A153C,Both narrators know what everyone thinks.,,,S,Use the matching unit repair on a fresh example.
 s04-A153D,One has letters and one has seeds.,,,T,Use the matching unit repair on a fresh example.
 s04-A153E,Rey refuses to shelter the seedlings.,,,AR,Use the matching unit repair on a fresh example.
-s04-A153F,The park’s decision made truck deliveries too expensive and too slow.,,,AS,Use the matching unit repair on a fresh example.
+s04-A153F,"Because the park ruled out trucks first, trucks became too costly and too slow.",,,AS,Use the matching unit repair on a fresh example.
 s04-A156A,The key fact is whispered and cannot be heard.,,,C,Use the matching unit repair on a fresh example.
 s04-A156B,The balloons are there to look cheerful.,,,AP,Use the matching unit repair on a fresh example.
 s04-A156C,"It is our usual spot, you know.",,,D,Use the matching unit repair on a fresh example.
@@ -1116,8 +1116,8 @@ s02-P61-breaths,The gate moves as she breathes.,,,x,Unscored. Check the source w
 s02-P63-light,The wings lift and blue appears.,,,x,Unscored. Check the source words and try again.
 s02-P64-sounds,The version with only clacks.,,,x,Unscored. Check the source words and try again.
 s02-P65-notice,He has a long time to study every color.,,,x,Unscored. Check the source words and try again.
-sC-A81I,Reads calculation for miscalculation.,,,A,Track every syllable from the first letter.
-sC-A81S,Reads calculation for miscalculation.,,,A,Keep the whole ending when reading the sentence.
+sC-A81I,Reads communication for miscommunication.,,,A,Track every syllable from the first letter.
+sC-A81S,Reads communication for miscommunication.,,,A,Keep the whole ending when reading the sentence.
 sC-A81M,I guessed from the first letter.,,,A,"Check sound, syllable and meaningful part together."
 sC-A81P,To finish quickly.,,,C,Choose what a listener should understand.
 sC-A81R,Breaks every phrase into single words on both passes.,,,B,Group words around the action.
@@ -1384,7 +1384,7 @@ sC-A157L,It shows a surprise.,,,E,Find the object and its location.
 sC-A157O,It connects the two actions.,,,E,Listen for the reaction.
 sC-A157D,"forgot, tell, will go",,,E,Check the helping verbs against each time.
 sC-A157T,"ties, was, came, found",,,E,"Mark yesterday, now and the possible future."
-sC-A157H,Joss stared at the map and winds a scrap around his thumb. He tells Mr. Okoro it is wrong.,,,E,Keep both actions in the stated past.
+sC-A157H,Joss stared at the map and winds a scrap around his thumb. He tells Mr. Okoro it is wrong.,,,E,Keep every verb in the same time.
 sC-A157Y,The teller could either say the lantern had broken nor tell the truth.,,,E,Check both halves of the pair.
 sC-A157A,"Joss tied the ribbon stared at the map, and told Mr. Okoro.",,,F,Find the three things.
 sC-A157B,"When, the lantern blinked out Aunt Delfina asked for the spare.",,,F,Find the whole opening clause.

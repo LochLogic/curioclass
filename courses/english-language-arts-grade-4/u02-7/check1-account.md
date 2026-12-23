@@ -63,7 +63,7 @@ ___________________________________________________________
 
 ## 7
 
-Why does the book need the blade in paragraph 4?
+Explain what the blade does in paragraph 4, with the reason.
 
 ___________________________________________________________
 
@@ -83,7 +83,7 @@ ___________________________________________________________
 
 ## 10
 
-Find the upside-down pages on Side 1 of the diagram. What does Fold 1 do to them?
+Look at Side 1 of the diagram. Use page numbers to explain what Fold 1 does to the upside-down pages.
 
 ___________________________________________________________
 

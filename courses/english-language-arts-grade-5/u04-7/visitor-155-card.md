@@ -8,4 +8,4 @@ teacher_note: Teacher only. Give the spoken cue after collecting the listening r
 ---
 # A line for visitors
 
-How would you use one of these points in a line for visitors?
+How would you use one of these points in a line for visitors? Use words a visitor would know.

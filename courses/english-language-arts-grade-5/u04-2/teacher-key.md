@@ -13,7 +13,7 @@ Teacher only. Open the key after the initial work is collected. Use unrelated re
 
 Written exit. 06 A shared river during drought, basin-user paragraph; 07 A federal researcher, sentence 3.
 
-The shared river serves seven US states, users in Mexico and tribal nations. Stern describes leadership from local and tribal governments as well as state governments, with federal help available. The sources show why action can involve more than states.
+The shared river serves seven US states, users in Mexico and tribal nations. Stern describes leadership from local and tribal governments as well as state governments, with federal help available. The sources show why action can involve more than states. Accept any reply that names a helper besides states and uses a fact from each source.
 
 - Error A. Only federal staff lead.
 - Error V. Both sources talk about water.
@@ -49,7 +49,7 @@ The Colorado River Indian Tribes sought enough flow for people, plants and anima
 
 Written exit. Where Earth’s water is, reading notes after the table, freshwater treatment sentence.
 
-No, Lee, freshwater may need treatment. We should check first, shouldn't we? Correct the drinking claim and spelling. Retain a reply word, Lee's name and a tag question so all three comma uses are visible.
+No, Lee, freshwater may need treatment. We should check first, shouldn't we? Correct the drinking claim and spelling. Retain a reply word, Lee's name and a tag question so all three comma uses are visible. Yes is fine as the reply word when the message stays true.
 
 - Error AF. I changed the font.
 - Error F. No it may need treatment.
@@ -61,7 +61,7 @@ No, Lee, freshwater may need treatment. We should check first, shouldn't we? Cor
 
 Private oral observation. Pupil’s corrected 134 script and the dated source lines it cites.
 
-Speak audibly for 45 to 60 seconds at an understandable pace. Announce the topic, order accurate source facts and descriptive details logically, and finish the message. Every pupil speaks. A clear bulletin-board report can direct listeners to this week’s notices in one pocket and next week’s in another.
+Speak audibly for 45 to 60 seconds at an understandable pace. Announce the topic and order accurate source facts and descriptive details logically. Every pupil speaks.
 
 - Error C. Whispers the report so the listener cannot hear it.
 
@@ -69,7 +69,7 @@ Speak audibly for 45 to 60 seconds at an understandable pace. Announce the topic
 
 Private oral observation. Same topic in both recordings, and the dated source line in the formal script.
 
-Hear two versions of the same content. The conversational one can use shared context. The formal version clarifies the action and any unfamiliar term while retaining the same meaning. For example, explain which pocket holds current notices for a newcomer.
+Hear two versions of the same content. The conversational one can use shared context. The formal version clarifies the action and any unfamiliar term while retaining the same meaning. For example, explain what drip irrigation means for a newcomer. A version with no new word needs no definition.
 
 - Error D. You know, our usual spot.
 
