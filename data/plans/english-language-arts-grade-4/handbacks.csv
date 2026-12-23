@@ -41,7 +41,7 @@ from_day,to_day,what,where,minutes,error,note
 8,10,s01-P8-3 s01-K8-1 s01-P8-4 s01-P8-5 s01-P8-6 s01-P8-7 s01-P8-8 s01-P8-9 s01-P8-10 s01-P8-11,Return and repair,0,,"Self-checked work stays in folders; inspected choices return with X08, no new repair minutes."
 8,10,s01-P8-spell1 s01-P8-spell2 s01-P8-parts s01-P8-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
 8,12,"actual role record, written feedback and role notes",Choice,0,,"Children 13 to 24, six pairs. Return the dated feedback for revision of one preparation note. Keep actual speech separate."
-9,10,s01-A09a-action s01-A09a-infer s01-A09b-theme s01-A09b-summary s01-A09c s01-A09d,Return,10,A,"Five minutes targeted teaching on another taught case, five independent revision. X08 shares this route. Score after class day 11."
+9,10,s01-A09a-action s01-A09a-infer s01-A09b-theme s01-A09b-summary s01-A09c s01-A09d,Return,10,A,"Five minutes targeted teaching on another taught case, five independent revision. X08 shares this route. Score on days 10 and 11."
 9,10,s01-P9-1 s01-P9-2 s01-P9-3 s01-P9-4,Return and repair,0,,Unjudged retrieval stays in folders; assessment first attempts and notes return in the existing route.
 9,12,s01-A09-RF-purpose s01-A09-RF-phrasing s01-A09-RF-confirm,Opening,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
 10,11,s01-X10,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
@@ -88,7 +88,7 @@ from_day,to_day,what,where,minutes,error,note
 16,18,s01-P16-3 s01-R8 s01-R9 s01-P16-4 s01-P16-6,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 16,18,s01-P16-8 s01-P16-9 s01-P16-7,Return,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
 16,18,s01-P16-spell1 s01-P16-spell2 s01-P16-parts s01-P16-sense,Word,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
-17,18,all s01-A17 components and s01-X16,Return,10,AE,"Five instruction on earliest need using sign faults, five independent revision. Score retained D17a after class day 19."
+17,18,all s01-A17 components and s01-X16,Return,10,AE,"Five instruction on earliest need using sign faults, five independent revision. Score retained D17a on days 18 and 19."
 17,18,s01-A17-topic s01-A17-groups s01-A17-develop s01-A17-links s01-A17-precise s01-A17-close s01-A17-audience s01-A17-evidence s01-P17-2,Return,0,,Return with the scheduled written notes.
 17,19,s01-A17-RF-purpose s01-A17-RF-phrasing s01-A17-RF-confirm,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
 18,19,s01-P18-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
@@ -133,7 +133,7 @@ from_day,to_day,what,where,minutes,error,note
 26,28,s01-X26-2 separate relevance record,Return,0,,"Returned with the exit, sharing its single priority repair rather than adding another repair. Other unmet letters use the receiving Choice workshop or the ten-minute Return and repair."
 26,33,s01-R26 remaining discussion observations,Discussion,0,,"Continue the other twenty-four within existing six-group window; actual eligible records only, no added turns or inferred speech."
 27,28,s01-A27-RF actual reading feedback,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
-27,28,D27 essay and convention feedback with X26,Return,10,S,"Five instruction on a different taught fault, five independent correction. Keep day 27 version for day 36."
+27,28,D27 essay note slip with X26,Return,10,S,"Five instruction on a different taught fault, five independent correction. Keep day 27 version for day 36."
 27,29,day 27 pending reading components,Partner rereading,0,,Continue only missing components within the existing five-reader window; reuse matching ten-day evidence. No extra sitting and no inferred speech.
 27,36,eligible revised essay/process and convention components,Folder,0,,Retained work scored outside instruction; no new writing sitting.
 28,29,s01-X28,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
@@ -149,7 +149,7 @@ from_day,to_day,what,where,minutes,error,note
 29,33,s01-A29-word pending actual decoding,Independent,5,,"Hear children 16 to 20, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
 29,34,s01-A29-word pending actual decoding,Independent,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
 29,37,s01-A29-word pending actual decoding,Independent,5,,"Hear children 26 to 30, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
-30,31,s01-A30 poem and corrected s01-A29-word samples,Opening,0,,Judge eligible retained revision after class; missing probe hearings only in existing reading rotations.
+30,31,s01-A30 poem and corrected s01-A29-word samples,Opening,0,,Judge eligible retained revision on days 30 and 31; missing probe hearings only in existing reading rotations.
 30,31,s01-A30-process,Opening,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
 31,32,finalized day 30 revision record,Opening,0,,Return judgment after independent revision; no new score for day 30 feedback.
 31,32,s01-X31,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
