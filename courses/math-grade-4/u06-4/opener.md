@@ -17,7 +17,7 @@ Score each column 2 or 0. Write an error letter beside a 0. A short answer keeps
 
 ## Before day 94
 
-Copy the Unit 6 Assessment on two sides, landscape. Make the large print copy, parts A, B and C, for students who need it. Lay out one sheet of plain paper for each student. Cover the word wall, take down any unit table and put rulers away. Keep the packets in a private folder.
+Copy the Unit 6 Assessment on two sides, landscape. Make the large print copy, parts A, B and C, for students who need it. Lay out one sheet of plain paper for each student. Turn the wall list to face the wall, clear the board and put rulers away. Keep the packets in a private folder.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
@@ -30,7 +30,7 @@ The letter at the top of each packet names the repair box. All nine errors, A to
 
 ## Marking
 
-Day 94 evening: about 150 seconds a packet. Put each student’s day 93 exit inside. Day 95: 20 seconds for the rewritten part and 30 seconds for the exit.
+Day 94 evening: about 160 seconds a packet. Put each student’s day 93 exit inside. Day 95: 20 seconds for the rewritten part and 30 seconds for the exit.
 
 ## Exits
 

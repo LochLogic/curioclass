@@ -155,3 +155,20 @@ from_day,to_day,what,where,minutes,error,note
 92,93,s06-X92,Warm-up,0,C,Inside the shared four-minute repair.
 95,96,s06-X95,Warm-up,4,B,
 95,96,s06-X95,Warm-up,0,A,Inside the shared four-minute repair.
+96,97,s07-X96,Warm-up,4,A,
+97,98,s07-X97,Warm-up,4,C,
+98,99,s07-X98,Warm-up,4,,
+99,100,s07-X99,Warm-up,4,,
+100,101,s07-X100,Warm-up,4,E,
+101,102,s07-X101,Warm-up,4,D,
+102,103,s07-X102,Warm-up,4,E,
+103,104,s07-X103,Warm-up,4,D,
+104,105,s07-X104,Warm-up,4,E,
+105,106,s07-X105,Warm-up,4,E,
+106,107,s07-X106,Warm-up,4,E,
+107,108,s07-X107,Warm-up,4,D,
+96,97,s07-X96,Warm-up,0,B,Inside the shared repair.
+100,102,Day 100 facts sample,Warm-up,1,,One fact that many students missed is asked in the day 102 warm-up.
+108,110,s07-X108,Groups,0,,Returned inside the day 110 packet.
+109,110,s07-E1 s07-E2 s07-E3 s07-E4,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.
+110,111,s07-X110,Warm-up,4,,
