@@ -1,0 +1,151 @@
+id,cell,course,day,read_as,hardest,best,why_moves,second,loss,screen_adds,what_it_would_show,family,sure,second_reader_best,second_reader_adds
+math-K-2-01,math K-2,math-grade-1,93,written day,nothing,none,-,sheet,none,little,-,addition and subtraction check,high,,
+math-K-2-02,math K-2,math-grade-2,150,written day,"where the extra length begins, and that length counts spaces and not marks",object,-,drawing,little,little,-,length comparison,high,,
+math-K-2-03,math K-2,math-kindergarten,98,written day,That when one part of ten grows the other shrinks and the equation changes with it,object,-,drawing,little,much,Turn one square and both numbers in the equation change while ten stays; try every pair.,partners of ten,high,,
+math-K-2-04,math K-2,math-kindergarten,47,written day,That a shape is still the same shape after it is turned or made larger,object,-,moves,little,much,"A shape turns and grows under the child's finger, fitting its outline only when it matches; many tries.",shapes turned and resized,high,,
+math-K-2-05,math K-2,math-grade-1,105,written day,that the same strips and singles joined in a different order still give the same total,object,-,drawing,little,little,-,place value addition,high,,
+math-K-2-06,math K-2,math-kindergarten,111,written day,"That a teen number is a full ten and some more ones, not a one and a digit",object,-,drawing,little,little,-,teen numbers,high,,
+math-K-2-07,math K-2,math-grade-1,85,written day,That the tens digit decides the order even when the other number has more ones,object,-,drawing,little,little,-,comparing two-digit numbers,high,,
+math-K-2-08,math K-2,math-grade-1,107,written day,that each equal sign joins two equal amounts and cannot be strung along as a next step,object,-,drawing,little,little,-,equal sign meaning,medium,,
+math-K-2-09,math K-2,math-grade-1,120,written day,That ten loose ones become one new ten without changing the amount,object,-,drawing,little,little,-,place value regrouping,high,,
+math-K-2-10,math K-2,math-kindergarten,78,written day,That a written plus or minus stands for an action that is already over,object,-,drawing,little,little,-,addition and subtraction actions,high,,
+math-3-5-01,math 3-5,math-grade-5,10,plan row only,which part of the solid each grouped part of the expression stands for,drawing,-,object,little,little,-,volume expressions,medium,drawing,little
+math-3-5-02,math 3-5,math-grade-4,37,plan row only,That one whole can turn into equal parts so there are enough pieces to take away,object,-,drawing,little,much,"One whole splits into b parts, pieces leave, and the equation and number line change at each step.",mixed number regrouping,high,,
+math-3-5-03,math 3-5,math-grade-3,49,written day,How one hundred or ten is opened into smaller units without changing the amount,drawing,-,sheet,little,much,"A hundred opens into ten tens, a ten into ten ones, while the total stays; many fresh numbers.",place value regrouping,medium,,
+math-3-5-04,math 3-5,math-grade-5,113,plan row only,"why the number gets smaller when the unit gets larger, and the digits shift places",drawing,-,object,little,little,-,metric conversion,medium,sheet,much
+math-3-5-05,math 3-5,math-grade-5,20,plan row only,How several wholes shared among more people gives each a fraction such as a/b,drawing,-,object,little,little,-,fractions as division,high,,
+math-3-5-06,math 3-5,math-grade-3,85,written day,Why the multiplication stays together when the addition is written first,drawing,-,object,little,little,-,order of operations,high,,
+math-3-5-07,math 3-5,math-grade-4,15,written day,"that cutting every tenth into ten gives more, smaller parts while the point stays in the same place",moves,moves,drawing,little,much,"Each part splits or regroups on the line while the point stays still, tried with many fractions.",equivalent fractions,medium,,
+math-3-5-08,math 3-5,math-grade-5,101,plan row only,Where each partial product comes from and why the decimal point sits where it does,drawing,-,sheet,little,little,-,decimal multiplication,high,drawing,little
+math-3-5-09,math 3-5,math-grade-4,151,plan row only,How tenths and hundredths of the same whole match a fraction and a decimal,drawing,-,sheet,little,little,-,fractions and decimals,medium,,
+math-3-5-10,math 3-5,math-grade-5,77,plan row only,how the partial products or quotients fit together as pieces of one rectangle,drawing,-,sheet,little,little,-,multi-digit division,medium,sheet,little
+math-6-12-01,math 6-12,math-grade-8,14,plan row only,"Which exact order of slides, turns and flips lands one figure on the other",object,-,moves,little,much,"The student builds a sequence, sees the figure land or miss, changes one step and tries again.",congruence transformations,medium,,
+math-6-12-02,math 6-12,calculus,68,plan row only,How each unequal table step becomes a slanted top strip with its own width,drawing,-,moves,little,little,-,area under a curve,high,,
+math-6-12-03,math 6-12,precalculus,24,plan row only,why a value that makes the divisor zero stays excluded even after the factor cancels,drawing,-,sheet,little,little,-,rational expressions,medium,,
+math-6-12-04,math 6-12,math-grade-8,153,plan row only,Why shifting by the length of the repeating block makes the endless tails cancel,drawing,-,sheet,little,little,-,repeating decimals to fractions,high,,
+math-6-12-05,math 6-12,calculus,151,plan row only,Why a series can settle at one endpoint of the interval and not at the other,sheet,-,moves,little,much,Add terms one by one at each endpoint and watch the sums settle or run away.,series convergence interval,medium,moves,much
+math-6-12-06,math 6-12,math-grade-7,32,plan row only,nothing,none,-,sheet,none,little,-,proportional relationships,medium,,
+math-6-12-07,math 6-12,math-grade-6,94,plan row only,nothing,none,-,sheet,none,none,-,decimal and division algorithms,high,,
+math-6-12-08,math 6-12,algebra-ii,80,plan row only,An exponent that is not a whole number and sits somewhere between two known powers,moves,many tries,drawing,little,much,Try exponents between two whole numbers and see the power land above or below the target each time.,exponents and logarithms,medium,,
+math-6-12-09,math 6-12,math-grade-7,43,plan row only,how thin circle slices rearrange into a near rectangle with half the circumference as its base,object,-,moves,little,much,Circle slices get thinner and slide into a shape that comes closer and closer to a rectangle.,circle area,medium,sheet,much
+math-6-12-10,math 6-12,math-grade-8,152,plan row only,That a cube root is the edge length of a cube with that volume,object,-,drawing,little,little,-,cube roots,medium,,
+science-K-2-01,science K-2,science-grade-2,26,written day,"One barrier has two test results and a width, and all must be held against two limits at once",sheet,-,drawing,little,little,-,fair test data comparison,medium,,
+science-K-2-02,science K-2,science-kindergarten,45,written day,what stays the same in a fair pair when only sun or shade changes,object,-,sheet,little,little,-,sunlight and warming,high,,
+science-K-2-03,science K-2,science-kindergarten,31,written day,That a fair pair keeps the same truck and line and changes only the push,sheet,-,object,little,little,-,fair tests and patterns,medium,,
+science-K-2-04,science K-2,science-grade-2,56,written day,Which two plants differ in only one thing and so make a fair pair,sheet,-,drawing,little,little,-,fair test one change,high,,
+science-K-2-05,science K-2,science-kindergarten,41,written day,that a plant takes in water and light but does not eat a meal,sheet,-,drawing,little,none,-,needs of living things,medium,,
+science-K-2-06,science K-2,science-grade-2,36,written day,"nothing hard, the materials are in the hand; the change is noticing one property at a time",object,-,sheet,much,none,-,testing material properties,high,object,none
+science-K-2-07,science K-2,science-grade-2,62,written day,Pollen getting picked up by the body at one flower and dropped at the next without anyone meaning it,object,-,drawing,much,much,"Slow close view: powder rubs onto the bee at one flower, rides, and some drops at the next.",pollination and seed travel,high,,
+science-K-2-08,science K-2,science-grade-2,34,written day,that feeling rough and being hard are two different tests,object,-,sheet,much,none,-,material properties,high,,
+science-K-2-09,science K-2,science-grade-1,58,written day,Which facts a picture can show and which only words can tell,drawing,-,sheet,little,little,-,animal parents and young,high,,
+science-K-2-10,science K-2,science-grade-2,60,written day,Powder too fine to notice rubbing onto a bee while it feeds and coming off on the next flower,moves,"too big, small, fast, slow or unsafe",object,little,much,"Slow close view: bee feeds, powder sticks to its hairs, rides, and rubs off on the next flower.",pollination and seed travel,medium,,
+science-3-5-01,science 3-5,science-grade-4,44,written day,the wave travels along while each marked point only moves back and forth near its place,moves,too fast,object,little,much,Pause and slow a wave to follow one tag bobbing in place while the peak travels on.,wave motion,high,,
+science-3-5-02,science 3-5,science-grade-4,18,written day,"That light passing, stopping or turning decides which surface gets warm",object,-,drawing,much,little,-,light paths and warming,high,,
+science-3-5-03,science 3-5,science-grade-3,54,written day,"What two photographs leave out, so they cannot prove a cause",sheet,-,drawing,little,little,-,fair test one change,medium,none,none
+science-3-5-04,science 3-5,science-grade-3,38,written day,"a whole plant life over months, with seeds starting a new plant and not returning to the dry one",sheet,-,moves,little,much,"Months of growth run in seconds, and a dropped seed starts a new plant as the old one dries.",plant life cycle,medium,,
+science-3-5-05,science 3-5,science-grade-5,83,written day,Why the same light looks fainter from farther away,drawing,-,object,little,much,Slide an equal patch away from the lamp and watch fewer spreading rays land on it.,star distance and brightness,medium,,
+science-3-5-06,science 3-5,science-grade-3,16,written day,That two equal pushes are really there when the box does not move,object,-,drawing,much,little,-,balanced forces,high,,
+science-3-5-07,science 3-5,science-grade-5,50,written day,warmth moving from the water up through a handle that looks unchanged,moves,hidden,object,little,much,Warmth spreads along a metal and a wooden handle side by side as the minutes pass.,heat conduction,medium,,
+science-3-5-08,science 3-5,science-grade-3,3,written day,That two equal pushes cancel so the box stays although both hands are pushing,object,-,drawing,much,little,-,balanced forces fair test,high,object,little
+science-3-5-09,science 3-5,science-grade-3,19,written day,That the pull weakens across an empty gap and may still be there when no lean is seen,object,-,moves,much,little,-,magnet force and distance,high,,
+science-3-5-10,science 3-5,science-grade-3,6,written day,keeping every feature of the push the same while only the direction changes,object,-,drawing,little,little,-,fair test planning,high,,
+science-6-12-01,science 6-12,earth-and-space-science,72,plan row only,How one narrow band can bury one town while the next stays nearly bare,drawing,-,moves,little,much,Hourly radar replay: the narrow band streams off the lake and stays over the same towns.,lake effect snow,medium,,
+science-6-12-02,science 6-12,science-grade-7,65,plan row only,A crystal pattern that keeps repeating compared with a large molecule that ends,drawing,-,object,little,much,"Zoom out: the molecule ends, while the crystal keeps repeating past every edge.",molecules and crystals,medium,drawing,much
+science-6-12-03,science 6-12,environmental-science,43,plan row only,how the kinds of small creatures found and the oxygen level add up to one judgment of stream health,sheet,-,drawing,little,little,-,water quality evidence,medium,,
+science-6-12-04,science 6-12,science-grade-7,86,plan row only,That the seed's stored food shrinks while an unseen gas leaves and the sprout grows,sheet,-,object,little,much,"Day by day the food store shrinks, the sprout grows and the gas line rises together.",cellular respiration in seeds,medium,,
+science-6-12-05,science 6-12,science-grade-7,5,written day,Gas that cannot be seen is still inside the puffed pouch and still counted by the scale,moves,hidden,drawing,little,much,Gas particles stay inside or cross the boundary while the scale reading holds or drops.,mass in closed systems,high,,
+science-6-12-06,science 6-12,environmental-science,24,plan row only,"how pore size between grains decides whether water soaks in, stays or runs off",object,-,drawing,little,much,"Water drains, clings or runs off as grain and pore size change in a cutaway of soil.",soil structure and water,medium,,
+science-6-12-07,science 6-12,earth-and-space-science,88,plan row only,"Whichever weather idea each student missed, such as how moving air makes a forecast",sheet,-,drawing,little,little,-,weather and forecasting reteach,low,,
+science-6-12-08,science 6-12,earth-and-space-science,4,plan row only,"The side view of the land that is hidden in flat contour lines, and how close lines become a steep slope",moves,hidden,sheet,little,much,Drag a cut line across contour lines and the side view and steepness redraw at once.,topographic map profiles,medium,,
+science-6-12-09,science 6-12,physics,71,plan row only,"which change of magnet or current induces current in the coil, tested again and again under fixed controls",object,-,moves,little,much,"Repeat controlled runs, changing magnet speed or coil turns, and watch the meter swing each time.",electromagnetic induction,medium,,
+science-6-12-10,science 6-12,science-grade-8,148,plan row only,How trait counts drift and shift over many generations when each run is partly chance,moves,many tries,object,much,much,"Trait counts change each generation; the student alters one input, reruns many times and compares runs.",natural selection simulation,high,moves,much
+ela-K-2-01,ela K-2,english-language-arts-grade-1,36,written day,"The order of the first events, since the visit, warning and promise can be mixed up",sheet,-,drawing,little,little,-,story events in order,high,,
+ela-K-2-02,ela K-2,english-language-arts-grade-2,136,written day,"which reason really supports the opinion, and the weak and strong sounds of the ending",sheet,-,object,little,little,-,opinion and reasons,medium,none,none
+ela-K-2-03,ela K-2,english-language-arts-kindergarten,103,written day,That the tree gives something and an arrow points to who uses it,drawing,-,object,none,little,-,tree needs and dependents,high,,
+ela-K-2-04,ela K-2,english-language-arts-grade-2,27,written day,How a fact in the child's own words ties back to one line in the article,sheet,-,drawing,little,little,-,facts and their sources,medium,,
+ela-K-2-05,ela K-2,english-language-arts-grade-1,56,written day,the moon sliding across the sky in one night against its lit shape changing over many days,moves,too slow,sheet,little,much,"Run one night to watch the moon cross the sky, then many days to watch its shape.",moon patterns,high,,
+ela-K-2-06,ela K-2,english-language-arts-grade-1,131,written day,"A nest hidden in a hollow space, and which details belong to one page, the other or both",drawing,-,sheet,little,little,-,comparing two texts,high,sheet,little
+ela-K-2-07,ela K-2,english-language-arts-grade-1,123,written day,Which character does what and in which order while the hurt bird is helped,drawing,-,sheet,little,little,-,story events in order,medium,sheet,little
+ela-K-2-08,ela K-2,english-language-arts-kindergarten,23,written day,that the people's belief about the bow changes when the woman explains,drawing,-,object,little,none,-,story turning point,medium,,
+ela-K-2-09,ela K-2,english-language-arts-kindergarten,36,written day,That a naming word and an action word join to tell what the weather is doing,object,-,drawing,little,little,-,nouns and verbs,high,,
+ela-K-2-10,ela K-2,english-language-arts-kindergarten,17,written day,nothing,none,-,object,none,none,-,speaking and listening check,high,,
+ela-3-5-01,ela 3-5,english-language-arts-grade-3,85,written day,nothing,none,-,sheet,none,none,-,reading check,high,none,none
+ela-3-5-02,ela 3-5,english-language-arts-grade-3,8,written day,nothing,none,-,sheet,none,none,-,story message response,high,,
+ela-3-5-03,ela 3-5,english-language-arts-grade-3,25,written day,"How spoken words, a picture and a labeled bar graph each add a different detail",drawing,-,sheet,none,little,-,reading a bar graph,medium,sheet,none
+ela-3-5-04,ela 3-5,english-language-arts-grade-5,141,plan row only,nothing,none,-,object,none,none,-,poetry reading and media,medium,,
+ela-3-5-05,ela 3-5,english-language-arts-grade-5,149,plan row only,nothing,none,-,none,none,none,-,essay conclusion,high,,
+ela-3-5-06,ela 3-5,english-language-arts-grade-5,34,plan row only,Which action was finished before another when perfect tenses are used,drawing,-,sheet,little,little,-,verb tense time order,medium,,
+ela-3-5-07,ela 3-5,english-language-arts-grade-5,155,plan row only,nothing,none,-,object,none,none,-,presentation rehearsal,high,none,none
+ela-3-5-08,ela 3-5,english-language-arts-grade-4,103,plan row only,Keeping the event patterns of three tales side by side,sheet,-,drawing,little,none,-,comparing folktales,high,,
+ela-3-5-09,ela 3-5,english-language-arts-grade-4,98,plan row only,nothing,none,-,none,none,none,-,reading a play check,high,none,none
+ela-3-5-10,ela 3-5,english-language-arts-grade-5,154,plan row only,nothing,none,-,sheet,none,none,-,presentation planning,high,,
+ela-6-12-01,ela 6-12,english-language-arts-grade-9,136,plan row only,The tone and speed of the Friar's and Nurse's talk when read on the page,object,-,sheet,little,little,-,reading a play aloud,medium,,
+ela-6-12-02,ela 6-12,english-language-arts-grade-8,64,plan row only,nothing,none,-,drawing,none,none,-,reading history texts,high,drawing,none
+ela-6-12-03,ela 6-12,english-language-arts-grade-12,110,plan row only,nothing,none,-,sheet,none,none,-,court opinions compared,high,,
+ela-6-12-04,ela 6-12,english-language-arts-grade-12,13,plan row only,nothing,none,-,none,none,none,-,narrative writing,high,,
+ela-6-12-05,ela 6-12,english-language-arts-grade-11,153,plan row only,nothing,none,-,none,none,none,-,reading satire check,high,,
+ela-6-12-06,ela 6-12,english-language-arts-grade-7,55,plan row only,nothing,none,-,sheet,none,none,-,reading and grammar check,high,,
+ela-6-12-07,ela 6-12,english-language-arts-grade-7,24,plan row only,nothing,none,-,none,none,none,-,reflective ending,high,none,none
+ela-6-12-08,ela 6-12,english-language-arts-grade-6,82,plan row only,nothing,none,-,none,none,none,-,reading aloud fluency,high,,
+ela-6-12-09,ela 6-12,english-language-arts-grade-12,70,plan row only,nothing,none,-,sheet,none,none,-,causal explanation in writing,high,,
+ela-6-12-10,ela 6-12,english-language-arts-grade-6,48,plan row only,nothing,none,-,sheet,none,none,-,argument from ancient laws,high,,
+social-K-2-01,social K-2,social-studies-grade-2,93,written day,That one claim has to stand on two separate facts from a source,sheet,-,none,little,none,-,claim and evidence,medium,,
+social-K-2-02,social K-2,social-studies-kindergarten,1,written day,nothing,none,-,object,none,none,-,asking questions,high,,
+social-K-2-03,social K-2,social-studies-grade-2,71,written day,Tracing a copied report back to the one person who saw it,sheet,-,drawing,little,little,-,tracing sources,high,,
+social-K-2-04,social K-2,social-studies-grade-2,77,written day,How a song or story travels with a person when it cannot be put in a bag,sheet,-,object,little,little,-,culture moves with people,medium,,
+social-K-2-05,social K-2,social-studies-grade-2,44,written day,nothing,none,-,sheet,none,none,-,people and land check,high,,
+social-K-2-06,social K-2,social-studies-grade-1,10,written day,What goes missing when one helper in a group does not do the job,object,-,drawing,little,none,-,group roles and rules,high,none,none
+social-K-2-07,social K-2,social-studies-kindergarten,34,written day,"That yesterday, today and tomorrow shift as each day passes, along with first, next and last",sheet,-,object,little,little,-,time order and calendar,medium,,
+social-K-2-08,social K-2,social-studies-grade-2,33,written day,nothing hard once the effect on people is linked to the help they got,drawing,-,sheet,little,none,-,disasters and helpers,medium,,
+social-K-2-09,social K-2,social-studies-grade-2,72,written day,"That culture includes things nobody can hold, such as songs, greetings and beliefs",sheet,-,object,little,little,-,parts of culture,high,,
+social-K-2-10,social K-2,social-studies-grade-2,39,written day,"That a food makes several stops, some far away, before a nearby shop sells it",sheet,-,drawing,little,little,-,farm to table chain,high,,
+social-3-5-01,social 3-5,social-studies-grade-3,48,written day,nothing,none,-,sheet,none,none,-,review and retry,high,,
+social-3-5-02,social 3-5,social-studies-grade-3,98,written day,How far apart 1565 and 1607 are and who was already there,sheet,-,drawing,little,little,-,colonial timeline and leaders,high,drawing,little
+social-3-5-03,social 3-5,social-studies-grade-5,17,written day,"Three different flows across the Atlantic at once, with people forced on one of them",drawing,-,sheet,little,little,-,trade routes on a map,high,,
+social-3-5-04,social 3-5,social-studies-grade-3,8,written day,laying the strip end to end to turn a map distance into whole bar lengths,object,-,sheet,little,little,-,map scale and features,high,sheet,little
+social-3-5-05,social 3-5,social-studies-grade-4,58,written day,Why a pit cut through layers means depth no longer tells which find is older,drawing,-,object,little,much,"Layers settle one by one, a pit is dug and refilled, and an object ends up out of order.",archaeology layers and dating,medium,,
+social-3-5-06,social 3-5,social-studies-grade-3,47,written day,nothing,none,-,sheet,none,none,-,local government check,high,none,none
+social-3-5-07,social 3-5,social-studies-grade-5,19,written day,nothing,none,-,sheet,none,none,-,slavery and denied rights,high,,
+social-3-5-08,social 3-5,social-studies-grade-3,96,written day,"How an old, oddly shaped map and a modern map show the same coast",sheet,-,drawing,little,much,"The 1600s map fades into the modern one with the coast lined up, so labels visibly appear and vanish.",comparing old and new maps,high,,
+social-3-5-09,social 3-5,social-studies-grade-4,34,written day,What a national total can and cannot tell about one shop,sheet,-,drawing,little,none,-,claim and evidence,medium,,
+social-3-5-10,social 3-5,social-studies-grade-5,75,written day,nothing,none,-,sheet,none,none,-,review and retry,high,,
+social-6-12-01,social 6-12,world-history-i,104,plan row only,nothing,none,-,sheet,none,none,-,Catholic Counter-Reformation,medium,sheet,little
+social-6-12-02,social 6-12,world-geography-and-ancient-civilizations-i,18,written day,That one change helps one group and burdens another while an old practice goes on,sheet,-,drawing,little,little,-,continuity and change,high,,
+social-6-12-03,social 6-12,us-history-i,14,plan row only,how the armies moved across the map from 1775 to 1777 and why Saratoga mattered,moves,moves,drawing,little,much,"Armies move across the map by date from Lexington to Saratoga, paused at each turning point.",war campaigns on maps,medium,drawing,much
+social-6-12-04,social 6-12,world-geography-and-ancient-civilizations-ii,121,plan row only,How Rome's place on a river in the middle of the sea helped its power,drawing,-,sheet,little,little,-,Rome geography,high,,
+social-6-12-05,social 6-12,world-history-ii,82,plan row only,nothing,none,-,sheet,none,none,-,historical viewpoints,high,,
+social-6-12-06,social 6-12,psychology,44,plan row only,what each kind of drug changes in the gap between two nerve cells,moves,hidden,drawing,much,much,"Messengers cross the gap, then a drug copies them, blocks the receptor or stops their return.",synapse and drug action,high,,
+social-6-12-07,social 6-12,world-history-i,101,plan row only,nothing,none,-,sheet,none,none,-,historical significance,medium,,
+social-6-12-08,social 6-12,civics-government-and-civic-life,74,plan row only,nothing,none,-,none,none,none,-,civic argument writing,high,,
+social-6-12-09,social 6-12,world-history-i,52,plan row only,where the Mongol fleets came from and why crossing to Japan failed twice,drawing,-,sheet,little,little,-,medieval Japan,medium,,
+social-6-12-10,social 6-12,world-geography-and-ancient-civilizations-ii,116,plan row only,How the clock and the calendar date change around a turning Earth and at the date line,moves,"too big, small, fast, slow or unsafe",object,little,much,"Earth turns, every zone's clock advances, and the new date spreads west from the date line.",time zones and date line,medium,,
+arts-01,arts,music-grades-9-to-12,122,plan row only,nothing,none,-,none,none,none,-,choosing concert pieces,high,,
+arts-02,arts,music-grades-6-to-8,87,plan row only,holding the place in the twelve-bar pattern while playing,object,-,sheet,much,little,-,twelve-bar pattern,high,,
+arts-03,arts,dance-grades-9-to-12,207,plan row only,What ballet mixed with loose popular dance looks like in moving bodies,moves,moves,object,much,much,Dancers shift from upright ballet lines to loose popular steps; students replay the exact moment of change.,dance style blending,high,,
+arts-04,arts,dance-grades-3-to-5,120,plan row only,How one changed movement makes the idea of a dance clearer,object,-,moves,much,little,-,revising a dance,high,,
+arts-05,arts,visual-arts-grades-9-to-12,158,plan row only,nothing,none,-,object,none,none,-,art show closing,high,none,none
+arts-06,arts,music-grades-9-to-12,244,plan row only,Hearing and naming an interval or chord quickly from its notes,moves,many tries,object,little,much,"Each new chord appears and sounds, the student names it, hears the answer checked and gets another.",intervals and chords,medium,,
+arts-07,arts,media-arts-grades-9-to-12,195,plan row only,nothing,none,-,none,none,none,-,class gallery showing,high,,
+arts-08,arts,dance-grades-3-to-5,153,plan row only,"particles packed and fixed in a solid, sliding in a liquid and spread far apart in a gas",moves,hidden,object,little,much,"Particles shake in place, slide past each other or fly apart as the state changes.",particles of matter,medium,,
+arts-09,arts,music-grades-9-to-12,455,plan row only,Hearing the written pitch and rhythm in the head before singing it,object,-,moves,much,much,"A singer practising alone sees the sung pitch land above, below or on each written note, then retries.",sight singing and rhythm,high,,
+arts-10,arts,theater-grades-3-to-5,30,plan row only,nothing,object,-,none,much,none,-,live scene performance,high,,
+arts-11,arts,media-arts-grades-9-to-12,152,plan row only,nothing,none,-,object,none,none,-,media art showing,high,,
+arts-12,arts,theater-grades-k-to-2,109,plan row only,Linking a character's feeling to one's own life through acting,object,-,drawing,little,none,-,character feelings,medium,,
+arts-13,arts,dance-grades-9-to-12,24,plan row only,nothing,none,-,none,none,none,-,healthy habits,high,,
+arts-14,arts,music-grades-9-to-12,208,plan row only,how the returning section and the contrasting sections are laid out across music that goes by once,object,-,sheet,little,little,-,musical form,medium,,
+arts-15,arts,music-grades-9-to-12,462,plan row only,nothing,none,-,none,none,none,-,critique portfolio,high,none,none
+other-01,other,english-language-development-grades-6-to-8,302,plan row only,Why two short sides cannot meet when the third side is too long,object,-,moves,little,much,Change one side length and watch the two short sides swing and meet or fail to meet.,triangle side lengths,medium,,
+other-02,other,career-exploration-grades-6-to-8,34,written day,where work piles up and why speeding one station does not speed the whole line,object,-,moves,little,much,"Change one station's time, rerun the line and watch the waiting pile grow, shrink or move.",production bottleneck,medium,,
+other-03,other,social-and-emotional-learning-grades-k-to-2,44,written day,"Keeping the whole sequence going: say no, then walk all the way to a grown-up",object,-,drawing,much,none,-,refusal and getting help,high,,
+other-04,other,computer-science-grade-12,30,plan row only,How values change line by line inside code that is only read on paper,sheet,-,moves,little,much,Step through the code one line at a time and watch each stored value change.,tracing program code,medium,,
+other-05,other,english-language-development-grades-3-to-5,82,plan row only,nothing,none,-,sheet,none,none,-,shared writing,medium,,
+other-06,other,english-language-development-grades-3-to-5,166,plan row only,nothing,none,-,sheet,none,none,-,group compromise talk,medium,,
+other-07,other,social-and-emotional-learning-grades-6-to-8,71,plan row only,How the same event feels to the other friend,object,-,drawing,little,none,-,seeing another view,medium,,
+other-08,other,english-language-development-grades-k-to-2,374,plan row only,nothing,none,-,sheet,none,none,-,language self-check,high,,
+other-09,other,physical-education-grades-9-to-12,188,plan row only,What a good short coaching cue looks and sounds like in a moving group,object,-,sheet,much,little,-,leading a group,medium,,
+other-10,other,social-and-emotional-learning-grades-9-to-12,189,plan row only,nothing,object,-,none,much,none,-,practicing kind responses,high,object,none
+other-11,other,health-grades-9-to-12,78,plan row only,nothing,none,-,sheet,none,none,-,warning signs and help,high,,
+other-12,other,social-and-emotional-learning-grades-k-to-2,134,plan row only,nothing,none,-,object,none,none,-,fair rules and thanks,high,,
+other-13,other,computer-science-grade-12,55,plan row only,nothing,none,-,sheet,none,none,-,computing year check,high,none,none
+other-14,other,health-grades-k-to-2,48,plan row only,nothing,none,-,sheet,none,none,-,setting a goal,high,,
+other-15,other,social-and-emotional-learning-grades-6-to-8,83,plan row only,nothing,none,-,sheet,none,none,-,decision making with friends,medium,,

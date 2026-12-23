@@ -132,6 +132,12 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
   `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
   calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
+- **Before a train opens** (the lead, 2026-12-22): a key fix is finished only when each page it edited has its small-change
+  read filed, and every written day in the train has its own read on file (a section's read does not count for its days).
+  Rewording a question also makes its day's read mark out of date: check that the picture notes still match the question, have
+  the day read, then refresh that day's mark only. Run `scripts/index.py --reports` on the whole train; course gates miss this.
+- **Marking after class** is about 15 minutes on an ordinary day for thirty children. Scored long writing may take more:
+  spread it over evenings and say the minutes on the page. Never cut what a check shows to save marking.
 - **Key reads** (the blind solve of every check item, scripts/keyread.py) run as a loop per unit, recipe in
   COURSE-RUN.md stage 5: prep checks first (printday, keypages, keyprep), round 1 reads every item with the blocking
   bar, fixes go through a page delta read before the blind reread of only the changed items, a unit still failing
