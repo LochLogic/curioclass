@@ -403,19 +403,19 @@ math-grade-4,u07-2,103,case,"s07-X103 6 × 1,352","Reserved exit, day 103. 8,112
 math-grade-4,u07-2,104,case,s07-X104 52 × 37,"Reserved exit, day 104. 1,924 in four parts.",written,
 math-grade-4,u07-2,105,case,"s07-X105 7 × 2,408","Reserved exit, day 105. 16,856 with zero tens.",written,
 math-grade-4,u07-2,106,case,s07-X106 63 × 48,"Reserved exit, day 106. 3,024 from four products.",written,
-math-grade-4,u07-3,,term,short record,Day 107. The algorithm that adds partial products as it goes.,planned,yes
-math-grade-4,u07-3,,term,estimate,review of math-kindergarten u08-3 day 159. Written before a large product on day 108.,planned,no
-math-grade-4,u07-3,,notation,Small number above a multiplication record,Day 107. Tens or hundreds kept from the product before.,planned,
-math-grade-4,u07-3,,model,Area model,review of math-grade-3 u02-2 day 27. Drawn and cut by the student on days 108 to 110.,planned,
-math-grade-4,u07-3,,routine,Round each amount to check a result,review of math-grade-3 u03-3 day 54. Before and after a large product on day 108.,planned,
-math-grade-4,u07-3,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written result 56,350 on day 108; facts on day 107.",planned,
-math-grade-4,u07-3,,investigation,"Two Records, One Product",Day 107. A list beside a short record.,planned,
-math-grade-4,u07-3,,investigation,Large Product Stories,"Day 108. One and two steps, with a chosen way.",planned,
-math-grade-4,u07-3,,investigation,"Repair and New Numbers, unit 7","Day 110. One repair box for each error A to E, then new-number problems.",planned,
-math-grade-4,u07-3,,case,s07-X107 6 × 274,"Reserved exit, day 107. 1,644 with a small 4 and a small 2.",planned,
-math-grade-4,u07-3,,case,s07-X108 38 rolls of 45 meters,"Reserved exit, day 108. 1,710 meters.",planned,
-math-grade-4,u07-3,,case,"s07-X110 5 × 1,738; start at 2 and add 9","Reserved exit, day 110. 8,690; 2, 11, 20, 29.",planned,
-math-grade-4,u07-3,,case,Unit 7 assessment items 1 to 4,"Reserved for day 109. Start at 7 and add 5; square, square, triangle; 2,306 × 4 = 9,224; 34 × 26 = 884.",planned,
+math-grade-4,u07-3,107,term,short record,Day 107. The algorithm that adds partial products as it goes.,written,yes
+math-grade-4,u07-3,108,term,estimate,review of math-kindergarten u08-3 day 159. Written before a large product on day 108.,written,no
+math-grade-4,u07-3,107,notation,Small number above a multiplication record,Day 107. Tens or hundreds kept from the product before.,written,
+math-grade-4,u07-3,108,model,Area model,review of math-grade-3 u02-2 day 27. Drawn and cut by the student on days 108 to 110.,written,
+math-grade-4,u07-3,108,routine,Round each amount to check a result,review of math-grade-3 u03-3 day 54. Before and after a large product on day 108.,written,
+math-grade-4,u07-3,107,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written result 56,350 on day 108; facts on day 107.",written,
+math-grade-4,u07-3,107,investigation,"Two Records, One Product",Day 107. A list beside a short record.,written,
+math-grade-4,u07-3,108,investigation,Large Product Stories,"Day 108. One and two steps, with a chosen way.",written,
+math-grade-4,u07-3,110,investigation,"Repair and New Numbers, unit 7","Day 110. One repair box for each error A to E, then new-number problems.",written,
+math-grade-4,u07-3,107,case,s07-X107 6 × 274,"Reserved exit, day 107. 1,644 with a small 4 and a small 2.",written,
+math-grade-4,u07-3,108,case,s07-X108 38 rolls of 45 meters,"Reserved exit, day 108. 1,710 meters.",written,
+math-grade-4,u07-3,110,case,"s07-X110 5 × 1,738; start at 2 and add 9","Reserved exit, day 110. 8,690; 2, 11, 20, 29.",written,
+math-grade-4,u07-3,109,case,Unit 7 assessment items 1 to 4,"Reserved for day 109. Start at 7 and add 5; square, square, triangle; 2,306 × 4 = 9,224; 34 × 26 = 884.",written,
 math-grade-4,u08-1,,term,remainder,Day 116. What is left when no more equal groups can be made. Smaller than the divisor.,planned,yes
 math-grade-4,u08-1,,term,partial quotient,Day 118. A number of groups taken away in one step.,planned,yes
 math-grade-4,u08-1,,term,quotient,review of math-grade-3 u04-1 day 64. Its meaning changes with the question on day 113.,planned,no
