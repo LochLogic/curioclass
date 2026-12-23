@@ -80,3 +80,22 @@ from_day,to_day,what,where,minutes,error,note
 53,55,s04-X53,Groups,5,,Returned inside the day 54 packet.
 54,55,s04-E1a s04-E1b s04-E1c s04-E2a s04-E2b s04-E3a s04-E3b,On your own,10,,Short answers are marked first. One reason with a note is rewritten.
 55,57,s04-X55,Groups,2,,The slip is read before day 57 and returned then.
+58,59,s05-X58,Warm-up,4,H,
+59,60,s05-X59,Warm-up,4,B,
+60,61,s05-X60,Warm-up,4,A,
+61,62,s05-X61,Warm-up,4,A,
+62,63,s05-X62,Warm-up,4,A,
+63,64,s05-X63,Warm-up,4,K,
+64,65,s05-X64,Warm-up,4,C,
+65,66,s05-X65,Warm-up,4,C,
+66,67,s05-X66,Warm-up,4,D,
+67,68,s05-X67,Warm-up,4,E,
+68,69,s05-X68,Warm-up,4,F,
+69,70,s05-X69,Warm-up,4,D,
+70,71,s05-X70,Warm-up,4,G,
+71,72,s05-X71,Warm-up,4,H,
+72,73,s05-X72,Warm-up,5,G,
+73,74,s05-X73,Warm-up,4,H,
+74,76,s05-X74,Groups,2,,Returned inside the day 75 packet.
+75,76,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E2d s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,On your own,9,,Short answers are marked first. One reason or label with a note is rewritten.
+76,77,s05-X76 s05-R1,Warm-up,4,,
