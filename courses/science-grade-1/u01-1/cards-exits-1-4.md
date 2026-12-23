@@ -72,7 +72,7 @@ Each says the frame softly, shows the spot number and supporting strip number, t
 
 ## Day 4 card: the pale moon (item s01-X4c)
 
-**Card 4c.** A rooftop with a chimney, drawn at lunchtime: a bright sky, the sun with short rays low on one side, and a pale moon drawn as a round shape with a dotted edge on the far side of the sky. A clock picture reading midday.
+**Card 4c.** A rooftop with a chimney, drawn at lunchtime: a bright sky, the sun with short rays high in the sky, and a pale half moon with a dotted edge low on one side. A clock picture reading midday.
 **Two touch cards:** a tick (yes); a cross (no).
 
 **s01-X4c.** Invented for practice. Look at the sky over this rooftop at lunchtime. Can the moon be in the day sky? Touch yes or no.
