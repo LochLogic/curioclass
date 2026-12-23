@@ -21,7 +21,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 - **Problem 1.** 1, 3, 5 and 7.
 - **Problem 2.** 1, 2, 5 and 6; two moons start each group of 4.
-- **Problem 3.** a clap; three full repeats end at place 15.
+- **Problem 3.** 6, 12 and 18; each full repeat has 6 parts, and the snap ends it.
 - **Problem 4.** the second repeat has only one star; circle, star, star, three times.
 - **Finished early.** any repeat of 3 that ends in a star.
 
