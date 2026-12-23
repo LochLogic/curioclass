@@ -15,7 +15,7 @@ Each student writes a short report on one society, Maya, Moche or Nazca. The rep
 
 **Before day 151.** Print the matching More sources sheets.
 
-**The Report check.** It is a strip of seven rows on Your report. On most days you stop at every desk for about 20 to 40 seconds. Tick a row that is ready. Circle one that is not, and write one or two words. That is your written feedback.
+**The Report check.** It is a strip of seven rows on Your report. Each day you stop at every desk for 20 to 25 seconds, 10 to 13 minutes in all. Tick a row that is ready. Circle one that is not, and write one or two words. That is your written feedback.
 
 | Day | Rows to tick or circle in class |
 |---|---|
@@ -26,6 +26,10 @@ Each student writes a short report on one society, Maya, Moche or Nazca. The rep
 | 153 | 2 and 7 |
 
 **After days 149 to 152.** Mark only the exit slips, about 12 minutes for thirty.
+
+**On days 151 and 153.** The second row is a quick look. For row 3 the student points to three credits and one dated source by living people. For row 2 the student has written a source number beside each part of life.
+
+**Who helps a stuck student?** A stuck student writes their name on the board, asks a partner, and goes on to the next part. After every ten desks, stop for three minutes and help the names on the board.
 
 **After day 153.** Mark the exit slips. Then look through the drafts for rows that still have no tick or circle, and fill them in. Together that is about 15 minutes.
 

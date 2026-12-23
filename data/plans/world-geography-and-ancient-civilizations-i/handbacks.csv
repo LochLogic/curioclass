@@ -734,5 +734,5 @@ from_day,to_day,what,where,minutes,error,note
 154,156,s11-E6-5,Return,0,F,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-6,Return,0,H,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-7,Return,0,O,One mark on the Report check. Returned with the report and the log.
-156,159,s11-X156,Return,0,,Read after class. Hand back when check 3 is returned.
-156,159,s11-X156b,Return,0,,Read after class. Hand back when check 3 is returned.
+156,157,s11-X156,Set-up,1,,"Hand back in the first minute of Set-up on day 157, the next class day, before the test sheets go out. Day 157 is a check on other societies, so the slip gives no help. Day 159 is too late and is full of check papers."
+156,157,s11-X156b,Set-up,0,,"Hand back in the first minute of Set-up on day 157, the next class day, before the test sheets go out. Day 157 is a check on other societies, so the slip gives no help. Day 159 is too late and is full of check papers."
