@@ -3007,3 +3007,15 @@ lanes", "The lanes") and ENGINES.md.
 - **Units not written yet are skipped by plan.py** (the lead, 2026-12-22): a unit is skipped only when it has no
   parts.csv row, every items.csv row it has is a readiness question, and it has no day page. The last day of a unit
   gives readiness questions for the next, which made every day of the unwritten unit fail as "no exit question".
+- **Opus writes, Sonnet fixes** (the lead, 2026-12-22, on Cory's test): on new days, Opus left about 0.9 hard faults a
+  day. Sonnet left about 1.8, and 2.6 in a second section with ten added checks in its brief. Sonnet applies a reader's
+  exact list and does table and data edits. This replaces the plan to make Sonnet the main writer if it held up.
+- **A key fix is finished only when the pages it edited are reread** (the lead, 2026-12-22): PR 1892 landed key fixes on
+  pages whose small-change reads had not been filed, so 244 pages went back to "changed since read" and the dashboard fell.
+- **No train carries a written day with no read on file** (the lead, 2026-12-22): ten World Geography I days had only a
+  section read filed. The changed-page count misses such a page, so both lists are checked before a train opens.
+- **Marking after class** (the lead, 2026-12-22; Cory approved fixing ELA grade 4): about 15 minutes on an ordinary day for
+  thirty children. Scored long writing may take more; its marking is spread over evenings and the page says how long.
+  What a check shows is never cut to save minutes. All times are estimates until a teacher has tried them.
+- **Main may reuse a pull request's gate run** (Cory, 2026-12-23): only when every file is identical, the run is green and
+  under a day old, and it ran every gate. Otherwise every gate runs. Deploys upload only documents that changed (PR 1895).
