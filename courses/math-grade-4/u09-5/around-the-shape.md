@@ -4,7 +4,7 @@ course: math-grade-4
 unit: 9.5
 version: draft, not yet taught
 credit: ours
-teacher_note: One copy for the class. Draw it on a large sheet, or show it. Students draw and write on scrap paper.
+teacher_note: Three copies for the room. Draw the figures on a large sheet, or show the page. Students draw and write on scrap paper.
 ---
 # Around the Shape
 

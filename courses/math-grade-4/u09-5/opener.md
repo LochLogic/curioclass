@@ -42,7 +42,7 @@ Before the exit on day 146, do not work with a slanted shape that has two differ
 
 ## Absent students
 
-A student who misses a saved part does it on the first day back that is not day 148, before seeing anyone's work. It takes the first ten minutes of On your own. Read it that evening. The student improves it in the next warm-up, or on day 149. If the day is day 148, the packet comes first, and the saved part waits for day 149.
+A student who misses a saved part does it on the first day back that is not day 148, before seeing anyone's work. It takes the first ten minutes of On your own. Read it that evening. The student improves it in the next warm-up, or on day 149. If the day is day 148, the packet comes first, and the saved part waits for day 149. That student reads quietly, away from the pages, while others improve Shape Sort.
 
 A student who was absent the day before and owes nothing sits with the small group and does problem 1 of the missed page. A missed exit is not made up, and its cell on the record stays blank. The steps for a student who misses the packet are below.
 
@@ -58,24 +58,24 @@ A student who was absent the day before and owes nothing sits with the small gro
 
 ## Marking
 
-The saved parts on days 146 and 147, and the packet on day 148, each take about 15 minutes after class for 30 students. On day 148 you also read the drawings in class, while students work. If you cannot, that day takes up to 25 minutes. Day 149 takes about 20 minutes and finishes the unit record. The first mark on a saved part stands. Only a circled drawing or reason from the packet can earn a new mark, on day 149. Record it as "shown after feedback."
+The saved parts on days 146 and 147, and the packet on day 148, each take about 15 minutes after class for 30 students. On day 148 you also read the drawings and question 2 in class, while students work. If you cannot, that day takes up to 33 minutes. Day 149 takes about 15 minutes and finishes the unit record, because you read the rewritten parts in class. The first mark on a saved part stands. Only a circled drawing or reason from the packet can earn a new mark, on day 149. Record it as "shown after feedback."
 
 ## Reading the packet on day 148
 
-In class, circle each drawing in 1(a) that is not shown. Look for these things.
+In class, circle each part of 1(a) and question 2 that is not shown. For 1(a), look for these things.
 
 - The line has two arrows, the ray has one, and the segment has none.
 - The acute angle is smaller than a right angle. The right angle fits a paper corner. The obtuse angle is between a right angle and a straight angle.
 - The parallel lines keep an even space. The perpendicular lines cross at a right angle.
 
-After class, read question 2 and the two parts of question 4 that need a judgment.
+Read question 2 in class, and the two parts of question 4 after class.
 
 - **2(a)** The arc crosses 2 spaces, and both points on the circle are marked.
 - **2(b)** 360 ÷ 9 = 40 and 2 × 40 = 80, or 80 degrees is 80 of the 360 equal turns.
 - **2(c)** One degree is one of 360 equal turns in a full turn.
 - **2(d)** No, because the opening, or the turn, is the same.
-- **4(a)** The angles that were added make the whole angle and do not overlap.
-- **4(f)** The new ray is 118 degrees from the start ray, and h is between the pointer and the new ray.
+- **4(a)** The right angles are named. "Together they make AOD" or "they do not overlap" is enough.
+- **4(f)** The new ray is 118 degrees from the start ray, or a clear sketch past a right angle, and h is between the pointer and the new ray.
 
 ## The repair box number
 
