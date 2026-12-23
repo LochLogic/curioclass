@@ -10,5 +10,5 @@ from_day,to_day,what,where,minutes,error,note
 44,45,s03-W44,claim revision,5,,"the closing claim with written feedback, marked after day 44; revised before the assessment and scored in A2d (K2)"
 44,45,s03-P44-1 s03-P44-2 s03-P44-3,assessment,0,,"the revised map with its feedback note and discussion detail, kept in the folder by the teacher and scored as A2 after class on day 45 (K2)"
 44,46,s03-X44-v2,feedback,0,P,day 44 exit returned with the assessment; a P miss joins the P response group
-45,46,s03-A1-v2 s03-A2-v2 s03-A2a s03-A2b-v2 s03-A2d s03-A3-v2 s03-A4 s03-A5a s03-A5b s03-A6,feedback,5,,"the marked assessment, by component; response groups from the marks"
+45,46,s03-A1-v2 s03-A2-v2 s03-A2a s03-A2b-v2 s03-A2d s03-A3-v2 s03-A4 s03-A5a s03-A5b s03-A6,feedback,10,,"the marked assessment, by component; the A2a, A2b and A2d key read aloud first; response groups from the marks"
 46,49,s03-X46-v2,feedback,0,H,"day 46 exit returned on day 49, the respond day after course-level check 1; an H miss joins the timeline group"
