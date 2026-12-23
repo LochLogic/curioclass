@@ -17,7 +17,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.60in;box-sizing:border-box;padding-top:0.30in;line-height:1.1"><strong>Equation:</strong></div>
 
-<div style="height:1.7in"></div>
+<div style="height:3.4in"></div>
 
 <div style="border-bottom:1px solid #000;height:0.60in;box-sizing:border-box;padding-top:0.30in;line-height:1.1"><strong>Plants now:</strong></div>
 

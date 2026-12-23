@@ -14,9 +14,11 @@ This key is for the teacher only. Keep it in the teacher folder. The class recor
 
 ## Teacher: how to mark
 
-Write 2 when everything in the look-for column is there. Write 0 when any of it is missing. Leave a blank only when the student had no time to try. Any true method counts. One error costs one part only. When a later part uses a wrong number from an earlier one, judge it by the student’s own number. Write "help" beside a mark only when the help was with the math.
+Write 2 when everything in the look-for column is there. Write 0 when any of it is missing. Leave a blank only when the student had no time to try. Any true method counts. A missing unit word costs nothing, except in G1, which asks for the unit. One error costs one part only. When a later part uses a wrong number from an earlier one, judge it by the student’s own number. Write "help" beside a mark only when the help was with the math.
 
-On the record, write one mark in each cell. For a 0, write the error letter beside it.
+There is no large print of form 2. For a child who needs large print and was absent, copy the form 2 sheets at 129 percent on 11 by 17 inch paper, read each question aloud, and give blank paper for the work. The look-fors do not change. On that copy, the dot in C4 (b) is 3.5 cm from 0.
+
+Put marks straight on the class record. When a whole item is right, write one 2 across its cells. When a part is wrong, write 0 and the error letter in its cell. On the student’s page, circle one line that can be made better, and write the box name at the top. Write no other note.
 
 ## Teacher: answers and look-fors, day 153
 
@@ -54,8 +56,8 @@ On the record, write one mark in each cell. For a 0, write the error letter besi
 | C3 (a) | 35, then 35/6 | 24, then 24/5 | Both gaps are right. 5&nbsp;5/6 (form 2: 4&nbsp;4/5) counts. | 35/42 (form 2: 24/40): G |
 | C3 (b) | 5/6 is five sixths, and 7 groups of 5 sixths make 35 sixths. | 3/5 is three fifths, and 8 groups of 3 fifths make 24 fifths. | It tells that the fraction is a number of unit parts, and that the groups are counted. Repeated adding or a drawing counts. | None |
 | C4 (a) | 0.37, 1.09 and 3/10 | 0.48, 2.06 and 9/10 | All three. 30/100 counts for 0.3 (form 2: 90/100). | 1.9 (form 2: 2.6): J. 3/100 (form 2: 9/100): H |
-| C4 (b) | 8.3 cm from 0 | 2.7 cm from 0 | The dot is between 0.8 and 0.9, nearer 0.8 (form 2: between 0.2 and 0.3, nearer 0.3). | On another tenth, or on the wrong side of the middle of the space: AC |
-| C5 (a) | &gt;, = and &lt; | &gt;, = and &lt; | All three signs. | 0.6 &lt; 0.57 (form 2: 0.3 &lt; 0.28): I. 3.07 &gt; 3.4 (form 2: 5.08 &gt; 5.2): J |
+| C4 (b) | 8.3 cm from 0 (large print: 16.6 cm) | 2.7 cm from 0 | The dot is between 0.8 and 0.9, nearer 0.8 (form 2: between 0.2 and 0.3, nearer 0.3). | On another tenth, or on the wrong side of the middle of the space: AC |
+| C5 (a) | &gt;, = and &lt; | &gt;, = and &lt; | All three signs. | 0.6 &lt; 0.57 (form 2: 0.3 &lt; 0.28): I. 0.1 &lt; 0.10 (form 2: 0.40 &gt; 0.4): I. 3.07 &gt; 3.4 (form 2: 5.08 &gt; 5.2): J |
 | C5 (b) | 0.6 is 60 hundredths, and 60 is more than 57. | 0.3 is 30 hundredths, and 30 is more than 28. | A true reason about size. "It has fewer digits" does not count. | "57 is more than 6" (form 2: "28 is more than 3"): I |
 | C5 (c) | No. The tanks may be different sizes. | No. The bags may be different sizes. | It says no, or not sure, and tells that the two wholes may not match. | "Yes, 0.80 is more than 0.65" (form 2: "0.75 is more than 0.55"): Z |
 
@@ -65,7 +67,7 @@ On the record, write one mark in each cell. For a 0, write the error letter besi
 
 | Item | Answer, form 1 | Answer, form 2 | Look for all of this | Wrong answers to name |
 | :-- | :-- | :-- | :-- | :-- |
-| D1 | 28,000 + 1,400 + 560 + 21 = 29,981 | 12,000 + 4,200 + 240 + 36 = 16,476 | Four true partial products and the total, shown with a labeled rectangle or with equations. | 28 + 14 + 56 + 21 = 119 (form 2: 12 + 42 + 24 + 36 = 114): N. A total with a part missing: O |
+| D1 | 28,000 + 1,400 + 560 + 21 = 29,981 | 12,000 + 4,200 + 240 + 36 = 16,476 | Every partial product is true and is shown, most often these four, and the total is right. A labeled rectangle or equations both count. | 28 + 14 + 56 + 21 = 119 (form 2: 12 + 42 + 24 + 36 = 114): N. A total with a part missing: O |
 | D2 (a) | 1,500 + 200 + 240 + 32 = 1,972 | 2,400 + 180 + 280 + 21 = 2,881 | True parts and the total, shown with a labeled rectangle or with equations. Two parts count, such as 58 × 30 and 58 × 4. | 1,532 (form 2: 2,421), only two of the four parts: O |
 | D2 (b) | 240 = 8 × 30: the 8 ones in 58 and the 3 tens in 34. | 180 = 60 × 3: the 6 tens in 67 and the 3 ones in 43. | The two numbers make one of the student's own parts. Each is matched to its place in a factor. | 24 = 8 × 3, "from 58 and 34" (form 2: 18 = 6 × 3): N |
 
@@ -76,7 +78,7 @@ On the record, write one mark in each cell. For a 0, write the error letter besi
 | E1 | 600 + 4 = 604 | 900 + 6 = 906 | The quotient is right, and at least two steps or a rectangle show it. | 64 (form 2: 96): S |
 | E2 (a) | 2,788, remainder 1 | 2,417, remainder 2 | The quotient and the remainder are right, and the steps show them. | 2,787, remainder 4 (form 2: 2,416, remainder 5): T. 278, remainder 1 (form 2: 241, remainder 2): S |
 | E2 (b) | 3 × 2,788 + 1 = 8,365 | 3 × 2,417 + 2 = 7,253 | One true equation with the student's own numbers. If those numbers do not give the dividend, count an honest check that says so. | 3 × 2,788 = 8,365 (form 2: 3 × 2,417 = 7,253), the remainder left out: T |
-| E2 (c) | 1 is less than 3. | 2 is less than 3. | The remainder is compared with the size of a group. | None |
+| E2 (c) | 1 is less than 3. | 2 is less than 3. | The remainder is compared with the size of a group. The student’s own remainder counts when it is less than 3. | None |
 
 ### Part F, one project problem
 
@@ -91,8 +93,8 @@ On the record, write one mark in each cell. For a 0, write the error letter besi
 | Item | Answer, form 1 | Answer, form 2 | Look for all of this | Wrong answers to name |
 | :-- | :-- | :-- | :-- | :-- |
 | G1 (a) | 184 square feet | 182 square feet | The number and a square unit. | 62 (form 2: 66): W |
-| G1 (b) | 62 feet | 66 feet | The number and a length unit. | 31 (form 2: 33), only two sides: X. 184 (form 2: 182) when (a) is 62 (form 2: 66): W, marked once at (a) |
-| G2 | 9 × s = 387, so s = 43 feet | 8 × s = 272, so s = 34 feet | The equation is true to the garden, and the side is right. 387 ÷ 9 = s counts. | 378 (form 2: 264), the side taken away: W |
+| G1 (b) | 62 feet | 66 feet | The number and a length unit. | 31 (form 2: 33), only two sides: X. 184 (form 2: 182) when (a) is 62 (form 2: 66): W, marked once at (a). 184 (form 2: 182) when (a) is right: W, marked here |
+| G2 | 9 × s = 387, so s = 43 feet | 8 × s = 272, so s = 34 feet | The equation is true to the garden, and the side is right. 387 ÷ 9 = s counts (form 2: 272 ÷ 8 = s). Any letter or a blank counts. | 378 (form 2: 264), the side taken away: W |
 | G3 | 88 ÷ 2 = 44, and 44 − 27 = 17 meters | 94 ÷ 2 = 47, and 47 − 29 = 18 meters | The side is right, and the work shows it. | 61 (form 2: 65), one long side taken away and no more: X |
 
 When a student switches area and perimeter in G1, write 0 at (a) with W. Count (b) as 2 if its number is the right area with no other error.
@@ -125,13 +127,13 @@ A student with everything right gets "go further" in place of a box. One slip in
 
 | Box | What went wrong | Try |
 | :-- | :-- | :-- |
-| Cut and Group | The parts were cut, but only the bottom number stayed. Both numbers change. 2/5 = 4/10. | 4/12. Each part is one fourth as big. |
+| Cut and Group | The parts were cut, but the bottom number stayed the same. Both numbers change. 3/5 = 6/10. | 4/12. Each part is one fourth as big. Then 4/6 = 2/3. |
 | Compare | The jugs may be different sizes. | Ben, because 2/3 = 8/12, and 8/12 is more than 5/12. If the paths are different lengths, we cannot tell. |
 | Mixed Numbers | The smaller part was taken from the larger, and no whole was opened. The answer is 2&nbsp;2/4. | 3&nbsp;3/5. Then 3&nbsp;7/5 = 4&nbsp;2/5. |
 | Times | The size of the parts was multiplied too. There are 6 fifths. | 25, then 25/6 = 4&nbsp;1/6. |
 | Decimals | The digits were read as whole numbers. 0.4 is 40 hundredths. | 2.03. 0.9 &gt; 0.87. The dot is 4.5 cm from 0, in the middle between 0.4 and 0.5. |
 
-| Line | True, or the right number |
+| Line | True, or written right |
 | :-- | :-- |
 | 1 | 4/8 |
 | 2 | 3/8 &lt; 3/5, because eighths are smaller than fifths |
@@ -146,7 +148,7 @@ Go further: "Which is closer to 1: 7/8, 0.9 or 11/12?" 11/12, because 1/12 is le
 
 | Box | What went wrong | Try |
 | :-- | :-- | :-- |
-| Exchanges | The smaller digit was taken from the larger in each place. The answer is 1,546. | 45,825. Such as 1 hundred became 9 tens and 10 ones. |
+| Exchanges | The smaller digit was taken from the larger in each place. The answer is 1,546. | 45,825. Such as 1 hundred became 9 tens and 10 ones. Then 44,434. |
 | Products | Two of the four parts are missing, 100 and 120. | 600 + 210 + 120 + 42 = 972 |
 | Quotients | The 0 in the tens place was lost. 4 × 36 is only 144. | 707. Then 653, remainder 3. 5 × 707 = 3,535, and 4 × 653 + 3 = 2,615. |
 | Steps | The 30 pens that were given away are still counted. | 126 − 45 = 81. 81 ÷ 6 = 13, remainder 3, so 14 pages. Such as 7 × 20 = 140, and 140 − 50 = 90, which is near 81. |

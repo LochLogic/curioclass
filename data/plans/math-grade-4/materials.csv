@@ -524,33 +524,33 @@ Scrap paper,157,157 158 159 160,student desk,student,,no
 Math folder,157,157 158 159 160,student desk,student,,no
 Wall list,157,157 158 159 160,wall,room,,no
 Practice card,156,156 157 158 159 160,math folder,student,"One blank index card. Written on day 156, turned over on day 160.",no
-Class record,152,152 153 154 155 156 157 158 159 160,teacher folder,room,1 copy of the Course Check 3 class record. The day 152 pile goes beside part A. courses/math-grade-4/u09-5/key-check-three-record.md,no
-"Course Check 3, part A",153,153 156,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three.md",yes 153
+Class record,152,152 153 154 155 156,teacher folder,room,1 copy of the Course Check 3 class record. The day 152 pile goes beside part A. courses/math-grade-4/u09-5/key-check-three-record.md,no
+"Course Check 3, part A",153,153 156,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three.md",yes 154
 "Course Check 3, form 2, part A",153,153 155,teacher folder,student,"3 copies, for students who were absent on day 153. courses/math-grade-4/u09-5/check-three-form-two.md",yes 155
-"Course Check 3, large print, part A",153,153 156,teacher folder,student,For students who need large print. courses/math-grade-4/u09-5/check-three-large.md,yes 153
-"Course Check 3, part B",153,153 154 155,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three-b.md",yes 153
+"Course Check 3, large print, part A",153,153 156,teacher folder,student,For students who need large print. courses/math-grade-4/u09-5/check-three-large.md,yes 154
+"Course Check 3, part B",153,153 154 155,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three-b.md",yes 154
 "Course Check 3, form 2, part B",153,153 155,teacher folder,student,"3 copies, for students who were absent on day 153. courses/math-grade-4/u09-5/check-three-form-two-b.md",yes 155
-"Course Check 3, large print, part B",153,153 154 155,teacher folder,student,"For students who need large print. courses/math-grade-4/u09-5/check-three-large-b.md and check-three-large-b2.md, two sheets",yes 153
+"Course Check 3, large print, part B",153,153 155,teacher folder,student,"For students who need large print. courses/math-grade-4/u09-5/check-three-large-b.md and check-three-large-b2.md, two sheets",yes 154
 "Course Check 3, part C",153,153 154 155,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three-c.md",yes 154
 "Course Check 3, form 2, part C",153,153 155,teacher folder,student,"3 copies, for students who were absent on day 153. courses/math-grade-4/u09-5/check-three-form-two-c.md",yes 155
-"Course Check 3, large print, part C",153,153 154 155,teacher folder,student,"For students who need large print. courses/math-grade-4/u09-5/check-three-large-c.md and check-three-large-c2.md, two sheets",yes 154
-"Course Check 3, part D",154,154 156,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three-d.md",yes 154
+"Course Check 3, large print, part C",153,153 155,teacher folder,student,"For students who need large print. courses/math-grade-4/u09-5/check-three-large-c.md and check-three-large-c2.md, two sheets",yes 154
+"Course Check 3, part D",154,154 156,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three-d.md",yes 155
 "Course Check 3, form 2, part D",154,154 156,teacher folder,student,"3 copies, for students who were absent on day 154. courses/math-grade-4/u09-5/check-three-form-two-d.md",yes 156
-"Course Check 3, large print, part D",154,154 156,teacher folder,student,"For students who need large print. courses/math-grade-4/u09-5/check-three-large-d.md and check-three-large-d2.md, two sheets",yes 154
+"Course Check 3, large print, part D",154,154 156,teacher folder,student,"For students who need large print. courses/math-grade-4/u09-5/check-three-large-d.md and check-three-large-d2.md, two sheets",yes 155
 "Course Check 3, part E",154,154 156,teacher folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/check-three-e.md",yes 155
 "Course Check 3, form 2, part E",154,154 156,teacher folder,student,"3 copies, for students who were absent on day 154. courses/math-grade-4/u09-5/check-three-form-two-e.md",yes 156
 "Course Check 3, large print, part E",154,154 156,teacher folder,student,For students who need large print. courses/math-grade-4/u09-5/check-three-large-e.md,yes 155
-"Course Check 3, part F",154,154 156,teacher folder,student,"30 copies, one side. Print at 100 percent. courses/math-grade-4/u09-5/check-three-f.md",yes 154
+"Course Check 3, part F",154,154 156,teacher folder,student,"30 copies, one side. Print at 100 percent. courses/math-grade-4/u09-5/check-three-f.md",yes 155
 "Course Check 3, form 2, part F",154,154 156,teacher folder,student,"3 copies, for students who were absent on day 154. courses/math-grade-4/u09-5/check-three-form-two-f.md",yes 156
-"Course Check 3, large print, part F",154,154 156,teacher folder,student,For students who need large print. courses/math-grade-4/u09-5/check-three-large-f.md,yes 154
+"Course Check 3, large print, part F",154,154 156,teacher folder,student,For students who need large print. courses/math-grade-4/u09-5/check-three-large-f.md,yes 155
 "Course Check 3, part G",154,154 156,teacher folder,student,"30 copies, one side. Print at 100 percent. courses/math-grade-4/u09-5/check-three-g.md",yes 155
 "Course Check 3, form 2, part G",154,154 156,teacher folder,student,"3 copies, for students who were absent on day 154. courses/math-grade-4/u09-5/check-three-form-two-g.md",yes 156
 "Course Check 3, large print, part G",154,154 156,teacher folder,student,For students who need large print. courses/math-grade-4/u09-5/check-three-large-g.md,yes 155
-Course Check 3 Key and Record,153,153 154 155 156,teacher folder,room,"1 copy, for the teacher only. courses/math-grade-4/u09-5/key-check-three.md",no
+Course Check 3 Key and Record,153,153 154 155 156 157 158 159 160,teacher folder,room,"1 copy, for the teacher only. courses/math-grade-4/u09-5/key-check-three.md",no
 Correct the Record,155,155,math folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/correct-the-record.md",no
 Fix and Go Further 3,156,156,math folder,student,"30 copies, two sides. Print at 100 percent. courses/math-grade-4/u09-5/fix-and-go-further-three.md",no
-"Exit slip, day 155",155,155 156,teacher folder,student,"15 pages, two slips to a page. Handed back on day 156. courses/math-grade-4/u09-5/exit-155.md",no
-"Exit slip, day 156",156,156 157,teacher folder,student,"15 pages, two slips to a page. Handed back on day 157. courses/math-grade-4/u09-5/exit-156.md",no
+"Exit slip, day 155",155,155,teacher folder,student,"15 pages, two slips to a page. Handed back on day 156. courses/math-grade-4/u09-5/exit-155.md",no
+"Exit slip, day 156",156,156,teacher folder,student,"15 pages, two slips to a page. Handed back on day 157. courses/math-grade-4/u09-5/exit-156.md",no
 Straight edge,153,153,student desk,student,"A ruler, or the edge of a folded sheet.",no
 Times table card,154,154 155 156,teacher desk,student,Only for students who use one.,no
 Math folder,153,153 154 155 156,desks,student,Put away on days 153 and 154. Laid on the tables by box on days 155 and 156.,no

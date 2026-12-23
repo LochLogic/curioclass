@@ -31,6 +31,8 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.65in;box-sizing:border-box;padding-top:0.35in;line-height:1.1"></div>
 
+<div style="border-bottom:1px solid #000;height:0.65in;box-sizing:border-box;padding-top:0.35in;line-height:1.1"></div>
+
 <p style="margin:0.2in 0 .03in;line-height:1.25"><b>(c)</b> Tell how you know that the remainder cannot make another group.</p>
 
 <div style="border-bottom:1px solid #000;height:0.70in;box-sizing:border-box;padding-top:0.40in;line-height:1.1"></div>

@@ -41,7 +41,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.60in;box-sizing:border-box;padding-top:0.30in;line-height:1.1"><strong>Equation:</strong></div>
 
-<div style="height:0.6in"></div>
+<div style="height:1.9in"></div>
 
 <div style="border-bottom:1px solid #000;height:0.60in;box-sizing:border-box;padding-top:0.30in;line-height:1.1"><strong>Side:</strong></div>
 
@@ -49,7 +49,7 @@ credit: ours
 
 <svg viewBox="0 0 356 192" width="3.56in" style="display:block;max-width:100%;margin:.04in 0" role="img" aria-label="A level rectangle, not drawn to size. Top side: 27 meters." xmlns="http://www.w3.org/2000/svg"><text x="130.0" y="24.0" font-size="24" text-anchor="middle">27 meters</text><rect x="2.0" y="32.0" width="255.9" height="153.5" fill="#fff" stroke="#000" stroke-width="1.6"/></svg>
 
-<div style="height:1.2in"></div>
+<div style="height:2.5in"></div>
 
 <div style="border-bottom:1px solid #000;height:0.60in;box-sizing:border-box;padding-top:0.30in;line-height:1.1"><strong>Side:</strong></div>
 
