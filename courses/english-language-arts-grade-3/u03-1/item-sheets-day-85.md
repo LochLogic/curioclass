@@ -39,7 +39,7 @@ Ada hid the plan because she feared its arrow was wrong. Ben waited by the empty
 
    ____________________________________________
 
-5. Read P85. Write the narrator's view of Ben, what Ada's action shows, and your own.
+5. Read P85. Write the narrator's view of Ben and what Ada's action shows. Add your own view with a reason.
 
    ____________________________________________
 

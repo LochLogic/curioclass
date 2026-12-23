@@ -50,7 +50,7 @@ On the playground in spring Ben wants one team game for everyone. Ada asks who w
 
    ____________________________________________
 
-2. Read P114v. Write your judgment, Ben's and the narrator's.
+2. Read P114v. Write what Ben and the narrator think of Ada's delay. Add your own view with a reason.
 
    ____________________________________________
 
