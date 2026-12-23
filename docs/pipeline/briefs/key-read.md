@@ -128,7 +128,7 @@ words in a `--directions` file, word for word, never with an answer or how it is
 Run one simple command at a time. If a command is denied, stop and report it. Never run git, start another agent or
 work around a blocked command.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
 
 Your last message, under 200 words: the run, exactly what `close` printed, how many items you solved, exposed or left
 unsolved, each fault (blocking or small) with your suggested change, and what you did not check.

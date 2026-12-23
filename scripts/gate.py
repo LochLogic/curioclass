@@ -28,7 +28,8 @@ Pull requests (Lemay, 2026-12-03): a change that touches only course homes (cour
 data/plans/<c>/) and read records (docs/reviews/, data/plans/stamps.csv) runs only the gates that can see it: the
 touched courses' own gates, the shared gates, lint over the changed files, the sequence, ledger-files and course
 status gates, and the Front Office check unless the change is only day pages and read records. Anything else
-(scripts, workflows, progressions, shared data) runs every gate, and a push to main always runs every gate. The chain
+(scripts, workflows, progressions, shared data) runs every gate, and so does a push to main, unless the pull request
+that made it ran every gate on exactly the same files: then main compares that run (scripts/gate_reuse.py). The chain
 lock and the trusted final reads are separate steps of the gate job and always run in full.
 
 Per course: plan.py check, lesson_course.py, unitplan.py check, ledger.py check for its subject, frame.py check, the
@@ -68,7 +69,7 @@ SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
              'skills', 'instruments', 'kit21', 'check_safety', 'gate', 'plan', 'proposals', 'practice_label', 'library_sw',
-             'front_office', 'publish_check')
+             'front_office', 'publish_check', 'gate_reuse', 'sync_media')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
