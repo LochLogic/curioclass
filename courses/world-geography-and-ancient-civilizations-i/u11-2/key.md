@@ -17,17 +17,21 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P147-3** Maya Languages Academy of Guatemala, history page, read December 22, 2026. Accept ALMG. The speaker and the date read are needed. (M)
 
+**s11-P147-4** It could stand for a sound. Accept a word, or a silent clue to the meaning.
+
 **s11-X147** Their names could be carved in stone. We cannot know what farmers thought of the ruler. Score two parts. Accept that there was a ruler in about 770 CE, or that a ruler sat on a throne. Accept any real gap for the second part. (T)
 
 **s11-X147b** Record B. Maya people are working on their languages today. The letter alone earns no credit. Accept that the academy teaches or translates now, or that its page was read in 2026. (E M)
 
-**s11-P148-1** The potter used a mold of two pieces and then painted the jar. Accept that a mold lets a potter make many jars that look alike. (N)
+**s11-P148-1** The potter used a mold of two pieces and then painted the jar. Accept that a mold lets a potter make many jars that look alike, or many jars quickly. (N)
 
 **s11-P148-2** It tells that workshops stood near homes, streets and plazas. Accept canals, or other crafts such as cloth, metal and beads. (T)
 
 **s11-P148-3** We cannot know for sure why people made them. Accept who planned them, or what each one meant. (N T)
 
 **s11-P148-4** The survey shows that the tile was beside a door, so many feet may have worn it down. Accept that people turned or pushed something there. (F)
+
+**s11-P148-5** Egypt’s records gave only Egypt’s side. Accept that a separate record from Kush could support or question what Egypt said.
 
 **s11-X148** The maker was skilled, because the jar has two spouts, a bridge and birds painted in many colors. Accept that the maker looked closely at birds. The answer needs a detail from the record. The detail alone, with nothing about the maker, earns no credit. (N T)
 
