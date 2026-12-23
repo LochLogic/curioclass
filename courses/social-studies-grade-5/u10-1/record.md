@@ -31,7 +31,7 @@ P8 credited detail and link by work ____ ____ ____
 
 P9 development ____ P10 claim ____ links ____ ____ ____
 
-P11 claim ____ test ____ improvement ____ response retained ____
+P11 claim ____ test ____ improvement ____
 
 P12 local ____ regional ____ global ____ predictions and limits ____
 

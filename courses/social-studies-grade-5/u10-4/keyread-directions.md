@@ -75,7 +75,6 @@ P13, sample of one child's decision and trial records, with 6 in the group.
 - Prediction: there will be fewer loose sheets.
 - My step on day 157: set a tray on each table.
 - Before: 14 loose sheets at our table. After, on day 158: 5 loose sheets. Same table and same kind of work.
-- What I could not see: any later day.
 
 ## Day 160
 
@@ -95,4 +94,4 @@ Each retry question goes with one sheet and no other. The question is copied und
 - R160J uses courses/social-studies-grade-5/u10-4/retry-j.md
 - R160P uses courses/social-studies-grade-5/u10-4/retry-p.md
 
-For X160 the child keeps the finished retry open. Sample of one child's papers, using courses/social-studies-grade-5/u10-4/retry-m.md. First answer, on an earlier task: "The office made the letter." Answer on the retry: "A resident made the letter."
+For X160 the child keeps the finished retry open. Sample of one child's papers, using courses/social-studies-grade-5/u10-4/retry-m.md. First answer, on an earlier task: "The office made the letter." The question on the sheet: "Name the original maker." Answer on the retry: "A resident made the letter."
