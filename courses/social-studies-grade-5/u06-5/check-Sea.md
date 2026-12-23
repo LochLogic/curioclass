@@ -12,6 +12,8 @@ A Trade ban
 
 B Sailors taken
 
+Clues
+
 Mississippi victory, 1815
 
 Old Ironsides wins, 1812
