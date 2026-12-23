@@ -30,6 +30,6 @@ The letters in a column head, such as (a, e, f), are the parts of the standard t
 - **Day 147, Shape Sort (4.G.A.2).** 3a to 3d, one cell each.
 - **Day 148, in class, Draw and Find (4.G.A.1).** 4a, the nine drawings in order: point, line, segment, ray, acute angle, right angle, obtuse angle, parallel lines, perpendicular lines.
 - **Day 148, after class.** 5a: the arc. 5b cell 2: the reason. 5c and 5d. 7a cell 2: the reason. 7f cell 1: the drawing.
-- **Day 149, from the students’ checks.** 4b, the nine names in the same order. 5b cell 1: the fraction and degrees. 6a and 6b. 7a cell 1: the equation. 7b to 7d. 7e: x, y and z. 7f cell 2: the equation.
+- **Day 149, from the students’ checks.** When every short answer in an item is right, one 2 may be written across its cells. 4b, the nine names in the same order. 5b cell 1: the fraction and degrees. 6a and 6b. 7a cell 1: the equation. 7b to 7d. 7e: x, y and z. 7f cell 2: the equation.
 
 The packet prints 5a to 5d as 2(a) to 2(d), 6a and 6b as 3(a) and 3(b), 7a to 7f as 4(a) to 4(f), and 4a and 4b as 1(a) and 1(b). Shape Folds, Measure and Sketch and Shape Sort are 1, 2 and 3 here.
