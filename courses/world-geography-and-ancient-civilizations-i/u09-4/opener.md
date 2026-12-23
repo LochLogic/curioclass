@@ -9,11 +9,11 @@ credit: ours
 
 Students compare told and written records, answer the unit question, take the end-of-unit test and repair one mistake.
 
-**Before day 128.** Print Four records from West Africa. Mark the day 127 exits. Put a written cue in private on any answer about enslaved people.
+**Before day 128.** Copy the section 9.4 pack, which is Four records from West Africa and Three clean leaves. Mark the day 127 exits. Put a written cue in private on any answer about enslaved people.
 
-**Before day 129.** Print Three clean leaves. Students use Grass, herds and time from section 9.2 in the Together part. Put away finished chains and charts before the paragraph.
+**Before day 129.** Students use Grass, herds and time from section 9.2 in the Together part. Put away finished chains and charts before the paragraph.
 
-**Before day 130.** Staple Evidence pages 1 to 5. Keep page 6 apart and hand it out when task 6 starts. Clear the walls of maps, words and the time strip. Read aloud any page that a student asks for.
+**Before day 130.** Print Evidence pages 1 and 2 back to back. Staple pages 3, 4 and 5 together. Page 6 is a loose sheet. Collect pages 1 and 2 at the end of Part 2, because later maps print some of the names that Part 1 asks for. Students turn over page 6 for Part 6, and after that they may not change Part 5. Clear the walls of maps, words and the time strip. Read aloud any page that a student asks for.
 
 | Part | Minutes | Open to |
 |---|---|---|
@@ -22,16 +22,22 @@ Students compare told and written records, answer the unit question, take the en
 | 3 | 4 | Page 3 |
 | 4 | 8 | Page 4 |
 | 5 | 7 | Page 5 |
-| 6 | 9 | Pages 5 and 6 |
+| 6 | 9 | Page 5 for 6.1, then page 6 |
 
-**Before day 131.** Mark the test and the two day 129 papers. Choose one priority for each student and pull that guide and one retry card.
+**Before day 131.** Mark the test and the two day 129 papers. Write each letter with its question number. Choose one letter for each student and pull that guide and one retry card.
 
-| Priority | Guide | Retry card |
+| Letter | Guide | Retry card |
 |---|---|---|
-| X, A, L, Y, M, B, Z | Places and degrees | A new grid; A new crop |
-| C, N, D, W | Maps and graphs | A stretched patch; Three pits; Along a stream |
-| E, F, AB, O | Land and people | One gate; Rain and grazing |
-| G, P, U, H, Q, V, I, R, K, AC, S, T, AD, J, AA | Trade, faith and evidence | A copied math book; Which link fits |
+| X 2.3, Y, M, B, Z | Places and degrees | A new grid |
+| X with any other number, A, L | Places and degrees | A new crop |
+| C, N | Maps and graphs | A stretched patch |
+| D with P.2, P.4 or 121 | Maps and graphs | Three pits |
+| D with P.1 or P.3, and W | Maps and graphs | Along a stream |
+| E, O | Land and people | One gate |
+| F, AB | Land and people | Rain and grazing |
+| G, P, U, H, AD, and nothing to repair | Trade, faith and evidence | Which link fits |
+| Q, V, I, R, J, AA | Trade, faith and evidence | Journeys and choices |
+| K, AC, S, T | Trade, faith and evidence | A copied math book |
 
 A student who made mistake J or AA gets a private talk and a written question, not a group. Ask, “Who had a choice, and who did not?”
 

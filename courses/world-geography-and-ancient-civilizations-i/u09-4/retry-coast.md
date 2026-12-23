@@ -11,10 +11,8 @@ credit: ours
 
 *The triangle is Kilimanjaro. A simplified sketch by Curio Class, after Natural Earth coastlines.*
 
-Which circle is in the Indian Ocean? Which circle is closest to Kilimanjaro?
+Answer only the question with your letter. Write on your student page.
 
-______________________________________________________________
-
-______________________________________________________________
-
-______________________________________________________________
+- **X (any other number).** Which circle is in the Indian Ocean? Which circle is closest to Kilimanjaro? Tell how you know.
+- **A.** A made-up student writes, “All of Africa is dry sand.” Name two other kinds of land there. Tell where one of them is.
+- **L.** A made-up postcard says, “Hello from the country of Africa!” Fix the sentence. Then name two countries in Africa.

@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
 
-## Page 5
+## Page 5. For Parts 5 and 6
 
 **Map 7.** These places were strong at different times.
 
@@ -29,7 +29,7 @@ Ancient Ghana ____ Timbuktu ____
 <div style="page-break-before:always"></div>
 
 
-## Page 6
+## Page 6. For Part 6
 
 **Card M.** A guide for traders, first century CE. The writer is not known. It names two ports on the coast of East Africa.
 

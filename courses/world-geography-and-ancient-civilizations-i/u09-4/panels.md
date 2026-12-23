@@ -11,7 +11,7 @@ credit: ours
 
 Name ______________________________
 
-## Page 1
+## Page 1. For Part 1
 
 **1.1** Use Map 1. Write the letter for each place. Three letters are extra.
 
@@ -35,7 +35,7 @@ North ____ West ____ Central ____ East ____ Southern ____
 <div style="page-break-before:always"></div>
 
 
-## Page 2
+## Page 2. For Parts 1 and 2
 
 **1.3** Use Map 3. Write the letter for each place.
 

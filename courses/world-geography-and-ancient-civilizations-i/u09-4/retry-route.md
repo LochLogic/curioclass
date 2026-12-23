@@ -15,10 +15,11 @@ credit: ours
 
 *Summaries by Curio Class from reports on digs.*
 
-Choose the note that your teacher circled. Which faith and which trade route does it fit? Tell how you know.
+Answer only the question with your letter. Write on your student page.
 
-______________________________________________________________
-
-______________________________________________________________
-
-______________________________________________________________
+- **G.** Use note 3. Does the new coin prove that everyone in Axum became Christian that year? Explain.
+- **P.** Use notes 1 and 3. Which note is earlier? Which faith does each note show?
+- **U.** Use note 1. A made-up student says, “Islam began at Shanga.” Fix the sentence.
+- **H.** Use note 1. A made-up sign says, “Visitors did everything, and the people of Shanga just watched.” Fix the sign.
+- **AD.** Use note 2. Do these stones prove that everyone at Gao was Muslim? Explain.
+- **If nothing needs repair.** Choose one note. Which faith and which trade route does it fit? Tell how you know.

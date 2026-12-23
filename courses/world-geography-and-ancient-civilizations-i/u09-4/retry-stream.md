@@ -17,13 +17,7 @@ This stream is made up.
 | B | 6 centimeters | Seasonal |
 | C | 12 centimeters | Permanent |
 
-Do the task that your teacher circled.
+Do only the task with your letter.
 
-- Fill the circles to show the depth. Add a symbol for each market. Make a key.
-- How well do market types follow depth? What can three places not prove?
-
-______________________________________________________________
-
-______________________________________________________________
-
-______________________________________________________________
+- **D (P.1 or P.3).** Work on this card. Fill the circles to show the depth. Add a symbol for each market. Make a key.
+- **W.** Write on your student page. How well do market types follow depth? What can three places not prove?

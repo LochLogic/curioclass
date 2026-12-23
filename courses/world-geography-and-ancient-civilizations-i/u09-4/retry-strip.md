@@ -15,10 +15,7 @@ This place is made up.
 | Rain in each of the last two years | 200 millimeters |
 | Years of heavy grazing | 20 |
 
-Which fact shows a drought? Which fact explains why the grass was gone before the last two years?
+Answer only the question with your letter. Write on your student page.
 
-______________________________________________________________
-
-______________________________________________________________
-
-______________________________________________________________
+- **F.** Which fact shows a drought? Does that fact prove that people harmed the land? Explain.
+- **AB.** The grass was gone before the last two years. Which fact explains why? Tell how you know.

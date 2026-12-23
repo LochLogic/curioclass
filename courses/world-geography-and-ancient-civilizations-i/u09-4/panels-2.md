@@ -9,7 +9,7 @@ credit: ours
 
 <style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
 
-## Page 3
+## Page 3. For Part 3
 
 **Map 5**
 
@@ -23,7 +23,7 @@ credit: ours
 <div style="page-break-before:always"></div>
 
 
-## Page 4
+## Page 4. For Part 4
 
 **A made-up valley.** A river crosses flat, dry land. Most people live beside it. Some farm. Others herd animals on the grass. People cleared and grazed the grass for twenty years. Then two dry years came. Now herders bring their animals to the farmers’ wells.
 

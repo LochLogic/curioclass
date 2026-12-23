@@ -103,20 +103,24 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **129.** K, compare it with other people’s stories, photos or records of the flood. AC, no. Ask who the three people were and what they saw. S, that other shops may have good bread or that the shop wants to sell. T, one writer had a hard winter.
 
-**New grid.** 12° S, 7° E. The capital is southwest of the city.
+**Which card.** X goes on two cards, so read the number. X 2.3 is on A new grid. X with any other number is on A new crop. D goes on two cards too. D with P.1 or P.3 is on Along a stream. D with P.2, P.4 or 121 is on Three pits. Every other letter is on one card.
 
-**New crop.** Circle 3 is in the Indian Ocean. Circle 2 is closest to Kilimanjaro.
+**New grid.** X (2.3), southwest, because the star is lower and to the left. Accept west-southwest or west. Y or M, the star marks one city. The thick line goes around the whole country. B, 12° S, 7° E. The lines that run across come first. Z, 12° S, 7° E. The numbers grow as you go down, so it is south.
 
-**Stretched patch.** A Mercator map stretches land far from the equator. The land did not grow.
+**New crop.** X, circle 3 is in the Indian Ocean. Circle 2 is closest to Kilimanjaro. A, any two of rain forest, savanna, Sahel or mountains, with a true place, such as rain forest near the equator. L, Africa is a continent. Accept any two countries in Africa.
 
-**Three pits.** Equal steps from zero. The bars reach 3, 6 and 12. Use one line for each centimeter.
+**Stretched patch.** C, a Mercator map stretches land far from the equator. The land did not grow. N, neither. They are the same size. A new color does not change how the map stretches land.
 
-**Along a stream.** The marks match the table and the key. Only the deepest place has a permanent market. Three places cannot prove the cause.
+**Three pits.** Equal steps from zero. The bars reach 3, 6 and 12. Use one line for each centimeter. The sentence tells how a bar matches its number.
 
-**One gate.** At the gate, because all the herds go through it. Any way to share works, such as taking turns.
+**Along a stream.** D, the marks match the table and the key. W, only the deepest place has a permanent market. Three places cannot prove the cause.
 
-**Rain and grazing.** The 200 millimeters shows a drought. Twenty years of heavy grazing explains the older damage.
+**One gate.** O, at the gate, because all the herds go through it. Accept the grass or the bare hillside with a reason. Any way to share works, such as taking turns. E, the land offers grass to both. One family chose goats, and one chose baskets.
 
-**Copied math book.** It kept the lessons so that later students could learn. The label does not tell who made each copy, or when.
+**Rain and grazing.** F, the 200 millimeters shows a drought. It does not prove that people harmed the land. AB, twenty years of heavy grazing, because it began long before the two dry years.
 
-**Which link fits.** 1, Islam and the Indian Ocean. 2, Islam and the Sahara. 3, Christianity and the Red Sea.
+**Copied math book.** K, it can tell how a family cared for books. Someone could look for the books or the jar, or ask other relatives. AC, the label tells where students used the book. It does not tell where he lived. S, any true gap, such as their names, their ages or what they thought. T, students in Timbuktu and North Africa used it. Accept any fix that names some students or a place.
+
+**Which link fits.** G, no. A coin shows what the king chose. Other people may have changed later. P, note 3 is earlier. It shows Christianity, and note 1 shows Islam. U, Islam began in Arabia and came to Shanga later. H, the people of the town built mosques there. Accept that they chose to use a new faith. AD, no. They show that some people there used Arabic writing or were Muslim. If nothing needs repair, 1 is Islam and the Indian Ocean, 2 is Islam and the Sahara, and 3 is Christianity and the Red Sea.
+
+**Journeys and choices.** Q, wait until November, because the wind then helps ships sail to East Africa. V, no. It could pass from ship to ship and then from trader to trader on land. I, ancient Ghana was farther north, in lands that are now in Mauritania and Mali. R, Timbuktu was not the capital of ancient Ghana. It grew strong later. J, money did not make it right. The people who were sold were forced. AA, the enslaved people had no say. The captain leaves out that they were forced. Read J and AA in private.

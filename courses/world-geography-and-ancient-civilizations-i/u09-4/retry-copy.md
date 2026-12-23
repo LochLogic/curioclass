@@ -11,10 +11,9 @@ credit: ours
 
 *From a Library of Congress exhibit. Summary by Curio Class.*
 
-How could a copy of this book help people who came later? What does the label not tell you?
+Answer only the question with your letter. Write on your student page.
 
-______________________________________________________________
-
-______________________________________________________________
-
-______________________________________________________________
+- **K.** A made-up family says, “Great-grandmother hid our old books in a clay jar.” What can this story help us learn? How could someone check it?
+- **AC.** A made-up reader says, “The label proves that al-Rasmuki lived in Timbuktu.” What is wrong with that?
+- **S.** The label is in writing. Name one thing that it does not tell about the students.
+- **T.** A made-up reader says, “Everyone in West Africa used this book.” Fix the sentence.

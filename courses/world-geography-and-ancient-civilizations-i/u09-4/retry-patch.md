@@ -9,10 +9,7 @@ credit: ours
 
 A made-up park has the same size as a made-up farm. The park is near the North Pole. The farm is on the equator. On a Mercator map the park looks four times as big.
 
-Explain why the park looks bigger.
+Answer only the question with your letter. Write on your student page.
 
-______________________________________________________________
-
-______________________________________________________________
-
-______________________________________________________________
+- **C.** Why does the park look bigger?
+- **N.** You put this map on a screen and change its colors. Which is bigger now, the park or the farm? Tell how you know.
