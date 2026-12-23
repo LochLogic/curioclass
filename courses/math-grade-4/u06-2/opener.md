@@ -17,16 +17,16 @@ The amount stays the same when the unit changes. A smaller unit needs a larger c
 
 ## Before day 83
 
-Copy Meters and Centimeters and the exit slip at 100 percent. Check that a printed ruler matches a real one. Cut the slips. List the small group from the day 76 record. Ask for two empty bottles by day 85. Print exit sheets the same.
+Copy Meters and Centimeters and the exit slip at 100 percent. Check that a printed ruler matches a real one. Cut the slips. List the small group from the day 76 record. Ask families for an empty 1-liter bottle by day 85. Print exit sheets the same.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
 | 83 | Meters and Centimeters | meter stick, rulers, drawn clock |
-| 84 | Kilometers and Meters | exit sheet, two sides |
-| 85 | Big Unit, Small Unit | empty bottles, colored pencils |
+| 84 | Kilometers and Meters | exit sheet, two sides; meter stick, rulers |
+| 85 | Big Unit, Small Unit | empty 1-liter bottle, rulers, colored pencils |
 | 86 | Bottle Comparisons | exit sheet, two sides; rulers |
-| 87 | Feet, Inches, Pounds, Ounces | rulers, colored pencils |
-| 88 | Hours, Minutes, Seconds | exit sheet, two sides |
+| 87 | Feet, Inches, Pounds, Ounces | 12-inch ruler, rulers, colored pencils |
+| 88 | Hours, Minutes, Seconds | exit sheet, two sides; rulers |
 
 ## Teacher: errors to watch
 
