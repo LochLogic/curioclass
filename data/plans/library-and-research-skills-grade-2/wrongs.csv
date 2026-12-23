@@ -202,6 +202,6 @@ sC-X28f,Bus driver to Where,,,M,A people note sent to the wrong question.
 sC-X28g,I like the lake.,,,N,"A preference, not a link to the question."
 sC-X28h,green,,,O,One side only.
 sC-X28h,nine,,,P,A matching detail marked as a difference.
-sC-X29a,I know more.,,,Q,Nothing is named.
-sC-X29b,Good at it.,,,Q,No step is named.
+sC-X29a,I know more.,,,Q,Nothing is named. This is shown with help.
+sC-X29b,Good at it.,,,Q,"No action is told. With a step ringed, this is shown with help."
 sC-X29c,Nothing yet,,,Q,No wonder is shown yet.
