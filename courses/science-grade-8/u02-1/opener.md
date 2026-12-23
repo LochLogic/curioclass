@@ -65,7 +65,7 @@ Make everything after class on day 26, and keep it until day 41.
 
 ## Safety
 
-Goggles are on from the first sound to the end of clean-up. Only the teacher holds the speaker, at a quiet talking level. Nothing that makes a sound goes near an ear. Ask about food and latex allergies before day 27. Nobody eats the rice. Pluck a band gently, and never aim it. A table stops if rice leaves the tray, or if anyone finds a sound uncomfortable. Never ask about anyone's own hearing. Every sound in class is also something to see or touch.
+Goggles are on from the first sound to the end of clean-up. Only the teacher holds the speaker, at a quiet talking level. Nothing that makes a sound goes near an ear. On day 26, send the family page home and ask about food and latex allergies. Nobody eats the rice. Pluck a band gently, and never aim it. A table stops if rice leaves the tray, or if anyone finds a sound uncomfortable. Never ask about anyone's own hearing. Every sound in class is also something to see or touch.
 
 ## After class
 

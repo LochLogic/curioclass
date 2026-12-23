@@ -42,7 +42,7 @@ Every day needs the student page. Add these:
 - Day 23: ten mock-up kits. Each has one small empty box, two soft strips of felt or foam, two strips of thin cardboard, and tape. Cut 20 soft strips and 20 cardboard strips on a paper cutter, all 5 by 20 centimeters. Students fold the cardboard strips.
 - Day 24: one lane from section 1.4, with goggles and wipes. Use the six foam, folded cardboard and frame cushions that you already own. Tape them into three joined cushions, one of each pair, and keep them in a closed box until students have drawn their own. You need no new cardboard. Print one retest table, and take out the peak table and the day 20 results.
 - Day 25: a plastic ruler for each student, and something to cover each wall display.
-- Day 26: one repair card for each student, copied after you sort the papers, and one copy of the answers in a closed folder. Put out squared paper and rulers.
+- Day 26: one repair card for each student, copied after you sort the papers, and one copy of the answers in a closed folder. Put out squared paper and rulers. Copy the section 2.1 family page for each student the day before. Before this day ends, gather the supplies for the six sound kits that are listed in the section 2.1 opener.
 
 ## Safety
 
