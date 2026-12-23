@@ -9,7 +9,7 @@ credit: ours
 
 ## Reading the comparison
 
-Follow the hall, the earlier journey, and the return to the hall in Yu’s story. Name Shun as the ruler. Yu’s father is Gun. Yi helps find food, and Ji helps people sow. Use the source note to distinguish the retelling’s imagined dialogue from its underlying traditional account. Talk about the characters’ displacement and food scarcity through the text. Offer a quiet pass.
+Follow the hall, the earlier journey, and the return to the hall in Yu’s story. Name Shun as the ruler. Yu’s father is Gun. Yi helps find food, and Ji helps people sow. The day 4 student page prints two sentences of the source note, which say that some scenes are imagined for this telling. The rest of the notes describe how the story is built, so keep them with the teacher. Talk about the characters’ displacement and food scarcity through the text. Offer a quiet pass.
 
 ## Routines to review
 
@@ -21,4 +21,4 @@ For errors C and D, turn a topic into a message or take a judgment out of a summ
 
 ## Set out
 
-Print both literary texts, the episode map, discussion sheet, feedback slips and reading log. Keep the complete day 6 text and all access copies sealed until the check. Use the fixed text in the course packet. Day 7 follow-up uses the private reading copy and keeps incoming records for other pupils.
+Print these once for the section: the Yu retelling without its notes, one hall and field map and one discussion sheet for each student, and chapter 5 of the novella. The novella packet, episode map, feedback slip and reading log are already in the reading folder. Print the day 6 answer page as two leaves. Keep the complete day 6 text and all access copies sealed until the check. Use the fixed text in the course packet. Day 7 follow-up uses the private reading copy and keeps incoming records for other pupils.

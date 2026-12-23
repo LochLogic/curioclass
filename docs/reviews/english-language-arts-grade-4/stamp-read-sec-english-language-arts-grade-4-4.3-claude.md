@@ -1,0 +1,40 @@
+STATUS: PASS
+Line: section english-language-arts-grade-4 4.3
+
+I read cold: the section plan docs/courses/english-language-arts-grade-4/u04-3.md in full, its eight pieces (opener, two-dates, meaning-cards, discussion-cards, pattern-134 and -135 with their keys), the six fragment leaves g4-u4-f130 to f135, installments 8 to 13 of g4-u4-01, the s04 unit plan lines for 4.3, the days.csv rows for 130 to 135, and the items, handbacks, errors and skills-sequence rows they use. I also read all six days against the plan. The plan was sound in design but had six hard faults, all in copies of data and in one timing claim. All six are fixed in place and re-checked, and the three mechanical checks are clean. SOFTs remain, none of which fails the read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u04-3.md:248 (day 130 Skills warm-up) | FIRM | content | Plan marks the stress of "election". items.csv s04-K130-warm2 and the day use "collection" (stress "lec", final "o"). "election" is also the stem of the ticket word "elections", which the plan says to keep off practice. | Changed to "collection". |
+| u04-3.md:55 (s04-X132 key) | FIRM | content | Key was a paraphrase ("sets aside the undated note as uncertain"), not the data. items.csv and s04.md say "Maya compares two dates, then puts the undated note in Questions." Copies of data must match word for word. | Key now reads "Maya compares two dates, then puts the undated note in Questions." |
+| u04-3.md:67 (s04-X134 key) | FIRM | content | Key was a paraphrase ("Cooperative checking can reveal missed information..."). The data says "Working together helps people find what they might miss. One reader catches a date the other misses." | Replaced with the data wording. |
+| u04-3.md:328 (day 134 Warm-up) | FIRM | content | Plan: subject of "a sentence about the stain". items.csv s04-K134-warm1 and the day use the sentence about moving the lamp (key "They"). | Plan now says "the sentence about moving the lamp". |
+| u04-3.md:292, 314 (days 132, 133 word work) | FIRM | content | The plan broke its own rule ("keep all three words off that day's practice cards"). Day 132 dictated "visitor" and its ticket divides "visitors". Day 133 dictated "formation", which is a day 135 ticket word. Day 134 had already swapped "description" (a 135 ticket word) for "scribble" and "subscription". | Day 132 now uses "visiting" for "visitor". Day 133 now uses "transform" for "formation". A one-sentence rule is added under "Skills throughout". The swaps are listed under "For the layer above". |
+| u04-3.md:227 (Skills throughout) with days.csv 132 and 134 | FIRM | timing, one-adult | The Skills warm-up on days 132 and 134 is 1 minute. The plan sent the returned Skills papers through that warm-up (handbacks.csv: Skills, 1 minute). Handing 30 papers back privately takes about 30 to 60 s. Marking and/but/so, scanning 30 boards and repairing one mismatch then needs another 45 s or more, so the part runs about 90 to 100 s in a 60 s slot. | The plan now says "on 132 and 134 lay each paper on its desk before the one-minute warm-up". The days match. |
+| u04-3.md (X132, X135 shapes) | SOFT | other | X132 gives only the one-sentence last paragraph, which is itself a summary. X135 gives three short sentences. Both can be passed by copying. This is data and plan design. | No change. |
+| u04-3.md:229 (Reading support, Fridays) | SOFT | other | Plan says Fridays use the group for fluency. Day 130 is a Friday (week 26) and runs the ordinary catch-up group. Day 135 is replaced by pattern correction. | Leave. Day 130 does give a free letter choice. |
+| u04-3.md:332 (day 134 Partners rereading) | SOFT | one-adult | The group of four (three due readers plus one child) holds three 45 s passes and feedback turns inside three 2-minute intervals. Each interval has three free children, so the feedback does not all fit and a peer pass may be dropped. | Leave. The plan says partner practice is not a screen. |
+| u04-3.md:333 (day 134 exit) | SOFT | timing | 2.5 + 1.5 + 1.0 = 5.0 minutes exactly, with no time to collect 30 slips and hand out the Exit box. | Leave. Slips can be passed along rows while partners start. |
+| u04-3.md:243 (day 130 Warm-up) | SOFT | timing | Returns take 1 + 4 minutes, with the retrieval folded into the repair. | Leave. The data fixes these minutes. |
+| texts/g4-u3-07.md front matter | SOFT | other | Day 133 revisits paragraph 3 of g4-u3-07, but the text record lists only days 85, 102 and 103. | Add 133 to the record's days field (lead). |
+
+Counts: 6 FIRM, 6 SOFT.
+Items whose printed task or key changed: none. The plan's copies of the X132 and X134 keys now match items.csv. No item was edited.
+Data fixes for the lead:
+- data/plans/english-language-arts-grade-4/skills-sequence.csv: row 132, together_words "visitor" to "visiting", dictation_words "visitor; audible" to "visiting; audible". Row 133, "formation" to "transform" in both columns. Row 134, "description" to "scribble" in together_words, and dictation_words "description; attraction" to "subscription; attraction" with dictation_sentence "Our subscription ends next week." Evidence: S132-split is "visitors", S135-spell2 is "formation" and S135-spell1 is "description", all ticket words that data dictates earlier in practice.
+- texts/g4-u3-07.md: days "85, 102, 103" to "85, 102, 103, 133".
+For the layer above: data/plans/english-language-arts-grade-4/days.csv rows 132 and 134 give the Skills warm-up 1 minute, and handbacks.csv rows 131 to 132 and 133 to 134 (Skills, 1 minute) put the paper return inside it. Evidence: marking, scanning 30 boards and handing back 30 papers cannot share 60 s. The plan now pre-places the papers. Optionally move 1 minute from the 132 or 134 Skills Teach or Together part into the warm-up (Skills must stay 30).
+For the layers below: the day faults (days 130, 131, 132, 134, 135) are fixed. See the days report.
+Checked / not checked:
+- Checked: plan minutes against days.csv for every day (all sum to 90); X, K, S and P item copies against items.csv and s04.md; the Skills ticket words and meanings against skills-sequence.csv; the reserved final paragraphs against g4-u4-01; the error table against errors.csv; the pieces for keys on child pages (none); the word-part keys (ab+rupt, extract+able, post+script, adjust+able); no em dashes or non-US spelling; D1, D2 and D3 hold cases (no Hydra, onion skin, "opened the door", "look before you leap" or "strength in numbers" in any 4.3 file); the D3 joining-pair ban.
+- Not checked: the sensitivity read (stated pending in the text record); the Front Office render; the plan's 1,600-word cap measure beyond `unitplan.py` PASS.
+The read found 6 FIRM. Fixed and re-checked:
+1. Day 130 warm-up word changed to "collection", matching items.csv.
+2. X132 key replaced with the data wording.
+3. X134 key replaced with the data wording.
+4. Day 134 warm-up sentence changed to the lamp sentence.
+5. Days 132 and 133 practice words changed to "visiting" and "transform". The ticket-word rule is added under "Skills throughout".
+6. Added the desk pre-placement of returned Skills papers on 132 and 134.
+Checks after fixes: clean (daycheck: 0 FAIL; unitplan.py check PASS for u04-3.md; dayshape lists no u04-3 line).
+
+<!-- read-hashes {"section:english-language-arts-grade-4:4.3": {"courses/english-language-arts-grade-4/u04-3/discussion-cards.md": "1a1d5d1a5d0e2259", "courses/english-language-arts-grade-4/u04-3/meaning-cards.md": "28629a607021fc1b", "courses/english-language-arts-grade-4/u04-3/opener.md": "2a43d23cc5d08c65", "courses/english-language-arts-grade-4/u04-3/pattern-134-key.md": "63750c5bd46c3fc7", "courses/english-language-arts-grade-4/u04-3/pattern-134.md": "4ebe1fa9d5740779", "courses/english-language-arts-grade-4/u04-3/pattern-135-key.md": "e813edf89c8718f2", "courses/english-language-arts-grade-4/u04-3/pattern-135.md": "6ceb1191f23c923e", "courses/english-language-arts-grade-4/u04-3/two-dates.md": "f00f39c9d67172a8", "docs/courses/english-language-arts-grade-4/u04-3.md": "1783a0b7463a08fb"}} -->

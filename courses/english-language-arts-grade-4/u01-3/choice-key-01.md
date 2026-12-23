@@ -132,17 +132,17 @@ Wrong: All lines need the same pace regardless of meaning. (I).
 
 ## s01-P10-5
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; January 6, stanza 1; January 24, stanza 1
 
-Prompt: Read cabin and hotel by chunks. Check each spelling in a dictionary.
+Prompt: Read stanza 1 of January 6. Find the word that tells why Ben missed the new card. In stanza 1 of January 24, find who Ben asked for a poem. Read both words by chunks. Check each spelling in a dictionary.
 
-Answer: cab/in has closed chunks; ho/tel begins with an open chunk. Read the complete word; compare every letter with the reference.
+Answer: ab/sent has closed chunks; stu/dent begins with an open chunk. Read the complete word; compare every letter with the reference.
 
-Look for: cab/in has closed chunks; ho/tel begins with an open chunk. Read the complete word; compare every letter with the reference.
+Look for: ab/sent has closed chunks; stu/dent begins with an open chunk. Read the complete word; compare every letter with the reference.
 
-Samples: cab/in has closed chunks; ho/tel begins with an open chunk. Read the complete word; compare every letter with the reference. | Read house instead of hotel.
+Samples: ab/sent; stu/dent | Read study instead of student.
 
-Wrong: Read house instead of hotel. (H).
+Wrong: Read study instead of student. (H).
 
 ## s01-P10-6
 

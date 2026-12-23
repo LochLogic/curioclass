@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 A map of a room shows how the room would look from above. Imagine lifting the roof off a school. Now look straight down into a classroom. Which parts of the furniture would you see?
 
 From your seat, you can see the legs of a table and the edge of its top. From above, the top of the table hides the legs. Draw a box on your map. It stands for the whole table.
@@ -21,6 +22,7 @@ Begin by drawing the outside walls of the room. Leave a space for the doorway so
 Add the smaller pieces of furniture after the larger ones are in place. If a chair slides under a desk, only part of the chair may be visible from above. Draw just the part that sticks out.
 
 Finally, invite someone to follow a route on your map. Ask the person to begin at the doorway and travel to a seat by the window. If the route passes through a table, check the space between your shapes before you move any real furniture.
+<!-- reading-text:end -->
 
 ## Source
 

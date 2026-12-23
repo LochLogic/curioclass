@@ -43,17 +43,23 @@ Wrong: A copied complete comparison submitted for a grade. (x).
 
 ## s01-P5-7
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; November 7, stanzas 1, 2, 4 and 5
 
-Prompt: Read sunset, robot, pancake, raincoat, and carpet. Match each to the familiar syllable chart. Cover and spell raincoat. Check it in the dictionary.
+Prompt: Find five words in November 7.
+1. What Omar's silver cover is made of.
+2. The dented part of the box.
+3. The part of the box they make bright.
+4. The thing that catches.
+5. The cart's place.
+Match each to the syllable chart. Cover and spell word 5. Check it in the dictionary.
 
-Answer: sun/set closed; ro/bot open then closed; pan/cake closed then silent-e; rain/coat vowel teams; car/pet r-controlled then closed. Spell raincoat and compare every letter with the dictionary.
+Answer: pa/per open, then r-controlled; cor/ner r-controlled in both; in/side closed, then silent e; zip/per closed, then r-controlled; hall/way ends with a vowel team. Spell hallway and compare every letter with the dictionary.
 
-Look for: sun/set closed; ro/bot open then closed; pan/cake closed then silent-e; rain/coat vowel teams; car/pet r-controlled then closed. Spell raincoat and compare every letter with the dictionary.
+Look for: pa/per open, then r-controlled; cor/ner r-controlled in both; in/side closed, then silent e; zip/per closed, then r-controlled; hall/way ends with a vowel team. Spell hallway and compare every letter with the dictionary.
 
-Samples: sun/set closed; ro/bot open then closed; pan/cake closed then silent-e; rain/coat vowel teams; car/pet r-controlled then closed. Spell raincoat and compare every letter with the dictionary. | Read raincoat as ran cot without checking.
+Samples: paper; corner; inside; zipper; hallway | Read hallway as holly without checking.
 
-Wrong: Read raincoat as ran cot without checking. (H).
+Wrong: Read hallway as holly without checking. (H).
 
 ## s01-P5-8
 
@@ -127,17 +133,17 @@ Wrong: Cross out the sentence about joy. (C).
 
 ## s01-P6-7
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-06; A Birthday, line 7
 
-Prompt: Choose glad's opposite: sad; delighted.
+Prompt: Find the feeling word in line 7 of A Birthday. Choose its opposite: sadder; happier.
 
-Answer: Sad is opposite; delighted is similar and usually stronger.
+Answer: The word is gladder. Sadder is its opposite; happier is close in meaning.
 
-Look for: Sad is opposite; delighted is similar and usually stronger.
+Look for: The word is gladder. Sadder is its opposite; happier is close in meaning.
 
-Samples: Sad is opposite; delighted is similar and usually stronger. | Delighted is opposite.
+Samples: gladder; sadder | gladder; happier
 
-Wrong: Delighted is opposite. (AA).
+Wrong: gladder; happier (AA).
 
 ## s01-P6-8
 

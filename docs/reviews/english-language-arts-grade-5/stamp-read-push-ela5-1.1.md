@@ -1,0 +1,17 @@
+STATUS: PASS
+RIPPLE: none
+Nodes read: section:english-language-arts-grade-5:1.1 day:english-language-arts-grade-5:1 day:english-language-arts-grade-5:2 day:english-language-arts-grade-5:3 day:english-language-arts-grade-5:4 day:english-language-arts-grade-5:5 day:english-language-arts-grade-5:6
+
+Read the pack, section plan u01-1, the changed questions and days 1 to 6 beside the novel, Articles 1, 2 and 23 and their explainers. Named places, longest words and keys are right. One fault as found: the day 1 Skills ticket opened a line the same page keeps closed until day 26. Fixed.
+
+| file:line or item | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| courses/english-language-arts-grade-5/u01-1/d001.md:76 and 92; u01-1.md:100 | FIRM | Opened all of explainer paragraph 2, though the page and text notes hold its reason and conscience lines for days 12 and 26 | Open only the first three sentences, ending "cannot add to it" |
+
+Counts: 1 FIRM, 0 SOFT.
+CSV changes for the lead: none in items or wrongs (day 4 note is listed under the unit plan)
+Fixed and re-checked: 1. Day 1 Skills ticket and At home line, and the same line in u01-1
+Checked / not checked: Checked: changed questions, keys, places, wrong answers, longest words, reserved words, minutes and agreement of page, plan and item. Unchanged parts of day pages were read only where a changed question touched them. Not checked: the built page, and children’s real timing.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-5:1.1": {"courses/english-language-arts-grade-5/u01-1/chapter-map.md": "d75f531b4491018f", "courses/english-language-arts-grade-5/u01-1/dictation-lines.md": "758dbea05a3681a5", "courses/english-language-arts-grade-5/u01-1/evidence-log.md": "a3aaf570fe084ff3", "courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md": "9b59aa1f3b1cec14", "courses/english-language-arts-grade-5/u01-1/fall-word-card.md": "5780ac9c3ede45ea", "courses/english-language-arts-grade-5/u01-1/family.md": "f5bd835833b92c16", "courses/english-language-arts-grade-5/u01-1/heard-summary.md": "47c488d0cd6b799c", "courses/english-language-arts-grade-5/u01-1/opener.md": "3d8a55476bc5d1a1", "courses/english-language-arts-grade-5/u01-1/paired-article.md": "5227d2d4b425b26a", "courses/english-language-arts-grade-5/u01-1/reading-log.md": "d449652658d3bbc1", "courses/english-language-arts-grade-5/u01-1/record.md": "67c0a5f8033b42b5", "courses/english-language-arts-grade-5/u01-1/rereading-card.md": "a96bede102d80d51", "courses/english-language-arts-grade-5/u01-1/role-card.md": "8980a1358e96d750", "courses/english-language-arts-grade-5/u01-1/source-cover.md": "862e20c813dc50ef", "docs/courses/english-language-arts-grade-5/u01-1.md": "2207aa761afb0bbe"}, "day:english-language-arts-grade-5:1": {"courses/english-language-arts-grade-5/u01-1/d001.md": "307447600fa6b075"}, "day:english-language-arts-grade-5:2": {"courses/english-language-arts-grade-5/u01-1/d002.md": "510d2396700c9e45"}, "day:english-language-arts-grade-5:3": {"courses/english-language-arts-grade-5/u01-1/d003.md": "2e7df5da84a2bfc2"}, "day:english-language-arts-grade-5:4": {"courses/english-language-arts-grade-5/u01-1/d004.md": "dccf1f34f646009f"}, "day:english-language-arts-grade-5:5": {"courses/english-language-arts-grade-5/u01-1/d005.md": "aadbb061cd13fdd1"}, "day:english-language-arts-grade-5:6": {"courses/english-language-arts-grade-5/u01-1/d006.md": "ea712a1de43af876"}} -->

@@ -15,18 +15,19 @@ Never use these completed responses as practice models.
 
 ## s01-K14-2
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanza 6, the sign
 
-Prompt: Link two sign facts: Visitors read poem cards. The sign asks visitors to return cards.
-Choose also or because.
+Prompt: Read the last sign in January 17.
+Fact 1: Visitors may read.
+Find one more thing visitors may do. Link it to fact 1 with also or because.
 
-Answer: Also adds another related fact; because would claim an unsupported cause.
+Answer: Visitors may also listen. Or: Visitors may also add their own. Also adds a related fact; because would claim an unsupported cause.
 
-Look for: Also adds another related fact; because would claim an unsupported cause.
+Look for: Visitors may also listen. Or: Visitors may also add their own. Also adds a related fact; because would claim an unsupported cause.
 
-Samples: Also adds another related fact; because would claim an unsupported cause. | Because, since the second fact causes the first.
+Samples: Visitors may also listen. | Visitors may read because they may listen.
 
-Wrong: Because, since the second fact causes the first. (P).
+Wrong: Visitors may read because they may listen. (P).
 
 ## s01-P14-6
 
@@ -44,17 +45,17 @@ Wrong: No relevant selection or correction. (x).
 
 ## s01-P14-7
 
-Text: g4-u1-01; Actual selected already-taught notebook entry; March 11 only after X14; exclude part 8 until day 15.
+Text: g4-u1-01; January 24, The invitation declined, stanzas 1 and 2, after partner reading.
 
-Prompt: Read a taught entry. Log the date, title, purpose and one detail.
+Prompt: Log your January 24 reading. Include the date, title, purpose and one detail.
 
-Answer: A dated log names the actual entry, a reading purpose and a matching detail.
+Answer: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas.
 
-Look for: A dated log names the actual entry, a reading purpose and a matching detail.
+Look for: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas.
 
-Samples: A dated log names the actual entry, a reading purpose and a matching detail. | No relevant selection or correction.
+Samples: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas. | A title without a reading detail.
 
-Wrong: No relevant selection or correction. (x).
+Wrong: A title without a reading detail. (x).
 
 ## s01-P15-3
 
@@ -72,32 +73,33 @@ Wrong: It was a good card. (A).
 
 ## s01-K15-1
 
-Text: Self-contained task; grade 3 four-chunk review; model word, never an assessment word
+Text: g4-u1-01; January 17, stanza 7
 
-Prompt: Read information. Mark its syllables before checking each letter in your dictionary.
+Prompt: In stanza 7 of January 17, find what the sign was supposed to open. Mark its syllables before checking each letter in your dictionary.
 
-Answer: in-for-ma-tion; four syllables. Compare the complete spelling, retaining tion.
+Answer: con-ver-sa-tion; four syllables. Compare the complete spelling, retaining tion.
 
-Look for: in-for-ma-tion; four syllables. Compare the complete spelling, retaining tion.
+Look for: con-ver-sa-tion; four syllables. Compare the complete spelling, retaining tion.
 
-Samples: in-for-ma-tion; four syllables. Compare the complete spelling, retaining tion. | in-for-mation; three syllables.
+Samples: con-ver-sa-tion; four syllables | con-ver-sation; three syllables.
 
-Wrong: in-for-mation; three syllables. (H).
+Wrong: con-ver-sation; three syllables. (H).
 
 ## s01-K15-2
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; February 3, stanza 4
 
-Prompt: Sign facts: A cover protects each card. The sign gives return instructions.
-Choose also or because to join these facts.
+Prompt: Read stanza 4 of February 3.
+Fact 1: The cards had been read.
+Find what two visitors added. Join the facts with also or because.
 
-Answer: Also adds a related fact; neither fact establishes a cause for the other.
+Answer: Two visitors also added drawings. Also adds a related fact; neither fact establishes a cause for the other.
 
-Look for: Also adds a related fact; neither fact establishes a cause for the other.
+Look for: Two visitors also added drawings. Also adds a related fact; neither fact establishes a cause for the other.
 
-Samples: Also adds a related fact; neither fact establishes a cause for the other. | Because: giving instructions causes the cover to protect the card.
+Samples: The cards had been read. Two visitors also added drawings. | The cards had been read because two visitors added drawings.
 
-Wrong: Because: giving instructions causes the cover to protect the card. (P).
+Wrong: The cards had been read because two visitors added drawings. (P).
 
 ## s01-P15-4
 
@@ -143,15 +145,15 @@ Wrong: He practiced in front of the mirror. (A).
 
 ## s01-R8
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanza 6
 
-Prompt: Choose the clearer sign topic: These things help. Or: Display materials help visitors use poem cards.
-Locate one supporting detail.
+Prompt: Choose the clearer topic for a paragraph about January 17: These things help. Or: A sign can let visitors choose what to do.
+Locate one supporting detail in the entry.
 
-Answer: Display materials help visitors use poem cards. The folded cover protects each card, or instructions request returns.
+Answer: A sign can let visitors choose what to do. The last sign says visitors may read, listen or add their own.
 
-Look for: Display materials help visitors use poem cards. The folded cover protects each card, or instructions request returns.
+Look for: A sign can let visitors choose what to do. The last sign says visitors may read, listen or add their own.
 
-Samples: Display materials help visitors use poem cards. The folded cover protects each card, or instructions request returns. | These things help.
+Samples: A sign can let visitors choose what to do. They may read, listen or add their own. | These things help.
 
 Wrong: These things help. (AE).

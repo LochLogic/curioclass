@@ -8,6 +8,10 @@ teacher_note: Print two half slips per sheet. Issue this response space only wit
 ---
 # Day 115 exit ticket
 
+Passage sheet 01:46, 05:76, then 05:34 (sentences 2 to 4).
+
+Compare the first two passages. Use the third for your link.
+
 How did people’s work outside a contest help young athletes get started?
 
 ____________________________________________________________

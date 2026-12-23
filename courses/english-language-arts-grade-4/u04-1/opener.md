@@ -13,7 +13,7 @@ An inference is an unstated conclusion supported by source details. Locate the e
 
 Print the authorized reading leaves, caption strip, portrait, half-page tickets and private records. Draw the three described portrait features on the board if the picture cannot be displayed. Read the oral version live when no recording is available. Keep the independent check in a separate packet until day 123.
 
-Review the discussion moves chart: mark a detail, listen, ask for detail, link, explain what became clearer. In ordinary pair talk, allow two 45-second turns. Hear a rotating six while everyone writes a located detail. In day 124 conferences, give each child one 45-second evidence explanation. Separate the original response, conference note and unjudged revision.
+Review the discussion moves chart: mark a detail, listen, ask for detail, link, explain what became clearer. In ordinary pair talk, allow two 45-second turns. On the opening day hear one pair while everyone writes a located detail. In day 124 conferences, give each child one 45-second evidence explanation. Separate the original response, conference note and unjudged revision.
 
 Use the individual rereading record for the five due readers. Each has two minutes within the 15-minute partner block. Use matching observations from the previous ten days when available. Keep accuracy, phrasing, meaning and contextual correction visible. A paper note shows what a child wrote. Use observed turns for speaking and reading evidence.
 

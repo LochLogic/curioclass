@@ -1,0 +1,129 @@
+diff --git a/courses/english-language-arts-grade-5/u02-1/d045.md b/courses/english-language-arts-grade-5/u02-1/d045.md
+index bec205ab6..a178b1af6 100644
+--- a/courses/english-language-arts-grade-5/u02-1/d045.md
++++ b/courses/english-language-arts-grade-5/u02-1/d045.md
+@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
+ unit: 2.1
+ version: draft 1, not ready, not yet taught
+ materials: Per student: Forest Layers, Observation record, Source note sheet, Dictation 45, Private word card 45, Private sentence card 45, Released and withheld text leaves, Dated writing folder, Word strategy 45, Private word card 45 reserve, Private sentence card 45 reserve, student page, notebook, pencil, paper board, Skills slip, Unit half slip. Per pair: Managed source pages. Per group: Recorder and headphones. Per room: Reading forest relationships, Unit 2 record sheet, board, teacher key.
+-print: Per student: Two separate sides, Reading box cut for the half slip, both note sheets, diagram, reading leaves, numbered dictation and strategy sheet. One closed card sequence per station. Cut the Skills box separately. Fold the second prompt inward. Per room: private key and records.
++print: Per student: Two separate sides, Reading box cut for the half slip, both note sheets, diagram, reading leaves, numbered dictation and strategy sheet. Give each reader one sealed word card and its matching sentence card at the station. Keep the reserve pair separate. Cut the Skills box separately. Fold the second prompt inward. Per room: private key and records.
+ exit: half
+ credit: Adapted from EL Education K-5 Language Arts Curriculum (2017), grade 5, module 2, unit 1, lesson 4, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/english-language-arts-grade-5/s02.md; docs/courses/english-language-arts-grade-5/u02-1.md; courses/english-language-arts-grade-5/u02-1/opener.md; courses/english-language-arts-grade-5/u02-1/record.md; courses/english-language-arts-grade-5/u02-1/forest-layers.md; courses/english-language-arts-grade-5/u02-1/visit-record.md; courses/english-language-arts-grade-5/u02-1/source-notes.md; courses/english-language-arts-grade-5/u02-1/dictation-45.md; courses/english-language-arts-grade-5/u02-1/word-card-45.md; courses/english-language-arts-grade-5/u02-1/sentence-card-45.md; courses/english-language-arts-grade-5/u02-1/word-strategy-45.md; courses/english-language-arts-grade-5/u02-1/word-card-45-reserve.md; courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md; courses/english-language-arts-grade-5/texts/g5-u2-01.md; courses/english-language-arts-grade-5/texts/g5-u2-02.md
+diff --git a/courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md b/courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md
+index c698ebb25..52908d8ed 100644
+--- a/courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md
++++ b/courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Open after the isolated read. Record connected reading and strategy separately.
+ ---
+-# Private sentence card 45-reserve
++# Day 45 sentence card (reserve)
+ 
+ The biochemist studied proteins.
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-1/sentence-card-45.md b/courses/english-language-arts-grade-5/u02-1/sentence-card-45.md
+index 5ddfa52f2..90a1d7201 100644
+--- a/courses/english-language-arts-grade-5/u02-1/sentence-card-45.md
++++ b/courses/english-language-arts-grade-5/u02-1/sentence-card-45.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Open after the isolated read. Record connected reading and strategy separately.
+ ---
+-# Private sentence card 45
++# Day 45 sentence card
+ 
+ The microbiologist examined the tiny cells.
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-1/word-card-45-reserve.md b/courses/english-language-arts-grade-5/u02-1/word-card-45-reserve.md
+index b310aa5f4..74b1cd40e 100644
+--- a/courses/english-language-arts-grade-5/u02-1/word-card-45-reserve.md
++++ b/courses/english-language-arts-grade-5/u02-1/word-card-45-reserve.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Give after the guided words; collect before the sentence card. Check earlier exposure and record the isolated read.
+ ---
+-# Private word card 45-reserve
++# Day 45 word card (reserve)
+ 
+ biochemist
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-1/word-card-45.md b/courses/english-language-arts-grade-5/u02-1/word-card-45.md
+index 754256992..b1608cf69 100644
+--- a/courses/english-language-arts-grade-5/u02-1/word-card-45.md
++++ b/courses/english-language-arts-grade-5/u02-1/word-card-45.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Give after the guided words; collect before the sentence card. Check earlier exposure and record the isolated read.
+ ---
+-# Private word card 45
++# Day 45 word card
+ 
+ microbiologist
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-3/discussion-record.md b/courses/english-language-arts-grade-5/u02-3/discussion-record.md
+index bba973ebf..5e51bcdab 100644
+--- a/courses/english-language-arts-grade-5/u02-3/discussion-record.md
++++ b/courses/english-language-arts-grade-5/u02-3/discussion-record.md
+@@ -5,7 +5,7 @@ unit: 2.3
+ version: draft, not yet taught
+ credit: ours
+ ---
+-# Private discussion record
++# My discussion record
+ 
+ My pupil code __________   My role ____________________
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-5/sentence-card-60.md b/courses/english-language-arts-grade-5/u02-5/sentence-card-60.md
+index e9fbe0a6b..cb885cc5b 100644
+--- a/courses/english-language-arts-grade-5/u02-5/sentence-card-60.md
++++ b/courses/english-language-arts-grade-5/u02-5/sentence-card-60.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Open after the isolated read. Record connected reading and strategy separately.
+ ---
+-# Private sentence card 60
++# Day 60 sentence card
+ 
+ Geothermal heat comes from within Earth.
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-5/word-card-60.md b/courses/english-language-arts-grade-5/u02-5/word-card-60.md
+index e5495af47..ffc3dbbf8 100644
+--- a/courses/english-language-arts-grade-5/u02-5/word-card-60.md
++++ b/courses/english-language-arts-grade-5/u02-5/word-card-60.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Open after dictation. Check earlier exposure and record the isolated read.
+ ---
+-# Private word card 60
++# Day 60 word card
+ 
+ geothermal
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-6/recording-leaves-66.md b/courses/english-language-arts-grade-5/u02-6/recording-leaves-66.md
+index 0fb08b927..c09d83fcb 100644
+--- a/courses/english-language-arts-grade-5/u02-6/recording-leaves-66.md
++++ b/courses/english-language-arts-grade-5/u02-6/recording-leaves-66.md
+@@ -7,7 +7,7 @@ credit: ours
+ teacher_note: Open the verse only for the private day 66 take. Keep the excerpt and poem available for planned continuations. The numbered coding log belongs to the teacher.
+ ---
+ 
+-# Day 66 private reading leaves
++# Day 66 reading leaves
+ 
+ **Waiting at the Marker**
+ 
+diff --git a/courses/english-language-arts-grade-5/u02-6/station-log.md b/courses/english-language-arts-grade-5/u02-6/station-log.md
+index 9c97a160d..6f88eee28 100644
+--- a/courses/english-language-arts-grade-5/u02-6/station-log.md
++++ b/courses/english-language-arts-grade-5/u02-6/station-log.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 2.6
+ version: draft, not yet taught
+warning: in the working copy of 'courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md', LF will be replaced by CRLF the next time Git touches it

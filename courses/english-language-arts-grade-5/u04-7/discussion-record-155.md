@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 4.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Use in Discussion with released sources. File the conclusion as ordinary unscored work.
+teacher_note: Use in Discussion with released sources. File the conclusion in the folder.
 ---
 # A discussion record
 

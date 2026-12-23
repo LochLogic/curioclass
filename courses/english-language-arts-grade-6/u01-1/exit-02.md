@@ -8,21 +8,19 @@ teacher_note: Release only in Exit ticket on day 2. Use the large-print or acces
 ---
 # Day 2 exit ticket
 
+Name: ____________________________    Date: ______________
+
 (1) Eda tried to carry the empty display alone.
-(2) It tilted. She put it down and asked Kit to hold one end.
+(2) It tilted. She put it down and asked Ana to hold one end.
 
 **RL.6.3.** What belongs in the two boxes of Eda’s event map?
 
 | First event | Next event |
 |---|---|
-| ___________________ | ___________________ |
-
-__________________________________________
-
-__________________________________________
+| ___________________________<br><br>___________________________<br><br>___________________________ | ___________________________<br><br>___________________________<br><br>___________________________ |
 
 **RL.6.2.** What theme belongs in the caption under your map?
 
-__________________________________________
-
-__________________________________________
+| Your caption |
+|---|
+| <br><br><br><br><br>&nbsp; |

@@ -14,7 +14,7 @@ Review the narrative arc with three released story events. Check where one event
 
 ## Before class
 
-Print the three-box arc, draft sheet and sealed exit leaves. Pull checked federal selections and released passages. Keep the held parts of the scientist account and stories away from models and word cards. Use selected writer notes for scene and summary on day 68. Read the whole canopy model after the day 68 exit has been collected. If the model is unavailable, compare scene and summary in released passages. Use the filed federal selections if the web is unavailable.
+Print the three-box arc, draft sheet and sealed exit leaves. Pull checked federal selections and released passages. Keep the held parts of the scientist account and stories away from models and word cards. Use selected writer notes for scene and summary on day 68. Wait until day 71 to read the whole canopy model. If the model is unavailable, compare scene and summary in released passages. Use the filed federal selections if the web is unavailable.
 
 ## Feedback and evidence
 

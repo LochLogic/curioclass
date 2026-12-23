@@ -44,3 +44,19 @@ Rain Ledger moves from dust to actual rain and a record worth making. One tap fo
 
 - Error I. There are blue dots and a gate.
 - Error M. The speaker gets paid.
+
+## Skills 136
+
+Dictate produce and contest with print covered. Then open farm released 136. Accept gen·er·ous, more than enough. Allow another sound division that keeps the word parts whole.
+
+## Skills 137
+
+Dictate record and present with print covered. Then open farm released 137. Accept at·tend·ant, a person whose job is to look after something. Allow another sound division that keeps the word parts whole.
+
+## Skills 138
+
+Dictate permit and progress with print covered. Then open ranch released 138. Accept un·screw·ed, turned until it came off. Allow another sound division that keeps the word parts whole.
+
+## Skills 139
+
+Dictate project and produce with print covered. Then open ranch released 139. Accept dis·ap·pear·ed, went out of sight. Allow another sound division that keeps the word parts whole.

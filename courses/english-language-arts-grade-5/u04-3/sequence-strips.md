@@ -8,7 +8,7 @@ teacher_note: Keep the three strips in a group envelope. Withdraw the set before
 ---
 # How a scene changes
 
-Cut these apart or fold the page between strips.
+Cut these apart. Mix them up before you start.
 
 ---
 

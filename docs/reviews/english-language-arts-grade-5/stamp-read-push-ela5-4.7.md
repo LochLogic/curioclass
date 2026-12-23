@@ -1,0 +1,20 @@
+STATUS: PASS
+RIPPLE: yes, the shared roster in u04-1/record.md and the class-check table in s04.md changed
+Nodes read: section:english-language-arts-grade-5:4.7 day:english-language-arts-grade-5:154 day:english-language-arts-grade-5:155 day:english-language-arts-grade-5:156 day:english-language-arts-grade-5:157 day:english-language-arts-grade-5:158 day:english-language-arts-grade-5:159 day:english-language-arts-grade-5:160
+
+The pack omits days 157 to 160, so I read those four pages, their pieces and items directly, with days 154 to 156. The keys hold and all four days total 90 minutes. Day 155 hears 6 visits of 4:10 = 25 minutes. Day 156 plays 25 x 40 seconds = 16:40 of 20. Reading checks take 15 x 3 = 45 minutes on 157 and on 158. Day 160 checks 15 language answers in about 6 minutes. Exit X159 is taught in day 159 Teach (the limit of a claim), and X160 in day 160 Language (joining sentences without changing the cause).
+
+| file:line or item | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| courses/english-language-arts-grade-5/u04-7/d155.md:54 | FIRM | “The next speaker checks each line” let that child hear a model answer to X155B before speaking “without peer help.” | The speaker who has just finished now checks the next line; the teacher checks each first line. Section plan matches. |
+| courses/english-language-arts-grade-5/u04-1/record.md:53 | FIRM | One look-for covered A156A to D, though the page tells the teacher to mark order and pace, feature, two versions and three sources (four standards). P156-1 had no row, though day 156 says to mark it. | Four rows, one for each item, and a P156-1 row. The table in s04.md matches. |
+| docs/courses/english-language-arts-grade-5/u04-7.md:115 | SOFT | The plan left out the X155 check in Words and kept six private retries that the day page does not run. | Added the check and removed the retries. |
+| courses/english-language-arts-grade-5/u04-7/d154.md and d155.md, materials | SOFT | The 08 opening paragraph (154) and the nation’s account in 07 (155) are used but not listed. | Add both to materials. Not changed. |
+
+Counts: 2 FIRM, 2 SOFT.
+CSV changes for the lead: none
+Fixed and re-checked: 1. Day 155 checking order. 2. Roster rows for 156. 3. Day 156 section plan.
+Checked / not checked: Changed questions against their texts, code and skill, block order, materials, minutes for thirty, roster rows, feedback route, after-class time. Unit C items for 157 to 160 included. Not checked: older practice packets named only by unchanged 157 and 159 items.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-5:4.7": {"courses/english-language-arts-grade-5/u04-7/discussion-record-155.md": "e66b8bc1d05a95c2", "courses/english-language-arts-grade-5/u04-7/exit-154.md": "5aa501f91f9d14fb", "courses/english-language-arts-grade-5/u04-7/exit-155.md": "570b9b9da8696512", "courses/english-language-arts-grade-5/u04-7/monitoring-sequence-154.md": "178d5c93d6fe0cb5", "courses/english-language-arts-grade-5/u04-7/opener.md": "a1bf484fa559eeb8", "courses/english-language-arts-grade-5/u04-7/panel-feedback-156.md": "a2247a1ac76946f7", "courses/english-language-arts-grade-5/u04-7/pending-turn-log.md": "ce819ed8f31139a3", "courses/english-language-arts-grade-5/u04-7/recording-roster.md": "99f77cfa13139e91", "courses/english-language-arts-grade-5/u04-7/source-slip-156.md": "49858f47252dd27b", "courses/english-language-arts-grade-5/u04-7/teacher-key.md": "888d42944dc86731", "courses/english-language-arts-grade-5/u04-7/two-audience-plan.md": "6330661ff7e9e06a", "courses/english-language-arts-grade-5/u04-7/visitor-155-card.md": "2ba7456bf8998ec6", "courses/english-language-arts-grade-5/u04-7/writing-folder-index.md": "6779cbdda00840ff", "docs/courses/english-language-arts-grade-5/u04-7.md": "02e73dff1e337ee9"}, "day:english-language-arts-grade-5:154": {"courses/english-language-arts-grade-5/u04-7/d154.md": "ff8ff2201d5edf87"}, "day:english-language-arts-grade-5:155": {"courses/english-language-arts-grade-5/u04-7/d155.md": "54097a2d386200b2"}} -->

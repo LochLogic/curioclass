@@ -6,11 +6,11 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Issue with the held FAQ answer. Use this as the half slip.
 ---
-# An ending for the visitor plan
+# A visitor plan about waste
 
 Our visitor plan should reduce waste. Some visitors bring their lunches here. Require disposable dishes everywhere.
 
-What source-supported ending would fit this paragraph?
+Revise the paragraph so every sentence supports its claim about waste. Mark your change to the lunch detail and use the FAQ for your ending.
 
 ____________________________________________________________
 

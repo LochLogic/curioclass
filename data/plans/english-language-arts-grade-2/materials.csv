@@ -79,7 +79,8 @@ feature route cards,47,47 53,pair desk,pair,"subheading, bold word, caption"
 purpose cards,48,48 53,pair desk,pair,"answer, explain how, describe what"
 blurbs,48,48,pair desk,pair,three invented blurbs
 reference route cards,49,49,pair desk,pair,"glossary, index, menu icon"
-beginning dictionary card,49,49 50 51 52 53 57,pair desk,pair,a short list of word entries
+beginning dictionary card,49,49 50 51 52 53,pair desk,pair,a short list of word entries
+cast dictionary card day 57,57,57,teacher folder,pair,one entry with two meanings of cast; held for the day 57 check and never shown in teaching
 cycle 9 oral card,48,48 49 50 51 52,teacher folder,room,the rotating six read to the teacher
 prefix flip card,50,50 58,pair desk,child,un- and re- flaps
 prefix sort cards,50,50,pair desk,pair,un- and re-

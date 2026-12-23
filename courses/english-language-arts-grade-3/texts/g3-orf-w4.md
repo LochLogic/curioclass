@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 A row of square gardens can share a fence. To see how that works, lay four short sticks on a table to make a square. Each stick stands for one side of the fence around a garden.
 
 Now build another square beside the first one. The two gardens have a fence between them. That fence belongs to both squares, so you need only three more sticks to finish the second garden.
@@ -21,6 +22,7 @@ Count all the sticks in the two squares. There should be seven. What happens whe
 You can record the pattern on a piece of paper. Make one column for the number of gardens and another for the number of sticks. Begin with one garden and four sticks. Write the next two pairs of numbers below that first pair.
 
 Try to predict how many sticks you will need for four gardens in a row. Build the fourth square and check your answer. Remember to count each shared fence just once. If you counted the same stick for both gardens, your total will be one stick too large.
+<!-- reading-text:end -->
 
 ## Source
 

@@ -13,47 +13,49 @@ Do not supply corrected answers before revision.
 
 ## s01-C24-name
 
-Today Nina wrote Moon Steps.
+Today Nina read A Birthday.
+
+Judge the capitals in the name and the title. The title choice is not scored here.
 
 Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C24-opening
 
-The page rests beside a lamp.
+The cat came in from the wet porch.
 
 Check the opening capital on C24-opening's supplied sentence. Accept repairs that preserve its meaning. A substitute sentence gives no evidence of the repair.
 
-Look for: Judge the opening capital on the supplied sentence. Accept repairs that preserve its meaning. | Retain initial independent slip. | Give dated feedback 26 without corrected answer. | Independently revise 27. | Audit convention component 36.
+Look for: Judge the opening capital on the supplied sentence. Accept repairs that preserve its meaning. The gap word is not scored here. | Retain initial independent slip. | Give dated feedback 26 without corrected answer. | Independently revise 27. | Audit convention component 36.
 
-Samples: The page rests beside a lamp. | the page rests beside a lamp.
+Samples: The cat came in from the wet porch. | the cat came in from the wet porch.
 
 ## s01-C24-speech
 
-The guide said, "Please enter quietly."
+Leila said, "Please do not use that."
 
 Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C24-text
 
-The note states, "Three bells rang."
+The page states, "The latch clacked twice."
 
 Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-sentence
 
-A subject and complete main thought with a fitting boundary; for example, The eraser rests here.
+A subject and complete main thought with a fitting boundary; for example, The doorstop holds the classroom door.
 
 Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-fragment
 
-Although the cover was bent, the pages stayed flat. Other complete meaningful repairs work.
+When the cloth handle came loose, the poems slid onto the table. Other complete repairs that fit the entry work.
 
 Accept equivalent complete sentences and paired quotation styles.
 
 ## s01-C25-runon
 
-The folder opens. Its pages slide out. A correct joining boundary also works.
+Omar tapped the rhythm. Ben wrote a long line. A correct joining boundary also works.
 
 Accept equivalent complete sentences and paired quotation styles.
 

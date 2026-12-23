@@ -15,63 +15,63 @@ Never use these completed responses as practice models.
 
 ## s01-A36b-sentence
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 25 with independent day 27 edit.
 
 Prompt: Complete thought, 36b: scored from your convention slips. Write nothing here.
 
-Answer: produces a complete sentence. These teacher-only illustrations are not practice prompts.
+Answer: produces a complete sentence.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The short lines focus attention. | Because the lines are short.
+Example: The doorstop holds the classroom door.
 
-Wrong: Because the lines are short. (T).
+Wrong: Beside the classroom door. (T).
 
 ## s01-A36b-fragment
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 25 with independent day 27 edit.
 
 Prompt: Fragment repair, 36b: scored from your convention slips. Write nothing here.
 
-Answer: makes a complete thought: attaches dependent clause to complete thought, or removes the word that makes it dependent. These teacher-only illustrations are not practice prompts.
+Answer: makes a complete thought: attaches dependent clause to complete thought, or removes the word that makes it dependent.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: Because the lines are short, I slow down. | Because the lines are short.
+Example: When the cloth handle came loose, the poems slid onto the table.
 
-Wrong: Because the lines are short. (T).
+Wrong: When the cloth handle came loose. (T).
 
 ## s01-A36b-runon
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 25 with independent day 27 edit.
 
 Prompt: Run-on repair, 36b: scored from your convention slips. Write nothing here.
 
-Answer: correctly joins or separates fused independent clauses. These teacher-only illustrations are not practice prompts.
+Answer: correctly joins or separates fused independent clauses.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The lines are short. I slow down. | The lines are short I slow down.
+Example: Omar tapped the rhythm. Ben wrote a long line.
 
-Wrong: The lines are short I slow down. (U).
+Wrong: Omar tapped the rhythm Ben wrote a long line. (U).
 
 ## s01-A36b-name
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
 Prompt: Proper-name capitals, 36b: scored from your convention slips. Write nothing here.
 
-Answer: capitalizes proper names and titles. These teacher-only illustrations are not practice prompts.
+Answer: capitalizes proper names and titles.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: I read about William Carlos Williams. | I read about william Carlos Williams.
+Example: Today Nina read A Birthday.
 
-Wrong: I read about william Carlos Williams. (V).
+Wrong: Today nina read a birthday. (V).
 
 ## s01-A36b-opening
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Day 24 sentence opening on the convention slip.
 
 Prompt: Sentence-opening capital, 36b: scored from your convention slips. Write nothing here.
 
@@ -79,69 +79,69 @@ Answer: Repairs the opening capital in the supplied sentence while preserving it
 
 Look for: Check the opening capital in C24-opening's supplied sentence. Accept a repair that keeps its meaning. A substitute sentence gives no evidence of this repair. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The page rests beside a lamp. | the page rests beside a lamp.
+Example: The cat came in from the wet porch.
 
-Wrong: the page rests beside a lamp. (AF).
+Wrong: the cat came in from the wet porch. (AF).
 
 ## s01-A36b-speech-comma
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
 Prompt: Speech comma, 36b: scored from your convention slips. Write nothing here.
 
-Answer: puts comma after reporting clause. These teacher-only illustrations are not practice prompts.
+Answer: puts comma after reporting clause.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The reader said, "I notice the colors." | The reader said "I notice the colors."
+Example: Leila said, "Please do not use that."
 
-Wrong: The reader said "I notice the colors." (AG).
+Wrong: Leila said "Please do not use that." (AG).
 
 ## s01-A36b-speech-marks
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
 Prompt: Speech quotation marks, 36b: scored from your convention slips. Write nothing here.
 
-Answer: encloses speech with paired marks. These teacher-only illustrations are not practice prompts.
+Answer: encloses speech with paired marks.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The reader said, "I notice the colors." | The reader said, "I notice the colors.
+Example: Leila said, "Please do not use that."
 
-Wrong: The reader said, "I notice the colors. (W).
+Wrong: Leila said, "Please do not use that. (W).
 
 ## s01-A36b-quote-comma
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
 Prompt: Text quotation comma, 36b: scored from your convention slips. Write nothing here.
 
-Answer: uses comma introducing quotation. These teacher-only illustrations are not practice prompts.
+Answer: uses comma introducing quotation.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: Williams begins, "so much depends"; the thought continues on the next line. | Williams begins "so much depends"; the thought continues.
+Example: The page states, "The latch clacked twice."
 
-Wrong: Williams begins "so much depends"; the thought continues. (AG).
+Wrong: The page states "The latch clacked twice." (AG).
 
 ## s01-A36b-quote-marks
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
 Prompt: Text quotation marks, 36b: scored from your convention slips. Write nothing here.
 
-Answer: marks exact borrowed words with paired marks. These teacher-only illustrations are not practice prompts.
+Answer: marks exact borrowed words with paired marks.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: Williams begins, "so much depends"; the thought continues on the next line. | Williams begins, "so much depends; the thought continues.
+Example: The page states, "The latch clacked twice."
 
-Wrong: Williams begins, "so much depends; the thought continues. (W).
+Wrong: The page states, "The latch clacked twice. (W).
 
 ## s01-A36b-reference
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; eligible day 27 revision, convention slips and process folder
+Text: Dated draft and day 25 reference slip or later real spelling check.
 
 Prompt: Reference consultation, 36b: scored from your convention slips or a later dated check. Write nothing here.
 
@@ -149,6 +149,6 @@ Answer: documents checking genuinely doubtful spelling. These teacher-only illus
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | none on the slip: not yet seen, not wrong; a later real spelling check from the dated folder counts | no added sitting
 
-Samples: I checked inspiration and corrected it. | I guessed inspirashun without checking.
+Example: I checked inspiration and corrected it.
 
 Wrong: I guessed inspirashun without checking. (X).

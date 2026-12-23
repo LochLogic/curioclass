@@ -49,7 +49,7 @@ Key. "a bag holding tools for baking" Watch for The cook carries (E).
 
 **s04-X121cv2.** Reread page 1 of Ben and the Bird aloud. Ask aloud. "Draw one thing Ben does on page 1."
 
-Key. Ben runs to the green gate, stops at the gate, or looks down at the robin on the ground. Watch for the robin alone, with no Ben (A) / Ben picking the robin up (AB).
+Key. Ben runs to the green gate, stops at the gate, looks down at the robin on the ground, or helps Dad dig (the page says he likes to on Saturdays). Watch for the robin alone, with no Ben (A) / Ben picking the robin up (AB).
 
 **Foundations.** Read "I can hear a horn beep."
 

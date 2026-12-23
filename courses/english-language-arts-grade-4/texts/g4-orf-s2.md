@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 How do you keep track of a collection on the move? A list of names is a good start. Yet several objects may have the same name. A label tied to a handle can easily slip loose during a trip.
 
 Take the case of a traveling display of wooden spoons made by local artists. Before packing begins, each spoon gets a number on a small paper tag. A volunteer draws its outline on a sheet of paper and writes the same number beside the drawing.
@@ -21,6 +22,7 @@ A partner notes details that the outline cannot show. What color is the wood? Do
 The drawings and notes travel in a flat brown envelope. When the collection arrives, the next team compares each spoon with its record before setting up the display.
 
 Suppose a loose tag turns up among the empty wrappers. The team can begin by looking for a spoon that matches the outline beside that number. If several spoons fit, the notes about color and design may settle the question. A tiny detail could save the team a call to the artists.
+<!-- reading-text:end -->
 
 ## Sources
 
