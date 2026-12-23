@@ -84,7 +84,6 @@ s01-P12-1,The first density match proves it.,,,H,
 s01-P17-1,Bubbles alone prove both treatments caused reactions.,,,E,
 s01-P23-1,Matching odor proves identity.,,,H,
 s01-P23-2,Matching profiles prove that particles can never regroup in any change.,,,I,
-s01-P23-3,One of each vanished.,,,D,
 s01-P23-4,All molecules trigger identical receptor sets.,,,K,
 s01-P7-1,White identifies both samples.,,,A,
 s01-K7-1,The piece is less dense because it has less mass.,,,x,Compare equal volumes.
@@ -1229,3 +1228,4 @@ c2-X160,"(b) There is less light, so there are fewer turtles.",,,J,Jumps over th
 c2-X160,"(a) The fisher is right, because fishers know the bay.",,,K,Takes the cause with no test.
 c2-E159g,"Site 2, because it has sea life and it is the oldest.",,,L,Leaves out the heat and pressure.
 c2-E159g,"Site 1, because it is the deepest and it was hot.",,,L,Leaves out the remains of living things.
+s01-P23-3,"One of each vanished. The mass goes down, because a gas weighs nothing.",,,D,Loses atoms (error D) and gives the gas no mass (error C).
