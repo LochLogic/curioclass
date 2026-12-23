@@ -13,6 +13,8 @@ credit: ours
 
 Some leaders of Mecca did not like what Muhammad taught. His followers were treated badly there. In 622 CE they moved to Medina, and he went too. This move is the **hijra**. The Muslim calendar counts its years from it.
 
+*Summary by Curio Class from public history sources.*
+
 ## Account 1
 
 **A Muslim community explains.** Muslims believe that the Qur’an is the word of God. They turn to it first to learn what to believe and what to do.

@@ -15,6 +15,10 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X97** In John, Thomas calls Jesus God. In the Qur’an, he is a messenger, not God. Both honor him. Name the community or the scripture for each view. Accept Christians and Muslims. Accept other true links, such as both calling him important or sent by God. Copying the two lines without telling the difference earns half. (K T)
 
+**s07-P97-1** What the other side would say. Accept how many people fought, how ordinary people lived or whether each detail is true.
+
+**s07-P97-2** Jewish people keep the Hebrew Bible. Accept Christians with the Old Testament, the New Testament or the Bible, and Muslims with the Qur’an.
+
 **s07-E1** 1 is on the Nile. 2 is between the Tigris and the Euphrates. 3 is in central Anatolia. 4 is on the eastern shore of the Mediterranean Sea. 5 is west of the Aegean Sea. 6 is east of the Aegean Sea. 7 is on the eastern shore of the Mediterranean Sea. Score each number. (V A)
 
 **s07-E2-1** 1 goes from Mesopotamia through Haran to Canaan. 2 goes from Canaan to Egypt. 3 goes from Egypt toward Canaan. Score each arrow. Arrow 1 may start in Mesopotamia or at Haran. (B)
@@ -84,6 +88,8 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 **s07-X99** Use the key for the assigned retry card. Credit a specific change, or a reason for keeping the answer, that names the evidence that decided it. The evidence may come from the first sources or from the retry card. Leave untried parts open.
 
 **s07-X99b** Accept one real open question about the first answer or the retry card, such as how large the early kingdom was or how an early Christian group lived, and a source that could help, such as another inscription or a letter from that group.
+
+**s07-P99-1** How many people in the town could write. Accept who made the cup, who scratched the name or how the cup got there.
 
 ## Sheets
 

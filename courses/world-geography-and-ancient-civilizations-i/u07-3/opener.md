@@ -13,7 +13,7 @@ These four days move to Arabia. Students place Mecca and Medina, put Muhammad’
 
 **Before days 93 to 96.** Print the exit sheet for each day and keep it out of sight. Mark yesterday’s exit tickets and list the small group. The day 95 exit gets comments and no score.
 
-**With care.** Do not show or ask for a picture of Muhammad or of any other prophet. Say “Muslims believe” for beliefs. Muslims live in nearly every country today, and they do not all practice in the same way. Name the Five Pillars as duties that Muslims describe. No one fasts, prays or recites the profession of faith in class, and its words are not printed. Ask no one about their own practice. Compare the three faiths without ranking them.
+**With care.** Do not show or ask for a picture of Muhammad or of any other prophet. Say “Muslims believe” for beliefs. Muslims live in many countries around the world today, and they do not all practice in the same way. Name the Five Pillars as duties that Muslims describe. No one fasts, prays or recites the profession of faith in class, and its words are not printed. Ask no one about their own practice. Compare the three faiths without ranking them.
 
 **About Mecca’s spelling.** Some texts write Makkah and Madinah. These are the same cities.
 

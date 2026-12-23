@@ -9,6 +9,4 @@ credit: ours
 
 This note is made up.
 
-> “All three honor Abraham. That proves they have identical scriptures.”
-
-**Identical** means exactly the same.
+> “All three honor Abraham. That proves they are all one religion.”

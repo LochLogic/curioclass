@@ -21,7 +21,7 @@ Muslims describe five main duties.
 | Fasting | Go without food and drink in the daytime in the month of Ramadan. People who are ill, old or traveling are excused. So are some mothers. |
 | Pilgrimage | Travel to Mecca once in their lives, if they are able. |
 
-*Summary by Curio Class of an introduction shared by a mosque community in Kingston, Canada.*
+*Summary by Curio Class of an introduction shared by a mosque community in Kingston, Canada, and of World History, Volume 1, OpenStax.*
 
 <div style="page-break-before:always"></div>
 

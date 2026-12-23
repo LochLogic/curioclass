@@ -24,7 +24,7 @@ Mark both cities. Then turn over.
 
 ## Two accounts of one life
 
-**A Muslim community’s account.** Muhammad was born in Mecca. At 40 he received the first message from God. The messages went on for 23 years. In 622 CE he moved to Medina with his followers.
+**A Muslim community’s account.** Muhammad was born in Mecca. At 40 he received the first message from God. The messages went on for 23 years. In 622 CE he left Mecca with his followers.
 
 *Summary by Curio Class of an introduction shared by a mosque community in Kingston, Canada.*
 

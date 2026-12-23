@@ -15,7 +15,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P93-1** Yes. The other dates are all much later, so a small mistake in the birth year does not change the order. Accept any reason that compares the dates. (R)
 
-**s07-P93-2** Egypt and Arabia. Accept Africa for Egypt.
+**s07-P93-2** Egypt and Arabia. Accept Africa for Egypt, and Asia for Arabia. Accept two countries of today on opposite sides of the sea.
 
 **s07-P93-3** The first century CE. Accept the years from 1 to 100 CE.
 
