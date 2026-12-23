@@ -601,3 +601,5 @@ from_day,to_day,what,where,minutes,error,note
 109,110,s08-P109-2,own,0,O,Checked in class. Stays in the folder. No class time of its own.
 110,111,s08-P110-1,own,0,O,Checked in class. Stays in the folder. No class time of its own.
 110,111,s08-P110-2,own,0,J,Checked in class. Stays in the folder. No class time of its own.
+111,112,s08-P111-1,own,0,M,Checked in class. Stays in the folder. No class time of its own.
+111,112,s08-P111-2,own,0,M,Checked in class. Stays in the folder. No class time of its own.
