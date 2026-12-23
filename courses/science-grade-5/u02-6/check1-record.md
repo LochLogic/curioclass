@@ -4,6 +4,7 @@ course: science-grade-5
 unit: 2.6
 version: draft 1, not ready, not yet taught
 credit: ours
+audience: teacher
 ---
 # Private course-check record
 
