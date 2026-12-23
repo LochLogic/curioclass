@@ -39,4 +39,4 @@ Teacher preparation. Prepare one named card per child for the current day only. 
 
 **Prepare.** Show Pip's choice beside A. Show the wet box under A and dry box under B. Place a pointer on the sheet Pip should use.
 
-**Say.** Look at two sheets, A and B, tested as covers for a book box in the rain. Pip chose sheet A because it is the greener one. Look at the box under each sheet after the test. What should Pip change to fit what the test shows?
+**Say.** Look at two sheets, A and B, tested as covers for a book box in the rain. Pip chose sheet A because it is the greener one. Look at the box under each sheet after the test. To fit what the test shows, should Pip keep sheet A or change to sheet B?
