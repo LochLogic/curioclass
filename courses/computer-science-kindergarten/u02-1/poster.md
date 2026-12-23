@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 2.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Keep fixed. Top pair shows start and finish. Describe the three lower pictures separately.
+teacher_note: Keep fixed. Top pair shows start and finish. Name the three lower pictures only after the job and part questions.
 ---
 # School poster
 

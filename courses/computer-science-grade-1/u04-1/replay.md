@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 4.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Supply cubes, a scrap arrow and a cover. Use the five bands in order. Read the job pictures as gardener and driver.
+teacher_note: Supply cubes, a scrap arrow and a cover. Each driver uses the one band they need. Everyone ends with the last band. Read the job pictures as gardener and driver.
 ---
 # Partner practice
 

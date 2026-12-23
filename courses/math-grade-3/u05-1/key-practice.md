@@ -12,7 +12,7 @@ Show only the current line after attempts.
 78. A strip is ten ones. Ten strips cover one hundred. Three fours of tens are 120, five sixes 300, two eights 160, seven threes 210. Zero groups of fifty is zero.
 79. Top 3 × 15 = 45 hooks. Middle 45 ÷ 3 = 15 each. Bottom 45 ÷ 15 = 3 bundles.
 80. Two rows give 20 + 12 = 32. Three rows give 30 + 12 = 42. The lower widths are ten and five, totaling fifteen.
-81. Two eighteens are 20 + 16 = 36, and 20 ÷ 2 + 16 ÷ 2 = 18. The missing areas are ten and thirty. Both totals are sixty and the full width is twelve.
+81. Two eighteens are 20 + 16 = 36. Parts of 20 and 14 give 20 ÷ 2 + 14 ÷ 2 = 17. The missing areas are ten and thirty. Both totals are sixty and the full width is twelve.
 82. Read six centimeters, seven grams and four liters. Three sixes span eighteen centimeters. The matched answers are 28 centimeters, seven grams per mold and nine cans.
 83. Three rows, fifty dots, 35 columns, forty pins per pile, 64 clasps and two teams.
 84. Each starts with eleven. With s for the changed desk, s = 11 + 8 = 19. Removing eight restores eleven. Eighteen is one away.

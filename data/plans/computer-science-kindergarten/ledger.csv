@@ -5,7 +5,7 @@ computer-science-kindergarten,u01-1,1,term,screen,Where the pictures show.,writt
 computer-science-kindergarten,u01-1,1,term,button,A part you press.,written,yes
 computer-science-kindergarten,u01-1,2,term,turn,Time for one person to use something.,written,yes
 computer-science-kindergarten,u01-1,4,term,public,OK to share here. Sharing is a choice.,written,yes
-computer-science-kindergarten,u01-1,4,term,private,Keep to yourself here.,written,yes
+computer-science-kindergarten,u01-1,4,term,private,"Keep to yourself here. It can tell who you are, where you are or how to reach you, or open something that is yours.",written,yes
 computer-science-kindergarten,u01-1,4,term,password,Secret word or marks. Keep covered even when asking for help.,written,yes
 computer-science-kindergarten,u01-1,1,term,touch,An action. Tap inside the screen.,written,no
 computer-science-kindergarten,u01-1,1,term,device,Use a school tablet or an outline. No inner parts.,written,no
@@ -36,7 +36,7 @@ computer-science-kindergarten,u01-1,1,case,kite maker and kite inspector,E1 only
 computer-science-kindergarten,u01-1,2,case,turn handoff,"Day 2. Seated paper rehearsal of permission, fair turns, careful carry and stopping.",written,
 computer-science-kindergarten,u01-1,2,case,art stand,E2 only. First arrival at a tablet before permission.,written,
 computer-science-kindergarten,u01-1,3,case,stirring paint,Day 3. Solo spoon match at the paper station.,written,
-computer-science-kindergarten,u01-1,3,case,bell ends the turn,E3 only. Player wants one more try.,written,
+computer-science-kindergarten,u01-1,3,case,bell for charging,E3 only. The tablet needs charging. The player wants one more try.,written,
 computer-science-kindergarten,u01-1,3,case,interrupted drawing,E3 only. Teacher calls stop for directions partway through a line.,written,
 computer-science-kindergarten,u01-1,4,case,stamp game,Day 4. Repair continuing after stop by pausing mid-turn.,written,
 computer-science-kindergarten,u01-1,4,case,favorite game and covered password,Day 4. Model a preference and a protected report. Keep a parcel sketch with a pretend delivery address tag private. Reserve the plain sketch for day 5.,written,
@@ -105,7 +105,7 @@ computer-science-kindergarten,u02-1,10,case,patterned vases,E10 only. Compare ma
 computer-science-kindergarten,u02-1,11,case,hidden harbor,"E11 only. Complete the strip, sail from the pier and compare the stop with a secret destination. Judge planning on the saved star or dot strip.",written,
 computer-science-kindergarten,u02-1,12,case,drawing and smock,"Reserved for mid-year item 1. Cumulative drawing, painting order and the name algorithm.",written,
 computer-science-kindergarten,u02-1,12,case,triangle and rectangle badges,"Reserved for mid-year item 2. Build and label shape groups, then place a medium triangle.",written,
-computer-science-kindergarten,u02-1,12,case,return bin,Reserved for mid-year item 3. Describe returning the book using supplied actions.,written,
+computer-science-kindergarten,u02-1,12,case,return bin,Reserved for mid-year item 3. Name the job and one part aloud. Tape the supplied actions in order on paper.,written,
 computer-science-kindergarten,u02-1,12,case,turtle finding a star,Reserved for mid-year item 4. Explain who made the game and one action before play.,written,
 computer-science-kindergarten,u03-1,15,term,turn,review of computer-science-kindergarten u01-1 (turn). planned only. Show the handoff. A turn card also changes which way the robot looks.; review of computer-science-kindergarten u01-1,written,no
 computer-science-kindergarten,u03-1,16,term,device,review of computer-science-kindergarten u01-1 (device). planned only. Show the handoff. A turn card also changes which way the robot looks.; review of computer-science-kindergarten u01-1,written,no
