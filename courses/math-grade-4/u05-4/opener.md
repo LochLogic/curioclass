@@ -13,7 +13,7 @@ On day 75 students take the unit assessment. On day 76 they mark short answers, 
 
 ## What to know
 
-On day 76, score each column 2 or 0. Write an error letter beside a 0. A short answer keeps its day 75 mark, because the key is shown. Only a circled reason or label can earn a new mark.
+On day 76, score each column 2 or 0. Write an error letter beside a 0. A short answer keeps its day 75 mark, because the key is shown. Only a circled reason, or the circled label of a blank reason, can earn a new mark. A circle on 4(a) or 4(b) stays 0.
 
 ## Before day 75
 
