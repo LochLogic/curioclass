@@ -290,8 +290,8 @@ science-grade-7,u05-5,,term,"ecosystem service: pollination, soil and water bene
 science-grade-7,u05-5,,term,criterion and constraint,review of science-grade-7 u05 day 107 criteria; planned only,planned,no
 science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, squash bee, hedge nests, oak woodlot, bamboo row, hill grazing",invented for practice; exit only,planned,
 science-grade-7,u05-5,,routine,consequence or value sort: mark each evaluation line as a scientific consequence or a value choice,day 123,planned,
-science-grade-7,u05-6,,case,X126 rain garden poster and X128 beetle claim,invented for practice; exit only,planned,
-science-grade-7,u05-6,,routine,private spoken argument at a side table during written minutes,"day 126, 30 seconds each",planned,
+science-grade-7,u05-6,126,case,X126 rain garden poster with dragonflies and X128 park playground and lizards,"days 126 and 128, invented for practice; exit only",written,
+science-grade-7,u05-6,126,routine,private spoken argument at a side table during written minutes,"45 seconds each: 24 students on day 126, six on day 127",written,
 science-grade-7,u06-1,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event","taught days 131, 132",planned,yes
 science-grade-7,u06-1,,term,year-to-year variation,taught day 132,planned,yes
 science-grade-7,u06-1,,term,"water cycle, precipitation, runoff, groundwater","review of science-grade-6 u02-2 and s03 water-cycle rows, day 130; planned only",planned,no
@@ -478,12 +478,12 @@ science-grade-7,u05-5,,term,trade-off between harvest and ecological benefits,"r
 science-grade-7,u05-5,,case,E1 dune interaction evidence and kelp predictions,"invented for practice, independent draft day 118, collect once day 123",planned,
 science-grade-7,u05-5,,case,E2 orchard cooperative problem and E3 three orchard design ranges with nesting strip,"invented for practice, independent drafts days 122 to 124, collect E2 day 124 and E3 day 125",planned,
 science-grade-7,u05-5,,investigation,paired land-use grids and population trials checked against resource and income limits,"days 124 and 125, invented for practice, two repeats per plan",planned,
-science-grade-7,u05-6,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u04-4 day 112, evidence reminder day 126",planned,
-science-grade-7,u05-6,,case,"E4 stream gate, migration days, salmon counts and timing of bird increase","invented for practice, draft day 120, day 126 written revision then private oral turns while others annotate",planned,
-science-grade-7,u05-6,,case,E5 seed tray water trials and seabird nesting pairs on cliff sections,"invented for practice, reserved for day 127",planned,
-science-grade-7,u05-6,,case,town electricity choice between locally mined coal and wind,"invented for practice, day 128 unit 6 readiness only, repair day 143",planned,
-science-grade-7,u05-6,,term,renewable: naturally replenished on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",planned,no
-science-grade-7,u05-6,,term,nonrenewable: finite supply not replaced on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",planned,no
+science-grade-7,u05-6,126,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-6 u04-4 day 112,written,
+science-grade-7,u05-6,126,case,"E4 stream gate, migration days, salmon counts and timing of bird increase","invented for practice, draft day 120, day 126 written parts with spoken turns in the same minutes",written,
+science-grade-7,u05-6,127,case,E5 seed tray water trials and seabird nesting pairs on cliff sections,"invented for practice, day 127 only",written,
+science-grade-7,u05-6,128,case,town electricity choice between locally mined coal and wind,"invented for practice, day 128 unit 6 readiness only, repair day 143",written,
+science-grade-7,u05-6,128,term,renewable: naturally replenished on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",written,no
+science-grade-7,u05-6,128,term,nonrenewable: finite supply not replaced on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",written,no
 science-grade-7,u06-4,,term,renewable: naturally replenished on human timescales,review of science-grade-4 u02-4 day 31; day 143 readiness response,planned,no
 science-grade-7,u06-4,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",review of science-grade-6 u04-3 day 107; days 143 and 145,planned,
 science-grade-7,u06-4,,case,town electricity choice between locally mined coal and wind,review of science-grade-7 u05-6; planned only; day 143 response to readiness,planned,
@@ -806,3 +806,4 @@ science-grade-7,u05-2,106,skill,"compares a change with its start as a percent, 
 science-grade-7,u05-2,107,skill,"writes measurable criteria and science, community and money constraints for a land-use problem",review of science-grade-7 day 33 constraint and day 26 criteria,written,
 science-grade-7,u05-2,107,routine,"Unit 5 criteria chart, kept to day 125",,written,
 science-grade-7,u05-4,114,case,woodlice under one log; bats in two valleys after a rockfall,"repair cases, invented for practice",written,
+science-grade-7,u05-6,128,case,turtles after a pond cleanup; garden moths and a streetlight; birds in two fields,"repair cases, invented for practice",written,

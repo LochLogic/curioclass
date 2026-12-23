@@ -193,7 +193,18 @@ from_day,to_day,what,where,minutes,error,note
 117,118,s05-X117,Warm-up,2,H,Both gains are read aloud.
 118,119,s05-X118,Warm-up,2,C,"The steps are read aloud, from the rain to the foxes."
 119,120,s05-X119,Warm-up,2,D,A right chain is drawn on the board with the last arrow circled.
+120,121,s05-X120,Warm-up,2,K,The way that meets the criterion is read aloud with both counts.
+121,122,s05-X121,Warm-up,2,D,What the families lose and the name of the service are read aloud.
+122,123,s05-X122,Warm-up,2,L,A right piece of evidence is read aloud.
+123,124,s05-X123,Warm-up,2,L,The value choice and the reason are read aloud.
+124,125,s05-X124,Warm-up,2,I,One limit with a number is read aloud.
+125,126,s05-X125,Warm-up,1,K,A right answer is read aloud with its number and criterion.
+122,124,s05-W122,On your own,1,I,"Drafts go back with a star and a few words, just before item 2."
+120,126,s05-W120,On your own,3,D,"Drafts go back with a star and a few words, just before item 4."
+123,128,s05-E1,On your own,12,F,Fix the starred box in color. A right answer to every letter is read aloud in Together.
+124,128,s05-E2,On your own,12,I,Fix the starred box in color. A right answer to every letter is read aloud in Together.
+125,128,s05-E3,On your own,12,K,Fix the starred box in color. A right answer to every letter is read aloud in Together.
 126,128,s05-X126,Warm-up,2,E,Held over the day 127 check. A right answer is read aloud.
-126,128,s05-E4,On your own,12,D,Fix starred boxes in color. A right answer to every letter is read aloud in Together.
-127,128,s05-E5,On your own,12,A,Fix starred boxes in color. A right answer to every letter is read aloud in Together.
+126,128,s05-E4,On your own,6,D,Fix starred boxes in color. A right answer to every letter is read aloud in Together.
+127,128,s05-E5,On your own,6,A,Fix starred boxes in color. A right answer to every letter is read aloud in Together.
 128,143,s06-R1,Warm-up,3,,"The 7-minute Launch finishes this response. Three lists: names the resources, says which one is replaced, names a harm. Not graded."
