@@ -35,7 +35,7 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 73
 
-- **s02-X73v2.** Read page 6 of The Mark in the Stone aloud twice, picture covered. Ask "Give one fitting picture detail the words on page 6 leave out."
+- **s02-X73v2.** Read page 6 of The Mark in the Stone aloud twice, picture covered. Then uncover the picture and ask "Tell me one detail this picture shows that the words leave out."
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 

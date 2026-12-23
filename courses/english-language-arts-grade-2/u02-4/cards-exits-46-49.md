@@ -40,7 +40,7 @@ Each writes the first answer on the ticket. Read later prompts aloud only. Every
 ## Day 49
 
 - **s02-X49v2.** Show page 4 of article C. Ask "Which tool gives you the page number for location?"
-- **s02-X49cv2.** Keep page 4 in view. Ask "Which icon takes you to the part about tracks?"
+- **s02-X49cv2.** Keep page 4 in view. Ask "Which icon takes you to the part about footprints and other marks animals left?"
 - **s02-X49b.** Invented for practice. Read aloud twice: "Index: labels, page two; tracks, page four. Menu: bag icon, Labels; paw icon, Tracks. Glossary: label, a note naming something." Ask "Which tool tells you what the word label means?"
 
 Display article C, page 4. Ask about location, then tracks, then read the invented tools card twice for label. Each child points on a copy and raises a matching tool or icon card. Scan every choice before resetting. Mark E for a wrong route.
