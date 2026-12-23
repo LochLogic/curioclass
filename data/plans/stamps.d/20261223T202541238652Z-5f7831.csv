@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:computer-science-kindergarten,docs/courses/computer-science-kindergarten/frame.md,2585281cbd3fd9f0,2026-12-23,docs/reviews/computer-science-kindergarten/stamp-read-read-csk-schedule--frame_computer-science-kindergarten.md,Claude final read (Opus 5.6),pass,delta,docs/courses/computer-science-kindergarten/frame.md@26984d8c193478f0,prog:computer-science:K=data/progressions/computer-science.csv#K@db826d4d04e5a93b,,
