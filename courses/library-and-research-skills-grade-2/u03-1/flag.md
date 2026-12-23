@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 3.1
 version: draft
 credit: Curio Class
-teacher_note: Day 18 exit only. One per child, folded shut with no tape until On your own. Read the three pages aloud. Say that the first page was written before lunch, the second after lunch, and both are about the same flagpole. Say that a credited note tells the title and the maker.
+teacher_note: Day 18 exit only. One per child, folded shut with no tape until On your own. Read the three pages aloud. Say that the first page was written before lunch, the second after lunch, and both are about the same flagpole.
 ---
 # Three new pages
 
