@@ -10,7 +10,7 @@ exitlooks: 151;152;153;154;155;156;157;158;160
 ---
 # Games from many places | Private group ____
 
-Keep five names in order. Mark each feature S for shown, H for shown with help or inconsistent, N for not yet seen after a repeat. Leave a restricted or interrupted turn open and date the next opportunity. Compare each child only with their own first watch in the same travel mode. Keep conduct separate.
+Keep five names in order. Mark each feature S for shown, H for shown with help, meaning inconsistent, incomplete or prompted, N for not yet seen after a repeat. Leave a restricted or interrupted turn open and date the next opportunity. Compare each child only with their own first watch in the same travel mode. Keep conduct separate.
 
 ## Travel | Day 151 unscored and day 159
 
