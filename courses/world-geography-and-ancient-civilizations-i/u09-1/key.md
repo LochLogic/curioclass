@@ -35,7 +35,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P120-3** Lom is farther west. The W tells that it is west of the prime meridian, and Kett is east of it.
 
-**s09-X121** The Site J bar reaches 350 and has a square. The Site K bar reaches 950 and has an open circle. Accept a bar that ends within half a space of its value. Score four marks, two heights and two symbols. (D W)
+**s09-X121** The Site J bar reaches 350 and has a square. The Site K bar reaches 950 and has an open circle. Accept a bar that ends within half a space of its value. Score four marks, two heights and two symbols. Symbols on the wrong sites are D. Use W only if the note on the back says that rain decides the market. (D W)
 
 **s09-P121-1** There is more rain near the coast. Accept that rain goes up from Site A to Site D. Accept a true comparison of two sites with their numbers. (D)
 

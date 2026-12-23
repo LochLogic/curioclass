@@ -9,6 +9,6 @@ credit: ours
 
 **N.** A made-up student zooms in on a flat map. The north is stretched on that map. Does zooming take the stretch away? Tell why.
 
-**C.** On a made-up flat map, an island near the North Pole looks bigger every time you walk past it in the hall. Did the island grow? What made it look so big?
+**C.** On a made-up flat map, an island near the North Pole looks as big as a continent. Is the island really that big? What made it look so big?
 
 Answer the question for your letter in your notebook. Leave this sheet on the table.

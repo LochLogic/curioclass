@@ -635,3 +635,6 @@ from_day,to_day,what,where,minutes,error,note
 116,117,sC-X116b,opening,0,Z,In the folder with a note before class. No lesson time.
 117,118,sC-X117,opening,0,AI,In the folder with a note before class. No lesson time.
 117,118,sC-X117b,opening,0,T,In the folder with a note before class. No lesson time.
+122,123,s09-P122-3,own,0,E,Checked in class. Stays in the folder. No class time of its own.
+123,124,s09-P123-4,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+124,125,s09-P124-3,own,0,x,Checked in class. Stays in the folder. No class time of its own.
