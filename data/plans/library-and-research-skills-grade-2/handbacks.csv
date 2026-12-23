@@ -71,3 +71,15 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s04-E5b,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 25,26,s04-E6,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 25,26,s04-E6,repair,0,J,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+12,13,s02-X12a s02-X12b s02-X12c s02-X12d s02-X12e s02-X12f s02-X12g,Put away,0,,"Give each child the folded retry slip to take home as the check sheet comes in, never before the check."
+13,14,sC-E13-1a,Fix,8,A,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-1b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-2a,Fix,0,A,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-2b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-3a,Fix,0,A,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-3b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,C,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,E,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-5,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
+14,15,sC-X14a sC-X14b sC-X14c sC-X14d,Warm-up,0,,"Mark after class. Day 15 hands back day 14's exit ticket in its folder, with the check sheet, to take home."

@@ -140,3 +140,28 @@ s04-X26d,The vine broke,,,L,The note does not say that.
 s04-X26e,Nice lines,,,D,"Rates the art, not a step."
 s04-X26f,Recorder,,,G,A job name with no action.
 s04-X26f,Tied it,,,J,The other helper tied it.
+sC-E13-1a,Information book,,,A,"It might tell about bakers or bread, but not about this baker today."
+sC-E13-1a,Picture dictionary,,,A,"It shows what breakfast words mean, not what this baker ate."
+sC-E13-1b,I like the picture.,,,B,Liking only.
+sC-E13-1b,It is about food.,,,A,"On the topic, with no link to this baker."
+sC-E13-2a,Children’s encyclopedia,,,A,"It has animals, but not what came to this zoo this month."
+sC-E13-2a,Picture dictionary,,,A,"It shows animal words, not this month’s news."
+sC-E13-2b,It has animals.,,,A,"On the topic, with no link to this month."
+sC-E13-2b,I like zoos.,,,B,Liking only.
+sC-E13-3a,Information book,,,A,"It might tell about pools, but not the way through this town."
+sC-E13-3a,Children’s magazine,,,A,"It tells new stories, not where the streets go."
+sC-E13-3b,I like the colors.,,,B,Liking only.
+sC-E13-3b,It is about pools.,,,A,"On the topic, with no link to the streets."
+sC-E13-4,The ant has a leaf.,,,C,Tells instead of asking.
+sC-E13-4,What is this ant’s name?,,,D,No book could settle it.
+sC-E13-4,Do ants eat leaves?,,,E,Asks without a question word.
+sC-E13-5,Circle,,,D,No book could tell what I will dream.
+sC-X14a,Map,,,A,"It might show where a ferry goes, not what the word means."
+sC-X14a,Children’s magazine,,,A,"It has new stories, not word meanings."
+sC-X14b,I like that book.,,,B,Liking only.
+sC-X14b,It has boats.,,,A,"On the topic, with no link to a meaning."
+sC-X14c,Bicycles have wheels.,,,C,Tells instead of asking.
+sC-X14c,Which bicycle will I get when I grow up?,,,D,No book could settle it.
+sC-X14c,Do bicycles have bells?,,,E,Asks without a question word.
+sC-X14d,Which shoe will I lose tomorrow?,,,D,Still about what will happen to my own shoes.
+sC-X14d,I lost my shoe.,,,C,Tells instead of asking.
