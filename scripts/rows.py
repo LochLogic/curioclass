@@ -3,7 +3,8 @@
     python -X utf8 scripts/rows.py upsert <course> <table> --key <col>[,<col>...] <col>=<value> ... [--value-file <col>=<file>] [--dry-run]
     python -X utf8 scripts/rows.py delete <course> <table> --key <col>[,<col>...] <col>=<value> ... [--dry-run]
     python -X utf8 scripts/rows.py check [<course> ...]     every plan CSV splits into the same records as Python's csv reader,
-                                                            and no row has more cells than its header (an unquoted comma)
+                                                            no row has more cells than its header (an unquoted comma),
+                                                            and no merge conflict marker is left in
     python -X utf8 scripts/rows.py --self-test
 
 <table> is a file of data/plans/<course>/ without .csv (items, wrongs, days, materials, handbacks, sources, ...);
@@ -31,6 +32,7 @@ import safe_write  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 PLANS = Path(os.environ['ROWS_PLANS']) if os.environ.get('ROWS_PLANS') else ROOT / 'data' / 'plans'
 NAME = re.compile(r'[a-z0-9][a-z0-9_-]*')
+MARKER = re.compile(r'^(?:<{7}|\|{7}|>{7})(?: |\r?$)|^={7}\r?$', re.M)   # a merge left unfinished (later.csv L246)
 SHARED = ('vocabulary',)   # cross-course tables at data/plans/<table>.csv, written as course 'shared'
 
 
@@ -145,6 +147,11 @@ def check(courses):
     for p, text in zip(files, texts):
         n += 1
         name = p.relative_to(PLANS.parent if p.parent == PLANS.parent else PLANS).as_posix()
+        marks = [text.count('\n', 0, m.start()) + 1 for m in MARKER.finditer(text)]
+        if marks:                              # they parse as one-column rows, so the checks below never see them
+            print('FAIL %s line %s: merge conflict marker left in' % (name, ', '.join(map(str, marks))))
+            bad += 1
+            continue
         try:
             recs = records(text)
         except SystemExit as e:
@@ -206,6 +213,14 @@ def self_test():
     with contextlib.redirect_stdout(io.StringIO()):         # the planted FAIL lines are not this repository's
         long_row = check(['c'])
     assert long_row == 1, 'a row longer than the header passed'
+    for end in (b'\n', b'\r\n'):                # each marker alone fails, at either line ending
+        for mark in (b'<<<<<<< HEAD', b'||||||| base', b'=======', b'>>>>>>> lead/x'):
+            f.write_bytes(good + mark + end)
+            with contextlib.redirect_stdout(io.StringIO()):
+                marked = check(['c'])
+            assert marked == 1, 'a conflict marker passed: %r' % mark
+    f.write_bytes(good + b'x9,======= in a cell,<<<<<<< too\r\n')
+    assert check(['c']) == 0, 'the same signs inside a cell failed'
     f.write_bytes(good)
     with contextlib.redirect_stdout(io.StringIO()):
         no_file = check(['no-such-course'])
