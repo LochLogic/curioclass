@@ -11,11 +11,11 @@ Days 54 and 57 use pages of The Picnic Plan (texts/gk-u2-02.md, selection a), re
 
 ## Day 54
 
-**Story page:** page 6 of The Picnic Plan, read aloud again. Three boxes on the child's paper map: who, where, what happens. Six picture cards: Tomas and Grandma Rosa; the toy duck; the blanket on the living room floor; the park by the pond; Tomas sets the duck on the blanket; the lemonade jug alone. **Ask:** "Put each card in its box on your map." Six children are asked: "Which words told you?"
+**Story page:** page 6 of The Picnic Plan, read aloud again. Three boxes on the child's paper map: who, where, what happens. Six picture cards: Tomas and Grandma Rosa; the toy duck; the blanket on the living room floor; the park by the pond; Tomas sets the duck on the blanket; the lemonade jug alone. **Ask:** "Put one card in each box. Three cards will be left over." Six children are asked: "Which words told you?"
 
 ## Day 55
 
-**Story card:** "Nell draws a calm lake. Later wind comes and little waves cover the lake. Nell draws the waves." Three pictures: a calm lake; a lake covered in little waves; a boat on a lake. **Item a:** "Which picture did Nell draw first?" **Item b**, six children: "Tell me what happened in a sentence."
+**Story card:** "Nell draws a calm lake. Later wind comes and little waves cover the lake. Nell draws the waves." Three pictures: a calm lake; a lake covered in little waves; a boat on a lake. **Item a:** "Which picture did Nell draw first?" **Item b**, six children: "Tell me what happened in a sentence." Then ask: "Tell me more: where, when or what kind?"
 
 ## Day 56
 
@@ -23,7 +23,7 @@ Strips printed by the teacher and read aloud; no child reads them. **Item a:** "
 
 ## Day 57
 
-**Story pages:** pages 3 and 4 of The Picnic Plan, read aloud again. Five pictures, mixed: they hurry home with the wagon; a gray cloud slides over the sun; the picnic on the blanket (the extra); Tomas is wet and sad; a drop lands on Tomas's nose. **Say:** "One picture does not belong. Put the other four in order and tell what happens." The six tell it aloud.
+**Story pages:** pages 3 and 4 of The Picnic Plan, read aloud again. Five pictures, mixed: they hurry home with the wagon; a gray cloud slides over the sun; the picnic on the blanket (the extra); Tomas is wet and sad; a drop lands on Tomas's nose. **Say:** "One picture does not belong. Put the other four in order and tell what happens. Say first, then and last." The six tell it aloud.
 
 ## Day 58
 

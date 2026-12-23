@@ -11,7 +11,7 @@ Every exit on days 59 to 62 uses a page of the unit's own read-alouds, read alou
 
 ## Day 59
 
-**Story page:** page 2 of The Picnic Plan, read aloud again with its picture. Three boxes: who, where, what happened. Six picture cards: Tomas and Grandma Rosa; the wagon; the path to the park by the pond; the school; they walk to the park and the sky begins to change; the jug alone. **Ask:** "Put each card in its box." Six children are asked: "Which words told you?"
+**Story page:** page 2 of The Picnic Plan, read aloud again with its picture. Three boxes: who, where, what happened. Six picture cards: Tomas and Grandma Rosa; the wagon; the path to the park by the pond; the school; they walk to the park and the sky begins to change; the jug alone. **Ask:** "Put one card in each box. Three cards will be left over." Six children are asked: "Which words told you?"
 
 ## Day 60
 

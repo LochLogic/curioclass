@@ -11,7 +11,7 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Day 70
 
-**Draft card:** "At dawn, Rafa and Mum wait at a barn door in rain." **Item a:** three drawings, Rafa and Mum at a barn door in rain; a barn door and rain with no people; Rafa and Mum at the beach in rain. "Which drawing begins a story from these words?" **Item b**, dictated beside the chosen drawing: "Say the words that go with it."
+**Draft card:** "At dawn, Rafa and Mum wait at a barn door in rain." **Item a:** three drawings, Rafa and Mum at a barn door in rain; a barn door and rain with no people; Rafa and Mum at the beach in rain. "Which drawing begins a story from these words?" **Item b**, dictated beside the chosen drawing: "Say who is there and where they are."
 
 ## Day 71
 
@@ -23,11 +23,11 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Day 73
 
-**Draft card:** "Snow fell. I stayed." A partner asks: "Where did you stay?" **Item a:** two pictures, a child staying in the hall with snow outside; the first snow picture again. "Which picture adds an answer to the draft?" **Item b:** "Say the words you will add."
+**Draft card:** "Snow fell. I stayed." A partner asks: "Where did you stay?" **Item b,** before any picture is shown: "Say the words you will add." **Item a:** then two pictures, a child staying in the hall with snow outside; the first snow picture again. "Which picture adds an answer to the draft?"
 
 ## Key (teacher)
 
 - Day 70: a, Rafa and Mum at the barn door; not yet: the door and rain with no people (G); the beach (H). b, the people and the place ("Rafa and Mum wait at the barn door."); not yet: only the door (G); the beach (H).
 - Day 71: a, lunch packed, rain begins, lunch inside; not yet: the lunch inside before the rain (AH). b, maps; pens; not yet: map or pen for two (X).
 - Day 72: a, rain ends and Rafa smiles; not yet: the waiting picture and the door alone, no reaction (AG). b, a question about a missing detail ("Where do they go?"); not yet: "What is for lunch?" (AW).
-- Day 73: a, the child staying in the hall; not yet: the first snow picture again (AI). b, words naming a place ("I stayed in the hall."); not yet: no words added, or "Snow fell again" (AI).
+- Day 73: b, words naming a place ("I stayed in the hall."); not yet: no words added, or "Snow fell again" (AI). a, the child staying in the hall; not yet: the first snow picture again (AI).

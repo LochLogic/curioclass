@@ -63,7 +63,6 @@ s02-X45,beside the stool,,,AA,the bird's place given for the pail
 s02-X47,"a door, or wind, with no answer to who",,,F,the answer does not tell who
 s02-X47,no reply to the partner's second question,,,AS,the talk stops after one exchange
 s02-X48,boats,,,F,a thing with no weather told
-s02-X48,draws something other than the detail told,,,D,the drawing does not show the detail
 s02-X49bv2,the blanket,,,I,"a minor object, not the event"
 s02-X49bv2,the grapes,,,I,"a minor object, not the event"
 s02-X50bv2,to the park,,,H,"a place from an earlier page, not where they go now"
@@ -113,7 +112,7 @@ s02-G1c,two box,,,Y,plural es left off
 s02-G1d,a time offered for where,,,Z,the information a question word asks for is confused
 s02-G1d,a person offered for when,,,Z,the information a question word asks for is confused
 s02-G1e,says on the table for a bag placed under it,,,AA,the position word is reversed
-s02-P1a,em for the first sound,,,N,the letter name is given for the first sound
+s02-P1a,em for the first sound,,,AY,the letter name is given for the first sound
 s02-P1a,e for the middle sound,,,O,the wrong middle vowel
 s02-P1a,t for the last sound,,,P,the wrong final sound
 s02-P1b1,says the three sounds again with no word,,,Q,the sounds are not joined
@@ -607,7 +606,7 @@ s02-X50bv2,at night,,,A,a time the story does not give
 s02-X51av2,"Yes, all clouds are white",,,A,an answer the page does not support
 s02-X51av2,"No, with no detail from the page",,,A,the answer gives no evidence from the page
 s02-X52bv2,"Tomas packs the blanket, then he jumps out of bed",,,J,events retold out of order
-s02-X52bv2,"Tomas jumps out of bed, with nothing after",,,x,one event only; no register letter names a one-event retell
+s02-X52bv2,"Tomas jumps out of bed, with nothing after",,,AV,one event only
 s02-X56d,A seal naps.,,,AF,repeats the sentence without expanding it
 s02-X56d,On the rock.,,,AE,a fragment: the where is said without the sentence
 s02-X66av2,draws a cloud with neither detail,,,D,the drawing does not show the details the card gives

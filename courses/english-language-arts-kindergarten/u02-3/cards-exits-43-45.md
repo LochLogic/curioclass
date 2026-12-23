@@ -17,13 +17,13 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Day 44 card C44 and picture P44: clear and under
 
-**Read:** "The window is clear. I can see a bird." **Picture:** a window with a bird outside, nothing blocking it. **Item a pictures:** a glass of water with a spoon showing inside it; a blue sky with no clouds. **Spoken, item a:** "Which picture shows what clear means here?"
+**Read:** "The window is clear. I can see a bird." **Picture:** a window with a bird outside, nothing blocking it. **Item a pictures:** a glass jar with a toy car showing inside it; a blue sky with no clouds. **Spoken, item a:** "Which picture shows what clear means here?"
 
 **P44:** a boot under a bed. **Item b:** "Tell me where the boot is."
 
 ## Day 45 picture P45: where things are
 
-**Picture:** a cat on a stool, a pail under the stool, a bird beside the stool. **Mark:** place a counter on the pail. **Spoken, to the day's six:** "Tell me where the pail is."
+**Picture:** a cat on a stool, a pail under the stool, a bird beside the stool. **Mark:** may place a counter on the pail (not scored). **Spoken, to the day's six:** "Tell me where the pail is."
 
 ## Key (teacher)
 
