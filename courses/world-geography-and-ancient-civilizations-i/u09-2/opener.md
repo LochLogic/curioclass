@@ -13,7 +13,7 @@ Students make portfolio P on day 122, revise it on day 123, and then study how p
 
 **Day 122, portfolio P.** Students work alone for twenty minutes. Give no hints about symbols, heights or conclusions. With devices, use ten minutes on paper, eight on the device and two to compare. With no device, use fifteen on paper and five to compare. Write comments the same day. Name the part to look at again, not the fix.
 
-**Day 123, portfolio P.** Students revise alone for five minutes. Score P after class with the key.
+**Day 123, portfolio P.** Students revise alone for five minutes. Score P after class with the key. Mark each of P1 to P5 with 1 or 0 on the Unit 9 record.
 
 | Letters that may still be open | Where to watch for them |
 |---|---|
@@ -22,6 +22,6 @@ Students make portfolio P on day 122, revise it on day 123, and then study how p
 
 **With care.** The Sahel is home to millions of people who farm, herd, trade and live in cities. Do not show it only as a place of loss. Disagreement over water or grass is possible, and so is sharing. Do not teach that lost land leads to war.
 
-**What we do not know.** Reports about the Great Green Wall do not have full facts from every place. Say so.
+**What we do not know.** Reports about the Great Green Wall are missing some facts. Say so.
 
 **For every student.** Any page may be printed large or read aloud, and a scribe may write exactly what a student says. For P, a scribe places marks only where the student says.

@@ -29,7 +29,7 @@ ______________________________________________________________
 <div style="page-break-before:always"></div>
 
 
-## Side 2. Three sites on a plateau
+## Side 2. Three sites near a plateau
 
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" style="max-width:100%;height:auto" role="img"><rect x="1" y="1" width="518" height="228" fill="#f6efdc" stroke="#172635"/><g font-family="Arial" font-size="16" fill="#182f45"><path d="M150 40C250 10 400 30 430 90C440 160 330 190 220 180C130 170 90 90 150 40Z" fill="#e8d8a8" stroke="#7a5a2a" stroke-width="2"/><text x="200" y="70">flat plateau</text><path d="M60 0 80 80 60 160 80 230" fill="none" stroke="#115f88" stroke-width="4"/><text x="14" y="215">river</text><text x="96" y="120">1</text><circle cx="112" cy="140" r="6.5" fill="#fff" stroke="#152534" stroke-width="2"/><text x="300" y="110">2</text><circle cx="316" cy="130" r="6.5" fill="#fff" stroke="#152534" stroke-width="2"/><text x="455" y="150">3</text><circle cx="466" cy="170" r="6.5" fill="#fff" stroke="#152534" stroke-width="2"/><path d="M520 190 474 173" fill="none" stroke="#7e3520" stroke-width="4"/><path d="M458 167 326 133" fill="none" stroke="#7e3520" stroke-width="4" stroke-dasharray="9 6"/><text x="452" y="216">road</text><text x="330" y="185">planned road</text><text x="340" y="75">grass</text><path d="M500 54V32" stroke="#152534" stroke-width="2"/><path d="M495 34L500 25L505 34Z"/><text x="494" y="21">N</text></g></svg>
 

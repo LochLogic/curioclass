@@ -11,7 +11,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Questions
 
-**s09-P1** Each site has a color or pattern for its rainfall and a symbol for its market, and the key tells what each one means. E is 300 and F is 600, both seasonal. G is 900 and H is 1,500, both permanent. Accept any clear colors, patterns or symbols. Written comments on day 122. Score after the revision on day 123. (D)
+**s09-P1** Each site has a color or pattern for its rainfall and a symbol for its market, and the key tells what each one means. E is 300 and F is 600, both seasonal. G is 900 and H is 1,500, both permanent. Accept any clear colors, patterns or symbols. Accept the number written at the site. Two colors that only mean more and less rain do not show all four amounts. Written comments on day 122. Score after the revision on day 123. (D)
 
 **s09-P2** Four bars start at zero and reach 300, 600, 900 and 1,500. One axis names the sites and the other says rainfall in millimeters. Accept any equal steps and any order of the sites. Score after the revision on day 123. (D)
 
@@ -43,7 +43,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Sheets
 
-**A shelf in the hills.** Flat land gives room for homes. Stone gives work. The road lets people move the stone. People chose to settle there.
+**A shelf in the hills.** Flat land gives room for homes. The road is open all year, so people and goods can come and go. People chose to build homes there. The stone is a resource that people could use, but the map does not show that anyone cuts it.
 
 **Grass, herds and time.** A chain can go like this. Many herds stayed all year. Grass grew thin. Soil lay bare. Herders moved to one strip. The low rain came after the grass was already thin. The field that rested grew grass again.
 

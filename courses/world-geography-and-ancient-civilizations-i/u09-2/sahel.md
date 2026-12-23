@@ -45,7 +45,7 @@ ______________________________________________________________
 
 **The plan.** In 2007 the African Union, a group of African countries, began a program called the Great Green Wall. Its aim is to restore land in and near the Sahel and the Sahara. To **restore** is to help damaged land recover. The program is not one long wall of trees. It is many projects in many places. Its newest plan runs from 2024 to 2034.
 
-**The report.** A United Nations report in 2026 described progress. It also said that some facts were missing, because not every place sent full reports.
+**The report.** A United Nations report in 2026 described progress. It also said that some facts were missing and that reports need to be more complete.
 
 *Summaries by Curio Class from the African Union and from the United Nations office on desertification.*
 
