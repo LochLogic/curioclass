@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: C
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Day 160 retry cards (made up for practice)
 
@@ -15,9 +16,9 @@ Return both checks and scan every board before the groups meet. Practice only wi
 
 **Teacher prompt for vowel pattern.** Retry card 160a, a fresh word card made up for practice: float, steep, bright, snail, burnt. Say: "Read each word."
 
-**Card 160b, two-syllable words.** sunset, napkin, cobweb, bedtime.
+**Card 160b, two-syllable words.** sunfish, napkin, pinecone, handmade.
 
-**Teacher prompt for two syllables.** Retry card 160b, fresh: sunset, napkin, cobweb, bedtime. Say: "Read each word, then clap its parts."
+**Teacher prompt for two syllables.** Retry card 160b, fresh: sunfish, napkin, pinecone, handmade. Say: "Read each word, then clap its parts."
 
 **Card 160c, passage.** "Jo has a kite. The wind lifts it high in the sky. Jo runs and runs. The kite dips and rises. Jo is very glad." Picture: a child running with a kite.
 
