@@ -20,7 +20,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 **s03-X101a** This card is invented for practice. Show the card and read it aloud: "A toucan has a very long beak. It reaches fruit from one spot on a branch." Show two pictures: the toucan's beak, the toucan's feathers. Say: "Which picture is the topic of a paragraph about this card?" Every child marks the choice independently.
 
-**s03-X101b** This card is invented for practice. The same card stays in view. Say: "Say a topic sentence." Every child answers independently. Have each child show the topic sentence in words or pictures.
+**s03-X101b** This card is invented for practice. The same card stays in view. Say: "Say a topic sentence that tells what the beak helps the toucan do." Every child answers independently. Have each child show the topic sentence in words or pictures.
 
 ## Day 102
 

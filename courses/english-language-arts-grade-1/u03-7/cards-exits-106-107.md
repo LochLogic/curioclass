@@ -18,7 +18,7 @@ The swallow card is the fresh card for the retry only: it is read once before th
 
 **s03-X106a** This card is invented for practice. Show the card, with a cover picture of a merganser on its front and the sentences inside, and read it aloud: "A merganser has a long, thin beak with edges like tiny teeth. The edges help it grip fish. Source label H1." Show two pictures: the beak holding a fish, the merganser's wings. Say: "Which picture matches the fact on the card?" Every child marks the choice independently.
 
-**s03-X106b** This card is invented for practice. The same card stays in view with its cover showing. Say: "Show me the source label and the line where a listener could check that fact." Every child answers independently. Have each child mark the source label and supporting line.
+**s03-X106b** This card is invented for practice. The same card stays in view with its cover showing. Open the card. Say: "Show me the source label and the line where a listener could check that fact." Every child answers independently. Have each child mark the source label and supporting line.
 
 ## Day 107
 

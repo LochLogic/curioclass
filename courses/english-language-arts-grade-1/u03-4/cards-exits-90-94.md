@@ -46,7 +46,7 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 
 - s03-X90a The pigeon's beak.
 - s03-X90b A question such as: How does the beak pick up seeds?
-- s03-X90-F Read "Ben has a donut." Then dictate **donut** alone.
+- s03-X90-F Read "Ben has a donut." Then dictate **donut** alone. Also accept doughnut.
 
 - s03-X91av2 The hummingbird staying in one place in the air.
 - s03-X91bv2 The heading shows where to look; the glossary says hover means to stay in one place in the air.

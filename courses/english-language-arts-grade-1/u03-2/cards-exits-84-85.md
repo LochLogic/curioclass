@@ -31,5 +31,5 @@ Accept equivalent evidence from the named part. Keep each mark separate. For a s
 - s03-X84-F Read "Pat has a backpack." Then dictate **backpack** alone.
 
 - s03-X85av2 The menu choice Feet and its bird icon.
-- s03-X85bv2 Skin joins the duck's toes; the feet push the water, so the duck swims.
+- s03-X85bv2 Two of: the feet are webbed; skin joins the duck's toes; the feet push the water; the duck swims with them.
 - s03-X85-F Read "A catfish can swim." Then dictate **catfish** alone.
