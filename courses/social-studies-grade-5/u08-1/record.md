@@ -23,7 +23,7 @@ Vicksburg ___ leader and side ___ river ___
 
 119 process retrieval ___ change ___ exception ___ proposal ___ ratification ___
 
-120 citizenship ___ protection ___ no vote promise ___ need for 15th ___ sex ___
+120 first protection ___ second protection ___ no vote promise ___ need for 15th ___ sex ___
 
 121 law ___ participation ___ school cause ___ moves ___ families ___
 
@@ -35,11 +35,11 @@ Vicksburg ___ leader and side ___ river ___
 
 Q2 P ___ V ___ Grant side ___ event ___ Lee side ___ event ___
 
-Q3 others ___ support ___ not everyone ___ not immediately ___ advocacy ___ actors ___
+Q3 others ___ support ___ not immediately ___ advocacy ___ actors ___
 
-Q4 exclusion ___ 13th ___ exception ___ citizenship ___ equality or process ___ 14th limit ___ 15th ___ sex ___ land ___
+Q4 exclusion ___ 13th ___ 13th limit ___ 14th change ___ 14th change ___ 14th limit ___ 15th ___ 15th limit ___ land ___
 
-Q5 law ___ more needed ___ Q6 aim ___ public support ___ protection ___ public effect ___
+Q5 law ___ more needed ___ Q6 public support ___ protection ___ public effect ___
 
 Q7 cause ___ change ___ G detail ___ link ___ E detail ___ link ___
 

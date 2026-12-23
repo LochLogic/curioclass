@@ -1033,7 +1033,7 @@ s10-R160O,Great claim.,,,O,Diagnose only this misconception.
 s10-R160GHI,Most agree so stop listening.,,,G,Diagnose only this misconception.
 s10-R160GHI,Anyone worried is bad.,,,H,Diagnose only this misconception.
 s10-R160GHI,Quiet is guaranteed.,,,I,Diagnose only this misconception.
-s10-R160J,Planning proves completion.,,,J,Diagnose only this misconception.
+s10-R160J,"Monday, because they planned it.",,,J,Diagnose only this misconception.
 s10-R160P,Assembly proves it helped.,,,P,Diagnose only this misconception.
 s10-X160,My answer changed because I was told.,,,F,Diagnose only this misconception.
 s10-P147,Only one judge did all the work.,,,N,Accept equivalent supported responses. Mark only this misconception.

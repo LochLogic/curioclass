@@ -12,9 +12,9 @@ teacher_note: Private guide. Display assessment portions only during key review.
 
 **R126J** Nomination shows a party selected him to represent it. It does not identify a sole founder.
 
-**R126B** Lee's Confederate army surrendered to Grant representing the Union. This describes one army.
+**R126B** The Confederate side gave up. Lee led a Confederate army, and Grant led the Union's army. Accept the South and the North.
 
-**R126C** Congress has legislative enforcement power, so control cannot belong only to presidents.
+**R126C** In 1864 the House did not pass the amendment, even though the Senate did. It could not go on to the states until the House passed it. Lincoln could urge Congress, but he could not make the change himself. The child does not have to name the states.
 
 **R126D** Even within a rebellious state the order could exclude areas.
 
@@ -22,10 +22,10 @@ teacher_note: Private guide. Display assessment portions only during key review.
 
 **R126K** Governments cannot deny Black citizens votes because of race.
 
-**R126E** Demands alone cannot prove enforcement. Historians need action evidence too.
+**R126E** Convention records tell what the organizers wanted. To learn what officials did, readers need other records too. A sentence copied from the card does not count.
 
-**R126G** A demand shows what organizers wanted, so it cannot establish what officials did.
+**R126G** No. The records list what the delegates demanded. A demand shows what people wanted. It does not show what officials did about it.
 
-**R126F** Delegates organized and argued for rights. A demand alone cannot establish later results.
+**R126F** The delegates met and demanded voting rights. Black men had risked their lives for the country, so people might agree that they should have a say in its laws. Accept other sound reasons. Service was one argument the delegates made. People do not have to serve to deserve rights.
 
 **R126H** Rights did not stop attacks. Protection needed enforcement.

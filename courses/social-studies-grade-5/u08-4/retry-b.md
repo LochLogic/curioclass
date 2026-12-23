@@ -8,9 +8,9 @@ teacher_note: Curio Class rendering. Issue only to the assigned group after clos
 ---
 # Retry B
 
-At Appomattox, Lee signed surrender terms with Grant in April 1865.
+At Appomattox in April 1865, Lee surrendered his army to Grant.
 
-Explain which side surrendered and which side accepted, using the commanders' identities.
+Which side gave up? Explain how the leaders' names tell you.
 
 ____________________________________________
 

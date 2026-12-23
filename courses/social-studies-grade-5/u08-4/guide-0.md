@@ -22,6 +22,6 @@ teacher_note: Private guide. Display assessment portions only during key review.
 
 **Q3a** Many people built the Republican Party. Lincoln helped it win support through speeches, debates or campaigns. Accept that others had already started the party.
 
-**Q3b** The order reached only named areas in rebellion, so people enslaved in other places were left out. It also took time, because enslavers kept control until people escaped or Union forces carried out the order.
+**Q3b** The order took time to change daily life. Enslavers still held control until people escaped or Union forces carried out the order. Accept that some people in places Union forces already held were free at once, if the child says why most had to wait.
 
 **Q3c** Lincoln urged Congress to pass the 13th Amendment. Congress proposed it and the states ratified it. A president cannot change the Constitution alone.
