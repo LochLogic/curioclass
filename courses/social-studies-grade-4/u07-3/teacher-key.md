@@ -35,7 +35,7 @@ Check every child's mark. Point back to the source on a miss and check again. Ke
   - Wrong: A storm happened. (error S, Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water)
   - Wrong: Officials did everything. (error O, Residents delivered the supplied water)
 - **P146** asks: For each Side 2 record, mark the effect and each actor separately. Add one source limit.
-  - Answer: Harbor Roof: roof damage; town crews; adult volunteers. Meadow Library: damaged books; public reading space; residents. Each is an invented local record, not evidence for every resident.
+  - Answer: Harbor Roof: roof damage; town crews; adult volunteers. Meadow Library: damaged books; town officials; residents. Each is an invented local record, not evidence for every resident.
   - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)
 
 ## Day 147

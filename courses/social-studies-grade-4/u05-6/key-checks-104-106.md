@@ -36,8 +36,8 @@ For E105-1 record three separate marks. Both sources support royal permission fo
 
 ## Day 105
 
-- **E105-1** asks: Compare what Sources C and D each add about Cabot's voyage.
-  - Answer: C, a primary legal grant, records royal permission and profit rules before the voyage. D, a later historical interpretation, summarizes the voyage and landing uncertainty. Distinguishes intended authority from a reconstructed outcome.
+- **E105-1** asks: Compare Sources C and D on Cabot's voyage. Name what both support and what each adds.
+  - Answer: Both support that the king gave Cabot permission to sail (shared fact, scored separately). C, a primary legal grant, adds the profit rule set before the voyage. D, a later historical interpretation, summarizes the voyage and landing uncertainty. Distinguishes intended authority from a reconstructed outcome.
   - Wrong: Both are eyewitness accounts of the landing. (error S, Diagnose this component separately against the supplied record)
 - **E105-2** asks: Explain whether the two sources prove the exact landing place.
   - Answer: No. C grants permission without recording a landing. D says the precise landing place is uncertain. Permission cannot establish an outcome or residents consent.

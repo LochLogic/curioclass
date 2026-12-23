@@ -184,7 +184,7 @@ s02-R26i,It is important.,,,R,Diagnose only if expressed. Visitor identifies pre
 s02-P15-1,All ask about maps.,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
 s02-P15-2,What caused ship illness?,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
 s02-P16-1,Father.,,,I,Diagnose only if expressed. Mother.
-s02-P16-2,1667 arrival.,,,A,Diagnose only if expressed. 1619 Virginia arrival; 1662 maternal law; 1667 baptism law.
+s02-P16-2,1667 arrival.,,,x,Match each event label to its year.
 s02-P17-1,Europe to Africa.,,,B,Diagnose only if expressed. Africa to Americas.
 s02-P17-2,Confined means choosing a route.,,,B,Diagnose only if expressed. Little space; held within; fresh air moving through.
 s02-P18-1,1619.,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
@@ -200,8 +200,8 @@ s02-P22-2,Legislature.,,,N,Diagnose only if expressed. Court.
 s02-P23-1,Everyone immediately.,,,P,Diagnose only if expressed. 28.
 s02-P23-2,Guaranteed equality.,,,O,Diagnose only if expressed. Property; no voting guarantee established.
 s02-P24-1,Source names without details.,,,H,"Diagnose only if expressed. Supported claim uses Smith chapter 2 and Vassall 1781. Each detail has a link. Keep separate components, not a paragraph."
-s02-R1a,People moved voluntarily.,,,B,"Diagnostic only, teach as new on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe."
-s02-R1b,People moved voluntarily.,,,B,"Diagnostic only, teach as new on 16. People have rights and were forced; goods are objects."
+s02-R1a,People moved voluntarily.,,,B,"Diagnostic only, review on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe."
+s02-R1b,People moved voluntarily.,,,B,"Diagnostic only, review on 16. People have rights and were forced; goods are objects."
 s02-R2,Water alone explains every job.,,,H,"Diagnostic only, teach as new on 16. Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage."
 s02-P15-3,Both are the same account.,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
 s02-P16-3,Father sets status in 1662.,,,I,"Diagnose only if expressed. Virginia General Assembly, 1662 and 1667; maternal status and baptism, respectively."
@@ -437,9 +437,9 @@ s04-P46-alt,U proves everyone entered every day.,,,x,Incorrect requested source 
 s04-K47-A,The request proves access.,,,A,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-F47-A,The path must be open.,,,A,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-K48-X,New Jersey.,,,X,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
-s04-F48-X,New York.,,,X,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
+s04-F48-X,Trenton is in New York and Saratoga is in New Jersey.,,,X,Reverses the states. Trace each site to its state again.
 s04-K48-Y,The deliveries repaired the bridge.,,,Y,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
-s04-F48-Y,Food access opened the storehouse.,,,Y,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
+s04-F48-Y,Trenton led to the French alliance. Saratoga gave Americans hope.,,,Y,Reverses the two effects. Match each win to what it changed.
 s04-K49-C,Building shelters is a battle.,,,C,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-F49-C,Winning a battle.,,,C,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-K49-L,Every army stopped fighting.,,,L,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
@@ -823,7 +823,7 @@ s07-P103,Every arrow represents the same Cherokee march.,,,K,Check the relevant 
 s07-P104,He thought that because it was his opinion.,,,R,Check the relevant clue separately. Accept equivalent supported responses.
 s07-P105,Every state gets F because Northern laws ended slavery everywhere.,,,V,Check the relevant clue separately. Accept equivalent supported responses.
 s07-P105w,Both families agreed to move.,,,J,Check the relevant clue separately. Accept equivalent supported responses.
-s07-P106,Both lines document a sale.,,,H,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P106,Both lines document a sale.,,,x,Point to the sale words in each account.
 s07-P107,One speaker did all the work alone.,,,G,Check the relevant clue separately. Accept equivalent supported responses.
 s07-P99w,Printing.,,,I,Check the review label before adding the next idea.
 s07-P100w,Newspaper readers gained that power by reading.,,,I,Check the review label before adding the next idea.
@@ -831,7 +831,7 @@ s07-P101w,The Supreme Court.,,,A,Check the review label before adding the next i
 s07-P102w,A leader of every nation.,,,B,Check the review label before adding the next idea.
 s07-P103w,The exact path each person walked.,,,K,Check the review label before adding the next idea.
 s07-P104w,Everyone in that nation agreed.,,,D,Check the review label before adding the next idea.
-s07-P106w,Everyone agreed to the work.,,,J,Check the review label before adding the next idea.
+s07-P106w,Everyone agreed to the work.,,,x,Ask whether a person in forced labor could say no.
 s07-P107w,One speech automatically changes the law.,,,G,Check the review label before adding the next idea.
 s07-P108,He was the enslaver who stopped the lessons.,,,Q,Check this component separately. Accept equivalent supported answers.
 s07-P109,The students must have written it because they delivered the request.,,,x,Check this component separately. Accept equivalent supported answers.
@@ -966,7 +966,7 @@ s09-P134,Only one leader kept it going.,,,M,Address only this misconception. All
 s09-P135,Every clause guarantees equal results.,,,A,Address only this misconception. Allow equivalent supported reasoning.
 s09-P136,Women no longer challenged barriers.,,,J,Address only this misconception. Allow equivalent supported reasoning.
 s09-P137,Helpers did everything for disabled organizers.,,,H,Address only this misconception. Allow equivalent supported reasoning.
-s09-P138,Only school officials needed the listings.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-P138,Only school officials needed the listings.,,,x,Who reads job openings to find work?
 s09-P139,The dates alone explain all later legal changes.,,,F,Address only this misconception. Allow equivalent supported reasoning.
 s09-P140,There are three different dates.,,,G,Address only this misconception. Allow equivalent supported reasoning.
 sC-A146,The later crowd caused the vote.,,,x,Check the order and explain how each earlier detail could affect the vote.
