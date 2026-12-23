@@ -1,9 +1,12 @@
 course,date,days_sampled,serious_a_day,wrong_keys,tokens_a_day,note
+career-exploration-grades-6-to-8,2026-12-23,10,0.2,0,,"Fresh sample of 10 days, 2 serious under the rule then in force; one is a small point under the 2026-12-23 rule and stays. The other (day 10) is mended and read again. Three search findings (days 18, 76, 80) are small points under the same rule."
 computer-science-grade-1,2026-12-23,10,0.9,0,,"two fresh readers, five days each, drawn at random; they rated 7 faults serious and the lead counted 2 more (listening time on days 7 and 16, the same fault as day 15); all mended and read again by people who did not edit them; no key wrong, one (s04-X28) gave credit too easily and was tightened; tokens not recorded"
 computer-science-kindergarten,2026-12-23,10,0.7,0,,"two fresh readers, five days each, drawn at random; all 7 serious faults mended and read again by people who did not edit them, and the give-away answer fault looked for on every other day; tokens not recorded"
+english-language-arts-grade-4,2026-12-23,10,0.3,0,,"Fresh sample of 10 days, 3 serious; a search of the other scored questions found 4 more, and 30 one-minute warm-ups that ran over. All mended and read again."
 math-grade-3,2026-12-23,10,0.5,0,,"two fresh readers, five days each; 5 serious faults, and 3 more found by a search of every other scored item; all mended and read again; tokens not recorded"
 science-grade-1,2026-11-22,10,1.2,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run
 science-grade-2,2026-11-22,10,0.8,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run
 science-grade-3,2026-11-22,10,0.8,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run
+science-grade-6,2026-12-23,10,0.3,0,,"Fresh sample of 10 days, 3 serious; a search of the other 150 days found 2 more. All mended and read again."
 science-grade-7,2026-12-22,10,0,0,,"two fresh readers, five days each; 19 small faults, mended; tokens not recorded"
 science-kindergarten,2026-11-22,10,0.9,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run

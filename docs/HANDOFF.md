@@ -27,7 +27,7 @@ The final reader is never the writer.
 **Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
 unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 to 18
 (signed), and ELA 6 unit 2 whole (PR #1903). The Dashboard now shows every written section, and a
-grade close is green only when its sample read passed: nine show red and need a re-read (L272; computer science K and 1 and math 3 closed 2026-12-23). Their known faults are mended except two in math 2 unit 1 (held). Next is a fresh sample read of each, with time for repairs: the computer science K, computer science 1 and math 3 samples found seven, nine and five new serious faults. Four threads run now (English, science, social
+grade close is green only when its sample read passed: six show red and need a re-read (L272; computer science K and 1, math 3, ELA 4, science 6 and career exploration closed 2026-12-23). Their known faults are mended except two in math 2 unit 1 (held). Next is a fresh sample read of each, with time for repairs: the computer science K, computer science 1 and math 3 samples found seven, nine and five new serious faults. Five threads run now (English, math, science, social
 studies, arts), each on its own lead/r2-* branch: they finish ELA 6 unit 2, science 8 unit 2, World Geography I and the arts
 plans (L263), and close social studies 4 and 5. The lead does the other grade closes. Where the night notes below differ, this paragraph and later.csv win.
 
