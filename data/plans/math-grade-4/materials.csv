@@ -291,7 +291,7 @@ Growing Rows,96,96,student folder,student,,no
 Rule and Repeat,97,97,student folder,student,,no
 Growing Rectangles,98,98,student folder,student,,no
 Hidden Features,99,99,student folder,student,,no
-Break It Apart,100,100,student folder,student,,no
+Break It Apart,100,100 101,student folder,student,,no
 Rows of Tens and Ones,101,101,student folder,student,,no
 Match the Parts,102,102,student folder,student,,no
 Parts of a Large Number,103,103,student folder,student,,no
@@ -322,16 +322,66 @@ Unit 7 Record,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,teacher
 Unit 7 family note,96,96,sent home,student,,no
 "Practice Key, Section 7.1",96,96 97 98 99 100,teacher folder,room,,no
 "Practice Key, Section 7.2",101,101 102 103 104 105 106,teacher folder,room,,no
-"Practice Key, Section 7.3",107,107 108 109 110,teacher folder,room,,no
+"Practice Key, Section 7.3",107,107 108 110,teacher folder,room,,no
 Boards,96,96 97 98 99 100 101 102 103 104 105 106 107 108,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
 Scrap paper,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110,student desk,student,,no
 Grid paper,98,98 100 101,teacher folder,student,Hand-drawn squares serve.,no
 Plain paper,109,109,student desk,student,,no
 Second-color pencils,110,110,student desk,student,,no
 Four Parts sheet,104,104,student folder,student,,no
-Math folder,96,96 97 98 99 100,desks,student,Unit 7. Practice pages and returned slips go in.,no
-Wall list,96,96 97 98 99 100,classroom wall,room,Unit 7. Turned to the wall for each exit.,no
+Math folder,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110,desks,student,Unit 7. Practice pages and returned slips go in.,no
+Wall list,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,classroom wall,room,Unit 7. Turned to the wall for each exit.,no
 Colored pencil,100,100,supply box,student,For marking the facts sample.,no
 Unit 6 assessment packet,96,96,math folder,student,Handed back on day 96 to a student who took the assessment late.,no
 Repair and New Numbers,96,96,math folder,student,With the late unit 6 packet.,no
 "Repair and New Numbers, part B",96,96,math folder,student,With the late unit 6 packet.,no
+Share or Group,113,113,student folder,student,,no
+Close to the Quotient,114,114,student folder,student,,no
+Unknown Side,115,115,student folder,student,,no
+Share and Exchange,116,116,student folder,student,,no
+Share Larger Numbers,117,117,student folder,student,,no
+Partial Quotients,118,118,student folder,student,,no
+"Exit slip, day 113",113,113,student folder,student,"15 pages, two slips to a page. Handed back on day 114.",no
+"Exit slip, day 114",114,114,student folder,student,"15 pages, two slips to a page. Handed back on day 115.",no
+"Exit slip, day 115",115,115,student folder,student,"15 pages, two slips to a page. Handed back on day 116.",no
+"Exit slip, day 116",116,116,student folder,student,"15 pages, two slips to a page. Handed back on day 117.",no
+"Exit slip, day 117",117,117,student folder,student,"15 pages, two slips to a page. Handed back on day 118.",no
+"Exit slip, day 118",118,118,student folder,student,"15 pages, two slips to a page. Handed back on day 119.",no
+Unit 8 Record,113,113 114 115 116 117 118 119 120 121 122 123 124 125 126 127,teacher folder,room,,no
+Unit 8 family note,113,113,sent home,student,,no
+"Practice Key, Section 8.1",113,113 114 115 116 117 118,teacher folder,room,,no
+Boards,113,113 114 115 116 117 118,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
+Scrap paper,113,113 114 115 116 117 118,student desk,student,,no
+Class list of facts,1,100,teacher desk,room,The class list of facts that each student left blank or marked W on day 1. Used on day 100 to compare.,no
+Divide and Check,119,119,student folder,student,,no
+Leftovers,120,120,student folder,student,,no
+Zero in the Quotient,121,121,student folder,student,,no
+"Exit slip, day 119",119,119,student folder,student,"15 pages, two slips to a page. Handed back on day 120.",no
+"Exit slip, day 120",120,120,student folder,student,"15 pages, two slips to a page. Handed back on day 121.",no
+"Exit slip, day 121",121,121,student folder,student,"15 pages, two slips to a page. Handed back on day 122.",no
+"Practice Key, Section 8.2",119,119 120 121,teacher folder,room,,no
+Boards,119,119 120 121 122 123 124 125,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
+Scrap paper,119,119 120 121,student desk,student,,no
+Two Solutions,122,122,student folder,student,,no
+Rectangle Decisions,123,123,student folder,student,,no
+Letters and Estimates,124,124,student folder,student,,no
+Repair and New Numbers,127,127,student folder,student,,no
+"Exit slip, day 122",122,122,student folder,student,"15 pages, two slips to a page. Handed back on day 123.",no
+"Exit slip, day 123",123,123,student folder,student,"15 pages, two slips to a page. Handed back on day 124.",no
+"Exit slip, day 124",124,124,student folder,student,"15 pages, two slips to a page. Handed back on day 125.",no
+"Exit slip, day 125",125,125,student folder,student,"15 pages, two slips to a page. Handed back on day 127.",no
+"Exit slip, day 127",127,127,student folder,student,"15 pages, two slips to a page. Handed back on day 128.",no
+Packing Decisions,125,125 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
+"Packing Decisions, large print",125,125 127,private folder,student,For students who need large print. Two sides.,yes 127
+Unit 8 assessment packet,126,126 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
+"Unit 8 assessment packet, large print",126,126 127,private folder,student,"For students who need large print. Part A, two sides.",yes 127
+"Unit 8 assessment packet, large print, part B",126,126 127,private folder,student,For students who need large print. Two sides.,yes 127
+"Practice Key, Section 8.3",122,122 123 124 125 126 127,teacher folder,room,,no
+Scrap paper,122,122 123 124 125,student desk,student,,no
+Plain paper,126,126,student desk,student,,no
+Lined paper,127,127,student desk,student,,no
+A sheet of paper and a string,123,123,teacher folder,room,,no
+A covered paper with the leaf table,125,125,teacher folder,room,,no
+Colored pencil,127,127,student desk,student,,no
+Math folder,113,113 114 115 116 117 118,desks,student,Unit 8. Practice pages and returned slips go in.,no
+Wall list,113,113 114 115 116 117 118,classroom wall,room,Unit 8. Turned to the wall for each exit.,no

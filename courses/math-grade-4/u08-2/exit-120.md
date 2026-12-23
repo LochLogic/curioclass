@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 8.2
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit, Day 120
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 120</p><p style="margin:.02in 0">Invented for practice. A club has 175 cards. Each page of a book holds 9 cards. </p><p style="margin:.02in 0">(a) Write 175 = __________ × __________ + __________. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(b) Tell how many pages will be full. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(c) Tell how many pages are needed for all the cards. Tell why. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(d) How many cards go on the page that is not full?</p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 120</p><p style="margin:.02in 0">Invented for practice. A club has 175 cards. Each page of a book holds 9 cards. </p><p style="margin:.02in 0">(a) Write 175 = __________ × __________ + __________. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(b) Tell how many pages will be full. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(c) Tell how many pages are needed for all the cards. Tell why. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(d) How many cards go on the page that is not full?</p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div></div>

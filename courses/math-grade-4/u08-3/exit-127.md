@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 8.3
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit, Day 127
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:12pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 127</p><p style="margin:.02in 0">(a) Find the quotient and the remainder for 1,834 ÷ 6. Write 1,834 = ______ × ______ + ______.</p><div style="border:1px solid #000;height:0.80in"></div><p style="margin:.02in 0">(b) Invented for practice. 1,834 tickets go into envelopes, 6 in each. How many envelopes are needed for all the tickets? Tell why.</p><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div><p style="margin:.02in 0">(c) A rectangle has an area of 294 square feet. One side is 7 feet long. Write an equation with a letter. Find the other side. Write the unit.</p><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:12pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 127</p><p style="margin:.02in 0">(a) Find the quotient and the remainder for 1,834 ÷ 6. Write 1,834 = ______ × ______ + ______.</p><div style="border:1px solid #000;height:0.80in"></div><p style="margin:.02in 0">(b) Invented for practice. 1,834 tickets go into envelopes, 6 in each. How many envelopes are needed for all the tickets? Tell why.</p><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div><p style="margin:.02in 0">(c) A rectangle has an area of 294 square feet. One side is 7 feet long. Write an equation with a letter. Find the other side. Write the unit.</p><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:0.04in;line-height:1.1"></div></div>

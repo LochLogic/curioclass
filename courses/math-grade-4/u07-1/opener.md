@@ -25,7 +25,7 @@ Copy Growing Rows and the exit slip for day 96. Cut the slips. Lay out the day 9
 | 97 | Rule and Repeat | exit slip, boards, scrap paper |
 | 98 | Growing Rectangles | exit slip, boards, scrap paper, grid paper |
 | 99 | Hidden Features | exit slip, boards, scrap paper |
-| 100 | Break It Apart | exit slip, boards, scrap paper, grid paper |
+| 100 | Break It Apart | exit slip, boards, scrap paper, grid paper, colored pencils; the class list of facts from day 1 |
 
 ## Teacher: errors to watch
 
@@ -40,4 +40,4 @@ About 15 minutes a day for 30 exits. Day 97 is about 10 minutes. Day 100 is abou
 
 ## Exits
 
-Read each exit aloud once. Do not name a feature or say how many parts to cut. Sort the slips into three piles: has it, nearly, not yet. The piles choose the next day’s small group.
+Read each exit aloud once. Do not name a feature or say how many parts to cut. Sort the slips into three piles: has it, nearly, not yet. The piles choose the next day’s small group. On day 100, the facts sample chooses it.

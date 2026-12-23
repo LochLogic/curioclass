@@ -21,7 +21,7 @@ Copy Rows of Tens and Ones and the exit slip for day 101. Cut the slips. Lay out
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
-| 101 | Rows of Tens and Ones | exit slip, boards, scrap paper |
+| 101 | Rows of Tens and Ones | exit slip, boards, scrap paper, grid paper |
 | 102 | Match the Parts | exit slip, boards, scrap paper |
 | 103 | Parts of a Large Number | exit slip, boards, scrap paper |
 | 104 | Four Parts | exit slip, boards, scrap paper |
@@ -39,4 +39,4 @@ About 10 to 15 minutes a day for 30 exits.
 
 ## Exits
 
-Read each exit aloud once. Do not name a feature or say how many parts to cut. Sort the slips into three piles: has it, nearly, not yet. The piles choose the next day’s small group.
+Read each exit aloud once. Do not add a hint about the parts or the numbers. Sort the slips into three piles: has it, nearly, not yet. The piles choose the next day’s small group.

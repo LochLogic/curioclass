@@ -170,5 +170,21 @@ from_day,to_day,what,where,minutes,error,note
 96,97,s07-X96,Warm-up,0,B,Inside the shared repair.
 100,102,Day 100 facts sample,Warm-up,1,,One fact that many students missed is asked in the day 102 warm-up.
 108,110,s07-X108,Groups,0,,Returned inside the day 110 packet.
-109,110,s07-E1 s07-E2 s07-E3 s07-E4,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.
+109,110,s07-E1a s07-E1b s07-E1c s07-E2a s07-E2b s07-E2c s07-E3a s07-E3b s07-E3c s07-E3d s07-E4a s07-E4b s07-E4c,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.
 110,111,s07-X110,Warm-up,4,,
+113,114,s08-X113,Warm-up,4,N,
+114,115,s08-X114,Warm-up,4,N,
+115,116,s08-X115,Warm-up,4,H,
+116,117,s08-X116,Warm-up,4,C,
+117,118,s08-X117,Warm-up,4,C,
+118,119,s08-X118,Warm-up,4,O,
+119,120,s08-X119,Warm-up,4,A,
+120,121,s08-X120,Warm-up,4,G,
+121,122,s08-X121,Warm-up,4,B,
+122,123,s08-X122,Warm-up,4,G,
+123,124,s08-X123,Warm-up,5,H,
+124,125,s08-X124,Warm-up,4,K,
+125,127,s08-X125,Groups,0,,Returned with the packet.
+127,128,s08-X127,Warm-up,4,,
+125,127,s08-E1a s08-E1b s08-E1c s08-E2a s08-E2b s08-E2c s08-E2d,Groups,7,,"Returned with the day 126 packet, so no answer is seen before the last item."
+126,127,s08-E3a s08-E3b s08-E3c s08-E3d s08-E4a s08-E4b s08-E4c s08-E5a s08-E5b s08-E5c s08-E5d s08-E6a s08-E6b s08-E7a s08-E7b s08-E8a s08-E8b,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.

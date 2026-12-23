@@ -38,13 +38,13 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 - **Problem 1.** 12; 108; 3 tens − 3 = 27.
 - **Problem 2.** 5, 16, 27, 38, 49; both go up by 1, because 11 is 1 ten and 1 one.
-- **Problem 3.** 60; no, the ones digit went from 9 to 0.
+- **Problem 3.** 60; no, the ones digit went from 9 to 0, and the tens digit went up by 2.
 - **Problem 4.** 13, 33, 53, 73; the 3 stays, because 20 has no ones.
 - **Finished early.** 110, 211, 312, 413; the hundreds and the ones go up by 1, and the tens stay.
 
 ## Teacher: day 100, Break It Apart
 
-- **Front.** 56, 7, 54, 9, 42 and 7.
+- **Front.** 56, 9, 54, 7, 42 and 5.
 - **Problem 1.** 7 × 5 = 35; 7 × 3 = 21; 56.
 - **Problem 2.** 420, 42 tens; 270, 27 tens.
 - **Problem 3.** 40 + 12 = 52.
