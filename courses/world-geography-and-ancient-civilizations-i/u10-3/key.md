@@ -13,13 +13,15 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-P137-1** The forest gives them wood. People choose to keep making canoes and to teach the skill. Accept the sea or rivers for the place part. Accept skill, memory or pride for the people part. (C)
 
-**s10-P137-2** Kalinago people share land on one island. Lenca people work together to defend mountains and rivers in Honduras. Accept language, land, work or how a group makes decisions. Each part must fit the right people. (K)
+**s10-P137-2** Kalinago people share land on one island. Lenca people work together to defend mountains and rivers in Honduras. Accept language, land, place, art, crafts, work or how a group makes decisions. Each part must fit the right people. (K)
+
+**s10-P137-3** King Hammurabi of Babylon had them written down. He wanted the people he ruled to see him as a fair king. Accept officials or later kings as readers. (F)
 
 **s10-X137** The council looks after the shared land, so families can keep living and working there together. Accept a local rule that protects land, language, craft or homes. Naming the power alone earns no credit. (C K)
 
 **s10-R138** I would check records from ordinary homes, because the king chose the words to praise himself. Accept who made it, when, for whom, why or what is left out. Accept a named kind of evidence from homes, graves or workers. (P)
 
-**s10-P138-1** It does not say whether the people understood him or agreed. Accept that they did not share a language, or that we do not hear from the people themselves. (F)
+**s10-P138-1** It does not say whether the people understood him or agreed. Accept that they did not share a language, that people already lived there, or that we do not hear from the people themselves. (F)
 
 **s10-P138-2** It shows that Taíno people live and speak for themselves today. It cannot show by itself what happened on one day in 1492. (L E)
 
@@ -27,15 +29,19 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-X138b** A letter from a fisher in 1910. Accept a dock record, a newspaper report that quotes fishers, or a fisher’s diary, all from about 1910. (L F)
 
-**s10-P139-1** COPINH brings communities together to defend rivers and mountains. MASTA sets steps for outsiders who want to use Miskitu land. Accept a likeness, such as that both protect land, if each card gives a detail. (K)
+**s10-P139-1** COPINH brings communities together to defend rivers and mountains. MASTA sets steps for outsiders who want to use Miskitu land. Accept that COPINH answers a call to defend life, land and dignity, or that MASTA wants whole communities to be asked. Accept a likeness, such as that both protect land, if each card gives a detail. (K)
 
 **s10-P139-2** I would need a newer source, because some things may have changed. Accept any newer source that comes from Miskitu people. (O)
+
+**s10-P139-3** Ask who made it. Ask when it was made. Accept why it was made or kept, who it was for, whether the maker could know, or whether a separate source agrees. Two tests are needed. (P)
 
 **s10-X139** Card A tells about Lenca people. Card B tells about Miskitu people. Score the two names together. Accept Miskito. (K)
 
 **s10-X139b** On Card A, people choose to work together to defend the land. On Card B, farmers choose to rest their fields. Score each choice. Two different choices in the student’s own words earn credit, with or without a joining word. Lines copied word for word earn no credit. (C O)
 
-**s10-P140-1** A bus goes there twice a day, so people can choose to visit. (C)
+**s10-P140-1** A bus goes there twice a day, so people can choose to visit. Accept that people built or run another way to get there. Accept that the table does not show how many people ride. (C)
+
+**s10-P140-2** It needs evidence from a source, such as a record or a picture. It should also say what the evidence cannot show. Accept evidence from more than one source, or a reason that joins the evidence to the claim. (C)
 
 **s10-W140** Land gives people things to use and to care for. Kalinago people share land on an island where they make crafts. Miskitu families fish and farm near the coast. But land does not decide everything. COPINH shows that Lenca people choose to work together to protect their mountains. Look for three card details, one link from a place to who people are, and an answer to the other view. Accept any view that the details support. Sort into ready and not yet, and put one letter on the record. No comments and no score. (C K)
 
@@ -89,7 +95,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Sheets
 
-**Places and people’s choices.** Kalinago: forest and shared land; canoes, crafts, language. Taíno: islands; art today. Lenca: rivers and mountains; working together to protect them. Miskitu: sea and mountains; fishing, farming, speaking through MASTA.
+**Places and people’s choices.** Kalinago: forest and shared land; canoes, crafts, language. Taíno: islands and the sea; old traditions, art today, speaking for themselves. Lenca: rivers and mountains; working together to protect them. Miskitu: sea and mountains; fishing, farming, speaking through MASTA.
 
 **A letter and its silences.** 1, people at the royal court, then many readers of the printed letter. 2, the islanders’ words.
 
@@ -99,13 +105,13 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Second tries
 
-**137.** J, the wind broke a meter far from the dot. M, the first is an observation, because someone measured it on a date. The second is a prediction, because June has not come yet.
+**137.** J, the wind broke a meter far from the dot. M, the first is an observation, because someone measured it on a date. The second is a prediction, because June has not come yet. No letter, Jamaica is south of Cuba and north of Panama.
 
-**138.** C, the people who wrote the songs. K, people in one village do this at harvest.
+**138.** C, the people who made, sang or taught the songs. K, people in one village do this at harvest. No letter, for example, people who read, study or live next door get quiet.
 
-**139.** F, the owner wants guests and may leave out crowds, noise or prices. L, she can tell what her family remembers. She did not see 1850. E, weavers from this people work today. P, for example, records or objects from ordinary homes.
+**139.** F, the owner wants guests and may leave out crowds, noise or prices. L, she can tell what her family remembers. She did not see 1850. E, weavers from this people work today. P, for example, records or objects from ordinary homes. No letter, for example, a photo, a letter or a newspaper from 1950.
 
-**140.** C, for example, “Did you ask people there what they like to do?” K, one group’s card cannot speak for all. O, whether the town has a school now.
+**140.** C, for example, “Did you ask people there what they like to do?” K, one group’s card cannot speak for all. O, whether the town has a school now. No letter, COPINH goes with Lenca people, and MASTA goes with Miskitu people.
 
 ## Retry cards
 

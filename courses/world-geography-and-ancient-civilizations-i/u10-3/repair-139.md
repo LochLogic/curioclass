@@ -17,4 +17,6 @@ These cases are made up.
 
 **P.** A mayor’s statue says, “Every family here had plenty.” Name one other thing you would look for.
 
+**No letter.** A baker’s sign from 1950 says, “Best bread in town.” Name one other source from 1950 that could tell more.
+
 Answer the question for your letter in your notebook. Leave this sheet on the table.

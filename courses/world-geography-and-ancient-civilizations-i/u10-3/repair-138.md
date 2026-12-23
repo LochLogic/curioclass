@@ -13,4 +13,6 @@ These cases are made up.
 
 **K.** A book describes how one mountain village celebrates harvest. A student writes, “All mountain people do this.” Fix the sentence.
 
+**No letter.** A town library’s council makes a bylaw, “No loud music after eight.” How could this rule help someone?
+
 Answer the question for your letter in your notebook. Leave this sheet on the table.

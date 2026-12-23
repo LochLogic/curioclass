@@ -11,7 +11,7 @@ These six days close the unit. Students read what outsiders wrote and what peopl
 
 **Before day 137.** Print the section 10.3 pack once for each student and staple it. It holds Places and people’s choices, A letter and its silences, and Two organizations.
 
-**Before day 140.** Print Three cards and lined paper for each student. Copy or show The steep trail. Put away the pack before students write.
+**Before day 140.** Copy Three cards on the back of the student page, and get out lined paper. Copy or show The steep trail. Collect the pack at the end of day 139.
 
 **Before day 141.** Tuck Evidence, pages 3 and 4 behind pages 1 and 2 for each student. Do not staple the two sheets together. Lay each student’s final storm map in a folder. Give a finished storm map to a student whose own map is not done.
 
