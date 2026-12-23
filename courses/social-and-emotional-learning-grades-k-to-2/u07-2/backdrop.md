@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 7.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: The play starts now.
+teacher_note: Slide the picture up as you say the play is starting. Do not name the move.
 ---
 # Bo
 

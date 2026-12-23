@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: The train center lets in only children with pockets. The next puppet has no pockets. Cover the first mark before the second question.
+teacher_note: The train center lets in only children with pockets. Show the next puppet. Cover the first mark before the second question.
 ---
 # Train center
 

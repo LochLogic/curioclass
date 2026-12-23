@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show the Ampe players separately. Each claps, jumps and lands. Move a dot along the cup rows. Read for each player separately, “This player taps a cup when the dot arrives.”
+teacher_note: Show the Ampe players separately. Move a dot along each row. Say, “Here is one player.” Do not name the moves or the timing.
 ---
 # 11 · Two games
 
