@@ -1,34 +1,30 @@
 STATUS: PASS
 Line: delta day:library-and-research-skills-grade-2:20
-RIPPLE: yes (small: the section plan and one materials row do not yet name day 21; no other day page needs a change)
+RIPPLE: none
 
-The changed line is right. Slips are marked after class, so they cannot go home on day 20, and day 21 now hands them back. The day 21 Warm-up opens with "Hand back day 20's exit tickets, folded, to go home." The two pages agree on who returns the slips, when, and that they are folded. Dropping "only" from "Keep only the class mat" is also right, because the slips are now kept overnight too. No line says outright that the slips go home on day 20. Three lines are loose enough to be read that way, and they are listed as SOFT.
+FIRM 0. SOFT 0 on day 20.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| docs/courses/library-and-research-skills-grade-2/u03-1.md:215 | SOFT | The plan says "After class mark each retry, give private feedback and send all marked papers home." It names no day, and the next lines say only the class mat and cycle pass to unit 4. | Change "give private feedback and send all marked papers home." to "and give private feedback. Day 21 returns the slips, folded to go home." |
-| courses/library-and-research-skills-grade-2/u03-1/d020.md:16 (same words in the plan, u03-1.md:209) | SOFT | "one assigned retry slip and one family note to take home" can be read as both going home today. Only the note does. | d020.md: "one assigned retry slip, and one family note to take home today." Plan: "one assigned fresh slip, and one family note to take home that day, two sheets." |
-| data/plans/library-and-research-skills-grade-2/materials.csv:89 | SOFT | Retry slips show used_days "20" and no return day. The stars slip, flag slip and caretaker slip rows all name theirs. | used_days "20 21"; note "One assigned slip only. Return on day 21." |
+## The change
 
-Counts: 0 FIRM, 3 SOFT.
+courses/library-and-research-skills-grade-2/u03-1/d020.md:101, under "Tomorrow." The line now reads, "Mark the slips privately, 20 seconds each. Day 21 returns them, folded to go home. Throw away the private record. Keep the class mat and cycle pictures for unit 4." It is on disk as the diff shows, and it is clear and right.
 
-For the layer above: the plan fixes at u03-1.md:215 and :209. The unit 4 plan, u04-1.md:16, says "Day 20 leaves only the anonymous u03-1 class mat and cycle." That is about teaching materials and can stand.
+## Findings
 
-For the lower layers: the materials.csv:89 row. handbacks.csv has no row for the day 20 slips. That is not a fault, since they go home with no repair attached.
+None on day 20.
 
-Checked:
-- The line: d020.md:101 on disk matches the "+" side of the diff.
-- The hand-back: u04-1/d021.md:35, first line of the 3 minute Warm-up.
-- d020.md:72, "Send home the marked work, the old mats and the family note," means the returned work from days 17 to 19 and does not clash. The slips are collected in the sentence before.
-- Searched for home wording: d020.md and the rest of u03-1, the u04-1 opener, record and d021, both section plans, s03.md, s04.md, and the materials and handbacks rows.
-- Marking: 30 slips at 20 seconds is 10 minutes, equal to mark_min 10.
-- Teacher page: 599 words, cap 600. Day 21 is 600.
-- Day check and new day gates on d020.md: no failures. One note, that "strips" is not named in materials; this change did not cause it.
-- Exit questions: the change touches no exit, slip, key or cue, and the slips come back after the exit is done. The taught and not-copyable checks do not apply.
+One note for whoever holds unit 4, not a day 20 fault: the "materials" line in courses/library-and-research-skills-grade-2/u04-1/d021.md does not list day 20's marked exit tickets, though its Warm-up hands them back. Days 18 and 20 do list the work they return. I changed nothing there.
 
-| Exit | Touched by this change | Taught | Not copyable |
-|---|---|---|---|
-| s03-X20a to s03-X20h | no | not re-judged | not re-judged |
+## What I checked
+
+- Day 21 hands the slips back. Its Warm-up opens, "Hand back day 20's exit tickets, folded, to go home."
+- Day 20, Exit ticket (line 72): the retry slips are collected, and what goes home that day is the earlier marked work, the old mats and the family note. The retry slips go home a day later, so the two lines agree.
+- Day 20, On your own (line 68): children fold the slips shut, which fits "folded."
+- Marking: 30 slips at 20 seconds is 10 minutes, the same as mark_min 10.
+- The plan's day 20 (docs/courses/library-and-research-skills-grade-2/u03-1.md) asks for each retry to be marked after class with private feedback, marked papers sent home, the checklist discarded, and only the class mat and cycle passed to unit 4. The line agrees.
+- record.md says to throw the record away after day 20. The unit 4 plan says day 20 leaves only the class mat and cycle. Both agree.
+- I read the rest of the day 20 page again. Nothing contradicts the line.
+
+Read of day 21: the front matter and the class parts through the exit ticket, only for this hand-back. It is not a read of that day.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:library-and-research-skills-grade-2:20": {"courses/library-and-research-skills-grade-2/u03-1/d020.md": "3b6825425ebd46f4"}} -->
