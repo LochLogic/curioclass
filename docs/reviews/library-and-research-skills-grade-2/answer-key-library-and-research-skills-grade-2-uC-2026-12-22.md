@@ -52,3 +52,9 @@ None. `school_year.py pack` lists three late or overlapping leans, all in units 
 | sC-X14b | It tells what words mean | same | OK | d003:35, 111 |
 | sC-X14c | How do bicycle gears work? | fits | OK | d002:39, 43 |
 | sC-X14d | How are shoes made? | same | OK | d002:39, d003:47 |
+
+## Pages changed around read items
+
+### courses/library-and-research-skills-grade-2/u02-1/mid-panel2.md
+
+Items: sC-E13-2a and sC-E13-2b. Read whole after the change, with the picture drawn again. The "Children’s encyclopedia" label went from font-size 20 to 18 and now shows in full. The question, the three kinds, their order and the "because" line are as they were when I solved the items. The slightly smaller label is on a wrong choice and does not point to the magazine. Nothing is given away, contradicted or stranded. Both items stand. Small finding 1 is fixed.
