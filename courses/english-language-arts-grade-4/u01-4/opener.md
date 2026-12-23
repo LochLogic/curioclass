@@ -32,7 +32,7 @@ The model information divides in-for-ma-tion; invitation divides in-vi-ta-tion.
 
 Day 17's one paragraph has one shared thirty-five-minute sitting. Component records add no task.
 Written feedback follows; day 18 has ten Return and repair minutes, five targeted instruction
-on a different taught case and five independent revision. Judge after class on day 19.
+on a different taught case and five independent revision. Judge on days 18 and 19.
 
 AE missing topic; N ungrouped facts; O invented evidence; P false relationship; Q vague noun;
 R unrelated ending. A/C/H/I/X/AL retain their earlier meanings. Choose one earliest unmet component.
