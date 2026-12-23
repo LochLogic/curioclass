@@ -37,7 +37,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-P134-2** No. A hurricane forms over warm ocean water. An eruption comes from inside the earth. (I)
 
-**s10-X134** Rain helps crops grow, and ships can carry the crops away to sell. That gives people jobs. Score two parts, what the rain does and how the port helps people live or work there. Accept food to eat or sell for the rain part. Accept that ships bring in goods, visitors or new people for the port part. The words on the card alone earn no credit. (C)
+**s10-X134** Rain helps crops grow, and ships can carry the crops away to sell. That gives people jobs. Score two parts, what the rain does and how the port helps people live or work there. Accept food to eat or sell, or water to drink, for the rain part. Accept that ships bring in goods, visitors or new people for the port part. The words on the card alone earn no credit. (C)
 
 **s10-X134b** It could wreck the port, so no ship could load the crops. Accept damage to crops, the road, ships or homes, if the answer says what happens to work. “It could reach the island” is on the card and earns no credit. (I)
 

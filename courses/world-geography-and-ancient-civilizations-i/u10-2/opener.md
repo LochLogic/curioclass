@@ -9,7 +9,7 @@ credit: ours
 
 Students make a map of a real storm from a table of numbers. They check it, finish a clean copy, and say what it shows and what it cannot show.
 
-**Before day 135.** Print one storm table sheet, one map practice sheet and two storm map sheets for each student, stapled in that order. The first storm map is the draft. The last sheet stays clean for day 136. Print the storm map on letter paper at full size. Its squares are about 7 millimeters wide, and they must not shrink. Put away every finished map of Hurricane Felix.
+**Before day 135.** For each student, print the day 135 student page, the storm tables, the map practice sheet and two storm map sheets. Staple them in that order. The first storm map is the draft. The last sheet stays clean for day 136. Print the storm map on letter paper at full size. Its squares are about 7 millimeters wide, and they must not shrink. Put away every finished map of Hurricane Felix.
 
 **On day 135, in class.** Trace only the September 2 dot and two corners of the grid on clear film. While students draft, lay the film on each map for a moment. Tick the dot, or circle the September 2 row in the student’s table. Plan about 25 seconds a map, which is 13 of the 25 minutes. Everyone plots September 1 and 2 first. Start the check at minute five. Do not say the right place. Carry no drafts home to mark.
 

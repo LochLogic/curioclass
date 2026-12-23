@@ -67,7 +67,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-E3-3** Trucks can carry their food to the cities to sell. Accept people who travel to work, or buyers who come to the valley. (C)
 
-**s10-E3-4** It is near the equator, so it is warm all year. Accept tropical, hot or warm all year, or no cold winter. “It is near the equator” alone earns no credit, because it does not tell about the climate. (H)
+**s10-E3-4** It is near the equator, so it is warm all year. Accept tropical, hot, warm, or no cold winter. Rain for part of the year is on the card and earns no credit alone. “It is near the equator” alone earns no credit, because it does not tell about the climate. (H)
 
 **s10-E3-5** An eruption could cover the farms with ash. Accept a flood from heavy rain. Accept any real harm to people, homes, farms or the highway, such as a road washed out by rain. Naming the danger alone earns no credit. (I C)
 
@@ -77,15 +77,15 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-E5-1** Kalinago L. Lenca J. Miskitu M. Taíno K. Four letters. (K E)
 
-**s10-E5-2** Kalinago people make crafts from what the forest gives. They also share their land. One mark. It needs two details. Details from Cards J to M, Line 1 or Line 2 earn no credit. Accept any detail from the unit that fits the people, such as Miskitu fishing, small fields or language, Lenca work to protect rivers and mountains, or Taíno art and language lessons. (K O)
+**s10-E5-2** Kalinago people make crafts from what the forest gives. They also share their land. One mark. It needs two details. Details from Cards J to M, Line 1 or Line 2 earn no credit. Accept that Kalinago people build canoes today, because Line 1 tells only how islanders used canoes in 1493. Accept any detail from the unit that fits the people, such as Miskitu fishing, small fields or language, Lenca work to protect rivers and mountains, or Taíno art and language lessons. (K O)
 
 **s10-E5-3** a. no. b. no. c. yes. Three lines. (E K O)
 
-**s10-E6-1** He wanted the reader to think that the trip would make money. Accept that it was worth paying for, that the trip was a success, that it would bring a lot of trade, that the islands could make Spain rich, or that he should be paid to go again. Copying “great commerce and profit” earns no credit. (F)
+**s10-E6-1** He wanted the reader to think that the trip would make money. Accept that it was worth paying for, that the trip was a success, that it would bring a lot of trade, that the islands could make Spain rich, or that he should be paid to go again. Copying “great commerce and profit” earns no credit, even with “trade” in place of “commerce.” (F)
 
 **s10-E6-2** What they thought about him and his ships. Accept anything true about the islanders that Line 1 does not say, such as their names for themselves, language, beliefs, rules or homes, what they carried, whom they traded with or why, or that he took some of them captive. That they used canoes, went among the islands or traded earns no credit, because Line 1 says so. (F)
 
-**s10-E6-3** They share their life and respect each other. One idea is enough. Accept working together or making decisions together. Copying Line 2 earns no credit. Copying only the note, “done by people together,” earns no credit, because it does not tell about Miskitu people. (C)
+**s10-E6-3** They share their life and respect each other. One idea is enough. Accept working together or making decisions together. Accept that outsiders should respect them, if the answer also tells how Miskitu people live or treat each other. Copying Line 2 earns no credit. Copying only the note, “done by people together,” earns no credit, because it does not tell about Miskitu people. (C)
 
 **s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. One mark. It needs one true detail from each line. Two details that differ, in the student’s own words, earn credit, with or without a joining word. Lines copied word for word earn no credit. (C K L)
 

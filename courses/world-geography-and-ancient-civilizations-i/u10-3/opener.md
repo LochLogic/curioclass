@@ -9,7 +9,7 @@ credit: ours
 
 These six days close the unit. Students read what outsiders wrote and what peoples say about themselves. They write an answer to the unit question, take the assessment, and repair one part of their work.
 
-**Before day 137.** Print the section 10.3 pack once for each student and staple it. It holds Places and people’s choices, A letter and its silences, and Two organizations.
+**Before day 137.** Print the section 10.3 pack once for each student and staple it. It holds the day 137 student page, Places and people’s choices, A letter and its silences, and Two organizations.
 
 **Before day 140.** Copy Three cards on the back of the student page, and get out lined paper. Copy or show The steep trail. Collect the pack at the end of day 139.
 
