@@ -30,8 +30,9 @@ family note,1,1,private folder,student,Send home.,no
 private record,7,7 8 9 10 11 12,section envelope,room,Keep folded. Discard after day 12.,no
 shelf-key sheet,7,7 8 10 12,section envelope,room,For the adult only.,no
 fossil read-aloud,7,7,section envelope,room,Read once.,no
-class catalog,7,7 8 10,section envelope,pair,Pair envelope.,no
-skill card,7,7 8 9 10,section envelope,pair,Credit part folded back until day 9. Collect after the day 9 exit and keep away on day 10.,no
+class catalog,7,7 8 10 12,section envelope,pair,Pair envelope.,no
+paste,8,8,supply shelf,room,A dab holds the loose book on the exit strip.,no
+skill card,7,7 8 9,section envelope,pair,Teacher holds one on day 7. Pairs from day 8. Credit part folded back until day 9. Collect after the day 9 exit.,no
 eight small books,7,7 10 12,section envelope,room,Two shelves of eight. Views shut until day 10 except the whole leaf.,no
 shelf labels,7,7,private folder,student,The whole child page. Children tear them apart.,no
 Rock Steps foldout,7,7 8,private folder,student,Exit only. Return on day 8.,no

@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 2.1
 version: draft
 credit: Curio Class
-teacher_note: One per pair, kept in the pair envelope. Fold the bottom part back until day 9. Collect the cards before each exit on days 7 and 8 and after the exit on day 9.
+teacher_note: One for the teacher on day 7, then one per pair, kept in the pair envelope from day 8. Fold the bottom part back until day 9. Put the cards away before the exit on days 7 and 8 and after the exit on day 9.
 ---
 # Find it. Credit it.
 

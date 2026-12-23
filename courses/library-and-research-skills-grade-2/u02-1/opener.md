@@ -39,7 +39,7 @@ These come from memory, not from a study.
 
 ## One kit for the unit
 
-Print the kit once. Each pair keeps an envelope with one catalog, one skill card, one page of story spines, one page of requests and one page of covers. Children tear the cards apart on the folds, so you cut nothing except 15 clue rows before day 10. The room needs two shelves of the eight small books. A shelf can be a taped line on a table. Keep the answers on the sheet called shelf-key.
+Print the kit once. Each pair keeps an envelope with one catalog, one skill card from day 8, one page of story spines, one page of requests and one page of covers. Children tear the cards apart on the folds, so you cut nothing except 15 clue rows before day 10. The room needs two shelves of the eight small books. A shelf can be a taped line on a table. Keep the answers on the sheet called shelf-key.
 
 ## Keeping children safe
 

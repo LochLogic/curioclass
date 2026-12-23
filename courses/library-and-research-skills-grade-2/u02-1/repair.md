@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 2.1
 version: draft
 credit: Curio Class
-teacher_note: One per table on day 12. Fold so a table sees only its own part. Use the source part after the share on day 10. Take every copy away before the fresh try.
+teacher_note: One per table on day 12. Fold so a table sees only its own part. Take every copy away before the fresh try.
 ---
 # Look again
 

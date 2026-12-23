@@ -8,7 +8,9 @@ teacher_note: This is a child’s one fresh slip on day 12. Give only the assign
 ---
 # A page from a book
 
-**Chain Art by Uma Hill**
+**Chain Art**
+
+Words and picture by Uma Hill
 
 <div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="100%" height="180" role="img" aria-label="Part of a chain"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="266" cy="40" rx="18" ry="11" fill="none"/><ellipse cx="236" cy="36" rx="18" ry="11" fill="none"/><ellipse cx="206" cy="32" rx="18" ry="11" fill="none"/><ellipse cx="176" cy="28" rx="18" ry="11" fill="none"/><ellipse cx="146" cy="24" rx="18" ry="11" fill="none"/><ellipse cx="116" cy="20" rx="18" ry="11" fill="none"/><ellipse cx="334" cy="40" rx="18" ry="11" fill="none"/><ellipse cx="364" cy="36" rx="18" ry="11" fill="none"/><ellipse cx="394" cy="32" rx="18" ry="11" fill="none"/><ellipse cx="424" cy="28" rx="18" ry="11" fill="none"/><ellipse cx="454" cy="24" rx="18" ry="11" fill="none"/><ellipse cx="484" cy="20" rx="18" ry="11" fill="none"/><rect x="276" y="26" width="48" height="28" rx="6" fill="#ffdf85" /><path d="M300 54 V96" fill="none" /><ellipse cx="300" cy="122" rx="28" ry="26" fill="#cfe9f5"/></g></svg></div>
 
