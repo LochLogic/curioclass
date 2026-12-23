@@ -2268,14 +2268,14 @@ sC-P86-pairs,Counts the spread of the squares as more.,,,D,Use the observed acti
 sC-P86-labels,Writes 1 for the empty window.,,,K,Use the observed action. 6 for six panes and 0 for none.
 sC-P154-row,Skips the last flag.,,,A,"Use the observed action. Fifteen flags visited once, labeled 15."
 sC-P154-teen,Makes one mark stand for the ten.,,,P,Use the observed action. Ten separate marks beside three more.
-sC-P154-take,Adds two to the three.,,,Y,"Use the observed action. Three at first, two crossed out, one left."
 sC-P154-tens,Adds a single dot after fifty.,,,M,"Use the observed action. Six groups of ten dots, with one whole group added after fifty."
 sC-P154-join,Shows just the two arriving.,,,R,Use the observed action. Two join one for a total of three.
 sC-P155-split,Changes the second whole to eight.,,,R,"Use the observed action. Two distinct decompositions of seven, such as one with six and two with five."
-sC-P155-ten,Repeats the eight as its partner.,,,Q,Use the observed action. Eight striped and two plain account for ten.
 sC-P155-length,Leaves starts offset.,,,S,Use the observed action. Starts aligned and the extra length on the plain strip marked.
 sC-P155-weight,Lowers the carton hand because it looks larger.,,,T,Use the observed action. Book hand lower and carton hand higher after hefting.
 sC-P155-cup,Shows color alone.,,,V,"Use the observed action. Two of height, width, weight or capacity shown by matching actions."
 sC-P155-face,Treats the whole box as a flat rectangle.,,,U,Use the observed action. Two matching flat rectangles with four corners each after the turn.
-sC-P155-hidden,Copies the three visible as hidden.,,,Z,Use the observed action. One hidden and three visible make four.
 sC-X154-3,Draws five by joining the four.,,,Y,"Error Y: Draws five by joining the four. Correct: One inside; component evidence, not whole fluency."
+sC-P154-take,Adds two to the five.,,,Y,"Use the observed action. Five at first, two crossed out, three left."
+sC-P155-ten,Repeats the seven as its partner.,,,Q,Use the observed action. Seven striped and three plain account for ten.
+sC-P155-hidden,Copies the three visible as hidden.,,,Z,Use the observed action. Two hidden and three visible make five.

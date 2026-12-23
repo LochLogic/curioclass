@@ -19,7 +19,7 @@ For an exit:
 - **0** means not yet shown, or needing work.
 - A blank means there is no evidence yet.
 
-For the saved problems P1 to P7, mark each column yes or no: equation, unit, scale. Then score the problem 2 when all three are yes, 1 when one or two are, and 0 when none is. Write missing for a problem a student does not have.
+For the saved problems P1 to P7, mark each column yes or no: equation, unit, scale. Then score the problem 2 when all three are yes, 1 when one or two are, and 0 when none is. Write missing for a problem a student does not have. In any exit or saved problem, if an earlier number is wrong, judge the later parts by the student’s own number.
 
 For day 94, give each column 2 or 0. Write an error letter beside a 0. Reading aloud, large print or a scribe does not lower a mark. Write "help" beside a mark if the student had help with the math.
 

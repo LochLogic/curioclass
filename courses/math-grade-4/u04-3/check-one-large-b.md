@@ -37,6 +37,8 @@ credit: ours
 
 <p style="margin:0.15in 0 .03in">(b) Show or tell how you know which red part is longer.</p>
 
+<div style="height:.8in"></div>
+
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"></div>
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"></div>
