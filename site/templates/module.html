@@ -2,7 +2,7 @@
 {% from "macros.html" import shelf, crumbs %}
 {% set ready = items | selectattr('built') | list %}
 {% block title %}{{ m.title }}: {{ grade_label(m.grade) | lower }} {{ subject.short | lower }} · Curio Class{% endblock %}
-{% block description %}{{ m.description }}. Free interactive tools and lesson plans for {{ grade_label(m.grade) | lower }} {{ subject.short | lower }}.{% endblock %}
+{% block description %}{{ m.description }}. {% if ready %}Free interactive tools{% if plans %} and lesson plans{% endif %}{% elif words %}Free printable word cards in English and Spanish{% else %}A topic page{% endif %} for {{ grade_label(m.grade) | lower }} {{ subject.short | lower }}.{% endblock %}
 {% block robots %}{% if not ready and not words %}<meta name="robots" content="noindex">{% endif %}{% endblock %}
 {% block main %}
 <div class="wrap">
@@ -24,7 +24,7 @@
 
   <section class="group">
     <h2>Tools</h2>
-    <p>{% if ready %}{{ ready | length }} ready to use{% if items | length > ready | length %}, {{ items | length - ready | length }} on the bench{% endif %}.{% else %}{{ items | length }} on the bench, not built yet.{% endif %}</p>
+    <p>{{ count }}.</p>
     {{ shelf(items) }}
   </section>
 

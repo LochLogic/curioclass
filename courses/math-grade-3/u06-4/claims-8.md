@@ -8,7 +8,7 @@ teacher_note: Use this panel once in the student packet. Collect before short ma
 ---
 # Fraction Claims 8
 
-Use strips or a number line for each comparison. Each pair uses the same whole. Prove your sign for 4/6 and 5/6 with your model.
+For the first two comparisons, use strips or a number line. Use the same whole in each pair. Prove your sign for 4/6 and 5/6 with your model.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="42mm" viewBox="0 0 160 42" role="img" aria-label="Work space" fill="none" stroke="black" stroke-width=".45"><rect x="1" y="1" width="158" height="40" fill="none"/></svg>
 

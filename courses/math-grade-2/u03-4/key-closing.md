@@ -13,7 +13,7 @@ Use the first papers for D, L and S. Rows beginning F and the extra D or L evide
 
 **s03-SD.** 81 − 69 = □ or 69 + □ = 81, with □ = 12 cm. Identify the extra span relative to the shorter cable, and use an equivalent equation showing the unknown difference. Record the support given. Accept a clear drawing or a scribed label. Watch for error H for 81 cm.
 
-**s03-L.** 37 + 26 = □: an addition equation with the unknown at the whole. The drawing is scored in s03-L-story and the total in s03-F-L. Judge only the L equation: an addition with the unknown naming the whole. Do not score the number here. Record the support given. Accept a clear drawing or a scribed label.
+**s03-L.** 37 + 26 = □, or an equal equation that puts □ at the whole, such as □ − 26 = 37 or □ − 37 = 26. The drawing is scored in s03-L-story and the total in s03-F-L. Judge only the L equation: any true equation built from 37, 26 and □ with □ as the whole. Do not score the number here. Record the support given. Accept a clear drawing or a scribed label.
 
 **s03-S1.** 16 + 25 = □; 41 cm Use the paper picture to show the story position of the unknown. An equivalent equation with the same relation counts. Keep calculation and story evidence separate. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 31 cm.
 
@@ -51,11 +51,11 @@ Use the first papers for D, L and S. Rows beginning F and the extra D or L evide
 
 **s03-D-length.** 29 − 12 = □ or 12 + □ = 29: the equation puts the unknown at the difference. Accuracy is scored in s03-F-D, and error H in s03-D-story. Judge only that the D equation puts the unknown at the difference between the two lengths, in the same unit. Do not score the number here. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-L-story.** The drawing shows both parts end to end with the unknown at the whole. The equation is scored in s03-L and the total in s03-F-L. Judge only the L drawing: both parts placed end to end, with the unknown marked at the whole. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
+**s03-L-story.** The drawing shows both parts end to end with the whole marked by □, a question mark or its total. The equation is scored in s03-L and the total in s03-F-L. Judge only the L drawing: both parts placed end to end, with the whole marked by □, a question mark or its total. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
 **s03-D-story.** The child marks just the extra length of the longer track. The number is scored in s03-F-D; error H is scored here. Judge only that the child colors just the extra length of the longer track, not the whole longer track. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
-**s03-F-D.** 17 cm from readings of 29 cm and 12 cm. Read the calculation in the My work box on the D page. Judge accuracy against the child's own two track readings, and visible independent strategy separately. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
+**s03-F-D.** 17 cm from readings of 29 cm and 12 cm. Read the calculation in the My work box or the Equation box on the D page. Judge accuracy against the child's own two track readings, and visible independent strategy separately. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label.
 
 **s03-F-L.** 63 cm. Read the calculation in the My work box on the L page. Look for a strategy that retains the composed ten. Print no extra prompt. Record the support given. Accept a clear drawing or a scribed label. Watch for error M for 53 cm.
 

@@ -10,4 +10,4 @@ credit: ours
 
 Invented for practice.
 
-One station near a boundary held still for 20 years, then jumped 3 meters in seconds. Another far from that boundary on the same plate moved 4 cm each year.
+One station near a boundary held still for 75 years, then jumped 3 meters in seconds. Another far from that boundary on the same plate moved 4 cm each year.

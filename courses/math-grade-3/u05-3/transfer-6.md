@@ -10,7 +10,7 @@ teacher_note: Adult separates slips. Give one privately with scratch paper. For 
 
 **L**   Name __________
 
-Invented for practice. Show the trades in 386 + 148.
+Invented for practice. Find 386 + 148. Show the trades.
 
 ___________________________
 
@@ -20,7 +20,7 @@ Changed step _______________
 
 **M**   Name __________
 
-Invented for practice. Show the trades in 704 − 259.
+Invented for practice. Find 704 − 259. Show the trades.
 
 ___________________________
 

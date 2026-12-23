@@ -10,8 +10,8 @@ teacher_note: Separate for the two response panels. Keep each with its matching 
 
 Invented for practice. 
 
-**A** A class has 17 loose cards. It adds six packets of nine cards each. Unknown: total cards now.
+**A** A class has 17 loose cards. It adds six packets of nine cards each. How many cards are there now?
 
 ---
 
-**B** Share 84 cards equally among four folders. Mira has six fewer cards than one folder. Unknown: Mira’s number of cards.
+**B** Share 84 cards equally among four folders. Mira has six fewer cards than one folder. How many does Mira have?

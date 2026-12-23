@@ -22,10 +22,10 @@ body.student {font-size:18pt;line-height:1.15}
 .u9 th,.u9 td {border:1px solid #111;text-align:left;padding:.2em}
 .u9 .next {break-before:page}
 </style>
-<style>@page {size:8.5in 5.5in;margin:.32in} body.student h1 {font-size:20pt;margin:.15em 0}</style>
+<style>@page {size:8.5in 5.5in;margin:.25in} body.student h1 {font-size:20pt;margin:.15em 0}</style>
 
 <div class="u9">
 <p>Invented for practice.</p><p>□ − 19 = 36</p><!-- item s09-X159 -->
-<section class="task"><p>What partner story fits this equation?</p><div class="box" style="min-height:2.4em">My story</div></section><!-- item s09-X159b -->
+<section class="task"><p>Write a partner story with some taken away that asks for the □.</p><div class="box" style="min-height:2.4em">My story</div></section><!-- item s09-X159b -->
 <section class="task"><p>Draw a picture that shows the answer.</p><div class="box" style="min-height:2.4em">My drawing</div></section>
 </div>

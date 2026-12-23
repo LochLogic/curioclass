@@ -36,7 +36,7 @@ data/plans/goal-tests.csv,generated-committed,scripts/goal_tests.py --write,,the
 docs/COURSE-RUN.pdf,generated-committed,docs/COURSE-RUN.md,,print copy of COURSE-RUN.md
 data/plans/course-list.csv,source,lead,rows.py check,which courses exist
 data/plans/later.csv,source,lead,rows.py check,parked work; the Desk Dashboard reads it
-data/plans/flow-status.csv,source,lead,index.py --status,only what no file can show; the done rows stay: plan_flow reads them as done to the stage 4 bar, which the plan file alone does not show
+data/plans/flow-status.csv,source,lead,index.py --status,"only what no file can show; the done rows stay: plan_flow reads them as done to the stage 4 bar, which the plan file alone does not show"
 data/plans/debt.csv,source,gate.py --course <course> --record,rows.py check,known failing lines per course at each grade close (4.L)
 data/plans/pass-marks.csv,source,scripts/pass_marks.py add,rows.py check,reader pass marks per course at each grade close (review change 3)
 data/plans/reads.csv,source,scripts/keyread.py,keyread.py status,what each answer-key and plan read found; the latest row counts; a report file is not a pass
@@ -113,7 +113,7 @@ courses/*/*/d[0-9][0-9][0-9].md,source,course runs,lesson.py check,a day's teach
 courses/*/*/d[0-9][0-9][0-9]?.md,source,course runs,lesson.py check,a day's teaching (lettered day)
 courses/*/texts/*.md,source,course runs,lesson.py check,texts a course reads
 courses/*/*.md,source,course runs,lesson.py check,course-wide pages (safety)
-courses/*/*/*.md,source,course runs,lesson.py check,pieces a day hands out or reads from; reached through leans_on (piece names are free, so a stray piece is caught as an orphan by index.py --orphans, not here)
+courses/*/*/*.md,source,course runs,lesson.py check,"pieces a day hands out or reads from; reached through leans_on (piece names are free, so a stray piece is caught as an orphan by index.py --orphans, not here)"
 courses/*/*/*.svg,source,course runs,lesson.py check,figures a day uses
 courses/*/*/*.png,source,course runs,lesson.py check,figures a day uses
 courses/*/*/*.jpg,source,course runs,lesson.py check,figures a day uses

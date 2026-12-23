@@ -19,8 +19,9 @@ body.student{font-size:18pt;line-height:1.16}
 .u6-grid{width:100%;border-collapse:collapse}
 .u6-grid th,.u6-grid td{border:1px solid #111;padding:.12em .25em;text-align:left}
 </style>
+<style>.u6-grid{font-size:18pt}.u6-grid td{height:.6in}</style>
 
 <div class="u6-content">
 
-<table class="u6-grid"><thead><tr><th scope="col">Span</th><th scope="col">Estimate</th><th scope="col">Benchmark marks</th></tr></thead><tbody><tr><td>Inches</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Centimeters</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Feet</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Meters</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table><div class="u6-row"><div class="u6-cell">□ Ruler</div><div class="u6-cell">□ Yardstick</div><div class="u6-cell">□ Tape</div></div><span class="u6-line">Length in centimeters</span>
+<table class="u6-grid"><thead><tr><th scope="col">Span</th><th scope="col">Estimate</th><th scope="col">Benchmark marks</th></tr></thead><tbody><tr><td>Inches</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Centimeters</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Feet</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Meters</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table><div class="u6-row"><div class="u6-cell">□ Ruler</div><div class="u6-cell">□ Yardstick</div><div class="u6-cell">□ Tape</div></div><span class="u6-line" style="min-height:.6in">Length in centimeters</span>
 </div>

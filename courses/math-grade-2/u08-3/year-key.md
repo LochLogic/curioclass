@@ -59,7 +59,7 @@ Use the saved unit 8 practice key for the response cards. For each new item keep
 
 **sC-145F6** 11  Example to revisit (x) · 10. A one-off slip. Keep the observed method separate.
 
-**sC-145P** Even. Seven pairs account for all fourteen star votes. Require a corrected label and a complete pairing or marked count by twos with no spare. Accept any disjoint pairs. Example to revisit (x) · Odd after skipping a vote. Skips a mark. Check the actual pairing.
+**sC-145P** Even. Seven pairs account for all fourteen star votes. Require the label Even and a complete pairing or marked count by twos with no spare. Accept any disjoint pairs. Example to revisit (x) · Odd after skipping a vote. Skips a mark. Check the actual pairing.
 
 **sC-145D** 7 + 7 = 14 or 14 = 7 + 7. Check two equal addends and the correct total in an equation. Example to revisit (J) · 6 + 8 = 14. Unequal groups reach the same total.
 
@@ -93,7 +93,7 @@ Use the saved unit 8 practice key for the response cards. For each new item keep
 
 **sC-147P** Equal steps from 11 through 13 cm with one, zero and two marks. Check the plot against the recorded readings, including repeats, unit labels and empty positions. Example to revisit (I) · One mark each at 11 and 13. Drops a repeat.
 
-**sC-147C** 28¢. Start with 43¢ and remove 15¢. Look for the remaining value and correct cent symbol. Example to revisit (Y) · $28. Labels cents as dollars.
+**sC-147C** 28¢. Start with 43¢ and remove 15¢. Look for the remaining value and correct cent symbol. With 28 or 28 cents, credit the value and leave the sign not yet seen. Example to revisit (Y) · $28. Labels cents as dollars.
 
 **sC-147S** Three equal areas covering the rectangle, such as three equal vertical strips. Allow reasonable drawing variation and any valid equal-area partition. Shapes need not match. Example to revisit (Z) · One half and two fourths. Only counts three pieces.
 

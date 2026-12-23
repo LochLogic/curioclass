@@ -213,6 +213,29 @@ These are planning traces, not assessment items. All 20 owned skill rows and 21 
 | 10 | HS-ESS2-6; HS-ESS3-6 | Days 132 to 135: quantitative conserved carbon stocks and flows. Days 136 to 140: published outputs connect human effects across spheres, including pH, biological uptake and regional differences. | Day 142: retained days 134 to 135 quantitative model plus new published-output claims; no duplicate model construction. |
 | 11 | HS-ESS3-1; HS-ESS3-2 | Days 146 to 148: resources, all named hazards and climate cause human activity changes. Days 149 to 153: cost-benefit evaluation distinguishes evidence from social and ethical choices. | Day 154: retained days 150 to 153 resource comparison, one new-region explanation and short changed-constraint transfer. |
 
+## Practice and crosscutting concept coverage
+
+Each cell lists the course days on which students do the practice or reason with the concept, read from the unit plans and days.csv as written; a label in passing does not count, and "none" means no day in that row is written to use it. Respond days count only where the plan says what students do. The course-level check and response days have their own row.
+
+Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Using Models; I, Planning and Carrying Out Investigations; D, Analyzing and Interpreting Data; Mth, Using Mathematics and Computational Thinking; E, Constructing Explanations and Designing Solutions; A, Engaging in Argument from Evidence; O, Obtaining, Evaluating, and Communicating Information. Crosscutting concepts: Pat, Patterns; CE, Cause and Effect; Sc, Scale, Proportion, and Quantity; Sys, Systems and System Models; EM, Energy and Matter; SF, Structure and Function; SC, Stability and Change.
+
+| Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. The table that predicts (days 1 to 16) | 1 | 1 to 9, 14, 15 | none | 9 | none | 10 to 15 | none | 13 | 3 to 6, 8, 11, 14, 15 | none | none | none | none | none | none |
+| 2. Strong pulls, weak pulls (days 17 to 31) | 17 | 17, 18, 23, 29 | 19 to 21, 24, 30 | 22 to 24 | none | 25 to 27, 29 | none | 28 to 30 | 22, 23, 29, 30 | none | none | none | none | 25 to 30 | none |
+| 3. Water shapes the land (days 32 to 41) | 32 | 32, 39 | 33 to 37, 40 | 37 to 40 | none | 39, 40 | none | none | none | 35 to 37, 39 | none | none | none | 38 to 40 | none |
+| 4. Counting atoms by weighing (days 42 to 53) | 42 | 42, 43, 50, 51 | 49 | 49, 50 | 43 to 49, 51, 52 | 50 | 43 | none | none | none | 45 to 47, 52 | 42, 43, 49 | 42 to 44, 48 to 52 | none | none |
+| 5. Hot packs and cold packs (days 57 to 74) | 57 | 57, 60, 61, 67, 72 to 74 | 59, 63 to 66 | 66, 71 | 68 to 71, 73 | 62, 72 | none | none | none | none | none | 57, 59, 61, 64, 67 to 71, 73 | 57, 60 to 62, 67, 72, 73 | none | none |
+| 6. Faster, and more (days 75 to 87) | 75 | 75, 80, 81 | 76, 77, 79 | 78, 80, 82, 83, 86 | none | 78, 80, 83 to 86 | none | none | 76, 78, 80, 86 | 75, 78, 80 | none | none | none | none | 81 to 83, 86 |
+| 7. Design an energy device (days 88 to 99) | 88, 89 | 88, 94 | 93, 96 | 94, 96 | 91 | 89, 90, 92, 95, 97, 98 | none | 97 | none | none | none | 89, 95, 96 | 88, 90, 94, 98 | none | none |
+| 8. Inside the nucleus (days 103 to 112) | 103 | 103 to 107, 110, 111 | 107 | 104, 107, 108, 111 | 108 | 110 | 109 | none | none | none | 103, 105, 109 to 111 | none | 105, 106, 111 | none | none |
+| 9. Earth's energy budget (days 113 to 130) | 113 | 113, 115, 116, 120, 121, 124, 128 | none | 113, 117, 122 to 127, 129 | none | 118, 119, 128 | 124, 128 | none | none | 117 to 121, 129 | 121 | none | 113, 115, 116, 129 | none | 122 to 124, 126, 129 |
+| 10. Following the carbon (days 131 to 143) | 131 | 131, 132, 134, 135, 140, 142 | none | 135, 137, 139 | 133 to 140, 142 | 141 | 140 | 141 | none | none | none | 137 to 140, 142 | 132 to 135, 140 to 142 | none | none |
+| 11. Where people live, and why (days 144 to 155) | 144, 149 | 144, 148 | none | 147 | none | 146 to 148, 153, 154 | 150 to 152, 154 | 152, 153 | none | 146 to 148, 154 | none | none | none | none | none |
+| Course checks and responses (days 54 to 56, 100 to 102, 156 to 160) | none | 54, 56, 100, 157 | none | 101, 156, 159 | 55, 56 | 54, 56, 101, 102 | 55, 158 | none | 54, 101 | none | 157 | none | 55, 100, 102, 157 | none | 101, 156 |
+
+Gaps: every one of the eight practices and seven crosscutting concepts has at least one day in a unit.
+
 ## Course-level checks
 
 Checks sample earlier units, with new cases and task forms not used in the last ten school days. The codes below match the CSV; all parts of each listed code have a named short prompt or product. A partial sample remains in the note and receives no full-code score. No unit portfolio is scored again. Any individual or small-group record from the last ten days is reused unchanged; a course-level check adds no second conference or practical-observation circuit. Full coverage remains with the unit assessments.

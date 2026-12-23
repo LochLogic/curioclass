@@ -11,7 +11,8 @@ For each day, cold, one at a time:
 4. Check rule 4: no exit or end item reuses a case, picture or numbers taught in the day, a shared piece or an earlier day. Check the shape rule: no practice, model or card shares an exit's or check item's shape.
 5. Check the ladder. Look terms up with `python -X utf8 scripts/ledger.py show {SUBJ} --before {COURSE} --term "<word>"` (filtered; the whole output is cut off if read in one piece). Does the day teach as new something a lower grade or an earlier unit already taught (it should be named as review, in the same words)? Does it assume something no lower grade or earlier unit taught? Does it use a lower grade's words for the same idea, or new words for an old idea? Does it reuse a lower grade's case as an exit? Does a review claim ("in grade N you learned") hold in the written day it names?
 6. Check pieces: does any piece children hold or see print a key or right-answer line?
-7. Judge as a teacher with no prep time: can it be taught well in the minutes, does the exit really measure the goal, does it hand off cleanly both ways, is it plain and fast to read, is it right for this age.
+7. Exit and check questions, one at a time (the kinds readers missed in the planted-fault test, 2026-12-22): name the line of this day or an earlier one that taught each thing the question asks for; when there is none, that is FIRM. Then look for its answer in everything students read, hear or keep that day, story and source files too; an answer they can copy is FIRM, never SOFT. A thing a step uses that no materials or print line lists is FIRM when the step cannot run without it.
+8. Judge as a teacher with no prep time: can it be taught well in the minutes, does the exit really measure the goal, does it hand off cleanly both ways, is it plain and fast to read, is it right for this age.
 
 {SUBJNOTE}
 

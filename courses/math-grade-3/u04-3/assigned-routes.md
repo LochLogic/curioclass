@@ -14,7 +14,7 @@ Double eight. __________
 
 Use 15 ÷ 5. __________
 
-Start with ten twos to find nine twos. __________
+Start with ten tens to find nine tens. __________
 
 Split four sixes after two columns. __________
 

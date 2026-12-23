@@ -551,3 +551,58 @@ social-studies-grade-4,3,courses/social-studies-grade-4/u03-5/d059.md,2026-12-22
 social-studies-kindergarten,3,courses/social-studies-kindergarten/u03-4/response-rows.md,2026-12-22,s03-E2 s03-E2b s03-E2c s03-E2d s03-E2e s03-E3b s03-E5,,docs/reviews/social-studies-kindergarten/key-delta-social-studies-kindergarten-notes-2026-12-22.md
 social-studies-kindergarten,4,courses/social-studies-kindergarten/u04-2/pairs-page.md,2026-12-22,s04-X40e s04-E3b s04-E3c s04-E4,,docs/reviews/social-studies-kindergarten/key-delta-social-studies-kindergarten-notes-2026-12-22.md
 social-studies-grade-2,3,courses/social-studies-grade-2/u03-1/cards-exits-30-33.md,2026-12-22,s03-X30 s03-X30b s03-X31 s03-X31b s03-X32 s03-X32b s03-X33 s03-X33b,,docs/reviews/social-studies-grade-2/key-delta-social-studies-grade-2-2026-12-22-r10.md
+math-grade-2,3,courses/math-grade-2/u03-4/recheck-cm.md,2026-12-22,s03-E2-cm,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/recheck-ft.md,2026-12-22,s03-E2-ft,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/recheck-in.md,2026-12-22,s03-E2-in,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/recheck-m.md,2026-12-22,s03-E2-m,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/station-cm.md,2026-12-22,s03-T-cm s03-E-cm,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/station-ft.md,2026-12-22,s03-T-ft s03-E-ft,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/station-in.md,2026-12-22,s03-T-in s03-E-in,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/station-m.md,2026-12-22,s03-T-m s03-E-m,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,3,courses/math-grade-2/u03-4/tracks-D.md,2026-12-22,s03-D s03-D-length,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,5,courses/math-grade-2/u05-2/calculation-check-f.md,2026-12-22,s05-F s05-F-b s05-F-c s05-F-d,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,5,courses/math-grade-2/u05-2/exit-82.md,2026-12-22,s05-X82,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,6,courses/math-grade-2/u06-4/exit-105.md,2026-12-22,s06-X105,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,6,courses/math-grade-2/u06-5/exit-108.md,2026-12-22,s06-X108,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,8,courses/math-grade-2/u08-1/exit-135.md,2026-12-22,s08-X135b,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-1/exit-150.md,2026-12-22,s09-X150 s09-X150b s09-X150c s09-X150d s09-X150e,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-2/exit-152.md,2026-12-22,s09-X152 s09-X152b s09-X152c s09-X152d,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-2/exit-153.md,2026-12-22,s09-X153 s09-X153b s09-X153c s09-X153d s09-X153e,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-2/exit-154.md,2026-12-22,s09-X154 s09-X154b s09-X154c,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-2/exit-155.md,2026-12-22,s09-X155 s09-X155b,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-3/exit-158.md,2026-12-22,s09-X158 s09-X158b s09-X158c s09-X158d s09-X158e,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,9,courses/math-grade-2/u09-3/exit-159.md,2026-12-22,s09-X159b,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,C,courses/math-grade-2/u05-3/midyear-labels.md,2026-12-22,sC-91M1 sC-91M2 sC-91M3 sC-91M4 sC-91N1 sC-91N2 sC-91N3 sC-91N4,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,C,courses/math-grade-2/u05-3/midyear-roll-stamps.md,2026-12-22,sC-91H sC-91V,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,C,courses/math-grade-2/u08-3/year-directions.md,2026-12-22,sC-144N1 sC-144N2 sC-144N3 sC-144N4 sC-144N5 sC-144N6 sC-144N7 sC-144N8 sC-144N9 sC-144N10 sC-144F sC-144A sC-144RA sC-144S sC-144RS sC-144M sC-144P sC-145F1 sC-145F2 sC-145F3 sC-145F4 sC-145F5 sC-145F6 sC-145D sC-145R sC-145T sC-145H sC-145L sC-145B sC-145C sC-146F sC-146N sC-146D sC-146X sC-147E sC-147M sC-147P sC-147S sC-147O sC-147R sC-147X,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-3,1,courses/math-grade-3/u01-5/d021.md,2026-12-22,s01-E1a s01-E1b s01-E3a s01-E3c s01-E3d,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-3,1,courses/math-grade-3/u01-5/sound-choices.md,2026-12-22,s01-E2a s01-E2b s01-E2c s01-E2d,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-3,2,courses/math-grade-3/u02-2/tile-order.md,2026-12-22,s02-X27,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-3,4,courses/math-grade-3/u04-3/d076.md,2026-12-22,s04-E1ai s04-E1aii s04-E1aiii s04-E1bi s04-E1bii s04-E1biii s04-E2a s04-E2b s04-E3a s04-E3ar s04-E3b s04-E3br s04-E3cp s04-E4a s04-E4b s04-E4c s04-E5ai s04-E5aii s04-E5aiii s04-E5bi s04-E5bii s04-E5biii s04-E6a s04-E6b s04-E6c s04-E6d s04-E6e s04-E6f s04-E6g s04-E6h s04-E6i s04-E6j s04-E6k s04-E6l,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-3,6,courses/math-grade-3/u06-4/stub.md,2026-12-22,s06-E2a s06-E7a s06-E7b s06-E8c,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-2,6,courses/math-grade-2/u06-5/d110.md,2026-12-22,s06-W s06-W-b s06-W-c s06-M1 s06-M2 s06-L2 s06-L2-cm s06-L2-ft s06-L2-m s06-L1-tool s06-L1 s06-N s06-N-five s06-N-ten s06-N-hundred s06-F s06-F-b s06-F-c s06-F-d s06-A4 s06-T-close,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-2,C,courses/math-grade-2/u08-3/year-time.md,2026-12-22,sC-145T sC-145H sC-145L sC-145B sC-145C,,docs/reviews/math-grade-2/key-context-math-grade-2-2026-12-22.md
+math-grade-3,6,courses/math-grade-3/u06-4/stub.md,2026-12-22,s06-E2a s06-E7a s06-E7b s06-E8a s06-E8c,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-3,6,courses/math-grade-3/u06-4/ticket-110.md,2026-12-22,s06-X110,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+math-grade-3,C,courses/math-grade-3/u08-3/d154.md,2026-12-22,sC-P154-X1 sC-P154-X2 sC-P154-X3 sC-P154-X4 sC-P154-X5,,docs/reviews/math-grade-3/key-context-math-grade-3-2026-12-22.md
+social-studies-grade-4,1,courses/social-studies-grade-4/u01-1/d002.md,2026-12-22,s01-P2-E,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r10.md
+social-studies-grade-4,1,courses/social-studies-grade-4/u01-1/d003.md,2026-12-22,s01-X3,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r10.md
+social-studies-grade-4,1,courses/social-studies-grade-4/u01-1/d004.md,2026-12-22,s01-P4-E s01-X4,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r10.md
+social-studies-grade-4,1,courses/social-studies-grade-4/u01-2/exit-08.md,2026-12-22,s01-X8,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r10.md
+social-studies-grade-4,1,courses/social-studies-grade-4/u01-3/d010.md,2026-12-22,s01-X10,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r10.md
+social-studies-grade-4,1,courses/social-studies-grade-4/u01-3/d011.md,2026-12-22,s01-X11,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r10.md
+social-studies-grade-4,2,courses/social-studies-grade-4/u02-1/exit-22.md,2026-12-22,s02-X22,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,2,courses/social-studies-grade-4/u02-3/d029.md,2026-12-22,s02-X29,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,2,courses/social-studies-grade-4/u02-3/exit-29.md,2026-12-22,s02-X29,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,2,courses/social-studies-grade-4/u02-5/assessment-37.md,2026-12-22,s02-E1 s02-E2a s02-E2c s02-E2d s02-E2e s02-E3b s02-E3c s02-E4a s02-E4b s02-E5a s02-E6 s02-E10,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,2,courses/social-studies-grade-4/u02-5/d035.md,2026-12-22,s02-E9,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,2,courses/social-studies-grade-4/u02-5/d037.md,2026-12-22,s02-E1 s02-E2a s02-E2c s02-E2d s02-E2e s02-E3b s02-E3c s02-E4a s02-E4b s02-E5a s02-E6 s02-E10,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-2/practice-65.md,2026-12-22,s04-P65-8,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-2/practice-66.md,2026-12-22,s04-P66-6,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-4/exit-71.md,2026-12-22,s04-X71-1 s04-X71-2,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-4/exit-73.md,2026-12-22,s04-X73-1,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-5/d078.md,2026-12-22,s04-E1a s04-E1b s04-E1c s04-E1d s04-E2b s04-E2c s04-E3a s04-E3b s04-E3c s04-E3d s04-E4a s04-E4b s04-E4c s04-E5a s04-E6a s04-E6b s04-E6c s04-E5b-audience s04-E5b-purpose,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-5/d079.md,2026-12-22,s04-R79-1 s04-R79-2 s04-R79-3 s04-R79-4,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-5/sources-78.md,2026-12-22,s04-E1a s04-E1b s04-E1c s04-E1d s04-E2b s04-E2c s04-E3a s04-E3b s04-E3c s04-E3d s04-E4a s04-E4b s04-E4c s04-E5a s04-E6a s04-E6b s04-E6c s04-E5b-audience s04-E5b-purpose,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r11.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-2/d065.md,2026-12-22,s04-P65-8,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r12.md
+social-studies-grade-4,4,courses/social-studies-grade-4/u04-2/d066.md,2026-12-22,s04-P66-6,,docs/reviews/social-studies-grade-4/key-delta-social-studies-grade-4-2026-12-22-r12.md
