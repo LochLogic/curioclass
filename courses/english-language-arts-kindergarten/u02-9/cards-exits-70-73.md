@@ -15,7 +15,7 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Day 71
 
-**Story card:** "First Rafa packs a lunch. Next rain begins. Then Rafa takes the lunch inside." **Item a:** three picture cards, mixed: a lunch packed; rain begins; the lunch inside. "Put these pictures in the order of the words." **Item b:** Say: "A map, a pen." Ask: "Say it for more than one: two ___." The child says maps, then pens.
+**Story card:** "First Rafa packs a lunch. Next rain begins. Then Rafa takes the lunch inside." **Item a:** three picture cards, mixed: the lunch inside; a lunch packed; rain begins. "Put these pictures in the order of the words." **Item b:** Say: "A map, a pen." Ask: "Say it for more than one: two ___." The child says maps, then pens.
 
 ## Day 72
 

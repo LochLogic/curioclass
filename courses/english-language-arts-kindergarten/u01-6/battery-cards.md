@@ -11,7 +11,7 @@ The cards for the common battery, heard one child at a time at the teacher table
 
 ## Letter-names card
 
-Large type, scattered across the card in no order: A a T t H h P p N n C c.
+Large type, scattered across the card, reading in this order: n T H a P C t N A h c p.
 
 ## Sound card
 

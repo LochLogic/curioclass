@@ -17,6 +17,8 @@ Scraps gathered inside a low tray, a sleeping cat and upright books.
 
 ## Day 22 (s01-X22)
 
+<!-- keyread: choices s01-X22 -->
+
 This card is invented for practice. Read aloud, four sentences: "Our box holds chalk. Its sides keep pieces together. Its lid keeps dust inside. The box helps us tidy." Ask: "Point to the closing sentence and say it." Every child answers individually.
 
 Box of chalk with its lid beside it. Print the four sentences in a column.

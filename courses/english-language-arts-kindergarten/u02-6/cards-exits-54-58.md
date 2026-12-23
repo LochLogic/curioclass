@@ -23,7 +23,7 @@ Strips printed by the teacher and read aloud; no child reads them. **Item a:** "
 
 ## Day 57
 
-**Story pages:** pages 3 and 4 of The Picnic Plan, read aloud again. Five pictures, mixed: a gray cloud slides over the sun; a drop lands on Tomas's nose; they hurry home with the wagon; Tomas is wet and sad; the picnic on the blanket (the extra). **Ask:** "Put the four pictures in order and tell what happens." The six tell it aloud.
+**Story pages:** pages 3 and 4 of The Picnic Plan, read aloud again. Five pictures, mixed: they hurry home with the wagon; a gray cloud slides over the sun; the picnic on the blanket (the extra); Tomas is wet and sad; a drop lands on Tomas's nose. **Say:** "One picture does not belong. Put the other four in order and tell what happens." The six tell it aloud.
 
 ## Day 58
 

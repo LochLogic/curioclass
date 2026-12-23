@@ -23,7 +23,7 @@ Days 67 and 68 use pages of the unit's own read-alouds, read aloud again; they a
 
 ## Day 68
 
-**Story page:** section 4, page 2, of Yusuf and the Parcel (texts/gk-u2-03.md), read aloud again, words only. **Item a:** five pictures: Yusuf hears a rumble and presses his nose to the window; the plow pushes the snow to the side; the big flakes turn small; the orange light alone; the lamp post alone. "Which three pictures show things that happen in the story?" **Item b:** the same three pictures. "Put them in the order the words tell."
+**Story page:** section 4, page 2, of Yusuf and the Parcel (texts/gk-u2-03.md), read aloud again, words only. **Item a:** five pictures: the big flakes turn small; the orange light alone; Yusuf hears a rumble and presses his nose to the window; the lamp post alone; the plow pushes the snow to the side. "Which three pictures show things that happen in the story?" **Item b:** the same three pictures. "Put them in the order the words tell."
 
 ## Day 69
 

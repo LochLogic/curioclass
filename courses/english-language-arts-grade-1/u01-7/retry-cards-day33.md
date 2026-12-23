@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 1.7
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Day 33 retry cards
 
