@@ -125,26 +125,26 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
 
 ## Day 78
 
-- **E1a** asks: Explain what A and B each add to voyage history.
-  - Answer: A's pin and find context support Norse presence; B records a mapmaker's geography.
+- **E1a** asks: Name what A and B each add to voyage history.
+  - Answer: A: the pin and camp show the Norse were there. B: shows how a mapmaker drew or named the lands.
   - Wrong: Both reveal everyone's thoughts. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E1b** asks: Explain what C and D each add to voyage history.
-  - Answer: C shows a printed voyage portrayal; D reports cotton exchanged on October 13.
+- **E1b** asks: Name what C and D each add.
+  - Answer: C: shows how printers pictured the voyage. D: tells of cotton traded on October 13.
   - Wrong: Every drawing is eyewitness evidence. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E1c** asks: Explain C's limit as landing evidence.
-  - Answer: Its largely imaginary portrayal cannot establish how the landing actually looked.
+- **E1c** asks: Name one thing about the landing C cannot prove.
+  - Answer: How the landing really looked, because the woodcuts are largely imaginary. Accept another landing detail, such as who stood there.
   - Wrong: Printed soon afterward means the artist witnessed the landing. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E1d** asks: Explain how the four source kinds strengthen history together.
-  - Answer: Material presence, mapped geography, printed portrayal and reported exchange answer different historical questions.
+- **E1d** asks: Explain how two of these sources help more together than alone.
+  - Answer: Example: the pin shows the Norse were at the camp, and the journal reports a trade the pin cannot show, so together they tell more of the history. Accept any two sources joined by what each adds or cannot show.
   - Wrong: Object, map, drawing, journal. (error S, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E2a** asks: Describe the Norse voyagers, their Atlantic route and about when they sailed.
-  - Answer: Seafarers from northern Europe traveled through Iceland and Greenland to Atlantic North America around 1000.
+- **E2a** asks: Name who the Norse voyagers were, their route and about when they sailed.
+  - Answer: Who: seafarers from northern Europe. Route: past Iceland and Greenland to Atlantic North America. When: around 1000.
   - Wrong: They were the first people here. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E2b** asks: Explain how A's find and saga note differ as encounter evidence.
+- **E2b** asks: Explain how A's find and the sagas differ as evidence of meetings.
   - Answer: The find supports Norse presence; later-recorded sagas report regional encounters, including conflict.
   - Wrong: The pin proves every saga episode. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **E2c** asks: What remains unproved about a meeting at this camp?
-  - Answer: Neither record locates a particular meeting here or identifies a modern nation as participants.
+- **E2c** asks: Name one thing still unproved about a meeting at this camp.
+  - Answer: Whether a meeting happened at this camp. Accept who took part; neither record identifies a modern nation.
   - Wrong: The camp proves a meeting at this exact place. (error U, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E3a** asks: Trace both routes on F's map.
   - Answer: Columbus: Spain, Canaries, Bahamas/Caribbean. Cartier: France, Gulf, St. Lawrence River.
@@ -153,7 +153,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Answer: Taíno people.
   - Wrong: Nobody already lived there. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E3c** asks: Explain which taught aim best fits F's commission clue.
-  - Answer: Seeking resources (or wealth, gold and riches): the king wanted places reported to hold gold and riches.
+  - Answer: Seeking resources (or wealth): the king wanted places reported to hold gold and riches.
   - Wrong: Only harmless curiosity. (error D, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **E3d** asks: Contrast that aim with a documented effect on Native people.
   - Answer: Seeking resources was an aim; Cartier's seizure of captives took people from their homeland.

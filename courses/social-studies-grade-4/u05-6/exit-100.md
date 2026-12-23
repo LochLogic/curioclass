@@ -10,7 +10,7 @@ exit: half
 
 Use the separate source card.
 
-1. Write a gain-and-loss claim using a detail from each record.
+Who gained and who lost from this canal? Write one claim. Explain how a detail from each record supports it.
 
 ________________________________________________
 
