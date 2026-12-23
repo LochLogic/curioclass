@@ -4,16 +4,15 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
+teacher_note: The table is printed on Side 2 of the day 29 student page. Print this sheet only for a student who needs more room.
 ---
-# What each reading contributes
+# What each page gives you
 
-| Reading | What this selection shows | Where it shows it |
+Name: ____________________________    Date: ______________
+
+| Read this | One thing it shows | The words that show it |
 |---|---|---|
-| Bellwether novella | __________________ | __________________ |
-| Yu and the Way to the Sea | __________________ | __________________ |
-| What is a Flood? | __________________ | __________________ |
-| Flash Flooding | __________________ | __________________ |
-
-**Mark one source that shows a choice.**
-
-**Mark one source that explains how flooding happens.**
+| The novella, last paragraph | <br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br>&nbsp; |
+| *Yu*, last paragraph | <br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br>&nbsp; |
+| What is a Flood?, first paragraph | <br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br>&nbsp; |
+| Flash Flooding, first paragraph | <br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br>&nbsp; |
