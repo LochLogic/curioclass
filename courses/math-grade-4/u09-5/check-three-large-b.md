@@ -23,7 +23,7 @@ credit: ours
 
 <div style="page-break-before:always"></div>
 
-<p style="margin:0.04in 0 .03in;line-height:1.25"><b>B1. (b)</b> Tell how the number of parts changed. Tell how the size of each part changed. Tell why the shaded amount is the same.</p>
+<p style="margin:0.04in 0 .03in;line-height:1.25"><b>B1. (b)</b> Tell how the number of parts changed. Use numbers. Tell how the size of each part changed. Tell why the shaded amount is the same.</p>
 
 <div style="border-bottom:1px solid #000;height:0.75in;box-sizing:border-box;padding-top:0.45in;line-height:1.1"></div>
 
