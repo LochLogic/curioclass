@@ -19,11 +19,11 @@ Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line f
 
 Prompt: Reading 36, phrasing: scored from your reading. Write nothing here.
 
-Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
+Answer: reads prose and poetry accurately (one or two slips are fine if the meaning holds) with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Example: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings.
+Example: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings. December 5: reads “I had drawn it standing / on a perfectly ordinary branch” as one thought. The Missing Line: reads “I hoped she would keep walking” in a worried voice.
 
 Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
@@ -37,7 +37,7 @@ Answer: checks letters and context to confirm or correct, then rereads. Record a
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Example: Observer: checks all printed parts and context, then rereads.
+Example: Observer: checks all printed parts and context, then rereads. December 5: says “perfect” for “perfectly,” checks the ending, rereads the line. The Missing Line: says “finished” for “unfinished,” checks letters and sense, rereads.
 
 Wrong: Substitutes another word without checking letters. (H).
 

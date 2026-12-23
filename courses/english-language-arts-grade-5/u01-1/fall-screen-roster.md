@@ -5,7 +5,7 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Private fall reading screen
+# Fall reading screen record
 
 Use the same filed passage and word card for all six groups. Hear five students in each ten-minute visit. Give one minute for comfortable first reading and one minute for the two isolated words and notes. Use day 11 for anyone absent. Record actual words and phrase boundaries. Give a private cue and an independent new example at the next conference.
 

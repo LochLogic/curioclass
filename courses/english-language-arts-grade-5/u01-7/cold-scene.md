@@ -11,7 +11,7 @@ credit: ours
 
 MIRA: I can manage.
 
-[The front door swings closed. The lamp light at Mira’s feet disappears. At the side entrance she tries the handle twice. Locked. Through its window she sees Tomas slide a row of books aside and clear a shelf. Mira returns to the front. Tomas holds the door open and waits.]
+[The front door swings closed. The lamp light at Mira’s feet disappears. She tries the handle at the side entrance twice. Locked. Through its window she sees Tomas slide a row of books aside and clear a shelf. Mira returns to the front. Tomas holds the door open and waits.]
 
 TOMAS: Would you like me to lend a hand, or just keep the door unlatched?
 

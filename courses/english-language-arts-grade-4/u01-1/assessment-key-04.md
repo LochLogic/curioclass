@@ -19,7 +19,7 @@ Text: g4-u1-08 g4-u1-07 g4-u1-03; The Missing Line first-person paragraph 1 and 
 
 Prompt: Reading 9, phrasing: scored from your reading. Write nothing here.
 
-Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
+Answer: reads prose and poetry accurately (one or two slips are fine if the meaning holds) with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: Use the marked passages or matching individual records from the preceding ten days. Record the actual passage, date and support. Leave missing evidence pending.
 
@@ -61,7 +61,7 @@ Text: g4-u1-01 g4-u1-08; Retained successive readings: The Missing Line first-pe
 
 Prompt: Reading 17, phrasing: scored from your reading. Write nothing here.
 
-Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
+Answer: reads prose and poetry accurately (one or two slips are fine if the meaning holds) with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
@@ -103,7 +103,7 @@ Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive
 
 Prompt: Reading 27, phrasing: scored from your reading.
 
-Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
+Answer: reads prose and poetry accurately (one or two slips are fine if the meaning holds) with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | five due children at two minutes each within 15 minutes | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 

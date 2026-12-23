@@ -12,7 +12,7 @@ Collect the first responses before using this key.
 
 ## s04-X154
 
-Monitoring means checking repeatedly. Stern names it as a way to watch for drought. In the separate park case crews checked for breaks after repair and restored pressure. They needed successful pumping over time to refill the tanks. Repeated checks help guide decisions.
+Monitoring means checking repeatedly. Stern names it as a way to watch for drought. In the separate park case crews repaired the line, restored pressure and checked for breaks. They needed successful pumping over time to refill the tanks. Repeated checks help guide decisions.
 
 Lead with the repaired line and define monitoring. Keep the park and drought cases distinct.
 
