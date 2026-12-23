@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-Day 126 closes the land-use work. Students give evidence for their plans, challenge a claim that has no record behind it and add a last arrow to the wall chart. Then they write and say an argument about a salmon stream, which is scored. Day 127 is the end-of-unit assessment. Day 128 returns all five scored papers, and every student hears a right answer to every letter. Its last ten minutes look ahead to unit 6.
+Day 126 closes the land-use work. Students give evidence for their plans, challenge a claim that has no record behind it and add a last arrow to the wall chart. Then they write and say an argument about a salmon stream, which is scored. Day 127 is the end-of-unit assessment. Day 128 returns all five scored papers, and every student sees a right answer to every letter. Its last ten minutes look ahead to unit 6.
 
 ## The five papers
 

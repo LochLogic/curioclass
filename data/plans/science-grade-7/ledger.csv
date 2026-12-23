@@ -287,8 +287,8 @@ science-grade-7,u05-4,,term,food web: linked feeding routes from food to eater,r
 science-grade-7,u05-4,119,case,"X115-X119 exits: seed-eating beetles in two plots, mountain lake trout, thrush and vine, lemmings and foxes, hill trail and violets",invented for practice; exit only,written,
 science-grade-7,u05-4,119,routine,small-change audit: trace a chain and mark each link evidence or no evidence yet,day 119; used again day 121; used again day 121,written,
 science-grade-7,u05-5,,term,"ecosystem service: pollination, soil and water benefits people get from ecosystems",first taught day 121,planned,yes
-science-grade-7,u05-5,,term,criterion and constraint,review of science-grade-7 u05 day 107 criteria; planned only,planned,no
-science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, squash bee, hedge nests, oak woodlot, bamboo row, hill grazing",invented for practice; exit only,planned,
+science-grade-7,u05-5,,term,criterion and constraint,"review of science-grade-7 u05 day 107 criteria; used again days 120, 122 and 124",planned,no
+science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, cacao midge, pond ducks, oak wood squirrels, bamboo row, meadow grazing",invented for practice; exit only,planned,
 science-grade-7,u05-5,,routine,consequence or value sort: mark each evaluation line as a scientific consequence or a value choice,day 123,planned,
 science-grade-7,u05-6,126,case,X126 rain garden poster with dragonflies and X128 park playground and lizards,"days 126 and 128, invented for practice; exit only",written,
 science-grade-7,u05-6,126,routine,private spoken argument at a side table during written minutes,"45 seconds each: 24 students on day 126, six on day 127",written,
@@ -469,15 +469,15 @@ science-grade-7,u05-4,117,term,disperse: carry seeds away from the parent plant,
 science-grade-7,u05-4,117,case,"rainforest ape and tree records comparing travel distance, seed size and sprouting","day 117, invented for practice; invented for practice",written,
 science-grade-7,u05-4,118,model,population counter model with access to food marked on a land drawing,"review of science-grade-7 u05-3 day 109, counters and clips; used again in section 5.4; counters and clips of day 109; the land map is on day 119",written,
 science-grade-7,u05-4,118,investigation,"matched trials for a dry year and new fruit eaters, and a forest path test","days 118 and 119, invented for practice, pool repeated whole-card counts; days 118 and 119, invented for practice",written,
-science-grade-7,u05-5,,text,"farmer and researcher accounts for mixed farms, plantations and forest strips","day 120, unit field 10 source to check, invented fallback labeled and read aloud",planned,
+science-grade-7,u05-5,,text,"farmer and researcher accounts for mixed farms, plantations and forest strips","day 120, five accounts invented for practice and read aloud; the numbers return on days 122 and 123",planned,
 science-grade-7,u05-5,,term,"biodiversity: the variety of living things, compared here by counting different species","day 121, distinguish from the number of individuals",planned,yes
 science-grade-7,u05-5,,term,pollination as pollen transfer,"review of science-grade-4 u06-3 day 108, applied to services on day 121",planned,no
-science-grade-7,u05-5,,model,"rainforest service diagram linking species to pollination, soil retention and water quality","day 121, invented for practice, compare area lost with population and service changes",planned,
+science-grade-7,u05-5,,model,"rainforest service diagram linking species to pollination, soil retention and water quality","day 121, a chain of four boxes and a table of three services, invented for practice; 3 of 50 squares cut beside a stream",planned,
 science-grade-7,u05-5,,routine,test an approach rating against a criterion using a matching measure and units,"day 122, model on the class evidence table",planned,
-science-grade-7,u05-5,,term,trade-off between harvest and ecological benefits,"review of science-grade-7 u02-3, planned only, days 123 to 125",planned,no
-science-grade-7,u05-5,,case,E1 dune interaction evidence and kelp predictions,"invented for practice, independent draft day 118, collect once day 123",planned,
-science-grade-7,u05-5,,case,E2 orchard cooperative problem and E3 three orchard design ranges with nesting strip,"invented for practice, independent drafts days 122 to 124, collect E2 day 124 and E3 day 125",planned,
-science-grade-7,u05-5,,investigation,paired land-use grids and population trials checked against resource and income limits,"days 124 and 125, invented for practice, two repeats per plan",planned,
+science-grade-7,u05-5,,term,trade-off between harvest and ecological benefits,review of science-grade-7 u02-3 day 38; days 123 to 125,planned,no
+science-grade-7,u05-5,,case,E1 dune interaction evidence and kelp predictions,"invented for practice, no draft, collected once day 123; day 121 item 6 practices three patterns together and the loss of a partner",planned,
+science-grade-7,u05-5,,case,E2 orchard cooperative problem and E3 three orchard design ranges with nesting strip,"invented for practice, E2 drafted day 122 and collected day 124; E3 has no draft, collected day 125",planned,
+science-grade-7,u05-5,,investigation,paired land-use grids and population trials checked against resource and income limits,"days 124 and 125, invented for practice, counters and clips with the day 109 rule, two plans on day 124 and two maps and one plan on day 125, one round each",planned,
 science-grade-7,u05-6,126,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-6 u04-4 day 112,written,
 science-grade-7,u05-6,126,case,"E4 stream gate, migration days, salmon counts and timing of bird increase","invented for practice, draft day 120, day 126 written parts with spoken turns in the same minutes",written,
 science-grade-7,u05-6,127,case,E5 seed tray water trials and seabird nesting pairs on cliff sections,"invented for practice, day 127 only",written,
@@ -807,3 +807,5 @@ science-grade-7,u05-2,107,skill,"writes measurable criteria and science, communi
 science-grade-7,u05-2,107,routine,"Unit 5 criteria chart, kept to day 125",,written,
 science-grade-7,u05-4,114,case,woodlice under one log; bats in two valleys after a rockfall,"repair cases, invented for practice",written,
 science-grade-7,u05-6,128,case,turtles after a pond cleanup; garden moths and a streetlight; birds in two fields,"repair cases, invented for practice",written,
+science-grade-7,u05-5,121,case,"thorn trees, ants, beetles and a lizard: three interaction patterns in one story",invented for practice; the tree loses its ants,written,
+science-grade-7,u05-5,120,case,"salmon stream record with a closed gate, drafted","invented for practice; draft W120, returned and finished day 126",written,
