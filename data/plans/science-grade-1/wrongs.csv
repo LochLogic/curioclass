@@ -327,8 +327,8 @@ c1-C35b,Draws a flat card resting on the dish with a snail picture on it.,,,G,"a
 c1-C35b,Draws a cover and no dish.,,,x,the problem object is left out
 c1-C35c,Circles all three without sliding the marker.,,,x,the check was not carried out; stays incomplete
 c1-C35d,Says the snail picture on the cover keeps the branch off.,,,G,a picture is taken to make the design work
-c1-L36a,"Touches fits, because they all have the same leaf shape.",,,H,young are taken to be exact copies of their parent
-c1-L36b,Touches fits: an orange calf means a different kind.,,,I,a visible difference is taken to make a different kind
+c1-L36a,"Circles yes, because they all have the same leaf shape.",,,H,young are taken to be exact copies of their parent
+c1-L36b,Circles yes: an orange calf means a different kind.,,,I,a visible difference is taken to make a different kind
 c1-V36a,Circles the hand on the plate with sound on as a sound test.,,,L,a touch is taken to be a fair sound-only test
 c1-V36a,Circles only the sound on record.,,,x,no comparison record is chosen; stays incomplete
 c1-V36b,Says the held tray still sounds.,,,J,a source is taken to keep sounding after its shaking is stopped

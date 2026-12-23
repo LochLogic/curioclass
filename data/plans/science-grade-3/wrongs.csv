@@ -565,7 +565,7 @@ c1-E35d,Both arrows point toward the second magnet.,,,x,the push is drawn as a p
 c1-E35e,I change the gap and the kind of magnet together.,,,A,two things change at once
 c1-X36e,"It stays still because nothing is pushing it, so no arrows.",,,C,a still object is taken to have no force on it
 c1-X36e,One long arrow drawn along the drawer from front to back.,,,D,"the arrow is drawn along the path, not on the drawer"
-c1-X36f,Two magnets and tape.,,,x,a materials list is given for the need; say who needs what so that
+c1-X36f,Two magnets and tape.,,,x,a materials list is given for the need; say who needs what and why
 c1-X36g,It is a good flap.,,,x,a feeling in place of a criterion that can be checked; ask what you could test
 c1-P36-3,"Level, because it was level last.",,,E,a repeating record taken to repeat to the centimeter; level is followed by down
 c1-P36-3,"Up, exactly 36 cm again, because the order repeats exactly.",,,F,a repeating record taken to repeat to the centimeter; level is followed by down
@@ -581,11 +581,12 @@ c2-E80a,"Pink comes from their parents, so food does not matter.",,,N,a trait is
 c2-E80b,"It is inherited, because the chicks are flamingos.",,,O,a learned response is taken to be inherited
 c2-E80c,Leg length comes only from the parents.,,,N,a trait is taken to come from the family alone
 c2-E80d,"A flock does not help, since one bird can eat alone.",,,x,the numbers on the card are not used; reread the three bite counts
+c2-E80e,"Yes, a flock helps.",,,x,no numbers and no because; read the two fox lines and say why they differ
 c2-E80h,"A flock keeps every bird safe, always.",,,P,a group is taken to guarantee every member's survival
 c2-E80f,"The lagoon shrinks, so the flock is no help.",,,x,the group action on the card is not used; reread the dry spell line
 c2-E80g,"Both flocks have watchers, so they are the same.",,,Q,group size and jobs are taken not to matter
 c2-X81e,The adult turns back into a baby beetle.,,,J,the adult is taken to return as its own young
-c2-X81e,"The beetle cycle looks just like the frog cycle, stage for stage.",,,K,two cycles are taken to match stage for stage
+c2-X81e,"The beetle cycle is just like every other animal cycle, stage for stage.",,,K,two cycles are taken to match stage for stage
 c2-X81g,"The flock size does not matter, any geese will do.",,,Q,group size and jobs are taken not to matter
 c2-X81f,Day 14.,,,x,the hatching time was not added to the laying day; 120 plus 14
 c2-X81g,Flocks help because geese like company.,,,x,a liking in place of the counts; read how often each goose looks up
