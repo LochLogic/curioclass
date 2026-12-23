@@ -16,15 +16,11 @@ Keys are in key-u3.md. Do not print keys on the reverse.
 
 Made-up archive club: Was refusing an unfair rule justified?
 
+The first question is in the covered Exit box on the student page. The half slip holds the second one only.
+
 ## Day 27 half slip
 
 Name: __________________
-
-Write one supporting question about an idea people could interpret differently.
-
-________________________________________________
-
-________________________________________________
 
 Explain how your question could help another reader.
 
