@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: This is a child’s one fresh slip on day 26. Give only the assigned slip. Read the Vine Watch page aloud first and leave it open. Then read the note and the question. Say, “A credit tells the title and the maker.”
+teacher_note: This is a child’s one fresh slip on day 26. Give only the assigned slip. Read the Vine Watch page aloud first and leave it open. Then read the note and the question.
 ---
 # Fresh try: the note
 

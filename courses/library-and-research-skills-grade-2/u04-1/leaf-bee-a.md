@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 4.1
 version: draft
 credit: Curio Class
-teacher_note: Day 23 exit only. Bee visit, book A. One per child, folded shut until the exit. Both partners get the same page and work apart. Read the title, the maker and the question aloud. Say, “A credit tells the title and the maker.” A child may write, draw or tear and attach a credit strip. Tear on the line when the drafts are collected. The bottom goes in the poster and the picture stays beside it on day 24.
+teacher_note: Day 23 exit only. Bee visit, book A. One per child, folded shut until the exit. Both partners get the same page and work apart. Read the title, the maker and the question aloud. A child may write, draw or tear and attach a credit strip. Tear on the line when the drafts are collected. The bottom goes in the poster and the picture stays beside it on day 24.
 ---
 # A new page
 
