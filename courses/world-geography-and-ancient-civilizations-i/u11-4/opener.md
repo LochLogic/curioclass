@@ -17,7 +17,7 @@ Students take the assessment on day 155. On day 156 they repair one part of thei
 
 **Before day 156.** Print the repair guides, four copies each, and the retry cards that you need. Copy the exit slip on the back of each card, so that a student gets two new sheets and not three.
 
-**On day 156.** Hand back Parts 1 to 4, or the parts that are marked, the report, the log and the day 154 slips. Part 5 comes back on day 157. Tick or circle each retry at the desk in the last ten minutes of On your own. Collect the cards after the exit, because the slip is on the back.
+**On day 156.** Hand back Parts 1 to 4, or the parts that are marked, Evidence, pages 4 and 5, the report, the log and the day 154 slips. Part 5 comes back on day 157. Tick or circle each retry at the desk in the last ten minutes of On your own. Collect the cards after the exit, because the slip is on the back.
 
 **After day 156.** Mark the day 156 slips, 12 minutes, and the Part 5 sheets, 13 minutes. Hand both back in the first minute of Set-up on day 157, the next class day, and have students put them away before the test sheets go out. Day 157 is a check on other societies, so they give no help. Day 159 is too late and is full of check papers.
 
