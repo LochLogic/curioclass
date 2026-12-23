@@ -2,7 +2,7 @@ STATUS: PASS
 Line: delta day:library-and-research-skills-grade-2:8
 RIPPLE: none
 
-The three requests now fit their six minutes with the tearing counted. Dropping the class catalog from materials is right, because the requests page carries its own three rows.
+The page fits its 25 minutes. Moving the tearing into the end of On your own gives Partners its time back, and pairs with no early finisher are now told to finish tearing first.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
@@ -24,9 +24,9 @@ None.
 
 ## Checked
 
-- Parts: 5 + 6 + 6 + 3 + 5 = 25. Together: about 1 minute to tear and stand the covers, then 3 x 100 seconds = 6 minutes.
-- Request keys 553 LIN, F JAY, F RAY match requests.md and shelf-key. Eight-spine order BAY, BEA, BEE, KIM, KIN, RAE, RAN, RAY is right.
-- The class alphabet helps with order but does not answer the exit. F NEL still has to be compared at the third letter.
+- Parts: 5 + 6 + 6 + 3 + 5 = 25. Together: 1 minute to tear and stand, 3 x 100 seconds.
+- Partners: three 20-second answers run while pairs build, then the key read and fixes, in 3 minutes with any tearing left kept to one page a pair. Teacher page 599 words.
+- Order BAY, BEA, BEE, KIM, KIN, RAE, RAN, RAY is right. The exit's N letters are not used in practice.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:library-and-research-skills-grade-2:8": {"courses/library-and-research-skills-grade-2/u02-1/d008.md": "7cf76e85fc4e0fe6"}} -->
+<!-- read-hashes {"day:library-and-research-skills-grade-2:8": {"courses/library-and-research-skills-grade-2/u02-1/d008.md": "318ffe500857440f"}} -->
