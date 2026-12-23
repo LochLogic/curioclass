@@ -1,7 +1,7 @@
 STATUS: PASS
 Line: section library-and-research-skills-grade-2 3.1
 
-This is a third read, after a second round of fixes. I read every changed line in place, with the text around it. The first read covered the whole section: the plan, all the pieces in u03-1, days 15 to 20, the unit scope file and the unit 3 data rows. No FIRM stands. The plan and the turtle mat data now match the days, and the three longer keys are right. One small layout point remains. Paths below without a folder are in `courses/library-and-research-skills-grade-2/u03-1/`. "The plan" is `docs/courses/library-and-research-skills-grade-2/u03-1.md`.
+This is a fourth read, after a third round of fixes. A second reader found a FIRM that I had missed: the day 17 question named the maker that its key scores. It is fixed. I read every changed line in place, and then read every stem and scene line of days 15 to 20 again for scored words. The first read covered the whole section: the plan, all the pieces in u03-1, the six days, the unit scope file and the unit 3 data rows. No FIRM stands. Paths below without a folder are in `courses/library-and-research-skills-grade-2/u03-1/`. "The plan" is `docs/courses/library-and-research-skills-grade-2/u03-1.md`.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
@@ -19,6 +19,9 @@ This is a third read, after a second round of fixes. I read every changed line i
 | "Tick what you will do next." | "Mark what you will do next." on both panels, in the item, the scope file and the plan. The three choices still have boxes, so the direction is clear. |
 | Plan timings behind the days | The plan and the days agree (the plan:60, 108, 126, 143, 144, 214) |
 | Turtle mat data stopped at day 18 | Day 20 added (materials.csv:65), and day 20 lists the mats (d020.md:15) |
+| X17 scene line, "Page by Al Cruz." The key scores that name. FIRM, and I missed it. | "Paper stars page." The maker is now only on the slip, where the child must find it. |
+| Flag slip told the two parts of a credit just before X18 | Gone from the day (d018.md:56) and the slip note (flag.md:7) |
+| Error L had no hand-back | Added (handbacks.csv:48) |
 
 ## Late leans
 
@@ -33,7 +36,7 @@ FIRM 0. SOFT 1.
 
 ## Data fixes for the lead
 
-None.
+- `items.csv:55`, s03-X20f: change the scene line at the next edit. The lead has saved it. The exact words are in the days report, fix 2, where it is counted.
 
 ## For the layer above
 
@@ -49,9 +52,34 @@ None.
 
 | Item | Added | Right? |
 |---|---|---|
-| E2b | The whole last sentence circled in both reports counts. Titles or writers alone do not. | Yes. That sentence holds the number that differs, and the plan already allows "with or without open flowers". The question asks what the reports say, so names are not an answer. |
-| X20c | A third person who saw that post at that bell counts. | Yes. It is evidence from the same moment, and X16 already accepts a witness. |
-| X20e | "So people know how to clean a brush" counts. "To clean a brush", copied from the slip, is shown with help. | Yes. The first says what the slip does for a reader. The second repeats its opening words. |
+| X18 | The third page's own sentence copied word for word, with both names, is shown with help. | Yes. It matches the plan (line 52) and error I, a copied sentence is not a note. |
+| E2b | The whole last sentence circled in both reports counts. Titles or writers alone do not. | Yes. That sentence holds the number that differs. |
+| X20c | A third person who saw that post at that bell counts. A drawing of the child looking counts only if it shows that same bell. | Yes. Both ask for evidence from the same moment, as X16 does. |
+| X20e | "So people know how to clean a brush" counts. "To clean a brush", copied, is shown with help. | Yes. The first says what the slip does for a reader. |
+
+**Other changed data and pieces**
+
+| Place | What I found |
+|---|---|
+| record.md:14 | Says when to listen and what to write. Clear. |
+| materials.csv, unit-key sheet and bell slip | Agree with the days. |
+| the plan:209 | Two sheets a child on day 20, as the day prints. |
+
+**Every stem and scene line, days 15 to 20**
+
+I read each question, its scene line, its slip and the teacher's words beside it against the key.
+
+| Question | Scored word in the stem, scene or spoken line? |
+|---|---|
+| X15 | "Explain where this duck note belongs" uses "where", and the box is "Where it lives". It is the plain question word, and the reason is scored too. No fault. |
+| X16 | "That one bell" is the case. No kind of check is named. |
+| X17 | None now. |
+| X18 | "Before lunch" and "after lunch" place the first two pages. The change, the title and the maker are not said. |
+| E1a, E1b, E2a, E2b | None. |
+| E2c | None. The "I can" line on the page for home no longer says "check" (d019.md:121). |
+| E3a to E3d | None beyond the page and choices themselves. |
+| X20a to X20e, X20g, X20h | None beyond the slip itself. |
+| X20f | The scene line "Paint pots line." is close to a short note the key accepts. SOFT, in the days report. |
 
 **Facts**
 
@@ -59,7 +87,7 @@ None.
 |---|---|
 | Painted turtle: 20 to 40 years, quiet shallow water, yellow stripes | Agrees with the Connecticut wildlife sheet. It says "thought to live", and the book says "People think". |
 | Box turtle: more than 50 years, in or near woods, closes its shell, commonly 25 to 30 years in the wild | Agrees with the North Carolina wildlife sheet. |
-| Small Sugar 5 to 6 pounds, Atlantic Giant 50 to 100 pounds | Agrees with the Michigan State table. |
+| Small Sugar 5 to 6 pounds, Atlantic Giant 50 to 100 pounds | Agrees with the Michigan State table. The source row for the Illinois page now says that it lists its small pumpkins at 2 to 5 pounds. |
 | Small Sugar is a pie pumpkin | Agrees with the Illinois guide. |
 | Rivers are liquid water, glaciers are ice | Agrees with the UCAR page. |
 | Seedlings kept in the dark grow longer and pale | Agrees with the LibreTexts page. |
@@ -97,4 +125,4 @@ Not checked: the pieces were not printed again after the fixes. ENGINES.md and L
 |---|---|---|---|
 | 1 | repair.md:43-47 | none, layout only | none, layout only |
 
-<!-- read-hashes {"section:library-and-research-skills-grade-2:3.1": {"courses/library-and-research-skills-grade-2/u03-1/ages.md": "40b7ed3d3f1d69f2", "courses/library-and-research-skills-grade-2/u03-1/bell.md": "bae01328aa09188c", "courses/library-and-research-skills-grade-2/u03-1/credit-strips.md": "11d11b8330152d28", "courses/library-and-research-skills-grade-2/u03-1/cycle.md": "803235f6ff165d14", "courses/library-and-research-skills-grade-2/u03-1/duck.md": "9e4c623ac65bf49e", "courses/library-and-research-skills-grade-2/u03-1/family.md": "4291d53908d400a0", "courses/library-and-research-skills-grade-2/u03-1/flag.md": "d59bf71493f3dcb5", "courses/library-and-research-skills-grade-2/u03-1/garden-notes.md": "facf39973b7580e1", "courses/library-and-research-skills-grade-2/u03-1/garden-reveal.md": "298eb726fb22d148", "courses/library-and-research-skills-grade-2/u03-1/mat-pumpkins.md": "216285965643e57e", "courses/library-and-research-skills-grade-2/u03-1/mat-seedlings.md": "0d22a36defab1187", "courses/library-and-research-skills-grade-2/u03-1/mat-water.md": "55c5423ca2982806", "courses/library-and-research-skills-grade-2/u03-1/opener.md": "8ea9ee6513e0197b", "courses/library-and-research-skills-grade-2/u03-1/pack-key.md": "6298fdc1dadf4ea8", "courses/library-and-research-skills-grade-2/u03-1/pack-pumpkins.md": "06d66f6ec3afb99d", "courses/library-and-research-skills-grade-2/u03-1/pack-seedlings.md": "53e2cbc3f3bda770", "courses/library-and-research-skills-grade-2/u03-1/pack-water.md": "42c913d23860830c", "courses/library-and-research-skills-grade-2/u03-1/panel1.md": "7427b3670a2c38c5", "courses/library-and-research-skills-grade-2/u03-1/panel2-rain.md": "c83b2691ad61e625", "courses/library-and-research-skills-grade-2/u03-1/panel2.md": "ce74cceb1710f6ee", "courses/library-and-research-skills-grade-2/u03-1/panel3.md": "46f4e6b91fe135fa", "courses/library-and-research-skills-grade-2/u03-1/panel4.md": "21105af2f1b5a5fd", "courses/library-and-research-skills-grade-2/u03-1/pea-strips.md": "71d8cd0b2716c870", "courses/library-and-research-skills-grade-2/u03-1/record.md": "e1c7fb7ec896eb6e", "courses/library-and-research-skills-grade-2/u03-1/repair.md": "f0942f9695bd1de4", "courses/library-and-research-skills-grade-2/u03-1/retry-brush.md": "9b468c35085c3009", "courses/library-and-research-skills-grade-2/u03-1/retry-lamp.md": "2a8d54455d4d1fda", "courses/library-and-research-skills-grade-2/u03-1/retry-lunch.md": "8b3a3f59cc23b546", "courses/library-and-research-skills-grade-2/u03-1/retry-path.md": "997bdd3b80d039a4", "courses/library-and-research-skills-grade-2/u03-1/retry-pots.md": "eb7ace19d839d96d", "courses/library-and-research-skills-grade-2/u03-1/retry-program.md": "57413222546098d5", "courses/library-and-research-skills-grade-2/u03-1/retry-snow.md": "9dcff188f1acfc31", "courses/library-and-research-skills-grade-2/u03-1/retry-song.md": "3469aa629392e649", "courses/library-and-research-skills-grade-2/u03-1/seed-shop.md": "73258f97e63f38d4", "courses/library-and-research-skills-grade-2/u03-1/shell-outlines.md": "1d04e4014cb72c49", "courses/library-and-research-skills-grade-2/u03-1/shell-tale.md": "e6661f0d542aea44", "courses/library-and-research-skills-grade-2/u03-1/shorter.md": "8235eeafb02ef65a", "courses/library-and-research-skills-grade-2/u03-1/skill.md": "3008962fb232e2fd", "courses/library-and-research-skills-grade-2/u03-1/stars.md": "d0734560909aaa71", "courses/library-and-research-skills-grade-2/u03-1/tasks.md": "c87fe572b819a5b7", "courses/library-and-research-skills-grade-2/u03-1/three-pages.md": "d361d01290b4dfc4", "courses/library-and-research-skills-grade-2/u03-1/turtle-mat.md": "2b2143d45e0783da", "courses/library-and-research-skills-grade-2/u03-1/turtle-pond.md": "95c009e8415a4cb4", "courses/library-and-research-skills-grade-2/u03-1/turtle-question.md": "863ac7bacf7f22f5", "courses/library-and-research-skills-grade-2/u03-1/turtle-woods.md": "3f431185619f8250", "courses/library-and-research-skills-grade-2/u03-1/two-heights.md": "8258768b96e97888", "courses/library-and-research-skills-grade-2/u03-1/two-kinds.md": "d1779d31dbcc2bc0", "courses/library-and-research-skills-grade-2/u03-1/unit-key.md": "45582634e55dba15", "courses/library-and-research-skills-grade-2/u03-1/who-made.md": "f140a815fa2d6dd3", "docs/courses/library-and-research-skills-grade-2/u03-1.md": "68d9a79fa4f4dfad"}} -->
+<!-- read-hashes {"section:library-and-research-skills-grade-2:3.1": {"courses/library-and-research-skills-grade-2/u03-1/ages.md": "40b7ed3d3f1d69f2", "courses/library-and-research-skills-grade-2/u03-1/bell.md": "bae01328aa09188c", "courses/library-and-research-skills-grade-2/u03-1/credit-strips.md": "11d11b8330152d28", "courses/library-and-research-skills-grade-2/u03-1/cycle.md": "803235f6ff165d14", "courses/library-and-research-skills-grade-2/u03-1/duck.md": "9e4c623ac65bf49e", "courses/library-and-research-skills-grade-2/u03-1/family.md": "4291d53908d400a0", "courses/library-and-research-skills-grade-2/u03-1/flag.md": "c054dd29b63a0ac7", "courses/library-and-research-skills-grade-2/u03-1/garden-notes.md": "facf39973b7580e1", "courses/library-and-research-skills-grade-2/u03-1/garden-reveal.md": "298eb726fb22d148", "courses/library-and-research-skills-grade-2/u03-1/mat-pumpkins.md": "216285965643e57e", "courses/library-and-research-skills-grade-2/u03-1/mat-seedlings.md": "0d22a36defab1187", "courses/library-and-research-skills-grade-2/u03-1/mat-water.md": "55c5423ca2982806", "courses/library-and-research-skills-grade-2/u03-1/opener.md": "8ea9ee6513e0197b", "courses/library-and-research-skills-grade-2/u03-1/pack-key.md": "6298fdc1dadf4ea8", "courses/library-and-research-skills-grade-2/u03-1/pack-pumpkins.md": "06d66f6ec3afb99d", "courses/library-and-research-skills-grade-2/u03-1/pack-seedlings.md": "53e2cbc3f3bda770", "courses/library-and-research-skills-grade-2/u03-1/pack-water.md": "42c913d23860830c", "courses/library-and-research-skills-grade-2/u03-1/panel1.md": "7427b3670a2c38c5", "courses/library-and-research-skills-grade-2/u03-1/panel2-rain.md": "c83b2691ad61e625", "courses/library-and-research-skills-grade-2/u03-1/panel2.md": "ce74cceb1710f6ee", "courses/library-and-research-skills-grade-2/u03-1/panel3.md": "46f4e6b91fe135fa", "courses/library-and-research-skills-grade-2/u03-1/panel4.md": "21105af2f1b5a5fd", "courses/library-and-research-skills-grade-2/u03-1/pea-strips.md": "71d8cd0b2716c870", "courses/library-and-research-skills-grade-2/u03-1/record.md": "a1f5f48e5ac6a718", "courses/library-and-research-skills-grade-2/u03-1/repair.md": "f0942f9695bd1de4", "courses/library-and-research-skills-grade-2/u03-1/retry-brush.md": "9b468c35085c3009", "courses/library-and-research-skills-grade-2/u03-1/retry-lamp.md": "2a8d54455d4d1fda", "courses/library-and-research-skills-grade-2/u03-1/retry-lunch.md": "8b3a3f59cc23b546", "courses/library-and-research-skills-grade-2/u03-1/retry-path.md": "997bdd3b80d039a4", "courses/library-and-research-skills-grade-2/u03-1/retry-pots.md": "eb7ace19d839d96d", "courses/library-and-research-skills-grade-2/u03-1/retry-program.md": "57413222546098d5", "courses/library-and-research-skills-grade-2/u03-1/retry-snow.md": "9dcff188f1acfc31", "courses/library-and-research-skills-grade-2/u03-1/retry-song.md": "3469aa629392e649", "courses/library-and-research-skills-grade-2/u03-1/seed-shop.md": "73258f97e63f38d4", "courses/library-and-research-skills-grade-2/u03-1/shell-outlines.md": "1d04e4014cb72c49", "courses/library-and-research-skills-grade-2/u03-1/shell-tale.md": "e6661f0d542aea44", "courses/library-and-research-skills-grade-2/u03-1/shorter.md": "8235eeafb02ef65a", "courses/library-and-research-skills-grade-2/u03-1/skill.md": "3008962fb232e2fd", "courses/library-and-research-skills-grade-2/u03-1/stars.md": "d0734560909aaa71", "courses/library-and-research-skills-grade-2/u03-1/tasks.md": "c87fe572b819a5b7", "courses/library-and-research-skills-grade-2/u03-1/three-pages.md": "d361d01290b4dfc4", "courses/library-and-research-skills-grade-2/u03-1/turtle-mat.md": "2b2143d45e0783da", "courses/library-and-research-skills-grade-2/u03-1/turtle-pond.md": "95c009e8415a4cb4", "courses/library-and-research-skills-grade-2/u03-1/turtle-question.md": "863ac7bacf7f22f5", "courses/library-and-research-skills-grade-2/u03-1/turtle-woods.md": "3f431185619f8250", "courses/library-and-research-skills-grade-2/u03-1/two-heights.md": "8258768b96e97888", "courses/library-and-research-skills-grade-2/u03-1/two-kinds.md": "d1779d31dbcc2bc0", "courses/library-and-research-skills-grade-2/u03-1/unit-key.md": "45582634e55dba15", "courses/library-and-research-skills-grade-2/u03-1/who-made.md": "f140a815fa2d6dd3", "docs/courses/library-and-research-skills-grade-2/u03-1.md": "15a0e186436e122b"}} -->
