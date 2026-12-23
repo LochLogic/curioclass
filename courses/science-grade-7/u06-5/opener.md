@@ -28,7 +28,7 @@ Science can show what each plan does. People decide what matters most to them.
 Every home, town, storm and plan is invented for practice. We kept them near real sizes.
 
 - **Day 149.** In Case A, 10 units enter and 5 leave, close to the real share. The model keeps the same numbers every year. The real world does not.
-- **Day 151.** One home's electricity makes about 4.8 tonnes of carbon dioxide a year. One young city tree takes in about 0.06 tonnes a year. Both come from the U.S. Environmental Protection Agency. So 20,000 homes come to about 100,000 tonnes, and 10,000 trees come to 600. A tonne is 1,000 kilograms.
+- **Day 151.** One home's electricity makes about 4.8 tonnes of carbon dioxide a year. One young city tree takes in about 0.06 tonnes a year. Both come from the U.S. Environmental Protection Agency. The tree number is an average over ten years for a city tree. We use it only for a rough size, because a planted hill can differ. So 20,000 homes come to about 100,000 tonnes, and 10,000 trees come to 600. A tonne is 1,000 kilograms.
 - **Day 152.** Ten millimeters of rain on 500 square meters is 5,000 liters. We let about nine tenths of it run off.
 - **Day 153.** A town with 1,000 million liters stored, and 10 million used each day, has 100 days of water.
 
