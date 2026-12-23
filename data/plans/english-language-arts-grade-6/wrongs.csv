@@ -436,3 +436,49 @@ s02-X49a,Both matched.,,,H,A line from the case with no claim.
 s02-X49a,The visitor proves every rule is fair.,,,K,The case is used for a point it cannot reach.
 s02-X49b,Both matched.,,,H,The detail is left to explain itself.
 s02-X49b,The visitor proves every rule is fair.,,,K,A true case is used for a point it cannot reach.
+s02-Q50o,She thinks that posting the rules is a bad idea.,,,P,A limit in the records comes back as a refusal.
+s02-Q50a,"1, because the shed is a big building.",,,K,A fact is offered that the count does not contain and that does not help the reason.
+s02-Q50b,“Seven visitors consulted it for that purpose.”,,,H,The count is quoted and left to explain itself.
+s02-Q50c,Is it good?,,,Q,"Asks for praise, so the reader has nothing to look for in the evidence."
+s02-Q50d,"It proves everything, so don't change a word.",,,G,Sureness stands where a place and a request belong.
+s02-Q50e,My partner agrees with me now.,,,P,"The partner had raised a doubt, and it comes back as agreement."
+s02-Q50f,I put a comma after Saturdays.,,,Q,The edit leaves the cue unanswered.
+s02-Q50f,I threw the old one away and only have this.,,,I,"The earlier version is gone, so nobody can see the change."
+s02-X50a,The reader agrees that the notice solves every problem.,,,P,A doubt comes back as agreement.
+s02-X50b,"The notice solves every problem, because one visitor has read it.",,,Q,"A comma and a verb changed, and the claim is as big as before."
+s02-Q51o,Because then nobody will ever have to wait.,,,T,A record she asks for is reported as a cure for waiting.
+s02-Q51a,Nothing. Both words join the sentence.,,,L,"The link is seen, and its job is missed."
+s02-Q51b,The action should stay by the ramp because a reminder should be close.,,,R,What stays by the ramp has changed.
+s02-Q51c,"No, because she is on the other side.",,,G,"Being an opponent is offered as proof, with no line behind it."
+s02-Q51d,Look at the board again.,,,E,"Only the parts of the word are used, and the sentence is not tested."
+s02-Q51e,"Because some people like short signs, the full rule helped at the shed.",,,L,Two ideas that pull apart are joined as cause and effect.
+s02-Q51f,"Because we need a date on each rule, drafts get old.",,,L,Cause and effect have traded places along with the order.
+s02-X51,"Visitors could not read it because it survived. A reader explained it, so they understood the hours.",,,L,Survival is made the cause of not being able to read.
+s02-X51,"Although the copy survived, the visitors explained it to the reader because they understood the hours.",,,R,The visitors and the reader have traded jobs.
+s02-Q52o,She needed him to give her the tablet to keep.,,,A,"The waiting is seen, and what she was waiting for is misread."
+s02-Q52a,It brings back that scribes had to be good at writing.,,,N,The last sentence is tied to an idea the argument never made.
+s02-Q52b,"The first one makes it stronger, because it shows who is right.",,,M,An insult is taken for a reason.
+s02-Q52b,The second one is good because it is another true thing about scribes.,,,N,A new subject is allowed in because it is true.
+s02-Q52c,Nobody's. Niche just means small.,,,D,The push in the word is missed.
+s02-Q52d,The pickup rule only matters to a handful of fussy people.,,,D,The new words push as hard as the old one.
+s02-Q52e,"Rules, signs and help.",,,J,The reasons stand in a row and nothing says what they add up to.
+s02-Q52f,"So vote yes, and please give the town a skate park too.",,,N,The last request has nothing under it.
+s02-Q52f,Only a silly person would vote no.,,,M,An insult stands where the reason should be.
+s02-Q52g,I marked the whole page because all of it is mine.,,,S,No break in the voice is picked out.
+s02-Q52h,"I looked up *official* and it looks like *office*, so it means a room.",,,E,A look-alike part is used in place of the meaning.
+s02-Q52i,"The new one, because I fixed the spelling.",,,Q,"An edit is given as the gain, and the reader is left out."
+s02-X52a,Posting helped two readers find the rule. Those fools deserve silence. Keep the notice up.,,,M,One insult has replaced another.
+s02-X52a,Posting helped two readers find the rule. Some residents disagree. Therefore the council should build a pond.,,,N,The last request still has nothing to do with the notice.
+s02-X52a,"Posting helped two readers find the rule. Some residents disagree. Keep the notice up, or it is bedtime for the lot of you!",,,S,A joke breaks the voice at the end.
+s02-X52b,"Fussy, now picky. It means the same, so the attitude is the same.",,,D,"Both words sneer at the people, and that is not seen."
+s02-Q53o,That the last copy is the only one that matters.,,,I,The earlier copies are treated as if they show nothing.
+s02-Q53a,"1, because then everybody will agree with it.",,,G,A hope is given as if it were a reason.
+s02-Q53b,final,,,I,Nothing tells one dated copy from another.
+s02-Q53c,I typed the old draft and fixed the capitals.,,,Q,The new versions are left on the changes sheets.
+s02-Q53d,"2 pages, because that was the goal.",,,T,The goal is reported as if it had happened.
+s02-Q53e,Found. I trust you.,,,G,Trust stands in for looking.
+s02-Q53f,I made the letters bigger.,,,Q,The comment is not answered.
+s02-Q53g,It is better.,,,H,Nothing says what is different or why it helps.
+s02-X53a,"The council should repair it, so the latch sprang open during both sound tests. Schedule a repair before the next recording.",,,L,The repair is still made the cause of the fault.
+s02-X53a,"The latch sprang open, because the council should repair it. Therefore, schedule a repair before the next recording.",,,Q,Two commas were added and the reason is still backward.
+s02-X53b,The first file has been typed over and saved as Exit 53.,,,I,The first version is gone.
