@@ -1,6 +1,7 @@
 course,date,days_sampled,serious_a_day,wrong_keys,tokens_a_day,note
 computer-science-grade-1,2026-12-23,10,0.9,0,,"two fresh readers, five days each, drawn at random; they rated 7 faults serious and the lead counted 2 more (listening time on days 7 and 16, the same fault as day 15); all mended and read again by people who did not edit them; no key wrong, one (s04-X28) gave credit too easily and was tightened; tokens not recorded"
 computer-science-kindergarten,2026-12-23,10,0.7,0,,"two fresh readers, five days each, drawn at random; all 7 serious faults mended and read again by people who did not edit them, and the give-away answer fault looked for on every other day; tokens not recorded"
+math-grade-3,2026-12-23,10,0.5,0,,"two fresh readers, five days each; 5 serious faults, and 3 more found by a search of every other scored item; all mended and read again; tokens not recorded"
 science-grade-1,2026-11-22,10,1.2,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run
 science-grade-2,2026-11-22,10,0.8,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run
 science-grade-3,2026-11-22,10,0.8,,,10-day re-sample by two fresh readers after the L102 exit fixes (HANDOFF 2026-11-23 entry); wrong keys and tokens not recorded by that run
