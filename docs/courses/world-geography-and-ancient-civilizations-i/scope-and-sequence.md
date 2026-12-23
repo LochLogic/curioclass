@@ -108,7 +108,7 @@ Arc: six geography days (day 121's keyed map and small graph made on paper, and 
 
 ## Unit 10. Central America and the Caribbean (days 132 to 142, weeks 27 to 29)
 
-**Topics taught:** the Taino, Kalinago, Lenca and Miskito as living peoples; the region's physical and political maps; location, volcanoes, hurricanes and resources; a keyed map of a dated hurricane track and nearby settlements; ways of life tied to islands, coasts and highlands; older European accounts sourced.
+**Topics taught:** the Taíno, Kalinago, Lenca and Miskitu as living peoples; the region's physical and political maps; location, volcanoes, hurricanes and resources; a keyed map of a dated hurricane track and nearby settlements; ways of life tied to islands, coasts and highlands; older European accounts sourced.
 
 Arc: the peoples today open the unit (the frame's rule), then four geography days ending on the student-made keyed map, three days on the peoples (ways of life, sourcing outsiders' accounts, a comparison of highland and coast), a claim day, then assessment and respond.
 
@@ -144,7 +144,7 @@ All three sit on CALENDAR.md's target weeks (15, 23, 32). No grade 6 school day 
 The year is 160 days of 50 minutes. Two shorter routes keep every owned code, skill and assessment; the unit plans check them against real minutes, so neither is yet shown to fit.
 
 - **45-minute periods, same 160 days.** Each teaching day keeps its source work, its product and its exit ticket, and trims the second worked example or the whole-class share; assessment and respond days stay whole. Units 8 and 11 trim peer reading to one partner, not two.
-- **About 150 days.** These days fold into the day before or after, because each code or skill they carry is taught on another day too: 18 (continuity and change chart, into 23), 52 (Mesopotamia review, into 51), 59 (one ruler, into 58), 63 (achievements, second half, into 62), 92 (Christianity's spread, into 91), 96 (how the faiths relate, into 97), 104 (connections on the map, into 103), 139 (Lenca and Miskito compared, into 140), and the second respond day after checks 2 and 3 (117, 160). Course-level check 1's two respond days stay, as it sits before the longest stretch of new content.
+- **About 150 days.** These days fold into the day before or after, because each code or skill they carry is taught on another day too: 18 (continuity and change chart, into 23), 52 (Mesopotamia review, into 51), 59 (one ruler, into 58), 63 (achievements, second half, into 62), 92 (Christianity's spread, into 91), 96 (how the faiths relate, into 97), 104 (connections on the map, into 103), 139 (Lenca and Miskitu compared, into 140), and the second respond day after checks 2 and 3 (117, 160). Course-level check 1's two respond days stay, as it sits before the longest stretch of new content.
 
 ## For the lead
 

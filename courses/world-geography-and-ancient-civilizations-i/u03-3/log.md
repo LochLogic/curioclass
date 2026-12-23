@@ -7,4 +7,4 @@ credit: ours
 ---
 # Delivery log
 
-Made up. Monday, school sent a question about water reaching outer streets. Tuesday, office confirmed delivery.
+Made up. Monday, school sent a question about water reaching outer streets. Tuesday, the office logged the school's question in its inbox.

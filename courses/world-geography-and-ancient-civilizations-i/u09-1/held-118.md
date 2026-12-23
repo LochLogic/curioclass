@@ -1,0 +1,14 @@
+---
+piece: blank
+course: world-geography-and-ancient-civilizations-i
+unit: 9.1
+version: draft
+credit: ours
+---
+# A coast with no names
+
+Write on this map.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="395" viewBox="0 0 460 395" style="max-width:100%;height:auto" role="img"><rect width="460" height="395" fill="#d8e8f0"/><path d="M431.9 -8 393.4 58.3 362.2 91.3 325 116.6 286.1 162.2 266.8 175.5 249.9 208.6 242.8 231.1 255.5 247 251.4 271.7 257 283.1 258.3 296.2 273.6 307.7 269.2 318.3 273.5 342 269.6 345 276.7 375.4 261.3 402 -8.2 403.5 -8.2 -8.2ZM336.2 403.3 336 398.3 356.4 391.7 365 390.4 367.7 394.6 366.9 389.2 375.9 382.5 381.5 386 378.9 381.6 385.4 373.2 385.8 380.1 390.7 366.2 395.1 364.6 392.7 355.8 399.1 359 402.2 351.8 407.1 352.1 410 342.8 406.3 336.5 415.5 328.6 426.2 346.4 435.3 382.9 430.9 394.8 425.4 385.7 421.2 387.7 424.8 403.5Z" fill="#f6efdc" fill-rule="evenodd" stroke="#115f88" stroke-width="1"/><path d="M192.4 55 213.8 59.8 231.7 72.3 254.7 75.7 275.4 61.2 282 66.8 293.8 66.2 278.7 85.4 279 146.1 288.1 159.7 277 164.1 278.9 168.7 278.4 169.8 266.7 175.7 252.9 208 223.4 189.6 224.2 181.9 162.7 148.3 162.5 129.9 180.8 100.2 163.9 62.3 187.5 48.9Z" fill="none" fill-rule="evenodd" stroke="#8a8a8a" stroke-width="1"/><path d="M106.1 149.3 97.6 156 91.6 154.6 97.7 118.2 119.5 97.1 110.2 91.5 114.1 71.2 127.8 68.9 134.2 73.9 147.8 67.8 155.9 70 164.4 62.5 180.8 100.2 162.5 129.9 162.7 148.3Z" fill="none" fill-rule="evenodd" stroke="#8a8a8a" stroke-width="1"/><path d="M169.5 291.8 114.3 272.6 90.8 235.1 88.8 205 98.6 202.1 112.2 184 105.4 178.7 113.2 166 106.5 149.2 164.3 148.3 224.2 181.9 223.4 189.6 250 209 242.8 231.5 255.5 247 250.6 260.6 257.8 297.2 270 304.3 250.8 315.7 229 317.6 221.3 324.8 200.4 324.5 194.3 319.7 180.1 322.4Z" fill="none" fill-rule="evenodd" stroke="#8a8a8a" stroke-width="1"/><path d="M128.1 136.7 151.1 125.2 162.6 126.8 165.9 137.5 175.8 136.7 165.9 141.6 157.7 158.1 159.4 166.3 144.6 174.6 128.1 169.6Z" fill="#d8e8f0" fill-rule="evenodd" stroke="#115f88" stroke-width="1"/><path d="M85.4 187.7 93.6 222.3 116.6 273.4 110.1 275 85.4 224Z" fill="#d8e8f0" fill-rule="evenodd" stroke="#115f88" stroke-width="1"/><path d="M164.3 288.2 179.1 321.1 185.6 367.3 179.1 365.6 169.2 349.1Z" fill="#d8e8f0" fill-rule="evenodd" stroke="#115f88" stroke-width="1"/><g font-family="Arial" font-size="16" fill="#182f45" stroke="#fff" stroke-width="3" paint-order="stroke"></g><path d="M435 74V52" stroke="#152534" stroke-width="2"/><path d="M430 54L435 45L440 54Z" fill="#152534"/><text x="429" y="41" font-family="Arial" font-size="16" fill="#182f45">N</text><rect x="1" y="1" width="458" height="393" fill="none" stroke="#172635"/></svg>
+
+*Gray lines are borders today. A simplified sketch by Curio Class, after Natural Earth coastlines.*

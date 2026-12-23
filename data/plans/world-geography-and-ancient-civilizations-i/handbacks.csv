@@ -197,8 +197,8 @@ from_day,to_day,what,where,minutes,error,note
 65,66,s05-X65,own,5,V,Private contrast and independent retry.
 66,67,s05-X66,own,5,S,Private contrast and independent retry.
 67,68,s05-X67,own,5,G,Private contrast and independent retry.
-68,70,s05-W68,Return,0,B,Return together in five minutes. Repair one priority in parallel.
-68,70,s05-X68,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+68,70,s05-W68,Return,0,B,Checked in class. The claim stays in the folder.
+68,70,s05-X68,Return,0,B,Returned inside the assessment. The last two piles join the group on Kush and sources.
 69,70,s05-E1-1,Return,1,A,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E1-2,Return,1,A,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E1-3,Return,1,A,Return together in five minutes. Repair one priority in parallel.
@@ -226,13 +226,428 @@ from_day,to_day,what,where,minutes,error,note
 69,70,s05-E7-2,Return,0,G,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E7-3,Return,0,AI,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E7-4,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
-69,70,s05-E7-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-1,Return,0,AG,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-2,Return,0,AH,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-3,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-4,Return,0,R,Return together in five minutes. Repair one priority in parallel.
-69,70,s05-E8-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 65,66,s05-R65,own,0,V,Return during Together on 65 with the five-minute model and retry. Confirm privately before 66.
-70,71,s05-X70,opening,0,AH,File at close on 70. Deliver privately before 71 without lesson time.
-70,71,s05-X70b,opening,0,V,File at close on 70. Deliver privately before 71 without lesson time.
+70,71,s05-X70,Set-up,1,AH,File at close on 70. Deliver privately in the first minute of day 71.
+70,71,s05-X70b,Set-up,0,V,File at close on 70. Deliver privately in the first minute of day 71.
 67,68,s05-P67-3,own,0,V,File written feedback in the folder before day 68. Contrast and scope recorded separately from the exit. No additional class time.
+71,73,sC-E71-1,Return,5,A,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-2,Return,0,B,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-3,Return,0,A,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-4,Return,0,F,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-5,Return,0,C,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-6,Return,0,D,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-7,Return,0,G,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-8,Return,0,E,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-9,Return,0,H,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-10,Return,0,J,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-11,Return,0,L,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-12,Return,0,I,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-13,Return,0,J,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-14,Return,0,K,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-15,Return,0,L,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-1,Return,5,P,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-2,Return,0,Q,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-3,Return,0,Q,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-4,Return,0,M,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-5,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-6,Return,0,N,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-7,Return,0,V,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-8,Return,0,U,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-9,Return,0,U,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-10,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-11,Return,0,R,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-12,Return,0,R,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-13,Return,0,S,All papers go back together in one five-minute part. Each student repairs one letter.
+73,74,sC-X73,opening,0,A,In the folder with a note before class. No lesson time.
+73,74,sC-X73b,opening,0,J,In the folder with a note before class. No lesson time.
+74,75,sC-X74,own,8,O,Day 75's On your own gives them 8 minutes.
+74,75,sC-X74b,own,8,T,Day 75's On your own gives them 8 minutes.
+75,76,s06-X75,own,10,A,Private contrast and independent retry.
+76,77,s06-X76,own,10,B,Private contrast and independent retry.
+77,78,s06-X77,own,8,C,Private contrast and independent retry.
+78,79,s06-X78,own,10,B,Private contrast and independent retry.
+79,80,s06-X79,own,10,E,Private contrast and independent retry.
+80,81,s06-X80,own,10,F,Private contrast and independent retry.
+81,82,s06-X81,own,10,O,Private contrast and independent retry.
+82,84,s06-W82,Return,0,H,Returned inside the unit repair. Meet one priority.
+82,84,s06-X82,Return,0,B,Returned inside the unit repair. Meet one priority.
+83,84,s06-E1,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E2-1,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E2-2,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E2-3,Return,1,W,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E3-1,Return,1,C,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E3-2,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E3-3,Return,0,J,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-1,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-2,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-3,Return,0,L,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-4,Return,0,D,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-1,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-2,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-3,Return,0,X,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-4,Return,0,M,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-5,Return,0,I,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E6-1,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E6-2,Return,0,S,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-1,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-2,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-3,Return,0,,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-4,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-5,Return,0,P,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-6,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-1,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-2,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-3,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-4,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-5,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+84,85,s06-X84,Warm-up,1,,Hand back in the Warm-up. The student puts an open question that fits unit 7 on the board.
+84,85,s06-X84b,Warm-up,1,,Hand back in the Warm-up. The student puts an open question that fits unit 7 on the board.
+70,71,s05-P70-1,Set-up,0,x,Stays in the folder. Students may look at it again in the first minute of day 71.
+85,86,s07-X85,own,5,V,Private contrast and independent retry.
+86,87,s07-X86,own,5,B,Private contrast and independent retry.
+87,88,s07-X87,own,5,C,Private contrast and independent retry.
+88,89,s07-X88,own,5,D,Private contrast and independent retry.
+89,90,s07-X89,own,5,E,Private contrast and independent retry.
+90,91,s07-X90,own,5,F,Private contrast and independent retry.
+91,92,s07-X91,own,5,Z,Private contrast and independent retry.
+92,93,s07-X92,own,5,Q,Private contrast and independent retry.
+93,94,s07-X93,own,5,V,Private contrast and independent retry.
+94,95,s07-X94,own,5,I,Private contrast and independent retry.
+95,96,s07-X95,own,5,J,Comments only. No score.
+96,97,s07-X96,own,5,K,Private contrast and independent retry.
+85,86,s07-R85,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+85,86,s07-P85-1,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+85,86,s07-P85-2,Warm-up,0,A,"Written feedback, returned with the exit. No class time of its own."
+86,87,s07-P86-1,Warm-up,0,B,"Written feedback, returned with the exit. No class time of its own."
+86,87,s07-P86-2,Warm-up,0,M,"Written feedback, returned with the exit. No class time of its own."
+87,88,s07-P87-1,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-1,Warm-up,0,AF,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-2,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-1,Warm-up,0,E,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-2,Warm-up,0,AG,"Written feedback, returned with the exit. No class time of its own."
+90,91,s07-P90-1,own,0,F,"Written feedback, returned with the exit. No class time of its own."
+91,92,s07-P91-1,own,0,P,"Written feedback, returned with the exit. No class time of its own."
+91,92,s07-P91-2,own,0,AC,"Written feedback, returned with the exit. No class time of its own."
+92,93,s07-P92-1,own,0,AE,"Written feedback, returned with the exit. No class time of its own."
+92,93,s07-P92-2,own,0,AG,"Written feedback, returned with the exit. No class time of its own."
+93,94,s07-P93-1,own,0,R,"Written feedback, returned with the exit. No class time of its own."
+94,95,s07-P94-1,own,0,Y,"Written feedback, returned with the exit. No class time of its own."
+95,96,s07-P95-1,own,0,AD,"Written feedback, returned with the exit. No class time of its own."
+96,97,s07-P96-1,own,0,AG,"Written feedback, returned with the exit. No class time of its own."
+96,97,s07-P96-2,own,0,K,"Written feedback, returned with the exit. No class time of its own."
+98,99,s07-E1,Return,1,V,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E2-1,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E2-2,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E2-3,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E2-4,Return,1,M,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E3-1,Return,0,U,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E3-2,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E3-3,Return,0,L,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E4-1,Return,0,AF,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E4-2,Return,0,D,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E4-3,Return,0,D,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E5-1,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E5-2,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E5-3,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E5-4,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E5-5,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E6-1,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E6-2,Return,0,AA,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E6-3,Return,0,AE,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E6-4,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E7-1,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E7-2,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E7-3,Return,0,AC,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E7-4,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E8-1,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E8-2,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E9-1,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E9-2,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E10-1,Return,0,R,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E10-2,Return,0,X,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E10-3,Return,0,Y,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E10-4,Return,0,AD,Return together in five minutes. Repair one priority in parallel.
+98,99,s07-E10-5,Return,0,AB,Return together in five minutes. Repair one priority in parallel.
+97,99,s07-W97,Return,0,K,Returned inside the unit repair. Meet one priority.
+97,99,s07-X97,Return,0,K,Returned inside the unit repair. Meet one priority.
+99,100,s07-X99,opening,0,,Read after class. Keep the open question for unit 8.
+99,100,s07-X99b,opening,0,,Read after class. Keep the open question for unit 8.
+92,93,s07-X92b,own,0,H,Returned with X92 on the same slip.
+95,96,s07-X95b,own,0,AD,Comments only. No score. Returned with X95 on the same slip.
+100,101,s08-X100,own,10,A,Private contrast and independent retry.
+101,102,s08-X101,own,10,B,Private contrast and independent retry.
+102,103,s08-X102,own,10,D,Private contrast and independent retry.
+103,104,s08-X103,own,10,D,Private contrast and independent retry.
+104,105,s08-X104,warm-up,5,S,Private contrast and independent retry.
+105,106,s08-X105,own,10,G,Private contrast and independent retry.
+106,107,s08-X106,own,10,F,Private contrast and independent retry.
+106,107,s08-X106b,own,0,H,Private contrast and independent retry.
+107,108,s08-X107,own,10,I,Private contrast and independent retry.
+107,108,s08-X107b,own,0,O,Private contrast and independent retry.
+108,109,s08-X108,warm-up,5,M,Private contrast and independent retry.
+109,110,s08-X109,own,10,J,Private contrast and independent retry.
+110,111,s08-X110,own,10,J,Private contrast and independent retry.
+109,110,"Research record and report, first tries",warm-up,5,,Return both with the Feedback slip. Each student marks one place to start.
+111,113,s08-X111,Return,0,N,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-1,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-2,Return,1,K,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-3,Return,1,Q,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-4,Return,1,L,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-5,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-6,Return,0,L,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-7,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E1-8,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E2-1,Return,0,D,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E2-2,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E3-1,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E3-2,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E3-3,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E3-4,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E3-5,Return,0,J,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E4,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E5-1,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E5-2,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E6-1,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E6-2,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E7-1,Return,0,I,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E7-2,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E8-1,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+112,113,s08-E8-2,Return,0,M,Return together in five minutes. Repair one priority in parallel.
+113,114,s08-X113,Set-up,1,O,File at close on 113. Deliver privately in the first minute of day 114.
+118,119,s09-X118,own,5,X,Private contrast and independent retry.
+119,120,s09-X119,Warm-up,5,Z,Private contrast and independent retry.
+120,121,s09-X120,Warm-up,5,N,Private contrast and independent retry.
+121,122,s09-X121,Warm-up,5,D,Private contrast and independent retry.
+122,123,s09-X122,own,5,E,Private contrast and independent retry.
+123,124,s09-X123,own,5,AB,Private contrast and independent retry.
+124,125,s09-X124,own,5,,Private contrast and independent retry.
+125,126,s09-X125,own,5,Q,Private contrast and independent retry.
+126,127,s09-X126,own,5,I,Private contrast and independent retry.
+127,128,s09-X127,own,5,AD,Private contrast and independent retry.
+128,129,s09-X128,own,5,K,Private contrast and independent retry.
+118,119,s09-P118-1,own,0,A,"Written feedback, returned with the exit. No class time of its own."
+118,119,s09-P118-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
+119,120,s09-P119-1,own,0,B,"Written feedback, returned with the exit. No class time of its own."
+119,120,s09-P119-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
+120,121,s09-P120-1,own,0,C,"Written feedback, returned with the exit. No class time of its own."
+120,121,s09-P120-2,own,0,D,"Written feedback, returned with the exit. No class time of its own."
+121,122,s09-P121-1,own,0,D,"Written feedback, returned with the exit. No class time of its own."
+121,122,s09-P121-2,own,0,W,"Written feedback, returned with the exit. No class time of its own."
+122,123,s09-P1,own,5,D,Written comments first. Students revise alone for five minutes. Score after class.
+122,123,s09-P2,own,0,D,Written comments first. Students revise alone for five minutes. Score after class.
+122,123,s09-P3,own,0,D,Written comments first. Students revise alone for five minutes. Score after class.
+122,123,s09-P4,own,0,D,Written comments first. Students revise alone for five minutes. Score after class.
+122,123,s09-P5,own,0,W,Written comments first. Students revise alone for five minutes. Score after class.
+122,123,s09-P122-1,own,0,E,"Written feedback, returned with the exit. No class time of its own."
+122,123,s09-P122-2,own,0,E,"Written feedback, returned with the exit. No class time of its own."
+123,124,s09-X123b,own,0,O,Returned with X123 on the same slip.
+123,124,s09-P123-1,own,0,O,"Written feedback, returned with the exit. No class time of its own."
+123,124,s09-P123-2,own,0,F,"Written feedback, returned with the exit. No class time of its own."
+123,124,s09-P123-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+124,125,s09-X124b,own,0,G,Returned with X124 on the same slip.
+124,125,s09-P124-1,own,0,S,"Written feedback, returned with the exit. No class time of its own."
+124,125,s09-P124-2,own,0,G,"Written feedback, returned with the exit. No class time of its own."
+125,126,s09-X125b,own,0,H,Returned with X125 on the same slip.
+125,126,s09-P125-1,own,0,H,"Written feedback, returned with the exit. No class time of its own."
+125,126,s09-P125-2,own,0,V,"Written feedback, returned with the exit. No class time of its own."
+126,127,s09-X126b,own,0,T,Returned with X126 on the same slip.
+126,127,s09-P126-1,own,0,T,"Written feedback, returned with the exit. No class time of its own."
+126,127,s09-P126-2,own,0,T,"Written feedback, returned with the exit. No class time of its own."
+126,127,s09-P126-3,own,0,J,"Written feedback, returned with the exit. No class time of its own."
+127,128,s09-X127b,own,0,J,Returned with X127 on the same slip.
+127,128,s09-P127-1,own,0,T,"Written feedback, returned with the exit. No class time of its own."
+127,128,s09-P127-2,own,0,AA,"Written feedback, returned with the exit. No class time of its own."
+128,129,s09-X128b,own,0,T,Returned with X128 on the same slip.
+128,129,s09-P128-1,own,0,K,"Written feedback, returned with the exit. No class time of its own."
+128,129,s09-P128-2,own,0,AC,"Written feedback, returned with the exit. No class time of its own."
+128,129,s09-P128-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+129,131,s09-P129-1,Return,0,,"Written feedback, returned with the exit. No class time of its own."
+130,131,s09-E1-1,Return,1,X,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E1-2,Return,1,X,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E1-3,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E2-1,Return,1,Y,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E2-2,Return,1,Z,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E2-3,Return,0,X,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E3-1,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E3-2,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E3-3,Return,0,N,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E4-1,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E4-2,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E4-3,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E4-4,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E4-5,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E4-6,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-1,Return,0,X,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-2,Return,0,T,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-3,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-4,Return,0,U,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-6,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E5-7,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-1,Return,0,I,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-2,Return,0,I,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-3,Return,0,R,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-4,Return,0,T,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-5,Return,0,AA,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-6,Return,0,T,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-7,Return,0,AD,Return together in five minutes. Repair one priority in parallel.
+130,131,s09-E6-8,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+129,131,s09-W129,Return,0,T,Returned inside the unit repair. Meet one priority.
+129,131,s09-X129,Return,0,O,Returned inside the unit repair. Meet one priority.
+129,131,s09-X129b,Return,0,O,Returned inside the unit repair. Meet one priority.
+131,132,s09-X131,Warm-up,0,,Read after class. Keep the open question for unit 10.
+131,132,s09-X131b,Warm-up,0,,Read after class. Keep the open question for unit 10.
+132,133,s10-P132-1,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+132,133,s10-P132-2,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+132,133,s10-X132,own,5,E,Private contrast and independent retry.
+133,134,s10-P133-1,own,0,B,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+133,134,s10-P133-2,own,0,H,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+133,134,s10-P133-3,own,0,B,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+133,134,s10-X133,own,5,A,Private contrast and independent retry.
+133,134,s10-X133b,own,0,B,Returned with X133 on the same slip.
+134,135,s10-R134,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+134,135,s10-P134-1,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+134,135,s10-P134-2,own,0,I,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+134,135,s10-X134,own,5,C,Private contrast and independent retry.
+134,135,s10-X134b,own,0,I,Returned with X134 on the same slip.
+135,136,s10-P135-1,Warm-up,0,D,"One tick or one circled row, written in class. No score. Hand back the draft with the exit."
+135,136,s10-X135,Warm-up,5,D,Private contrast and independent retry.
+135,136,s10-X135b,Warm-up,0,N,Returned with X135.
+136,137,s10-M136b,own,0,J,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+136,137,s10-P136-1,own,0,M,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+136,137,s10-X136,own,5,J,Private contrast and independent retry.
+136,137,s10-X136b,own,0,J,Returned with X136 on the same slip.
+137,138,s10-P137-1,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+137,138,s10-P137-2,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+137,138,s10-X137,own,5,C,Private contrast and independent retry.
+138,139,s10-R138,own,0,P,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+138,139,s10-P138-1,own,0,F,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+138,139,s10-P138-2,own,0,L,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+138,139,s10-X138,own,5,F,Private contrast and independent retry.
+138,139,s10-X138b,own,0,L,Returned with X138 on the same slip.
+139,140,s10-P139-1,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+139,140,s10-P139-2,own,0,O,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+139,140,s10-X139,own,5,K,Private contrast and independent retry.
+139,140,s10-X139b,own,0,C,Returned with X139 on the same slip.
+140,142,s10-P140-1,Return,0,C,Returned inside the unit repair. Meet one priority.
+140,142,s10-W140,Return,0,C,"Sorted, with one letter. No comments and no score."
+140,142,s10-X140,Return,0,C,Returned inside the unit repair. Meet one priority.
+141,142,s10-E1-1,Return,1,A,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E1-2,Return,1,G,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E1-3,Return,1,H,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-1,Return,1,B,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-2,Return,1,B,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-3,Return,0,N,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-4,Return,0,B,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-1,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-2,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-3,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-4,Return,0,H,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-5,Return,0,I,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E4-1,Return,0,J,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E4-2,Return,0,M,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E5-1,Return,0,K,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E5-2,Return,0,K,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E5-3,Return,0,E,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-1,Return,0,F,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-2,Return,0,F,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-3,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-4,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+142,143,s10-X142,Warm-up,1,,Read after class. Hand back at the start of unit 11.
+142,143,s10-X142b,Warm-up,0,,Read after class. Hand back at the start of unit 11.
+136,142,s10-M136,Return,0,D,The teacher keeps the map for day 141. Hand back the score on day 142.
+86,87,s07-P86-3,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+87,88,s07-P87-2,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-3,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-3,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+90,91,s07-P90-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
+91,92,s07-P91-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+92,93,s07-P92-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+93,94,s07-P93-2,own,0,x,Checked in class and returned with the exit. No class time of its own.
+93,94,s07-P93-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
+94,95,s07-P94-2,own,0,x,Checked in class and returned with the exit. No class time of its own.
+94,95,s07-P94-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
+95,96,s07-P95-2,own,0,x,Checked in class and returned with the exit. No class time of its own.
+95,96,s07-P95-3,own,0,Y,Checked in class and returned with the exit. No class time of its own.
+96,97,s07-P96-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
+96,97,s07-P96-4,own,0,x,Checked in class and returned with the exit. No class time of its own.
+97,98,s07-P97-1,Set-up,0,x,Checked in class. Stays in the folder. No class time of its own.
+97,98,s07-P97-2,Set-up,0,x,Checked in class. Stays in the folder. No class time of its own.
+99,100,s07-P99-1,opening,0,x,Checked in class. Stays in the folder. No class time of its own.
+100,101,s08-P100-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+101,102,s08-P101-1,own,0,B,Checked in class. Stays in the folder. No class time of its own.
+101,102,s08-P101-2,own,0,B,Checked in class. Stays in the folder. No class time of its own.
+102,103,s08-P102-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+102,103,s08-P102-2,own,0,B,Checked in class. Stays in the folder. No class time of its own.
+103,104,s08-P103-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+103,104,s08-P103-2,own,0,P,Checked in class. Stays in the folder. No class time of its own.
+104,105,s08-P104-1,warm-up,0,S,Checked in class. Stays in the folder. No class time of its own.
+104,105,s08-P104-2,warm-up,0,R,Checked in class. Stays in the folder. No class time of its own.
+104,105,s08-P104-3,warm-up,0,x,Checked in class. Stays in the folder. No class time of its own.
+105,106,s08-P105-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+106,107,s08-P106-1,own,0,I,Checked in class. Stays in the folder. No class time of its own.
+106,107,s08-P106-2,own,0,I,Checked in class. Stays in the folder. No class time of its own.
+106,107,s08-P106-3,own,0,F,Checked in class. Stays in the folder. No class time of its own.
+107,108,s08-P107-1,own,0,F,Checked in class. Stays in the folder. No class time of its own.
+107,108,s08-P107-2,own,0,I,Checked in class. Stays in the folder. No class time of its own.
+108,109,s08-P108-1,own,0,I,Checked in class. Stays in the folder. No class time of its own.
+108,109,s08-P108-2,own,0,G,Checked in class. Stays in the folder. No class time of its own.
+108,109,s08-P108-3,own,0,M,Checked in class. Stays in the folder. No class time of its own.
+109,110,s08-P109-1,own,0,O,Checked in class. Stays in the folder. No class time of its own.
+109,110,s08-P109-2,own,0,O,Checked in class. Stays in the folder. No class time of its own.
+110,111,s08-P110-1,own,0,O,Checked in class. Stays in the folder. No class time of its own.
+110,111,s08-P110-2,own,0,J,Checked in class. Stays in the folder. No class time of its own.
+111,113,s08-P111-1,Return,0,M,In the folder. The finding goes back with the report. No class time of its own.
+111,113,s08-P111-2,Return,0,M,In the folder. The finding goes back with the report. No class time of its own.
+113,114,s08-P113-1,own,0,S,Checked in class. Stays in the folder. No class time of its own.
+118,119,s09-P118-3,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+119,120,s09-P119-3,own,0,Z,Checked in class. Stays in the folder. No class time of its own.
+120,121,s09-P120-3,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+121,122,s09-P121-3,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+114,116,sC-E114-1,Return,5,W,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-2,Return,0,X,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-3,Return,0,Y,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-4,Return,0,Y,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-5,Return,0,W,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-6,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-7,Return,0,Z,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-8,Return,0,Z,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-9,Return,0,AA,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-10,Return,0,AB,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-11,Return,0,AC,All papers go back together in one five-minute part. Each student repairs one letter.
+114,116,sC-E114-12,Return,0,AD,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-1,Return,5,AE,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-2,Return,0,AF,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-3,Return,0,AG,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-4,Return,0,S,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-5,Return,0,AH,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-6,Return,0,AI,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-7,Return,0,AJ,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-8,Return,0,AK,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-9,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-10,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
+115,117,sC-E115-11,Return,0,R,All papers go back together in one five-minute part. Each student repairs one letter.
+116,117,sC-X116,opening,0,X,In the folder with a note before class. No lesson time.
+116,117,sC-X116b,opening,0,Z,In the folder with a note before class. No lesson time.
+117,118,sC-X117,opening,0,AI,In the folder with a note before class. No lesson time.
+117,118,sC-X117b,opening,0,T,In the folder with a note before class. No lesson time.
+122,123,s09-P122-3,own,0,E,Checked in class. Stays in the folder. No class time of its own.
+123,124,s09-P123-4,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+124,125,s09-P124-3,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+125,126,s09-P125-3,own,0,U,Checked in class. Stays in the folder. No class time of its own.
+126,127,s09-P126-4,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+127,128,s09-P127-3,own,0,V,Checked in class. Stays in the folder. No class time of its own.
+128,129,s09-P128-4,own,0,,Checked in class. Stays in the folder. No class time of its own.
+129,131,s09-P129-2,own,0,,Checked in class. Stays in the folder. No class time of its own.
+131,132,s09-P131-1,own,0,,Checked in class. Stays in the folder. No class time of its own.
+132,133,s10-P132-3,own,0,C,Checked in class. Stays in the folder. No class time of its own.
+133,134,s10-P133-4,own,0,N,Checked in class. Stays in the folder. No class time of its own.
+135,136,s10-P135-2,Warm-up,0,N,Checked in class. Stays in the folder. No class time of its own.
+136,137,s10-P136-2,own,0,M,Checked in class. Stays in the folder. No class time of its own.
+137,138,s10-P137-3,own,0,F,Checked in class. Stays in the folder. No class time of its own.
+139,140,s10-P139-3,own,0,P,Checked in class. Stays in the folder. No class time of its own.
+140,142,s10-P140-2,Return,0,C,Checked in class. Stays in the folder. Returned inside the unit repair.
