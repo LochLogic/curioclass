@@ -16,7 +16,7 @@ Separate from student pages before class. Diagnostic; no points or threshold.
 
 - **R1a** asks: Connect Europe, West Africa, and the Caribbean on the route sheet. Label English goods, forced transportation, and sugar on their routes.
   - Answer: Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe.
-  - Wrong: People moved voluntarily. (error B, Diagnostic only, review on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe)
+  - Wrong: All arrows reversed. (error x, Diagnostic only, review on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe)
 - **R1b** asks: Explain why transporting enslaved people differs from shipping goods.
   - Answer: People have rights and were forced; goods are objects.
   - Wrong: People moved voluntarily. (error B, Diagnostic only, review on 16. People have rights and were forced; goods are objects)

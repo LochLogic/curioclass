@@ -8,7 +8,7 @@ credit: Curio Class original diagram and task, CC BY 4.0.
 ---
 # Route and harbor instruction, day 16
 Name: __________________
-Review the routes from grade 3. Teach the harbor as new. The earlier readiness sheet was a diagnostic.
+Review the route idea from grade 3. Europe is a new stop on this picture. Teach the harbor as new. The earlier readiness sheet was a diagnostic.
 
 ## One completed route
 Europe → West Africa: manufactured goods.
