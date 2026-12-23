@@ -107,11 +107,11 @@ from_day,to_day,what,where,minutes,error,note
 80,81,s06-X80,Warm-up,4,A,
 81,82,s06-X81,Warm-up,4,A,
 82,83,s06-X82,Warm-up,4,A,
-83,84,s06-X83,Warm-up,2,,
-84,85,s06-X84,Warm-up,2,,
-85,86,s06-X85,Warm-up,2,,
-86,87,s06-X86,Warm-up,2,,
-87,88,s06-X87,Warm-up,2,,
+83,84,s06-X83,Warm-up,4,D,
+84,85,s06-X84,Warm-up,0,,Returned inside the five minutes for P1. No class repair.
+85,86,s06-X85,Warm-up,4,E,
+86,87,s06-X86,Warm-up,0,,Returned inside the five minutes for P2. No class repair.
+87,88,s06-X87,Warm-up,4,E,
 88,89,s06-X88,Warm-up,2,,
 89,90,s06-X89,Warm-up,2,,
 90,91,s06-X90,Warm-up,2,,
@@ -129,3 +129,10 @@ from_day,to_day,what,where,minutes,error,note
 77,78,s06-X77,Warm-up,0,I,Inside the shared four-minute repair.
 78,79,s06-X78,Warm-up,0,I,Inside the shared four-minute repair.
 79,80,s06-X79,Warm-up,0,C,Inside the shared four-minute repair.
+85,86,s06-X85,Warm-up,0,D,Inside the shared four-minute repair.
+87,88,s06-X87,Warm-up,0,D,Inside the shared four-minute repair.
+84,85,s06-X84,On your own,8,F,Small group.
+84,85,s06-X84,On your own,0,B,Inside the same small group.
+86,87,s06-X86,On your own,8,B,Small group.
+86,87,s06-X86,On your own,0,D,Inside the same small group.
+86,87,s06-X86,On your own,0,E,Inside the same small group.
