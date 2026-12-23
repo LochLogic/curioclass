@@ -1,43 +1,42 @@
 STATUS: PASS
 Line: delta ss:library-and-research-skills-grade-2
-RIPPLE: none
+RIPPLE: yes (docs/courses/library-and-research-skills-grade-2/s03.md field 4: its retrieval table, headed "The row and task (days.csv)", lists days 16 and 17 only, and days.csv now names a grade 1 retrieval on day 18 too)
 
-Second look, at the text now on disk. Two cells differ from the passed read: day 18 `retrieves` (g1-find-in-a-book) and day 24 `assess` (observe). Both are right. My first look failed the node because a day 15 `retrieves` value contradicted the scope's and frame's rule that a unit's first day holds only the hook, the question and the show-me move. That cell is empty again, as it was when the node passed, so the contradiction inside the scope is gone.
+Second read, of the text on disk after a repair. The first read failed the node because day 15's `retrieves` cell named g1-author-and-title while the scope page and the frame say a unit's first day holds only the hook, the question and the show-me. That cell is empty again, so the contradiction is gone. Two cells now differ from the version that passed: day 18 `retrieves` (g1-find-in-a-book) and day 24 `assess` (observe). Both are right.
 
-**Is the empty day 15 cell honest?** Yes at this layer, with a gap to note. An empty cell makes no claim, it agrees with the scope (lines 21 to 22) and the frame (lines 36 to 37 and 144), and the plan's list places g1-author-and-title on day 9. But the reason given, that the page names day 4 of this year, does not settle it alone. Day 18's page names this year's day 8 in the same way and its cell is filled. Day 15's page does have a short recall by every child, and the ledger files it as a review of g1-author-and-title. The mismatch is between the scope's rule and the lower layers, so it is listed there and does not fail the node.
+Is the empty day 15 cell honest? Yes, at this layer. The scope plans no retrieval on day 15: its goal, its note, the scope page and the frame name none, and a blank cell is allowed (docs/pipeline/kit/data.txt line 5). It leaves unsaid something the lower layers do, though. The page's warm-up has every child touch the title and the writer, and ledger.csv line 233 records that as a review of grade 1 day 16. So "from day 4, not grade 1" is only half the picture: day 4 itself reviews the grade 1 source line (u01-1/d004.md line 105). That is a mismatch in the layers below, listed there, and does not fail this node.
 
-Paths: `days.csv` is data/plans/library-and-research-skills-grade-2/days.csv; the scope, frame, s and u files are in docs/courses/library-and-research-skills-grade-2/; day pages are in courses/library-and-research-skills-grade-2/.
+## Findings
+
+SCOPE = docs/courses/library-and-research-skills-grade-2/scope-and-sequence.md. DAYS = data/plans/library-and-research-skills-grade-2/days.csv.
 
 | Where | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| scope-and-sequence.md lines 17 and 134 to 136 | SOFT | The retrieval lists give g1-find-in-a-book on days 8 and 17, and unit 3's retrieval on days 16 and 17. Day 18 now records it too. Nothing says the lists are the only days, so this is a gap, not a false claim. | Line 17: "(day 8, and again on days 17 and 18 as a same-year retrieval)". Line 136, after "the first practice round": "; day 18 matches a search word to a heading". |
-| days.csv line 19 (day 18), `note` | SOFT | The notes on days 16, 17, 22, 23 and 24 name the retrieval and its minutes. Day 18's does not, so the new cell has no matching words in its own row. | Add "Retrieval (2 minutes): turn the question into a search word and match it to a heading (grade 1, used on days 8 and 17)." |
-| scope-and-sequence.md lines 35 to 36 | SOFT | "End-of-unit assessments are sheet items read aloud, scanned pointing items and, in unit 4, a station of three" leaves out day 24's watched share, which now carries `observe`. Lines 173 to 176 state it correctly. | "..., and, in unit 4, a watched poster share (day 24) and a station of three (day 25)". |
+| SCOPE line 17 | SOFT | The list of where g1-find-in-a-book returns gives days 8 and 17 and now misses day 18. It does not say "only", so it is incomplete, not false. | "g1-find-in-a-book (day 8, and again on days 17 and 18 as a same-year retrieval)" |
+| DAYS line 19 (day 18, `note`) | SOFT | Every other day with a filled `retrieves` cell describes the recall in its note. This one does not. | Add: "Retrieval (2 minutes): each child jots a search word for the question and matches it to a heading (grade 1, used again on day 17)." |
 
-Counts: 0 FIRM, 3 SOFT.
+## Counts
+
+FIRM 0. SOFT 2.
 
 ## For the lower layers
 
-- Day 15 has a recall that the scope and frame say a first day does not have: d015.md line 37 ("Every child touches the title, and then the writer"), u03-1.md line 246 ("Day 15 retrieve a source line from a turtle cover"), and ledger.csv line 233, which files it as a review of g1-author-and-title. The records should agree. Either the scope and frame allow this one quick touch and the cell is filled, or the touch is treated as part of the hook and the ledger row and u03-1.md line 246 are reworded.
-- u03-1.md line 16 names credits on day 16 and headings on day 17, not day 18's heading search.
-- The grade 2 ledger.csv has review rows for g1-find-in-a-book on days 8 and 17 (lines 146 and 232), none on day 18.
+- docs/courses/library-and-research-skills-grade-2/s03.md lines 33 to 38: the retrieval table has no row for day 18. Add it, with the prompt and what to do on a miss.
+- Day 15 warm-up (courses/library-and-research-skills-grade-2/u03-1/d015.md line 37; u03-1.md, Day 15) holds a short recall, while SCOPE lines 21 to 22 and frame.md lines 36 to 37 say a first day holds only the hook, question and show-me. The ledger (line 233) calls it a grade 1 review; the page calls it day 4's. A lower-layer read should settle which it is, or the lead may choose to loosen the frame's sentence.
+- Unit 4's day 24 page, when written, should carry end items 1 to 3 as a record marked by watching, as s04.md line 46 sets out. Not a fault now.
 
 ## Late leans
 
-None. The retrieved skill comes from the year before. Day 24's three codes are not checked before they are taught: the poster and credits are drafted on day 23, the say-back and look-back are rehearsed on day 23 (s04.md line 50), and the star and wish frame comes back at the start of day 24.
+- Days 17 and 18 bring back the same skill a week apart. That is close, but a fair step: day 17 practices with the card, day 18 uses the search inside the inquiry with the card withdrawn. SCOPE line 233 already relies on "day 18's own find step".
 
 ## Checked
 
-1. **Taught in grade 1.** Yes, both.
-   - g1-find-in-a-book: data/progressions/library.csv line 11, handed to g2-catalog-lookup, g2-fact-sort and g2-two-books-differ. Grade 1 days.csv line 8 (day 7, show-me) and line 9 (day 8, practice), then assessed on day 11 and on the year-end check, day 28. Page courses/library-and-research-skills-grade-1/u02-1/d007.md lines 37 and 39 teaches the contents, heading and page number.
-   - g1-author-and-title: library.csv line 12, handed to g2-who-made-it and g2-credit-line, both unit 2 or 3 rows here. Grade 1 days.csv line 17 (day 16, show-me) and line 18 (day 17, practice), then assessed on days 19 and 28. Page u03-1/d016.md lines 35 to 43 teaches title and author and has every child touch each.
-2. **Brought back here.**
-   - Day 15 (cell now empty), u03-1/d015.md line 37: every child touches the title and then the writer, with the cover in view, and a miss is traced and retried. A real but light recall.
-   - Day 18, u03-1/d018.md lines 39 to 43: each child writes a search word and holds it up, both headings are read, and a word that will not lead to an answer is sent back to the question. At line 47 pairs point to the heading that answers. A true use of the skill on new pages, not a mention.
-3. **Day 24 `observe`.** s04.md lines 38 to 40 and u04-1.md lines 38, 42 and 46 put end items 1 to 3 on day 24: the pair's poster marked as a product, the say-back heard once with a paper record, and the spoken look-back. The scope says the same at lines 173 to 176. `observe` is allowed: data/plans/README.md line 162 (K to 2 only, and this is grade 2), scripts/sequence.py line 38, and docs/pipeline/kit/data.txt line 43 ("`observe` for a record scored later, `mid` or `end` for a check day"). Day 24 is an Application day, so `end` would be wrong; day 25 keeps `end`. All three day 24 codes are named in s04.md's day 24 item rows, which scripts/unitplan.py asks of an `observe` day. Computer science grade 1 also uses the value. Unit 4's day pages are not written, as expected.
-4. **Agreement.** Neighbouring days hold: day 16 brings back g2-credit-line, day 17 g1-find-in-a-book, day 23 g1-class-book with two grade 2 rows. scripts/spacing.py reads `retrieves` for returns, and one more return only adds to it (read, not run). School days, goals, kinds and codes did not change. No contradiction is left inside the scope or with the frame. The refreshed packet diff shows only the two cells, and the values on disk match it.
+1. **Taught in grade 1: yes** (both skills checked, though only g1-find-in-a-book is in the changed cells now). g1-find-in-a-book: grade 1 days.csv lines 8, 9 and 11 (days 7, 8, 10), assessed day 11; page courses/library-and-research-skills-grade-1/u02-1/d007.md lines 37 to 39; progression data/progressions/library.csv line 11. g1-author-and-title: days.csv lines 17 to 19 (days 16 to 18), assessed day 19; page u03-1/d016.md line 37; progression line 12. The progression leads the first to g2-fact-sort and g2-two-books-differ, and the second to g2-who-made-it and g2-credit-line, so both fit unit 3.
+2. **True recall on day 18: yes.** courses/library-and-research-skills-grade-2/u03-1/d018.md lines 39 to 43, each child jots a search word and holds it up, then line 47, pairs point to the heading that answers; u03-1.md, Day 18 Teach, agrees. The packs print two headings per page to search.
+3. **Day 24 `observe`: right.** s04.md lines 38 to 40 put end items 1 to 3 on day 24: the pair's poster (a product), the say-back and the look-back (spoken). u04-1.md items 1, 2 and 3 agree. Day 24's own note and SCOPE lines 173 to 176 say it is marked on the checklist during the share. `observe` is allowed for K to 2 (data/plans/README.md line 162; scripts/sequence.py line 38) and is the kit's value for a record scored later (docs/pipeline/kit/data.txt line 43). The kindergarten library course uses it the same way on an Application day (day 4). Day 25 keeps `end`, so the unit still has its check day. Nothing is assessed before taught: day 24 judges the poster shown on day 21 and drafted on day 23, and the say-back and look-back use moves practiced in earlier units' shares and self-checks.
+4. **Rules and neighbors.** scripts/plan.py does not itself define the `assess` values; scripts/sequence.py, the gate it runs, does. That gate, rerun after the repair, reports 0 failures on this course. The brief for scopes (docs/pipeline/briefs/sequence-write.md line 110) bars a readiness check on a first day, not a recall. Day 16 (g2-credit-line) and day 17 (g1-find-in-a-book) do not conflict with the day 18 cell.
 
-No script was run as a gate, no git was run, and nothing under docs/reviews/ was opened.
+No parent diff was in the packet. No other reader's report was opened.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"ss:library-and-research-skills-grade-2": {"data/plans/library-and-research-skills-grade-2/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on": "a66ab463ff43c632", "docs/courses/library-and-research-skills-grade-2/scope-and-sequence.md": "0e33f7c656433e74"}} -->
