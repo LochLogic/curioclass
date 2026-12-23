@@ -2995,3 +2995,6 @@ lanes", "The lanes") and ENGINES.md.
 - **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
   spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
   the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.
+- **Course check days need their own key read** (the lead, 2026-12-22): a unit's key pass does not cover check questions
+  given on days that belong to no unit. About 1,250 of 1,720 had no read. They are read with `keyread.py pack <course> C`,
+  `keyread.py count` now shows them, and a course is not called done while any is unread. Found by the side stream.
