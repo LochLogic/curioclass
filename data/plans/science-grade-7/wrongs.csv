@@ -1204,7 +1204,6 @@ s06-X156,"Count the moths each night, so that fewer come.",,,L,Counting does not
 s06-X156,"Keep it, because science shows that moths matter more than steps.",,,K,Lets science choose what matters most.
 s06-X143,(a) No. (b) Coal is everywhere if you dig deep enough.,,,F,Coal is taken to be under every place.
 s06-X143,"(a) Yes, because new coal keeps forming.",,,G,New coal is taken to keep up with the digging.
-s06-X143,(b) Coal is everywhere if you dig deep enough.,,,F,Coal is taken to be under every place.
 s06-X144,"(b) The town did not take more water, because the number of people is the same.",,,J,The use per person is left out.
 s06-X144,(a) The town measured the river too little.,,,L,Measuring is taken to change the river.
 s06-M1,"(e) More evaporation means more rain everywhere, so the wells fill up.",,,D,Vapor is taken to fall again where it left.
@@ -1216,8 +1215,6 @@ c2-E159c,"The sunlight goes into the leaf and becomes sugar, and then the root h
 c2-E159d,"First step: the terns got cold, living, record E. Second step: the terns died, living, record G.",,,K,Leaves out the ice and the mink.
 c2-E159e,"2 °C is too small to matter, so something else must have happened.",,,J,
 c2-E159f,"The claim is right, because the cold winter and the fewer nests happened in the same year.",,,K,Two things at the same time are not proof.
-c2-E159g,"Site 2, because it has sea life and it is easy to reach.",,,L,Leaves out the heat and the time.
-c2-E159g,"All three, because oil is under every place if you dig.",,,L,
 c2-E159h,"(a) 240 fields, then 320 fields. (b) More people came, so more fields are needed.",,,M,Keeps the use at 4 kilograms for each person.
 c2-P160-1,"The jar gets 2 g heavier, because rust is heavier.",,,,Counts the oxygen atoms twice. No check 2 letter.
 c2-P160-2,I wrote it more neatly.,,,,No check 2 letter.
@@ -1230,3 +1227,5 @@ c2-P160-7,Food comes from the store.,,,,Uses no evidence from class. No check 2 
 c2-P160-8,Are bees nice?,,,,Asks for a feeling. No check 2 letter.
 c2-X160,"(b) There is less light, so there are fewer turtles.",,,J,Jumps over the seagrass. No link is given for the change.
 c2-X160,"(a) The fisher is right, because fishers know the bay.",,,K,Takes the cause with no test.
+c2-E159g,"Site 2, because it has sea life and it is the oldest.",,,L,Leaves out the heat and pressure.
+c2-E159g,"Site 1, because it is the deepest and it was hot.",,,L,Leaves out the remains of living things.
