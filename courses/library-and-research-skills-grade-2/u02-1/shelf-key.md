@@ -30,7 +30,7 @@ Keep this sheet with you. Children never see it.
 | Shell Ridges | Inside, page 3 | A chip at the top | Top is chipped. |
 | Stone Layers | Side, page 2 | The middle of three bands is widest | Middle is thickest. |
 | Pebble Shapes | Outlines, page 3 | One large oval among small circles | Big one is oval. |
-| Fern Marks | Tip, page 2 | The tip hooks left | Curves left. |
+| Fern Marks | Tip, page 2 | The tip hooks left and curls in. Accept left, down or curls in. | Curves left. |
 | Sand Lines | Lines, page 3 | Waves that repeat | They look wavy. |
 | Rock Colors | Cut face, page 2 | A gold center. Dots stand for gold in the picture. | Gold in the middle. |
 
