@@ -701,3 +701,5 @@ social-studies-grade-3,C,key,2026-12-22,fail,yes,docs/reviews/social-studies-gra
 social-studies-grade-4,C,key,2026-12-22,fail,yes,docs/reviews/social-studies-grade-4/keyread-C-2026-12-22-1.md,social-studies-grade-4-uc-20261222-1,"not settled: C3-E134-A3, C3-X135-M"
 social-studies-grade-2,C,key,2026-12-22,pass,yes,docs/reviews/social-studies-grade-2/keyread-C-2026-12-22-2.md,social-studies-grade-2-uc-20261222-2,
 social-studies-grade-1,C,key,2026-12-22,fail,yes,docs/reviews/social-studies-grade-1/keyread-C-2026-12-22-2.md,social-studies-grade-1-uc-20261222-2,not settled: sc1-E1b; not solved: sc2-E7
+social-studies-kindergarten,C,key,2026-12-22,fail,yes,docs/reviews/social-studies-kindergarten/keyread-C-2026-12-22-1.md,social-studies-kindergarten-uc-20261222-1,"not settled: sc1-E4, sc1-E4b, sc1-E7b, sc1-X33a, sc1-X33a2, sc2-E12, sc2-E15, sc2-E16b, sc2-E17, sc2-E2, sc2-X64c, sc2-X64g"
+social-studies-grade-4,C,key,2026-12-22,pass,yes,docs/reviews/social-studies-grade-4/keyread-C-2026-12-22-2.md,social-studies-grade-4-uc-20261222-2,
