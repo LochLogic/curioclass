@@ -16,9 +16,9 @@ Use one letter per error. Carry a child's earlier answer forward without another
 
 Q1a ruling ___ action ___   Q1b unity ___ land defense ___
 
-Q1c signer ___ treaty authority ___ force west ___
+Q1c signer ___ treaty authority ___ effect of forced removal ___
 
-Q1d grievance ___ choice ___   Q1e loss ___ deaths ___ separate removals ___ survival ___
+Q1d grievance ___ choice ___   Q1e loss ___ deaths or families broken apart ___ separate removals ___ survival ___
 
 Q2a difference ___ J interest ___ R interest ___
 
