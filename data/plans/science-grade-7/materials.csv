@@ -1,11 +1,11 @@
 material,made_day,used_days,kept_in,per,note
-splash goggles,1,1 3 8 10,student storage box,student,"one fitted pair for each of 30 students, cleaned beforehand; worn by everyone for the day 1 demonstration and the day 3 fitting; each student takes them on and off without touching the face"
+splash goggles,1,1 3 8 10 47 72,student storage box,student,"one fitted pair for each of 30 students, cleaned beforehand; worn by everyone for the day 1 demonstration and the day 3 fitting; each student takes them on and off without touching the face"
 scale,1,1,teacher table,room,"reads to a tenth of a gram with a capacity of at least 300 g (borrow one from the science or math department if needed); one for the room, read aloud and shown on the screen; weigh the cup and its contents only, not the tray, so the reading is about 70 to 90 g; trial the day before; read it three times before mixing so the class sees its own drift, and wait one minute for the foam to settle before the second reading; day 5 uses paper records only"
 demonstration tray and cup,1,1,teacher table,room,"one tray, a 250 mL plastic cup, 50 mL water, a plastic spoon and two paper twists holding at most one eighth teaspoon each of baking soda and citric acid (household stand-ins); the empty twists go back on the tray; teacher only"
 observation sheet,1,1 4,group folder,group,printed from observation-sheet.md; one sheet for each group of three; read after class; the posted explanations are kept for day 4
 year safety sheet,1,1 3 8 10,science notebook,student,printed from safety-sheet.md; begun on day 1 and finished by the scenario cards on day 3
 readiness sheet,1,1 2 7 10,teacher folder,student,"printed from readiness.md; two items, 5 minutes each, alone; never graded; the sheets return on day 2"
-notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 18 19 21 23,student,student,"two columns, What we saw and What we think, from day 1"
+notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 18 19 21 23 67 68,student,student,"two columns, What we saw and What we think, from day 1"
 record card N1,1,1 5,teacher folder,class,"printed from record-card-day1.md; invented for practice, not an observation, and said aloud to be invented; stands in for the day 1 reading when the scale shows no change"
 particle cards and model mat,2,2 4 6,envelope,group,"printed from particle-cards-and-mat.md; one card set for each of ten groups, particle side only, no atom labels; ten mat sheets, each holding three mats: cut into single mats on day 2 (30, one for each student), kept whole on day 4 (the group's three mats side by side) and kept for day 6, when students add the larger boundary in pencil; the teacher cuts the cards beforehand and counts them back at clean-up"
 question board,2,2 4 5 6 7 8 9 10 11 12 14 17 20 21 23,classroom wall,class,"chart paper; the questions a mass reading could answer on day 2, then the board begun on day 4; unanswered questions stay visible"
@@ -14,9 +14,9 @@ class chart of observations,3,3 4,classroom wall,class,one chart merging each gr
 question slips,4,4,teacher table,group,a few paper slips for each group to post questions
 mass record cards,5,5 6,group folder,group,printed from records-day5.md; four records for each group of three; all closed readings invented for practice and said aloud to be invented
 vessel and collector card,6,6,group folder,group,printed from records-day6.md; the vessel and collector record and the three-model test grid; invented for practice and said aloud to be invented
-exit ticket,2,2 3 4 5 6 7 8 9 10 11 12 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,teacher folder,student,printed from the exit rows; paper path; day 1 is the group observation sheet instead
+exit ticket,2,2 3 4 5 6 7 8 9 10 11 12 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 64 66 68 69 70 71 72 73 74 75 76 77 78 79 80 81 83 84 85 86 87 88 89 90 91 92 96,teacher folder,student,printed from the exit rows; paper path; day 1 is the group observation sheet instead
 record sheet,1,1 2 3 4 5 6,teacher folder,room,"one row for each student; readiness, exit ticks and error letters go here; support notes, never grades"
-family note,1,1 24,sent home,student,English and Spanish; nothing comes back to school
+family note,1,1 24 42 69,sent home,student,English and Spanish; nothing comes back to school
 hand-washing supplies,1,1 8 10,sink,room,"soap and towels; the teacher wipes the tray, collects waste for permitted disposal and rinses the cup"
 measuring cup marked at 25 mL,8,8 10,group kit,group,"a clear plastic cup or medicine cup with a 25 mL line, one in each of ten group kits for the 25 mL of water in every day 8 and day 10 trial; the teacher day 1 cup is marked at 50 mL"
 goggle wipes,3,3 8 10 29 30 31 35 39 40,teacher table,room,"goggle wipes, or a mild soap and water tub with paper towels, one for the class; goggles are dried before storage; between class periods the teacher or the first row wipes the goggles"
@@ -81,20 +81,20 @@ User cards,33,33 34 35 36 37 38 39 40,section folder,group,users.md.
 Practice notes for the teacher,25,25 27 31 32,section folder,room,courses/science-grade-7/u02-2/key-rates.md. Teacher only.
 Individual participation,35,35 36 39 40 41,section folder,group,participation.md. Teacher keeps ten rosters of three. Allow 20 seconds per fitting on day 35 and 15 on day 39.
 First build,35,35 36 37 38 39 40 41,section folder,student,baseline.md. 
-Device backups,35,35 36 37 38 39 40,section folder,group,devices.md. Mask later rows. Use the matching simulated pair for reasoning if a live design differs.
+Device backups,35,35 36 37 38 39 40,section folder,group,"devices.md. Mask every row below Loose wrap. Day 39: the team's own single change. Day 40: the other single change, then the two Combined rows after predicting."
 Gallery tally,36,36 37,section folder,student,gallery.md. 
 Prediction sheet,37,37 38 39,section folder,student,predictions.md. 
 Trade-off tables,38,38 39,section folder,student,trade.md. 
 Rebuild record,39,39 40 41,section folder,student,rebuild.md. Scored once before day 41 after written feedback and ten minutes for revision. Physical evidence requires observation. Keep the original and revisions together.
 Build exchange,39,39 40,section folder,group,instructions.md. One exchange copy plus individual drafts.
-Partner test,40,40,section folder,student,partner.md. Formative only. Return a team copy.
+Partner test,40,40,section folder,student,"partner.md. Two features chosen, minute 6 table and comparison of the combined device. Formative only."
 Wax case,41,41,section folder,student,wax.md. Assessment only. Read verbatim.
 Test strip,41,41,section folder,student,test.md. Hold separately until predictions are recorded.
 Cooling model comparison,41,41,section folder,room,key-model.md. Keep private until the five-minute comparison. Display with pens down.
 Practical scoring sheet,41,41,section folder,student,key-practical.md. Teacher only.
-Private repair slip,41,41,section folder,student,feedback.md. Return privately after final marking.
+Private repair slip,41,41 42,section folder,student,feedback.md. Return privately after final marking.
 Unit 3 readiness,41,41,section folder,student,next.md. Collect for unit 3. Do not repeat on day 42.
-Unit 3 readiness notes,41,41,section folder,room,key-next.md. Three private copies for 30 students.
+Unit 3 readiness notes,41,41 43 58,section folder,room,key-next.md. Three private copies for 30 students.
 Glove card,25,25 26,section folder,student,glove.md. Exit only on first use. Issue with half slip. Return the same copy with feedback the next day.
 Cocoa sketch,26,26,section folder,student,cocoa.md. Exit only. Issue with half slip.
 Repeat card,30,30 31,section folder,student,repeat.md. Exit only on first use. Issue with half slip. Return the same copy with feedback the next day.
@@ -103,11 +103,34 @@ Lunch box card,34,34,section folder,student,lunch.md. Exit only. Issue with half
 Trial grid,35,35,section folder,student,grid.md. Exit only. Issue with half slip.
 Inner sleeve card,37,37,section folder,student,inner.md. Exit only. Issue with half slip.
 Trial kit,29,29 30 31 35 39 40,lab stations,group,"Ten trays, each with separate open plastic cups, stirrers, marked water measures, separate 10 mL target, 30 mL compartment, non-glass probe reading 0.1 °C and timer. Spare probe."
-Portioned salts,29,29 30 31 35 39 40,secure stock,room,"Teacher balance, calcium chloride 2 g each except day 31 (three 1 g, four 2 g, three 3 g) and approved single changes. Separate ammonium chloride 2 g each only days 29 and 30."
+Portioned salts,29,29 30 31 35 39 40,secure stock,room,"Teacher balance, calcium chloride 2 g each except day 31 (three 1 g, four 2 g, three 3 g), day 39 (five 2 g, five 3 g) and day 40 (ten 3 g). Separate ammonium chloride 2 g each only days 29 and 30."
 Trial protection,29,29 30 31 35 39 40,lab,room,"Splash goggles and protective clothing for all, compatible non-latex gloves for handlers and teacher, wipes, soap, towels, eyewash, separate waste containers."
 Empty device materials,26,26 34 35 37 38 39 40,stations,group,"Ten smooth plastic containers, holders and precut paper sleeves."
 Question board and charts,24,24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,wall,room,"Add energy poster on day 25, criteria day 26, graph wall day 29. Sticky slips and three colors."
 Design notebook,24,24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,private portfolio,student,"Keep individual work and all trials, including failures."
-Paper response boards,28,28 32 36 38,folders,student,Show one response at a time.
-Half slips,24,24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,teacher file,student,One fresh exit per student daily. Keep case cards separate until the exit.
+Paper response boards,28,28 32 36 38 43 45 49 53 57 58 60 62 70 73 74 77 80 85 92,folders,student,Show one response at a time.
+Half slips,24,24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 64 66 68 69 70 71 72 73 74 75 76 77 78 79 80 81 83 84 85 86 87 88 89 90 91 92 96,teacher file,student,One fresh exit per student daily. Keep case cards separate until the exit.
 Cooling assessment,41,41,teacher file,student,Fresh student page for items 1 to 3. Write corrections separately.
+Paper clip set,43,43 51,teacher shelf,trio,12 clips in a cup. Goes back to the classroom supply.
+Ari question board,44,44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 61 62 63 66,wall,class,Chart paper with six boxes from mouth to blood to the rest of the body. Sections 3.2 to 3.5 add to it.
+Folded strip model,45,45,teacher shelf,class,One flat 10 cm strip and one 28 cm strip folded onto a 10 cm base.
+Unit folder,42,42 43 44 45 46 47 48 49 50 51 52 53 55 56 57 58 59 60 61 62 63 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 83 84 85 86 87 88 89 90 91 92 93 94 96,section folder,student,Holds the student pages and the first model of Ari.
+Membrane demonstration set,46,47 48,teacher table,room,"two 15 cm tubes and one spare piece, all about 1 3/4 inches wide when flat, two cups of 200 mL water, two empty cups, two small closed plastic bags, tray, two droppers, glucose strips and chart, goggles and an apron, 1 percent starch and 10 percent glucose solutions; solutions and tubes made the day before day 47; teacher only; thrown away after day 48"
+invented membrane record,47,47 48,teacher folder,room,membrane-card.md; the stand-in when the demonstration cannot run
+Looped towel and flat cloth,56,56,teacher shelf,class,"One bath towel with loops and one flat cloth, such as a pillowcase. Held up dry. Nothing is spilled."
+Blank sticky notes,57,57,teacher desk,class,"About 20 blank sticky notes. Each pair posts one open question, and the teacher posts one."
+Maple tree poster,69,69 71 74 76 77 78 79 80 81 82 83 84 85 87 93 95 96,wall,class,Chart paper with the outline of a tree. Sticky notes go under three headings on day 69; the teacher adds two arrows after day 74.
+Plant food question board,71,71 72 77 80 82 83 84 85 95,wall,class,"Chart paper with four headings: going in, in the leaf, stored, left over. Covered before each exit."
+Unit 4 sticky notes,69,69 71 83,teacher desk,class,"90 notes: one for each of 30 students on day 69, three for each of ten groups on day 71, and one for each student on day 83."
+Bean cup set,71,71 72 73 86,tray under room light,three students,"Ten sets. Each set: six untreated bean seeds, two clear plastic cups, two paper towels, two loose covers of plastic wrap or paper, one tray, one millimeter ruler, one small cup for the water, 20 mL of water poured on day 72 and 20 mL kept for topping up. Beans checked and counted and cups labeled after class on day 71, with a few spare beans. One measuring cup or syringe marked at 20 mL serves the class."
+Bean washing supplies,72,72 73 86,sink,room,"Two sinks with soap and paper towels, a pack of hand wipes, a cleaning bin for ten pairs of goggles, and one small sealable bag for moldy seeds."
+Bean sample log,73,73,teacher page,class,"Two lines on the day 73 teacher page, read aloud and said to be supplied. Used only when cups fail or a student cannot handle the beans."
+Leaf cell counter set,78,78 79 80,teacher desk,three students,Ten sets. Each set: 8 counters of one color for water and 6 of another color for carbon dioxide. Squares of colored paper about 1 centimeter wide work. One set is kept for the day 80 small group.
+Unit 4 readiness notes,68,69 70,teacher folder,class,The teacher's list of day 68 gaps by item.
+Bakery records,67,67 68,teacher folder,student,bakery.md. Collected on day 67 during Share or at Clean-up. Returned on day 68.
+tubs of counters,68,68,teacher desk,student in group 1,"Three tubs, one color in each. Each student in the group counts out 6 for carbon, 12 for hydrogen and 6 for oxygen. Colored paper squares work, and so do dots drawn on paper."
+Packaging source set,90,90 94,teacher folder,two students,"Fifteen sets of five printed sides. Each set: PDF pages 1, 2, 50 and 60 of the agriculture report, two-sided, and PDF page 2 of the packaging article with its photo covered. 75 sides on 45 sheets. The report pages are printed after day 88 and counted on day 89; the article page is copied on day 90. Collected on day 90 and kept for day 94."
+Forest web chart,91,92 93 94 95 96,wall,class,"Chart paper with the seven boxes and two arrows of the day 92 student page. The teacher draws it after class on day 91, in about three minutes, and adds arrows in class on day 92. Covered for items 2 and 4, and turned around for item 3."
+Boundary practice sheet,93,93,unit folder,student,marsh.md. Two sides. Not scored. In the folder and on the floor before item 2.
+Item 3 page,94,94,teacher folder,student,item-3.md. One side. Scored after class on day 94 and returned on day 96.
+Unit 5 readiness notes,96,100 101,teacher folder,class,"Three short lists from the last ten minutes of day 96, one for each question."

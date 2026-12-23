@@ -592,6 +592,7 @@ physical-education-grades-k-to-2,11,key,2026-12-20,fail,yes,docs/reviews/physica
 physical-education-grades-k-to-2,13,key,2026-12-21,pass,yes,docs/reviews/physical-education-grades-k-to-2/answer-key-physical-education-grades-k-to-2-u13-2026-12-14.md,physical-education-grades-k-to-2-u13-20261221-1,
 english-language-arts-grade-5,C,key,2026-12-21,fail,yes,docs/reviews/english-language-arts-grade-5/answer-key-english-language-arts-grade-5-uC-2026-12-20.md,english-language-arts-grade-5-uc-20261221-1,"not settled: sC-A157D, sC-A157H; not solved: sC-A157I, sC-A157M, sC-A157S, sC-A158I, sC-A158M, sC-A158S, sC-A81I, sC-A81M, sC-A81S, sC-A82I, sC-A82M, sC-A82S"
 science-grade-7,1,key,2026-12-21,fail,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u01-2026-12-20.md,science-grade-7-u01-20261220-1,"not settled: s01-E1, s01-E2, s01-X2, s01-X3, s01-X4, s01-X5, s01-X6, s01-X8"
+science-grade-7,3,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u03-2026-12-22.md,science-grade-7-u03-20261222-1,
 math-grade-1,8,key,2026-12-22,pass,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u08-2026-12-22.md,math-grade-1-u08-20261222-1,
 math-grade-1,3,key,2026-12-22,pass,yes,docs/reviews/math-grade-1/answer-key-math-grade-1-u03-2026-12-22.md,math-grade-1-u03-20261222-1,
 math-kindergarten,4,key,2026-12-22,pass,yes,docs/reviews/math-kindergarten/answer-key-math-kindergarten-u04-2026-12-22.md,math-kindergarten-u04-20261222-1,
@@ -669,6 +670,75 @@ computer-science-kindergarten,3,key,2026-12-22,pass,yes,docs/reviews/computer-sc
 computer-science-kindergarten,4,key,2026-12-22,pass,yes,docs/reviews/computer-science-kindergarten/answer-key-computer-science-kindergarten-u04-2026-12-22.md,computer-science-kindergarten-u04-20261222-1,
 computer-science-kindergarten,5,key,2026-12-22,pass,yes,docs/reviews/computer-science-kindergarten/answer-key-computer-science-kindergarten-u05-2026-12-22.md,computer-science-kindergarten-u05-20261222-1,
 computer-science-kindergarten,1,key,2026-12-22,pass,yes,docs/reviews/computer-science-kindergarten/key-computer-science-kindergarten-u01-2026-12-22-2.md,computer-science-kindergarten-u01-20261222-2,
+science-grade-4,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-4/answer-key-science-grade-4-u01-2026-12-22-r2.md,science-grade-4-u01-20261222-1,
+science-grade-2,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-2/answer-key-science-grade-2-u02-2026-12-22-r2.md,science-grade-2-u02-20261222-1,
+science-grade-7,3,key,2026-12-22,fail,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u03-2026-12-22-2.md,science-grade-7-u03-20261222-1,not settled: s03-X56
+science-grade-7,2,key,2026-12-22,fail,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u02-2026-12-22.md,science-grade-7-u02-20261222-1,not settled: s02-E2
+science-grade-7,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u01-2026-12-22.md,science-grade-7-u01-20261222-1,
+science-grade-7,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u02-2026-12-22-2.md,science-grade-7-u02-20261222-1,
+science-grade-7,3,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u03-2026-12-22-3.md,science-grade-7-u03-20261222-1,
+science-grade-7,C,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-uC-2026-12-22.md,science-grade-7-uc-20261222-1,
+science-kindergarten,4,key,2026-12-22,fail,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u04-2026-12-22.md,science-kindergarten-u04-20261222-1,"not settled: s04-X36b, s04-X37a"
+science-kindergarten,5,key,2026-12-22,fail,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u05-2026-12-22.md,science-kindergarten-u05-20261222-1,"not settled: s05-D2d, s05-W2a, s05-W2b, s05-W2c, s05-W2d, s05-X45a, s05-X47b, s05-X50b"
+science-kindergarten,6,key,2026-12-22,fail,partial,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u06-2026-12-22.md,science-kindergarten-u06-20261222-1,not settled: s06-T2b; answer seen before reveal: s06-T2a
+science-grade-1,1,key,2026-12-22,fail,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u01-2026-12-22.md,science-grade-1-u01-20261222-1,not settled: s01-E1
+science-grade-1,2,key,2026-12-22,fail,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u02-2026-12-22.md,science-grade-1-u02-20261222-1,"not settled: s02-E20a, s02-E21a"
+science-grade-1,3,key,2026-12-22,fail,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u03-2026-12-22.md,science-grade-1-u03-20261222-1,"not settled: s03-X22a, s03-X23a, s03-X27b, s03-X27d"
+science-kindergarten,1,key,2026-12-22,fail,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u01-2026-12-22.md,science-kindergarten-u01-20261222-1,"not settled: s01-E1, s01-E2b, s01-E6, s01-X2, s01-X6"
+science-kindergarten,2,key,2026-12-22,fail,partial,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u02-2026-12-22.md,science-kindergarten-u02-20261222-1,"not settled: s02-W3b, s02-X17b; answer seen before reveal: s02-W1b, s02-X14a"
+science-kindergarten,3,key,2026-12-22,fail,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u03-2026-12-22.md,science-kindergarten-u03-20261222-1,not settled: s03-P2b
+science-grade-1,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u04-2026-12-22.md,science-grade-1-u04-20261222-1,
+science-grade-1,5,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u05-2026-12-22.md,science-grade-1-u05-20261222-1,
+science-grade-1,6,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u06-2026-12-22.md,science-grade-1-u06-20261222-1,
+science-grade-1,7,key,2026-12-22,fail,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u07-2026-12-22.md,science-grade-1-u07-20261222-1,not settled: s07-X57a
+science-grade-1,8,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u08-2026-12-22.md,science-grade-1-u08-20261222-1,
+science-grade-3,2,key,2026-12-22,incomplete,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u02-2026-12-22.md,science-grade-3-u02-20261222-1,not solved: s02-E3
+science-grade-3,3,key,2026-12-22,fail,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u03-2026-12-22.md,science-grade-3-u03-20261222-1,not settled: s03-X45b
+science-grade-3,4,key,2026-12-22,fail,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u04-2026-12-22.md,science-grade-3-u04-20261222-1,not settled: s04-E5
+science-grade-3,5,key,2026-12-22,fail,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u05-2026-12-22.md,science-grade-3-u05-20261222-1,"not settled: s05-E4, s05-E9, s05-X92b, s05-X97d"
+science-grade-3,6,key,2026-12-22,fail,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u06-2026-12-22.md,science-grade-3-u06-20261222-1,"not settled: s06-E12, s06-X112b"
+science-kindergarten,1,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u01-2026-12-22-2.md,science-kindergarten-u01-20261222-2,
+science-kindergarten,2,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u02-2026-12-22-2.md,science-kindergarten-u02-20261222-2,
+science-kindergarten,3,key,2026-12-22,fail,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u03-2026-12-22-2.md,science-kindergarten-u03-20261222-2,not settled: s03-M3a
+science-kindergarten,4,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u04-2026-12-22-2.md,science-kindergarten-u04-20261222-2,
+science-kindergarten,5,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u05-2026-12-22-2.md,science-kindergarten-u05-20261222-2,
+science-kindergarten,6,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u06-2026-12-22-2.md,science-kindergarten-u06-20261222-2,
+science-grade-1,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u01-2026-12-22-2.md,science-grade-1-u01-20261222-1,
+science-grade-1,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u02-2026-12-22-2.md,science-grade-1-u02-20261222-1,
+science-grade-1,3,key,2026-12-22,fail,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u03-2026-12-22-2.md,science-grade-1-u03-20261222-1,not settled: s03-E26h
+science-grade-1,7,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u07-2026-12-22-2.md,science-grade-1-u07-20261222-1,
+science-grade-7,4,key,2026-12-22,fail,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u04-2026-12-22.md,science-grade-7-u04-20261222-1,"not settled: s04-X79, s04-X96"
+science-kindergarten,3,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u03-2026-12-22-3.md,science-kindergarten-u03-20261222-3,
+science-grade-1,3,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u03-2026-12-22-3.md,science-grade-1-u03-20261222-2,
+science-grade-5,1,key,2026-12-22,fail,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u01-2026-12-22.md,science-grade-5-u01-20261222-1,not settled: s01-X8
+science-grade-5,2,key,2026-12-22,fail,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u02-2026-12-22.md,science-grade-5-u02-20261222-1,"not settled: s02-X30, s02-X32, s02-X36"
+science-grade-5,3,key,2026-12-22,fail,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u03-2026-12-22.md,science-grade-5-u03-20261222-1,"not settled: s03-E4a, s03-X48"
+science-grade-5,4,key,2026-12-22,fail,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u04-2026-12-22.md,science-grade-5-u04-20261222-1,"not settled: s04-Q2, s04-Q3"
+science-grade-5,5,key,2026-12-22,fail,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u05-2026-12-22.md,science-grade-5-u05-20261222-1,"not settled: s05-Q2b1, s05-Q2c1"
+science-grade-5,6,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u06-2026-12-22.md,science-grade-5-u06-20261222-1,
+science-grade-7,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u04-2026-12-22-2.md,science-grade-7-u04-20261222-1,
+science-grade-3,1,key,2026-12-22,fail,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u01-2026-12-22.md,science-grade-3-u01-20261222-1,not settled: s01-E3
+science-grade-3,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u02-2026-12-22-2.md,science-grade-3-u02-20261222-2,
+science-grade-3,3,key,2026-12-22,pass,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u03-2026-12-22-2.md,science-grade-3-u03-20261222-2,
+science-grade-3,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u04-2026-12-22-2.md,science-grade-3-u04-20261222-2,
+science-grade-3,5,key,2026-12-22,pass,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u05-2026-12-22-2.md,science-grade-3-u05-20261222-2,
+science-grade-3,6,key,2026-12-22,pass,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u06-2026-12-22-2.md,science-grade-3-u06-20261222-2,
+science-grade-5,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u01-2026-12-22-2.md,science-grade-5-u01-20261222-2,
+science-grade-5,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u02-2026-12-22-2.md,science-grade-5-u02-20261222-2,
+science-grade-5,3,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u03-2026-12-22-2.md,science-grade-5-u03-20261222-2,
+science-grade-5,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u04-2026-12-22-2.md,science-grade-5-u04-20261222-2,
+science-grade-5,5,key,2026-12-22,pass,yes,docs/reviews/science-grade-5/answer-key-science-grade-5-u05-2026-12-22-2.md,science-grade-5-u05-20261222-2,
+science-grade-6,3,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u03-2026-12-22.md,science-grade-6-u03-20261222-1,
+science-grade-6,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u04-2026-12-22.md,science-grade-6-u04-20261222-1,
+science-grade-6,5,key,2026-12-22,fail,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u05-2026-12-22.md,science-grade-6-u05-20261222-1,not settled: s05-X120
+science-grade-6,6,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u06-2026-12-22.md,science-grade-6-u06-20261222-1,
+science-grade-6,C,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-uC-2026-12-22.md,science-grade-6-uc-20261222-1,
+science-grade-6,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u01-2026-12-22.md,science-grade-6-u01-20261222-1,
+science-grade-6,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u02-2026-12-22.md,science-grade-6-u02-20261222-1,
+science-grade-3,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-3/answer-key-science-grade-3-u01-2026-12-22-2.md,science-grade-3-u01-20261222-2,
+science-grade-6,5,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u05-2026-12-22-2.md,science-grade-6-u05-20261222-2,
+science-grade-7,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u04-2026-12-22-3.md,science-grade-7-u04-20261222-1,
+science-grade-7,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-7/answer-key-science-grade-7-u04-2026-12-22-4.md,science-grade-7-u04-20261222-1,
 social-studies-kindergarten,1,key,2026-12-22,pass,yes,docs/reviews/social-studies-kindergarten/key-read-social-studies-kindergarten-u01-2026-12-22.md,social-studies-kindergarten-u01-20261222-1,
 social-studies-kindergarten,2,key,2026-12-22,fail,yes,docs/reviews/social-studies-kindergarten/key-read-social-studies-kindergarten-u02-2026-12-22.md,social-studies-kindergarten-u02-20261222-1,not settled: s02-E5
 social-studies-kindergarten,3,key,2026-12-22,pass,yes,docs/reviews/social-studies-kindergarten/key-read-social-studies-kindergarten-u03-2026-12-22.md,social-studies-kindergarten-u03-20261222-1,
@@ -919,3 +989,6 @@ physical-education-grades-k-to-2,12,key,2026-12-22,fail,yes,docs/reviews/physica
 physical-education-grades-k-to-2,12,key,2026-12-22,pass,yes,docs/reviews/physical-education-grades-k-to-2/key-read-u12b-marks-r3-2026-12-22.md,physical-education-grades-k-to-2-u12-20261222-4,
 computer-science-grade-1,5,key,2026-12-22,incomplete,partial,docs/reviews/computer-science-grade-1/answer-key-computer-science-grade-1-u05-2-2026-12-22.md,computer-science-grade-1-u05-20261222-1,"answer seen before reveal: s05-X32, s05-X32b, s05-X32c"
 computer-science-grade-1,5,key,2026-12-22,pass,yes,docs/reviews/computer-science-grade-1/answer-key-computer-science-grade-1-u05-3-2026-12-22.md,computer-science-grade-1-u05-20261222-2,
+science-grade-6,4,key,2026-12-22,pass,yes,docs/reviews/science-grade-6/answer-key-science-grade-6-u04-2026-12-22-2.md,science-grade-6-u04-20261222-1,
+science-kindergarten,2,key,2026-12-22,pass,yes,docs/reviews/science-kindergarten/answer-key-science-kindergarten-u02-2026-12-22-3.md,science-kindergarten-u02-20261222-1,
+science-grade-1,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-1/answer-key-science-grade-1-u02-2026-12-22-3.md,science-grade-1-u02-20261222-1,

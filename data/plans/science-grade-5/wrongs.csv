@@ -618,7 +618,7 @@ s05-P96,The graph proves every fresh source safe.,,,G,error G: Global freshwater
 s05-P97,Unsupported claims need no evidence.,,,x,error x: Component lacks a matching source locator; use descriptive feedback.
 s05-P99-design,Both devices changed in every way.,,,x,error x: Identical outlines and slot counts are ignored; only spacing differs.
 s05-P99-resource,The stream amount cannot change.,,,x,error x: Supplied matched records show fewer downstream water marks when the intake opens.
-s05-Q2a1,Endpoints do not match the supplied 975 and 25.,,,x,error x: Copying or construction gap; no specific misconception inferred.
+s05-Q2a1,"Endpoints do not match the supplied 965.4, 9.6 and 25.",,,x,error x: Copying or construction gap; no specific misconception inferred.
 s05-Q2b2,No land-ice category or dominant freshwater store is identified.,,,x,error x: Location or category evidence absent; give descriptive feedback.
 s06-X102,Separate facts without connection.,,,A,Separate facts need a combined conclusion.
 s06-X102,Unconnected boom and water labels.,,,B,Names alone omit interactions.

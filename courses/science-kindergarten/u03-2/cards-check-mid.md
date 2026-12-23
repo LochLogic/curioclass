@@ -3,6 +3,7 @@ piece: story
 course: science-kindergarten
 unit: 3.2
 version: retrofit draft 2026-12-15, not yet taught
+audience: teacher
 credit: ours
 ---
 # Check cards, days 29 to 31 (mid-year)

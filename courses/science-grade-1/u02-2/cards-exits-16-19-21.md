@@ -35,7 +35,7 @@ All say the arrow words and show the shape, then its effect, with hands. Scan bo
 
 **Item s02-X18a.** Invented for practice. Three sketch cards of a paper flag: two strips spread out to the table; two strips that end above the table; roots drawn on the flag. Touch the sketch whose strips will hold the flag up.
 
-**Item s02-X18b.** Invented for practice. Two frames: the flag standing with its strips ending above the table, then the same flag tipped after the fan. Say what you would change.
+**Item s02-X18b.** Invented for practice. Two frames: the flag standing with its strips ending above the table, then the same flag tipped after the fan. Say what you would change and what you would do next.
 
 All say and mime the change, then show what comes next. Scan both steps.
 
@@ -50,6 +50,8 @@ Everyone lays strips independently. Leave the arrangement in place.
 All name and point to the copied part, then demonstrate with the scrap and trace the path of air. Scan each step. Secure strips and collect by seat.
 
 ## Day 21 (unscored)
+
+<!-- keyread: choices s02-X21 -->
 
 **Item s02-X21.** Invented for practice. A bird grasps a paper berry. Beside it is a proposed paper beak whose two strips cannot meet. Touch the change that could help it pick up a paper berry. Cards: strips that close around the berry; a picture of a bird stuck on the strips; the strips colored red.
 

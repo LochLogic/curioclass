@@ -32,7 +32,7 @@ Day 53 uses simultaneous choices and 30 visits of 24 seconds including questions
   - Answer: Less warm: the roof keeps the sunlight off.
   - Wrong: Says warmer, because it is covered. (no letter, no register letter; shown with help)
 - **D2d** asks: When will we know?
-  - Answer: After both have sat out in the sun for the same time. Saying it will be cool as soon as it is on is error F.
+  - Answer: After both have sat out in the sun for the same time, or tomorrow, when we touch both. Saying it will be cool as soon as it is on is error F.
   - Wrong: It will be cool as soon as it is on. (error F, leaves out the shared time)
 
 ## Day 54

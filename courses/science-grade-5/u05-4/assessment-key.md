@@ -81,7 +81,7 @@ Meets: Bars end at 687, 301 and 12; whole is 1,000 fresh-water shares. | Not yet
 
 ## s05-Q2b2: 1 points
 
-Polar land ice and mountain glaciers belong in combined ice caps, glaciers and permanent snow. Ice and groundwater dominate fresh water (1). Exclude sea ice.
+Polar land ice and mountain glaciers belong in combined ice caps, glaciers and permanent snow. Ice and groundwater dominate fresh water (1). Ice alone also earns the point. Exclude sea ice.
 
 Look-fors: polar land ice category and dominance 1
 
