@@ -36,9 +36,9 @@ Use one tab for speed and one for the words.
 
 ## Day 14 exit card: the terrace ledge
 
-**Picture:** Two small drawings of a hillside terrace, labeled older and later. Older: a flat ledge with a sharp edge. Later: the same place, the ledge rounded into a slope. Under them, the caption: Rain splashed small bits down, a little each year. Two circles: yes, no.
+**Picture:** Two small drawings of a hillside terrace, labeled older and later. Older: a flat ledge with a sharp edge. Later: the same place, the ledge rounded into a slope. No caption. Under them, two circles: yes, no.
 
-**Say:** "Look at an older drawing and a later drawing of a ledge on a hillside terrace. The caption says: Rain splashed small bits down, a little each year. Nobody saw the ledge change on any day. How do you know whether it changed?"
+**Say:** "Look at an older drawing and a later drawing of a ledge on a hillside terrace. Nobody saw the ledge change on any day. Did it change? Point to yes or no. Then point to the part of a drawing that tells you."
 
 Tab yes or no and the part of the drawing that supports it.
 

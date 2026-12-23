@@ -14,13 +14,13 @@ Make one picture card per child for the day. Leave space below the pictures for 
 
 **Picture:** Two small drawings side by side. Left: a rock slope with a hollow at its foot, the hollow dry. Right: the same slope with the hollow full of water and wet streaks down the rock.
 
-**Say:** "Look at two pictures of a rock slope and the hollow at its foot, first and later. Draw the way the water went."
+**Say:** "Look at two pictures of a rock slope and the hollow at its foot, first and later. Draw the way the water went and where the water is now."
 
 ## Day 2 exit card: the tray
 
 **Picture:** A tray drawn from above with two hills and a pool in the valley between them. An arrow runs from the pool up one hill. Beside it, a pour record card, also drawn from above, shows the water running from a hilltop down to the pool.
 
-**Say:** "A tray picture shows two hills, a pool in the valley and an arrow. A pour record card shows where the water ran. Draw this tray the way we draw ours, with the arrow fixed from the record."
+**Say:** "A tray picture shows two hills, a pool in the valley and an arrow. A pour record card shows where the water ran. Draw this tray the way we draw ours, with a key box and the arrow fixed from the record."
 
 ## Day 3 exit card: the model
 

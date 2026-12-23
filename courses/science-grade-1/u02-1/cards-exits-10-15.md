@@ -29,7 +29,7 @@ All trace the dates before showing their choice.
 
 **Picture 12a, not read aloud.** The joined leaf is held up on its stem and tilted toward the window. The fallen leaf lies flat on the sill.
 
-**Item s02-X12a.** Invented for practice. A vine by a window has two leaves on the card, one joined to its stem and one fallen on the sill. Touch the leaf that the plant can use to face the light. Cards: the joined leaf; the fallen leaf.
+**Item s02-X12a.** Invented for practice. Here are two leaves of a vine by a window. Look at each leaf. Touch the leaf that the plant can use to face the light.
 
 **Item s02-X12b.** Invented for practice. A bean sprout grows in a closed box with one hole on the left side; a lamp shines outside the hole. Picture one, Monday: the sprout is small and straight. The picture for Thursday is covered. Touch where the sprout points on Thursday. Cards: toward the hole; straight up; away from the hole.
 

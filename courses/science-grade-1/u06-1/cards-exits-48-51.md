@@ -52,7 +52,7 @@ Keep these teacher directions separate from children's choices. Before class dra
 
 **X51a.** Draw both pairs. First pair: the same card at both marks, but a different signal at the farther mark. Second pair: the same card and the same signal at both marks. Do not read this line aloud. All signal a pair and say and show what changed.
 
-"Invented for practice. Touch the pair that shows whether distance changes what the friend gets. Two pictured trial pairs. Look at the card and the signal at the near mark and the farther mark in each pair."
+"Invented for practice. Here are two pictured trial pairs, each with a near mark and a farther mark. Look at the card and the signal the sender uses at each mark. Touch the pair that shows whether distance changes what the friend gets. Then say what changed in that pair."
 
 **X51b.** Draw the three next steps. All signal one and say and show what changes.
 

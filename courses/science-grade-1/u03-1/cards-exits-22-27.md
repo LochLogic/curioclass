@@ -15,7 +15,7 @@ A different kind of plant from the maple. The parent EP has an oval blade with a
 
 Each child places dots beside matching parts and names the match, then lays and tapes the loose blades on the line.
 
-**Item s03-X22a.** Spoken: "Point to something about the leaf that is the same on the parent plant and its young."
+**Item s03-X22a.** Spoken: "Invented for practice. A plant is drawn whole, with a seed path drawn from it to each of its two young plants. Point to something about the leaf that is the same on the parent plant and its young."
 
 **Item s03-X22b.** Spoken: "Lay the three blades with their bases together on the tape line, from shortest to longest."
 
@@ -25,7 +25,7 @@ A brown horse with two young beside it, all at the same size: a brown foal with 
 
 Each child places a triangle by the choice, then quietly tells Pip while placing the dots and ring.
 
-**Item s03-X23a.** Spoken: "Touch the young one that is this horse's foal."
+**Item s03-X23a.** Spoken: "Invented for practice. A horse is drawn with two young beside it at the same size. A caption says one of the young is this horse's foal. Touch the young one that is this horse's foal."
 
 **Item s03-X23b.** Spoken: "Pip says: the foal is an exact copy of its parent. Tell Pip one way the foal is like its parent and one way it is not."
 
@@ -33,11 +33,11 @@ Each child places a triangle by the choice, then quietly tells Pip while placing
 
 A white sheep with a black face and black legs, with three young at the same size: a white lamb with a black face and black legs; a white lamb with a black face, black legs and one black patch on its back; a duckling. Caption: "The sheep's lambs are here." Three small cards for item b: a black face, black legs and white wool; the black patch on its back; it stands on grass.
 
-Leave a triangle at every selected young and another at the chosen evidence picture. Keep all three evidence pictures on the same sheet.
+Record item a for every child before you read item b. Leave a triangle at every selected young and another at the chosen evidence picture. Keep all three evidence pictures on the same sheet.
 
-**Item s03-X24a.** Spoken: "Touch every young one that could be this sheep's lamb."
+**Item s03-X24a.** Spoken: "Invented for practice. A sheep is drawn with three young at the same size. A caption says the sheep's lambs are here. Touch every young one that could be this sheep's lamb."
 
-**Item s03-X24b.** Spoken: "Touch the card that shows the lamb is still a sheep."
+**Item s03-X24b.** Spoken: "Invented for practice. The same sheep and the lamb with the black patch. Three cards: a black face, black legs and white wool; the black patch on its back; it stands on grass. Touch the card that shows the lamb is still a sheep."
 
 ## Day 25: V25E
 
@@ -47,7 +47,7 @@ Two printed groupings, both shown and neither a model to revise. **Grouping 1:**
 
 Each child places a triangle at a grouping and explains one box with dots and a ring.
 
-**Item s03-X25a.** Spoken: "Touch the grouping that puts the same kind together."
+**Item s03-X25a.** Spoken: "Invented for practice. Two printed groupings of a pig family and a willow family are laid out. Look at who is in each box. Touch the grouping that puts the same kind together."
 
 **Item s03-X25b.** Spoken: "Tell me why those go together even though they do not all look the same."
 
@@ -61,6 +61,6 @@ Let every child study both pairs for one minute, then allow six minutes for the 
 
 **Item s03-X27b.** Spoken: "Point to something that is not the same."
 
-**Item s03-X27c.** Spoken: "Point to something that is the same on the goose and the gosling."
+**Item s03-X27c.** Spoken: "Invented for practice. A goose and a gosling are drawn side by side at the same size. A caption says the goose is the gosling's parent. Point to something that is the same on the goose and the gosling."
 
-**Item s03-X27d.** Spoken: "Point to something that is not the same." 
+**Item s03-X27d.** Spoken: "Invented for practice. The same goose and gosling. Point to something that is not the same." 
