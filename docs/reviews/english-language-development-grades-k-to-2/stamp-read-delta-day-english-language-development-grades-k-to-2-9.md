@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:9
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: all touch the color card and mime the use before any talk; a different pair is taken aside per cue and each child is heard alone. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 1.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u01-1/d009.md:51 | SOFT | The three cues are printed before the "Before any talk" direction, so a teacher reading straight down would ask before the class shows. | Move "Before any talk ... mime." above the first cue. |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The unit leans (ek-sentences and ek-describe-aloud, week 8) do not stop a child: oral description starts on day 1 here and the sentence on day 6.
+FIRM 0, SOFT 1.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: show and scan 1 min + two cues x 60 s, about 3 min of 5.
-- Who hears what first: all touch the color card and mime the use before any talk; a different pair is taken aside per cue and each child is heard alone.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 5 + 2 + 8 + 5 + 5 = 30.
+- Exit: about 1 min show and scan of 30, then 3 cues x 2 x 30 s = 3 min, total 4 of 5.
+- Teacher words in the room part (own count, item stems left out): 382, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 9, courses/english-language-development-grades-k-to-2/u01-1/d009.md:47-51 | courses/english-language-development-grades-k-to-2/u01-1/d009.md:29-39 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s01-X9a, s01-X9b, s01-X9c | d009.md:29, 33, 39 (color and use) | stamp is pointed to and not named; block cards show every color choice |
+
+## Late leans
+
+None of its own. See section 1.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:9": {"courses/english-language-development-grades-k-to-2/u01-1/d009.md": "407818da5cf310ca"}} -->

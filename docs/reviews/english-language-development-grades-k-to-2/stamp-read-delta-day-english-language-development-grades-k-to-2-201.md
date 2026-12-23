@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:201
 RIPPLE: none
 
-The change moves the marked children to the front of the exit: they answer on their own before a partner's answer can reach them. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+Everyone explains, then marks their own draft, and the teacher checks all 30.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing to fix. | - |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
 Nothing.
@@ -16,20 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 2 min for the spoken cue, 1 min to mark, 30 marks x 10 s = 5 min: 8 of 8. One pair is taken aside and each child is heard alone with the partner out of earshot. 
-- Day: 5 + 4 + 8 + 5 + 8 = 30.
-- Teacher words: 423 of 450.
-- Page, unit plan (E201 entry and day 201) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 5+4+8+5+8 = 30, the same as the day's row in days.csv.
+- Exit 2+1+5 = 8 of 8. Marks 30 x 10 s = 5 min. Pair aside: 2 x 45 s = 90 s inside the first 2 min. Partners: six children x 45 s = 4 1/2 of the 8 min.
+- Teacher words: room part 294 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u08-1/d201.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s08-X201a | :30, 34, and d192.md:30 | Drafts stay covered. The read line does not explain the phrase. |
-| s08-X201b | :30, 34, 38 | The child's own draft, unmarked until now. |
+| X201a, b | d192.md:30, 70; d201.md:30, 34 | Drafts are covered at d201.md:38 until the mark. The job of "in the end" is not said that day. |
 
 ## Late leans
-g1-la-narrate on ela:e1-narrative (week 13) and ela:e1-retell-lesson (week 8), and g1-si-narrate on ela:e1-describe-present (week 11): (d) stands. Past telling, time words and the lesson are taught in this unit, so a child can do the work without the later lessons.
+None of its own. See section 8.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:201": {"courses/english-language-development-grades-k-to-2/u08-1/d201.md": "dbe390bdbf02e1fa"}} -->

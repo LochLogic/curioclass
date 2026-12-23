@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:2
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: all draw or build on their own work and hold it up before any partner talk; the pair taken aside is heard one child at a time. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 1.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| none | | No findings. | |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The unit leans (ek-sentences and ek-describe-aloud, week 8) do not stop a child: oral description starts on day 1 here and the sentence on day 6.
+FIRM 0, SOFT 0.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: draw, scan 1 min, swap 90 s, model, in 5 min.
-- Who hears what first: all draw or build on their own work and hold it up before any partner talk; the pair taken aside is heard one child at a time.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 3 + 3 + 9 + 5 + 5 = 30.
+- Exit: about 1 min draw and scan of 30, 90 s swap with one pair aside, then the model: inside 5.
+- Teacher words in the room part (own count, item stems left out): 335, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 2, courses/english-language-development-grades-k-to-2/u01-1/d002.md:47 | courses/english-language-development-grades-k-to-2/u01-1/d002.md:29-39 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s01-X2 | d002.md:29, 33, 39 (say back one thing) | the strap is heard once at d002.md:47, which is the task; pictures are hidden first |
+
+## Late leans
+
+Late lean on ek-describe-aloud (ELA unit 2, week 8). The teacher models it aloud here, so a child can do it without.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:2": {"courses/english-language-development-grades-k-to-2/u01-1/d002.md": "1dc0e2426ab0646f"}} -->

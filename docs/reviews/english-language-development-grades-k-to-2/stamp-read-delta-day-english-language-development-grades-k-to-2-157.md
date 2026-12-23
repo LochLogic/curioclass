@@ -2,33 +2,35 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:157
 RIPPLE: none
 
-The change trims a few words and calls the closing retry practice, with the day 160 route set from the private answer. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+The marked answer is private and comes before the closing retry.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/english-language-development-grades-k-to-2/u06-1/d157.md:30 | SOFT | The page dropped "Retrace for reversals", but the unit plan still says to retrace the path if names reverse. | Put "Retrace reversals." back or cut the plan line. The page is at 449 of 450. |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 1 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
-See the SOFT lines: page, plan and row should use the same words. Nothing blocks.
+Nothing.
 
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 30 s to show, six x 45 s = 4 min 30 s, then 2 min of paired retry: 7 of 7. The six are heard privately first, yesterday's group first. The long and short strips come out only after the marked turns.
-- Day: 1 + 2 + 12 + 8 + 7 = 30.
-- Teacher words: 449 of 450.
-- Page, unit plan (E157 entry and day 157) and item rows read side by side: prompts, keys and minutes agree, apart from the SOFT lines above.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 1+2+12+8+7 = 30, the same as the day's row in days.csv.
+- Exit: 1/2 + 6 x 45 s (4 1/2) + closing 2 (30 s + 2 x 45 s) = 7 of 7. Visits 15+45+15+45 = 120 s; 6 visits = 12 min and 4 = 8 min.
+- Teacher words: room part 342 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u06-1/d157.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s06-X157 | :26, 30, 34, 40 | Floor patches at :44 and the Student page. No corner words are on the card, and practice compared strips and named shapes, not corners as group names. |
+| X157 | d144.md:30; d141.md:38; d155.md:30; d157.md:30, 34 | Practice lines use strip lengths, not corners. The retry is marked as practice. |
 
 ## Late leans
-None.
+None of its own. See section 6.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:157": {"courses/english-language-development-grades-k-to-2/u06-1/d157.md": "bc3500f2fb37a11d"}} -->

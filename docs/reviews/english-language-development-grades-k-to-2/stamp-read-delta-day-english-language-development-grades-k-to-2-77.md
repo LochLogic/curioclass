@@ -2,31 +2,29 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:77
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: all point to the answer at once first; the six are heard privately, out of partners' hearing, while the other 24 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+The new rail picture is clear: one ray lands on the stair rail. The key takes rail, stairs, steps or a point, which covers every sound answer.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u03-1/d077.md:42 (stem s03-X77a) | SOFT | "Tell your partner" is asked of children heard away from the partner. | For the six, say "Tell me the plant's need." |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 6 min + 5 min = 11 of 11; six heard in 4 min 30 s.
-- Who hears what first: all point to the answer at once first; the six are heard privately, out of partners' hearing, while the other 24 trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | d077:30 and 34; "needs" at d073:30. |
+| Not copyable | "The lamp shines on the leaves" states no need. "Look where the light lands" names neither rail nor steps (d077:42). |
+| Minutes and numbers | 6 (4.5 heard) + 5 = 11. |
+| Teacher words | 449 of 450 |
+| Changed card | sky77.md rendered and looked at |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 77, courses/english-language-development-grades-k-to-2/u03-1/d077.md:42-44 | courses/english-language-development-grades-k-to-2/u03-1/d077.md:30-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:77": {"courses/english-language-development-grades-k-to-2/u03-1/d077.md": "520f60044a59a911"}} -->

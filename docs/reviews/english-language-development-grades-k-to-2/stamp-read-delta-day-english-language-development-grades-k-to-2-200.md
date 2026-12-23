@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:200
 RIPPLE: none
 
-The change hears each child of one pair alone and drops "Who spoke?" from the exit, which had pointed at the answer. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+One unclear line is repaired for a puppet, then the child says why it helped.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing to fix. | - |
+| d200.md:42 | SOFT | The reread begins "The Water said", just before the child must name Water. A child who only repeats the source line would be marked shown. The child still has to connect it to "He", so this does not give the repair away. | Start the reread one line earlier, at "At last the Sun asked", so two speakers are heard and the child must choose which one "He" was. |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 1.
 
 ## For the layer above
 Nothing.
@@ -16,20 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 3 min for both cues and 3 min to reread, plan and give feedback: 6 of 6. Two cues x 90 s = 3 min. One pair is taken aside and each child is heard alone with the partner out of earshot. 
-- Day: 5 + 4 + 9 + 6 + 6 = 30.
-- Teacher words: 449 of 450.
-- Page, unit plan (E200 entry and day 200) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 5+4+9+6+6 = 30, the same as the day's row in days.csv.
+- Exit 6: reread and set-up, 2 x 90 s = 3 min, feedback. One pair aside: 2 children x 2 cues x 45 s = 180 s, the same 3 min the other 14 pairs use (90 s a cue). Partners 4 x 90 s + 90 s + 90 s = 9.
+- Teacher words: room part 320 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u08-1/d200.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s08-X200a | :30, 34, and d189.md:26, d197.md:26 | Page 2 is reread and does name Water, as the source must. The puppet says only "I'm lost"; the adult does not say what is unclear. |
-| s08-X200b | :30, 34, and d197.md:26 | The helpful effect is not said at the exit. |
+| X200a, b | d189.md:26; d197.md:26; d200.md:30, 34; d150.md:34 | The page does not say which word is unclear, and the reason in b is never modeled that day. |
 
 ## Late leans
-g1-la-narrate on ela:e1-narrative (week 13) and ela:e1-retell-lesson (week 8), and g1-si-narrate on ela:e1-describe-present (week 11): (d) stands. Past telling, time words and the lesson are taught in this unit, so a child can do the work without the later lessons.
+None of its own. See section 8.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:200": {"courses/english-language-development-grades-k-to-2/u08-1/d200.md": "5496caf1ac013296"}} -->

@@ -2,31 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:98
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: five are heard privately while the other 25 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+The goal is turned round, so the shorter roll wins. That tests the goal and not a habit.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u04-1/d098.md:46 | SOFT | With five aside, 25 cannot all be in pairs. | Add "with one group of three". |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: days before 100 do not use it, and warmth days work from what the children felt.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: five x 45 s = 3 min 45 s of 5.
-- Who hears what first: five are heard privately while the other 25 trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | Better as closer to our goal: d098:30, practised at 38. |
+| Not copyable | The reading gives both results and leaves the verdict to the child. |
+| Minutes and numbers | 5+4+3+8+5+5=30. Exit 5 x 45 s = 3.75 in 5. |
+| Teacher words | 448 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 98, courses/english-language-development-grades-k-to-2/u04-1/d098.md:46 | courses/english-language-development-grades-k-to-2/u04-1/d098.md:26-38 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:98": {"courses/english-language-development-grades-k-to-2/u04-1/d098.md": "c97f8b867b1e7dac"}} -->

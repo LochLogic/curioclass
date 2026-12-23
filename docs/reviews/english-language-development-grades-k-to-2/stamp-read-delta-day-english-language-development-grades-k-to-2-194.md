@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:194
 RIPPLE: none
 
-The change hears each child of one pair alone, teaches that an ending can explain something, and rewrites the last Pip lines so they no longer state the answer outright. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+The ending is read without comment and each exit child explains it alone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing to fix. | - |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
 Nothing.
@@ -16,19 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: One 90 s round and 2 min 30 s to read and plan: 4 of 4. One pair is taken aside and each child is heard alone with the partner out of earshot. One 90 s round holds both turns of 45 s.
-- Day: 5 + 5 + 3 + 8 + 5 + 4 = 30.
-- Teacher words: 450 of 450.
-- Page, unit plan (E194 entry and day 194) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 5+5+3+8+5+4 = 30, the same as the day's row in days.csv.
+- Exit 4: reading and plan, 90 s of turns, brief feedback. One pair aside: 2 children x 45 s x 1 cue = 90 s, the same 90 s the other 14 pairs use for their two turns. Partners: six children x 45 s = 4 1/2 of the 8 min.
+- Teacher words: room part 319 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u08-1/d194.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s08-X194 | :34, 38 | The four Pip lines at :46, read without comment. A child who only repeats the last line is asked once more, so the words read do not earn the mark. |
+| X194 | d194.md:34 | Read without comment (d194.md:46). A repeat of the page line gets one follow-up question, as the key says. |
 
 ## Late leans
-g1-la-narrate on ela:e1-narrative (week 13) and ela:e1-retell-lesson (week 8), and g1-si-narrate on ela:e1-describe-present (week 11): (d) stands. Past telling, time words and the lesson are taught in this unit, so a child can do the work without the later lessons.
+None of its own. See section 8.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:194": {"courses/english-language-development-grades-k-to-2/u08-1/d194.md": "65a54674155fd10a"}} -->

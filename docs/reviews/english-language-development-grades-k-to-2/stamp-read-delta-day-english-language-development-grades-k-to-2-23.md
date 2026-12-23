@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:23
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the first pair is taken aside for both cues; the second pair sits out round two and draws quietly until heard, so it hears no answer. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 1.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u01-1/d023.md:45 | SOFT | Every child answers in the trade, but only the sampled children are seen. docs/courses/english-language-development-grades-k-to-2/DEFAULTS.md:10 asks for a move every child shows at once. The day still runs and tomorrow's warm-up retries with everyone. | Have every child touch the part before the first cue; scan. |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The unit leans (ek-sentences and ek-describe-aloud, week 8) do not stop a child: oral description starts on day 1 here and the sentence on day 6.
+FIRM 0, SOFT 1.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: two 90 s rounds + 90 s for the second pair = 4 min 30 s of 6.
-- Who hears what first: the first pair is taken aside for both cues; the second pair sits out round two and draws quietly until heard, so it hears no answer.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 4 + 9 + 6 + 6 = 30.
+- Exit: 2 cues x 90 s = 3 min plus 90 s for the second pair: 4½ of 6.
+- Teacher words in the room part (own count, item stems left out): 326, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 23, courses/english-language-development-grades-k-to-2/u01-1/d023.md:43-45 | courses/english-language-development-grades-k-to-2/u01-1/d023.md:29-35 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s01-X23a, s01-X23b | d023.md:29 (the job of It has) | the contrast of jobs is held until after the answers, d023.md:45 |
+
+## Late leans
+
+None of its own. See section 1.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:23": {"courses/english-language-development-grades-k-to-2/u01-1/d023.md": "ac08843e6b1c1d49"}} -->

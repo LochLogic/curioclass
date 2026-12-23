@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:26
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, out of partners' hearing, while the other 24 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 1.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| none | | No findings. | |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The unit leans (ek-sentences and ek-describe-aloud, week 8) do not stop a child: oral description starts on day 1 here and the sentence on day 6.
+FIRM 0, SOFT 0.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: 2 min + six children x 45 s = 4 min 30 s + 30 s = 7 of 7.
-- Who hears what first: the six are heard privately, out of partners' hearing, while the other 24 trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 4 + 8 + 6 + 7 = 30.
+- Exit: 2 min to fix, 6 x 45 s = 4½ min, 30 s to collect: 7 of 7; marking 30 x 10 s = 5 min.
+- Teacher words in the room part (own count, item stems left out): 293, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 26, courses/english-language-development-grades-k-to-2/u01-1/d026.md:44-46 | courses/english-language-development-grades-k-to-2/u01-1/d026.md:30-36 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s01-X26a, s01-X26b | d026.md:30, 40 and d017.md:30 (repair a link) | Sheet 26 prints only "pocket", the given label; the wrong link is not named aloud |
+
+## Late leans
+
+None of its own. See section 1.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:26": {"courses/english-language-development-grades-k-to-2/u01-1/d026.md": "30cd4a5121349fab"}} -->

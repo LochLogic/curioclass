@@ -2,31 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:82
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the pair is taken aside and each child is heard alone, partner out of earshot. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+The rotation is tight and complete. The first ten meet the listening part before their talks, and the exit pair is heard one child at a time.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u03-1/d082.md:40 | SOFT | Eight seconds for the echo turn must also hold naming one day and covering the strip. | Take three seconds from the criteria recall. |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 1 min + 90 s + 30 s = 3 of 3; day 2 + 5 + 20 + 3 = 30; ten visits x 120 s = 20 min.
-- Who hears what first: the pair is taken aside and each child is heard alone, partner out of earshot.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | Reports: d076:30, d079:30. Order: d066:30. Reason: d068:30. Echo: d072:30. |
+| Not copyable | Criteria name topic and two details only, not recess or the movements, until the listening sheets are in (d082:36 and 40). |
+| Minutes and numbers | 1+1+13+12+3=30. Listening 1.5+3.5=5, 4 visits x 2 min = 8, 6 x 2 = 12. Visit 10+40+5+35+8+12+10 = 120 s. Exit 1+1.5+0.5=3. |
+| Teacher words | 450 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 82, courses/english-language-development-grades-k-to-2/u03-1/d082.md:46 | courses/english-language-development-grades-k-to-2/u03-1/d082.md:30-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:82": {"courses/english-language-development-grades-k-to-2/u03-1/d082.md": "cf7c1d13dddfaf58"}} -->

@@ -2,33 +2,35 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:178
 RIPPLE: none
 
-The change asks the second asker for a different question, so round one cannot be copied. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+Two rounds on a page just heard, with a different question the second time.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| data/plans/english-language-development-grades-k-to-2/items.csv:466 | SOFT | The different question for round two is on the page and in the plan, not in the row. | Add "The second asker asks a different question." to the row directions. |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 1 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
-See the SOFT lines: page, plan and row should use the same words. Nothing blocks.
+Nothing.
 
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 1 min to read, 1 min to plan, two 3 min rounds: 8 of 8. One pair is followed; the second asker must ask a different question.
-- Day: 5 + 4 + 8 + 5 + 8 = 30.
-- Teacher words: 426 of 450.
-- Page, unit plan (E178 entry and day 178) and item rows read side by side: prompts, keys and minutes agree, apart from the SOFT lines above.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 5+4+8+5+8 = 30, the same as the day's row in days.csv.
+- Exit: 1 + 1 + 2 x 3 = 8 of 8. Partners 3+3+2 = 8.
+- Teacher words: room part 295 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u07-1/d178.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s07-X178 | :30, 34 | The timer page, open for the reply. No question or answer is modeled on it. Maps are cleared. |
+| X178 | d163.md:30, 34; d178.md:30, 34 | d178.md:42 asks for a different question in round two. |
 
 ## Late leans
-g1-la-inform on ela:e1-main-topic (week 16), ela:e1-sentences (week 11) and ela:e1-informative (week 2), and g1-si-inform on ela:e1-describe-present (week 11): (d) stands. The words and sentence work are taught in this unit, so a child can do the work without the later lessons.
+None of its own. See section 7.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:178": {"courses/english-language-development-grades-k-to-2/u07-1/d178.md": "d87d2150bb9786ac"}} -->

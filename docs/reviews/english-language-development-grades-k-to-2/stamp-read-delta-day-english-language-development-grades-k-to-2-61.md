@@ -2,31 +2,26 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:61
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, out of partners' hearing, while the other 24 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+The retry runs as written. Six are heard apart before the teacher replays the model line, so the sample is clean.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| none | | | |
+No findings.
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-## Late leans
-This day uses only what the unit has taught by now. The overlaps (ek-describe-aloud, ek-retell, ek-narrate) are taught here directly.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 30 s + six children x 45 s = 4 min 30 s + 2 min = 7 of 7.
-- Who hears what first: the six are heard privately, out of partners' hearing, while the other 24 trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | d061:33 joins two past actions with "and then"; ordered telling is rehearsed at d061:29 to 33. |
+| Not copyable | Student page has only a sketch box; the model sentence is replayed after the hearings (d061:41). |
+| Minutes and numbers | 3+12+8+7=30. Exit 0.5+4.5+2=7. Guided groups 12+8=20, four groups of 5. |
+| Teacher words | 450 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 61, courses/english-language-development-grades-k-to-2/u02-1/d061.md:41 | courses/english-language-development-grades-k-to-2/u02-1/d061.md:28-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:61": {"courses/english-language-development-grades-k-to-2/u02-1/d061.md": "682551bd39bd4e06"}} -->

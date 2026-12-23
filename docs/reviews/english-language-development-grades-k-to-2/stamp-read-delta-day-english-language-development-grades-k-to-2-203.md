@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:203
 RIPPLE: none
 
-The change moves the marked children to the front of the exit: they answer on their own before a partner's answer can reach them. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+Visits, listening and exit all fit the stated minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing left to fix. | - |
+| d203.md:40 | SOFT | The timed parts already total 180 seconds, so "Recall story criteria" and moving the partner out of earshot have no time. | Move the criteria to the last minute of On your own at d203.md:36: State story criteria as the pair is seated apart. |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 1.
 
 ## For the layer above
 Nothing.
@@ -16,20 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 40 s for two readings and cue, two x 35 s, 20 s for the tour, two x 25 s = 180 s: 3 of 3. Collecting comes afterward, outside the count. The pair is seated apart a minute early, and each child is heard alone with the partner out of earshot.
-- Day: 1 + 16 + 10 + 3 = 30.
-- Teacher words: 450 of 450.
-- Page, unit plan (E203 entry and day 203) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk differs from the packet's "+" side: line 40 now ends "Collect afterward." The file on disk was read again whole and judged.
+## Checked (with the numbers)
+- Minutes: 1+16+10+3 = 30, the same as the day's row in days.csv.
+- Partners 2+2+1+1+10 = 16. Visits 10+50+10+25+25 = 120 s; 5 = 10 min, twice. Exit 40 + 2 x 35 + 20 + 2 x 25 = 180 s, 3 of 3.
+- Teacher words: room part 333 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u08-1/d203.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s08-X203a | :32, 36, and d196.md:30, d198.md:34 | Min's story is read with no time words and no lesson. |
-| s08-X203b | :26, 32, 36 | The three tour pictures stay mixed and no order words are said. |
+| X203a, b | d195.md:30; d196.md:30; d187.md:30; d193.md:30 | The stand story has no lesson and no time words. The tour pictures stay mixed (d203.md:40). |
 
 ## Late leans
-g1-la-narrate on ela:e1-narrative (week 13) and ela:e1-retell-lesson (week 8), and g1-si-narrate on ela:e1-describe-present (week 11): (d) stands. Past telling, time words and the lesson are taught in this unit, so a child can do the work without the later lessons.
+None of its own. See section 8.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:203": {"courses/english-language-development-grades-k-to-2/u08-1/d203.md": "c7a1c1dd0fd08d9f"}} -->

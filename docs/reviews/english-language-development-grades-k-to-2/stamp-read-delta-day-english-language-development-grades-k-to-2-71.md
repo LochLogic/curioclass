@@ -2,31 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:71
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, out of partners' hearing. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Drawing and label come before the private telling.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u03-1/d071.md:44 (stem s03-X71c) | SOFT | "Tell your partner about your square" is asked of children who are heard away from the partner. | For the six, say "Tell me about your square." |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 5 min (six heard in 4 min 30 s) + 6 min = 11 of 11.
-- Who hears what first: the six are heard privately, out of partners' hearing.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | d071:30, practised at 34. |
+| Not copyable | Mixed label choices are read, none is singled out (d071:42). |
+| Minutes and numbers | 5+6=11, with 4.5 heard in the 6. |
+| Teacher words | 425 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 71, courses/english-language-development-grades-k-to-2/u03-1/d071.md:42-44 | courses/english-language-development-grades-k-to-2/u03-1/d071.md:28-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:71": {"courses/english-language-development-grades-k-to-2/u03-1/d071.md": "199f20912d5c9056"}} -->

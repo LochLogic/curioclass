@@ -2,31 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:81
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, reading their own page. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Eight minutes alone, then telling from the own page. The own page is the source, so a partner cannot supply the answer.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u03-1/d081.md:44 | SOFT | "Privately" does not say out of the partner's hearing, as the other exits now do. | Add "out of their partners' hearing" after "in 4½ minutes". |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 8 min + 5 min = 13 of 13.
-- Who hears what first: the six are heard privately, reading their own page.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | Two linked labels at d076:34 and d080:30, practised at d081:34. |
+| Not copyable | The reading supplies the facts by design; the drawing and links are the child's (d081:42). |
+| Minutes and numbers | 8 + 5 (4.5 heard) = 13. |
+| Teacher words | 424 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 81, courses/english-language-development-grades-k-to-2/u03-1/d081.md:42-44 | courses/english-language-development-grades-k-to-2/u03-1/d081.md:30-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:81": {"courses/english-language-development-grades-k-to-2/u03-1/d081.md": "b55142dbe7b503d4"}} -->

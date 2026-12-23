@@ -2,31 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:106
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the five wait with quiet hands and do not trade first. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+The usual winner changes in the new pair, so the child must read the shadow.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u04-1/d106.md:42 | SOFT | With five aside, "other pairs" are 25 children. | Add "with one group of three". |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: days before 100 do not use it, and warmth days work from what the children felt.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 6 min + five x 45 s = 3 min 45 s + 75 s = 11 of 11.
-- Who hears what first: the five wait with quiet hands and do not trade first.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | Shadow and cooler: d102:30, d106:30, practised at 34. |
+| Not copyable | The reading gives warmth only; the scene draws no shadow. |
+| Minutes and numbers | 3+3+8+5+11=30. Exit 6 + 5 x 45 s = 3.75, + 1.25 = 11. |
+| Teacher words | 450 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 106, courses/english-language-development-grades-k-to-2/u04-1/d106.md:42 | courses/english-language-development-grades-k-to-2/u04-1/d106.md:30-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:106": {"courses/english-language-development-grades-k-to-2/u04-1/d106.md": "a34c3e6db7fb21b4"}} -->

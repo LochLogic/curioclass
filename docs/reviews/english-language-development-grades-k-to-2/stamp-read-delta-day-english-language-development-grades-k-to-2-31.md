@@ -2,31 +2,42 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:31
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, out of partners' hearing, while the other 24 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 2.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u02-1/d031.md:48 | SOFT | If the two cards are laid left to right in walk order, the order is on the table. | "Reveal the two route cards only, gate first." |
+| courses/english-language-development-grades-k-to-2/u02-1/d031.md:48 | SOFT | Every child answers in the trade, but only the sampled children are seen. docs/courses/english-language-development-grades-k-to-2/DEFAULTS.md:10 asks for a move every child shows at once. The day still runs and tomorrow's warm-up retries with everyone. | Have every child touch the two cards in order before the trade; scan. |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The overlaps (ek-describe-aloud, ek-retell, ek-narrate) are taught here directly.
+FIRM 0, SOFT 2.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: six children x 45 s = 4 min 30 s of 6.
-- Who hears what first: the six are heard privately, out of partners' hearing, while the other 24 trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 3 + 3 + 8 + 5 + 6 = 30.
+- Exit: 6 x 45 s = 4½ of 6.
+- Teacher words in the room part (own count, item stems left out): 341, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 31, courses/english-language-development-grades-k-to-2/u02-1/d031.md:48 | courses/english-language-development-grades-k-to-2/u02-1/d031.md:28-38 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s02-X31 | d031.md:30, 36, 40 (say two moves in order) | route.md is hidden from d031.md:20 until the exit; the painting and gate are passed silently in the warm-up, d031.md:26, so no line says them |
+
+## Late leans
+
+None of its own. See section 2.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:31": {"courses/english-language-development-grades-k-to-2/u02-1/d031.md": "14c1a532bb30db51"}} -->

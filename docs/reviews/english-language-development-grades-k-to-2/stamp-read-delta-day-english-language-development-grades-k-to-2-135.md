@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:135
 RIPPLE: none
 
-The change moves the marked children to the front of the exit: they answer on their own before a partner's answer can reach them. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+Each repair group meets a new source and the partner is out of earshot.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing to fix. | - |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
 Nothing.
@@ -16,22 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 1 min set-up, two 45 s turns with 30 s for feedback: 3 of 3. One pair is taken aside and each child is heard alone with the partner out of earshot. 
-- Day: 3 + 18 + 6 + 3 = 30.
-- Teacher words: 447 of 450.
-- Page, unit plan (exit entry and day 135) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 3+18+6+3 = 30, the same as the day's row in days.csv.
+- Exit: 1 + 2 x 45 s + 30 s = 3 of 3. Groups 3 x 6 = 18, the fourth in the 6 min part. Return 3 x 1 = 3.
+- Teacher words: room part 327 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u05-1/d135.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s05-R135a | :31 | Scene 135 and :49. The clue names the place and action; the child must match both. Repair used the table and cart. |
-| s05-R135b | :33 | Scene 135, :51. The action is shown, not named. |
-| s05-R135c | :35 | Scene 135, :53. Neither job is named. |
-| s05-R135d | :37 | :55. Only the opposite choice is said, with no reason. |
+| R135 | d135.md:31, 33, 35, 37 | Scene 135 stays covered until each turn. Print clipping and rolling do not appear in the repairs. |
 
 ## Late leans
-k-ss-inform on social-studies:ssk-goods-services-money (week 27, during the unit): (d) stands. The unit plan's "Late leans" note keeps class jobs and "a new thing" and "help" until the host opens. A child can do this exit without it.
+None of its own. See section 5.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:135": {"courses/english-language-development-grades-k-to-2/u05-1/d135.md": "d3490513421d273b"}} -->

@@ -2,31 +2,26 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:89
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: all mime at once with eyes on their own hands; three are heard privately. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Every child mimes at once with eyes on their own hands, then three are heard on both turns.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| none | | | |
+No findings.
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-## Late leans
-This day runs without the later science lesson: days before 100 do not use it, and warmth days work from what the children felt.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 1 min + three children x two prompts x 45 s = 4 min 30 s + 30 s = 6 of 6.
-- Who hears what first: all mime at once with eyes on their own hands; three are heard privately.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | Step and how: d089:30 and 34. Action names practised at 38. |
+| Not copyable | The hook and the words "hang it up" appear nowhere before the exit. |
+| Minutes and numbers | 3+4+4+8+5+6=30. Exit 1 + 3 x 2 x 45 s = 4.5, + 0.5 = 6. |
+| Teacher words | 450 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 89, courses/english-language-development-grades-k-to-2/u04-1/d089.md:46 | courses/english-language-development-grades-k-to-2/u04-1/d089.md:26-38 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: None.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:89": {"courses/english-language-development-grades-k-to-2/u04-1/d089.md": "98d8c33b5590e33f"}} -->

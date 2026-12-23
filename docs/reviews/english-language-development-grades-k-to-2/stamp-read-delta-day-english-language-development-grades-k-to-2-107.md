@@ -2,31 +2,26 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:107
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the four wait with quiet hands and do not trade first. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+The page is written and marked alone before anyone tells, and a true report of a weak link is credited.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| none | | | |
+No findings.
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-## Late leans
-This day runs without the later science lesson: days before 100 do not use it, and warmth days work from what the children felt.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 6 + 1 + 4 min (four x 45 s = 3 min) = 11 of 11.
-- Who hears what first: the four wait with quiet hands and do not trade first.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | d107:30, practised at 34; because d095:30. |
+| Not copyable | Both sentences are read without because (d107:42). |
+| Minutes and numbers | 3+3+8+5+11=30. Exit 6+1+4=11, 4 x 45 s = 3 in the 4, 1 left to check marks. |
+| Teacher words | 450 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 107, courses/english-language-development-grades-k-to-2/u04-1/d107.md:42 | courses/english-language-development-grades-k-to-2/u04-1/d107.md:30-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:107": {"courses/english-language-development-grades-k-to-2/u04-1/d107.md": "3d37dd9e08bb8b3a"}} -->

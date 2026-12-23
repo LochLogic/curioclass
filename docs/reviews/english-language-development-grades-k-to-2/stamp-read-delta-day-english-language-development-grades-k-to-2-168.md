@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:168
 RIPPLE: none
 
-The change moves the marked children to the front of the exit: they answer on their own before a partner's answer can reach them. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+The teacher acts on the words of the six, so a missing step shows.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing to fix. | - |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
 Nothing.
@@ -16,19 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 30 s to plan, six children x 45 s = 4 min 30 s, 1 min to clear: 6 of 6. The six speak privately, out of their partners' hearing; the other 24 trade. The adult acts on the words of the six.
-- Day: 5 + 3 + 3 + 8 + 5 + 6 = 30.
-- Teacher words: 443 of 450.
-- Page, unit plan (E168 entry and day 168) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 5+3+3+8+5+6 = 30, the same as the day's row in days.csv.
+- Exit: 1/2 min set-up + 6 children x 45 s (4 1/2) + 1 min to gather = 6 of 6. The other 24 (12 pairs) trade.
+- Teacher words: room part 319 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u07-1/d168.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s07-X168 | :30, 34, 38 | The rolled mats and :46. The need is said, the command is not. |
+| X168 | d168.md:30, 34, 38 | The need is stated and the steps are not. |
 
 ## Late leans
-g1-la-inform on ela:e1-main-topic (week 16), ela:e1-sentences (week 11) and ela:e1-informative (week 2), and g1-si-inform on ela:e1-describe-present (week 11): (d) stands. The words and sentence work are taught in this unit, so a child can do the work without the later lessons.
+None of its own. See section 7.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:168": {"courses/english-language-development-grades-k-to-2/u07-1/d168.md": "60bd210f6edbef55"}} -->

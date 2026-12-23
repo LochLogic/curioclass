@@ -2,36 +2,22 @@ STATUS: PASS
 Line: delta unit:english-language-development-grades-k-to-2:3
 RIPPLE: none
 
-The four oral turns (T, N, We, Wf) now run the same way in the unit plan, the section, the record sheet and days 82 to 85. The visit fits two minutes. Four small labels lag behind.
+The one change, the echo turn We with the real weather named and the strip covered, agrees with the section plan, the items row and days 82 to 84. A true statement is returned and the covered strip makes it a listening task.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| docs/courses/english-language-development-grades-k-to-2/s03.md:123 | SOFT | Row 82 says the teacher "then hears their T and N", but the visit also takes the echo and the because turn. | Write "then hears their T, N, We and Wf". |
-| docs/courses/english-language-development-grades-k-to-2/s03.md:64 | SOFT | Wf has a row on day 83 for that day's roster; the echo We has a row only on day 84. | Add a matching We row for day 83. |
-| data/plans/english-language-development-grades-k-to-2/days.csv, day 85 | SOFT | The because standard is repaired on day 85 (error E) but is not listed. | Add ~WIDA.ELD-SI.K-3.Explain to day 85. |
-| docs/courses/english-language-development-grades-k-to-2/s03.md, section 7 response groups | SOFT | The list stops at error I, while the section uses J to M. | Add J to M, or write "the section adds J to M". |
+No findings.
 
-Counts: 0 FIRM, 4 SOFT
+Counts: 0 FIRM, 0 SOFT.
 
-## Late leans
-Overlap only: science:sk-living-needs starts in week 15, during the unit (weeks 13 to 17). A child can do the work: the needs are taught here from pictures, and the section gives a full weather route. It stands as written.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none beyond day 78 (its own report).
 
-## For the lower layers
-The day 82 to 84 pages already do what the first two notes ask.
+Checked:
 
-## Checked
-- docs/courses/english-language-development-grades-k-to-2/s03.md:95: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 s; ten children = 20 min; three days cover 30.
-- Day totals: 82 is 2 + 5 + 20 + 3, 83 is 2 + 7 + 20 + 1, 84 is 2 + 20 + 6 + 2, each 30.
+- We in s03.md:68, u03-1.md:39 and 426, d082:40, d083:38, d084:28 and items s03-We agree.
+- 8 s for We inside a 120 s visit, 10 visits in 20 min, 30 children over days 82 to 84.
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| T, topic and two needs | u03-1/d080.md:30-34, d081.md:30-34 | Report frames, day 83 scenes, record sheet. No facts shown in words. |
-| N, recount | u03-1/d066.md:26-38 | Chart strip shows the weather pictures only, which is the prompt. |
-| We, echo | u03-1/d083.md:26-34 | Strip is covered. |
-| Wf, because | u03-1/d068.md:30-38 | Strip shows weather, not the reason. |
+Late leans: sk-living-needs is first taught in science in week 15, and k-sc-inform is first used in week 13. (d) Stands as written. Days 62 to 72 use weather only, which science has already taught. Needs open on day 73, with a check that science has begun, and the teacher models the need words there (u03-1/d073.md:30). If science is late, a full weather route runs through day 85 with its own items (docs/courses/english-language-development-grades-k-to-2/u03-1.md, Late leans, days 73 to 85). A child can do every scored task without the later science lesson.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:english-language-development-grades-k-to-2:3": {"docs/courses/english-language-development-grades-k-to-2/s03.md": "e8afdd959144811d"}} -->

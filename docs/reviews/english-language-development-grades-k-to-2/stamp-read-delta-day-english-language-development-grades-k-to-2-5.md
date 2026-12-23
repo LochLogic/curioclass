@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:5
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: a different pair is taken aside per cue and each child is heard alone; the last cue asks a sampled child for a new fact, so an overheard one does not count. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 1.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| none | | No findings. | |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The unit leans (ek-sentences and ek-describe-aloud, week 8) do not stop a child: oral description starts on day 1 here and the sentence on day 6.
+FIRM 0, SOFT 0.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: sketch 90 s + two cues x 90 s = 3 min, 4 min 30 s of 5.
-- Who hears what first: a different pair is taken aside per cue and each child is heard alone; the last cue asks a sampled child for a new fact, so an overheard one does not count.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 4 + 3 + 8 + 5 + 5 = 30.
+- Exit: 90 s for the slip, then 2 cues x 90 s = 3 min, total 4½ of 5; marking 30 x 10 s = 5 min after class.
+- Teacher words in the room part (own count, item stems left out): 374, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 5, courses/english-language-development-grades-k-to-2/u01-1/d005.md:48-52 | courses/english-language-development-grades-k-to-2/u01-1/d005.md:30-40 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s01-X5a, s01-X5b, s01-X5c | d005.md:30, 40 (topic and facts on a map) | facts are heard only, no picture or map of the boat shown; X5c repeats the first fact alone to the teacher, so it is not taken from a partner |
+
+## Late leans
+
+None of its own. See section 1.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:5": {"courses/english-language-development-grades-k-to-2/u01-1/d005.md": "1fcb9b9352dc8fa1"}} -->

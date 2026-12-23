@@ -2,33 +2,35 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:132
 RIPPLE: none
 
-The change trims a few words, asks for private answers and calls the closing retry practice, with the day 135 route set from the private answer. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+The private vote comes first and the closing retry is marked as practice, so the class model cannot feed a marked answer.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/english-language-development-grades-k-to-2/u05-1/d132.md:30 | SOFT | The page dropped "Mime again if needed", but the unit plan still says to mime the work if the reason is missing. | Add "Mime it if missing." or cut the plan line. Two words of room are left under 450. |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 1 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
-See the SOFT lines: page, plan and row should use the same words. Nothing blocks.
+Nothing.
 
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 30 s to show the scene, six x 45 s = 4 min 30 s (5 min), then 30 s model and two 45 s retries (2 min): 7 of 7. The six answer privately. The retry comes after the marked answers and is now called practice.
-- Day: 1 + 2 + 12 + 8 + 7 = 30.
-- Teacher words: 448 of 450.
-- Page, unit plan (E132 entry and day 132) and item rows read side by side: prompts, keys and minutes agree, apart from the SOFT lines above.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 1+2+12+8+7 = 30, the same as the day's row in days.csv.
+- Exit: 6 x 45 s = 4 1/2 of the 5 min, then closing 30 s + 2 x 45 s = 2 min, 7 of 7. Visits: 6 x 2 = 12 and 4 x 2 = 8 min; each 20+40+20+40 = 120 s.
+- Teacher words: room part 333 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u05-1/d132.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s05-X132 | :30, 34, 40 | Scene 132 and the two place names read at :44. Clock and plant mover are not used earlier; the wall-job model at :46 comes after the exit. |
+| X132 | d130.md:26, 30; d132.md:30, 34 | d132.md:44 names only outdoor time and the walkway, no benefit. The modeled reason at d132.md:46 comes after the private exit. |
 
 ## Late leans
-k-ss-inform on social-studies:ssk-goods-services-money (week 27, during the unit): (d) stands. The unit plan's "Late leans" note keeps class jobs and "a new thing" and "help" until the host opens. A child can do this exit without it.
+None of its own. See section 5.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:132": {"courses/english-language-development-grades-k-to-2/u05-1/d132.md": "425268cd1dc4ab9a"}} -->

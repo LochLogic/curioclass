@@ -2,56 +2,88 @@ STATUS: PASS
 Line: delta section:english-language-development-grades-k-to-2:1.1
 RIPPLE: none
 
-The change puts the move every child shows before partner talk, hears sampled children alone, keeps the bookend unnamed, takes the tray off the listening outline and redraws the bed for Sheet 17. The plan, opener, days and rows agree. The opener (line 31) now says every shared move comes "at once before any partner talk, and you scan all 30", the same as u01-1.md:150. Of the 33 files in the packet, 32 match its hashes. opener.md was edited after the packet was made, so I judged the file on disk.
+Second full read, from disk, with the changed opener. The E6 direction no longer names its answer and matches day 6. The opener paragraph "Listen and respond" agrees with u01-1.md:150 (all show at once where a move exists, scan 30, then trade), and its rosters, withdrawal days and error moves agree with the plan. The minutes work for 30 children.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/english-language-development-grades-k-to-2/u01-1.md:150 | SOFT | Days 3, 12 and 13 rightly place the shared move last, because it answers the final cue (lines 188, 302, 314). The general rule has no exception for them. | After "eyes on their own work," add "or on the last cue when that cue is the move (days 3, 12 and 13)," |
-| docs/courses/english-language-development-grades-k-to-2/u01-1.md:227 | SOFT | Day 7 clears the practice strips before the reveal and day 6 does not, so "It has wheels" may still be laid out when children pick chunks. | "First every child mixes the chunks, picks some to start the line, ..." |
-| docs/courses/english-language-development-grades-k-to-2/u01-1.md:28 | SOFT | "Keep a spare tray panel for the I2 question at 3 and 4" is on d028.md:72 but not on the plan's day 28 line (494). | On line 494 after "Offer loose feature pictures and question marks for independent assembly." add "At 3 and 4 show the spare tray panel." |
+| docs/courses/english-language-development-grades-k-to-2/u01-1.md:150 | SOFT | Exits on days 16, 18, 19, 21, 22, 23 and 25 are answered by everyone in pairs but seen only for the sampled children, though several have a part a child could touch. docs/courses/english-language-development-grades-k-to-2/DEFAULTS.md:10 and the opener ask for a move every child shows at once where one exists. | Add one silent point, touch or mime before the trade on those days. The day reports give wording for each. |
+| docs/courses/english-language-development-grades-k-to-2/u01-1.md:265 | SOFT | The plan line names the keyed color. Day 9 words it neutrally ("the matching block card"), so no child hears it. | Change "the red block card" to "the matching block card". |
+| docs/courses/english-language-development-grades-k-to-2/u01-1.md:277 | SOFT | The plan line names the keyed color and size. Day 10 words it neutrally, so no child hears it. | Change "a yellow swatch and shows small with two hands" to "the matching swatch and shows big or small with two hands". |
 
 ## Counts
 
-FIRM 0. SOFT 3.
-
-## Late leans
-
-- k-la-inform on ela:ek-sentences (first taught week 8): (d) stands as written. Line 12 says ELA teaches it later and supplies the sentence on day 6. No scored question asks for capitals, end marks or a written sentence. E6, E7, T and W are met by speech, drawing or labels.
-- k-si-inform on ela:ek-describe-aloud (first taught week 8): (d) stands as written. Line 12 supplies the oral description on day 1. M and T ask for name, color, part and use, all taught here by day 9.
-- k-la-inform on ela:ek-inform and ela:ek-main-topic (week 2, during the unit): (d) stands as written. Line 12 models them on days 4 and 5, before E4, E5 and I1.
-- No scored question in this section leans on something the core subject teaches later.
+FIRM 0, SOFT 3.
 
 ## For the layer above
 
-s01.md already carries the unnamed object for W and a plain outline that shows neither color nor cups. Nothing to change.
+None.
 
 ## For the lower layers
 
-d028.md already has the spare tray panel (line 72). d006.md: mix the chunks before the exit.
+None that must change. The outline print file was older than its source at the first read.
 
-## Checked
+## Checked (with the numbers)
 
-Stems in the plan match the rows for the reworded cues: E14a, E17, R30 fact cue, R30 direction and W (data/plans/english-language-development-grades-k-to-2/items.csv:24, 30, 50, 53, 66). Pictures viewed: outline.md is an empty table with no tray, sheet17.md shows a bed with a dot on the pillow, a blanket and a blank tag, sheet11.md shows the three flags.
+- Day 1: about 1 min draw and scan of 30, 90 s swap (2 x 45 s, the aside pair heard in the same 90 s), then the model: inside 5.
+- Day 2: about 1 min draw and scan of 30, 90 s swap with one pair aside, then the model: inside 5.
+- Day 5: 90 s for the slip, then 2 cues x 90 s = 3 min, total 4½ of 5; marking 30 x 10 s = 5 min after class.
+- Day 6: about 1 min build and scan of 30, 90 s swap with one pair aside and dictation: inside 5.
+- Day 7: about 1 min draw and scan of 30, 90 s swap with one pair aside: inside 5.
+- Day 9: about 1 min show and scan of 30, then 3 cues x 2 x 30 s = 3 min, total 4 of 5.
+- Day 10: about 1 min show and scan of 30, then 2 cues x 90 s = 3 min, total 4 of 5.
+- Day 11: 1 min circle and scan of 30, 90 s swap with one pair aside: 2½ of 5.
+- Day 12: 90 s for the first cue in pairs, then 30 placements x 5 s = 2½ min, total 4 of 5.
+- Day 13: 2 cues x 90 s = 3 min, then 30 placements x 3 s = 1½ min, total 4½ of 5.
+- Day 14: 1 min draw, 1 min scan, 3 cues x 2 x 30 s = 3 min: exactly 5 of 5.
+- Day 16: 3 cues x 90 s = 4½ min plus 30 s of switches: exactly 5 of 5.
+- Day 17: about 1 min placing, 4 children x 30 s = 2 min, 2 min exchange, then collect: inside 6; marking 30 x 10 s = 5 min.
+- Day 18: 30 s reveal, 6 x 45 s = 4½ min, 3 min clean-up with its first minute shared: 7 of 7; sort 15 records x 20 s = 5 min after class.
+- Day 19: 1 min read and set up, 3 cues x 90 s = 4½ min: 5½ of 6.
+- Day 21: 3 cues x 90 s = 4½ of 5.
+- Day 22: 6 x 45 s = 4½ of 5.
+- Day 23: 2 cues x 90 s = 3 min plus 90 s for the second pair: 4½ of 6.
+- Day 25: 3 cues x 90 s = 4½ of 5.
+- Day 26: 2 min to fix, 6 x 45 s = 4½ min, 30 s to collect: 7 of 7; marking 30 x 10 s = 5 min.
+- Day 27: 1 min guess, 90 s swap with one pair aside, 2½ min contrast and retry, 2 min clear: 7 of 7; ten visits x 30 s = 5 min marking; visits 10 x 120 s = 20 min.
+- Day 28: 2 + 5 + 4 + 1 + 17 + 1 = 30; listening 1 min + 4 rows x 1 min; T 10 x 100 s = 16 min 40 s of 17.
+- Day 29: 2 + 17 + 9 + 2 = 30; T for the last ten 10 x 100 s = 16 min 40 s of 17; dictations 8 x 45 s = 6 of 9.
+- Day 30: 3 + 12 + 8 + 7 = 30; exit ½ min + 6 x 45 s (4½ min) + 2 min = 7 of 7.
+- Opener: 15 children each on days 15 and 18, ten each on days 27 to 29 = 30 both times.
 
-Line numbers are in u01-1.md.
+| Day | Taught (file:line) | Not copyable (place looked) |
+|---|---|---|
+| 1 | d001.md:33, 41 (visible clues) | snake is covered until d001.md:49; no card or caption names a clue; picture bank carries no target |
+| 2 | d002.md:29, 33, 39 (say back one thing) | the strap is heard once at d002.md:47, which is the task; pictures are hidden first |
+| 5 | d005.md:30, 40 (topic and facts on a map) | facts are heard only, no picture or map of the boat shown; X5c repeats the first fact alone to the teacher, so it is not taken from a partner |
+| 6 | d006.md:29, 39 (recast with it) | the direction at d006.md:47 now names neither the chunks nor the part before the child shows; the scan line is the teacher's look-for. The dinosaur is covered. The finished "It has wheels" line from On your own can still be on the table, see SOFT |
+| 7 | d007.md:29, 33 to 35 (It has) | strips are cleared at d007.md:43; the starter is in the question by design and the part is the child's own |
+| 9 | d009.md:29, 33, 39 (color and use) | stamp is pointed to and not named; block cards show every color choice |
+| 10 | d010.md:29, 35 and d009.md:29 (color and size) | swatches carry every choice; both hand signs, small and big, are given, so neither is favored |
+| 11 | d011.md:29, 33 to 35 (a clue that rules others out) | Sheet 11 has no caption; the flag is pointed to without speaking |
+| 12 | d012.md:29, 33, 39 (direct a move, beside) | tables cleared at d012.md:47; both props reset before the second cue; eyes on own tub |
+| 13 | d013.md:29, 35 | props reset before the last cue; the partner has not said "next to" |
+| 14 | d014.md:29, 35 (two facts from a map) | robot is turned away; maps are gone at d014.md:39 |
+| 16 | d016.md:29, 35 (title and part labels) | page is covered at d016.md:43; the rocket carries no words |
+| 17 | d017.md:30, 34, 40 (link a name tag) | sheet17.md rendered and looked at: bed, white pillow with one black dot, yellow blanket, blank tag, no words; word cards hidden at d017.md:48. The dot marks the part, the child must supply "pillow" |
+| 18 | d018.md:29, 35 (a part fact) | bag is covered until d018.md:43; no card names its parts |
+| 19 | d019.md:27, 33 to 35 (topic and facts by ear) | maps cleared at d019.md:43; the fan page is heard, not shown |
+| 21 | d021.md:29, 33 (a clue for a hidden listener) | the crown is seen by the speaker only; each sampled child gives the clue again to the teacher alone |
+| 22 | d022.md:29, 35 (a part or a use) | chunks cleared at d022.md:43; Sheet 22 has no caption |
+| 23 | d023.md:29 (the job of It has) | the contrast of jobs is held until after the answers, d023.md:45 |
+| 25 | d025.md:29, 35 (topic and two facts) | Sheet 25 has no caption; the first fact is repeated alone to the teacher |
+| 26 | d026.md:30, 40 and d017.md:30 (repair a link) | Sheet 26 prints only "pocket", the given label; the wrong link is not named aloud |
+| 27 | d027.md:29, 33 (a clue without the name) | each speaker peeks privately and there is no choice list, d027.md:41 |
+| 28 | topic d004.md:30; asking for a question d005.md:34 to 38 and d019.md:33 to 35; use d009.md:29; placing d012.md:29; T facts d015.md, d018.md:29, d025.md:29; W labels d020.md, d024.md, d026.md:30 | outline.md judged from its source: an empty table drawing, no tray, color or cups, so it cannot answer a listening row. The built outline PDF is older than the source and needs rebuilding. W says "this object" and does not name it |
+| 29 | same lines as day 28 | the W prompt points and does not name the object; feedback cue gives no answer |
+| 30 | d030.md:29 (guided repair) and d021.md:29 | "What part did you hear about?" accepts the knobs or the door, both true to the line read; repair cards are cleared first |
 
-| Exits the change touches | Taught or practised at | Places looked for a copyable answer | Result |
-|---|---|---|---|
-| E1, E2 | 159 to 161; 172 to 174 | Center toys, puppet, scrap paper | Not given |
-| E5, E6, E7 | 210 to 212; 223 to 226; 236 to 238 | Map, chunks, picture cards | Fact not given. E6 pattern visible, SOFT |
-| E9, E10, E11 | 261 to 263; 274 to 276; 286 to 288 | Swatches and block cards, Sheets 10 and 11 | Not given. Swatches offer several colors |
-| E12, E13, E14 | 298 to 300; 311 to 313; 323 to 325 | Props, maps turned over and covered | Not given |
-| E16, E17, E18 | 346 to 348; 358 to 361; 371 to 373 | Class bus page, label cards (bus, cart, wheel, door), Sheet 17 | Not given |
-| E19, E21, E22, E23 | 383 to 385; 407 to 409; 419 to 421; 431 to 433 | Word strips, maps, Sheet 22 | Not given. Strips cleared |
-| E25, E26, E27, R30 | 455 to 457; 467 to 469; 479 to 481; 517 to 518 | Picture bank, Sheets 25, 26 and 30 | Not given |
-| I1, W | 210, 197; 397, 445 | outline.md, listen.md, line 492 "do not name it" | Tray no longer on the outline. Bookend never named to children |
+## Late leans
 
-Minutes, one adult and 30 children:
-- One cue: scan about 1 + swap 1.5 = 2.5 of 5 (days 1, 2, 7, 11).
-- Day 5: 1.5 + 2 x 1.5 = 4.5 of 5. Day 9: 1 + 3 x 1 = 4 of 5. Day 10: 1 + 2 x 1.5 = 4 of 5.
-- Day 14: 1 + 3 x 1 = 4 of 5. Days 16, 21, 25: 3 x 1.5 = 4.5 of 5, with 0.5 for changes on day 16.
-- Day 19: 1 + 4.5 = 5.5 of 6. Day 23: 2 x 1.5 + 1.5 for the second pair = 4.5 of 6.
-- Six heard alone: 6 x 45 s = 4.5. Day 18: 0.5 + 4.5, then the last 2 of cleanup = 7. Day 22: 4.5 of 5. Day 26: 2 + 4.5 = 6.5 of 7. Day 30: 0.5 + 4.5 + 2 = 7.
+- ek-describe-aloud (ELA unit 2, week 8, after this unit ends; used on days 1 and 2). It stands: the teacher models describing aloud on those pages (d001.md:33, d002.md:29) and u01-1.md:12 says so. A child can do it without.
+- ek-sentences (ELA unit 2, week 8, after this unit ends; used from day 6). It stands: "It has" is taught whole on day 6 (d006.md:29, 39). A child can do it without.
+- ek-main-topic and ek-inform (ELA unit 1, week 2, first used here in week 1). Overlap only: modelled here on days 4 and 5 before either is assumed.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"section:english-language-development-grades-k-to-2:1.1": {"courses/english-language-development-grades-k-to-2/u01-1/bank.md": "a2023bdc50f84b32", "courses/english-language-development-grades-k-to-2/u01-1/blocks.md": "0f7d46c4cf606d04", "courses/english-language-development-grades-k-to-2/u01-1/bus.md": "d1a07de1f07902d9", "courses/english-language-development-grades-k-to-2/u01-1/centers.md": "582b953224ebb9fb", "courses/english-language-development-grades-k-to-2/u01-1/checklist.md": "027e670d6ef39bda", "courses/english-language-development-grades-k-to-2/u01-1/chunks.md": "6fd8e0f1c33205a8", "courses/english-language-development-grades-k-to-2/u01-1/family.md": "8909045428794f1a", "courses/english-language-development-grades-k-to-2/u01-1/gestures.md": "895e1f81be945970", "courses/english-language-development-grades-k-to-2/u01-1/labels.md": "42a417941fa52808", "courses/english-language-development-grades-k-to-2/u01-1/listen.md": "9c51910b435a82f0", "courses/english-language-development-grades-k-to-2/u01-1/map.md": "4badac4ec2954007", "courses/english-language-development-grades-k-to-2/u01-1/maps.md": "c3a87a93335e885d", "courses/english-language-development-grades-k-to-2/u01-1/motion.md": "bca2e1631d4ada5e", "courses/english-language-development-grades-k-to-2/u01-1/opener.md": "4b7945b86beb7266", "courses/english-language-development-grades-k-to-2/u01-1/outline.md": "f95f33ad41370400", "courses/english-language-development-grades-k-to-2/u01-1/parts.md": "ac1d9b2b3d55b83a", "courses/english-language-development-grades-k-to-2/u01-1/record.md": "37989a970f1499d9", "courses/english-language-development-grades-k-to-2/u01-1/sheet10.md": "166fc13fda9afd3b", "courses/english-language-development-grades-k-to-2/u01-1/sheet11.md": "eac614cf10c784c0", "courses/english-language-development-grades-k-to-2/u01-1/sheet17.md": "3615312f0c6596a8", "courses/english-language-development-grades-k-to-2/u01-1/sheet20.md": "05b73cbe5202e678", "courses/english-language-development-grades-k-to-2/u01-1/sheet22.md": "747760bfb0e2729f", "courses/english-language-development-grades-k-to-2/u01-1/sheet25.md": "968fd1d331589d44", "courses/english-language-development-grades-k-to-2/u01-1/sheet26.md": "50c5fab189c44dd5", "courses/english-language-development-grades-k-to-2/u01-1/sheet30.md": "1d62d0732b2f36c8", "courses/english-language-development-grades-k-to-2/u01-1/sheet4.md": "83512512ac628ce9", "courses/english-language-development-grades-k-to-2/u01-1/sheet8.md": "9d1abd8cb5ee4fe7", "courses/english-language-development-grades-k-to-2/u01-1/sheet9.md": "1852a8758c587c0d", "courses/english-language-development-grades-k-to-2/u01-1/tiles.md": "6da751466439b802", "courses/english-language-development-grades-k-to-2/u01-1/top.md": "06e5a44ac35eebb1", "courses/english-language-development-grades-k-to-2/u01-1/use.md": "6cfbb0062694e95c", "courses/english-language-development-grades-k-to-2/u01-1/word.md": "2c6c986ba749fe15", "docs/courses/english-language-development-grades-k-to-2/u01-1.md": "1f4725fa099d4dda"}} -->

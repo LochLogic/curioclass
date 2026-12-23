@@ -2,31 +2,28 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:74
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: two pairs are heard, each child alone out of the partner's hearing. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Has and have, needs and have are contrasted, then new pictures are used with each child alone.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u03-1/d074.md:34 | SOFT | "Contrast both again" no longer says what both are. | "Contrast has and have again." |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: 0 FIRM, 1 SOFT.
 
-## Late leans
-This day runs without the later science lesson: weather days do not use it, and needs days teach from pictures or take the weather route.
+For the layer above: none.
 
-## For the layer above
-None.
+For the lower layers: none.
 
-## For the lower layers
-None.
+Checked:
 
-## Checked
-- Exit order and minutes: 2 min + four children x two turns x 45 s = 6 min + 2 min = 10 of 10.
-- Who hears what first: two pairs are heard, each child alone out of the partner's hearing.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+| Check | Result |
+|---|---|
+| Taught before asked | d074:30, practised at 38. Light as a need: d073:30. |
+| Not copyable | All loose pieces are read, including ones that do not fit (d074:46). |
+| Minutes and numbers | 2 + 4 children x 2 answers x 45 s = 6, + 2 = 10. |
+| Teacher words | 449 of 450 |
 
-| Exit | Taught (file:line) | Not copyable: places looked |
-|---|---|---|
-| day 74, courses/english-language-development-grades-k-to-2/u03-1/d074.md:46 | courses/english-language-development-grades-k-to-2/u03-1/d074.md:30-38 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+Late leans: See section.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:74": {"courses/english-language-development-grades-k-to-2/u03-1/d074.md": "b61694b045ab1e6d"}} -->

@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:27
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: one pair is taken aside and each child is heard alone. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 1.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| none | | No findings. | |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The unit leans (ek-sentences and ek-describe-aloud, week 8) do not stop a child: oral description starts on day 1 here and the sentence on day 6.
+FIRM 0, SOFT 0.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: guess 1 min + pair 90 s + retry 2 min 30 s + cleanup 2 min = 7 of 7; visits ten x 120 s = 20 min.
-- Who hears what first: one pair is taken aside and each child is heard alone.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 1 + 2 + 15 + 5 + 7 = 30.
+- Exit: 1 min guess, 90 s swap with one pair aside, 2½ min contrast and retry, 2 min clear: 7 of 7; ten visits x 30 s = 5 min marking; visits 10 x 120 s = 20 min.
+- Teacher words in the room part (own count, item stems left out): 368, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 27, courses/english-language-development-grades-k-to-2/u01-1/d027.md:41 | courses/english-language-development-grades-k-to-2/u01-1/d027.md:29-33 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s01-X27 | d027.md:29, 33 (a clue without the name) | each speaker peeks privately and there is no choice list, d027.md:41 |
+
+## Late leans
+
+None of its own. See section 1.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:27": {"courses/english-language-development-grades-k-to-2/u01-1/d027.md": "a1793d99f0dbb6de"}} -->

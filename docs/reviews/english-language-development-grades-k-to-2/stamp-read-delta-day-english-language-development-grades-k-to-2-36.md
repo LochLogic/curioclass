@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:36
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the four are heard privately, out of partners' hearing, while others trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 2.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u02-1/d036.md:67 | SOFT | Turning the cue labels over is only in Words and supports, away from the exit it protects. | Start d036.md:42 with "Turn the cue labels over." |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The overlaps (ek-describe-aloud, ek-retell, ek-narrate) are taught here directly.
+FIRM 0, SOFT 1.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: 1 min + four children x two prompts x 45 s = 6 min, 7 of 7.
-- Who hears what first: the four are heard privately, out of partners' hearing, while others trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 5 + 8 + 5 + 7 = 30.
+- Exit: 1 min + 4 children x 2 cues x 45 s = 6 min: 7 of 7.
+- Teacher words in the room part (own count, item stems left out): 315, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 36, courses/english-language-development-grades-k-to-2/u02-1/d036.md:42-44 | courses/english-language-development-grades-k-to-2/u02-1/d036.md:28-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s02-X36a, s02-X36b | d036.md:30, 34 (stages and their time words) | stage cards show all three choices; cue labels are turned over for recall, d036.md:67; the story is heard |
+
+## Late leans
+
+None of its own. See section 2.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:36": {"courses/english-language-development-grades-k-to-2/u02-1/d036.md": "41f4d9e9ece9a6e7"}} -->

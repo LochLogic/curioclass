@@ -2,31 +2,41 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:43
 RIPPLE: none
 
-The change puts the sampled child ahead of the partner talk. On disk: the six are heard privately, out of partners' hearing, while the other 24 trade. The small cuts dropped only repeated or stage-direction words; nothing a teacher needs is gone.
+Read the whole page on disk, with section 2.1 and its unit first. It can be taught to 30 children as written, in its minutes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/english-language-development-grades-k-to-2/u02-1/d043.md:42 | SOFT | Every child answers in the trade, but only the sampled children are seen. docs/courses/english-language-development-grades-k-to-2/DEFAULTS.md:10 asks for a move every child shows at once. The day still runs and tomorrow's warm-up retries with everyone. | Have every child touch the detail they will add before the trade; scan. |
 
-Counts: 0 FIRM, 0 SOFT
+## Counts
 
-## Late leans
-This day uses only what the unit has taught by now. The overlaps (ek-describe-aloud, ek-retell, ek-narrate) are taught here directly.
+FIRM 0, SOFT 1.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
+
 None.
 
-## Checked
-- Exit order and minutes: six children x 45 s = 4 min 30 s of 7.
-- Who hears what first: the six are heard privately, out of partners' hearing, while the other 24 trade.
-- Page, section plan, unit plan and item rows (data/plans/english-language-development-grades-k-to-2/items.csv) agree on cue, key and order.
+## Checked (with the numbers)
 
-| Exit | Taught (file:line) | Not copyable: places looked |
+- Day minutes: 5 + 5 + 8 + 5 + 7 = 30.
+- Exit: 6 x 45 s = 4½ of 7.
+- Teacher words in the room part (own count, item stems left out): 297, cap 450.
+- Section plan, unit row, day page and item rows compared for the changed lines.
+- Changed cards: none used by this day.
+
+| Exit or task | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| day 43, courses/english-language-development-grades-k-to-2/u02-1/d043.md:42 | courses/english-language-development-grades-k-to-2/u02-1/d043.md:28-34 | Exit read-aloud lines, student page, Words and supports, the frames and word cards still out, and the exit picture sheet where the day has one. None gives the answer. |
+| s02-X43 | d043.md:30, 34 (what the listener could not see) | the wider view is unmarked and opened by each speaker alone; the puppet does not say what it missed; any true detail with the need now counts, so a sound answer is not marked wrong |
+
+## Late leans
+
+None of its own. See section 2.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:43": {"courses/english-language-development-grades-k-to-2/u02-1/d043.md": "598136b89842153d"}} -->

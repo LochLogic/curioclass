@@ -2,13 +2,14 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:131
 RIPPLE: none
 
-The change moves the marked children to the front of the exit: they answer on their own before a partner's answer can reach them. I read the whole page with its unit plan, section and rows. The exit runs in its minutes, the skill is taught first and nothing in view or read aloud gives the answer.
+Six children answer alone before any trade, on two new room jobs. The day can be taught as written.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | - | Nothing to fix. | - |
+| (none) | | No finding. | |
 
-Counts: 0 FIRM, 0 SOFT.
+## Counts
+FIRM 0, SOFT 0.
 
 ## For the layer above
 Nothing.
@@ -16,19 +17,20 @@ Nothing.
 ## For the lower layers
 Nothing.
 
-## Checked
-- Exit minutes: 2 min to read the pieces, six x 45 s = 4 min 30 s, 90 s to plan and put away: 8 of 8. The six are heard privately before any partner answer reaches them.
-- Day: 5 + 4 + 8 + 5 + 8 = 30.
-- Teacher words: 448 of 450.
-- Page, unit plan (E131 entry and day 131) and item rows read side by side: prompts, keys and minutes agree.
-- Text on disk matches the packet's "+" side.
+## Checked (with the numbers)
+- Minutes: 5+4+8+5+8 = 30, the same as the day's row in days.csv.
+- Exit: 2 min reading + 6 x 45 s (4 1/2) = 6 1/2 of 8. Warm-up 1+3+1 = 5. Partners 3+3+2 = 8.
+- Teacher words: room part 334 by my count, cap 450.
+- Exit item rows compared with the page cues and keys. Changed cards: none in the packet.
 
-| Exit | Taught or practiced (courses/english-language-development-grades-k-to-2/u05-1/d131.md) | Not copyable: where I looked |
+| Exit | Taught (file:line) | Not copyable (place looked) |
 |---|---|---|
-| s05-X131 | :26, 30, 34, 38 | Scene 131, the loose pieces and the words read at :42. Pieces are read mixed, with extras and both helpers, so no order or choice is given. Practice used the book and plant helpers. |
+| X131 | d130.md:26, 30; d131.md:26, 30, 34 | Models are cleared at d131.md:42. The word list is mixed and serves both helpers. Levels 5 and 6 get blanks. |
 
 ## Late leans
-k-ss-inform on social-studies:ssk-goods-services-money (week 27, during the unit): (d) stands. The unit plan's "Late leans" note keeps class jobs and "a new thing" and "help" until the host opens. A child can do this exit without it.
+None of its own. See section 5.1.
+
+(The packet has no footer.)
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:131": {"courses/english-language-development-grades-k-to-2/u05-1/d131.md": "dd62907bfb002932"}} -->
