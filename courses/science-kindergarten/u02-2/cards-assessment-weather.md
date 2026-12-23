@@ -28,6 +28,6 @@ Three day cards, 16, 17 and 18 September 2024, each with a morning panel and an 
 
 ## W3a and W3b: two months
 
-Two rows of rain squares. September: squares dated 4, 5, 15, 17, 21 and 22. October: squares dated 18 and 21 October 2024.
+Two rows of rain squares. September: squares dated 4, 5, 15, 17, 21 and 22. October: squares dated 18 and 21 October 2024. Both rows start at the same left edge.
 **W3a spoken:** "Here is the row of rainy days for September and the row for October. Which month has more rainy days? Touch it."
 **W3b spoken:** "Show me how you know."

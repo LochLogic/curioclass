@@ -29,4 +29,4 @@ Finish your evidence record. Use your draft, the question on it and sources A, B
 
 **(e) Write your recommendation. Join what science has learned, what the distributor needs and what this town has. Say what you still need to find out.**
 
-<div style="min-height:1.05in;border:1px dashed #333"></div>
+<div style="min-height:.85in;border:1px dashed #333"></div>

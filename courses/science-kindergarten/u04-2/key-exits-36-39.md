@@ -34,7 +34,7 @@ Day 39. Show a changed part beside what it provides. Then use the two spaces on 
 ## Day 37
 
 - **X37a** asks: Invented for practice. A keeper's cottage on a hill, with a rain tank piped through a filter to the kitchen tap, a vegetable plot, a woodpile and the sea. Touch where the keeper gets drinking water.
-  - Answer: The rain tank, or the kitchen tap it feeds. Saying the house makes the water, is error F.
+  - Answer: The rain tank, or the kitchen tap it feeds. Saying the house makes the water is error F.
   - Wrong: Touches the cottage and says the house makes the water. (error F, leaves out the source of the water)
 - **X37b** asks: Same picture. Tell me one more thing from the land that the keeper uses.
   - Answer: The vegetable plot or the woodpile. Saying a house means people need nothing from nature is error F; saying nothing is not yet seen, no letter.
