@@ -38,7 +38,7 @@ Go in question order, and write the letter of the first wrong answer on this lis
 
 - **Item 1.** Write B if the two amounts trade places, as in "9 is 7 times as many as 63." Write A for 4 + 13 = 17.
 - **Item 2.** Write A if "times as many" was added or taken away, as in 23, 88 or 48. Write B for 768. Write C for "7 squares." Write I for 350 in part (d).
-- **Item 3.** Write D if only the unit was changed, as in 5 ounces. Write E if one number was used for every pair, as in 500 ounces. The look-for for each pair of rows allows one slip. For row 7, only a fact slip.
+- **Item 3.** Write D if only the unit was changed, as in 5 ounces. Write E if one number was used for every pair, as in 500 ounces. The look-for for each pair of rows allows one wrong circle or one slip with a fact, but not a wrong unit size. Row 7 allows one slip with a fact only.
 
 One slip with a basic fact gets the note "fact" and no letter.
 
