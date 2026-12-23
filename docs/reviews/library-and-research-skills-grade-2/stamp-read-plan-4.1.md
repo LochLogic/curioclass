@@ -1,0 +1,56 @@
+STATUS: PASS
+Line: section library-and-research-skills-grade-2 4.1
+
+Third look, at the text on disk after the second fixes. No fault stands, FIRM or SOFT. The four section edits from the second read are in place. Line 60 now allows the teammate round that day 22 runs. Line 11 says what the teacher does with a personal question at the station. The day 23 Warm-up hands out the reply sheet (line 136). Letters H to L point to the unit register (line 81). Every day adds to 25 in at most six parts.
+
+## Exits
+
+| Item | Taught at | Answer seen or heard before | Solved key |
+|---|---|---|---|
+| E21 | Lines 102, 105 | No. Each child's cues are saved before a partner speaks | Two different questions the caretaker could answer. Sound |
+| E22 | Lines 119, 123 | No. The private mark comes first and is what is judged | The person and the act in the last exchange. Sound |
+| E23 | Lines 138 to 141 | No. The leaves stay shut and repeat no page or reply | A long spout to the roots, B cloth clipped to a frame, C guard around the stem. Bee A over tall flowers, B around a basket, C through an arch. Sound |
+| 1 pair product | Lines 102, 141, 156 | No | One book finding, one interview finding, a matching picture, two credits. Sound |
+| 2 and E24 | Line 140 | No. Listeners sketch before talk | As E23, for the other pair's leaf. Sound |
+| 3 look back | Line 140 | No. The speaker marks the step first | A step that went well, a step to change. Sound |
+| 4 | Line 140, day 24 | No | Folding paper into packets, or a dot on pea packets. Sound |
+| 5 | Lines 102, 121, 123 | No. Waiting trios are out of hearing | Two planned questions and a follow-up on a reply. Sound |
+| 6 | Line 124 | No. Each child names a different member | A member and a true act. Sound |
+| Day 26, six tasks | Line 186 | No. The first response is saved before talk | A tie to the fence. *Vine Watch* by the garden club. A new question about the tie. Either event. A change to a checking step. Drew the loop or showed where the tie went. All sound |
+
+## Minutes
+
+| Day | Parts | Inside the parts |
+|---|---|---|
+| 21 | 4 + 5 + 2 + 6 + 2 + 6 = 25 | Warm-up 2 + 1 + 1. Exit 1 + 4 × 45 seconds + 2. After class 30 × 20 seconds = 10 |
+| 22 | 5 + 1 + 5 + 2 + 9 + 3 = 25 | Frames 10 × 12 seconds = 2. Interview 20 + 500 + 20 seconds = 9. Exit 4 × 45 seconds = 3, with nothing spare. After class 30 × 10 seconds = 5, plus the reply sheet |
+| 23 | 4 + 1 + 6 + 3 + 5 + 6 = 25 | Exit 1 + 3 + 2. After class 15 × 40 seconds = 10 |
+| 24 | 4 + 1 + 2 + 6 + 9 + 3 = 25 | Exchange 90 seconds + 6 × 45 seconds = 6. Check 30 × 16 seconds + 1 = 9. After class 7½ |
+| 25 | 3 + 3 + 1 + 15 + 3 = 25 | A trio 45 + 30 + 15 = 90 seconds. After class 7½ |
+| 26 | 3 + 5 + 8 + 6 + 3 = 25 | Fix and fresh try 2 + 1 + 2 + 1 = 6. Exit 90 + 90 seconds = 3. After class 10 |
+
+On your own on days 22 to 24 is 5 + 5 + 11 = 21 of 75 minutes, above the project floor of 15.
+
+## For the layer above
+
+- The two days.csv timing notes, for days 22 and 25, are with the lead and are not counted here.
+- Unit plan: nothing open.
+
+## Checked and not checked
+
+Checked: the whole section plan and unit plan on disk, the list of changes, and the day rows, DEFAULTS.md, ENGINES.md, voice.txt, progression rows and earlier plans from the first read. No outside page is named as a source of facts, so none was opened. Not checked: the host courses' own plans.
+
+## Late leans
+
+- Picture leaves, book versions, role strips, folds, checklist and the retry page are not made.
+- Day 21 leans on the flower show report and schedule, and day 23 on the box mat and credit line. Those units are planned, not taught.
+- With a real visitor the leaf may need redrawing between days 22 and 23.
+- Day 22 has no part to drop if class runs late. Day 21's Partners holds 2 minutes, half a minute under a tenth of the day.
+- On day 26 up to six prompts are read by group in one minute. It fits only if each is read once.
+- Children do not plan a question of their own before day 21's exit. They finish two question frames.
+
+## Fixes
+
+None open. Every row from the first and second reads is on disk.
+
+<!-- read-hashes {"section:library-and-research-skills-grade-2:4.1": {"docs/courses/library-and-research-skills-grade-2/u04-1.md": "560cce85c8eeecf1"}} -->
