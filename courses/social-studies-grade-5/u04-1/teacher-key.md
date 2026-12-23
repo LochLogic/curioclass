@@ -132,7 +132,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Valley Forge: southeastern Pennsylvania. Yorktown: eastern Virginia. Accept appropriate approximate placements.
   - Wrong: Valley Forge is in Virginia; Yorktown is in Pennsylvania. (error X, Location reversal; extend geographic repair beyond the original two places)
 - **X48b** asks: Explain each site's event and effect.
-  - Answer: Valley Forge was a winter camp with shortages and illness; training improved army coordination. Yorktown was a siege: American and French armies and French naval support forced Cornwallis to surrender in 1781. Not required: peace followed in 1783. Mark wrong only a claim that the surrender ended the whole war at once.
+  - Answer: Valley Forge was a winter camp with shortages and illness; training improved army coordination. Yorktown was a siege: American and French armies and French naval support forced Cornwallis to surrender in 1781. Not required: peace followed in 1783. About peace, mark wrong only a claim that the surrender ended the whole war at once.
   - Wrong: Valley Forge was a battle. (error C, Confuses camp with battle)
   - Wrong: Yorktown ended all fighting immediately. (error L, One force surrendered; peace was broader)
 - **P48** asks: Annotate one Valley Forge supply difficulty.
@@ -153,14 +153,14 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 50
 
-- **X50a** asks: Each sentence below is false. For each one, write what was true and the Packet E50 fact that proves it. A. Ancestry decided sides. B. All colonists supported independence. C. Native nations all supported Britain. D. Every Black fighter was enslaved and gained freedom.
+- **X50a** asks: Each sentence below is false. For each one, write what was true and the Packet E50 fact that corrects it. A. Ancestry decided sides. B. All colonists supported independence. C. Native nations all supported Britain. D. Every Black fighter was enslaved and gained freedom.
   - Answer: A. Ancestry did not decide. Black people fought on both sides, colonists chose differently, and Haudenosaunee nations chose differently. Any one of these is enough. B. One household supported Britain and another avoided both armies. C. Oneida allies helped American forces. D. Some Black fighters were free, and service did not ensure freedom. Each fact must be joined to the sentence it corrects. The packet copied without that match does not meet a step.
   - Wrong: Every Native nation supported Britain. (error D, Erases distinct sovereign decisions)
   - Wrong: Every Black fighter gained freedom. (error M, Military participation does not prove an outcome)
   - Wrong: All colonists wanted independence. (error S, Erases loyal and neutral colonists)
   - Wrong: All Black fighters were enslaved. (error U, Erases free Black participants)
-- **X50b** asks: Use the second household in Packet E50. Explain why avoiding armies does not establish indifference.
-  - Answer: The invented household explicitly seeks safety; avoiding armies does not prove indifference. Where no motive is supplied, motive remains unknown.
+- **X50b** asks: The second household in Packet E50 avoided both armies. Someone says, "They did not care about the war." Use the packet to explain why that is not proved.
+  - Answer: The household stayed out for safety. A family can care who wins and still want to keep its people safe. So staying out does not prove that they did not care. Where no reason is given, the reason is unknown.
   - Wrong: Neutral people did not care. (error N, Invents an unsupported motive)
 - **P50** asks: Annotate what remains unknown about the teaching household's motive.
   - Answer: The made-up notice says only that nobody enlisted; motive is unknown.
@@ -178,11 +178,11 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 52
 
-- **X52a** asks: In Timeline E52, the states approve the Articles and form a league. Why would states agree to this league?
-  - Answer: States sought common defense and cooperation while retaining substantial state authority after resisting distant government.
+- **X52a** asks: In Timeline E52, the states approve the Articles and form a league. Why would states agree to this league? Give one shared purpose, and tell what the states kept.
+  - Answer: States wanted to work together, for example to defend one another. Each state also kept most of its own power. One shared purpose is enough. Not required: that they had resisted a distant government.
   - Wrong: They wanted no government. (error F, A confederation is a government)
-- **X52b** asks: Explain one thing that government could accomplish.
-  - Answer: Congress could establish territorial government and a route to statehood, as the Northwest Ordinance shows. Defense, treaties, and other supported powers also count.
+- **X52b** asks: Explain one thing the league's government could accomplish. Tell what it would do for the states or for a territory.
+  - Answer: Congress could set up a government for a territory and a path to becoming a state, as the Northwest Ordinance did. Or it could organize defense so states helped protect one another, or make treaties for all the states. Naming the Ordinance without telling what it did does not meet the second step.
   - Wrong: Congress could directly tax every resident. (error T, States collected taxes for national contributions)
 - **P52** asks: Underline retained state authority in the teaching clause.
   - Answer: States retain powers not expressly delegated to the union.
@@ -233,7 +233,7 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 56
 
-- **X56a** asks: Using Pair E56, connect one promise to the event it can test.
+- **X56a** asks: Using Pair E56, connect one promise to the event it can test. Tell who acted.
   - Answer: Congress said government exists to protect life and liberty. American troops burned Onondaga homes and food in 1779. That event tests the promise, because the new nation's own army did the harm. The words alone do not show that the promise was kept.
   - Wrong: Independence immediately protected everyone equally. (error A, Ignores the reported harm)
   - Wrong: British troops burned the villages. (error x, Misreads who acted; the source names American troops)
@@ -245,8 +245,8 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 57
 
-- **X57** asks: Answer the unit question using Pair E57. Name one detail from each source, telling how it supports your answer. Then use the dates to tell one thing Adams's letter cannot show.
-  - Answer: Congress proclaims equal inherent rights; Adams earlier requests protections for women. Each detail needs a reason it supports the answer. Adams wrote in March, before July 1776, so her letter cannot show whether later laws protected women. A child may say the promise was not fully kept if the reason also uses something taught.
+- **X57** asks: Answer the unit question using Pair E57. Name one detail from each source, telling how it supports your answer. Then use both dates to explain one thing Adams's letter cannot show.
+  - Answer: Accept any judgment that the pair and its dates support, such as: the promise was not fully kept. Congress says people have equal standing and inherent rights. That is the promise. Adams asks for protection for women, so women lacked it in March 1776. Adams wrote before July 1776, so her letter cannot show whether later laws protected women. A fact learned about later years may add support but is never required.
   - Wrong: Her request proves lawmakers granted equal protection. (error I, Request does not establish success)
   - Wrong: Adams mentions women; Congress mentions rights. (error R, No reasoning links)
   - Wrong: Everyone became legally equal in July 1776. (error A, Promise mistaken for universal accomplished protection)
@@ -263,26 +263,26 @@ The optional public-rule alternative does not establish the omitted historical c
   - Wrong: Natural rights are gifts from rulers. (error B, Misses inherent rights)
   - Wrong: Rule of law means obeying any ruler. (error J, Misses limits on rulers)
 - **Q1c** asks: Name one group denied equal rights in practice.
-  - Answer: Accept one accurate group: enslaved people, women, a named Native nation, or free Black people taxed without votes. The right they were denied is not required.
+  - Answer: Accept one accurate group: enslaved people, Black people, women, or Native people. A named Native nation also counts. The right they were denied is not required.
   - Wrong: Everyone gained equal rights in 1776. (error A, Promise is not accomplished protection)
-- **Q2a** asks: Label M's four dots: Trenton, Saratoga, Valley Forge, Yorktown.
+- **Q2a** asks: Label M's dots: Trenton, Saratoga, Valley Forge, Yorktown.
   - Answer: A Saratoga, eastern New York; B Trenton, New Jersey; C Valley Forge, Pennsylvania; D Yorktown, Virginia.
   - Wrong: A Trenton; B Saratoga; C Yorktown; D Valley Forge. (error X, Reversed locations)
 - **Q2b** asks: Describe Trenton and Saratoga's events and effects.
   - Answer: Trenton: surprise American victory over Hessian troops, reviving prospects in 1776. Saratoga: British surrender in 1777 encouraged the 1778 French alliance.
   - Wrong: Trenton encouraged the formal French alliance instead of Saratoga. (error Y, Reverses consequences)
   - Wrong: French help began only after Saratoga. (error K, Earlier supplies preceded alliance)
-- **Q2c** asks: Describe the Valley Forge winter and its effect.
+- **Q2c** asks: Describe Valley Forge's winter and its effect.
   - Answer: The 1777 to 1778 winter camp had shortages and illness. Training helped the army act together more effectively and keep going. Accept either way of naming the training effect.
   - Wrong: Valley Forge was a battle won by cold weather. (error C, Confuses camp with battle)
 - **Q2d** asks: Describe Yorktown's siege and its result.
-  - Answer: Allied armies and French naval support trapped Cornwallis and forced surrender in 1781. Not required: peace followed in 1783. Mark wrong only a claim that the surrender ended the whole war at once.
+  - Answer: Allied armies and French naval support trapped Cornwallis and forced surrender in 1781. Not required: peace followed in 1783. Naming the ships is not required. About peace, mark wrong only a claim that the surrender ended the whole war at once.
   - Wrong: Every British force surrendered in 1781. (error L, Local surrender is not universal peace)
 - **Q2e** asks: Explain two reasons Americans won and Britain lost.
   - Answer: Sustained American resistance and training kept an army operating. French troops, fleet and resources helped force surrender. British supply distance and a widening war strained resources. Accept two connected, supported explanations.
   - Wrong: No foreign help mattered before Saratoga. (error K, Misstates earlier aid)
   - Wrong: All campaigns ended instantly at Yorktown. (error L, Confuses surrender with peace)
-- **Q3** asks: Use P's facts to correct each claim. (1) All colonists wanted independence. (2) All Native nations backed Britain. (3) All Black people had one status, side and outcome.
+- **Q3** asks: Use P to correct each claim. (1) All colonists wanted independence. (Give two facts.) (2) All Native nations backed Britain. (3) All Black people had one status, side and outcome.
   - Answer: (1) One household was loyal to Britain and another avoided armies for safety. (2) Oneida allies helped the Americans at Saratoga. (3) Some Black people were free and others enslaved; they served both sides; service did not bring everyone freedom. Each fact must be joined to the claim it corrects. P copied without that match does not meet a step.
   - Wrong: Every Native nation backed Britain. (error D, Erases sovereign differences)
   - Wrong: Every Black participant was enslaved. (error U, Erases free participants)
@@ -293,7 +293,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Washington kept an army operating through setbacks, sustaining resistance. Franklin negotiated French assistance, strengthening that resistance. Military leadership and diplomacy contributed differently to a shared cause.
   - Wrong: Their titles alone explain their impact. (error E, No action-effect comparison)
   - Wrong: Franklin commanded the Continental Army. (error V, Confuses diplomacy and military command)
-- **Q5a1** asks: Tell why states accepted a league. Give a shared purpose you learned. Use R to show what they kept.
+- **Q5a1** asks: Give one shared purpose you learned for the states' league. Use R to show what they kept.
   - Answer: States wanted to cooperate, for example to defend one another, while keeping most of their own power.
   - Wrong: No government existed before the Constitution. (error F, The Articles established national government)
 - **Q5a2** asks: Explain one weakness and its effect on the plan.
@@ -304,11 +304,11 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Scarce cash made tax and debt payments difficult; threatened property and insufficient relief contributed to closures. The unrest increased support for reform already being sought. Not required: that unrest was not the only cause. Mark wrong a claim that it alone created the Convention.
   - Wrong: Only one disliked tax caused everything. (error G, Omits interacting pressures)
   - Wrong: The Constitution governed during Shays' Rebellion. (error Z, Reverses chronology)
-- **Q6a** asks: For each condition in F, in order, write its name and meaning.
+- **Q6a** asks: Name and define each condition in F, in order.
   - Answer: First inflation: sustained general price rise. Later deflation: sustained general price fall. Last unemployment: an available adult actively seeks paid work without finding it.
   - Wrong: One expensive item would prove inflation. (error H, Needs broad sustained trend)
   - Wrong: Everyone without paid work is unemployed. (error Q, Seeking and availability matter)
-- **Q6b** asks: Explain one effect on F's made-up family.
+- **Q6b** asks: Explain one effect on F's family.
   - Answer: Fixed savings buy less as prices rise. Or lower crop receipts make an unchanged eighteen-dollar debt harder to repay. Or no job means no pay coming in. One effect is enough.
   - Wrong: Falling prices help everyone. (error P, Ignores stated lower receipts and fixed debt)
 - **Q7a** asks: Explain this exhibit question's use for visitors, using A or B.
@@ -318,8 +318,8 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Both invoke rights and consent. Congress justifies separation; Black Dartmouth petitioners seek tax relief while reporting no electoral voice despite military service. Their request exposes exclusion but does not establish lawmakers' response.
   - Wrong: Independence and equal voting rights are identical. (error A, Promise and protection differ)
   - Wrong: The petition proves lawmakers granted its request. (error I, Purpose is not outcome)
-- **Q7c** asks: State a historical claim answering the exhibit question.
-  - Answer: For these petitioners the promise was not fully kept: proclaimed consent coexisted with reported electoral exclusion. Accept another qualified, supported judgment.
+- **Q7c** asks: State a claim answering the exhibit question.
+  - Answer: The promise was not fully kept for these petitioners. Congress said government needs consent, but they were taxed without votes. Accept any other claim the exhibit supports. A plain "No" counts when a reason is given in Q7c to Q7e.
   - Wrong: Everyone gained equal rights immediately. (error A, Unsupported universal outcome)
 - **Q7d** asks: Select one attributed detail per source supporting your answer.
   - Answer: Congress asserts government requires consent. Dartmouth petitioners report taxation without a vote in choosing lawmakers. Both details fit the rights inquiry.

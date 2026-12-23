@@ -81,14 +81,14 @@ Made-up households: one supports Britain; another avoids both armies for safety.
 Sources: Oneida Indian Nation; National Park Service; Shirley Ann Wilson Moore.
 
 <!-- item: s04-X50a -->
-Each sentence below is false. For each one, write what was true and the Packet E50 fact that proves it. A. Ancestry decided sides. B. All colonists supported independence. C. Native nations all supported Britain. D. Every Black fighter was enslaved and gained freedom.
+Each sentence below is false. For each one, write what was true and the Packet E50 fact that corrects it. A. Ancestry decided sides. B. All colonists supported independence. C. Native nations all supported Britain. D. Every Black fighter was enslaved and gained freedom.
 
 ________________________________________________________________
 
 ________________________________________________________________
 
 <!-- item: s04-X50b -->
-Use the second household in Packet E50. Explain why avoiding armies does not establish indifference.
+The second household in Packet E50 avoided both armies. Someone says, "They did not care about the war." Use the packet to explain why that is not proved.
 
 ________________________________________________________________
 

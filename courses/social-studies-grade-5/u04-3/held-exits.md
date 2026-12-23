@@ -20,13 +20,13 @@ Timeline E52, Congress and states.
 1787: Congress passes the Northwest Ordinance.
 Sources: Articles of Confederation; Northwest Ordinance. Our words.
 
-In Timeline E52, the states approve the Articles and form a league. Why would states agree to this league?
+In Timeline E52, the states approve the Articles and form a league. Why would states agree to this league? Give one shared purpose, and tell what the states kept.
 
 ________________________________________________________________
 
 ________________________________________________________________
 
-Explain one thing that government could accomplish.
+Explain one thing the league's government could accomplish. Tell what it would do for the states or for a territory.
 
 ________________________________________________________________
 
