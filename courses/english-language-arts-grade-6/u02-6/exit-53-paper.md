@@ -16,7 +16,7 @@ Name: ____________________________    Date: ______________
 
 **The first draft:** The latch sprang open because the council should repair it. Therefore schedule a repair before the next recording.
 
-**A reader's comment:** Because reverses the reason. Explain the source before the claim.
+**A reader's comment:** “Because” reverses the reason. Explain the source before the claim.
 
 **W.6.1c.** Revise the paragraph to answer the comment.
 

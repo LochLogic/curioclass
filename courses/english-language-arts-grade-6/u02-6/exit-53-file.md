@@ -8,13 +8,15 @@ teacher_note: This is the text of the day 53 exit file. Type or paste it into a 
 ---
 # Exit 53
 
+**First, save a copy of this file with your name and the date in the file name. Write in the copy.**
+
 *An invented student wrote this last week, about a sound booth in a town library.*
 
 **The booth log, line 1:** The latch sprang open during both sound tests.
 
 **The first draft:** The latch sprang open because the council should repair it. Therefore schedule a repair before the next recording.
 
-**A reader's comment:** Because reverses the reason. Explain the source before the claim.
+**A reader's comment:** “Because” reverses the reason. Explain the source before the claim.
 
 **W.6.1c.** Revise the paragraph to answer the comment.
 
@@ -26,6 +28,6 @@ Keep the request and the careful public voice. Type here:
 
 &nbsp;
 
-**W.6.6.** Save your revision as a new file with your name and the date.
+**W.6.6.** Save your revision as a new file. Put your name and the date in the file name.
 
 Leave this first file as it was.

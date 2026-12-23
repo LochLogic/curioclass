@@ -16,6 +16,6 @@ The copy survived. Visitors could not read it. A reader explained it. They under
 
 **W.6.1c.** Revise the passage so that its sentences are joined and varied.
 
-| Give a reason in one clause. Start your sentences in different ways. Keep who did what. Use careful public language. |
+| Give a reason in one clause. Start your sentences in different ways. Keep all four facts and who did what. Use careful public language. |
 |---|
 | <br><br><br><br><br><br><br><br><br><br><br><br>&nbsp; |
