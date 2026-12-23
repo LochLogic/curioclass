@@ -23,13 +23,13 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 71
 
-- **s02-X71.** Invented for practice. Print the card as lines: "dear gus"; "On labor day in maine, the bakers lamp isnt on the shelf."; "take care"; "Jude". Ask "Fix bakers to show whose lamp it is."
+- **s02-X71.** Invented for practice. Print the card as lines: "dear gus"; "On labor day in maine, the bakers lamp isnt on the shelf."; "take care"; "Jude". Ask "The lamp belongs to one baker. Fix bakers to show whose lamp it is."
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 72
 
-- **s02-X72.** Invented for practice. Read aloud twice: "Our pair wants the sentence directly under the picture so the next reader sees both." Ask "Offer one choice for the typed piece."
+- **s02-X72.** Invented for practice. Read aloud twice: "Our pair wants the sentence directly under the picture so the next reader sees both." Ask "Offer one choice of your own for the typed piece."
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 

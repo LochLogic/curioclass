@@ -12,7 +12,7 @@ Teacher copy. Read each source twice unless the child reads. Give one prompt at 
 ## Day 54
 
 - **s02-X54a.** Invented for practice. Read aloud twice: "A pack of dogs ran over the bridge and barked." Ask "Which word names all the dogs as one group?"
-- **s02-X54b.** Invented for practice. Read aloud twice: "One woman waved from the bridge. Then a second woman came to wave too." Ask "Write one sentence telling who waved, counting them all. Use the word woman."
+- **s02-X54b.** Invented for practice. Read aloud twice: "One woman waved from the bridge. Then a second woman came to wave too." Ask "Write one sentence telling who waved, counting them both. Change the word woman so it names more than one."
 
 Each writes the first answer on the ticket. Read later prompts aloud only. Everyone numbers and records those answers on the back. Collect all 30.
 
