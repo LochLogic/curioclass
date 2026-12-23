@@ -17,12 +17,12 @@ Read aloud: "Cottonwood is a made-up town in the United States. Our town has bak
 
 ## Our Decision Record (items 10 and 11)
 
-The class's own record from unit 7: the problem, the proposals, what the class chose, and the proposal it did not choose. A picture copy for each pair; the teacher reads it aloud.
+The class's own record from unit 7: the problem, the way the class chose, and the proposal that came second. If the class had three proposals, leave the third off the copy. A picture copy for each pair; the teacher reads it aloud.
 
 ## Tamsin Bay (items 12 and 13)
 
 Read aloud: "In Tamsin Bay, a made-up town, the park has one drinking fountain, and the line gets long on hot days." One picture: a line of people at a fountain. Children never touch or fix the fountain. Keep suggestions for the key only.
 
-## How the day runs
+## For the teacher: how the day runs
 
-Everyone records the shared choice, both kinds of detail and a supported claim. Look for both unity and difference in the claim and a detail in the letter. Use the actual two proposals as the choice key. A reason explains the limit. Keep the two town responses separate. Mark each look-for on the second grid, give a private picture note and hold both days' work for day 96.
+Everyone records the shared choice, both kinds of detail and a supported claim. Look for both unity and difference in the claim and a detail in the letter. Use the chosen proposal and the one that came second as the choice key. A reason names what the class did not have enough of. Keep the two town responses separate. Mark each look-for on the second grid, give a private picture note and hold both days' work for day 96.
