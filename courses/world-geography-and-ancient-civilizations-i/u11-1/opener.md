@@ -9,7 +9,7 @@ credit: ours
 
 These four days open unit 11. Students find South America’s land, water, countries and cities. Then they ask why some places have many people, and who feels it when forest is cleared.
 
-**Before day 143.** Print the section 11.1 pack once for each student and staple it. It holds the day 143 student page, South America maps 1 and 2, South America maps 3 and 4, Two blank maps, High places and low places, and Forest and choices, in that order. Post the unit question. Have each student’s day 142 slip, both answers, and day 142 retry ready to hand back.
+**Before day 143.** Print the section 11.1 pack once for each student and staple it. It holds the day 143 student page, South America maps 1 and 2, South America maps 3 and 4, Two blank maps, High places and low places, and Forest and choices, in that order. Post the unit question. Have each student’s day 142 slip, both answers, day 142 page and day 142 retry ready to hand back.
 
 **After each day.** Mark the exit slips, about 25 seconds each, 12 minutes for thirty. Sort them by letter as you go. Students check their own blank maps against the pack, so blank maps do not come home with you.
 

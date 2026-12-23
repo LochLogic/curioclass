@@ -25,7 +25,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P144-2** Tamsa. Another country governs it, so it is not a country, even with a border. Accept that Orvel governs itself, so Orvel is the country. The name alone earns no credit. (P)
 
-**s11-P144-3** Santiago is at about 33° S, 71° W. Accept 33 or 34 for the latitude and 70 or 71 for the longitude. S and W are needed. (Q)
+**s11-P144-3** Santiago is at about 33° S, 71° W. Accept 32 to 35 for the latitude and 69 to 72 for the longitude. S and W are needed. (Q)
 
 **s11-P144-4** Santiago is west of Buenos Aires. Accept across the Andes to the west. (I)
 
@@ -53,13 +53,13 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P146-4** Farm workers could earn more pay. Animals could lose the forest where they live. Score two parts. Accept any gain and any loss that fits the map, such as buyers who get oil, or people downstream who get muddy water. (R)
 
-**s11-X146** No. Another 11 square kilometers were cleared in the second year. Accept that the loss was 7 less than the year before, if the answer says that forest was still lost. A bare no earns no credit. (D)
+**s11-X146** No. Another 11 square kilometers were cleared in the second year. Accept that the loss was 7 less than the year before, if the answer says that forest was still lost. Accept that the table counts only cleared forest and cannot show regrowth, with a number from the table. A bare no earns no credit. (D)
 
 **s11-X146b** Workers could earn pay for planting feed. Soil could wash into the river and hurt the fishing in Lowtown. Score two parts, the gain and the harm. Each needs a how. Accept growers or feed buyers for the gain. Accept muddy water, floods or fewer fish for the harm. Accept feed buyers for “far away” only if the answer tells a harm to them. (L R)
 
 ## Sheets
 
-**Two blank maps.** Check with Maps 2 and 3.
+**Two blank maps.** Check with Maps 2 and 3. The striped land is French Guiana, governed by France.
 
 **High places and low places.** Side 1: 2, where each city is. Side 2: Fogport, fish; the dock, the road or fishing for the city. Woolhill, grass; sheep or the market.
 
@@ -73,4 +73,4 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **145.** B, Dalton, because it has a star. P, no, another country governs it. Q, latitude and longitude.
 
-**146.** K, people can travel to work and sell things. C, Bogotá or Medellín. La Paz and Quito are high too, but they have no names on this map. S, the mountain village, because it is higher.
+**146.** K, people can travel to work and sell things. C, Bogotá. Accept Medellín, which is named on Map 3. La Paz and Quito are high too, but they have no names on this map. S, the mountain village, because it is higher.

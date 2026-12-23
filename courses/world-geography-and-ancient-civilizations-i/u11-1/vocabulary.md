@@ -14,7 +14,7 @@ credit: ours
 | 143 | Cape | A point of land that reaches out into the sea. |
 | 143 | Mouth of a river | The place where a river ends and flows into the sea. |
 | 143 | Homelands | Places where a people has lived for a very long time. |
-| 144 | Territory | Land that is ruled by a government. It may not be a country. |
+| 144 | Territory | Land that is ruled by a government. It may not be a country. A country governs itself. |
 | 144 | Latitude | How far north or south a place is. Say it first. |
 | 144 | Longitude | How far east or west a place is. Say it second. |
 | 145 | Altitude | How high a place is above the level of the sea. |
