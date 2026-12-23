@@ -37,8 +37,8 @@ Say "This is a pretend class." Label each made-up picture "invented for practice
 
 Everyone gets the ledge. Give two sets of loose pictures of all three objects and position words for left, right, beside and between. Use arrows, two close dots and three dots with the middle one ringed. Read all choices in mixed order. Keep the first message in the Shell box before asking the second. Give no direction cue.
 
-**sc1-X33a.** Invented for practice, for every child: a card of a window ledge with a plant, a shell and a stone in a row, the page this way up. From the page's left: the plant, the shell, the stone. Ask: Where is the shell?
+**sc1-X33a.** Invented for practice, for every child: a card of a window ledge with a plant, a shell and a stone in a row, the page this way up. From the page's left: the plant, the shell, the stone. Ask: Where is the shell compared with the plant and the stone?
 
-**sc1-X33a2.** The same ledge card. Ask: Where is the stone compared with the plant?
+**sc1-X33a2.** The same ledge card. Ask: Where is the stone compared with the plant? Tell me with left or right.
 
 Keep key-cards-33.md apart. For a follow-up on days 34 to 36, take just the assigned card and its pieces.
