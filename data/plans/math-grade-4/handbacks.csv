@@ -171,7 +171,7 @@ from_day,to_day,what,where,minutes,error,note
 100,102,Day 100 facts sample,Warm-up,1,,One fact that many students missed is asked in the day 102 warm-up.
 108,110,s07-X108,Groups,0,,Returned inside the day 110 packet.
 109,110,s07-E1a s07-E1b s07-E1c s07-E2a s07-E2b s07-E2c s07-E3a s07-E3b s07-E3c s07-E3d s07-E4a s07-E4b s07-E4c,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.
-110,111,s07-X110,Warm-up,4,,
+110,111,s07-X110,Set-up,3,,"Only the pattern part is looked at again. The product part waits for day 112, because the check asks for products."
 113,114,s08-X113,Warm-up,4,N,
 114,115,s08-X114,Warm-up,4,N,
 115,116,s08-X115,Warm-up,4,H,
@@ -188,3 +188,6 @@ from_day,to_day,what,where,minutes,error,note
 127,128,s08-X127,Warm-up,4,,
 125,127,s08-E1a s08-E1b s08-E1c s08-E2a s08-E2b s08-E2c s08-E2d,Groups,7,,"Returned with the day 126 packet, so no answer is seen before the last item."
 126,127,s08-E3a s08-E3b s08-E3c s08-E3d s08-E4a s08-E4b s08-E4c s08-E5a s08-E5b s08-E5c s08-E5d s08-E6a s08-E6b s08-E7a s08-E7b s08-E8a s08-E8b,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.
+110,112,s07-X110,Groups,2,,The product part. Returned inside the course check.
+111,112,sC-E111a sC-E111b sC-E111c sC-E111d sC-E111e sC-E111f sC-E111g sC-E111h sC-E111i sC-E111j sC-E111k sC-E111l sC-E111m sC-E111n sC-E111o sC-E111p sC-E111q sC-E111r sC-E111s sC-E111t sC-E111u,Groups,8,,The check comes back with one box name at the top.
+112,113,sC-X112,Warm-up,1,,Students put the slip in their folders as they sit down. The warm-up product is the repair for everyone.

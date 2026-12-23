@@ -23,7 +23,7 @@ Copy Share or Group and the exit slip for day 113. Cut the slips. Lay out any da
 | :-- | :-- | :-- |
 | 113 | Share or Group | exit slip, boards, scrap paper |
 | 114 | Close to the Quotient | exit slip, boards, scrap paper |
-| 115 | Unknown Side | exit slip, boards, scrap paper, grid paper |
+| 115 | Unknown Side | exit slip, boards, scrap paper, grid paper for students who need it |
 | 116 | Share and Exchange | exit slip, boards, scrap paper |
 | 117 | Share Larger Numbers | exit slip, boards, scrap paper |
 | 118 | Partial Quotients | exit slip, boards, scrap paper |

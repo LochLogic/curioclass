@@ -299,8 +299,8 @@ Partial-Product Records,105,105,student folder,student,,no
 Matching Regions,106,106,student folder,student,,no
 "Two Records, One Product",107,107,student folder,student,,no
 Large Product Stories,108,108,student folder,student,,no
-Repair and New Numbers,110,110,student folder,student,,no
-"Repair and New Numbers, part B",110,110,student folder,student,,no
+Repair and New Numbers,110,110 112,student folder,student,,no
+"Repair and New Numbers, part B",110,110 112,student folder,student,,no
 "Exit slip, day 96",96,96,student folder,student,"15 pages, two slips to a page. Handed back on day 97.",no
 "Exit slip, day 97",97,97,student folder,student,"15 pages, two slips to a page. Handed back on day 98.",no
 "Exit slip, day 98",98,98,student folder,student,"15 pages, two slips to a page. Handed back on day 99.",no
@@ -314,23 +314,23 @@ Repair and New Numbers,110,110,student folder,student,,no
 "Exit slip, day 106",106,106,student folder,student,"15 pages, two slips to a page. Handed back on day 107.",no
 "Exit slip, day 107",107,107,student folder,student,"15 pages, two slips to a page. Handed back on day 108.",no
 "Exit slip, day 108",108,108,student folder,student,"15 pages, two slips to a page. Handed back on day 110.",no
-"Exit slip, day 110",110,110,student folder,student,"15 pages, two slips to a page. Handed back on day 111.",no
-Unit 7 assessment packet,109,109 110,private folder,student,"30 copies, two sides. Returned on day 110 with a note.",yes 110
-"Unit 7 assessment packet, large print",109,109 110,private folder,student,"For students who need large print. Part A, two sides.",yes 110
-"Unit 7 assessment packet, large print, part B",109,109 110,private folder,student,For students who need large print. Two sides.,yes 110
-Unit 7 Record,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,teacher folder,room,,no
+"Exit slip, day 110",110,110 111 112,student folder,student,"15 pages, two slips to a page. Handed back on day 111.",no
+Unit 7 assessment packet,109,109 110 112,private folder,student,"30 copies, two sides. Returned on day 110 with a note.",yes 110
+"Unit 7 assessment packet, large print",109,109 110 112,private folder,student,"For students who need large print. Part A, two sides.",yes 110
+"Unit 7 assessment packet, large print, part B",109,109 110 112,private folder,student,For students who need large print. Two sides.,yes 110
+Unit 7 Record,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 112,teacher folder,room,,no
 Unit 7 family note,96,96,sent home,student,,no
 "Practice Key, Section 7.1",96,96 97 98 99 100,teacher folder,room,,no
 "Practice Key, Section 7.2",101,101 102 103 104 105 106,teacher folder,room,,no
-"Practice Key, Section 7.3",107,107 108 110,teacher folder,room,,no
+"Practice Key, Section 7.3",107,107 108 110 112,teacher folder,room,,no
 Boards,96,96 97 98 99 100 101 102 103 104 105 106 107 108,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
-Scrap paper,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110,student desk,student,,no
+Scrap paper,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110 112,student desk,student,,no
 Grid paper,98,98 100 101,teacher folder,student,Hand-drawn squares serve.,no
 Plain paper,109,109,student desk,student,,no
 Second-color pencils,110,110,student desk,student,,no
 Four Parts sheet,104,104,student folder,student,,no
-Math folder,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110,desks,student,Unit 7. Practice pages and returned slips go in.,no
-Wall list,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,classroom wall,room,Unit 7. Turned to the wall for each exit.,no
+Math folder,96,96 97 98 99 100 101 102 103 104 105 106 107 108 110 111 112,desks,student,Unit 7. Practice pages and returned slips go in.,no
+Wall list,96,96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112,classroom wall,room,Unit 7. Turned to the wall for each exit.,no
 Colored pencil,100,100,supply box,student,For marking the facts sample.,no
 Unit 6 assessment packet,96,96,math folder,student,Handed back on day 96 to a student who took the assessment late.,no
 Repair and New Numbers,96,96,math folder,student,With the late unit 6 packet.,no
@@ -385,3 +385,15 @@ A covered paper with the leaf table,125,125,teacher folder,room,,no
 Colored pencil,127,127,student desk,student,,no
 Math folder,113,113 114 115 116 117 118,desks,student,Unit 8. Practice pages and returned slips go in.,no
 Wall list,113,113 114 115 116 117 118,classroom wall,room,Unit 8. Turned to the wall for each exit.,no
+"Course Check 2, part A",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two.md",yes 112
+"Course Check 2, part B",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two-b.md",yes 112
+"Course Check 2, part C",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two-c.md",yes 112
+"Course Check 2, large print, part A",111,111 112,private folder,student,Copies for students who need large print. Two sides. courses/math-grade-4/u07-3/check-two-large.md,yes 112
+"Course Check 2, large print, part B",111,111 112,private folder,student,Copies for students who need large print. Two sides. courses/math-grade-4/u07-3/check-two-large-b.md,yes 112
+"Course Check 2, large print, part C",111,111 112,private folder,student,Copies for students who need large print. Two sides. courses/math-grade-4/u07-3/check-two-large-c.md,yes 112
+"Course Check 2, large print, part D",111,111 112,private folder,student,Copies for students who need large print. Two sides. courses/math-grade-4/u07-3/check-two-large-d.md,yes 112
+"Course Check 2, large print, part E",111,111 112,private folder,student,Copies for students who need large print. Two sides. courses/math-grade-4/u07-3/check-two-large-e.md,yes 112
+"Course Check 2, large print, part F",111,111 112,private folder,student,Copies for students who need large print. One side. courses/math-grade-4/u07-3/check-two-large-f.md,yes 112
+Course Check 2 Key and Record,111,111 112,teacher folder,class,"1 copy, for the teacher only. courses/math-grade-4/u07-3/key-check-two.md",no
+Fix and Go Further 2,112,112,math folder,student,"30 copies, two sides. courses/math-grade-4/u07-3/fix-and-go-further-two.md",no
+"Exit slip, day 112",112,112,teacher folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 113. courses/math-grade-4/u07-3/exit-112.md",no
