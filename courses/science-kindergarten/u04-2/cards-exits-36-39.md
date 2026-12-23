@@ -21,7 +21,7 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 
 ## Day 37
 
-**Picture.** A keeper's cottage on a hill, with a rain tank, a pipe from the tank through a filter to the kitchen tap, a vegetable plot, a woodpile and the sea.
+**Picture.** A keeper's cottage on a hill, with a rain tank, a pipe from the tank through a filter to the kitchen tap, a vegetable plot, a woodpile and the sea. Cut the kitchen wall away so the pipe can be followed from the tank to the tap.
 **Spoken 37a:** "Invented for practice. A keeper's cottage on a hill, with a rain tank, a kitchen tap, a vegetable plot, a woodpile and the sea. Look at what joins to what. Touch where the keeper gets drinking water."
 **Spoken 37b:** "Same picture. Tell me one more thing from the land that the keeper uses."
 

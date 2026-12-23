@@ -33,6 +33,7 @@ Day 43. Point on the scene. Say the sentence while showing the claim and its evi
 - **X43a** asks: Invented for practice. The same tree and place in summer and in autumn. Look all over both pictures. Touch the part of the place the tree changed.
   - Answer: The ground, now covered with leaves. Saying nothing changed because plants cannot change things is error G. This exit is response and is not scored.
   - Wrong: Says nothing changed because plants cannot change things. (error G, misses a plant change)
+  - Wrong: Touches the tree, not the ground. (no letter, shows what changed on the tree, not in the place; shown with help)
 - **X43b** asks: Same pictures. Say what the tree changed: I think ___, because I saw ___.
   - Answer: A claim naming the tree and a picture, such as I think the tree covered the ground with leaves, because I saw leaves under it. Saying only people change places is error H. Not scored.
   - Wrong: Only people change places. (error H, leaves plants and animals out of the changes)

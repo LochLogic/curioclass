@@ -24,7 +24,7 @@ Check both responses from every child. On day 55 scan movable tally marks before
 
 ## Day 56
 
-- **X56a** asks: Invented for practice. A school fair has soil, a pond, a bus and a duck. Look all over the picture. Touch what is hurt in the part I name.
+- **X56a** asks: Invented for practice. Here is a picture of a school fair. Look all over the picture. Touch what is hurt in the part I name.
   - Answer: Land: the bare rutted soil. Water: the pond; touching the bag floating in it is also accepted. Air: the hazy air behind the bus. Living things: the duck. Each child is asked one part. Touching the bus itself instead of the haze is shown with help and has no letter.
   - Wrong: Asked for air, touches the bus. (no letter, takes the vehicle for the haze; shown with help, no letter)
 - **X56b** asks: Same picture. Tell me one thing the school could do so the pond is hurt less.

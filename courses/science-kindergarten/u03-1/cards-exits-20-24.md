@@ -22,7 +22,7 @@ Place a loose ball where it should go while saying the change. Provide a ramp pi
 
 Touch the stop and place a second car at the wanted spot while saying the sentence. Leave a pointer at the stop.
 
-**Picture.** A toy car at the foot of a card ramp on a floor lane, stopped with a clear gap short of a garage square marked with tape. Nothing else is drawn.
+**Picture.** A toy car on a floor lane, past the foot of a card ramp, stopped with a clear gap short of a garage square marked with tape. Nothing else is drawn.
 **Spoken:** "Invented for practice. Pip's toy car rolled off a card ramp. Look at where the car stopped and at its garage square. Say the problem in one sentence: The car stops ___. We want it to ___."
 
 ## Day 22 (three questions)

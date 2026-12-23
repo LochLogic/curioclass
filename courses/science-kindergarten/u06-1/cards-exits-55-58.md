@@ -24,7 +24,7 @@ Display the picture. Give everyone a tally box outlined on card and eight broad 
 
 **Picture.** A school fair on a field. Near a booth the soil is bare and rutted, with no plants. A plastic bag floats in a pond at one side. A bus has a gray haze behind it. A duck stands by the pond with a bit of string round its foot. A row of shrubs runs along the field edge. No cause arrows are drawn. These cases are new: the four chains are not repictured.
 
-**Read 56a.** "Invented for practice. A school fair has soil, a pond, a bus and a duck. Look all over the picture. Touch what is hurt in the part I name."
+**Read 56a.** "Invented for practice. Here is a picture of a school fair. Look all over the picture. Touch what is hurt in the part I name."
 
 **Read 56b.** "Same picture. Tell me one thing the school could do so the pond is hurt less."
 

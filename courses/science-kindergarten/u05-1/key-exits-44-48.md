@@ -16,7 +16,7 @@ Read the invented prompts from the cards. All thirty show each response on signa
 
 **Day 45.** Say the plan and act it out. Point to what goes in each bowl and mime setting each down. Hold the finish. Then point to a pair and signal left or right. Look for the same chips in both bowls and both hands setting them down together. The left pair starts together. Track material and timing separately.
 
-**Day 46.** Say the sentence while indicating a tub with one hand. Use the other to show what sunlight does to the water. Then point to two rocks. Mirror the grid with both hands, one finger for each rock chosen. The sunny tub and a warming motion refer to water. Accept both hands on the same row, one on each side, early or late. Do not turn a mistaken tub into a denial about water.
+**Day 46.** Say the sentence while indicating a tub with one hand. Use the other to act out the end of your sentence. Then point to two rocks. Mirror the grid with both hands, one finger for each rock chosen. The sunny tub and a warming motion refer to water. Accept both hands on the same row, one on each side, early or late. Do not turn a mistaken tub into a denial about water.
 
 **Day 47.** Say and mime the change using one hand for the bench and one for the awning. Hold. Only then uncover the second scene. Point to the working part and copy its shape with your hands. Look for the hand moving over the bench and the overhead roof shape. Accept a gesture showing the sunlight blocked. Check the part indicated before assigning a decoration error.
 
@@ -47,11 +47,11 @@ Read the invented prompts from the cards. All thirty show each response on signa
 
 ## Day 46
 
-- **X46a** asks: Invented for practice. A rooftop card shows two tubs of water, put out at the same time. Look at where each tub stands and at the warm mark. Say the sentence: The ___ tub was warmer, so the sun warms ___ too.
-  - Answer: The sunny tub was warmer, so the sun warms water too. Saying water never gets warm in the sun is error B.
+- **X46a** asks: Invented for practice. A rooftop card shows two tubs, put out at the same time. Look at what is in the tubs, where each tub stands and at the warm mark. Say what you see and what it shows: The ___ tub was warmer. That shows ___.
+  - Answer: The sunny tub was warmer. That shows the sun warms water. Saying water never gets warm in the sun is error B.
   - Wrong: Says water never gets warm in the sun. (error B, leaves water out of the pattern)
-  - Wrong: Touches the shaded tub. (no letter, reads the caption the wrong way round; shown with help)
-- **X46b** asks: Invented for practice. A rock card shows a sunny rock and a shaded rock, each at an early look and a later look. Both are warmer later. Touch the two rocks to compare to see what the sun did.
+  - Wrong: Touches the shaded tub. (no letter, reads the warm mark the wrong way round; shown with help)
+- **X46b** asks: Invented for practice. A rock card shows a sunny rock and a shaded rock. The top row is an early look. The bottom row is a later look. Both are warmer later. Touch the two rocks to compare to see what the sun did.
   - Answer: The sunny rock and the shaded rock at the same look. Touching the same rock early and later, because later makes it warm, is error H.
   - Wrong: Touches the same rock early and later and says later makes it warm. (error H, treats the time as the cause)
 
@@ -70,10 +70,10 @@ Read the invented prompts from the cards. All thirty show each response on signa
 - **X48a** asks: Invented for practice. A wooden garden step sits in the sun, and the same kind of step sits in the shade, both put out at the same time. Touch the one you think feels warmer.
   - Answer: The sunny step, from the pattern the class found. Touching the shaded step is not yet seen and has no error letter.
   - Wrong: Touches the shaded step. (no letter, expects the shade to be warmer; shown with help)
-- **X48b** asks: Invented for practice. Two tubs of water sit side by side, one in the sun and one in the shade. Look at the warm mark over each tub. Cards: the sunny water warmer, the shaded water warmer, about the same. Touch the card that says what the marks show.
+- **X48b** asks: Invented for practice. Two tubs of water sit side by side, one in the sun and one in the shade. Look at what is drawn over each tub. Cards: the sunny water warmer, the shaded water warmer, about the same. Touch the card that says what the marks show.
   - Answer: About the same: the two marks match. Touching sunny warmer or shaded warmer turns a tie into a warmer one and is not yet seen, no letter. Saying water cannot warm in the sun is error B.
   - Wrong: Says water cannot warm in the sun. (error B, turns a tie into a denial)
-  - Wrong: Touches the sunny water warmer. (no letter, turns a tie into a warmer one; shown with help)
+  - Wrong: Touches the sunny water warmer. (no letter, turns a tie into a warmer one; not yet seen, no letter)
 - **X48c** asks: Invented for practice. Two matching wooden fence posts, one in the sun and one in the shade. Look at what is drawn over each post. Finish the sentence: the sun ___ the post.
   - Answer: Warms, from the marks on the two posts. Saying the sun does not warm the post is error A.
   - Wrong: The sun does not warm the post. (error A, denies the pattern the marks show)

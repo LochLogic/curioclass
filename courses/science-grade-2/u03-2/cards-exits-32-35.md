@@ -25,13 +25,13 @@ Teacher preparation. Prepare one named card per child for the current day only. 
 
 ## s03-X34
 
-**Prepare.** Show the two press results, a dent in the mat and none in the tile. Point to a cover and separately to the evidence used, mat dent, rough feel, smooth feel or tile with no dent.
+**Prepare.** Show the two press results, a dent in the mat and none in the tile. Point to a cover and separately to the evidence used, mat after the press, rough feel, smooth feel or tile after the press.
 
 **Say.** Look at two cards. A woven doormat piece and a smooth tile were pressed with the same blunt stick and the same gentle press. Look at what the press did to each. A cover must not dent when pressed. Which one would you use, given what the press test showed?
 
 ## s03-X34b
 
-**Prepare.** Show the two slopes, the block at the top on M and at the bottom on N. Point to M or N and separately to the evidence used, N slid, surface feel or M held.
+**Prepare.** Show the two slopes, the block at the top on M and at the bottom on N. Point to M or N and separately to the evidence used, block on N, surface feel or block on M.
 
 **Say.** Look at two new lining cards. The same block sat on the same slope on each. Look at where the block ended on each lining. A tool handle needs a grip that holds. Which lining would you use, given what the slope test showed?
 

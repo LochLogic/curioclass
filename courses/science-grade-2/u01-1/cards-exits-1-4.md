@@ -18,7 +18,7 @@ Make one picture card per child for the day. Leave space below the pictures for 
 
 ## Day 2 exit card: the tray
 
-**Picture:** A tray drawn from the side with two hills and a pool in the valley. An arrow runs from the pool up one hill. Beside it, a pour record card shows the water running from a hilltop down to the pool.
+**Picture:** A tray drawn from above with two hills and a pool in the valley between them. An arrow runs from the pool up one hill. Beside it, a pour record card, also drawn from above, shows the water running from a hilltop down to the pool.
 
 **Say:** "A tray picture shows two hills, a pool in the valley and an arrow. A pour record card shows where the water ran. Draw this tray the way we draw ours, with the arrow fixed from the record."
 

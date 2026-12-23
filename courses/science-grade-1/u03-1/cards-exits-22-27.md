@@ -21,7 +21,7 @@ Each child places dots beside matching parts and names the match, then lays and 
 
 ## Day 23: D23E
 
-A brown horse with two young beside it, all at the same size: a brown foal with a long face, a mane, four long legs and hooves, and a white star on its face that the parent does not have; and a calf. Caption: "One of the young is this horse's foal."
+A brown horse with two young beside it, all at the same size: a brown foal with a long face, a mane, four long legs and hooves, and a white star on its face that the parent does not have; and a calf with a short, wide face, no mane, four legs and split hooves. Caption: "One of the young is this horse's foal."
 
 Each child places a triangle by the choice, then quietly tells Pip while placing the dots and ring.
 
