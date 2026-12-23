@@ -63,10 +63,10 @@ Hold back these pictures. Draw the choices on separate cards per child. On signa
 - Draw the mother and foal and the three details. Children point to one shared and one different feature.
 - Draw the two streamer scenes and the two arrows. Children show with their hands whether anything touched the streamer. This is an invented case, separate from the actual confetti tests.
 
-**c1-X37a.** Invented for practice. A shadow stick stands in a park. At 10 o'clock the dot is by the fountain, and at noon it is by the path. Touch where the 2 o'clock dot will be: by the fountain, by the path, or by the swings.
+**c1-X37a.** Invented for practice. A shadow stick stands in a park. At 10 o'clock the dot is by the fountain, and at noon it is by the path. Touch where the 2 o'clock dot will be: by the fountain, by the path, or by the swings. Then point to the first two dots in order.
 
-**c1-X37b.** Invented for practice. People want a lid for a bird's water dish that keeps leaves out and lets a bird reach the water. Touch the lid that can do the job: a flat card resting on the dish, an arch that stands clear with one open side, or a flat card with a bird drawn on it.
+**c1-X37b.** Invented for practice. People want a lid for a bird's water dish that keeps leaves out and lets a bird reach the water. Touch the lid that can do the job: a flat card resting on the dish, an arch that stands clear with one open side, or a flat card with a bird drawn on it. Then act out how that lid works.
 
-**c1-X37c.** Invented for practice. A horse and her foal are pictured; the mother has a plain face. Pip says the foal is an exact copy of its mother. Touch the picture that shows Pip is wrong: four hooves and a tail on both, a white star on the foal's face, or both standing in one field.
+**c1-X37c.** Invented for practice. A horse and her foal are pictured; the mother has a plain face. Pip says the foal is an exact copy of its mother. Touch the picture that shows Pip is wrong: four hooves and a tail on both, a white star on the foal's face, or both standing in one field. Then point to one thing that matches and one that differs.
 
-**c1-X37d.** Invented for practice. A paper streamer hangs on a stand close above a drum head. With the drum quiet the streamer hangs still. With the drum tapped firmly it flutters and nothing touches it. Two arrow cards lie beside the records. Touch the arrow these records help show: it shakes, so it sounds; or it sounds, so it makes things shake.
+**c1-X37d.** Invented for practice. A paper streamer hangs on a stand close above a drum head. With the drum quiet the streamer hangs still. With the drum tapped firmly it flutters and nothing touches it. Two arrow cards lie beside the records. Touch the arrow these records help show: it shakes, so it sounds; or it sounds, so it makes things shake. Then show with your hands whether anything touched the streamer.
