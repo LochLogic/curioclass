@@ -101,12 +101,12 @@ from_day,to_day,what,where,minutes,error,note
 76,77,s05-X76 s05-R1,Warm-up,4,,
 56,57,sC-E56a sC-E56b sC-E56c sC-E56d sC-E56e sC-E56f sC-E56g sC-E56h sC-E56i sC-E56j sC-E56k sC-E56l sC-E56m sC-E56n sC-E56o sC-E56p,Groups,8,,The packet comes back with one box name at the top.
 57,58,sC-X57,Warm-up,1,,Students read the note as they sit down. Nothing is repaired.
-77,78,s06-X77,Warm-up,2,,
-78,79,s06-X78,Warm-up,2,,
-79,80,s06-X79,Warm-up,2,,
-80,81,s06-X80,Warm-up,2,,
-81,82,s06-X81,Warm-up,2,,
-82,83,s06-X82,Warm-up,2,,
+77,78,s06-X77,Warm-up,4,A,
+78,79,s06-X78,Warm-up,4,B,
+79,80,s06-X79,Warm-up,4,B,
+80,81,s06-X80,Warm-up,4,A,
+81,82,s06-X81,Warm-up,4,A,
+82,83,s06-X82,Warm-up,4,A,
 83,84,s06-X83,Warm-up,2,,
 84,85,s06-X84,Warm-up,2,,
 85,86,s06-X85,Warm-up,2,,
@@ -126,3 +126,6 @@ from_day,to_day,what,where,minutes,error,note
 92,93,s06-P1 s06-P2 s06-P3 s06-P4 s06-P5 s06-P6 s06-P7,On your own,10,,The record is put in order in a folder and collected; it is scored that night.
 93,95,s06-X93,Groups,2,,Returned inside the day 94 packet.
 94,95,s06-E1a s06-E1b s06-E2a s06-E2b s06-E2c s06-E2d s06-E3a s06-E3b s06-E3c,On your own,9,,"Short answers are marked first. One sentence, tape or reason with a note is rewritten."
+77,78,s06-X77,Warm-up,0,I,Inside the shared four-minute repair.
+78,79,s06-X78,Warm-up,0,I,Inside the shared four-minute repair.
+79,80,s06-X79,Warm-up,0,C,Inside the shared four-minute repair.
