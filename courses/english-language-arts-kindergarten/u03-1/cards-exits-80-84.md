@@ -13,7 +13,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 80 card E80
 
-**Topic a.** Read page 2 of A Tree and a Toy aloud again with its picture covered; the class heard it once and has not worked on it. Ask: Which picture shows what this page is all about? Children point to strip E80: the playground tree; its roots under the ground; one green leaf.
+**Topic a.** Read page 2 of A Tree and a Toy aloud again with its picture covered; the class heard it once and has not worked on it. Ask: Which picture shows what this page is all about? Children point to strip E80: its roots under the ground; the playground tree; one green leaf.
 
 **Topic b.** On the same reading, ask every child, What would you like to find out about the tree on this page?
 
@@ -21,7 +21,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 81 card E81
 
-**Topic a.** Read page 6 of the living things book (02) aloud again with its picture covered; the lesson worked other pages. Ask: Which picture shows how the two facts on this page go together? Children point to strip E81: rain soaking into grass, with an arrow to taller grass; grass with an arrow to a bench; flowers with an arrow to a truck.
+**Topic a.** Read page 6 of the living things book (02) aloud again with its picture covered; the lesson worked other pages. Ask: Which picture shows how the two facts on this page go together? Children point to strip E81: grass with an arrow to a bench; flowers with an arrow to a truck; rain soaking into grass, with an arrow to taller grass.
 
 **Topic b.** On the same reading, ask every child, How do the two facts on this page go together?
 
@@ -37,7 +37,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 83 card E83
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E83: "A whale breathes air. So it swims up to the top of the water." Three pictures: a whale at the top of the water, with the word whale; a whale deep under water, with the word whale; a whale at the top, with no word. Ask: "Which drawing and label would teach this page?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E83: "A whale breathes air. So it swims up to the top of the water." Three pictures: a whale deep under water, with the word whale; a whale at the top of the water, with the word whale; a whale at the top, with no word. Ask: "Which drawing and label would teach this page?"
 
 **Topic b.** On the same reading, ask every child, "What fact will you tell me to write beside it?"
 
@@ -45,7 +45,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 84 card E84
 
-**Topic a.** Read page 10 of The Tree Beside the Path aloud again with its picture covered; the lesson worked the seasons pages. Ask: Which two pictures show first and later? Children point to strip E84: the small tree at Noor's shoulder, then the tall tree with Sam; the tall tree, then the small tree; two pictures of the small tree.
+**Topic a.** Read page 10 of The Tree Beside the Path aloud again with its picture covered; the lesson worked the seasons pages. Ask: Which two pictures show first and later? Children point to strip E84: the tall tree, then the small tree; two pictures of the small tree; the small tree at Noor's shoulder, then the tall tree with Sam.
 
 **Topic b.** On the same reading, ask every child, Which words tell us that time went by?
 
@@ -89,8 +89,8 @@ Record a, b and F separately for all 30. Use shown, shown with help or not yet s
 
 ### Day 84
 
-- **a.** The first pair: the small tree first, the tall tree later. Watch for choosing the pair in the wrong order (Z). marks the two pictures of the small tree (B).
+- **a.** The pair with the small tree first and the tall tree later. Watch for choosing the pair in the wrong order (Z). marks the two pictures of the small tree (B).
 
-- **b.** It was small once. When I was five. Watch for names words that do not say time passed, for example: How big this tree is (D).
+- **b.** It was small once. When I was five. The next spring or It grew also count. Watch for names words that do not say time passed, for example: How big this tree is (D).
 
 - **F.** Recognizes to, do as whole words in the order presented. Watch for Rebuilds do sound by sound. (S).

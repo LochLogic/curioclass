@@ -21,7 +21,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 96 card E96
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E96: "Source A: A sloth hangs from a branch of a tree. Source B: A sloth eats leaves from the tree." Three pictures: a sloth on a branch with a leaf, labeled A and B; a sloth asleep on the ground, labeled A; a branch of leaves with no sloth, labeled B. Ask: "Which two-source picture plan explains how the sloth depends on the tree?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E96: "Source A: A sloth hangs from a branch of a tree. Source B: A sloth eats leaves from the tree." Three pictures: a sloth asleep on the ground, labeled A; a sloth on a branch with a leaf, labeled A and B; a branch of leaves with no sloth, labeled B. Ask: "Which two-source picture plan explains how the sloth depends on the tree?"
 
 **Topic b.** On the same reading, ask every child, "What will you take from each source?"
 

@@ -27,7 +27,7 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 ## Day 144 card E144
 
 **Read:** "Draft: I like this tree. Peer: What do you hear there? Source: Wind chimes ring in its branches."
-**Pictures:** wind chimes hanging in a tree; the unchanged draft; a lone cloud.
+**Pictures:** the unchanged draft; a lone cloud; wind chimes hanging in a tree.
 **Ask:** "Mark the picture that answers the partner." Then each child says the detail they would add to the draft. Right: the wind chimes; a detail such as wind chimes ring in its branches. Wrong: the unchanged draft (M); the lone cloud (K).
 
 ## Day 145 card E145

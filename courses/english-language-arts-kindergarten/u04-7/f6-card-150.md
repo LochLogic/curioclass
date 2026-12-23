@@ -13,7 +13,7 @@ Kept in the teacher folder; show it only at the small-group table on day 150. Ke
 
 **Card, side 1 (F150b).** The three printed words: you, said, were. Ask: "Read each word." Mark each as read as printed.
 
-**Card, side 1, lower half (F150c).** The two printed words: pig, pit. Ask: "Say the sound that changed from pig to pit." Look for the last letter and both sounds, /g/ then /t/.
+**Card, side 1, lower half (F150c).** The two printed words: pig, pit. Ask: "Point to the letter that changed. Say its sound in pig and in pit." Look for the last letter and both sounds, /g/ then /t/.
 
 **Card, side 2 (F150d).** The passage: "A bug is in a cup. A pup can tip it. The bug is on a mat." Say: "Read to find where the bug ends up." After the child reads, ask: "Point to the sentence that tells where the bug ends up." Look for the last sentence and "on a mat".
 

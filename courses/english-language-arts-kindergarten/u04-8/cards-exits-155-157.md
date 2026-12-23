@@ -21,7 +21,7 @@ Card E155 is made up: say aloud "This card is made up for practice", read it twi
 ## Day 157 sheet E157a: page 10 of each story
 
 **Read again:** page 10 of A Tree Beside Our Door, then page 10 of Reading Under the Tree.
-**Pictures:** a glad child beside a tree; two children in coats; a lone cloud.
+**Pictures:** two children in coats; a glad child beside a tree; a lone cloud.
 **Ask:** "Which picture shows what Lina and Ben both do?" Right: the glad child beside a tree. Wrong: the coats (A).
 
 ## Day 157 sheet E157b: page 8 of Planting Together

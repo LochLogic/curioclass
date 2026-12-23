@@ -21,7 +21,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 101 card E101
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E101: "Question: What does a moose get from this tree? Source: A moose strips this tree's leaves in summer." Three pictures: a moose eating leaves from a branch, with a source sticker; a moose with large antlers; a moose standing in a lake. Ask: "Which fresh picture note answers the question?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E101: "Question: What does a moose get from this tree? Source: A moose strips this tree's leaves in summer." Three pictures: a moose with large antlers; a moose standing in a lake; a moose eating leaves from a branch, with a source sticker. Ask: "Which fresh picture note answers the question?"
 
 **Topic b.** On the same reading, ask every child, "What fact will you add to our shared notes?"
 

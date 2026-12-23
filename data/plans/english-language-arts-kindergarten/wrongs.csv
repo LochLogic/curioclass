@@ -181,7 +181,7 @@ s02-X68bv2,the plow before Yusuf hears the rumble,,,AH,events out of order
 s02-X69a,marks the hill alone,,,AG,the character reaction is omitted
 s02-X69b,asks What is for lunch?,,,AW,the question does not develop the card
 s02-X70a,marks the door and rain with no people,,,G,the place stands in for the character
-s02-X70a,marks Rafa and Mum at the beach,,,H,the wrong setting
+s02-X70a,marks Rafa and Mom at the beach,,,H,the wrong setting
 s02-X70b,names only the door,,,G,no person named
 s02-X70b,names the beach,,,H,the wrong setting
 s02-X71a,the lunch inside before the rain begins,,,AH,events out of order
@@ -342,7 +342,7 @@ s03-R99c,hands back the animal piece unchanged after the written feedback,,,AA,t
 s03-X102a,"The giraffe lying down asleep: ""Where does a giraffe sleep?""",,,E,a question the card cannot answer
 s03-X102a,"The acacia tree in the dark: ""What does the acacia look like at night?""",,,E,a question the card cannot answer
 s03-X102b,"says to ask a friend or guess, without the card",,,D,not from the source
-s03-X103av2,The same branch and bird with no arrow,,,A,facts named but not joined
+s03-X103av2,The branch and bird with no arrow,,,A,facts named but not joined
 s03-X103av2,The squirrel at the nest instead of the songbird,,,B,the picture does not show the stated detail
 s03-X103bv2,names the branches and the bird but not how they go together,,,A,facts named but not joined
 s03-X104a,The big white flower with no label strip,,,C,the topic is not named
@@ -360,21 +360,21 @@ s03-X108b,"points to the sentence about green, sharp leaves",,,E,a fact that doe
 s03-X111av2,The oak alone in summer,,,J,a picture of the tree again
 s03-X111av2,The bird at a birdhouse far from the tree,,,D,the page does not say it
 s03-X111bv2,"says words about the oak alone, not the birds",,,J,"the tree again, not who depends on it"
-s03-X112a,"Strip (b), ""Beeches are the best trees.""",,,D,"an opinion, not in the source"
-s03-X112a,"Strip (c), ""Wild turkeys gobble loudly.""",,,D,the card does not say it
+s03-X112a,"Strip (a), ""Beeches are the best trees.""",,,D,"an opinion, not in the source"
+s03-X112a,"Strip (b), ""Wild turkeys gobble loudly.""",,,D,the card does not say it
 s03-X113a,Draw a bigger aspen,,,J,the drawing does not carry the detail
 s03-X113a,A beaver asleep in a lodge with no link,,,A,facts named but not joined
 s03-X113b,points to the leaves sentence,,,J,the drawing does not carry the detail
 s03-X114a,"Note (1), ""Ash seeds have no wings.""",,,D,the card says the opposite
 s03-X114a,"Note (2), ""Rabbits eat ash leaves.""",,,D,the card does not say it
 s03-X114b,points to the winged-seeds sentence for note (3),,,AI,a fact credited to the wrong source
-s03-X115av2,"Explanation (b), facts listed with no link",,,A,facts named but not joined
+s03-X115av2,"Explanation (a), facts listed with no link",,,A,facts named but not joined
 s03-X115av2,"Explanation (c), no tree named",,,C,the topic is not named
 s03-X115bv2,"says ""maple"" and ""people"" only",,,A,facts named but not joined
-s03-X116a,"Strip (b), ""Persimmons are orange.""",,,E,"a fact about the tree, no dependent"
-s03-X116a,"Strip (c), ""Opossums like to climb.""",,,D,the card does not say it
+s03-X116a,"Strip (a), ""Persimmons are orange.""",,,E,"a fact about the tree, no dependent"
+s03-X116a,"Strip (b), ""Opossums like to climb.""",,,D,the card does not say it
 s03-X116b,points to the orange sentence,,,E,"a fact about the tree, no dependent"
-s03-X117av2,The maple with water and light and no squirrel,,,A,"one half only, not joined"
+s03-X117av2,"The maple with water, air and light and no squirrel",,,A,"one half only, not joined"
 s03-X117av2,A squirrel with seeds and no maple,,,A,"one half only, not joined"
 s03-X117bv2,"names only what the maple needs, not who depends on it",,,E,a fact about the tree alone
 s03-X118a,The mangrove with no fish,,,A,"one half only, not joined"
