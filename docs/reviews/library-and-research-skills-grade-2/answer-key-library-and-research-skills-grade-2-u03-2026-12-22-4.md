@@ -36,3 +36,11 @@ The course pack flags g2-two-books-differ against ela:e2-compare-texts and socia
 | s03-X17 | Al Cruz wants me to buy a packet because the page gives a price and says take one home | Agrees. My other answers (he sells them, spend a dollar) count too. "Because it says so", with no selling clue, is shown with help. | d016.md line 49, d017.md line 57 | d017.md lines 57 to 65, three-pages.md, stars.md |
 | s03-X18 | It says red came down at lunch and blue went up, so both pages were right. Flags by Kit Yu | Agrees. The maker or title alone is error J. | u02-1/d009.md line 41, d016.md lines 35, 43 and 44, d018.md lines 49 to 51 | d018.md lines 47 to 57 and 107 to 129, flag.md, the three packs |
 | s03-X20c | Me at the post at the bell, looking at the snow next to the stripe | Agrees, because it shows that bell. A photo from that bell or a third person there also counts. | d016.md lines 43 and 45, d017.md lines 52 and 53 | d020.md lines 60 and 68, repair.md, retry-snow.md |
+
+## Pages changed around read items
+
+### courses/library-and-research-skills-grade-2/u03-1/d019.md
+
+I read the whole page, the diff and panels 1 to 4. One line changed: student page, line 121, from "I can sort and check new facts by myself." to "I can show what I have learned by myself." The page asks s03-E1a, s03-E1b, s03-E2a to s03-E2c and s03-E3a to s03-E3d.
+
+Fine, nothing to reopen. The new line names no box, detail, maker, purpose or choice, so it gives nothing away. It is a little safer than the old line, whose word "check" leaned toward the s03-E2c choice "Check a third source." No question, direction or panel changed, so every item means what it did, and none is stranded.
