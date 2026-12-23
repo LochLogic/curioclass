@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: sheet
 course: social-studies-grade-5
 unit: 3.2
 stretch: 3
