@@ -31,7 +31,7 @@ permissions:
 jobs:
   gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75   # a large train prints about 45 pages a minute after a 25 minute gate
     permissions:
       contents: read
       pull-requests: read   # only to read the chain-override and scope-override labels
