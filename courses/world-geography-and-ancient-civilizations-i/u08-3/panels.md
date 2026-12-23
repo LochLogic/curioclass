@@ -31,6 +31,6 @@ Import ____________________ Export ____________________
 
 ## Page 2
 
-**Card N.** Alexander’s army captured Bactra and left an *occupation force*. Many local people rose up. *(Occupation force: soldiers who stay to hold a place.)*
+**Card N.** Alexander’s army captured Bactra and left an *occupation force*. Many people in the region rose up. *(Occupation force: soldiers who stay to hold a place.)*
 
 **Card R.** A carved piece of ivory, 900 to 800 BCE. It is in a Phoenician style. It was found at Nimrud, in Assyria. The carving shows a sphinx, as in Egyptian art. *(Sphinx: a creature with a human head and an animal’s body.)* Cleveland Museum of Art, 1968.46.

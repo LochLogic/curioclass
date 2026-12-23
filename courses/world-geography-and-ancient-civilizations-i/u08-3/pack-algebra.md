@@ -17,7 +17,7 @@ These leaves are new. Use the letters and numbers to point to a line.
 
 **A2** It also helps with “the measuring of lands, the digging of canals.”
 
-**A3** A ruler, the caliph al-Mamun, urged him to write it.
+**A3** A ruler, the caliph al-Mamun, encouraged him to write it.
 
 **Leaf B. Al-Khwarizmi, last changed in 1999.** A web page for students by J. J. O’Connor and E. F. Robertson, who write about the history of math. They compare what several historians say. Our summary.
 

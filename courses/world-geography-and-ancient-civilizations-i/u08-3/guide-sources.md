@@ -18,4 +18,4 @@ Find your letter. Read what the answer may have said. Then go back to your own a
 | **I** | “It is old, so it must be right.” | What could this maker see or learn? What happened too early, too late or too far away? |
 | **J** | “The words are pasted in.” | Cover the leaf. Say the idea aloud. Write that, then add the maker’s name. |
 | **N** | “They look alike, so one came from the other.” | What would link the two makers? Look for a trip, a teacher or a dated copy. |
-| **O** | “This proves it for everyone.” | Name a group the source does not mention. Make your claim smaller. |
+| **O (1.6 or day 111)** | “This proves it for everyone.” | Name a group the source does not mention. Make your claim smaller. |

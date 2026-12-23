@@ -23,9 +23,9 @@ Read the three leaves you were given. They are about a topic that is new to you.
 
 **M** Which people did this matter to, and why? Do not use its age.
 
-**N** Which line links one people to another? What does it leave out?
+**N (report or record)** Which line links one people to another? What does it leave out?
 
-**O** Write one claim that the leaves support. Then make sure it does not say too much.
+**O (report or record)** Write one claim that the leaves support. Then make sure it does not say too much.
 
 **If nothing needs repair.** Does wide use today prove who was first? Use a line to explain.
 

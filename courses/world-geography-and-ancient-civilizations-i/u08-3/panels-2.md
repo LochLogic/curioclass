@@ -11,7 +11,7 @@ credit: ours
 
 ## Page 3
 
-Open this page when your teacher starts part 2.
+Turn this page over when your teacher starts part 2.
 
 **Map 2.** Two ports on the west coast of India. N ↑
 

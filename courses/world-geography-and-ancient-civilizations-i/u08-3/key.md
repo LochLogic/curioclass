@@ -75,13 +75,13 @@ These are examples. Students may use other lines.
 
 **Letters.** Contribution, a small set of letters. A1 and A2 show a family’s names in Phoenician letters. Passed on, Greeks took the letters and changed them, then Etruscans, then Romans. The experts agree that Greeks changed what they borrowed. For focus, B follows the letters from people to people, and C looks closely at differences between Greek regions. Lines that fit, B1 with C1, A1 with B1. Easy to leave out, A3. A limit, the stone does not show who first wrote with letters. Experts do not know for certain who added vowels.
 
-**A year of 365 days.** Contribution, a year of twelve months of thirty days and five more. Passed on, a calendar under Roman rule kept dates in step, and the Coptic calendar still has a short month. Both experts describe twelve months of thirty days and extra days, and both see a year that later changed. Belmonte cares about sky, dates and government. Wassef cares about a calendar that his church still uses. Lines that fit, A2 and A3 with B1, B3 with C2. Fair to leave out, A1, because priests who lived long after the start were praising their own land. A limit, no leaf shows who made the calendar.
+**A year of 365 days.** Contribution, a year of twelve months of thirty days and five more. Passed on, a calendar under Roman rule kept dates in step, and the Coptic calendar still has a short month. Both experts describe twelve months of thirty days and extra days, and both see a year that later changed. Belmonte cares about sky, dates and government. Wassef cares about a calendar that his church still uses. Lines that fit, A2 and A3 with B1, B3 with C2. Fair to leave out, A1, because priests who lived long after the start were telling about their own land. A limit, no leaf shows who made the calendar.
 
 **Counting by sixties.** Contribution, numbers grouped by sixties. A1 shows a scribe using them. Passed on, from Sumerians to Babylonians to Greek astronomers to clocks. Both experts say that the system came from the Sumerians and that nobody knows why sixty was picked. O’Connor and Robertson care about how the numbers work. Lombardi cares about time. Lines that fit, B1 with C1, B2 with C1, and A2 with B1 or C1, because these are about counting by sixties. Easy to leave out, A3 or B3. A limit, the tablet is not a clock.
 
-**Algebra.** Contribution, a book that taught a way to solve everyday problems. Passed on, in Arabic first, then in Latin in Europe. Both experts show that his work moved into Latin and reached new readers. O’Connor and Robertson care about the man and what historians say of him. Heeffer cares about copies of the book. Lines that fit, A1 with B1, because both are about his book, and B2 with C1. Easy to leave out, C3 or A3. A limit, the leaves do not show that he was the first to solve such problems.
+**Algebra.** Contribution, a book that taught a way to solve everyday problems. Passed on, in Latin in Europe. Both experts show that his work moved into Latin and reached new readers. O’Connor and Robertson care about the man and what historians say of him. Heeffer cares about copies of the book. Lines that fit, A1 with B1, because both are about his book, and B2 with C1. Easy to leave out, C3 or A3. A limit, the leaves do not show that he was the first to solve such problems.
 
-**Market paragraphs** For day 109, “A cart could pass” is a use the sketch allows. It does not show what the planner wanted. Add “may have.” For day 110, the source line needs “sketch and words of a stall keeper, side 1,” so a reader can find it.
+**Market paragraphs** For day 109, “A cart could pass” is a use the sketch allows. It does not show what the planner wanted. Add “may have.” For day 110, the source line needs “What a stall keeper said,” so a reader can find it.
 
 **A study of shaded stalls** 1, sellers of cloth, winter sellers, and a class. 2, the walls went up in year 2, and the first class came a week later. It helps, but it is not proof.
 
@@ -93,12 +93,12 @@ These are examples. Students may use other lines.
 
 **Second try 111** I, for example, “Mrs. Vane says that every owner likes the rule, but she is only one owner.” J, for example, “Mrs. Vane told Sam that her cart fits now, so she likes the rule.”
 
-**Retry Map** A, dye left. Besides goods, sellers’ talk, a border or a way to weave. K, no. A seller could go through Lorn or by sea. L, no. The rug maker used local colors. B, the army took rule by force. People may have lost their own rule, homes or lives. C, no. More than 500 years lie between them. Q, link 1, because 460 BCE is earlier than 390 BCE. O, no. It tells about one rug maker and some visitors.
+**Retry Map** A, dye left. Besides goods, sellers’ talk, a border or a way to weave. K, by sea to West Dock or East Dock, then by path 3 to Lorn. There are two ways. L, no. The rug maker used local colors. B, the army took rule by force. People may have lost their own rule, homes or lives. C, no. More than 500 years lie between them. Q, link 1, because 460 BCE is earlier than 390 BCE. O (1.6), no. It tells about one rug maker and some visitors.
 
 **Retry Grid** S, 15° N, 45° W, with latitude first. R, 4 bars of 25 km, 100 km.
 
-**Retry Pass** D, no pack animals could cross, so less could be carried. Then fewer loads reached Far Valley. P, no. The order came first. O, no. Snow, bad roads or fewer buyers could also matter.
+**Retry Pass** D, no pack animals could cross, so less could be carried. Then fewer loads reached Far Valley. P, no. The order came first. O (2.2), no. Snow, bad roads or fewer buyers could also matter.
 
-**Retry Borders** N, we cannot tell. We would need a dated link, such as a border from between those years or a record of a trip. O, no. Nothing tells what it meant.
+**Retry Borders** N (day 111), we cannot tell. We would need a dated link, such as a border from between those years or a record of a trip. O (day 111), no. Nothing tells what it meant.
 
-**Retry Research** Use the topic lines above for the leaves the student was given. For “If nothing needs repair,” no. Wide use shows reach, and it does not show who was first.
+**Retry Research** Use the topic lines above for the leaves the student was given, for every letter, N (report or record) and O (report or record) included. For “If nothing needs repair,” no. Wide use shows reach, and it does not show who was first.

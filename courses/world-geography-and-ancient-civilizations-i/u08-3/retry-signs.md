@@ -13,8 +13,8 @@ This case is made up.
 
 Nobody has found a record that links the two makers.
 
-**N** Did the belt maker learn this border from the bowl maker’s people? What would you need to find?
+**N (day 111)** Did the belt maker learn this border from the bowl maker’s people? What would you need to find?
 
-**O** Can you tell what the border meant to each maker? Explain.
+**O (day 111)** Can you tell what the border meant to each maker? Explain.
 
 Write your answer on your student page.

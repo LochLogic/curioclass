@@ -17,6 +17,6 @@ These orders are made up.
 
 **P** A student says, “The small loads in January caused the order.” Is that right? Explain.
 
-**O** Do these two papers prove that nothing else cut the loads? What else could have happened?
+**O (2.2)** Do these two papers prove that nothing else cut the loads? What else could have happened?
 
 Write your answer on your student page.
