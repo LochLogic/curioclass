@@ -1,0 +1,11 @@
+---
+piece: blank
+course: math-grade-4
+unit: C
+version: draft, not yet taught
+credit: ours
+teacher_note: Print at 100 percent, on both sides.
+---
+# My Problem
+
+<div style="font-size:14pt;line-height:1.3"><p style="margin:0 0 .12in">Name <span class="blank" style="width:3.00in"></span> Date <span class="blank" style="width:1.60in"></span></p><p style="margin:.03in 0 .03in;"><b>Write a story problem for a classmate.</b></p><ul style="margin:.05in 0 .1in"><li>It has two or three steps.</li><li>It asks one question.</li><li>If you divide, divide by a one-digit number.</li><li>The answer makes sense.</li></ul><div style="border:1px solid #000;height:3.60in;box-sizing:border-box"></div><p style="margin:.03in 0 .03in;margin-top:.12in">Your question:</p><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div><p style="margin:.03in 0 .03in;margin-top:.12in">Write no answer on this side.</p><div style="page-break-before:always"></div><p style="margin:.03in 0 .03in;"><b>For the writer: solve your own problem. Keep this side face down.</b></p><div style="break-inside:avoid;margin:0 0 .13in"><p style="margin:0 0 .05in"><b></b> Write one equation. Use a letter for the unknown number.</p><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div><div style="height:.12in"></div></div><div style="break-inside:avoid;margin:0 0 .13in"><p style="margin:0 0 .05in"><b></b> Show your steps.</p><div style="border:1px solid #000;height:3.00in;box-sizing:border-box"></div></div><div style="break-inside:avoid;margin:0 0 .13in"><p style="margin:0 0 .05in"><b></b> Check with rounding.</p><div style="border:1px solid #000;height:1.30in;box-sizing:border-box"></div></div><div style="break-inside:avoid;margin:0 0 .13in"><p style="margin:0 0 .05in"><b></b> Write your answer in a sentence.</p><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"></div></div></div>
