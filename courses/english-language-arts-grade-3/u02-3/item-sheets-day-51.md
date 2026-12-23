@@ -24,7 +24,7 @@ Write from memory. Keep your labeled display with this note.
 
 3. The teacher marks this one from your saved clip. Write nothing here.
 
-4. In your note, write one word you decoded, how the sentence checked it, and that you reread.
+4. In your note, write one word you decoded and how the sentence checked it.
 
    ____________________________________________
 

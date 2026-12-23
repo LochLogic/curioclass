@@ -1926,73 +1926,73 @@ s01-SK34,catchable (no parts or meaning),,,P,"Read the chunks, blend and check t
 s01-SK34,"drinkable, second word left blank",,,x,Map the missed sound or affix again before dictating a different word.
 s02-P40-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P40-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P40-83,Writes the words but gives no meaning for weakness.,,,F,spells both words independently
+s02-P40-83,Writes the words but gives no meaning for weakness.,,,F,no meaning given for the word
 s02-P41-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P41-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P41-83,Writes the words but gives no meaning for traction.,,,F,spells both words independently
+s02-P41-83,Writes the words but gives no meaning for traction.,,,F,no meaning given for the word
 s02-P42-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P42-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P42-83,Writes the words but gives no meaning for addition.,,,F,spells both words independently
+s02-P42-83,Writes the words but gives no meaning for addition.,,,F,no meaning given for the word
 s02-P43-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P43-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P43-83,Writes the words but gives no meaning for construction.,,,F,spells both words independently
+s02-P43-83,Writes the words but gives no meaning for construction.,,,F,no meaning given for the word
 s02-P44-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P44-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P44-83,Writes the words but gives no meaning for explanation.,,,F,spells both words independently
+s02-P44-83,Writes the words but gives no meaning for explanation.,,,F,no meaning given for the word
 s02-P45-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P45-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P45-83,Writes the words but gives no meaning for projection.,,,F,spells both words independently
+s02-P45-83,Writes the words but gives no meaning for projection.,,,F,no meaning given for the word
 s02-P48-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P48-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P48-83,Writes the words but gives no meaning for passion.,,,F,spells both words independently
+s02-P48-83,Writes the words but gives no meaning for passion.,,,F,no meaning given for the word
 s02-P49-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P49-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P49-83,Writes the words but gives no meaning for expansion.,,,F,spells both words independently
+s02-P49-83,Writes the words but gives no meaning for expansion.,,,F,no meaning given for the word
 s02-P50-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P50-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P50-83,Writes the words but gives no meaning for explosion.,,,F,spells both words independently
+s02-P50-83,Writes the words but gives no meaning for explosion.,,,F,no meaning given for the word
 s02-P54-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P54-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P54-83,Writes the words but gives no meaning for settlement.,,,F,spells both words independently
+s02-P54-83,Writes the words but gives no meaning for settlement.,,,F,no meaning given for the word
 s02-P55-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P55-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P55-83,Writes the words but gives no meaning for improvement.,,,F,spells both words independently
+s02-P55-83,Writes the words but gives no meaning for improvement.,,,F,no meaning given for the word
 s02-P56-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P56-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P56-83,Writes the words but gives no meaning for humorous.,,,F,spells both words independently
+s02-P56-83,Writes the words but gives no meaning for humorous.,,,F,no meaning given for the word
 s02-P57-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P57-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P57-83,Writes the words but gives no meaning for thunderous.,,,F,spells both words independently
+s02-P57-83,Writes the words but gives no meaning for thunderous.,,,F,no meaning given for the word
 s02-P58-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P58-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P58-83,Writes the words but gives no meaning for jealous.,,,F,spells both words independently
+s02-P58-83,Writes the words but gives no meaning for jealous.,,,F,no meaning given for the word
 s02-P59-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P59-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P59-83,Writes the words but gives no meaning for refreshment.,,,F,spells both words independently
+s02-P59-83,Writes the words but gives no meaning for refreshment.,,,F,no meaning given for the word
 s02-P62-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P62-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P62-83,Writes the words but gives no meaning for humming.,,,F,spells both words independently
+s02-P62-83,Writes the words but gives no meaning for humming.,,,F,no meaning given for the word
 s02-P63-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P63-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P63-83,Writes the words but gives no meaning for skating.,,,F,spells both words independently
+s02-P63-83,Writes the words but gives no meaning for skating.,,,F,no meaning given for the word
 s02-P64-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P64-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P64-83,Writes the words but gives no meaning for tugging.,,,F,spells both words independently
+s02-P64-83,Writes the words but gives no meaning for tugging.,,,F,no meaning given for the word
 s02-P67-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P67-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P67-83,Writes the words but gives no meaning for puppies.,,,F,spells both words independently
+s02-P67-83,Writes the words but gives no meaning for puppies.,,,F,no meaning given for the word
 s02-P68-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P68-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P68-83,Writes the words but gives no meaning for families.,,,F,spells both words independently
+s02-P68-83,Writes the words but gives no meaning for families.,,,F,no meaning given for the word
 s02-P69-81,Only the first idea remains.,,,AG,keeps both ideas and the doer
 s02-P69-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P69-83,Writes the words but gives no meaning for hurries.,,,F,spells both words independently
+s02-P69-83,Writes the words but gives no meaning for hurries.,,,F,no meaning given for the word
 s02-P70-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P70-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P70-83,Writes the words but gives no meaning for empties.,,,F,spells both words independently
+s02-P70-83,Writes the words but gives no meaning for empties.,,,F,no meaning given for the word
 s02-P73-81,Gives a word without the requested part.,,,F,shows each part in a real word
 s02-P73-82,Skips an ending while blending.,,,J,blends every printed part
-s02-P73-83,Writes the words but gives no meaning for restless.,,,F,spells both words independently
+s02-P73-83,Writes the words but gives no meaning for restless.,,,F,no meaning given for the word
 s02-P45-84,"rest, rested, will rest",,,M,"uses the past, present and future in order"
 s02-P67-84,"leafs, childs",,,AE,changes both plural forms
 s02-P69-10,Both give a home.,,,AA,Treats two body details as a body and a home.

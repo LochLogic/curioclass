@@ -27,7 +27,7 @@ Items 1 to 4 are about your own day 71 paragraph; write them on your paragraph p
 
    ____________________________________________
 
-3. In your paragraph, join two related facts with a linking word such as and, also, because or until.
+3. Join two related facts with and, also, because or until.
 
    ____________________________________________
 
@@ -39,26 +39,26 @@ Items 1 to 4 are about your own day 71 paragraph; write them on your paragraph p
 
    ____________________________________________
 
-6. Write what happens after the summer rains.
+6. Panel D. Write two facts about what happens after the summer rains.
 
    ____________________________________________
 
-7. How do "The western water-holding frog sheds layers of skin in its burrow, a hole in the ground." and "These layers form a cocoon, a covering around the frog." connect?
+7. Panel D. How do the first two sentences connect?
 
    ____________________________________________
 
-8. How does the second paragraph connect to the first?
+8. Panel D. How does the second paragraph connect to the first?
 
    ____________________________________________
 
-9. What does burrow mean in Panel D?
+9. Panel D. What does burrow mean in Panel D?
 
    ____________________________________________
 
-10. What does inactive mean in Panel D? Use the sentence to explain.
+10. Panel D. What does inactive mean? Use the sentence to explain.
 
    ____________________________________________
 
-11. Write one sentence about the frog with relevant, cocoon and a place phrase such as inside the burrow.
+11. Write one sentence with relevant, cocoon and a place phrase.
 
    ____________________________________________

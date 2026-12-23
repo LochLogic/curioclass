@@ -20,15 +20,15 @@ Items 2 to 5 are about your own day 65 paragraph; write them on your paragraph p
 
 ## Then answer
 
-1. Write one question about the frog that Panel C answers. Then answer it with the panel's words.
+1. Panel C: write one question about the frog that the panel answers.
 
    ____________________________________________
 
-2. In your paragraph, introduce the horned frog and keep the feeding facts together and the dry-season facts together. Add a labeled sketch.
+2. Write your paragraph with the feeding facts and the dry-season facts in separate groups.
 
    ____________________________________________
 
-3. In your paragraph, define prey and add details from Panel C.
+3. In your paragraph, define prey and add details only from Panel C.
 
    ____________________________________________
 
@@ -40,26 +40,26 @@ Items 2 to 5 are about your own day 65 paragraph; write them on your paragraph p
 
    ____________________________________________
 
-6. Write what the frog does when the ponds disappear.
+6. Panel C: Write what the frog does when the ponds disappear.
 
    ____________________________________________
 
-7. How do "When an insect comes near, the frog strikes." and "Waiting lets prey come within reach." connect?
+7. Panel C: How do the "insect comes near" and "waiting" sentences connect?
 
    ____________________________________________
 
-8. How does the second paragraph connect to the first?
+8. Panel C: How does the second paragraph connect to the first?
 
    ____________________________________________
 
-9. What does prey mean in Panel C?
+9. Panel C: What does prey mean in Panel C?
 
    ____________________________________________
 
-10. What does temporary mean in temporary ponds? Use the sentence to explain.
+10. Panel C: What does temporary mean in temporary ponds? Use the sentence to explain.
 
    ____________________________________________
 
-11. Write one sentence about the horned frog with prey, relevant and a place phrase such as among plants.
+11. Write one sentence about the horned frog with prey, relevant and a place phrase.
 
    ____________________________________________
