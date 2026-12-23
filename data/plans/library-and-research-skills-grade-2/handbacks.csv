@@ -45,4 +45,5 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s03-E3a,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 19,20,s03-E3b,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 19,20,s03-E3c,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E3c,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 19,20,s03-E3d,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.

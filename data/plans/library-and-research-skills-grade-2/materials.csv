@@ -58,7 +58,7 @@ source kinds,7,7 10,section envelope,student,The source kinds from day 3.,no
 pencils,7,7 8 9 10 11 12,private folder,student,"Add boards, crayons, scrap paper and folders.",no
 pencils,15,15 16 17 18 19 20,private folder,student,Add scrap paper and folders.,no
 private record,15,15 16 17 18 19 20,section envelope,room,Keep folded. Discard after day 20.,no
-unit-key sheet,15,15 16 17 18 19,section envelope,room,For the adult only. Day 18 only on the shorter path.,no
+unit-key sheet,15,15 16 17 18,section envelope,room,For the adult only. Day 18 only on the shorter path.,no
 pack-key sheet,18,18 19,section envelope,room,For the adult only. Day 19 only with the kept rain panel.,no
 opening page,15,15,section envelope,room,Read once.,no
 turtle books,15,15 16 20,section envelope,pair,One folded set. Hide before each exit.,no
@@ -70,7 +70,7 @@ museum page,16,16 20,section envelope,pair,Folded shut until Teach.,no
 age and maker sheet,16,16,private folder,student,"One sheet, two sides. Ages in front, makers on the back.",no
 tale and seed shop page,16,16 20,section envelope,room,Teacher holds one copy of each.,no
 shell outlines,16,16 17 18 20,section envelope,room,Day 18 only on the shorter path.,no
-bell slip,16,16 17,private folder,student,Exit only. Return on day 17.,no
+bell slip,16,16 17 18,private folder,student,Exit only. Return on day 17. Day 18 only if day 17 was lost.,no
 garden notes,17,17,section envelope,pair,Pair envelope.,no
 pea notes,17,17,section envelope,pair,Pair envelope. Children tear them apart.,no
 three garden pages,17,17,section envelope,pair,Pair envelope.,no
