@@ -45,7 +45,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-W140** Land gives people things to use and to care for. Kalinago people share land on an island where they make crafts. Miskitu families fish and farm near the coast. But land does not decide everything. COPINH shows that Lenca people choose to work together to protect their mountains. Look for three card details, one link from a place to who people are, and an answer to the other view. Accept any view that the details support. Sort into ready and not yet, and put one letter on the record. No comments and no score. (C K)
 
-**s10-X140** One town builds boats together, and the other saves stories in many languages. They chose to pass on different things. A right answer gives a reason, in the student’s own words, that links what a town does to how its people see themselves. The reason may be skills, language, memory or choice. The two lines from the card alone earn no credit. (C)
+**s10-X140** One town builds boats together, so its people may see themselves as boat builders. The other saves stories in three languages, so its people may see themselves as keepers of stories. They chose to pass on different things. A right answer gives a reason, in the student’s own words, that links what a town does to how its people see themselves. The reason may be skills, language, memory or choice. The two lines from the card alone earn no credit. (C)
 
 **s10-E1-1** Central America 4. Caribbean Sea 7. Gulf of Mexico 2. Yucatan Peninsula 5. Panama Canal 8. Pacific Ocean 1. Six places. Circles 3 and 6 are extra. They are the Atlantic Ocean and South America. (A N)
 
@@ -63,13 +63,13 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-E3-1** The valley is flat enough to build on, and the river gives water. One mark. It needs both land and water. Accept that steep land is hard to farm or build on. “It is gentle” alone is on the card and earns no credit, because the answer must say what people can do there. (C)
 
-**s10-E3-2** The rich soil makes farm work possible. Accept the river with fishing or watering crops. (C)
+**s10-E3-2** The rich soil makes farm work possible. Accept the river with fishing or watering crops. Accept the rain with growing crops. (C)
 
 **s10-E3-3** Trucks can carry their food to the cities to sell. Accept people who travel to work, or buyers who come to the valley. (C)
 
 **s10-E3-4** It is near the equator, so it is warm all year. Accept tropical if the student adds warm or no cold winter. (H)
 
-**s10-E3-5** An eruption could cover the farms with ash. Accept a flood from heavy rain. Naming the danger alone earns no credit. (I C)
+**s10-E3-5** An eruption could cover the farms with ash. Accept a flood from heavy rain. Accept any real harm to people, homes, farms or the highway, such as a road washed out by rain. Naming the danger alone earns no credit. (I C)
 
 **s10-E4-1** Bilwi. Accept Puerto Cabezas. A student whose map was not finished uses a clean copy. (J)
 
