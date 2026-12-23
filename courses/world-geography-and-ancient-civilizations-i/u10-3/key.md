@@ -11,7 +11,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Questions
 
-**s10-P137-1** The forest gives them wood. People choose to keep making canoes and to teach the skill. Accept the sea or rivers for the place part. Accept skill, memory or pride for the people part. (C)
+**s10-P137-1** The forest gives them wood. People choose to keep making canoes. Accept the sea or rivers for the place part. Accept skill, memory or pride for the people part. (C)
 
 **s10-P137-2** Kalinago people share land on one island. Lenca people work together to defend mountains and rivers in Honduras. Accept language, land, place, art, crafts, work or how a group makes decisions. Each part must fit the right people. (K)
 
@@ -23,21 +23,21 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-P138-1** It does not say whether the people understood him or agreed. Accept that they did not share a language, that people already lived there, or that we do not hear from the people themselves. (F)
 
-**s10-P138-2** It shows that Taíno people live and speak for themselves today. It cannot show by itself what happened on one day in 1492. (L E)
+**s10-P138-2** It shows that Taíno people live and speak for themselves today. It cannot show by itself what happened on one day in 1492. Accept any event that the writers did not see, or what every Taíno person thinks. (L E)
 
 **s10-X138** The agent needs the cargo to leave on time, so the letter blames the fishing boats. Accept that the agent leaves out why the fishers need the berths. The answer must join the job to the words of the letter. (F)
 
-**s10-X138b** A letter from a fisher in 1910. Accept a dock record, a newspaper report that quotes fishers, or a fisher’s diary, all from about 1910. (L F)
+**s10-X138b** A letter from a fisher in 1910. Accept a dock record, a photo of the dock, a newspaper report that quotes fishers, or a fisher’s diary, all from about 1910. (L F)
 
 **s10-P139-1** COPINH brings communities together to defend rivers and mountains. MASTA sets steps for outsiders who want to use Miskitu land. Accept that COPINH answers a call to defend life, land and dignity, or that MASTA wants whole communities to be asked. Accept a likeness, such as that both protect land, if each card gives a detail. (K)
 
-**s10-P139-2** I would need a newer source, because some things may have changed. Accept any newer source that comes from Miskitu people. (O)
+**s10-P139-2** I would need a newer source, because some things may have changed. Accept a question about what has changed since 2012, such as whether most families still fish. Accept any newer source that comes from Miskitu people. (O)
 
 **s10-P139-3** Ask who made it. Ask when it was made. Accept why it was made or kept, who it was for, whether the maker could know, or whether a separate source agrees. Two tests are needed. (P)
 
 **s10-X139** Card A tells about Lenca people. Card B tells about Miskitu people. Score the two names together. Accept Miskito. (K)
 
-**s10-X139b** On Card A, people choose to work together to defend the land. On Card B, farmers choose to rest their fields. Score each choice. Two different choices in the student’s own words earn credit, with or without a joining word. Lines copied word for word earn no credit. (C O)
+**s10-X139b** On Card A, people join together to protect their land. On Card B, farmers choose to rest their fields. Score each choice. Accept for Card A that people choose not to buy and sell nature. Accept for Card B that farmers choose to plant small fields. Two different choices in the student’s own words earn credit, with or without a joining word. Lines copied word for word earn no credit. (C O)
 
 **s10-P140-1** A bus goes there twice a day, so people can choose to visit. Accept that people built or run another way to get there. Accept that the table does not show how many people ride. (C)
 
@@ -45,7 +45,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-W140** Land gives people things to use and to care for. Kalinago people share land on an island where they make crafts. Miskitu families fish and farm near the coast. But land does not decide everything. COPINH shows that Lenca people choose to work together to protect their mountains. Look for three card details, one link from a place to who people are, and an answer to the other view. Accept any view that the details support. Sort into ready and not yet, and put one letter on the record. No comments and no score. (C K)
 
-**s10-X140** One town builds boats together, and the other saves stories in many languages. They chose to pass on different things. The answer must say why the difference matters, such as skills, language, memory or choice. The two lines from the card alone earn no credit. (C)
+**s10-X140** One town builds boats together, and the other saves stories in many languages. They chose to pass on different things. A right answer gives a reason, in the student’s own words, that links what a town does to how its people see themselves. The reason may be skills, language, memory or choice. The two lines from the card alone earn no credit. (C)
 
 **s10-E1-1** Central America 4. Caribbean Sea 7. Gulf of Mexico 2. Yucatan Peninsula 5. Panama Canal 8. Pacific Ocean 1. Six places. Circles 3 and 6 are extra. They are the Atlantic Ocean and South America. (A N)
 
@@ -95,7 +95,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Sheets
 
-**Places and people’s choices.** Kalinago: forest and shared land; canoes, crafts, language. Taíno: islands and the sea; old traditions, art today, speaking for themselves. Lenca: rivers and mountains; working together to protect them. Miskitu: sea and mountains; fishing, farming, speaking through MASTA.
+**Places and people’s choices.** Kalinago: forest and shared land; canoes, crafts, language. Taíno: islands and the sea; old traditions, art today. Lenca: rivers and mountains; working together to protect them. Miskitu: sea and mountains; fishing, farming, speaking through MASTA.
 
 **A letter and its silences.** 1, people at the royal court, then many readers of the printed letter. 2, the islanders’ words.
 

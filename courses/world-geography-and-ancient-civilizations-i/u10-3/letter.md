@@ -26,9 +26,9 @@ Christopher Columbus wrote a letter in Spanish in February 1493. He was on his w
 
 ## Side 2. What the letter does not tell
 
-**What happened next.** Spanish settlers took land by force. They killed many Taíno people and enslaved others. New diseases, such as smallpox, killed many more, because people’s bodies had never met them. Spain also allowed people to capture and enslave Kalinago people.
+**What happened next.** Spanish settlers took land by force. They killed many Taíno people and enslaved others. Settlers also brought new diseases, such as smallpox. These killed many people too, because people’s bodies had never met them. Spain also allowed settlers to capture and enslave Kalinago people. Kalinago people resisted.
 
-**Later, on Dominica.** By the 1760s the island was a British colony. Officials mapped the land and sold it. Kalinago people lost almost all of it, and many moved to the east coast. The Territory was set aside in 1903.
+**Later, on Dominica.** By the 1760s the island was a British colony. British officials mapped the land and sold it. Kalinago people lost almost all of it, and many moved to the east coast. The Territory was set aside in 1903.
 
 **Today.** The United Confederation of Taíno People writes, “We are still here.” Kalinago people live on Dominica.
 

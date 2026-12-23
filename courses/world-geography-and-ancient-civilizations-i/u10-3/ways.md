@@ -9,9 +9,9 @@ credit: ours
 
 <style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
 
-**A shared island.** Kalinago people on Dominica share the land of their Territory. The forest gives them wood and other materials. People choose to keep making canoes and crafts. Many people there want to learn more of the Kalinago language.
+**A shared island.** Kalinago people on Dominica share the land of their Territory. The forest gives them wood and other materials. People choose to keep making canoes and crafts. Some people there are working to teach the Kalinago language.
 
-*Kalinago Territory’s page.*
+*Kalinago Territory’s pages.*
 
 **Many islands.** Taíno people have ties to several islands in the Caribbean Sea. Taíno artists keep old traditions and make art today.
 

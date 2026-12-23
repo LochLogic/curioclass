@@ -7,11 +7,11 @@ credit: ours
 ---
 # Three cards
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student td { height: 4em; }</style>
 
 **Card A. Kalinago people.** Kalinago people share the land of their Territory on the island of Dominica. They make crafts from what the forest gives, and they build canoes.
 
-*Kalinago Territory’s page. No date is given.*
+*Kalinago Territory’s pages. No date is given.*
 
 **Card B. Lenca people.** COPINH is a Lenca organization in the highlands of Honduras. Its members work together to protect rivers and mountains.
 
