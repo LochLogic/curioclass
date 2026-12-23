@@ -35,15 +35,15 @@ Copy Time and Price Stories and the exit sheet at 100 percent. The exit sheet is
 
 ## Marking
 
-Mark each saved problem the same day, some during the exit and the rest after class. Keep the record covered while students are in the room. On the record, write yes or no for three parts. The equation is a yes when its amounts are in one unit and its answer is right. An equation is right in any order that is true. The unit is a yes when the answer is in the unit asked for. Judge the scale by the student’s own number. On the sheet, circle the first part that is a no: the equation, the unit, or the scale. On day 91, if only part (b) is not right, circle part (b). Circle a blank part too. Write no words. For a student who was absent, write "missing" in the score column.
+Mark each saved problem the same day, some during the exit and the rest after class. Between sheets, cover the record while students are in the room. On the record, write yes or no for three parts. The equation is a yes when its amounts are in one unit and its answer is right. An equation is right in any order that is true. The unit is a yes when the unit asked for is written or printed with the answer, or is on the scale. An answer in another unit, such as 12 liters for 12,000 milliliters, is a yes for the equation and a no for the unit. Judge the scale by the student’s own number. On the sheet, circle the first part that is a no: the equation, the unit, or the scale. On day 91, if only part (b) is not right, circle part (b). Circle a blank part too. Write no words. For a student who was absent, write "missing" in the score column.
 
 The next day, write these questions on the board. Students improve the circled part in another color.
 
 - **Equation:** Is every amount in one unit? Is your working right?
 - **Unit:** Which unit does the question ask for?
-- **Scale:** Are the spaces equal? Is every mark labeled and in the right place?
+- **Scale:** Are the spaces equal? Is every mark and part shown, labeled and in the right place?
 
-Then look again. If the circled part is now right, write "shown after feedback" beside its no. If it is not right yet, write nothing.
+Then look again. If the circled part is now right, write "SAF", for "shown after feedback", beside its no. If it is not right yet, write nothing.
 
 A student who does a saved problem late has it marked the same day by the same rules, and gets it back the next day. A student who was absent when a sheet went back gets it on the first day here. Both improve the circled part at the start of On your own. Look again at that sheet after class. On day 93 they do this first, and then put the sheet in the folder.
 
