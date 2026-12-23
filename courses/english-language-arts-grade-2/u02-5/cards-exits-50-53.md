@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 2.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit sources and prompts
 

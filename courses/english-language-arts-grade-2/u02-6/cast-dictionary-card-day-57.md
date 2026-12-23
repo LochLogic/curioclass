@@ -9,5 +9,5 @@ credit: ours
 
 **cast** (noun)
 
-1. a copy of a shape. *The cast filled the shell-shaped hollow.*
-2. a hard cover that protects a broken bone.
+1. a hard cover that protects a broken bone.
+2. a copy of a shape. *The cast filled the shell-shaped hollow.*

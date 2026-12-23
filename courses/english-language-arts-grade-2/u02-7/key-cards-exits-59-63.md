@@ -11,7 +11,7 @@ Teacher only. Never print this page for children. Mark each response shown, show
 
 ## Day 59
 
-- **s02-X59v2.** The beginning starts a race: can Rob beat Ann? The ending answers it: finally Rob has won, and Ann claps. Watch for P (Rob is skipping.) / P (Rob trips on a rock.)
+- **s02-X59v2.** The beginning starts a race: can Rob beat Ann? The ending answers it: finally Rob has won, and Ann claps. Watch for A (Rob is skipping.) / A (Rob trips on a rock.)
 - **s02-X59b.** An action that follows the find and an ending, such as: He brushes it clean and looks with a lens; at last he sees it is a shell, so he puts it in his box. Watch for K (He tells the class about his birthday cake.) / P (He brushes it clean.)
 
 **s02-XF59.** true. Mark Y for troo. Check every letter before clearing the cards.

@@ -27,7 +27,7 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 40
 
-- **s02-X40v2.** Read Coins for a Toy aloud twice. Ask "How does the ending solve Roy's problem?"
+- **s02-X40v2.** Read Coins for a Toy aloud twice. Ask "What is Roy's problem, and how does the ending solve it?"
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 
@@ -39,7 +39,7 @@ Every child writes or marks a separate answer for each prompt. Collect all 30.
 
 ## Day 42
 
-- **s02-X42v2.** Read Find the Gold aloud twice. Ask "How does the ending solve Jill's problem?"
+- **s02-X42v2.** Read Find the Gold aloud twice. Ask "What is Jill's problem, and how does the ending solve it?"
 
 Every child writes or marks a separate answer for each prompt. Collect all 30.
 
