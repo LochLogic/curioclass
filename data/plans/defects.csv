@@ -2807,3 +2807,4 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2026-12-22,career-exploration-grades-6-to-8,d058,page,teacher,key,"Line 43 still says to invent a fresh detail, but the retry rows by letter now supply one; line 20 never names Retry keys by letter",open,delta-context-pages-career-exploration-grades-6-to-8-2026-12-22.md,
 2026-12-22,career-exploration-grades-6-to-8,u04-1/keys,page,teacher,key,Letter B accepts training but the retry row shows only hours and travel,open,delta-context-pages-career-exploration-grades-6-to-8-2026-12-22.md,
 2026-12-22,computer-science-grade-1,d002,page,answer-key,key,Days 2 and 3 say keys slip but the sheet is titled At the desk,open,delta-unit,
+2026-12-22,computer-science-grade-1,d013,page,answer-key,key,Say Point privately to one card and Hear each prepared reason; say drawing three rather than ending three,open,delta-day-13,
