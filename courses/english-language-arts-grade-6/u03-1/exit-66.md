@@ -16,7 +16,7 @@ teacher_note: The back of the day 66 exit ticket. A student who was away on day 
 
 **SPC:** the Storm Prediction Center
 
-**1. W.6.9b.** Show how the last sentence goes further than what paragraph 2 says.
+**1. W.6.9b.** What does paragraph 2 say about severe weather, and how does the last sentence go further?
 
 | Your answer |
 |---|

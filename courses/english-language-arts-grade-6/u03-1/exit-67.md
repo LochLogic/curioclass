@@ -14,7 +14,7 @@ teacher_note: The back of the day 67 exit ticket. The ad is invented. A student 
 
 **updraft:** a current of rising air
 
-**1. W.6.8.** Which writer is the better one to trust on how hail forms? Use one fact about the writer and one detail from the page.
+**1. W.6.8.** Which writer is the better one to trust on how hail forms? Use one fact about that writer and one detail that writer gives about hail.
 
 | Your answer |
 |---|
