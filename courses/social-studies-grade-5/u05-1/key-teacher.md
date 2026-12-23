@@ -29,9 +29,9 @@ Population gives the larger state more House seats. Equal Senate seats protect s
 
 ## s05-X62
 
-Accepting a disputed count let delegates with opposing demands agree to stay together.
+Some delegates wanted all enslaved people counted, to give more House seats to states that held people in slavery. Others opposed counting them. Neither side got its whole demand. Both accepted three-fifths so the states could stay together. Accept that others did not want seats to reward the forced trade in enslaved people.
 
-Note. Accept an answer that shows delegates accepting a rule they disputed.
+Note. Wilson's line copied from X62 earns no mark alone. The answer must give both demands and the reason for agreeing. The larger count was about power for the states that held people in slavery, not about helping the people counted. They had no vote and no say in the bargain. Agreement among delegates did not make it fair. This question does not score those points. If an answer says the larger count was meant to help enslaved people, or that agreeing made it fair, write a cue for day 63.
 
 ## s05-X62b
 
@@ -49,7 +49,9 @@ The President must still follow and protect the Constitution. The oath is a form
 
 ## s05-X64
 
-Congress makes the river law. Executive officials administer it. A court interprets and applies law to resolve the challenge.
+The legislative branch makes laws. Congress made the river law. The executive branch carries laws out. National officials put the river law to work. The judicial branch interprets laws in cases. The court decides the challenge.
+
+Note. Each mark needs the branch's name and its job. Copying the card alone earns no mark.
 
 ## s05-X65
 
@@ -57,7 +59,7 @@ The President chooses a nominee but needs Senate consent for this appointment. T
 
 ## s05-X66
 
-Federal regulates foreign trade. State licenses drivers. Local repairs pipes.
+Federal regulates foreign trade. State licenses drivers. Local repairs pipes. Accept national for federal.
 
 ## s05-X66b
 
@@ -95,23 +97,25 @@ From 1754 at left, offsets in years are war 0, independence 22, Articles agreed 
 
 ## s05-Q1
 
-1 General welfare. Government should serve everyone's well-being. 2 Representative democracy. Voters choose lawmakers to act for them. 3 Equality. No one gets a rank above others by title. 4 Limited government. Lawmakers may not punish a person without a trial. 5 Individual rights. A jury protects a person accused of a crime. 6 Rule of law. Even judges must follow the Constitution.
+1 General welfare. Government should serve everyone's well-being. 2 Representative democracy. Voters choose lawmakers to act for them. 3 Equality. No one gets a rank above others by title. 4 Limited government. Lawmakers may not punish a person without a trial. 5 Individual rights. A jury protects a person accused of a crime. 6 Rule of law. Even judges must follow the Constitution. Lines 4, 5 and 6 may trade principles when the explanation fits.
 
-Note. Credit each supported link separately. Lines 4, 5 and 6 may trade principles when the explanation fits.
+Note. Credit each supported link separately.
 
 ## s05-Q1b
 
 Officials must swear or affirm support for the Constitution. Enslavement or unequal rights for women contradict full equality. Accept another documented exclusion.
 
+Note. The first mark needs the promise explained in the child's own words, such as officials must follow the Constitution. The P line copied alone does not explain it.
+
 ## s05-Q2
 
-Legislative makes law, executive carries it out, judicial interprets law in cases. The veto is an executive check, not the whole executive job.
+Legislative makes law, executive carries it out, judicial interprets law in cases. The veto is an executive check, not the whole executive job. Accept Congress, the President and the courts in place of the branch names.
 
 ## s05-Q2b
 
-Presidential veto checks Congress. Congressional override checks the President. Accept judicial review with a conditional constitutional limit. A hearing alone proves no invalidity.
+The President's veto is an executive check on Congress. It stops the bill unless Congress acts again. The override is a legislative check on the President. It passes the bill despite the veto. Accept judicial review with a conditional constitutional limit. A hearing alone proves no invalidity.
 
-Note. Two checks earn the two marks. Judicial review may replace either one.
+Note. Two checks earn the two marks. Each needs the check and who it limits. Judicial review may replace either one. Lines copied from H with no limit named earn no mark.
 
 ## s05-Q3a
 
@@ -145,11 +149,11 @@ Some women voted under state rules, as Cheston did. Women could own property, ye
 
 ## s05-Q6a
 
-Two-thirds of each house proposed. Legislatures in three-fourths of states ratified. No presidential approval.
+Two-thirds of each house proposed. Legislatures in three-fourths of states ratified. No presidential approval. Three-fourths of the states is enough for the state threshold.
 
 ## s05-Q6b
 
-1 First, press freedom. 2 Second, keep and bear arms. 3 Third, peacetime owner consent. 4 Fourth, reasonable searches and specific warrants. 5 Fifth, no double jeopardy. 6 Sixth, counsel or speedy public criminal trial. 7 Seventh, qualifying civil jury. 8 Eighth, no excessive bail. 9 Ninth, unlisted rights retained. 10 Tenth, undelegated powers not barred to states reserved to states or people. Judge each match separately. A missing warrant alone does not prove illegality.
+1 Fourth, reasonable searches and specific warrants. 2 Ninth, unlisted rights retained. 3 First, press freedom. 4 Eighth, no excessive bail. 5 Second, keep and bear arms. 6 Tenth, undelegated powers not barred to states reserved to states or people. 7 Sixth, counsel or speedy public criminal trial. 8 Third, peacetime owner consent. 9 Fifth, no double jeopardy. 10 Seventh, qualifying civil jury. Judge each match separately. A missing warrant alone does not prove illegality.
 
 ## s05-Q7a
 
@@ -217,7 +221,9 @@ The Ninth says that listing some rights does not cancel other rights people keep
 
 ## s05-R75-4b
 
-Peaceable assembly excludes violent attacks.
+The First Amendment protects peaceable assembly. Peaceable means without violence. A crowd that attacks people is outside the protection.
+
+Note. Accept peaceful for peaceable. Saying only that attacks are not protected turns the headline around and earns no mark.
 
 ## s05-R75-4c
 
@@ -240,6 +246,8 @@ Note. Accept presidential electors too. Do not require them.
 ## s05-R75-7d
 
 The Three-Fifths count allocated representation without giving enslaved people votes.
+
+Note. Score the correction that enslaved people got no votes. A statement about House seats alone does not correct the label.
 
 ## s05-R75-7r
 

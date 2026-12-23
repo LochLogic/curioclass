@@ -14,16 +14,16 @@ Coverture generally gave husbands control of wives' property.
 
 Chart 74 Invented for practice
 
-1. Printer publishes criticism of Congress.  
-2. 1791 farmer keeps musket at home.  
-3. Peacetime housing of soldiers without homeowner consent.  
-4. Shop search warrant names no place.  
-5. Same government retries acquitted man for same crime.  
-6. Theft defendant requests counsel and speedy public trial.  
-7. Neighbors request federal jury, $50 common-law debt.  
-8. Huge bail for a minor offense.  
-9. Unlisted right declared lost.  
-10. Congress sets a town library's hours.  
+1. Shop search warrant names no place.  
+2. Unlisted right declared lost.  
+3. Printer publishes criticism of Congress.  
+4. Huge bail for a minor offense.  
+5. 1791 farmer keeps musket at home.  
+6. Congress sets a town library's hours.  
+7. Theft defendant requests counsel and speedy public trial.  
+8. Peacetime housing of soldiers without homeowner consent.  
+9. Same government retries acquitted man for same crime.  
+10. Neighbors request federal jury, $50 common-law debt.  
 
 Amendment summaries
 

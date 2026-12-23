@@ -69,7 +69,7 @@ Give courses/social-studies-grade-5/u05-4/packet-73.md with the student page. Us
 
 ## Day 74
 
-Give courses/social-studies-grade-5/u05-4/packet-74.md with the student page. Use W for Q5. Use Chart 74 and the amendment summaries for Q6b. Use A, B and IV for all Q7 prompts. Use Q7claim, Q7find, Q7cite and Q7c together as directions for a single paragraph. Give a ruler for Q8. Say “Work alone. The ten cases in Chart 74 are made up. The timeline and the road, ferry and market are made up too. Use your ruler for the timeline. The summaries are for reference throughout. Use the space with the matching case number. Turn over after case three. The last four directions go together in one paragraph.”
+Give courses/social-studies-grade-5/u05-4/packet-74.md with the student page. Use W for Q5. Use Chart 74 and the amendment summaries for Q6b. Use A, B and IV for all Q7 prompts. Use Q7claim, Q7find, Q7cite and Q7c together as directions for a single paragraph. Give a ruler for Q8. Say “Work alone. The ten cases in Chart 74 are made up. The timeline and the road, ferry and market are made up too. Use your ruler to draw the timeline in its box. The summaries are for reference throughout. Use the space with the matching case number. Turn over after case three. The last four directions go together in one paragraph.”
 
 ## Day 75
 

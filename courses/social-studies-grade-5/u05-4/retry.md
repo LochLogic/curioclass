@@ -49,6 +49,6 @@ Invented for practice. An official says the Constitution does not list this righ
 
 ## R75-4b
 
-Invented for practice. A headline says peaceable-assembly protection also protects violent attacks. Correct the headline using the provision's limit.
+Invented for practice. A headline says the right to assemble protects a crowd that attacks people. Explain why the headline is wrong. Include the First Amendment word that limits this right and its meaning.
 
 <div style="border:1px solid #000;height:1.2in"></div>
