@@ -316,7 +316,7 @@ science-grade-8,u02-1,,term,vibration: a back-and-forth motion past a rest posit
 science-grade-8,u02-1,,model,"sound model: source, gap and receiver, with marks for observed and idea to test","days 27 to 41; first drawn day 27, boundary and energy arrows day 28",planned,
 science-grade-8,u02-1,,routine,"question board in three columns: Source, Gap, Receiver",day 28; answered days 36 to 41,planned,
 science-grade-8,u02-1,,investigation,"quiet speaker near a wrapped bowl: rice before, during and after","day 27; teacher holds the speaker, six tables",planned,
-science-grade-8,u02-1,,material,"sound kit: wrapped bowl and rice, rubber band on a box, ruler, spoon on a string","days 27 to 31; goggles, no ears against anything",planned,
+science-grade-8,u02-1,27,material,"sound kit: wrapped bowl and rice, rubber band on a box, ruler, spoon on a string","days 27 to 31; goggles, no ears against anything; made after class on day 26; used days 27, 29, 30 and 31; kept until day 41",written,
 science-grade-8,u02-1,,skill,read a graph of displacement against time for one point,day 31; model numbers,planned,
 science-grade-8,u02-1,,case,"X27-X31 exits: boat horn and plastic sheet, soft and loud speaker note, wooden and steel bar, gong and wood block, steel bell record",days 27 to 31; invented for practice; exit only,planned,
 science-grade-8,u02-2,,term,waveform: the curve through the points of a sound record,day 32; new,planned,yes
@@ -354,3 +354,13 @@ science-grade-8,u02-4,,case,"product P1: a garden visitor's four inputs, a step 
 science-grade-8,u02-4,,case,"assessment: rubber inspection strip and detector (E1), inspection booth tone (E2)",invented for practice; held for day 45,planned,
 science-grade-8,u02-4,,routine,"repair cards by error letter, with a recheck","day 46; review of science-grade-8 u01-5, planned only",planned,
 science-grade-8,u02-4,,case,"X42-X44 exits: kettle path, cook and smoke, wave tank paddle",days 42 to 44; invented for practice; exit only,planned,
+science-grade-8,u02-1,27,model,"first sound model: source, gap and receiver, each part marked observed or idea to test",first drawn day 27; review of science-grade-8 u01-1 day 3 for the two marks,written,
+science-grade-8,u02-1,27,investigation,"quiet speaker beside a wrapped bowl: speaker and rice before, during and after","day 27; teacher holds the speaker, six tables; not measured",written,
+science-grade-8,u02-1,28,routine,"question board in three columns: Source, Gap, Receiver; a result answers a question only about what was changed",started day 28; stays up until day 44,written,
+science-grade-8,u02-1,28,model,"sound model with a boundary, energy arrows and a question mark",day 28; review of science-grade-8 u01-3 day 15 for energy places,written,
+science-grade-8,u02-1,29,routine,something light that touches a sounding thing shows a motion too small to see,day 29; tuning fork and table-tennis ball,written,
+science-grade-8,u02-1,29,investigation,"plan a comparison of two sound makers: one change, two things kept the same",day 29; review of science-grade-8 u01-2 day 8,written,
+science-grade-8,u02-1,30,investigation,"band, ruler and spoon, gently and a little harder: both ways past rest, and still when the sound stops",day 30; nobody counts the shakes,written,
+science-grade-8,u02-1,31,term,"vibration: a motion to one side of a rest position, back, to the other side and back again","named day 31; review of science-grade-1 u04-1 day 28, now with a rest position and a record",written,no
+science-grade-8,u02-1,31,skill,"read and plot displacement against time for one point, with plus and minus sides of rest",day 31; model numbers; review of science-grade-8 u01-3 day 13 for equal steps,written,
+science-grade-8,u02-1,31,case,"X27-X31 exits: boat horn and plastic sheet, soft and loud speaker note, wooden and steel bar, gong and wood block, ringing steel bell record",days 27 to 31; invented for practice; exit only,written,
