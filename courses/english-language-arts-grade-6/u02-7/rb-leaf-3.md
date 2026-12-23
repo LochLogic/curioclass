@@ -10,7 +10,7 @@ teacher_note: Reserve form B. Keep it sealed, and never set it beside form A. Th
 
 Name: ____________________________    Date: ______________
 
-Keep the small slip face down until your first guesses are written. The guesses are not scored.
+Keep the small slip face down until both guesses are written. Guesses have no score.
 
 **My first guess**
 
@@ -20,20 +20,16 @@ Keep the small slip face down until your first guesses are written. The guesses 
 
 Now turn over the slip, or open a dictionary.
 
-**6.** What does each word mean in the article?
-
 | verify | archive |
 |---|---|
-| <br><br>&nbsp; | <br><br>&nbsp; |
+| **6.** What does the word mean in the article?<br><br>&nbsp; | **6.** What does the word mean in the article?<br><br>&nbsp; |
+| **7.** Which clue or reference settled the meaning?<br><br>&nbsp; | **7.** Which clue or reference settled the meaning?<br><br>&nbsp; |
+| **8.** Write one new sentence about the article, using the word.<br><br><br>&nbsp; | **8.** Write one new sentence about the article, using the word.<br><br><br>&nbsp; |
 
-**7.** Which clue or reference settled each meaning?
+The clerk in Vale also keeps a **pluviograph** (PLOO-vee-uh-graf), which left a climbing line on paper as the rain came down.
 
-| verify | archive |
-|---|---|
-| <br><br>&nbsp; | <br><br>&nbsp; |
+**New word.** Use a word part you know to work out the word in bold.
 
-**8.** Write one new sentence about the article for each word.
-
-| verify | archive |
-|---|---|
-| <br><br><br><br>&nbsp; | <br><br><br><br>&nbsp; |
+| Word part I know | What the part means | What the word means here |
+|---|---|---|
+| <br>&nbsp; | <br>&nbsp; | <br>&nbsp; |

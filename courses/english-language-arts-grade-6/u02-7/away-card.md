@@ -13,10 +13,10 @@ You are taking the test the class took last time, with different texts. Work alo
 | Minutes on the watch | What to do |
 |---|---|
 | 0 to 3 | Read this card. Put your name on every leaf as you open it. |
-| 3 to 9 | Open envelope 1. Read the article and then the editorial. |
-| 9 to 18 | Open envelope 2 and answer. Put the leaf in the folder and close it. |
-| 18 to 23 | Open envelope 3 and answer. Put the leaf in the folder and close it. |
-| 23 to 29 | Open envelope 4. Write your guesses, then turn over the slip. Put both in the folder. |
+| 3 to 8 | Open envelope 1. Read the article and then the editorial. |
+| 8 to 17 | Open envelope 2 and answer. Put the leaf in the folder and close it. |
+| 17 to 22 | Open envelope 3 and answer. Put the leaf in the folder and close it. |
+| 22 to 29 | Open envelope 4. Write your guesses, then turn over the slip and answer. Put both in the folder. |
 | 29 to 40 | Open envelope 5 and use the editorial. Then put the leaf and both texts in the folder. |
 | 40 to 50 | Open envelope 6. Your teacher will read you a statement twice. Finish the leaf and hand over the folder. |
 
