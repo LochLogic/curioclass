@@ -9,7 +9,7 @@ credit: ours
 
 **Day 1 (s01-X1v2).** Read page 3 again and look at its picture. What stands between Lia and the landing? Answer in one sentence, using the words or the picture.
 
-**Day 2 (s01-X2).** Write the sentence you hear once. Check your spelling.
+**Day 2 (s01-X2).** Write the sentence you hear once. It is about one baker. Check your spelling.
 
 **Day 3 (s01-X3).** This card is invented for practice. Read: "Lia opened the pond book. The first page named a frog she had seen. She read its name twice, then showed the page to her sister." Ask: Explain to a younger child what Lia did with the frog page. Write three or four sentences.
 

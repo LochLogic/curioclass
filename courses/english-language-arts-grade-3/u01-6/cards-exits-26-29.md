@@ -15,6 +15,6 @@ credit: ours
 
 **Day 28 (s01-X28v2).** Read: "... my boyish heart was still set upon going to the day-school ..." (set upon: determined about). Ask: Write one question about what Washington wanted that this sentence answers.
 
-**Day 29 (s01-X29).** This strip is invented for practice. Read: "Mina read 'Where is the key?' in a flat voice. Her partner said it did not sound like a question. Mina wrote this goal: I will read faster." Ask: Explain why this goal does not help Mina.
+**Day 29 (s01-X29).** This strip is invented for practice. Read: "Mina read 'Where is the key?' in a flat voice. Her partner said it did not sound like a question. Mina wrote this goal: I will read faster." Ask: Explain why this goal does not help Mina. Name a move that would help.
 
-**Day 29 (s01-X29b).** Read aloud after students turn the ticket over. Everyone writes on the back. Mina has twenty pages to read by Friday and feels she cannot. Which strategy on the menu fits what Mina needs?
+**Day 29 (s01-X29b).** Read aloud after students turn the ticket over. Everyone writes on the back. Mina has twenty pages to read by Friday and feels she cannot. Which strategy on the menu fits what Mina needs? Say how it helps her.

@@ -11,7 +11,7 @@ credit: ours
 
 **Day 36 (s01-X36).** Use your contract and its written feedback. Ask: What will you change in your bookmark plan because of one feedback note?
 
-**Day 37 (s01-X37).** Reader request, invented for practice: "Explain getting ready so I can try it tomorrow." Ask: Revise one explanation in your contract so this reader could try it.
+**Day 37 (s01-X37).** Reader request, invented for practice: "Explain getting ready so I can try it tomorrow." Ask: Revise one explanation in your contract so this reader could try it. Give the step. Say why it helps.
 
 **Day 38.** Use the first two tale items on the assessment sheet.
 

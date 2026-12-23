@@ -15,7 +15,7 @@ credit: ours
 
 **Day 22 (s01-X22).** This model is invented for practice. Read: "Visitors read the park sign. Ducks are protected. The sign names the rules. Protected birds are left alone." Notes: partner, "put the sign facts together"; teacher, "say what protected means". Ask: Rewrite the four sentences using both notes.
 
-**Day 23 (s01-X23).** Invented for practice. It is for a younger reader. Read: "Rinse the pots. Also, dry the brushes. Shelf." Ask: Rewrite this so a younger reader can use it.
+**Day 23 (s01-X23).** Invented for practice. It is for a younger reader. Read: "Rinse the pots. Also, dry the brushes. Shelf." Ask: Rewrite this so a younger reader can use it. Say what rinse means.
 
 **Day 23 (s01-X23b).** Read aloud after students turn the ticket over. Everyone writes on the back. Invented for practice. Read: "The helpers rinse the pots. Also, they dry the brushes. Then they put both on the shelf." Ask: Write one closing sentence for the paragraph.
 
@@ -23,10 +23,10 @@ credit: ours
 
 **Day 25 (s01-X25).** Invented for practice. Read: "The art club made two clay bowls and six clay cups today." Two labeled bars show 2 and 6, and a drawing shows both kinds. Ask: How many more cups than bowls did the club make?
 
-Bowls  ??
+Bowls  ■ ■
 
-Cups   ??????
+Cups   ■ ■ ■ ■ ■ ■
 
 One square stands for one piece.
 
-**Day 25 (s01-X25b).** Read aloud after students turn the ticket over. Everyone writes on the back. Invented for practice. Read: "Fin is a goldfish. Fin eats flakes. Fin swims in a bowl. My bike is red." The note says: Your last sentence is about another topic. Ask: Which closing sentence fixes the note? A: "My bike is fast." B: "Fin has food and a bowl to live in." C: "Fin is a fish."
+**Day 25 (s01-X25b).** Read aloud after students turn the ticket over. Everyone writes on the back. Invented for practice. Read: "Fin is a goldfish. Fin eats flakes. Fin swims in a bowl. My bike is red." The note says: Your last sentence is about another topic. Ask: Which closing sentence fixes the note? A: "My bike is fast." B: "Fin has food and a bowl to live in." C: "Fin is a fish." Give the letter. Say why.
