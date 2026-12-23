@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-Day 129 compares two real communities, the Navajo Nation and Ellicott City, and each student writes a question about both. Day 130 builds a water model for each place. Day 131 puts the questions on a board and tells an event from a trend. Day 132 reads 120 years of temperature and precipitation from Arizona and Maryland. Day 133 uses statewide and local records to make the model better. Keep every page in the unit folder, because days 130 to 133 use the earlier ones. The question board stays up until day 158, and the model poster is used again on days 136, 140, 145 and 146.
+Day 129 compares two real communities, the Navajo Nation and Ellicott City, and each student writes a question about both. Day 130 builds a water model for each place. Day 131 puts the questions on a chart, the question board, and tells an event from a trend. The teacher also writes four of the questions large on the classroom board, and students copy from those. Day 132 reads 120 years of temperature and precipitation from Arizona and Maryland. Day 133 uses statewide and local records to make the model better. Keep every page in the unit folder, because days 130 to 133 use the earlier ones. The question board stays up until day 158, and the model poster is used again on days 136, 140, 145 and 146.
 
 ## What the evidence shows
 
@@ -29,4 +29,4 @@ These five days are paper days. They use printed pages, chart paper, sticky note
 
 ## A room with nothing
 
-Read the two accounts aloud from one copy. Draw the model on the board, and take a photo of it at the end of day 130. For day 132, copy the four 30-year averages for each graph onto the board, with the lowest and the highest year.
+Read the two accounts aloud from one copy. Draw the model on the board, and take a photo of it at the end of day 130. For day 132, copy the four 30-year averages for each graph onto the board, with the lowest and highest yearly values. The Arizona temperatures were 58.9, 59.4, 59.4 and 61.1 °F. The Maryland temperatures were 53.2, 54.1, 53.7 and 55.4 °F.
