@@ -40,10 +40,10 @@ Course `computer-science-kindergarten` (catalog id `cs-k12`), kindergarten, draf
 - **Evidence.** Kindergarten answers by pointing, sorting, ordering or saying aloud; the teacher notes by exception on
   a class checklist. Each end-of-unit assessment and check is a whole-class paper task of about 15 minutes with
   unseen items, collected from every child, plus one spoken answer per child heard in five groups of six while the
-  others finish. For 30 children that is about 4 minutes a group, so at every session length the groups not reached
-  are heard in the first 10 minutes of the respond day (6, 13, 22, 28, 32), still one sitting's evidence, collected
-  once. Spoken answers are kept short: day 12's three-part EK-ALG-IM-03 answer is prompted by three picture cards
-  (choose, parts, order), one word each. Each item asks every part of its id: day 12 has each child follow a new
+  others finish. For 30 children that is about 4 minutes a group, so the groups not reached are heard at the start of the respond day (6, 13, 22, 28, 32), before any feedback, still one
+  sitting's evidence, collected once. In a 20-minute period day 12's last three groups are heard in one extra session before day 13. Spoken answers are kept short: day 12's three-part EK-ALG-IM-03 answer is prompted by three picture cards
+  (choose, parts, order), one word each for the first two and a taped order on paper for the third (so day 12
+  takes 5 minutes a group and hears three groups, day 13 two). Each item asks every part of its id: day 12 has each child follow a new
   picture algorithm (carry out, EK-ALG-PS-01); days 21 and 27 have a dot drawn where the robot is after each card
   (describe how, EK-PRO-RD-06); day 5 matches tool, job and person (for different users, EK-SYS-HW-11); day 31 asks
   home, school and work (EK-SOC-CE-16); day 27's placing of answer cards carries the collect part of EK-DAT-DI-09.
@@ -164,7 +164,7 @@ only to grade 1.
 
 | Check | Day | Week | Respond | What it checks |
 |---|---|---|---|---|
-| Mid-year, standing for unit 2's end-of-unit assessment | 12 | 12 | 13 (week 13) | Unit 2 in full with unseen items: EK-ALG-PS-01 (a new picture algorithm followed, then a new routine ordered and named) and EK-ALG-ML-02 on paper; EK-ALG-IM-03 (three picture prompts) and EK-SOC-HU-15 as two spoken look-fors. Unit 1 sampled: EK-SYS-SE-12 (a new card), EK-SYS-IM-13 (a rule scene judged) |
+| Mid-year, standing for unit 2's end-of-unit assessment | 12 | 12 | 13 (week 13) | Unit 2 in full with unseen items: EK-ALG-PS-01 (a new picture algorithm followed, then a new routine ordered and named) and EK-ALG-ML-02 on paper; EK-ALG-IM-03 (three picture prompts, the order on paper) and EK-SOC-HU-15 as two spoken look-fors. Unit 1 sampled: EK-SYS-SE-12 (a new card), EK-SYS-IM-13 (a rule scene judged) |
 | Year-end, standing for unit 4's end-of-unit assessment | 27 | 27 | 28 (week 28) | Unit 4 in full with unseen items: EK-DAT-DC-08 and EK-DAT-IM-10 on paper, EK-DAT-DI-09 spoken (each child poses a question) with its collect part in the paper placing. Units 1 to 3 sampled on paper: EK-PRO-RD-06 (the dot strip), EK-PRO-TR-07, EK-PRO-PD-04 (glue three arrow cards to reach the star), EK-PRO-VD-05 (circle what a sign tells us to do), EK-SYS-SE-12 |
 
 Each check is the end of the unit right before it, not a check after that unit's own assessment, so its items for that
@@ -183,8 +183,8 @@ EK-SOC-HI-14 are taught in unit 5, after the year-end check, and are scored on d
 their 4 put-away minutes, leaving about 14 to 19 teaching minutes. Teaching days keep their first task and shorten
 the second (day 1's device pointing becomes the teacher at one screen; day 15's partner moves run with half the class
 on the grid while the other half lays the cards; day 23's comparing runs on the floor graph only). Check days keep the
-15-minute paper task; spoken answers from groups not reached are heard in the first 10 minutes of the respond day,
-as at every length, so the evidence is collected once.
+15-minute paper task; spoken answers from groups not reached are heard at the start of the respond day, or for day 12 in one extra
+  session before day 13, so the evidence is collected once.
 
 **A year about 10 days short, by named fold-in days.** Ten school days are two weeks, so two sessions fold. Neither is
 assessed, and every id they carry is taught on another day.

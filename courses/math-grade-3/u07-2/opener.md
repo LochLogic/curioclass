@@ -9,7 +9,7 @@ credit: ours
 
 Before class prepare key-stations.md and trial each turn. A checked kitchen scale and marked bottle can replace classroom measures. Use separate dry and wet tables. Stay with the equipment. Use unbreakable containers on trays away from electricity. Close dry work before pouring. Stop for spills, mop and dry hands. No drinking or weighing people.
 
-Rotate groups of eight, eight, seven and seven through four ten-minute rounds. Allow three one-minute changes. At desks use the group’s round card, a cue and the dated record. On 122 with one shared scale save pouch predictions before any turns. On 123 allow 40 seconds for both masses and 25 seconds per pour, plus 80 seconds for changes and cleanup. On 124 allow one minute per pour and two for setup and cleanup. Keep unseen trials pending.
+Rotate groups of eight, eight, seven and seven through four ten-minute rounds. Allow three one-minute changes. At desks use the group’s round card, a cue and the dated record. On 122 with one shared scale save pouch predictions before any turns. With separate scales save them in the last 2½ minutes of round four. On 123 allow 40 seconds for both masses and 50 seconds per pair pour, plus 80 seconds for changes and cleanup. On 124 allow one minute per pour and two for setup and cleanup. Keep unseen trials pending.
 
 Write mass cues for 124 and volume cues for 128. Save each original. Use tank and overlay together only at the exit. Cover the scale before distribution.
 

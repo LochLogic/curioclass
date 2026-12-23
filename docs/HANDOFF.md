@@ -25,11 +25,11 @@ Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Le
 The final reader is never the writer.
 
 **Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
-unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 and 17
-(cold read, final reads left), and ELA 6 unit 2 whole (PR #1903). The Dashboard now shows every written section, and a
-grade close is green only when its sample read passed: twelve show red and need a re-read (L272). Their open faults are mended except two in math 2 unit 1 (held), so a fresh sample read is the next step. First jobs now: the
-trusted final reads of ELA 6 unit 2 (L258) and visual arts 16 and 17 (L263), then visual arts 18 and 19 (L263), then the
-twelve grade closes. Where the night notes below differ, this paragraph and later.csv win.
+unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 to 18
+(signed), and ELA 6 unit 2 whole (PR #1903). The Dashboard now shows every written section, and a
+grade close is green only when its sample read passed: nine show red and need a re-read (L272; computer science K and 1 and math 3 closed 2026-12-23). Their known faults are mended except two in math 2 unit 1 (held). Next is a fresh sample read of each, with time for repairs: the computer science K, computer science 1 and math 3 samples found seven, nine and five new serious faults. Four threads run now (English, science, social
+studies, arts), each on its own lead/r2-* branch: they finish ELA 6 unit 2, science 8 unit 2, World Geography I and the arts
+plans (L263), and close social studies 4 and 5. The lead does the other grade closes. Where the night notes below differ, this paragraph and later.csv win.
 
 **Restart here (written 2026-12-23, 02:13 MST).** The night run stopped on purpose near the end of the weekly pool. The
 pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:
@@ -49,7 +49,7 @@ questions left (library kindergarten and grade 1). Landed and signed: World Geog
 theater 1 to 15, visual arts 1 to 15.
 **What is open:** data/plans/later.csv, L244 to L269. First jobs: ELA 6 unit 2 (L258) and science 8 unit 1 (L257), both
 part-written and landing only when whole; math 4's lighter marking needs a new reader (L244); two social studies 5 exit
-pages do not print (L260); arts plans left are theater 16 to 20 and visual arts 16 to 19 (L263). Math grade 2 unit 1 waits
+pages do not print (L260); arts plans left are theater 16 to 20 and visual arts 19 (L263). Math grade 2 unit 1 waits
 for the teacher reader (L213).
 
 **ELA 6 unit 2 lives on `lead/ela6-unit2`:** its pages are already back there, so do not run the revert of `7b119058b` again.

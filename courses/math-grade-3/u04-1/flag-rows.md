@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Issue only with the matching ticket.
 ---
-# Flag Rows
+# Flag Picture
 
 Invented for practice.
 

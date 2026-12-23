@@ -22,7 +22,7 @@ Use one row per child on the step record. Mark each part shown, shown with help 
 | Mats | Both triangles together, both rectangles together. Either side works. Match a badge to each actual group. Big works only when all are big. Accept no match when none fits. | D for size groups. M for a label fitting just one member. |
 | Extra card | With triangles. For mixed groups accept showing both triangle matches or indicating there is no one place by shape. | E for choosing rectangles after a shape sort. |
 | Contact and turns | Private. Top circle for waiting with hands clear. | K for public. L for judging waiting wrong. |
-| Bin | Return a book. Any one pictured action. Open, put the book in, close. Open first. Record all four separately. | G for another job. F for repeating the whole job as a part. H for a blocked order. |
+| Bin | On paper, the taped strip shows open, put the book in, close, with the open card marked. In the private turn, return a book, then any one pictured action. Record all four separately. | G for another job. F for repeating the whole job as a part. H for a blocked order. |
 | Game | A person or people. A design or building action such as making rules, drawing the turtle or giving instructions. Judge each independently. | I for the computer alone. J for playing as the work of making it. |
 
 ## Day 13 practice
