@@ -25,7 +25,7 @@ One bar for a whole day, midnight at the left end to midnight at the right end, 
 | Jan. 5, 2026 | Denver | winter | 07:21 | 16:50 | 7.3 to 16.8 | 9.5 | class archive, days 62 and 63 |
 | Feb. 2, 2026 | Denver | winter | 07:07 | 17:21 | 7.1 to 17.4 | 10.2 | class archive, day 62 |
 | Mar. 2, 2026 | Denver | spring | 06:31 | 17:53 | 6.5 to 17.9 | 11.4 | class archive, days 62 and 63 |
-| Sept. 18, 2025 | Denver | fall | 05:44 | 18:03 | 5.7 to 18.1 | 12.4 | exit, day 9 |
+| Sept. 18, 2025 | Denver | fall | 05:44 | 18:03 | 5.7 to 18.1 | 12.3 | exit, day 9 |
 | Sept. 4, 2025 | Denver | fall | 05:31 | 18:26 | 5.5 to 18.4 | 12.9 | exit, day 9, if the lesson date is within three days of Sept. 18 |
 | Sept. 30, 2025 | Denver | fall | 05:56 | 17:43 | 5.9 to 17.7 | 11.8 | exit, day 9, the other stand-in date |
 | Oct. 12, 2025 | Denver | fall | 06:08 | 17:25 | 6.1 to 17.4 | 11.3 | exit, day 62 |
@@ -34,7 +34,7 @@ One bar for a whole day, midnight at the left end to midnight at the right end, 
 | Oct. 25, 2025 | Denver | fall | 06:21 | 17:06 | 6.3 to 17.1 | 10.8 | exit, day 63 |
 | Jan. 25, 2026 | Denver | winter | 07:14 | 17:12 | 7.2 to 17.2 | 10.0 | exit, day 63 |
 | Apr. 25, 2026 | Denver | spring | 05:08 | 18:48 | 5.1 to 18.8 | 13.7 | exit, day 63 |
-| Sept. 25, 2025 | Denver | fall | 05:51 | 17:51 | 5.8 to 17.9 | 12.1 | exit, day 65 |
+| Sept. 25, 2025 | Denver | fall | 05:51 | 17:51 | 5.8 to 17.9 | 12.0 | exit, day 65 |
 | Dec. 25, 2025 | Denver | winter | 07:19 | 16:41 | 7.3 to 16.7 | 9.4 | exit, day 65 |
 | May 25, 2026 | Denver | spring | 04:38 | 19:17 | 4.6 to 19.3 | 14.7 | exit, day 65 |
 | Oct. 20, 2025 | Denver | fall | 06:16 | 17:13 | 6.3 to 17.2 | 10.9 | day 65 fresh set |

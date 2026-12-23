@@ -14,7 +14,6 @@ Each exit has picture cards and a spoken question; every child answers, heard in
 ## Day 15 cards: June 20, 2024
 
 **Page.** A flat plain under a tall cloud with a storm symbol, a clock hand set for the afternoon and a second set for the evening, and a curved arrow between them. Date line: 20 June 2024.
-**Clock cards.** A clock for the morning (15a) and a clock for the afternoon and evening (15b), two clocks side by side.
 
 **Spoken:** "This is a real forecast page for one day in June. Say one thing you want to find out from this page, starting with: I want to find out."
 
@@ -31,4 +30,4 @@ Each exit has picture cards and a spoken question; every child answers, heard in
 
 **Page 17b.** A plain page with a small cloud and a storm symbol, a clock hand for late in the day, and a second small cloud with a question mark. Date line: 23 June 2024.
 **Cards 17c and 17d.** 17c: a clock for the late morning and children carrying blocks into a classroom. 17d: a clock for the afternoon and a child with a hand at an ear.
-**Spoken:** "Here is a real page for one day in June. It says a few storms could come late in the day, but not many. Say when we should plan indoor play." Show 17c and 17d only if a child cannot say it.
+**Spoken:** "Here is a real page for one day in June. It says a few storms could come late in the day, but not many. Say when in the day we should get ready to play inside." Show 17c and 17d only if a child cannot say it.

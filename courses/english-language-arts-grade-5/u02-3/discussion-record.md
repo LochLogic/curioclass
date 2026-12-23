@@ -5,7 +5,7 @@ unit: 2.3
 version: draft, not yet taught
 credit: ours
 ---
-# Private discussion record
+# Discussion record
 
 My pupil code __________   My role ____________________
 

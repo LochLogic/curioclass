@@ -37,7 +37,7 @@ Answer: He begins accepting an unfinished notebook with room for later choices; 
 
 Look for: He begins accepting an unfinished notebook with room for later choices; the shelf and room for a later title support this. | Accept other supported responses. | Shape: detail-to-thought explanation
 
-Samples: He begins accepting an unfinished notebook with room for later choices; the shelf and room for a later title support this. | He hates every book.
+Samples: He thinks the book can stay unfinished for now, because he left room on the cover for a title later. | He hates every book.
 
 Wrong: He hates every book. (A).
 
@@ -51,7 +51,7 @@ Answer: Jealousy or uncertainty fits imagining a better poem and the shelf becom
 
 Look for: Jealousy or uncertainty fits imagining a better poem and the shelf becoming narrow. | Accept other supported responses. | Shape: one supported feeling inference
 
-Samples: Jealousy or uncertainty fits imagining a better poem and the shelf becoming narrow. | He is bored because all notebooks are boring.
+Samples: He feels jealous, because he imagines someone writing something better than his gate poem. | He is bored because all notebooks are boring.
 
 Wrong: He is bored because all notebooks are boring. (A).
 
@@ -93,6 +93,6 @@ Answer: A located break can separate the door and wedge efforts or emphasize a p
 
 Look for: A located break can separate the door and wedge efforts or emphasize a phrase. Other supported readings work; no compulsory pause. | Accept other supported responses. | Shape: one rhythmic effect, separately recorded after the exit
 
-Samples: A located break can separate the door and wedge efforts or emphasize a phrase. Other supported readings work; no compulsory pause. | Every line requires an identical long pause.
+Samples: The break after “The door tries” makes me wait to hear what it tries. | Every line requires an identical long pause.
 
 Wrong: Every line requires an identical long pause. (E).

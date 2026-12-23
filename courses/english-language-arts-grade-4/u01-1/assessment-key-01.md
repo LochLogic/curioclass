@@ -129,7 +129,7 @@ Wrong: He asks to go home. (O).
 
 Text: g4-u1-01; The Tray lines 1 to 8; March 1: A Whole Afternoon (N13), lines 1 to 10
 
-Prompt: What does that request in A Whole Afternoon suggest about Ben's confidence? Use both entries.
+Prompt: What does that request in A Whole Afternoon suggest about Ben's confidence? Use The Tray and A Whole Afternoon.
 
 Answer: N9 hiding versus N13 volunteering suggests more confidence/willingness to share. Other grounded changes work.
 

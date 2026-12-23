@@ -19,7 +19,7 @@ Day 37 starts with the last house card. Compare Lee's dated print with the washb
 
 Day 38 starts with the date and limits of a source. Remove completed charts. Check each child's water and food rows and return to the garden if continuity is missing. Children finish clothing and travel alone. Use the next six minutes for private feedback and revision of the day 36 logs. Partners then rehearse a supported choice without sharing logs.
 
-Day 39 keeps 22 minutes. All children secure individual responses before any discussion. Read the two texts, then use four minutes for order, two for time and two for the source choices and marks. Hear fifteen in ten minutes while everyone draws, then close the wall without revealing answers. Save the other fifteen choices privately.
+Day 39 keeps 22 minutes. All children secure individual responses before any discussion. Read the two texts, then use four minutes for order, two for time and two for the source choices and marks. After each old photograph's record is read, say its label, the food photograph or the going to school photograph. Hear fifteen in ten minutes while everyone draws, then close the wall without revealing answers. Save the other fifteen choices privately.
 
 Day 40 uses 27 minutes. Check each move card against a private task symbol and redirect as needed. Visit up to four groups, largest first. Use fresh repair examples, keeping the original claims private. After two minutes of directions, during independent work hear the other fifteen on their original choices. Use the same questions, 40 seconds including notes per child. Record any intervening help. Collect the independent retries with the final block and month placements.
 
@@ -37,7 +37,7 @@ A photograph is a picture taken at the time; our comparison drawings were made l
 
 ## Supplies
 
-Large prints with the records read aloud, a ridged cardboard stand-in with no sharp edges, blank charts, paper, crayons, tokens, the class calendar and the label cards. A child who cannot see gets a neutral spoken description of each picture and tactile outlines. Demonstrate dry; no child works any appliance.
+Large prints with the records read aloud, a ridged cardboard stand-in with no sharp edges, blank charts, paper, crayons, tokens, the class calendar and the label cards. Before copying the day 39 pairs page, get two present-day photographs: a refrigerator shelf, and a school sidewalk with a crossing. A child who cannot see gets a neutral spoken description of each picture and tactile outlines. Demonstrate dry; no child works any appliance.
 
 ## A room with nothing
 

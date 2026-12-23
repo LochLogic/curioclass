@@ -178,7 +178,7 @@ science-grade-7,u01-4,23,routine,"four repair groups by error route, then a fres
 science-grade-7,u04-1,,term,producer: makes food using environmental matter and light energy,review of science-grade-5 u02-3 day 28,planned,no
 science-grade-7,u04-1,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u06-2 day 105; bean seed set-up day 72,planned,
 science-grade-7,u04-1,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; day 70 repair,planned,no
-science-grade-7,u04-1,,term,respiration (unit 3),"review of science-grade-7 s03 respiration, planned only; day 69 retrieve",planned,no
+science-grade-7,u04-1,,term,respiration (unit 3),review of science-grade-7 s03 respiration; day 69 retrieve,planned,no
 science-grade-7,u04-1,,term,"glucose: plant sugar made of carbon, hydrogen and oxygen atoms",day 74,planned,yes
 science-grade-7,u04-1,,term,input and output (matter or energy),day 70,planned,yes
 science-grade-7,u04-1,,case,"breakfast ingredient labels traced to plants (oats, maple syrup)","day 69 anchor, unbranded labels",planned,
@@ -196,7 +196,7 @@ science-grade-7,u04-3,,term,mitochondria,day 85,planned,yes
 science-grade-7,u04-3,,term,stored food,days 83 to 85,planned,yes
 science-grade-7,u04-3,,case,bamboo shoot growth record,"day 81, invented for practice",planned,
 science-grade-7,u04-3,,case,maple sap from leafless trees,"day 83, source to check",planned,
-science-grade-7,u04-3,,case,spinach leaf light and dark gas records,"day 84, invented for practice",planned,
+science-grade-7,u04-3,,case,spinach leaf light and dark gas records,not used: day 84 teaches from the real light and dark records instead,planned,
 science-grade-7,u04-4,,term,synthetic material,day 88,planned,yes
 science-grade-7,u04-4,,term,"processing (change of form, same substance)",day 88,planned,yes
 science-grade-7,u04-4,,term,credible source; bias,days 89 to 90,planned,yes
@@ -220,16 +220,16 @@ science-grade-7,u03-2,,investigation,"membrane comparison: starch and glucose in
 science-grade-7,u03-2,,term,membrane,day 47,planned,yes
 science-grade-7,u03-2,,term,"digestion: breakup of large food molecules into small ones, adding water, no atoms lost",days 49 to 52,planned,yes
 science-grade-7,u03-2,,term,conservation of atoms,review of science-grade-7 u01-4; planned only,planned,no
-science-grade-7,u03-3,,term,villus,day 55,planned,yes
-science-grade-7,u03-3,,case,"intestine lining schematics at stated scale (folds, villi, lining cells)",days 55 and 56,planned,
-science-grade-7,u03-4,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32,planned,no
-science-grade-7,u03-4,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-5 u02-3 day 28,planned,no
-science-grade-7,u03-4,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",day 62,planned,yes
-science-grade-7,u03-4,,term,mitochondria,day 62; role only,planned,yes
-science-grade-7,u03-4,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",day 60,planned,
-science-grade-7,u03-4,,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned",planned,
-science-grade-7,u03-5,,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)",day 63; carried to unit 4,planned,
-science-grade-7,u03-5,,case,young fox simplified model records (item 4),day 64 assessment only,planned,
+science-grade-7,u03-3,55,term,villus,day 55; day 55; more than one are villi,written,yes
+science-grade-7,u03-3,55,case,"intestine lining schematics at stated scale (folds, villi, lining cells)","days 55 and 56; three drawings, each closer, marked not to scale; folds and villi used again on day 56",written,
+science-grade-7,u03-4,58,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; review of science-grade-5 u02-4 day 32; taught again in one spoken line,written,no
+science-grade-7,u03-4,58,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-5 u02-3 day 28; review of science-grade-5 u02-3 day 28; the route is repaired in Launch,written,no
+science-grade-7,u03-4,62,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",day 62; no steps inside respiration,written,yes
+science-grade-7,u03-4,62,term,mitochondria,day 62; role only; role only: where respiration that uses oxygen happens,written,yes
+science-grade-7,u03-4,60,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",day 60; energy has no column; a dashed arrow shows it,written,
+science-grade-7,u03-4,59,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned; supplied, nothing burned; the candle tank record opens the day",written,
+science-grade-7,u03-5,63,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)","day 63; carried to unit 4; day 63; class chart, kept for unit 4",written,
+science-grade-7,u03-5,64,case,young fox simplified model records (item 4),"day 64 assessment only; invented for practice, day 64 assessment; oxygen drop at the lungs, cause not given",written,
 science-grade-7,u02-1,25,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27; review of science-grade-6 u02-3 day 31",written,yes
 science-grade-7,u02-1,25,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-6 u02-1, planned only; day 25; review of science-grade-6 u02-1 day 20",written,yes
 science-grade-7,u02-1,26,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-6 u02-6 day 46; set day 26, refined day 33; review of science-grade-6 u02-6 day 46",written,yes
@@ -254,104 +254,48 @@ science-grade-7,u02-3,36,routine,"gallery critique: sticky-note marks of feature
 science-grade-7,u02-3,38,term,"trade-off: what a design change gains and what it costs in amount, time or temperature","taught day 38; Use mass, time and temperature together.",written,yes
 science-grade-7,u02-3,34,term,"prototype: a first working version of a design, built to test",day 34; review of science-grade-7 u02-1 day 26,written,yes
 science-grade-7,u02-3,38,case,"exit cases, invented for practice: lunch-box warmer, felt-lined warming box, groups X and Y with and without a lid, sleeve around the target cup, 1.5 and 2.5 gram models",E34 to E38; Individual cases dated separately. Set complete day 38.,written,
-science-grade-7,u02-4,40,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial",day 40; Return the full series and questions.,written,
+science-grade-7,u02-4,40,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial","day 40; The partner's change is added to the team's own day 39 device, so both paired teams run the same combined device. Questions go back on the sheet.",written,
 science-grade-7,u02-4,41,case,"wax-model cooling compartment, ammonium chloride dissolution, invented for practice",day 41 items 1 and 2 only; never in teaching; Assessment transfer only. Unit 3 readiness is separate.,written,
 science-grade-7,u02-4,40,case,"exit cases, invented for practice: device on a cloth pad, instructions missing the water amount","E39, E40; Set complete day 40. Missing compartment volume is the day 40 exit.",written,
-science-grade-7,u06-4,,term,fossil fuel: carbon from living things buried and pressed over millions of years (day 143),,planned,yes
-science-grade-7,u06-4,,term,deposit (day 143),,planned,yes
-science-grade-7,u06-4,,term,"per-person use: resource used by each person, beside population (day 144)",,planned,yes
-science-grade-7,u06-4,,term,carbon stock and carbon flow: stored amount against yearly rate (day 146),,planned,yes
-science-grade-7,u06-4,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-6 u04-5 day 114; planned only; day 143 retrieve,planned,no
-science-grade-7,u06-4,,model,plate-model,review of science-grade-6 s04; planned only; days 143 and 145,planned,
-science-grade-7,u06-4,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u03-4 and u04-1; planned only; day 146,planned,no
-science-grade-7,u06-4,,model,lifetime strip: formation time against extraction time (day 143),,planned,
-science-grade-7,u06-4,,model,carbon model with input-output cards and arrow widths (day 146),,planned,
-science-grade-7,u06-4,,model,bathtub card: stock rises while input exceeds removal (day 146),,planned,
-science-grade-7,u06-4,,case,invented oil-field and gas-field maps (day 143),invented for practice,planned,
-science-grade-7,u06-4,,case,"invented resource map: river-gravel gold, salt bed, sandy aquifer, hillside soil (day 145)",invented for practice,planned,
-science-grade-7,u06-4,,case,"exit cases: coal Region Q, Town V water use, copper by volcanoes, cleared forest, dry inland basin (days 143 to 147)",exit only; never reuse in practice,planned,
-science-grade-7,u06-5,,term,baseline; criterion; tradeoff (days 152 to 153),criterion is review of science-grade-6 u05-3 day 124; planned only,planned,yes
-science-grade-7,u06-5,,term,criteria and constraints,review of science-grade-6 u05-3 day 124 and science-grade-7 unit 5 design checklist; planned only; day 152,planned,no
-science-grade-7,u06-5,,case,invented household profiles: heating and food waste (day 150),supplied only; no student home data,planned,
-science-grade-7,u06-5,,case,invented catchment records: power supply and tree planting (day 151),invented for practice,planned,
-science-grade-7,u06-5,,routine,"decision table: criterion, measured outcome, tradeoff (day 153)",,planned,
-science-grade-7,u06-5,,case,"exit cases: Plan P input cut, Household R, paved lots, rain garden, levee and wetland (days 149 to 153)",exit only,planned,
-science-grade-7,u06-6,,term,pilot; aquifer; recharge (days 154 to 155),groundwater is review of science-grade-6 u04-5 day 113; planned only,planned,yes
-science-grade-7,u06-6,,investigation,school-runoff monitoring and reduction method with bucket pilot or invented pilot record (days 154 to 156),,planned,
-science-grade-7,u06-6,,case,"exit cases: gravel strips Plan W, street trees result (days 154 and 156)",exit only,planned,
-science-grade-7,u05-4,,term,predation: one organism eats another; prey counts fall as predator counts rise,first taught day 115,planned,yes
-science-grade-7,u05-4,,term,competition: two populations use the same scarce resource; no fighting needed,first taught day 115,planned,yes
-science-grade-7,u05-4,,term,mutual benefit: both partners gain from an interaction,first taught day 117; unit plan row s05 mutualism,planned,yes
-science-grade-7,u05-4,,term,predator (an animal that hunts other animals for food),review of science-grade-3 u04-1 day 59,planned,no
+science-grade-7,u05-4,115,term,"predation: one organism eats another; predator counts rise after prey counts rise, then prey counts fall",first taught day 115,written,yes
+science-grade-7,u05-4,115,term,competition: two populations use the same scarce resource; no fighting needed,first taught day 115,written,yes
+science-grade-7,u05-4,117,term,mutual benefit: both partners gain from an interaction,first taught day 117; unit plan row s05 mutualism,written,yes
+science-grade-7,u05-4,115,term,predator (an animal that hunts other animals for food),review of science-grade-3 u04-1 day 59,written,no
 science-grade-7,u05-4,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; unit 4 forest web planned only,planned,no
-science-grade-7,u05-4,,case,"X115-X119 exits: meadow beetles, mountain lake trout, thrush and vine, wetland herons, meadow path and violets",invented for practice; exit only,planned,
-science-grade-7,u05-4,,routine,small-change audit: trace a chain and mark each link evidence or no evidence yet,day 119; used again day 121,planned,
-science-grade-7,u05-5,,term,"ecosystem service: pollination, soil and water benefits people get from ecosystems",first taught day 121,planned,yes
-science-grade-7,u05-5,,term,criterion and constraint,review of science-grade-7 u05 day 107 criteria; planned only,planned,no
-science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, squash bee, hedge nests, oak woodlot, bamboo row, hill grazing",invented for practice; exit only,planned,
-science-grade-7,u05-5,,routine,consequence or value sort: mark each evaluation line as a scientific consequence or a value choice,day 123,planned,
-science-grade-7,u05-6,,case,X126 rain garden poster and X128 beetle claim,invented for practice; exit only,planned,
-science-grade-7,u05-6,,routine,private spoken argument at a side table during written minutes,"day 126, 30 seconds each",planned,
-science-grade-7,u06-1,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event","taught days 131, 132",planned,yes
-science-grade-7,u06-1,,term,year-to-year variation,taught day 132,planned,yes
-science-grade-7,u06-1,,term,"water cycle, precipitation, runoff, groundwater","review of science-grade-6 u02-2 and s03 water-cycle rows, day 130; planned only",planned,no
-science-grade-7,u06-1,,routine,"question board: water, warming, resources, responses; event claims rewritten as trend questions","day 131, returns days 134, 139, 143, 149, 158; review of science-grade-7 u04-1 question board routine; planned only",planned,
-science-grade-7,u06-1,,model,class water-system model poster: water and energy parts with labelled causal arrows,"drawn day 130, revised days 133, 136, 140, 145, 146",planned,
-science-grade-7,u06-1,,case,two community accounts summarized by the teacher: Navajo Nation drought and repeated Ellicott City flooding,"day 129; teacher summary from unit plan field 10 pages, no quotations; fallback two invented towns",planned,
-science-grade-7,u06-1,,case,"Arizona and Maryland state temperature and precipitation records, 1901 to 2020","day 132; unit plan field 10 source row, numbers source to check",planned,
-science-grade-7,u06-1,,case,"exit cases, invented for practice: Pine Hollow spring, Lake Tamsin, four T or E statements, Lake Corran ice days, Mill Run stream gauge",E129 to E133,planned,
-science-grade-7,u06-2,,investigation,"lamp and matched cup evaporation demonstration, readings at 0, 10, 20, 30 minutes read aloud, trios graph","day 134; balance step checked day before, printed record as fallback; review of science-grade-7 unit 1 room balance and science-grade-7 u02-2 probe thermometer, planned only",planned,
-science-grade-7,u06-2,,term,evaporation,"review of science-grade-6 u02-2 day 27, days 134, 135; planned only",planned,no
-science-grade-7,u06-2,,term,recharge: water refilling the ground from rain and snowmelt,"taught day 136, used day 138",planned,yes
-science-grade-7,u06-2,,model,moisture transport: vapor carried by moving air falls where air rises and cools,"day 135; review of science-grade-6 u03-4 circulation tray, planned only",planned,
-science-grade-7,u06-2,,case,"snow, Arctic ice, sea-level records and invented groundwater record (90, 80, 70 cubic meters)","day 136; unit plan field 10 source rows, numbers source to check",planned,
-science-grade-7,u06-2,,case,"exit cases, invented for practice: sun and shade dishes, sea-plain-mountain map, Ardel Mountain snowpack, Holt Reservoir, Sorrel Valley wells; practice case river delta profile","E134 to E138, day 138",planned,
-science-grade-7,u06-3,,skill,"percent change applied to gas, population and use records","day 139; review of grade 7 math percent increase, days 47 to 68, planned only",planned,
-science-grade-7,u06-3,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,"taught day 140; review of science-grade-7 s06 planned row, planned only",planned,yes
-science-grade-7,u06-3,,term,correlation and mechanism,taught day 141,planned,yes
-science-grade-7,u06-3,,model,paper carbon input and output cards with matching temperature cards,day 140; energy-balance tool spec only,planned,
-science-grade-7,u06-3,,case,"Mauna Loa carbon dioxide, global methane, water-use table, Dome C ice-core records","days 139, 141, 142; unit plan field 10 source rows, numbers source to check",planned,
-science-grade-7,u06-3,,case,"exit cases, invented for practice: valley gas 40 to 50 parts per billion, gases Q and R, Cape Linnet sea warming, lake-mud warming record",E139 to E142,planned,
+science-grade-7,u05-4,119,case,"X115-X119 exits: seed-eating beetles in two plots, mountain lake trout, thrush and vine, lemmings and foxes, hill trail and violets",invented for practice; exit only,written,
+science-grade-7,u05-4,119,routine,small-change audit: trace a chain and mark each link evidence or no evidence yet,day 119; used again day 121; used again day 121,written,
+science-grade-7,u05-5,121,term,"ecosystem service: pollination, soil and water benefits people get from ecosystems",first taught day 121,written,yes
+science-grade-7,u05-5,120,term,criterion and constraint,"review of science-grade-7 u05 day 107 criteria; used again days 120, 122 and 124",written,no
+science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, cacao midge, pond ducks, oak wood squirrels, bamboo row, meadow grazing",invented for practice; exit only,planned,
+science-grade-7,u05-5,123,routine,consequence or value sort: mark each evaluation line as a scientific consequence or a value choice,day 123,written,
+science-grade-7,u05-6,126,case,X126 rain garden poster with dragonflies and X128 park playground and lizards,"days 126 and 128, invented for practice; exit only",written,
+science-grade-7,u05-6,126,routine,private spoken argument at a side table during written minutes,"45 seconds each: 24 students on day 126, six on day 127",written,
 science-grade-7,u05-1,,term,population: the number of one kind of organism living in one area at one time,taught day 97; not the size of any one animal,planned,yes
 science-grade-7,u05-1,,term,"land use: what people use an area of land for, such as forest, farm or town",day 97,planned,yes
 science-grade-7,u05-1,,model,class forest model (food web and matter cycling),"review of science-grade-7 u04-5, planned only; retrieved day 97",planned,
 science-grade-7,u05-1,,case,rainforest land-cover diagrams and orangutan observation table,"unit 5 anchor records, day 97, invented for practice; real pattern source to check",planned,
 science-grade-7,u05-1,,model,"initial system model: people, resources and organisms joined by labelled arrows",built day 98; revised through the unit,planned,
 science-grade-7,u05-1,,routine,"question board sorted under land, resources, interactions, livelihoods","day 98; review of science-grade-7 u04-1 question board routine, planned only",planned,
-science-grade-7,u05-1,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; day 99 warm-up,planned,no
+science-grade-7,u05-1,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; day 98 launch,planned,no
 science-grade-7,u05-1,,case,three claims about the rainforest anchor and their evidence lists,day 99,planned,
-science-grade-7,u05-1,,case,"animal behavior cards: bird shading a nest, mammal carrying young, frog guarding eggs, herd circling calves","day 100 reteach, invented for practice",planned,
+science-grade-7,u05-1,,case,"animal behavior cards: bird shading a chick, mammal carrying young, frog guarding eggs, herd circling calves","day 100 reteach, invented for practice",planned,
 science-grade-7,u05-1,,case,"dried wetland pool, restore against sign; prevent runoff against moving it","review of science-grade-7 u04-5 day 96 readiness items 2 and 3, planned only; day 101 reteach",planned,
 science-grade-7,u05-1,,case,grassland to wheat maps with ground-nesting bird counts,"exit E1 day 97, invented for practice",planned,
 science-grade-7,u05-1,,case,"coast partial system model: mangrove trees, young fish, shrimp ponds, fishing families","exit E2 day 98, invented for practice",planned,
 science-grade-7,u05-1,,case,highway through hills and deer claim,"exit E3 day 99, invented for practice",planned,
 science-grade-7,u05-1,,case,parent fish fanning eggs in still water,"exit E4 day 100, invented for practice",planned,
 science-grade-7,u05-1,,case,"cut hillside, soil in a stream, stream insects","exit E5 day 101, invented for practice",planned,
-science-grade-7,u05-2,,term,yield: the amount of crop made on one area of land,day 102,planned,yes
-science-grade-7,u05-2,,case,"oil-crop yield table, land needed for the same oil","day 102, invented for practice; real yields source to check",planned,
-science-grade-7,u05-2,,case,oil palm growing-condition card and invented world grid,day 103; conditions source to check,planned,
-science-grade-7,u05-2,,text,"three short accounts: smallholder farmer, forest community member, plantation worker","day 104, read aloud; checked excerpts or composites labelled invented for practice",planned,
-science-grade-7,u05-2,,investigation,paper plan for a two-patch habitat comparison from land-cover records,"day 105, indoor records only",planned,
-science-grade-7,u05-2,,case,"anchor change sizes: small forest change, large orangutan count change, with a rival cause","day 106, invented for practice",planned,
-science-grade-7,u05-2,,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-7 u02-1, planned only; day 107",planned,no
-science-grade-7,u05-2,,term,constraint: a limit the design must stay within,"review of science-grade-7 u02-2, planned only; day 107",planned,no
-science-grade-7,u05-2,,case,"sweetener crop switch, 1 field against 4 fields","exit E6 day 102, invented for practice",planned,
-science-grade-7,u05-2,,case,crop Q conditions and three places,"exit E7 day 103, invented for practice",planned,
-science-grade-7,u05-2,,case,"lake fisher account, reeds and young fish","exit E8 day 104, invented for practice",planned,
-science-grade-7,u05-2,,case,lawn and garden insect plan with an unfair difference and a hedge risk,"exit E9 day 105, invented for practice",planned,
-science-grade-7,u05-2,,case,"lake water drop, grebe nests and a boat dock","exit E10 day 106, invented for practice",planned,
-science-grade-7,u05-2,,case,"sports field on a butterfly meadow, fixed budget","exit E11 day 107, invented for practice",planned,
-science-grade-7,u05-3,,term,"individual growth: the change in size or mass of one organism, not the count",day 110,planned,yes
-science-grade-7,u05-3,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-kindergarten u01-1 day 2; day 109,planned,
-science-grade-7,u05-3,,case,orangutan counts per patch area table,"day 108, invented for practice",planned,
-science-grade-7,u05-3,,model,"paper population card model: six organisms, two food squares each to survive, offspring card on a third","days 109 to 112, the unit plan paper rule, invented for practice",planned,
-science-grade-7,u05-3,,material,"paper organism cards, food squares, land grids and trial tables",first handled day 109,planned,
-science-grade-7,u05-3,,investigation,"food-square trials at 12, 24 and 36 squares, repeated with a changed feeding order",days 109 to 111,planned,
-science-grade-7,u05-3,,case,"meadows A and B, rabbits per hectare","exit E12 day 108, invented for practice",planned,
-science-grade-7,u05-3,,case,mealworm boxes with 10 g and 40 g of bran,"exit E13 day 109, invented for practice",planned,
-science-grade-7,u05-3,,case,"goat herd mass rises, count unchanged","exit E14 day 110, invented for practice",planned,
-science-grade-7,u05-3,,case,barn mice level off at 60 nest spaces,"exit E15 day 111, invented for practice",planned,
-science-grade-7,u05-3,,case,hares on two islands with 3 and 1 food units,"exit E16 day 112, invented for practice",planned,
+science-grade-7,u05-3,110,term,"individual growth: the change in size or mass of one organism, not the count",day 110,written,yes
+science-grade-7,u05-3,109,routine,"fair test: keep the same, change one thing, watch one thing",review of science-kindergarten u01-1 day 2; day 109,written,
+science-grade-7,u05-3,108,case,orangutan counts per patch area table,"day 108, invented for practice",written,
+science-grade-7,u05-3,109,model,"population counter model: six starters, two clips each to survive, one young for a pair with three clips each","days 109 to 112, the unit plan paper rule, invented for practice",written,
+science-grade-7,u05-3,109,material,"population model kit: counters and paper clips, with the land drawing and trial tables on the student page",first handled day 109,written,
+science-grade-7,u05-3,109,investigation,"clip trials at 12, 24 and 36 clips, repeated with a changed feeding order",days 109 to 111,written,
+science-grade-7,u05-3,108,case,"meadows A and B, rabbits per hectare","exit E12 day 108, invented for practice",written,
+science-grade-7,u05-3,109,case,flour beetle boxes with 10 g and 40 g of flour a week,"exit E13 day 109, invented for practice",written,
+science-grade-7,u05-3,110,case,"goat herd mass rises, count unchanged","exit E14 day 110, invented for practice",written,
+science-grade-7,u05-3,111,case,barn mice level off at 60 nest spaces,"exit E15 day 111, invented for practice",written,
+science-grade-7,u05-3,112,case,hares on two islands with 3 and 1 food units,"exit E16 day 112, invented for practice",written,
 science-grade-7,u01-2,7,term,property,"review of science-grade-5 u03-1 day 45, day 7 tests beyond color",written,no
 science-grade-7,u01-2,7,term,density: mass in a given volume,"review of science-grade-6 u03-6 day 79, day 7 grams per milliliter and day 11 relative density",written,no
 science-grade-7,u01-2,7,term,boiling point: temperature at which a liquid boils at a given pressure,"review of science-grade-6 u03-3 day 66, day 7 records",written,no
@@ -397,57 +341,57 @@ science-grade-7,u03-1,,term,new substance: material with different properties su
 science-grade-7,u03-1,,term,property profile,"review of science-grade-7 u01-2, planned only, provide the corrected tables on day 43",planned,no
 science-grade-7,u03-1,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u02-5 day 43, days 44, 58 and 63",planned,
 science-grade-7,u03-1,,model,structure and function: the shape fits the job,"review of science-grade-6 u06-2 day 144, days 45 and 56",planned,
-science-grade-7,u03-1,,case,"wilting plant route, paper filters, paired intestine drawings and meal quantity series","invented practice only, days 42, 45 and 46",planned,
-science-grade-7,u03-1,,case,"Sam on stairs, glucose and cellulose cards, meal comparison, stomach pair and three-stage digestive record","invented for practice, E42 to E46 only",planned,
+science-grade-7,u03-1,,case,"wilting plant route, folded paper strips, paired intestine drawings and meal quantity series","invented practice only, days 42, 45 and 46",planned,
+science-grade-7,u03-1,,case,"Sam on stairs, fructose and inulin models, lunch size record, large-intestine pair and digestive quantity record","invented for practice, E42 to E46 only",planned,
 science-grade-7,u03-2,,term,"fair test: keep the same, change one thing, watch one thing","review of science-grade-6 u02-1 day 18, day 47",planned,no
 science-grade-7,u03-2,,term,control: a matched comparison that leaves out the tested change,"review of science-grade-6 u02-1 day 21, days 47 and 48",planned,no
 science-grade-7,u03-2,,case,"plant pots differing in light, protein and fat along the gut, cracker and pasta indicator records","invented practice, days 47, 49 and 50, iodine results on paper only",planned,
 science-grade-7,u03-2,,term,indicator,"day 50, a test signal interpreted with the printed key",planned,yes
-science-grade-7,u03-2,,model,linked starch and protein units contrasted with three fatty-acid parts joined to glycerol,"day 51, printed arrangements with separate product cards",planned,
+science-grade-7,u03-2,51,model,linked starch and protein units contrasted with three fatty-acid parts joined to glycerol,"day 51, printed arrangements; day 51",written,
 science-grade-7,u03-2,,case,"unmatched bag temperatures, salt and protein passage, remaining fiber, bread crumb signals, five-unit chain and two-sugar breakup","invented for practice, E47 to E52 only",planned,
 science-grade-7,u03-3,,term,scale bar: a line showing a stated length in the specimen,"review of science-grade-6 u06-2 day 141, day 55 ruler example only",planned,no
-science-grade-7,u03-3,,case,"peroxide, linked carbohydrate and diamond with a laboratory membrane","invented practice record, day 54 item 1 and supporting prompt only",planned,
+science-grade-7,u03-3,54,case,"peroxide, linked carbohydrate and diamond with a laboratory membrane","invented practice record, day 54 item 1 and supporting prompt only; the diamond returns in the day 64 Warm-up; invented membrane record, day 54 item 1 and supporting prompt only",written,
 science-grade-7,u03-3,,case,folded towel at a spill and interrupted delivery to shops,"analogy sketches only, days 56 and 57",planned,
 science-grade-7,u03-3,,case,"blood sugar change, fish gut schematics, mucus layer and reduced folding with lower blood delivery","invented for practice, E53 and E55 to E57 only",planned,
 science-grade-7,u03-4,,model,energy arrows across the system boundary,"review of science-grade-7 u02-1, planned only, show the arrows locally on day 58",planned,
 science-grade-7,u03-4,,model,atom-card consensus model,"review of science-grade-7 u01-4, planned only, supply complete counts on day 60",planned,
-science-grade-7,u03-4,,term,weighing boundary: everything included in the comparison,"review of science-grade-6 u02-2 day 25, day 59",planned,no
+science-grade-7,u03-4,59,term,weighing boundary: everything included in the comparison,"review of science-grade-6 u02-2 day 25, day 59; review of science-grade-6 u02-2 day 25",written,no
 science-grade-7,u03-4,,case,"leaf to caterpillar, candle mass, human rest and activity table, root and muscle cells","invented practice, days 58, 59, 61 and 62, separate from source observations",planned,
-science-grade-7,u03-4,,text,pooled blood and lung gas evidence with partial-pressure labels,"day 61, unit 3 field 10 lesson 12 handout page 1 rows 2 to 5",planned,
+science-grade-7,u03-4,61,text,pooled blood and lung gas evidence with partial-pressure labels,"day 61, unit 3 field 10 lesson 12 handout page 1 rows 2 to 5; four rows, oxygen and carbon dioxide",written,
 science-grade-7,u03-4,,case,"rabbit food carbon, nut residue, water-only product account, resting dog gas record and faulty cell model","invented for practice, E58 to E62 only",planned,
 science-grade-7,u03-5,,term,consensus: a shared explanation supported by evidence,"review of science-grade-6 u02-7 day 50, day 63",planned,no
-science-grade-7,u03-5,,case,marked carbon in unfamiliar animal cells with oxygen outcome withheld,"invented for practice, day 63 item 3 only",planned,
-science-grade-7,u03-5,,case,"packaging structure cards for methane, cellulose and a silicon network","invented for practice, day 65 item 2 only",planned,
-science-grade-7,u03-5,,case,blocked vessel and muscle food delivery with unchanged absorption and gas exchange,"invented for practice, E66 only",planned,
-science-grade-7,u04-1,,model,Ari's nested body-system model and cell inputs,"review of science-grade-7 u03-5, planned only, supply model on day 69",planned,
+science-grade-7,u03-5,63,case,marked carbon in unfamiliar animal cells with oxygen outcome withheld,"invented for practice, day 63 item 3 only",written,
+science-grade-7,u03-5,65,case,"packaging structure cards for methane, cellulose and a silicon network","invented for practice, day 65 item 2 only; invented package, real structures; day 65 item 2 only",written,
+science-grade-7,u03-5,66,case,blocked vessel and muscle food delivery with unchanged absorption and gas exchange,"invented for practice, E66 only; invented for practice, day 66 exit only",written,
+science-grade-7,u04-1,,model,Ari's nested body-system model and cell inputs,"review of science-grade-7 u03-5 day 66, day 69",planned,
 science-grade-7,u04-1,,term,cell: the smallest unit counted as alive,"review of science-grade-6 u06-2 day 143, leaf cells within an organ on day 69",planned,no
 science-grade-7,u04-1,,model,matter-cycle model with decomposer and environmental returns,"review of science-grade-5 u02-3 day 29, day 70 response",planned,
 science-grade-7,u04-1,,routine,parallel wash-capacity check before wet work,"review of science-grade-6 u05-2 day 121, days 72 and 73 with one handler per trio",planned,
 science-grade-7,u04-1,,term,control: a matched comparison that leaves out the tested change,"review of science-grade-6 u02-1 day 21, days 70 and 72",planned,no
 science-grade-7,u04-1,,model,particle model of water,"review of science-grade-6 u03-3 day 67, compare particles on day 74",planned,
-science-grade-7,u04-1,,term,atom and molecule labels,"review of science-grade-7 u01-4, planned only, supply labeled cards day 74",planned,no
+science-grade-7,u04-1,,term,atom and molecule labels,"review of science-grade-7 u01-4, supply labeled cards day 74",planned,no
 science-grade-7,u04-1,,term,carbon dioxide,"day 74 atom inventory, day 75 gas records",planned,yes
 science-grade-7,u04-1,,term,dry mass,day 73 compare mass after drying with fresh mass,planned,yes
-science-grade-7,u04-1,,case,lettuce input cards and matter routes,"day 70 response only, invented for practice",planned,
-science-grade-7,u04-1,,case,"yogurt and cow feed, greenhouse tomato, potato dirt claim, pea water plan, sunflower mass and nitrogen input","E1 to E6 only, supplied paper cases, keep off practice cards",planned,
+science-grade-7,u04-1,,case,"rose bush inputs, fallen petals and caterpillar matter routes","day 70 response only, invented for practice",planned,
+science-grade-7,u04-1,,case,"yogurt and cow feed, lamp tomato, potato dirt claim, pea water plan, okra mass and nitrogen input","E1 to E6 only, supplied paper cases, keep off practice cards",planned,
 science-grade-7,u04-2,,case,historical willow and dry-soil record,"review of science-grade-5 u02-1 day 18, day 76 comparison, distinct from invented tree data",planned,
-science-grade-7,u04-2,,text,lesson 4 leaf gas series,day 76 printed oxygen record with a separate invented fallback,planned,
+science-grade-7,u04-2,,text,lesson 4 leaf gas series,day 76 printed record of three gases,planned,
 science-grade-7,u04-2,,term,scale bar: a line showing a stated length in the specimen,"review of science-grade-6 u06-2 day 141, day 77",planned,no
 science-grade-7,u04-2,,term,photosynthesis,day 80 connect inputs to rearrangement of matter and storage of energy,planned,yes
-science-grade-7,u04-2,,case,"pondweed indicator, tank oxygen, corn pores, halved carbon dioxide, dry and watered plants, warehouse lettuce","E7 to E12 only, hold all six cases off teaching cards",planned,
+science-grade-7,u04-2,,case,"watercress tubes, mint in a sealed box, corn leaf openings, halved carbon dioxide, dry and watered sunflowers, warehouse lettuce","E7 to E12 only, hold all six cases off teaching cards",planned,
 science-grade-7,u04-3,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u04-4 day 112, day 81 draft",planned,
 science-grade-7,u04-3,,term,sap,"day 83 gloss with the maple record, source to check",planned,yes
 science-grade-7,u04-3,,term,net gas change,day 84 overall change across an interval,planned,yes
 science-grade-7,u04-3,,text,lesson 10 light and dark gas series,"days 84 and 85, separate from the invented spinach comparison",planned,
-science-grade-7,u04-3,,model,cellular respiration and mitochondria overlay on the leaf model,"review of science-grade-7 u03-4, planned only, supply the routes and inset days 84 and 85",planned,
+science-grade-7,u04-3,85,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u03-4 day 62; overlay on the leaf model; review of science-grade-7 u03-4 day 62; day cell and night cell,written,
 science-grade-7,u04-3,,case,"cactus growth, birch sap, dark geranium and midnight potato leaf","E13 to E16 only, separate from bamboo draft, invented for practice",planned,
 science-grade-7,u04-3,,case,"illuminated pondweed, vessels without plants and darkness","day 82 item 1 only, invented for practice",planned,
 science-grade-7,u04-4,,case,sprouting beans and empty control with blue starting indicators,"days 86 and 87, invented for practice, separate from observed cups",planned,
 science-grade-7,u04-4,,term,new substance: material with different properties supported by controlled evidence,"review of science-grade-5 u03-3 day 52, printed comparison on day 88",planned,no
-science-grade-7,u04-4,,term,property profile,"review of science-grade-7 u03-1, planned only, supplied profiles day 88",planned,no
+science-grade-7,u04-4,,term,property profile,"review of science-grade-7 u01-2 day 7, two short property tables on day 88",planned,no
 science-grade-7,u04-4,,term,natural resource: something from nature that people use,"review of science-grade-4 u02-4 day 30, supply facts day 88",planned,no
 science-grade-7,u04-4,,routine,"guided source comparison of claim, methods, support, bias and limits","days 89 and 90, individual annotations before exchanging judgments",planned,
-science-grade-7,u04-4,,case,"corn gas and dry mass, removed pea halves, juice and nylon, rubber treatment, bamboo cup seller","E17 to E21 only, keep off the practice and assessment source sets",planned,
+science-grade-7,u04-4,,case,"corn gas and dry mass, removed pea halves, juice and nylon, rubber treatment, rice-husk cup seller","E17 to E21 only, keep off the practice and assessment source sets",planned,
 science-grade-7,u04-4,,case,plant-derived rigid packaging for a distributor without industrial compost collection,"item 3 only, day 90 draft and day 94 revision on one record, invented for practice",planned,
 science-grade-7,u04-5,,text,lesson 13 bread records,"days 91 and 92, printed evidence only",planned,
 science-grade-7,u04-5,,term,consumer: obtains food by eating other organisms or their parts,"review of science-grade-5 u02-3 day 28, day 92 forest routes",planned,no
@@ -458,49 +402,32 @@ science-grade-7,u04-5,,case,fallen apple mass and pond web return arrows,"E22 an
 science-grade-7,u04-5,,case,alder woodland with stream and sugar harvest,"day 93 item 2 only, invented for practice, revised day 96",planned,
 science-grade-7,u04-5,,case,duckweed starch under different light and carbon dioxide conditions,"day 95 item 4 only, invented for practice, revised day 96",planned,
 science-grade-7,u04-5,,case,"shorebird shading, dried wetland pool and runoff prevention versus relocation","day 96 readiness only, invented for practice, responses days 100 and 101",planned,
-science-grade-7,u05-3,,case,"matched pond enclosures at three food levels with grazer gains, original survivors and totals including young","day 113 M1, invented for practice, reserved for the mid-unit assessment",planned,
-science-grade-7,u05-3,,case,"pond outlet change, shoreline nursery loss and insect decline with a comparison pond and temperature rival","day 113 M2, invented for practice, reserved for the mid-unit assessment",planned,
-science-grade-7,u05-4,,case,X114 farm feed and the claim of endless herd growth,"day 114 fresh check only, invented for practice",planned,
-science-grade-7,u05-4,,model,forest feeding routes and matter returned to soil,"review of science-grade-7 u04-5, planned only, retrieve day 115 and use again day 118",planned,
-science-grade-7,u05-4,,case,eight years of farm rat and owl counts beside forest fruit eaters sharing scarce fruit,"day 115, invented for practice",planned,
-science-grade-7,u05-4,,term,prey: an animal hunted for food by a predator,"day 115, used in feeding comparisons",planned,yes
-science-grade-7,u05-4,,case,grassland and mangrove interaction prediction cards with outcomes held back,"day 116, invented for practice",planned,
-science-grade-7,u05-4,,term,disperse: carry seeds away from the parent plant,"day 117, compare how far different fruit eaters move seeds",planned,yes
-science-grade-7,u05-4,,case,"rainforest ape and tree records comparing travel distance, seed size and sprouting","day 117, invented for practice",planned,
-science-grade-7,u05-4,,model,paper population card model with access to food marked on land grids,"review of science-grade-7 u05-3, planned only, days 118 and 119",planned,
-science-grade-7,u05-4,,investigation,"matched resource trials for soil water, clearing or a competitor and a forest corridor test","days 118 and 119, invented for practice, pool repeated whole-card counts",planned,
-science-grade-7,u05-5,,text,"farmer and researcher accounts for mixed farms, plantations and forest strips","day 120, unit field 10 source to check, invented fallback labeled and read aloud",planned,
-science-grade-7,u05-5,,term,"biodiversity: the variety of living things, compared here by counting different species","day 121, distinguish from the number of individuals",planned,yes
-science-grade-7,u05-5,,term,pollination as pollen transfer,"review of science-grade-4 u06-3 day 108, applied to services on day 121",planned,no
-science-grade-7,u05-5,,model,"rainforest service diagram linking species to pollination, soil retention and water quality","day 121, invented for practice, compare area lost with population and service changes",planned,
-science-grade-7,u05-5,,routine,test an approach rating against a criterion using a matching measure and units,"day 122, model on the class evidence table",planned,
-science-grade-7,u05-5,,term,trade-off between harvest and ecological benefits,"review of science-grade-7 u02-3, planned only, days 123 to 125",planned,no
-science-grade-7,u05-5,,case,E1 dune interaction evidence and kelp predictions,"invented for practice, independent draft day 118, collect once day 123",planned,
-science-grade-7,u05-5,,case,E2 orchard cooperative problem and E3 three orchard design ranges with nesting strip,"invented for practice, independent drafts days 122 to 124, collect E2 day 124 and E3 day 125",planned,
-science-grade-7,u05-5,,investigation,paired land-use grids and population trials checked against resource and income limits,"days 124 and 125, invented for practice, two repeats per plan",planned,
-science-grade-7,u05-6,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u04-4 day 112, evidence reminder day 126",planned,
-science-grade-7,u05-6,,case,"E4 stream gate, migration days, salmon counts and timing of bird increase","invented for practice, draft day 120, day 126 written revision then private oral turns while others annotate",planned,
-science-grade-7,u05-6,,case,E5 seed tray water trials and seabird nesting pairs on cliff sections,"invented for practice, reserved for day 127",planned,
-science-grade-7,u05-6,,case,town electricity choice between locally mined coal and wind,"invented for practice, day 128 unit 6 readiness only, repair day 143",planned,
-science-grade-7,u05-6,,term,renewable: naturally replenished on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",planned,no
-science-grade-7,u05-6,,term,nonrenewable: finite supply not replaced on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",planned,no
-science-grade-7,u06-4,,term,renewable: naturally replenished on human timescales,review of science-grade-4 u02-4 day 31; day 143 readiness response,planned,no
-science-grade-7,u06-4,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",review of science-grade-6 u04-3 day 107; days 143 and 145,planned,
-science-grade-7,u06-4,,case,town electricity choice between locally mined coal and wind,review of science-grade-7 u05-6; planned only; day 143 response to readiness,planned,
-science-grade-7,u06-4,,case,"cut hillside, soil in a stream, stream insects",review of science-grade-7 u05-1; planned only; day 144 retrieval,planned,
-science-grade-7,u06-4,,case,equal towns with different energy use and growing town with steady fish catch per person,day 144 invented comparison tables for practice,planned,
-science-grade-7,u06-4,,model,paper carbon input and output cards with matching temperature cards,review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer,planned,
-science-grade-7,u06-4,,case,"solar, volcanic and gas records alongside sea ice and snowpack",day 147 invented cause sort and water links for practice,planned,
-science-grade-7,u06-4,,case,"M1 century record of warming, atmospheric gases, solar output, eruptions and combustion","day 148 invented for practice, assessment only",planned,
-science-grade-7,u06-5,,case,forest and ocean uptake changes on the air stock graph,day 149 invented for practice,planned,
-science-grade-7,u06-5,,case,matched untreated and planted catchments across three storms,days 151 and 153 invented sediment series for practice,planned,
-science-grade-7,u06-5,,case,parking-lot drain monitoring and reduction design,day 152 invented for practice,planned,
-science-grade-7,u06-5,,case,"two drought plans compared for monitoring, reduction and resilience",day 153 invented for practice,planned,
-science-grade-7,u06-5,,routine,test an approach rating against a criterion using a matching measure and units,review of science-grade-7 u05-5; planned only; day 153 decision table,planned,
-science-grade-7,u06-6,,case,"E1 aquifer community, wetland and lower-use alternative","day 155 invented for practice, assessment only",planned,
-science-grade-7,u06-6,,case,"E2 schoolyard sediment export, vegetated strip and roof tank","days 154 to 156 invented for practice, withhold paired pilot results until day 155",planned,
-science-grade-7,u06-6,,case,"E3 four-region mineral veins, trapped oil, pumped gravel layer and soil profiles","day 157 invented for practice, assessment only",planned,
-science-grade-7,u06-6,,case,extension resource map for students ready to apply feedback,"day 158 invented for practice, separate from course check",planned,
+science-grade-7,u05-3,113,case,"matched pond enclosures at three food levels with grazer gains, original survivors and totals including young","day 113 M1, invented for practice, reserved for the mid-unit assessment",written,
+science-grade-7,u05-3,113,case,"pond outlet change, shoreline nursery loss and insect decline with a comparison pond and temperature rival","day 113 M2, invented for practice, reserved for the mid-unit assessment",written,
+science-grade-7,u05-4,114,case,"X114 island ponies, extra hay and the claim of endless herd growth","day 114 fresh check only, invented for practice",written,
+science-grade-7,u05-4,115,model,forest feeding routes and matter returned to soil,review of science-grade-7 u04-5 day 92; retrieved and used again in section 5.4; review of science-grade-7 u04-5 day 92,written,
+science-grade-7,u05-4,115,case,eight years of farm rat and owl counts beside forest fruit eaters sharing scarce fruit,"day 115, invented for practice; invented for practice",written,
+science-grade-7,u05-4,115,term,prey: an animal hunted for food by a predator,"day 115, used in feeding comparisons",written,yes
+science-grade-7,u05-4,116,case,"grassland and mangrove interaction predictions, four changes","day 116, invented for practice; invented for practice",written,
+science-grade-7,u05-4,117,term,disperse: carry seeds away from the parent plant,"day 117, compare how far different fruit eaters move seeds",written,yes
+science-grade-7,u05-4,117,case,"rainforest ape and tree records comparing travel distance, seed size and sprouting","day 117, invented for practice; invented for practice",written,
+science-grade-7,u05-4,118,model,population counter model with access to food marked on a land drawing,"review of science-grade-7 u05-3 day 109, counters and clips; used again in section 5.4; counters and clips of day 109; the land map is on day 119",written,
+science-grade-7,u05-4,118,investigation,"matched trials for a dry year and new fruit eaters, and a forest path test","days 118 and 119, invented for practice, counters and clips with the day 109 rule",written,
+science-grade-7,u05-5,120,text,"farmer and researcher accounts for mixed farms, plantations and forest strips","day 120, five accounts invented for practice and read aloud; the numbers return on days 122 and 123",written,
+science-grade-7,u05-5,121,term,"biodiversity: the variety of living things, compared here by counting different species","day 121, distinguish from the number of individuals",written,yes
+science-grade-7,u05-5,121,term,pollination as pollen transfer,"review of science-grade-4 u06-3 day 108, applied to services on day 121",written,no
+science-grade-7,u05-5,121,model,"rainforest service diagram linking species to pollination, soil retention and water quality","day 121, a chain of four boxes and a table of three services, invented for practice; 3 of 50 squares cut beside a stream",written,
+science-grade-7,u05-5,122,routine,test an approach rating against a criterion using a matching measure and units,"day 122, model on the class evidence table",written,
+science-grade-7,u05-5,123,term,trade-off between harvest and ecological benefits,review of science-grade-7 u02-3 day 38; days 123 to 125,written,no
+science-grade-7,u05-5,123,case,E1 dune interaction evidence and kelp predictions,"invented for practice, no draft, collected once day 123; day 121 item 6 practices three patterns together and the loss of a partner",written,
+science-grade-7,u05-5,122,case,E2 orchard cooperative problem and E3 three orchard design ranges with nesting strip,"invented for practice, E2 drafted day 122 and collected day 124; E3 has no draft, collected day 125",written,
+science-grade-7,u05-5,124,investigation,paired land-use grids and population trials checked against resource and income limits,"days 124 and 125, invented for practice, counters and clips with the day 109 rule, two plans on day 124 and two maps and one plan on day 125, one round each",written,
+science-grade-7,u05-6,126,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-6 u04-4 day 112,written,
+science-grade-7,u05-6,126,case,"E4 stream gate, migration days, salmon counts and timing of bird increase","invented for practice, draft day 120, day 126 written parts with spoken turns in the same minutes",written,
+science-grade-7,u05-6,127,case,E5 seed tray water trials and seabird nesting pairs on cliff sections,"invented for practice, day 127 only",written,
+science-grade-7,u05-6,128,case,town electricity choice between locally mined coal and wind,"invented for practice, day 128 unit 6 readiness only, repair day 143",written,
+science-grade-7,u05-6,128,term,renewable: naturally replenished on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",written,no
+science-grade-7,u05-6,128,term,nonrenewable: finite supply not replaced on human timescales,"review of science-grade-4 u02-4 day 31, day 128 readiness only",written,no
 science-grade-7,u01-2,7,notation,g/mL for density,Divide mass in grams by solid volume in milliliters.,written,
 science-grade-7,u01-2,7,case,equal total masses for Pine and Fir with different gases,invented comparison after the day 6 handback,written,
 science-grade-7,u01-2,7,case,two portions of one solid with equal density,invented ratio example,written,
@@ -633,7 +560,248 @@ science-grade-7,u02-4,39,model,pair baseline and modified trials against the sam
 science-grade-7,u02-4,39,skill,write reproducible numbered instructions backed by the retest,Keep measured evidence apart from invented rows.,written,
 science-grade-7,u02-4,39,routine,witness a named fitting and timed reading during modification,review of science-grade-7 u02-3 day 35,written,
 science-grade-7,u02-4,39,case,device raised on a folded cloth pad with repeated readings,Invented exit only.,written,
-science-grade-7,u02-4,40,investigation,replicate the partner team's single modification under matched conditions,Formative only.,written,
+science-grade-7,u02-4,40,investigation,replicate the partner team's single modification under matched conditions,The modification is rebuilt on a device that already holds the team's own change. Formative only.,written,
 science-grade-7,u02-4,40,skill,revise an instruction and design claim from returned trial evidence,Treat differences under 0.3 degrees as unclear here.,written,
 science-grade-7,u02-4,40,model,"connect particle motion, energy paths, system inputs, graph and design revision",review of science-grade-7 u02-1 day 25,written,
 science-grade-7,u02-4,40,text,heater grain changes and hydrogen evidence,review of science-grade-7 u02-1 day 28,written,
+science-grade-7,u03-1,42,case,"Ari: invented student with stomach pain, tiredness and weight loss, eats regular meals, no illness named",anchor for unit 3,written,
+science-grade-7,u03-1,42,model,"first model of Ari, drawn by each student with labeled arrows",kept in the unit folder,written,
+science-grade-7,u03-1,42,case,wilting plant with a water arrow; Sam short of breath on stairs (exit only),invented for practice,written,
+science-grade-7,u03-1,43,model,linked-unit molecule model with arrows where the pattern keeps going; paper clip chain,"starch, protein, fat, water and table salt",written,
+science-grade-7,u03-1,43,case,unknown matched to H by melting temperature; gray solid to white powder as a new substance; fructose and inulin (exit only),invented property tables,written,
+science-grade-7,u03-1,44,routine,"Ari question board: mouth, stomach, small intestine, large intestine, blood, rest of the body",sticky notes at a place,written,
+science-grade-7,u03-1,44,case,"three explanations: not enough in, not broken up, not taken in; four invented records of Ari",school lunch record is exit only,written,
+science-grade-7,u03-1,45,model,"folded paper strip: 28 cm folded onto a 10 cm base, more surface in the same length",small intestine lining,written,
+science-grade-7,u03-1,45,case,"healthy and damaged small-intestine lining, 20 sugar units in, 2 and 11 still inside; large-intestine pair (exit only)",invented for practice,written,
+science-grade-7,u03-1,46,term,absorb: small molecules cross the intestine lining into the blood,defined on the student page,written,yes
+science-grade-7,u03-1,46,case,"meal record in grams at four places: starch, small sugars, protein, small protein pieces","invented for practice, water that joins in is left out",written,
+science-grade-7,u03-2,47,investigation,"membrane comparison: starch and glucose in one tube, water in the other, outside water tested with glucose strips",teacher demonstration planned by students; invented record fallback,written,
+science-grade-7,u03-2,47,term,membrane: a thin wall that lets some things through and not others,day 47,written,yes
+science-grade-7,u03-2,47,term,"control and repeat: a pot or bag kept to compare with, and a trial run again",day 47; review of earlier fair-test work,written,no
+science-grade-7,u03-2,48,model,"dialysis tube as a partial model of the small intestine: passage by size only, no living cells or blood",day 48,written,
+science-grade-7,u03-2,49,case,"grams of protein, fat and their small parts along the gut (invented)",day 49,written,
+science-grade-7,u03-2,49,term,large intestine: where material not taken in moves next,day 49; review of science-grade-7 u03-1 day 44,written,no
+science-grade-7,u03-2,50,term,indicator: a test signal you read with a key,day 50,written,yes
+science-grade-7,u03-2,50,case,"cracker, pasta and sugar water indicator records, before and after a modeled digestion step (invented)",day 50,written,
+science-grade-7,u03-2,51,term,amino acid: a small unit that protein chains are built from,day 51,written,yes
+science-grade-7,u03-2,51,term,glycerol and fatty acid: the parts a fat is built from,day 51,written,yes
+science-grade-7,u03-2,52,skill,"count atoms before and after a breakup, water included",day 52; count table kept for day 53,written,
+science-grade-7,u03-3,53,model,"solid and dashed model arrows: solid for a record, dashed for maybe",day 53; the blood arrow turns solid on day 55,written,
+science-grade-7,u03-3,53,case,"damaged lining, starch broken as usual, blood sugar rises less (exit only)",invented for practice,written,
+science-grade-7,u03-3,55,case,"two model fish guts, smooth folds and finger-covered folds (exit only)","invented for practice, in words",written,
+science-grade-7,u03-3,56,case,"looped towel and flat cloth held up dry; four model linings with 12, 30, 80 and 15 units crossing",invented lining record,written,
+science-grade-7,u03-3,56,case,mucus layer three times as thick as usual (exit only),invented for practice,written,
+science-grade-7,u03-3,57,case,"blocked road and empty shops, matched to lining, blood and muscles",analogy; the fewer-folds record is the exit only,written,
+science-grade-7,u03-4,58,notation,solid matter and dashed energy arrows,review of science-grade-7 u02-1 day 25,written,
+science-grade-7,u03-4,58,case,"snail and leaf, young bird and insects: where the grams of food matter went",invented for practice,written,
+science-grade-7,u03-4,58,case,rabbit and one sugar carbon atom,invented; exit only,written,
+science-grade-7,u03-4,59,text,"cooking oil burned in an open dish and in a sealed container: mass, flame, walls, carbon dioxide","source lesson observations, in words, no numbers",written,
+science-grade-7,u03-4,59,skill,keep what was measured or seen apart from what it might mean,"a two-column table; ""might"" marks an inference",written,
+science-grade-7,u03-4,59,case,"nut burned in a sealed tank, with the mass of each gas","invented; exit only, used again with the day 60 small group",written,
+science-grade-7,u03-4,60,case,"sugar, vinegar and yogurt atom accounts","printed counts, no equations",written,
+science-grade-7,u03-4,60,case,small sugar account with only water as a product,invented; exit only,written,
+science-grade-7,u03-4,61,term,pooled blood: blood from the whole body mixed together,cannot single out one muscle,written,yes
+science-grade-7,u03-4,61,term,partial pressure: a number that tells how much of one gas is there,comparison only; unit mm Hg,written,yes
+science-grade-7,u03-4,61,model,one loop of blood between the lungs and the body cells,the heart is left out and students are told so,written,
+science-grade-7,u03-4,61,case,blood coming back while sitting still and while walking uphill,invented for practice,written,
+science-grade-7,u03-4,61,case,two unlabeled blood samples from a resting dog,"invented; exit only, used again with the day 62 small group",written,
+science-grade-7,u03-4,62,model,"one cell with food and oxygen in, gases out, new cell material kept and a separate energy arrow",kept in the folder for day 63,written,
+science-grade-7,u03-4,62,case,"growing root cell, healing bone, muscle cell",invented for practice; no student talks about their own body,written,
+science-grade-7,u03-4,62,case,faulty cell model of a young goat,invented; exit only,written,
+science-grade-7,u02-4,40,investigation,"join two features, each already tested alone, in one device and test it against the same criteria",Starts MS-ETS1-3; grade 8 unit 1 completes it. Each team adds one change to its own device. Formative only.,written,
+science-grade-7,u03-5,63,term,excretory system: the kidneys take dissolved waste and extra water out of the blood,day 63; no parts inside the kidney,written,yes
+science-grade-7,u03-5,63,term,nervous system: nerves carry signals that tell muscles when to move,day 63; role only,written,yes
+science-grade-7,u03-5,63,routine,"claim, record and reasoning about Ari's tired legs",review of science-grade-7 u03-3 day 53 and u03-4 day 61 records,written,
+science-grade-7,u03-5,64,term,"reference animal: a healthy animal of the same kind and age, used for comparing",day 64; read aloud with the fox records,written,yes
+science-grade-7,u03-5,66,model,"Ari last model: six systems, one muscle cell, matter arrows and a dashed energy arrow",review of science-grade-7 u03-1 day 42; kept in the unit folder,written,
+science-grade-7,u04-1,69,case,"oats, maple syrup, wheat flour, canola oil, cinnamon and black tea traced to a plant and its part",made-up labels; no food brought in,written,
+science-grade-7,u04-1,69,model,first model of how sugar gets into a maple tree,kept in the folder and revised on day 74; the class poster holds one note a student,written,
+science-grade-7,u04-1,69,case,yogurt traced through a cow to grass,exit only,written,
+science-grade-7,u04-1,70,term,producer: makes its own food from matter around it and energy from light,review of science-grade-5; one printed line,written,yes
+science-grade-7,u04-1,70,term,decomposer: breaks down dead things and waste,review of science-grade-5; one printed line,written,yes
+science-grade-7,u04-1,70,term,"fair test: change one thing, keep the rest the same, watch one thing",review of science-grade-7 u02-2 day 31,written,no
+science-grade-7,u04-1,70,case,tomato plant under a lamp and a test of light,exit only,written,
+science-grade-7,u04-1,71,skill,choose a record whose result could go against the claim,beans and water as the model; light and a plant for students,written,
+science-grade-7,u04-1,71,case,potato mass claim with three records,exit only,written,
+science-grade-7,u04-1,72,case,"two cups of three bean seeds, one wet towel and one dry",kept under room light for days 86 and 87,written,
+science-grade-7,u04-1,72,case,pea seeds in a warm room and a cool room,invented; exit only,written,
+science-grade-7,u04-1,73,term,dry mass: the mass left after all the water has been dried out,taught in Together and printed,written,yes
+science-grade-7,u04-1,73,case,"ten soaked beans and a wet towel, start and end mass",invented for practice,written,
+science-grade-7,u04-1,73,case,"fig tree in a pot for five years: tree, soil and water",invented for practice; the grade 5 willow is not used,written,
+science-grade-7,u04-1,73,case,okra plant and its dry soil,"invented; exit only, used again with the day 74 small group",written,
+science-grade-7,u04-1,74,term,"glucose: a sugar that plants make, with carbon, hydrogen and oxygen atoms","6 C, 12 H, 6 O; no equation yet",written,yes
+science-grade-7,u04-1,74,model,"input table: which glucose atoms water, carbon dioxide, potassium and light could supply",how the gas enters the leaf stays open for section 4.2,written,
+science-grade-7,u04-1,74,case,nitrogen gas alone as the input for glucose,exit only; not named earlier in the section,written,
+science-grade-7,u03-5,67,case,"bread dough mass records, a sugar-to-ethanol draft model and a marked-carbon yeast tank","invented for practice, day 67 course check; repaired on day 68",written,
+science-grade-7,u03-5,67,model,"yeast cell with oxygen in, carbon dioxide and water out, and energy apart from matter",review of science-grade-7 u03-5 day 63; new cell,written,
+science-grade-7,u03-5,67,case,kitchen fat and powder changes compared by their property records,"invented for practice, day 67 course check",written,
+science-grade-7,u03-5,67,case,dough warmer readings kept between 26 and 30 degrees Celsius,"invented for practice, day 67 course check",written,
+science-grade-7,u03-5,68,case,crickets and dry food in a sealed tank,"invented for practice, day 68 exit only",written,
+science-grade-7,u03-5,68,case,methane burning draft with one water missing; a growing puppy,"invented for practice, day 68 practice",written,
+science-grade-7,u04-2,75,term,indicator: a liquid whose color changes with the carbon dioxide in it,"key: purple less than air, red the same, yellow more",written,yes
+science-grade-7,u04-2,75,case,"four spinach tubes: light, foil, no leaf, short time",invented for practice,written,
+science-grade-7,u04-2,75,case,watercress tubes that start yellow,invented; exit only,written,
+science-grade-7,u04-2,76,case,"dandelion leaves in a closed tub: carbon dioxide, oxygen and water vapor over 10 minutes",real readings; direction only,written,
+science-grade-7,u04-2,76,case,"van Helmont willow: 5 to 169 pounds, soil lost 2 ounces",real record; also in science-grade-5 section 2.1,written,
+science-grade-7,u04-2,76,case,mint in a sealed box beside an empty box,"invented; exit only, used again with the day 77 small group",written,
+science-grade-7,u04-2,77,term,"opening and guard cells: a tiny opening in a leaf, with two cells that open or close it",stoma named for the teacher only,written,yes
+science-grade-7,u04-2,77,term,air space: a gap between cells inside a leaf,,written,yes
+science-grade-7,u04-2,77,term,chloroplast: the part of a plant cell where food is made,,written,yes
+science-grade-7,u04-2,77,term,"micrometer: a unit for very small lengths, 1,000 in a millimeter",read from a scale bar,written,yes
+science-grade-7,u04-2,77,model,"broad bean leaf in two scaled views, underside and cut through","original drawings, not photographs",written,
+science-grade-7,u04-2,77,case,"corn leaf openings that close on a hot, dry afternoon",in words; exit only,written,
+science-grade-7,u04-2,78,model,leaf cell counters: one water and one carbon dioxide used in each light turn; no counter for light,8 water and 6 carbon dioxide a set; used days 78 and 79,written,
+science-grade-7,u04-2,78,skill,change one input in a model and name the trials that test it,carbon dioxide kept at 6 all day,written,
+science-grade-7,u04-2,79,skill,the input that runs out first limits the food,five runs,written,
+science-grade-7,u04-2,79,case,"two sunflowers: strong sun and dry soil, half-day sun and watered soil",invented; exit only,written,
+science-grade-7,u04-2,80,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,no equation,written,yes
+science-grade-7,u04-2,80,case,ivy plant with almost no carbon dioxide around it,invented; Warm-up,written,
+science-grade-7,u04-2,80,case,lettuce grown in a warehouse with lamp light,invented; exit only,written,
+science-grade-7,u04-3,81,skill,"claim, evidence and reason in one explanation",review of science-grade-6 u04-4 day 112; three spoken lines on an open cup,written,
+science-grade-7,u04-3,81,case,"bamboo plant in a sunny garden, with no numbers, explained from folder records",invented for practice,written,
+science-grade-7,u04-3,81,case,"cactus in a pot for two years: 40 g of dry mass gained, 1 g of soil lost","invented; exit only, used again in the day 83 first group",written,
+science-grade-7,u04-3,82,case,"pondweed in three vessels: planted in light, empty in light, planted in the dark",unit assessment item 1 only; gases in the dark vessel are printed as not recorded,written,
+science-grade-7,u04-3,83,term,sap: the watery liquid that moves inside a tree,taught in Partners and printed,written,yes
+science-grade-7,u04-3,83,case,"sugar maple wood starch and sap in July, October, March and May","words only, simplified from extension sources",written,
+science-grade-7,u04-3,83,case,birch tree with sugary sap before its leaves,exit only,written,
+science-grade-7,u04-3,84,case,"dandelion leaves in a closed tub in the dark, real sensor readings",lesson 10 handout; set beside the day 76 light record,written,
+science-grade-7,u04-3,84,case,geranium leaf in a closed box with the light unknown,invented; exit only,written,
+science-grade-7,u04-3,85,model,"oxygen count for a leaf: made 10 and used 2 in light, made 0 and used 2 in the dark",invented numbers; shows why a sensor reads only the overall change,written,
+science-grade-7,u04-3,85,case,potato leaf cell at midnight,exit only,written,
+science-grade-7,u04-4,86,case,"four jars of beans: sprouting under a lamp, sprouting in a cupboard, wet towel only, dry beans",invented for practice; blue turns yellow when carbon dioxide goes up; not the day 75 color key,written,
+science-grade-7,u04-4,86,case,ten corn seeds sprouted in the dark: dry mass 3.0 g to 2.6 g,invented; exit only,written,
+science-grade-7,u04-4,87,case,"bean seedling in the dark: dry mass of seed halves, shoot and root on days 0, 4 and 8",invented for practice; 400 mg to 320 mg,written,
+science-grade-7,u04-4,87,case,pea seedling with both seed halves cut off,exit only,written,
+science-grade-7,u04-4,88,term,processing: changing size or separating parts while the substances stay the same,taught in Teach and printed,written,yes
+science-grade-7,u04-4,88,term,"synthetic material: made by people through a chemical change, starting from natural resources",taught in Teach and printed,written,yes
+science-grade-7,u04-4,88,term,natural resource,review of science-grade-4 u02-4 day 30,written,no
+science-grade-7,u04-4,88,case,"wheat ground into flour, and ethylene joined to make polyethylene",property table; then sea salt and window glass,written,
+science-grade-7,u04-4,88,case,"squeezed oranges, and nylon from two solids made from crude oil",exit only,written,
+science-grade-7,u04-4,89,term,credible source: one that we have good reason to trust,taught in Teach,written,yes
+science-grade-7,u04-4,89,term,bias: a push toward one side,taught in Teach,written,yes
+science-grade-7,u04-4,89,text,"three short sources on polyethylene: textbook, environment agency, invented advertisement",summaries in our own words; used again on day 90,written,
+science-grade-7,u04-4,89,routine,"four questions for a source: who wrote it, how do they know, what do they want, what is missing",on the board,written,
+science-grade-7,u04-4,89,case,rubber sap heated with sulfur,exit only,written,
+science-grade-7,u04-4,90,text,"packaging source set: agriculture report, packaging article and claim C",item 3 draft; used again on day 94,written,
+science-grade-7,u04-4,90,case,"cups pressed from rice husks and a plastic glue, with a seller card",exit only; replaces the planned bamboo cups,written,
+science-grade-7,u04-5,91,term,"detritus: dead leaves, dead animals and waste",taught in Teach,written,yes
+science-grade-7,u04-5,91,term,fungi: living things such as mushrooms and molds that use dead matter as food,taught in Teach,written,yes
+science-grade-7,u04-5,91,case,"moldy bread in a closed container for 5 minutes, in the dark and by a window","real readings from the base unit lesson 13, read from graphs",written,
+science-grade-7,u04-5,91,case,"two bags of maple leaves: 100 g to 55 g on a damp forest floor, 100 g to 99 g in a dry shed",invented for practice; used again on day 94,written,
+science-grade-7,u04-5,91,case,fallen apples under a net: dry mass 8 kg to 1 kg,invented; exit only,written,
+science-grade-7,u04-5,92,model,forest web with solid arrows for matter and dashed arrows for energy,"maple tree, mouse, owl, fungi and bacteria, air, soil and water; kept on a chart to day 96",written,
+science-grade-7,u04-5,92,case,"pond with water fleas, small fish and a heron",exit only; its wrong label returns on day 93,written,
+science-grade-7,u04-5,93,model,"boundary around a forest and a salt marsh, with what crosses it",review of science-grade-7 u02-1 day 25; unscored practice,written,
+science-grade-7,u04-5,93,case,"woodland with alder trees, beetles, birds, fungi, a stream and a sugar harvest",unit assessment item 2 only,written,
+science-grade-7,u04-5,94,text,"packaging source set: agriculture report, packaging article and claim C, second use",unit assessment item 3,written,
+science-grade-7,u04-5,94,case,oats and maple syrup explained with four class records,"closing explanation, unscored",written,
+science-grade-7,u04-5,95,case,"duckweed in three dishes: light, light with carbon dioxide taken out, dark",unit assessment item 4 only,written,
+science-grade-7,u04-5,96,case,"mushrooms on dead straw in the dark, and a tomato leaf at noon",practice after feedback,written,
+science-grade-7,u04-5,96,routine,"fix a starred box in colored pencil, then write missing points in ordinary pencil and circle them",nothing circled is scored,written,
+science-grade-7,u05-1,97,term,"population: how many of one kind in one area, not body size",,written,yes
+science-grade-7,u05-1,97,skill,"asks a question that a record could answer, with no blame and no cause claim",,written,
+science-grade-7,u05-1,97,case,"two maps of one Borneo rainforest area and orangutan sighting counts, invented for practice (anchor, used to day 101)",,written,
+science-grade-7,u05-1,98,model,"system model of people, land and living things: arrows from what gives or acts to what it affects, ? on untested links",review of science-grade-7 food web,written,
+science-grade-7,u05-1,98,routine,"question board sorted under land, resources, interactions and livelihoods",,written,
+science-grade-7,u05-1,99,term,claim and evidence: evidence is a record that could come out for or against a claim,,written,yes
+science-grade-7,u05-1,99,skill,"chooses a record that names place and time, counts, and compares",,written,
+science-grade-7,u05-1,100,skill,"explains how a parent behavior helps young survive: action, danger or need, result",,written,
+science-grade-7,u05-1,100,case,"shading bird, emperor penguin egg, killdeer; invented monkey, frog and grazing herd cards",,written,
+science-grade-7,u05-1,101,skill,"traces a change to a place to what living things lose, and tells a plan that stops it from one that moves it",,written,
+science-grade-7,u05-1,101,case,"dried pool, road runoff, boat oil; extension on the two forest patches",,written,
+science-grade-7,u05-3,108,skill,divides a count by its area before comparing how crowded two places are,,written,
+science-grade-7,u05-3,108,case,"six orangutan patches with area, count and fruit trees, invented for practice",,written,
+science-grade-7,u05-3,109,model,"counters and clips: pairs, feeding order, starters alive, young, clips left",kit used again from day 118,written,
+science-grade-7,u05-3,109,term,survive: stay alive to the end of a trial,,written,yes
+science-grade-7,u05-3,110,skill,"tells growth of one animal, survival of starters and population size apart",,written,
+science-grade-7,u05-3,110,case,"two caterpillars and their leaves, invented for practice",,written,
+science-grade-7,u05-3,112,model,"food arrow: food to staying alive and to young, both to the population, with a second resource",on the wall chart for day 114,written,
+science-grade-7,u05-3,113,case,pond enclosures with three food amounts; second pond with an outlet change,"assessment cases, not for practice",written,
+science-grade-7,u05-3,111,skill,"explains a leveling-off: with plenty of food, another resource can run short",,written,
+science-grade-7,u05-2,102,term,yield: the amount a crop makes on one area of land,,written,yes
+science-grade-7,u05-2,102,skill,"finds the land needed for a fixed amount from a yield, and names what yield leaves out",,written,
+science-grade-7,u05-2,102,case,"yields of five oil crops for a town that needs 12 tonnes, invented for practice, near real averages",,written,
+science-grade-7,u05-2,103,skill,marks a map for two conditions and keeps only the places that meet both,,written,
+science-grade-7,u05-2,103,case,"oil palm growing card (20 to 35 C, 1,500 to 3,000 mm of rain) and an invented map of 30 squares",,written,
+science-grade-7,u05-2,104,term,"need and limit: what a plan must give a person, and what it cannot go past",,written,yes
+science-grade-7,u05-2,104,skill,"finds a need and a limit in a person's own words, apart from any judgment",,written,
+science-grade-7,u05-2,104,text,"three composite accounts: small farmer, forest community member, plantation worker",invented for practice from reports; used again day 107,written,
+science-grade-7,u05-2,105,skill,"picks records that match, and plans a fair and safe count of two places",,written,
+science-grade-7,u05-2,105,case,"woodland patches North and South: shaded plots and ground beetles over two years, invented for practice (used days 105 and 106)",,written,
+science-grade-7,u05-2,106,term,rival cause: a second cause that could also explain a change,,written,yes
+science-grade-7,u05-2,106,skill,"compares a change with its start as a percent, and weighs a rival cause with a record",,written,
+science-grade-7,u05-2,107,skill,"writes measurable criteria and science, community and money constraints for a land-use problem",review of science-grade-7 day 33 constraint and day 26 criteria,written,
+science-grade-7,u05-2,107,routine,"Unit 5 criteria chart, kept to day 125",,written,
+science-grade-7,u05-4,114,case,woodlice under one log; bats in two valleys after a rockfall,"repair cases, invented for practice",written,
+science-grade-7,u05-6,128,case,turtles after a pond cleanup; garden moths and a streetlight; birds in two fields,"repair cases, invented for practice",written,
+science-grade-7,u05-5,121,case,"thorn trees, ants, beetles and a lizard: three interaction patterns in one story",invented for practice; the tree loses its ants,written,
+science-grade-7,u05-5,120,case,"salmon stream record with a closed gate, drafted","invented for practice; draft W120, returned and finished day 126",written,
+science-grade-7,u05-2,106,case,"anchor change sizes: large forest change, large orangutan count change, with a rival cause","day 106, invented for practice",written,
+science-grade-7,u05-2,107,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 day 26 criteria; day 107,written,no
+science-grade-7,u05-2,107,term,constraint: a limit that the design must stay within,review of science-grade-7 day 33 constraint; day 107,written,no
+science-grade-7,u05-2,102,case,"sweetener crop switch, 3 fields against 15 fields","exit s05-X102 day 102, invented for practice",written,
+science-grade-7,u05-2,103,case,crop Q conditions and three places,"exit s05-X103 day 103, invented for practice",written,
+science-grade-7,u05-2,104,case,"lake fisher account, reeds and young fish","exit s05-X104 day 104, invented for practice",written,
+science-grade-7,u05-2,105,case,lawn and garden insect count with unfair differences and a hedge risk,"exit s05-X105 day 105, invented for practice",written,
+science-grade-7,u05-2,106,case,"lake water drop, grebe nests and a boat dock","exit s05-X106 day 106, invented for practice",written,
+science-grade-7,u05-2,107,case,"sports field on a butterfly meadow, fixed budget","exit s05-X107 day 107, invented for practice",written,
+science-grade-7,u05-5,125,none,"practice and scored day: the two plans are tested once more with counters and clips, then the orchard plans are scored",,written,
+science-grade-7,u06-4,,term,fossil fuel: carbon from living things buried and pressed over millions of years (day 143),,planned,yes
+science-grade-7,u06-4,,term,deposit (day 143),,planned,yes
+science-grade-7,u06-4,,term,"per-person use: resource used by each person, beside population (day 144)",,planned,yes
+science-grade-7,u06-4,,term,carbon stock and carbon flow: stored amount against yearly rate (day 146),,planned,yes
+science-grade-7,u06-4,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-6 u04-5 day 114; planned only; day 143 retrieve,planned,no
+science-grade-7,u06-4,,model,plate-model,review of science-grade-6 s04; planned only; days 143 and 145,planned,
+science-grade-7,u06-4,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u03-4 and u04-1; planned only; day 146,planned,no
+science-grade-7,u06-4,,model,lifetime strip: formation time against extraction time (day 143),,planned,
+science-grade-7,u06-4,,model,carbon model with input-output cards and arrow widths (day 146),,planned,
+science-grade-7,u06-4,,model,bathtub card: stock rises while input exceeds removal (day 146),,planned,
+science-grade-7,u06-4,,case,invented oil-field and gas-field maps (day 143),invented for practice,planned,
+science-grade-7,u06-4,,case,"invented resource map: river-gravel gold, salt bed, sandy aquifer, hillside soil (day 145)",invented for practice,planned,
+science-grade-7,u06-4,,case,"exit cases: coal Region Q, Town V water use, copper by volcanoes, cleared forest, dry inland basin (days 143 to 147)",exit only; never reuse in practice,planned,
+science-grade-7,u06-5,,term,baseline; criterion; tradeoff (days 152 to 153),criterion is review of science-grade-6 u05-3 day 124; planned only,planned,yes
+science-grade-7,u06-5,,term,criteria and constraints,review of science-grade-6 u05-3 day 124 and science-grade-7 unit 5 design checklist; planned only; day 152,planned,no
+science-grade-7,u06-5,,case,invented household profiles: heating and food waste (day 150),supplied only; no student home data,planned,
+science-grade-7,u06-5,,case,invented catchment records: power supply and tree planting (day 151),invented for practice,planned,
+science-grade-7,u06-5,,routine,"decision table: criterion, measured outcome, tradeoff (day 153)",,planned,
+science-grade-7,u06-5,,case,"exit cases: Plan P input cut, Household R, paved lots, rain garden, levee and wetland (days 149 to 153)",exit only,planned,
+science-grade-7,u06-6,,term,pilot; aquifer; recharge (days 154 to 155),groundwater is review of science-grade-6 u04-5 day 113; planned only,planned,yes
+science-grade-7,u06-6,,investigation,school-runoff monitoring and reduction method with bucket pilot or invented pilot record (days 154 to 156),,planned,
+science-grade-7,u06-6,,case,"exit cases: gravel strips Plan W, street trees result (days 154 and 156)",exit only,planned,
+science-grade-7,u06-1,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event","taught days 131, 132",planned,yes
+science-grade-7,u06-1,,term,year-to-year variation,taught day 132,planned,yes
+science-grade-7,u06-1,,term,"water cycle, precipitation, runoff, groundwater","review of science-grade-6 u02-2 and s03 water-cycle rows, day 130; planned only",planned,no
+science-grade-7,u06-1,,routine,"question board: water, warming, resources, responses; event claims rewritten as trend questions","day 131, returns days 134, 139, 143, 149, 158; review of science-grade-7 u04-1 question board routine; planned only",planned,
+science-grade-7,u06-1,,model,class water-system model poster: water and energy parts with labelled causal arrows,"drawn day 130, revised days 133, 136, 140, 145, 146",planned,
+science-grade-7,u06-1,,case,two community accounts summarized by the teacher: Navajo Nation drought and repeated Ellicott City flooding,"day 129; teacher summary from unit plan field 10 pages, no quotations; fallback two invented towns",planned,
+science-grade-7,u06-1,,case,"Arizona and Maryland state temperature and precipitation records, 1901 to 2020","day 132; unit plan field 10 source row, numbers source to check",planned,
+science-grade-7,u06-1,,case,"exit cases, invented for practice: Pine Hollow spring, Lake Tamsin, four T or E statements, Lake Corran ice days, Mill Run stream gauge",E129 to E133,planned,
+science-grade-7,u06-2,,investigation,"lamp and matched cup evaporation demonstration, readings at 0, 10, 20, 30 minutes read aloud, trios graph","day 134; balance step checked day before, printed record as fallback; review of science-grade-7 unit 1 room balance and science-grade-7 u02-2 probe thermometer, planned only",planned,
+science-grade-7,u06-2,,term,evaporation,"review of science-grade-6 u02-2 day 27, days 134, 135; planned only",planned,no
+science-grade-7,u06-2,,term,recharge: water refilling the ground from rain and snowmelt,"taught day 136, used day 138",planned,yes
+science-grade-7,u06-2,,model,moisture transport: vapor carried by moving air falls where air rises and cools,"day 135; review of science-grade-6 u03-4 circulation tray, planned only",planned,
+science-grade-7,u06-2,,case,"snow, Arctic ice, sea-level records and invented groundwater record (90, 80, 70 cubic meters)","day 136; unit plan field 10 source rows, numbers source to check",planned,
+science-grade-7,u06-2,,case,"exit cases, invented for practice: sun and shade dishes, sea-plain-mountain map, Ardel Mountain snowpack, Holt Reservoir, Sorrel Valley wells; practice case river delta profile","E134 to E138, day 138",planned,
+science-grade-7,u06-3,,skill,"percent change applied to gas, population and use records","day 139; review of grade 7 math percent increase, days 47 to 68, planned only",planned,
+science-grade-7,u06-3,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,"taught day 140; review of science-grade-7 s06 planned row, planned only",planned,yes
+science-grade-7,u06-3,,term,correlation and mechanism,taught day 141,planned,yes
+science-grade-7,u06-3,,model,paper carbon input and output cards with matching temperature cards,day 140; energy-balance tool spec only,planned,
+science-grade-7,u06-3,,case,"Mauna Loa carbon dioxide, global methane, water-use table, Dome C ice-core records","days 139, 141, 142; unit plan field 10 source rows, numbers source to check",planned,
+science-grade-7,u06-3,,case,"exit cases, invented for practice: valley gas 40 to 50 parts per billion, gases Q and R, Cape Linnet sea warming, lake-mud warming record",E139 to E142,planned,
+science-grade-7,u06-4,,term,renewable: naturally replenished on human timescales,review of science-grade-4 u02-4 day 31; day 143 readiness response,planned,no
+science-grade-7,u06-4,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",review of science-grade-6 u04-3 day 107; days 143 and 145,planned,
+science-grade-7,u06-4,,case,town electricity choice between locally mined coal and wind,review of science-grade-7 u05-6; planned only; day 143 response to readiness,planned,
+science-grade-7,u06-4,,case,"cut hillside, soil in a stream, stream insects",review of science-grade-7 u05-1; planned only; day 144 retrieval,planned,
+science-grade-7,u06-4,,case,equal towns with different energy use and growing town with steady fish catch per person,day 144 invented comparison tables for practice,planned,
+science-grade-7,u06-4,,model,paper carbon input and output cards with matching temperature cards,review of science-grade-7 u06-3; planned only; day 146 separate stock changes from energy transfer,planned,
+science-grade-7,u06-4,,case,"solar, volcanic and gas records alongside sea ice and snowpack",day 147 invented cause sort and water links for practice,planned,
+science-grade-7,u06-4,,case,"M1 century record of warming, atmospheric gases, solar output, eruptions and combustion","day 148 invented for practice, assessment only",planned,
+science-grade-7,u06-5,,case,forest and ocean uptake changes on the air stock graph,day 149 invented for practice,planned,
+science-grade-7,u06-5,,case,matched untreated and planted catchments across three storms,days 151 and 153 invented sediment series for practice,planned,
+science-grade-7,u06-5,,case,parking-lot drain monitoring and reduction design,day 152 invented for practice,planned,
+science-grade-7,u06-5,,case,"two drought plans compared for monitoring, reduction and resilience",day 153 invented for practice,planned,
+science-grade-7,u06-5,,routine,test an approach rating against a criterion using a matching measure and units,review of science-grade-7 u05-5; planned only; day 153 decision table,planned,
+science-grade-7,u06-6,,case,"E1 aquifer community, wetland and lower-use alternative","day 155 invented for practice, assessment only",planned,
+science-grade-7,u06-6,,case,"E2 schoolyard sediment export, vegetated strip and roof tank","days 154 to 156 invented for practice, withhold paired pilot results until day 155",planned,
+science-grade-7,u06-6,,case,"E3 four-region mineral veins, trapped oil, pumped gravel layer and soil profiles","day 157 invented for practice, assessment only",planned,
+science-grade-7,u06-6,,case,extension resource map for students ready to apply feedback,"day 158 invented for practice, separate from course check",planned,

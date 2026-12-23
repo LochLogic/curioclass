@@ -27,7 +27,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-X139a-rectangle.** Which starred rectangle piece is smaller? The starred fourth of the rectangle. Compare only the starred horizontal bands of the matching rectangles. Error I: Marks the half as smaller because fewer equal shares make smaller pieces.
 
-**s07-X139b.** Show why the piece you picked is smaller. Shows that the starred half splits into two equal fourths of the same-sized circle. Accept a line through the star-marked half to match fourths or exact neutral transcription on the paper. File as descriptive first-teaching evidence. Error I: Says a fourth is larger because four is more than two.
+**s07-X139b.** Show why the piece you picked is smaller. Shows that the starred half splits into two equal fourths of the same-sized circle. Accept a line through the star-marked half to match fourths, or the child's exact words on the paper, such as “Two fourths fit in the half” or “The same circle is cut into more equal shares, so each one is smaller.” Accept the same reasons for the rectangle pair. “Four is more than two” alone does not show why. File as descriptive first-teaching evidence. Error I: Says a fourth is larger because four is more than two.
 
 **s07-X140a.** Label one piece of this rectangle. A quarter of or a fourth of the rectangle. One of the four equal cells has the chosen label.
 

@@ -2,6 +2,7 @@
 piece: story
 course: science-kindergarten
 unit: 4.3
+audience: teacher
 version: draft, not yet taught
 credit: ours
 ---
@@ -35,4 +36,4 @@ A mouse swallowing seeds; a turtle eating a lettuce leaf; a child eating rice an
 
 Three tags: seeds, a lettuce leaf, rice and fish. A strip of three eaters (the mouse, the turtle and the child), one strip for the third box of each mat. Keep N3 visible for matching. For the comparison, each child indicates two tags and gives a brief reason.
 **N4a:** "Invented for practice. Three meal tags are mixed up: seeds, a lettuce leaf, and rice and fish. Use the meal records. Match each tag to the one who ate it there."
-**N4b:** "Do the mouse, the turtle and the child all eat the same? Touch yes or no."
+**N4b:** "Do the mouse, the turtle and the child all eat the same? Touch yes or no, then show me and tell me how you know."

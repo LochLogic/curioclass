@@ -46,8 +46,6 @@ Cutaway diagram: an owl's body with one wing spread, the outer feathers cut away
 
 A frame line like a screen with two choices, each with a small bird icon: Feathers, Feet. A book icon at the corner points to the glossary. Feathers leads to Quiet Feathers on page 2; Feet leads to Warm Feet. It does not show live electronic operation.
 
-Three pictures for s03-A27v2, each alone in a box: the owl's wing feathers; a tree alone; the owl's feet.
-
-The routes to the quiet-flight fact (soft, fuzzy edges on the wing feathers let the owl fly with almost no sound): the contents entry Quiet Feathers, page 2; the heading Quiet Feathers; the label wing feathers on the cutaway diagram; the glossary line edge; the menu choice Feathers and its bird icon; the book icon to the glossary.
+Three pictures for s03-A27v2, each alone in a box: a tree alone; the owl's feet; the owl's wing feathers.
 
 Facts checked against National Park Service, Big Bend National Park, "Owls" (soft, comb-like edges and fringes on the flight feathers muffle noise), https://www.nps.gov/bibe/learn/nature/owls.htm (sources.csv g1-u3-f10, checked 2026-11-21). The night-hunting line is checked against the same page (owls hunt at night, when their prey is out). Feathered feet checked against U.S. Fish and Wildlife Service, "8 Fascinating Facts About Snowy Owls" (their feet are covered with feathers, which insulate them in the cold Arctic), https://www.fws.gov/story/8-fascinating-facts-about-snowy-owls (sources.csv g1-u3-f51, checked 2026-11-24). The unit's bird texts do not teach owls.

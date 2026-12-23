@@ -806,6 +806,21 @@ def cross_day(course, days, items, materials, last, fails, notes):
             fails.append('source-map.csv: day %d of section %s is in no row' % (n, u))
 
 
+def unwritten_units(course, parts, items, root=None):
+    """The units that items.csv names but nobody has written yet. The last day of a unit gives a few readiness
+    questions for the next one, so the next unit has item rows before it has a lesson, and every one of its days then
+    failed as "no exit question" (science 7 day 96, 2026-12-22). A unit is unwritten only when all three hold: no row
+    in parts.csv, every row in items.csv is a readiness question, and no day page in its folders. With any of these
+    it is written, and every check runs."""
+    home = (root or ROOT) / 'courses' / course
+    checks = {}
+    for i in items:
+        checks.setdefault(i['stretch'], set()).add(i['check'])
+    return {s for s, kinds in checks.items() if s.isdigit() and kinds == {'readiness'}
+            and not any(p['stretch'] == s for p in parts)
+            and not any(re.fullmatch(r'd\d{3}\.md', f.name) for f in home.glob('u%02d-*/d*.md' % int(s)))}
+
+
 def check(course):
     global FIRST_DAY
     FIRST_DAY = first_days() if course == 'math-4' else {}
@@ -865,6 +880,7 @@ def check(course):
     fails += bad_units
     letters = {(e['stretch'], e['letter']) for e in errors}
     in_data = {p['stretch'] for p in parts} | {i['stretch'] for i in items}   # units with day-level data
+    in_data -= unwritten_units(course, parts, items)   # a unit with only readiness questions has no days to check
     stretches = sorted(in_data,   # only units with day-level data; a scope-stage unit has nothing to check here
                        key=lambda x: (not x.isdigit(), int(x) if x.isdigit() else 0))   # course-level days (C) last
 
@@ -1715,6 +1731,20 @@ def self_test():
             ('a same-day return on an unwritten day fails', 'X6a', None, 1),
             ('a same-day return of no known item fails', 'the slips', page('[[X6a]] Return each slip.'), 1)):
         ok = len(same_day_failures('row', dict(row, what=what), day, {'X6a': {}})) == count
+        print('%s  %s' % ('ok   ' if ok else 'FAIL ', name))
+        bad += not ok
+    import tempfile
+    ready = [{'stretch': '5', 'check': 'readiness'}] * 3
+    for name, its, page_there, want in (
+            ('a unit with readiness questions only and no day page is skipped', ready, False, {'5'}),
+            ('the same unit with one day page is checked', ready, True, set()),
+            ('the same unit with one exit question is checked', ready + [{'stretch': '5', 'check': 'exit'}], False, set())):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp) / 'courses' / 'x' / 'u05-1'
+            home.mkdir(parents=True)
+            if page_there:
+                (home / 'd097.md').write_text('a day', encoding='utf-8')
+            ok = unwritten_units('x', [], its, Path(tmp)) == want
         print('%s  %s' % ('ok   ' if ok else 'FAIL ', name))
         bad += not ok
     for name, ok in lag_self_test():

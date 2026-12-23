@@ -11,7 +11,7 @@ Use the map descriptions as drawing instructions. Show only the drawings, labels
 
 ## Day 69, card 1: Wren Hollow Map
 
-A small map of a made-up town, Wren Hollow. The north arrow points to the left edge of the page. The legend: a star is the library; a square is the school; a triangle is the old mill, a landmark; a circle is the market; a wavy blue line is Linden Creek. The library is in the middle of the page. The school is up the page from the library, 3 bars away. The market is on the right side of the page from the library. The old mill stands beside the creek, near the top. The scale bar shows one bar, about one block.
+A small map of a made-up town, Wren Hollow. The north arrow points to the left edge of the page. The legend: a star is the library; a square is the school; a triangle is the old mill, a historic landmark; a circle is the market; a wavy blue line is Linden Creek. The library is in the middle of the page. The school is up the page from the library, 3 bars away. The market is on the right side of the page from the library. The old mill stands beside the creek, near the top. The scale bar shows one bar, about one block.
 
 Items: [[sc1-E1]] [[sc1-E1b]] [[sc1-E1c]] [[sc1-E1d]] [[sc1-E1e]]
 

@@ -8,13 +8,13 @@ teacher_note: Use as the only half slip. Print the ending separately in the stud
 ---
 # Revision
 
-I put the papers down. I picked them up. I went. Rewrite in first person to introduce the teller, setting and reason for gathering the papers.
+I put the papers down. I picked them up. I went. Rewrite this opening in first person. Show the teller, the place and the reason for gathering the papers.
 
 ______________________________________________________
 
 ______________________________________________________
 
-I put the papers down. I picked them up. Link these two actions with a phrase that shows when the second happens.
+I put the papers down. I picked them up. Link these two actions with a word or phrase that shows when the second happens.
 
 ______________________________________________________
 

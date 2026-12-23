@@ -11,7 +11,7 @@ Teacher only. Keep apart from the cards. Check all fixed picture messages in ord
 
 ## Day 62
 
-- E1 and E3. One through four dots for crayons, song, line, wave and for packing, climbing, eating, returning home. E2 needs the rug song just before the line and a time word. A changed order is error I.
+- E1 and E3. One through four dots for crayons, song, line, wave and for packing, climbing, eating, returning home. E2 needs the rug song just before the line and a time word. Before counts. A changed order is error I.
 - E4. The two dated photographs go in long ago and the two drawings in today. Record a substitute drawing separately. Leave missing photograph evidence open.
 - E5 and E6. One change such as circular swing to seats in a row, and one constant such as children swinging at school. All or nothing is error J.
 - E7. The photograph shows a detail of play in that place long ago. Extending it to everyone is error K.
@@ -21,12 +21,12 @@ Teacher only. Keep apart from the cards. Check all fixed picture messages in ord
 ## Day 63
 
 - E10. A use linked to a feature, such as pouring because the opening narrows. A repeated claim is error B. A missing reason is error D.
-- E11 and E12. Water and winter blanket selected. The top is liked for fun and people can stay well without it. Liking mistaken for need is error M.
+- E11 and E12. Water and winter blanket selected. E12: Not needed to stay well, or only for fun. Either meets. Liking mistaken for need is error M.
 - E13. Fence mending and table wiping only. Naming the objects as services is error N.
 - E14 and E14b. One clay object, either one, with a reason for that pick that respects the limit.
-- E15. Customers pay for purchases. The shop earns money by selling. Money that simply appears is error O.
-- E16 and E16b. Dot on the second card. Both agree and each gives and gets something without paying tokens. Taking alone is error P.
-- E17. Veterans Day honors those who served in the armed forces. Martin Luther King Jr. Day remembers Dr. King and his peaceful work with others against unfair laws. Match the chosen day to its honoree. Confusion goes to error Q. Sources 42C and 43B.
+- E15. Customers pay the shop for what they buy. Money that simply appears is error O.
+- E16 and E16b. Dot on the second card. Each child gives a thing and gets a thing, and nobody pays. Saying they swapped one thing for another meets. Saying that no tokens or money are paid also meets. Both saying yes is true of a trade but is not scored here. Taking alone is error P.
+- E17. Veterans Day honors those who served in the armed forces. Martin Luther King Jr. Day remembers Dr. King and his peaceful work with others against unfair laws. Soldiers, army or military also name those who served. The name alone does not meet. Match the chosen day to its honoree. Confusion goes to error Q. Sources 42C and 43B.
 
 ## Check 2 record sheet
 

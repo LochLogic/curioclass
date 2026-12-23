@@ -4,13 +4,14 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
+teacher_note: The map is printed on Side 2 of the day 28 student page. Print this sheet only for a student who needs more room.
 ---
 # Mara’s change map
 
-| Chapter | Starting need | Choice and what it makes possible | Where I found it |
-|---|---|---|---|
-| 1 | __________ | __________ | __________ |
-| 10 | __________ | __________ | __________ |
-| 16 | __________ | __________ | __________ |
+Name: ____________________________    Date: ______________
 
-**A connection I notice between drawings** _________________________________
+| Chapter | What Mara puts on the paper | What somebody could do because of it | Words that show it |
+|---|---|---|---|
+| 1 | <br><br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br><br>&nbsp; |
+| 10 | <br><br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br><br>&nbsp; |
+| 16 | <br><br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br><br>&nbsp; | <br><br><br><br><br><br><br>&nbsp; |

@@ -9,6 +9,7 @@ credit: Curio Class original writing, CC BY 4.0.
 
 Teacher: print only the current day. Keep covered until the exit part.
 Half-sheet ticket; no teacher key on this master.
+On day 54 a third question is in the covered student-page Exit box.
 
 ## Day 52: held form
 
@@ -16,16 +17,16 @@ Name: __________________
 
 Timeline E52, Congress and states.
 1777: Congress approves Articles. 1781: all states finish ratification.
-1787: Congress passes Northwest Ordinance for territorial government and a statehood route.
-Credits: s04-X52A; s04-X52N. Public-domain originals; rendering ours.
+1787: Congress passes the Northwest Ordinance.
+Sources: Articles of Confederation; Northwest Ordinance. Our words.
 
-Timeline E52 shows adoption, ratification, and an ordinance. Why would states agree to this league?
-
-________________________________________________________________
+In Timeline E52, the states approve the Articles and form a league. Why would states agree to this league? Give one shared purpose, and tell what the states kept.
 
 ________________________________________________________________
 
-Explain one thing that government could accomplish.
+________________________________________________________________
+
+Explain one thing the league's government could accomplish. Tell what it would do for the states or for a territory.
 
 ________________________________________________________________
 
@@ -51,7 +52,6 @@ B: Most prices keep falling; a crop seller's receipts fall. Debt stays twelve do
 C: Most prices keep rising.
 D: An adult seeks paid work, is available, and finds none.
 E: An adult chooses not to seek paid work.
-Credit: conditions invented; definitions checked in s04-T-prices and s04-T-jobs.
 
 Using Cards E54, label B, C, and D with their economic conditions.
 
@@ -65,18 +65,17 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-The covered student-page Exit box holds s04-X54c.
-
 ## Day 55: held form
 
 Name: __________________
 
-Strip E55: new historical rendering.
-Scarce coins and tax/debt demands → petitions with little relief → court closures, 1786.
-Reform efforts already existed; unrest strengthened calls for a Convention.
-Credits: s04-X55; s04-X55R. Historical facts paraphrased, wording ours.
+Strip E55: Massachusetts, 1786.
+Coins were scarce. Taxes and debts had to be paid in cash.
+Towns sent petitions. Lawmakers gave little relief. Armed groups closed courts.
+Some leaders had already asked for reform. A Convention opened in 1787.
+Sources: University of Wisconsin; National Archives. Our words.
 
-Using Strip E55, explain two causal links.
+Using Strip E55, explain two causal links. For each, tell how one event helped cause another.
 
 ________________________________________________________________
 

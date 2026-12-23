@@ -16,7 +16,7 @@ Air/water/minerals enter plants that make food; berries feed thrushes; remains/w
 
 Look for: different organisms linked to their resources | decomposer returns, exchanges and plant reuse
 
-Meets: Plants make food from air and water. Berries feed thrushes; dead parts support decomposers. Matter returns to environmental pools and plants.
+Meets: Plants use light energy to make food from air and water matter; roots take water and minerals. Berries feed thrushes; dead leaves and wastes support decomposers. Gases, water and wastes leave organisms. Decomposers return matter to air, water and soil for plants to reuse.
 
 Does not yet: Organisms never exchange gases
 

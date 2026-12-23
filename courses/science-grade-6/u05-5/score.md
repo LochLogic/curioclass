@@ -8,7 +8,7 @@ credit: ours
 
 # Component totals
 
-Private teacher sheet. One point per demonstrated component. Use one copy per student. Accept equivalent reasoning and follow the student’s own prior readings. Count each error once.
+Private teacher sheet. One point per demonstrated component. Use one copy per student. Accept equivalent reasoning and follow the student’s own prior readings. Count each error once. For Valley Transmission, require the comparison applied to the relay test: neither format gets through the dead relay, though the earlier digital copy survives.
 
 Student ___
 

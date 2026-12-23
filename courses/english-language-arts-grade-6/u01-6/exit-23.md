@@ -4,26 +4,24 @@ course: english-language-arts-grade-6
 unit: 1.6
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold for day 23 Exit ticket. Print one half slip per student. Collect the first response.
+teacher_note: Release only in Exit ticket on day 23. Use the large-print or accessible copy of the same words.
 ---
-# A reader’s feedback
+# Day 23 exit ticket
+
+Name: ____________________________    Date: ______________
 
 **Draft.** I checked it. I read it. I fixed it. Yo, the official report concludes.
 
 **Feedback.** The discovery feels rushed. The ending changes voice.
 
-How would you revise this passage in response to the feedback?
+**W.6.5.** How would you revise this passage in response to the feedback?
 
-____________________________________________________________________________
+| Your revision |
+|---|
+| <br><br><br><br><br><br><br><br><br><br>&nbsp; |
 
-____________________________________________________________________________
+**L.6.3a.** How did you change the pattern of one sentence, and what does that help the reader notice?
 
-____________________________________________________________________________
-
-What does one sentence change help the reader notice?
-
-____________________________________________________________________________
-
-____________________________________________________________________________
-
-____________________________________________________________________________
+| One pattern change and what it does |
+|---|
+| <br><br><br><br><br>&nbsp; |

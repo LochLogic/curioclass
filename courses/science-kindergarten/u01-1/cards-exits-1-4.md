@@ -27,7 +27,7 @@ Each exit has picture cards that every child marks (points to, or places a count
 
 **Card 3a.** One strip. A start tape at the left. Two stopping dots on two lines, one line labeled by a short pulling arrow and one by a long pulling arrow. The long-arrow dot is clearly farther (at least three tape pieces) from the start. A plain toy wagon with a string is drawn at the start.
 
-**Spoken:** "Pip pulled a toy wagon from the same start, once gently and once harder. Say which pull moved the wagon farther."
+**Spoken:** "Pip pulled a toy wagon from the same start, once gently and once harder. Say which pull moved the wagon farther, and point to where it stopped."
 
 ## Day 4 card: the broom and the gap
 

@@ -29,12 +29,12 @@ Day 39. Show a changed part beside what it provides. Then use the two spaces on 
   - Answer: The pond edge. Touching the dry parking lot, or saying the duck can live anywhere, is error E.
   - Wrong: Touches the dry parking lot and says the duck can live anywhere. (error E, separates the place from the need)
 - **X36b** asks: Same pictures. Tell me one thing the duck gets from that place.
-  - Answer: Water, or the reeds and water plants to eat. Saying nothing is not yet seen, no letter.
+  - Answer: Water, plants to eat, reeds to hide or nest in, or air. Saying nothing is not yet seen, no letter.
 
 ## Day 37
 
 - **X37a** asks: Invented for practice. A keeper's cottage on a hill, with a rain tank piped through a filter to the kitchen tap, a vegetable plot, a woodpile and the sea. Touch where the keeper gets drinking water.
-  - Answer: The rain tank. Touching the cottage, or saying the house makes the water, is error F.
+  - Answer: The rain tank, or the kitchen tap it feeds. Saying the house makes the water is error F.
   - Wrong: Touches the cottage and says the house makes the water. (error F, leaves out the source of the water)
 - **X37b** asks: Same picture. Tell me one more thing from the land that the keeper uses.
   - Answer: The vegetable plot or the woodpile. Saying a house means people need nothing from nature is error F; saying nothing is not yet seen, no letter.

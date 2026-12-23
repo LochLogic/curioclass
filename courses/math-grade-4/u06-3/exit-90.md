@@ -1,0 +1,17 @@
+---
+piece: blank
+course: math-grade-4
+unit: 6.3
+version: draft, not yet taught
+credit: ours
+teacher_note: One to a page, both sides. Copy one for each student, back to back. The saved problems are on the front and the exit is on the back.
+---
+# Exit sheet, day 90, with the saved problem
+
+<style>@page { size: letter; margin: .3in; } body { max-width: none; }</style>
+
+<div style="height:9.40in;box-sizing:border-box;overflow:hidden;font-size:14pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 90 saved problem</p><p style="margin:.03in 0 .02in">Invented for practice. A class has 3 pounds of clay. Each packet holds 8 ounces.</p><p style="margin:.03in 0 .02in">(a) Write 3 pounds in ounces.</p><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Ounces:</strong></div><p style="margin:.03in 0 .02in">(b) How many full packets can the class make? Write a division equation.</p><div style="border:1px solid #000;height:1.00in"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Equation:</strong></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Full packets:</strong></div><p style="margin:.03in 0 .02in">(c) Draw a scale in ounces. Show each packet with equal spaces. Label each mark.</p><svg viewBox="0 0 785 200" width="7.847in" style="display:block;max-width:100%;margin:.03in 0" role="img" aria-label="a line 18 centimeters long" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif"><line x1="38.0" y1="120.0" x2="746.7" y2="120.0" stroke="#000" stroke-width="2.4"/><line x1="38.0" y1="107.0" x2="38.0" y2="133.0" stroke="#000" stroke-width="2.2"/><line x1="746.7" y1="107.0" x2="746.7" y2="133.0" stroke="#000" stroke-width="2.2"/></svg></div>
+
+<div style="page-break-before:always"></div>
+
+<div style="height:9.40in;box-sizing:border-box;overflow:hidden;font-size:14pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 90 exit</p><p style="margin:.03in 0 .02in">Invented for practice.</p><p style="margin:.03in 0 .02in">(a) A box weighs 11 pounds. Write the weight in ounces. Show how you break the numbers apart.</p><div style="border:1px solid #000;height:1.30in"></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Ounces:</strong></div><p style="margin:.03in 0 .02in">(b) Three cans hold 6 liters each. Fill in the table for the three cans together.</p><table style="table-layout:fixed;font-size:12pt;width:4in;margin:.04in 0"><tr><th style="height:.26in">Liters</th><th>Milliliters</th></tr><tr><td style="height:0.42in"></td><td></td></tr></table><p style="margin:.03in 0 .02in">(c) A pail holds 2,400 milliliters. A jar holds 600 milliliters. Find how many times as much the pail holds. Write an equation with t. Find t.</p><div style="display:flex;gap:0.30in;align-items:flex-start;break-inside:avoid"><div style="flex:1;min-width:0"><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>Equation:</strong></div></div><div style="flex:1;min-width:0"><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.12in;line-height:1.1"><strong>t =</strong></div></div></div></div>

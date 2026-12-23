@@ -32,14 +32,17 @@ T · Rules and offices
 Today, invented for practice. After unequal access, a state legislature requires schooling for every district.  
 After near misses, a town council funds crossing guards.  
 
-Senate · Article I and Amendment XVII
+Senate · Article I, 1789
 
-State legislatures chose senators in 1789. Voters choose them today.  
-Both groups of senators share lawmaking with the House.  
+State legislatures chose senators. A national bill had to pass the Senate and the House.  
+
+Senate · Amendment XVII, today
+
+Voters choose senators. A national bill must pass the Senate and the House.  
 
 R · Convention notes by Madison, July 12, 1787, with debate context
 
-National funding depended on states. Some wanted stronger national powers. Others feared losing state control.  
+National funding depended on states. Some wanted stronger national powers. Others opposed them.  
 Proposals included seats by population or equal state votes.  
 Davie warned North Carolina would refuse union below a three-fifths count of enslaved people.  
 Other delegates opposed counting them for representation.

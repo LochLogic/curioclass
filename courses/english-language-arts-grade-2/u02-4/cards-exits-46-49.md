@@ -24,7 +24,7 @@ Each writes the first answer on the ticket. Read later prompts aloud only. Every
 - **s02-X47bv2.** Use the same source. Ask "Which feature shows that trace is a key word?"
 - **s02-X47cv2.** Use the same source. Ask "Which feature tells what the right-hand picture shows?"
 
-Display article A, page 1. Number subheading, bold print and caption 1 to 3. After each ask every child shows the feature number and points to the exact spot. Scan every choice before resetting. Mark E for a wrong route.
+Display article A, page 1. Number caption, subheading and bold print 1 to 3. After each ask every child shows the feature number and points to the exact spot. Scan every choice before resetting. Mark E for a wrong route.
 
 **s02-XF47.** Dictate twice: "Look at the hind legs." Repeat "hind." Say: "Build the word with your letter cards." Everyone reveals at once. Check each row.
 
@@ -40,7 +40,7 @@ Each writes the first answer on the ticket. Read later prompts aloud only. Every
 ## Day 49
 
 - **s02-X49v2.** Show page 4 of article C. Ask "Which tool gives you the page number for location?"
-- **s02-X49cv2.** Keep page 4 in view. Ask "Which icon takes you to the part about tracks?"
+- **s02-X49cv2.** Keep page 4 in view. Ask "Which icon takes you to the part about footprints and other marks animals left?"
 - **s02-X49b.** Invented for practice. Read aloud twice: "Index: labels, page two; tracks, page four. Menu: bag icon, Labels; paw icon, Tracks. Glossary: label, a note naming something." Ask "Which tool tells you what the word label means?"
 
 Display article C, page 4. Ask about location, then tracks, then read the invented tools card twice for label. Each child points on a copy and raises a matching tool or icon card. Scan every choice before resetting. Mark E for a wrong route.

@@ -32,6 +32,6 @@ Accept the child's own communication aid or private phrase. Name picture words w
 
 **sc2-X64f.** Two new cards, invented for practice: a bar of soap, and a plumber fixing a sink for a family. Mark: put a token on the service.
 
-**sc2-X64g.** Two new cards, invented for practice: a pretend mender paid by a shoemaker to fix a shoe press, and customers paying at the shoemaker's counter. Spoken: The shoemaker pays the mender. Where does the shoemaker get the money?
+**sc2-X64g.** Two new cards, invented for practice: a pretend mender paid by a shoemaker to fix a shoe press, and customers paying at the shoemaker's counter. Spoken: The shoemaker pays the mender. Where does the shoemaker get the money? Tell who pays the shoemaker, and what they are paying for.
 
 **sc2-X64h.** A new calendar card, Memorial Day, its name read aloud, with a folded flag drawn on it. Spoken: Who does Memorial Day remember?

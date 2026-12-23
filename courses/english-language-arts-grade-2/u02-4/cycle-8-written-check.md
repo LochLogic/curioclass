@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 2.4
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Cycle 8 written check (day 47, 15 minutes, unscored)
 

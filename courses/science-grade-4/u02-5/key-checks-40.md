@@ -39,7 +39,7 @@ Wrong: Only the made truck is needed, with no natural resource. Error x.
 
 Answer: Drilling can clear vegetation, changing land habitat. Transport spills contaminate soil or water. Source B supplies effects; Source A connects the oil supply to transport fuel. Possible effects, not every well or ship.
 
-Look for: Look for extraction and transport causal links joining Source A use with Source B effects.
+Look for: Look for one extraction link and one transport link, each from cause to effect, from Source B.
 
 Wrong: Extracting and moving oil never affect surroundings. Error K.
 

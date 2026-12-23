@@ -21,7 +21,7 @@ One cell stands for one hundredth of all freshwater. Label fresh lakes 0.26 of a
 
 Written exit. Oral statement paragraph 2; both day 125 display captions.
 
-Warmer conditions and dry soils meant earlier, lower runoff, and managers responded basin by basin. The global grids use different wholes: the pale part of the all-water grid includes some salt water, so it cannot tell how much freshwater reaches a basin. Give two supported ideas using the speech and display.
+Warmer conditions and dry soils meant earlier, lower runoff, and managers responded basin by basin. The global grids use different wholes: the pale part of the all-water grid includes some salt water, so it cannot tell how much freshwater reaches a basin. Accept any two true ideas, one from the talk and one from the display, such as these.
 
 - Error A. All pale cells count freshwater.
 - Error AS. Low runoff made the western climate hotter.
@@ -30,7 +30,7 @@ Warmer conditions and dry soils meant earlier, lower runoff, and managers respon
 
 Written exit. A city water manager sentence 2; A federal researcher sentences 1 and 2.
 
-Both describe scarcity. Entsminger reports that southern Nevada used less water despite population growth. Stern emphasizes unusually dry years across western states. City savings and regional drought can happen at the same time.
+Both accounts concern water in a dry time, and their focus differs. Entsminger reports that southern Nevada used less water despite population growth. Stern emphasizes unusually dry years across western states. Saying that city savings and regional drought can happen together is welcome but not needed.
 
 - Error A. The city's population figures show how dry the western states were.
 - Error V. Both people gave accounts.
@@ -39,7 +39,7 @@ Both describe scarcity. Entsminger reports that southern Nevada used less water 
 
 Written exit. A farmer and rancher sentences 3–5; Colorado River Indian Tribes sentences 4–6.
 
-O'Toole's valley benefited from an earlier reservoir, evidence for improving storage. The nation's choice to leave farmland unused kept water in Lake Mead, evidence for voluntary conservation and its ability to make decisions about its own water.
+O'Toole's valley benefited from an earlier reservoir, evidence for improving storage. The nation's choice to leave farmland unused kept water in Lake Mead, evidence for voluntary conservation and its ability to make decisions about its own water. Any one point is enough for the farmland, such as voluntary agreements, the nation’s say over its water or wider participation.
 
 - Error A. The earlier reservoir shows leaving fields idle worked.
 - Error V. The accounts are O’Toole and Flores.

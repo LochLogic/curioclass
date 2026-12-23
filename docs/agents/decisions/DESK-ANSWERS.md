@@ -3004,3 +3004,6 @@ lanes", "The lanes") and ENGINES.md.
 - **PE and arts marking words** (Cory, 2026-12-22, card q-pe-mark-words-1): the PE progression notes for kindergarten to
   grade 2 change to "shown, shown with help or not yet seen", nothing else in them. The card counted 5 rows; there are 6.
   Done with the next edit that reopens the PE scope (L240). The arts rows stay as they are for now.
+- **Units not written yet are skipped by plan.py** (the lead, 2026-12-22): a unit is skipped only when it has no
+  parts.csv row, every items.csv row it has is a readiness question, and it has no day page. The last day of a unit
+  gives readiness questions for the next, which made every day of the unwritten unit fail as "no exit question".

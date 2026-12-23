@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 3.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards for the teacher, days 92 to 95
 
@@ -20,7 +21,7 @@ Each child shows the selected slip and points to its line on the article. Check 
 ## Day 93
 
 - **s03-X93.** This card is invented for practice. Show the source line: "Some flowers open early in the morning, and bees visit them then." Show the note: "Bees visit flowers late in the evening." Say: "Does the note match the source?"
-- **s03-X93b.** Same card. Say: "Which word would you change in the note?"
+- **s03-X93b.** Same card. Say: "Which words in the note would you change, and to what?"
 - **s03-X93c.** Same card. Say: "Say a true note from the source line, in your own words, and say where it came from."
 - **s03-X93F.** Say "fudge." Read "I cut the fudge." Repeat "fudge." Write the word you hear. Child slip: Write the missing word. I cut the ____.
 

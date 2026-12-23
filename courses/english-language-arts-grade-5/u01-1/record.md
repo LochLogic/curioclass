@@ -47,4 +47,4 @@ Student ______________________________________
 | 41C language, continued | ____________________________________ | __________________ |
 | 41D–41E saved word and reading records | ____________________________________ | __________________ |
 
-Write an item suffix with each score. Copy the second page for additional criteria or oral turns. Keep the revised essay, note, monologue and reading samples with dated feedback.
+Write an item suffix with each score. 41E repeats 40E. Score it once. Copy the second page for additional criteria or oral turns. Keep the revised essay, note, monologue and reading samples with dated feedback.

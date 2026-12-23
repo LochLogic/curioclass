@@ -39,7 +39,7 @@ ___________________________________________________________
 
 ## 4
 
-How does each story teach that lesson in its own way? Use one detail from each story.
+How does each story teach that lesson in its own way? Use one detail from each story. Then tell how the ways differ.
 
 | Detail from The Spare Light | Detail from The Last Ribbon |
 | --- | --- |
