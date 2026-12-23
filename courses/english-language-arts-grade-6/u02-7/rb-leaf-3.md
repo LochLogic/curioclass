@@ -28,7 +28,7 @@ Now turn over the slip, or open a dictionary.
 
 The clerk in Vale also keeps a **pluviograph** (PLOO-vee-uh-graf), which left a climbing line on paper as the rain came down.
 
-**New word.** Use a word part you know to work out the word in bold.
+**New word.** Close the dictionary. Use a word part you know to work out the word in bold.
 
 | Word part I know | What the part means | What the word means here |
 |---|---|---|

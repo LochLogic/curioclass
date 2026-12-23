@@ -17,7 +17,7 @@ You are doing the reading the class did last time. Work alone. Keep the article 
 | 11 to 21 | Open envelope 2 and answer. Put the leaf in the folder and close it. |
 | 21 to 35 | Open envelope 3 and answer. Put the leaf in the folder and close it. |
 | 35 to 45 | Open envelope 4. Write your guesses, then turn over the slip. Star one sentence. Your teacher will come and hear it. |
-| 45 to 50 | Put everything in the folder. Join the class for the exit ticket. |
+| 45 to 50 | Put everything in the folder. If your article was *Which baskets qualify?*, join the class for the exit ticket. If it was *The traveling rule*, read your choice book. Your exit ticket comes tomorrow. |
 
 When a leaf is in the folder, it stays there. If you finish early, look back at the article for something you missed.
 
