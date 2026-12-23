@@ -2,40 +2,36 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:5
 RIPPLE: none
 
-The spoken picture names now match the panel pictures and give no answer. Each choice row still holds one sound picture beside wrong ones, with room for a child's own idea.
+The assessment now reads Kai's three reasons as claims, names pencils by more and fewer germs, and trims the wash choices. Both reading places, class and home, say the same thing. Nothing tells a child a wrong rule: the untrue reason is one of three to choose from.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No finding. | None. |
+| courses/health-grades-k-to-2/u01-1/d005.md:38 and :63 | SOFT | A child may hear the untrue reason, “Clean-looking hands have no germs”, as something the teacher is saying. | Put “One of these reasons fits. Listen to all three.” before the reasons, in both places. |
 
-Counts: FIRM 0, SOFT 0.
+## Counts
 
-For the layer above: Nothing.
+FIRM 0, SOFT 1.
 
-For the lower layers: Nothing.
+## For the layer above
 
-Checked:
+None.
 
-- Files on disk against the packet: 4 of 4 changed lines found in the files as the packet gives them.
-- 5 + 15 + 5 + 5 = 30. Items 2 + 4 + 3 + 3 + 3 = 15. Scan 30 x 8 s = 4 minutes. Marking 30 x 40 s = 20 minutes.
-- Teacher prose 449 (assessment cap 500), home 136, before class 29, student 16.
-- The names at d005.md:35 to 38 were set against panels.md by eye. They match in order.
+## For the lower layers
 
-| Item | (1) Taught before it is asked | (2) Not copyable: what is in view at the exit |
+None.
+
+## Checked
+
+Assessment parts 2 + 4 + 3 + 3 + 3 = 15 minutes. Day 5 + 15 + 5 + 5 = 30.
+
+| Exit touched | Taught | Not copyable (where looked) |
 |---|---|---|
-| 2a to 2d | d002.md:35, practiced on day 4 | Aids cleared d005.md:28. Wash pictures are out of order. |
-| 3a to 3d | d002.md:33, d003.md:31 | Same sheet, mixed pictures |
-| 4a | d004.md:37 | No calm step in the scene |
-| 4b, 4c | d004.md:35 | Mixed pictures |
-| 5 | d002.md:33 | Scene says only that Kai sits down without washing |
+| E2, E3 wash and pencils | courses/health-grades-k-to-2/u01-1/d002.md:33; courses/health-grades-k-to-2/u01-1/opener.md:20 | Student page and the spoken lines: every effect is offered beside others, none is marked |
+| E5 Kai | courses/health-grades-k-to-2/u01-1/d002.md:33 and d003.md:59 (clean-looking hands can carry germs) | Student page and lines 38, 63: three reasons, no cue to the right one |
 
-Health and safety lines whose words changed:
+## Late leans
 
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| d005.md:35, scrub picture | rubbing all over including backs, between fingers and under nails | rubbing all over (the full method stays taught at d002.md:35) | kept |
-| d005.md:37 | following a story | paying attention | kept |
-| d005.md:38 | Describe looking at hands, washing with soap or a bedtime book. | Name hand and eye, soap and hand with fewer germs, lamp and book. | kept |
+None.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:5": {"courses/health-grades-k-to-2/u01-1/d005.md": "776ea496401d51e0"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:5": {"courses/health-grades-k-to-2/u01-1/d005.md": "d8812a13e041ebec"}} -->

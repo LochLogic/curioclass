@@ -16,13 +16,13 @@ Adult only. Say “These stories are made up for practice. Work alone. You can d
 
 **emi.md** Smoke drifts through an open window at Emi's school. The class holds story circle in another wing, away from that window. **2**  “How could moving help Emi and the whole circle?”
 
-**niko.md** At a street play day, adults close one block to cars before children play. Niko plays there. **3**  “How does closing the block help everyone playing there?”
+**niko.md** At a street play day, adults close one block to cars before children play. Niko plays there. **3**  “How does closing the block help keep everyone playing there safe?”
 
-**tess.md** Tess stays awake late making a paper lantern and has to get up at the usual time. **4a**  “What about Tess's night could change the next morning?” **4b** Refer to the child’s night mark. “How might that make Tess feel?”
+**tess.md** Tess stays awake late making a paper lantern and has to get up at the usual time. **4a**  “Think about bedtime and getting up. What changed for Tess that night?” **4b** Refer to the child’s night mark. “How might that make Tess feel?”
 
 **imagine.md** Imagine that same night. Keep it made up. **5** Leave the Tess pictures visible and cover both responses. “How could this touch you if it happened?”
 
-**ava.md** Ava is hungry and thirsty before music practice. Here are crackers, an orange, toast and water. All are fine for Ava. Everything is available for both choices. **6a**  “What snack could Ava have?” **6b** Refer to the first selection. “What might that do for Ava?” **6c** Cover the first pair of marks. Allow a private look back. Keep all food pictures visible. “What different snack could Ava have?” **6d** Refer to the second selection. “What might this one do?”
+**ava.md** Ava is hungry and thirsty before music practice. Here are crackers, an orange, toast and water. All are fine for Ava. Everything is available for both choices. **6a**  “What could Ava pick to eat or drink?” **6b** Refer to the first selection. “What might that do for Ava?” **6c** Cover the first pair of marks. Allow a private look back. Keep all food pictures visible. “What different choice could Ava make?” **6d** Refer to the second selection. “What might this one do?”
 
 **club.md** The garden club has bread and chickpeas for visitors. **7**  “What could you add for more kinds of food?”
 

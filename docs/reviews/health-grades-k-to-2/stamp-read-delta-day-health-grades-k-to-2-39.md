@@ -2,33 +2,36 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:39
 RIPPLE: none
 
-Two spoken lines changed. "Just another child" lost its slant, and "Jo may choose" no longer hands over the answer.
+The changes are the spoken lines of rows 9 and 12 and the pictures of rows 6, 7, 10, 11 and 12. Row 9 no longer calls the teacher trusted, and row 12 no longer says Jo may choose, so neither line gives its answer. The pictures match the lines read aloud and the keys. The file on disk holds every "+" line of the packet.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/health-grades-k-to-2/u07-1/d039.md:49 | SOFT | The key (items.csv:374) speaks of an "open choice between the two offered designs". The line no longer says the designs are offered to Jo. In teaching, the free choice was marked by an open invitation (d036.md:55). Most children will still see there is no danger here. | Use “Two cup designs are on Jo's tray. Child alone or grown-up needed.” |
+| courses/health-grades-k-to-2/u07-1/d039.md:123, 145, 149 | SOFT | The same round mark sits on the refused cup (row 6), a cup to sort (row 11) and a design (row 12). The spoken line settles each. | None now. Note it for the picture review at the end. |
 
-**Counts.** FIRM 0, SOFT 1.
+Counts: 0 FIRM, 1 SOFT
 
-**For the layer above.** none.
+For the layer above: none.
 
-**For the lower layers.** none.
+For the lower layers: none.
 
-**Checked**
+## Checked
 
-Page caps: frame.md gives no number (its lines 98 to 112 only say children read nothing alone beyond a pictured word card), so the numbers used are DEFAULTS.md:5 and :7, 450 teacher words and 60 student words, counted with scripts/lesson.py (At home block apart). Teacher 442, student 58. Minutes 2+20+3+5=30. Rows 7 x 2 + 6 x 1 = 20. Tally 30 s + 30 x 5 s = 3 min. Six observed x 45 s across rows 6 to 11. Rows items.csv:363 to 377, wrongs.csv:248 to 262 and handbacks.csv:171 to 183 agree.
+- Day: 2 + 20 + 3 + 5 = 30 minutes. Assessment: 7 rows x 2 + 6 rows x 1 = 20. Tally: 30 seconds + 30 sheets x 5 seconds = 3 minutes. Six observed, one per row, 45 seconds inside each row's minute or more.
+- Teacher prose 442 words by lesson.py's count; cap 500.
+- days.csv `shows` names the same 13 items; the keys in items.csv agree with the pictures and lines.
 
-Health and safety lines whose words changed:
-
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| d039.md:46, trusted adult | Trusted teacher or just another child. | Trusted teacher or another child. | Kept. |
-| d039.md:49, own choice | Jo may choose either cup design. | Jo's cup comes in two designs. | Kept. Still a free choice. |
-
-| Question | Taught before it is asked (file:line) | Places looked at the exit, and result |
+| Exit item changed | Taught or practiced before (file:line) | Not copyable: places looked |
 |---|---|---|
-| E39i, whom should Mel ask | u07-1/d033.md:45, 51, 55 | Both sides of the sheet, scenes covered row by row, cards and feedback hidden at d039.md:22. Picture shows both people. Clear. |
-| E39l, who can pick the design | u07-1/d036.md:39, 55 to 61 | Same places. Row 13 (illness, a grown-up) is covered until after row 12. Clear. |
+| sC-E39f reply to pressure | courses/health-grades-k-to-2/u07-1/d035.md, "Teach: rough game" ("Stop. I'm done." then move away) | Row 6, the other rows (covered), line 43. No mark on the right bubble. |
+| sC-E39g keep telling | u07-1/d035.md, "Teach: rough game" (coach busy, move to a teacher) | Row 7, line 44. Two neutral choices. |
+| sC-E39i whom to ask | u07-1/d033.md:45 and 51 | Row 9, line 46. "Trusted" is gone. |
+| sC-E39j what to say | u07-1/d033.md:47 | Row 10, line 47. All three are calls. |
+| sC-E39k worry and ask | u07-1/d034.md:45, d037.md:38 | Row 11, line 48. All three are calls. |
+| sC-E39l child or adult | u07-1/d036.md:33 and 55 to 61 | Row 12, line 49. "May choose" is gone. |
+
+Step cards are away (Before class, line 22). The ribbon counter model comes after collection.
+
+Late leans: none printed for this course.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:39": {"courses/health-grades-k-to-2/u07-1/d039.md": "e95c9446efd5395d"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:39": {"courses/health-grades-k-to-2/u07-1/d039.md": "2996a4fad7e57653"}} -->

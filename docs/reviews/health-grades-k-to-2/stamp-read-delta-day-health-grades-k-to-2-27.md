@@ -2,37 +2,30 @@ STATUS: PASS
 Line: delta day:health-grades-k-to-2:27
 RIPPLE: none
 
-Five lines were cut back so the scene no longer states the answer. A child can still work each one out from the picture and earlier teaching, and the keys fit.
+The changed lines take answers out of the scene lines (rows 4, 5 and 9) and out of the door story. The file matches the packet. The day can be taught as written, agrees with its row in days.csv, and holds nothing unsafe for a child.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No fault found in the change or what it touches | none |
+| courses/health-grades-k-to-2/u05-1/d027.md:118 | SOFT | Mai, a grown-up, is drawn exactly like Dev, the child at line 104. Paz is drawn exactly like Jo, the child at line 108. The spoken line does say "Two grown-ups are near". | Draw Paz and Mai with a grown-up mark, such as a white badge on the shirt. |
 
-**Counts.** FIRM 0, SOFT 0.
+Counts: FIRM 0, SOFT 1.
 
-**For the layer above.** none.
+For the layer above: none.
 
-**For the lower layers.** none.
+For the lower layers: none.
 
-**Checked**
+Checked
+- Minutes: 2 + 20 + 3 + 5 = 30. Rows: 2 at 4 min, 4 at 2 min, 4 at 1 min = 20. Row turns: 2 x 45 s = 90 s inside 2 min. Collection: 30 s + 30 x 5 s = 3 min. Return: 30 x 45 s = 22.5 min, stated as 23.
+- Signs, looked at on all ten rows: the open hand is only keeping safe, the ear only listening, the book only reading, the arrows only helps and hurts. The washing tiles use a different, flat hand. The scattered blocks lie between two path lines.
+- Rows 4, 5, 7 and 9 and the door story agree with items.csv and wrongs.csv.
 
-Page caps: frame.md gives no number (its lines 98 to 112 only say children read nothing alone beyond a pictured word card), so the numbers used are DEFAULTS.md:5 and :7, 450 teacher words and 60 student words, counted with scripts/lesson.py (At home block apart). Teacher 437, student 54. Minutes 2+20+3+5=30. Rows 4+4 + 2+2+2+2 + 1+1+1+1 = 20. Tally 30 s + 30 x 5 s = 3 min. Rows items.csv:226 to 235, wrongs.csv:145 to 154 and handbacks.csv:129 to 138 agree. The hand sign is first in the spoken order (d027.md:43) and "on the left" in the key (items.csv:231).
-
-Health and safety lines whose words changed:
-
-| Line | Before | After | Meaning |
-|---|---|---|---|
-| d027.md:41, sun | It's too bright. I'd like some shade. | It's too bright. | Kept. Shade, a hat or any easing act still counts (items.csv:229). |
-| d027.md:42, helper | Mai closes the path so nobody bumps into the cart | Mai closes the path | Kept. The child now supplies the reason. |
-| d027.md:46, water | Tia is thirsty after singing. Tia drinks plain water. | Tia finishes singing. Tia drinks plain water. | Kept. Thirst or replacing water still counts (items.csv:235). |
-| d027.md:55, listening adult | One adult listens | One adult hears all about it | Kept. |
-| d027.md:68, at home | The adult who listens | The adult who helps | Kept. |
-
-| Question | Taught before it is asked (file:line) | Places looked at the exit, and result |
+| Exit touched | Taught at | Copyable? Places looked |
 |---|---|---|
-| E27d, kindness for Oz | u03-1/d017.md:37; shade at u02-1/d009.md:43 to 45 | Side 1 and Side 2 pictures, sign cards, tiles. The picture is labelled “Oz in the sun” and offers no shade. Clear. |
-| E27e and E27f, helper and sign | u04-1/d019.md:35 | Same places. Row 6 names three signs and links none to Mai. Clear. |
-| E27i and E27j, water | u02-1/d007.md:35 | Same places. No line now says thirsty. Clear. |
+| sC-E27d | u03-1/d017.md:45 | No. Row 4 line, picture, blank box |
+| sC-E27e | u04-1/d019.md:35 | No. Row 5 line and picture. Row 6 is still covered |
+| sC-E27g | u04-1/d021.md:39 | No. Row 7 line and picture |
+| sC-E27i | u02-1/d009.md:37 | No. Row 9 line and picture |
+| sC-E27j | u02-1/d007.md:35 | No. Row 9 no longer says thirsty |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:health-grades-k-to-2:27": {"courses/health-grades-k-to-2/u05-1/d027.md": "5c9582e96b30086c"}} -->
+<!-- read-hashes {"day:health-grades-k-to-2:27": {"courses/health-grades-k-to-2/u05-1/d027.md": "f0cef9332dca2404"}} -->

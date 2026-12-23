@@ -35,7 +35,7 @@ Show one kind thing you'd do for Teo.
 
 ## 6
 
-How might those words make Teo feel?
+How might the classmate’s words make Teo feel?
 
 ## 7
 
