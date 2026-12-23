@@ -2980,3 +2980,6 @@ lanes", "The lanes") and ENGINES.md.
 - **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
 - **Correction, grade 4 math sub-ready days** (the lead, 2026-12-22, L42): one per unit and 9 units, so 9 a year. The
   2026-11-12 naming entry's 18 is wrong; the glossary was right.
+- **Units not written yet are skipped by plan.py** (the lead, 2026-12-22): a unit is skipped only when it has no
+  parts.csv row, every items.csv row it has is a readiness question, and it has no day page. The last day of a unit
+  gives readiness questions for the next, which made every day of the unwritten unit fail as "no exit question".
