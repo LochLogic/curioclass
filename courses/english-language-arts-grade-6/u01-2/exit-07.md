@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 (2) A dancer tripped on the long hem in rehearsal.
 (3) Tavi shortened the hem and turned the costume inside out to check for loose thread.
 
-**RL.6.2.** What theme does Tavi’s changed way of working support? Explain by quoting what Tavi does after the dancer trips.
+**RL.6.2.** How does a quotation about Tavi’s changed way of working support a theme?
 
 | Your answer |
 |---|

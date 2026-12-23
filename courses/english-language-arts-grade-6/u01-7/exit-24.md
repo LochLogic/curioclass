@@ -4,22 +4,20 @@ course: english-language-arts-grade-6
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only in Exit ticket on day 24. Use the large-print or accessible copy of the same words.
+teacher_note: Hold for day 24 Exit ticket. Print one half slip per student. Collect the first response.
 ---
-# Day 24 exit ticket
-
-Name: ____________________________    Date: ______________
+# An account for the volunteer
 
 You and Jo made a label for your own box. The volunteer gave it to you alone.
 
-Jo and ______________ made this label.
+Which first-person pronouns fit the first three blanks?
 
-The volunteer handed it to ______________.
+Jo and __________ made this label.
 
-The label is ______________.
+The volunteer handed it to __________.
 
-I ______________ wrote my name on it.
+The label is __________.
 
-**L.6.1a.** Which first-person pronouns fit the first three blanks? Write them on the lines.
+Which pronoun fills the last blank to emphasize who wrote the name?
 
-**L.6.1b.** Which pronoun fills the last blank to emphasize who wrote the name? Write it on the line.
+I __________ wrote my name on it.

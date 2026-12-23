@@ -4,11 +4,9 @@ course: english-language-arts-grade-6
 unit: 1.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only in Exit ticket on day 20. Use the large-print or accessible copy of the same words.
+teacher_note: Hold for day 20 Exit ticket. Print one half slip per student. Collect the first response.
 ---
-# Day 20 exit ticket
-
-Name: ____________________________    Date: ______________
+# The packing notebook
 
 (1) A delivery team kept guessing which bundle held the fragile jar.
 
@@ -16,14 +14,18 @@ Name: ____________________________    Date: ______________
 
 (3) She traced a lopsided star in the notebook and found its twin on one bundle.
 
-**RL.6.2.** What theme can you support with a detail about Enid’s choice?
+What theme can you support with a detail from Enid’s final choice?
 
-| Theme and detail |
-|---|
-| <br><br><br><br><br><br>&nbsp; |
+____________________________________________________________________________
 
-**RL.6.3.** What last action would follow Enid’s choice?
+____________________________________________________________________________
 
-| Last action |
-|---|
-| <br><br><br><br>&nbsp; |
+____________________________________________________________________________
+
+What last action would follow Enid’s choice?
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________

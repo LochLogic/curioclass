@@ -4,51 +4,49 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Room set. Print six copies, single-sided, and cut by number and share in twos on day 32. Key: 1, the stands went into the closet. 2, at noon. 3, the second statement. 4, clumsily. 5, test the latch, then hang the door. 6, the lamp outside the open room. 7, the note about the side stairs.
+teacher_note: Run parallel repairs. Hand a student just the slip that fits their first answer before the independent earlier-answer revision.
 ---
 # Day 32 reading repair slips
 
-### 1. Find the exact words
+### Find the exact action
 
-Sela stacked the folded tables beside the gym door. Rin carried the coat stands to the closet.
+Sela stacked the folded tables beside the stage. Rin carried the music stands to the closet.
 
-What went into the closet? Put a finger on the words that tell you.
+Underline the words that tell what went into the closet.
 
-### 2. Stay with what was checked
+### Match a conclusion to its evidence
 
 The custodian measured the inside temperature at noon. A note says the building stayed that warm all night.
 
-When was the measurement made? What can the note not know?
+Mark the words that tell when the measurement was made.
 
-### 3. Say something about people
+### Test a statement about what matters
 
 The sign painter left space for an arrow. A visitor could find the stairs after the arrow went up.
 
-Which statement do both actions support? Tell your partner why.
+Choose the statement the actions support. Circle it.
 
 - Signs use paint.
 - A small mark can help someone find the way.
 
-### 4. Keep what happened
+### Keep what happened
 
-Lee clumsily scraped the wet paint off the bench.
+Lee clumsily scraped the wet paint off the bench. Underline the word that judges the action.
 
-Which word judges Lee? Say the sentence without it.
+### Keep events in order
 
-### 5. Put it in order
+After the crew tested the latch, they hung the door. Write 1 for the first action and 2 for the next.
 
-After the crew tested the latch, they hung the door.
+___ Hung the door.  ___ Tested the latch.
 
-What came first? Which word told you?
-
-### 6. Say what the detail does
+### Explain what a detail does
 
 The new hallway had no signs. Abdul set a lamp outside the open meeting room.
 
-What does the lamp do for somebody who has just come in?
+Mark the action that would help someone find the meeting.
 
-### 7. Pick what helps
+### Pick a relevant detail
 
-One note gives the color of the lobby. Another says the side stairs are closed.
+One note gives the color of the stage. Another says the side stairs are closed.
 
-You need to decide where to enter. Which note do you read, and why?
+Circle the note you would read to decide where to enter.

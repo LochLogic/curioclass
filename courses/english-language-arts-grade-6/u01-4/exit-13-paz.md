@@ -17,7 +17,7 @@ A slash shows where a phrase ends.
 
 **Read aloud.** Read both sentences aloud in phrases.
 
-**Write.** How would you summarize what Paz does without judging it?
+**Write.** How would you summarize Paz’s response without judging it?
 
 | Your summary |
 |---|

@@ -4,27 +4,70 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Seal until day 31. This is the third answer leaf. The first two are the day 31 student page.
+teacher_note: Seal until day 31. The record-only components use existing evidence and have no response box.
 ---
-# Third leaf
+# Day 31 response sheet
 
-Name: ____________________________    Date: ______________
+Use The Rest, High-water marks and the rehearsal grid. Keep your citations with your answers.
 
-**My theme, copied from question 5** _______________________________________
+**C1a.** Where do the musicians rehearse? Cite the paragraph.
 
-______________________________________________________________________
+____________________________________________________________________________
 
-**8. How do Dev’s silent beats support your theme? Cite a detail.**
+____________________________________________________________________________
 
-| |
-|---|
-| <br><br><br><br><br><br><br>&nbsp; |
+**C1b.** Why do you think Dev counts silent beats? Cite a detail.
 
-**9. How can the excerpt and map help the musicians choose a rehearsal room, and what can they not promise? Cite both.**
+____________________________________________________________________________
 
-Show where each idea comes from: a paragraph, the grid, the key or the caption.
+____________________________________________________________________________
 
-| |
-|---|
-| <br><br><br><br><br><br><br><br><br>&nbsp; |
+**C2a.** What do high-water marks establish? Cite the excerpt.
 
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+**C2b.** Can one survey show that the uphill room has never flooded? Cite the excerpt and map.
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+**C3a.** What theme do two of Dev’s actions support?
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+**C3b.** How would you summarize the story without giving your opinion?
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+**C4.** How does Dev’s response to the flute change from the first rehearsal to the concert?
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+**C5.** How do Dev’s silent beats support your theme? Cite a detail.
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+**C6.** How can the excerpt and map help the musicians weigh a rehearsal room? Cite both.
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________

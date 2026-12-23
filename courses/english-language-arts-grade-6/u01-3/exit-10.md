@@ -14,13 +14,13 @@ Name: ____________________________    Date: ______________
 (2) Jo said two labels were guesses.
 (3) Tari moved those photographs to a table headed Questions.
 
-**Writing slip.** How would you summarize all three sentences about the photographs without giving your opinion?
+**Writing slip.** What happened to the photographs, in your own neutral summary?
 
 | Your answer |
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**Partner card.** What do you make of Tari’s choice? Point to a sentence, take turns, and add a reason or a question.
+**Partner card.** What do you make of Tari’s choice?
 
 Talk first. Then write what your partner meant, and read it back to them.
 

@@ -13,7 +13,7 @@ If an independent response is still missing after the block, date it and carry t
 | Part | Key and look-for |
 |---|---|
 | A | We, subjective. Us, objective. Ours, possessive. |
-| B | “The twins themselves mixed the dye.” Themselves emphasizes the twins. Accept “The twins mixed the dye themselves.” |
+| B | “The twins themselves mixed the dye.” Themselves emphasizes the twins. |
 | C | “We wanted” keeps both walkers as the speakers. “Their paddles” matches the plural owners. |
 | D | “The strap tore when the badge caught on it.” Accept any unambiguous equivalent. |
 | E | Report a different completed task with “did.” The minutes give a reference for a completed action. |

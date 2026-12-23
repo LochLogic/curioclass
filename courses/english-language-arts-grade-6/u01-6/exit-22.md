@@ -4,18 +4,18 @@ course: english-language-arts-grade-6
 unit: 1.6
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only in Exit ticket on day 22. Use the large-print or accessible copy of the same words.
+teacher_note: Hold for day 22 Exit ticket. Print one half slip per student. Collect the first response.
 ---
-# Day 22 exit ticket
-
-Name: ____________________________    Date: ______________
+# The photograph and envelope
 
 (1) A visitor offered a photograph to help identify an uncertain date.
 
-(2) The club checked the postmark on its envelope.
+(2) The club checked its stamped envelope.
 
-**W.6.3e.** What ending follows from what the envelope can show, and includes a detail you could see, hear, or feel?
+What ending follows the investigation and includes a detail you could see, hear, or feel?
 
-| Your ending |
-|---|
-| <br><br><br><br><br><br><br><br><br><br><br><br><br><br>&nbsp; |
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________

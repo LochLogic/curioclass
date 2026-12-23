@@ -4,35 +4,26 @@ course: english-language-arts-grade-6
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Side 2 of the day 24 student page holds this page. Use the full page for large print or for a writer who needs more room. Students fill the first table on day 24, the second part on day 25 and the last part on day 26.
 ---
-# Language reference
+# Sentence roles and wording for a meeting
 
-**Writer** ______________________________
+| Job in the sentence | Form to check | Line and location from the novella |
+|---|---|---|
+| Subject | Subjective | __________________________ |
+| Object | Objective | __________________________ |
+| Belonging | Possessive | __________________________ |
+| Emphasis | Intensive | __________________________ |
 
-**Jobs a pronoun can do** (day 24)
+**Kit’s note**
 
-| Its job | Name of the form | Words I found | A line that shows it, and its chapter |
-|---|---|---|---|
-| Does something | subjective | <br><br>&nbsp; | <br><br>&nbsp; |
-| Receives it, or comes after a word like *to* | objective | <br><br>&nbsp; | <br><br>&nbsp; |
-| Shows whose it is | possessive | <br><br>&nbsp; | <br><br>&nbsp; |
-| Puts weight on a name already there | intensive | <br><br>&nbsp; | <br><br>&nbsp; |
+The word __________________ points to __________________.
 
-**A pronoun in my own story that could point two ways** (day 25)
+**Choosing words for a meeting**
 
-My line ____________________________________________________________________
+| To a peer | In a meeting note |
+|---|---|
+| We was keeping that board. | We were keeping that board. |
 
-The name I mean ___________________   My clearer line _________________________
+**The audience I chose** _________________________________________
 
-____________________________________________________________________________
-
-**Checking my words for a reader I don't know well** (day 26)
-
-Who will read it _____________________________________________________________
-
-A line I trust, and where I found it _____________________________________________
-
-____________________________________________________________________________
-
-What I checked against it _____________________________________________________
+**A wording choice I checked** ___________________________________

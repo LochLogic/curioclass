@@ -25,7 +25,7 @@ North is at the top.
 
 **Map in reading order.** North row: orchard with a ring, then mill. South row: footbridge, then boathouse with a ring.
 
-**RI.6.1.** Which marked site had deeper water? Tell how you know.
+**RI.6.1.** Which marked site had deeper water?
 
 | Your answer |
 |---|

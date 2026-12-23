@@ -4,22 +4,24 @@ course: english-language-arts-grade-6
 unit: 1.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only in Exit ticket on day 19. Use the large-print or accessible copy of the same words.
+teacher_note: Hold for day 19 Exit ticket. Print one half slip per student. Collect the first response.
 ---
-# Day 19 exit ticket
-
-Name: ____________________________    Date: ______________
+# A moment behind the curtain
 
 I called from behind the curtain. Fen answered. I let go of the rope.
 
-**W.6.3b.** How would you slow the moment before the rope falls using dialogue and a precise detail?
+How would you slow the moment before the rope falls using dialogue and a precise detail?
 
-| Your scene |
-|---|
-| <br><br><br><br><br><br><br><br>&nbsp; |
+____________________________________________________________________________
 
-**W.6.3b.** Which of your added words make the reader wait, and for what?
+____________________________________________________________________________
 
-| Your note |
-|---|
-| <br><br><br>&nbsp; |
+____________________________________________________________________________
+
+What do the words you added make the reader wait for?
+
+____________________________________________________________________________
+
+____________________________________________________________________________
+
+____________________________________________________________________________
