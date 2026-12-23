@@ -2,7 +2,7 @@ STATUS: PASS
 Line: delta unit:library-and-research-skills-grade-2:2
 RIPPLE: none. The section plan, the days, items.csv and errors.csv already say what the changed lines now say.
 
-Every changed passage is right. The minutes, both exit wordings, the item 6 key and error I match the section and the pages. Four older lines now match too: two partner covers with a third corrected alone (line 10), the scale from Size as the error D case (line 65), the print pack's skill cards, cycle pictures and 15 extra book copies (line 93), and prints drafted but untried (line 107).
+Every changed passage is right. The minutes, both exit wordings, the item 6 key and error I match the section and the pages. Four older lines now match too: two partner covers with a third corrected alone (line 10), the scale from Size as the error D case (line 65), the print pack's skill cards, cycle pictures and 15 extra book copies (line 93), and prints drafted but untried (line 107). Day 7's review now uses only the source-kind cards (line 17), and the print pack lists them on day 7, where they first come out. The cycle pictures wait for day 10. The day 10 example of a wrong count (line 65) and the clay page on day 9 (line 93) are right additions.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
@@ -31,8 +31,9 @@ None.
 - Error I: wording, day 12 and source match errors.csv and the section's register add. Error H met on day 12 matches errors.csv. Tracing the outline matches the day 12 repair.
 - Day 8 pack: 15 request pages, 15 sets of eight spines and one shell guide page for each child match the print line. The stop pictures are on the shell guide page.
 - Items 1 to 5, the exit keys for days 7 to 9, the eight books and makers, and the retrieval prompts all agree with the section and items.csv.
-- Print pack: one skill card on day 7 and 15 more on day 8, 15 extra book copies and the cycle pictures on day 10, as in the section and the day pages.
-- Word cap, counted the way unitplan.py describes it: 1,596 words, cap 1,600.
+- Print pack against materials.csv and the day pages: source kinds 7 and 10, skill card one on day 7 and 15 from day 8, clay page 9 and 12, 15 extra book copies on day 10, cycle pictures 10 and 12. "Adds" lists each piece on its first day, so reuse on days 10 and 12 is not a gap. Credit strips are scrap paper, so leaving them out of a print list is right.
+- Error I on day 10: the Track in Stone picture shows three toe marks, so "I see two toes" misreads the answering picture. Same case and letter as the section plan's "Two impressions reported from the correct view (I)."
+- Word cap, counted the way unitplan.py describes it: 1,597 words, cap 1,600.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:library-and-research-skills-grade-2:2": {"docs/courses/library-and-research-skills-grade-2/s02.md": "a9c3b03c09e1db7e"}} -->
+<!-- read-hashes {"unit:library-and-research-skills-grade-2:2": {"docs/courses/library-and-research-skills-grade-2/s02.md": "298e48554b98d2c3"}} -->
