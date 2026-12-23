@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 2.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Release in Exit ticket on day 42. Notes are enough in the second box. Use the large-print or accessible copy of the same words.
+teacher_note: Lay it face down at the end of Partners on day 42. Students turn it over when Exit ticket begins. Notes are enough in the second box. Use the large-print or accessible copy of the same words.
 ---
 # Day 42 exit ticket
 
@@ -21,6 +21,8 @@ Name: ____________________________    Date: ______________
 | <br><br><br>&nbsp; |
 
 **W.6.1b.** Link two details to your claim. Then finish with a conclusion.
+
+Notes are enough in this table.
 
 | Detail | How it supports the claim |
 |---|---|
