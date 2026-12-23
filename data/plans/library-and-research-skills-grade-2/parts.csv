@@ -3,3 +3,9 @@ code,part,verb,text,stretch,unit
 ~AASL.I.A.1,sort,turn,Recognize a question a source could settle.,1,1.1
 AASL.IV.A.2,choice,list,Choose a source kind for the needed detail.,1,1.1
 AASL.IV.A.2,reason,list,Explain how the kind supplies that detail.,1,1.1
+~AASL.IV.B.1,locate,search,Find a named book from its catalog entry.,2,2.1
+~AASL.IV.B.1,another,search,Name another kind of source to try.,2,2.1
+~AASL.IV.B.1,order,search,Put story books in order by the author’s letters.,2,2.1
+~AASL.VI.A.1,stop,use,"Close the page, tell an adult and hear no blame.",2,2.1
+AASL.VI.B.2,credit,name,Name the title and the maker of the work used.,2,2.1
+AASL.VI.B.2,respect,respect,Tell an idea in new words and give its maker credit.,2,2.1
