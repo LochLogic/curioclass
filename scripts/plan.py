@@ -438,8 +438,11 @@ def equal_pairs(fr):
 
 
 def register_letters(course, st):
-    """The letters each section opener of a unit names in its error table, as {section folder: set of letters}."""
+    """The letters each section opener of a unit names in its error table, as {section folder: set of letters}.
+    Course-level questions (stretch C) belong to no unit, so they have no opener."""
     out = {}
+    if not str(st).isdigit():
+        return out
     for op in sorted((ROOT / 'courses' / course).glob('u%02d-*/opener.md' % int(st))):
         t = op.read_text(encoding='utf-8')
         m = re.search(r'## The errors to expect[^\n]*\n(.*?)(?=\n## |\Z)', t, re.S)

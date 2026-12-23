@@ -149,7 +149,8 @@ def test_draw():
             root = Path(d)
             lane = DrawLane(root, unit, directions_tag, exits, clear)
             with patch.multiple(cl, ROOT=root, LANES={'math': ['x']}, claimed=lambda *a: [],
-                                unpassed=lambda *a: ['no read'], keep_awake=lambda *a: None, porcelain=lambda: [], core_units_held=lambda c: (1, 1)):
+                                unpassed=lambda *a: ['no read'], keep_awake=lambda *a: None, porcelain=lambda: [], core_units_held=lambda c: (1, 1),
+                                codex_left=lambda: (None, None)):   # never the real pool: an empty one waits for ever (L264)
                 lane.run()
             return lane.events
 
