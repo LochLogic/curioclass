@@ -19,7 +19,7 @@ Keep the items and their answers out of sight until the assessment is over.
 
 ## Before day 54
 
-Copy packet part A on one side and part B on two sides, at 100 percent. For students who need large print, copy parts A and B on two sides and part C on one side. Set out one sheet of plain paper and a straight edge for each student. Read the day 53 exits the evening before. Cover the wall list and the chart.
+Copy packet part A on one side and part B on two sides, at 100 percent. For students who need large print, copy parts A and B on two sides and part C on one side. Set out one sheet of plain paper and a straight edge for each student. Read the day 53 exits the evening before. Turn the wall list to face the wall.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |

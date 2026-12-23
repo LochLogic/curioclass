@@ -10,7 +10,7 @@ lookfors: E1a=2;E1b=2;E1c=4;E2a=3;E2b=2;E3a=4;E3b=2
 ---
 # Unit 4 Record
 
-This sheet is for the teacher. Keep it in the teacher folder. Sheet 1 is for exit slips, by day. Sheets 2 and 3 are for the day 54 assessment. Use one scale everywhere.
+This sheet is for the teacher. Keep it in the teacher folder. Sheet 1 is for exit slips, by day. Sheet 2 is for the day 54 assessment. Use one scale everywhere.
 
 - **2** means shown, or correct.
 - **1** means partly shown. For an exit, this is the "nearly" pile.

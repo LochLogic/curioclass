@@ -9,7 +9,7 @@ credit: ours
 
 <p style="margin:0 0 .3em">Name <span class="blank" style="width:3in"></span> Date <span class="blank" style="width:1.6in"></span></p>
 
-<div style="break-inside:avoid"><p style="margin:.07in 0 .02in"><b>1.</b> Order each set from least to greatest.</p>
+<div style="break-inside:avoid"><p style="margin:.07in 0 .02in"><b>1.</b> Order each set from least to greatest. Use < two times.</p>
 
 <div style="border-bottom:1px solid #000;height:.55in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>0.3, 0.42 and 0.25:</strong></div>
 

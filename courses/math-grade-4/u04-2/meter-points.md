@@ -39,7 +39,7 @@ credit: ours
 
 <p style="margin:.16in 0">0.7 <span class="blank" style="width:.45in"></span> 0.65 &nbsp;&nbsp;&nbsp;&nbsp; 1.08 <span class="blank" style="width:.45in"></span> 1.1 &nbsp;&nbsp;&nbsp;&nbsp; 0.3 <span class="blank" style="width:.45in"></span> 0.15 &nbsp;&nbsp;&nbsp;&nbsp; 1.36 <span class="blank" style="width:.45in"></span> 1.3</p></div>
 
-<div style="break-inside:avoid"><p style="margin:.07in 0 .02in"><b>5.</b> A student marks 0.15 meter. The student counts the mark at zero as one. Where does the point land?</p>
+<div style="break-inside:avoid"><p style="margin:.07in 0 .02in"><b>5.</b> A student counts 15 hundredths to mark 0.15 meter. The student counts the mark at zero as one. Where does the point land?</p>
 
 <div style="border-bottom:1px solid #000;height:.4in;box-sizing:border-box;padding-top:.11in;line-height:1.1"></div></div>
 

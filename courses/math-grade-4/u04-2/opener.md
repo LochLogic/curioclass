@@ -26,10 +26,10 @@ Keep the Square Board from day 45. Draw a wall chart with three places: ones, te
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
 | 49 | Decimal Names | Square Boards, the chart |
-| 50 | Same Amount, Two Decimals | Square Boards |
-| 51 | Meter Points | A meter stick or a board line |
-| 52 | Order Them | Square Boards, two sheets drawn on the board |
-| 53 | Mixed Names | A board line with 0 and 1 |
+| 50 | Same Amount, Two Decimals | Square Boards, the chart |
+| 51 | Meter Points | A meter stick, a board line and the chart |
+| 52 | Order Them | Boards, Square Boards for the small group, two sheets drawn on the board, the chart |
+| 53 | Mixed Names | Boards, a board line with 0 and 1 |
 
 ## Errors to watch
 

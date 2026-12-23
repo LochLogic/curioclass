@@ -58,7 +58,7 @@ For the teacher only. Show a day’s answers after students have tried the work.
 
 - Problem 1: shop A has 52,400 pencils. Shop B has 48,600 pencils. Round both to the nearest ten thousand. Then round both to the nearest thousand. Key: 50,000 and 50,000; 52,000 and 49,000.
 - Problem 2: which rounding in problem 1 shows that shop A has more? Key: the nearest thousand.
-- Problem 3: estimate 12,180 + 29,900. Round to thousands. Key: 12,000 + 30,000 = 42,000.
+- Problem 3: estimate 12,180 + 39,800. Round to thousands. Key: 12,000 + 40,000 = 52,000.
 - Problem 4: a poster says "About &#95;&#95;&#95;&#95; stickers!" There are 806,300 stickers. Round to the nearest hundred thousand. Key: 800,000.
 - Problem 5: there are 6,480 labels. A worker writes 6,000. To which place did the worker round? How many labels are left out? Key: the thousands place; 480.
 - Finished early: write two numbers that both round to 90,000, to the nearest ten thousand, but are more than 5,000 apart. Key, for example: 86,000 and 94,000.
