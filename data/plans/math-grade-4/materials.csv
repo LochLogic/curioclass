@@ -18,7 +18,7 @@ Unit 1 Record,1,1 2 3 4 5 6 7 8,teacher folder,room,One copy for the teacher. co
 "Practice Key, Section 1.1",1,1 2 3,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u01-1/key-practice.md,no
 "Practice Key, Section 1.2",4,4 5 6 8,teacher folder,room,One copy for the teacher only. courses/math-grade-4/u01-2/key-practice.md,no
 Family note,1,1,goes home,student,"30 copies, English and Spanish. courses/math-grade-4/u01-1/family.md",no
-Wall list,1,1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69,classroom wall,room,One sheet of chart paper. The teacher writes each new word beside a labeled rectangle in class. Turned to the wall for each exit.,no
+Wall list,1,1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74,classroom wall,room,One sheet of chart paper. The teacher writes each new word beside a labeled rectangle in class. Turned to the wall for each exit.,no
 "Exit slip, day 1",1,1,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 2. courses/math-grade-4/u01-1/exit-01.md",no
 "Exit slip, day 2",2,2,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 3. courses/math-grade-4/u01-1/exit-02.md",no
 "Exit slip, day 3",3,3,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 4. courses/math-grade-4/u01-1/exit-03.md",no
@@ -26,7 +26,7 @@ Wall list,1,1 2 3 4 5 6 7 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 2
 "Exit slip, day 5",5,5,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 6. courses/math-grade-4/u01-2/exit-05.md",no
 "Exit slip, day 6",6,6,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 8. courses/math-grade-4/u01-2/exit-06.md",no
 "Exit slip, day 8",8,8,Unit 1 folder,student,"15 pages, two slips to a page. This is the only exit slip that prints. Hold until the exit. Handed back on day 9. courses/math-grade-4/u01-2/exit-08.md",no
-Math folder,1,1 2 3 4 5 6 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46 47 48 49 50 51 52 53 55 57 58 59 60 61 62 63 64 65 66 67 68 69,desks,student,"30, one a student. Students write their names on them on day 1. Practice pages and returned slips go in.",no
+Math folder,1,1 2 3 4 5 6 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 44 45 46 47 48 49 50 51 52 53 55 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74,desks,student,"30, one a student. Students write their names on them on day 1. Practice pages and returned slips go in.",no
 Blank fraction strips,9,9 10 11 12 13 14 15 16 21 22 24 25,table trays,table,"Strips 1 inch wide, all one length: the teacher cuts 220 before day 9, and 60 on day 24 for day 25. No kit: fold paper.",no
 Dry-erase boards,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22 23,desks,student,"30. A sheet protector over card with a dry-erase marker, or scrap paper held up.",no
 Name and Draw,9,9,folder,student,"30 copies, two sides. This sheet is the day 9 student page. courses/math-grade-4/u02-1/name-and-draw.md",no
@@ -195,12 +195,12 @@ Large Number Stories,74,74,math folder,student,"30 copies, two sides. Print at 1
 "Exit slip, day 66",66,66,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-2/exit-66.md Handed back on day 67.",no
 "Exit slip, day 67",67,67,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-2/exit-67.md Handed back on day 68.",no
 "Exit slip, day 68",68,68,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-2/exit-68.md Handed back on day 69.",no
-"Exit slip, day 69",69,69 70,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-2/exit-69.md",no
-"Exit slip, day 70",70,70 71,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-70.md",no
-"Exit slip, day 71",71,71 72,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-71.md",no
-"Exit slip, day 72",72,72 73,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-72.md",no
-"Exit slip, day 73",73,73 74,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-73.md",no
-"Exit slip, day 74",74,74 76,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-74.md",no
+"Exit slip, day 69",69,69,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-2/exit-69.md Handed back on day 70.",no
+"Exit slip, day 70",70,70,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-70.md Handed back on day 71.",no
+"Exit slip, day 71",71,71,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-71.md Handed back on day 72.",no
+"Exit slip, day 72",72,72,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-72.md Handed back on day 73.",no
+"Exit slip, day 73",73,73,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-73.md Handed back on day 74.",no
+"Exit slip, day 74",74,74,Unit 5 folder,student,"15 pages, two slips to a page. Hold until the exit. courses/math-grade-4/u05-3/exit-74.md Handed back on day 76.",no
 "Exit slip, day 76",76,76,Unit 5 folder,student,"15 pages, two sides, two slips to a side. Hold until the exit. Print at 100 percent. courses/math-grade-4/u05-4/exit-76.md",no
 Unit 5 Record,58,58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76,teacher folder,room,One copy for the teacher. courses/math-grade-4/u05-1/record.md,no
 Family note,58,58,goes home,student,English and Spanish. Paper copies only for homes that need one. courses/math-grade-4/u05-1/family.md,no

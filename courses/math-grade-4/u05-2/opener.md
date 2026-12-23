@@ -21,7 +21,7 @@ Rounding to a larger place gives an easier number and hides more.
 
 ## Before day 64
 
-Students use the Place Board from day 58 with the line side showing. Copy each day's sheet and exit slip the day before, and cut the slips.
+Students use the Place Board from day 58, with its chart and its line. Copy each day's sheet and exit slip the day before, and cut the slips.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
