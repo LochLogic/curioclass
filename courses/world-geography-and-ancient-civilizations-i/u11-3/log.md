@@ -28,8 +28,8 @@ Name ______________________________
 
 | | |
 |---|---|
-| A question from one source <br><br> | |
-| A question from another source <br><br> | |
+| A question from Source ____ <br><br> | |
+| A question from Source ____ <br><br> | |
 | The next source that I chose <br><br> | |
 | Why it fits my questions <br><br> | |
 

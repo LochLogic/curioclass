@@ -14,6 +14,6 @@ Contrast a paid cook with a passerby.
 
 ## Fold here until the fresh try
 
-A bakery pays a cleaner. Is the cleaner a participant?
+Smoke from a bakery reaches a library next door. Is the reader in the library a participant?
 
 My clue ______________________    Retry ______________________

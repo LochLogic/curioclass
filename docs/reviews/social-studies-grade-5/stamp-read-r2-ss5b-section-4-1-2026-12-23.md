@@ -1,0 +1,10 @@
+STATUS: PASS
+RIPPLE: none
+
+Read: the diff and parent diff, the changed lines in place, and each copy in the days, keys, exit masters and items.csv.
+- The changed lines agree with days 44 to 46 and their items. Error W is now on day 46 in both plan layers.
+- No hard fault. No exit answer is given by a changed line.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-5:4.1": {"courses/social-studies-grade-5/u04-1/family.md": "269c6901fcc412bd", "courses/social-studies-grade-5/u04-1/finance-practice.md": "179db98995ef57e5", "courses/social-studies-grade-5/u04-1/held-exits.md": "f001ff007b5675ed", "courses/social-studies-grade-5/u04-1/opener.md": "825ff8c936456dcf", "courses/social-studies-grade-5/u04-1/parallel-evidence.md": "2ec40d3defe9d114", "courses/social-studies-grade-5/u04-1/practice-44.md": "f617e25533e5a731", "courses/social-studies-grade-5/u04-1/practice-45.md": "60f72c81c6950350", "courses/social-studies-grade-5/u04-1/practice-46.md": "21093dd7c0c3322d", "courses/social-studies-grade-5/u04-1/readiness.md": "1ab22f93d20278ee", "courses/social-studies-grade-5/u04-1/record.md": "413e916d91791918", "courses/social-studies-grade-5/u04-1/recording.md": "eacd27ea8785ed0b", "courses/social-studies-grade-5/u04-1/teacher-key.md": "93e4705d32262566", "courses/social-studies-grade-5/u04-1/teaching-sources.md": "8b9cd3a5f5afdfb4", "courses/social-studies-grade-5/u04-1/timeline.md": "7c7067388ecc9299", "docs/courses/social-studies-grade-5/u04-1.md": "a45806e75e7cd7ce"}} -->

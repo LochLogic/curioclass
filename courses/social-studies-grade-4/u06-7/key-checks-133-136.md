@@ -90,7 +90,7 @@ Use the atlas layers at the same size as the outline. Accept small differences i
 - **X135-S3** asks: Explain why the catalog's sales-purpose label fails.
   - Answer: The notice asks storekeepers to stop hanging sacks because rusted hinges could fail. Its request concerns preventing damage, not selling sacks.
   - Wrong: The notice aims to sell more sacks. (error R, The request and its safety reason contradict a sales purpose)
-- **X135-R1** asks: Made-up tower records. Caption: Repairs ended Monday. Plan: Finish Monday. Work log: Repairs finished Thursday. Correct the caption using the work log.
+- **X135-R1** asks: Made-up tower records. Caption: Repairs ended Monday. Plan: Finish Monday. Work log: Repairs finished Thursday. Correct the caption. Explain why the record you used is the better one.
   - Answer: Repairs ended Thursday. The completed-work log reports Thursday; the plan names an intended finish, not the actual finish.
   - Wrong: Repairs ended Monday because the plan said Monday. (error W, The claim exceeds what this record supports)
 

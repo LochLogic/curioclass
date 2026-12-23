@@ -31,16 +31,18 @@ Credit: s04-T-articles. Public-domain original; rendering ours.
 
 ## Day 54: invented mechanisms, separate records
 
+Copy these three meanings onto the class word card. Take it down before the exit.
 Inflation: a sustained general rise in prices. Deflation: a sustained general fall.
 Unemployment: an available person seeks paid work and cannot find it.
 Made-up savings model: thirty tokens buy ten baskets priced at three tokens each.
 At five tokens each, the same savings buy six baskets.
 Separate receipt model: earnings fall from twenty to fifteen; the debt stays seven.
 These quantities are invented, not historical measurements.
-Historical context: postwar borrowers faced debt demands and scarce cash.
+Historical context: Congress printed a great deal of paper money during the war, and it lost much of its value.
+Postwar borrowers faced debt demands and scarce cash.
 This does not establish a national price trend from one crop's price.
 
-Credits: s04-T-prices; s04-T-jobs; s04-T-unrest; s04-T-cash. Facts paraphrased; figures ours.
+Credits: s04-T-prices; s04-T-paper; s04-T-jobs; s04-T-unrest; s04-T-cash. Facts paraphrased; figures ours.
 
 ## Day 55: separate historical notes
 

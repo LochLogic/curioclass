@@ -26,9 +26,9 @@ Check every child's mark. Point back to the source on a miss and check again. Ke
 
 ## Day 151
 
-- **X151** asks: Made up: A storm closed a fruit port; inland shops received less fruit. A factory accident closed a bridge; deliveries detoured through another county. Explain each event's distant effect.
-  - Answer: Inland shops received less fruit after the port closed. Deliveries used routes through another county after the bridge closed.
-  - Wrong: Only the port and bridge places were affected. (error E, Inland shops received less fruit after the port closed. Deliveries used routes through another county after the bridge closed)
+- **X151** asks: Made up: A storm closed a fruit port. Inland shops buy fruit that lands there. A factory accident closed a bridge. Delivery trucks use that bridge to reach distant towns. Explain one distant effect of each event.
+  - Answer: Inland shops may get less fruit, because their fruit lands at the closed port. Deliveries to distant towns may come late or go another way, because trucks cannot use the bridge. Accept another likely effect, such as a higher price, when the child names the link.
+  - Wrong: Only the port and bridge places were affected. (error E, Each record names a link to a distant place: fruit for inland shops, trucks to distant towns)
 - **P151** asks: Read Wind and Fire separately. Label evidence of unusable housing or changed work. Mark available receiving services.
   - Answer: Wind: unusable apartment rooms; another district offers temporary rooms. Fire: closed workplaces; another town records job inquiries. Neither proves everyone moved.
   - Wrong: Every worker moved homes. (error N, Wind: unusable apartment rooms; another district offers temporary rooms. Fire: closed workplaces; another town records job inquiries. Neither proves everyone moved)
