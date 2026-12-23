@@ -312,7 +312,7 @@ Each exit is a new case, not the day's practice with new numbers. Every one is a
 - **sC-X160 (4.OA.A.3).** "Invented for practice. A club has 4 boxes of beads. Each box has 126 beads. The club uses 168 beads. It puts the rest in 7 jars, with the same number in each. (a) How many beads go in each jar? Write one equation. Use j for the number of beads in each jar. (b) Use rounding to check your answer. Show the rounded numbers. Tell if your answer makes sense."
   - **Key.** (a) (4 × 126 − 168) ÷ 7 = j, so 504 − 168 = 336 and j = 48. Three separate true equations count if the last one has j. (b) Such as 500 − 200 = 300, and 300 ÷ 7 is a little more than 40.
   - **Wrong.** 72, the 168 left out: error V. 96, the 168 added: error V.
-  - **Sort by.** 48. Pile 1 has it with a true equation that has j, a rounded check, and a sentence that tells if the answer makes sense. Pile 2 has it, but the equation, the check or the sentence is missing. Pile 3 has another answer.
+  - **Sort by.** 48. Pile 1 has it with a true equation that has j, a check with rounded story numbers, and a sentence that tells if the answer makes sense. Pile 2 has it, but the equation, the check or the sentence is missing. Pile 3 has another answer.
   - **Shape.** The child solves a story with three steps that no one in the class wrote. Never let a student story use jars or beads.
 
 ## 6. What each result changes
