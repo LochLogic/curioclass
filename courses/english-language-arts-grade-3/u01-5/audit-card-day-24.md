@@ -19,6 +19,6 @@ One card for each child, filled in while the child looks through the folder. The
 
 A child who is absent for part of the work has the pieces they did, noted with the dates.
 
-## Teacher look-fors
+## Look-fors (teacher)
 
 Scored for the revised paragraph on the record sheet: a topic sentence and grouped facts; accurate facts and a defined word; links within a group; a closing sentence; a younger reader could follow it; the dated pieces show short and long writing. Each is marked 2, 1 or 0.
