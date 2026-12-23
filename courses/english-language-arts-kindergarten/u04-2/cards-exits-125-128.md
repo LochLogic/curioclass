@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 125 and 128
 

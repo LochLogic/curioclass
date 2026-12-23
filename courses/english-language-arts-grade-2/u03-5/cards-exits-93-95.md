@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 3.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards for the teacher, days 92 to 95
 

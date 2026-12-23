@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Day 86 card A, teacher-held
 

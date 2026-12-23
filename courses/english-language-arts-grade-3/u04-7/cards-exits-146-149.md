@@ -4,6 +4,7 @@ course: english-language-arts-grade-3
 unit: 4.7
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 146 to 149
 

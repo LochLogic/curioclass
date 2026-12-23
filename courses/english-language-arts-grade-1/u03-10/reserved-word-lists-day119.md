@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.10
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Day 119 reserved word lists, teacher-held
 

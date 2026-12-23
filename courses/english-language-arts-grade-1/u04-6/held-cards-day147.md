@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 4.6
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Held cards, day 147, teacher-held
 

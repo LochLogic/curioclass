@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and teacher key, section 2.2
 

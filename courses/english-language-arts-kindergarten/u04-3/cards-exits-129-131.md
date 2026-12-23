@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.3
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit sheets, days 129 to 131
 

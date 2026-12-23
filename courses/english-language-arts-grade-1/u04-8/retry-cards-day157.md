@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 4.8
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Retry cards and key, day 157
 

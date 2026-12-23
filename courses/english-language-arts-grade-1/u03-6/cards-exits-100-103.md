@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.6
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 100 to 103
 
