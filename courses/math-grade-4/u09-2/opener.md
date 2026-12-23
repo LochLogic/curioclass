@@ -44,9 +44,11 @@ If both lengths are short by the same part, the angles are still true, and the p
 
 On the paper protractor, the straight edge is the zero line. On many plastic ones, the zero line is a little above the bottom edge. Show students the printed line. When a ray is too short to reach the marks, lay a straight edge along it, or draw it longer.
 
-## Draw the large protractor
+## Put the large protractor together
 
-Use a large sheet of paper. Draw a line 80 centimeters long near the bottom, and mark its middle. Lay the small protractor on the middle and make a dot at every 10 degrees. With a long straight edge, carry each dot out to 40 centimeters from the middle, and join these marks with a curve. Copy both rows of numbers. Add a short mark halfway between each two tens. Cut it out on the curve and on the line. On the board, draw rays about 60 centimeters long, so that they show past its edge.
+Large Protractor prints on two sheets. Print one copy at 100 percent, on one side of each sheet. Cut out both halves, lay the right half on the strip of the left half, and tape the join on both sides. The bottom edge should be one straight line 33 centimeters long, and each 90 should read as one number. This takes about four minutes, once for the section.
+
+On the board, draw rays about 25 centimeters long, so that they show past its edge. If the back rows cannot read it, a copier can enlarge both sheets to 129 percent on paper 11 by 17 inches. The edge is then a little under 43 centimeters, and the same rays still reach past it.
 
 ## Teacher: errors to watch
 
