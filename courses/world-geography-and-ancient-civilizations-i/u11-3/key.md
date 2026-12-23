@@ -13,7 +13,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-R149** No. Both come from the same person, so they are one source. Accept that a separate witness or record is needed. (F)
 
-**s11-P149-1** The place and the dates match the guide for the student’s society. Row 1 of the Report check. Tick or circle it in class. (A)
+**s11-P149-1** The place and the dates match the guide for the student’s society. Row 1 of the Report check. Tick or circle it on day 150. (A)
 
 **s11-P149-2** How did Moche people farm in a dry place? The museum page on Moche farming could help. Accept any question that evidence could help answer, with a source that fits. (G)
 
@@ -25,13 +25,13 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P150-2** The answers match the credit lines in the student’s pack. The object made at that time is primary. A page written later about that time is secondary. (U)
 
-**s11-P150-3** My jar and my city page make me ask what people painted. The mural card could show that. Row 4 of the Report check. Tick or circle it in class. Accept any source on the list with a question that fits it. (G)
+**s11-P150-3** My jar and my city page make me ask what people painted. The mural card could show that. Row 4 of the Report check. Tick or circle it on day 151. Accept any source on the list with a question that fits it. (G)
 
 **s11-X150** Record C, because the seeds were found inside the rooms. Accept that a picture shows an idea and seeds are the plants themselves. The letter alone earns no credit. (G)
 
 **s11-X150b** No. Record B got its words from Record A. Accept that B copied, or that nobody looked at the pot again. (F)
 
-**s11-P151-1** Moche potters had special skills. The water jar and the city page both support this. Row 5 of the Report check. Tick or circle it in class. The two sources must not copy each other. (F)
+**s11-P151-1** Moche potters had special skills. The water jar and the city page both support this. Row 5 of the Report check. Tick or circle it on day 152. The two sources must not copy each other. (F)
 
 **s11-P151-2** They cannot show how the potters were treated. Accept any real gap that fits the student’s idea. (T)
 
@@ -39,13 +39,13 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-X151b** They do not tell us if the weavers were free. Accept names, ages, pay, hours, treatment or who used the cloth. (T)
 
-**s11-P152-1** Moche people could grow food in a dry place because they built canals. Row 6 of the Report check. Tick or circle it in class. Accept so, since or as a result. (H)
+**s11-P152-1** Moche people could grow food in a dry place because they built canals. Row 6 of the Report check. Tick or circle it on day 153. Accept so, since or as a result. (H)
 
 **s11-X152** Canals carried water to the fields, so farmers grew extra grain. Potters received some of the grain, so they had time to make pots. Score two parts, the order and one link that tells why. The three lines in order with no link earn one part. (H)
 
 **s11-P153-1** Someone might say pots tell us nothing. I would reply that a mold shows how potters worked. The reply needs a detail or a reason. (T)
 
-**s11-P153-2** Two separate sources support it. No source tells what workers thought. Row 7 of the Report check. Tick or circle it in class. (O)
+**s11-P153-2** The jar was made at that time, so it shows the potter’s own work. Only one source tells about farming. Do not count the agreement or the limit from row 5 again. Row 7 of the Report check. Tick or circle it on day 154. (O)
 
 **s11-X153** No. It was traced from Picture A. Accept that B copies A, or that nobody looked at a new object. (F)
 

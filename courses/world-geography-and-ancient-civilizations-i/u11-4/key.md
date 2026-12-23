@@ -59,7 +59,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-E6-6** The parts follow an order, a reason joins at least two of them, and one number is used and credited. (H)
 
-**s11-E6-7** The report gives another view with a reply, one strength and one weakness of the evidence. Accept a weakness such as a missing voice, one source for a big claim, or dates that do not agree. (O)
+**s11-E6-7** The report gives another view with a reply, one strength and one weakness of the evidence. The strength and the weakness must be new. The two sources that agree and the limit from row 5 do not count again. Accept a strength such as an object made at that time. Accept a weakness such as another missing voice, one source for a big claim, or dates that do not agree. (O)
 
 **s11-X156** I changed my answer about the forest, because the card says that 6 more were cleared. Accept a specific change, or a reason for keeping the answer, with a detail from a card, a map or a source.
 
@@ -85,6 +85,6 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **Glass on the floor.** F, no. Both repeat one scholar. G, finished pieces of glass from that place, because they show what was made. T, one oven cannot tell about every family. U, no. The oven is 600 years old, and the study is from 2015.
 
-**Report parts.** A, in Mesoamerica. E, Maya people live today and choose the academy’s leaders. M, Moche people painted the walls long ago. Quechua women today are a different group. N, the maker planned and counted with care. H, more people moved there because the well gave them water. O, a ruler’s sign cannot tell how workers felt.
+**Report parts.** A, in Mesoamerica. E, Maya people live today, and their language communities choose their own leaders. M, Moche people painted the walls long ago. Quechua women today are a different group. N, the maker planned and counted with care. H, more people moved there because the well gave them water. O, a ruler’s sign cannot tell how workers felt.
 
 **The locked gate.** For example, the lock may have been moved, or people outside kept animals in. Look for old pictures of the gate, or marks from an older lock.

@@ -9,17 +9,17 @@ credit: ours
 
 Students take the assessment on day 155. On day 156 they repair one part of their work and tell why.
 
-**Before day 155.** Print one copy of Evidence, pages 1 to 3, and Evidence, pages 4 and 5, for each student. Print at full size. Print the student page as two sheets, Parts 3 and 4 on one and Part 5 on the other. Have the scored reports, the answer strip and the unmarked day 154 slips ready.
+**Before day 155.** Print one copy of Evidence, pages 1 to 3, and Evidence, pages 4 and 5, for each student. Print at full size. Print the student page as two sheets, Parts 3 and 4 on one and Part 5 on the other. Have the answer strip ready.
 
 **On day 155.** Students hand in Evidence, pages 1 to 3, and then the Parts 3 and 4 sheet, as each is done. They may ask for a sheet back. Students who finish early draw a map of a place they know. It has no mark.
 
-**Marking day 155.** Marking for thirty. In class: the day 154 slips in minutes 1 to 13 of the test, 25 seconds each. Evidence, pages 1 to 3, in minutes 14 to 28, 30 seconds each. Then sixteen of the Parts 3 and 4 sheets in minutes 29 to 39, 40 seconds each. At home: the other fourteen sheets, 10 minutes, and the thirty Part 5 sheets, 25 seconds each, 12 minutes. That is about 22 minutes at home. Plan for 25 if reading words aloud takes class time. It has to be done at home, because students write Part 5 until the end and need it back on day 156. Write a 1 or one letter beside each answer, with no comments. Circle the first letter on the test. That one letter picks the repair. Each question has one mark. Keep the marked papers with the record and copy nothing.
+**Marking day 155.** Marking for thirty. In class, only if no one needs you: Evidence, pages 1 to 3, as they come in, 30 seconds each with the answer strip. Take ten at a time, and walk the room after each ten. That is about 15 minutes. That evening: the last twelve day 154 slips, 5 minutes, and the thirty Parts 3 and 4 sheets, 40 seconds each, 20 minutes. That is about 25 minutes. The thirty Part 5 sheets wait for the evening of day 156, 25 seconds each, 13 minutes, and go back on day 157. If you could not mark in class, mark pages 1 to 3 that evening, and then Parts 3 and 4 only for students who have no letter yet. That is 15 to 35 minutes. Mark the rest on the evening of day 157 and give it back on day 158. Write a 1 or one letter beside each answer, with no comments. Circle the first letter in Parts 1 to 4. If there is none, use the letter for the first report row that was missed. That one letter picks the repair on day 156. Letters from Part 5 go on the record for day 159. Each question has one mark. Keep the marked papers with the record and copy nothing.
 
 **Before day 156.** Print the repair guides, four copies each, and the retry cards that you need.
 
-**On day 156.** Tick or circle each retry at the desk in the last ten minutes of On your own.
+**On day 156.** Hand back Parts 1 to 4, the report, the log and the day 154 slips. Part 5 comes back on day 157. Tick or circle each retry at the desk in the last ten minutes of On your own.
 
-**After day 156.** Mark the last slips, about 12 minutes. Hand back in the first minute of Set-up on day 157, the next class day, before the test sheets go out. Day 157 is a check on other societies, so the slip gives no help. Day 159 is too late and is full of check papers.
+**After day 156.** Mark the day 156 slips, 12 minutes, and the Part 5 sheets, 13 minutes. Hand both back in the first minute of Set-up on day 157, the next class day, and have students put them away before the test sheets go out. Day 157 is a check on other societies, so they give no help. Day 159 is too late and is full of check papers.
 
 **With care.** The bottle on the test was made by a Moche person whose name we do not know. The scholar’s page is about people of long ago. Quechua and Aymara people live today and speak for themselves.
 

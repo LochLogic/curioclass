@@ -707,8 +707,8 @@ from_day,to_day,what,where,minutes,error,note
 153,154,s11-X153,Warm-up,4,F,Private contrast and independent retry.
 153,154,s11-X153b,Warm-up,0,O,Returned with X153 on the same slip.
 154,156,s11-P154-1,Return,0,T,Peer notes go back with the report. No mark.
-154,156,s11-X154,Return,0,T,Marked during the sitting on day 155.
-154,156,s11-X154b,Return,0,G,Marked during the sitting on day 155.
+154,156,s11-X154,Return,0,T,Marked on the evenings of days 154 and 155.
+154,156,s11-X154b,Return,0,G,Marked on the evenings of days 154 and 155.
 155,156,s11-E1-1,Return,1,I,Return together in five minutes. Repair one priority in the groups.
 155,156,s11-E1-2,Return,1,I,Return together in five minutes. Repair one priority in the groups.
 155,156,s11-E1-3,Return,1,J,Return together in five minutes. Repair one priority in the groups.
@@ -723,10 +723,10 @@ from_day,to_day,what,where,minutes,error,note
 155,156,s11-E4-2,Return,0,L,Return together in five minutes. Repair one priority in the groups.
 155,156,s11-E4-3,Return,0,R,Return together in five minutes. Repair one priority in the groups.
 155,156,s11-E4-4,Return,0,T,Return together in five minutes. Repair one priority in the groups.
-155,156,s11-E5-1,Return,0,U,Return together in five minutes. Repair one priority in the groups.
-155,156,s11-E5-2,Return,0,F,Return together in five minutes. Repair one priority in the groups.
-155,156,s11-E5-3,Return,0,T,Return together in five minutes. Repair one priority in the groups.
-155,156,s11-E5-4,Return,0,G,Return together in five minutes. Repair one priority in the groups.
+155,157,s11-E5-1,Set-up,0,U,"Marked on the evening of day 156. Handed back in the first minute of Set-up on day 157 with E156, and put away before the test sheets go out."
+155,157,s11-E5-2,Set-up,0,F,"Marked on the evening of day 156. Handed back in the first minute of Set-up on day 157 with E156, and put away before the test sheets go out."
+155,157,s11-E5-3,Set-up,0,T,"Marked on the evening of day 156. Handed back in the first minute of Set-up on day 157 with E156, and put away before the test sheets go out."
+155,157,s11-E5-4,Set-up,0,G,"Marked on the evening of day 156. Handed back in the first minute of Set-up on day 157 with E156, and put away before the test sheets go out."
 154,156,s11-E6-1,Return,0,A,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-2,Return,0,N,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-3,Return,0,E,One mark on the Report check. Returned with the report and the log.

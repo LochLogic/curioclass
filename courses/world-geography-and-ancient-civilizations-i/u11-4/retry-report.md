@@ -9,7 +9,7 @@ credit: ours
 
 **A.** A student puts the Maya homelands on the coast of Peru. Where should they go?
 
-**E.** The Maya Languages Academy says that 22 language communities choose its leaders every four years. A sign says, “Maya people are gone.” Fix the sign.
+**E.** The Maya Languages Academy says that 22 language communities each choose their own leaders every four years. A sign says, “Maya people are gone.” Fix the sign.
 
 **M.** A student writes, “Quechua women today painted the Moche walls.” Fix the sentence.
 
