@@ -54,7 +54,7 @@ Arc: five days on the six faiths in pairs, two on African practice, three on spr
 Arc: four days on the African kingdoms, two on how a historian's account is built from them, five on the Mongol world read the same way, then the two-day map-and-explain task and a discussion of the compelling question. Africa first so the Mansa Musa case teaches interpretation before the travellers are read with it.
 
 - Readiness: the last ten minutes of day 30, on grade 6's West Africa and Axum rows and grade 7's Silk Roads (none used in grade 8); day 37 uses the Silk Roads item.
-- End-of-unit assessment, day 45: the words for power, the map-and-explain product of days 42 and 43 scored for politics, economy, culture and links, the Mongol roads and a traveller's account, and an unseen secondary claim traced to its primary sources with a further source it raises. Respond day 46, with review of units 1 to 3.
+- End-of-unit assessment, day 45: the words for power, the map-and-explain product of days 42 and 43 scored for politics, economy, culture and links, the Mongol roads and a traveller's account, and an unseen secondary claim traced to its primary sources with a further source it raises, and overlapping developments placed on a timeline. Respond day 46, with review of units 1 to 3.
 - Candidate: Great Zimbabwe, kept, about a third of day 34, 0 added days. Candidate: the Hausa city-states, dropped: Songhai already carries the West African case and no day is free. Candidate: the Delhi Sultanate, dropped: no day is free, and South Asia's rule of mixed faiths is taught with the Mughals in unit 7 (day 97).
 
 ## Course-level check 1 (days 47 to 49, week 10)

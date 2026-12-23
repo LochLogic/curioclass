@@ -12,7 +12,7 @@ credit: All ours. Primary sources are public domain (we translated Source L), on
 Five days, 42 to 46. Each student maps one kingdom or empire and explains it: Ghana, Mali and Songhai; the Swahili
 city-states with Axum before them; or the Mongol Empire (days 42 and 43). Day 44 brings the map back with your
 written feedback for revision, then a discussion and a closing claim on the unit's question: was a ruler's power in
-this age won mainly by trade, by faith or by the sword? Day 45 is the end-of-unit assessment; day 46 responds to it
+this age won mainly by trade, by faith or by the sword? Day 45 is the end-of-unit assessment; day 46 responds
 and reviews units 1 to 3 for course-level check 1.
 
 ## How the days run
@@ -38,7 +38,7 @@ Nothing in this section is scored before a student has read your written feedbac
 | Missed | Error and move |
 |---|---|
 | A1 | A: two words for one ruler. |
-| A2 map, economy, culture, limit | B, I, N, L (field 5 of s03). |
+| A2 map, economy, culture, politics | B, I, N, L (field 5 of s03). |
 | A2 links | C (option a), K (option b) or D (option d). |
 | A2 two sources, evidence and inference | F: trace each half of a statement to its source. |
 | A2a, A2b, A2d | H, with J, K or D. |
@@ -63,8 +63,8 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
 - **Translators' words.** Use the edited excerpts and credited paraphrases on the sheets.
   Identify the peoples and places in each account by name where the evidence permits.
   Use “enslaved people” in course prose and explain that “Tartars” was an outsider’s name for the Mongols.
-- **Slavery named plainly.** Sources A and P1 show enslaved people: armed men at the court and salt miners at
-  Taghaza. Source C records raids on inland neighbors; raids like these often took captives, but the passage does
+- **Slavery named plainly.** Sources A, P1 and F2 show enslaved people: armed men and singing girls at court, salt
+  miners at Taghaza. Source C records raids on inland neighbors; raids like these often took captives, but the passage does
   not say so. Never treat people as one more good; their own voices do not survive here.
 - **Conquest named plainly.** Source E records the killing of women, men and children. Read it once, without
   dramatic reading, and give no death total the sources do not support.
