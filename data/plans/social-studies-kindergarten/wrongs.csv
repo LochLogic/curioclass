@@ -149,7 +149,7 @@ s04-X40b,"On the last month side, because it is a big card.",,,H,
 s04-X40b,"Right on today, because the show is soon.",,,B,no after-today anchor
 s04-X40c,Nobody carries chairs by hand now.,,,D,
 s04-X40c,The old way was bad.,,,G,
-s04-X40d,Points to the whole frame and says it is all clues.,,,x,no single detail chosen; a place to point at one shelf or one child
+s04-X40d,Points to the whole frame and says it is all clues.,,,x,no single detail chosen; a place to point at one jar or one child
 s04-E1,Puts the young bird first because it is the nicest.,,,A,
 s04-E1,"Jo returned the mitten, then Jo found it, then Ari dropped it.",,,H,
 s04-E1,Making a Path: people use the path first.,,,H,
@@ -158,9 +158,7 @@ s04-E1b,The card with the most stones.,,,A,
 s04-E2,Circles taking the pictures down because it is the last card.,,,B,
 s04-E2b,Tomorrow afternoon.,,,H,
 s04-E2b,"Now, it is happening.",,,B,a time word with no event or calendar anchor
-s04-E3,Says lunch pails and stops.,,,F,names an object and says nothing learned from it
 s04-E3,Points to the whole picture and says it shows everything.,,,F,
-s04-E3b,"Nobody stores food on shelves now, or nobody walks to school now.",,,D,
 s04-E3b,People long ago had a bad way.,,,G,
 s04-E3c,It shows how everybody lived.,,,F,
 s04-E3c,"Nothing, it shows it all.",,,F,
@@ -394,7 +392,6 @@ s03-E2c,Every map shows only a small place.,,,I,
 s03-E2d,Both maps have the same middle.,,,x,the middles differ; a place to turn the two maps side by side
 s03-E2e,These show different Earths because the middle changed.,,,B,
 s03-E4c,The model is a real hill you can climb.,,,C,
-s04-X40e,"It shows how everyone kept food, or how everyone went to school.",,,F,
 s04-X40e,The picture shows everything about that time.,,,F,
 s04-E2c,A token on hanging the pictures: last week is near.,,,B,
 s04-E2d,Puts next month behind today as the past.,,,H,
@@ -499,3 +496,6 @@ s06-P59-2,Liking the star is what stops me buying both.,,,D,
 s06-P59-3,The tally shows Mina's name.,,,H,
 s01-X8c,Asks the partner what color the bucket is and never asks about the claim.,,,F,
 sc2-E13,Says the table itself is the service.,,,N,
+s04-E3,Says pails and stops.,,,F,names an object and says nothing learned from it
+s04-E3b,"Nobody puts food in jars now, or nobody walks to school now.",,,D,
+s04-X40e,"It shows how everyone put food in jars, or how everyone went to school.",,,F,

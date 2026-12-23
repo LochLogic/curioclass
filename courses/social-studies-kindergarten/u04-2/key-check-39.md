@@ -17,6 +17,12 @@ Circle hanging, token on getting supplies, star on taking down. For drawing acce
 
 ## Original pairs on days 39 and 40
 
-Canned Goods shows stored food on shelves there then. Compare with the cold shelf today. Both keep food for later. Going to School shows children walking there then. Compare the route with today's sidewalk and crossing. Both illustrate getting to school. Accept any visible supporting clue and a limit to that scene, place or moment.
+Children hear Canned Goods called the food photograph and Going to School called the going to school photograph.
+
+Canned Goods shows food put up in jars and cans, on a table. Compare with the cold shelf today. People still put food in jars or other containers and still get food ready to eat. The picture does not show how long food was kept or who ate it.
+
+Going to School shows two children walking on a road beside a fence and fields, carrying pails. No school is in the picture; its label says where they are going. Compare the road with today's sidewalk and crossing. Children still go to school.
+
+Accept any true visible clue with a learning tied to it, such as the hands at work, the big metal pot, the road or the pails, and a limit to that scene, place or moment. An object named alone is not yet a learning. No person in a today picture is not a change in the work.
 
 Credit a claim for either change with the named photograph and a reason that compares the pictured work. A ranking alone gives no reason. Record continuity with comparison only. Note help and leave unheard answers open.
