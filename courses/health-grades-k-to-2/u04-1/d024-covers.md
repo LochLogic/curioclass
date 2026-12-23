@@ -64,4 +64,4 @@ How could Fran get home?
 
 ## 8b
 
-What makes that way safe for Fran?
+How does that way help keep Fran safe?

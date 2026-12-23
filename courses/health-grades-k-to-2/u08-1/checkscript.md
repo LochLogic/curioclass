@@ -12,9 +12,9 @@ teacher_note: Adult copy only. Keep off student desks.
 
 Adult only. Say “These stories are made up for practice. Work alone. You can draw, link pictures or show me what to mark. Keep your marks private.” Read one numbered prompt at a time. Pause for each response. Cover later pictures and earlier work.
 
-**lian.md** In Lian's apartment, the kitchen tap has water the building has checked is safe to drink. **1**  “How does that water help everyone who drinks it, including Lian?”
+**lian.md** In Lian's apartment, the kitchen tap has water the building has checked is safe to drink. **1**  “How does checking the water help?”
 
-**emi.md** Smoke drifts through an open window at Emi's school. The class holds story circle in another wing, away from that window. The air is cleaner there. **2**  “How could moving help Emi and the whole circle?”
+**emi.md** Smoke drifts through an open window at Emi's school. The class holds story circle in another wing, away from that window. **2**  “How could moving help Emi and the whole circle?”
 
 **niko.md** At a street play day, adults close one block to cars before children play. Niko plays there. **3**  “How does closing the block help everyone playing there?”
 
