@@ -89,11 +89,11 @@ Which cone will you aim for?
 
 **E6** Trade turns at this goal.
 
-**X40a** Give the ball ten little touches here.
+**X40a** Give the ball ten little touches here without stopping.
 
 **X40b** Tap forward a few steps.
 
-**X40d** Stop the ball by this line.
+**X40d** Stop the ball so it touches this line.
 
 **X40c** Send the still ball to your partner's gate.
 

@@ -510,7 +510,7 @@ s09-X97,Lands stiffly on both feet.,,,G,Show a small jump and knee bend on a sof
 s09-X101a,Drops onto palms.,,,B,Repeat the private priority cue on the next return.
 s09-X101b,Lands hard.,,,G,Repeat the private priority cue on the next return.
 s09-X101c,Steps after one.,,,D,Repeat the private priority cue on the next return.
-s09-X101d,Points only to the seat.,,,E,Repeat the private priority cue on the next return.
+s09-X101d,Points only to the knees.,,,E,Repeat the private priority cue on the next return.
 s09-X101e,Pulls before any reply.,,,F,Repeat the private priority cue on the next return.
 s09-P91-1,Wiggles fingers without pressing.,,,A,Separate touching from taking weight.
 s09-P92-1,Indicates a hand held in the air.,,,A,Check which parts press into the mat.
@@ -759,3 +759,14 @@ s14-E4b,Only repeats the activity without indicating how.,,,G,"Indicate a plausi
 s14-E5a,Winning alone.,,,I,Identify a concrete success from the chosen movement. Use the final panel with any private explanation. Retain the first mark and log help.
 s14-E5b,A prize alone.,,,H,Identify a particular move to work on next. Use the final panel with any private explanation. Retain the first mark and log help.
 s14-X160,Points only to a desired prize instead of a movement to retry.,,,H,Isolate and retry a movement detail chosen for practice. Record change beside the original without rescoring the check.
+s01-X6b,Jumps sideways on two feet.,,,,No matching register letter.
+s03-X24b,Walks down the lane and releases low on the move.,,,,No matching register letter.
+s03-X28,Walks down the lane and releases low on the move.,,,,No matching register letter.
+s03-X30a,Walks down the lane and releases low on the move.,,,,No matching register letter.
+s03-X31a,Walks down the lane and releases low on the move.,,,,No matching register letter.
+s03-E1a,Walks down the lane and releases low on the move.,,,,No matching register letter.
+s03-E1b,Walks down the lane and releases low on the move.,,,,No matching register letter.
+s04-X40a,"Taps five, resets, then taps five more.",,,,No matching register letter.
+s04-E4,"Taps five, resets, then taps five more.",,,,No matching register letter.
+s04-X40d,Stops the ball short with a gap before the line.,,,,No matching register letter.
+s04-E5,Stops the ball short with a gap before the line.,,,,No matching register letter.
