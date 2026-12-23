@@ -5,6 +5,7 @@ unit: 2.8
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s02-X68d -->
 # Exit cards, days 67 to 72
 
 Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Keep device cards private. Collect one named response per child. Use the day key for each part.

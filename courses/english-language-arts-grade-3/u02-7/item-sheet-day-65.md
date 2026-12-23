@@ -5,6 +5,7 @@ unit: 2.7
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s02-A58 -->
 # Item sheet, day 65
 
 Print one sheet for each child, ruled. Print "invented for practice" in small letters at the foot. Silent.

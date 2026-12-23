@@ -21,7 +21,7 @@ Print one sheet for each child. The fable is Part 2 of g3-u2-05, read from the t
 
    ____________________________________________
 
-1. At the end, did the frogs believe or know King Log was tame? Why?
+1. The frogs spent time with King Log. Did they believe or know he was tame? Why?
 
    ____________________________________________
 

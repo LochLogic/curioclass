@@ -59,7 +59,7 @@ Teacher note, do not print: Panel B is printed once and used by items 3, 4, 10 a
 
    ____________________________________________
 
-10. For where glass frogs live, is "see-through belly" relevant? Write why.
+10. For where glass frogs live, is "see-through belly" relevant? Write why, and say what relevant means.
 
    ____________________________________________
 

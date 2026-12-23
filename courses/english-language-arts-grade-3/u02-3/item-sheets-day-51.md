@@ -5,6 +5,7 @@ unit: 2.3
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s02-X76b -->
 # Item sheets, day 51
 
 Print three sheets, each on its own page. Work silently. The teacher checks the saved clips after class. Print "invented for practice" in small letters at the foot of sheets 51B and 51C.
@@ -21,9 +22,7 @@ Write from memory. Keep your labeled display with this note.
 
    ____________________________________________
 
-3. The teacher listens for whole phrases on your saved clip.
-
-   ____________________________________________
+3. The teacher marks this one from your saved clip. Write nothing here.
 
 4. In your note, write one word you decoded, how the sentence checked it, and that you reread.
 
