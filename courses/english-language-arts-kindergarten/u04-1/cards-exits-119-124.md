@@ -35,7 +35,7 @@ Sheets E119 to E124 go with a page of the unit's two stories, read aloud again; 
 
 **Read again:** page 7 of Reading Under the Tree (texts/gk-u4-01-b.md), the friends come.
 **Cards and map:** a three-box story map; three picture cards: three children reading on the roots; Tomas peeking around the trunk; the roots behind the tree.
-**Ask:** "Where does each picture card go: who, where or what happens?" Wrong: empty who (Z), where (AA) or what happens (AB).
+**Ask:** "Where does each picture card go: who, where or what happens?" Right: the roots in where; the two cards with people in who and what happens, either way round. Wrong: empty who (Z), where (AA) or what happens (AB).
 
 ## Day 123 sheet E123: page 10 of each story
 

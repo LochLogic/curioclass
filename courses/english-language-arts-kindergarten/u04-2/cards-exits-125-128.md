@@ -17,7 +17,7 @@ For E125 give each child 75 seconds to lead while the partner replies. Keep thre
 ## Day 125 card E125
 
 **Read:** "Opal rakes the leaves around her tree. Perry rakes the leaves around his tree."
-**Ask the pair of partners:** "Ask your partner a question about Opal or Perry, listen to the answer, then ask one more question." Right: a question about the card, an answer heard, and a follow-up that uses the answer. Wrong: one question and one answer, then stops (I); asks before the partner has finished (H).
+**Ask the pair of partners:** "Ask your partner a question about Opal or Perry, listen to the answer, then ask one more question about what your partner said." Right: a question about the card, an answer heard, and a follow-up that uses the answer. Wrong: one question and one answer, then stops (I); asks before the partner has finished (H).
 
 ## Day 128 sheet E128 (fresh retry): page 5 of each story
 

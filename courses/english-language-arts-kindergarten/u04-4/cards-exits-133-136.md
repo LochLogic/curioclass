@@ -26,7 +26,7 @@ Cards E133 and E134 are made up: say aloud "This card is made up for practice", 
 
 **Read again:** page 8 of Planting Together (texts/gk-u4-02-b.md), the watering.
 **Cards:** three reason cards: I like watering cans; Trees give birds shelter; The roots grow strong.
-**Ask:** "Which card is the reason Planting Together gives?" Right: the roots grow strong. Wrong: I like watering cans (C); Trees give birds shelter, which is the other writer's (Y).
+**Ask:** "Which card is the reason Planting Together gives for watering again?" Right: the roots grow strong. Wrong: I like watering cans (C); Trees give birds shelter, which is the other writer's (Y).
 
 ## Day 136 sheet E136: page 2 of Wangari and the Tree Planters
 
