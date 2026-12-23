@@ -13,3 +13,15 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E3b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
 5,6,s01-E4,repair,0,C,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
 5,6,s01-E5,repair,0,D,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+7,8,s02-X7,repair,5,A,"Return privately by symbol. Find the number first, then compare letters."
+8,9,s02-X8,warm,2,A,Return face down. Point to the right slot without moving the first placement.
+9,12,s02-X9,repair,2,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+10,12,s02-X10,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+10,12,s02-X10,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+10,12,s02-X10,repair,0,I,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E1,repair,4,B,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E2,repair,0,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E3,repair,0,A,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E4,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E5,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E6,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.

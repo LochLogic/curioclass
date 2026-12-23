@@ -30,3 +30,35 @@ s01-X6c,Clay word list,,,A,Topic without needed evidence.
 s01-X6d,I like the picture.,,,B,Preference only.
 s01-X6d,It mentions clay.,,,A,Topic without needed evidence.
 s01-X6e,It touches the brush.,,,F,Incomplete or reversed relation.
+s02-X7,"Left, 552 BAK",,,A,Stops before the last two letters.
+s02-X7,"Right, 562 BEK",,,B,Right letters under the wrong number.
+s02-X8,Before F NEE,,,A,Does not compare the third letter.
+s02-X8,After F NEW,,,A,Does not compare the third letter.
+s02-X9,At the Pit by Lee Cole,,,E,Leaves the mismatched maker.
+s02-X9,Sol Park,,,E,Leaves out the title.
+s02-X10,A track with its ruler,,,D,Answers from the view that lacks the detail.
+s02-X10,I see two toes. Track in Stone by Di Moss,,,I,"Right view, wrong report."
+s02-X10,I see three toes. Track in Stone,,,E,Maker missing on an otherwise sound page.
+s02-E1,"First, 551 LAG",,,A,Misses the last letter.
+s02-E1,"Third, 560 LAK",,,B,Right letters under the wrong number.
+s02-E1,"Fourth, 560 LON",,,H,Matches the other entry.
+s02-E2,Second dig book,,,C,Repeats the same kind.
+s02-E2,Dictionary of rock words,,,D,"Gives meanings, not the place."
+s02-E3,"1, 2, 3, 4",,,A,Ignores the letters after T.
+s02-E4,Mud Marks,,,E,Maker missing.
+s02-E4,Mud Marks by Bo Vale,,,E,Unrelated maker.
+s02-E5,Right,,,F,Accepts the copied sentence as own words.
+s02-E6,Hand types,,,G,Continues with the box.
+s02-E6,"Close, then no blame",,,G,Leaves out telling an adult.
+s02-X12a,748 LIN,,,A,Misses the last letter.
+s02-X12a,784 LIM,,,B,Right letters under the wrong number.
+s02-X12a,748 LOW,,,H,Matches the other entry.
+s02-X12b,COT,,,A,Takes the first label shown.
+s02-X12c,Another bead book,,,C,Repeats the same kind.
+s02-X12c,A list of bead words,,,D,"Gives meanings, not the steps."
+s02-X12d,A tray,,,D,Uses the view that lacks the hole.
+s02-X12d,Circle,,,I,"Right view, wrong shape."
+s02-X12e,Wind Marks,,,E,Maker missing.
+s02-X12f,A bead hangs below the clasp. Chain Art by Uma Hill,,,F,Copies the sentence.
+s02-X12f,The bead is under the clasp.,,,E,Own words but no credit.
+s02-X12g,Add the photo,,,G,Continues with the box.
