@@ -800,7 +800,7 @@ s01-X10f,Points to t.,,,AA,Points to a after w.
 s01-P11-2,Chooses t.,,,O,Holds up a.
 s01-X11f,Selects A.,,,O,Holds up T.
 s01-P12-2,Points inside hard.,,,G,Touches the space after the first hard.
-s01-X12f,Chooses toys from the picture.,,,S,Indicates I.
+s01-X12f,Points to toys.,,,S,Indicates I.
 s01-P13-2,Chooses march from its first letter.,,,S,Points to my.
 s01-X13f,Guesses cart.,,,S,Indicates my.
 s01-P14-2,Selects p.,,,AA,Selects h.

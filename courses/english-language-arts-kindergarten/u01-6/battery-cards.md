@@ -19,7 +19,7 @@ Large lowercase letters in a row: t h p n c. The child says each primary sound, 
 
 ## Pat and tap strips
 
-Two long strips, each with one word printed large: "pat" and "tap". The teacher says the spoken word for each strip and asks whether switching the letters keeps the same word. The letters are the same; the order records a different spoken word.
+Two long strips, each with one word printed large: "pat" and "tap". The teacher says the word on each strip and asks, "What changes when I switch these letters?"
 
 ## Word-boundary strip
 
@@ -41,7 +41,7 @@ Five cards, one word printed large on each: I, my, me, the, a. Shuffled for the 
 
 - Letter names: each of A a T t H h P p N n C c named.
 - Sounds: t, h, p, n, and the hard c.
-- Pat and tap: no; the order records a different spoken word.
+- Pat and tap: the expected answer is on the day 28 page.
 - Boxes: four, one around each separate word, split at the spaces.
 - Rhyme: mat for pat, then hat, bat or another real rhyme. Not yet: pal (Q, a shared first sound).
 - Syllables: napkin said back, two beats, nap and kin; hel and met blend to helmet. Not yet: counting the separate sounds in napkin (R).
