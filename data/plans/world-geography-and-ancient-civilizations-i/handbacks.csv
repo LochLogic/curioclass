@@ -578,3 +578,13 @@ from_day,to_day,what,where,minutes,error,note
 97,98,s07-P97-1,Set-up,0,x,Checked in class. Stays in the folder. No class time of its own.
 97,98,s07-P97-2,Set-up,0,x,Checked in class. Stays in the folder. No class time of its own.
 99,100,s07-P99-1,opening,0,x,Checked in class. Stays in the folder. No class time of its own.
+100,101,s08-P100-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+101,102,s08-P101-1,own,0,B,Checked in class. Stays in the folder. No class time of its own.
+101,102,s08-P101-2,own,0,B,Checked in class. Stays in the folder. No class time of its own.
+102,103,s08-P102-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+102,103,s08-P102-2,own,0,B,Checked in class. Stays in the folder. No class time of its own.
+103,104,s08-P103-1,own,0,x,Checked in class. Stays in the folder. No class time of its own.
+103,104,s08-P103-2,own,0,P,Checked in class. Stays in the folder. No class time of its own.
+104,105,s08-P104-1,warm-up,0,S,Checked in class. Stays in the folder. No class time of its own.
+104,105,s08-P104-2,warm-up,0,R,Checked in class. Stays in the folder. No class time of its own.
+104,105,s08-P104-3,warm-up,0,x,Checked in class. Stays in the folder. No class time of its own.
