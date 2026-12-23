@@ -11,7 +11,7 @@ credit: ours
 
 ## Side 1
 
-**Card 1. Taíno people.** The United Confederation of Taíno People is a Taíno group. It writes that Taíno people lived in what are now Cuba, Jamaica, Haiti, the Dominican Republic, Borikén (Puerto Rico) and the Bahamas when Columbus came in 1492. The group speaks for their descendants, who live today. It tells readers, “We are still here.”
+**Card 1. Taíno people.** The United Confederation of Taíno People is a Taíno group. It writes that Taíno people lived in what are now Cuba, Jamaica, Haiti, the Dominican Republic, Borikén (Puerto Rico) and the Bahamas when Columbus came in 1492. The group speaks for Taíno people who live today. It tells readers, “We are still here.”
 
 *From the group’s history page. No date is given.*
 
@@ -37,4 +37,4 @@ credit: ours
 
 *A simplified sketch by Curio Class, after Natural Earth data.* *The lines point to places named on the cards. They do not show every place where people live.*
 
-A map maker chose this map. A group from each people wrote the page behind each card. Read one card, and ask who is speaking and for whom.
+A map maker chose this map. Each people speaks for itself on the page behind its card. Read one card, and ask who is speaking and for whom.

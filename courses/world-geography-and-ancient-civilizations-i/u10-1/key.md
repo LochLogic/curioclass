@@ -11,9 +11,9 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Questions
 
-**s10-P132-1** On Card 3, COPINH speaks for Lenca communities. Accept any card. The speaker is the group in the credit line. A map maker or Curio Class is not the speaker. (K)
+**s10-P132-1** On Card 3, COPINH speaks for Lenca communities. Accept any card. The speaker is the group that the card names. A map maker or Curio Class is not the speaker. (K)
 
-**s10-P132-2** It cannot tell what they call themselves or what matters to them. Accept language, history, laws or choices. (C)
+**s10-P132-2** It cannot tell what they call themselves or what matters to them. Accept anything true about the people that the map does not show, such as language, history, laws, work or choices. (C)
 
 **s10-P132-3** It shows borders, countries, capitals or cities. It does not show what language people speak, what laws they make or what they choose. Accept any true pair. (C)
 

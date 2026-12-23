@@ -21,7 +21,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-M136** The map has the five dated centers joined in order, the three settlements, named, with a different symbol, a title with the storm and dates, a north arrow, and a key that explains both symbols. Three marks. One is for the five dated centers, joined in order. One is for the three settlements, named, with their own symbol. One is for the title, the north arrow and the key together. A dot counts when it is within half a degree. (D N)
 
-**s10-M136b** The storm passed south of Roseau and Kingston. On September 4 its center was close to Bilwi. Accept any true comparison that names at least two settlements. Accept “near” with no number. Check it at desks. No score. (J)
+**s10-M136b** The storm passed south of Roseau and Kingston. On September 4 its center was close to Bilwi. Accept any true comparison that names at least two settlements. Accept “near” with no number. Accept southwest for Roseau. Check it at desks. No score. (J)
 
 **s10-P136-2** It tells how much rain usually falls in one month. You read the top of the bar across to the numbers on the rain axis. Accept how much rain falls in a month. (M)
 

@@ -13,4 +13,6 @@ These cases are made up.
 
 **I.** A report says, “Ash came out of the mountain, so a hurricane is starting.” Where would you look to see how a hurricane forms?
 
+**No letter.** Write one way that the sea helps a port town and one way that it can harm the town.
+
 Answer the question for your letter in your notebook. Leave this sheet on the table.

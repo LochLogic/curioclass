@@ -13,4 +13,6 @@ These cases are made up.
 
 **K.** A travel page says, “We asked one village cook, so we know what the whole country eats.” What can the page really say?
 
+**No letter.** Read Card 4 of Four peoples speak again. Write two clues that tell which people it is about.
+
 Answer the question for your letter in your notebook. Leave this sheet on the table.

@@ -19,4 +19,6 @@ These cases are made up.
 
 **N.** A map is turned so that its north arrow points down. Which way is east on the page, left or right?
 
+**No letter.** Look at Map 2 in your folder. Where is Havana? Use a direction in your answer.
+
 Answer the question for your letter in your notebook. Leave this sheet on the table.

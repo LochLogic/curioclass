@@ -17,4 +17,6 @@ These reports are made up. A buoy is at 21° N, 65° W on March 2. It is at 21°
 
 **H.** Which numbers tell you where the buoy is? Do they tell how many kilometers it moved?
 
+**No letter.** Put the two reports on the grid. Write the dates and join them in order.
+
 Work on the grid. Then write your answer in your notebook.
