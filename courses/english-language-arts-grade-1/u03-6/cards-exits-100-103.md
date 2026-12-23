@@ -12,7 +12,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 100
 
-**s03-X100av2** Reread aloud the Beak part of Duck at the Pond, page 2, from "A duck has a flat beak" to "The duck eats them." Show two pictures: the duck's flat beak, the mud alone. Say: "Which picture is the whole part about?" Every child marks the choice independently.
+**s03-X100av2** Reread aloud the Beak part of Duck at the Pond, page 2, from "A duck has a flat beak" to "The duck eats them." Show two pictures: the mud alone, the duck's flat beak. Say: "Which picture is the whole part about?" Every child marks the choice independently.
 
 **s03-X100b** This card is invented for practice. Read the new card aloud: "A crossbill's beak helps it get food. Its beak tips cross over each other. The crossed tips open pine cones. So the beak helps the crossbill eat the seeds inside." Say: "Which sentence closes the paragraph? Hold up one to four fingers." Every child answers independently. Have each child show the closing number on fingers and record it.
 
@@ -24,13 +24,13 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 102
 
-**s03-X102a** This card is invented for practice. Show the card and read it aloud: "A puffin has a bright, colorful beak. It can hold several small fish at once. Topic given: A puffin's beak helps it get food." Show two pictures: the beak holding small fish, the puffin swimming. Say: "Which picture shows a fact you could add?" Every child marks the choice independently.
+**s03-X102a** This card is invented for practice. Show the card and read it aloud: "A puffin has a bright, colorful beak. It can hold several small fish at once. Topic given: A puffin's beak helps it get food." Show two pictures: the puffin swimming, the beak holding small fish. Say: "Which picture shows a fact you could add?" Every child marks the choice independently.
 
 **s03-X102b** This card is invented for practice. The same card stays in view. Say: "Say a closing sentence that returns to the topic." Every child answers independently. Have each child show the ending in words or pictures.
 
 ## Day 103
 
-**s03-X103a** This card is invented for practice. Show the card and read it aloud: "Contents: Toes, 2. Heading: Swimming Toes. Label: toes. Glossary: lobe, a wide, flat part. A coot's toes have wide lobes. The lobes push water when it swims." Show two pictures: the coot's toes, the coot's beak. Say: "Which picture matches a fact you can check on this page?" Every child marks the choice independently.
+**s03-X103a** This card is invented for practice. Show the card and read it aloud: "Contents: Toes, 2. Heading: Swimming Toes. Label: toes. Glossary: lobe, a wide, flat part. A coot's toes have wide lobes. The lobes push water when it swims." Show two pictures: the coot's beak, the coot's toes. Say: "Which picture matches a fact you can check on this page?" Every child marks the choice independently.
 
 **s03-X103bv2** Show the first two pages of Feathers Protect. Read aloud: "A duck has feathers that keep water out. The duck stays dry in the pond." Say: "Show me where on these pages you found that fact." Every child answers independently. Have each child mark the location on your own copy.
 

@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 79 to 83
 
@@ -11,13 +12,13 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 79
 
-**s03-X79av2** Reread aloud the part of Beaks Find Food headed Hooked Beaks for Meat, page 2. Show three pictures: a hawk's hooked beak, a small bit of meat, a pile of seeds. Say: "Point to the picture this part is mostly about." Every child marks the choice independently.
+**s03-X79av2** Reread aloud the part of Beaks Find Food headed Hooked Beaks for Meat, page 2. Show three pictures: a pile of seeds, a hawk's hooked beak, a small bit of meat. Say: "Point to the picture this part is mostly about." Every child marks the choice independently.
 
 **s03-X79bv2** The same part stays in view. Say: "Tell me two things this part says about the hawk's beak." Every child answers independently. Have each child sketch both beak details.
 
 ## Day 80
 
-**s03-X80av2** Reread aloud the part of Beaks Find Food headed Flat Beaks for Mud, page 2. Show a duck drawn green and brown, with three labels on it: beak, wing, foot. Say: "Point to the labeled part these words tell about." Every child marks the choice independently.
+**s03-X80av2** Reread aloud the part of Beaks Find Food headed Flat Beaks for Mud, page 2. Show a duck drawn green and brown, with three labels on it: wing, foot, beak. Say: "Point to the labeled part these words tell about." Every child marks the choice independently.
 
 **s03-X80bv2** The same part stays in view. Say: "What do the words tell you that the picture does not?" Every child answers independently. Have each child draw the action only the words tell.
 
@@ -29,13 +30,13 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 82
 
-**s03-X82av2** Reread aloud the part of Wings in Motion headed Wide Wings Glide, page 2. Show three pictures: an eagle's big, wide wings, the sky alone, an eagle's foot. Say: "Point to the picture this part is mostly about." Every child marks the choice independently.
+**s03-X82av2** Reread aloud the part of Wings in Motion headed Wide Wings Glide, page 2. Show three pictures: the sky alone, an eagle's big, wide wings, an eagle's foot. Say: "Point to the picture this part is mostly about." Every child marks the choice independently.
 
 **s03-X82bv2** The same part stays in view. Say: "Tell me two things this part says." Every child answers independently. Have each child sketch two wing details.
 
 ## Day 83
 
-**s03-X83av2** Read aloud the Wings in Motion glossary line: "wing: the part of a bird that moves to push air." Show its diagram, a sparrow seen from above, with two labels: wing, feathers. Say: "Point to the label for the part the glossary tells about." Every child marks the choice independently.
+**s03-X83av2** Read aloud the Wings in Motion glossary line: "wing: the part of a bird that moves to push air." Show its diagram, a sparrow seen from above, with two labels: feathers, wing. Say: "Point to the label for the part the glossary tells about." Every child marks the choice independently.
 
 **s03-X83bv2** Reread aloud page 1 of Feathers Protect: "Feathers protect a bird in cold, wind and rain." Say: "What does protect mean? Use the glossary." Every child answers independently. Have each child show the meaning with a quick sketch.
 

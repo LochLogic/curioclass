@@ -18,7 +18,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 113
 
-**s03-X113av2** Read aloud from Fluffing Up, Feathers Protect, page 2: "On a cold day, a bird can fluff up its feathers. It looks round, like a ball. The fluffed feathers help it stay warm." Show two pictures: the feathers topic card, the wing topic card. Say: "Which topic card holds these facts?" Every child marks the choice independently.
+**s03-X113av2** Read aloud from Fluffing Up, Feathers Protect, page 2: "On a cold day, a bird can fluff up its feathers. It looks round, like a ball. The fluffed feathers help it stay warm." Show two pictures: the wing topic card, the feathers topic card. Say: "Which topic card holds these facts?" Every child marks the choice independently.
 
 **s03-X113b** This card is invented for practice. Read the new card aloud: "An avocet has a long beak that curves up. It sweeps the beak side to side to find food." Say: "Say the first clue of a riddle, without the bird's name." Every child answers independently. Have each child record the first clue without the name.
 

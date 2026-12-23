@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.4
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 90 to 94
 
@@ -11,13 +12,13 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 90
 
-**s03-X90a** This card is invented for practice. Show the card and read it aloud: "A pigeon's wings help it fly. A pigeon's beak picks up seeds." Show three pictures: the pigeon's beak, the pigeon's wing, a seed. Say: "Point to the part you would research to learn how the pigeon gets food." Every child marks the choice independently.
+**s03-X90a** This card is invented for practice. Show the card and read it aloud: "A pigeon's wings help it fly. A pigeon's beak picks up seeds." Show three pictures: a seed, the pigeon's beak, the pigeon's wing. Say: "Point to the part you would research to learn how the pigeon gets food." Every child marks the choice independently.
 
 **s03-X90b** This card is invented for practice. The same card stays in view. Say: "Say one question about that part that a source could answer." Every child answers independently. Have each child use a question mark and sketch the part and job.
 
 ## Day 91
 
-**s03-X91av2** Read aloud the part of Wings in Motion headed Fast Hummingbird Wings, page 2, and its glossary line: "hover: to stay in one place in the air." Show three pictures: a hummingbird staying still in the air by a flower, the cover with its flock of birds, a bird asleep. Say: "Point to the picture that matches the fact you found." Every child marks the choice independently.
+**s03-X91av2** Read aloud the part of Wings in Motion headed Fast Hummingbird Wings, page 2, and its glossary line: "hover: to stay in one place in the air." Show three pictures: a bird asleep, the cover with its flock of birds, a hummingbird staying still in the air by a flower. Say: "Point to the picture that matches the fact you found." Every child marks the choice independently.
 
 **s03-X91bv2** The same page stays in view. Say: "How do the heading and the glossary help you explain the fact?" Every child answers independently. Have each child connect the two features to what they tell.
 
@@ -29,13 +30,13 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 93
 
-**s03-X93av2** Reread aloud the part of Feathers Protect headed Feathers for Flight, page 2. Show three pictures: a bird's wing feathers, a cloud alone, a bird eating. Say: "Point to the picture that is the topic of a paragraph about this part." Every child marks the choice independently.
+**s03-X93av2** Reread aloud the part of Feathers Protect headed Feathers for Flight, page 2. Show three pictures: a cloud alone, a bird's wing feathers, a bird eating. Say: "Point to the picture that is the topic of a paragraph about this part." Every child marks the choice independently.
 
 **s03-X93b** This card is invented for practice. Read the new card aloud: "A peacock has long, bright tail feathers. A peacock spreads them like a fan." Say: "Say a topic sentence for it, with one fact." Every child answers independently. Have each child show the topic and fact as a picture sentence.
 
 ## Day 94
 
-**s03-X94a** This card is invented for practice. Show the card and read it aloud: "A stork has a heavy beak. It hunts frogs in shallow water. The draft, read aloud: A stork uses its feathers to catch frogs. And then..." Show three pictures: the stork's beak, the stork's feathers, the stork's legs. Say: "Point to the part picture that the draft should use." Every child marks the choice independently.
+**s03-X94a** This card is invented for practice. Show the card and read it aloud: "A stork has a heavy beak. It hunts frogs in shallow water. The draft, read aloud: A stork uses its feathers to catch frogs. And then..." Show three pictures: the stork's legs, the stork's feathers, the stork's beak. Say: "Point to the part picture that the draft should use." Every child marks the choice independently.
 
 **s03-X94b** This card is invented for practice. The same card stays in view. Say: "Say a closing sentence that finishes the paragraph." Every child answers independently. Have each child link the ending back to the topic.
 

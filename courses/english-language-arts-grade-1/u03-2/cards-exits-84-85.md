@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 84 to 85
 
@@ -17,9 +18,9 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 85
 
-**s03-X85av2** Show today's printed screen. Show three pictures: the menu choice Feet with its bird icon, the menu choice Beaks with its bird icon, the cover of Feet That Help. Say: "Point to the menu choice and icon that lead you to the fact about webbed feet." Every child marks the choice independently.
+**s03-X85av2** Show today's printed screen. Show three pictures: the menu choice Beaks with its bird icon, the menu choice Feet with its bird icon, the cover of Feet That Help. Say: "Point to the menu choice and icon that lead you to the fact about webbed feet." Every child marks the choice independently.
 
-**s03-X85bv2** Reread aloud the part that choice opens, Feet for Swimming. Say: "What does this page tell you about the duck's feet?" Every child answers independently. Have each child show the foot detail and action.
+**s03-X85bv2** Reread aloud the part that choice opens, Feet for Swimming. Say: "Tell me two things this page says about the duck's feet." Every child answers independently. Have each child show the foot detail and action.
 
 ## Teacher key
 

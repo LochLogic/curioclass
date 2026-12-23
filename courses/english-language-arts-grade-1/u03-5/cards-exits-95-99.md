@@ -12,7 +12,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 95
 
-**s03-X95av2** Reread aloud the part of Beaks Find Food headed Long Beaks for Fish, page 2. Show three pictures: the heron's long beak, a small fish, a nest. Say: "Point to the picture that is the topic of this part." Every child marks the choice independently.
+**s03-X95av2** Reread aloud the part of Beaks Find Food headed Long Beaks for Fish, page 2. Show three pictures: a small fish, the heron's long beak, a nest. Say: "Point to the picture that is the topic of this part." Every child marks the choice independently.
 
 **s03-X95bv2** The same part stays in view. Say: "Say one detail that tells about it." Every child answers independently. Have each child sketch one supported detail.
 
@@ -24,19 +24,19 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 97
 
-**s03-X97a** This card is invented for practice. Show the card and read it aloud: "Source P: A spoonbill has a flat, wide beak. Source Q: It swings the beak through water to find food." Show three pictures: the spoonbill's flat, wide beak, the spoonbill's wings, a pond. Say: "Point to the picture that goes with both sources." Every child marks the choice independently.
+**s03-X97a** This card is invented for practice. Show the card and read it aloud: "Source P: A spoonbill has a flat, wide beak. Source Q: It swings the beak through water to find food." Show three pictures: a pond, the spoonbill's wings, the spoonbill's flat, wide beak. Say: "Point to the picture that goes with both sources." Every child marks the choice independently.
 
 **s03-X97b** This card is invented for practice. The same card stays in view. Say: "Say one note and its label." Every child answers independently. Have each child tag a sketched note with its source.
 
 ## Day 98
 
-**s03-X98av2** Reread aloud the part of Heron by the Water headed Waiting, page 2. Show three pictures: the heron striking a fish with its beak, the heron's long toes, a fish alone. Say: "Point to the picture that shows how the heron gets food." Every child marks the choice independently.
+**s03-X98av2** Reread aloud the part of Heron by the Water headed Waiting, page 2. Show three pictures: a fish alone, the heron striking a fish with its beak, the heron's long toes. Say: "Point to the picture that shows how the heron gets food." Every child marks the choice independently.
 
 **s03-X98bv2** The same part stays in view. Say: "Say one sentence that connects the beak to the food." Every child answers independently. Have each child connect part and food with an action arrow.
 
 ## Day 99
 
-**s03-X99a** This card is invented for practice. Show the card and read it aloud: "Source R: A curlew pokes its long, curved beak into mud to find food. Source S: A curlew finds worms and other small animals in the mud." Show three pictures: the curlew's beak in mud, a worm alone, the curlew's wing. Say: "Point to the picture that fits a note you can check in both sources." Every child marks the choice independently.
+**s03-X99a** This card is invented for practice. Show the card and read it aloud: "Source R: A curlew pokes its long, curved beak into mud to find food. Source S: A curlew finds worms and other small animals in the mud." Show three pictures: a worm alone, the curlew's beak in mud, the curlew's wing. Say: "Point to the picture that fits a note you can check in both sources." Every child marks the choice independently.
 
 **s03-X99b** This card is invented for practice. The same card stays in view. Say: "Say that note, and tell me where you found it." Every child answers independently. Have each child tag the common fact with both sources.
 
