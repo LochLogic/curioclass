@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
-Cart kit,5,5 6 8 9 10,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
-Impact goggles,1,1 5 6 8 9 10,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
-Goggle wipes,1,1 5 6 8 9 10,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
+Cart kit,5,5 6 8 9 10 13,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
+Impact goggles,1,1 5 6 8 9 10 13,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
+Goggle wipes,1,1 5 6 8 9 10 13,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
 Phone drawing,1,1 3,teacher folder,class,"phone-drawing.md, shown and not handed out.",no
 Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on side 1, six scenes and a signature on side 2. Kept all year.",no
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
-Question board,4,4 7 8 10,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
-Sticky notes,4,4,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10,supply shelf,student,One board and one marker for each student.,no
+Question board,4,4 7 8 10 15 16,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
+Sticky notes,4,4 12,supply shelf,student,"Two for each student, 60 in all.",no
+Response board and marker,2,2 10 12 13 14 16,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -15,10 +15,16 @@ Day 6 record,6,16,unit folder,student,The table on side 1 of the day 6 student p
 Force scale,8,8 9 10,supply shelf,group of five,"Reads a pull up to 2.5 newtons in steps of 0.05 newton. Six for the class. Set to zero before use, and never pulled past 2 newtons.",no
 Thin string,8,8 9,supply shelf,group of five,Two meters for each group. It joins the front of the cart to the force scale.,no
 Kitchen scale,8,8,supply shelf,group of five,"Reads the mass of a loaded cart in grams, up to at least 1 kilogram.",no
-Folded paper for leveling,9,9,supply shelf,group of five,Slid under the start end of the ramp until a gently started cart rolls at a steady speed.,no
-Plastic ruler,7,7,supply shelf,student,"Thirty, with steps of 1 millimeter. Pressed lightly with one finger across two books.",no
+Folded paper for leveling,9,9,supply shelf,group of five,"A stack of folded paper under the start end of the ramp and a stack half as high under its middle, changed until a gently started cart rolls at a steady speed.",no
+Plastic ruler,7,7 13 17,supply shelf,student,"Thirty, with steps of 1 millimeter. Pressed lightly with one finger across two books.",no
 Books for the ruler bridge,7,7,classroom shelf,pair,"Any two books of the same thickness for each pair, 30 in all.",no
 Lump of clay,7,7,teacher table,class,About the size of an egg. The teacher presses a thumb into it.,no
 Printed cart record,8,8 9 10,teacher folder,class,"cart-record.md. Two copies, for a group whose cart jams or a room with no carts. Invented for practice.",no
 Touch explanation,11,11,unit folder,student,"One sheet of lined paper, with the revised collision model on the back. Kept for unit 2 and not marked.",no
 Cart models drawn on day 11,11,12,unit folder,student,The back of the touch explanation. Partners check the arrows on day 12.,no
+Paper cup,13,13,supply shelf,class,One light cup that stands upside down on the lane. A cart pushes it. Keep a second cup ready.,no
+Graphs to show,14,14 20,teacher folder,class,"graphs.md. Side 1 is the right graph for the day 13 exit ticket, shown on day 14. Side 2 has the right graphs for item 3 of the mid-unit assessment, shown on day 20 and not before.",no
+Scrap paper to drop,15,15,supply shelf,student,"Two matching sheets for each student, 60 in all. One stays flat, and one is crumpled.",no
+Friction drawing,16,16,teacher folder,class,"friction-drawing.md. A wheel and a track, drawn much bigger than life, before and after rubbing. Shown and not handed out.",no
+Class energy model,16,16 24,classroom wall,class,Chart paper with the rolling cart in the middle and one arrow for each place its energy goes. Covered before an exit ticket. Used again on day 24.,no
+Look-back slip,17,17,unit folder,student,look-back.md. Three marks and one next step. Not scored.,no

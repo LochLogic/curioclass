@@ -84,10 +84,65 @@ s01-X10,(a) Both arrows are on the empty bin.,,,J,Puts the pair on one object.
 s01-P11-1,"I made the arrow on the bottle longer, because it got the dent.",,,A,Takes damage as a sign of the bigger push.
 s01-P11-2,The skin knows that the handle is soft.,,,I,Gives the brain’s work to the skin.
 s01-P11-3,2: The receptors decide what the thing is.,,,I,Gives the brain’s work to the receptors.
-s01-P11-4,Both say that memories can last for years.,,,,Only text B says this. No unit 1 letter.
+s01-P11-4,Both say that memories can last for years.,,,,Neither text says how long. Only text B speaks of memories. No unit 1 letter.
 s01-P11-5,The hand remembers how soft the handle was.,,,I,Gives the brain’s work to the skin.
 s01-P11-6,"Both arrows are on the first cart, so they cancel.",,,J,Puts the pair on one object.
 s01-P11-6,The heavier cart has the longer arrow.,,,A,Takes the heavier cart to push harder.
 s01-X11,"(a) The gate pushes harder, because it is heavy.",,,A,Takes the heavier object to push harder.
 s01-X11,(a) Both arrows are on the crate.,,,J,Puts the pair on one object.
 s01-X11,(b) The skin knows that it is rough.,,,I,Gives the brain’s work to the skin.
+s01-P12-1,"They push the same, because the marbles match.",,,,Leaves out what speed does to motion energy. No unit 1 letter.
+s01-P12-2,"The forces, because the floor pushed harder.",,,A,Takes damage as a sign of the bigger push.
+s01-P12-3,"Yes, although one arrow is longer.",,,A,Does not see that the two forces must be the same size.
+s01-P12-4,"0.100 joule, because the energy doubles each time.",,,,"Doubles again, although the mass went up by one more equal step. No unit 1 letter."
+s01-P12-5,"The floor pushed harder, so the phone broke.",,,A,Takes damage as a sign of the bigger push.
+s01-P12-5,"The two pushes canceled, so nothing happened to the floor.",,,J,Adds two forces that act on different things.
+s01-P12-6,The mass and the speed both go up from row to row.,,,D,Changes two things at once.
+s01-X12,The ferry pushed harder because it is heavier.,,,A,Takes the heavier object to push harder.
+s01-X12,"The two forces cancel, so the ferry did nothing to the dock.",,,J,Adds two forces that act on different things.
+s01-P13-1,"The whole food moved faster, like a cart.",,,,Mixes the motion of the particles with the motion of the whole thing. No unit 1 letter.
+s01-P13-2,"The empty cart, because it is lighter and faster.",,,,Goes by an idea and not by what was seen. No unit 1 letter.
+s01-P13-3,"Three dots with equal gaps, marked 2, 3 and 7.",,,L,Lists the numbers and leaves out the space between 3 and 7.
+s01-P13-4,"The side axis reads 0, 0.025, 0.050, 0.100 and 0.200.",,,L,The steps on the axis are not equal.
+s01-P13-5,The mass was kept the same.,,,,Names the thing that was changed. No unit 1 letter.
+s01-P13-6,A straight line is drawn through the first and last points.,,,E,Expects equal steps in speed to give equal steps in energy.
+s01-P13-7,"Straight, because the energy goes up.",,,E,Takes any rise to be a straight one.
+s01-X13,"(a) The numbers 1, 2 and 4 are at equal gaps, so the points seem to curve.",,,L,"Gives each number the next grid line, whatever its size."
+s01-X13,(b) The mass.,,,,Names the thing that was changed. No unit 1 letter.
+s01-P14-1,The energy was in the coin.,,,,Puts the energy in the thing that is moved later. No unit 1 letter.
+s01-P14-2,"B: times 2, because the speed doubled.",,,E,Treats speed as if it worked like mass.
+s01-P14-3,One goes up and the other goes up more.,,,,Names no step and no pattern. No unit 1 letter.
+s01-P14-4,"2: there is no energy, because nothing moves.",,,,Leaves out energy that is stored. No unit 1 letter.
+s01-P14-5,"The cart leaves at the same speed, because it is the same strip.",,,,Leaves out how the bend changes the stored energy. No unit 1 letter.
+s01-P14-6,"0.450 joule, because the speed doubled.",,,E,Doubles the energy when the speed doubles.
+s01-P14-7,"0.150 joule, because it doubles.",,,,"Doubles the last number, although the mass went up by one step. No unit 1 letter."
+s01-X14,"(b) Kai is right, because the energy doubles when the speed doubles.",,,E,Treats speed as if it worked like mass.
+s01-X14,"(a) 15 joules, and then 15 joules.",,,E,Expects equal steps in speed to give equal rises.
+s01-P15-1,"After: no energy, because the first cart stopped.",,,F,Leaves out where the energy went.
+s01-P15-2,The flat sheet is lighter.,,,,"The two sheets match, so they have the same mass. No unit 1 letter."
+s01-P15-3,Rough track: 0.250 joule.,,,,Adds the two numbers instead of subtracting. No unit 1 letter.
+s01-P15-4,One arrow that ends in the word “gone.”,,,F,Leaves out where the energy went.
+s01-P15-5,"The smooth track, because the cart was faster at the end.",,,,Reads the energy that is left as the energy that was taken. No unit 1 letter.
+s01-P15-6,Missing: 0.017 joule.,,,,Leaves out the energy of the first cart after the bump. No unit 1 letter.
+s01-P15-7,It was used up in the bump.,,,F,Leaves out where the energy went.
+s01-P15-8,"Lee is right, because the second cart started to move.",,,,Uses no number from the record. No unit 1 letter.
+s01-X15,"(a) It is used up, because the train stopped.",,,F,Leaves out where the energy went.
+s01-X15,"(b) Farther, because the card catches the air.",,,,Takes the push from the air to help the train. No unit 1 letter.
+s01-P16-1,"Nothing was steady, because the carts crashed.",,,,Leaves out the time before the bump. No unit 1 letter.
+s01-P16-2,They get used up.,,,F,Loses the energy instead of following it.
+s01-P16-3,An arrow to the word “gone.”,,,F,Leaves out where the energy went.
+s01-P16-4,"It keeps going, because the first cart used up the friction.",,,,Takes friction to be something that runs out. No unit 1 letter.
+s01-P16-5,"The arrow on the wastebasket is longer, because the chair is heavier.",,,A,Takes the heavier thing to push harder.
+s01-P16-6,"The chair’s, because more mass means a bigger change.",,,C,Reverses what mass does.
+s01-P16-7,"The wastebasket stopped, so the energy was gone.",,,F,Leaves out where the energy went.
+s01-P16-8,It is good.,,,,Names no piece. No unit 1 letter.
+s01-X16,(a) The energy is used up when the parcel stops.,,,F,Leaves out where the energy went.
+s01-X16,"(b) It slides farther, because the floor is already warm.",,,,Leaves out friction with the same floor. No unit 1 letter.
+s01-M1,"(a) The scenery cart pushes harder, because it is heavy.",,,A,Takes the heavier cart to push harder.
+s01-M1,"(a) Both arrows are on the parked cart, so they cancel.",,,J,Puts the pair on one object.
+s01-M3,"B: 8 joules at 4 meters per second, because the speed doubled.",,,E,Doubles the energy when the speed doubles.
+s01-M3,"A: 1, 3 and 5 are on three grid lines in a row, right after 0.",,,L,"Gives each number the next grid line, whatever its size."
+s01-P17-1,I will try harder.,,,,Names no item and no step. No unit 1 letter.
+s01-M2,(a) Push harder and add books at the same time.,,,D,Changes two things at once.
+s01-M2,"(h) With zero net force, the box stops.",,,B,Takes balanced forces to mean no motion.
+s01-M2,(h) A bigger mass changes speed more.,,,C,Reverses what mass does.
