@@ -8,7 +8,7 @@ s01-X3,The model stood through the exhibition.,,,F,Gives a detail without a them
 s01-X4,Food.,,,C,Names a topic.
 s01-X4,The boy buys the sweet.,,,A,The boy buys thread instead.
 s01-X5a,Neri was foolish.,,,D,Substitutes an opinion for the events.
-s01-X5b,You said she refused.,,,U,Replaces a partner’s claim that Neri tested the labels.
+s01-X5b,You said Neri refused.,,,U,Replaces a partner’s claim that Neri tested the labels.
 s01-X5b,She changed her mind.,,,R,Gives no located detail.
 s01-X5b,Both turns are taken by one speaker.,,,S,Leaves the agreed turn unused.
 s01-X5b,I agree.,,,T,Adds no question or reason.
@@ -82,7 +82,7 @@ s01-X20a,Packing.,,,C,Names the subject instead of stating a message.
 s01-X20b,The team watches a spaceship land.,,,H,The outcome does not follow from the matching mark.
 s01-X21,"After I showed the question at the exhibition, I went home to write it.",,,E,Reverses the supplied order.
 s01-X22,Then the club launched a rocket.,,,H,Adds an ending unrelated to the inquiry.
-s01-X22,"The stamp was smudged, but it proved the exact day the photograph was taken.",,,B,Overstates what a stamped envelope can establish.
+s01-X22,"The postmark was smudged, but it proved the exact day the photograph was taken.",,,B,Overstates what a postmark can establish.
 s01-X23a,"I checked it. I read it. I fixed it. Yo, the official report concludes.",,,J,Simply copies the draft.
 s01-X23a,I held it up. I saw a corner. I pulled it free. I fixed it.,,,P,"The discovery still feels rushed, since every short sentence starts the same way."
 s01-X23a,I eased the corner free. The agency hereby certifies completion.,,,Q,Shifts from personal narration to unexplained report language.

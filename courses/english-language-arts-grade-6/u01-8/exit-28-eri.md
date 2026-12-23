@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 
 (2) When the lead actor lost her voice, / Eri laid the costume out and called the understudy.
 
-A slash marks a phrase break.
+A slash marks a phrase break. An *understudy* learns a part so they can step in.
 
 Fill in the two boxes. Then write the theme.
 

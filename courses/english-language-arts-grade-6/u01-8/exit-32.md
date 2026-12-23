@@ -10,7 +10,7 @@ teacher_note: Release only in Exit ticket on day 32. Print one per student.
 
 Name: ____________________________    Date: ______________
 
-**Story.** Kemi usually clipped all the spent flowers. She stopped when she found finches eating the seeds from one.
+**Story.** Kemi usually clipped all the spent (faded) flowers. She stopped when she found finches eating the seeds from one.
 
 **Garden note.** Monday’s count lists only birds seen at the feeder by the gate.
 
