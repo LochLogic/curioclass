@@ -19,7 +19,7 @@ Listen twice before you write.
 | <br><br><br>&nbsp; | <br><br><br>&nbsp; |
 | <br><br><br>&nbsp; | <br><br><br>&nbsp; |
 
-**W.6.9b.** Explain which claim the details support and which they do not.
+**W.6.9b.** Explain which claim the details support, which they do not, and why.
 
 | Your answer |
 |---|

@@ -12,17 +12,17 @@ Name: ____________________________    Date: ______________
 
 Keep your argument beside this page.
 
-**W.6.9a.** Underline the two sentences that tie a choice to your theme. Name each choice and its section.
+**W.6.9a.** Underline two sentences that tie two different choices to your theme. Name each choice and its section.
 
 | Underlined sentence | The choice | Story section |
 |---|---|---|
 | 1 | <br><br>&nbsp; | <br><br>&nbsp; |
 | 2 | <br><br>&nbsp; | <br><br>&nbsp; |
 
-**W.6.4.** Name the guide row you meet best and the row that needs work.
+**W.6.4.** Name the guide row your paper does best and the row that still needs work.
 
-| Meets best | Still needs work |
+| Does best | Still needs work |
 |---|---|
-| <br><br><br>&nbsp; | <br><br><br>&nbsp; |
+| <br><br>&nbsp; | <br><br>&nbsp; |
 
 ☐ All four parts are there.   ☐ This part is still to be written: ____________________

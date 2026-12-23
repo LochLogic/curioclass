@@ -19,7 +19,7 @@ On day 41 students listen to a speaker before they see her words. On day 42 they
 
 The writing is long for an eleven-year-old, so the talk, the choosing and the plan all come first. The aim is about 500 words, and 650 is plenty. A paper with all four parts, an opening, two body paragraphs and an ending, has done the job even if it is shorter. A paper that is missing a part gets time on day 44.
 
-This first long argument is practice, and it gets no score. You read each opening in class while students write. After class you read only the two sentences each writer has underlined. The argument about the town council, later in the unit, is the one that is scored.
+This first long argument is practice, and it gets no score. You read each opening in class while students write. After class you read the two sentences each writer has underlined, the two guide rows on the ticket and its bottom line. The argument about the town council, later in the unit, is the one that is scored.
 
 ## Routines to review
 
@@ -27,7 +27,7 @@ The argument map, the story map with a message box and the essay with an opening
 
 ## Return and repair
 
-When a promise is treated as proof (error G), ask what anyone has seen. When a detail is copied and left alone (error H), add “so” and finish the sentence. When facts sit in a row with no claim over them (error J), ask what they add up to. When a theme is one word (error O), ask what the story says about that word.
+When a promise is treated as proof (error G), ask what anyone has seen. When a detail is copied and left alone (error H), add “so” and finish the sentence. When facts sit in a row with no claim over them (error J), ask what they add up to. When a theme is one word or only retells the story (error O), ask what the story says about that word.
 
 ## Set out
 
