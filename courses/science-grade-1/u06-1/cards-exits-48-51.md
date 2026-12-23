@@ -26,23 +26,23 @@ Keep these teacher directions separate from children's choices. Before class dra
 
 ## Day 49
 
-**X49a.** Draw each device as described. Collect all choices before revealing the next prompt.
+**X49a.** Draw two cups joined by a long straight string, its ends taped inside the cups; a small box with its paper top lying off beside it; a flashlight with a cardboard flap taped flat over the whole lens. Do not read this line aloud. Collect all choices before revealing the next prompt.
 
-"Invented for practice. Three pictures of message devices. First: two cups joined by a long straight string, its ends taped inside the cups. Second: a small box with its paper top lying off beside it. Third: a flashlight with a cardboard flap taped flat over the whole lens. Touch the one that could send a message now."
+"Invented for practice. Three pictures of message devices. First: two cups and a string. Second: a small box and its paper top. Third: a flashlight and a cardboard flap. Look at how each one is put together. Touch the one that could send a message now."
 
 **X49b.** All whisper and show the reason with their hands.
 
-"Invented for practice. The same three pictures. Say why the cups with the straight string could send a message now."
+"Invented for practice. The same three pictures. Say why the cups and string could send a message now."
 
 ## Day 50
 
-**X50a.** Draw equal blocks along each path. Everyone signals the chosen row.
+**X50a.** Draw equal blocks along each path. In the first row leave a gap between two blocks. In the second put one block partly on top of its neighbor. In the third every block touches the next and none is on top. Do not read this line aloud. Everyone signals the chosen row.
 
-"Invented for practice. Three pictures of identical wooden blocks laid along a new path. In the first there is a gap between two blocks. In the second one block lies partly on top of its neighbor. In the third the blocks sit in a line, each touching the next, none on top. Touch the row that tells how long the path is."
+"Invented for practice. Three pictures of identical wooden blocks laid along a new path. Look at how the blocks sit in each row. Touch the row that tells how long the path is."
 
-**X50b.** Draw the whole path. All count softly and hold up fingers.
+**X50b.** Draw the whole path with five equal crayons end to end. Do not say the number. All count softly and hold up fingers.
 
-"Invented for practice. A different path with five identical crayons laid end to end along it, each touching the next. Count the crayons out loud. How many crayons long is the path?"
+"Invented for practice. A different path with identical crayons laid end to end along it, each touching the next. Count the crayons out loud. How many crayons long is the path?"
 
 **X50c.** Show both planned sends. Everyone says and signals a choice, one for distance or two for message, then says and gestures what changes.
 
@@ -50,9 +50,9 @@ Keep these teacher directions separate from children's choices. Before class dra
 
 ## Day 51
 
-**X51a.** Draw both pairs. All signal a pair and say and show what changed.
+**X51a.** Draw both pairs. First pair: the same card at both marks, but a different signal at the farther mark. Second pair: the same card and the same signal at both marks. Do not read this line aloud. All signal a pair and say and show what changed.
 
-"Invented for practice. Touch the pair that shows whether distance changes what the friend gets. Two pictured trial pairs. In the first pair the sender uses the same card but the signal changes between the near mark and the farther mark. In the second pair the sender uses the same card and the same signal at both marks."
+"Invented for practice. Touch the pair that shows whether distance changes what the friend gets. Two pictured trial pairs. Look at the card and the signal at the near mark and the farther mark in each pair."
 
 **X51b.** Draw the three next steps. All signal one and say and show what changes.
 

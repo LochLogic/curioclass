@@ -30,7 +30,7 @@ Day 43. Point on the scene. Say the sentence while showing the claim and its evi
 
 ## Day 43
 
-- **X43a** asks: Invented for practice. A tree over bare ground in summer, and the same tree and ground in autumn with leaves lying on the ground. Touch the part of the place the tree changed.
+- **X43a** asks: Invented for practice. The same tree and place in summer and in autumn. Look all over both pictures. Touch the part of the place the tree changed.
   - Answer: The ground, now covered with leaves. Saying nothing changed because plants cannot change things is error G. This exit is response and is not scored.
   - Wrong: Says nothing changed because plants cannot change things. (error G, misses a plant change)
 - **X43b** asks: Same pictures. Say what the tree changed: I think ___, because I saw ___.

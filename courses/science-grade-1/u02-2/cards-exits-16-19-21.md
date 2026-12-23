@@ -13,7 +13,9 @@ For day 16, copy the original plan one into the drawing box on the half ticket b
 
 ## Day 16
 
-**Item s02-X16a.** Invented for practice. Two paper lighthouse plans. Plan one has wide root-like feet that end above the table. Plan two has wide root-like feet that rest on the table. Touch the plan whose feet can hold it up. Cards: plan one; plan two.
+**Pictures 16a, not read aloud.** Plan one: wide root-like feet that end above the table. Plan two: wide root-like feet that rest on the table.
+
+**Item s02-X16a.** Invented for practice. Two paper lighthouse plans, both with wide root-like feet. Look at where the feet end in each plan. Touch the plan whose feet can hold it up. Cards: plan one; plan two.
 
 **Item s02-X16b.** Invented for practice. The same two lighthouse plans. On plan one, draw one foot that can hold it up.
 
@@ -33,9 +35,13 @@ All say the arrow words and show the shape, then its effect, with hands. Scan bo
 
 ## Day 18
 
-**Item s02-X18a.** Invented for practice. Three sketch cards of a paper flag: two strips spread out to the table; two strips that end above the table; roots drawn on the flag. Touch the sketch whose strips will hold the flag up.
+**Pictures 18a, not read aloud.** Three sketches of the flag, in this order: two strips spread out to the table; two strips that end above the table; roots drawn on the flag.
 
-**Item s02-X18b.** Invented for practice. Two frames: the flag standing with its strips ending above the table, then the same flag tipped after the fan. Say what you would change and what you would do next.
+**Item s02-X18a.** Invented for practice. Three sketch cards of a paper flag. Look at what is drawn on each. Touch the sketch whose strips will hold the flag up.
+
+**Pictures 18b, not read aloud.** First frame: the flag standing, its strips ending above the table. Second frame: the same flag tipped after the fan.
+
+**Item s02-X18b.** Invented for practice. Two frames: the flag before the fan, then the same flag tipped after the fan. Look at its strips. Say what you would change and what you would do next.
 
 All say and mime the change, then show what comes next. Scan both steps.
 

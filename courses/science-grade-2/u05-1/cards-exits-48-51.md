@@ -52,9 +52,9 @@ Show a March 3 tomato with three green upright leaves. Label sunlight with water
 
 ## X51a Sunflower pairs
 
-Show M and N. All signal one for M or two for N.
+Show M and N, with one bright window plant and one dim corner plant in each. In M draw the same cups, soil and spoonfuls of water for both plants. In N draw different cups and different spoonfuls of water. All signal one for M or two for N.
 
-**Read aloud.** Look at two pairs of young sunflowers. In pair M, the cups, the soil and the water are the same, and one plant is in a bright window and one is in a dim corner. In pair N, the cups are different and the spoonfuls of water are different, and one plant is in a bright window and one is in a dim corner. Pip says the taller plant is the healthier one. Touch the pair that checks Pip's idea fairly.
+**Read aloud.** Look at two pairs of young sunflowers, pair M and pair N. In each pair, one plant is in a bright window and one is in a dim corner. Look at the cups, the soil and the water in each pair. Pip says the taller plant is the healthier one. Touch the pair that checks Pip's idea fairly.
 
 **Teacher key.** Pair M. Its cups, soil and water are the same, so only the light is different. N also changes cups and water, error A.
 

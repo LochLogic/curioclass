@@ -23,7 +23,7 @@ Place a loose ball where it should go while saying the change. Provide a ramp pi
 Touch the stop and place a second car at the wanted spot while saying the sentence. Leave a pointer at the stop.
 
 **Picture.** A toy car at the foot of a card ramp on a floor lane, stopped with a clear gap short of a garage square marked with tape. Nothing else is drawn.
-**Spoken:** "Invented for practice. Pip's toy car rolled off a card ramp and stopped short of its garage square. Say the problem in one sentence: The car stops ___. We want it to ___."
+**Spoken:** "Invented for practice. Pip's toy car rolled off a card ramp. Look at where the car stopped and at its garage square. Say the problem in one sentence: The car stops ___. We want it to ___."
 
 ## Day 22 (three questions)
 
@@ -47,5 +47,5 @@ Keep 24b covered. Say the change while placing a loose bumper and pointing to ev
 
 **Picture for 24a.** A toy truck and a garage square off to one side. The truck's path runs straight past a card bumper that sits beside the path with a clear gap, and ends beyond the garage square. No bend is drawn.
 **Picture for 24b.** A separate picture: the truck's path turns at a card bumper. Three small marks on the path: one well before the bumper, one at the touch, one far after.
-**Spoken 24a:** "Invented for practice. Pip's toy truck rolled straight past a card bumper that sat beside its path, and missed the garage square. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___."
+**Spoken 24a:** "Invented for practice. Pip's toy truck missed the garage square. Look at the truck's path and at the card bumper. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___."
 **Spoken 24b:** "Invented for practice. A toy truck rolled toward a card bumper and turned. Three marks are on its path: one well before the bumper, one where the truck meets the bumper, one far after. Touch the mark where the truck began to turn."

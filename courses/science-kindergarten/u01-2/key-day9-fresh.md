@@ -13,7 +13,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-day9-fr
 
 ## Day 9
 
-- **X9** asks: Invented for practice, and not scored. Touch the two pictures that make a fair check of a harder push on a puck. Cards: pair one, the same puck, surface, start and way, pushed gently and then harder; pair two, a soft puck pushed gently and a heavy puck pushed hard.
+- **X9** asks: Invented for practice, and not scored. Touch the two pictures that make a fair check of a harder push on a puck. Cards: pair one, a puck pushed gently and then harder; pair two, a soft puck pushed gently and a heavy puck pushed hard.
   - Answer: Pair one: the same puck, surface, start and way, with only the push changed.
   - Wrong: Touches pair two because different pucks are needed. (error A, changes the puck as well as the push)
 - **X9b** asks: Invented for practice, and not scored. Touch the picture where something made the cloth move. Cards: the puck touching the folded cloth; the puck beside the cloth with a gap between them.

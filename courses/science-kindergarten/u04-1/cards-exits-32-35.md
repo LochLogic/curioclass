@@ -31,16 +31,16 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 ## Day 34
 
 **Cards.** A goat eating grass and a sunflower being watered.
-**Spoken 34a:** "Invented for practice. Cards: a goat eating grass and a sunflower being watered. Touch the one that eats."
+**Spoken 34a:** "Invented for practice. Two cards: a goat and a sunflower. Look at what is happening on each card. Touch the one that eats."
 **Picture.** A cow with hay and a cat with fish. Cards: yes, no.
-**Spoken 34b:** "Invented for practice. A cow with hay and a cat with fish. Do the cow and the cat eat the same? Touch yes or no, then show me how you know."
+**Spoken 34b:** "Invented for practice. Two cards: a cow and a cat, each with its food. Do the cow and the cat eat the same? Touch yes or no, then show me how you know."
 
 **Response.** Touch the eater. Next show a yes or no card and point out the two foods.
 
 ## Day 35
 
 **Picture.** A hillside. Cards: a bush in the open sun with full green leaves; a bush under a thick roof of branches with a few pale leaves; a chipmunk holding a seed; a hiker eating a sandwich.
-**Spoken 35a:** "Invented for practice. Two bushes on a hillside: one stands in the open sun with full green leaves, and one stands under a thick roof of branches with a few pale leaves. Touch the bush that gets the light it needs."
+**Spoken 35a:** "Invented for practice. Two bushes on a hillside. Look at where each bush stands and at its leaves. Touch the bush that gets the light it needs."
 **Spoken 35b:** "Invented for practice. Same hillside cards. The chipmunk eats seeds. Tell me what the hiker eats."
 
 **Response.** Touch one bush. Name the food and keep a finger on the food pictured.

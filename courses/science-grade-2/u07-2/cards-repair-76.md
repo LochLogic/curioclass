@@ -27,7 +27,7 @@ Copy only the needed strip per pair. A child working alone can point and explain
 
 Give each child only their assigned choices. Keep each letter with its choices. The child touches and files one card privately in a named envelope. Set unused cards aside.
 
-- f, N or O. Toy signpost. Stiff stick / floppy ribbon.
+- f, N or O. Toy signpost. Craft stick / ribbon. Show a real stick held up straight and a real ribbon hanging down. Do not say stiff or floppy.
 - g, P, Q or I. Banana slice firm Monday, frozen Tuesday, soft and brown Friday. Yes / no.
 - h, R or S. Marigolds with equal water. Sun, 6 cm, green and firm / dark, 9 cm, pale and leaning. Use the pair to illustrate the comparison. Check independent planning for R on exit c.
 - i, T or U. Okra. Sun and water, green and firm / sun without water, limp / water in the dark, pale and leaning.
@@ -37,7 +37,7 @@ Give each child only their assigned choices. Keep each letter with its choices. 
 
 Read each full stem from the key or ticket. Keep choices together by letter. For b and d make two sets per letter, a decision and the observation used as evidence. File one of each.
 
-- a. Four tubes and three boards form a shelter, then a bench. Nothing new / more boards / new tubes.
+- a. Show four tubes and three boards as a shelter, then the same seven pieces as a bench. Do not say they are the same. Nothing new / more boards / new tubes.
 - b. Gelatin dessert. Yes / no. Evidence labels: firm at first / warm liquid / firm after chilling.
 - c. Pea control in sun with water. Sun without water / dark without water / dark with water. Keep the later results hidden until all choices are filed.
 - d. Two weeks later. Yes / no. Evidence labels: green, 7 cm / limp, 4 cm.
@@ -47,20 +47,20 @@ Cut out one copy of the final sheet per child. Keep the case sets separate. Give
 
 <div style="break-before:page">
 <h2>Read aloud, day 76</h2>
-<p><b>f</b> Invented for practice, not scored. A toy signpost must stand up. Touch the piece that suits the job: a stiff craft stick or a floppy ribbon.</p>
+<p><b>f</b> Invented for practice, not scored. A toy signpost must stand up. Touch the piece that suits the job: a craft stick or a ribbon.</p>
 <p><b>g</b> Invented for practice, not scored. Dated pictures: Monday, a firm banana slice. Tuesday, the slice frozen hard. Friday, the slice thawed, soft and brown. Pip says it returned because it is a banana slice again. Touch yes or no: is Pip right?</p>
 <p><b>h</b> Invented for practice, not scored. Two marigold seedlings have the same water. One in the sun is 6 centimeters, green and firm. One in the dark is 9 centimeters, pale and leaning. Touch the healthier seedling.</p>
 <p><b>i</b> Invented for practice, not scored. Three okra seedlings: one with sun and water is green and firm; one with sun and no water is limp; one with water in the dark is pale and leaning. Touch the one that got what a plant needs.</p>
 <p><b>j</b> Invented for practice, not scored. Two cards about our chard seedling: our dated record, measured 5 centimeters, and an invented card that says 8 centimeters. Touch the card that is stronger evidence about our seedling.</p>
-<p><b>a</b> Invented for practice, not scored. Four cardboard tubes and three flat boards make a shelter. The same pieces make a bench. Touch what the bench needs that the shelter did not have: nothing new, more boards, or new tubes.</p>
-<p><b>b</b> Invented for practice, not scored. A bowl of gelatin dessert is firm. A grown-up warms it and it is liquid. It cools in the fridge and is firm again. Pip says heating always changes a thing for good. Touch yes or no: is Pip right? Then touch the card that shows it.</p>
+<p><b>a</b> Invented for practice, not scored. Four cardboard tubes and three flat boards make a shelter. Then there is a bench. Look at the pieces in both. Touch what the bench needs that the shelter did not have: nothing new, more boards, or new tubes.</p>
+<p><b>b</b> Invented for practice, not scored. Three cards show a bowl of gelatin dessert: at first, after a grown-up warms it, and after it cools in the fridge. Pip says heating always changes a thing for good. Touch yes or no: is Pip right? Then touch the card that shows it.</p>
 <p><b>c</b> Invented for practice, not scored. We want to know whether a pea seedling needs water. The control is sun and water. Touch the seedling to add: sun and no water, dark and no water, or dark and water.</p>
 <p><b>d</b> Invented for practice, not scored. After two weeks the sun-and-water pea is 7 centimeters and green. The sun-and-no-water pea is 4 centimeters and limp. Pip says the pea needs no water because it is still alive. Touch yes or no: is Pip right? Then touch the card that shows it.</p>
 </div>
 
 <div style="break-before:page;font-size:18pt;line-height:1.15">
 <b>Choice cards, day 76</b> | Invented for practice
-<table style="width:100%;table-layout:fixed;font-size:18pt;margin:.18em 0"><tr><td style="border:1px dashed black;padding:.24em"><small>f</small> Stiff stick</td><td style="border:1px dashed black;padding:.24em"><small>f</small> Floppy ribbon</td></tr></table>
+<table style="width:100%;table-layout:fixed;font-size:18pt;margin:.18em 0"><tr><td style="border:1px dashed black;padding:.24em"><small>f</small> Craft stick</td><td style="border:1px dashed black;padding:.24em"><small>f</small> Ribbon</td></tr></table>
 <table style="width:100%;table-layout:fixed;font-size:18pt;margin:.18em 0"><tr><td style="border:1px dashed black;padding:.24em"><small>g</small> Yes</td><td style="border:1px dashed black;padding:.24em"><small>g</small> No</td></tr></table>
 <table style="width:100%;table-layout:fixed;font-size:18pt;margin:.18em 0"><tr><td style="border:1px dashed black;padding:.24em"><small>h</small> Sun, green</td><td style="border:1px dashed black;padding:.24em"><small>h</small> Dark, pale</td></tr></table>
 <table style="width:100%;table-layout:fixed;font-size:18pt;margin:.18em 0"><tr><td style="border:1px dashed black;padding:.24em"><small>i</small> Sun and water</td><td style="border:1px dashed black;padding:.24em"><small>i</small> Sun, no water</td><td style="border:1px dashed black;padding:.24em"><small>i</small> Dark with water</td></tr></table>

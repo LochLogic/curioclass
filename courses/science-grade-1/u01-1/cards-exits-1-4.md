@@ -64,7 +64,7 @@ Draw one fixed post and four time pictures for arrival, late morning, after lunc
 **Strip 2, from yesterday.** The same pole, as three small cards: a dot on the left spot; a dot on the middle spot; a flap card for the third look. A date box. Below it, a blank row of three ground spots with no dots and no flap, so no spot is marked as the answer.
 **Three touch cards:** left; middle; right.
 
-**s01-X3a.** Invented for practice. A pole in a sandbox has two strips of dots. Strip one, kept from last week, shows left, middle, right. Strip two, from yesterday, is three small cards: a dot on the left, a dot in the middle and a flap card for the third. On the blank row of three spots, touch where the covered dot is. Cards: left; middle; right.
+**s01-X3a.** Invented for practice. A pole in a sandbox has two strips of dots. Strip one, kept from last week, shows three dots. Strip two, from yesterday, is three small cards: two dots and a flap card for the third. Look at both strips. On the blank row of three spots, touch where the covered dot is. Cards: left; middle; right.
 
 **s01-X3b.** Invented for practice. Look at the same two strips. Say: I think ___, because I saw ___.
 
@@ -75,4 +75,4 @@ Each says the frame softly, shows the spot number and supporting strip number, t
 **Card 4c.** A rooftop with a chimney, drawn at lunchtime: a bright sky, the sun with short rays low on one side, and a pale moon drawn as a round shape with a dotted edge on the far side of the sky. A clock picture reading midday.
 **Two touch cards:** a tick (yes); a cross (no).
 
-**s01-X4c.** Invented for practice. A pale moon is over a rooftop at lunchtime, and the sun is shining on the other side of the sky. Can the moon be in the day sky? Touch yes or no.
+**s01-X4c.** Invented for practice. Look at the sky over this rooftop at lunchtime. Can the moon be in the day sky? Touch yes or no.

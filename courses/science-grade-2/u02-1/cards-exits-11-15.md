@@ -14,7 +14,7 @@ Teacher preparation. Make one named card per child from the picture descriptions
 
 **Picture:** Three small drawings side by side, labeled Monday, Friday and one month later. All three show the ground under a swing seen from the side. Monday and Friday: the ground is smooth and flat, the same in both. One month later: the same ground has a scuffed hollow under the seat.
 
-**Say:** "Look at three pictures of the ground under the swings, marked Monday, Friday and one month later. Pip says the swing ground never changes, because it looked the same on Monday and on Friday. Point to the picture that shows Pip is wrong."
+**Say:** "Look at three pictures of the ground under the swings, marked Monday, Friday and one month later. Pip says the swing ground never changes. Point to the picture that shows Pip is wrong."
 
 Point to one picture with a removable tab.
 
@@ -38,7 +38,7 @@ Use one tab for speed and one for the words.
 
 **Picture:** Two small drawings of a hillside terrace, labeled older and later. Older: a flat ledge with a sharp edge. Later: the same place, the ledge rounded into a slope. Under them, the caption: Rain splashed small bits down, a little each year. Two circles: yes, no.
 
-**Say:** "Look at an older drawing of a flat ledge on a hillside terrace and a later drawing where the ledge has a rounded slope. The caption says: Rain splashed small bits down, a little each year. Nobody saw the ledge change on any day. How do you know whether it changed?"
+**Say:** "Look at an older drawing and a later drawing of a ledge on a hillside terrace. The caption says: Rain splashed small bits down, a little each year. Nobody saw the ledge change on any day. How do you know whether it changed?"
 
 Tab yes or no and the part of the drawing that supports it.
 

@@ -30,8 +30,10 @@ Sketch each record and read the choices in order. Cover the whole missing look. 
 
 **s01-X8a.** Invented for practice. A sun strip shows a cornfield on the left, a tall pine in the middle and a train station on the right. At look one the sun is low above the cornfield. Look two is covered. At look three the sun is lower above the train station. Touch where the sun was at look two. Cards: low above the cornfield; high above the tall pine; lower above the train station.
 
+**Picture 8b, not read aloud.** A pale moon high over a bridge in a bright sky, with a clock at two.
+
 <!-- keyread: choices s01-X8b -->
 
-**s01-X8b.** Invented for practice. A card shows a pale moon high over a bridge at two in the afternoon. A girl says the moon is only out at night. What would you tell her? Touch one. Cards: the moon can be in the day sky; the moon is out only at night.
+**s01-X8b.** Invented for practice. A card shows the sky over a bridge at two in the afternoon. Look at the card. A girl says the moon is only out at night. What would you tell her? Touch one. Cards: the moon can be in the day sky; the moon is out only at night.
 
 **s01-X8c.** Invented for practice. A hill-top station kept sky records: a clear dark night with stars marked, a clear day with nothing marked, and a clear dark night not drawn yet. Touch what the blank night shows. Cards: stars; no stars.

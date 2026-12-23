@@ -31,7 +31,7 @@ Each child places a triangle by the choice, then quietly tells Pip while placing
 
 ## Day 24: C24E
 
-A white sheep with a black face and black legs, with three young at the same size: a white lamb with a black face and black legs; a white lamb with a black face, black legs and one black patch on its back; a duckling. Caption: "The sheep's lambs are here." Three small cards for item b: a black face, black legs and white wool, like the parent; the black patch on its back; it stands on grass.
+A white sheep with a black face and black legs, with three young at the same size: a white lamb with a black face and black legs; a white lamb with a black face, black legs and one black patch on its back; a duckling. Caption: "The sheep's lambs are here." Three small cards for item b: a black face, black legs and white wool; the black patch on its back; it stands on grass.
 
 Leave a triangle at every selected young and another at the chosen evidence picture. Keep all three evidence pictures on the same sheet.
 
