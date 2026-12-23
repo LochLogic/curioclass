@@ -2338,11 +2338,17 @@ def print_version(v):
     return v
 
 
+def credit_lines(credits):
+    """Each credit once, without a writer's "Shape: ..." note after it (344 social studies 5 rows, 2026-12-23): the note
+    names what the question tests, and it printed at the foot of the student page."""
+    return [c for c in dict.fromkeys(re.sub(r'\s*\bShape:.*', '', c, flags=re.S).strip() for c in credits) if c]
+
+
 def foot_line(h, course, credits=()):
     s = 'Curio Class, %s, day %s, version %s, CC BY 4.0, curioclass.org' % (
         course_name(course), int(h['day']), print_version(h['version']))
     return '<div class="foot">%s%s</div>' % (html.escape(s), ''.join(
-        '<br>%s' % html.escape(c) for c in credits))
+        '<br>%s' % html.escape(c) for c in credit_lines(credits)))
 
 
 def branch_only(d, rows):
@@ -4141,6 +4147,7 @@ def self_test():
     assert keep_mixed('<style>a{flex:1 1/2}</style><i title="2 3/8">x</i>') == '<style>a{flex:1 1/2}</style><i title="2 3/8">x</i>'
     assert keep_mixed(stacked('6 3/4 in')).startswith('<span style="white-space:nowrap">6<span class="frac">')
     assert keep_mixed(stacked('3/4 in')) == stacked('3/4 in')
+    assert credit_lines(['Ours, CC BY 4.0. Shape: Explain harm.', 'Ours, CC BY 4.0. Shape: Name a stake.', 'NOAA']) == ['Ours, CC BY 4.0.', 'NOAA']
     print('lesson.py self-test: ok')
     return 0
 
