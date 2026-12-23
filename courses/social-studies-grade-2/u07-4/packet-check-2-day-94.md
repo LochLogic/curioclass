@@ -19,8 +19,9 @@ Joss Harrow, the town clerk, wrote this notice for the Sallow Ford paper. He was
 
 <p style="font-size:9pt">Invented for practice. Made by Curio Class.</p>
 
-<div style="break-before:page;font-size:11pt">
 <h2>Teacher only: check 2 record sheet</h2>
+<div style="break-before:page;font-size:11pt">
+<p><b>Check 2 record sheet</b></p>
 <p>Use items 1 to 5 on day 94 and 6 to 13 on day 95. Enter the day 96 group under G, then both exit marks and the next step. Transfer each child's results privately to grade 3. Use shown (S), shown with help (H) or not yet seen (N). Keep each mark separate.</p>
 <table style="table-layout:fixed;text-align:center;font-size:10pt"><tr><th style="width:18%">Name</th><th style="padding:1px">1</th><th style="padding:1px">2</th><th style="padding:1px">3</th><th style="padding:1px">4</th><th style="padding:1px">5</th><th style="padding:1px">6</th><th style="padding:1px">7</th><th style="padding:1px">8</th><th style="padding:1px">9</th><th style="padding:1px">10</th><th style="padding:1px">11</th><th style="padding:1px">12</th><th style="padding:1px">13</th><th style="padding:1px">G</th><th style="padding:1px">a</th><th style="padding:1px">b</th><th style="width:13%">Next</th></tr>
 <tr style="height:0.24in"><td></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td style="padding:0"></td><td></td></tr>
