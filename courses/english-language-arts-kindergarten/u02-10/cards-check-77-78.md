@@ -44,7 +44,7 @@ Give only today's fifteen the form. Keep each teacher prompt private. Copy only 
 
 Keep these covered until the individual turn or the whole-class signal. Say the cases are invented for practice. Give no model.
 
-- **Counters.** Say wig. Say each sound, one counter for each.
+- **Counters.** Say ham. Say each sound, one counter for each.
 - **Names.** Show H, h, N and n. Say the name of each letter.
 - **Side 1.** Dictate /r/, short u, /g/. Write one letter for each sound you hear.
 - **Side 2.** Read twice. Max the pup dug a hole by the fence. He found a bone.
@@ -54,7 +54,7 @@ Keep these covered until the individual turn or the whole-class signal. Say the 
 
 Use the day's key for each component and its error letter. For the toy exchange, listen for a question about the sharing plan, the cart going ahead on day 77 or the block sliding on day 78, and a request about a word. For the day 77 story accept Zack. For the information card accept under the ground. The top grows in the air. On day 78 accept the vine and climbing onto the ice respectively. For the last prompt listen for a question about the named word or its use on that card. Record each child's own question.
 
-On day 79 hear 30 children separately for the three sounds of wig with three pushes and the names of both cases of h and n. Record sounds given instead of names as error A. For all 30, check side 1 for r, u, g in order and side 2 for a bone. A drawing of the fence alone gives the setting. Do not mark a fine-motor difficulty as a missed detail.
+On day 79 hear 30 children separately for the three sounds of ham with three pushes and the names of both cases of h and n. Record sounds given instead of names as error A. For all 30, check side 1 for r, u, g in order and side 2 for a bone. A drawing of the fence alone gives the setting. Do not mark a fine-motor difficulty as a missed detail.
 
 ## Private record, one per child
 
