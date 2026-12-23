@@ -1,15 +1,26 @@
 # Directions for key reads: World History I, unit 3
 
-For the blind key read of days 42 to 46, the only days of the unit with written pages: the exits of days 42, 43, 44
-and 46 and the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no
+For the blind key read of days 31 to 34 and 42 to 46, the only days of the unit with written pages: the exits of days
+31 to 34, 42, 43, 44 and 46, the practice of days 31 to 34, and the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no
 answer and does not say how anything is scored.
 
 ## What the student has at each item
 
-Open each sheet with `view`, naming the item with `--for`. All are in courses/world-history-i/u03-4/.
+Open each sheet with `view`, naming the item with `--for`. The sheets of days 31 to 34 are in
+courses/world-history-i/u03-1/. The others are in courses/world-history-i/u03-4/.
 
 | Item | What is open |
 |---|---|
+| s03-X31, s03-X32, s03-X32b, s03-X33, s03-X33b, s03-X34, s03-X34b | nothing: the case is in the question; every sheet is in the folder and the board is erased |
+| s03-P31-1 | power-words.md, Side 1, the two accounts, read aloud first |
+| s03-P31-2 | power-words.md, both sides |
+| s03-P31-3 | nothing: the sheet is turned over |
+| s03-P31-4 | power-words.md, both sides, with a partner |
+| s03-P32-1, s03-P33-1, s03-P34-1 | nothing: they look back to days 6, 22 and 9, which have no written pages yet |
+| s03-P32-2, s03-P32-3 | gold-salt-people.md, Side 1 |
+| s03-P32-4, s03-P32-5 | gold-salt-people.md, Side 2 |
+| s03-P33-2, s03-P33-3, s03-P33-4, s03-P33-5 | timbuktu.md, both sides |
+| s03-P34-2, s03-P34-3, s03-P34-4, s03-P34-5 | two-coasts.md, both sides; for s03-P34-2 say where the line goes |
 | s03-X42-v2, s03-X43-v2, s03-X44-v2 | nothing: the case is in the question; paper to sketch or draw on |
 | s03-X46-v2 | the class parallel timeline (sample below); the source sheets are put away |
 | s03-A1-v2, s03-A2a, s03-A2b-v2, s03-A6 | the assessment paper only; the packet stays covered until Side 2; the folders and option sheets are with the teacher |
@@ -22,6 +33,9 @@ Open each sheet with `view`, naming the item with `--for`. All are in courses/wo
 The student works alone. The teacher may read a source aloud and explain a word in one line, and explains nothing
 else. For the survey items use what a grade 9 student would have learned about these kingdoms on days 31 to 41.
 The two maps and the year axis are on the assessment paper: say where each mark or arrow goes.
+
+For s03-X31 the student has met these five words in class that day: hereditary rule, dynasty, kingdom, empire and feudal
+society.
 
 Solve s03-A2a, s03-A2b-v2 and the three phrases of s03-A2d before you read the samples or open any sheet but the
 assessment paper.

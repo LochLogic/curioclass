@@ -1,0 +1,28 @@
+---
+piece: opener
+course: world-history-i
+unit: 3.1
+version: draft
+credit: ours
+---
+# Section 3.1: What did African rulers and cities build?
+
+Students learn five words for power. Then they meet Ghana, Mali, Songhai, Axum, the Swahili city-states and Great Zimbabwe, each on its own terms. They ask the unit's question for the first time: was a ruler's power in this age won mainly by trade, by faith or by the sword?
+
+**Before day 31.** Make the section 3.1 pack for each student: Five words for power; Gold, salt and people; Timbuktu: trade, rulers and books; and Two coasts, two times. Each is one sheet, printed on both sides. Mark the readiness check from day 30. Print eight copies of Readiness cards 31.
+
+**Before days 32 to 34.** Print eight copies of the Second try sheet for the day. Print each exit ticket and keep it out of sight until the exit.
+
+**Dates to keep apart.** Axum was strongest in the 200s to the 500s. Ghana was at its height in the early 1000s. Mali began about 1235, and Songhai took Timbuktu in 1468. The Swahili city-states were strongest in the 900s to the 1400s. Great Zimbabwe was built from the 1000s to the 1400s.
+
+**With care.** Say "enslaved people," and say what was done to them: they were captured, sold, and forced to walk, sail and work. Never list people with goods without saying so. Do not act out a sale, a raid or a march. Do not ask any student to speak for a group. Any student may pass in talk.
+
+**Living peoples.** The Soninke, Mande, Songhai, Tuareg, Swahili and Shona peoples live today. So do the families who keep Timbuktu's manuscripts. Use the present tense for them.
+
+**In their own terms.** Tell what each state did and why it worked. Do not measure it against Europe. People in Africa founded and ruled every place in this section. Imported goods show trade.
+
+**Whose words we have.** The sheets name each teller. Al-Sa'di and Ahmad Baba wrote about their own city. The Soninke and Songhai traditions are a people's own memory. Al-Idrisi and Ibn Battuta were visitors or outsiders. Enslaved people's own words are missing, and the sheets say so.
+
+**What we do not know.** The edges of old empires are not exact. Nobody wrote down the names of the girls and women in the caravan of 1353.
+
+**For every student.** Any page may be printed large or read aloud. A scribe may write exactly what a student says.

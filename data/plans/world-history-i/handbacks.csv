@@ -1,5 +1,4 @@
 from_day,to_day,what,where,minutes,error,note
-30,31,s03-R1 s03-R2,opening,10,B,"readiness gaps R1 and R2: after the hook, resource zones and the coast and date cards"
 30,37,s03-R3,warm-up,5,O,"readiness gap R3: water, stops and merchant relays, re-asked with a new route, not marked"
 41,42,s03-X41,warm-up,5,L,day 41 exit: what a court source can and cannot show
 41,42,s03-X41,warm-up,0,A,day 41 exit: dynasty and empire applied together to Mansa Sulayman if many showed A
@@ -12,3 +11,12 @@ from_day,to_day,what,where,minutes,error,note
 44,46,s03-X44-v2,feedback,0,P,day 44 exit returned with the assessment; a P miss joins the P response group
 45,46,s03-A1-v2 s03-A2-v2 s03-A2a s03-A2b-v2 s03-A2d s03-A3-v2 s03-A4 s03-A5a s03-A5b s03-A6,feedback,10,,"the marked assessment, by component; the A2a, A2b and A2d key read aloud first; response groups from the marks"
 46,49,s03-X46-v2,feedback,0,H,"day 46 exit returned on day 49, the respond day after course-level check 1; an H miss joins the timeline group"
+30,31,s03-R1,own,10,B,"readiness check: salt, gold and where ancient Ghana was, with Readiness cards 31"
+30,31,s03-R2,own,0,H,"readiness check: Axum and the Swahili coast, on the same cards"
+31,32,s03-X31,own,5,,a missed word: the Words case on Second try 32
+32,33,s03-X32,own,5,I,case I on Second try 33
+32,33,s03-X32b,own,0,J,on the same slip: case J on Second try 33
+33,34,s03-X33,own,5,N,case N on Second try 34
+33,34,s03-X33b,own,0,H,on the same slip: case H on Second try 34
+34,35,s03-X34,own,5,C,"section 3.2 writes the repair: a good that passes from hand to hand, and goods both ways; K where a student names foreign builders"
+34,35,s03-X34b,own,0,H,on the same slip: Axum and the Swahili coast by sea and time
