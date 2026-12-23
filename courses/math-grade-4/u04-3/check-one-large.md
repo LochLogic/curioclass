@@ -27,7 +27,7 @@ credit: ours
 
 <div style="page-break-before:always"></div>
 
-<p style="margin:0in 0 .03in"><b>1. (c)</b> Is 79 prime or composite? Tell how you know.</p>
+<p style="margin:0in 0 .03in"><b>1. (c)</b> Is 79 prime or composite? Tell how you know. Write which numbers you tried.</p>
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"></div>
 

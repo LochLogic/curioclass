@@ -1785,7 +1785,6 @@ sC-K155-3,Calls whole tube flat.,,,U,Error U: Calls whole tube flat. Correct: Di
 sC-K155-4,Names only color.,,,V,Error V: Names only color. Correct: Connects actions to measurable attributes.
 sC-X154-1,Draws all fourteen.,,,A,"Error A: Draws all fourteen. Correct: Eleven for uncrossed places; selection task, not route repair."
 sC-X154-2,Adds seventeen more.,,,R,"Error R: Adds seventeen more. Correct: Adds seven, preserves ten."
-sC-X154-3,Draws nine by joining four.,,,Y,"Error Y: Draws nine by joining four. Correct: One inside; component evidence, not whole fluency."
 sC-X154-4,Circles one group after switching units.,,,M,Error M: Circles one group after switching units. Correct: Circles four groups; partial transition only.
 sC-X154-5,Shows just four arriving.,,,R,"Error R: Shows just four arriving. Correct: Five in final region, joining both parts; component only."
 sC-X155-1,Changes second whole to ten.,,,R,Error R: Changes second whole to ten. Correct: Distinct pairs each total nine; zero/nine allowed. Reversing same pair alone is not a new split.
@@ -2279,3 +2278,4 @@ sC-P155-weight,Lowers the carton hand because it looks larger.,,,T,Use the obser
 sC-P155-cup,Shows color alone.,,,V,"Use the observed action. Two of height, width, weight or capacity shown by matching actions."
 sC-P155-face,Treats the whole box as a flat rectangle.,,,U,Use the observed action. Two matching flat rectangles with four corners each after the turn.
 sC-P155-hidden,Copies the three visible as hidden.,,,Z,Use the observed action. One hidden and three visible make four.
+sC-X154-3,Draws five by joining the four.,,,Y,"Error Y: Draws five by joining the four. Correct: One inside; component evidence, not whole fluency."

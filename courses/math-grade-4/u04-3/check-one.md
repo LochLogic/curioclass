@@ -27,7 +27,7 @@ credit: ours
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"></div>
 
-</div><div style="width:48.5%"><p style="margin:0.1in 0 .03in">(c) Is 79 prime or composite? Tell how you know.</p>
+</div><div style="width:48.5%"><p style="margin:0.1in 0 .03in">(c) Is 79 prime or composite? Tell how you know. Write which numbers you tried.</p>
 
 <div style="border-bottom:1px solid #000;height:0.6in;box-sizing:border-box;padding-top:0.26in;line-height:1.1"></div>
 
@@ -43,15 +43,19 @@ credit: ours
 
 <div style="page-break-before:always"></div>
 
-<p style="margin:0in 0 .03in"><b>2. (a)</b> Each strip is one whole. The strips show 7/3. Draw lines on the strips to show that 7/3 = 14/6.</p>
+<p style="margin:0in 0 .03in"><b>2. (a)</b> Each strip is one whole. The strips show 7/3. Cut every third into 2 equal parts. Write the new fraction.</p>
 
 <svg viewBox="0 0 956 68" width="9.56in" style="display:block;max-width:100%;margin:.06in 0" role="img" aria-label="3 equal strips, each cut into 3 equal parts, with 7 parts shaded" xmlns="http://www.w3.org/2000/svg"><rect x="3.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="103.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="203.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="328.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="428.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="528.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="653.0" y="4" width="100.0" height="60" fill="#d4d4d4" stroke="#000" stroke-width="1.6"/><rect x="753.0" y="4" width="100.0" height="60" fill="#fff" stroke="#000" stroke-width="1.6"/><rect x="853.0" y="4" width="100.0" height="60" fill="#fff" stroke="#000" stroke-width="1.6"/></svg>
 
-<p style="margin:0.08in 0 .03in">(b) Tell how the number of shaded parts changed. Tell how the size of each part changed.</p>
+<div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.1in;line-height:1.1"><strong>7/3 =</strong></div>
+
+<p style="margin:0.08in 0 .03in">(b) Tell how the number of shaded parts changed. Tell how the size of each part changed. Tell what happened to the shaded amount.</p>
 
 <div style="border-bottom:1px solid #000;height:0.5in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Number of parts:</strong></div>
 
 <div style="border-bottom:1px solid #000;height:0.5in;box-sizing:border-box;padding-top:0.16in;line-height:1.1"><strong>Size of each part:</strong></div>
+
+<div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.1in;line-height:1.1"><strong>Shaded amount:</strong></div>
 
 <p style="margin:0.14in 0 .03in"><b>3. (a)</b> Invented for practice. Two ribbons are the same length. 2/3 of the first ribbon is red. 6/10 of the second ribbon is red. Which red part is longer? Write 2/3 and 6/10 with >, = or < between them.</p>
 
