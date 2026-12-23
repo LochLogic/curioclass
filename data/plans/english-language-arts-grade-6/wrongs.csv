@@ -49,7 +49,7 @@ s01-B2,It is cold there in winter.,,,V,Leaves the requested cause and mapped exp
 s01-B2,It floods there at every thaw.,,,B,The records do not support that prediction.
 s01-C1a,They rehearse by the river.,,,A,The riverside room remains closed.
 s01-C1b,He dislikes music.,,,B,No detail supports this motive.
-s01-C2a,They establish all future flood heights.,,,B,Exceeds what past marks can establish.
+s01-C2a,They show how high every future flood will be.,,,B,Exceeds what past marks can establish.
 s01-C2b,The survey proves it has never flooded.,,,B,Extends one recorded event to all past events.
 s01-C3a,Music.,,,C,Names a topic in place of a theme.
 s01-C3b,Dev is stupid.,,,D,Judges the character.
@@ -84,11 +84,11 @@ s01-X21,"After I showed the question at the exhibition, I went home to write it.
 s01-X22,Then the club launched a rocket.,,,H,Adds an ending unrelated to the inquiry.
 s01-X22,"The stamp was smudged, but it proved the exact day the photograph was taken.",,,B,Overstates what a stamped envelope can establish.
 s01-X23a,"I checked it. I read it. I fixed it. Yo, the official report concludes.",,,J,Simply copies the draft.
-s01-X23a,I held it up. I saw a corner. I pulled it free. I fixed it.,,,P,Repeats the same short opening pattern despite the pacing cue.
+s01-X23a,I held it up. I saw a corner. I pulled it free. I fixed it.,,,P,"The discovery still feels rushed, since every short sentence starts the same way."
 s01-X23a,I eased the corner free. The agency hereby certifies completion.,,,Q,Shifts from personal narration to unexplained report language.
 s01-X23b,When I held the page to the lamp.,,,F,Quotes the new line without saying what it does.
 s01-X24a,"I, I, mine.",,,K,Uses a subject form after to.
-s01-X24b,Myself wrote my name on it.,,,L,Replaces the subject with the intensive.
+s01-X24b,Myself wrote my name on it.,,,L,"Crosses out the printed I, so the intensive replaces the subject."
 s01-X25,I checked my labels because you wanted them accurate. The workers carried their boxes. Ana offered Jo a date.,,,M,Leaves an unintended shift to the listener.
 s01-X25,I checked my labels because I wanted them accurate. The workers carried her boxes. Ana offered Jo a date.,,,W,Leaves a singular owner where the owners are plural.
 s01-X25,"I checked my labels because I wanted them accurate. The workers carried their boxes. When Ana met Jo, she offered a date.",,,N,Leaves two possible people for she.

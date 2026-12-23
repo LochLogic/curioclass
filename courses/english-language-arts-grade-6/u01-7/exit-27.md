@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 
 **Feedback.** I pictured a race. You told me the narrator was looking for a lost dog.
 
-**W.6.5.** How would you revise the moment so readers understand why the narrator runs?
+**W.6.5.** How would you revise this in the same voice to show why the narrator runs?
 
 | Your revision |
 |---|

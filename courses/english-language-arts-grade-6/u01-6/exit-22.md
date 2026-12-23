@@ -14,7 +14,7 @@ Name: ____________________________    Date: ______________
 
 (2) The club checked its stamped envelope.
 
-**W.6.3e.** What ending follows the investigation and includes a detail you could see, hear, or feel?
+**W.6.3e.** What ending follows from what the envelope can show, and includes a detail you could see, hear, or feel?
 
 | Your ending |
 |---|

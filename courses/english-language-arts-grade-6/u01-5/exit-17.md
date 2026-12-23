@@ -12,7 +12,7 @@ Name: ____________________________    Date: ______________
 
 **Draft.** Then it happened. Somebody spoke. It ended.
 
-**W.6.3a.** How would you rewrite the opening for classmates at a river-town exhibition?
+**W.6.3a.** How would you rewrite the opening so classmates at a river-town exhibition can follow it?
 
 | Your opening |
 |---|

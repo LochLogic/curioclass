@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**Partner card.** What do you make of Tari’s choice?
+**Partner card.** What do you make of Tari’s choice? Point to a sentence, take turns, and add a reason or a question.
 
 Talk first. Then write what your partner meant, and read it back to them.
 

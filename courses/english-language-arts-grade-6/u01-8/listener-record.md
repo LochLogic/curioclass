@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: One sheet for the room. Six private readings on each of days 28, 29, 32, 35 and 36 make thirty. Carry an absent reader to the next group.
 ---
-# Private readings of the day 28 cards
+# Listener record for the day 28 cards
 
 | Reader and card | Day | Words read accurately or changed | Words kept together | Self-correction |
 |---|---|---|---|---|

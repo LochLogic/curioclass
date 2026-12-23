@@ -16,7 +16,7 @@ Name: ____________________________    Date: ______________
 
 (3) She traced a lopsided star in the notebook and found its twin on one bundle.
 
-**RL.6.2.** What theme can you support with a detail from Enid’s final choice?
+**RL.6.2.** What theme can you support with a detail about Enid’s choice?
 
 | Theme and detail |
 |---|

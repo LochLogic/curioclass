@@ -18,7 +18,7 @@ I called from behind the curtain. Fen answered. I let go of the rope.
 |---|
 | <br><br><br><br><br><br><br><br>&nbsp; |
 
-**W.6.3b.** What do the words you added make the reader wait for?
+**W.6.3b.** Which of your added words make the reader wait, and for what?
 
 | Your note |
 |---|

@@ -16,7 +16,7 @@ Name: ____________________________    Date: ______________
 
 **C. Plan caption.** Wall recess for a display tile. A separate beam carries the weight above it.
 
-**What claim about rebuilding can you support with Imani’s choice and the builders’ evidence?**
+**What claim about rebuilding can you support with Imani’s choice, the test note and the plan caption?**
 
 Put A, B or C beside each detail you use.
 
