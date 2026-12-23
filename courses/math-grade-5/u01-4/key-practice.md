@@ -20,7 +20,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 ## Teacher: day 12, what to read
 
-- Read only the revised part of The Storage Tray. Write its new mark, and keep the first one.
+- Read only the revised part of The Storage Tray. Write its new mark beside the first one. A part that is now right gets 2 and “shown after feedback”, and its error letter is crossed out. On the sheet, circle each part that is still 0 or blank.
 - Sort the exits at 10 seconds each. Leave The Town Container for day 13.
 
 ## Teacher: day 13, The Town Container
@@ -29,10 +29,12 @@ For the teacher only. Show the answers after students have tried the work. Accep
 - **(b)** Two prisms that share a face and no space. The edges are 5, 3 and 2, and 2, 3 and 1. A drawing of the two parts side by side counts if the edges are right and a note tells that one sits on top.
 - **(c)** 5 × 3 × 2 + 2 × 3 × 1 = 30 + 6 = 36 cubic meters.
 - **(d)** One true thing that the model leaves out or makes simple, such as thin walls, straight sides or an empty container. “I assumed it is correct” is not shown.
+- On the paper, circle each part that is 0 or blank.
 - Judge (c) by the student’s own correct edges. The partner’s note is not scored.
 
 ## Teacher: day 13, reasons to read
 
+- On the paper, circle each part that is 0 or blank.
 - **1(a).** A cube with three edges that meet, and 1 centimeter marked on at least one edge. A flat square is not shown.
 - **1(c).** Equal copies of the cube can pack a solid and be counted. “Because it is a cube” is not shown.
 - **2(b).** Both conditions. A gap leaves space that is not measured. An overlap counts some space twice.
@@ -40,10 +42,10 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 ## Teacher: day 13, the repair letter
 
-- Write one letter at the top of sheet 1. Use the first letter on the student’s row, from item 1 to item 8.
-- If a part is 0 and no listed error fits, use the letter for that part. Item 1 is A, and item 2 is B. The Storage Tray (b) and (e) are C, and (c) and (d) are D. The Town Container (b) and (c) are E. Question 5(b) is H.
+- Write one letter at the top of sheet 1. Use the first letter on the student’s row that is not crossed out, from item 1 to item 8.
+- If there is no letter but a part you read is blank, use the letter for that part. Do the same if a part is 0 and no listed error fits. Item 1 is A, and item 2 is B. The Storage Tray (b) and (e) are C, and (c) and (d) are D. The Town Container (b) and (c) are E. Question 5(b) is H.
 - The Storage Tray (a) and The Town Container (a) and (d) have no letter. The student works on them in the last five minutes of “On your own”.
-- If every part you read is right, write nothing.
+- If there is still no letter, write nothing.
 
 ## Teacher: day 14, board key
 

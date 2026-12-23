@@ -28,7 +28,7 @@ Before day 13, copy both sheets of the unit check, and check that every square i
 | 11 | The Storage Tray | exit slip, cube bags, grid paper, board pictures, boards |
 | 12 | The Town Container | exit slip, two cube bags for each group, returned trays, second-color pencils, boards |
 | 13 | Unit 1 Check, Sheet 1 and Sheet 2 | large print, pencils |
-| 14 | Repair Boxes, and New Problems | exit page, folders, colored pencils, the short answers on a covered board |
+| 14 | Repair and New Problems | exit page, folders, colored pencils, the short answers on a covered board |
 
 ## Teacher: errors to watch
 
