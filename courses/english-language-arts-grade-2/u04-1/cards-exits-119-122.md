@@ -56,7 +56,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
 - **Day 122 (s04-X122v2).** Reread aloud twice the part where winter comes in each telling: the first telling, paragraph 7, then the second telling, paragraph 2. Show two picture cards: the ants handing out grain at their nest; a cold wind blowing over a bare field. Say: "Mark the picture that shows what is the same in both tellings."
-- **Day 122 (s04-X122bv2).** Same parts. Say: "Say what changes in that part."
+- **Day 122 (s04-X122bv2).** Same parts. Say: "Say one thing that is different in the two tellings of that part."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
 

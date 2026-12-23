@@ -30,7 +30,7 @@ Use the first box or lines for the opinion sentence.
 Hear all 30 in seat order, 14 seconds per turn including marks. Allow 10 minutes for Topic including reading and response.
 
 - **Day 144 (s04-X144).** This card is invented for practice. Read aloud twice: "Fact A: Mats catch the mud from our shoes. Fact B: The mat is blue." Say: "Write an opinion sentence about a mat for our door."
-- **Day 144 (s04-X144b).** Same card. Say: "Say the fact that supports your opinion and how it helps."
+- **Day 144 (s04-X144b).** Same card. Say: "Say the fact that gives a good reason to put a mat by our door, and how it helps."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
 
