@@ -365,7 +365,7 @@ Scrap paper,119,119 120 121,student desk,student,,no
 Two Solutions,122,122,student folder,student,,no
 Rectangle Decisions,123,123,student folder,student,,no
 Letters and Estimates,124,124,student folder,student,,no
-Repair and New Numbers,127,127 128,student folder,student,,no
+Repair and New Numbers,127,127 128 129,student folder,student,,no
 "Exit slip, day 122",122,122,student folder,student,"15 pages, two slips to a page. Handed back on day 123.",no
 "Exit slip, day 123",123,123,student folder,student,"15 pages, two slips to a page. Handed back on day 124.",no
 "Exit slip, day 124",124,124,student folder,student,"15 pages, two slips to a page. Handed back on day 125.",no
@@ -422,25 +422,24 @@ Exactly 90,135,135,student folder,student,,no
 "Exit slip, day 135",135,135,student folder,student,"15 pages, two slips to a page. Handed back on day 136.",no
 Sketch and Check,136,136,student folder,student,,no
 "Exit slip, day 136",136,136,student folder,student,"15 pages, two slips to a page. Handed back on day 137.",no
-"Name It, Draw It",137,137,student folder,student,,no
+"Name It, Draw It",137,137 138,student folder,student,,no
 "Exit slip, day 137",137,137,student folder,student,"15 pages, two slips to a page. Handed back on day 138.",no
 Paper protractor,134,134 135 136 137,student folder,student,"Printed on Paper Protractor, three to a page, 11 pages with spares. Print at 100 percent and test one as the opener says. Kept through day 148.",no
-Large protractor,134,134 135 136 137,classroom,room,"Drawn once on a large sheet, as the opener shows. Covered for every exit.",no
+Large protractor,134,134 135 136 137,classroom,room,"Printed on Large Protractor, two sheets, one copy for the room. Cut out and taped into one, 33 centimeters wide. Covered for every exit.",no
 Ten-degree circle,133,133,student folder,pair,"Printed on One Degree at a Time, side 2. A circle with a mark at every ten degrees.",no
 Boards,133,133 134 135 136 137,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
 "Practice Key, Section 9.2",133,133 134 135 136 137,teacher folder,room,,no
-Parts and Wholes,138,138,student folder,student,,no
+Parts and Wholes,138,138 139,student folder,student,,no
 "Exit slip, day 138",138,138,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 139. courses/math-grade-4/u09-3/exit-138.md",no
-Name the Whole,139,139,student folder,student,,no
+Name the Whole,139,139 140,student folder,student,,no
 "Exit slip, day 139",139,139,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 140. courses/math-grade-4/u09-3/exit-139.md",no
 Where Lines Cross,140,140,student folder,student,,no
 "Exit slip, day 140",140,140,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 141. courses/math-grade-4/u09-3/exit-140.md",no
 "Practice Key, Section 9.3",138,138 139 140,teacher folder,room,,no
 Boards,138,138 139 140,student desk,student,"A sheet protector over card with a dry-erase marker, or plain paper.",no
 Scrap paper,138,138 139 140,student desk,student,,no
-Paper angle pieces,138,138 139,teacher folder,room,"Angles of 35 and 45 degrees, cut before class. On day 139 for students who ask.",no
+Paper angle pieces,138,138 139,teacher folder,room,"Printed on Paper Angles, one copy. Angles of 35 and 45 degrees, cut before class. On day 139 for students who ask.",no
 Protractor,138,138 139 140,math folder,student,A protractor or the printed paper one. Checks after an equation is written.,no
-Straight edge,140,140,student desk,student,"A ruler, or the edge of a folded sheet.",no
 In or Out,141,141,student folder,student,,no
 "Exit slip, day 141",141,141,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 142. courses/math-grade-4/u09-4/exit-141.md",no
 Find the Right Triangles,142,142,student folder,student,,no
@@ -455,8 +454,8 @@ Scrap paper,141,141 142 143 144 145,student desk,student,,no
 Student rulers,141,141 142 143 144 145,student desk,student,Kept for every exit.,no
 Paper corner,141,141 142 143 144 145,math folder,student,Folded on day 129. Kept for every exit.,no
 Protractor,141,141 142 143 144 145,math folder,student,Kept for every exit.,no
-Shape cards,141,141 142 143 144,teacher folder,pair,"Cards 1 to 8, cut before day 141.",no
-Chart of names,143,143 144,classroom wall,room,Covered for every exit.,no
+Shape cards,141,141 142 143 144 145,teacher folder,pair,"Cards 1 to 8, two sheets a set. Cut before day 141, as the opener shows.",no
+Chart of names,143,143 144 145,classroom wall,room,Written by the teacher from the opener. Covered for every exit and for Shape Folds.,no
 Z shape,144,144 145,teacher folder,room,"Cut before class, 12 cm tall and 10 cm wide.",no
 Around the Shape,146,146,student folder,student,,no
 Measure and Sketch,146,146 147 148 149,teacher folder,student,Saved part of the unit assessment. Full size.,yes 147
@@ -476,7 +475,6 @@ Boards,146,146 147,student desk,student,"A sheet protector over card with a dry-
 Scrap paper,146,146 147 149,student desk,student,,no
 Every Line,145,145,student folder,student,,no
 "Exit slip, day 145",145,145,student folder,student,"15 pages, two slips to a page. Print at 100 percent. Handed back on day 146. courses/math-grade-4/u09-4/exit-145.md",no
-Thin paper,145,145,student desk,student,For tracing and folding.,no
 Wall list,128,128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149,classroom wall,room,Unit 9. Turned to the wall for each exit.,no
 Math folder,128,128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 149,desks,student,Unit 9. Practice pages and returned slips go in.,no
 Unit 9 Record,128,128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149,teacher folder,room,,no
@@ -491,6 +489,16 @@ Scrap paper,133,133 134 135 136 137,student desk,student,Plain sheets. Three or 
 Paper circle,133,133,classroom,room,The folded circle from day 132.,no
 Paper corner,135,135 136 137,student folder,student,"Folded on day 129. Used to test for a right angle, and on the exit of day 135.",no
 Straight edge,134,134 135 136 137,student desk,student,"A ruler, or the edge of a folded sheet. Stays out for the exits of days 134 to 137.",no
-Scissors,134,134,classroom,student,To cut out the paper protractor. Two students can share a pair.,no
+Scissors,134,134,classroom,student,"To cut out the paper protractor. One pair for each student, because all cut in the same three minutes.",no
 Thin paper,136,136,teacher desk,room,"One sheet with a ray and two marks, laid over the sketches on the day 136 slips.",no
-Tape,134,134 135 136 137,teacher desk,room,To put the large protractor on the board.,no
+Tape,134,134 135 136 137,teacher desk,room,To join the two halves of the large protractor and put it on the board.,no
+Straight edge,138,138 139 140,student desk,student,"A ruler, or the edge of a folded sheet. Put away for the exits. Day 140 also needs one long one for the class board.",no
+Scissors,138,138,teacher desk,room,To cut out the two paper angles before class.,no
+"Board Figures, Section 9.3",138,138 139 140,teacher folder,room,"One side for each day. The drawings for the board, with no answers.",no
+Second-color pencils,139,139,teacher desk,student,"One for each student in the small group, to trace the whole.",no
+"Board Figures, Section 9.4",142,142 143 144 145,teacher folder,room,"One copy, two sides. The figures to draw or show. Never shown during an exit or Shape Folds.",no
+Thin paper,144,144 145,student desk,student,Two sheets a student each day. Any paper that shows a line through it.,no
+Scissors,144,144,teacher desk,room,"One pair, for the teacher. Cuts the Z shape and half a leaf.",no
+Thin paper,146,146,student desk,student,Two sheets a student. Any paper that shows a line through it.,no
+Large letter X,146,146,teacher folder,room,"One, drawn with a ruler from two 8 cm segments that cross at their middles, taller than wide. The small group traces it.",no
+"Chart of names, covered",146,146 147 148 149,teacher desk,room,"The chart from day 143. Covered for the saved parts, the packet and the exits.",no

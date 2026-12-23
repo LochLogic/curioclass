@@ -140,3 +140,11 @@ day,idea,kind,note
 130,"Each side of a shape is a part of a ray, so there is an angle at each corner.",hidden,A straight edge laid along two sides of a triangle.
 131,"Two angles are equal when their openings match, even if one is drawn with longer rays.",moves,"An angle on thin paper, laid vertex on vertex over the same angle with longer rays."
 132,The same angle is the same fraction of a turn on a small circle and on a large one.,moves,"A ray that turns around the center, and two circles that share one center."
+138,"An angle inside another one is already counted, so its measure is not added again.",hidden,
+139,"The two sides of a line make an angle of 180 degrees, though no corner shows.",moves,
+141,"Parallel sides never meet, even when drawn longer.",moves,Two sides of card 1 are drawn longer with a ruler.
+140,"One angle at a crossing is part of two straight angles, one on each line.",moves,
+142,Turning a triangle does not change its right angle.,moves,The drawing is turned with the paper corner still in the angle.
+143,A shape has every name whose whole meaning it meets.,picture is enough,The chart of names beside a traced card 2.
+144,Equal parts can fail to match when folded.,moves,"A leaf that matches, and a cut-out Z that does not."
+145,A shape can have more lines of symmetry than the first one found.,many tries,"Corners first, then the middles of the sides, on card 4."

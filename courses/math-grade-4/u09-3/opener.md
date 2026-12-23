@@ -47,7 +47,7 @@ Board Figures has one side for each day. It shows the drawings that you put on t
 
 ## Marking
 
-About 10 minutes a day for 30 exits, at 20 seconds a slip. Each day page names the one thing to look for first.
+About 10 to 15 minutes a day for 30 exits, at 20 to 30 seconds a slip. Each day page names the one thing to look for first.
 
 ## Exits
 

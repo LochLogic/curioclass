@@ -48,7 +48,7 @@ On the paper protractor, the straight edge is the zero line. On many plastic one
 
 Large Protractor prints on two sheets. Print one copy at 100 percent, on one side of each sheet. Cut out both halves, lay the right half on the strip of the left half, and tape the join on both sides. The bottom edge should be one straight line 33 centimeters long, and each 90 should read as one number. This takes about four minutes, once for the section.
 
-On the board, draw rays about 25 centimeters long, so that they show past its edge. If the back rows cannot read it, a copier can enlarge both sheets to 129 percent on paper 11 by 17 inches. The edge is then a little under 43 centimeters, and the same rays still reach past it.
+On the board, draw rays about 25 centimeters long, so that they show past its edge. The numbers are small from the back of a room, so let students who sit far away come close before they read it. A copier can also enlarge both sheets to 129 percent on paper 11 by 17 inches. The edge is then a little under 43 centimeters, and the same rays still reach past it.
 
 ## Teacher: errors to watch
 
