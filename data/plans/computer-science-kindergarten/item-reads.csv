@@ -18,7 +18,7 @@ s01-X1b,209949cd972c7bad,22369b9fcaa578f9,computer-science-kindergarten-u01-2026
 s01-X1c,6baefb61f857730d,a5997b1c20dd225b,computer-science-kindergarten-u01-20261214-1,2026-12-14,courses/computer-science-kindergarten/u01-1/kite.md=be3b0c44298fc1c14.7fdc69ea9ad3e71c
 s01-X1d,2690e02c31d03681,b7d6deca34265684,computer-science-kindergarten-u01-20261214-1,2026-12-14,courses/computer-science-kindergarten/u01-1/kite.md=be3b0c44298fc1c14.7fdc69ea9ad3e71c
 s01-X2,9407b3682b7ed031,48f0808d11be2bcc,computer-science-kindergarten-u01-20261222-1,2026-12-22,courses/computer-science-kindergarten/u01-1/stand.md=be3b0c44298fc1c14.6b11a3cb18edf84c
-s01-X3,b5e5eb051de0fca6,bcae12787c7bed90,computer-science-kindergarten-u01-20261222-1,2026-12-22,courses/computer-science-kindergarten/u01-1/interrupt.md=be3b0c44298fc1c14.6b27b630eecfaf46
+s01-X3,b5e5eb051de0fca6,17f614c5ff6beb70,computer-science-kindergarten-u01-20261223-3,2026-12-23,courses/computer-science-kindergarten/u01-1/d003.md=be3b0c44298fc1c14.22f2f041e4d7f74c; courses/computer-science-kindergarten/u01-1/interrupt.md=be3b0c44298fc1c14.6b27b630eecfaf46; courses/computer-science-kindergarten/u01-1/stories.md=be3b0c44298fc1c14.267913e59f07c9cc
 s01-X4a,73d208e838f45b8c,2635eee289e3c28a,computer-science-kindergarten-u01-20261214-1,2026-12-14,courses/computer-science-kindergarten/u01-1/book.md=be3b0c44298fc1c14.729f85e03b977f62
 s01-X4b,2337dd467cd83a11,1dc77347afeafef2,computer-science-kindergarten-u01-20261214-1,2026-12-14,courses/computer-science-kindergarten/u01-1/book.md=be3b0c44298fc1c14.729f85e03b977f62
 s01-X4c,05c47d31259f49ae,644796220f3dd66b,computer-science-kindergarten-u01-20261214-1,2026-12-14,courses/computer-science-kindergarten/u01-1/book.md=be3b0c44298fc1c14.729f85e03b977f62
@@ -31,10 +31,10 @@ s02-E2a,7a46c62185a8ac0a,0b711f2cc1c1044b,computer-science-kindergarten-u02-2026
 s02-E2b,03fb44b45dfeb5e7,3491c92ea910b4e3,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/badges.md=be3b0c44298fc1c14.881c5c3b6bdbf651; courses/computer-science-kindergarten/u02-1/blankmats.md=be3b0c44298fc1c14.7826b2d8e54f9d73
 s02-E2c,8afe574f5087c6e8,3491c92ea910b4e3,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/badges.md=be3b0c44298fc1c14.881c5c3b6bdbf651; courses/computer-science-kindergarten/u02-1/blankmats.md=be3b0c44298fc1c14.7826b2d8e54f9d73
 s02-E2d,ec2b9a154b11a3cd,bd82b9218a977f67,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/badges.md=be3b0c44298fc1c14.881c5c3b6bdbf651; courses/computer-science-kindergarten/u02-1/blankmats.md=be3b0c44298fc1c14.7826b2d8e54f9d73
-s02-E3a,96f1ed3112e66268,e93f996a4890130c,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.bfc352137b2fe0d5
-s02-E3b,65e60e086252e9ed,3dc6f1f34b438ee8,computer-science-kindergarten-u02-20261222-1,2026-12-22,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.bfc352137b2fe0d5
-s02-E3c,54b9c1c152bef393,6816b089200771ff,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.bfc352137b2fe0d5
-s02-E3d,018b0c931f20ac4e,d2704ffbd417f05e,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.bfc352137b2fe0d5
+s02-E3a,96f1ed3112e66268,e93f996a4890130c,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.4e67b7e79307a142
+s02-E3b,65e60e086252e9ed,3dc6f1f34b438ee8,computer-science-kindergarten-u02-20261222-1,2026-12-22,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.4e67b7e79307a142
+s02-E3c,0e6f856d6b00b0ae,6816b089200771ff,computer-science-kindergarten-u02-20261223-3,2026-12-23,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.4e67b7e79307a142
+s02-E3d,3d3f05e62d08635e,d2704ffbd417f05e,computer-science-kindergarten-u02-20261223-3,2026-12-23,courses/computer-science-kindergarten/u02-1/bin.md=be3b0c44298fc1c14.4e67b7e79307a142
 s02-E4a,f8e45d7854fdb675,e828ab2ea48c7719,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/turtle.md=be3b0c44298fc1c14.c7f7dafd550bfc72
 s02-E4b,ad57023506fd73ff,339a5dc4ad4152bc,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/turtle.md=be3b0c44298fc1c14.c7f7dafd550bfc72
 s02-E5,8a9e5ebbd641d485,8958b55d94f164fa,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/phone.md=be3b0c44298fc1c14.de5391094acf6730
@@ -72,7 +72,7 @@ s02-X8c,47491a0c37da5019,b83e34f69bed901f,computer-science-kindergarten-u02-2026
 s02-X8d,ea6f4c0d369ebeeb,cf4e03191085c3c5,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/pond.md=be3b0c44298fc1c14.c6dc02dd80230f45
 s02-X8e,89a4e1be1936725b,905a8c665da98f5c,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/pond.md=be3b0c44298fc1c14.c6dc02dd80230f45
 s02-X9a,6842e0ea796f7f84,27fb14bd4d1d1992,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/poster.md=be3b0c44298fc1c14.d7dffd2d62a85ba8
-s02-X9b,dbb37e6ee0ce4c6c,6cc342ed69b608af,computer-science-kindergarten-u02-20261222-1,2026-12-22,courses/computer-science-kindergarten/u02-1/poster.md=be3b0c44298fc1c14.d7dffd2d62a85ba8
+s02-X9b,dbb37e6ee0ce4c6c,aaade1c56850d5bc,computer-science-kindergarten-u02-20261223-3,2026-12-23,courses/computer-science-kindergarten/u02-1/poster.md=be3b0c44298fc1c14.d7dffd2d62a85ba8
 s02-X9c,e4336a6f82aac37c,d7d9d3ce70ed6ac7,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/poster.md=be3b0c44298fc1c14.d7dffd2d62a85ba8
 s02-X9d,fa4a8e5480a1d40b,256a0ddb9f259cb5,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/poster.md=be3b0c44298fc1c14.d7dffd2d62a85ba8
 s02-X9e,c26abd55495c8f18,3366922d255e51be,computer-science-kindergarten-u02-20261215-1,2026-12-15,courses/computer-science-kindergarten/u02-1/hats.md=be3b0c44298fc1c14.0767f57a38e1f995
