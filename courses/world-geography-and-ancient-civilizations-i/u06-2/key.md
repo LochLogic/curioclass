@@ -118,7 +118,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **Retry Frame** E, fewer people booked, so faster loading did not bring sales. X, the extra dock space. M, the carrier could lose money. The crew could be hurt. I, the case does not say. (E X M I)
 
-**Retry Draft** F, some signs gave sounds, such as an Egyptian sign for one sound. G, people used cuneiform and hieroglyphs earlier. N, speakers said vowels; the letters left them out. O, Greeks gave some signs vowel sounds, and most accounts pass the letters through Etruscans to Latin. P, people also needed lessons, and many had none. (F G N O P)
+**Retry Draft** F, some signs gave sounds, such as an Egyptian sign for one sound. G, people used cuneiform and hieroglyphs earlier. N, speakers said vowels; the letters left them out. O, Greeks gave some signs vowel sounds, and Latin writers used some letters in new ways. P, people also needed lessons, and many had none. (F G N O P)
 
 **Retry Ferry** B, people cut reeds, made mats, and had a boat and buyers. H, no. It has a name, but no record of a trip. O, no. Visiting marks were borrowed, local signs were added and old passes still work. Q, the ferry office had it made. We do not know who carved it. V, no. One pass cannot show how many people could read. (Q H O V B)
 
