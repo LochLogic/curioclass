@@ -2992,3 +2992,6 @@ lanes", "The lanes") and ENGINES.md.
   rule that days do not wait for keys. A grade can land with keys open but is not called done.
 - **A Codex pass is final for landing only** (Cory, same answer): narrows the 2026-12-21 rule; the key pass decides done.
 - **Use the pool well by the reset, not quickly** (Cory, same answer): replaces the pace set earlier the same day.
+- **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
+  spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
+  the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.
