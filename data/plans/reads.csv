@@ -723,3 +723,17 @@ science-grade-4,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-4/answer-ke
 science-grade-2,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-2/answer-key-science-grade-2-u02-2026-12-22.md,science-grade-2-u02-20261222-1,
 science-grade-4,1,key,2026-12-22,pass,yes,docs/reviews/science-grade-4/answer-key-science-grade-4-u01-2026-12-22-r2.md,science-grade-4-u01-20261222-1,
 science-grade-2,2,key,2026-12-22,pass,yes,docs/reviews/science-grade-2/answer-key-science-grade-2-u02-2026-12-22-r2.md,science-grade-2-u02-20261222-1,
+math-grade-4,1,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u01-2026-12-22-b.md,math-grade-4-u01-20261222-2,"not settled: s01-E1b, s01-E4a, s01-E5b, s01-X1, s01-X2, s01-X8"
+math-grade-4,2,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u02-2026-12-22.md,math-grade-4-u02-20261222-1,"not settled: s02-E1c, s02-E2b, s02-X12, s02-X14, s02-X16, s02-X17"
+math-grade-4,1,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u01-2026-12-22-c.md,math-grade-4-u01-20261222-4,"not settled: s01-E1b, s01-E5b, s01-X2, s01-X8"
+math-grade-4,2,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u02-2026-12-22-b.md,math-grade-4-u02-20261222-3,not settled: s02-X18
+math-grade-4,1,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u01-2026-12-22-d.md,math-grade-4-u01-20261222-6,
+math-grade-4,2,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u02-2026-12-22-c.md,math-grade-4-u02-20261222-4,
+math-grade-4,1,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u01-2026-12-22-e.md,math-grade-4-u01-20261222-7,
+algebra-ii,1,key,2026-12-22,fail,yes,docs/reviews/algebra-ii/answer-key-algebra-ii-u01-2026-12-22.md,algebra-ii-u01-20261222-1,"not settled: s01-E2, s01-E3, s01-X1, s01-X5"
+math-grade-4,3,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u03-2026-12-22.md,math-grade-4-u03-20261222-1,"not settled: s03-E3, s03-R1, s03-X37, s03-X42; not solved: s03-X40"
+math-grade-4,3,key,2026-12-22,fail,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u03-2026-12-22-b.md,math-grade-4-u03-20261222-2,"not settled: s03-E2c, s03-X42"
+algebra-ii,1,key,2026-12-22,fail,yes,docs/reviews/algebra-ii/answer-key-algebra-ii-u01-2026-12-22-b.md,algebra-ii-u01-20261222-2,not settled: s01-E2
+math-grade-4,3,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u03-2026-12-22-c.md,math-grade-4-u03-20261222-3,
+algebra-ii,1,key,2026-12-22,pass,yes,docs/reviews/algebra-ii/answer-key-algebra-ii-u01-2026-12-22-c.md,algebra-ii-u01-20261222-3,
+math-grade-4,2,key,2026-12-22,pass,yes,docs/reviews/math-grade-4/answer-key-math-grade-4-u02-2026-12-22-z.md,math-grade-4-u02-20261222-5,

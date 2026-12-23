@@ -1,1 +1,223 @@
 course,where,day,kind,entry,note,stage,student_word
+math-grade-4,u01-1,1,term,multiple,Day 1. The result of multiplying a number by a whole number. 21 is a multiple of 3 and of 7.,written,yes
+math-grade-4,u01-1,2,term,factor pair,Day 2. Two whole numbers that multiply to a given number. A turned rectangle is the same pair.,written,yes
+math-grade-4,u01-1,3,term,prime number,"Day 3. A number with exactly two different factors, 1 and itself.",written,yes
+math-grade-4,u01-1,3,term,composite number,Day 3. A number with more than two different factors. The number 1 is neither prime nor composite.,written,yes
+math-grade-4,u01-1,1,term,factor,review of math-grade-3 u01-3 day 11. Name both sides of a rectangle as factors of its area.,written,no
+math-grade-4,u01-1,1,term,area,review of math-grade-3 u02-1 day 23. Count or multiply to find the space a rectangle covers.,written,no
+math-grade-4,u01-1,1,term,related fact,review of math-grade-3 u04-2 day 68. Explain one answer in the day 1 facts sample.,written,no
+math-grade-4,u01-1,1,model,Turnable multiplication array,review of math-grade-3 u01-4 day 16. Tie rows to a product on day 1 and to one recorded pair on day 2.,written,
+math-grade-4,u01-1,2,model,Ordered search table,"Day 2. Test sides 1, 2, 3 in order, write no for a miss, and stop when the next side times itself is more than the total.",written,
+math-grade-4,u01-1,1,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Sums and differences 725, 527, 633 and doubled products to 56.",written,
+math-grade-4,u01-1,1,routine,Show each answer on paper,review of math-grade-3 u01-1 day 1. Every student holds up a board or sheet before work alone.,written,
+math-grade-4,u01-1,1,routine,Mark each fact K or W,"Day 1. K for knew it, W for worked it out. Untimed, private, used again when facts are sampled.",written,
+math-grade-4,u01-1,3,routine,Find the outlier list,Day 3. Give one reason with the word multiple that one of four number lists does not belong.,written,
+math-grade-4,u01-1,1,investigation,Rectangle Products,"Day 1. Draw rectangles 4 and 6 units wide, record areas and write multiple sentences.",written,
+math-grade-4,u01-1,2,investigation,Rectangle Search,"Day 2. All rectangles for 28 and 30, tables for 33, 15 and 25, then 48. Teaching cases 20, 18 and 16.",written,
+math-grade-4,u01-1,3,investigation,Factor Count Sort,"Day 3. Sort 10, 21, 23, 31, 32, 39, 49 and 51 by how many different factors. Teaching cases 33, 19, 7, 12, 9, 1 and 2.",written,
+math-grade-4,u01-1,1,case,s01-X1 rectangle of area 65,"Reserved exit, day 1. One side 5, other side 13. Reversed statement is C.",written,
+math-grade-4,u01-1,2,case,s01-X2 factor pairs of 54,"Reserved exit, day 2. 1 and 54, 2 and 27, 3 and 18, 6 and 9. Stop at 8.",written,
+math-grade-4,u01-1,3,case,s01-X3 is 41 prime and a claim about 1 and 2,"Reserved exit, day 3. 41 is prime. 1 is neither and 2 is prime. Never compare 1 and 2 by pairs in practice.",written,
+math-grade-4,u01-2,4,term,multiple,review of math-grade-4 u01-1 [multiple]. Place a number between two multiples in a row.,written,no
+math-grade-4,u01-2,6,term,factor pair,review of math-grade-4 u01-1 [factor pair]. Search unaided on days 6 to 8.,written,no
+math-grade-4,u01-2,5,term,prime number,review of math-grade-4 u01-1 [prime number]. Lockers touched exactly two times on day 5.,written,no
+math-grade-4,u01-2,4,term,composite number,review of math-grade-4 u01-1 [composite number]. Warm-up on day 4 and repair on day 8.,written,no
+math-grade-4,u01-2,4,term,equal groups,review of math-grade-3 u01-3 day 9. Fill groups with none left over on day 4.,written,no
+math-grade-4,u01-2,8,model,Ordered search table,review of math-grade-4 u01-1 [Ordered search table]. Withdrawn on day 6 and back on day 8 for repair.,written,
+math-grade-4,u01-2,4,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 344, 825 and 355.",written,
+math-grade-4,u01-2,4,routine,Name the multiples on each side,"Day 4. Start from ten groups, list to the two multiples in a row around a number, then decide.",written,
+math-grade-4,u01-2,6,routine,Find the Number,Day 6. Partners circle factors and multiples of a starting number and say because each time. No clock.,written,
+math-grade-4,u01-2,4,investigation,Choose the Size,"Day 4. Table, row, page, tray and pile sizes for 48, 30, 44, 90, 42, 52, 78, 40 and 62, then packs of 10 and 8.",written,
+math-grade-4,u01-2,5,investigation,Locker Changes,"Day 5. Twenty lockers and twenty turns. The turns that touch a locker are its factors. Lockers 1, 4, 9 and 16 end open.",written,
+math-grade-4,u01-2,5,material,Locker Chart,"Day 5. Twenty lockers by twenty turns, turns 1 to 4 marked. Used beside counters on numbered cards.",written,
+math-grade-4,u01-2,4,case,s01-X4 74 paper squares in groups of 3,"Reserved exit, day 4. No, 72 and 75 are on each side. Practice never uses groups of 3.",written,
+math-grade-4,u01-2,5,case,s01-X5 card 22 log,"Reserved exit, day 5. Turns 1, 2, 11 and 22, face down after four flips. No faulty log in practice.",written,
+math-grade-4,u01-2,6,case,s01-X6 pairs of 88 and a test of 9,"Reserved exit, day 6. Four pairs. 81 and 90 are on each side.",written,
+math-grade-4,u01-2,8,case,s01-X8 factor pairs of 93,"Reserved exit, day 8. 1 and 93, 3 and 31. Stop at 10.",written,
+math-grade-4,u01-2,7,case,"Unit 1 assessment numbers 77, 84, 86, 59 and 27","Reserved for day 7. Off every page, number board and family task of the unit.",written,
+math-grade-4,u02-1,9,term,equal parts,review of math-grade-3 u06-1 day 92. Name uneven parts as a miss on day 9.,written,no
+math-grade-4,u02-1,9,term,unit fraction,"review of math-grade-3 u06-1 day 93. Label one part on strips and lines, now with fifths, tenths and twelfths.",written,no
+math-grade-4,u02-1,9,term,numerator,review of math-grade-3 u06-1 day 95. Counts the parts taken.,written,no
+math-grade-4,u02-1,9,term,denominator,review of math-grade-3 u06-1 day 95. Tells how many equal parts make one whole.,written,no
+math-grade-4,u02-1,11,term,equivalent,review of math-grade-3 u06-2 day 103. Two names at one point on days 11 and 12.,written,no
+math-grade-4,u02-1,13,term,benchmark,Day 13. A well-known number we compare with. Here 1/2 and 1.,written,yes
+math-grade-4,u02-1,10,notation,Comparison signs with fractions,review of math-grade-3 u06-3 day 107. Read each sign aloud from left to right.,written,
+math-grade-4,u02-1,9,model,Fraction strip,"review of math-grade-3 u06-1 day 95. Folded on days 9 and 11, with a whole outlined when the amount passes 1.",written,
+math-grade-4,u02-1,9,model,Fraction number line,review of math-grade-3 u06-1 day 97. Cut every space to show smaller parts.,written,
+math-grade-4,u02-1,12,model,Stacked lines of one length,"Day 12. Two or three lines from 0 to 1, one above the other, show names for the same point.",written,
+math-grade-4,u02-1,10,material,Fraction Strips page,"Day 10. Nine equal strips, one whole to twelfths, labeled by students and kept through day 23. Off every exit.",written,
+math-grade-4,u02-1,9,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. After the repair each day. Written results 633, 244, 623, 801, 534, 812 and 417.",written,
+math-grade-4,u02-1,9,investigation,Name and Draw,"Day 9. Match and draw 3/4, 6/8, 7/10, 5/12, 2/5 and 5/8, name 3/2 and 7/4, mark 1/5 and 7/5.",written,
+math-grade-4,u02-1,10,investigation,Which Is Greater?,"Day 10. Pairs with the same numerator or denominator, strips in view.",written,
+math-grade-4,u02-1,11,investigation,Cut the Line,"Day 11. Place 5/6, 3/8, 7/8, 3/12, 9/12 and 1/6 by cutting a printed line.",written,
+math-grade-4,u02-1,12,investigation,Line Stacks,"Day 12. Halves with tenths, fourths with eighths, thirds with twelfths, fifths with tenths.",written,
+math-grade-4,u02-1,13,investigation,How Far From the Benchmark?,"Day 13. Name 3/10, 6/5, 8/12 and 5/3 and tell the distance from 1/2 or 1.",written,
+math-grade-4,u02-1,9,case,s02-X9 eight sixths and four thirds,"Reserved exit, day 9. Two rectangles and one line. Practice never renames a fraction greater than 1.",written,
+math-grade-4,u02-1,10,case,s02-X10 11/12 with 8/12 and 3/10 with 3/8,"Reserved exit, day 10. Signs, parts and the same-whole reason.",written,
+math-grade-4,u02-1,11,case,s02-X11 3/5 as 6/10,"Reserved exit, day 11. Fifths cut in two. Each part is half as long.",written,
+math-grade-4,u02-1,12,case,s02-X12 7/6 and 14/12 at one point,"Reserved exit, day 12. Practice stays from 0 to 1.",written,
+math-grade-4,u02-1,13,case,s02-X13 9/8 with 1/2 and 1,"Reserved exit, day 13. Practice never uses eighths past 1.",written,
+math-grade-4,u02-2,14,term,equivalent,review of math-grade-3 u06-2 day 103. Students now make the second name and explain it.,written,no
+math-grade-4,u02-2,14,term,multiple,review of math-grade-4 u01-1 day 1 [multiple]. Tells which new denominators can be made on day 15.,written,no
+math-grade-4,u02-2,17,term,factor,review of math-grade-4 u01-1 day 1 [factor]. Tells which groups work on day 18.,written,no
+math-grade-4,u02-2,14,model,Area diagram cut across,"Day 14. One line cuts every upright part, so both counts change together.",written,
+math-grade-4,u02-2,18,model,Darker marks for groups,Day 18. Every second or fourth mark on a line is made darker to join small parts.,written,
+math-grade-4,u02-2,17,notation,Multiply or divide both numbers of a fraction,"Days 17 and 18. (2 × 4)/(3 × 4) = 8/12 and (8 ÷ 4)/(12 ÷ 4) = 2/3, always tied to a cut or a group.",written,
+math-grade-4,u02-2,16,routine,"Number, size, amount","Day 16. A full reason tells how many times as many parts, how large each new part is, and that the amount stays the same.",written,
+math-grade-4,u02-2,14,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 825, 328, 373, 834 and 467. A number talk on day 17.",written,
+math-grade-4,u02-2,14,investigation,Cut Every Part,"Day 14. 1/4, 4/6, 3/8, 3/2 and 5/6 by cuts of two, four or five.",written,
+math-grade-4,u02-2,15,investigation,Can It Be Done?,"Day 15. Test new denominators for 2/3, 1/10, 3/8 and 6/5.",written,
+math-grade-4,u02-2,16,investigation,Fix the Explanation,"Day 16. Weak reasons for 1/3 = 4/12, 5/8 and 3/2 = 9/6.",written,
+math-grade-4,u02-2,17,investigation,Cut and Multiply,"Day 17. Match, fill in and check equations.",written,
+math-grade-4,u02-2,18,investigation,Group the Parts,"Day 18. 6/8, 10/6, 2/12, 90/100, 20/100, 16/8, 24/100 and 30/10.",written,
+math-grade-4,u02-2,14,case,s02-X14 5/12 as 15/36,"Reserved exit, day 14. Practice never cuts a part into three.",written,
+math-grade-4,u02-2,15,case,s02-X15 11/10 as 44/40,"Reserved exit, day 15. The length stays fixed.",written,
+math-grade-4,u02-2,16,case,s02-X16 the 17/6 = 34/12 explanation,"Reserved exit, day 16. The equation is true and the sentence about size is wrong.",written,
+math-grade-4,u02-2,17,case,s02-X17 19/8 as 57/24,"Reserved exit, day 17. Tell what the 3 does to each eighth.",written,
+math-grade-4,u02-2,18,case,s02-X18 18/12 grouped,"Reserved exit, day 18. 6/4, 9/6 or 3/2.",written,
+math-grade-4,u02-3,19,term,benchmark,"review of math-grade-4 u02-1 [benchmark]; planned only. Use 1/2 or 1, then the gap up to 1.",written,no
+math-grade-4,u02-3,20,term,common denominator,"Day 20. The same denominator in two fractions, so the parts are the same size.",written,yes
+math-grade-4,u02-3,20,term,common numerator,"Day 20. The same numerator in two fractions, so the number of parts is the same.",written,yes
+math-grade-4,u02-3,19,term,same whole,review of math-grade-3 u06-3 day 107. Strips of different lengths on days 19 to 21.,written,no
+math-grade-4,u02-3,19,model,Gap up to 1 on one line,"Day 19. The smaller missing part belongs to the greater fraction, as with 5/6 and 3/4.",written,
+math-grade-4,u02-3,21,model,Fraction strip,review of math-grade-3 u06-1 day 95. Two equal strips support a claim on day 21.,written,
+math-grade-4,u02-3,19,text,__ is greater because __; the model shows __.,"Days 19 and 21. A frame, spoken first. It leads to opinion writing later in the year.",written,
+math-grade-4,u02-3,20,routine,Find the outlier list,"review of math-grade-4 u01-1 day 3. Day 20 uses 24, 30, 42 and 45.",written,
+math-grade-4,u02-3,21,routine,Test a claim,"Day 21. Three questions: true equation, same-size wholes, a reason about the parts.",written,
+math-grade-4,u02-3,19,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 822, 455 and 239.",written,
+math-grade-4,u02-3,19,investigation,"Near 1/2, Near 1","Day 19. Benchmarks, distance past 1 and two drawn wholes.",written,
+math-grade-4,u02-3,20,investigation,Rename One,"Day 20. Match denominators below 1, or match numerators.",written,
+math-grade-4,u02-3,21,investigation,Comparison Claims,Day 21. Cards A to D. Two pieces are printed and the student adds the third.,written,
+math-grade-4,u02-3,22,investigation,Rename Both,"Day 22. Lists of multiples, five pairs and one false equation.",written,
+math-grade-4,u02-3,23,investigation,Order and Defend,Day 23. Sets of three fractions and a choice of method.,written,
+math-grade-4,u02-3,19,case,s02-X19 strips 11/12 and 7/8,"Reserved exit, day 19. Distance from 1 and equal lengths.",written,
+math-grade-4,u02-3,20,case,s02-X20 5/4 with 11/8,"Reserved exit, day 20. Practice never compares fourths with eighths.",written,
+math-grade-4,u02-3,21,case,s02-X21 strips 4/5 and 8/12,"Reserved exit, day 21. Equation, drawing and reason with a common numerator.",written,
+math-grade-4,u02-3,22,case,s02-X22 11/12 with 4/5,"Reserved exit, day 22. 55/60 and 48/60.",written,
+math-grade-4,u02-3,23,case,"s02-X23 order 13/12, 9/10 and 7/6","Reserved exit, day 23. Benchmark first, then rename.",written,
+math-grade-4,u02-4,24,term,equivalent,review of math-grade-3 u06-2 day 103. Assessed on day 24.,written,no
+math-grade-4,u02-4,24,term,common denominator,review of math-grade-4 u02-3 [common denominator]; planned only. Assessed on day 24.,written,no
+math-grade-4,u02-4,25,investigation,"Repair and New Numbers, unit 2","Day 25. One repair box for each error A to J, then new-number problems.",written,
+math-grade-4,u02-4,24,case,Unit 2 assessment items 1 to 6,"Reserved for day 24. 13/10, 15/6, 22/12, 4/10 with 7/12, 7/10 with 3/4, 7/4 with 14/10, and strips 3/5 and 2/3.",written,
+math-grade-4,u02-4,25,case,s02-X25 16/10 grouped and compared with 5/3,"Reserved exit, day 25. 8/5, and 24/15 is less than 25/15.",written,
+math-grade-4,u03-1,,term,unit fraction,review of math-grade-3 u06-1 day 93. The first factor counts the parts and the unit fraction gives their size.,planned,no
+math-grade-4,u03-1,,term,equal groups,review of math-grade-3 u01-3 day 9. Each group now holds a fraction.,planned,no
+math-grade-4,u03-1,,term,factor,"review of math-grade-4 u01-1 day 1 [factor]. One factor is a whole number, the other a fraction.",planned,no
+math-grade-4,u03-1,,notation,A whole number times a fraction,"Days 26 and 29. 5 × 1/2 = 5/2, and 3 × 2/5 = 6 × 1/5 = 6/5.",planned,
+math-grade-4,u03-1,,model,Fraction strip,"review of math-grade-3 u06-1 day 95. Counts repeated parts past 1 on days 26, 28 and 29.",planned,
+math-grade-4,u03-1,,model,Tape diagram with a fraction in each box,"review of math-grade-3 u07-4 day 128 [Labeled tape diagram]. Boxes count the groups, and the label is the amount in each.",planned,
+math-grade-4,u03-1,,model,One tape grouped in two ways,"Day 30. 3 × 4/5, 12 × 1/5 and 6 × 2/5 name one total.",planned,
+math-grade-4,u03-1,,routine,Name the two whole numbers,Day 31. Write each whole number as a fraction and say which two the product is between.,planned,
+math-grade-4,u03-1,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 625, 266, 812, 265, 735 and 365.",planned,
+math-grade-4,u03-1,,material,Fraction Strips page,"review of math-grade-4 u02-1 [Fraction Strips page]; planned only. In folders on days 26 to 37, off every exit.",planned,
+math-grade-4,u03-1,,material,Blank strip kit for unit 3,"Cut on day 26: 176 strips, 1 inch wide. One a student on days 29, 32 and 37.",planned,
+math-grade-4,u03-1,,investigation,Count the Parts,Day 26. Plates and shaded strips written as a count of unit fractions.,planned,
+math-grade-4,u03-1,,investigation,Stories and Tapes,"Day 27. Draw and write 7 × 1/2, 5 × 1/10, 3 × 1/6 and 10 × 1/3.",planned,
+math-grade-4,u03-1,,investigation,Unit Fraction Patterns,Day 28. What changes and what stays; no tenths.,planned,
+math-grade-4,u03-1,,investigation,Groups of Parts,"Day 29. Printed groups of 4/5, 2/3 and 5/8; no sixths.",planned,
+math-grade-4,u03-1,,investigation,"Same Total, Different Groups",Day 30. Eight multiplications matched to four tapes; no eighths.,planned,
+math-grade-4,u03-1,,investigation,Equal Group Stories,Day 31. Products between two whole numbers; no twelfths.,planned,
+math-grade-4,u03-1,,case,s03-X26 11/8 as 11 × 1/8,"Reserved exit, day 26. Draw, outline one whole and give both meanings.",planned,
+math-grade-4,u03-1,,case,s03-X27 nine strips of 1/6 meter,"Reserved exit, day 27. Choose among 9 × 1/6, 6 × 1/9 and 9/54.",planned,
+math-grade-4,u03-1,,case,s03-X28 14 × 1/10 and the rule,"Reserved exit, day 28. Numerator and denominator, each with a reason.",planned,
+math-grade-4,u03-1,,case,s03-X29 2 × 5/6 as 10 × 1/6,"Reserved exit, day 29. Student drawing.",planned,
+math-grade-4,u03-1,,case,s03-X30 four wires of 3/8 meter,"Reserved exit, day 30. 12 × 1/8 = 12/8.",planned,
+math-grade-4,u03-1,,case,s03-X31 five ribbons of 5/12 meter,"Reserved exit, day 31. 25/12, between 2 and 3.",planned,
+math-grade-4,u03-2,,term,mixed number,"Day 33. A whole number plus a fraction, as in 2 1/4 = 2 + 1/4.",planned,yes
+math-grade-4,u03-2,,term,exchange,"review of math-grade-3 u05-1 day 78. One whole becomes equal parts, as in 1 = 4/4.",planned,no
+math-grade-4,u03-2,,term,difference,"review of math-grade-3 u07-4 day 129. How much longer one length is, day 36.",planned,no
+math-grade-4,u03-2,,term,unknown,"review of math-grade-3 u07-4 day 128. The part that was removed, day 35.",planned,no
+math-grade-4,u03-2,,notation,Letter for a missing amount,"review of math-grade-3 u03-4 day 55. Day 35, as in 4 − p = 2 1/3.",planned,
+math-grade-4,u03-2,,notation,Equality chain for one exchanged whole,Day 37. 3 1/4 = 2 + 4/4 + 1/4 = 2 5/4.,planned,
+math-grade-4,u03-2,,model,Fraction strip,"review of math-grade-3 u06-1 day 95. Broken into parts on day 32, joined on day 33, exchanged on day 37.",planned,
+math-grade-4,u03-2,,model,Fraction number line,"review of math-grade-3 u06-1 day 97. Taking away and counting up on one line, day 34.",planned,
+math-grade-4,u03-2,,model,Tape diagram,"review of math-grade-3 u07-4 day 128 [Labeled tape diagram]. Separation, change unknown and comparison on days 34 to 36.",planned,
+math-grade-4,u03-2,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 623, 734, 354, 274, 852 and 363.",planned,
+math-grade-4,u03-2,,investigation,Break It Apart,"Day 32. 8/5, 7/10 and 10/6 in several sums; no eighths.",planned,
+math-grade-4,u03-2,,investigation,Mixed Numbers,"Day 33. Rename, then add across a whole; no sixths.",planned,
+math-grade-4,u03-2,,investigation,"Take Away, Count Up",Day 34. One named way for each problem; no eighths.,planned,
+math-grade-4,u03-2,,investigation,Open One Whole,"Day 35. Printed tapes, two with the change unknown; no tenths.",planned,
+math-grade-4,u03-2,,investigation,Two Ways to Subtract,Day 36. Choose a way and a partner does the other; no twelfths.,planned,
+math-grade-4,u03-2,,investigation,Exchange One Whole,Day 37. Chains with blanks; no fifths.,planned,
+math-grade-4,u03-2,,case,s03-X32 9/8 in two sums,"Reserved exit, day 32. One drawing for both equations.",planned,
+math-grade-4,u03-2,,case,s03-X33 1 5/6 + 2 4/6,"Reserved exit, day 33. Rename, then add on a line to 4 3/6.",planned,
+math-grade-4,u03-2,,case,s03-X34 2 7/8 − 1 2/8 inches,"Reserved exit, day 34. Take away, then check by counting up.",planned,
+math-grade-4,u03-2,,case,s03-X35 3 − c = 1 7/10 meters,"Reserved exit, day 35. Tape and equation with a letter.",planned,
+math-grade-4,u03-2,,case,s03-X36 ropes 6 11/12 and 2 4/12 meters,"Reserved exit, day 36. Both methods.",planned,
+math-grade-4,u03-2,,case,s03-X37 4 2/5 − 1 4/5,"Reserved exit, day 37. Exchange chain and a line.",planned,
+math-grade-4,u03-3,,term,same whole,"review of math-grade-3 u06-3 day 107. Fractions join only when they are parts of one whole, day 39.",planned,no
+math-grade-4,u03-3,,term,line plot,"review of math-grade-3 u07-1 day 120. Now with eighths, day 40.",planned,no
+math-grade-4,u03-3,,model,Tape diagram,"review of math-grade-3 u07-4 day 128 [Labeled tape diagram]. Drawn by the student, with 1 meter marked, day 39.",planned,
+math-grade-4,u03-3,,model,Inch cut in half three times,"Day 40. Halves, fourths and eighths share marks on one inch.",planned,
+math-grade-4,u03-3,,routine,Check by the opposite,Day 38. Add to check a subtraction and take away to check a sum.,planned,
+math-grade-4,u03-3,,routine,Five-minute facts and written computation rotation,review of math-grade-3 u05-1 day 78. Number talk on day 38; written result 833 on day 40.,planned,
+math-grade-4,u03-3,,skill,Measure to the nearest eighth of an inch,review of math-grade-3 u07-1 day 118 [Measure to the nearest quarter inch]. Eighths are new on day 40.,planned,
+math-grade-4,u03-3,,material,Paper ruler in eighths and class crayon record,Day 40. A 6-inch ruler cut from the page; 15 crayon lengths kept for day 41.,planned,
+math-grade-4,u03-3,,investigation,Choose and Check,"Day 38. Missing numbers in each place, sums and exchanges.",planned,
+math-grade-4,u03-3,,investigation,Fraction Stories,"Day 39. Start, change and comparison, with the assessed story on the back.",planned,
+math-grade-4,u03-3,,investigation,Measure to Eighths,"Day 40. Bars of 1 3/8, 2 1/4, 2 5/8 and 1 3/8 inches, measured and plotted.",planned,
+math-grade-4,u03-3,,case,"Unit 3 assessment story, day 39",Reserved for day 39. 2 7/12 + 1 8/12 − 1 4/12 meters.,planned,
+math-grade-4,u03-3,,case,s03-X38 __ + 2 5/6 = 4 1/6 and 5 − 2 5/8,"Reserved exit, day 38. Steps and one check.",planned,
+math-grade-4,u03-3,,case,s03-X39 wire start 1 7/12 meters and two jugs,"Reserved exit, day 39. Start unknown, then name the whole.",planned,
+math-grade-4,u03-3,,case,s03-X40 strip of 1 7/8 inches,"Reserved exit, day 40. Measure and add the missing mark.",planned,
+math-grade-4,u03-4,,term,line plot,review of math-grade-3 u07-1 day 120. Used for sums and differences on days 41 and 42.,planned,no
+math-grade-4,u03-4,,term,scale,review of math-grade-3 u07-1 day 120. Equal eighths from the shortest to the longest length.,planned,no
+math-grade-4,u03-4,,skill,Make an eighth-inch scale from an empty line,"Day 42. Mark equal inches, then halve each inch three times and count eight spaces.",planned,
+math-grade-4,u03-4,,notation,Dollar and cent symbols,review of math-grade-2 u06-4 day 105. Ten-minute check for unit 4 on day 44.,planned,
+math-grade-4,u03-4,,routine,Five-minute facts and written computation rotation,review of math-grade-3 u05-1 day 78. Written results 277 and 763.,planned,
+math-grade-4,u03-4,,investigation,Leaf Lengths,"Day 41. Class record plotted, then seven leaves read from a plot.",planned,
+math-grade-4,u03-4,,investigation,Twig Plot,Day 42. Five twigs plotted from an empty line.,planned,
+math-grade-4,u03-4,,investigation,"Repair and New Numbers, unit 3","Day 44. One repair box for each error A to K, then new-number problems.",planned,
+math-grade-4,u03-4,,case,"Unit 3 assessment plot, day 42","Reserved for day 42. 2 1/2, 2 3/4, 2 7/8, 2 7/8 and 3 1/8 inches.",planned,
+math-grade-4,u03-4,,case,Unit 3 assessment items 1 to 6,"Reserved for day 43. 11/10 with 6/10, 19/12, 3 7/10 + 2 8/10, 6 1/12 − 2 8/12, 13/10, 4 × 7/12 and 7 × 9/10.",planned,
+math-grade-4,u03-4,,case,"s03-X41 seeds 3/8, 4/8 and 7/8 inch","Reserved exit, day 41. Scale made by the student; 10/8 inches.",planned,
+math-grade-4,u03-4,,case,s03-X42 shells 3 1/2 and 3 3/4 inches,"Reserved exit, day 42. Total 7 1/4 and difference 1/4.",planned,
+math-grade-4,u03-4,,case,s03-X44 four groups of 2/3,"Reserved exit, day 44. Fix 8/12.",planned,
+math-grade-4,u03-4,,case,"Ready for unit 4 coins, 169 cents","Reserved for day 44. Strip costs 68 cents, 101 cents left.",planned,
+math-grade-4,u04-1,,term,tenth,Day 45. One of ten equal parts of one whole.,planned,yes
+math-grade-4,u04-1,,term,hundredth,Day 45. One of 100 equal parts of one whole. Ten hundredths make one tenth.,planned,yes
+math-grade-4,u04-1,,term,decimal point,"Day 48. The dot after the ones, met first in a price such as $0.42.",planned,yes
+math-grade-4,u04-1,,term,equivalent,review of math-grade-3 u06-2 day 103. Tenths and hundredths name the same amount.,planned,no
+math-grade-4,u04-1,,term,mixed number,review of math-grade-4 u03-2 [mixed number]; planned only. Totals past one on days 46 to 48.,planned,no
+math-grade-4,u04-1,,term,dime,"review of math-grade-2 u06-4 day 104. A dime is ten hundredths of a dollar, day 48.",planned,no
+math-grade-4,u04-1,,term,penny,"review of math-grade-2 u06-4 day 104. A penny is one hundredth of a dollar, day 48.",planned,no
+math-grade-4,u04-1,,notation,Dollar and cent symbols,"review of math-grade-2 u06-4 day 105. Cents, dollars and a fraction of a dollar, as in 42¢, $0.42 and 42/100.",planned,
+math-grade-4,u04-1,,model,Tenths square and hundred square,"Day 45. Two equal wholes. Each column of ten becomes ten small squares, as in 3/10 = 30/100.",planned,
+math-grade-4,u04-1,,model,Area diagram cut across,review of math-grade-4 u02-2 [Area diagram cut across]; planned only. Now a square of tenths cut into hundredths.,planned,
+math-grade-4,u04-1,,model,Fraction number line,review of math-grade-3 u06-1 day 97. Jumps of tenths and hundredths on day 46.,planned,
+math-grade-4,u04-1,,material,Square Board,"One side of the day 45 page in a sheet protector: a tenths square, two hundred squares and a line from 0 to 1. Used to day 50 and on day 55.",planned,
+math-grade-4,u04-1,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 723, 335, 825 and 448.",planned,
+math-grade-4,u04-1,,investigation,Shade and Name,"Day 45. Tenths and hundredths of one whole; no 4/10, fourths or eighths.",planned,
+math-grade-4,u04-1,,investigation,Tenths Into Hundredths,"Day 46. Sums within or near one whole, shaded and written; no line on the page.",planned,
+math-grade-4,u04-1,,investigation,Past One,"Day 47. Sums sorted as less than, equal to or greater than 1, and hundredths taken away.",planned,
+math-grade-4,u04-1,,investigation,Thin Cards and Coins,Day 48. Stacks in centimeters and three names for a price; coins are drawn.,planned,
+math-grade-4,u04-1,,case,"s04-X45 1/4 + 2/4 with a second name, and 4/10","Reserved exit, day 45. 3/4 = 6/8, and 4/10 = 4/100 is fixed.",planned,
+math-grade-4,u04-1,,case,s04-X46 6/10 + 23/100,"Reserved exit, day 46. Two jumps on a line to 83/100.",planned,
+math-grade-4,u04-1,,case,s04-X47 8/10 + 57/100,"Reserved exit, day 47. Shade two squares, 137/100.",planned,
+math-grade-4,u04-1,,case,s04-X48 foam 8/10 + 19/100 centimeter and a 27-cent tile,"Reserved exit, day 48. 99/100 centimeter; 27¢, $0.27 and 27/100 dollar.",planned,
+math-grade-4,u04-2,,term,decimal,Day 49. A number written with a decimal point. The places after it hold tenths and hundredths.,planned,yes
+math-grade-4,u04-2,,term,tenth,review of math-grade-4 u04-1 [tenth]; planned only. The first place after the decimal point.,planned,no
+math-grade-4,u04-2,,term,hundredth,review of math-grade-4 u04-1 [hundredth]; planned only. The second place after the decimal point.,planned,no
+math-grade-4,u04-2,,term,same whole,review of math-grade-3 u06-3 day 107. Two sheets of different sizes on day 52.,planned,no
+math-grade-4,u04-2,,notation,Decimals to hundredths,"Day 49. 25/100 = 0.25, 5/100 = 0.05 and 1 3/10 = 1.3. On day 50, 0.3 = 0.30.",planned,
+math-grade-4,u04-2,,model,"Chart of ones, tenths and hundredths",Day 49. Each digit is matched to full columns and small squares. On the wall to day 52.,planned,
+math-grade-4,u04-2,,model,Quick square,"Day 50. Ten columns drawn by hand, with only one column cut into ten.",planned,
+math-grade-4,u04-2,,model,Meter line from 0 to 2,Day 51. Marked in hundredths. Spaces are counted from zero.,planned,
+math-grade-4,u04-2,,model,Fraction number line,review of math-grade-3 u06-1 day 97. One point has four names on day 53.,planned,
+math-grade-4,u04-2,,material,Square Board,"review of math-grade-4 u04-1 [Square Board]; planned only. Whole class on days 49 and 50, then the small group.",planned,
+math-grade-4,u04-2,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 843, 556, 568, 752 and 379.",planned,
+math-grade-4,u04-2,,investigation,Decimal Names,"Day 49. Pictures, fractions and decimals; no 8 hundredths and no amounts given in words except one.",planned,
+math-grade-4,u04-2,,investigation,"Same Amount, Two Decimals",Day 50. Two decimals at a time; no 0.4 or 0.04.,planned,
+math-grade-4,u04-2,,investigation,Meter Points,"Day 51. Read, mark and compare on lines of 24 centimeters.",planned,
+math-grade-4,u04-2,,investigation,Order Them,"Day 52. Sets in order, and one claim about wholes of different sizes.",planned,
+math-grade-4,u04-2,,investigation,Mixed Names,"Day 53. Match, order, add as fractions and name as decimals.",planned,
+math-grade-4,u04-2,,case,s04-X49 eight hundredths,"Reserved exit, day 49. Shade, write 0.08 and explain both digits.",planned,
+math-grade-4,u04-2,,case,"s04-X50 0.4, 0.04 and 0.40","Reserved exit, day 50. Pick the equal pair, with fractions as the reason.",planned,
+math-grade-4,u04-2,,case,s04-X51 toy car 0.82 meter and toy truck 0.9 meter,"Reserved exit, day 51. Mark, rename and compare.",planned,
+math-grade-4,u04-2,,case,"s04-X52 0.58, 0.6 and 0.56","Reserved exit, day 52. Order and draw.",planned,
+math-grade-4,u04-2,,case,s04-X53 paper strip 7/10 + 18/100 meter,"Reserved exit, day 53. 88/100 = 0.88, compared with 0.9.",planned,
+math-grade-4,u04-3,,term,same whole,review of math-grade-3 u06-3 day 107. Item 3 asks what is missing before two shaded areas are compared.,planned,no
+math-grade-4,u04-3,,material,Square Board,"review of math-grade-4 u04-1 [Square Board]; planned only. Off the desks on day 54, on every table on day 55.",planned,
+math-grade-4,u04-3,,investigation,"Repair and New Numbers, unit 4","Day 55. One repair box for each error A to H, then new-number problems.",planned,
+math-grade-4,u04-3,,case,Unit 4 assessment items 1 to 3,"Reserved for day 54. 9/10 + 26/100, 60/100 − 13/100, 1.43 and 1.7 meters, 0.7 with 0.68, 0.2 with 0.20, 0.46 with 0.49, and sheets 0.75 and 0.8.",planned,
+math-grade-4,u04-3,,case,s04-X55 6/100 and 5/10 as decimals,"Reserved exit, day 55. 0.5 > 0.06.",planned,
