@@ -18,7 +18,7 @@ Allow 60 minutes each for Topic and Foundations. On 86, 87, use the assessment s
 - Day 85. Topic uses boards. Foundations uses try it on the signal.
 - Day 88. Topic uses cards. Foundations uses try it on the signal.
 
-T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again. Then: “Show me the page where the tree changes.”
+T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns and one point. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again. Then: “Show me the page where the tree changes.”
 
 C1 uses the same paper on both days. Collect all 30 marks on day 86. Hear children 1 to 15 that day and 16 to 30 on day 87. Keep marks private until the response on day 88.
 

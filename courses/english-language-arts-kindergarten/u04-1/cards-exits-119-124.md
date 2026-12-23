@@ -23,7 +23,7 @@ Sheets E119 to E124 go with a page of the unit's two stories, read aloud again; 
 ## Day 120 sheet E120: page 2 of A Tree Beside Our Door
 
 **Read again:** page 2, Mr. Dube and the blossoms.
-**Ask:** "Tell the story map for this page: who, where and what happens." Right: Mr. Dube; by the young tree at the front door; he planted it last fall and now it has blossoms. Wrong: no one named (Z); no place (AA); nothing happens (AB).
+**Ask:** "Tell the story map for this page: who, where and what happens." Right: Mr. Dube or Lina; by the young tree at the front door; he planted it last fall and now it has blossoms. Wrong: no one named (Z); no place (AA); nothing happens (AB).
 
 ## Day 121 sheet E121: page 8 of A Tree Beside Our Door
 

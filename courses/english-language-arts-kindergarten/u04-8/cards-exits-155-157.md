@@ -27,7 +27,7 @@ Card E155 is made up: say aloud "This card is made up for practice", read it twi
 ## Day 157 sheet E157b: page 8 of Planting Together
 
 **Read again:** page 8 of Planting Together (texts/gk-u4-02-b.md).
-**Ask:** "What reason does the writer give for watering the new tree again and again?" Right: until the roots grow strong. Wrong: "I like watering" (C).
+**Ask:** "What reason does the writer give for watering the new tree again and again?" Right: until the roots grow strong, or because the soil starts to dry. Wrong: "I like watering" (C).
 
 ## Foundations reading exits and key
 

@@ -20,7 +20,7 @@ Collect all marks on day 86. Hear children 1 to 15 on 86 and 16 to 30 on 87. Eac
 
 ## Card T1
 
-T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again. Then: “Show me the page where the tree changes.”
+T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns and one point. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again. Then: “Show me the page where the tree changes.”
 
 ## Card P1: the print card (days 85, 91, 96, 101, 102 and 103)
 
