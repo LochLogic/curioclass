@@ -4,19 +4,30 @@ course: english-language-arts-grade-6
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Record actual digital acts. Keep an incoming single-sitting record separately. Date individual makeups.
+teacher_note: Side 2 of the day 25 student page holds this log. Use the full page for large print. Record only what a student really did on a device. A finished copy by hand is just as good for the story; the missing device turn gets a date in unit 3.
 ---
-# N1 writing and comment record
+# Digital work log
 
-| Step completed | Date | File name or location |
+**Writer** ______________________________   **Story** ______________________________
+
+| What I did | Date | File name, or “by hand” |
 |---|---|---|
-| Saved my own typed version | ______ | __________________ |
-| Shared with class readers | ______ | __________________ |
-| Received a comment | ______ | __________________ |
-| Saved a reply | ______ | __________________ |
+| Began my clean copy | <br>&nbsp; | <br>&nbsp; |
+| Finished it | <br>&nbsp; | <br>&nbsp; |
+| Saved it in the class folder | <br>&nbsp; | <br>&nbsp; |
+| Sent a classmate a comment on a device | <br>&nbsp; | <br>&nbsp; |
+| Answered a reader on a device | <br>&nbsp; | <br>&nbsp; |
 
-**Location my reader mentioned** ___________________________________________
+**A device turn I still need** ____________________________________________________
 
-**What I changed** _________________________________________________________
+**After the comments** (day 27)
 
-**How it helps my reader** __________________________________________________
+The place in my story ________________________________________________________
+
+What I changed _____________________________________________________________
+
+____________________________________________________________________________
+
+How it helps that reader ______________________________________________________
+
+____________________________________________________________________________

@@ -11,11 +11,13 @@ credit: ours
 
 | My claim | A detail and where I located it | A question I can ask |
 |---|---|---|
-| __________________ | __________________ | __________________ |
+| <br><br><br><br>&nbsp; | <br><br><br><br>&nbsp; | <br><br><br><br>&nbsp; |
 
 **Earlier cue** ___________________________________________________________
 
-**My preparation after reading the cue** ___________________________________
+**The move I will try, and my claim or question after the cue** _______________
+
+____________________________________________________________________________
 
 | Group goal | Deadline | My role |
 |---|---|---|

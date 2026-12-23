@@ -4,17 +4,14 @@ course: english-language-arts-grade-6
 unit: 1.5
 version: draft, not yet taught
 credit: ours
+teacher_note: One copy for the room, on the board or under a projector. Keep it covered on day 17 until students have marked their own copies.
 ---
-# Reading the moves in The Noticeboard
+# The Noticeboard, marked
 
-Read the three paragraphs of the story. Keep the story beside this sheet.
-
-| Place in the story | What to mark | What the mark helps a reader see |
+| Mark | Words in the story | What the words do |
 |---|---|---|
-| Paragraph 1 | Underline the narrator's first wish. | The first-person teller cares where the old board goes. |
-| Paragraph 2 | Box Jo's question. | The meeting room's new location changes what the narrator needs to consider. |
-| Paragraph 3 | Bracket the touch on the painted border. | The touch draws attention to what the narrator wants to keep. |
-
-**A place where a choice starts** __________________________________________
-
-**A move I noticed** _______________________________________________________
+| **Teller** (underline) | “I wanted our old noticeboard back beside the river.” | Tells who is speaking and what that person wants. |
+| **Place** (ring) | “now it leaned, dry and splintered, against the meeting-room wall” | Shows where the board is and what the flood did. |
+| **Question** (arrow) | “Where would people read it?” | Gives the teller something to think about. |
+| **First choice** (box) | “I changed my drawing.” | Comes from Jo's question and the hill. |
+| **What follows** (arrow) | “with a bench below it” | Comes from the choice and from the climb. |
