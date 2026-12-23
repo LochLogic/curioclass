@@ -1,0 +1,26 @@
+---
+piece: record
+course: math-grade-4
+unit: 7.1
+version: draft, not yet taught
+credit: ours
+stretch: 7
+rows: 30
+lookfors: E1=3;E2=3;E3=4;E4=4
+---
+# Unit 7 Record
+
+This sheet is for the teacher. Keep it in the teacher folder. The first sheet is for exit slips, by day. The sheet after it is for the day 109 assessment.
+
+For an exit:
+
+- **2** means shown, or correct.
+- **1** means partly shown. This is the “nearly” pile.
+- **0** means not yet shown, or needing work.
+- A blank means there is no evidence yet.
+
+If an earlier number is wrong, judge the later parts by the student’s own number.
+
+For day 109, write only the parts that need work, and “no evidence” for a blank part. An empty cell means correct. Write an error letter beside a part that needs work. Reading aloud, large print or a scribe does not lower a mark. Write “help” beside a mark if the student had help with the math.
+
+After day 109, circle only what is not shown. A circled drawing or reason can earn a new mark from the day 110 rewrite, written as “shown after feedback”. A short answer keeps its day 109 mark, because the key was shown.

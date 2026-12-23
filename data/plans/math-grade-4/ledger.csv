@@ -364,27 +364,27 @@ math-grade-4,u06-4,95,case,s06-X95 strip of 54 centimeters,"Reserved exit, day 9
 math-grade-4,u04-3,56,case,Course check 1 items,"Reserved for day 56. Factor pairs of 76, 98 and multiples of 8, 79, 7/3 = 14/6, 2/3 with 6/10, sums for 13/6, 3 × 7/8, 7/10 + 16/100, 9/10 + 24/100, 0.8 with 0.74, 0.6 with 0.63.",written,
 math-grade-4,u04-3,57,investigation,Fix and Go Further,"Day 57. One box of five from the course check, then one length with many names, a number in between, and when a sentence is true.",written,
 math-grade-4,u04-3,57,case,sC-X57 three pieces of 6/10 meter,"Reserved exit, day 57. 18/10 = 1.8, compared with 1.75 meters.",written,
-math-grade-4,u07-1,,term,rule,Day 96. Says how to make a pattern. It is always given.,planned,yes
-math-grade-4,u07-1,,term,term of a pattern,Day 96. One number in a pattern.,planned,yes
-math-grade-4,u07-1,,term,feature,Day 96. Something true about a pattern that the rule does not say.,planned,yes
-math-grade-4,u07-1,,term,even,review of math-grade-2 u08-1 day 134. A feature of terms on days 96 and 97.,planned,no
-math-grade-4,u07-1,,term,odd,review of math-grade-2 u08-1 day 134. One left over after making pairs.,planned,no
-math-grade-4,u07-1,,term,factor,review of math-grade-3 u01-3 day 11. Read from rows of a growing rectangle on day 98.,planned,no
-math-grade-4,u07-1,,term,multiple,review of math-grade-4 u01-1 day 1. Tests whether a number is in a pattern on days 98 and 99.,planned,no
-math-grade-4,u07-1,,model,Box around each full repeat,Day 97. Place numbers under the shapes.,planned,
-math-grade-4,u07-1,,model,Growing rectangle with a table,"Day 98. Fixed rows and added columns, with the number of squares in each step.",planned,
-math-grade-4,u07-1,,model,Area model,"review of math-grade-3 u02-2 day 27. One break in a rectangle on day 100, with squares and then without.",planned,
-math-grade-4,u07-1,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 17,563, 75,221 and 3,625; facts on days 97, 99 and 100.",planned,
-math-grade-4,u07-1,,investigation,Growing Rows,"Day 96. Rules to follow, a feature with a reason and one two-step story.",planned,
-math-grade-4,u07-1,,investigation,Rule and Repeat,Day 97. Place numbers of shapes; one lost shape to find.,planned,
-math-grade-4,u07-1,,investigation,Growing Rectangles,"Day 98. Squares in each step, factors and multiples.",planned,
-math-grade-4,u07-1,,investigation,Hidden Features,Day 99. Steps near a ten; a feature that stops.,planned,
-math-grade-4,u07-1,,investigation,Break It Apart,Day 100. A facts sample on the front; rectangles to break on the back.,planned,
-math-grade-4,u07-1,,case,s07-X96 start at 3 and add 7,"Reserved exit, day 96. 3, 10, 17, 24, 31.",planned,
-math-grade-4,u07-1,,case,"s07-X97 heart, heart, circle, star","Reserved exit, day 97. Stars at 4 and 8.",planned,
-math-grade-4,u07-1,,case,"s07-X98 2 rows, 4 more columns each step","Reserved exit, day 98. 8 to 40; 50 is not a step.",planned,
-math-grade-4,u07-1,,case,s07-X99 start at 207 and add 99,"Reserved exit, day 99. 207, 306, 405, 504, 603.",planned,
-math-grade-4,u07-1,,case,"s07-X100 7 × 9, 8 × 60 and 8 × 9","Reserved exit, day 100. 63 and 7; 480; 72 in two parts.",planned,
+math-grade-4,u07-1,96,term,rule,Day 96. Says how to make a pattern. It is always given.,written,yes
+math-grade-4,u07-1,96,term,term of a pattern,Day 96. One number in a pattern.,written,yes
+math-grade-4,u07-1,96,term,feature,Day 96. Something true about a pattern that the rule does not say.,written,yes
+math-grade-4,u07-1,96,term,even,review of math-grade-2 u08-1 day 134. A feature of terms on days 96 and 97.,written,no
+math-grade-4,u07-1,96,term,odd,review of math-grade-2 u08-1 day 134. One left over after making pairs.,written,no
+math-grade-4,u07-1,98,term,factor,review of math-grade-3 u01-3 day 11. Read from rows of a growing rectangle on day 98.,written,no
+math-grade-4,u07-1,98,term,multiple,review of math-grade-4 u01-1 day 1. Tests whether a number is in a pattern on days 98 and 99.,written,no
+math-grade-4,u07-1,97,model,Box around each full repeat,Day 97. Place numbers under the shapes.,written,
+math-grade-4,u07-1,98,model,Growing rectangle with a table,"Day 98. Fixed rows and added columns, with the number of squares in each step.",written,
+math-grade-4,u07-1,100,model,Area model,"review of math-grade-3 u02-2 day 27. One break in a rectangle on day 100, with squares and then without.",written,
+math-grade-4,u07-1,96,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 17,563, 75,221 and 3,625; facts on days 97, 99 and 100.",written,
+math-grade-4,u07-1,96,investigation,Growing Rows,"Day 96. Rules to follow, a feature with a reason and one two-step story.",written,
+math-grade-4,u07-1,97,investigation,Rule and Repeat,Day 97. Place numbers of shapes; one lost shape to find.,written,
+math-grade-4,u07-1,98,investigation,Growing Rectangles,"Day 98. Squares in each step, factors and multiples.",written,
+math-grade-4,u07-1,99,investigation,Hidden Features,Day 99. Steps near a ten; a feature that stops.,written,
+math-grade-4,u07-1,100,investigation,Break It Apart,Day 100. A facts sample on the front; rectangles to break on the back.,written,
+math-grade-4,u07-1,96,case,s07-X96 start at 3 and add 7,"Reserved exit, day 96. 3, 10, 17, 24, 31.",written,
+math-grade-4,u07-1,97,case,"s07-X97 heart, heart, circle, star","Reserved exit, day 97. Stars at 4 and 8.",written,
+math-grade-4,u07-1,98,case,"s07-X98 2 rows, 4 more columns each step","Reserved exit, day 98. 8 to 40; 50 is not a step.",written,
+math-grade-4,u07-1,99,case,s07-X99 start at 207 and add 99,"Reserved exit, day 99. 207, 306, 405, 504, 603.",written,
+math-grade-4,u07-1,100,case,"s07-X100 7 × 9, 8 × 60 and 8 × 9","Reserved exit, day 100. 63 and 7; 480; 72 in two parts.",written,
 math-grade-4,u07-2,,term,partial product,Day 101. The product in one part of a rectangle.,planned,yes
 math-grade-4,u07-2,,term,expanded form,"review of math-grade-3 u03-1 day 39. 4,083 on day 101, then the sides of rectangles.",planned,no
 math-grade-4,u07-2,,model,Area model,"review of math-grade-3 u02-2 day 27. One cut on days 101 to 103 and 105, and two cuts on days 104 and 106. Not to scale after the first grid.",planned,
