@@ -376,15 +376,14 @@ Packing Decisions,125,125 127,private folder,student,"30 copies, two sides. Retu
 Unit 8 assessment packet,126,126 127,private folder,student,"30 copies, two sides. Returned on day 127 with a note.",yes 127
 "Unit 8 assessment packet, large print",126,126 127,private folder,student,"For students who need large print. Part A, two sides.",yes 127
 "Unit 8 assessment packet, large print, part B",126,126 127,private folder,student,For students who need large print. Two sides.,yes 127
-"Practice Key, Section 8.3",122,122 123 124 125 126 127,teacher folder,room,,no
+"Practice Key, Section 8.3",122,122 123 124 125 127,teacher folder,room,,no
 Scrap paper,122,122 123 124 125,student desk,student,,no
 Plain paper,126,126,student desk,student,,no
 Lined paper,127,127,student desk,student,,no
 A sheet of paper and a string,123,123,teacher folder,room,,no
 A covered paper with the leaf table,125,125,teacher folder,room,,no
-Colored pencil,127,127,student desk,student,,no
-Math folder,113,113 114 115 116 117 118 119 120 121,desks,student,Unit 8. Practice pages and returned slips go in.,no
-Wall list,113,113 114 115 116 117 118 119 120 121,classroom wall,room,Unit 8. Turned to the wall for each exit.,no
+Math folder,113,113 114 115 116 117 118 119 120 121 122 123 124 125 127,desks,student,Unit 8. Practice pages and returned slips go in.,no
+Wall list,113,113 114 115 116 117 118 119 120 121 122 123 124 125 126 127,classroom wall,room,Unit 8. Turned to the wall for each exit.,no
 "Course Check 2, part A",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two.md",yes 112
 "Course Check 2, part B",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two-b.md",yes 112
 "Course Check 2, part C",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two-c.md",yes 112
@@ -397,3 +396,4 @@ Wall list,113,113 114 115 116 117 118 119 120 121,classroom wall,room,Unit 8. Tu
 Course Check 2 Key and Record,111,111 112,teacher folder,class,"1 copy, for the teacher only. courses/math-grade-4/u07-3/key-check-two.md",no
 Fix and Go Further 2,112,112,math folder,student,"30 copies, two sides. courses/math-grade-4/u07-3/fix-and-go-further-two.md",no
 "Exit slip, day 112",112,112,teacher folder,student,"15 pages, two slips to a page. Hold until the exit. Handed back on day 113. courses/math-grade-4/u07-3/exit-112.md",no
+Second-color pencils,127,127,student desk,student,,no

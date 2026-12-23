@@ -21,6 +21,6 @@ For an exit:
 
 If an earlier number is wrong, judge the later parts by the student’s own number.
 
-For days 125 and 126, write only the parts that need work, and “no evidence” for a blank part. An empty cell means correct. Write an error letter beside a part that needs work. Reading aloud, large print or a scribe does not lower a mark. Write “help” beside a mark if the student had help with the math.
+For days 125 and 126, give each column 2 or 0. Write an error letter beside a 0. Reading aloud, large print or a scribe does not lower a mark. Write “help” beside a mark if the student had help with the math.
 
 After day 126, circle only what is not shown. A circled drawing or reason can earn a new mark from the day 127 rewrite, written as “shown after feedback”. A short answer keeps its first mark, because the key was shown.
