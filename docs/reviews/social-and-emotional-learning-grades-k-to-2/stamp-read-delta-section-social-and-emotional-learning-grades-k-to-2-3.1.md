@@ -2,31 +2,35 @@ STATUS: PASS
 Line: delta section:social-and-emotional-learning-grades-k-to-2:3.1
 RIPPLE: none
 
-Read u03-1.md, its pieces, days 23 to 25 and the item rows. The change stops the readings from naming the skill for Nia and Paz, and says how to score "gives back the token" and "put it back". Plan, rows and days agree on each.
+The hearing rule for paired answers is the same in the plan and in days 23 and 25.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| docs/courses/social-and-emotional-learning-grades-k-to-2/u03-1.md:21 | SOFT | The plan says "Shake an even beat"; day 23 says "tap an even beat". Either lets children hear it. | Change "Shake" to "Tap" when the line is next edited. |
+| none | none | No finding. | None. |
 
-**Counts:** FIRM 0, SOFT 1.
+Counts (FIRM 0, SOFT 0)
 
-**For the layer above:** none.
+## For the layer above
 
-**For the lower layers:** none that must change.
+None.
 
-**Checked**
+## For the lower layers
 
-- E24b: a token buys a turn, so a lost turn can be worked out from the reading. The follow-up asks for the loss without stating it.
-- E25c: the first Paz picture shows the copied shape pattern and stays in view above the half slip.
-- Day 23 exit 90 + 90 + 90 + 30 s = 5 min. Day 24 exit 30 + 30 + 75 + 45 s = 3 min. Day 25 exit 90 + 90 + 90 + 30 s = 5 min.
-- Rows s03-X24b, X25b and X25c match the plan. The nia, paz and kit pictures were rendered and viewed.
+None.
 
-| Exit | Taught or practiced before | Places looked for a giveaway | Result |
+## Late leans
+
+None.
+
+## Checked
+
+Days 23, 24 and 25 each total 20. E23 and E25 90+90+90+30 = 300 s.
+
+| Question | Answer | 1. Taught (file:line) | 2. Not copyable, places looked |
 |---|---|---|---|
-| E23b | d023.md:34, 46, 50 | nia.md picture and note, day 23 print reading, student page | Skill not named |
-| E24b | d023.md:34 and 46, d024.md:41 to 45 | kit.md (empty box), reading, student page stem | Lost turn not stated |
-| E25b | d025.md:41 and 45 | paz.md, reading, follow-up question | Loss not stated |
-| E25c | d023.md:46, d025.md:37 and 41 | paz.md, print reading "in boots, at work" | Skill not named |
+| s03-X23a: Pick something for Nia to study.; s03-X23b: Tell me one thing Nia does well.; s03-X23c: What might Nia miss? | Spinning wheel or feather.; Keeps the beat.; Leading the next lap. | u03-1.md:85, :87 (day 23) | Skill tapped, not named; loss not said. |
+| s03-X24a: Mark the action that tells what happened.; s03-X24b: Draw what telling might cost Kit. | Second picture.; One less turn. | u03-1.md:85 (day 23); u03-1.md:100 (day 24) | Cues removed; marks made alone. |
+| s03-X25a: Mark the bubble that matches what Paz did.; s03-X25b: What could telling cost Paz?; s03-X25c: What could Paz teach a puppet to do? | First bubble.; Missing the first run.; Copy a pattern. | u03-1.md:100 (day 24); u03-1.md:111 (day 25) | Bubbles read evenly; skill not named. |
 
 <!-- read-kind delta -->
-<!-- read-hashes {"section:social-and-emotional-learning-grades-k-to-2:3.1": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/cues.md": "bd624a075fe3a867", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/family.md": "c0f06a33c3fdf6e4", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/kit.md": "1d8d7c46bda1072c", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/like.md": "1ad170c28b090192", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/log.md": "5fb59d5c0580fb0a", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/mara.md": "e8a700088a7bdd58", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/mina.md": "1c4abbc58fc64d7d", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/nia.md": "894b060480d0164a", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/opener.md": "78b9669d775f20e9", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/paint.md": "b81dfdfd1f8c8a66", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/paz.md": "d885a7076e4d6e1d", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/record.md": "abf1fee6c17b7036", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/sign.md": "d4dbebfd7742126b", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/start.md": "72fc7b7eb406ad88", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/strength.md": "e9dcd9563546e095", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/topics.md": "a52c344d481531dd", "docs/courses/social-and-emotional-learning-grades-k-to-2/u03-1.md": "0866b8b0f8e57d03"}} -->
+<!-- read-hashes {"section:social-and-emotional-learning-grades-k-to-2:3.1": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/cues.md": "bd624a075fe3a867", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/family.md": "c0f06a33c3fdf6e4", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/kit.md": "1d8d7c46bda1072c", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/like.md": "1ad170c28b090192", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/log.md": "5fb59d5c0580fb0a", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/mara.md": "e8a700088a7bdd58", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/mina.md": "1c4abbc58fc64d7d", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/nia.md": "894b060480d0164a", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/opener.md": "78b9669d775f20e9", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/paint.md": "b81dfdfd1f8c8a66", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/paz.md": "d885a7076e4d6e1d", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/record.md": "abf1fee6c17b7036", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/sign.md": "d4dbebfd7742126b", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/start.md": "72fc7b7eb406ad88", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/strength.md": "e9dcd9563546e095", "courses/social-and-emotional-learning-grades-k-to-2/u03-1/topics.md": "a52c344d481531dd", "docs/courses/social-and-emotional-learning-grades-k-to-2/u03-1.md": "35a1ecda441fc09c"}} -->

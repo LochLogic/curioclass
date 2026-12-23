@@ -22,13 +22,13 @@ Accept equivalent signs and drawings. Count an error only once.
 
 **X58** Slides the box aside. Accept any feasible change that opens a reach, including going around. Read the trace or private account.
 
-**X59** More scarves than hoops. Accept indicating scarves or joining three pairs with two scarves left. Counts optional.
+**X59** More scarves than hoops. Accept indicating scarves or joining three pairs with two scarves left. Counts optional. “Fewer hoops than scarves” is right too.
 
 **X60** Hang bags on hooks. Accept any workable action toward clearing the aisle, including sliding bags under desks.
 
 **X61** Kim and Paz. Both and only those two.
 
-**X62** On a miss, marks one object left out. Item 1. Use the actual snapshot. Accept any exception on a miss or the whole completed arrangement on success, books in baskets with spots clear or chairs tucked. Feedback only.
+**X62** On a miss, marks one object left out. Item 1. Use the actual snapshot. Accept any part of the result that shows it, such as an object left out, the baskets, the tucked chairs or the whole result picture. Feedback only.
 
 **X62b** Bo and Nell inside, Pip outside. Item 2. Judge circle membership only. Feedback only.
 
@@ -42,11 +42,11 @@ Accept equivalent signs and drawings. Count an error only once.
 
 **E7** Places a block on the sheet. Accept any doable fix such as moving away from the draft.
 
-**E8** The same number. Accept four complete pairs, matching counts or a tie sign.
+**E8** The same number. Accept four complete pairs, matching counts or a tie sign. For “Play both”, ask “How do you know?” and accept a tie.
 
 **E9a** Not. Record the placement alone before covering. Both need chalk. Use F only with evidence of one-sided thinking.
 
-**E9b** Luz cannot reach the chalk. Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
+**E9b** Luz cannot reach the chalk. Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once. “Kit pulled the tub” alone repeats me. Ask “What happened then?”
 
 **E10** Ren, Mo and the reader inside. Include all three and leave the painter out.
 
@@ -78,6 +78,6 @@ Accept equivalent signs and drawings. Count an error only once.
 
 **X64j** Letters together / put them in the sack. Unscored private retry, one assigned panel only. Accept equivalent picture messages. Link a reachable goal and an action.
 
-**X64k** Marks the letter still out on the right. Unscored private retry, one assigned panel only. Accept equivalent picture messages. Use evidence from the actual result.
+**X64k** Marks the unstamped letter left out on the right. Unscored private retry, one assigned panel only. Accept equivalent picture messages. Look for the unstamped letter outside the stamped row in the result on the right. For a stamped letter on the right, ask “Did every letter get a stamp?”
 
-**Post office, feedback only.** In order, pause and imagine a tear before taking fewer letters. Letters might fall. Mark the address comparison. Ask what is inside. Tape the tear. Hearts have more. Good for both because both desks have light. Clerk and sender. Gather mail by putting letters in a sack. Mark the loose letter.
+**Post office, feedback only.** In order, pause and imagine a tear before taking fewer letters. Letters might fall. Mark the address comparison. Ask what is inside. Tape the tear. Hearts have more. Good for both because both desks have light. Clerk and sender. Gather mail by putting letters in a sack. Mark the unstamped letter.

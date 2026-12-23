@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Drums above, bells below. Kit and Luz each need chalk to draw. Kit pulls the whole tub onto Kit’s lap, beyond Luz’s reach. Name both piles. Cover the sort before the bubble. Portraits from left are Ren, Mo, the reader and the painter. Use the circle. Read the rungs from the top. Read one at a time. What is the result of the vote? Which pile fits? What in the picture helped you decide? A box blocks the puppet show for Mo and for a reader behind Mo, who looks up to watch too. Ren lifts the box out of the way. A painter works in another room. Put everyone this choice touches in the circle. Puzzle pieces are mixed in with cars. Give the puppet class a one-step plan.
+teacher_note: Drums above, bells below. Kit and Luz each need chalk to draw. Kit pulls the whole tub onto Kit’s lap. Name both piles. Cover the sort before the bubble. Portraits from left are Ren, Mo, the reader and the painter. Use the circle. Read the rungs from the top. Read one at a time. What is the result of the vote? Which pile fits? What in the picture helped you decide? A box blocks the puppet show for Mo and for a reader behind Mo, who looks up to watch too. Ren lifts the box out of the way. A painter works in another room. Put everyone this choice touches in the circle. Puzzle pieces are mixed in with cars. Show the puppet class a goal and one step.
 ---
 # 8 to 11
 

@@ -29,7 +29,7 @@ morning. Every stream was asked to push its work and put a "Restart here" block 
 `S:/CurioClass/_scratch/push-2026-12-22/state/<stream>.md`. In the morning: read those blocks, run `git status` in each
 worktree, and reread anything half-written before building on it. Then, in order: (1) the open pull request and the next
 train (landing); (2) ELA keys, kindergarten to grade 5, where no unit had a passing key at 17:05; (3) the other keys;
-(4) new units. Questions for Lemay are on the Review Desk: `q-tools-forward-1`, `q-ssk-photos-1`, `q-pe-mark-words-1`.
+(4) new units. One card for Lemay is open on the Review Desk, `q-tools-forward-1`.
 At 17:05, 121 of 232 written units had a passing key, counted in the streams' own worktrees.
 
 The work is split into ten sessions; who owns what, and the rules they share, are in

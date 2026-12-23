@@ -2998,3 +2998,8 @@ lanes", "The lanes") and ENGINES.md.
 - **Course check days need their own key read** (the lead, 2026-12-22): a unit's key pass does not cover check questions
   given on days that belong to no unit. About 1,250 of 1,720 had no read. They are read with `keyread.py pack <course> C`,
   `keyread.py count` now shows them, and a course is not called done while any is unread. Found by the side stream.
+- **Two old photographs, kindergarten social studies unit 4** (Cory, 2026-12-22, card q-ssk-photos-1): yes to one file
+  each from the Library of Congress. Both are saved, under 0.3 MB. The Canned Goods key named shelves the picture does not
+  show, so a key about a picture is not passed until its reader has seen the picture.
+- **PE and arts marking words** (Cory, 2026-12-22, card q-pe-mark-words-1): the 5 PE progression rows for kindergarten to
+  grade 2 change to "shown, shown with help or not yet seen", nothing else in them. The arts rows stay as they are for now.

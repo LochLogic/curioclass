@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: One clerk stamps at once. Another compares addresses. Where did someone check first?
+teacher_note: Here are two clerks at work. Where did someone check first?
 ---
 # Post office 3
 
