@@ -30,4 +30,4 @@ After reveal I read all of day 22's page and the reading turns on days 26, 29 an
 
 ## Not checked
 
-The full-read checks (reuse in the ledger, sources, held passages), since this is a read of named items. The two exit pictures are described, not drawn, so I solved from the words. The four items that share the reading turns (s01-A25, A31, A37) were not in this run.
+The full-read checks (reuse in the ledger, sources, held passages), since this is a read of named items. The two exit pictures are described, not drawn, so I solved from the words. The three items that share the reading turns (s01-A25, A31, A37) were not in this run.
