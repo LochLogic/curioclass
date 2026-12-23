@@ -45,6 +45,14 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P127-2** People caught in wars and raids lost their freedom. They were forced to walk across the desert and were sold. Accept women who were made to work in homes, or people made to carry loads. (AA J)
 
+**s09-P124-3** He traveled from city to city and taught people. Accept that he wrote letters, or that people he met told others.
+
+**s09-P125-3** Islam began in Arabia, in Mecca and Medina, in the 600s. Accept the seventh century, or a year from about 610 to 632.
+
+**s09-P126-4** They could do skilled work and make their own metal goods. Accept that many workers had to work together, or that they did not get everything from Egypt.
+
+**s09-P127-3** One trader sold it to the next, and each one carried it part of the way. Accept stages, or passed from hand to hand.
+
 ## Sheets
 
 **Axum.** The guide helps with trade at the port. It leaves out workers, families and enslaved people. A coin shows what the king wanted to show. A stele shows power and skill. A church history tells how a community remembers its faith and uses older records.

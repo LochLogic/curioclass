@@ -37,6 +37,10 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P123-3** It does not tell how much land has been restored in every place. Accept any true gap, such as missing data, missing places or what local people think.
 
+**s09-P122-3** Oil brings jobs, so people move there and towns can grow. Accept that money from oil can pay for roads, homes or clean water.
+
+**s09-P123-4** The flood left wet, rich soil for the next crop. Accept water held in basins, or silt that fed the plants.
+
 ## Sheets
 
 **A shelf in the hills.** Flat land gives room for homes. Stone gives work. The road lets people move the stone. People chose to settle there.

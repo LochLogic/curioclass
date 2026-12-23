@@ -7,7 +7,7 @@ credit: ours
 ---
 # Portfolio P: rain and markets
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student hr { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }</style>
 
 Name ______________________________ Date ______________
 
@@ -22,7 +22,7 @@ Invented for practice. Work alone.
 
 **P.1** Show rainfall and market type on the map. Make a key.
 
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="330" viewBox="0 0 540 330" style="max-width:100%;height:auto" role="img"><rect x="1" y="1" width="538" height="328" fill="#f6efdc" stroke="#172635"/><g font-family="Arial" font-size="16" fill="#182f45"><path d="M0 270C120 290 220 262 330 284C420 300 480 280 540 292V330H0Z" fill="#d8e8f0" stroke="#115f88"/><path d="M70 40 130 90 210 110 270 170 300 230 330 284" fill="none" stroke="#115f88" stroke-width="3"/><path d="M430 50 390 110 320 140 270 170" fill="none" stroke="#115f88" stroke-width="3"/><circle cx="70" cy="40" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="96" y="28">E</text><circle cx="430" cy="50" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="456" y="38">F</text><circle cx="262" cy="160" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="288" y="148">G</text><circle cx="318" cy="250" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="344" y="238">H</text><text x="20" y="315">sea</text><text x="170" y="40">dry inland</text><text x="380" y="240">wet coast</text><path d="M515 74V52" stroke="#152534" stroke-width="2"/><path d="M510 54L515 45L520 54Z"/><text x="509" y="41">N</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="330" viewBox="0 0 540 330" style="max-width:100%;height:auto" role="img"><rect x="1" y="1" width="538" height="328" fill="#f6efdc" stroke="#172635"/><g font-family="Arial" font-size="16" fill="#182f45"><path d="M0 270C120 290 220 262 330 284C420 300 480 280 540 292V330H0Z" fill="#d8e8f0" stroke="#115f88"/><path d="M70 40 130 90 210 110 270 170 300 230 330 284" fill="none" stroke="#115f88" stroke-width="3"/><path d="M430 50 390 110 320 140 270 170" fill="none" stroke="#115f88" stroke-width="3"/><circle cx="70" cy="40" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="96" y="28">E</text><circle cx="430" cy="50" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="456" y="38">F</text><circle cx="262" cy="160" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="288" y="148">G</text><circle cx="318" cy="250" r="20" fill="#fff" stroke="#152534" stroke-width="1.6"/><text x="344" y="238">H</text><text x="20" y="315">sea</text><text x="170" y="40">inland</text><text x="380" y="240">coast</text><path d="M515 74V52" stroke="#152534" stroke-width="2"/><path d="M510 54L515 45L520 54Z"/><text x="509" y="41">N</text></g></svg>
 
 **Key**
 

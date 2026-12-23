@@ -9,7 +9,7 @@ credit: ours
 
 Students make portfolio P on day 122, revise it on day 123, and then study how people and drought change dry land.
 
-**Before day 122.** Make the section 9.2 pack: People, land and choices; and Grass, herds and time. Keep the P sheet and the device card apart. Mark the day 121 exit and write a comment on each day 121 map and graph.
+**Before day 122.** Make the section 9.2 pack: People, land and choices; and Grass, herds and time. Keep the P sheet and the device card apart. Mark the day 121 exit, and write a comment on each day 121 map and graph that did not get one in class.
 
 **Day 122, portfolio P.** Students work alone for twenty minutes. Give no hints about symbols, heights or conclusions. With devices, use ten minutes on paper, eight on the device and two to compare. With no device, use fifteen on paper and five to compare. Write comments the same day. Name the part to look at again, not the fix.
 

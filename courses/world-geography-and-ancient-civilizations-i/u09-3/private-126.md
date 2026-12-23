@@ -7,6 +7,8 @@ credit: ours
 ---
 # A question to answer alone
 
+<style>body.student hr { border: 0; border-bottom: 1px solid #000; margin: .32in 0 0; }</style>
+
 Could tax money make it right to force people to move? Tell why.
 
 ______________________________________________________________
