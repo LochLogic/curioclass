@@ -27,8 +27,6 @@ These are distinct from unit 4's historical and economic content letters A to Z.
 ## Assessment and source limits
 
 Q7b-e share one paragraph. Record their separate look-fors from that single response.
-Bay of Quinte ancestry remains browser check. Record its component not yet seen until confirmed.
-The opened Oneida and Onondaga accounts do not verify that community's ancestry detail.
 The Onondaga timeline is a present national account, not an eyewitness statement.
 Adams's March request precedes the July Declaration and cannot prove later outcomes.
 R59-7 uses a made-up library request, replacing the earlier Hall case.
@@ -63,7 +61,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Congress accuses the king of threatening independent judgment. It argues that repeated abuses justify separation and legal restraints on rulers.
   - Wrong: Any royal command is lawful. (error J, Obedience is mistaken for legal restraints)
 - **X45b** asks: Connect that argument to equality, natural rights, and consent.
-  - Answer: People have equal human standing and inherent rights. Government should protect those rights through agreement of the governed. Independence alone does not prove equal protection.
+  - Answer: People have equal human standing and inherent rights. Government should protect those rights through agreement of the governed. A king who controls judges can take away those rights without that agreement. Independence alone does not prove equal protection.
   - Wrong: Natural rights are gifts from the king. (error B, Misses inherent rights)
   - Wrong: The grievance proves everyone immediately gained equal protection. (error A, An argument is not proof of an outcome)
 - **P45** asks: Annotate one teaching grievance with its subject.
@@ -89,7 +87,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: The petitioners ask Massachusetts lawmakers to restore freedom. Accept the requested freedom action without an outcome explanation.
   - Wrong: They request a new army. (error x, Incorrect requested source annotation)
 - **P46-alt** asks: Label Record U’s maker and Record V’s reported action.
-  - Answer: U: town notice, exact individual maker unknown. V: the only entrance was closed for repairs on Wednesday.
+  - Answer: U: town notice, exact individual maker unknown. V: the only gate was closed for repairs on Wednesday.
   - Wrong: U proves everyone entered every day. (error x, Incorrect requested source annotation)
 - **K46-B** asks: Label this idea: rights people have because they are human.
   - Answer: Natural rights.
@@ -134,7 +132,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Valley Forge: southeastern Pennsylvania. Yorktown: eastern Virginia. Accept appropriate approximate placements.
   - Wrong: Valley Forge is in Virginia; Yorktown is in Pennsylvania. (error X, Location reversal; extend geographic repair beyond the original two places)
 - **X48b** asks: Explain each site's event and effect.
-  - Answer: Valley Forge was a winter camp with shortages and illness; training improved army coordination. Yorktown was a siege: American and French armies and French naval support forced Cornwallis to surrender in 1781. That surrender did not end the entire war; peace followed in 1783.
+  - Answer: Valley Forge was a winter camp with shortages and illness; training improved army coordination. Yorktown was a siege: American and French armies and French naval support forced Cornwallis to surrender in 1781. Not required: peace followed in 1783. Mark wrong only a claim that the surrender ended the whole war at once.
   - Wrong: Valley Forge was a battle. (error C, Confuses camp with battle)
   - Wrong: Yorktown ended all fighting immediately. (error L, One force surrendered; peace was broader)
 - **P48** asks: Annotate one Valley Forge supply difficulty.
@@ -143,7 +141,7 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 49
 
-- **X49a** asks: Route card: French equipment reaches American forces. Spanish supplies feed forces fighting Britain along the Gulf. Dutch merchants supply arms. Explain why winning alone is an inadequate account.
+- **X49a** asks: Route card: French equipment reaches American forces. Spanish supplies feed forces fighting Britain along the Gulf. Dutch merchants supply arms. Why is 'the Americans won by themselves' not the whole story?
   - Answer: Foreign supplies and pressure supported continuing resistance. Spanish aid supported a separate theater; it need not mean direct aid to Washington.
   - Wrong: The equipment and supplies could not support resistance. (error x, Ignores contributions. This undated stem cannot diagnose when aid began; record K only if timing is volunteered)
 - **X49b** asks: Britain supplied troops across the Atlantic. Explain one British difficulty.
@@ -155,13 +153,13 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 50
 
-- **X50a** asks: Use Packet E50 to correct this claim: Ancestry decided sides. All colonists supported independence. Native nations all supported Britain. Every Black fighter was enslaved and gained freedom.
-  - Answer: Loyal and neutral colonists existed. Oneida allies helped American forces, disproving universal Native support for Britain. Free and enslaved Black people fought on both sides; service did not guarantee freedom. Ancestry alone did not determine allegiance or outcome. Bay of Quinte remains browser check and is not required.
+- **X50a** asks: Each sentence below is false. For each one, write what was true and the Packet E50 fact that proves it. A. Ancestry decided sides. B. All colonists supported independence. C. Native nations all supported Britain. D. Every Black fighter was enslaved and gained freedom.
+  - Answer: A. Ancestry did not decide. Black people fought on both sides, colonists chose differently, and Haudenosaunee nations chose differently. Any one of these is enough. B. One household supported Britain and another avoided both armies. C. Oneida allies helped American forces. D. Some Black fighters were free, and service did not ensure freedom. Each fact must be joined to the sentence it corrects. The packet copied without that match does not meet a step.
   - Wrong: Every Native nation supported Britain. (error D, Erases distinct sovereign decisions)
   - Wrong: Every Black fighter gained freedom. (error M, Military participation does not prove an outcome)
   - Wrong: All colonists wanted independence. (error S, Erases loyal and neutral colonists)
   - Wrong: All Black fighters were enslaved. (error U, Erases free Black participants)
-- **X50b** asks: Explain why avoiding armies does not establish indifference.
+- **X50b** asks: Use the second household in Packet E50. Explain why avoiding armies does not establish indifference.
   - Answer: The invented household explicitly seeks safety; avoiding armies does not prove indifference. Where no motive is supplied, motive remains unknown.
   - Wrong: Neutral people did not care. (error N, Invents an unsupported motive)
 - **P50** asks: Annotate what remains unknown about the teaching household's motive.
@@ -180,7 +178,7 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 52
 
-- **X52a** asks: Timeline E52 shows adoption, ratification, and an ordinance. Why would states agree to this league?
+- **X52a** asks: In Timeline E52, the states approve the Articles and form a league. Why would states agree to this league?
   - Answer: States sought common defense and cooperation while retaining substantial state authority after resisting distant government.
   - Wrong: They wanted no government. (error F, A confederation is a government)
 - **X52b** asks: Explain one thing that government could accomplish.
@@ -192,7 +190,7 @@ The optional public-rule alternative does not establish the omitted historical c
 ## Day 53
 
 - **X53** asks: Invented Articles case: Congress needs funds for a coastal fort. Several states send no requested contribution. Explain the weakness and its effect on the union.
-  - Answer: Congress depended on state contributions and lacked direct taxation of residents. Unreliable payments could prevent meeting shared defense obligations, undermining confidence in the union.
+  - Answer: Congress depended on state contributions and lacked direct taxation of residents. Either way of naming the weakness is enough. Unreliable payments could prevent meeting shared defense obligations, undermining confidence in the union.
   - Wrong: Congress could tax residents directly. (error T, Wrong national power)
   - Wrong: There was no government. (error F, Limited powers do not mean absent government)
   - Wrong: Every ordinary decision required all states. (error O, Confuses amendment and ordinary decisions)
@@ -223,8 +221,8 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 55
 
-- **X55a** asks: Using Strip E55, explain two causal links.
-  - Answer: Scarce coins and collection demands threatened property. Limited petition relief contributed to court closures. Unrest strengthened existing reform calls. Any two supported links count.
+- **X55a** asks: Using Strip E55, explain two causal links. For each, tell how one event helped cause another.
+  - Answer: Because coins were scarce, people could not pay taxes and debts in cash, so they asked for relief. Because lawmakers gave little relief, some people closed courts to stop debt cases. The unrest worried leaders, so more of them supported reform. Any two, each with a reason. A list of events in order does not meet a step.
   - Wrong: One disliked tax explains everything. (error G, Several interacting pressures are supplied)
 - **X55b** asks: Explain why unrest did not make a Convention inevitable.
   - Answer: Reform efforts already existed; leaders and states still had to choose. State suppression and possible relief show other actions, so chronology alone does not establish inevitability.
@@ -236,9 +234,10 @@ The optional public-rule alternative does not establish the omitted historical c
 ## Day 56
 
 - **X56a** asks: Using Pair E56, connect one promise to the event it can test.
-  - Answer: Protection of life and liberty can be tested against the reported destruction of Onondaga homes and food. The equality promise alone does not establish actual protection.
+  - Answer: Congress said government exists to protect life and liberty. American troops burned Onondaga homes and food in 1779. That event tests the promise, because the new nation's own army did the harm. The words alone do not show that the promise was kept.
   - Wrong: Independence immediately protected everyone equally. (error A, Ignores the reported harm)
-- **X56b** asks: Explain how each maker affects what its source establishes.
+  - Wrong: British troops burned the villages. (error x, Misreads who acted; the source names American troops)
+- **X56b** asks: Who made each source in Pair E56, and why? Because of that, what can it tell us, and what can it not tell us?
   - Answer: Congress states its public justification in 1776. The present Onondaga Nation timeline recounts harm to its people in 1779; it is not an eyewitness record. Neither establishes every person's experience.
   - Wrong: Congress says rights; Onondaga says crops. (error R, Names details without weighing makers or significance)
 - **P56** asks: Select one attributed teaching detail per source for separate evidence labels.
@@ -246,8 +245,8 @@ The optional public-rule alternative does not establish the omitted historical c
 
 ## Day 57
 
-- **X57** asks: Answer the unit question using Pair E57. Attribute one detail per source, explaining each detail's support.
-  - Answer: These selections establish a promise and an earlier demand, not whether later laws kept the promise. Congress proclaims equal inherent rights; Adams earlier requests protections for women. A qualified judgment may use taught context, while distinguishing the letter's request from an outcome.
+- **X57** asks: Answer the unit question using Pair E57. Name one detail from each source, telling how it supports your answer. Then use the dates to tell one thing Adams's letter cannot show.
+  - Answer: Congress proclaims equal inherent rights; Adams earlier requests protections for women. Each detail needs a reason it supports the answer. Adams wrote in March, before July 1776, so her letter cannot show whether later laws protected women. A child may say the promise was not fully kept if the reason also uses something taught.
   - Wrong: Her request proves lawmakers granted equal protection. (error I, Request does not establish success)
   - Wrong: Adams mentions women; Congress mentions rights. (error R, No reasoning links)
   - Wrong: Everyone became legally equal in July 1776. (error A, Promise mistaken for universal accomplished protection)
@@ -264,7 +263,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Wrong: Natural rights are gifts from rulers. (error B, Misses inherent rights)
   - Wrong: Rule of law means obeying any ruler. (error J, Misses limits on rulers)
 - **Q1c** asks: Name one group denied equal rights in practice.
-  - Answer: Enslaved people remained denied freedom; women lacked equal political participation; named Native nations faced exclusion and attacks. Accept one accurate group and relevant denial.
+  - Answer: Accept one accurate group: enslaved people, women, a named Native nation, or free Black people taxed without votes. The right they were denied is not required.
   - Wrong: Everyone gained equal rights in 1776. (error A, Promise is not accomplished protection)
 - **Q2a** asks: Label M's four dots: Trenton, Saratoga, Valley Forge, Yorktown.
   - Answer: A Saratoga, eastern New York; B Trenton, New Jersey; C Valley Forge, Pennsylvania; D Yorktown, Virginia.
@@ -274,17 +273,17 @@ The optional public-rule alternative does not establish the omitted historical c
   - Wrong: Trenton encouraged the formal French alliance instead of Saratoga. (error Y, Reverses consequences)
   - Wrong: French help began only after Saratoga. (error K, Earlier supplies preceded alliance)
 - **Q2c** asks: Describe the Valley Forge winter and its effect.
-  - Answer: The 1777 to 1778 winter camp had shortages and illness, while training helped sustain a more effective army.
+  - Answer: The 1777 to 1778 winter camp had shortages and illness. Training helped the army act together more effectively and keep going. Accept either way of naming the training effect.
   - Wrong: Valley Forge was a battle won by cold weather. (error C, Confuses camp with battle)
 - **Q2d** asks: Describe Yorktown's siege and its result.
-  - Answer: Allied armies and French naval support trapped Cornwallis and forced surrender in 1781. The wider war did not end everywhere immediately; peace followed in 1783.
+  - Answer: Allied armies and French naval support trapped Cornwallis and forced surrender in 1781. Not required: peace followed in 1783. Mark wrong only a claim that the surrender ended the whole war at once.
   - Wrong: Every British force surrendered in 1781. (error L, Local surrender is not universal peace)
 - **Q2e** asks: Explain two reasons Americans won and Britain lost.
   - Answer: Sustained American resistance and training kept an army operating. French troops, fleet and resources helped force surrender. British supply distance and a widening war strained resources. Accept two connected, supported explanations.
   - Wrong: No foreign help mattered before Saratoga. (error K, Misstates earlier aid)
   - Wrong: All campaigns ended instantly at Yorktown. (error L, Confuses surrender with peace)
-- **Q3** asks: Use P to correct: Everyone wanted independence and shared one status and outcome.
-  - Answer: Loyalists supported Britain; neutrals avoided either army. Oneida allies supported Americans; Bay of Quinte ancestors allied with Britain, pending browser check. Free and enslaved Black participants fought on both sides; service did not guarantee freedom. No nation's people shared one universal individual choice.
+- **Q3** asks: Use P's facts to correct each claim. (1) All colonists wanted independence. (2) All Native nations backed Britain. (3) All Black people had one status, side and outcome.
+  - Answer: (1) One household was loyal to Britain and another avoided armies for safety. (2) Oneida allies helped the Americans at Saratoga. (3) Some Black people were free and others enslaved; they served both sides; service did not bring everyone freedom. Each fact must be joined to the claim it corrects. P copied without that match does not meet a step.
   - Wrong: Every Native nation backed Britain. (error D, Erases sovereign differences)
   - Wrong: Every Black participant was enslaved. (error U, Erases free participants)
   - Wrong: Neutral people did not care. (error N, Invents motive)
@@ -294,15 +293,15 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Washington kept an army operating through setbacks, sustaining resistance. Franklin negotiated French assistance, strengthening that resistance. Military leadership and diplomacy contributed differently to a shared cause.
   - Wrong: Their titles alone explain their impact. (error E, No action-effect comparison)
   - Wrong: Franklin commanded the Continental Army. (error V, Confuses diplomacy and military command)
-- **Q5a1** asks: Use R to explain states' acceptance of a league.
-  - Answer: States wanted cooperation and common defense while retaining substantial authority after resisting distant government.
+- **Q5a1** asks: Tell why states accepted a league. Give a shared purpose you learned. Use R to show what they kept.
+  - Answer: States wanted to cooperate, for example to defend one another, while keeping most of their own power.
   - Wrong: No government existed before the Constitution. (error F, The Articles established national government)
 - **Q5a2** asks: Explain one weakness and its effect on the plan.
   - Answer: Congress depended on state contributions rather than taxing residents directly, making shared obligations unreliable. Alternatively unanimous amendments let one state block needed changes; not every ordinary decision required unanimity.
   - Wrong: Congress could levy national taxes on residents. (error T, Misstates power)
   - Wrong: Every ordinary decision required unanimous approval. (error O, Confuses amendment with ordinary votes)
 - **Q5b** asks: Use R to link two unrest pressures with existing reform calls.
-  - Answer: Scarce cash made tax and debt payments difficult; threatened property and insufficient relief contributed to closures. The unrest increased support for reform already being sought, rather than single-handedly creating the Convention.
+  - Answer: Scarce cash made tax and debt payments difficult; threatened property and insufficient relief contributed to closures. The unrest increased support for reform already being sought. Not required: that unrest was not the only cause. Mark wrong a claim that it alone created the Convention.
   - Wrong: Only one disliked tax caused everything. (error G, Omits interacting pressures)
   - Wrong: The Constitution governed during Shays' Rebellion. (error Z, Reverses chronology)
 - **Q6a** asks: For each condition in F, in order, write its name and meaning.
@@ -310,7 +309,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Wrong: One expensive item would prove inflation. (error H, Needs broad sustained trend)
   - Wrong: Everyone without paid work is unemployed. (error Q, Seeking and availability matter)
 - **Q6b** asks: Explain one effect on F's made-up family.
-  - Answer: Fixed savings buy less as prices rise. Alternatively lower crop receipts make an unchanged eighteen-dollar debt harder to repay.
+  - Answer: Fixed savings buy less as prices rise. Or lower crop receipts make an unchanged eighteen-dollar debt harder to repay. Or no job means no pay coming in. One effect is enough.
   - Wrong: Falling prices help everyone. (error P, Ignores stated lower receipts and fixed debt)
 - **Q7a** asks: Explain this exhibit question's use for visitors, using A or B.
   - Answer: Visitors can test promised consent against the petitioners' denied electoral voice, understanding whose rights independence protected.
@@ -319,7 +318,7 @@ The optional public-rule alternative does not establish the omitted historical c
   - Answer: Both invoke rights and consent. Congress justifies separation; Black Dartmouth petitioners seek tax relief while reporting no electoral voice despite military service. Their request exposes exclusion but does not establish lawmakers' response.
   - Wrong: Independence and equal voting rights are identical. (error A, Promise and protection differ)
   - Wrong: The petition proves lawmakers granted its request. (error I, Purpose is not outcome)
-- **Q7c** asks: State a historical claim answering the unit question.
+- **Q7c** asks: State a historical claim answering the exhibit question.
   - Answer: For these petitioners the promise was not fully kept: proclaimed consent coexisted with reported electoral exclusion. Accept another qualified, supported judgment.
   - Wrong: Everyone gained equal rights immediately. (error A, Unsupported universal outcome)
 - **Q7d** asks: Select one attributed detail per source supporting your answer.

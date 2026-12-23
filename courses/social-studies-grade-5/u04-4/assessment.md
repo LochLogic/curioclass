@@ -17,7 +17,7 @@ A, Congress, 1776 Declaration: equal inherent rights; consent; repeated abuses j
 
 B, Dartmouth Black petitioners, 1780: taxed without votes; Black military service; request relief.
 
-P: Oneida American allies at Saratoga; Bay of Quinte ancestors British allies. Free and enslaved Black people served both sides; freedom varied. Made-up households: loyal to Britain; avoiding armies for safety.
+P: Oneida American allies at Saratoga; most Haudenosaunee nations British allies. Free and enslaved Black people served both sides; freedom varied. Made-up households: loyal to Britain; avoiding armies for safety.
 
 L: Washington sustained an army; Franklin negotiated French assistance.
 
@@ -57,7 +57,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q3.** Use P to correct: Everyone wanted independence and shared one status and outcome.
+**Q3.** Use P's facts to correct each claim. (1) All colonists wanted independence. (2) All Native nations backed Britain. (3) All Black people had one status, side and outcome.
 
 ________________________________________________
 
@@ -65,7 +65,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q5a1.** Use R to explain states' acceptance of a league.
+**Q5a1.** Tell why states accepted a league. Give a shared purpose you learned. Use R to show what they kept.
 
 ________________________________________________
 
@@ -89,7 +89,7 @@ ________________________________________________
 
 **Q7b.** Compare A/B's shared principle, gap, makers, and purposes.
 
-**Q7c.** State a historical claim answering the unit question.
+**Q7c.** State a historical claim answering the exhibit question.
 
 **Q7d.** Select one attributed detail per source supporting your answer.
 
@@ -111,4 +111,4 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Curio Class, CC BY 4.0. Sources: public-domain originals; paraphrased facts.
+Curio Class, CC BY 4.0. Original summaries.

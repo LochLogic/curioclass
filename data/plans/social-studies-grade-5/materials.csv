@@ -612,3 +612,4 @@ Half slip 157,157,157,Teacher file,student,Print once from exit row. Give with m
 Half slip 158,158,158,Teacher file,student,Print once from exit row. Give with matching card.
 Confirmation page,159,159,Teacher file,student,Generate from end items once. Use revised records and give Card U only during its block.
 Correction slip,160,160,Teacher file,student,Print exit once and return with assigned response after marking today.
+section 4.2 Exit box cover,47,47 48 49 50,teacher folder,student,"One opaque sheet with removable tape. It covers all of Side 2 until the exit, then moves to cover Side 1 while the child works. Reuse it each day."

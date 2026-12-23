@@ -9,6 +9,7 @@ credit: Curio Class original writing, CC BY 4.0.
 
 Teacher: print only the current day. Keep covered until the exit part.
 Half-sheet ticket; no teacher key on this master.
+On days 44 and 45 the second question is in the covered student-page Exit box. Reveal both together.
 
 ## Day 44: held form
 
@@ -21,8 +22,6 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Teacher: The second judged item, s04-X44b, is on the covered student-page Exit box. Reveal it with this ticket.
-
 ## Day 45: held form
 
 Name: __________________
@@ -33,8 +32,6 @@ Congress, July 1776: The king controlled judges' jobs and pay. Explain the griev
 ________________________________________________________________
 
 ________________________________________________________________
-
-Teacher: The second judged item, s04-X45b, is on the covered student-page Exit box. Reveal it with this ticket.
 
 ## Day 46: held form
 

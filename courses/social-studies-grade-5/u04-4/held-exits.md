@@ -16,9 +16,10 @@ Name: __________________
 
 Pair E56, original renderings, not quotations.
 Congress, July 1776, public Declaration: government exists to protect life and liberty.
-Onondaga Nation, present timeline about 1779: attacks burned Onondaga villages and crops.
-The attacks began at Onondaga Lake.
-Credits: s04-X56D, public-domain original; s04-X56O, modern facts only.
+Onondaga Nation, present timeline, 1779 entry:
+American troops led by General Van Schaick burned Onondaga villages and crops.
+The attack began at Onondaga Lake.
+Sources: Declaration of Independence; Onondaga Nation.
 
 Using Pair E56, connect one promise to the event it can test.
 
@@ -26,7 +27,7 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Explain how each maker affects what its source establishes.
+Who made each source in Pair E56, and why? Because of that, what can it tell us, and what can it not tell us?
 
 ________________________________________________________________
 
@@ -36,13 +37,15 @@ ________________________________________________________________
 
 Name: __________________
 
+Unit question: Did the Revolution keep the Declaration's promise?
+
 Pair E57, original renderings, not quotations.
 Congress, July 1776, Declaration: people have equal standing and inherent rights.
 Abigail Adams to John Adams, March 31, 1776: consider women's protection in future laws.
 She opposes unlimited power for husbands.
-Credits: s04-X57D; s04-X57A. Public-domain originals, selected meaning rendered in our words.
+Sources: Declaration of Independence; Abigail Adams letter. Our words.
 
-Answer the unit question using Pair E57. Attribute one detail per source, explaining each detail's support.
+Answer the unit question using Pair E57. Name one detail from each source, telling how it supports your answer. Then use the dates to tell one thing Adams's letter cannot show.
 
 ________________________________________________________________
 
