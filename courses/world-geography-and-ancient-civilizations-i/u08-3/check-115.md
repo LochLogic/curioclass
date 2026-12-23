@@ -15,7 +15,7 @@ credit: ours
 
 Byblos was a Phoenician port. The text below was written in Egypt on papyrus. Egypt was divided then, and it was not as strong as before. The trip is set around 1090 BCE. Scholars do not agree on whether this is a true report or a story.
 
-In the text, a man named Wenamun comes from Egypt to get wood for the boat of Amun-Re, a god whom many Egyptians worshipped. The prince of Byblos answers him.
+The text is told as if a man named Wenamun were speaking. He has come from Egypt to get wood for the boat of Amun-Re, a god whom many Egyptians worshipped. The prince of Byblos answers him.
 
 > “If thou give me (something) for doing it, I will do it. . . . the Pharaoh . . . sent six ships, laden with the products of Egypt, and they were unloaded into their storehouses. And thou also shalt bring something for me.” He had the journal of his fathers brought in, and he had them read it before me. They found 1,000 deben of every (kind of) silver, which was in his book.
 

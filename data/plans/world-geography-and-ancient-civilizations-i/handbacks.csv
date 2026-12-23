@@ -631,3 +631,7 @@ from_day,to_day,what,where,minutes,error,note
 115,117,sC-E115-9,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
 115,117,sC-E115-10,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
 115,117,sC-E115-11,Return,0,R,All papers go back together in one five-minute part. Each student repairs one letter.
+116,117,sC-X116,opening,0,X,In the folder with a note before class. No lesson time.
+116,117,sC-X116b,opening,0,Z,In the folder with a note before class. No lesson time.
+117,118,sC-X117,opening,0,AI,In the folder with a note before class. No lesson time.
+117,118,sC-X117b,opening,0,T,In the folder with a note before class. No lesson time.

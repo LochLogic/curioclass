@@ -80,19 +80,19 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **sC-X116** For example, with no walnuts, the oil makers make less oil. Then they need fewer jars, so the potters sell fewer. Accept potters who look for other buyers or make other pots, if the steps are linked. Score 1 for an effect on the potters with no step between. (X)
 
-**sC-X116b** The sailor put each number with the wrong direction. The harbor is 12 degrees south and 30 degrees east. Accept “the sailor switched latitude and longitude.” (Z)
+**sC-X116b** The chart puts each number with the wrong direction. The harbor is 12 degrees south and 30 degrees east. Accept “latitude and longitude are switched.” (Z)
 
 ### Side 2, day 116, made-up cases
 
-**W** No. The new market opened in 210 BCE. The road was built later, in 190 BCE, so it cannot be the cause.
+**W** No. The market opened in 210 BCE. The road was built later, in 190 BCE, so it cannot be the cause.
 
-**X** For example, the ferry sinks, so nets cannot cross the river. Then the fishers in Brill have no new nets when old ones tear. So they catch fewer fish. Look for a reason between the steps.
+**X** For example, the ferry sinks, so nets cannot cross the river. Then the fishers in Tovik have no new nets when old ones tear. So they catch fewer fish. Look for a reason between the steps.
 
-**Y** For example, no nets come, so fishers catch less fish. Accept that they look for another net maker, or learn to make nets.
+**Y** For example, no new nets come to Tovik, so the fishers there catch less fish. Accept that they look for another net maker, or learn to make nets.
 
-**O** No. The card tells only about fishers who use nets from Oster. Accept that the ferry could be fixed, or that other people in Brill do other work.
+**O** No. The card tells only about fishers who use nets from Oster. Accept that the ferry could be fixed, or that other people in Tovik do other work.
 
-**Z** Quill is at 10° S, 22° W.
+**Z** Quill is at 10° S, 22° W. Accept either order if each number has the right letter.
 
 **AA** Nemm. It has a star, and the key says that a star marks the capital.
 
@@ -100,7 +100,7 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **AC** No. The road bends, so the trip is longer than the line. Accept a careful “it could only be longer.”
 
-**AD** For example, Quill is at 10° S, 22° W. Accept one true fact from the map, such as that it is about 600 kilometers southeast of Nemm.
+**AD** For example, Quill is southeast of Nemm. Accept any true fact from the map.
 
 ## Day 117
 
@@ -112,28 +112,28 @@ The letter O is in both guides. After day 114 it means the fire in Kanesh. After
 
 **sC-X117** For example, the weavers met the crew every summer, so they could ask how the dye was made. Accept that the crew brought someone who knew how, brought written steps, or brought plants for the dye. Score 1 for “they saw the cloth” with no way to learn. (AI)
 
-**sC-X117b** A full corrected answer, with the words that support it underlined. A short phrase is fine. The words may be a detail from a card or the question, or a reason, such as “a storyteller would use things that readers knew.” Score 1 for a card sentence copied with no answer to the question. A student with nothing to correct may write the strongest answer. (T)
+**sC-X117b** One sentence from a corrected answer, with the words that support it underlined. A short phrase is fine. The words may be a detail from a card or the question, or a reason, such as “a storyteller would use things that readers knew.” Score 1 for a card sentence copied with no answer to the question. A student with nothing to correct may use the strongest answer. (T)
 
 ### Side 2, day 117, made-up cases
 
 **AE** No. Someone else could write a story in which the captain speaks. Accept that a later writer could use “I.”
 
-**AF** The list, because it names the goods and tells how many. Accept the talk for how the captain felt, with a reason.
+**AF** The list, because it names the goods and tells how many. Accept the tale for how the captain felt, with a reason.
 
-**AG** Lorn had no wood after the fire, so it needed boards more than other goods. Accept that people in Lorn would pay more for boards.
+**AG** Ardle had no wood after the fire, so it needed boards more than other goods. Accept that people in Ardle would pay more for boards.
 
 **AH** No. The copy only repeats the first text. A record from a different person or place could check it.
 
-**S** Yes. For example, it could teach what ships carried or what people in Lorn needed. Accept a careful no that says what must be checked in another source.
+**S** Yes. For example, it could teach what ships carried or what people in Ardle needed. Accept a careful no that says what must be checked in another source.
 
 **R** For example, their names, their pay, whether they had a choice or what they thought.
 
-**AI** For example, crews from Dunmar could show people in Lorn how to build with bricks. Accept written steps, tools or a builder who came by ship.
+**AI** For example, crews from Dunmar could show people in Ardle how to build with bricks. Accept written steps, tools or a builder who came by ship.
 
-**AJ** Writing kept the steps after the ship left, so people in Lorn could read them again. Accept that people who never met the builders could use them.
+**AJ** Writing kept the steps after the ship left, so people in Ardle could read them again. Accept that people who never met the builders could use them.
 
-**AK** For example, people in Lorn may have learned the marks from the crews who came to trade. Accept that the crews may have learned them from Lorn.
+**AK** For example, people in Ardle may have learned the marks from the crews who came to trade. Accept that the crews may have learned them from Ardle.
 
 **O** No. One wall shows that one person could write there. It does not show what other people could do.
 
-**T** For example, I think that the ships helped Lorn. They brought boards, and people needed boards after the fire. Look for a claim, a detail and a reason. Accept a claim that the ships did not help enough, with a detail and a reason.
+**T** For example, I think that the ships helped Ardle. They brought boards, and people needed boards after the fire. Look for a claim, a detail and a reason. Accept a claim that the ships did not help enough, with a detail and a reason.
