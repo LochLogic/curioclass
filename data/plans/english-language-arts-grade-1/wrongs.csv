@@ -152,15 +152,15 @@ s02-X45,Ben planting seeds,,,J,guesses the last word from the picture (plants) i
 s02-X45,Ben humming,,,A,points to the first event
 s02-X46v2,Magpies.,,,B,gives the topic as the lesson
 s02-X46v2,The stars sleep all day.,,,E,a claim nothing on the page says
-s02-A6v2,"lake, roofs, morning",,,A,the first two events swapped
-s02-A7v2,The moon fell into the lake.,,,E,a detail the text does not give
-s02-A8v2,Magpies.,,,B,gives the topic as the message
-s02-A8v2,The stars are cold.,,,E,a claim the tale does not make
-s02-A9v2,bridge,,,C,takes an object name for a feeling word
+s02-A6v2,"one star, bright sky, full sky",,,A,the first two events swapped
+s02-A7v2,Mira flew up to the stars.,,,E,a detail the text does not give
+s02-A8v2,Grandma.,,,B,gives the topic as the message
+s02-A8v2,The sun goes down.,,,B,gives an event as the lesson
+s02-A9v2,blanket,,,C,takes an object name for a feeling word
 s02-A9v2,night,,,C,takes an object name for a feeling word
-s02-A9bv2,bridge,,,C,takes an object name for a feeling word
-s02-A10v2,sleepy,,,,"puts the touch sticker on a feeling word; record which, no error letter"
-s02-A11v2,the tale page,,,D,calls the tale factual because it names the sky
+s02-A9bv2,blanket,,,C,takes an object name for a feeling word
+s02-A10v2,happy,,,,"puts the touch sticker on a feeling word; record which, no error letter"
+s02-A11v2,the blanket story card,,,D,calls the tale factual because it names the sky
 s02-A12v2,They both name the sky.,,,D,"sorts by the topic named, not by what each text does"
 s02-A13,hop,,,L,drops the ending s
 s02-A14,jog,,,L,drops the ending s
@@ -176,8 +176,8 @@ s02-X54b,the card with no end mark,,,R,leaves off the sentence ending
 s02-A17,fill,,,L,drops the ending ed
 s02-A18,bzz,,,M,the vowel left out
 s02-A18,buz,,,M,the doubled final left off
-s02-A19v2,Because the sun walks across the sky.,,,E,a claim the page does not make
-s02-A20v2,The moon moved to two places.,,,E,a claim the page does not make
+s02-A19v2,the picture of a sun with legs walking,,,E,a claim the page does not make
+s02-A20v2,the picture of two round moons in two places,,,E,a claim the page does not make
 s02-A21,only a decorated border,,,O,decoration in place of a research contribution
 s02-A22,Jo likes clouds.,,,E,a claim neither source makes
 s02-A23,A description that has nothing to do with card M.,,,E,a statement the sources do not make
@@ -246,7 +246,7 @@ s02-X62e,a border of stars,,,G,a drawing that does not help a listener
 s02-X63v2,"moon, star, sun down",,,A,the events in reverse order
 s02-X64av2,the plain moon above a hill,,,E,a real moon called imagined
 s02-X64b,Child hanging,,,H,a fragment
-s02-X65a,"card B, a bee is yellow, small and soft",,,F,"a list of facts, not events"
+s02-X65a,"card A, a bee is yellow, small and soft",,,F,"a list of facts, not events"
 s02-X65b,Fuzzy,,,H,"one word, not a finished sentence"
 s02-X66a,"in, then sit",,,A,the events in reverse order
 s02-X66b,"Lamp, child, step",,,F,"a list of words, not events"
@@ -347,7 +347,7 @@ s03-A41,/kl/ as the first sound,,,L,the cluster taken as one sound
 s03-A42,/pl/ /u/ /mp/,,,L,two clusters taken as single sounds
 s03-A43,wav,,,x,reads the a short and ignores the final e
 s03-A44,wv,,,M,the vowels left out
-s03-A45,"reads said to rhyme with sad",,,O,a regular short-vowel reading of a mapped irregular word
+s03-A45,reads said to rhyme with sad,,,O,a regular short-vowel reading of a mapped irregular word
 s03-A46,th,,,M,the vowel left out
 s03-A47,drp,,,M,the vowels left out
 s03-A48,the words say the toes are brown,,,C,picture evidence treated as written information
@@ -735,7 +735,7 @@ s02-X42v2,The clouds are gray.,,,B,a thing in the tale given as the lesson
 s02-X42v2,Zhinu was sleepy.,,,E,a claim nothing on the page says
 s02-X44v2,They are both about stars.,,,D,compares by the topic: both parts name a star
 s02-X50,The moth is nice.,,,E,"a feeling, not a question to find out"
-s02-X50,What color is the lamp?,,,G,a question the picture already answers
+s02-X50,Is the lamp on?,,,G,a question the picture already answers
 s02-X51v2,"Night comes, so the sun sets.",,,A,the two events reversed
 s02-X52,gives the fact card as what we saw,,,E,takes a source for what the class observed
 s02-X53,Up in the morning.,,,H,a fragment where a sentence is required

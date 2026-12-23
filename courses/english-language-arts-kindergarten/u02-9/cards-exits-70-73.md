@@ -11,7 +11,7 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Day 70
 
-**Draft card:** "At dawn, Rafa and Mum wait at a barn door in rain." **Item a:** three drawings, Rafa and Mum at a barn door in rain; a barn door and rain with no people; Rafa and Mum at the beach in rain. "Which drawing begins a story from these words?" **Item b**, dictated beside the chosen drawing: "Say who is there and where they are."
+**Draft card:** "At dawn, Rafa and Mom wait at a barn door in rain." **Item a:** three drawings, Rafa and Mom at a barn door in rain; a barn door and rain with no people; Rafa and Mom at the beach in rain. "Which drawing begins a story from these words?" **Item b**, dictated beside the chosen drawing: "Say who is there and where they are."
 
 ## Day 71
 
@@ -27,7 +27,7 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Key (teacher)
 
-- Day 70: a, Rafa and Mum at the barn door; not yet: the door and rain with no people (G); the beach (H). b, the people and the place ("Rafa and Mum wait at the barn door."); not yet: only the door (G); the beach (H).
+- Day 70: a, Rafa and Mom at the barn door; not yet: the door and rain with no people (G); the beach (H). b, the people and the place ("Rafa and Mom wait at the barn door."); not yet: only the door (G); the beach (H).
 - Day 71: a, lunch packed, rain begins, lunch inside; not yet: the lunch inside before the rain (AH). b, maps; pens; not yet: map or pen for two (X).
 - Day 72: a, rain ends and Rafa smiles; not yet: the waiting picture and the door alone, no reaction (AG). b, a question about a missing detail ("Where do they go?"); not yet: "What is for lunch?" (AW).
 - Day 73: b, words naming a place ("I stayed in the hall."); not yet: no words added, or "Snow fell again" (AI). a, the child staying in the hall; not yet: the first snow picture again (AI).

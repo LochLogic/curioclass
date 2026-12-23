@@ -14,7 +14,7 @@ Teacher copy. Keep the key covered. Prepare plain line drawings or loose strips 
 
 Topic exit, 10 minutes. 30 private turns of 14 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X50** This card is invented for practice. Read aloud: "Every night the street lamp comes on. A moth flies near the lamp." Show the page picture. Say: "Ask one question about this page that we could find out from a source."
+**s02-X50** This card is invented for practice. Read aloud: "Every night the street lamp comes on. A moth flies near the lamp." Show the page picture, a moth flying near a lit street lamp at night. Say: "Ask one question about this page that we could find out from a source."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -52,9 +52,9 @@ Foundations exit, 5 minutes. Give out the separate half-sheet ticket. After sent
 
 ## Day 54
 
-Topic exit, 5 minutes. All show on cue. Before copying, draw a low sun, long shadows in a field and a snowman in the three boxes. Read both bread lines with the same voice. Scan each picture choice and each sentence choice separately.
+Topic exit, 5 minutes. All show on cue. Before copying, draw long shadows in a field, a low sun and a snowman in the three boxes. Read both bread lines with the same voice. Scan each picture choice and each sentence choice separately.
 
-**s02-X54av2** Reread page 4 of Sun Across the Sky aloud: "Our shadows grow long again, because the sun is low." Show three pictures: a low sun, long shadows on a field, and a snowman. Say: "Point to the picture of what makes the shadows long."
+**s02-X54av2** Reread page 4 of Sun Across the Sky aloud: "Our shadows grow long again, because the sun is low." Show three pictures: long shadows on a field, a low sun, and a snowman. Say: "Point to the picture of what makes the shadows long."
 
 **s02-X54b** This card is invented for practice. Show two sentence cards and read each aloud: "The bread is warm, so we eat it" with no end mark, and "The bread is warm, so we eat it." Say: "Point to the card with a finished sentence."
 
@@ -76,7 +76,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Use shown, shown with help or not yet seen for each child on each item. Leave unobserved evidence blank. Keep the spelling record separate from Topic.
 
-**s02-X50** A question the page and picture do not answer, such as Where does the moth go in the day? or Why do moths fly near lamps?. Watch for The moth is nice. / What color is the lamp?.
+**s02-X50** A question the page and picture do not answer, such as Where does the moth go in the day? or Why do moths fly near lamps?. Watch for The moth is nice. / Is the lamp on?.
 
 **s02-X50-F** sock. Watch for sck.
 

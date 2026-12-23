@@ -33,7 +33,7 @@ Sheets C35 and C37 go with a page of the day's own text, read aloud again; they 
 
 **Picture:** two pictures side by side. Left, at sunrise: a goat sits on a hill under a gray sky. Right, at noon: the same goat lies on the same hill in bright sun.
 
-**Spoken, to the day's six, item a:** "Tell me what changed between the two pictures." **Item b:** say, "The goat looked at the big one." Then ask, "What could you say to me?"
+**Spoken, to the day's six, item a:** "Tell me what changed between the two pictures. Tell how it was first and how it is now." **Item b:** say, "The goat looked at the big one." Then ask, "What could you say to me?"
 
 ## Key (teacher)
 

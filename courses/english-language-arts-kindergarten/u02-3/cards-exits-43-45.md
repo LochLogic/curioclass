@@ -28,5 +28,5 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 ## Key (teacher)
 
 - Day 43: item a, in the evening; not yet: "the farmer" or "at the barn" (Z). Item b, any question about a person ("Who looks at the sky?" "Who brings the cows in?"); not yet: "Who is in the evening?" (Z).
-- Day 44: item a, easy to see through; not yet: "no clouds" alone (AC). Item b, under the bed; not yet: "on the bed" (AA).
+- Day 44: item a, the glass jar (easy to see through); not yet: "no clouds" alone (AC). Item b, under the bed; not yet: "on the bed" (AA).
 - Day 45: under the stool; not yet: "on the stool" or "beside the stool" (AA).

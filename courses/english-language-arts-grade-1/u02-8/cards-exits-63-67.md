@@ -24,7 +24,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Topic exit, 9 minutes. 30 private turns of 12 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X64av2** Reread two lines of Quiet Sky, page 2: "The moon peeks over the hill, a pale and gentle ring." Show two pictures: a moon with eyes peeking over a hill, and a plain moon above a hill. Say: "Point to the picture that is imagined, not real."
+**s02-X64av2** Reread two lines of Quiet Sky, page 2: "The moon peeks over the hill, a pale and gentle ring." Show two pictures: a plain moon above a hill, and a moon with eyes peeking over a hill. Say: "Point to the picture that is imagined, not real."
 
 **s02-X64b** Show a picture of a child hanging a shirt on a line under the moon. Say: "Say one finished sentence about what the imagined moon sees."
 
@@ -36,7 +36,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Topic exit, 9 minutes. 30 private turns of 12 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X65a** This card is invented for practice. Read aloud two cards. Card A: "First a bee flew to a red flower. Next the bee sipped from the flower. At last the bee flew home." Card B: "A bee is yellow. A bee is small. A bee is soft." Say: "Point to the card that tells what happened, in order."
+**s02-X65a** This card is invented for practice. Read aloud two cards. Card A: "A bee is yellow. A bee is small. A bee is soft." Card B: "First a bee flew to a red flower. Next the bee sipped from the flower. At last the bee flew home." Say: "Point to the card that tells what happened, in order."
 
 **s02-X65b** Say: "Here is a sentence: A bee flew. Say it again with one more detail."
 
@@ -82,7 +82,7 @@ Use shown, shown with help or not yet seen for each child on each item. Leave un
 
 **s02-X64-F** Lift. Watch for Lft.
 
-**s02-X65a** Card A. Watch for card B, a bee is yellow, small and soft.
+**s02-X65a** Card B. Watch for card A, a bee is yellow, small and soft.
 
 **s02-X65b** A finished sentence with a detail, such as "A fuzzy bee flew to the flower.". Watch for Fuzzy.
 

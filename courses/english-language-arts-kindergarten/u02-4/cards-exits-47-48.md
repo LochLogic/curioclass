@@ -23,5 +23,5 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 ## Key (teacher)
 
-- Day 47: "Mai held the door", or another detail from the card, said to the partner; the child answers the partner's second question or says "I do not know yet". Not yet: "A door" or "wind" with no answer to who (F); no reply to the second question (AS).
-- Day 48: "Fog sat on the harbor" or "boats waited". Not yet: "boats" alone (F); a drawing of something other than the detail told (D). Not scored.
+- Day 47: "Mai held the door", said to the partner; another detail from the card may be added but does not replace it; the child answers the partner's second question or says "I do not know yet". Not yet: "A door" or "wind" with no answer to who (F); no reply to the second question (AS).
+- Day 48: "Fog" or "Fog sat on the harbor". Not yet: "boats" or "boats waited" (F). Not scored.

@@ -24,9 +24,9 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 ## Day 62
 
-Topic exit, 20 minutes. 30 private turns of 20 seconds, marks included. Before copying, draw an arrow from the sun to the moon in one box and a lamp inside the moon in the other. Fold the bottom strip behind the card. Keep it hidden until the child has written the corrected name. Use the My arrow box on the day page for the drawing.
+Topic exit, 20 minutes. 30 private turns of 20 seconds, marks included. Before copying, draw a lamp inside the moon in the first box and an arrow from the sun to the moon in the second. Fold the bottom strip behind the card. Keep it hidden until the child has written the corrected name. Use the My arrow box on the day page for the drawing.
 
-**s02-X62a** This card is invented for practice. The notebook draft says "moon bright." Read aloud the source line: "We see sunlight reflected by the moon." A peer asks, "What makes it bright?" Show two pictures: an arrow from the sun to the moon, and a lamp inside the moon. Say: "Point to the picture that answers the peer."
+**s02-X62a** This card is invented for practice. The notebook draft says "moon bright." Read aloud the source line: "We see sunlight reflected by the moon." A peer asks, "What makes it bright?" Show two pictures: a lamp inside the moon, and an arrow from the sun to the moon. Say: "Point to the picture that answers the peer."
 
 **s02-X62b** This card is invented for practice. Same draft, "moon bright." Say: "Say the draft again as a finished sentence that uses the source line."
 

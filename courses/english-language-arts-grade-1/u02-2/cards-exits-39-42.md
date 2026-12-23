@@ -38,7 +38,7 @@ Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets i
 
 **s02-X41av2** Reread page 5 of the tale aloud. Show two pictures: Niulang running up the hill, and the river of stars between the two. Say: "Point to the picture that comes first on this page."
 
-**s02-X41bv2** Read page 5 again. Show two pictures: a hill under the sky, and a room with a table. Say: "Point to where Niulang runs."
+**s02-X41bv2** Read page 5 again. Show two pictures: a room with a table, and a hill under the sky. Say: "Point to where Niulang runs."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
