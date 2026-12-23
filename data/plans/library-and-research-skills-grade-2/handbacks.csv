@@ -47,3 +47,26 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s03-E3c,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 19,20,s03-E3c,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
 19,20,s03-E3d,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+21,22,s04-X21,own,4,E,Return with a private cue as children sit. Point to the garden topic and change the question.
+21,22,s04-X21,own,0,H,Return with the same slip. Start the topic with a question word.
+22,23,s04-X22,own,2,J,"Return the strip with a tick. Match asker, reply and speaker to the real exchange."
+22,23,s04-X22,own,0,G,Return with the same strip. Act out what that one person did.
+23,24,s04-X23,own,2,B,Return the closed draft with one ticked question. Trace the finding to its cover.
+23,24,s04-X23,own,0,A,Return with the same draft. Ask whether the detail answers the class question.
+23,24,s04-X23,own,0,I,Return with the same draft. Match the finding to the place it came from.
+23,24,s04-X23,own,0,K,Return with the same draft. Trace the finding into the sketch.
+24,26,s04-E1,repair,4,A,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E1,repair,0,B,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E1,repair,0,I,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E1,repair,0,K,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E2,repair,0,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E2,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E3a,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E3b,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E4,repair,4,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E4,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E5a,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E5a,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E5b,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E6,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E6,repair,0,J,Return at setup. Repairs run at the same time in groups. Fix one missed move.
