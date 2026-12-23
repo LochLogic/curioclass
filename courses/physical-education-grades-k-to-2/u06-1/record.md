@@ -10,7 +10,7 @@ exitlooks: 60;61;62;63;64;65;67
 ---
 # Moving makes me strong | Private record
 
-Copy per group of five. Mark shown, shown with help or not yet seen. Use the middle mark only after prompting or for a late stop. A late stop is a brief delay on the first signal or a stop on a repeated signal. Note which. Access alone preserves independence. Leave unseen, deferred or unavailable evidence open. Note partial actions literally. Keep faces on children’s own slips. Record only use of the scale.
+Copy per group of five. Mark shown, shown with help or not yet seen. Use the middle mark for partial or prompted evidence, including a late stop. A late stop is a brief delay on the first signal or a stop on a repeated signal. Note which. Access alone preserves independence. Leave unseen, deferred or unavailable evidence open. Note partial actions literally. Keep faces on children’s own slips. Record only use of the scale.
 
 ## Practice and exits
 
