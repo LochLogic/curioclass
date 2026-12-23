@@ -45,4 +45,4 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 - **The page.** Any story with two or three steps, one question, a true equation with a letter, and a check with rounding.
 - **The book story in Teach.** (5 × 148 + 96) ÷ 4 = b. 740 + 96 = 836, and 836 ÷ 4 = 209 books.
-- **The shell story in Together.** Such as 6 × 35 − 48 = 162. Then 162 ÷ 9 = 18 shells in each box.
+- **The shell story in Together.** Such as 6 × 35 − 48 = 162. Then 162 × 3 = 486 dollars, at $3 a shell.
