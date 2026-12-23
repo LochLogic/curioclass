@@ -840,8 +840,8 @@ s05-P121-3,"Neither, because both have 12 animals.",,,J,Counts animals in place 
 s05-P121-4,Box 1: more sun. Box 2: the village uses more water.,,,,Two links that the record does not show. No unit 5 letter.
 s05-P121-5,Pollination: the bee gets nectar.,,,,Names what the bee gets and leaves out people. No unit 5 letter.
 s05-P121-7,Three squares are too few to matter.,,,D,Judges the effect by the size of the change.
-s05-X121,"(a) Not much, because it is one tiny fly.",,,D,Judges the effect by the size of the fly.
-s05-X121,"(a) Nothing, because there are plenty of other insects.",,,J,Counts insects and leaves out what this kind does.
+s05-X121,"(b) Not much, because it is one tiny fly.",,,D,Judges the effect by the size of the fly.
+s05-X121,"(b) Nothing, because there are plenty of other insects.",,,J,Counts insects and leaves out what this kind does.
 s05-P122-1,"Nothing, because worms are small.",,,D,Judges the effect by the size of the animal.
 s05-P122-2,"Yes, because it got warm.",,,I,Judges with no threshold.
 s05-P122-3,"Earnings, large plantation: meets, because it sells the most fruit.",,,K,Rates from yield where there is no matching number.
@@ -855,8 +855,7 @@ s05-P123-1,"It does change it, because the owner knows the pond best.",,,L,An op
 s05-P123-2,"There is no cost, because warmer is better.",,,,Leaves out the cost. No unit 5 letter.
 s05-P123-3,"2 C, because clean streams are science.",,,L,Takes a line about what matters most for a finding.
 s05-P123-4,Science proves that the strips are the best.,,,L,Says that science picks what is best.
-s05-W123,(a) Plan A is best because it has the most fruit.,,,K,Checks yield and stops.
-s05-W123,(d) Four plots can only help four plots.,,,D,Judges the effect by the size of the change.
+s05-W123,"(a) The plantation, because it picks the most fruit.",,,K,Checks yield and stops.
 s05-E1,"(a) It is not competition, because the grasses never fight.",,,F,Thinks that competition needs a fight.
 s05-E1,(b) The crabs only harm the dunes.,,,G,Leaves out what predation does to other living things.
 s05-E1,"(c) Only the moth gains, because it gets the nectar.",,,H,Gives a gain for one partner only.
@@ -876,7 +875,7 @@ s05-P125-1,Spend only a little.,,,I,A limit with no number.
 s05-P125-2,It has no benefit at all.,,,,Leaves out one side of the trade-off. No unit 5 letter.
 s05-P125-3,Map 2 has more mixed farm squares.,,,,Judges by eye without counting. No unit 5 letter.
 s05-P125-4,Map 1: 12 clips and 6 in all.,,,,Counts squares that cannot be reached. No unit 5 letter.
-s05-P125-5,We put the mixed farm squares in the four corners.,,,,Leaves squares that cannot be reached. No unit 5 letter.
+s05-P125-5,We put the mixed farm squares in the other three corners.,,,,Leaves squares that cannot be reached. No unit 5 letter.
 s05-P125-6,We changed it because it looks better.,,,L,A liking in place of a number.
 s05-E3,"(b) Plan A, because it has the most fruit.",,,K,Checks yield and stops.
 s05-E3,"(b) Plan B, because it has the most plants.",,,J,Counts plants in place of kinds.
@@ -948,7 +947,6 @@ s06-P132-6,"Yes, it went down, because the last line is lower than the first.",,
 s06-P132-7,"It went up to 65 inches, so Maryland is getting wetter.",,,A,One wet year read as the long change.
 s06-P132-8,"The visitor is right, because 6 inches is the lowest of all.",,,A,One extreme year used to prove a trend.
 s06-P132-9,"The world did not change, because 1.5 is small.",,,,Reads a small number as no change. No unit 6 letter.
-s06-P132-10,How warm Arizona was in 1912.,,,,The graph does show this. No unit 6 letter.
 s06-X132,"One winter had only 60 days, so that winter proves the change.",,,A,One extreme year used to prove a trend.
 s06-X132,"The ice changes every winter, so nobody can tell.",,,,Sees the swings and misses the long change. No unit 6 letter.
 s06-P133-1,"Yes, because 66 is lower than 70.",,,A,One summer read as the end of a trend.
@@ -959,5 +957,51 @@ s06-P133-5,Two new arrows with no letters.,,,,Names no record. No unit 6 letter.
 s06-P133-6,"It flooded in 2018, so the climate caused it.",,,A,One event used as proof of a trend and its cause.
 s06-P133-6,"Maryland got more rain and the town flooded, so the state average caused the floods.",,,B,"Two things that go together, read as cause."
 s06-P133-7,It is good.,,,,Gives no check. No unit 6 letter.
-s06-X133,The state record proves that the climate caused the floods.,,,B,Names a cause that the records do not show.
 s06-X133,"Paving and floods both went up, so that proves it.",,,B,A match and no mechanism.
+s06-P134-1,"There is no other cause, because both changed together.",,,B,Two matching changes taken as proof.
+s06-P134-2,Make both cups hot.,,,,Takes away the one change that the test is about. No unit 6 letter.
+s06-P134-3,"Neither cup, because water only leaves when it boils.",,,,Boiling taken for the only way that water leaves. No unit 6 letter.
+s06-P134-4,"Mass lost under the lamp from minute 10 to minute 20, in place of from minute 0.",,,,Subtracts from the last reading and not from minute 0. No unit 6 letter.
+s06-P134-5,"Changed: the lamp, the water and the place.",,,,"Lists more than one change, so the test would not be fair. No unit 6 letter."
+s06-P134-6,The lost water goes through the bottom of the cup.,,,,Leaves out evaporation into the air. No unit 6 letter.
+s06-P134-7,"Nothing, because the cup under the lamp still loses water.",,,B,Skips the comparison that tests the cause.
+s06-P134-8,One line that joins dots and X marks.,,,,Mixes the two cups in one line. No unit 6 letter.
+s06-X134,(b) Nothing. It proves that warming dries out regions.,,,B,Two dishes taken as proof about a whole region.
+s06-P135-1,It shows that windy towns are always dry.,,,B,A small test taken as proof about a whole town.
+s06-P135-2,It picks up oxygen in the body.,,,,Mixes up the two gases. No unit 6 letter.
+s06-P135-3,Rain falls straight back at every number.,,,D,"Rain falls where the water left, with no moving air."
+s06-P135-4,"Place 2, because water is moving there.",,,D,Takes the place where rain falls for the place where water leaves.
+s06-P135-5,"More water evaporates, so more rain falls and the soil gets wet.",,,D,Rain returned to the place where the water left.
+s06-P135-6,The flood of 2018 proves that the climate changed.,,,A,One event taken as proof of a trend.
+s06-P135-7,"The student is right, because what goes up comes down in the same place.",,,D,More evaporation read as more rain everywhere.
+s06-X135,"(a) The plain gets more rain too, because more water evaporates.",,,D,More evaporation read as more rain everywhere.
+s06-P136-1,"It rains back on the lake, so the lake stays the same.",,,D,Rain returned to the place where the water left.
+s06-P136-2,They are used up.,,,,Matter taken to disappear. No unit 6 letter.
+s06-P136-3,"Yes, 98 is bigger, so sea level changed more.",,,,Compares numbers with different units. No unit 6 letter.
+s06-P136-4,Sea level: up 40.,,,,Subtracts the last two numbers and not the first and last. No unit 6 letter.
+s06-P136-5,Less sea ice → more rain on the sea ice.,,,D,Rain returned to the same place.
+s06-P136-6,"The sea: up, because the sea ice melted into it.",,,,Floating ice taken for ice on land. No unit 6 letter.
+s06-P136-7,The water going in and out is the same.,,,,Does not link a shrinking store to its flows. No unit 6 letter.
+s06-P136-8,"It is a lake, but it is a very deep one.",,,H,Keeps the picture of an underground lake.
+s06-X136,A brighter Sun melted the snow.,,,C,"Names a cause that the record does not show, and leaves out the rivers."
+s06-X136,More evaporation brings more snow to the mountain.,,,D,More evaporation read as more snow everywhere.
+s06-P137-1,"The groundwater record, because it drops every year.",,,A,A short run of years taken as a trend.
+s06-P137-2,One photo of the pond with no frogs in it.,,,A,One look taken as a record.
+s06-P137-3,"No one could doubt it, because we all agreed.",,,B,Agreement taken as evidence.
+s06-P137-4,W for every fact.,,,B,No other cause is looked for.
+s06-P137-5,"Ellicott City flooded in 2018 and Earth is warmer, so warming did it.",,,B,"Two things that go together, with no steps between them."
+s06-P137-5,The flood of 2018 proves it.,,,A,One event taken as proof.
+s06-P137-6,"warmer air → drier soil, with nothing on the arrow",,,B,A link with no steps to explain it.
+s06-P137-7,+ because it is neat.,,,,The reason is not about the evidence. No unit 6 letter.
+s06-P137-8,I would not change anything.,,,,Leaves the critique unanswered. No unit 6 letter.
+s06-X137,"Evidence 1, because a very dry summer lowers the water.",,,A,One dry summer taken as proof of a 20-year change.
+s06-P138-1,"No record, because the reservoir is full.",,,A,One wet week taken as a trend.
+s06-P138-2,The idea that it came from the air.,,,,Reads the soil record as a record of the air. No unit 6 letter.
+s06-P138-3,The sea must have risen 20 centimeters.,,,,Leaves out a change in the land. No unit 6 letter.
+s06-P138-6,A photo of the wall.,,,A,One look taken as a record.
+s06-P138-7,"Any record, because the model is finished.",,,B,Treats the untested arrows as proved.
+s06-P138-8,"The neighbor is right, because the sea is rising everywhere.",,,B,One real cause taken as the only cause.
+s06-X138,"Pumping cannot matter, because groundwater never runs out.",,,H,Groundwater taken as a supply without limit.
+s06-X133,The state record shows that more rain caused the floods.,,,B,Gives a cause that the state record does not support.
+s06-P138-5,Yes for all three causes.,,,B,A possible cause taken as a measured one.
+s06-P138-4,Three solid arrows.,,,B,A possible cause taken as a measured one.

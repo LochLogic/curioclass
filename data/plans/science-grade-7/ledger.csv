@@ -292,20 +292,20 @@ science-grade-7,u05-5,,case,"X120-X125 exits: coffee accounts, cacao midge, pond
 science-grade-7,u05-5,,routine,consequence or value sort: mark each evaluation line as a scientific consequence or a value choice,day 123,planned,
 science-grade-7,u05-6,126,case,X126 rain garden poster with dragonflies and X128 park playground and lizards,"days 126 and 128, invented for practice; exit only",written,
 science-grade-7,u05-6,126,routine,private spoken argument at a side table during written minutes,"45 seconds each: 24 students on day 126, six on day 127",written,
-science-grade-7,u06-1,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event","taught days 131, 132",planned,yes
-science-grade-7,u06-1,,term,year-to-year variation,taught day 132,planned,yes
-science-grade-7,u06-1,,term,"water cycle, precipitation, runoff, groundwater","review of science-grade-6 u02-2 and s03 water-cycle rows, day 130; planned only",planned,no
-science-grade-7,u06-1,,routine,"question board: water, warming, resources, responses; event claims rewritten as trend questions","day 131, returns days 134, 139, 143, 149, 158; review of science-grade-7 u04-1 question board routine; planned only",planned,
-science-grade-7,u06-1,,model,class water-system model poster: water and energy parts with labelled causal arrows,"drawn day 130, revised days 133, 136, 140, 145, 146",planned,
-science-grade-7,u06-1,,case,two community accounts summarized by the teacher: Navajo Nation drought and repeated Ellicott City flooding,"day 129; teacher summary from unit plan field 10 pages, no quotations; fallback two invented towns",planned,
-science-grade-7,u06-1,,case,"Arizona and Maryland state temperature and precipitation records, 1901 to 2020","day 132; unit plan field 10 source row, numbers source to check",planned,
-science-grade-7,u06-1,,case,"exit cases, invented for practice: Pine Hollow spring, Lake Tamsin, four T or E statements, Lake Corran ice days, Mill Run stream gauge",E129 to E133,planned,
-science-grade-7,u06-2,,investigation,"lamp and matched cup evaporation demonstration, readings at 0, 10, 20, 30 minutes read aloud, trios graph","day 134; balance step checked day before, printed record as fallback; review of science-grade-7 unit 1 room balance and science-grade-7 u02-2 probe thermometer, planned only",planned,
-science-grade-7,u06-2,,term,evaporation,"review of science-grade-6 u02-2 day 27, days 134, 135; planned only",planned,no
-science-grade-7,u06-2,,term,recharge: water refilling the ground from rain and snowmelt,"taught day 136, used day 138",planned,yes
-science-grade-7,u06-2,,model,moisture transport: vapor carried by moving air falls where air rises and cools,"day 135; review of science-grade-6 u03-4 circulation tray, planned only",planned,
-science-grade-7,u06-2,,case,"snow, Arctic ice, sea-level records and invented groundwater record (90, 80, 70 cubic meters)","day 136; unit plan field 10 source rows, numbers source to check",planned,
-science-grade-7,u06-2,,case,"exit cases, invented for practice: sun and shade dishes, sea-plain-mountain map, Ardel Mountain snowpack, Holt Reservoir, Sorrel Valley wells; practice case river delta profile","E134 to E138, day 138",planned,
+science-grade-7,u06-1,131,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event","taught days 131, 132",written,yes
+science-grade-7,u06-1,131,term,year-to-year variation,taught day 132; called a swing on the page,written,yes
+science-grade-7,u06-1,130,term,"water cycle, precipitation, runoff, groundwater","review of science-grade-6 u02-2 and s03 water-cycle rows, day 130; planned only; review of science-grade-6 u03-3",written,no
+science-grade-7,u06-1,131,routine,"question board: water, warming, resources, responses; event claims rewritten as trend questions","day 131, returns days 134, 139, 143, 149, 158; review of science-grade-7 u04-1 question board routine; planned only; headings Water, Warming, Land and people, What people do; review of science-grade-7 u04-1",written,
+science-grade-7,u06-1,130,model,class water-system model poster: water and energy parts with labelled causal arrows,"drawn day 130, revised days 133, 136, 140, 145, 146; revised day 133",written,
+science-grade-7,u06-1,129,case,two community accounts on the student page: Navajo Nation drought and Ellicott City flooding,"day 129; teacher summary from unit plan field 10 pages, no quotations; fallback two invented towns; real records; sources 129A to 129F",written,
+science-grade-7,u06-1,132,case,"Arizona and Maryland state temperature and precipitation records, 1901 to 2020","day 132; unit plan field 10 source row, numbers source to check; real records; sources 132A and 132B",written,
+science-grade-7,u06-1,133,case,"X129-X133 exits: Pine Hollow spring, Lake Tamsin, four T or E sentences, Lake Corran ice days, Mill Run paving",E129 to E133; invented for practice; exit only,written,
+science-grade-7,u06-2,134,investigation,"lamp and matched cup evaporation demonstration, readings at 0, 10, 20, 30 minutes read aloud, each student graphs","day 134; balance step checked day before, printed record as fallback; review of science-grade-7 unit 1 room balance and science-grade-7 u02-2 probe thermometer, planned only; day 134; teacher only at the tray; spare record in the opener",written,
+science-grade-7,u06-2,134,term,evaporation,"review of science-grade-6 u02-2 day 27, days 134, 135; planned only; review of science-grade-6 u02-2 day 27, days 134, 135",written,no
+science-grade-7,u06-2,136,term,recharge: water refilling the ground from rain and snowmelt,"taught day 136, used day 138",written,yes
+science-grade-7,u06-2,135,model,moisture transport: vapor carried by moving air falls where air rises and cools,"day 135; review of science-grade-6 u03-4 circulation tray, planned only; day 135, a loop of air from the side; review of science-grade-6 u03-4",written,
+science-grade-7,u06-2,136,case,"June snow, September Arctic sea ice and sea level records, and an invented groundwater record (90, 80, 70 cubic meters)","day 136; unit plan field 10 source rows, numbers source to check; day 136; sources 136A to 136C",written,
+science-grade-7,u06-2,138,case,"X134-X138 exits: sun and shade dishes, sea, plain and mountain map, Ardel Mountain snow, Holt Reservoir, Sorrel Valley wells","E134 to E138, day 138; invented for practice; exit only",written,
 science-grade-7,u06-3,,skill,"percent change applied to gas, population and use records","day 139; review of grade 7 math percent increase, days 47 to 68, planned only",planned,
 science-grade-7,u06-3,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,"taught day 140; review of science-grade-7 s06 planned row, planned only",planned,yes
 science-grade-7,u06-3,,term,correlation and mechanism,taught day 141,planned,yes
@@ -327,20 +327,15 @@ science-grade-7,u05-1,,case,"coast partial system model: mangrove trees, young f
 science-grade-7,u05-1,,case,highway through hills and deer claim,"exit E3 day 99, invented for practice",planned,
 science-grade-7,u05-1,,case,parent fish fanning eggs in still water,"exit E4 day 100, invented for practice",planned,
 science-grade-7,u05-1,,case,"cut hillside, soil in a stream, stream insects","exit E5 day 101, invented for practice",planned,
-science-grade-7,u05-2,,term,yield: the amount of crop made on one area of land,day 102,planned,yes
-science-grade-7,u05-2,,case,"oil-crop yield table, land needed for the same oil","day 102, invented for practice; real yields source to check",planned,
-science-grade-7,u05-2,,case,oil palm growing-condition card and invented world grid,day 103; conditions source to check,planned,
-science-grade-7,u05-2,,text,"three short accounts: smallholder farmer, forest community member, plantation worker","day 104, read aloud; checked excerpts or composites labelled invented for practice",planned,
-science-grade-7,u05-2,,investigation,paper plan for a two-patch habitat comparison from land-cover records,"day 105, indoor records only",planned,
-science-grade-7,u05-2,,case,"anchor change sizes: small forest change, large orangutan count change, with a rival cause","day 106, invented for practice",planned,
-science-grade-7,u05-2,,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-7 u02-1, planned only; day 107",planned,no
-science-grade-7,u05-2,,term,constraint: a limit the design must stay within,"review of science-grade-7 u02-2, planned only; day 107",planned,no
-science-grade-7,u05-2,,case,"sweetener crop switch, 3 fields against 15 fields","exit E6 day 102, invented for practice",planned,
-science-grade-7,u05-2,,case,crop Q conditions and three places,"exit E7 day 103, invented for practice",planned,
-science-grade-7,u05-2,,case,"lake fisher account, reeds and young fish","exit E8 day 104, invented for practice",planned,
-science-grade-7,u05-2,,case,lawn and garden insect plan with an unfair difference and a hedge risk,"exit E9 day 105, invented for practice",planned,
-science-grade-7,u05-2,,case,"lake water drop, grebe nests and a boat dock","exit E10 day 106, invented for practice",planned,
-science-grade-7,u05-2,,case,"sports field on a butterfly meadow, fixed budget","exit E11 day 107, invented for practice",planned,
+science-grade-7,u05-2,,case,"anchor change sizes: large forest change, large orangutan count change, with a rival cause","day 106, invented for practice",written,
+science-grade-7,u05-2,,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 day 26 criteria; day 107,written,no
+science-grade-7,u05-2,,term,constraint: a limit that the design must stay within,review of science-grade-7 day 33 constraint; day 107,written,no
+science-grade-7,u05-2,,case,"sweetener crop switch, 3 fields against 15 fields","exit s05-X102 day 102, invented for practice",written,
+science-grade-7,u05-2,,case,crop Q conditions and three places,"exit s05-X103 day 103, invented for practice",written,
+science-grade-7,u05-2,,case,"lake fisher account, reeds and young fish","exit s05-X104 day 104, invented for practice",written,
+science-grade-7,u05-2,,case,lawn and garden insect count with unfair differences and a hedge risk,"exit s05-X105 day 105, invented for practice",written,
+science-grade-7,u05-2,,case,"lake water drop, grebe nests and a boat dock","exit s05-X106 day 106, invented for practice",written,
+science-grade-7,u05-2,,case,"sports field on a butterfly meadow, fixed budget","exit s05-X107 day 107, invented for practice",written,
 science-grade-7,u05-3,,term,"individual growth: the change in size or mass of one organism, not the count",day 110,planned,yes
 science-grade-7,u05-3,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-kindergarten u01-1 day 2; day 109,planned,
 science-grade-7,u05-3,,case,orangutan counts per patch area table,"day 108, invented for practice",planned,
@@ -468,7 +463,7 @@ science-grade-7,u05-4,116,case,"grassland and mangrove interaction predictions, 
 science-grade-7,u05-4,117,term,disperse: carry seeds away from the parent plant,"day 117, compare how far different fruit eaters move seeds",written,yes
 science-grade-7,u05-4,117,case,"rainforest ape and tree records comparing travel distance, seed size and sprouting","day 117, invented for practice; invented for practice",written,
 science-grade-7,u05-4,118,model,population counter model with access to food marked on a land drawing,"review of science-grade-7 u05-3 day 109, counters and clips; used again in section 5.4; counters and clips of day 109; the land map is on day 119",written,
-science-grade-7,u05-4,118,investigation,"matched trials for a dry year and new fruit eaters, and a forest path test","days 118 and 119, invented for practice, pool repeated whole-card counts; days 118 and 119, invented for practice",written,
+science-grade-7,u05-4,118,investigation,"matched trials for a dry year and new fruit eaters, and a forest path test","days 118 and 119, invented for practice, counters and clips with the day 109 rule",written,
 science-grade-7,u05-5,,text,"farmer and researcher accounts for mixed farms, plantations and forest strips","day 120, five accounts invented for practice and read aloud; the numbers return on days 122 and 123",planned,
 science-grade-7,u05-5,,term,"biodiversity: the variety of living things, compared here by counting different species","day 121, distinguish from the number of individuals",planned,yes
 science-grade-7,u05-5,,term,pollination as pollen transfer,"review of science-grade-4 u06-3 day 108, applied to services on day 121",planned,no
@@ -809,3 +804,6 @@ science-grade-7,u05-4,114,case,woodlice under one log; bats in two valleys after
 science-grade-7,u05-6,128,case,turtles after a pond cleanup; garden moths and a streetlight; birds in two fields,"repair cases, invented for practice",written,
 science-grade-7,u05-5,121,case,"thorn trees, ants, beetles and a lizard: three interaction patterns in one story",invented for practice; the tree loses its ants,written,
 science-grade-7,u05-5,120,case,"salmon stream record with a closed gate, drafted","invented for practice; draft W120, returned and finished day 126",written,
+science-grade-7,u06-1,133,term,statewide record and local record,,written,yes
+science-grade-7,u06-2,137,case,"Navajo Nation and Ellicott City, six facts sorted into warming or another cause","day 137; real; sources 135A, 135D, 135E, 137A to 137C",written,
+science-grade-7,u06-2,138,case,river delta with a water mark 20 cm higher and a sea 6 cm higher; well and dam,day 138; invented for practice,written,
