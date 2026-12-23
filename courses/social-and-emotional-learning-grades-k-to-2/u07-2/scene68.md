@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 7.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Here are the places before painting. Lee finishes setting up.
+teacher_note: Here are the places before painting. Here is Lee.
 ---
 # Picture 68
 

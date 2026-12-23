@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: A clerk moves a lamp to light both desks. Good for me and you. Not. Where does the lamp choice go? Cover it. What helped you decide?
+teacher_note: A clerk moves a lamp. Look at each desk. Good for me and you. Not. Where does the lamp choice go? Cover it. What helped you decide?
 ---
 # Post office 7
 

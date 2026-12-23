@@ -2,28 +2,40 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:25
 RIPPLE: none
 
-Read day 25 in full. The pattern is now shown and not named, and "put it back" gets a follow-up question. Both match the plan and the rows.
+Second read of this node, after the fixes named in the first report. The FIRM is closed. Line 41 now hears a new pair each round, so the page reaches the six children that line 14 and the record sheet ask for. "Seek lost painting, even stripes" still tells the teacher what to look for.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| u03-1/d025.md:53 | SOFT | Only the heard pair gets the follow-up; listeners cannot coach. Unheard turns stay blank by rule. | None needed. |
+| - | - | No findings | - |
 
-**Counts:** FIRM 0, SOFT 1.
+## Counts
 
-**For the layer above:** none.
+0 FIRM, 0 SOFT.
 
-**For the lower layers:** none.
+## For the layer above
 
-**Checked**
+Nothing.
 
-- Parts 3 + 2 + 5 + 5 + 5 = 20. Exit 90 + 90 + 90 + 30 s = 5 min.
-- Teacher prose 300 words, at the cap. At home 157.
+## For the lower layers
 
-| Exit | Taught or practiced before | Places looked for a giveaway | Result |
-|---|---|---|---|
-| X25a | d024.md:37, d025.md:41 to 45 | paz.md bubbles | Clear; unchanged |
-| X25b | d025.md:41 to 45 | reading, follow-up, student page | Loss not stated |
-| X25c | d025.md:37 to 41 | paz.md first picture, print reading | Skill not named |
+Nothing.
+
+## Checked
+
+- Read the whole file on disk, the layers above it and its rows in days.csv and items.csv. The packet shows no change in the layer above.
+- Day: 3 + 2 + 5 + 5 + 5 = 20 min.
+- Partners: 60 + 2 x 90 + 60 = 300 s of 300.
+- Exit: 90 + 2 x 45 + 2 x 45 + 30 = 300 s of 300. The follow-up question fits inside a child's 45 s.
+- Heard: 2 rounds x 2 + the exit pair (2) = 6. Section 3.1 line 111 says the same.
+
+| Exit | Taught or practised (file:line) | Not copyable: where I looked |
+|---|---|---|
+| E25b cost | courses/social-and-emotional-learning-grades-k-to-2/u03-1/d025.md:41 | Paz card and bubbles. The missed run is not said as a cost |
+| E25c strength | courses/social-and-emotional-learning-grades-k-to-2/u03-1/d025.md:37 and :41 | Paz card. The skill is shown and not named |
+
+## Late leans
+
+None. `school_year.py pack` prints nothing for this course, and `school_year.py check` lists no late lean that touches this node.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:25": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/d025.md": "ff554fc2799203c6"}} -->
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:25": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/d025.md": "0c521ba420a74b5c"}} -->

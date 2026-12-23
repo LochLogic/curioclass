@@ -13,5 +13,7 @@ teacher_note: Cut off the adult strip before handing out the sheet. Fold the gri
 <div style="border-top:1pt dashed #365868;margin-top:.15in;padding-top:.1in;font-size:12pt;line-height:1.3;break-inside:avoid">
 <strong>Adult copy. Cut off before folding. Read aloud.</strong><br>
 <strong>4.</strong> Paz says, ‘Put the art signs by the paint shelf so people can find it.’ What could Bo say back?<br>
-<strong>5.</strong> The paper path to the toy shed is in two pieces. Show the team's job plan.
+<strong>5.</strong> The paper path to the toy shed is in two pieces. Show the team's job plan.<br>
+<strong>6.</strong> What could Cam tell Uma went well?<br>
+<strong>7.</strong> The puppet team has a box of blocks. Each builder needs an equal share. Speaking as the new teammate, tell what you can bring to help.
 </div>

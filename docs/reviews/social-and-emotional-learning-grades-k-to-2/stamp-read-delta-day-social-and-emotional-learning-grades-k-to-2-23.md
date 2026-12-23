@@ -2,28 +2,39 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:23
 RIPPLE: none
 
-Read day 23 in full with the section and unit plans and its rows. The Nia reading no longer says she keeps the beat: the teacher taps it and the children name it.
+Nia's beat is tapped and not named. One pair is heard for both questions, and each partner has one marked first turn.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| - | - | No findings | - |
 
-**Counts:** FIRM 0, SOFT 0.
+## Counts
 
-**For the layer above:** none.
+0 FIRM, 0 SOFT.
 
-**For the lower layers:** none.
+## For the layer above
 
-**Checked**
+docs/courses/social-and-emotional-learning-grades-k-to-2/u03-1.md line 87 says one pair in Partners, which makes 4 and not 6. This page is right. The section 3.1 report carries the fix.
 
-- Parts 3 + 3 + 1 + 5 + 3 + 5 = 20. Exit 90 + 90 + 90 + 30 s = 5 min.
-- The yellow hat stays in the reading, so error A can still show. Teacher prose 293 words, at home 145.
+## For the lower layers
 
-| Exit | Taught or practiced before | Places looked for a giveaway | Result |
-|---|---|---|---|
-| X23a | d023.md:34, 46, 50 | nia.md lower row, reading | Clear; unchanged |
-| X23b | d023.md:34, 46, 50 | nia.md top row, print reading, student page | Skill not named |
-| X23c | d023.md:34, 46, 50 | cart reading | Loss not stated; unchanged |
+Nothing.
+
+## Checked
+
+- Read the whole file on disk, the layers above it and its rows in days.csv and items.csv. The packet shows no change in the layer above.
+- Exit: 90 + 2 x 45 + 2 x 45 + 30 = 300 s of 300.
+- Heard: one pair in each of two practice rounds (4) + the exit pair (2) = 6.
+- Order: the first speaker is marked on question one and the other partner starts question two, so no marked answer follows one to the same question.
+
+| Exit | Taught or practised (file:line) | Not copyable: where I looked |
+|---|---|---|
+| E23b strength | courses/social-and-emotional-learning-grades-k-to-2/u03-1/d023.md:34 | Nia card and lines. Nobody says "beat" |
+| E23c cost | courses/social-and-emotional-learning-grades-k-to-2/u03-1/d023.md:34 and :46 | Nia card and lines. The lap is in the scene as her plan, not as a loss |
+
+## Late leans
+
+None. `school_year.py pack` prints nothing for this course, and `school_year.py check` lists no late lean that touches this node.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:23": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/d023.md": "26adce48540fc6cf"}} -->
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:23": {"courses/social-and-emotional-learning-grades-k-to-2/u03-1/d023.md": "f3c4ee150eb01153"}} -->

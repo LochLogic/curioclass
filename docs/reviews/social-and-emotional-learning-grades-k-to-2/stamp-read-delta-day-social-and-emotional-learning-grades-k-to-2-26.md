@@ -2,28 +2,38 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:26
 RIPPLE: none
 
-Read day 26 in full. The helpers are no longer announced as nearby; the teacher points and reads teacher, friend and Jo alone. Jo.md says where to point for alone.
+The three helper choices are read in the same even way, and the taps are silent, in the air, one table at a time while others look at their laps.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| - | - | No findings | - |
 
-**Counts:** FIRM 0, SOFT 0.
+## Counts
 
-**For the layer above:** none.
+0 FIRM, 0 SOFT.
 
-**For the lower layers:** none.
+## For the layer above
 
-**Checked**
+Nothing.
 
-- Parts 4 + 2 + 1 + 5 + 5 + 3 = 20. Exit 45 + 45 + 15 + 60 + 15 s = 3 min.
-- Teacher prose 298 words, at home 130. The home swap sketches boat and people apart, so the same choice works there.
+## For the lower layers
 
-| Exit | Taught or practiced before | Places looked for a giveaway | Result |
-|---|---|---|---|
-| X26a | d026.md:34 to 40 | jo.md, reading | Clear |
-| X26b | d026.md:34, 42, 46 | jo.md portraits, Work time cards (hidden), student page | "Jo alone" offered evenly |
-| X26c | d026.md:50 | jo.md drum | Clear; unchanged |
+Nothing.
+
+## Checked
+
+- Read the whole file on disk, the layers above it and its rows in days.csv and items.csv. The packet shows no change in the layer above.
+- Exit: 45 + 45 + 15 + 6 x 10 + 15 = 180 s of 180.
+- On your own: 2 + 3 x 1 = 5 min.
+
+| Exit | Taught or practised (file:line) | Not copyable: where I looked |
+|---|---|---|
+| E26a, E26b | courses/social-and-emotional-learning-grades-k-to-2/u03-2/d026.md:48 and :54 | Jo card. Teacher, friend and Jo alone get equal words |
+| E26c slow taps | courses/social-and-emotional-learning-grades-k-to-2/u03-2/d026.md:50 | Drum card. No sound to copy, laps while waiting |
+
+## Late leans
+
+None. `school_year.py pack` prints nothing for this course, and `school_year.py check` lists no late lean that touches this node.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:26": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d026.md": "8273d73b32ae8c80"}} -->
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:26": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d026.md": "8e623cf13cc03c00"}} -->

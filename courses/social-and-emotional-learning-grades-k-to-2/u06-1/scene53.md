@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: This driver is about to pull a loaded wagon down a slope. Use the mixed signs on a blank paper strip. Which class words would help this driver here?
+teacher_note: This driver is about to pull a loaded wagon down a slope. Use the mixed signs on a blank paper strip. Which three class words help this driver? Put them in order.
 ---
 # Picture 53
 
