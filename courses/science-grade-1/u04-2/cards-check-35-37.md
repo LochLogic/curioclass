@@ -61,7 +61,7 @@ Hold back these pictures. Draw the choices on separate cards per child. On signa
 - Park. Draw fountain, path and swings along a curve. Include yesterday's complete ten, noon and two path at the same stick and today's first two dots. Children point to the two earlier dots in order.
 - Draw the three lids in prompt order. Children act out the leaf falling and the bird reaching.
 - Draw the mother and foal and the three details. Children point to one shared and one different feature.
-- Draw the two streamer scenes and the two arrows. Children show with their hands whether anything touched the streamer. This is an invented case, separate from the actual confetti tests.
+- Draw the two streamer scenes, each with a clear gap all around the streamer, and the two arrows. Children show with their hands whether anything touched the streamer. This is an invented case, separate from the actual confetti tests.
 
 **c1-X37a.** Invented for practice. A shadow stick stands in a park. At 10 o'clock the dot is by the fountain, and at noon it is by the path. Touch where the 2 o'clock dot will be: by the fountain, by the path, or by the swings. Then point to the first two dots in order.
 
