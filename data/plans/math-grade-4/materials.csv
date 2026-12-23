@@ -160,7 +160,7 @@ Place value chart,49,49 50 51 52,classroom wall,room,"One sheet of paper with on
 Meter stick,51,51 63,teacher desk,room,"One, to lay beside the board line. No kit: draw the line with 1 meter marked.",no
 Scrap paper,45,45 46 47 48 49 50 51 52 53 55 57,paper tray,student,Warm-up sums and work for students who finish early.,no
 Plain paper,54,54,teacher stack,student,30 sheets for drawings on the assessment.,no
-Straight edge,54,54 56,one tub,student,30. A card with a straight side works.,no
+Straight edge,54,54 56 111,one tub,student,30. A card with a straight side works.,no
 Second-color pencils,55,55,one tub,student,A second color for improving a reason.,no
 "Unit 4 assessment packet, part B",54,54 55 57,private folder,student,"30 copies, two sides. Goes with part A. courses/math-grade-4/u04-3/assessment-packet-b.md",yes 55
 "Unit 4 assessment packet, large print, part C",54,54 55,private folder,student,Goes with the large-print packet. One side. courses/math-grade-4/u04-3/assessment-packet-large-c.md,yes 55
@@ -383,8 +383,8 @@ Lined paper,127,127,student desk,student,,no
 A sheet of paper and a string,123,123,teacher folder,room,,no
 A covered paper with the leaf table,125,125,teacher folder,room,,no
 Colored pencil,127,127,student desk,student,,no
-Math folder,113,113 114 115 116 117 118,desks,student,Unit 8. Practice pages and returned slips go in.,no
-Wall list,113,113 114 115 116 117 118,classroom wall,room,Unit 8. Turned to the wall for each exit.,no
+Math folder,113,113 114 115 116 117 118 119 120 121,desks,student,Unit 8. Practice pages and returned slips go in.,no
+Wall list,113,113 114 115 116 117 118 119 120 121,classroom wall,room,Unit 8. Turned to the wall for each exit.,no
 "Course Check 2, part A",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two.md",yes 112
 "Course Check 2, part B",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two-b.md",yes 112
 "Course Check 2, part C",111,111 112,private folder,student,"30 copies, two sides. Print at 100 percent. Returned on day 112. courses/math-grade-4/u07-3/check-two-c.md",yes 112
