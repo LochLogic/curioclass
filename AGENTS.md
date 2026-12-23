@@ -17,8 +17,8 @@ the course has changes but no baseline (it refuses `--baseline` then, so a broke
 baseline). `--changed` checks the courses your uncommitted files touch, and
 `--all --site` is the whole repository (the lead runs it before and after each larger step). In CI a pull request
 that touches only course homes, progressions and read records runs only the gates that can see it (`gate.py plan`,
-"Pull requests" in its docstring), with the base commit gated beside it; anything else, and every push to main, runs
-every gate. The chain lock and trusted final reads always run in full (Lemay, 2026-12-03). On a pull request from an
+"Pull requests" in its docstring), with the base commit gated beside it; anything else runs every gate, and so does a
+push to main unless its pull request ran every gate on exactly the same files (`scripts/gate_reuse.py`). The chain lock and trusted final reads always run in full (Lemay, 2026-12-03). On a pull request from an
 `outside/<issue>-<name>` branch or a fork, "Outside scope" (`scripts/outside_scope.py`, Lemay 2026-12-08) fails any
 file the issue's "Files in scope" does not list, and always fails `.github/`, existing scripts, deploy, the rules and
 non-chain curriculum; it replaces a person's collateral-damage review, so a clean outside pull request merges on the
