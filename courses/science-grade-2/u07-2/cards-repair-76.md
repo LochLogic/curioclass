@@ -14,7 +14,7 @@ Teacher guide. Keep the key private. Read the exact card prompts from the day ke
 
 Draw 1 stick, 2 change arrow, 3 cup and ruler, 4 plant records. Check each child's signal privately against the next step before groups begin. Use the cup for a child ready to extend a plan.
 
-## Repair strips
+## Teacher: repair strips
 
 Copy only the needed strip per pair. A child working alone can point and explain quietly. Use earlier cards only for these steps.
 
