@@ -10,7 +10,7 @@ check: readiness
 
 # Unit 5 readiness check
 
-## Teacher notes
+## Teacher
 
 Teacher use, day 76, last ten minutes: three for the map, three for the paper model, four collecting and sorting.
 Use existing C-R76-water and its original day 76 map, not a second diagnostic.
