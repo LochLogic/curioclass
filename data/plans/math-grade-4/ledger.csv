@@ -123,28 +123,28 @@ math-grade-4,u03-1,28,case,s03-X28 14 × 1/10 and the rule,"Reserved exit, day 2
 math-grade-4,u03-1,29,case,s03-X29 2 × 5/6 as 10 × 1/6,"Reserved exit, day 29. Student drawing.",written,
 math-grade-4,u03-1,30,case,s03-X30 four wires of 3/8 meter,"Reserved exit, day 30. 12 × 1/8 = 12/8.",written,
 math-grade-4,u03-1,31,case,s03-X31 five ribbons of 5/12 meter,"Reserved exit, day 31. 25/12, between 2 and 3.",written,
-math-grade-4,u03-2,,term,mixed number,"Day 33. A whole number plus a fraction, as in 2 1/4 = 2 + 1/4.",planned,yes
-math-grade-4,u03-2,,term,exchange,"review of math-grade-3 u05-1 day 78. One whole becomes equal parts, as in 1 = 4/4.",planned,no
-math-grade-4,u03-2,,term,difference,"review of math-grade-3 u07-4 day 129. How much longer one length is, day 36.",planned,no
-math-grade-4,u03-2,,term,unknown,"review of math-grade-3 u07-4 day 128. The part that was removed, day 35.",planned,no
-math-grade-4,u03-2,,notation,Letter for a missing amount,"review of math-grade-3 u03-4 day 55. Day 35, as in 4 − p = 2 1/3.",planned,
-math-grade-4,u03-2,,notation,Equality chain for one exchanged whole,Day 37. 3 1/4 = 2 + 4/4 + 1/4 = 2 5/4.,planned,
-math-grade-4,u03-2,,model,Fraction strip,"review of math-grade-3 u06-1 day 95. Broken into parts on day 32, joined on day 33, exchanged on day 37.",planned,
-math-grade-4,u03-2,,model,Fraction number line,"review of math-grade-3 u06-1 day 97. Taking away and counting up on one line, day 34.",planned,
-math-grade-4,u03-2,,model,Tape diagram,"review of math-grade-3 u07-4 day 128 [Labeled tape diagram]. Separation, change unknown and comparison on days 34 to 36.",planned,
-math-grade-4,u03-2,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 623, 734, 354, 274, 852 and 363.",planned,
-math-grade-4,u03-2,,investigation,Break It Apart,"Day 32. 8/5, 7/10 and 10/6 in several sums; no eighths.",planned,
-math-grade-4,u03-2,,investigation,Mixed Numbers,"Day 33. Rename, then add across a whole; no sixths.",planned,
-math-grade-4,u03-2,,investigation,"Take Away, Count Up",Day 34. One named way for each problem; no eighths.,planned,
-math-grade-4,u03-2,,investigation,Open One Whole,"Day 35. Printed tapes, two with the change unknown; no tenths.",planned,
-math-grade-4,u03-2,,investigation,Two Ways to Subtract,Day 36. Choose a way and a partner does the other; no twelfths.,planned,
-math-grade-4,u03-2,,investigation,Exchange One Whole,Day 37. Chains with blanks; no fifths.,planned,
-math-grade-4,u03-2,,case,s03-X32 9/8 in two sums,"Reserved exit, day 32. One drawing for both equations.",planned,
-math-grade-4,u03-2,,case,s03-X33 1 5/6 + 2 4/6,"Reserved exit, day 33. Rename, then add on a line to 4 3/6.",planned,
-math-grade-4,u03-2,,case,s03-X34 2 7/8 − 1 2/8 inches,"Reserved exit, day 34. Take away, then check by counting up.",planned,
-math-grade-4,u03-2,,case,s03-X35 3 − c = 1 7/10 meters,"Reserved exit, day 35. Tape and equation with a letter.",planned,
-math-grade-4,u03-2,,case,s03-X36 ropes 6 11/12 and 2 4/12 meters,"Reserved exit, day 36. Both methods.",planned,
-math-grade-4,u03-2,,case,s03-X37 4 2/5 − 1 4/5,"Reserved exit, day 37. Exchange chain and a line.",planned,
+math-grade-4,u03-2,33,term,mixed number,"Day 33. A whole number plus a fraction, as in 2 1/4 = 2 + 1/4.",written,yes
+math-grade-4,u03-2,37,term,exchange,"review of math-grade-3 u05-1 day 78. One whole becomes equal parts, as in 1 = 4/4.",written,no
+math-grade-4,u03-2,36,term,difference,"review of math-grade-3 u07-4 day 129. How much longer one length is, day 36.",written,no
+math-grade-4,u03-2,35,term,unknown,"review of math-grade-3 u07-4 day 128. The part that was removed, day 35.",written,no
+math-grade-4,u03-2,35,notation,Letter for a missing amount,"review of math-grade-3 u03-4 day 55. Day 35, as in 5 − p = 2 1/3.",written,
+math-grade-4,u03-2,37,notation,Equality chain for one exchanged whole,Day 37. 3 1/4 = 2 + 4/4 + 1/4 = 2 5/4.,written,
+math-grade-4,u03-2,32,model,Fraction strip,"review of math-grade-3 u06-1 day 95. Broken into parts on day 32, joined on day 33, exchanged on day 37.",written,
+math-grade-4,u03-2,33,model,Fraction number line,"review of math-grade-3 u06-1 day 97. Taking away and counting up on one line, day 34.",written,
+math-grade-4,u03-2,34,model,Tape diagram,"review of math-grade-3 u07-4 day 128 [Labeled tape diagram]. Separation, change unknown and comparison on days 34 to 36.",written,
+math-grade-4,u03-2,32,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 day 78. Written results 623, 734, 354, 274, 852 and 363.",written,
+math-grade-4,u03-2,32,investigation,Break It Apart,"Day 32. 8/5, 7/10 and 10/6 in several sums; no eighths.",written,
+math-grade-4,u03-2,33,investigation,Mixed Numbers,"Day 33. Rename, then add across a whole; no sixths.",written,
+math-grade-4,u03-2,34,investigation,"Take Away, Count Up",Day 34. One named way for each problem; no eighths.,written,
+math-grade-4,u03-2,35,investigation,Open One Whole,"Day 35. Printed tapes, two with the change unknown; no tenths.",written,
+math-grade-4,u03-2,36,investigation,Two Ways to Subtract,Day 36. Choose a way and a partner does the other; no twelfths.,written,
+math-grade-4,u03-2,37,investigation,Exchange One Whole,Day 37. Chains with blanks; no fifths.,written,
+math-grade-4,u03-2,32,case,s03-X32 9/8 in two sums,"Reserved exit, day 32. One drawing for both equations.",written,
+math-grade-4,u03-2,33,case,s03-X33 1 5/6 + 2 4/6,"Reserved exit, day 33. Rename, then add on a line to 4 3/6.",written,
+math-grade-4,u03-2,34,case,s03-X34 2 7/8 − 1 2/8 inches,"Reserved exit, day 34. Take away, then check by counting up.",written,
+math-grade-4,u03-2,35,case,s03-X35 3 − c = 1 7/10 meters,"Reserved exit, day 35. Tape and equation with a letter.",written,
+math-grade-4,u03-2,36,case,s03-X36 ropes 6 11/12 and 2 4/12 meters,"Reserved exit, day 36. Both methods.",written,
+math-grade-4,u03-2,37,case,s03-X37 4 2/5 − 1 4/5,"Reserved exit, day 37. Exchange chain and a line.",written,
 math-grade-4,u03-3,,term,same whole,"review of math-grade-3 u06-3 day 107. Fractions join only when they are parts of one whole, day 39.",planned,no
 math-grade-4,u03-3,,term,line plot,"review of math-grade-3 u07-1 day 120. Now with eighths, day 40.",planned,no
 math-grade-4,u03-3,,model,Tape diagram,"review of math-grade-3 u07-4 day 128 [Labeled tape diagram]. Drawn by the student, with 1 meter marked, day 39.",planned,

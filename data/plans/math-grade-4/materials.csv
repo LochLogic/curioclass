@@ -44,7 +44,7 @@ Rename One,20,20,folder,student,"30 copies, two sides. This sheet is the day 20 
 Comparison Claims,21,21,folder,student,"30 copies, two sides. This sheet is the day 21 student page. courses/math-grade-4/u02-3/comparison-claims.md",no
 Rename Both,22,22,folder,student,"30 copies, two sides. This sheet is the day 22 student page. courses/math-grade-4/u02-3/rename-both.md",no
 Order and Defend,23,23,folder,student,"30 copies, two sides. This sheet is the day 23 student page. courses/math-grade-4/u02-3/order-and-defend.md",no
-Repair and New Numbers,25,25,folder,student,"30 copies, two sides. This sheet is the day 25 student page. courses/math-grade-4/u02-4/repair-and-new-numbers.md",no
+Repair and New Numbers,25,25 26,folder,student,"30 copies, two sides. This sheet is the day 25 student page. courses/math-grade-4/u02-4/repair-and-new-numbers.md",no
 "Exit slip, day 9",9,9,teacher stack,student,"15 pages, two half slips to a page. courses/math-grade-4/u02-1/exit-09.md",no
 "Exit slip, day 10",10,10,teacher stack,student,"15 pages, two half slips to a page. courses/math-grade-4/u02-1/exit-10.md",no
 "Exit slip, day 11",11,11,teacher stack,student,"15 pages, two half slips to a page. courses/math-grade-4/u02-1/exit-11.md",no
@@ -67,7 +67,7 @@ Straightedges,24,24,a bin,student,30. No kit: the edge of a folded sheet.,no
 Practice Key 2.1,9,9 10 11 12 13,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-1/key-practice.md",no
 Practice Key 2.2,14,14 15 16 17 18,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-2/key-practice.md",no
 Practice Key 2.3,19,19 20 21 22 23,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-3/key-practice.md",no
-Practice Key 2.4,25,25,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-4/key-practice.md",no
+Practice Key 2.4,25,25 26,teacher folder,room,"One copy, for the teacher. courses/math-grade-4/u02-4/key-practice.md",no
 Unit 2 Record,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26,teacher folder,room,One copy. courses/math-grade-4/u02-1/record.md,no
 Unit 2 family note,9,9,teacher folder,student,Sent the usual way; a paper copy only where needed. courses/math-grade-4/u02-1/family.md,no
 Count the Parts,26,26,math folder,student,"30 copies, one side. courses/math-grade-4/u03-1/count-the-parts.md",no
