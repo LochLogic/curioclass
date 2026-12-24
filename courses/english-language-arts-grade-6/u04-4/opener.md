@@ -69,12 +69,12 @@ These times are our estimates. If you run behind, sheet 4 is the one to let slid
 
 - **Day 104.** Day 105 begins with that ticket.
 - **Day 105.** The student sits the assessment with the class, takes the ticket first on day 107, and has a short talk with you in reading time that day.
-- **Day 106.** The student sits the same paper on day 107, with a card and numbered envelopes, in a corner away from the talk. There is no second form. Classmates are asked to keep the texts to themselves, and no marked paper is on that desk. Those sheets are marked on the evening of day 108 and go back on day 111.
+- **Day 106.** The student sits the same paper on day 107, with a card and numbered envelopes, in a corner away from the talk. There is no second form. Classmates plan and mend their own answers in silence that day, and no marked paper, card or screen entry is near that desk. Those sheets are marked on the evening of day 108 and go back on day 111.
 - **Day 107.** Day 108 begins with the ticket. Sheets 1 and 2 go back in the reading time. A student who used the away card on day 107 skips that ticket.
 - **Days 106 and 107.** The card and envelopes come out on day 108.
 - **Day 108.** The goal slip is finished on day 111.
 
-A student who needs more time puts a star on the sheet and finishes it at the start of day 107.
+A student who needs more time puts a star on the sheet and finishes it at the start of day 107. Sheet 2 is the exception. It is finished on day 106, facing away from the screen, before that student sees an entry.
 
 ## If your year is short
 
