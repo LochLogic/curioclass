@@ -539,23 +539,23 @@ math-grade-5,u05-4,71,case,s05-X71 missing length and height,"Reserved exit, day
 math-grade-5,u05-4,72,case,s05-X72 soup for 30 stations,"Reserved exit, day 72. 1,745 liters, 58 5/30 each.",written,
 math-grade-5,u05-4,73,case,s05-X73 259/14 and 7/14 more,"Reserved exit, day 73. 18 7/14, then 19.",written,
 math-grade-5,u05-4,74,case,s05-X74 milk cartons of 28 cubic inches,"Reserved exit, day 74. 17,136 and 198.",written,
-math-grade-5,u05-5,,term,product,"review of math-grade-5 u03-4 day 33 [product]. Large ones from the standard algorithm, days 75 to 78.",planned,no
-math-grade-5,u05-5,,term,quotient,"review of math-grade-4 u08-1 day 113 [quotient]. A missing side on day 75, a number of carts on day 76, unit check on day 77.",planned,no
-math-grade-5,u05-5,,term,partial quotient,review of math-grade-4 u08-1 day 118 [partial quotient]. Explained with groups and amounts on day 77.,planned,no
-math-grade-5,u05-5,,term,estimate,"review of math-grade-5 u05-1 day 57 [estimate]. A multiplication equation before an exact number, days 76 and 78.",planned,no
-math-grade-5,u05-5,,model,area-model,"review of math-grade-5 u05-1 day 57 [area-model]. Drawn alone in the unit check, days 75 and 77; in repair boxes on day 78.",planned,
-math-grade-5,u05-5,,routine,Show each answer on paper,review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together on days 75 and 76; warm-ups on days 76 and 78.,planned,
-math-grade-5,u05-5,,skill,Find a missing side by dividing,review of math-grade-5 u05-4 day 71 [Find a missing side by dividing]. Roofs and floors on day 75; unit check.,planned,
-math-grade-5,u05-5,,skill,Tell what a row or a step counts,Days 75 and 76. The second row of 134 × 58 counts 50 groups of 134. MP6.,planned,
-math-grade-5,u05-5,,investigation,Town and School Surfaces,"Day 75. 218 × 46, 5,428 by 59, 1,254 × 38 and 6,435 by 65, on the board, with a sentence frame.",planned,
-math-grade-5,u05-5,,investigation,At the Recycling Center,"Day 76. 345 × 38, 5,616 by 52, 1,208 × 45 and 8,120 by 58, on the board.",planned,
-math-grade-5,u05-5,,investigation,"Repair Boxes, unit 5","Day 78. Nine boxes, A to I, right beside wrong with a retry.",planned,
-math-grade-5,u05-5,,case,School hall floor and roof,"Day 75 class work, invented. 134 × 58 = 7,772; 4,512 ÷ 47 = 96.",planned,
-math-grade-5,u05-5,,case,Bins of 64 cubic feet,"Day 76 class work, invented. 285 × 64 = 18,240; 9,024 ÷ 64 = 141.",planned,
-math-grade-5,u05-5,,case,s05-S1 pads for recycling bins,"Reserved check, day 75. 8,802 square meters; 102 meters.",planned,
-math-grade-5,u05-5,,case,s05-A1 two standard algorithm products,"Reserved check, day 76. 154,736 and 32,101.",planned,
-math-grade-5,u05-5,,case,"s05-T1 4,736 by 32","Reserved check, day 77. 148.",planned,
-math-grade-5,u05-5,,case,s05-T2 repair of 526 × 34,"Reserved check, day 77. 17,884.",planned,
-math-grade-5,u05-5,,case,s05-X75 display on a board,"Reserved exit, day 75. 9,625 or 280; it does not fit.",planned,
-math-grade-5,u05-5,,case,s05-X76 carts of 36 cubic feet,"Reserved exit, day 76. 220 carts.",planned,
-math-grade-5,u05-5,,case,s05-X78 four questions by repair letter,"Reserved exit, day 78. 29,232; 107; 109 19/24 liters; 130 meters.",planned,
+math-grade-5,u05-5,75,term,product,"review of math-grade-5 u03-4 day 33 [product]. Large ones from the standard algorithm, days 75 to 78.",written,no
+math-grade-5,u05-5,77,term,quotient,"review of math-grade-4 u08-1 day 113 [quotient]. A missing side on day 75, a number of carts on day 76, unit check on day 77.",written,no
+math-grade-5,u05-5,77,term,partial quotient,review of math-grade-4 u08-1 day 118 [partial quotient]. Explained with groups and amounts on day 77.,written,no
+math-grade-5,u05-5,76,term,estimate,"review of math-grade-5 u05-1 day 57 [estimate]. A multiplication equation before an exact number, days 76 and 78.",written,no
+math-grade-5,u05-5,75,model,area-model,"review of math-grade-5 u05-1 day 57 [area-model]. Drawn alone in the unit check, days 75 and 77; in repair boxes on day 78.",written,
+math-grade-5,u05-5,75,routine,Show each answer on paper,review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together on days 75 and 76; warm-ups on days 76 and 78.,written,
+math-grade-5,u05-5,75,skill,Find a missing side by dividing,review of math-grade-5 u05-4 day 71 [Find a missing side by dividing]. Roofs and floors on day 75; unit check.,written,
+math-grade-5,u05-5,75,skill,Tell what a row or a step counts,Days 75 and 76. The second row of 134 × 58 counts 50 groups of 134. MP6.,written,
+math-grade-5,u05-5,75,investigation,Town and School Surfaces,"Day 75. 218 × 46, 5,428 by 59, 1,254 × 38 and 6,435 by 65, on the board, with a sentence frame.",written,
+math-grade-5,u05-5,76,investigation,At the Recycling Center,"Day 76. 345 × 38, 5,616 by 52, 1,208 × 45 and 8,120 by 58, on the board.",written,
+math-grade-5,u05-5,78,investigation,"Repair Boxes, unit 5","Day 78. Nine boxes, A to I, right beside wrong with a retry.",written,
+math-grade-5,u05-5,75,case,School hall floor and roof,"Day 75 class work, invented. 134 × 58 = 7,772; 4,512 ÷ 47 = 96.",written,
+math-grade-5,u05-5,76,case,Bins of 64 cubic feet,"Day 76 class work, invented. 285 × 64 = 18,240; 9,024 ÷ 64 = 141.",written,
+math-grade-5,u05-5,75,case,s05-S1 pads for recycling bins,"Reserved check, day 75. 8,802 square meters; 102 meters.",written,
+math-grade-5,u05-5,76,case,s05-A1 two standard algorithm products,"Reserved check, day 76. 154,736 and 32,101.",written,
+math-grade-5,u05-5,77,case,"s05-T1 4,736 by 32","Reserved check, day 77. 148.",written,
+math-grade-5,u05-5,77,case,s05-T2 repair of 526 × 34,"Reserved check, day 77. 17,884.",written,
+math-grade-5,u05-5,75,case,s05-X75 display on a board,"Reserved exit, day 75. 9,625 or 280; it does not fit.",written,
+math-grade-5,u05-5,76,case,s05-X76 carts of 36 cubic feet,"Reserved exit, day 76. 220 carts.",written,
+math-grade-5,u05-5,78,case,s05-X78 four questions by repair letter,"Reserved exit, day 78. 29,232; 107; 109 19/24 liters; 130 meters.",written,

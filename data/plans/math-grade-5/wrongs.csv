@@ -524,3 +524,161 @@ s05-X74,"155,232 cartons",5544*28,155232,I,Multiplies the total by the volume of
 s05-X74,"200 cartons, with no step shown",,,D,Gives the estimate as the exact answer.
 s05-X74,"2,844 cartons",100+2744,2844,E,"Adds 100 cartons and 2,744 cubic inches."
 s05-X74,"28 × 200 = 5,600 taken away",28*200,5600,F,Takes away more than there is.
+s05-E1a,"2,934",2282+652,2934,A,Counts the tens digit as ones.
+s05-E1a,"8,702",8802-100,8702,B,Loses a new unit.
+s05-E1a,"8,762",8802-40,8762,B,Loses a new unit.
+s05-E1a,"2,282",326*7,2282,C,Leaves out a part.
+s05-E1a,"6,520",326*20,6520,C,Leaves out a part.
+s05-E1a,"9,000, from 300 × 30",300*30,9000,D,Gives the estimate as the exact answer.
+s05-E1a,353,326+27,353,,No letter. Adds the sides.
+s05-E1a,706,2*(326+27),706,,No letter. Adds all four sides.
+s05-E1b,meters,,,,No letter. A unit of length.
+s05-E1b,square feet,,,,No letter. Another unit.
+s05-E1b,"squares, with no size",,,,No letter. The size of a square is missing.
+s05-E1c,"79,968, or 2,856 × 28",2856*28,79968,I,Multiplies the total by the known number.
+s05-E1c,"12, or 28 × 12 = 2,856",,,G,Leaves out the empty tens place.
+s05-E1c,156,100+56,156,E,Adds 100 and the 56 that are left.
+s05-E1c,"103, from 28 × 103 = 2,884",28*103,2884,F,Takes away more than there is.
+s05-E1c,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-E1c,"102, with no equation",,,,No letter. The equation is missing.
+s05-E1c,"28 × 100 = 2,800, and no equation with 102",28*100,2800,,No letter. An equation only for a step.
+s05-E1d,square meters,,,,No letter. The unit of the area.
+s05-E1e,"2,856 on a side, with 28 on the other",,,I,Puts the area beside the rectangle.
+s05-E1e,"28 and 102 on the sides, and no area",,,,No letter. The area has no number.
+s05-E1e,A question mark for the length,,,,No letter. The length has no number.
+s05-E2a,"12,216, not moved, with no total or any other total",4072*3,12216,A,Counts the tens digit as ones.
+s05-E2a,"3,776, from 472 × 38",472*8,3776,G,"Leaves out the 0 in 4,072."
+s05-E2a,"14,160, from 472 × 38",472*30,14160,G,"Leaves out the 0 in 4,072."
+s05-E2a,"32,566",32576-10,32566,B,Loses a new unit.
+s05-E2a,"32,076",32576-500,32076,B,Loses a new unit.
+s05-E2a,"120,160",122160-2000,120160,B,Loses a new unit.
+s05-E2a,Only one row,,,C,Leaves out a part.
+s05-E2a,"154,736, with no rows",4072*38,154736,,No letter. The rows are missing.
+s05-E2a,A list of all the partial products,,,,No letter. The sheet names the method.
+s05-E2b,"44,792, with no rows",32576+12216,44792,A,Counts the tens digit as ones.
+s05-E2b,"17,936, with no rows",472*38,17936,G,"Leaves out the 0 in 4,072."
+s05-E2b,"154,636",154736-100,154636,B,Loses a new unit.
+s05-E2c,"2,732, not moved, with no total or any other total",683*4,2732,A,Counts the tens digit as ones.
+s05-E2c,"4,761",4781-20,4761,B,Loses a new unit.
+s05-E2c,"4,281",4781-500,4281,B,Loses a new unit.
+s05-E2c,"27,220",27320-100,27220,B,Loses a new unit.
+s05-E2c,"24,320",27320-3000,24320,B,Loses a new unit.
+s05-E2c,Only one row,,,C,Leaves out a part.
+s05-E2c,"32,101, with no rows",683*47,32101,,No letter. The rows are missing.
+s05-E2c,A list of all the partial products,,,,No letter. The sheet names the method.
+s05-E2d,"7,513, with no rows",4781+2732,7513,A,Counts the tens digit as ones.
+s05-E2d,"32,001",32101-100,32001,B,Loses a new unit.
+s05-E2d,"31,101",32101-1000,31101,B,Loses a new unit.
+s05-E2d,"22,101",32101-10000,22101,B,Loses a new unit.
+s05-E3a,"4,736 × 32",4736*32,151552,I,Multiplies the total by the known number.
+s05-E3a,32 × 40 = 128,,,A,The product is ten times too small for its factors.
+s05-E3a,"10 groups for 3,200",,,G,The number of groups is ten times too small.
+s05-E3a,"4,800 for 150 groups",32*150,4800,F,Takes away more than there is.
+s05-E3a,256 groups for 256,,,E,Uses an amount as its own number of groups.
+s05-E3a,"Long division that shows only digits, or 1 group for 32",,,,No letter. The amounts are not the true ones.
+s05-E3a,"148, with no steps",,,,No letter. The steps are missing.
+s05-E3b,"151,552, or 4,736 × 32",4736*32,151552,I,Multiplies the total by the known number.
+s05-E3b,"13, when it is not the true sum of the student’s own groups",1+4+8,13,G,"Adds the digits 1, 4 and 8."
+s05-E3b,"1,636",100+1536,1636,E,"Adds 100 groups and the 1,536 that are left."
+s05-E3b,"150, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-E3b,"140, with 256 left",4736-32*140,256,,No letter. Full groups are still left.
+s05-E3b,"100 + 40 + 8, with no sum",,,,No letter. The quotient is one number.
+s05-E3c,"4,736 × 32 = 148",,,I,Multiplies the total by the known number.
+s05-E3c,"32 ÷ 4,736 = 148",,,,No letter. The total and the divisor have traded places.
+s05-E3c,"32 × 148, with no equal sign",,,,No letter. It is not an equation.
+s05-E3d,"3,200 on a side, with 100 inside",,,,No letter. The groups and the amount have traded places.
+s05-E3d,"One piece of 32 by 148, after three steps",,,,No letter. A step has no part.
+s05-E3d,"One 4,736 across several parts",,,,No letter. Each part needs its area.
+s05-E4a,"1,578, not moved, even with the total 17,884",526*3,1578,A,Counts the tens digit as ones.
+s05-E4a,"15,680",15780-100,15680,B,Loses a new unit.
+s05-E4a,"Only 2,104 written again",,,C,Leaves out a part.
+s05-E4a,"2,104 changed to a wrong number",,,,No letter. A wrong fact in a row.
+s05-E4a,"17,884, with no rows",526*34,17884,,No letter. The rows are missing.
+s05-E4b,"3,682",2104+1578,3682,A,Keeps the printed total.
+s05-E4b,"2,104 as the total",526*4,2104,C,Leaves out a part.
+s05-E4b,"15,780 as the total",526*30,15780,C,Leaves out a part.
+s05-E4c,the ones row,,,,No letter. It does not give the multiplication.
+s05-E4c,"4 × 6, 4 × 2 and 4 × 5",,,,No letter. Digits only.
+s05-E4d,526 × 3,526*3,1578,A,Keeps the printed mistake.
+s05-E4d,"× 3, or 3 ones",,,A,Counts the 3 in 34 as 3 ones.
+s05-E4d,the tens row,,,,No letter. It does not give the multiplication.
+s05-E4d,add a zero,,,,No letter. It does not give the multiplication.
+s05-X75,"343,000, from 9,800 × 35",9800*35,343000,I,Multiplies the total by the known number.
+s05-X75,"2,200, from 1,375 + 825",1375+825,2200,A,Counts the tens digit as ones.
+s05-X75,28 for the length,,,G,Leaves out the last 0.
+s05-X75,"9,605",9625-20,9605,B,Loses a new unit.
+s05-X75,"9,525",9625-100,9525,B,Loses a new unit.
+s05-X75,"9,325",9625-300,9325,B,Loses a new unit.
+s05-X75,"1,375",275*5,1375,C,Leaves out a part.
+s05-X75,"8,250",275*30,8250,C,Leaves out a part.
+s05-X75,"3,000, from 200 + 2,800",200+2800,3000,E,"Adds 200 groups and the 2,800 that are left."
+s05-X75,"300, from 35 × 300 = 10,500",35*300,10500,F,Takes away more than there is.
+s05-X75,"12,000, with no exact number",300*40,12000,D,Gives the estimate as the exact answer.
+s05-X75,310,275+35,310,,No letter. Adds the sides.
+s05-X75,“No” alone,,,,No letter. Nothing is compared.
+s05-X75,"“Yes” beside 9,800 > 9,625",,,,No letter. The answer does not follow.
+s05-X75,"“No, it is too big,” with no number found",,,,No letter. The slip has no number to compare.
+s05-X75,"“No” beside 9,625 or 280, with no story number and no word that compares",,,,No letter. Nothing is compared.
+s05-X75,"“No, 9,625 is more than 275”",,,,No letter. Sets an area beside a length.
+s05-X76,"40 × 8,000 = 320,000 for the estimate",40*8000,320000,I,Multiplies the total by the known number.
+s05-X76,40 × 20 = 800 for the estimate,40*20,800,G,The number of carts is ten times too small.
+s05-X76,40 × 200 = 800 for the estimate,,,A,The product is ten times too small for its factors.
+s05-X76,An estimate with no equation,,,,No letter. The question asks for an equation.
+s05-X76,"36 × 220 = 7,920 for the estimate",36*220,7920,,No letter. It is the exact equation.
+s05-X76,"30 × 200 = 6,000 for the estimate",30*200,6000,,No letter. It is too far away.
+s05-X76,"285,120, or 7,920 × 36",7920*36,285120,I,Multiplies the total by the known number.
+s05-X76,22 carts,,,G,Leaves out the last 0.
+s05-X76,920 carts,200+720,920,E,Adds 200 carts and 720 cubic feet.
+s05-X76,"230 carts, from 8,280",36*230,8280,F,Takes away more than there is.
+s05-X76,"200 carts, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X76,"200 carts, with 720 left",7920-7200,720,,No letter. Full carts are still left.
+s05-X76,"36 × 22 = 7,920",,,,No letter. The equation is false.
+s05-X76,"7,920 ÷ 36 = 220 for the check",7920//36,220,,No letter. It only repeats the division.
+s05-X78a,"600 × 5 = 3,000 for the estimate",600*5,3000,A,Counts the tens digit as ones.
+s05-X78a,"600 × 50 = 3,000 for the estimate",,,A,The product is ten times too small for its factors.
+s05-X78a,An estimate with no equation,,,,No letter. The question asks for an equation.
+s05-X78a,"7,308, from 4,872 + 2,436",4872+2436,7308,A,Counts the tens digit as ones.
+s05-X78a,"3,312, from 69 × 48",69*48,3312,G,Leaves out the 0 in 609.
+s05-X78a,"29,162",29232-70,29162,B,Loses a new unit.
+s05-X78a,"28,932",29232-300,28932,B,Loses a new unit.
+s05-X78a,"29,132",29232-100,29132,B,Loses a new unit.
+s05-X78a,"28,232",29232-1000,28232,B,Loses a new unit.
+s05-X78a,"4,872",609*8,4872,C,Leaves out a part.
+s05-X78a,"24,360",609*40,24360,C,Leaves out a part.
+s05-X78a,The estimate given as the exact product,,,D,Gives the estimate as the exact answer.
+s05-X78a,"“× 4” for the second row, when that row is 24,360",,,A,Counts the tens digit as ones.
+s05-X78a,A name for only one of two rows,,,,No letter. One name is missing.
+s05-X78b,"4,601 × 43",4601*43,197843,I,Multiplies the total by the known number.
+s05-X78b,43 × 100 = 430,,,A,The product is ten times too small for its factors.
+s05-X78b,"10 groups beside 4,300",,,G,The number of groups is ten times too small.
+s05-X78b,"4,730 for 110 groups",43*110,4730,F,Takes away more than there is.
+s05-X78b,301 groups for 301,,,E,Uses an amount as its own number of groups.
+s05-X78b,"Long division that shows only digits, or 1 group for 43",,,,No letter. The amounts are not the true ones.
+s05-X78b,"197,843, or 4,601 × 43",4601*43,197843,I,Multiplies the total by the known number.
+s05-X78b,"17, when it is not the true sum of the student’s own groups",,,G,Leaves out the empty tens place.
+s05-X78b,401,100+301,401,E,Adds 100 groups and the 301 that are left.
+s05-X78b,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X78b,"100, with 301 left",4601-4300,301,,No letter. Full groups are still left.
+s05-X78b,"100 + 7, with no sum",,,,No letter. The quotient is one number.
+s05-X78c,"128, from 109 + 19",109+19,128,H,Adds the 19 liters that are left as whole liters for every tank.
+s05-X78c,"109, or 109 with 19 left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X78c,"63,240, or 2,635 × 24",2635*24,63240,I,Multiplies the total by the known number.
+s05-X78c,19 19/24,,,G,Leaves out the empty tens place.
+s05-X78c,"335, from 100 + 235",100+235,335,E,Adds 100 liters for each tank and 235 liters that are left.
+s05-X78c,"110, from 2,640",24*110,2640,F,Takes away more than there is.
+s05-X78c,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X78c,"109 19/2,635",,,,No letter. The parts are not one for each tank.
+s05-X78c,19 whole liters,,,H,Gives every tank all the liters that are left.
+s05-X78c,"None, because they are left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X78c,19 ÷ 24,,,,No letter. It is not written as a fraction.
+s05-X78c,1/24,,,,No letter. It is the share from only one liter.
+s05-X78c,109 19/24 for the fraction,,,,No letter. It is the whole share.
+s05-X78d,"94,770, or 3,510 × 27",3510*27,94770,I,Multiplies the total by the known number.
+s05-X78d,"13, or 27 × 13 = 3,510",,,G,Leaves out the last 0.
+s05-X78d,"910, from 100 + 810",100+810,910,E,Adds 100 and the 810 that are left.
+s05-X78d,"140, from 3,780",27*140,3780,F,Takes away more than there is.
+s05-X78d,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X78d,"130, with no equation",,,,No letter. The equation is missing.
+s05-X78d,square meters,,,,No letter. The unit of the area.
+s05-X78d,"3,510 named as a side, with the student’s own product named as the area",,,I,Multiplies the total by the known number.
+s05-X78d,One or two of the three names,,,,No letter. A name is missing.
