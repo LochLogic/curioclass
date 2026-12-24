@@ -13,7 +13,7 @@ Name ______________________________ &nbsp;&nbsp; Date ______________
 **4.** Choose the sentence that gives the reason for the claim in paragraph 5.
 
 **A** &nbsp; We have enough guides to do this.  
-**B** &nbsp; The ferry house is open for twenty hours a week, so twenty hours of help would cover it.  
+**B** &nbsp; The ferry house is open for twenty hours a week, and people have already offered more help than that.  
 **C** &nbsp; In March eleven people signed a list at the library, and each one offered two hours a week.
 
 Letter: ______

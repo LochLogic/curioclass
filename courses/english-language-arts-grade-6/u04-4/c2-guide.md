@@ -12,9 +12,9 @@ Read the argument once, then give seven scores: 2 when it is all there, 1 when i
 
 | Score | 2 looks like this | 1 looks like this |
 |---|---|---|
-| **Side** (W.6.1) | argues for one of the two sides from start to finish | drifts, or never quite says which side |
+| **Side** (W.6.1) | argues for one of the two sides from start to finish | drifts, or never quite says which side, such as “some people want it open and some don’t” |
 | **a** Claim and order (W.6.1a) | the claim comes near the start; each reason stands apart from the others | the claim comes late, or two reasons are run together |
-| **b** Evidence (W.6.1b) | two true facts that help the side taken, each with a source a reader could find | one such fact, or two with no source, or one that is beside the point |
+| **b** Evidence (W.6.1b) | two true facts that help the side taken, each with a source a reader could find | one such fact, or two with no source, or one that helps beside one that doesn’t |
 | **c** Links (W.6.1c) | linking words fit, and show how at least one fact helps the claim | facts in a row with *also*, or a link that says the wrong thing |
 | **d** Voice (W.6.1d) | sounds like a letter to a council all the way through | one chatty line or one insult |
 | **e** Ending (W.6.1e) | asks for or concludes something that follows from the reasons | only “That's my opinion,” or a new claim |

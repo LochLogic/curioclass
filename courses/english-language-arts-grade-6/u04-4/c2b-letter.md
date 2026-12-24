@@ -16,7 +16,7 @@ teacher_note: Form B. Reserve: keep it sealed for a student who missed day 109 o
 
 **4.** A guide can show visitors what they would miss, because a guide knows where to look. In May a teacher named Lena Marsh brought the same class twice. The first time, her students looked by themselves and found writing on six pieces. The second time, a guide taught them to tilt a lamp until the faded ink showed. They found writing on thirty-one.
 
-**5.** We have enough guides to do this. The ferry house is open for twenty hours a week, so twenty hours of help would cover it. In March eleven people signed a list at the library, and each one offered two hours a week.
+**5.** We have enough guides to do this. The ferry house is open for twenty hours a week, and people have already offered more help than that. In March eleven people signed a list at the library, and each one offered two hours a week.
 
 **6.** Nobody in town would mind the change. People would be glad of it. I can't picture one neighbor who would complain.
 
