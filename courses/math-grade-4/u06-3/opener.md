@@ -35,12 +35,12 @@ Copy Time and Price Stories and the exit sheet at 100 percent. The exit sheet is
 
 ## Marking
 
-Mark each saved problem the same day, some during the exit and the rest after class. Between sheets, cover the record while students are in the room. On the record, write yes or no for three parts. The equation is a yes when its amounts are in one unit and its answer is right. An equation is right in any order that is true. The unit is a yes when the unit asked for is written or printed with the answer, or is on the scale. An answer in another unit, such as 12 liters for 12,000 milliliters, is a yes for the equation and a no for the unit. Judge the scale by the student’s own number. On the sheet, circle the first part that is a no: the equation, the unit, or the scale. On day 91, if only part (b) is not right, circle part (b). Circle a blank part too. Write no words. For a student who was absent, write "missing" in the score column.
+Mark each saved problem the same day, some during the exit and the rest after class. Between sheets, cover the record while students are in the room. On the record, write yes or no for three parts. The equation is a yes when its amounts are in one unit and its answer is right. An equation is right in any order that is true. The unit is a yes when the unit asked for is written or printed with the answer, or is on the scale. On day 91, feet must be written with the answer. On day 89, the unit of problem 3 is a yes only when the dollars match the student’s own cents, such as $4.70 for 470 cents. An answer in another unit, such as 12 liters for 12,000 milliliters, is a yes for the equation and a no for the unit. Judge the scale by the student’s own number. On the sheet, circle the first part that is a no: the equation, the unit, or the scale. On day 91, if only part (b) is not right, circle part (b). Circle a blank part too. Write no words. For a student who was absent, write "missing" in the score column.
 
 The next day, write these questions on the board. Students improve the circled part in another color.
 
 - **Equation:** Is every amount in one unit? Is your working right?
-- **Unit:** Which unit does the question ask for?
+- **Unit:** Which unit does the question ask for? Does your number fit that unit?
 - **Scale:** Are the spaces equal? Is every mark and part shown, labeled and in the right place?
 
 Then look again. If the circled part is now right, write "SAF", for "shown after feedback", beside its no. If it is not right yet, write nothing.

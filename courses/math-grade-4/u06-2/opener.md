@@ -42,7 +42,7 @@ Mark each saved problem the same day, some during the exit and the rest after cl
 The next day, write these questions on the board. Students improve the circled part in another color.
 
 - **Equation:** Is every amount in one unit? Is your working right?
-- **Unit:** Which unit does the question ask for?
+- **Unit:** Which unit does the question ask for? Does your number fit that unit?
 - **Scale:** Are the spaces equal? Is every mark and part shown, labeled and in the right place?
 
 Then look again. If the circled part is now right, write "SAF", for "shown after feedback", beside its no. If it is not right yet, write nothing.
