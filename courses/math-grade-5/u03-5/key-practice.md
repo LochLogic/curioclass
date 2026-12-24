@@ -27,7 +27,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 - **Problem 4.** 21/100 square unit. The sides could be 3/10 and 7/10 unit, or 1/10 and 21/10 units.
 - **Finished early.** 10 by 16, or 160 tiles of 1/400. 160/400 = 4/10 square unit.
 - **Board pictures.** Picture 1, 8 tiles of 1/9, or 8/9 square unit. Picture 2, 12 tiles of 1/25, or 12/25 square unit. Picture 3, 4 by 5 tiles of 1/36, or 20/36 square unit. 2/3 × 5/6 = 10/18, which is the same.
-- **Partners.** 28/64, 15/16, 18/100 and 36/49 square unit.
+- **Partners.** 28/121, 15/16, 18/100 and 36/49 square unit.
 
 ## Teacher: day 38, How Many Parts?
 

@@ -2,7 +2,7 @@ material,made_day,used_days,kept_in,per,note,scored
 Bags of 24 equal cubes,1,1 2 3 4 5 8 9 11 12 14,cube shelf,pair,"15 bags. Large cubes that lock help a student who drops small ones. No kit: folded paper cubes, or the complete layer drawings.",no
 Second set of 48 cubes,1,1 2 3 4 5 7 8 9,teacher desk,teacher,For the built prisms and the box that is not full. No kit: folded paper cubes.,no
 Boards,1,1 2 3 4 5 6 7 8 9 10 11 12,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-Word list,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28,wall,class,"Each word beside a picture. Cover it for every exit, and for days 11 to 13 when the work counts.",no
+Word list,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41,wall,class,"Each word beside a picture. Cover it for every exit, and for days 11 to 13 when the work counts.",no
 "Readiness sheet, Ready for the Unit",1,1 2,class folder,student,"30 copies, one side. The day 1 exit. courses/math-grade-5/u01-1/readiness.md",no
 "Board Pictures, Day 1",1,1,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u01-1/board-day-01.md",no
 "Board Pictures, Day 2",2,2,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u01-1/board-day-02.md",no
@@ -81,7 +81,7 @@ Unit 2 folder,20,20 21,teacher desk,student,One private folder each. It holds bo
 Repair Boxes,21,21,unit folder,student,"30 copies, two sides. courses/math-grade-5/u02-2/repair-boxes.md",no
 "Exit sheet, day 21",21,21 22,class folder,student,"30 copies, one page each. courses/math-grade-5/u02-2/exit-21.md",no
 "Boards, days 32 to 41",32,32 33 34 35 36 37 38 39 41,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-"Paper strips, days 32 to 41",32,32 33 36 41,math shelf,class,"Two equal strips for the teacher on day 32, and about 20 for the small groups. No kit: strips torn from scrap paper.",no
+"Paper strips, days 32 to 41",32,32 33 36 41,math shelf,class,"35 equal strips, all cut on day 32. Two are for the teacher that day. The small groups use 16 on day 33, about 8 on day 36, and the rest on day 41. No kit: strips torn from scrap paper.",no
 "Paper squares, days 33 to 37",33,33 34 37,math shelf,class,"32 equal squares on day 33, one for each student and two for the teacher. About 10 for each small group on days 34 and 37. No kit: squares torn from scrap paper.",no
 "Scrap paper, days 39 and 41",39,39 41,math shelf,class,For the second garden and for the three problems on the board. No kit: the back of a used page.,no
 "Grid paper, day 41",41,41,math shelf,class,About 15 sheets for the groups. No kit: a hand-drawn grid.,no
@@ -117,15 +117,15 @@ How Many Parts?,38,38,math folder,student,"30 copies, two sides. courses/math-gr
 "Unit 3 Check, Sheet 2",40,40 41,private folder,student,"30 copies, two sides. Never stapled to Sheet 1. courses/math-grade-5/u03-5/unit-check-two.md",no
 "Unit 3 Check, Sheet 2, large print",40,40 41,private folder,student,For the students who use large print. courses/math-grade-5/u03-5/unit-check-two-large.md,no
 Unit 3 folder,40,40 41,teacher desk,student,One private folder each. It holds both sheets and the day 39 exit.,no
-"Colored pencils, unit 3",40,40 41,pencil bin,student,"For the changes on day 40, and for marking and the rewritten part on day 41. No kit: any second color.",no
+"Colored pencils, unit 3",40,40 41,pencil bin,student,"For the changes on day 40, in one color, and for marking and the rewritten part on day 41, in another color. No kit: any two colors that are not the regular pencil.",no
 "Repair Boxes, day 41",41,41,unit folder,student,"30 copies, two sides. courses/math-grade-5/u03-5/repair-boxes.md",no
 "Exit sheet, day 41",41,41 42,class folder,student,"30 copies, one page each. courses/math-grade-5/u03-5/exit-41.md",no
 Unit 3 Record,22,22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41,teacher folder,teacher,Private. courses/math-grade-5/u03-1/record.md,no
 Boards,22,22 23 24 25 26 27 28 29 30 31,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
 Paper strips,22,22 23 24 25,math shelf,class,"Equal strips for the small groups: 24 on day 22, and 16 on each of days 23, 24 and 25. No kit: strips torn from scrap paper.",no
 Grid paper,26,26 27 28 29 30 31,paper shelf,class,"For the small groups, one sheet each. No kit: squares drawn by hand.",no
-"Colored pencils, unit 3",22,22 26 27,pencil bin,student,"Day 22 is for fixing the exit. Days 26 and 27 are for the small groups. No kit: any second color, or crayons.",no
-Two colors of marker,25,25 26 30 31,teacher desk,teacher,"To trace an edge and shade an inside. On days 30 and 31, the small group uses two colors too. No kit: a solid line and light shading.",no
+"Colored pencils, unit 3",22,22 26 27 31,pencil bin,student,"Day 22 is for fixing the exit. Days 26, 27 and 31 are for the small groups. No kit: any second color, or crayons.",no
+Two colors of marker,25,25 26 30 31,teacher desk,teacher,"For the teacher, to trace an edge and shade an inside. No kit: a solid line and light shading.",no
 "Board Pictures, Day 22",22,22,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u03-1/board-day-22.md",no
 "Exit slip, day 22",22,22 23,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u03-1/exit-22.md",no
 "Exit slip, day 22, large print",22,22 23,class folder,student,For the students who use large print. courses/math-grade-5/u03-1/exit-22-large.md,no

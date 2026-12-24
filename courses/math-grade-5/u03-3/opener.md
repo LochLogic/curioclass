@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: opener
 course: math-grade-5
 unit: 3.3
 version: draft, not yet taught
@@ -27,7 +27,7 @@ Print each board picture once. Copy Match the Area and the exit slip.
 | :-- | :-- | :-- |
 | 29 | Match the Area | exit slip, grid paper, board pictures, boards, the day 28 slips |
 | 30 | Garden Plans | exit slip, grid paper, two colors of marker, board picture, boards, the day 29 slips |
-| 31 | Side Cards | exit slip, grid paper, two colors of marker, board picture, boards, the day 30 slips |
+| 31 | Side Cards | exit slip, grid paper, colored pencils, two colors of marker, board picture, boards, the day 30 slips |
 
 The gardens are made of paper. Do not ask who has a garden or a yard at home. No cards are cut for Side Cards.
 
