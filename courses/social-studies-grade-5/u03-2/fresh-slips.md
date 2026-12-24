@@ -8,9 +8,11 @@ credit: Curio Class original work, CC BY 4.0. Historical summaries credited belo
 ---
 # Fresh paper responses
 
-Cut apart. Give only today slip. Name: __________________
+Cut apart. Give only the slip for today.
 
 ## Day 30
+
+Name: __________________
 
 Made up: A store owes rent. A separate rule reserves space for deliveries.
 
@@ -22,6 +24,8 @@ ________________________________________________
 
 ## Day 31
 
+Name: __________________
+
 Made up: A hall lowers its ticket price but keeps an entry rule.
 
 What remains unchanged?
@@ -31,6 +35,8 @@ ________________________________________________
 ________________________________________________
 
 ## Day 32
+
+Name: __________________
 
 Made up: Only enrolled craft members choose the meeting chair.
 

@@ -10,7 +10,7 @@ teacher_note: Use this slip only. Keep any accompanying source visible. Collect 
 
 **s02-X21**
 
-Made-up sign: This park opened in 1950. It has the friendliest ducks. Explain how you would judge the sign's opening-year claim.
+Made-up sign: This park opened in 1950. It has the friendliest ducks. Write which sentence is an opinion. Explain how you would check the other one.
 
 _________________________________________________________________
 

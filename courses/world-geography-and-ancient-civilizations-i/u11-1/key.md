@@ -17,6 +17,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P143-3** 3 × 90 = 270 kilometers. Accept 90 + 90 + 90. Accept 270 km. (J)
 
+**s11-P143-4** It shows land and water, such as mountains, rivers and seas. Accept any two kinds of land or water.
+
 **s11-X143** The mountains are the Andes. The ocean is the Pacific Ocean. Score each label by itself. Accept Andes Mountains, Pacific, and small spelling mistakes. (I A)
 
 **s11-X143b** Maya homelands are in Mesoamerica, and Map X shows only part of South America. Accept Central America, Mexico or Guatemala for Mesoamerica. Accept “north of South America.” “Map X does not show them” alone earns no credit, because it does not say where they are. (A)
@@ -28,6 +30,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 **s11-P144-3** Santiago is at about 33° S, 71° W. Accept 32 to 35 for the latitude and 69 to 72 for the longitude. S and W are needed. (Q)
 
 **s11-P144-4** Santiago is west of Buenos Aires. Accept across the Andes to the west. (I)
+
+**s11-P144-5** You say latitude first.
 
 **s11-X144** Ecuador, country. Quito, capital. Guayaquil, other city. Three words. Score them together. (B)
 
@@ -52,6 +56,8 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 **s11-P146-3** They might clear forest or use pasture to plant more oilseed. Accept that they might plant more on the fields they have, or sell to someone else. (L)
 
 **s11-P146-4** Farm workers could earn more pay. Animals could lose the forest where they live. Score two parts. Accept any gain and any loss that fits the map, such as buyers who get oil, or people downstream who get muddy water. (R)
+
+**s11-P146-5** It rests with no crops, and the soil may recover. Accept that plants may grow on it again.
 
 **s11-X146** No. Another 11 square kilometers were cleared in the second year. Accept that the loss was 7 less than the year before, if the answer says that forest was still lost. Accept that the table counts only cleared forest and cannot show regrowth, with a number from the table. A bare no earns no credit. (D)
 

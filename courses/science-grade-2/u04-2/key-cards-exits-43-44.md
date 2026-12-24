@@ -13,7 +13,7 @@ Teacher only. Keep cases hidden. Hand out just the assigned picture page. Announ
 
 ## s04-X43
 
-Look at two series of cards. Series A: a hard dry corn kernel, the kernel popped into white fluff, the popped corn cooled on a plate. Series B: a jar of hard white coconut oil, the oil melted clear by a grown-up warming the jar, the melted oil cooled hard and white again. How do you know which series ended where it started?
+Look at two series of cards. Series A is a corn kernel. Series B is a jar of coconut oil. In each series, the first card is before a grown-up heats it, the second is after heating, and the third is after cooling. How do you know which series ended where it started?
 
 **Look for** Series B. The oil is hard again after cooling. Corn stayed popped, an optional comparison. Choosing corn or both because cooling fixes everything signals C. Allow one minute to choose and 30 x 10 seconds for reasons and ticks.
 

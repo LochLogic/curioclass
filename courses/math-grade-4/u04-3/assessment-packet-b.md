@@ -7,7 +7,7 @@ credit: ours
 ---
 # Unit 4 Assessment, part B
 
-<style>@page { size: letter landscape; margin: .5in; } body { max-width: none; }</style>
+<style>@page { size: letter landscape; margin: .4in .5in; } body { max-width: none; }</style>
 
 <p style="margin:0 0 .3em">Name <span class="blank" style="width:3in"></span> Date <span class="blank" style="width:1.6in"></span></p>
 
@@ -22,6 +22,8 @@ credit: ours
 <div style="border-bottom:1px solid #000;height:.45in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>Decimal: <span class="blank" style="width:1in"></span> meters</strong></div></div>
 
 <div style="page-break-before:always"></div>
+
+<p style="margin:0;line-height:1">Name <span class="blank" style="width:3in"></span></p>
 
 <p style="margin:0 0 .04in;line-height:1.15"><b>3.</b> (a) Shade the squares. Write >, = or < on each line. Give a short reason for each sign. 0.7 __ 0.68, 0.2 __ 0.20 and 0.46 __ 0.49.</p>
 

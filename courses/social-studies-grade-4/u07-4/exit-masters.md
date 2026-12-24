@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## Day 151: s07-X151
 
-Made up: A storm closed a fruit port; inland shops received less fruit. A factory accident closed a bridge; deliveries detoured through another county. Explain each event's distant effect.
+Made up: A storm closed a fruit port. Inland shops buy fruit that lands there. A factory accident closed a bridge. Delivery trucks use that bridge to reach distant towns. Explain one distant effect of each event.
 
 ________________________________________________
 

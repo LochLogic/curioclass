@@ -27,12 +27,12 @@ Look at the card turtle. Say how the shape or the stiffness of one piece suits i
 
 ## s04-X47c
 
-Look at three cards. An ice star that melted and froze again as a block. Pale bread heated into brown toast that stays brown after it cools. A melted chocolate sample whose cooled result is hidden. Touch each change that came back.
+Look at three rows of cards. An ice star was melted and then cooled. Bread was heated and then cooled. A chocolate sample was melted, and its cooled result is hidden. Look at how each one starts and ends. Touch each change that the cards show came back.
 
 **Look for** Only the ice. Solid water returned in a different outline (B if rejected for shape). The chocolate result is missing (D if assumed).
 
 ## s04-X47d
 
-Look at the same three cards. Does cooling always make things go back? Say yes or no and touch the picture that tells.
+Look at the same three rows of cards. Does cooling always make things go back? Say yes or no and touch the picture that tells.
 
 **Look for** No, with the toast still brown after cooling. Always restoring the start signals C.

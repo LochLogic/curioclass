@@ -7,7 +7,7 @@ credit: Curio Class original, CC BY 4.0. Sources U6-moore, U6-cotton, U6-ties, U
 ---
 # From fields to cloth
 
-Moore • History of slavery
+Historian Shirley Ann Wilson Moore, for the National Park Service • History of slavery
 
 Enslavers forced people to grow cotton. The cotton gin introduced in 1793 separated seeds from cotton faster. Cotton production increased and slavery spread.
 

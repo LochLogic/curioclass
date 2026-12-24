@@ -32,14 +32,14 @@ Prepare one set per child. Give children only the current picture and cut choice
 
 ## Day 73
 
-**Pictures.** Keep identical grass tufts and ants together on the park card. Withhold the ditch card until the second prompt.
+**Pictures.** Park: three identical grass tufts and two identical ants. Ditch: two identical reed clumps and three identical frogs. Keep identical grass tufts and ants together on the park card. Do not say the counts. Withhold the ditch card until the second prompt.
 
-**Say.** Look at the park picture: three identical grass tufts and two identical ants. Pip counted five kinds. Touch the right number of kinds: two, three or five.
+**Say.** Look at the park picture. Pip counted five kinds. Touch the right number of kinds: two, three or five.
 
 | 2 | 3 | 5 |
 |---|---|---|
 
-**Say.** Look at the ditch picture: two identical reed clumps and three identical frogs. Pip says the park and the ditch show all the same kinds. Touch yes or no.
+**Say.** Look at the ditch picture. Pip says the park and the ditch show all the same kinds. Touch yes or no.
 
 | Yes | No |
 |---|---|

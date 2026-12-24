@@ -50,7 +50,7 @@ Not to scale. Lay the ramp almost flat. Put a stack of folded paper about 1 cent
 
 For the pull, the cart waits with its front at the start of the gap. The student who pulls stands past the tray and holds 0.30 newton for one second, while another student counts. Then the scale is held still, the string goes slack, and the cart rolls on through the second stretch. If the string gets under a wheel, do that run again.
 
-For a cart of 0.2 kilogram and bags of 0.5 kilogram, expect about 1.2 seconds with one bag and about 2.0 seconds with two. A hand on a stopwatch can be off by 0.2 second, and rubbing changes the exact numbers.
+For a cart of 0.2 kilogram and bags of 0.5 kilogram, expect about 1.2 seconds with one bag and about 2.0 seconds with two. A hand on a stopwatch can be off by 0.2 second, and rubbing changes the exact numbers. These times and the paper stacks are worked out, so your lanes may differ. A cardboard ramp may also sag between the stacks. Try one lane after school before day 9, and change the stacks until it works.
 
 ## Safety
 

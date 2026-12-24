@@ -16,7 +16,7 @@ Teacher only. Check all 30 individually after class. Return day 5 on day 6 and d
 
 ## Day 6 exit pages: two pages
 
-**Key (teacher):** The pond dot beside the hill on the map page, matched to the key. The page that says lovely is not marked.
+**Key (teacher):** The pond dot beside the hill on the map page. A mark on the dot in the key box is gap B. The page that says lovely is not marked.
 
 ## Day 7 exit pages: P and Q
 

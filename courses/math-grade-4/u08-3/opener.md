@@ -39,7 +39,7 @@ Copy Two Solutions and the exit slip for day 122. Cut the slips. Lay out the day
 
 ## Marking
 
-About 15 minutes for each set of exits on days 122 to 124. Day 125 takes about 50 minutes and day 126 about 75 minutes. Day 127 takes about 25 minutes.
+About 15 minutes for each set of exits on days 122 to 124. Day 125 takes about 18 minutes after class, day 126 about 22 and day 127 about 21. Each of these days also has some marking in class. On days 125 and 126 the teacher reads the drawings, estimates and reasons, and all of item 3. Students check the other answers from the board key on day 127, and the teacher records them that evening.
 
 ## Exits
 

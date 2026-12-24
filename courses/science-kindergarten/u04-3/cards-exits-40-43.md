@@ -22,7 +22,7 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 ## Day 43 (section exit, response, not scored)
 
 **Pictures.** A tree over bare ground in summer, and the same tree and ground in autumn with leaves lying on the ground.
-**Spoken 43a:** "Invented for practice. A tree over bare ground in summer, and the same tree and ground in autumn with leaves lying on the ground. Touch the part of the place the tree changed."
+**Spoken 43a:** "Invented for practice. The same tree and place in summer and in autumn. Look all over both pictures. Touch the part of the place the tree changed."
 **Spoken 43b:** "Same pictures. Say what the tree changed: I think ___, because I saw ___."
 
 **Response.** Point on the scene. Say the sentence while showing the claim and its evidence on the two spaces of the strip.

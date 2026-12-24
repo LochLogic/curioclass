@@ -70,7 +70,8 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
    - **Items that score earlier work:** solve every item they score in this run first. Then write what finished work
      must show for full credit, and where each part is found. Never call your answers a real student's work. If you
      can't see something an item scores or needs, use `--unsolved`.
-   - As you solve, note any second right answer, unclear words, an answer given away, two questions in one, a missing
+   - As you solve, note any second right answer, unclear words, an answer given away (the child can copy the answer to that same question; a model or
+     definition in view on a daily check with a new example is a small point), two questions in one, a missing
      fact or sheet, a sentence too long for the grade, or a picture that does not match.
 
 ## Part 2: reveal, compare and report

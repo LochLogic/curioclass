@@ -44,7 +44,7 @@ Name ______________________________
 
 **Cards for Part 5**
 
-**Card J.** This people’s organization is in the highlands of Honduras. It runs two community radio stations.
+**Card J.** This people’s organization runs two community radio stations in western Honduras. The land is high.
 
 **Card K.** This people’s ancestors lived on Cuba, Jamaica and other islands. Today a group publishes a dictionary of their language.
 

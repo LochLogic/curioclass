@@ -50,7 +50,7 @@ In Warm-up, scan recall before giving reminders. Keep retrieval unscored. In Tog
   - Answer: The narrow state west of New Hampshire.
   - Wrong: I marked New Hampshire. (error E, One predicted content diagnosis; equivalent supported wording accepted)
 - **X81-2** asks: Explain how state admission differs from buying a territorial claim.
-  - Answer: Admission creates a member state; purchase transfers a claim without immediate statehood.
+  - Answer: Admission makes a state a member of the United States; purchase transfers another government's claim to land.
   - Wrong: Both immediately make states. (error A, One predicted content diagnosis; equivalent supported wording accepted)
 - **P81-1** asks: Name the direction left on the practice map.
   - Answer: West.
