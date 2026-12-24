@@ -15,7 +15,7 @@ For the teacher only. Show the answers after students have tried the work. An eq
 - **Problem 2.** C and P. 12 bags. Check: 12 × 1/2 = 12/2 = 6.
 - **Problem 3.** E and S. 24 turns. Check: 24 × 1/12 = 24/12 = 2.
 - **Problem 4.** 24 × 1/6 = 24/6 = 4 meters. 4 ÷ 1/6 = 24 steps.
-- **Left over.** Equations A, D and F, and diagram Q.
+- **Left over.** Expressions A, D and F, and diagram Q.
 - **Finished early.** n = 9, because 90 × 1/10 = 90/10 = 9.
 - **Partners.** 25, 36, 80 and 20. The checks make 5, 6, 8 and 10.
 
