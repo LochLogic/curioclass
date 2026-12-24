@@ -21,7 +21,7 @@ Read this once before day 21. Two days, 21 and 22. Students read two Yoruba page
 
 ## The equal task
 
-A student who must not take part in something for a religious reason tells you quietly, or a parent does. Ask for no reason, and announce nothing. The student stays seated and works on the same question. Reading aloud becomes reading silently. In place of the followers’ boxes, the student may use History lines. Everyone gets that sheet on day 21, so nobody has a different paper. For “Who is speaking?” the student writes “Curio Class, from history”, and that is a right answer. Day 22 needs no change, because we wrote its cases in the voice of history. The exits, their keys and their minutes stay the same.
+A student who must not take part in something for a religious reason tells you quietly, or a parent does. Ask for no reason, and announce nothing. The student stays seated and works on the same question. Reading aloud becomes reading silently. In place of the followers’ boxes, or of the bishops’ page in Together, the student may use History lines. Everyone gets that sheet on day 21, so nobody has a different paper. For “Who is speaking?” the student writes “Curio Class, from history”, and that is a right answer. Day 22 needs no change, because we wrote its cases in the voice of history. The exits, their keys and their minutes stay the same.
 
 ## The way back in after a missed day
 
@@ -32,20 +32,20 @@ The student checks the rows with the class key. Collect nothing, and do not make
 
 ## The story in one minute
 
-Yoruba and Akan followers name a creator, orisa or abosom, and ancestors who are still family. They keep teaching in memory, in verses and in proverbs. When some Africans took up Christianity or Islam, they chose, kept and changed. So each faith has its own form in each place. One page, or one case, cannot speak for everyone.
+Yoruba and Akan followers name a creator, orisa or abosom, and ancestors who are still family. They keep teaching in memory, in verses and in proverbs. When people in Ethiopia and in West Africa took up Christianity or Islam, they chose, kept and changed. So each faith has its own form in each place. One page, or one case, cannot speak for everyone.
 
 ## Care for students
 
 - **No one speaks for a faith, or for Africa.** Each day page has six lines to keep every day. Read them first.
 - **A student whose family’s faith was mocked, or who says that a faith is evil.** The day 21 page gives you words for both. Keep them for day 22 too.
-- **People who were sold.** History lines and Kept and changed tell plainly of people taken by force. Read those lines plainly, and ask nobody how they feel about them. No student is asked about their ancestors.
+- **People who were taken by force.** History lines and Kept and changed tell plainly of people taken by force. Read those lines plainly, and ask nobody how they feel about them. No student is asked about their ancestors. The old empire of Ghana was in what is now Mali and Mauritania. It is not the country of Ghana, where many Akan people live today.
 - **Vodun.** Films show Vodun as dolls and spells. If someone raises it, read what the three followers say, and go on. The two who spoke in 2025 said that it is not about dolls, or about harming people.
 - **The church’s page.** It uses a harsh word for the older faith. Do not send students to it.
 
 ## What to know
 
-- **Voices.** We chose two pages for each tradition, and they are only two of many. No reader from these communities has checked our boxes yet. On day 22 one Muslim scholar speaks, on learning. Nobody who prays in the mosques speaks.
-- **Names.** We found no page that tells how to say Olodumare, Onyame, abosom, babalawo, Ifa, nsamanfo, Ezana, Yeha or Agaw. Say that you are not sure, and ask no student to supply it.
+- **Voices.** We chose two pages for each tradition, and they are only two of many. No reader from these communities has checked our boxes yet. On day 22 one Muslim scholar speaks, on learning. Nobody who prays in the mosques of Case A speaks.
+- **Names.** We found no page that tells how to say Olodumare, Onyame, abosom, babalawo, Ifa, nsamanfo, Ezana, Yeha or Agaw. We also print no way to say Amhara, Tigrinya or the speakers’ names. Say that you are not sure, and ask no student to supply it.
 
 ## Marking, for 28 students
 
