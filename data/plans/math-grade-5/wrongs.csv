@@ -318,3 +318,21 @@ s04-X54c,39/5,F(3*13;5),39/5,E,Keeps only one denominator.
 s04-X54c,39/7,F(3*13;7),39/7,E,Keeps only one denominator.
 s04-X54d,14/10,F(2*7;10),14/10,E,Keeps only one denominator.
 s04-X54d,14/9,F(2*7;9),14/9,E,Keeps only one denominator.
+s05-X57,"800 for the estimate, also written as 200 × 40 = 800",200*4,800,A,Counts the tens digit as ones: 200 × 4.
+s05-X57,"600 for the estimate, also written as 200 × 30 = 600",200*3,600,A,Counts the tens digit as ones: 200 × 3.
+s05-X57,“Yes”,217*6+217*3,1953,A,"Accepts 1,302 + 651, where the 3 counts as 3 ones."
+s05-X57,"3, or 3 ones",,,A,Reads the tens digit as ones.
+s05-X58,4 and 2 in place of 40 and 2,263*4+263*2,1578,A,"Reads the tens digit as ones. The total is then 1,578, which earns its own mark."
+s05-X58,"A side piece left off, such as the 3",,,C,Leaves out the parts that the 3 makes.
+s05-X58,"A part that is empty, or not drawn although both of its side numbers are there",,,C,Leaves out one part of the rectangle.
+s05-X58,"11,040, when 3 × 2 is shown in the drawing",263*42-3*2,11040,C,Leaves out 3 × 2 when adding.
+s05-X58,"10,046",263*42-1000,10046,B,Loses the new thousand when adding.
+s05-X59,408 for the ones row,400+8,408,C,Leaves out 100.
+s05-X59,500 for the ones row,400+100,500,C,Leaves out 8.
+s05-X59,108 for the ones row,100+8,108,C,Leaves out 400.
+s05-X59,"254 × 3 = 762, or 254 × 30 = 762",254*3,762,A,Counts the tens digit as ones.
+s05-X59,"254 × 3 = 7,620",,,A,Names the tens digit as 3 and not as 30.
+s05-X59,"6,620 for the tens row",254*30-1000,6620,B,Loses the new thousand.
+s05-X59,"7,500 for the tens row",6000+1500,7500,C,Leaves out 120.
+s05-X59,"6,120 for the tens row",6000+120,6120,C,"Leaves out 1,500."
+s05-X59,"A number that is in no row, beside two right rows",,,C,One part has not been matched to a row.
