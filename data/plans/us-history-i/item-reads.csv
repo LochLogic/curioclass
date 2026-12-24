@@ -1,4 +1,15 @@
 item_id,task,key,run,date,pages
+s05-E1,4897eca6fc3dc389,d1a9e45313c6af05,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
+s05-E10,3936b88938c22733,f3df003b229df550,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.49b92727b6eea268
+s05-E11,8e821dcec1d7e547,66deab7e98f71738,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.e1f592f27e3eecec
+s05-E12,97803d579400642e,8b8a90e534a3dd2d,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.a2ac4cd476addb07
+s05-E2,050e84c10cf7cd23,f6b6365d1470b196,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
+s05-E3,5c31a395168cb9ac,9d508eddbf63dad1,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
+s05-E4,8b46a147528149fc,11b6ce8ff05e4a9a,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
+s05-E5,531975f59a828a93,cead80e6e259d2f8,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.ac459f84ef098868; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
+s05-E6,7df5374966a3ae36,7557989ed61b5f01,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.5516ae10d047f2dc
+s05-E8,854731e9dd53bf65,ba6408d923f08f1d,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/item-7b.md=be3b0c44298fc1c14.fc8bcdede2548e97; courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.20ea104bade95052; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
+s05-E9,64d9ebac5c0aa6b1,a403ea7131b260a0,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.2ee755dffb0c1046
 s05-X78,d33457362035579e,f242f1c36ba222b3,us-history-i-u05-20261222-5,2026-12-22,courses/us-history-i/u05-2/sources-78.md=be3b0c44298fc1c14.d05b387883462000
 s05-X79,6b281dbf90e5cf8b,2a159f78fb7ef999,us-history-i-u05-20261222-5,2026-12-22,courses/us-history-i/u05-2/exit-79.md=be3b0c44298fc1c14.e76f3b6fce0ac207; courses/us-history-i/u05-2/sources-79.md=be3b0c44298fc1c14.85e3f6347449d37b
 s05-X80,d92054345ee8e7cf,5eb3c6db45871217,us-history-i-u05-20261222-5,2026-12-22,courses/us-history-i/u05-2/sources-80.md=be3b0c44298fc1c14.4214f5e1c7bc4412
@@ -10,3 +21,6 @@ s05-X85,fdd7cd2d38e465ac,17574900546bd701,us-history-i-u05-20261223-5,2026-12-23
 s05-X86,95f3b80face240c6,7712e64c6ce8cb13,us-history-i-u05-20261223-2,2026-12-23,courses/us-history-i/u05-3/exit-86.md=be3b0c44298fc1c14.697a35a3f970ac44; courses/us-history-i/u05-3/sources-86.md=be3b0c44298fc1c14.83fd179187a1d3ce
 s05-X87,44eacdc3aa14861a,1254225d3968dbc5,us-history-i-u05-20261223-5,2026-12-23,courses/us-history-i/u05-3/exit-87.md=be3b0c44298fc1c14.a0d6a9df291c76f4; courses/us-history-i/u05-3/sources-87.md=be3b0c44298fc1c14.47952acfce5022dc
 s05-X88,026d1e9f78554a1e,ab7f0906e98af462,us-history-i-u05-20261223-2,2026-12-23,courses/us-history-i/u05-3/essay-2-packet.md=be3b0c44298fc1c14.6493c6548ab9abd7
+s05-X90,520dc19425a36700,33dee2159b71dcf4,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d090.md=be3b0c44298fc1c14.6de0c19b5bd53461; courses/us-history-i/u05-4/group-1.md=be3b0c44298fc1c14.941846e4d06c9775; courses/us-history-i/u05-4/group-2.md=be3b0c44298fc1c14.e1b2cb829e44be19; courses/us-history-i/u05-4/group-3.md=be3b0c44298fc1c14.c606cbba02dd3286; courses/us-history-i/u05-4/group-4.md=be3b0c44298fc1c14.a43c2ea558581583; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
+s05-X91,f57e09d811da4c89,44546c682a105cf4,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d091.md=be3b0c44298fc1c14.9727ab7ee8fe1be2
+s05-X92,241498a9c9a23df6,e470380bbd40b804,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d092.md=be3b0c44298fc1c14.aa21bd5ac9a0dfde
