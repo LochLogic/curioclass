@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:science-kindergarten:3,docs/courses/science-kindergarten/s03.md,88af04980a338e17,2026-12-23,docs/reviews/science-kindergarten/stamp-read-r2-l254-k2-3.md,Claude final read,pass,delta,,"ss:science-kindergarten=docs/courses/science-kindergarten/scope-and-sequence.md@106042ca2f68f901; data/plans/science-kindergarten/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@eb64cd0509ef3984",,

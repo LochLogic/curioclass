@@ -27,7 +27,7 @@ On day 25 check the choice and the framed feature separately. On day 26 check th
 
 ## Day 26
 
-- **X26a** asks: Invented for practice. Pip wanted a toy tractor to turn toward a barn square beside its path and stop in it. A card guide touched the tractor, and the result picture shows it ended beside the barn, outside the square. Say your answer: The guide did or did not do what Pip wanted, because the picture shows ___.
+- **X26a** asks: Invented for practice. Pip wanted a toy tractor to turn toward a barn square beside its path and stop in it. A card guide touched the tractor. Look at where the tractor ended in the result picture. Say your answer: The guide did or did not do what Pip wanted, because the picture shows ___.
   - Answer: The guide did not do what Pip wanted: the tractor ended outside the barn square, so the wanted result was not shown.
   - Wrong: Says the guide did what Pip wanted. (error E, lets the look of the guide outweigh the result)
   - Wrong: Says the guide is neat and strong. (error E, ignores the result picture)

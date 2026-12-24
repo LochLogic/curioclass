@@ -39,7 +39,7 @@ ___________________________________________________________
 
 ## 4
 
-What lesson can a reader learn from the poem? Use a detail from the last group of lines.
+What lesson can a reader learn from the poem? Use a detail from the end.
 
 ___________________________________________________________
 

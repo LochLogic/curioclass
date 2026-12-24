@@ -51,7 +51,7 @@ Check the first mark from everyone in Together. Recheck after pointing back to t
   - Answer: Augusta beside Savannah River; Blue Ridge in northern Georgia; distinct symbols, title, north, matching bar and key.
   - Wrong: Mountains at the river mouth. (error L, Predicted response; one error only. Shape: Finish an unseen bounded city/river/mountain inset with conventions)
 - **P115-1** asks: Annotate one water feature on the practice layer.
-  - Answer: Retain the Chattahoochee line beside the western Georgia boundary, following the source.
+  - Answer: Follow the Chattahoochee line from the source: southwest from northern Georgia, then along the western boundary.
   - Wrong: The line follows the eastern boundary. (error L, Predicted response; one error only. Shape: Practice one component; never the held exit arrangement)
 - **P115-2** asks: Check the symbol against this separate key.
   - Answer: A wavy line means river in the separate supplied key.

@@ -24,12 +24,20 @@ Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Le
 
 The final reader is never the writer.
 
+**Newest: the evening of 2026-12-23.** Every unit plan in the active subjects (1,228) has a passed final read; what is
+left is 16 American Sign Language and 16 Spanish plans, shelved with world languages. One landing carries the eight
+closed grades, ELA 6 unit 3 and days 59 to 62, science 8 unit 2, math 5 units 1 and 2, World Geography I whole, World
+History I unit 3 and the arts signings. Being written on the threads: ELA 6 unit 4, science 8 unit 3, math 5 unit 3 and
+US History I unit 5. The arts thread is finished. Before a landing, also run `scripts/print_check.py` on the changed
+pages and the gate's shared checks; two pull requests failed on these.
+
 **Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
 unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 to 18
-(signed), and ELA 6 unit 2 whole (PR #1903). The Dashboard now shows every written section, and a
-grade close is green only when its sample read passed: nine show red and need a re-read (L272; computer science K and 1 and math 3 closed 2026-12-23). Their known faults are mended except two in math 2 unit 1 (held). Next is a fresh sample read of each, with time for repairs: the computer science K, computer science 1 and math 3 samples found seven, nine and five new serious faults. Four threads run now (English, science, social
-studies, arts), each on its own lead/r2-* branch: they finish ELA 6 unit 2, science 8 unit 2, World Geography I and the arts
-plans (L263), and close social studies 4 and 5. The lead does the other grade closes. Where the night notes below differ, this paragraph and later.csv win.
+(signed), and ELA 6 units 2 and 3 whole and science 8 unit 2 whole. The Dashboard now shows every written section, and a
+grade close is green only when its sample read passed: only math 2 is still red, and its unit 1 is held for the teacher reader (L213, L272). The other eleven red grades closed 2026-12-23, each on a fresh sample. Five threads run
+now (English, math, science, social studies, arts), each on its own lead/r2-* branch: ELA 6 days 59 to 62 and unit 4, math 5 unit 1,
+science 8 unit 3, World History I, and lighter marking in the older visual arts plans. Finished pieces wait in _scratch/run2-2026-12-23/ready.
+They stop at half the weekly pool or 22:00 on 2026-12-24. Where the night notes below differ, this paragraph and later.csv win.
 
 **Restart here (written 2026-12-23, 02:13 MST).** The night run stopped on purpose near the end of the weekly pool. The
 pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:

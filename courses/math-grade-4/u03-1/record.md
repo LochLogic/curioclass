@@ -19,4 +19,4 @@ This sheet is for the teacher. Keep it in the teacher folder. Sheet 1 is for exi
 
 Write an error letter beside a 1 or a 0. Reading aloud, large print or a scribe does not lower a mark. Write "help" beside a mark if the student had help with the math.
 
-After day 39, day 42 and day 43, circle only what is not shown. A part changed after feedback is recorded as "shown after feedback". Write a star for "shown after feedback." A short answer on the packet keeps its day 43 mark, because the key is shown on day 44. A circled reason can earn a new mark from the day 44 rewrite.
+On day 39, day 42 and day 43, circle only what is not shown. Write the marks for the Unit 3 Check here on day 44, after students check their short answers. See that each check or x is true. A part changed after feedback is recorded as "shown after feedback". Write a star for "shown after feedback." A short answer on the packet keeps its day 43 mark, because the key is shown on day 44. A circled reason can earn a new mark from the day 44 rewrite.

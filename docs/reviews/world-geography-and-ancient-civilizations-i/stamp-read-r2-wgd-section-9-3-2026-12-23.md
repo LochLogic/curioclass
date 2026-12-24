@@ -1,0 +1,11 @@
+STATUS: PASS
+RIPPLE: none
+
+Read: the diff of ghana.md, the whole sheet, every line in 9.3 and the 9.4 key about ivory or tusks, and items.csv for days 125 to 129.
+- The new sentence, "Tusks like these are ivory," is right. Hippopotamus tusks are ivory.
+- It gives no scored answer away. P126-2 asks what the find cannot tell, and X126 and X126b ask about the place and wealth of Ghana.
+- On day 130, E5-6 takes ivory as a good that left East Africa. Gao is in West Africa, and the students do not hold this sheet at the test.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:9.3": {"courses/world-geography-and-ancient-civilizations-i/u09-3/axum.md": "13637a3a2df2a1a8", "courses/world-geography-and-ancient-civilizations-i/u09-3/ghana.md": "1c876b20d25c1707", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-124.md": "cafc208f07ceede7", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-125.md": "b4df2c9caa76bd40", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-126.md": "4e71bcdc3c08d178", "courses/world-geography-and-ancient-civilizations-i/u09-3/held-127.md": "7b4a86fa90257479", "courses/world-geography-and-ancient-civilizations-i/u09-3/key.md": "04e5f3fbba8e07e4", "courses/world-geography-and-ancient-civilizations-i/u09-3/kilwa.md": "6a0cc4256ec4d22e", "courses/world-geography-and-ancient-civilizations-i/u09-3/opener.md": "fca7d9af6b080254", "courses/world-geography-and-ancient-civilizations-i/u09-3/private-126.md": "2abe7326a1fe36ae", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-125.md": "dd716457fba667f0", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-126.md": "8cacb3b479969013", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-127.md": "e10f54449e11eaff", "courses/world-geography-and-ancient-civilizations-i/u09-3/repair-128.md": "2fd042b568999fe0", "courses/world-geography-and-ancient-civilizations-i/u09-3/towns.md": "02880b2729b4daa2", "courses/world-geography-and-ancient-civilizations-i/u09-3/vocabulary.md": "5b580acbee803a6a", "docs/courses/world-geography-and-ancient-civilizations-i/u09-3.md": "e2b8f5329f3e7bf6"}} -->
