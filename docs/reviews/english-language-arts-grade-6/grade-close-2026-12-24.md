@@ -38,11 +38,12 @@ The first short reads of this cleanup failed on six points, all mended and read 
 - Day 160, step 1: "when you bring the ticket back" would be clearer as "once you've read the ticket".
 - Day 104's printed question is short, because the student page is at its word limit.
 - Some small wording fixes from L288, L290 and L291 were not made, because they touch pages that weren't being edited: days 17, 21, 32, 110 and 160, the section 1.6 plan, one unit 6 text and the materials list.
+- The day files' version lines don't say "grade read". The line prints at the foot of the student page, and the longer text pushed pages that were already full onto a third side (seven or more in the batch checked). The date is in day-marks.csv, as in ELA 5 and science 7.
 - No timing has been tried in a room.
 
 ## Gate
 
-GATELINE
+18 listed lines at 06eb7045f7, the same as before the close: 12 texts that no page links to and six UK spellings ("practises"). Two parts of the gate, index-reports and plan-links, exit non-zero, as they did before. All 160 days pass the print check.
 
 ## Spacing
 
@@ -58,5 +59,6 @@ GATELINE
 - Write the Skip line from the student page, question by question.
 - When a pile is marked over several evenings, give a stopping time and a running count, not "four or five".
 - Say at each mending line whether the student still has the question in front of them.
+- `day_version.py grade-read` should be followed by a print check of the whole course, or the credit line should leave the date out.
 
 No template or brief was changed. That is left to the lead, because other courses are using them.
