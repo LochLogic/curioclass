@@ -559,3 +559,28 @@ math-grade-5,u05-5,77,case,s05-T2 repair of 526 × 34,"Reserved check, day 77. 1
 math-grade-5,u05-5,75,case,s05-X75 display on a board,"Reserved exit, day 75. 9,625 or 280; it does not fit.",written,
 math-grade-5,u05-5,76,case,s05-X76 carts of 36 cubic feet,"Reserved exit, day 76. 220 carts.",written,
 math-grade-5,u05-5,78,case,s05-X78 four questions by repair letter,"Reserved exit, day 78. 29,232; 107; 109 19/24 liters; 130 meters.",written,
+math-grade-5,u06-1,,term,thousandth,"One of 1,000 equal parts of one whole, day 79. Named beside one tenth of a hundredth.",planned,yes
+math-grade-5,u06-1,,term,one tenth times,"Day 79. The smaller amount compared with the larger, as in 0.005 is 1/10 times 0.05.",planned,yes
+math-grade-5,u06-1,,term,ten times,"review of math-grade-4 u06-1 day 82. Now for tenths, hundredths and thousandths, days 79 and 82.",planned,no
+math-grade-5,u06-1,,term,number name,"Days 80 and 81. One place unit, read from the last place, as in one hundred fifty-two thousandths.",planned,yes
+math-grade-5,u06-1,,term,expanded form,"review of math-grade-4 u05-1 day 58. Now with place units below one, day 81.",planned,no
+math-grade-5,u06-1,,notation,Decimals to thousandths,Day 79. 1/1000 = 0.001; a chart with a 0 in every empty column gives 0.507 on day 80.,planned,
+math-grade-5,u06-1,,notation,"Expanded form with 1/10, 1/100 and 1/1000","Day 81. 1.295 = 1 × 1 + 2 × (1/10) + 9 × (1/100) + 5 × (1/1000); 0.1, 0.01 and 0.001 work too.",planned,
+math-grade-5,u06-1,,model,place-value-chart,"review of math-grade-5 u05-1 day 59 [place-value-chart]. Three columns are added on the right, days 79 to 82; labels stay until day 83.",planned,
+math-grade-5,u06-1,,model,Thousandths grid,"review of math-grade-4 u04-1 day 45 [Tenths square and hundred square]. One small square is drawn larger and cut into ten tiny strips, days 79 to 82.",planned,
+math-grade-5,u06-1,,model,Drawn balance with value cards,Day 82. Two pans with the same value; ten cards of 0.01 trade for one card of 0.1.,planned,
+math-grade-5,u06-1,,material,Thousandths Board,"Side 2 of the day 79 page in a sheet protector: one whole square, one larger small square cut into ten strips, and a chart. Used to day 82, away for exits.",planned,
+math-grade-5,u06-1,,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 79 to 82.",planned,
+math-grade-5,u06-1,,skill,Name one amount with different units,Day 80. 15 hundredths 2 thousandths = 152 thousandths; day 83 uses 0.4 as 400 thousandths.,planned,
+math-grade-5,u06-1,,skill,Compare adjacent places in both directions,"Days 79 and 82. 10 times and 1/10 times, shown by a trade of ten for one.",planned,
+math-grade-5,u06-1,,investigation,Tiny Strips,"Day 79. 9 strips, 12 thousandths, a repair of 0.002 and 0.02, and ten smaller parts for one larger part.",planned,
+math-grade-5,u06-1,,investigation,Grids and Names,"Day 80. Four grids matched to 0.135, 0.315, 0.035 and 0.305, then 0.902, 0.521 and a repair of 0.145.",planned,
+math-grade-5,u06-1,,investigation,Every Digit Counts,"Day 81. 2.415, 10.952, 100.405 and a repair of 9.041.",planned,
+math-grade-5,u06-1,,investigation,Balance It,"Day 82. Balances for 0.04 and 0.02, the two 5s in 1.155 and a repair of 0.9 and 0.09. MP7.",planned,
+math-grade-5,u06-1,,case,A square field in tiny strips,"Day 79 hook, invented. 100 small squares of 10 strips make 1,000 strips.",planned,
+math-grade-5,u06-1,,case,A red part of a quilt,"Day 80 opening, invented. 0.152 with three names.",planned,
+math-grade-5,u06-1,,case,A bottle of 1.295 liters,"Day 81 opening, invented. Expanded form.",planned,
+math-grade-5,u06-1,,case,s06-X79 wire strips of 0.007 and 0.07 meter,"Reserved exit, day 79. 7/1000, 0.007, 10 and 1/10.",planned,
+math-grade-5,u06-1,,case,s06-X80 grid for 0.264,"Reserved exit, day 80. Two hundred sixty-four thousandths.",planned,
+math-grade-5,u06-1,,case,s06-X81 expanded form of 52.406,"Reserved exit, day 81. The 0 tells that there are no hundredths.",planned,
+math-grade-5,u06-1,,case,s06-X82 the two 3s in 5.338,"Reserved exit, day 82. 0.3, 30 weights, 10 and 1/10.",planned,
