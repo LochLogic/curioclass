@@ -26,9 +26,9 @@ Mark What do you remember? in about 12 minutes, at about 25 seconds a sheet. It 
 
 ## Day 72
 
-**s05-X72.** The map shows 15 free states and 15 slave states, or California in the land taken from Mexico. One more free state would add two senators and end the tie, so each side wanted something in return. Long-term cause: the quarrel over whether slavery would spread and which section would hold power. Trigger: California asked in 1849 to join as a free state. Accept slavery in the new land for the detail joined to slavery, as long as the student also reaches votes in the Senate. Only the place, or only the request, is not a long-term cause (error A). A whole region with one mind is error B.
+**s05-X72.** The map shows 15 free states and 15 slave states, or California in the land taken from Mexico. One more free state would add two senators and end the tie, so each side wanted something in return. Long-term cause: the quarrel over whether slavery would spread and which section would hold power. Trigger: California asked in 1849 to join as a free state. Accept slavery in the new land for the detail joined to slavery, as long as the student also reaches votes in the Senate. Only the place, only the request, or only “power” is not a long-term cause (error A). Ask, “Power to decide what?” Accept the taking of land from Mexico in 1848 as the trigger, if the student says that it opened the question of slavery there. A whole region with one mind is error B.
 
-Look for: a detail from the map; the detail joined to votes in the Senate and to slavery; a long-term cause: the quarrel over slavery in new land, or over power; the trigger: California asks to join.
+Look for: a detail from the map; the detail joined to votes in the Senate and to slavery; a long-term cause: the quarrel over slavery in new land (power alone, with no slavery, is not enough); the trigger: California asks to join.
 
 A good answer: “There were 15 free and 15 slave states. California would make 16 free, and two more free-state senators, so the South wanted something back. The long-term cause was the fight over slavery in new land. The trigger was California asking to join.”
 
@@ -50,7 +50,7 @@ Look for: House seats follow population, with numbers from Table 1; each state h
 
 A good answer: “Ohio had 6 seats and then 21, and Virginia fell from 23 to 15, so the Midwest gained power in the House. In the Senate Ohio still had 2, the same as Virginia.”
 
-**s05-P72-4.** Slave states got Missouri. Free states got Maine, and slavery was barred north of the line in the rest of the Louisiana land. The Osage Nation, the Kaw Nation or enslaved people such as William Wells Brown were not asked.
+**s05-P72-4.** Slave states got Missouri. Free states got Maine, and slavery was barred north of the line in the rest of the Louisiana land. The Osage Nation, the Kaw Nation or enslaved people such as William Wells Brown were not asked. Accept any other Native nation of that land, or free Black people.
 
 Look for: what slave states got: Missouri; what free states got: Maine, or the line; a group that was not asked.
 
@@ -58,9 +58,9 @@ A good answer: “Slave states got Missouri. Free states got Maine and a line th
 
 ## Day 73
 
-**s05-X73.** The Fugitive Slave Act ordered federal officers and people in free states to help return people who had escaped. The Kansas-Nebraska Act threw out the old line across the West and let settlers decide about slavery. A detail from Source E with what it shows: troops marched Anthony Burns through Boston past about 50,000 people, a coffin was hung over the street, or the news of the second law came while he was on trial. People who had lived with earlier bargains were now angry about both laws. The detail must come from Source E and must be tied to conflict. A detail that is only copied is nearly.
+**s05-X73.** The Fugitive Slave Act ordered federal officers and people in free states to help return people who had escaped. Accept that the arrested person could not speak in court, or that the judge was paid more for sending a person into slavery. The Kansas-Nebraska Act threw out the old line across the West and let settlers decide about slavery. A detail from Source E with what it shows: troops marched Anthony Burns through Boston past about 50,000 people, a coffin was hung over the street, or the news of the second law came while he was on trial. People who had lived with earlier bargains were now angry about both laws. The detail must come from Source E and must be tied to conflict. A detail that is only copied is nearly.
 
-Look for: the first law: people and officers in free states had to help return people who escaped; the second law: the old line thrown out, and settlers would decide; a detail from Source E tied to anger or conflict that grew.
+Look for: the first law: people and officers in free states had to help return people who escaped, or the arrested person could not speak in court, or the judge was paid more to send a person into slavery; the second law: the old line thrown out, and settlers would decide; a detail from Source E tied to anger or conflict that grew.
 
 A good answer: “The Fugitive Slave Act made people in free states help catch people who had escaped. The Kansas-Nebraska Act ended the old line and let settlers choose slavery. In Boston 50,000 people watched soldiers take Burns, days after the second law passed, and someone hung up a coffin for liberty.”
 
@@ -92,7 +92,7 @@ A good answer: “It threw out the line and said the settlers would choose. The 
 
 ## Day 74
 
-**s05-X74.** The decision changed the law: the Court claimed that Congress could not bar slavery from a territory. The debates made slavery’s spread the question that voters and candidates had to answer: in Source E Lincoln says that the “real issue” is whether slavery is wrong. The raid was an armed attack and spread fear and blame: in Source F slaveholders charge that Republicans stir up revolts, and Lincoln denies it. Three different ways are needed. “It made people angry,” said three times, is one way.
+**s05-X74.** The decision changed the law: the Court claimed that Congress could not bar slavery from a territory. The debates made slavery’s spread the question that voters and candidates had to answer: in Source E Lincoln says that the “real issue” is whether slavery is wrong. The raid was an armed attack and spread fear and blame: in Source F slaveholders charge that Republicans stir up revolts, and Lincoln denies it. Three different ways are needed. “It made people angry,” said three times, is one way. For the debates, accept that Douglas’s answer at Freeport angered slaveholders, if a detail from Source E is there too. For the raid, accept hope or admiration for the raiders, if the student says how that sharpened the conflict.
 
 Look for: the ruling: Congress could not bar slavery from a territory, or Black Americans were denied citizenship; the debates: slavery became the question that voters and candidates had to answer, with a detail from Source E; the raid: an armed attack that spread fear and blame, with a detail from Source F.
 
@@ -124,9 +124,9 @@ A good answer: “Copeland went because he wanted to free people held by cruel l
 
 ## Day 75
 
-**s05-X75.** Supported: “The majority of the people of the North in 1860 decided it in their own favor.” In the free states 1,840,166 of 3,411,201 votes, about 54 in 100, went to Lincoln, whose party would bar slavery from the territories. Accept “voters,” since not everyone could vote. Not proved: that the party’s purpose is “to subvert our society” or to bring “the destruction of ourselves.” That is a prediction by the men who wrote it. The numbers count votes, and do not show plans. Accept Georgia’s first sentence, about slavery in the territories, only if the student ties it to what Lincoln’s voters chose. A student who lets the paper speak for all Georgians shows error B.
+**s05-X75.** Supported: “The majority of the people of the North in 1860 decided it in their own favor.” In the free states 1,840,166 of 3,411,201 votes, about 54 in 100, went to Lincoln, whose party would bar slavery from the territories. Accept “voters,” since not everyone could vote. Not proved: that the party’s purpose is “to subvert our society” or to bring “the destruction of ourselves.” That is a prediction by the men who wrote it. The numbers count votes, and do not show plans. Accept Georgia’s first sentence, about slavery in the territories, only if the student ties it to what Lincoln’s voters chose. A student who lets the paper speak for all Georgians shows error B. A reason from the votes is enough without the exact number. Tell the class the next day that “avowed” is Georgia’s claim. Lincoln said that he had no purpose to touch slavery where it was.
 
-Look for: the statement about the North’s majority, with a number; the statement about destruction, with a reason that votes cannot prove it.
+Look for: the statement about the North’s majority, with a reason from the votes, such as most free-state votes or 54 in 100; the statement about destruction, with a reason that votes cannot prove it.
 
 A good answer: “The numbers support that most of the North voted for this, since Lincoln got 54 of every 100 votes there. The part about destroying their families is a fear. Votes do not show that anyone planned it.”
 
@@ -178,9 +178,9 @@ Look for: narrower than the packet question; the packet can answer it; it can be
 
 A good answer: “Why did Mississippi’s leaders fear Lincoln when he said that he would leave slavery alone there?”
 
-**s05-W76.** Three or more events in order, with a stated link between each, such as the line of 1820 thrown out in 1854, the Dred Scott decision in 1857 and the election of 1860. An example from a sheet, such as South Carolina’s words. A number, such as 180 electoral votes or about 56 people killed in Kansas. Slavery is the cause, and the election is the trigger. A strength, such as that it explains the timing. A limit, such as that it cannot show what every voter or enslaved person thought.
+**s05-W76.** Three or more events in order, with a stated link between each, such as the line of 1820 thrown out in 1854, the Dred Scott decision in 1857 and the election of 1860. An example from a sheet, such as South Carolina’s words. A number that is not in the model, such as 180 electoral votes, about 40 votes in 100, or 16 free states to 15 slave states. The 56 deaths in Kansas are the model’s number. Slavery is the cause, and the election is the trigger. A strength, such as that it explains the timing. A limit, such as that it cannot show what every voter or enslaved person thought.
 
-Look for: three events in order, each joined to the next by a reason; an example from a source; a number used to support a point; one strength and one limit.
+Look for: three events in the quarrel over slavery, in order, each joined to the next by a reason; an example from a source; a number, not the model’s, used to support a point; one strength and one limit.
 
 A good answer: “In 1854 Congress threw out the line of 1820, so slavery could spread by a vote. The Court then said in 1857 that Congress could not stop it. Because of that, Republicans ran on stopping slavery’s spread, and Lincoln won 180 electoral votes. South Carolina’s delegates named ‘hostility’ to slavery and left. This explains the timing well. It cannot show what each voter thought.”
 
@@ -188,9 +188,9 @@ A list of dates with no links is error AD.
 
 ## Day 77
 
-**s05-X77.** Claim: one sentence that says why the war came, such as “Mississippi’s leaders seceded to protect slavery’s future in the West.” Two pieces of evidence from the packet and a reason that joins them, such as Source J’s “denying the power of expansion” and Source L’s map, which shows that Lincoln won without a slave state. Two sources that do not fit, such as Source K, where Lincoln says that he will not touch slavery in the states, and Source J, which says that the movement seeks to end it. A counterclaim, such as that the election alone explains secession.
+**s05-X77.** Claim: one sentence that says why the war came, such as “Mississippi’s leaders seceded to protect slavery’s future in the West.” Two pieces of evidence from the packet and a reason that joins them, such as Source J’s “denying the power of expansion” and Source L’s map, which shows that Lincoln won without a slave state. Two sources that do not fit, such as Source K, where Lincoln says that he will not touch slavery in the states, and Source J, which says that the movement seeks to end it. A counterclaim, such as that the election alone explains secession. Any packet source may be used.
 
-Look for: claim; two pieces of evidence and what joins them; two sources that do not fit together; a counterclaim that the draft answers.
+Look for: a claim with slavery at its center; two pieces of evidence and what joins them; two sources that do not fit together; a counterclaim that the draft answers.
 
 A good answer: “Claim: leaders seceded to protect slavery’s future. Evidence: Source J says that slavery was denied ‘the power of expansion,’ and Source L shows that Lincoln won without a slave state, so they could not stop him by voting. Do not fit: Lincoln promised in Source K to leave slavery alone, but Source J says he would destroy it. Counterclaim: the election alone caused secession.”
 
@@ -202,21 +202,29 @@ Look for: compare what each source can show; change or limit the claim to fit.
 
 A good answer: “I check who wrote each one and when. Then I make my claim narrower, so it is true with both of them.”
 
-**s05-P77-2.** A real counterclaim with evidence from the packet. For example: “The election alone explains secession,” because no state left until after Lincoln won on November 6, 1860.
+**s05-P77-2.** A real counterclaim with evidence from the packet. For example: “The election alone explains secession,” because no state left until after Lincoln won on November 6, 1860. If a student picks “states’ rights,” accept it only when the student says which right, and ask how the draft will answer it.
 
 Look for: a counterclaim that someone could hold; evidence for it from the packet.
 
 A good answer: “‘The election caused secession.’ No state left before November 1860.”
 
-**s05-W77.** A first draft with a claim about why the war came that has slavery at its center; at least two packet records and both historians joined in reasoning; a named inconsistency, such as Lincoln’s promise in Source K beside Mississippi’s fear in Source J; and a counterclaim answered in each section. The election may be the trigger. Do not accept “states’ rights” unless the draft says which right. The draft may stop before the end.
+**s05-W77.** A first draft with a claim about why the war came that has slavery at its center; at least three records from the time and both historians joined in reasoning; a named inconsistency, such as Lincoln’s promise in Source K beside Mississippi’s fear in Source J; and a counterclaim answered in each section. The election may be the trigger. Do not accept “states’ rights” unless the draft says which right. The draft may stop before the end.
 
-Look for: the claim says why the war came, with slavery at its center; two records and both historians joined in one argument; two sources that do not fit are named and dealt with; a counterclaim answered in each section.
+Look for: the claim says why the war came, with slavery at its center; at least three records from the time and both historians joined in one argument; two sources that do not fit are named and dealt with; a counterclaim answered in each section.
 
-A good draft: The draft claims that leaders seceded to protect slavery’s future, uses Mississippi’s declaration and the 1860 map, sets Lincoln’s promise beside Mississippi’s fear, and answers the point that no state left until after the vote.
+A good draft: The draft claims that leaders seceded to protect slavery’s future, uses Mississippi’s declaration, Lincoln’s address, the 1860 map and both historians, sets Lincoln’s promise beside Mississippi’s fear, and answers the point that no state left until after the vote.
 
 The four lines that you write are about the claim and its support, the counterclaim, the sources that do not fit, and why the claim matters with one limit. Day 81 hands them back. A draft that gives only the election, taxes or an unnamed right as the cause is error A.
 
 ## Sheets
+
+**Exit 74, another way.** Score it with the three look-fors of s05-X74, and mark the same column.
+
+1. The ruling changed the law: the Court claimed that Congress could not bar slavery from a territory, or that Black Americans were not citizens.
+2. The debates made slavery the question that voters and candidates had to answer, with a detail from Source E, such as “the real issue.”
+3. The raid was an armed attack, so it spread fear and blame, with a detail from Source F, such as slaveholders’ charge that Republicans “stir up” revolts. “It was an armed attack,” with nothing about what followed, only repeats the note.
+
+A good answer: “The Court said that Congress could not keep slavery out of a territory. The debates put slavery in front of the voters, and Lincoln called it the real issue. The raid made slaveholders afraid, and they blamed Republicans, but Lincoln said that John Brown was no Republican.” Three ways that are all “people got angry” are one way.
 
 **Second try 72.** Westland as a slave state gives that side 22 senators and leaves the other with 20. That side could pass or stop laws, such as laws about slavery in the next territory. Enslavers could gain land and votes. Free farmers could lose the land, and their side could lose votes.
 
@@ -228,4 +236,4 @@ The four lines that you write are about the claim and its support, the countercl
 
 **Second try 76.** B: The letter speaks for the eight who signed it. You would need to ask the other students, by a vote or a survey. H: Sentences 1 and 3 can be counted. Sentence 2 is a fear. It can show what its writer believed, and why the writer acted.
 
-**Second try 77.** One sentence such as this: “Because the law of 1854 let settlers decide about slavery, people on both sides rushed to Kansas to win the vote, and they fought.” Then two events of the student's own, joined by a reason.
+**Second try 77.** One sentence such as this: “Because the law of 1850 let slave catchers seize people even in New York, Black New Yorkers formed vigilance committees to warn and hide each other.” Then two events of the student's own, joined by a reason.

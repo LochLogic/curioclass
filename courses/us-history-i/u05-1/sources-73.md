@@ -43,8 +43,8 @@ A marshal, a federal officer, who refused could be fined one thousand dollars. T
 
 Letting the settlers of a territory vote on slavery was called *popular sovereignty*. In the first election, the act let only free white men vote.
 
-**Source D. Potawatomi leaders, in the early 1850s.** The Potawatomi, Shawnee, Delaware, Kickapoo and other nations had been moved to Kansas and promised that they would not be moved again. The Kaw had long lived there. In 1854 the government pressed them for land for settlers. Potawatomi leaders refused:
+**Source D. Potawatomi leaders, answering the government.** The Potawatomi, Shawnee, Delaware, Kickapoo and other nations had been moved to Kansas by the United States, which promised that they would not be moved again. The Kaw had long lived there. In 1854 the government pressed them for land for settlers. Potawatomi leaders refused:
 
 > We are far enough West. Look over treaties, bear them in mind. Let them sink deep into your hearts, for they are sacred pledges
 
-*Pledges*, promises. From March to June 1854 other nations signed away nearly 13 million acres. Four nations have reservations in Kansas today: the Iowa, the Kickapoo, the Potawatomi, and the Sac and Fox.
+*Pledges*, promises. From March to June 1854, under that pressure, other nations signed away nearly 13 million acres. Four nations have reservations in Kansas today: the Iowa, the Kickapoo, the Potawatomi, and the Sac and Fox.

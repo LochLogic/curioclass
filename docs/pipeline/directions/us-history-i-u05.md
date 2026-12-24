@@ -13,10 +13,10 @@ days 83 to 88 are in courses/us-history-i/u05-3/, and days 89 to 92 are in cours
 | s05-R1 to s05-R4 | readiness.md; every note is away, and the board has nothing on it | each question |
 | s05-X72 | exit-72.md, the map; the day 72 sheet is put away | both sides of the ticket |
 | s05-X73 | exit-73.md, Source E; the day 73 sheet is put away | both sides of the ticket |
-| s05-X74 | exit-74.md, Sources E and F; the day 74 sheet is put away | both sides of the ticket |
+| s05-X74 | exit-74.md, Sources E and F; or exit-74b.md, for a student who skipped the raid; the day 74 sheet is put away | both sides of the ticket |
 | s05-X75 | exit-75.md, Source D and the vote; the day 75 sheet is put away | both sides of the ticket |
 | s05-X76 | exit-76.md, the electoral votes; the week's sheets are put away | both sides of the ticket |
-| s05-X77 | essay-1-packet.md (Sources J to N) and the student's own draft (sample below) | the ticket |
+| s05-X77 | essay-1-packet.md (Sources J to O) and the student's own draft (sample below) | the ticket |
 | s05-X78 | sources-78.md, Sources A to E | Source E's source line and passage |
 | s05-X79 | sources-79.md and exit-79.md | Source I's source line and passage |
 | s05-X80 | sources-80.md, Sources A to F | Source F's source line and first sentence |

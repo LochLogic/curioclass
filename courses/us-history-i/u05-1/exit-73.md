@@ -19,4 +19,4 @@ credit: Sources are public domain; tables and notes are ours; rights, citations 
 
 *Computed*, worked out. *Suspended*, hung. *Legend*, words written on it.
 
-A Black church in Boston, led by the Reverend Leonard Grimes, later raised money and bought his freedom.
+A Black church in Boston, led by the Reverend Leonard Grimes, later raised money and bought his freedom. Burns then studied at Oberlin College, and he later served a Baptist church in Canada.

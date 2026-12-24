@@ -26,7 +26,7 @@ You may read a question again. Do not go over the answers. Mark the sheets that 
 
 - Make the section 5.1 pack for each student: the sheets for days 72, 73, 74 and 75, each printed on both sides. Hand out one a day. It stays in the folder.
 - Print the essay 1 packet, both sides, and set aside a folder for each student, for day 76.
-- Print eight copies of each Second try sheet, 72 to 77.
+- Print eight copies of each Second try sheet, 72 to 77. Read a case aloud if more than eight need it. Print four copies of [Exit 74, another way](exit-74b.md).
 - Each exit ticket on days 72 to 76 has an exit slip. Print the slip on the back of the ticket.
 - Print the Unit 5 record sheet, which is with the section 5.2 pages. It has columns for the readiness check and for every exit from day 72 on. An exit in this section takes one mark: a tick for has it, a dot for nearly, or the error letter.
 - Send the family note home on day 72.
@@ -38,22 +38,22 @@ Slavery caused the war. For 40 years leaders bargained over whether it would spr
 ## Care for students
 
 - **States' rights.** Ask, "Which right?" and "Whose choice is refused?" The Fugitive Slave Act used federal power to overrule free states. The papers of 1860 and 1861 complain that Northern states made their own choices.
-- **Day 74.** The Court's words call people property. Students read them silently. Say that it is the Court's claim, and that it was wrong. Say the names of Harriet and Dred Scott first.
-- **John Brown.** Tell what people wanted, and what they thought would work. Do not ask for a verdict on killing. Tell students that they may pass or step out.
+- **Day 74.** The Court's words call people property. Students read them silently. Say that it is the Court's claim, and that it was wrong. Say the names of Harriet and Dred Scott first. Anyone may skip a part or step out. A student who skips the raid does Exit 74, another way, and loses nothing.
+- **John Brown.** Tell what people wanted, and what they thought would work. Do not ask for a verdict on killing.
 - **Do not** act out a hearing, a sale, an escape or a raid. Do not ask any student to defend slavery, to imagine being enslaved, or to speak for a group.
 - **Reading aloud.** Old sources use "colored" and "slave." When you read aloud, say "Black" and "enslaved."
 - **Living nations.** The Osage, Kaw, Potawatomi, Kickapoo, Shawnee and Delaware are nations today. Use the present tense.
 - **If a student says that the war was about something else,** say, "Let us read what they wrote," and open the day 75 sheet.
-- **Family.** If a student names an ancestor who was an enslaver or a Confederate soldier, say, "You are not to blame for what he did." Ask nothing more.
+- **Family.** If a student names an ancestor who was an enslaver or a Confederate soldier, say, "You are not to blame for what they did." If a student says that ancestors were enslaved, say, "Thank you for telling us." Ask nothing more of either student. Do not look to a Black student when you read these sources.
 
 ## What to know
 
 - **Two chambers.** Every state has two senators. Seats in the House follow population. That is why one new state mattered so much in the Senate.
 - **1850.** Five laws passed in September. The trade in enslaved people ended in Washington, D.C., but slavery there did not.
-- **The Scotts.** They lost in court in March 1857, and a new owner freed them that May. Dred Scott died the next year.
+- **The Scotts.** They lost in court in March 1857, and a new enslaver freed them that May. Dred Scott died the next year.
 - **The parties of 1860** are not today's parties. Say so once.
-- **Lincoln** promised to leave slavery alone where it was. He wanted to stop its spread. Keep the two apart.
-- **Kansas.** About 56 people were killed from 1854 to 1861, by the count of the Kansas Historical Society. Other counts differ.
+- **Lincoln** promised to leave slavery alone where it was. He wanted to stop its spread. Keep the two apart. In 1858 he also said that he did not favor equal rights for Black Americans. The day 74 sheet says so, and you tell it plainly.
+- **Kansas.** About 56 people were killed from 1854 to 1861, by the count of the Kansas Historical Society. Other counts differ. The first person on its list is an African American whose name was not recorded. Say so when you read the day 76 model.
 
 ## Marking, for 28 students
 
@@ -70,7 +70,7 @@ The counts are planned and not yet tried. If you run over, stop, and read the re
 | 74 | none | 28 exits x 25 | 12 |
 | 75 | none | 28 exits x 20 | 10 |
 | 76 | 8 explanations, with four ticks each | 28 exits x 20; 20 explanations x 30 | 20 |
-| 77 | 6 drafts, in conferences | 9 drafts x 150, each with its exit | 23 |
+| 77 | 6 drafts, in conferences | 6 exits x 20; 9 drafts x 150, each with its exit | 25 |
 | 78 | 2 drafts, during the exit | 28 exits x 35; 3 drafts x 150 | 24 |
 | 79 | 2 drafts, during the exit | 28 exits x 30; 4 drafts x 150 | 24 |
 | 80 | none | 28 exits x 30; 2 drafts x 150 | 19 |

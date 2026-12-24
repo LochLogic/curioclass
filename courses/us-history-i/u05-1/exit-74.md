@@ -7,6 +7,8 @@ credit: Sources are public domain; tables and notes are ours; rights, citations 
 ---
 # Day 74 exit slip
 
+Old sources use words that we do not use. We print them as they were written.
+
 **Source E. Abraham Lincoln, debating Stephen Douglas at Alton, Illinois, October 15, 1858.**
 
 > The real issue in this controversy . . . is the sentiment on the part of one class that looks upon the institution of slavery as a wrong, and of another class that does not look upon it as a wrong.
