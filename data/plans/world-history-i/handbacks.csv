@@ -54,3 +54,13 @@ from_day,to_day,what,where,minutes,error,note
 10,11,s01-X10,own,5,T,"day 10 exit: a count of the regions shown, and no more than that"
 10,11,s01-X10b,own,0,T,"day 10 exit: what the map leaves out, inside the X10 repair"
 10,13,s01-A8,warm-up,5,U,"day 10 map: one change from the teacher's slip, in the first five minutes; in a group that shares a device, on the student's own paper map"
+11,12,s01-X11,own,5,J,day 11 exit: ask how the maker could know
+11,12,s01-X11b,own,0,,"day 11 exit: the five names, said again with a question each, inside the same five minutes"
+12,13,s01-X12,own,5,C,day 12 exit: what a one-sided source is still good for
+13,15,s01-X13,groups,0,F,"day 13 exit, read at the desk on day 14; misses join the group on checks, inside its 16 minutes"
+13,15,s01-X13b,groups,0,F,"day 13 exit: someone who was there and is not heard, on the same card"
+13,15,s01-A7a,warm-up,0,,"the opening, back with a written line; met again on day 28"
+13,15,s01-A7b,warm-up,0,,"the claim, back with a written line; met again on day 28"
+14,15,s01-A5a,groups,16,R,"checks on a source, with a new made-up sign"
+14,15,s01-A4a,groups,0,D,"keys for a map, with a new made-up island; a second group in the same 16 minutes"
+14,15,s01-A4b,groups,0,K,"lanes on a timeline, with a new made-up pair; a third group in the same 16 minutes"
