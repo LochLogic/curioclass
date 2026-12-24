@@ -26,25 +26,25 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s01-P1-1** Seen: anything on the map or in the list, such as “Begram is between Rome and China” or “glass and ivory were in the same rooms”. Thought: any idea of how the things came, with people in it, such as “people carried them from city to city” or “a king collected them”. No one knows the full answer, so no idea is marked wrong. “A king owned them” is an idea and not something seen: ask, “Do you see that, or do you think it?”
 
-**s01-P1-2** 1 exploration (Gan Ying). 2 trade (horses for grain and silk). 3 migration (the Yuezhi, pushed out by war). 4 alliance (Parthia asks Rome for friendship and help, about 92 BCE). 5 exchange of ideas (Buddhist teaching with merchants). 6 conquest (the Parthian kings’ campaigns). 7 colonization (Han soldiers and settlers on Xiongnu land). Accept conquest for case 7 only if the student points to the armies that drove the Xiongnu out; then ask what the settlers add.
+**s01-P1-2** 1 exploration (Gan Ying). 2 trade (horses for grain and silk). 3 migration (the Yuezhi, pushed out by war, going west to live). 4 alliance (Parthia asks Rome for friendship and help, about 92 BCE). 5 exchange of ideas (Buddhist teaching with merchants). 6 conquest (the Parthian kings’ campaigns). 7 colonization (Han soldiers and settlers on Xiongnu land). Accept conquest for case 7 only if the student points to the armies that drove the Xiongnu out; then ask what the settlers add. Accept conquest for case 3 only if the student points to Bactria; then ask what the journey west was.
 
-**s01-P1-3** Case 3: the Yuezhi lost their homeland. Case 6: the peoples the Parthians took over lost their own rule, and some lost their lives. Case 7: the Xiongnu herders lost land and control of it. Accept pasture, shelter or hunting grounds. Some of the people the Han sent west were freed convicts; accept them if the student says what they lost. One case is enough.
+**s01-P1-3** Case 3: the Yuezhi lost their homeland, or the people of Bactria lost their own rule. Case 6: the peoples the Parthians took over lost their own rule, and some lost their lives. Case 7: the Xiongnu herders lost land and control of it. Accept pasture, shelter or hunting grounds. Some of the people the Han sent west were freed convicts; accept them if the student says what they lost. One case is enough.
 
 **Together.** Weavers’ pattern 2, exchange of ideas. Potters 3, migration. The queen’s farmers 6, colonization. Soldiers at the port 7, conquest.
 
-**If you have time.** Case 3: the Xiongnu made war, and the Yuezhi did not choose to go. Case 6: the kings chose, and the peoples there did not. Case 7: the Han government chose. The herders did not. Some settlers may have had no choice, and the sheet does not say.
+**If you have time.** Case 3: the Xiongnu made war, and the Yuezhi did not choose to go. Later the Yuezhi took over Bactria, and its people did not choose that. Case 6: the kings chose, and the peoples there did not. Case 7: the Han government chose. The herders did not. Some settlers may have had no choice, and the sheet does not say.
 
 ## Day 2
 
 **s01-X2** Trade. Accept buying and selling. Alliance or conquest misses: no promise of help and no force is in the record. Conquest shows error A.
 
-**s01-X2b** Gained: the merchant got money, the dealer got silk to sell, or the toll keeper got coins. Lost: the porter lost his pay or his health. Accept the merchant for the loss if the toll is named. A name with no gain or loss beside it is partly right. Writing that everyone gained shows error H.
+**s01-X2b** Gained: the merchant got money, the dealer got silk to sell, or the toll keeper got coins. Lost: the porter lost his pay or his health. Accept the merchant or the dealer for the loss if the toll is named. A name with no gain or loss beside it is partly right. Writing that everyone gained shows error H.
 
 **s01-P2-1** It gives the place, the size, the weight and the price. It leaves out who wove it, who carried it and who bought it. One of each is enough.
 
 **s01-P2-2** 1 trade: Parthian dealers bought silk and sold it on for more. 2 trade: a merchant paid Palmyra’s tax on each camel load. 3 exchange of ideas: Buddhist teaching traveled with merchants. 4 exploration: Gan Ying was sent to find Rome. Accept trade beside another word if the detail supports it.
 
-**s01-P2-3** Weavers in Han China: paid tax in cloth; the label never names them; N or partly C. Frontier men: a year of service that every man owed, or labor as a punishment; N. Parthian dealers: gained the profit of selling on; C. Palmyra’s tax collectors: gained coins; C. People sold at Palmyra: lost their freedom; N. Rich Roman buyers: gained silk and paid a high price; C. For the men at the frontier, a year of their lives is a loss. For the weavers, accept a gain only if the student names one, such as cloth to pay the tax.
+**s01-P2-3** Weavers in Han China: their work made silk that others sold on for more; C or N, with a reason, because our sheets do not say. Frontier men: a year of service that every man owed, or labor as a punishment; N. Parthian dealers: gained the profit of selling on; C. Palmyra’s tax collectors: gained coins; C. People sold at Palmyra: lost their freedom; N. Rich Roman buyers: gained silk and paid a high price; C. For the men at the frontier, a year of their lives is a loss. For the weavers, accept any gain or loss that the student names and that fits, such as hours of work or some pay. “They gained,” with nothing named, misses.
 
 **s01-P2-4** People were brought to the city and sold, and the city took a tax on each one. The people must be the subject, and force, sale or lost freedom must be there.
 
@@ -82,7 +82,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s01-P4-3** Each question is narrower than the big one, can be answered with evidence, and tests geography or choice. Example: “The Han history says the Parthians blocked the road to Rome. What did the Parthians say?” helps because it tests whether a choice stopped people from meeting. “Who was taken to Palmyra by force?” helps because it asks whose choice it was.
 
-**s01-P4-4** A kind that fits the question, with a view and a gap. A tax law gives a city’s view and leaves out how the taxed people felt. A port guide gives a merchant’s view. A dig shows things and not words. A people’s spoken history, kept by its elders, gives its own view. Like a written history, it can change as it is passed on.
+**s01-P4-4** A kind that fits the question, with a view and a gap. A tax law gives a city’s view and leaves out what the merchants, and the people who were sold, would say. A port guide gives a merchant’s view. A dig shows things and not words. A people’s spoken history, kept by its elders, gives its own view. Like a written history, it can change as it is passed on.
 
 **s01-P4-5** Two honest answers and one change. If both are yes, the change can make the question narrower: add a place, a time or a group.
 
@@ -100,7 +100,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s01-P5-3** Han China, Parthia, Rome, the Kushans and Aksum. The Gupta came later.
 
-**s01-P5-4** Han and Parthia: silk was sold on, in the Han history. Rome and Parthia: the meeting of 92 BCE was before the emperors, so the silk trade is the better link. Han and Rome: envoys said to be from Rome came in 166 CE, in the Han history. The Gupta and Aksum: none recorded here. Shared years alone are not a link. For Parthia and Han China, accept Gan Ying and the Parthian sailors in 97, in the Han history. Rome and Han China: accept the finds at Begram, from day 1, if the student says that goods from both reached one city. They do not prove that people from the two places met. For the other pairs, “none recorded here” is right.
+**s01-P5-4** Han and Parthia: silk was sold on, in the Han history. Rome and Parthia: the meeting of 92 BCE was before the emperors, so it does not count for these lanes. Accept the silk trade, if the student names the Parthian dealers and the Roman buyers on Silk on the road. Han and Rome: envoys said to be from Rome came in 166 CE, in the Han history. The Gupta and Aksum: none recorded here. Shared years alone are not a link. For Parthia and Han China, accept Gan Ying and the Parthian sailors in 97, in the Han history. Rome and Han China: accept the finds at Begram, from day 1, if the student says that goods from both reached one city. They do not prove that people from the two places met. For the other pairs, “none recorded here” is right.
 
 **Together.** Proof of a link: a letter, a coin, goods from one place found in the other, or a traveler’s report. Two lanes show at a glance which years were shared. A region is an area whose places share something.
 

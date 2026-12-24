@@ -23,7 +23,7 @@ Each square is 50 years. BCE years count down to the change, and CE years count 
 |---|---|---|---|
 | Rome | 27 BCE | goes on past 600 | Rome under emperors. The west broke up by about 500, and the eastern half went on. |
 | Parthia | 247 BCE | 224 CE | It began in what is now Iran. |
-| the Kushans | about 50 CE | about 250 CE | Their rulers came from the Yuezhi of day 1. |
+| the Kushans | about 50 CE | about 250 CE | Their rulers came from the Yuezhi of day 1. They ruled lands from what is now Afghanistan to northern India. |
 | Aksum | about 100 BCE | goes on past 600 | It was in what is now Ethiopia and Eritrea. It was strongest in the 200s to 500s. |
 | the Gupta | about 320 CE | 600 CE | They ruled northern India. |
 | Han China | 206 BCE | 220 CE | We plot this one together. |

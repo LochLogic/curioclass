@@ -33,7 +33,7 @@ Bantu is the name of a **language family**: languages that grew from one older l
 |---|---|---|
 | The older language was spoken near what is now Cameroon. Today hundreds of languages belong to the family. | Farmers grew yams and a grain called millet. They pressed oil from palm nuts. | People who spoke Bantu languages moved in small groups, by many paths, over thousands of years. |
 | Many cattle words in southern Bantu languages came from the San and the Khoekhoe. | Some farmers learned to herd cattle from peoples they met. | Others were there already. The Twa lived in the forest, and the San and the Khoekhoe lived in the south. |
-| Zulu and Xhosa have click sounds. San and Khoekhoe languages have them too. | The Twa taught farmers how to live in the forest. Some farmers paid herders and hunters with beads and hides. | Groups traded, married, taught one another and sometimes fought. Some San and Khoekhoe people were pushed from land and water they used. |
+| Zulu and Xhosa have click sounds. San and Khoekhoe languages have them too. | Farmers’ spoken histories say that the Twa taught them how to live in the forest. Some farmers paid herders and hunters with beads and hides. | Groups traded, married, taught one another and sometimes fought. Some San and Khoekhoe people were pushed from land and water they used. |
 
 A pot can show what people made. It cannot show what language they spoke.
 

@@ -17,6 +17,6 @@ Cut the cards apart. Give one to each table.
 
 <div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.35in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>The Kushans: about 50 CE to about 250 CE</b><br>Their rulers came from the Yuezhi, who were forced from their homeland by war.</div>
 
-<div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.35in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>Aksum: about 100 BCE, and on past 600 CE</b><br>Not on our sheets yet. What source could tell us who chose?</div>
+<div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.35in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>Aksum: about 100 BCE, and on past 600 CE</b><br>Not on our sheets yet. Its kings had their deeds cut in stone. What could those words tell us, and what might they leave out?</div>
 
 <div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.35in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>The Gupta: about 320 CE to 600 CE</b><br>Not on our sheets yet. What source could tell us who chose?</div>

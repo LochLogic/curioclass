@@ -28,12 +28,12 @@ credit: ours
 
 ## Side 2: The people beside the road
 
-Fill in three rows. Write **C** if they chose to be part of it, and **N** if they did not.
+Fill in three rows. Write **C** if they chose to be part of it, and **N** if they did not. The letter does not blame anyone. People with no choice still thought, hoped and acted.
 
 | People | What we know | Gained or lost what? | C or N |
 |---|---|---|---|
 | *A well keeper (made up)* | *She keeps a well beside the road. Travelers pay her for water.* | *gained coins* | *C* |
-| **Weavers** in Han China | Women wove silk at home. Families paid part of their tax in cloth. | | |
+| **Weavers** in Han China | Women wove silk at home. Others sold it on for more. Our sheets do not say what the weavers were paid. | | |
 | **Men at the frontier** of Han China | Every man owed a year of service there. Others were sent there to work as a punishment. | | |
 | **Parthian dealers** | They bought silk from one trader and sold it to the next for more. | | |
 | **Palmyra’s tax collectors** | They took a tax on goods that came into the city. Merchants argued with them about it. | | |
@@ -42,4 +42,4 @@ Fill in three rows. Write **C** if they chose to be part of it, and **N** if the
 
 We do not add these up. A gain for one person does not cancel what was done to another.
 
-**These places today.** Palmyra is in Syria. Ctesiphon is in Iraq. Parthia began in what is now Iran. Bactria was mostly in what is now Afghanistan. Dunhuang is in China. Kashgar is in Xinjiang, in China, and is a home city of the Uyghur people.
+**These places today.** Palmyra is in Syria, where people call it Tadmur. Ctesiphon is in Iraq. Parthia began in what is now Iran. Bactria was mostly in what is now Afghanistan. Dunhuang is in China. Kashgar is in Xinjiang, in China, and is a home city of the Uyghur people.

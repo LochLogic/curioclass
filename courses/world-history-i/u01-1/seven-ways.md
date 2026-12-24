@@ -41,7 +41,7 @@ Kind: ______________________________
 
 Kind: ______________________________
 
-**3. The Yuezhi.** The Yuezhi were herders who lived near Dunhuang. War with the Xiongnu pushed them out. They went far to the west and made their homes there.
+**3. The Yuezhi.** The Yuezhi were herders who lived near Dunhuang. War with the Xiongnu pushed them out, and most of them went far to the west to live. Later, a Han history says, they took over Bactria, where other people already lived. Name the kind for their journey west.
 
 Kind: ______________________________
 
@@ -61,6 +61,6 @@ Kind: ______________________________
 
 Kind: ______________________________
 
-*The Xiongnu were herders who built a large state on the grasslands. Most of what we read about them was written by the Han, who were often at war with them.*
+*The Xiongnu were herders who built a large state on the grasslands around what is now Mongolia. Most of what we read about them was written by the Han, who were often at war with them.*
 
-*Say it: Han (hahn), Gan Ying (gahn ying), Xiongnu (shee-ong-noo), Yuezhi (yoo-eh-jer), Dunhuang (doon-hwahng), Parthia (PAR-thee-uh).*
+*Say it: Han (hahn), Gan Ying (gahn ying), Xiongnu (shee-ong-noo), Yuezhi (yoo-eh-jer), Dunhuang (doon-hwahng), Bactria (BAK-tree-uh), Parthia (PAR-thee-uh).*

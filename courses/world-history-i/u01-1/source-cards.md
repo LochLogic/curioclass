@@ -19,4 +19,4 @@ credit: ours
 
 <div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.2in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>Map</b><br>Our own map from Rome to Luoyang. It shows seven places. (day 2)</div>
 
-<div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.2in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>A people’s spoken history</b><br>Made up: an elder tells how her people came to the river, as her aunt told it.</div>
+<div style="border:1.5px solid #152534;padding:.12in .2in;margin:.1in 0;height:1.2in;font-size:16pt;line-height:1.3;page-break-inside:avoid"><b>A people’s spoken history</b><br>Farming peoples tell how the Twa taught them to live in the forest. (day 3)</div>
