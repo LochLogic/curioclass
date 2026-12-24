@@ -57,7 +57,7 @@ The power clip is one AA cell of 1.5 volts in a switched holder, with a 10-ohm, 
 
 ## Safety
 
-Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Trays stay apart, and two magnets never snap together. Count them out and in. Send the magnet notice home on day 45. Any student may use the printed record at a table two meters away, with no reason given. Never ask who has an implant.
+Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Trays stay apart, and two magnets never snap together. Count them out and in. Write the start date on the magnet notice, and send it home on day 45. Any student may use the printed record at a table two meters away, with no reason given. Never ask who has an implant.
 
 Use one cell, with the resistor always in line. Never use wall power or a rechargeable cell. Switch on for two seconds at a time. Stop for warmth, damage or a loose magnet. Keep the iron core out of the coil. Everyone wears goggles while equipment is out on days 49 to 52. On day 47, you and any student near the front wear them.
 
@@ -67,4 +67,4 @@ Mark no new work on days 47 to 51, because the unit 2 papers take those 15 minut
 
 ## A room with nothing
 
-The printed coil record carries days 47, 49, 51 and 52. Students still draw, plan, compare and explain. It is weaker evidence than a real test, so say that its numbers are invented.
+The printed coil record carries days 47 and 49 to 52. Students still draw, plan, compare and explain. It is weaker evidence than a real test, so say that its numbers are invented.

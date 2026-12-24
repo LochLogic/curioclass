@@ -9,7 +9,7 @@ credit: ours
 
 ## English
 
-In grade 8 science, we will use magnets on day 47 and on days 49 to 52, and again later in the unit. The unit ends on day 74.
+In grade 8 science, we will use magnets on day 47 and on days 49 to 52, and again later in the unit. The unit ends on day 74. We start on ____________ (date).
 
 A magnet can disturb some medical devices inside the body, such as a pacemaker. Our rule for everyone is: magnets stay at least 15 centimeters (6 inches) from any medical device, and away from phones and bank cards. The teacher counts the magnets out and in.
 
@@ -19,7 +19,7 @@ There is nothing to sign and nothing to send back.
 
 ## Spanish
 
-En la clase de ciencias de octavo grado usaremos imanes el día 47 y los días 49 a 52, y otra vez más adelante en la unidad. La unidad termina el día 74.
+En la clase de ciencias de octavo grado usaremos imanes el día 47 y los días 49 a 52, y otra vez más adelante en la unidad. La unidad termina el día 74. Empezamos el ____________ (fecha).
 
 Un imán puede afectar algunos aparatos médicos que están dentro del cuerpo, como un marcapasos. Nuestra regla para todos es esta: los imanes se mantienen a 15 centímetros (6 pulgadas) o más de cualquier aparato médico, y lejos de teléfonos y tarjetas de banco. El maestro o la maestra cuenta los imanes al repartirlos y al recogerlos.
 
