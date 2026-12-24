@@ -1,10 +1,10 @@
 # Directions for key reads: World History I, unit 2
 
-For the blind key read of unit 2, days 16 to 22 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Sections 2.3 and 2.4 add their items when their days are written.
+For the blind key read of unit 2, days 16 to 25 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Section 2.4 adds their items when their days are written.
 
 ## What the student has at each item
 
-Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/.
+Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/. Those of days 23 to 25 are in courses/world-history-i/u02-3/.
 
 | Item | What is open |
 |---|---|
@@ -61,6 +61,26 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 | s02-P22-5 | kept-and-changed.md, Side 2, Case B and the lines under it. Side 1 is face down |
 | s02-P22-6 | kept-and-changed.md, Side 2. Side 1 was read in class and is face down |
 | s02-P22-7 | a partner’s rows for Case A: make them up, and then check them |
+| s02-X23, s02-X23b | exit-23.md: a new map with names and no routes is on the ticket, with the same map in words. The large map and the sentence starts are covered, and the sheet and student page are away |
+| s02-X24, s02-X24b | exit-24.md: a new map and its two notes are on the ticket. The sentence starts are covered, and the sheets and student page are away |
+| s02-X25, s02-X25b | exit-25.md: the case is in the first question, with one word meaning under it, and both questions are on one side. The sentence starts are covered, and the sheet and student page are away |
+| s02-P23-1, s02-P23-2 | nothing more than the question. The folder is closed |
+| s02-P23-3 | how-buddhism-traveled.md, the map on Side 1 and Box 1 on Side 2. The teacher has just read Box 1 and followed its arrow |
+| s02-P23-4 | how-buddhism-traveled.md, Boxes 2, 3 and 4. The arrows go on the map on Side 1, or are written as lines |
+| s02-P23-5 | how-buddhism-traveled.md, both sides, with the student’s own arrows. The table is on the student page |
+| s02-P23-6 | how-buddhism-traveled.md, Box 5, which was read aloud in class |
+| s02-P23-7 | a partner’s map: make one up, and then check it |
+| s02-P24-1, s02-P24-2 | nothing more than the question |
+| s02-P24-3 | two-faiths-one-question.md, Map 1 on Side 1 and Case A on Side 2. The teacher has just judged Silla, from day 23, in the same way |
+| s02-P24-4 | two-faiths-one-question.md, Map 2 and Cases B to F. The table is on the student page |
+| s02-P24-5 | two-faiths-one-question.md, the box on 1054 on Side 1 |
+| s02-P24-6 | a partner’s rows: make them up, and then check them |
+| s02-P25-1 | d025.md: the blank map strip is on the student page. The folder is closed |
+| s02-P25-2 | nothing more than the question |
+| s02-P25-3 | two-pilgrim-roads.md, Side 1, was read in class and is face down |
+| s02-P25-4, s02-P25-5 | two-pilgrim-roads.md, Side 2. Side 1 is face down |
+| s02-P25-6 | two-pilgrim-roads.md, both sides |
+| s02-P25-7 | a partner’s two arrows: make them up, and then check them |
 
 ## Notes
 
@@ -70,3 +90,5 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 - Arl, Benn, the hill town, the two villages, the king’s stone of day 20 and the cases on the Second try sheets are made up.
 - history-lines-yoruba-akan.md is in the folder from day 21. A student may use it in place of the followers’ boxes. It is away during the exits.
 - The guide, the lighthouse keeper, the ferry captain, the desert with three wells, the caption of day 21 and the two cases of exit 22 are made up.
+- map-keys.md shows the arrows of days 23 and 24. It is for the teacher, and an answerer must not open it.
+- The weavers, the captain, the star watchers, the valley farmers, the reed town, the cases on the Second try sheets and the case of exit 25 are made up. The notes on the map of exit 24 are history.
