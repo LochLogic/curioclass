@@ -122,3 +122,11 @@ s02-X21c,3/21,F(3;21),3/21,C,Counts the parts of all the strips together.
 s02-X21c,Shares with different total amounts,,,D,Counts pieces and not amounts.
 s02-X21d,One example given as the reason,,,H,One number does not show every number.
 s02-X21d,10/a,,,A,Turns the sandwiches and the people around.
+s02-P15-1,300 cubes,60*5,300,,Multiplies by the layers again. No letter fits.
+s02-P15-2,12 sandwiches,48/4,12,,Shares only the first tray. No letter fits.
+s02-P16-1,7 + 5 × 3 = 22,7+5*3,22,,The sum has no grouping. No letter of this unit fits.
+s02-P17-1,They are the same.,,,,Compares the numbers and not the units. No letter of this unit fits.
+s02-P18-1,480 cubic units,30*16,480,,Multiplies the two volumes. No letter fits.
+s02-P18-2,5 fifths,3+2,5,,Adds the whole number and the numerator. No letter fits.
+s02-P19-1,One of them must be wrong.,,,,Does not see that both cuts fill one solid. No letter fits.
+s02-P21-1,10 cubic inches for the block,5+3+2,10,,Adds the three edges. No letter fits.

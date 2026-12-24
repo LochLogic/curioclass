@@ -21,7 +21,7 @@ Shares are equal when the total amounts are equal. The number of pieces does not
 
 ## Before day 15
 
-Cut eight equal paper strips for the first lesson and about 40 more for the small groups. Print each board picture once. Copy Share and Draw and the exit slip. Send the family note home.
+Cut eight equal paper strips for the first lesson and about 40 more for the small groups. Print each board picture once. Copy Share and Draw and the exit slip. Send the family note home. Write the class names on the Unit 2 Record a day or more ahead, about 3 minutes.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
