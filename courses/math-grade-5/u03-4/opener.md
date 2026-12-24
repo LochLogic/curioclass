@@ -46,4 +46,4 @@ About 10 minutes for the exits on days 32 and 33, and about 13 minutes on days 3
 
 ## Exits
 
-Read each exit aloud once. Clear the board, cover the word list, and put away the folded strips and squares. Sort the slips into three piles: has it, nearly, not yet. The piles choose the next day’s small group. A fraction that is equal to the key is right, simplified or not. On day 35, an answer with no unit is not enough.
+Read each exit aloud once. Clear the board, cover the word list, and put away the folded strips and squares. Sort the slips into three piles: has it, nearly, not yet. The piles choose the next day’s small group. A fraction that is equal to the key is right, simplified or not. On days 34 and 35, an answer with no unit is not enough.
