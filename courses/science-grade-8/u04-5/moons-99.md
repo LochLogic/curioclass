@@ -19,4 +19,4 @@ You can start like this: “When the mass is ________, the time is ________.”
 
 **3.** [[s04-P99-5]]
 
-Which way does your arrow point, and why? The arrows are not to scale. The real pull at Io is more than 200 times as strong.
+Which way does your arrow point, and why? The arrows are not to scale.
