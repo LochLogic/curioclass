@@ -39,4 +39,4 @@ Pass scissors with the handles first, and measure only at the tables.
 
 ## Exits and the assessed story
 
-Read each exit aloud once. Do not say which action comes first. The assessed story on day 39 is read aloud once and worked alone. Circle only what is not shown, and write one short question. Students improve it on day 40.
+Read each exit aloud once. Do not say which action comes first. The assessed story on day 39 is read aloud once and worked alone. Circle only what is not shown, and write no words. Students improve it on day 40. About 18 of the stories are marked in class on day 39.

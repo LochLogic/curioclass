@@ -28,7 +28,7 @@ Copy each day's sheet and exit slip the day before, 30 of each. Keep the eight t
 | 4 | Choose the Size | Tiles at the small-group table |
 | 5 | Locker Chart, with Locker Changes on the back | At least 20 two-color counters in each of eight cups; 20 blank index cards with each cup |
 | 6 | Pairs and Tests, with the number board on the back | Nothing more. Each pair plays on one board at a time |
-| 7 | Assessment packet | Large-print copies; one sheet of plain paper for each student |
+| 7 | Assessment packet, two sheets, one side each | Large-print copies; one sheet of plain paper for each student |
 | 8 | Repair and New Numbers | Tiles; packets sorted by table; a colored pencil for each student |
 
 With no counters, students write O and C lightly in pencil on the cards. Red side up means closed.
@@ -45,6 +45,6 @@ With no counters, students write O and C lightly in pencil on the cards. Red sid
 
 Read each exit aloud once, with practice pages out of sight and student boards wiped. Return it in the next warm-up. Day 6 is different. Read those slips before day 8, and return them on day 8 with the packet.
 
-On day 7, cover the wall list and the worked tables. Read every item aloud once. You may reread, enlarge or write for a student. Give no hint and no multiplication chart. After class, circle only the parts that are not shown. Write one short note on the first reason that needs work. At the top, write one repair letter, or "48 and 60" when nothing needs repair.
+On day 7, cover the wall list and the worked tables. Read every item aloud once. You may reread, enlarge or write for a student. Give no hint and no multiplication chart. Collect the first sheet at 22 minutes, and read it in class. Read the second sheet after class. Circle only the parts that are not shown, and write no words. At the top, write one repair letter, or "48 and 60" when nothing needs repair.
 
-On day 8, show the short answers, then take them down. Each student rewrites the reason that has a note, in a new color. Each student copies the letter onto Repair and New Numbers. Then collect the packets, before repair begins. Then students use the box for their letter. Students with "48 and 60" list every factor pair of both numbers on scrap paper and compare the lists. Score the rewritten reason after class. A short answer keeps its day 7 mark.
+On day 8, show the short answers, then take them down. Each student rewrites the first reason that has a circle, in a new color. Read the new reasons in class. Each student copies the letter onto Repair and New Numbers. Then collect the packets, before repair begins. Then students use the box for their letter. Students with "48 and 60" list every factor pair of both numbers on scrap paper and compare the lists. A short answer keeps its day 7 mark.

@@ -16,8 +16,8 @@ Different supported claims are accepted. Summaries are not quotations.
 
 ## Day 15
 
-- **X15a** asks: A made-up history display names buildings. It leaves their builders unnamed. Write two questions about Black work or freedom-seeking.
-  - Answer: Two answerable questions advancing the inquiry.
+- **X15a** asks: A made-up history display names buildings. It leaves out the Black people who built them. Write two new questions about these people's work or freedom. Do not copy a question from the board or today's page.
+  - Answer: Two new, answerable questions about these people's work or freedom. A copied board or page question does not meet the key.
   - Wrong: What color is our classroom? (error x, This response does not establish the intended distinction; no specific registered misconception is inferred)
 - **X15b** asks: Explain why answering those questions matters to the made-up display readers.
   - Answer: Readers recognize overlooked Black contributions or understand freedom-seeking.
@@ -261,7 +261,7 @@ Different supported claims are accepted. Summaries are not quotations.
 
 ## Day 15
 
-- **P15-1** asks: Sort by laws, routes, or freedom: What did laws allow? What crossed the Atlantic? How did people gain freedom?
+- **P15-1** asks: Sort by laws, routes, or freedom: What did laws allow? What happened to people forced across the Atlantic? How did people gain freedom?
   - Answer: Laws; routes; freedom.
   - Wrong: All ask about maps. (error x, This response does not establish the intended distinction; no specific registered misconception is inferred)
 - **P15-2** asks: Choose the question answered by a property record: Who owned land? What caused ship illness?

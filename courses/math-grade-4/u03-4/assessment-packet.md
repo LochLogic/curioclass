@@ -18,6 +18,10 @@ teacher_note: One packet a student.
 
 <div style="break-inside:avoid;font-size:12pt"><p style="margin:.06in 0 .03in"><b>3b.</b> Subtract 6 1/12 − 2 8/12. Show how you rename. Write a mixed number.</p><div style="border:1px solid #000;height:0.95in;padding:.04in .08in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>Mixed number:</strong></div></div>
 
+<div style="page-break-before:always"></div>
+
+<p style="margin:0 0 .06in">Name <span class="blank" style="width:3in"></span></p>
+
 <div style="break-inside:avoid;font-size:12pt"><p style="margin:.06in 0 .03in"><b>4.</b> Draw 13/10. Label one whole. Write 13/10 as a whole number times a unit fraction.</p><div style="border:1px solid #000;height:1.05in;padding:.04in .08in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>13/10 = ___ × ___</strong></div></div>
 
 <div style="break-inside:avoid;font-size:12pt"><p style="margin:.06in 0 .03in"><b>5.</b> Draw 4 groups of 7/12. Finish: 4 × 7/12 = __ × 1/12 = __. Tell how your drawing shows it.</p><div style="border:1px solid #000;height:1.15in;padding:.04in .08in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>4 × 7/12 = ___ × 1/12 = ___</strong></div><div style="border-bottom:1px solid #000;height:0.34in;box-sizing:border-box;padding-top:.11in;line-height:1.1"><strong>How the drawing shows it:</strong></div><div style="border-bottom:1px solid #000;height:.3in"></div></div>
