@@ -595,7 +595,7 @@ CLOSET = [  # slug, label, what it holds
      'New sheets are added over time.'),
     ('printables', 'Printables', 'Everyday paper for the classroom: handwriting and graph paper, graphic organizers, '
      'number lines, hundreds charts, name plates and certificates.'),
-    ('research-cards', 'Research Cards', 'A first taste of research for grades K to 2: a person, place, thing or animal '
+    ('research-cards', 'Research Cards', 'A first taste of research for grades K to 2: a person, place, thing, animal or dinosaur '
      'on two printed pages, a short read with facts on the first and a page for the young researcher on the second.'),
     ('teacher-desk', 'Teacher Desk', 'Helpers for running the room, made for the projector: a timer, classroom sounds, a '
      'noise meter and a group maker.'),
@@ -809,8 +809,12 @@ for sid, label, what in CLOSET:
                 render('closet/printable.html', f'/closet/printables/{i}/', p=dict(id=i, title=ti, blurb=b))
     elif sid == 'research-cards':
         kinds = dict(RESEARCH['kinds'])
-        render('closet/research-cards.html', '/closet/research-cards/', label=label, what=what,
-               groups=[(name, sorted((c for c in RESEARCH['cards'] if c['kind'] == k), key=lambda c: c['title'].removeprefix('The ').lower()))
+        tag_names = {t: n for g in RESEARCH['tags'] for t, n in g['tags']}
+        for c in RESEARCH['cards']:  # the shelf filters by these, so a card with none, or one off the list, stops the build
+            if not c.get('tags') or set(c['tags']) - set(tag_names):
+                raise SystemExit(f"research card {c['id']}: tags {c.get('tags')} are missing or not on the list in data/research-cards.json")
+        render('closet/research-cards.html', '/closet/research-cards/', label=label, what=what, tags=RESEARCH['tags'], tag_names=tag_names,
+               groups=[(k, name, sorted((c for c in RESEARCH['cards'] if c['kind'] == k), key=lambda c: c['title'].removeprefix('The ').lower()))
                        for k, name in sorted(RESEARCH['kinds'], key=lambda kn: kn[1])])  # A to Z, ignoring a leading 'The'
         for c in RESEARCH['cards'] + [dict(id='my-own', kind='', title='', emoji='', read=[], facts=[], words=[], questions=[])]:
             render('closet/research-card.html', f"/closet/research-cards/{c['id']}/", c=c, kind=kinds.get(c['kind'], ''))

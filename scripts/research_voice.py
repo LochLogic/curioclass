@@ -5,7 +5,7 @@ r"""Recorded voice for the research cards' "Read to me" button (page 1), made on
     S:\AI\tts\.venv\Scripts\python.exe scripts/research_voice.py assemble [--ids a,b] [--voice warm-teacher]
 
 Cory asked for a better voice than the browser's and highlights that match (2026-11-04). Each card's page 1 is cut
-into the same blocks the page lights up (title, each paragraph, "Quick facts", each fact, "Words to know", each word
+into the same blocks the page lights up (title, the fact corner, each paragraph, "Quick facts", each fact, "Words to know", each word
 row). Every block is cloned from a bank voice (voices/, scripts/voicebank.py) on the Forge, using the same worker as
 scripts/localvoice.py, then brought back to build/research-voice/<voice>/ (gitignored).
 
@@ -37,6 +37,8 @@ def blocks(c):
     """Page 1's spoken blocks, in page order, as (kind, text). The text splits on spaces into exactly the words the
     page wraps (closet/research-card.html), so word i here is highlight i there."""
     b = [('title', c['title'])]
+    if c.get('corner'):  # dinosaur cards: the fact corner comes before the reading
+        b += [('head', 'Fact corner')] + [('item', f'{k}: {v}') for k, v in c['corner']]
     b += [('para', p) for p in c['read']]
     b += [('head', 'Quick facts')] + [('item', f) for f in c['facts']]
     b += [('head', 'Words to know')] + [('item', f'{w}: {m}') for w, m in c['words']]

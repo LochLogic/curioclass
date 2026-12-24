@@ -10,7 +10,7 @@ teacher_note: Use the group’s actual tally. Keep all four labels, including an
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-What bar graph shows our votes?
+Make a bar graph of our votes.
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">           0  1  2  3  4  5  6  7  8  9  10 11 12 13 14 15 16 
            +--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+

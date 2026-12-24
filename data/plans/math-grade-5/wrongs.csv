@@ -131,3 +131,190 @@ s02-P18-1,480 cubic units,30*16,480,,Multiplies the two volumes. No letter fits.
 s02-P18-2,5 fifths,3+2,5,,Adds the whole number and the numerator. No letter fits.
 s02-P19-1,One of them must be wrong.,,,,Does not see that both cuts fill one solid. No letter fits.
 s02-P21-1,10 cubic inches for the block,5+3+2,10,,Adds the three edges. No letter fits.
+s03-X32,1/3,F(1;3),1/3,I,"Names a part of the small part, not of the whole strip."
+s03-X32,1/10,F(1;7+3),1/10,B,Adds 7 and 3.
+s03-X33,1/13,F(1;4+9),1/13,B,Adds 4 and 9.
+s03-X33,1/4,F(1;4),1/4,I,"Names a part of one column, not of the whole square."
+s03-X33,1/9,F(1;9),1/9,I,"Names a part of one row, not of the whole square."
+s03-X34,6/18,6*F(1;18),6/18,C,Uses the side of a square as its area.
+s03-X34,1/15,F(1;6+9),1/15,B,Adds 6 and 9.
+s03-X35,3/7 meter,F(3;7),3/7,A,The parts are not cut again.
+s03-X35,3/11 meter,F(3;4+7),3/11,B,Adds 4 and 7.
+s03-X35,1/4 meter,F(1;4),1/4,I,"Takes a part of a meter, not of the strip."
+s03-X35,"A story that uses “1/4 meter” of a strip of 3/7 meter, or “3/7 meter” of a strip of 1/4 meter",,,I,"The second fraction is a part of a meter, not of the strip."
+s03-X36,5/8,F(5;8),5/8,A,The eighths are not cut again.
+s03-X36,5/11,F(5;3+8),5/11,B,Adds 3 and 8.
+s03-X37,30/8,30*F(1;8),30/8,C,Uses the side of a square as its area.
+s03-X37,15/12,F(3*5;8+4),15/12,B,Adds 8 and 4.
+s03-X38,28/21,F(4*7;9+12),28/21,B,Adds 9 and 12.
+s03-X38,28/12,F(4*7;12),28/12,A,Keeps only the second denominator.
+s03-X39,16/9,16*F(1;9),16/9,C,Uses the side of a small square as its area.
+s03-X39,Both fractions are called parts of the unit square,,,I,"The first fraction is a part of the rows, not of the whole square."
+s03-E1a,"5 is cut into 3 equal shares, and 7 are taken",,,E,Changes the places of the 3 and the 7.
+s03-E1a,"All five wholes together are labeled 1, and one small part is labeled 1/35",F(1;5*7),1/35,I,Counts all five wholes as one whole.
+s03-E1b1,35/3,F(7;3)*5,35/3,E,Uses 7/3 of 5.
+s03-E1b1,2 with 1 left over,,,E,The last part is not named. E is the letter for any other number.
+s03-E1b1,15/35,F(15;35),15/35,I,Counts all five wholes as one whole.
+s03-E1b2,"Seven shares, or shares of 5/3",,,E,Changes the places of the 3 and the 7.
+s03-E1b2,15 of 35 parts of the whole,,,I,Counts all five wholes as one whole.
+s03-E1c,Only 3/7 of a meter is used in all,,,I,"Takes a part of one meter, not of the 5 meters."
+s03-E1c,7/3 of the ribbon is used,,,E,Changes the places of the 3 and the 7.
+s03-E2a,The sevenths are not cut again,,,A,The cut into fifths is missing.
+s03-E2a,3/5 of the whole meter is marked,,,I,"Takes a part of the meter, not of the strip."
+s03-E2b1,12/7,F(3*4;7),12/7,A,Keeps only the second denominator.
+s03-E2b1,12/12,F(3*4;5+7),12/12,B,Adds 5 and 7.
+s03-E2b2,12,5+7,12,B,Adds 5 and 7.
+s03-E2b2,7,7,7,A,The sevenths are not cut again.
+s03-E2c,"3/5 of a meter is used, or 4/7 of a meter is used",,,I,"Takes a part of a meter, not of the strip."
+s03-E3a,"No side is labeled, or the side is labeled 1/36",,,C,Mixes up the side of a square and its area.
+s03-E3a,"The pieces are not squares, or they leave gaps",,,C,The area of one piece cannot be used.
+s03-E3b1,12,5+7,12,C,Adds the squares along two sides and does not count the squares that cover.
+s03-E3b2,1/6,F(1;6),1/6,C,Uses the side of a square as its area.
+s03-E3c1,35/6,35*F(1;6),35/6,C,Uses the side of a square as its area.
+s03-E3c1,35/12,F(5*7;6+6),35/12,B,Adds 6 and 6.
+s03-E3c2,Meters,,,D,Names a length and not an area.
+s03-E4a1,63/4,F(7;4)*9,63/4,E,Uses 7/4 of 9.
+s03-E4a1,36/63,F(36;63),36/63,I,Counts all nine meters as one whole.
+s03-E4a1,5 with 1 left over,,,E,The last part is not named. E is the letter for any other number.
+s03-E4a2,Seven shares divided into four,,,E,Changes the places of the 4 and the 7.
+s03-E4b,One example given as the reason,,,J,One set of numbers does not show every rope.
+s03-E4b,"a equal shares, and b are taken",,,E,Changes the places of a and b.
+s03-E5a,6/21,F(2*3;7+14),6/21,B,Adds 7 and 14.
+s03-E5a,6/14,F(2*3;14),6/14,A,Keeps only the second denominator.
+s03-E5a,12/14,12*F(1;14),12/14,C,"Uses the side of each square tile, 1/14, as its area."
+s03-E5b,Only one side of the square is cut,,,A,The cut for the first fraction is missing.
+s03-E5c,21 parts and 6 shaded,7+14,21,B,Adds 7 and 14.
+s03-E5c,14 parts and 6 shaded,14,14,A,The square is cut only one way.
+s03-E5c,12 tiles of 1/14,12*F(1;14),12/14,C,Uses the side of each square tile as its area.
+s03-X41a,48/5,F(8;5)*6,48/5,E,Uses 8/5 of 6.
+s03-X41b,6/7,F(3*2;7),6/7,A,The sevenths are not cut again.
+s03-X41b,6/14,F(3*2;7+7),6/14,B,Adds 7 and 7.
+s03-X41b,3/7 of a meter is used,,,I,"Takes a part of a meter, not of the strip."
+s03-X41c,1/5 for one square,F(1;5),1/5,C,Uses the side of a square as its area.
+s03-X41c,8/5,8*F(1;5),8/5,C,Uses the side of a square as its area.
+s03-X41c,Meters for the area,,,D,Names a length and not an area.
+s03-X41d,One example given as the reason,,,J,One length does not show every length.
+s03-X22,"6/11, or 6 ÷ 11",F(6;11),6/11,E,Turns the amount and the number of shares around.
+s03-X22,1/6,F(1;6),1/6,I,Treats the whole line as 1.
+s03-X23,9 × 5 = 45 meters,9*5,45,E,"Takes 9 groups of 5 meters, and not one of 9 equal shares."
+s03-X23,5/45 meter,F(5;45),5/45,I,Counts the parts of all five meters together.
+s03-X23,1/9 meter,F(1;9),1/9,I,"Takes one ninth of 1 meter, and not of 5 meters."
+s03-X24,"5 ÷ 3 for one share, or 8/3 × 5",8*F(5;3),40/3,E,Makes 3 shares and takes 8.
+s03-X24,15/40,F(15;40),15/40,I,Treats all five strips as one whole.
+s03-X25,One tile is 1/5 square unit,F(1;5),1/5,C,Uses the side of the tile as its area.
+s03-X25,"The area is 15/5, or 3",15*F(1;5),15/5,C,Counts 15 tiles as if each were 1/5 square unit.
+s03-X25,The area is 3/5 unit,F(3;5),3/5,D,Gives a length unit for an area.
+s03-X26,"42/7, or 6",42*F(1;7),6,C,Uses the side of the tile as its area.
+s03-X26,One tile is 1/7 square unit,F(1;7),1/7,C,Uses the side of the tile as its area.
+s03-X26,The area is 6/7 unit,F(6;7),6/7,D,Gives a length unit for an area.
+s03-X27,“It cannot be more than 3”,,,H,Takes every fraction to be less than 1.
+s03-X27,27/7 units,F(27;7),27/7,D,Gives a length unit for an area.
+s03-X28,23/8 for the side,F(23;8),23/8,F,Joins the digits of 2 3/8.
+s03-X28,6 + 3/8,6+F(3;8),6 3/8,G,Does not multiply the 3/8 by 3.
+s03-X28,57/8 units,F(57;8),57/8,D,Gives a length unit for an area.
+s03-X29,3 + 3/7 = 24/7,3+F(3;7),24/7,G,Multiplies only the first number in the braces.
+s03-X29,13/7 for the side,F(13;7),13/7,F,Joins the digits of 1 3/7.
+s03-X30,28/9 meters,F(28;9),28/9,D,Gives a length unit for an area.
+s03-X30,“It measures how long the garden is”,,,D,Says that the unit measures a length.
+s03-X30,9/4 × 7 = 63/4,F(9;4)*7,63/4,E,Turns the fraction around.
+s03-X31,"24/7, and then 120/7",F(24;7)|F(24;7)*5,24/7|120/7,F,Joins the digits of 2 4/7.
+s03-X31,90/7 units,F(90;7),90/7,D,Gives a length unit for an area.
+s03-X34,6/324 units,F(6;324),6/324,D,Gives a length unit for an area.
+s04-X42,5 ÷ 1/6 for A and 1/6 ÷ 5 for B,,,C,Turns the total and the divisor around.
+s04-X42,1/5 for A,F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole meter."
+s04-X42,5/6 for B,5*F(1;6),5/6,B,Multiplies 5 and 1/6.
+s04-X42,6 for B,1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X43,1/3,F(1;3),1/3,A,"Names the share as a part of the eighth, and not of the whole."
+s04-X43,3/8,3*F(1;8),3/8,B,Multiplies 3 and 1/8.
+s04-X43,24 for the quotient,3/F(1;8),24,C,Finds 3 ÷ 1/8.
+s04-X43,1/10,F(1;7+3),1/10,I,Counts 7 large parts and 3 small ones.
+s04-X44,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole meter."
+s04-X44,7/4,7*F(1;4),7/4,B,Multiplies 7 and 1/4.
+s04-X44,"28, or a story for 7 ÷ 1/4",7/F(1;4),28,C,Turns the total and the divisor around.
+s04-X44,1/10,F(1;3+7),1/10,I,Counts 3 large parts and 7 small ones.
+s04-X45,4/8,4*F(1;8),4/8,B,Multiplies 4 and 1/8.
+s04-X45,1/32,F(1;8)/4,1/32,C,Finds 1/8 ÷ 4.
+s04-X45,8,1/F(1;8),8,H,Counts the groups in one whole only.
+s04-X46,3/5,3*F(1;5),3/5,B,Multiplies 3 and 1/5.
+s04-X46,"1/15, or a story for 1/5 ÷ 3",F(1;5)/3,1/15,C,Turns the total and the divisor around.
+s04-X46,5,1/F(1;5),5,H,Counts the groups in one whole only.
+s04-X47,1/7 for (a),F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
+s04-X47,7/6 for (a) or (b),7*F(1;6),7/6,B,Multiplies 7 and 1/6.
+s04-X47,"42 for (a), or a story where 7 people share 1/6 meter for (b)",7/F(1;6),42,C,Turns the total and the divisor around.
+s04-X47,6 for (b),1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X47,1/12 for (a),F(1;5+7),1/12,I,Counts 5 large parts and 7 small ones.
+s04-X48,“less than 1” for (a),,,F,"Says that division makes a number smaller. If the quotient is 1/40, it is C."
+s04-X48,8/5 for (a),8*F(1;5),8/5,B,Multiplies 8 and 1/5.
+s04-X48,5/8 for (b),5*F(1;8),5/8,B,Multiplies 5 and 1/8.
+s04-X48,1/40 for (a) and 40 for (b),F(1;5)/8|5/F(1;8),1/40|40,C,Turns the total and the divisor around.
+s04-X48,1/5 for (b),F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole."
+s04-X48,5 for (a),1/F(1;5),5,H,Counts the groups in one whole only.
+s04-X48,1/12 for (b),F(1;7+5),1/12,I,Counts 7 large parts and 5 small ones.
+s04-X49,31/3 for 3 1/3,F(31;3),31/3,D,Joins the 3 and the 1.
+s04-X49,30/8,F(3*10;8),30/8,E,Keeps only the first denominator.
+s04-X49,30/3,F(3*10;3),30/3,E,Keeps only the second denominator.
+s04-X50,20/8 for story A,F(4*5;8),20/8,E,Keeps only one denominator.
+s04-X50,20/7 for story A,F(4*5;7),20/7,E,Keeps only one denominator.
+s04-X50,6/10 for story B,6*F(1;10),6/10,B,Multiplies 6 and 1/10.
+s04-X50,1/60 for story B,F(1;10)/6,1/60,C,Turns the total and the divisor around.
+s04-X50,10 for story B,1/F(1;10),10,H,Counts the tiles in one meter only.
+s04-X51,14/3 for (a),F(7*2;3),14/3,E,Keeps only one denominator.
+s04-X51,14/8 for (a),F(7*2;8),14/8,E,Keeps only one denominator.
+s04-X51,1/3 is kept for (b),F(1;3),1/3,A,"Names the share as one of 3, and forgets the whole liter."
+s04-X51,3/13 for (b),F(1;13)*3,3/13,B,Multiplies 1/13 and 3.
+s04-X51,39 for (b),3/F(1;13),39,C,Turns the total and the divisor around.
+s04-X51,1/15 for (b),F(1;12+3),1/15,I,Counts 12 large parts and 3 small ones.
+s04-X52,7 × 1/8 for (a),7*F(1;8),7/8,G,Picks the largest denominator.
+s04-X52,2 × 1/8 for (a),2*F(1;8),2/8,G,Picks the largest denominator.
+s04-X52,8/7 for (b),8*F(1;7),8/7,B,Multiplies 8 and 1/7.
+s04-X52,7/8 for (b),7*F(1;8),7/8,B,Multiplies 7 and 1/8.
+s04-X52,1/56 for (b),F(1;7)/8,1/56,C,Turns the total and the divisor around.
+s04-E1a1,"Only the ink is drawn, in 4 parts, and the whole liter is missing",,,A,"Names the share as one of 4, and forgets the whole liter."
+s04-E1a1,"4 liters are drawn, each cut into 9",,,C,Turns the total and the divisor around.
+s04-E1a1,8 large parts and 4 small ones are counted as 12,8+4,12,I,Counts pieces that are not equal.
+s04-E1a2,1/4,F(1;4),1/4,A,"Names the share as one of 4, and forgets the whole liter."
+s04-E1a2,"4/9, or 4 × 1/9",4*F(1;9),4/9,B,Multiplies 4 and 1/9.
+s04-E1a2,"36, or 4 ÷ 1/9",4/F(1;9),36,C,Turns the total and the divisor around.
+s04-E1a2,1/12,F(1;8+4),1/12,I,Counts 8 large parts and 4 small ones.
+s04-E1b1,"Only one meter is drawn, with 7 leads",1/F(1;7),7,H,Counts the leads in one meter only.
+s04-E1b1,One seventh of a meter is cut into 5,,,C,Turns the total and the divisor around.
+s04-E1b2,"5/7, or 5 × 1/7",5*F(1;7),5/7,B,Multiplies 5 and 1/7.
+s04-E1b2,"1/35, or 1/7 ÷ 5",F(1;7)/5,1/35,C,Turns the total and the divisor around.
+s04-E1b2,7,1/F(1;7),7,H,Counts the leads in one meter only.
+s04-E2a2,15/9,F(3*5;9),15/9,E,Keeps only one denominator.
+s04-E2a2,15/4,F(3*5;4),15/4,E,Keeps only one denominator.
+s04-E2b2,22/3 for 2 2/3,F(22;3),22/3,D,Joins the 2 and the 2.
+s04-E2b2,11/2 for 1 1/2,F(11;2),11/2,D,Joins the 1 and the 1.
+s04-E2b2,24/2,F(3*8;2),24/2,E,Keeps only one denominator.
+s04-E2b2,24/3,F(3*8;3),24/3,E,Keeps only one denominator.
+s04-E3a,A story for 2 ÷ 1/11,,,C,Turns the total and the divisor around.
+s04-E3b,"Only the 1/11 is drawn, in 2 parts, and the whole meter is missing",,,A,"Names the share as one of 2, and forgets the whole meter."
+s04-E3b,Ten large parts and 2 small ones are counted as 12,10+2,12,I,Counts pieces that are not equal.
+s04-E3b,"2 meters are drawn, each cut into 11",,,C,Turns the total and the divisor around.
+s04-E3c,1/2,F(1;2),1/2,A,"Names the share as one of 2, and forgets the whole meter."
+s04-E3c,2/11,2*F(1;11),2/11,B,Multiplies 2 and 1/11.
+s04-E3c,22,2/F(1;11),22,C,Turns the total and the divisor around.
+s04-E3c,1/12,F(1;10+2),1/12,I,Counts 10 large parts and 2 small ones.
+s04-E3d,"It counts pieces or people, and the story and quotient in 3(a) and 3(c) do not",,,C,Turns the total and the divisor around.
+s04-E4a,A story for 1/9 ÷ 2,,,C,Turns the total and the divisor around.
+s04-E4b,"Only one meter is drawn, with 9 pieces",1/F(1;9),9,H,Counts the pieces in one meter only.
+s04-E4b,One ninth of a meter is cut into 2,,,C,Turns the total and the divisor around.
+s04-E4c,2/9,2*F(1;9),2/9,B,Multiplies 2 and 1/9.
+s04-E4c,1/18,F(1;9)/2,1/18,C,Turns the total and the divisor around.
+s04-E4c,9,1/F(1;9),9,H,Counts the pieces in one meter only.
+s04-E4d,"It measures one share, and the story and quotient in 4(a) and 4(c) do not",,,C,Turns the total and the divisor around.
+s04-E4d,"It is a part of the 2 meters, and the story and quotient in 4(a) and 4(c) do not say so",,,B,Reads the quotient as a fraction of the total.
+s04-X54a,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
+s04-X54a,"70, or 7 ÷ 1/10",7/F(1;10),70,C,Turns the total and the divisor around.
+s04-X54a,1/16,F(1;9+7),1/16,I,Counts 9 large parts and 7 small ones.
+s04-X54a,7/10,7*F(1;10),7/10,B,Multiplies 7 and 1/10.
+s04-X54b,9/6,9*F(1;6),9/6,B,Multiplies 9 and 1/6.
+s04-X54b,6,1/F(1;6),6,H,Counts the ties in one meter only.
+s04-X54b,1/54,F(1;6)/9,1/54,C,Turns the total and the divisor around.
+s04-X54b,“It must be less than 9”,,,F,Says that division makes a number smaller.
+s04-X54b,"“Fewer, because 1/12 is larger”",,,G,Takes a larger denominator for a larger part.
+s04-X54c,23/5 for 2 3/5,F(23;5),23/5,D,Joins the 2 and the 3.
+s04-X54c,39/5,F(3*13;5),39/5,E,Keeps only one denominator.
+s04-X54c,39/7,F(3*13;7),39/7,E,Keeps only one denominator.
+s04-X54d,14/10,F(2*7;10),14/10,E,Keeps only one denominator.
+s04-X54d,14/9,F(2*7;9),14/9,E,Keeps only one denominator.

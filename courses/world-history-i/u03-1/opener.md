@@ -9,6 +9,16 @@ credit: ours
 
 Students learn five words for power. Then they meet Ghana, Mali, Songhai, Axum, the Swahili city-states and Great Zimbabwe, each on its own terms. They ask the unit's question for the first time: was a ruler's power in this age won mainly by trade, by faith or by the sword?
 
+**The last ten minutes of day 30.** Students show what they remember from earlier grades. Print one copy of What do you remember? Three maps for each student, on both sides. Notes and books are away, and the board has no map. Each student works alone, with a pencil.
+
+- **1 minute.** Hand out the sheet. Say, "This is not a grade. Mark the maps, and write short answers. If you do not know, write your best idea."
+- **3 minutes.** Read the Map 1 question aloud, and then students work.
+- **2 and a half minutes.** Read the Map 2 question aloud, and then students work. Say Axum as AHK-soom.
+- **3 minutes.** Everyone turns over. Read the Map 3 question aloud, and then students work. Say Korla as KOR-lah and Khotan as koh-TAHN.
+- **Half a minute.** Collect every sheet.
+
+You may read a question again, or say that an oasis is a green place in a desert. Do not say why a caravan would stop there. Do not go over the answers. Mark the sheets before day 31, in about 13 minutes. The teacher key tells how, and what each miss leads to.
+
 **Before day 31.** Make the section 3.1 pack for each student: Five words for power; Gold, salt and people; Timbuktu: trade, rulers and books; and Two coasts, two times. Each is one sheet, printed on both sides. Mark the readiness check from day 30. Print eight copies of Readiness cards 31.
 
 **Before days 32 to 34.** Print eight copies of the Second try sheet for the day. Print each exit ticket and keep it out of sight until the exit.

@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Fill equal intervals from zero. Hand-rule a grid if necessary. Use the folder counts for the arithmetic fallback.
 ---
-# Single-unit bar grid
+# Folder bars
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -26,5 +26,3 @@ Green  |  |  |  |  |  |  |  |  |
 
 
 Total ______   Difference ______
-
-Invented for practice.
