@@ -1,0 +1,11 @@
+---
+piece: blank
+course: math-grade-5
+unit: 1.2
+version: draft, not yet taught
+credit: ours
+teacher_note: Four sets to a page. Copy 4 pages and cut on the lines, for 15 sets and one spare. Each pair gets one card 1 and one card 2. Collect them and use them again.
+---
+# Data Cards, Day 7
+
+<div style="display:grid;grid-template-columns:1fr 1fr;break-inside:avoid"><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 1</b><br>The base has an area of 50 square inches.<br>The height is 4 inches.</div><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 2</b><br>One edge is 11 feet long.<br>One edge is 2 feet long.<br>One edge is 10 feet long.</div></div><div style="display:grid;grid-template-columns:1fr 1fr;break-inside:avoid"><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 1</b><br>The base has an area of 50 square inches.<br>The height is 4 inches.</div><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 2</b><br>One edge is 11 feet long.<br>One edge is 2 feet long.<br>One edge is 10 feet long.</div></div><div style="display:grid;grid-template-columns:1fr 1fr;break-inside:avoid"><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 1</b><br>The base has an area of 50 square inches.<br>The height is 4 inches.</div><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 2</b><br>One edge is 11 feet long.<br>One edge is 2 feet long.<br>One edge is 10 feet long.</div></div><div style="display:grid;grid-template-columns:1fr 1fr;break-inside:avoid"><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 1</b><br>The base has an area of 50 square inches.<br>The height is 4 inches.</div><div style="border:1.5px solid #000;height:2.05in;padding:.12in;box-sizing:border-box;font-size:15pt;line-height:1.35"><b>Card 2</b><br>One edge is 11 feet long.<br>One edge is 2 feet long.<br>One edge is 10 feet long.</div></div>

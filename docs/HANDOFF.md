@@ -24,6 +24,13 @@ Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Le
 
 The final reader is never the writer.
 
+**Newest: the evening of 2026-12-23.** Every unit plan in the active subjects (1,228) has a passed final read; what is
+left is 16 American Sign Language and 16 Spanish plans, shelved with world languages. One landing carries the eight
+closed grades, ELA 6 unit 3 and days 59 to 62, science 8 unit 2, math 5 units 1 and 2, World Geography I whole, World
+History I unit 3 and the arts signings. Being written on the threads: ELA 6 unit 4, science 8 unit 3, math 5 unit 3 and
+US History I unit 5. The arts thread is finished. Before a landing, also run `scripts/print_check.py` on the changed
+pages and the gate's shared checks; two pull requests failed on these.
+
 **Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
 unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 to 18
 (signed), and ELA 6 units 2 and 3 whole and science 8 unit 2 whole. The Dashboard now shows every written section, and a
