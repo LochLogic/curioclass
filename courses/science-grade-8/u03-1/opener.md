@@ -53,7 +53,7 @@ The power clip is one AA cell of 1.5 volts in a switched holder, with a 10-ohm, 
 - **Six bar magnets** on wooden blocks, with sponges. Three of them move to toy carts for days 51 and 52.
 - **Six coil kits:** 6 meters of wire, a tube, a punched card, a pencil, a paper strip and tape.
 - **Six trays of test things** for day 50, three compasses for day 51 and three lanes for day 52.
-- **To show or copy:** the printed coil record, the repair card, and the right drawings for days 47, 48 and 51.
+- **To show or copy:** the printed coil record, the repair card, and the right drawings for days 47, 48 and 51, and the answers for day 48.
 
 ## Safety
 
