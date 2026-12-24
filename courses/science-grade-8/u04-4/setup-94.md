@@ -40,7 +40,7 @@ Viewers stand beside the lamp or behind it.
 
 - **Box, square to the light.** The white strip stays on the line.
 - **Box, turned.** The strip lands about 1 centimeter to the side. It is still white.
-- **Prism.** On white card 2 is a strip about 1.5 to 2 centimeters wide. It is red at one edge, then yellow and green, and blue at the other. Red is at the left, if you look from the prism to the card. That is nearer to the straight-ahead line. Most lamps make almost no violet.
+- **Prism.** On white card 2 is a strip about 1.5 centimeters wide. It is red at one edge, then yellow and green, and blue at the other. Red is at the left, if you look from the prism to the card. That is nearer to the straight-ahead line. Most lamps make almost no violet.
 
 ## When no colors show
 

@@ -83,7 +83,7 @@ Most lights go off, and the blinds are down. The lights near the door stay on, s
 
 ## Supplies for each table of five
 
-A battery flashlight, set to its narrow beam; two slit cards; a clear plastic prism with three equal sides, 7 centimeters long or more; the sealed box; two white cards; the dark end board from day 88; the base sheet; a hardback book for day 95; a ruler, tape, a tray, a cloth and the class goggles.
+A battery flashlight, set to its narrow beam; two slit cards; a clear plastic prism with three equal sides, 7 centimeters long or more; the sealed box; two white cards; the dark end board, made for day 88; the base sheet; a hardback book for day 95; a ruler, tape, a tray, a cloth and the class goggles.
 
 ## A table with no equipment
 
