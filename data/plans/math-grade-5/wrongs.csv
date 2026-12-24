@@ -682,3 +682,34 @@ s05-X78d,"130, with no equation",,,,No letter. The equation is missing.
 s05-X78d,square meters,,,,No letter. The unit of the area.
 s05-X78d,"3,510 named as a side, with the student’s own product named as the area",,,I,Multiplies the total by the known number.
 s05-X78d,One or two of the three names,,,,No letter. A name is missing.
+s06-X79,7/100 for the fraction,,,B,Uses the wrong place unit.
+s06-X79,7/10 for the fraction,,,B,Counts only the pieces in one part.
+s06-X79,7/110 for the fraction,100+10,110,B,Adds the two numbers of cuts.
+s06-X79,0.07 for the decimal,,,B,Uses the wrong place unit. It earns the mark after 7/100.
+s06-X79,0.7 for the decimal,,,B,Uses the wrong place unit. It earns the mark after 7/10.
+s06-X79,0.0007 for the decimal,,,B,Uses the wrong place unit.
+s06-X79,1/10 in the first blank of (b),,,A,Trades the two comparisons.
+s06-X79,10 in the second blank of (b),,,A,Trades the two comparisons.
+s06-X80,2.64,,,B,Uses the wrong place unit.
+s06-X80,26.4,,,B,Uses the wrong place unit.
+s06-X80,264,,,B,"Counts the strips, with no place unit."
+s06-X80,0.0264,,,B,Uses the wrong place unit.
+s06-X80,Two hundred sixty-four hundredths,,,B,Uses the wrong place unit. It earns the mark after 2.64.
+s06-X80,Two hundred sixty-four tenths,,,B,Uses the wrong place unit. It earns the mark after 26.4.
+s06-X80,"Two hundred sixty-four thousands, or thousand",,,B,Names a whole-number place.
+s06-X80,"Two hundred sixty-four, with no unit",,,B,Leaves out the unit. It earns the mark after 264.
+s06-X80,Zero point two six four,,,B,Says “point” and no unit.
+s06-X81,"5 × 100, 5 × 1 or 2 × 10",,,B,Uses the wrong place unit.
+s06-X81,4 × (1/100),,,B,Uses the wrong place unit.
+s06-X81,4 × 10,,,B,Uses a whole-number place.
+s06-X81,6 × (1/100),,,C,Drops the zero.
+s06-X81,6 × 1000,,,B,Uses a whole-number place.
+s06-X81,"There are no tenths, no thousandths or no hundreds, or the 0 holds one of those places",,,B,Names the wrong place for the 0.
+s06-X81,"The 0 can be left out, or does not matter",,,C,Drops the zero.
+s06-X82,3 for the value,,,B,"Gives the digit, not its value."
+s06-X82,0.03 for the value,,,B,Uses the wrong place unit.
+s06-X82,3 weights,,,B,Counts tenths as hundredths. It earns the mark after 0.03.
+s06-X82,300 weights,,,B,Counts 0.001 weights. It earns the mark after 3.
+s06-X82,1/10 in the first blank of (b),,,A,Trades the two comparisons.
+s06-X82,10 in the second blank of (b),,,A,Trades the two comparisons.
+s06-X82,Ten tenths make one hundredth,,,A,Trades the two places.
