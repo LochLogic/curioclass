@@ -43,7 +43,7 @@ Wrong answers are voiced as "someone might say". No child is the example of a mi
 
 ## Supplies for the section
 
-Two low-strength encased magnets per group, five counted clips, thread, a lean strip and a distance strip, and eye protection for every child. Foil squares on day 21. A comb, wool cloth and tissue bits on day 17. Pots, seeds and mealworm box on day 18. The weather kit on days 17, 18, 21 and 22. Count every magnet and clip out and back. Keep magnets from phones and tablets, and from mouths.
+Two low-strength encased magnets per group, five counted clips, thread, a lean strip and a distance strip, and eye protection for every child. Foil squares on day 21. A comb, wool cloth and tissue bits on day 17. Pots, seeds and mealworm box on day 18. The weather kit on days 17, 18, 21 and 22. Count every magnet and clip out and back. Keep magnets from phones, tablets and medical devices, and from mouths.
 
 ## A room with nothing
 

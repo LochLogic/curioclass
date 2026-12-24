@@ -213,7 +213,9 @@ way:
   close shows whether the debt shrank. At grade close the lead also reads `scripts/spacing.py <course>` (gaps, and
   words taught once and never used again) and logs what it finds in the grade report. The lead also adds the sample read's measures to data/plans/pass-marks.csv
   (`scripts/pass_marks.py add`: days sampled, serious faults a day, wrong keys, tokens a day; a measure not
-  recorded stays blank) and moves the days' version lines (`scripts/day_version.py <course> grade-read <date>`).
+  recorded stays blank) and moves the days' version lines (`scripts/day_version.py <course> grade-read <date>`),
+  then runs `scripts/chain.py regreen day:<course>:<n>` for each day, or every page of the grade shows as changed since
+  its read (missed on math grade 2, 2026-12-23).
 - **Key check:** new day pages and the cleanup make read items unread. After the cleanup, new readers solve every changed
   item, and the course check items (C) if there are any. Every unit must pass again before the retool stop.
 - **Retool:** the grade report's findings go into the kit, and the next grade runs on the new version.
