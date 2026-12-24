@@ -1325,6 +1325,9 @@ english-language-arts-grade-6,4,key,2026-12-23,fail,partial,docs/reviews/english
 english-language-arts-grade-6,4,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23-2.md,english-language-arts-grade-6-u04-20261223-2,
 english-language-arts-grade-6,4,key,2026-12-23,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23-3.md,english-language-arts-grade-6-u04-20261223-3,not settled: s04-A3b
 english-language-arts-grade-6,4,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23-4.md,english-language-arts-grade-6-u04-20261223-4,
+us-history-i,5,key,2026-12-23,fail,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-5.md,us-history-i-u05-20261223-9,"not settled: s05-X73, s05-X75"
+us-history-i,5,key,2026-12-23,fail,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-6.md,us-history-i-u05-20261223-10,not settled: s05-X74
+us-history-i,5,key,2026-12-23,pass,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-7.md,us-history-i-u05-20261223-11,
 math-grade-5,2,key,2026-12-23,fail,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23.md,math-grade-5-u02-20261223-1,not settled: s02-E3a1
 math-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23-2.md,math-grade-5-u02-20261223-2,
 math-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23-3.md,math-grade-5-u02-20261223-3,
@@ -1342,6 +1345,13 @@ math-grade-5,4,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math
 math-grade-2,1,key,2026-12-23,fail,yes,docs/reviews/math-grade-2/answer-key-math-grade-2-u01-2026-12-23.md,math-grade-2-u01-20261223-1,"not settled: s01-X13, s01-X18b"
 math-grade-2,1,key,2026-12-23,incomplete,partial,docs/reviews/math-grade-2/answer-key-math-grade-2-u01-r2-2026-12-23.md,math-grade-2-u01-20261223-2,answer seen before reveal: s01-X13
 math-grade-2,1,key,2026-12-23,pass,yes,docs/reviews/math-grade-2/answer-key-math-grade-2-u01-r3-2026-12-23.md,math-grade-2-u01-20261223-3,
+world-history-i,1,key,2026-12-23,incomplete,yes,docs/reviews/world-history-i/keyread-u01-2026-12-23-1.md,world-history-i-u01-20261223-1,
+world-history-i,1,key,2026-12-23,incomplete,yes,docs/reviews/world-history-i/keyread-u01-2026-12-23-2.md,world-history-i-u01-20261223-3,"s01-P5-4 (practice): the key refuses the envoy of about 92 BCE for Rome and Parthia, but the question never says the link must fall in the shared years"
+world-history-i,1,key,2026-12-23,incomplete,yes,docs/reviews/world-history-i/stamp-read-r2-wh1v-section-1-1-2026-12-23.md,world-history-i-u01-20261223-3,
+world-history-i,1,key,2026-12-24,incomplete,yes,docs/reviews/world-history-i/keyread-u01-2026-12-24-1.md,world-history-i-u01-20261224-1,
+world-history-i,1,key,2026-12-24,incomplete,yes,docs/reviews/world-history-i/keyread-u01-2026-12-24-2.md,world-history-i-u01-20261224-2,
+world-history-i,1,key,2026-12-24,fail,yes,docs/reviews/world-history-i/keyread-u01-2026-12-24-3.md,world-history-i-u01-20261224-4,"not settled: s01-A2a, s01-A5a"
+world-history-i,1,key,2026-12-24,pass,yes,docs/reviews/world-history-i/keyread-u01-2026-12-24-4.md,world-history-i-u01-20261224-5,
 math-grade-2,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-2/answer-key-math-grade-2-u02-close-2026-12-23.md,math-grade-2-u02-20261223-1,
 us-history-i,5,key,2026-12-23,fail,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-5.md,us-history-i-u05-20261223-9,"not settled: s05-X73, s05-X75"
 us-history-i,5,key,2026-12-23,fail,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-6.md,us-history-i-u05-20261223-10,not settled: s05-X74
@@ -1360,3 +1370,13 @@ english-language-arts-grade-6,5,key,2026-12-23,pass,yes,docs/reviews/english-lan
 math-grade-5,C,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-uC-2026-12-23.md,math-grade-5-uc-20261223-1,
 math-grade-5,5,key,2026-12-24,fail,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u05-2026-12-24.md,math-grade-5-u05-20261224-1,not settled: s05-X72
 math-grade-5,5,key,2026-12-24,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u05-2026-12-24-2.md,math-grade-5-u05-20261224-2,
+english-language-arts-grade-6,6,key,2026-12-23,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-23-1.md,english-language-arts-grade-6-u06-20261223-1,not settled: s06-X139a
+english-language-arts-grade-6,6,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-23-2.md,english-language-arts-grade-6-u06-20261223-2,
+english-language-arts-grade-6,6,key,2026-12-24,fail,partial,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-23-3.md,english-language-arts-grade-6-u06-20261223-3,"not settled: s06-P1a, s06-P1h, s06-X143a, s06-X146b; answer seen before reveal: s06-X147a"
+english-language-arts-grade-6,6,key,2026-12-24,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-1.md,english-language-arts-grade-6-u06-20261224-1,
+english-language-arts-grade-6,6,key,2026-12-24,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-2.md,english-language-arts-grade-6-u06-20261224-2,not settled: s06-P2h
+english-language-arts-grade-6,6,key,2026-12-24,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-3.md,english-language-arts-grade-6-u06-20261224-3,"not settled: s06-X151b, s06-X152a"
+english-language-arts-grade-6,6,key,2026-12-24,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-4.md,english-language-arts-grade-6-u06-20261224-4,not settled: s06-P3c2
+english-language-arts-grade-6,6,key,2026-12-24,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-5.md,english-language-arts-grade-6-u06-20261224-5,
+english-language-arts-grade-6,6,key,2026-12-24,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-6.md,english-language-arts-grade-6-u06-20261224-6,not settled: s06-A2b
+english-language-arts-grade-6,6,key,2026-12-24,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u06-2026-12-24-7.md,english-language-arts-grade-6-u06-20261224-7,
