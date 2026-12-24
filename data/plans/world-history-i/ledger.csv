@@ -103,3 +103,20 @@ world-history-i,u01-3,15,case,"the Maurya and the Ptolemies on the timeline, lin
 world-history-i,u01-3,11,material,card of the five checks,days 11 to 13; taken down for day 14,written,
 world-history-i,u01-3,15,material,"timeline strip with three more lanes: Maurya, Ptolemies, Srivijaya",day 15; taped under My timeline,written,
 world-history-i,u01-3,14,none,none,"day 14; the unit check, nothing new",written,
+world-history-i,u02-1,,term,origin band (a bar on a timeline that shows when historians can first trace a tradition),day 16; new; a soft edge means no first year is known,planned,yes
+world-history-i,u02-1,,term,dharma (right duty: how a person should live and treat others),day 17; new; as Hindu pages say it,planned,yes
+world-history-i,u02-1,,term,"karma (actions have results, in this life or a later one)",day 17; new; never birth as worth,planned,yes
+world-history-i,u02-1,,term,covenant (a promise in which both sides take on duties),day 18; review of world-geography-and-ancient-civilizations-i u07-1 day 85 (covenant). Now from a Jewish page,planned,yes
+world-history-i,u02-1,,term,filial piety (the respect and care that children owe their parents),day 18; new; speak up gently when a parent is wrong,planned,yes
+world-history-i,u02-1,,term,"Trinity (one God: Father, Son and Holy Spirit)",day 19; new; most Christians,planned,yes
+world-history-i,u02-1,,term,polytheistic (with several gods: a scholar's word),day 20; review of world-geography-and-ancient-civilizations-i u07-1 day 88 (polytheism). Now with its limits,planned,yes
+world-history-i,u02-1,,term,monotheistic (with one God),day 20; review of world-geography-and-ancient-civilizations-i u07-1 day 88 (monotheism),planned,yes
+world-history-i,u02-1,,term,perspective (where a speaker stands),day 20; used again on day 21,planned,yes
+world-history-i,u02-1,,routine,"four questions of a page: who is speaking, what it teaches, what it asks people to do, who may say it differently",days 17 to 20; used again on day 21,planned,
+world-history-i,u02-1,,routine,a sentence that says whose belief it is: The page says; Many ___ believe,days 17 to 19; present tense,planned,
+world-history-i,u02-1,,model,a town's lantern feast in letters from 300 on: a bar with a soft edge,day 16; made up,planned,
+world-history-i,u02-1,,model,"a walking club's page, two farms with one well, a messenger and a queen, two schools with one first teacher","days 17 to 20; made up, no faith in them",planned,
+world-history-i,u02-1,,case,"six traditions placed in time and on a map, with a followers' view beside each",day 16; the frame is rebuilt from memory on day 20,planned,
+world-history-i,u02-1,,case,E16 to E20 a visitor's captions and labels on the six traditions,exits only,planned,
+world-history-i,u02-1,,text,"Analects, Legge's translation: book 1 chapter 6, book 12 chapters 2 and 22",day 18; three short lines,planned,
+world-history-i,u02-1,,text,"twelve followers' pages, two for each of six traditions, in our words",days 17 to 19; rows 17G to 19D of sources.csv,planned,
