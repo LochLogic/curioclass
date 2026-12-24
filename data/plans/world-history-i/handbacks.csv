@@ -1,6 +1,6 @@
 from_day,to_day,what,where,minutes,error,note
 30,37,s03-R3,warm-up,5,O,"readiness gap R3: water, stops and merchant relays, re-asked with a new route, not marked"
-41,42,s03-X41,warm-up,5,L,day 41 exit: what a court source can and cannot show
+41,42,s03-X41b,warm-up,5,L,day 41 exit: what a court source can and cannot show
 41,42,s03-X41,warm-up,0,A,day 41 exit: dynasty and empire applied together to Mansa Sulayman if many showed A
 42,43,s03-X42-v2,warm-up,5,I,day 42 exit: a producer and a cost on the arrow
 43,44,s03-P42-2-v3 s03-P43-1 s03-P43-2 s03-P43-3,read feedback,5,,"the map product with written feedback, marked after day 43, with the warm-up arrow (P43-1) and the timeline bands (P43-3) in the folder; revised on day 44 and scored as A2 (K2)"

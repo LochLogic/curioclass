@@ -26,7 +26,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-X32** Any two that fit: he taxes goods that pass through Dara; he takes fees in the market towns or makes them send tribute; he buys iron or cloth and sells it on for more; traders pay him to keep the road safe. (I)
 
-**s03-X32b** They were taken by force and lost their freedom. They were listed with goods, to be sold. Accept captured, taken from home, enslaved, or made to walk. The answer must be about people and must name force or lost freedom. The word captives alone is not enough. (J)
+**s03-X32b** They were taken by force and lost their freedom. They were listed with goods, to be sold. Accept captured, taken from home, enslaved, or made to walk. The answer must be about people and must name force, sale or lost freedom. The word captives alone is not enough. (J)
 
 **s03-P32-1** They meet at the desert's edge or at wells and oases, where there is water. Accept that they cross only on certain routes, or travel in groups with camels.
 
@@ -42,7 +42,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-X33** He could use money that he made by trading to pay the copyists, so more books were made or saved. Accept that trade brought him, or paper or books, to the town. (N)
 
-**s03-X33b** Songhai held Timbuktu in 1550. Musa's empire was Mali, and it had lost the town long before. Accept an answer that names Songhai, or one that says Mali held the town in an earlier time. (H)
+**s03-X33b** Songhai held Timbuktu in 1550. Musa's empire was Mali, and it had lost the town long before. Accept an answer that names Songhai, or one that says Mali held the town, or Musa ruled, in an earlier time. (H)
 
 **s03-P33-1** Muslim traders and scholars came to the towns, lived there and taught. Accept marriage, trust between traders of one faith, or a ruler who joined the faith.
 

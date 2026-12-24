@@ -12,9 +12,9 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Day 37
 
-**s03-X37** The new sign names what the war did, such as killing people or destroying the city. It may name safe roads, but it does not say that they made up for the harm. (D)
+**s03-X37** The new sign does not say that safe roads made up for the war. It may say so plainly, or name the harm, such as killing people or destroying the city. It may name safe roads too. A sign that names the harm but still says the roads made up for it is not fair. (D)
 
-**s03-X37b** No. He wrote about a hundred years later, he was not there, or we do not know who counted. Accept any one of these. A sign could say that Sayfi gives the number. (E)
+**s03-X37b** No. He wrote about a hundred years later, he was not there, we do not know who counted, or the number is too large to believe. Accept any one of these. A sign could say that Sayfi gives the number. (E)
 
 **s03-P37-1** Merchants sold it on, one to the next, from town to town. The roads passed by wells and towns because people and animals needed water, food and rest, and traders met there. (O)
 

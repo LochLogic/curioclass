@@ -33,7 +33,7 @@ Your sheet for day 39.
 
 *Some ports that the fleets reached. A simplified sketch by Curio Class, after Natural Earth coastlines. The scale bar is close to true, not exact.*
 
-**Zheng He** came from a Muslim family in southwest China. Ming soldiers captured him when he was ten. He was made a eunuch, which means that his body was cut so that he could never have children. He had to serve a prince, who later became emperor. He rose to lead the emperor's fleets. The first had 317 ships and nearly 28,000 people.
+**Zheng He** came from a Muslim family in southwest China. Ming soldiers captured him when he was about ten. He was made a eunuch, which means that his body was cut so that he could never have children. He had to serve a prince, who later became emperor. Zheng He rose to lead the emperor's fleets. The first had 317 ships and nearly 28,000 people.
 
 **His own stone, 1431.** Zheng He and his companions set up a stone at a temple of the sea goddess, near the port. It lists the voyages.
 
