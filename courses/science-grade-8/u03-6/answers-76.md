@@ -19,4 +19,4 @@ credit: ours
 
 ### Exit ticket, for the teacher to read aloud in the last minute
 
-(a) The net force was changed. The mass stayed the same, and so did the time and the start at rest. (b) 80 joules. The speed is twice as big, so the energy is four times as big, and 4 times 20 is 80.
+(a) The net force was changed. The mass stayed the same, and so did the time and the start at rest. (b) 120 joules. The speed is twice as big, so the energy is four times as big, and 4 times 30 is 120.
