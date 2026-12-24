@@ -26,7 +26,7 @@ rights_checked: "2026-12-23"
 
 5. Nora wrapped four of the cans in paper. She picked up the other two and turned them toward the window. Their sides were round and smooth.
 
-6. “Dented,” she said. “I can't sell a dented can. It's a rule here.”
+6. “Dented,” she said. “I can't sell no dented can. It's a rule here.”
 
 7. “I don't see no dent,” said Abel.
 

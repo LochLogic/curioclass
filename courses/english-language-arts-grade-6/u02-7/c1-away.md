@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 2.7
 version: draft, not yet taught
 credit: ours
-teacher_note: For a student who takes reserve form B. Print one or two. Put the card on numbered envelopes. For day 59 work: 1 story and first leaf, 2 second leaf, 3 article and third leaf, 4 fourth leaf. For day 60 work: 5 scene and editing leaf, 6 paragraph leaf with the model lines face down. A student who missed one day uses day 61. A student who missed both does the first card on day 61 and the second on day 62. Turn the desk away from the talk. After a longer absence, with the unit 2 form B still owed, give only that form on days 61 and 62 and leave this check blank on the record. Days 31 and 57 hold the same reading skills.
+teacher_note: For a student who takes reserve form B. Print one or two. Put the card on numbered envelopes. For day 59 work: 1 story and first leaf, 2 second leaf, 3 article and third leaf, 4 fourth leaf. For day 60 work: 5 scene and editing leaf, 6 paragraph leaf with the model lines face down. A student who missed one day uses day 61. A student who missed both does the first card on day 61 and the second on day 62. Turn the desk away from the talk. After a longer absence, with the unit 2 form B still owed, give only that form on days 61 and 62 and leave this check blank on the record. Days 30, 31 and 57 already hold a score for each of its skills.
 ---
 # Your directions for today
 

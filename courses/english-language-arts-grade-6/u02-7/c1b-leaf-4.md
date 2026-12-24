@@ -38,4 +38,4 @@ ______________________________________________________________________
 
 ______________________________________________________________________
 
-**13.** Your dated writing is already in your folder. There is nothing new to write here.
+**13.** Today's two notes and your council argument are your dated writing. There is nothing new to write here.

@@ -16,7 +16,7 @@ Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against
 | **2.** **He himself swept the step that afternoon.** Accept *Dad himself*, or *himself* at the end. 2 for a subject and *himself*, 1 for a subject alone. |
 | **3.** **they; we.** The verb may be mended too. 2 for both, 1 for one. |
 | **4.** **Mrs. Lund told Mrs. Odell that Mrs. Odell had left her basket in the shop.** Accept Mrs. Lund's exact words: “You left your basket in the shop.” 2 when it can only be Mrs. Odell, 0 when it could still be either woman. |
-| **5.** **Me and the kids; been.** 2 for both, 1 for one. |
+| **5.** **Me and the kids; been.** *Me* alone counts as much as *Me and the kids*. 2 for both, 1 for one. |
 | **6.** **The kids and I have been sleeping at my sister's house since March.** 2 for *the kids and I* and *have been*, 1 for one. |
 
 | **Paragraph leaf** |
