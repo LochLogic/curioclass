@@ -13,7 +13,7 @@ On day 67 students plan a test of the gap. On day 68 three lanes pull magnets ap
 
 ## What to know before you teach
 
-A magnet’s field is weaker farther away, so the pull is weaker across a bigger gap. The first step in the gap takes away much more pull than the next one. Say how the pull changes, and give no formula.
+A magnet’s field is weaker farther away, so the pull is weaker across a bigger gap. The first step in the gap takes away much more pull than the next. Say how the pull changes, and give no formula.
 
 Gravity pulls any two things that have mass toward each other, and it never pushes. Two books pull on each other too weakly for anyone to feel. Earth is so large that we feel its pull. A hand that lifts a book puts energy into the pair of Earth and book.
 
@@ -60,9 +60,9 @@ One cart has one magnet and a rice bag of one magnet’s mass. The other has two
 
 ## A student who was absent
 
-**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. Best is the library or another room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 on day 74.
+**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. Best is the library or another room, before any page goes back. With none, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 on day 74.
 
-**On days 64 and 65.** On day 67 the student writes boxes 1, 3 and 4 of “My electric test” in ten minutes, from the readings of day 66. Score it that night. A student who missed days 64 to 66 has no readings. The test stays “not finished,” and is not a zero.
+**On days 64 and 65.** On day 67 the student writes boxes 1, 3 and 4 of “My electric test” in ten minutes, from the readings of day 66. Score it that night. A student who missed days 64 to 66 has no readings. The test stays “not finished,” not zero.
 
 **No magnetic field test.** The student does it on day 70, at a make-up table 2 meters from the lanes, after a turn at a lane, for 17 minutes. Use day 59’s steps from the unit 3.3 opener: set out 3, steps 2, three dots 2, a weakness 2, a change 3, box 4 3, and put away 1. A helper from the “has it” pile, who also started at a lane, stays for the first eight minutes, or for all of them at the printed field record. Both wear goggles until the magnet is in its tray. Score it that night. If it is still missing, it stays “not finished” on day 73.
 
@@ -75,7 +75,7 @@ One cart has one magnet and a rice bag of one magnet’s mass. The other has two
 
 ## Safety
 
-Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards.” Never ask who has an implant. Anyone may use the printed force record at a table two meters away, with no reason given. Lanes stay 1 meter apart. Count six magnets out and in. Everyone wears goggles while magnets are out on days 68 to 70. On day 67 only you do. Books stay over a mat and never go above 40 centimeters.
+Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centimeters from any medical device in or on the body, and away from phones and cards.” Never ask who has a medical device. Anyone may use the printed force record at a table two meters away, with no reason given. Lanes stay 1 meter apart. Count six magnets out and in. Everyone wears goggles while magnets are out on days 68 to 70. On day 67 only you do. Books stay over a mat and never go above 40 centimeters.
 
 ## After class
 
