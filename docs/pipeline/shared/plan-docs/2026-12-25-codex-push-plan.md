@@ -18,9 +18,9 @@ Codex pool shows its reset.
 
 | Lane | Now | Next | Before its first job |
 |---|---|---|---|
-| math | grade 5, days 110 to 160 | grade 6 | one full read of the unit 8 plan (later.csv L295) |
+| math | grade 5, days 110 to 160 | grade 6 | done 2026-12-24: all ten unit plans pass; writers see later.csv L300 |
 | science | grade 8, days 111 to 160 | biology | land section 5.1 (days 105 to 110), or the lane writes it again |
-| social-studies | World History I, from unit 4 | US History I after it | land World History I unit 2 |
+| social-studies | World History I, from unit 4 | US History I after it | done when PR 1945 merges |
 | ela | grade 7, all 160 days | none | choose the 8 texts still marked "to choose" and check their rights; the Klamath texts need a sensitivity read before days |
 
 About 390 days in the first column. Only math, science, social studies and ELA run: four lanes is what Claude can read.
