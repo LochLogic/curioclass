@@ -213,3 +213,15 @@ from_day,to_day,what,where,minutes,error,note
 86,87,s04-X86 not yet pile,On your own,5,C,"They say what each column does to the ground, for one town."
 81,83,s04-P81-5 idea to test,On your own,4,C,Students write the idea again so that it fits the four lengths.
 85,86,s04-P85-4 counts,On your own,4,,Used with the four new counts to find a mean.
+87,88,s04-X87,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+87,88,s04-X87 not yet pile,On your own,5,C,"They move a pencil around a drawn Sun, and say what each half does in June and in December."
+88,89,s04-X88,Warm-up,2,A,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+88,89,s04-X88 not yet pile,On your own,5,A,"They look at the printed view of place 3, and put a finger on the Moon and one on Earth’s shadow."
+89,90,s04-X89,Warm-up,2,A,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+89,90,s04-X89 not yet pile,On your own,5,A,"They count around the drawing in quarters, and say each shape from new to new."
+90,91,s04-X90,Warm-up,2,B,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+90,91,s04-X90 not yet pile,On your own,5,B,"They look at the side drawings at both heights, and say each time if the Moon is in the shadow."
+91,92,s04-X91,Warm-up,2,,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+91,92,s04-X91 not yet pile,On your own,5,,"They read the fact about the white paper again, and say what the color alone can tell."
+87,89,s04-P87-6 Moon guess,On your own,8,A,"Students mend the guess with the light, the lit half and the path."
+88,89,s04-P88-5 drawing from above,Teach,2,,"A right copy is held up. Students check places 2, 6 and 8."
