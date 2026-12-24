@@ -32,12 +32,24 @@ credit: Adapted from OpenSciEd Unit 8.4, lessons 14, 15 and 16, https://openscie
 ## A student who was absent
 
 - **Day 99.** On the first day back, the student writes the day 99 check sheet for 14 minutes from the bell, in another room with an adult. The student joins a pair as Partners starts, and reads the day 100 card for two minutes. The day 99 card is read in Share, or at home. Your comment comes back at the next opening, and the sheet is mended by day 102.
-- **Days 97 and 98.** The two sheets of day 97 take day 99. The day 99 check sheet comes on day 100, in the same way.
 - **Day 100.** In the day 101 Warm-up, the student mends the check sheet first. Then the student reads the day 100 card in place of the magnet question.
 - **Day 101.** In the day 102 Warm-up, the student reads the day 101 card for five minutes. The card goes away, and the student makes the storyboard with the class. The check sheet is mended in the first three minutes of Partners, or while the class packs up.
-- **Day 102.** On day 103, the student does items 1, 2 and 4 with the class. On day 104, from the bell, the student sits in another room with an adult: the storyboard, 17 minutes; the day 102 card, 6; the car door question of day 102, 2; item 3, 10. The adult asks the three partner questions. The student comes back for the readiness page. A repair card goes home on day 105, with its answers.
+- **Day 102.** On day 103, the student does items 1, 2 and 4 with the class. Keep a sheet 2 for item 3. On day 104, from the bell, the student sits in another room with an adult: the storyboard, 17 minutes; the day 102 card, 6; the car door question of day 102, 2. The adult asks the three partner questions. The student comes back for the exit ticket, when the cards are away, and does the light case. Item 3 takes the first ten minutes of day 105, in another room with an adult, because the card holds some of its answers. A repair card goes home after that, with its answers.
 - **Day 103.** The student takes the whole assessment on day 104 from the bell, for 50 minutes in another room. The adult reads each item aloud once, collects sheet 1 before giving out sheet 2, and listens to item 4. The readiness page takes the first ten minutes of day 105, in the same room. The day 97 sheets and a repair card go home that day.
 - **Day 104.** The student does the readiness page in the first ten minutes of day 105, and gets the day 97 sheets, a card and the day 102 exit ticket.
+
+**Two days in a row.** Only the changes are written here.
+
+| Days | What changes |
+|---|---|
+| 97 and 98 | The two sheets of day 97 take day 99. The day 99 check sheet comes on day 100, as for day 99 alone. Then the student reads the day 99 card in Share. |
+| 98 and 99 | On day 100, the day 98 card takes the Warm-up. The check sheet comes on day 101 from the bell, 14 minutes. The day 99 card goes home. |
+| 99 and 100 | The check sheet comes on day 101 from the bell, 14 minutes. The student reads the day 100 card as Partners starts, and a partner shows run 5. The day 99 card goes home. |
+| 100 and 101 | Both cards take the day 102 Warm-up and Launch, and go away. Then comes the storyboard. The check sheet is mended in the first three minutes of Partners. |
+| 101 and 102 | Day 103 is as for day 102 alone. On day 104, from the bell: the day 101 card, 5 minutes; the storyboard, 17; the day 102 card, 6. Leave out the car door question. Item 3 comes on day 105. |
+| 102 and 103 | On day 104, from the bell: items 1, 2 and 4, 40 minutes, and then the readiness page with the class. On day 105, from the bell: the storyboard, 17, and the day 102 card, 6. Item 3 takes the first ten minutes of day 106. |
+| 103 and 104 | The whole assessment takes day 105 from the bell. The readiness page takes the first ten minutes of day 106. Read it at once, for the groups. |
+| 104 and 105 | The readiness page takes the first ten minutes of day 106. Read it at once, for the groups. |
 
 A check sheet from day 99 that is not mended by day 103 is scored as it is. Show no right answers to the assessment before day 110, so a late student may still take it.
 

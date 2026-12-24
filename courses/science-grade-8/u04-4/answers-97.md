@@ -25,4 +25,4 @@ Show these only after every sheet is collected.
 
 The difference between red and blue is drawn too big.
 
-**(a)** The absorbed energy warms the padding. **(e)** Light can cross empty space. Sound needs a material that shakes. **(f)** Panel X transmits red and absorbs blue.
+**(a)** The absorbed energy goes into the padding, and warms it. **(e)** Light can cross empty space. Sound needs a material that shakes. **(f)** Panel X transmits red and absorbs blue.
