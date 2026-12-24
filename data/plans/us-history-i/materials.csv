@@ -1,5 +1,5 @@
 material,made_day,used_days,kept_in,per,note
-essay 1 folder,77,77 81 84,folder,student,"the P1 packet, every draft, the feedback and the revision notes; kept to day 89"
+essay 1 folder,77,77 81 83 84 85 87 88,folder,student,"the P1 packet, every draft, the feedback and the revision notes; kept to day 89; on days 83, 85, 87 and 88 only the teacher uses it, to read drafts and finals"
 essay 2 folder,88,88 91 92,folder,student,"the P2 packet, every draft, the feedback and the revision notes"
 day 78 source sheet,78,78,folder,student,courses/us-history-i/u05-2/sources-78.md
 day 79 source sheet,79,79 80,folder,student,"courses/us-history-i/u05-2/sources-79.md; Sources D, E and H covered until used; no map until ours is drawn"
@@ -23,3 +23,4 @@ Second try 86,86,86,teacher,room,courses/us-history-i/u05-3/repair-86.md; eight 
 day 87 exit slip,87,87,teacher,student,courses/us-history-i/u05-3/exit-87.md; printed on the back of the exit ticket and handed out only then
 Second try 87,87,87,teacher,room,courses/us-history-i/u05-3/repair-87.md; eight copies
 essay 2 packet,87,87 88 91 92,folder,student,courses/us-history-i/u05-3/essay-2-packet.md; both sides; into the essay 2 folder on day 88
+Exit 86 another way,86,86,teacher,room,"courses/us-history-i/u05-3/exit-86b.md; four copies; same look-fors as s05-X86, key in key.md under Sheets"

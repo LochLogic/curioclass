@@ -7,6 +7,8 @@ credit: Sources are public domain; tables and notes are ours; rights, citations 
 ---
 # Day 83 sources: what the war changed
 
+Old sources say "negro" and "colored." We print the words as they were written. We say "Black."
+
 ## Side 1. In people's lives
 
 **Source A. White Southerners after the war, 1865.** Carl Schurz, a Union general, traveled through the South for

@@ -13,4 +13,4 @@ credit: The Florida line is from a public domain federal report; the rest is our
 
 **Z.** This case is made up. A man has the legal right to vote. Armed men block the road to the polls. What does he have? What does he still need, and from whom?
 
-Answer the question for your letter in your notebook. Leave this sheet on the table.
+Answer the question for your letter in your notebook. Give this sheet back to your teacher.

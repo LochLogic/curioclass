@@ -19,4 +19,4 @@ The report goes on: "An earnest call for help is now made to carry out the plans
 *Receipts*, money taken in. *The latter*, the last ones named: Black Marylanders. *In course of erection*, being built.
 
 **Source I. Robert Brown Elliott, South Carolina.** From the History Office of the House of Representatives. Elliott was a Black lawyer. Voters sent him to the
-United States House in 1870. Later he was speaker of the South Carolina house. He became the state's attorney general after the disputed election of 1876, and was forced from office in May 1877.
+United States House in 1870. Later he was speaker of the South Carolina house. He became the state's attorney general after the disputed election of 1876, and the new Democratic state government forced him out in May 1877.

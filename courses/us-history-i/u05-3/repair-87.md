@@ -13,4 +13,4 @@ credit: ours
 
 **W.** A classmate says, "In 1877 all the troops left the South and the amendments ended." Fix both halves of the sentence.
 
-Answer the question for your letter in your notebook. Use the day 86 sheet. Leave this sheet on the table.
+Answer the question for your letter in your notebook. Use the day 86 sheet. Give this sheet back to your teacher.

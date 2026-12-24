@@ -62,7 +62,7 @@ A good answer: “The essay argues that leaders seceded to protect slavery's fut
 
 ## Day 85
 
-**s05-X85.** The first ended slavery, except as punishment for crime. The next made people born here citizens, with equal protection. The last barred race as a reason to keep someone from voting. Accept them by number or in order. Black Marylanders gave $23,371.14 and built 50 schoolhouses at their own expense, and the Bureau furnished the lumber. Elliott was in the United States House, or was speaker or attorney general in South Carolina. A limit: 30 schoolhouses were not finished, the schools were asking for help, or Elliott was forced from office.
+**s05-X85.** The first ended slavery, except as punishment for crime. The next made people born here citizens, with equal protection. The last barred race as a reason to keep someone from voting. Accept them by number or in order. Black Marylanders gave $23,371.14 and built 50 schoolhouses at their own expense, and the Bureau furnished the lumber. Elliott was in the United States House, or was speaker or attorney general in South Carolina. A limit: 30 schoolhouses were not finished, the schools were asking for help, or Elliott was forced from office. Accept a true limit from the day 85 sheet, such as land taken back.
 
 Look for: three amendments told apart; Black Marylanders gave money or built schools, and the Bureau furnished lumber; an office that Elliott held; a limit from the sources.
 
@@ -136,9 +136,9 @@ A good answer: “The troops went from the statehouse back to camp. We have the 
 
 ## Day 87
 
-**s05-X87.** Rhodes leaned on Pike, a white visitor. Taylor used the lawmakers' own debates and journals, church records, and teachers' letters. A question about what the lawmakers did. Miller lists schools, jails, courthouses, bridges and ferries, which does not fit "most ignorant." A judgment with a reason. Accept that Miller was defending his own side, if the answer still uses what he says.
+**s05-X87.** Rhodes leaned on Pike, a white visitor. Taylor used the lawmakers' own debates and journals, church records, and teachers' letters. A question about what the lawmakers did. Miller lists schools, jails, courthouses, bridges and ferries, which does not fit "most ignorant." A judgment with a reason. Accept that Miller was defending his own side, if the answer still uses what he says. "Holds" is right only for a student who already doubted Rhodes. Do not accept an answer that says these lawmakers were ignorant or unfit, or that calls Pike's insult and Miller's list two equal views.
 
-Look for: whose words Rhodes used and whose Taylor used; a question that the difference raises; Miller's words used to begin an answer; a judgment of Rhodes's account, with a reason.
+Look for: whose words Rhodes used and whose Taylor used; a question that the difference raises; Miller's words used to begin an answer; a judgment that doubts Rhodes's account, with a reason from the sources.
 
 A good answer: “Rhodes used Pike, a white visitor, and Taylor used the lawmakers' own journals. What did these lawmakers get done? Miller says they built schoolhouses and rebuilt bridges, so I trust Rhodes's account less.”
 
@@ -182,15 +182,23 @@ A good answer: “People escaped to the army, and Black soldiers fought. The rig
 
 Look for: two meanings that differ; a fact that fits each.
 
-A good answer: “Failed means it did not reach its goal: most freedpeople never got land. Overthrown means others forced it out: Colfax.”
+A good answer: “Failed means it did not reach its goal: most freedpeople never got land, because President Johnson ordered it given back. Overthrown means others forced it out: Colfax.”
 
-**s05-W88.** A first draft with a defined outcome, a claim, at least three packet records and both historians joined in reasoning, a named inconsistency between sources, and a counterclaim answered in each section. Slavery's end, Black agency and organized white supremacist violence are all present.
+**s05-W88.** A first draft with a defined outcome, a claim, at least three packet records and both historians joined in reasoning, a named inconsistency between sources, and a counterclaim answered in each section. Slavery's end, Black agency and organized white supremacist violence are all present. Do not accept a claim that Reconstruction ended because Black voters or lawmakers were unfit. Faults in a government may be used, with evidence.
 
 Look for: D2.His.16: three records and both historians joined in one argument; D3.3: sources that do not agree are named and dealt with; D4.1: a counterclaim answered in each section; the outcome is defined; achievement, agency, violence and federal choices are all explained.
 
 A good answer: “The draft says that Reconstruction was overthrown but not erased, defines overthrown, sets Grant's message beside the 15th Amendment's promise, uses Du Bois for the schools that lasted, and answers the point that governments made mistakes.”
 
 ## Sheets
+
+**Exit 86, another way.** Score it with the five look-fors of s05-X86, and mark the same column.
+
+1. Klansmen threatened Black voters and leaders, so voting and speaking out were not safe. At Colfax armed white men attacked Black Republicans and took control of the parish by force. In 1877 Hayes ordered the troops from the statehouse to barracks nearby, so the Republican government had no protection.
+2. At least 59 (two officers at the burial) or 62, up to about 80, with one person or group who counted. Accept up to about 150 if it is called disputed.
+3. No. It is an order to move troops, and it names no deal. Do not accept that all troops left the South.
+
+A good answer: “The Klan’s threats made it dangerous to vote. White attackers at Colfax took the parish by force, and 62 to 80 Black men were killed, by the count of two historians. Hayes moved the troops to barracks, so nobody guarded the government. His order says nothing about a deal.”
 
 **Second try 83.** A: No. A state could not keep slaveholders from bringing in the people they enslaved, so the claim breaks. The pamphlet leaves out slavery. H: The constitution was, by the men who made the Confederacy, in 1861. The pamphlet came more than forty years later, so the two are not equal evidence.
 

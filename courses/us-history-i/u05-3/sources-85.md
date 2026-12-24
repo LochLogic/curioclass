@@ -33,7 +33,8 @@ credit: Sources are public domain; tables and notes are ours; rights, citations 
 
 **What came of the exception.** In the 1870s and 1880s, prison officials leased more and more prisoners to planters and
 other businesses. The law allowed it, because the 13th Amendment leaves out people convicted of a crime. Police and
-courts were used to press Black people into this work.
+courts were used to press Black people into this work. Most leased prisoners were Black, and they lived in inhumane
+conditions.
 
 **Source D. The people of Edisto Island, South Carolina, October 1865.** In January 1865 General Sherman had set aside land
 on this coast for freedpeople. Then President Johnson ordered it given back to the men who had owned it. Henry Bram, Ishmael

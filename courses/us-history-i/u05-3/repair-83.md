@@ -11,4 +11,4 @@ credit: ours
 
 **H.** A classmate says, "The pamphlet and the constitution are two views, so both have a point." Which one was written by the men who made the Confederacy, as they made it? What does that do to the classmate's idea?
 
-Answer the question for your letter in your notebook. Leave this sheet on the table.
+Answer the question for your letter in your notebook. Give this sheet back to your teacher.

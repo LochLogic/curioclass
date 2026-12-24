@@ -20,16 +20,16 @@ left him unable to walk. On the night of May 5, 1871, six men in disguise dragge
 > kill me; but if I did not they would come back the next week and kill me.
 
 *It*, a Republican newspaper that he took. *A card*, a public notice. *Renouncing*, giving up. Here *republicanism* means backing the
-Republican Party. Hill lived. He made plans to move to Liberia, in Africa.
+Republican Party. Hill lived. Later in 1871 he left for Liberia, in Africa, with many of his neighbors.
 
 **What the federal government did.** Congress passed laws in 1870 and 1871 to protect voters. In October 1871 President
 Grant sent troops to arrest Klansmen in part of South Carolina. They held more than 600 men by the end of the year. A
-grand jury, most of its members Black, charged them. This broke the Klan there. But the effort soon stopped, and more than 1,200 cases were still waiting at the end of 1872.
+grand jury, most of its members Black, charged them. This broke the Klan there. But the effort soon stopped, and 1,188 cases were still waiting after the last trials of November 1872.
 
 **Colfax, Louisiana, Easter Sunday, April 13, 1873.** Two sides claimed to have won the state election of 1872. Black Republicans,
 led by William Ward, a former army sergeant, had gathered at the Colfax courthouse to defend the officials they had voted for. About 140
 armed white men, led by former Confederate officers, attacked with rifles and a cannon. They killed men who were running away. That night
-they killed prisoners. At most three white men died. Three attackers were convicted, and the Supreme Court threw out those convictions in 1876.
+they killed prisoners. Among the dead were Alexander Tillman, 30, Mack Brown, 63, and Shadrick Johnson, 17. At most three white men died. Three attackers were convicted, and the Supreme Court threw out those convictions in 1876.
 
 <div style="page-break-before:always"></div>
 
@@ -45,7 +45,7 @@ they killed prisoners. At most three white men died. Three attackers were convic
 | A sign that Louisiana put up, which called it a "riot" | 1951 | 150 |
 | Historians David Ballantyne and Charles Lane, who checked every list | 2026 | between 62 and 80 |
 
-Other writers still give numbers up to about 150.
+Other writers still give numbers up to about 150. The sign came down in 2021. In 2023 the town got a memorial that names 57 of the dead.
 
 **1876 to 1877.** By 1876, Republican governments were left in only three Southern states. In two of them, South Carolina and Louisiana, both
 parties claimed to have won in 1876, and federal troops stood guard at or near the statehouses. Both parties also claimed the presidency. In 1877 an Electoral

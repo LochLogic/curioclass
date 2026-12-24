@@ -23,7 +23,7 @@ to support it. We read him to see how a false idea and a narrow choice of source
 
 - laws and reports of Congress, and letters of presidents and senators
 - Northern newspapers, and books by Northern travelers
-- memoirs by white Southerners, three of them women from slaveholding families
+- memoirs by white Southerners, three of them women from slaveholding families; he warned readers not to take these three "too seriously"
 - one history by a Black writer, George Washington Williams, for the story of Black people
 - one book by a Black officeholder, John Wallace of Florida, which Dunning called "crude and untrustworthy"
 
