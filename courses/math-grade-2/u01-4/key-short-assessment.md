@@ -11,6 +11,8 @@ Your first answer stays. Write a change beside it in your second color.
 
 Check your equation and □. If □ is right but your equation is different, circle the story number. Your teacher will look at it.
 
+Then write two numbers at the top of your packet: stories right at first, and sums right at first.
+
 ## Stories 1 to 10
 
 | Story | Equation | □ |
