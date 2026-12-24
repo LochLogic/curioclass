@@ -78,3 +78,47 @@ s01-P7-1,9 + 11 × 4 = 53,9+11*4,53,F,The sum has no grouping.
 s01-P10-1,5 + 15 × 6 = 95,5+15*6,95,F,The sum has no grouping.
 s01-P12-1,33 cubic units,,,B,Leaves out the empty place.
 s01-P11-1,"B, because it is longer.",,,,"Compares length, not cubes. Count the cubes in each layer. No letter fits."
+s02-X15,2/14 meter,F(2;14),2/14,C,Counts the parts of both strips together.
+s02-X15,"7/2 meters, or 7 ÷ 2 = 7/2",F(7;2),7/2,A,Turns the amount and the people around.
+s02-X15,"2/7, with no unit",,,C,The whole is not named.
+s02-X16,Drawing B,,,D,Counts the pieces and not the amounts.
+s02-X16,Both drawings,,,D,Accepts unequal amounts as equal shares.
+s02-X16,The 2 counts the people,,,E,Gives the people to the numerator.
+s02-X17,11 ÷ 6 = 11/6 meters,F(11;6),11/6,A,Turns the amount and the people around. The point is between 1 and 2.
+s02-X17,"A point past 1, at the sixth of 11 parts from 0 to 2",F(12;11),12/11,C,"Cuts the whole line from 0 to 2 into 11 parts, and not the space from 0 to 1."
+s02-X17,"6/11, with no unit",,,C,The whole is not named.
+s02-X18,7 1/29 is kept,7+F(1;29),7 1/29,B,Uses the total as the denominator.
+s02-X18,7 with 1 left over,,,G,The last liter is not shared.
+s02-X18,28 and 32,,,F,"Gives liters for all the groups, not for one share."
+s02-X18,8 and 9,,,F,The share is less than 8.
+s02-X19,12 ÷ n = 12/19 is kept,F(12;19),12/19,A,The amount and the people stay turned around.
+s02-X19,n = 19,,,E,Takes the number of strips for the number of people.
+s02-E1a,b/a,,,A,Turns the wholes and the people around.
+s02-E1a,One example given as the reason,,,H,One pair of numbers does not show every pair.
+s02-E1b,One example given as the reason,,,H,One pair of numbers does not show every pair.
+s02-E2a,Shares with different total amounts,,,D,Counts pieces and not amounts.
+s02-E2a,A label that says 5/8 of all the ribbon,,,C,"The fraction is of 1 meter, not of all 5 meters."
+s02-E2a,"Fifths, for 8 meters and 5 people",,,A,Draws the amount and the people turned around.
+s02-E2b,8 ÷ 5 = 8/5 meters,F(8;5),8/5,A,Turns the amount and the people around.
+s02-E2b,5/40 meter,F(5;40),5/40,C,Counts the parts of all five strips together.
+s02-E2b,"5/8, with no unit",,,C,The whole is not named.
+s02-E2c1,1 and 2,,,F,"The share is less than 1. If the student’s own share is 8/5, this pair fits it and counts."
+s02-E2c2,No reason about the two numbers,,,F,The share is not compared with whole numbers.
+s02-E3a1,6 ÷ 17 = 6/17,F(6;17),6/17,A,Turns the amount and the groups around.
+s02-E3a2,2 5/17 kilograms,2+F(5;17),2 5/17,B,Uses the total as the denominator.
+s02-E3a2,2 with 5 left over,,,G,The last 5 kilograms are not shared.
+s02-E3a2,17/6 kilograms,,,B,The mixed number is not given.
+s02-E3a2,"2 5/6, with no unit",,,C,The whole is not named.
+s02-E3b,"6 × 2 = 12, with 5 left",6*2,12,G,The part that is left is not in the share.
+s02-E3c1,3 and 4,,,F,The share is less than 3.
+s02-E3c1,12 and 18,,,F,"Gives kilograms for all the groups, not for one share."
+s02-E3c2,No reason about the two numbers,,,F,The share is not compared with whole numbers.
+s02-X21a,14 ÷ 9 = 14/9,F(14;9),14/9,A,Turns the amount and the people around.
+s02-X21a,The 9 counts the people,,,E,Gives the people to the numerator.
+s02-X21b,3 4/31 kilograms,3+F(4;31),3 4/31,B,Uses the total as the denominator.
+s02-X21b,3 with 4 left over,,,G,The last 4 kilograms are not shared.
+s02-X21b,4 and 5,,,F,The share is less than 4.
+s02-X21c,3/21,F(3;21),3/21,C,Counts the parts of all the strips together.
+s02-X21c,Shares with different total amounts,,,D,Counts pieces and not amounts.
+s02-X21d,One example given as the reason,,,H,One number does not show every number.
+s02-X21d,10/a,,,A,Turns the sandwiches and the people around.
