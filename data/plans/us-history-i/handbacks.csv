@@ -17,10 +17,9 @@ from_day,to_day,what,where,minutes,error,note
 81,84,essay 1 draft 2 and revision note s05-W81 s05-X81,warm-up,2,I,"feedback written during days 82 and 83, 14 drafts a day by the count in the section 5.3 opener, returned in day 84's warm-up"
 82,83,s05-X82,own,5,H,Second try 83 in a small group for errors A and H; the warm-up holds the amendments question
 82,87,s05-X82,teach,0,H,the question-and-investigate move returns for historians' accounts
-84,89,essay 1 final (P1),items,0,,scored as components with the assessment
 88,91,essay 2 draft 1 with written feedback,warm-up,5,I,two school days later; read on days 88 to 90 by the table in s05.md
-89,90,day 89 items,opening,5,,"feedback returned, then groups"
-91,92,"essay 2 draft 2, one-criterion feedback",warm-up,5,I,"written feedback on one criterion, ten drafts read in class and 18 that evening; the final carries over the unchanged parts of draft 2"
+89,90,day 89 items,opening,5,,"one letter from items 2, 3 and 7 sets the group; students mark items 1 and 6 with the class key; collected again at the end"
+91,92,"essay 2 draft 2, one-criterion feedback",warm-up,3,I,"written feedback on one criterion, ten drafts read in class and 18 that evening; the final carries over the unchanged parts of draft 2"
 83,84,s05-X83,warm-up,0,AL,"handed back with its letter; the small group waits for day 85, since day 84 is writing time"
 83,85,s05-X83,own,5,AL,Second try 85 in a small group
 83,85,s05-P83-1,own,0,Z,"on the same slip: the three amendments, for students who missed the day 83 warm-up"
@@ -28,6 +27,10 @@ from_day,to_day,what,where,minutes,error,note
 85,86,s05-X85,own,5,F,"Second try 86 in a small group for errors F, AF and Z"
 86,87,s05-X86,own,5,U,"Second try 87 in a small group for errors U, R and W"
 87,88,s05-X87,warm-up,1,H,handed back; the teacher confers first with students marked H
-84,90,s05-W84,feedback,0,I,"the scored final, back with the unit check; read on days 84 to 89 by the table in the section 5.3 opener, none on the evening of day 89"
+84,90,s05-W84,opening,2,I,"the scored final; read on days 84 to 89 by the table in the section 5.3 opener, none on the evening of day 89"
 88,91,s05-W88 s05-X88,warm-up,0,G,"returned with draft 1 and its written feedback, since day 89 is the unit check"
 86,88,"Exit 86, another way",warm-up,0,U,for a student who passed or stepped out on day 86; scored with the look-fors of s05-X86
+89,96,"day 89 items, whole paper",opening,0,,"items 4, 5 and 8 and the rest are scored on days 91 and 92; back with the essay 2 final"
+90,91,s05-X90,own,0,AG,sorted in class on day 91 and handed back in the same part
+91,92,s05-X91,warm-up,0,I,read with draft 2
+92,96,s05-X92 s05-W92,opening,0,AD,exits sorted in class on day 93; finals read on days 93 to 95 while students take the mid-year check
