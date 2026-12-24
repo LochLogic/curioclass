@@ -20,7 +20,7 @@ Show one question at a time. Each wrong answer has its letter beside it. A blank
 - **Question 1.** 15/7, or 2 1/7. I for 15/35. E for 35/3, for 2 with 1 left over and for any other number.
 - **Question 2.** 12/35. B for 12/12. A for any other number.
 - **Question 3, the squares.** 35 squares, and 1/36. If the squares are smaller, 140 and 1/144 are right, and so is any pair that makes 35/36. C for any other number.
-- **Question 3, the equation.** 5/6 × 7/6 = 35/36, or 35 × 1/36 = 35/36. B for 35/12. C for any other answer.
+- **Question 3, the equation.** 5/6 × 7/6 = 35/36, or 35 × 1/36 = 35/36. With smaller squares, 140 × 1/144 = 140/144 is right too. B for 35/12. C for any other answer.
 - **Question 3, the unit.** Square meter. D for meter. An x and no letter if there is no unit, or if it says only square units.
 - **Question 4.** 36/7, or 5 1/7. I for 36/63. E for any other number.
 - **Question 5.** 6/98, or 3/49. B for 6/21. C for 12/14. A for any other number.
