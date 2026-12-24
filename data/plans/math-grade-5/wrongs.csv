@@ -303,7 +303,7 @@ s04-E4c,2/9,2*F(1;9),2/9,B,Multiplies 2 and 1/9.
 s04-E4c,1/18,F(1;9)/2,1/18,C,Turns the total and the divisor around.
 s04-E4c,9,1/F(1;9),9,H,Counts the pieces in one meter only.
 s04-E4d,"It measures one share, and the story and quotient in 4(a) and 4(c) do not",,,C,Turns the total and the divisor around.
-s04-E4d,"It is a part of the 2 meters, and 4(c) is not 2/9",,,B,Reads the quotient as a fraction of the total.
+s04-E4d,"It is a part of the 2 meters, and the story and quotient in 4(a) and 4(c) do not say so",,,B,Reads the quotient as a fraction of the total.
 s04-X54a,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
 s04-X54a,"70, or 7 ÷ 1/10",7/F(1;10),70,C,Turns the total and the divisor around.
 s04-X54a,1/16,F(1;9+7),1/16,I,Counts 9 large parts and 7 small ones.
