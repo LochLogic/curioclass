@@ -66,7 +66,8 @@ def upstream(days, items):
         parts = ['\x1f'.join('%s=%s' % (k, r[k]) for k in sorted(r) if k and r[k])]   # a blank new column: no change
         for it in sorted(by.get(d, []), key=lambda x: x.get('item_id', '')):
             parts.append('\x1f'.join('%s=%s' % (k, it[k]) for k in sorted(it) if k and it[k] and k != 'skill'))   # skill ids are a tag, not day content
-        out[d] = hashlib.sha1('\x1e'.join(parts).encode('utf-8')).hexdigest()[:16]
+        text = '\x1e'.join(parts).replace('\r\n', '\n')   # a Windows checkout ends lines inside a cell with CRLF; same mark on both
+        out[d] = hashlib.sha1(text.encode('utf-8')).hexdigest()[:16]
     return out
 
 
@@ -232,6 +233,8 @@ def self_test():
     h1 = upstream(a, it)
     h2 = upstream(a, [{'item_id': 's01-X1', 'day': '1', 'answer': '5'}])
     check('upstream mark: a changed key changes only its day', h1[1] != h2[1] and h1[2] == h2[2])
+    check('upstream mark: line endings inside a cell do not count',
+          upstream([{'day': '1', 'note': 'a\r\nb'}], []) == upstream([{'day': '1', 'note': 'a\nb'}], []))
     m = LINE.search('day: 1\r\nversion: draft 1, not yet taught\r\nunit: 1\r\n')
     check('a CRLF version line is read without its line end', bool(m) and m.group(1) == 'draft 1, not yet taught')
     print('day_version self-test: %s' % ('all passed' if ok else 'FAILED'))

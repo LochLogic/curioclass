@@ -24,7 +24,7 @@ On day 20 check the ball placement. On day 21 read both places together. On day 
 
 ## Day 21
 
-- **X21** asks: Invented for practice. Pip's toy car rolled off a card ramp and stopped short of its garage square. Say the problem in one sentence: The car stops ___. We want it to ___.
+- **X21** asks: Invented for practice. Pip's toy car rolled off a card ramp. Look at where the car stopped and at its garage square. Say the problem in one sentence: The car stops ___. We want it to ___.
   - Answer: The car stops short of the garage square. We want it to reach the garage.
   - Wrong: Says build a longer ramp instead of stating the problem. (error A, starts to build before finding out)
   - Wrong: Says what color the car is. (no letter, a fact the problem cannot use; no register letter fits, record not yet seen, or shown with help after a prompt)
@@ -54,7 +54,7 @@ On day 20 check the ball placement. On day 21 read both places together. On day 
 
 ## Day 24
 
-- **X24a** asks: Invented for practice. Pip's toy truck rolled straight past a card bumper that sat beside its path, and missed the garage square. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___.
+- **X24a** asks: Invented for practice. Pip's toy truck missed the garage square. Look at the truck's path and at the card bumper. Say what to change about the bumper so the truck turns into the garage: I move the bumper ___ because the picture shows ___.
   - Answer: Move the bumper onto the truck's path so the truck touches it, because in the picture the truck went by without touching.
   - Wrong: I move the bumper closer to the path, with a gap. (error D, a nearby bumper is taken as the cause of the turn)
   - Wrong: Says make the truck go faster. (no letter, changes the truck, not the bumper; no register letter fits, record not yet seen, or shown with help after a prompt)

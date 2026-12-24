@@ -42,16 +42,16 @@ Day 35. Touch one bush. Name the food and keep a finger on the food pictured.
 
 ## Day 34
 
-- **X34a** asks: Invented for practice. Cards: a goat eating grass and a sunflower being watered. Touch the one that eats.
+- **X34a** asks: Invented for practice. Two cards: a goat and a sunflower. Look at what is happening on each card. Touch the one that eats.
   - Answer: The goat. Touching the sunflower, as in it is eating the water, is error C.
   - Wrong: Touches the sunflower and says it is eating the water. (error C, treats a watered plant as eating)
-- **X34b** asks: Invented for practice. A cow with hay and a cat with fish. Do the cow and the cat eat the same? Touch yes or no, then show me how you know.
+- **X34b** asks: Invented for practice. Two cards: a cow and a cat, each with its food. Do the cow and the cat eat the same? Touch yes or no, then show me how you know.
   - Answer: No: the cow eats hay and the cat eats fish. Touching yes is error D.
   - Wrong: Touches yes: the cow and the cat eat the same. (error D, misses the different foods)
 
 ## Day 35
 
-- **X35a** asks: Invented for practice. Two bushes on a hillside: one stands in the open sun with full green leaves, and one stands under a thick roof of branches with a few pale leaves. Touch the bush that gets the light it needs.
+- **X35a** asks: Invented for practice. Two bushes on a hillside. Look at where each bush stands and at its leaves. Touch the bush that gets the light it needs.
   - Answer: The bush in the open sun. A miss is not yet seen, no letter. This is the section 4.1 exit.
 - **X35b** asks: Invented for practice. Same hillside cards. The chipmunk eats seeds. Tell me what the hiker eats.
   - Answer: A sandwich: the hiker eats something different from the chipmunk. Saying seeds, the same as the chipmunk, is error D.

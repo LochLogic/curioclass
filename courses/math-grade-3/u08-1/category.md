@@ -32,6 +32,6 @@ Show all the names your tests support on the tilted card.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="20mm" viewBox="0 0 160 20" role="img" aria-label="Work space" fill="none" stroke="black" stroke-width=".55"><rect x="1" y="1" width="158" height="18"/></svg>
 
-Draw another quadrilateral with marks proving it falls outside all three smaller groups.
+Draw another shape from the larger group with marks proving it falls outside all three smaller groups.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="46mm" viewBox="0 0 160 46" role="img" aria-label="Work space" fill="none" stroke="black" stroke-width=".55"><rect x="1" y="1" width="158" height="44"/></svg>

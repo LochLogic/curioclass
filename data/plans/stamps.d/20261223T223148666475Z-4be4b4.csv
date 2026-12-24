@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:theater-grades-9-to-12:18,docs/courses/theater-grades-9-to-12/s18.md,9f5bf232d036f92d,2026-12-23,docs/reviews/theater-grades-9-to-12/stamp-read-theater-18-final.md,Claude final read (Opus 5.6),pass,,docs/courses/theater-grades-9-to-12/s18.md@9f5bf232d036f92d,ss:theater-grades-9-to-12=data/plans/theater-grades-9-to-12/days.csv@eea773922ad21145; docs/courses/theater-grades-9-to-12/scope-and-sequence.md@5809caa5a9b17591,,final

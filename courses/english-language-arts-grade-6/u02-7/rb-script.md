@@ -12,7 +12,7 @@ teacher_note: Reserve form B. Keep it sealed, and never set it beside form A. Te
 
 Read at a steady talking pace, about 40 seconds. Wait half a minute while students write, and then read it again.
 
-I ask the council to trial one-hour turns at the shared workbench instead of two-hour turns. In our invented job log yesterday, six of eight jobs finished in under fifty minutes. Most recorded jobs therefore fitted within an hour. The other two needed longer, so retain a way to request an exception. Keep a job log during the trial so we can decide whether the limit fits later work. Shorter turns will guarantee that every tool lasts twice as long. Please approve the trial, exceptions and log.
+I ask the council to try one-hour turns at the shared workbench instead of two-hour turns. In our invented job log yesterday, six of eight jobs finished in under fifty minutes. Most recorded jobs therefore fit within an hour. The other two needed longer, so retain a way to request an exception. Keep a job log during the trial so we can decide whether the limit fits later work. Shorter turns will guarantee that every tool lasts twice as long. Please approve the trial, exceptions and log.
 
 **After the second reading, say:** “Now finish your table.” Repeat no single line, and answer no question about what was said.
 

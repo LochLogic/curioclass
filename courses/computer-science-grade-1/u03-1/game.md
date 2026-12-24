@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Read the game story. Keep the whole page covered until the fresh tries. Give the last two rows only to a child retrying birth date. Cover the word prompt until marks are secure.
+teacher_note: Read each label with its picture. Keep the whole page covered until the fresh tries. Give the last two rows only to a child retrying birth date. Cover the word prompt until marks are secure.
 ---
 # Game record
 

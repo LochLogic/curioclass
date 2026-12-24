@@ -7,14 +7,14 @@ credit: ours
 ---
 # Exit cards, days 44 to 48
 
-Use as a read-aloud guide. Draw the pictures described below on separate cards in advance. Keep later pictures hidden. Arrange choices in the order named. Use a small group of curved lines for a warm mark. Say these are invented for practice. Read each prompt exactly once. Everyone decides privately, then shows on signal. Accept pointing toward a picture for touching it. Read the actions below without modeling an answer. Keep each display up through the scan. Record every child before the next prompt. Allow one second per child for each scan.
+Use as a read-aloud guide. Draw the pictures described below on separate cards in advance. Keep later pictures hidden. Arrange choices in the order named. Use a small group of curved lines for a warm mark. Draw two marks as two separate groups with a clear gap between them. Say these are invented for practice. Read each prompt exactly once. Everyone decides privately, then shows on signal. Accept pointing toward a picture for touching it. Read the actions below without modeling an answer. Keep each display up through the scan. Record every child before the next prompt. Allow one second per child for each scan.
 
 ## Day 44: soil by a wall
 
 **Everyone shows.** Point to a cause on the display and hold up its number from left to right. Say the prediction and lower, raise or level a hand to show the change in warmth.
 
 **Picture.** Two drawings of one patch of soil beside a wall. In the first the wall's shadow lies over the soil. In the second the soil is in the open with a warm mark over it. Three cards: sunlight on the soil (rays reaching it), the wall, a clock.
-**Spoken 44a.** "Invented for practice. A patch of soil by a wall is in the wall's shade in one picture, then in the sun with a warm mark in the next. Cards: sunlight on the soil, the wall, a clock. Touch the card that shows what made the soil warmer."
+**Spoken 44a.** "Invented for practice. Two pictures of the same patch of soil by a wall, first and later. The mark shows that the soil is warmer in the later picture. Cards: sunlight on the soil, the wall, a clock. Touch the card that shows what made the soil warmer."
 **Spoken 44b.** "Same pictures. If the wall shade came back over the soil, what would the soil feel like? Say it."
 
 ## Day 45: Pip's bowls and the sand pairs
@@ -28,12 +28,12 @@ Use as a read-aloud guide. Draw the pictures described below on separate cards i
 
 ## Day 46: rooftop water and a rock card
 
-**Everyone shows.** Say the sentence while indicating a tub with one hand. Use the other to show what sunlight does to the water. Then point to two rocks. Mirror the grid with both hands, one finger for each rock chosen.
+**Everyone shows.** Say the sentence while indicating a tub with one hand. Use the other to act out the end of your sentence. Then point to two rocks. Mirror the grid with both hands, one finger for each rock chosen.
 
-**Picture 46a.** A rooftop with two tubs of water, one in the sun and one in a shadow. Caption read aloud: "The sunny water was warmer."
-**Spoken 46a.** "Invented for practice. A rooftop card shows a tub of water in the sun and a tub of water in the shade. The caption, read aloud, says the sunny water was warmer. Say the sentence: The ___ tub was warmer, so the sun warms ___ too."
-**Picture 46b.** Draw two rows, early above late. Put the sunny rock on the left and the shaded rock on the right in each row. Caption read aloud: "Both were warmer later. At each look the sunny rock was warmer than the shaded rock."
-**Spoken 46b.** "Invented for practice. A rock card shows a sunny rock and a shaded rock, each at an early look and a later look. Both are warmer later, and the sunny rock is warmer than the shaded rock at each look. Touch the two rocks to compare to see what the sun did."
+**Picture 46a.** A rooftop with two tubs, one in the sun with a warm mark over it and one in a shadow with no mark. Draw the water plainly in both tubs, with a ripple line near the rim. No caption: the child reads the mark. Not read aloud: for a child who cannot see the card, say "Both tubs hold water. The tub in the sun has a warm mark. The tub in the shade has none."
+**Spoken 46a.** "Invented for practice. A rooftop card shows two tubs, put out at the same time. Look at what is in the tubs, where each tub stands and at the warm mark. Say what you see and what it shows: The ___ tub was warmer. That shows ___."
+**Picture 46b.** Draw two rows, early above late. Put the sunny rock on the left and the shaded rock on the right in each row. Early row: one warm mark over the sunny rock, none over the shaded rock. Later row: two warm marks over the sunny rock, one over the shaded rock. Draw a small sun over the sunny rock and a shadow over the shaded rock in both rows. Caption read aloud: "Both were warmer later."
+**Spoken 46b.** "Invented for practice. A rock card shows a sunny rock and a shaded rock. The top row is an early look. The bottom row is a later look. Both are warmer later. Touch the two rocks to compare to see what the sun did."
 
 ## Day 47: awnings over a clay path
 
@@ -50,6 +50,6 @@ Use as a read-aloud guide. Draw the pictures described below on separate cards i
 **Picture 48a.** A wooden garden step in the sun on the left and a matching step in the shade on the right, set out together. No warm marks.
 **Spoken 48a.** "Invented for practice. A wooden garden step sits in the sun, and the same kind of step sits in the shade, both put out at the same time. Touch the one you think feels warmer."
 **Picture 48b.** Two tubs of water side by side, one in the sun and one in the shade, with the same warm mark drawn over each. Three cards: the sunny water warmer, the shaded water warmer, about the same (two equal marks).
-**Spoken 48b.** "Invented for practice. Two tubs of water sit side by side, one in the sun and one in the shade. The same warm mark is drawn over each tub. Cards: the sunny water warmer, the shaded water warmer, about the same. Touch the card that says what the marks show."
+**Spoken 48b.** "Invented for practice. Two tubs of water sit side by side, one in the sun and one in the shade. Look at what is drawn over each tub. Cards: the sunny water warmer, the shaded water warmer, about the same. Touch the card that says what the marks show."
 **Picture 48c.** A wooden fence post in the sun with a warm mark over it, and a matching post in the shade with no mark.
-**Spoken 48c.** "Invented for practice. A wooden fence post stands in the sun with a warm mark over it, and a matching post stands in the shade with no warm mark. Finish the sentence: the sun ___ the post."
+**Spoken 48c.** "Invented for practice. Two matching wooden fence posts, one in the sun and one in the shade. Look at what is drawn over each post. Finish the sentence: the sun ___ the post."
