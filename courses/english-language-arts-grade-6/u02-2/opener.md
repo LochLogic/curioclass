@@ -27,6 +27,8 @@ When a student names a purpose and stops (error F), ask what the chosen detail w
 
 ## Set out
 
+A student who was away on days 31 and 32 may still owe the third leaf of the day 31 check, form B. It is done in the reading time on day 40, with the reading set, and the check goes back in the reading time on day 41. The section 1.8 opener has the directions.
+
 The two editorials are in one text, and each is a packet of its own. Print Cole's for day 37 and Reyes's for day 38, one of each per student, on two leaves. They stay in the reading folder and serve again later in the unit. Students number the paragraphs under each heading themselves.
 
 Two words, *key* and *fussy*, belong to the day 38 exit ticket and must stay out of your talk until day 39 is over. The day 39 page never mentions them. Keep every exit copy covered until its minute.

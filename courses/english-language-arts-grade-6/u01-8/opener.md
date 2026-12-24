@@ -27,7 +27,10 @@ The first leaf is marked while they write. Use the same words, labels and captio
 described copy, and record passage audio as supported reading.
 
 **Day 32.** Each student repairs one answer, starting with a small new case. A student who missed the check takes
-it on this day at a quiet desk. Each student leaves with one next reading action and a date for it.
+form B on this day at a quiet desk, because classmates have their own leaves back. Form B has a different
+story, explanation and map. Its away card and four sealed envelopes are in the teacher folder. Two students away need two sets. In day 35's reading time, a student who sat form B finishes any starred leaf before the slip and the better answer. Mark the new work that evening, under Final. Each student leaves with one next reading action and a date for it.
+
+**Away on days 31 and 32.** Form B stays sealed until day 36. The student sits the first two leaves there, from minute 11 to minute 45, and copies the theme onto the third. Keep everything in the teacher folder until day 40. The third leaf is done in the reading time that day, 12 minutes, with the reading set back on the desk. Mark it that evening. It goes back in the reading time on day 41, with the reading set, a repair slip and the day 32 page. The student finishes any starred leaf first, then does the slip and the better answer. Mark the new work that evening, under Final.
 
 A student who joins during this section can start from the last chapter, which carries most of what the
 discussion needs.
