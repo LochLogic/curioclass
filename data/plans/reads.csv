@@ -1297,6 +1297,9 @@ science-grade-2,4,key,2026-12-23,fail,yes,docs/reviews/science-grade-2/answer-ke
 science-grade-2,4,key,2026-12-23,pass,yes,docs/reviews/science-grade-2/answer-key-science-grade-2-u04-2026-12-23-l254h.md,science-grade-2-u04-20261223-3,
 science-grade-8,2,key,2026-12-23,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u02-2026-12-23.md,science-grade-8-u02-20261223-1,not settled: s02-E2
 science-grade-8,2,key,2026-12-23,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u02-2026-12-23-2.md,science-grade-8-u02-20261223-3,
+science-grade-8,3,key,2026-12-23,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u03-2026-12-23.md,science-grade-8-u03-20261223-1,"not settled: s03-X67, s03-X71"
+science-grade-8,3,key,2026-12-23,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u03-2026-12-23-2.md,science-grade-8-u03-20261223-2,
+science-grade-8,3,key,2026-12-23,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u03-2026-12-23-3.md,science-grade-8-u03-20261223-3,
 english-language-arts-grade-4,2,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-4/answer-key-english-language-arts-grade-4-u02-repairs-2026-12-23.md,english-language-arts-grade-4-u02-20261223-1,
 english-language-arts-grade-4,C,key,2026-12-23,fail,yes,docs/reviews/english-language-arts-grade-4/answer-key-english-language-arts-grade-4-uC-repairs-2026-12-23.md,english-language-arts-grade-4-uc-20261223-1,not settled: sC-A79-order
 english-language-arts-grade-4,3,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-4/answer-key-english-language-arts-grade-4-u03-repairs-2026-12-23.md,english-language-arts-grade-4-u03-20261223-1,
@@ -1386,3 +1389,24 @@ english-language-arts-grade-6,C,key,2026-12-24,pass,yes,docs/reviews/english-lan
 english-language-arts-grade-6,C,key,2026-12-24,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-uC-2026-12-24-c3-r2.md,english-language-arts-grade-6-uc-20261224-2,
 math-grade-5,6,key,2026-12-24,pass,yes,docs/reviews/math-grade-5/key-read-u06.md,math-grade-5-u06-20261224-1,
 math-grade-5,7,key,2026-12-24,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u07-2026-12-24.md,math-grade-5-u07-20261224-1,
+science-grade-8,C,key,2026-12-23,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-uC-2026-12-23.md,science-grade-8-uc-20261223-1,not settled: c1-E75b
+science-grade-8,4,key,2026-12-23,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-23.md,science-grade-8-u04-20261223-1,
+science-grade-8,C,key,2026-12-23,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-uC-2026-12-23-2.md,science-grade-8-uc-20261223-2,
+science-grade-8,4,key,2026-12-24,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-23-2.md,science-grade-8-u04-20261224-1,
+science-grade-8,4,key,2026-12-24,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24.md,science-grade-8-u04-20261224-2,
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-2.md,science-grade-8-u04-20261224-3,not settled: s04-M1
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-3.md,science-grade-8-u04-20261224-4,not settled: s04-M1
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-4.md,science-grade-8-u04-20261224-1,not settled: s04-P2
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-5.md,science-grade-8-u04-20261224-5,not settled: s04-M1
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-6.md,science-grade-8-u04-20261224-2,not settled: s04-P2
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-7.md,science-grade-8-u04-20261224-6,not settled: s04-M1
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-8.md,science-grade-8-u04-20261224-3,not settled: s04-P2
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-9.md,science-grade-8-u04-20261224-7,not settled: s04-M1
+science-grade-8,4,key,2026-12-24,incomplete,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-10.md,science-grade-8-u04-20261224-4,
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-11.md,science-grade-8-u04-20261224-8,not settled: s04-M1
+science-grade-8,4,key,2026-12-24,incomplete,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-12.md,science-grade-8-u04-20261224-5,
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-13.md,science-grade-8-u04-20261224-9,"not settled: s04-M2, s04-P1, s04-T2, s04-T3"
+science-grade-8,5,key,2026-12-24,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u05-2026-12-24-1.md,science-grade-8-u05-20261224-1,
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-14.md,science-grade-8-u04-20261224-10,"not settled: s04-M2, s04-P1, s04-T2, s04-T3"
+science-grade-8,4,key,2026-12-24,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-15.md,science-grade-8-u04-20261224-11,not settled: s04-T2
+science-grade-8,4,key,2026-12-24,pass,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u04-2026-12-24-16.md,science-grade-8-u04-20261224-12,

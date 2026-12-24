@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
 Cart kit,5,5 6 8 9 10 13 20 22 24,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
-Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
-Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
+Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70 83 85 86 88 90 94 95,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
+Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70 83 85 86 88 90 94 95,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
 Phone drawing,1,1 3,teacher folder,class,"phone-drawing.md, shown and not handed out.",no
 Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on side 1, six scenes and a signature on side 2. Kept all year.",no
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
 Question board,4,4 7 8 10 15 16 17 18 20 22 25,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
 Sticky notes,4,4 12 28,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58 59 60 63 68 70 71 72,supply shelf,student,One board and one marker for each student.,no
+Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58 59 60 63 68 70 71 72 79 80 85 86 87 88 91 93 94 95 96,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -103,7 +103,7 @@ Magnet strip,53,54 55 56 59 63 70,teacher table,group of five,"Six stiff card st
 Large map sheet,53,54 55 59 63 70,supply shelf,group of five,"map-sheet.md, copied at 129 percent onto 11 by 17 inch paper. Six, and two spares. Tape on the table marks two corners. With only letter paper, copy at 100 percent and cut each strip to 7 centimeters.",no
 Two-magnet board,55,56,supply shelf,group of ten,"Three. two-magnet-sheet.md, copied at 129 percent onto 11 by 17 inch paper, and taped to the table or a wooden board. Two magnet strips are taped 8 centimeters apart, with S at the left end of each.",no
 Printed field record,53,54 55 56 59 63 70,teacher folder,class,"field-record.md, invented numbers. Two copies, for a table two meters away that anyone may use, and for a test that does not work.",no
-My field test,54,54 55 56 57 66 73 79,teacher folder,student,"The day 54 student page, with four numbered boxes. Comment after class on day 54, finished on day 55, and scored after day 56. Read on day 57 and compared with the coil map, then collected and kept for day 66. Mended on day 66, and kept again. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 56
+My field test,54,54 55 56 57 66 73 78 79,teacher folder,student,"The day 54 student page, with four numbered boxes. Comment after class on day 54, finished on day 55, and scored after day 56. Read on day 57 and compared with the coil map, then collected and kept for day 66. Mended on day 66, and kept again. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 56
 Day 53 student page,53,56 59,unit folder,student,"The drawing of the cart, the cardboard and the magnet’s field, and three written lines. Not marked.",no
 Test block,54,55 59 63 70,supply shelf,group of five,"Six plain wooden blocks, about the size of the bar magnet.",no
 Coil field map,56,57,teacher folder,class,"coil-field-map.md, shown large. A map from the model, not a measurement.",no
@@ -118,7 +118,7 @@ Model records,60,61 62 63,teacher folder,group of five,"model-records.md. Record
 Day 61 student page,61,62 63,unit folder,student,"The readings, the drawing of the stand and the energy table. Not marked.",no
 Tape set,62,63 64 65 66,supply shelf,group of five,"One roll of clear tape for two tables. At each table: a ruler taped past the edge, two base strips, and six working strips 15 centimeters long, two of them spare, with one end folded over. On days 64 and 65 the ruler sticks out 22 centimeters, with marks at gaps of 3, 6 and 10 centimeters. On day 66 one set stands at a side table, only for an unfinished electric test.",no
 Day 60 student page,60,65 72 74,unit folder,student,"Question 4: the four drawings of a magnet pair, with loops and energy bars, are used again on days 65 and 72. Not marked.",no
-My electric test,64,64 65 66 67 73 79,teacher folder,student,"The day 64 student page, with four numbered boxes. Comment after class on day 64, finished on day 65 and scored after day 65. Mended on day 66, and kept again. On day 67 only for a student who was absent on days 64 and 65. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 65
+My electric test,64,64 65 66 67 73 78 79,teacher folder,student,"The day 64 student page, with four numbered boxes. Comment after class on day 64, finished on day 65 and scored after day 65. Mended on day 66, and kept again. On day 67 only for a student who was absent on days 64 and 65. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 65
 Printed tape record,63,64 65 66 67 73,teacher folder,class,"courses/science-grade-8/u03-4/tape-record.md, invented results. Two copies, for a table that anyone may use, and for tape that will not charge. The part for day 65 is on side 2.",no
 Wool cloth,63,64 65,supply shelf,group of five,"Six, with a second dry plastic ruler for each group. Only if the tape fails the day before.",no
 Right drawing for day 65,65,65,teacher folder,class,courses/science-grade-8/u03-4/right-drawing-65.md. Shown after students have drawn their own.,no
@@ -143,9 +143,79 @@ Soft mat,70,71 72,teacher table,class,"One mat or folded blanket on the floor, u
 Low shelf,70,71,teacher table,class,"One steady shelf or box, 40 centimeters above the mat.",no
 Measuring tape,71,72,supply shelf,group of five,"Six, at least 50 centimeters long, held upright beside the book.",no
 Unit 3 end papers,72,73 74 76 77 78 79 80 81 82,teacher folder,student,"The day 73 student page, which is sheet 1, and courses/science-grade-8/u03-6/end-sheet-2.md, folded into the day 72 exit ticket. The ticket has one letter and one item number. Collected again on day 74. Item 2 is scored after class on days 74 and 77, item 1 on day 78, item 4 on day 79, item 3 on days 80 and 81. Sheet 1 goes back on day 79, and sheet 2 on day 82.",yes 74 77 78 79 80 81
-Scoring page for sheet 1,72,73 74 77 78 79,teacher folder,class,"courses/science-grade-8/u03-6/scoring-sheet-1.md, teacher only. Points, rulings and sample answers for items 1 and 2.",no
 Scoring page for sheet 2,72,73 79 80 81 82,teacher folder,class,"courses/science-grade-8/u03-6/scoring-sheet-2.md, teacher only until day 82. Side 1 has the six right drawings, to show on day 82. Side 2 has the points and rulings for items 3 and 4.",no
 Answers for day 74,73,74,teacher folder,class,"answers-74.md. Side 1 has the second boxes, and side 2 has the finished table and the speaker drawing. Shown in the last two minutes of Partners.",no
 Day 74 student page,74,76,teacher folder,student,"Collected with the exit ticket on side 2. It goes back on day 76, when a right answer is read aloud. Not scored.",no
 Day 72 student page,72,74,unit folder,student,"Question 2, four lines about the speaker, is made better on day 74. Not marked.",no
 Fields repair card,73,74 75,teacher folder,student,"Four cards: field evidence for errors A and E, fair tests for B and F, stored energy for C and G, energy accounting for D and H. One card for each student, copied after the papers are sorted.",no
+Day 76 readiness page,76,76 78,teacher folder,student,"Three small boxes at the top, named light, turn and graph. Ticked on the night of day 76. The three lists of names for day 78 come from the empty boxes.",no
+Unit 4 question card,77,77 80 81,teacher folder,student,"Three small blank cards for each student, 90 in all. Two are written on day 77, and one on day 80. Sorted on day 81.",no
+Right drawing for day 77,77,78,teacher folder,class,courses/science-grade-8/u04-1/right-drawing-77.md. Shown in the day 78 Warm-up.,no
+Rounds page,77,78,unit folder,student,"rounds-78.md. Rounds 2 and 3 on side 1, and the answers to all three rounds on side 2.",no
+Paper cup with tape,77,78 79,supply shelf,pair,"Fifteen paper cups. Each has a short strip of tape at the edge of its open end, for our town. Used upside down.",no
+Answers for day 78,77,78,teacher folder,class,"courses/science-grade-8/u04-1/answers-78.md. Shown in Partners, or during the day 79 Warm-up if Partners was left out.",no
+Right drawings for day 79,78,79,teacher folder,class,right-drawings-79.md. Side 1 is the light path and the two midnights. Side 2 is the two street maps. Show one side at a time.,no
+Unit 4 question board,81,81 92 96 97 98 99 100 101 102,classroom wall,class,Chart paper with four headings: Why does the sunset move? Why does the Moon change shape? Why can the Moon turn red? What holds these systems together? Stays up to day 102.,no
+Right plot for day 81,80,81 82,teacher folder,class,right-plot-81.md. Side 1 is the line from 0 to 90 and the March path. Side 2 has all three paths. Hung on the wall on day 82 if Partners was left out.,no
+Day 77 student page,77,79,unit folder,student,Side 2 of the day 77 student page. The spin and the path around the Sun are added on day 79. Checked in class and not scored.,no
+Day 75 student page,75,76,teacher folder,student,"Side 1 has the three links and the points box. Side 2 has the card table and the two graphs. The links are scored on the night of day 75, and the rest in class on day 76. It goes into the unit folder after the day 76 exit ticket.",yes 76
+Exhibit cards,75,75 76,teacher folder,student,"courses/science-grade-8/u03-6/exhibit-cards.md. Side 1 has the eight cards. Side 2 has the plan and the ribbon, which students write on. Collected inside the day 75 student page.",yes 76
+Scoring page for day 75,75,75 76,teacher folder,class,"courses/science-grade-8/u03-6/scoring-75.md, for the teacher only.",no
+Answers for day 75,75,76,teacher folder,class,courses/science-grade-8/u03-6/answers-75.md. Closed until students score their own papers on day 76.,no
+Course check repair card,76,76,unit folder,student,"Three cards: force, energy and wave. One for each student, copied after the links are scored. The answers are on the back.",no
+Answers for day 76,76,76,teacher folder,class,courses/science-grade-8/u03-6/answers-76.md. Closed until Partners.,no
+Protractor,82,82,supply shelf,pair,"Fifteen, one for each pair. For the small angle between the light and the ground.",no
+Right drawings for day 82,82,82,teacher folder,class,"right-drawings-82.md. Side 1 is the lamp and ball, and Manhattan. Side 2 is Buenos Aires with its two paths.",no
+Foam ball with marks,82,82 83 88 90,supply shelf,group of five,"Six foam balls, 10 centimeters wide. N and S at opposite ends, a cross 2 centimeters from N, and a circle 4.4 centimeters from N and one from S. Drawn once with a water-based pen, the afternoon before day 82.",no
+Lamp stack,83,83 85 86 88 90,supply shelf,group of five,"Six cool battery flashlights of about 100 lumens, with no flashing mode in use. Each is taped on a stack of books, with its middle about 14 centimeters up. The stacks stay whole from day 83 to day 86.",no
+Ball tray,83,83,supply shelf,group of five,"Six trays. Each has a marked ball, a paper cup, 1 meter of cotton string, scissors, tape, a ruler and two stop books. All tape comes off the ball after each class.",no
+Right answers for days 82 to 84,83,83 84 85,teacher folder,class,"right-exits-42.md. Side 1 is the exit ticket of day 82. Side 2 is the exit ticket of day 83, and the December drawing of day 84.",no
+Lamp cap and window folder,84,84 85 86,supply shelf,group of five,"Six caps of dark paper with a round hole 1 centimeter wide. Six file folders, each with a window 3 centimeters square, as high as the lamp. Cut on day 84.",no
+Base sheet,85,85 86,supply shelf,group of five,base-sheet.md. Six copies at full size. The bar must measure 10 centimeters. Taped to the table.,no
+Centimeter squares,85,85 86,unit folder,group of five,"squares.md. Three sheets of squares on each page, three pages for each table. Two sheets are used on day 85 and four on day 86, and three are spare. The traced patches stay in the folder for days 87 and 97.",no
+Printed patches,85,85 86,teacher folder,group of five,"patches-85.md. Life-size drawings of the patches at 75, 25 and 50 degrees, for a table with no equipment, and for a student who was absent.",no
+Printed strings,83,83,teacher folder,group of five,"strings-83.md. Life-size lines, one for the lit part of each circle, for a table with no equipment, and for a student who was absent on day 83.",no
+Window box and end board,87,87 88 90 93 94 95,supply shelf,group of five,"Six copy-paper cartons, each 28 centimeters wide or a little more, with a window 11 centimeters square cut by the teacher on day 87. Six dark poster boards, 56 by 71 centimeters, one for the far end of each table.",no
+Moon ball,87,87 88 90,supply shelf,group of five,"Six foam balls, 2.5 centimeters wide, each taped to a paper drinking straw.",no
+Moon tray,88,88 90,supply shelf,group of five,"Six trays. Each has the marked foam ball, a paper cup, the Moon ball, a ruler, two sheets of white paper, tape and the printed set-up drawing from the opener, kept for day 90.",no
+Moon base sheet,88,88 90,supply shelf,group of five,moon-base-88.md. Six copies at full size. The bar must measure 10 centimeters. Taped to the table.,no
+Printed Moon views,88,88 89 90,teacher folder,group of five,"views-88.md and views-90.md. What a viewer sees at every place, for a table with no equipment, for place 7, and for a student who was absent.",no
+Right answers for days 88 and 90,89,89 91,teacher folder,class,right-exits-43.md. Side 1 is the exit ticket of day 88. Side 2 is the exit ticket of day 90.,no
+Slit cards,92,92 93 94 95,supply shelf,group of five,"Twelve cards, two for each table. Two halves of dark card stock stand side by side with a gap of 2 millimeters, measured with a ruler. The teacher cuts them. Six are made the evening before day 92, and six the evening before day 93. The drawing is in the opener.",no
+Narrow lamp on its book,92,94 95,supply shelf,group of five,"Six battery flashlights, set to the narrow beam, each taped to the top of one thick paperback, with the middle of the lamp 5 centimeters up. The slit card comes off after day 94.",no
+Sealed box of water,93,94 95,supply shelf,group of five,"Six clear plastic boxes with flat sides, 8 centimeters wide or a little less and at least 8 tall, filled to the top, taped shut and dry. Made the evening of day 93. The box goes on each tray then.",no
+Clear plastic prism,93,94,supply shelf,group of five,"Six prisms with three equal sides, 7 centimeters long or more. No glass.",no
+White cards,93,94 95,supply shelf,group of five,"Two sheets of white card stock for each table, with 3 centimeters folded back at both sides as feet.",no
+Light base sheet,92,93 94,supply shelf,group of five,"base-sheet-94.md. Two pages for each table, joined on the dashed line. The bar must measure 10 centimeters.",no
+Light tray,93,93 94 95,supply shelf,group of five,"Six trays. Each has the prism, the box of water, the white cards, a ruler, tape and a cloth.",no
+Covered book,94,95,supply shelf,group of five,"Six hardback books, each with white paper taped on one cover and dark card stock on the other. Made the evening of day 94.",no
+Printed light records,94,94 95 96,teacher folder,group of five,"light-record-94.md and light-record-95.md. For a table with no equipment, for a failed try, and for a student who was absent.",no
+Wave drawings,94,94 95,teacher folder,class,wave-drawings-94.md. Side 1 has three colors. Side 2 has the yellow light and drawings P and Q.,no
+Day 95 table drawing,95,95,teacher folder,class,"The table from above, in the opener. Shown to the class; the page of results after it is not.",no
+Right sound paths for day 95,95,95,teacher folder,class,right-sound-95.md. Shown after students have drawn their own paths.,no
+Right answers for days 94 and 96,95,95 97,teacher folder,class,"right-answers-44.md. The waves of the day 94 exit ticket, and the red Moon model for a student who was absent on day 96.",no
+Right answers for day 97,97,97 98,teacher folder,class,answers-97.md. Shown only after every sheet is collected.,no
+Scoring page for day 97,97,97 98 100 101 102,teacher folder,teacher,"scoring-97.md. Points, samples and the scoring nights.",no
+Mid-unit 4 check papers,97,97 98 100 101 102 104,teacher folder,student,"Sheet 1 is the student page of day 97. Sheet 2 is check-sheet-2.md. Read once on the night of day 97, and scored later.",yes 98 100 101 102
+Set-up pages for day 94,93,94 95,teacher folder,teacher,"setup-94.md. The table from above, the jobs, what tables should see, and what to do when no colors show.",no
+Repair boxes for day 98,98,98 99,teacher folder,class,"repair-98.md. Eleven boxes, used again by the next class. The answers to each side are on the other side. One copy goes home with a student who was absent.",no
+Strip sheet with the Mercury record,98,98,teacher folder,pair,"strips-98.md. Side 1 is Model 2, with two strips. Side 2 is the Mercury record. Printed at full size, so that the bar is 10 centimeters long. Collected before the exit ticket.",no
+Four-moon record,99,99 100 101 102,teacher folder,pair,"moons-99.md. Given out in Partners, after the guess. The times are not on the board before that.",no
+Scoring page for P2,99,99 100 106,teacher folder,teacher,"scoring-p2.md. Points, rulings, comments and samples, and the late paper.",no
+P2 check sheet,99,99 100 101 102 104 106,teacher folder,student,"The student page of day 99. One comment after class on day 99, mended on day 101, and scored after day 106.",yes 106
+Right answers for days 96 and 98,98,98 99 100,teacher folder,class,"right-answers-45.md. Two cards for students who were absent: body Tarn, and the two scales with Mercury. Printed on two sheets. The day 98 card waits until the day 99 check sheet is collected.",no
+Right answers for day 99,99,99 100 101 102,teacher folder,class,"right-moons-99.md. The four moons, for a student who was absent on day 99. Read after the check sheet is collected.",no
+Four model runs,100,100 101,teacher folder,pair,"runs-100.md. Runs 1 to 4, from our own script. Given out in Partners, after students draw a bent path.",no
+Run 5,101,101,teacher folder,class,run5-101.md. Shown on day 101 after students draw their own path.,no
+Cloud sheet,101,101 102 104,teacher folder,pair,cloud-101.md. Side 1 has three frames with the pull on. Side 2 has the last frame beside the frame with the pull off.,no
+Three systems sheet,102,102,teacher folder,pair,"galaxy-102.md. A table and a drawing of the Milky Way. Pairs write on it, and it is collected before the exit ticket.",no
+P1 storyboard,102,102 104 105 110,teacher folder,student,"The student page of day 102. Scored after day 105, and goes back on day 110.",yes 105
+Scoring page for P1,102,102 104 105,teacher folder,teacher,"scoring-p1.md. Tests, samples and the late paper.",no
+Right answers for days 100 and 101,100,101 102 104,teacher folder,class,"right-answers-46.md. Two cards for students who were absent, printed on two sheets. The half of the day 100 card on paths waits until the day 101 exit ticket is collected.",no
+Right answers for day 102,102,104 105,teacher folder,class,"right-102.md. Our place in the galaxy, for a student who was absent on day 102. Read after the storyboard is collected.",no
+Unit 4 end papers,103,103 104 105 106 107 108 109 110 111,teacher folder,student,"The student page of day 103 is sheet 1, and check-sheet-2.md is sheet 2. Read for one letter after day 103, and scored on the nights after days 106 to 110.",yes 110
+Unit 4 repair cards,104,104,teacher folder,class,"repair-sky.md, repair-light.md, repair-gravity.md and repair-scale.md. Ten of each, with the answers on the back. The next class uses them again.",no
+Right answers for the day 104 exit ticket,104,104,teacher folder,class,answers-104.md. Shown in Together.,no
+Unit 5 readiness page,104,104 106,teacher folder,student,"Side 2 of the student page of day 104. Read after class on day 104, for the groups of day 106.",no
+Scoring page for items 1 and 2,103,103 106 110,teacher folder,teacher,scoring-1.md. Items 1 and 2.,no
+Scoring pages for items 3 and 4,103,103 107 108 109,teacher folder,teacher,"scoring-2.md for item 3, and scoring-3.md for item 4.",no
