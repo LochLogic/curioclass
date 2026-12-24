@@ -11,7 +11,7 @@ For the teacher only. Show the answers after students have tried the work. A tru
 
 ## Teacher: day 83, First Place That Differs
 
-- **Problem 1.** Hundredths, 0.913 < 0.92. Thousandths, 5.104 > 5.1. Tens, 10.2 > 1.982. The column names are tens, ones, tenths, hundredths and thousandths.
+- **Problem 1.** Hundredths, 0.913 < 0.92. Thousandths, 5.104 > 5.1. An empty box is worth 0, so the hundredths are the same. Tens, 10.2 > 1.982. The column names are tens, ones, tenths, hundredths and thousandths.
 - **Problem 2.** 4.715 < 4.9, because 7 tenths are less than 9 tenths.
 - **Problem 3.** Circle 3.20 and 3.200.
 - **Problem 4.** 0.149 < 0.15, because 4 hundredths are less than 5 hundredths. “149 thousandths are less than 150 thousandths” is right too.
