@@ -16,7 +16,7 @@ Each sheet gets one mark: 2 when every box is there, 1 when some are, 0 when non
 
 | **Sheet 2**, 20 seconds |
 |---|
-| Two boxes. **Rows**: North 8, because 33 − 25 = 8. South 13, because 29 − 16 = 13. **Why**: both are in the shaded area, and an account says that the old warnings had faded. Five proofs aren't known yet, so nobody loses a mark for them. **Like this:** 8 and 13. Both sections are in the gray box, and the checker says the job was “to replace faded notices.” “The map shows two areas and the table has numbers.” is 0 (error B). |
+| Two boxes. **Rows**: North 8, because 33 − 25 = 8. South 13, because 29 − 16 = 13. **Why**: both are in the shaded area, or both have faces to cover (25 and 16), and an account says that the old warnings had faded, or that each face needed a clean one. Five proofs aren't known yet, so nobody loses a mark for them. **Like this:** 8 and 13. Both sections are in the gray box, and the checker says the job was “to replace faded notices.” “The map shows two areas and the table has numbers.” is 0 (error B). |
 
 | **Sheet 3**, 20 seconds |
 |---|
