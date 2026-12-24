@@ -382,3 +382,61 @@ science-grade-8,u02-4,45,case,"E1 and E2 assessment: rubber inspection strip, de
 science-grade-8,u02-4,46,routine,"repair cards: one letter, one box with a group and one box alone",day 46; review of day 26,written,
 science-grade-8,u02-4,42,case,"X42-X44 exits: kettle and cook, smoke and stove, paddle in a wave tank",days 42 to 44; invented for practice; exit only,written,
 science-grade-8,u02-4,42,routine,"ask a source three questions, and join two sources in one explanation","days 42, 43 and 45",written,
+science-grade-8,u03-1,51,term,"attract, repel: two objects pull toward each other, or push apart, across a gap",days 47 to 51; review of science-grade-3 u02-2 for the pull across a gap; the coil is new; day 51; review of science-grade-3 u02-1 day 17; the coil is new,written,yes
+science-grade-8,u03-1,47,term,coil: wire wound in many turns; with a current it acts like a magnet,days 47 to 52; named day 47; like a magnet from day 51,written,yes
+science-grade-8,u03-1,52,term,"stored energy of a pair: belongs to both magnets together, goes down as motion energy goes up",day 52; review of the word stored energy from science-grade-4 u02-2 day 20,written,yes
+science-grade-8,u03-1,47,model,"speaker model: magnet, coil, cone and gap, with two force arrows and an energy source added","days 47, 51 and 52",written,
+science-grade-8,u03-1,47,investigation,"swing card: 50-turn coil on a hanging card beside a fixed bar magnet, switch off, on and cell turned around","days 47, 49 and 51; only the teacher connects the cell",written,
+science-grade-8,u03-1,49,investigation,"groups build a swing card: 50 turns, pointer read at rest and at its farthest, switch off, on twice, then cell turned around",day 49; review of day 47's swing card; only the teacher connects the clip,written,
+science-grade-8,u03-1,51,investigation,"two bar magnets on a cart and a block, four ways to face the ends, then release and roll",days 51 and 52; days 51 and 52; review of the turned magnet from science-grade-3 u02-1 day 20,written,
+science-grade-8,u03-1,51,investigation,"compass 3 centimeters from a coil: direction with current off, on and cell turned around","day 51; direction only, not strength",written,
+science-grade-8,u03-1,48,routine,"unmarked exit: a right answer is read aloud, students mend, and a circle picks the next small group",days 47 to 51; review of science-grade-8 u02-4 day 44; days 48 to 52; review of science-grade-8 u02-4 day 44,written,
+science-grade-8,u03-1,47,case,"X47-X52 exits: toy bell magnet, falling steel washer, swinging magnet gap table, Rosa's five things, floating ring magnets, two coils on three cards",days 47 to 52; invented for practice; exit only,written,
+science-grade-8,u03-1,50,investigation,"one magnet and seven things: steel clip, iron core, foil, brass key, plastic, wood, coil with no current",day 50; review of science-grade-3 u02-1 day 20 for the steel check,written,
+science-grade-8,u03-1,48,case,"repair card for gaps: four boxes on forces across a gap, Earth's pull and energy from a cell",day 48; review of days 1 to 14 and grade 5 for Earth's pull,written,
+science-grade-8,u03-2,53,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel","days 53 to 58; named day 53; not air, not a wall, not a material",written,yes
+science-grade-8,u03-2,53,term,"compass needle: a small magnet that turns until it lines up with the field; shows direction, not strength",days 53 to 56; review of science-grade-8 u03-1 day 51,written,yes
+science-grade-8,u03-2,57,term,"system boundary: what is inside, and where energy crosses",day 57; review of science-grade-7 u02-1 day 25,written,no
+science-grade-8,u03-2,54,notation,"field arrows and curves: from N round to S; a drawing, with no lines in the space",days 54 to 58,written,
+science-grade-8,u03-2,57,model,"speaker model with both fields, a boundary and energy in and out",day 57; review of science-grade-8 u03-1 day 47,written,
+science-grade-8,u03-2,58,model,"model with four parts: loop round the pair, field, energy bars, another cause with a test",day 58,written,
+science-grade-8,u03-2,54,investigation,"map of the field around one bar magnet: 12 dots, one compass, wooden block, tapped table, magnet turned around",days 54 and 55; the scored magnetic record for M1,written,
+science-grade-8,u03-2,56,investigation,"two-magnet board: 10 dots, 8 centimeter gap, unlike ends and then two N ends",day 56; only the teacher moves a strip,written,
+science-grade-8,u03-2,55,routine,"judge a set-up with two questions: is there an open gap, and does something else join the two things",days 54 and 55,written,
+science-grade-8,u03-2,53,routine,"claim, evidence and reasoning in three lines","days 53, 57 and 58; review of science-grade-7 u01-2 day 12",written,
+science-grade-8,u03-2,53,case,"printed table: magnet cart with cardboard, plastic, a wooden block and a fan",day 53; invented for practice; review of the day 52 cart,written,
+science-grade-8,u03-2,58,case,"cork boat outside a glass bowl magnet, and two magnet train cars",day 58; invented for practice,written,
+science-grade-8,u03-2,53,case,"X53-X58 exits: nut on a shelf, clamped magnet with four dots, Dana's headphones, two hidden magnets in boxes, shaking game controller, long needle behind a screen",days 53 to 58; invented for practice; exit only,written,
+science-grade-8,u03-3,60,term,stored energy of a pair at two distances: goes up when a hand moves a magnet against the force,"day 60; review of science-grade-8 u03-1 day 52; attracting pairs store more farther apart, repelling pairs closer",written,no
+science-grade-8,u03-3,63,term,charge: two kinds; same kinds repel and different kinds attract,day 63; review of science-grade-3 u02-2 day 23 for the pull of a rubbed comb,written,yes
+science-grade-8,u03-3,62,term,turns: how many times the wire goes round a coil; more turns at the same current give a bigger force,day 62; review of science-grade-8 u03-1 day 47 for coil,written,yes
+science-grade-8,u03-3,61,model,"three places for a cell's energy: motion, the field around the coil, and warming",days 61 to 63,written,
+science-grade-8,u03-3,60,investigation,"cart lane at two starts: like ends from 3 and 5 centimeters, unlike ends pulled out by hand",day 60; review of science-grade-8 u03-1 day 52,written,
+science-grade-8,u03-3,61,investigation,"swing card energy test: pointer with the magnet near, then a compass with the magnet away",day 61; only the teacher connects the cell,written,
+science-grade-8,u03-3,62,investigation,"50 turns and 25 turns on the swing card: same wire, same current from a model record",day 62,written,
+science-grade-8,u03-3,63,investigation,tape strips: a pair with the same kind of charge and a pair with different kinds,day 63; used again on days 64 and 65,written,
+science-grade-8,u03-3,61,routine,say which facts were measured and which come from a labeled model record,days 61 to 63,written,
+science-grade-8,u03-3,59,case,"X59-X63 exits: Ivan's game pieces, bath curtain magnets, toy railway crossing, coils with 40 and 80 turns, rotor and wooden disk with charged pads",days 59 to 63; invented for practice; exit only,written,
+science-grade-8,u03-4,64,term,electric field: the space around a charged thing where it can push or pull other charged things,day 64; joins science-grade-8 u03-2 day 53 magnetic field,written,yes
+science-grade-8,u03-4,64,term,"charged and uncharged: a strip pulled off quickly, and a pair of strips that has almost no charge",days 64 and 65; review of science-grade-8 u03-3 day 63,written,no
+science-grade-8,u03-4,64,investigation,"three rounds with one hanging strip: uncharged pair, same kind, different kind, at 10, 6 and 3 centimeters",days 64 and 65; the scored electric record for M1,written,
+science-grade-8,u03-4,64,routine,"field test in four boxes: steps, own readings with a star, a weakness, a tested change",days 64 and 65; review of science-grade-8 u03-2 day 54,written,
+science-grade-8,u03-4,65,model,"two strips with different kinds of charge at two distances: loop, electric field, hand arrow and stored energy bars",day 65; not scored; review of science-grade-8 u03-3 day 60,written,
+science-grade-8,u03-4,65,model,"speaker explanation: four steps, each matched to a result",day 65; review of science-grade-8 u03-2 day 57,written,
+science-grade-8,u03-4,64,case,"X64 and X65 exits: Raj's two straws and two cloths, Zara's floating ring and the heater",days 64 and 65; invented for practice; exit only,written,
+science-grade-8,u03-4,66,case,"M1 and M2 on day 66: rolling ball with a magnet beside a track, toy shuttle that slides onto felt","day 66; invented for practice; check only, never in practice",written,
+science-grade-8,u03-5,67,term,gap: the distance from the end of one magnet to the end of the other,day 67; measured by paper pads,written,no
+science-grade-8,u03-5,67,investigation,"pull lane: a force scale pulls a magnet cart off a fixed magnet, at 1, 2 and 3 centimeters, three pulls each",days 67 to 69; force scale is review of science-grade-8 u01-2 day 8,written,
+science-grade-8,u03-5,68,term,mean: add the readings and divide by how many there are,day 68; the range is review of science-grade-8 u01-4 day 20,written,no
+science-grade-8,u03-5,69,model,"graph of pull against gap: a smooth curve, with bigger drops first",day 69; no formula,written,
+science-grade-8,u03-5,68,routine,"keep every reading, and pull again after a bad pull",days 68 to 70,written,
+science-grade-8,u03-5,70,investigation,"one magnet or two at one gap, on two lanes",day 70,written,
+science-grade-8,u03-5,70,model,"model records 5 and 6: turns at one current, and current in one coil, with no numbers",days 70 and 71; adds to science-grade-8 u03-3 day 62,written,
+science-grade-8,u03-5,71,term,gravitational field: the space around a thing with mass where it pulls other things; gravity never pushes,day 71; joins magnetic field and electric field,written,no
+science-grade-8,u03-5,71,model,"Earth and a book at two heights: loop, force arrows, hand arrow and stored energy bars",days 71 and 72; not scored; review of science-grade-8 u03-3 day 60,written,
+science-grade-8,u03-5,72,investigation,"lift a thin book with a force scale to 10, 20 and 40 centimeters: same pull, longer lift",day 72,written,
+science-grade-8,u03-5,67,case,"X67 to X72 exits: Pia's cabinet door, Omar's magnet hook, toy crane with a steel plate, toy crane with clips, museum bird, two charged toys and a lowered book",days 67 to 72; invented for practice; exit only,written,
+science-grade-8,u03-6,73,case,"T1 to T4 on day 73: parcel box latch with six model tests, charged flag behind a clear cover, three pairs (latch magnets, delivery tags, parcel and Earth), sliding latch arm with a spring","day 73; invented for practice; check only, never in practice",written,
+science-grade-8,u03-6,74,case,"X74 exit: two charged foam sleds on a level track, and Kit's three sentences",day 74; invented for practice; exit only,written,
+science-grade-8,u03-6,74,case,"repair cards: paper star with a steel pin, toy car and dropped bag, comb and paper bits, curved pull graph 10, 6, 4, 3, charged pads at 3 and 6 centimeters, apple on a branch, three gains of motion, box on a carpet; fresh tries: clip on a thread, fridge magnet, backpack, door stop",day 74; invented for practice,written,
+science-grade-8,u03-6,74,model,"three fields in one table: magnets, charged things, Earth and a book, with pull or push and which way a hand stores more","day 74; review of science-grade-8 u03-3 day 60, u03-4 day 65 and u03-5 day 71",written,
