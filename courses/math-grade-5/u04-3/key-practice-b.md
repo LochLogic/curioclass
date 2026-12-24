@@ -38,15 +38,16 @@ Write 2 or 0 for each part you read, with its letter beside a 0. On the paper, c
 
 - **3(a), the story.** 1/11 meter of wire is shared by 2, or cut into 2 equal pieces. C for a story that fits 2 ÷ 1/11.
 - **3(b), the tape.** 1 meter in 11 equal parts, with one part cut into 2 and one small part marked. A if only the 1/11 is drawn. C if 2 meters are drawn. I if 10 large parts and 2 small ones are counted.
-- **3(d), the meaning.** Each one gets 1/22 meter, or each piece is that long. It measures one share. C if it counts pieces or people. A for half a meter.
+- **3(d), the meaning.** Read 3(c) first. Each one gets 1/22 meter, or each piece is that long. It measures one share. C if it counts pieces or people. Half a meter fits a quotient of 1/2, so it keeps its 2.
 - **4(a), the story.** 2 meters of wire are cut into pieces that are 1/9 meter long. C for a story that fits 1/9 ÷ 2.
 - **4(b), the tape.** 2 meters, each cut into 9 equal parts, with the count shown. One meter may be cut. The count may be 18, or 9 in each meter. H if only one meter is drawn. C if 1/9 of a meter is cut into 2.
-- **4(d), the meaning.** It counts 18 pieces that are 1/9 meter long. C if it measures one share. B if it is a part of the 2 meters.
+- **4(d), the meaning.** Read 4(c) first. It counts 18 pieces that are 1/9 meter long. C if it measures one share. B if it is a part of the 2 meters and 4(c) is not 2/9.
 
 If the quotient is wrong, a meaning that fits the student's story and quotient keeps its 2.
 
 ## Teacher: day 53, the repair letter
 
+- This letter is only for choosing a box. Do not write it on the record.
 - Write one letter at the top of Sheet 1. Take the first letter from question 1 to question 4.
 - If a part is 0 or blank and has no letter, use this list.
   - Question 1: A for the model in (a), and H for the model in (b).

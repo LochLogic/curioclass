@@ -33,7 +33,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 ## Teacher: day 51, Together
 
 - **Sand.** 5 ÷ 1/4 = 20 cups. 20 × 1/4 = 20/4 = 5.
-- **Speakers.** 1/10 ÷ 4 = 1/40 hour. 4 × 1/40 = 4/40 = 1/10.
+- **Speakers.** 1/10 ÷ 8 = 1/80 hour. 8 × 1/80 = 8/80 = 1/10.
 - **Music.** 2/5 × 7/2 = 14/10 minutes. The music is a part of the video.
 
 ## Teacher: day 52, Card Choices
