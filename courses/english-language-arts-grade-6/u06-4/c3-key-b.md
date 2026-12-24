@@ -26,13 +26,13 @@ Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against
 
 **Next teaching moves.** Write one cue at the top of the first leaf, for the lowest of the seven marks. If two tie, take the earlier. Use Detail? only when all seven marks are 2 and a detail is missing.
 
-| Cue, and its question | It means | Day 159 |
+| Cue, and its question | It means (error) | Day 159 |
 |---|---|---|
-| Picture? 1 | a figure is taken as something real (error CC) | slip 1 |
-| Feeling? 2 | two words are said to feel the same (error DD) | slip 2 |
-| Link? 3 | the link isn't named (error EE) | slip 3 |
-| Word? 4 | the movement or the tone is missing (error DD) | slip 2 |
-| Job? 5 | the stanza's work isn't told (error FF) | slip 4 |
-| View? 6 | one end is missing, or only “told with *I*” (error GG) | slip 5 |
-| Both? or Detail? 7 | it stops at the topic, or a text is left out (error HH) | slip 6 |
+| Picture? 1 | a figure is taken as something real (CC) | slip 1 |
+| Feeling? 2 | two words are said to feel the same (DD) | slip 2 |
+| Link? 3 | the link isn't named (EE) | slip 3 |
+| Word? 4 | the movement or the tone is missing (DD) | slip 2 |
+| Job? 5 | the stanza's work isn't told (FF) | slip 4 |
+| View? 6 | one end is missing, or only “told with *I*” (GG) | slip 5 |
+| Both? or Detail? 7 | it stops at the topic, or a text is left out (HH) | slip 6 |
 | no cue | all 2s | slip 6 |
