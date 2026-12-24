@@ -10,11 +10,12 @@ credit: ours
 
 Teacher only. Make it on the evening of day 29, from Papers 1 and 2 and the exits of day 28. It is not read aloud, and it is never shown.
 
-1. Look for the letters below, from the top of the table down. The first one that a student has names the group.
+1. Look on Papers 1 and 2 for the letters below, from the top of the table down. The first one that a student has names the group.
 2. A student with two misses goes to the first group, and takes the other card home.
-3. A student whose only miss is on exit 28 needs no group card. Every pair does “Whose work?”.
-4. No letter at all: the card “A question of your own”, with a partner if there is one.
-5. On the board, write first names under the name of the group’s work, and no letters.
+3. A miss with no letter counts too, such as a blank or half an answer. If a student has dots and none of these letters, the first dot names the group. On A2, a place or a time: Where and when. On A2, a phrase: Two teachings and a link. On A3: Shared and different. On Paper 2: Roads and reasons.
+4. No dot and no letter on Papers 1 and 2: the card “A question of your own”, with a partner if there is one. This holds for a student whose only miss is on exit 28 too, because every pair does “Whose work?”.
+5. Put names on the form as you mark, Paper 1 at your desk and Paper 2 in the evening. The two minutes are for checking it.
+6. On the board, write first names under the name of the group’s work, and no letters.
 
 | Letter | What the student did | Group and card | The new example |
 |---|---|---|---|
@@ -34,4 +35,4 @@ Teacher only. Make it on the evening of day 29, from Papers 1 and 2 and the exit
 
 If a letter fits more than a third of the class, do that card’s case with everyone for eight minutes. The groups then only mend. The other letters belong to Papers 3 and 4, and wait for day 34.
 
-<table style="width:100%"><thead><tr><th style="width:48%">Group</th><th>First names</th></tr></thead><tbody><tr><td>Where and when</td><td style="height:.42in"></td></tr><tr><td>Two teachings and a link</td><td style="height:.42in"></td></tr><tr><td>Shared and different</td><td style="height:.42in"></td></tr><tr><td>Roads and reasons</td><td style="height:.42in"></td></tr><tr><td>A question of your own</td><td style="height:.42in"></td></tr><tr><td>Makes the claim (away on day 28)</td><td style="height:.42in"></td></tr><tr><td>Sits Papers 3 and 4 (extended time)</td><td style="height:.42in"></td></tr><tr><td>Away on day 29: not in the room until minute 40</td><td style="height:.42in"></td></tr><tr><td>Paper 4 not yet in: out of the room from minute 25 to minute 35</td><td style="height:.42in"></td></tr></tbody></table>
+<table style="width:100%"><thead><tr><th style="width:48%">Group</th><th>First names</th></tr></thead><tbody><tr><td>Where and when</td><td style="height:.42in"></td></tr><tr><td>Two teachings and a link</td><td style="height:.42in"></td></tr><tr><td>Shared and different</td><td style="height:.42in"></td></tr><tr><td>Roads and reasons</td><td style="height:.42in"></td></tr><tr><td>A question of your own</td><td style="height:.42in"></td></tr><tr><td>Makes the claim (away on day 28)</td><td style="height:.42in"></td></tr><tr><td>Sits Papers 3 and 4 (extended time)</td><td style="height:.42in"></td></tr><tr><td>Away on day 29: not in the room until minute 40</td><td style="height:.42in"></td></tr><tr><td>Paper 4 not yet in: out of hearing from minute 25, before the wall cards go up, to minute 35</td><td style="height:.42in"></td></tr></tbody></table>

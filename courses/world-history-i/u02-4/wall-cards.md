@@ -25,7 +25,7 @@ Cards for day 30. Keep them out of sight until then. An arrow means that the ban
 
 <div style="border:1.5px solid #152534;padding:.12in .18in;margin:.1in 0;page-break-inside:avoid;font-size:15.5pt;line-height:1.3"><b>Islam</b><br>Western Arabia. Many Muslims say that their faith is not new, because Abraham and earlier prophets taught belief in one God. Historians date Muhammad’s first message to 610.</div>
 
-<div style="border:1.5px solid #152534;padding:.12in .18in;margin:.1in 0;page-break-inside:avoid;font-size:15.5pt;line-height:1.3"><b>Kushan Empire</b><br>1st to 3rd centuries. Kings from Central Asia ruled lands taken in war. Artists of Gandhara and Mathura carved the Buddha. A Chinese history says that they killed kings in India. No page we opened tells what farmers thought.</div>
+<div style="border:1.5px solid #152534;padding:.12in .18in;margin:.1in 0;page-break-inside:avoid;font-size:15.5pt;line-height:1.3"><b>Kushan Empire</b><br>1st to 3rd centuries. Kings from Central Asia ruled lands taken in war. Artists of Gandhara and Mathura carved the Buddha. A Chinese history says that the Kushans killed kings in India. No page we opened tells what farmers thought.</div>
 
 <div style="border:1.5px solid #152534;padding:.12in .18in;margin:.1in 0;page-break-inside:avoid;font-size:15.5pt;line-height:1.3"><b>Byzantine Empire</b><br>From 330. The eastern Roman Empire. Architects built Hagia Sophia, and lawyers put Roman law in order in Justinian’s name. The laws took rights from people who kept the old gods, and kept slavery.</div>
 

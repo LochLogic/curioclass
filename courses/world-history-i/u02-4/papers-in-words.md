@@ -12,7 +12,7 @@ credit: ours
 
 ## Paper 1
 
-The frame has six lanes, one under the other. From the top they are Buddhism, Christianity, Confucianism, Hindu traditions, Islam and Judaism. Each lane runs from 2000 BCE on the left to 800 CE on the right. One square is 100 years. A thick line marks the change from BCE to CE. Under each lane are two empty lines, “It began in” and “Phrase”.
+The frame has six lanes, one under the other. From the top they are Buddhism, Christianity, Confucianism, Hindu traditions, Islam and Judaism. Each lane runs from 2000 BCE on the left to 800 CE on the right. One square is 100 years. A thick line marks the change from BCE to CE. Under each lane are an empty line, “It began in”, and two empty lines, “Phrase”.
 
 You may write rows, and draw nothing. For each tradition: began in ___; about when ___; phrase ___.
 
@@ -36,4 +36,4 @@ You may write lines, and draw nothing. For each faith: from ___, through ___, to
 
 You may say or write the number of a dot, and its letter.
 
-**The statue.** A standing man. A long robe covers him from both shoulders to below the knee. It hangs in many deep, curved folds, and the shape of the body shows under it. His hair is in waves, tied up on top of the head. His right hand is raised, with the palm to us. A round disc is behind his head.
+**The statue.** A standing man. A long robe covers him from both shoulders to below the knee. It hangs in many deep, curved folds. His hair is in waves, tied up on top of the head. His right hand is raised, with the palm to us. A round disc is behind his head.

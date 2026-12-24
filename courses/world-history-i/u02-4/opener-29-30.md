@@ -25,13 +25,13 @@ Print these after day 28, and keep them with you.
 
 ## Day 29: support that gives nothing away
 
-- **Large print.** All papers at 18 point. For the frame, the two maps and the statue, print the large sheet of [Paper 1](paper-1-large.md), [Paper 2](paper-2-large.md) or [Paper 3](paper-3-large.md).
+- **Large print.** All papers at 18 point. Papers 1 to 3 then run to three or four sides. Clip them, and do not staple them, so that the student can lay them side by side. For the frame, the two maps and the statue, print the large sheet of [Paper 1](paper-1-large.md), [Paper 2](paper-2-large.md) or [Paper 3](paper-3-large.md).
 - **A reader** reads the printed words, labels and glosses, as often as asked. The reader explains no word that has no gloss, and names no dot.
 - **A scribe** writes the student’s own words. On a map the student points, or says “from, to”, and the scribe draws only that.
 - **Low vision.** Raised outlines, or [the papers in words](papers-in-words.md). Print that sheet on one side of the paper only. Cut it, and give a part only with its own paper. A1 may be written as lines: “from, through, to, by whom”. A2 may be written as rows: “began in; about when; phrase”. The ticks are the same.
 - **English learners** have the glosses, and may use a bilingual word list with no definitions. Joining words are printed in A2’s stem.
 
-- **The equal task.** A student who must not work with a picture for a religious reason gets the same Paper 3, with a slip of paper clipped over the statue, and the words beside it. Ask for no reason, and announce nothing.
+- **The equal task.** A student who must not work with a picture for a religious reason gets the same Paper 3, with a slip of paper clipped over the statue, and the words beside it. Ask for no reason, and announce nothing. Paper 3 has a drawing of the Buddha. Keep it flat and off the floor, and do not cut it or throw it away.
 
 ## Extra time
 
@@ -45,9 +45,9 @@ A student who missed days 26 to 28 makes the claim on day 30, in the group time,
 
 ## Card C, and who hears it later
 
-Card C is printed on Paper 4. It tells of people who were killed or enslaved. On day 30 you read it aloud to the whole class, so that nobody is left alone with it.
+Card C is printed on Paper 4. It tells of people who were killed or enslaved. The Samaritans call themselves Israelite Samaritans, or the Keepers. On day 30 you read it aloud to the whole class, so that nobody is left alone with it.
 
-A student whose Paper 4 or 4K is not yet in must not hear the card. At minute 25 that student goes to the seat outside the room, with a book, and comes back at minute 35 for the exit. A student who was away on day 29 is there already, and stays until minute 40. Once the paper is in, the teacher reads the card with the student, in the same three minutes, in a support period or before or after school. So does anyone who was away on day 30. Nobody is given the card to read alone, and no copy goes home.
+A student whose Paper 4 or 4K is not yet in must not hear the card. At minute 25, before the wall cards go up, that student goes to the seat outside the room, out of hearing, with a book, and comes back at minute 35 for the exit. A student who was away on day 29 is there already, and stays until minute 40. Once the paper is in, the teacher reads the card with the student, in the same three minutes, in a support period or before or after school. So does anyone who was away on day 30. Nobody is given the card to read alone, and no copy goes home.
 
 ## What students keep
 

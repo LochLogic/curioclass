@@ -16,7 +16,7 @@ Each student studies one empire closely, then makes a map and a claim with evide
 
 No one is asked about their own beliefs or family.
 
-We use drawings of a statue of the Buddha and of Hagia Sophia, a church that is a mosque today. If your student must not work with a picture for a religious reason, tell the teacher. No reason is needed, and the task is equal.
+We use drawings of a statue of the Buddha and of Hagia Sophia, a church once, and a mosque today. If your student must not work with a picture for a religious reason, tell the teacher. No reason is needed, and the task is equal.
 
 Your student can draw from memory how Buddhism, Christianity and Islam spread, with one arrow for each.
 
