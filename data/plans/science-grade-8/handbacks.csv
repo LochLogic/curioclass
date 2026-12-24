@@ -261,6 +261,7 @@ from_day,to_day,what,where,minutes,error,note
 99,110,s04-P2 score,Warm-up,1,P,"Scored after day 106, up to 2 points, from the mended sheet."
 103,110,s04-T2 and s04-T3 scores,Warm-up,3,J K L M N,"Sheet 2, with right answers. Item 4 is scored after days 107 and 108, and item 3 after day 109."
 103,111,s04-T1 and s04-T4 scores,Warm-up,3,D I O P Q,"Sheet 1, with right answers. Item 1 is scored after day 106, and item 2 after day 110."
+104,106,s04-X104 s04-P104-5,Groups,0,,"On side 1 of the readiness page. Right answers are shown on day 104, and students mend their own. Not marked."
 104,106,"s05-R1, s05-R2",Groups,0,,Read after class on day 104. A tick in the box named inherited or water means that the idea is right. The empty boxes choose the groups.
 103,110,s04-P103-1,Warm-up,0,,"The question about space, at the end of sheet 2. Not scored. It goes back with sheet 2."
 105,106,s05-X105,Warm-up,0,A K,"Checked in class. The teacher shows a right drawing, and students mend their own. Students with only inside causes, or only outside causes, draw a circle. The ticket goes into the folder."
