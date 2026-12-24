@@ -9,7 +9,7 @@ credit: ours
 
 ## The council has asked for advice
 
-All the reading is done. Now each student tells Bellwether's council what to do about the floodwall, first in a typed argument and then in a talk of about 90 seconds. Any fair answer can earn full marks: the wall goes in the plan, the survey comes first, or the yes comes with a condition.
+All the reading is done. Now each student tells Bellwether's council what to do about the floodwall, first in a typed argument and then in a talk of about 90 seconds. Any fair answer can earn full marks: the wall goes in the plan, the survey comes first, the yes comes with a condition, or the answer is no.
 
 ## The five days
 

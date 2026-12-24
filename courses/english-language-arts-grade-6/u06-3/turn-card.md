@@ -22,6 +22,6 @@ One turn takes 2¼ minutes.
 
 **On day 152** a B partner speaks. In the next pair, A asks and B listens.
 
-**Speakers.** Let every listener hear each word, and look up at them. Speak as you would to the council, and answer one question about a source. You can sit or stand. Keep your card and your display with you. Your folder stays closed until the question, and then you may open it.
+**Speakers.** Let every listener hear each word, and look up at them. Speak as you would to the council, and answer one question about a source. You can sit or stand. Bring your card, your display and your folder. The folder stays closed until the question, and then you may open it.
 
 **Listeners.** Put your pencil down and look at the speaker. Say nothing about marks.
