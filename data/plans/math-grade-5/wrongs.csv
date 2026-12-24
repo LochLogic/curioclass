@@ -699,7 +699,6 @@ s06-X80,Two hundred sixty-four tenths,,,B,Uses the wrong place unit. It earns th
 s06-X80,"Two hundred sixty-four thousands, or thousand",,,B,Names a whole-number place.
 s06-X80,"Two hundred sixty-four, with no unit",,,B,Leaves out the unit. It earns the mark after 264.
 s06-X80,Zero point two six four,,,B,Says “point” and no unit.
-s06-X81,"5 × 100, 5 × 1 or 2 × 10",,,B,Uses the wrong place unit.
 s06-X81,4 × (1/100),,,B,Uses the wrong place unit.
 s06-X81,4 × 10,,,B,Uses a whole-number place.
 s06-X81,6 × (1/100),,,C,Drops the zero.
@@ -713,3 +712,4 @@ s06-X82,300 weights,,,B,Counts 0.001 weights. It earns the mark after 3.
 s06-X82,1/10 in the first blank of (b),,,A,Trades the two comparisons.
 s06-X82,10 in the second blank of (b),,,A,Trades the two comparisons.
 s06-X82,Ten tenths make one hundredth,,,A,Trades the two places.
+s06-X81,"5 or 2 with any other place unit, such as 5 × 100, 5 × 1 or 2 × 10",,,B,Uses the wrong place unit.
