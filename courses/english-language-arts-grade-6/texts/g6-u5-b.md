@@ -20,7 +20,7 @@ source: "Curio Class original, unit 5, field 5, Form B"
 <!-- reading-text:start -->
 # The spaces
 
-**1.** At the window I began to record the rain tapping on the metal sill. I put a mark for each tap, leaving equal spaces between the marks. I liked my orderly row; my sister called it regimented. I thought its regular pattern would tell someone exactly what I had heard.
+**1.** At the window I began to record the rain tapping on the metal sill. I put a mark for each tap, leaving equal spaces between the marks. I liked my orderly row; my sister called it stiff. I thought its regular pattern would tell someone exactly what I had heard.
 
 **2.** Then a long silence came between two taps. My pencil hovered. There was no place for a silence in my system, so I put the next mark in its usual place. A gust rattled the pane, but I waited for the taps. Another silence lasted longer than the first. On my page all the gaps still looked alike.
 

@@ -220,3 +220,101 @@ s03-X30,9/4 × 7 = 63/4,F(9;4)*7,63/4,E,Turns the fraction around.
 s03-X31,"24/7, and then 120/7",F(24;7)|F(24;7)*5,24/7|120/7,F,Joins the digits of 2 4/7.
 s03-X31,90/7 units,F(90;7),90/7,D,Gives a length unit for an area.
 s03-X34,6/324 units,F(6;324),6/324,D,Gives a length unit for an area.
+s04-X42,5 ÷ 1/6 for A and 1/6 ÷ 5 for B,,,C,Turns the total and the divisor around.
+s04-X42,1/5 for A,F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole meter."
+s04-X42,5/6 for B,5*F(1;6),5/6,B,Multiplies 5 and 1/6.
+s04-X42,6 for B,1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X43,1/3,F(1;3),1/3,A,"Names the share as a part of the eighth, and not of the whole."
+s04-X43,3/8,3*F(1;8),3/8,B,Multiplies 3 and 1/8.
+s04-X43,24 for the quotient,3/F(1;8),24,C,Finds 3 ÷ 1/8.
+s04-X43,1/10,F(1;7+3),1/10,I,Counts 7 large parts and 3 small ones.
+s04-X44,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole meter."
+s04-X44,7/4,7*F(1;4),7/4,B,Multiplies 7 and 1/4.
+s04-X44,"28, or a story for 7 ÷ 1/4",7/F(1;4),28,C,Turns the total and the divisor around.
+s04-X44,1/10,F(1;3+7),1/10,I,Counts 3 large parts and 7 small ones.
+s04-X45,4/8,4*F(1;8),4/8,B,Multiplies 4 and 1/8.
+s04-X45,1/32,F(1;8)/4,1/32,C,Finds 1/8 ÷ 4.
+s04-X45,8,1/F(1;8),8,H,Counts the groups in one whole only.
+s04-X46,3/5,3*F(1;5),3/5,B,Multiplies 3 and 1/5.
+s04-X46,"1/15, or a story for 1/5 ÷ 3",F(1;5)/3,1/15,C,Turns the total and the divisor around.
+s04-X46,5,1/F(1;5),5,H,Counts the groups in one whole only.
+s04-X47,1/7 for (a),F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
+s04-X47,7/6 for (a) or (b),7*F(1;6),7/6,B,Multiplies 7 and 1/6.
+s04-X47,"42 for (a), or a story where 7 people share 1/6 meter for (b)",7/F(1;6),42,C,Turns the total and the divisor around.
+s04-X47,6 for (b),1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X47,1/12 for (a),F(1;5+7),1/12,I,Counts 5 large parts and 7 small ones.
+s04-X48,“less than 1” for (a),,,F,"Says that division makes a number smaller. If the quotient is 1/40, it is C."
+s04-X48,8/5 for (a),8*F(1;5),8/5,B,Multiplies 8 and 1/5.
+s04-X48,5/8 for (b),5*F(1;8),5/8,B,Multiplies 5 and 1/8.
+s04-X48,1/40 for (a) and 40 for (b),F(1;5)/8|5/F(1;8),1/40|40,C,Turns the total and the divisor around.
+s04-X48,1/5 for (b),F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole."
+s04-X48,5 for (a),1/F(1;5),5,H,Counts the groups in one whole only.
+s04-X48,1/12 for (b),F(1;7+5),1/12,I,Counts 7 large parts and 5 small ones.
+s04-X49,31/3 for 3 1/3,F(31;3),31/3,D,Joins the 3 and the 1.
+s04-X49,30/8,F(3*10;8),30/8,E,Keeps only the first denominator.
+s04-X49,30/3,F(3*10;3),30/3,E,Keeps only the second denominator.
+s04-X50,20/8 for story A,F(4*5;8),20/8,E,Keeps only one denominator.
+s04-X50,20/7 for story A,F(4*5;7),20/7,E,Keeps only one denominator.
+s04-X50,6/10 for story B,6*F(1;10),6/10,B,Multiplies 6 and 1/10.
+s04-X50,1/60 for story B,F(1;10)/6,1/60,C,Turns the total and the divisor around.
+s04-X50,10 for story B,1/F(1;10),10,H,Counts the tiles in one meter only.
+s04-X51,14/3 for (a),F(7*2;3),14/3,E,Keeps only one denominator.
+s04-X51,14/8 for (a),F(7*2;8),14/8,E,Keeps only one denominator.
+s04-X51,1/3 is kept for (b),F(1;3),1/3,A,"Names the share as one of 3, and forgets the whole liter."
+s04-X51,3/13 for (b),F(1;13)*3,3/13,B,Multiplies 1/13 and 3.
+s04-X51,39 for (b),3/F(1;13),39,C,Turns the total and the divisor around.
+s04-X51,1/15 for (b),F(1;12+3),1/15,I,Counts 12 large parts and 3 small ones.
+s04-X52,7 × 1/8 for (a),7*F(1;8),7/8,G,Picks the largest denominator.
+s04-X52,2 × 1/8 for (a),2*F(1;8),2/8,G,Picks the largest denominator.
+s04-X52,8/7 for (b),8*F(1;7),8/7,B,Multiplies 8 and 1/7.
+s04-X52,7/8 for (b),7*F(1;8),7/8,B,Multiplies 7 and 1/8.
+s04-X52,1/56 for (b),F(1;7)/8,1/56,C,Turns the total and the divisor around.
+s04-E1a1,"Only the ink is drawn, in 4 parts, and the whole liter is missing",,,A,"Names the share as one of 4, and forgets the whole liter."
+s04-E1a1,"4 liters are drawn, each cut into 9",,,C,Turns the total and the divisor around.
+s04-E1a1,8 large parts and 4 small ones are counted as 12,8+4,12,I,Counts pieces that are not equal.
+s04-E1a2,1/4,F(1;4),1/4,A,"Names the share as one of 4, and forgets the whole liter."
+s04-E1a2,"4/9, or 4 × 1/9",4*F(1;9),4/9,B,Multiplies 4 and 1/9.
+s04-E1a2,"36, or 4 ÷ 1/9",4/F(1;9),36,C,Turns the total and the divisor around.
+s04-E1a2,1/12,F(1;8+4),1/12,I,Counts 8 large parts and 4 small ones.
+s04-E1b1,"Only one meter is drawn, with 7 leads",1/F(1;7),7,H,Counts the leads in one meter only.
+s04-E1b1,One seventh of a meter is cut into 5,,,C,Turns the total and the divisor around.
+s04-E1b2,"5/7, or 5 × 1/7",5*F(1;7),5/7,B,Multiplies 5 and 1/7.
+s04-E1b2,"1/35, or 1/7 ÷ 5",F(1;7)/5,1/35,C,Turns the total and the divisor around.
+s04-E1b2,7,1/F(1;7),7,H,Counts the leads in one meter only.
+s04-E2a2,15/9,F(3*5;9),15/9,E,Keeps only one denominator.
+s04-E2a2,15/4,F(3*5;4),15/4,E,Keeps only one denominator.
+s04-E2b2,22/3 for 2 2/3,F(22;3),22/3,D,Joins the 2 and the 2.
+s04-E2b2,11/2 for 1 1/2,F(11;2),11/2,D,Joins the 1 and the 1.
+s04-E2b2,24/2,F(3*8;2),24/2,E,Keeps only one denominator.
+s04-E2b2,24/3,F(3*8;3),24/3,E,Keeps only one denominator.
+s04-E3a,A story for 2 ÷ 1/11,,,C,Turns the total and the divisor around.
+s04-E3b,"Only the 1/11 is drawn, in 2 parts, and the whole meter is missing",,,A,"Names the share as one of 2, and forgets the whole meter."
+s04-E3b,Ten large parts and 2 small ones are counted as 12,10+2,12,I,Counts pieces that are not equal.
+s04-E3b,"2 meters are drawn, each cut into 11",,,C,Turns the total and the divisor around.
+s04-E3c,1/2,F(1;2),1/2,A,"Names the share as one of 2, and forgets the whole meter."
+s04-E3c,2/11,2*F(1;11),2/11,B,Multiplies 2 and 1/11.
+s04-E3c,22,2/F(1;11),22,C,Turns the total and the divisor around.
+s04-E3c,1/12,F(1;10+2),1/12,I,Counts 10 large parts and 2 small ones.
+s04-E3d,"It counts pieces or people, and the story and quotient in 3(a) and 3(c) do not",,,C,Turns the total and the divisor around.
+s04-E4a,A story for 1/9 ÷ 2,,,C,Turns the total and the divisor around.
+s04-E4b,"Only one meter is drawn, with 9 pieces",1/F(1;9),9,H,Counts the pieces in one meter only.
+s04-E4b,One ninth of a meter is cut into 2,,,C,Turns the total and the divisor around.
+s04-E4c,2/9,2*F(1;9),2/9,B,Multiplies 2 and 1/9.
+s04-E4c,1/18,F(1;9)/2,1/18,C,Turns the total and the divisor around.
+s04-E4c,9,1/F(1;9),9,H,Counts the pieces in one meter only.
+s04-E4d,"It measures one share, and the story and quotient in 4(a) and 4(c) do not",,,C,Turns the total and the divisor around.
+s04-E4d,"It is a part of the 2 meters, and the story and quotient in 4(a) and 4(c) do not say so",,,B,Reads the quotient as a fraction of the total.
+s04-X54a,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
+s04-X54a,"70, or 7 ÷ 1/10",7/F(1;10),70,C,Turns the total and the divisor around.
+s04-X54a,1/16,F(1;9+7),1/16,I,Counts 9 large parts and 7 small ones.
+s04-X54a,7/10,7*F(1;10),7/10,B,Multiplies 7 and 1/10.
+s04-X54b,9/6,9*F(1;6),9/6,B,Multiplies 9 and 1/6.
+s04-X54b,6,1/F(1;6),6,H,Counts the ties in one meter only.
+s04-X54b,1/54,F(1;6)/9,1/54,C,Turns the total and the divisor around.
+s04-X54b,“It must be less than 9”,,,F,Says that division makes a number smaller.
+s04-X54b,"“Fewer, because 1/12 is larger”",,,G,Takes a larger denominator for a larger part.
+s04-X54c,23/5 for 2 3/5,F(23;5),23/5,D,Joins the 2 and the 3.
+s04-X54c,39/5,F(3*13;5),39/5,E,Keeps only one denominator.
+s04-X54c,39/7,F(3*13;7),39/7,E,Keeps only one denominator.
+s04-X54d,14/10,F(2*7;10),14/10,E,Keeps only one denominator.
+s04-X54d,14/9,F(2*7;9),14/9,E,Keeps only one denominator.
