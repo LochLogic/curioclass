@@ -43,7 +43,7 @@ Arc: five days on the categories and the year's tools (the seven interactions, t
 Arc: five days on the six faiths in pairs, two on African practice, three on spread as a geography of diffusion, then three on one empire in depth that tie power back to belief. Faiths come before spread so students know what moved before they map how.
 
 - Readiness: the last ten minutes of day 15, on grade 6's origins of Judaism, Christianity and Islam and grade 7's Hinduism, Shang and Zhou with Confucius, and Buddhism in East Asia (none used in grade 8), one item per faith; days 17, 18 and 23 use it.
-- End-of-unit assessment, day 29: the six faiths and their timeline, the monotheisms compared, African practice and its survival, a diffusion map with the means of spread, and the chosen empire's power, religion and culture scored from days 27 and 28 beside a context question on an unseen source. Respond day 30.
+- End-of-unit assessment, day 29: the six faiths and their timeline, the monotheisms compared, African practice and its survival, a diffusion map with the means of spread, and the chosen empire's power, religion and culture scored from day 28 beside a context question on an unseen source. Respond day 30.
 - Day 24 works from prepared route maps so the day is the means of spread; day 25 keeps the diffusion reasoning.
 - Candidate: the Tang and Buddhism's spread to Korea and Japan, kept, inside day 23, 0 added days. Candidate: the 1054 split, kept, part of day 24, 0 added days.
 

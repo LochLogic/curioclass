@@ -64,3 +64,59 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s01-A5a,groups,16,R,"checks on a source, with a new made-up sign"
 14,15,s01-A4a,groups,0,D,"keys for a map, with a new made-up island; a second group in the same 16 minutes"
 14,15,s01-A4b,groups,0,K,"lanes on a timeline, with a new made-up pair; a third group in the same 16 minutes"
+15,16,s01-X15,warm-up,3,S,day 15 exit: shared years; a miss is met again in the made-up towns
+15,16,s01-X15b,warm-up,0,S,"day 15 exit: a source that could show a link, inside the X15 repair"
+15,16,s02-R1,own,5,,"readiness check: one founder; with the reference cards, in the small group. Error letter in unit 2: A"
+15,16,s02-R2,own,0,,readiness check: a carrier; in the same five minutes; met again on day 23. Error letter in unit 2: D
+15,16,s02-R3,warm-up,5,,"readiness check: the place of ancient Israel, on the map; what monotheism means comes back on days 18 and 20. Error letter in unit 2: B"
+15,16,s02-R4,own,0,,readiness check: filial piety; in the same five minutes; met again on day 18. Error letter in unit 2: N
+15,16,s02-R5,own,0,,readiness check: the Jewish setting of Christianity; in the same five minutes; met again on day 19. Error letter in unit 2: C
+15,16,s02-R6,warm-up,0,,"readiness check: Mecca and Medina, on the map; inside the five minutes; met again on days 19 and 24. Error letter in unit 2: C"
+14,18,s01-A4c,warm-up,3,L,"Paper 3 back: the chart, with a written line, and one thing to fix"
+14,18,s01-A3a s01-A3b s01-A3c,warm-up,0,,Paper 3 back with a written line; met again on day 25
+14,18,s01-A5b,warm-up,0,,Paper 4 back with a written line; sources are met again on day 20
+14,18,s01-A5c,warm-up,0,C,Paper 4 back with a written line; met again on day 20
+14,18,s01-A6a s01-A6b s01-A6c,warm-up,0,E,Paper 4 back with a written line; met again on day 28
+14,20,s01-A2a s01-A2b,warm-up,5,,"what moved, and from where to where, with a new made-up stone"
+14,20,s01-A5a s01-A5b s01-A5c,warm-up,0,C,"what a one-sided source is good for, with the same made-up stone"
+16,17,s02-X16,own,5,C,day 16 exit: order and place of two faiths
+16,17,s02-X16b,own,0,A,"day 16 exit: why a band, inside the X16 repair"
+17,18,s02-X17,own,5,T,"day 17 exit: karma, and the path"
+17,18,s02-X17b,own,0,N,"day 17 exit: one belief explained, inside the X17 repair"
+18,19,s02-X18,own,5,N,"day 18 exit: covenant, and filial piety"
+18,19,s02-X18b,own,0,,"day 18 exit: one more teaching each, inside the X18 repair"
+19,20,s02-X19,own,5,V,day 19 exit: one God in both faiths; error W is met in the same group
+19,20,s02-X19b,own,0,,"day 19 exit: one more teaching each, inside the X19 repair"
+20,21,s02-X20,own,5,B,day 20 exit: shared history and different teachings; error I is met in the same group. Section 2.2 sets the part
+21,22,s02-X21,own,5,E,"day 21 exit: many peoples, and who does what; the slips with no letter are met with the sheet open"
+21,22,s02-X21b,own,0,M,"day 21 exit: what an interview can date, inside the X21 repair"
+22,23,s02-X22,own,5,Y,day 22 exit: kept and changed; error Q is met in the same group. Section 2.3 sets the part
+22,23,s02-X22b,own,0,E,"day 22 exit: what two cases cannot show, inside the X22 repair"
+23,24,s02-X23,own,5,D,day 23 exit: what an arrow can show; an arrow turned around is met in the same group
+23,24,s02-X23b,own,0,H,"day 23 exit: support is not first arrival, inside the X23 repair"
+24,25,s02-X24,own,5,D,day 24 exit: land taken is not people converted; one word for a whole faith is met in the same group
+24,25,s02-X24b,own,0,C,"day 24 exit: what 1054 marks, inside the X24 repair"
+25,26,s02-X25,own,5,X,day 25 exit: why one route; section 2.4 sets the part
+25,26,s02-X25b,own,0,F,"day 25 exit: a link each way, inside the X25 repair"
+26,27,s02-X26,own,5,S,"day 26 exit: places and order (error C is met in the same group), with Second try 27"
+26,27,s02-X26b,own,0,Q,"day 26 exit: a ruler joined to a work, inside the X26 repair"
+27,28,s02-X27,own,5,Z,"day 27 exit: near and wide reasons, with Second try 28; the marked page goes back in the same five minutes"
+27,28,s02-X27b,own,0,L,"day 27 exit: what a coin cannot prove, inside the X27 repair"
+28,30,s02-X28,groups,4,G,"day 28 exit, kept for day 30 because day 29 gives nothing back: card Whose work?, in pairs, inside the group time"
+28,30,s02-X28b,groups,0,L,"day 28 exit: what two sources leave out, on the same card"
+29,30,s02-A2,groups,16,C,"Paper 1: places, times and one founder in Where and when; teachings not joined in Two teachings and a link"
+29,30,s02-A3,groups,0,P,"Paper 1: Shared and different, in the same 16 minutes; letters B and I too"
+29,30,s02-A1,groups,0,S,"Paper 2: Where and when, or Roads and reasons, in the same 16 minutes"
+29,30,s02-A1b,groups,0,X,"Paper 2: Roads and reasons, in the same 16 minutes; letters F and Q too"
+29,34,s02-A4,papers back,3,E,"Paper 3 back in one clipped set: students read the written line on each paper, in private"
+29,34,s02-A4b,papers back,0,Y,"Paper 3, in the same minutes"
+29,34,s02-A5a,papers back,0,O,"Paper 3, in the same minutes"
+29,34,s02-A5b,papers back,0,Q,"Paper 3, in the same minutes"
+29,34,s02-A5c,papers back,0,G,"Paper 3, in the same minutes"
+29,34,s02-A6,papers back,0,Z,"Paper 4, in the same minutes; taken in again, because card C is printed on Paper 4"
+29,34,s02-A6b,papers back,0,L,"Paper 4, in the same minutes"
+29,34,s02-A6k,papers back,0,Z,"Paper 4K, in the same minutes; taken in again, because card C is printed on Paper 4"
+29,34,s02-A6kb,papers back,0,L,"Paper 4K, in the same minutes"
+29,34,s02-A5,papers back,0,Q,"the day 28 map and claim, scored on the evenings of days 28 and 33, in the same set"
+30,34,s02-X30,papers back,0,,"day 30 exit, read during the readiness check; back with Papers 3 and 4"
+30,34,s02-X30b,papers back,0,Q,"day 30 exit, on the same slip"
