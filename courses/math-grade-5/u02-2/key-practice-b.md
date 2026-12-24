@@ -18,12 +18,12 @@ For the teacher only. Show the answers after students have tried the work. Accep
 - Show one item at a time. Each wrong answer has its letter beside it.
 - **2(b).** 5 ÷ 8 = 5/8 meter. A for 8/5. C for 5/40 or for no unit.
 - **2(c), the pair.** 0 and 1. F for 1 and 2.
-- **3(a), the equation.** 17 ÷ 6 = 17/6, or 17 ÷ 6 = 2 5/6. A for 6/17.
+- **3(a), the equation.** 17 ÷ 6 = 17/6, or 17 ÷ 6 = 2 5/6. Also right: 17 ÷ 6 with your own mixed number, because the mixed number has its own mark. A for 6/17.
 - **3(a), the mixed number.** 2 5/6 kilograms. B for 2 5/17. B for 17/6 left as it is. G for 2 with 5 left over. C for no unit.
 - **3(c), the pair.** 2 and 3. F for 3 and 4, or for 12 and 18.
 - For an x with no letter, A for an equation, B for the mixed number and F for a pair.
 - The board does not show 1(a), 1(b), 2(a), 3(b) or the reasons. The teacher has marked them.
-- After class, check each x in a pair. A pair that fits the student’s own share is right.
+- After class, check each x beside a pair, and beside the equation in 3(a). A pair that fits the student’s own share is right. So is 17 ÷ 6 with the student’s own mixed number.
 
 ## Teacher: day 21, repair boxes
 

@@ -25,7 +25,7 @@ Cut eight equal paper strips for the first lesson and about 40 more for the smal
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
-| 15 | Share and Draw | exit slip, eight strips, 69 counters, board picture, boards, the day 14 exits |
+| 15 | Share and Draw | exit slip, eight strips, 69 counters, colored pencils, board picture, boards, the day 14 exits |
 | 16 | Draw It, Name It | exit slip, strips, board pictures, boards, the day 15 slips |
 | 17 | Match the Share | exit slip, strips, board pictures, boards, the day 16 slips |
 

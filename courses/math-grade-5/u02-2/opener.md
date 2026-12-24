@@ -36,6 +36,9 @@ Before day 20, copy both check sheets and the large print. Do not staple the two
 
 - A: turns the numerator and the denominator around.
 - B: uses the total as the denominator of the part that is left, or gives no mixed number when one is asked for.
+- C: calls one share a fraction of all the wholes together, or leaves out the unit.
+- D: accepts unequal amounts as equal shares.
+- E: takes the numerator for the number of people.
 - F: names two whole numbers that the share is not between.
 - G: leaves the remainder unshared.
 - H: gives one example as the reason for every pair of numbers.
