@@ -3028,3 +3028,5 @@ lanes", "The lanes") and ENGINES.md.
   stems in a child's words, pieces named by title and a quick record beside the full one. The rule text sat in draft PR
   1324 and never landed, though the build and grade 2 unit 1 followed it. LESSON-DAY.md "Words a child reads". New and
   next-edited pages only.
+- **The next Codex push** (Lemay, 2026-12-24): Codex writes and Claude gives the final reads beside it, until Claude's weekly
+  pool reaches 92 percent, so little waits and Codex learns from the reads as it goes. Starts only on Lemay's word.
