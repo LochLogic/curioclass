@@ -69,9 +69,9 @@ These times are our estimates. If you run behind, sheet 4 is the one to let slid
 
 - **Day 104.** Day 105 begins with that ticket.
 - **Day 105.** The student sits the assessment with the class, takes the ticket first on day 107, and has a short talk with you in reading time that day.
-- **Day 106.** The student sits the same paper on day 107, with a card and numbered envelopes, in a corner away from the talk. There is no second form. Classmates plan and mend their own answers in silence that day, and no marked paper, card or screen entry is near that desk. Those sheets are marked on the evening of day 108 and go back on day 111.
+- **Day 106.** The student sits form B on day 107, two different texts with the same ten kinds of question. It comes with a card and six numbered envelopes, kept sealed in your teacher folder, and it is sat in a corner away from the talk. The slips and the class's cards stay away from that desk. The sheets are marked on the evening of day 108, with the form B guide, and go back on day 111.
 - **Day 107.** Day 108 begins with the ticket. Sheets 1 and 2 go back in the reading time. A student who used the away card on day 107 skips that ticket.
-- **Days 106 and 107.** The card and envelopes come out on day 108.
+- **Days 106 and 107.** Form B is sat on day 108, with the same card and envelopes.
 - **Day 108.** The goal slip is finished on day 111.
 
 A student who needs more time puts a star on the sheet and finishes it at the start of day 107. Sheet 2 is the exception. It is finished on day 106, facing away from the screen, before that student sees an entry.
@@ -82,8 +82,8 @@ Day 108 can fold into day 107. Keep the ticket and the mended answer. The page o
 
 ## Words that need care
 
-The two assessment texts tell how British forces came to have the Rosetta Stone after the French were defeated in Egypt in 1801. They give the facts and take no side. Egyptian priests and carvers made the inscription, and people disagree about where the stone should be now. Nobody is asked to speak for a country, a language or a family.
+The two texts of form A tell how British forces came to have the Rosetta Stone after the French were defeated in Egypt in 1801. They give the facts and take no side. Egyptian priests and carvers made the inscription, and people disagree about where the stone should be now. Form B tells how a clerk moved the signed Declaration of Independence before British troops burned government buildings in Washington in 1814. It names no side as right. Nobody is asked to speak for a country, a language or a family.
 
 ## Set out
 
-For day 106 you need one screen, or a device at each table, for a short entry. With no screen, the entry goes on the board and you note that the digital part is still to do. Day 107 needs a quiet corner if somebody was away.
+For day 106 you need one screen, or a device at each table, for a short entry. With no screen, the entry goes on the board and you note that the digital part is still to do. Day 107 needs a quiet corner if somebody was away, and a device for the form B entry.
