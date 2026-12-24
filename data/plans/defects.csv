@@ -3078,3 +3078,10 @@ date,course,artifact,layer,found_by,kind,summary,status,ref,made_at
 2026-12-24,math-grade-5,s05-X71,items,answer-key,small,"A wrong number in the place of h earns the equation mark, so a false equation such as 54 x 40 = 2,376 counts.",open,docs/reviews/math-grade-5/answer-key-math-grade-5-u05-2026-12-24.md,keys
 2026-12-24,math-grade-5,s05-X66,items,answer-key,small,"22 x 125 = 2,750 is a true close estimate and scores 0. Same in s05-X69.",open,docs/reviews/math-grade-5/answer-key-math-grade-5-u05-2026-12-24.md,keys
 2026-12-24,math-grade-5,s05-X75,items,answer-key,small,"The route 9,800 divided by 275 is not named.",open,docs/reviews/math-grade-5/answer-key-math-grade-5-u05-2026-12-24.md,keys
+2026-12-24,math-grade-5,s06-X87,items,answer-key,small,The reason lists only 0.491; 0.492 and 0.4915 also fit.,open,docs/reviews/math-grade-5/key-read-u06.md,keys
+2026-12-24,math-grade-5,s06-X80,items,answer-key,small,The rule that the asked form is needed and the rule that digits with the unit cost nothing sit close together; also X90b.,open,docs/reviews/math-grade-5/key-read-u06.md,keys
+2026-12-24,math-grade-5,s06-E2d,items,answer-key,small,'It must be written in 2(b)' stands against 'an answer counts anywhere in the same question'; also X90a.,open,docs/reviews/math-grade-5/key-read-u06.md,keys
+2026-12-24,math-grade-5,s06-E1f,items,answer-key,small,"8 thousandths are more than 5 thousandths earns 0 while 958 is more than 955 earns, with no reason given.",open,docs/reviews/math-grade-5/key-read-u06.md,keys
+2026-12-24,math-grade-5,s06-X81,items,answer-key,small,'50 or 5 tens' counts though the sheet asks for a multiplication; also E3b and X90b.,open,docs/reviews/math-grade-5/key-read-u06.md,keys
+2026-12-24,math-grade-5,s06-E1d,items,answer-key,small,'The two times are the same' and 'two different times' are light hints; also E1g.,open,docs/reviews/math-grade-5/key-read-u06.md,keys
+2026-12-24,math-grade-5,s06-X90b,items,answer-key,small,Day 80 practice 3.209 has the same decimals as 61.209.,open,docs/reviews/math-grade-5/key-read-u06.md,keys
