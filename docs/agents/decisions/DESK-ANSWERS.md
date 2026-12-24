@@ -3024,3 +3024,7 @@ lanes", "The lanes") and ENGINES.md.
   model or a definition in view is a small point and never blocks a grade. Unit and course checks: notes away unless the
   page says otherwise. Narrows the 2026-12-22 entry above. No retroactive work (Cory, same day): passed pages and keys
   stand, and "put it away" lines already printed stay.
+- **Words a child reads** (Cory, 2026-12-14; written into the rules 2026-12-23): the K-2 "invented for practice" wording,
+  stems in a child's words, pieces named by title and a quick record beside the full one. The rule text sat in draft PR
+  1324 and never landed, though the build and grade 2 unit 1 followed it. LESSON-DAY.md "Words a child reads". New and
+  next-edited pages only.

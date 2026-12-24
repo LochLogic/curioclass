@@ -85,7 +85,7 @@ The early jobs (J1, J4, J5, D1, PRs 1881 and 1882) all landed. What was left ove
 Nothing is left outside the list: every open point is a row in data/plans/later.csv. Work kept off main on purpose:
 `lead/side-reads-15` (ELA 6 unit 2, signed through day 43), `lead/push-checks-ela-44` and `lead/ela6-unit2` (all of it),
 `hold/eld-3-to-5-uncut-2026-12-22` (L267), `hold/ela-uncut` and `hold/math-uncut` (L223),
-`claude/lane-runner-reads` (L265), and PR #1324 (L213). The 11 `lane/*` branches are on the owner's PC only: GitHub
+and `claude/lane-runner-reads` (L265). The 11 `lane/*` branches are on the owner's PC only: GitHub
 deleted each one when its last pull request merged, and their content is on main.
 
 The tools study is in [pipeline/shared/tools-study-2026-12/STUDY.md](pipeline/shared/tools-study-2026-12/STUDY.md).
@@ -181,9 +181,8 @@ The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-
   about 43 hours of after-class marking over days 150 to 153: an owner call (later.csv L219).
 - **Science grade 7** (41 days on lane/science), **social studies grade 5** (160) and **WGAC-I** (66) moved in the burn
   and paused at the Codex soft stop.
-- **Math grade 2 unit 1** (draft PR #1324): 19 days in the day shape, written for a grade 2 teacher's review (the
-  review that started the day shape, 2026-12-13). Cory sent her the second draft on 2026-12-21; the fix pass waits
-  for her feedback (later.csv L213), then the key loop and a final read. Packets: docs/pipeline/shared/curriculum/math-grade-2-unit-1-review/.
+- **Math grade 2** closed 2026-12-23 (PRs 1925 and 1927): unit 1 carries the grade 2 teacher reader's notes, and a
+  fresh ten-day sample found no serious fault. Draft PR 1324 is replaced by these and closed.
 - **Work board:** curioclass.org/ops, rebuilt from main on every push by .github/workflows/ops.yml (scripts/ops_board.py to R2, served by worker/index.js; noindex, unlisted), not by the site deploy. Hatched blue cells (h) are Codex-read but held by the chain; the bubble says which grade or layer they wait for.
 - **Accessibility:** scripts/a11y scans the key pages in CI (`--strict`, not a required check).
 - **Funding outreach** is active and the owner sends everything. Funding files stay out of this public repository: docs/funding/ moved to the owner's PC archive on 2026-12-12 (it remains in git history).
