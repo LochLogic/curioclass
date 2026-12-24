@@ -32,3 +32,16 @@ from_day,to_day,what,where,minutes,error,note
 39,40,s03-X39b,own,0,E,on the same slip: what a book can and cannot teach
 40,41,s03-X40,own,5,E,"Second try 41: seen, or told"
 40,41,s03-X40b,own,0,E,on the same slip: what a note adds for its readers
+1,2,s01-R1,warm-up,5,Q,"readiness: everyone traces the sea, the mountains and the river on the road map; R2 is asked aloud in the same five minutes"
+1,2,s01-R2,warm-up,0,Q,"readiness: one mountain and one border sorted under the two map names, inside the R1 repair"
+1,2,s01-X1,own,5,A,"day 1 exit: who moved, what moved, who was in control, with the small group"
+1,6,s01-R3,warm-up,0,B,"readiness: how a harbor and a river help trade, inside the R4 repair"
+2,3,s01-X2,own,0,A,"day 2 exit: trade told from conquest, inside the X2b repair"
+3,4,s01-X3,own,0,A,"day 3 exit: moving told from taking over, inside the X3b repair"
+4,5,s01-X4,own,5,E,day 4 exit: a question made narrower
+4,5,s01-X4b,own,0,P,"day 4 exit: a date or an issue, inside the X4 repair"
+5,6,s01-X5,own,5,K,day 5 exit: two bars on one scale
+5,6,s01-X5b,own,0,S,"day 5 exit: evidence beyond dates, inside the X5 repair"
+1,6,s01-R4,warm-up,5,B,"readiness: what a harbor allows and what people choose, asked again with an exposed shore"
+2,3,s01-X2b,own,5,H,day 2 exit: gain and loss for one person each
+3,4,s01-X3b,own,5,H,"day 3 exit: who gained, who lost and who had no say"
