@@ -27,7 +27,7 @@ North is at the top.
 
 **Key**
 
-The patterned outline marks land under water in this image. In the grid, [W] marks places inside the outline.
+The patterned outline marks where water was in this image. In the grid, [W] marks places inside the outline.
 
 **Caption**
 

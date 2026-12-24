@@ -10,7 +10,7 @@ teacher_note: Form B, for a student who was away on day 15. Trade it for the fir
 
 Name ______________________________ &nbsp;&nbsp; Date ______________
 
-**3.** Using the explanation, map key and caption, how could an unusually high tide put the low street at risk?
+**3.** Using the explanation, map key and caption, how could a tide rise higher than usual and put the low street at risk?
 
 Write a full paragraph. After each idea, show where you found it: a paragraph number, the key or the caption.
 

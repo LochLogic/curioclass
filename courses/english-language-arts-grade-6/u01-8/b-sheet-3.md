@@ -14,7 +14,7 @@ Name ______________________________ &nbsp;&nbsp; Date ______________
 
 ______________________________________________________________________
 
-**8.** How does Selma’s signed correction support your theme? Cite a detail.
+**8.** How does Selma’s signed correction support your theme? Cite a detail and its paragraph.
 
 | |
 |---|

@@ -26,7 +26,7 @@ Credit: Original work by Curio Class.
 
 **Extent** means how far something spreads. **Conceal** means hide.
 
-(1) Recording the extent of floodwater is important for understanding past events and for planning future development alongside rivers.
+(1) A record of a flood's extent helps people understand what happened and decide where to build beside a river.
 
 (2) Several satellites carry instruments that regularly photograph the surface of Earth. By comparing an image taken before a flood with another image taken during it, scientists can identify land that is newly covered by water and map how far the flood had spread at the moment when the satellite passed overhead.
 
@@ -34,6 +34,6 @@ Credit: Original work by Curio Class.
 
 (4) Clouds and overhanging vegetation can also conceal water from a satellite. If, for example, an image shows a flooded field beside a thick forest, the water may continue beneath the trees, where the instruments cannot detect it. For this reason, scientists often combine images with measurements from equipment along the river to estimate how much land was covered.
 
-(5) This kind of information is valuable to communities that are preparing maps, protecting structures, and planning for the next emergency.
+(5) Communities can then use the results when they prepare maps, protect structures, and get ready for the next emergency.
 
 **Source.** Written by Curio Class, 2026. Facts checked against pages from the U.S. Geological Survey and NASA, among them *Mapping Past Floods to Help Predict Future Ones* <https://science.nasa.gov/missions/landsat/mapping-past-floods-to-help-predict-future-ones/>

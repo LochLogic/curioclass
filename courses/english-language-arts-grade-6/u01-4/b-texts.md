@@ -8,7 +8,7 @@ teacher_note: Form B of the day 15 check, for a student who was away that day. K
 ---
 # High Tide
 
-**1.** High tide flooding occurs when the major source of water involved in a flood is the ocean. Low-lying areas along the coast are particularly susceptible to it. The ocean rises and falls every day, but some high tides are considerably higher than the daily average. This can happen around a full or new moon, when the moon and the sun line up and pull on the water together, or when wind pushes the ocean toward the land.
+**1.** High tide flooding occurs when the ocean rises above its usual high mark and spreads over land. Low-lying ground along the coast is especially vulnerable to it. The ocean rises and falls every day, but some high tides are considerably higher than the daily average. This can happen around a full or new moon, when the moon and the sun line up and pull on the water together, or when wind pushes the ocean toward the land.
 
 **2.** Many coastal towns have underground pipes that use gravity to carry water from the streets down to an outfall at the shore. That works only while the water at the outfall stays lower than the street drains. When an unusually high tide covers the outfall, seawater can flow backward through the pipes, rise through the drains, and accumulate in low places that may be some distance from the shore.
 

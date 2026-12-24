@@ -25,4 +25,6 @@ For error A, turn a topic into a whole idea, or go back to what the text says. F
 
 ## Set out
 
+A student who sat form B of the day 31 check on day 32 gets it back in the reading time on day 35, with the numbered repair slip and the day 32 page. A student who was away on both of those days sits the first two leaves on day 36, minutes 11 to 45, at a quiet desk. The section 1.8 opener has the directions, and the third leaf waits for day 40.
+
 Print each feature once for each student as a packet of four leaves. Students number the paragraphs under each heading themselves on day 34. The Babylon feature packet serves the whole unit from day 33, and the stone feature packet from day 35. Students may write in the margins. Keep the exits covered until their minute. Before day 35, fill in the conference roster with the students who still have a private reading or a spoken language turn to give from unit 1.
