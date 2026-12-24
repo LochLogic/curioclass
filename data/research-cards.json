@@ -1,5 +1,5 @@
 {
-  "note": "Research Cards (Supply Closet). Grades K-2 intro to research: page 1 is a short read with quick facts and words to know; page 2 is the child's research page. Facts checked by a fresh agent before publishing.",
+  "note": "Research Cards (Supply Closet). Grades K-2 intro to research: page 1 is a short read with quick facts and words to know; page 2 is the child's research page. Facts checked by a fresh agent before publishing. Dinosaur cards (kind dinosaur) also carry `say` (how to say the name) and `corner` (the Fact corner rows); the source of every claim on them is in data/research-sources.csv.",
   "kinds": [
     [
       "person",
@@ -16,6 +16,10 @@
     [
       "animal",
       "Animals"
+    ],
+    [
+      "dinosaur",
+      "Dinosaurs"
     ]
   ],
   "cards": [
@@ -3126,6 +3130,2059 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-1-parents-and-offspring"
+      ]
+    },
+    {
+      "id": "allosaurus",
+      "kind": "dinosaur",
+      "title": "Allosaurus",
+      "emoji": "🦖",
+      "say": "AL-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "different lizard"
+        ],
+        [
+          "Lived",
+          "about 150 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "about 30 feet long"
+        ],
+        [
+          "Weight",
+          "about 3 tons"
+        ],
+        [
+          "Food",
+          "meat"
+        ],
+        [
+          "Found in",
+          "the western USA"
+        ]
+      ],
+      "read": [
+        "Here is a real mystery. One place in Utah has more than 12,000 dinosaur bones. Most of them come from Allosaurus, a big meat eater. At least 40 of them died there. Why?",
+        "Scientists have ideas. Maybe the animals got stuck in a trap of mud. Maybe there was no rain, and they came to look for water. So far, no idea has been proved.",
+        "Another Allosaurus, called Big Al, was found in Wyoming in 1991. Big Al's bones show 19 hurts and illnesses, like broken ribs and a sore toe. Life was hard, even for a hunter."
+      ],
+      "facts": [
+        "Its teeth had edges like a saw.",
+        "Cowboys and shepherds saw the black bones in Utah first.",
+        "Big Al's skeleton is almost all there.",
+        "A computer test showed its skull was light but very strong.",
+        "Some scientists think it chopped with its top jaw, like an ax."
+      ],
+      "words": [
+        [
+          "mystery",
+          "something no one can explain yet"
+        ],
+        [
+          "trap",
+          "a place that is hard to get out of"
+        ],
+        [
+          "jaw",
+          "the bones that hold the teeth"
+        ]
+      ],
+      "questions": [
+        "What is the mystery in Utah?",
+        "Name one idea about why they died there.",
+        "What do Big Al's bones show?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "ankylosaurus",
+      "kind": "dinosaur",
+      "title": "Ankylosaurus",
+      "emoji": "🛡️",
+      "say": "an-KYE-loh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "fused lizard (fused means joined together)"
+        ],
+        [
+          "Lived",
+          "about 68 to 66 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "20 to 26 feet long"
+        ],
+        [
+          "Weight",
+          "4 to 9 tons"
+        ],
+        [
+          "Food",
+          "low plants"
+        ],
+        [
+          "Found in",
+          "the USA and Canada"
+        ]
+      ],
+      "read": [
+        "This dinosaur was built like a tank. Bony plates covered its back. Its tail ended in a heavy club made of bone.",
+        "Barnum Brown's team found the first bones in Montana in 1906, but there was no tail club. In 1910, in Canada, they found a whole skull and a club. No one has ever found a whole skeleton.",
+        "What was the club for? People thought it was for hitting meat eaters. Then scientists looked at a cousin named Zuul. It had broken spikes on its sides that had healed. So maybe these dinosaurs hit each other!"
+      ],
+      "facts": [
+        "Many bones in its head and body were joined together.",
+        "It bit off low plants with its beak.",
+        "It could swing its tail from side to side.",
+        "Its armor came loose after it died, so no one is sure where each piece went.",
+        "Its bones are in a museum in New York City."
+      ],
+      "words": [
+        [
+          "plate",
+          "here, a flat piece of bone"
+        ],
+        [
+          "club",
+          "a heavy stick with a big end, for hitting"
+        ],
+        [
+          "armor",
+          "a hard cover that keeps a body safe"
+        ]
+      ],
+      "questions": [
+        "What was at the end of its tail?",
+        "What did the team find in Canada in 1910?",
+        "What did scientists see on Zuul's sides?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "barapasaurus",
+      "kind": "dinosaur",
+      "title": "Barapasaurus",
+      "emoji": "🦕",
+      "say": "buh-RAH-pah-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "big-legged lizard"
+        ],
+        [
+          "Lived",
+          "more than 170 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "about 46 feet long"
+        ],
+        [
+          "Weight",
+          "about 20 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "India"
+        ]
+      ],
+      "read": [
+        "The first bone was a leg bone as tall as a grown-up. The scientists who dug it up in India gave it a nickname, Bara Pa. In the Bengali language, that means big leg or big foot.",
+        "They kept digging near the village of Pochampalli. They found about 300 bones from several animals. Big fossil tree trunks lay with the bones. Maybe a flood swept the animals and the trees away together. That is a guess.",
+        "Scientists in the city of Kolkata put the bones together to make one skeleton. But one big part is missing. No one has found the skull. So how do they know what it ate? They found a few of its teeth."
+      ],
+      "facts": [
+        "Its teeth were shaped like spoons.",
+        "Its full name honors Rabindranath Tagore, a famous poet from India.",
+        "It got its science name in 1975.",
+        "It is one of the early long-necked dinosaurs.",
+        "In 1995, a model of its skeleton rode in a big parade in New Delhi."
+      ],
+      "words": [
+        [
+          "nickname",
+          "a fun name used in place of the real one"
+        ],
+        [
+          "trunk",
+          "the thick, main part of a tree"
+        ],
+        [
+          "poet",
+          "a person who writes poems"
+        ]
+      ],
+      "questions": [
+        "How tall was the first leg bone?",
+        "What lay with the bones?",
+        "What part has no one found?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "borealopelta",
+      "kind": "dinosaur",
+      "title": "Borealopelta",
+      "emoji": "🛡️",
+      "say": "BOR-ee-AL-oh-PEL-tah",
+      "corner": [
+        [
+          "Name means",
+          "shield of the north"
+        ],
+        [
+          "Lived",
+          "about 110 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 18 feet long"
+        ],
+        [
+          "Weight",
+          "almost 3,000 pounds"
+        ],
+        [
+          "Food",
+          "ferns"
+        ],
+        [
+          "Found in",
+          "Canada"
+        ]
+      ],
+      "read": [
+        "In 2011, Shawn Funk was digging in a mine in Canada with a giant machine. It hit something very hard. He stopped to look. It was a dinosaur, and it still had its armor and skin!",
+        "Mark Mitchell took the rock off, bit by bit. It took more than 7,000 hours over almost six years. The dinosaur looks like it is asleep.",
+        "Scientists even found its last meal. Its stomach was full of ferns. They also think its back was reddish brown. Not everyone agrees about the color."
+      ],
+      "facts": [
+        "Its full name, Borealopelta markmitchelli, honors Mark Mitchell.",
+        "It lived on land, but its body washed out to sea and sank.",
+        "It swallowed stones to help grind up its food.",
+        "Only the front half of the body was found.",
+        "You can see it at a museum in Alberta, Canada."
+      ],
+      "words": [
+        [
+          "armor",
+          "a hard cover that keeps a body safe"
+        ],
+        [
+          "fern",
+          "a green plant with feathery leaves"
+        ],
+        [
+          "mine",
+          "a place where people dig things out of the ground"
+        ]
+      ],
+      "questions": [
+        "What did Shawn Funk's machine hit?",
+        "How long did it take to clean off the rock?",
+        "What was its last meal?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "science-2-habitats-and-biodiversity"
+      ]
+    },
+    {
+      "id": "brontosaurus",
+      "kind": "dinosaur",
+      "title": "Brontosaurus",
+      "emoji": "🦕",
+      "say": "BRON-toh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "thunder lizard"
+        ],
+        [
+          "Lived",
+          "about 150 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "about 70 feet long"
+        ],
+        [
+          "Weight",
+          "about 20 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "Wyoming, USA"
+        ]
+      ],
+      "read": [
+        "This giant had a name, lost it and got it back! In 1879, workers in Wyoming dug up a huge skeleton for a scientist named O. C. Marsh. He named it Brontosaurus.",
+        "In 1903, another scientist said it was the same as Apatosaurus, a dinosaur that already had a name. The older name wins, so the name Brontosaurus was dropped. In 2015, scientists compared many skeletons and said it was different after all.",
+        "The skeleton had one more problem. It had no head! For years, a museum showed it with the wrong one. Later the museum gave it a better head."
+      ],
+      "facts": [
+        "Not every scientist agrees that it needs its own name.",
+        "Railroad workers wrote a letter to tell Marsh about big bones in Wyoming.",
+        "People once thought it lived in swamps.",
+        "Its strong legs and feet were made for walking on land.",
+        "Its long neck may have helped it reach high leaves."
+      ],
+      "words": [
+        [
+          "compare",
+          "to look at how things are the same and different"
+        ],
+        [
+          "swamp",
+          "land that is covered with shallow water"
+        ],
+        [
+          "giant",
+          "something very, very big"
+        ]
+      ],
+      "questions": [
+        "Why was the name Brontosaurus dropped?",
+        "What part of the skeleton was missing?",
+        "Where did people once think it lived?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "chilesaurus",
+      "kind": "dinosaur",
+      "title": "Chilesaurus",
+      "emoji": "🌿",
+      "say": "CHILL-ay-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "lizard from Chile"
+        ],
+        [
+          "Lived",
+          "about 150 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "many were as big as a turkey; some grew to 10 feet long"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "Chile"
+        ]
+      ],
+      "read": [
+        "A seven-year-old found this dinosaur! In 2004, Diego Suarez was on a walk with his family in the south of Chile. He was looking for pretty stones with his sister, Macarena. He picked up some bones.",
+        "Diego's mom and dad study rocks for their job. They saw that the bones came from a dinosaur. Later, teams dug up more than a dozen of them.",
+        "It was a puzzle. It had leaf-shaped teeth for eating plants. But other parts looked like the family of meat eaters. Where does it fit in the dinosaur family tree? Scientists still do not agree."
+      ],
+      "facts": [
+        "Part of its science name, diegosuarezi, honors Diego.",
+        "At first, people thought the bones came from different kinds of animals.",
+        "It had two fingers on each hand.",
+        "It walked on two legs.",
+        "Its bones are kept in museums in Chile."
+      ],
+      "words": [
+        [
+          "puzzle",
+          "something that is hard to work out"
+        ],
+        [
+          "dozen",
+          "twelve"
+        ],
+        [
+          "family tree",
+          "a drawing that shows who is related to whom"
+        ]
+      ],
+      "questions": [
+        "How old was Diego when he found the bones?",
+        "What was he looking for?",
+        "What shape were its teeth?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-2-heroes-and-changemakers"
+      ]
+    },
+    {
+      "id": "coelophysis",
+      "kind": "dinosaur",
+      "title": "Coelophysis",
+      "emoji": "🦴",
+      "say": "see-loh-FYE-sis",
+      "corner": [
+        [
+          "Name means",
+          "hollow form"
+        ],
+        [
+          "Lived",
+          "more than 200 million years ago, in the Triassic"
+        ],
+        [
+          "Size",
+          "up to 9 feet long"
+        ],
+        [
+          "Weight",
+          "about 50 pounds"
+        ],
+        [
+          "Food",
+          "meat"
+        ],
+        [
+          "Found in",
+          "New Mexico, USA"
+        ]
+      ],
+      "read": [
+        "In the summer of 1947, George Whitaker was looking for fossils at Ghost Ranch in New Mexico. He found a hill full of bones. There were hundreds of skeletons, piled on top of each other!",
+        "Why did so many die in one place? No one knows for sure. The best idea so far is a flash flood, a fast rush of water after heavy rain.",
+        "One skeleton had small bones in its belly. People said it had eaten a baby of its own kind. In 2006, scientists looked again. The bones came from a small cousin of the crocodile. Coelophysis was not guilty!"
+      ],
+      "facts": [
+        "Its bones were hollow and light.",
+        "Its curved teeth had edges like a saw.",
+        "David Baldwin found the first bones in 1881.",
+        "It is the state fossil of New Mexico.",
+        "In 1998, a Coelophysis skull rode into space on a space shuttle."
+      ],
+      "words": [
+        [
+          "hollow",
+          "empty on the inside"
+        ],
+        [
+          "flash flood",
+          "a sudden rush of water"
+        ],
+        [
+          "saw",
+          "a tool with sharp points for cutting wood"
+        ]
+      ],
+      "questions": [
+        "What did George Whitaker find at Ghost Ranch?",
+        "What is the best idea about why so many died?",
+        "Whose bones were really in the belly?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "cryolophosaurus",
+      "kind": "dinosaur",
+      "title": "Cryolophosaurus",
+      "emoji": "🧊",
+      "say": "KRY-oh-LOAF-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "frozen crested lizard"
+        ],
+        [
+          "Lived",
+          "in the Early Jurassic, more than 170 million years ago"
+        ],
+        [
+          "Size",
+          "about 21 feet long"
+        ],
+        [
+          "Weight",
+          "about 1,000 pounds"
+        ],
+        [
+          "Food",
+          "meat"
+        ],
+        [
+          "Found in",
+          "Antarctica"
+        ]
+      ],
+      "read": [
+        "Could a dinosaur live in Antarctica? This one did! But when it was alive, there were no ice caps there. The land was much warmer, and forests grew.",
+        "Around the end of 1990, a rock scientist named David Elliot was working high on a mountain. He took a walk after lunch and saw bones in the rock. He told William Hammer, who came with a team to dig them out.",
+        "The mountain was more than 13,000 feet high. Helicopters lifted the heavy blocks of rock. Inside was a skull with a strange crest. The crest was thin, so it was probably not for fighting."
+      ],
+      "facts": [
+        "It had many sharp, pointed teeth.",
+        "Its skull was almost whole.",
+        "The bones may come from an animal that was not all grown up.",
+        "Part of its science name, ellioti, thanks David Elliot.",
+        "Scientists do not all agree on how warm Antarctica was."
+      ],
+      "words": [
+        [
+          "crest",
+          "a part that sticks up on top of the head"
+        ],
+        [
+          "helicopter",
+          "a flying machine that can go straight up"
+        ],
+        [
+          "ice cap",
+          "a thick sheet of ice that covers land"
+        ]
+      ],
+      "questions": [
+        "What was Antarctica like when this dinosaur was alive?",
+        "What was David Elliot doing when he saw the bones?",
+        "How did the team lift the heavy rocks?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-2-habitats-and-biodiversity",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "deinocheirus",
+      "kind": "dinosaur",
+      "title": "Deinocheirus",
+      "emoji": "💪",
+      "say": "DINE-oh-KYE-rus",
+      "corner": [
+        [
+          "Name means",
+          "terrible hand"
+        ],
+        [
+          "Lived",
+          "about 70 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 36 feet long"
+        ],
+        [
+          "Weight",
+          "about 7 tons"
+        ],
+        [
+          "Food",
+          "plants and fish"
+        ],
+        [
+          "Found in",
+          "Mongolia"
+        ]
+      ],
+      "read": [
+        "In 1965, Zofia Kielan-Jaworowska found two giant arms in the Gobi Desert. Each one was about 8 feet long. But where was the rest of the body? For almost 50 years, no one knew.",
+        "Then a team from Korea and Mongolia found two more skeletons. What a surprise! It had a tall hump on its back and a beak like a duck.",
+        "But thieves had taken the skull and feet. They ended up far away in Europe. Scientists found out, and in 2014 the bones went home to Mongolia. Now we know what the whole animal looked like."
+      ],
+      "facts": [
+        "It had no teeth.",
+        "More than 1,000 small stones were in its stomach. They helped grind its food.",
+        "Fish bones and scales were in its stomach too.",
+        "Its cousins look a bit like ostriches.",
+        "Bite marks show that a big meat eater chewed on the first one."
+      ],
+      "words": [
+        [
+          "hump",
+          "a round bump on the back"
+        ],
+        [
+          "thief",
+          "a person who takes what is not theirs"
+        ],
+        [
+          "ostrich",
+          "a very big bird that runs but cannot fly"
+        ]
+      ],
+      "questions": [
+        "What did Zofia Kielan-Jaworowska find in 1965?",
+        "What did the thieves take?",
+        "What was in its stomach?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-2-heroes-and-changemakers"
+      ]
+    },
+    {
+      "id": "dilophosaurus",
+      "kind": "dinosaur",
+      "title": "Dilophosaurus",
+      "emoji": "🦖",
+      "say": "dye-LOAF-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "two-crested lizard"
+        ],
+        [
+          "Lived",
+          "about 183 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "about 20 feet long"
+        ],
+        [
+          "Weight",
+          "up to three quarters of a ton"
+        ],
+        [
+          "Food",
+          "meat"
+        ],
+        [
+          "Found in",
+          "Arizona, USA"
+        ]
+      ],
+      "read": [
+        "In 1940, a Navajo man named Jesse Williams found old bones on Navajo land in Arizona. Later he showed them to scientists. The bones came from a dinosaur that had no name yet.",
+        "In 1964, scientists found another one. This time they had the top of the skull. It had two bony crests, side by side. That gave the dinosaur its name.",
+        "For years, people thought its jaws were weak. Then scientists looked at the bones again. The bones show strong jaws. What were the crests for? No one is sure. Maybe they helped one Dilophosaurus spot another."
+      ],
+      "facts": [
+        "It was one of the biggest land animals of its time.",
+        "Its teeth were sharp and curved, good for eating meat.",
+        "Some of its bones had air pockets inside, like the bones of a bird.",
+        "In a movie, it has a neck frill and spits poison. No fossil shows either one.",
+        "The bones belong to the Navajo Nation. Two universities take care of them."
+      ],
+      "words": [
+        [
+          "crest",
+          "a part that sticks up on top of the head"
+        ],
+        [
+          "skull",
+          "the bones of the head"
+        ],
+        [
+          "fossil",
+          "what is left of a living thing from long ago, kept in rock"
+        ]
+      ],
+      "questions": [
+        "Who found the first Dilophosaurus bones?",
+        "How many crests did it have?",
+        "What did scientists change their minds about?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "eoraptor",
+      "kind": "dinosaur",
+      "title": "Eoraptor",
+      "emoji": "🦖",
+      "say": "EE-oh-RAP-tor",
+      "corner": [
+        [
+          "Name means",
+          "dawn thief"
+        ],
+        [
+          "Lived",
+          "about 228 million years ago, in the Triassic"
+        ],
+        [
+          "Size",
+          "about 3 feet long"
+        ],
+        [
+          "Weight",
+          "5 to 22 pounds"
+        ],
+        [
+          "Food",
+          "plants and meat, probably"
+        ],
+        [
+          "Found in",
+          "Argentina"
+        ]
+      ],
+      "read": [
+        "Long, long ago, a small dinosaur ran through a green river valley. Today that valley is a desert in Argentina. In 1991, Ricardo Martinez saw its bones just peeking out of the ground.",
+        "The skeleton was almost whole. It was one of the first kinds of dinosaurs. So scientists put the word dawn in its name. Dawn is the very start of the day.",
+        "The skull had teeth of more than one shape. Scientists first put it with the meat eaters. In 2011, some of them moved it to the family of the giant, long-necked plant eaters. They are still working it out."
+      ],
+      "facts": [
+        "The place where it was found is called Ischigualasto.",
+        "A skull was found with the skeleton.",
+        "It had hands that could grab.",
+        "Some of its teeth were shaped a bit like leaves.",
+        "The bones belong to a museum in San Juan, Argentina."
+      ],
+      "words": [
+        [
+          "dawn",
+          "the start of the day, when it gets light"
+        ],
+        [
+          "valley",
+          "low land between hills or mountains"
+        ],
+        [
+          "skull",
+          "the bones of the head"
+        ]
+      ],
+      "questions": [
+        "What is the valley like today?",
+        "Who saw the bones peeking out of the ground?",
+        "What does the word dawn mean?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "gallimimus",
+      "kind": "dinosaur",
+      "title": "Gallimimus",
+      "emoji": "🐔",
+      "say": "GAL-ih-MY-mus",
+      "corner": [
+        [
+          "Name means",
+          "chicken mimic (a mimic copies something)"
+        ],
+        [
+          "Lived",
+          "about 70 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 20 feet long"
+        ],
+        [
+          "Weight",
+          "about 1,000 pounds"
+        ],
+        [
+          "Food",
+          "not known for sure"
+        ],
+        [
+          "Found in",
+          "Mongolia"
+        ]
+      ],
+      "read": [
+        "Why is this dinosaur named after a chicken? Its neck bones look like a chicken's! It had a long neck, long legs and a beak with no teeth.",
+        "Zofia Kielan-Jaworowska, a scientist from Poland, found the first skeleton. In the 1960s, she planned big digs in the Gobi Desert. Teams from Poland and Mongolia worked together there.",
+        "What did it eat? One fossil still had bits of its beak, with ridges like a comb. Some scientists thought it caught food in water, as a duck does. Others said no, it ate plants. They still do not agree."
+      ],
+      "facts": [
+        "It may have run about 30 miles an hour. That is faster than any person.",
+        "It probably had feathers, but no one has found them yet.",
+        "Some were found together, so they may have lived in groups.",
+        "Thieves took some of its bones out of Mongolia.",
+        "In 2014, the United States gave two stolen skeletons back to Mongolia."
+      ],
+      "words": [
+        [
+          "beak",
+          "a hard mouth part, like the one a bird has"
+        ],
+        [
+          "ridge",
+          "a long, raised line"
+        ],
+        [
+          "desert",
+          "a dry place that gets very little rain"
+        ]
+      ],
+      "questions": [
+        "Why is it named after a chicken?",
+        "Who found the first skeleton?",
+        "What happened to the two stolen skeletons?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-2-heroes-and-changemakers"
+      ]
+    },
+    {
+      "id": "giraffatitan",
+      "kind": "dinosaur",
+      "title": "Giraffatitan",
+      "emoji": "🦕",
+      "say": "jih-RAF-ah-TIE-tan",
+      "corner": [
+        [
+          "Name means",
+          "giant giraffe"
+        ],
+        [
+          "Lived",
+          "about 150 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "about 75 feet long"
+        ],
+        [
+          "Weight",
+          "about 25 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "Tanzania, Africa"
+        ]
+      ],
+      "read": [
+        "The people who lived near Tendaguru, in Tanzania, knew about the giant bones first. At that time, Germany ruled their land. In 1909, a museum in Germany started a big dig there.",
+        "Hundreds of African men, women and children did the work. Boheti bin Amrani was a leader of the digging. Workers carried the bones on foot for days to reach the sea. Then ships took the bones to Berlin, Germany.",
+        "The bones made a plant eater with a very long neck. The skeleton is more than 43 feet tall. It used to drag its tail on the ground. Scientists changed their minds, and now the tail is up in the air."
+      ],
+      "facts": [
+        "The tall skeleton comes from a young animal that was still growing.",
+        "It was called Brachiosaurus at first. It got its own name in 2009.",
+        "Its bones were kept safe in a basement during a war.",
+        "Some people in Tanzania want the bones to come home. They are still in Berlin.",
+        "Scientists do not agree on how heavy it was."
+      ],
+      "words": [
+        [
+          "dig",
+          "a place where people dig up very old things"
+        ],
+        [
+          "skeleton",
+          "all the bones of a body"
+        ],
+        [
+          "museum",
+          "a place that keeps special things for people to see"
+        ]
+      ],
+      "questions": [
+        "Who knew about the giant bones first?",
+        "How did the workers get the bones to the sea?",
+        "What did scientists change about the tail?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "social-studies-1-maps-and-globes",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "iguanodon",
+      "kind": "dinosaur",
+      "title": "Iguanodon",
+      "emoji": "👍",
+      "say": "ig-WAH-noh-don",
+      "corner": [
+        [
+          "Name means",
+          "iguana tooth"
+        ],
+        [
+          "Lived",
+          "about 125 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 33 feet long"
+        ],
+        [
+          "Weight",
+          "more than 4 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "Belgium and England"
+        ]
+      ],
+      "read": [
+        "About 200 years ago, Mary Ann and Gideon Mantell lived in England. They had some big fossil teeth. The teeth looked like the teeth of an iguana, but much bigger. So in 1825, Gideon named the animal Iguanodon.",
+        "He also had a bone with a sharp point. He thought it was a horn and put it on the nose. It was a good try, but it was wrong!",
+        "In 1878, coal miners in Belgium dug into a pile of giant bones deep under the ground. There were about 30 skeletons. Now scientists could see where the point went. It was not a horn. It was a thumb!"
+      ],
+      "facts": [
+        "The miners first thought they had found tree trunks full of gold.",
+        "The shiny stuff in the bones was a mineral called fool's gold.",
+        "No one is sure what the thumb spike was for.",
+        "When a tooth wore out, a new one took its place.",
+        "Many people say Mary Ann found the first teeth, but no one is sure how."
+      ],
+      "words": [
+        [
+          "iguana",
+          "a big lizard that eats plants"
+        ],
+        [
+          "miner",
+          "a person who digs under the ground for coal or metal"
+        ],
+        [
+          "spike",
+          "a long, sharp point"
+        ]
+      ],
+      "questions": [
+        "What did the teeth look like?",
+        "Where did Gideon put the pointed bone?",
+        "Who found about 30 skeletons?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "maiasaura",
+      "kind": "dinosaur",
+      "title": "Maiasaura",
+      "emoji": "🥚",
+      "say": "MY-ah-SORE-ah",
+      "corner": [
+        [
+          "Name means",
+          "good mother lizard"
+        ],
+        [
+          "Lived",
+          "about 77 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 23 feet long"
+        ],
+        [
+          "Weight",
+          "more than 2 tons"
+        ],
+        [
+          "Food",
+          "plants, even rotten wood"
+        ],
+        [
+          "Found in",
+          "Montana, USA"
+        ]
+      ],
+      "read": [
+        "Marion Brandvold had a small rock shop in Montana. In the 1970s, she and her family found some tiny gray bones. She showed them to two fossil hunters, Jack Horner and Bob Makela. They were baby dinosaurs!",
+        "The team went to look for more. They found nests shaped like bowls. One nest held 15 babies. The babies had worn teeth, so they had been eating. Scientists think the parents brought them food.",
+        "The nests were about as far apart as one grown-up was long. So the mothers may have made their nests side by side, as some birds do. That is how it got its name."
+      ],
+      "facts": [
+        "A new baby weighed about 2 pounds or less.",
+        "It took about 8 to 10 years to grow up.",
+        "It is the state fossil of Montana.",
+        "In 1985, an astronaut took bits of its bone and eggshell into space.",
+        "Scientists do not agree on how much help the babies needed."
+      ],
+      "words": [
+        [
+          "nest",
+          "a place where an animal lays its eggs"
+        ],
+        [
+          "worn",
+          "rubbed down from being used"
+        ],
+        [
+          "astronaut",
+          "a person who travels in space"
+        ]
+      ],
+      "questions": [
+        "What did Marion Brandvold and her family find?",
+        "How many babies were in one nest?",
+        "Why do scientists think the parents brought food?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-parents-and-offspring",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "mbiresaurus",
+      "kind": "dinosaur",
+      "title": "Mbiresaurus",
+      "emoji": "🦴",
+      "say": "mm-BEER-ay-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "lizard from Mbire"
+        ],
+        [
+          "Lived",
+          "about 230 million years ago, in the Triassic"
+        ],
+        [
+          "Size",
+          "about 6 feet long"
+        ],
+        [
+          "Weight",
+          "20 to 65 pounds"
+        ],
+        [
+          "Food",
+          "plants, and maybe meat"
+        ],
+        [
+          "Found in",
+          "Zimbabwe, Africa"
+        ]
+      ],
+      "read": [
+        "In 2017, scientists from Zimbabwe and the United States went to look for fossils in northern Zimbabwe. On the very first day, Hazel Taruvinga found a piece of leg bone. It was a clue. They were looking in the right place!",
+        "Then Christopher Griffin found a thigh bone. The top of it had a shape that only dinosaurs have. The team kept digging. They found almost a whole skeleton.",
+        "It is the oldest dinosaur from Africa that scientists are sure about. Could there be an even older one? Maybe. It could still be in the ground, waiting for someone to find it."
+      ],
+      "facts": [
+        "Mbire is the part of Zimbabwe where it was found.",
+        "It ran on two legs and had a long tail.",
+        "It stood less than two feet tall at the hip.",
+        "Its small teeth were shaped like triangles.",
+        "Its bones belong to a museum in Zimbabwe."
+      ],
+      "words": [
+        [
+          "clue",
+          "something that helps you find an answer"
+        ],
+        [
+          "thigh",
+          "the top part of the leg"
+        ],
+        [
+          "hip",
+          "where the leg joins the body"
+        ]
+      ],
+      "questions": [
+        "What did Hazel Taruvinga find on the first day?",
+        "How did they know the thigh bone came from a dinosaur?",
+        "What shape were its teeth?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "social-studies-1-maps-and-globes",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "microraptor",
+      "kind": "dinosaur",
+      "title": "Microraptor",
+      "emoji": "🐦‍⬛",
+      "say": "MY-kroh-RAP-tor",
+      "corner": [
+        [
+          "Name means",
+          "tiny thief"
+        ],
+        [
+          "Lived",
+          "about 120 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "less than 3 feet long, with its tail"
+        ],
+        [
+          "Weight",
+          "about 2 pounds"
+        ],
+        [
+          "Food",
+          "birds, lizards, fish and small mammals"
+        ],
+        [
+          "Found in",
+          "China"
+        ]
+      ],
+      "read": [
+        "Count the wings on this little dinosaur. It had long feathers on its arms and on its legs too. That makes four wings!",
+        "Scientists wanted to know its color. They looked at tiny bits saved in the feathers. The feathers were black and shiny, with a bit of blue, like a crow's.",
+        "Could it fly? At first, scientists thought it could only glide from high places. New tests say it could probably fly. What did it eat? Fossils give good clues. One has a whole lizard inside, swallowed head first!"
+      ],
+      "facts": [
+        "It was about as big as a crow.",
+        "About 300 Microraptor fossils have been found.",
+        "Farmers in China dig up many fossils like this one.",
+        "One fossil has the foot of a tiny mammal inside.",
+        "Someone once glued its tail to a bird fossil. The fake fooled people for a while."
+      ],
+      "words": [
+        [
+          "glide",
+          "to float down through the air without flapping"
+        ],
+        [
+          "mammal",
+          "an animal with hair that feeds its babies milk"
+        ],
+        [
+          "fake",
+          "not real"
+        ]
+      ],
+      "questions": [
+        "Why do people say it had four wings?",
+        "What color were its feathers?",
+        "What was inside one of the fossils?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "science-2-habitats-and-biodiversity"
+      ]
+    },
+    {
+      "id": "muttaburrasaurus",
+      "kind": "dinosaur",
+      "title": "Muttaburrasaurus",
+      "emoji": "🦘",
+      "say": "MUT-ah-BUR-ah-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "lizard from Muttaburra"
+        ],
+        [
+          "Lived",
+          "about 100 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 23 feet long"
+        ],
+        [
+          "Weight",
+          "about 3 tons"
+        ],
+        [
+          "Food",
+          "plants, and maybe small animals"
+        ],
+        [
+          "Found in",
+          "Australia"
+        ]
+      ],
+      "read": [
+        "Muttaburra is a small town in Queensland, Australia. In 1963, a farmer named Doug Langdon found bones near there, by the Thomson River. Museum scientists worked on them for almost 20 years before they gave the dinosaur a name.",
+        "It had a big, bumpy nose. What was it for? People had two ideas. Maybe it made loud calls. Maybe it helped the animal smell.",
+        "In 2026, scientists looked at the skull again. They found spaces for air inside the nose. They think it could smell very well. They also found teeth at the tip of its mouth. Everyone had thought there were none there!"
+      ],
+      "facts": [
+        "Its full name, Muttaburrasaurus langdoni, honors Doug Langdon.",
+        "It is the state fossil of Queensland.",
+        "Its body washed out to sea after it died.",
+        "Its back teeth worked like scissors to cut tough plants.",
+        "It may have walked on two legs or on four."
+      ],
+      "words": [
+        [
+          "bumpy",
+          "not smooth"
+        ],
+        [
+          "skull",
+          "the bones of the head"
+        ],
+        [
+          "tough",
+          "hard to cut or chew"
+        ]
+      ],
+      "questions": [
+        "Who found the bones?",
+        "What did scientists find inside the nose?",
+        "What did scientists find at the tip of its mouth?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "oviraptor",
+      "kind": "dinosaur",
+      "title": "Oviraptor",
+      "emoji": "🥚",
+      "say": "OH-vee-RAP-tor",
+      "corner": [
+        [
+          "Name means",
+          "egg thief"
+        ],
+        [
+          "Lived",
+          "about 75 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 6 feet long"
+        ],
+        [
+          "Weight",
+          "about 44 pounds"
+        ],
+        [
+          "Food",
+          "not known for sure"
+        ],
+        [
+          "Found in",
+          "Mongolia"
+        ]
+      ],
+      "read": [
+        "In 1923, George Olsen found a small skeleton in the Gobi Desert in Mongolia. It was lying on a nest of eggs. Scientists thought it had died while stealing them. So they named it egg thief.",
+        "About 70 years later, scientists found the same kind of egg with a tiny baby inside. The baby came from Oviraptor's own family! Other fossils showed its close cousins sitting on their nests, with their arms around the eggs.",
+        "So scientists changed their minds. The first Oviraptor was probably on its own nest. It was not a thief at all. But it still has the old name."
+      ],
+      "facts": [
+        "It had a beak and no teeth.",
+        "It had a crest on its head.",
+        "Scientists do not agree about its food. Some say plants. Some say shellfish.",
+        "The skeletons found sitting on nests are from a cousin named Citipati.",
+        "The first skeleton is in a museum in New York City."
+      ],
+      "words": [
+        [
+          "nest",
+          "a place where an animal lays its eggs"
+        ],
+        [
+          "beak",
+          "a hard mouth part, like the one a bird has"
+        ],
+        [
+          "desert",
+          "a dry place that gets very little rain"
+        ]
+      ],
+      "questions": [
+        "What was the first skeleton lying on?",
+        "What was inside the egg that scientists found later?",
+        "Why is the name egg thief not fair?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-parents-and-offspring",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "pachycephalosaurus",
+      "kind": "dinosaur",
+      "title": "Pachycephalosaurus",
+      "emoji": "🪖",
+      "say": "PACK-ee-SEF-ah-loh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "thick-headed lizard"
+        ],
+        [
+          "Lived",
+          "about 68 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "10 to 15 feet long"
+        ],
+        [
+          "Weight",
+          "about 1,000 pounds"
+        ],
+        [
+          "Food",
+          "plants, and maybe meat"
+        ],
+        [
+          "Found in",
+          "the USA and Canada"
+        ]
+      ],
+      "read": [
+        "Look at that head! The top of its skull was a thick dome of solid bone. What would an animal do with a head like that?",
+        "Some scientists think these dinosaurs bumped heads, like some sheep do. Many domes from this family have marks from old hurts. Other scientists say the dome was for showing off. They are still looking for proof.",
+        "Two spiky dinosaurs once had names of their own, Dracorex and Stygimoloch. In 2009, scientists said they were really Pachycephalosaurus kids! The spikes and the dome changed as they grew up."
+      ],
+      "facts": [
+        "The first piece was found around 1860. People thought it came from an animal like an armadillo.",
+        "It got the name we use now in 1943.",
+        "A young one had leaf-shaped teeth in the back and sharp teeth in the front.",
+        "So it may have eaten some meat. No one is sure yet.",
+        "It was one of the last big dinosaurs."
+      ],
+      "words": [
+        [
+          "dome",
+          "a round top, like half a ball"
+        ],
+        [
+          "solid",
+          "not hollow; filled all the way through"
+        ],
+        [
+          "proof",
+          "something that shows an idea is true"
+        ]
+      ],
+      "questions": [
+        "What was the top of its skull like?",
+        "What are two ideas about what the dome was for?",
+        "What did scientists find out about Dracorex?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "science-1-parents-and-offspring"
+      ]
+    },
+    {
+      "id": "parasaurolophus",
+      "kind": "dinosaur",
+      "title": "Parasaurolophus",
+      "emoji": "🎺",
+      "say": "PA-rah-saw-ROL-oh-fus",
+      "corner": [
+        [
+          "Name means",
+          "like Saurolophus, another dinosaur"
+        ],
+        [
+          "Lived",
+          "about 75 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 30 feet long"
+        ],
+        [
+          "Weight",
+          "about 5 tons"
+        ],
+        [
+          "Food",
+          "leaves and pine needles"
+        ],
+        [
+          "Found in",
+          "Canada and the USA"
+        ]
+      ],
+      "read": [
+        "This duck-billed dinosaur had a long, bony crest on its head. What was it for? Some scientists once thought it was a snorkel for breathing under water. But the end of the crest has no hole, so no air could get in.",
+        "Later, scientists used a machine to see inside a crest from New Mexico. It was full of long tubes. A computer made a sound by blowing air through a model of the tubes. It was a low rumble!",
+        "Was that its real voice? No one can know for sure. Scientists think the crest may have helped it call to others, or show off, or both."
+      ],
+      "facts": [
+        "The first skeleton was found in Canada in 1920.",
+        "In 2009, high school student Kevin Terris found a baby one in Utah.",
+        "Two scientists had walked right by the baby and missed it.",
+        "The baby had only a small bump where the crest would grow.",
+        "It had hundreds of teeth for grinding plants."
+      ],
+      "words": [
+        [
+          "crest",
+          "a part that sticks up on top of the head"
+        ],
+        [
+          "snorkel",
+          "a tube for breathing under water"
+        ],
+        [
+          "rumble",
+          "a low sound, like far-off thunder"
+        ]
+      ],
+      "questions": [
+        "Why could the crest not be a snorkel?",
+        "What did the computer sound like?",
+        "What did the baby have on its head?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-sound-and-vibration",
+        "science-1-parents-and-offspring"
+      ]
+    },
+    {
+      "id": "patagotitan",
+      "kind": "dinosaur",
+      "title": "Patagotitan",
+      "emoji": "🦕",
+      "say": "PAT-ah-goh-TIE-tan",
+      "corner": [
+        [
+          "Name means",
+          "giant from Patagonia"
+        ],
+        [
+          "Lived",
+          "about 100 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 122 feet long"
+        ],
+        [
+          "Weight",
+          "about 63 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "Argentina"
+        ]
+      ],
+      "read": [
+        "Aurelio Hernandez worked on a farm in a part of Argentina called Patagonia. One day he saw a huge bone sticking out of the ground. He showed it to the Mayo family, who owned the farm. They called a museum.",
+        "The scientists dug and dug. They found more than 150 bones from at least six animals. One thigh bone was about 8 feet long. That is longer than a tall grown-up!",
+        "It is one of the biggest land animals ever found. How heavy was it? At first, scientists said 70 tons or more. Then they did the math again and got a smaller number. No one can put it on a scale!"
+      ],
+      "facts": [
+        "Its full name, Patagotitan mayorum, thanks the Mayo family.",
+        "No one has found its skull.",
+        "The bones lay in three layers, so the animals died at different times.",
+        "It was longer than a blue whale.",
+        "Museums in Chicago and New York show copies of its skeleton."
+      ],
+      "words": [
+        [
+          "thigh",
+          "the top part of the leg"
+        ],
+        [
+          "ton",
+          "2,000 pounds"
+        ],
+        [
+          "layer",
+          "one flat part on top of another"
+        ]
+      ],
+      "questions": [
+        "Who saw the first bone?",
+        "How long was one thigh bone?",
+        "What number did scientists change?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "plateosaurus",
+      "kind": "dinosaur",
+      "title": "Plateosaurus",
+      "emoji": "🦕",
+      "say": "PLAT-ee-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "flat lizard, most people think"
+        ],
+        [
+          "Lived",
+          "about 210 million years ago, in the Triassic"
+        ],
+        [
+          "Size",
+          "23 to 33 feet long"
+        ],
+        [
+          "Weight",
+          "about 4 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "Germany and Switzerland"
+        ]
+      ],
+      "read": [
+        "Children found one of the best dinosaur places in Germany! Around 1908, they were playing near a town called Trossingen. They saw bones. Later, scientists dug up many skeletons there.",
+        "Some skeletons were standing up, with their feet deep in the rock. Maybe the animals got stuck in thick mud. Scientists are still studying how they died.",
+        "Old models showed it walking on four legs. Then a scientist put its bones together on a computer. The arms were too short, and the hands were made for grabbing. So it walked on two legs."
+      ],
+      "facts": [
+        "The first bones were found in 1834, before the word dinosaur was made up.",
+        "It had five fingers on each hand.",
+        "Its thumb had a big claw.",
+        "It lived long before Stegosaurus and T. rex.",
+        "The man who named it never said what the name means."
+      ],
+      "words": [
+        [
+          "model",
+          "a copy made to show how something looks"
+        ],
+        [
+          "mud",
+          "soft, wet dirt"
+        ],
+        [
+          "grab",
+          "to take hold of quickly"
+        ]
+      ],
+      "questions": [
+        "Who found the bones near Trossingen?",
+        "What may have happened to the ones that were standing up?",
+        "How many legs did it walk on?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "sinosauropteryx",
+      "kind": "dinosaur",
+      "title": "Sinosauropteryx",
+      "emoji": "🪶",
+      "say": "SINE-oh-sore-OP-ter-iks",
+      "corner": [
+        [
+          "Name means",
+          "Chinese lizard wing"
+        ],
+        [
+          "Lived",
+          "about 125 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 3 and a half feet long"
+        ],
+        [
+          "Food",
+          "small animals, like lizards"
+        ],
+        [
+          "Found in",
+          "China"
+        ]
+      ],
+      "read": [
+        "In 1996, a farmer in China split open a flat rock. Inside was a small dinosaur with fuzz all along its back. It was the first dinosaur with feathers that was not a bird!",
+        "Were they really feathers? Some scientists said no. Others looked closer. In 2010, they found tiny specks of color saved in the fuzz. The specks told them the tail had reddish-brown stripes.",
+        "Later, scientists mapped its colors. It had a dark stripe across its eyes, like a mask. Its back was dark and its belly was light. Colors like these may have helped it hide."
+      ],
+      "facts": [
+        "Its feathers were more like hair than like a wing feather.",
+        "The feathers probably helped it stay warm.",
+        "One fossil has a lizard in its stomach.",
+        "Another fossil has two eggs inside its body.",
+        "It could not fly."
+      ],
+      "words": [
+        [
+          "fuzz",
+          "short, soft hair or feathers"
+        ],
+        [
+          "speck",
+          "a very tiny spot"
+        ],
+        [
+          "stripe",
+          "a long, thin band of color"
+        ]
+      ],
+      "questions": [
+        "What did the farmer find in the rock?",
+        "What color were the stripes on its tail?",
+        "What did the dark stripe on its face look like?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "science-2-habitats-and-biodiversity"
+      ]
+    },
+    {
+      "id": "spinosaurus",
+      "kind": "dinosaur",
+      "title": "Spinosaurus",
+      "emoji": "🐟",
+      "say": "SPINE-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "spine lizard"
+        ],
+        [
+          "Lived",
+          "about 95 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 46 feet long"
+        ],
+        [
+          "Weight",
+          "about 8 tons"
+        ],
+        [
+          "Food",
+          "fish, and maybe other animals"
+        ],
+        [
+          "Found in",
+          "Egypt and Morocco"
+        ]
+      ],
+      "read": [
+        "In 1912, Richard Markgraf found strange bones in the desert in Egypt. They were sent to a museum in Germany. Then came a war. In 1944, bombs hit the museum, and the bones were lost. Only drawings and photos were left.",
+        "Many years later, a fossil hunter in Morocco dug more bones out of a cliff. He showed the place to a scientist named Nizar Ibrahim. A team found more bones there, and even a tall, flat tail, like a paddle.",
+        "Was it a good swimmer? Some scientists say yes. Others say it only walked in the water to catch fish. They are still looking for clues."
+      ],
+      "facts": [
+        "It was longer than T. rex.",
+        "It had a tall sail on its back. No one is sure what the sail was for.",
+        "Its long mouth and smooth teeth were good for catching fish.",
+        "Some of the bones were taken to Italy. They were sent back to Morocco.",
+        "No one has ever found a whole skeleton."
+      ],
+      "words": [
+        [
+          "sail",
+          "here, tall skin held up by bones, like the sail on a boat"
+        ],
+        [
+          "paddle",
+          "a flat tool that pushes water"
+        ],
+        [
+          "cliff",
+          "a high, steep wall of rock"
+        ]
+      ],
+      "questions": [
+        "What happened to the first bones?",
+        "What did the tail look like?",
+        "What do scientists still not agree about?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "science-2-habitats-and-biodiversity",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "stegosaurus",
+      "kind": "dinosaur",
+      "title": "Stegosaurus",
+      "emoji": "🦕",
+      "say": "STEG-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "roof lizard"
+        ],
+        [
+          "Lived",
+          "about 150 million years ago, in the Jurassic"
+        ],
+        [
+          "Size",
+          "up to 30 feet long"
+        ],
+        [
+          "Weight",
+          "a young adult weighed almost 2 tons"
+        ],
+        [
+          "Food",
+          "plants"
+        ],
+        [
+          "Found in",
+          "the western USA"
+        ]
+      ],
+      "read": [
+        "In 1877, a teacher named Arthur Lakes dug up some odd bones in Colorado. A scientist named O. C. Marsh studied them. He thought the big plates lay flat, like tiles on a roof. So he named it roof lizard.",
+        "Later, a new skeleton was found with mud still holding its plates in place. The plates stood up along its back! Marsh's first idea was wrong.",
+        "It had four long spikes on its tail. Were they for fighting? One Allosaurus tail bone has a hole in it. A Stegosaurus spike fits right in. What were the plates for? No one is sure yet."
+      ],
+      "facts": [
+        "Its brain was only about as big as a plum.",
+        "People once said it had a second brain by its hips. It did not.",
+        "It could bite about as hard as a cow or a sheep.",
+        "Some skeletons have 17 plates or more.",
+        "A skeleton named Sophie is in a museum in London, England."
+      ],
+      "words": [
+        [
+          "plate",
+          "here, a flat piece of bone"
+        ],
+        [
+          "spike",
+          "a long, sharp point"
+        ],
+        [
+          "roof",
+          "the top of a building"
+        ]
+      ],
+      "questions": [
+        "How did Marsh first think the plates went?",
+        "What held the plates in place in the new skeleton?",
+        "What fits in the hole in the Allosaurus bone?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "therizinosaurus",
+      "kind": "dinosaur",
+      "title": "Therizinosaurus",
+      "emoji": "🌿",
+      "say": "THERE-ih-ZEEN-oh-SORE-us",
+      "corner": [
+        [
+          "Name means",
+          "scythe lizard"
+        ],
+        [
+          "Lived",
+          "about 70 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 33 feet long, a best guess"
+        ],
+        [
+          "Food",
+          "plants, probably"
+        ],
+        [
+          "Found in",
+          "Mongolia"
+        ]
+      ],
+      "read": [
+        "Imagine finding a claw longer than your arm. A team from Mongolia and the Soviet Union did, in the Gobi Desert. It was not like any claw they knew.",
+        "In 1954, a scientist thought the claws came from a giant turtle! He thought it used them to cut water plants. Years later, another scientist studied the bones. It was a dinosaur, not a turtle.",
+        "What were the claws for? Maybe they pulled branches close. Maybe they were for showing off. In 2023, a computer test said they were too weak for fighting. Scientists are still not sure."
+      ],
+      "facts": [
+        "Its claws were about 20 inches long, or even longer.",
+        "They may be the longest claws of any land animal ever.",
+        "Only some arm, leg and rib bones have been found.",
+        "Artists look at its cousins to guess what the rest looked like.",
+        "Its cousins had beaks and big bellies."
+      ],
+      "words": [
+        [
+          "scythe",
+          "a farm tool with a long, curved blade"
+        ],
+        [
+          "claw",
+          "a sharp, curved nail"
+        ],
+        [
+          "cousin",
+          "here, another animal in the same family"
+        ]
+      ],
+      "questions": [
+        "What animal did a scientist first think it was?",
+        "Name one idea about what the claws were for.",
+        "Which bones have been found?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts"
+      ]
+    },
+    {
+      "id": "triceratops",
+      "kind": "dinosaur",
+      "title": "Triceratops",
+      "emoji": "🦏",
+      "say": "try-SAIR-ah-tops",
+      "corner": [
+        [
+          "Name means",
+          "three-horned face"
+        ],
+        [
+          "Lived",
+          "about 68 to 66 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 30 feet long"
+        ],
+        [
+          "Weight",
+          "6 tons or more"
+        ],
+        [
+          "Food",
+          "tough plants"
+        ],
+        [
+          "Found in",
+          "the western USA"
+        ]
+      ],
+      "read": [
+        "In 1887, a teacher named George Cannon found two big horns near Denver, Colorado. They went to a scientist named O. C. Marsh. He thought they came from a giant bison!",
+        "The next year, John Bell Hatcher found a skull with horns in Wyoming. Marsh looked at the bones again and changed his mind. The horns came from a dinosaur. He named it Triceratops.",
+        "What were the horns and frill for? Some skulls have wounds that healed, so they may have fought each other. The frill may have kept the neck safe. It may have been for showing off too."
+      ],
+      "facts": [
+        "One had a horn that a T. rex bit off. The bone healed, so it got away!",
+        "It snipped plants with a beak and cut them up with rows of teeth.",
+        "A baby skull had tiny horns, only about an inch long.",
+        "The horns grew long and changed shape as it grew up.",
+        "It was one of the last big dinosaurs."
+      ],
+      "words": [
+        [
+          "frill",
+          "a wide plate of bone behind the head"
+        ],
+        [
+          "bison",
+          "a big, hairy animal like a cow"
+        ],
+        [
+          "heal",
+          "to get better after being hurt"
+        ]
+      ],
+      "questions": [
+        "What animal did Marsh think the horns came from?",
+        "Who found a skull in Wyoming?",
+        "How do we know one got away from a T. rex?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "science-1-parents-and-offspring"
+      ]
+    },
+    {
+      "id": "tyrannosaurus-rex",
+      "kind": "dinosaur",
+      "title": "Tyrannosaurus rex",
+      "emoji": "🦖",
+      "say": "tie-RAN-oh-SORE-us REX",
+      "corner": [
+        [
+          "Name means",
+          "tyrant lizard king"
+        ],
+        [
+          "Lived",
+          "about 68 to 66 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 40 feet long"
+        ],
+        [
+          "Weight",
+          "about 6 to 8 tons"
+        ],
+        [
+          "Food",
+          "meat"
+        ],
+        [
+          "Found in",
+          "the western USA and Canada"
+        ]
+      ],
+      "read": [
+        "In 1990, a flat tire helped make history. While others went to fix it, Sue Hendrickson stayed behind to look for fossils. She saw big bones in a cliff in South Dakota. It was a T. rex!",
+        "The bones were on the land of Maurice Williams, a Lakota rancher. People had a long fight over who owned them. A judge said they were his. Now the skeleton is in a museum in Chicago. It is called Sue.",
+        "Bones have rings, a bit like trees do. Scientists counted Sue's rings. Sue lived about 28 years and grew fastest as a teenager."
+      ],
+      "facts": [
+        "It had about 60 teeth. The biggest were 8 inches long.",
+        "Its bite was strong enough to crush bone.",
+        "Barnum Brown found the bones that gave T. rex its name, in Montana in 1902.",
+        "Museums once stood it up tall. Now they show its back flat and its tail in the air.",
+        "No one knows for sure what its small arms were for."
+      ],
+      "words": [
+        [
+          "tyrant",
+          "a mean ruler"
+        ],
+        [
+          "rancher",
+          "a person who raises animals on a big piece of land"
+        ],
+        [
+          "crush",
+          "to break by pressing very hard"
+        ]
+      ],
+      "questions": [
+        "Who saw the bones in the cliff?",
+        "How did scientists find out how long Sue lived?",
+        "What did museums change about how T. rex stands?"
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts",
+        "social-studies-1-maps-and-globes"
+      ]
+    },
+    {
+      "id": "velociraptor",
+      "kind": "dinosaur",
+      "title": "Velociraptor",
+      "emoji": "🪶",
+      "say": "veh-LOSS-ih-RAP-tor",
+      "corner": [
+        [
+          "Name means",
+          "quick thief"
+        ],
+        [
+          "Lived",
+          "more than 70 million years ago, in the Cretaceous"
+        ],
+        [
+          "Size",
+          "about 6 feet long, with its tail"
+        ],
+        [
+          "Weight",
+          "15 to 33 pounds"
+        ],
+        [
+          "Food",
+          "meat"
+        ],
+        [
+          "Found in",
+          "Mongolia"
+        ]
+      ],
+      "read": [
+        "Movies show this dinosaur as big as a person, with bare skin. The bones tell a different story. The real one was about as heavy as a turkey. And it had feathers!",
+        "How do we know? In 2007, scientists looked at an arm bone from Mongolia. It had a row of little bumps. Birds have bumps like that where their big feathers are held on.",
+        "One amazing fossil was found in 1971. A Velociraptor and a plant eater named Protoceratops are locked together, as if they are fighting. Sand may have come down and buried them."
+      ],
+      "facts": [
+        "Peter Kaisen found the first skull in the Gobi Desert in 1923.",
+        "It had a big, curved claw on each foot.",
+        "Its arms were too short for flying.",
+        "Its teeth were sharp and pointed.",
+        "Tooth marks on a bone show that an animal like it ate Protoceratops."
+      ],
+      "words": [
+        [
+          "claw",
+          "a sharp, curved nail"
+        ],
+        [
+          "bare",
+          "with nothing covering it"
+        ],
+        [
+          "buried",
+          "covered up with dirt or sand"
+        ]
+      ],
+      "questions": [
+        "What did the bumps on the arm bone show?",
+        "What animal is locked together with Velociraptor?",
+        "Name one way the movies got it wrong."
+      ],
+      "modules": [
+        "science-3-fossils-and-changing-environments",
+        "science-1-plant-and-animal-parts"
       ]
     }
   ],

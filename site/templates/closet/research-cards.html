@@ -23,9 +23,10 @@
       <li>Finish with "I wonder" and where to look next: a library book, a grown-up, a museum or a trusted website.</li>
     </ol>
   </div>
-  {% for heading, items in groups %}
-  <section class="group">
+  {% for kid, heading, items in groups %}
+  <section class="group" id="{{ kid }}">
     <h2>{{ heading }}</h2>
+    {% if kid == 'dinosaur' %}<p>Each card tells what was found, who found it and what scientists are still working out. Start with <a href="/closet/research-cards/dinosaurs/">Dinosaurs</a>, then meet the fossil hunter <a href="/closet/research-cards/mary-anning/">Mary Anning</a>.</p>{% endif %}
     <div class="module-grid">
       {% for c in items %}
       <article class="module-card rc-card">
