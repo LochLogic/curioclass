@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br>&nbsp; |
 
-**2. L.6.3.** How can you show that the words between your marks are extra?
+**2. L.6.3.** Use this sentence to prove that the words between your marks are extra.
 
 | Your answer |
 |---|

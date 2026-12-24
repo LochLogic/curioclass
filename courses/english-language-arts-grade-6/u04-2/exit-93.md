@@ -28,7 +28,7 @@ We cut a sign into a block. Only the maker can see it while it stays in the work
 | **Paragraph 1 of chapter 2:** <br><br>&nbsp; |
 | **The whole of chapter 2:** <br><br>&nbsp; |
 
-**2. L.6.5b.** How are *pressure* and *transfer* linked? Name the link and tell how you know.
+**2. L.6.5b.** How are *pressure* and *transfer* linked? Prove it with a reason that isn't printed above.
 
 | Your answer |
 |---|

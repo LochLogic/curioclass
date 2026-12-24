@@ -18,7 +18,7 @@ Readers kept mixing up the writing club's signs. The club began leaving spaces b
 |---|
 | <br><br><br><br><br>&nbsp; |
 
-**2. W.6.9b.** How do the last two sentences develop the idea? Quote a few words and explain them.
+**2. W.6.9b.** How do the last two sentences develop the idea? Quote a few words in your explanation.
 
 | Your answer |
 |---|
