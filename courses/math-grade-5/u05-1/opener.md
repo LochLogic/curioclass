@@ -40,4 +40,4 @@ The letters in this unit are new. They do not mean what they meant in unit 4. Ne
 
 ## Exits and marking
 
-Read each exit aloud once, with the board clear and the word list covered. Notes stay in the folders. The piles choose the next day’s small group. Marking takes about 10 minutes on day 57, and 13 on days 58 and 59.
+Read each exit aloud once, with the board clear and the word list covered. Notes stay in the folders. The letters and piles choose the next day’s small group. Marking takes about 10 minutes on day 57, and 13 on days 58 and 59.
