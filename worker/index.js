@@ -20,6 +20,7 @@ export default {
     let path;
     try { path = decodeURIComponent(url.pathname); } catch { path = url.pathname; }
     if (path === '/api/message') return message(request, env);
+    if (path === '/ops/messages.json') return messageCount(request, env);
     if (/^\/ops(?:\/[a-z0-9-]+)*$/.test(path)) return Response.redirect(url.origin + path + '/' + url.search, 301);
     const o = OPS.exec(path);
     if (o && ['GET', 'HEAD'].includes(request.method)) {
@@ -65,6 +66,19 @@ function reply(status, body) {
     status,
     headers: { 'content-type': 'application/json', 'cache-control': 'no-store' },
   });
+}
+
+// How many messages nobody has pulled yet (scripts/messages.py marks them read), for the work board at /ops. The address
+// is open to anyone who has it, so it gives the number only: never a message, an email, a kind or a date.
+async function messageCount(request, env) {
+  if (!['GET', 'HEAD'].includes(request.method)) return reply(405, { ok: false });
+  let res;
+  try {
+    const row = await env.MSG.prepare('SELECT COUNT(*) AS n FROM messages WHERE read = 0').first();
+    res = reply(200, { waiting: row.n });
+  } catch { res = reply(503, { ok: false }); }
+  res.headers.set('x-robots-tag', 'noindex, nofollow');
+  return res;
 }
 
 async function message(request, env) {

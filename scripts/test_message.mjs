@@ -15,4 +15,14 @@ for (const [role, email, kept] of [['student', 'kid@example.com', ''], ['Student
   assert.equal(rows.at(-1)[4], kept, 'email kept for role ' + JSON.stringify(role));
 }
 assert.equal(rows.length, 5);
+// The work board's count gives a number and nothing else, and says so when the database cannot be read.
+const count = (first, method = 'GET') => worker.fetch(new Request('https://curioclass.org/ops/messages.json', { method }),
+  { MSG: { prepare: () => ({ first }) } }, {});
+let c = await count(async () => ({ n: 3 }));
+assert.equal(c.status, 200);
+assert.deepEqual(await c.json(), { waiting: 3 });
+assert.equal(c.headers.get('cache-control'), 'no-store');
+assert.match(c.headers.get('x-robots-tag'), /noindex/);
+assert.equal((await count(async () => { throw new Error('down'); })).status, 503);
+assert.equal((await count(async () => ({ n: 3 }), 'POST')).status, 405);
 console.log('test_message: ok');
