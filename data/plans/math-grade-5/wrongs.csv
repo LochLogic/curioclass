@@ -495,3 +495,32 @@ s05-X69,"The estimate as the exact quotient, with no step shown",,,D,Gives the e
 s05-X70,15 for the quotient,,,G,"Writes 1 and 5 side by side, and leaves out the empty tens place."
 s05-X70,305 for the quotient,100+205,305,E,Adds 100 groups and an amount of 205.
 s05-X70,"41 × 110 = 4,510 taken away",41*110,4510,F,Takes away more than there is.
+s05-X71,"101,866, or 3,286 × 31",3286*31,101866,I,Multiplies the area by the width.
+s05-X71,16 for the length,,,G,Leaves out the empty tens place.
+s05-X71,286 for the length,100+186,286,E,Adds 100 and the 186 square meters that are left.
+s05-X71,"31 × 110 = 3,410 taken away",31*110,3410,F,Takes away more than there is.
+s05-X71,"2,376 × 54 = h",,,I,Multiplies the volume by the area of the base.
+s05-X72,63 liters,58+5,63,H,Adds the 5 liters that are left as whole liters for every station.
+s05-X72,"58, or 58 with 5 left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X72,5 whole liters for each station from the liters left,,,H,Gives every station all the liters that are left.
+s05-X72,"No fraction, because the 5 liters are left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X72,295 liters,50+245,295,E,Adds 50 liters for each station and 245 liters that are left.
+s05-X72,"1,745 × 30 = 52,350",1745*30,52350,I,Multiplies the total by the number of stations.
+s05-X72,"30 × 60 = 1,800 taken away",30*60,1800,F,Takes away more than there is.
+s05-X73,25 for the mixed number,18+7,25,H,Adds the 7 fourteenths as 7 wholes.
+s05-X73,"18, or 18 with 7 left over",,,H,Leaves the 7 fourteenths out of the number.
+s05-X73,129 for the mixed number,10+119,129,E,Adds 10 and the 119 that are left.
+s05-X73,14 × 20 = 280 taken away,14*20,280,F,Takes away more than there is.
+s05-X74,"600 × 3 = 1,800 for the estimate",600*3,1800,A,Counts the tens digit as ones.
+s05-X74,"600 × 30 = 1,800 for the estimate",,,A,The product is ten times too small for its factors.
+s05-X74,"6,120 for the exact volume",4896+1224,6120,A,Counts the 2 in 28 as 2 ones.
+s05-X74,"17,126 for the exact volume",17136-10,17126,B,Loses a new ten.
+s05-X74,"17,036 for the exact volume",17136-100,17036,B,Loses a new hundred.
+s05-X74,"16,136 for the exact volume",17136-1000,16136,B,Loses a new thousand.
+s05-X74,"4,896 for the exact volume",612*8,4896,C,Writes only the ones row.
+s05-X74,"12,240 for the exact volume",612*20,12240,C,Writes only the tens row.
+s05-X74,"The estimate as the exact volume, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X74,"155,232 cartons",5544*28,155232,I,Multiplies the total by the volume of one carton.
+s05-X74,"200 cartons, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X74,"2,844 cartons",100+2744,2844,E,"Adds 100 cartons and 2,744 cubic inches."
+s05-X74,"28 × 200 = 5,600 taken away",28*200,5600,F,Takes away more than there is.

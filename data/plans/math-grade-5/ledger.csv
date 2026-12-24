@@ -514,28 +514,48 @@ math-grade-5,u05-3,67,case,"s05-X67 two records for 2,368 ÷ 32","Reserved exit,
 math-grade-5,u05-3,68,case,"s05-X68 a record for 2,184 ÷ 28","Reserved exit, day 68. 78.",written,
 math-grade-5,u05-3,69,case,"s05-X69 estimate and find 3,876 ÷ 34","Reserved exit, day 69. 114.",written,
 math-grade-5,u05-3,70,case,"s05-X70 zero in 4,305 ÷ 41","Reserved exit, day 70. 105.",written,
-math-grade-5,u05-4,,term,quotient,review of math-grade-4 u08-1 day 113 [quotient]. A missing side on day 71; a mixed number on days 72 and 73.,planned,no
-math-grade-5,u05-4,,term,partial quotient,"review of math-grade-4 u08-1 day 118 [partial quotient]. One of them can be a fraction, day 73.",planned,no
-math-grade-5,u05-4,,term,remainder,"review of math-grade-5 u02-2 day 18 [remainder]. Called what is left; cut into one part for each share, day 72.",planned,no
-math-grade-5,u05-4,,term,mixed number,"review of math-grade-5 u02-2 day 18 [mixed number]. A share of a large amount, days 72 and 73.",planned,no
-math-grade-5,u05-4,,term,estimate,review of math-grade-5 u05-1 day 57 [estimate]. Day 74: a multiplication equation before an exact volume.,planned,no
-math-grade-5,u05-4,,notation,Equation with a missing factor for a side or a height,"Day 71. 24 × ? = 2,592 and 47 × h = 1,504.",planned,
-math-grade-5,u05-4,,notation,Sum of fractions as one division,Day 73. 189/12 + 3/12 = 192/12 = 192 ÷ 12 = 16.,planned,
-math-grade-5,u05-4,,model,area-model,review of math-grade-5 u05-1 day 57 [area-model]. Sketched by students for a missing side on day 71; none is supplied.,planned,
-math-grade-5,u05-4,,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 71 to 74.",planned,
-math-grade-5,u05-4,,skill,Find a missing side by dividing,"Day 71. The total is known, so divide it by the known side; name the unit. MP6.",planned,
-math-grade-5,u05-4,,skill,Write what is left as a fraction of each share,Day 72. 12 liters left for 25 coolers is 12/25 of a liter each.,planned,
-math-grade-5,u05-4,,skill,See one division inside a sum of fractions,"Day 73. The parts are one size, so only the numbers of parts are added. MP7.",planned,
-math-grade-5,u05-4,,skill,Choose to multiply or divide by the missing number,"Day 74. Total missing, multiply; a factor missing, divide.",planned,
-math-grade-5,u05-4,,investigation,Missing Sides,"Day 71. 1,058 by 23, 2,835 by 45, 1,218 by 58 and 7,035 by 35, with an equation frame. MP6.",planned,
-math-grade-5,u05-4,,investigation,Share Every Bit Again,"Day 72. 745 by 12, 1,500 by 44, 3,217 by 26 and 2,900 by 54, with a sentence for what is left.",planned,
-math-grade-5,u05-4,,investigation,Same Share,"Day 73. 195 by 15 and by 13, 290/21, 605/24, and 400 meters for 19 classes. MP7.",planned,
-math-grade-5,u05-4,,investigation,Milk by the Numbers,"Day 74. 435 × 18, 8,256 by 64, 708 × 45 and 3,016 by 52, in a table.",planned,
-math-grade-5,u05-4,,case,Playground with a width of 24 meters,"Day 71 opening, invented. 2,592 ÷ 24 = 108.",planned,
-math-grade-5,u05-4,,case,Water for 25 coolers,"Day 72 opening, invented. 862 liters, 34 12/25 each.",planned,
-math-grade-5,u05-4,,case,Ribbon for twelve people,"Day 73 opening, invented. 189 meters, then 192.",planned,
-math-grade-5,u05-4,,case,Milk bottles of 35 cubic inches,"Day 74 opening, invented. 418 × 35 = 14,630 and 4,480 ÷ 35 = 128.",planned,
-math-grade-5,u05-4,,case,s05-X71 missing length and height,"Reserved exit, day 71. 3,286 by 31 is 106; 54 × h = 2,376.",planned,
-math-grade-5,u05-4,,case,s05-X72 soup for 30 stations,"Reserved exit, day 72. 1,745 liters, 58 5/30 each.",planned,
-math-grade-5,u05-4,,case,s05-X73 259/14 and 7/14 more,"Reserved exit, day 73. 18 7/14, then 19.",planned,
-math-grade-5,u05-4,,case,s05-X74 milk cartons of 28 cubic inches,"Reserved exit, day 74. 17,136 and 198.",planned,
+math-grade-5,u05-4,71,term,quotient,review of math-grade-4 u08-1 day 113 [quotient]. A missing side on day 71; a mixed number on days 72 and 73.,written,no
+math-grade-5,u05-4,73,term,partial quotient,"review of math-grade-4 u08-1 day 118 [partial quotient]. One of them can be a fraction, day 73.",written,no
+math-grade-5,u05-4,72,term,remainder,"review of math-grade-5 u02-2 day 18 [remainder]. Called what is left; cut into one part for each share, day 72.",written,no
+math-grade-5,u05-4,72,term,mixed number,"review of math-grade-5 u02-2 day 18 [mixed number]. A share of a large amount, days 72 and 73.",written,no
+math-grade-5,u05-4,74,term,estimate,review of math-grade-5 u05-1 day 57 [estimate]. Day 74: a multiplication equation before an exact volume.,written,no
+math-grade-5,u05-4,71,notation,Equation with a missing factor for a side or a height,"Day 71. 24 × ? = 2,592 and 47 × h = 1,504.",written,
+math-grade-5,u05-4,73,notation,Sum of fractions as one division,Day 73. 189/12 + 3/12 = 192/12 = 192 ÷ 12 = 16.,written,
+math-grade-5,u05-4,71,model,area-model,review of math-grade-5 u05-1 day 57 [area-model]. Sketched by students for a missing side on day 71; none is supplied.,written,
+math-grade-5,u05-4,71,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 71 to 74.",written,
+math-grade-5,u05-4,71,skill,Find a missing side by dividing,"Day 71. The total is known, so divide it by the known side; name the unit. MP6.",written,
+math-grade-5,u05-4,72,skill,Write what is left as a fraction of each share,Day 72. 12 liters left for 25 coolers is 12/25 of a liter each.,written,
+math-grade-5,u05-4,73,skill,See one division inside a sum of fractions,"Day 73. The parts are one size, so only the numbers of parts are added. MP7.",written,
+math-grade-5,u05-4,74,skill,Choose to multiply or divide by the missing number,"Day 74. Total missing, multiply; a factor missing, divide.",written,
+math-grade-5,u05-4,71,investigation,Missing Sides,"Day 71. 1,058 by 23, 2,835 by 45, 1,218 by 58 and 7,035 by 35, with an equation frame. MP6.",written,
+math-grade-5,u05-4,72,investigation,Share Every Bit Again,"Day 72. 745 by 12, 1,500 by 44, 3,217 by 26 and 2,900 by 54, with a sentence for what is left.",written,
+math-grade-5,u05-4,73,investigation,Same Share,"Day 73. 195 by 15 and by 13, 290/21, 605/24, and 400 meters for 19 classes. MP7.",written,
+math-grade-5,u05-4,74,investigation,Milk by the Numbers,"Day 74. 435 × 18, 8,256 by 64, 708 × 45 and 3,016 by 52, in a table.",written,
+math-grade-5,u05-4,71,case,Playground with a width of 24 meters,"Day 71 opening, invented. 2,592 ÷ 24 = 108.",written,
+math-grade-5,u05-4,72,case,Water for 25 coolers,"Day 72 opening, invented. 862 liters, 34 12/25 each.",written,
+math-grade-5,u05-4,73,case,Ribbon for twelve people,"Day 73 opening, invented. 189 meters, then 192.",written,
+math-grade-5,u05-4,74,case,Milk bottles of 35 cubic inches,"Day 74 opening, invented. 418 × 35 = 14,630 and 4,480 ÷ 35 = 128.",written,
+math-grade-5,u05-4,71,case,s05-X71 missing length and height,"Reserved exit, day 71. 3,286 by 31 is 106; 54 × h = 2,376.",written,
+math-grade-5,u05-4,72,case,s05-X72 soup for 30 stations,"Reserved exit, day 72. 1,745 liters, 58 5/30 each.",written,
+math-grade-5,u05-4,73,case,s05-X73 259/14 and 7/14 more,"Reserved exit, day 73. 18 7/14, then 19.",written,
+math-grade-5,u05-4,74,case,s05-X74 milk cartons of 28 cubic inches,"Reserved exit, day 74. 17,136 and 198.",written,
+math-grade-5,u05-5,,term,product,"review of math-grade-5 u03-4 day 33 [product]. Large ones from the standard algorithm, days 75 to 78.",planned,no
+math-grade-5,u05-5,,term,quotient,"review of math-grade-4 u08-1 day 113 [quotient]. A missing side on day 75, a number of carts on day 76, unit check on day 77.",planned,no
+math-grade-5,u05-5,,term,partial quotient,review of math-grade-4 u08-1 day 118 [partial quotient]. Explained with groups and amounts on day 77.,planned,no
+math-grade-5,u05-5,,term,estimate,"review of math-grade-5 u05-1 day 57 [estimate]. A multiplication equation before an exact number, days 76 and 78.",planned,no
+math-grade-5,u05-5,,model,area-model,"review of math-grade-5 u05-1 day 57 [area-model]. Drawn alone in the unit check, days 75 and 77; in repair boxes on day 78.",planned,
+math-grade-5,u05-5,,routine,Show each answer on paper,review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together on days 75 and 76; warm-ups on days 76 and 78.,planned,
+math-grade-5,u05-5,,skill,Find a missing side by dividing,review of math-grade-5 u05-4 day 71 [Find a missing side by dividing]. Roofs and floors on day 75; unit check.,planned,
+math-grade-5,u05-5,,skill,Tell what a row or a step counts,Days 75 and 76. The second row of 134 × 58 counts 50 groups of 134. MP6.,planned,
+math-grade-5,u05-5,,investigation,Town and School Surfaces,"Day 75. 218 × 46, 5,428 by 59, 1,254 × 38 and 6,435 by 65, on the board, with a sentence frame.",planned,
+math-grade-5,u05-5,,investigation,At the Recycling Center,"Day 76. 345 × 38, 5,616 by 52, 1,208 × 45 and 8,120 by 58, on the board.",planned,
+math-grade-5,u05-5,,investigation,"Repair Boxes, unit 5","Day 78. Nine boxes, A to I, right beside wrong with a retry.",planned,
+math-grade-5,u05-5,,case,School hall floor and roof,"Day 75 class work, invented. 134 × 58 = 7,772; 4,512 ÷ 47 = 96.",planned,
+math-grade-5,u05-5,,case,Bins of 64 cubic feet,"Day 76 class work, invented. 285 × 64 = 18,240; 9,024 ÷ 64 = 141.",planned,
+math-grade-5,u05-5,,case,s05-S1 pads for recycling bins,"Reserved check, day 75. 8,802 square meters; 102 meters.",planned,
+math-grade-5,u05-5,,case,s05-A1 two standard algorithm products,"Reserved check, day 76. 154,736 and 32,101.",planned,
+math-grade-5,u05-5,,case,"s05-T1 4,736 by 32","Reserved check, day 77. 148.",planned,
+math-grade-5,u05-5,,case,s05-T2 repair of 526 × 34,"Reserved check, day 77. 17,884.",planned,
+math-grade-5,u05-5,,case,s05-X75 display on a board,"Reserved exit, day 75. 9,625 or 280; it does not fit.",planned,
+math-grade-5,u05-5,,case,s05-X76 carts of 36 cubic feet,"Reserved exit, day 76. 220 carts.",planned,
+math-grade-5,u05-5,,case,s05-X78 four questions by repair letter,"Reserved exit, day 78. 29,232; 107; 109 19/24 liters; 130 meters.",planned,

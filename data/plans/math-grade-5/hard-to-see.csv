@@ -69,3 +69,7 @@ day,idea,kind,note
 68,"Each subtracted number stands for a number of whole groups, and only the groups are added.",picture is enough,A record with amounts on one side and groups on the other shows it.
 69,A first step can be close to the estimate and still be too many groups.,many tries,Trying a few more and a few less groups beside the total shows it.
 70,"A place with no groups still needs a zero, because what is left is less than ten groups.",picture is enough,The amount left beside the amount in ten groups shows it.
+71,"The area already counts every square, so it is the total and never a side.",picture is enough,A rectangle with the total written inside and a question mark on one side shows it.
+72,"What is left is still shared by every group, so each share gets one small part of every liter left.",picture is enough,One liter cut into 25 equal parts shows it.
+73,"A long sum of fractions is one division, because only the number of parts grows and their size stays the same.",picture is enough,A chain of equations with the same denominator in view shows it.
+74,"The same story numbers can ask for a product or a quotient, and only the missing number tells which.",picture is enough,One equation with a question mark that changes its place shows it.
