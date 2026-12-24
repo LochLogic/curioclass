@@ -1,5 +1,5 @@
 {
-  "note": "Research Cards (Supply Closet). Grades K-2 intro to research: page 1 is a short read with quick facts and words to know; page 2 is the child's research page. Facts checked by a fresh agent before publishing. Dinosaur cards (kind dinosaur) also carry `say` (how to say the name) and `corner` (the Fact corner rows); the source of every claim on them is in data/research-sources.csv.",
+  "note": "Research Cards (Supply Closet). Grades K-2 intro to research: page 1 is a short read with quick facts and words to know; page 2 is the child's research page. Facts checked by a fresh agent before publishing. Dinosaur cards (kind dinosaur) also carry `say` (how to say the name) and `corner` (the Fact corner rows); the source of every claim on them is in data/research-sources.csv. Every card has `tags`, picked from the fixed list in `tags` at the top of this file; the shelf page filters by them and the build stops on a tag that is not on the list. A tag says only what the card itself says.",
   "kinds": [
     [
       "person",
@@ -21,6 +21,128 @@
       "dinosaur",
       "Dinosaurs"
     ]
+  ],
+  "tags": [
+    {
+      "id": "world",
+      "label": "Part of the world",
+      "tags": [
+        [
+          "africa",
+          "Africa"
+        ],
+        [
+          "antarctica",
+          "Antarctica"
+        ],
+        [
+          "asia",
+          "Asia"
+        ],
+        [
+          "australia-pacific",
+          "Australia and the Pacific"
+        ],
+        [
+          "europe",
+          "Europe"
+        ],
+        [
+          "north-america",
+          "North America"
+        ],
+        [
+          "south-america",
+          "South America"
+        ],
+        [
+          "worldwide",
+          "All around the world"
+        ]
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "tags": [
+        [
+          "art-music",
+          "Art, music and stories"
+        ],
+        [
+          "buildings",
+          "Buildings and landmarks"
+        ],
+        [
+          "exploring",
+          "Exploring and travel"
+        ],
+        [
+          "helping",
+          "Helping others and fairness"
+        ],
+        [
+          "inventions",
+          "Inventions"
+        ],
+        [
+          "land-water",
+          "Land and water"
+        ],
+        [
+          "science",
+          "Science and math"
+        ],
+        [
+          "space",
+          "Space"
+        ],
+        [
+          "sports",
+          "Sports"
+        ],
+        [
+          "weather",
+          "Weather and light"
+        ]
+      ]
+    },
+    {
+      "id": "food",
+      "label": "Food",
+      "tags": [
+        [
+          "eats-plants",
+          "Eats plants"
+        ],
+        [
+          "eats-meat",
+          "Eats animals"
+        ],
+        [
+          "eats-both",
+          "Eats both"
+        ]
+      ]
+    },
+    {
+      "id": "time",
+      "label": "Dinosaur time",
+      "tags": [
+        [
+          "triassic",
+          "Triassic"
+        ],
+        [
+          "jurassic",
+          "Jurassic"
+        ],
+        [
+          "cretaceous",
+          "Cretaceous"
+        ]
+      ]
+    }
   ],
   "cards": [
     {
@@ -61,6 +183,10 @@
       ],
       "modules": [
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "north-america",
+        "helping"
       ]
     },
     {
@@ -102,6 +228,11 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "science-1-sun-moon-and-stars"
+      ],
+      "tags": [
+        "north-america",
+        "science",
+        "space"
       ]
     },
     {
@@ -144,6 +275,10 @@
         "social-studies-2-heroes-and-changemakers",
         "social-studies-k-then-and-now",
         "science-k-pushes-and-pulls"
+      ],
+      "tags": [
+        "north-america",
+        "inventions"
       ]
     },
     {
@@ -184,6 +319,11 @@
       ],
       "modules": [
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "north-america",
+        "helping",
+        "sports"
       ]
     },
     {
@@ -226,6 +366,10 @@
         "science-2-changing-landforms",
         "science-2-maps-of-land-and-water",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "north-america",
+        "land-water"
       ]
     },
     {
@@ -268,6 +412,10 @@
         "science-2-maps-of-land-and-water",
         "science-2-habitats-and-biodiversity",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "antarctica",
+        "land-water"
       ]
     },
     {
@@ -309,6 +457,10 @@
       "modules": [
         "science-2-habitats-and-biodiversity",
         "science-2-maps-of-land-and-water"
+      ],
+      "tags": [
+        "south-america",
+        "land-water"
       ]
     },
     {
@@ -350,6 +502,10 @@
       "modules": [
         "science-2-habitats-and-biodiversity",
         "science-2-maps-of-land-and-water"
+      ],
+      "tags": [
+        "australia-pacific",
+        "land-water"
       ]
     },
     {
@@ -390,6 +546,9 @@
       ],
       "modules": [
         "science-1-sun-moon-and-stars"
+      ],
+      "tags": [
+        "space"
       ]
     },
     {
@@ -430,6 +589,10 @@
       ],
       "modules": [
         "science-2-changing-landforms"
+      ],
+      "tags": [
+        "worldwide",
+        "land-water"
       ]
     },
     {
@@ -470,6 +633,9 @@
       ],
       "modules": [
         "science-1-light-and-shadows"
+      ],
+      "tags": [
+        "weather"
       ]
     },
     {
@@ -511,6 +677,10 @@
       "modules": [
         "science-k-pushes-and-pulls",
         "social-studies-k-then-and-now"
+      ],
+      "tags": [
+        "europe",
+        "inventions"
       ]
     },
     {
@@ -552,6 +722,9 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "eats-meat"
       ]
     },
     {
@@ -593,6 +766,9 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-plants-need-water-and-light"
+      ],
+      "tags": [
+        "eats-plants"
       ]
     },
     {
@@ -634,6 +810,10 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "worldwide",
+        "eats-meat"
       ]
     },
     {
@@ -675,6 +855,10 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "africa",
+        "eats-plants"
       ]
     },
     {
@@ -715,6 +899,10 @@
       ],
       "modules": [
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "europe",
+        "science"
       ]
     },
     {
@@ -756,6 +944,11 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "social-studies-2-natural-resources"
+      ],
+      "tags": [
+        "africa",
+        "helping",
+        "science"
       ]
     },
     {
@@ -797,6 +990,11 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "science-1-sun-moon-and-stars"
+      ],
+      "tags": [
+        "north-america",
+        "science",
+        "space"
       ]
     },
     {
@@ -839,6 +1037,10 @@
         "social-studies-2-heroes-and-changemakers",
         "social-studies-k-then-and-now",
         "science-2-changing-landforms"
+      ],
+      "tags": [
+        "europe",
+        "science"
       ]
     },
     {
@@ -880,6 +1082,10 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "science-1-sound-and-vibration"
+      ],
+      "tags": [
+        "europe",
+        "art-music"
       ]
     },
     {
@@ -921,6 +1127,10 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "social-studies-1-cultures-around-the-world"
+      ],
+      "tags": [
+        "south-america",
+        "sports"
       ]
     },
     {
@@ -963,6 +1173,11 @@
         "social-studies-2-heroes-and-changemakers",
         "social-studies-1-maps-and-globes",
         "social-studies-1-cultures-around-the-world"
+      ],
+      "tags": [
+        "africa",
+        "asia",
+        "exploring"
       ]
     },
     {
@@ -1004,6 +1219,11 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "social-studies-k-then-and-now"
+      ],
+      "tags": [
+        "europe",
+        "helping",
+        "inventions"
       ]
     },
     {
@@ -1045,6 +1265,10 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "social-studies-1-cultures-around-the-world"
+      ],
+      "tags": [
+        "asia",
+        "art-music"
       ]
     },
     {
@@ -1087,6 +1311,10 @@
         "science-2-maps-of-land-and-water",
         "science-2-changing-landforms",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "asia",
+        "land-water"
       ]
     },
     {
@@ -1129,6 +1357,10 @@
         "social-studies-k-then-and-now",
         "social-studies-1-cultures-around-the-world",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "asia",
+        "buildings"
       ]
     },
     {
@@ -1171,6 +1403,10 @@
         "science-2-habitats-and-biodiversity",
         "science-2-maps-of-land-and-water",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "africa",
+        "land-water"
       ]
     },
     {
@@ -1213,6 +1449,10 @@
         "science-2-maps-of-land-and-water",
         "social-studies-2-natural-resources",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "africa",
+        "land-water"
       ]
     },
     {
@@ -1254,6 +1494,10 @@
       "modules": [
         "social-studies-k-then-and-now",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "north-america",
+        "buildings"
       ]
     },
     {
@@ -1296,6 +1540,10 @@
         "social-studies-k-then-and-now",
         "social-studies-1-maps-and-globes",
         "science-k-sunlight-warms-the-earth"
+      ],
+      "tags": [
+        "europe",
+        "buildings"
       ]
     },
     {
@@ -1338,6 +1586,10 @@
         "social-studies-1-cultures-around-the-world",
         "social-studies-k-then-and-now",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "south-america",
+        "buildings"
       ]
     },
     {
@@ -1380,6 +1632,10 @@
         "science-2-habitats-and-biodiversity",
         "science-2-maps-of-land-and-water",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "south-america",
+        "land-water"
       ]
     },
     {
@@ -1422,6 +1678,10 @@
         "social-studies-1-cultures-around-the-world",
         "science-2-maps-of-land-and-water",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "australia-pacific",
+        "land-water"
       ]
     },
     {
@@ -1464,6 +1724,10 @@
         "science-1-sun-moon-and-stars",
         "science-k-sunlight-warms-the-earth",
         "science-2-plants-need-water-and-light"
+      ],
+      "tags": [
+        "science",
+        "space"
       ]
     },
     {
@@ -1505,6 +1769,9 @@
       "modules": [
         "science-k-weather-watch",
         "science-k-sunlight-warms-the-earth"
+      ],
+      "tags": [
+        "weather"
       ]
     },
     {
@@ -1546,6 +1813,9 @@
       "modules": [
         "science-k-pushes-and-pulls",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "science"
       ]
     },
     {
@@ -1588,6 +1858,10 @@
         "science-1-plant-and-animal-parts",
         "science-2-plants-need-water-and-light",
         "social-studies-2-natural-resources"
+      ],
+      "tags": [
+        "worldwide",
+        "land-water"
       ]
     },
     {
@@ -1629,6 +1903,11 @@
       "modules": [
         "social-studies-k-then-and-now",
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "asia",
+        "europe",
+        "inventions"
       ]
     },
     {
@@ -1669,6 +1948,9 @@
       ],
       "modules": [
         "science-k-weather-watch"
+      ],
+      "tags": [
+        "weather"
       ]
     },
     {
@@ -1711,6 +1993,10 @@
         "science-k-weather-watch",
         "science-1-sound-and-vibration",
         "science-1-light-and-shadows"
+      ],
+      "tags": [
+        "worldwide",
+        "weather"
       ]
     },
     {
@@ -1752,6 +2038,10 @@
       "modules": [
         "science-1-light-and-shadows",
         "science-1-sun-moon-and-stars"
+      ],
+      "tags": [
+        "science",
+        "weather"
       ]
     },
     {
@@ -1793,6 +2083,10 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "africa",
+        "eats-plants"
       ]
     },
     {
@@ -1834,6 +2128,10 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "australia-pacific",
+        "eats-plants"
       ]
     },
     {
@@ -1876,6 +2174,10 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-1-sound-and-vibration"
+      ],
+      "tags": [
+        "worldwide",
+        "eats-meat"
       ]
     },
     {
@@ -1917,6 +2219,10 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "asia",
+        "eats-plants"
       ]
     },
     {
@@ -1958,6 +2264,9 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "eats-plants"
       ]
     },
     {
@@ -1999,6 +2308,11 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "africa",
+        "asia",
+        "eats-plants"
       ]
     },
     {
@@ -2040,6 +2354,11 @@
       "modules": [
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "africa",
+        "asia",
+        "eats-meat"
       ]
     },
     {
@@ -2082,6 +2401,9 @@
         "science-1-sound-and-vibration",
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "worldwide"
       ]
     },
     {
@@ -2124,6 +2446,11 @@
         "social-studies-2-heroes-and-changemakers",
         "social-studies-k-then-and-now",
         "social-studies-1-cultures-around-the-world"
+      ],
+      "tags": [
+        "europe",
+        "art-music",
+        "inventions"
       ]
     },
     {
@@ -2165,6 +2492,10 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "science-k-pushes-and-pulls"
+      ],
+      "tags": [
+        "europe",
+        "science"
       ]
     },
     {
@@ -2206,6 +2537,11 @@
       "modules": [
         "social-studies-2-heroes-and-changemakers",
         "science-1-sun-moon-and-stars"
+      ],
+      "tags": [
+        "north-america",
+        "exploring",
+        "space"
       ]
     },
     {
@@ -2248,6 +2584,11 @@
         "social-studies-2-heroes-and-changemakers",
         "social-studies-2-natural-resources",
         "science-2-plants-need-water-and-light"
+      ],
+      "tags": [
+        "north-america",
+        "helping",
+        "science"
       ]
     },
     {
@@ -2290,6 +2631,10 @@
         "social-studies-2-heroes-and-changemakers",
         "social-studies-1-maps-and-globes",
         "social-studies-5-indigenous-peoples-of-north-america"
+      ],
+      "tags": [
+        "north-america",
+        "exploring"
       ]
     },
     {
@@ -2330,6 +2675,10 @@
       ],
       "modules": [
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "north-america",
+        "sports"
       ]
     },
     {
@@ -2372,6 +2721,10 @@
         "science-2-changing-landforms",
         "science-2-habitats-and-biodiversity",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "north-america",
+        "land-water"
       ]
     },
     {
@@ -2414,6 +2767,11 @@
         "science-2-changing-landforms",
         "social-studies-1-cultures-around-the-world",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "asia",
+        "art-music",
+        "land-water"
       ]
     },
     {
@@ -2456,6 +2814,10 @@
         "science-2-maps-of-land-and-water",
         "science-2-changing-landforms",
         "social-studies-2-natural-resources"
+      ],
+      "tags": [
+        "north-america",
+        "land-water"
       ]
     },
     {
@@ -2498,6 +2860,10 @@
         "social-studies-k-then-and-now",
         "social-studies-1-cultures-around-the-world",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "africa",
+        "buildings"
       ]
     },
     {
@@ -2540,6 +2906,10 @@
         "science-2-maps-of-land-and-water",
         "social-studies-1-cultures-around-the-world",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "europe",
+        "buildings"
       ]
     },
     {
@@ -2583,6 +2953,10 @@
         "science-2-maps-of-land-and-water",
         "social-studies-1-maps-and-globes",
         "social-studies-1-cultures-around-the-world"
+      ],
+      "tags": [
+        "worldwide",
+        "land-water"
       ]
     },
     {
@@ -2624,6 +2998,10 @@
       "modules": [
         "science-k-pushes-and-pulls",
         "social-studies-k-then-and-now"
+      ],
+      "tags": [
+        "europe",
+        "inventions"
       ]
     },
     {
@@ -2666,6 +3044,12 @@
         "science-k-pushes-and-pulls",
         "science-1-sun-moon-and-stars",
         "social-studies-k-then-and-now"
+      ],
+      "tags": [
+        "asia",
+        "north-america",
+        "inventions",
+        "space"
       ]
     },
     {
@@ -2708,6 +3092,11 @@
         "social-studies-k-then-and-now",
         "science-k-pushes-and-pulls",
         "social-studies-1-goods-and-services"
+      ],
+      "tags": [
+        "europe",
+        "north-america",
+        "inventions"
       ]
     },
     {
@@ -2750,6 +3139,10 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-k-then-and-now"
+      ],
+      "tags": [
+        "worldwide",
+        "science"
       ]
     },
     {
@@ -2792,6 +3185,10 @@
         "social-studies-1-maps-and-globes",
         "science-2-maps-of-land-and-water",
         "social-studies-k-my-place-in-the-world"
+      ],
+      "tags": [
+        "asia",
+        "exploring"
       ]
     },
     {
@@ -2834,6 +3231,10 @@
         "science-2-maps-of-land-and-water",
         "science-2-habitats-and-biodiversity",
         "social-studies-2-natural-resources"
+      ],
+      "tags": [
+        "worldwide",
+        "land-water"
       ]
     },
     {
@@ -2876,6 +3277,10 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-1-parents-and-offspring"
+      ],
+      "tags": [
+        "antarctica",
+        "eats-meat"
       ]
     },
     {
@@ -2918,6 +3323,9 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-1-parents-and-offspring"
+      ],
+      "tags": [
+        "worldwide"
       ]
     },
     {
@@ -2961,6 +3369,12 @@
         "science-2-habitats-and-biodiversity",
         "science-1-parents-and-offspring",
         "science-3-living-in-groups"
+      ],
+      "tags": [
+        "asia",
+        "europe",
+        "north-america",
+        "eats-meat"
       ]
     },
     {
@@ -3003,6 +3417,10 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-1-sound-and-vibration"
+      ],
+      "tags": [
+        "worldwide",
+        "eats-meat"
       ]
     },
     {
@@ -3046,6 +3464,9 @@
         "science-1-parents-and-offspring",
         "science-2-habitats-and-biodiversity",
         "science-3-life-cycles"
+      ],
+      "tags": [
+        "worldwide"
       ]
     },
     {
@@ -3088,6 +3509,9 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-3-living-in-groups"
+      ],
+      "tags": [
+        "worldwide"
       ]
     },
     {
@@ -3130,6 +3554,10 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "science-1-parents-and-offspring"
+      ],
+      "tags": [
+        "asia",
+        "eats-meat"
       ]
     },
     {
@@ -3199,6 +3627,12 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "europe",
+        "north-america",
+        "eats-meat",
+        "jurassic"
       ]
     },
     {
@@ -3267,6 +3701,11 @@
       "modules": [
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -3336,6 +3775,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "asia",
+        "eats-plants",
+        "jurassic"
       ]
     },
     {
@@ -3405,6 +3849,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -3473,6 +3922,11 @@
       "modules": [
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "jurassic"
       ]
     },
     {
@@ -3538,6 +3992,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "south-america",
+        "eats-plants",
+        "jurassic"
       ]
     },
     {
@@ -3607,6 +4066,12 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "africa",
+        "north-america",
+        "eats-meat",
+        "triassic"
       ]
     },
     {
@@ -3676,6 +4141,11 @@
         "science-3-fossils-and-changing-environments",
         "science-2-habitats-and-biodiversity",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "antarctica",
+        "eats-meat",
+        "jurassic"
       ]
     },
     {
@@ -3745,6 +4215,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "asia",
+        "eats-both",
+        "cretaceous"
       ]
     },
     {
@@ -3814,6 +4289,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "north-america",
+        "eats-meat",
+        "jurassic"
       ]
     },
     {
@@ -3883,6 +4363,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "south-america",
+        "eats-both",
+        "triassic"
       ]
     },
     {
@@ -3952,6 +4437,10 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-2-heroes-and-changemakers"
+      ],
+      "tags": [
+        "asia",
+        "cretaceous"
       ]
     },
     {
@@ -4021,6 +4510,11 @@
         "science-3-fossils-and-changing-environments",
         "social-studies-1-maps-and-globes",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "africa",
+        "eats-plants",
+        "jurassic"
       ]
     },
     {
@@ -4089,6 +4583,11 @@
       "modules": [
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "europe",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -4158,6 +4657,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-parents-and-offspring",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -4227,6 +4731,11 @@
         "science-3-fossils-and-changing-environments",
         "social-studies-1-maps-and-globes",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "africa",
+        "eats-plants",
+        "triassic"
       ]
     },
     {
@@ -4296,6 +4805,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "asia",
+        "eats-meat",
+        "cretaceous"
       ]
     },
     {
@@ -4365,6 +4879,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "australia-pacific",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -4434,6 +4953,10 @@
         "science-3-fossils-and-changing-environments",
         "science-1-parents-and-offspring",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "asia",
+        "cretaceous"
       ]
     },
     {
@@ -4503,6 +5026,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "science-1-parents-and-offspring"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -4572,6 +5100,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-sound-and-vibration",
         "science-1-parents-and-offspring"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -4641,6 +5174,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "south-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -4710,6 +5248,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "europe",
+        "eats-plants",
+        "triassic"
       ]
     },
     {
@@ -4775,6 +5318,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity"
+      ],
+      "tags": [
+        "asia",
+        "eats-meat",
+        "cretaceous"
       ]
     },
     {
@@ -4845,6 +5393,11 @@
         "science-1-plant-and-animal-parts",
         "science-2-habitats-and-biodiversity",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "africa",
+        "eats-meat",
+        "cretaceous"
       ]
     },
     {
@@ -4913,6 +5466,12 @@
       "modules": [
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "europe",
+        "north-america",
+        "eats-plants",
+        "jurassic"
       ]
     },
     {
@@ -4977,6 +5536,11 @@
       "modules": [
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "asia",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -5046,6 +5610,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "science-1-parents-and-offspring"
+      ],
+      "tags": [
+        "north-america",
+        "eats-plants",
+        "cretaceous"
       ]
     },
     {
@@ -5115,6 +5684,11 @@
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts",
         "social-studies-1-maps-and-globes"
+      ],
+      "tags": [
+        "north-america",
+        "eats-meat",
+        "cretaceous"
       ]
     },
     {
@@ -5183,6 +5757,11 @@
       "modules": [
         "science-3-fossils-and-changing-environments",
         "science-1-plant-and-animal-parts"
+      ],
+      "tags": [
+        "asia",
+        "eats-meat",
+        "cretaceous"
       ]
     }
   ],
