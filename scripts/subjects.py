@@ -35,12 +35,14 @@ WORDS = {'ela': 'English language arts', 'social-studies': 'social studies', 'ma
 # generic chain families, whose sections and days run by the same kit (coursegen.py) and ledger (ledger.py). The id is
 # the course-list subject (health and physical education share health-pe); frames.csv names the profile subject.
 CHAIN_RUN = ('library', 'computer-science', 'health-pe', 'sel', 'eld', 'cte')
-SECTION_SUBJECTS = CORE + CHAIN_RUN
+# Arts sections and days run by the same kit and ledger (2026-12-24), but by Gemini: never in CHAIN_RUN, which makes
+# Codex lanes (codex_lane.py).
+SECTION_SUBJECTS = CORE + CHAIN_RUN + ('arts',)
 PREFIX.update({'library': 'library-and-research-skills', 'computer-science': 'computer-science', 'health-pe': '',
-               'sel': 'social-and-emotional-learning', 'eld': 'english-language-development', 'cte': 'career-'})
+               'sel': 'social-and-emotional-learning', 'eld': 'english-language-development', 'cte': 'career-', 'arts': ''})
 WORDS.update({'library': 'library and research skills', 'computer-science': 'computer science',
               'health-pe': 'health and physical education', 'sel': 'social and emotional learning',
-              'eld': 'English language development', 'cte': 'career education'})
+              'eld': 'English language development', 'cte': 'career education', 'arts': 'Arts and Music'})
 FAMILY_OF = {'health': 'health-pe', 'physical-education': 'health-pe'}   # frames.csv subject -> course-list subject
 
 
