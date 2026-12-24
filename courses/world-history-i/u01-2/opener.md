@@ -45,18 +45,19 @@ Seas, deserts, steppe and winds made some meetings easy and others hard. People 
 ## Care for students
 
 - **People who were sold.** Name them first and plainly. They did not choose. Nobody plays them.
-- **Numbers are people.** A student who has lost someone may work on day 7 without hearing the deaths read aloud. Do not ask why.
+- **Numbers are people.** On day 7 anyone may read the ticket alone, and may write about the people who left in place of the people who died. Do not ask why.
 - **People who move.** Never say “burden”, “flood” or “wave”. Ask no one about their own family’s moves, faith or origins.
 - **Living peoples.** Mongols, Kazakhs, Tuareg, Toubou, Arab and Amazigh people, and the people of Palembang, live today. Do not look to one student when a people or a country is named. Some students may know war in Syria, Iraq or Libya.
 - **If a moment is hard.** To a joke about people who were sold, say, “These were people. We do not joke about it,” and go on.
 
 ## What to know
 
-- **The channels in the Sahara.** Tell both halves, the skill and the forced work. No record names the people who dug. Do not name one people of today as the descendants of the Garamantes.
+- **Names.** The sheets tell how to say a name only where we found a page that gives it. Read the others as they are spelled, and say that you are not sure.
+- **The channels in the Sahara.** Tell both halves, the skill and the forced work. No record names the people who dug. We cannot say who the descendants of the Garamantes are, so do not name one people of today. In the town of Ubari, in southern Libya, many people descend from people who were enslaved. Do not ask anyone about it.
 - **The Turks.** Meeting c is told by Menander, a Roman writer. The Turks’ own stones are from the 700s.
 - **Miwnay.** She wrote from Dunhuang about 313. Her letter was found near there.
 - **The war of 116.** Rome’s army took Ctesiphon, and people the Romans had taken over soon rose. Dio tells the Roman side.
-- **Srivijaya.** Its first dated stone is from the 680s. The books differ by a year. Scholars still argue about where its harbor was and how Palembang grew.
+- **Srivijaya.** Its first dated stone is from the 680s. The books differ by a year. Scholars still argue about where its harbor was and how Palembang grew. A stone of 684 wishes good for all living things. The same prayer wishes that people’s herds will do well, and the slaves they own. Say both.
 - **The rising of 869.** Say “many enslaved people there”. They did not all come from East Africa.
 - **The Kherkhis.** Some writers link them to a people of today. We have not checked it, so do not say it.
 

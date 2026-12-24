@@ -62,6 +62,6 @@ These towns and numbers are made up. They do not stand for any real people.
 
 **A real case: Miwnay’s letter**
 
-About 313, people from Sogdiana, in what is now Uzbekistan and Tajikistan, lived in towns in China and traded there. Some of their letters were found near Dunhuang. In one, a woman named Miwnay says that she has no money and cannot go home.
+About 313, people from Sogdiana, in what is now Uzbekistan and Tajikistan, lived in towns in China and traded there. Some of their letters were found near Dunhuang. In one, a woman named Miwnay says that she has no money and cannot go home. Today the Yaghnobi people of Tajikistan speak a language close to Sogdian.
 
-*Say it: Sogdiana (sog-dee-AH-nuh), Dunhuang (doon-hwahng). Miwnay is close to MEW-nigh; nobody is sure.*
+*Say it: Sogdiana (sog-dee-AH-nuh), Dunhuang (doon-hwahng).*

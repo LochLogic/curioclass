@@ -39,4 +39,4 @@ A pot can show what people made. It cannot show what language they spoke.
 
 **Living today.** San, Khoekhoe and Twa peoples live in Africa now. Each has many groups with their own names. The Twa also call themselves Batwa. Most of the land they want back was taken much later, by European settlers and by modern governments. People who speak Bantu languages, such as Swahili, Zulu and Shona, live in much of Africa too.
 
-*Say it: Rhapta (RAP-tuh), Opone (oh-POH-nee), Bantu (BAN-too), Twa (twah), San (sahn), Khoekhoe (KOY-koy).*
+*Say it: Opone (oh-POH-nee), Bantu (BAN-too), Twa (twah), San (sahn), Khoekhoe (KOY-koy).*

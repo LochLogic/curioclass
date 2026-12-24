@@ -25,7 +25,7 @@ credit: ours
 
 The cards come from different centuries. Nobody sailed all of it at once.
 
-*Say it: Srivijaya (sree-vih-JAH-yuh), Palembang (PAH-lem-bahng), Rhapta (RAP-tuh), Barygaza (ba-ree-GAH-zuh), Guangzhou (gwahng-joh), Yijing (ee-jing), kedatuan (kuh-dah-TOO-ahn).*
+*Say it: Srivijaya (sree-wee-jah-yah, as people in Indonesia say it), Palembang (pah-LEM-bahng), Guangzhou (gwahng-joh), Yijing (ee-jing), kedatuan (kuh-dah-TOO-ahn).*
 
 <div style="page-break-before:always"></div>
 
@@ -38,12 +38,12 @@ The stones, in Old Malay, call this state a kedatuan, the seat of a datu, a lead
 1. A river joins the inland to the sea.
 2. From about 650, ships in the strait were taxed.
 3. Ships had to pass a strait, a narrow way of water, between Sumatra and the Malay Peninsula.
-4. In the late 600s rulers sent an army by boat and on foot, and took over the neighboring state of Melayu. By about 1000, other states feared their attacks at sea.
+4. In the late 600s rulers led an army by boat and on foot. They also took over the neighboring state of Melayu. By about 1000, other states feared their attacks at sea.
 5. Winds brought ships and held them in port.
 6. Buddhist teachers were given support.
 7. In 684 a garden with ponds was made, with a wish of good for all living things.
 
-Other stones carry a curse on people who betray the ruler. One stone warns a long list of people, from the sons of kings to judges, army leaders, craft workers, ship captains, merchants, the people who washed the king’s clothes, and the king’s own slaves. The slaves had not chosen to serve him, and the curse was on them too.
+Other stones carry a curse on people who betray the ruler. One stone warns a long list of people, from the sons of kings to judges, army leaders, craft workers, ship captains, merchants, the people who washed the king’s clothes, and the king’s own slaves. The slaves had not chosen to serve him, and the curse was on them too. The garden stone wishes that people’s herds, and the slaves they own, will do well. It wishes good for all, and it takes owning people for granted.
 
 **What scholars weigh**
 
@@ -54,4 +54,4 @@ Other stones carry a curse on people who betray the ruler. One stone warns a lon
 
 Ships also carried people to be sold. Some were taken from East Africa to work in the lands by the Persian Gulf. In 869 many enslaved people there rose against the people who held them, and fought for 14 years.
 
-**Today.** Palembang is a city in Indonesia. The strait lies between Indonesia, Malaysia and Singapore. Indonesian and Malay both grew from forms of Malay like the one on the stones.
+**Today.** Palembang is a city in Indonesia. The strait lies between Indonesia, Malaysia and Singapore. Indonesian and Malay, spoken there today, are related to the Old Malay on the stones.

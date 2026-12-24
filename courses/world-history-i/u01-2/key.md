@@ -34,7 +34,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s01-X7** The town ends with 960 people: 900 + 100 - 60 + 40 - 20. Two bars, 960 and 800, on one even scale that starts at zero, each named, with the unit people. A total of 980 leaves out the departures and shows M. A total of 1,000 counts only the births. No unit or uneven steps show L.
 
-**s01-X7b** The people who died can no longer grow, make, carry or buy goods, so some of that work stops or slows. Accept any clear link from their work or skills to trade, and accept “others had to learn or do their work”. If a student writes only about the grief, say that it is true, and ask what else changed.
+**s01-X7b** The people who died can no longer grow, make, carry or buy goods, so some of that work stops or slows. Accept any clear link from their work or skills to trade, and accept “others had to learn or do their work”. The teacher may offer the 20 people who left in place of the 60 who died. Score that answer the same way. If a student writes only about the grief, say that it is true, and ask what else changed.
 
 **s01-P7-1** 350 people. A bar for 425 is 8 and a half squares tall.
 
@@ -98,7 +98,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 On the land roads, no line joins Dunhuang to Kashgar. The camp of the Turks has a question mark east of Talas.
 
-**s01-P10-3 and the map, s01-A8** A third group that moves apart from the other two; a key with a mark for areas and a mark for the route; the two names of homelands; one sentence that the map can show; and the line on force filled in. The pattern may be about water, coasts, grassland or the gaps between towns, such as, “The dots follow the coast.” On paper, the route is on the third clear sheet, and the record says, “Map made on paper; technology still to show.” In a group that shares a device, score two things: the student’s own whole paper map, and one set in the file that the student made and saved alone. Both are needed. Work made by someone else is U.
+**s01-P10-3 and the map, s01-A8** A third group that moves apart from the other two; a key with a mark for areas and a mark for the route; the two names of homelands; on a steppe route, the Turks named with the dates; one sentence that the map can show; and the line on force filled in. The pattern may be about water, coasts, grassland or the gaps between towns, such as, “The dots follow the coast.” On paper, the route is on the third clear sheet, and the record says, “Map made on paper; technology still to show.” In a group that shares a device, score two things: the student’s own whole paper map, and one set in the file that the student made and saved alone. Both are needed. Work made by someone else is U.
 
 **s01-P10-4** The monsoon sea lanes joined 7 of the peoples listed. The land roads and the steppe routes joined 6 each. It was not good for all of them, because some people were taken and sold, or were given away after a war. Accept any true harm from the sheets. The lists cover different years, so a student who says that the counts are hard to compare is right.
 
@@ -110,7 +110,7 @@ On the land roads, no line joins Dunhuang to Kashgar. The camp of the Turks has 
 
 **Second try 7.** B: the ice stopped the boats, so goods could not cross in winter. The towns could store goods before winter, or build a road round the shore. I: the village took the water away and made fields. The families who caught birds pay, because the birds lose the marsh.
 
-**Second try 8.** M: 500 + 40 - 30 + 20 - 10 = 520. L: two bars with the names village and camp, at 520 and 400, on an even scale from zero, with the unit people.
+**Second try 8.** M: 500 + 40 - 30 + 20 - 10 = 520. L: two bars with the names village and next village, at 520 and 400, on an even scale from zero, with the unit people.
 
 **Second try 9.** D: two different marks, both in the key, and the road crosses the edge at the ford. The road shows where people go, and the edge shows who rules.
 

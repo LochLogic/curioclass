@@ -63,4 +63,4 @@ Kind: ______________________________
 
 *The Xiongnu were herders who built a large state on the grasslands around what is now Mongolia. Most of what we read about them was written by the Han, who were often at war with them.*
 
-*Say it: Han (hahn), Gan Ying (gahn ying), Xiongnu (shee-ong-noo), Yuezhi (yoo-eh-jer), Dunhuang (doon-hwahng), Bactria (BAK-tree-uh), Parthia (PAR-thee-uh).*
+*Say it: Han (hahn), Gan Ying (gahn ying), Xiongnu (SHYONG-noo), Yuezhi (yoo-eh-jer), Dunhuang (doon-hwahng), Bactria (BAK-tree-uh), Parthia (PAR-thee-uh).*

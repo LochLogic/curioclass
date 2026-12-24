@@ -19,7 +19,7 @@ credit: ours
 
 These lists hold only the peoples our sources name.
 
-*Say it: Choliatae (koh-lee-AH-tee), Ugurs (OO-goorz), Alans (AL-unz), Menander (muh-NAN-der), Kherkhis (KER-kiss), Talas (tah-LAHS).*
+*Say it: Alans (AL-unz), Menander (muh-NAN-der), Talas (tah-LAHS).*
 
 <div style="page-break-before:always"></div>
 
@@ -42,7 +42,7 @@ How many of the peoples listed did it join? __________
 **Steps for the file** (on clear sheets, this is sheet 3)
 
 1. Click along your route. Press Esc or double-click to stop. Make the line dotted. Start a new line after a gap.
-2. Type the dates by the route. Type the two names of homelands that are on the grid.
+2. Type the dates by the route. On a steppe route, type “the Turks, 568 to about 570”. Type the two names of homelands that are on the grid.
 3. Make the key: one mark for an area ruled, and one for the route.
 4. Type your sentence, and your line on force.
 5. Hold Shift. Click the route and its dates, and group them. Delete the picture of the grid. Save.

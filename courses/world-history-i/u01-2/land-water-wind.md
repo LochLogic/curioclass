@@ -35,7 +35,7 @@ The steppe is a wide, dry grassland with few trees. Herders have lived here for 
 
 We read of the Xiongnu mostly in the words of their neighbors. Later, in the 700s, Turk rulers had their own words cut in stone, in what is now Mongolia. One text tells the Turk people to stay in their own country, Otuken, and to send out caravans from there.
 
-Mongols, Kazakhs and other peoples live on the steppe today, and many still herd animals.
+Mongols, Kazakhs and other peoples live on the steppe today. Some herd animals, and many live in towns and cities.
 
 **The Sahara**
 
@@ -43,6 +43,6 @@ The Garamantes built towns in what is now Libya. Long channels were dug under th
 
 The Garamantes also raided their neighbors and took people away to be sold. Those people had no choice.
 
-The towns grew smaller over a long time, but people went on living at the oases. Today Tuareg, Toubou and Arab people live in southern Libya and the lands around it. The Tuareg speak a form of Amazigh called Tamasheq. Many peoples of North Africa call themselves Amazigh.
+The towns grew smaller over a long time, but people went on living at the oases. We cannot say for sure who their descendants are. Today Tuareg, Toubou and Arab people live in southern Libya and the lands around it. The Tuareg speak a form of Amazigh called Tamasheq. Many people in Libya and across North Africa call themselves Amazigh.
 
-*Say it: Xiongnu (shee-ong-noo), Otuken (oh-too-KEN), Garamantes (ga-ruh-MAN-teez), Tuareg (TWAH-reg), Toubou (TOO-boo), Amazigh (ah-mah-ZEEG), Tamasheq (TAH-mah-shek).*
+*Say it: Xiongnu (SHYONG-noo), Garamantes (ga-ruh-MAN-teez), Tuareg (TWAH-reg), Toubou (TOO-boo), Amazigh (am-uh-ZEEK), Tamasheq (TAM-uh-shek).*

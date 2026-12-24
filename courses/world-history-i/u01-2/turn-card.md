@@ -41,7 +41,7 @@ credit: ours
 |---|---|---|
 | 0 to 8 | nobody | Your ticket, then your plan on clear sheet 3, or the small group |
 | 8 to 12 | student 1 | Open the file. Type the two names of homelands. Start the key with the mark for areas |
-| 13 to 19 | student 3 (student 2 in a group of two) | Route turn: draw, make it dotted, type the dates, add its mark to the key, group, save |
+| 13 to 19 | student 3 (student 2 in a group of two) | Route turn: draw, make it dotted, type the dates as step 2 says, add its mark to the key, group, save |
 | 19 to 25 | student 4, in a group of four | Route turn, the same |
 | The next minute | student 1 | Delete the picture and save |
 
