@@ -801,3 +801,18 @@ s04-X81,The Sun moves more slowly in June.,,,,Changes the speed of the turning. 
 s04-X81,"P, because the Sun is higher at noon.",,,,"Nearly there. Ask, “Which path is above the horizon for longer?” No unit 4 letter."
 s04-X81,"P, because it is summer.",,,,"Nearly there. Ask, “What in the drawing shows a longer day?” No unit 4 letter."
 s04-X81,Because Earth is tilted.,,,,"Nearly there. Ask, “What does the tilt do to the path?” No unit 4 letter."
+c1-E75a,"First row: A, C and F. Second row: D, E and H. Third row: B and G. Last row: empty.",,,A,Unfair tests are used as if they were fair. 0 of 6.
+c1-E75b,"(a) 0.1 newton with 0.8 kilogram, and 0.3 newton with 1.6 kilograms. (b) The same. (c) The time and the track. (d) The speed before and after. (e) The shelf, with right as plus. (f) Three times.",,,A,"Both things change together in each test, so boxes (a) and (b) are 0. 4 of 6."
+c1-E75c,"(a) The titles and units are right. The wave goes 1.5 above and 1.5 below, and the amplitude arrow goes from a bottom to a top. One whole wave takes 20 centimeters, with a right arrow. (b) 2 hertz.",,,,"Amplitude measured from bottom to top, as in unit 2 error J. 4 of 6."
+c1-E75d,Everything on graph A is right. Graph B has a straight line from the first point to the last. Twice the speed gives 2 times the energy.,,,C,The energy is taken to grow evenly with speed. 4 of 6.
+c1-E75e,"Card C. One train is heavier, and both end at 0.5, so mass does not matter.",,,A,An unfair test is used as evidence. 0 of 2.
+c1-E75e,"Card A. Mass does not matter, because both trains sped up.",,,B,"The card is right, and the numbers are not used. 1 of 2."
+c1-E75f,"Both give 80 millijoules, so both are allowed.",,,C,Energy is doubled for speed as well as for mass. 1 of 2.
+c1-E75g,"8 centimeters, because 4 times 2 is 8.",,,D,The energy is taken to grow evenly with amplitude. 0 of 2.
+c1-P76-1,"Less than 15 newtons, because the gatepost does not move.",,,,"A thing at rest is taken to push less. It is a unit 1 idea, answered aloud at once."
+c1-P76-2,"(a) Runs 1 and 3. (b) Both reach 2.0, so mass does nothing.",,,A,Both mass and net force are different in runs 1 and 3.
+c1-P76-4,"12 millimeters, because 20 is 4 times 5, and 4 times 3 is 12.",,,D,The energy is taken to grow evenly with amplitude.
+c1-X76,"(a) The net force. The mass stayed the same. (b) 40 joules, because the speed is twice as big.",,,C,Energy is doubled when speed is doubled.
+s04-R1,The farther star looks brighter. The Sun is so bright because it is the biggest star.,,,,No tick in the box named light. Day 78 answers it.
+s04-R2,"December, because its shadow is 200 centimeters. The sketch shows the Sun going around Earth.",,,,No tick in the box named graph or the box named turn. Day 78 answers both.
+c1-P76-3,"Twice the mass gives 160 joules, and so does twice the speed. Both are allowed.",,,C,Energy is doubled for speed as well as for mass.
