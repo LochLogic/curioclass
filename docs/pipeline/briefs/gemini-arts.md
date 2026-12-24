@@ -3,6 +3,11 @@
 For Gemini, working one step per chat. The unit plans are written and passed; this brief covers what comes after them:
 the section plan, its data, the daily lessons and their checks. The lead sets it up with `scripts/gemini_steps.py`.
 
+## The prompt, the same for every chat
+
+> Work only in the folder S:\CurioClass\_work\gemini-arts. Read docs/pipeline/briefs/gemini-arts.md there and follow it
+> exactly. Do the one step that `python -X utf8 scripts/gemini_steps.py next` names, close it as the brief says, then stop.
+
 ## What you do in every chat
 
 1. Work only in the folder the prompt names. It is your own copy of the repository. Never open or change a file outside it.
@@ -47,7 +52,9 @@ last one, and only Claude's final read passes them. A failed read comes back as 
 
 ## For the lead
 
-- Set up: a worktree on its own branch (never `outside/`, never the signing worktree); `scripts/defaults.py <course>`
+- Set up: a worktree on its own branch (never `outside/`, never the signing worktree), with
+  `commit.gpgsign`, `user.signingkey` and `gpg.format` unset by `git config --worktree --unset` (a worktree added from
+  the signing one copies its signing config); `scripts/defaults.py <course>`
   if the course has no DEFAULTS.md; `scripts/gate.py --course <course>` once on the unchanged course, so its baseline
   exists; `scripts/gemini_steps.py make <course> <unit>`.
 - At a STOP: re-run the gate, look at every changed file (`git status`), commit, do the read, then

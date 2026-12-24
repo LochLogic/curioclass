@@ -264,7 +264,7 @@ READS = [
     ('printday-', 'items', r'^printday \S+: (\d+) item\(s\) read', lambda c: 1),
     ('keyprep-', 'pages', r'^keyprep \S+: (\d+) page\(s\) read', lambda c: 1),
     ('ledger-files', 'ledgers', r'^ledger files: (\d+) on disk', lambda c: 1),
-    ('ledger-', 'rows', r'ledger: (\d+) rows', lambda c: 1),
+    ('ledger-', 'rows', r'ledger: (\d+) rows', lambda c: _ledgers(c)),
     ('rows-check', 'files', r'^rows check: (\d+) files', lambda c: 1),
     ('vocabulary-check', 'rows', r'^vocabulary: (\d+) row', lambda c: 1),
     ('keypages-check', 'pages', r'^keypages: (\d+) page', lambda c: 1),
@@ -273,6 +273,13 @@ READS = [
     ('check_safety', 'tools', r'^scanned (\d+) of \d+ tools', lambda c: _count('', 'tools', '*/tool.json')),
 ]
 QUIET = set()        # a gate named here may pass without printing a line
+
+
+def _ledgers(subject):
+    """1 when any course of the subject has a ledger file, else 0: a subject whose first section is not written yet
+    (Arts and Music, 2026-12-24) has nothing to read, and that is not a failure."""
+    import ledger
+    return int(any((ROOT / 'data' / 'plans' / c / 'ledger.csv').exists() for c in ledger.LADDER.get(subject, ())))
 
 
 def unread(name, text, least=None):
@@ -325,6 +332,8 @@ def self_test():
             ('no unit plans found, with plans on disk', 'unitplan-x', 'no unit plans found for: x', 2, True),
             ('unit plans all read', 'unitplan-x', 'PASS docs/courses/x/s01.md\nFAIL docs/courses/x/s02.md (1)', 2, False),
             ('a pilot with no frame row is a note', 'unitplan-x', 'not a course in data/plans/frames.csv: x', 2, None),
+            ('a ledger with files that read no rows', 'ledger-math', 'ledger: 0 rows', None, True),
+            ('a ledger before its first section', 'ledger-arts', 'ledger: 0 rows', 0, False),
             ('a check that gives no count', 'rows-check', 'fine', None, True),
             ('a file check that read none', 'rows-check', 'rows check: 0 files, 0 problems', None, True),
             ('links are not a course named links', 'plan-links', 'plan links: 9 plan(s) read, 0 missing or out of date', None, False),
