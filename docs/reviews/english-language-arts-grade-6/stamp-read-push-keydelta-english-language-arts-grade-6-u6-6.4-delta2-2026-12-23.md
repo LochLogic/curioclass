@@ -1,0 +1,14 @@
+STATUS: PASS
+RIPPLE: none
+Nodes read: day:english-language-arts-grade-6:153, section:english-language-arts-grade-6:6.4
+
+Read at b9730829cd: every line changed since e186cd9cd1 in courses and data, in its place. No FIRM and no SOFT. No fixes.
+
+- **Day 153 still says what a teacher needs.** The day adds up to 50 minutes. "Nothing goes back today" is true, since the day 152 pages stay in the folders. "Score four arguments" makes the set of six with the two already scored, and the opener also says six.
+- **The cue.** The tie rule (take the earlier letter) and the open talk rule (write a) agree with both test guides. "The cue is for day 156" is enough without the words that were cut.
+- **Starred sheets.** They are finished on day 154 before the cue, and the day 154 page says the same.
+- **Test guide A.** The new A1a sample quotes words that are in the two accounts. The added credit in A2b is supported by account 2. The guide and the items.csv rows agree.
+- **Exit ticket rows.** X155b now says a reading from the graph, and the day 155 ticket asks for a number from its graph. X156b's "about thirty" fits readings every six minutes from 15:00 to 18:00.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"day:english-language-arts-grade-6:153": {"courses/english-language-arts-grade-6/u06-4/d153.md": "f217e16612b68468"}, "section:english-language-arts-grade-6:6.4": {"courses/english-language-arts-grade-6/u06-4/a-sheet-2.md": "6317c6b2e6ab2d1c", "courses/english-language-arts-grade-6/u06-4/a-sheet-3.md": "638efdf50d5c8bff", "courses/english-language-arts-grade-6/u06-4/a-sheet-4.md": "08b94726ced3160e", "courses/english-language-arts-grade-6/u06-4/a-texts.md": "42c629d905c790b9", "courses/english-language-arts-grade-6/u06-4/away-card.md": "fec0cf7e33c96e99", "courses/english-language-arts-grade-6/u06-4/b-script.md": "907d0c564b2a784b", "courses/english-language-arts-grade-6/u06-4/b-sheet-1.md": "180ba477a6d13d1a", "courses/english-language-arts-grade-6/u06-4/b-sheet-2.md": "3c0a79c180636311", "courses/english-language-arts-grade-6/u06-4/b-sheet-3.md": "247b20b0d8272f61", "courses/english-language-arts-grade-6/u06-4/b-sheet-4.md": "fb06bdea5e54703d", "courses/english-language-arts-grade-6/u06-4/b-texts.md": "92f410edf3216101", "courses/english-language-arts-grade-6/u06-4/end-record.md": "013c25724d6bee5b", "courses/english-language-arts-grade-6/u06-4/exit-154.md": "3f83359bf0f26e41", "courses/english-language-arts-grade-6/u06-4/exit-155.md": "c856fb4afaee87e2", "courses/english-language-arts-grade-6/u06-4/exit-156.md": "10aa41e37f5f4db7", "courses/english-language-arts-grade-6/u06-4/opener.md": "59ceee1c24e276ef", "courses/english-language-arts-grade-6/u06-4/repair-slips.md": "c3220dc69b5dcd8b", "courses/english-language-arts-grade-6/u06-4/test-guide-a.md": "048ee9d7fb353daa", "courses/english-language-arts-grade-6/u06-4/test-guide-b.md": "f54168b934e747a7", "docs/courses/english-language-arts-grade-6/u06-4.md": "c5f5d5e704ce7aff"}} -->
