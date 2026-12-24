@@ -142,5 +142,5 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s03-X62 not yet pile,On your own,5,B,"They sort three results again, and say what stayed the same when the turns changed."
 63,64,s03-X63,Warm-up,2,,"Sorted into three piles after class on day 63. Not graded. A right answer is read aloud, and students mend their own."
 63,64,s03-X63 not yet pile,On your own,5,D,The small group for day 64.
-54,59,"magnetic field test, missing",On your own,16,,"Only a student who was absent on days 54 to 56, at the make-up table with a helper. The others do their own work, so the minutes do not add up."
-54,63,"magnetic field test, still missing",On your own,12,,"The second chance. The student writes the two questions first, in three minutes. Box 4 may be finished on day 64."
+54,59,"magnetic field test, missing",On your own,16,,"Only a student who was absent on days 54 to 56, at the make-up table with a helper for the first eight minutes. The others do their own work, so the minutes do not add up."
+54,63,"magnetic field test, still missing",On your own,12,,"The second chance. The student writes the two questions first, in three minutes. The helper writes four sentences and leaves out the two questions. Box 4 may be finished on day 64."

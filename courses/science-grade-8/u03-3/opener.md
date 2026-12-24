@@ -56,7 +56,7 @@ Damp air makes the strips weak. Make fresh ones, and then use the printed energy
 
 ## The make-up field test
 
-The magnetic field test counts 4 points on day 66. A student who missed it does it on day 59, in 16 minutes, or on day 63, in 12. Copy the make-up page. A classmate from the “has it” pile helps for the first eight minutes.
+The magnetic field test counts 4 points on day 66. A student who missed it does it on day 59, in 16 minutes, or on day 63, in 12. Copy the make-up page. A classmate from the “has it” pile helps for the first eight minutes of the test. Both keep their goggles on until the magnet is back in its tray. With no magnet, the make-up test is still to do, and the printed field record is for practice only.
 
 | Step | Day 59 | Day 63 |
 |---|---|---|
@@ -68,9 +68,9 @@ The magnetic field test counts 4 points on day 66. A student who missed it does 
 | Finish box 4 | 3 | on day 64 |
 | Put the magnet away | 1 | 1 |
 
-The helper shows how a dot is read, and reads out the two questions from day 54: Is there an open gap? Does something else join the two things? The helper then writes three new sentences and the prediction, and leaves out the rest.
+The helper shows how a dot is read, and reads out the two questions from day 54: Is there an open gap? Does something else join the two things? On day 59, the helper then writes three new sentences and the prediction, and leaves out the rest. On day 63, the helper writes four sentences for the coil argument, and leaves out the two questions. Box 4 may be finished on day 64.
 
-A student who stays away from magnets sits two meters away with the printed field record, and chooses the dots and the change. The helper stays for all the time, moves the compass and says where the needle points. The student draws those arrows with a star, and they earn the same points. That helper does the sentences and the prediction on day 60, in place of the coil plan. A student who also belongs in the small group joins it on day 60.
+A student who stays away from magnets sits two meters away with the printed field record, and chooses the dots and the change. The helper stays for all the time, moves the compass and says where the needle points. The student draws those arrows with a star, and they earn the same points. After day 59, that helper writes three sentences on day 60, in place of the coil plan, and skips the prediction. On day 63, that helper leaves out the two questions and writes the four sentences at the start of day 64. A student who also belongs in the small group joins it on day 60.
 
 ## Supplies
 
@@ -83,7 +83,7 @@ These sizes come from a calculation. Try everything once before day 60.
 
 ## Safety
 
-Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Count six out and six in. Never ask who has an implant. Any student may use a printed record at a table two meters away, with no reason given. Only you connect the clip, with the resistor in line, for two seconds at a time. Everyone wears goggles while equipment is out on days 60 to 63. Tape stays away from mouths, outlets and devices, and no balloon is used.
+Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Count the magnets out and in: six on day 60, and three on days 61 and 62. Never ask who has an implant. Any student may use a printed record at a table two meters away, with no reason given. Only you connect the clip, with the resistor in line, for two seconds at a time. Everyone wears goggles while equipment is out on days 60 to 63. Tape stays away from mouths, outlets and devices, and no balloon is used.
 
 ## After class
 
