@@ -220,3 +220,18 @@ s03-X30,9/4 × 7 = 63/4,F(9;4)*7,63/4,E,Turns the fraction around.
 s03-X31,"24/7, and then 120/7",F(24;7)|F(24;7)*5,24/7|120/7,F,Joins the digits of 2 4/7.
 s03-X31,90/7 units,F(90;7),90/7,D,Gives a length unit for an area.
 s03-X34,6/324 units,F(6;324),6/324,D,Gives a length unit for an area.
+s04-X42,5 ÷ 1/6 for A and 1/6 ÷ 5 for B,,,C,Turns the total and the divisor around.
+s04-X42,1/5 for A,F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole meter."
+s04-X42,5/6 for B,5*F(1;6),5/6,B,Multiplies 5 and 1/6.
+s04-X42,6 for B,1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X43,1/3,F(1;3),1/3,A,"Names the share as a part of the eighth, and not of the whole."
+s04-X43,3/8,3*F(1;8),3/8,B,Multiplies 3 and 1/8.
+s04-X43,24 for the quotient,3/F(1;8),24,C,Finds 3 ÷ 1/8.
+s04-X43,1/10,F(1;7+3),1/10,I,Counts 7 large parts and 3 small ones.
+s04-X44,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole meter."
+s04-X44,7/4,7*F(1;4),7/4,B,Multiplies 7 and 1/4.
+s04-X44,"28, or a story for 7 ÷ 1/4",7/F(1;4),28,C,Turns the total and the divisor around.
+s04-X44,1/10,F(1;3+7),1/10,I,Counts 3 large parts and 7 small ones.
+s04-X45,4/8,4*F(1;8),4/8,B,Multiplies 4 and 1/8.
+s04-X45,1/32,F(1;8)/4,1/32,C,Finds 1/8 ÷ 4.
+s04-X45,8,1/F(1;8),8,H,Counts the groups in one whole only.

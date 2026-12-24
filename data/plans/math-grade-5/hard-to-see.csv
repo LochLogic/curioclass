@@ -40,3 +40,7 @@ day,idea,kind,note
 29,"The braces hold one side of the rectangle, not one part of the area.",picture is enough,An expression beside a split rectangle shows it.
 30,One rectangle has a length unit for its edge and a square unit for its inside.,picture is enough,The edge in one color and the inside in another show it.
 31,"The side gets a new name, and the rectangle does not change.",moves,"Counting the rows aloud, whole by whole, shows it."
+42,"The first number is the total, even when it is smaller than the second number.",moves,"Folding one part of a sheet, and then counting parts across two sheets, shows both kinds of question."
+43,"One small piece is named by the whole tape, and not by the part it was cut from.",picture is enough,Carrying the small cuts across the whole tape shows it.
+44,"The shares put back together make the unit fraction again, and not one whole.",moves,Laying the shares end to end on the shaded part shows it.
+45,"The answer counts pieces, so it can be larger than the number of wholes.",moves,"Jumping along a number line, whole by whole, shows it."
