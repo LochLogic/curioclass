@@ -471,3 +471,27 @@ s05-X65,"14,028 for the total",442*34-1000,14028,B,Loses the new thousand when a
 s05-X65,"14,928 for the total",442*34-100,14928,B,Loses the new hundred and does not make the new thousand.
 s05-X65,Only one row,,,C,Leaves out the row for the other digit.
 s05-X65,"12,000 as the exact volume",400*30,12000,D,Gives the estimate as the exact answer.
+s05-X66,"20 × 10 = 2,000 for the estimate",,,G,The number of groups is ten times too small.
+s05-X66,20 × 13 = 260 for the estimate,20*13,260,G,The number of groups is ten times too small.
+s05-X66,"22 × 10 = 2,200 for a step",,,G,The number of groups is ten times too small for the amount.
+s05-X66,22 × 20 = 44 for a step,22*2,44,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X66,"22 × 200 = 4,400 for a step",22*200,4400,F,Takes away more than there is.
+s05-X66,606 for the number of groups,100+506,606,E,Adds 100 groups and 506 people.
+s05-X66,"The estimate as the exact number, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X67,508 for Record A,60+448,508,E,Adds 60 groups and an amount of 448.
+s05-X67,"32 × 15 = 480 after 1,920",32*15,480,F,Takes away more than the 448 that are left.
+s05-X67,32 × 60 = 192,32*6,192,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X67,198 for Record B,70+128,198,E,Adds 70 groups and an amount of 128.
+s05-X67,"32 × 5 = 160 after 2,240",32*5,160,F,Takes away more than the 128 that are left.
+s05-X67,32 × 70 = 224,32*7,224,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X68,"2,240 subtracted from 2,184",28*80,2240,F,Takes away more than there is.
+s05-X68,196 for 70 groups,28*7,196,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X68,294 for the quotient,70+224,294,E,Adds 70 groups and an amount of 224.
+s05-X69,30 × 100 = 300 for the estimate,,,A,The product is ten times too small for its factors.
+s05-X69,30 × 10 = 300 for the estimate,30*10,300,G,The number of groups is ten times too small.
+s05-X69,"4,080 taken away for 120 groups",34*120,4080,F,Takes away more than there is.
+s05-X69,576 for the quotient,100+476,576,E,Adds 100 groups and an amount of 476.
+s05-X69,"The estimate as the exact quotient, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X70,15 for the quotient,,,G,"Writes 1 and 5 side by side, and leaves out the empty tens place."
+s05-X70,305 for the quotient,100+205,305,E,Adds 100 groups and an amount of 205.
+s05-X70,"41 × 110 = 4,510 taken away",41*110,4510,F,Takes away more than there is.

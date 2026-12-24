@@ -485,32 +485,57 @@ math-grade-5,u05-2,65,case,s05-X65 crate with base 442 and height 34,"Reserved e
 math-grade-5,u04-3,55,case,sC-E55 ten course check questions,"Reserved check, day 55. Boxes 8-3-6, 9-3-5, 11-4-3 and 8-2-2; 16, 7 and 4; 18, 13 and 5; 4 ÷ 13, 45 ÷ 7, 59 ÷ 8 and 32 ÷ 9.",written,
 math-grade-5,u04-3,56,investigation,Fix the Link,"Day 56. Thirteen repair boxes that join a picture, an equation, a story or a drawing.",written,
 math-grade-5,u04-3,56,case,sC-X56 four questions by repair letter,"Reserved exit, day 56. 168 cubic units; 216 beads; 7/11 meter; 6 2/7 cubic inches.",written,
-math-grade-5,u05-3,,term,partial quotient,"review of math-grade-4 u08-1 day 118 [partial quotient]. Now with a two-digit divisor, days 66 to 70.",planned,no
-math-grade-5,u05-3,,term,quotient,review of math-grade-4 u08-1 day 113 [quotient]. Only the numbers of groups are added to find it.,planned,no
-math-grade-5,u05-3,,term,dividend,review of math-grade-3 u05-2 day 83 [dividend]. Up to four digits.,planned,no
-math-grade-5,u05-3,,term,divisor,"review of math-grade-4 u08-2 day 119 [divisor]. Two digits, days 66 to 70.",planned,no
-math-grade-5,u05-3,,term,multiple,review of math-grade-4 u08-1 day 114 [multiple]. The amount in some number of groups; it must fit in what is left.,planned,no
-math-grade-5,u05-3,,term,estimate,review of math-grade-5 u05-1 day 57 [estimate]. Days 66 and 69: a multiplication equation with easy numbers near a division.,planned,no
-math-grade-5,u05-3,,notation,Partial-quotient record with a two-digit divisor,"Day 68. Subtract from top to bottom, with the number of groups beside each subtraction.",planned,
-math-grade-5,u05-3,,model,area-model,review of math-grade-5 u05-1 day 57 [area-model]. One part for each step of a division; two ways to cut on day 67; not supplied from day 70.,planned,
-math-grade-5,u05-3,,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 66 to 70.",planned,
-math-grade-5,u05-3,,routine,Number talk with an unknown factor,"Day 70 warm-up. 12 × n = 1,200, 1,212 and 1,248.",planned,
-math-grade-5,u05-3,,skill,Choose a multiple that fits,"Day 66. 100 groups of 18 fit in 3,024, and 200 do not.",planned,
-math-grade-5,u05-3,,skill,Compare two ways to split a division,"Day 67. More groups at first, and as many fewer after. MP7.",planned,
-math-grade-5,u05-3,,skill,Explain each subtraction as groups,"Day 68. 2,960 is 80 groups of 37.",planned,
-math-grade-5,u05-3,,skill,Show why a quotient has a zero,"Day 70. 108 left is less than 360, so there are no groups of ten.",planned,
-math-grade-5,u05-3,,investigation,Groups for the Record,"Day 66. 1,092 ÷ 12, 2,385 ÷ 15, 3,375 ÷ 27 and 1,988 ÷ 14, with multiples printed.",planned,
-math-grade-5,u05-3,,investigation,Match the Multiplication,"Day 67. 1,512 ÷ 21 in two ways, 2,262 ÷ 26 and 3,237 ÷ 39. MP7.",planned,
-math-grade-5,u05-3,,investigation,In Order,"Day 68. 1,395 ÷ 15, 2,668 ÷ 46, 4,104 ÷ 27 and 3,094 ÷ 26, with groups printed out of order.",planned,
-math-grade-5,u05-3,,investigation,Divide and Explain,"Day 69. 882 ÷ 18, 3,416 ÷ 56, 4,795 ÷ 35 and 7,208 ÷ 53, with a sentence for each step.",planned,
-math-grade-5,u05-3,,investigation,Zeros and Few Steps,"Day 70. 5,618 ÷ 53, 7,680 ÷ 48, 7,695 ÷ 19 and 6,021 ÷ 27. MP8.",planned,
-math-grade-5,u05-3,,case,Dancers in groups of 18,"Day 66 opening, invented. 3,024 ÷ 18 = 168.",planned,
-math-grade-5,u05-3,,case,Library shelves of 18,"Day 67 opening, invented. 1,566 ÷ 18 = 87.",planned,
-math-grade-5,u05-3,,case,Rows of 37 tiles,"Day 68 opening, invented. 3,219 ÷ 37 = 87.",planned,
-math-grade-5,u05-3,,case,Rows of 42 chairs,"Day 69 opening, invented. 5,292 ÷ 42 = 126.",planned,
-math-grade-5,u05-3,,case,Bags of 36 beads,"Day 70 opening, invented. 3,708 ÷ 36 = 103.",planned,
-math-grade-5,u05-3,,case,"s05-X66 2,706 people in groups of 22","Reserved exit, day 66. 123.",planned,
-math-grade-5,u05-3,,case,"s05-X67 two records for 2,368 ÷ 32","Reserved exit, day 67. 74.",planned,
-math-grade-5,u05-3,,case,"s05-X68 a record for 2,184 ÷ 28","Reserved exit, day 68. 78.",planned,
-math-grade-5,u05-3,,case,"s05-X69 estimate and find 3,876 ÷ 34","Reserved exit, day 69. 114.",planned,
-math-grade-5,u05-3,,case,"s05-X70 zero in 4,305 ÷ 41","Reserved exit, day 70. 105.",planned,
+math-grade-5,u05-3,66,term,partial quotient,"review of math-grade-4 u08-1 day 118 [partial quotient]. Now with a two-digit divisor, days 66 to 70.",written,no
+math-grade-5,u05-3,66,term,quotient,review of math-grade-4 u08-1 day 113 [quotient]. Only the numbers of groups are added to find it.,written,no
+math-grade-5,u05-3,66,term,dividend,review of math-grade-3 u05-2 day 83 [dividend]. Up to four digits.,written,no
+math-grade-5,u05-3,66,term,divisor,"review of math-grade-4 u08-2 day 119 [divisor]. Two digits, days 66 to 70.",written,no
+math-grade-5,u05-3,66,term,multiple,review of math-grade-4 u08-1 day 114 [multiple]. The amount in some number of groups; it must fit in what is left.,written,no
+math-grade-5,u05-3,66,term,estimate,review of math-grade-5 u05-1 day 57 [estimate]. Days 66 and 69: a multiplication equation with easy numbers near a division.,written,no
+math-grade-5,u05-3,68,notation,Partial-quotient record with a two-digit divisor,"Day 68. Subtract from top to bottom, with the number of groups beside each subtraction.",written,
+math-grade-5,u05-3,66,model,area-model,review of math-grade-5 u05-1 day 57 [area-model]. One part for each step of a division; two ways to cut on day 67; not supplied from day 70.,written,
+math-grade-5,u05-3,66,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 66 to 70.",written,
+math-grade-5,u05-3,70,routine,Number talk with an unknown factor,"Day 70 warm-up. 12 × n = 1,200, 1,212 and 1,248.",written,
+math-grade-5,u05-3,66,skill,Choose a multiple that fits,"Day 66. 100 groups of 18 fit in 3,024, and 200 do not.",written,
+math-grade-5,u05-3,67,skill,Compare two ways to split a division,"Day 67. More groups at first, and as many fewer after. MP7.",written,
+math-grade-5,u05-3,68,skill,Explain each subtraction as groups,"Day 68. 2,960 is 80 groups of 37.",written,
+math-grade-5,u05-3,70,skill,Show why a quotient has a zero,"Day 70. 108 left is less than 360, so there are no groups of ten.",written,
+math-grade-5,u05-3,66,investigation,Groups for the Record,"Day 66. 1,092 ÷ 12, 2,385 ÷ 15, 3,375 ÷ 27 and 1,988 ÷ 14, with multiples printed.",written,
+math-grade-5,u05-3,67,investigation,Match the Multiplication,"Day 67. 1,512 ÷ 21 in two ways, 2,262 ÷ 26 and 3,237 ÷ 39. MP7.",written,
+math-grade-5,u05-3,68,investigation,In Order,"Day 68. 1,395 ÷ 15, 2,668 ÷ 46, 4,104 ÷ 27 and 3,094 ÷ 26, with groups printed out of order.",written,
+math-grade-5,u05-3,69,investigation,Divide and Explain,"Day 69. 882 ÷ 18, 3,416 ÷ 56, 4,795 ÷ 35 and 7,208 ÷ 53, with a sentence for each step.",written,
+math-grade-5,u05-3,70,investigation,Zeros and Few Steps,"Day 70. 5,618 ÷ 53, 7,680 ÷ 48, 7,695 ÷ 19 and 6,021 ÷ 27. MP8.",written,
+math-grade-5,u05-3,66,case,Dancers in groups of 18,"Day 66 opening, invented. 3,024 ÷ 18 = 168.",written,
+math-grade-5,u05-3,67,case,Library shelves of 18,"Day 67 opening, invented. 1,566 ÷ 18 = 87.",written,
+math-grade-5,u05-3,68,case,Rows of 37 tiles,"Day 68 opening, invented. 3,219 ÷ 37 = 87.",written,
+math-grade-5,u05-3,69,case,Rows of 42 chairs,"Day 69 opening, invented. 5,292 ÷ 42 = 126.",written,
+math-grade-5,u05-3,70,case,Bags of 36 beads,"Day 70 opening, invented. 3,708 ÷ 36 = 103.",written,
+math-grade-5,u05-3,66,case,"s05-X66 2,706 people in groups of 22","Reserved exit, day 66. 123.",written,
+math-grade-5,u05-3,67,case,"s05-X67 two records for 2,368 ÷ 32","Reserved exit, day 67. 74.",written,
+math-grade-5,u05-3,68,case,"s05-X68 a record for 2,184 ÷ 28","Reserved exit, day 68. 78.",written,
+math-grade-5,u05-3,69,case,"s05-X69 estimate and find 3,876 ÷ 34","Reserved exit, day 69. 114.",written,
+math-grade-5,u05-3,70,case,"s05-X70 zero in 4,305 ÷ 41","Reserved exit, day 70. 105.",written,
+math-grade-5,u05-4,,term,quotient,review of math-grade-4 u08-1 day 113 [quotient]. A missing side on day 71; a mixed number on days 72 and 73.,planned,no
+math-grade-5,u05-4,,term,partial quotient,"review of math-grade-4 u08-1 day 118 [partial quotient]. One of them can be a fraction, day 73.",planned,no
+math-grade-5,u05-4,,term,remainder,"review of math-grade-5 u02-2 day 18 [remainder]. Called what is left; cut into one part for each share, day 72.",planned,no
+math-grade-5,u05-4,,term,mixed number,"review of math-grade-5 u02-2 day 18 [mixed number]. A share of a large amount, days 72 and 73.",planned,no
+math-grade-5,u05-4,,term,estimate,review of math-grade-5 u05-1 day 57 [estimate]. Day 74: a multiplication equation before an exact volume.,planned,no
+math-grade-5,u05-4,,notation,Equation with a missing factor for a side or a height,"Day 71. 24 × ? = 2,592 and 47 × h = 1,504.",planned,
+math-grade-5,u05-4,,notation,Sum of fractions as one division,Day 73. 189/12 + 3/12 = 192/12 = 192 ÷ 12 = 16.,planned,
+math-grade-5,u05-4,,model,area-model,review of math-grade-5 u05-1 day 57 [area-model]. Sketched by students for a missing side on day 71; none is supplied.,planned,
+math-grade-5,u05-4,,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 71 to 74.",planned,
+math-grade-5,u05-4,,skill,Find a missing side by dividing,"Day 71. The total is known, so divide it by the known side; name the unit. MP6.",planned,
+math-grade-5,u05-4,,skill,Write what is left as a fraction of each share,Day 72. 12 liters left for 25 coolers is 12/25 of a liter each.,planned,
+math-grade-5,u05-4,,skill,See one division inside a sum of fractions,"Day 73. The parts are one size, so only the numbers of parts are added. MP7.",planned,
+math-grade-5,u05-4,,skill,Choose to multiply or divide by the missing number,"Day 74. Total missing, multiply; a factor missing, divide.",planned,
+math-grade-5,u05-4,,investigation,Missing Sides,"Day 71. 1,058 by 23, 2,835 by 45, 1,218 by 58 and 7,035 by 35, with an equation frame. MP6.",planned,
+math-grade-5,u05-4,,investigation,Share Every Bit Again,"Day 72. 745 by 12, 1,500 by 44, 3,217 by 26 and 2,900 by 54, with a sentence for what is left.",planned,
+math-grade-5,u05-4,,investigation,Same Share,"Day 73. 195 by 15 and by 13, 290/21, 605/24, and 400 meters for 19 classes. MP7.",planned,
+math-grade-5,u05-4,,investigation,Milk by the Numbers,"Day 74. 435 × 18, 8,256 by 64, 708 × 45 and 3,016 by 52, in a table.",planned,
+math-grade-5,u05-4,,case,Playground with a width of 24 meters,"Day 71 opening, invented. 2,592 ÷ 24 = 108.",planned,
+math-grade-5,u05-4,,case,Water for 25 coolers,"Day 72 opening, invented. 862 liters, 34 12/25 each.",planned,
+math-grade-5,u05-4,,case,Ribbon for twelve people,"Day 73 opening, invented. 189 meters, then 192.",planned,
+math-grade-5,u05-4,,case,Milk bottles of 35 cubic inches,"Day 74 opening, invented. 418 × 35 = 14,630 and 4,480 ÷ 35 = 128.",planned,
+math-grade-5,u05-4,,case,s05-X71 missing length and height,"Reserved exit, day 71. 3,286 by 31 is 106; 54 × h = 2,376.",planned,
+math-grade-5,u05-4,,case,s05-X72 soup for 30 stations,"Reserved exit, day 72. 1,745 liters, 58 5/30 each.",planned,
+math-grade-5,u05-4,,case,s05-X73 259/14 and 7/14 more,"Reserved exit, day 73. 18 7/14, then 19.",planned,
+math-grade-5,u05-4,,case,s05-X74 milk cartons of 28 cubic inches,"Reserved exit, day 74. 17,136 and 198.",planned,
