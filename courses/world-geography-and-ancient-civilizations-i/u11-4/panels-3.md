@@ -13,7 +13,7 @@ Name ______________________________
 
 ## Page 3
 
-**2.4** A report says, “Lima is Peru’s capital.” Use Map C. Add a sentence that gives Lima’s latitude and longitude and tells where it is in Peru.
+**2.4** A report says, “Lima is a large city in Peru.” Use Map C. Add a sentence that gives Lima’s latitude and longitude and tells where it is in Peru.
 
 ____________________________________________________________
 

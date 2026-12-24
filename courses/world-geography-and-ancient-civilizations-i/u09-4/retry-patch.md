@@ -7,7 +7,7 @@ credit: ours
 ---
 # Retry: a stretched patch
 
-A made-up park has the same size as a made-up farm. The park is near the North Pole. The farm is on the equator. On a Mercator map the park looks four times as big.
+A made-up park has the same size as a made-up farm. The park is far north of the equator. The farm is on the equator. On a Mercator map the park looks four times as big.
 
 Answer only the question with your letter. Write on your student page.
 

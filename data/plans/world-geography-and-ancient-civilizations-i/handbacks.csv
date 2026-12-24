@@ -729,7 +729,7 @@ from_day,to_day,what,where,minutes,error,note
 155,157,s11-E5-4,Set-up,0,G,"Marked on the evening of day 156. Handed back in the first minute of Set-up on day 157 with E156, and put away before the test sheets go out."
 154,156,s11-E6-1,Return,0,A,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-2,Return,0,N,One mark on the Report check. Returned with the report and the log.
-154,156,s11-E6-3,Return,0,E,One mark on the Report check. Returned with the report and the log.
+154,156,s11-E6-3,Return,0,W,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-4,Return,0,G,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-5,Return,0,F,One mark on the Report check. Returned with the report and the log.
 154,156,s11-E6-6,Return,0,H,One mark on the Report check. Returned with the report and the log.
@@ -746,4 +746,23 @@ from_day,to_day,what,where,minutes,error,note
 152,153,s11-P152-2,own,0,H,Checked in class. Stays in the folder. No class time of its own.
 153,154,s11-P153-3,Warm-up,0,H,Checked in class. Stays in the folder. No class time of its own.
 154,156,s11-P154-2,Return,0,T,Checked in class. Stays in the folder. No class time of its own.
-156,157,s11-P156-1,Set-up,0,G,Checked by students in class. The page is kept with the Unit 11 record. No class time of its own.
+157,159,sC-E157-1,Return,5,AL,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-2,Return,0,AM,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-3,Return,0,AH,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-4,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-5,Return,0,AO,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-6,Return,0,AN,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-7,Return,0,AP,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-8,Return,0,L,All papers go back together in one five-minute part. Each student repairs one letter.
+157,159,sC-E157-9,Return,0,AQ,All papers go back together in one five-minute part. Each student repairs one letter.
+158,159,sC-E158-1,Return,0,B,All papers go back together in one five-minute part. Each student repairs one letter.
+158,159,sC-E158-2,Return,0,A,All papers go back together in one five-minute part. Each student repairs one letter.
+158,159,sC-E158-3,Return,0,F,All papers go back together in one five-minute part. Each student repairs one letter.
+158,159,sC-E158-4,Return,0,D,All papers go back together in one five-minute part. Each student repairs one letter.
+158,159,sC-E158-5,Return,0,G,All papers go back together in one five-minute part. Each student repairs one letter.
+158,160,sC-E158-6,Return,5,X,"Part 2 is on its own sheet. It goes back on day 160, when students make the explanation stronger."
+158,160,sC-E158-7,Return,0,AR,"Part 2 is on its own sheet. It goes back on day 160, when students make the explanation stronger."
+158,160,sC-E158-8,Return,0,AR,"Part 2 is on its own sheet. It goes back on day 160, when students make the explanation stronger."
+158,160,sC-E158-9,Return,0,R,"Part 2 is on its own sheet. It goes back on day 160, when students make the explanation stronger."
+159,160,sC-X159,Return,0,AM,Handed out with the Part 2 sheet. Students read the note in the opening part.
+159,160,sC-X159b,Return,0,AQ,Handed out with the Part 2 sheet. Students read the note in the opening part.

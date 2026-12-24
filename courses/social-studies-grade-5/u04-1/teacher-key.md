@@ -21,7 +21,7 @@ Access support alone is not content help. A language gap does not establish a hi
 
 Accept approximate regional positions. Do not require distance calculations or precise coordinates.
 Modern geographic boundaries are orientation references, not eighteenth-century political borders.
-Day 54 poster-club practice: thirteen minus ten equals three interest.
+Day 54 poster-club practice: twelve minus ten equals two interest.
 Diagnostic a means price/cost; b means loan/interest; c means next-unit rule purpose.
 These are distinct from unit 4's historical and economic content letters A to Z.
 

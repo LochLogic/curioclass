@@ -30,9 +30,9 @@ Use as a read-aloud guide. Draw the pictures described below on separate cards i
 
 **Everyone shows.** Point to yes or no and signal thumb up for yes or down for no. Say why and mime the cause above the open seat.
 
-**Picture.** A canopy on posts with its shadow shown as a dashed edge on the ground, missing a stone seat beside it. A matching stone seat under the canopy. Caption read aloud: "The open seat was warmer than its covered match."
-**Spoken 51a.** "Invented for practice. Look at the canopy, its shadow and the two stone seats. The caption, read aloud, says the open seat was warmer than its covered match. Touch yes or no: is the seat beside the canopy shaded?" Show yes and no cards.
-**Spoken 51b.** "Same card. Why does the card say the open seat was warmer?"
+**Picture.** A canopy on posts with its shadow shown as a dashed edge on the ground, missing a stone seat beside it. A matching stone seat under the canopy. Caption, read aloud only with the second question: "The open seat was warmer than its covered match."
+**Spoken 51a.** "Invented for practice. Look at the canopy, its shadow and the two stone seats. Touch yes or no: is the seat beside the canopy shaded?" Show yes and no cards.
+**Spoken 51b.** "Same card. The caption, read aloud, says the open seat was warmer than its covered match. Why was the open seat warmer?"
 
 ## Day 54 (section exit, response, not scored)
 

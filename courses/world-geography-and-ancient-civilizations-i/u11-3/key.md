@@ -45,7 +45,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-P152-1** Moche people could grow food in a dry place because they built canals. Row 6 of the Report check. Tick or circle it on day 153. Accept so, since or as a result. (H)
 
-**s11-P152-2** It mattered because more people could borrow books. Accept any effect on people. (H)
+**s11-P152-2** People there could find new work, because travelers need food and places to sleep. Accept any effect on work with a reason. (H)
 
 **s11-X152** Canals carried water to the fields, so farmers grew extra grain. Potters received some of the grain, so they had time to make pots. Score two parts, the order and one link that tells why. The three lines in order with no link earn one part. (H)
 

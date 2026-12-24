@@ -1,0 +1,8 @@
+STATUS: PASS
+RIPPLE: none
+
+Read the section and unit diffs and changed lines. The day 26 block, exit piece and key match the new slip. The plan reserves the cargo connection, and the day keeps it reserved.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-4:2.2": {"courses/social-studies-grade-4/u02-2/exit-23.md": "c6a954a1111ff90b", "courses/social-studies-grade-4/u02-2/exit-24.md": "38d499a1e956fcc7", "courses/social-studies-grade-4/u02-2/exit-25.md": "ab67889d5dc8bf8e", "courses/social-studies-grade-4/u02-2/exit-26.md": "2551e62e47215166", "courses/social-studies-grade-4/u02-2/government-sources.md": "4330846131cafd3f", "courses/social-studies-grade-4/u02-2/government-table.md": "f5a301b02d85d1f3", "courses/social-studies-grade-4/u02-2/industry-sources.md": "5cda02399be98a86", "courses/social-studies-grade-4/u02-2/key-exits.md": "04c25311c91ecba7", "courses/social-studies-grade-4/u02-2/land-sources.md": "58196d31d0ad76e4", "courses/social-studies-grade-4/u02-2/opener.md": "ef82a5ee8984e737", "courses/social-studies-grade-4/u02-2/people-sources.md": "67b107e6aac159e4", "courses/social-studies-grade-4/u02-2/practice-23.md": "201283589b92d488", "courses/social-studies-grade-4/u02-2/practice-24.md": "b2b9eace0635e0e9", "courses/social-studies-grade-4/u02-2/practice-25.md": "e466a500a68373c5", "courses/social-studies-grade-4/u02-2/practice-26.md": "3c094cf1c10face7", "courses/social-studies-grade-4/u02-2/record.md": "bb6056795e2f5f51", "courses/social-studies-grade-4/u02-2/topic-notes.md": "4533caa3d6208981", "docs/courses/social-studies-grade-4/u02-2.md": "da70aba0a826b49f"}} -->

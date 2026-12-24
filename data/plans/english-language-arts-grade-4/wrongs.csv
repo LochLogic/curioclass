@@ -824,7 +824,7 @@ s03-X106-detail,Five million dollars was the full amount paid.,,,B,Observed resp
 s03-X109-ending,The canal has many kinds of boats.,,,AC,"Observed response misses this task: For example, The state should wait for clearer reports on the full route before committing to the whole project."
 s03-X109-comma,"A shorter section may teach us something, but cannot answer every question.",,,T,Puts a comma before but when the second part has no subject.
 s03-X110-sources,Source: that canal thing we read.,,,K,Return a separate location cue. Match each source to its reason during repair.
-s03-X113-phrase,The stream passes beneath.,,,U,"Observed response misses this task: For example, The smaller stream passes beneath the aqueduct. Accept a complete phrase that puts the stream beneath the crossing."
+s03-X113-phrase,The stream passes beneath.,,,U,"Observed response misses this task: The smaller stream passes beneath the aqueduct. Accept any complete phrase that puts the stream beneath the crossing."
 s03-X113-comma,"The water level falls, and lowers the boat.",,,T,Puts a comma before and when the second part has no subject.
 s03-A115a-why,Any sentence with a joining word needs a comma.,,,T,"Overlooks Mother’s sentence, which has and but no comma."
 s03-A115c-action,It describes Ben.,,,AB,Joins the phrase to the person instead of the action.
@@ -1308,7 +1308,7 @@ s02-K58-recall,Remove the smell note.,,,T,Compare with the stated job or source.
 s02-P58-inspect,Appearance has no support.,,,T,Compare with the stated job or source. Retry the missed step privately.
 s02-K58-word,Contract. Mark con.,,,H,Con means together. Look at the rest of the word.
 s02-K59-recall,The section on bands.,,,A,Look for each topic under that heading.
-s02-K59-link,Because misstates the cause.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-K59-link,An added fact. The joints are one more detail.,,,V,Compare with the stated job or source. Retry the missed step privately.
 s02-P59-inspect,Moving in armor.,,,W,Count to sentence 2. Then name its topic.
 s02-K59-word,inter,,,H,Compare with the stated job or source. Retry the missed step privately.
 s02-K59-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.

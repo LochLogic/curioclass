@@ -23,7 +23,7 @@ Copy Two Records, One Product and the exit slip for day 107. Cut the slips. Lay 
 | :-- | :-- | :-- |
 | 107 | Two Records, One Product | exit slip, boards, scrap paper |
 | 108 | Large Product Stories | exit slip, boards, scrap paper |
-| 109 | Unit 7 assessment packet, with large print where needed | plain paper |
+| 109 | Unit 7 assessment packet, on two sheets, with large print where needed | plain paper |
 | 110 | Repair and New Numbers, both parts | exit slip, returned packets, second-color pencils, scrap paper |
 
 ## Teacher: errors to watch
@@ -36,7 +36,25 @@ Copy Two Records, One Product and the exit slip for day 107. Cut the slips. Lay 
 
 ## Marking
 
-About 15 minutes for each set of exits. The day 109 packets take about 75 minutes. Day 110 takes about 25 minutes.
+About 15 minutes for each set of exits. On day 109, mark the first sheets and a few second sheets in class. The rest take about 15 minutes. Day 110 takes about 15 minutes.
+
+## Teacher: letters for the day 109 packets
+
+Go in question order, and write the letter of the first wrong answer on this list. For items 3 and 4, the parts of the rectangle show the mistake.
+
+- **Item 1.** Write A for 7, 11, 15, 19, 23, where each step is one too short. Write B if the student says the terms stay all odd or all even.
+- **Item 2.** Write C if a later repeat drops a shape.
+- **Item 3.** Write D for 44, where the digits were used as ones. Write E for 9,200, where the 24 was left out. In 3(c), products without groups are not shown.
+- **Item 4.** Write D for 56, where the tens were used as ones. Write E for 704, or for any total with a part left out.
+
+One slip with a basic fact gets the note "fact" and no letter.
+
+If no answer is on the list, find the first other part you read that is wrong or blank. Do not count a slip with a basic fact. Write its letter with a question mark, and ask that student first tomorrow.
+
+- For item 1, write A for (a), and B for (b) or (c).
+- For item 2, write C.
+- For item 3, write D.
+- For item 4, write E.
 
 ## Exits
 

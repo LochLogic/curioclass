@@ -1,6 +1,6 @@
 # Grade 2 math unit 1: the teacher reader's notes on the first draft
 
-The grade 2 teacher reader (DESK-ANSWERS: the owner's family member, a grade 2 teacher) marked up the first-draft
+The grade 2 teacher reader marked up the first-draft
 PDFs that were shared on 2026-12-12. Her markup was saved to Drive on 2026-12-21. The marked PDFs are kept on the
 owner's PC (S:\CurioClass-archive\teacher-reader-g2-2026-12-21), not here, because the markup carries her name.
 

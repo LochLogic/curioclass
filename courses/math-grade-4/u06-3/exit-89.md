@@ -4,7 +4,7 @@ course: math-grade-4
 unit: 6.3
 version: draft, not yet taught
 credit: ours
-teacher_note: One to a page, both sides. Copy one for each student, back to back. The saved problems are on the front and the exit is on the back.
+teacher_note: Two sheets, one side each. Copy one set for each student. The first sheet is the saved work and the second is the exit. Keep them in two stacks.
 ---
 # Exit sheet, day 89, with the saved problem
 

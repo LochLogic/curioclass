@@ -25,7 +25,7 @@ Teacher only. Check every child's named card after class. Accept the same eviden
 
 ## Day 14 exit card: the terrace ledge
 
-**Key (teacher):** Yes, with the rounded slope indicated as the difference. No, because nobody saw it change, is error A.
+**Key (teacher):** Yes, pointing to the rounded slope in the later drawing, or to the sharp ledge in the older one as what is gone. No, because nobody saw it change, is error A.
 
 ## Day 15 exit card: Alder Creek, and the tray
 

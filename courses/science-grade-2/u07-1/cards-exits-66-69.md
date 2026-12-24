@@ -20,21 +20,21 @@ Prepare one set per child. Give children only the current picture and cut choice
 | There are no worms here. | Pip did not see worms and some may be hiding. |
 |---|---|
 
-**Picture b.** On bare ground show a dandelion, a snail, an ant and a stone.
+**Picture b.** On bare ground show a dandelion, a snail, an ant and a stone. Do not say what the card shows.
 
-**Say.** Look at a patch card from a one-minute survey. It shows a dandelion, a snail and an ant on the ground, and a stone. Draw each living thing the card shows on your inventory line.
+**Say.** Look at a patch card from a one-minute survey. Draw each living thing the card shows on your inventory line.
 
 ## Day 67
 
 **Picture.** Keep repeated shapes identical. Mix four pill bugs and two moss clumps with one dandelion.
 
-**Say.** Look at one patch card: four identical pill bugs, two identical moss clumps and one dandelion. Draw one picture for each different kind the card shows.
+**Say.** Look at one patch card. Draw one picture for each different kind the card shows.
 
 ## Day 68
 
-**Pictures a.** Draw the worm identically in the garden and beside the path. Include each of the following choices as its own picture tile.
+**Pictures a.** Garden bed: a tall flower, a worm and a sparrow. Path edge: a worm and moss. Draw the worm identically in the garden and beside the path. Do not name the pictures on the two cards aloud. Read the choice tiles. Include each of the following choices as its own picture tile.
 
-**Say.** Look at two cards. Card X, a garden bed, shows a tall flower, a worm and a sparrow. Card Y, a path edge, shows a worm and moss. Touch the kind that is on both cards.
+**Say.** Look at two cards. Card X is a garden bed. Card Y is a path edge. Touch the kind that is on both cards.
 
 | Flower | Worm | Sparrow | Moss | None |
 |---|---|---|---|---|

@@ -10,4 +10,4 @@ credit: ours
 
 Invented for practice.
 
-Three identical dark cups start at 13.1 °C in the same room. Cup R, beam on, twelve minutes, 18.7 °C. Cup S, beam blocked, twelve minutes, 15.2 °C. Cup T, beam blocked, twenty minutes, 17.8 °C. All other conditions match.
+Three identical dark cups start at 13.1 °C in the same room. Cup R, beam on, twelve minutes, 18.7 °C. Cup S, beam blocked, twelve minutes, 15.2 °C. Cup T, beam blocked, twenty minutes, 16.3 °C. All other conditions match.

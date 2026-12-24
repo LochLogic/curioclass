@@ -39,7 +39,7 @@ A **caravan** is a group that travels together. Camels could go for days without
 
 *Summary by Curio Class from World History, OpenStax.*
 
-**A note about Gao.** Gao was another trading town on the Niger River. People who dug there found more than fifty hippopotamus tusks from about 850 CE. The writer thinks they may have been waiting to go north to workshops. That is an idea, not a proof.
+**A note about Gao.** Gao was another trading town on the Niger River. People who dug there found more than fifty hippopotamus tusks from about 850 CE. Tusks like these are ivory. The writer thinks they may have been waiting to go north to workshops. That is an idea, not a proof.
 
 *Summary by Curio Class from Timothy Insoll’s essay on West Africa.*
 
