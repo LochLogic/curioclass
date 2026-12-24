@@ -20,9 +20,9 @@ credit: ours
 <h3>Part 2, question 2, the plan. Force, 1 point for each box</h3>
 <ul>
 <li><strong>(a)</strong> Two or more net forces and one mass, with units. For example, 0.1 and 0.3 newton, with 0.8 kilogram.</li>
-<li><strong>(b)</strong> Two or more masses and one net force, with units. For example, 0.8 and 1.6 kilograms, with 0.3 newton.</li>
+<li><strong>(b)</strong> Two or more masses, each 0.8 kilogram or more, and one net force, with units. For example, 0.8 and 1.6 kilograms, with 0.3 newton.</li>
 <li><strong>(c)</strong> Two of these: how long the force acts, the starting speed, the track or shelf, the tram itself, which way the force pulls, or how far the tram goes when you time a set distance.</li>
-<li><strong>(d)</strong> The speed before and after. If the tram starts at rest, the speed after is enough. The change in speed is right, and so is the time to go a set distance.</li>
+<li><strong>(d)</strong> The speed before and after. If the tram starts at rest, the speed after is enough. The change in speed is right, and so is the time to go a set distance, or how far the tram goes in a set time from rest.</li>
 <li><strong>(e)</strong> The shelf, the track or the room, and one way, such as right.</li>
 <li><strong>(f)</strong> Three times or more.</li>
 </ul>
