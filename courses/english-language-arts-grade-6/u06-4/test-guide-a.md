@@ -31,7 +31,7 @@ Each sheet gets one mark: 2 when every box is there, 1 when some are, 0 when non
 - A subtraction slip costs a mark once, on the first sheet that has it. If the same wrong number comes back on sheet 3 or 4, read on as if it were right.
 - Sheet 3 can be done from the leaf alone. A blank or wrong sheet 2 doesn't lower it.
 - On sheet 4, judge the thinking. The claim has to be tested with the student's own counts, and the answer has to follow from them. If those counts are wrong, and they make the first writer right, then a “yes” that fits them earns the mark.
-- If the wrong thing was heard on sheet 3, and it is used again on sheet 4, it isn't marked down again. If nothing heard is used at all, sheet 4 earns 1.
+- If the wrong thing was heard on sheet 3, and it is used again on sheet 4, it isn't marked down again. If the test is fair and nothing heard is used, sheet 4 earns 1.
 
 ## Cues
 

@@ -22,7 +22,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br>&nbsp; |
 
-**2. RI.6.7, SL.6.2.** Can the line tell us what comes next? Use a number and what you heard.
+**2. RI.6.7, SL.6.2.** Can the graph tell us what comes next? Use a number and what you heard.
 
 | Your answer |
 |---|
