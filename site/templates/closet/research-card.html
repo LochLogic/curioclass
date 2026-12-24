@@ -6,9 +6,9 @@
 {% block head %}
 <style>
 .rc-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 4px 0 18px; }
-.rc-sheet { display: flex; flex-direction: column; gap: 24px; align-items: center; }
+.rc-sheet { container-type: inline-size; display: flex; flex-direction: column; gap: 24px; align-items: center; }
 .rc-page { background: #fff; color: #1d2733; box-shadow: var(--shadow); border: 1px solid var(--line); width: 100%; max-width: 760px;
-  aspect-ratio: 8.5 / 11; padding: 40px 44px; display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 1.45; }
+  min-height: min(984px, 129.4cqw); /* letter shape at least; a full card grows instead of running over page 2 */ padding: 40px 44px; display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 1.45; }
 .rc-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px solid #234d77; padding-bottom: 6px; }
 .rc-top b { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #234d77; }
 .rc-top span { font-size: 13px; color: #5b6673; }
@@ -54,7 +54,7 @@
 .rc-w { border-radius: 4px; transition: background-color .08s; }
 .rc-w.rc-on { background: #ffe066; box-shadow: 0 0 0 2px #ffe066; }
 @media (prefers-reduced-motion: reduce) { .rc-w { transition: none; } }
-@media (max-width: 640px) { .rc-page:not(.rc-measure) .rc-corner { float: none; width: auto; margin: 0 0 12px; } .rc-page:not(.rc-measure) { aspect-ratio: auto; padding: 22px 18px; } .rc-page:not(.rc-measure) .rc-head h1 { font-size: 30px; } .rc-page:not(.rc-measure) .rc-pic { width: 90px; height: 90px; font-size: 56px; } .rc-page:not(.rc-measure) .rc-head:has(.rc-life) { flex-wrap: wrap; } .rc-page:not(.rc-measure) .rc-life { width: 100%; height: auto; max-height: 200px; } }
+@media (max-width: 640px) { .rc-page:not(.rc-measure) .rc-corner { float: none; width: auto; margin: 0 0 12px; } .rc-page:not(.rc-measure) { min-height: 0; padding: 22px 18px; } .rc-page:not(.rc-measure) .rc-head h1 { font-size: 30px; } .rc-page:not(.rc-measure) .rc-pic { width: 90px; height: 90px; font-size: 56px; } .rc-page:not(.rc-measure) .rc-head:has(.rc-life) { flex-wrap: wrap; } .rc-page:not(.rc-measure) .rc-life { width: 100%; height: auto; max-height: 200px; } }
 @media print {
   @page { size: letter; margin: 0.45in; }
   .rc-w.rc-on { background: none; box-shadow: none; }
@@ -63,8 +63,8 @@
   /* The site print sheet sets every picture's height to auto, which made tall ones push the words off page 1. */
   .wrap .rc-photo { height: 150px; }
   .wrap .rc-life { height: 140px; }
-  .rc-sheet { display: block; }
-  .rc-page { box-shadow: none; border: 0; padding: 0; max-width: none; aspect-ratio: auto; height: 10in; break-after: page; page-break-after: always; }
+  .rc-sheet { container-type: normal; display: block; }
+  .rc-page { box-shadow: none; border: 0; padding: 0; max-width: none; height: 10in; min-height: 0; break-after: page; page-break-after: always; }
   .rc-page:last-child { break-after: auto; page-break-after: auto; }
 }
 </style>
@@ -76,7 +76,7 @@ addEventListener('load', () => document.fonts.ready.then(() => document.querySel
   const box = document.createElement('div');
   box.style.cssText = 'position:absolute;left:-9999px;top:0;width:7.6in';
   const t = page.cloneNode(true); t.classList.add('rc-measure'); t.querySelectorAll('.rc-say').forEach(b => b.remove());
-  t.style.cssText = 'height:10in;padding:0;max-width:none;aspect-ratio:auto;border:0;box-shadow:none;overflow:hidden';
+  t.style.cssText = 'height:10in;min-height:0;padding:0;max-width:none;border:0;box-shadow:none;overflow:hidden';
   box.appendChild(t); document.body.appendChild(box);
   let k = 1;
   while (t.scrollHeight > t.clientHeight + 1 && k > 0.76) { k -= 0.02; t.style.setProperty('--k', k); }

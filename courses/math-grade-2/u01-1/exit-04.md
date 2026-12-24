@@ -10,7 +10,7 @@ teacher_note: Read the exact cue aloud. Collect each first mark before any discu
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
-Which move uses the sum on the card?
+Which way uses the fact on the card?
 
 <pre style="font: 13pt/1.25 monospace; white-space: pre;">┌─────────────┐
 │ 15 + 5 = 20 │
@@ -22,5 +22,3 @@ Which move uses the sum on the card?
 ○ Count all the dots.
 
 ○ Count five numbers with 14 first.
-
-Invented for practice.

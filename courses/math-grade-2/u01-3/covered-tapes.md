@@ -18,5 +18,3 @@ Bo     |---------|    9
 Covered amount ______
 
 My reason __________________________
-
-Invented for practice.

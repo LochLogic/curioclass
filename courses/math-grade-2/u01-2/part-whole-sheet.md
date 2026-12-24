@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Place paper folder shapes into two drawn bins. Rejoin the parts before saving the split for day 12.
 ---
-# Two-part record
+# Two parts of 16
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -22,5 +22,3 @@ Total 16
 What two parts make 16?
 
 <div style="height: 1.15in; border: 1px solid;"></div>
-
-Invented for practice.

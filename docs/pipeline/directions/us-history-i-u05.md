@@ -1,15 +1,22 @@
 # Directions for key reads: US History I, unit 5
 
-For the blind key read of the exits of days 78 to 92 (s05-X78 to s05-X92) and the end-of-unit items of day 89 (s05-E1 to s05-E8), the days of the unit with written pages. This file describes what the student has at each exit. It holds no answer and does not say how anything is
+For the blind key read of the readiness check (s05-R1 to s05-R4), the exits of days 72 to 92 (s05-X72 to s05-X92) and the end-of-unit items of day 89 (s05-E1 to s05-E8), the days of the unit with written pages. This file describes what the student has at each exit. It holds no answer and does not say how anything is
 scored.
 
 ## What the student has at each exit
 
-Open each sheet with `view`, naming the item with `--for`. Days 78 to 82 are in courses/us-history-i/u05-2/,
+Open each sheet with `view`, naming the item with `--for`. The readiness check and days 72 to 77 are in courses/us-history-i/u05-1/, days 78 to 82 are in courses/us-history-i/u05-2/,
 days 83 to 88 are in courses/us-history-i/u05-3/, and days 89 to 92 are in courses/us-history-i/u05-4/.
 
 | Item | Sheets open | What the teacher reads aloud |
 |---|---|---|
+| s05-R1 to s05-R4 | readiness.md; every note is away, and the board has nothing on it | each question |
+| s05-X72 | exit-72.md, the map; the day 72 sheet is put away | both sides of the ticket |
+| s05-X73 | exit-73.md, Source E; the day 73 sheet is put away | both sides of the ticket |
+| s05-X74 | exit-74.md, Sources E and F; or exit-74b.md, for a student who skipped the raid; the day 74 sheet is put away | both sides of the ticket |
+| s05-X75 | exit-75.md, Source D and the vote; the day 75 sheet is put away | both sides of the ticket |
+| s05-X76 | exit-76.md, the electoral votes; the week's sheets are put away | both sides of the ticket |
+| s05-X77 | essay-1-packet.md (Sources J to O) and the student's own draft (sample below) | the ticket |
 | s05-X78 | sources-78.md, Sources A to E | Source E's source line and passage |
 | s05-X79 | sources-79.md and exit-79.md | Source I's source line and passage |
 | s05-X80 | sources-80.md, Sources A to F | Source F's source line and first sentence |
@@ -31,11 +38,23 @@ days 83 to 88 are in courses/us-history-i/u05-3/, and days 89 to 92 are in cours
 | s05-X91 | the student's own draft 1, feedback and draft 2 (sample below) | the ticket |
 | s05-X92 | the student's own essay folder and the review table on the student page (sample below) | the ticket |
 
+For X72 to X76 part of the question rests on what the class studied that day. Read that day's sources sheet first, close it, and then
+solve. For X76 the class studied the sheets of days 72 to 75.
+
 For X85 and X86 part of the question rests on what the class studied that day. Read sources-85.md before X85 and
 sources-86.md before X86, close the sheet, and then solve.
 
 The student works alone. The teacher explains nothing. The photographs and the cartoon are described in words under
 each picture; solve from the words.
+
+## For s05-X77: part of a sample student's draft
+
+Sample for checking keys only. Not class data. The question is at the top of the essay 1 packet. A first draft may stop before the end.
+
+**Opening.** "In January 1861 the men at Mississippi's convention voted to leave the Union. I will ask why they did it then, and why
+they did it at all. I will use Sources J, K and L and both historians."
+
+Read the packet, finish the thought as this student would, and then answer the ticket.
 
 ## For s05-X81: a sample student's drafts
 
