@@ -53,4 +53,4 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s01-X9,own,5,B,day 9 exit: what the place gave and what people chose
 10,11,s01-X10,own,5,T,"day 10 exit: a count of the regions shown, and no more than that"
 10,11,s01-X10b,own,0,T,"day 10 exit: what the map leaves out, inside the X10 repair"
-10,13,s01-A8,warm-up,5,U,"day 10 map file: one change from the teacher's slip, in the first five minutes"
+10,13,s01-A8,warm-up,5,U,"day 10 map: one change from the teacher's slip, in the first five minutes; in a group that shares a device, on the student's own paper map"
