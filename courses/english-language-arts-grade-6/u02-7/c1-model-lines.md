@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 2.7
 version: draft, not yet taught
 credit: ours
-teacher_note: For both forms, on day 60. One small slip a student, face down with the paragraph leaf. It never goes out before the editing leaf is in. It comes back on day 62 for the edited response.
+teacher_note: For both forms, on day 60. One small slip a student, handed out face down with the paragraph leaf. It never goes out before the editing leaf is in. It comes back on day 62 for the edited response.
 ---
 # Model lines
 

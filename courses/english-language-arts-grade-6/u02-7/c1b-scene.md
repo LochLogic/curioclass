@@ -18,7 +18,7 @@ teacher_note: Form B. One copy a student, for day 60. The draft is printed on th
 
 **5.** Nora wrapped four of the cans in paper. She picked up the other two and turned them toward the window. Their sides were round and smooth.
 
-**6.** “Dented,” she said. “I can't sell a dented can. It's a rule here.”
+**6.** “Dented,” she said. “I can't sell no dented can. It's a rule here.”
 
 **7.** “I don't see no dent,” said Abel.
 
