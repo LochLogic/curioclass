@@ -7,7 +7,7 @@ Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on sid
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
 Question board,4,4 7 8 10 15 16 17 18 20 22 25,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
 Sticky notes,4,4 12 28,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58 59 60 63 68 70 71 72,supply shelf,student,One board and one marker for each student.,no
+Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58 59 60 63 68 70 71 72 79 80,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -103,7 +103,7 @@ Magnet strip,53,54 55 56 59 63 70,teacher table,group of five,"Six stiff card st
 Large map sheet,53,54 55 59 63 70,supply shelf,group of five,"map-sheet.md, copied at 129 percent onto 11 by 17 inch paper. Six, and two spares. Tape on the table marks two corners. With only letter paper, copy at 100 percent and cut each strip to 7 centimeters.",no
 Two-magnet board,55,56,supply shelf,group of ten,"Three. two-magnet-sheet.md, copied at 129 percent onto 11 by 17 inch paper, and taped to the table or a wooden board. Two magnet strips are taped 8 centimeters apart, with S at the left end of each.",no
 Printed field record,53,54 55 56 59 63 70,teacher folder,class,"field-record.md, invented numbers. Two copies, for a table two meters away that anyone may use, and for a test that does not work.",no
-My field test,54,54 55 56 57 66 73 79,teacher folder,student,"The day 54 student page, with four numbered boxes. Comment after class on day 54, finished on day 55, and scored after day 56. Read on day 57 and compared with the coil map, then collected and kept for day 66. Mended on day 66, and kept again. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 56
+My field test,54,54 55 56 57 66 73 78 79,teacher folder,student,"The day 54 student page, with four numbered boxes. Comment after class on day 54, finished on day 55, and scored after day 56. Read on day 57 and compared with the coil map, then collected and kept for day 66. Mended on day 66, and kept again. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 56
 Day 53 student page,53,56 59,unit folder,student,"The drawing of the cart, the cardboard and the magnet’s field, and three written lines. Not marked.",no
 Test block,54,55 59 63 70,supply shelf,group of five,"Six plain wooden blocks, about the size of the bar magnet.",no
 Coil field map,56,57,teacher folder,class,"coil-field-map.md, shown large. A map from the model, not a measurement.",no
@@ -118,7 +118,7 @@ Model records,60,61 62 63,teacher folder,group of five,"model-records.md. Record
 Day 61 student page,61,62 63,unit folder,student,"The readings, the drawing of the stand and the energy table. Not marked.",no
 Tape set,62,63 64 65 66,supply shelf,group of five,"One roll of clear tape for two tables. At each table: a ruler taped past the edge, two base strips, and six working strips 15 centimeters long, two of them spare, with one end folded over. On days 64 and 65 the ruler sticks out 22 centimeters, with marks at gaps of 3, 6 and 10 centimeters. On day 66 one set stands at a side table, only for an unfinished electric test.",no
 Day 60 student page,60,65 72 74,unit folder,student,"Question 4: the four drawings of a magnet pair, with loops and energy bars, are used again on days 65 and 72. Not marked.",no
-My electric test,64,64 65 66 67 73 79,teacher folder,student,"The day 64 student page, with four numbered boxes. Comment after class on day 64, finished on day 65 and scored after day 65. Mended on day 66, and kept again. On day 67 only for a student who was absent on days 64 and 65. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 65
+My electric test,64,64 65 66 67 73 78 79,teacher folder,student,"The day 64 student page, with four numbered boxes. Comment after class on day 64, finished on day 65 and scored after day 65. Mended on day 66, and kept again. On day 67 only for a student who was absent on days 64 and 65. Used on day 73, and on day 74 or 77 by a student who was absent. Kept until item 1 is scored after day 78. Into the folder on day 79.",yes 65
 Printed tape record,63,64 65 66 67 73,teacher folder,class,"courses/science-grade-8/u03-4/tape-record.md, invented results. Two copies, for a table that anyone may use, and for tape that will not charge. The part for day 65 is on side 2.",no
 Wool cloth,63,64 65,supply shelf,group of five,"Six, with a second dry plastic ruler for each group. Only if the tape fails the day before.",no
 Right drawing for day 65,65,65,teacher folder,class,courses/science-grade-8/u03-4/right-drawing-65.md. Shown after students have drawn their own.,no
@@ -149,3 +149,13 @@ Answers for day 74,73,74,teacher folder,class,"answers-74.md. Side 1 has the sec
 Day 74 student page,74,76,teacher folder,student,"Collected with the exit ticket on side 2. It goes back on day 76, when a right answer is read aloud. Not scored.",no
 Day 72 student page,72,74,unit folder,student,"Question 2, four lines about the speaker, is made better on day 74. Not marked.",no
 Fields repair card,73,74 75,teacher folder,student,"Four cards: field evidence for errors A and E, fair tests for B and F, stored energy for C and G, energy accounting for D and H. One card for each student, copied after the papers are sorted.",no
+Day 76 readiness page,76,78,teacher folder,student,"Three small boxes at the top, named light, turn and graph. Ticked on the night of day 76. The three lists of names for day 78 come from the empty boxes.",no
+Unit 4 question card,77,77 80 81,teacher folder,student,"Three small blank cards for each student, 90 in all. Two are written on day 77, and one on day 80. Sorted on day 81.",no
+Right drawing for day 77,77,78,teacher folder,class,courses/science-grade-8/u04-1/right-drawing-77.md. Shown in the day 78 Warm-up.,no
+Rounds page,77,78,unit folder,student,"rounds-78.md. Rounds 2 and 3 on side 1, and the answers to all three rounds on side 2.",no
+Paper cup with tape,77,78 79,supply shelf,pair,"Fifteen paper cups. Each has a short strip of tape at the edge of its open end, for our town. Used upside down.",no
+Answers for day 78,77,78,teacher folder,class,"courses/science-grade-8/u04-1/answers-78.md. Shown in Partners, or during the day 79 Warm-up if Partners was left out.",no
+Right drawings for day 79,78,79,teacher folder,class,right-drawings-79.md. Side 1 is the light path and the two midnights. Side 2 is the two street maps. Show one side at a time.,no
+Unit 4 question board,81,81,classroom wall,class,Chart paper with four headings: Why does the sunset move? Why does the Moon change shape? Why can the Moon turn red? What holds these systems together? Stays up to day 102.,no
+Right plot for day 81,80,81 82,teacher folder,class,right-plot-81.md. Side 1 is the line from 0 to 90 and the March path. Side 2 has all three paths. Hung on the wall on day 82 if Partners was left out.,no
+Day 77 student page,77,79,unit folder,student,Side 2 of the day 77 student page. The spin and the path around the Sun are added on day 79. Checked in class and not scored.,no
