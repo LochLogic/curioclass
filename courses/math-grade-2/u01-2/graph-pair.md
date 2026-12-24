@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Use the same order on both graphs. Save both forms. Use red and green for the arithmetic fallback.
 ---
-# Practice graph pair
+# Two graphs, same counts
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -38,5 +38,3 @@ Yellow  |  |  |  |  |  |  |  |  |
 What label belongs under both green groups?
 
 ________ / ________
-
-Invented for practice.
