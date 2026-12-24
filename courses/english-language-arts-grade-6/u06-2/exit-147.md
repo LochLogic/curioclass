@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 6.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only in the last five minutes of day 147. Before class, fold the bottom of each slip back along the line, so that the reference is behind. Give two minutes for the first idea. Then say, “Open the fold,” and give three minutes for the check and box 2. Practice only, with no score. Use a large-print or accessible copy of the same words. A signed or spoken answer is fine.
+teacher_note: Release only in the last five minutes of day 147. Before class, fold the bottom of each slip back along the line, so that the reference is behind. Put word references and dictionaries away until the fold is opened. Give two minutes for the first idea. Then say, “Open the fold,” and give three minutes for the check and box 2. Practice only, with no score. Use a large-print or accessible copy of the same words. A signed or spoken answer is fine.
 ---
 # Day 147 exit ticket
 

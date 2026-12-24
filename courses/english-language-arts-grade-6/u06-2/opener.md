@@ -9,7 +9,7 @@ credit: ours
 
 ## One warning to explain, and one town with a choice
 
-First, students explain last week's tsunami warning and gauge record to a classmate who missed them. Then the unit moves to Bellwether, the invented river town from the stories of unit 1. After a flood its council must vote in June. Should it put a floodwall in the rebuilding plan? Students read a notice, two letters, federal pages and a sales flyer, and they gather the evidence for the argument that they'll write on day 149.
+First, students explain last week's tsunami warning and gauge record to a classmate who missed them. Then the unit moves to Bellwether, the invented river town from the stories of unit 1. After a flood its council must vote in June. Should it put a floodwall in the rebuilding plan? Students read a notice, two letters, federal pages and a sales flyer, and gather evidence for the argument they'll write on day 149.
 
 ## The six days
 
@@ -38,7 +38,7 @@ Leave off the teaching notes and the source lists. The two maps are made of lett
 
 ## Whose map is it?
 
-The two maps teach people how to read a flood map. One shows Flood County and the Town of Floodville, and the other shows Hunters Road and Lake Road. Neither shows Bellwether. For what happened on Mill Street, students need the notice: the fall survey and the crew's twelve rainy days.
+The two maps teach people how to read a flood map. One shows Flood County and the Town of Floodville, and the other Hunters Road and Lake Road. Neither shows Bellwether. For what happened on Mill Street, students need the notice: the fall survey and the crew's twelve rainy days.
 
 ## What the sources say about the same thing
 
@@ -50,7 +50,7 @@ The two maps teach people how to read a flood map. One shows Flood County and th
 
 ## Three fair positions
 
-Nobody needs to know anything from outside the packet, and no key prefers one of these.
+Nobody needs anything from outside the packet, and no key prefers one.
 
 - **Put the wall in the plan in June.** It keeps a place for the wall and pays for detailed plans, and those must show how rain gets out. The survey waits.
 - **Do the survey first.** Part of the route is missing, the field lies past the end of the wall, and nobody knows which way the water came. The strip stays in doubt for a year.
@@ -93,7 +93,7 @@ In class, while students work alone, you read ten first drafts on day 143 and fi
 The next day begins with a clean copy of the missed ticket, and the new page waits until it's in.
 
 - **Day 142.** The explanation is started on day 145, in the five minutes for the change, and written in the reading time of days 145 and 146, with a cue from you in between.
-- **Day 143.** The student hears the notice again in a minute from you on day 144. The letters are read, and rows 1 to 3 filled, in the reading time on day 145.
+- **Day 143.** The student hears the notice in a minute from you on day 144. The letters are read, and rows 1 to 3 filled, in the reading time on day 145.
 - **Day 144.** The flyer is heard in the reading time on day 145, and rows 4 to 6 are filled then.
 - **Day 145.** The change to the explanation and two notes are made in the reading time on day 146.
 - **Day 146.** The plan is filled at home or at the start of day 148. The talk is noted as “still to see.”
