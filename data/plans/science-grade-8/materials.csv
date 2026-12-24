@@ -143,7 +143,6 @@ Soft mat,70,71 72,teacher table,class,"One mat or folded blanket on the floor, u
 Low shelf,70,71,teacher table,class,"One steady shelf or box, 40 centimeters above the mat.",no
 Measuring tape,71,72,supply shelf,group of five,"Six, at least 50 centimeters long, held upright beside the book.",no
 Unit 3 end papers,72,73 74 76 77 78 79 80 81 82,teacher folder,student,"The day 73 student page, which is sheet 1, and courses/science-grade-8/u03-6/end-sheet-2.md, folded into the day 72 exit ticket. The ticket has one letter and one item number. Collected again on day 74. Item 2 is scored after class on days 74 and 77, item 1 on day 78, item 4 on day 79, item 3 on days 80 and 81. Sheet 1 goes back on day 79, and sheet 2 on day 82.",yes 74 77 78 79 80 81
-Scoring page for sheet 1,72,73 74 77 78 79,teacher folder,class,"courses/science-grade-8/u03-6/scoring-sheet-1.md, teacher only. Points, rulings and sample answers for items 1 and 2.",no
 Scoring page for sheet 2,72,73 79 80 81 82,teacher folder,class,"courses/science-grade-8/u03-6/scoring-sheet-2.md, teacher only until day 82. Side 1 has the six right drawings, to show on day 82. Side 2 has the points and rulings for items 3 and 4.",no
 Answers for day 74,73,74,teacher folder,class,"answers-74.md. Side 1 has the second boxes, and side 2 has the finished table and the speaker drawing. Shown in the last two minutes of Partners.",no
 Day 74 student page,74,76,teacher folder,student,"Collected with the exit ticket on side 2. It goes back on day 76, when a right answer is read aloud. Not scored.",no
@@ -156,7 +155,7 @@ Rounds page,77,78,unit folder,student,"rounds-78.md. Rounds 2 and 3 on side 1, a
 Paper cup with tape,77,78 79,supply shelf,pair,"Fifteen paper cups. Each has a short strip of tape at the edge of its open end, for our town. Used upside down.",no
 Answers for day 78,77,78,teacher folder,class,"courses/science-grade-8/u04-1/answers-78.md. Shown in Partners, or during the day 79 Warm-up if Partners was left out.",no
 Right drawings for day 79,78,79,teacher folder,class,right-drawings-79.md. Side 1 is the light path and the two midnights. Side 2 is the two street maps. Show one side at a time.,no
-Unit 4 question board,81,81 92 96 97 98 99,classroom wall,class,Chart paper with four headings: Why does the sunset move? Why does the Moon change shape? Why can the Moon turn red? What holds these systems together? Stays up to day 102.,no
+Unit 4 question board,81,81 92 96 97 98 99 100 101 102,classroom wall,class,Chart paper with four headings: Why does the sunset move? Why does the Moon change shape? Why can the Moon turn red? What holds these systems together? Stays up to day 102.,no
 Right plot for day 81,80,81 82,teacher folder,class,right-plot-81.md. Side 1 is the line from 0 to 90 and the March path. Side 2 has all three paths. Hung on the wall on day 82 if Partners was left out.,no
 Day 77 student page,77,79,unit folder,student,Side 2 of the day 77 student page. The spin and the path around the Sun are added on day 79. Checked in class and not scored.,no
 Day 75 student page,75,76,teacher folder,student,"Side 1 has the three links and the points box. Side 2 has the card table and the two graphs. The links are scored on the night of day 75, and the rest in class on day 76. It goes into the unit folder after the day 76 exit ticket.",yes 76
@@ -193,11 +192,11 @@ Covered book,94,95,supply shelf,group of five,"Six hardback books, each with whi
 Printed light records,94,94 95 96,teacher folder,group of five,"light-record-94.md and light-record-95.md. For a table with no equipment, for a failed try, and for a student who was absent.",no
 Wave drawings,94,94 95,teacher folder,class,wave-drawings-94.md. Side 1 has three colors. Side 2 has the yellow light and drawings P and Q.,no
 Day 95 table drawing,95,95,teacher folder,class,"The table from above, in the opener. Shown to the class; the page of results after it is not.",no
-Right sound paths for day 95,95,95,teacher folder,class,"right-sound-95.md. Shown after students have drawn their own paths.",no
+Right sound paths for day 95,95,95,teacher folder,class,right-sound-95.md. Shown after students have drawn their own paths.,no
 Right answers for days 94 and 96,95,95 97,teacher folder,class,"right-answers-44.md. The waves of the day 94 exit ticket, and the red Moon model for a student who was absent on day 96.",no
 Right answers for day 97,97,97 98,teacher folder,class,answers-97.md. Shown only after every sheet is collected.,no
 Scoring page for day 97,97,97 98 100 101 102,teacher folder,teacher,"scoring-97.md. Points, samples and the scoring nights.",no
-Mid-unit 4 check papers,97,97 98 100 101 102,teacher folder,student,"Sheet 1 is the student page of day 97. Sheet 2 is check-sheet-2.md. Read once on the night of day 97, and scored later.",yes 98 100 101 102
+Mid-unit 4 check papers,97,97 98 100 101 102 104,teacher folder,student,"Sheet 1 is the student page of day 97. Sheet 2 is check-sheet-2.md. Read once on the night of day 97, and scored later.",yes 98 100 101 102
 Set-up pages for day 94,93,94 95,teacher folder,teacher,"setup-94.md. The table from above, the jobs, what tables should see, and what to do when no colors show.",no
 Repair boxes for day 98,98,98 99,teacher folder,class,"repair-98.md. Eleven boxes, used again by the next class. The answers to each side are on the other side. One copy goes home with a student who was absent.",no
 Strip sheet with the Mercury record,98,98,teacher folder,pair,"strips-98.md. Side 1 is Model 2, with two strips. Side 2 is the Mercury record. Printed at full size, so that the bar is 10 centimeters long. Collected before the exit ticket.",no
@@ -206,3 +205,17 @@ Scoring page for P2,99,99 100 106,teacher folder,teacher,"scoring-p2.md. Points,
 P2 check sheet,99,99 100 101 102 106,teacher folder,student,"The student page of day 99. One comment after class on day 99, mended on day 101, and scored after day 106.",yes 106
 Right answers for days 96 and 98,98,98 99,teacher folder,class,"right-answers-45.md. Two cards for students who were absent: body Tarn, and the two scales with Mercury.",no
 Right answers for day 99,99,99 100 101 102,teacher folder,class,"right-moons-99.md. The four moons, for a student who was absent on day 99. Read after the check sheet is collected.",no
+Four model runs,100,100,teacher folder,pair,"runs-100.md. Runs 1 to 4, from our own script. Given out in Partners, after students draw a bent path.",no
+Run 5,101,101,teacher folder,class,run5-101.md. Shown on day 101 after students draw their own path.,no
+Cloud sheet,101,101,teacher folder,pair,cloud-101.md. Side 1 has three frames with the pull on. Side 2 has the last frame beside the frame with the pull off.,no
+Three systems sheet,102,102,teacher folder,pair,"galaxy-102.md. A table and a drawing of the Milky Way. Pairs write on it, and it is collected before the exit ticket.",no
+P1 storyboard,102,102 104 105 110,teacher folder,student,"The student page of day 102. Scored after day 105, and goes back on day 110.",yes 105
+Scoring page for P1,102,102 104 105,teacher folder,teacher,"scoring-p1.md. Tests, samples and the late paper.",no
+Right answers for days 100 and 101,100,101 102,teacher folder,class,"right-answers-46.md. Two cards for students who were absent. Each is read for a few minutes, and given back.",no
+Right answers for day 102,102,104,teacher folder,class,"right-102.md. Our place in the galaxy, for a student who was absent on day 102. Read after the storyboard is collected.",no
+Unit 4 end papers,103,103 104 106 107 108 109 110 111,teacher folder,student,"The student page of day 103 is sheet 1, and check-sheet-2.md is sheet 2. Read for one letter after day 103, and scored on the nights after days 106 to 110.",yes 110
+Unit 4 repair cards,104,104,teacher folder,class,"repair-sky.md, repair-light.md, repair-gravity.md and repair-scale.md. Ten of each, with the answers on the back. The next class uses them again.",no
+Right answers for the day 104 exit ticket,104,104,teacher folder,class,answers-104.md. Shown in Together.,no
+Unit 5 readiness page,104,104 106,teacher folder,student,"Side 2 of the student page of day 104. Read after class on day 104, for the groups of day 106.",no
+Scoring page for items 1 and 2,103,103 106 110,teacher folder,teacher,scoring-1.md. Items 1 and 2.,no
+Scoring pages for items 3 and 4,103,103 107 108 109,teacher folder,teacher,"scoring-2.md for item 3, and scoring-3.md for item 4.",no

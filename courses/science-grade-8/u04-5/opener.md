@@ -31,7 +31,7 @@ credit: Adapted from OpenSciEd Unit 8.4, lessons 13 and 14, https://openscied.or
 
 ## Where the numbers come from
 
-Widths, distances and masses are from a NASA table of the planets, and are rounded. The times of the moons are from a table of the Jet Propulsion Laboratory. The pulls of the three model planets are our own working. We chose 3.3 times the mass of water for rock, which is about right for our Moon. We chose 7 for metal, a round number. With another number for the metal, the core would come out larger or smaller. Venna, Ardo, Benna, Corin, Tarn and the body in the check are invented. Nobody has tried these days with students.
+Widths, distances and masses are from a NASA table of the planets, and are rounded. The times of the moons are from a table of the Jet Propulsion Laboratory. The pulls of the three model planets are our own working. We chose 3.3 times the mass of water for rock, which is about right for our Moon. We chose 7 for metal, a round number. With another number for the metal, the core would come out larger or smaller. Venna, Ardo, Benna, Corin, Tarn and the body in the check are invented.
 
 ## A student who was absent
 

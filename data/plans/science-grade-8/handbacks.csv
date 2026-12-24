@@ -246,3 +246,19 @@ from_day,to_day,what,where,minutes,error,note
 99,101,s04-P2 mended,Warm-up,3,,"Students mend the sheet from the comment. Kept from day 102, and scored after day 106."
 99,100,s04-X99 circles,On your own,5,J K L,"Checked in class on day 99. They read the pattern in two rows of the four-moon record. The letters J, K and L are answered on day 100."
 99,100,"s04-P2, absent on day 99",On your own,0,,"On the first day back, 14 minutes from the bell in another room, with an adult who reads the sheet aloud. The comment is written that night, comes back at the next opening, and the sheet is mended by day 102."
+100,101,s04-X100,Warm-up,1,J K L,"Checked in class. A right answer is read aloud, and students mend their own. Students who made a named mistake draw a circle. The ticket goes into the folder."
+100,101,s04-X100 circles,On your own,5,J K L,"They find rows A and B, where only the first mass changed, and say what the pull did."
+100,101,"cards, absent on day 100",Warm-up,0,,"The student mends the check sheet of day 99 first, and then reads the day 100 card in place of the magnet question."
+101,102,s04-X101,Warm-up,1,J L,"Checked in class. A right answer is read aloud, and students mend their own. The ticket goes into the folder."
+101,102,s04-X101 circles,Partners,4,J L,"They draw the next step of the Moon with no pull, and then with one, and fill in the table."
+101,102,"cards, absent on day 101",Warm-up,0,N,"The student reads the day 101 card in place of the car door question, and gives it back before the storyboard."
+102,104,s04-X102,Warm-up,0,L M N,"Checked in class. A right answer is read aloud, and students mend their own. The circles help to choose the groups of day 104."
+102,104,"make-up work, absent on day 102",Warm-up,0,,"In another room from the bell: the storyboard, 17 minutes; the day 102 card, 6; the car door question, 2; item 3 of the assessment, 10."
+103,104,"s04-T1 to s04-T4, one letter",Warm-up,3,,One letter and one item number at the top of sheet 2. No score and no right answer is given.
+103,104,"the whole assessment, absent on day 103",Warm-up,0,,In another room from the bell. The readiness page follows in the first ten minutes of day 105.
+102,110,s04-P1,Warm-up,3,,"Scored after day 105, up to 6 points."
+99,110,s04-P2 score,Warm-up,1,P,"Scored after day 106, up to 2 points, from the mended sheet."
+103,110,s04-T2 and s04-T3 scores,Warm-up,3,J K L M N,"Sheet 2, with right answers. Item 4 is scored after days 107 and 108, and item 3 after day 109."
+103,111,s04-T1 and s04-T4 scores,Warm-up,3,D I O P Q,"Sheet 1, with right answers. Item 1 is scored after day 106, and item 2 after day 110."
+104,106,"s05-R1, s05-R2",Groups,0,,Read after class on day 104. A tick in the box named inherited or water means that the idea is right. The empty boxes choose the groups.
+103,110,s04-P103-1,Warm-up,0,,"The question about space, at the end of sheet 2. Not scored. It goes back with sheet 2."

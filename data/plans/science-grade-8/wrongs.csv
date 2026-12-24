@@ -1021,3 +1021,80 @@ s04-X99,"There is no gravity up there, so the moon just goes around.",,,L,Note t
 s04-P2,"(a) They agree, because the numbers are close.",,,,"No range, so no point for (a). No unit 4 letter."
 s04-P2,"(b) The spacecraft, because it is closest.",,,,"No number, so no half for (b). No unit 4 letter."
 s04-P2,(c) The spacecraft photographed the core.,,,P,No half for (c).
+s04-P100-1,Yes. The heavier cart rolls farther.,,,,"Two things changed. Ask, “What else was not the same?” No unit 4 letter."
+s04-P100-2,The arrow points away from the star.,,,J,"Thinks that gravity pushes. Ask, “Where is the thing that pulls?”"
+s04-P100-2,The arrow lies along the path.,,,,"Shows the motion, and not the pull. No unit 4 letter."
+s04-P100-3,Only the bigger mass changes the pull.,,,K,Read A and B again. The ball of 5 was the smaller one.
+s04-P100-4,The arrows point away from the star.,,,J,"Ask, “Where is the thing that pulls?”"
+s04-P100-4,"No arrow, because it goes around by itself.",,,L,"Look at run 1, which has no pull."
+s04-P100-5,"Yes, because heavier things are pulled harder.",,,,"It is pulled twice as hard, but it is also twice as hard to turn. No unit 4 letter."
+s04-P100-6,(a) Only the bigger mass matters.,,,K,Rows A and B change the smaller mass.
+s04-P100-6,(d) The table is too short to read.,,,,"Not a limit of the evidence. Ask, “What did nobody test?” No unit 4 letter."
+s04-P100-7,Sentence 3 is about the time.,,,,The word “pulled” is about the force. No unit 4 letter.
+s04-X100,"(a) Pairs 1 and 2, because the pull doubles.",,,K,Only the bigger mass changes there. Draws a circle at the top.
+s04-X100,"(b) More, because the planet pushes the moon less.",,,J,Thinks that gravity pushes. Draws a circle.
+s04-X100,"(b) The same, because nothing pulls the moon.",,,L,Thinks that there is no gravity in orbit. Draws a circle.
+s04-X100,(a) Pairs 1 and 4.,,,,"Both masses change. Mended, with no circle. No unit 4 letter."
+s04-P101-1,Both go up.,,,,"Ask, “Where does the motion energy come from?” No unit 4 letter."
+s04-P101-2,The arrows point away from the star.,,,J,"Ask, “Where is the thing that pulls?”"
+s04-P101-3,A line straight out from the star.,,,,"Ask, “Which way was it moving just before?” No unit 4 letter."
+s04-P101-3,"The planet goes on around, because it does not need a pull.",,,L,Look at the path after day 60.
+s04-P101-4,"It turns slower, because 0.5 is less than 14.",,,,The number is the time for one turn. Less time means faster. No unit 4 letter.
+s04-P101-5,The bits push each other into the middle.,,,N,"With the pull off, nothing gathers. Ask, “What does each bit pull on?”"
+s04-P101-6,The dust pushes itself into planets.,,,N,"Ask, “What does each bit pull on?”"
+s04-P101-6,The arrows point out of the disk.,,,J,Compare it with the frame where the pull is off.
+s04-P101-7,Nothing. There is no gravity in space.,,,L,Ask what the path was with no pull.
+s04-X101,(a) Ana is right. Things float in space.,,,L,Draws a circle at the top.
+s04-X101,(b) The arrow points away from Keppa.,,,J,Draws a circle.
+s04-X101,"(b) The dashed line goes straight out from Keppa, or it curves.",,,,Draws a circle. Repaired with error L. No unit 4 letter.
+s04-X101,"(a) There is gravity, because Keppa has mass.",,,,"Does not use the path. Mended, with no circle. No unit 4 letter."
+s04-P102-1,The rest of the energy is gone.,,,D,"Thinks that energy can end. Ask, “What did the sound go into?”"
+s04-P102-2,Our galaxy is the Sun and its planets.,,,M,"That is the solar system. It has one star, and a galaxy has very many."
+s04-P102-3,The black hole in the middle.,,,,It has about 4 million Suns of mass. The galaxy has about 100 billion stars. No unit 4 letter.
+s04-P102-3,Nothing pulls the Sun.,,,L,Its path would be straight.
+s04-P102-4,"With no pull, the Moon would stay where it is.",,,L,"It is moving, so it would go straight on."
+s04-P102-5,"A ring around the whole galaxy, because it is our solar system.",,,M,Our solar system is one star with its planets.
+s04-X102,(a) Jo is right. The star needs no pull.,,,L,Draws a circle at the top. Joins the gravity group on day 104.
+s04-X102,(a) The lumps push each other together.,,,N,Draws a circle.
+s04-X102,(a) The star goes around our Sun.,,,M,Draws a circle.
+s04-X102,"(b) Y fits, because the star is on a path around the galaxy.",,,,"Draws a circle. A model made the frames, and they show a short piece. No unit 4 letter."
+s04-P1,Box 1: The cloud gets smaller.,,,,"No pull, so no point for box 1. No unit 4 letter."
+s04-P1,"Box 2: The cloud is round now, with a lot of gas in the middle.",,,,"No flat shape and no star, so no point for box 2. No unit 4 letter."
+s04-P1,Box 3: The dust pushes itself into planets.,,,N,No point for box 3.
+s04-P1,Box 4: The arrow points away from the Sun.,,,J,No point for the arrow.
+s04-P1,Box 4: The pull keeps the planet in orbit.,,,,Does not say what the pull does to the path. No unit 4 letter.
+s04-T1,(a) The sound’s energy is gone.,,,D,No point for (a).
+s04-T1,(a) The padding blocks the sound.,,,,Does not say where the energy goes. No unit 4 letter.
+s04-T1,"(b) The film is clear, so every color goes through.",,,I,No point for (b).
+s04-T1,(b) Blue goes through and red does not.,,,,Does not say that the red comes back. No unit 4 letter.
+s04-T1,"(c) Pad everything, because it stops sound.",,,,Earns the point for sound only. No unit 4 letter.
+s04-T4,(a) One scale for both drawings.,,,O,No point for (a).
+s04-T4,(b) The core is 1 centimeter wide.,,,,"The radius is 1 centimeter, so the core is 2 centimeters wide. No unit 4 letter."
+s04-T4,"(c) They agree, because they are close.",,,,"Does not say that 10,000 is inside the range. No unit 4 letter."
+s04-T4,(d) The camera saw both.,,,P,No point for (d).
+s04-T4,"(d) The core was worked out, because the radio showed its motion.",,,,"Copied from the table, with no change, pull or gravity. No unit 4 letter."
+s04-T4,"Orsa is larger than its distance, because 5 is more than 3.",,,Q,Costs no point if the drawings are right.
+s04-T3,(a) Nothing pulls it. It just goes around.,,,L,No points for (a).
+s04-T3,(b) The lumps push each other together.,,,N,No point for the lumps.
+s04-T3,(c) The black hole in the middle pulls it.,,,,The pull comes from all of the galaxy. No unit 4 letter.
+s04-T3,(d) Another galaxy has another sun and other planets.,,,M,No point for (d).
+s04-T3,(e) They fly off into space.,,,,No straight line and no direction. No unit 4 letter.
+s04-T2,(b) Only the bigger mass matters.,,,K,A right pair of rows still earns its point.
+s04-T2,(b) More mass gives more force.,,,,"No rows, so no point. No unit 4 letter."
+s04-T2,(c) The planet pushes the moon around.,,,J,No point for the pull.
+s04-T2,(c) There is no gravity up there.,,,L,No points for (c).
+s04-T2,(c) Gravity keeps it in orbit.,,,,"No word for a pull, and nothing on the path. No unit 4 letter."
+s04-T2,"(d) No, it could be different in other places.",,,,Does not say what the rows leave out. No unit 4 letter.
+s04-P103-1,A statement about space.,,,,Ask for a question mark. No unit 4 letter.
+s04-P104-1,"The back of the card, copied.",,,,Ask for the drawing before the sentence. No unit 4 letter.
+s04-P104-2,The same case with a new name.,,,,"Ask, “What else could change?” No unit 4 letter."
+s04-P104-3,"You are right, the shadow grows.",,,A,"Ask where Earth’s shadow points when the Moon is a thin, lit edge."
+s04-P104-4,I made it neater.,,,,"Ask, “Which idea is different now?” No unit 4 letter."
+s04-P104-5,Now I know more.,,,,Ask for one idea that changed. No unit 4 letter.
+s04-X104,"Sky: (a) The moon should be dark, because every full moon has an eclipse.",,,B,Look at the tilted path.
+s04-X104,Light: (a) The red light is gone.,,,D,The filter got warmer.
+s04-X104,Gravity: (a) Only the bigger rock matters.,,,K,"The smaller mass was doubled, and the pull doubled."
+s04-X104,Scale: (a) A camera took a picture of the core.,,,P,Nobody has seen the core.
+s04-X104,(b) If somebody proved me wrong.,,,,"Not a record. Ask, “What would they see or measure?” No unit 4 letter."
+s05-R1,"The leaf tears, because the offspring have them too.",,,,No tick in the box named inherited. Day 106 answers it.
+s05-R2,The taller plants have better genes.,,,,No tick in the box named water. Day 106 answers it.

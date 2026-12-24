@@ -69,7 +69,7 @@ All numbers are in centimeters. Take slit card 1 off the lamp, and use the same 
 
 ## Where the numbers come from
 
-The paths and strips were worked out from the distances on these pages. Nobody has tried them yet, so try one table first. The sky numbers come from a computer model, checked against a government almanac.
+The paths and strips were worked out from the distances on these pages, so try one table first. The sky numbers come from a computer model, checked against a government almanac.
 
 
 
