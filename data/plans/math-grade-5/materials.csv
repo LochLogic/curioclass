@@ -2,7 +2,7 @@ material,made_day,used_days,kept_in,per,note,scored
 Bags of 24 equal cubes,1,1 2 3 4 5 8 9 11 12 14,cube shelf,pair,"15 bags. Large cubes that lock help a student who drops small ones. No kit: folded paper cubes, or the complete layer drawings.",no
 Second set of 48 cubes,1,1 2 3 4 5 7 8 9,teacher desk,teacher,For the built prisms and the box that is not full. No kit: folded paper cubes.,no
 Boards,1,1 2 3 4 5 6 7 8 9 10 11 12,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
-Word list,2,2 3 4 5 6 7 8 9 10 11 12 13 14,wall,class,"Each word beside a picture. Cover it for every exit, and for days 11 to 13 when the work counts.",no
+Word list,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21,wall,class,"Each word beside a picture. Cover it for every exit, and for days 11 to 13 when the work counts.",no
 "Readiness sheet, Ready for the Unit",1,1 2,class folder,student,"30 copies, one side. The day 1 exit. courses/math-grade-5/u01-1/readiness.md",no
 "Board Pictures, Day 1",1,1,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u01-1/board-day-01.md",no
 "Board Pictures, Day 2",2,2,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u01-1/board-day-02.md",no
@@ -51,5 +51,32 @@ The Town Container,12,12 13 14,private folder,student,"30 copies, two sides. The
 Unit folder,13,13 14,teacher desk,student,"One private folder each. It holds both sheets, both tasks and the day 12 exit.",no
 Repair and New Problems,14,14,unit folder,student,"30 copies, two sheets stapled, three sides. courses/math-grade-5/u01-4/repair-and-new-problems.md and repair-and-new-problems-b.md",no
 "Exit sheet, day 14",14,14 15,class folder,student,"30 copies, one page each. courses/math-grade-5/u01-4/exit-14.md",no
-Colored pencils,12,12 14,pencil bin,student,"For changes on days 12 and 14, and for marking on day 14. No kit: any second color.",no
+Colored pencils,12,12 14 15,pencil bin,student,"For changes on days 12 and 14, and for marking on day 14. No kit: any second color.",no
 Unit 1 Record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14,teacher folder,teacher,Private. courses/math-grade-5/u01-1/record.md,no
+Unit 2 Record,15,15 16 17 18 19 20 21,teacher folder,teacher,Private. courses/math-grade-5/u02-1/record.md,no
+Boards,15,15 16 17 18 19,board bin,student,A sheet protector over card with a dry-erase marker. No kit: a sheet of paper held up.,no
+Paper strips,15,15 16 17 18 19 21,math shelf,class,"Eight equal strips for the teacher on day 15, and about 40 for the small groups. No kit: strips torn from scrap paper.",no
+Counters,15,15,math shelf,class,6 tens and 9 ones for the small group. No kit: drawn tens and ones.,no
+"Board Picture, Day 15",15,15,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u02-1/board-day-15.md",no
+"Board Pictures, Day 16",16,16,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u02-1/board-day-16.md",no
+"Board Pictures, Day 17",17,17,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u02-1/board-day-17.md",no
+"Board Picture, Day 21",21,21,teacher folder,teacher,"One copy, to show or to copy on the board. courses/math-grade-5/u02-2/board-day-21.md",no
+Share and Draw,15,15,math folder,student,"30 copies, two sides. courses/math-grade-5/u02-1/share-and-draw.md",no
+"Draw It, Name It",16,16,math folder,student,"30 copies, two sides. courses/math-grade-5/u02-1/draw-it-name-it.md",no
+Match the Share,17,17,math folder,student,"30 copies, two sides. courses/math-grade-5/u02-1/match-the-share.md",no
+Share Every Bit,18,18,math folder,student,"30 copies, two sides. courses/math-grade-5/u02-2/share-every-bit.md",no
+What Is Missing?,19,19,math folder,student,"30 copies, two sides. courses/math-grade-5/u02-2/what-is-missing.md",no
+"Exit slip, day 15",15,15 16,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u02-1/exit-15.md",no
+"Exit slip, day 16",16,16 17,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u02-1/exit-16.md",no
+"Exit slip, day 17",17,17 18,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u02-1/exit-17.md",no
+"Exit slip, day 18",18,18 19,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u02-2/exit-18.md",no
+"Exit slip, day 19",19,19 20 21,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u02-2/exit-19.md",no
+"Exit slip, day 19, large print",19,19 20 21,class folder,student,For the students who use large print. courses/math-grade-5/u02-2/exit-19-large.md,no
+"Unit 2 Check, Sheet 1",20,20 21,private folder,student,"30 copies, two sides. courses/math-grade-5/u02-2/unit-check-one.md",no
+"Unit 2 Check, Sheet 2",20,20 21,private folder,student,"30 copies, one side. courses/math-grade-5/u02-2/unit-check-two.md",no
+"Unit 2 Check, Sheet 1, large print",20,20 21,private folder,student,For the students who use large print. courses/math-grade-5/u02-2/unit-check-one-large.md,no
+"Unit 2 Check, Sheet 2, large print",20,20 21,private folder,student,For the students who use large print. courses/math-grade-5/u02-2/unit-check-two-large.md,no
+Unit 2 folder,20,20 21,teacher desk,student,One private folder each. It holds both sheets and the day 19 exit.,no
+"Colored pencils, unit 2",21,21,pencil bin,student,For marking and for the rewritten part. No kit: any second color.,no
+Repair Boxes,21,21,unit folder,student,"30 copies, two sides. courses/math-grade-5/u02-2/repair-boxes.md",no
+"Exit sheet, day 21",21,21 22,class folder,student,"30 copies, one page each. courses/math-grade-5/u02-2/exit-21.md",no

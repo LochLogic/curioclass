@@ -15,4 +15,12 @@ from_day,to_day,what,where,minutes,error,note
 12,14,s01-E6a s01-E6b s01-E6c s01-E6d,Groups,0,,Returned in the folder. A circle shows each part that is 0 or blank.
 13,14,s01-E1b s01-E2a s01-E3a s01-E3b s01-E3c s01-E3d s01-E7a s01-E7b s01-E7c s01-E8a,Groups,10,,Students check the short answers from the board and change nothing. The covered answers are shown one item at a time.
 13,14,s01-E1a s01-E1c s01-E2b s01-E8b,On your own,5,,"Each student rewrites one part that has a circle, a reason first, in a second color."
-14,15,s01-X14a s01-X14b s01-X14c s01-X14d,Warm-up,4,,The first warm-up of unit 2.
+14,15,s01-X14a s01-X14b s01-X14c s01-X14d,Warm-up,3,,The first warm-up of unit 2.
+15,16,s02-X15,Warm-up,5,C,Label one strip “1 meter” and count only its parts.
+16,17,s02-X16,Warm-up,5,D,"Compare the amounts, not the number of pieces."
+17,18,s02-X17,On your own,8,A,Small group. The slips go back at the start of the warm-up.
+18,19,s02-X18,Warm-up,5,B,Ask into how many parts the last meter is cut.
+19,21,s02-X19,Groups,0,,Returned in the folder. A letter on the slip helps to form a group.
+20,21,s02-E2b s02-E2c1 s02-E3a1 s02-E3a2 s02-E3c1,Groups,7,,Students put a check or an x beside each short answer and change nothing. The covered answers are shown one item at a time.
+20,21,s02-E1a s02-E1b s02-E2a s02-E2c2 s02-E3b s02-E3c2,On your own,5,,"Each student rewrites one part that has a circle or an x, a reason first, in a different color. A student with neither fixes the day 19 exit, or adds a labeled drawing to one reason."
+21,22,s02-X21a s02-X21b s02-X21c s02-X21d,Warm-up,4,,The first warm-up of unit 3.
