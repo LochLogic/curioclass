@@ -1018,7 +1018,7 @@ s06-Q146e,“I agree.”,,,I,"Say back the part you agree with, and add one line
 s06-X146a,I agree with you.,,,I,Say the partner’s reason first. Then look at which gate trial it was.
 s06-X146b,Claim: it works for everything. Reason: they did a trial.,,,E,One trial had one condition. Ask which one.
 s06-Q147a,The best result so far.,,,H,"Put that into the line, and read it again."
-s06-Q147d,"Script, 2, a set of signs.",,,H,Actors can hold a script. Put your meaning into the line.
+s06-Q147d,"Script, 1, a set of signs.",,,H,Actors can hold a script. Put your meaning into the line.
 s06-Q147e,The tide record is a script.,,,H,A script holds words to say. Ask what the tide record holds.
 s06-Q147f,Hear the waves with your ears.,,,H,Read the next two sentences. Ask what the sensor does.
 s06-X147a,First: a kind of phone. After: blank.,,,,The first idea can stay. Ask what the fold says.

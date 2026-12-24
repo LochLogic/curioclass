@@ -41,4 +41,4 @@ Other explanations are just as good. A student may explain why the first estimat
 
 ## The record
 
-On your class list, write eight marks beside each name, a to h in order. Copy them onto the sheet in the same order. If a student had a text read aloud, or saw the script in print and never heard it, write *supported*.
+Write the eight marks once, on the sheet, a to h in order. The sheet stays in the reading folder, so it is the record. If a student had a text read aloud, or saw the script in print and never heard it, write *supported* beside the marks.

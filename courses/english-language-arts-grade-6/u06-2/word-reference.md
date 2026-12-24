@@ -36,10 +36,10 @@ teacher_note: Print fifteen copies, one side, for pairs to share on day 147. Day
 
 **script** &nbsp; SKRIPT, *noun*
 
-1. the words that actors or speakers prepare before they speak
-2. a set of signs used for writing a language
+1. a set of signs used for writing a language
+2. the words that actors or speakers prepare before they speak
 
 **system** &nbsp; SIS-tum, *noun*
 
-1. a group of parts that work together
-2. a planned way of doing something
+1. a planned way of doing something
+2. a group of parts that work together

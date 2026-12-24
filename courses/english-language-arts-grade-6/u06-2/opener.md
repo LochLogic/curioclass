@@ -92,7 +92,7 @@ In class, while students work alone, you read ten first drafts on day 143 and fi
 
 The next day begins with a clean copy of the missed ticket, and the new page waits until it's in.
 
-- **Day 142.** The explanation is written in the reading time of days 145 and 146, with a cue from you in between.
+- **Day 142.** The explanation is started on day 145, in the five minutes for the change, and written in the reading time of days 145 and 146, with a cue from you in between.
 - **Day 143.** The student hears the notice again in a minute from you on day 144. The letters are read, and rows 1 to 3 filled, in the reading time on day 145.
 - **Day 144.** The flyer is heard in the reading time on day 145, and rows 4 to 6 are filled then.
 - **Day 145.** The change to the explanation and two notes are made in the reading time on day 146.
