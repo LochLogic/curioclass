@@ -75,7 +75,7 @@ The sky records are for Manhattan in New York City, in 2027. They were worked ou
 - **Ninety small blank cards,** three for each student, for days 77, 80 and 81.
 - **Chart paper,** for day 81.
 - **To copy:** the student pages, the exit tickets, the rounds page and the family letter, with a second copy of side 1 of the day 77 page for each student.
-- **A copy with raised lines,** only if a student needs one: on a spare copy, made twice as large, trace each line with white school glue and let it dry overnight. Make the Sun one large dot and the person one small dot, and fill the lit part of each Moon with glue. Write numbers and names in large print, or in braille if the student reads it, and read the captions aloud. Make it the day before. Send this copy of side 1 home too. Allow about 10 minutes for each side.
+- **A copy with raised lines,** only if a student needs one: on a spare copy, made twice as large, trace each line with white school glue and let it dry overnight. Make the Sun one large dot and the person one small dot, and fill the lit part of each Moon with glue. Write numbers and names in large print, or in braille if the student reads it, and read the captions aloud. Make it the day before. Send the day 77 copy of side 1 home too. Allow about 10 minutes for each side.
 
 ## Safety
 
