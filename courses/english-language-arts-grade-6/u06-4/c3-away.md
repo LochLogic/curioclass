@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: C
 version: draft, not yet taught
 credit: ours
-teacher_note: For a student who takes reserve form B. Print two. Put the card on numbered envelopes. For day 157 work, 1 texts and first leaf, 2 second leaf. For day 158 work, 3 explainer and notes with the explanation sheet. Away on day 157, the first card is taken on day 158 and the second on day 159, both from minute 0. Away on day 158 only, the second card is taken on day 159. Away on both, the first card is taken on day 159, and the second is not taken. A student who still owes the unit 6 paper sits that first, and each card moves one day later. No card starts on day 160, since nobody could mark it in time. The record then says “not seen,” with a note to look at the explanation scores from unit 6. Form B goes back on day 160, in the reading time.
+teacher_note: For a student who takes reserve form B. Print two. Put the card on numbered envelopes. For day 157 work, 1 texts and first leaf, 2 second leaf. For day 158 work, 3 explainer and notes with the explanation sheet. Away on day 157, the first card is taken on day 158 and the second on day 159, both from minute 0. Away on day 158 only, the second card is taken on day 159. Away on both, the first card is taken on day 159, and the second is not taken. A student who still owes the unit 6 paper sits that first, and each card moves one day later. No card starts on day 160, since nobody could mark it in time. The record then says “not seen,” with the eight marks copied beside it from the student's day 142 explanation sheet, since that sheet goes home. Form B goes back on day 160: the leaves at the start of class, and the explanation when the class gets theirs.
 ---
 # Your directions for today
 

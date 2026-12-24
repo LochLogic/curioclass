@@ -12,9 +12,9 @@ Name ______________________________ &nbsp;&nbsp; Date ______________
 
 **I can explain a new instrument to someone who has never seen it.**
 
-Explain the instrument to Owen. Tell what it does, how it works and what it can't tell.
+Explain the instrument to Owen in your own words. Tell what it does, how it works and what it can't tell.
 
-Owen is nine and has just joined a weather club. Owen has never heard of this instrument. Aim for ten to fifteen lines. A heading or a labeled sketch is fine if it helps Owen, and you don't have to have one.
+Owen is nine and has just joined a weather club. Owen has never heard of this instrument. Aim for ten to fifteen lines. A heading or a labeled picture is fine if it helps Owen, and you don't have to have one.
 
 - Name the instrument at the start, and give each new idea its own place.
 - Use at least three true facts that help your reader understand.

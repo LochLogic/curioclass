@@ -8,7 +8,7 @@ teacher_note: Form B, second card. Reserve: keep it sealed for a student who mis
 ---
 # A Rod That Feels the Ice
 
-**1.** Freezing rain falls as water and turns to ice on the cold things it touches. At night its start is easy to miss. Many airport weather stations use a freezing rain sensor. A sensor is a device that notices a change. This one notices ice as it builds up, which is called accretion (uh-KREE-shun).
+**1.** Rain that becomes ice when it lands on something cold is called freezing rain. At night its start is easy to miss. Many airport weather stations use a freezing rain sensor. A sensor is a device that notices a change. This one notices ice as it builds up, which is called accretion (uh-KREE-shun).
 
 **2.** Its main part is a small rod that stands straight up. Electricity makes the rod vibrate, or shake back and forth very fast. The shaking is too small to see. When rain freezes on it, the rod gets heavier and vibrates more slowly. The instrument measures that change. A bigger change means thicker ice.
 
@@ -26,5 +26,5 @@ teacher_note: Form B, second card. Reserve: keep it sealed for a student who mis
 
 **From a National Weather Service news page about winter weather**
 
-- Ice a quarter of an inch thick is enough to break branches and pull down power lines.
-- In a strong wind, thinner ice can do it.
+- Trees and power lines are in danger once the ice on them is a quarter inch thick.
+- On a windy day, less ice can do it.

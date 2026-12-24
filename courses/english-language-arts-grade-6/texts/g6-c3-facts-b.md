@@ -25,8 +25,8 @@ assessment_form: "B"
 
 **From a National Weather Service news page about winter weather**
 
-- Ice a quarter of an inch thick is enough to break branches and pull down power lines.
-- In a strong wind, thinner ice can do it.
+- Trees and power lines are in danger once the ice on them is a quarter inch thick.
+- On a windy day, less ice can do it.
 <!-- reading-text:end -->
 
 ## Teaching notes

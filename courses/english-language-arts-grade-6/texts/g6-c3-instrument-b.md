@@ -5,7 +5,7 @@ author: "Curio Class"
 year: 2026
 kind: "informational"
 form: "explainer"
-word_count: 199
+word_count: 198
 use: "Course check 3, form B, for a student who missed day 158."
 days: "159 (reserve form)"
 edition: "Curio Class 2026"
@@ -17,7 +17,7 @@ assessment_form: "B"
 <!-- reading-text:start -->
 # A Rod That Feels the Ice
 
-**1.** Freezing rain falls as water and turns to ice on the cold things it touches. At night its start is easy to miss. Many airport weather stations use a freezing rain sensor. A sensor is a device that notices a change. This one notices ice as it builds up, which is called accretion (uh-KREE-shun).
+**1.** Rain that becomes ice when it lands on something cold is called freezing rain. At night its start is easy to miss. Many airport weather stations use a freezing rain sensor. A sensor is a device that notices a change. This one notices ice as it builds up, which is called accretion (uh-KREE-shun).
 
 **2.** Its main part is a small rod that stands straight up. Electricity makes the rod vibrate, or shake back and forth very fast. The shaking is too small to see. When rain freezes on it, the rod gets heavier and vibrates more slowly. The instrument measures that change. A bigger change means thicker ice.
 
