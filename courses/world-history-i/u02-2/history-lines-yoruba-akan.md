@@ -13,7 +13,7 @@ We wrote these lines from what scholars say. Keep this sheet in your folder, beh
 
 ## Yoruba
 
-The Yoruba live in southwest Nigeria, in Benin and in Togo. Scholars write that followers of Yoruba religion honor a high god, Olodumare, also called Olorun, and many orisa. Families honor their ancestors, who guard the family. Not every Yoruba person follows this religion. Jacob Olupona, a Yoruba scholar, is Christian, and says that many Christians and Muslims in Africa also take part in older ways. The orisa honored most differ from town to town. A babalawo knows Ifa by heart.
+The Yoruba live in southwest Nigeria, in Benin and in Togo. Scholars write that followers of Yoruba religion honor a high god, Olodumare, also called Olorun, and many orisa. They also honor their ancestors, and say that the ancestors guard the family. Not every Yoruba person follows this religion. Jacob Olupona, a Yoruba scholar, is Christian, and says that many Christians and Muslims in Africa also take part in older ways. The orisa honored most differ from town to town. A babalawo knows Ifa by heart.
 
 ## Akan
 

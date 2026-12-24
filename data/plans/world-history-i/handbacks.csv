@@ -92,3 +92,9 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s02-X21b,own,0,M,"day 21 exit: what an interview can date, inside the X21 repair"
 22,23,s02-X22,own,5,Y,day 22 exit: kept and changed; error Q is met in the same group. Section 2.3 sets the part
 22,23,s02-X22b,own,0,E,"day 22 exit: what two cases cannot show, inside the X22 repair"
+23,24,s02-X23,own,5,D,day 23 exit: what an arrow can show; an arrow turned around is met in the same group
+23,24,s02-X23b,own,0,H,"day 23 exit: support is not first arrival, inside the X23 repair"
+24,25,s02-X24,own,5,D,day 24 exit: land taken is not people converted; one word for a whole faith is met in the same group
+24,25,s02-X24b,own,0,C,"day 24 exit: what 1054 marks, inside the X24 repair"
+25,26,s02-X25,own,5,X,day 25 exit: why one route; section 2.4 sets the part
+25,26,s02-X25b,own,0,F,"day 25 exit: a link each way, inside the X25 repair"
