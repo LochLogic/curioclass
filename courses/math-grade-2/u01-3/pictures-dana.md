@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 1.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Move wide slips or draw marks to reconstruct one start at a time. Rejoin the proposed parts during Model.
+teacher_note: Move wide slips or draw marks to reconstruct one start at a time. Rejoin the proposed parts during Together.
 ---
 # Dana’s paper tabs
 

@@ -778,9 +778,9 @@ s01-P11-9,12,9+3,12,E,Adds the two bars instead of matching them.
 s01-P11-10,18,9+6+3,18,x,Gives the whole instead of the part that is not beans.
 s01-P11-11,9,6+3,9,E,Adds the two bars instead of matching them.
 s01-P12-5,16,9+7,16,E,Joins the two bars instead of matching them.
-s01-P12-6,7,4+3,7,E,Joins the two bars instead of matching them.
+s01-P12-6,2,3-1,2,D,Reads the bugs bar from tick 1 as 2 cells.
 s01-P12-7,13,9+4,13,E,Joins the two bars instead of matching them.
-s01-P12-7,6,9-(4-1),6,D,Reads the hearts bar from tick 1 as 3 cells.
+s01-P12-7,6,9-(4-1),6,D,Reads the birds bar from tick 1 as 3 cells.
 s01-P12-8,9 + 4 = 13,9+4,13,E,Writes a total for a comparison.
 s01-P12-9,10,7+3,10,E,Joins the two bars instead of matching them.
 s01-P12-10,11,7+4,11,E,Joins the two bars instead of matching them.

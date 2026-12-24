@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 1.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Align ruled strips at zero, turn them together and then remove the grid. Then fill the missing label on the unruled tape.
+teacher_note: Align ruled strips at zero, turn them together and then remove the grid. Then put a square on the extra of the unruled tape.
 ---
 # Bar and tape practice
 
