@@ -584,26 +584,26 @@ math-grade-5,u06-1,79,case,s06-X79 wire strips of 0.007 and 0.07 meter,"Reserved
 math-grade-5,u06-1,80,case,s06-X80 grid for 0.264,"Reserved exit, day 80. Two hundred sixty-four thousandths.",written,
 math-grade-5,u06-1,81,case,s06-X81 expanded form of 52.406,"Reserved exit, day 81. The 0 tells that there are no hundredths.",written,
 math-grade-5,u06-1,82,case,s06-X82 the two 3s in 5.338,"Reserved exit, day 82. 0.3, 30 weights, 10 and 1/10.",written,
-math-grade-5,u06-2,,term,first place that differs,Day 83. Start at the left and stop at the first place where the digits are not the same.,planned,yes
-math-grade-5,u06-2,,term,round,"review of math-grade-4 u05-2 day 66 [round]. Now to tenths and hundredths, days 85 and 86.",planned,no
-math-grade-5,u06-2,,term,halfway,"review of math-grade-4 u05-2 day 67 [halfway]. The middle of two neighbors; a halfway number rounds up, day 86.",planned,no
-math-grade-5,u06-2,,term,nearest tenth,Day 85. The nearer of the two tenths on each side; 9.0 and 6.0 keep the 0.,planned,yes
-math-grade-5,u06-2,,term,nearest hundredth,Days 85 and 86. The nearer of the two hundredths on each side.,planned,yes
-math-grade-5,u06-2,,notation,Zeros at the end of a decimal,review of math-grade-4 u04-2 day 49 [Decimals to hundredths]. 0.4 = 0.400 on day 83.,planned,
-math-grade-5,u06-2,,model,place-value-chart,review of math-grade-5 u05-1 day 59 [place-value-chart]. Students write the column names on day 83; not supplied from day 84.,planned,
-math-grade-5,u06-2,,model,number-line,"review of math-grade-5 u02-1 day 17 [number-line]. Zoomed to thousandths on day 84, with a marked middle on day 85, and only ends and a middle on day 86.",planned,
-math-grade-5,u06-2,,material,Line sheet,"Side 2 of the page in a sheet protector: empty lines of ten and twenty steps on days 84 and 85, ends and a middle on day 86. Away for exits.",planned,
-math-grade-5,u06-2,,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 83 to 86.",planned,
-math-grade-5,u06-2,,skill,Compare decimals by the first place that differs,Day 83. A symbol and a reason with a place unit.,planned,
-math-grade-5,u06-2,,skill,Name the two neighbors and the halfway number,"Days 85 and 86. For tens, ones, tenths and hundredths.",planned,
-math-grade-5,u06-2,,investigation,First Place That Differs,"Day 83. Three pairs in charts, 4.715 and 4.9, every number equal to 3.2, and a repair of 0.149 and 0.15. MP6.",planned,
-math-grade-5,u06-2,,investigation,Zoom In,"Day 84. 5.123 and 5.128, a line for 0.416, 6.04 and 6.1, and a repair of 0.129 and 0.13.",planned,
-math-grade-5,u06-2,,investigation,Coin Bags,"Day 85. Five pretend coins sorted by the nearest tenth: 1.913, 1.948, 2.104, 2.139 and 1.867 grams.",planned,
-math-grade-5,u06-2,,investigation,Between Two,"Day 86. 4.137, 0.918 and 12.5 on lines, 15.492 and 38.951 to four places, numbers that round to 2.5, and a repair of 1.946.",planned,
-math-grade-5,u06-2,,case,Two ribbons of 0.4 and 0.385 meter,"Day 83 opening, invented. The longer decimal is the shorter ribbon.",planned,
-math-grade-5,u06-2,,case,Zoom from 0 to 1 down to 0.143 and 0.15,"Day 84 opening. Three lines, each one a tenth of the line above.",planned,
-math-grade-5,u06-2,,case,A game coin of 1.382 grams,"Day 85 opening, invented. A pretend game piece, not old money. 1 gram and 1.4 grams.",planned,
-math-grade-5,u06-2,,case,s06-X83 two pairs with 7.63,"Reserved exit, day 83. 7.63 > 7.603 and 7.630 = 7.63, with place units.",planned,
-math-grade-5,u06-2,,case,s06-X84 line from 0.87 to 0.89,"Reserved exit, day 84. 0.872 < 0.88, and a claim about more digits.",planned,
-math-grade-5,u06-2,,case,s06-X85 game coins of 2.742 and 2.768 grams,"Reserved exit, day 85. 3 and 3; 2.7 and 2.8; the tenths.",planned,
-math-grade-5,u06-2,,case,s06-X86 rounding 8.965,"Reserved exit, day 86. 9, 9.0 and 8.97; halfway 8.965.",planned,
+math-grade-5,u06-2,83,term,first place that differs,Day 83. Start at the left and stop at the first place where the digits are not the same.,written,yes
+math-grade-5,u06-2,85,term,round,"review of math-grade-4 u05-2 day 66 [round]. Now to tenths and hundredths, days 85 and 86.",written,no
+math-grade-5,u06-2,85,term,halfway,"review of math-grade-4 u05-2 day 67 [halfway]. The middle of two neighbors; a halfway number rounds up, day 86.",written,no
+math-grade-5,u06-2,85,term,nearest tenth,Day 85. The nearer of the two tenths on each side; 9.0 and 6.0 keep the 0.,written,yes
+math-grade-5,u06-2,85,term,nearest hundredth,Days 85 and 86. The nearer of the two hundredths on each side.,written,yes
+math-grade-5,u06-2,83,notation,Zeros at the end of a decimal,review of math-grade-4 u04-2 day 49 [Decimals to hundredths]. 0.4 = 0.400 on day 83.,written,
+math-grade-5,u06-2,83,model,place-value-chart,review of math-grade-5 u05-1 day 59 [place-value-chart]. Students write the column names on day 83; not supplied from day 84.,written,
+math-grade-5,u06-2,84,model,number-line,"review of math-grade-5 u02-1 day 17 [number-line]. Zoomed to thousandths on day 84, with a marked middle on day 85, and only ends and a middle on day 86.",written,
+math-grade-5,u06-2,84,material,Line sheet,"Side 2 of the page in a sheet protector: empty lines of ten and twenty steps on days 84 and 85, ends and a middle on day 86. Away for exits.",written,
+math-grade-5,u06-2,83,routine,Show each answer on paper,"review of math-grade-5 u05-1 day 57 [Show each answer on paper]. Together, days 83 to 86.",written,
+math-grade-5,u06-2,83,skill,Compare decimals by the first place that differs,Day 83. A symbol and a reason with a place unit.,written,
+math-grade-5,u06-2,85,skill,Name the two neighbors and the halfway number,"Days 85 and 86. For tens, ones, tenths and hundredths.",written,
+math-grade-5,u06-2,83,investigation,First Place That Differs,"Day 83. Three pairs in charts, 4.715 and 4.9, every number equal to 3.2, and a repair of 0.149 and 0.15. MP6.",written,
+math-grade-5,u06-2,84,investigation,Zoom In,"Day 84. 5.123 and 5.128, a line for 0.416, 6.04 and 6.1, and a repair of 0.129 and 0.13.",written,
+math-grade-5,u06-2,85,investigation,Coin Bags,"Day 85. Five pretend coins sorted by the nearest tenth: 1.913, 1.948, 2.104, 2.139 and 1.867 grams.",written,
+math-grade-5,u06-2,86,investigation,Between Two,"Day 86. 4.137, 0.918 and 12.5 on lines, 15.492 and 38.951 to four places, numbers that round to 2.5, and a repair of 1.946.",written,
+math-grade-5,u06-2,83,case,Two ribbons of 0.4 and 0.385 meter,"Day 83 opening, invented. The longer decimal is the shorter ribbon.",written,
+math-grade-5,u06-2,84,case,Zoom from 0 to 1 down to 0.143 and 0.15,"Day 84 opening. Three lines, each one a tenth of the line above.",written,
+math-grade-5,u06-2,85,case,A game coin of 1.382 grams,"Day 85 opening, invented. A pretend game piece, not old money. 1 gram and 1.4 grams.",written,
+math-grade-5,u06-2,83,case,s06-X83 two pairs with 7.63,"Reserved exit, day 83. 7.63 > 7.603 and 7.630 = 7.63, with place units.",written,
+math-grade-5,u06-2,84,case,s06-X84 line from 0.87 to 0.89,"Reserved exit, day 84. 0.872 < 0.88, and a claim about more digits.",written,
+math-grade-5,u06-2,85,case,s06-X85 game coins of 2.742 and 2.768 grams,"Reserved exit, day 85. 3 and 3; 2.7 and 2.8; the tenths.",written,
+math-grade-5,u06-2,86,case,s06-X86 rounding 8.965,"Reserved exit, day 86. 9, 9.0 and 8.97; halfway 8.965.",written,

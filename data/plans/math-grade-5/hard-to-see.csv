@@ -81,3 +81,7 @@ day,idea,kind,note
 80,"One shaded amount has several names, and only the size of the counted part changes.",picture is enough,"One shaded grid, counted in columns, squares and strips, shows it."
 81,"A digit tells how many, and its place tells of what.",picture is enough,A chart with one digit in each column shows it.
 82,"Ten of a smaller unit make one of the next, so the two directions are 10 and 1/10.",moves,"Trading one tenth for ten hundredths, with both pans still level, shows it."
+83,All the smaller places together cannot make up for one more of a larger place.,picture is enough,"A chart that lines up the units, with 85 thousandths beside one tenth, shows it."
+84,"Zooming in makes a step look larger, but the whole and the size of a thousandth stay the same.",moves,"Going from a line of tenths to hundredths to thousandths, one piece at a time, shows where the small steps sit."
+85,Two different masses can have the same rounded number.,picture is enough,Two points on one line that are nearer to the same mark show it.
+86,The two neighbors and the middle change when the place changes.,many tries,"One number rounded to several places, with a new line each time, shows it."

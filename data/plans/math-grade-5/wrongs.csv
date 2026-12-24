@@ -713,3 +713,26 @@ s06-X82,1/10 in the first blank of (b),,,A,Trades the two comparisons.
 s06-X82,10 in the second blank of (b),,,A,Trades the two comparisons.
 s06-X82,Ten tenths make one hundredth,,,A,Trades the two places.
 s06-X81,"5 or 2 with any other place unit, such as 5 × 100, 5 × 1 or 2 × 10",,,B,Uses the wrong place unit.
+s06-X83,< for the first pair,,,D,Takes the longer number as the greater one.
+s06-X83,= for the first pair,,,C,Drops the zero inside the number.
+s06-X83,> for the second pair,,,E,Lets the last zero add to the value.
+s06-X83,"7.603 is longer, or 603 is more than 63",,,D,Takes the longer number as the greater one.
+s06-X83,"The 0 does not count, for the first pair",,,C,Drops the zero inside the number.
+s06-X83,3 tenths are more than 0 tenths,,,B,Uses the wrong place unit.
+s06-X83,"The last 0 makes it more, 7.630 is longer, or 630 is more than 63",,,E,Lets the last zero add to the value.
+s06-X83,Zero more hundredths,,,B,Uses the wrong place unit.
+s06-X84,"0.872 at the place for 0.88, or to the right of it",,,D,Takes the longer number as the greater one.
+s06-X84,0.88 on the eighth mark,,,B,Counts thousandths as hundredths.
+s06-X84,Yes,,,D,Takes the longer number as the greater one.
+s06-X84,0.872 > 0.88,,,D,Takes the longer number as the greater one.
+s06-X84,"It has more digits, or 872 is more than 88",,,D,Takes the longer number as the greater one.
+s06-X84,8 tenths are more than 7 tenths,,,B,Uses the wrong place unit.
+s06-X85,"2 for either coin, to the nearest whole gram",,,F,Drops the last digits.
+s06-X85,2.7 for 2.768,,,F,Drops the last digits.
+s06-X85,"The coins are the same, with or without “neither”",,,H,Takes equal rounded numbers as equal masses. First look at the student’s own rounded numbers.
+s06-X85,"Both round to 3, so the coins are the same",,,H,Takes equal rounded numbers as equal masses.
+s06-X86,8 for the whole number,,,F,Drops the last digits.
+s06-X86,8.9 for the tenth,,,F,Drops the last digits.
+s06-X86,8.96 for the hundredth,,,F,Drops the last digits.
+s06-X86,"8.9 and 9.0, with or without 8.95",,,G,Names the neighbors of the wrong place.
+s06-X86,I dropped the 5,,,F,Drops the last digits.
