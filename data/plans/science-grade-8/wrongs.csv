@@ -383,3 +383,372 @@ s02-P46-2,"The same mistake, in the new case.",,,,Shows that the repair did not 
 s03-R1,The comb is a magnet.,,,,Calls the second pull magnetic. Repaired on day 48.
 s03-R2,The ball falls at one speed.,,,,Leaves out the change in speed. Repaired on day 48.
 s03-R3,The fan makes its own energy.,,,,Leaves out the cell. Repaired on day 48.
+s03-P47-1,The speaker blows air to your ear.,,,,Sends the air across the room. Goes back to day 39. No unit 3 letter.
+s03-P47-1,It gets loud.,,,,Names the sound and not a motion. No unit 3 letter.
+s03-P47-2,2 is the magnet and 4 is the coil.,,,,Changes places between the two parts. The coil is wound on the tube that joins the cone. No unit 3 letter.
+s03-P47-2,3 is a wire.,,,,Fills the gap with a part. No unit 3 letter.
+s03-P47-3,The electricity pulled the coil.,,,,Writes an idea in the table and not something seen. No unit 3 letter.
+s03-P47-3,The coil hit the magnet and bounced.,,,A,Reports a touch. A strip of paper went through the gap.
+s03-P47-4,The arrow starts on the magnet and points to the coil.,,,,Draws the force on the other object. Ask which thing we saw move. No unit 3 letter.
+s03-P47-4,"There is no arrow, because nothing touches the coil.",,,A,Leaves out a force that acts across a gap.
+s03-P47-5,The coil touches the magnet when the current is on.,,,A,Closes the gap.
+s03-P47-5,The arrow is there in both drawings.,,,,Shows a force with no current. No unit 3 letter.
+s03-P47-6,The coil moved because it wanted to reach the magnet.,,,,Gives no cause. Ask what changed just before it moved. No unit 3 letter.
+s03-P47-6,The magnet must have touched it.,,,A,Needs contact.
+s03-X47,The coil touches the magnet and drags it.,,,A,Closes the gap.
+s03-X47,The arrow is on the coil and points to the magnet.,,,,"Comment: Which thing is pulled, and which way? No unit 3 letter."
+s03-X47,The arrow is on the magnet and points away from the coil.,,,,"Comment: Which thing is pulled, and which way? No unit 3 letter."
+s03-P48-1,The car makes its energy when it starts.,,,,Starts the energy in the car. Goes back to day 14. No unit 3 letter.
+s03-P48-1,The energy is gone after the launch.,,,,Loses the energy. No unit 3 letter.
+s03-P48-2,"The back of the card is copied, with no try first.",,,,Copies before trying. No unit 3 letter.
+s03-P48-3,The spoon is a magnet now.,,,,Takes a charged thing for a magnet. No unit 3 letter.
+s03-P48-3,There is an arrow on the tissue only.,,,,Leaves out the force on the spoon. No unit 3 letter.
+s03-P48-4,The arrow points to the bottom of the page.,,,,Takes down for the bottom of the page. No unit 3 letter.
+s03-P48-4,The coin falls at one speed.,,,,Leaves the force out of the change in speed. No unit 3 letter.
+s03-P48-5,The buzzer makes the energy.,,,D,Starts the energy in the device.
+s03-P48-5,The energy is used up in the buzzer.,,,,Loses the energy at the end of the path. No unit 3 letter.
+s03-X48,"It goes straight down, because the magnet is not touching it.",,,A,Leaves out the force across the gap.
+s03-X48,It moves to the left.,,,,"Comment, if both arrows are right: Which of your two arrows did you leave out? “It moves down” gets the same one. No unit 3 letter."
+s03-X48,It moves down and to the left at one speed.,,,,Leaves the forces out of the change in speed. No unit 3 letter.
+s03-P49-1,"Nothing more. They go up together, so one causes the other.",,,,Takes a match for a cause. No unit 3 letter.
+s03-P49-1,A longer graph.,,,,Asks for more of the same match. No unit 3 letter.
+s03-P49-2,"We do not need the switch off, because nothing happens.",,,E,Sees no use in a trial to compare with.
+s03-P49-2,Change the switch and the gap.,,,B,Changes two things.
+s03-P49-3,It moved.,,,,Gives no distance and no direction. No unit 3 letter.
+s03-P49-3,"2 centimeters, with no direction.",,,,Leaves out which way. No unit 3 letter.
+s03-P49-4,The coil rests on the magnet.,,,A,Closes the gap.
+s03-P49-5,Row 2 shows it.,,,E,"Uses one trial, with nothing to compare."
+s03-P49-5,The coil touched the magnet for a moment.,,,A,Needs contact.
+s03-P49-6,Nothing else could have moved it.,,,E,Stops at one cause.
+s03-P49-6,A draft. We would switch it on again.,,,,The test does not look for the draft. No unit 3 letter.
+s03-X49,The coil touched it and pushed it.,,,A,Needs contact.
+s03-X49,Trial 2 is enough.,,,E,"Uses one trial, with nothing to compare."
+s03-X49,Trials 2 and 4.,,,,Comment: The current is on in both. What do you compare it with? No unit 3 letter.
+s03-X49,Trials 1 and 3.,,,,Comment: Was the current ever on? No unit 3 letter.
+s03-P50-1,36 vibrations in one second.,,,,Multiplies. Goes back to day 34. No unit 3 letter.
+s03-P50-1,12 vibrations in one second.,,,,Leaves out the 3 seconds. No unit 3 letter.
+s03-P50-2,"Try a bigger magnet, closer, and see if it pulls more.",,,B,Changes two things.
+s03-P50-2,Why do speakers work?,,,,Has nothing to change or measure. No unit 3 letter.
+s03-P50-3,"Brass key, pull, because it is metal.",,,,Writes the guess as a result. Test the key again. No unit 3 letter.
+s03-P50-3,"The coil, push.",,,,Expects a force with no current. No unit 3 letter.
+s03-P50-4,They are all metal.,,,,Leaves out the foil and the key. No unit 3 letter.
+s03-P50-4,They are all shiny.,,,,Uses a look and not a material. No unit 3 letter.
+s03-P50-5,The coil is broken.,,,,Takes “nothing seen” for a fault. No unit 3 letter.
+s03-P50-5,The magnet always pulls the coil.,,,,Does not fit the last row of the table. No unit 3 letter.
+s03-X50,Does a bigger object move more when the magnet is closer? She tests the spoon far away and the bead close up.,,,B,Changes the object and the distance.
+s03-X50,What is magnetism made of?,,,,Comment: What could Rosa do to find out? No unit 3 letter.
+s03-P51-1,The arrow on the light cart is longer.,,,,Takes a bigger change in motion for a bigger force. Goes back to day 10. No unit 3 letter.
+s03-P51-1,There is an arrow on the light cart only.,,,,Leaves out the force on the heavy cart. No unit 3 letter.
+s03-P51-2,"N and N, came closer.",,,,"Reads an end wrong. Check the marks, and test it again. No unit 3 letter."
+s03-P51-2,It moved.,,,,Gives no direction. No unit 3 letter.
+s03-P51-3,"There is no arrow on the block’s magnet, because it did not move.",,,,Leaves out a force because nothing moved. No unit 3 letter.
+s03-P51-3,"There are no arrows, because the magnets never touched.",,,A,Needs contact.
+s03-P51-4,The compass showed how strong the coil is.,,,,Reads a direction as a strength. No unit 3 letter.
+s03-P51-4,Nothing happened with the cell turned around.,,,,Leaves out a direction. Check the clip and test once more. No unit 3 letter.
+s03-P51-5,Magnets always attract.,,,,Leaves out two of the four tests. No unit 3 letter.
+s03-P51-5,The bigger end wins.,,,,Uses size. The magnets are alike. No unit 3 letter.
+s03-P51-6,They are the same.,,,,Gives no difference. No unit 3 letter.
+s03-P51-6,The coil pulls only if it touches.,,,A,Needs contact.
+s03-P51-7,Both arrows start on the coil.,,,,Puts two forces on one object. No unit 3 letter.
+s03-P51-7,"The arrow on the magnet is left out, because the magnet stays still.",,,,Takes “no motion” for “no force.” No unit 3 letter.
+s03-X51,"They do nothing, because they do not touch.",,,A,Needs contact.
+s03-X51,"They attract, because they stay near each other.",,,,Comment: What would the top ring do if nothing pushed it up? No unit 3 letter.
+s03-X51,The arrow on the top ring is the only arrow.,,,,Leaves out the force on the bottom ring. No unit 3 letter.
+s03-P52-1,The energy is used up.,,,,Loses the energy. The unit comes back to this on day 74. No unit 3 letter.
+s03-P52-1,The energy goes back into the cart.,,,,Gives no warming. No unit 3 letter.
+s03-P52-2,It sped up at the end of the lane.,,,,"For like ends, the cart speeds up near the fixed magnet and slows after that. No unit 3 letter."
+s03-P52-2,It rolled because we pushed it.,,,,"The cart is let go, and not pushed. Test it again. No unit 3 letter."
+s03-P52-3,"The motion energy goes up, and the stored energy stays the same.",,,D,Lets motion energy grow with no other change.
+s03-P52-3,The loop is around the cart only.,,,,Puts the stored energy in one magnet. The unit comes back to this on day 72. No unit 3 letter.
+s03-P52-4,The magnet made the motion energy.,,,D,Lets motion energy start from nothing.
+s03-P52-4,Nothing went down.,,,D,Leaves out the stored energy.
+s03-P52-5,The magnet is the source.,,,,"The magnet was there with the switch off, and nothing moved. No unit 3 letter."
+s03-P52-5,The coil makes its own energy.,,,D,Starts the energy in the coil.
+s03-X52,The coils touch when they move.,,,A,Needs contact.
+s03-X52,The coils make the energy themselves.,,,D,Lets motion energy start from nothing.
+s03-X52,Cards 1 and 3 show what the switches do.,,,,Comment: What else was changed on card 3? No unit 3 letter.
+s03-X52,From the current.,,,,Nearly there. Comment: What supplies the current? No unit 3 letter.
+s03-X52,From the stored energy of the two coils.,,,,"Nearly there. Comment: With both switches off, nothing moved. What did the switches connect? No unit 3 letter."
+s03-P53-1,"Ana saw it, because the frogs are gone.",,,E,Takes one change for proof of its cause. Goes back to day 3.
+s03-P53-1,Find out how many fish there are.,,,,Asks for a fact that could not make the idea weaker. No unit 3 letter.
+s03-P53-2,Row 2 is enough.,,,E,Uses one row. Ask what the cardboard did to the air from the fan.
+s03-P53-2,"Yes, because the fan moved the cart too.",,,,Takes the same motion for the same cause. No unit 3 letter.
+s03-P53-2,The cardboard blocks the pull.,,,A,The cart still rolled in row 2.
+s03-P53-3,Put the compass at the two ends.,,,,Leaves out the space beside the magnet. No unit 3 letter.
+s03-P53-3,We do not need a trial with no magnet.,,,E,Has nothing to compare.
+s03-P53-4,The field stops at the cardboard.,,,A,Row 2 shows that the pull goes through.
+s03-P53-4,There is an arrow on the cart only.,,,,Leaves out the force on the fixed magnet. No unit 3 letter.
+s03-P53-5,"The magnet is strong, so it pulled the cart.",,,,Gives no row and no reason about air. No unit 3 letter.
+s03-P53-5,The cardboard proves that there is no air.,,,,There is still air on both sides of the sheet. No unit 3 letter.
+s03-X53,The magnet must touch the nut to move it.,,,A,Needs contact.
+s03-X53,Air gets through the wood and moves the nut.,,,,Still uses air. The shelf has no holes. No unit 3 letter.
+s03-X53,The magnet does not touch the nut.,,,,Comment on (a): Leo does not say that they touch. What does he say moves the nut? No unit 3 letter.
+s03-X53,The field stops at the shelf.,,,A,Comment: How does the pull get to the nut?
+s03-P54-1,"The air only, because sound cannot go through a wall.",,,,Leaves out travel through a solid. Goes back to day 37. No unit 3 letter.
+s03-P54-2,We put the compass near the magnet and looked.,,,,Another class could not repeat it. No unit 3 letter.
+s03-P54-3,Every arrow points to the magnet.,,,,Thinks that a needle points to the magnet from everywhere. No unit 3 letter.
+s03-P54-3,"There are no stars, because the arrows come from the printed record.",,,,"The test is not done yet. The student chooses dots, a groupmate moves the compass, and those arrows get a star. No unit 3 letter."
+s03-P54-4,They all point to the magnet.,,,,Ask what the needle did beside the middle of the magnet. No unit 3 letter.
+s03-P54-5,"No, because there is a gap.",,,,"Answers the other question. Ask what the magnet lies on, and what the compass lies on. No unit 3 letter."
+s03-P54-6,We could make mistakes.,,,,"Names no weakness. Ask which arrow, and why. No unit 3 letter."
+s03-P54-6,"Nothing is wrong, because the needle turned.",,,E,Stops at one cause.
+s03-P54-7,Use a stronger magnet and a new compass.,,,B,Changes two things.
+s03-P54-8,We moved the magnet and used a new compass.,,,B,Changes two things.
+s03-P54-9,It worked.,,,,Gives no arrows and no meaning. No unit 3 letter.
+s03-X54,"No, because the needles turned, so something touched them.",,,A,Needs contact.
+s03-X54,All four arrows point to the magnet.,,,,Thinks that a needle points to the magnet from everywhere. No unit 3 letter.
+s03-X54,All four arrows are turned the wrong way.,,,,Comment: Which end of the magnet does the marked end of the needle point away from? No unit 3 letter.
+s03-X54,The wall and the floor join the clamp to the table.,,,,Comment: Good thinking. Is there still an open gap at the needle? No unit 3 letter.
+s03-P55-1,The median is 3.,,,,"Takes the middle one in the list, with no order. Goes back to day 20. No unit 3 letter."
+s03-P55-1,"The range is 3 to 9, so it is fine.",,,,Does not see that the results are far apart. No unit 3 letter.
+s03-P55-2,The arrows stay the same.,,,,Thinks that the arrow shows the place and not the ends of the magnet. No unit 3 letter.
+s03-P55-2,Only the arrow at the end turns.,,,,Leaves out the arrow beside the middle. No unit 3 letter.
+s03-P55-3,I was right.,,,,Does not say what the needles did. No unit 3 letter.
+s03-P55-4,None. We fixed it.,,,E,Takes one repair for proof.
+s03-X55,"Nothing is wrong, because the needle showed the direction.",,,E,Takes one reading for proof.
+s03-X55,Move the headphones and use a stronger magnet.,,,B,Changes two things.
+s03-X55,Move the headphones.,,,,Nearly there. Comment: How will Dana know that it helped? No unit 3 letter.
+s03-X55,Be careful.,,,,Names no weakness and no change. No unit 3 letter.
+s03-P56-1,"8 newtons, and then 10 newtons.",,,,Adds pushes that point opposite ways. Goes back to day 9. No unit 3 letter.
+s03-P56-1,2 newtons.,,,,Leaves out the direction. No unit 3 letter.
+s03-P56-2,The box is left empty.,,,,Ask which way a needle would point close to one magnet. No unit 3 letter.
+s03-P56-3,"Two arrows are drawn at one dot, one for each magnet.",,,,One needle shows one direction. The two magnets make one field together. No unit 3 letter.
+s03-P56-4,The arrows still go straight across.,,,,Copies map 1. Read dots 3 and 8 again. No unit 3 letter.
+s03-P56-5,The pair with N facing N would pull together.,,,,Goes back to the rule from day 51. No unit 3 letter.
+s03-P56-6,"Each magnet has its own field, and they do not change each other.",,,,Keeps two fields that ignore each other. Ask how a needle could point in two directions. No unit 3 letter.
+s03-X56,"Picture B, because the arrows go to both boxes.",,,,Comment: Do the arrows in B go from one box to the other? No unit 3 letter.
+s03-X56,It depends on which ends face each other.,,,,Nearly there. Comment: What does the field look like each time? No unit 3 letter.
+s03-X56,"Sometimes it goes straight, and sometimes it bends.",,,,Nearly there. Comment: When does it bend? No unit 3 letter.
+s03-P57-1,Cold goes from the coin into the pack.,,,,Turns the energy path around. No unit 3 letter.
+s03-P57-1,The particles in the coin get bigger.,,,,Changes the particles and not their motion. Goes back to day 16. No unit 3 letter.
+s03-P57-2,"Line 2, because it has no air.",,,,Takes a prediction for a result. No unit 3 letter.
+s03-P57-2,Both lines.,,,,"Line 2 comes from a model, and nobody tested it. No unit 3 letter."
+s03-P57-3,Energy comes in from the cell in both systems.,,,,"In the second system, the cell is inside. No unit 3 letter."
+s03-P57-3,The magnet gives the energy.,,,D,"The energy comes from the cell, with the current."
+s03-P57-4,The field is a wall between the coil and the magnet.,,,,A field is not a thing in the gap. It is where the magnet can push or pull. No unit 3 letter.
+s03-P57-4,An energy arrow starts in the magnet.,,,D,The energy comes from the cell.
+s03-P57-5,The electricity pushes the coil.,,,,Leaves out the field. No unit 3 letter.
+s03-P57-5,The magnet touches the coil for a moment.,,,A,Needs contact.
+s03-X57,The magnet hits the weight.,,,A,Needs contact.
+s03-X57,The magnet makes the energy.,,,D,Lets energy start in the magnet.
+s03-X57,"The coil has a field, so the magnet moves it.",,,,Nearly there. Comment: Why does it come back? No unit 3 letter.
+s03-X57,The field goes out.,,,,Comment on (b): What gains energy outside your system? No unit 3 letter.
+s03-P58-1,"2 joules, because the speed is the same.",,,,Leaves out the mass. Goes back to day 12. No unit 3 letter.
+s03-P58-1,18 joules.,,,,Squares the mass. No unit 3 letter.
+s03-P58-2,Nothing else.,,,E,Stops at one cause.
+s03-P58-2,Do it again.,,,,Names no cause. Ask what is checked. No unit 3 letter.
+s03-P58-3,The loop goes around one magnet.,,,G,Puts the energy in one thing.
+s03-P58-3,"The motion energy goes up, and the stored energy stays the same.",,,D,Lets motion energy start from nothing.
+s03-P58-3,"In case 2 the stored energy goes up, because they roll apart.",,,,Forgets that these two push each other apart. No unit 3 letter.
+s03-P58-3,The track slopes.,,,,"A slope rolls both cars the same way, and the track is level. Ask what could push them apart. No unit 3 letter."
+s03-P58-4,The magnet gave the boat its energy.,,,D,Names no change in stored energy. Ask what went down.
+s03-P58-4,The boat moved by itself.,,,D,Leaves out the source.
+s03-X58,The field stops at the screen.,,,A,Loses the force across the gap.
+s03-X58,"The motion energy goes up, and the stored energy stays the same.",,,D,Lets motion energy start from nothing.
+s03-X58,Nothing else could have turned it.,,,E,Takes one trial for proof.
+s03-X58,The loop goes around one thing only.,,,G,Comment: Which two things pull on each other?
+s03-X58,Do it again.,,,,Nearly there. Comment: What are you checking for? No unit 3 letter.
+s03-P59-1,5 units. They are gone.,,,H,Loses the energy that the curtain takes in.
+s03-P59-1,8 units.,,,,Takes away only the 2 that go through. No unit 3 letter.
+s03-P59-2,"The magnet made the boat move, so it has motion energy.",,,D,Names no energy that goes down.
+s03-P59-2,The fixed magnet uses up its stored energy.,,,G,Puts the energy in one magnet.
+s03-P59-3,"It stops, so the energy is used up.",,,H,Loses the energy at the end of a motion.
+s03-P59-4,"The roll is shorter from 5 centimeters, and the bar for 5 is taller.",,,,"The bars do not match the prediction. Ask, “Which start gives the cart more motion energy?” No unit 3 letter."
+s03-P59-5,Start at 5 centimeters with a stronger magnet.,,,B,Changes two things.
+s03-P59-5,One trial at each start is enough.,,,E,Has nothing to compare one trial with.
+s03-X59,The motion energy just starts when he lets go.,,,D,Gives the motion no source.
+s03-X59,The pieces must touch to pull.,,,A,Needs contact.
+s03-X59,"The held piece has the stored energy, and gives it to the other piece.",,,G,Nearly there. Comment: Which two things store it?
+s03-X59,The field gives it energy.,,,,Nearly there. Comment: What goes down while the motion energy goes up? No unit 3 letter.
+s03-P60-1,"It is the same, because it is the same ruler.",,,,Leaves out that the hand adds energy as it bends the ruler farther. No unit 3 letter.
+s03-P60-1,The ruler made it.,,,D,Lets energy start from nothing.
+s03-P60-2,The middle result is all three added together.,,,,"Adds the three. Put them in order, and take the one in the middle. No unit 3 letter."
+s03-P60-3,"The bar at 3 is taller, because they are closer.",,,C,Uses distance alone.
+s03-P60-4,Both pairs have a taller bar at 3 centimeters.,,,C,Uses distance alone.
+s03-P60-4,The loop goes around the fixed magnet.,,,G,Puts the energy in one magnet.
+s03-P60-5,"The energy is gone, because the cart stopped.",,,H,Loses the energy at the end of a motion.
+s03-P60-6,Switch it on once and look.,,,E,Has nothing to compare.
+s03-X60,"2 centimeters, because the pull is stronger there.",,,C,"Comment: Did Nia put energy in, or take it out, on the way to 6?"
+s03-X60,The left magnet stores it.,,,G,Puts the energy in one magnet.
+s03-X60,"6, because they are farther apart.",,,,"Nearly there. Comment: Which way did Nia pull, and which way did the magnets pull? No unit 3 letter."
+s03-X60,Two magnets that repel.,,,,Nearly there. Comment: When do those two store more? Why? No unit 3 letter.
+s03-P61-1,Change the bend and the bead.,,,B,Changes two things.
+s03-P61-2,Look at the magnet for all three.,,,,Leaves out the compass and the warming. No unit 3 letter.
+s03-P61-3,It is used up.,,,H,Accepted as a first idea. It is mended in question 8.
+s03-P61-4,Only the biggest reading is written.,,,E,Leaves nothing to compare.
+s03-P61-5,The magnet touches the coil.,,,A,Needs contact.
+s03-P61-6,The coil gets hot in two seconds.,,,,Reads the long time as two seconds. No unit 3 letter.
+s03-P61-7,The magnet made the motion energy.,,,D,Lets the motion start with no source.
+s03-P61-7,The energy came from the coil.,,,,"Nearly there. Ask, “What supplies the current?” No unit 3 letter."
+s03-P61-8,"The card stopped, so its energy was used up.",,,H,Loses the energy at the end of a motion.
+s03-X61,The energy is gone.,,,H,Loses the energy at the end of a motion.
+s03-X61,The magnet made it.,,,D,Lets the motion start with no source.
+s03-X61,"The coil, in trials 2 and 4.",,,,Nearly there. Comment: What supplies the current? No unit 3 letter.
+s03-X61,Friction.,,,,Nearly there. Comment: What gets a little warmer? No unit 3 letter.
+s03-X61,Into the stored energy of the arm and the coil.,,,,Nearly there. Comment: The arm rubs on its pin. What does that do? No unit 3 letter.
+s03-P62-1,"Yes, because its force was lower.",,,B,Takes two changes for one cause.
+s03-P62-2,To be fair.,,,,"Not finished. Ask, “If the current changed too, what could we not tell?” No unit 3 letter."
+s03-P62-3,The middle result is all three added together.,,,,"Adds the three. Put them in order, and take the one in the middle. No unit 3 letter."
+s03-P62-4,"Two dots, one for each card.",,,,Plots only the middle results. No unit 3 letter.
+s03-P62-5,More turns gave more current.,,,B,Changes the current too. Read model record 1 again.
+s03-P62-6,Record 3 changed the turns.,,,,Mixes up the two records. No unit 3 letter.
+s03-P62-7,"3: motion, from the fixed magnet.",,,G,Puts the energy in one magnet.
+s03-P62-7,"2: motion, because the needle turned once.",,,,Look again at “stays turned.” The needle is still. No unit 3 letter.
+s03-X62,Coil Q had more turns and more current.,,,B,Changes two things.
+s03-X62,The current was the same.,,,,Nearly there. Comment: What was different? No unit 3 letter.
+s03-X62,It has more turns.,,,,Nearly there. Comment: What does the record say about the current? No unit 3 letter.
+s03-P63-1,Question one. Ask people.,,,,Has nothing to change in a class test. No unit 3 letter.
+s03-P63-2,Both pairs move together.,,,,Expects a pull every time. Look at the first pair again. No unit 3 letter.
+s03-P63-3,They pull only when they touch.,,,A,Needs contact.
+s03-P63-4,"The energy starts in the coil, because the coil moves.",,,D,Lets the energy start with no source.
+s03-P63-4,"The card stopped, so the energy ran out.",,,H,Loses the energy at the end of a motion.
+s03-P63-5,Change the gap and use new strips.,,,B,Changes two things.
+s03-P63-5,Why is tape sticky?,,,,Has nothing to change and measure about the charge. No unit 3 letter.
+s03-X63,"Yes, because the rotor had no energy before.",,,D,Lets energy start in the coil.
+s03-X63,Change the gap and the charge together.,,,B,Changes two things.
+s03-X63,Is the pull weaker when the gap is bigger?,,,,"Right, with a fair test. Comment: We know this one. What could you find out next? No unit 3 letter."
+s03-X63,How does the pull change with the gap? I measure the pull.,,,,Nearly there. Comment: What else could change the pull? No unit 3 letter.
+s03-X63,"No, because on card A the energy of the cell goes down.",,,,Nearly there. Comment: What does the other card add? No unit 3 letter.
+s03-X63,"The coil had a current but nothing moved, so the coil does not make the energy.",,,,Nearly there. Comment: What supplies the current? No unit 3 letter.
+s03-P64-1,The particles travel through the wall to the other side.,,,,Sends the particles across. Ask where the first particle is at the end. No unit 3 letter.
+s03-P64-1,The energy travels.,,,,Says nothing about one particle. No unit 3 letter.
+s03-P64-2,Hold tape near tape and see what happens.,,,,"Another class could not repeat it. Ask how each strip is made, and where it is held. No unit 3 letter."
+s03-P64-2,Use a new hanging strip and move it closer each time.,,,B,Changes two things.
+s03-P64-3,To be fair.,,,,"Names nothing that is still there. Ask, “In round 1, what is still there that could move the strip?” No unit 3 letter."
+s03-P64-3,To charge the strip.,,,,The pair in round 1 has almost no charge. No unit 3 letter.
+s03-P64-4,Round 2: it moved because it touched.,,,A,Ask how big the gap was when it first moved.
+s03-P64-4,"The words are there, but there are no stars.",,,,Ask which readings the student moved or called. Three stars are needed. No unit 3 letter.
+s03-P64-5,"The new strip was stronger, because we moved it closer.",,,B,Mixes a new strip with a new distance.
+s03-P64-5,Charge pulls.,,,,Leaves out the pair that pushed apart. No unit 3 letter.
+s03-P64-6,We could make mistakes.,,,,"Names no weakness. Ask which reading, and why. No unit 3 letter."
+s03-P64-6,"Nothing is wrong, because the strip swung.",,,E,Stops at one cause.
+s03-P64-7,Use new tape and hold it closer.,,,B,Changes two things.
+s03-P64-7,Do it again more carefully.,,,,Does not say what changes. Ask what the group would do differently. No unit 3 letter.
+s03-P64-8,We changed the strip and the distance.,,,B,Changes two things.
+s03-P64-8,We tested it again.,,,,Does not say what changed. No unit 3 letter.
+s03-P64-9,It worked.,,,,Gives no reading and no meaning. No unit 3 letter.
+s03-P64-9,"The strip moved with no charged strip, so nothing about charge is true.",,,E,"Forgets that a charged strip pushed it away, and hands did not."
+s03-P65-2,A taller bar at 3 centimeters.,,,C,Uses “closer” for a pair that attracts. Ask which way the hand pulled.
+s03-P65-2,A loop around the held strip only.,,,G,Puts the energy in one strip.
+s03-P65-3,"Step 2: D, and step 3: A.",,,,"Swaps the needle and the pointer. The needle shows the field, and the pointer shows a push or a pull on the coil. No unit 3 letter. Take it if the student says why."
+s03-P65-3,Step 1: A.,,,,The needle shows the field. Ask what happens with the switch off. No unit 3 letter.
+s03-P65-4,"The coil makes energy, and that shakes the cone.",,,D,Lets energy start in the coil.
+s03-P65-4,The magnet touches the cone and pushes it.,,,A,Needs a touch. Ask what is in the gap.
+s03-P66-1,Why do magnets pull?,,,,No test in this class can answer it. Ask what the student could change. No unit 3 letter.
+s03-P66-1,Is a bigger magnet better?,,,,Names nothing to measure. Ask what “better” would look like. No unit 3 letter.
+s03-X64,Hold the wool straw closer.,,,B,Changes the cloth and the distance.
+s03-X64,See if the straws stick when they touch.,,,A,Looks for a touch.
+s03-X64,Look at the charge.,,,,Nearly there. Comment: Nobody can see charge. What can you see? No unit 3 letter.
+s03-X64,It moves.,,,,"Part (b), nearly there. Comment: Which way, and how far? No unit 3 letter."
+s03-X64,Rub each one until it is charged.,,,,Nearly there. Comment: How will the rubbing be fair? No unit 3 letter.
+s03-X65,"Yes, because the ring went higher.",,,E,Stops at one cause.
+s03-X65,Turn off the heater and use a bigger ring.,,,B,Mends one thing and changes another.
+s03-X65,She did each test only once.,,,,"A true weakness, and nearly there. Comment: What else was different in test 2? No unit 3 letter."
+s03-X65,Turn off the heater.,,,,"Part (b), nearly there. Comment: What will Zara see if she is right? No unit 3 letter."
+s03-M1,Something must have touched the ball.,,,A,Needs a touch.
+s03-M1,"The path bent, so the magnet did it, and nothing else could.",,,E,Stops at one cause.
+s03-M1,Take the magnet away and use a new track.,,,B,Part (c). Changes two things.
+s03-M1,Start the ball from the other end of the track.,,,,"Part (c). The low side and the magnet stay where they are, so this checks no lean. No unit 3 letter."
+s03-M1,The magnet pulls and pushes it without touching.,,,,"Part (b). True, but the field is missing. No unit 3 letter."
+s03-M2,The shuttle made its own energy.,,,D,Gives the motion energy no source.
+s03-M2,The motion energy is used up.,,,H,Lets energy disappear.
+s03-M2,The stored energy of the fixed magnet goes down.,,,G,Puts the energy in one magnet.
+s03-M2,Friction stopped it.,,,,Names a force. Ask what gets warmer. No unit 3 letter.
+s03-P65-1,6 millijoules,,,,Doubles the energy as well as the amplitude. No unit 3 letter.
+s03-P65-1,7 millijoules,,,,Adds 4 in place of multiplying. No unit 3 letter.
+s03-P67-1,0.8 newton.,,,,Counts each step as 0.1. Ask how big one small step is. No unit 3 letter.
+s03-P67-1,0.53 newton.,,,,Counts each step as 0.01. Ask how big one small step is. No unit 3 letter.
+s03-P67-2,How strong the magnet is.,,,,"Leaves out the gap. Ask, “Would it read the same with a thicker pad?” No unit 3 letter."
+s03-P67-2,The energy of the magnet.,,,,"A force scale reads a pull, in newtons. No unit 3 letter."
+s03-P67-3,We change the gap and use a stronger magnet each time.,,,B,Changes two things.
+s03-P67-3,We do one pull at each gap.,,,E,One pull cannot show if it was a bad one.
+s03-P67-4,A table with one space for each gap.,,,E,Leaves room for one pull only.
+s03-P67-5,The magnet makes the energy that moves the cone.,,,D,Energy comes from nowhere. Ask what goes down.
+s03-P67-5,The energy is used up when the cone stops.,,,H,"Ask what got warmer, and where the sound went."
+s03-P67-6,"The pull goes up, because there is more field in a bigger gap.",,,,"It is a guess, so do not correct it. Day 68 tests it. No unit 3 letter."
+s03-X67,(a) The magnet has energy that never runs out.,,,D,Energy comes from nowhere.
+s03-X67,"(b) Use the big magnet with both covers, and change the scale too.",,,B,Two things still change.
+s03-P68-1,2 centimeters.,,,,Takes the last from the first. Ask for the biggest and the smallest. No unit 3 letter.
+s03-P68-2,6.3 newtons.,,,,"Adds and does not divide. Ask, “Can the mean be bigger than every reading?” No unit 3 letter."
+s03-P68-2,2.0 newtons.,,,,That is the middle reading. Ask how we find the mean. No unit 3 letter.
+s03-P68-3,"1.45, and we crossed out 1.75.",,,E,"Drops a reading with no reason. Keep it, and pull again."
+s03-P68-4,"For 0.50, 0.65 and 0.50, the mean is 0.50.",,,E,Takes one reading. Add all three and divide by 3.
+s03-P68-4,"For 0.50, 0.65 and 0.50, the mean is 1.65.",,,,Adds and does not divide. No unit 3 letter.
+s03-P68-5,They spread because the magnet changed.,,,,The magnets are the same. Ask what the puller or the caller did. No unit 3 letter.
+s03-P68-5,"One pull would be fine, because it is the same magnet.",,,E,The readings differ with the same magnet.
+s03-X68,"(a) One pull is enough, because it is the same hook.",,,E,Trusts one reading.
+s03-X68,(b) 4.2 newtons.,,,,"The middle reading, not the mean. No unit 3 letter."
+s03-X68,(b) 9.3 newtons.,,,,Divides only the last number by 3. No unit 3 letter.
+s03-P69-1,2 units.,,,,Doubles the energy with the speed. The unit 1 graph rises more with each step. No unit 3 letter.
+s03-P69-2,"With means of 1.55 and 0.55, the guess is 1.05.",,,F,"That is halfway in the pull too, on a straight line. Do not correct it. The test in Groups checks it."
+s03-P69-3,"0.85, because it came first.",,,E,Uses one pull.
+s03-P69-4,"It drops by the same amount, because the gap grows by the same amount.",,,F,Ask for the two numbers.
+s03-P69-5,The graph shows that the field is weaker.,,,,The graph shows only gap and pull. No unit 3 letter.
+s03-P69-6,Cross out 0.95.,,,,Drops a reading without checking it. Pull again first. No unit 3 letter.
+s03-P69-6,The mean is enough.,,,E,The mean hides the odd pull.
+s03-P69-7,Does a stronger magnet pull harder when it is closer?,,,B,Changes two things.
+s03-X69,"(a) Yes, the pull goes down every time.",,,F,Going down is not the same as equal drops.
+s03-X69,(b) Use a bigger magnet and a smaller gap.,,,B,Changes two things.
+s03-P70-1,The pull stops.,,,,"The current still flows, the other way. No unit 3 letter."
+s03-P70-1,The pull gets stronger.,,,,"Turning the cell around changes the direction, not the size. No unit 3 letter."
+s03-P70-2,The number of magnets.,,,,That is the thing that changes. No unit 3 letter.
+s03-P70-3,"For 0.50, 0.65, 0.50 and 0.55, the mean is 0.73.",,,,Divides by 3 out of habit. Count the pulls. No unit 3 letter.
+s03-P70-4,Record 5: more turns and more current.,,,B,Look at the current bars. They are the same.
+s03-P70-5,The record proves our dots.,,,,"A model is not a measurement. Our dots are the evidence, and the model agrees with them. No unit 3 letter."
+s03-P70-6,"Two magnets pull harder, because they were closer.",,,B,The gap stayed the same.
+s03-P70-6,Two magnets pull exactly twice as hard.,,,,The readings do not show that. Ask for the two means. No unit 3 letter.
+s03-P70-7,"A larger current: stronger, measured.",,,,We could not measure current. Ask which reading shows it. No unit 3 letter.
+s03-X70,"(a) A and C, because C has more turns.",,,B,The current changed too.
+s03-X70,(b) He should compare A and D.,,,B,Three things changed.
+s03-P71-1,"Nothing, because the wall does not move.",,,,"The wall pushes back with the same size. Unit 1, day 10. No unit 3 letter."
+s03-P71-2,The pull depends on the gap.,,,,"Ask, “Which way does it go?” No unit 3 letter."
+s03-P71-3,"Use a small gap, two magnets and many turns together.",,,B,Does not say what each change does alone.
+s03-P71-3,Each centimeter takes away the same amount of pull.,,,F,Look at the two drops from day 69.
+s03-P71-4,Earth pushes the book down.,,,,Gravity always pulls. No unit 3 letter.
+s03-P71-5,The loop goes around the book only.,,,G,"Ask, “Which two things pull on each other?”"
+s03-P71-5,"The bar is taller on the mat, because the book is closer to Earth.",,,C,"Ask which way the hand moved the book, and which way Earth pulled."
+s03-P71-5,The arrow on Earth is much shorter.,,,,"The two pulls are equal, like the hand and the wall. No unit 3 letter."
+s03-P71-6,"The mat, because it is closer to Earth.",,,C,Closer is not always more. The pair pulls together.
+s03-P71-6,The book has more energy.,,,G,Earth and the book store it together.
+s03-X71,(a) Use a stronger magnet in the bird.,,,,"The bird cannot change. Ask, “What cannot change?” No unit 3 letter."
+s03-X71,(b) The pull drops by the same amount each time.,,,F,The first step takes away the most.
+s03-X71,(a) Change the turns and the current together to see which one works.,,,B,Two changes at once cannot show which one worked.
+s03-P72-1,Closer for every pair.,,,C,A hand puts energy in when it moves against the force.
+s03-P72-2,The magnet gives the energy.,,,D,"Ask, “What happens with the switch off?”"
+s03-P72-3,The pull is bigger at 40 centimeters.,,,,"The scale was still moving, or it was not upright. Hold it still and read again. No unit 3 letter."
+s03-P72-4,"All three bars are the same, because the pull is the same.",,,,"The pull is the same, but the hand lifts farther. No unit 3 letter."
+s03-P72-4,The bar at 10 centimeters is the tallest.,,,C,Closer is not always more.
+s03-P72-5,The book has more energy when it is high.,,,G,Ask which two things store it.
+s03-P72-5,The energy was used up when the book landed.,,,H,It went into sound and a little warming.
+s03-X72,(a) Change the charge and move them closer.,,,B,Changes two things.
+s03-X72,"(b) A loop around the book only, and “The book keeps its energy.”",,,G,One thing cannot store it. Earth and the book do.
+s03-P68-1,25 centimeters.,,,,Adds the two ends. No unit 3 letter.
+s03-T2,"The pad pushes the cover, and the cover pushes the flag.",,,A,Part (b). Needs a touch.
+s03-T2,"The flag swung, so nothing else needs a check.",,,E,Part (c). Stops at one result.
+s03-T2,(a) A magnetic field moves the flag.,,,,"Mixes the two kinds of field. The flag has a charge, and is not a magnet. No unit 3 letter."
+s03-T2,(c) We could make mistakes.,,,,Names no weakness and no reading. No unit 3 letter.
+s03-T2,(d) We did the test again.,,,,Names no change and no result. No unit 3 letter.
+s03-T1,Change the turns and the current together.,,,B,Changes two things. It loses the first point of that row only.
+s03-T1,Row 1: Why does the pull grow when the gap grows?,,,F,Does not fit the table. It loses the first point of row 1 only.
+s03-T1,Row 1: The pull drops by the same amount each time. Why?,,,F,The drops are 6 and then 3. It loses the first point of row 1 only.
+s03-T1,I keep everything else the same.,,,,"Names nothing. One point off in all, for the whole item. No unit 3 letter."
+s03-T1,Row 6: I measure how strong the force is.,,,,Does not tell a pull from a push. It loses the second point of row 6. No unit 3 letter.
+s03-T4,The arm got energy from nowhere.,,,D,Gives the motion energy no source.
+s03-T4,The motion energy is used up.,,,H,Lets energy disappear.
+s03-T4,The stored energy of the fixed magnet goes down.,,,G,Puts the energy in one magnet.
+s03-T4,The spring stops the arm.,,,,Names no energy. No unit 3 letter.
+s03-P73-1,Why are magnets magnetic?,,,,Has no answer yet. Ask for one that our tests can answer. No unit 3 letter.
+s03-P73-2,None.,,,,"Ask, “What did our tests not show?” No unit 3 letter."
+s03-P74-1,"Closer, in every row.",,,C,Uses distance alone. Ask which way the force acts.
+s03-P74-2,A loop around the magnet only.,,,G,Puts the energy in one thing.
+s03-P74-3,The magnet gives the speaker its energy.,,,D,The cell is the source. Ask what goes down.
+s03-P74-4,"Change the gap and the cell, and see if it is louder.",,,B,Changes two things.
+s03-P74-5,"The same mistake, in the new case.",,,,Shows that the repair did not hold. The list helps to choose the groups on day 76. No unit 3 letter.
+s03-X74,(a) The air touched them.,,,A,"Needs a touch. The fan was off, and the sleds with no charge stayed still."
+s03-X74,"(a) One try is enough, because the others stayed still.",,,E,One try can be an accident.
+s03-X74,(b) The energy is used up.,,,H,Ask what got a little warmer.
+s03-T3,"The tags: the tags store more when they are close, so the bar is higher in the second picture.",,,C,Uses distance alone. The bar point of the tags is lost.
+s03-T3,"The parcel: the parcel stores more on the floor, because it is closer to Earth.",,,C,Uses distance alone. The bar point of the parcel is lost.
+s03-T3,The parcel: a loop around the parcel only.,,,G,"Puts the energy in one thing. The loop point of the parcel is lost, and the arrows are judged by themselves."
+s03-T3,"The magnets: the arrows point toward each other, and “they slide together.”",,,,"Takes the push for a pull. Only the arrow point is lost, because the sentence follows from the arrows. No unit 3 letter."
+s03-T3,The magnets: “They slide apart.”,,,,"Gives no reason, so the last point is not earned. No unit 3 letter."
