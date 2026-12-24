@@ -822,17 +822,14 @@ s04-P82-3,73 in June and 26 in December.,,,,"Copies Manhattan, and thinks that o
 s04-P82-4,The June path is the high one.,,,,Draws the paths of the northern half. No unit 4 letter.
 s04-P82-5,The axis swings over to the other side.,,,,Turns the axis with the seasons. No unit 4 letter.
 s04-P82-5,Earth is closer in June.,,,C,Uses distance. Day 83 tests it.
-s04-X82,Tovi is closer at position 2.,,,C,Uses distance as the cause.
 s04-X82,The axis swings over.,,,,Turns the axis between the positions. No unit 4 letter.
 s04-X82,Because it is tilted.,,,,"Nearly there. Ask, “Which way does Kai’s half lean each time?” No unit 4 letter."
 s04-P83-1,Change the ball and the height.,,,,Changes two things at once. No unit 4 letter.
-s04-P83-2,"The distance idea says the north, because it leans closer.",,,C,Treats the lean as a change of distance. The centers of the two strips are almost equally far away.
+s04-P83-2,"The distance idea says the north, because it leans closer.",,,C,Treats the lean as a change of distance. The centers of the two circles are almost equally far away.
 s04-P83-3,The north is longer at both places.,,,,"The cup was turned, so N leaned toward the lamp both times. No unit 4 letter."
 s04-P83-4,Both halves had a long day in June.,,,,Gives one season to all of Earth. No unit 4 letter.
 s04-P83-5,Earth is closer in summer.,,,C,Keeps distance as the cause.
 s04-P83-6,"Earth leans closer in June, so it is warmer.",,,C,Turns the lean back into distance.
-s04-X83,"At position 1 the southern half has summer, because it is closer.",,,C,Keeps closer as the cause.
-s04-X83,The axis at position 2 leans the other way.,,,,Turns the axis between the positions. No unit 4 letter.
 s04-X83,Only the southern half has summer.,,,,"Nearly there. Ask, “What does the lean do to the light there?” No unit 4 letter."
 s04-P84-1,39 centimeters.,,,,"Adds, and does not divide. No unit 4 letter."
 s04-P84-2,"10 both times, because it is the same card.",,,,Leaves out the lines that miss the card. No unit 4 letter.
@@ -870,3 +867,4 @@ s04-X86,14.2 is more than 10.1.,,,,"Nearly there. Ask, “What does that do to t
 s04-X82,Tovi is closer at position B.,,,C,Uses distance as the cause.
 s04-X83,"At position A the southern half has summer, because it is closer.",,,C,Keeps closer as the cause.
 s04-X83,The axis at position B leans the other way.,,,,Turns the axis between the positions. No unit 4 letter.
+s04-P83-3,"Place 1: north 10.6, south 16.2.",,,,Measured the dark part. The string must run through the tape marked L. No unit 4 letter.
