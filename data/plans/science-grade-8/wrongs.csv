@@ -656,3 +656,70 @@ s03-M2,The stored energy of the fixed magnet goes down.,,,G,Puts the energy in o
 s03-M2,Friction stopped it.,,,,Names a force. Ask what gets warmer. No unit 3 letter.
 s03-P65-1,6 millijoules,,,,Doubles the energy as well as the amplitude. No unit 3 letter.
 s03-P65-1,7 millijoules,,,,Adds 4 in place of multiplying. No unit 3 letter.
+s03-P67-1,0.8 newton.,,,,Counts each step as 0.1. Ask how big one small step is. No unit 3 letter.
+s03-P67-1,0.53 newton.,,,,Counts each step as 0.01. Ask how big one small step is. No unit 3 letter.
+s03-P67-2,How strong the magnet is.,,,,"Leaves out the gap. Ask, “Would it read the same with a thicker pad?” No unit 3 letter."
+s03-P67-2,The energy of the magnet.,,,,"A force scale reads a pull, in newtons. No unit 3 letter."
+s03-P67-3,We change the gap and use a stronger magnet each time.,,,B,Changes two things.
+s03-P67-3,We do one pull at each gap.,,,E,One pull cannot show if it was a bad one.
+s03-P67-4,A table with one space for each gap.,,,E,Leaves room for one pull only.
+s03-P67-5,The magnet makes the energy that moves the cone.,,,D,Energy comes from nowhere. Ask what goes down.
+s03-P67-5,The energy is used up when the cone stops.,,,H,"Ask what got warmer, and where the sound went."
+s03-P67-6,"The pull goes up, because there is more field in a bigger gap.",,,,"It is a guess, so do not correct it. Day 68 tests it. No unit 3 letter."
+s03-X67,(a) The magnet has energy that never runs out.,,,D,Energy comes from nowhere.
+s03-X67,"(b) Use the big magnet with both covers, and change the scale too.",,,B,Two things still change.
+s03-P68-1,2 centimeters.,,,,Takes the last from the first. Ask for the biggest and the smallest. No unit 3 letter.
+s03-P68-2,6.3 newtons.,,,,"Adds and does not divide. Ask, “Can the mean be bigger than every reading?” No unit 3 letter."
+s03-P68-2,2.0 newtons.,,,,That is the middle reading. Ask how we find the mean. No unit 3 letter.
+s03-P68-3,"1.45, and we crossed out 1.75.",,,E,"Drops a reading with no reason. Keep it, and pull again."
+s03-P68-4,"For 0.50, 0.65 and 0.50, the mean is 0.50.",,,E,Takes one reading. Add all three and divide by 3.
+s03-P68-4,"For 0.50, 0.65 and 0.50, the mean is 1.65.",,,,Adds and does not divide. No unit 3 letter.
+s03-P68-5,They spread because the magnet changed.,,,,The magnets are the same. Ask what the puller or the caller did. No unit 3 letter.
+s03-P68-5,"One pull would be fine, because it is the same magnet.",,,E,The readings differ with the same magnet.
+s03-X68,"(a) One pull is enough, because it is the same hook.",,,E,Trusts one reading.
+s03-X68,(b) 4.2 newtons.,,,,"The middle reading, not the mean. No unit 3 letter."
+s03-X68,(b) 9.3 newtons.,,,,Divides only the last number by 3. No unit 3 letter.
+s03-P69-1,2 units.,,,,Doubles the energy with the speed. The unit 1 graph rises more with each step. No unit 3 letter.
+s03-P69-2,"With means of 1.55 and 0.55, the guess is 1.05.",,,F,"That is halfway in the pull too, on a straight line. Do not correct it. The test in Groups checks it."
+s03-P69-3,"0.85, because it came first.",,,E,Uses one pull.
+s03-P69-4,"It drops by the same amount, because the gap grows by the same amount.",,,F,Ask for the two numbers.
+s03-P69-5,The graph shows that the field is weaker.,,,,The graph shows only gap and pull. No unit 3 letter.
+s03-P69-6,Cross out 0.95.,,,,Drops a reading without checking it. Pull again first. No unit 3 letter.
+s03-P69-6,The mean is enough.,,,E,The mean hides the odd pull.
+s03-P69-7,Does a stronger magnet pull harder when it is closer?,,,B,Changes two things.
+s03-X69,"(a) Yes, the pull goes down every time.",,,F,Going down is not the same as equal drops.
+s03-X69,(b) Use a bigger magnet and a smaller gap.,,,B,Changes two things.
+s03-P70-1,The pull stops.,,,,"The current still flows, the other way. No unit 3 letter."
+s03-P70-1,The pull gets stronger.,,,,"Turning the cell around changes the direction, not the size. No unit 3 letter."
+s03-P70-2,The number of magnets.,,,,That is the thing that changes. No unit 3 letter.
+s03-P70-3,"For 0.50, 0.65, 0.50 and 0.55, the mean is 0.73.",,,,Divides by 3 out of habit. Count the pulls. No unit 3 letter.
+s03-P70-4,Record 5: more turns and more current.,,,B,Look at the current bars. They are the same.
+s03-P70-5,The record proves our dots.,,,,"A model is not a measurement. Our dots are the evidence, and the model agrees with them. No unit 3 letter."
+s03-P70-6,"Two magnets pull harder, because they were closer.",,,B,The gap stayed the same.
+s03-P70-6,Two magnets pull exactly twice as hard.,,,,The readings do not show that. Ask for the two means. No unit 3 letter.
+s03-P70-7,"A larger current: stronger, measured.",,,,We could not measure current. Ask which reading shows it. No unit 3 letter.
+s03-X70,"(a) A and C, because C has more turns.",,,B,The current changed too.
+s03-X70,(b) He should compare A and D.,,,B,Three things changed.
+s03-P71-1,"Nothing, because the wall does not move.",,,,"The wall pushes back with the same size. Unit 1, day 10. No unit 3 letter."
+s03-P71-2,The pull depends on the gap.,,,,"Ask, “Which way does it go?” No unit 3 letter."
+s03-P71-3,"Use a small gap, two magnets and many turns together.",,,B,Does not say what each change does alone.
+s03-P71-3,Each centimeter takes away the same amount of pull.,,,F,Look at the two drops from day 69.
+s03-P71-4,Earth pushes the book down.,,,,Gravity always pulls. No unit 3 letter.
+s03-P71-5,The loop goes around the book only.,,,G,"Ask, “Which two things pull on each other?”"
+s03-P71-5,"The bar is taller on the mat, because the book is closer to Earth.",,,C,"Ask which way the hand moved the book, and which way Earth pulled."
+s03-P71-5,The arrow on Earth is much shorter.,,,,"The two pulls are equal, like the hand and the wall. No unit 3 letter."
+s03-P71-6,"The mat, because it is closer to Earth.",,,C,Closer is not always more. The pair pulls together.
+s03-P71-6,The book has more energy.,,,G,Earth and the book store it together.
+s03-X71,(a) Use a stronger magnet in the bird.,,,,"The bird cannot change. Ask, “What cannot change?” No unit 3 letter."
+s03-X71,(b) The pull drops by the same amount each time.,,,F,The first step takes away the most.
+s03-X71,(a) Change the turns and the current together to see which one works.,,,B,Two changes at once cannot show which one worked.
+s03-P72-1,Closer for every pair.,,,C,A hand puts energy in when it moves against the force.
+s03-P72-2,The magnet gives the energy.,,,D,"Ask, “What happens with the switch off?”"
+s03-P72-3,The pull is bigger at 40 centimeters.,,,,"The scale was still moving, or it was not upright. Hold it still and read again. No unit 3 letter."
+s03-P72-4,"All three bars are the same, because the pull is the same.",,,,"The pull is the same, but the hand lifts farther. No unit 3 letter."
+s03-P72-4,The bar at 10 centimeters is the tallest.,,,C,Closer is not always more.
+s03-P72-5,The book has more energy when it is high.,,,G,Ask which two things store it.
+s03-P72-5,The energy was used up when the book landed.,,,H,It went into sound and a little warming.
+s03-X72,(a) Change the charge and move them closer.,,,B,Changes two things.
+s03-X72,"(b) A loop around the book only, and “The book keeps its energy.”",,,G,One thing cannot store it. Earth and the book do.
+s03-P68-1,25 centimeters.,,,,Adds the two ends. No unit 3 letter.
