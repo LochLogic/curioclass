@@ -13,6 +13,8 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 ## The push from 2026-12-22 13:00 MST: Claude only
 
 Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Lemay's word.
+The next Codex push is planned and waits for that word (2026-12-24):
+[pipeline/shared/plan-docs/2026-12-25-codex-push-plan.md](pipeline/shared/plan-docs/2026-12-25-codex-push-plan.md).
 
 | Job | Model |
 |---|---|
