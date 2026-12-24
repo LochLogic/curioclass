@@ -41,7 +41,7 @@ Unit 6 ends here. Students sit an assessment on an invented case: two writers, a
 | In class, day 156 | 30 folders at 30 seconds | 15 |
 | Evening, day 156 | 30 tickets at 20 seconds | 10 |
 
-A student who takes form B adds two minutes. Times are estimates. On day 153 the first sheets matter more than the arguments, because they go back in the morning. Move up to three arguments to each evening of days 154 and 155 if you run out of time.
+A student who takes form B adds two minutes. Times are estimates. Days 157 and 158 are a course check, and days 159 and 160 answer it. Those evenings take 15, 20, 19 and 10 minutes, and each day page has its own plan. Print two sets of the check's form B before day 157, and keep them sealed. On day 153 the first sheets matter more than the arguments, because they go back in the morning. Move up to three arguments to each evening of days 154 and 155 if you run out of time.
 
 ## Where each paper ends
 
@@ -52,7 +52,7 @@ A student who takes form B adds two minutes. Times are estimates. On day 153 the
 | Text leaf | Day 154, for the mended answer | Teacher folder |
 | Day 154 and 155 tickets | They never leave the student. A pair on the next day's page shows what to mend. | Reading folder |
 | Argument, with six marks | Day 156 | Writing folder |
-| Letter to next year | It stays with the student. | Writing folder |
+| Letter to next year | It stays with the student, who may send it on day 160. | Writing folder |
 | Day 156 ticket | Day 159, because days 157 and 158 are checks | Reading folder |
 
 The writing folder is a plain folder, or a divider in the reading folder. It begins on day 156.
@@ -63,7 +63,7 @@ The writing folder is a plain folder, or a divider in the reading folder. It beg
 - **Day 153.** Form B is sat on day 154, in another room with an adult. The adult reads a script at minute 29. Nothing else from day 154 is owed except the ticket, which comes first on day 155. Mark form B on the evening of day 154. Sheets 1 to 3 go back in the reading time on day 155, with a slip, and sheet 4 on day 156.
 - **Days 153 and 154.** Form B is sat on day 155, and marked that evening. All four sheets go back on day 156, in the reading time, with one slip.
 - **Days 153 to 155.** Form B is sat on day 156, and goes back on day 159.
-- **Days 153 to 156.** Form B is sat on day 157, from minute 0, and goes back on day 159. The course check starts a day later for that student.
+- **Days 153 to 156.** Form B is sat on day 157, from minute 0, and goes back on day 159. The course check starts a day later for that student. After a longer absence, form B is sat on the first day back, up to day 159, and goes back on day 160.
 - **Day 154.** Day 155 begins with that ticket, before the page is turned up. The sheets go back in the reading time, with a slip.
 - **Day 155.** Day 156 begins with that ticket. Read its line twice, quietly.
 - **Day 156.** The ticket comes first on day 159, and the folder is sorted on day 160.
