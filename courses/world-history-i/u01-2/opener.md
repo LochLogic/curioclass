@@ -57,7 +57,7 @@ Seas, deserts, steppe and winds made some meetings easy and others hard. People 
 - **The Turks.** Meeting c is told by Menander, a Roman writer. The Turks’ own stones are from the 700s.
 - **Miwnay.** She wrote from Dunhuang about 313. Her letter was found near there.
 - **The war of 116.** Rome’s army took Ctesiphon, and people the Romans had taken over soon rose. Dio tells the Roman side.
-- **Srivijaya.** Its first dated stone is from the 680s. The books differ by a year. Scholars still argue about where its harbor was and how Palembang grew. A stone of 684 wishes good for all living things. The same prayer wishes that people’s herds will do well, and the slaves they own. Say both.
+- **Srivijaya.** Its first dated stone is from the 680s. The books differ by a year. Scholars still argue about where its harbor was and how Palembang grew. A stone of 684 wishes good for all living things. The same prayer wishes that people’s herds, and the people they held as slaves, will do well. Say both.
 - **The rising of 869.** Say “many enslaved people there”. They did not all come from East Africa.
 - **The Kherkhis.** Some writers link them to a people of today. We have not checked it, so do not say it.
 

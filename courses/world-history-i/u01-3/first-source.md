@@ -7,7 +7,7 @@ credit: ours
 ---
 # A first source
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { width: 100%; } body.student td, body.student th { vertical-align: top; } body.student blockquote { margin: .3em .5em; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { width: 100%; } body.student td, body.student th { vertical-align: top; } body.student blockquote { margin: .3em .5em; } body.student tr { page-break-inside: avoid; }</style>
 
 ## Side 1: A monk’s own words
 
@@ -27,7 +27,7 @@ Three dots mean that we left words out. The words in round brackets were added b
 
 | Word | What it means here |
 |---|---|
-| **Bhoga** | the city of Srivijaya, now Palembang in Indonesia |
+| **Bhoga** | the city of Srivijaya, probably Palembang in Indonesia today |
 | **priests** | Buddhist monks |
 | **fortified** | with walls |
 | **the Middle Kingdom** | the middle part of India, and not China |

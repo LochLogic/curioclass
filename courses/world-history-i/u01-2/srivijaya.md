@@ -43,7 +43,7 @@ The stones, in Old Malay, call this state a kedatuan, the seat of a datu, a lead
 6. Buddhist teachers were given support.
 7. In 684 a garden with ponds was made, with a wish of good for all living things.
 
-Other stones carry a curse on people who betray the ruler. One stone warns a long list of people, from the sons of kings to judges, army leaders, craft workers, ship captains, merchants, the people who washed the king’s clothes, and the king’s own slaves. The slaves had not chosen to serve him, and the curse was on them too. The garden stone wishes that people’s herds, and the slaves they own, will do well. It wishes good for all, and it takes owning people for granted.
+Other stones carry a curse on people who betray the ruler. One stone warns a long list of people, from the sons of kings to judges, army leaders, craft workers, ship captains, merchants, the people who washed the king’s clothes, and the king’s own slaves. The slaves had not chosen to serve him, and the curse was on them too. The garden stone wishes that people’s herds, and the people they held as slaves, will do well. It wishes good for all, and it takes owning people for granted.
 
 **What scholars weigh**
 

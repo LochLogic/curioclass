@@ -80,19 +80,19 @@ The items are in the order of the papers.
 
 **s01-A1b** The people who already lived there. They lost land, or the power to rule themselves. Accept homes or farms. “Nobody lost”, “the city” or “the people who were sent” with no reason is H. *Look for: the people who already lived there; land or self-rule.*
 
-**s01-A2a** Pepper. From India, or from Cottonara or Barace in India. To Egypt, or to the Roman Empire. All three are needed for the mark; two is partly right. “Boats” for the good misses: the boats carried it. *Look for: pepper; from India to Egypt or the Roman Empire.*
+**s01-A2a** Pepper. From India, or from Cottonara or Barace in India. To Egypt, or to the Roman Empire. Accept also from Cottonara to Barace, the move that line d tells. All three are needed for the mark; two is partly right. “Boats” for the good misses: the boats carried it. *Look for: pepper; from India to Egypt or the Roman Empire, or from Cottonara to Barace.*
 
 **s01-A2b** His teaching on right conduct. Accept morality, or how to behave well. From India. To the land of a Greek king, or the Yona king. All three are needed for the mark; two is partly right. These are Ashoka’s own words, and the stem says so. *Look for: the teaching on right conduct; from India to a Greek king’s land.*
 
 ### Paper 2
 
-**s01-A4a** Desert or hill marks beside the river. Egypt is shaded as an area along the Nile and the delta. The trade route is a line over the sea. The invasion is an arrow that points into Egypt. The key has four different symbols. A trade line used as the border is D. The place of each mark is approximate. *Look for: a physical feature marked; Egypt shaded as an area; a sea trade route; an arrow into Egypt; a key with four different symbols.*
+**s01-A4a** Desert or hill marks beside the river. Egypt is shaded or outlined as an area along the Nile and the delta. The trade route is a line over the sea. The invasion is an arrow, or another mark, that reaches Egypt. The key has four different symbols. A trade line used as the border is D. The place of each mark is approximate. *Look for: a physical feature marked; Egypt shown as an area; a sea trade route; an arrow or another mark for the invasion that reaches Egypt; a key with four different symbols.*
 
-**s01-A4d** Trade beside the sea route. Conquest beside the arrow. Accept “taking control by force”. Two words on the map; the key alone is not enough. “Trade” for both is A. The comparison half of this standard is in A4c. *Look for: trade beside the route; conquest beside the arrow.*
+**s01-A4d** Trade beside the sea route. Conquest beside the mark for the invasion. Accept “taking control by force”. Two words on the map; the key alone is not enough. “Trade” for both is A. The comparison half of this standard is in A4c. *Look for: trade beside the route; conquest beside the mark for the invasion.*
 
 **s01-A4b** Two bars in two lanes on the one scale, each end within half a square. They share 305 to 185 BCE. Bars set one after the other are K. *Look for: Maurya bar 322 to 185 BCE; Ptolemy bar 305 to 30 BCE; shared years 305 to 185 BCE.*
 
-**s01-A5a** Origin: Augustus, a Roman emperor, by 14 CE. Authority: he gave the orders, so he knew what he did, but not how others felt. Structure: a list of his own deeds, cut in stone for the public. Context: he ruled an empire and wanted to be praised. Support: U2 shows trade with India, which fits contact with India, but it says nothing of kings or colonies. Accept “we would need the words of people in the colonies”. One tick for each check. Age as proof is J. A check that only names the maker is R. *Look for: origin; authority, with a limit; structure; context, with his reason to praise himself; support, using U2 or saying what is missing.*
+**s01-A5a** Origin: Augustus, a Roman emperor, by 14 CE. Authority: he gave the orders, so he knew what he did, but not how others felt. Structure: a list of his own deeds, cut in stone for the public. Context: he ruled an empire and wanted to be praised. Accept “Rome was at war in Germany”. Support: U2 shows trade with India, which fits contact with India, but it says nothing of kings or colonies. Accept another line of the source sheet that fits, such as the note that Rome took Egypt after a war. Accept “we would need the words of people in the colonies”. One tick for each check. Age as proof is J. A check that only names the maker is R. *Look for: origin; authority, with how he could know or a limit; structure; context, with what was happening, who it was for or his reason to praise himself; support, using a line of the source sheet or saying what is missing.*
 
 ### Paper 3
 
@@ -152,7 +152,7 @@ These items show what students remember. They are not part of the unit check.
 
 **R2** A path from India toward China, by Central Asia or by sea, and then to Korea and Japan. Carriers: monks, merchants or translated texts. One arrow of conquest is D.
 
-**R3** The land on the eastern coast of the Mediterranean. Monotheism is belief in one God. Belief in many gods is B.
+**R3** The land on the eastern coast of the Mediterranean. Monotheism is belief in one God. It does not mean that every faith with one God teaches the same; an answer that says so is B. Belief in many gods is a miss, with no letter. This is the item on Judaism. It asks about ancient lands. If talk turns to today’s borders, say that this map is about long ago, and take no side.
 
 **R4** Respect for parents and elders, and care for them. Worship of Confucius as a god is N.
 

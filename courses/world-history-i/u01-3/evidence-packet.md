@@ -23,7 +23,7 @@ credit: ours
 
 ## Side 2: Sources D to F
 
-<div style="border:1.5px solid #152534;padding:.1in .16in;margin:.1in 0;page-break-inside:avoid"><b>D. The garden stone of Srivijaya.</b> In a ruler’s name, 684. Cut in stone, in Old Malay.<br>It tells of ponds and trees, with a wish of good for all living things. It wishes that people’s herds, and the slaves they own, do well. It takes owning people for granted.</div>
+<div style="border:1.5px solid #152534;padding:.1in .16in;margin:.1in 0;page-break-inside:avoid"><b>D. The garden stone of Srivijaya.</b> In a ruler’s name, 684. Cut in stone, in Old Malay.<br>It tells of ponds and trees, with a wish of good for all living things. It wishes that people’s herds, and the people they held as slaves, do well. It takes owning people for granted.</div>
 
 <div style="border:1.5px solid #152534;padding:.1in .16in;margin:.1in 0;page-break-inside:avoid"><b>E. An account of 568.</b> By Menander, a Roman writer.<br>The Sogdian Maniakh asked the Turks’ ruler to sell silk straight to the Romans, and the ruler sent him.<br>This is a Roman’s account. We do not have Maniakh’s own words, or the ruler’s.</div>
 

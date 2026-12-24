@@ -7,7 +7,7 @@ credit: ours
 ---
 # Paper 2
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { width: 100%; } body.student td, body.student th { vertical-align: top; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { width: 100%; } body.student td, body.student th { vertical-align: top; } body.student tr { page-break-inside: avoid; }</style>
 
 Name: ______________________________
 
@@ -25,7 +25,7 @@ The map shows the coast and the Nile River. Add four things, and fill the four l
 
 ## A4d
 
-On your map, beside the sea route and beside the arrow, write the kind of interaction that each one shows.
+On your map, beside the sea route and beside your mark for the invasion, write the kind of interaction that each one shows.
 
 <div style="page-break-before:always"></div>
 

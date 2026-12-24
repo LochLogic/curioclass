@@ -41,7 +41,7 @@ Write “still to make” for the rest. Nobody signs for another. This unit has 
 - **Large print.** The source sheet and papers at 18 point. Copy the outline, the grid and the two drawings, each to a full page.
 - **A reader** reads the printed words, labels and glosses, as often as asked, and says a line’s letter as printed.
 - **A scribe** writes the student’s own words. For a map or a chart, the student points and says which mark goes there.
-- **A student who cannot see the drawings** has raised outlines, or this set description. U4a: “Rows of hills point up and down. Some are dotted and some are dark. Roads run between them. Three hills have the words mountain of gold. One road has the words road to the sea. There are four small houses. No people are drawn.” U4c: “A round mound has a railing around it, stairs, and four carved gateways.” The student still says what these suggest. Write “described” on the record.
+- **A student who cannot see the drawings** has raised outlines, or this set description. U4a: “Rows of hills point up and down. Some are dotted and some are dark. Roads run between them. Three hills have the words mountain of gold. One road has the words road to the sea. There are four small houses. No people are drawn.” U4c: “A round mound has a railing around it, stairs, and four carved gateways. On top is a small square railing, with a mast that has three bars across it.” The student still says what these suggest. Write “described” on the record.
 
 ## The story in one minute
 
@@ -50,7 +50,7 @@ Few people of the past left words, and most who did had power or a trade. Five q
 ## Care for students
 
 - **People who were sold or killed** come first, and are named plainly. They did not choose. Nobody plays them, and nobody weighs their lives against goods.
-- **Living peoples.** Buddhists live in Indonesia, China, India and many other lands. The people of Odisha, Palembang and Afghanistan live today. Do not look to one student when a people, a faith or a country is named.
+- **Living peoples.** Buddhists live in Indonesia, China, India and many other lands. The people of Odisha, Palembang, Afghanistan, China and the coast of East Africa live today. Do not look to one student when a people, a faith or a country is named.
 - **The readiness sheet** asks about six living traditions. Ask no one about their own faith, or whether they have one.
 
 ## What to know
@@ -71,7 +71,7 @@ The counts are planned and not yet tried. If you run over, stop until the next e
 | 12 | none | 28 exits x 25 | 12 |
 | 13 | the changed part of 28 maps x 20 | 28 claims x 45 | 21 |
 | 14 | at the desk: 28 exits of day 13 x 20; 28 of Paper 1 x 35 | 28 of Paper 2 x 49; the group list, 2 minutes | 25 |
-| 15 | 28 exits x 20, during the readiness sheet | 28 readiness sheets x 25; 28 of A3a to A3c x 25 | 23 |
+| 15 | about 24 exits x 20, during the readiness sheet | 28 readiness sheets x 25; 28 of A3a to A3c x 25; the last 4 exits x 20 | 25 |
 
 Read A5b and A4c on day 16, and A5c and A6 on day 17. Papers 3 and 4 go back on day 18. If more than a third of the class missed an exit, do the Second try case with everyone, and leave out the part that the day names first under Shorter or longer.
 
