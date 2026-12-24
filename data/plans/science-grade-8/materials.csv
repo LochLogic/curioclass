@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
 Cart kit,5,5 6 8 9 10 13 20 22 24,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
-Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
-Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
+Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
+Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
 Phone drawing,1,1 3,teacher folder,class,"phone-drawing.md, shown and not handed out.",no
 Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on side 1, six scenes and a signature on side 2. Kept all year.",no
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
 Question board,4,4 7 8 10 15 16 17 18 20 22 25,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
 Sticky notes,4,4 12 28,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52,supply shelf,student,One board and one marker for each student.,no
+Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -82,10 +82,10 @@ Day 46 student page,46,47 48,unit folder,student,The mended item on side 1 and t
 Opened speaker,46,47,teacher table,class,"One old speaker, opened by the teacher the afternoon before. Every sharp edge is taped or taken off. It is not joined to anything. Only the teacher holds it.",no
 Swing card,46,47 49,teacher table,class,"One stiff card, 7 by 12 centimeters, with a coil of 50 turns taped flat to its lower half. It hangs from a pencil on two equal book stacks, with a paper pointer below it. Made and tried by the teacher. On day 49 it helps the slowest table.",no
 Power clip,46,47 49 51,teacher table,class,"One AA cell of 1.5 volts in a switched holder, with a 10-ohm 1-watt resistor taped in line and two clips. Two of these: one to carry and one tested spare. Only the teacher connects it, for two seconds at a time.",no
-Block magnet,46,47 49 50 51 52,teacher table,group of five,"Six ceramic bar magnets, each taped to a wooden block, with a thin sponge about 1 centimeter thick on the front. On day 47 the teacher uses one. On days 51 and 52, three stay on blocks with a sponge on both ends, and three move to the carts. Counted out and in.",no
+Block magnet,46,47 49 50 51 52,teacher table,group of five,"Six ceramic bar magnets, each taped to a wooden block, with a thin sponge about 1 centimeter thick on the front. On day 47 the teacher uses one. On days 51 and 52, three stay on blocks with a sponge on both ends, and three move to the carts. For days 54 to 56, all six become the Magnet strips. Counted out and in.",no
 Printed coil record,46,47 49 50 51 52,teacher folder,class,"courses/science-grade-8/u03-1/coil-record.md, invented numbers. Two copies, for a table two meters away that anyone may use, and for a test that does not work.",no
 Question card,47,47 49 50,teacher folder,student,"Two small cards for each student, 60 in all. One question on each, written on days 47 and 49. Sorted on the Unit 3 question board on day 50.",no
-Speaker model page,47,51 52,unit folder,student,Side 2 of the day 47 student page. It gains a second arrow on day 51 and an energy source on day 52. Not marked. Kept for section 3.2.,no
+Speaker model page,47,51 52 57,unit folder,student,Side 2 of the day 47 student page. It gains a second arrow on day 51 and an energy source on day 52. Not marked. Kept for section 3.2.,no
 Right drawing for day 47,46,48,teacher folder,class,courses/science-grade-8/u03-1/right-drawing-47.md. Shown in the day 48 Warm-up.,no
 Unit 3 repair card,47,48,teacher folder,student,"repair-gaps.md. Four boxes on the front, and the answers on the back. One for each student.",no
 Answers for day 48,47,48 49,teacher folder,class,"answers-48.md, three right drawings. Shown in Partners on day 48, or during the day 49 Warm-up if Partners was left out.",no
@@ -93,9 +93,20 @@ Right drawing for day 48,47,49,teacher folder,class,right-drawing-48.md. Shown i
 Coil kit,48,49 50 51,supply shelf,group of five,"Six kits. Each has 6 meters of thin enameled copper wire (28 gauge) with sanded, taped ends, a tube 3 centimeters wide, a punched card 7 by 12 centimeters, a smooth pencil, a strip of paper for a pointer and tape. After day 49 each holds a labeled coil on its card. Three of them hang on book stacks on day 51.",no
 Day 49 student page,49,50 51 52,unit folder,student,The table of four pointer readings and the drawing with the gap. Not marked.,no
 Test things,49,50,supply shelf,group of five,"Six trays: a steel clip, an iron core, a foil ball, a brass key, a plastic cap and a wooden block. Each thing is checked with a magnet first, because some keys have steel inside. The seventh thing is the coil from the coil kit.",no
-Unit 3 question board,50,50 51 52,classroom wall,class,Chart paper with four headings: What moves the coil? What is in the gap? Where does the energy come from? What makes the force stronger? Covered before each exit ticket. Stays up for the unit.,no
+Unit 3 question board,50,50 51 52 53 58,classroom wall,class,Chart paper with four headings: What moves the coil? What is in the gap? Where does the energy come from? What makes the force stronger? Covered before each exit ticket. Stays up for the unit.,no
 Magnet cart,50,51 52,supply shelf,group of ten,"Three toy carts, each with a bar magnet taped along it, so that both ends reach past the cart, level with the magnet on the block, with N and S marked on both ends. Kept on the carts from day 51 to day 52.",no
-Compass,50,51,supply shelf,group of ten,"Three. Checked against each other before class. Each stands on a stack of books, level with the middle of the coil.",no
-Day 51 student page,51,52,unit folder,student,The tables of four cart tests and four coil tests. Not marked.,no
+Compass,50,51 54 55 56,supply shelf,group of five,"Eight: six in use and two spares. Three are used on day 51, each on a stack of books, level with the middle of the coil. On days 54 to 56, one for each group of five. Checked against each other before class, and kept in their own tray, half a meter from any magnet.",no
+Day 51 student page,51,52 57,unit folder,student,The tables of four cart tests and four coil tests. Not marked.,no
 Right drawing for day 51,50,52,teacher folder,class,right-drawing-51.md. Shown in the day 52 Warm-up.,no
 Cart lane,51,52,supply shelf,group of ten,"Three smooth lanes about 60 centimeters long, marked with tape, with a sponge at the far end.",no
+Magnet strip,53,54 55 56,teacher table,group of five,"Six stiff card strips, about 10 by 5 centimeters. One of the six bar magnets is taped flat on each, with a sponge on both ends, and N and S are marked. On day 56 two strips are taped to each two-magnet board.",no
+Large map sheet,53,54 55,supply shelf,group of five,"map-sheet.md, copied at 129 percent onto 11 by 17 inch paper. Six, and two spares. Tape on the table marks two corners.",no
+Two-magnet board,55,56,supply shelf,group of ten,"Three. two-magnet-sheet.md, copied at 129 percent onto 11 by 17 inch paper, and taped to the table or a wooden board. Two magnet strips are taped 8 centimeters apart.",no
+Printed field record,53,54 55 56,teacher folder,class,"field-record.md, invented numbers. Two copies, for a table two meters away that anyone may use, and for a test that does not work.",no
+My field test,54,54 55 56 57 66,teacher folder,student,"The day 54 student page, with four numbered boxes. Comment after class on day 54, finished on day 55, and scored after day 56. Read on day 57, handed in again and kept for day 66.",yes 56
+Day 53 student page,53,56,unit folder,student,"The drawing of the cart, the cardboard and the magnet’s field, and three written lines. Not marked.",no
+Test block,54,55,supply shelf,group of five,"Six plain wooden blocks, about the size of the bar magnet.",no
+Coil field map,56,57,teacher folder,class,"coil-field-map.md, shown large. A map from the model, not a measurement.",no
+Right drawing for day 53,53,54,teacher folder,class,right-drawing-53.md. Shown in the day 54 Warm-up.,no
+Right drawing for day 54,54,55,teacher folder,class,right-drawing-54.md. Shown in the day 55 Warm-up.,no
+Right drawing for day 58,58,59,teacher folder,class,right-drawing-58.md. Shown in the day 59 Warm-up.,no

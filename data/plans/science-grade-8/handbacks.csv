@@ -116,3 +116,19 @@ from_day,to_day,what,where,minutes,error,note
 52,53,s03-X52 not yet pile,On your own,5,D,"One before-and-after picture, with a loop around the pair and two energy bars. Students who wrote that the coils must touch draw the gap first."
 47,51,s03-P47-5,On your own,2,,The speaker model page. Students add the arrow on the magnet.
 51,52,s03-P51-7,On your own,3,,The same page. Students add an energy source.
+53,54,s03-X53,Warm-up,2,,"Sorted into three piles after class on day 53. Not graded. A right answer is read aloud, and students mend their own. The right drawing is shown."
+53,54,s03-X53 not yet pile,On your own,5,A,"They draw the cart, the cardboard and the field that reaches through it, and say what the cardboard stops."
+54,55,s03-X54,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle. The right drawing is shown."
+54,55,s03-X54 circles,On your own,5,A,"They follow the arrows on their own map from N to S, and draw four arrows for a turned magnet. Students who said that something touched the needles point to the gap."
+55,56,s03-X55,Warm-up,2,,"Sorted into three piles after class on day 55. Not graded. A right answer is read aloud, and students mend their own."
+55,56,s03-X55 not yet pile,On your own,5,E,"They read two lines from a test with a missing trial, and write one other thing that could have turned the needle."
+55,56,"My field test, not finished",On your own,10,,"Only the records that are not finished. They work while the not yet pile sits with the teacher, so the minutes do not add up."
+56,57,s03-X56,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
+56,57,s03-X56 circles,On your own,5,,"They follow the arrows across each gap on their day 56 maps, and write “pull” or “push” beside each one."
+57,58,s03-X57,Warm-up,2,,"Sorted into three piles after class on day 57. Not graded. A right answer is read aloud, and students mend their own."
+57,58,s03-X57 not yet pile,On your own,5,D,"They draw the path of the energy from the cell to the coil, and write why a pull becomes a push."
+58,59,s03-X58,Warm-up,2,,"Sorted into three piles after class on day 58. Not graded. A right answer is read aloud, and students mend their own. The right drawing is shown."
+58,59,s03-X58 not yet pile,On your own,5,D,The small group for day 59.
+47,57,s03-P47-5,On your own,8,,"The speaker model page. Students add two fields, a boundary and energy that goes in and out."
+54,55,"s03-P54-3 s03-P54-6 s03-P54-7 My field test, with a comment",Launch,1,,"One question about the weakness and the change, on boxes 3 and 4. Students finish box 4 on day 55."
+56,57,"My field test, with a score",Warm-up,1,,"Scored after class on day 56, 4 points. Students read it, and hand it in again for day 66."

@@ -393,16 +393,16 @@ science-grade-8,u03-1,48,routine,"unmarked exit: a right answer is read aloud, s
 science-grade-8,u03-1,47,case,"X47-X52 exits: toy bell magnet, falling steel washer, swinging magnet gap table, Rosa's five things, floating ring magnets, two coils on three cards",days 47 to 52; invented for practice; exit only,written,
 science-grade-8,u03-1,50,investigation,"one magnet and seven things: steel clip, iron core, foil, brass key, plastic, wood, coil with no current",day 50; review of science-grade-3 u02-1 day 20 for the steel check,written,
 science-grade-8,u03-1,48,case,"repair card for gaps: four boxes on forces across a gap, Earth's pull and energy from a cell",day 48; review of days 1 to 14 and grade 5 for Earth's pull,written,
-science-grade-8,u03-2,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel","days 53 to 58; named day 53; not air, not a wall, not a material",planned,yes
-science-grade-8,u03-2,,term,"compass needle: a small magnet that turns until it lines up with the field; shows direction, not strength",days 53 to 56; review of science-grade-8 u03-1 day 51,planned,yes
-science-grade-8,u03-2,,term,"system boundary: what is inside, and where energy crosses",day 57; review of science-grade-7 u02-1 day 25,planned,no
-science-grade-8,u03-2,,notation,"field arrows and curves: from N round to S; a drawing, with no lines in the space",days 54 to 58,planned,
-science-grade-8,u03-2,,model,"speaker model with both fields, a boundary and energy in and out",day 57; review of science-grade-8 u03-1 day 47,planned,
-science-grade-8,u03-2,,model,"model with four parts: loop round the pair, field, energy bars, another cause with a test",day 58,planned,
-science-grade-8,u03-2,,investigation,"map of the field around one bar magnet: 12 dots, one compass, wooden block, tapped table, magnet turned around",days 54 and 55; the scored magnetic record for M1,planned,
-science-grade-8,u03-2,,investigation,"two-magnet board: 10 dots, 8 centimeter gap, unlike ends and then two N ends",day 56; only the teacher moves a strip,planned,
-science-grade-8,u03-2,,routine,"judge a set-up with two questions: is there an open gap, and does something else join the two things",days 54 and 55,planned,
-science-grade-8,u03-2,,routine,"claim, evidence and reasoning in three lines","days 53, 57 and 58; review of science-grade-7 u01-2 day 12",planned,
-science-grade-8,u03-2,,case,"printed table: magnet cart with cardboard, plastic, a wooden block and a fan",day 53; invented for practice; review of the day 52 cart,planned,
-science-grade-8,u03-2,,case,"cork boat outside a glass bowl magnet, and two magnet train cars",day 58; invented for practice,planned,
-science-grade-8,u03-2,,case,"X53-X58 exits: nut on a shelf, clamped magnet with four dots, Dana's headphones, two hidden magnets in boxes, shaking game controller, long needle behind a screen",days 53 to 58; invented for practice; exit only,planned,
+science-grade-8,u03-2,53,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel","days 53 to 58; named day 53; not air, not a wall, not a material",written,yes
+science-grade-8,u03-2,53,term,"compass needle: a small magnet that turns until it lines up with the field; shows direction, not strength",days 53 to 56; review of science-grade-8 u03-1 day 51,written,yes
+science-grade-8,u03-2,57,term,"system boundary: what is inside, and where energy crosses",day 57; review of science-grade-7 u02-1 day 25,written,no
+science-grade-8,u03-2,54,notation,"field arrows and curves: from N round to S; a drawing, with no lines in the space",days 54 to 58,written,
+science-grade-8,u03-2,57,model,"speaker model with both fields, a boundary and energy in and out",day 57; review of science-grade-8 u03-1 day 47,written,
+science-grade-8,u03-2,58,model,"model with four parts: loop round the pair, field, energy bars, another cause with a test",day 58,written,
+science-grade-8,u03-2,54,investigation,"map of the field around one bar magnet: 12 dots, one compass, wooden block, tapped table, magnet turned around",days 54 and 55; the scored magnetic record for M1,written,
+science-grade-8,u03-2,56,investigation,"two-magnet board: 10 dots, 8 centimeter gap, unlike ends and then two N ends",day 56; only the teacher moves a strip,written,
+science-grade-8,u03-2,55,routine,"judge a set-up with two questions: is there an open gap, and does something else join the two things",days 54 and 55,written,
+science-grade-8,u03-2,53,routine,"claim, evidence and reasoning in three lines","days 53, 57 and 58; review of science-grade-7 u01-2 day 12",written,
+science-grade-8,u03-2,53,case,"printed table: magnet cart with cardboard, plastic, a wooden block and a fan",day 53; invented for practice; review of the day 52 cart,written,
+science-grade-8,u03-2,58,case,"cork boat outside a glass bowl magnet, and two magnet train cars",day 58; invented for practice,written,
+science-grade-8,u03-2,53,case,"X53-X58 exits: nut on a shelf, clamped magnet with four dots, Dana's headphones, two hidden magnets in boxes, shaking game controller, long needle behind a screen",days 53 to 58; invented for practice; exit only,written,
