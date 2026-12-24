@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-5
+unit: 5.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit, Day 59
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:12pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 59</p><p style="margin:.05in 0">Here is Record 1 for 254 × 32: 6,000, 1,500, 120, 400, 100 and 8. Record 2 has two rows. Each row is 254 × __ = __.</p><p style="margin:.05in 0">(a) Fill in both rows of Record 2.</p><p style="margin:.19in 0 0">254 × <span class="blank" style="width:0.90in"></span> = <span class="blank" style="width:1.40in"></span></p><p style="margin:.19in 0 0">254 × <span class="blank" style="width:0.90in"></span> = <span class="blank" style="width:1.40in"></span></p><p style="margin:.14in 0 .05in">(b) Tell which numbers from Record 1 make each row. Why do both records have the same total?</p><p style="margin:.17in 0 .02in">One row: <span class="blank" style="width:2.20in"></span> &emsp; The other row: <span class="blank" style="width:2.20in"></span></p><div style="border-bottom:1px solid #000;height:0.36in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.36in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.36in;box-sizing:border-box"></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:12pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 59</p><p style="margin:.05in 0">Here is Record 1 for 254 × 32: 6,000, 1,500, 120, 400, 100 and 8. Record 2 has two rows. Each row is 254 × __ = __.</p><p style="margin:.05in 0">(a) Fill in both rows of Record 2.</p><p style="margin:.19in 0 0">254 × <span class="blank" style="width:0.90in"></span> = <span class="blank" style="width:1.40in"></span></p><p style="margin:.19in 0 0">254 × <span class="blank" style="width:0.90in"></span> = <span class="blank" style="width:1.40in"></span></p><p style="margin:.14in 0 .05in">(b) Tell which numbers from Record 1 make each row. Why do both records have the same total?</p><p style="margin:.17in 0 .02in">One row: <span class="blank" style="width:2.20in"></span> &emsp; The other row: <span class="blank" style="width:2.20in"></span></p><div style="border-bottom:1px solid #000;height:0.36in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.36in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.36in;box-sizing:border-box"></div></div>
