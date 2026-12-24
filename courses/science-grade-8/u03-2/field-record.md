@@ -7,7 +7,7 @@ credit: Adapted from OpenSciEd Unit 8.3, lessons 4 and 5, https://openscied.org/
 ---
 # Printed field record
 
-**These results are invented for practice. Nobody measured them.** A real test is better evidence. Cover the parts for a day or a test that you have not reached. A student who only copies this page has not done the test. Choose a dot, and ask a groupmate to put the compass there.
+**These results are invented for practice. Nobody measured them.** A real test is better evidence. Cover the parts for a day or a test that you have not reached. A student who only copies this page has not done the test. Choose a dot, and ask a groupmate to put the compass there. You direct that reading, so draw the arrow, and give it a star.
 
 ### Side 1: one magnet (days 54 and 55)
 

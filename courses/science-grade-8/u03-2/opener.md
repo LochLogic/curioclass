@@ -21,7 +21,7 @@ A compass needle is a small magnet. It turns until it lines up with the field. I
 
 The curves that join the arrows are our drawing. The space has no lines in it.
 
-Two magnets make one field together, so a needle never points two ways. When N faces S, the arrows go straight across the gap. When N faces N, they turn away to both sides. In the very middle of that gap, the two pushes balance. There the needle ignores the magnets, and only Earth turns it.
+Two magnets make one field together, so a needle never points two ways. When N faces S, the arrows go straight across the gap. When N faces N, they turn away to both sides. In the very middle of that gap, the two pushes almost balance. There a needle may point any way.
 
 A coil with a current has a field like a magnet's. When the current reverses, every arrow turns around.
 
@@ -39,7 +39,7 @@ Strength waits for day 67, and stored energy at two distances waits for day 60. 
 
 ## The map set
 
-Each group has one large sheet, one compass and one magnet on a strip. Copy the sheet at 129 percent onto 11 by 17 inch paper, so that the dots are 5 to 6 centimeters from the magnet. Copied at 100 percent it still works, with the dots about 4 centimeters away.
+Each group has one large sheet, one compass and one magnet on a strip. Copy the sheet at 129 percent onto 11 by 17 inch paper, so that the dots are 5 to 6 centimeters from the magnet. Only letter paper? Copy at 100 percent and cut the strip to 7 centimeters. It still works, with the dots 3 to 4 centimeters away.
 
 Tape the bar magnet flat on a card strip, with a sponge on both ends. Check that N and S are at the two ends of the bar, and not on its wide faces.
 
@@ -65,7 +65,7 @@ Magnets stay at least 15 centimeters from any medical implant, and away from pho
 
 ## After class
 
-On days 53, 55, 57 and 58, sort the exit tickets into three piles, in about 10 minutes. On day 54, write one comment on each record. On day 56, score it. The class checks the day 54 and day 56 exit tickets the next day.
+On days 53, 55, 57 and 58, sort the exit tickets into three piles, in about 10 minutes. On day 55, also check box 4 of each record for a finish, 3 minutes. On day 54, write one comment on each record. On day 56, score it. The class checks the day 54 and day 56 exit tickets the next day.
 
 ## A room with nothing
 
