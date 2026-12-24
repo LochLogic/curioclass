@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 
 *Stop here. Look at the board when you are told.*
 
-**2. L.6.4d.** Look at the entry. How does it change or confirm your guess?
+**2. L.6.4d.** In your own words, how does the entry change or confirm your guess?
 
 | Your answer |
 |---|

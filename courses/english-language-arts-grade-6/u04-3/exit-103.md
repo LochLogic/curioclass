@@ -20,7 +20,7 @@ Name: ____________________________    Date: ______________
 |---|
 | <br><br><br><br><br><br>&nbsp; |
 
-**2. L.6.3b.** How can you tell that only the second sentence belongs in a story?
+**2. L.6.3b.** How do the words show that only the second sentence belongs in a story?
 
 | Your answer |
 |---|

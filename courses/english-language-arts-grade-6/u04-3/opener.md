@@ -24,18 +24,18 @@ Students write two pieces this week. The first explains one way of writing to a 
 
 ## Your marking
 
-A ticket gets a tick, or one dot by the first box to mend. A piece of writing gets one comment and no score. For each one, read the opening, the paragraph the writer has starred, and the ending. Look at the chart as well.
+A ticket gets a tick, or one dot by the first box to mend. A piece of writing gets one comment and no score. For each one, read the opening, the ending and one part between them. In the explanation that is the starred paragraph, with the chart. In the scene it is the part with the circled detail.
 
 | Evening | Tickets | Something else | Minutes |
 |---|---|---|---|
 | Day 99 | 30 at 20 seconds | | 10 |
-| Day 100 | 30 at 10 seconds | 16 explanations at 40 seconds | About 16 |
-| Day 101 | 30 at 15 seconds | 14 explanations at 40 seconds | About 17 |
+| Day 100 | 30 at 10 seconds | 14 explanations at 40 seconds | About 15 |
+| Day 101 | 30 at 15 seconds | 10 explanations at 40 seconds | About 15 |
 | Day 102 | 30 at 10 seconds | 10 scenes at 45 seconds | About 13 |
 | Day 103 | 30 at 20 seconds | | 10 |
 | Day 104 | 30 at 20 seconds | | 10 |
 
-The other 20 scenes are read in class on day 102, at 45 seconds each, while students work alone. That takes 15 minutes.
+Six explanations are read in class on day 101, in four minutes, while students draft. The other 20 scenes are read in class on day 102, at 45 seconds each, while students work alone. That takes 15 minutes.
 
 ## What to look for in the two pieces
 
@@ -50,7 +50,7 @@ Name one place in the piece, and say what a reader needs there. Leave the new wo
 | A steady, formal voice | |
 | An ending that follows from the facts | An ending that comes out of what happened |
 
-For both, think about who will read it, whether the sentences vary, and whether the voice stays the same. A comment might say, “Your chart shows that signs differ. In the starred part, a reader needs an example of one sign at work.”
+For both, think about who will read it, whether the sentences vary, and whether the voice stays the same. A comment might say, “Starred part: a reader needs to see one sign at work.”
 
 ## Where each paper ends
 
@@ -83,7 +83,7 @@ A student away for both writing days writes the explanation first. The scene can
 
 ## If your year is short
 
-Day 102 can fold into day 103. Keep the ticket from day 101 and the rereading in partners, and let the four spellings go home. All the comments then go back on day 103, so on the evening of day 101 read 14 explanations and 10 scenes, about 25 minutes, and read the other 20 scenes in class on day 103.
+Day 102 can fold into day 103. Keep the ticket from day 101 and the rereading in partners, and let the four spellings go home. All the comments then go back on day 103, so on the evening of day 101 read 10 explanations and 10 scenes, about 22 minutes, and read the other 20 scenes in class on day 103.
 
 ## Words that need care
 
@@ -91,4 +91,4 @@ A piece may use only signs that are printed in our texts. A student who wants an
 
 ## Set out
 
-You need lined paper, and the school's writing devices if you have them. On paper the piece does everything except the typing, so keep a note of who has not typed yet. Days 99, 102 and 104 need a printed dictionary for each pair, and it helps to have them nearby on 100 and 103. Each ticket has its passage on it and stays sealed until its last five minutes. For day 102 you write a dictionary entry on the board and cover it, and day 104 needs a small one as well.
+You need lined paper, and the school's writing devices if you have them. On paper the piece does everything except the typing, so keep a note of who has not typed yet. Days 99 and 102 need a printed dictionary for each pair, and it helps to have them nearby on 100 and 103. Each ticket has its passage on it and stays sealed until its last five minutes. For day 102 you write a dictionary entry on the board and cover it, and day 104 needs a small one as well.
