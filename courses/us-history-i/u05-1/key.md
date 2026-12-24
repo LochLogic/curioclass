@@ -50,7 +50,7 @@ Look for: House seats follow population, with numbers from Table 1; each state h
 
 A good answer: “Ohio had 6 seats and then 21, and Virginia fell from 23 to 15, so the Midwest gained power in the House. In the Senate Ohio still had 2, the same as Virginia.”
 
-**s05-P72-4.** Slave states got Missouri. Free states got Maine, and slavery was barred north of the line in the rest of the Louisiana land. The Osage Nation, the Kaw Nation or enslaved people such as William Wells Brown were not asked. Accept any other Native nation of that land, or free Black people.
+**s05-P72-4.** Slave states got Missouri. Free states got Maine, and slavery was barred north of the line in the rest of the Louisiana land. For slave states, accept slavery allowed south of the line too. The Osage Nation, the Kaw Nation or enslaved people such as William Wells Brown were not asked. Accept any other Native nation of that land, or free Black people.
 
 Look for: what slave states got: Missouri; what free states got: Maine, or the line; a group that was not asked.
 
@@ -92,7 +92,7 @@ A good answer: “It threw out the line and said the settlers would choose. The 
 
 ## Day 74
 
-**s05-X74.** The decision changed the law: the Court claimed that Congress could not bar slavery from a territory. The debates made slavery’s spread the question that voters and candidates had to answer: in Source E Lincoln says that the “real issue” is whether slavery is wrong. The raid was an armed attack and spread fear and blame: in Source F slaveholders charge that Republicans stir up revolts, and Lincoln denies it. Three different ways are needed. “It made people angry,” said three times, is one way. For the debates, accept that Douglas’s answer at Freeport angered slaveholders, if a detail from Source E is there too. For the raid, accept hope or admiration for the raiders, if the student says how that sharpened the conflict.
+**s05-X74.** The decision changed the law: the Court claimed that Congress could not bar slavery from a territory. The debates made slavery’s spread the question that voters and candidates had to answer: in Source E Lincoln says that the “real issue” is whether slavery is wrong. The raid was an armed attack and spread fear and blame: in Source F slaveholders charge that Republicans stir up revolts, and Lincoln denies it. Three different ways are needed. “It made people angry,” said three times, is one way. For the debates, accept that Douglas’s answer at Freeport angered slaveholders, if a detail from Source E is there too. Accept that the debates showed a country split over whether slavery is wrong. For the raid, accept hope or admiration for the raiders, if the student says how that sharpened the conflict.
 
 Look for: the ruling: Congress could not bar slavery from a territory, or Black Americans were denied citizenship; the debates: slavery became the question that voters and candidates had to answer, with a detail from Source E; the raid: an armed attack that spread fear and blame, with a detail from Source F.
 
@@ -124,7 +124,7 @@ A good answer: “Copeland went because he wanted to free people held by cruel l
 
 ## Day 75
 
-**s05-X75.** Supported: “The majority of the people of the North in 1860 decided it in their own favor.” In the free states 1,840,166 of 3,411,201 votes, about 54 in 100, went to Lincoln, whose party would bar slavery from the territories. Accept “voters,” since not everyone could vote. Not proved: that the party’s purpose is “to subvert our society” or to bring “the destruction of ourselves.” That is a prediction by the men who wrote it. The numbers count votes, and do not show plans. Accept Georgia’s first sentence, about slavery in the territories, only if the student ties it to what Lincoln’s voters chose. A student who lets the paper speak for all Georgians shows error B. A reason from the votes is enough without the exact number. Tell the class the next day that “avowed” is Georgia’s claim. Lincoln said that he had no purpose to touch slavery where it was.
+**s05-X75.** Supported: “The majority of the people of the North in 1860 decided it in their own favor.” In the free states 1,840,166 of 3,411,201 votes, about 54 in 100, went to Lincoln, whose party would bar slavery from the territories. Accept “voters,” since not everyone could vote. Not proved: that the party’s purpose is “to subvert our society” or to bring “the loss of our property” or “the destruction of ourselves.” That is a prediction by the men who wrote it. The numbers count votes, and do not show plans. Accept Georgia’s first sentence, about slavery in the territories, only if the student ties it to what Lincoln’s voters chose. A student who lets the paper speak for all Georgians shows error B. A reason from the votes is enough without the exact number. Tell the class the next day that “avowed” is Georgia’s claim. Lincoln said that he had no purpose to touch slavery where it was.
 
 Look for: the statement about the North’s majority, with a reason from the votes, such as most free-state votes or 54 in 100; the statement about destruction, with a reason that votes cannot prove it.
 
@@ -220,7 +220,7 @@ The four lines that you write are about the claim and its support, the countercl
 
 **Exit 74, another way.** Score it with the three look-fors of s05-X74, and mark the same column.
 
-1. The ruling changed the law: the Court claimed that Congress could not bar slavery from a territory, or that Black Americans were not citizens.
+1. The ruling changed the law: the Court claimed that Congress could not bar slavery from a territory, or that Black Americans were not citizens. If you told the student what the Court said, repeating it is not enough. Look for what it changed, such as that slavery could now go into any territory, or that the old line could not come back.
 2. The debates made slavery the question that voters and candidates had to answer, with a detail from Source E, such as “the real issue.”
 3. The raid was an armed attack, so it spread fear and blame, with a detail from Source F, such as slaveholders’ charge that Republicans “stir up” revolts. “It was an armed attack,” with nothing about what followed, only repeats the note.
 
