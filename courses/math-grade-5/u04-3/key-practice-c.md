@@ -18,9 +18,9 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 Show one question at a time. Each wrong answer has its letter beside it. A blank gets the letter for any other answer. A blank or wrong unit gets an x and no letter.
 
-- **1(a), equation.** 1/9 ÷ 4 = 1/36, or 4 × 1/36 = 1/9, or 1/4 × 1/9 = 1/36. B for 4/9. C for 36. I for 1/12. A for any other answer.
+- **1(a), equation.** 1/9 ÷ 4 = 1/36, or 4 × 1/36 = 1/9, or 1/4 × 1/9 = 1/36. B for 4/9, or for 4 × 1/9. C for 36, or for 4 ÷ 1/9. I for 1/12. A for any other answer.
 - **1(a), unit.** Liter, liters or L.
-- **1(b), equation.** 5 ÷ 1/7 = 35, or 35 × 1/7 = 5, or 5 × 7 = 35. B for 5/7. C for 1/35. H for any other answer.
+- **1(b), equation.** 5 ÷ 1/7 = 35, or 35 × 1/7 = 5, or 5 × 7 = 35. B for 5/7, or for 5 × 1/7. C for 1/35, or for 1/7 ÷ 5. H for any other answer.
 - **1(b), unit.** Lead, leads or pieces.
 - **3(c), quotient.** 1/22. B for 2/11. C for 22. I for 1/12. A for any other number.
 - **3(e), check.** 2 × 1/22 = 2/22 = 1/11. A if it is not right.

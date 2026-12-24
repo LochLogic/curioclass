@@ -273,13 +273,13 @@ s04-E1a1,"Only the ink is drawn, in 4 parts, and the whole liter is missing",,,A
 s04-E1a1,"4 liters are drawn, each cut into 9",,,C,Turns the total and the divisor around.
 s04-E1a1,8 large parts and 4 small ones are counted as 12,8+4,12,I,Counts pieces that are not equal.
 s04-E1a2,1/4,F(1;4),1/4,A,"Names the share as one of 4, and forgets the whole liter."
-s04-E1a2,4/9,4*F(1;9),4/9,B,Multiplies 4 and 1/9.
-s04-E1a2,36,4/F(1;9),36,C,Turns the total and the divisor around.
+s04-E1a2,"4/9, or 4 × 1/9",4*F(1;9),4/9,B,Multiplies 4 and 1/9.
+s04-E1a2,"36, or 4 ÷ 1/9",4/F(1;9),36,C,Turns the total and the divisor around.
 s04-E1a2,1/12,F(1;8+4),1/12,I,Counts 8 large parts and 4 small ones.
 s04-E1b1,"Only one meter is drawn, with 7 leads",1/F(1;7),7,H,Counts the leads in one meter only.
 s04-E1b1,One seventh of a meter is cut into 5,,,C,Turns the total and the divisor around.
-s04-E1b2,5/7,5*F(1;7),5/7,B,Multiplies 5 and 1/7.
-s04-E1b2,1/35,F(1;7)/5,1/35,C,Turns the total and the divisor around.
+s04-E1b2,"5/7, or 5 × 1/7",5*F(1;7),5/7,B,Multiplies 5 and 1/7.
+s04-E1b2,"1/35, or 1/7 ÷ 5",F(1;7)/5,1/35,C,Turns the total and the divisor around.
 s04-E1b2,7,1/F(1;7),7,H,Counts the leads in one meter only.
 s04-E2a2,15/9,F(3*5;9),15/9,E,Keeps only one denominator.
 s04-E2a2,15/4,F(3*5;4),15/4,E,Keeps only one denominator.
