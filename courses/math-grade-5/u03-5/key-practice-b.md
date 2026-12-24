@@ -32,7 +32,7 @@ Write 2 or 0 for each part you read, with a letter beside each 0. On the paper, 
 **After class, sheet 2.**
 
 - **4(a), the reason.** 9 is cut into 7 equal shares, and Ana takes 4 of them. That is 4 × 9 ÷ 7. E for seven shares divided into four, or for no true reason.
-- **4(b), the reason.** Each of b equal shares is q ÷ b, and Ana takes a of them. J for one example. E if a and b trade places.
+- **4(b), the reason.** Each of b equal shares is q ÷ b, and Ana takes a of them. That is a × q ÷ b. J for one example. E if a and b trade places.
 - **5(b), the drawing.** A shaded rectangle with sides labeled 2/7 and 3/14, on parts that are about equal. Tiles of 1/14, 4 by 3, are also right. A if the square is cut only one way, or if a label is missing.
 - **5(c), the explanation.** 98 parts fill the square and 6 are shaded, so the product is 6/98. 12 of 196 is also right. B for 21 parts. A for 14 parts. C if each tile is called 1/14.
 

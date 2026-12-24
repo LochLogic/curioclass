@@ -114,8 +114,8 @@ How Many Parts?,38,38,math folder,student,"30 copies, two sides. courses/math-gr
 "Unit 3 Check, Sheet 1",39,39 40 41,private folder,student,"30 copies, two sides. Never stapled to Sheet 2. Returned with dots on day 40, and scored that day. courses/math-grade-5/u03-5/unit-check-one.md",yes 40
 "Unit 3 Check, Sheet 1, large print",39,39 40 41,private folder,student,"Questions 1 and 2, for the students who use large print. courses/math-grade-5/u03-5/unit-check-one-large.md",yes 40
 "Unit 3 Check, Sheet 1, question 3, large print",39,39 40 41,private folder,student,"Question 3, for the students who use large print. courses/math-grade-5/u03-5/unit-check-one-large-b.md",yes 40
-"Unit 3 Check, Sheet 2",40,40 41,private folder,student,"30 copies, two sides. Never stapled to Sheet 1. courses/math-grade-5/u03-5/unit-check-two.md",yes 40
-"Unit 3 Check, Sheet 2, large print",40,40 41,private folder,student,For the students who use large print. courses/math-grade-5/u03-5/unit-check-two-large.md,yes 40
+"Unit 3 Check, Sheet 2",40,40 41,private folder,student,"30 copies, two sides. Never stapled to Sheet 1. courses/math-grade-5/u03-5/unit-check-two.md",no
+"Unit 3 Check, Sheet 2, large print",40,40 41,private folder,student,For the students who use large print. courses/math-grade-5/u03-5/unit-check-two-large.md,no
 Unit 3 folder,40,40 41,teacher desk,student,One private folder each. It holds both sheets and the day 39 exit.,no
 "Colored pencils, unit 3",40,40 41,pencil bin,student,"For the changes on day 40, in one color, and for marking and the rewritten part on day 41, in another color. No kit: any two colors that are not the regular pencil.",no
 "Repair Boxes, day 41",41,41,unit folder,student,"30 copies, two sides. courses/math-grade-5/u03-5/repair-boxes.md",no
