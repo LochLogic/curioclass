@@ -31,9 +31,9 @@ The course is thin after the redraw (data/plans/later.csv L8), so each unit belo
 
 Arc: five days on the categories and the year's tools (the seven interactions, the first cases, the inquiry, the timeline), five on geography and its displays ending in a layered network map, then three on the five source checks and the year's first written claim. The tools come first because every later unit reuses them as review.
 
-- Readiness: the last ten minutes of day 1, after the hook, on grade 7's Europe maps (ss7-europe-geo, not used in grade 8). Grade 7's fall of Rome (used in grade 8 civics) and the comparison skill (kept in use in grade 8) open as retrieval tasks on day 1.
+- Readiness: the last ten minutes of day 1, after the hook, on grade 7's Europe maps (ss7-europe-geo, not used in grade 8). Grade 7's fall of Rome (used in grade 8 civics) opens as a retrieval task on day 1, and the comparison skill (kept in use in grade 8) on day 5.
 - End-of-unit assessment, day 14: the seven kinds of interaction and the networks, geography and human factors, the five checks on two unseen sources, a map, a parallel timeline and a comparison chart item, the inquiry's enduring issue and supporting questions, and a short claim from selected evidence. Respond day 15.
-- Day 10's layered map has a device route (an offline mapping tool page, supplied data, no account) and a paper route; only the device route shows the technology part of D2.Geo.1, and the record says which route a student took.
+- Day 10's layered map has a device route (the map file begun on day 8 in the slide or drawing program the school already has) and a paper route; only the device route shows the technology part of D2.Geo.1, and the record says which route a student took.
 - Candidate: Srivijaya, kept, inside day 9, 0 added days. Candidate: the Indian Ocean as one trade system, kept, the rest of day 9, 0 added days. Candidate: Polynesian voyaging, dropped: no check set member names it and the unit has no free day.
 
 ## Unit 2. Belief and empire, about 300 to 1400 (days 16 to 30, weeks 4 to 6)
