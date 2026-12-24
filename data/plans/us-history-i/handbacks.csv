@@ -2,8 +2,8 @@ from_day,to_day,what,where,minutes,error,note
 71,72,s05-R1,opening,10,A,"readiness gap 1: after the hook, the grade 5 expansion reminder"
 71,73,s05-R2,warm-up,10,B,readiness gap 2: warm-up and first five minutes
 71,78,s05-R1 s05-R2,warm-up,5,C,the ss5-civil-war retrieval task opened at the readiness check
-71,85,s05-R3,warm-up,10,F,"readiness gap 3, reasked on day 83"
-71,86,s05-R4,warm-up,10,F,"readiness gap 4, reasked on day 83"
+71,85,s05-R3,teach,5,F,"readiness gap 3, reasked on day 83: the three amendments in their own words, then Second try 85"
+71,86,s05-R4,own,0,F,"readiness gap 4, reasked on day 83: case Z on Second try 86, a right and its enforcement"
 77,81,essay 1 draft 1 with written feedback,warm-up,5,I,feedback returned before day 81; read in the warm-up
 78,79,s05-X78,warm-up,5,C,"if more than a third miss the Proclamation's reach, the warm-up and first five minutes repair it"
 78,79,s05-P78-1 s05-P78-2,warm-up,3,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
@@ -14,10 +14,19 @@ from_day,to_day,what,where,minutes,error,note
 80,82,s05-X80,warm-up,0,E,"women's service left out: students add Cumming's nursing from day 80's Source B in day 82's warm-up"
 80,81,s05-P80-1,warm-up,2,N,judged aloud before writing starts
 81,82,s05-P81-1,warm-up,0,I,stays in the essay folder with draft 2
-81,84,essay 1 draft 2 and revision note s05-W81 s05-X81,writing,0,I,"feedback written during days 82 and 83, returned in day 84's warm-up"
-82,83,s05-X82,small group,5,H,"source test repair in a small group, since day 83 warm-up holds the R3 and R4 retrieval"
-82,87,s05-X82,opening,0,H,the question-and-investigate move returns for historians' accounts
+81,84,essay 1 draft 2 and revision note s05-W81 s05-X81,warm-up,2,I,"feedback written during days 82 and 83, returned in day 84's warm-up"
+82,83,s05-X82,own,5,H,Second try 83 in a small group for errors A and H; the warm-up holds the amendments question
+82,87,s05-X82,teach,0,H,the question-and-investigate move returns for historians' accounts
 84,89,essay 1 final (P1),items,0,,scored as components with the assessment
 88,91,essay 2 draft 1 with written feedback,warm-up,5,I,two school days later
 89,90,day 89 items,opening,5,,"feedback returned, then groups"
 91,92,"essay 2 draft 2, one-criterion feedback",warm-up,5,I,overnight written feedback on one criterion
+83,84,s05-X83,warm-up,0,AL,"handed back with its letter; the small group waits for day 85, since day 84 is writing time"
+83,85,s05-X83,own,5,AL,Second try 85 in a small group
+83,85,s05-P83-1,own,0,Z,"on the same slip: the three amendments, for students who missed the day 83 warm-up"
+84,85,s05-X84,warm-up,1,AH,handed back with one line to keep for essay 2
+85,86,s05-X85,own,5,F,"Second try 86 in a small group for errors F, AF and Z"
+86,87,s05-X86,own,5,U,"Second try 87 in a small group for errors U, R and W"
+87,88,s05-X87,warm-up,1,H,handed back; the teacher confers first with students marked H
+84,90,s05-W84,feedback,0,I,"the scored final, back with the unit check; the opener tells the teacher how to spread the reading"
+88,91,s05-W88 s05-X88,warm-up,0,G,"returned with draft 1 and its written feedback, since day 89 is the unit check"
