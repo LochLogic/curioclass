@@ -25,4 +25,6 @@ For error E, put two events in order and point to the cue. For error H, trace th
 
 ## Still owed
 
+The day 15 check, form B, may still be owed on day 21. A student who sat it on day 16 mends it in the reading time. A student who was away on both days sits it in Fifteen quiet minutes and Your own book, with the last 5 minutes at the start of day 22, and gets it back on day 25. The section 1.4 opener has the directions. That student writes the beginning of the story on day 22.
+
 The last six private readings are heard on day 21. A reader who is away that day has 90 seconds at the start of On your own on day 23, or goes first on day 28's list. A student who passed or was away for the scored discussion on day 20 has a turn on day 23, while classmates trade drafts. Stories are invented. No student has to write about their own flood, home or family.

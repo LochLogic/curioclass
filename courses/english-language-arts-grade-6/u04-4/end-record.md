@@ -10,7 +10,7 @@ teacher_note: Keep it in the teacher folder. It holds thirty students. Write the
 
 2 is all there, 1 is partly there, 0 is missing or goes against the text. There is no total.
 
-1 a person developed, 2 a paragraph's place, 3 meaning from context, 4 word parts, 5 two references, 6 checking a guess, 7 word links, 8 pairs of marks, 9 spelling, 10 two texts. Under Support, note reading aloud, a scribe, large print, extra time or a late date.
+1 a person developed, 2 a paragraph's place, 3 meaning from context, 4 word parts, 5 two references, 6 checking a guess, 7 word links, 8 pairs of marks, 9 spelling, 10 two texts. Under Support, note form B, reading aloud, a scribe, large print, extra time or a late date.
 
 | Student&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Folder | Cues | Support |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|

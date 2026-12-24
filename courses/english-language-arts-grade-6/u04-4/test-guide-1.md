@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 4.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Teacher only. Keep it in the teacher folder. A student away on day 106 sits the same paper later, so nobody sees this before then.
+teacher_note: Teacher only. Keep it in the teacher folder. It is for form A. Form B, for a student who was away on day 106, has a guide of its own.
 ---
 # Unit 4 test guide: sheets 1 and 2
 
