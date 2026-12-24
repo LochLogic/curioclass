@@ -1,10 +1,10 @@
 # Directions for key reads: World History I, unit 2
 
-For the blind key read of unit 2, days 16 to 20 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Sections 2.2 to 2.4 add their items when their days are written.
+For the blind key read of unit 2, days 16 to 22 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Sections 2.3 and 2.4 add their items when their days are written.
 
 ## What the student has at each item
 
-Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/.
+Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/.
 
 | Item | What is open |
 |---|---|
@@ -47,6 +47,20 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 | s02-P20-3 | one-god-many-gods.md, Side 1, with every other sheet away. Say where each bar begins, what land is written, and the three teachings |
 | s02-P20-4 | one-god-many-gods.md, Side 2, and the seven history lines on day 20’s student page |
 | s02-P20-5 | one-god-many-gods.md, Side 2, the line under the chart, with the seven history lines |
+| s02-X21, s02-X21b | exit-21.md: the caption is in the first question, and both questions are on one ticket. The wall card is turned over, the map is down, and the sheets and student pages are away |
+| s02-X22, s02-X22b | exit-22.md: the two cases are in the first question, with four word meanings under it, and both questions are on one ticket. The map is down, and the sheets and student pages are away |
+| s02-P21-1, s02-P21-2 | nothing more than the question |
+| s02-P21-3 | christian-muslim.md, in courses/world-history-i/u02-1/, Side 1, the box from the Catholic bishops. The teacher has just checked a ferry captain’s made-up page in the same way |
+| s02-P21-4 | yoruba-akan.md, Side 1, with four-questions.md on the wall. The second row of the table has four short starts |
+| s02-P21-5 | yoruba-akan.md, Side 2, in the same way |
+| s02-P21-6 | yoruba-akan.md, both sides |
+| s02-P21-7 | a partner’s row: make one up, and then check it |
+| s02-P22-1, s02-P22-2 | nothing more than the question. The folder is closed |
+| s02-P22-3 | kept-and-changed.md, Side 1 |
+| s02-P22-4 | kept-and-changed.md, Side 2, Case A, with the table under it. Side 1 is face down |
+| s02-P22-5 | kept-and-changed.md, Side 2, Case B and the lines under it. Side 1 is face down |
+| s02-P22-6 | kept-and-changed.md, Side 2. Side 1 was read in class and is face down |
+| s02-P22-7 | a partner’s rows for Case A: make them up, and then check them |
 
 ## Notes
 
@@ -54,3 +68,5 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 - The visitor’s lines in the exits are invented for practice. The teacher says so before and after each one.
 - history-lines.md is in the folder from day 17. A student may use it in place of a tradition’s own page. It is away during the exits, and on day 20 for s02-P20-3.
 - Arl, Benn, the hill town, the two villages, the king’s stone of day 20 and the cases on the Second try sheets are made up.
+- history-lines-yoruba-akan.md is in the folder from day 21. A student may use it in place of the followers’ boxes. It is away during the exits.
+- The guide, the lighthouse keeper, the ferry captain, the desert with three wells, the caption of day 21 and the two cases of exit 22 are made up.

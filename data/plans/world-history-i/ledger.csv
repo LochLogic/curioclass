@@ -120,18 +120,18 @@ world-history-i,u02-1,16,case,"six traditions placed in time and on a map, with 
 world-history-i,u02-1,16,case,E16 to E20 a visitor's captions and labels on the six traditions,exits only,written,
 world-history-i,u02-1,18,text,"Analects, Legge's translation: book 1 chapter 6, book 12 chapters 2 and 22",day 18; three short lines,written,
 world-history-i,u02-1,17,text,"twelve followers' pages, two for each of six traditions, in our words",days 17 to 19; rows 17G to 19I of sources.csv,written,
-world-history-i,u02-2,,term,"orisa (spiritual beings of Yoruba tradition, who each care for a part of the world)",day 21; new; never lesser spirits,planned,yes
-world-history-i,u02-2,,term,"abosom (deities of Akan tradition, linked with rivers, seas, lightning and trees)",day 21; new,planned,yes
-world-history-i,u02-2,,term,Vodun (a living religion in Benin),day 21; new; three followers' short words only,planned,yes
-world-history-i,u02-2,,term,babalawo (a priest of Ifa who keeps its verses in memory and answers people's questions),day 21; new,planned,yes
-world-history-i,u02-2,,term,diviner (a person trained to seek answers in the way a tradition teaches),day 21; new,planned,yes
-world-history-i,u02-2,,term,adopted faith (a faith that people took up),"day 22; new; shaped means people chose, kept and changed",planned,yes
-world-history-i,u02-2,,term,mihrab (the niche in a mosque that shows the way to pray),day 22; new,planned,yes
-world-history-i,u02-2,,routine,"the maker's check: position, purpose, limits",day 21; new; used with no help on day 28,planned,
-world-history-i,u02-2,,routine,"four rows for a case: older practice, what people kept, what they changed and who chose, what the case cannot show",day 22; new; the filled example is taken away in the same day,planned,
-world-history-i,u02-2,,model,"a ferry captain's page: position, purpose and limits","day 21; made up, no faith in it",planned,
-world-history-i,u02-2,,case,"Ethiopia: the temple at Yeha made a church, and King Ezana's coins",day 22; worked example; not for 2.4 as an unseen case,planned,
-world-history-i,u02-2,,case,the earth pillar turned toward Mecca as mihrab and tower,day 22; no date and no country given,planned,
-world-history-i,u02-2,,case,"rulers of the Hausa cities and Songhai, and the scholars who objected",day 22,planned,
-world-history-i,u02-2,,case,"E21 a visitor's caption on Africa, and E22 drum rhythms in hymns and stories that teach charity",exits only,planned,
-world-history-i,u02-2,,text,"two Yoruba pages and two Akan pages, in our words","day 21; rows 21A, 21B, 21E to 21H of sources.csv",planned,
+world-history-i,u02-2,21,term,"orisa (spiritual beings of Yoruba tradition, who each care for a part of the world)",day 21; new; never lesser spirits,written,yes
+world-history-i,u02-2,21,term,"abosom (deities of Akan tradition, linked with rivers, seas, lightning and trees)",day 21; new,written,yes
+world-history-i,u02-2,21,term,Vodun (a living religion in Benin),day 21; new; three followers' short words only,written,yes
+world-history-i,u02-2,21,term,babalawo (a priest of Ifa who keeps its verses in memory and answers people's questions),day 21; new,written,yes
+world-history-i,u02-2,21,term,diviner (a person trained to seek answers in the way a tradition teaches),day 21; new,written,yes
+world-history-i,u02-2,22,term,adopted faith (a faith that people took up),"day 22; new; shaped means people chose, kept and changed",written,yes
+world-history-i,u02-2,22,term,mihrab (the niche in a mosque that shows the way to pray),day 22; new,written,yes
+world-history-i,u02-2,21,routine,"the maker's check: position, purpose, limits",day 21; new; used with no help on day 28,written,
+world-history-i,u02-2,22,routine,"four rows for a case: older practice, what people kept, what they changed and who chose, what the case cannot show",day 22; new; the filled example is taken away in the same day,written,
+world-history-i,u02-2,21,model,"a ferry captain's page: position, purpose and limits","day 21; made up, no faith in it",written,
+world-history-i,u02-2,22,case,"Ethiopia: the temple at Yeha made a church, and King Ezana's coins",day 22; worked example; not for 2.4 as an unseen case,written,
+world-history-i,u02-2,22,case,the earth pillar turned toward Mecca as mihrab and tower,day 22; no date and no country given,written,
+world-history-i,u02-2,22,case,"rulers of the Hausa cities and Songhai, and the scholars who objected",day 22,written,
+world-history-i,u02-2,21,case,"E21 a visitor's caption on Africa, and E22 drum rhythms in hymns and stories that teach charity",exits only,written,
+world-history-i,u02-2,21,text,"two Yoruba pages and two Akan pages, in our words","day 21; rows 21A, 21B, 21E to 21H of sources.csv",written,
