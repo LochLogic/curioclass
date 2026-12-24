@@ -11,7 +11,8 @@ it used.
 ## The retool rule
 
 - **The kit is frozen within a grade.** Templates, notes and rules do not change while a grade's jobs run, and no
-  lead run notes are added to prompts: if a rule is missing, the job is a faulty job, fixed after the grade.
+  lead run notes are added to prompts: if a rule is missing, the job is a faulty job, fixed after the grade. One exception (2026-12-24): lessons.txt, the
+  faults the final reads keep finding, is read live by every job and may change within a grade.
 - **Changes land only between grades** (and after a subject's first-grade probe, once, in a subject's first grade).
   Each change is logged in RETOOL.md with the date, the finding it answers (with the stage that found it and the stage
   that made it) and the new KIT-VERSION, which is bumped in this file. The remaining queue is then regenerated.

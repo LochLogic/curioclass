@@ -7,6 +7,8 @@ Claude's final read; a fix round acts on your FIRM findings and you may be asked
 docs/reviews/, earlier read reports, docs/pipeline/shared/, _scratch/, build/ or git history. Never run git. You change
 no file: this read only reports.
 
+Read docs/pipeline/kit/lessons.txt first: the faults Claude's final reads keep finding. Look for those before anything else.
+
 ## What you read (the layers read)
 {files}
 
@@ -55,12 +57,13 @@ For each day: does it run its engine in substance, not just in names?
    key or its day is a content FIRM.
 6. Exit and check questions, one at a time (the kinds readers missed in the planted-fault test, 2026-12-22): name the line
    of this day or an earlier one that taught each thing the question asks for; when there is none, that is FIRM. Then look
-   for its answer in everything students read, hear or keep that day, story and source files too; an answer they can copy is
-   FIRM, never SOFT. A thing a step uses that no materials or print line lists is FIRM when the step cannot run without it.
+   for its answer in everything students read, hear or keep that day, story and source files too. An answer to that same
+   question they can copy, or were just told, is FIRM. On a daily check with a new example, notes, a class model or a
+   definition in view is SOFT; on a unit or course check those are away unless the page says otherwise. A thing a step uses that no materials or print line lists is FIRM when the step cannot run without it.
 
 ## Severity
-FIRM is a hard fault only: unsafe; wrong content or fact; a key that marks a right answer wrong, or a giveaway on a
-student's page; a part that cannot run in its minutes with one adult (arithmetic shown); an invariant missing in
+FIRM is a hard fault only: unsafe; wrong content or fact; a key that marks a right answer wrong, or an answer a
+student can copy to that same question; a part that cannot run in its minutes with one adult (arithmetic shown); an invariant missing in
 substance; a page contradicting itself or the layers above; a ladder gap; a goal, item or hand-off the page lost; a
 FAIL line of the checks. Everything else is SOFT and never fails the read: at most about 4 SOFTs a day and 6 for the
 section plan.
