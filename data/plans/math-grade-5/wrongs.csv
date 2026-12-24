@@ -362,13 +362,6 @@ sC-E55e,47,11*4+3,47,J,Adds an edge that should multiply.
 sC-E55f,W for (a),,,F,Another part is found first.
 sC-E55f,V for (b),,,F,Another part is found first.
 sC-E55f,Z for (c),,,F,The 7 joins the 4 first.
-sC-E55g,57,4*16-7,57,F,The group is not used.
-sC-E55g,13,4+(16-7),13,G,From 4 + 9.
-sC-E55h,36,4*(16-7),36,F,Another group first.
-sC-E55h,13,4+16-7,13,G,From 4 + 16 − 7.
-sC-E55i,44,16+7*4,44,F,Only one number in the group is multiplied.
-sC-E55i,71,16*4+7,71,F,Only one number in the group is multiplied.
-sC-E55i,27,16+7+4,27,G,All added.
 sC-E55j,18 + 13 × 5,18+13*5,83,F,The group is left out.
 sC-E55j,5 × 18 + 13,5*18+13,103,F,The group is left out.
 sC-E55j,18 + (13 × 5),18+(13*5),83,F,The group is in the wrong place.
@@ -425,3 +418,10 @@ sC-X56d,6 2/44,6+F(2;44),266/44,B,The total is the denominator.
 sC-X56d,"6 alone, or 6 R2",6,6,N,The last 2 are not shared.
 sC-X56d,7/44,7/44,7/44,K,The students come first.
 sC-X56d,42 and 49,,,M,These are the multiples.
+sC-E55g,(a) 57,4*16-7,57,F,The group is not used.
+sC-E55g,(a) 13,4+(16-7),13,G,From 4 + 9.
+sC-E55g,(b) 36,4*(16-7),36,F,Another group first.
+sC-E55g,(b) 13,4+16-7,13,G,From 4 + 16 − 7.
+sC-E55g,(c) 44,16+7*4,44,F,Only one number in the group is multiplied.
+sC-E55g,(c) 71,16*4+7,71,F,Only one number in the group is multiplied.
+sC-E55g,(c) 27,16+7+4,27,G,All added.
