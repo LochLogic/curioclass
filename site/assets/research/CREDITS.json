@@ -598,5 +598,285 @@
     "author": "Edgar Samuel Paxson, 1912 painting (no picture of her from life exists)",
     "credit": "Montana State Capitol",
     "alt": "A painting imagining Sacagawea in a fringed dress with long braids, holding a staff and pointing the way."
+  },
+  "ankylosaurus": {
+    "title": "Ankylosaurus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "An orange-brown dinosaur on four short legs, with bony plates on its back and a round club at the end of its tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "brontosaurus": {
+    "title": "Brontosaurus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Brontosaurus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "A gray-brown dinosaur on four thick legs, with a long neck and a very long, thin tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "dilophosaurus": {
+    "title": "Dilophosaurus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "An orange dinosaur standing on two legs, with a red crest on its head and a long tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "pachycephalosaurus": {
+    "title": "Pachycephalosaurus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "A striped dinosaur standing on two legs, with a round red dome and small spikes on its head.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "parasaurolophus": {
+    "title": "Parasaurolophus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "A green dinosaur with white spots and a long, curved crest that sticks out behind its head.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "stegosaurus": {
+    "title": "Stegosaurus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Stegosaurus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "An orange dinosaur on four legs, with tall gray plates along its back and spikes on its tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "triceratops": {
+    "title": "Triceratops 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Triceratops_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "A dark dinosaur on four legs, with three horns, a beak and a wide frill behind its head.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "tyrannosaurus-rex": {
+    "title": "Tyrannosaurus 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "A big striped dinosaur standing on two strong legs, with a huge head and tiny arms.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "velociraptor": {
+    "title": "Velociraptor 2026.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Velociraptor_2026.jpg",
+    "license": "CC0",
+    "author": "Plegadis",
+    "credit": "Wikimedia Commons",
+    "alt": "A small brown dinosaur covered in feathers, standing on two red legs with a big claw on each foot.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "iguanodon": {
+    "title": "1825 - Iguanodon.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:1825_-_Iguanodon.png",
+    "license": "CC0",
+    "author": "Atlantis536",
+    "credit": "Wikimedia Commons",
+    "alt": "A big brown dinosaur walking on four legs, with a spike on each thumb.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "plateosaurus": {
+    "title": "1837 - Plateosaurus.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:1837_-_Plateosaurus.png",
+    "license": "CC0",
+    "author": "Atlantis536",
+    "credit": "Wikimedia Commons",
+    "alt": "A gray striped dinosaur walking on two legs, with a long neck, a long tail and clawed hands.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "giraffatitan": {
+    "title": "Giraffatitan DB.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffatitan_DB.jpg",
+    "license": "Public domain",
+    "author": "Dmitry Bogdanov",
+    "credit": "Wikimedia Commons",
+    "alt": "A tan and white dinosaur on four tall legs, with a very long neck and its tail up off the ground.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "coelophysis": {
+    "title": "Coelophysis size flipped.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Coelophysis_size_flipped.jpg",
+    "license": "Public domain",
+    "author": "Jeff Martz, National Park Service",
+    "credit": "Wikimedia Commons",
+    "alt": "A thin gray and black dinosaur running on two legs, with a blue snout, a red neck and a long tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "cryolophosaurus": {
+    "title": "CryolophosaurusDB.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:CryolophosaurusDB.jpg",
+    "license": "Public domain",
+    "author": "Dmitry Bogdanov",
+    "credit": "Wikimedia Commons",
+    "alt": "The head, neck and arms of a dinosaur under a cloudy sky, with a red crest that sticks up on top of its head.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "allosaurus": {
+    "title": "Allosaurus TD.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Allosaurus_TD.png",
+    "license": "CC BY 4.0",
+    "author": "TotalDino",
+    "credit": "Wikimedia Commons",
+    "alt": "A green and brown dinosaur walking on two legs, with sharp claws and small horns over its eyes.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "borealopelta": {
+    "title": "Borealopelta markmitchelli.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Borealopelta_markmitchelli.png",
+    "license": "CC BY 4.0",
+    "author": "Connor Ashbridge",
+    "credit": "Wikimedia Commons",
+    "alt": "A reddish brown dinosaur on four legs, covered in rows of armor, with long spikes at its shoulders.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "eoraptor": {
+    "title": "Eoraptor resto. 01.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Eoraptor_resto._01.png",
+    "license": "CC BY 3.0",
+    "author": "Conty",
+    "credit": "Wikimedia Commons",
+    "alt": "A small green dinosaur standing on two thin legs beside a fern, with little hands and a long tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "chilesaurus": {
+    "title": "Chilesaurus .jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chilesaurus_.jpg",
+    "license": "CC BY 3.0",
+    "author": "Arcovenator",
+    "credit": "Wikimedia Commons",
+    "alt": "A gold dinosaur with red stripes, running on two legs, with a small beak and a long neck.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "deinocheirus": {
+    "title": "Deinocheirus Restoration.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png",
+    "license": "CC BY 4.0",
+    "author": "PaleoNeolitic",
+    "credit": "Wikimedia Commons",
+    "alt": "A big gray-brown dinosaur walking on two legs, with a tall hump on its back, a long flat snout and big clawed hands.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "gallimimus": {
+    "title": "Gallimimus Restoration.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png",
+    "license": "CC BY 4.0",
+    "author": "PaleoNeolitic",
+    "credit": "Wikimedia Commons",
+    "alt": "A feathered dinosaur that looks like an ostrich, with a long neck, long legs and a long tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "maiasaura": {
+    "title": "Maiasaura BW.jpg (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Maiasaura_BW.jpg",
+    "license": "CC BY 3.0",
+    "author": "Nobu Tamura",
+    "credit": "Wikimedia Commons",
+    "alt": "A big green dinosaur on four legs, with a small young one walking beside it.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "muttaburrasaurus": {
+    "title": "Muttaburrasaurus langdoni.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_langdoni.png",
+    "license": "CC BY 4.0",
+    "author": "Connor Ashbridge",
+    "credit": "Wikimedia Commons",
+    "alt": "A big gray dinosaur standing on two legs, with a bump on its nose and a long tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "oviraptor": {
+    "title": "Oviraptor Restoration.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+    "license": "CC BY 4.0",
+    "author": "PaleoNeolitic",
+    "credit": "Wikimedia Commons",
+    "alt": "A feathered dinosaur walking on two legs, with an orange head and a short beak.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "patagotitan": {
+    "title": "Patagotitan TD.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Patagotitan_TD.png",
+    "license": "CC BY 4.0",
+    "author": "UnexpectedDinoLesson",
+    "credit": "Wikimedia Commons",
+    "alt": "A huge yellow and orange dinosaur on four thick legs, with a very long neck held up high.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "sinosauropteryx": {
+    "title": "Sinosauropteryx color.jpg (cropped, scale bar removed)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_color.jpg",
+    "license": "CC BY 4.0",
+    "author": "Fiann M. Smithwick, Robert Nicholls, Innes C. Cuthill, Jakob Vinther",
+    "credit": "Wikimedia Commons",
+    "alt": "A small reddish-brown and white dinosaur running on two legs, with a dark mask across its eye and a striped tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "spinosaurus": {
+    "title": "Spinosaurus aegyptiacus life reconstruction.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinosaurus_aegyptiacus_life_reconstruction.png",
+    "license": "CC BY 4.0",
+    "author": "Connor Ashbridge",
+    "credit": "Wikimedia Commons",
+    "alt": "A brown dinosaur with a long, narrow snout, a tall sail on its back and a deep, flat tail.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "therizinosaurus": {
+    "title": "Therizinosaurus Restoration.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png",
+    "license": "CC BY 4.0",
+    "author": "PaleoNeolitic",
+    "credit": "Wikimedia Commons",
+    "alt": "A big dark brown dinosaur walking on two legs, with a long neck, a round belly and very long claws on its hands.",
+    "what": "Picture",
+    "note": "An artist's best guess, made from the bones."
+  },
+  "microraptor": {
+    "title": "Microraptor mmartyniuk true colors.png (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Microraptor_mmartyniuk_true_colors.png",
+    "license": "CC BY 3.0",
+    "author": "Matt Martyniuk and Tyrannosaure",
+    "credit": "Wikimedia Commons",
+    "alt": "A small blue and black dinosaur with long feathers on its arms, legs and tail.",
+    "what": "Picture",
+    "note": "An artist's best guess. The real feathers were blacker than this."
   }
 }

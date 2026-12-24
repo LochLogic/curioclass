@@ -1247,6 +1247,9 @@ social-studies-grade-5,3,key,2026-12-23,pass,yes,docs/reviews/social-studies-gra
 world-geography-and-ancient-civilizations-i,C,key,2026-12-23,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-i/keyread-C-2026-12-23-3.md,world-geography-and-ancient-civilizations-i-uc-20261223-3,not settled: sC-X160b
 world-geography-and-ancient-civilizations-i,C,key,2026-12-23,fail,yes,docs/reviews/world-geography-and-ancient-civilizations-i/keyread-C-2026-12-23-4.md,world-geography-and-ancient-civilizations-i-uc-20261223-4,not settled: sC-X160b
 world-geography-and-ancient-civilizations-i,C,key,2026-12-23,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-i/keyread-C-2026-12-23-5.md,world-geography-and-ancient-civilizations-i-uc-20261223-5,
+world-geography-and-ancient-civilizations-i,C,key,2026-12-23,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-i/keyread-C-2026-12-23-6.md,world-geography-and-ancient-civilizations-i-uc-20261223-6,
+world-history-i,3,key,2026-12-23,fail,yes,docs/reviews/world-history-i/keyread-u03-2026-12-23-1.md,world-history-i-u03-20261223-1,"not settled: s03-X32b, s03-X37, s03-X37b; not solved: s03-R1, s03-R2, s03-R3"
+world-history-i,3,key,2026-12-23,incomplete,yes,docs/reviews/world-history-i/keyread-u03-2026-12-23-2.md,world-history-i-u03-20261223-2,"not solved: s03-R1, s03-R2, s03-R3"
 english-language-arts-grade-6,3,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/keys-english-language-arts-grade-6-u03-days-63-82-2026-12-23.md,english-language-arts-grade-6-u03-20261223-4,
 english-language-arts-grade-6,3,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/keys-english-language-arts-grade-6-u03-days-83-86-2026-12-23.md,english-language-arts-grade-6-u03-20261223-5,
 science-grade-8,1,key,2026-12-23,fail,yes,docs/reviews/science-grade-8/answer-key-science-grade-8-u01-re-2026-12-23.md,science-grade-8-u01-20261223-1,not settled: s01-X8
@@ -1318,5 +1321,20 @@ english-language-arts-grade-6,C,key,2026-12-23,pass,yes,docs/reviews/english-lan
 math-grade-5,2,key,2026-12-23,fail,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23.md,math-grade-5-u02-20261223-1,not settled: s02-E3a1
 math-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23-2.md,math-grade-5-u02-20261223-2,
 math-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23-3.md,math-grade-5-u02-20261223-3,
+english-language-arts-grade-6,4,key,2026-12-23,fail,partial,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23.md,english-language-arts-grade-6-u04-20261223-1,"not settled: s04-X99b; answer seen before reveal: s04-X102a, s04-X91b"
+english-language-arts-grade-6,4,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23-2.md,english-language-arts-grade-6-u04-20261223-2,
+english-language-arts-grade-6,4,key,2026-12-23,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23-3.md,english-language-arts-grade-6-u04-20261223-3,not settled: s04-A3b
+english-language-arts-grade-6,4,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u04-2026-12-23-4.md,english-language-arts-grade-6-u04-20261223-4,
+math-grade-5,2,key,2026-12-23,fail,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23.md,math-grade-5-u02-20261223-1,not settled: s02-E3a1
+math-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23-2.md,math-grade-5-u02-20261223-2,
+math-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u02-2026-12-23-3.md,math-grade-5-u02-20261223-3,
+english-language-arts-grade-6,C,key,2026-12-23,fail,partial,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-uC-2026-12-23-3.md,english-language-arts-grade-6-uc-20261223-5,not settled: sC-A109d; answer seen before reveal: sC-A109a
+english-language-arts-grade-6,C,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-uC-2026-12-23-4.md,english-language-arts-grade-6-uc-20261223-6,
 math-grade-5,3,key,2026-12-23,fail,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u03-2026-12-23.md,math-grade-5-u03-20261223-1,"not settled: s03-X22, s03-X26, s03-X34"
 math-grade-5,3,key,2026-12-23,pass,yes,docs/reviews/math-grade-5/answer-key-math-grade-5-u03-2026-12-23-2.md,math-grade-5-u03-20261223-2,
+social-studies-grade-5,8,key,2026-12-23,pass,yes,docs/reviews/social-studies-grade-5/keyread-u08-2026-12-23-1.md,social-studies-grade-5-u08-20261223-1,
+world-history-i,3,key,2026-12-23,pass,yes,docs/reviews/world-history-i/keyread-u03-2026-12-23-3.md,world-history-i-u03-20261223-3,
+us-history-i,5,key,2026-12-23,incomplete,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-1.md,us-history-i-u05-20261223-2,
+us-history-i,5,key,2026-12-23,incomplete,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-2.md,us-history-i-u05-20261223-5,
+us-history-i,5,key,2026-12-23,fail,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-3.md,us-history-i-u05-20261223-7,not settled: s05-E7
+us-history-i,5,key,2026-12-23,incomplete,yes,docs/reviews/us-history-i/keyread-u05-2026-12-23-4.md,us-history-i-u05-20261223-8,
