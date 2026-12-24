@@ -46,3 +46,17 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s03-X29,Warm-up,5,G,Point to both parts of the side in braces. The small group on day 30 is for G. F waits for the day 31 lesson.
 30,31,s03-X30,Warm-up,5,D,"Shade the inside, and trace the edge. The small group on day 31 is for D. The teacher meets E while walking."
 31,32,s03-X31,Warm-up,5,F,Count the parts in the whole first. The first five minutes of day 32.
+42,43,s04-X42,Warm-up,5,C,"Name the total first, and then cut every part of the meter. The small group on day 43 is for C and A. B and H wait for day 45, which teaches how to count groups."
+43,44,s04-X43,Warm-up,5,I,Carry the small cuts across the whole tape. The small group on day 44 is for every letter on the day 43 slips.
+44,45,s04-X44,Warm-up,5,A,"Multiply the share, and see if it makes the total again. The small group on day 45 is for every letter on the day 44 slips."
+45,46,s04-X45,Warm-up,5,B,"Count the groups in one whole, and then in every whole. This is for B and H."
+46,47,s04-X46,Warm-up,5,H,"Multiply the answer by the size of one group, and see if the total comes back. The warm-up shows H and B. The small group on day 47 is for every letter on the day 46 slips."
+47,48,s04-X47,Warm-up,5,C,"Write the total first, and then the equation. The warm-up shows C and A. The small group on day 48 is for every letter on the day 47 slips."
+48,49,s04-X48,Warm-up,5,F,"Count the whole meters, and then the smaller pieces, in the same length. If another letter is more common, it takes these minutes."
+49,50,s04-X49,Warm-up,5,D,"Rewrite the mixed number with equal parts, and then multiply. The warm-up shows D and E. The small group on day 50 is for every letter on the day 49 slips."
+50,51,s04-X50,Warm-up,4,E,"Name every part of the whole meter after the second cut. If B, C or H is more common, it takes these minutes. There is no small group on day 51, so the teacher looks first at the boards of students with another letter."
+51,52,s04-X51,Warm-up,5,A,"Name the share as a part of the whole kilogram. It comes back after sheet 1 is collected. If another letter is more common, it takes these minutes. The small group is for the other letters."
+51,52,s04-E1a1 s04-E1a2 s04-E1a3 s04-E1b1 s04-E1b2 s04-E1b3 s04-E2a1 s04-E2a2 s04-E2a3 s04-E2b1 s04-E2b2 s04-E2b3,Set-up,10,,"Sheet 1 comes back with a dot at the first part of each story that is blank, has no label or is wrong. Students improve it in a different color, and the teacher collects it."
+52,54,s04-X52,Groups,0,,Returned in the folder. A letter on the slip can be the repair letter.
+53,54,s04-E1a2 s04-E1a3 s04-E1b2 s04-E1b3 s04-E3c s04-E3e s04-E4c s04-E4e,Groups,8,,Students put a check or an x beside each short answer and change nothing. The covered answers are shown one question at a time.
+53,54,s04-E1a1 s04-E1b1 s04-E2a1 s04-E2a2 s04-E2a3 s04-E2b1 s04-E2b2 s04-E2b3 s04-E3a s04-E3b s04-E3d s04-E4a s04-E4b s04-E4d,On your own,5,,"Each student rewrites one part that has a circle or an x, in a different color. A student with neither fixes the day 52 exit, or adds a labeled drawing to one answer."
