@@ -1,10 +1,10 @@
 # Directions for key reads: World History I, unit 2
 
-For the blind key read of unit 2, days 16 to 25 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Section 2.4 adds their items when their days are written.
+For the blind key read of unit 2, days 16 to 28 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Section 2.4 adds their items when their days are written.
 
 ## What the student has at each item
 
-Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/. Those of days 23 to 25 are in courses/world-history-i/u02-3/.
+Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/. Those of days 23 to 25 are in courses/world-history-i/u02-3/. Those of days 26 to 28 are in courses/world-history-i/u02-4/.
 
 | Item | What is open |
 |---|---|
@@ -81,6 +81,25 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 | s02-P25-4, s02-P25-5 | two-pilgrim-roads.md, Side 2. Side 1 is face down |
 | s02-P25-6 | two-pilgrim-roads.md, both sides |
 | s02-P25-7 | a partner’s two arrows: make them up, and then check them |
+| s02-X26, s02-X26b | exit-26.md: a new map with eight names is on the ticket, with the same map in words. The wall map and the sentence starts are covered, and the sheet and student page are away |
+| s02-X27, s02-X27b | exit-27.md: the case is in the first question, with one word meaning under it. The sentence starts are covered. The packet and sheet are away, and the student page is face down |
+| s02-X28, s02-X28b | exit-28.md: the case is in the first question. Claims, packets and student pages have been taken in, and the sentence starts are covered |
+| s02-P26-1 | nothing more than the question |
+| s02-P26-2 | nothing more than the question. The folder is closed, and the coin drawing of day 16 is not shown |
+| s02-P26-3 | three-empires.md, the map and the timeline on Side 1 |
+| s02-P26-4 | three-empires.md, Side 2. The table is on the student page |
+| s02-P26-5 | three-empires.md, Side 2, and the six lines on the student page |
+| s02-P26-6 | a partner’s table: make one up, and then check it |
+| s02-P27-1, s02-P27-2 | nothing more than the question. Packets and sheets are closed |
+| s02-P27-3 | nothing more than the question, with near and wide on the board as the teacher page has them |
+| s02-P27-4 | one packet, the student’s own: packet-kushan.md, packet-byzantine.md or packet-abbasid.md, page 1. The outline is on the student page (d027.md) |
+| s02-P27-5 | one packet, the student’s own: packet-kushan.md, packet-byzantine.md or packet-abbasid.md, pages 2 to 4. The Tang model and the boxes are on the student page |
+| s02-P27-6 | one packet, the student’s own: packet-kushan.md, packet-byzantine.md or packet-abbasid.md, page 2, with pages 3 and 4 |
+| s02-P27-7 | a partner’s two arrows: make them up, and then check them |
+| s02-P28-1 | nothing more than the question |
+| s02-P28-2 | the box on Khotan, on the student page (d028.md) |
+| s02-A5 | my-map-and-claim in the version of the same empire, with one packet, the student’s own: packet-kushan.md, packet-byzantine.md or packet-abbasid.md, and the box on Khotan in d028.md. Side 1 is first done from memory. It is made on day 28 |
+| s02-P28-3 | a partner’s claim: make one up, and then answer the two questions |
 
 ## Notes
 
@@ -92,3 +111,5 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 - The guide, the lighthouse keeper, the ferry captain, the desert with three wells, the caption of day 21 and the two cases of exit 22 are made up.
 - map-keys.md shows the arrows of days 23 and 24. It is for the teacher, and an answerer must not open it.
 - The weavers, the captain, the star watchers, the valley farmers, the reed town, the cases on the Second try sheets and the case of exit 25 are made up. The notes on the map of exit 24 are history.
+- For day 27 and for s02-A5, answer once with each of the three packets.
+- The visitor’s cards, the notice of 1890, the king’s road, the cases of exits 27 and 28 and the cases on the Second try sheets are made up.
