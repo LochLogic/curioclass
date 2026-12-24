@@ -156,7 +156,7 @@ These items show what students remember. They are not part of the unit check.
 
 **R4** Respect for parents and elders, and care for them. Worship of Confucius as a god is N.
 
-**R5** A Jewish setting, in Judaea under Roman rule. Christians see Jesus as the Messiah, and as central to salvation. Constantine as the founder is C.
+**R5** A Jewish setting, in Judaea under Roman rule. Christians see Jesus as the Messiah, and as central to salvation. Accept the Son of God. Constantine as the founder is C.
 
 **R6** Both are in the west of the Arabian Peninsula, near the Red Sea, with Medina to the north of Mecca. The Qur’an. A teaching such as belief in one God, or giving to people in need. Both cities in Europe is C.
 
