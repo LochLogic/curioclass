@@ -488,3 +488,14 @@ science-grade-8,u04-2,85,case,"patch of lamp light on a standing book at 75, 50 
 science-grade-8,u04-2,85,skill,plan a test that changes only the angle,X85 mends a test with two changes,written,
 science-grade-8,u04-2,86,model,"100 units of light shared by the squares of a patch, and by the hours of a day","5.9, 4.8 and 2.5 units on each square",written,
 science-grade-8,u04-2,86,case,"X82 to X86 exits: planet Tovi, planet Rill, a town at 52 degrees south, a farm at 38 degrees south, Towns N and S on January 4","exit only, never in practice",written,
+science-grade-8,u04-3,,term,"new moon, half moon, full moon",days 88 and 89; no list of eight phase names,planned,yes
+science-grade-8,u04-3,,term,crescent,days 87 and 88; a thin lit shape,planned,yes
+science-grade-8,u04-3,,term,lunar eclipse and solar eclipse,days 89 to 91; whose shadow falls on what,planned,yes
+science-grade-8,u04-3,,investigation,"small foam ball moved around a large one in lamp light, and how much of its face looks lit","day 88; lamp 65 centimeters from Earth, worked out, not yet tried; tests the Earth's shadow idea",planned,
+science-grade-8,u04-3,,skill,find how much of the Moon's face looks lit from a drawing seen from above,"days 88 and 89; shade the dark half, then draw a line across the Moon",planned,
+science-grade-8,u04-3,,case,"New York dates of new, half and full moon, February 6 to March 15, 2027","day 89; our script, matches the US Naval Observatory; about 29.5 days in a round",planned,
+science-grade-8,u04-3,,investigation,"Moon ball in front of and behind Earth, level and high, and which ball is in shadow","day 90; path tilt shown as about 20 degrees, really about 5; worked out, not yet tried",planned,
+science-grade-8,u04-3,,model,"side view of the Moon's tilted path, with Earth's shadow",days 90 and 91; not the tilt of Earth's axis,planned,
+science-grade-8,u04-3,,case,six full moons of 2026 and how far each passed from Earth's shadow; the March 3 eclipse from Honolulu and London,days 90 and 91; distances from our script,planned,
+science-grade-8,u04-3,,skill,say what the color of a thing can and cannot tell about its light,day 91; review of science-grade-8 u02-3 day 40 for reflected energy; the red color is explained in section 4.4,planned,
+science-grade-8,u04-3,,case,"X87 to X91 exits: planet Sela, a Moon with sunlight from the top of the page, planet Ono's moon with a 40-day round, planet Ono from the side, two observers of a red Moon","exit only, never in practice",planned,
