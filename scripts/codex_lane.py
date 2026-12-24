@@ -83,6 +83,9 @@ no read and no fix. Contributor reads are never --final and never turn a core no
 Green-parent cap lift (Lemay, 2026-12-20; CURIO_AHEAD_GREEN_PARENT=1): a section whose unit plan node (chain.parent_of,
 else unit:<course>:<N>) a Claude read holds on the lane's merged main (a trusted final in a chain course; elsewhere a
 held row by a Claude reader that is not a contributor) does not count toward CURIO_AHEAD. The cap holds elsewhere.
+Days-only cap (2026-12-24, CURIO_AHEAD_DAYS=1): a queue writes every section plan of a grade before its first day, so the
+plain cap stops a lane while it is still planning. With this on, only DAY jobs wait, and only sections with a written day
+count: Codex plans freely, then never holds more than about N sections of lessons that Claude has not read.
 Day rewrites (CURIO_DAY_REWRITE=1, or a comma list of lanes): after a DAY job the lane records the hashes of each
 section's plan file and its parts.csv and items.csv rows (stamp.file_hash, build/lanes/<lane>/day-plans.json); when
 they change later, the section's written days that do not hold a read are rewritten in place by a DAY job before the
@@ -207,6 +210,7 @@ READ_PLANS = os.environ.get('CURIO_READ_PLANS', '1').strip() != '0'
 FIX_ROUNDS = max(1, int(os.environ.get('CURIO_FIX_ROUNDS', '1') or 1))
 READS_ONLY = os.environ.get('CURIO_READS_ONLY', '').strip()
 AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not in ('', '0')
+AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   # only DAY jobs wait, only written days count
 FIRM_ROW = re.compile(r'^\s*\|[^\n]*\|\s*\**\s*FIRM\s*\**\s*\|', re.M | re.I)   # a findings table row whose severity is FIRM
 LANE_READER = 'Codex lane read'          # the reader name on every stamp an in-lane read files (never --final)
 LANE_REPORT = 'stamp-read-lane-'         # the filed name of every in-lane read report under docs/reviews/<course>/
@@ -646,6 +650,8 @@ class Lane:
         units = step_units(step)
         if units and all('%s:u%d' % (course, u) in exempt for u in units):
             return True
+        if AHEAD_DAYS and step['kind'] != 'DAY':      # plans and data run on; the lessons are what wait for a read
+            return True
         w, told = self.dir / 'WAITING', ''
         while True:
             # in-lane reads and day rewrites run inside the wait, so the cap never blocks the work that clears it
@@ -654,6 +660,8 @@ class Lane:
             left = not_green(self.written_sections(exempt), strict=self.reads_on())
             if AHEAD_GREEN_PARENT:            # a section under a unit plan a Claude read holds does not count
                 left = [cs for cs in left if not parent_green(*cs)]
+            if AHEAD_DAYS:                    # a section still only planned does not count
+                left = [cs for cs in left if any(done for _, _, done in section_nodes(*cs)[1])]
             if len(left) < AHEAD:
                 if told and w.exists():
                     w.unlink()
@@ -2876,7 +2884,7 @@ def self_test():
     import chain
     g = globals()
     names = ('ROOT', 'LANES_DIR', 'LANE_READS', 'DAY_REWRITE', 'AHEAD', 'POLL', 'SOFT_FLOOR', 'codex_left',
-             'FIX_ROUNDS', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'claimed')
+             'FIX_ROUNDS', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'AHEAD_DAYS', 'claimed')
     keep, skeep = {k: g[k] for k in names}, (stamp.ROOT, stamp.STAMPS)
     lanes_keep = dict(LANES)
     with tempfile.TemporaryDirectory() as t:
@@ -3143,6 +3151,18 @@ def _self_test_lane(R, stamp, chain):
     g['AHEAD_GREEN_PARENT'] = False
     assert lane.ahead_wait('demo-chain', step) is False             # switch off: counted as before
     (lane.dir / 'STOP').unlink()
+    # 12b. CURIO_AHEAD_DAYS: plans never wait; a DAY job waits only on sections that hold a written day
+    g['AHEAD_DAYS'] = True
+    assert lane.ahead_wait('demo-chain', dict(step, kind='SEC', detail='u1')) is True
+    assert lane.ahead_wait('demo-chain', dict(step, kind='DATA', detail='u1')) is True
+    assert lane.ahead_wait('demo-chain', step) is False             # unread written days still hold it
+    (lane.dir / 'STOP').unlink()
+    real_nodes = g['section_nodes']
+    g['section_nodes'] = lambda c, s: (real_nodes(c, s)[0], [(d, n, False) for d, n, _ in real_nodes(c, s)[1]])
+    planned_only = lane.ahead_wait('demo-chain', step)
+    g['section_nodes'] = real_nodes
+    g['AHEAD_DAYS'] = False
+    assert planned_only is True                                     # only planned: nothing to read yet
     g['AHEAD'] = 0
     _self_test_loop(R, stamp, lane.dir)
 
