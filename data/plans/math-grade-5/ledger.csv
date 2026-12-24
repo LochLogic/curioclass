@@ -562,9 +562,9 @@ math-grade-5,u05-5,78,case,s05-X78 four questions by repair letter,"Reserved exi
 math-grade-5,u06-1,,term,thousandth,"One of 1,000 equal parts of one whole, day 79. Named beside one tenth of a hundredth.",planned,yes
 math-grade-5,u06-1,,term,one tenth times,"Day 79. The smaller amount compared with the larger, as in 0.005 is 1/10 times 0.05.",planned,yes
 math-grade-5,u06-1,,term,ten times,"review of math-grade-4 u06-1 day 82. Now for tenths, hundredths and thousandths, days 79 and 82.",planned,no
-math-grade-5,u06-1,,term,number name,"Days 80 and 81. One place unit, read from the last place, as in one hundred fifty-two thousandths.",planned,yes
+math-grade-5,u06-1,,term,number name,"Days 80 and 81. One place unit, read from the last place, as in one hundred fifty-two thousandths; a whole part comes first, as in two and three hundred five thousandths.",planned,yes
 math-grade-5,u06-1,,term,expanded form,"review of math-grade-4 u05-1 day 58. Now with place units below one, day 81.",planned,no
-math-grade-5,u06-1,,notation,Decimals to thousandths,Day 79. 1/1000 = 0.001; a chart with a 0 in every empty column gives 0.507 on day 80.,planned,
+math-grade-5,u06-1,,notation,Decimals to thousandths,Day 79. 1/1000 = 0.001; a chart with a 0 in every empty column gives 1.507 on day 80.,planned,
 math-grade-5,u06-1,,notation,"Expanded form with 1/10, 1/100 and 1/1000","Day 81. 1.295 = 1 × 1 + 2 × (1/10) + 9 × (1/100) + 5 × (1/1000); 0.1, 0.01 and 0.001 work too.",planned,
 math-grade-5,u06-1,,model,place-value-chart,"review of math-grade-5 u05-1 day 59 [place-value-chart]. Three columns are added on the right, days 79 to 82; labels stay until day 83.",planned,
 math-grade-5,u06-1,,model,Thousandths grid,"review of math-grade-4 u04-1 day 45 [Tenths square and hundred square]. One small square is drawn larger and cut into ten tiny strips, days 79 to 82.",planned,
@@ -574,7 +574,7 @@ math-grade-5,u06-1,,routine,Show each answer on paper,"review of math-grade-5 u0
 math-grade-5,u06-1,,skill,Name one amount with different units,Day 80. 15 hundredths 2 thousandths = 152 thousandths; day 83 uses 0.4 as 400 thousandths.,planned,
 math-grade-5,u06-1,,skill,Compare adjacent places in both directions,"Days 79 and 82. 10 times and 1/10 times, shown by a trade of ten for one.",planned,
 math-grade-5,u06-1,,investigation,Tiny Strips,"Day 79. 9 strips, 12 thousandths, a repair of 0.002 and 0.02, and ten smaller parts for one larger part.",planned,
-math-grade-5,u06-1,,investigation,Grids and Names,"Day 80. Four grids matched to 0.135, 0.315, 0.035 and 0.305, then 0.902, 0.521 and a repair of 0.145.",planned,
+math-grade-5,u06-1,,investigation,Grids and Names,"Day 80. Four grids matched to 0.135, 0.315, 0.035 and 0.305, then 4.902, 0.521 and a repair of 0.145.",planned,
 math-grade-5,u06-1,,investigation,Every Digit Counts,"Day 81. 2.415, 10.952, 100.405 and a repair of 9.041.",planned,
 math-grade-5,u06-1,,investigation,Balance It,"Day 82. Balances for 0.04 and 0.02, the two 5s in 1.155 and a repair of 0.9 and 0.09. MP7.",planned,
 math-grade-5,u06-1,,case,A square field in tiny strips,"Day 79 hook, invented. 100 small squares of 10 strips make 1,000 strips.",planned,
