@@ -13,7 +13,7 @@ Your first answer stays. Write a change beside it in your second color.
 
 Check your equation and □. Your equation can match either one on the key. If □ is right but your equation is a different one, circle the story number. Your teacher will look at it.
 
-Then write two numbers at the top of your packet: stories that matched at first, and sums right at first. Do not count circled stories. Draw a circle beside the first number if you circled any. Your teacher will count them.
+Then write two numbers at the top of your packet: stories that matched at first, and sums right at first. Do not count circled stories. Draw a circle beside the first number if you circled any. Your teacher will check them.
 
 ## Stories 1 to 10
 

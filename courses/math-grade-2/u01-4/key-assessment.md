@@ -11,7 +11,7 @@ Keep this copy with the teacher.
 
 Children mark stories 1 to 10, sums 12 and 13 and the seven related equations themselves from the short key in the seven-minute Marking. You mark story 11 and the related-fact reason after class, about 35 seconds a child.
 
-A story counts when □ has the right number and the equation fits the story. A right number with no equation, or with an equation that does not fit, does not count. Children circle a story number when □ is right and their equation is neither of the two on their key; you decide whether that equation fits. An equation with the number in place of □, such as 5 + 4 = 9 with 9 for □, fits when it tells the story. Score the first answer; a change in the second color is noted beside it.
+A story counts when □ has the right number and the equation fits the story. A right number with no equation, or with an equation that does not fit, does not count. Children circle a story number when □ is right and their equation is neither of the two on their key; you decide whether that equation fits. An equation with the number in place of □, such as 5 + 4 = 9 with 9 for □, fits when it tells the story. This holds for story 11c too. Score the first answer; a change in the second color is noted beside it.
 
 - **s01-S1.** Story 1: 5 + 4 = □; the square is 9. Accept equivalent equations for the same unknown.
   Error F. Subtracts the arrival instead of combining to find the result.
