@@ -680,6 +680,30 @@ s03-T3b,"The formal line said again, word for word",,,P,
 s03-T1c,Loose facts with no path to an answer,,,N,
 s03-T2c,Holds up a picture of a storm and says nothing about it,,,O,
 s03-T3c,"The formal line said again, word for word",,,P,
+s04-Q87e,He wrote a letter to London.,,,A,tells what he did and stops there
+s04-Q87e,He was a genius.,,,J,no place in the profile is given
+s04-X87a,Her name is Asha and she is a reader.,,,A,names her and stops
+s04-X87a,She compared three copies.,,,A,repeats what she did
+s04-X87b,Because she is a careful person.,,,J,no detail from the opening
+s04-Q88e,"He wrote a letter, then he read the names, then he went to Egypt.",,,A,"events in a row, with nothing said about what each adds"
+s04-Q88e,He was very smart and never gave up.,,,J,no place in the profile
+s04-X88a,It is about Luis and a mark.,,,A,names the subject and stops
+s04-X88b,It says he grouped the marks.,,,A,repeats the sentence with nothing about what it adds
+s04-Q89c,"Yes, *that* has *hat* in it, so it means something you wear.",,,D,a familiar piece settles the whole word
+s04-Q89e,It is about three members of the crew.,,,B,"the topic, with nothing about its job"
+s04-X89a,It is about a child who carved on a box.,,,B,"the topic, with nothing about its job"
+s04-X89b,Somebody who makes things.,,,D,nothing from the part *glyph*
+s04-Q90b,It means writing.,,,D,the root alone; *re-* is left out
+s04-X90a,It is about clay.,,,B,"the topic, with nothing about chapter 1"
+s04-X90b,The tablet was full of postscript.,,,D,any writing at all; *post-* is left out
+s04-Q91a,"I guessed right, so I didn't look.",,,F,no check
+s04-Q91b,"Meaning 1, having the power to decide.",,,E,"the first meaning, with no look at the chapter"
+s04-X91a,It is about matching copies.,,,B,"the title, with no problem named"
+s04-X91b,"Meaning 2, sending a page by telephone line. It was in the entry.",,,E,no look at the passage
+s04-X91b,"My guess was a sketch, and that is fine.",,,F,no check
+s04-Q92f,The last chapter is about letters.,,,B,"the topic, with nothing about chapter 1"
+s04-X92a,It is about signs for sounds.,,,A,names the subject and explains no example
+s04-X92b,It adds a chapter called Sounds.,,,B,the title does all the work
 sC-A59a,"A, painted it a new color",,,A,"The thread was the wrong color, and nobody painted the goose."
 sC-A59b,"B, he is angry that Mr. Abara knocked",,,B,"Corin smiles politely, and no words show anger."
 sC-A59c,On Friday he tells the truth.,,,G,Only one end of the change is there.
@@ -713,3 +737,77 @@ sC-P62c,"The first paragraph again, copied neatly.",,,M,Copying is taken for rev
 sC-P62d,I checked them.,,,N,Nobody can tell what they were checked against.
 sC-X62,He counts his steps on the ramp.,,,F,Nothing says what the detail shows.
 sC-X62,He said it was good enough.,,,B,The line goes against the claim and is not explained.
+s04-Q93c,Pair 2: a letter is a kind of word.,,,G,treats a part as a member of a group
+s04-Q93e,It is about an ox.,,,B,gives the topic and no job
+s04-Q93f,The chapter is about clay.,,,B,gives the topic and no job
+s04-X93a,"Copying, in every row.",,,B,gives one topic for three different jobs
+s04-X93b,Pressure is a kind of transfer.,,,G,names the wrong link
+s04-Q94a,It is about the word for door.,,,A,names the subject and no way of introducing it
+s04-Q94e,A letter causes a block.,,,G,gives one kind of link to any related pair
+s04-Q94h,It is about the word for door.,,,A,names the subject and shows no development
+s04-X94a,It is about a writing club.,,,A,names the subject and no way of introducing it
+s04-X94b,There are two labels.,,,A,names a detail and not what it does for the idea
+s04-Q95a,"He wants to make a movie, I think.",,,J,gives no words from the page
+s04-Q95d,Korean families all teach this way.,,,N,one invented family stands for everybody
+s04-Q95d,He is nicer now.,,,J,gives no detail from the story
+s04-X95a,Every Korean child feels shy about this.,,,N,one invented child stands for everybody
+s04-X95a,He feels better.,,,J,gives no action from the card
+s04-X95b,He said it to Grandmother.,,,J,tells who spoke and nothing the words show
+s04-Q96c,It is about hats.,,,A,names the subject and nothing it shows
+s04-Q96g,I like my example better.,,,J,gives no reason from the page
+s04-X96a,I like my idea better.,,,J,leaves out both ideas and gives no reason
+s04-X96b,Do you like signs? Yes.,,,J,a question the paragraph can't settle
+s04-Q97b,Champollion,,,H,lifts out the words that name the person
+s04-Q97c,"Yes, it is still a good sentence.",,,H,keeps the grammar and loses the person
+s04-Q97e,2 is E.,,,H,takes out the words that tell which people
+s04-Q97f,"The student, who forgot her lunch, sat by the door.",,,H,sets off the words that tell which student
+s04-X97a,(The booklet) a four-chapter explanation describes writing systems.,,,H,sets off the words that name the subject
+s04-X97b,Because there is a pause there.,,,H,listens for a pause and never tests who is meant
+s04-Q98d,desine,,,I,writes the word the way it sounds
+s04-X98a,"The, booklet, a short guide explains an inscription.",,,H,sets off the word that names the subject
+s04-X98a,"The booklet, a short guide, explains an inscripshun.",,,I,keeps the spelling that matches the sound
+s04-Q99c,Construction.,,,D,*Re-* has been left out. Ask what has happened before.
+s04-Q99d,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-X99a,It means classified.,,,D,"*Re-* is left out, so nothing has changed."
+s04-X99b,Because “The reader” is extra.,,,H,"That part tells who did it. Cover it, and ask who is left."
+s04-X100b,The second code is better.,,,J,The chart shows a difference. It doesn’t say what the code is for.
+s04-Q101d,Lina was a fast learner. The end.,,,O,Nothing happens. Ask to see her do it.
+s04-X101a,The learner was good. The end.,,,O,A trait is named and nothing happens. Ask what the learner does.
+s04-Q102e,nolij,,,I,It’s spelled as it sounds. *Know* is inside it.
+s04-X102a,It means wrote.,,,D,*Re-* is left out. Ask what was there before.
+s04-X102b,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-Q103b,The last sentence is copied.,,,L,Read the three in one voice and listen for the change.
+s04-Q103c,"The same sentence, tidier.",,,M,Ask what a reader can see now that wasn’t there.
+s04-Q103g,"Everyone, the same.",,,L,Read one line from each aloud and ask who would say it.
+s04-X103a,Both sentences copied.,,,M,The feedback names a job. Ask which words it is about.
+s04-X103a,"The guide a short booklet, explains symbols.",,,H,"The marks go around the needed words, or one is missing."
+s04-X103b,They sound the same.,,,L,No words are named. Ask who could say “my partner.”
+s04-Q104d,Carry it.,,,D,The parts have been left out. Ask what a route is.
+s04-Q104f,We’d lose the tablecloths.,,,B,That is what the paragraph is about. Ask what it does.
+s04-X104a,It’s about Nia and two copies.,,,B,A topic is named. Ask what paragraph 2 does for the other two.
+s04-X104b,Messy.,,,C,A usual meaning with no clue. Ask what the other copy was like.
+s04-Q105e,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-X105a,"Yes, because it is more interesting.",,,J,No part of paragraph 1 or 2 is used.
+s04-X105b,It is the last paragraph.,,,C,"That is the usual meaning of *conclusion*, the end."
+s04-X105b,It fits.,,,F,Nothing from the article is beside the entry.
+s04-A1,It is about Clarke.,,,A,"He is named, and no paragraph adds anything."
+s04-A2,C2 is about printing.,,,B,Only the topic. Its place between two parts is missing.
+s04-A3a,An opinion.,,,C,The usual meaning. It has not been tried in the sentence.
+s04-A4a,Writing.,,,D,"*Trans-* has been left out, so nothing goes across."
+s04-A5,An idea formed about someone.,,,E,"The first sense on the card, and not the one that C2 needs."
+s04-A6,I was right.,,,F,Nothing sits beside the first meaning.
+s04-A7,"Ink causes it, the chapter causes C2, a copy causes a transcription.",,,G,One kind of link is used for all three.
+s04-A8a,Marks around *The Cambridge cast*.,,,H,"The words that name the thing are marked, and not the extra ones."
+s04-A9,"evidense, possesion",,,I,"Spelled the way they sound, with no look at the text."
+s04-A10,Only London could study it.,,,J,C3 says that copies reached readers elsewhere.
+s04-A11,Today’s sheets.,,,K,One sitting. Look for the dates of the report.
+s04-Q107a,"The same answer, neater.",,,M,No new words. Ask what the cue wants.
+s04-Q107c,It is about a house.,,,B,Only the topic. Ask what comes next.
+s04-Q107d,A cat.,,,C,"A look-alike word, with no test in the sentence."
+s04-Q107e,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-X107a,It is about the class.,,,B,Only the topic. The step between 1 and 3 is missing.
+s04-X107b,(The new copy) a clearer version changed their reading.,,,H,"The words that name the thing are marked, and not the extra ones."
+s04-Q108d,They are both words.,,,G,The link doesn’t tell us anything about either one.
+s04-Q108e,It is about houses.,,,B,Only the topic.
+s04-Q108g,The same answer.,,,M,No new words. Ask what the cue wants.
+s04-X108a,A glyph is a word.,,,C,"The first idea in paragraph 1, before it changed."
