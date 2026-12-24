@@ -1,14 +1,15 @@
 item_id,task,key,run,date,pages
 s05-E1,4897eca6fc3dc389,d1a9e45313c6af05,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
-s05-E10,3936b88938c22733,f3df003b229df550,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.49b92727b6eea268
+s05-E10,3936b88938c22733,6ef3ba38a11be2bc,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.49b92727b6eea268
 s05-E11,8e821dcec1d7e547,66deab7e98f71738,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.e1f592f27e3eecec
 s05-E12,97803d579400642e,8b8a90e534a3dd2d,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.a2ac4cd476addb07
-s05-E2,050e84c10cf7cd23,f6b6365d1470b196,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
+s05-E2,050e84c10cf7cd23,49ac53e58ba69de0,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
 s05-E3,5c31a395168cb9ac,9d508eddbf63dad1,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
-s05-E4,8b46a147528149fc,11b6ce8ff05e4a9a,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
+s05-E4,8b46a147528149fc,7f635fd9e35ca972,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/d089.md=be3b0c44298fc1c14.ac4e34942839594e
 s05-E5,531975f59a828a93,cead80e6e259d2f8,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.ac459f84ef098868; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
-s05-E6,7df5374966a3ae36,7557989ed61b5f01,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.5516ae10d047f2dc
-s05-E8,854731e9dd53bf65,ba6408d923f08f1d,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/item-7b.md=be3b0c44298fc1c14.fc8bcdede2548e97; courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.20ea104bade95052; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.db83fc79009b39f8
+s05-E6,7df5374966a3ae36,2028091f871fb832,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.8fc9163611a22b93
+s05-E7,381b5af3e8f9a55c,d2fda49d51e41e93,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/item-7b.md=be3b0c44298fc1c14.d2ace86637b406e6; courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.7818531e16259d05; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.5a4720a81d695724
+s05-E8,854731e9dd53bf65,326c2c469b8ec929,us-history-i-u05-20261223-8,2026-12-23,courses/us-history-i/u05-4/item-7b.md=be3b0c44298fc1c14.d2ace86637b406e6; courses/us-history-i/u05-4/part-b-89.md=be3b0c44298fc1c14.7455b756f9f00619; courses/us-history-i/u05-4/sources-89.md=be3b0c44298fc1c14.5a4720a81d695724
 s05-E9,64d9ebac5c0aa6b1,a403ea7131b260a0,us-history-i-u05-20261223-7,2026-12-23,courses/us-history-i/u05-4/criteria.md=be3b0c44298fc1c14.2ee755dffb0c1046
 s05-X78,d33457362035579e,f242f1c36ba222b3,us-history-i-u05-20261222-5,2026-12-22,courses/us-history-i/u05-2/sources-78.md=be3b0c44298fc1c14.d05b387883462000
 s05-X79,6b281dbf90e5cf8b,2a159f78fb7ef999,us-history-i-u05-20261222-5,2026-12-22,courses/us-history-i/u05-2/exit-79.md=be3b0c44298fc1c14.e76f3b6fce0ac207; courses/us-history-i/u05-2/sources-79.md=be3b0c44298fc1c14.85e3f6347449d37b

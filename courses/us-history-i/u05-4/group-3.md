@@ -11,7 +11,7 @@ Name ______________________ Date __________
 
 Work with your group, but write your own answers.
 
-Take out the day 86 sources. They name the killings at Colfax. For notes that name no killing, raise your hand and ask for Source M. With Source M, write 1875 in place of 1876.
+You will use the day 86 sources, which name the killings at Colfax. For notes that name no killing, raise your hand and ask for Source M. Then take out your sources. With Source M, write 1875 in place of 1876.
 
 **1. Six minutes.** Fill in the table. If a box stays empty, write why.
 
