@@ -74,7 +74,7 @@ These times are our estimates. If you run behind, sheet 4 is the one to let slid
 - **Days 106 and 107.** Form B is sat on day 108, with the same card and envelopes, in another room, because the class talks about word links and pairs of marks. It is marked that evening and goes back on day 111.
 - **Day 108.** The goal slip is finished on day 111.
 
-A student who needs more time puts a star on the sheet and finishes it at the start of day 107. A starred form B sheet is finished at the start of day 108, or on day 111 if form B was sat on day 108. Sheet 2 is the exception. It is finished on day 106, facing away from the screen, before that student sees an entry.
+A student who needs more time puts a star on the sheet and finishes it at the start of day 107. A starred form B sheet is finished at the start of day 108, or on day 111 if form B was sat on day 108. Sheet 2 is the exception in both forms. It is finished the day it is started, facing away from the screen, before that student sees an entry.
 
 ## If your year is short
 
