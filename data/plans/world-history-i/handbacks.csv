@@ -45,3 +45,11 @@ from_day,to_day,what,where,minutes,error,note
 1,6,s01-R4,warm-up,5,B,"readiness: what a harbor allows and what people choose, asked again with an exposed shore"
 2,3,s01-X2b,own,5,H,day 2 exit: gain and loss for one person each
 3,4,s01-X3b,own,5,H,"day 3 exit: who gained, who lost and who had no say"
+6,7,s01-X6,own,5,B,"day 6 exit: what the land did, and what came of it"
+6,7,s01-X6b,own,0,I,"day 6 exit: people change the land and someone pays, inside the X6 repair"
+7,8,s01-X7,own,5,M,"day 7 exit: a plus or a minus beside each change, and a scale with its unit"
+7,8,s01-X7b,own,0,,"day 7 exit: from fewer people to trade, inside the X7 repair"
+8,9,s01-X8,own,5,D,day 8 exit: one mark for the border and another for the route
+9,10,s01-X9,own,5,B,day 9 exit: what the place gave and what people chose
+10,11,s01-X10,own,5,T,"day 10 exit: a count of the regions shown, and no more than that"
+10,11,s01-X10b,own,0,T,"day 10 exit: what the map leaves out, inside the X10 repair"
