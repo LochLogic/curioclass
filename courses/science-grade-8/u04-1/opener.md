@@ -65,6 +65,8 @@ The sky records are for Manhattan in New York City, in 2027. They were worked ou
 
 **On day 77, 78, 79 or 80.** Give the student that day’s page, and write the right answer to its exit ticket on a card. A groupmate reads the records with the student in the first five minutes of the next On your own. The old exit ticket is not written. A student who missed day 77 draws the first model on day 79, in place of the chart.
 
+**On day 81.** The student gets that day’s page and the right plot on day 82.
+
 **On days 73 and 74.** On day 77 the student writes items 1 and 4 of the unit 3 check in another room, from the bell, for 14 minutes. The two practical records go along. An adult reads the items aloud if asked, and brings the papers back with the student.
 
 ## Supplies
@@ -72,11 +74,12 @@ The sky records are for Manhattan in New York City, in 2027. They were worked ou
 - **Fifteen paper cups and a roll of tape,** for days 78 and 79. One set serves the whole section.
 - **Ninety small blank cards,** three for each student, for days 77, 80 and 81.
 - **Chart paper,** for day 81.
-- **To copy:** the student pages, the exit tickets, the rounds page and the family letter.
+- **To copy:** the student pages, the exit tickets, the rounds page and the family letter, with a second copy of side 1 of the day 77 page for each student.
+- **A copy with raised lines,** only if a student needs one: on a spare copy, trace each line with white school glue and let it dry overnight. Make the Sun one large dot and the person one small dot, and cover the lit part of each Moon. Write numbers and names in large print, or in braille if the student reads it, and read the captions aloud. Make it the day before. Allow about 10 minutes for each side.
 
 ## Safety
 
-Read the rule aloud on day 77: “Nobody looks at the Sun, in class or at home.” Sunglasses do not make it safe. No task needs anyone to go outside. Watching the Moon is a choice, after dark, with an adult, from a window or yard. Drawing one Moon of the printed record is equal, and nobody asks why. Drawings stay in the folder and are not checked.
+Read the rule aloud on day 77: “Nobody looks at the Sun, in class or at home, not even at sunset at the end of a street. Sunglasses do not make it safe.” No task needs anyone to go outside. Watching the Moon is a choice, after dark, with an adult, from a window or yard. A second copy of side 1 of the day 77 page goes home with the letter, for everyone. Drawing one Moon from it is equal, and nobody asks why. Drawings stay in the folder and are not checked.
 
 ## After class
 
