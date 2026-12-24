@@ -91,4 +91,4 @@ One table may use the printed records on both days. Any student may choose it. N
 
 ## A student who was absent
 
-Give the student that day’s page and the right exit answer on a card. A groupmate reads both with the student, early in the next On your own. The student does not write the old exit. For days 94 and 95, the student copies the printed record. For day 96, give nothing before the check. Day 97 says when.
+Give the student that day’s page and the right exit answer on a card. A groupmate reads both with the student, early in the next On your own. The student does not write the old exit. For days 94 and 95, the student copies the printed record. For day 96, give nothing before the check. Day 97 says when. Absent on days 96 and 97 both: the check sheets come first, and then the student takes the day 96 page and the right red Moon model home.
