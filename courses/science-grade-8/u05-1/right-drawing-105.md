@@ -3,7 +3,7 @@ piece: blank
 course: science-grade-8
 unit: 5.1
 version: draft
-credit: Adapted from OpenSciEd Unit 8.5, lesson 1, https://openscied.org/instructional-materials/8-5-genetics/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+credit: Adapted from OpenSciEd Unit 8.5, lesson 1, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
 ---
 # Right drawing for the exit ticket (day 105)
 
@@ -15,4 +15,4 @@ credit: Adapted from OpenSciEd Unit 8.5, lesson 1, https://openscied.org/instruc
 
 Inside causes: born with it, or from its parents. Outside causes: food, cold, or nobody cut its wool. A cause that turns out wrong still counts.
 
-**(b)** Name something to see, count or measure. For the inside cause: “Look at its parents’ wool.” For the outside cause: “Cut the wool of two alpacas on one day, and measure it a year later.”
+**(b)** Name something to see, count or measure. For the inside cause: “Look at its parents’ wool.” For the outside cause: “Cut the wool of this alpaca and of a typical one on the same day, and measure both a year later.”

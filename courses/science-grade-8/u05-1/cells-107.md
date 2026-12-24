@@ -3,7 +3,7 @@ piece: blank
 course: science-grade-8
 unit: 5.1
 version: draft
-credit: Adapted from OpenSciEd Unit 8.5, lessons 1 and 2, https://openscied.org/instructional-materials/8-5-genetics/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+credit: Adapted from OpenSciEd Unit 8.5, lessons 1 and 2, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
 ---
 # Muscle, up close
 
