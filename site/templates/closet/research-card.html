@@ -15,6 +15,10 @@
 .rc-head { display: flex; gap: 18px; align-items: center; }
 .rc-pic { flex: 0 0 auto; width: 120px; height: 120px; border: 3px solid #234d77; border-radius: 22px; display: grid; place-items: center; font-size: 76px; line-height: 1; background: #fffaf0; }
 .rc-photo { width: 190px; height: 150px; object-fit: cover; padding: 0; }
+/* A life picture (dinosaur cards) is long and low: show the whole animal, never crop the tail, and say it is a guess */
+.rc-life { width: 320px; height: 160px; object-fit: contain; background: #fff; padding: 6px; }
+.rc-head:has(.rc-life) h1 { font-size: 33px; }
+.rc-guess { margin: 6px 0 0; font-size: 14px; color: #5b6673; line-height: 1.3; }
 .rc-credit { font-size: 11px; color: #5b6673; margin: -4px 0 0; }
 .rc-head h1 { font-size: 38px; margin: 0; line-height: 1.1; color: #1d2733; }
 /* Fact corner: the numbers and names a child looks up (dinosaur cards), beside the reading */
@@ -50,7 +54,7 @@
 .rc-w { border-radius: 4px; transition: background-color .08s; }
 .rc-w.rc-on { background: #ffe066; box-shadow: 0 0 0 2px #ffe066; }
 @media (prefers-reduced-motion: reduce) { .rc-w { transition: none; } }
-@media (max-width: 640px) { .rc-page:not(.rc-measure) .rc-corner { float: none; width: auto; margin: 0 0 12px; } .rc-page:not(.rc-measure) { aspect-ratio: auto; padding: 22px 18px; } .rc-page:not(.rc-measure) .rc-head h1 { font-size: 30px; } .rc-page:not(.rc-measure) .rc-pic { width: 90px; height: 90px; font-size: 56px; } }
+@media (max-width: 640px) { .rc-page:not(.rc-measure) .rc-corner { float: none; width: auto; margin: 0 0 12px; } .rc-page:not(.rc-measure) { aspect-ratio: auto; padding: 22px 18px; } .rc-page:not(.rc-measure) .rc-head h1 { font-size: 30px; } .rc-page:not(.rc-measure) .rc-pic { width: 90px; height: 90px; font-size: 56px; } .rc-page:not(.rc-measure) .rc-head:has(.rc-life) { flex-wrap: wrap; } .rc-page:not(.rc-measure) .rc-life { width: 100%; height: auto; max-height: 200px; } }
 @media print {
   @page { size: letter; margin: 0.45in; }
   .rc-w.rc-on { background: none; box-shadow: none; }
@@ -219,7 +223,7 @@ addEventListener('DOMContentLoaded', () => {
     <section class="rc-page" aria-label="Page 1: read and learn">
       <div class="rc-top"><b>Research Card · Page 1</b><span>Name <span class="rc-fill" style="min-width:180px"></span></span></div>
       {% if c.title %}
-      <div class="rc-head">{% if c.photo %}<img class="rc-pic rc-photo" src="{{ c.photo.src }}" alt="{{ c.photo.alt }}">{% else %}<div class="rc-pic" aria-hidden="true">{{ c.emoji }}</div>{% endif %}<div><h1>{{ c.title }}</h1>{% if c.say %}<p class="rc-sayit">Say it: {{ c.say }}</p>{% endif %}<span class="rc-kind">{{ c.kind|capitalize }}</span></div></div>
+      <div class="rc-head">{% if c.photo %}<img class="rc-pic rc-photo{% if c.photo.note %} rc-life{% endif %}" src="{{ c.photo.src }}" alt="{{ c.photo.alt }}">{% else %}<div class="rc-pic" aria-hidden="true">{{ c.emoji }}</div>{% endif %}<div><h1>{{ c.title }}</h1>{% if c.say %}<p class="rc-sayit">Say it: {{ c.say }}</p>{% endif %}<span class="rc-kind">{{ c.kind|capitalize }}</span>{% if c.photo and c.photo.note %}<p class="rc-guess">{{ c.photo.note }}</p>{% endif %}</div></div>
       <button type="button" class="rc-say" id="rc-say" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Read to me</span></button>
       <div class="rc-read">{% if c.corner %}<aside class="rc-corner"><h2>Fact corner</h2><dl>{% for k, v in c.corner %}<div><dt>{{ k }}:</dt> <dd>{{ v }}</dd></div>{% endfor %}</dl></aside>{% endif %}{% for p in c.read %}<p>{{ p }}</p>{% endfor %}</div>
       <div class="rc-box"><h2>Quick facts</h2><ul>{% for f in c.facts %}<li>{{ f }}</li>{% endfor %}</ul></div>
