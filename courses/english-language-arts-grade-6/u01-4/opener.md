@@ -19,6 +19,11 @@ Partner rereading comes from grade 4 and uses ordinary chapter print. The listen
 
 For error D, remove an opinion and keep the event. For error A, go back to the exact words. For error B, find what the answer says that the source does not. For error E, put the events in order. For error V, reread the question and choose a line that helps with it.
 
+## When somebody is away
+
+- **Day 15.** On day 16 the student sits form B, a different text and map with the same three questions. Classmates have their own sources and leaves back from minute 0 and talk about them, so the student reads chapter 12 far from the groups and starts at minute 15. The away card and three envelopes are in the teacher folder. The day 16 exit comes first on day 17. Mark form B on the evening of day 16. It goes back on day 17, and the student mends it in the reading time on day 21.
+- **Days 15 and 16.** Form B is sat on day 21, in Fifteen quiet minutes and Your own book, 30 minutes in all, with the last 5 at the start of day 22.
+
 ## Set out
 
-Carry the novella packet, Bellwether map and drawing timeline forward. Print the listener card once for each pair and the staffing notes once for each student. Keep the day 15 excerpt, map and access copies together and covered until students read alone. After day 13, 24 students still have to read to you. Hear six on each of days 14, 16, 20 and 21. The reading log keeps a note of any support.
+Carry the novella packet, Bellwether map and drawing timeline forward. Print the listener card once for each pair and the staffing notes once for each student. Keep the day 15 excerpt, map and access copies together and covered until students read alone. Seal one set of form B in its envelopes, with the away card on top, in the teacher folder. After day 13, 24 students still have to read to you. Hear six on each of days 14, 16, 20 and 21. The reading log keeps a note of any support.

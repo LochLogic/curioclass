@@ -27,7 +27,8 @@ The first leaf is marked while they write. Use the same words, labels and captio
 described copy, and record passage audio as supported reading.
 
 **Day 32.** Each student repairs one answer, starting with a small new case. A student who missed the check takes
-it on this day at a quiet desk. Each student leaves with one next reading action and a date for it.
+form B on this day at a quiet desk, because classmates have their own leaves back. Form B has a different
+story, explanation and map. Its away card and four sealed envelopes are in the teacher folder. Each student leaves with one next reading action and a date for it.
 
 A student who joins during this section can start from the last chapter, which carries most of what the
 discussion needs.

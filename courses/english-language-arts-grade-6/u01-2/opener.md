@@ -19,6 +19,11 @@ Review the discussion moves: mark a detail, listen, ask for a detail, link, and 
 
 For errors C and D, turn a topic into a message or take a judgment out of a summary. For errors R, S, T and U, locate a detail, rehearse a handoff, extend a response, or have a speaker confirm a restatement. Return check feedback before earlier-answer revision. Keep only one priority repair per pupil at a time.
 
+## When somebody is away
+
+- **Day 6.** On day 7 the student sits form B, a different myth with the same six questions, for the first 39 minutes. The away card and three envelopes are in the teacher folder. By then classmates have their first story back, so use a far corner, facing away, or another room with an adult. The student reads chapter 5 in the next reading time. Mark form B that evening, about two minutes. It goes back in the reading time on day 11.
+- **Days 6 and 7.** Form B waits for day 13, a rereading day, again for the first 39 minutes. It goes back in the reading time on day 14.
+
 ## Set out
 
-Print these once for the section: the Yu retelling without its notes, one hall and field map and one discussion sheet for each student, and chapter 5 of the novella. The novella packet, episode map, feedback slip and reading log are already in the reading folder. Print the day 6 answer page as two leaves. Keep the complete day 6 text and all access copies sealed until the check. Use the fixed text in the course packet. Day 7 follow-up uses the private reading copy and keeps incoming records for other pupils.
+Print these once for the section: the Yu retelling without its notes, one hall and field map and one discussion sheet for each student, and chapter 5 of the novella. The novella packet, episode map, feedback slip and reading log are already in the reading folder. Print the day 6 answer page as two leaves. Keep the complete day 6 text and all access copies sealed until the check. Seal one set of form B in its envelopes, with the away card on top, in the teacher folder. Use the fixed text in the course packet. Day 7 follow-up uses the private reading copy and keeps incoming records for other pupils.
