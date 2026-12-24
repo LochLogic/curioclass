@@ -1,0 +1,18 @@
+STATUS: PASS
+RIPPLE: none
+
+Read: the changed line of opener-29-30.md in place, the whole opener, the key's marking headings, the marking table in s02.md, days 29 and 30, the plan u02-4.md for days 28 to 30, and day 34.
+
+**The two sentences are right.**
+- The order (Paper 3, the claim, the day 30 exit, Paper 4 last with its blank back out) is the order in day 34 and in u03-1.md. With the set turned face down, Paper 4 is on top and card C does not show.
+- Papers 4 and 4K were printed to PDF: one side each. The back is blank. Paper 3 and the Kushan claim sheet print to two sides, so Paper 4 is the right sheet to have outside.
+- "As you finish" fits the evenings: the key and s02.md mark Paper 3 by day 31, Paper 4 on day 32 and the claim on day 33.
+- Holding a set back agrees with the opener's own rule that Papers 3 and 4 are sat before day 34, and with card C staying unseen until Paper 4 is in.
+
+**Same story everywhere.** Day 30 ("come back on day 34", exits "come back later with Papers 3 and 4"), the group list, "What students keep", u02-4.md, handbacks.csv and materials.csv all agree with day 34. handbacks.csv has one row for each of the 12 items.
+
+keyread.py ctx list world-history-i 2 named no page, so there was none to judge.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:world-history-i:2.4": {"courses/world-history-i/u02-4/card-c.md": "8acd3766caf40e78", "courses/world-history-i/u02-4/exit-26.md": "3c2f708170df3aec", "courses/world-history-i/u02-4/exit-27.md": "aff6018f4ada30bd", "courses/world-history-i/u02-4/exit-28.md": "5ec25fc9bc0b8805", "courses/world-history-i/u02-4/exit-30.md": "f8ed65fdee84e74d", "courses/world-history-i/u02-4/family.md": "1e1d0b1117f4ed77", "courses/world-history-i/u02-4/key-group-list-30.md": "132d43860ec4a102", "courses/world-history-i/u02-4/key.md": "65aae6ea1b6c1d16", "courses/world-history-i/u02-4/my-map-and-claim-abbasid.md": "292e3697ea70b756", "courses/world-history-i/u02-4/my-map-and-claim-byzantine.md": "4ca3242b2411c981", "courses/world-history-i/u02-4/my-map-and-claim-kushan.md": "2fcc00ad98d9c341", "courses/world-history-i/u02-4/opener-29-30.md": "54c927358d037bd8", "courses/world-history-i/u02-4/opener.md": "52b37f920503e5ab", "courses/world-history-i/u02-4/packet-abbasid.md": "246b8f29ce23574b", "courses/world-history-i/u02-4/packet-byzantine.md": "241173bd522ab614", "courses/world-history-i/u02-4/packet-kushan.md": "5132aa96b667ca13", "courses/world-history-i/u02-4/paper-1-large.md": "0e4b41287261bfd3", "courses/world-history-i/u02-4/paper-1.md": "4a6794ed00347f53", "courses/world-history-i/u02-4/paper-2-large.md": "ddaefa6f214ba7e3", "courses/world-history-i/u02-4/paper-2.md": "23cd05baa2e3e523", "courses/world-history-i/u02-4/paper-3-large.md": "082c7d3a065ed0c2", "courses/world-history-i/u02-4/paper-3.md": "0642df6243c34269", "courses/world-history-i/u02-4/paper-4.md": "a31c3a136e1122ce", "courses/world-history-i/u02-4/paper-4k.md": "b9960fc362e056a5", "courses/world-history-i/u02-4/papers-in-words.md": "0fb4cdd130846a77", "courses/world-history-i/u02-4/repair-26.md": "6d893e81dde7befa", "courses/world-history-i/u02-4/repair-27.md": "713f82dc89845e9b", "courses/world-history-i/u02-4/repair-28.md": "9ee3676f13b16233", "courses/world-history-i/u02-4/repair-30-more.md": "a216ce6bea3ccd8c", "courses/world-history-i/u02-4/repair-30.md": "09ca6fc582d4947f", "courses/world-history-i/u02-4/sentence-starts.md": "2872b4473864211a", "courses/world-history-i/u02-4/three-empires.md": "83ce21597928cc24", "courses/world-history-i/u02-4/wall-cards.md": "6aac401f79f0f494", "docs/courses/world-history-i/u02-4.md": "516fe327c1de07a4"}} -->

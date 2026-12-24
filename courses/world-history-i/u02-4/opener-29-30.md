@@ -64,7 +64,7 @@ The counts are planned and not yet tried.
 | Day 30, in the readiness check | exits x 15 seconds | 7 |
 | Evening of day 30 | A4 and A4b on Paper 3 x 25 seconds, 12; the readiness check, 12 to 13 | 24 to 25 |
 
-The rest of Paper 3, Paper 4 and the end of the claim are marked in the evenings before day 34. Clip each student’s set in row order as you finish: Paper 3, the claim, the day 30 exit, and Paper 4 last, with its blank back out. Hold back the set of a student who still has a paper to sit.
+The rest of Paper 3, Paper 4 and the end of the claim are marked in the evenings before day 34. Clip each student’s set in row order as you finish: Paper 3, the claim, the day 30 exit, and Paper 4 last, with its blank back out. Hold back the set of a student who still has a paper to sit. That student, and anyone away on day 34, reads the lines with you later, and gives Paper 4 back.
 
 ## The errors to expect
 
