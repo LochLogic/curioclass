@@ -56,7 +56,7 @@ Damp air makes the strips weak. Make fresh ones, and then use the printed energy
 
 ## The make-up field test
 
-The magnetic field test counts 4 points on day 66. A student who missed it does it on day 59, in 16 minutes, or on day 63, in 12. Copy the make-up page. A classmate from the “has it” pile helps for the first eight minutes of the test. Both keep their goggles on until the magnet is back in its tray. With no magnet, the make-up test is still to do, and the printed field record is for practice only.
+The magnetic field test counts 4 points on day 66. A student who missed it does it on day 59, in 16 minutes, or on day 63, in 12. Copy the make-up page. A classmate from the “has it” pile helps for the first eight minutes of the test. Two students can do it at once. A third waits for day 63. Both keep their goggles on until the magnet is back in its tray. With no magnet, the make-up test is still to do, and the printed field record is for practice only.
 
 | Step | Day 59 | Day 63 |
 |---|---|---|
@@ -68,7 +68,7 @@ The magnetic field test counts 4 points on day 66. A student who missed it does 
 | Finish box 4 | 3 | on day 64 |
 | Put the magnet away | 1 | 1 |
 
-The helper shows how a dot is read, and reads out the two questions from day 54: Is there an open gap? Does something else join the two things? On day 59, the helper then writes three new sentences and the prediction, and leaves out the rest. On day 63, the helper writes four sentences for the coil argument, and leaves out the two questions. Box 4 may be finished on day 64.
+The helper shows how a dot is read, and reads out the two questions from day 54: Is there an open gap? Does something else join the two things? On day 59, the helper then writes three new sentences and the prediction, and leaves out the rest. On day 63, the helper writes four sentences for the coil argument, and leaves out the two questions. Boxes 1 and 4 may be finished on day 64. For the change, the helper offers three: a wooden block in place of the magnet, a tap with the magnet away, or the helper’s second reading.
 
 A student who stays away from magnets sits two meters away with the printed field record, and chooses the dots and the change. The helper stays for all the time, moves the compass and says where the needle points. The student draws those arrows with a star, and they earn the same points. After day 59, that helper writes three sentences on day 60, in place of the coil plan, and skips the prediction. On day 63, that helper leaves out the two questions and writes the four sentences at the start of day 64. A student who also belongs in the small group joins it on day 60.
 
