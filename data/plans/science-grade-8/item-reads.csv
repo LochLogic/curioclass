@@ -2,9 +2,12 @@ item_id,task,key,run,date,pages
 s01-E1,fde57d7c8b9354c0,13b9d2a4af4d0688,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-5/item-1.md=be3b0c44298fc1c14.c7408a7a7c09d6e8
 s01-E1d,92556544faacb870,877798a796fb33ab,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-4/d020.md=be3b0c44298fc1c14.280c5dfc1b8197bb; courses/science-grade-8/u01-5/d024.md=be3b0c44298fc1c14.361366e0ef4d8b7b
 s01-E2,03ae2fba8686ce99,68d9723eb1d56fef,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-5/d025.md=be3b0c44298fc1c14.255e05393bad6623
+s01-E3,60500f237345efc6,7a820042394620bc,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-5/d025.md=be3b0c44298fc1c14.255e05393bad6623
 s01-E4,2f88788a957c43f3,30d2a837f479703c,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-4/d021.md=be3b0c44298fc1c14.a0965c91053f6840; courses/science-grade-8/u01-4/d022.md=be3b0c44298fc1c14.4e4e91725a0966ea; courses/science-grade-8/u01-4/peak-table.md=be3b0c44298fc1c14.61d9ba758ae695c0
+s01-E5,93132ffea98db883,27252d561b3951d9,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-4/d020.md=be3b0c44298fc1c14.280c5dfc1b8197bb; courses/science-grade-8/u01-4/d021.md=be3b0c44298fc1c14.a0965c91053f6840; courses/science-grade-8/u01-4/peak-table.md=be3b0c44298fc1c14.61d9ba758ae695c0; courses/science-grade-8/u01-5/d024.md=be3b0c44298fc1c14.361366e0ef4d8b7b
 s01-M1,ea8575c0bd4cf3e5,fc0619cd51cb2d9e,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-3/d017.md=be3b0c44298fc1c14.a2099c6fe54e10e4
 s01-M2,b033ac8f5036829d,dbd15fe4dddeae28,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-3/d017.md=be3b0c44298fc1c14.a2099c6fe54e10e4
+s01-M3,ddc30c908ab681ab,a2bc03a39a089008,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-3/d017.md=be3b0c44298fc1c14.a2099c6fe54e10e4
 s01-R1,42ff661756aacf20,aac7039ca772747d,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-1/readiness.md=be3b0c44298fc1c14.9ea8d03c6229b3f4
 s01-R2,93e04cec2f7caa29,ac9738b86a734b8b,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-1/readiness.md=be3b0c44298fc1c14.9ea8d03c6229b3f4
 s01-R3,ff63f286b7eaa9ff,d07663bd5d0c844c,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-1/readiness.md=be3b0c44298fc1c14.9ea8d03c6229b3f4
@@ -31,15 +34,13 @@ s01-X4,e20303cf7afaa0b3,6b581b11b995fdbd,science-grade-8-u01-20261223-1,2026-12-
 s01-X5,2bd63383599d09e2,27a41969c35c5975,science-grade-8-u01-20261223-1,2026-12-23,
 s01-X6,a18973542bc86926,39eb9b7d8f16e130,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-1/exit-6.md=be3b0c44298fc1c14.737a3a8402c7132c
 s01-X7,2027097f6ab9f4d5,46d99cfc93961a6a,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-2/exit-7.md=be3b0c44298fc1c14.0f7555f2cb2cd145
-s01-X9,f0bf6966b42ef865,e46ddb5bfb70466b,science-grade-8-u01-20261223-1,2026-12-23,
-s01-E3,60500f237345efc6,7a820042394620bc,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-5/d025.md=be3b0c44298fc1c14.255e05393bad6623
-s01-E5,93132ffea98db883,27252d561b3951d9,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-4/d020.md=be3b0c44298fc1c14.280c5dfc1b8197bb; courses/science-grade-8/u01-4/d021.md=be3b0c44298fc1c14.a0965c91053f6840; courses/science-grade-8/u01-4/peak-table.md=be3b0c44298fc1c14.61d9ba758ae695c0; courses/science-grade-8/u01-5/d024.md=be3b0c44298fc1c14.361366e0ef4d8b7b
-s01-M3,ddc30c908ab681ab,a2bc03a39a089008,science-grade-8-u01-20261223-1,2026-12-23,courses/science-grade-8/u01-3/d017.md=be3b0c44298fc1c14.a2099c6fe54e10e4
 s01-X8,ff29b2ae42ac973c,b1caa2150463a211,science-grade-8-u01-20261223-3,2026-12-23,courses/science-grade-8/u01-2/exit-8.md=be3b0c44298fc1c14.24caa5c08cb0e9ee
+s01-X9,f0bf6966b42ef865,e46ddb5bfb70466b,science-grade-8-u01-20261223-1,2026-12-23,
 s02-E1a,e152a86a79ea94ee,9ca888510264c73f,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/d045.md=be3b0c44298fc1c14.d5927c1ddaf84fff
 s02-E1b,e535e0033fe747b4,df8d25b35c415ed0,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/d045.md=be3b0c44298fc1c14.d5927c1ddaf84fff
 s02-E1c,247e34a5295be4f3,dd66f421dda289f9,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/d045.md=be3b0c44298fc1c14.d5927c1ddaf84fff
 s02-E1d,3289a9b2a2532a04,422fa77f8c4464e4,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/d045.md=be3b0c44298fc1c14.d5927c1ddaf84fff
+s02-E2,98e8db18c248f6f3,0a5d2f60aa637695,science-grade-8-u02-20261223-3,2026-12-23,courses/science-grade-8/u02-4/item-5.md=be3b0c44298fc1c14.1e29c9b0afd6af21
 s02-P1,a0c5c0d419068e04,3ff70c958637b136,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/d043.md=be3b0c44298fc1c14.ba7db79cb8c590f9; courses/science-grade-8/u02-4/source-cards.md=be3b0c44298fc1c14.68840ef254f72adc
 s02-R1,97690edd71928d5a,0f8937f3f8c28e04,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u01-5/d026.md=be3b0c44298fc1c14.0c23f832e9086bad
 s02-R2,05457eeff8c869fd,5c05e471ee341484,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u01-5/d026.md=be3b0c44298fc1c14.0c23f832e9086bad
@@ -62,13 +63,15 @@ s02-X42,2ec78f21ee13260d,6205ef2955d70500,science-grade-8-u02-20261223-1,2026-12
 s02-X43,7ce3b28a1e8792ec,6e3bbdf377ea4c4b,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/exit-43.md=be3b0c44298fc1c14.68d495c9b540fc01
 s02-X44,1a0d6d3908976dee,ab3ab4e7118eeddf,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/exit-44.md=be3b0c44298fc1c14.582d4768247da26f
 s02-X46,00809f2610803733,e7771a5428168fbc,science-grade-8-u02-20261223-1,2026-12-23,courses/science-grade-8/u02-4/d045.md=be3b0c44298fc1c14.d5927c1ddaf84fff; courses/science-grade-8/u02-4/d046.md=be3b0c44298fc1c14.9fe13fb8ee4403d2; courses/science-grade-8/u02-4/item-5.md=be3b0c44298fc1c14.d7ebf3b8eb37d2b7; courses/science-grade-8/u02-4/repair-graphs.md=be3b0c44298fc1c14.f32c527c2ba1df94; courses/science-grade-8/u02-4/repair-materials.md=be3b0c44298fc1c14.e34e7adaae8b0797; courses/science-grade-8/u02-4/repair-motion.md=be3b0c44298fc1c14.0de18ff3385b2379; courses/science-grade-8/u02-4/repair-senses.md=be3b0c44298fc1c14.16c594bbce8da441
-s02-E2,98e8db18c248f6f3,0a5d2f60aa637695,science-grade-8-u02-20261223-3,2026-12-23,courses/science-grade-8/u02-4/item-5.md=be3b0c44298fc1c14.1e29c9b0afd6af21
 s03-M1,aa9a8f774c10308f,28ea88d4b4aa9b24,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-4/d066.md=be3b0c44298fc1c14.622667b76a78a7cf
 s03-M2,02e1b2068e215086,4c77552fdfcc347b,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-4/d066.md=be3b0c44298fc1c14.622667b76a78a7cf
 s03-R1,566f0072deba5f82,87529fc28f7bdad1,science-grade-8-u03-20261223-1,2026-12-23,
 s03-R2,a7ce07d616d6c03b,bca0e2d75521f06d,science-grade-8-u03-20261223-1,2026-12-23,
 s03-R3,4806b807d68d0b45,0f8d3c839c01dfe2,science-grade-8-u03-20261223-1,2026-12-23,
-s03-T4,037a4325d188185e,725c4758f0c61a88,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-6/end-sheet-2.md=be3b0c44298fc1c14.183ac092eb29c1c6
+s03-T1,6ef6d41be2a412ee,ed4f05c98440ea60,science-grade-8-u03-20261223-2,2026-12-23,courses/science-grade-8/u03-6/d073.md=be3b0c44298fc1c14.4ac7363570d72cb8
+s03-T2,6c3914a1b05d52a2,65083593159ff918,science-grade-8-u03-20261223-3,2026-12-23,courses/science-grade-8/u03-2/d054.md=be3b0c44298fc1c14.4907df600efa35b6; courses/science-grade-8/u03-2/field-record.md=be3b0c44298fc1c14.b225fd24c8b29b69; courses/science-grade-8/u03-3/make-up-field-test.md=be3b0c44298fc1c14.74762c9732bb85fb; courses/science-grade-8/u03-4/d064.md=be3b0c44298fc1c14.c7aecb6dcd542407; courses/science-grade-8/u03-4/tape-record.md=be3b0c44298fc1c14.9f859ea735116a7a; courses/science-grade-8/u03-6/d073.md=be3b0c44298fc1c14.4ac7363570d72cb8
+s03-T3,a951ca997af76a59,0e8f19af7b4a6c65,science-grade-8-u03-20261223-2,2026-12-23,courses/science-grade-8/u03-6/end-sheet-2.md=be3b0c44298fc1c14.1db63bb507795736
+s03-T4,037a4325d188185e,725c4758f0c61a88,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-6/end-sheet-2.md=be3b0c44298fc1c14.b1ffbc208adeae73
 s03-X47,cbb306517205305d,48ef32471c1e36d8,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-1/exit-47.md=be3b0c44298fc1c14.1738947f21c83b79
 s03-X48,ff677c0f80cfd68f,16a4b656240700f7,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-1/exit-48.md=be3b0c44298fc1c14.714b7db45c65a73f
 s03-X49,d61836995886a2ae,eefdcb7dca263580,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-1/exit-49.md=be3b0c44298fc1c14.b349eed33327895b
@@ -88,13 +91,10 @@ s03-X62,ae1e7d6351776d4d,2f9ff34934bafa1e,science-grade-8-u03-20261223-1,2026-12
 s03-X63,d6ab25ffa3b7eff0,ecbda898e902f4ba,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-3/exit-63.md=be3b0c44298fc1c14.71931372d153fb72
 s03-X64,83a0c2af2ea60ff2,36204ad989d1ce43,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-4/exit-64.md=be3b0c44298fc1c14.267b9273db2a56a1
 s03-X65,3e9c90b42d3e6c0b,e474ab9f5d2c8ef0,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-4/exit-65.md=be3b0c44298fc1c14.f2df520eeb019f21
+s03-X67,cc1cd79e92144ad4,c9acb94eeba6d7de,science-grade-8-u03-20261223-2,2026-12-23,courses/science-grade-8/u03-5/exit-67.md=be3b0c44298fc1c14.3933c85a8a0e5d2e
 s03-X68,090755edde16fc0d,835936b909b04465,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-5/exit-68.md=be3b0c44298fc1c14.d8021e7abb5ab52f
 s03-X69,14424d4b7bb4b0b4,2054bf438aa6a396,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-5/exit-69.md=be3b0c44298fc1c14.e68ed1dcf3c738e2
 s03-X70,bef8fcfe5c56b08c,f61bd053a81160e0,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-5/exit-70.md=be3b0c44298fc1c14.577dad36d3dfc7d7
-s03-X72,87adc6f135abe8f5,6e639494f5120cbc,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-5/exit-72.md=be3b0c44298fc1c14.500a628339c64d45
-s03-T1,6ef6d41be2a412ee,ed4f05c98440ea60,science-grade-8-u03-20261223-2,2026-12-23,courses/science-grade-8/u03-6/d073.md=be3b0c44298fc1c14.4ac7363570d72cb8
-s03-T3,a951ca997af76a59,0e8f19af7b4a6c65,science-grade-8-u03-20261223-2,2026-12-23,courses/science-grade-8/u03-6/end-sheet-2.md=be3b0c44298fc1c14.1db63bb507795736
-s03-X67,cc1cd79e92144ad4,c9acb94eeba6d7de,science-grade-8-u03-20261223-2,2026-12-23,courses/science-grade-8/u03-5/exit-67.md=be3b0c44298fc1c14.3933c85a8a0e5d2e
-s03-T2,6c3914a1b05d52a2,65083593159ff918,science-grade-8-u03-20261223-3,2026-12-23,courses/science-grade-8/u03-2/d054.md=be3b0c44298fc1c14.4907df600efa35b6; courses/science-grade-8/u03-2/field-record.md=be3b0c44298fc1c14.b225fd24c8b29b69; courses/science-grade-8/u03-3/make-up-field-test.md=be3b0c44298fc1c14.74762c9732bb85fb; courses/science-grade-8/u03-4/d064.md=be3b0c44298fc1c14.c7aecb6dcd542407; courses/science-grade-8/u03-4/tape-record.md=be3b0c44298fc1c14.9f859ea735116a7a; courses/science-grade-8/u03-6/d073.md=be3b0c44298fc1c14.4ac7363570d72cb8
 s03-X71,7e7f22101465a864,143919426571b08a,science-grade-8-u03-20261223-3,2026-12-23,courses/science-grade-8/u03-3/model-records.md=be3b0c44298fc1c14.11d28f6b1b3253c3; courses/science-grade-8/u03-5/exit-71.md=be3b0c44298fc1c14.2eb00b9f55cfaace; courses/science-grade-8/u03-5/force-record.md=be3b0c44298fc1c14.e47cb56cbdb65bfe; courses/science-grade-8/u03-5/model-records-5-6.md=be3b0c44298fc1c14.c0897c0541af79ae
+s03-X72,87adc6f135abe8f5,6e639494f5120cbc,science-grade-8-u03-20261223-1,2026-12-23,courses/science-grade-8/u03-5/exit-72.md=be3b0c44298fc1c14.500a628339c64d45
 s03-X74,46e88f914a625379,e9a49ecd64058935,science-grade-8-u03-20261223-3,2026-12-23,courses/science-grade-8/u03-6/d074.md=be3b0c44298fc1c14.5068332f9a328512
