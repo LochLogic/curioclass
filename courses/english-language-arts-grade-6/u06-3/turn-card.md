@@ -12,7 +12,7 @@ One turn takes 2¼ minutes.
 
 | Who | What you do |
 |---|---|
-| **The speaker** | **90 seconds.** Give your recommendation, with two findings in an order that makes sense. Use your display to make one finding clear. |
+| **The speaker** | **90 seconds.** Give your recommendation, with two findings in an order that makes sense, and a close. Use your display to make one finding clear. |
 | **The speaker's partner** | Hold up one finger at 1 minute, and your hand at 90 seconds. |
 | **One listener** | **30 seconds, with the answer.** Ask one question about a source. You can always ask, “Where can I check that detail?” |
 | **The other listener** | Remember one thing that the display made clear. |
@@ -22,6 +22,6 @@ One turn takes 2¼ minutes.
 
 **On day 152** a B partner speaks. In the next pair, A asks and B listens.
 
-**Speakers.** Let every listener hear each word, and look up at them. Speak as you would to the council, and answer one question about a source. You can sit or stand.
+**Speakers.** Let every listener hear each word, and look up at them. Speak as you would to the council, and answer one question about a source. You can sit or stand. Keep your card and your display with you. Your folder stays closed until the question, and then you may open it.
 
 **Listeners.** Put your pencil down and look at the speaker. Say nothing about marks.

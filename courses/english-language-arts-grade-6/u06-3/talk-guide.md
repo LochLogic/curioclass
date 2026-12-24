@@ -10,7 +10,7 @@ teacher_note: Teacher only. Print one copy, two sides. The seats, the clock and 
 
 ## Seats
 
-Fifteen pairs, 1 to 15, each with a partner A and a partner B. Seat the numbers in a snake, so that every pair sits behind or beside the next one. At turn 1, pair 1 turns its chairs to face pair 2. At turn 2, pair 1 turns back, and pair 2 turns to face pair 3. It goes on like that, and at turn 15 pair 15 walks over to pair 1. You move one group on each time.
+Fifteen pairs, 1 to 15, each with a partner A and a partner B. Seat the numbers in a snake, so that every pair sits behind or beside the next one. At turn 1, pair 1 turns its chairs to face pair 2. At turn 2, pair 1 turns back, and pair 2 turns to face pair 3. It goes on like that, and at turn 15 pair 15 walks over to pair 1.
 
 The A partners speak on day 151, and the B partners on day 152. Everybody is in two turns a day, 4½ minutes, one after the other.
 
@@ -49,6 +49,6 @@ Four marks, 0 to 2, on the talk record. Read no papers during a talk.
 | **c. Display** (SL.6.5) | The speaker points to a label and says what it shows. | The page is held up, and nobody explains it (error B). |
 | **d. For the council** (SL.6.6) | Formal language that fits a council, and an answer that fits the question | “It's, like, whatever.” |
 
-Tick **S** if the answer named a source. An accent, a dialect, a home language or a stammer never lowers a mark. A signed talk is marked for clear signs and pace. If another way of looking at listeners was agreed, that counts as eyes up. Write **open** where a noise or a break took the chance away.
+Tick **S** if the answer named a source. An accent, a dialect, a home language or a stammer never lowers a mark. A signed talk is marked for clear signs and pace. If another way of looking at listeners was agreed, that counts as eyes up. For a recording or a device, mark words that everyone can follow, and eyes on the listeners. The answer can be written or pointed to. Write **open** where a noise or a break took the chance away.
 
-**A 2 for c sounds like this:** “Look at the top row. The river was high on five days, and water stood in the gutter on four of them.” The side that the speaker takes never changes a mark.
+**A 2 for c sounds like this:** “Look at the top row. The river was high on five days, and water stood in the gutter on four of them.” The side taken never changes a mark.

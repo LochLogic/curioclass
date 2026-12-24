@@ -33,7 +33,7 @@ All the reading is done. Now each student tells Bellwether's council what to do 
 | Turn card | Fifteen, one for each pair | Days 151 and 152 |
 | Talk record | Two, for you | Days 151 to 154 |
 
-Book a device for every student for all of day 149. Day 149 also says what to do with fifteen devices, or with none.
+Book a device for every student for all of day 149, and again on day 150 for the change and the reading time. Day 149 also says what to do with fifteen devices, or with none.
 
 ## Three pages, honestly
 

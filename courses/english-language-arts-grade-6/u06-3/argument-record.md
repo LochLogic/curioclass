@@ -10,7 +10,7 @@ teacher_note: Teacher only. Print two for a class of thirty, since one sheet hol
 
 The sitting began at ____________ and ended at ____________.
 
-**Day 148.** Tick what is there, and leave a gap for what isn't. **Q:** a first question, and the question now (W.6.7). **S:** six sources with who, title and date, and what each can't tell (W.6.7, W.6.8). **N:** three notes with marks or fair paraphrase, and a credit (W.6.8). **Day 149.** Write only what you saw (W.6.6).
+**Day 148.** Tick what is there, and leave a gap for what isn't. **Q:** a first question, and the question now (W.6.7). **S:** six sources with who, title and date, and what each can't tell (W.6.7, W.6.8). **N:** three notes with marks or fair paraphrase, and a credit (W.6.8). **Day 149.** Write only what you saw (W.6.6). **When you score,** circle the Q tick if the argument answers the question now.
 
 | Student&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Q | S | N | Began blank | Pages typed | Breaks or help | a | b | c | d | e | f |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
