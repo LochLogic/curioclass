@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 2.4 opener, days 26 to 28: how rulers and believers helped or used each other
 
-Read this once before day 26. Students survey three empires, and learn to explain a ruler’s act (26). Each student studies one empire in a packet (27). Then each makes a map and a claim on the big question of the unit (28).
+Read this once before day 26. Students survey three empires, and learn to explain a ruler’s act (26). Each student studies one empire in a packet (27). Then each makes a map and a claim on the big question of the unit (28). Days 29 and 30 have [their own opener](opener-29-30.md).
 
 ## Before day 26
 

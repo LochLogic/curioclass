@@ -1,10 +1,10 @@
 # Directions for key reads: World History I, unit 2
 
-For the blind key read of unit 2, days 16 to 28 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Section 2.4 adds their items when their days are written.
+For the blind key read of unit 2, days 16 to 30 so far, and the unit 2 readiness check of day 15. This file describes what the student has at each item. It holds no answer and does not say how anything is scored. Section 2.4 adds their items when their days are written.
 
 ## What the student has at each item
 
-Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/. Those of days 23 to 25 are in courses/world-history-i/u02-3/. Those of days 26 to 28 are in courses/world-history-i/u02-4/.
+Open each sheet with `view`, naming the item with `--for`. The sheets of days 16 to 20 are in courses/world-history-i/u02-1/. Those of days 21 and 22 are in courses/world-history-i/u02-2/. Those of days 23 to 25 are in courses/world-history-i/u02-3/. Those of days 26 to 30 are in courses/world-history-i/u02-4/.
 
 | Item | What is open |
 |---|---|
@@ -100,6 +100,18 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 | s02-P28-2 | the box on Khotan, on the student page (d028.md) |
 | s02-A5 | my-map-and-claim in the version of the same empire, with one packet, the student’s own: packet-kushan.md, packet-byzantine.md or packet-abbasid.md, and the box on Khotan in d028.md. Side 1 is first done from memory. It is made on day 28 |
 | s02-P28-3 | a partner’s claim: make one up, and then answer the two questions |
+| s02-A2, s02-A3 | paper-1.md: the frame is on Side 1. Notes, folder, sheets and wall are away |
+| s02-A1, s02-A1b | paper-2.md: the map is on Side 1, and the case with its drawing on Side 2. Notes, folder, sheets and wall are away |
+| s02-A4, s02-A4b | paper-3.md, Side 1, with its two cards. Notes, folder, sheets and wall are away |
+| s02-A5a, s02-A5b, s02-A5c | paper-3.md, Side 2: the map with six dots, and the statue with its label. Notes, folder, sheets and wall are away |
+| s02-A6, s02-A6b | paper-4.md: the address and the card are on the paper. Notes, folder, sheets and wall are away |
+| s02-A6k, s02-A6kb | paper-4k.md: the words on the statue and the card are on the paper. Notes, folder, sheets and wall are away |
+| s02-X30, s02-X30b | exit-30.md. The wall is covered, and the papers and the student page are in the folder |
+| s02-P30-1, s02-P30-2, s02-P30-3, s02-P30-4 | repair-30.md, one card for each question. The student’s own Paper 1 or Paper 2 is on the table: make up one line to mend |
+| s02-P30-5 | repair-30-more.md, the first card. The student’s own day 28 exit is on the table: make up one line to mend |
+| s02-P30-6 | repair-30-more.md, the second card, with the student’s own Paper 2 |
+| s02-P30-7 | wall-cards.md, and the strip on the student page (d030.md) |
+| s02-P30-8 | nothing more than the question |
 
 ## Notes
 
@@ -113,3 +125,5 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 - The weavers, the captain, the star watchers, the valley farmers, the reed town, the cases on the Second try sheets and the case of exit 25 are made up. The notes on the map of exit 24 are history.
 - For day 27 and for s02-A5, answer once with each of the three packets.
 - The visitor’s cards, the notice of 1890, the king’s road, the cases of exits 27 and 28 and the cases on the Second try sheets are made up.
+- A student sits paper-4.md or paper-4k.md, and never both. Answer each one on its own.
+- The ports A and B and the cases on the Second try 30 cards are made up.

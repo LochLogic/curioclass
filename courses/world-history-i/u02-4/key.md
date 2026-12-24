@@ -6,7 +6,7 @@ unit: 2.4
 version: draft
 credit: ours
 ---
-# Section 2.4 teacher key, days 26 to 28
+# Section 2.4 teacher key, days 26 to 30
 
 Teacher only. Score every part that the question asks for, and nothing more. Give credit for any answer that means the same, and for a true answer that these pages do not name. On a map, look at which land is marked, and not at how well it is drawn. All areas on our maps are approximate. Letters name a likely mistake. Use one only when the answer shows that mistake. If no letter fits, write a question. Do not mark spelling. Give one tick for each look-for.
 
@@ -87,6 +87,124 @@ The notice, the king’s road and the case in the exit are invented.
 
 - Eighty years is longer than one king’s life. Ask who kept it going.
 - The exit’s case is invented. Three faiths are in it, and none is wiser than another.
+
+## Day 29
+
+The ports and the potters on Paper 2 are invented. On every answer give a tick for each look-for, and one letter at most. A blank is a blank, and shows no error.
+
+**Paper 1. Mark it at the desk, 50 seconds a paper.**
+
+**s02-A2** Hindu traditions: South Asia; a long band from about 2000 to 1000 BCE on, with a soft edge; karma, dharma, rebirth, liberation, one divine in many forms. Judaism: ancient Israel, or Canaan; from between about 2000 and 1000 BCE, with a soft edge; one God, covenant, Torah. Buddhism: South Asia, India or Nepal; about the 400s BCE, or the 500s; suffering, its causes, and the Eightfold Path. Confucianism: China; 500s to 400s BCE; humane conduct, right conduct, respect for parents. Christianity: Roman Judaea, Jerusalem, Galilee, Bethlehem or Nazareth, or the names used now, such as Israel, Palestine or the Holy Land; first century CE; Jesus as Messiah or Son of God, salvation, love of God and neighbor. Islam: western Arabia, Mecca or Medina; 600s CE; one God, Muhammad as prophet, the Qur’an, the Five Pillars, or the branches that Shia Muslims teach. A band that starts within two squares of these is right for the first two, and within one square for the others. A follower’s view of the beginning earns the tick if the student says whose view it is: “Many Hindus say that it has no beginning”; “Many Jews date it from Abraham”; “Many Muslims say that their faith goes back to Adam”. The same holds for the place, such as Sinai for Judaism, and for a Confucian who says that Confucius passed on older ways. Other true teachings count. Two teachings with no joining word, or none that joins them, is Q. One founder for Hindu traditions is A. A band in the wrong age is C. A wrong land is S. A shorter or longer phrase earns the same. “All Jews” or “all Hindus” do the same thing is N. A teaching that defines the faith is not N, even with “all” or with no “many”: “Muslims believe in one God”, “All Buddhists honor the Buddha”. Eighteen ticks: put a dot beside a miss, and leave the rest. *Look for: where it began: one tick for each of the six; when: one tick for each of the six; two teachings linked: one tick for each of the six.*
+
+- Full: Hindu traditions: soft edge near 1500 BCE, South Asia: karma means acts have results, so people follow their dharma. Buddhism: 400s BCE, India: suffering has causes, so the Eightfold Path can end it. Four more rows are like these.
+- Part: All six rows: right places and bands, but the teachings are only listed: “karma, dharma”; “suffering, path”.
+- None: Every tradition began in 622 and teaches the same thing.
+
+**s02-A3** History: all three honor Abraham; Christianity began among Jews; Christians keep the Jewish scriptures; the Qur’an speaks of Moses and of Jesus. Any other true link counts, such as Jerusalem, holy to all three. Shared: belief in one God. Another belief about God that all three hold, such as “God made the world” or “God spoke through prophets”, is right too. “They worship the same God” is enough. “They believe in God”, with nothing more, only repeats the question: ask, “What do they believe about God?” The difference: polytheism means belief in several gods. Wrong in the second half: many Hindus speak of one divine in many forms, or Hindu views vary; Confucianism is mainly about how to live, or it does not turn on many gods. “It honors ancestors and Heaven” is right too. A note may stand on any line, and whole sentences are welcome. “Some Hindus do honor many gods” is true, and counts if the student says that not every Hindu does. “Hindus believe in one God in many forms” earns the tick, with no “many” needed. A Christian who writes “one God in three persons” is right. A student who says that the three understand God differently is right too, if one God is named. Different scriptures, so no link, is P. The same God, so the same teachings, is B. All others are polytheists is I. *Look for: one link in history; one God, or another belief about God that all three share; polytheism as belief in several gods; one mistake about Hindus or Confucianism mended.*
+
+- Full: 1: all three honor Abraham. 2: one God. 3: polytheism means several gods. 4: many Hindus speak of one divine in many forms, not separate gods.
+- Part: They all honor Abraham and have one God.
+- None: They have different books, so they have nothing in common.
+
+**Paper 2. Mark it on the evening of day 29, 45 seconds a paper.**
+
+**s02-A1** Buddhism: from South Asia by Central Asia and Dunhuang to China, Korea and Japan; also by sea to Sri Lanka and Sumatra. Christianity: from Judaea into Europe, by Rome to Kent, and into northeast Africa, by Alexandria to Nubia or Aksum; also west over North Africa; also east, to Persia and South Asia, and on to Central Asia and China. Islam: from Mecca west over North Africa and to West Africa, and east to Persia, South Asia and Sumatra, and to Central Asia and China. Another true place counts, if the faith had reached it by about 1400 and the teacher can check it. Arrows are approximate: judge start, end and order. One route of three places earns the first tick for a faith, and the start counts as one of the three. Then a second direction earns the next. For Buddhism, land and sea are two ways, and so are north and south. Carriers: monks, nuns, translators, missionaries, merchants, pilgrims, teachers, rulers’ orders, holy buildings, armies, or another true one, such as envoys. For an army, any faith, the tick stands: it took the land. “So everyone changed” beside it is D. A route turned round, or on the wrong land, is S. A carrier with no place on the route is Q. Not every place on the map is needed. *Look for: Buddhism: from South Asia through three places; Buddhism: a second way; Christianity: from Judaea through three places; Christianity: a second way; Islam: from Mecca through three places; Islam: a second way; three different lines, and a key that matches; a carrier on a named part of each of the three routes.*
+
+- Full: Plain line, South Asia, Dunhuang, China, Korea, Japan, and one to Sri Lanka: monks. Dotted, Judaea, Rome, Kent, and one to Alexandria and Aksum: missionaries. Double, Mecca, North Africa, West Africa, and one to Persia and Sumatra: merchants.
+- Part: Three right routes to three places, one way each, with no carriers.
+- None: One big circle round each empire, marked “all Christian” or “all Muslim”.
+
+**s02-A1b** Way: the channel is sheltered, or open all year, and the road closes in winter, so they went by boat. Move to belief: the potters brought copied letters, so teachings about burial reached B. Belief to homes: followers’ graves had to be outside the walls, so their families came to live out there, near them. “To be close to their dead” is right, and so is “because of the rule”. Certain motives are not asked for. “It was shorter” alone is X: the case gives no distances. The word so is printed, so read what comes after it: two facts of the case, with nothing that became different, is Q. A line written in the student’s own way, with no use of the frame, counts the same. “The rule moved the graves, not the people” with no homes is partly right: ask about the housing lists. Belief does not change where people live is F. *Look for: the channel or the winter road, as the reason; the potters’ move brought the teaching; the letters named as what carried it; homes near the graves, because of the rule or the belief.*
+
+- Full: The road closes in winter. The potters brought copied letters, so people learned about burial. Graves had to be outside the walls, so families moved near them.
+- Part: The road closes in winter. They had letters, so there were teachings. There were graves, so there were walls.
+- None: It was the shortest way. Beliefs do not change where people live.
+
+**Paper 3. Mark A4 and A4b on the evening of day 30, and the rest on the evening of day 31.**
+
+**s02-A4** Yoruba: Olodumare, the creator; orisa; ancestors; Ifa, and the babalawo who keeps its verses in memory; healing. Akan: Onyame, or Nyame, the creator; ancestors; abosom, linked with rivers or trees; priests; proverbs. Vodun: a living religion in Benin, with followers and priests today. Any other true feature of belief, worship, rites or their teaching counts, such as Egungun for the Yoruba, or the stools that honor ancestors for the Akan. A cloth, a food or a language, with no belief or worship named, earns nothing: ask, “What does it have to do with belief?” Present tense or past tense counts. The same feature for both, such as ancestors, counts if each people is named. A Yoruba account in which Oduduwa made the earth is right. “Africans all believe” is E. *Look for: one true feature of religion, named as Yoruba; one true feature of religion, named as Akan (or as Vodun, in place of either).*
+
+- Full: Yoruba: a babalawo knows the verses of Ifa by heart. Akan: ancestors are honored.
+- Part: Yoruba: they honor ancestors. Akan: they are in Africa.
+- None: All Africans have the same religion.
+
+**s02-A4b** Mali: poets recited to the king about the kings before him, and people there said that this was older than Islam. The poets, or the court, went on with it, and did it on the Muslim feast days, after the prayer. Kongo: honoring ancestors, or rites for ancestors and for burial. Kongo people, or Kongo Christians, brought the cross into their rites, and believed that it had spiritual power to protect. Two sentences count the same as one. Accept “they made Christianity their own”. Limit, any one: what everyone there believed; for Mali, how old the custom is, because the traveler was told it; for Kongo, when the cross first came into the rites, or what people did with crosses before the 1700s. Another true limit counts, such as what people far from the court did. “The older practice stopped” or “nothing changed” is Y. One card used for all of Africa is E. Words taken from the card earn each tick that they meet. The card said back, with no word on who or on how it joined the faith, is Q. An age taken as proved by the traveler’s report is M. *Look for: the older practice named; who kept it or changed it; how the practice and the new faith were joined there; one thing the card cannot prove.*
+
+- Full: People said that Mali’s poets recited about older kings before Islam came, and they kept doing it on the Muslim feast days. Cannot prove: how old it is.
+- Part: In Kongo there were rites for ancestors, and crosses.
+- None: When they became Muslim, all the old customs stopped.
+
+**s02-A5a** K at the dot in the northwest of South Asia, near the mountains. The phrase: Buddhists met artists or traders who knew Greek or Roman ways of carving; or peoples of Asia and of the Mediterranean met there. “The robe looks Greek, and the figure is the Buddha” is enough. “People from Greece and India” is enough, and so is another pair with a Greek, Roman or other western side and a Buddhist, Kushan or other local side, such as “Kushans and Greeks” or “Buddhist belief and Roman art”. “Greeks and Romans” names the western side only, and “Buddhists and Byzantines” is the wrong age: no tick for either. Two names taken from the label or the question, such as “Kushans and people of Gandhara” or “Buddhists and Kushans”, earn no tick: ask, “What in the carving shows it?” “People from China and Rome” is about the trade roads, and not about how this statue is carved: no tick. People of Gandhara made it: a student who says so is right. “Different people met” or “East met West”, with no people or style named, is Q. “The Buddha met the Greeks” earns the tick, as short for Buddhists: say that he lived centuries before. The Buddha was Greek is O. A wrong dot is S. *Look for: K at Gandhara; a Greek, Roman or other western people or style, with a Buddhist, Kushan or other local one.*
+
+- Full: K at the right dot. Buddhists there knew Greek and Roman carving.
+- Part: K at the right dot. Many people met.
+- None: The robe is Greek, so the Buddha was a Greek.
+
+**s02-A5b** B at the dot between the Black Sea and the Mediterranean. Hagia Sophia: it showed that God stood behind the emperor, or it showed his wealth and power beside his palace. Law books: one set of laws in his name for the whole empire, or judges no longer had to choose between old laws. Another true help counts, such as “his law books trained students of law” or “the laws tied the church to his rule”. “It made him look strong” is enough. “It was big” is Q. Constantine built it, or Justinian began Christianity, is C. It proves that everyone agreed is L. A wrong dot is S. *Look for: B at Constantinople; how the church or the law books helped him rule.*
+
+- Full: B at the right dot. One set of laws in his name reached every part of the empire.
+- Part: B at the right dot. It was a big church.
+- None: Everyone loved him, because he had a church.
+
+**s02-A5c** A at the dot on the Tigris. Any one gain: useful for trade, land, canals, lawsuits or inheritance; fame for the caliph; a court where scholars wished to be; to learn what Greek, Persian or Indian writers knew. Another true gain counts. A reason of faith counts too: “Islam teaches people to seek knowledge”, or “he wished to serve God”. “To make everyone Muslim”, alone, earns no tick for the reason: the books were on numbers, land and older learning, and our pages say that others could keep their faith. “To learn more” is enough if the student says what for or from whom. “He liked it” is Q. He invented it himself is G. Scholars had no support is R. A wrong dot is S. *Look for: A at Baghdad; something that a caliph gained, or a true reason from his faith.*
+
+- Full: A at the right dot. Algebra helped people share out land and trade.
+- Part: A at the right dot. He liked math.
+- None: The caliph made up all of it himself.
+
+**Paper 4. Mark it on the evening of day 32.**
+
+**s02-A6** The text: any word or two of it, such as “armed with laws”, “arms” or “youth”. In the city: the revolt of 532, or the great church being built again. Wider: the war for North Africa, old Roman lands to win back, the collecting of Roman law, Christians who disagreed, laws against people of other faiths, the revolt of the Samaritans, or another true one from 533 or before. How they fit: after a revolt, law in his name made him look in charge; laws and arms together are how he meant to win back and hold Roman lands. “May have” is right. Facts in a row with no because or so miss the last tick, and are Q. So does a so that does not tell what the law did for him. A link in other words, such as “this made him look”, counts. A longer answer earns the same. Only “he was fair” or “he wanted democracy” is Z. A reason that excuses the laws against people is not needed, and naming the harm is welcome. *Look for: a word or two of the address; something in Constantinople; something in the wider Roman or Christian world; a because or so that joins them to law.*
+
+- Full: “Armed with laws”: his city had revolted, and his army had gone to win back Africa, so law in his name made him look like the ruler of all Romans.
+- Part: “Armed with laws”. There was a revolt, and an army went to Africa.
+- None: He liked fairness.
+
+**s02-A6b** Cannot tell: what people in the empire thought, how the laws were used, whether they were fair, how people harmed by them lived, or another true one about the laws, the people under them, or what he really thought. Another reason: to train students and judges, to clear up old laws that did not agree, to be remembered, to serve God as he saw it, or another that fits. It must differ from the first answer. The address proves that people were glad is L. “He was good” is Z. *Look for: one thing it cannot tell; another reason, different from the first.*
+
+- Full: Cannot tell: what people in the empire thought. Another reason: to train better judges.
+- Part: It cannot tell what people thought.
+- None: Everyone was happy with his laws.
+
+**Paper 4, with the statue. It has the same look-fors and the same length.**
+
+**s02-A6k** For students who studied the Byzantine packet, in place of the address. The text: any word or two, such as “great satrap”, “gift” or “3rd year”. The place: near a city on the Ganges, far from the king; or near where an old Buddhist text says that the Buddha first taught. Wider: kings from Central Asia who ruled many peoples; coins that honor gods of several faiths; Buddhist monks along the roads; or another true one from the card. How they fit: far from the king, governors would be seen to honor what many people there honored, so that his rule might be welcome. “May have” is right. Facts in a row with no because or so are Q. So is a so that does not tell what the gift did for the governors or the king. A longer answer earns the same. Only “they were nice” is Z. *Look for: a word or two of the text; something about the place; something from the wider empire; a because or so that joins them to the governors’ act.*
+
+- Full: The “great satrap” ruled near a place holy to Buddhists. The kings came from far away, so honoring a monk’s gift could help the many peoples there accept them.
+- Part: It was near the Ganges, and kings came from Central Asia.
+- None: They were kind men.
+
+**s02-A6kb** For the same students. Cannot tell: what people of the city thought, what the king knew, what the governors believed, or another true one. Another reason: they were Buddhists themselves, or wished to do a good act, or wished to be remembered, or wished to please the king, or another that fits. “Who paid” counts if the student says that a gift in Bala’s name may have been paid for by others. The other reason must differ from the first answer. The words prove that everyone there was a Buddhist is L. *Look for: one thing they cannot tell; another reason, different from the first.*
+
+- Full: Cannot tell: what people in the city thought. Another reason: they were Buddhists who wished to give.
+- Part: They cannot tell what the king knew.
+- None: Everyone there was a Buddhist.
+
+The map and claim of day 28 is keyed above, under Day 28.
+
+## Day 30
+
+The cases on the cards are invented.
+
+**s02-X30** Place and time as in Paper 1’s key. A century, or “over many centuries” for Hindu traditions, is enough. The teaching: any true one, told as the followers’: “Many Muslims give to people in need.” A teaching with no one named is partly right: ask, “Who teaches this?” A wrong age is C, and a wrong land is S. One view given to every follower is N. A teaching that defines the faith is not N, even with “all”: “All Muslims believe in one God”. *Look for: where and about when; a true teaching, with whose it is.*
+
+**s02-X30b** Any true place and carrier: monks who translated in China; missionaries who taught in Kent; merchants who crossed the Sahara. How it helped: people could read the texts, someone was there to teach, traders met and stayed. A carrier with no help is Q. “An army came, so all changed” is D. *Look for: a place and a carrier that fit; how the carrier helped.*
+
+**s02-P30-1** Kites: the north, a band from before 400 with a soft edge, and no one founder. The race: the south, a sharp edge at 1200. “Ada Renn began both” is A. The two set in one time is C. North and south changed over is S. *Look for: two bands on one scale; the soft edge on kites; a place for each; one line of Paper 1 mended.*
+
+**s02-P30-2** Such as, “They rest after a long race, so there is time to look after the boats.” Mended: “Many rowers rest”, or “The club teaches rest”. Two things side by side is Q. All of them is N. *Look for: one joined line; many, or the club teaches; one line of Paper 1 joined.*
+
+**s02-P30-3** Shared: Dorrit, one first cook. Different: the books. The fourth honors none, so “many cooks” is wrong. Unrelated is P. The same cook, so the same book is B. Not one, so many is I. *Look for: what the three share; what differs; the fourth does not fit; the answer on Paper 1 mended.*
+
+**s02-P30-4** The long road: inns to sleep in and no flood. Belief to homes: the quiet day was kept by the lake, so families moved near it. No: the list shows houses, and not what the rest of the town did. Shorter or longer alone is X. A belief moves nobody is F. All of Sall is D. The case said back is Q. Weavers put at the wrong town is S. *Look for: a reason from the road; from the quiet day to the houses; no, with a reason; one line of Paper 2 mended.*
+
+**s02-P30-5** The masons built it, and the mayor may have paid or asked for it. Not told: what the masons thought, who chose the place, whether they came freely, or another true one. The mayor alone is G. The plaque proves that all were proud of him is L. *Look for: the masons, with the pay book; one thing not told; the exit mended.*
+
+**s02-P30-6** Any person who would have been there, such as a farmer, a woman who traveled, or someone who kept an older faith. A source that could hold that voice, such as a letter, a grave stone, a court record or a list of gifts. A change that fits, such as an earlier date, a new stop, or the word choice changed to force. *Look for: a missing voice; a kind of source; what it could change.*
+
+**s02-P30-7** Kushan: 1st to 3rd centuries CE. Byzantine: from 330, with an arrow. Abbasid: 750 to 1258. Christianity: first century CE. Islam: 600s. The Abbasid began after both. *Look for: three bars; two starting marks; the Abbasid.*
+
+**s02-P30-8** Any true case, with a reason: Silla’s court took up a faith that followers already held; the Tang backed a faith that was there before; Aceh’s merchants converted with no army; Constantinople’s emperor made a faith the state religion. Belief first, power first, and both are all good answers. Nobody says what they themselves believe. *Look for: a named case; which came first, or both, with a because.*
 
 ## Second try sheets
 
