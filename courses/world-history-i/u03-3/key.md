@@ -26,7 +26,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P37-5** The caption says that Hulegu's army took the city and killed a great many people, and that the caliph was killed. It says that the number is not known, or gives one with the person who claimed it. (E)
 
-**s03-P37-6** It is true that leaders of many faiths paid no tax. It leaves out the killing, the people moved by force, or the ruined farms. Any one of these is enough. (D)
+**s03-P37-6** It is true that leaders of many faiths paid no tax. It leaves out the killing, the people enslaved or moved by force, or the ruined farms. Any one of these is enough. (D)
 
 ## Day 38
 
@@ -54,13 +54,13 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P39-1** The ships needed the wind to blow the way that they wanted to go, so they waited for the season to change.
 
-**s03-P39-2** Yuan: plays, porcelain, or paintings by Zhao Mengfu and Guan Daosheng. Ming: the Forbidden City, built by more than a million people, the repaired canal, or the voyages with nearly 28,000 people. The sheet does not say who made the plays or the porcelain. (N)
+**s03-P39-2** Yuan: plays, porcelain, or paintings by Zhao Mengfu and Guan Daosheng. Ming: the Forbidden City, built by more than a million people, many of them forced, the repaired canal, or the voyages with nearly 28,000 people. The sheet does not say who made the plays or the porcelain. (N)
 
 **s03-P39-3** Any true meeting with a sensible aim. For example: The pope sent John of Plano Carpini to the Mongols, and Guyuk Khan wanted the pope to submit. (H)
 
 **s03-P39-4** It is the view of Zheng He and the Ming court. The ruler might have called it a gift, or trade between equals. We do not have his words.
 
-**s03-P39-5** The sentence says who stopped and who did not. For example: The court stopped its great fleets because they cost too much, but pirates and smugglers still sailed.
+**s03-P39-5** The sentence says who stopped and who did not. For example: The court stopped its great fleets because they cost too much, but traders, smugglers and pirates still sailed.
 
 ## Day 40
 
@@ -70,7 +70,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s03-P40-1** Any two of these: missionaries, merchants, pilgrims, rulers' orders, conquest, or families who move.
 
-**s03-P40-2** Ibn Battuta saw the pictures of himself and was told why they were made. Polo does not say that he went to Japan, so he heard about the palace. Sauma saw the garden and the crowd, and he may have been told about the grapes. (E)
+**s03-P40-2** Ibn Battuta says that he saw the pictures of himself, and he was told why they were made. Accept a note that he may never have reached that city. Polo does not say that he went to Japan, so he heard about the palace. Sauma saw the garden and the crowd, and he may have been told about the grapes. (E)
 
 **s03-P40-3** The writer and readers match the table. A change could be things added, cut or made more exciting. For example: Ibn Juzayy added his own remarks, and a later monk cut much of Sauma's book.
 
@@ -98,13 +98,13 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Sheets
 
-**The Mongol conquests.** Izz al-Din and Hulegu are W. Hulegu was there, but he had a reason to boast. Juvaini and Peter Jackson are L. The harms are the people moved by force, and the ruined farms and canals. The gains are the tax rule for faith leaders, officials from many peoples and the post stations. A student may say that a gain for messengers is not a gain for everyone. If you have time: people in Iraq remember the killing and ruin, and people in Mongolia remember the ruler who united their people.
+**The Mongol conquests.** Izz al-Din and Hulegu are W. Hulegu was there, but he had a reason to boast. Juvaini and Peter Jackson are L. The harms are the people who were enslaved or moved by force, and the ruined farms and canals. The gains are the tax rule for faith leaders, officials from many peoples and the post stations. Beside the gains, students may write faith leaders, the officials, and messengers or the khan. A gain for messengers is not a gain for everyone. If you have time: al-Umari tells of the killing and ruin in Iraq, and Mongolia honors the ruler who united the Mongol people. People in one country do not all think alike.
 
 **Roads in every direction.** Linen goes from Italy to Urgench, and silver from Urgench to China. Furs go from the north to Tana. Horses go by sea from Hormuz to India. If you have time: camels can go far with little water, and donkeys can walk where a wagon cannot. Accept any sensible reason about land or water.
 
 **Two dynasties and a wide ocean.** The four dates are B, Y, Y and M. If you have time: the stone at Galle wants people of three faiths to feel honored. The stone of 1431 wants readers to see the fleet as strong and obeyed.
 
-**Three travelers and a map.** Line a is S, line b is H, line c is H and line d is C. Accept H for line d with a reason. If you have time: any question that could be checked, such as who paid the painters, or whether other travelers saw their own pictures.
+**Three travelers and a map.** Line a is S, because he says that he saw it. Accept C for line a if the student gives the historians' doubt. Line b is H, line c is H and line d is C. Accept H for line d with a reason. If you have time: any question that could be checked, such as who paid the painters, or whether other travelers saw their own pictures.
 
 **Three states and the right to rule.** Mali: one family for hereditary rule and dynasty, and several peoples or towns taken for empire. Accept kingdom for Mali, since Musa was its king. The Mongol Empire: son and grandsons for dynasty, and the lands of many peoples for empire. Accept yes or no for hereditary rule, with the council or the family as the fact. The Yuan: one family until 1368, and all of China taken by war. Kingdom may be "no fact" for the Mongols and the Yuan, or a student may say that a khan was like a king. Feudal society has no fact in any box. If you have time: the story shows that the ruler before him chose him, so his rule was rightful.
 

@@ -41,7 +41,7 @@ courses/world-history-i/u03-4/.
 | s03-P38-2 | roads.md, Side 1, with a strip of paper to measure against the scale bar |
 | s03-P38-3, s03-P38-4, s03-P38-5, s03-P38-6 | roads.md, both sides |
 | s03-P39-2, s03-P39-3, s03-P39-4, s03-P39-5 | two-dynasties.md, both sides |
-| s03-P40-2, s03-P40-3, s03-P40-4, s03-P40-5 | travelers.md, both sides. Choose one traveler and keep to him |
+| s03-P40-2, s03-P40-3, s03-P40-4, s03-P40-5 | travelers.md, both sides. Choose one traveler and keep to him. "Saw" means that he says he saw it |
 | s03-P41-2 | right-to-rule.md, Side 1, with the chart, which the student has just filled in with a partner: fill it in first |
 | s03-P41-3, s03-P41-4, s03-P41-5, s03-P41-6 | right-to-rule.md, both sides |
 | s03-X42-v2, s03-X43-v2, s03-X44-v2 | nothing: the case is in the question; paper to sketch or draw on |

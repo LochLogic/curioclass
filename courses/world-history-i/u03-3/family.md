@@ -10,7 +10,7 @@ spanish: later
 
 ## English
 
-For five days your student is studying the Mongol Empire and the lands that it joined, from 1206 to the 1430s. We tell the whole account. Mongol armies killed many people and destroyed cities. Later, traders, monks and envoys crossed Asia on roads that the khans protected. One fact does not cancel the other.
+For five days your student is studying the Mongol Empire and the lands that it joined, from 1206 to the 1430s. We tell the whole account. Mongol armies killed many people, enslaved others and destroyed cities. Later, traders, monks and envoys crossed Asia on roads that the khans protected. One fact does not cancel the other.
 
 Students also ask how we know. Marco Polo wrote about a palace in Japan with a roof of gold. Did he ever see it?
 

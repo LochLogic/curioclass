@@ -17,7 +17,7 @@ Your sheet for day 37.
 
 *A simplified sketch by Curio Class, after Natural Earth coastlines. The scale bar is close to true, not exact.*
 
-<table><colgroup><col style="width:14%"><col style="width:86%"></colgroup><tr><th>When</th><th>What happened</th></tr><tr><td>1206</td><td>A council of Mongol leaders names Temujin <strong>Chinggis Khan</strong>. He has united the peoples of the grasslands.</td></tr><tr><td>1218</td><td>He sends a caravan of traders to Khwarazm. The governor of Otrar kills them. Then the ruler of Khwarazm has a Mongol envoy killed. An envoy is a messenger from one ruler to another.</td></tr><tr><td>1219 to 1221</td><td>Chinggis invades Khwarazm. His armies destroy many of its cities.</td></tr><tr><td>1227</td><td>Chinggis dies. His sons and grandsons go on with the wars.</td></tr><tr><td>1234</td><td>The north of China falls to the Mongols.</td></tr><tr><td>1240</td><td>They take Kyiv, in eastern Europe.</td></tr><tr><td>1258</td><td><strong>Hulegu</strong>, a grandson of Chinggis, takes Baghdad. The caliph, a leader of the Muslim world, is killed.</td></tr><tr><td>1260s</td><td>The empire breaks into four large states, called <strong>khanates</strong>.</td></tr><tr><td>1271</td><td><strong>Khubilai Khan</strong>, another grandson, names his dynasty in China <strong>the Yuan</strong>.</td></tr><tr><td>1279</td><td>Khubilai defeats the last Song army. He rules all of China.</td></tr></table>
+<table><colgroup><col style="width:14%"><col style="width:86%"></colgroup><tr><th>When</th><th>What happened</th></tr><tr><td>1206</td><td>A council of Mongol leaders names Temujin <strong>Chinggis Khan</strong>. He has united the peoples of the grasslands.</td></tr><tr><td>1218</td><td>He sends a caravan of traders to Khwarazm. The governor of Otrar kills them. Then the ruler of Khwarazm has a Mongol envoy killed. An envoy is a messenger from one ruler to another.</td></tr><tr><td>1219 to 1221</td><td>Chinggis invades Khwarazm. His armies destroy many of its cities.</td></tr><tr><td>1227</td><td>Chinggis dies. His sons and grandsons go on with the wars.</td></tr><tr><td>1234</td><td>The north of China falls to the Mongols, after more than twenty years of war. Great numbers of people have been killed or enslaved.</td></tr><tr><td>1240</td><td>They take Kyiv, in eastern Europe.</td></tr><tr><td>1258</td><td><strong>Hulegu</strong>, a grandson of Chinggis, takes Baghdad. The caliph, a leader of the Muslim world, is killed.</td></tr><tr><td>1260s</td><td>The empire breaks into four large states, called <strong>khanates</strong>.</td></tr><tr><td>1271</td><td><strong>Khubilai Khan</strong>, another grandson, names his dynasty in China <strong>the Yuan</strong>.</td></tr><tr><td>1279</td><td>Khubilai defeats the last Song army. He rules all of China.</td></tr></table>
 
 *Table by Curio Class from World History, Volume 1, OpenStax, 2022, and Encyclopaedia Iranica.*
 
@@ -26,26 +26,26 @@ Your sheet for day 37.
 
 ## Side 2. What was done, and how do we know?
 
-**Merv, 1221.** Tolui, a son of Chinggis, took this city. Soldiers drove the people out onto the plain for four days and nights. They kept 400 craftworkers and some of the children as captives. They killed the others. Some people hid and came out later, about five thousand of them. More soldiers came and killed most of those too.
+**Merv, 1221.** Merv, in today's Turkmenistan, was a city of scholars and great libraries. Tolui, a son of Chinggis, took it. Soldiers drove the people out onto the plain for four days and nights. They kept 400 craftworkers and some of the children as captives. They killed the others. Some people hid and came out later, about five thousand of them. More soldiers came and killed most of those too.
 
 **The count.** Izz al-Din, a respected man of Merv, and some others counted the dead for thirteen days and nights. They reached more than 1,300,000.
 
-**Who tells this?** Juvaini wrote it in Persian, in the 1250s. He was born in 1226. He worked for Mongol rulers.
+**Who tells this?** Juvaini, a Persian historian, wrote it in the 1250s. He was probably born in 1226. He worked for Mongol rulers.
 
 **A historian today.** Peter Jackson says that we cannot take such numbers as they stand. He also says that they show killing on a scale that people of that time had never known.
 
 **Baghdad, 1258.** How many people were killed?
 
-<table><colgroup><col style="width:66%"><col style="width:34%"></colgroup><tr><th>Who says so</th><th>How many</th></tr><tr><td>Hulegu himself, in a letter to the king of France</td><td>2,000,000</td></tr><tr><td>A later history book from Persia</td><td>800,000</td></tr><tr><td>A textbook from 2022</td><td>tens of thousands, or perhaps hundreds of thousands</td></tr></table>
+<table><colgroup><col style="width:66%"><col style="width:34%"></colgroup><tr><th>Who says so</th><th>How many</th></tr><tr><td>Hulegu himself, in a letter to the king of France, 1262</td><td>2,000,000 of the caliph's soldiers</td></tr><tr><td>A later history book from Persia</td><td>800,000</td></tr><tr><td>A textbook from 2022</td><td>tens of thousands, or perhaps hundreds of thousands</td></tr></table>
 
 **Life under Mongol rule**
 
-- Craftworkers and others were moved far from home by force.
+- Many captives were enslaved. Craftworkers and others were moved far from home by force.
 - Leaders of many faiths paid no tax.
 - Officials came from many peoples.
 - Post stations, a day's ride apart, gave messengers food and fresh horses.
 - Farms and canals in Persia were ruined. Workers were scarce there for a long time.
 
-**Memory.** Al-Umari, whom you met on day 35, wrote almost eighty years after 1258. He said that Iraq still suffered from the killing. In Mongolia today, Chinggis is honored as the father of the nation, because he united the Mongol people.
+**Memory.** Al-Umari, whom you met on day 35, wrote almost eighty years after 1258. He said that Iraq still suffered from the killing. Mongols live today in Mongolia, China, Russia and other countries. In Mongolia, Chinggis is honored as the father of the nation, because he united the Mongol people.
 
-*Summaries by Curio Class from Juvaini, History of the World Conqueror; Encyclopaedia Iranica; World History, Volume 1, OpenStax, 2022; and the National Museum of Mongolia.*
+*Summaries by Curio Class from Juvaini, History of the World Conqueror; Hulegu's letter of 1262; Muslim Heritage, on Merv; Encyclopaedia Iranica; World History, Volume 1, OpenStax, 2022; and the National Museum of Mongolia.*

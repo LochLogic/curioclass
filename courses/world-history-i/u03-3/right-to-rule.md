@@ -13,7 +13,7 @@ Your sheet for day 41.
 
 ## Side 1. Which words fit?
 
-<table><colgroup><col style="width:22%"><col style="width:78%"></colgroup><tr><th>State</th><th>Facts</th></tr><tr><td><strong>Mali</strong>, 1320s</td><td>Mansa Musa ruled the Mande, the Soninke and other peoples. The rulers came from one family. Armies had taken trading towns such as Gao.</td></tr><tr><td><strong>The Mongol Empire</strong>, 1206 to 1259</td><td>Chinggis Khan and his armies took the lands of many peoples. A council of leaders had to choose each new great khan. The council chose his son, and later his grandsons.</td></tr><tr><td><strong>The Yuan</strong>, 1271 to 1368</td><td>Khubilai Khan took all of China by war and named a dynasty. Mongols, Chinese and many others lived under it. His family ruled until 1368.</td></tr></table>
+<table><colgroup><col style="width:22%"><col style="width:78%"></colgroup><tr><th>State</th><th>Facts</th></tr><tr><td><strong>Mali</strong>, 1320s</td><td>Mansa Musa ruled the Mande, the Soninke and other peoples. The rulers came from one family. Armies had taken trading towns such as Gao.</td></tr><tr><td><strong>The Mongol Empire</strong>, 1206 to 1259</td><td>Chinggis Khan and his armies took the lands of many peoples. A council of leaders had to choose each new great khan. The council chose his son, and later his grandsons. From 1241 to 1246, the son's widow, Toregene, led the state.</td></tr><tr><td><strong>The Yuan</strong>, 1271 to 1368</td><td>Khubilai Khan took all of China by war and named a dynasty. Mongols, Chinese and many others lived under it. His family ruled until 1368.</td></tr></table>
 
 **Five words from day 31**
 
@@ -38,7 +38,7 @@ Your sheet for day 41.
 
 **Source 1. Mansa Musa, in Cairo, 1324.** An Egyptian official asked Musa how he had come to power. Musa answered, "We are of a house where power is passed down by inheritance." The ruler before him, he said, had sailed out on the ocean to find its far side. That ruler left Musa in charge and never came back. The official told this to al-Umari, who wrote it down.
 
-**Source 2. The Mongol khans, from the 1240s.** The khans sent letters to rulers who had not yet given in. The letters said that Eternal Heaven had given the Mongols the right to rule the world. The Mongols called this Heaven Tenggeri. They honored it as the highest power.
+**Source 2. The Mongol khans, from the 1240s.** The khans sent letters to rulers who had not yet given in. The letters said that Eternal Heaven had given the Mongols the right to rule the world. The Mongols called this Heaven Tenggeri. They honored it as the highest power. Some people in Mongolia still honor the sky and the earth today.
 
 **Source 3. Khubilai Khan, 1271.** He chose a Chinese name for his dynasty, Yuan, which means "origin." He also claimed the **Mandate of Heaven**. This is an old idea in China. Heaven gives a good ruler the right to rule, and takes it away from a bad one.
 

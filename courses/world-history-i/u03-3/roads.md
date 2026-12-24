@@ -36,7 +36,7 @@ Your sheet for day 38.
 
 **A relay.** Few traders went the whole way. Many sold their goods at a market town and went home. Another trader bought the goods and carried them on.
 
-**People who did not choose to go.** The Mongols moved weavers, builders and other skilled people to where they wanted them. William of Rubruck, a friar from Flanders, met one woman at the khan's camp in 1254. Her name was Paquette, and she came from Metz, in today's France. She had been captured in Hungary. She told him that she had suffered terribly before she came to the camp. By then she had a husband from Rus, a builder, and three sons.
+**People who did not choose to go.** The Mongols moved weavers, builders and other skilled people to where they wanted them. William of Rubruck, a friar from Flanders, met one woman at the khan's camp in 1254. Her name was Paquette, and she came from Metz, in today's France. She had been captured in Hungary. She told him that she had suffered terribly before she came to the camp. She belonged to the household of a Christian lady there. By then she had a husband from Rus, a builder, and three sons.
 
 **Two questions about a network**
 
