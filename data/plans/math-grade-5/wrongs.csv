@@ -1053,3 +1053,85 @@ s07-E6a,Tenths times tenths make hundredths,,,,No letter. It does not tell why.
 s07-E6b,6.3,,,C,Calls a tenth times a tenth a tenth.
 s07-E6b,63 or 0.063,,,E,Gives the wrong place unit.
 s07-E6b,1.6,F(7;10)+F(9;10),1.6,,No letter. It adds.
+sC-E108a,"Second row 3,132, last digit in the ones column",783*4,3132,GG,The tens row is written as ones.
+sC-E108a,"4,288 for the first row",,,KK,New tens and hundreds are dropped.
+sC-E108a,"28,220 for the second row",,,KK,New tens and hundreds are dropped.
+sC-E108a,Only one row,783*6,4698,LL,The tens part is left out.
+sC-E108a,"35,918 for the total",36018-100,35918,KK,A new hundred is dropped in the sum.
+sC-E108a,"31,320 alone for the total",783*40,31320,LL,The ones part is left out.
+sC-E108b,19,10+9,19,NN,The 100 groups are read as 10.
+sC-E108b,190,100+90,190,NN,The 9 groups are read as 90.
+sC-E108b,"1,009",1000+9,1009,NN,The zeros do not hold the right places.
+sC-E108b,316,100+216,316,MM,What is left is added as groups.
+sC-E108b,225,216+9,225,MM,What is left is counted as groups.
+sC-E108c,"24 × 19 = 2,616",,,NN,Forced to fit.
+sC-E108c,"24 × 190 = 2,616",,,NN,Forced to fit.
+sC-E108c,"24 × 1,009 = 2,616",,,NN,Forced to fit.
+sC-E108c,"24 × 316 = 2,616",,,MM,Forced to fit.
+sC-E108c,"24 × 225 = 2,616",,,MM,Forced to fit.
+sC-E108d,R,,,PP,"The volume is multiplied, and the base is the total."
+sC-E108d,S,1862-38,1824,PP,The base is taken from the volume.
+sC-E108e,"70,756",1862*38,70756,PP,The volume is multiplied by the base.
+sC-E108e,"1,824",1862-38,1824,PP,The base is taken from the volume.
+sC-E108e,382,40+342,382,MM,What is left is added as groups.
+sC-E108f,U,,,AA,No link between the two places.
+sC-E108f,V,,,AA,Reads 1/10 as much as 10 less.
+sC-E108g,1/10,F(1;10),1/10,AA,The link is turned around.
+sC-E108g,100,100,100,AA,The places are taken as two apart.
+sC-E108h,Ten tenths make one hundredth,,,AA,The link is turned around.
+sC-E108h,A hundredth is larger than a tenth,,,AA,The link is turned around.
+sC-E108h,The first 7 is called 7 hundredths,,,BB,The wrong place unit.
+sC-E108h,The second 7 is called 7 tenths,,,BB,The wrong place unit.
+sC-E108i,70.36,70+F(36;100),70.36,CC,The zero in the tenths is left out.
+sC-E108i,70.360,70+F(360;1000),70.36,CC,The zero is put at the end.
+sC-E108i,7.036,7+F(36;1000),7.036,CC,The zero in the ones is left out.
+sC-E108i,70.0036,70+F(36;10000),70.0036,BB,The last digit is past the thousandths.
+sC-E108j,Hundredths as the last word,205+F(74;100),205.74,BB,The wrong place unit.
+sC-E108j,"Tenths, ten thousandths, thousands or thousand as the last word, or no unit",,,BB,The wrong place unit.
+sC-E108j,Twenty-five and seventy-four thousandths,25+F(74;1000),25.074,CC,The zero in the tens is left out.
+sC-E108j,Seven hundredths four thousandths,,,BB,One number name is not made.
+sC-E108k,7 × (1/10),7*F(1;10),7/10,BB,The wrong place unit.
+sC-E108k,4 × (1/100),4*F(1;100),4/100,BB,The wrong place unit.
+sC-E108k,2 × 10,2*10,20,CC,The zero in the tens is left out.
+sC-E108k,5 × 10,5*10,50,CC,The zero in the tens is left out.
+sC-E108l,>,,,DD,418 is read as more than 42.
+sC-E108l,=,,,EE,Close numbers are called equal.
+sC-E108m,418 is more than 42,,,DD,Compares as whole numbers.
+sC-E108m,Fewer digits means larger,,,DD,Compares by length.
+sC-E108m,1 tenth is less than 2 tenths,,,BB,The wrong place unit.
+sC-E108n,> or <,,,EE,The zero at the end is thought to change the amount.
+sC-E108o,<,,,DD,The longer decimal is taken as larger.
+sC-E108o,=,,,EE,Close numbers are called equal.
+sC-E108p,26.4,F(264;10),26.4,JJ,The wrong digit is used.
+sC-E108p,26,26,26,JJ,Rounded to the ones.
+sC-E108p,26.35 or 26.34,,,JJ,Rounded to another place.
+sC-E108q,26.34,F(2634;100),26.34,FF,The last digit is dropped.
+sC-E108q,26.3 or 26.4,,,JJ,Rounded to another place.
+sC-E108r,0.03,F(3;100),0.03,BB,The wrong place unit.
+sC-E108r,0.3,F(3;10),0.3,BB,The wrong place unit.
+sC-E108r,3.000,3,3,BB,The thousandths are written as ones.
+sC-E108r,0.0003,F(3;10000),0.0003,BB,The last digit is past the thousandths.
+sC-E108s,10 beside 0.003,10,10,AA,The link is turned around.
+sC-X109a,"Second row 5,058 in the ones column",843*6,5058,GG,The tens row is written as ones.
+sC-X109a,A new ten or hundred dropped,,,KK,A new unit is not kept.
+sC-X109a,One row only,843*7,5901,LL,The tens part is left out.
+sC-X109a,843 × 6 beside the second row,843*6,5058,GG,The 60 is read as 6.
+sC-X109b,"3,816 × 36 = h",3816*36,137376,PP,The total is used as a side.
+sC-X109b,"36 ÷ 3,816 = h",,,PP,The total and the base are turned around.
+sC-X109b,"3,780",3816-36,3780,PP,The base is taken from the volume.
+sC-X109b,16,10+6,16,NN,The 100 groups are read as 10.
+sC-X109b,160,100+60,160,NN,The 6 groups are read as 60.
+sC-X109b,316,100+216,316,MM,What is left is added as groups.
+sC-X109c,19.88,19+F(88;100),19.88,CC,The zero in the tenths is left out.
+sC-X109c,19.0088,19+F(88;10000),19.0088,BB,The last digit is past the thousandths.
+sC-X109c,10,10,10,AA,The link is turned around.
+sC-X109c,"The same, or 1",1,1,AA,No link between the two places.
+sC-X109c,The places are turned around in the reason,,,AA,The link is turned around.
+sC-X109c,A wrong place name in the reason,,,BB,The wrong place unit.
+sC-X109d,> in the first,,,DD,The longer decimal is taken as larger.
+sC-X109d,= in the first,,,EE,Close numbers are called equal.
+sC-X109d,> or < in the second,,,EE,The zero at the end is thought to change the amount.
+sC-X109d,248 is more than 3,,,DD,Compares as whole numbers.
+sC-X109d,A wrong place unit in the reason,,,BB,The wrong place unit.
+sC-X109d,7.3 for the tenth,F(73;10),7.3,JJ,The wrong digit is used.
+sC-X109d,7.24,F(724;100),7.24,FF,The last digit is dropped.
