@@ -98,3 +98,13 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s02-X24b,own,0,C,"day 24 exit: what 1054 marks, inside the X24 repair"
 25,26,s02-X25,own,5,X,day 25 exit: why one route; section 2.4 sets the part
 25,26,s02-X25b,own,0,F,"day 25 exit: a link each way, inside the X25 repair"
+26,27,s02-X26,own,5,S,"day 26 exit: places and order (error C is met in the same group), with Second try 27"
+26,27,s02-X26b,own,0,Q,"day 26 exit: a ruler joined to a work, inside the X26 repair"
+27,28,s02-X27,own,5,Z,"day 27 exit: near and wide reasons, with Second try 28; the marked page goes back in the same five minutes"
+27,28,s02-X27b,own,0,L,"day 27 exit: what a coin cannot prove, inside the X27 repair"
+28,30,s02-X28,groups,4,G,"day 28 exit, kept for day 30 because day 29 gives nothing back: card Whose work?, in pairs, inside the group time"
+28,30,s02-X28b,groups,0,L,"day 28 exit: what two sources leave out, on the same card"
+29,30,s02-A2,groups,16,C,"Paper 1: places, times and one founder in Where and when; teachings not joined in Two teachings and a link"
+29,30,s02-A3,groups,0,P,"Paper 1: Shared and different, in the same 16 minutes; letters B and I too"
+29,30,s02-A1,groups,0,S,"Paper 2: Where and when, or Roads and reasons, in the same 16 minutes"
+29,30,s02-A1b,groups,0,X,"Paper 2: Roads and reasons, in the same 16 minutes; letters F and Q too"
