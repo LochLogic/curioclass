@@ -69,9 +69,9 @@ The next day begins with a clean copy of the missed ticket. The new page waits u
 
 - **Day 116.** In the reading time on day 120 the student has one of your eight turns, for the talk that was missed.
 - **Day 118.** The ticket opens day 119, and *Rain Delay* goes home.
-- **Day 119.** The monologue is read during the reading time on day 120, or at home.
+- **Day 119.** The monologue is read at home, or in the first three minutes of work alone on day 120.
 - **Day 120.** Nothing else is owed after the ticket.
-- **Day 121.** The story is read at home before day 122 if you can send it. If not, the student reads pages 1 and 4 while the others reread on day 122.
+- **Day 121.** The story is read at home before day 122 if you can send it. If not, the student reads page 1, and then from “I lifted the block off the sill” on page 3 to the end, while the others reread on day 122.
 - **Day 122 or 123.** Nothing else is owed. The older poems are printed on their leaf, and one of them is on the ticket.
 - **Day 124.** Somebody reads the two lines of the ticket aloud to the student on day 125.
 
