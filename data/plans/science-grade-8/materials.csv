@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
 Cart kit,5,5 6 8 9 10 13 20 22 24,supply shelf,group of five,"Two toy carts, two taped rice bags of 0.5 kilogram, one folded cardboard ramp of 1.5 meters, three books about 3 centimeters thick, ruler with 1 millimeter steps, meter tape, stopwatch, masking tape and a soft catch tray. Six kits for 30 students, made once before day 5.",no
-Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
-Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
+Impact goggles,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70 83 85 86,supply shelf,student,Thirty fitted pairs. Fitted on day 1. Worn near a lane from before the first roll until clean-up is done.,no
+Goggle wipes,1,1 5 6 8 9 10 13 20 22 24 27 29 30 31 32 34 37 39 40 41 44 47 49 50 51 52 54 55 56 59 60 61 62 63 64 65 66 67 68 69 70 83 85 86,supply shelf,student,"One wipe for each pair, used between students and at clean-up.",no
 Phone drawing,1,1 3,teacher folder,class,"phone-drawing.md, shown and not handed out.",no
 Year safety sheet,1,1,unit folder,student,"Day 1 student page: nine rules on side 1, six scenes and a signature on side 2. Kept all year.",no
 First model,1,5 7 11,unit folder,student,The exit drawing on the back of the readiness check. Revised on day 5.,no
 Question board,4,4 7 8 10 15 16 17 18 20 22 25,classroom wall,class,"Three headings: Motion, Hidden shape change, Damage. Covered before the day 4 exit ticket. Stays up until day 25.",no
 Sticky notes,4,4 12 28,supply shelf,student,"Two for each student, 60 in all.",no
-Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58 59 60 63 68 70 71 72 79 80,supply shelf,student,One board and one marker for each student.,no
+Response board and marker,2,2 10 12 13 14 16 19 21 31 32 33 34 35 38 40 42 43 48 51 52 57 58 59 60 63 68 70 71 72 79 80 85 86,supply shelf,student,One board and one marker for each student.,no
 Board markers in two colors,2,2,teacher table,class,One color for force arrows and one for energy arrows.,no
 Printed bump record,5,5 6,teacher folder,class,"bump-record.md. Two copies, for a lane that fails or a room with no carts. Invented for practice.",no
 Classroom camera or tablet,6,6,teacher table,class,"Plays back slowly. With none, show the three pictures on the printed bump record.",no
@@ -165,3 +165,14 @@ Scoring page for day 75,75,75 76,teacher folder,class,"courses/science-grade-8/u
 Answers for day 75,75,76,teacher folder,class,courses/science-grade-8/u03-6/answers-75.md. Closed until students score their own papers on day 76.,no
 Course check repair card,76,76,unit folder,student,"Three cards: force, energy and wave. One for each student, copied after the links are scored. The answers are on the back.",no
 Answers for day 76,76,76,teacher folder,class,courses/science-grade-8/u03-6/answers-76.md. Closed until Partners.,no
+Protractor,82,82,supply shelf,pair,"Fifteen, one for each pair. For the small angle between the light and the ground.",no
+Right drawings for day 82,82,82,teacher folder,class,"right-drawings-82.md. Side 1 is the lamp and ball, and Manhattan. Side 2 is Buenos Aires with its two paths.",no
+Foam ball with marks,82,82 83,supply shelf,group of five,"Six foam balls, 10 centimeters wide. N and S at opposite ends, a cross 2 centimeters from N, and three dots 4.4 centimeters from N and three from S. Marked after class on day 82.",no
+Lamp stack,83,83 85 86,supply shelf,group of five,"Six cool battery flashlights of about 100 lumens, with no flashing mode in use. Each is taped on a stack of books, with its middle about 14 centimeters up. The stacks stay whole from day 83 to day 86.",no
+Ball tray,83,83,supply shelf,group of five,"Six trays. Each has a marked ball, a paper cup, two paper strips of 1 by 26 centimeters, tape, a ruler and two stop books.",no
+Printed strips,83,83,teacher folder,group of five,"strips-83.md. Life-size drawings of the four lit strips, for a table with no equipment, and for a student who was absent on day 83.",no
+Right answers for days 82 to 84,83,83 84 85,teacher folder,class,"right-exits-42.md. Side 1 is the exit ticket of day 82. Side 2 is the exit ticket of day 83, and the December drawing of day 84.",no
+Lamp cap and window folder,84,84 85 86,supply shelf,group of five,"Six caps of dark paper with a round hole 1 centimeter wide. Six file folders, each with a window 3 centimeters square, as high as the lamp. Cut on day 84.",no
+Base sheet,85,85 86,supply shelf,group of five,base-sheet.md. Six copies at full size. The bar must measure 10 centimeters. Taped to the table.,no
+Centimeter squares,85,85 86,unit folder,group of five,"squares.md. Three sheets of squares on each page, two pages for each table. Two sheets are used on day 85 and four on day 86. The traced patches stay in the folder for days 87 and 97.",no
+Printed patches,85,85 86,teacher folder,group of five,"patches-85.md. Life-size drawings of the patches at 75, 25 and 50 degrees, for a table with no equipment, and for a student who was absent.",no

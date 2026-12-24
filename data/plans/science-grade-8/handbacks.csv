@@ -201,3 +201,15 @@ from_day,to_day,what,where,minutes,error,note
 76,78,s04-R2,Groups,14,,"Rounds 2 and 3, for the empty boxes named turn and graph."
 74,76,s03-P74-1 s03-P74-2 s03-P74-3 s03-P74-4,Warm-up,0,,On side 1 of the same page as the exit ticket. Students keep it. Not marked.
 76,76,c1-X76,Exit ticket,1,C,"Neighbors mark it from the right answer, read aloud, and give it back. It is on side 1 of the readiness page, which is collected ten minutes later."
+82,83,s04-X82,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+83,84,s04-X83,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+84,85,s04-X84,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+85,86,s04-X85,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+86,87,s04-X86,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+82,83,s04-X82 not yet pile,On your own,5,C,"They move the pencil once more, and draw the axis at both positions."
+83,84,s04-X83 not yet pile,On your own,5,C,"They name the season in both halves for June, and compare their distances."
+84,85,s04-X84 not yet pile,On your own,5,C,"They read the two columns for Buenos Aires, and say which way each half leans."
+85,86,s04-X85 not yet pile,On your own,5,,"They compare two of their own patches, and name what changed."
+86,87,s04-X86 not yet pile,On your own,5,C,"They say what each column does to the ground, for one town."
+81,83,s04-P81-5 idea to test,On your own,4,C,Students write the idea again so that it fits the four lengths.
+85,86,s04-P85-4 counts,On your own,4,,Used with the four new counts to find a mean.
