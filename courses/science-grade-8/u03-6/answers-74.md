@@ -7,7 +7,7 @@ credit: ours
 ---
 # Answers for day 74 (teacher only until Partners)
 
-Keep this sheet in a closed folder. Show it only in the last two minutes of Partners. No answer to the day 73 items is on it.
+Keep this sheet in a closed folder. Show it only in the last two minutes of Partners. It has no answer to a day 73 item in its own words. Do not show it to a student who still has to take the check.
 
 ### Side 1: the second boxes
 

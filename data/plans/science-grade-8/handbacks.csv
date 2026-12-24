@@ -169,7 +169,7 @@ from_day,to_day,what,where,minutes,error,note
 70,71,"make-up field test, with a score",Warm-up,0,,"Only a student who did it on day 70. Scored that night. The student reads the score, and the teacher takes the page back for day 73."
 71,72,s03-X71,Warm-up,2,F,"Checked in class. A right answer is read aloud, and students mend their own. Those who wrote that every drop is the same draw a circle, and look at their day 69 graph."
 71,72,"s03-P71-5 s03-P71-6 first drawing of Earth and a book, with a comment",On your own,1,C G,"One question on each drawing. Students mend it in the next four minutes. Those who put the energy in one thing, or more in the lower book, are the small group."
-72,74,s03-X72,Warm-up,0,,"Three piles after class on day 72. It goes back only on day 74, and nothing from it is read aloud on day 73."
+72,74,s03-X72,Warm-up,2,,"Three piles after class on day 72. It goes back only on day 74, and nothing from it is read aloud on day 73."
 73,74,s03-T2 s03-T1 s03-T3 s03-T4 one letter and one item number,Warm-up,3,,"Students read the item with that number for two minutes, with pencils down, and the teacher collects both sheets in the next minute. No right answer is given. The other two minutes of the Warm-up are for the day 72 exit ticket."
 72,74,"M1 and M2, done on day 72",Warm-up,0,,"Only a student who wrote the day 66 check on day 72. It was marked that night, and goes back with the answer sheet for item 1."
 74,76,s03-X74,Respond,2,A E H,"Not marked. A right answer is read aloud at the start of Respond, and students mend their own."
@@ -180,4 +180,5 @@ from_day,to_day,what,where,minutes,error,note
 73,79,s03-T2 s03-T1 sheet 1,Warm-up,3,,"Goes back with both scores. Right answers to items 1 and 2 are read aloud. The two records go back too, into the folder."
 73,82,s03-T3 s03-T4 sheet 2,Warm-up,4,,"Goes back with both scores. Right drawings are shown, and a right argument is read aloud."
 73,74,"end-of-unit assessment, absent on day 73",On your own,0,,"The whole check from the bell, in another room or at a desk in the hall, with both records for item 1. Never in the room while the cards are out. Scored on the same nights as the others."
-74,75,"Fields repair card, for a student who took the check on day 74, or was absent on day 74",End of class,0,,The card for the letter goes home. The answers to the first box are on the back.
+74,75,"Fields repair card, for a student who took the check on day 74, or was absent on day 74 only",End of class,0,,"The card for the letter goes home. The answers to the first box are on the back. For a student who took the check on day 74, the day 72 exit ticket goes with it."
+74,78,"Fields repair card, for a student absent on days 73 and 74",End of class,0,,"The card for the letter goes home, after all six rows of item 2 are scored on day 77. The answers to the first box are on the back."

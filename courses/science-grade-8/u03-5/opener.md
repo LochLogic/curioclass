@@ -38,12 +38,12 @@ Use the three lanes, carts and block magnets from day 60, with unlike ends facin
 
 1. Make pads of sticky notes, each exactly 1 centimeter thick. Tape one over the end of the fixed magnet. It stays there, so the magnets can never touch.
 2. More pads make the gap 2 or 3 centimeters. The gap goes from the end of one magnet to the end of the other. Pads go in while a student holds the cart 20 centimeters away.
-3. Tie 40 centimeters of string from the back of the cart to the force scale. This keeps the scale’s steel spring away from the magnets.
+3. Tie 40 centimeters of string from the back of the cart to the force scale. This keeps its steel spring away from the magnets.
 4. Lay two sponges 15 centimeters behind the cart, with the string between them.
 
 Set the scale to zero, lying flat. The cart touches the pad. The puller pulls slowly and level, and the caller says the last number before the cart lets go.
 
-**What it should show.** About 1.5 newtons at 1 centimeter, 0.5 at 2, and 0.25 at 3. Rolling alone needs about 0.05 or less, and it is the same in every pull. They come from a calculation, so try each lane the day before.
+**What it should show.** About 1.5 newtons at 1 centimeter, 0.5 at 2, and 0.25 at 3. Rolling alone needs about 0.05 or less, and it is the same in every pull. These numbers come from a calculation, so try each lane the day before.
 
 | If | Then |
 |---|---|
@@ -60,7 +60,7 @@ One cart has one magnet and a rice bag of one magnet’s mass. The other has two
 
 ## A student who was absent
 
-**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. The best place is the library or another room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 on day 74.
+**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. Best is the library or another room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 on day 74.
 
 **On days 64 and 65.** On day 67 the student writes boxes 1, 3 and 4 of “My electric test” in ten minutes, from the readings of day 66. Score it that night. A student who missed days 64 to 66 has no readings. The test stays “not finished,” and is not a zero.
 
@@ -79,7 +79,7 @@ Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centime
 
 ## After class
 
-Mark item 2 on day 67. On days 68, 69, 70 and 72, sort the exit tickets into three piles. On day 71, write one question on each drawing. The class checks the others.
+Mark item 2 on day 67. On days 68, 69, 70 and 72, sort the exit tickets into three piles. On day 71, write one question on each drawing. The class checks those of days 67 and 71.
 
 ## A room with nothing
 
