@@ -10,6 +10,20 @@ audience: teacher
 
 Teacher only. Score every part that the question asks for, and nothing more. Give credit for any answer that means the same. Letters name a likely mistake. Use one only when the answer shows that mistake. Do not mark spelling.
 
+## Day 30, the readiness check
+
+Mark What do you remember? Three maps in about 13 minutes, at about 25 seconds a sheet. It is not a grade. Give each map one word. **Has it** has every part. **Nearly** has all parts but one. **Not yet** lacks two parts, or gives no reason on Map 1, or shows a mistake with a letter below. Not yet is a miss. Mark the Unit 3 record.
+
+**s03-R1** (a) The line joins the salt mines to the gold area. It may bend. (b) G is inland, near the south edge of the desert, or beside the gold. A G on the south coast shows the country of today. (B) (c) The desert had salt but no gold. The south had gold but little salt. Each side could get what it lacked. Accept that each side had something the other needed, or that each good sold for more on the far side. Only naming the two goods is not enough. "The kings were rich" does not say where the wealth came from. (I)
+
+**s03-R2** (a) A is in Africa, near the Red Sea. S is anywhere on the coast of East Africa, by the Indian Ocean. (b) Axum was strong first, hundreds of years before the Swahili towns. No date is needed. The same time, or one empire, is a miss. (H) (c) People inland can sell what they grow, make or mine to traders from across the sea. Accept goods, ideas or news that arrive by sea, taxes on trade, or work in the port.
+
+**s03-R3** (a) Route A. It is longer, but it passes oasis towns, where people and animals can get water, food and rest. Accept Route B only if the student says that it has no water or towns, and tells how the caravan would manage, such as by carrying water. Shorter alone is not enough. (b) No. Merchants sold the silk on, one to the next, and each went part of the way. No alone is not enough. One merchant for the whole way is a miss. (O)
+
+**What each miss leads to.** A miss on Map 1 goes to Cards 1 of Readiness cards 31, in the small group on day 31. A miss on Map 2 goes to Cards 2, in the same group. If more than a third of the class missed either one, day 31 tells you how to use the cards with everyone. For Map 3, the day 37 warm-up asks about water and merchants again, with a new route, for the whole class. Students who sent one merchant the whole way also do Case O of Second try 37 that day. Keep their names for it.
+
+**About Route B.** We drew it as a straight line to compare. Some rivers run into the sand for part of the year. Faxian, a Chinese monk, went to Khotan by about this way in about the year 400. His starting town may have been near Karashahr, north of Korla. He met no towns on the way, and he wrote that nobody had suffered more.
+
 ## Day 31
 
 **s03-X31** a kingdom. b dynasty. c hereditary rule. d feudal society. e empire. Accept hereditary rule for b with dynasty for c, since each detail fits both words. Accept a near spelling, and feudal or hereditary alone.

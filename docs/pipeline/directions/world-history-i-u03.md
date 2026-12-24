@@ -1,6 +1,6 @@
 # Directions for key reads: World History I, unit 3
 
-For the blind key read of unit 3, days 31 to 46: the exits of days 31 to 44 and 46, the practice of days 31 to 41, and
+For the blind key read of unit 3: the readiness check given on day 30, the exits of days 31 to 44 and 46, the practice of days 31 to 41, and
 the end-of-unit assessment of day 45. This file describes what the student has at each item. It holds no answer and does
 not say how anything is scored.
 
@@ -13,6 +13,9 @@ courses/world-history-i/u03-4/.
 
 | Item | What is open |
 |---|---|
+| s03-R1 | readiness.md, Map 1, on Side 1: a labeled outline of West Africa. Say where the line and the letter go |
+| s03-R2 | readiness.md, Map 2, on Side 1: an outline of eastern Africa and Arabia. Say where each letter goes |
+| s03-R3 | readiness.md, Map 3, on Side 2: part of Central Asia, with Route A and Route B, a key and a scale bar |
 | s03-X31, s03-X32, s03-X32b, s03-X33, s03-X33b, s03-X34, s03-X34b | nothing: the case is in the question; every sheet is in the folder and the board is erased |
 | s03-P31-1 | power-words.md, Side 1, the two accounts, read aloud first |
 | s03-P31-2 | power-words.md, both sides |
@@ -56,6 +59,10 @@ courses/world-history-i/u03-4/.
 The student works alone. The teacher may read a source aloud and explain a word in one line, and explains nothing
 else. For the survey items use what a grade 9 student would have learned about these kingdoms on days 31 to 41.
 The two maps and the year axis are on the assessment paper: say where each mark or arrow goes.
+
+For s03-R1, s03-R2 and s03-R3 the student has only the sheet and a pencil, and ten minutes for all three. All notes are away.
+The teacher reads each question aloud. The sheet is courses/world-history-i/u03-1/readiness.md, with the three maps drawn on
+it. Use what a grade 9 student may remember from grades 6 and 7.
 
 For s03-X31 the student has met these five words in class that day: hereditary rule, dynasty, kingdom, empire and feudal
 society.
