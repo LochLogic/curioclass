@@ -8,7 +8,7 @@ teacher_note: Read the exact prompts in order. Uncover one response at a time. K
 ---
 # Assessment story 11
 
-<style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; } .student h2 { margin: .07in 0 .02in; } .student p { margin: .03in 0; }</style>
 
 ## 11a
 
@@ -42,8 +42,6 @@ Equation  ______________________   □ = ____
 
 How does your tape show the answer?
 
-Reason  ________________________________________________
+Reason  ________________________________
 
 ________________________________________________________
-
-Invented for practice.

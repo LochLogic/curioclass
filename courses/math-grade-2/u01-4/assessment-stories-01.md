@@ -8,16 +8,13 @@ teacher_note: Read the exact prompts in order. Uncover one response at a time. K
 ---
 # Assessment stories 1 to 5
 
-<style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student h2:nth-of-type(4) { break-before: page; }</style>
 
 ## 1
 
 A tray has 5 buttons. Kim adds 4. What equation shows how many there are now?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   At first          Added     
-┌────────────┐   ┌────────────┐
-│     ⊙      │   │     ⊙      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">At first</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Added</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">⊙</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">⊙</td></tr></table>
 
 
 Equation  ______________________   □ = ____
@@ -26,10 +23,7 @@ Equation  ______________________   □ = ____
 
 A tray has 6 pebbles. Sol adds some. Now it has 14. What equation shows how many were added?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   At first           Now      
-┌────────────┐   ┌────────────┐
-│     ◌      │   │     ◌      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">At first</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Now</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">◌</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">◌</td></tr></table>
 
 
 Equation  ______________________   □ = ____
@@ -38,36 +32,25 @@ Equation  ______________________   □ = ____
 
 Nuri has some paper hearts. Nuri adds 5. Now there are 13. What equation shows how many there were at first?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   At first           Now      
-┌────────────┐   ┌────────────┐
-│     ♡      │   │     ♡      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">At first</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Now</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">♡</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">♡</td></tr></table>
 
 
 Equation  ______________________   □ = ____
 
 ## 4
 
-A tray has 17 counters. Tess removes 6. What equation shows how many are left?
+A tray has 17 counters. Tess removes 6. What equation shows how many there are now?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   At first         Removed    
-┌────────────┐   ┌────────────┐
-│     ●      │   │     ●      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">At first</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Removed</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">●</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">●</td></tr></table>
 
 
 Equation  ______________________   □ = ____
 
 ## 5
 
-A tray has 19 clips. Emil takes some away. There are 12 left. What equation shows how many were taken away?
+A tray has 19 clips. Emil takes some away. Now there are 12. What equation shows how many were taken away?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   At first           Left     
-┌────────────┐   ┌────────────┐
-│     ∽      │   │     ∽      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">At first</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Now</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">∽</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">∽</td></tr></table>
 
 
 Equation  ______________________   □ = ____
-
-Invented for practice.
