@@ -102,3 +102,17 @@ from_day,to_day,what,where,minutes,error,note
 49,50,s02-E1d score,Warm-up,0,,"The score goes back the day after it is written, with the sheet for items 1 to 4."
 50,51,s02-E2 score,Warm-up,0,,"The score goes back the day after it is written, with the item 5 sheet."
 51,52,s02-P1 score,Warm-up,0,,"The score goes back the day after it is written, with the garden page."
+47,48,s03-X47,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
+48,49,s03-X48,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
+49,50,s03-X49,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
+50,51,s03-X50,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
+51,52,s03-X51,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
+47,48,s03-X47 circles,Groups,10,A,Students who wrote that the parts must touch do the gap box on the repair card.
+48,49,s03-X48 circles,On your own,5,A,"Students with a missing or wrong arrow draw two forces on a steel ball, one at a time."
+49,50,s03-X49 circles,On your own,5,E,They cover the row with the switch off in their own table. Students who said that the parts touched point to the gap in their drawing.
+50,51,s03-X50 circles,On your own,5,B,They rewrite their question with the frame “What happens to ___ when I change only ___?”
+51,52,s03-X51 circles,On your own,5,A,"They draw two carts that push apart and two that pull together, with an arrow on each, and then energy bars for one of them."
+52,53,s03-X52,Warm-up,2,,"Sorted into three piles after class on day 52. Not graded. A right answer is read aloud, and students mend their own."
+52,53,s03-X52 not yet pile,On your own,5,D,"One before-and-after picture, with a loop around the pair and two energy bars. Students who wrote that the coils must touch draw the gap first."
+47,51,s03-P47-5,On your own,2,,The speaker model page. Students add the arrow on the magnet.
+51,52,s03-P51-7,On your own,3,,The same page. Students add an energy source.

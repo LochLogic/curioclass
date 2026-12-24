@@ -382,12 +382,14 @@ science-grade-8,u02-4,45,case,"E1 and E2 assessment: rubber inspection strip, de
 science-grade-8,u02-4,46,routine,"repair cards: one letter, one box with a group and one box alone",day 46; review of day 26,written,
 science-grade-8,u02-4,42,case,"X42-X44 exits: kettle and cook, smoke and stove, paddle in a wave tank",days 42 to 44; invented for practice; exit only,written,
 science-grade-8,u02-4,42,routine,"ask a source three questions, and join two sources in one explanation","days 42, 43 and 45",written,
-science-grade-8,u03-1,,term,"attract, repel: two objects pull toward each other, or push apart, across a gap",days 47 to 51; review of science-grade-3 u02-2 for the pull across a gap; the coil is new,planned,yes
-science-grade-8,u03-1,,term,coil: wire wound in many turns; with a current it acts like a magnet,days 47 to 52,planned,yes
-science-grade-8,u03-1,,term,"stored energy of a pair: belongs to both magnets together, goes down as motion energy goes up",day 52; review of the word stored energy from science-grade-4 u02-2 day 20,planned,yes
-science-grade-8,u03-1,,model,"speaker model: magnet, coil, cone and gap, with two force arrows and an energy source added","days 47, 51 and 52",planned,
-science-grade-8,u03-1,,investigation,"swing card: 50-turn coil on a hanging card beside a fixed bar magnet, switch off, on and cell turned around","days 47, 49 and 51; only the teacher connects the cell",planned,
-science-grade-8,u03-1,,investigation,"two bar magnets on a cart and a block, four ways to face the ends, then release and roll",days 51 and 52,planned,
-science-grade-8,u03-1,,investigation,"compass 3 centimeters from a coil: direction with current off, on and cell turned around","day 51; direction only, not strength",planned,
-science-grade-8,u03-1,,routine,"unmarked exit: a right answer is read aloud, students mend, and a circle picks the next small group",days 47 to 51; review of science-grade-8 u02-4 day 44,planned,
-science-grade-8,u03-1,,case,"X47-X52 exits: toy bell magnet, falling steel washer, swinging magnet gap table, Rosa's five things, floating ring magnets, two coils on three cards",days 47 to 52; invented for practice; exit only,planned,
+science-grade-8,u03-1,51,term,"attract, repel: two objects pull toward each other, or push apart, across a gap",days 47 to 51; review of science-grade-3 u02-2 for the pull across a gap; the coil is new; day 51; review of science-grade-3 u02-1 day 17; the coil is new,written,yes
+science-grade-8,u03-1,47,term,coil: wire wound in many turns; with a current it acts like a magnet,days 47 to 52; named day 47; like a magnet from day 51,written,yes
+science-grade-8,u03-1,52,term,"stored energy of a pair: belongs to both magnets together, goes down as motion energy goes up",day 52; review of the word stored energy from science-grade-4 u02-2 day 20,written,yes
+science-grade-8,u03-1,47,model,"speaker model: magnet, coil, cone and gap, with two force arrows and an energy source added","days 47, 51 and 52",written,
+science-grade-8,u03-1,47,investigation,"swing card: 50-turn coil on a hanging card beside a fixed bar magnet, switch off, on and cell turned around","days 47, 49 and 51; only the teacher connects the cell",written,
+science-grade-8,u03-1,51,investigation,"two bar magnets on a cart and a block, four ways to face the ends, then release and roll",days 51 and 52; days 51 and 52; review of the turned magnet from science-grade-3 u02-1 day 20,written,
+science-grade-8,u03-1,51,investigation,"compass 3 centimeters from a coil: direction with current off, on and cell turned around","day 51; direction only, not strength",written,
+science-grade-8,u03-1,48,routine,"unmarked exit: a right answer is read aloud, students mend, and a circle picks the next small group",days 47 to 51; review of science-grade-8 u02-4 day 44; days 48 to 52; review of science-grade-8 u02-4 day 44,written,
+science-grade-8,u03-1,47,case,"X47-X52 exits: toy bell magnet, falling steel washer, swinging magnet gap table, Rosa's five things, floating ring magnets, two coils on three cards",days 47 to 52; invented for practice; exit only,written,
+science-grade-8,u03-1,50,investigation,"one magnet and seven things: steel clip, iron core, foil, brass key, plastic, wood, coil with no current",day 50; review of science-grade-3 u02-1 day 20 for the steel check,written,
+science-grade-8,u03-1,48,case,"repair card for gaps: four boxes on forces across a gap, Earth's pull and energy from a cell",day 48; review of days 1 to 14 and grade 5 for Earth's pull,written,
