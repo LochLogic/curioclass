@@ -545,3 +545,13 @@ science-grade-8,u04-5,99,case,"Dione, the Moon, Io and Triton: mass of the plane
 science-grade-8,u04-5,99,model,"the planet pulls its moon: one arrow from the moon to the planet, for 1 kilogram",not to scale; review of science-grade-8 u03-5 day 71,written,
 science-grade-8,u04-5,99,case,"P2 check sheet: one body with a crater and a core, in three records","assessment only, never in practice",written,
 science-grade-8,u04-5,99,case,"X99 exit: the moons of Ardo, Benna and Corin","exit only, never in practice",written,
+science-grade-8,u04-6,,term,"disk of gas and dust, and lumps that grow into planets (days 101, 102)",,planned,yes
+science-grade-8,u04-6,,term,"galaxy and Milky Way, with our solar system about halfway out (day 102)",,planned,yes
+science-grade-8,u04-6,,term,"orbit as a path that a pull keeps turning (days 100, 101)",review of science-grade-8 u04-5,planned,yes
+science-grade-8,u04-6,,model,"printed runs of a planet and a star, runs 1 to 5, scripts runs46.py (days 100, 101)",,planned,
+science-grade-8,u04-6,,model,"printed frames of a turning cloud of gas and dust, with the pull on and off, cloud46.py (day 101)",,planned,
+science-grade-8,u04-6,,model,"drawing of the Milky Way from above, with a dot for our solar system (day 102)",,planned,
+science-grade-8,u04-6,,case,"force table at one distance: masses 5 and 8, 15 and 8, 5 and 40, and a ball of ice (day 100)",,planned,
+science-grade-8,u04-6,,case,"exits: space rocks 4, 12, 30 and 60 (X100); planet Keppa and a loose tool (X101); Jo and two labels (X102); Sorra, green filter, two rocks, a body of 12,000 km (X104)",,planned,
+science-grade-8,u04-6,,case,"end-of-unit check: observatory hatch, body Orsa, three panels, masses 2, 3, 4 and 6 (day 103)",,planned,
+science-grade-8,u04-6,,routine,"four repair groups with a class set of cards, by error letter (day 104)",review of science-grade-8 u03-6,planned,
