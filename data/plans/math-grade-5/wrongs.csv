@@ -336,3 +336,92 @@ s05-X59,"6,620 for the tens row",254*30-1000,6620,B,Loses the new thousand.
 s05-X59,"7,500 for the tens row",6000+1500,7500,C,Leaves out 120.
 s05-X59,"6,120 for the tens row",6000+120,6120,C,"Leaves out 1,500."
 s05-X59,"A number that is in no row, beside two right rows",,,C,One part has not been matched to a row.
+sC-E55a,24,8*3,24,D,Only one layer.
+sC-E55a,18,3*6,18,D,Two edges only.
+sC-E55a,48,8*6,48,D,Two edges only.
+sC-E55a,29,8*3+5,29,C,The cubes that show.
+sC-E55a,17,8+3+6,17,J,All the edges added.
+sC-E55a,26,8+3*6,26,J,Adds an edge that should multiply.
+sC-E55a,30,8*3+6,30,J,Adds an edge that should multiply.
+sC-E55a,66,(8+3)*6,66,J,Adds an edge that should multiply.
+sC-E55b,Square units,,,A,Names what covers a face.
+sC-E55c,"S, and then T",,,D,Names the wrong layer.
+sC-E55c,R in either place,9*3,27,D,One layer only.
+sC-E55d,11 × 3 = 33,11*3,33,D,The 4 is left out.
+sC-E55d,44,11*4,44,D,The base area only.
+sC-E55d,12,4*3,12,D,Two edges only.
+sC-E55d,18,11+4+3,18,J,All the edges added.
+sC-E55d,45,(11+4)*3,45,J,Adds an edge that should multiply.
+sC-E55d,47,11*4+3,47,J,Adds an edge that should multiply.
+sC-E55e,33,11*3,33,D,Two edges only.
+sC-E55e,44,11*4,44,D,Two edges only.
+sC-E55e,12,4*3,12,D,Two edges only.
+sC-E55e,18,11+4+3,18,J,All the edges added.
+sC-E55e,45,(11+4)*3,45,J,Adds an edge that should multiply.
+sC-E55e,47,11*4+3,47,J,Adds an edge that should multiply.
+sC-E55f,W for (a),,,F,Another part is found first.
+sC-E55f,V for (b),,,F,Another part is found first.
+sC-E55f,Z for (c),,,F,The 7 joins the 4 first.
+sC-E55g,57,4*16-7,57,F,The group is not used.
+sC-E55g,13,4+(16-7),13,G,From 4 + 9.
+sC-E55h,36,4*(16-7),36,F,Another group first.
+sC-E55h,13,4+16-7,13,G,From 4 + 16 − 7.
+sC-E55i,44,16+7*4,44,F,Only one number in the group is multiplied.
+sC-E55i,71,16*4+7,71,F,Only one number in the group is multiplied.
+sC-E55i,27,16+7+4,27,G,All added.
+sC-E55j,18 + 13 × 5,18+13*5,83,F,The group is left out.
+sC-E55j,5 × 18 + 13,5*18+13,103,F,The group is left out.
+sC-E55j,18 + (13 × 5),18+(13*5),83,F,The group is in the wrong place.
+sC-E55j,18 + 13 + 5,18+13+5,36,G,Adds the 5.
+sC-E55k,“6 more” again,2570+384+6,2960,H,Reads times as more.
+sC-E55k,"Another number more that is not 14,770",,,H,Reads times as more.
+sC-E55l,E,,,K,The meters and the people are traded.
+sC-E55l,Y,,,L,Only one meter is shared.
+sC-E55m,13 ÷ 4 with Card Q or Y,13/4,13/4,K,The people come first.
+sC-E55m,13 ÷ 1 with Card Y,13/1,13,K,The people come first.
+sC-E55m,4 ÷ 13 = 4/52,4/52,4/52,L,All the parts of four strips are counted.
+sC-E55m,4 ÷ 13 = 3 1/4,13/4,13/4,K,The answer belongs to 13 ÷ 4.
+sC-E55m,1 ÷ 13 with Card Q or E,1/13,1/13,L,Only one meter is shared.
+sC-E55m,"3 alone, with Card E",,,N,The last meter is not shared.
+sC-E55n,6 3/45,6+F(3;45),273/45,B,The total is the denominator.
+sC-E55n,"6 alone, or 6 R3",6,6,N,The last 3 are not shared.
+sC-E55n,7/45,7/45,7/45,K,The boxes come first.
+sC-E55o,42 3/7,7*6+F(3;7),297/7,P,The fraction is not multiplied.
+sC-E55o,7 × 6 3/45 = 45,,,B,Forced to fit.
+sC-E55o,7 × 6 + 3 = 45 beside 6 3/45,,,B,The check does not use 3/45.
+sC-E55o,45 × 7/45 = 7,45*F(7;45),7,K,It does not multiply by the 7 boxes.
+sC-E55p,56 and 64,,,M,These are the multiples.
+sC-E55p,8 and 59,,,M,These are the people and the meters.
+sC-E55p,6 and 7,,,M,The share is more than 7.
+sC-E55q,"The floor, the base or one layer",8*2,16,D,Only one layer.
+sC-E55q,The edges added,8+2+2,12,J,Adds the edges.
+sC-E55r,9/32 kept,9/32,9/32,K,The pens come first.
+sC-E55r,3 5/32,3+F(5;32),101/32,B,The total is the denominator.
+sC-E55r,3 alone,3,3,N,The last 5 are not shared.
+sC-E55r,12/9,(8+2+2)/9,12/9,J,The edges are added.
+sC-E55r,16/9,(8*2)/9,16/9,D,One edge is left out.
+sC-E55r,4/9,(2*2)/9,4/9,D,One edge is left out.
+sC-X56a,42,7*6,42,D,Two edges only.
+sC-X56a,28,7*4,28,D,Two edges only.
+sC-X56a,24,6*4,24,D,Two edges only.
+sC-X56a,17,7+6+4,17,J,All the edges added.
+sC-X56a,46,7*6+4,46,J,Adds an edge that should multiply.
+sC-X56a,52,(7+6)*4,52,J,Adds an edge that should multiply.
+sC-X56a,Square units,,,A,Names what covers a face.
+sC-X56a,“The cubes I see” for (b),,,C,Counts what shows.
+sC-X56b,111,15+12*8,111,F,The group is left out.
+sC-X56b,132,8*15+12,132,F,The group is left out.
+sC-X56b,35,15+12+8,35,G,Adds the 8.
+sC-X56b,8 more,15+12+8,35,H,Reads times as more.
+sC-X56c,11/7,11/7,11/7,K,The people come first.
+sC-X56c,7 ÷ 11 = 7/77,7/77,7/77,L,All the parts of seven strips are counted.
+sC-X56c,1 ÷ 11,1/11,1/11,L,Only one meter is shared.
+sC-X56d,22,11*2,22,D,Two edges only.
+sC-X56d,4,2*2,4,D,Two edges only.
+sC-X56d,15,11+2+2,15,J,All the edges added.
+sC-X56d,24,11*2+2,24,J,Adds an edge that should multiply.
+sC-X56d,26,(11+2)*2,26,J,Adds an edge that should multiply.
+sC-X56d,6 2/44,6+F(2;44),266/44,B,The total is the denominator.
+sC-X56d,"6 alone, or 6 R2",6,6,N,The last 2 are not shared.
+sC-X56d,7/44,7/44,7/44,K,The students come first.
+sC-X56d,42 and 49,,,M,These are the multiples.
