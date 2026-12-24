@@ -189,4 +189,4 @@ By a reading tool, which reports a page and does not show it. Copy any quotation
 
 - When Buddhism first reached China. OpenStax 12.2 says between 220 and 589. Many books say earlier. "Before the Tang" is safe.
 - Whether Ethiopian church drums or dance are older than the church. Do not say so without a scholar.
-- Nothing here needs Cory. It does not change what the grade teaches.
+- Nothing here needs Lemay. It does not change what the grade teaches.
