@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: opener
 course: math-grade-5
 unit: 3.2
 version: draft, not yet taught

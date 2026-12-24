@@ -23,7 +23,7 @@ from_day,to_day,what,where,minutes,error,note
 19,21,s02-X19,Groups,0,,Returned in the folder. A letter on the slip helps to form a group.
 20,21,s02-E2b s02-E2c1 s02-E3a1 s02-E3a2 s02-E3c1,Groups,7,,Students put a check or an x beside each short answer and change nothing. The covered answers are shown one item at a time.
 20,21,s02-E1a s02-E1b s02-E2a s02-E2c2 s02-E3b s02-E3c2,On your own,5,,"Each student rewrites one part that has a circle or an x, a reason first, in a different color. A student with neither fixes the day 19 exit, or adds a labeled drawing to one reason."
-21,22,s02-X21a s02-X21b s02-X21c s02-X21d,Warm-up,4,,The first warm-up of unit 3.
+21,22,s02-X21a s02-X21b s02-X21c s02-X21d,Warm-up,3,,The first warm-up of unit 3.
 32,33,s03-X32,Warm-up,5,I,"Shade a part of a part, and name it as a fraction of the whole strip."
 33,34,s03-X33,Warm-up,5,B,"Draw the rows and the columns, and count all the parts."
 34,35,s03-X34,Warm-up,5,C,"Fill one square unit with the tiles, and count them."
