@@ -15,7 +15,7 @@ Open each sheet with `view`, naming the item with `--for`. The sheets are in cou
 | s01-X3, s01-X3b | exit-3.md: the case is in the first question, and both questions are on one ticket |
 | s01-X4, s01-X4b | exit-4.md: the big question is printed at the top, and both questions are on one ticket |
 | s01-X5, s01-X5b | exit-5.md: a blank scale with two empty lanes, 300 BCE to 300 CE. Say where each bar begins and ends, and what is shaded |
-| s01-P1-1 | the museum's picture at https://www.clevelandart.org/art/1924.330, with its label hidden: a small stone figure of a bearded man, on one knee, with a wing at one shoulder |
+| s01-P1-1 | day 1's student page, Side 1: a small map with Begram marked, and the lines about its two rooms |
 | s01-P1-2, s01-P1-3 | seven-ways.md, both sides |
 | s01-P2-1 | the words of the label, printed under the question on day 2's student page |
 | s01-P2-2 | silk-road.md, Side 1, and seven-ways.md in the folder |

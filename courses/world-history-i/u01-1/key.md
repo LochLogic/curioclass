@@ -24,7 +24,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s01-R4** No, because people still have to build, trade and agree. Accept war, bad rules or no goods to sell. “Yes, because of the harbor” shows error B.
 
-**s01-P1-1** A thing that is in the picture, such as a beard, a wing, muscles or a kneeling pose. Any real question. “He is a god” is an idea and not something seen: ask, “What do you see that makes you say so?”
+**s01-P1-1** Seen: anything on the map or in the list, such as “Begram is between Rome and China” or “glass and ivory were in the same rooms”. Thought: any idea of how the things came, with people in it, such as “people carried them from city to city” or “a king collected them”. No one knows the full answer, so no idea is marked wrong. “A king owned them” is an idea and not something seen: ask, “Do you see that, or do you think it?”
 
 **s01-P1-2** 1 exploration (Gan Ying). 2 trade (horses for grain and silk). 3 migration (the Yuezhi, pushed out by war). 4 alliance (Parthia asks Rome for friendship and help, about 92 BCE). 5 exchange of ideas (Buddhist teaching with merchants). 6 conquest (the Parthian kings’ campaigns). 7 colonization (Han soldiers and settlers on Xiongnu land). Accept conquest for case 7 only if the student points to the armies that drove the Xiongnu out; then ask what the settlers add.
 
@@ -100,7 +100,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s01-P5-3** Han China, Parthia, Rome, the Kushans and Aksum. The Gupta came later.
 
-**s01-P5-4** Han and Parthia: silk was sold on, in the Han history. Rome and Parthia: the meeting of 92 BCE was before the emperors, so the silk trade is the better link. Han and Rome: envoys said to be from Rome came in 166 CE, in the Han history. The Gupta and Aksum: none recorded here. Shared years alone are not a link. For Parthia and Han China, accept Gan Ying and the Parthian sailors in 97, in the Han history. Rome and the Kushans: accept the carved Atlas of day 1 if the student says that it shows Greek stories traveled, and does not prove a visit. For the other pairs, “none recorded here” is right.
+**s01-P5-4** Han and Parthia: silk was sold on, in the Han history. Rome and Parthia: the meeting of 92 BCE was before the emperors, so the silk trade is the better link. Han and Rome: envoys said to be from Rome came in 166 CE, in the Han history. The Gupta and Aksum: none recorded here. Shared years alone are not a link. For Parthia and Han China, accept Gan Ying and the Parthian sailors in 97, in the Han history. Rome and Han China: accept the finds at Begram, from day 1, if the student says that goods from both reached one city. They do not prove that people from the two places met. For the other pairs, “none recorded here” is right.
 
 **Together.** Proof of a link: a letter, a coin, goods from one place found in the other, or a traveler’s report. Two lanes show at a glance which years were shared. A region is an area whose places share something.
 

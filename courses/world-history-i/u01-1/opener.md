@@ -14,7 +14,6 @@ Read this once before day 1. Five days, 1 to 5. Students learn seven names (1), 
 - Make the section 1.1 pack for each student, each sheet on both sides: [Seven ways societies meet](seven-ways.md), [Silk on the road](silk-road.md), [Winds and words](winds-words.md), [Inquiry plan](inquiry-plan.md) and [My timeline](my-timeline.md). Hand out one a day. They stay in the folder, and days 5, 6, 13 and 15 use them again.
 - Print a [Day 1 ticket](readiness.md) for each student, on both sides. Print the exit tickets for days [2](exit-2.md), [3](exit-3.md), [4](exit-4.md) and [5](exit-5.md).
 - Print eight copies of each Second try sheet, for days [2](repair-2.md), [3](repair-3.md), [4](repair-4.md) and [5](repair-5.md). Print one set of [source cards](source-cards.md) and one set of [lane cards](lane-cards.md).
-- Open the museum’s picture, Winged Atlas, at https://www.clevelandart.org/art/1924.330. The museum marks it as free to use. The stone figure wears no clothes, so choose what to show. The head, the chest and the wing are enough for the question.
 - Send the family note home on day 1.
 
 ## Before day 5: the class timeline
@@ -44,6 +43,7 @@ People met by trade, by moving, by learning and by force. Silk went from Han Chi
 
 ## What to know
 
+- **Begram, the day 1 opening.** A French team found the two walled-up rooms in 1937 and 1939. Most of the objects were probably made from the first century to the early second. Scholars disagree about when the doors were closed. Some say about 100, and one recent study says as late as the early 300s. They also disagree about the owner, and about whether all the ivory was carved in India or some of it near Begram. The finds were shared between a museum in Paris and the National Museum of Afghanistan in Kabul. Afghanistan is a country today, and some students may know it well. Ask no one to speak for it.
 - **Who is writing.** Most of what we read about the Xiongnu was written by the Han, who were often at war with them. Say “the Han history says” when you tell that Parthia blocked the road. We have read no Parthian answer.
 - **The envoys of 166** were said to be from Rome. Nobody can prove it, and the Han writers had doubts.
 - **Parthia and Rome.** Plutarch, a Greek, wrote about the meeting of 92 BCE some two hundred years later. He gives no year.
