@@ -47,6 +47,7 @@ s01-X7,d0f83cf3380c66a3,4d54709de449e024,world-history-i-u01-20261224-2,2026-12-
 s01-X7b,5fcdc800bd6c653e,e3f60e28da5aaae3,world-history-i-u01-20261224-2,2026-12-24,courses/world-history-i/u01-2/exit-7.md=be3b0c44298fc1c14.49379018cad8a89a
 s01-X8,bebb7de07a59e671,ec584729ecde5dc7,world-history-i-u01-20261224-2,2026-12-24,courses/world-history-i/u01-2/exit-8.md=be3b0c44298fc1c14.dce825bc5023a2b6
 s01-X9,68f964aa04ac4a6a,28cc3d2913292a97,world-history-i-u01-20261224-2,2026-12-24,courses/world-history-i/u01-2/exit-9.md=be3b0c44298fc1c14.51161fb3fc699564
+s02-A5,f1a4cd20c2de7aa0,a9b8653def95253d,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/d028.md=be3b0c44298fc1c14.9a0728a8ca931a29; courses/world-history-i/u02-4/my-map-and-claim-abbasid.md=be3b0c44298fc1c14.02f76010a509a45b; courses/world-history-i/u02-4/my-map-and-claim-byzantine.md=be3b0c44298fc1c14.11f928f9b6ea55b3; courses/world-history-i/u02-4/my-map-and-claim-kushan.md=be3b0c44298fc1c14.813a4725ef5a68bf; courses/world-history-i/u02-4/packet-abbasid.md=be3b0c44298fc1c14.2d2eed43a9e98e61; courses/world-history-i/u02-4/packet-byzantine.md=be3b0c44298fc1c14.3b75986751011d90; courses/world-history-i/u02-4/packet-kushan.md=be3b0c44298fc1c14.f448521073a6e8d2
 s02-R1,1727cdc09348f41f,fbca128c887d7a76,world-history-i-u02-20261224-1,2026-12-24,courses/world-history-i/u01-3/readiness-u02.md=be3b0c44298fc1c14.776b7cde26ed1d94
 s02-R2,dc5912e3c3ca21ef,77ed760add10c418,world-history-i-u02-20261224-1,2026-12-24,courses/world-history-i/u01-3/readiness-u02.md=be3b0c44298fc1c14.d702e7e1c81cf68c
 s02-R3,4d192f2fd5e7560f,b1a6b3e8e20d111c,world-history-i-u02-20261224-1,2026-12-24,courses/world-history-i/u01-3/readiness-u02.md=be3b0c44298fc1c14.78eb5c4ed9785e8d
@@ -72,6 +73,12 @@ s02-X24,e97b9ef8e5fb3ace,bc8b0afc1a4843fb,world-history-i-u02-20261224-7,2026-12
 s02-X24b,3537eaa8664c392b,53df155c63a06fba,world-history-i-u02-20261224-6,2026-12-24,courses/world-history-i/u02-3/exit-24.md=be3b0c44298fc1c14.5ed23b4ee3291b24
 s02-X25,717a24073fccb863,62b134e609a2d882,world-history-i-u02-20261224-6,2026-12-24,courses/world-history-i/u02-3/exit-25.md=be3b0c44298fc1c14.0a7bb06ac58d8582
 s02-X25b,960bae0cf221924d,28666e9f2b04115c,world-history-i-u02-20261224-6,2026-12-24,courses/world-history-i/u02-3/exit-25.md=be3b0c44298fc1c14.0a7bb06ac58d8582
+s02-X26,4f141f49673b56a2,750b4935df187827,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/exit-26.md=be3b0c44298fc1c14.f86a6b512f0d2806
+s02-X26b,65cf03f871e2237d,e1e539b0c63a6b33,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/exit-26.md=be3b0c44298fc1c14.f86a6b512f0d2806
+s02-X27,5729ad3020b9e72d,05d6457a981a4f6b,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/exit-27.md=be3b0c44298fc1c14.7b4a2604632b5486
+s02-X27b,efbb4a7e3b24aeee,0ec4092d3b33ffcd,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/exit-27.md=be3b0c44298fc1c14.7b4a2604632b5486
+s02-X28,1a812edb6ac12a68,1f24b5cd282719cd,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/exit-28.md=be3b0c44298fc1c14.abcc71be13115a87
+s02-X28b,bf8ed4d275ae8fc0,c822613545b64917,world-history-i-u02-20261224-8,2026-12-24,courses/world-history-i/u02-4/exit-28.md=be3b0c44298fc1c14.abcc71be13115a87
 s03-A1-v2,10981986e1c9fc69,9f4d4e17c331e443,world-history-i-u03-20261222-1,2026-12-22,courses/world-history-i/u03-4/d045.md=be3b0c44298fc1c14.36f9ed7034dcfba2
 s03-A2-v2,35286d0e32b59e47,54a4c69b24275e7e,world-history-i-u03-20261222-2,2026-12-22,courses/world-history-i/u03-4/d042.md=be3b0c44298fc1c14.dfb6aff0d45862eb; courses/world-history-i/u03-4/d044.md=be3b0c44298fc1c14.7a68325f62a38119; courses/world-history-i/u03-4/d045.md=be3b0c44298fc1c14.36f9ed7034dcfba2; courses/world-history-i/u03-4/sources-42b.md=be3b0c44298fc1c14.0ed690b8c7a6e2df
 s03-A2a,9911f5af392d99f1,4b471bd7c431b723,world-history-i-u03-20261222-3,2026-12-22,courses/world-history-i/u03-4/d045.md=be3b0c44298fc1c14.36f9ed7034dcfba2
