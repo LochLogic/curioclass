@@ -7,7 +7,7 @@ credit: ours
 ---
 # Answer sheets for the mid-unit assessment
 
-Use these only when a student does the assessment in the same room. Give each table one sheet, and collect it after five minutes. Nobody reads it aloud. Cut the sheets apart on the lines.
+Use these when a student does the assessment in the same room. Give each table one sheet, and collect it after five minutes. Give the item 1 sheet on day 68 to a student who did the assessment on day 67. Nobody reads it aloud. Copy on one side only. Cut the sheets apart on the lines.
 
 ### Item 1, for day 67
 

@@ -9,7 +9,7 @@ credit: Adapted from OpenSciEd Unit 8.3, lessons 9 to 12, https://openscied.org/
 
 ## How the days run
 
-On day 67 students plan a test of the gap. On day 68 three lanes pull magnets apart, three times at each gap. On day 69 the class draws them, and tests a guess. On day 70 it compares one and two magnets, and reads two model records. On days 71 and 72 it sums up, and turns to Earth and a book.
+On day 67 students plan a test of the gap. On day 68 three lanes pull magnets apart, three times at each gap. On day 69 the class draws them, and tests a guess. On day 70 it compares one and two magnets, and reads two records. On days 71 and 72 it sums up, and turns to Earth and a book.
 
 ## What to know before you teach
 
@@ -43,7 +43,7 @@ Use the three lanes, carts and block magnets from day 60, with unlike ends facin
 
 Set the scale to zero, lying flat. The cart touches the pad. The puller pulls slowly and level, and the caller says the last number before the cart lets go.
 
-**What it should show.** About 1.5 newtons at 1 centimeter, 0.5 at 2, and 0.25 at 3. Rolling alone needs about 0.05 or less, and it is the same in every pull. These numbers come from a calculation, so try each lane the day before.
+**What it should show.** About 1.5 newtons at 1 centimeter, 0.5 at 2, and 0.25 at 3. Rolling alone needs about 0.05 or less, and it is the same in every pull. They come from a calculation, so try each lane the day before.
 
 | If | Then |
 |---|---|
@@ -56,15 +56,15 @@ Set the scale to zero, lying flat. The cart touches the pad. The puller pulls sl
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 176" width="470" role="img" aria-label="Two carts. One has one magnet with a small rice bag on it. The other has two magnets, one on top of the other, with card between them and N ends the same way." font-family="Helvetica" font-size="14" fill="#111"><line x1="0" y1="140" x2="620" y2="140" stroke="#111" stroke-width="2"/><rect x="20" y="60" width="130" height="20" fill="#ddd" stroke="#111" stroke-width="1.5"/><text x="32" y="75.0" text-anchor="middle">S</text><text x="138" y="75.0" text-anchor="middle">N</text><rect x="28" y="80" width="114" height="40" fill="#fff" stroke="#111"/><circle cx="50" cy="130" r="10" fill="#fff" stroke="#111"/><circle cx="120" cy="130" r="10" fill="#fff" stroke="#111"/><rect x="50" y="36" width="70" height="24" rx="8" fill="#fff" stroke="#111"/><text x="85" y="53" text-anchor="middle">rice bag</text><rect x="340" y="60" width="130" height="20" fill="#ddd" stroke="#111" stroke-width="1.5"/><text x="352" y="75.0" text-anchor="middle">S</text><text x="458" y="75.0" text-anchor="middle">N</text><rect x="348" y="80" width="114" height="40" fill="#fff" stroke="#111"/><circle cx="370" cy="130" r="10" fill="#fff" stroke="#111"/><circle cx="440" cy="130" r="10" fill="#fff" stroke="#111"/><rect x="340" y="54" width="130" height="6" fill="#fff" stroke="#111"/><rect x="340" y="34" width="130" height="20" fill="#ddd" stroke="#111" stroke-width="1.5"/><text x="352" y="49.0" text-anchor="middle">S</text><text x="458" y="49.0" text-anchor="middle">N</text><text x="85" y="168" text-anchor="middle">one magnet</text><text x="405" y="168" text-anchor="middle">two magnets</text><text x="480" y="50" text-anchor="start">card between them</text><text x="480" y="76" text-anchor="start">magnet level with the</text><text x="480" y="92" text-anchor="start">fixed one</text><line x1="476" y1="57" x2="452" y2="57" stroke="#111" stroke-dasharray="2 2"/></svg>
 
-One cart has one magnet, and a small rice bag with the mass of a magnet. The other has two magnets, with card between them and N ends the same way. They push apart, so only you tape them, right around the cart. The lower magnet stays level with the fixed one. If two magnets need more than 2 newtons at 2 centimeters, set both lanes at 3. This uses five magnets, and one is free.
+One cart has one magnet and a rice bag of one magnet’s mass. The other has two, with card between and N ends the same way. They push apart, so only you tape them, right around the cart. The lower magnet stays level with the fixed one. If two magnets need more than 2 newtons at 2 centimeters, set both lanes at 3. This uses five magnets, and one is free.
 
 ## A student who was absent
 
-**On day 66.** The student does both assessment items on day 67, from the bell, for 35 minutes: 20 and 15. The records and the folder stay with you. The best place is the library or another room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 goes back on day 74.
+**On day 66.** On day 67 the student does both assessment items on a clean day 66 page, from the bell, for 20 and 15 minutes. The records and the folder stay with you. The best place is the library or another room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68, with item 1’s answer sheet. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 on day 74.
 
 **On days 64 and 65.** On day 67 the student writes boxes 1, 3 and 4 of “My electric test” in ten minutes, from the readings of day 66. Score it that night. A student who missed days 64 to 66 has no readings. The test stays “not finished,” and is not a zero.
 
-**No magnetic field test.** The student does it on day 70, at a make-up table 2 meters from the lanes, after a turn at a lane. There are 17 minutes. The steps are those of day 59 in the unit 3.3 opener: set out 3, steps 2, three dots 2, a weakness 2, a change 3, box 4 3, and put away 1. A helper from the “has it” pile stays for the first eight minutes, or for all of them at the printed field record. Both wear goggles until the magnet is in its tray. Score it that night. If it is still missing, it stays “not finished” on day 73.
+**No magnetic field test.** The student does it on day 70, at a make-up table 2 meters from the lanes, after a turn at a lane, for 17 minutes. Use day 59’s steps from the unit 3.3 opener: set out 3, steps 2, three dots 2, a weakness 2, a change 3, box 4 3, and put away 1. A helper from the “has it” pile, who also started at a lane, stays for the first eight minutes, or for all of them at the printed field record. Both wear goggles until the magnet is in its tray. Score it that night. If it is still missing, it stays “not finished” on day 73.
 
 ## Supplies
 
@@ -79,7 +79,7 @@ Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centime
 
 ## After class
 
-Mark item 2 on day 67. On days 68, 69, 70 and 72, sort the exit tickets into three piles. On day 71, write one question on each drawing. The class checks the exit tickets of days 67 and 71.
+Mark item 2 on day 67. On days 68, 69, 70 and 72, sort the exit tickets into three piles. On day 71, write one question on each drawing. The class checks the others.
 
 ## A room with nothing
 
