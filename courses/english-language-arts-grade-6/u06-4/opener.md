@@ -63,9 +63,10 @@ The writing folder is a plain folder, or a divider in the reading folder. It beg
 - **Day 153.** Form B is sat on day 154, in another room with an adult. The adult reads a script at minute 29. Nothing else from day 154 is owed except the ticket, which comes first on day 155. Mark form B on the evening of day 154. Sheets 1 to 3 go back in the reading time on day 155, with a slip, and sheet 4 on day 156.
 - **Days 153 and 154.** Form B is sat on day 155, and marked that evening. All four sheets go back on day 156, in the reading time, with one slip.
 - **Days 153 to 155.** Form B is sat on day 156, and goes back on day 159.
+- **Days 153 to 156.** Form B is sat on day 157, from minute 0, and goes back on day 159. The course check starts a day later for that student.
 - **Day 154.** Day 155 begins with that ticket, before the page is turned up. The sheets go back in the reading time, with a slip.
 - **Day 155.** Day 156 begins with that ticket. Read its line twice, quietly.
-- **Day 156.** The folder is sorted on day 159 or 160. The ticket comes first on day 159.
+- **Day 156.** The ticket comes first on day 159, and the folder is sorted on day 160.
 
 ## If your year is short
 
