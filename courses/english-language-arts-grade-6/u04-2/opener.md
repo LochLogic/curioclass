@@ -32,10 +32,10 @@ A ticket gets a tick, or one dot by the first box to mend. The day 94 paragraph 
 | Evening | Tickets | Something else | Minutes |
 |---|---|---|---|
 | Day 93 | 30 at 20 seconds | | 10 |
-| Day 94 | 30 at 10 seconds | 10 paragraphs | 15 |
-| Day 95 | 30 at 10 seconds | 10 paragraphs | 15 |
-| Day 96 | 30 at 10 seconds | 30 talk logs at 20 seconds | 15 |
-| Day 97 | 30 at 10 seconds | 10 paragraphs | 15 |
+| Day 94 | 30 at 20 seconds | 10 paragraphs | 20 |
+| Day 95 | 30 at 20 seconds | 10 paragraphs | 20 |
+| Day 96 | 30 at 20 seconds | 30 talk logs at 20 seconds | 20 |
+| Day 97 | 30 at 20 seconds | 10 paragraphs | 20 |
 | Day 98 | 30 at 10 seconds | | 5 |
 
 A paragraph gets one star and one cue, and no score.

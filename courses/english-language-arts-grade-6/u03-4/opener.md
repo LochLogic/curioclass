@@ -29,9 +29,9 @@ Each ticket goes back in the next Warm-up with a tick, or one dot by the first b
 
 | Evening | What | Minutes |
 |---|---|---|
-| Day 75 | 30 tickets, and one written line on each of 30 drafts | 20 |
-| Day 76 | 30 tickets | 5 |
-| Day 77 | 30 tickets, and one paragraph in each of 30 drafts | 15 |
+| Day 75 | 30 tickets, and one written line on each of 30 drafts | 25 |
+| Day 76 | 30 tickets | 10 |
+| Day 77 | 30 tickets, and one paragraph in each of 30 drafts | 20 |
 | Day 78 | The same paragraph in each of 30 files | 15 |
 | Day 79 | 30 tickets, with the files open | 15 |
 

@@ -47,7 +47,7 @@ A paper takes about two and a half minutes. The marking is spread over three cla
 | In class, day 106 | 26 first sheets at 50 seconds | 22 |
 | Evening, day 106 | 4 first sheets, then 30 second sheets at 30 seconds | 18 |
 | In class, day 107 | 20 third sheets at 25 seconds | 8 |
-| Evening, day 107 | 30 tickets at 10 seconds, 10 third sheets, 9 fourth sheets at 45 seconds | 16 |
+| Evening, day 107 | 30 tickets at 20 seconds, 10 third sheets, 9 fourth sheets at 45 seconds | 21 |
 | In class, day 108 | 21 fourth sheets | 16 |
 | Evening, day 108 | Mended answers, 25 seconds a student, and the folder column | 16 |
 
@@ -73,6 +73,7 @@ These times are our estimates. If you run behind, sheet 4 is the one to let slid
 - **Day 107.** Day 108 begins with the ticket. Sheets 1 and 2 go back in the reading time. A student who used the away card on day 107 skips that ticket.
 - **Days 106 and 107.** Form B is sat on day 108, with the same card and envelopes, in another room, because the class talks about word links and pairs of marks. It is marked that evening and goes back on day 111.
 - **Day 108.** The goal slip is finished on day 111.
+- **Longer.** Form B is sat on the first day back, up to day 111, before the course check. It is marked that evening, and goes back on day 111, or on day 112 if it was sat on day 111.
 
 A student who needs more time puts a star on the sheet and finishes it at the start of day 107. A starred form B sheet is finished at the start of day 108, or on day 111 if form B was sat on day 108. Sheet 2 is the exception in both forms. It is finished the day it is started, facing away from the screen, before that student sees an entry.
 

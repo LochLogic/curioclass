@@ -23,11 +23,11 @@ Prediction comes from grade 4. From grade 5 come the research loop, credit for a
 
 ## Return and repair
 
-Exit tickets this section have two boxes. Read each for 10 seconds. A tick means both are met. One dot shows the first box to mend, and the next day's page has a pair of examples to help. A dot by a box usually means one of these: an everyday sense for a weather word (error AA), a word part used alone (error V), a watch read as a certain storm (error A), a chance read as part of a day (error B), a sure voice taken for proof (error C), or an answer with no words from the page (error W).
+Exit tickets this section have two boxes. Read each ticket for 20 seconds. A tick means both are met. One dot shows the first box to mend, and the next day's page has a pair of examples to help. A dot by a box usually means one of these: an everyday sense for a weather word (error AA), a word part used alone (error V), a watch read as a certain storm (error A), a chance read as part of a day (error B), a sure voice taken for proof (error C), or an answer with no words from the page (error W).
 
 ## Your marking
 
-The unit 2 test is still open. Three leaves a student are left when day 61 begins, about a minute a leaf. After the evenings of days 61 and 62, about 45 remain. Mark 12 in class on each of days 63 and 64, 10 on the first evening and 11 on the second. The test goes back on day 65. Portfolios take the evenings of days 65 to 71 and go back on day 72.
+The unit 2 test is still open. Three leaves a student are left when day 61 begins, about a minute a leaf. After the evenings of days 61 and 62, about 49 remain. Mark 12 in class on each of days 63 and 64, 12 on the first evening and 13 on the second. With ten minutes of tickets, each evening of this section takes 22 to 25 minutes. The test goes back on day 65. Portfolios take the evenings of days 65 to 71 and go back on day 72.
 
 ## When somebody is away
 
