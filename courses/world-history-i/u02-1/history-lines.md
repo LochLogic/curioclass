@@ -29,7 +29,7 @@ Confucius taught in China in the sixth to fifth centuries BCE. He saw family tie
 
 ## Christianity
 
-Christianity began in Judaea in the first century CE, among followers of Jesus. Christians worship one God. In 325 church leaders agreed on a creed, which says that Jesus is divine. People join by baptism.
+Christianity began in Judaea in the first century CE, among followers of Jesus. Christians worship one God. In 325 church leaders agreed on a creed, which says that Jesus is divine. In most churches, people join by baptism.
 
 ## Islam
 

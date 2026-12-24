@@ -19,7 +19,7 @@ credit: ours
 
 <div style="border:1.5px solid #152534;padding:.08in .14in;margin:.08in 0;page-break-inside:avoid">Caste ranks families by birth. People at the bottom, many of whom call themselves Dalits, were treated with great cruelty. Some people used ideas of duty and karma to defend this. Many Dalits, of several faiths, have fought it, and so have many Hindus. India’s constitution banned untouchability in 1950, but unfair treatment has not ended.</div>
 
-*Say it: dharma (DAHR-muh), karma (KAHR-muh).*
+*Untouchability: treating people as if their touch made others unclean. It names a wrong, and not a people. Say it: Dalit (DAH-lit), dharma (DAHR-muh), karma (KAHR-muh).*
 
 <div style="page-break-before:always"></div>
 

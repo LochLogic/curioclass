@@ -22,7 +22,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s02-P16-3** Any question narrower than the big one, with a place, a time or a group, such as “What did the Kushan king gain from putting a sacred figure on a coin?” It should help to test whether rulers or believers came first. Asking the big question again is unit 1, E. *Look for: narrower than the big question; a place, a time or a group; how the answer would help.*
 
-**s02-P16-4** Hindu traditions: from 2000 BCE on this scale, soft edge. Judaism: from the same two millennia, soft edge. Buddhism: from about the 400s BCE. Confucianism: from the 500s to 400s BCE. Christianity: from the first century CE. Islam: from the 600s CE, with a sharp edge, because the table gives a year, 610. A soft edge on Buddhism, Confucianism or Christianity is right too: the table gives no first year for them. Every bar runs on to the edge with an arrow, because people follow all six today. Within one square is right. Two bars in the same place that should not be is C. *Look for: six bars in the right centuries; soft edges at least on Hindu traditions and Judaism, and a sharp edge on Islam; an arrow on every bar.*
+**s02-P16-4** Hindu traditions: from 2000 BCE on this scale, soft edge. Judaism: from the same two millennia, soft edge. Buddhism: from about the 400s BCE. Confucianism: from the 500s to 400s BCE. Christianity: from the first century CE. Islam: from the 600s CE, with a sharp edge, because the table gives a year, 610. A soft edge on Buddhism, Confucianism or Christianity is right too: the table gives no first year for them. Every bar runs on to the edge with an arrow, because people follow all six today. Within one square is right. Two bars in the same place that should not be is C. If a student starts a bar earlier and says that it is the followers’ view, that is not C. Ask for the historians’ bar beside it. *Look for: six bars in the right centuries; soft edges at least on Hindu traditions and Judaism, and a sharp edge on Islam; an arrow on every bar.*
 
 **s02-P16-5** 1 and 3, Hindu traditions and Buddhism, in South Asia. 2 in ancient Israel, 4 in China, 5 in Judaea, 6 in western Arabia. Ancient Israel and Judaea are the same small region at different times: a student who says 2 and 5 share a land is also right. Places swapped is S. *Look for: six numbers in the right lands; Hindu traditions and Buddhism, or Judaism and Christianity.*
 
@@ -52,7 +52,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Day 18
 
-**s02-X18** A covenant is a promise between God and the Jewish people, with duties; Jews keep it in different ways. Filial piety is respect and care for parents, and Confucianism began in China. One identical Jewish practice is N. “The commandments are for all Jews” is a view many Jews hold, and is not N. A Confucian beginning in Israel is C. *Look for: covenant as a promise with duties, or Jews practice in different ways; filial piety as respect for parents, or a beginning in China.*
+**s02-X18** A covenant is a promise between God and the Jewish people, with duties; Jews keep it in different ways. Filial piety is respect and care for parents, and Confucianism began in China. One identical Jewish practice is N. If the answer only denies the caption, ask what a covenant is. “The commandments are for all Jews” is a view many Jews hold, and is not N. A Confucian beginning in Israel is C. *Look for: covenant as a promise with duties, or Jews practice in different ways; filial piety as respect for parents, or a beginning in China.*
 
 **s02-X18b** Judaism: one God, the Torah, commandments, or repairing the world. Confucian teaching: care for all people, right conduct in ceremony and daily life, honoring Heaven, ancestors and teachers, or speaking up gently when a parent is wrong. A teaching used in the first answer may not be used again. *Look for: one Jewish teaching; one Confucian teaching.*
 
@@ -60,7 +60,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s02-P18-2** Ancient Israel, on the eastern Mediterranean coast; China. Parents, or the respect that children owe them. Swapped lands is S. *Look for: ancient Israel; China; parents.*
 
-**s02-P18-3** 1 is one. 2 is two. 3 is three. 4 is two, on these pages. *Look for: one, two, three, two.*
+**s02-P18-3** 1 is one. 2 is two. 3 is three. 4 is two, on these pages. Many Jews honor ancestors and teachers too, so three is not a mistake about Jews. *Look for: one, two, three, two.*
 
 **s02-P18-4** Who: Rabbi Nissan Dovid Dubov of Chabad, and the Union for Reform Judaism. Teaches: God is one; the Torah; a covenant between God and the Jewish people. Asks: keep commandments, out of love of God; study; repair the world. Others: Jews of other movements, and Jews who say it their own way. One answer for all Jews is N. *Look for: who is speaking; a teaching from each page; something people are asked to do; who else may say it differently.*
 
@@ -80,7 +80,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s02-P19-2** No to both. Christianity began in the first century in a Jewish setting in Judaea. Constantine made it legal in 313. Many people kept the older gods. Constantine as founder is C. Legal, so everyone converted, is D. *Look for: no, it began in the first century; no, legal did not mean that all converted.*
 
-**s02-P19-3** 1 is two. 2 is one. 3 is three. 4 is one. *Look for: two, one, three, one.*
+**s02-P19-3** 1 is two. 2 is one. 3 is three. One finger is fair too, if the student says that these are the creed’s words. 4 is one. *Look for: two, one, three, one.*
 
 **s02-P19-4** Who: the Orthodox Church in America, and the Catholic bishops of the United States. Teaches: one God, who is Father, Son and Holy Spirit; Jesus as Messiah and Lord, who came to save people. Asks: believe and say the creed; be baptized. Others: Protestant churches and many more. Some Christians, such as Latter-day Saints, teach that the three are separate beings, one in purpose: accept that if the student says whose view it is. Three unrelated gods is V. One answer for all Christians is N. *Look for: who is speaking; a teaching from each page; something people are asked to do; who else may say it differently.*
 
@@ -98,7 +98,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s02-P20-2** 1 is one. 2 is two: that is Islam. 3 is one. 4 is two: that is Christianity. *Look for: one, two, one, two.*
 
-**s02-P20-3** The six bars of day 16, within one square, with their lands, and three teachings, one from each of days 17 to 19. The student then opens day 16’s sheet and mends in a second color. All in one time or one land is C. *Look for: six bars in the right centuries; six lands; a teaching beside three, one from each day.*
+**s02-P20-3** The six bars of day 16, within one square, with their lands, and three teachings, one from each of days 17 to 19. The student then opens day 16’s sheet and mends in a second color. All in one time or one land is C. If a student starts a bar earlier and says that it is the followers’ view, that is not C. Ask for the historians’ bar beside it. *Look for: six bars in the right centuries; six lands; a teaching beside three, one from each day.*
 
 **s02-P20-4** Column 1: stories of all three go back to Abraham; Christianity began among Jews; the Qur’an speaks of Abraham, Moses and Jesus. They differ on Jesus, and each has its own scripture. “Christians keep the Jewish scriptures too, and add more” is right. Column 2: public religion in Rome honored many gods and could add new ones; these three teach that there is one God. No link because the books differ is P. The same teachings is B. *Look for: two things shared in their history; one difference among the three; one God beside many gods.*
 
@@ -114,4 +114,4 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Second try 19.** N: “All three keep the promise, and each keeps it in its own way.” C: ask where the dish comes from. Check with a cook from the coast, or an older menu or cookbook.
 
-**Second try 20.** V: the creed opens with one God. Father, Son and Holy Spirit are names within it, and most Christians call this one God, and not three. W: “The people obey the king. The herald only brings the king’s words.”
+**Second try 20.** V: the creed opens with one God. Father, Son and Holy Spirit are names within it, and most Christians call this one God, and not three. W: “The people obey the king. They honor the herald, who brings the king’s words.”

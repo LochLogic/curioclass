@@ -21,7 +21,7 @@ Read this once before day 16. Five days, 16 to 20. Students place six traditions
 
 ## The equal task
 
-A student who must not take part in something for a religious reason tells you quietly, or a parent does. Ask for no reason, and announce nothing. The student stays seated and works on the same question. Reading aloud becomes reading silently. Drawing becomes writing. In place of a tradition’s own page, the student may use our History lines. Everyone gets that sheet on day 17, so nobody has a different paper. The exit, its key and its minutes stay the same. Nobody is ever asked to say a creed, a prayer or a sacred name as their own.
+A student who must not take part in something for a religious reason tells you quietly, or a parent does. Ask for no reason, and announce nothing. The student stays seated and works on the same question. Reading aloud becomes reading silently. Drawing becomes writing. In place of a tradition’s own page, the student may use our History lines. For “Who is speaking?” the student writes “Curio Class, from history”, and that is a right answer. Everyone gets that sheet on day 17, so nobody has a different paper. The exit, its key and its minutes stay the same. Nobody is ever asked to say a creed, a prayer or a sacred name as their own.
 
 ## The way back in after a missed day
 
@@ -47,7 +47,7 @@ Six traditions began in different lands and centuries, and people live by all of
 
 - **Two pages for each.** We chose them so that no one group speaks for a tradition. They are still only two of many. No reader from the six traditions has checked our boxes yet.
 - **The dates.** Scholars do not agree on the Buddha’s years. Nobody can check the life of Abraham in the records of history.
-- **Names.** We found no page that tells how to say moksha, Mahayana, Amida, Analects, Bin Song, Kanishka or Gandhara. Say that you are not sure.
+- **Names.** We found no page that tells how to say moksha, Mahayana, Amida, Analects, Bin Song, Kanishka or Gandhara. Say that you are not sure, and do not ask a student to say a name for you because of their faith or family.
 
 ## Marking, for 28 students
 
