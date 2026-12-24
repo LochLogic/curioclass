@@ -8,7 +8,7 @@ teacher_note: Teacher only. Keep it sealed with reserve form B.
 ---
 # Check 1, form B: key for day 59
 
-Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against the text. Spelling costs nothing. Accept another answer that meets the look-fors.
+Write 2, 1 or 0 on the record. Give 0 when it is missing or goes against the text. Spelling costs nothing. Accept another answer that meets the look-fors.
 
 | **First leaf** |
 |---|
@@ -32,8 +32,8 @@ Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against
 | **Fourth leaf** |
 |---|
 | **11.** **B; E and H.** 2 for the idea and both details, 1 for the idea with one or none. |
-| **12.** A fact that is not on the leaf; what it shows about streams. **Like this:** Water travels faster down steep land, so a stream there rises soon after the rain, and nobody gets days to wait. Accept the narrow valley, where water quickly becomes deep. 2 for both look-fors, 1 for one. |
-| **13.** Record only. The two notes are short work. The council argument is the longer work. |
+| **12.** A fact that is not on the leaf; what it shows about streams. **Like this:** Water travels faster down steep land, so a stream there rises soon after the rain. Accept the narrow valley, where water quickly becomes deep. 2 for both look-fors, 1 for one. |
+| **13.** Record only: the two short notes and the longer council argument. |
 
 **Next teaching moves.** Write one cue on the first leaf, the first in this list that fits, and the number of the question beside it, like this: Topic? 11.
 
