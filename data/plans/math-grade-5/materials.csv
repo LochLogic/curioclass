@@ -334,8 +334,8 @@ Open and Take Away,94,94,math folder,student,"30 copies, two sides. courses/math
 "Exit slip, day 95",95,95 96,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-1/exit-95.md",no
 "Exit slip, day 96",96,96 97,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-1/exit-96.md",no
 "Find the Slip, with a chart with no labels",95,95,math folder,student,"31 copies, two sides, one for the teacher. Find the Slip is side 1. The chart with no labels is side 2, and it goes in the sheet protector for Together. courses/math-grade-5/u07-1/find-the-slip.md",no
-"Unit 7 Check, Sheet 1",96,96 97 98,private folder,student,"30 copies, two sides. Returned with dots on day 97. Question 1 is scored after day 97, and question 2 after day 98. courses/math-grade-5/u07-1/unit-check-one.md",yes 97
-"Unit 7 Check, Sheet 1, large print",96,96 97 98,private folder,student,For the students who use large print. courses/math-grade-5/u07-1/unit-check-one-large.md,yes 97
+"Unit 7 Check, Sheet 1",96,96 97 98 106 107,private folder,student,"30 copies, two sides. Returned with dots on day 97. Question 1 is scored after day 97, and question 2 after day 98. courses/math-grade-5/u07-1/unit-check-one.md",yes 97
+"Unit 7 Check, Sheet 1, large print",96,96 97 98 106 107,private folder,student,For the students who use large print. courses/math-grade-5/u07-1/unit-check-one-large.md,yes 97
 "Board Drawings, Section 7.2",97,97 99 100 101,teacher folder,teacher,"1 copy, two sides. The finished drawings for Teach on days 97, 99, 100 and 101, to copy onto the board step by step. courses/math-grade-5/u07-2/board-drawings.md",no
 Shade and Count,97,97,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-2/shade-and-count.md",no
 "Same Fact, New Unit",98,98,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-2/same-fact-new-unit.md",no
@@ -348,3 +348,21 @@ Parts of a Product,99,99,math folder,student,"30 copies, two sides. courses/math
 "Exit slip, day 100",100,100 101,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-2/exit-100.md",no
 "Exit slip, day 101",101,101 102,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-2/exit-101.md",no
 "Exit slip, day 100, large print",100,100,class folder,class,"2 copies, one side, for students who use large print. courses/math-grade-5/u07-2/exit-100-large.md",no
+"Board Drawings, Section 7.3",102,102 103 104 105,teacher folder,teacher,"1 copy, two sides. The finished drawings for Teach on days 102 to 105, to copy onto the board step by step. courses/math-grade-5/u07-3/board-drawings.md",no
+"Scrap paper, days 102 to 107",102,102 103 104 105 107,math shelf,class,"For the warm-ups, the partner work and the new problems, one or two sheets each a day. No kit: the back of a used page.",no
+Count the Groups,102,102,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/count-the-groups.md",no
+Groups in a Whole,103,103,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/groups-in-a-whole.md",no
+"Exit slip, day 102",102,102 103,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-3/exit-102.md",no
+"Exit slip, day 103",103,103 104,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-3/exit-103.md",no
+"Exit slip, day 104",104,104 105,class folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-3/exit-104.md",no
+"Exit slip, day 105",105,105 106 107,unit folder,student,"15 pages, two slips to a page. courses/math-grade-5/u07-3/exit-105.md",no
+"Unit 7 Check, Sheet 2",105,105 106 107,private folder,student,"30 copies, two sides. Returned with dots on day 106, and scored on days 106 and 107. courses/math-grade-5/u07-3/unit-check-two.md",yes 106
+"Unit 7 Check, Sheet 2, large print",105,105 106 107,private folder,student,For the students who use large print. courses/math-grade-5/u07-3/unit-check-two-large.md,yes 106
+"Unit 7 Check, Sheet 3",106,106 107,private folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/unit-check-three.md",no
+"Unit 7 Check, Sheet 3, large print",106,106 107,private folder,student,For the students who use large print. courses/math-grade-5/u07-3/unit-check-three-large.md,no
+Unit 7 folder,106,106 107,teacher desk,student,One private folder each. It holds Sheets 1 to 3 of the unit check and the day 105 exit slip. No kit: a sheet of paper folded in half.,no
+"Exit sheet, day 107",107,107,unit folder,student,"30 copies, two sides, one sheet each. It is used again for the response on day 109. courses/math-grade-5/u07-3/exit-107.md",no
+"Repair Boxes, day 107",107,107,unit folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/repair-boxes.md",no
+"Board Page, Day 107",107,107,teacher folder,teacher,"One copy, two sides, to show or to copy on the board. It has the task for students with nothing to repair and the five new problems, and no answers. courses/math-grade-5/u07-3/board-day-107.md",no
+"Board Key, Day 107",107,107,teacher folder,teacher,"One copy, one side. Project it, or copy it on the board in large print. Cover each row, and uncover one answer at a time. No one sees it before the check is done. courses/math-grade-5/u07-3/key-board-day-107.md",no
+Equal Shares sheet,104,104,math folder,student,"30 copies, two sides. courses/math-grade-5/u07-3/equal-shares.md",no

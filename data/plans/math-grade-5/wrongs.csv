@@ -927,3 +927,129 @@ s07-X101,"1118, or a sum from whole-number side labels",,,E,Gives the wrong plac
 s07-X101,Only 4.3 and 2.6 on the sides,,,,No letter. The rectangle is not split.
 s07-X101,8.18 with no products shown,4*2+F(3;10)*F(6;10),8.18,,No letter. Two parts are left out.
 s07-X101,13.8,2*(F(43;10)+F(26;10)),13.8,,No letter. It is the distance around.
+s07-X102,100 groups in one whole,,,E,Gives the wrong place unit.
+s07-X102,0.5 or 0.05,5*F(1;10),0.5,D,Multiplies in place of dividing.
+s07-X102,"5, 50 or 5,000 for 5 ÷ 0.01, or 5 or 500 for 5 ÷ 0.1",,,E,Gives the wrong place unit.
+s07-X102,"5 ÷ 0.1 or its answer is greater, with any reason",,,D,Reads a bigger group as a bigger count.
+s07-X102,The number 10 with no drawing,,,,No letter. The slip asks for a drawing.
+s07-X102,One group of 0.1 alone,,,,No letter. The slip asks for all the groups.
+s07-X102,500 is more than 50,,,,No letter. It repeats the answer.
+s07-X102,More hundredths fit,,,,No letter. It repeats the answer.
+s07-X103,"4.5, or 45 when (a) does not show five groups",9*F(5;10),4.5,D,Multiplies in place of dividing.
+s07-X103,"1.8, 180 or 0.18",,,E,Gives the wrong place unit.
+s07-X103,"9 × 0.5, or half of 9, for the reason",,,D,Multiplies in place of dividing.
+s07-X103,9 is 90 hundredths,,,E,Gives the wrong place unit.
+s07-X103,Ten tenths with no groups shown,,,,No letter. The groups must show.
+s07-X103,Five groups,,,,No letter. The groups are not 0.5 each.
+s07-X103,"2, for one whole only",,,,No letter. It counts only one whole.
+s07-X103,18 groups of 0.5 fit in 9,,,,No letter. It repeats the answer.
+s07-X103,"18 × 0.5 = 9 alone, for the reason",,,,No letter. It is a check.
+s07-X103,"0.5 is small, so more fit",,,,No letter. It does not show the count.
+s07-X103,I moved the point,,,,No letter. It does not show the count.
+s07-X104,"25.2, 252 or 0.252",,,E,Gives the wrong place unit.
+s07-X104,22.68,F(756;100)*3,22.68,,No letter. It multiplies.
+s07-X104,Groups with no labels,,,,No letter. The slip asks for labels.
+s07-X104,One label for three groups,,,,No letter. The slip asks for a label on each group.
+s07-X104,Labels that are not equal,,,,No letter. The groups must be equal.
+s07-X104,25.2 × 3 = 7.56,F(252;10)*3,75.6,,No letter. It is not true.
+s07-X104,"7.56 × 3 = 22.68, for the check",,,,No letter. It does not multiply the answer.
+s07-X104,"An addition or a division, for the check",,,,No letter. The slip asks for a multiplication equation.
+s07-X105,0.0348,F(348;100)*F(1;100),0.0348,D,Multiplies in place of dividing.
+s07-X105,"34.8, 3,480, 3.48 or 0.348",,,E,Gives the wrong place unit.
+s07-X105,"348 tenths, or 10 hundredths in each whole",,,E,Gives the wrong place unit.
+s07-X105,"3.48 × 0.01, for the reason",,,D,Multiplies in place of dividing.
+s07-X105,348 groups of 0.01 fit in 3.48,,,,"No letter. It repeats the answer, and shows neither."
+s07-X105,I moved the point two places,,,,No letter. It does not show the count.
+s07-X105,"0.01 is one hundredth, or 0.01 is 1/100",,,,No letter. It does not show the count.
+s07-X105,"Hundredths are small, so many fit",,,,No letter. It does not show the count.
+s07-X105,34.8 × 0.01 = 3.48,F(348;10)*F(1;100),0.348,,No letter. It is not true.
+s07-X105,"3.48 × 100 = 348, for the check",,,,No letter. It does not multiply the answer.
+s07-X105,"A division, for the check",,,,No letter. The slip asks for a multiplication equation.
+s07-X107a,6.01,F(573;100)+F(28;100),6.01,A,Lines up the last digits.
+s07-X107a,7.53 or 7.153,,,H,Leaves out the new unit.
+s07-X107a,85.3,,,E,Gives the wrong place unit.
+s07-X107a,Ten tenths for one ten,,,E,Gives the wrong place unit.
+s07-X107a,Ten hundredths for one tenth,,,A,Lines up the last digits.
+s07-X107a,I carried the 1,,,,No letter. It names no place unit.
+s07-X107b,11.71,F(804;100)+F(367;100),11.71,J,"Takes a part for the total, or the total for a part."
+s07-X107b,5.63,,,B,Takes the smaller digit from the larger.
+s07-X107b,"5.37, 4.47 or 5.47",,,I,Does not lower the place that was opened.
+s07-X107b,43.7,,,E,Gives the wrong place unit.
+s07-X107b,One tenth for ten ones,,,E,Gives the wrong place unit.
+s07-X107b,One of the two trades alone,,,,No letter. The page asks for each trade.
+s07-X107c,4.8,,,C,Calls a tenth times a tenth a tenth.
+s07-X107c,48 or 0.048,,,E,Gives the wrong place unit.
+s07-X107c,"Yes, with any reason",,,F,Says that multiplying always makes more.
+s07-X107c,1.4,F(8;10)+F(6;10),1.4,,No letter. It adds.
+s07-X107c,No alone,,,,No letter. The page asks how you know.
+s07-X107c,Multiplying decimals makes less,,,,No letter. It is not always true.
+s07-X107c,0.6 is less than 0.8,,,,No letter. It does not tell why.
+s07-X107c,"0.6 is a decimal, not a whole number",,,,No letter. It does not show a size less than 1.
+s07-X107c,Tenths times tenths make hundredths,,,,No letter. It does not tell why.
+s07-X107d,"1.6, or 16 when (a) does not show two groups",8*F(2;10),1.6,D,Multiplies in place of dividing.
+s07-X107d,"4, 400 or 0.4",,,E,Gives the wrong place unit.
+s07-X107d,"8 × 0.2 or 8 × 2, for the reason",,,D,Multiplies in place of dividing.
+s07-X107d,8 is 80 hundredths,,,E,Gives the wrong place unit.
+s07-X107d,Ten tenths with no groups shown,,,,No letter. The groups must show.
+s07-X107d,Two groups,,,,No letter. The groups are not 0.2 each.
+s07-X107d,"5, for one whole only",,,,No letter. It counts only one whole.
+s07-X107d,40 groups of 0.2 fit in 8,,,,No letter. It repeats the answer.
+s07-X107d,"40 × 0.2 = 8 alone, for the reason",,,,No letter. It is a check.
+s07-X107d,"0.2 is small, so more fit",,,,No letter. It does not show the count.
+s07-X107d,I moved the point,,,,No letter. It does not show the count.
+s07-X107e,"16.8, 168 or 0.168",,,E,Gives the wrong place unit.
+s07-X107e,26.88,F(672;100)*4,26.88,,No letter. It multiplies.
+s07-X107e,16.8 × 4 = 6.72,F(168;10)*4,67.2,,No letter. It is not true.
+s07-X107e,"168 × 4 = 672, after an answer of 1.68",,,,No letter. It names no place unit.
+s07-X107e,"An addition or a division, for the check",,,,No letter. The page asks for a multiplication equation.
+s07-E3a,2.16,,,,No letter. The exact answer is not an estimate.
+s07-E3a,2 with no numbers,,,,No letter. The easier numbers are missing.
+s07-E3a,800 ÷ 4 = 200,,,,No letter. It names no place unit.
+s07-E3b,"21.6, 216 or 0.216",,,E,Gives the wrong place unit.
+s07-E3b,34.56,F(864;100)*4,34.56,,No letter. It multiplies.
+s07-E3c,21.6 × 4 = 8.64,F(216;10)*4,86.4,,No letter. It is not true.
+s07-E3c,"216 × 4 = 864, after an answer of 2.16",,,,No letter. It names no place unit.
+s07-E3c,2 × 4 = 8,,,,"No letter. It uses the estimate, not the answer."
+s07-E3c,8.64 × 4 = 34.56,,,,No letter. It does not multiply the answer.
+s07-E3c,An addition or a division,,,,No letter. The sheet asks for a multiplication equation.
+s07-E4a,The number 5 with no drawing,,,,No letter. The sheet asks for a drawing.
+s07-E4a,Ten tenths with no groups shown,,,,No letter. The groups must show.
+s07-E4a,Two groups,,,,No letter. The groups are not 0.2 each.
+s07-E4b,"1.4, or 14 when (a) does not show two groups",7*F(2;10),1.4,D,Multiplies in place of dividing.
+s07-E4b,"3.5, 350 or 0.35",,,E,Gives the wrong place unit.
+s07-E4b,"5, for one whole only",,,,No letter. It counts only one whole.
+s07-E4c,7 × 0.2 or 7 × 2,,,D,Multiplies in place of dividing.
+s07-E4c,7 is 70 hundredths,,,E,Gives the wrong place unit.
+s07-E4c,35 groups of 0.2 fit in 7,,,,No letter. It repeats the answer.
+s07-E4c,35 × 0.2 = 7 alone,,,,No letter. It is a check.
+s07-E4c,"0.2 is small, so more fit",,,,No letter. It does not show the count.
+s07-E4c,I moved the point,,,,No letter. It does not show the count.
+s07-E5a,4.32,,,,No letter. The exact answer is not an estimate.
+s07-E5a,6 with no numbers,,,,No letter. The easier numbers are missing.
+s07-E5b,"Whole numbers for the tenths, such as 7 for 0.7 or 20 and 7 for 2.7, not marked as tenths",,,E,Gives the wrong place unit.
+s07-E5b,Only 2.7 and 1.6 on the sides,,,,No letter. The rectangle is not split.
+s07-E5b,No side labels,,,,No letter. The sheet asks for labels.
+s07-E5c,4.2 for 0.7 × 0.6,,,C,Calls a tenth times a tenth a tenth.
+s07-E5c,"12 for 1.2, 7 for 0.7 or 42 for 0.42",,,E,Gives the wrong place unit.
+s07-E5c,One missing product,,,,No letter. The sheet asks for the product in each part.
+s07-E5d,"43.2, or 8.1 with no product shown for 0.7 × 0.6",,,C,Calls a tenth times a tenth a tenth.
+s07-E5d,3.32,,,H,Leaves out the new unit.
+s07-E5d,8.1 with 0.42 in its part,,,A,Lines up the last digits.
+s07-E5d,"432 or 0.432, or a sum from whole-number side labels",,,E,Gives the wrong place unit.
+s07-E5d,2.42 with no products shown,2+F(42;100),2.42,,No letter. Two parts are left out.
+s07-E5e,"Tenths, with any reason",,,C,Calls a tenth times a tenth a tenth.
+s07-E5e,Hundreds,,,E,Gives the wrong place unit.
+s07-E5e,Hundredths alone,,,,No letter. The sheet asks how you know.
+s07-E5e,There are two digits after the point,,,,No letter. It does not show a 100.
+s07-E5e,"0.7 × 0.6 = 0.42, for the reason",,,,No letter. It does not show a 100.
+s07-E5e,It is 42 hundredths,,,,No letter. It does not show a 100.
+s07-E5e,"7 × 6 = 42 small squares, with no 100",,,,No letter. It does not show a 100.
+s07-E6a,"Yes, with any reason",,,F,Says that multiplying always makes more.
+s07-E6a,No alone,,,,No letter. The sheet asks how you know.
+s07-E6a,Multiplying decimals makes less,,,,No letter. It is not always true.
+s07-E6a,0.7 is less than 0.9,,,,No letter. It does not tell why.
+s07-E6a,"0.7 is a decimal, not a whole number",,,,No letter. It does not show a size less than 1.
+s07-E6a,Tenths times tenths make hundredths,,,,No letter. It does not tell why.
+s07-E6b,6.3,,,C,Calls a tenth times a tenth a tenth.
+s07-E6b,63 or 0.063,,,E,Gives the wrong place unit.
+s07-E6b,1.6,F(7;10)+F(9;10),1.6,,No letter. It adds.
