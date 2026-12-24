@@ -83,7 +83,7 @@ A student away for both writing days writes the explanation first. The scene can
 
 ## If your year is short
 
-Day 102 can fold into day 103. Keep the ticket from day 101 and the rereading in partners, and let the four spellings go home. All the comments then go back on day 103, so on the evening of day 101 read 10 explanations and 10 scenes, about 22 minutes, and read the other 20 scenes in class on day 103, while students change the sentence in the explanation first.
+Day 102 can fold into day 103. Keep the ticket from day 101, five minutes of the spellings and the rereading in partners. All the comments then go back on day 103, so on the evening of day 101 read 10 explanations and 10 scenes, about 22 minutes, and read the other 20 scenes in class on day 103, while students change the sentence in the explanation first.
 
 ## Words that need care
 
