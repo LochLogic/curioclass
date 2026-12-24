@@ -17,7 +17,7 @@ Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against
 | **3.** **they; we.** The verb may be mended too. 2 for both, 1 for one. |
 | **4.** **Mr. Dunn told Mr. Pike that Mr. Pike had left his lantern at the river.** Accept Mr. Dunn's exact words: “You left your lantern at the river.” 2 when it can only be Mr. Pike, 0 when it could still be either man. |
 | **5.** **Me and Rafe; been.** *Me* alone counts as much as *Me and Rafe*. 2 for both, 1 for one. Accept *a month now* as an extra. |
-| **6.** **Rafe and I have been here for a month.** 2 for *Rafe and I* and *have been*, 1 for one. |
+| **6.** **Rafe and I have been here for a month.** *A month now* may stay. 2 for *Rafe and I* and *have been*, 1 for one. |
 
 | **Paragraph leaf** |
 |---|

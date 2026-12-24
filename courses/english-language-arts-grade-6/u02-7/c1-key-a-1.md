@@ -26,7 +26,7 @@ Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against
 | **Third leaf** |
 |---|
 | **8.** **B, paragraph 1.** 2 for both parts, 1 for the letter alone. |
-| **9.** **C, paragraph 2.** It says that rain may fall far away and rush down. Paragraph 3 only tells what the crew does. 2 for both parts, 1 for the letter alone. |
+| **9.** **C, paragraph 2.** It says that rain may fall far away and rush down. Paragraph 3 tells what the crew does, and not that the water comes down. 2 for both parts, 1 for the letter alone. |
 | **10.** Says that floods differ in how much notice they give; says that a plan has to fit; keeps opinion out. **Like this:** Some floods come long after the snow falls, and others within six hours. Two invented towns show that each needs its own plan. 2 for all three, 1 for one or two. |
 
 | **Fourth leaf** |

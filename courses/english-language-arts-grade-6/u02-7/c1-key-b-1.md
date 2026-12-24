@@ -26,8 +26,8 @@ Write 2, 1 or 0 on the record. Give 0 when the answer is missing or goes against
 | **Third leaf** |
 |---|
 | **8.** **D, paragraph 2.** 2 for both parts, 1 for the letter alone. |
-| **9.** **B, paragraph 1.** It says that soil takes in rain and that hard surfaces do not. Accept 4, where the steps next door stay dry. Paragraph 3 only tells what the council did. 2 for both parts, 1 for the letter alone. |
-| **10.** Says that the ground changes what rain does; says how the two towns differ; keeps opinion out. **Like this:** Hard or steep ground sends rain away fast, and deep soil takes some in. Two invented towns show how the same rain can bring different trouble. 2 for all three, 1 for one or two. |
+| **9.** **B, paragraph 1.** It says that soil takes in rain and that hard surfaces do not. Accept 3, where the council thinks about the houses next door, or 4, where the steps next door stay dry. 2 for both parts, 1 for the letter alone. |
+| **10.** Says that the ground changes what rain does; says how the two towns differ, or that the same rain can bring different trouble in different places; keeps opinion out. **Like this:** Hard or steep ground sends rain away fast, and deep soil takes some in. Two invented towns show how the same rain can bring different trouble. 2 for all three, 1 for one or two. |
 
 | **Fourth leaf** |
 |---|
