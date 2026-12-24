@@ -27,4 +27,4 @@ teacher_note: Form B, second card. Reserve: keep it sealed for a student who mis
 **From a National Weather Service news page about winter weather**
 
 - Trees and power lines are in danger once the ice on them is a quarter inch thick.
-- On a windy day, less ice can do it.
+- On a windy day, less ice is enough.

@@ -21,9 +21,9 @@ Read it once, then give eight scores: 2 when it is all there, 1 when it is partl
 | **Reader** (W.6.4) | a nine-year-old who has never seen it could follow | one step that the reader would have to ask about |
 | **Source** (W.6.9b) | says where one true fact comes from | names a source, and no fact goes with it |
 
-“The explainer,” “the guide,” “the fact notes” or “the National Weather Service” counts as a source. A whole sentence copied without quotation marks is not a fact for score b.
+“The explainer,” “the guide,” “the fact notes” or “the National Weather Service” counts as a source. A long sentence copied without quotation marks is not a fact for score b.
 
-**True facts, form A.** It finds how high a cloud's base is. It points straight up and sends a pulse of laser light. The cloud scatters light back, and a longer trip means a higher cloud. It misses clouds off to one side. Rain and fog make it hard to read. It reports clouds up to 12,000 feet, with a new sample every 30 seconds. The five fact notes.
+**True facts, form A.** It finds how high a cloud's base is. It points straight up and sends a pulse of laser light. The cloud scatters light back, and a longer trip means a higher cloud. It misses clouds off to one side. Rain and fog make it hard to read. All five fact notes.
 
 **True facts, form B.** It notices ice from freezing rain. A small rod vibrates. Ice makes it heavier and slower, and a bigger change means thicker ice. It checks every second, and heats the rod clean. It knows only its own rod, and gives no reading while it heats. Wet snow can stick to it. All five fact notes.
 
@@ -32,14 +32,15 @@ Read it once, then give eight scores: 2 when it is all there, 1 when it is partl
 | Cue | It means | Next move on day 160 |
 |---|---|---|
 | Name it? | the name comes late, or the order jumps (error U) | open with its name and what it does |
+| Own words? | long sentences are copied (error M) | say it with the sources turned over |
 | Facts? | one of the three jobs is missing, or a fact is wrong (error V) | go back to the paragraph that tells it |
 | Source? | no fact has a source (error V) | add “The guide says” or “The fact notes say” |
 | Exact word? | a word is used and never explained (error II) | add a few plain words right after it |
-| Link? | the ideas sit side by side (error W) | ask how the two fit, then choose the word |
+| Link? | the ideas sit side by side (error W) | ask how the two ideas fit |
 | Voice? | a line chats, sells or jokes (error X) | say it to the reader as a fact |
 | Ending? | it stops, or starts something new (error Y) | say what the reader now knows |
-| Reader? | a new reader would have to ask (error Z) | answer that question on the page |
+| Reader? | a new reader would ask (error Z) | answer that on the page |
 
 All 2s? Write “Vary?” That student joins two short sentences, or splits a long one.
 
-**A clear copy might say:** “A ceilometer is an instrument that finds out how high the bottom of a cloud is. (That's its base.) It points straight up and sends out a pulse, which is a very short flash of laser light. When the light hits a cloud, some of it comes back, and the ceilometer times the trip. A longer trip means a higher cloud. The fact notes say that it takes a new sample every 30 seconds. So it knows one patch of sky, but it can't see clouds off to the side.”
+**A clear copy might say:** “A ceilometer is an instrument that finds out how high the bottom of a cloud is. It points straight up and sends out a pulse, which is a very short flash of laser light. When the light hits a cloud, some of it comes back, and the ceilometer times the trip. A longer trip means a higher cloud. The fact notes say that it takes a new sample every 30 seconds. So it knows one patch of sky, but it can't see clouds off to the side.”
