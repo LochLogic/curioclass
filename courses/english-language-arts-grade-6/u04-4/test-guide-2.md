@@ -12,7 +12,7 @@ Give 2 when every look-for is there, 1 when some are, and 0 when none is or the 
 
 | **Sheet 3** |
 |---|
-| **5.** Two rows, each with three boxes. **impression:** im-PRESH-un; a printed mark or copy; noun. **transcription:** tran-SKRIP-shun; a written copy; noun. Give 2 when both rows are right, and 1 when at least one box is. For the sound, copying the entry in any letters is enough. The strong part needn't be marked. “An idea about someone” is the other meaning on the card (error E). If there was no screen, mark the first row only and write “digital still to do.” |
+| **5.** Two rows, each with three boxes. **impression:** im-PRESH-un; a printed mark or copy; noun. **transcription:** tran-SKRIP-shun; a written copy; noun. Give 2 when both rows are right, and 1 when at least one box is. For the sound, the spelling from the entry is enough, with or without the capitals. “An idea about someone” is the other meaning on the card (error E). If there was no screen, mark the first row only and write “digital still to do.” |
 | **6.** For each word, puts something from the entry or the chapter beside the first meaning, and says whether it stays or changes. Give 2 for both words, and 1 for one. **Like this:** I put “a picture.” The card says it's made by pressure, so I'd add that. I put “writing it again,” and the entry says a written copy, so I keep it. A wrong first meaning can earn 2 here. “I was right,” with nothing beside it, earns 0 (error F). |
 
 | **Sheet 4** |
