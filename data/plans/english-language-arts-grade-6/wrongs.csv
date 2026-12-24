@@ -1072,3 +1072,43 @@ s06-P4b,My log is full.,,,G,Ask for one thing that happened in one of them.
 s06-Q156b,I finished all nine pieces.,,,G,That’s a full folder. Ask for a line that shows a skill.
 s06-Q156d,A selection is a vote.,,,H,"Put it in the line. Ask who chose, and what was chosen."
 s06-X156b,I don’t have any. My folder’s full.,,,G,Pick a line that somebody could read two ways.
+sC-A157a,Somebody hung a curtain across the street.,,,CC,The figure is taken as something real.
+sC-A157b,They both mean that you can see them.,,,DD,"The shared meaning is given, and no feeling."
+sC-A157c,They’re both in the story.,,,EE,The link between the words isn’t named.
+sC-A157d,"It’s the same, they still walk.",,,DD,The change in movement and in tone is missed.
+sC-A157e,It’s the middle stanza.,,,FF,"The stanza is placed, and its work isn’t told."
+sC-A157f,The umbrella is broken.,,,FF,"An event is told, and no idea that it helps to build."
+sC-A157g,It’s told with *I*.,,,GG,"The word I is named, and no view."
+sC-A157h,Both are about an umbrella.,,,HH,The comparison stops at the topic.
+sC-A157i,I liked the umbrella better.,,,V,No detail from either text.
+sC-A157j,"A first sentence, and nothing after it.",,,Y,The paragraph stops short.
+sC-A158a,A ceilometer is used at airports.,,,V,"Only one fact, and none of the three jobs."
+sC-A158b,It goes up and comes back and then it knows.,,,U,"No name, and nobody can tell what goes up."
+sC-A158c,It takes a picture of the clouds.,,,A,A fact is misread. The instrument times light.
+sC-A158d,I read it somewhere.,,,V,No source that a reader could find.
+sC-A158e,It has a laser and it is on the ground and it is at airports.,,,W,The ideas sit side by side.
+sC-A158f,It uses a pulse and a base.,,,II,"The words are used, and never explained."
+sC-A158g,"You have GOT to see this thing, it’s awesome!",,,X,The line sells the instrument.
+sC-A158h,That’s all I know.,,,Y,"It stops, and nothing follows."
+sC-A158i,It does the thing with the light.,,,Z,A new reader would ask what thing.
+sC-P159w,"I don’t know, ask someone.",,,BB,"The question is dropped, and the text is never opened."
+sC-P159r,The roof one.,,,DD,"No word, and nothing about how it sounds."
+sC-P159a,"The first answer again, copied neatly.",,,M,Copying is taken for revising.
+sC-P159o,The river rose and also the path was closed.,,,W,The link doesn’t show the cause.
+sC-P159b,A E B D C,,,U,The bubble comes before anybody knows what it is in.
+sC-P159c,"A hammer is useful, too.",,,Y,The ending starts something new.
+sC-X159a,The gate is a dragon.,,,CC,The figure is taken as something real.
+sC-X159a,The storyteller is scared of the gate.,,,GG,Only one end of the change is there.
+sC-X159b,"It has marks, and you look at it.",,,Z,A new reader wouldn’t know what it is.
+sC-P160o,"The same words, written darker.",,,M,Copying is taken for revising.
+sC-P160h,I like stories and facts.,,,V,No line from a page.
+sC-P160a,"The first part again, copied neatly.",,,M,Copying is taken for revising.
+sC-P160b,"It points up, it sends light, it is on the ground, it is at airports.",,,W,The ideas are strung together with commas.
+sC-P160c,"The explanation is calm, and the new line shouts.",,,X,The voice changes in the middle.
+sC-P160d,All of them are good.,,,V,No piece and no line.
+sC-P160e,I got better at writing.,,,V,Nothing on a page shows it.
+sC-P160f,Be better.,,,V,Nobody could tell when it was done.
+sC-P160i,Goal: talk.,,,BB,Nobody could tell whether it was met.
+sC-P160j,Do you like it?,,,BB,No page could answer it.
+sC-X160a,They were all nice.,,,AA,Nobody’s idea is said back.
+sC-X160b,I’ll remember all of it.,,,V,No line is named.
