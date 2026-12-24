@@ -32,3 +32,6 @@ code,part,verb,text,stretch,unit
 5.NF.B.7b,c,explain,the quotient with the relationship between multiplication and division,4,4.2
 5.NF.B.7c,a,solve,"real world problems with both types of division, using visual fraction models and equations",4,4.2
 5.NF.B.6,a,solve,"real world problems that multiply fractions and mixed numbers, using visual fraction models or equations",4,4.3
+5.NBT.B.5,a,multiply,"multi-digit whole numbers fluently, using the standard algorithm",5,5.2
+5.NBT.B.6,a,find,"whole-number quotients with up to four-digit dividends and two-digit divisors, using place value, properties, or multiplication and division together",5,5.3
+5.NBT.B.6,b,illustrate and explain,"the calculation with equations, rectangular arrays or area models",5,5.4
