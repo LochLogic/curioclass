@@ -26,22 +26,24 @@ The next Codex push is planned and waits for that word (2026-12-24):
 
 The final reader is never the writer.
 
-**Newest: the evening of 2026-12-23.** Every unit plan in the active subjects (1,228) has a passed final read; what is
-left is 16 American Sign Language and 16 Spanish plans, shelved with world languages. One landing carries the eight
-closed grades, ELA 6 unit 3 and days 59 to 62, science 8 unit 2, math 5 units 1 and 2, World Geography I whole, World
-History I unit 3 and the arts signings. Being written on the threads: ELA 6 unit 4, science 8 unit 3, math 5 unit 3 and
-US History I unit 5. The arts thread is finished. Before a landing, also run `scripts/print_check.py` on the changed
-pages and the gate's shared checks; two pull requests failed on these.
+**Restart here (2026-12-24, afternoon).** Every unit plan in the active subjects has a passed final read, math 5 unit 8
+last; what is left is American Sign Language and Spanish, shelved. All grade closes are done except grades still being
+written. No thread is running. Every finished piece is landed or in PRs #1945, #1946 and the records PR after them.
 
-**Newest first: the afternoon of 2026-12-23.** The last of the weekly pool went to finishing started units. Landed: science 8
-unit 1 whole (PR #1901), math 4's lighter marking and the social studies 5 exit pages (PR #1900), visual arts 16 to 18
-(signed), and ELA 6 units 2 and 3 whole and science 8 unit 2 whole. The Dashboard now shows every written section, and a
-grade close is green only when its sample read passed: only math 2 is still red, and its unit 1 is held for the teacher reader (L213, L272). The other eleven red grades closed 2026-12-23, each on a fresh sample. Five threads run
-now (English, math, science, social studies, arts), each on its own lead/r2-* branch: ELA 6 days 59 to 62 and unit 4, math 5 unit 1,
-science 8 unit 3, World History I, and lighter marking in the older visual arts plans. Finished pieces wait in _scratch/run2-2026-12-23/ready.
-They stop at half the weekly pool or 22:00 on 2026-12-24. Where the night notes below differ, this paragraph and later.csv win.
+| Course | Written and read | Next |
+|---|---|---|
+| Math 5 | days 1 to 109 | day 110 |
+| ELA 6 | all 160 days, closed | ELA 7, texts chosen, no days yet |
+| Science 8 | units 1 to 4 on main; section 5.1 (days 105 to 110) on lead/land-next12 | day 111; unit 5 lands whole |
+| World History I | units 1 to 3 (days 1 to 46) | unit 4, day 47 |
+| US History I | unit 5 only (days 72 to 92) | units 1 to 4 (days 1 to 71), then unit 6 |
 
-**Restart here (written 2026-12-23, 02:13 MST).** The night run stopped on purpose near the end of the weekly pool. The
+- **Next:** the Codex push, on Lemay's word (link above). Claude reads beside it until its pool is at 92 percent.
+- **Still closed until Lemay's word:** tool building (needs an approved design), public course release, anything sent or spent.
+- **Parked work:** data/plans/later.csv, newest rows L272 to L300.
+- **Before a landing** also run `scripts/print_check.py` on the changed pages and the gate's shared checks.
+
+**Earlier: the night of 2026-12-22 (written 2026-12-23, 02:13 MST).** Where this differs from the block above, that one wins. The night run stopped on purpose near the end of the weekly pool. The
 pool resets 2026-12-29 at 13:00 MST, or when Lemay uses the manual reset. In the morning, in order:
 
 1. Look at the open pull requests and at main's last gate and deploy. The night's last content
