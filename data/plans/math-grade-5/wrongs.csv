@@ -105,6 +105,7 @@ s02-E2b,"5/8, with no unit",,,C,The whole is not named.
 s02-E2c1,1 and 2,,,F,"The share is less than 1. If the student’s own share is 8/5, this pair fits it and counts."
 s02-E2c2,No reason about the two numbers,,,F,The share is not compared with whole numbers.
 s02-E3a1,6 ÷ 17 = 6/17,F(6;17),6/17,A,Turns the amount and the groups around.
+s02-E3a1,"17 ÷ 6 = 2, with 5 left over",,,G,The last 5 kilograms are not shared.
 s02-E3a2,2 5/17 kilograms,2+F(5;17),2 5/17,B,Uses the total as the denominator.
 s02-E3a2,2 with 5 left over,,,G,The last 5 kilograms are not shared.
 s02-E3a2,17/6 kilograms,,,B,The mixed number is not given.

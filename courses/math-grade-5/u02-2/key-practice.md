@@ -29,7 +29,7 @@ For the teacher only. Show the answers after students have tried the work. Accep
 
 - In class, read item 1 and the drawing in item 2. After class, read the reasons in 2(c) and 3(c) and the check in 3(b). Do not mark the short answers.
 - Write 2 or 0 for each part you read, with an error letter beside each 0. On the paper, circle each part that is 0 or blank.
-- **1(a).** a ÷ b = a/b, with a reason for any numbers: each person takes one equal part from every whole. A for b/a. H for one example.
+- **1(a).** a ÷ b = a/b, with a reason for any numbers: each person takes one equal part from every whole, or b shares of a/b make a. A for b/a. H for one example.
 - **1(b).** The shares together use every part of every whole, so they make the a wholes. H for one example.
 - **2(a).** 5 meters shared by 8 people, with equal total amounts and one share marked. D for unequal amounts. C for a label that says 5/8 of all the ribbon. A for 8 meters and 5 people.
 - **2(c), the reason.** Such as “5/8 is less than 8 eighths.” F if no true reason is given.
