@@ -25,7 +25,7 @@ A muscle is made of long, thin cells. It can be larger in two ways: it can have 
 | 109 | feed and pens | birth, sorting |
 | 110 | birth | sorting, the parents of the cattle |
 
-**Words.** Say Groups 1, 2 and 3, and “something passed on from the parents.” Nobody calls the cattle abnormal or better. Do not use or ask for “gene,” “chromosome” or “protein” yet.
+**Words.** Say Groups 1, 2 and 3, and “something passed on from the parents.” Nobody calls the cattle abnormal or better. Do not use or ask for “gene,” “chromosome” or “protein” yet. One exception: on day 109, protein is a part of the feed.
 
 **People.** We keep people out of our records, and we do not compare people here. Day 105 gives the words. No reason is asked.
 
@@ -42,7 +42,7 @@ A muscle is made of long, thin cells. It can be larger in two ways: it can have 
 
 ## Where the numbers come from
 
-The groups and the cell numbers come from a federal cattle study, 2002. The whole muscle was measured some months before the cells, so do not work out a total number of cells. The tava plants, the mint and every exit case are invented for practice.
+The groups and the cell numbers come from a federal cattle study, 2002. The whole muscle was measured some months before the cells, so do not work out a total number of cells. The plants, dogs, sheep, caterpillars, goats, lambs and every exit case are invented for practice.
 
 ## Late work of unit 4
 
@@ -67,6 +67,9 @@ Nobody writes a late exit ticket. The case is read with its answer, in the next 
 - **Day 105.** On day 106, an adult reads the rule on people, and the student looks at the drawings in the Warm-up. After a readiness page, this comes in the first two minutes of On your own. The student makes the first model there, and leaves out the two explanations.
 - **Day 106.** The two rounds go home on the page, with answers. In On your own on day 107, the student writes one explanation before the two boxes.
 - **Day 107.** On day 108, a partner shows the cell sheet in the first two minutes of Partners. The student writes one question for the board.
+- **Day 108.** On day 109, the student reads the muscle table in the Warm-up, and copies the two predictions in Launch.
+- **Day 109.** On day 110, the student reads the finished goat table in Share. In On your own, help to add the arrows for food and exercise.
+- **Day 110.** On day 111, in On your own, the student reads the birth record and adds it to the model. Hand back the unit 4 papers at the desk.
 - **Two days in a row.** The first model comes first, on the first day back. The other pages go home, with answers.
 
 ## After class
