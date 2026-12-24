@@ -87,18 +87,19 @@ world-history-i,u01-2,7,text,"Sogdian letters, about 313, with Miwnay's letter",
 world-history-i,u01-2,8,case,"Rome's invasion of the Parthian lands, 116, from Dio",day 8; people at the point of the arrow; new,written,
 world-history-i,u01-2,9,case,"Srivijaya on Sumatra, 600s to before 1000",day 9; the sea route weighed against the land around it; brought back on days 13 and 34,written,
 world-history-i,u01-2,10,case,"three networks with dates: land roads, monsoon sea lanes, steppe routes",day 10; peoples counted; who traveled by force,written,
-world-history-i,u01-3,,term,"origin (who made a source, when and where)",day 11; new as one of the five checks,planned,yes
-world-history-i,u01-3,,term,authority (how the maker of a source could know),day 11; new,planned,yes
-world-history-i,u01-3,,term,"structure (what kind of thing a source is, how it is put together, and what it leaves out)",day 11; new,planned,yes
-world-history-i,u01-3,,term,"context (what was happening when a source was made, and who it was for)",day 11; new,planned,yes
-world-history-i,u01-3,,term,"support, or corroboration (what else agrees or disagrees with a source)",day 11; new,planned,yes
-world-history-i,u01-3,,term,"counterclaim (the other side's claim, with its best evidence)",day 13; brought back from grade 8; used again on day 36,planned,yes
-world-history-i,u01-3,,model,"five source checks: origin, authority, structure, context and support, each with the question of who is left out",days 11 and 12; asked again on day 14; brought back in unit 3,planned,
-world-history-i,u01-3,,skill,say what a one-sided source is still good evidence for: a source shows what its writer believes,day 12; asked again on day 14; brought back on day 35,planned,
-world-history-i,u01-3,,skill,"choose evidence from different views with a reason, and answer one counterclaim in a claim paragraph",day 13; scored whole; brought back on day 36,planned,
-world-history-i,u01-3,,text,"Yijing's own account of Srivijaya, 671 and by 692",day 11; the first source for the five checks; brings back day 9,planned,
-world-history-i,u01-3,,case,"the Han history on Parthia, read as evidence of what Han officials believed",day 12; brings back day 2,planned,
-world-history-i,u01-3,,case,"four sources: the port guide on Rhapta, the army map on silk from Mawangdui, the finds at Begram, a Han watch tower",day 12; first practice,planned,
-world-history-i,u01-3,,case,"the Maurya and the Ptolemies on the timeline, linked through words of Ashoka",day 15; new; not named before day 14,planned,
-world-history-i,u01-3,,material,card of the five checks,days 11 to 13; taken down for day 14,planned,
-world-history-i,u01-3,,material,"timeline strip with three more lanes: Maurya, Ptolemies, Srivijaya",day 15; taped under My timeline,planned,
+world-history-i,u01-3,11,term,"origin (who made a source, when and where)",day 11; new as one of the five checks,written,yes
+world-history-i,u01-3,11,term,authority (how the maker of a source could know),day 11; new,written,yes
+world-history-i,u01-3,11,term,"structure (what kind of thing a source is, how it is put together, and what it leaves out)",day 11; new,written,yes
+world-history-i,u01-3,11,term,"context (what was happening when a source was made, and who it was for)",day 11; new,written,yes
+world-history-i,u01-3,11,term,"support, or corroboration (what else agrees or disagrees with a source)",day 11; new,written,yes
+world-history-i,u01-3,13,term,"counterclaim (the other side's claim, with its best evidence)",day 13; brought back from grade 8; used again on day 36,written,yes
+world-history-i,u01-3,11,model,"five source checks: origin, authority, structure, context and support, each with the question of who is left out",days 11 and 12; asked again on day 14; brought back in unit 3,written,
+world-history-i,u01-3,12,skill,say what a one-sided source is still good evidence for: a source shows what its writer believes,day 12; asked again on day 14; brought back on day 35,written,
+world-history-i,u01-3,13,skill,"choose evidence from different views with a reason, and answer one counterclaim in a claim paragraph",day 13; scored whole; brought back on day 36,written,
+world-history-i,u01-3,11,text,"Yijing's own account of Srivijaya, 671 and by 692",day 11; the first source for the five checks; brings back day 9,written,
+world-history-i,u01-3,12,case,"the Han history on Parthia, read as evidence of what Han officials believed",day 12; brings back day 2,written,
+world-history-i,u01-3,12,case,"four sources: the port guide on Rhapta, the army map on silk from Mawangdui, the finds at Begram, a Han watch tower",day 12; first practice,written,
+world-history-i,u01-3,15,case,"the Maurya and the Ptolemies on the timeline, linked through words of Ashoka",day 15; new; not named before day 14,written,
+world-history-i,u01-3,11,material,card of the five checks,days 11 to 13; taken down for day 14,written,
+world-history-i,u01-3,15,material,"timeline strip with three more lanes: Maurya, Ptolemies, Srivijaya",day 15; taped under My timeline,written,
+world-history-i,u01-3,14,none,none,"day 14; the unit check, nothing new",written,
