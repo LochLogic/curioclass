@@ -77,7 +77,7 @@ The paths and strips were worked out from the distances on these pages. Nobody h
 
 ## Safety: read these lines aloud on days 94 and 95
 
-“The lamp is off whenever a lamp, a slit card, the prism, the box or a book is moved, turned or leveled. Only the lamp keeper uses the switch. The lamp never points at a person. Nobody looks into the lamp, or into the light that leaves the prism. Heads stay out of the beam. We use no sunlight. The box stays sealed, 10 centimeters or more from the lamp. If it drips, turn the lamp off and call me. We wipe up water at once. Nobody looks at the Sun, in class or at home, even when it is low and red. The Moon is safe to look at. Goggles guard against bumps. They do not make a lamp or the Sun safe to look at.”
+“The lamp is off whenever a lamp, a slit card, the prism, the box or a book is moved, turned or leveled. Only the lamp keeper uses the switch. The lamp never points at a person. Nobody looks into the lamp, or into the light that leaves the prism. Heads stay out of the beam. Bags go under the tables, because the room is dim. We use no sunlight. The box stays sealed, 10 centimeters or more from the lamp. If it drips, turn the lamp off and call me. We wipe up water at once. Nobody looks at the Sun, in class or at home, even when it is low and red. The Moon is safe to look at. Goggles guard against bumps. They do not make a lamp or the Sun safe to look at.”
 
 Most lights go off, and the blinds are down. The lights near the door stay on, so there is light to walk and write by. Bags are off the floor. The lights come up again before clean-up. Use no laser, no glass and no flashing mode. Goggles guard against bumps only.
 
