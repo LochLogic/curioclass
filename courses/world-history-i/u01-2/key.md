@@ -110,7 +110,7 @@ On the land roads, no line joins Dunhuang to Kashgar. The camp of the Turks has 
 
 **Second try 7.** B: the ice stopped the boats, so goods could not cross in winter. The towns could store goods before winter, or build a road round the shore. I: the village took the water away and made fields. The families who caught birds pay, because the birds lose the marsh.
 
-**Second try 8.** M: 500 + 40 - 30 + 20 - 10 = 520. L: two bars with the names village and next village, at 520 and 400, on an even scale from zero, with the unit people.
+**Second try 8.** M: 500 + 40 - 30 + 20 - 10 = 520. L: two bars with the names village and next village, at 540 and 400, on an even scale from zero, with the unit people.
 
 **Second try 9.** D: two different marks, both in the key, and the road crosses the edge at the ford. The road shows where people go, and the edge shows who rules.
 
