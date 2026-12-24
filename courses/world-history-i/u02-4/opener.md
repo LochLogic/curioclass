@@ -23,9 +23,9 @@ Read this once before day 26. Students survey three empires, and learn to explai
 
 At the foot of the day 26 exit, students mark a first and a second choice. Everyone gets a first choice if each packet has at least two readers. One reader alone may keep a packet, and trades pages with a reader of another empire. The partner questions work across packets.
 
-If nobody chooses an empire, make nobody take it. The class loses nothing, because all three are on Three empires. Read page 4 of that packet aloud on day 27, so that its people are heard. A student who did not choose gets the packet with the fewest readers, among those that were chosen.
+If nobody chooses an empire, make nobody take it. The class loses nothing, because all three are on Three empires. Read page 4 of that packet aloud on day 27, so that its people are heard. A student who did not choose gets the packet with the fewest readers, among those that were chosen. If the whole class left it blank, ask again as they come in on day 27, and have a few of each packet ready.
 
-Then print one packet a student: [Kushan](packet-kushan.md), [Byzantine](packet-byzantine.md) or [Abbasid](packet-abbasid.md). Fold it across the middle, on the dashed line. For day 28, print [My map and claim](my-map-and-claim-kushan.md) in the same count, with the [Byzantine](my-map-and-claim-byzantine.md) and [Abbasid](my-map-and-claim-abbasid.md) versions.
+Then print one packet a student, and one spare of each for a student who was away: [Kushan](packet-kushan.md), [Byzantine](packet-byzantine.md) or [Abbasid](packet-abbasid.md). Fold it across the middle, on the dashed line. For day 28, print [My map and claim](my-map-and-claim-kushan.md) in the same count, with the [Byzantine](my-map-and-claim-byzantine.md) and [Abbasid](my-map-and-claim-abbasid.md) versions.
 
 ## Large print, and maps in words
 
@@ -33,7 +33,7 @@ The words of a map or a drawing do not grow with the page. Copy the picture onto
 
 ## The equal task
 
-A student who must not work with a picture for a religious reason tells you quietly, or a parent does. Ask for no reason, and announce nothing. The same page serves, with a slip of paper clipped over the picture and the words beside it. Pictures of the Buddha stay off the floor, and are not cut or thrown.
+A student who must not work with a picture for a religious reason tells you quietly, or a parent does. Ask for no reason, and announce nothing. The same page serves, with a slip of paper clipped over the picture and the words beside it.
 
 ## The way back in after a missed day
 
@@ -47,11 +47,14 @@ Do not make up a missed exit.
 
 ## The story in one minute
 
-Kushan kings ruled where trade roads met, and artists there carved the Buddha in more than one way. Emperors in Constantinople backed one form of Christianity, built a great church and put Roman law in order. Caliphs in Baghdad paid scholars of several faiths, who put books into Arabic and added new work. In each empire, some people gained and some were harmed. A ruler could help a belief, and a belief could help a ruler.
+Kushan kings ruled where trade roads met, and artists there carved the Buddha in more than one way. Emperors in Constantinople backed one form of Christianity. For Justinian, architects built a great church, and lawyers put Roman law in order. Caliphs in Baghdad paid scholars of several faiths, who put books into Arabic and added new work. In each empire, some people gained and some were harmed. A ruler could help a belief, and a belief could help a ruler.
 
 ## Care for students
 
 - **Read the teacher lines first.** Each day page has five lines to keep every day, and the day’s own lines under them.
+- **Learning in Baghdad** came from Muslims, Christians, Jews, Sabians and others, who wrote in Arabic, Syriac, Greek and Persian. Name them. Do not say that they saved it for Europe: they used it, mended it and added to it.
+- **People in Gandhara and Mathura** made these statues. They chose what to take from Greek and Roman carving. It was not a gift from Greece.
+- **Constantinople’s emperor** backed one church. Say who was pressed: people who kept the old gods, Jews, and Christians who disagreed.
 - **Slavery** is on several pages. Read those lines in a level voice, and stop for a moment. Ask nobody for a family story.
 - **Pictures.** We print no picture of the Prophet Muhammad. If it comes up, say that many Muslims do not picture him, out of respect.
 - **A way to say a name.** We found no page that tells how to say Hagia Sophia, Kanishka, Constantinople, caliph, Syriac, Hunayn, Thabit or al-Ma’mun. Say that you are not sure, and ask no student to supply it.
