@@ -30,7 +30,7 @@ ______ People escape to a Union fort, and an officer must decide what to do.
 
 ______ Lincoln writes that his main aim is to save the Union.
 
-**3. Three minutes.** A country sells cotton and depends on enslaved workers. How does a blockade hurt it? How does emancipation hurt it?
+**3. Three minutes.** The Confederacy sells cotton and depends on enslaved workers. How does a blockade hurt it? How does emancipation hurt it?
 
 ______________________________________________________________
 
@@ -58,7 +58,7 @@ Put your other papers away. Work alone, for 15 minutes.
 
 *Mistress*, here, the woman who held her in slavery. *Eastern shore*, a part of Maryland.
 
-Did the Emancipation Proclamation make Annie Davis free? Tell why. What did she do for herself? What else had to change before she was free by law?
+Did the Emancipation Proclamation make Annie Davis free? Tell why. What did she do for herself? What else had to change before she was free by law? Why do you think Lincoln left her state out?
 
 ______________________________________________________________
 

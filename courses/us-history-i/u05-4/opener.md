@@ -11,17 +11,18 @@ Read this once before day 89. Four days, 89 to 92. Students take the unit check 
 
 ## Before day 89
 
-- Print the sources sheet on both sides, one a student. Print the test, which is the day 89 student page with Part B stapled behind it. Print four copies of [Item 7, another way](item-7b.md).
+- Print the sources sheet on both sides, one a student. Print the test, which is the day 89 student page with Part B stapled behind it. Print eight copies of [Item 7, another way](item-7b.md).
 - Keep all of these out of sight. No source on them has been used in the unit.
 - Print the [group sheets](group-1.md) after you mark on the evening of day 89, when you know how many you need. Print [Four things your essays must do](criteria.md), one a student, for day 90.
 - Send the [family note](family.md) home on day 88, or on day 89 at the latest.
 
 ## Care for students
 
-- Items 7 and 8 name the killings at Colfax. Say before the check that a student may ask for a different item 7. Ask for no reason, and hand it over quietly. It uses votes and threats in Mississippi, names no killing, and is worth the same.
+- Items 7 and 8 name the killings at Colfax. Tell the whole class so before you hand anything out, and say that anyone may ask for a different item 7. Ask for no reason, and hand it over quietly. It uses votes, threats and violence in Mississippi, names no killing, and is worth the same.
+- Group 3 on day 90 opens the day 86 sources, which name Colfax. Make the same offer to that table first. Source M does the same work.
 - Read any line aloud to one student, in a plain voice, if asked. Do not read the notes on Colfax to the whole room.
-- Black people act in every part of this check: they escape, serve, vote, write and sue for their rights. Say "enslaved people" and "white supremacists." Do not say "riot."
-- Never use the number of dead as a trick. Any number inside the range, with its source, is right.
+- Black people act throughout this check: they escape, serve, vote, write and sue for their rights. Say "enslaved people" and "white supremacists." Do not say "riot."
+- Never use the number of dead as a trick. Any number inside the range, with its source, is right. So is “up to about 150,” if the student calls it another estimate.
 - On day 90 two Black senators from Mississippi seem to disagree. Neither one speaks for all Black people. Ask what each man could see.
 
 ## Marking, for 28 students
@@ -48,7 +49,7 @@ Tell students the date now. The whole check comes back on day 96, with the essay
 
 | What the student does | Group | First move |
 |---|---|---|
-| Gives the election or a label as the whole cause (error A) | 1 | Ask what leaders were afraid of losing. |
+| Gives the election, or a label such as states' rights, as the whole cause (error A) | 1 | Ask what leaders were afraid of losing. |
 | Lists dates with no links (error AD) | 1 | Write *so* between two of them. |
 | Says that the Proclamation freed everyone at once (error C) | 2 | Name a loyal slave state. |
 | Says that the aim never changed (error J), or that armies alone brought freedom (error L) | 2 | Ask who ran to Union lines, and when. |

@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________ Date __________
 
-Items 5 to 8, 22 minutes. Notes or short sentences are fine. Use the sources sheet.
+Items 5 to 8, 22 minutes. Notes are fine.
 
 ## 5
 
@@ -49,9 +49,9 @@ Complete the four boxes in short phrases. Tell how the war and Reconstruction ch
 
 ## 7
 
-If you would like a different item 7, raise your hand. It is worth the same.
+Source R2 names a mass killing. For an item 7 that names no killing, raise your hand. It is worth the same.
 
-Use Sources R1 and R2. Explain how racial violence and federal choices worked together to end Reconstruction governments. Give the events in the right order, with one dated example and its numbers. Then name one strength and one weakness of your explanation for explaining change across the whole South.
+Use Sources R1 and R2. Explain how white supremacist violence and federal choices worked together to end Reconstruction governments. Give the events in the right order, with one dated example and its numbers. Then name one strength and one weakness of your explanation for explaining change across the whole South.
 
 What happened, in order, and how the causes worked together:
 

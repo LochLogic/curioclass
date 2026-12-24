@@ -25,7 +25,7 @@ days 83 to 88 are in courses/us-history-i/u05-3/, and days 89 to 92 are in cours
 | s05-E3 | sources-89.md, Source L | nothing, unless asked |
 | s05-E5 | sources-89.md, Sources W1 and W2 | nothing, unless asked |
 | s05-E6 | part-b-89.md, the four boxes | nothing, unless asked |
-| s05-E7 | sources-89.md, Sources R1 and R2; or item-7b.md (R1 and Source M) for a student who asks for the other item | nothing, unless asked |
+| s05-E7 | sources-89.md, Sources R1 and R2; or item-7b.md, which prints R1 and Source M, for a student who asks for the other item | nothing, unless asked |
 | s05-E8 | sources-89.md, R1 and R2 (or Source M), then Side 2 | nothing, unless asked |
 | s05-X90 | the student's own unit check (sample below), sources-89.md and the group sheet | the ticket |
 | s05-X91 | the student's own draft 1, feedback and draft 2 (sample below) | the ticket |
@@ -82,14 +82,15 @@ Virginia and both historians."
 
 ## Day 89
 
-Items 1 to 4 are Part A, for 22 minutes. Items 5 to 8 are Part B, for 22 minutes. Notes or short sentences are allowed. The teacher says that a
-student may ask for a different item 7 and need not give a reason. Items 9 to 12 are the two essays and are not on the test; students read them on
+Items 1 to 4 are Part A, for 22 minutes. Items 5 to 8 are Part B, for 22 minutes. Notes or short sentences are allowed. Before handing
+anything out, the teacher says that Source R2 names the killing of Black men at Colfax, and that anyone may ask for a different item 7, which names no killing, and need not give a reason. Items 9 to 12 are the two essays and are not on the test; students read them on
 criteria.md from day 90.
 
 ## Day 90: what comes before the exit
 
 Each student gets one group sheet, group-1.md to group-4.md. Side 1 is done with a group and side 2 alone. The second try has its own source on
-the sheet. The teacher reads a class key for items 1 and 6 aloud, and nothing else.
+the sheet. The teacher reads a class key for items 1 and 6 aloud, and
+tells what was cut from Source L. Group 3 may use Source M in place of the day 86 sources.
 
 ## For s05-X90: part of a sample student's unit check
 

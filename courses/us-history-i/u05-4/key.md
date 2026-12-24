@@ -14,7 +14,7 @@ Teacher only. Score every part that the item asks for, and nothing more. Give cr
 
 - **2, right.** Every look-for is there. **1, partly right.** One look-for is missing or wrong. **0, not yet.** More are missing.
 - **The evening of day 89.** Read only three places on each paper, about 50 seconds in all. Item 2: are the four events linked, and is slavery the cause, with the election as the trigger? Item 3: is it right about whom the Proclamation reached and left out, and about what Black people did? Item 7: do violence and a federal choice work together?
-- **One letter for the group.** If one place is not right, circle its letter there and write it on the front. If more than one is not right, take item 7 first, then item 2, then item 3. Essay 2 rests on item 7. If a miss fits no letter, use AD for item 2, C for item 3 and R for item 7. If nothing is wrong, write a dash.
+- **One letter for the group.** If one place is not right, circle its letter there and write it inside, at the top of side 2. If more than one is not right, take item 7 first, then item 2, then item 3. Essay 2 rests on item 7. If a miss fits no letter, use AD for item 2, C for item 3 and R for item 7. If nothing is wrong, write a dash.
 - **Days 91 and 92.** Mark the rest, about 90 seconds a paper. Look again at the marks that students gave themselves on items 1 and 6.
 - **Pass mark (our rule, not yet tried).** Items 1 to 8 are worth 16. Ready is 12 or more, with no 0 on items 2, 3 or 7.
 
@@ -33,7 +33,7 @@ Read this aloud or show it on day 90, after the first question.
 
 **Item 1.** Give 2 for all three parts: every state has two senators, so one more state changes the balance; House seats follow population; so each side bargained over new states and slavery. Give 1 if one part is missing.
 
-**Item 6.** Give 2 if all four boxes are right and the amendments are different from each other. Give 1 if one box is wrong. **South:** railroads, farms, homes or towns destroyed, or people moved. **North:** factories grew, with war orders and new money. **Federal government:** more power, such as an army in the states, a debt, or laws and amendments to enforce. **13th:** ended slavery, except as punishment for crime. **14th:** citizenship, due process and equal protection. **15th:** race could not be a reason to deny the vote.
+**Item 6.** Give 2 if all four boxes are right and the amendments are different from each other. Give 1 if one box is wrong. **South:** railroads, farms, homes or towns destroyed, or people moved. Also right: Black families left plantations, farmed their own land or on shares, or built churches, schools and towns. **North:** factories grew, with war orders and new money. **Federal government:** more power, such as an army in the states, a debt, or laws and amendments to enforce. **13th:** ended slavery, except as punishment for crime (the exception is not needed for 2). **14th:** citizenship, due process and equal protection. **15th:** race could not be a reason to deny the vote.
 
 ## Day 89, items 1 to 8
 
@@ -47,9 +47,11 @@ Partly right, 1: “Each new state got two senators, so each side wanted new sta
 
 Not yet, 0: “The Midwest grew, so everyone gained the same votes.”
 
+Accept, and praise, a student who adds that slave states also got House seats for three-fifths of the people they enslaved.
+
 Letters: “More land gave equal power to all residents” (error P); “The new state itself caused the conflict” (error A).
 
-**Item 2.** Restriction and balancing gave way to a new settlement, enforced return of people escaping slavery and resistance, popular sovereignty and violence, then a ruling that Congress could not bar slavery; slavery stayed central and the election was the trigger.
+**Item 2.** Restriction and balancing gave way to a new settlement, enforced return of people escaping slavery and resistance, popular sovereignty and violence, then a ruling that Congress could not bar slavery; slavery stayed central and the election was the trigger. States' rights, taxes or the election given in place of slavery is 0.
 
 Look for: all four policies or decisions; the causal link between each; slavery as the underlying conflict and the election as the trigger.
 
@@ -59,7 +61,9 @@ Partly right, 1: “1820 drew a line. 1850 made people return those who escaped.
 
 Not yet, 0: “Four compromises failed because Lincoln first invented the slavery dispute in 1860.”
 
-Letters: “A war about taxes, or an election as the whole cause” (error A); “Four dates with no link between them” (error AD).
+Letters: “A war about taxes or states' rights, or an election as the whole cause” (error A); “Four dates with no link between them” (error AD).
+
+An answer that puts states' rights, taxes or the election in place of slavery is 0, even if its four events are linked. If slavery is only left unsaid and the rest is right, give 1. “States' rights to keep slavery” names slavery, so mark it like any other answer.
 
 **Item 3.** Source L: the war was to restore the Union, with money offered to loyal slave states that chose to end slavery. By 1863 he had tied saving the Union to ending slavery in areas in rebellion. People escaped to Union lines, and Black leaders and soldiers pressed for freedom. The blockade cut Confederate trade and supply; emancipation weakened slavery and opened the army to Black men. The Proclamation covered only areas in rebellion, left out the loyal slave states and named exceptions, and needed armies to enforce it. An obstacle: Northern opposition, the loyal slave states, or defeats and uncertain battles.
 
@@ -73,15 +77,15 @@ Not yet, 0: “Lincoln freed every enslaved person in the country on January 1, 
 
 Letters: “Universal immediate abolition by presidential order” (error C); “Victory alone freed people” (error L); “The Union fought to end slavery from the first day” (error J).
 
-For you: Source L is part of a longer text. The same proclamation warned that enslaved people in areas still in rebellion on January 1, 1863 would be declared free. It also spoke of sending Black people to live in other countries if they agreed. We left both out. The first would give away part of the answer. If a student asks, tell the whole class about both on day 90.
+For you: Source L is part of a longer text. The same proclamation warned that enslaved people in areas still in rebellion on January 1, 1863 would be declared free. It also spoke of sending Black people to live in other countries if they agreed. We left both out. The first would give away part of the answer. Give full credit to a student who already knows that the September proclamation warned of freedom on January 1, 1863. Tell the whole class about both on day 90: “We cut two things from Source L. Lincoln warned that he would declare people free in places still in rebellion on January 1. He also spoke of sending Black people to other countries if they agreed.”
 
-**Item 4.** Confederate president; leading Confederate general; Union general and later commander of all Union armies. A decision with its effect, such as Davis's 1862 draft law keeping Confederate armies full. Antietam stopped an invasion and opened the way to the preliminary emancipation announcement; Gettysburg turned back another invasion; Vicksburg gave the Union the Mississippi and split the Confederacy. None alone ended the war.
+**Item 4.** Confederate president; leading Confederate general; Union general and later commander of all Union armies. A decision with its effect, such as Davis's 1862 draft law keeping soldiers in the Confederate armies. Antietam stopped an invasion and opened the way to the preliminary emancipation announcement; Gettysburg turned back another invasion, and Lee never invaded the North again; Vicksburg gave the Union the Mississippi and split the Confederacy. None alone ended the war.
 
 Look for: three distinct roles; one decision with its effect; what each chosen battle changed at once; what one of them changed for good.
 
-Right, 2: “Davis was the Confederate president, Lee led its main army in Virginia, and Grant led Union armies in the West and later all of them. Davis signed the 1862 draft law, which kept his armies full. Antietam stopped Lee's invasion of 1862. Vicksburg gave the Union the Mississippi River. For good, Antietam gave Lincoln the opening to announce emancipation, and that changed what the war was for.”
+Right, 2: “Davis was the Confederate president, Lee led its main army in Virginia, and Grant led Union armies in the West and later all of them. Davis signed the 1862 draft law, which kept soldiers in his armies. Antietam stopped Lee's invasion of 1862. Vicksburg gave the Union the Mississippi River. For good, Antietam gave Lincoln the opening to announce emancipation, and that changed what the war was for.”
 
-Partly right, 1: “Davis was president, Lee and Grant were the generals of each side. Davis passed a draft that filled his army. Antietam stopped Lee, and Vicksburg gave the Union the river.” It has nothing that lasted.
+Partly right, 1: “Davis was president, Lee and Grant were the generals of each side. Davis signed a draft law that kept men in his army. Antietam stopped Lee, and Vicksburg gave the Union the river.” It has nothing that lasted.
 
 Not yet, 0: “President Lee won at Gettysburg and ended the war.”
 
@@ -99,11 +103,13 @@ Not yet, 0: “Both were generals, and their service proves that the army treate
 
 Letters: “Only generals mattered” (error E); “Service proved equality” (error Q).
 
-**Item 6.** Damaged railways, farms and homes and displaced lives; wartime demand and investment grew Northern industry; national authority expanded; abolition except as punishment for crime, citizenship with due process and equal protection, no racial exclusion from voting.
+**Item 6.** Damaged railways, farms and homes and displaced lives, or freedpeople's new farms, churches, schools and towns; wartime demand and investment grew Northern industry; national authority expanded; abolition except as punishment for crime, citizenship with due process and equal protection, no racial exclusion from voting.
 
 Look for: all four boxes say what changed; the three amendments kept distinct.
 
 Right, 2: “War destroyed Southern railways, farms and homes while demand helped expand Northern manufacturing. Federal authority grew. The 13th ended slavery except as punishment for crime; the 14th made national citizenship with due process and equal protection; the 15th barred racial denial of the vote.”
+
+Also right, 2: the same answer with “Black families started farms, churches and schools of their own” in the South box. Destruction is not the only true effect.
 
 Partly right, 1: Three boxes are right, and the federal power box is empty.
 
@@ -111,7 +117,7 @@ Not yet, 0: “The amendments all gave everyone a safe vote, so Reconstruction h
 
 Letters: “The amendments all did the same thing” (error F); “Complete equality by 1870” (error Z).
 
-**Item 7.** Terror kept Black voters from voting and governing before the disputed election of 1876; a Supreme Court ruling in 1876 left victims with less federal protection; moving troops from two statehouses in 1877 removed the last support there, though Hayes had promised to respect the rights of all. The dated example is Colfax, 1873, with at least 62 killed or the range of 62 to 80. Strength: it shows causes working together, not one deal. Weakness: two states and a speech cannot show every place or every motive.
+**Item 7.** Terror kept Black voters from voting and governing before the disputed election of 1876; a Supreme Court ruling in 1876 left victims with less federal protection; moving troops from two statehouses in 1877 removed the last support there, though Hayes had promised to respect the rights of all. The dated example is Colfax, 1873, with at least 62 killed, the range of 62 to 80, or up to about 150 if it is called another estimate. Strength: it shows causes working together, not one deal. Weakness: two states and a speech cannot show every place or every motive.
 
 Look for: violence and federal choices connected, not only listed; both sources used; a correct sequence with a dated example and its numbers; a strength and a weakness for the purpose.
 
@@ -123,13 +129,15 @@ Not yet, 0: “The amendments were repealed when every soldier left, so no earli
 
 Letters: “One deal explains everything” (error R); “Every soldier left the South in 1877” (error W).
 
+“About 150” given as the count, with nothing to say that it is one estimate, misses the numbers. Do not accept Black voters or lawmakers being unfit as a cause, or Colfax as an even fight. Such an answer misses the first look-for.
+
 **Item 7, another way.** Use the same look-fors and the same marks. The order is 1870, 1873, September 1875, November 1875, 1877. The dated example is Yazoo County, where Republican votes fell from 2,427 in 1873 to 7 in 1875. The federal choice in 1875 was not to use troops, and in 1877 it was to move them away from two statehouses.
 
-Right, 2: “In 1873 Republicans got 2,427 votes in Yazoo County. In 1875 voters were threatened, the governor asked for troops, and none came to protect them, so only 7 votes were cast for Republicans. In 1877 Hayes moved the troops from two statehouses, although he said that a true government keeps the rights of all. Threats worked because the federal government did not step in. This explains how causes joined. It is weak because one county and three states are not the whole South.”
+Right, 2: “In 1873 Republicans got 2,427 votes in Yazoo County. In 1875 armed white Democrats threatened and attacked Black voters. The governor asked for troops, and none came to protect them, so only 7 Republican votes were counted. In 1877 Hayes moved the troops from two statehouses, although he said that a true government keeps the rights of all. Violence worked because the federal government did not step in. My explanation is strong because it joins causes. It is weak because one county and three states are not the whole South.”
 
-Partly right, 1: the same answer with no weakness. Not yet, 0: “Voters changed their minds.” Say later that threats explain the fall, by the governor's account.
+Partly right, 1: the same answer with no weakness. Not yet, 0: “Voters changed their minds.” Say later that threats and violence explain the fall, by the governor's account and the Senate committee's. Letters are the same as for item 7.
 
-**Item 8.** A question of the student's own tied to both sources, an inference from the enforcement power in R3, and a limit about its actual use. Accept any question R3 can bear on.
+**Item 8.** A question of the student's own tied to both sources, an inference from the enforcement power in R3, and a limit about its actual use. Accept any question that both sources raise, even if R3 helps only a little.
 
 Look for: a question both sources raise; R3 actually used; a warranted answer with a limit.
 
@@ -145,7 +153,7 @@ A student who did the other item 7 asks a question that R1 and M raise. Mark it 
 
 ## Items 9 to 12, the two essays
 
-Mark these once, after the essay 2 final (days 93 to 95), from both folders. Give 2 when both essays do it, 1 when one does, and 0 when neither does.
+Mark these once, after the essay 2 final (days 93 to 95), from both folders. Give 2 when both essays do it, 1 when one does, and 0 when neither does. An essay that puts states' rights in place of slavery, or says that Reconstruction ended because Black voters or lawmakers were unfit, does not meet item 12.
 
 **Item 9.** Evidence and interpretations jointly carry a reasoned answer. Look for: three primary sources and two interpretations in each essay; the reason they belong together is stated.
 
@@ -155,7 +163,7 @@ Not yet: “Three sources mention war, so they all prove the same cause.” Lett
 
 **Item 10.** An evidenced comparison and a resulting change to the claim, or a justified decision to keep it. Look for: a named inconsistency; explained by purpose, timing or evidence; the claim changed or kept, with the reason.
 
-Right: “The declaration's alarm differs from Lincoln's assurance about existing slavery. I changed immediate abolition was announced to a claim about leaders' fears for slavery's future and power.”
+Right: “The declaration's alarm differs from Lincoln's assurance about existing slavery. I changed 'immediate abolition was announced' to a claim about leaders' fears for slavery's future and power.”
 
 Not yet: “I removed Lincoln because he disagreed.” Letters: “Counting sources or dropping the one that disagrees” (error Y); “Choosing a favorite source” (error H).
 
@@ -191,19 +199,21 @@ A wrong answer: “I copied the answer from the board.” (error AG)
 
 **Group 1.** The order is Missouri Compromise, 1820; Fugitive Slave Act, 1850; Kansas-Nebraska Act, 1854; fighting in Kansas, from 1855; Dred Scott, 1857; the election of 1860. The trigger is the election. The question that runs through is whether slavery would spread and be protected. A link: “The law of 1854 let settlers vote, so people on both sides rushed to Kansas and fought.”
 
-**Second try 1.** The pledge is the Missouri Compromise. The bill of 1854, the Kansas-Nebraska Act, let settlers vote on slavery where it had been barred. Next came fighting in Kansas, or Dred Scott. Look for: the Missouri Compromise; what the bill changed; three events linked; slavery as the cause and the election as the trigger. Good: “The Missouri Compromise had closed that land to slavery. The bill opened it to a vote, so both sides sent settlers, and they fought. The election only set off a conflict that was already 40 years old.” Wrong: “The pledge was to end slavery.”
+**Second try 1.** The pledge is the Missouri Compromise. The bill of 1854, the Kansas-Nebraska Act, let settlers vote on slavery where it had been barred. Next came fighting in Kansas, the new Republican Party, or Dred Scott. Look for: the Missouri Compromise; what the bill changed; three events linked; slavery as the cause and the election as the trigger. Good: “The Missouri Compromise had closed that land to slavery. The bill opened it to a vote, so both sides sent settlers, and they fought. The election only set off a conflict that was already 40 years old.” Wrong: “The pledge was to end slavery.”
 
 **Group 2.** Kentucky, no; a state law or an amendment. Central Georgia, yes; an army, or an escape. New Orleans, no; a state law or an amendment. Near Vicksburg, yes; the army arriving, or an escape. The order is the escape to the fort (1861), Lincoln's letter (1862), then Black men in the army (1863). The people who escaped acted first. A blockade stops cotton going out and supplies coming in. Emancipation takes away workers and gives the other side soldiers.
 
-**Second try 2.** No. Maryland was not in rebellion, so the Proclamation did not reach it. She wrote to the president to ask if she was free and what she could do. Maryland ended slavery by a new state constitution on November 1, 1864, and the 13th Amendment ended it across the country in 1865. Accept either one, or “a law for the loyal states.” Look for: not free, with the reason; what she did; a change in law. Good: “No, because Maryland stayed in the Union. She asked the president herself and wanted to see her family. Maryland or the Constitution had to end slavery there.” Wrong: “Yes, Lincoln freed everyone in 1863.” (error C)
+**Second try 2.** No. Maryland was not in rebellion, so the Proclamation did not reach it. She wrote to the president to ask if she was free and what she could do. Maryland ended slavery by a new state constitution on November 1, 1864, and the 13th Amendment ended it across the country in 1865. Accept either one, or “a law for the loyal states.” Lincoln left Maryland out because he needed the loyal slave states to stay in the Union, or because he used his war power only on places in rebellion. Accept either reason. Look for: not free, with the reason; what she did; a change in law; a reason that Lincoln left Maryland out. Good: “No, because Maryland stayed in the Union. She asked the president herself and wanted to see her family. Maryland or the Constitution had to end slavery there. Lincoln did not want to lose Maryland.” Wrong: “Yes, Lincoln freed everyone in 1863.” (error C)
 
-**Group 3.** 1873: white supremacists killed Black men at Colfax to take over the parish; the federal government won three convictions. 1876: threats to voters; the Supreme Court threw out the convictions. 1877: the governments of two states were still under threat; Hayes moved the troops from the statehouses. Changed: troops at the two statehouses, and who governed there. Stayed: the amendments, and some troops at other places.
+**Group 3.** 1873: white supremacists killed Black men at Colfax to take over the parish; the federal government won three convictions. 1876: threats to voters; the Supreme Court threw out the convictions. 1877: the governments of two states were still under threat; Hayes moved the troops from the statehouses. With Source M: 1873, no violence is named, so that box is empty, and Republicans got 2,427 votes in Yazoo County; 1875, threats and violence kept Black voters away, and no troops came to protect them; 1877, as above. Changed: troops at the two statehouses, and who governed there. Stayed: the amendments, and some troops at other places.
 
-**Second try 3.** The violence was meant to keep people from their rights, such as voting. In 1871 the president ordered the groups to break up and sent troops. In 1877 the president moved troops away from the statehouse. Violence could be stopped when the federal government acted, and it won when the government stepped back. It cannot show whether the order was obeyed, or how the people under threat saw it. Look for: the purpose of the violence and the choice of 1871; the comparison with 1877; how the two worked together; a limit. Good: “The Klan wanted to scare people out of their rights. Grant used his power to stop it. Six years later Hayes took the troops from the statehouse, so the same kind of threat could win. This source does not say if the Klan obeyed.” Wrong: “Grant ended the Klan for good, and then a deal ended Reconstruction.” (error R)
+**Second try 3.** The violence was meant to keep people from their rights, such as voting. In 1871 the president ordered the groups to break up and sent troops. In 1877 the president moved troops away from the statehouse. Violence could be stopped when the federal government acted, and it won when the government stepped back. It cannot show whether the order was obeyed, or how the people under threat saw it. Look for: the purpose of the violence and the choice of 1871; the comparison with 1877; how the two worked together; a limit. Good: “The Klan wanted to scare Black people out of their rights. Grant used his power to stop it. Six years later Hayes took the troops from the statehouse, so the same kind of threat could win. This source does not say if the Klan obeyed.” Wrong: “Grant ended the Klan for good, and then a deal ended Reconstruction.” (error R)
 
 **Group 4.** Answers come from the student's own essay. Look for a real disagreement, a reason for it, and a claim that says who, where and how far.
 
-**Second try 4.** Bruce speaks of voters across the state. Revels speaks of one town, and he says that he has no facts about the rest. So they differ about place and about what each could know. They do not contradict each other. Look for: where they differ and where they do not; the difference explained; a claim that both allow; another source. Good: “Bruce means the whole state and Revels means Holly Springs. Some places were calm and others were not. Many voters in Mississippi were threatened, but not in every town. I would look for vote counts by county.” Wrong: “Revels proves that the election was fair.” (error H)
+**Second try 4.** Bruce speaks of voters across the state. Revels speaks of one town, and he says that he has no facts about the rest. So they differ about place and about what each could know. A calm day in one town does not answer Bruce. Look for: where they differ and where they do not; the difference explained by place, purpose or evidence; a claim that fits both sources; another source. A student who doubts Revels and gives a reason, such as his purpose or how little he saw, is right too. A student who only says that one man lied, with no reason, is not there yet. Good: “Bruce means the whole state and Revels means Holly Springs. Many voters in Mississippi were threatened, even if one man saw a calm election day in his town. I would look for vote counts by county.” Wrong: “Revels proves that the election was fair.” (error H)
+
+For you: the committee that heard Revels found violence and threats in 22 counties, and his own, Marshall, is one of them. Four days after the election he wrote to President Grant. He blamed corrupt Republican officials for the defeat and defended white citizens. Tell the group this after they write.
 
 ## Day 91
 
@@ -215,7 +225,7 @@ A good answer: “It shows that he fought to get his children free. It cannot sh
 
 A wrong answer: “It shows how all soldiers felt.”
 
-**s05-K91-1.** Claim: The Homestead Act of 1862 let settlers claim up to 160 acres, so many families who could not buy land got a farm. Limit: it does not show how many kept it. Counterclaim: The land came from Native nations, so the same law cost them their homes. Limit: the law alone does not show how each nation lost its land.
+**s05-K91-1.** Claim: The Homestead Act of 1862 let settlers claim up to 160 acres, so many families got a farm for a small fee. Limit: it does not show how many kept it. Counterclaim: Much of the land had been home to Native nations, and the law gave it to settlers. Limit: the law alone does not show how each nation lost its land.
 
 **s05-W91.** A second draft in which the claim and a counterclaim have changed in meaning, each with a limit, the sections they touch have changed reasoning, and the note ties each change to feedback or evidence. Slavery's end, Black agency and white supremacist violence stay in the essay.
 
@@ -250,7 +260,7 @@ A wrong answer: “The older one is always true.”
 | Britain's rule after 1763 | Britain needed money after a war. | The Stamp Act, 1765 | Colonists said that only their own assemblies could tax them. |
 | Writing the Constitution | Large and small states wanted different kinds of voting. | The Great Compromise, 1787 | A House by population and a Senate with two for each state |
 | Jackson as president | Georgia and white settlers wanted Cherokee land. | The Indian Removal Act, 1830 | Cherokee leaders wrote to Congress against it. |
-| Slavery's growth | The cotton gin and new land made cotton pay. | Slavery spread west. | The census counted more enslaved people every ten years. |
+| Slavery's growth | The cotton gin and new land made cotton pay. | Enslavers forced many enslaved people west, away from their families. | The census counted more enslaved people every ten years. |
 | Reform movements | Women were kept out of antislavery meetings. | Seneca Falls, 1848 | The Declaration of Sentiments |
 
 **s05-W92.** A final essay made of the new sections and the unchanged parts of draft 2, which answers the narrowed question about failure and overthrow. The revision note names two changes and what is behind them. Do not accept a claim that Reconstruction ended because Black voters or lawmakers were unfit.

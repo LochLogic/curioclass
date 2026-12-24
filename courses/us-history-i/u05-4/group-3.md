@@ -11,7 +11,7 @@ Name ______________________ Date __________
 
 Work with your group, but write your own answers.
 
-Take out the day 86 sources.
+Take out the day 86 sources. They name the killings at Colfax. For notes that name no killing, raise your hand and ask for Source M. With Source M, write 1875 in place of 1876.
 
 **1. Six minutes.** Fill in the table. If a box stays empty, write why.
 
@@ -69,7 +69,7 @@ and that the officials of the state
 
 He ordered the members to go home within five days and to give up their weapons and disguises. Soon after, he sent troops to arrest them.
 
-*Combinations and conspiracies*, here, secret groups such as the Ku Klux Klan. *The people aforesaid*, the people named earlier, who were being kept from their rights.
+*Combinations and conspiracies*, here, secret groups such as the Ku Klux Klan. *The people aforesaid*, the people named earlier, who were being kept from their rights. Most were Black.
 
 What was the violence for, and what did the federal government choose to do in 1871? Compare it with the choice made for the same state in April 1877. Then tell how violence and federal choices worked together. Name one thing that this source cannot show.
 

@@ -19,11 +19,11 @@ He also planned to ask Congress to offer money to slave states that were not in 
 
 *Hereafter, as heretofore*, from now on, as before. *Prosecuted*, carried on. *Abolishment*, ending.
 
-**Source W1. Corporal James Henry Gooding, letter to President Lincoln, September 28, 1863.** He belonged to a Black regiment from Massachusetts, in camp in South Carolina.
+**Source W1. Corporal James Henry Gooding, letter to President Lincoln, September 28, 1863.** He served in a Black regiment from Massachusetts.
 
 > Now Your Excellency, We have done a Soldiers Duty. Why cant we have a Soldiers pay?
 
-**Source W2. Susie King Taylor, *Reminiscences of My Life in Camp*, a book printed in 1902.** She remembers a Black Union regiment, and a night in 1864 when hurt men were brought in.
+**Source W2. Susie King Taylor, *Reminiscences of My Life in Camp*, a book printed in 1902.** Taylor, a Black woman born into slavery, remembers a Black Union regiment, and a morning in 1864 when wounded men were brought in.
 
 > My work now began. I gave my assistance to try to alleviate their sufferings.
 
@@ -37,9 +37,9 @@ He also planned to ask Congress to offer money to slave states that were not in 
 
 *Inviolate*, protected from being broken.
 
-**Source R2. Notes on two states and the nation, written for this check.** They are not in order of time.
+**Source R2. Our notes on two states and the nation, not in order of time.**
 
-- **1876.** The election for president was disputed. In parts of the South, Black voters had been threatened.
+- **1876.** The election for president was disputed. In parts of the South, white supremacists had threatened and attacked Black voters.
 - **1870.** The 15th Amendment became part of the Constitution.
 - **April 1877.** President Hayes moved the troops that protected two statehouses, in South Carolina and Louisiana, to barracks nearby. The Republican governments there fell. Some troops stayed elsewhere in the South, and the amendments stayed law.
 - **1873.** White supremacists killed Black men at Colfax, Louisiana. A study in 2026 counted 62 to 80 dead. Other estimates reach about 150.
