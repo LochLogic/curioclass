@@ -15,8 +15,8 @@ Keep this copy with the teacher.
 - **s01-X12b.** 10 - 10 = 0 or 0 = 10 - 10. Accept 10 + 0 = 10 or 10 = 10 + 0 when 0 is the extra part.
   The equation uses both bar lengths and shows that their difference is 0.
   Error E. Uses the joined total as the comparison.
-- **s01-X13.** Cone tape 16, hoop tape 5, same start; square on the 11-unit cone gap. The square is sufficient without 11 written.
-  Both tapes have a common start and appropriate relative lengths. Names and given lengths match the report. Square is on the cone extension
+- **s01-X13.** Cone strip longer than the hoop strip, same start, each strip named; square on the extra cone part, worth 11. Numbers aren’t needed on the strips, and 11 need not be written.
+  Both strips start together and the cone strip is clearly longer. Each strip is named; any number written is 16 for cones or 5 for hoops. Square is on the cone extension
   Error E. Joins the two bars to show extra.
   Error F. Uses the given numbers without locating the missing span.
 - **s01-X14.** Mark all of Paz’s shorter tape on A, or the square beside it, the unknown 11 - 2 = 9. No numeral is required.
