@@ -75,9 +75,9 @@ One slip loses one point only. A box that is mended after your comment earns its
 
 | Absent | What to do |
 |---|---|
-| Day 64 | On day 65, three turns with the table. In On your own, boxes 1 to 3 in place of the speaker work, then box 4. Hand it in after 11 minutes. |
+| Day 64 | On day 65, three turns with the table. In On your own, boxes 1 to 3 in place of the speaker work, then box 4. Hand it in after 11 minutes. Then question 2, mended with the right drawing. |
 | Day 65 | On day 66, box 4 at the side table in the last ten minutes. |
-| Both | On day 66, one round, and the same round with one change, with boxes 1 and 2. On day 67, boxes 3 and 4. Score it on the next night with room, before day 73. |
+| Both | On day 66, one round, and the same round with one change, with box 2 and the readings in the table of box 4. On day 67, boxes 1, 3 and 4. Score it on the next night with room, before day 73. |
 
 ## Supplies
 
@@ -93,7 +93,7 @@ Everyone wears goggles from the start of Groups until the tape is in the bin. Ta
 
 ## After class
 
-Each night takes 15 minutes. On day 64, write one question on each record. On day 65, score the records. On day 66, mark item 1, and on day 67, item 2. The class checks both exit tickets.
+Each night takes 15 minutes. On day 64, write one question on each record. On day 65, score the records, tick each box that earns its point, and write the score on the record and on the class list. On day 66, mark item 1, and on day 67, item 2. The class checks both exit tickets.
 
 ## A room with nothing
 

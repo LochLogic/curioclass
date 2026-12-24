@@ -628,11 +628,9 @@ s03-P64-8,We changed the strip and the distance.,,,B,Changes two things.
 s03-P64-8,We tested it again.,,,,Does not say what changed. No unit 3 letter.
 s03-P64-9,It worked.,,,,Gives no reading and no meaning. No unit 3 letter.
 s03-P64-9,"The strip moved with no charged strip, so nothing about charge is true.",,,E,"Forgets that a charged strip pushed it away, and hands did not."
-s03-P65-1,4 millijoules,,,,Doubles the energy as well as the amplitude. No unit 3 letter.
-s03-P65-1,5 millijoules,,,,Adds 3 in place of multiplying. No unit 3 letter.
 s03-P65-2,A taller bar at 3 centimeters.,,,C,Uses “closer” for a pair that attracts. Ask which way the hand pulled.
 s03-P65-2,A loop around the held strip only.,,,G,Puts the energy in one strip.
-s03-P65-3,"Step 2: D, and step 3: A.",,,,"Swaps the needle and the pointer. The needle shows the field, and the pointer shows a push or a pull on the coil. No unit 3 letter."
+s03-P65-3,"Step 2: D, and step 3: A.",,,,"Swaps the needle and the pointer. The needle shows the field, and the pointer shows a push or a pull on the coil. No unit 3 letter. Take it if the student says why."
 s03-P65-3,Step 1: A.,,,,The needle shows the field. Ask what happens with the switch off. No unit 3 letter.
 s03-P65-4,"The coil makes energy, and that shakes the cone.",,,D,Lets energy start in the coil.
 s03-P65-4,The magnet touches the cone and pushes it.,,,A,Needs a touch. Ask what is in the gap.

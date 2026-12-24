@@ -156,6 +156,6 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s03-M1,Warm-up,3,,"The new case, marked after class on day 66 with four ticks and one letter. The letters choose the day 67 small group."
 66,67,s03-X65 circles,On your own,0,E,A circle adds a student to the small group only if there is room.
 66,67,s03-P66-1,Launch,0,,"Questions about a stronger pull, from students who finished early. Not scored."
-66,67,"My electric test, boxes 3 and 4",On your own,5,,"Only a student who was absent on days 64 and 65. Written from the readings of day 66. Scored on the next night that has room, before day 73."
+66,67,"My electric test, boxes 1, 3 and 4",On your own,10,,"Only a student who was absent on days 64 and 65. Written from the readings of day 66. Scored on the next night that has room, before day 73."
 66,68,s03-M2,Warm-up,3,,"Marked after class on day 67. Errors D, G and H are mended on day 68."
 66,73,My field test and My electric test,On your own,0,,The teacher keeps both records from day 66. Their scores count again on day 73.
