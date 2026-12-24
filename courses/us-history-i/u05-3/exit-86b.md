@@ -9,7 +9,7 @@ credit: The order is public domain; the notes and questions are ours; rights, ci
 
 Name ______________________ Date __________
 
-This page asks for the same thinking as the exit ticket, without the witness accounts. You may write, or tell your answers to your teacher. First read Table 1 on Side 2 of the day 86 sources. Then put that sheet away.
+This page asks for the same thinking as the exit ticket, without the witness accounts. You may write, or tell your answers to your teacher. First read Side 2 of the day 86 sources. It has no witness accounts. Then put that sheet away.
 
 **Note 1. York County, South Carolina, 1871.** The Ku Klux Klan threatened Black voters and leaders. Many families did not feel safe at home.
 

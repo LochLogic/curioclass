@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 5.3 opener: what freedom built, and who tore it down
 
-Read this once before day 83. Six days, 83 to 88. Students study what the war changed (83), what the three amendments said and what freedpeople built (85), terror, Colfax and the federal retreat of 1877 (86), and how historians' sources shaped the story (87). Day 84 is the last draft of essay 1. Day 88 is the first draft of essay 2.
+Read this once before day 82, since the marking starts that day. Six days, 83 to 88. Students study what the war changed (83), what the three amendments said and what freedpeople built (85), terror, Colfax and the federal retreat of 1877 (86), and how historians' sources shaped the story (87). Day 84 is the last draft of essay 1. Day 88 is the first draft of essay 2.
 
 ## Before day 83
 
@@ -28,7 +28,7 @@ Slavery caused the war, and the end of slavery is the center of these days. Blac
 - **Do not** act out, show pictures of violence, or ask any student to speak for a group. Do not look at Black students when you read, or ask how it feels.
 - **Reading aloud.** You read the testimony yourself, in a plain voice. Old sources use "colored" and "negro." Students read those words silently. When you read aloud, say "Black" instead. No sheet prints a worse word, and none is ever said.
 - **Names.** Say enslaved people, freedpeople, white supremacists, massacre. Say "killed" and "murdered." Do not say "riot," "clash" or "race war."
-- **The dead at Colfax are people.** Give the number as a range, with who counted. Do not make the number a contest. A careful lower count does not make it less terrible. Some of the defenders had guns, and they had dug a shallow trench. Say so if asked. It does not change what was done to men who ran and to prisoners.
+- **The dead at Colfax are people.** Give the number as a range, with who counted. Do not make the number a contest. A careful lower count does not make it less terrible. Some of the defenders had guns, and they had dug a trench. Say so if asked. It does not change what was done to men who ran and to prisoners.
 - **If a student is upset,** stop, let the student go with a friend or to the counselor, and check in after class. If a student defends the Klan, say, "The record shows murder to stop people from voting. We do not debate whether that was right." Then follow your school's rules.
 - **Parties.** The Republicans and Democrats of the 1870s are not today's parties. Say so once.
 - **Family.** If a student says that an ancestor was an enslaver or a Klansman, say, "You are not to blame for what he did. We study what happened." Ask nothing more.
@@ -43,7 +43,7 @@ Slavery caused the war, and the end of slavery is the center of these days. Blac
 
 ## Marking, for 28 students
 
-Read this part on day 82, before class. Two essays and a unit check meet in these days, so the reading is spread. The counts are planned and not yet tried.
+Read this part on day 82, before class. Two essays and a unit check meet in these days, so the reading is spread. The counts are planned and not yet tried. If you run over, read fewer finals that night and tell students a later day.
 
 - **Exits.** Sort them into three piles: has it, nearly, not yet. Put one mark on the record and one error letter on the ticket.
 - **Feedback on a draft.** Write the numbers in the margin, beside the place: 1 the claim and its support, 2 the counterclaim, 3 sources that do not agree, 4 why the claim matters and what the evidence cannot show. Tick a strong one and circle one that needs work. Then write one full line on the circled number that matters most.
