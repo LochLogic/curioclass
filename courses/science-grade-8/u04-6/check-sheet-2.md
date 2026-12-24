@@ -10,7 +10,7 @@ credit: ours
 Name ______________________ Date __________
 
 <div style="font-size:.84em;white-space:pre-line"><b>3.</b> Invented for practice. These panels come from a model at a new observatory. They are not to scale.
-(a) In the panel with the star and its planets, draw an arrow for the pull on one planet. Tell what this pull does to the planet’s path.
+(a) In the panel with the star and its planets, draw an arrow for the pull on one planet, and label it “pull.” Tell what this pull does to the planet’s path.
 (b) Look at the disk. Tell what gravity does to the gas, and what forms in the middle. Tell what happens to the lumps farther out, and what they become.
 (c) Look at the galaxy. Tell what gravity does to the path of this star. Tell which parts of the galaxy pull on it.
 (d) Write S in the galaxy, where our solar system could be. Then write one thing that another galaxy has and our solar system does not have.
