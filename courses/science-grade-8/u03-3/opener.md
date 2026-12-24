@@ -15,7 +15,7 @@ On day 59 students improve an explanation that is true but not finished. They al
 
 Energy goes into a pair of magnets when a hand moves one against the force. Magnets that attract store more when they are farther apart. Magnets that repel store more when they are closer. The energy belongs to the pair, or to its field, and never to one magnet.
 
-For the coil, the energy comes from the cell. Some of it becomes motion. A very little is stored in the field while the current is on. Most of it warms the resistor and the wires. In two seconds the coil warms by far less than a tenth of a degree, so nobody can feel it. The class learns this from a model record.
+For the coil, the energy comes from the cell. Some of it becomes motion. A very little is stored in the field while the current is on. Most of it warms the resistor and the wires. In two seconds the coil warms by far less than a tenth of a degree, so nobody can feel it.
 
 When the card slows down, its motion energy warms the pencil, the card and the air a little. Energy is never used up.
 
@@ -41,7 +41,7 @@ Use the day 52 lane, with a sponge at the far end. Tape three magnets along cart
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 260" width="300" role="img" aria-label="The back of a 25-turn card. The coil is on the front, on the lower half. The extra wire is folded into a flat, straight bundle 8 centimeters long and taped down." font-family="Helvetica" font-size="15" fill="#111"><rect x="60" y="10" width="140" height="240" fill="#fff" stroke="#111"/><circle cx="95" cy="22" r="5" fill="#fff" stroke="#111"/><circle cx="165" cy="22" r="5" fill="#fff" stroke="#111"/><circle cx="130" cy="180" r="30" fill="none" stroke="#777" stroke-dasharray="4 3"/><text x="130" y="184" text-anchor="middle" font-size="12">coil</text><path d="M172 82 L172 232" fill="none" stroke="#111"/><path d="M176 82 L176 232" fill="none" stroke="#111"/><path d="M180 82 L180 232" fill="none" stroke="#111"/><path d="M184 82 L184 232" fill="none" stroke="#111"/><path d="M188 82 L188 232" fill="none" stroke="#111"/><rect x="166" y="110" width="30" height="10" fill="#eee" stroke="#111"/><rect x="166" y="196" width="30" height="10" fill="#eee" stroke="#111"/><text x="208" y="140" text-anchor="start">folded wire,</text><text x="208" y="156" text-anchor="start">flat, 8 cm long</text><text x="208" y="204" text-anchor="start">tape</text><text x="130" y="60" text-anchor="middle">back of card</text></svg>
 
-Take the three spare class coils, and unwind 25 turns from each. Fold the loose wire in half, and in half again, until it is about 8 centimeters long. Tape it flat to the back of the card. Never roll it into a ring, because a ring adds turns. In the flat bundle the current runs both ways, so its pushes and pulls cancel. The wire, the weight and the current stay the same.
+Take three spare class coils, and unwind 25 turns from each. Fold the loose wire in half, and in half again, until it is about 8 centimeters long. Tape it flat to the back of the card. Never roll it into a ring, because a ring adds turns. In the flat bundle the current runs both ways, so its pushes and pulls cancel. The wire, the weight and the current stay the same.
 
 On every card, find the wire end that makes the card swing toward the magnet, and mark it. Always join the same side of the clip to that end. A push moves the pointer less than a pull does.
 
@@ -83,12 +83,12 @@ These sizes come from a calculation. Try everything once before day 60.
 
 ## Safety
 
-Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Count the magnets out and in: six on day 60, and three on days 61 and 62. Never ask who has an implant. Any student may use a printed record at a table two meters away, with no reason given. Only you connect the clip, with the resistor in line, for two seconds at a time. Everyone wears goggles while equipment is out on days 60 to 63. Tape stays away from mouths, outlets and devices, and no balloon is used.
+Magnets stay at least 15 centimeters from any medical device in or on the body, and away from phones and cards. Count the magnets out and in: six on day 60, and three on days 61 and 62. Never ask who has a medical device. Any student may use a printed record at a table two meters away, with no reason given. Only you connect the clip, with the resistor in line, for two seconds at a time. Everyone wears goggles while equipment is out on days 60 to 63. Tape stays away from mouths, outlets and devices, and from hearing aids and cochlear implant processors, and no balloon is used.
 
 ## After class
 
-Every night, sort the exit tickets into three piles, in about 10 minutes.
+Every night, sort the exit tickets into three piles, in 10 minutes.
 
 ## A room with nothing
 
-The printed energy record and the model records carry days 60 to 63. Students still predict, draw and argue. The numbers are invented, so they are weaker evidence than a real test.
+The printed energy record and the model records carry days 60 to 63. Students still predict, draw and argue. The numbers are invented, so they are weaker evidence.

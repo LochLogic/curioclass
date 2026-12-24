@@ -61,7 +61,7 @@ The day 54 student page is each student's own test. Its four boxes are the steps
 
 ## Safety
 
-Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Trays stay apart, and two magnets never snap together. Count six out and six in. Everyone wears goggles while magnets are out on days 54 to 56. On day 56 only you move a strip. Any student may use the printed field record at a table two meters away, with no reason given. Never ask who has an implant.
+Magnets stay at least 15 centimeters from any medical device in or on the body, and away from phones and cards. Trays stay apart, and two magnets never snap together. Count six out and six in. Everyone wears goggles while magnets are out on days 54 to 56. On day 56 only you move a strip. Any student may use the printed field record at a table two meters away, with no reason given. Never ask who has a medical device.
 
 ## After class
 

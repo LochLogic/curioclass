@@ -49,17 +49,17 @@ The power clip is one AA cell of 1.5 volts in a switched holder, with a 10-ohm, 
 
 ## Supplies
 
-- **One old speaker,** opened, with its sharp edges taped or taken off, and one swing card.
-- **Six bar magnets** on wooden blocks, with sponges. Three of them move to toy carts for days 51 and 52.
+- **One old speaker,** bare, with no plug, battery or amplifier, opened, with its sharp edges taped or taken off, and one swing card.
+- **Six ceramic bar magnets,** about 5 by 2 by 1 centimeters, on wooden blocks, with sponges. Never use neodymium (rare-earth) magnets, or any magnet small enough to swallow. Three of them move to toy carts for days 51 and 52.
 - **Six coil kits:** 6 meters of wire, a tube, a punched card, a pencil, a paper strip and tape.
 - **Six trays of test things** for day 50, three compasses for day 51 and three lanes for day 52.
 - **To show or copy:** the printed coil record, the repair card, and the right drawings for days 47, 48 and 51, and the answers for day 48.
 
 ## Safety
 
-Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards. Trays stay apart, and two magnets never snap together. Count them out and in. Write the start date on the magnet notice, and send it home on day 45. Any student may use the printed record at a table two meters away, with no reason given. Never ask who has an implant.
+Magnets stay at least 15 centimeters from any medical device in or on the body, and away from phones and cards. Trays stay apart, and two magnets never snap together. Count them out and in. If one cracks, collect every piece and take it out of use. If anyone may have swallowed a magnet or a piece, get medical help at once, and do not wait for symptoms. Write the start date on the magnet notice, and send it home on day 45. Any student may use the printed record at a table two meters away, with no reason given. Never ask who has a medical device. The rule is for you, helpers and visitors too. An adult with a medical device asks someone else to handle the magnets. If a magnet comes too close to a device, move it away, and get medical help if the person feels unwell.
 
-Use one cell, with the resistor always in line. Never use wall power or a rechargeable cell. Switch on for two seconds at a time. Stop for warmth, damage or a loose magnet. Keep the iron core out of the coil. Everyone wears goggles while equipment is out on days 49 to 52. On day 47, you and any student near the front wear them.
+Use one cell, with the resistor always in line. Never use wall power or a rechargeable cell. Switch on for two seconds at a time. Then switch off, and take the clip off before you leave the table. Take the cell out at the end of the day. Never use a leaking or dented cell, and follow local rules to throw cells away. Stop for warmth, damage or a loose magnet. Keep the iron core out of the coil. Everyone wears goggles while equipment is out on days 49 to 52. On day 47, you and any student near the front wear them.
 
 ## After class
 

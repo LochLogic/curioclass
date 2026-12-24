@@ -40,7 +40,7 @@ a class cannot investigate, said plainly to be weaker (the three materials tiers
 
 **Safety.** Every investigation sheet names hazards and controls for the grade. Household substitutes only where
 safe; heat, flame, sharp tools or chemicals only with adult steps; eye protection where anything can splash or
-fly. A year safety sheet as well. Living things handled humanely.
+fly. A year safety sheet as well. Any lesson with magnets says: at least 15 centimeters (6 inches) from any medical device in or on the body (our own cautious rule), told to everyone, never asking who has one; no small strong magnets (swallowing). Never open a speaker or device that plugs in, holds a battery or has an amplifier. Living things handled humanely.
 
 **Plain facts.** BASELINE rule 5 holds: evolution, climate change and the age of the Earth are taught as the
 evidence shows, without "some say" softening. Values rule (b), facts and backed sources decide claims, applies.

@@ -89,7 +89,7 @@ These distances come from a calculation. Try everything once before day 64.
 
 ## Safety
 
-Everyone wears goggles from the start of Groups until the tape is in the bin. Tape stays away from mouths, outlets and devices. No balloon and no foil is used. Any student may use the printed record, with no reason given.
+Everyone wears goggles from the start of Groups until the tape is in the bin. Tape stays away from mouths, outlets and devices, and from hearing aids and cochlear implant processors. No balloon and no foil is used. Any student may use the printed record, with no reason given.
 
 ## After class
 

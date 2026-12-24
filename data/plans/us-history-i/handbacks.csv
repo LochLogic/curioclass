@@ -1,10 +1,9 @@
 from_day,to_day,what,where,minutes,error,note
-71,72,s05-R1,opening,10,A,"readiness gap 1: after the hook, the grade 5 expansion reminder"
-71,73,s05-R2,warm-up,10,B,readiness gap 2: warm-up and first five minutes
+71,72,s05-R1,own,5,A,"readiness gap 1: case A on Second try 72 in the small group; for more than eight, the warm-up does it with the class"
+71,73,s05-R2,own,5,B,readiness gap 2: case B on Second try 73 in the small group
 71,78,s05-R1 s05-R2,warm-up,5,C,the ss5-civil-war retrieval task opened at the readiness check
 71,85,s05-R3,teach,5,F,"readiness gap 3, reasked on day 83: the three amendments in their own words, then Second try 85"
-71,86,s05-R4,own,0,F,"readiness gap 4, reasked on day 83: case Z on Second try 86, a right and its enforcement"
-77,81,essay 1 draft 1 with written feedback,warm-up,5,I,feedback returned before day 81; read in the warm-up
+71,86,s05-R4,own,0,Z,"readiness gap 4, reasked on day 83: case Z on Second try 86, a right and its enforcement"
 78,79,s05-X78,warm-up,5,C,"if more than a third miss the Proclamation's reach, the warm-up and first five minutes repair it"
 78,79,s05-P78-1 s05-P78-2,warm-up,3,J,"students correct their own timelines as the order is read, then keep them in folders for day 89"
 79,80,s05-X79,warm-up,5,D,battle effects and roles; the land question goes to the small group
@@ -34,3 +33,10 @@ from_day,to_day,what,where,minutes,error,note
 90,91,s05-X90,own,0,AG,sorted in class on day 91 and handed back in the same part
 91,92,s05-X91,warm-up,0,I,read with draft 2
 92,96,s05-X92 s05-W92,opening,0,AD,exits sorted in class on day 93; finals read on days 93 to 95 while students take the mid-year check
+72,73,s05-X72,warm-up,2,A,"slips back with a letter; case A, or case B for error B, on Second try 73 in the small group"
+73,74,s05-X73,warm-up,2,AB,slips back with a letter; Second try 74 in the small group
+74,75,s05-X74,warm-up,2,AC,slips back with a letter; Second try 75 in the small group
+75,76,s05-X75,warm-up,2,B,slips back with a letter; case B or case H on Second try 76 in the small group
+76,77,s05-X76,warm-up,1,AD,slips back with a letter; Second try 77 in the first two conferences
+76,77,s05-W76,warm-up,1,AD,"explanations back with four ticks, kept beside the draft"
+77,81,essay 1 draft 1 with written feedback s05-W77 s05-X77,warm-up,5,I,the draft with its exit slip and four one-line comments; written over the evenings of days 77 to 80; read in the warm-up
