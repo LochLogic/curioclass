@@ -37,6 +37,7 @@ Print each board page once, and cover each picture until its turn. Copy each she
 - A: does not cut each part again, so the second denominator stays.
 - B: adds the denominators.
 - C: uses the side of a tile as its area.
+- D: gives a length unit for an area.
 - I: names a part of the part, or a part of a meter, and not a part of the whole that the question names.
 
 ## Marking

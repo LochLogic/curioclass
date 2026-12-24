@@ -219,3 +219,4 @@ s03-X30,“It measures how long the garden is”,,,D,Says that the unit measures
 s03-X30,9/4 × 7 = 63/4,F(9;4)*7,63/4,E,Turns the fraction around.
 s03-X31,"24/7, and then 120/7",F(24;7)|F(24;7)*5,24/7|120/7,F,Joins the digits of 2 4/7.
 s03-X31,90/7 units,F(90;7),90/7,D,Gives a length unit for an area.
+s03-X34,6/324 units,F(6;324),6/324,D,Gives a length unit for an area.
