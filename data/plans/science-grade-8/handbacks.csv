@@ -225,3 +225,17 @@ from_day,to_day,what,where,minutes,error,note
 91,92,s04-X91 not yet pile,On your own,5,,"They read the fact about the white paper again, and say what the color alone can tell."
 87,89,s04-P87-6 Moon guess,On your own,8,A,"Students mend the guess with the light, the lit half and the path."
 88,89,s04-P88-5 drawing from above,Teach,2,,"A right copy is held up. Students check places 2, 6 and 8."
+92,93,s04-X92,Warm-up,2,,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+92,93,s04-X92 not yet pile,On your own,5,,"They compare the units of each color before and after the tub, and say if the tub added any red."
+93,94,s04-X93,Warm-up,2,D,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+93,94,s04-X93 not yet pile,On your own,5,D,They draw one arrow for each place that the energy of the red light goes in tub 2.
+94,95,s04-X94,Warm-up,2,E F,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+94,95,s04-X94 not yet pile,On your own,5,E F,"They lay a finger on two tops of each wave, and say what changes with color and what changes with brightness."
+95,96,s04-X95,Warm-up,2,G H I,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+95,96,s04-X95 not yet pile,On your own,5,G H I,"They trace sunlight from the Sun to Earth, and draw particles that pass on a push, and a gap with none."
+92,93,s04-P92-6 idea about the air,On your own,3,,Students mend the idea with the numbers of the tubs.
+96,97,s04-X96,Together,5,,"After the check papers are collected. Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+96,98,s04-X96 not yet pile,Warm-up,5,,"No small group on day 97, because it is a check. The teacher keeps the names, and they join the repair of day 98, in the same five minutes."
+97,98,s04-M1 s04-M2 one error letter,Warm-up,5,A B C D E F G H I,"One read of each paper on the night of day 97, about 30 seconds a student. The most serious letter chooses the repair. No score yet, and the repair does not change a score."
+97,98,"mid-unit assessment, absent on day 97",On your own,0,,"On the first day back, 40 minutes in another room, before joining the class. An adult reads the sheets aloud. Read with the next night’s scoring."
+97,104,s04-M1 s04-M2 scores and both sheets,Respond,5,,"Sheet 1 is scored after class on days 98 and 100, and sheet 2 on days 101 and 102, half of the class each time. Both sheets go back in the five minutes for reading feedback, and stay in the folder."

@@ -921,3 +921,75 @@ s04-X91,"Yes, it glows.",,,,Thinks that a red thing must make light. No unit 4 l
 s04-X91,Both can see it.,,,,Leaves out Earth in the way. No unit 4 letter.
 s04-X91,A.,,,,"Nearly there. Ask, “Why not B?” No unit 4 letter."
 s04-X91,No.,,,,"Nearly there. Ask, “What else could make a white thing look red?” No unit 4 letter."
+s04-P92-1,The red light goes along the nerve to the brain.,,,,Thinks that light goes past the eye. No unit 4 letter.
+s04-P92-2,The Moon’s rock turned red both times.,,,,"Thinks that the Moon itself changed. Point to the white paper under a red light, from day 91. No unit 4 letter."
+s04-P92-3,"The two paths cross the same air, because the layer has one thickness.",,,,Reads the layer and not the path. Ask the student to lay a ruler on each path. No unit 4 letter.
+s04-P92-4,It is redder at night.,,,,"Uses the clock and not the air. Ask, “What color was the Moon at midnight?” No unit 4 letter."
+s04-P92-5,"It fits, because the Moon was red.",,,,"Looks at the color alone. Ask, “How much air was above it?” No unit 4 letter."
+s04-P92-6,The air adds red to the light.,,,,"Then the light would be brighter. Ask, “Why is it dimmer?” No unit 4 letter."
+s04-P92-6,The Moon is farther away when it is low.,,,,Uses distance and not air. No unit 4 letter.
+s04-P92-7,Look at the water.,,,,"Nothing is changed. Ask, “What would you do the second time?” No unit 4 letter."
+s04-X92,The wall changed.,,,,"Not yet. Thinks that the thing changed, and not the light. No unit 4 letter."
+s04-X92,"The Sun turns red, or it is farther away.",,,,Not yet. Leaves out the air. No unit 4 letter.
+s04-X92,The light goes through more air.,,,,"Nearly there. Ask, “What does the air do to the light?” No unit 4 letter."
+s04-X92,The air adds red.,,,,"Nearly there. Ask, “Then why is the wall dimmer?” No unit 4 letter."
+s04-P93-1,"The same, because the books match.",,,,Leaves out the height. No unit 4 letter.
+s04-P93-2,The red goes up.,,,,"Compares red with blue, and not red with red. Ask, “Is 63 more than 89?” No unit 4 letter."
+s04-P93-3,More bits make more light.,,,,"No light is added. Ask, “How many units started?” No unit 4 letter."
+s04-P93-4,"It is gone, because the light was absorbed.",,,D,Thinks that absorbing destroys energy.
+s04-P93-5,The far end is the sky.,,,,"Ask, “Where are you when you see the low Sun?” No unit 4 letter."
+s04-P93-6,The sky is blue because it reflects the sea.,,,,"Leaves out the air. Ask, “What color came out at the sides of the tub?” No unit 4 letter."
+s04-P93-6,The air makes the light red.,,,,The air adds no red. Compare the units before and after the tub. No unit 4 letter.
+s04-P93-7,It was right.,,,,"Ask, “Which number from tub 1 shows it?” No unit 4 letter."
+s04-X93,Kim is right.,,,D,Not yet. Thinks that absorbing destroys energy.
+s04-X93,"Blue, absorbed. Green, transmitted. Red, scattered.",,,,Not yet. Two colors are wrong. No unit 4 letter.
+s04-X93,Energy cannot be destroyed.,,,,"Nearly there. Ask, “Where is the energy now?” No unit 4 letter."
+s04-X93,"Blue, absorbed. Green, transmitted. Red, absorbed. The energy warms the block.",,,,"Nearly there. One color is wrong. Ask, “Where did the 59 units come out?” No unit 4 letter."
+s04-P94-1,The wavelength is 14 centimeters.,,,,"Reads the place of the last top, and not the space between two tops. No unit 4 letter."
+s04-P94-2,The second wave has its tops closer together.,,,E,Thinks that brighter light has a shorter wavelength.
+s04-P94-3,It was the same both times.,,,,The card may have moved. Point to the mark for the first try. No unit 4 letter.
+s04-P94-4,"Red, blue, green.",,,,"The order is mixed. Look again, from one edge to the other. No unit 4 letter."
+s04-P94-5,The two paths are the same.,,,F,Thinks that all the colors turn by the same amount.
+s04-P94-5,The light curves inside the prism.,,,,Light goes straight inside one material. No unit 4 letter.
+s04-P94-6,"Yes, because they all go through one prism.",,,F,Leaves out the record.
+s04-P94-7,Water does not bend light.,,,,Then the strip would not move. Point to the second mark. No unit 4 letter.
+s04-X94,"In (a), the tops are closer together.",,,E,Not yet. Thinks that brighter light has a shorter wavelength.
+s04-X94,"In (b), the tops are closer together, or nothing changed.",,,,Not yet. Turns color and wavelength around. No unit 4 letter.
+s04-X94,"Both waves are right, with no reason in (b).",,,,"Nearly there. Ask, “What does the space between two tops tell us?” No unit 4 letter."
+s04-P95-1,The sound is destroyed in the mat.,,,D,Thinks that absorbing destroys energy.
+s04-P95-2,"It stops none, because it is clear.",,,I,Thinks that a clear thing lets all the light through.
+s04-P95-2,The energy of the blue light is gone.,,,D,Thinks that absorbing destroys energy.
+s04-P95-3,The book was bright.,,,,"Looks at the book, and not at the two cards. No unit 4 letter."
+s04-P95-4,"The light ends in the dark card stock, and its energy is gone.",,,D,Thinks that absorbing destroys energy.
+s04-P95-5,"The Sun is too far away, or it is not loud enough.",,,H,Thinks that a loud sound could cross empty space.
+s04-P95-5,There is air all the way to the Sun.,,,G,Thinks that light needs air.
+s04-P95-6,The bright wave has its tops closer together.,,,E,Thinks that brighter light has a shorter wavelength.
+s04-X95,They hear the bell.,,,H,Not yet. Thinks that sound crosses an empty gap.
+s04-X95,"They cannot see the flash, because there is no air.",,,G,Not yet. Thinks that light needs air.
+s04-X95,Omar is right.,,,I,Not yet. Thinks that a clear thing lets all the light through.
+s04-X95,The energy of the green light is gone.,,,D,Not yet. Thinks that absorbing destroys energy.
+s04-X95,They see the flash because light is faster than sound.,,,,"Nearly there. It is true, but it is not the reason. Ask, “What is there between the ships?” No unit 4 letter."
+s04-P96-1,It shows where the field is strongest.,,,,Reads strength from a direction. No unit 4 letter.
+s04-P96-2,The Moon makes the red light.,,,,"Ask, “What reaches the Moon inside the shadow?” No unit 4 letter."
+s04-P96-2,The light goes straight past Earth to the Moon.,,,,"Then it would miss the shadow. Ask, “Where does the light turn?” No unit 4 letter."
+s04-P96-3,Earth’s shadow is red.,,,,"A shadow is a place with little light. Ask, “Where does the light in it come from?” No unit 4 letter."
+s04-P96-4,Sound crosses empty space.,,,H,Thinks that sound needs no material.
+s04-P96-4,Light does not cross empty space.,,,G,Thinks that light needs air.
+s04-P96-5,"Yes, because 40 kilometers is big.",,,,Leaves out the smallest thing that shows. No unit 4 letter.
+s04-P96-6,Is space cold?,,,,Not about a size or a distance. No unit 4 letter.
+s04-X96,The Moon makes its own light.,,,,Not yet. Leaves out sunlight. No unit 4 letter.
+s04-X96,"The Moon looks brighter, or blue.",,,,Not yet. Turns the effect of the air around. No unit 4 letter.
+s04-X96,The dust is red and colors the light.,,,,Not yet. Thinks that the air adds red. No unit 4 letter.
+s04-X96,"It is darker red, because of the dust.",,,,"Nearly there. Ask, “What does dust do to the blue light?” No unit 4 letter."
+s04-P97-1,None.,,,,It is an extra. It is not scored. No unit 4 letter.
+s04-P97-2,I am sure of everything.,,,,Ask for one idea and one day. No unit 4 letter.
+s04-M1,(a) Earth’s shadow covers part of the Moon.,,,A,Uses Earth’s shadow for the phases.
+s04-M1,(d) Every full moon makes an eclipse.,,,B,Leaves out the tilted path.
+s04-M1,(e) The planet is closer to its star in the warm season.,,,C,Uses distance for the seasons.
+s04-M1,"(c) and (d) are right, but changed over.",,,,Write “line-up” on the list. No unit 4 letter.
+s04-M2,(a) The light in the padding is destroyed.,,,D,Thinks that absorbing destroys energy.
+s04-M2,(c) The tops are closer together.,,,E,Thinks that brighter light has a shorter wavelength.
+s04-M2,(d) Both colors bend the same.,,,F,Thinks that all colors bend by one amount.
+s04-M2,(e) Light needs air to cross.,,,G,Thinks that light needs a material.
+s04-M2,(e) A loud sound would cross the gap.,,,H,Thinks that sound needs no material.
+s04-M2,"(f) Panel Z, because it is clear.",,,I,Thinks that a clear panel is right for every color.
