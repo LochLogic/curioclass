@@ -7,7 +7,7 @@ credit: ours
 ---
 # Answer sheets for the mid-unit assessment
 
-Use these only when a student does the assessment in the same room. Give each table one sheet, and collect it after the Warm-up. Nobody reads it aloud. Cut the sheets apart on the lines.
+Use these only when a student does the assessment in the same room. Give each table one sheet, and collect it after five minutes. Nobody reads it aloud. Cut the sheets apart on the lines.
 
 ### Item 1, for day 67
 

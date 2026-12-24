@@ -9,7 +9,7 @@ credit: Adapted from OpenSciEd Unit 8.3, lessons 9 to 12, https://openscied.org/
 
 ## How the days run
 
-On day 67 students plan a test of the gap. On day 68 three lanes pull magnets apart, three times at each gap. On day 69 the class draws the readings, and tests a guess. On day 70 it compares one magnet with two, and reads two model records. On days 71 and 72 it sums up, and turns to Earth and a book.
+On day 67 students plan a test of the gap. On day 68 three lanes pull magnets apart, three times at each gap. On day 69 the class draws them, and tests a guess. On day 70 it compares one and two magnets, and reads two model records. On days 71 and 72 it sums up, and turns to Earth and a book.
 
 ## What to know before you teach
 
@@ -38,7 +38,7 @@ Use the three lanes, carts and block magnets from day 60, with unlike ends facin
 
 1. Make pads of sticky notes, each exactly 1 centimeter thick. Tape one over the end of the fixed magnet. It stays there, so the magnets can never touch.
 2. More pads make the gap 2 or 3 centimeters. The gap goes from the end of one magnet to the end of the other. Pads go in while a student holds the cart 20 centimeters away.
-3. Tie 40 centimeters of string from the back of the cart to the force scale. This keeps the steel spring of the scale away from the magnets.
+3. Tie 40 centimeters of string from the back of the cart to the force scale. This keeps the scale’s steel spring away from the magnets.
 4. Lay two sponges 15 centimeters behind the cart, with the string between them.
 
 Set the scale to zero, lying flat. The cart touches the pad. The puller pulls slowly and level, and the caller says the last number before the cart lets go.
@@ -60,7 +60,7 @@ One cart has one magnet, and a small rice bag with the mass of a magnet. The oth
 
 ## A student who was absent
 
-**On day 66.** The student does both assessment items on day 67, from the bell, for 35 minutes: 20 and 15. The records and the folder stay with you. The best place is the library or another teacher’s room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 goes back on day 74.
+**On day 66.** The student does both assessment items on day 67, from the bell, for 35 minutes: 20 and 15. The records and the folder stay with you. The best place is the library or another room, before any page goes back. With no other room, the student sits at the back, facing the wall. Then put the answer sheets on the tables, read nothing aloud, and collect them after five minutes. The student comes back in On your own, reads the table’s plan, and does the exit ticket. Mark both items that night, and hand them back on day 68. A student who comes back later does the same on that day. That paper goes back the next day, and one from day 72 goes back on day 74.
 
 **On days 64 and 65.** On day 67 the student writes boxes 1, 3 and 4 of “My electric test” in ten minutes, from the readings of day 66. Score it that night. A student who missed days 64 to 66 has no readings. The test stays “not finished,” and is not a zero.
 
@@ -69,13 +69,13 @@ One cart has one magnet, and a small rice bag with the mass of a magnet. The oth
 ## Supplies
 
 - **Three lanes, three carts, six bar magnets, six sponges and three force scales,** for days 67 to 70.
-- **Sticky notes,** for nine pads and three half pads.
+- **Sticky notes,** for nine pads and three half pads, or nine half and three quarter pads if the pulls are weak.
 - **Six thin books, each under 170 grams,** tied with string, six towels and six measuring tapes, for day 72.
-- **To copy:** the printed force record, model records 5 and 6, the answer sheets and the right drawing for day 72.
+- **To copy:** the printed force record, model records 5 and 6, the answer sheets and day 72’s right drawing.
 
 ## Safety
 
-Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards.” Never ask who has an implant. Anyone may use the printed force record at a table two meters away, with no reason given. Lanes stay 1 meter apart. Count six magnets out and in. Everyone wears goggles while magnets are out. Books stay over a mat and never go above 40 centimeters.
+Read the magnet rule aloud on days 67 to 70: “Magnets stay at least 15 centimeters from any medical implant, and away from phones and cards.” Never ask who has an implant. Anyone may use the printed force record at a table two meters away, with no reason given. Lanes stay 1 meter apart. Count six magnets out and in. Everyone wears goggles while magnets are out on days 68 to 70. On day 67 only you do. Books stay over a mat and never go above 40 centimeters.
 
 ## After class
 
@@ -83,4 +83,4 @@ Mark item 2 on day 67. On days 68, 69, 70 and 72, sort the exit tickets into thr
 
 ## A room with nothing
 
-The printed force record carries days 68 to 70 and the readings of day 72. Students still plan, find means, draw and explain. The readings are invented, so they are weaker evidence than a real test.
+The printed force record carries days 68 to 70 and day 72’s readings. Its readings are invented, so they are weaker evidence.
