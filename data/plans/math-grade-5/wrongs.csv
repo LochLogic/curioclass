@@ -736,3 +736,83 @@ s06-X86,8.9 for the tenth,,,F,Drops the last digits.
 s06-X86,8.96 for the hundredth,,,F,Drops the last digits.
 s06-X86,"8.9 and 9.0, with or without 8.95",,,G,Names the neighbors of the wrong place.
 s06-X86,I dropped the 5,,,F,Drops the last digits.
+s06-E1a,170 for either time,,,G,Rounds a rounded number.
+s06-E1a,One empty box,,,,No letter. One number is missing.
+s06-E1b,164 for either time,,,F,Drops the last digits.
+s06-E1c,164.9 for either time,,,F,Drops the last digits.
+s06-E1c,164.10,,,,No letter. Ten tenths make one.
+s06-E1d,164.95 or 164.9 for 164.958,,,F,Drops the last digits.
+s06-E1d,164.97 for 164.962,,,G,Rounds by the wrong digit.
+s06-E1d,165.0,,,,No letter. It is in tenths.
+s06-E1e,"164.9 and 165.0, or 164 and 165, with or without a halfway number",,,G,Names the neighbors of the wrong place.
+s06-E1e,"164.95 and 164.96, with no halfway number",,,,No letter. One number is missing.
+s06-E1f,164.95,,,F,Drops the last digits.
+s06-E1f,"164.96, because 8 rounds up",,,,No letter. It does not use the halfway number.
+s06-E1f,164.955 is halfway,,,,No letter. It compares nothing.
+s06-E1f,164.96 with no reason,,,,No letter. The reason is missing.
+s06-E1g,"Yes, or equal because both are 164.96",,,H,Takes equal rounded numbers as equal first numbers.
+s06-E1g,"No, with no original times",,,,No letter. The two times are missing.
+s06-E1g,"No, 164.958 is greater than 164.962",,,,No letter. The statement is false.
+s06-E1h,"The nearest tenth, or the nearest hundredth, when the student’s own table gives two equal times",,,,No letter. The choice gives two equal times.
+s06-E2a,"60, 6, 0.06, 0.006",,,B,Uses the wrong place unit.
+s06-E2a,"Tens, ones, tenths and hundredths, with no number",,,,No letter. The numbers are missing.
+s06-E2b,1/10,F(1;10),1/10,A,Trades ten times and one tenth.
+s06-E2c,10,10,10,A,Trades ten times and one tenth.
+s06-E2c,Ten times less,,,,No letter. The sheet asks how many times as much.
+s06-E2d,Ten tenths make one hundredth,,,A,Trades ten times and one tenth.
+s06-E2d,They are in different places,,,,No letter. It adds nothing.
+s06-E2d,The decimal point moves one place,,,,"No letter. It tells a step, not what the places are worth."
+s06-E3a,"Twenty-seven hundredths, tenths, thousands or thousand, or no unit",,,B,Uses the wrong place unit.
+s06-E3a,A name that says “point”,,,B,Uses the wrong place unit.
+s06-E3a,Forty-eight for 408,,,C,Drops the zero inside the number.
+s06-E3a,Two hundredths and seven thousandths,,,,No letter. It uses two units.
+s06-E3b,2 × (1/10) + 7 × (1/100),,,C,Works from 408.27.
+s06-E3b,4 × 10 + 8 × 1,,,C,Works from 48.
+s06-E3b,A digit with any other wrong place unit,,,B,Uses the wrong place unit.
+s06-E3b,27 × (1/1000) as one part,,,,No letter. Each digit needs its own part.
+s06-E3b,0.02 or 0.007 alone,,,,No letter. The multiplication is missing.
+s06-E3c,63.5,,,C,Drops the zero inside the number.
+s06-E3c,63.005,,,B,Uses the wrong place unit.
+s06-E4a,<,,,D,Takes the longer number as the greater one.
+s06-E4a,=,,,,No letter.
+s06-E4b,=,,,C,Drops the zero inside the number.
+s06-E4b,>,,,D,Takes the longer number as the greater one.
+s06-E4c,>,,,E,Lets the last zero add to the value.
+s06-E4c,<,,,,No letter.
+s06-E4d,"14.527 is longer, or 527 is more than 53",,,D,Takes the longer number as the greater one.
+s06-E4d,3 tenths are more than 2 tenths,,,B,Uses the wrong place unit.
+s06-E4d,14.530 is more than 14.527,,,,No letter. It names no place unit.
+s06-E4e,"The last 0 makes it more, 14.530 is longer, or 530 is more than 53",,,E,Lets the last zero add to the value.
+s06-E4e,Zero more hundredths,,,B,Uses the wrong place unit.
+s06-E4e,The 0 at the end means nothing,,,,No letter. It names no place unit.
+s06-X87,0.493 last,,,D,Takes the longer number as the greater one.
+s06-X87,"0.493 has more digits, or 493 is more than 5",,,D,Takes the longer number as the greater one.
+s06-X87,5 hundredths are more than 4 hundredths,,,B,Uses the wrong place unit.
+s06-X87,"0.500 is more than 0.493, for the reason",,,,No letter. It names no place unit.
+s06-X87,0.494 after a right order,,,,No letter. It is not between them.
+s06-X87,49 thousandths for 0.49,,,B,Uses the wrong place unit.
+s06-X87,0.49 copied with no change,,,,No letter. It is not in thousandths.
+s06-X88,31.28 for 31.286,,,F,Drops the last digits.
+s06-X88,31.86 or 31.2086 for the second length,,,,No letter. The digits are not in their places.
+s06-X88,Both 31.3,,,,No letter. They are in tenths.
+s06-X90a,0.08 and 0.008,,,B,Uses the wrong place unit.
+s06-X90a,1/10 for the first compared with the second,,,A,Trades ten times and one tenth.
+s06-X90a,10 for the second compared with the first,,,A,Trades ten times and one tenth.
+s06-X90a,Ten tenths make one hundredth,,,A,Trades ten times and one tenth.
+s06-X90b,9 × (1/100),,,C,Drops the zero inside the number.
+s06-X90b,A digit with any other wrong place unit,,,B,Uses the wrong place unit.
+s06-X90b,"Twenty-nine, with any unit",,,C,Drops the zero inside the number.
+s06-X90b,"Two hundred nine, with hundredths, tenths, thousands, thousand or no unit",,,B,Uses the wrong place unit.
+s06-X90b,A name that says “point”,,,B,Uses the wrong place unit.
+s06-X90c,< for the first pair,,,D,Takes the longer number as the greater one.
+s06-X90c,> for the second pair,,,E,Lets the last zero add to the value.
+s06-X90c,"9.689 is longer, or 689 is more than 7",,,D,Takes the longer number as the greater one.
+s06-X90c,7 hundredths are more than 6 hundredths,,,B,Uses the wrong place unit.
+s06-X90c,"9.700 is more than 9.689, for the reason",,,,No letter. It names no place unit.
+s06-X90c,"The last 0 makes it more, 4.280 is longer, or 280 is more than 28",,,E,Lets the last zero add to the value.
+s06-X90c,Zero more hundredths,,,B,Uses the wrong place unit.
+s06-X90d,18.26 for 18.267,,,F,Drops the last digits.
+s06-X90d,18.28 for 18.274,,,G,Rounds by the wrong digit.
+s06-X90d,"18.25, from 18.2 and 18.3",,,G,Names the neighbors of the wrong place.
+s06-X90d,"Yes, or equal because both are 18.27",,,H,Takes equal rounded numbers as equal first numbers.
+s06-X90d,"No, with no original times",,,,No letter. The two times are missing.
