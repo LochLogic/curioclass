@@ -5,7 +5,7 @@ author: "Curio Class"
 year: 2026
 kind: "informational"
 form: "public letter"
-word_count: 306
+word_count: 307
 use: "Course check 2, form B, for a student who missed day 109 or 110."
 days: "110, 111, 112"
 edition: "Curio Class 2026"
