@@ -20,7 +20,7 @@ glosses: "Congress, the group that made decisions for the states."
 
 C1. On July 4, 1776, Congress approved the final words of the Declaration of Independence. Leaders and soldiers in many places needed to know what it said. But a single page cannot travel to every reader. Sharing the text elsewhere required copies that preserved its words.
 
-C2. Printers at John Dunlap's shop in Philadelphia had a way to repeat those words on paper. With ink on rows of small metal letters, they pressed out a proof, looked for mistakes and made a few changes. Only then did they print about two hundred copies. The same rows of letters could put the same words on every sheet.
+C2. Printers at John Dunlap's shop in Philadelphia had a way to repeat those words on paper. With ink on rows of small metal letters, they pressed out a proof, looked for mistakes and made a few changes. Only then did they print perhaps two hundred copies. The same rows of letters could put the same words on every sheet.
 
 C3. Such copies traveled to assemblies and army commanders far from the shop. For a manuscript, a writer forms each word with a pen, one line after another. A printed sheet instead receives its words from the inked letters. Comparing copies can help a reader check a doubtful word. The Declaration's words could spread even though the page sent to the printer was lost.
 <!-- reading-text:end -->
