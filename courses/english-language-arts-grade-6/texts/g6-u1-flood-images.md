@@ -5,7 +5,7 @@ author: "Curio Class"
 year: 2026
 kind: informational
 form: short explainer
-word_count: 193
+word_count: 195
 use: "Form B of the day 31 cold reading, with Workrooms and the River, for C2 and C6. Hold for a student who was away on day 31, or for a later recheck."
 days: "32 (reserve form)"
 edition: "Curio Class 2026"
@@ -38,6 +38,7 @@ Hold this passage and *Workrooms and the River* until a student sits form B. Rel
 
 The words are ours. The facts were checked on 2026-12-24 against these pages.
 
+- U.S. Geological Survey, *High-Water Marks and Flooding*. <https://www.usgs.gov/water-science-school/science/high-water-marks-and-flooding>. It covers how flood records help with planning beside rivers, maps and structures.
 - U.S. Geological Survey, *Landsat Before, After Images Show Flooding in Carolinas From Florence*. <https://www.usgs.gov/news/featured-story/landsat-after-images-show-flooding-carolinas-florence>. It covers images before and during a flood, one taken while a river was still rising, and their use in planning.
 - NASA, *Landsat 9*. <https://science.nasa.gov/mission/landsat-9/>. It says that Landsat 8 and 9 together observe the same place every 8 days.
 - NASA, *Mapping Past Floods to Help Predict Future Ones*, December 11, 2019. <https://science.nasa.gov/missions/landsat/mapping-past-floods-to-help-predict-future-ones/>. It covers clouds, overhanging vegetation, and stream gage records used with images.

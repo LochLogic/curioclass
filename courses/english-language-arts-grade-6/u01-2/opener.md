@@ -21,7 +21,7 @@ For errors C and D, turn a topic into a message or take a judgment out of a summ
 
 ## When somebody is away
 
-- **Day 6.** On day 7 the student sits form B, a different myth with the same six questions, for the first 39 minutes. The away card and three envelopes are in the teacher folder. By then classmates have their first story back, so use a far corner, facing away, or another room with an adult. The student reads chapter 5 in the next reading time. Mark form B that evening, about two minutes. It goes back in the reading time on day 11, when the student finishes any starred leaf first and then does the job for the letter. Mark the new work that evening, under Final.
+- **Day 6.** On day 7 the student sits form B, a different myth with the same six questions, for the first 39 minutes. The away card and three envelopes are in the teacher folder. By then classmates have their first story back, so use a far corner, facing away, or another room with an adult. The student reads chapter 5 in the next reading time. Mark form B that evening, about two minutes. It goes back, with the story, in the reading time on day 11, when the student finishes any starred leaf first and then does the job for the letter. Mark the new work that evening, under Final.
 - **Days 6 and 7.** Form B waits for day 13, a rereading day, again for the first 39 minutes. It goes back in the reading time on day 14, for the same two jobs. Lend the student the day 7 page, which has the table of letters.
 
 ## Set out
