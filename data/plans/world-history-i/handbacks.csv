@@ -68,7 +68,7 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s01-X15b,warm-up,0,S,"day 15 exit: a source that could show a link, inside the X15 repair"
 15,16,s02-R1,own,5,,"readiness check: one founder; with the reference cards, in the small group. Error letter in unit 2: A"
 15,16,s02-R2,own,0,,readiness check: a carrier; in the same five minutes; met again on day 23. Error letter in unit 2: D
-15,16,s02-R3,warm-up,5,,"readiness check: the place of ancient Israel, on the map; what monotheism means comes back on day 20. Error letter in unit 2: B"
+15,16,s02-R3,warm-up,5,,"readiness check: the place of ancient Israel, on the map; what monotheism means comes back on days 18 and 20. Error letter in unit 2: B"
 15,16,s02-R4,own,0,,readiness check: filial piety; in the same five minutes; met again on day 18. Error letter in unit 2: N
 15,16,s02-R5,own,0,,readiness check: the Jewish setting of Christianity; in the same five minutes; met again on day 19. Error letter in unit 2: C
 15,16,s02-R6,warm-up,0,,"readiness check: Mecca and Medina, on the map; inside the five minutes; met again on days 19 and 24. Error letter in unit 2: C"
@@ -86,5 +86,5 @@ from_day,to_day,what,where,minutes,error,note
 18,19,s02-X18,own,5,N,"day 18 exit: covenant, and filial piety"
 18,19,s02-X18b,own,0,,"day 18 exit: one more teaching each, inside the X18 repair"
 19,20,s02-X19,own,5,V,day 19 exit: one God in both faiths; error W is met in the same group
-19,20,s02-X19b,own,0,,"day 19 exit: one teaching each, inside the X19 repair"
+19,20,s02-X19b,own,0,,"day 19 exit: one more teaching each, inside the X19 repair"
 20,21,s02-X20,own,5,B,day 20 exit: shared history and different teachings; error I is met in the same group. Section 2.2 sets the part
