@@ -224,7 +224,7 @@ The four lines that you write are about the claim and its support, the countercl
 2. The debates made slavery the question that voters and candidates had to answer, with a detail from Source E, such as “the real issue.”
 3. The raid was an armed attack, so it spread fear and blame, with a detail from Source F, such as slaveholders’ charge that Republicans “stir up” revolts. “It was an armed attack,” with nothing about what followed, only repeats the note.
 
-A good answer: “The Court said that Congress could not keep slavery out of a territory. The debates put slavery in front of the voters, and Lincoln called it the real issue. The raid made slaveholders afraid, and they blamed Republicans, but Lincoln said that John Brown was no Republican.” Three ways that are all “people got angry” are one way.
+A good answer: “The Court said that Congress could not keep slavery out of a territory, so it could spread to any of them. The debates put slavery in front of the voters, and Lincoln called it the real issue. The raid made slaveholders afraid, and they blamed Republicans, but Lincoln said that John Brown was no Republican.” Three ways that are all “people got angry” are one way.
 
 **Second try 72.** Westland as a slave state gives that side 22 senators and leaves the other with 20. That side could pass or stop laws, such as laws about slavery in the next territory. Enslavers could gain land and votes. Free farmers could lose the land, and their side could lose votes.
 
