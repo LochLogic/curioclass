@@ -92,7 +92,7 @@ Give the student that day’s page and the right exit answer on a card. A groupm
 
 ## Safety
 
-Read these lines aloud on days 83, 85 and 86. “Nobody looks at the Sun, in class or at home, not even at sunset at the end of a street. Sunglasses do not make it safe. The lamp is off whenever it is moved, turned or leveled. It is never pointed at a person. Nobody looks into the lamp. Hands reach in from the side, and heads stay out of the beam. Cut only when other hands are clear of the string, points away from people.”
+Read these lines aloud on days 83, 85 and 86. “Nobody looks at the Sun, in class or at home, not even at sunset at the end of a street. Sunglasses do not make it safe. The lamp is off whenever it is moved, turned or leveled. It is never pointed at a person. Nobody looks into the lamp. Hands reach in from the side, and heads stay out of the beam. Cut only when other hands are clear, points away from people.”
 
 Everyone sits along the two long sides. Bags are off the floor. Lights near the door stay on, and there is light to walk by. Goggles guard against bumps only. Switch off a warm or flickering lamp.
 
