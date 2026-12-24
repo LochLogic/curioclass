@@ -50,10 +50,10 @@ The day 132 paper is the first half of the unit assessment. Day 134 is the secon
 | Evening, day 134 | 30 second sheets at 40 seconds | 20 |
 | In class, day 135 | 13 third sheets at 45 seconds | 10 |
 | Evening, day 135 | 30 tickets, then 17 third sheets | 23 |
-| In class, day 136 | 5 storm scenes | 7½ |
+| In class, day 136 | 30 Folder ticks at 10 seconds, then 3 storm scenes | 9½ |
 | Evening, day 136 | 30 tickets, then 30 mended answers at 15 seconds | 17½ |
 
-That leaves two storm scenes for a quiet moment. A late form B adds about two and a half minutes on day 136. These times are our estimates. If you run behind, let the storm scenes slide. Nobody is waiting for them.
+That leaves four storm scenes for a quiet moment. A late form B adds about two and a half minutes on day 136. These times are our estimates. If you run behind, let the storm scenes slide. Nobody is waiting for them.
 
 ## Where each paper ends
 
@@ -61,7 +61,7 @@ That leaves two storm scenes for a quiet moment. A late form B adds about two an
 |---|---|---|
 | Day 130 ticket and listening note | Day 131, Warm-up and work alone | Reading folder |
 | Day 131 ticket | Day 132, Warm-up | Reading folder |
-| Day 132 scene paper | Day 133, Warm-up | Reading folder |
+| Day 132 scene paper | Day 133, Warm-up. A late one, day 135 | Reading folder |
 | Day 133 ticket | Day 135, Warm-up | Reading folder |
 | Sheets 1 and 2 | Day 135, with one cue | Teacher folder |
 | Day 135 ticket | Day 136, Warm-up | Reading folder |
@@ -76,7 +76,7 @@ The next day begins with a clean copy of the missed ticket, and the new page wai
 - **Day 130.** On day 131, somebody reads scene 3 and then the ticket's play aloud to the student.
 - **Day 131.** Only the ticket is owed. You'll hear the student talk on day 136.
 - **Day 132.** The student writes the scene paper on day 133, at a quiet desk. You read the scene to them live, in the hall or a far corner, while partners read aloud. The day 133 work isn't owed, but the ticket is.
-- **Days 132 and 133.** The student sits the assessment with the class on day 134. On day 135 the day 133 ticket comes first, and the scene paper is written in the reading time of days 135 and 136.
+- **Days 132 and 133.** The student sits the assessment with the class on day 134. On day 135 the day 133 ticket comes first, and the scene paper is written in the reading time of days 135 and 136. It goes back in the first reading time of unit 6.
 - **Day 133.** That ticket waits until day 135. Nothing comes before the assessment on day 134.
 - **Day 134.** On day 135 the student sits form B, two different texts with the same seven kinds of question. Use another room with an adult if you can. If not, choose a far desk, and nobody reads an assessment answer aloud. On day 136 the student mends the day 133 ticket, and reads while the others look at sheet 3. Mark form B that evening. It goes back in the first reading time of unit 6.
 - **Day 135.** Day 136 begins with that ticket. All three sheets go back in the reading time, with one slip.

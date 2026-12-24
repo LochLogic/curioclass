@@ -21,7 +21,7 @@ Read the new version, and glance at the first draft for the change, about 90 sec
 | **Style** | Sentences vary, and the voice stays the same. | One pattern. |
 | **Who** | Each *she* or *they* has one owner (error M), and the teller stays *I* (error O). | “She gave it to her.” |
 
-A scene can be clear and still be short of 200 words. Dialect and home language in the talk are fine. While you have the folder open, look at the dates for the Folder tick on the unit 5 end record.
+A scene can be clear and still be short of 200 words. Dialect and home language in the talk are fine. The date on the scene counts toward the Folder tick on the unit 5 end record.
 
 | Student&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Start to Who, in order | Student&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Start to Who, in order |
 |---|---|---|---|

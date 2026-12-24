@@ -48,7 +48,7 @@ ______________________________________________________________________
 
 ______________________________________________________________________
 
-**3.** *Orderly* and *regimented* could both describe the marks on the page. What meaning do the two words share?
+**3.** *Orderly* and *stiff* could both describe the marks on the page. What meaning do the two words share?
 
 ______________________________________________________________________
 
