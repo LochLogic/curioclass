@@ -46,7 +46,7 @@ Four marks, 0 to 2, on the talk record. Read no papers during a talk.
 |---|---|---|
 | **a. Order and facts** (SL.6.4) | A recommendation, two findings that lead to it, and a close. The facts are true to the packet. | Loose facts, in no order |
 | **b. Voice and eyes** (SL.6.4) | All three: loud enough, clear words, eyes up. Two of the three is a 1. | Read to the desk |
-| **c. Display** (SL.6.5) | The speaker points to a label and says what it shows. | The page is held up, and nobody explains it (error B). |
+| **c. Display** (SL.6.5) | The speaker points to a part of the display, or names it, and says what it tells us about the finding. | The page is held up, and nobody explains it (error B). |
 | **d. For the council** (SL.6.6) | Formal language that fits a council, and an answer that fits the question | “It's, like, whatever.” |
 
 Tick **S** if the answer named a source. An accent, a dialect, a home language or a stammer never lowers a mark. A signed talk is marked for clear signs and pace. If another way of looking at listeners was agreed, that counts as eyes up. For a recording or a device, mark words that everyone can follow, and eyes on the listeners. The answer can be written or pointed to. Write **open** where a noise or a break took the chance away.

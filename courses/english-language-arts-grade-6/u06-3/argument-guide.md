@@ -34,7 +34,7 @@ If the writer hasn't reached the flyer, cue the reason. The flyer is on the stud
 Read the last version, with the cue beside it.
 
 - **30 seconds.** The opening. Mark a.
-- **60 seconds.** Each reason, for a detail and a name, and then the flyer test. Mark b. If a line answers the question on Side 2, circle the Q tick on the record.
+- **60 seconds.** Each reason, for a detail and a name, and then the flyer test. Mark b. Circle the Q tick if the record says it is earned.
 - **30 seconds.** The first line of every other paragraph. Mark c and d.
 - **15 seconds.** The ending. Mark e.
 - **15 seconds.** Mark f, and write all six at the foot of Side 2.
