@@ -37,4 +37,4 @@ Lower page, not counted: u04-2.md section 11 says the family story still needs i
 
 Not checked: text complexity (no measure on file) and the outside web sources.
 
-<!-- read-hashes {"day:english-language-arts-grade-6:4": {"courses/english-language-arts-grade-6/u01-2/d004.md": "e2fc45602c9aa537"}} -->
+<!-- read-hashes {"unit:english-language-arts-grade-6:4": {"docs/courses/english-language-arts-grade-6/s04.md": "5841abfadfbca2b3"}} -->
