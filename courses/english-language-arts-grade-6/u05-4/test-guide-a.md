@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 5.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Teacher only. Keep it in the teacher folder. A classmate may still be waiting to sit an assessment, so nobody sees this before then.
+teacher_note: Teacher only. Keep it in the teacher folder. A classmate may still have to sit an assessment, so nobody sees it before then.
 ---
 # Unit 5 test guide: form A
 
@@ -25,6 +25,6 @@ Each question gets one mark: 2 when every look-for is there, 1 when some are, 0 
 
 | **Sheet 3** |
 |---|
-| **6.** One mark, and a tick. **Alike**, beyond the topic: both people are sure at first, both turn out wrong, both change the drawing, both leave something open, both treat the arrow or the water as if it could act, both are told by *I*. **Different**, in the telling or in what they say: the story goes through what happened step by step, and has a brother, two pools and times; the poem does it in three stanzas with rhyme, never crosses the arrow out, and turns it into a question; or the story sorts seen from guessed, and the poem says that the rain can't be told what to do. Give 2 for both and 1 for one. “One is a story and one is a poem” isn't enough until it says what that changes. “They're both about rain” is 0 (error F). **The tick** is for a detail from each text that goes with the comparison. A liking alone gets no tick (error G). |
-| **7.** Three links. A stanza is a part of a poem. Rattling is a kind of sound, or makes one. A gust causes rattling. Give 2 for all three, and 1 for one or two. Any words that show the link are fine. The same link for every pair earns 1 if it's right for one of them, and the cue (error I). “They all go together” is 0. |
-| **Folder.** Tick it when the student has the long unit 3 report, with a comment and a later change, and two dated short pieces: the storm scene from days 127 and 128, and the day 133 paragraph. If the report or its dates are missing, write “long piece still to see.” One paragraph alone is error H. |
+| **6.** One mark, and a tick. **Alike**, beyond the topic: both people are sure at first, both turn out wrong, both change the drawing, both leave something open, both treat the arrow or the water as if it could act, both are told by *I*. **Different**, in the telling or in what they say: the story goes step by step, and has a brother, two pools and times; the poem does it in three stanzas with rhyme, never crosses the arrow out, and turns it into a question; or the story sorts seen from guessed, and the poem says that the rain can't be told what to do. Give 2 for both and 1 for one. “One is a story and one is a poem” isn't enough until it says what that changes. “They're both about rain” is 0 (error F). **The tick** is for a detail from each text that goes with the comparison. A liking alone gets no tick (error G). |
+| **7.** Three links. A stanza is a part of a poem. Rattling is a kind of sound, or makes one. A gust causes rattling. Give 2 for all three, and 1 for one or two. Any words that show the link are fine. The same link for every pair, and not only the same word, earns 1 if it's right for one of them, and the cue (error I). “They all go together” is 0. |
+| **Folder.** Tick it when the student has the long unit 3 report, with a comment and a later change, and two dated short pieces: the storm scene from days 127 and 128, and the day 133 paragraph. If the report or its dates are missing, write “long piece still to see” (error H). |
