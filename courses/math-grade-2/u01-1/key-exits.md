@@ -11,7 +11,7 @@ Keep this copy with the teacher.
 
 - **s01-X1a.** 1 + 1 = 2
   Error A. The starting dot was counted as the one advance.
-  Record a lifted flap as help.
+  Error B. Counts both dots from one.
 - **s01-X1b.** 1
   Error I. Rejects a total on the left despite equal quantities.
 - **s01-X2a.** 6 = 6 + 0 or 6 = 0 + 6.
@@ -20,9 +20,10 @@ Keep this copy with the teacher.
 - **s01-X2b.** 6 - 6 = 0 or 0 = 6 - 6.
   The equation removes all 6 and gives 0; either equality direction is true.
   Error J. The removed group is counted as the part that remains.
-- **s01-X3.** 3
+- **s01-X3.** 4
+  The same 4 fits both equations: 15 + 4 = 19 and 19 - 15 = 4.
   Error I. The child rejects 19 on the left of the addition equation.
-  Error J. The part subtracted is also given as the remaining part.
+  Error J. The part subtracted is also given as the remaining part, 15.
 - **s01-X4.** Mark “Take one off 20.” The adjusted sum is 19.
   Marks the one-off move from the supplied sum.
   Error B. The chosen route starts a new count instead of using the fact.

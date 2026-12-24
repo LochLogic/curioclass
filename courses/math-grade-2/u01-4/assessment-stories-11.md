@@ -45,5 +45,3 @@ How does your tape show the answer?
 Reason  ________________________________________________
 
 ________________________________________________________
-
-Invented for practice.

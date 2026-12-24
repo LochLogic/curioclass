@@ -27,6 +27,3 @@ Cross  |  |  |  |  |  |  |  |
  Stop  |  |  |  |  |  |  |  |
 Arrow  |  |  |  |  |  |  |  |
        +--+--+--+--+--+--+--+</pre>
-
-
-Invented for practice.

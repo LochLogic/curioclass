@@ -23,5 +23,3 @@ How many folds did Bea make?
 Bea’s folds  ______
 
 <div style="height: 1.15in; border: 1px solid;"></div>
-
-Invented for practice.

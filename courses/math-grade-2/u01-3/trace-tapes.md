@@ -29,5 +29,3 @@ Where do the labels belong on your tape?
 What equation fits this tape?
 
 ________________________
-
-Invented for practice.

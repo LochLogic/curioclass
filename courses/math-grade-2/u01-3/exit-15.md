@@ -16,10 +16,8 @@ Ari loses two tickets. Fifteen tickets stay in the sleeve. How many tickets were
        │   sleeve  │
        └───────────┘</pre>
 
-Draw a tape. Label start, lost and left.
+Draw a tape. Label start, lost and now.
 
 <div style="height: 1.15in; border: 1px solid;"></div>
 
 Tickets at first  ______
-
-Invented for practice.
