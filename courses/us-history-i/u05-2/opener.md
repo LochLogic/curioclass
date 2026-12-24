@@ -60,7 +60,7 @@ what is still to check, is data/plans/us-history-i/sources.csv.
   stays in the room from day 77 to day 84. Draft 1 comes back with feedback in day 81's warm-up.
 - The day 79 organizer is practice: collected, commented on, and back in the folder in day 82's warm-up.
 - The day 80 four-source organizer is collected and returned in day 82's warm-up. Day 81 keeps its full writing
-  time, so nothing is handed back that day except draft 1.
+  time, so nothing is handed back that day except draft 1 and the day 77 exit.
 
 ## Before the section
 
