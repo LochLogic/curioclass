@@ -25,7 +25,7 @@ Vicksburg ___ leader and side ___ river ___
 
 120 first protection ___ second protection ___ no vote promise ___ need for 15th ___ sex ___
 
-121 law ___ participation ___ school cause ___ moves ___ families ___
+121 law ___ participation ___ Bureau help ___ community ___ school detail ___
 
 122 change ___ continuity ___ rights harder ___   123 central claim ___
 
