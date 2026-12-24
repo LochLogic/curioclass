@@ -222,17 +222,9 @@ check 1 away card,61,61 62,teacher folder,room,"courses/english-language-arts-gr
 day 61 repair slips,61,61 62,teacher folder,room,"courses/english-language-arts-grade-6/u02-7/c1-slips.md; seven slips, six copies of each."
 day 61 exit ticket,61,61 62,teacher folder,student,courses/english-language-arts-grade-6/u02-7/c1-exit-61.md; goes back in the day 62 Warm-up.
 day 62 exit ticket,62,62 65,teacher folder,student,courses/english-language-arts-grade-6/u02-7/c1-exit-62.md; goes back in day 65 reading time.
-reading log,1,1 5 7 8 9 10 11 14 15 16 20 21 25 26 28 29 30 31 32 35 36 40 41 44 46 50 51 55 56 58 61 65 66 70 71 75 76 80 82 83 84 85 86 90 91 95 96,reading folder,student,reading-log.md; include supported and independent logs.
-class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 29 30 31 32 40 41 43 44 46 48 49 50 51 52 53 54 55 56 58 61 65 66 68 70 71 75 76 77 79 80 82 85 86 90 91 95 96,teacher folder,room,record.md
-conference roster,35,35 36 40 41 65 66 70 71 75 76 90 91 95 96,teacher folder,room,courses/english-language-arts-grade-6/u02-1/roster.md; names still waiting from unit 1.
-profile packet,87,87 88 89 96 97,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u4-01.md; four leaves, printed once for the unit."
-booklet packet,89,89 90 91 92 93 95 96,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u4-02.md; six leaves, printed once for the unit."
 chapter map,89,89 90 91 92 93,reading folder,student,"courses/english-language-arts-grade-6/u04-1/d089.md; Side 2 of the day 89 student page, one row a day."
 day 92 exit ticket,92,92 93,teacher folder,student,courses/english-language-arts-grade-6/u04-1/exit-92.md; sealed until the last five minutes. Goes back on day 93.
-feature packet,94,94 95 96 97 98,reading folder,student,courses/english-language-arts-grade-6/texts/g6-u4-03.md; printed once for the unit. The Korean letters have to print large and clear.
-story packet,95,95 96,reading folder,student,courses/english-language-arts-grade-6/texts/g6-u4-04.md; printed once for the unit.
 day 93 paragraph,93,93 95 97,reading folder,student,courses/english-language-arts-grade-6/u04-2/d093.md; Side 2 of the day 93 student page. Never collected.
-day 94 paragraph,94,94 96 98,reading folder,student,courses/english-language-arts-grade-6/u04-2/d094.md; Side 2 of the day 94 student page. With the teacher from 94 to 98.
 talk log,96,96 97 105,reading folder,student,"courses/english-language-arts-grade-6/u04-2/d096.md; Side 2 of the day 96 student page, with one cue for the talk on day 105."
 day 93 exit ticket,93,93 94,teacher folder,student,"courses/english-language-arts-grade-6/u04-2/exit-93.md; sealed until the last five minutes. The full page, with its passage."
 day 94 exit ticket,94,94 95,teacher folder,student,"courses/english-language-arts-grade-6/u04-2/exit-94.md; sealed until the last five minutes. The full page, with its passage."
@@ -240,3 +232,22 @@ day 95 exit ticket,95,95 96,teacher folder,student,"courses/english-language-art
 day 96 exit ticket,96,96 97,teacher folder,student,"courses/english-language-arts-grade-6/u04-2/exit-96.md; sealed until the last five minutes. The full page, with its passage."
 day 97 exit ticket,97,97 98,teacher folder,student,"courses/english-language-arts-grade-6/u04-2/exit-97.md; sealed until the last five minutes. The full page, with its passage."
 day 98 exit ticket,98,98 99,teacher folder,student,"courses/english-language-arts-grade-6/u04-2/exit-98.md; sealed until the last five minutes. The full page, with its passage."
+reading log,1,1 5 7 8 9 10 11 14 15 16 20 21 25 26 28 29 30 31 32 35 36 40 41 44 46 50 51 55 56 58 61 65 66 70 71 75 76 80 82 83 84 85 86 90 91 95 96 100 101,reading folder,student,reading-log.md; include supported and independent logs.
+class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 29 30 31 32 40 41 43 44 46 48 49 50 51 52 53 54 55 56 58 61 65 66 68 70 71 75 76 77 79 80 82 85 86 90 91 95 96 100 101,teacher folder,room,record.md
+conference roster,35,35 36 40 41 65 66 70 71 75 76 90 91 95 96 100 101,teacher folder,room,courses/english-language-arts-grade-6/u02-1/roster.md; names still waiting from unit 1.
+booklet packet,89,89 90 91 92 93 95 96 99 100 102,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u4-02.md; six leaves, printed once for the unit."
+feature packet,94,94 95 96 97 98 99 100 102,reading folder,student,courses/english-language-arts-grade-6/texts/g6-u4-03.md; printed once for the unit. The Korean letters have to print large and clear.
+story packet,95,95 96 101 103,reading folder,student,courses/english-language-arts-grade-6/texts/g6-u4-04.md; printed once for the unit.
+profile packet,87,87 88 89 96 97 102 103,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u4-01.md; four leaves, printed once for the unit."
+day 94 paragraph,94,94 96 98 99,reading folder,student,courses/english-language-arts-grade-6/u04-2/d094.md; Side 2 of the day 94 student page. With the teacher from 94 to 98.
+script explanation,100,100 102 103 105,reading folder,student,"courses/english-language-arts-grade-6/u04-3/d100.md; draft on lined paper or typed, with the chart on Side 2 of the day 100 student page. With the teacher from 100 to 102."
+learning scene,101,101 102 103 105,reading folder,student,courses/english-language-arts-grade-6/u04-3/d101.md; draft on lined paper or typed. With the teacher from 101 to 103.
+day 103 changes,103,103 104 105,reading folder,student,"courses/english-language-arts-grade-6/u04-3/d103.md; the day 103 student page, with an old and a new sentence for each piece."
+entry for reinscribe,102,102 103,teacher folder,room,"courses/english-language-arts-grade-6/u04-3/d102.md; written on the board and covered. On a card, face down, for a student who takes the ticket later."
+entries for route,104,104,teacher folder,room,courses/english-language-arts-grade-6/u04-3/d104.md; written on the board and covered.
+day 99 exit ticket,99,99 100,teacher folder,student,"courses/english-language-arts-grade-6/u04-3/exit-99.md; sealed until the last five minutes. The full page, with its passage."
+day 100 exit ticket,100,100 101,teacher folder,student,"courses/english-language-arts-grade-6/u04-3/exit-100.md; sealed until the last five minutes. The full page, with its passage."
+day 101 exit ticket,101,101 102,teacher folder,student,"courses/english-language-arts-grade-6/u04-3/exit-101.md; sealed until the last five minutes. The full page, with its passage."
+day 102 exit ticket,102,102 103,teacher folder,student,"courses/english-language-arts-grade-6/u04-3/exit-102.md; sealed until the last five minutes. The full page, with its passage."
+day 103 exit ticket,103,103 104,teacher folder,student,"courses/english-language-arts-grade-6/u04-3/exit-103.md; sealed until the last five minutes. The full page, with its passage."
+day 104 exit ticket,104,104 105,teacher folder,student,"courses/english-language-arts-grade-6/u04-3/exit-104.md; sealed until the last five minutes. The full page, with its passage."
