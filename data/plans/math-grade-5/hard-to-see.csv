@@ -1,0 +1,15 @@
+day,idea,kind,note
+1,"The taller solid and the longer one hold the same twelve cubes, so neither takes up more space.",moves,Students who choose by height want to line the two up.
+2,"A box with one empty place still has the same space inside, even though the count is one less.",hidden,The missing cube is the part that nobody counts.
+3,"The total grows by a whole layer each time, not by one cube or one row.",moves,Lifting on a layer in one piece shows it.
+4,"Cubes at the back and inside are there, though the picture never shows them.",hidden,Taking the top layer off shows a cube that no face showed.
+5,"The area of the base counts the cubes in one layer, though one is flat and the other fills space.",picture is enough,A gridded base beside the prism shows it.
+6,Parentheses make the whole sum repeat. Without them only the second number does.,picture is enough,One bar and equal bars show it.
+7,The same number of cubic inches and cubic centimeters is not the same space.,picture is enough,A cube of each size in the hand shows it.
+8,"The top part of a stepped solid is shorter than the full height, because the cut is not at the ground.",picture is enough,Measuring from the cut shows it.
+9,"Two cuts give different parts and the same total, because no space moves.",many tries,Shading each part in its own color finds space counted twice.
+10,Two heights over one base add before they multiply.,picture is enough,A stack with one base shows it.
+11,"Any face can be the base, and the volume stays the same.",moves,Turning a box shows it.
+12,"A container drawn as a prism has no walls, doors or bent sides, and that is a choice.",hidden,Students know what a real container has.
+13,The check shows what each student can do alone.,none,No new idea.
+14,"One mistake can be named, fixed and tried on a new solid or expression.",picture is enough,A right example beside a wrong one.

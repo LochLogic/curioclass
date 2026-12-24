@@ -19,7 +19,7 @@ Keep the items and their answers out of sight until the assessment is over.
 
 ## Before day 54
 
-Copy packet part A on one side and part B on two sides, at 100 percent. For students who need large print, copy parts A and B on two sides and part C on one side. Set out one sheet of plain paper and a straight edge for each student. Read the day 53 exits the evening before. Turn the wall list to face the wall.
+Copy packet part A on one sheet and part B on two sheets, one side each, at 100 percent. For students who need large print, copy parts A and B on two sides and part C on one side. Set out one sheet of plain paper and a straight edge for each student. Read the day 53 exits the evening before. Turn the wall list to face the wall.
 
 | Day | Student sheet | Also put out |
 | :-- | :-- | :-- |
@@ -28,8 +28,24 @@ Copy packet part A on one side and part B on two sides, at 100 percent. For stud
 
 ## Errors to watch
 
-- **Day 55.** The letter at the top of part A of each packet names the student's repair box. Groups are joining (A, B, C), names (D, E), points (F) and comparing (G, H).
+- **Day 55.** The letter at the top of part A of each packet names the student's repair box. There are four groups.
+  - **Joining.** A tenth was counted as one hundredth (error A). The denominators were added (error B). The full square was left out (error C).
+  - **Names.** The coins were counted and not their values (error D). A digit was in the wrong place (error E).
+  - **Points.** A mark was counted as a space (error F).
+  - **Comparing.** More digits was read as larger (error G). The sizes of the wholes were left out (error H).
 
 ## Marking
 
-Read each packet against the key on the record. Leave the short answers for students to mark on day 55. Circle only the parts that are not shown, and write one note on the first reason that is not. Put each student's day 53 exit inside. Keep the first mark and the revised one apart.
+On day 54, collect part A at 20 minutes and item 2 at 33 minutes, and read them in class. Read item 3 after class. Leave the short answers and the signs for students to check on day 55. Circle only the drawings and reasons that are not shown, and write no words. Put each student's day 53 exit inside. Write the marks on day 55.
+
+## Teacher: letters for the Unit 4 Assessment
+
+Go in question order, and use the first wrong answer.
+
+- **Item 1, part (a), the equation.** Write A if 9/10 became 9/100, B for 35/110 or 116/200, or C for 16/100.
+- **Item 1, part (b).** Write A for a wrong amount in tenths, or B if the denominators were subtracted.
+- **Item 2.** Write F if 1 meter, 1.43 or 1.7 is at the wrong mark. Write E for a wrong name, such as 143/10.
+- **Item 3, part (a).** Write G for a wrong sign.
+- **Item 3, part (b).** Write H if the student chose a sheet.
+
+For any other wrong or blank answer, use the first letter named for that part. A slip in adding or subtracting, such as 106/100, or a missing drawing, label or reason gets no letter.

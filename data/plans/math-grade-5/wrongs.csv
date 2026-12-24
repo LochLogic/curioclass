@@ -1,0 +1,80 @@
+item_id,shown,compute,value,error,note
+s01-R1,12 squares,,,,A counting slip. Mark each square once and count again. No letter fits.
+s01-R1,1 unit,,,,The square unit is not named. Trace the square and label it. No letter fits.
+s01-X1,"Yes, there are eight tiles.",,,,"The covering gap that day 2 repairs. This item is about area, so no letter fits."
+s01-X2a,13 square units,,,A,The count is right and the unit is square.
+s01-X2a,8 cubic units,2*4,8,C,Counts only the cubes seen from above.
+s01-X2b,1 square unit,1*1,1,A,Names the unit of a face.
+s01-X3,3 × 7,3*7,21,D,Gives one layer only.
+s01-X3,3 + 7 + 5,3+7+5,15,J,Adds the numbers.
+s01-X4,33 cubic units,6*2*4-5*3,33,C,Counts only the cubes that show.
+s01-X4,44 cubic units,6*4+6*2+2*4,44,L,Counts the square faces that show.
+s01-X5,16 cubic units,8*2,16,D,Gives the area of the base.
+s01-X5,80 square units,8*2*5,80,A,The number is right and the unit is square.
+s01-X5,15,8+2+5,15,J,Adds the three edges.
+s01-X6,12 + 8 × 7 × 4,12+8*7*4,236,F,The sum has no grouping.
+s01-X6,B is 3 more than A,,,H,"Reads ""times as large"" as ""more""."
+s01-X7,140 square centimeters,7*4*5,140,A,The number is right and the unit is square.
+s01-X7,28 cubic centimeters,7*4,28,D,Gives the area of the base.
+s01-X7,16,7+4+5,16,J,Adds the three edges.
+s01-X7,"They are the same, because the numbers are the same.",,,I,Does not look at the size of the unit.
+s01-X8,192,6*4*8,192,E,Uses the box around the solid.
+s01-X8,160,6*4*4+2*4*8,160,K,"Adds 96 and 64, so the bottom of the tall part counts twice."
+s01-X8,128 square units,6*4*4+2*4*4,128,A,The number is right and the unit is square.
+s01-X9,260,7*5*4+3*5*8,260,K,"Adds 140 and 120, so the bottom of the tall part counts twice."
+s01-X9,280,7*5*8,280,E,Uses the box around the solid.
+s01-X10,68,12+8*7,68,F,The sum has no grouping.
+s01-X10,27,12+8+7,27,G,Adds where the words need multiplying.
+s01-X11,336 square feet,48*7,336,A,The number is right and the unit is square.
+s01-X11,55,48+7,55,J,Adds the two numbers.
+s01-X12,144 square meters,12*3*4,144,A,The number is right and the unit is square.
+s01-X12,36,12*3,36,D,"Gives the floor, from 12 × 3."
+s01-X12,19,12+3+4,19,J,Adds the three edges.
+s01-X14a,26 cubic units,,,B,Leaves out the empty place.
+s01-X14a,27 square units,26+1,27,A,The number is right and the unit is square.
+s01-X14b,21 cubic units,7*3,21,D,"Gives one layer, as Ana did."
+s01-X14b,14,7+3+4,14,J,Adds the three numbers.
+s01-X14c,280,8*5*7,280,E,Uses the box around the solid.
+s01-X14c,190,8*5*3+2*5*7,190,K,"Adds 120 and 70, so the bottom of the tall part counts twice."
+s01-X14d,59,14+9*5,59,F,Multiplies only the second number.
+s01-X14d,79,14*5+9,79,F,Multiplies only the first number.
+s01-X14d,28,14+9+5,28,G,Adds all three numbers.
+s01-X14d,It is 5 more.,,,H,"Reads ""times as large"" as ""more""."
+s01-E4b,Only the cubes on the outside,,,C,Leaves out cubes that a picture hides.
+s01-E5c,24 cubic centimeters,6*4,24,D,Gives the area of the base.
+s01-E5c,72 square centimeters,6*4*3,72,A,The number is right and the unit is square.
+s01-E5c,13,6+4+3,13,J,Adds the three edges.
+s01-E4d,(6 × 4) × 3 and (4 × 6) × 3,,,,The same two factors are grouped both times. Ask for a layer on another face. No letter fits.
+s01-E6b,"One box marked 5, 3, 3",,,E,Draws the box around the solid.
+s01-E6c,45 cubic meters,5*3*3,45,E,Uses the box around the solid.
+s01-E6c,36 square meters,5*3*2+2*3*1,36,A,The number is right and the unit is square.
+s01-E6c,48 cubic meters,5*3*2+2*3*3,48,K,"Takes the top part down to the ground, so its space below counts twice."
+s01-E1a,A flat square,,,A,Draws a unit for area.
+s01-E1b,1 square centimeter,1*1,1,A,Names the unit of a face.
+s01-E1c,Because I counted a face.,,,A,"Thinks of covering, not of filling."
+s01-E2a,19 square units,,,A,The number is right and the unit is square.
+s01-E2b,"Gaps are fine, because there are still 19 cubes.",,,B,Does not need the whole space filled.
+s01-E3a,10 square centimeters,2*5,10,A,The count is right and the unit is square.
+s01-E3a,5,5,5,D,Counts one layer only.
+s01-E3b,9 square inches,3*3,9,A,The count is right and the unit is square.
+s01-E3b,3,3,3,D,Counts one layer only.
+s01-E3c,8 square feet,2*4,8,A,The count is right and the unit is square.
+s01-E3c,4,4,4,D,Counts one layer only.
+s01-E3d,6 square units,3*2,6,A,The count is right and the unit is square.
+s01-E3d,2,2,2,D,Counts one layer only.
+s01-E7a,42,4*9+6,42,F,Multiplies only the first number.
+s01-E7a,33,9+6*4,33,F,Multiplies only the second number.
+s01-E7a,19,9+6+4,19,G,Adds all three numbers.
+s01-E7b,43,3*13+4,43,F,Multiplies only the first number.
+s01-E7b,25,13+4*3,25,F,Multiplies only the second number.
+s01-E7b,20,13+4+3,20,G,Adds all three numbers.
+s01-E7c,27,2*11+5,27,F,Multiplies only the first number.
+s01-E7c,21,11+5*2,21,F,Multiplies only the second number.
+s01-E7c,18,11+5+2,18,G,Adds all three numbers.
+s01-E8a,6 × 27 + 15,6*27+15,177,F,The sum has no grouping.
+s01-E8b,Five more,,,H,"Reads ""times as large"" as ""more""."
+s01-P1-1,"B, because it is taller.",,,,"Compares height, not cubes. Move the cubes of B back into A. No letter fits."
+s01-P7-1,9 + 11 × 4 = 53,9+11*4,53,F,The sum has no grouping.
+s01-P10-1,5 + 15 × 6 = 95,5+15*6,95,F,The sum has no grouping.
+s01-P12-1,33 cubic units,,,B,Leaves out the empty place.
+s01-P11-1,"B, because it is longer.",,,,"Compares length, not cubes. Count the cubes in each layer. No letter fits."
