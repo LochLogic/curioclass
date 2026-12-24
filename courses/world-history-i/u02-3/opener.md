@@ -48,7 +48,7 @@ Monks, nuns, merchants, envoys and rulers carried three faiths across Asia, Euro
 
 - **Voices.** The Buddhist voices are a Sri Lankan writer and a Sri Lankan scholar. Korean and Japanese Buddhists speak only through scholars and a heritage site. No reader from these communities has checked our boxes yet.
 - **Dates.** Pages differ. One gives 426, and not 433, for the nuns at Nanjing. Japan’s date is 538 or 552.
-- **Maps.** Lines are not exact, and the hatching is rough. Each dot in Korea on the day 23 map is a kingdom’s main town in about 380.
+- **Maps.** Lines are not exact, and the hatching is rough. On the day 23 map, the dots for Goguryeo, Baekje and Silla each show a kingdom’s main town in about 380.
 
 ## Marking, for 28 students
 
