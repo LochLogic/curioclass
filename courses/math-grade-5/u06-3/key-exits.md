@@ -49,7 +49,7 @@ For the teacher only. Each mark is 2 or 0. All the marks is the “has it” pil
 
 - **Earns 2.** 490, 491 and 493 thousandths, or 0.490, 0.491 and 0.493, or fractions over 1,000. The bare numbers 490, 491 and 493 count, because the slip names the unit. Any order counts.
 - **0, with a letter.** 49 for 0.49, as in “49, 491, 493” thousandths: B.
-- **After a mistake.** The student’s own new number and own two smallest numbers earn it, when all three are rightly written in thousandths. That holds even if the new number is 0.
+- **After a mistake.** The student’s own new number and own two smallest numbers earn it, when all three are rightly written in thousandths. That holds even if the new number earned 0.
 - **Any other answer.** 0, no letter. One missing number makes it 0. A number written elsewhere on the slip in thousandths is not missing. 0.49 copied with no change is 0, with no letter.
 
 ## Teacher: day 88, three marks
@@ -160,6 +160,6 @@ For the teacher only. Each mark is 2 or 0. All the marks is the “has it” pil
 
 **(b), the judgment with both times.** Are the original times equal? Use the two original times to tell how you know.
 
-- **Earns 2.** A meaning of “no”, with both original times, such as “No, 18.267 is less than 18.274” or “No, they are 18.267 and 18.274”. The true statement 18.267 &lt; 18.274 alone counts. “No, 267 is less than 274” counts.
+- **Earns 2.** A meaning of “no”, with both original times, such as “No, 18.267 is less than 18.274” or “No, they are 18.267 and 18.274”. The true statement 18.267 &lt; 18.274 alone counts. Comparing the same digits of both times counts, such as 267 and 274, or 67 and 74.
 - **0, with a letter.** “Yes”, or that they are equal because both are 18.27: H.
 - **Any other answer.** 0, no letter. “No” without both original times is 0. So is a false statement, such as “No, 18.267 is greater than 18.274”. “They were only rounded” gives no times.

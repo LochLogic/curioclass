@@ -72,11 +72,11 @@ Dots are a quick look, not a score. On Sheet 1, put one dot at the first part of
 - **Earns 2.** 164.96, in any words, with a reason that compares 164.958 with 164.955, or that says it is past the halfway number or past the middle. “164.958 is past 164.955” earns it alone, because past means nearer to the greater one. So does “958 is more than 955” beside 164.96.
 - **0, with a letter.** 164.95: F.
 - **After a mistake.** The nearer number and a comparison that are true for the student’s own neighbors and halfway number earn it, such as “165.0, because 164.958 is past 164.95”. So does a true answer beside a wrong or blank answer for the two hundredths.
-- **Any other answer.** 0, no letter. “It is nearer”, “8 rounds up”, “8 is more than 5” and “it is 2 thousandths from 164.96” do not use the halfway number. 164.96 with no reason is 0. So is “164.955 is halfway” alone, because it compares nothing.
+- **Any other answer.** 0, no letter. “It is nearer”, “8 rounds up”, “8 is more than 5”, “8 thousandths are more than 5 thousandths” and “it is 2 thousandths from 164.96” do not use the halfway number. 164.96 with no reason is 0. So is “164.955 is halfway” alone, because it compares nothing.
 
 **1(c), the judgment of the claim with its reason.** Were the original times equal? Use the two original times to tell how you know.
 
-- **Earns 2.** A meaning of “no”, with both original times, such as “No, 164.958 is less than 164.962” or “No, they are 164.958 and 164.962”. The true statement 164.958 &lt; 164.962 alone counts. “No, 958 is less than 962” counts.
+- **Earns 2.** A meaning of “no”, with both original times, such as “No, 164.958 is less than 164.962” or “No, they are 164.958 and 164.962”. The true statement 164.958 &lt; 164.962 alone counts. Comparing the same digits of both times counts, such as 958 and 962, or 58 and 62.
 - **0, with a letter.** “Yes”, or that they are equal because both are 164.96: H.
 - **Any other answer.** 0, no letter. “No” without both original times is 0, such as “No, the thousandths are different” or “No, they were only rounded”. So is a false statement, such as “No, 164.958 is greater than 164.962”.
 
@@ -113,7 +113,7 @@ Dots are a quick look, not a score. On Sheet 1, put one dot at the first part of
 - **Earns 2.** Any true reason that adds something to the two comparisons. It can be a trade, such as “ten hundredths make one tenth” or “ten tenths make one”. It can be weights, the rule that each place is ten times the next one, two places by name, such as “tenths and hundredths”, that they are one place apart, or both values, such as “0.6 and 0.06”. One reason for one side is enough. It must be written in 2(b).
 - **0, with a letter.** “Ten tenths make one hundredth”: A.
 - **After a mistake.** A true reason earns it, even if a number is wrong.
-- **Any other answer.** 0, no letter. “It is ten times more”, “it is bigger”, “because of place value”, “they are in different places” and “I looked at a chart” add nothing. The values in 2(a) do not earn it. “The decimal point moves one place” tells a step, not what the places are worth, so it is 0.
+- **Any other answer.** 0, no letter. “It is ten times more”, “it is bigger”, “because of place value”, “they are in different places”, “it is in the tenths place” and “I looked at a chart” add nothing. The values in 2(a) do not earn it. “The decimal point moves one place” tells a step, not what the places are worth, so it is 0.
 
 ## Teacher: question 3
 
@@ -127,7 +127,7 @@ Dots are a quick look, not a score. On Sheet 1, put one dot at the first part of
 
 - **Earns 2.** 4 × 100 + 8 × 1 + 2 × (1/100) + 7 × (1/1000). 400 and 8 count, and so do 4 hundreds and 8 ones. 0.01 and 0.001 count in the multiplications.
 - **0, with a letter.** 2 × (1/10) + 7 × (1/100), from 408.27, or 4 × 10 + 8 × 1, from 48: C. A digit with any other wrong place unit: B.
-- **Any other answer.** 0, no letter. “408” or “27 × (1/1000)” as one part is 0. So is 0.02 or 0.007 alone, because the sheet asks for a multiplication. One missing part makes it 0.
+- **Any other answer.** 0, no letter. “408” or “27 × (1/1000)” as one part is 0. So is 0.02, 2/100, 0.007 or 7/1000 alone, because the sheet asks for a multiplication. One missing part makes it 0.
 
 **3(c), the numeral.** Write sixty-three and five hundredths in digits.
 

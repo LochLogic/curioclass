@@ -770,7 +770,6 @@ s06-E3b,2 × (1/10) + 7 × (1/100),,,C,Works from 408.27.
 s06-E3b,4 × 10 + 8 × 1,,,C,Works from 48.
 s06-E3b,A digit with any other wrong place unit,,,B,Uses the wrong place unit.
 s06-E3b,27 × (1/1000) as one part,,,,No letter. Each digit needs its own part.
-s06-E3b,0.02 or 0.007 alone,,,,No letter. The multiplication is missing.
 s06-E3c,63.5,,,C,Drops the zero inside the number.
 s06-E3c,63.005,,,B,Uses the wrong place unit.
 s06-E4a,<,,,D,Takes the longer number as the greater one.
@@ -816,3 +815,6 @@ s06-X90d,18.28 for 18.274,,,G,Rounds by the wrong digit.
 s06-X90d,"18.25, from 18.2 and 18.3",,,G,Names the neighbors of the wrong place.
 s06-X90d,"Yes, or equal because both are 18.27",,,H,Takes equal rounded numbers as equal first numbers.
 s06-X90d,"No, with no original times",,,,No letter. The two times are missing.
+s06-E1f,"164.96, because 8 thousandths are more than 5 thousandths",,,,No letter. It does not use the halfway number.
+s06-E2d,It is in the tenths place,,,,No letter. It adds nothing.
+s06-E3b,"0.02, 2/100, 0.007 or 7/1000 alone",,,,No letter. The multiplication is missing.
