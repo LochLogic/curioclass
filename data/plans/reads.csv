@@ -1221,6 +1221,8 @@ social-studies-grade-4,5,key,2026-12-23,pass,yes,docs/reviews/social-studies-gra
 social-studies-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/social-studies-grade-5/answer-key-social-studies-grade-5-u02-repairs-2026-12-23.md,social-studies-grade-5-u02-20261223-1,
 social-studies-grade-5,2,key,2026-12-23,pass,yes,docs/reviews/social-studies-grade-5/answer-key-social-studies-grade-5-u02-repairs2-2026-12-23.md,social-studies-grade-5-u02-20261223-2,
 english-language-arts-grade-6,2,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-u02-2026-12-23-r2a.md,english-language-arts-grade-6-u02-20261223-1,
+english-language-arts-grade-6,3,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/keys-english-language-arts-grade-6-u03-days-63-82-2026-12-23.md,english-language-arts-grade-6-u03-20261223-4,
+english-language-arts-grade-6,3,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/keys-english-language-arts-grade-6-u03-days-83-86-2026-12-23.md,english-language-arts-grade-6-u03-20261223-5,
 computer-science-kindergarten,1,key,2026-12-23,pass,yes,docs/reviews/computer-science-kindergarten/answer-key-computer-science-kindergarten-u01-repairs-2026-12-23.md,computer-science-kindergarten-u01-20261223-3,
 computer-science-kindergarten,2,key,2026-12-23,pass,yes,docs/reviews/computer-science-kindergarten/answer-key-computer-science-kindergarten-u02-repairs-2026-12-23.md,computer-science-kindergarten-u02-20261223-3,
 computer-science-grade-1,4,key,2026-12-23,pass,yes,docs/reviews/computer-science-grade-1/answer-key-computer-science-grade-1-u04-repairs-2026-12-23.md,computer-science-grade-1-u04-20261223-1,
@@ -1311,3 +1313,5 @@ math-grade-4,6,key,2026-12-23,pass,yes,docs/reviews/math-grade-4/answer-key-math
 world-geography-and-ancient-civilizations-i,C,key,2026-12-23,pass,yes,docs/reviews/world-geography-and-ancient-civilizations-i/keyread-C-2026-12-23-6.md,world-geography-and-ancient-civilizations-i-uc-20261223-6,
 world-history-i,3,key,2026-12-23,fail,yes,docs/reviews/world-history-i/keyread-u03-2026-12-23-1.md,world-history-i-u03-20261223-1,"not settled: s03-X32b, s03-X37, s03-X37b; not solved: s03-R1, s03-R2, s03-R3"
 world-history-i,3,key,2026-12-23,incomplete,yes,docs/reviews/world-history-i/keyread-u03-2026-12-23-2.md,world-history-i-u03-20261223-2,"not solved: s03-R1, s03-R2, s03-R3"
+english-language-arts-grade-6,C,key,2026-12-23,fail,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-uC-2026-12-23.md,english-language-arts-grade-6-uc-20261223-2,not settled: sC-A59i
+english-language-arts-grade-6,C,key,2026-12-23,pass,yes,docs/reviews/english-language-arts-grade-6/answer-key-english-language-arts-grade-6-uC-2026-12-23-2.md,english-language-arts-grade-6-uc-20261223-4,
