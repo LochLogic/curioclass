@@ -21,6 +21,7 @@ from_day,to_day,what,where,minutes,error,note
 7,8,s01-X7,own,5,G,Account for each icon on new stock.
 7,8,s01-X7,warm-up,5,C,Match each icon to one equal place.
 8,9,s01-X8,warm-up,5,C,Pair one equal mark with each response.
+8,9,s01-X8,own,5,C,Let each paper square of any size stand for one pencil.
 9,10,s01-X9,warm-up,5,D,Trace the interval from zero to one.
 9,10,s01-X9,own,5,E,Mark only the unmatched span.
 10,11,s01-X10,warm-up,5,D,Revisit the first interval of a different graph.

@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use familiar routes from grade 1. Cover the second route until partners have tried independently.
+teacher_note: Use familiar routes from grade 1. Fold back the last column until partners have tried independently.
 ---
 # My way, your way
 
