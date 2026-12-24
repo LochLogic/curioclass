@@ -144,3 +144,18 @@ from_day,to_day,what,where,minutes,error,note
 63,64,s03-X63 not yet pile,On your own,5,D,The small group for day 64.
 54,59,"magnetic field test, missing",On your own,16,,"Only a student who was absent on days 54 to 56, at the make-up table with a helper for the first eight minutes. The others do their own work, so the minutes do not add up."
 54,63,"magnetic field test, still missing",On your own,12,,"The second chance. The student writes the two questions first, in three minutes. The helper writes four sentences and leaves out the two questions. Box 4 may be finished on day 64."
+63,64,"magnetic field test, boxes 1 and 4",Warm-up,0,,"Only a student whose make-up test on day 63 was not finished. They have all six minutes, in place of the other work, and mend the exit ticket during Share. Scored after day 65."
+64,65,s03-X64,Warm-up,3,,"Checked in class. A right answer is read aloud, and students mend their own. Students who changed two things, or named nothing to look at, draw a circle."
+64,65,s03-X64 circles,On your own,5,B,"They mend Raj’s plan until only the cloth changes, and then finish box 4 of their own test."
+64,65,"s03-P64-1 s03-P64-2 s03-P64-3 s03-P64-4 s03-P64-5 s03-P64-6 s03-P64-7 My electric test, with a comment",Launch,1,,"One question about the weakness and the change, on boxes 3 and 4. Students finish box 4 on day 65 and hand the record in."
+64,65,"My electric test, missing",On your own,11,,"Only a student who was absent on day 64, after three turns with the table in Groups. Boxes 1 to 3 in place of the speaker work, and then box 4. The others do their own work, so the minutes do not add up."
+65,66,s03-X65,Together,3,E,"Checked in class after the assessment. A right answer is read aloud, and students mend their own. Students who wrote that Zara can be sure draw a circle."
+65,66,"My electric test, with a score",Warm-up,3,,"Scored after class on day 65, 4 points. Students check that both records are whole. They mend one box in Together, and the score does not change."
+57,66,"My field test, kept since day 57",Warm-up,0,,Checked in the same three minutes as the electric test. It has its score from day 56.
+65,66,"My electric test, not finished",Together,10,,"Only a student who was absent on day 65, or on both days, at the side table with a helper. The others mend their records, so the minutes do not add up. Scored on the same night when it is finished."
+66,67,s03-M1,Warm-up,3,,"The new case, marked after class on day 66 with four ticks and one letter. The letters choose the day 67 small group."
+66,67,s03-X65 circles,On your own,0,E,A circle adds a student to the small group only if there is room.
+66,67,s03-P66-1,Launch,0,,"Questions about a stronger pull, from students who finished early. Not scored."
+66,67,"My electric test, boxes 3 and 4",On your own,5,,"Only a student who was absent on days 64 and 65. Written from the readings of day 66. Scored on the next night that has room, before day 73."
+66,68,s03-M2,Warm-up,3,,"Marked after class on day 67. Errors D, G and H are mended on day 68."
+66,73,My field test and My electric test,On your own,0,,The teacher keeps both records from day 66. Their scores count again on day 73.
