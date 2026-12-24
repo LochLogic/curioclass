@@ -20,4 +20,4 @@ curtain.md
 
 fork.md and strip.md
 
-“A walker wants the park gate. These maps show the same trip. The dot is the walker's spot.” Identify the paper map and the phone. “Put the maps in time order.” Keep the cards in place. “What changed for the walker with the phone?” Pause. “What's harder to find in this phone view?”
+“A walker wants the park gate. These maps show the same trip.” Identify the paper map and the phone. “Put the maps in time order.” Keep the cards in place. “What changed for the walker with the phone?” Pause. “What's harder to find in this phone view?”

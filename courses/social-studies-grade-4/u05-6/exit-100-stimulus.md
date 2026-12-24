@@ -9,6 +9,6 @@ credit: All ours.
 
 ![Independent route-maker record](exit100-canal.svg)
 
-Independent farm letter: We lost the field beside the route. Our remaining field is smaller.
+Independent farm letter: The canal cuts our farm in two. Now we carry our harvest the long way around.
 
 Original source arrangement. Map shapes: United States Geological Survey, public domain.

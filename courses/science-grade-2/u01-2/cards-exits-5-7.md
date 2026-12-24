@@ -20,7 +20,7 @@ Make one picture card per child for the day. Leave space below the pictures for 
 
 **Picture:** Page 1: a map with a round dotted mark beside a hill, a key box (dot = pond) and a caption: A pond lies beside the hill. Page 2: a line drawing of a pond with the words Ponds are lovely.
 
-**Say:** "One page is a map with a dotted key and a caption that puts a pond beside a hill. Another page says that ponds are lovely. Mark the pond on the page that tells where there is water."
+**Say:** "Look at two pages. One page is a map with a dotted key and a caption. The other page has a sentence about ponds. Mark the pond on the page that tells where there is water."
 
 ## Day 7 exit pages: P and Q
 

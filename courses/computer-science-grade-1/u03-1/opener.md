@@ -25,4 +25,4 @@ Use two tokens. After two steps, turn one and move the other ahead. Freeze. Ask 
 
 Read or sign labels. Enlarge cards or raise edges. Offer hand signs, a communication aid or a partner who moves only as directed. Walk with eyes open on flat tape in a clear space or use desk tokens. Use the paper stack for every run. Keep checks private.
 
-Hear six on each of the first two days. Hear ten test stories a day for the next three days, rotating through the class. Revisit gaps during the flag exchange. Record only accounts you hear. Give feedback after linked responses. Keep the first attempt beside each retry.
+Hear six on day 15 and four on day 16. Hear ten test stories a day for the next three days, rotating through the class. Revisit gaps during the flag exchange. Record only accounts you hear. Give feedback after linked responses. Keep the first attempt beside each retry.

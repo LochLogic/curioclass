@@ -37,4 +37,4 @@ Both bars from zero to 4 above their labels. Note slips for a redraw without a l
 
 ## s03-X31b
 
-M and the dry doll under M. Accept an equivalent link. Equal climbs cannot decide. A choice based on climb alone suggests H.
+M, with the dry doll under M or the wet doll under N. Accept an equivalent link. Equal climbs cannot decide. A choice based on climb alone suggests H.

@@ -47,11 +47,11 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-E5-4** Who got water for growing maize? A map of canals and old fields would show where the water went. One mark. It needs a question that fits both sources and a source with a reason. Accept old seeds or plant remains, a dig at farm homes, or a study of canals. (G)
 
-**s11-E6-1** The map and the dates match the guide for the society. Maya, Mesoamerica, with large cities about 250 to 900 CE. Moche, the north coast of Peru, about 200 to 750 CE. Nazca, the south coast of Peru, about 1 to 750 CE. Accept other dates that the student credits to a source. (A)
+**s11-E6-1** The map and the dates match the guide for the society. Maya, Mesoamerica, with large cities about 250 to 900 CE. Moche, the north coast of Peru, about 200 to 750 CE. Nazca, the south coast of Peru, about 1 to 750 CE. Accept other dates that the student credits to a source. For a Maya place in the Andes, write A. For any other wrong place or date, write V. (A V)
 
 **s11-E6-2** Each of the four parts has a true detail and a source from the pack. Four parts are needed for the mark. See the society lines in this key. (N)
 
-**s11-E6-3** Three or more sources are named where they are used. A living community has its own credit and the date it was read. One object from the time, one later account and one living community are needed. (E M)
+**s11-E6-3** Three or more sources are named where they are used. A living community has its own credit and the date it was read. One object from the time, one later account and one living community are needed. If a source is missing, write W. (W E M)
 
 **s11-E6-4** The log names two sources, a question from each, the next source and why it fits. (G)
 
@@ -61,7 +61,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s11-E6-7** The report gives another view with a reply, one strength and one weakness of the evidence. The strength and the weakness must be new. The two sources that agree and the limit from row 5 do not count again. Accept a strength such as an object made at that time. Accept a weakness such as another missing voice, one source for a big claim, or dates that do not agree. (O)
 
-**s11-P156-1** What was the sisters’ work like at night? Accept any question about the sisters, their work or the people they helped. (G)
+**s11-P156-1** They could trust each other to be fair. Accept that they shared rules, a language for prayer, or places to meet. (H)
 
 **s11-X156** I changed my answer about the forest, because the card says that 6 more were cleared. Accept a specific change, or a reason for keeping the answer, with a detail from a card, a map or a source.
 
@@ -87,6 +87,6 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **Glass on the floor.** F, no. Both repeat one scholar. G, finished pieces of glass from that place, because they show what was made. T, one oven cannot tell about every family. U, no. The oven is 600 years old, and the study is from 2015.
 
-**Report parts.** A, in Mesoamerica. E, Maya people live today, and their language communities choose their own leaders. M, Moche people painted the walls long ago. Quechua women today are a different group. N, the maker planned and counted with care. H, more people moved there because the well gave them water. O, a ruler’s sign cannot tell how workers felt.
+**Report parts.** A, in Mesoamerica. E, Maya people live today, and their language communities choose their own leaders. M, Moche people painted the walls long ago. Quechua women today are a different group. V, shade the south, and end the bar at 600 CE. W, a later account, such as a book by someone who studies the pot. N, the maker planned and counted with care. H, more people moved there because the well gave them water. O, a ruler’s sign cannot tell how workers felt.
 
 **The locked gate.** For example, the lock may have been moved, or people outside kept animals in. Look for old pictures of the gate, or marks from an older lock.

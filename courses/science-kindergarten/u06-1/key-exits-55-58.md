@@ -24,7 +24,7 @@ Check both responses from every child. On day 55 scan movable tally marks before
 
 ## Day 56
 
-- **X56a** asks: Invented for practice. A school fair has bare rutted soil with no plants, a plastic bag floating in a pond, a bus with a gray haze behind it and a duck with string round its foot. Touch what is hurt in the part I name.
+- **X56a** asks: Invented for practice. Here is a picture of a school fair. Look all over the picture. Touch what is hurt in the part I name.
   - Answer: Land: the bare rutted soil. Water: the pond; touching the bag floating in it is also accepted. Air: the hazy air behind the bus. Living things: the duck. Each child is asked one part. Touching the bus itself instead of the haze is shown with help and has no letter.
   - Wrong: Asked for air, touches the bus. (no letter, takes the vehicle for the haze; shown with help, no letter)
 - **X56b** asks: Same picture. Tell me one thing the school could do so the pond is hurt less.
@@ -42,7 +42,7 @@ Check both responses from every child. On day 55 scan movable tally marks before
 
 ## Day 58
 
-- **X58a** asks: Invented for practice. Two drawings of one school corner. In the first, five bottles lie beside a puddle. In the second, after a class action, two bottles are left. Tell me what changed about the bottles.
+- **X58a** asks: Invented for practice. Two drawings of one school corner, before and after a class action. Look at the bottles in both drawings. Tell me what changed about the bottles.
   - Answer: There are fewer bottles beside the puddle in the second drawing. Saying the puddle changed is shown with help and has no letter.
   - Wrong: Says the puddle changed. (no letter, looks at the water, not the bottles; shown with help, no letter)
 - **X58b** asks: Same drawings. Draw an arrow that says why it helps.

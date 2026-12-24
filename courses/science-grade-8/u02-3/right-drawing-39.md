@@ -1,0 +1,17 @@
+---
+piece: blank
+course: science-grade-8
+unit: 2.3
+version: draft
+credit: Adapted from OpenSciEd Unit 8.2, lessons 9 and 10, https://openscied.org/instructional-materials/8-2-sound-waves/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+teacher_note: Show this at the start of day 40.
+---
+# A right drawing for the day 39 exit ticket
+
+**(a)** The squeeze is at D and E. Every dot is near its own place.
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 66" width="650" role="img" aria-label="Eight dots, A to H. D is moved toward E, so D and E are close together. The other dots are evenly spaced." font-family="Helvetica" font-size="14" fill="#111"><circle cx="65" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="65" y="62" text-anchor="middle">A</text><circle cx="140" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="140" y="62" text-anchor="middle">B</text><circle cx="215" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="215" y="62" text-anchor="middle">C</text><circle cx="324" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="324" y="62" text-anchor="middle">D</text><circle cx="365" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="365" y="62" text-anchor="middle">E</text><circle cx="440" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="440" y="62" text-anchor="middle">F</text><circle cx="515" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="515" y="62" text-anchor="middle">G</text><circle cx="590" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="590" y="62" text-anchor="middle">H</text></svg>
+
+**(b)** E moves a little to the right and back. The energy goes on to the right.
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 110" width="650" role="img" aria-label="The row of eight dots. A short arrow with a head at each end sits at E. A long arrow goes to the right." font-family="Helvetica" font-size="14" fill="#111"><circle cx="65" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="65" y="54" text-anchor="middle">A</text><circle cx="140" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="140" y="54" text-anchor="middle">B</text><circle cx="215" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="215" y="54" text-anchor="middle">C</text><circle cx="290" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="290" y="54" text-anchor="middle">D</text><circle cx="365" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="365" y="54" text-anchor="middle">E</text><circle cx="440" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="440" y="54" text-anchor="middle">F</text><circle cx="515" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="515" y="54" text-anchor="middle">G</text><circle cx="590" cy="30" r="8" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="590" y="54" text-anchor="middle">H</text><line x1="363" y1="72" x2="385" y2="72" stroke="#111"/><path d="M385 72 l-8 -4 v8 z" fill="#111"/><line x1="367" y1="72" x2="345" y2="72" stroke="#111"/><path d="M345 72 l8 -4 v8 z" fill="#111"/><text x="393" y="77" text-anchor="start">how E moves</text><line x1="65" y1="96" x2="590" y2="96" stroke="#111"/><path d="M590 96 l-8 -4 v8 z" fill="#111"/><text x="60" y="90" text-anchor="start">how the energy moves</text></svg>

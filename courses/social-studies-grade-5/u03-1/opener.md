@@ -25,7 +25,8 @@ A child may pause and use the neutral printed summary without explaining why.
 
 ## Before class
 
-Print this section teaching sheets, repair-guide.md, fresh-slips.md and private exit-masters.md.
+Print one teacher copy each of this section's teaching sheets, repair-guide.md and fresh-slips.md. The teaching sheets are references to copy from.
+Copy private exit-masters.md as the day file says. Fresh slips are spares: each repair question is on its student page.
 Keep key-u3.md teacher-only; cover held sources until their item day.
 Gather paper, pencils and folders. Use copied teaching summaries if no screen is available.
 Every printed stem is copied from items.csv; day writers insert the same row ids.
