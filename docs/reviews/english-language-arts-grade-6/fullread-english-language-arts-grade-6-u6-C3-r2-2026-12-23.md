@@ -1,6 +1,6 @@
 STATUS: PASS
 RIPPLE: yes, small, only if the fixes go in. Fix 1 adds a cue, so c3-guide, d160 and the handbacks.csv note change together. Fix 2 changes g6-c3-facts-b and c3b-sources together (word count stays 96). No code, stem, minute or box changes.
-Nodes read: day:english-language-arts-grade-6:156, day:english-language-arts-grade-6:157, day:english-language-arts-grade-6:158, day:english-language-arts-grade-6:159, day:english-language-arts-grade-6:160, section:english-language-arts-grade-6:6.4, ss:english-language-arts-grade-6
+Nodes read: day:english-language-arts-grade-6:157, day:english-language-arts-grade-6:158, day:english-language-arts-grade-6:159, day:english-language-arts-grade-6:160
 
 Commit fad8ef4e1b. No hard fault stands. The keys take fair answers in both forms, the instrument facts match their sources, every marked paper has a moment when it goes back, and the sums hold. The three earlier faults are mended everywhere I looked. The best thing still to fix is the new line about copied sentences: the score rule works, but no cue tells a student that copying was the trouble. For day 156, section 6.4 and the scope, only the changed lines were judged. They are true, and they agree with the day pages.
 
