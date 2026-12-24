@@ -429,6 +429,7 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   </div>
   <div id="p-road" class="wrap" role="tabpanel" aria-labelledby="tab-road" hidden style="max-width:860px;margin:0 auto;width:100%"><div class="road" id="road"><p>Loading the roadmap…</p></div></div>
   <div id="p-dash" role="tabpanel" aria-labelledby="tab-dash" style="display:none">
+  <div class="tally" id="msgs" role="status" hidden style="margin:0 0 14px"></div>
   <section class="site" id="site" aria-label="Curio Class, built so far">
     <div class="shead"><div><h2>Curio Class, built so far</h2><p class="sub" id="ssub">Loading the plan…</p></div>
       <div class="seg" role="group" aria-label="Count" id="sscope"><button data-sc="all" aria-pressed="true">Every course</button><button data-sc="core" aria-pressed="false">The 52 core courses</button></div></div>
@@ -1327,6 +1328,13 @@ const Folds = (() => {
       if (snap.ops) {   // curioclass.org/ops (scripts/ops_board.py): the Dashboard built from main on every deploy, no questions
         const q = $('tab-desk'); if (q) q.hidden = true;
         if (tab === 'desk') { tab = 'dash'; showTab(); }
+        // Site messages waiting (worker/index.js, /ops/messages.json): a live number, never the messages themselves.
+        fetch('messages.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null).then(m => {
+          const n = m && Number.isInteger(m.waiting) ? m.waiting : null, box = $('msgs'), pill = document.createElement('span');
+          pill.textContent = n === null ? 'Could not read the site message count' : n === 0 ? 'No new site messages' : n + (n === 1 ? ' new site message' : ' new site messages');
+          if (n) { pill.style.background = 'var(--new-bg)'; pill.style.color = 'var(--new)'; }
+          box.replaceChildren(pill); box.hidden = false;
+        });
         $('offline').textContent = 'Built from main' + (snap.sha ? ' at ' + snap.sha : '') + ', ' + snap.at + ' UTC. It rebuilds on every deploy. Questions live on the Desk on claude.ai.';
       }
       $('offline').hidden = false;
