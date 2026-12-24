@@ -26,7 +26,7 @@ For the teacher only. Each mark is 2 or 0. All the marks is the “has it” pil
 
 **Third mark.** Which answer is greater? Use the size of the groups to tell how you know.
 
-- **What earns 2.** One test decides: it chooses 5 ÷ 0.01, by name, by its answer or as “the second one”, and the reason says which groups are smaller or bigger, or says that 100 fit in one whole. It can be “0.01 is smaller”, “smaller groups fit more times”, “tenths are bigger, so fewer fit” or “one whole has 100 hundredths and only 10 tenths”.
+- **What earns 2.** One test decides: it chooses 5 ÷ 0.01, by name, by its answer or as “the second one”, and the reason says truly which groups are smaller or bigger, or says that 100 fit in one whole. It can be “0.01 is smaller”, “smaller groups fit more times”, “tenths are bigger, so fewer fit” or “one whole has 100 hundredths and only 10 tenths”.
 - **Likely wrong answer, with its letter.** 5 ÷ 0.1 or its answer is greater, with any reason: D.
 - **After a wrong step.** A true choice and reason earn it, even if the two answers are wrong or blank.
 - **Any other answer.** 0, no letter. The choice with no reason is 0. “500 is more than 50” and “more hundredths fit” repeat the answer.
@@ -135,7 +135,7 @@ For the teacher only. Each mark is 2 or 0. All the marks is the “has it” pil
 - **What earns 2.** One test decides: it says “no”, and shows that 0.6 is less than 1, or that the student’s own product is less than 0.8. It can be “No, 0.6 is less than 1”, “No, it is less than one whole group”, “No, it is only a part of 0.8”, “No, multiplying by a number less than 1 makes less”, “No, 0.8 × 0.6 = 0.48” or “No, the product is less than 0.8”, with a product less than 0.8 written anywhere in the question. “No, the answer is smaller” counts the same way, with that product written. “0.6 is not a whole” earns too. “It is less” means no.
 - **Likely wrong answer, with its letter.** “Yes”, with any reason: F.
 - **After a wrong step.** The student’s own wrong product earns it, if it is less than 0.8, such as “No, it is 0.42”.
-- **Any other answer.** 0, no letter. “No” alone is 0, even with 0.48 in (a). “No, the product is less than 0.8”, with no product less than 0.8 written anywhere, is 0. “Multiplying decimals makes less”, “0.6 is a decimal, not a whole number”, “0.6 is less than 0.8”, “0.8 is less than 1” and “tenths times tenths make hundredths” do not show it.
+- **Any other answer.** 0, no letter. “No” alone is 0, even with 0.48 in (a). “No, the product is less than 0.8”, with no product less than 0.8 written anywhere, is 0. “Multiplying decimals makes less”, “0.6 is not a whole number”, “0.6 is less than 0.8”, “0.8 is less than 1” and “tenths times tenths make hundredths” do not show it.
 
 ## Teacher: day 107, question 4, three marks
 

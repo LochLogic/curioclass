@@ -114,7 +114,7 @@ The record has one column for each mark, so four letters differ from the sheet.
 - **What earns 2.** One test decides: it says “no”, and shows that 0.7 is less than 1, or that the student’s own product is less than 0.9. It can be “No, 0.7 is less than 1”, “No, it is less than one whole group”, “No, it is only a part of 0.9”, “No, multiplying by a number less than 1 makes less”, “No, 0.7 × 0.9 = 0.63” or “No, the product is less than 0.9”, with a product less than 0.9 written anywhere in the question. “No, the answer is smaller” counts the same way, with that product written. “0.7 is not a whole” earns too. “The student is wrong” or “It is less” means no.
 - **Likely wrong answer, with its letter.** “Yes”, with any reason: F.
 - **After a wrong step.** The student’s own wrong product earns it, if it is less than 0.9, such as “No, it is 0.56”.
-- **Any other answer.** 0, no letter. “No” alone is 0, even with 0.63 in (b). “No, the product is less than 0.9”, with no product less than 0.9 written anywhere, is 0. “Multiplying decimals makes less”, “0.7 is a decimal, not a whole number”, “0.7 is less than 0.9”, “0.9 is less than 1” and “tenths times tenths make hundredths” do not show it.
+- **Any other answer.** 0, no letter. “No” alone is 0, even with 0.63 in (b). “No, the product is less than 0.9”, with no product less than 0.9 written anywhere, is 0. “Multiplying decimals makes less”, “0.7 is not a whole number”, “0.7 is less than 0.9”, “0.9 is less than 1” and “tenths times tenths make hundredths” do not show it.
 
 **6(b).** Find 0.7 × 0.9.
 
