@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:math-grade-2:1,docs/courses/math-grade-2/s01.md,4cac3b5ff766a039,2026-12-23,docs/reviews/math-grade-2/stamp-read-g2-s01-c.md,opus,pass,,,"ss:math-grade-2=docs/courses/math-grade-2/scope-and-sequence.md@e182f72d7eef4047; data/plans/math-grade-2/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@931b991628ef9b94",,

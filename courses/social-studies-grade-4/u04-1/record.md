@@ -52,15 +52,15 @@ Shown means independently supported evidence. Shown with help means work complet
 | s04-X77-2, 1: Connects spacing with elapsed years. | _____ | _____ | _____ |
 | s04-E1a, 1: Specific A contribution and B America label or western land depiction. | _____ | _____ | _____ |
 | s04-E1b, 1: Specific portrayal detail and journal detail linked to different uses. | _____ | _____ | _____ |
-| s04-E1c, 1: Uses the stated access limit, not date alone. | _____ | _____ | _____ |
-| s04-E1d, 1: Explains complementary contributions and limits beyond listing kinds. | _____ | _____ | _____ |
+| s04-E1c, 1: Names something about the landing that the woodcuts cannot establish. | _____ | _____ | _____ |
+| s04-E1d, 1: Joins what two sources each add, or what one adds where the other is limited, beyond listing kinds. | _____ | _____ | _____ |
 | s04-E2a, 1: Identity, broad period (around 1000) and route; no first-people claim. | _____ | _____ | _____ |
 | s04-E2b, 1: Separates archaeological presence from later accounts, not pin as meeting proof. | _____ | _____ | _____ |
 | s04-E2c, 1: Location or identity limit; does not deny all encounters. | _____ | _____ | _____ |
 | s04-E3a, 1: Columbus's route in correct order and direction. | _____ | _____ | _____ |
 | s04-E3a, 2: Cartier's route in correct order and direction. | _____ | _____ | _____ |
 | s04-E3b, 1: Links Taíno people to the Caribbean arrival. | _____ | _____ | _____ |
-| s04-E3c, 1: Chooses resources, or wealth or gold, with the seek gold clue as reason; another aim needs specific support. | _____ | _____ | _____ |
+| s04-E3c, 1: Names a taught aim, resources or wealth, and gives the gold clue as the reason; repeating "seek gold and riches" alone is not yet shown. Another aim needs specific support. | _____ | _____ | _____ |
 | s04-E3d, 1: Contrasts intended gain with sourced human consequence; never infers consent. | _____ | _____ | _____ |
 | s04-E4a, 1: Scale: equal centuries, ten centimeters each. | _____ | _____ | _____ |
 | s04-E4a, 2: 1492 and 1521 placed within 2 millimeters. | _____ | _____ | _____ |

@@ -21,6 +21,6 @@ For an exit:
 
 If an earlier number is wrong, judge the later parts by the student’s own number.
 
-For day 109, give each column 2 or 0. Write an error letter beside a 0. Reading aloud, large print or a scribe does not lower a mark. Write “help” beside a mark if the student had help with the math.
+For day 109, give each column 2 or 0. Write an error letter beside a 0. Fill in 3(b) and 4(b) on day 110, from the pencil work. Reading aloud, large print or a scribe does not lower a mark. Write “help” beside a mark if the student had help with the math.
 
 After day 109, circle only what is not shown. A circled drawing or reason can earn a new mark from the day 110 rewrite, written as “shown after feedback”. A short answer keeps its day 109 mark, because the key was shown.

@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Room set. Print six copies, single-sided, and cut by number and share in twos on day 32. Key: 1, the stands went into the closet. 2, at noon. 3, the second statement. 4, clumsily. 5, test the latch, then hang the door. 6, the lamp outside the open room. 7, the note about the side stairs.
+teacher_note: Room set. Print six copies, single-sided, and cut by number and share in twos on day 32. Key: 1, the stands went into the closet. 2, at noon. 3, the second statement. 4, clumsily. 5, test the latch, then hang the door. 6, the lamp shows which room is open. 7, the note about the side stairs.
 ---
 # Day 32 reading repair slips
 

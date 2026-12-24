@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Use a familiar collection. Group a different way on the back. Spread large paper scraps or use this picture without loose materials.
 ---
-# Practice collection record
+# Group the collection
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -22,5 +22,3 @@ teacher_note: Use a familiar collection. Group a different way on the back. Spre
 
 
 My groups __________  My total ______
-
-Invented for practice.

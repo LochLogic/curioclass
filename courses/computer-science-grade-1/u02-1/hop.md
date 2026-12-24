@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 2.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Read the private question before visits. After hearing, record the first explanation below and tick one cue. A means “You showed how the order changed the result.” B means “Show which step made the difference.” Return privately. Leave room for revision arrows.
+teacher_note: Read the private question before visits. After hearing, record the first explanation below and tick one cue. A means “You told why each run ended that way.” B means “Show which step made the difference.” Return privately. Read both cues aloud only after all visits. Leave room for revision arrows.
 ---
 # Frog runs
 

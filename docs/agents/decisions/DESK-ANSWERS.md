@@ -280,7 +280,7 @@ yes to drafting the grade 4 math year spine.
 Yes to all eight picks.
 
 - Build first: Community Plot Planner, Fraction Wall Duel, Road Trip Logbook.
-- Teacher reader: Cory's mom, a grade 2 teacher. Cory asks her. (The pick was a grade 3 to 5 teacher; grade 2 is
+- Teacher reader: a grade 2 teacher. Cory asks her. (The pick was a grade 3 to 5 teacher; grade 2 is
   close enough for a first read, and she is someone who will say what she thinks.)
 - Rubric: EdReports K-8 math. Licence checked: all rights reserved, so docs/RUBRIC-MATH-K8.md links and
   summarises, and keeps no copy. Reading it added six gaps to the roadmap table.
@@ -1177,7 +1177,7 @@ oldest first, with the doc and section each came from. Where several docs held t
   which pairs, day swaps inside a unit) and lists them under "Settled by the expert"; the caller copies them into
   docs/reviews/DIGEST.md weekly for Cory to reverse if he wants. Why: to cut the number of small questions Cory is
   asked. (EXPERT.md, "What it settles, and what goes to Cory")
-- 2026-11-12, Cory: the teacher reader (Cory's mom) looked briefly at unit 11 and found no hard issues on the
+- 2026-11-12, Cory: the teacher reader looked briefly at unit 11 and found no hard issues on the
   surface; Cory judged that enough to build on and lifted the planning freeze, with a full teacher read still owed.
   Why: the brief read showed no hard issues, so the freeze set by the strategic review no longer needed to hold
   (later replaced by the 2026-11-13 build order, where the expert agent reads in the teacher's place). (HANDOFF,
@@ -3019,3 +3019,8 @@ lanes", "The lanes") and ENGINES.md.
   What a check shows is never cut to save minutes. All times are estimates until a teacher has tried them.
 - **Main may reuse a pull request's gate run** (Cory, 2026-12-23): only when every file is identical, the run is green and
   under a day old, and it ran every gate. Otherwise every gate runs. Deploys upload only documents that changed (PR 1895).
+- **What counts as an answer given away** (Cory, 2026-12-23: "Adopt the rule"): a hard fault only when the child can copy
+  the answer to that same question, or it was just said. On a daily check with a new example or situation, notes, a class
+  model or a definition in view is a small point and never blocks a grade. Unit and course checks: notes away unless the
+  page says otherwise. Narrows the 2026-12-22 entry above. No retroactive work (Cory, same day): passed pages and keys
+  stand, and "put it away" lines already printed stay.

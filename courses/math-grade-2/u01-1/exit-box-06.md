@@ -16,6 +16,3 @@ What is 15 - 9?
 ┌────────┐
 │        │
 └────────┘</pre>
-
-
-Invented for practice.

@@ -9,7 +9,7 @@ credit: Curio Class original writing, CC BY 4.0.
 
 Teacher: print only the current day. Keep covered until the exit part.
 Half-sheet ticket; no teacher key on this master.
-On day 54 a third question is in the covered student-page Exit box.
+On day 54 the second and third questions are in the covered student-page Exit box.
 
 ## Day 52: held form
 
@@ -54,12 +54,6 @@ D: An adult seeks paid work, is available, and finds none.
 E: An adult chooses not to seek paid work.
 
 Using Cards E54, label B, C, and D with their economic conditions.
-
-________________________________________________________________
-
-________________________________________________________________
-
-Explain why A and E do not establish those conditions.
 
 ________________________________________________________________
 

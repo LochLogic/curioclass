@@ -141,3 +141,221 @@ math-grade-5,s10,,term,graph,seeded from m5-graph-points words (stage 4 fix 2026
 math-grade-5,s10,,term,plot,seeded from m5-graph-points words (stage 4 fix 2026-11-24),planned,yes
 math-grade-5,s10,,term,point,seeded from m5-graph-points words (stage 4 fix 2026-11-24),planned,yes
 math-grade-5,s10,,term,first quadrant,seeded from m5-graph-points words (stage 4 fix 2026-11-24),planned,yes
+math-grade-5,u01-1,1,term,volume,Day 1. The amount of space a solid takes up.,written,yes
+math-grade-5,u01-1,1,term,solid,"Day 1. A shape that takes up space, such as a stack of cubes.",written,yes
+math-grade-5,u01-1,1,term,layer,Day 1. One flat level of cubes in a solid; equal layers from day 3.,written,yes
+math-grade-5,u01-1,2,term,unit cube,Day 2. A cube with every edge 1 unit long.,written,yes
+math-grade-5,u01-1,2,term,cubic unit,Day 2. The volume of one unit cube.,written,yes
+math-grade-5,u01-1,2,term,pack,"Day 2. Fill a solid with unit cubes, no gaps and no overlaps.",written,yes
+math-grade-5,u01-1,2,term,gap,Day 2. An empty place that is still part of the space.,written,yes
+math-grade-5,u01-1,3,term,right rectangular prism,Day 3. Box shape with equal layers; prism for short.,written,yes
+math-grade-5,u01-1,3,term,prism,Day 3. Short name for right rectangular prism.,written,yes
+math-grade-5,u01-1,1,term,square unit,review of math-grade-3 u02-1 day 24 [square unit]. Beside cubic unit on days 1 to 3.,written,no
+math-grade-5,u01-1,1,term,cube,review of math-grade-2 u06-1 day 96 [cube]. Counted once each on days 1 to 4.,written,no
+math-grade-5,u01-1,4,term,face,review of math-grade-2 u06-1 day 96 [face]. Three faces of a corner cube on day 4.,written,no
+math-grade-5,u01-1,1,model,array,review of math-grade-4 u01-1 day 1 [Turnable multiplication array]. One layer of a prism on days 1 to 4.,written,
+math-grade-5,u01-1,1,model,Layer drawing,"Days 1 to 4. One grid for each layer, from the bottom up.",written,
+math-grade-5,u01-1,1,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 1 to 4.",written,
+math-grade-5,u01-1,3,model,List of partial products,review of math-grade-4 u07-2 day 105 [List of partial products]. 13 times 4 on day 3.,written,
+math-grade-5,u01-1,1,material,Unit cube kit,"Fifteen bags of 24 equal cubes and 48 more, used through the unit.",written,
+math-grade-5,u01-1,1,investigation,Build and Order,"Day 1. Six solids of 11, 16, 15, 17, 16 and 18 cubes. Hook uses 12.",written,
+math-grade-5,u01-1,2,investigation,Pack and Count,"Day 2. True and false counts: 22, 18 with a gap, 14 with a wrong unit, 20 counted as 21.",written,
+math-grade-5,u01-1,3,investigation,Match the Layers,"Day 3. Prisms of 126, 50, 56 and 108 matched to layer expressions.",written,
+math-grade-5,u01-1,4,investigation,Hidden Cubes,"Day 4. Prisms of 64, 63, 100 and 108 from equal layers. MP7.",written,
+math-grade-5,u01-1,1,case,s01-X1 readiness check on area,"Reserved exit, day 1. One unit square, 2 rows of 7, and a faulty covering with 8 tiles.",written,
+math-grade-5,u01-1,2,case,s01-X2 solid of 13 cubes,"Reserved exit, day 2. Layers of 8 and 5. Why one cube is one cubic unit.",written,
+math-grade-5,u01-1,3,case,s01-X3 five layers of 3 by 7,"Reserved exit, day 3. Expression and what each number counts.",written,
+math-grade-5,u01-1,4,case,s01-X4 prism 6 by 2 by 4,"Reserved exit, day 4. Volume 48; 5 hidden cubes in the bottom layer.",written,
+math-grade-5,u01-2,5,term,base,Day 5. The face chosen for the first area.,written,yes
+math-grade-5,u01-2,5,term,height,Day 5. The edge that goes straight away from the base.,written,yes
+math-grade-5,u01-2,5,term,edge length,Day 5. The length of one edge of a prism.,written,yes
+math-grade-5,u01-2,5,term,formula,"Day 5. V = l x w x h and V = b x h, with b the area of the base.",written,yes
+math-grade-5,u01-2,6,term,expression,Day 6. Numbers and operation signs with no equal sign.,written,yes
+math-grade-5,u01-2,6,term,evaluate,Day 6. Find the value of an expression.,written,yes
+math-grade-5,u01-2,7,term,cubic centimeter,Day 7. Volume of a cube with edges of 1 centimeter.,written,yes
+math-grade-5,u01-2,7,term,cubic inch,Day 7. Volume of a cube with edges of 1 inch.,written,yes
+math-grade-5,u01-2,7,term,cubic foot,Day 7. Volume of a cube with edges of 1 foot.,written,yes
+math-grade-5,u01-2,6,term,parentheses,review of math-grade-3 u04-2 day 71 [parentheses]. Group a sum or two factors on day 6.,written,no
+math-grade-5,u01-2,6,term,times as many,review of math-grade-4 u06-1 day 77 [times as many]. Compare expressions without calculating on day 6.,written,no
+math-grade-5,u01-2,5,model,area-model,review of math-grade-3 u02-2 day 27 [Area model]. The gridded base gives the first product on day 5.,written,
+math-grade-5,u01-2,5,term,layer,review of math-grade-5 u01-1 [layer]. planned only. The base area counts one layer on day 5.; review of math-grade-5 u01-1 [layer]. The base area counts one layer on day 5.,written,no
+math-grade-5,u01-2,7,term,cubic unit,review of math-grade-5 u01-1 [cubic unit]. planned only. Named units on day 7.; review of math-grade-5 u01-1 [cubic unit]. Named units on day 7.,written,no
+math-grade-5,u01-2,5,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 5 to 7.",written,
+math-grade-5,u01-2,5,model,List of partial products,review of math-grade-4 u07-2 day 105 [List of partial products]. 14 times 3 on day 5.,written,
+math-grade-5,u01-2,5,investigation,Name the Edges,"Day 5. Bare prisms of 70, 150, 108 and 120, one way each and a partner check.",written,
+math-grade-5,u01-2,6,investigation,Expression Match,"Day 6. Prisms of 160, 90 and 66 and word instructions of 80 and 39.",written,
+math-grade-5,u01-2,7,investigation,Four Cubic Units,"Day 7. A real box in centimeters and inches, a closet of 112 cubic feet, 40 kit cubes.",written,
+math-grade-5,u01-2,5,case,s01-X5 prism 8 by 2 by 5,"Reserved exit, day 5. Both formulas give 80.",written,
+math-grade-5,u01-2,6,case,s01-X6 box made 8 longer,"Reserved exit, day 6. (12 + 8) x 7 x 4 = 560, and three times 14 x 23 x 9.",written,
+math-grade-5,u01-2,7,case,s01-X7 drawn base 7 by 4 and height 5 centimeters,"Reserved exit, day 7. 140 cubic centimeters; the same number of cubic inches is more space.",written,
+math-grade-5,u01-3,8,term,additive,"Day 8. Student word from the progression; first said as ""the volumes add.""",written,yes
+math-grade-5,u01-3,8,term,non-overlapping,Day 8. Parts that touch but share no space.,written,yes
+math-grade-5,u01-3,8,term,total volume,Day 8. The sum of the volumes of the parts.,written,yes
+math-grade-5,u01-3,8,term,composed,Day 8. Made of two prisms joined together.,written,yes
+math-grade-5,u01-3,10,term,brackets,Day 10. Same job as parentheses.,written,yes
+math-grade-5,u01-3,10,term,braces,Day 10. Same job as parentheses.,written,yes
+math-grade-5,u01-3,10,term,interpret,Day 10. Tell what an expression or a group means.,written,yes
+math-grade-5,u01-3,10,term,parentheses,review of math-grade-3 u04-2 day 71 [parentheses]. Beside brackets and braces on day 10.,written,no
+math-grade-5,u01-3,8,term,prism,review of math-grade-5 u01-1 [prism]. planned only. Two prisms make one solid on days 8 to 10.; review of math-grade-5 u01-1 [prism]. Two prisms make one solid on days 8 to 10.,written,no
+math-grade-5,u01-3,8,term,height,review of math-grade-5 u01-2 [height]. planned only. A level cut changes the height of the top part on day 8.; review of math-grade-5 u01-2 [height]. A level cut changes the height of the top part on day 8.,written,no
+math-grade-5,u01-3,9,term,expression,"review of math-grade-5 u01-2 [expression]. planned only. Two cuts, two expressions on day 9.; review of math-grade-5 u01-2 [expression]. Two cuts, two expressions on day 9.",written,no
+math-grade-5,u01-3,8,model,area-model,review of math-grade-5 u01-2 [area-model]. planned only. Base rectangles for each part on days 8 to 10.; review of math-grade-5 u01-2 [area-model]. Base rectangles for each part on days 8 to 10.,written,
+math-grade-5,u01-3,8,model,Level cut and upright cut,Days 8 and 9. One straight cut splits a stepped solid into two prisms.,written,
+math-grade-5,u01-3,8,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 8 to 10.",written,
+math-grade-5,u01-3,8,investigation,Cut and Add,"Day 8. Stepped solids of 28, 34, 54 and 105 with the cut drawn.",written,
+math-grade-5,u01-3,9,investigation,Two Cuts,"Day 9. Stepped solids of 33, 82 and 124 cut in two ways, and a mistake of 148. MP3.",written,
+math-grade-5,u01-3,10,investigation,Grouping and Solids,"Day 10. Expressions of 120, 99, 108 and 90; solids of 160, 200 and 120.",written,
+math-grade-5,u01-3,8,case,s01-X8 stepped solid of 128,"Reserved exit, day 8. 6, 4, 4, 2 and 8.",written,
+math-grade-5,u01-3,9,case,s01-X9 stepped solid of 200,"Reserved exit, day 9. 7, 5, 4, 3 and 8, two cuts and a reason.",written,
+math-grade-5,u01-3,10,case,s01-X10 base areas 12 and 8 with height 7,"Reserved exit, day 10. [12 + 8] x 7 = 140.",written,
+math-grade-5,u01-4,11,term,formula,review of math-grade-5 u01-2 [formula]. planned only. Choose the one that fits on day 11.; review of math-grade-5 u01-2 [formula]. Choose the one that fits on day 11.,written,no
+math-grade-5,u01-4,11,term,brackets,review of math-grade-5 u01-3 [brackets]. planned only. Warm-up on day 11 and item 7 on day 13.; review of math-grade-5 u01-3 [brackets]. Warm-up on day 11 and item 7 on day 13.,written,no
+math-grade-5,u01-4,12,term,non-overlapping,review of math-grade-5 u01-3 [non-overlapping]. planned only. Task Q on day 12.; review of math-grade-5 u01-3 [non-overlapping]. Task Q on day 12.,written,no
+math-grade-5,u01-4,11,model,area-model,review of math-grade-5 u01-2 [area-model]. planned only. Chosen freely on days 11 and 12.; review of math-grade-5 u01-2 [area-model]. Chosen freely on days 11 and 12.,written,
+math-grade-5,u01-4,11,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing]. planned only. Day 11 warm-up and item 3 on day 13.; review of math-grade-5 u01-1 [Layer drawing]. Day 11 warm-up and item 3 on day 13.,written,
+math-grade-5,u01-4,11,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 11 and 12.",written,
+math-grade-5,u01-4,11,investigation,Boxes for 24 cubes,"Day 11. Six boxes, turned boxes counted once.",written,
+math-grade-5,u01-4,12,investigation,Town container model,"Day 12. 7 by 2 by 2 with 3 by 2 by 2 on top, 40 cubic meters. MP4.",written,
+math-grade-5,u01-4,11,case,Task P storage tray,"Assessment, day 11, revised day 12. 72 cubic centimeters. MP5.",written,
+math-grade-5,u01-4,12,case,Task Q town container,"Assessment, day 12, scored day 13. 36 cubic meters.",written,
+math-grade-5,u01-4,13,case,"Unit check items 1, 2, 3, 7 and 8","Assessment, day 13. Two sheets.",written,
+math-grade-5,u01-4,11,case,s01-X11 shed with floor area 48,"Reserved exit, day 11. 336 cubic feet.",written,
+math-grade-5,u01-4,12,case,s01-X12 container 12 by 3 by 4,"Reserved exit, day 12. 144 cubic meters and one assumption.",written,
+math-grade-5,u01-4,14,case,s01-X14 four repair questions,"Reserved exit, day 14. 27; 84; 160; 115.",written,
+math-grade-5,u01-4,11,term,model,"Day 11. A drawing, a set of cubes or an expression that stands for the real thing.",written,yes
+math-grade-5,u01-4,12,term,assume,Day 12. Treat something as true to make the model simple.,written,yes
+math-grade-5,u01-4,12,term,estimate,"review of math-grade-1 u04-5 day 91 [estimate]. A number that is close, found quickly.",written,no
+math-grade-5,u02-1,15,term,quotient,"review of math-grade-3 u04-1 day 64 [quotient]. Now a fraction can be the quotient, from day 15.",written,no
+math-grade-5,u02-1,16,term,numerator,review of math-grade-3 u06-1 day 95 [numerator]. Day 16 adds that it counts the wholes that are shared.,written,no
+math-grade-5,u02-1,16,term,denominator,review of math-grade-3 u06-1 day 95 [denominator]. Day 16 adds that it counts the people who share.,written,no
+math-grade-5,u02-1,15,term,share,"review of math-grade-3 u04-1 day 63 [share]. One share can be part of a whole, from day 15.",written,no
+math-grade-5,u02-1,15,term,divide,review of math-grade-3 u04-1 day 62 [divide]. Here every whole is shared and nothing is left over.,written,no
+math-grade-5,u02-1,15,term,fraction,review of math-grade-3 u06-1 day 93 [fraction]. Named as a division on days 15 to 17.,written,no
+math-grade-5,u02-1,15,term,partial quotient,"review of math-grade-4 u08-1 day 118 [partial quotient]. Two trays shared by four groups, day 15 warm-up.",written,no
+math-grade-5,u02-1,15,term,layer,"review of math-grade-5 u01-1 day 3 [layer]. Cubes in one of five equal layers, day 15 warm-up.",written,no
+math-grade-5,u02-1,16,term,expression,"review of math-grade-5 u01-2 day 6 [expression]. Add, then multiply, day 16 warm-up.",written,no
+math-grade-5,u02-1,17,term,cubic inch,"review of math-grade-5 u01-2 day 7 [cubic inch]. Compared with a cubic centimeter, day 17 warm-up.",written,no
+math-grade-5,u02-1,15,model,tape-diagram,"review of math-grade-4 u06-1 day 77 [Tape diagram]. Equal wholes cut by the number of people, days 15 to 17.",written,
+math-grade-5,u02-1,17,model,number-line,"review of math-grade-4 u02-1 day 9 [Fraction number line]. The share as a point, day 17.",written,
+math-grade-5,u02-1,15,model,fraction-strip,review of math-grade-4 u02-1 day 9 [Fraction strip]. One strip stands for one sandwich or one meter.,written,
+math-grade-5,u02-1,15,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 15 to 17.",written,
+math-grade-5,u02-1,15,notation,"a fraction as a division, 3 ÷ 4 = 3/4",Day 15. The amount is divided by the number of people.,written,
+math-grade-5,u02-1,15,investigation,Share and Draw,"Day 15. Stories for 3 ÷ 5, 4 ÷ 3, 6 ÷ 4 and 5 ÷ 6 with blank strips.",written,
+math-grade-5,u02-1,16,investigation,"Draw It, Name It","Day 16. Drawings for 2/5, 4/6 and 7/2 with arrows to what each number counts.",written,
+math-grade-5,u02-1,17,investigation,Match the Share,"Day 17. Four stories, five equations and five points. One pair is left over. MP2.",written,
+math-grade-5,u02-1,15,case,Three sandwiches shared by four people,"Day 15 opening, after eight sandwiches. The 3 liters and 4 jars on day 17 use the same numbers.",written,
+math-grade-5,u02-1,15,case,s02-X15 two strips cut in sevenths,"Reserved exit, day 15. 2 ÷ 7 = 2/7 meter.",written,
+math-grade-5,u02-1,16,case,s02-X16 two drawings for 2 sandwiches and 9 people,"Reserved exit, day 16. One drawing has fourths and fifths.",written,
+math-grade-5,u02-1,17,case,s02-X17 eleven people share 6 meters,"Reserved exit, day 17. 6/11 on a line from 0 to 2.",written,
+math-grade-5,u02-2,18,term,mixed number,"review of math-grade-4 u03-2 day 33 [mixed number]. 3 2/5 as 17/5 in the day 18 warm-up, then as a quotient.",written,no
+math-grade-5,u02-2,18,term,remainder,"review of math-grade-4 u08-1 day 116 [remainder]. Called what is left; each unit left is cut and shared, day 18.",written,no
+math-grade-5,u02-2,18,term,quotient,"review of math-grade-5 u02-1 [quotient], planned only. Placed between two whole numbers on day 18.; review of math-grade-5 u02-1 [quotient]. Placed between two whole numbers on day 18.",written,no
+math-grade-5,u02-2,19,term,numerator,"review of math-grade-5 u02-1 [numerator], planned only. An unknown total on day 19.; review of math-grade-5 u02-1 [numerator]. An unknown total on day 19.",written,no
+math-grade-5,u02-2,19,term,denominator,"review of math-grade-5 u02-1 [denominator], planned only. An unknown number of people on day 19.; review of math-grade-5 u02-1 [denominator]. An unknown number of people on day 19.",written,no
+math-grade-5,u02-2,18,term,total volume,"review of math-grade-5 u01-3 day 8 [total volume]. Two prisms that touch, day 18 warm-up.",written,no
+math-grade-5,u02-2,21,term,base,"review of math-grade-5 u01-2 day 5 [base]. A block cut into four equal parts, day 21 warm-up.",written,no
+math-grade-5,u02-2,18,model,tape-diagram,"review of math-grade-5 u02-1 [tape-diagram], planned only. Chosen by the student on days 18 and 19, drawn alone on day 20.; review of math-grade-5 u02-1 [tape-diagram]. Chosen by the student on days 18 and 19, drawn alone on day 20.",written,
+math-grade-5,u02-2,18,model,number-line,"review of math-grade-5 u02-1 [number-line], planned only. A choice on days 18 to 21.; review of math-grade-5 u02-1 [number-line]. A choice on days 18 to 21.",written,
+math-grade-5,u02-2,18,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 18 and 19.",written,
+math-grade-5,u02-2,18,notation,12 < 14 < 15 to place a quotient,Day 18. Two multiples of the number of groups around the total.,written,
+math-grade-5,u02-2,19,notation,"a ÷ b = a/b, b not 0",Day 19. True for any whole numbers a and b except b = 0.,written,
+math-grade-5,u02-2,18,investigation,Share Every Bit,"Day 18. 11 ÷ 4, 7 ÷ 10 and 23 ÷ 7, each with a drawing, an equation and two whole numbers. MP4.",written,
+math-grade-5,u02-2,19,investigation,What Is Missing?,"Day 19. An unknown number of people, an unknown total, a story to choose and a reason for any number. MP2.",written,
+math-grade-5,u02-2,19,case,Five sandwiches shared by three people,"Day 19. 5 ÷ n = 5/3, and a fourth person who joins.",written,
+math-grade-5,u02-2,18,case,s02-X18 wrong drawing for 29 liters and 4 groups,"Reserved exit, day 18. 7 1/4 liters.",written,
+math-grade-5,u02-2,19,case,s02-X19 nineteen strips with a wrong label,"Reserved exit, day 19. 19 ÷ n = 19/12, n = 12.",written,
+math-grade-5,u02-2,20,case,"Unit check items 1, 2 and 3","Assessment, day 20. Any a and b; 5 ÷ 8; 17 ÷ 6. Two sheets.",written,
+math-grade-5,u02-2,21,case,s02-X21 four repair questions,"Reserved exit, day 21. 9/14; 3 4/9; 3/7; a/10.",written,
+math-grade-5,u03-1,22,term,share,"review of math-grade-5 u02-1 day 15 [share]. One of b equal shares of a whole number, days 22 to 24.",written,no
+math-grade-5,u03-1,24,term,numerator,review of math-grade-5 u02-1 day 16 [numerator]. Day 24 adds that it tells how many shares to take.,written,no
+math-grade-5,u03-1,24,term,denominator,review of math-grade-5 u02-1 day 16 [denominator]. Day 24 adds that it tells how many shares to make.,written,no
+math-grade-5,u03-1,22,term,unit fraction,review of math-grade-3 u06-1 day 93 [unit fraction]. For the teacher page only. Students say one fourth of 7.,written,no
+math-grade-5,u03-1,22,term,expression,"review of math-grade-5 u01-2 day 6 [expression]. Three times a sum in brackets, day 22 warm-up.",written,no
+math-grade-5,u03-1,22,model,tape-diagram,"review of math-grade-5 u02-1 day 15 [tape-diagram]. The wholes are cut by the denominator, days 22 to 24.",written,
+math-grade-5,u03-1,22,model,number-line,"review of math-grade-5 u02-1 day 17 [number-line]. One share of 7 meters as a point at 7/4, day 22.",written,
+math-grade-5,u03-1,22,model,fraction-strip,"review of math-grade-5 u02-1 day 15 [fraction-strip]. Folded in the small group, days 22 to 24.",written,
+math-grade-5,u03-1,22,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 22 to 24.",written,
+math-grade-5,u03-1,22,notation,A whole number times a fraction,"review of math-grade-4 u03-1 day 26 [A whole number times a fraction]. 4 × 2/3 = 8/3, day 22 warm-up.",written,
+math-grade-5,u03-1,22,notation,1/4 × 7 = 7 ÷ 4 = 7/4,Day 22. Read as one fourth of 7.,written,
+math-grade-5,u03-1,24,notation,2/3 × 4 = 2 × (4 ÷ 3) = 2 × 4 ÷ 3,"Day 24. Make 3 equal shares and take 2, in either order.",written,
+math-grade-5,u03-1,23,model,One tape cut in two ways,"Day 23. One part of every whole, or one of the equal shares of the tape. 1/3 of 4 kilometers.",written,
+math-grade-5,u03-1,22,investigation,"Share It, Take It","Day 22. 7 ÷ 6, 10 ÷ 3, 10 ÷ 4 and 7 ÷ 8, each with two equations.",written,
+math-grade-5,u03-1,23,investigation,Cut the Tape,"Day 23. 1/6 of 5, 1/2 of 9, 1/10 of 9 and 1/5 of 6 on printed tapes.",written,
+math-grade-5,u03-1,24,investigation,Take More Shares,"Day 24. 3/4 × 3, 7/8 × 2, 5/6 × 2 and 3/10 × 4 from one share. MP7.",written,
+math-grade-5,u03-1,22,case,Seven meters of ribbon shared by four people,"Day 22 opening, invented. 7 ÷ 4 and 1/4 × 7.",written,
+math-grade-5,u03-1,22,case,s03-X22 line from 0 to 11 in six parts,"Reserved exit, day 22. 11/6.",written,
+math-grade-5,u03-1,23,case,s03-X23 one ninth of 5 meters,"Reserved exit, day 23. 5/9 meter.",written,
+math-grade-5,u03-1,24,case,s03-X24 three eighths of 5 strips,"Reserved exit, day 24. 15/8.",written,
+math-grade-5,u03-2,25,term,square unit,"review of math-grade-3 u02-1 day 24 [square unit]. Now cut into small tiles, days 25 and 26.",written,no
+math-grade-5,u03-2,25,term,area,"review of math-grade-3 u02-1 day 23 [area]. A fraction of a square unit, from day 25.",written,no
+math-grade-5,u03-2,25,term,perimeter,"review of math-grade-3 u08-2 day 139 [perimeter]. A 3 by 6 rectangle, day 25 warm-up.",written,no
+math-grade-5,u03-2,28,term,total volume,"review of math-grade-5 u01-3 day 8 [total volume]. Two prisms that touch, day 28 warm-up.",written,no
+math-grade-5,u03-2,28,term,partial product,"review of math-grade-4 u07-2 day 101 [partial product]. Called the area of each part, day 28.",written,no
+math-grade-5,u03-2,25,model,area-model,"review of math-grade-5 u01-2 day 5 [area-model]. One fractional side, days 25 to 28.",written,
+math-grade-5,u03-2,27,model,number-line,"review of math-grade-5 u02-1 day 17 [number-line]. 13/6 between 2 and 3, day 27 warm-up.",written,
+math-grade-5,u03-2,25,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 25 to 28.",written,
+math-grade-5,u03-2,25,model,Unit-fraction square tiles,"Day 25. Tiles with sides of 1/3 unit; 9 cover one unit square, so each is 1/9 square unit.",written,
+math-grade-5,u03-2,27,model,Rows that make one whole group,"Day 27. Rows 1/3 unit high; 3 rows make 1 × 2, and 5 rows make 5/3 × 2.",written,
+math-grade-5,u03-2,25,investigation,Tile and Count,"Day 25. 1/2 by 3, 1/3 by 4, 1/6 by 2 and 1/4 by 3 with printed tiles.",written,
+math-grade-5,u03-2,26,investigation,Rows of Tiles,"Day 26. 2/3 by 2, 5/6 by 3, 4/5 by 2 and 3/4 by 4 with a table.",written,
+math-grade-5,u03-2,27,investigation,Long Sides,"Day 27. More or less than the whole-number side, for 4/3, 7/6, 2/3 and 11/10.",written,
+math-grade-5,u03-2,28,investigation,Split the Rectangle,"Day 28. A whole part and a fractional part, a missing side and two gardens. MP7.",written,
+math-grade-5,u03-2,25,case,s03-X25 tiles on 1/5 by 3,"Reserved exit, day 25. 15 tiles; 3/5 square unit.",written,
+math-grade-5,u03-2,26,case,s03-X26 tiles on 3/7 by 2,"Reserved exit, day 26. 42 tiles; 6/7 square unit.",written,
+math-grade-5,u03-2,27,case,s03-X27 area of 9/7 by 3,"Reserved exit, day 27. 27/7 square units, more than 3.",written,
+math-grade-5,u03-2,28,case,s03-X28 split 2 3/8 by 3,"Reserved exit, day 28. 57/8 square units.",written,
+math-grade-5,u03-3,29,term,braces,"review of math-grade-5 u01-3 day 10 [braces]. {8 + 4} × 3 in the day 29 warm-up, then around a side.",written,no
+math-grade-5,u03-3,31,term,mixed number,"review of math-grade-5 u02-2 day 18 [mixed number]. A side written as one fraction, day 31.",written,no
+math-grade-5,u03-3,29,term,distribute,review of math-grade-3 u04-2 day 71 [distribute]. The idea returns on day 29; the word is not used with students.,written,no
+math-grade-5,u03-3,30,term,square meter,"review of math-grade-3 u02-2 day 28 [square meter]. Beside meter for the distance around, day 30.",written,no
+math-grade-5,u03-3,29,model,area-model,"review of math-grade-5 u03-2 day 25 [area-model]. A split side in braces, days 29 to 31.",written,
+math-grade-5,u03-3,29,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 29 to 31.",written,
+math-grade-5,u03-3,29,notation,5 × {3 + 1/6} = (5 × 3) + (5 × 1/6),"Day 29. One group at a time, never one inside another.",written,
+math-grade-5,u03-3,29,model,Rectangle with a strip taken away,Day 29. 5 × {3 − 1/6} is a 5 by 3 rectangle without a strip 1/6 unit wide.,written,
+math-grade-5,u03-3,29,investigation,Match the Area,"Day 29. Three rectangles, seven expressions, one left over. MP7.",written,
+math-grade-5,u03-3,30,investigation,Garden Plans,Day 30. Three stories with an area question and a length question. MP6.,written,
+math-grade-5,u03-3,31,investigation,Side Cards,"Day 31. Four mixed-number sides and six printed fractions, two left over.",written,
+math-grade-5,u03-3,29,case,s03-X29 rectangle for 3 × {1 + 3/7},"Reserved exit, day 29. 30/7.",written,
+math-grade-5,u03-3,30,case,s03-X30 paper garden 4/9 by 7 meters,"Reserved exit, day 30. 28/9 square meters.",written,
+math-grade-5,u03-3,31,case,s03-X31 side of 2 4/7 units,"Reserved exit, day 31. 18/7; 90/7 square units.",written,
+math-grade-5,u03-4,32,term,unit fraction,"review of math-grade-3 u06-1 day 93 [unit fraction]. A unit fraction of a unit fraction, days 32 and 33.",written,no
+math-grade-5,u03-4,32,term,denominator,"review of math-grade-5 u02-1 day 16 [denominator]. Both denominators cut the same whole, days 32 and 33.",written,no
+math-grade-5,u03-4,34,term,square unit,"review of math-grade-3 u02-1 day 24 [square unit]. Tiles with sides of 1/5 and 1/10 unit, day 34.",written,no
+math-grade-5,u03-4,33,term,product,"review of math-grade-3 u01-3 day 11 [product]. Written under a square cut two ways, day 33.",written,no
+math-grade-5,u03-4,32,model,tape-diagram,"review of math-grade-5 u02-1 day 15 [tape-diagram]. Cut a second time, days 32 and 35.",written,
+math-grade-5,u03-4,32,model,number-line,"review of math-grade-5 u02-1 day 17 [number-line]. 1/2 of 1/5 on day 32, and 1/2 of 3/4 on day 35.",written,
+math-grade-5,u03-4,32,model,fraction-strip,review of math-grade-5 u02-1 day 15 [fraction-strip]. Folded twice on day 32.,written,
+math-grade-5,u03-4,33,model,area-model,"review of math-grade-5 u03-2 day 25 [area-model]. Both sides are fractions, days 33 and 34.",written,
+math-grade-5,u03-4,32,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 32 to 35.",written,
+math-grade-5,u03-4,33,notation,1/3 × 1/2 = 1/6,"Day 33. One third of one half, and also an area in square units.",written,
+math-grade-5,u03-4,33,model,Paper square folded two ways,Day 33. 2 columns and 3 rows make 6 equal parts of 1 square unit.,written,
+math-grade-5,u03-4,32,investigation,Cut It Again,"Day 32. 1/2 of 1/6, 1/3 of 1/4, 1/4 of 1/5 and 1/5 of 1/3 on strips cut once.",written,
+math-grade-5,u03-4,33,investigation,Rows and Columns,"Day 33. Unit squares with 2 by 6, 5 by 5 and 3 by 6 parts, and two rectangles of 1/16. MP7.",written,
+math-grade-5,u03-4,34,investigation,Small Squares,"Day 34. 1/2 by 1/4, 1/3 by 1/4 and 1/5 by 1/5 with tile marks.",written,
+math-grade-5,u03-4,35,investigation,A Part of a Part,"Day 35. 1/2 of 5/6, 1/5 of 3/4, 1/4 of 2/5 and a story for 1/3 × 7/10.",written,
+math-grade-5,u03-4,32,case,s03-X32 one third of one seventh of a strip,"Reserved exit, day 32. 1/21.",written,
+math-grade-5,u03-4,33,case,s03-X33 unit square for 1/4 × 1/9,"Reserved exit, day 33. 1/36.",written,
+math-grade-5,u03-4,34,case,s03-X34 tiles on 1/6 by 1/9,"Reserved exit, day 34. 6 tiles; 1/54 square unit.",written,
+math-grade-5,u03-4,35,case,s03-X35 story for 1/4 × 3/7,"Reserved exit, day 35. 3/28 meter.",written,
+math-grade-5,u03-5,38,term,numerator,"review of math-grade-5 u02-1 day 16 [numerator]. Counts the parts that are taken, day 38.",written,no
+math-grade-5,u03-5,38,term,denominator,"review of math-grade-5 u02-1 day 16 [denominator]. Counts all the equal parts in one whole, day 38.",written,no
+math-grade-5,u03-5,39,term,square meter,"review of math-grade-3 u02-2 day 28 [square meter]. Garden areas, days 39 to 41.",written,no
+math-grade-5,u03-5,36,model,tape-diagram,"review of math-grade-5 u02-1 day 15 [tape-diagram]. Beside a rectangle on day 36, and with no length on day 38.",written,
+math-grade-5,u03-5,36,model,area-model,"review of math-grade-5 u03-2 day 25 [area-model]. Two fractional sides, days 36 to 41.",written,
+math-grade-5,u03-5,36,routine,Show each answer on paper,"review of math-grade-4 u01-1 day 1 [Show each answer on paper]. Together, days 36 to 39.",written,
+math-grade-5,u03-5,38,notation,(a/b) × (c/d) = (a × c)/(b × d),Day 38. b and d are not 0.,written,
+math-grade-5,u03-5,38,notation,(a/b) × q = a × q ÷ b,Day 38. Cut q into b equal shares and take a of them; b is not 0.,written,
+math-grade-5,u03-5,36,model,A tape and a unit square for one product,Day 36. 1/2 × 3/4 as 3/8 meter and as 3/8 square unit.,written,
+math-grade-5,u03-5,36,investigation,Two Pictures,"Day 36. 1/6 × 3/4, 1/3 × 4/9, 1/2 × 7/4 and a wrong picture of 1/4 × 3/10.",written,
+math-grade-5,u03-5,37,investigation,Count and Multiply,"Day 37. 3/4 by 3/4, 7/5 by 2/5, 1/2 by 4/5 and sides for 21 tiles.",written,
+math-grade-5,u03-5,38,investigation,How Many Parts?,"Day 38. Three products, a missing number, a described square and a ribbon of length q. MP8, MP7.",written,
+math-grade-5,u03-5,36,case,s03-X36 tape and rectangle for 1/3 × 5/8,"Reserved exit, day 36. 5/24.",written,
+math-grade-5,u03-5,37,case,s03-X37 tiles on 3/8 by 5/4,"Reserved exit, day 37. 30 tiles; 15/32 square unit.",written,
+math-grade-5,u03-5,38,case,s03-X38 numbers in 4/9 × 7/12,"Reserved exit, day 38. 28/108.",written,
+math-grade-5,u03-5,39,case,"s03-X39 dark part, 8 rows by 2 columns of 81","Reserved exit, day 39. 16/81.",written,
+math-grade-5,u03-5,39,case,s03-S1 diagram and story for 3/7 × 5,"Reserved check, day 39. 15/7.",written,
+math-grade-5,u03-5,39,case,s03-S2 picture and problem for 3/5 × 4/7,"Reserved check, day 39. 12/35.",written,
+math-grade-5,u03-5,39,case,s03-S3 garden 5/6 by 7/6 meters,"Reserved check, day 39. 35 tiles; 35/36 square meter.",written,
+math-grade-5,u03-5,40,case,"s03-T1 rope of 9 meters, and of q meters","Reserved check, day 40. 36/7, and a reason for any q.",written,
+math-grade-5,u03-5,40,case,s03-T2 rectangle for 2/7 × 3/14,"Reserved check, day 40. 6/98.",written,
+math-grade-5,u03-5,41,case,s03-X41 four questions by repair letter,"Reserved exit, day 41. 30/8; 6/49; 8/25 square meter; 2/9 of q.",written,

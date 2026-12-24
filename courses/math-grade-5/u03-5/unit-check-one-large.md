@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-5
+unit: 3.5
+version: draft, not yet taught
+credit: ours
+teacher_note: Large print, questions 1 and 2, two sides. Question 3 is on its own page. Day 39, and back on day 40. Never staple it to Sheet 2. Read each question aloud once. Do not name an operation, a unit or a model.
+---
+# Unit 3 Check, Sheet 1
+
+<style>body { font-size: 18pt; }</style>
+
+<div style="font-size:18pt;line-height:1.2"><p style="margin:0 0 .12in">Name <span class="blank" style="width:3.00in"></span> Date <span class="blank" style="width:1.60in"></span></p><p style="margin:0 0 .06in">The stories are invented for practice.</p><p style="margin:0 0 .05in;white-space:pre-line"><b>1.</b> (a) Draw a diagram that shows (3/7) × 5. Label the size of one equal share.</p><div style="border:1px solid #000;height:2.90in"></div><p style="margin:.1in 0 .1in">(b) Write the product. Tell how your diagram shows it.</p><p style="margin:0">Product: <span class="blank" style="width:1.80in"></span></p><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><p style="margin:.1in 0 0">(c) Write a story for the multiplication in part (a). Use meters.</p><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="page-break-before:always"></div><p style="margin:0 0 .05in;white-space:pre-line"><b>2.</b> (a) Show (3/5) × (4/7) in a picture. Keep one whole meter in view.</p><div style="border:1px solid #000;height:2.90in"></div><p style="margin:.1in 0 .12in">(b) Find the product. Tell how many equal parts fill the whole meter.</p><p style="margin:0">Product: <span class="blank" style="width:1.50in"></span> &nbsp; Parts in the whole meter: <span class="blank" style="width:1.20in"></span></p><p style="margin:.14in 0 0">(c) Make up a problem about a strip that this product answers.</p><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><div style="border-bottom:1px solid #000;height:0.44in;box-sizing:border-box"></div><p style="margin:.22in 0 .05in"><b>More room.</b> You may use this space for any question. Write its number.</p><div style="border:1px solid #000;height:1.00in"></div></div>

@@ -1,0 +1,42 @@
+day,idea,kind,note
+1,"The taller solid and the longer one hold the same twelve cubes, so neither takes up more space.",moves,Students who choose by height want to line the two up.
+2,"A box with one empty place still has the same space inside, even though the count is one less.",hidden,The missing cube is the part that nobody counts.
+3,"The total grows by a whole layer each time, not by one cube or one row.",moves,Lifting on a layer in one piece shows it.
+4,"Cubes at the back and inside are there, though the picture never shows them.",hidden,Taking the top layer off shows a cube that no face showed.
+5,"The area of the base counts the cubes in one layer, though one is flat and the other fills space.",picture is enough,A gridded base beside the prism shows it.
+6,Parentheses make the whole sum repeat. Without them only the second number does.,picture is enough,One bar and equal bars show it.
+7,The same number of cubic inches and cubic centimeters is not the same space.,picture is enough,A cube of each size in the hand shows it.
+8,"The top part of a stepped solid is shorter than the full height, because the cut is not at the ground.",picture is enough,Measuring from the cut shows it.
+9,"Two cuts give different parts and the same total, because no space moves.",many tries,Shading each part in its own color finds space counted twice.
+10,Two heights over one base add before they multiply.,picture is enough,A stack with one base shows it.
+11,"Any face can be the base, and the volume stays the same.",moves,Turning a box shows it.
+12,"A container drawn as a prism has no walls, doors or bent sides, and that is a choice.",hidden,Students know what a real container has.
+13,The check shows what each student can do alone.,none,No new idea.
+14,"One mistake can be named, fixed and tried on a new solid or expression.",picture is enough,A right example beside a wrong one.
+15,"Three sandwiches for four people can be shared with nothing left over, and the share is three fourths of one sandwich.",moves,Folding each strip and laying the shaded parts end to end shows it.
+16,Two drawings can be cut in different ways and still give each person the same amount.,picture is enough,Two drawings side by side can be compared by length.
+17,"A share is a number with one place on the line, the same place as its fraction.",picture is enough,"The strips, the equation and the line show one share."
+18,"What is left over can be cut, and the number of groups sets the size of the parts.",moves,Students see the last liters cut into as many parts as there are jars.
+19,"The same cut is made in every whole, so the reason works for any number of wholes.",hidden,A drawing shows one number of wholes. The reason is about all of them.
+20,The check shows what each student can do alone.,none,No new idea.
+21,"One mistake can be named, fixed and tried on a new sharing problem.",picture is enough,A right example beside a wrong one.
+32,"A part of a part is still a part of the whole strip, so all the other parts must be cut the same way.",moves,Folding one strip twice and opening it again shows all the equal parts.
+33,"Two cuts, one each way, make rows times columns of equal parts, even where the lines are not drawn.",moves,Folding a square both ways shows the parts that a single cut hides.
+34,"The side of a tile is a length, and its area is a much smaller part of one square unit.",many tries,Counting the tiles in one square unit for several sizes shows the pattern.
+35,"In 1/3 of a rope the whole is the rope, and in 1/3 meter the whole is a meter.",picture is enough,One tape with the whole meter in view shows both.
+36,A tape and a square look different and show the same fraction of a different whole.,picture is enough,"The tape is drawn above the square, with the same cuts."
+37,"A rectangle can go past the unit square, and the tiles are still named by the unit square.",hidden,A thick outline shows where one square unit ends.
+38,The same cut works for any amount and any number of equal shares.,hidden,A tape with no length on it stands for every amount.
+39,The same product can be a length in one story and an area in another.,picture is enough,A traced side and a shaded inside show the difference.
+40,The check shows what each student can do alone.,none,No new idea.
+41,"One mistake can be named, fixed and tried on a new problem.",picture is enough,A right example beside a wrong one.
+22,"One share is a division, and it is also a fraction of all the ribbon.",moves,Taking one part from each strip and laying the parts end to end shows both.
+23,"One tape can be cut in two ways, and the shaded amount is the same.",picture is enough,"One tape drawn twice, one above the other, shows it."
+24,"The denominator makes the shares, and the numerator takes some of them.",moves,Shading one share and then one more shows it.
+25,A tile with a side of 1/3 unit covers only 1/9 of the unit square.,picture is enough,Counting the tiles in one unit square shows it.
+26,"The rows are the shares, so counting tiles and multiplying the sides agree.",picture is enough,Covering all the rows but one shows one share.
+27,A product with a fraction can be more than the other number.,moves,"Rows are added one at a time, past one whole group."
+28,"The small part of the side is multiplied too, not just added.",picture is enough,Counting the parts inside the narrow rectangle shows it.
+29,"The braces hold one side of the rectangle, not one part of the area.",picture is enough,An expression beside a split rectangle shows it.
+30,One rectangle has a length unit for its edge and a square unit for its inside.,picture is enough,The edge in one color and the inside in another show it.
+31,"The side gets a new name, and the rectangle does not change.",moves,"Counting the rows aloud, whole by whole, shows it."

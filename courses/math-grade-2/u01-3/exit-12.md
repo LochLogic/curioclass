@@ -26,5 +26,3 @@ ______
 What number sentence fits your picture?
 
 Picture equation  ____________________
-
-Invented for practice.

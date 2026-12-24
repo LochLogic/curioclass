@@ -1338,7 +1338,7 @@ s07-K149,The downstream valley.,,,C,Use the printed evidence. The South Fork Dam
 s07-K150-R,Rain falls.,,,C,Use the printed evidence. A damaged drain.
 s07-F150,Wind bends reeds.,,,C,Use the printed evidence. A cracked signal cable stops messages.
 s07-X150,Only the closed district changed.,,,E,Both receiving towns gained temporary residents.
-s07-X151,Only the port and bridge places were affected.,,,E,Inland shops received less fruit after the port closed. Deliveries used routes through another county after the bridge closed.
+s07-X151,Only the port and bridge places were affected.,,,E,"Each record names a link to a distant place: fruit for inland shops, trucks to distant towns."
 s07-K151-R,The record shows no change in residence.,,,N,Departure: Reed Flats closed. Receiving place: residents now sleep in Fern District.
 s07-F151,Only Larch Rooms changed.,,,E,Origin: Larch Rooms. Receiving place: Elm District. Renting rooms shows a residence change.
 s07-K151-1,The bakery has no connection to the store.,,,E,"The bakery lost its ingredient order. The higher quote is stated evidence, not a rule for every outage."
