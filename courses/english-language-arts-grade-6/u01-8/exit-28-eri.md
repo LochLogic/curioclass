@@ -4,7 +4,7 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only in Exit ticket on day 28. Print half the class each card and give partners different cards. Students write before anyone reads aloud. Keep the cards for the private readings on days 29, 32, 35 and 36.
+teacher_note: Release on day 28 only, in Exit ticket. The day's six see their own card earlier, in the last five minutes of On your own, and hand it back face down. Print half the class each card and give partners different cards. Everyone else writes before anyone reads aloud. Keep the cards for the private readings on days 29, 32, 35 and 36.
 ---
 # Eri reader card
 

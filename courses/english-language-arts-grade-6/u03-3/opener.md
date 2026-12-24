@@ -27,7 +27,7 @@ Each ticket goes back in the next Warm-up with a tick, or one dot by the first b
 
 ## Your marking
 
-Day 72 adds five minutes after class. Days 73 and 74 add about fifteen each: five for the tickets, and ten to look at one thing in every plan or draft.
+Day 72 adds ten minutes after class. Days 73 and 74 add about twenty each: ten for the tickets, and ten to look at one thing in every plan or draft.
 
 ## When somebody is away
 

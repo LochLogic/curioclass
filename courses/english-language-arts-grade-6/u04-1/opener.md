@@ -28,16 +28,16 @@ These are reading minutes only. The day pages add time to stop and talk.
 
 ## Your marking
 
-Tickets take 5 minutes an evening: a tick, or one dot by the first box to mend. The day 88 long response takes a minute each, and you read ten an evening.
+Tickets take 10 minutes an evening: a tick, or one dot by the first box to mend. The day 88 long response takes a minute each, and you read seven or eight an evening.
 
 | Evening | Tickets | Long responses | Minutes |
 |---|---|---|---|
-| Day 87 | 30 | | 5 |
-| Day 88 | 30 | 10 | 15 |
-| Day 89 | 30 | 10 | 15 |
-| Day 90 | 30 | 10 | 15 |
-| Day 91 | 30 | | 5 |
-| Day 92 | 30 | | 5 |
+| Day 87 | 30 | | 10 |
+| Day 88 | 30 | 8 | 18 |
+| Day 89 | 30 | 8 | 18 |
+| Day 90 | 30 | 7 | 17 |
+| Day 91 | 30 | 7 | 17 |
+| Day 92 | 30 | | 10 |
 
 A long response gets one star and one cue, and no score.
 
