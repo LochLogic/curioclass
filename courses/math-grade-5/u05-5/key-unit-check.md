@@ -7,7 +7,7 @@ credit: ours
 ---
 # Answer Key, Unit 5 Check
 
-For the teacher only. Each of the 17 marks is 2 or 0, and stands alone. Leave a blank part blank on the record. When a question has two letters, write the one from the first mark here. Within one mark, take the letter that is listed first.
+For the teacher only. Each of the 17 marks is 2 or 0, and stands alone. Leave a part blank on the record only when the question has no answer for it. When a question has two letters, write the one from the first mark here. Within one mark, take the letter that is listed first.
 
 ## Teacher: dots on days 75 and 76
 
@@ -20,12 +20,12 @@ Dots are a quick look, not a score. Write no words and no letters on the sheet.
 
 - **You, in class on day 77.** The rectangle in 1(b), the rows in 2(a) and the rows in 2(b).
 - **You, after class on day 77.** The groups in 3(a), the area model in 3(c), and what each row multiplies in 4(b).
-- **Students, on day 78.** The ten short answers: the area, the equation and both units in question 1; both totals in question 2; the quotient and the equation in question 3; and the corrected row and total in question 4. After class, give each circled answer its mark from this key.
+- **Students, on day 78.** The ten short answers: the area, the equation and both units in question 1; both totals in question 2; the quotient and the equation in question 3; and the corrected row and total in question 4. After class, give each circled answer its mark from this key. For a dash, look once in the whole question. If there is no answer, leave the record blank.
 
 ## Teacher: rules for every question
 
 - **Own numbers.** “The student’s own” number is one that the student wrote earlier in the same question. A later part that uses it correctly earns its mark. A mistake that is made again in another question costs that mark too.
-- **An answer in another place.** When an answer or its unit is missing from its line, it counts if the student writes it later in the same question, for the same thing. One is a quotient written only in 3(b). A drawing still needs its own labels.
+- **An answer in another place.** When an answer or its unit is missing from its line, it counts if the student writes it anywhere in the same question, for the same thing, such as a unit beside the number or a total under the rows. So does a quotient written only in 3(b). A drawing still needs its own labels.
 - **D and F, in every row.** D is an answer in easy numbers given as the exact one. An estimate, such as 40 × 200 = 8,000, is not a step toward the exact answer. F needs the multiple that is too large on the paper. When a true step is shown and a full group is still left, the answer is 0, with no letter.
 - **Rows, in questions 2 and 4.** A row may leave off its end zeros when it is clearly moved left to its place. The rows may be in either order. A row of zeros costs nothing.
 - **A wrong quotient is 0 when the steps have no mark.** This holds for the equation and the length in 1(b), the number on the day 75 exit, the number of carts on the day 76 exit, and 3(a) and 4(a) on the day 78 exit. The number of steps is never scored.

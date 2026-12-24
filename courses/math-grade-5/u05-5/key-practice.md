@@ -7,7 +7,7 @@ credit: ours
 ---
 # Practice Key, Section 5.5
 
-For the teacher only. Accept any true way of working. Steps may be in other sizes.
+For the teacher only. Accept any true way of working. Steps may be in other sizes. An equal fraction, another close estimate and a short unit, such as “ft”, are right.
 
 ## Teacher: day 75, Town and School Surfaces
 

@@ -12,7 +12,7 @@ For the teacher only. Each mark is 2 or 0. All the marks is the “has it” pil
 ## Teacher: rules for every exit
 
 - **Own numbers.** “The student’s own” number is one that the student wrote earlier in the same question. A later part that uses it correctly earns its mark. A mistake that is made again in another question costs that mark too.
-- **An answer in another place.** When an answer or its unit is missing from its line, it counts if the student writes it later in the same question, for the same thing. One is a quotient written only in 3(b). A drawing still needs its own labels.
+- **An answer in another place.** When an answer or its unit is missing from its line, it counts if the student writes it anywhere in the same question, for the same thing, such as a unit beside the number or a total under the rows. So does a quotient written only in 3(b). A drawing still needs its own labels.
 - **D and F, in every row.** D is an answer in easy numbers given as the exact one. An estimate, such as 40 × 200 = 8,000, is not a step toward the exact answer. F needs the multiple that is too large on the paper. When a true step is shown and a full group is still left, the answer is 0, with no letter.
 - **Rows, in questions 2 and 4.** A row may leave off its end zeros when it is clearly moved left to its place. The rows may be in either order. A row of zeros costs nothing.
 - **A wrong quotient is 0 when the steps have no mark.** This holds for the equation and the length in 1(b), the number on the day 75 exit, the number of carts on the day 76 exit, and 3(a) and 4(a) on the day 78 exit. The number of steps is never scored.

@@ -14,7 +14,7 @@ This sheet is for the teacher. Keep it in the teacher folder. It holds days 57 t
 
 - **Exits.** Each mark is 2 or 0. Write the pile here: **2** for has it (all the marks), **1** for nearly (some of them) and **0** for not yet (none).
 - **Unit check.** Give each of the 17 marks 2 or 0. A right step from the student’s own earlier wrong step earns its mark.
-- **Blank.** A blank answer is blank here, not 0, and has no letter.
+- **Blank.** A part with no answer anywhere in its question is blank here, not 0, and has no letter.
 - **Letters.** Write an error letter beside the first mark where the mistake shows. A missing unit costs only its own mark, and has no letter.
 - **Help.** Reading aloud, large print or a scribe does not lower a mark. Write “help” if the student had help with the math.
 
