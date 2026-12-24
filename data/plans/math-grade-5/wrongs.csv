@@ -425,3 +425,49 @@ sC-E55g,(b) 13,4+16-7,13,G,From 4 + 16 − 7.
 sC-E55g,(c) 44,16+7*4,44,F,Only one number in the group is multiplied.
 sC-E55g,(c) 71,16*4+7,71,F,Only one number in the group is multiplied.
 sC-E55g,(c) 27,16+7+4,27,G,All added.
+s05-X60,"1,086",279*4-30,1086,B,Loses the 3 new tens from 36 ones.
+s05-X60,816,279*4-300,816,B,Loses the 3 new hundreds from 31 tens.
+s05-X60,886,6+80+800,886,B,Loses the new tens and the new hundreds.
+s05-X61,624 for the tens row,312*2,624,A,Counts the tens digit as ones.
+s05-X61,"1,560 for the total",936+624,1560,A,"Adds 936 and 624, so the tens digit counts as ones."
+s05-X61,"6,176 for the total",312*23-1000,6176,B,Loses the new thousand when adding.
+s05-X61,"Only one row, such as 936 alone",312*3,936,C,Leaves out the row for the other digit.
+s05-X61,"“× 2” for the second row, beside 6,240",,,A,Names the tens digit as ones.
+s05-X62,"2,348 for the second row",587*4,2348,A,Counts the tens digit as ones.
+s05-X62,"5,870 for the total",3522+2348,5870,A,"Adds 3,522 and 2,348, so the tens digit counts as ones."
+s05-X62,"3,482 for the first row",587*6-40,3482,B,Loses the 4 new tens from 42 ones.
+s05-X62,"3,022 for the first row",587*6-500,3022,B,Loses the 5 new hundreds from 52 tens.
+s05-X62,"3,082 for the first row",2+80+3000,3082,B,Loses the new tens and the new hundreds.
+s05-X62,"26,002 for the total",587*46-1000,26002,B,Loses the new thousand when adding.
+s05-X62,"26,902 for the total",587*46-100,26902,B,Loses the new hundred when adding.
+s05-X62,Only one row,,,C,Leaves out the row for the other digit.
+s05-X62,"“4”, or “4, and add a zero”, beside 23,480",,,A,Names the tens digit as ones.
+s05-X63,"4,530 for the second row",906*5,4530,A,Counts the tens digit as ones.
+s05-X63,480 for the second row,96*5,480,A,"Counts the tens digit as ones, and reads 906 as 96."
+s05-X63,"10,872 for the total",6342+4530,10872,A,"Adds 6,342 and 4,530."
+s05-X63,"1,152 for the total",672+480,1152,A,Adds 672 and 480.
+s05-X63,672 for the first row,96*7,672,G,Reads 906 as 96.
+s05-X63,"4,800 for the second row",96*50,4800,G,Reads 906 as 96.
+s05-X63,"5,472 for the total",96*57,5472,G,Finds 96 × 57.
+s05-X63,"6,302 for the first row",906*7-40,6302,B,Loses the 4 new tens from 42 ones.
+s05-X63,"45,000 for the second row",906*50-300,45000,B,Loses the 3 new hundreds from 30 tens.
+s05-X63,"41,642 for the total",906*57-10000,41642,B,Loses the new ten thousand when adding.
+s05-X63,Only one row,,,C,Leaves out the row for the other digit.
+s05-X63,"“5 × 6 is 30”, beside 45,300",,,A,Names the tens digit as ones.
+s05-X64,"9,662",1386*7-40,9662,B,Loses the 4 new tens from 42 ones.
+s05-X64,"9,102",1386*7-600,9102,B,Loses the 6 new hundreds from 60 tens.
+s05-X64,"7,702",1386*7-2000,7702,B,Loses the 2 new thousands from 27 hundreds.
+s05-X64,"3,424 for the total",2140+1284,3424,A,Keeps the printed mistake.
+s05-X64,"1,284 for the second row, with any total but 14,980",428*3,1284,A,Counts the tens digit as ones.
+s05-X64,"12,640 for the second row",428*30-200,12640,B,Loses the 2 new hundreds from 24 tens.
+s05-X64,“3” for the second row,,,A,Names the tens digit as ones.
+s05-X65,"1,200 for the estimate",400*3,1200,A,Counts the tens digit as ones: 400 × 3.
+s05-X65,"1,350 for the estimate",450*3,1350,A,Counts the tens digit as ones: 450 × 3.
+s05-X65,An estimate that uses 3 or 4 in place of 30 or 40,,,A,Counts the tens digit as ones.
+s05-X65,"1,326 for the second row",442*3,1326,A,Counts the tens digit as ones.
+s05-X65,"3,094 for the total",1768+1326,3094,A,"Adds 1,768 and 1,326."
+s05-X65,"1,668 for the first row",442*4-100,1668,B,Loses the new hundred from 16 tens.
+s05-X65,"14,028 for the total",442*34-1000,14028,B,Loses the new thousand when adding.
+s05-X65,"14,928 for the total",442*34-100,14928,B,Loses the new hundred and does not make the new thousand.
+s05-X65,Only one row,,,C,Leaves out the row for the other digit.
+s05-X65,"12,000 as the exact volume",400*30,12000,D,Gives the estimate as the exact answer.
