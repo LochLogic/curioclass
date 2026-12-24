@@ -39,7 +39,7 @@ Widths, distances and masses are from a NASA table of the planets, and are round
 - **Day 97.** The student writes both check sheets on day 98, from the bell, for 40 minutes in another room. An adult reads the sheets aloud. The student joins a pair for Share. Then the student sits by your desk and reads the day 98 card in place of the exit ticket. On day 99 you sit with this student first. Read the papers with that night’s scoring. If one shows an error, give the student its repair box in the day 99 Warm-up, after the exit ticket.
 - **Day 98.** The repair sheet goes home that day, with the box number written on it, or is done in Share on day 99. In the first three minutes of day 99, the student reads the day 98 card with a groupmate.
 - **Day 99.** The student writes the check sheet on the first day back, for 14 minutes from the bell. The scoring page says how. Then the student reads the day 99 card. There is no exit ticket to make up.
-- **Days 97 and 98.** The two sheets of day 97 come first, on day 99. The check sheet of day 99 follows on day 100, after the student reads the day 98 card.
+- **Days 97 and 98.** The two sheets of day 97 come first, on day 99. The student reads the day 98 card at the end of day 99, and writes no exit ticket. The check sheet of day 99 follows on day 100.
 
 ## Supplies
 
