@@ -878,5 +878,877 @@
     "alt": "A small blue and black dinosaur with long feathers on its arms, legs and tail.",
     "what": "Picture",
     "note": "An artist's best guess. The real feathers were blacker than this."
+  },
+  "abraham-lincoln": {
+    "title": "Abraham Lincoln head on shoulders photo portrait (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_head_on_shoulders_photo_portrait.jpg",
+    "license": "Public domain",
+    "author": "Alexander Gardner",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Abraham Lincoln, with dark hair, a beard and a bow tie."
+  },
+  "martin-luther-king-jr": {
+    "title": "Civil Rights March on Washington, D.C. (Dr. Martin Luther King, Jr. and Mathew Ahmann in a crowd.) - NARA - 542015 - Restoration (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Civil_Rights_March_on_Washington,_D.C._(Dr._Martin_Luther_King,_Jr._and_Mathew_Ahmann_in_a_crowd.)_-_NARA_-_542015_-_Restoration.jpg",
+    "license": "Public domain",
+    "author": "Rowland Scherman / Adam Cuerden",
+    "credit": "Wikimedia Commons",
+    "alt": "Dr. Martin Luther King Jr. in a crowd of marchers at the 1963 March on Washington."
+  },
+  "rosa-parks": {
+    "title": "Rosa Parks, November 1956 (cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Rosa Parks smiling, with her hair pinned up."
+  },
+  "clara-barton": {
+    "title": "Clara Barton 1904 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Clara_Barton_1904.jpg",
+    "license": "Public domain",
+    "author": "James E. Purdy",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Clara Barton in a dark dress with a lace front."
+  },
+  "nelson-mandela": {
+    "title": "President Nelson Mandela and The Hon. Donald Card (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Nelson_Mandela_and_The_Hon._Donald_Card.jpg",
+    "license": "CC0",
+    "author": "Blossom Index",
+    "credit": "Wikimedia Commons",
+    "alt": "Nelson Mandela, with gray hair, smiling and holding an open book."
+  },
+  "isaac-newton": {
+    "title": "Portrait of Sir Isaac Newton, 1689 (brightened) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+    "license": "Public domain",
+    "author": "Godfrey Kneller",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of Isaac Newton with long, wavy gray hair."
+  },
+  "galileo": {
+    "title": "Justus Sustermans - Portrait of Galileo Galilei (Uffizi) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei_(Uffizi).jpg",
+    "license": "Public domain",
+    "author": "Justus Sustermans",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of Galileo with a gray beard and a white collar, looking up."
+  },
+  "jane-goodall": {
+    "title": "Deputy Secretary Higginbottom Poses for a Photo With Dr. Jane Goodall and the State Department's Global Health Diplomacy Director Jordan in Washington (22365513310) (2) (cropped 2) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+    "license": "Public domain",
+    "author": "U.S. Department of State",
+    "credit": "Wikimedia Commons",
+    "alt": "Jane Goodall with gray hair pulled back, smiling in front of flowers."
+  },
+  "frederick-douglass": {
+    "title": "Frederick Douglass (circa 1879) (cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg",
+    "license": "Public domain",
+    "author": "George Kendall Warren",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Frederick Douglass with thick white hair, a beard and a bow tie."
+  },
+  "george-washington": {
+    "title": "Gilbert Stuart Williamstown Portrait of George Washington (3x4 cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington_(3x4_cropped).jpg",
+    "license": "Public domain",
+    "author": "Gilbert Stuart",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of George Washington with white hair and a white ruffled shirt."
+  },
+  "ada-lovelace": {
+    "title": "Ada Lovelace portrait (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg",
+    "license": "Public domain",
+    "author": "Alfred Edward Chalon",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of Ada Lovelace with dark hair, a lace veil and a purple dress."
+  },
+  "thomas-edison": {
+    "title": "Edison and phonograph edit1 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
+    "license": "Public domain",
+    "author": "Levin C. Handy",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of young Thomas Edison sitting beside his machine that played back sound."
+  },
+  "frida-kahlo": {
+    "title": "Frida Kahlo, by Guillermo Kahlo 2 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo_2.jpg",
+    "license": "Public domain",
+    "author": "Guillermo Kahlo",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Frida Kahlo with dark hair, looking straight at the camera."
+  },
+  "ludwig-van-beethoven": {
+    "title": "Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+    "license": "Public domain",
+    "author": "Joseph Karl Stieler",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of Beethoven with wild gray hair and a red scarf, writing music."
+  },
+  "louis-armstrong": {
+    "title": "Louis Armstrong (1955)",
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_Armstrong_(1955).jpg",
+    "license": "CC0",
+    "author": "Herbert Behrens / Anefo",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Louis Armstrong playing his trumpet."
+  },
+  "maria-tallchief": {
+    "title": "Maria Tallchief 1954 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria_Tallchief_1954.png",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Maria Tallchief smiling, with a flower in her dark hair."
+  },
+  "jesse-owens": {
+    "title": "Jesse Owens 1936 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg",
+    "license": "Public domain",
+    "author": "Acme News Photos",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Jesse Owens smiling in a sleeveless running shirt."
+  },
+  "roberto-clemente": {
+    "title": "Roberto Clemente (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Roberto_Clemente.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Roberto Clemente in his Pittsburgh Pirates uniform, hands on his hips."
+  },
+  "beatrix-potter": {
+    "title": "Beatrix Potter by King cropped (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Beatrix_Potter_by_King_cropped.jpg",
+    "license": "Public domain",
+    "author": "Charles G.Y. King",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Beatrix Potter as a grown woman, outdoors."
+  },
+  "helen-keller": {
+    "title": "Helen Keller circa 1920 - restored (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Helen_Keller_circa_1920_-_restored.jpg",
+    "license": "Public domain",
+    "author": "Los Angeles Times; restored by User:Rhododendrites",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Helen Keller holding a big white flower."
+  },
+  "sequoyah": {
+    "title": "Henry Inman - Sequoyah - Google Art Project (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_Inman_-_Sequoyah_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "author": "Henry Inman",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of Sequoyah in a red and blue head wrap, pointing to the letters he made."
+  },
+  "charles-darwin": {
+    "title": "Charles Darwin by Julia Margaret Cameron, c. 1868 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_Julia_Margaret_Cameron,_c._1868.jpg",
+    "license": "Public domain",
+    "author": "Julia Margaret Cameron / Adam Cuerden",
+    "credit": "Wikimedia Commons",
+    "alt": "Old photo of Charles Darwin with a long white beard."
+  },
+  "rachel-carson": {
+    "title": "Rachel-Carson (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg",
+    "license": "Public domain",
+    "author": "U.S. Fish and Wildlife Service",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Rachel Carson with short, wavy hair."
+  },
+  "benjamin-franklin": {
+    "title": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "author": "Joseph-Siffred Duplessis",
+    "credit": "Wikimedia Commons",
+    "alt": "Painting of Benjamin Franklin with long gray hair."
+  },
+  "florence-nightingale": {
+    "title": "Florence Nightingale (H Hering NPG x82368) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+    "license": "Public domain",
+    "author": "Henry Hering",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Florence Nightingale in a dark dress."
+  },
+  "vincent-van-gogh": {
+    "title": "Vincent van Gogh - Self-Portrait - Google Art Project (454045) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+    "license": "Public domain",
+    "author": "Vincent van Gogh",
+    "credit": "Wikimedia Commons",
+    "alt": "A painting Vincent van Gogh made of himself, with a red beard and swirls of short brush marks."
+  },
+  "amelia-earhart": {
+    "title": "Amelia Earhart 1937 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_1937.tif",
+    "license": "Public domain",
+    "author": "New York World-Telegram and the Sun Newspaper",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Amelia Earhart sitting in the cockpit of her airplane."
+  },
+  "eleanor-roosevelt": {
+    "title": "Eleanor Roosevelt UDHR",
+    "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg",
+    "license": "CC BY 2.0",
+    "author": "FDR Presidential Library and Museum",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Eleanor Roosevelt holding up a big printed copy of the Universal Declaration of Human Rights."
+  },
+  "golden-gate-bridge": {
+    "title": "SF From Marin Highlands3",
+    "source": "https://commons.wikimedia.org/wiki/File:SF_From_Marin_Highlands3.jpg",
+    "license": "Public domain",
+    "author": "Paul.h",
+    "credit": "Wikimedia Commons",
+    "alt": "The red-orange Golden Gate Bridge over blue water, with San Francisco behind it."
+  },
+  "mount-rushmore": {
+    "title": "Mount Rushmore National Memorial MORU2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_National_Memorial_MORU2014.jpg",
+    "license": "Public domain",
+    "author": "National Park Service Digital Image Archives",
+    "credit": "Wikimedia Commons",
+    "alt": "Four giant faces carved in a gray stone mountain, with dark pine trees below."
+  },
+  "white-house": {
+    "title": "North Façade White House",
+    "source": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG",
+    "license": "Public domain",
+    "author": "Nishkid64",
+    "credit": "Wikimedia Commons",
+    "alt": "The White House, with tall columns, a fountain, red flowers and a green lawn."
+  },
+  "mississippi-river": {
+    "title": "Tower Rock Mississippi River low water October 2022",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Rock_Mississippi_River_low_water_October_2022.png",
+    "license": "Public domain",
+    "author": "Reece Streufert/NOAA NWS Paducah",
+    "credit": "Wikimedia Commons",
+    "alt": "The wide brown Mississippi River flowing around a big rock with trees on top."
+  },
+  "great-lakes": {
+    "title": "Great Lakes, No Clouds (4968915002)",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Lakes,_No_Clouds_(4968915002).jpg",
+    "license": "Public domain",
+    "author": "NASA Goddard Space Flight Center",
+    "credit": "Wikimedia Commons",
+    "alt": "The five Great Lakes seen from space, dark blue with green land around them."
+  },
+  "everglades": {
+    "title": "Mangrove trees in Everglades",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangrove_trees_in_Everglades.JPG",
+    "license": "Public domain",
+    "author": "Moni3",
+    "credit": "Wikimedia Commons",
+    "alt": "Mangrove trees with tangled roots along still water in the Everglades."
+  },
+  "mesa-verde": {
+    "title": "Mesa-Verde---Cliff-Palace-in 1891 - edit1",
+    "source": "https://commons.wikimedia.org/wiki/File:Mesa-Verde---Cliff-Palace-in_1891_-_edit1.jpg",
+    "license": "Public domain",
+    "author": "Gustaf Nordenskiöld, edited by Andrew c",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of stone homes and towers built under a huge cliff at Mesa Verde."
+  },
+  "hawaii-volcanoes": {
+    "title": "Episode 4 of Kilauea's December 2024 eruption 2025-01-16",
+    "source": "https://commons.wikimedia.org/wiki/File:Episode_4_of_Kilauea%27s_December_2024_eruption_2025-01-16.jpg",
+    "license": "Public domain",
+    "author": "USGS/K. Lynn",
+    "credit": "Wikimedia Commons",
+    "alt": "Orange lava and smoke in the wide gray crater of the Kilauea volcano."
+  },
+  "chichen-itza": {
+    "title": "Chichen Itza, El Castillo (14180679857)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza,_El_Castillo_(14180679857).jpg",
+    "license": "CC BY 2.0",
+    "author": "Arian Zwegers",
+    "credit": "Wikimedia Commons",
+    "alt": "A big stone pyramid with stairs up the side and a square temple on top."
+  },
+  "stonehenge": {
+    "title": "TJDW Stonehenge 20111107",
+    "source": "https://commons.wikimedia.org/wiki/File:TJDW_Stonehenge_20111107.tif",
+    "license": "CC0",
+    "author": "Tristan J. Wilson",
+    "credit": "Wikimedia Commons",
+    "alt": "Tall gray stones standing in a ring on green grass at Stonehenge."
+  },
+  "colosseum": {
+    "title": "Colosseum, Rome",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseum,_Rome.jpg",
+    "license": "CC0",
+    "author": "Julian Lupyan",
+    "credit": "Wikimedia Commons",
+    "alt": "The huge round Colosseum in Rome, with rows of stone arches."
+  },
+  "the-alps": {
+    "title": "Matterhornnorth",
+    "source": "https://commons.wikimedia.org/wiki/File:Matterhornnorth.jpg",
+    "license": "Public domain",
+    "author": "Stan45",
+    "credit": "Wikimedia Commons",
+    "alt": "The Matterhorn, a sharp snowy mountain in the Alps, under a blue sky."
+  },
+  "leaning-tower-of-pisa": {
+    "title": "Piazza dei Miracoli (Pisa) 2023",
+    "source": "https://commons.wikimedia.org/wiki/File:Piazza_dei_Miracoli_(Pisa)_2023.jpg",
+    "license": "CC BY 4.0",
+    "author": "PaestumPaestum",
+    "credit": "Wikimedia Commons",
+    "alt": "The white Leaning Tower of Pisa beside a large white church and green grass."
+  },
+  "big-ben": {
+    "title": "Big Ben Elizabeth Tower London 2023 01 Detail",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Ben_Elizabeth_Tower_London_2023_01_Detail.jpg",
+    "license": "CC BY 4.0",
+    "author": "Julian Herzog",
+    "credit": "Wikimedia Commons",
+    "alt": "The top of the clock tower in London, with two big clock faces and gold trim."
+  },
+  "victoria-falls": {
+    "title": "Victoriafälle",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoriaf%C3%A4lle.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "A long wall of falling white water and mist at Victoria Falls, with green bushes in front."
+  },
+  "petra": {
+    "title": "The Treasury (Al Khazneh) at Petra (25)",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Treasury_(Al_Khazneh)_at_Petra_(25).jpg",
+    "license": "CC BY 2.0",
+    "author": "Ankur P",
+    "credit": "Wikimedia Commons",
+    "alt": "A tall building front with columns, carved into a pink rock cliff at Petra."
+  },
+  "angkor-wat": {
+    "title": "Angkor (II)",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_(II).jpg",
+    "license": "CC BY 4.0",
+    "author": "Supanut Arunoprayote",
+    "credit": "Wikimedia Commons",
+    "alt": "The towers of Angkor Wat behind palm trees and a pond."
+  },
+  "terracotta-army": {
+    "title": "Xian, 1987 (6878270621)",
+    "source": "https://commons.wikimedia.org/wiki/File:Xian,_1987_(6878270621).jpg",
+    "license": "CC BY 2.0",
+    "author": "Nathan Hughes Hamilton",
+    "credit": "Wikimedia Commons",
+    "alt": "Long rows of clay soldiers standing in a huge covered pit."
+  },
+  "sydney-opera-house": {
+    "title": "Front of Sydney Opera House",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_of_Sydney_Opera_House.jpg",
+    "license": "CC BY 2.0",
+    "author": "SandwichCafe",
+    "credit": "Wikimedia Commons",
+    "alt": "The Sydney Opera House, with white roofs shaped like sails, beside blue water."
+  },
+  "angel-falls": {
+    "title": "Salto del Angel-Canaima-Venezuela14",
+    "source": "https://commons.wikimedia.org/wiki/File:Salto_del_Angel-Canaima-Venezuela14.JPG",
+    "license": "CC BY 3.0",
+    "author": "Diego Delso",
+    "credit": "Wikimedia Commons",
+    "alt": "A thin white waterfall dropping off a huge flat-topped mountain, with green forest below."
+  },
+  "gobi-desert": {
+    "title": "Camels at Khongoryn Els 01",
+    "source": "https://commons.wikimedia.org/wiki/File:Camels_at_Khongoryn_Els_01.jpg",
+    "license": "CC0",
+    "author": "Bernard Gagnon",
+    "credit": "Wikimedia Commons",
+    "alt": "A line of camels walking past tall sand dunes in the Gobi Desert, with blue mountains behind."
+  },
+  "great-zimbabwe": {
+    "title": "Zimbabwe wall",
+    "source": "https://commons.wikimedia.org/wiki/File:Zimbabwe_wall.jpg",
+    "license": "Public domain",
+    "author": "Ulamm",
+    "credit": "Wikimedia Commons",
+    "alt": "A high curved wall of stacked gray stones at Great Zimbabwe, with a tall cactus-like tree in front."
+  },
+  "taj-mahal": {
+    "title": "Taj Mahal-10 (cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal-10_(cropped).jpg",
+    "license": "Public domain",
+    "author": "David Castor",
+    "credit": "Wikimedia Commons",
+    "alt": "The white marble Taj Mahal with its round dome and tall towers beside a river."
+  },
+  "mahatma-gandhi": {
+    "title": "Gandhi Jinnah 1944 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gandhi_Jinnah_1944.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Gandhi with round glasses, smiling, with a white cloth over one shoulder."
+  },
+  "susan-b-anthony": {
+    "title": "SB Anthony from RoRaWW (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:SB_Anthony_from_RoRaWW.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Susan B. Anthony with gray hair, glasses and a dark dress."
+  },
+  "sojourner-truth": {
+    "title": "Sojourner Truth, 1870 (cropped, restored) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sojourner_Truth,_1870_(cropped,_restored).jpg",
+    "license": "Public domain",
+    "author": "Randall Studio",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brown photo of Sojourner Truth sitting in a chair, with a white cap and shawl."
+  },
+  "ruby-bridges": {
+    "title": "US Marshals with Young Ruby Bridges on School Steps",
+    "source": "https://commons.wikimedia.org/wiki/File:US_Marshals_with_Young_Ruby_Bridges_on_School_Steps.jpg",
+    "license": "Public domain",
+    "author": "Uncredited DOJ photographer, restored by Adam Cuerden",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of six-year-old Ruby Bridges walking down the school steps with US marshals around her."
+  },
+  "malala-yousafzai": {
+    "title": "Malala Yousafzai",
+    "source": "https://commons.wikimedia.org/wiki/File:Malala_Yousafzai.jpg",
+    "license": "CC BY 2.0",
+    "author": "Southbank Centre",
+    "credit": "Wikimedia Commons",
+    "alt": "Malala Yousafzai in a purple head scarf, speaking into a microphone."
+  },
+  "queen-liliuokalani": {
+    "title": "Liliuokalani in London (PPWD-16-4.014) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Liliuokalani_in_London_(PPWD-16-4.014).jpg",
+    "license": "Public domain",
+    "author": "Walery",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Queen Liliuokalani in a dark dress with a sash and a small crown pin."
+  },
+  "death-valley": {
+    "title": "Death Valley Scenic Byway - Visitor to Racetrack Playa - NARA - 7717976",
+    "source": "https://commons.wikimedia.org/wiki/File:Death_Valley_Scenic_Byway_-_Visitor_to_Racetrack_Playa_-_NARA_-_7717976.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "A dark rock on cracked, dry mud, with the long trail it left behind it. A person stands far away."
+  },
+  "mount-kilimanjaro": {
+    "title": "Kilimanjaro mountain from a far",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_mountain_from_a_far.jpg",
+    "license": "CC0",
+    "author": "Rebeccananonof",
+    "credit": "Wikimedia Commons",
+    "alt": "Snowy Mount Kilimanjaro behind green trees and a round house with a grass roof."
+  },
+  "theodore-roosevelt": {
+    "title": "President Theodore Roosevelt, 1904 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Theodore_Roosevelt,_1904.jpg",
+    "license": "Public domain",
+    "author": "Pach Brothers",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Theodore Roosevelt with a mustache and small round glasses."
+  },
+  "cleopatra": {
+    "title": "Bust of Cleopatra VII - Altes Museum - Berlin - Germany 2017 (3) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Cleopatra_VII_-_Altes_Museum_-_Berlin_-_Germany_2017_(3).jpg",
+    "license": "Public domain",
+    "author": "José Luiz",
+    "credit": "Wikimedia Commons",
+    "alt": "A marble head of a woman with her hair in a bun, thought to show Cleopatra."
+  },
+  "alexander-graham-bell": {
+    "title": "Alexander Graham Bell as a young man (1876) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_as_a_young_man_(1876).jpg",
+    "license": "Public domain",
+    "author": "E.A. Holton",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of young Alexander Graham Bell with dark hair and a beard."
+  },
+  "grace-hopper": {
+    "title": "Commodore Grace M. Hopper, USN (covered) head and shoulders crop (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg",
+    "license": "Public domain",
+    "author": "James S. Davis",
+    "credit": "Wikimedia Commons",
+    "alt": "Grace Hopper in her Navy hat, uniform and glasses, in front of a flag."
+  },
+  "sally-ride": {
+    "title": "Sally Ride, America's first woman astronaut communicates with ground controllers from the flight deck - NARA - 541940",
+    "source": "https://commons.wikimedia.org/wiki/File:Sally_Ride,_America%27s_first_woman_astronaut_communicates_with_ground_controllers_from_the_flight_deck_-_NARA_-_541940.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Sally Ride in a blue flight suit, talking on a headset inside the space shuttle."
+  },
+  "ellen-ochoa": {
+    "title": "Ellen Ochoa (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ellen_Ochoa.jpg",
+    "license": "Public domain",
+    "author": "NASA",
+    "credit": "Wikimedia Commons",
+    "alt": "Ellen Ochoa smiling in an orange space suit, with a helmet beside her."
+  },
+  "yuri-gagarin": {
+    "title": "Космонавт Юрий Гагарин",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82_%D0%AE%D1%80%D0%B8%D0%B9_%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD.jpg",
+    "license": "CC BY 4.0",
+    "author": "TASS",
+    "credit": "Wikimedia Commons",
+    "alt": "Yuri Gagarin smiling in a white space helmet and an orange suit."
+  },
+  "tu-youyou": {
+    "title": "D810 4987 Tu Youyou, medicine (22945001843) (cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "author": "Bengt Nyman",
+    "credit": "Wikimedia Commons",
+    "alt": "Tu Youyou with short dark hair, glasses and a yellow scarf."
+  },
+  "srinivasa-ramanujan": {
+    "title": "Srinivasa Ramanujan-Add. MS a94 version2 (cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "author": "The Master and Fellows of Trinity College, Cambridge",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Srinivasa Ramanujan in a dark coat."
+  },
+  "zheng-he": {
+    "title": "Admiral Zhenghe (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Admiral_Zhenghe.jpg",
+    "license": "CC BY 2.0",
+    "author": "jonjanego",
+    "credit": "Wikimedia Commons",
+    "alt": "A wax statue made to show Zheng He, in a red cape and a tall hat."
+  },
+  "matthew-henson": {
+    "title": "Matthew Henson 1910 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Matthew_Henson_1910.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brown photo of Matthew Henson in a thick fur hood."
+  },
+  "bessie-coleman": {
+    "title": "Bessie Coleman, First African American Pilot - GPN-2004-00027 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Bessie_Coleman,_First_African_American_Pilot_-_GPN-2004-00027.jpg",
+    "license": "Public domain",
+    "author": "National Air and Space Museum",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Bessie Coleman in a leather flying cap with goggles."
+  },
+  "jim-thorpe": {
+    "title": "Jim Thorpe 1912 (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Jim_Thorpe_1912.jpg",
+    "license": "Public domain",
+    "author": "unattributed",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of young Jim Thorpe looking to the side."
+  },
+  "babe-ruth": {
+    "title": "Babe Ruth Red Sox 1918",
+    "source": "https://commons.wikimedia.org/wiki/File:Babe_Ruth_Red_Sox_1918.jpg",
+    "license": "Public domain",
+    "author": "National Photo Company",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Babe Ruth in his Boston Red Sox uniform and cap."
+  },
+  "duke-kahanamoku": {
+    "title": "Anonymous photograph of Duke Paoa Kahanamoku with his surfboard (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Anonymous_photograph_of_Duke_Paoa_Kahanamoku_with_his_surfboard.JPG",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Duke Kahanamoku standing in front of a tall surfboard."
+  },
+  "tenzing-norgay": {
+    "title": "Tenzing Norgay (cropped) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenzing_Norgay_(cropped).jpg",
+    "license": "Public domain",
+    "author": "SAS Scandinavian Airlines",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Tenzing Norgay smiling in a dark suit and tie."
+  },
+  "muhammad-ali": {
+    "title": "Muhammad Ali NYWTS (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+    "license": "Public domain",
+    "author": "Ira Rosenberg",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Muhammad Ali looking up to the side."
+  },
+  "dead-sea": {
+    "title": "2022-11-15 10-02-43 JO day3 Dead Sea JH (52594775449)",
+    "source": "https://commons.wikimedia.org/wiki/File:2022-11-15_10-02-43_JO_day3_Dead_Sea_JH_(52594775449).jpg",
+    "license": "CC0",
+    "author": "Jan Helebrant",
+    "credit": "Wikimedia Commons",
+    "alt": "Clear green-blue water of the Dead Sea with a beach and rocky brown hills."
+  },
+  "rapa-nui": {
+    "title": "Easter Island, Ahu Tongariki (6691207937)",
+    "source": "https://commons.wikimedia.org/wiki/File:Easter_Island,_Ahu_Tongariki_(6691207937).jpg",
+    "license": "CC BY 2.0",
+    "author": "Arian Zwegers",
+    "credit": "Wikimedia Commons",
+    "alt": "A long row of tall stone statues with long faces, standing on green grass."
+  },
+  "serengeti": {
+    "title": "Kopjes on the serengeti national park tanzania africa landscape",
+    "source": "https://commons.wikimedia.org/wiki/File:Kopjes_on_the_serengeti_national_park_tanzania_africa_landscape.jpg",
+    "license": "Public domain",
+    "author": "Gary M. Stolz, U.S. Fish and Wildlife Service",
+    "credit": "Wikimedia Commons",
+    "alt": "Big round rocks and trees standing up out of the flat, grassy Serengeti plain."
+  },
+  "celia-cruz": {
+    "title": "Celia Cruz y Pedro Knight (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Celia_Cruz_y_Pedro_Knight.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of Celia Cruz smiling, with dark hair piled high."
+  },
+  "hans-christian-andersen": {
+    "title": "HCA by Thora Hallager 1869 crop (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:HCA_by_Thora_Hallager_1869_crop.jpg",
+    "license": "Public domain",
+    "author": "Thora Hallager",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brown photo of Hans Christian Andersen looking to the side."
+  },
+  "yosemite": {
+    "title": "Yosemite National Park's Half Dome at sunset (Unsplash)",
+    "source": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park%27s_Half_Dome_at_sunset_(Unsplash).jpg",
+    "license": "CC0",
+    "author": "Pierre Le Vaillant pierrelevaillant",
+    "credit": "Wikimedia Commons",
+    "alt": "Half Dome, a huge rounded rock with one flat side, glowing orange in the sun."
+  },
+  "redwood-national-park": {
+    "title": "Horse riding RNP",
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_riding_RNP.png",
+    "license": "CC0",
+    "author": "SusanLesch",
+    "credit": "Wikimedia Commons",
+    "alt": "Two people ride horses on a path under tall green trees."
+  },
+  "denali": {
+    "title": "Wonder Lake and Denali",
+    "source": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg",
+    "license": "Public domain",
+    "author": "Denali National Park and Preserve",
+    "credit": "Wikimedia Commons",
+    "alt": "Snowy Denali shining in the sun, with its reflection in a still lake."
+  },
+  "carlsbad-caverns": {
+    "title": "Carlsbad- Rock of Ages in the Big Room Aaw27",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlsbad-_Rock_of_Ages_in_the_Big_Room_Aaw27.jpg",
+    "license": "Public domain",
+    "author": "Ansel Adams",
+    "credit": "Wikimedia Commons",
+    "alt": "Black-and-white photo of a cave with giant stone shapes rising from the floor and hanging from above."
+  },
+  "empire-state-building": {
+    "title": "Empire State Building (aerial view) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+    "license": "Public domain",
+    "author": "Sam Valadi",
+    "credit": "Wikimedia Commons",
+    "alt": "The Empire State Building standing tall above the other buildings of New York City."
+  },
+  "panama-canal": {
+    "title": "New Panama Canal",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Panama_Canal.jpg",
+    "license": "Public domain",
+    "author": "US DOT",
+    "credit": "Wikimedia Commons",
+    "alt": "Seen from the air, long water locks of the Panama Canal beside green hills."
+  },
+  "lake-titicaca": {
+    "title": "Intikawan Amantani",
+    "source": "https://commons.wikimedia.org/wiki/File:Intikawan_Amantani.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Bright blue Lake Titicaca below a hill cut into wide steps for farming."
+  },
+  "atacama-desert": {
+    "title": "Desierto florido 2010",
+    "source": "https://commons.wikimedia.org/wiki/File:Desierto_florido_2010.jpg",
+    "license": "CC BY 2.0",
+    "author": "Joselyn Anfossi Mardones",
+    "credit": "Wikimedia Commons",
+    "alt": "Bright pink flowers blooming all over the sandy desert."
+  },
+  "iguazu-falls": {
+    "title": "Iguazu National Park Falls",
+    "source": "https://commons.wikimedia.org/wiki/File:Iguazu_National_Park_Falls.jpg",
+    "license": "CC BY 3.0",
+    "author": "Tomfriedel",
+    "credit": "Wikimedia Commons",
+    "alt": "Many white waterfalls pouring over green, leafy cliffs."
+  },
+  "parthenon": {
+    "title": "The Parthenon in Athens",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "license": "CC BY 2.0",
+    "author": "Steve Swayne",
+    "credit": "Wikimedia Commons",
+    "alt": "The Parthenon, a white stone temple with tall columns, under a blue sky."
+  },
+  "pompeii": {
+    "title": "Columns forum Pompeii",
+    "source": "https://commons.wikimedia.org/wiki/File:Columns_forum_Pompeii.jpg",
+    "license": "CC0",
+    "author": "Jebulon",
+    "credit": "Wikimedia Commons",
+    "alt": "Tall stone columns still standing in the ruins of Pompeii."
+  },
+  "giants-causeway": {
+    "title": "Giant's Causeway (14)",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG",
+    "license": "CC BY 3.0",
+    "author": "Chmee2",
+    "credit": "Wikimedia Commons",
+    "alt": "Flat-topped stone columns by the sea, packed together like steps, with waves behind."
+  },
+  "neuschwanstein-castle": {
+    "title": "Johannes Bernhard Neuschwanstein Baustelle 1882-85 (01)",
+    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Bernhard_Neuschwanstein_Baustelle_1882-85_(01).jpg",
+    "license": "Public domain",
+    "author": "Johannes Bernhard",
+    "credit": "Wikimedia Commons",
+    "alt": "Old black-and-white photo of the castle being built, with tall, thin towers on a rocky hill."
+  },
+  "kinderdijk": {
+    "title": "KinderdijkWindmills",
+    "source": "https://commons.wikimedia.org/wiki/File:KinderdijkWindmills.jpg",
+    "license": "CC BY 3.0",
+    "author": "Willard84",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brick windmills with big sails beside the water."
+  },
+  "okavango-delta": {
+    "title": "DeltaOkawango (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:DeltaOkawango.jpg",
+    "license": "Public domain",
+    "author": "The SeaWiFS Project, NASA/Goddard Space Flight Center, and ORBIMAGE",
+    "credit": "Wikimedia Commons",
+    "alt": "Seen from space, a green river spreads out like a fan across dry, tan land."
+  },
+  "teotihuacan": {
+    "title": "Pyramid of the sun teotihuacan with crowd",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramid_of_the_sun_teotihuacan_with_crowd.jpg",
+    "license": "CC BY 3.0",
+    "author": "Wernervp",
+    "credit": "Wikimedia Commons",
+    "alt": "The huge stepped Pyramid of the Sun rising over dry grass."
+  },
+  "borobudur": {
+    "title": "Panoramic views of Borobudur",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_views_of_Borobudur.jpg",
+    "license": "CC0",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Borobudur seen from above, a huge square stone temple with rising steps and a round top."
+  },
+  "ha-long-bay": {
+    "title": "Halong Bay, Rock formations in fog",
+    "source": "https://commons.wikimedia.org/wiki/File:Halong_Bay,_Rock_formations_in_fog.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "credit": "Wikimedia Commons",
+    "alt": "Dark, steep islands rising from calm, misty water with one small boat."
+  },
+  "hagia-sophia": {
+    "title": "Church of St. Sophia - DPLA - 819badb39389878fb7d648a2f13b9e53",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Sophia_-_DPLA_-_819badb39389878fb7d648a2f13b9e53.jpg",
+    "license": "Public domain",
+    "author": "Catsimpoolas, Nicholas",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brown photo of Hagia Sophia, with its huge dome and tall, thin towers."
+  },
+  "himeji-castle": {
+    "title": "Himeji Castle No09 093",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_No09_093.jpg",
+    "license": "CC BY 3.0",
+    "author": "Corpse Reviver",
+    "credit": "Wikimedia Commons",
+    "alt": "The white walls and stacked, curved roofs of Himeji Castle on a stone base."
+  },
+  "lalibela": {
+    "title": "Lalibela, san giorgio, esterno 24",
+    "source": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+    "license": "CC BY 3.0",
+    "author": "Sailko",
+    "credit": "Wikimedia Commons",
+    "alt": "A church cut down into solid rock, standing in a deep pit."
+  },
+  "madagascar": {
+    "title": "OaklandZooLemurs",
+    "source": "https://commons.wikimedia.org/wiki/File:OaklandZooLemurs.jpg",
+    "license": "CC BY 2.5",
+    "author": "Treehgr",
+    "credit": "Wikimedia Commons",
+    "alt": "Two ring-tailed lemurs cuddled together, with black-and-white striped tails."
+  },
+  "timbuktu": {
+    "title": "Donkeys, Timbuktu",
+    "source": "https://commons.wikimedia.org/wiki/File:Donkeys,_Timbuktu.jpg",
+    "license": "CC BY 2.0",
+    "author": "Emilio Labrador",
+    "credit": "Wikimedia Commons",
+    "alt": "Donkeys walk past a big mud-brick mosque with wooden beams sticking out of its walls."
+  },
+  "aoraki-mount-cook": {
+    "title": "Hooker Valley towards Aoraki Mount Cook at sunset",
+    "source": "https://commons.wikimedia.org/wiki/File:Hooker_Valley_towards_Aoraki_Mount_Cook_at_sunset.jpg",
+    "license": "CC BY 3.0",
+    "author": "Pseudopanax at English Wikipedia",
+    "credit": "Wikimedia Commons",
+    "alt": "The snowy top of Aoraki/Mount Cook glowing gold above a dark valley."
+  },
+  "burj-khalifa": {
+    "title": "Burj Khalifa (worlds tallest building) and the Dubai skyline (25781049892)",
+    "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+    "license": "CC BY 2.0",
+    "author": "imran shahabuddin",
+    "credit": "Wikimedia Commons",
+    "alt": "The dark shape of the Burj Khalifa, far taller than every other building around it."
+  },
+  "forbidden-city": {
+    "title": "Forbidden City (25737200388)",
+    "source": "https://commons.wikimedia.org/wiki/File:Forbidden_City_(25737200388).jpg",
+    "license": "CC BY 2.0",
+    "author": "A_Peach",
+    "credit": "Wikimedia Commons",
+    "alt": "A corner tower of the Forbidden City with golden, curved roofs, beside calm water."
+  },
+  "lake-baikal": {
+    "title": "Olkhon Island and Lake Baikal (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Olkhon_Island_and_Lake_Baikal.jpg",
+    "license": "CC BY 2.0",
+    "author": "Jason Rogers",
+    "credit": "Wikimedia Commons",
+    "alt": "Steep, rocky cliffs above the blue-green water of Lake Baikal."
+  },
+  "mariana-trench": {
+    "title": "Bathyscaphe Trieste",
+    "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "The Trieste, a long deep-sea ship with a small round cabin below, lifted out of the water."
   }
 }
