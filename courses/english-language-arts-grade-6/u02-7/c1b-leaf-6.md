@@ -36,7 +36,7 @@ ______________________________________________________________________
 
 Stop here. Keep the small slip face down until your teacher says to turn it over.
 
-**8.** Compare your paragraph with the way you would say the same thing aloud to a friend. Copy some words from your paragraph, and write how you would say them aloud.
+**8.** Compare your paragraph with the way you would say the same thing aloud to a friend. Copy some words from your paragraph that would change, and write how you would say them aloud.
 
 ______________________________________________________________________
 
