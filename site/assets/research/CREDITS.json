@@ -1099,7 +1099,7 @@
     "title": "Eleanor Roosevelt UDHR",
     "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg",
     "license": "CC BY 2.0",
-    "author": "FDR Presidential Library &amp; Museum",
+    "author": "FDR Presidential Library and Museum",
     "credit": "Wikimedia Commons",
     "alt": "Black-and-white photo of Eleanor Roosevelt holding up a big printed copy of the Universal Declaration of Human Rights."
   },
@@ -1107,7 +1107,7 @@
     "title": "SF From Marin Highlands3",
     "source": "https://commons.wikimedia.org/wiki/File:SF_From_Marin_Highlands3.jpg",
     "license": "Public domain",
-    "author": "en:User:Paul.h",
+    "author": "Paul.h",
     "credit": "Wikimedia Commons",
     "alt": "The red-orange Golden Gate Bridge over blue water, with San Francisco behind it."
   },
@@ -1155,7 +1155,7 @@
     "title": "Mesa-Verde---Cliff-Palace-in 1891 - edit1",
     "source": "https://commons.wikimedia.org/wiki/File:Mesa-Verde---Cliff-Palace-in_1891_-_edit1.jpg",
     "license": "Public domain",
-    "author": "Gustaf Nordenskiöld, edit of en:Image:Mesa Verde - Cliff Palace in 1891.jpg by Andrew c to reduce dust/noise, and adjust",
+    "author": "Gustaf Nordenskiöld, edited by Andrew c",
     "credit": "Wikimedia Commons",
     "alt": "Black-and-white photo of stone homes and towers built under a huge cliff at Mesa Verde."
   },
@@ -1235,7 +1235,7 @@
     "title": "Angkor (II)",
     "source": "https://commons.wikimedia.org/wiki/File:Angkor_(II).jpg",
     "license": "CC BY 4.0",
-    "author": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and",
+    "author": "Supanut Arunoprayote",
     "credit": "Wikimedia Commons",
     "alt": "The towers of Angkor Wat behind palm trees and a pond."
   },
@@ -1275,7 +1275,7 @@
     "title": "Zimbabwe wall",
     "source": "https://commons.wikimedia.org/wiki/File:Zimbabwe_wall.jpg",
     "license": "Public domain",
-    "author": "User:Ulamm",
+    "author": "Ulamm",
     "credit": "Wikimedia Commons",
     "alt": "A high curved wall of stacked gray stones at Great Zimbabwe, with a tall cactus-like tree in front."
   },
@@ -1283,7 +1283,7 @@
     "title": "Taj Mahal-10 (cropped) (cropped)",
     "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal-10_(cropped).jpg",
     "license": "Public domain",
-    "author": "This image was produced by me, David Castor",
+    "author": "David Castor",
     "credit": "Wikimedia Commons",
     "alt": "The white marble Taj Mahal with its round dome and tall towers beside a river."
   },
@@ -1419,7 +1419,7 @@
     "title": "Srinivasa Ramanujan-Add. MS a94 version2 (cropped) (cropped)",
     "source": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg",
     "license": "CC BY 4.0",
-    "author": "Unknown",
+    "author": "The Master and Fellows of Trinity College, Cambridge",
     "credit": "Wikimedia Commons",
     "alt": "Black-and-white photo of Srinivasa Ramanujan in a dark coat."
   },
@@ -1504,12 +1504,12 @@
     "alt": "A long row of tall stone statues with long faces, standing on green grass."
   },
   "serengeti": {
-    "title": "Blue wildebeest herd gathering at the Mara River, Serengeti National Park",
-    "source": "https://commons.wikimedia.org/wiki/File:Blue_wildebeest_herd_gathering_at_the_Mara_River,_Serengeti_National_Park.jpg",
-    "license": "CC0",
-    "author": "Agness Abubakar Saidi",
+    "title": "Kopjes on the serengeti national park tanzania africa landscape",
+    "source": "https://commons.wikimedia.org/wiki/File:Kopjes_on_the_serengeti_national_park_tanzania_africa_landscape.jpg",
+    "license": "Public domain",
+    "author": "Gary M. Stolz, U.S. Fish and Wildlife Service",
     "credit": "Wikimedia Commons",
-    "alt": "A big herd of wildebeest gathered along a rocky river."
+    "alt": "Big round rocks and trees standing up out of the flat, grassy Serengeti plain."
   },
   "celia-cruz": {
     "title": "Celia Cruz y Pedro Knight (cropped)",
@@ -1606,5 +1606,149 @@
     "author": "Steve Swayne",
     "credit": "Wikimedia Commons",
     "alt": "The Parthenon, a white stone temple with tall columns, under a blue sky."
+  },
+  "pompeii": {
+    "title": "Columns forum Pompeii",
+    "source": "https://commons.wikimedia.org/wiki/File:Columns_forum_Pompeii.jpg",
+    "license": "CC0",
+    "author": "Jebulon",
+    "credit": "Wikimedia Commons",
+    "alt": "Tall stone columns still standing in the ruins of Pompeii."
+  },
+  "giants-causeway": {
+    "title": "Giant's Causeway (14)",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant%27s_Causeway_(14).JPG",
+    "license": "CC BY 3.0",
+    "author": "Chmee2",
+    "credit": "Wikimedia Commons",
+    "alt": "Flat-topped stone columns by the sea, packed together like steps, with waves behind."
+  },
+  "neuschwanstein-castle": {
+    "title": "Johannes Bernhard Neuschwanstein Baustelle 1882-85 (01)",
+    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Bernhard_Neuschwanstein_Baustelle_1882-85_(01).jpg",
+    "license": "Public domain",
+    "author": "Johannes Bernhard",
+    "credit": "Wikimedia Commons",
+    "alt": "Old black-and-white photo of the castle being built, with tall, thin towers on a rocky hill."
+  },
+  "kinderdijk": {
+    "title": "KinderdijkWindmills",
+    "source": "https://commons.wikimedia.org/wiki/File:KinderdijkWindmills.jpg",
+    "license": "CC BY 3.0",
+    "author": "Willard84",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brick windmills with big sails beside the water."
+  },
+  "okavango-delta": {
+    "title": "DeltaOkawango (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:DeltaOkawango.jpg",
+    "license": "Public domain",
+    "author": "The SeaWiFS Project, NASA/Goddard Space Flight Center, and ORBIMAGE",
+    "credit": "Wikimedia Commons",
+    "alt": "Seen from space, a green river spreads out like a fan across dry, tan land."
+  },
+  "teotihuacan": {
+    "title": "Pyramid of the sun teotihuacan with crowd",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramid_of_the_sun_teotihuacan_with_crowd.jpg",
+    "license": "CC BY 3.0",
+    "author": "Wernervp",
+    "credit": "Wikimedia Commons",
+    "alt": "The huge stepped Pyramid of the Sun rising over dry grass."
+  },
+  "borobudur": {
+    "title": "Panoramic views of Borobudur",
+    "source": "https://commons.wikimedia.org/wiki/File:Panoramic_views_of_Borobudur.jpg",
+    "license": "CC0",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "Borobudur seen from above, a huge square stone temple with rising steps and a round top."
+  },
+  "ha-long-bay": {
+    "title": "Halong Bay, Rock formations in fog",
+    "source": "https://commons.wikimedia.org/wiki/File:Halong_Bay,_Rock_formations_in_fog.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "credit": "Wikimedia Commons",
+    "alt": "Dark, steep islands rising from calm, misty water with one small boat."
+  },
+  "hagia-sophia": {
+    "title": "Church of St. Sophia - DPLA - 819badb39389878fb7d648a2f13b9e53",
+    "source": "https://commons.wikimedia.org/wiki/File:Church_of_St._Sophia_-_DPLA_-_819badb39389878fb7d648a2f13b9e53.jpg",
+    "license": "Public domain",
+    "author": "Catsimpoolas, Nicholas",
+    "credit": "Wikimedia Commons",
+    "alt": "Old brown photo of Hagia Sophia, with its huge dome and tall, thin towers."
+  },
+  "himeji-castle": {
+    "title": "Himeji Castle No09 093",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_No09_093.jpg",
+    "license": "CC BY 3.0",
+    "author": "Corpse Reviver",
+    "credit": "Wikimedia Commons",
+    "alt": "The white walls and stacked, curved roofs of Himeji Castle on a stone base."
+  },
+  "lalibela": {
+    "title": "Lalibela, san giorgio, esterno 24",
+    "source": "https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg",
+    "license": "CC BY 3.0",
+    "author": "Sailko",
+    "credit": "Wikimedia Commons",
+    "alt": "A church cut down into solid rock, standing in a deep pit."
+  },
+  "madagascar": {
+    "title": "OaklandZooLemurs",
+    "source": "https://commons.wikimedia.org/wiki/File:OaklandZooLemurs.jpg",
+    "license": "CC BY 2.5",
+    "author": "Treehgr",
+    "credit": "Wikimedia Commons",
+    "alt": "Two ring-tailed lemurs cuddled together, with black-and-white striped tails."
+  },
+  "timbuktu": {
+    "title": "Donkeys, Timbuktu",
+    "source": "https://commons.wikimedia.org/wiki/File:Donkeys,_Timbuktu.jpg",
+    "license": "CC BY 2.0",
+    "author": "Emilio Labrador",
+    "credit": "Wikimedia Commons",
+    "alt": "Donkeys walk past a big mud-brick mosque with wooden beams sticking out of its walls."
+  },
+  "aoraki-mount-cook": {
+    "title": "Hooker Valley towards Aoraki Mount Cook at sunset",
+    "source": "https://commons.wikimedia.org/wiki/File:Hooker_Valley_towards_Aoraki_Mount_Cook_at_sunset.jpg",
+    "license": "CC BY 3.0",
+    "author": "Pseudopanax at English Wikipedia",
+    "credit": "Wikimedia Commons",
+    "alt": "The snowy top of Aoraki/Mount Cook glowing gold above a dark valley."
+  },
+  "burj-khalifa": {
+    "title": "Burj Khalifa (worlds tallest building) and the Dubai skyline (25781049892)",
+    "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+    "license": "CC BY 2.0",
+    "author": "imran shahabuddin",
+    "credit": "Wikimedia Commons",
+    "alt": "The dark shape of the Burj Khalifa, far taller than every other building around it."
+  },
+  "forbidden-city": {
+    "title": "Forbidden City (25737200388)",
+    "source": "https://commons.wikimedia.org/wiki/File:Forbidden_City_(25737200388).jpg",
+    "license": "CC BY 2.0",
+    "author": "A_Peach",
+    "credit": "Wikimedia Commons",
+    "alt": "A corner tower of the Forbidden City with golden, curved roofs, beside calm water."
+  },
+  "lake-baikal": {
+    "title": "Olkhon Island and Lake Baikal (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Olkhon_Island_and_Lake_Baikal.jpg",
+    "license": "CC BY 2.0",
+    "author": "Jason Rogers",
+    "credit": "Wikimedia Commons",
+    "alt": "Steep, rocky cliffs above the blue-green water of Lake Baikal."
+  },
+  "mariana-trench": {
+    "title": "Bathyscaphe Trieste",
+    "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+    "license": "Public domain",
+    "author": "Unknown",
+    "credit": "Wikimedia Commons",
+    "alt": "The Trieste, a long deep-sea ship with a small round cabin below, lifted out of the water."
   }
 }
