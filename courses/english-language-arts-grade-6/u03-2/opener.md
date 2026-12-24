@@ -31,7 +31,7 @@ These are the mistakes to expect. A student starts over and leaves out what the 
 
 ## Your marking
 
-Tickets take about five minutes an evening. The other fifteen are for the unit 2 portfolios, which go back on day 72.
+Tickets take about ten minutes an evening. Fifteen more are for the unit 2 portfolios, which go back on day 72.
 
 ## When somebody is away
 

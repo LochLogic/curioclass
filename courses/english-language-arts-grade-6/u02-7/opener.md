@@ -28,8 +28,8 @@ You can't mark thirty tests and thirty portfolios in one evening, and you don't 
 | Day 57, while students write | 30 second leaves and 13 first leaves | inside the period |
 | Day 57, after class | the other first leaves, and one look at the fifth | 19 minutes |
 | Day 58 | exit tickets | 10 minutes |
-| Days 61 to 64 | the rest of the test and that day's tickets | 23, 23, 15 and 16 minutes |
-| Days 65 to 71 | portfolios | 15 minutes an evening |
+| Days 61 to 64 | the rest of the test and that day's tickets | 24, 23, 22 and 23 minutes |
+| Days 65 to 71 | portfolios | 15 minutes an evening, beside 10 for the tickets |
 
 Test papers go back in day 65 reading time, and portfolio comments on day 72.
 

@@ -29,9 +29,9 @@ A ticket gets a tick, or one dot by the first box to mend. A piece of writing ge
 | Evening | Tickets | Something else | Minutes |
 |---|---|---|---|
 | Day 99 | 30 at 20 seconds | | 10 |
-| Day 100 | 30 at 10 seconds | 14 explanations at 40 seconds | About 15 |
+| Day 100 | 30 at 20 seconds | 14 explanations at 40 seconds | About 20 |
 | Day 101 | 30 at 15 seconds | 10 explanations at 40 seconds | About 15 |
-| Day 102 | 30 at 10 seconds | 10 scenes at 45 seconds | About 13 |
+| Day 102 | 30 at 20 seconds | 10 scenes at 45 seconds | About 18 |
 | Day 103 | 30 at 20 seconds | | 10 |
 | Day 104 | 30 at 20 seconds | | 10 |
 
