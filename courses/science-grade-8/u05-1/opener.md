@@ -62,7 +62,7 @@ It is done in another room, with an adult who reads each item aloud. With no oth
 
 ## A student who was absent
 
-Nobody writes a late exit ticket. The case is read with its answer, in the next On your own or at home.
+Nobody writes a late exit ticket. The student reads a spare exit ticket beside its right answer, in the next On your own or at home.
 
 - **Day 105.** On day 106, an adult reads the rule on people, and the student looks at the drawings in the Warm-up. After a readiness page, this comes in the first two minutes of On your own. The student makes the first model there, and leaves out the two explanations.
 - **Day 106.** The two rounds go home on the page, with answers. In On your own on day 107, the student writes one explanation before the two boxes.

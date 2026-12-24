@@ -7,7 +7,7 @@ credit: Adapted from OpenSciEd Unit 8.5, lesson 1, CC BY 4.0, https://creativeco
 ---
 # Right drawing for the exit ticket (day 105)
 
-**The case.** [[s05-X105]] These alpacas are invented for practice.
+**The case** is on the day 105 exit ticket. The alpacas are invented for practice.
 
 **(a)** A right model has one cause inside and one cause outside. Each has an arrow to the wool. Your causes may differ from ours.
 
