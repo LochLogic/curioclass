@@ -15,7 +15,7 @@ The half that leans toward the Sun has a higher noon Sun and a longer day. A hig
 
 Distance does not make the seasons. Earth is closest to the Sun in early January, when the north has winter. The warmest weeks come after June, because land and water warm slowly.
 
-**What a circle means, day 83.** Each circle on the ball is the path of one town as Earth spins once. The lit part shows the hours of daylight. It does not show how strong the light is.
+**What a circle means, day 83.** Each circle on the ball is the path of one town as Earth spins once. The lit part shows the hours of daylight. It does not show the light’s strength.
 
 ## Mistakes to watch for
 
@@ -69,7 +69,7 @@ For another ball, use 0.2, 0.44 and 1.57 of its width.
 
 The book is the ground, standing on its edge. The angle is the height of the Sun. The middle of the beam always lands above the dot.
 
-**If no edge shows,** dim the room more and level the lamp. Trace the middle of the soft edge every time. After one more try, use the printed drawing, and write “printed” beside the number.
+**If no edge shows,** dim the room more and level the lamp. Trace the middle of the soft edge every time. After one more try, use the printed drawing.
 
 
 
@@ -77,7 +77,7 @@ The book is the ground, standing on its edge. The angle is the height of the Sun
 
 ## Where the numbers come from
 
-The sky numbers come from a computer model of the real sky for 2027. The lamp numbers were worked out from the distances on these pages, not measured. A slip of 5 degrees at the lowest angle gives 33 to 52 squares.
+The sky numbers come from a computer model for 2027. The lamp numbers were worked out, not measured. A slip of 5 degrees at the lowest angle gives 33 to 52 squares.
 
 ## A student who was absent
 
@@ -92,7 +92,7 @@ Give the student that day’s page and the right exit answer on a card. A groupm
 
 ## Safety
 
-Read these lines aloud on day 83. “Nobody looks at the Sun, in class or at home, not even at sunset at the end of a street. Sunglasses do not make it safe. The lamp is off whenever it is moved, turned or leveled. It is never pointed at a person. Nobody looks into the lamp. Hands reach in from the side, and heads stay out of the beam.”
+Read these lines aloud on days 83, 85 and 86. “Nobody looks at the Sun, in class or at home, not even at sunset at the end of a street. Sunglasses do not make it safe. The lamp is off whenever it is moved, turned or leveled. It is never pointed at a person. Nobody looks into the lamp. Hands reach in from the side, and heads stay out of the beam. Cut only when other hands are clear of the string, points away from people.”
 
 Everyone sits along the two long sides. Bags are off the floor. Lights near the door stay on, and there is light to walk by. Goggles guard against bumps only. Switch off a warm or flickering lamp.
 
