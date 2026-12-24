@@ -295,15 +295,15 @@ s04-E3c,1/2,F(1;2),1/2,A,"Names the share as one of 2, and forgets the whole met
 s04-E3c,2/11,2*F(1;11),2/11,B,Multiplies 2 and 1/11.
 s04-E3c,22,2/F(1;11),22,C,Turns the total and the divisor around.
 s04-E3c,1/12,F(1;10+2),1/12,I,Counts 10 large parts and 2 small ones.
-s04-E3d,It counts pieces or people,,,C,Turns the total and the divisor around.
+s04-E3d,"It counts pieces or people, and the story and quotient in 3(a) and 3(c) do not",,,C,Turns the total and the divisor around.
 s04-E4a,A story for 1/9 ÷ 2,,,C,Turns the total and the divisor around.
 s04-E4b,"Only one meter is drawn, with 9 pieces",1/F(1;9),9,H,Counts the pieces in one meter only.
 s04-E4b,One ninth of a meter is cut into 2,,,C,Turns the total and the divisor around.
 s04-E4c,2/9,2*F(1;9),2/9,B,Multiplies 2 and 1/9.
 s04-E4c,1/18,F(1;9)/2,1/18,C,Turns the total and the divisor around.
 s04-E4c,9,1/F(1;9),9,H,Counts the pieces in one meter only.
-s04-E4d,It measures one share,,,C,Turns the total and the divisor around.
-s04-E4d,It is a part of the 2 meters,,,B,Reads the quotient as a fraction of the total.
+s04-E4d,"It measures one share, and the story and quotient in 4(a) and 4(c) do not",,,C,Turns the total and the divisor around.
+s04-E4d,"It is a part of the 2 meters, and 4(c) is not 2/9",,,B,Reads the quotient as a fraction of the total.
 s04-X54a,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
 s04-X54a,"70, or 7 ÷ 1/10",7/F(1;10),70,C,Turns the total and the divisor around.
 s04-X54a,1/16,F(1;9+7),1/16,I,Counts 9 large parts and 7 small ones.
