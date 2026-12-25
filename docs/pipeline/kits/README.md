@@ -8,6 +8,9 @@ One template per layer and role, rendered for any course from its subject's prof
 | unit-write.md | write | the unit-plan writer brief for generic subjects (arts keeps docs/pipeline/briefs/plan-arts.md) |
 | unit-read.md | read, final | the contributor read and Claude's trusted final read of unit plans, every subject |
 
+Arts and Music also has section and day briefs, filled from docs/pipeline/kit/ by `scripts/arts_brief.py`:
+`python -X utf8 scripts/kit.py brief section write visual-arts-grades-k-to-2 1` (or `day`, or `read`).
+
     python -X utf8 scripts/kit.py brief unit write library-and-research-skills-kindergarten 1
     python -X utf8 scripts/kit.py brief unit final math-grade-3 1 2 3
 
