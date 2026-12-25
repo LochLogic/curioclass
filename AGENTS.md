@@ -216,7 +216,8 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   whose grade below in its family has not finished it is `chain: queued`. Every layer issue lists its "Files in
   scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open,
   the kit is ready for its layer (`scripts/kit.py ready <subject> <layer>`) and the subject's pilot course has
-  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music (#658), library and
+  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music units (#658; its
+  sections and days pilot on visual arts K to 2, open to outside work, `kit.OUTSIDE_PILOTS`), library and
   research skills K for every generic subject (computer science, health, PE, library, SEL, ELD, CTE).
 - **Kits come from profiles (Lemay, 2026-12-08).** Each subject has one row in data/kits/subjects.csv: its files,
   read slots, skeleton lines, named unitplan.py checks and pilot. `scripts/unit_skeleton.py` and `unitplan.py` read

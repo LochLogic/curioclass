@@ -1242,11 +1242,11 @@ def pilot_pending(course, k, cache=None):
     if subj is None:
         return None
     prof = kit.profiles()[subj]
-    pc = prof.get('pilot_course', '')
+    pc, issue = kit.OUTSIDE_PILOTS.get((subj, k), (prof.get('pilot_course', ''), prof.get('pilot_issue', '')))
     if not pc or pc not in _meta() or not is_chain(pc):
         return None
     st = {kk: s for kk, _, s, _ in issue_layers(pc, cache)}.get(k)
-    return None if st == 'green' else (pc, prof.get('pilot_issue', ''))
+    return None if st == 'green' else (pc, issue)
 
 
 # What a layer's work may change ("Files in scope", scripts/outside_scope.py), besides the read records.
@@ -1255,6 +1255,10 @@ SCOPE = {'prog': (), 'frame': ('docs/courses/{c}/frame.md',),
          'unit': ('docs/courses/{c}/s??.md',),
          'section': ('docs/courses/{c}/u??-*.md', 'courses/{c}/u*/*.md'),
          'day': ('courses/{c}/u*/d???.md',)}
+# Arts sections and days come from the core kit, whose jobs also write the ledger and the plan data (2026-12-24); the
+# chain lock still judges which layer a row belongs to.
+SCOPE_ARTS = {'section': ('docs/courses/{c}/u??-*.md', 'data/plans/{c}/ledger.csv', 'data/plans/{c}/tool-asks.csv'),
+              'day': ('courses/{c}/u*/*.md', 'data/plans/{c}/*.csv')}
 RECORDS = ('docs/reviews/{c}/**', 'data/plans/stamps.csv', 'data/plans/stamps.d/*.csv')
 GRADE_WORDS = re.compile(r'-(kindergarten|grade-\d+|grades-[k0-9]+-to-\d+)$')
 
@@ -1301,7 +1305,8 @@ def outside_ok(course, k, st, cache=None):
     if st != 'open' or not kit_brief(course, k):
         return False
     p = pilot_pending(course, k, cache)
-    return p is None
+    import kit
+    return p is None or (p[0] == course and (_kit_subject(course), k) in kit.OUTSIDE_PILOTS)
 
 
 def _gh(*a, data=None):
@@ -1365,7 +1370,8 @@ def _body(course, title, ln, row=None, cache=None):
                       for n, r in fails[:30]]
     if st in ('open', 'final read', 'queued'):
         lines += ['', '### Files in scope', '']
-        lines += ['- `%s`' % g.format(c=course) for g in SCOPE[k] + RECORDS]
+        lines += ['- `%s`' % g.format(c=course) for g in
+                  (SCOPE_ARTS.get(k) if _kit_subject(course) == 'arts' and k in SCOPE_ARTS else SCOPE[k]) + RECORDS]
         lines += ['', 'The gate\'s "Outside scope" step fails an `outside/` pull request that touches any other file.']
     lines += ['', '| Node | Chain | Own stamp |', '|---|---|---|']
     lines += ['| `%s` | %s | %s |' % (n, s, o) for n, s, o in ns[:200]]

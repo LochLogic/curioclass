@@ -135,9 +135,9 @@ The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-
   units in visual arts, dance, media arts, music and theater, with fix passes re-read cold). The frame and days.csv
   fixes and Cory's six owner calls were all made and re-greened the same day; the record is
   [reviews/arts-final-reads-open-items-2026-12-17.md](reviews/arts-final-reads-open-items-2026-12-17.md). Keep arts out of Codex queues.
-  Section plans and days (2026-12-24): the brief is [pipeline/briefs/gemini-arts.md](pipeline/briefs/gemini-arts.md),
-  its steps come from `scripts/gemini_steps.py`, and Gemini works in `S:\CurioClass\_work\gemini-arts` (branch
-  `gemini/arts`). Unit 1 of visual arts, grades K to 2, is set up; nothing starts until Lemay pastes the prompt. The other chain subjects build from the generic kit
+  Section plans and days (2026-12-24) run the same way: open `S:\CurioClass\_work\gemini-arts` and say "please catch up to
+  main and list open issues". Visual arts K to 2 is first (#176, then #177); the brief is
+  [pipeline/briefs/gemini-arts.md](pipeline/briefs/gemini-arts.md), filled by `scripts/kit.py`. Not started yet. The other chain subjects build from the generic kit
   (data/kits/subjects.csv, `scripts/kit.py`; PR #687).
 - **Codex lanes** (COURSE-RUN.md, "The waterfall" and "The lanes"): scripts/codex_lane.py on the owner's PC, one
   scheduled task (`CurioSD-<lane>`) and one worktree (`_work\lanes\sd-<lane>`) per lane, pushing `lane/<subject>`.
