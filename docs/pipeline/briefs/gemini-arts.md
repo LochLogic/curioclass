@@ -42,6 +42,10 @@ The full rules are in the job (its arts note) and docs/courses/arts/APPROACH.md.
 - A picture prints only when its own source page says public domain or CC0. Otherwise describe it and link to it.
 - No child copies a living artist's or a people's designs. Nothing sacred is copied, worn, sung or acted out.
 - Nobody has to show or perform alone.
+- Never practice with a card, picture or tray the end-of-unit check uses, even days earlier. (Unit 1: the check's photo cards
+  had been matched to their answer pictures on day 12.)
+- At a small check table, children hear each other. Everyone marks an answer first, all at once, before anyone speaks.
+- Time the exit with a five-year-old's hands: tearing and gluing three strips takes over three minutes, not one and a half.
 - Write each lesson for its own day. The same opening, share question or exit on every page is a fault.
 
 ## For the lead
