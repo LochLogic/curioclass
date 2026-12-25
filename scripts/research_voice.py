@@ -1,13 +1,14 @@
 r"""Recorded voice for the research cards' "Read to me" button (page 1), made on the Forge with Qwen3-TTS.
 
-    S:\AI\tts\.venv\Scripts\python.exe scripts/research_voice.py record [--ids a,b] [--voice warm-teacher]
+    S:\AI\tts\.venv\Scripts\python.exe scripts/research_voice.py record [--ids a,b] [--voice warm-teacher] [--local]
     S:\AI\tts\.venv\Scripts\python.exe scripts/research_voice.py collect <forge-job-name>
     S:\AI\tts\.venv\Scripts\python.exe scripts/research_voice.py assemble [--ids a,b] [--voice warm-teacher]
 
 Cory asked for a better voice than the browser's and highlights that match (2026-11-04). Each card's page 1 is cut
 into the same blocks the page lights up (title, the fact corner, each paragraph, "Quick facts", each fact, "Words to know", each word
 row). Every block is cloned from a bank voice (voices/, scripts/voicebank.py) on the Forge, using the same worker as
-scripts/localvoice.py, then brought back to build/research-voice/<voice>/ (gitignored).
+scripts/localvoice.py, then brought back to build/research-voice/<voice>/ (gitignored). --local records on this PC's
+card instead (same model and reference clip), for when the Forge is off and no art job holds the card.
 
 assemble joins a card's blocks with short pauses into site/assets/research/voice/<id>.mp3 and times every word with
 Whisper (large-v3, word timestamps, matched back to the card's own words, gaps filled by length, starts snapped to
@@ -45,8 +46,19 @@ def blocks(c):
     return b
 
 
+# Names the voice gets wrong as written, spelled the way it says them right (checked with Whisper, 2026-12-24). Only the
+# voice sees these: the page keeps the real spelling, and the highlights match the page's words.
+SAY = {'Barapasaurus': 'Bah-rahpa-saurus', 'Deinocheirus': 'Dyno-kye-russ', 'Mbiresaurus': 'Em-beer-ay-saurus',
+       'Mbire': 'Em-beeray', 'Plateosaurus': 'Plat-ee-oh-saurus', 'Iguanodon': 'Ig-wahno-don',
+       'Zheng He': 'Jung Huh', 'Tu Youyou': 'Too Yo-yo', 'Tu': 'Too', 'Chichen Itza': 'Chee-chen Eet-sah',
+       'Ha Long': 'Hah-long', 'Genna': 'Gehna', 'Ckunsa': 'Koon-sah', 'Lickanantay': 'Lee-kahn-ahn-tie',
+       'Pemón': 'Peh-mohn', 'Kerepakupai Merú': 'Keh-reh-pah-koo-pie Meh-roo', 'mayorum': 'my-or-um'}
+
+
 def spoken(text):
-    """What the voice is given: a heading or title gets a full stop so it is said as a phrase, not run on."""
+    """What the voice is given: hard names respelled, and a heading or title gets a full stop so it is said as a
+    phrase, not run on."""
+    text = re.sub(r'\b(' + '|'.join(sorted(SAY, key=len, reverse=True)) + r')\b', lambda m: SAY[m[1]], text)
     return text if re.search(r'[.!?]$', text) else text + '.'
 
 
@@ -77,6 +89,14 @@ def record(cards, voice):
     todo = list(dict.fromkeys(spoken(t) for c in cards for _, t in blocks(c) if not (have / f'{stem(t, voice)}.pcm').exists()))
     print(f'{len(cards)} cards, {len(todo)} blocks to record in {voice}', flush=True)
     if not todo:
+        return
+    if '--local' in sys.argv:
+        from huggingface_hub import snapshot_download
+        lv.MODEL = snapshot_download(lv.MODEL, local_files_only=True)  # offline, the library needs the folder, not the name
+        m = lv.load_model()
+        prompt = m.create_voice_clone_prompt(ref_audio=(ref_wav, SR), ref_text=(bdir / 'ref.txt').read_text(encoding='utf-8'))
+        for t in lv.make(m, prompt, todo, set(), 1, None, lambda t, b: (have / f'{stem(t, voice)}.pcm').write_bytes(b)):
+            print(f'  CHECK by ear (length looked off): {t}')
         return
     name = time.strftime('%Y%m%d-%H%M%S') + f'-voice-research-{voice}'
     tmp = Path(tempfile.mkdtemp())
