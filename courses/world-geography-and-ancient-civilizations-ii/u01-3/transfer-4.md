@@ -12,7 +12,7 @@ Invented for practice.
 
 An early workshop has rows of pierced shells and broken drills. A dated note places it before the urban peak. Explain its possible contribution to settlement. Place it on the unit timeline.
 
-Support your correction with a clue.
+Support your answer with a clue.
 
 .................................................................
 
