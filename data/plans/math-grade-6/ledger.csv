@@ -178,3 +178,132 @@ math-grade-6,s08,,term,symmetric,seeded from m6-summarize-data words (stage 4 fi
 math-grade-6,s08,,term,skewed,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
 math-grade-6,s08,,term,outlier,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
 math-grade-6,s08,,term,summary,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
+math-grade-6,u01-1,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-2,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-3,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-1,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-2,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-3,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-4,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-1,,term,compose,review of math-kindergarten u03-4 [compose].,planned,no
+math-grade-6,u01-1,,term,decompose,review of math-kindergarten u05-1 [decompose].,planned,no
+math-grade-6,u01-1,,term,rectangle,review of math-kindergarten u03-1 [rectangle].,planned,no
+math-grade-6,u01-1,,term,square,review of math-kindergarten u03-1 [square].,planned,no
+math-grade-6,u01-1,,term,area,review of math-grade-5 u03-2 [area].,planned,no
+math-grade-6,u01-1,,term,square unit,review of math-grade-5 u03-2 [square unit].,planned,no
+math-grade-6,u01-1,,term,unit square,review of math-grade-3 u02-1 [unit square].,planned,no
+math-grade-6,u01-1,,term,tile,review of math-grade-3 u02-1 [tile].,planned,no
+math-grade-6,u01-1,,term,square centimeter,review of math-grade-3 u02-2 [square centimeter].,planned,no
+math-grade-6,u01-1,,model,array,review of math-grade-5 u01-1 [array].,planned,
+math-grade-6,u01-1,,model,Cut and rearrange equal-area shares,review of math-grade-2 u06-2 [Cut and rearrange equal-area shares].,planned,
+math-grade-6,u01-1,,model,Paper corner for a right angle,review of math-grade-4 u09-1 [Paper corner for a right angle].,planned,
+math-grade-6,u01-1,,term,parallel,review of math-grade-4 u09-1 [parallel].,planned,no
+math-grade-6,u01-1,,term,angle,review of math-grade-4 u09-1 [angle].,planned,no
+math-grade-6,u01-1,,term,perpendicular,review of math-grade-4 u09-2 [perpendicular].,planned,no
+math-grade-6,u01-1,,term,right angle,review of math-grade-3 u08-1 [right angle].,planned,no
+math-grade-6,u01-1,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram].,planned,no
+math-grade-6,u01-1,,term,hierarchy,review of math-grade-5 unit 10 [hierarchy]. planned only.,planned,no
+math-grade-6,u01-1,,term,formula,review of math-grade-5 u01-2 [formula].,planned,no
+math-grade-6,u01-1,,term,expression,review of math-grade-5 u01-2 [expression].,planned,no
+math-grade-6,u01-1,,term,evaluate,review of math-grade-5 u01-2 [evaluate].,planned,no
+math-grade-6,u01-1,,term,parentheses,review of math-grade-5 u01-2 [parentheses].,planned,no
+math-grade-6,u01-1,,term,estimate,review of math-grade-5 u01-4 [estimate].,planned,no
+math-grade-6,u01-1,,term,product,review of math-grade-3 u01-3 [product].,planned,no
+math-grade-6,u01-1,,term,factor,review of math-grade-3 u01-3 [factor].,planned,no
+math-grade-6,u01-1,,term,fraction,review of math-grade-3 u06-1 [fraction].,planned,no
+math-grade-6,u01-1,,term,decimal,review of math-grade-4 u04-2 [decimal].,planned,no
+math-grade-6,u01-1,,term,base,Day 4. The side chosen for measuring a flat figure. Its length is b. Contrast the face in grade 5 prism work.,planned,yes
+math-grade-6,u01-1,,term,height,Day 3. The perpendicular distance to the opposite line. Day 4 ties it to the chosen base.,planned,yes
+math-grade-6,u01-1,,term,substitute,Day 4. Put a given length in place of its letter.,planned,yes
+math-grade-6,u01-1,,notation,A = bh,Day 4. The two letters together mean multiply the matching lengths.,planned,
+math-grade-6,u01-1,,notation,cm²,Day 4. Read square centimeters. Connect to equal factors on day 14.,planned,
+math-grade-6,u01-1,,model,Parallelogram end cut,Days 3 and 4. Slide a wedge to make a rectangle and retain the distance between parallel lines.,planned,
+math-grade-6,u01-1,,routine,Estimate and retry a substitution,"Day 5. Estimate, substitute, explain the factors, check against one worked line and retry without a timer.",planned,
+math-grade-6,u01-1,,case,Separated mosaics,Day 1. Identical nonoverlapping tile sets with and without spaces.,planned,
+math-grade-6,u01-1,,case,Diagonal seams,Day 1. Compare two ways of covering one square.,planned,
+math-grade-6,u01-1,,case,Middle notch and H,Day 2. Compare a shared enclosure with the pieces inside it.,planned,
+math-grade-6,u01-1,,case,Two shallow slants,Day 3. Match two arrangements to the same rectangle.,planned,
+math-grade-6,u01-1,,case,Turned base guide,Day 4. Slide a folded corner to test perpendicular distances.,planned,
+math-grade-6,u01-1,,case,Incomplete parallelogram products,Day 5. Fill gaps from dimensioned drawings.,planned,
+math-grade-6,u01-2,,term,triangle,review of math-kindergarten u03-1 [triangle].,planned,no
+math-grade-6,u01-2,,term,right triangle,review of math-grade-4 u09-4 [right triangle].,planned,no
+math-grade-6,u01-2,,term,trapezoid,review of math-grade-4 u09-4 [trapezoid].,planned,no
+math-grade-6,u01-2,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram].,planned,no
+math-grade-6,u01-2,,term,obtuse angle,review of math-grade-4 u09-1 [obtuse angle].,planned,no
+math-grade-6,u01-2,,term,vertex,review of math-grade-4 u09-1 [vertex].,planned,no
+math-grade-6,u01-2,,model,Paper corner for a right angle,review of math-grade-4 u09-1 [Paper corner for a right angle].,planned,
+math-grade-6,u01-2,,term,polygon,review of math-grade-3 u08-2 [polygon].,planned,no
+math-grade-6,u01-2,,term,rhombus,review of math-grade-3 u08-1 [rhombus].,planned,no
+math-grade-6,u01-2,,term,quadrilateral,review of math-grade-2 u06-1 [quadrilateral].,planned,no
+math-grade-6,u01-2,,term,square meter,review of math-grade-3 u02-2 [square meter].,planned,no
+math-grade-6,u01-2,,term,congruent,Day 6. Same size and shape. One copy fits the other exactly.,planned,yes
+math-grade-6,u01-2,,term,exterior height,Day 9. A perpendicular from the opposite vertex meets the base line beyond the segment.,planned,yes
+math-grade-6,u01-2,,notation,A = (1/2)bh,Day 7. One triangle takes half of a matching parallelogram.,planned,
+math-grade-6,u01-2,,notation,m²,Day 10. Square meters for a paper design.,planned,
+math-grade-6,u01-2,,model,Congruent triangle pair,Days 6 and 7. A half turn around a side midpoint makes a parallelogram.,planned,
+math-grade-6,u01-2,,model,Extended base line,Day 9. Follow a straightedge beyond a vertex before dropping the perpendicular.,planned,
+math-grade-6,u01-2,,case,Two seams on acute copies,Day 6. Rotate and trace nonright copies.,planned,
+math-grade-6,u01-2,,case,Two diagonal splits,Day 7. Start from whole areas 38 and 46.,planned,
+math-grade-6,u01-2,,case,Partial triangle calculations,Day 8. Complete and check values by doubling.,planned,
+math-grade-6,u01-2,,case,Turned obtuse outlines,"Day 9. Compare feet without lengths, then evaluate one separate case.",planned,
+math-grade-6,u01-2,,case,Opposite corners clipped,Day 10. Remove two right triangles from a 12 by 10 rectangle.,planned,
+math-grade-6,u01-3,,term,volume,review of math-grade-5 u01-1 [volume].,planned,no
+math-grade-6,u01-3,,term,layer,review of math-grade-5 u01-1 [layer].,planned,no
+math-grade-6,u01-3,,term,solid,review of math-grade-5 u01-1 [solid].,planned,no
+math-grade-6,u01-3,,term,unit cube,review of math-grade-5 u01-1 [unit cube].,planned,no
+math-grade-6,u01-3,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit].,planned,no
+math-grade-6,u01-3,,term,right rectangular prism,review of math-grade-5 u01-1 [right rectangular prism].,planned,no
+math-grade-6,u01-3,,term,cube,review of math-grade-5 u01-1 [cube].,planned,no
+math-grade-6,u01-3,,term,face,review of math-grade-5 u01-1 [face].,planned,no
+math-grade-6,u01-3,,term,edge length,review of math-grade-5 u01-2 [edge length].,planned,no
+math-grade-6,u01-3,,term,cubic centimeter,review of math-grade-5 u01-2 [cubic centimeter].,planned,no
+math-grade-6,u01-3,,term,formula,review of math-grade-5 u01-2 [formula].,planned,no
+math-grade-6,u01-3,,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing].,planned,
+math-grade-6,u01-3,,term,power of ten,review of math-grade-5 u08-1 [power of ten]. planned only.,planned,no
+math-grade-6,u01-3,,term,exponent,review of math-grade-5 u08-1 [exponent]. planned only.,planned,no
+math-grade-6,u01-3,,notation,10³,review of math-grade-5 u08-1 [power of ten]. planned only. Rebuild the product from three tens on day 14.,planned,
+math-grade-6,u01-3,,term,edge,Day 11. A segment where two faces meet.,planned,yes
+math-grade-6,u01-3,,term,vertex,Day 11. A corner where edges of a solid meet.,planned,yes
+math-grade-6,u01-3,,term,prism,Day 11. Extend the familiar box to right prisms with matching parallel bases and rectangular side faces.,planned,yes
+math-grade-6,u01-3,,term,pyramid,Day 11. A solid with a polygon base and triangular faces meeting at one point above the base.,planned,yes
+math-grade-6,u01-3,,term,net,Day 11. A flat pattern that folds to make a solid.,planned,yes
+math-grade-6,u01-3,,term,surface area,Day 11. The total area of all outside faces.,planned,yes
+math-grade-6,u01-3,,term,squared,Day 14. Use the number twice as a factor.,planned,yes
+math-grade-6,u01-3,,term,cubed,Day 14. Use the number three times as a factor.,planned,yes
+math-grade-6,u01-3,,model,net,Day 11 introduces the unfolded cover. Tie to the sum on day 12 and remove supplied outlines on day 13.,planned,
+math-grade-6,u01-3,,material,Hinged paper panels,Days 11 to 13. Trace matching edges or fold a shared paper pattern.,planned,
+math-grade-6,u01-3,,notation,6 × (s × s),Day 12. Six copies of one square face.,planned,
+math-grade-6,u01-3,,notation,6s²,Day 14. Square the edge length before multiplying by six.,planned,
+math-grade-6,u01-3,,notation,cm³,Day 11. Cubic centimeters measure filling. Connect the power to three factors on day 14.,planned,
+math-grade-6,u01-3,,routine,Match every panel once,Days 11 to 13. Number the positions on the solid and trace each to a distinct panel.,planned,
+math-grade-6,u01-3,,case,One unfolded box,Day 11. Match opposite panels of a 4 by 3 by 4 box.,planned,
+math-grade-6,u01-3,,case,Three folded patterns,"Day 12. Trace a rectangular prism, a square pyramid and a triangular prism with 6, 8, 10 ends.",planned,
+math-grade-6,u01-3,,case,Two ends on one rim,Day 13. Test closure for a square-ended box of length 11 and side 4.,planned,
+math-grade-6,u01-3,,case,Separate square and stack,Day 14. Compare seven squared with three cubed.,planned,
+math-grade-6,u01-3,,case,Partial six-face sums,"Day 15. Different edges, student drawings and estimated totals.",planned,
+math-grade-6,u01-4,,routine,Saved problem,review of math-grade-4 u06-2 [Saved problem].,planned,
+math-grade-6,u01-4,,term,pentagon,review of math-grade-2 u06-1 [pentagon].,planned,no
+math-grade-6,u01-4,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-4,,case,T1 closed tent net,"Day 16 only. Invented for practice. Floor and roofs, two ends, length 2.5 or 3 m, limit 20 square meters.",planned,
+math-grade-6,u01-4,,case,T2 end argument and comparison,Day 16 only. Same tent sheet. Count the half product once and compare fabric needs.,planned,
+math-grade-6,u01-4,,case,P1 right triangle enclosure,Day 17 only. Legs 3.6 and 2.5 cm.,planned,
+math-grade-6,u01-4,,case,P2 turned exterior choice,"Day 17 only. Use 7.5 and 4.4 cm, with 5.5 cm on the slope.",planned,
+math-grade-6,u01-4,,case,P3 three quadrilaterals,"Day 17 only. Parallelogram, rhombus and centered trapezoid.",planned,
+math-grade-6,u01-4,,case,P4 pentagonal paper label,Day 17 only. Invented for practice. Rectangle with a triangular top.,planned,
+math-grade-6,u01-4,,case,P5 closed square pyramid,Day 17 only. Invented for practice. Base side 8 cm and face height 7 cm.,planned,
+math-grade-6,u01-1,,case,E1 L to straight bar,Day 1 exit only. Six plus three tiles.,planned,
+math-grade-6,u01-1,,case,E2 Missing square corner,Day 2 exit only. 6 by 5 less 2 by 2.,planned,
+math-grade-6,u01-1,,case,E3 Lettered wedge transfer,Day 3 exit only. Base 7 and height 3.,planned,
+math-grade-6,u01-1,,case,E4 Three parallelogram labels,"Day 4 exit only. 9, 5 and 4 cm.",planned,
+math-grade-6,u01-1,,case,E5 Bare whole and reciprocal pairs,Day 5 exit only. 6 with 4 and 3/2 with 2/3.,planned,
+math-grade-6,u01-2,,case,E6 Joined right triangle copies,Day 6 exit only. Legs 5 and 2.,planned,
+math-grade-6,u01-2,,case,E7 Single measured triangle proof,Day 7 exit only. Base 9 and height 6.,planned,
+math-grade-6,u01-2,,case,E8 Two bare triangle assignments,Day 8 exit only. 4 with 3 and 3/2 with 0.8.,planned,
+math-grade-6,u01-2,,case,E9 Two heights on ABC,"Day 9 exit only. AB 6, outside height 4, BC 5 and height 4.8.",planned,
+math-grade-6,u01-2,,case,E10 Paper banner,"Day 10 exit only. Invented for practice. Bases 2 and 6, height 3.",planned,
+math-grade-6,u01-3,,case,E11 Two face inventories,Day 11 exit only. 7 by 2 by 1 prism and square pyramid.,planned,
+math-grade-6,u01-3,,case,E12 Blank prism net,Day 12 exit only. 3 by 2 by 1.,planned,
+math-grade-6,u01-3,,case,E13 Three cube drawings,"Day 13 exit only. Cross, staircase and missing flap, edge 3.",planned,
+math-grade-6,u01-3,,case,E14 One edge and two powers,Day 14 exit only. Edge 5 cm.,planned,
+math-grade-6,u01-3,,case,E15 Decimal cube explanation,Day 15 exit only. Edge 1.5 cm.,planned,
+math-grade-6,u01-4,,case,E18 Exterior height and prism labels,"Day 18 exit only. Base 11 height 2, prism 2 by 5 by 6.",planned,
