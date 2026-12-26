@@ -774,3 +774,570 @@ physics,u06-3,,routine,use a private priority to revise a mechanism and make an 
 physics,u06-3,,case,"fresh solar echo sensor, 400 Hz sound path and recovered inspection strip","day 92, invented for practice, withheld",planned,
 physics,u06-3,,term,possible changes in DNA as a source of variation,"review of biology unit 6, planned only",planned,no
 physics,u06-3,,case,"unit 7 readiness only, matched cultures with differing ultraviolet exposure","day 92, invented for practice, withheld",planned,
+physics,u07-1,,case,Harbor call with a different spoken word and a supplied optical link,"review of physics u06-1, planned only",planned,
+physics,u07-1,,routine,"question board grouped by travel, brightness, effects and trust","review of physics u06-1, planned only",planned,
+physics,u07-1,,model,wave-model of the call extended to a possible indoor route,"review of physics u06-1, planned only",planned,
+physics,u07-1,,model,traveling electric and magnetic fields carrying energy through an empty gap,"review of physics u04-3, planned only",planned,
+physics,u07-1,,term,electromagnetic radiation as energy propagating in coupled fields,"review of physics u04-3, planned only",planned,no
+physics,u07-1,,term,detector: a device that registers arriving light,review of science-grade-6 u02-3 day 33,planned,no
+physics,u07-1,,term,electric field: the space around a charged thing where it can push or pull other charged things,review of science-grade-8 u03-4 day 64,planned,no
+physics,u07-1,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53,planned,no
+physics,u07-1,,model,"light-ray and cause-effect sketches extended to transmission, absorption and outcome",review of science-grade-6 u01-1 day 1,planned,
+physics,u07-1,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126,planned,
+physics,u07-1,,case,indoor radio reception beside a sunlight damage passage,"93 anchor, invented room only",planned,
+physics,u07-1,,text,"Ultraviolet (UV) Radiation, first paragraph on effects on the body","93, unit field 10, keep separate from tanning assessment",planned,
+physics,u07-1,,term,ultraviolet: radiation beyond violet at higher frequencies than visible light,93,planned,yes
+physics,u07-1,,term,UVA and UVB: two bands of ultraviolet radiation,93,planned,yes
+physics,u07-1,,case,E93 source-off baseline and a sheet blocking a response after detectors swap positions,withheld,planned,
+physics,u07-1,,term,reflect: light bounces off a surface,review of science-grade-6 u01-2 day 8,planned,no
+physics,u07-1,,term,transmit: light passes through a material,review of science-grade-6 u01-2 day 9,planned,no
+physics,u07-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10,planned,no
+physics,u07-1,,model,ray diagram for material interactions with energy labeled in the absorber,review of science-grade-6 u01-2 day 10,planned,
+physics,u07-1,,case,separate surface rays recalled with a window and dark detector,"review of physics u06-1, planned only",planned,
+physics,u07-1,,term,DNA as a molecule whose sequence carries genetic information,"review of biology u02-1, planned only",planned,no
+physics,u07-1,,term,differences among cells from changes in the sequence of DNA,"review of biology s06, planned only",planned,no
+physics,u07-1,,case,matched cultures used only for the two private readiness decisions,"review of physics u06-3, planned only",planned,
+physics,u07-1,,routine,sort sequence changes separately from claims about every cell,94,planned,
+physics,u07-1,,case,"ATCG and ATGG strips, changed and unchanged exposed lines",94,planned,
+physics,u07-1,,case,E94 mixed culture results and a separate cover with redirected and absorbed portions,withheld,planned,
+physics,u07-1,,term,"peak: the highest part, trough: the lowest part, rest position: before a disturbance",review of science-grade-4 u03-1 day 42,planned,no
+physics,u07-1,,term,amplitude: the distance from rest to a top,review of science-grade-8 u02-2 day 33,planned,no
+physics,u07-1,,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34,planned,no
+physics,u07-1,,term,frequency: the number of whole vibrations in one second,review of science-grade-8 u02-2 day 34,planned,no
+physics,u07-1,,term,pulse extended to a single disturbance traveling along a cord,"review of physics u06-1, planned only",planned,no
+physics,u07-1,,term,wave displacement: signed distance from the rest position,95,planned,yes
+physics,u07-1,,term,interference: a pattern formed when waves overlap,95,planned,yes
+physics,u07-1,,term,superposition: adding the displacements at each point in a linear system,"95, wave sense",planned,yes
+physics,u07-1,,term,reinforcement: displacements in the same direction build a larger displacement,95,planned,yes
+physics,u07-1,,term,cancellation: opposing displacements reduce or erase the combined displacement at an instant,95,planned,yes
+physics,u07-1,,model,"wave model linking a traveling field pattern to reinforcement, cancellation and continued travel",95,planned,
+physics,u07-1,,case,fresh spring pulses of different height with simultaneous arrivals and a separate ripple profile,95 and 96 retrieval,planned,
+physics,u07-1,,investigation,"trace completed pulse sequences before, during and after partial cancellation or reinforcement",95,planned,
+physics,u07-1,,routine,trace each incoming pulse by direction and compare after-frames to its original shape,95,planned,
+physics,u07-1,,case,E95 cord overlaps of two troughs and of equal opposing displacements,"withheld, 3 and 5 mm, then 7 mm either way",planned,
+physics,u07-1,,term,diffraction: spreading of waves at an opening,96,planned,yes
+physics,u07-1,,term,natural frequency: rate of free vibration,96,planned,yes
+physics,u07-1,,term,resonance: large response to a drive near the natural frequency,96,planned,yes
+physics,u07-1,,term,coherent waves here keep a stable timing relationship,96,planned,yes
+physics,u07-1,,model,field alignment predicts bright and dark regions for two openings,96,planned,
+physics,u07-1,,investigation,compare existing screen and response patterns on position and frequency axes,96,planned,
+physics,u07-1,,case,E96 further widening and a shift above peak drive,"withheld, 0.20, 0.85 and 0.20 mm",planned,
+physics,u07-1,,term,photocathode as the surface releasing electrons in an evacuated tube,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,term,photoelectric effect as release of electrons under suitable illumination,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,term,threshold frequency as the lower cutoff for electron release here,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,term,intensity as incident power divided by illuminated area,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,routine,compare the two brightness settings within a fixed frequency row,"review of physics u06-2, planned only",planned,
+physics,u07-1,,term,photon: one packet of electromagnetic energy,97,planned,yes
+physics,u07-1,,term,particle model: account of individual transfers using photons,97,planned,yes
+physics,u07-1,,model,a single photon supplies energy for an emission event at a suitable frequency,97,planned,
+physics,u07-1,,investigation,compare a continuous buildup prediction with equal-time emission counts at one known cutoff,97,planned,
+physics,u07-1,,case,one surface with prolonged bright failure below threshold and shorter success above,97,planned,
+physics,u07-1,,case,E97 two unknown surface thresholds from shared frequency rows,"withheld, 490, 570 and 650 trillion cycles per second",planned,
+physics,u07-2,,term,theory as an explanation supported by many tests and open to revision,"review of physics u01-2, planned only",planned,no
+physics,u07-2,,case,an empty gap between a new source and receiver,"review of physics u06-1, planned only",planned,
+physics,u07-2,,case,changed sequences in only some exposed lines,"98, unscored readiness return",planned,
+physics,u07-2,,text,original account of fields traveling across the room for synthesis with a screen and count log,98,planned,
+physics,u07-2,,model,one light model retaining field propagation and individual absorption at different scales,98,planned,
+physics,u07-2,,routine,"match each representation to an observation, a scale and a limit before revising",98,planned,
+physics,u07-2,,text,E98 two brief technical notes on propagation and absorption beside a critic,withheld,planned,
+physics,u07-2,,case,E98 packet account used to reject a field account,withheld,planned,
+physics,u07-2,,case,new shutter timing at constant incident power and fixed area,99,planned,
+physics,u07-2,,term,"photon energy: energy carried by one photon, increasing with frequency",99,planned,yes
+physics,u07-2,,term,exposure duration: time during which radiation arrives,99,planned,yes
+physics,u07-2,,term,absorbed fraction: share of incident energy taken up by matter,99,planned,yes
+physics,u07-2,,term,absorbed dose: energy absorbed per unit mass,"99, qualitative only",planned,yes
+physics,u07-2,,model,equal-area arrival marks with count and packet size changed separately,99,planned,
+physics,u07-2,,investigation,compare complete exposure charts and retained energy bars one change at a time,99,planned,
+physics,u07-2,,case,E99 brief intense low frequency and prolonged weak high frequency without totals,withheld,planned,
+physics,u07-2,,case,solar cell with internal energy capture now powering a dial,"review of physics u06-3, planned only",planned,
+physics,u07-2,,term,thermal energy includes random particle motion and interactions between particles,review of science-grade-6 u02-4 day 39,planned,no
+physics,u07-2,,term,infrared as radiation beyond visible red,"review of chemistry s09, planned only",planned,no
+physics,u07-2,,term,microwave: electromagnetic radiation in a band below infrared in frequency,100,planned,yes
+physics,u07-2,,term,photochemical change: a chemical reaction driven by absorbed light,100,planned,yes
+physics,u07-2,,term,ionization: removal of an electron from an atom in these records,100,planned,yes
+physics,u07-2,,term,ionizing radiation: radiation capable of removing electrons from atoms,100,planned,yes
+physics,u07-2,,term,nonionizing radiation: radiation without enough energy per photon to ionize the atoms considered,100,planned,yes
+physics,u07-2,,term,X-ray: high-frequency electromagnetic radiation capable of ionization,100,planned,yes
+physics,u07-2,,model,"cause-effect paths from absorption to warming, chemical change or electron loss",100,planned,
+physics,u07-2,,case,"separate radio absorber, DNA segment and ionized atom panels",100,planned,
+physics,u07-2,,case,E100 infrared strip warming and molecular changes in an ultraviolet film,withheld,planned,
+physics,u07-2,,term,bias: a push toward one side,review of science-grade-7 u04-4 day 89,planned,no
+physics,u07-2,,term,transcript: the spoken words in print,review of science-grade-6 u05-3 day 129,planned,no
+physics,u07-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21,planned,no
+physics,u07-2,,term,source reliability judged by the support for a specific finding,"review of chemistry u01-3, planned only",planned,no
+physics,u07-2,,term,confounded comparison with two settings varying together,"review of physics u06-2, planned only",planned,no
+physics,u07-2,,routine,"inspect who reports a result, what backs it and how far it applies","review of physics u04-3, planned only",planned,
+physics,u07-2,,case,fixed tension wave test with one deliberate change,"review of physics u06-2, planned only",planned,
+physics,u07-2,,text,"Radiation Basics, vibration and electron removal extract","101 and 102, unit field 10",planned,
+physics,u07-2,,text,"Cell Phones and Cancer Risk, local heating and core temperature paragraph","101 and 102, unit field 10",planned,
+physics,u07-2,,text,original technical paragraph and video transcript on a pad center and edge,"101, both include both readings",planned,
+physics,u07-2,,case,pad center rises 1.2 degrees while edge holds steady,101,planned,
+physics,u07-2,,investigation,"check a uniform warming hypothesis across the pad log, narration and published scope",101,planned,
+physics,u07-2,,routine,trace the location of each measurement before accepting a generalization,101,planned,
+physics,u07-2,,case,E101 paired infrared absorber rises with common background warming,"withheld, four minutes",planned,
+physics,u07-2,,text,E101 complete technical paragraph and selective video transcript from field 5,withheld,planned,
+physics,u07-2,,case,a new echo observation beside a proposed boundary location,"review of physics u06-3, planned only",planned,
+physics,u07-2,,term,corroboration: checking a claim against independent evidence,102,planned,yes
+physics,u07-2,,text,original commentary stretching a local heating finding to the whole body,102,planned,
+physics,u07-2,,routine,trace two reports to their underlying measurements and distinguish a retelling from a new test,102,planned,
+physics,u07-2,,case,E102 summaries P and Q on two frequencies with unequal exposure times,"withheld, 420 and 680 trillion cycles per second",planned,
+physics,u07-3,,term,counterclaim as a competing explanation worth answering,"review of physics u02-2, planned only",planned,no
+physics,u07-3,,case,new emitting surface with incident light and escaping electrons,"review of physics u06-2, planned only",planned,
+physics,u07-3,,model,consensus diagram linking signal reception and possible ultraviolet effects through distinct interactions,103,planned,
+physics,u07-3,,routine,write a private causal cue on the draft and preserve both versions,"review of physics u06-3, planned only",planned,
+physics,u07-3,,case,indoor reception and sunlight revisited in a limited argument with a quiet receiver framing,103,planned,
+physics,u07-3,,case,E103 optical monitor caption promising safety at any intensity,withheld,planned,
+physics,u07-3,,case,fresh echo and receiver traces with the input and output distinguished,"review of physics u06-3, planned only",planned,
+physics,u07-3,,text,two annotated accounts of reception in one tested room with different generalizations,104,planned,
+physics,u07-3,,routine,retain a single formative comparison of the revised claim with the original evidence,104,planned,
+physics,u07-3,,case,E104 coating absorption attributed to an author's position,withheld,planned,
+physics,u07-3,,text,"Microwave Ovens, Microwave Ovens and Health extract",105 item 2 only,planned,
+physics,u07-3,,text,"The Risks of Tanning, Skin Cancer extract",105 item 2 only,planned,
+physics,u07-3,,case,"item 1 inspection instrument with linked fields, pulse, opening, receiver and photocathode records","105 withheld, 430 and 760 trillion cycles per second",planned,
+physics,u07-3,,case,item 2 technician inference and sealed absorber repeats beside two published claims,105 withheld,planned,
+physics,u07-3,,routine,return a private priority and attempt a new case on the chosen criterion,"review of physics u06-3, planned only",planned,
+physics,u07-3,,case,"R106 station with diffraction, 510 and 810 trillion cycles per second and equal-power timed warming",withheld main attempt,planned,
+physics,u07-3,,case,R106 equal 6 mm peak and trough continue after cancellation,withheld pulse alternative,planned,
+physics,u07-3,,case,"R106 unchanged control, ultraviolet bond change and X-ray electron removal",withheld molecular alternative,planned,
+physics,u07-3,,case,R106 matched rises of 0.7 then 0.8 degrees and omitted comparisons,withheld control alternative,planned,
+physics,u07-1,,term,linear wave system: displacements from individual waves add at each point,95,planned,yes
+physics,u07-1,,term,wave model: a description using a traveling pattern of changes,95,planned,yes
+physics,u07-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21,planned,no
+physics,u07-1,,case,"single opening with weaker side regions, joint and separate openings, and a completed response curve",96,planned,
+physics,u07-1,,model,a receiver responds most strongly near its natural frequency at fixed driving strength,96,planned,
+physics,u07-2,,term,credible source: one that we have good reason to trust,review of science-grade-7 u04-4 day 89,planned,no
+physics,u07-2,,term,validity of a claim: how well the evidence supports the stated conclusion,101,planned,yes
+physics,u07-2,,term,energy entering matter contrasted with energy delivered at the surface,"review of physics u04-3, planned only",planned,no
+physics,u07-2,,model,"sunlight across empty space, beside a sound that needs particles to push",review of science-grade-8 u04-4 day 95,planned,
+physics,u07-2,,term,electron as a negatively charged particle in an atom or released from it,"review of chemistry u01-1, planned only",planned,no
+physics,u07-3,,term,tissue: a group of similar cells,review of science-grade-6 u06-2 day 143,planned,no
+physics,u07-3,,case,E106 private comparison of original reasoning with the evidence selected for the fresh attempt,formative only,planned,
+physics,u08-1,,routine,opening questions grouped by what light reveals and how stars change,review of physics u07-1. planned only,planned,
+physics,u08-1,,model,light traveling as a wave in coupled fields,review of physics u07-1. planned only,planned,
+physics,u08-1,,term,wavelength in a spatial wave trace,review of physics u07-1. planned only,planned,no
+physics,u08-1,,model,light propagating across space and delivering energy in individual photon interactions,review of physics u07-2. planned only,planned,
+physics,u08-1,,term,photon energy,review of physics u07-2. planned only,planned,no
+physics,u08-1,,term,gravitational force turning a planet,review of physics u03-1. planned only,planned,no
+physics,u08-1,,term,orbital period,review of physics u03-2. planned only,planned,no
+physics,u08-1,,term,electromagnetic radiation,review of physics u04-3. planned only,planned,no
+physics,u08-1,,case,sunlight powering a solar cell with a new buzzer load,review of physics u06-3. planned only,planned,
+physics,u08-1,,term,vacuum,review of physics u06-1. planned only,planned,no
+physics,u08-1,,term,atom,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,nucleus,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,proton,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,neutron,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,electron,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,element,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,periodic table,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,chemical reaction,review of chemistry u01-1. planned only,planned,no
+physics,u08-1,,term,combustion,review of chemistry u01-2. planned only,planned,no
+physics,u08-1,,term,gas spectroscopy,review of chemistry u01-3. planned only,planned,no
+physics,u08-1,,term,fusion,review of chemistry unit 8. planned only,planned,no
+physics,u08-1,,term,energy budget,review of chemistry unit 9. planned only,planned,no
+physics,u08-1,,model,"Model 1, a poster with one false scale, beside Model 2, two strips with their own scales",review of science-grade-8 u04-5 day 98,planned,
+physics,u08-1,,term,"galaxy: a very large group of stars, gas and dust, held together by gravity",review of science-grade-8 u04-6 day 102,planned,no
+physics,u08-1,,term,apparent brightness: how bright a source looks at the observer,review of science-grade-5 u04-4 day 75,planned,no
+physics,u08-1,,term,convection as energy carried in moving fluid,review of science-grade-6 u03-2 day 58,planned,no
+physics,u08-1,,term,spectrum: light displayed by wavelength,Day 110. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,spectral line: a narrow feature at a particular wavelength,Day 110. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,investigation,field 10 hydrogen reference positions compared with contrasting stellar spectra,Day 110. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,material,stellar spectrum strips with matched wavelength axes and a separate laboratory key,Day 110. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,model,initial sketch connecting a line pattern to a possible history,Day 110. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,routine,"separate recorded positions, line strengths and questions before proposing origins",Day 110. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,ripple trace beside a stellar strip with width and gap labels,Day 110. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,E110 Pine and Reed partial mixture and observing log,Day 110. Withhold for the named check.,planned,
+physics,u08-1,,case,day 109 scale poster with 25 million kilometers per centimeter and nested galaxy outlines,Day 111. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,"six-proton neutral atom, joining nuclei and a planet absorbing and emitting radiation",Day 111. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,routine,return separate width and nesting decisions and rebuild a ratio table,Day 111. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,E111 two centimeters for 80 million kilometers and a large star symbol,Day 111. Withhold for the named check.,planned,
+physics,u08-1,,term,luminosity: total energy radiated per unit time,Day 112. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,spectral fingerprint: a characteristic pattern of lines for a species,Day 112. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,absorption line: a dip where material removes light from the beam,Day 112. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,nanometer: one billionth of a meter,Day 112. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,model,drawn spectra and history model with line matches and observed layer distinguished from production,Day 112. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,investigation,"compare a stationary hydrogen graph, a receding test source and independent distance evidence",Day 112. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,routine,compare several features against the rest scale before interpreting motion,Day 112. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,orbiting planet with an inward force and radiation across the gap,Day 112. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,matched luminosities on clear paths beside unequal outputs at fixed distance,Day 112. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,E112 Ash and Elm keys and a resolved binary with opposite line shifts,Day 112. Withhold for the named check.,planned,
+physics,u08-1,,term,stellar core: central region where hydrogen fusion powers the Sun,Day 113. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,radiative region: solar layer where radiation carries energy outward,Day 113. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,solar mass: the mass of the Sun used as a comparison unit,Day 113. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,solar flare: brief outburst associated with magnetic energy release,Day 113. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,sunspot: darker region associated with magnetic activity on the Sun,Day 113. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,term,sunspot cycle: roughly eleven-year repetition in sunspot counts,Day 113. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,model,"solar cutaway with radiation, outer circulation, travel to Earth and later emission",Day 113. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,chemical flame contrasted with joining hydrogen nuclei on paper,Day 113. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,E113 remote Sun-like interior and a cooling dark patch on Earth,Day 113. Withhold for the named check.,planned,
+physics,u08-1,,term,hydrogen-burning lifetime: duration of the core hydrogen fusion phase,Day 114. Unit 8 evidence and modeling.,planned,yes
+physics,u08-1,,model,usable core fuel relative to average use with elapsed solar age inside the full phase,Day 114. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,one complete orbit on a repeating position trace,Day 114. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,invented 0.8 and 2 solar masses with 18 and 1.2 billion years beside the solar estimate,Day 114. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,routine,estimate use per billion years from a given supply and duration,Day 114. Unit 8 evidence and modeling.,planned,
+physics,u08-1,,case,E114 catalog prediction with annual output rising faster than usable fuel,Day 114. Withhold for the named check.,planned,
+physics,u08-2,,term,period of a recurring disturbance,review of physics u06-1. planned only,planned,no
+physics,u08-2,,model,absorption leading to thermal energy in matter,review of physics u07-2. planned only,planned,
+physics,u08-2,,term,particle motion and thermal energy,review of physics u04-1. planned only,planned,no
+physics,u08-2,,term,detector,review of physics u06-2. planned only,planned,no
+physics,u08-2,,routine,individual revisions and a teacher hearing in six seated groups,review of physics u06-3. planned only,planned,
+physics,u08-2,,routine,retain a draft and its written feedback before a second version,review of physics u07-3. planned only,planned,
+physics,u08-2,,routine,claim-evidence-reasoning frame for linking a record to a conclusion,review of physics u07-1. planned only,planned,
+physics,u08-2,,term,mass number,review of chemistry u01-1. planned only,planned,no
+physics,u08-2,,term,ion,review of chemistry u01-1. planned only,planned,no
+physics,u08-2,,investigation,compare a short flare log and high and low intervals across several cycles in a dated multi-century series,Day 115. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,material,flare inset and chronological sunspot chart with separate time scales,Day 115. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,routine,bracket repeated peaks and compare mean activity over equal long windows,Day 115. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,buoy trace showing a complete repeat,Day 115. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,"E115 watch years 6, 18, 28 and 39 and a remaining fuel claim",Day 115. Withhold for the named check.,planned,
+physics,u08-2,,model,solar activity and a separate predicted luminosity trend linked to sustained core energy transport,Day 116. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,new absorbing tile with a labeled energy input,Day 116. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,E116 steady receiver after the outburst with a deleted core arrow,Day 116. Withhold for the named check.,planned,
+physics,u08-2,,term,stellar stage: a phase in a star’s development with particular conditions for nuclear change,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,term,nucleon: a proton or a neutron,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,term,neutron capture: a nucleus takes in a neutron,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,term,neutron star: a compact stellar remnant made mostly of neutrons,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,term,iron group: nuclei near iron in the production model,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,term,heavy nuclei beyond iron in this comparison,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,term,angstrom: one tenth of a nanometer,Day 117. Unit 8 evidence and modeling.,planned,yes
+physics,u08-2,,notation,element name followed by mass number in nucleus panels,Day 117. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,model,branches relating mass and stage to fusion through the iron group and other formation settings,Day 117. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,model,nucleon account using protons plus neutrons across a nuclear change,Day 117. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,warmed block with a change in particle motion,Day 117. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,hydrogen-2 and hydrogen-3 yielding helium-4 and a neutron,Day 117. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,"separate massive-star explosion, neutron-star collision and aging star source notes",Day 117. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,E117 abrupt collision debris compared with gradual loss of enriched gas,Day 117. Withhold for the named check.,planned,
+physics,u08-2,,case,detector input distinguished from inferred stage on a stellar trace,Day 118. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,hydrogen-2 capturing a neutron and a separate pair of hydrogen-2 nuclei yielding helium-3 and a neutron,Day 118. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,E118 reconstruct neutron marks when beryllium splits into identical helium nuclei,Day 118. Withhold for the named check.,planned,
+physics,u08-2,,material,"individual evidence sheet with species keys, stage evidence, lost gas estimates and a nucleus panel",Day 118. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,reserved draft comparing core hydrogen burning and a giant losing carbon-rich and barium-rich gas,Day 118. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,three helium-4 nuclei forming carbon-12 on the individual draft,Day 118. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,routine,check total nucleons separately from the number of outlines,Day 118. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,text,microphone signal explanation as a model for causal writing,review of physics u06-3. planned only,planned,
+physics,u08-2,,case,fresh microphone drawing with a missing causal link,Day 119. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,routine,stagger group hearings within revision and retain one dated four-form communication for later scoring,Day 119. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,case,E119 late massive star ejecting magnesium and a neon-20 plus helium-4 panel,Day 119. Withhold for the named check.,planned,
+physics,u08-3,,term,a planet’s orbit around one star,review of physics u03-2. planned only,planned,no
+physics,u08-3,,term,relation between frequency and energy per photon,review of physics u07-2. planned only,planned,no
+physics,u08-3,,routine,match a measurement to a control,review of physics u07-2. planned only,planned,
+physics,u08-3,,term,system boundary for stored and transferred energy,review of physics u04-2. planned only,planned,no
+physics,u08-3,,term,light-year: distance light travels in one year,review of science-grade-5 u04-4 day 77,planned,no
+physics,u08-3,,term,"galaxy: a very large group of stars, gas and dust, held together by gravity",review of science-grade-8 u04-6 day 102,planned,no
+physics,u08-3,,term,mass ratio,review of chemistry u04-2. planned only,planned,no
+physics,u08-3,,term,redshift: a shift of a pattern toward longer wavelengths,Day 120. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,cosmic expansion: large-scale distances between unbound galaxies grow with time,Day 120. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,rest wavelength: reference wavelength for a source at rest relative to the observer,Day 120. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,investigation,compare calibrated line stretches with distances estimated independently,Day 120. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,model,expanding rows of dots viewed from three reference galaxies,Day 120. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,a fresh orbit placed inside a galaxy outline,Day 120. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,"ranked stretches at 90, 240 and 410 million light-years",Day 120. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,routine,graph stretch rank against an independent distance and check calibration,Day 120. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,"E120 additional 432, 594 and 702 nanometer galaxy features on a trend graph",Day 120. Withhold for the named check.,planned,
+physics,u08-3,,term,cosmic microwave background: radiation left from the hot early universe and cooled by expansion,Day 121. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,foreground: closer emission mixed with the signal of interest,Day 121. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,kelvin: a unit of absolute temperature,Day 121. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,material,all-sky microwave temperature map with signed differences and a mean,Day 121. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,model,expansion stretches the wavelengths of early radiation,Day 121. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,investigation,compare distant sky patches against a single temperature legend and foreground record,Day 121. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,photon energies from two fresh frequency labels,Day 121. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,E121 two contrasting legends for the same four regions around 2.7300 kelvins,Day 121. Withhold for the named check.,planned,
+physics,u08-3,,term,primordial: dating from the early universe,Day 122. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,mass fraction: mass of a part divided by total mass,Day 122. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,"abundance: how much of an element is present, compared here by mass",Day 122. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,term,Big Bang theory: an explanation of expansion from a much hotter and denser early state,Day 122. Unit 8 evidence and modeling.,planned,yes
+physics,u08-3,,notation,plus or minus gives the stated uncertainty about an estimate,Day 122. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,investigation,compare early light-element predictions to an ionized gas region and the present solar surface,Day 122. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,detector test with a matched reference,Day 122. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,field 10 Leo P helium line estimate and derived hydrogen complement,Day 122. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,field 10 solar surface estimates with oscillation evidence and a heavy-element remainder,Day 122. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,routine,identify which fractions are derived before comparing uncertainty intervals,Day 122. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,E122 independent nearly unprocessed clouds with 38 plus or minus 1 percent helium by mass,Day 122. Withhold for the named check.,planned,
+physics,u08-3,,case,spring and load inside one chosen boundary,Day 123. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,model,"consensus diagram linking nuclear products, stellar radiation and three lines of cosmic evidence",Day 123. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,routine,preserve evidence links while boxing one local transfer separately,Day 123. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,stellar radiation absorbed by a local detector with the distance scale questioned,Day 123. Unit 8 evidence and modeling.,planned,
+physics,u08-3,,case,"E123 early light nuclei, later oxygen ejecta and a proposed convection arrow across vacuum",Day 123. Withhold for the named check.,planned,
+physics,u08-4,,term,scientific theory distinguished from a law,review of physics u01-2. planned only,planned,no
+physics,u08-4,,term,measurement resolution,review of physics u01-2. planned only,planned,no
+physics,u08-4,,term,calibration error,review of physics u01-2. planned only,planned,no
+physics,u08-4,,routine,trace reports back to distinguish repetition from a second measurement,review of physics u07-2. planned only,planned,
+physics,u08-4,,routine,qualify a claim by the conditions tested,review of physics u07-3. planned only,planned,
+physics,u08-4,,routine,retain a single formative comparison after revising a causal link,review of physics u07-3. planned only,planned,
+physics,u08-4,,routine,private feedback followed by an independent transfer,review of physics u07-3. planned only,planned,
+physics,u08-4,,model,wave behavior and particle-scale interaction at different scales,review of physics u07-2. planned only,planned,
+physics,u08-4,,routine,claim-evidence-reasoning for an explanation of cosmic evidence,review of physics u07-1. planned only,planned,
+physics,u08-4,,term,convergence: separate kinds of evidence support the same explanation,Day 124. Unit 8 evidence and modeling.,planned,yes
+physics,u08-4,,term,anomaly: a result needing investigation,review of science-grade-5 u01-4 day 12,planned,no
+physics,u08-4,,term,spectral resolution: ability to distinguish nearby wavelength features,Day 124. Unit 8 evidence and modeling.,planned,yes
+physics,u08-4,,case,two summaries connected to a single measurement,Day 124. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,a replot beside an independent abundance analysis and a microwave measurement,Day 124. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,detector redesign to separate possibly blended lines,Day 124. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,text,original near-uniform sky and temperature difference accounts,Day 124. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,routine,sort by independent origin and resolve a conflict with the magnitude of the differences,Day 124. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,E124 dark companion inferred from a sky path and independently timed approach and retreat,Day 124. Withhold for the named check.,planned,
+physics,u08-4,,case,single hallway radio test with a limited claim,Day 125. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,text,rival explanations for a fading source with a separate estimate of changing luminosity,Day 125. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,routine,keep one dated comparison of a repaired distance inference,Day 125. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,E125 atmospheric carbon and redshift-only histories,Day 125. Withhold for the named check.,planned,
+physics,u08-4,,material,clean version of the consensus diagram with spaces for student reasoning,Day 126. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,"item 1 reserved 0.7, 1 and 4 solar masses with solar activity and a separate three-age model prediction",Day 126. Withhold for the named check.,planned,
+physics,u08-4,,case,"item 2 reserved galaxy survey A to C with calibrated stretches, microwave background and abundance uncertainty",Day 126. Withhold for the named check.,planned,
+physics,u08-4,,case,item 3 oxygen in two atmospheres and oxygen-16 plus helium-4 to neon-20,Day 126. Withhold for the named check.,planned,
+physics,u08-4,,routine,join the earlier ten communication points to three new transfers without a second collection,Day 126. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,fresh opening pattern for a private model choice,Day 127. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,R127 atmospheric nitrogen in a core hydrogen-burning star,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,case,R127 equal apparent brightness at luminosities one and four solar units,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,case,R127 reference 350 and 450 nanometers and shifted 353.5 and 454.5,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,case,R127 twice the fuel and eight times the use with a local absorption path,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,case,R127 evolved massive star with two carbon-12 nuclei yielding magnesium-24,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,case,R127 convergence with a 73 to 27 light-element mass comparison,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,routine,private repair with one withheld component followed by a separate readiness record,Day 127. Unit 8 evidence and modeling.,planned,
+physics,u08-4,,case,unit 9 readiness matching fossil-bearing sequences and current coastal separation,Day 127. Withhold for the named check.,planned,
+physics,u08-4,,case,unit 9 readiness rapid slope change and broad slow uplift beside a photograph,Day 127. Withhold for the named check.,planned,
+physics,u09-1,,routine,separate notices from proposed causes before posting questions,review of physics u08-1. planned only. Day 128.,planned,
+physics,u09-1,,routine,question board,review of science-grade-7 u01-2 day 10. Day 128.,planned,
+physics,u09-1,,case,"Atlantic seafloor age contours and trench cross-section model, redrawn",review of science-grade-6 u04-3 day 106. Day 128.,planned,
+physics,u09-1,,term,plate: a large piece of Earth's outer rock layer that moves slowly,review of science-grade-6 u04-2 day 100. Day 128.,planned,no
+physics,u09-1,,term,plate tectonics: model of Earth's moving plates,review of science-grade-6 u04-2 day 100. Day 128.,planned,no
+physics,u09-1,,term,crust: the outer rock layer,review of science-grade-6 u04-2 day 97. Day 128.,planned,no
+physics,u09-1,,model,plate-model,review of science-grade-7 u06-4 day 145. Day 128.,planned,
+physics,u09-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58. Day 128.,planned,no
+physics,u09-1,,model,"four opening sketches for plates, matter cycling, rock cycling and scale-proportion",Day 128.,planned,
+physics,u09-1,,investigation,compare ocean ages toward both margins using the map key and trace a pair,Day 128.,planned,
+physics,u09-1,,case,E128 curved young band turning a corner between older bands,Day 128. Withhold for the named task.,planned,
+physics,u09-1,,case,separated coasts with matching sequences and new separation measurements,review of physics u08-4. planned only. Day 129.,planned,
+physics,u09-1,,case,slide and long regional uplift beside a photograph,review of physics u08-4. planned only. Day 129.,planned,
+physics,u09-1,,investigation,"continent cut-outs fitted by shelf edge, then rock and fossil matches",review of science-grade-6 u04-4 day 109. Day 129.,planned,
+physics,u09-1,,term,reconstruction: a model of a possible earlier arrangement,review of science-grade-6 u04-4 day 109. Day 129.,planned,no
+physics,u09-1,,model,historical plate links and a barrier to movement,review of biology unit 8 (plate-model). planned only. Day 129.,planned,
+physics,u09-1,,model,plate setting for local melting,review of chemistry u03-1. planned only. Day 129.,planned,
+physics,u09-1,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-7 u06-4 day 143. Day 129.,planned,no
+physics,u09-1,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Day 129.,planned,no
+physics,u09-1,,term,weathering: breaking rock material down,review of science-grade-6 u04-5 day 113. Day 129.,planned,no
+physics,u09-1,,term,erosion,review of science-grade-6 u04-5 day 113. Day 129.,planned,no
+physics,u09-1,,term,thermal equilibrium,review of chemistry unit 5 (thermal equilibrium). planned only. Day 129.,planned,no
+physics,u09-1,,term,radioactive decay,review of chemistry unit 8 (radioactive decay). planned only. Day 129.,planned,no
+physics,u09-1,,model,wave reflection at an internal boundary,review of physics u06-2. planned only. Day 129.,planned,
+physics,u09-1,,routine,"align earlier clues separately from dated changes, then compare extent and duration",Day 129.,planned,
+physics,u09-1,,case,"practice on a shoreline fit, a slow plain, a warming buried rock and a reflecting block",Day 129. Use only for practice.,planned,
+physics,u09-1,,case,R129 separated belts and cliff retreat of 18 meters in nine years,Day 129. Withhold for the named task.,planned,
+physics,u09-1,,text,Reading the interior,Day 130.,planned,
+physics,u09-1,,model,returning echo from an internal boundary to a detector,review of physics u06-3. planned only. Day 130.,planned,
+physics,u09-1,,term,seismic wave,review of physics u06-1. planned only. Day 130.,planned,no
+physics,u09-1,,term,mantle: mostly solid rock below the crust that flows slowly,review of science-grade-6 u04-2 day 97. Day 130.,planned,no
+physics,u09-1,,term,"shear wave: vibration across the direction of travel, also called transverse",Day 130.,planned,yes
+physics,u09-1,,term,compressional wave: alternating squeezing and spreading along the path,Day 130.,planned,yes
+physics,u09-1,,term,shadow zone: region lacking a specified direct wave arrival,Day 130.,planned,yes
+physics,u09-1,,term,core: dense central region with a liquid outer and solid inner part,Day 130.,planned,yes
+physics,u09-1,,term,wave conversion: a change of vibration mode at a boundary,Day 130.,planned,yes
+physics,u09-1,,case,Northridge arrivals inside and beyond the shadow zone,Day 130. Use only for practice.,planned,
+physics,u09-1,,case,buried pipe echo and local wave conversion in a solid test sample,Day 130. Use only for practice.,planned,
+physics,u09-1,,investigation,compare arrival coverage with inferred paths and reflection boundaries,Day 130.,planned,
+physics,u09-1,,model,wave evidence map with separate trace marks and inferred paths,Day 130.,planned,
+physics,u09-1,,case,E130 nested Earth reflectors with shear conversion below the second surface,Day 130. Withhold for the named task.,planned,
+physics,u09-1,,routine,distinguish a retelling from independent measurements,review of physics u07-2. planned only. Day 131.,planned,
+physics,u09-1,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53. Day 131.,planned,no
+physics,u09-1,,term,density: mass in a given volume,review of science-grade-7 u01-2 day 7. Day 131.,planned,no
+physics,u09-1,,term,lithosphere: crust and rigid uppermost mantle,Day 131.,planned,yes
+physics,u09-1,,case,"Kola drilling limit, Lovö direction series and compressed rock pulse experiment",Day 131. Use only for practice.,planned,
+physics,u09-1,,case,invented density ordering for rock and compressed iron,Day 131. Use only for practice.,planned,
+physics,u09-1,,routine,"record observation, constraint and gap, then connect a research question to receiver design",Day 131.,planned,
+physics,u09-1,,model,density and state section with a plate brace extending below the crust,Day 131.,planned,
+physics,u09-1,,case,E131 rigid insulating candidate L and flowing conductor in an outer-core test,Day 131. Withhold for the named task.,planned,
+physics,u09-1,,term,convection as energy carried in moving fluid,review of science-grade-6 u03-2 day 58. Day 132.,planned,no
+physics,u09-1,,model,matter circulation carrying energy within part of a star,review of physics u08-1. planned only. Day 132.,planned,
+physics,u09-1,,term,slab: descending part of a plate,Day 132.,planned,yes
+physics,u09-1,,term,mantle convection: slow circulation of mostly solid rock driven by density differences,Day 132.,planned,yes
+physics,u09-1,,case,stirred broth and parallel cuts through a descending plate,Day 132. Use only for practice.,planned,
+physics,u09-1,,investigation,connect trajectories between partial views of a paper block,Day 132.,planned,
+physics,u09-1,,case,E132 oblique return between a front rise and a far right sinking edge,Day 132. Withhold for the named task.,planned,
+physics,u09-1,,model,nuclear change distinguished from rearranging matter without changing nuclei,review of physics u08-2. planned only. Day 133.,planned,
+physics,u09-1,,term,energy transfer,review of science-grade-7 u02-1 day 25. Day 133.,planned,no
+physics,u09-1,,term,radioactive heat: thermal energy supplied by radioactive decay,Day 133.,planned,yes
+physics,u09-1,,model,matter-cycle and energy-transfer sketch with nested mantle and planetary boundaries,Day 133.,planned,
+physics,u09-1,,case,E133 deep radioactive patch with interrupted arrows in a rocky planet,Day 133. Withhold for the named task.,planned,
+physics,u09-2,,text,Changing relief,Day 134.,planned,
+physics,u09-2,,model,identify the recipient after energy leaves a warmer region,review of physics u08-1. planned only. Day 134.,planned,
+physics,u09-2,,term,uplift: land raised where plates meet,review of science-grade-6 u04-3 day 103. Day 134.,planned,no
+physics,u09-2,,term,weathering: breaking rock material down,review of science-grade-6 u04-5 day 113. Day 134.,planned,no
+physics,u09-2,,term,erosion,review of science-grade-6 u04-5 day 113. Day 134.,planned,no
+physics,u09-2,,term,orogeny: mountain building,Day 134.,planned,yes
+physics,u09-2,,term,volcanism: processes including eruption that can add rock to a surface,Day 134.,planned,yes
+physics,u09-2,,term,mass wasting: downhill movement of material under gravity,Day 134.,planned,yes
+physics,u09-2,,case,"bank collapse and regional bending, fractured ledge and transported block",Day 134. Use only for practice.,planned,
+physics,u09-2,,routine,sort by mechanism and mark the first change of location,Day 134.,planned,
+physics,u09-2,,case,E134 exposed island shelf losing blocks at the edge,Day 134. Withhold for the named task.,planned,
+physics,u09-2,,routine,compare equal supplies at different rates of use,review of physics u08-1. planned only. Day 135.,planned,
+physics,u09-2,,term,relief: difference in elevation between high and low points,Day 135.,planned,yes
+physics,u09-2,,term,feedback: a change affects its own subsequent course,Day 135.,planned,yes
+physics,u09-2,,model,stabilizing loop between relief and summit removal above a fixed valley,Day 135.,planned,
+physics,u09-2,,case,growing pile and inland block rising nine millimeters per year,Day 135. Use only for practice.,planned,
+physics,u09-2,,case,E135 plateau after uplift pauses,Day 135. Withhold for the named task.,planned,
+physics,u09-2,,model,compare a brief spike with a sustained trend,review of physics u08-2. planned only. Day 136.,planned,
+physics,u09-2,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-7 u06-4 day 143. Day 136.,planned,no
+physics,u09-2,,term,seamount: mountain rising from the ocean floor,Day 136.,planned,yes
+physics,u09-2,,term,time scale and spatial extent,Day 136.,planned,no
+physics,u09-2,,term,irreversible change: reversing the input does not restore the original arrangement,Day 136.,planned,yes
+physics,u09-2,,model,rock-cycle and scale-proportion sketches with fragment destinations,Day 136.,planned,
+physics,u09-2,,case,inland folded belt and rockfall beside submerged cone and current wear,Day 136. Use only for practice.,planned,
+physics,u09-2,,case,E136 submarine dome channel with displaced sand and fresh fill,Day 136. Withhold for the named task.,planned,
+physics,u09-2,,routine,limit a representation to what it can show,review of physics u07-2. planned only. Day 137.,planned,
+physics,u09-2,,term,convection as energy carried in moving fluid,review of science-grade-6 u03-2 day 58. Day 137.,planned,no
+physics,u09-2,,term,analogue: another system used to represent selected features,Day 137.,planned,yes
+physics,u09-2,,investigation,teacher releases matched colored warm and room-temperature water in separate trays,Day 137.,planned,
+physics,u09-2,,case,"paired release sequence with warm front above control, return unresolved",Day 137. Use only for practice.,planned,
+physics,u09-2,,model,paired front log and revised solid flow sketch with predicted return marked,Day 137.,planned,
+physics,u09-2,,case,E137 clocked syrup circuit,Day 137. Withhold for the named task.,planned,
+physics,u09-3,,model,speed as distance traveled per elapsed time,review of physics u06-1. planned only. Day 138.,planned,
+physics,u09-3,,model,data-graph with labeled slope triangle,review of physics u01-1. planned only. Day 138.,planned,
+physics,u09-3,,term,"ridge: a raised chain, trench: a long narrow low feature of the seafloor",review of science-grade-6 u04-3 day 106. Day 138.,planned,no
+physics,u09-3,,term,seafloor spreading: new ocean floor forms and moves away from a ridge,review of science-grade-6 u04-3 day 106. Day 138.,planned,no
+physics,u09-3,,term,rate: change in a measurement each year,review of science-grade-6 u04-3 day 103. Day 138.,planned,no
+physics,u09-3,,term,mid-ocean ridge: underwater mountain chain where new ocean floor forms,Day 138.,planned,yes
+physics,u09-3,,notation,kilometers per million years and centimeters per year for motion away from a ridge,Day 138.,planned,
+physics,u09-3,,routine,fit age vertically against distance and invert the slope to find mean outward speed,Day 138.,planned,
+physics,u09-3,,case,"retrieval distances 50, 150 and 250 kilometers and two practice flanks sampled every 60 kilometers",Day 138. Use only for practice.,planned,
+physics,u09-3,,investigation,compare hand fits from age samples with the interpreted Atlantic contours,Day 138.,planned,
+physics,u09-3,,case,"E138 west and east segments with cropped endpoints, unequal mean speeds",Day 138. Withhold for the named task.,planned,
+physics,u09-3,,text,Ages and movement,Day 139.,planned,
+physics,u09-3,,routine,locate what was actually sampled,review of physics u07-2. planned only. Day 139.,planned,
+physics,u09-3,,term,oceanic crust: crust beneath ocean basins,Day 139.,planned,yes
+physics,u09-3,,term,continental crust: crust of continents including submerged margins,Day 139.,planned,yes
+physics,u09-3,,term,craton: old stable continental interior,Day 139.,planned,yes
+physics,u09-3,,term,intrusion: rock formed when magma solidifies within older rock,Day 139.,planned,yes
+physics,u09-3,,case,Canadian Shield and Appalachian bedrock classes beside Atlantic contours,Day 139. Use only for practice.,planned,
+physics,u09-3,,case,"lake report, covered basement section and younger body in old rock",Day 139. Use only for practice.,planned,
+physics,u09-3,,model,evidence map showing surface age classes and gaps in basement coverage,Day 139.,planned,
+physics,u09-3,,case,E139 outlying old window after younger land belt,Day 139. Withhold for the named task.,planned,
+physics,u09-3,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126. Day 140.,planned,
+physics,u09-3,,routine,supply the reason missing between a claim and a record,review of physics u07-3. planned only. Day 140.,planned,
+physics,u09-3,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Day 140.,planned,no
+physics,u09-3,,investigation,compare common-frame horizontal changes against uncertainty and test a resurfacing account,Day 140.,planned,
+physics,u09-3,,case,"BEMT and SBCC paired station records, invented eastward component fallback",Day 140. Use only for practice.,planned,
+physics,u09-3,,case,E140 stopped separation rival with historical offsets and stable marker surveys,Day 140. Withhold for the named task.,planned,
+physics,u09-3,,model,follow a change in nuclear identity,review of physics u08-2. planned only. Day 141.,planned,
+physics,u09-3,,term,half-life,review of chemistry unit 8 (half-life). planned only. Day 141.,planned,no
+physics,u09-3,,term,radioactive decay,review of chemistry unit 8 (radioactive decay). planned only. Day 141.,planned,no
+physics,u09-3,,term,radiometric age: elapsed time inferred from radioactive decay since closure,Day 141.,planned,yes
+physics,u09-3,,term,closure: the mineral stops exchanging relevant parent and daughter material,Day 141.,planned,yes
+physics,u09-3,,model,dated plate history with closure and movement kept distinct,Day 141.,planned,
+physics,u09-3,,case,practice on parent amounts and a cover deposited after movement,Day 141. Use only for practice.,planned,
+physics,u09-3,,case,E141 ridge lava with an eighth remaining and a conflicting birth date,Day 141. Withhold for the named task.,planned,
+physics,u09-4,,routine,test an account against separate lines of evidence,review of physics u08-4. planned only. Day 142.,planned,
+physics,u09-4,,text,"Ages and movement, closing paragraph",Day 142.,planned,
+physics,u09-4,,routine,audit one arrow at a time before joining the board model,Day 142.,planned,
+physics,u09-4,,model,"consensus interior, cycling, relief and crust-age account of the Atlantic pattern",Day 142.,planned,
+physics,u09-4,,case,E142 route to a sinking edge with a steepening neighboring belt,Day 142. Withhold for the named task.,planned,
+physics,u09-4,,case,"item 1 Survey R reflections, conversion and added receiver prediction",Day 143. Withhold for the named task.,planned,
+physics,u09-4,,case,"item 2 Survey R compressed material, field and drilling cards with plume comparison",Day 143. Withhold for the named task.,planned,
+physics,u09-4,,case,"item 3 rising coastal belt, storm, submarine construction and slump",Day 144. Withhold for the named task.,planned,
+physics,u09-4,,case,"item 4 symmetric transect, continental intrusion, mineral and measured separation",Day 144. Withhold for the named task.,planned,
+physics,u09-4,,routine,narrow a claim to the observed site and repair one private priority,review of physics u07-3. planned only. Day 145.,planned,
+physics,u09-4,,term,"relative age: older and younger from position, dates from separate evidence",review of science-grade-6 u04-4 day 110. Day 145.,planned,no
+physics,u09-4,,term,geologic time scale: organizes Earth history using rock and fossil evidence,review of science-grade-6 u04-4 day 110. Day 145.,planned,no
+physics,u09-4,,case,"R145 rigid lid, circulating wax, tilted upland and closed sample retries",Day 145. Withhold for the named task.,planned,
+physics,u09-4,,case,"R145 alternate prompts on weak echo, underwater bank, old outer block and converging markers",Day 145. Withhold for the named task.,planned,
+physics,u09-4,,case,unit 10 readiness P Q R fossil layers and later crack,Day 145. Withhold for the named task.,planned,
+physics,u09-4,,case,unit 10 readiness tilted layers and an erosional gap,Day 145. Withhold for the named task.,planned,
+physics,u10-1,,routine,question board,review of science-grade-7 u01-2 day 10.,planned,
+physics,u10-1,,term,layer order: lower formed earlier in an undisturbed column,review of science-grade-6 u04-1 day 93.,planned,no
+physics,u10-1,,term,"relative age: older and younger from position, dates from separate evidence",review of science-grade-6 u04-4 day 110.,planned,no
+physics,u10-1,,term,geologic time scale: organizes Earth history using rock and fossil evidence,review of science-grade-6 u04-4 day 110.,planned,no
+physics,u10-1,,term,crystallization: crystals grow as melted rock cools to solid,review of science-grade-6 u04-3 day 105.,planned,no
+physics,u10-1,,term,disk,review of science-grade-8 u04-6 day 101.,planned,no
+physics,u10-1,,term,galaxy,review of science-grade-8 u04-6 day 102.,planned,no
+physics,u10-1,,term,plate: a large piece of Earth's outer rock layer that moves slowly,review of science-grade-6 u04-2 day 100.,planned,no
+physics,u10-1,,term,crust: the outer rock layer,review of science-grade-6 u04-2 day 97.,planned,no
+physics,u10-1,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94.,planned,no
+physics,u10-1,,term,weathering: breaking rock material down,review of science-grade-6 u04-5 day 113.,planned,no
+physics,u10-1,,term,erosion,review of science-grade-6 u04-5 day 113.,planned,no
+physics,u10-1,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-7 u06-4 day 143.,planned,no
+physics,u10-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58.,planned,no
+physics,u10-1,,model,plate-model,review of science-grade-7 u06-4 day 145.,planned,
+physics,u10-1,,term,density: mass in a given volume,review of science-grade-7 u01-2 day 7.,planned,no
+physics,u10-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123.,planned,no
+physics,u10-1,,term,magma and lava,review of science-grade-6 u04-3 day 105.,planned,no
+physics,u10-1,,term,half-life in a sequence of remaining fractions,review of chemistry unit 8 (half-life). planned only.,planned,no
+physics,u10-1,,term,parent changes into daughter during radioactive decay,review of chemistry unit 8 (radioactive decay). planned only.,planned,no
+physics,u10-1,,case,Atlantic bands as a reminder of a pattern in the age record,review of physics u09-1. planned only.,planned,
+physics,u10-1,,model,earth-sun-moon with the inward pull indicated on a planet path,review of physics u03-2. planned only.,planned,
+physics,u10-1,,model,nested size comparison from a moon to a galaxy,review of physics u08-1. planned only.,planned,
+physics,u10-1,,model,cycling matter and plates with a path below the surface,review of physics u09-1. planned only.,planned,
+physics,u10-1,,model,rock changes and scale-proportion with a destination for removed material,review of physics u09-2. planned only.,planned,
+physics,u10-1,,model,renewal of ocean floor and the age pattern it leaves,review of physics u09-3. planned only.,planned,
+physics,u10-1,,term,closure and the event a radiometric age can date,review of physics u09-3. planned only.,planned,no
+physics,u10-1,,routine,apply one physical law to observations at widely separated times,review of physics u08-4. planned only.,planned,
+physics,u10-1,,routine,act on the two independent ordering and missing-time cues,review of physics u09-4. planned only.,planned,
+physics,u10-1,,term,meteorite: material from space that survives passage to the ground,Day 146. Distinguish its fall from the age of a component.,planned,yes
+physics,u10-1,,term,inclusion: a piece enclosed in other material,Day 146. Date the included material.,planned,yes
+physics,u10-1,,term,alteration: a later change in material that can form new minerals,Day 146. Murchison carbonate.,planned,yes
+physics,u10-1,,term,basalt: rock that forms as a particular kind of lava cools,Day 146. Lunar example.,planned,yes
+physics,u10-1,,term,zircon: a mineral whose crystals can preserve an early date,Day 146. Earth sample.,planned,yes
+physics,u10-1,,term,radiometric dating: using radioactive decay to infer time since a dated system closed,Days 148 and 149.,planned,yes
+physics,u10-1,,term,minimum age: the youngest age consistent with the evidence,Day 148. A surviving grain.,planned,yes
+physics,u10-1,,term,accretion: growth by gathering material,Day 150. Disk model.,planned,yes
+physics,u10-1,,term,differentiation: separation into layers of different density,Day 150. Early heated Earth.,planned,yes
+physics,u10-1,,term,asteroid: a small rocky or metallic body orbiting the Sun,Day 150. Compare sizes and materials.,planned,yes
+physics,u10-1,,term,impact crater: a hollow made by a collision,Day 150. Preview the surface comparison.,planned,yes
+physics,u10-1,,term,solar system formation around 4.6 billion years ago,Days 146 and 150. Compare the Earth estimate with early materials.,planned,no
+physics,u10-1,,model,initial hand timeline separating body history from dated events,Day 146. Add a gap on day 148.,planned,
+physics,u10-1,,model,drawn formation timeline with sample events and a possible growth stage,Days 149 and 150.,planned,
+physics,u10-1,,model,"disk with differences in solid material, growth and retention",Day 150. Connect size and composition to accretion.,planned,
+physics,u10-1,,text,"What Ages Record, Curio Class version 1",Days 148 and 149. Original reading paired with graph and source details.,planned,
+physics,u10-1,,routine,"separate fall year, age, material, possible event and uncertainty before ordering",Days 146 and 149.,planned,
+physics,u10-1,,routine,track parent lost beside fraction left at each equal interval,Days 147 and 149. Forward comparison only.,planned,
+physics,u10-1,,case,Allende inclusions and Murchison carbonates beside the shared 1969 fall year,Days 146 and 149. Different minerals and different clocks.,planned,
+physics,u10-1,,case,"highland sample 60025, younger lunar basalt, Acasta rock and Earth zircon",Days 146 to 149. Preserve sample identity.,planned,
+physics,u10-1,,case,new curved band map with observed and inferred entries,Day 146. Retrieval.,planned,
+physics,u10-1,,case,"E146 crystal center, outer band and museum receipt",Invented for practice. Reserve for the exit.,planned,
+physics,u10-1,,case,"paper beds with a cut, a missing strip and an incomplete volcanic sequence",Day 147. Invented for practice.,planned,
+physics,u10-1,,case,E147 shell fragments in mud with a filled channel,Invented for practice. Exit only.,planned,
+physics,u10-1,,case,new cliff transport and separate rock and plate process sketches,Day 148. Invented for practice.,planned,
+physics,u10-1,,case,E148 river grains and offshore sinking sediment beside a meteorite,Invented for practice. Exit only.,planned,
+physics,u10-1,,case,960 through 120 parent series at nine-million-year intervals,Day 149. Invented for practice.,planned,
+physics,u10-1,,case,E149 West basalt range and Ridge fragments within that range,"Exit only. Lunar sample reports for sites 11 and 16, aliases on slip.",planned,
+physics,u10-1,,case,equal volumes of unequal mass and a hotter disk region with fewer solids,Day 150. Separate practice examples.,planned,
+physics,u10-1,,case,"E150 metal-rich inner planet, small moon and large icy planet",Invented for practice. Exit only.,planned,
+physics,u10-2,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71.,planned,
+physics,u10-2,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8.,planned,no
+physics,u10-2,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126.,planned,
+physics,u10-2,,term,anomaly: a result needing investigation,review of science-grade-5 u01-4 day 12.,planned,no
+physics,u10-2,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",review of science-grade-7 u06-4 day 145.,planned,
+physics,u10-2,,investigation,what a tabletop water comparison can represent about mantle flow,review of physics u09-2. planned only.,planned,
+physics,u10-2,,model,interior heat source and a path for circulating matter,review of physics u09-1. planned only.,planned,
+physics,u10-2,,model,local contrast that breaks a simple age pattern in continental belts,review of physics u09-3. planned only.,planned,
+physics,u10-2,,term,"theory, explanation supported by independent tests, distinguished from a law",review of physics u08-4. planned only.,planned,no
+physics,u10-2,,routine,test whether apparently separate reports rely on one observation,review of physics u08-4. planned only.,planned,
+physics,u10-2,,routine,use private feedback to repair one link and apply it to a fresh case,review of physics u09-4. planned only.,planned,
+physics,u10-2,,term,counterclaim considered on its strongest evidence,review of physics u07-3. planned only.,planned,no
+physics,u10-2,,term,measurement step and possible calibration error,review of physics u01-2. planned only.,planned,no
+physics,u10-2,,model,extend the dated event tracks with surface changes and confidence in each link,review of physics u10-1. planned only.,planned,
+physics,u10-2,,term,impact crater and the original edge needed for a later cut,review of physics u10-1. planned only.,planned,no
+physics,u10-2,,routine,compare fractions left with amounts lost in successive halvings,review of physics u10-1. planned only.,planned,
+physics,u10-2,,case,"earlier meteorite, Earth and lunar samples revisited for a written argument",review of physics u10-1. planned only.,planned,
+physics,u10-2,,term,exposure time: how long a surface has been open to new impacts,Day 151. Compare areas under matched conditions.,planned,yes
+physics,u10-2,,term,resurfacing: covering or replacing an older surface,Days 151 and 152.,planned,yes
+physics,u10-2,,term,secondary impact: another impact made by material thrown out by the first,Day 151. Count limitation.,planned,yes
+physics,u10-2,,term,impact melt: material melted by the energy of a collision,Before the day 155 exit. Distinguish melting from solidification.,planned,yes
+physics,u10-2,,term,saturation: new craters can erase earlier marks as fast as new ones appear,Day 152. Counting limitation.,planned,no
+physics,u10-2,,term,crater calibration against independent dates,Day 152. Relative exposure versus numerical age.,planned,no
+physics,u10-2,,investigation,alternate two smooth spheres at one low height over damp sand for three trials apiece,Day 151. Teacher demonstration with shared rim readings.,planned,
+physics,u10-2,,material,drawn crater-count grid with a scale bar and diameter band,Day 151. Use a center list if the printed scale fails.,planned,
+physics,u10-2,,routine,flag failed readings and keep the full invented series apart from the measured one,Day 151. Use the same comparison on either path.,planned,
+physics,u10-2,,routine,"mark centers once in equal squares and check detection, size and preservation before comparing",Day 151. Retain unclear rims separately.,planned,
+physics,u10-2,,model,surface track linking a buried edge and relative exposure to a longer body history,Days 151 and 152.,planned,
+physics,u10-2,,model,"growth, heating, density separation, cooling and later record loss supported by independent clues",Days 152 and 153. Revise specific links.,planned,
+physics,u10-2,,routine,keep one unscored comparison with the revised counterargument for both later checks,Day 153 or folded day 152. No second collection.,planned,
+physics,u10-2,,text,Reed and Lake on removal versus incomplete coverage,Day 153. Original accounts invented for practice.,planned,
+physics,u10-2,,case,"damp bed widths 26, 28, 27 and 53, 55, 54 millimeters",Day 151 fallback only. Invented for practice.,planned,
+physics,u10-2,,case,equal lunar squares in Tranquillitatis and the highlands with a three to six kilometer band,Day 151. Field 10 mosaic and matched record list.,planned,
+physics,u10-2,,case,E151 unequal northern and southern belts with 36 and 27 craters,Invented for practice. Exit only.,planned,
+physics,u10-2,,case,new planetary heating sketch and objection that one disk should produce identical bodies,Day 152. Practice.,planned,
+physics,u10-2,,case,E152 flow cooling between pits L and T with an undated dense center,Invented for practice. Exit only.,planned,
+physics,u10-2,,case,"two reports, limited search area, moved fragments and a confirmed early crust grain",Day 153. Invented for practice.,planned,
+physics,u10-2,,case,E153 Oak and Pine on pale and dark grains after heating,Invented for practice. Exit only.,planned,
+physics,u10-2,,case,"item 1 ancient components, zircon and younger rocks, composition cards and Martian plains with separate cut rims",Day 154. Invented for practice. Assessment only.,planned,
+physics,u10-2,,case,item 2 closed mineral with twelve-million-year half-life and anomalous older mineral,Day 154. Invented for practice. Assessment only.,planned,
+physics,u10-2,,case,new belt exception and private revision of an age claim,Day 155. Invented for practice.,planned,
+physics,u10-2,,case,"parallel vein, two metal-rich fragments, 352 to 22 parents or east and west cooling order",Day 155. Invented for practice. Withhold for individual retry.,planned,
+physics,u10-2,,case,"E155 original asteroid crust, impact melt and cutting crater",Day 155. Invented for practice. Fresh exit only.,planned,
