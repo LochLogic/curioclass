@@ -1,0 +1,33 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,1,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+2,3,s01-X2,Teach,1,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+3,4,s01-X3,Warm-up,1,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+4,5,s01-X4,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+5,6,s01-X5,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+6,7,s01-X6,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+7,8,s01-X7,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+8,9,s01-X8 s01-T8,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+9,10,s01-X9,own,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+10,11,s01-X10,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+11,12,s01-X11,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+12,13,s01-X12,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+13,14,s01-X13,Warm-up,1,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+15,16,s01-X15,own,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+16,17,s01-X16,Warm-up,1,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+17,18,s01-X17,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+18,19,s01-X18,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+19,20,s01-X19,own,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+20,21,s01-X20,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+21,22,s01-X21,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+22,23,s01-X22,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+23,24,s01-X23,Warm-up,5,,Private return at opening or after readiness. Use the independent group for any remaining repair.
+2,3,s01-R1a s01-R1b s01-R2a s01-R2b s01-R2c,Teach,4,,Return with X2. Compare strip reach and save angle needs for day 20.
+3,4,s01-R3a s01-R3b s01-R3c s01-R3d s01-R4a s01-R4b,Warm-up,1,,Return with X3. Save motion needs for day 10.
+3,10,motion reminder,Warm-up,5,,"Fold, turn or translate and retry."
+2,20,angle reminder,Warm-up,5,,"Partition, slide and retry."
+14,15,s01-M1a s01-M1b s01-M1c s01-M2a s01-M2b s01-M2c s01-M2d s01-M2e s01-M2f s01-M2g,Warm-up,5,,Return mid-unit work with written feedback. Withhold keys until completion.
+14,16,mid-unit work,Warm-up,5,,Revise before scoring. Diagnostic excluded.
+16,17,mid-unit scores,Warm-up,1,,Return privately.
+24,26,s01-X24,Return,1,,Return wall model with written feedback. Revise without a score.
+25,26,s01-E1a s01-E1b s01-E1c s01-E1d s01-E1e s01-E1f s01-E1g s01-E2a s01-E2b s01-E2c s01-E2d s01-E2e s01-E2f s01-E2g s01-E3a s01-E3b s01-E3c s01-E4a s01-E4b s01-E4c s01-E4d s01-E4e s01-E5a s01-E5b s01-E5c s01-E5d s01-E6a s01-E6b s01-E6c s01-E7a s01-E7b s01-E7c s01-E7d s01-E8a s01-E8b s01-E8c s01-E8d s01-E8e s01-E9 s01-E10 s01-E11,Return,4,,Return end work with written feedback. Revise in groups before scoring. No wall score.
+26,27,s01-X26a s01-X26b s01-X26c s01-X26d s01-N1 s01-N2 end scores,Warm-up,1,,Return transfer and readiness privately. Route congruence now and cylinder on day 43.
