@@ -7,7 +7,7 @@ version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
 teacher_note: Keep this page. Fold the work under before the check.
 ---
-# My self-check
+# My message checklist
 
 Can a reader find my choice? □
 
