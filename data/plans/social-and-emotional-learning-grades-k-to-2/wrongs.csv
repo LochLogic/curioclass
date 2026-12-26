@@ -451,3 +451,16 @@ s08-P76-5,Gives only a preference.,,,G,Look for another worker using the chosen 
 s08-P76-6,Shelves the empty box and leaves the pieces out.,,,x,Look for gathering the pieces before shelving the box.
 s08-P76-7,Names both jobs without choosing.,,,x,Accept any clear choice of one job.
 s08-P77-3,Points only to the speaker.,,,x,Look for the next mark after the comment.
+sC-E811,Starts waving in the gap before the ending.,,,R,Mark a linked idea separately.
+sC-E811,Waits and then talks about lunch.,,,L,Misses the proposal.
+sC-E812,You were great!,,,S,No particular action in the scene.
+sC-E813,Stop. I choose to leave them.,,,T,No possible next event.
+sC-E813,Stop. They could all fall.,,,U,No decision follows.
+sC-E813,"Pushes, then predicts a fall and decides to stop.",,,V,No pause before acting.
+sC-P82-1,Signals during the gap.,,,R,Wait through the complete message.
+sC-X82a,Mimes sneezing before the last word.,,,R,The suggestion is still going.
+sC-X82a,Waits and tells about a truck.,,,L,Changes the subject.
+sC-X82b,Nice!,,,S,The message does not identify the helpful move.
+sC-X82c,Stop. Go around.,,,T,Skips thinking ahead.
+sC-X82c,Stop. The sun might disappear.,,,U,Does not choose a move.
+sC-X82c,Mops first and then thinks about losing the picture.,,,V,Does not pause first.
