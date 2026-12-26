@@ -1,0 +1,98 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,own,5,B,Return in Warm-up. Model for all in Together. Coach during five independent report minutes.
+1,2,s01-X1b,own,0,H,Return in Warm-up. Model for all in Together. Coach during five independent report minutes.
+2,3,s01-X2a,Warm-up,3,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
+2,3,s01-X2b,Warm-up,0,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
+2,3,s01-X2c,Warm-up,0,E,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
+3,4,s01-X3,settle,3,I,"Private note before assessment. Put notebook away. After sharing on day 5, use the first two repair minutes for any outstanding finding or credit correction with the note and original source, even when an assessment miss determines the retry."
+4,5,s01-E1,repair,4,A,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For Q1 repair A with a question word or C with the three-way sort. Require a fresh researchable builder question for either. For L compare duplicate gate questions in job 1, replace one independently in the first two solo minutes and check both facts. Give s01-X5j for a different builder question."
+4,5,s01-E2,repair,0,B,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
+4,5,s01-E3,repair,0,D,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
+4,5,s01-E4,repair,0,E,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S1 (remembered count), give s01-X5g for E or F."
+4,5,s01-E5,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S2 (height), give s01-X5h for F or G."
+4,5,s01-E6,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S3 (future spin), give s01-X5f for C or G. Use future marbles for this chance sort only."
+4,5,s01-E7,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S4 (show year), give s01-X5h for F or G."
+5,6,s01-X5a,Warm-up,1,A,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5b,Warm-up,0,A,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5c,Warm-up,0,B,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5d,Warm-up,0,H,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5e,Warm-up,0,D,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5f,Warm-up,0,C,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5g,Warm-up,0,E,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5h,Warm-up,0,F,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+5,6,s01-X5i,Warm-up,0,I,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+6,7,s02-X6,own,5,K,Return at opening. Rehearse page care.
+7,8,s02-X7,record,5,A,Return both papers at opening. Repair meaning in the last five minutes of independent record work.
+8,9,s02-X8,Warm-up,5,B,"Return, rerun and correct. Coach during independent work. Omit this slip if day 9 is lost."
+9,10,s02-X9,Warm-up,2,I,"Return and repair privately. If day 9 is lost, give this slip on day 8 instead of s02-X8 and return it on day 10 in this same slot."
+10,11,s02-X10,settle,3,L,Private feedback only. Return record for revision on day 12.
+11,12,s02-E1,repair,3,A,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+11,12,s02-E2,repair,0,E,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+11,12,s02-E3,repair,0,F,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+11,12,s02-E4,repair,0,G,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+11,12,s02-E5a,repair,0,H,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+11,12,s02-E5b,repair,0,I,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+11,12,s02-E6,repair,0,J,One packet return. Each six-minute group includes two minutes of practice and four of revision. Repeat both moves in four optional minutes. Use ten minutes alone on fresh garden tasks.
+12,13,s02-X12a,Set-up,0,A,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12b,Set-up,0,C,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12c,Set-up,0,D,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12d,Set-up,0,E,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12e,Set-up,0,F,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12f,Set-up,0,G,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12g,Set-up,0,H,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12h,Set-up,0,I,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12i,Set-up,0,J,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12j,Set-up,0,L,File privately before day 13. Carry original counts only. Revisit on day 14.
+7,8,title response,lookup,5,,Return both papers at opening. Begin tracing in Warm-up. Use the first five minutes of Together for the whole-class code check and targeted lookup repair while ready pairs test one search and trade title lookups. Demonstrate to everyone if more than a third missed.
+10,12,inquiry notebook,repair,0,L,"Return the notebook and selected source sheet with the check. For L, partners point to supporting evidence on the credited passage before revision."
+5,6,s01-X5j,Warm-up,0,L,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+13,14,sC-E13a,Warm-up,2,A,Two minutes together to return both sheets. Revise by need. Unit 2 takes priority.
+13,14,sC-E13b,Warm-up,0,B,Two minutes together to return both sheets. Revise by need. Unit 2 takes priority.
+13,14,sC-E13c,Warm-up,0,D,Two minutes together to return both sheets. Revise by need. Unit 2 takes priority.
+13,14,sC-E13d,Warm-up,0,G,Two minutes together to return both sheets. Revise by need. Unit 2 takes priority.
+13,14,sC-E13e,Warm-up,0,C,Two minutes together to return both sheets. Revise by need. Unit 2 takes priority.
+13,14,sC-E13f,Warm-up,0,E,Two minutes together to return both sheets. Revise by need. Unit 2 takes priority.
+14,15,sC-B14-1,Warm-up,0,L,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-2,Warm-up,0,B,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-3,Warm-up,0,H,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-4,Warm-up,0,D,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-5,Warm-up,0,F,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-6,Warm-up,0,E,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-7,Warm-up,0,C,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-8,Warm-up,0,B,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-9,Warm-up,0,C,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-10,Warm-up,0,D,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-11,Warm-up,0,E,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-12,Warm-up,0,F,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-13,Warm-up,0,G,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-14,Warm-up,0,H,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-15,Warm-up,0,I,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-B14-16,Warm-up,0,J,One slip per child. Return privately in the first minute with the assigned case. Use the matching unit meaning.
+14,15,sC-X14,Warm-up,1,,One shared minute for the 16 alternatives. Return one reply per child with its job number. Use the assigned case for the error and coach during the first five minutes of On your own.
+15,16,s03-X15,Warm-up,1,A,Check the marked clue. Coach for five minutes during On your own.
+16,17,s03-X16,Warm-up,1,H,Check the heading privately. Coach for five minutes during On your own.
+17,18,s03-X17,Warm-up,3,H,Return and correct privately. Use the extended sort schedule if needed.
+18,19,s03-X18,Set-up,2,G,Read private feedback and close folders before the check.
+19,20,s03-E1a,Groups,4,A,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E1b,Groups,0,B,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E1c,Groups,0,C,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E2a,Groups,0,D,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E2b,Groups,0,E,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E2c,Groups,0,D,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E3,Groups,0,F,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E4,Groups,0,G,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E5a,Groups,0,I,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E5b,Groups,0,H,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E5c,Groups,0,J,One packet return. Repair in parallel for six minutes and revise for eight.
+19,20,s03-E5d,Groups,0,K,One packet return. Repair in parallel for six minutes and revise for eight.
+20,21,s03-X20a,Warm-up,0,A,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20b,Warm-up,0,B,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20c,Warm-up,0,C,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20d,Warm-up,0,D,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20e,Warm-up,0,E,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20f,Warm-up,0,F,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20g,Warm-up,0,G,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20h,Warm-up,0,H,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20i,Warm-up,0,I,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20j,Warm-up,0,J,Return privately in the folder before day 21. One assigned row only.
+20,21,s03-X20k,Warm-up,0,K,Return privately in the folder before day 21. One assigned row only.
