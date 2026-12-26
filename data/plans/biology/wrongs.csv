@@ -1,0 +1,65 @@
+item_id,shown,compute,value,error,note
+s01-R1,The stomach contains the digestive system.,,,A,Anticipated. Apply only for this misconception.
+s01-X1,The gut supplies all muscle cells directly.,,,B,Anticipated. Apply only for this misconception.
+s01-R3,The intestine sends nutrients straight to each cell.,,,B,Anticipated. Apply only for this misconception.
+s01-X2,The jet organ contains the nervous system.,,,A,Anticipated. Apply only for this misconception.
+s01-X3,The intestine delivers both directly to every fan cell.,,,B,Anticipated. Apply only for this misconception.
+s01-X4,One final image proves recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X5,Plot just the last 32 to show everyone recovered.,,,F,Anticipated. Apply only for this misconception.
+s01-X6,Only the last reading matters for recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X7,Use just one final reading to establish recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X8,Remove the final observation because it spoils the prediction.,,,G,Anticipated. Apply only for this misconception.
+s01-X9,Regulation failed because the readings differ.,,,C,Anticipated. Apply only for this misconception.
+s01-X10,Both are positive because they help.,,,D,Anticipated. Apply only for this misconception.
+s01-X11,The balance organ contains the nervous system.,,,A,Anticipated. Apply only for this misconception.
+s01-E1,The lung contains the respiratory system.,,,A,Anticipated. Apply only for this misconception.
+s01-E1,The intestine delivers directly to the calf.,,,B,Anticipated. Apply only for this misconception.
+s01-E2,Only identical temperatures count.,,,C,Anticipated. Apply only for this misconception.
+s01-E2,Positive means helpful.,,,D,Anticipated. Apply only for this misconception.
+s01-E2,One reading establishes recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-E3,Erase 58.,,,G,Anticipated. Apply only for this misconception.
+s01-E3,Keep only the last count to prove recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X13a,The pump contains that system.,,,A,Anticipated. Apply only for this misconception.
+s01-X13a,The gut delivers directly to all pad cells.,,,B,Anticipated. Apply only for this misconception.
+s01-X13b,Positive means good for the colony.,,,D,Anticipated. Apply only for this misconception.
+s01-X13c,Every value must match.,,,C,Anticipated. Apply only for this misconception.
+s01-X13d,That one count establishes recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X13d,A falling pulse alone proves the mechanism.,,,E,Anticipated. Apply only for this misconception.
+s01-X13e,Delete the larger count.,,,G,Anticipated. Apply only for this misconception.
+s01-P1-1,Time runs up the left axis.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P1-2,The pulse graph proves how feedback works.,,,E,Anticipated response. Check the reasoning before giving feedback.
+s01-P1-3,The whole nervous system sits inside the eye.,,,A,Anticipated response. Check the reasoning before giving feedback.
+s01-P2-1,The heart holds the circulatory system.,,,A,Anticipated response. Check the reasoning before giving feedback.
+s01-P2-2,Smooth muscle springs back when pressure falls.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P2-3,Nutrients go directly from the intestine to distant cells.,,,B,Anticipated response. Check the reasoning before giving feedback.
+s01-P3-1,The heart contains the system.,,,A,Anticipated response. Check the reasoning before giving feedback.
+s01-P3-2,The lining delivers water straight to every cell.,,,B,Anticipated response. Check the reasoning before giving feedback.
+s01-P3-3,The intestine delivers water straight to the arm cells.,,,B,Anticipated response. Check the reasoning before giving feedback.
+s01-P4-1,The gut sends water directly to all tissues.,,,B,Anticipated response. Check the reasoning before giving feedback.
+s01-P4-2,Returning pulse proves internal regulation.,,,E,Anticipated response. Check the reasoning before giving feedback.
+s01-P4-3,One final count establishes recovery.,,,F,Anticipated response. Check the reasoning before giving feedback.
+s01-P5-1,A lone late count proves recovery.,,,F,Anticipated response. Check the reasoning before giving feedback.
+s01-P5-2,Count 40 in both touching intervals.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P5-3,Omit an isolated value to smooth the bars.,,,G,Anticipated response. Check the reasoning before giving feedback.
+s01-P5-4,I will decide after seeing the last reading.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P6-1,Begin whenever the count is easiest.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P6-2,The push is equal so the responses must match.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P6-3,Only the last position matters for recovery.,,,F,Anticipated response. Check the reasoning before giving feedback.
+s01-P7-1,"Late, in beats.",,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P7-2,Every change is still visible.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P7-3,Drop the field that looks different.,,,G,Anticipated response. Check the reasoning before giving feedback.
+s01-P8-1,I can measure a fraction of a pore.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P8-2,The two large pushes change both.,,,x,Anticipated response. Check the reasoning before giving feedback.
+s01-P8-3,My pulse graph proves internal feedback.,,,E,Anticipated response. Check the reasoning before giving feedback.
+s01-P9-1,Hide the unexpected observation.,,,G,Anticipated response. Check the reasoning before giving feedback.
+s01-P9-2,The wrist pattern shows the entire mechanism.,,,E,Anticipated response. Check the reasoning before giving feedback.
+s01-P9-3,Any change at all rules out regulation.,,,C,Anticipated response. Check the reasoning before giving feedback.
+s01-P10-1,A range rules out stability.,,,C,Anticipated response. Check the reasoning before giving feedback.
+s01-P10-2,Positive means helpful.,,,D,Anticipated response. Check the reasoning before giving feedback.
+s01-P10-3,The loop is positive just because a plug helps.,,,D,Anticipated response. Check the reasoning before giving feedback.
+s01-P11-1,The loop is positive because it helps the stem.,,,D,Anticipated response. Check the reasoning before giving feedback.
+s01-P11-2,Different readings exclude any regulation.,,,C,Anticipated response. Check the reasoning before giving feedback.
+s01-P11-3,Pulse recovery alone proves the mechanism.,,,E,Anticipated response. Check the reasoning before giving feedback.
+s01-P13-1,The sensory organ contains the entire nervous system.,,,A,Anticipated response. Check the reasoning before giving feedback.
+s01-P13-2,The intestine alone delivers food to every muscle cell.,,,B,Anticipated response. Check the reasoning before giving feedback.
+s01-P1-4,The records prove the pea change lasted longer.,,,x,Anticipated response. Check the reasoning before giving feedback.
