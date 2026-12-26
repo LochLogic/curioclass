@@ -126,7 +126,7 @@ today's section, "stretch" is today's unit, "spine" is scope and sequence).
 | **printables** | Anything made to print; also the name of the Printables shelf (templates and paper) | | `/closet/printables/` |
 | **worksheet** | A printed page of practice questions with its answer key, listed by class on the Worksheets shelf | sheet (fine in prose once named), student page | `/closet/worksheets/`; a class's list is a `unit` in the worksheet code (lag) |
 | **worksheet generator** (on screen: "Make a sheet") | Makes a new worksheet and key each time | maker, builder | `/closet/worksheets/make/`, `site/assets/gen/` |
-| **Word Wall**, **anchor chart**, **poster**, **Research Card**, **Game Night** (Family Game Night), **Break Box**, **Teacher Desk** (its tool: the **Desk Dock**) | The named shelves | word walls, game night (lower case), the Desk (that is the Review Desk) | `/closet/...` |
+| **Word Wall**, **anchor chart**, **poster**, **Research Card**, **Game Night** (Family Game Night), **Break Box**, **Brain Breaks**, **Teacher Desk** (its tool: the **Desk Dock**) | The named shelves | word walls, game night (lower case), the Desk (that is the Review Desk) | `/closet/...` |
 | **Reading Room** | The texts to read on screen or in print | library (on screen) | Lag: `/library/`, `library` in code |
 | **Curiosities** | Wonder pieces for students, outside the bar | Instruments (the old name) | |
 | **Recess** | Play, outside the bar | | `/recess/` |
