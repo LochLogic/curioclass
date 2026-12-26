@@ -125,3 +125,57 @@ The day 18 slip reaches day 19. Day 30’s papers return after the day 31 hook a
 **Readiness to teach.** The grade needs prepared records and protected slips. The source and safety routes are identifiable on paper. The day 19 test and channel, day 31 encounter record, day 41 ephemeris and measured apparatus packs still depend on production checks. Preserve the private parcel choice, equipment stop rules and spoken and printed invented-record labels. I compared source references and fallback instructions within the plans. I could not verify unpublished records, final diagrams, actual page word counts and type size, classroom timing or marking speed. I did not inspect day pages, source rows or the instrument registry. No lower-layer judgment is implied.
 
 **Gate.** The course baseline reported zero failing lines and no new lines before this report. The runner owns the subsequent gate.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Separated planet and log inputs, kept follow-through and secured predictions before the comparison card.
+2. Applied. Moved paired credits to two test decisions and drawing credits to placement and orientation.
+3. Applied. Required two internal paths from the shared field and a distinct outward arrow.
+4. Applied. Kept the required 27/28 combination with advance sketch marking, recorded retests and written partner cues before revision.
+5. Applied. Kept the 43/44 combination with written partner cues, a protected comparison and revised entries for 1e.
+6. Applied. Kept the 59/60 combination with separate first teaching, new writing, written feedback and all four product points.
+7. Applied. Moved the reed comparison into the opening and reserved all ten final minutes for the scored revision.
+8. Applied. Made the crate comparison independent and moved owed slips before the opening.
+9. Applied. Budgeted 14/15 together with separate exits, analysis and day 16 returns.
+10. Applied. Specified a free radial needle, perpendicular wire, current direction and tangent.
+11. Applied. Replaced the rest case with a drifting pair and corrected the inconsistent reading from both balances.
+12. Applied. Required the missing 31 J input from the two measured gains.
+13. Applied. Added a shaded contact strip with acceptable and rejected windows.
+14. Applied. Marked prior design links planned only and supplied separate cushion and restraint cues.
+15. Applied. Marked prior inputs planned only and supplied local orbit, rule and evidence cues.
+16. Applied. Corrected status and supplied local energy tables and particle sketches with written grade 8 anchors.
+17. Applied. Marked unit 1 returns planned only and kept local force, comparison and illustration cues.
+18. Applied. Qualified earlier Physics links and kept local reminders.
+19. Applied. Qualified prior units and Chemistry, distinguished written storage, medium and deformation reviews from new terms.
+20. Applied. Aligned the goal map with the powered rotor transfer after the slowing cart.
+21. Applied. Kept written partner feedback for everyone and budgeted six teacher cues on separate evidence strips.
+22. Applied. Condensed both transfer sheets to 373 whitespace-delimited tokens including table markup.
+23. Applied. Matched individual attempts to all error letters and the chart choice.
+24. Applied. Added constraint and retest versions alongside the force attempt.
+25. Applied. Replaced the altitude choice with rival signed forecasts and delayed tracking evidence.
+26. Applied. Made the tentative sketch respond to two changing traces before the readiness drawing.
+27. Applied. Required a choice between incompatible fall times against a reference law.
+28. Applied. Replaced the late violation with compliant lips and unequal margins.
+29. Applied. Reserved a different plotted probe miss with a question-bearing model.
+30. Applied. Joined both stores in a locked mechanism with an incomplete boundary.
+31. Applied. Added repeat fall readings, range and a separately flagged trace.
+32. Applied. Specified separate 0.01 N source scales on both exit records.
+33. Applied. Added concealed fourth readings and independent range and discrepancy checks.
+34. Applied. Provided invented qualitative warming evidence on both routes.
+35. Applied. Ordered all four repair panels before the individual comparison and exit.
+36. Applied. Moved board synthesis into Share.
+37. Applied. Scheduled private E16 return and a supervised pre-response makeup.
+38. Applied. Marked both Chemistry reviews planned only.
+39. Applied. Consolidated readiness, exits and retries, and divided the two assessment products into labeled prompts with shapes.
+40. Applied. Integrated E1, E4, E9 and E12 through E14 into single products.
+41. Applied. Recast the design exits and gave scored decisions separate prompts and shapes.
+42. Applied. Synchronized charge, field and path prompts, split carrier conditions and tagged misses.
+43. Applied. Recast E35 and E40 as single audits and shortened the assessment data rows.
+44. Applied. Converted the named force and orbit exits to annotated single products.
+45. Applied. Separated scored decisions, aligned the shared readiness prompts and revised three exits.
+46. Applied. Separated both R48 shapes and assessment subitems, revised E52 and E56 and added a writing checklist.
+47. Applied. Added the substitution, directions, focus layout, area argument and law versus mechanism contrast.
+48. Partly. Proposed crash-cushion-comparison in both sections and kept covered records. The data job must register the absent id.
+49. Partly. Proposed motion-and-collision and energy-track with paper routes. Registry requests are outside this job’s edit list.
+50. Applied. Changed the samples to US meter spelling.
+51. Applied. Corrected idealized and split the puck conditions and energy readings.
