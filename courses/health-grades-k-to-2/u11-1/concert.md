@@ -20,6 +20,6 @@ teacher_note: Cut off 1 at the dashed line. Cover 2. Collect 1 before uncovering
 
 - - - - - - - - - - - - - - - - - - - -
 
-1   Which greeting fits this family?
+1   Which greeting fits here?
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" width="600" height="140" style="width:100%;max-width:6in;height:auto" role="img" aria-label="Greeting" fill="none" stroke="#20394b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M8 6H590V109H103L67 134V109H8Z" fill="none"/></svg>
