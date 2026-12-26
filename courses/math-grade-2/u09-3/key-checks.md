@@ -18,7 +18,7 @@ Keep this page in the teacher folder. Use shown, shown with help, or not yet see
 
 **s09-X156c** 71 − □ = 38; 33 badges. Accept a sound drawing or equation. Record a repeated misread only once.
 
-**s09-X156d** Seven tens and one one equal six tens and eleven ones. Credit a marked link from a ten to ten ones or another valid equality reason.
+**s09-X156d** I opened one ten into 10 ones. With my one I have 11 ones and 6 tens. Look for the opened ten. Credit a marked link from a ten to ten ones or another valid equality reason. Repeating the two labels as equal gives no reason yet.
 
 ## Day 157
 
@@ -44,7 +44,7 @@ Keep this page in the teacher folder. Use shown, shown with help, or not yet see
 
 ## Day 159
 
-**s09-X159** Any story with unknown start, 19 removed and 36 remaining. For example, 19 flags came down and 36 still fly. How many flew at first? Accept any single-actor classroom scene with an answerable start question. Record neutral dictation as support.
+**s09-X159** Any story with unknown start, 19 removed and 36 remaining. For example, 19 flags came down and 36 still fly. How many flew at first? Accept any scene and any number of people. The story takes 19 away, leaves 36 and asks for the start. Record neutral dictation as support.
 
 **s09-X159b** Start 55, split into 19 removed and 36 left. Accept any coherent drawing showing the whole. Note a drawing consistent with the child’s own story separately if the story misplaced the unknown.
 
@@ -62,17 +62,17 @@ Keep this page in the teacher folder. Use shown, shown with help, or not yet see
 
 Keep these observations unscored.
 
-**s09-S** A story starting at 37, adding 22 and removing 16. Choose a single classroom actor. Both actions and all three quantities must fit. Other wording and objects are welcome.
+**s09-S** A story starting at 37, adding 22 and removing 16. Follow the same collection through both changes. Accept one or more people. Both actions and all three quantities must fit. Other wording and objects are welcome.
 
-**s09-S-question** An answerable question about what remains after both actions. Use the child’s own story. The question must concern the amount after both steps.
+**s09-S-question** An answerable question about what remains after both actions. Use the child’s own story. The question must ask for the amount after both steps. Any wording fits.
 
 **s09-S-tape1** A join of 37 and 22. Accept any faithful drawing with quantity labels. Use the child’s own matching first action.
 
-**s09-S-equation1** 37 + 22 = □; 59. Accept any equivalent equation with its solution. Use the child’s first labeled state to distinguish a link from an arithmetic slip.
+**s09-S-equation1** 37 + 22 = □; 59. Accept any equivalent equation with its solution, written here or labeled on the matching tape. Use the child’s first labeled state to distinguish a link from an arithmetic slip.
 
 **s09-S-tape2** A total of 59 partitioned into 16 removed and 43 remaining. Observe the link from the first result. Use the child’s own first result if it makes a meaningful second state.
 
-**s09-S-equation2** 59 − 16 = □; 43. Accept any equivalent equation and solution for the child’s intermediate state and removal. Diagnose a stop only once.
+**s09-S-equation2** 59 − 16 = □; 43. Accept any equivalent equation and solution for the child’s intermediate state and removal. The solution may be labeled on the matching tape. Count a carried slip or a stop only once.
 
 **s09-S-check** For example, 43 + 16 = 59, tied to the first total. Accept a valid replay or inverse check of the child’s own proposal. A check that shows a mismatch counts as checking.
 

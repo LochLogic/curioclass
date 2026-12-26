@@ -17,7 +17,9 @@ Everyone whispers an explanation and acts it out together. Check the reason each
 
 **s01-X5b.** Invented for practice. A footbridge over a creek is drawn three times: on a cloudy night, on a clear dark night and on a sunny afternoon, with no stars drawn on any card. Touch the card where we could see stars. Cards: the cloudy night; the clear dark night; the sunny afternoon.
 
-**s01-X5c.** Invented for practice. Three cards of the kite hill: a dark night with a moon; a bright noon sky with a pale moon; a bright noon sky with no moon. Touch the card that shows the moon in the day sky.
+**Pictures 5c, not read aloud.** The kite hill three times: a dark night with a moon; a bright noon sky with a pale moon; a bright noon sky with no moon. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
+
+**s01-X5c.** Invented for practice. Three cards of the kite hill. Look at the sky in each card. Touch the card that shows the moon in the day sky.
 
 ## Day 6
 

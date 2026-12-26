@@ -6,9 +6,25 @@
 <style>
 .rc-card h3 { display: flex; align-items: center; gap: 10px; }
 .rc-thumb { width: 64px; height: 48px; object-fit: cover; border-radius: 10px; flex: 0 0 auto; }
+.rc-thumb-life { width: 112px; height: 56px; object-fit: contain; background: #fff; padding: 3px; }
 .rc-emoji { font-size: 34px; line-height: 1; }
 .rc-how { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; margin: 4px 0 18px; }
 .rc-how ol { margin: 6px 0 0; padding-left: 22px; }
+.rc-find { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 0 0 18px; }
+.rc-find[hidden], .rc-find [hidden], .rc-group[hidden], .rc-card[hidden] { display: none; }
+.rc-kinds { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.rc-kinds button, #rc-clear { min-height: 44px; padding: 8px 16px; border: 1.5px solid var(--ink); border-radius: 999px; background: var(--card); color: var(--ink); font: 600 15px var(--sans); cursor: pointer; }
+.rc-kinds button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.rc-kinds button:disabled { opacity: .45; cursor: default; }
+.rc-picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.rc-picks label { display: block; font: 600 14px var(--sans); }
+.rc-picks select, .rc-picks input { display: block; width: 100%; min-height: 44px; margin-top: 4px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font: 400 16px var(--sans); }
+.rc-picks select:focus, .rc-picks input:focus { border-color: var(--ink); }
+.rc-found { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; min-height: 44px; margin: 12px 0 0; }
+.rc-found p { margin: 0; }
+@media print { .rc-find { display: none; } }
+.rc-group { scroll-margin-top: 84px; }
+@media (max-width: 640px) { .rc-picks { grid-template-columns: 1fr 1fr; } .rc-picks label:first-child { grid-column: 1 / -1; } }
 </style>
 {% endblock %}
 {% block main %}
@@ -23,13 +39,25 @@
       <li>Finish with "I wonder" and where to look next: a library book, a grown-up, a museum or a trusted website.</li>
     </ol>
   </div>
-  {% for heading, items in groups %}
-  <section class="group">
+  <div class="rc-find" id="rc-find" hidden>
+    <div class="rc-kinds" role="group" aria-label="Kind of card">
+      <button type="button" data-kind="" aria-pressed="true">All <span></span></button>
+      {% for kid, heading, items in groups %}<button type="button" data-kind="{{ kid }}" aria-pressed="false">{{ heading }} <span></span></button>{% endfor %}
+    </div>
+    <div class="rc-picks">
+      <label>Find a card<input type="search" id="rc-q" placeholder="Type a name or a word" autocomplete="off"></label>
+      {% for g in tags %}<label>{{ g.label }}<select data-tag="{{ g.id }}"><option value="">Any</option>{% for t, n in g.tags %}<option value="{{ t }}">{{ n }}</option>{% endfor %}</select></label>{% endfor %}
+    </div>
+    <div class="rc-found"><p id="rc-count" role="status"></p><button type="button" id="rc-clear" hidden>Show all cards</button></div>
+  </div>
+  {% for kid, heading, items in groups %}
+  <section class="group rc-group" id="{{ kid }}">
     <h2>{{ heading }}</h2>
+    {% if kid == 'dinosaur' %}<p>Each card tells what was found, who found it and what scientists are still working out. Start with <a href="/closet/research-cards/dinosaurs/">Dinosaurs</a>, then meet the fossil hunter <a href="/closet/research-cards/mary-anning/">Mary Anning</a>.</p>{% endif %}
     <div class="module-grid">
       {% for c in items %}
-      <article class="module-card rc-card">
-        <h3>{% if c.photo %}<img class="rc-thumb" src="{{ c.photo.src }}" alt="" loading="lazy">{% else %}<span class="rc-emoji" aria-hidden="true">{{ c.emoji }}</span>{% endif %}<a href="/closet/research-cards/{{ c.id }}/">{{ c.title }}</a></h3>
+      <article class="module-card rc-card" data-tags="{{ c.tags | join(' ') }}" data-words="{% for t in c.tags %}{{ tag_names[t] }} {% endfor %}">
+        <h3>{% if c.photo %}<img class="rc-thumb{% if c.photo.note %} rc-thumb-life{% endif %}" src="{{ c.photo.src }}" alt="" loading="lazy">{% else %}<span class="rc-emoji" aria-hidden="true">{{ c.emoji }}</span>{% endif %}<a href="/closet/research-cards/{{ c.id }}/">{{ c.title }}</a></h3>
         <p class="desc">{{ c.read[0] }}</p>
       </article>
       {% endfor %}
@@ -46,4 +74,75 @@
     </div>
   </section>
 </div>
+{% endblock %}
+{% block scripts %}
+<script>
+/* Filter the shelf by kind, tag and words. Without scripts the bar stays hidden and every card shows.
+   The choices sit in the address (?kind=person&world=africa), so a filtered shelf can be saved or shared. */
+(function () {
+  var bar = document.getElementById('rc-find'), q = document.getElementById('rc-q'), count = document.getElementById('rc-count'), clear = document.getElementById('rc-clear');
+  var kinds = [].slice.call(bar.querySelectorAll('[data-kind]')), picks = [].slice.call(bar.querySelectorAll('select'));
+  var groups = [].slice.call(document.querySelectorAll('.rc-group')), kind = '';
+  var plain = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+  var cards = [];
+  groups.forEach(function (g) {
+    g.querySelectorAll('.rc-card').forEach(function (el) {
+      cards.push({ el: el, group: g, kind: g.id, tags: el.dataset.tags.split(' '), text: plain(el.textContent + ' ' + el.dataset.words) });
+    });
+  });
+  /* Does a card match, leaving one control out? That tells each control what it could still find. */
+  function match(c, skip) {
+    if (skip !== 'kind' && kind && c.kind !== kind) return false;
+    var words = plain(q.value).split(/\s+/).filter(Boolean);
+    if (!words.every(function (w) { return c.text.indexOf(w) > -1; })) return false;
+    return picks.every(function (s) { return s === skip || !s.value || c.tags.indexOf(s.value) > -1; });
+  }
+  function apply(save) {
+    var shown = 0;
+    groups.forEach(function (g) { g.hidden = true; });
+    cards.forEach(function (c) {
+      var ok = match(c);
+      c.el.hidden = !ok;
+      if (ok) { shown++; c.group.hidden = false; }
+    });
+    kinds.forEach(function (b) {
+      var n = cards.filter(function (c) { return (!b.dataset.kind || c.kind === b.dataset.kind) && match(c, 'kind'); }).length;
+      b.querySelector('span').textContent = n;
+      b.setAttribute('aria-pressed', String(b.dataset.kind === kind));
+      b.disabled = !n && b.dataset.kind !== kind && b.dataset.kind !== '';
+    });
+    picks.forEach(function (s) {
+      var could = cards.filter(function (c) { return match(c, s); }), any = false;
+      [].slice.call(s.options, 1).forEach(function (o) {
+        o.disabled = !could.some(function (c) { return c.tags.indexOf(o.value) > -1; }) && !o.selected;
+        any = any || !o.disabled;
+      });
+      s.parentNode.hidden = !any;
+    });
+    var on = kind || q.value.trim() || picks.some(function (s) { return s.value; });
+    clear.hidden = !on;
+    count.textContent = shown ? 'Showing ' + shown + (shown === 1 ? ' card' : ' cards') + (on ? ' of ' + cards.length : '') + '.' : 'No cards match. Try another word, or press Show all cards.';
+    if (save) {
+      var p = new URLSearchParams();
+      if (kind) p.set('kind', kind);
+      picks.forEach(function (s) { if (s.value) p.set(s.dataset.tag, s.value); });
+      if (q.value.trim()) p.set('q', q.value.trim());
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
+    }
+  }
+  function setKind(k) { kind = kinds.some(function (b) { return b.dataset.kind === k; }) ? k : ''; }
+  kinds.forEach(function (b) { b.addEventListener('click', function () { setKind(b.dataset.kind); apply(true); }); });
+  picks.forEach(function (s) { s.addEventListener('change', function () { apply(true); }); });
+  q.addEventListener('input', function () { apply(true); });
+  clear.addEventListener('click', function () { kind = ''; q.value = ''; picks.forEach(function (s) { s.value = ''; }); apply(true); q.focus(); });
+  var start = new URLSearchParams(location.search);
+  setKind(start.get('kind') || '');
+  q.value = start.get('q') || '';
+  picks.forEach(function (s) { var v = start.get(s.dataset.tag); if (v && [].some.call(s.options, function (o) { return o.value === v; })) s.value = v; });
+  bar.hidden = false;
+  apply(false);
+  /* The bar pushes the shelf down after a jump link (#dinosaur) has landed, so land again. */
+  if (location.hash.length > 1) { var to = document.getElementById(location.hash.slice(1)); if (to && !to.hidden) to.scrollIntoView(); }
+})();
+</script>
 {% endblock %}

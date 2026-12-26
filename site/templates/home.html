@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 {% from "macros.html" import card %}
-{% block title %}Curio Class · Hands-on lessons for every grade, free forever{% endblock %}
+{% block title %}Curio Class · Free classroom tools, worksheets and printables{% endblock %}
+{% block description %}Free classroom tools, worksheets and printables for kindergarten through grade 12. No accounts, no ads, nothing to install.{% endblock %}
 {% block main %}
 <div class="wrap">
   <aside class="building" id="building" aria-label="Curio Class is being built">
-    <p><strong>Curio Class is being built in the open,</strong> and new tools arrive every week. Spotted something broken, big or small? Have feedback, or an idea for what comes next? We'd love to hear it.</p>
+    <p><strong>Curio Class is being built in the open,</strong> and new work is added all the time. Spotted something broken, big or small? Have feedback, or an idea for what comes next? We'd love to hear it.</p>
     <div class="building-actions">
       <button type="button" class="building-send" id="msg-open">Send us a message</button>
       <button type="button" class="building-close" id="building-close" aria-label="Tuck this note away">&times;</button>
@@ -32,8 +33,10 @@
         <option value="">Prefer not to say</option><option value="teacher">Teacher</option><option value="parent">Parent or family</option>
         <option value="student">Student</option><option value="other">Something else</option>
       </select>
-      <label class="msg-field" for="msg-email">Email for a reply <span>(optional, adults only)</span></label>
-      <input id="msg-email" name="email" type="email" maxlength="200" autocomplete="email">
+      <div class="msg-email" id="msg-email-row">
+        <label class="msg-field" for="msg-email">Email for a reply <span>(optional, adults only)</span></label>
+        <input id="msg-email" name="email" type="email" maxlength="200" autocomplete="email">
+      </div>
       <div class="msg-trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="msg-status" id="msg-status" role="status"></p>
       <div class="msg-actions">
@@ -102,7 +105,7 @@
   {% endif %}
 
   <section class="block" aria-labelledby="ready-h">
-    <div class="block-head"><h2 id="ready-h">Ready to use</h2><a href="/tools/">All {{ n_built }} tools →</a></div>
+    <div class="block-head"><h2 id="ready-h">Ready to use</h2><a href="/tools/">{{ live_count }} →</a></div>
     <div class="shelf">{% for t in picks %}{{ card(t) }}{% endfor %}</div>
   </section>
 
@@ -136,17 +139,21 @@
   });
   document.getElementById('msg-cancel').addEventListener('click', function () { dlg.close ? dlg.close() : dlg.removeAttribute('open'); });
   text.addEventListener('input', function () { count.textContent = text.value.length.toLocaleString() + ' / 2,000'; });
+  var emailRow = document.getElementById('msg-email-row');
+  function syncEmail() { var s = form.role.value === 'student'; emailRow.hidden = s; if (s) form.email.value = ''; }
+  form.role.addEventListener('change', syncEmail);
+  syncEmail();  // a browser may restore an earlier choice on reload
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
     if (text.value.trim().length < 2) { status.textContent = 'Write a message first.'; status.className = 'msg-status bad'; text.focus(); return; }
     var data = { kind: (form.querySelector('input[name=kind]:checked') || {}).value, message: text.value, role: form.role.value,
-                 email: form.email.value, website: form.website.value, page: location.pathname };
+                 email: form.role.value === 'student' ? '' : form.email.value, website: form.website.value, page: location.pathname };
     send.disabled = true; status.textContent = 'Sending...'; status.className = 'msg-status';
     fetch('/api/message', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(data) })
       .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (r) {
         if (r.ok) {
-          form.reset(); count.textContent = '0 / 2,000';
+          form.reset(); syncEmail(); count.textContent = '0 / 2,000';
           status.textContent = 'Thank you! Your message is in. We read every one.'; status.className = 'msg-status good';
         } else {
           status.textContent = r.error || 'That did not send. Please try again in a minute.'; status.className = 'msg-status bad';

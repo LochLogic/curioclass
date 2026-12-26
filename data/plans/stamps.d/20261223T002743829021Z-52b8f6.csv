@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:science-grade-1:1,docs/courses/science-grade-1/s01.md,26f6a8e558257ce8,2026-12-22,docs/reviews/science-grade-1/stamp-read-delta-unit-science-grade-1-1-2.md,Claude final read,pass,delta,,"ss:science-grade-1=docs/courses/science-grade-1/scope-and-sequence.md@a541e48c48850ac5; data/plans/science-grade-1/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@99a0f7d8a0387f1d",,

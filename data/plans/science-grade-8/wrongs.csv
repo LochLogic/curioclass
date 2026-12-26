@@ -1,0 +1,1100 @@
+item_id,shown,compute,value,error,note
+s01-R1,"The rolling ball stops, so its energy is gone.",,,F,Leaves out where the energy went.
+s01-R2,Equal pushes make the sled stop.,,,B,Takes balanced pushes to mean no motion.
+s01-R3,"They push the same, because the balls are identical.",,,,Looks at the ball and leaves out its speed. No unit 1 letter.
+s01-R4,The energy was in the paper rider.,,,,Puts the energy in the thing that was moved. No unit 1 letter.
+s01-P1-1,Phone A cracked because its screen is cracked.,,,,Repeats the result and names no cause. No unit 1 letter.
+s01-P1-2,The floor pushed harder because the phone broke.,,,A,Takes damage as a sign of the bigger push. Not corrected before day 10.
+s01-P1-3,"C: The cart was too slow, so a push is fine.",,,,Puts a better result before the rule. No unit 1 letter.
+s01-X1,A drawing of the bottle alone.,,,,Leaves out the second object. The student adds the path on day 5. No unit 1 letter.
+s01-P2-1,The arrow starts on the car and points at the box.,,,,Draws the path of the car and not the push on the box. No unit 1 letter.
+s01-P2-2,"The parcel stays at the 1 second mark, because the pushes are equal.",,,B,Takes balanced pushes to mean no motion.
+s01-P2-3,"The book stops, so its energy is used up.",,,F,Leaves out where the energy went.
+s01-P2-4,"It stops, because the engines cancel out.",,,B,Takes balanced pushes to mean no motion.
+s01-P2-5,"They had the same energy, because the cans match.",,,,Leaves out the speed. No unit 1 letter.
+s01-P2-6,"In picture 1 there is no energy, because nothing moves.",,,,Leaves out stored energy. No unit 1 letter.
+s01-P2-7,"Truck A, because a slow push lasts longer.",,,,Does not use speed to compare the energy. No unit 1 letter.
+s01-P2-8,It was stored in the leaf.,,,,Puts the energy in the thing that was moved. No unit 1 letter.
+s01-X2,The energy is gone.,,,F,Leaves out where the energy went.
+s01-X2,The arrow starts on the full basket.,,,,Draws the path of the full basket and not the push on the empty one. No unit 1 letter.
+s01-P3-1,Goal: it gets warm.,,,,The goal has no measure. No unit 1 letter.
+s01-P3-2,"Food goes in, and nothing comes out.",,,,Leaves out the output. No unit 1 letter.
+s01-P3-3,A. Different: one handle broke.,,,,Gives the result as the difference. No unit 1 letter.
+s01-P3-4,O: The jar broke because glass is weaker.,,,,Marks a cause as observed. No unit 1 letter.
+s01-P3-5,Ask people if they agree.,,,,Opinions are not a measurement. No unit 1 letter.
+s01-X3,(a) Different: pot A cracked.,,,,Gives the result as the difference. No unit 1 letter.
+s01-X3,"(b) Someone observed it, because the pot cracked.",,,,Takes the damage as a measurement of the push. No unit 1 letter.
+s01-P4-1,"(b) O, because the corner is bent.",,,,Marks a cause as observed. No unit 1 letter.
+s01-P4-2,Collisions are loud.,,,,A statement and not a question. No unit 1 letter.
+s01-P4-3,We would measure how strong the crash is.,,,,“Strong” has no number or unit yet. No unit 1 letter.
+s01-P4-4,Does a really big cart make a really bad crash?,,,,“Big” and “bad” still have no measure. No unit 1 letter.
+s01-P4-5,Keep the speed the same when speed is the thing you test.,,,D,Holds still the one thing that should change.
+s01-X4,"(a) 1 and 2, because a price is easy to measure.",,,,Leaves out whether the price changes the collision. No unit 1 letter.
+s01-X4,(b) 4 does not fit because all suitcases are well made.,,,,Does not see that “well made” has no measure. No unit 1 letter.
+s01-P5-1,How very strong the phone is.,,,,Still has no number or unit. No unit 1 letter.
+s01-P5-2,Watch the crash.,,,,Names no time and nothing to look for. No unit 1 letter.
+s01-P5-3,The still cart did nothing until it moved.,,,,Leaves out what changed when they touched. No unit 1 letter.
+s01-P5-4,Everyone watches the rolling cart one time.,,,,"Nobody watches the other object, and one roll could be odd by luck. No unit 1 letter."
+s01-P5-5,Nothing can go wrong.,,,,Names no problem. No unit 1 letter.
+s01-X5,Watch what happens.,,,,Names no time and nothing to look for. No unit 1 letter.
+s01-P6-1,Watch the ball carefully.,,,,Still says nothing about what or when. No unit 1 letter.
+s01-P6-2,Look harder.,,,,Uses the same eyes with no finer tool. No unit 1 letter.
+s01-P6-3,Bump 3: the bag got hit.,,,,Tells the event and not the change in motion or shape. No unit 1 letter.
+s01-P6-4,"The rice bag, because it has a dent.",,,,Uses shape to answer a question about motion. No unit 1 letter.
+s01-P6-5,"The still cart, because it moved.",,,,Uses motion to answer a question about shape. No unit 1 letter.
+s01-P6-6,The cart did not change shape at all.,,,K,Takes “no change seen” to mean “no change.”
+s01-X6,The rubber block did not change shape at all.,,,K,Takes “no change seen” to mean “no change.”
+s01-P7-1,It means that the carts did not change shape.,,,K,Takes “no change seen” to mean “no change.”
+s01-P7-2,"Yes, because 2 is more than 1.",,,,Compares the numbers and leaves out the units. No unit 1 letter.
+s01-P7-3,"Points at 0, 2 and 2.",,,,Reads a surface that sprang back as one that stayed pressed in. No unit 1 letter.
+s01-P7-4,"The side stays on the line in all three pictures, because a block is hard.",,,K,Trusts how hard the block looks over the record.
+s01-P7-5,"Desk: it cannot change shape, so it fits in no box.",,,K,Takes “no change seen” to mean “no change.”
+s01-P7-6,"Only the bottle has a dashed line, because the path is hard.",,,K,Leaves out a change that nobody saw.
+s01-P7-7,It shows that the path changed by 2 micrometers.,,,,Uses a record of one thing as a measurement of another. No unit 1 letter.
+s01-P7-8,20 micrometers is 20 millimeters: yes.,,,,Leaves out the change of unit. No unit 1 letter.
+s01-X7,Steel is too hard to change shape.,,,K,Trusts the eye over the finer record.
+s01-X7,"(b) Yes, because 4 is less than 6.",,,,Takes part of the way back to be all the way back. No unit 1 letter.
+s01-P8-1,"No, because steel does not change shape.",,,K,Trusts how hard steel looks over the record.
+s01-P8-2,0.7 newton,,,,Adds the sizes and leaves out the directions. No unit 1 letter.
+s01-P8-2,-0.3 newton,,,,Gives the bigger push the minus sign. No unit 1 letter.
+s01-P8-3,Time: 1.8,,,,Leaves out the unit. No unit 1 letter.
+s01-P8-4,"Change: the pull, and add a bag each time.",,,D,"Changes two things, so nobody can tell which one mattered."
+s01-P8-5,Repeats make the stopwatch exact.,,,,Repeats show the spread. They do not change the tool. No unit 1 letter.
+s01-P8-6,It looks good.,,,,Names no line that was checked. No unit 1 letter.
+s01-X8,(a) Change the pull and the load.,,,D,Changes two things at once.
+s01-X8,(a) Measure how well it moves.,,,,Names no measure and no unit. No unit 1 letter.
+s01-P9-1,Then pull the empty skateboard with 2 newtons.,,,,"Now the test changes the pull, but the question is about mass. No unit 1 letter."
+s01-P9-2,Circles the second run in every row.,,,,Takes the middle column to be the middle time. No unit 1 letter.
+s01-P9-3,"0.20, 0.40, 0.60, 0.40, 0.30",,,,Copies the speed at the end and leaves out the start. No unit 1 letter.
+s01-P9-4,"With no net force, the cart stops.",,,B,Takes balanced forces to mean no motion.
+s01-P9-4,"With more mass, the speed changes more.",,,C,Reverses what mass does.
+s01-P9-5,"Keep the same: nothing, pull harder for the heavy cart.",,,D,Changes the pull with the mass.
+s01-X9,(a) In test 1 it stops.,,,B,Takes balanced forces to mean no motion.
+s01-X9,(b) The heavier disk speeds up more.,,,C,Reverses what mass does.
+s01-P10-1,"The cart is still at the 0 second mark, because the pushes are equal.",,,B,Takes balanced forces to mean no motion.
+s01-P10-2,Loaded.,,,A,Takes the heavier cart to push harder.
+s01-P10-3,"1.00 and 0, because only one of us pulled.",,,A,Expects one side to have no force.
+s01-P10-4,"Bump 2: the loaded cart, because it was hit.",,,,"Uses who was hit, and not how much the motion changed. No unit 1 letter."
+s01-P10-5,"0, +1, +2, +1, 0",,,A,Gives the heavier cart a smaller force.
+s01-P10-6,"The arrow on the lighter cart is longer, because it changed more.",,,A,Uses the change in motion as the size of the force.
+s01-P10-7,The second cart pushed harder.,,,A,Uses the change in motion as the size of the force.
+s01-P10-7,"The second cart should change more, because it is heavier.",,,C,Reverses what mass does.
+s01-X10,The full bin pushes harder.,,,A,Uses the change in motion as the size of the force.
+s01-X10,(a) Both arrows are on the empty bin.,,,J,Puts the pair on one object.
+s01-P11-1,"I made the arrow on the bottle longer, because it got the dent.",,,A,Takes damage as a sign of the bigger push.
+s01-P11-2,The skin knows that the handle is soft.,,,I,Gives the brain’s work to the skin.
+s01-P11-3,2: The receptors decide what the thing is.,,,I,Gives the brain’s work to the receptors.
+s01-P11-4,Both say that memories can last for years.,,,,Neither text says how long. Only text B speaks of memories. No unit 1 letter.
+s01-P11-5,The hand remembers how soft the handle was.,,,I,Gives the brain’s work to the skin.
+s01-P11-6,"Both arrows are on the first cart, so they cancel.",,,J,Puts the pair on one object.
+s01-P11-6,The heavier cart has the longer arrow.,,,A,Takes the heavier cart to push harder.
+s01-X11,"(a) The gate pushes harder, because it is heavy.",,,A,Takes the heavier object to push harder.
+s01-X11,(a) Both arrows are on the crate.,,,J,Puts the pair on one object.
+s01-X11,(b) The skin knows that it is rough.,,,I,Gives the brain’s work to the skin.
+s01-P12-1,"They push the same, because the marbles match.",,,,Leaves out what speed does to motion energy. No unit 1 letter.
+s01-P12-2,"The forces, because the floor pushed harder.",,,A,Takes damage as a sign of the bigger push.
+s01-P12-3,"Yes, although one arrow is longer.",,,A,Does not see that the two forces must be the same size.
+s01-P12-4,"0.100 joule, because the energy doubles each time.",,,,"Doubles again, although the mass went up by one more equal step. No unit 1 letter."
+s01-P12-5,"The floor pushed harder, so the phone broke.",,,A,Takes damage as a sign of the bigger push.
+s01-P12-5,"The two pushes canceled, so nothing happened to the floor.",,,J,Adds two forces that act on different things.
+s01-P12-6,The mass and the speed both go up from row to row.,,,D,Changes two things at once.
+s01-X12,The ferry pushed harder because it is heavier.,,,A,Takes the heavier object to push harder.
+s01-X12,"The two forces cancel, so the ferry did nothing to the dock.",,,J,Adds two forces that act on different things.
+s01-P13-1,"The whole food moved faster, like a cart.",,,,Mixes the motion of the particles with the motion of the whole thing. No unit 1 letter.
+s01-P13-2,"The empty cart, because it is lighter and faster.",,,,Goes by an idea and not by what was seen. No unit 1 letter.
+s01-P13-3,"Three dots with equal gaps, marked 2, 3 and 7.",,,L,Lists the numbers and leaves out the space between 3 and 7.
+s01-P13-4,"The side axis reads 0, 0.025, 0.050, 0.100 and 0.200.",,,L,The steps on the axis are not equal.
+s01-P13-5,The mass was kept the same.,,,,Names the thing that was changed. No unit 1 letter.
+s01-P13-6,A straight line is drawn through the first and last points.,,,E,Expects equal steps in speed to give equal steps in energy.
+s01-P13-7,"Straight, because the energy goes up.",,,E,Takes any rise to be a straight one.
+s01-X13,"(a) The numbers 1, 2 and 4 are at equal gaps, so the points seem to curve.",,,L,"Gives each number the next grid line, whatever its size."
+s01-X13,(b) The mass.,,,,Names the thing that was changed. No unit 1 letter.
+s01-P14-1,The energy was in the coin.,,,,Puts the energy in the thing that is moved later. No unit 1 letter.
+s01-P14-2,"B: times 2, because the speed doubled.",,,E,Treats speed as if it worked like mass.
+s01-P14-3,One goes up and the other goes up more.,,,,Names no step and no pattern. No unit 1 letter.
+s01-P14-4,"2: there is no energy, because nothing moves.",,,,Leaves out energy that is stored. No unit 1 letter.
+s01-P14-5,"The cart leaves at the same speed, because it is the same strip.",,,,Leaves out how the bend changes the stored energy. No unit 1 letter.
+s01-P14-6,"0.450 joule, because the speed doubled.",,,E,Doubles the energy when the speed doubles.
+s01-P14-7,"0.150 joule, because it doubles.",,,,"Doubles the last number, although the mass went up by one step. No unit 1 letter."
+s01-X14,"(b) Kai is right, because the energy doubles when the speed doubles.",,,E,Treats speed as if it worked like mass.
+s01-X14,"(a) 15 joules, and then 15 joules.",,,E,Expects equal steps in speed to give equal rises.
+s01-P15-1,"After: no energy, because the first cart stopped.",,,F,Leaves out where the energy went.
+s01-P15-2,The flat sheet is lighter.,,,,"The two sheets match, so they have the same mass. No unit 1 letter."
+s01-P15-3,Rough track: 0.250 joule.,,,,Adds the two numbers instead of subtracting. No unit 1 letter.
+s01-P15-4,One arrow that ends in the word “gone.”,,,F,Leaves out where the energy went.
+s01-P15-5,"The smooth track, because the cart was faster at the end.",,,,Reads the energy that is left as the energy that was taken. No unit 1 letter.
+s01-P15-6,Missing: 0.017 joule.,,,,Leaves out the energy of the first cart after the bump. No unit 1 letter.
+s01-P15-7,It was used up in the bump.,,,F,Leaves out where the energy went.
+s01-P15-8,"Lee is right, because the second cart started to move.",,,,Uses no number from the record. No unit 1 letter.
+s01-X15,"(a) It is used up, because the train stopped.",,,F,Leaves out where the energy went.
+s01-X15,"(b) Farther, because the card catches the air.",,,,Takes the push from the air to help the train. No unit 1 letter.
+s01-P16-1,"Nothing was steady, because the carts crashed.",,,,Leaves out the time before the bump. No unit 1 letter.
+s01-P16-2,They get used up.,,,F,Loses the energy instead of following it.
+s01-P16-3,An arrow to the word “gone.”,,,F,Leaves out where the energy went.
+s01-P16-4,"It keeps going at the same speed, because a smooth track has no friction.",,,,Takes a smoother track to have no friction. No unit 1 letter.
+s01-P16-5,"The arrow on the wastebasket is longer, because the chair is heavier.",,,A,Takes the heavier thing to push harder.
+s01-P16-6,"The chair’s, because more mass means a bigger change.",,,C,Reverses what mass does.
+s01-P16-7,"The wastebasket stopped at the wall, so the energy was gone.",,,F,Leaves out where the energy went.
+s01-P16-8,It is good.,,,,Names no piece. No unit 1 letter.
+s01-X16,(a) The energy is used up when the parcel stops.,,,F,Leaves out where the energy went.
+s01-X16,"(b) It slides farther, because the floor is already warm.",,,,Leaves out friction with the same floor. No unit 1 letter.
+s01-M1,"(a) The scenery cart pushes harder, because it is heavy.",,,A,Takes the heavier cart to push harder.
+s01-M1,"(a) Both arrows are on the parked cart, so they cancel.",,,J,Puts the pair on one object.
+s01-M3,"B: 8 joules at 4 meters per second, because the speed doubled.",,,E,Doubles the energy when the speed doubles.
+s01-M3,"A: 1, 3 and 5 are on three grid lines in a row, right after 0.",,,L,"Gives each number the next grid line, whatever its size."
+s01-P17-1,I will try harder.,,,,Names no item and no step. No unit 1 letter.
+s01-M2,(a) Push harder and add books at the same time.,,,D,Changes two things at once.
+s01-M2,"(h) With zero net force, the box stops.",,,B,Takes balanced forces to mean no motion.
+s01-M2,(h) A bigger mass changes speed more.,,,C,Reverses what mass does.
+s01-P18-1,"“No added land” is a criterion, because it is important.",,,,Takes a limit for a sign of success. No unit 1 letter.
+s01-P18-2,Criterion: it is a good bag.,,,,Leaves out anything that could be checked. No unit 1 letter.
+s01-P18-3,"Only the case pushed, because the phone is the one that broke.",,,A,Takes damage as a sign of the bigger push.
+s01-P18-4,The arrow on the phone is shorter in the soft case.,,,A,Makes the pair unequal because one thing is soft.
+s01-P18-5,"The phone stopped, so the energy was gone.",,,F,Leaves out where the energy went.
+s01-P18-6,"The soft case helped, because the phone did not push on it.",,,A,Leaves out one push of the pair.
+s01-P18-7,Which cushion is nicest?,,,,Leaves out anything that a test could measure. No unit 1 letter.
+s01-X18,"(a) The arrow on the jar is shorter, because the paper is soft.",,,A,Makes the pair unequal because one thing is soft.
+s01-X18,"(b) The jar stopped, so the energy is gone.",,,F,Leaves out the squashed paper.
+s01-P19-1,"The forward arrow is longer, because the cart is moving.",,,B,Thinks that steady motion needs a net force.
+s01-P19-2,"It stays the same, because it was steady.",,,,Leaves out the new net force. No unit 1 letter.
+s01-P19-3,The cushion works well.,,,,Gives nothing that anyone could check. No unit 1 letter.
+s01-P19-4,At least 6 newtons.,,,,Turns “at most” into “at least.” No unit 1 letter.
+s01-P19-5,Change the cushion and make the cart heavier.,,,D,Changes two things at once.
+s01-X19,(a) The tiles look good.,,,,How would you check it? Leaves out the number. No unit 1 letter.
+s01-P20-1,"The arrow on the stop is smaller, because the stop did not move.",,,A,Reads the size of the force from the motion.
+s01-P20-2,"They cancel, so nothing changes.",,,J,Adds forces that act on two things.
+s01-P20-3,Foam only.,,,,Leaves out two of the cushions. No unit 1 letter.
+s01-P20-4,They all stopped the cart.,,,,Tells about the cart and not about the cushion. No unit 1 letter.
+s01-P20-5,"Foam: median 4, because 4 is written in the middle.",,,,Skips putting the results in order. No unit 1 letter.
+s01-P20-6,The peak is the same at each speed.,,,,Reads only one column. No unit 1 letter.
+s01-X20,"Cork pad: median 12, because 12 is written in the middle.",,,,Skips putting the results in order. No unit 1 letter.
+s01-P21-1,The brain works it out before the messages travel.,,,I,Leaves out how the message reaches the brain.
+s01-P21-2,"The flat cardboard, because it is the strongest.",,,,Takes a stiff thing for a good cushion. No unit 1 letter.
+s01-P21-3,"Pad C ranks 1, because its peak is the lowest.",,,G,Leaves out the limit on pieces.
+s01-P21-4,"Folded cardboard fails, because 6 is the limit.",,,,Reads “at most 6” as “less than 6.” No unit 1 letter.
+s01-P21-5,I choose the foam because it feels nice.,,,G,Chooses by liking and not by the numbers.
+s01-P21-6,"They are the same, because both are cardboard.",,,,Looks at the material and leaves out the structure. No unit 1 letter.
+s01-P21-7,"Down, because thick is always better.",,,,Gives a rule and no reason. No unit 1 letter.
+s01-X21,"(a) The slab, because it is neater.",,,G,Chooses by liking and leaves out the limit on the peak.
+s01-X21,"(b) The peak stays the same, because it is the same slab.",,,,Leaves out the change in structure. No unit 1 letter.
+s01-P22-1,It is four times as much.,,,,Uses the speed pattern for mass.
+s01-P22-2,Shape: flat and thicker folded.,,,D,Compares two cushions that differ in two ways.
+s01-P22-3,A sketch of the cart only.,,,,Leaves out the cushion. No unit 1 letter.
+s01-E4,"(d) I choose the foam stack, because it looks best.",,,G,Chooses by liking and leaves out the limit on thickness.
+s01-X22,"(b) A, because it is the best one.",,,G,Leaves out the limit on thickness.
+s01-P23-1,It was fine.,,,,Names no line to mend. No unit 1 letter.
+s01-P23-2,The mass was kept the same.,,,D,Names the thing that was changed.
+s01-P23-3,"The air pouch ranks 1, because its peak is lowest.",,,G,Leaves out the limit on pieces.
+s01-P23-4,"True here, because the pouch is thickest and lowest.",,,D,Compares two designs that differ in more than thickness.
+s01-P23-5,We just use the wrap.,,,H,Keeps one design and adds nothing.
+s01-P23-6,"It looks strong, so it passes.",,,G,Checks no limit.
+s01-P23-7,I make it a nicer color.,,,G,Answers neither comment.
+s01-P23-8,"It will meet everything, because I made it.",,,G,Gives no result.
+s01-X23,(a) Use sleeve K.,,,H,Keeps one design and adds nothing.
+s01-X23,(a) Use the one that looks better.,,,G,Chooses by liking.
+s01-P24-1,It doubles.,,,E,Treats twice the speed as twice the energy.
+s01-P24-2,I want it to look strong.,,,G,Names no criterion.
+s01-P24-3,"Mine worked, because 2 is less than 5.",,,D,Compares two different speeds.
+s01-P24-4,The floor pushed harder on phone A than phone A pushed on it.,,,A,Makes one push of the pair bigger.
+s01-E5,"(b) I keep the foam as it is, because it won.",,,H,Keeps one winner and adds nothing.
+s01-E1d,(b) It works because the cushion pushes less than the stand-in does.,,,A,Makes one force of the pair smaller.
+s01-X24,(a) Use the pad.,,,H,Keeps one design and adds nothing.
+s01-X24,"(a) The frame, because I like it.",,,G,Chooses by liking.
+s01-X24,"(a) The pad and the frame, with three sheets and two.",,,G,Breaks the limit of four sheets.
+s01-E1,"(a) A long arrow on the trolley and a short one on the stop, because the stop pushes harder.",,,A,Makes one force of the pair bigger.
+s01-E1,"(a) Both arrows are on the trolley, and they cancel.",,,J,Puts the pair on one object.
+s01-E2,(a) I change the force and the mass together.,,,D,Changes two things at once.
+s01-E2,(h) Zero net force: the trolley stops.,,,B,Says that balanced forces stop an object.
+s01-E2,(h) Bigger mass: the speed changes more.,,,C,Reverses the effect of mass.
+s01-E3,"Graph B: twice the speed gives twice the energy, so 4 meters per second gives 16 joules.",,,E,Treats the curve as a straight line.
+s01-E3,"Graph B: 2, 8 and 18 are one line apart.",,,L,Numbers the axis in steps that are not equal.
+s01-P26-1,"Nowhere. It stopped, so the energy is gone.",,,F,Lets the energy vanish.
+s01-X26,(a) No change. (b) My cushion is already the best one.,,,H,Keeps one design unchanged.
+s01-X26,(a) I make it blue. (b) It looks better.,,,G,Changes it by liking.
+s02-R1,The taller wave has its tops farther apart.,,,,Changes the wavelength together with the amplitude. Repaired on day 28.
+s02-R2,"The eye still sees the lamp, because the light bends around the card.",,,,Lets light bend around a card. Repaired on day 32.
+s02-P27-1,"(b) O, because the bag did stop.",,,,Takes a cause as something seen. No unit 2 letter.
+s02-P27-2,(a) The music pushed the window.,,,,Puts a cause in the report. No unit 2 letter.
+s02-P27-3,During: the speaker did not do anything.,,,A,Overlooks the paper that trembles on the speaker.
+s02-P27-4,The truck’s speaker stays still.,,,A,Shows no motion at the thing that makes the sound.
+s02-P27-4,Air from the truck flies over and hits the window.,,,I,Sends the air itself all the way. It is a first idea to test on day 39.
+s02-X27,(a) The horn does not move.,,,A,Leaves out motion at the source.
+s02-X27,(a) Air from the horn flies over and hits the sheet.,,,I,Sends the air itself all the way across.
+s02-P28-1,The energy is gone.,,,,Loses the energy. Unit 1 calls this error F. No unit 2 letter.
+s02-P28-2,An arrow from the eye to the leaf.,,,,Sends the light out of the eye. No unit 2 letter.
+s02-P28-3,The taller wave has its tops farther apart.,,,,Changes the spacing along with the height. No unit 2 letter.
+s02-P28-4,"It is taller, so it is longer.",,,,Changes the height along with the spacing. No unit 2 letter.
+s02-P28-5,Why is light bright?,,,,Asks about something that nobody changed. No unit 2 letter.
+s02-P28-6,Is it loud? I would change everything.,,,,Names no single thing to change. No unit 2 letter.
+s02-P28-7,A long arrow on the air and a short one on the speaker.,,,,Makes one push of the pair bigger. Unit 1 calls this error A. No unit 2 letter.
+s02-P28-8,The truck has no mark for motion.,,,A,Shows no motion at the source.
+s02-X28,"(a) C, because the bigger move is the higher note.",,,B,Ties a bigger motion to a higher note.
+s02-P29-1,Roll them at the same time.,,,,Leaves the two different ramps in the plan. No unit 2 letter.
+s02-P29-2,Listen to it.,,,,Names the sound and shows no motion. No unit 2 letter.
+s02-P29-3,The spoon did not shake at all.,,,A,Takes a still look for no motion.
+s02-P29-4,(b) I change the ruler and how hard I pluck.,,,,Changes two things at once. No unit 2 letter.
+s02-X29,(a) She changes the bar and taps the steel one harder.,,,,Changes two things at once. No unit 2 letter.
+s02-P30-1,"(a) There is no energy, because nothing moves.",,,,Leaves out stored energy. No unit 2 letter.
+s02-P30-2,All of them.,,,,Makes no choice to check. No unit 2 letter.
+s02-P30-3,"Spoon: nothing moved, because it is metal.",,,A,Takes a still look for no motion.
+s02-P30-4,(a) They are both fun. (b) One is wood.,,,,Compares the things and not their motions. No unit 2 letter.
+s02-X30,"(a) They are not alike. The block did not vibrate, because wood is solid.",,,A,"Says that a solid thing did not move, although the bead jumped."
+s02-P31-1,"1, 2 and 6 at equal gaps.",,,,"Skips the space for 3, 4 and 5. Unit 1 calls this error L. No unit 2 letter."
+s02-P31-2,0: it is gone.,,,,"Reads 0 as nothing, and not as the rest position. No unit 2 letter."
+s02-P31-3,"The fork goes in neither, because it did not move.",,,A,Takes a still look for no motion.
+s02-P31-4,The points for -1 and -2 are drawn above the rest line.,,,,Leaves out the side of rest. No unit 2 letter.
+s02-P31-5,"They are the same, because both start at 0.",,,,Leaves out the difference. No unit 2 letter.
+s02-P31-6,One arrow that points toward the house.,,,,Shows a motion that only goes one way. No unit 2 letter.
+s02-X31,"(b) The bell is solid, so it stays still.",,,A,Takes a still look for no motion.
+s02-X31,"(a) Y, because it reaches the bigger number.",,,,Looks for the biggest number and not for a return to rest. No unit 2 letter.
+s02-P32-1,One line goes from the lamp through the wall to the eye.,,,,Light does not pass through the wall. Trace the path from the lamp to the top mirror first. No unit 2 letter.
+s02-P32-2,The person still sees the lamp in the top mirror.,,,,The light from the top mirror goes down and not to the eye. No unit 2 letter.
+s02-P32-3,The louder one is faster.,,,B,Joins louder with faster. Point to where both curves cross rest.
+s02-P32-4,"All four are the same, because each one has two waves.",,,,Looks at the count and not at the distance from rest. No unit 2 letter.
+s02-P32-5,"Graph C is the loudest, because it shakes the fastest.",,,B,Joins louder with faster. All four have the same time for one vibration.
+s02-P32-6,A curve of the same height with more waves.,,,B,Makes the note faster and not louder.
+s02-P32-7,A curve of the same height with fewer waves.,,,B,Makes the note slower and not softer.
+s02-P32-8,I changed how many waves there are.,,,B,Joins loudness with how often the surface moves.
+s02-X32,P is louder because it shakes faster.,,,B,Joins louder with faster. The time is the same in both records.
+s02-X32,"Q, because it goes to 4 and P stops at 0.",,,,"Compares one time only, and not the farthest number in each record. No unit 2 letter."
+s02-P33-2,Up the side: how long the ruler is.,,,,The side axis tells how far the tip is from rest. No unit 2 letter.
+s02-P33-3,4 centimeters,,,J,Measures from the bottom to the top. Draw an arrow from rest to the top.
+s02-P33-4,Pair 1: 4 and 10 millimeters.,,,J,Measures from the bottom to the top of each curve.
+s02-P33-5,The curve stops at 2.,,,,Copies the first graph. Check each point against the numbers. No unit 2 letter.
+s02-P33-6,The tip shakes twice as fast.,,,B,Joins farther with faster. Both curves take 1 second.
+s02-P33-7,Window pane: 60 micrometers. Door: 80 micrometers.,,,J,Measures from the bottom to the top.
+s02-X33,12 millimeters and 3 millimeters.,,,J,Measures from the bottom to the top. Part (b) can still be right.
+s02-X33,"They are the same, because they look equally tall.",,,,Does not read the numbers on the side axis. No unit 2 letter.
+s02-P33-1,The range is 13. 9 is 15 from 6.,,,,Adds in place of taking away. No unit 2 letter.
+s02-P34-1,0.4 second: ruler.,,,C,Looks at the number and not at the unit.
+s02-P34-2,The wavelength is 1.,,,C,Takes the time from top to top in graph 2 as a wavelength.
+s02-P34-3,A choice with no reason.,,,,Ask what the student has seen a short or a long thing do. No unit 2 letter.
+s02-P34-4,24 centimeters: 3 vibrations per second.,,,,Gives the count for half a second. Two halves make one second. No unit 2 letter.
+s02-P34-5,All six are T.,,,C,Judges by the look of the curve and not by the title of the axis.
+s02-P34-6,The bottom axis says time.,,,C,The table gives places along the rope at one moment.
+s02-P34-7,Both show a time.,,,C,Judges by the look of the curve.
+s02-P34-8,The wavelength is one third of a second.,,,C,Reads the time from top to top in graph B.
+s02-P34-8,The amplitude is 8 centimeters.,,,J,Measures from the bottom to the top.
+s02-X34,The wavelength is 0.5.,,,C,Reads the time from top to top in graph B as a length.
+s02-X34,The amplitude is 3 centimeters.,,,J,Measures from the bottom to the top.
+s02-X34,4 vibrations happen in one second.,,,,"Counts the whole graph, and graph B lasts 2 seconds. No unit 2 letter."
+s02-P35-1,Only in color: the large blue box and the small red box.,,,,These two differ in size as well. No unit 2 letter.
+s02-P35-3,Card 2: 8 millimeters.,,,J,Measures from the bottom to the top.
+s02-P35-5,It is a nice sound.,,,,Says nothing that the card shows. No unit 2 letter.
+s02-P35-6,"Band 2 is drawn farther out, because it is higher.",,,B,Joins higher with farther.
+s02-P35-7,Band 1: 4. Band 2: 6.,,,,Gives the count for 0.02 second. No unit 2 letter.
+s02-P35-8,"Band 2, because it moves farther.",,,B,Joins higher with farther. Both reach 2 millimeters.
+s02-P35-9,They have the same number of waves.,,,B,Looks at the count to find how far. The counts are 4 and 6.
+s02-X35,"(a) The amplitude, 2 micrometers. (b) The vibrations, 120.",,,B,"Swaps the two. Write one comment, and tick each number that is right for the part named."
+s02-X35,(a) 12.,,,,Gives the count for 0.1 second. No unit 2 letter.
+s02-P36-1,An arrow that stays inside the boundary.,,,,"Nothing crosses. Ask where it comes from, or where it goes. No unit 2 letter."
+s02-P36-2,"Answered, because we talked about it.",,,,Gives no evidence. Ask what was seen or read from a graph. No unit 2 letter.
+s02-P36-3,Higher: the surface moves farther.,,,B,Joins pitch with distance. Check it against the day 35 cards.
+s02-P36-4,The waveform is drawn as a wavy line from the truck to the window.,,,,A waveform is a graph of one point. It is not a picture of the air. No unit 2 letter.
+s02-P36-5,Why is the truck loud?,,,,Asks about the source and not about the gap. No unit 2 letter.
+s02-X36,"X has the higher pitch, because it moves farther.",,,B,Joins higher with farther.
+s02-X36,X: 12. Y: 20.,,,,Gives the count for 0.05 second. The choice of Y can still be right. No unit 2 letter.
+s02-P35-2,A higher sound.,,,B,Joins amplitude with pitch.
+s02-P35-2,5 and 15.,,,,Gives the count for 0.1 second. Ten of these make one second. No unit 2 letter.
+s02-P35-4,Cards 2 and 3.,,,B,Picks the two cards with the larger amplitude.
+s02-P37-1,"It doubles, because the speed doubles.",,,,"Multiply each speed by itself, and compare 4 with 16. No unit 2 letter."
+s02-P37-2,"Yes, yes, yes.",,,,Gives no reason. Ask what makes the student think so. No unit 2 letter.
+s02-P37-3,The buzzer shook the block.,,,,Tells about the near side. Ask what happened on the far side. No unit 2 letter.
+s02-P37-4,"Air path: speaker, nothing, wrap.",,,,Air is a material too. Ask what is between the speaker and the wrap. No unit 2 letter.
+s02-P37-5,Nothing: no sound; our class.,,,,The class had no vacuum. Ask who said it. No unit 2 letter.
+s02-P37-6,Sound travels when there is air.,,,,Leaves out wood and water. Check the first two rows of the table. No unit 2 letter.
+s02-X37,The air carried bits of the bell outside.,,,I,Has matter travel from the source to the sensor.
+s02-X37,"The bell stopped shaking, so there was no sound.",,,,The page says the bell shakes the same way the whole time. Comment: “Read what the bell does.” No unit 2 letter.
+s02-X37,Sound needs a material to travel.,,,,"True, but it uses neither reading. Ask which numbers show it. No unit 2 letter."
+s02-P38-1,They got bigger.,,,,Particles keep their size. Ask how their motion changed. No unit 2 letter.
+s02-P38-2,A box packed full of dots.,,,,Shows a solid or a liquid. Redraw a few molecules with space between them. No unit 2 letter.
+s02-P38-3,The first particle goes to the end of the row.,,,I,Sends the particle along with the push.
+s02-P38-4,Solid: can. Best card: E.,,,,"Card E shows particles, and nobody tested sound there. Look for a card with a result. No unit 2 letter."
+s02-P38-5,One dot has an arrow from the speaker to the window.,,,I,Sends a particle across the gap.
+s02-P38-5,The empty box has a few dots in it.,,,,An empty space has no particles. Rub them out. No unit 2 letter.
+s02-X38,The iron particles run to the other end.,,,I,Sends the particles along with the tap.
+s02-X38,Sound needs air or iron.,,,,"Fits this record, but it is only a list. Ask what air and iron have in common. No unit 2 letter."
+s02-P39-1,A longer arrow on cart 2.,,,,The two forces are always the same size. This is a repair from day 10. No unit 2 letter.
+s02-P39-2,"A mark, with no reason.",,,,Ask what makes the student think so. No unit 2 letter.
+s02-P39-3,My coil ended at the far end.,,,I,Mixes up the coil with the squeeze. Watch only the tape on the next push.
+s02-P39-4,"Coils 1 and 2 are both to the right at moment 2, and all five at moment 5.",,,I,Lets the coils pile up. Each coil goes back when the squeeze has passed.
+s02-P39-5,One long arrow for both.,,,I,Sends the coil along with the energy.
+s02-P39-6,The sound.,,,,The squeeze stands for the sound. Ask what the squeeze goes through. No unit 2 letter.
+s02-X39,"All the dots are at the right end, and E has a long arrow to the right.",,,I,"Sends the particles along with the energy, in both parts. Count it once."
+s02-X39,The dots go up and down in a wavy line.,,,,Draws a graph or a water surface. Ask which way the tap pushes. No unit 2 letter.
+s02-P40-1,5 joules.,,,,Takes away only the 4. Add the 2 joules in the floor too. No unit 2 letter.
+s02-P40-2,It rides along in the band.,,,I,Sends the particle along with the band.
+s02-P40-3,1 is transmitted. 3 is reflected.,,,,Swaps two words. Transmitted goes through to the other side. No unit 2 letter.
+s02-P40-4,The opening’s arrow bounces back.,,,,The first number for the opening is 0. Read what that column says. No unit 2 letter.
+s02-P40-5,The lining’s arrow for 7 goes on into the next booth.,,,,That energy stays in the lining. End the arrow inside. No unit 2 letter.
+s02-P40-6,"The hard panel, because it sends back 7.",,,,Uses the wrong column. Ask which number reaches the next booth. No unit 2 letter.
+s02-P40-6,"The lining, because it destroys 7 units.",,,H,Loses the energy. Ask where the 7 units are now.
+s02-X40,P travels down the hall with the band.,,,I,Sends the particle along with the band.
+s02-X40,"6 units, and they are gone.",,,H,The number is right. Says that absorbed energy is lost.
+s02-P41-1,I would draw it neater.,,,,Changes how it looks. Ask what the model says about the gap. No unit 2 letter.
+s02-P41-2,"Trembles, jumps, still.",,,,Gives no reason. Ask what the towel does to the energy. No unit 2 letter.
+s02-P41-3,The sound got louder.,,,,Tells about the speaker. Write what the rice did. No unit 2 letter.
+s02-P41-4,"An arrow from the speaker to the rice, with no air.",,,,Leaves out the air. Ask what the speaker touches. No unit 2 letter.
+s02-P41-5,The larger one was a higher sound.,,,B,Mixes up amplitude with pitch. The tone was the same each time.
+s02-P41-6,Dots with arrows that run into the window.,,,I,Sends the particles across the gap.
+s02-X41,Air particles fly from the buzzer to the skin.,,,I,Sends the particles across the gap.
+s02-X41,"The skin still moves, because the buzzer still shakes.",,,,Keeps the source and forgets the gap. Ask what is between them now. No unit 2 letter.
+s02-P40-4,Hard panel: 9.,,,,Leaves out the 1 unit that went into the panel. No unit 2 letter.
+s02-P42-1,Bread goes in and disappears.,,,,Leaves out the step and the output. Ask where the small molecules go. No unit 2 letter.
+s02-P42-2,They let the sunlight in.,,,,Names the wrong input. Ask what goes through a hole and what goes through a clear layer. No unit 2 letter.
+s02-P42-3,The brain feels the towel.,,,,Starts at the end of the path. Ask what the towel touches first. No unit 2 letter.
+s02-P42-4,Nerve: shakes.,,,F,Sends the shaking along the nerve.
+s02-P42-5,It tells us everything about eyes.,,,,Leaves out a limit. Ask what you still want to know. No unit 2 letter.
+s02-P42-6,Hearing: sound goes along the nerve to the brain.,,,F,Sends the sound along the nerve.
+s02-P42-6,Every row says light.,,,E,Gives every receptor the same input.
+s02-P42-7,The ear stores what it heard.,,,G,Gives the job of the brain to the ear.
+s02-P42-8,Dogs hear louder sounds.,,,B,Mixes up pitch with loudness.
+s02-P42-9,Card S does not show that the brain is told about the smell.,,,,The card does say that. Ask the pair to read the quoted words again. No unit 2 letter.
+s02-X42,(b) The sound goes in the ear and down the nerve.,,,F,Sends the sound along the nerve.
+s02-X42,(a) “Air particles pass the energy on.”,,,,Marks a right step as wrong. Ask what the air does on day 41. No unit 2 letter.
+s02-P43-1,10 millimeters,,,J,Reads from the bottom to the top.
+s02-P43-2,They both respond to signals.,,,E,Gives both receptors the same input.
+s02-P43-3,Prediction: 16 millijoules.,,,D,Doubles the energy when the amplitude doubles. Mend it from the table.
+s02-P43-4,A point at 4 and 4.,,,,Reads the wrong number for 4 millimeters. Go back to the table. No unit 2 letter.
+s02-P43-5,"A straight line, because both numbers go up.",,,D,Treats the rise as equal steps.
+s02-P1,(a) All four receptors respond to the same thing.,,,E,Gives every receptor the same input.
+s02-P1,(b) The eye remembered the path.,,,G,Gives the memory to the eye.
+s02-X43,(b) The nose remembered it.,,,G,Gives the memory to the nose.
+s02-X43,(a) The nose sees the smoke.,,,E,Gives smell receptors the input for the eye.
+s02-P44-1,6 vibrations per second,,,,Reads the count and leaves out the time. Ask how many in one second. No unit 2 letter.
+s02-P44-2,Keep the bend the same.,,,,Keeps the one thing that we change. No unit 2 letter.
+s02-P44-3,The middle column has the second trial.,,,,Takes the second result and not the middle one. Put the three in order first. No unit 2 letter.
+s02-P44-4,The points are joined to make one straight line from 0 to 48.,,,D,Makes the rise look equal at every step.
+s02-P44-5,"2 times, because the amplitude is 2 times.",,,D,Gives the energy the same change as the amplitude.
+s02-P44-6,The air flies across the street and hits the window.,,,I,Sends the particles across the gap.
+s02-X44,(b) 4 times the amplitude and 4 times the energy.,,,D,Gives the energy the same change as the amplitude.
+s02-X44,(a) The amplitude and the energy.,,,,Names what changed. Ask which columns have one number all the way down. No unit 2 letter.
+s02-E1a,(b) Amplitude: 6 millimeters.,,,J,Reads from the bottom to the top.
+s02-E1a,(b) Frequency: 3 vibrations per second.,,,,Counts the vibrations and leaves out the time. Three vibrations take 0.6 second. No unit 2 letter.
+s02-E1b,(b) Wavelength: 0.2 second.,,,C,Takes the time between tops from the first graph.
+s02-E1b,(b) Wavelength: 8 centimeters.,,,,"Measures half a wave, from a top to the next bottom. No unit 2 letter."
+s02-E1c,"(b) 2 times, and 3 times.",,,D,Gives the energy the same change as the amplitude.
+s02-E1d,(a) The particle flies from the strip to the detector.,,,I,"Sends the particle across the gap. It loses only the two points for the motion, if the energy still goes through the air to the detector."
+s02-E2,(a) The tone goes along the nerve to the brain.,,,F,Sends the sound along the nerve.
+s02-E2,(b) That is right. The ear remembers the tone.,,,G,Gives the memory to the ear.
+s02-X46,"The same answer again, copied from day 45.",,,,Does not mend the mistake. Point to the letter and the back of the card. No unit 2 letter.
+s02-P46-1,The arrow on the ball is longer.,,,,Makes the pair unequal. Go back to day 10. No unit 2 letter.
+s02-P46-2,"The same mistake, in the new case.",,,,Shows that the repair did not hold. List the student for the day 47 Warm-up. No unit 2 letter.
+s03-R1,The comb is a magnet.,,,,Calls the second pull magnetic. Repaired on day 48.
+s03-R2,The ball falls at one speed.,,,,Leaves out the change in speed. Repaired on day 48.
+s03-R3,The fan makes its own energy.,,,,Leaves out the cell. Repaired on day 48.
+s03-P47-1,The speaker blows air to your ear.,,,,Sends the air across the room. Goes back to day 39. No unit 3 letter.
+s03-P47-1,It gets loud.,,,,Names the sound and not a motion. No unit 3 letter.
+s03-P47-2,2 is the magnet and 4 is the coil.,,,,Changes places between the two parts. The coil is wound on the tube that joins the cone. No unit 3 letter.
+s03-P47-2,3 is a wire.,,,,Fills the gap with a part. No unit 3 letter.
+s03-P47-3,The electricity pulled the coil.,,,,Writes an idea in the table and not something seen. No unit 3 letter.
+s03-P47-3,The coil hit the magnet and bounced.,,,A,Reports a touch. A strip of paper went through the gap.
+s03-P47-4,The arrow starts on the magnet and points to the coil.,,,,Draws the force on the other object. Ask which thing we saw move. No unit 3 letter.
+s03-P47-4,"There is no arrow, because nothing touches the coil.",,,A,Leaves out a force that acts across a gap.
+s03-P47-5,The coil touches the magnet when the current is on.,,,A,Closes the gap.
+s03-P47-5,The arrow is there in both drawings.,,,,Shows a force with no current. No unit 3 letter.
+s03-P47-6,The coil moved because it wanted to reach the magnet.,,,,Gives no cause. Ask what changed just before it moved. No unit 3 letter.
+s03-P47-6,The magnet must have touched it.,,,A,Needs contact.
+s03-X47,The coil touches the magnet and drags it.,,,A,Closes the gap.
+s03-X47,The arrow is on the coil and points to the magnet.,,,,"Comment: Which thing is pulled, and which way? No unit 3 letter."
+s03-X47,The arrow is on the magnet and points away from the coil.,,,,"Comment: Which thing is pulled, and which way? No unit 3 letter."
+s03-P48-1,The car makes its energy when it starts.,,,,Starts the energy in the car. Goes back to day 14. No unit 3 letter.
+s03-P48-1,The energy is gone after the launch.,,,,Loses the energy. No unit 3 letter.
+s03-P48-2,"The back of the card is copied, with no try first.",,,,Copies before trying. No unit 3 letter.
+s03-P48-3,The spoon is a magnet now.,,,,Takes a charged thing for a magnet. No unit 3 letter.
+s03-P48-3,There is an arrow on the tissue only.,,,,Leaves out the force on the spoon. No unit 3 letter.
+s03-P48-4,The arrow points to the bottom of the page.,,,,Takes down for the bottom of the page. No unit 3 letter.
+s03-P48-4,The coin falls at one speed.,,,,Leaves the force out of the change in speed. No unit 3 letter.
+s03-P48-5,The buzzer makes the energy.,,,D,Starts the energy in the device.
+s03-P48-5,The energy is used up in the buzzer.,,,,Loses the energy at the end of the path. No unit 3 letter.
+s03-X48,"It goes straight down, because the magnet is not touching it.",,,A,Leaves out the force across the gap.
+s03-X48,It moves to the left.,,,,"Comment, if both arrows are right: Which of your two arrows did you leave out? “It moves down” gets the same one. No unit 3 letter."
+s03-X48,It moves down and to the left at one speed.,,,,Leaves the forces out of the change in speed. No unit 3 letter.
+s03-P49-1,"Nothing more. They go up together, so one causes the other.",,,,Takes a match for a cause. No unit 3 letter.
+s03-P49-1,A longer graph.,,,,Asks for more of the same match. No unit 3 letter.
+s03-P49-2,"We do not need the switch off, because nothing happens.",,,E,Sees no use in a trial to compare with.
+s03-P49-2,Change the switch and the gap.,,,B,Changes two things.
+s03-P49-3,It moved.,,,,Gives no distance and no direction. No unit 3 letter.
+s03-P49-3,"2 centimeters, with no direction.",,,,Leaves out which way. No unit 3 letter.
+s03-P49-4,The coil rests on the magnet.,,,A,Closes the gap.
+s03-P49-5,Row 2 shows it.,,,E,"Uses one trial, with nothing to compare."
+s03-P49-5,The coil touched the magnet for a moment.,,,A,Needs contact.
+s03-P49-6,Nothing else could have moved it.,,,E,Stops at one cause.
+s03-P49-6,A draft. We would switch it on again.,,,,The test does not look for the draft. No unit 3 letter.
+s03-X49,The coil touched it and pushed it.,,,A,Needs contact.
+s03-X49,Trial 2 is enough.,,,E,"Uses one trial, with nothing to compare."
+s03-X49,Trials 2 and 4.,,,,Comment: The current is on in both. What do you compare it with? No unit 3 letter.
+s03-X49,Trials 1 and 3.,,,,Comment: Was the current ever on? No unit 3 letter.
+s03-P50-1,36 vibrations in one second.,,,,Multiplies. Goes back to day 34. No unit 3 letter.
+s03-P50-1,12 vibrations in one second.,,,,Leaves out the 3 seconds. No unit 3 letter.
+s03-P50-2,"Try a bigger magnet, closer, and see if it pulls more.",,,B,Changes two things.
+s03-P50-2,Why do speakers work?,,,,Has nothing to change or measure. No unit 3 letter.
+s03-P50-3,"Brass key, pull, because it is metal.",,,,Writes the guess as a result. Test the key again. No unit 3 letter.
+s03-P50-3,"The coil, push.",,,,Expects a force with no current. No unit 3 letter.
+s03-P50-4,They are all metal.,,,,Leaves out the foil and the key. No unit 3 letter.
+s03-P50-4,They are all shiny.,,,,Uses a look and not a material. No unit 3 letter.
+s03-P50-5,The coil is broken.,,,,Takes “nothing seen” for a fault. No unit 3 letter.
+s03-P50-5,The magnet always pulls the coil.,,,,Does not fit the last row of the table. No unit 3 letter.
+s03-X50,Does a bigger object move more when the magnet is closer? She tests the spoon far away and the bead close up.,,,B,Changes the object and the distance.
+s03-X50,What is magnetism made of?,,,,Comment: What could Rosa do to find out? No unit 3 letter.
+s03-P51-1,The arrow on the light cart is longer.,,,,Takes a bigger change in motion for a bigger force. Goes back to day 10. No unit 3 letter.
+s03-P51-1,There is an arrow on the light cart only.,,,,Leaves out the force on the heavy cart. No unit 3 letter.
+s03-P51-2,"N and N, came closer.",,,,"Reads an end wrong. Check the marks, and test it again. No unit 3 letter."
+s03-P51-2,It moved.,,,,Gives no direction. No unit 3 letter.
+s03-P51-3,"There is no arrow on the block’s magnet, because it did not move.",,,,Leaves out a force because nothing moved. No unit 3 letter.
+s03-P51-3,"There are no arrows, because the magnets never touched.",,,A,Needs contact.
+s03-P51-4,The compass showed how strong the coil is.,,,,Reads a direction as a strength. No unit 3 letter.
+s03-P51-4,Nothing happened with the cell turned around.,,,,Leaves out a direction. Check the clip and test once more. No unit 3 letter.
+s03-P51-5,Magnets always attract.,,,,Leaves out two of the four tests. No unit 3 letter.
+s03-P51-5,The bigger end wins.,,,,Uses size. The magnets are alike. No unit 3 letter.
+s03-P51-6,They are the same.,,,,Gives no difference. No unit 3 letter.
+s03-P51-6,The coil pulls only if it touches.,,,A,Needs contact.
+s03-P51-7,Both arrows start on the coil.,,,,Puts two forces on one object. No unit 3 letter.
+s03-P51-7,"The arrow on the magnet is left out, because the magnet stays still.",,,,Takes “no motion” for “no force.” No unit 3 letter.
+s03-X51,"They do nothing, because they do not touch.",,,A,Needs contact.
+s03-X51,"They attract, because they stay near each other.",,,,Comment: What would the top ring do if nothing pushed it up? No unit 3 letter.
+s03-X51,The arrow on the top ring is the only arrow.,,,,Leaves out the force on the bottom ring. No unit 3 letter.
+s03-P52-1,The energy is used up.,,,,Loses the energy. The unit comes back to this on day 74. No unit 3 letter.
+s03-P52-1,The energy goes back into the cart.,,,,Gives no warming. No unit 3 letter.
+s03-P52-2,It sped up at the end of the lane.,,,,"For like ends, the cart speeds up near the fixed magnet and slows after that. No unit 3 letter."
+s03-P52-2,It rolled because we pushed it.,,,,"The cart is let go, and not pushed. Test it again. No unit 3 letter."
+s03-P52-3,"The motion energy goes up, and the stored energy stays the same.",,,D,Lets motion energy grow with no other change.
+s03-P52-3,The loop is around the cart only.,,,,Puts the stored energy in one magnet. The unit comes back to this on day 72. No unit 3 letter.
+s03-P52-4,The magnet made the motion energy.,,,D,Lets motion energy start from nothing.
+s03-P52-4,Nothing went down.,,,D,Leaves out the stored energy.
+s03-P52-5,The magnet is the source.,,,,"The magnet was there with the switch off, and nothing moved. No unit 3 letter."
+s03-P52-5,The coil makes its own energy.,,,D,Starts the energy in the coil.
+s03-X52,The coils touch when they move.,,,A,Needs contact.
+s03-X52,The coils make the energy themselves.,,,D,Lets motion energy start from nothing.
+s03-X52,Cards 1 and 3 show what the switches do.,,,,Comment: What else was changed on card 3? No unit 3 letter.
+s03-X52,From the current.,,,,Nearly there. Comment: What supplies the current? No unit 3 letter.
+s03-X52,From the stored energy of the two coils.,,,,"Nearly there. Comment: With both switches off, nothing moved. What did the switches connect? No unit 3 letter."
+s03-P53-1,"Ana saw it, because the frogs are gone.",,,E,Takes one change for proof of its cause. Goes back to day 3.
+s03-P53-1,Find out how many fish there are.,,,,Asks for a fact that could not make the idea weaker. No unit 3 letter.
+s03-P53-2,Row 2 is enough.,,,E,Uses one row. Ask what the cardboard did to the air from the fan.
+s03-P53-2,"Yes, because the fan moved the cart too.",,,,Takes the same motion for the same cause. No unit 3 letter.
+s03-P53-2,The cardboard blocks the pull.,,,A,The cart still rolled in row 2.
+s03-P53-3,Put the compass at the two ends.,,,,Leaves out the space beside the magnet. No unit 3 letter.
+s03-P53-3,We do not need a trial with no magnet.,,,E,Has nothing to compare.
+s03-P53-4,The field stops at the cardboard.,,,A,Row 2 shows that the pull goes through.
+s03-P53-4,There is an arrow on the cart only.,,,,Leaves out the force on the fixed magnet. No unit 3 letter.
+s03-P53-5,"The magnet is strong, so it pulled the cart.",,,,Gives no row and no reason about air. No unit 3 letter.
+s03-P53-5,The cardboard proves that there is no air.,,,,There is still air on both sides of the sheet. No unit 3 letter.
+s03-X53,The magnet must touch the nut to move it.,,,A,Needs contact.
+s03-X53,Air gets through the wood and moves the nut.,,,,Still uses air. The shelf has no holes. No unit 3 letter.
+s03-X53,The magnet does not touch the nut.,,,,Comment on (a): Leo does not say that they touch. What does he say moves the nut? No unit 3 letter.
+s03-X53,The field stops at the shelf.,,,A,Comment: How does the pull get to the nut?
+s03-P54-1,"The air only, because sound cannot go through a wall.",,,,Leaves out travel through a solid. Goes back to day 37. No unit 3 letter.
+s03-P54-2,We put the compass near the magnet and looked.,,,,Another class could not repeat it. No unit 3 letter.
+s03-P54-3,Every arrow points to the magnet.,,,,Thinks that a needle points to the magnet from everywhere. No unit 3 letter.
+s03-P54-3,"There are no stars, because the arrows come from the printed record.",,,,"The test is not done yet. The student chooses dots, a groupmate moves the compass, and those arrows get a star. No unit 3 letter."
+s03-P54-4,They all point to the magnet.,,,,Ask what the needle did beside the middle of the magnet. No unit 3 letter.
+s03-P54-5,"No, because there is a gap.",,,,"Answers the other question. Ask what the magnet lies on, and what the compass lies on. No unit 3 letter."
+s03-P54-6,We could make mistakes.,,,,"Names no weakness. Ask which arrow, and why. No unit 3 letter."
+s03-P54-6,"Nothing is wrong, because the needle turned.",,,E,Stops at one cause.
+s03-P54-7,Use a stronger magnet and a new compass.,,,B,Changes two things.
+s03-P54-8,We moved the magnet and used a new compass.,,,B,Changes two things.
+s03-P54-9,It worked.,,,,Gives no arrows and no meaning. No unit 3 letter.
+s03-X54,"No, because the needles turned, so something touched them.",,,A,Needs contact.
+s03-X54,All four arrows point to the magnet.,,,,Thinks that a needle points to the magnet from everywhere. No unit 3 letter.
+s03-X54,All four arrows are turned the wrong way.,,,,Comment: Which end of the magnet does the marked end of the needle point away from? No unit 3 letter.
+s03-X54,The wall and the floor join the clamp to the table.,,,,Comment: Good thinking. Is there still an open gap at the needle? No unit 3 letter.
+s03-P55-1,The median is 3.,,,,"Takes the middle one in the list, with no order. Goes back to day 20. No unit 3 letter."
+s03-P55-1,"The range is 3 to 9, so it is fine.",,,,Does not see that the results are far apart. No unit 3 letter.
+s03-P55-2,The arrows stay the same.,,,,Thinks that the arrow shows the place and not the ends of the magnet. No unit 3 letter.
+s03-P55-2,Only the arrow at the end turns.,,,,Leaves out the arrow beside the middle. No unit 3 letter.
+s03-P55-3,I was right.,,,,Does not say what the needles did. No unit 3 letter.
+s03-P55-4,None. We fixed it.,,,E,Takes one repair for proof.
+s03-X55,"Nothing is wrong, because the needle showed the direction.",,,E,Takes one reading for proof.
+s03-X55,Move the headphones and use a stronger magnet.,,,B,Changes two things.
+s03-X55,Move the headphones.,,,,Nearly there. Comment: How will Dana know that it helped? No unit 3 letter.
+s03-X55,Be careful.,,,,Names no weakness and no change. No unit 3 letter.
+s03-P56-1,"8 newtons, and then 10 newtons.",,,,Adds pushes that point opposite ways. Goes back to day 9. No unit 3 letter.
+s03-P56-1,2 newtons.,,,,Leaves out the direction. No unit 3 letter.
+s03-P56-2,The box is left empty.,,,,Ask which way a needle would point close to one magnet. No unit 3 letter.
+s03-P56-3,"Two arrows are drawn at one dot, one for each magnet.",,,,One needle shows one direction. The two magnets make one field together. No unit 3 letter.
+s03-P56-4,The arrows still go straight across.,,,,Copies map 1. Read dots 3 and 8 again. No unit 3 letter.
+s03-P56-5,The pair with N facing N would pull together.,,,,Goes back to the rule from day 51. No unit 3 letter.
+s03-P56-6,"Each magnet has its own field, and they do not change each other.",,,,Keeps two fields that ignore each other. Ask how a needle could point in two directions. No unit 3 letter.
+s03-X56,"Picture B, because the arrows go to both boxes.",,,,Comment: Do the arrows in B go from one box to the other? No unit 3 letter.
+s03-X56,It depends on which ends face each other.,,,,Nearly there. Comment: What does the field look like each time? No unit 3 letter.
+s03-X56,"Sometimes it goes straight, and sometimes it bends.",,,,Nearly there. Comment: When does it bend? No unit 3 letter.
+s03-P57-1,Cold goes from the coin into the pack.,,,,Turns the energy path around. No unit 3 letter.
+s03-P57-1,The particles in the coin get bigger.,,,,Changes the particles and not their motion. Goes back to day 16. No unit 3 letter.
+s03-P57-2,"Line 2, because it has no air.",,,,Takes a prediction for a result. No unit 3 letter.
+s03-P57-2,Both lines.,,,,"Line 2 comes from a model, and nobody tested it. No unit 3 letter."
+s03-P57-3,Energy comes in from the cell in both systems.,,,,"In the second system, the cell is inside. No unit 3 letter."
+s03-P57-3,The magnet gives the energy.,,,D,"The energy comes from the cell, with the current."
+s03-P57-4,The field is a wall between the coil and the magnet.,,,,A field is not a thing in the gap. It is where the magnet can push or pull. No unit 3 letter.
+s03-P57-4,An energy arrow starts in the magnet.,,,D,The energy comes from the cell.
+s03-P57-5,The electricity pushes the coil.,,,,Leaves out the field. No unit 3 letter.
+s03-P57-5,The magnet touches the coil for a moment.,,,A,Needs contact.
+s03-X57,The magnet hits the weight.,,,A,Needs contact.
+s03-X57,The magnet makes the energy.,,,D,Lets energy start in the magnet.
+s03-X57,"The coil has a field, so the magnet moves it.",,,,Nearly there. Comment: Why does it come back? No unit 3 letter.
+s03-X57,The field goes out.,,,,Comment on (b): What gains energy outside your system? No unit 3 letter.
+s03-P58-1,"2 joules, because the speed is the same.",,,,Leaves out the mass. Goes back to day 12. No unit 3 letter.
+s03-P58-1,18 joules.,,,,Squares the mass. No unit 3 letter.
+s03-P58-2,Nothing else.,,,E,Stops at one cause.
+s03-P58-2,Do it again.,,,,Names no cause. Ask what is checked. No unit 3 letter.
+s03-P58-3,The loop goes around one magnet.,,,G,Puts the energy in one thing.
+s03-P58-3,"The motion energy goes up, and the stored energy stays the same.",,,D,Lets motion energy start from nothing.
+s03-P58-3,"In case 2 the stored energy goes up, because they roll apart.",,,,Forgets that these two push each other apart. No unit 3 letter.
+s03-P58-3,The track slopes.,,,,"A slope rolls both cars the same way, and the track is level. Ask what could push them apart. No unit 3 letter."
+s03-P58-4,The magnet gave the boat its energy.,,,D,Names no change in stored energy. Ask what went down.
+s03-P58-4,The boat moved by itself.,,,D,Leaves out the source.
+s03-X58,The field stops at the screen.,,,A,Loses the force across the gap.
+s03-X58,"The motion energy goes up, and the stored energy stays the same.",,,D,Lets motion energy start from nothing.
+s03-X58,Nothing else could have turned it.,,,E,Takes one trial for proof.
+s03-X58,The loop goes around one thing only.,,,G,Comment: Which two things pull on each other?
+s03-X58,Do it again.,,,,Nearly there. Comment: What are you checking for? No unit 3 letter.
+s03-P59-1,5 units. They are gone.,,,H,Loses the energy that the curtain takes in.
+s03-P59-1,8 units.,,,,Takes away only the 2 that go through. No unit 3 letter.
+s03-P59-2,"The magnet made the boat move, so it has motion energy.",,,D,Names no energy that goes down.
+s03-P59-2,The fixed magnet uses up its stored energy.,,,G,Puts the energy in one magnet.
+s03-P59-3,"It stops, so the energy is used up.",,,H,Loses the energy at the end of a motion.
+s03-P59-4,"The roll is shorter from 5 centimeters, and the bar for 5 is taller.",,,,"The bars do not match the prediction. Ask, “Which start gives the cart more motion energy?” No unit 3 letter."
+s03-P59-5,Start at 5 centimeters with a stronger magnet.,,,B,Changes two things.
+s03-P59-5,One trial at each start is enough.,,,E,Has nothing to compare one trial with.
+s03-X59,The motion energy just starts when he lets go.,,,D,Gives the motion no source.
+s03-X59,The pieces must touch to pull.,,,A,Needs contact.
+s03-X59,"The held piece has the stored energy, and gives it to the other piece.",,,G,Nearly there. Comment: Which two things store it?
+s03-X59,The field gives it energy.,,,,Nearly there. Comment: What goes down while the motion energy goes up? No unit 3 letter.
+s03-P60-1,"It is the same, because it is the same ruler.",,,,Leaves out that the hand adds energy as it bends the ruler farther. No unit 3 letter.
+s03-P60-1,The ruler made it.,,,D,Lets energy start from nothing.
+s03-P60-2,The middle result is all three added together.,,,,"Adds the three. Put them in order, and take the one in the middle. No unit 3 letter."
+s03-P60-3,"The bar at 3 is taller, because they are closer.",,,C,Uses distance alone.
+s03-P60-4,Both pairs have a taller bar at 3 centimeters.,,,C,Uses distance alone.
+s03-P60-4,The loop goes around the fixed magnet.,,,G,Puts the energy in one magnet.
+s03-P60-5,"The energy is gone, because the cart stopped.",,,H,Loses the energy at the end of a motion.
+s03-P60-6,Switch it on once and look.,,,E,Has nothing to compare.
+s03-X60,"2 centimeters, because the pull is stronger there.",,,C,"Comment: Did Nia put energy in, or take it out, on the way to 6?"
+s03-X60,The left magnet stores it.,,,G,Puts the energy in one magnet.
+s03-X60,"6, because they are farther apart.",,,,"Nearly there. Comment: Which way did Nia pull, and which way did the magnets pull? No unit 3 letter."
+s03-X60,Two magnets that repel.,,,,Nearly there. Comment: When do those two store more? Why? No unit 3 letter.
+s03-P61-1,Change the bend and the bead.,,,B,Changes two things.
+s03-P61-2,Look at the magnet for all three.,,,,Leaves out the compass and the warming. No unit 3 letter.
+s03-P61-3,It is used up.,,,H,Accepted as a first idea. It is mended in question 8.
+s03-P61-4,Only the biggest reading is written.,,,E,Leaves nothing to compare.
+s03-P61-5,The magnet touches the coil.,,,A,Needs contact.
+s03-P61-6,The coil gets hot in two seconds.,,,,Reads the long time as two seconds. No unit 3 letter.
+s03-P61-7,The magnet made the motion energy.,,,D,Lets the motion start with no source.
+s03-P61-7,The energy came from the coil.,,,,"Nearly there. Ask, “What supplies the current?” No unit 3 letter."
+s03-P61-8,"The card stopped, so its energy was used up.",,,H,Loses the energy at the end of a motion.
+s03-X61,The energy is gone.,,,H,Loses the energy at the end of a motion.
+s03-X61,The magnet made it.,,,D,Lets the motion start with no source.
+s03-X61,"The coil, in trials 2 and 4.",,,,Nearly there. Comment: What supplies the current? No unit 3 letter.
+s03-X61,Friction.,,,,Nearly there. Comment: What gets a little warmer? No unit 3 letter.
+s03-X61,Into the stored energy of the arm and the coil.,,,,Nearly there. Comment: The arm rubs on its pin. What does that do? No unit 3 letter.
+s03-P62-1,"Yes, because its force was lower.",,,B,Takes two changes for one cause.
+s03-P62-2,To be fair.,,,,"Not finished. Ask, “If the current changed too, what could we not tell?” No unit 3 letter."
+s03-P62-3,The middle result is all three added together.,,,,"Adds the three. Put them in order, and take the one in the middle. No unit 3 letter."
+s03-P62-4,"Two dots, one for each card.",,,,Plots only the middle results. No unit 3 letter.
+s03-P62-5,More turns gave more current.,,,B,Changes the current too. Read model record 1 again.
+s03-P62-6,Record 3 changed the turns.,,,,Mixes up the two records. No unit 3 letter.
+s03-P62-7,"3: motion, from the fixed magnet.",,,G,Puts the energy in one magnet.
+s03-P62-7,"2: motion, because the needle turned once.",,,,Look again at “stays turned.” The needle is still. No unit 3 letter.
+s03-X62,Coil Q had more turns and more current.,,,B,Changes two things.
+s03-X62,The current was the same.,,,,Nearly there. Comment: What was different? No unit 3 letter.
+s03-X62,It has more turns.,,,,Nearly there. Comment: What does the record say about the current? No unit 3 letter.
+s03-P63-1,Question one. Ask people.,,,,Has nothing to change in a class test. No unit 3 letter.
+s03-P63-2,Both pairs move together.,,,,Expects a pull every time. Look at the first pair again. No unit 3 letter.
+s03-P63-3,They pull only when they touch.,,,A,Needs contact.
+s03-P63-4,"The energy starts in the coil, because the coil moves.",,,D,Lets the energy start with no source.
+s03-P63-4,"The card stopped, so the energy ran out.",,,H,Loses the energy at the end of a motion.
+s03-P63-5,Change the gap and use new strips.,,,B,Changes two things.
+s03-P63-5,Why is tape sticky?,,,,Has nothing to change and measure about the charge. No unit 3 letter.
+s03-X63,"Yes, because the rotor had no energy before.",,,D,Lets energy start in the coil.
+s03-X63,Change the gap and the charge together.,,,B,Changes two things.
+s03-X63,Is the pull weaker when the gap is bigger?,,,,"Right, with a fair test. Comment: We know this one. What could you find out next? No unit 3 letter."
+s03-X63,How does the pull change with the gap? I measure the pull.,,,,Nearly there. Comment: What else could change the pull? No unit 3 letter.
+s03-X63,"No, because on card A the energy of the cell goes down.",,,,Nearly there. Comment: What does the other card add? No unit 3 letter.
+s03-X63,"The coil had a current but nothing moved, so the coil does not make the energy.",,,,Nearly there. Comment: What supplies the current? No unit 3 letter.
+s03-P64-1,The particles travel through the wall to the other side.,,,,Sends the particles across. Ask where the first particle is at the end. No unit 3 letter.
+s03-P64-1,The energy travels.,,,,Says nothing about one particle. No unit 3 letter.
+s03-P64-2,Hold tape near tape and see what happens.,,,,"Another class could not repeat it. Ask how each strip is made, and where it is held. No unit 3 letter."
+s03-P64-2,Use a new hanging strip and move it closer each time.,,,B,Changes two things.
+s03-P64-3,To be fair.,,,,"Names nothing that is still there. Ask, “In round 1, what is still there that could move the strip?” No unit 3 letter."
+s03-P64-3,To charge the strip.,,,,The pair in round 1 has almost no charge. No unit 3 letter.
+s03-P64-4,Round 2: it moved because it touched.,,,A,Ask how big the gap was when it first moved.
+s03-P64-4,"The words are there, but there are no stars.",,,,Ask which readings the student moved or called. Three stars are needed. No unit 3 letter.
+s03-P64-5,"The new strip was stronger, because we moved it closer.",,,B,Mixes a new strip with a new distance.
+s03-P64-5,Charge pulls.,,,,Leaves out the pair that pushed apart. No unit 3 letter.
+s03-P64-6,We could make mistakes.,,,,"Names no weakness. Ask which reading, and why. No unit 3 letter."
+s03-P64-6,"Nothing is wrong, because the strip swung.",,,E,Stops at one cause.
+s03-P64-7,Use new tape and hold it closer.,,,B,Changes two things.
+s03-P64-7,Do it again more carefully.,,,,Does not say what changes. Ask what the group would do differently. No unit 3 letter.
+s03-P64-8,We changed the strip and the distance.,,,B,Changes two things.
+s03-P64-8,We tested it again.,,,,Does not say what changed. No unit 3 letter.
+s03-P64-9,It worked.,,,,Gives no reading and no meaning. No unit 3 letter.
+s03-P64-9,"The strip moved with no charged strip, so nothing about charge is true.",,,E,"Forgets that a charged strip pushed it away, and hands did not."
+s03-P65-2,A taller bar at 3 centimeters.,,,C,Uses “closer” for a pair that attracts. Ask which way the hand pulled.
+s03-P65-2,A loop around the held strip only.,,,G,Puts the energy in one strip.
+s03-P65-3,"Step 2: D, and step 3: A.",,,,"Swaps the needle and the pointer. The needle shows the field, and the pointer shows a push or a pull on the coil. No unit 3 letter. Take it if the student says why."
+s03-P65-3,Step 1: A.,,,,The needle shows the field. Ask what happens with the switch off. No unit 3 letter.
+s03-P65-4,"The coil makes energy, and that shakes the cone.",,,D,Lets energy start in the coil.
+s03-P65-4,The magnet touches the cone and pushes it.,,,A,Needs a touch. Ask what is in the gap.
+s03-P66-1,Why do magnets pull?,,,,No test in this class can answer it. Ask what the student could change. No unit 3 letter.
+s03-P66-1,Is a bigger magnet better?,,,,Names nothing to measure. Ask what “better” would look like. No unit 3 letter.
+s03-X64,Hold the wool straw closer.,,,B,Changes the cloth and the distance.
+s03-X64,See if the straws stick when they touch.,,,A,Looks for a touch.
+s03-X64,Look at the charge.,,,,Nearly there. Comment: Nobody can see charge. What can you see? No unit 3 letter.
+s03-X64,It moves.,,,,"Part (b), nearly there. Comment: Which way, and how far? No unit 3 letter."
+s03-X64,Rub each one until it is charged.,,,,Nearly there. Comment: How will the rubbing be fair? No unit 3 letter.
+s03-X65,"Yes, because the ring went higher.",,,E,Stops at one cause.
+s03-X65,Turn off the heater and use a bigger ring.,,,B,Mends one thing and changes another.
+s03-X65,She did each test only once.,,,,"A true weakness, and nearly there. Comment: What else was different in test 2? No unit 3 letter."
+s03-X65,Turn off the heater.,,,,"Part (b), nearly there. Comment: What will Zara see if she is right? No unit 3 letter."
+s03-M1,Something must have touched the ball.,,,A,Needs a touch.
+s03-M1,"The path bent, so the magnet did it, and nothing else could.",,,E,Stops at one cause.
+s03-M1,Take the magnet away and use a new track.,,,B,Part (c). Changes two things.
+s03-M1,Start the ball from the other end of the track.,,,,"Part (c). The low side and the magnet stay where they are, so this checks no lean. No unit 3 letter."
+s03-M1,The magnet pulls and pushes it without touching.,,,,"Part (b). True, but the field is missing. No unit 3 letter."
+s03-M2,The shuttle made its own energy.,,,D,Gives the motion energy no source.
+s03-M2,The motion energy is used up.,,,H,Lets energy disappear.
+s03-M2,The stored energy of the fixed magnet goes down.,,,G,Puts the energy in one magnet.
+s03-M2,Friction stopped it.,,,,Names a force. Ask what gets warmer. No unit 3 letter.
+s03-P65-1,6 millijoules,,,,Doubles the energy as well as the amplitude. No unit 3 letter.
+s03-P65-1,7 millijoules,,,,Adds 4 in place of multiplying. No unit 3 letter.
+s03-P67-1,0.8 newton.,,,,Counts each step as 0.1. Ask how big one small step is. No unit 3 letter.
+s03-P67-1,0.53 newton.,,,,Counts each step as 0.01. Ask how big one small step is. No unit 3 letter.
+s03-P67-2,How strong the magnet is.,,,,"Leaves out the gap. Ask, “Would it read the same with a thicker pad?” No unit 3 letter."
+s03-P67-2,The energy of the magnet.,,,,"A force scale reads a pull, in newtons. No unit 3 letter."
+s03-P67-3,We change the gap and use a stronger magnet each time.,,,B,Changes two things.
+s03-P67-3,We do one pull at each gap.,,,E,One pull cannot show if it was a bad one.
+s03-P67-4,A table with one space for each gap.,,,E,Leaves room for one pull only.
+s03-P67-5,The magnet makes the energy that moves the cone.,,,D,Energy comes from nowhere. Ask what goes down.
+s03-P67-5,The energy is used up when the cone stops.,,,H,"Ask what got warmer, and where the sound went."
+s03-P67-6,"The pull goes up, because there is more field in a bigger gap.",,,,"It is a guess, so do not correct it. Day 68 tests it. No unit 3 letter."
+s03-X67,(a) The magnet has energy that never runs out.,,,D,Energy comes from nowhere.
+s03-X67,"(b) Use the big magnet with both covers, and change the scale too.",,,B,Two things still change.
+s03-P68-1,2 centimeters.,,,,Takes the last from the first. Ask for the biggest and the smallest. No unit 3 letter.
+s03-P68-2,6.3 newtons.,,,,"Adds and does not divide. Ask, “Can the mean be bigger than every reading?” No unit 3 letter."
+s03-P68-2,2.0 newtons.,,,,That is the middle reading. Ask how we find the mean. No unit 3 letter.
+s03-P68-3,"1.45, and we crossed out 1.75.",,,E,"Drops a reading with no reason. Keep it, and pull again."
+s03-P68-4,"For 0.50, 0.65 and 0.50, the mean is 0.50.",,,E,Takes one reading. Add all three and divide by 3.
+s03-P68-4,"For 0.50, 0.65 and 0.50, the mean is 1.65.",,,,Adds and does not divide. No unit 3 letter.
+s03-P68-5,They spread because the magnet changed.,,,,The magnets are the same. Ask what the puller or the caller did. No unit 3 letter.
+s03-P68-5,"One pull would be fine, because it is the same magnet.",,,E,The readings differ with the same magnet.
+s03-X68,"(a) One pull is enough, because it is the same hook.",,,E,Trusts one reading.
+s03-X68,(b) 4.2 newtons.,,,,"The middle reading, not the mean. No unit 3 letter."
+s03-X68,(b) 9.3 newtons.,,,,Divides only the last number by 3. No unit 3 letter.
+s03-P69-1,2 units.,,,,Doubles the energy with the speed. The unit 1 graph rises more with each step. No unit 3 letter.
+s03-P69-2,"With means of 1.55 and 0.55, the guess is 1.05.",,,F,"That is halfway in the pull too, on a straight line. Do not correct it. The test in Groups checks it."
+s03-P69-3,"0.85, because it came first.",,,E,Uses one pull.
+s03-P69-4,"It drops by the same amount, because the gap grows by the same amount.",,,F,Ask for the two numbers.
+s03-P69-5,The graph shows that the field is weaker.,,,,The graph shows only gap and pull. No unit 3 letter.
+s03-P69-6,Cross out 0.95.,,,,Drops a reading without checking it. Pull again first. No unit 3 letter.
+s03-P69-6,The mean is enough.,,,E,The mean hides the odd pull.
+s03-P69-7,Does a stronger magnet pull harder when it is closer?,,,B,Changes two things.
+s03-X69,"(a) Yes, the pull goes down every time.",,,F,Going down is not the same as equal drops.
+s03-X69,(b) Use a bigger magnet and a smaller gap.,,,B,Changes two things.
+s03-P70-1,The pull stops.,,,,"The current still flows, the other way. No unit 3 letter."
+s03-P70-1,The pull gets stronger.,,,,"Turning the cell around changes the direction, not the size. No unit 3 letter."
+s03-P70-2,The number of magnets.,,,,That is the thing that changes. No unit 3 letter.
+s03-P70-3,"For 0.50, 0.65, 0.50 and 0.55, the mean is 0.73.",,,,Divides by 3 out of habit. Count the pulls. No unit 3 letter.
+s03-P70-4,Record 5: more turns and more current.,,,B,Look at the current bars. They are the same.
+s03-P70-5,The record proves our dots.,,,,"A model is not a measurement. Our dots are the evidence, and the model agrees with them. No unit 3 letter."
+s03-P70-6,"Two magnets pull harder, because they were closer.",,,B,The gap stayed the same.
+s03-P70-6,Two magnets pull exactly twice as hard.,,,,The readings do not show that. Ask for the two means. No unit 3 letter.
+s03-P70-7,"A larger current: stronger, measured.",,,,We could not measure current. Ask which reading shows it. No unit 3 letter.
+s03-X70,"(a) A and C, because C has more turns.",,,B,The current changed too.
+s03-X70,(b) He should compare A and D.,,,B,Three things changed.
+s03-P71-1,"Nothing, because the wall does not move.",,,,"The wall pushes back with the same size. Unit 1, day 10. No unit 3 letter."
+s03-P71-2,The pull depends on the gap.,,,,"Ask, “Which way does it go?” No unit 3 letter."
+s03-P71-3,"Use a small gap, two magnets and many turns together.",,,B,Does not say what each change does alone.
+s03-P71-3,Each centimeter takes away the same amount of pull.,,,F,Look at the two drops from day 69.
+s03-P71-4,Earth pushes the book down.,,,,Gravity always pulls. No unit 3 letter.
+s03-P71-5,The loop goes around the book only.,,,G,"Ask, “Which two things pull on each other?”"
+s03-P71-5,"The bar is taller on the mat, because the book is closer to Earth.",,,C,"Ask which way the hand moved the book, and which way Earth pulled."
+s03-P71-5,The arrow on Earth is much shorter.,,,,"The two pulls are equal, like the hand and the wall. No unit 3 letter."
+s03-P71-6,"The mat, because it is closer to Earth.",,,C,Closer is not always more. The pair pulls together.
+s03-P71-6,The book has more energy.,,,G,Earth and the book store it together.
+s03-X71,(a) Use a stronger magnet in the bird.,,,,"The bird cannot change. Ask, “What cannot change?” No unit 3 letter."
+s03-X71,(b) The pull drops by the same amount each time.,,,F,The first step takes away the most.
+s03-X71,(a) Change the turns and the current together to see which one works.,,,B,Two changes at once cannot show which one worked.
+s03-P72-1,Closer for every pair.,,,C,A hand puts energy in when it moves against the force.
+s03-P72-2,The magnet gives the energy.,,,D,"Ask, “What happens with the switch off?”"
+s03-P72-3,The pull is bigger at 40 centimeters.,,,,"The scale was still moving, or it was not upright. Hold it still and read again. No unit 3 letter."
+s03-P72-4,"All three bars are the same, because the pull is the same.",,,,"The pull is the same, but the hand lifts farther. No unit 3 letter."
+s03-P72-4,The bar at 10 centimeters is the tallest.,,,C,Closer is not always more.
+s03-P72-5,The book has more energy when it is high.,,,G,Ask which two things store it.
+s03-P72-5,The energy was used up when the book landed.,,,H,It went into sound and a little warming.
+s03-X72,(a) Change the charge and move them closer.,,,B,Changes two things.
+s03-X72,"(b) A loop around the book only, and “The book keeps its energy.”",,,G,One thing cannot store it. Earth and the book do.
+s03-P68-1,25 centimeters.,,,,Adds the two ends. No unit 3 letter.
+s03-T2,"The pad pushes the cover, and the cover pushes the flag.",,,A,Part (b). Needs a touch.
+s03-T2,"The flag swung, so nothing else needs a check.",,,E,Part (c). Stops at one result.
+s03-T2,(a) A magnetic field moves the flag.,,,,"Mixes the two kinds of field. The flag has a charge, and is not a magnet. No unit 3 letter."
+s03-T2,(c) We could make mistakes.,,,,Names no weakness and no reading. No unit 3 letter.
+s03-T2,(d) We did the test again.,,,,Names no change and no result. No unit 3 letter.
+s03-T1,Change the turns and the current together.,,,B,Changes two things. It loses the first point of that row only.
+s03-T1,Row 1: Why does the pull grow when the gap grows?,,,F,Does not fit the table. It loses the first point of row 1 only.
+s03-T1,Row 1: The pull drops by the same amount each time. Why?,,,F,The drops are 6 and then 3. It loses the first point of row 1 only.
+s03-T1,I keep everything else the same.,,,,"Names nothing. One point off in all, for the whole item. No unit 3 letter."
+s03-T1,Row 6: I measure how strong the force is.,,,,Does not tell a pull from a push. It loses the second point of row 6. No unit 3 letter.
+s03-T4,The arm got energy from nowhere.,,,D,Gives the motion energy no source.
+s03-T4,The motion energy is used up.,,,H,Lets energy disappear.
+s03-T4,The stored energy of the fixed magnet goes down.,,,G,Puts the energy in one magnet.
+s03-T4,The spring stops the arm.,,,,Names no energy. No unit 3 letter.
+s03-P73-1,Why are magnets magnetic?,,,,Has no answer yet. Ask for one that our tests can answer. No unit 3 letter.
+s03-P73-2,None.,,,,"Ask, “What did our tests not show?” No unit 3 letter."
+s03-P74-1,"Closer, in every row.",,,C,Uses distance alone. Ask which way the force acts.
+s03-P74-2,A loop around the magnet only.,,,G,Puts the energy in one thing.
+s03-P74-3,The magnet gives the speaker its energy.,,,D,The cell is the source. Ask what goes down.
+s03-P74-4,"Change the gap and the cell, and see if it is louder.",,,B,Changes two things.
+s03-P74-5,"The same mistake, in the new case.",,,,Shows that the repair did not hold. The list helps to choose the groups on day 76. No unit 3 letter.
+s03-X74,(a) The air touched them.,,,A,"Needs a touch. The fan was off, and the sleds with no charge stayed still."
+s03-X74,"(a) One try is enough, because the others stayed still.",,,E,One try can be an accident.
+s03-X74,(b) The energy is used up.,,,H,Ask what got a little warmer.
+s03-T3,"The tags: the tags store more when they are close, so the bar is higher in the second picture.",,,C,Uses distance alone. The bar point of the tags is lost.
+s03-T3,"The parcel: the parcel stores more on the floor, because it is closer to Earth.",,,C,Uses distance alone. The bar point of the parcel is lost.
+s03-T3,The parcel: a loop around the parcel only.,,,G,"Puts the energy in one thing. The loop point of the parcel is lost, and the arrows are judged by themselves."
+s03-T3,"The magnets: the arrows point toward each other, and “they slide together.”",,,,"Takes the push for a pull. Only the arrow point is lost, because the sentence follows from the arrows. No unit 3 letter."
+s03-T3,The magnets: “They slide apart.”,,,,"Gives no reason, so the last point is not earned. No unit 3 letter."
+s04-P77-1,Seen: it rained in the night.,,,,Writes an idea as if it was seen. No unit 4 letter.
+s04-P77-2,The street turned.,,,,Misses that only the Sun has a new place. No unit 4 letter.
+s04-P77-3,"The Sun, Earth and the Moon in a row, with no arrows.",,,,Nothing in the model can make a change. No unit 4 letter.
+s04-P77-4,Earth's shadow covers part of the Moon.,,,A,"A first idea. It is marked as an idea to test, and tested on day 88."
+s04-P77-5,The Moon is pretty.,,,,Writes a comment and not a question. No unit 4 letter.
+s04-P78-1,Run the computer model again.,,,,Checks a model with the same model. No unit 4 letter.
+s04-P78-2,"Both get the same, because the lamps match.",,,,Leaves out that light spreads as it travels. No unit 4 letter.
+s04-P78-3,Nothing is wrong. Bigger stars look brighter.,,,,Leaves out distance. No unit 4 letter.
+s04-P78-4,The Sun goes around the cup each day.,,,,Moves the Sun and keeps Earth still. No unit 4 letter.
+s04-P78-5,It is noon in both places.,,,,Leaves out that Earth turns one place toward the Sun before the other. No unit 4 letter.
+s04-P78-6,"December has the shortest shadow, because it has the shortest day.",,,,Ties a short day to a short shadow. No unit 4 letter.
+s04-P78-7,"It is the same, because June is always summer.",,,,Thinks that every place has its longest days in June. No unit 4 letter.
+s04-P78-8,"They look the same, because the lights match.",,,,Leaves out distance. No unit 4 letter.
+s04-P78-9,The Sun goes around Earth each day.,,,,Moves the Sun and keeps Earth still. No unit 4 letter.
+s04-P78-10,"In December, because the shadow is longer.",,,,Ties a long shadow to a high Sun. No unit 4 letter.
+s04-P79-1,A line goes from the eye to the cup.,,,,Draws sight as something that leaves the eye. No unit 4 letter.
+s04-P79-2,"It proves it, because eight years is a long time.",,,,Takes a pattern as proof of a cause. No unit 4 letter.
+s04-P79-3,Both arrows point the same way.,,,,Forgets that the Sun is on another side. No unit 4 letter.
+s04-P79-4,"Spin fits all three, because Earth always spins.",,,,Uses one motion for a change at the same hour. No unit 4 letter.
+s04-P79-5,On April 29 the light bends into the street.,,,,Lets light turn a corner in the air. No unit 4 letter.
+s04-P79-6,Both columns say spin.,,,,Uses one motion for everything. No unit 4 letter.
+s04-P79-7,"One arrow around Earth, labeled one year.",,,,Mixes the two motions. No unit 4 letter.
+s04-P80-1,It answers which note is best.,,,,Asks about something that was kept the same. No unit 4 letter.
+s04-P80-2,Question 4 is a year question.,,,,Misses that the hour changes too. No unit 4 letter.
+s04-P80-3,The sunset comes back after six months.,,,,Misses that six months later it is going the other way. No unit 4 letter.
+s04-P80-4,"It passes only once, in June.",,,,Misses the way back. No unit 4 letter.
+s04-P80-5,Compare the Sun at 8 a.m. in February with the sunset in June.,,,,Changes the hour and the date together. No unit 4 letter.
+s04-P80-6,“Why does the sunset move?” is a what question.,,,,Takes a cause question for one that a table can answer. No unit 4 letter.
+s04-P81-1,"13, 49 and 73 with equal gaps between them.",,,,Lists the numbers in order and leaves out the scale. No unit 4 letter.
+s04-P81-2,"One group, named sky.",,,,Puts every question together. No unit 4 letter.
+s04-P81-3,A shorter line means a faster Sun.,,,,Thinks that the Sun moves along the line. No unit 4 letter.
+s04-P81-4,The June day is longer because Earth is closer to the Sun.,,,C,Uses distance and leaves out the path.
+s04-P81-5,Earth is closer to the Sun in June.,,,C,Allowed as an idea to test today. Day 83 tests it.
+s04-X77,Earth's shadow covers the Moon.,,,A,"A first idea. It is not corrected now, and it is tested on day 88."
+s04-X77,The Moon moves.,,,,"Nearly there. Ask, “Where is it two weeks later?” No unit 4 letter."
+s04-X78,"The lamp is farther, because it is small.",,,,Uses size and leaves out how much light it gives off. No unit 4 letter.
+s04-X78,The Sun goes around Earth each day.,,,,Moves the Sun and keeps Earth still. No unit 4 letter.
+s04-X78,The Sun is above us at noon.,,,,"Nearly there. Ask, “Is it straight above? Then there would be no shadow.” No unit 4 letter."
+s04-X79,"Spin, both times.",,,,Uses one motion for a change at the same hour. No unit 4 letter.
+s04-X79,The star flew across the sky.,,,,Moves the star and keeps Earth still. No unit 4 letter.
+s04-X79,Its orbit.,,,,"Nearly there. Ask, “What stayed the same in rows A and C?” No unit 4 letter."
+s04-X80,Compare 10 a.m. in December with noon in February.,,,,Changes the hour and the date together. No unit 4 letter.
+s04-X80,Why does it reach farther in winter?,,,,"Nearly there. Ask, “Can this table tell us why?” No unit 4 letter."
+s04-X80,How does the light change?,,,,"Nearly there. Ask, “Which row or column do you read?” No unit 4 letter."
+s04-X81,Earth is closer to the Sun in June.,,,C,Uses distance and leaves out the path.
+s04-X81,The Sun moves more slowly in June.,,,,Changes the speed of the turning. No unit 4 letter.
+s04-X81,"P, because the Sun is higher at noon.",,,,"Nearly there. Ask, “Which path is above the horizon for longer?” No unit 4 letter."
+s04-X81,"P, because it is summer.",,,,"Nearly there. Ask, “What in the drawing shows a longer day?” No unit 4 letter."
+s04-X81,Because Earth is tilted.,,,,"Nearly there. Ask, “What does the tilt do to the path?” No unit 4 letter."
+c1-E75a,"First row: A, C and F. Second row: D, E and H. Third row: B and G. Last row: empty.",,,A,Unfair tests are used as if they were fair. 0 of 6.
+c1-E75b,"(a) 0.1 newton with 0.8 kilogram, and 0.3 newton with 1.6 kilograms. (b) The same. (c) The time and the track. (d) The speed before and after. (e) The shelf, with right as plus. (f) Three times.",,,A,"Both things change together in each test, so boxes (a) and (b) are 0. 4 of 6."
+c1-E75c,"(a) The titles and units are right. The wave goes 1.5 above and 1.5 below, and the amplitude arrow goes from a bottom to a top. One whole wave takes 20 centimeters, with a right arrow. (b) 2 hertz.",,,,"Amplitude measured from bottom to top, as in unit 2 error J. 4 of 6."
+c1-E75d,Everything on graph A is right. Graph B has a straight line from the first point to the last. Twice the speed gives 2 times the energy.,,,C,The energy is taken to grow evenly with speed. 4 of 6.
+c1-E75e,"Card C. One train is heavier, and both end at 0.5, so mass does not matter.",,,A,An unfair test is used as evidence. 0 of 2.
+c1-E75e,"Card A. Mass does not matter, because both trains sped up.",,,B,"The card is right, and the numbers are not used. 1 of 2."
+c1-E75f,"Both give 80 millijoules, so both are allowed.",,,C,Energy is doubled for speed as well as for mass. 1 of 2.
+c1-E75g,"8 centimeters, because 4 times 2 is 8.",,,D,The energy is taken to grow evenly with amplitude. 0 of 2.
+c1-P76-1,"Less than 15 newtons, because the gatepost does not move.",,,,"A thing at rest is taken to push less. It is a unit 1 idea, answered aloud at once."
+c1-P76-2,"(a) Runs 1 and 3. (b) Both reach 2.0, so mass does nothing.",,,A,Both mass and net force are different in runs 1 and 3.
+c1-P76-4,"12 millimeters, because 20 is 4 times 5, and 4 times 3 is 12.",,,D,The energy is taken to grow evenly with amplitude.
+c1-X76,"(a) The net force. The mass stayed the same. (b) 60 joules, because the speed is twice as big.",,,C,Energy is doubled when speed is doubled.
+s04-R1,The farther star looks brighter. The Sun is so bright because it is the biggest star.,,,,No tick in the box named light. Day 78 answers it.
+s04-R2,"December, because its shadow is 200 centimeters. The sketch shows the Sun going around Earth.",,,,No tick in the box named graph or the box named turn. Day 78 answers both.
+c1-P76-3,"Twice the mass gives 160 joules, and so does twice the speed. Both are allowed.",,,C,Energy is doubled for speed as well as for mass.
+s04-P82-1,A line goes from the eye to the ball.,,,,Draws sight as something that leaves the eye. No unit 4 letter.
+s04-P82-2,17 and 64.,,,,"Measures from the line that stands straight up from the ground, and not from the ground. No unit 4 letter."
+s04-P82-3,73 in June and 26 in December.,,,,"Copies Manhattan, and thinks that one date is the same everywhere. No unit 4 letter."
+s04-P82-4,The June path is the high one.,,,,Draws the paths of the northern half. No unit 4 letter.
+s04-P82-5,The axis swings over to the other side.,,,,Turns the axis with the seasons. No unit 4 letter.
+s04-P82-5,Earth is closer in June.,,,C,Uses distance. Day 83 tests it.
+s04-X82,The axis swings over.,,,,Turns the axis between the positions. No unit 4 letter.
+s04-X82,Because it is tilted.,,,,"Nearly there. Ask, “Which way does Kai’s half lean each time?” No unit 4 letter."
+s04-P83-1,Change the ball and the height.,,,,Changes two things at once. No unit 4 letter.
+s04-P83-2,"The distance idea says the north, because it leans closer.",,,C,Treats the lean as a change of distance. The centers of the two circles are almost equally far away.
+s04-P83-3,The north is longer at both places.,,,,"The cup was turned, so N leaned toward the lamp both times. No unit 4 letter."
+s04-P83-4,Both halves had a long day in June.,,,,Gives one season to all of Earth. No unit 4 letter.
+s04-P83-5,Earth is closer in summer.,,,C,Keeps distance as the cause.
+s04-P83-6,"Earth leans closer in June, so it is warmer.",,,C,Turns the lean back into distance.
+s04-X83,Only the southern half has summer.,,,,"Nearly there. Ask, “What does the lean do to the light there?” No unit 4 letter."
+s04-P84-1,39 centimeters.,,,,"Adds, and does not divide. No unit 4 letter."
+s04-P84-2,"10 both times, because it is the same card.",,,,Leaves out the lines that miss the card. No unit 4 letter.
+s04-P84-3,June for all four.,,,,Gives the northern pattern to all of Earth. No unit 4 letter.
+s04-P84-4,"Anchorage changes least, because it is cold.",,,,Uses the temperature and not the two columns. No unit 4 letter.
+s04-P84-5,Both cities have winter.,,,,Gives one season to all of Earth. No unit 4 letter.
+s04-P84-5,N leans toward the light.,,,,Draws June. No unit 4 letter.
+s04-P84-6,"In December it is winter everywhere, because Earth leans far away.",,,C,"Keeps distance as the cause, for all of Earth."
+s04-P84-7,The axis stands straight up in March.,,,,"Moves the axis. It still leans, but sideways to the Sun. No unit 4 letter."
+s04-X84,"Summer in both, because Earth is closer.",,,C,"Uses distance, for all of Earth."
+s04-X84,Q.,,,,"Reads the table the wrong way round, or gives the southern town a northern pattern. No unit 4 letter."
+s04-X84,"Winter, because the seasons are opposite.",,,,"Nearly there. Ask, “What makes them opposite?” No unit 4 letter."
+s04-P85-1,"The drops are equal, because each step is 1 centimeter.",,,,Expects equal steps to make equal changes. No unit 4 letter.
+s04-P85-2,Tokyo.,,,,Gives December the northern half’s summer. No unit 4 letter.
+s04-P85-3,Change the angle and move the lamp closer.,,,,Changes two things at once. No unit 4 letter.
+s04-P85-4,"17 both times, because the window is the same.",,,,"Counts the light that goes in, and not the squares that it covers. No unit 4 letter."
+s04-P85-5,The light gets weaker because it is tilted.,,,,Makes the slant weaken the light by itself. No unit 4 letter.
+s04-P85-6,"60, because 50 is twice 25.",,,,Doubles the count with the angle. No unit 4 letter.
+s04-P85-7,"Nothing, we counted right.",,,,Leaves out the soft edge and the part squares. No unit 4 letter.
+s04-X85,"June, because Earth is farther away.",,,C,Uses distance.
+s04-X85,"December, because it is winter.",,,,Gives the farm the seasons of the northern half. No unit 4 letter.
+s04-X85,Use a brighter lamp.,,,,Does not see that two things changed. No unit 4 letter.
+s04-X85,"June, because it is winter there.",,,,"Nearly there. Ask, “What is the Sun’s height like in winter?” No unit 4 letter."
+s04-P86-1,12 units.,,,,Adds the part that is sent back. No unit 4 letter.
+s04-P86-2,10 units.,,,,Thinks that more squares give each one more. No unit 4 letter.
+s04-P86-3,The count at 50 is larger than the count at 25.,,,,"The book was on the wrong line, or the sheets were mixed up. No unit 4 letter."
+s04-P86-4,The units grow with the squares.,,,,Divides the wrong way round. No unit 4 letter.
+s04-P86-5,Earth is closer in June.,,,C,Uses distance.
+s04-P86-5,The Sun is higher in June.,,,,Leaves out what that does to the light and the ground. No unit 4 letter.
+s04-P86-6,"It predicts a cold January, because Earth is far away then.",,,C,Has the distances the wrong way round.
+s04-X86,Mia is right.,,,C,Keeps distance as the cause.
+s04-X86,Town S is closer to the Sun.,,,C,Uses distance between two halves of Earth.
+s04-X86,It has more hours.,,,,"Nearly there. Ask, “What does the other column tell you?” No unit 4 letter."
+s04-X86,14.2 is more than 10.1.,,,,"Nearly there. Ask, “What does that do to the ground?” No unit 4 letter."
+s04-X82,Tovi is closer at position B.,,,C,Uses distance as the cause.
+s04-X83,"At position A the southern half has summer, because it is closer.",,,C,Keeps closer as the cause.
+s04-X83,The axis at position B leans the other way.,,,,Turns the axis between the positions. No unit 4 letter.
+s04-P83-3,"Place 1: north 10.6, south 16.2.",,,,Measured the dark part. The string must run through the tape marked L. No unit 4 letter.
+s04-P87-1,"Question one, because it is about magnets.",,,,Picks a topic and not a test. No unit 4 letter.
+s04-P87-2,One.,,,,Forgets that the sunset point comes back. No unit 4 letter.
+s04-P87-3,Only February.,,,,Reads the table on one side of December. No unit 4 letter.
+s04-P87-4,The axis leans the other way in December.,,,,Turns the axis with the seasons. No unit 4 letter.
+s04-P87-5,"The days get longer everywhere, because Earth is closer.",,,C,"Uses distance, for all of Earth."
+s04-P87-5,Because Earth is tilted.,,,,"Nearly there. Ask, “What does the sunset point do between October and February?” No unit 4 letter."
+s04-P87-6,Earth’s shadow covers the Moon.,,,A,Uses Earth’s shadow. Day 88 tests it.
+s04-X87,"A, because Sela is closer.",,,C,"Uses distance, for the whole planet."
+s04-X87,Only Sela’s shadow.,,,A,"Uses a shadow for the shape, in (b)."
+s04-X87,"B, because it is tilted.",,,,"Nearly there. Ask, “If one half leans toward the star, what does the other half do?” No unit 4 letter."
+s04-X87,Only the moon and the planet.,,,,"Nearly there. Ask, “What sends the light?” No unit 4 letter."
+s04-P88-1,Lamps 1 and 3.,,,,Two things differ. No unit 4 letter.
+s04-P88-2,"All, because half of the Moon is always lit.",,,,"Counts the lit half, and not the part on our side. No unit 4 letter."
+s04-P88-2,None.,,,,Takes the side turned away from Earth. No unit 4 letter.
+s04-P88-3,Place 5 has less lit than place 4.,,,,The viewers did not lean in at mark 5. No unit 4 letter.
+s04-P88-4,Earth’s shadow is on the Moon.,,,A,"The Moon is held too low, or the student expects this shadow."
+s04-P88-5,The half away from Earth is shaded.,,,,"Thinks that Earth lights the Moon, or that the far side is the dark side. No unit 4 letter."
+s04-P88-6,"Yes, because Earth blocks the light.",,,A,Keeps Earth’s shadow as the cause.
+s04-X88,Nia is right.,,,A,Keeps Earth’s shadow as the cause.
+s04-X88,The half away from Earth is shaded.,,,,Thinks that the far side is the dark side. No unit 4 letter.
+s04-X88,"Half, because half is always lit.",,,,"Nearly there. Ask, “Is all of the lit half on our side?” No unit 4 letter."
+s04-X88,More than half.,,,,Nearly there. Ask for the side that faces Earth. No unit 4 letter.
+s04-X88,Phases are not shadows.,,,,"Nearly there. Ask, “Which way does Earth’s shadow point?” No unit 4 letter."
+s04-P89-1,"2 seconds, and then 10.",,,,Reads the first top as the time of one vibration. No unit 4 letter.
+s04-P89-2,Place 3.,,,,Goes around the wrong way. No unit 4 letter.
+s04-P89-3,"14 days, from new to full.",,,,Counts half of a round. No unit 4 letter.
+s04-P89-4,"April 7, 30 days after March 8.",,,,"Adds a round to a new moon, and so finds a new moon. No unit 4 letter."
+s04-P89-5,Earth’s shadow covered half of it.,,,A,Keeps Earth’s shadow as the cause.
+s04-P89-6,Why is the Moon dark sometimes?,,,,Names nothing to move. No unit 4 letter.
+s04-X89,Ono’s shadow covers half of the moon.,,,A,Keeps the shadow as the cause.
+s04-X89,"Full, or new.",,,,Does not divide the round into quarters. No unit 4 letter.
+s04-X89,Half.,,,,"Nearly there. Ask, “How far around is it on day 30?” No unit 4 letter."
+s04-X89,Why is there no eclipse?,,,,"Nearly there. Ask, “What would you move in the model?” No unit 4 letter."
+s04-P90-1,"None, the energy is gone.",,,,Lets energy disappear. No unit 4 letter.
+s04-P90-2,An eclipse all four times.,,,B,Thinks that every full or new moon makes an eclipse.
+s04-P90-3,Earth’s own shadow makes the spot on Earth.,,,,Does not follow the light past the small ball. No unit 4 letter.
+s04-P90-4,"All of them, because the Moon was full.",,,B,Thinks that every full moon makes an eclipse.
+s04-P90-5,The Moon is in the middle both times.,,,,Changes over the two names. No unit 4 letter.
+s04-X90,"Q is an eclipse, because the moon is full.",,,B,Thinks that every full moon makes an eclipse.
+s04-X90,P is an eclipse because Ono’s shadow falls on the moon.,,,,Turns the light around. No unit 4 letter.
+s04-X90,Yes in P and no in Q.,,,,"Nearly there. Ask, “Which ball is in the dark?” No unit 4 letter."
+s04-X90,P is a lunar eclipse.,,,,Nearly there. The two names are changed over. No unit 4 letter.
+s04-P91-1,20 units.,,,,Doubles the energy with the amplitude. No unit 4 letter.
+s04-P91-2,"London, because it is in the light.",,,,Picks the day side. The Moon is below the horizon there. No unit 4 letter.
+s04-P91-3,I see that the Moon is hot.,,,,Writes an idea as something seen. No unit 4 letter.
+s04-P91-4,"It is red, so it glows.",,,,Thinks that a red thing must make light. No unit 4 letter.
+s04-P91-5,It does not miss. Every full moon is an eclipse.,,,B,Leaves out the tilt of the path.
+s04-P91-5,Earth’s axis is tilted.,,,,Uses the wrong tilt. No unit 4 letter.
+s04-P91-6,The model predicts a red Moon.,,,,Reads the drawing into the model. On day 90 the ball was dark. No unit 4 letter.
+s04-X91,"Yes, it glows.",,,,Thinks that a red thing must make light. No unit 4 letter.
+s04-X91,Both can see it.,,,,Leaves out Earth in the way. No unit 4 letter.
+s04-X91,A.,,,,"Nearly there. Ask, “Why not B?” No unit 4 letter."
+s04-X91,No.,,,,"Nearly there. Ask, “What else could make a white thing look red?” No unit 4 letter."
+s04-P92-1,The red light goes along the nerve to the brain.,,,,Thinks that light goes past the eye. No unit 4 letter.
+s04-P92-2,The Moon’s rock turned red both times.,,,,"Thinks that the Moon itself changed. Point to the white paper under a red light, from day 91. No unit 4 letter."
+s04-P92-3,"The two paths cross the same air, because the layer has one thickness.",,,,Reads the layer and not the path. Ask the student to lay a ruler on each path. No unit 4 letter.
+s04-P92-4,It is redder at night.,,,,"Uses the clock and not the air. Ask, “What color was the Moon at midnight?” No unit 4 letter."
+s04-P92-5,"It fits, because the Moon was red.",,,,"Looks at the color alone. Ask, “How much air was above it?” No unit 4 letter."
+s04-P92-6,The air adds red to the light.,,,,"Then the light would be brighter. Ask, “Why is it dimmer?” No unit 4 letter."
+s04-P92-6,The Moon is farther away when it is low.,,,,Uses distance and not air. No unit 4 letter.
+s04-P92-7,Look at the water.,,,,"Nothing is changed. Ask, “What would you do the second time?” No unit 4 letter."
+s04-X92,The wall changed.,,,,"Not yet. Thinks that the thing changed, and not the light. No unit 4 letter."
+s04-X92,"The Sun turns red, or it is farther away.",,,,Not yet. Leaves out the air. No unit 4 letter.
+s04-X92,The light goes through more air.,,,,"Nearly there. Ask, “What does the air do to the light?” No unit 4 letter."
+s04-X92,The air adds red.,,,,"Nearly there. Ask, “Then why is the wall dimmer?” No unit 4 letter."
+s04-P93-1,"The same, because the books match.",,,,Leaves out the height. No unit 4 letter.
+s04-P93-2,The red goes up.,,,,"Compares red with blue, and not red with red. Ask, “Is 63 more than 89?” No unit 4 letter."
+s04-P93-3,More bits make more light.,,,,"No light is added. Ask, “How many units started?” No unit 4 letter."
+s04-P93-4,"It is gone, because the light was absorbed.",,,D,Thinks that absorbing destroys energy.
+s04-P93-5,The far end is the sky.,,,,"Ask, “Where are you when you see the low Sun?” No unit 4 letter."
+s04-P93-6,The sky is blue because it reflects the sea.,,,,"Leaves out the air. Ask, “What color came out at the sides of the tub?” No unit 4 letter."
+s04-P93-6,The air makes the light red.,,,,The air adds no red. Compare the units before and after the tub. No unit 4 letter.
+s04-P93-7,It was right.,,,,"Ask, “Which number from tub 1 shows it?” No unit 4 letter."
+s04-X93,Kim is right.,,,D,Not yet. Thinks that absorbing destroys energy.
+s04-X93,"Blue, absorbed. Green, transmitted. Red, scattered.",,,,Not yet. Two colors are wrong. No unit 4 letter.
+s04-X93,Energy cannot be destroyed.,,,,"Nearly there. Ask, “Where is the energy now?” No unit 4 letter."
+s04-X93,"Blue, absorbed. Green, transmitted. Red, absorbed. The energy warms the block.",,,,"Nearly there. One color is wrong. Ask, “Where did the 59 units come out?” No unit 4 letter."
+s04-P94-1,The wavelength is 14 centimeters.,,,,"Reads the place of the last top, and not the space between two tops. No unit 4 letter."
+s04-P94-2,The second wave has its tops closer together.,,,E,Thinks that brighter light has a shorter wavelength.
+s04-P94-3,It was the same both times.,,,,The card may have moved. Point to the mark for the first try. No unit 4 letter.
+s04-P94-4,"Red, blue, green.",,,,"The order is mixed. Look again, from one edge to the other. No unit 4 letter."
+s04-P94-5,The two paths are the same.,,,F,Thinks that all the colors turn by the same amount.
+s04-P94-5,The light curves inside the prism.,,,,Light goes straight inside one material. No unit 4 letter.
+s04-P94-6,"Yes, because they all go through one prism.",,,F,Leaves out the record.
+s04-P94-7,Water does not bend light.,,,,Then the strip would not move. Point to the second mark. No unit 4 letter.
+s04-X94,"In (a), the tops are closer together.",,,E,Not yet. Thinks that brighter light has a shorter wavelength.
+s04-X94,"In (b), the tops are closer together, or nothing changed.",,,,Not yet. Turns color and wavelength around. No unit 4 letter.
+s04-X94,"Both waves are right, with no reason in (b).",,,,"Nearly there. Ask, “What does the space between two tops tell us?” No unit 4 letter."
+s04-P95-1,The sound is destroyed in the mat.,,,D,Thinks that absorbing destroys energy.
+s04-P95-2,"It stops none, because it is clear.",,,I,Thinks that a clear thing lets all the light through.
+s04-P95-2,The energy of the blue light is gone.,,,D,Thinks that absorbing destroys energy.
+s04-P95-3,The book was bright.,,,,"Looks at the book, and not at the two cards. No unit 4 letter."
+s04-P95-4,"The light ends in the dark card stock, and its energy is gone.",,,D,Thinks that absorbing destroys energy.
+s04-P95-5,"The Sun is too far away, or it is not loud enough.",,,H,Thinks that a loud sound could cross empty space.
+s04-P95-5,There is air all the way to the Sun.,,,G,Thinks that light needs air.
+s04-P95-6,The bright wave has its tops closer together.,,,E,Thinks that brighter light has a shorter wavelength.
+s04-X95,They hear the bell.,,,H,Not yet. Thinks that sound crosses an empty gap.
+s04-X95,"They cannot see the flash, because there is no air.",,,G,Not yet. Thinks that light needs air.
+s04-X95,Omar is right.,,,I,Not yet. Thinks that a clear thing lets all the light through.
+s04-X95,The energy of the green light is gone.,,,D,Not yet. Thinks that absorbing destroys energy.
+s04-X95,They see the flash because light is faster than sound.,,,,"Nearly there. It is true, but it is not the reason. Ask, “What is there between the ships?” No unit 4 letter."
+s04-P96-1,It shows where the field is strongest.,,,,Reads strength from a direction. No unit 4 letter.
+s04-P96-2,The Moon makes the red light.,,,,"Ask, “What reaches the Moon inside the shadow?” No unit 4 letter."
+s04-P96-2,The light goes straight past Earth to the Moon.,,,,"Then it would miss the shadow. Ask, “Where does the light turn?” No unit 4 letter."
+s04-P96-3,Earth’s shadow is red.,,,,"A shadow is a place with little light. Ask, “Where does the light in it come from?” No unit 4 letter."
+s04-P96-4,Sound crosses empty space.,,,H,Thinks that sound needs no material.
+s04-P96-4,Light does not cross empty space.,,,G,Thinks that light needs air.
+s04-P96-5,"Yes, because 40 kilometers is big.",,,,Leaves out the smallest thing that shows. No unit 4 letter.
+s04-P96-6,Is space cold?,,,,Not about a size or a distance. No unit 4 letter.
+s04-X96,The Moon makes its own light.,,,,Not yet. Leaves out sunlight. No unit 4 letter.
+s04-X96,"The Moon looks brighter, or blue.",,,,Not yet. Turns the effect of the air around. No unit 4 letter.
+s04-X96,The dust is red and colors the light.,,,,Not yet. Thinks that the air adds red. No unit 4 letter.
+s04-X96,"It is darker red, because of the dust.",,,,"Nearly there. Ask, “What does dust do to the blue light?” No unit 4 letter."
+s04-P97-1,None.,,,,It is an extra. It is not scored. No unit 4 letter.
+s04-P97-2,I am sure of everything.,,,,Ask for one idea and one day. No unit 4 letter.
+s04-M1,(a) Earth’s shadow covers part of the Moon.,,,A,Uses Earth’s shadow for the phases.
+s04-M1,(d) Every full moon makes an eclipse.,,,B,Leaves out the tilted path.
+s04-M1,(e) The planet is closer to its star in the warm season.,,,C,Uses distance for the seasons.
+s04-M1,"(c) and (d) are right, but changed over.",,,,Write “line-up” on the list. No unit 4 letter.
+s04-M2,(a) The light in the padding is destroyed.,,,D,Thinks that absorbing destroys energy.
+s04-M2,(c) The tops are closer together.,,,E,Thinks that brighter light has a shorter wavelength.
+s04-M2,(d) Both colors bend the same.,,,F,Thinks that all colors bend by one amount.
+s04-M2,(e) Light needs air to cross.,,,G,Thinks that light needs a material.
+s04-M2,(e) A loud sound would cross the gap.,,,H,Thinks that sound needs no material.
+s04-M2,"(f) Panel Z, because it is clear.",,,I,Thinks that a clear panel is right for every color.
+s04-P98-1,So that it looks neat.,,,,Leaves out the real size. No unit 4 letter.
+s04-P98-2,"8,000 centimeters.",,,,Mixes the real size and the drawn size. The student writes “real” and “drawn” on one drawing. No unit 4 letter.
+s04-P98-2,18 centimeters.,,,,"Adds ten. The student fills in a strip for 1,000, 2,000 and 10,000 kilometers. No unit 4 letter."
+s04-P98-3,About 1 centimeter.,,,,"Count the zeros together: 13,000 beside 10,000,000. No unit 4 letter."
+s04-P98-4,Mercury is 5 centimeters wide.,,,,"Divided by 1,000. Ask, “Which scale does this line use?” No unit 4 letter."
+s04-P98-4,"Jupiter is wider than the distance to Mercury, because 14 is more than 6.",,,Q,Compares two lengths that have different scales.
+s04-P98-5,"Model 1 is right, because it shows the sizes and the distances in one drawing.",,,O,Trusts one scale for everything.
+s04-P98-6,The radius of the core: M.,,,P,Thinks that the spacecraft saw or measured the core itself.
+s04-P98-7,"Model R, because Mercury is made of rock.",,,,Does not use the pulls. 61 is far from 100. No unit 4 letter.
+s04-P98-8,A mark at 2 centimeters.,,,,"Uses 1 centimeter for 1,000 kilometers. No unit 4 letter."
+s04-X98,"Model A, because one scale shows everything truly.",,,O,Draws a circle at the top on day 99.
+s04-X98,"The planet is as wide as its distance in space, because both are 4 centimeters.",,,Q,"Draws a circle, if the student writes this as true and not as the wrong idea of a reader."
+s04-X98,"8 centimeters, and 4 centimeters.",,,,"A slip in dividing. It is mended, and has no circle. No unit 4 letter."
+s04-P99-1,No arrow on the ball that is held.,,,,"Point to day 71: Earth pulls a book, with nothing touching it. No unit 4 letter."
+s04-P99-2,"The Moon is slowest, because it is far away.",,,,The four distances are nearly the same. Wait for the times. No unit 4 letter.
+s04-P99-3,No. The most mass has the smallest number of days.,,,,Numbers the times from the shortest. Read the line again together. No unit 4 letter.
+s04-P99-4,"Io is fastest, because it is closest.",,,,Io is the farthest of the four. No unit 4 letter.
+s04-P99-5,An arrow points away from the planet.,,,J,Thinks that gravity pushes. Note the letter for day 100.
+s04-P99-5,No arrow on the Moon.,,,L,Thinks that there is no gravity in orbit. Note the letter for day 100.
+s04-P99-6,How many moons are there?,,,,"Not about the pull. Ask, “What puzzles you about this arrow?” No unit 4 letter."
+s04-X99,"The more mass the planet has, the longer its moon takes.",,,,The pattern is turned around. Draws a circle at the top. No unit 4 letter.
+s04-X99,"The moons take different times, because they are at different distances.",,,,Does not use the mass. The distance is the same for all three. Draws a circle. No unit 4 letter.
+s04-X99,Gravity pushes the moon away from the heavy planet.,,,J,Note the letter for day 100.
+s04-X99,Only the planet pulls. The moon does not.,,,K,Note the letter for day 100.
+s04-X99,"There is no gravity up there, so the moon just goes around.",,,L,Note the letter for day 100.
+s04-P2,"(a) They agree, because the numbers are close.",,,,"No range, so no point for (a). No unit 4 letter."
+s04-P2,"(b) The spacecraft, because it is closest.",,,,"No number, so no half for (b). No unit 4 letter."
+s04-P2,(c) The spacecraft photographed the core.,,,P,No half for (c).
+s04-P100-1,Yes. The heavier cart rolls farther.,,,,"Two things changed. Ask, “What else was not the same?” No unit 4 letter."
+s04-P100-2,The arrow points away from the star.,,,J,"Thinks that gravity pushes. Ask, “Where is the thing that pulls?”"
+s04-P100-2,The arrow lies along the path.,,,,"Shows the motion, and not the pull. No unit 4 letter."
+s04-P100-3,Only the bigger mass changes the pull.,,,K,Read A and B again. The ball of 5 was the smaller one.
+s04-P100-4,The arrows point away from the star.,,,J,"Ask, “Where is the thing that pulls?”"
+s04-P100-4,"No arrow, because it goes around by itself.",,,L,"Look at run 1, which has no pull."
+s04-P100-5,"Yes, because heavier things are pulled harder.",,,,"It is pulled twice as hard, but it is also twice as hard to turn. No unit 4 letter."
+s04-P100-6,(a) Only the bigger mass matters.,,,K,Rows A and B change the smaller mass.
+s04-P100-6,(d) The table is too short to read.,,,,"Not a limit of the evidence. Ask, “What did nobody test?” No unit 4 letter."
+s04-P100-7,Sentence 3 is about the time.,,,,The word “pulled” is about the force. No unit 4 letter.
+s04-X100,"(a) Pairs 1 and 2, because the pull doubles.",,,K,Only the bigger mass changes there. Draws a circle at the top.
+s04-X100,"(b) More, because the planet pushes the moon less.",,,J,Thinks that gravity pushes. Draws a circle.
+s04-X100,"(b) The same, because nothing pulls the moon.",,,L,Thinks that there is no gravity in orbit. Draws a circle.
+s04-X100,(a) Pairs 1 and 4.,,,,"Both masses change. Mended, with no circle. No unit 4 letter."
+s04-P101-1,Both go up.,,,,"Ask, “Where does the motion energy come from?” No unit 4 letter."
+s04-P101-2,The arrows point away from the star.,,,J,"Ask, “Where is the thing that pulls?”"
+s04-P101-3,A line straight out from the star.,,,,"Ask, “Which way was it moving just before?” No unit 4 letter."
+s04-P101-3,"The planet goes on around, because it does not need a pull.",,,L,Look at the path after day 60.
+s04-P101-4,"It turns slower, because 0.5 is less than 14.",,,,The number is the time for one turn. Less time means faster. No unit 4 letter.
+s04-P101-5,The bits push each other into the middle.,,,N,"With the pull off, nothing gathers. Ask, “What does each bit pull on?”"
+s04-P101-6,The dust pushes itself into planets.,,,N,"Ask, “What does each bit pull on?”"
+s04-P101-6,The arrows point out of the disk.,,,J,Compare it with the frame where the pull is off.
+s04-P101-7,Nothing. There is no gravity in space.,,,L,Ask what the path was with no pull.
+s04-X101,(a) Ana is right. Things float in space.,,,L,Draws a circle at the top.
+s04-X101,(b) The arrow points away from Keppa.,,,J,Draws a circle.
+s04-X101,"(b) The dashed line goes straight out from Keppa, or it curves.",,,,Draws a circle. Repaired with error L. No unit 4 letter.
+s04-X101,"(a) There is gravity, because Keppa has mass.",,,,"Does not use the path. Mended, with no circle. No unit 4 letter."
+s04-P102-1,The rest of the energy is gone.,,,D,"Thinks that energy can end. Ask, “What did the sound go into?”"
+s04-P102-2,Our galaxy is the Sun and its planets.,,,M,"That is the solar system. It has one star, and a galaxy has very many."
+s04-P102-3,The black hole in the middle.,,,,It has about 4 million Suns of mass. The galaxy has about 100 billion stars. No unit 4 letter.
+s04-P102-3,Nothing pulls the Sun.,,,L,Its path would be straight.
+s04-P102-4,"With no pull, the Moon would stay where it is.",,,L,"It is moving, so it would go straight on."
+s04-P102-5,"A ring around the whole galaxy, because it is our solar system.",,,M,Our solar system is one star with its planets.
+s04-X102,(a) Jo is right. The star needs no pull.,,,L,Draws a circle at the top. Joins the gravity group on day 104.
+s04-X102,(a) The lumps push each other together.,,,N,Draws a circle.
+s04-X102,(a) The star goes around our Sun.,,,M,Draws a circle.
+s04-X102,"(b) Y fits, because the star is on a path around the galaxy.",,,,"Draws a circle. A model made the frames, and they show a short piece. No unit 4 letter."
+s04-P1,Box 1: The cloud gets smaller.,,,,"No pull, so no point for box 1. No unit 4 letter."
+s04-P1,"Box 2: The cloud is round now, with a lot of gas in the middle.",,,,"No flat shape and no star, so no point for box 2. No unit 4 letter."
+s04-P1,Box 3: The dust pushes itself into planets.,,,N,No point for box 3.
+s04-P1,Box 4: The arrow points away from the Sun.,,,J,No point for the arrow.
+s04-P1,Box 4: The pull changes the path.,,,,Does not say how the path changes. No unit 4 letter.
+s04-T1,(a) The sound’s energy is gone.,,,D,No point for (a).
+s04-T1,(a) The padding blocks the sound.,,,,Does not say where the energy goes. No unit 4 letter.
+s04-T1,"(b) The film is clear, so every color goes through.",,,I,No point for (b).
+s04-T1,(b) Blue goes through and red does not.,,,,Does not say that the red comes back. No unit 4 letter.
+s04-T1,"(c) Pad everything, because it stops sound.",,,,Earns the point for sound only. No unit 4 letter.
+s04-T4,(a) One scale for both drawings.,,,O,No point for (a).
+s04-T4,(b) The core is 1 centimeter wide.,,,,"The radius is 1 centimeter, so the core is 2 centimeters wide. No unit 4 letter."
+s04-T4,"(c) They agree, because they are close.",,,,"Does not say that 10,000 is inside the range. No unit 4 letter."
+s04-T4,(d) The camera saw both.,,,P,No point for (d).
+s04-T4,"(d) The core was worked out, because the radio showed its motion.",,,,"Copied from the table, with no change, pull or gravity. No unit 4 letter."
+s04-T4,"Orsa is larger than its distance, because 5 is more than 3.",,,Q,Costs no point if the drawings are right.
+s04-T3,(a) Nothing pulls it. It just goes around.,,,L,No points for (a).
+s04-T3,(b) The lumps push each other together.,,,N,No point for the lumps.
+s04-T3,(c) The black hole in the middle pulls it.,,,,No point for what pulls. The pull comes from many stars. No unit 4 letter.
+s04-T3,(d) Another galaxy has another sun and other planets.,,,M,No point for (d).
+s04-T3,(e) They fly off into space.,,,,No straight line and no direction. No unit 4 letter.
+s04-T2,(b) Only the bigger mass matters.,,,K,A right pair of rows still earns its point.
+s04-T2,(b) More mass gives more force.,,,,"No rows, so no point. No unit 4 letter."
+s04-T2,(c) The planet pushes the moon around.,,,J,No points for (c). A push from the planet is an outward force.
+s04-T2,(c) There is no gravity up there.,,,L,No points for (c).
+s04-T2,(c) The moon is in orbit.,,,,"Names no cause, so no points for (c). No unit 4 letter."
+s04-T2,"(d) No, it could be different in other places.",,,,Does not say what the rows leave out. No unit 4 letter.
+s04-P103-1,A statement about space.,,,,Ask for a question mark. No unit 4 letter.
+s04-P104-1,"The back of the card, copied.",,,,Ask for the drawing before the sentence. No unit 4 letter.
+s04-P104-2,The same case with a new name.,,,,"Ask, “What else could change?” No unit 4 letter."
+s04-P104-3,"You are right, the shadow grows.",,,A,"Ask where Earth’s shadow points when the Moon is a thin, lit edge."
+s04-P104-4,I made it neater.,,,,"Ask, “Which idea is different now?” No unit 4 letter."
+s04-P104-5,Now I know more.,,,,Ask for one idea that changed. No unit 4 letter.
+s04-X104,"Sky: (a) The moon should be dark, because every full moon has an eclipse.",,,B,Look at the tilted path.
+s04-X104,Light: (a) The red light is gone.,,,D,The filter got warmer.
+s04-X104,Gravity: (a) Only the bigger rock matters.,,,K,"The smaller mass was doubled, and the pull doubled."
+s04-X104,Scale: (a) A camera took a picture of the core.,,,P,Nobody has seen the core.
+s04-X104,(b) If somebody proved me wrong.,,,,"Not a record. Ask, “What would they see or measure?” No unit 4 letter."
+s05-R1,"The leaf tears, because the offspring have them too.",,,,No tick in the box named inherited. Day 106 answers it.
+s05-R2,The taller plants have better genes.,,,,No tick in the box named water. Day 106 answers it.

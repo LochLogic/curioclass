@@ -15,13 +15,13 @@ A simile uses an explicit comparison such as like; a metaphor presents one thing
 Both need context. Near-synonyms can differ in force. A conventional expression's meaning
 comes from its use, not the literal meanings of all its words. Category names can overlap.
 
-Day 8 reads earlier portions first, then releases and performs the reserved endings after the exit. Perform the exact on-file oral
+Hear children 13 to 24 in six pairs on day 8. Release the endings at the exit and perform them after collection. Perform the exact on-file oral
 reading and stage the printed directions. Teacher-operated paper figures replace missing audio.
 Use only floor-level seating and soft taps; nobody must act. The transcript alone cannot prove performance.
 
 Use choice-cards.md, feature-labels.md, meaning-record.md, the carried log/roles/wall,
 and separate complete reading copies. Print only the current day of each sheet.
-Keep choice-key.md and exit-key.md teacher-only. Day 6 has one pocket-comparison exit. Its separate relationship Exit box uses two Independent reading minutes.
+Keep choice-key.md and exit-key.md teacher-only. Day 6 begins with the unassisted November 12 mark before any labels. Then use P6-4, P6-1, K6-1 and P6-5 in order. Keep the pocket comparison for the exit. Its separate relationship Exit box uses two Independent reading minutes.
 The old extra simile explanation is now an isolated comparison-label choice, not another exit.
 
 A/O: match claims to actual words. B/C: remove topic-only labels and personal opinions.
@@ -32,7 +32,7 @@ AA: compare opposites; AJ: compare intensity. H/I/X/AL use letters, phrasing and
 Day 7 gives written feedback on a taught-poem meaning record; day 8 independently revises,
 day 9 finalizes. It is not cold reading. Day 9's fresh collection uses 35 minutes;
 written feedback takes fifteen. No reteaching or scored correction in that feedback part.
-Day 10 holds the ten-minute instruction/revision route; judgment follows on day 11.
+Day 10 holds the ten-minute instruction/revision route; judgment follows on days 10 and 11.
 
 ## Daily arrangements
 
@@ -90,3 +90,7 @@ Keep December 13 (reading-007.md) for day 7's exit; practice uses December 2 and
 Day 8 reserves both third prose paragraphs, the last verse stanza and the scene's ending.
 Those endings are on reading-008.md. Perform them after X08 is collected.
 Keep N9/P9/S9 unavailable until day 9. Read each assigned part completely after its reservations release.
+
+## Skills papers
+
+In Together use the two practice words and the sentence for the day on the blank practice sheet (u01-1/dictation.md). Keep the spelling slip (u01-1/spelling.md) separate. At the Skills exit use the teacher’s word-key.md for two fresh words. Collect both spellings before uncovering today’s section of word-boxes.md. Mark the division and meaning separately on the unit record. Return the four marks privately at the next teaching warm-up for word work.

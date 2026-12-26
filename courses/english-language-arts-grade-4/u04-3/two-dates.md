@@ -10,7 +10,6 @@ teacher_note: Read the two dated messages from installment 10. Keep the separate
 
 | First side | Reverse side |
 |---|---|
-| August 1920 | November 1921 |
-| Greeting: ____________________ | Greeting: ____________________ |
+| Date __________ | Date __________ |
 
-Find a greeting on each side in the released passage.
+Copy each date beside the side where it appears.

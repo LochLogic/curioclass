@@ -10,7 +10,7 @@ teacher_note: Cut at the heading. Hold the second part back. Use one relevant co
 
 Illustrative examples are made up. Use the named histories for historical clues.
 
-Compare the 1790s party clue with the date of the House vote.
+Compare the year Washington started with the year Adams started.
 
 ## Fold here until the fresh try
 

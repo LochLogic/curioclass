@@ -22,7 +22,7 @@ Borrowing scissors requires seven tokens returned plus two for borrowing.
 
 ## Day 54 practice
 
-A poster club borrows ten tokens and owes thirteen.
+A poster club borrows ten tokens and owes twelve.
 
 | Loan | Interest | Repayment |
 |---|---|---|

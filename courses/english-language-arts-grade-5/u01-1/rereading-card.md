@@ -10,7 +10,7 @@ credit: ours
 1. Read with a purpose.
 2. Tell your partner one place the phrasing helped you.
 3. Give one cue about a word, pause or expression.
-4. Read the same part again.
+4. Read the same part twice more. Check phrasing, expression and meaning.
 
 My purpose ____________________________
 

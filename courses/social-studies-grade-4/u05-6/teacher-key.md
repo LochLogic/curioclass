@@ -83,8 +83,8 @@ For day 103 check the focus sort privately. Return group marks in Groups. Judge 
 
 ## Day 100
 
-- **X100-1** asks: Write a gain-and-loss claim using a detail from each record.
-  - Answer: Shippers gain cheaper access; the farm loses land; independent route record and farm letter support different effects.
+- **X100-1** asks: Who gained and who lost from this canal? Write one claim. Explain how a detail from each record supports it.
+  - Answer: Shippers gained and the farm family lost. The route record says the canal gives shippers a cheaper route. The letter says the canal cuts the farm in two, so the harvest goes the long way around.
   - Wrong: Two map details count as two sources. (error Q, One predicted content diagnosis; equivalent supported wording accepted)
   - Wrong: Everyone gained equally. (error R, Separate predicted content error; no compound diagnosis)
   - Wrong: I like boats, so growth was good. (error K, Separate predicted content error; no compound diagnosis)

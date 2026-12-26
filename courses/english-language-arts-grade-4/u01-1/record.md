@@ -23,8 +23,9 @@ Fall diagnostic: children 1 to 9 on day 1, 10 to 16 on day 2,
 17 to 25 on day 3, 26 to 30 on day 4. Two minutes each includes
 meaning, whole-word analysis and a short successive reading. Ungraded; no second screen.
 
-Role samples: children 1 to 12 on day 1, 13 to 24 on day 4, and 25 to 30 on day 8.
-Day 10 and day 12 hear six pairs selected for missing components, twelve minutes each.
+Role samples: children 1 to 6 on day 1, 7 to 12 on day 4, and 13 to 24 on day 8.
+Day 10 hears children 1 to 12. Day 12 includes 25 to 30 and six children with missing evidence.
+Allow twelve minutes each day for six pairs.
 Each two-child linked exchange takes two minutes, about 45 seconds per child plus follow-up. Give dated written component feedback.
 Day 10's exit samples children 25 to 30 at 45 seconds each.
 Hear the remaining 24 on day 11, using 18 Independent reading minutes.
@@ -32,8 +33,7 @@ Use the retained January 9 source, Dream Variation and the children's day 10 not
 Give private written feedback and keep January 13 closed until every X10 exchange is complete.
 Paper notes cannot prove speech. Retain actual question, answer, role, linked comment and reflection separately.
 
-D13c: six groups of five minutes; five 45-second contributions leave 75 seconds
-for missing exchanges and notes. Reuse feedback-eligible actual samples. Unheard stays blank.
+D13c: six groups of five minutes; five 45-second contributions leave 45 seconds for one missing component and 30 seconds for notes. Reuse feedback-eligible actual samples. Unheard stays blank.
 For D13c question, answer, link and review, record the partner's actual words and the child's own move.
 Keep those four records separate from one another and from X10. Repeated card lines stay in practice.
 Leave the component blank until an eligible live attempt occurs.
@@ -45,12 +45,12 @@ Keep dates, purpose/meaning, successive prose/verse accuracy and phrasing, and a
 
 ## Feedback and judgment
 
-D9: feedback 9, independent revision 10, judgment 11, return 12.
+D9: feedback 9, independent revision 10, judgment 10 and 11, return 12.
 D13 writing: feedback 13, revision 14, judgment 15, return 16.
 D13 oral record: eligible actual evidence and revised preparation finalized 14.
-D17: feedback 17, revision 18, judgment 19, return 20.
+D17: feedback 17, revision 18, judgment 18 and 19, return 20.
 D27 essay/conventions: feedback 26, revision 27, judgment 36, return 37.
-D30 poem: feedback 29, revision 30, judgment 31, return 32.
+D30 poem: feedback 29, revision 30, judgment 30 and 31, return 32.
 D34a: feedback 33, revision 34, judgment 36, return 37.
 D34b/D35a/D36a reading: feedback on collection day, revision 37,
 judgment after class 38, return 39 during Notebook.
@@ -64,3 +64,11 @@ on another taught case. Other needs use the single available group or independen
 No complete held response appears in a teaching demonstration.
 
 At home, keep dated work and describe support without a grade or score.
+
+## Skills record
+
+Copy for each student and date. Use the same scale as above. Keep unheard words blank.
+
+| Date | First spelling | Second spelling | Division | Meaning | Heard attempt | Support | Next turn |
+|---|---|---|---|---|---|---|---|
+| ____ | ____ | ____ | ____ | ____ | ____ | ____ | ____ |

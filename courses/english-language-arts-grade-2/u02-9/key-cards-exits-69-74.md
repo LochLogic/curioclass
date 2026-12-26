@@ -35,7 +35,7 @@ Foundations. Reread A Choice of Actions. Each shows the last chunk of a reread w
 
 ## Day 73
 
-- **s02-X73v2.** A detail the words do not give that fits page 6, such as Dr. Lee kneeling on the ground or Amara rocking on her toes as she waits. Watch for B (Amara runs away with the stone.)
+- **s02-X73v2.** A detail the page 6 picture shows that the words do not say, such as Dr. Lee kneeling on the ground or Amara rocking on her toes as she waits. Watch for B (Amara runs away with the stone.)
 
 **s02-XF73.** addition. Mark Y for addishun. Check every letter before clearing the cards.
 

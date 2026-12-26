@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 3.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut the sail loose. Put the two portraits away from the boat. Cover the drum until the last turn.
+teacher_note: Cut the sail loose. Put the two portraits away from the boat. Cover the drum until the last turn. For “Jo alone” point to the boat with nobody by it.
 ---
 # Jo
 

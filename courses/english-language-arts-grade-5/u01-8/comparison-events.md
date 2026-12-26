@@ -11,4 +11,10 @@ They stood looking at each other a moment. Then Noor called her dad. He came out
 
 # Cabbage
 
+Ona May arrived carrying a toolbox from the apartment.
+
+"Did you go to see the cart yet?" she asked.
+
+Maren knew it was in the entry at home. She shook her head, wondering whether someone had moved it again.
+
 "I left a note with the handle. There's a little room out back that can be locked. You can park it there if your mom is going to keep renting. I thought you might want to know before signing anything."

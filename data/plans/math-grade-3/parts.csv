@@ -5,3 +5,88 @@ code,part,verb,text,stretch,unit
 3.MD.B.3,d,solve,two-step more and fewer comparisons from scaled graphs,1,1.2
 3.OA.A.1,a,interpret,a whole-number product as a number of equal groups with a fixed group size,1,1.3
 3.OA.A.1,b,describe,a context for a whole-number product,1,1.3
+3.MD.C.5a,a,measure,use copies of a unit square to measure area,2,2.1
+3.MD.C.5b,a,cover,count square units covering the figure without gaps or overlaps,2,2.1
+3.MD.C.6,a,measure,count squares in named and improvised units,2,2.2
+3.MD.C.7a,a,show,match a complete tiling to the product of side lengths,2,2.2
+3.MD.C.7b,a,multiply,find rectangular area from side lengths in context,2,2.3
+3.MD.C.7b,b,represent,show a product as a rectangular area,2,2.3
+3.MD.C.7d,a,find,split a figure into disjoint rectangles and add their areas,2,2.3
+3.NBT.A.2,a,add,add fluently within 1000 using written strategies based on place value or properties,3,3.1
+3.NBT.A.2,b,subtract,subtract fluently within 1000 using place value or the relationship to addition,3,3.2
+3.NBT.A.1,a,round,round whole numbers to the nearest ten,3,3.3
+3.NBT.A.1,b,round,round whole numbers to the nearest hundred,3,3.3
+3.OA.A.2,a,interpret,the quotient as the size of each share,4,4.1
+3.OA.A.2,b,interpret,the quotient as the number of equal groups,4,4.1
+3.OA.B.6,a,understand,division as finding an unknown factor,4,4.2
+3.OA.B.5,a,apply,factor order to multiplication,4,4.3
+3.OA.B.5,b,apply,grouping without changing factor order,4,4.3
+3.OA.B.5,c,apply,distribution to multiply,4,4.2
+3.OA.B.5,d,apply,distribution to divide by a common factor,4,4.2
+3.MD.C.7c,a,use,tiles to show two parts cover one rectangle,4,4.2
+3.MD.C.7c,b,represent,a split area as a sum of products,4,4.2
+3.OA.D.9,a,identify,and explain addition patterns,4,4.2
+3.OA.D.9,b,identify,and explain multiplication patterns,4,4.2
+3.OA.C.7,a,multiply,fluently within 100,4,4.3
+3.OA.C.7,b,divide,fluently within 100,4,4.3
+3.NBT.A.3,a,multiply,one whole number from zero through nine by whole tens using place value,5,5.1
+3.OA.A.3,a,use,multiplication and division in equal groups,5,5.3
+3.OA.A.3,b,use,multiplication and division with measurement quantities,5,5.3
+3.OA.A.3,c,use,multiplication and division in arrays,5,5.3
+3.OA.A.4,a,determine,the first factor,5,5.3
+3.OA.A.4,b,determine,the second factor,5,5.3
+3.OA.A.4,c,determine,the product,5,5.3
+3.OA.A.4,d,determine,the dividend,5,5.3
+3.OA.A.4,e,determine,the divisor,5,5.3
+3.OA.A.4,f,determine,the quotient,5,5.3
+3.OA.D.8,a,solve,two-step problems using the four operations,5,5.3
+3.OA.D.8,b,represent,both steps with a letter equation,5,5.3
+3.OA.D.8,c,assess,reasonableness mentally,5,5.3
+3.OA.D.8,d,assess,reasonableness by rounding,5,5.3
+3.MD.C.7c,a,use,tiling to show two areas cover a whole,5,5.1
+3.MD.C.7c,b,represent,a product as the sum of two areas,5,5.1
+3.OA.B.5,a,apply,distribution to multiply,5,5.1
+3.OA.B.5,b,apply,distribution to divide,5,5.1
+3.OA.C.7,a,multiply,fluently within 100,5,5.2
+3.OA.C.7,b,divide,fluently within 100,5,5.2
+3.NBT.A.2,a,add,within 1000 using place value,5,5.2
+3.NBT.A.2,b,subtract,within 1000 using place value,5,5.2
+3.G.A.2,a,partition,shapes into equal areas and express each as a unit fraction,6,6.1
+3.NF.A.1,a,understand,a single equal share as a unit fraction,6,6.1
+3.NF.A.1,b,understand,a fraction as repeated copies of that unit,6,6.1
+3.NF.A.2a,a,represent,a unit fraction by partitioning the whole from zero to one,6,6.2
+3.NF.A.2a,b,recognize,the size of the first length and the point it locates,6,6.2
+3.NF.A.2b,a,represent,repeated unit lengths and recognize the total interval and endpoint,6,6.2
+3.NF.A.3a,a,understand,equal size and a common point as evidence of equivalence,6,6.2
+3.NF.A.3b,a,generate,simple equivalent fractions and explain with a visual model,6,6.3
+3.NF.A.3c,a,express,whole numbers as fractions,6,6.2
+3.NF.A.3c,b,recognize,fractions equivalent to whole numbers,6,6.2
+3.NF.A.3d,a,compare,like denominators with symbols and justify by size,6,6.3
+3.NF.A.3d,b,compare,like numerators with symbols and justify by size,6,6.3
+3.NF.A.3d,c,recognize,when the reference whole changes,6,6.3
+3.OA.C.7,a,multiply,within 100 with recall of single-digit products,6,6.3
+3.OA.C.7,b,divide,fluently within 100,6,6.3
+3.NBT.A.2,a,add,within 1000 using place value or operation relationships,6,6.3
+3.NBT.A.2,b,subtract,within 1000 using place value or operation relationships,6,6.3
+3.MD.B.4,a,generate,length data using half-inch and quarter-inch rulers,7,7.1
+3.MD.B.4,b,show,measurements on a line plot with an appropriate inch scale,7,7.1
+3.MD.A.2,a,measure,liquid volumes in liters,7,7.2
+3.MD.A.2,b,estimate,liquid volumes in liters,7,7.2
+3.MD.A.2,c,measure,object masses in grams and kilograms,7,7.2
+3.MD.A.2,d,estimate,object masses in grams and kilograms,7,7.2
+3.MD.A.2,e,add,like mass or volume quantities,7,7.4
+3.MD.A.2,f,subtract,like mass or volume quantities,7,7.4
+3.MD.A.2,g,multiply,to solve equal-group measurement problems,7,7.4
+3.MD.A.2,h,divide,to solve same-unit measurement problems,7,7.4
+3.MD.A.1,a,tell,time to the nearest minute,7,7.3
+3.MD.A.1,b,write,time to the nearest minute,7,7.3
+3.MD.A.1,c,measure,intervals in minutes,7,7.3
+3.MD.A.1,d,solve,addition problems about minute intervals,7,7.3
+3.MD.A.1,e,solve,subtraction problems about minute intervals,7,7.3
+3.G.A.1,a,understand,how shared attributes define a larger category,8,8.1
+3.G.A.1,b,recognize,"rectangles, squares and rhombuses as quadrilaterals",8,8.1
+3.G.A.1,c,draw,quadrilaterals outside those three groups,8,8.1
+3.MD.D.8,a,find,polygon perimeter from side lengths,8,8.2
+3.MD.D.8,b,find,an unknown side given perimeter,8,8.2
+3.MD.D.8,c,exhibit,equal perimeters with different rectangle areas,8,8.3
+3.MD.D.8,d,exhibit,equal areas with different rectangle perimeters,8,8.3

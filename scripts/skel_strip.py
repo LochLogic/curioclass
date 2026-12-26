@@ -60,12 +60,12 @@ def strip_keep(text, keep):
 
 
 def guard():
-    bad = [p for p in sorted(DOCS.glob('*/*.md')) if pf.PLAN.fullmatch(p.name)
-           and '<!-- skel' in p.read_text(encoding='utf-8')]
+    plans = [p for p in sorted(DOCS.glob('*/*.md')) if pf.PLAN.fullmatch(p.name)]
+    bad = [p for p in plans if '<!-- skel' in p.read_text(encoding='utf-8')]
     for p in bad:
         print('FAIL %s: holds a stored <!-- skel --> block; facts render from data, never stored in a plan'
               % p.relative_to(ROOT).as_posix())
-    print('skel guard: %d plan(s) with stored blocks' % len(bad))
+    print('skel guard: %d plan(s) read, %d with stored blocks' % (len(plans), len(bad)))
     return 1 if bad else 0
 
 

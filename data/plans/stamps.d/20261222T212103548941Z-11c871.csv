@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:biology,"data/plans/biology/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on; docs/courses/biology/scope-and-sequence.md",17cef08b8261beb9; e7733508003e8f95,2026-12-22,docs/reviews/biology/stamp-read-ss-biology-delta-2026-12-22.md,Claude final read,pass,delta,,frame:biology=docs/courses/biology/frame.md@a955e51df98b1e25,,

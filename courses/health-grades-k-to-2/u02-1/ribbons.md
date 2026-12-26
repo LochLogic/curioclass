@@ -5,7 +5,7 @@ unit: 2.1
 stretch: 2
 version: draft 1
 credit: ours
-teacher_note: Hold for day 8. Left to right, seated before the game, moving fast with ribbons, putting them away. Mark the strip, then use the slip and Exit box.
+teacher_note: Hold for day 8. Left to right, seated before the game, playing with ribbons, putting them away. Mark the strip, then use the slip and Exit box.
 ---
 
 # Bo

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 11 to 15
 
-Print "invented for practice" at the bottom of each card. Give each child the fresh card at the exit. Read once. Everyone answers alone on paper. Collect maps, slips and exit boxes.
+Print "invented for practice" on the day 14 and 15 cards only. Days 11 to 13 use real maps; print the map credit. Give each child the fresh card at the exit. Read once. Everyone answers alone on paper. Collect maps, slips and exit boxes.
 
 ## Day 11: Exit Map 1
 
@@ -25,7 +25,7 @@ New outline of our region, no name bank. Write every state's name in its place.
 
 ## Day 13
 
-Give only the assigned version with the five-region key.
+Give only the assigned version with the five-region key. Keep the named US political map in view.
 
 Southwest outline. Bank: Oklahoma, Texas, New Mexico, Arizona, Colorado, Arkansas, Southwest, Rocky Mountains.
 
@@ -35,7 +35,7 @@ Label the Southwest states from the bank. Southwest classes label the West inste
 
 ## Day 14: Fenmark Panel
 
-Use the Fenmark Panel with its key. Answer A and B on the slip. Use the exit box for C and D.
+Use the Fenmark Panel with its key. Answer A and B on the slip. The teacher reads C and D aloud; write them in the exit box.
 
 Fenmark Panel, invented for practice. Use the key: what kind of feature is place A?
 

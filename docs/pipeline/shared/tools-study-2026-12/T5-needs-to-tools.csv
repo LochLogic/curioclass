@@ -1,0 +1,37 @@
+id,course,day,need,tool
+math-K-2-03,math-kindergarten,98,partners of ten,Number pieces
+math-K-2-04,math-kindergarten,47,shapes turned and resized,Shape mover
+math-3-5-02,math-grade-4,37,mixed number regrouping,Fraction line
+math-3-5-03,math-grade-3,49,place value regrouping,Number pieces
+math-3-5-07,math-grade-4,15,equivalent fractions,Fraction line
+math-6-12-01,math-grade-8,14,congruence transformations,Shape mover
+math-6-12-05,calculus,151,series convergence interval,Sums and powers
+math-6-12-08,algebra-ii,80,exponents and logarithms,Sums and powers
+math-6-12-09,math-grade-7,43,circle area,Shape mover
+science-K-2-07,science-grade-2,62,pollination and seed travel,Life up close
+science-K-2-10,science-grade-2,60,pollination and seed travel,Life up close
+science-3-5-01,science-grade-4,44,wave motion,Waves
+science-3-5-04,science-grade-3,38,plant life cycle,Life up close
+science-3-5-05,science-grade-5,83,star distance and brightness,Light and distance
+science-3-5-07,science-grade-5,50,heat conduction,Particles
+science-6-12-01,earth-and-space-science,72,lake effect snow,Map through time
+science-6-12-02,science-grade-7,65,molecules and crystals,Particles
+science-6-12-04,science-grade-7,86,cellular respiration in seeds,Life up close
+science-6-12-05,science-grade-7,5,mass in closed systems,Particles
+science-6-12-06,environmental-science,24,soil structure and water,Water in the ground
+science-6-12-08,earth-and-space-science,4,topographic map profiles,Land and slice
+science-6-12-09,physics,71,electromagnetic induction,Magnets and coils
+science-6-12-10,science-grade-8,148,natural selection simulation,Many generations
+ela-K-2-05,english-language-arts-grade-1,56,moon patterns,"Earth, moon and sky"
+social-3-5-05,social-studies-grade-4,58,archaeology layers and dating,Land and slice
+social-3-5-08,social-studies-grade-3,96,comparing old and new maps,Map through time
+social-6-12-03,us-history-i,14,war campaigns on maps,Map through time
+social-6-12-06,psychology,44,synapse and drug action,Nerve gap
+social-6-12-10,world-geography-and-ancient-civilizations-ii,116,time zones and date line,"Earth, moon and sky"
+arts-03,dance-grades-9-to-12,207,dance style blending,(none: a film of real dancers)
+arts-06,music-grades-9-to-12,244,intervals and chords,Ear and voice
+arts-08,dance-grades-3-to-5,153,particles of matter,Particles
+arts-09,music-grades-9-to-12,455,sight singing and rhythm,Ear and voice
+other-01,english-language-development-grades-6-to-8,302,triangle side lengths,Shape mover
+other-02,career-exploration-grades-6-to-8,34,production bottleneck,Line and queue
+other-04,computer-science-grade-12,30,tracing program code,Code stepper

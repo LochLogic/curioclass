@@ -136,7 +136,26 @@ def day_files(c):
     return out
 def grade_closed(c):
     """A grade closes when its sample read is filed (COURSE-RUN stage 6: two fresh readers, 10 days)."""
-    return bool(reviews('ladder-sample-%s-a-*.md' % fid(c), fid(c)))
+    return close_state(c) == 'd'
+_CLOSE_FAIL = re.compile(r'\*\*[^*]*\b(?:FAIL|[Hh]old|[Rr]evise|[Rr]evisions needed|need repair)\b|\b(?:[Oo]ne|[Tt]wo|[Tt]hree|[Ff]our|[Ff]ive|[Ss]ix|[Ss]even|[Ee]ight|[1-9]\d*) (?:firm|FIRM) findings?\b')
+def close_state(c):
+    """A grade close's cell. A sample read on file is not a pass (2026-12-23: seven core grades showed green on reads that
+    said FAIL, revise or firm findings): f while either reader of the latest sample says so in its opening lines, until a pass-marks.csv
+    row (written at the close) is as new as that sample; d otherwise; under way while days are written and none is in."""
+    k = fid(c)
+    fs = reviews('ladder-sample-%s-[a-z]-*.md' % k, k)
+    if not any(re.search(r'-a-\d{4}-\d\d-\d\d\.md$', f) for f in fs):
+        return 'a' if day_files(c) else '.'
+    day = lambda f: f[-13:-3]
+    last = max(day(f) for f in fs)
+    p_ = os.path.join(ROOT, 'data', 'plans', 'pass-marks.csv')
+    with io.open(p_, encoding='utf-8') as f_:
+        if any(r_['course'] == k and r_['date'] >= last for r_ in csv.DictReader(f_)):
+            return 'd'
+    for f in fs:
+        if day(f) == last and _CLOSE_FAIL.search(''.join(io.open(f, encoding='utf-8').readlines()[:8])):
+            return 'f'
+    return 'd'
 
 # 1. Pre-work
 stage('pre', '1. Pre-work', 'Once per subject: the standard in our own words, the approach, a base text, the expert reader and its bar, the course list and shape, the dose. The expert must catch planted faults before it is trusted.', [
@@ -220,6 +239,10 @@ _up = subprocess.run([sys.executable, '-X', 'utf8', os.path.join(ROOT, 'scripts'
                      capture_output=True, text=True, encoding='utf-8', cwd=ROOT).stdout
 below_bar = set(re.findall(r'^FAIL (?:exit-kind|practice-shape): (\S+?\.md):', _up, re.M))
 
+def written_default(*path):
+    """A step with no read or row yet: under way once its file is written, so new work never shows as to do."""
+    return 'a' if os.path.exists(os.path.join(ROOT, *path)) else '.'
+
 def unit_state(nid, path, default):
     s_ = st(nid, default)
     return 'e' if s_ == 'd' and path in below_bar else s_
@@ -252,7 +275,7 @@ for i, t, cs, pre in AFTER:
     urows = []
     for c in cs:
         tot, est = units_of(c)
-        urows.append(dict(title=c['title'], est=est, cells=''.join(st(f'unit:{fid(c)}:{j + 1}') for j in range(tot)), k=fid(c)))
+        urows.append(dict(title=c['title'], est=est, cells=''.join(st(f'unit:{fid(c)}:{j + 1}', written_default('docs', 'courses', fid(c), 's%02d.md' % (j + 1))) for j in range(tot)), k=fid(c)))
     lanes4.append(dict(title=t, group=True, rows=urows, faint=True))
 stage('units', '4. Unit plans', 'Per course, units in order. Each goal names its exit kind, a practice of a different shape and review entries that point at earlier ledger rows. Each unit plan is gated by its own final read, which also checks what the grade below teaches.', lanes4)
 
@@ -286,12 +309,17 @@ def section_state(found, row):
 
 def section_cells(c):
     k, p = fid(c), os.path.join(ROOT, 'data', 'plans', fid(c), 'days.csv')
-    secs, est = {}, False
+    secs, est, runs = {}, False, {}
     if os.path.exists(p):
-        for r in csv.DictReader(io.open(p, encoding='utf-8')):
+        for i, r in enumerate(csv.DictReader(io.open(p, encoding='utf-8')), 1):
             u = (r.get('unit') or '').strip()
             if re.fullmatch(r'\d+\.\d+', u):
                 secs[u] = secs.get(u, 0) + 1
+                rs = runs.setdefault(u, [])       # its days as [first, count] runs: check days between units and
+                if rs and sum(rs[-1]) == i:       # split sections mean a section's days are not simply the next ones
+                    rs[-1][1] += 1
+                else:
+                    rs.append([i, 1])
     data = set()
     p = os.path.join(ROOT, 'data', 'plans', fid(c), 'items.csv')
     if os.path.exists(p):
@@ -301,21 +329,22 @@ def section_cells(c):
     cells, parts = '', []
     for u, n_d in secs.items():
         a, b = u.split('.')
-        if b == '1' and n_d > 6 and not any(x.startswith(a + '.') and x != u for x in secs):
+        f = os.path.join(ROOT, 'docs', 'courses', fid(c), 'u%02d-%s.md' % (int(a), b))
+        # a long unit's only section is a guess to be split until its plan is written; then it is a real section
+        if b == '1' and n_d > 6 and not os.path.exists(f) and not any(x.startswith(a + '.') and x != u for x in secs):
             n_c = max(1, round(n_d / 5))
             cells += '.' * n_c; est = True
-            parts.append([u, n_d, n_c])
+            parts.append([u, n_d, n_c, runs[u]])
             continue
-        f = os.path.join(ROOT, 'docs', 'courses', fid(c), 'u%02d-%s.md' % (int(a), b))
         s = (keys.get(int(a), 'w') if u in data else 'a') if os.path.exists(f) else '.'
         sn = f'section:{k}:{u}'
         cells += stamp.shown(sn, 'a') if stamp._on_record(sn) else section_state(s, led.get(sn))   # a chain section read
-        parts.append([u, n_d, 1])
+        parts.append([u, n_d, 1, runs[u]])
     if not secs:
         cells, est = '.' * round(days_of(c)[0] / 5), True
     SECS[k] = parts
     return cells, est
-# the Dashboard's course view: each core course's sections in day order, [section id, days, section cells], so the
+# the Dashboard's course view: each course's sections in day order, [section id, days, section cells, day runs], so the
 # page can split the day strip into units and sections (days.csv `unit` column)
 SECS = {}
 srows = []
@@ -352,14 +381,16 @@ for n in SUBJ_ORDER:
             else: ch = '.'
             cells += stamp.shown(f'day:{fid(c)}:{d_}', led[f'day:{fid(c)}:{d_}']) if f'day:{fid(c)}:{d_}' in led else ch
         rows.append(dict(title=c['title'], k=fid(c), group=sname(n), est=est, cells=cells))
-        cl.append(N(f'close:{fid(c)}', c['title'], 'd' if closed else ('a' if have else '.')))
+        cl.append(N(f'close:{fid(c)}', c['title'], close_state(c)))
     close_lanes.append(dict(title=sname(n) + ': grade close', nodes=cl))
 for i, t, cs, pre in AFTER:
     for c in cs:
         n_days, est = days_of(c)
-        rows.append(dict(title=c['title'], k=fid(c), group=t, est=est, faint=True, cells=''.join(st(f'day:{fid(c)}:{j + 1}') for j in range(n_days))))
+        have = day_files(c)
+        rows.append(dict(title=c['title'], k=fid(c), group=t, est=est, faint=True,
+                         cells=''.join(st(f'day:{fid(c)}:{j + 1}', 'a' if j + 1 in have else '.') for j in range(n_days))))
     # every course closes its grade, so the top-level count covers all of them (2026-12-10, Lemay: a true top-level status)
-    close_lanes.append(dict(title=t + ': grade close', faint=True, nodes=[N(f'close:{fid(c)}', c['title']) for c in cs]))
+    close_lanes.append(dict(title=t + ': grade close', faint=True, nodes=[N(f'close:{fid(c)}', c['title'], close_state(c)) for c in cs]))
 bands.append(dict(type='rows', id='days', title='6. Days',
                   sub='Per grade, in order, 4 to 6 days a job, each job waiting until its ledger rows are written. A written day is under way until its grade closes: a cleanup job, then a sample read of 10 days by two fresh readers. Faint rows are the other subjects, at about %d days a course until each frame sets its count.' % EST_DAYS,
                   lanes=close_lanes, rows=rows))
@@ -425,7 +456,7 @@ ABOUT = {
     'probe': "Unit 1 of the subject's first grade goes all the way through section plans, plan data, keys and days first, and is read, before the rest of the grade. The kit is retooled once after it.",
     'gate3': "Stage 3 gate: Cory approves this subject's baseline (frames and scopes and sequences), scope changes only.",
     'gate4': "Stage 4 gate: one cold read from the progression down across every course of the subject, then Cory approves the unit plans.",
-    'close': "This grade's days close: one cleanup job for faults across days, then a sample read of 10 days by two fresh readers, then a retool before the next grade.",
+    'close': "This grade's days close: one cleanup job for faults across days, then a sample read of 10 days by two fresh readers, then a retool before the next grade. Red means the latest sample read found faults and no later pass is on record.",
     'finish': "Course finish: the checks read as one assessment plan, a coherence pass, English learner supports, art and voice, the tools the sections name; then a whole-course cold read, final sensitivity and safety reads, and Cory's sign-off.",
     'continuity': "The cross-grade continuity pass: the ledger check re-run across all grades and every review claim confirmed against the written day, one fix job per grade.",
     'pre': "This subject's pre-work: the standard in our own words, the approach, a base text, the expert's lens and bar, the course list and shape, the dose, cross-subject leans and sensitive ground.",
@@ -527,11 +558,11 @@ _log = subprocess.run(['git', 'log', '--diff-filter=A', '--name-only', '--format
                        'courses/*/u*/d[0-9][0-9][0-9]*.md', 'docs/courses/*/s[0-9][0-9].md',
                        'docs/courses/*/u[0-9][0-9]-*.md'], cwd=ROOT, capture_output=True, text=True,
                       encoding='utf-8').stdout
-_first, _day = {}, ''
+_first, _day = {}, ''            # not the retired math-4 pilot or a day's extra sheets, so the totals match the bars
 for _ln in _log.splitlines():
     if _ln.startswith('@'):
         _day = _ln[1:]
-    elif _ln and _ln in _now:
+    elif _ln and _ln in _now and '/math-4/' not in _ln and re.search(r'/(d\d{3}|s\d\d|u\d\d-\d+)\.md$', _ln):
         _first[_ln] = _day          # git log runs newest first, so the last date seen is the first add
 def _kind(f_):
     b_ = f_.rsplit('/', 1)[-1]
@@ -594,7 +625,7 @@ def _cell_ids(b):
         cs = r.get('cells') or ''
         if b.get('id') == 'sections':            # one cell a section, or n_c estimate cells for an unsplit one
             j = 0
-            for u, _n, n_c in r.get('secs') or []:
+            for u, _n, n_c, _runs in r.get('secs') or []:
                 for _ in range(n_c):
                     if j < len(cs):
                         yield 'section:%s:%s' % (r['k'], u), cs[j]
@@ -604,6 +635,11 @@ def _cell_ids(b):
                 yield 'day:%s:%d' % (r['k'], i + 1), s_
 
 
+for s_ in CS['subjects']:          # a grade close opens its latest sample read
+    for c_ in s_['courses']:
+        _f = sorted(reviews('ladder-sample-%s-a-*.md' % fid(c_), fid(c_)), key=lambda f: f[-13:])
+        if _f:
+            flinks['close:' + fid(c_)] = ['The sample read', os.path.relpath(_f[-1], ROOT)]
 _latest = stamp.latest()
 for b_ in bands:
     for n_, s_ in _cell_ids(b_):

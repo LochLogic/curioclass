@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 5.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit slip, day 61
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 61 exit</p><p style="margin:.03in 0 .02in">Look at the two 7s in 773,208.</p><p style="margin:.03in 0 .02in">(a) Write what each 7 is worth.</p><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>The first 7:</strong></div><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>The second 7:</strong></div><p style="margin:.03in 0 .02in">(b) How many times as much is the first 7 worth as the second 7? Tell why.</p><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>How many times:</strong></div><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>Why:</strong></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.14in;line-height:1.1"></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 61 exit</p><p style="margin:.03in 0 .02in">Look at the two 7s in 773,208.</p><p style="margin:.03in 0 .02in">(a) Write what each 7 is worth.</p><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>The first 7:</strong></div><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>The second 7:</strong></div><p style="margin:.03in 0 .02in">(b) How many times as much is the first 7 worth as the second 7? Tell why.</p><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>How many times:</strong></div><div style="border-bottom:1px solid #000;height:0.45in;box-sizing:border-box;padding-top:0.17in;line-height:1.1"><strong>Why:</strong></div><div style="border-bottom:1px solid #000;height:0.42in;box-sizing:border-box;padding-top:0.14in;line-height:1.1"></div></div>

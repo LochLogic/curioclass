@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-10 U9-13 U9-35
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X136** Like Black civil rights advocates, she sought laws against discrimination. She sought fair access to jobs or equal pay.
+**X136** Both asked leaders for laws against unfair treatment. She wanted women to have a fair chance at jobs, or equal pay. Ending prejudice against women also counts. Copying the card's line does not meet the second step.
 
 Contrast: Both movements had identical goals. (E) Women stopped organizing in 1920. (J)
 

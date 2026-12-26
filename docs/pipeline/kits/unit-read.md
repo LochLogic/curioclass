@@ -111,4 +111,4 @@ unitplan.py check: 0 failures on sNN.md. Result after fixes: PASS.
 
 Final message: per unit one line (STATUS, FIRM found/fixed, SOFT, any "For the layer above"), under 150 words in all.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.

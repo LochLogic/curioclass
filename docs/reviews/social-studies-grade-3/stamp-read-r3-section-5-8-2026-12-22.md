@@ -1,0 +1,9 @@
+STATUS: PASS
+RIPPLE: none
+Changed: check 2 key. Marking notes for E1d and E1e; the year 2021 alone earns E1e; any one kept right earns E3b; E4 now asks how life by the sea shaped what the Makah kept; X124 names the Exit Card and the check 2 sheet.
+Read the whole key, packet-check2, day 123, cards-day124 and key-exits-124, and matched every stem and answer to items.csv.
+Holds: Source A gives the fishing, whaling and sealing right and Source B the whaling right, so the new E4 claim can be built and backed from the two cards in its 12 minutes. No page still carries the old "want to keep" claim. The Makah are named and living, and nothing is claimed beyond C2A and C2B.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:5.8": {"courses/social-studies-grade-3/u05-8/blank-day118-claim-sheet.md": "9c06c61d6a2f1d20", "courses/social-studies-grade-3/u05-8/cards-day117-sources.md": "c18a858c7143f9d5", "courses/social-studies-grade-3/u05-8/cards-day121-fresh.md": "f1f0991868e73af1", "courses/social-studies-grade-3/u05-8/cards-day124.md": "a96745a20a423e18", "courses/social-studies-grade-3/u05-8/cards-exits-117-119.md": "d4fe04d5fc061a49", "courses/social-studies-grade-3/u05-8/key-check2.md": "4bed36fb92d31abc", "courses/social-studies-grade-3/u05-8/key-day120.md": "0bf5c7a95bbdd74a", "courses/social-studies-grade-3/u05-8/key-exits-117-121.md": "29597e8130a9f707", "courses/social-studies-grade-3/u05-8/key-exits-124.md": "7ca8a13d75c58394", "courses/social-studies-grade-3/u05-8/opener.md": "7be3281291d71155", "courses/social-studies-grade-3/u05-8/packet-check2.md": "88ca051242a80623", "courses/social-studies-grade-3/u05-8/packet-day120.md": "494d20c58a045f69", "courses/social-studies-grade-3/u05-8/written-moves-day121.md": "b978709f6a8667ac", "docs/courses/social-studies-grade-3/u05-8.md": "64c968f9c94b01a3"}} -->

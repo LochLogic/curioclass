@@ -9,21 +9,17 @@ credit: Curio Class original writing, CC BY 4.0. Historical excerpts are public 
 
 ## R75-7m
 
-Invented for practice. Three-Fifths exhibit. Label under review. Agreement proves the bargain was just. Correct the label by explaining its mistake.
+Invented for practice. A museum label says agreement proves the Three-Fifths bargain was just. Correct the label by explaining its mistake.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
 ## R75-8
 
-Invented for practice. A council appointed its health inspector. Voters now elect the inspector. Inspectors still check food stalls. Explain the change and continuity.
+Invented for practice. In 1980 a council chose the health inspector, who checked food stalls. This year voters chose the inspector, who checked food stalls in June. Explain what changed and what stayed the same.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
@@ -31,29 +27,23 @@ _______________________________________
 
 Invented for practice. A town council appoints its health inspector. Which level does this council belong to?
 
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
-_______________________________________
-
----
+<div style="break-before:page"></div>
 
 ## R75-9
 
-Invented for practice. A state requires clear school exit paths. Town staff inspect school exits after a blockage. Explain why school responsibilities belong to more than the town here.
+Invented for practice. State lawmakers pass a rule that schools must keep exit paths clear. After a blockage, an inspector from the town hall checks a school. A neighbor says, 'Schools are only the town's job.' Explain why the neighbor is wrong. Name each level of government and its part.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
 ## R75-11
 
-Invented for practice. A charter's introduction promises safety. Its body authorizes council inspections of public bridges only. Explain whether the promise authorizes inspections everywhere.
+Invented for practice. A charter's introduction promises safety. Its body lets the council inspect public bridges. Can the council inspect homes? Explain what the introduction does and what the body does.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>
 
 ---
 
@@ -61,6 +51,4 @@ _______________________________________
 
 Invented for practice. A town adopted a litter rule after trash blocked drains. Explain its origin and purpose.
 
-_______________________________________
-
-_______________________________________
+<div style="border:1px solid #000;height:1.2in"></div>

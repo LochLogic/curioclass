@@ -5,7 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
-teacher_note: Read wet top as an available phrase among dry side, wet top and rope.
+teacher_note: Hold until the exit. Name nothing in it.
 ---
 # Look again • 78
 

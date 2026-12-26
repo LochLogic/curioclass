@@ -155,7 +155,7 @@ For administrators and policy readers, from a state department of education down
 top to bottom, and how it is built. Not a teacher or student page, so the print-and-offline rule bends here: the pages
 load data as you browse, and the reader prints the open view only.
 
-- **Draft banner and noindex** stay until marketing starts: all curriculum written and at least 75 percent of the
+- **Draft banner and noindex** stay until course marketing starts: all curriculum written and at least 75 percent of the
   instruments the written days name built (Cory, 2026-11-29, Desk q-front-office-1; denominator 2026-12-13).
 - **The Front Office** shows the six layers as a flow with counts, a skill ladder per subject (strand by grade), every
   course by grade, and a reader drawer. Each view has its own link (`#subject/course/unit`).
@@ -174,7 +174,7 @@ load data as you browse, and the reader prints the open view only.
   however large the curriculum grows). The documents (one `course.json` per course, one JSON per unit with
   documents; days live inside their unit's JSON) are stored in the R2 bucket beside the pictures (Cory, 2026-11-19):
   dist/.assetsignore keeps them out of the asset upload, scripts/sync_media.py uploads changed ones and deletes
-  removed ones (data/docs-manifest.txt, by content hash), and worker/index.js serves them at the same addresses.
+  removed ones (by content hash, against a list kept in the bucket at state/docs-manifest.txt), and worker/index.js serves them at the same addresses.
   The page asks for `?v=<build hash>`, so each copy caches for a year and a new build is never stale. The host cap
   counts uploaded files only (scripts/check_site.py skips what .assetsignore keeps back).
 - **Built by** scripts/front_office.py on every build.

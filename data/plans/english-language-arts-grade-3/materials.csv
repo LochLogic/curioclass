@@ -74,7 +74,7 @@ three-time line,45,45 50,child desk,child,"a line with before, now and later for
 "item sheet, day 52",52,52,child desk,child,the day 52 sheet with the tale prompt and the one-word line; piece: courses/english-language-arts-grade-3/u02-4/item-sheet-day-52.md
 "tale page, day 52",52,52,child desk,child,a blank two-sided page for the fresh tale; piece: courses/english-language-arts-grade-3/u02-4/tale-page.md
 "repair page, day 53",53,53 56,child desk,child,"the margin version: the tale part on the left, the one change on the right; piece: courses/english-language-arts-grade-3/u02-4/repair-page.md"
-"exit cards, days 54 to 56",54,54,teacher folder,room,the exit cards for E54 to E56; piece: courses/english-language-arts-grade-3/u02-5/cards-exits-54-56.md
+"exit cards, days 54 to 56",54,54 55 56,teacher folder,room,the exit cards for E54 to E56; piece: courses/english-language-arts-grade-3/u02-5/cards-exits-54-56.md
 "page-lookup card, day 54",54,54,pair desk,pair,a card for each pair with one question line and blanks for the page and the words; piece: courses/english-language-arts-grade-3/u02-5/page-lookup-card.md
 "answer sheet, day 56",56,56,child desk,child,a ruled answer sheet for the day 56 end items; piece: courses/english-language-arts-grade-3/u02-5/answer-sheet.md
 "panel A sheet, day 56",56,56,child desk,child,Panel A and its life-cycle diagram with a ruled paragraph page; piece: courses/english-language-arts-grade-3/u02-5/panel-a-sheet.md
@@ -90,15 +90,15 @@ item sheet,71,71,child desk,child,Panel D with its numbered answer lines and a r
 "tale audit sheet, day 76",76,76,child desk,child,the audit sheet for the day 52 tale and the fable page; piece: courses/english-language-arts-grade-3/u02-9/audit-sheet-day-76.md
 "question card, days 57 to 66",57,57 61 62 63 64 66,pair desk,pair,piece: courses/english-language-arts-grade-3/u02-6/question-card.md
 "local keyword page, day 60",60,60 74,one device,room,spec only; piece: courses/english-language-arts-grade-3/u02-6/keyword-page-spec.md
-"printed results card, day 60",60,60,teacher folder,group,piece: courses/english-language-arts-grade-3/u02-6/results-card.md
+"printed results card, day 60",60,60,teacher folder,child,piece: courses/english-language-arts-grade-3/u02-6/results-card.md
 "question-starter card, days 62 to 66",62,62 63 64 66,pair desk,pair,piece: courses/english-language-arts-grade-3/u02-7/question-starter-card.md
 three-box plan,67,68 69 70,child desk,child,piece: courses/english-language-arts-grade-3/u02-8/three-box-plan.md
 discussion card,70,70,pair desk,pair,piece: courses/english-language-arts-grade-3/u02-8/discussion-card.md
 frog card sheet,76,76 77,child desk,child,piece: courses/english-language-arts-grade-3/u02-9/frog-card-sheet.md
-frog poem copies,40,40 42 49 50 54 68 70 71 72 73 74 76 107,child folder,child,"Pond Voices, Under the Leaf, The Frog and The Learned Fish on one sheet; pieces courses/english-language-arts-grade-3/texts/g3-u2-01.md and g3-u2-02.md"
+frog poem copies,40,40 42 47 49 50 54 68 69 70 71 72 73 74 76 107,child folder,child,"Pond Voices, Under the Leaf, The Frog and The Learned Fish on one sheet; pieces courses/english-language-arts-grade-3/texts/g3-u2-01.md and g3-u2-02.md"
 certainty line chart,40,40,teacher folder,room,"a line from less sure to more sure with room for the words wondered, suspected and knew"
 discussion moves chart,40,40 41 42 50 84 89 98 105 111,teacher folder,room,"the five discussion moves from unit 1, section 1.1, kept on the wall"
-recording list and device,40,40 42 44 47 49 50 68 70 71 72 73 74 76,teacher folder,room,"the shared recording device (light), five children a window at 3 minutes each, saved locally with no account; the list shows each child once"
+recording list and device,40,40 42 44 47 49 50 68 69 70 71 72 73 74 76,teacher folder,room,"the shared recording device (light), five children a window at 3 minutes each, saved locally with no account; the list shows each child once"
 "tale copy, day 41",41,41 48 50,pair desk,pair,"the whole tale, printed for each child and each pair, with room to point; piece courses/english-language-arts-grade-3/texts/g3-u2-03.md"
 "tale copy, day 42",42,42 49,pair desk,pair,the passage from the frogs hop deeper to the crack; piece courses/english-language-arts-grade-3/texts/g3-u2-04.md
 draft pages,43,43 44 45 47 48 49 50 95 96,child folder,child,"lined pages for the tale draft, kept in the dated folder with the plan card; no piece to build"
@@ -204,7 +204,7 @@ town text How a Town Cleans Its Water,134,134 142 146 147 149 150 151 152,folder
 word card,135,135,room,room,"five words for the oral sample: build, heard, famous, development, important"
 word record,135,135 136 153 154 156,teacher folder,room,"the misses on the word check, by pattern, for the repair on 136"
 "exit cards, days 137 to 141",137,137 138 139 140 141,teacher folder,room,"the five exit cards, printed ""invented for practice""; piece courses/english-language-arts-grade-3/u04-5/cards-exits-137-141.md"
-card Channel Checks,137,137 138,folder,child,"g3-u4-c137, printed on side 2 of the day 137 page; kept in the folder for the day 154 checks"
+card Channel Checks,137,137 138 139,folder,child,"g3-u4-c137, printed on side 2 of the day 137 page; kept in the folder for the day 154 checks"
 "exit cards, days 142 to 145",142,142 143 144 145,teacher folder,room,"the exit cards, printed ""invented for practice"", with the second card for day 142; piece courses/english-language-arts-grade-3/u04-6/cards-exits-142-145.md"
 peer look-for strip,143,143 145,folder,pair,the partner fills the link word heard and the relationship; piece courses/english-language-arts-grade-3/u04-6/peer-look-for-strip.md
 device log,148,148 149 151 153 156,teacher folder,room,"one row for each child: text typed, file saved, question asked; light use, practice with feedback"

@@ -11,7 +11,7 @@ Three large cards for the pocket chart and one small set for each pair. Plain bl
 
 ## The story card
 
-**Picture:** an open picture book showing a girl kneeling beside a long road of blocks. **Say:** a story has people or animals who do things; something happens and then something changes. The class story is Mira Makes a Road.
+**Picture:** an open picture book showing a dog carrying a basket up a path. **Say:** a story has people or animals who do things; something happens and then something changes. The class story is Mira Makes a Road.
 
 ## The poem card
 

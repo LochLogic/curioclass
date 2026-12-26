@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 5.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Only players holding a star token may play the beanbag game. The next player has no token. Cover the first mark before asking why.
+teacher_note: Only players holding a star token may play the beanbag game. Show the next player. Cover the first mark before asking why.
 ---
 # 10 · Beanbags
 

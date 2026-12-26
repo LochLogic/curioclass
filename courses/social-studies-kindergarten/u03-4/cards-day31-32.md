@@ -33,7 +33,7 @@ For comparisons give separate picture words for room, town, Earth, land, water, 
 
 **sc1-E4.** Invented for practice: a picture map of Room 12 seen from above, a sun picture at the top edge, the page this way up for everyone. Along the top wall from the page's left: the job chart, the plant shelf, the sink. The talk circle rug is in the middle. The coat hooks are at the bottom left and the door is just to the right of the hooks along the bottom wall. Spoken, from here: Where is the plant shelf compared with the job chart and the sink?
 
-**sc1-E4b.** The same Room 12 picture map. Spoken: Where are the coat hooks compared with the door?
+**sc1-E4b.** The same Room 12 picture map. Spoken: Where are the coat hooks compared with the door? Tell me with left or right.
 
 **sc1-E5.** The same Room 12 picture map. Spoken: What is next to the coat hooks?
 

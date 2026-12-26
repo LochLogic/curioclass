@@ -1,0 +1,13 @@
+---
+piece: blank
+course: computer-science-grade-1
+unit: 2.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Before either row say, “You can’t see through this square. The pen writes on the paper and on the square. Use the same spot each time.” Read both orders. Draw through both changes on the right.
+---
+# One spot
+
+Show why the spot looks different.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="283" viewBox="0 0 600 283" style="width:100%;height:auto" role="img" aria-label="One spot"><g stroke="#172d43" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="7.0" y="5" width="143.5" height="130" fill="white"/><g transform="translate(78.75 60.0) scale(1)"><circle cx="0" cy="0" r="10" fill="#172d43"/></g><text x="78.75" y="126" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Dot</text><rect x="154.5" y="5" width="143.5" height="130" fill="white"/><g transform="translate(226.25 60.0) scale(1)"><rect x="-23" y="-23" width="46" height="46" fill="white"/></g><text x="226.25" y="126" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Stick</text><rect x="302.0" y="5" width="143.5" height="130" fill="white"/><g transform="translate(373.75 70.0) scale(1)"></g><text x="373.75" y="126" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle"></text><rect x="449.5" y="5" width="143.5" height="130" fill="white"/><g transform="translate(521.25 70.0) scale(1)"></g><text x="521.25" y="126" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle"></text><rect x="7.0" y="143" width="143.5" height="130" fill="white"/><g transform="translate(78.75 198.0) scale(1)"><rect x="-23" y="-23" width="46" height="46" fill="white"/></g><text x="78.75" y="264" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Stick</text><rect x="154.5" y="143" width="143.5" height="130" fill="white"/><g transform="translate(226.25 198.0) scale(1)"><circle cx="0" cy="0" r="10" fill="#172d43"/></g><text x="226.25" y="264" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Dot</text><rect x="302.0" y="143" width="143.5" height="130" fill="white"/><g transform="translate(373.75 208.0) scale(1)"></g><text x="373.75" y="264" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle"></text><rect x="449.5" y="143" width="143.5" height="130" fill="white"/><g transform="translate(521.25 208.0) scale(1)"></g><text x="521.25" y="264" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle"></text></g></svg>

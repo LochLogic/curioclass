@@ -26,7 +26,7 @@ What should they understand? ____________________________________
 | Grouped details | |
 | Closing | |
 
-**Written cue I used**
+**My partner's cue**
 
 ____________________________________________________________
 

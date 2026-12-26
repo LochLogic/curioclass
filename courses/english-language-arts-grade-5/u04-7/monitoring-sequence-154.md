@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: Original sequence from the National Park Service September 1, 2024 update, https://www.nps.gov/grca/planyourvisit/current-water-restrictions-faq.htm.
 teacher_note: Issue only at Exit with the reserved 07 sentence. Keep the neutral description with the diagram.
 ---
-# A park repair sequence
+# Four Steps on the Waterline
 
 September 1, 2024. Grand Canyon National Park.
 

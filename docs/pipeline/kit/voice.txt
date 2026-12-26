@@ -1,0 +1,28 @@
+Kit 21 rules (2026-12-22). They hold in every day and section plan written from now on. Where an older brief or DEFAULTS.md says something else about the length of the teacher page, preparation, marking or the warm-up, these rules win. `python -X utf8 scripts/kit21.py check {COURSE}` (run by the gate) counts what a script can; the rest is yours.
+
+1. Write for a teacher who opens this page for the first time at 7 a.m. Use full, plain sentences that say who does what, with what, and what to look for. Never drop the small words to save length. Not "Include F in B. Sort again under one rule card." but "Students who got the last problem wrong sort the cards again, this time under one rule card. Listen for the word 'equal'." The At home block is the model for the voice. A long sentence is cut in two, not into fragments.
+2. If a day is too long, take out a step, never words. At most 6 parts a block (Set-up and Clean-up not counted), at most 5 numbered steps in a part, and one thing to watch for in each part. The teacher page may run to 24 words a minute of class; most days need far fewer.
+3. An error letter never stands alone. Write what the student did, with the letter after it: "counts the starting line as 1 (error H)". File names, standards codes and item ids stay in the header, the data and the double-bracket marks, never in a sentence the teacher reads.
+4. Preparation: at most 10 minutes before class, or 15 when equipment is set out. Count it honestly: cutting, sorting, copying and laying out for the whole class. Use real objects a classroom has before paper ones, and one kit kept for the unit before a new set for the day. Nothing is cut out by the teacher 30 times.
+5. Paper: at most 2 new printed items a student a day, the exit slip included. A page already in the folder, a board or a notebook costs nothing.
+6. Marking: at most 10 minutes after class, counted as pieces times seconds times 30 students. An exit is sorted into three piles (has it, nearly, not yet), and the piles choose tomorrow's small group. A long piece is checked in class against a look-for, and one piece a unit is scored in full. A day over 10 says why.
+7. Slack: name the part the teacher drops first when the class runs late. It holds at least a tenth of the day, and nothing later depends on it. It is never the Warm-up, On your own or the Exit ticket. Count passing out, moving and cleaning up inside the minutes. No turn is shorter than 45 seconds a child.
+8. The Warm-up has two jobs: yesterday's repair, and one question from work at least 10 school days old. Take the old question from an earlier unit where you can, with new numbers or a new case, and say on the page what it brings back.
+9. Everyone works. When the teacher is with a small group, the page says what every other student is doing, and for how long. A spoken exit reaches every child, by one move shown at the same moment.
+10. The data and the page agree. Minutes come from days.csv and are not restated differently. `shows` names only this day's items. Every exit row in items.csv is printed on the exit. If you change an item's words, search the section plan, unit plan and pieces for the old words and change them in the same job.
+11. No item gives away its own answer, and no case, number set, passage or word held for a check appears in earlier practice. Search items.csv before you keep one.
+12. Error letters used in wrongs.csv and handbacks.csv exist in the unit plan's error list. A new error is added there first.
+13. A claim about the world is no stronger than its source. "May" stays "may".
+14. Curly quotes and accents survive the save: read your file back once for "?" where a quote mark should be.
+15. The hardest thing to see. For each day add one row to data/plans/{COURSE}/hard-to-see.csv (columns day,idea,kind,note; create it with that header if it is missing, then use rows.py upsert with --key day). `idea` is the one thing in the day students find hardest to picture. `kind` is one of: moves, hidden, many tries, picture is enough, none. Judge the idea, not what the site has: never name a tool there.
+
+Each day's header carries these fields:
+kit: 21
+prep_min: 8
+prep_why: (only when over 10) what equipment is set out
+mark_min: 6
+mark_why: (only when over 10) what is scored
+new_print: 1
+drop_first: the start of a part's name, as "Partners"
+look_back: day N, what it brings back ("none, assessment" on a Check day, "none, first ten days" up to day 10)
+A section plan carries `drop_first` and `look_back` for each day, so the day writer does not choose them alone.

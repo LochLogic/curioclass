@@ -7,7 +7,7 @@ credit: ours
 ---
 # Private word probe
 
-Use one word per student. Show the isolated word first and then its sentence. Read the direction from the item. Fold over or cover the other lines. Record what the child actually read and how they checked it. Allow 45 seconds per child. Give 30 seconds for the group change.
+Use one word per student. Show the isolated word first and then its sentence. Let the child see the item direction. Do not say the target during the reading. Fold over or cover the other lines. Record what the child actually read and how they checked it. Allow 45 seconds per child. Give 30 seconds for the group change.
 
 | Day | Group | Word | Sentence |
 |---|---|---|---|

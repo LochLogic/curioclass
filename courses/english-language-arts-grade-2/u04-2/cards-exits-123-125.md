@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 123 to 125
 
@@ -24,11 +25,11 @@ Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes
 
 ## Day 124
 
-Give each child the reserved lines with speaker labels. Accept pointing and note the words shown on each ticket.
+Give each child the two kept lines with speaker labels. Accept pointing and note the words shown on each ticket.
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 124 (s04-X124).** Use only with the completed Japanese script. Read the reserved lines of the old man and the greedy neighbor twice. Put each speaker’s name beside their line. Ask: “Point to the speaker who wants a reward. Show the words that tell you.”
+- **Day 124 (s04-X124).** Say: “These two lines come from our script of the Japanese folktale. The lord’s cherry tree has withered. Each man speaks to the lord.” Read both lines twice. Old Man: "My lord, I am sorry your tree is bare. Let me help it bloom again." Neighbor: "My lord, I can do it too. Fill my bag with silver and gold!" Ask: “Point to the speaker who wants a reward. Show the words that tell you.”
 - **Day 124 (s04-X124b).** Using the same two lines, say: “Use each man’s words to tell how their hopes are different.”
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.

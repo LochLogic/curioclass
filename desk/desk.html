@@ -248,7 +248,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 @keyframes pulse{50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--warn) 30%,transparent)}}
 .urows{display:flex;flex-direction:column;gap:3px}
 .urow{display:grid;grid-template-columns:minmax(90px,190px) 1fr;gap:8px;align-items:center;font:500 12px var(--body);color:var(--muted)}
-.urow .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.urow .t{overflow-wrap:anywhere;line-height:1.25;text-wrap:balance}
 .cells{display:flex;gap:1px;height:10px;min-width:0}
 .cells i{flex:1 1 0;min-width:0;border-radius:2px;background:color-mix(in srgb,var(--muted) 22%,transparent)}
 .cells.est i{background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--muted) 30%,transparent)}
@@ -332,7 +332,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .ring .rv span{font:600 12px/1.3 var(--body);color:var(--muted);max-width:15ch}
 .lad{display:flex;flex-direction:column;gap:8px;position:relative;padding-left:18px}
 .lad::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--line)}
-.lrow{display:grid;grid-template-columns:minmax(118px,200px) 1fr 104px;gap:2px 12px;align-items:center;position:relative}
+.lrow{display:grid;grid-template-columns:minmax(118px,200px) 1fr minmax(104px,max-content);gap:2px 12px;align-items:center;position:relative}
 .lrow::before{content:"";position:absolute;left:-18px;top:50%;margin-top:-6px;width:13px;height:13px;border-radius:50%;background:var(--card);border:3px solid var(--line);box-sizing:border-box}
 .lrow.on::before{border-color:var(--warn)}
 .lrow.full::before{border-color:var(--ok);background:var(--ok)}
@@ -361,7 +361,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .cmr{display:grid;grid-template-columns:minmax(110px,1.4fr) 38px 38px 1fr 1fr 1.6fr 38px 38px 70px;gap:8px;align-items:center;padding:5px 6px;border-radius:8px;border:0;background:none;color:inherit;font:500 13px var(--body);text-align:left;cursor:pointer;width:100%;min-height:30px}
 .cmr:hover,.cmr[aria-expanded="true"]{background:var(--bg)}
 .cmr:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
-.cmr .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmr .t{overflow-wrap:anywhere;line-height:1.25;text-wrap:balance}
 .cmr .t::before{content:"\25B8";display:inline-block;width:1em;color:var(--muted);transition:transform .2s}
 .cmr[aria-expanded="true"] .t::before{transform:rotate(90deg)}
 .cmr.hd{cursor:default;font:700 9.5px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);min-height:0;padding-top:0;padding-bottom:0}
@@ -411,7 +411,7 @@ textarea{width:100%;min-height:92px;resize:vertical;font:15px/1.45 var(--body);c
 .qr .qb i.ok{background:var(--ok)}.qr .qb i.warn{background:var(--warn)}
 @media (max-width:640px){
   .hero{grid-template-columns:1fr}.ring{max-width:180px}
-  .lrow{grid-template-columns:1fr 92px}.lrow .lb{grid-column:1/-1;grid-row:2}
+  .lrow{grid-template-columns:1fr max-content}.lrow .lb{grid-column:1/-1;grid-row:2}
   .cmr{grid-template-columns:34px 34px 1fr 1fr 1.5fr 34px 34px;gap:6px}.cmr .t{grid-column:1/-1}.cmr .dn{display:none}.cmr.hd .t{display:none}
 }
 details.oldview{margin-top:4px}
@@ -429,6 +429,7 @@ details.oldview summary{cursor:pointer;font:700 15px var(--body);color:var(--mut
   </div>
   <div id="p-road" class="wrap" role="tabpanel" aria-labelledby="tab-road" hidden style="max-width:860px;margin:0 auto;width:100%"><div class="road" id="road"><p>Loading the roadmap…</p></div></div>
   <div id="p-dash" role="tabpanel" aria-labelledby="tab-dash" style="display:none">
+  <div class="tally" id="msgs" role="status" hidden style="margin:0 0 14px"></div>
   <section class="site" id="site" aria-label="Curio Class, built so far">
     <div class="shead"><div><h2>Curio Class, built so far</h2><p class="sub" id="ssub">Loading the plan…</p></div>
       <div class="seg" role="group" aria-label="Count" id="sscope"><button data-sc="all" aria-pressed="true">Every course</button><button data-sc="core" aria-pressed="false">The 52 core courses</button></div></div>
@@ -869,7 +870,8 @@ const Folds = (() => {
       bar.setAttribute('aria-label', `${x.label}: ${nf(c.d)} of ${x.est ? 'about ' : ''}${nf(c.n)} done${c.a ? ', ' + nf(c.a) + ' under way' : ''}${c.e ? ', ' + nf(c.e) + ' on file' : ''}`);
       r.append(ln, bar, lc); lad.append(r);
     }
-    const live = L.filter(x => x.c.a).map(x => `${nf(x.c.a)} ${x.label.toLowerCase()}`);
+    const one = {'Scopes and sequences': 'scope and sequence', 'Grade close': 'grade close'}, many = {'Grade close': 'grade closes', 'Course finish': 'course finishes'};
+    const live = L.filter(x => x.c.a).map(x => `${nf(x.c.a)} ${x.c.a === 1 ? one[x.label] || x.label.toLowerCase().replace(/s$/, '') : many[x.label] || x.label.toLowerCase()}`);
     const gate = Object.keys(ix.nodes).filter(id => /^gate/.test(id) && !ix.faintN[id]).find(id => ix.nodes[id] !== 'd');
     $('ssub').textContent = `${nf(T.d)} of ${nf(T.n)} pieces done across ${core ? 'the 52 core courses (math, English language arts, science and social studies)' : 'all ' + nC + ' courses (counts marked about are estimates until a course sets them)'}. `
       + (live.length ? 'Under way now: ' + live.join(', ') + '. ' : '') + (gate ? 'Next gate: ' + ix.lab[gate] + '.' : '');
@@ -955,7 +957,7 @@ const Folds = (() => {
     for (const [t, c, est] of [['unit plans', uc, u && u.est], ['section plans', sc, sr && sr.est], ['days', dc, r.est]]) { const s = el('span'); s.append(el('b', null, nf(c.d)), ` of ${est ? 'about ' : ''}${nf(c.n)} ${t} done` + (c.a ? `, ${nf(c.a)} under way` : '')); hh.append(s); }
     box.append(hh);
     const sq = arr => { const w = el('div', 'sq'); for (const s of arr) w.append(el('i', s === '.' ? null : 's-' + s)); return w; };
-    let cell = 0, dayAt = 0;
+    let cell = 0, dayAt = 0; const used = new Set();
     const byUnit = {}; for (const p of parts) { const un = String(p[0]).split('.')[0]; (byUnit[un] = byUnit[un] || []).push(p); }
     const nU = Math.max(us.length, ...Object.keys(byUnit).map(Number).filter(n => n > 0), 0);
     for (let i = 1; i <= nU; i++) {
@@ -966,10 +968,13 @@ const Folds = (() => {
       const ps = byUnit[i] || [];
       if (ps.length) {
         const w = el('div', 'cms');
-        for (const [sid, nd, ncell] of ps) {
+        for (const [sid, nd, ncell, runs] of ps) {
           const st = ss.slice(cell, cell + (ncell || 1)); cell += (ncell || 1);
           const s0 = ['f', 't', 'p', 'r', 'c', 'h', 'q', 'a'].find(x => st.includes(x)) || (st.length && st.every(x => x === 'd') ? 'd' : st.includes('w') ? 'w' : st.includes('e') ? 'e' : st.includes('d') ? 'a' : '.');
-          const days = ds.slice(dayAt, dayAt + nd); dayAt += nd;
+          // runs: the section's own days, since midyear check days sit between units and belong to no section
+          const days = [];
+          for (const [a, n] of runs || [[dayAt + 1, nd]]) for (let j = a - 1; j < a - 1 + n; j++) { days.push(ds[j] || '.'); used.add(j); }
+          dayAt += nd;
           const sp = el('span', 'sec'), b = el('b', s0 !== '.' ? 's-' + s0 : null, sid); b.title = `Section ${sid}: ${FSTATE[s0]}`;
           const q = sq(days); q.setAttribute('role', 'img'); q.setAttribute('aria-label', `Section ${sid}: ${days.filter(x => x === 'd').length} of ${nd} days done`);
           sp.append(b, q); w.append(sp);
@@ -978,9 +983,9 @@ const Folds = (() => {
       } else ub.append(el('p', 'more', ss.length ? 'No section plans yet.' : 'Section plans come after the unit plans.'));
       box.append(ub);
     }
-    const rest = ds.slice(dayAt);
+    const rest = ds.filter((_, j) => !used.has(j));
     if (rest.length) {
-      const ub = el('div', 'cmu'); ub.append(el('h5', null, parts.length ? `${rest.length} more days, not yet in a section plan` : `${r.est ? 'About ' : ''}${rest.length} days`));
+      const ub = el('div', 'cmu'); ub.append(el('h5', null, parts.length ? `${rest.length} day${rest.length === 1 ? '' : 's'} outside the sections: midyear and end-of-course checks` : `${r.est ? 'About ' : ''}${rest.length} days`));
       ub.append(sq(rest)); box.append(ub);
     }
     return box;
@@ -1006,7 +1011,7 @@ const Folds = (() => {
     const f = $('hfacts'); f.replaceChildren();
     const fact = (b, t) => { const s = el('span'); s.append(el('b', null, b), ' ' + t); f.append(s); };
     if (cur.length) fact(`${met} of ${cur.length}`, `goal tests met (gate of ${fmtD(last)})`);
-    const kn = Object.values(known).reduce((a, v) => a + v, 0); if (kn) fact(nf(kn), 'known misses on file, none new');
+    const kn = Object.values(known).reduce((a, v) => a + v, 0); if (kn) fact(nf(kn), 'known misses on file');
     const lo = later.filter(x => x.state !== 'done').length; fact(String(lo), `open in Saved for later (${later.length - lo} done)`);
     const debt = h.debt || []; fact(debt.length ? String(debt.length) : 'No', debt.length ? 'debt rows from grade closes' : 'debt recorded at any grade close');
     if (h.kit) fact('Kit ' + h.kit, 'pipeline kit version');
@@ -1323,6 +1328,13 @@ const Folds = (() => {
       if (snap.ops) {   // curioclass.org/ops (scripts/ops_board.py): the Dashboard built from main on every deploy, no questions
         const q = $('tab-desk'); if (q) q.hidden = true;
         if (tab === 'desk') { tab = 'dash'; showTab(); }
+        // Site messages waiting (worker/index.js, /ops/messages.json): a live number, never the messages themselves.
+        fetch('messages.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null).then(m => {
+          const n = m && Number.isInteger(m.waiting) ? m.waiting : null, box = $('msgs'), pill = document.createElement('span');
+          pill.textContent = n === null ? 'Could not read the site message count' : n === 0 ? 'No new site messages' : n + (n === 1 ? ' new site message' : ' new site messages');
+          if (n) { pill.style.background = 'var(--new-bg)'; pill.style.color = 'var(--new)'; }
+          box.replaceChildren(pill); box.hidden = false;
+        });
         $('offline').textContent = 'Built from main' + (snap.sha ? ' at ' + snap.sha : '') + ', ' + snap.at + ' UTC. It rebuilds on every deploy. Questions live on the Desk on claude.ai.';
       }
       $('offline').hidden = false;

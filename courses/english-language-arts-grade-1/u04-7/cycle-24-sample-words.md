@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 4.7
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Cycle 24 progress sample, teacher-held
 

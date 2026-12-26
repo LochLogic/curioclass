@@ -1,51 +1,50 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1a,Warm-up,5,A,Hold the first number and mark each advance.
-1,2,s01-X1a,Return,5,B,Derive a nearby fact when full counting was observed.
-1,2,s01-X1b,Return,5,I,Show the same amount on both sides.
-1,2,Opening retrieval papers,Return,5,J,Cover one part and find the other on fresh stock.
-1,7,Opening data retrieval papers,Data,5,,Use fresh pictured sets and pair one object with one mark.
-1,12,Opening comparison retrieval papers,Comparison,5,,Use fresh pictured sets and pair objects at a common start.
-1,15,Opening missing-start retrieval papers,Start,5,,Use a fresh action picture and locate the starting amount.
-2,3,s01-X2a,Return,5,I,Read equal quantities in both directions.
-2,3,s01-X2b,Return,5,J,Cover the removed group and name what stays.
-3,4,s01-X3,Return,5,I,Show the same quantity on both sides.
-3,4,s01-X3,Return,5,J,Cover the named part in a fresh drawing.
-3,4,s01-P3-equation,Return,5,F,Mark the unknown before computing.
-4,5,s01-X4,Return,5,B,Derive a nearby fact without recounting.
-4,5,s01-X4,Return,5,A,Mark new steps only.
-5,6,s01-X5,Return,5,A,Try a new count-on case.
-5,6,s01-X5,Return,5,G,Rejoin every part of the original total.
-6,7,s01-X6a,return,5,A,Use two genuine advances from five.
-6,7,s01-X6b and s01-X6c,return,4,J,"Return both difference papers, including the Exit box, and cover five of seven to find two."
-6,7,s01-X6c,return,1,J,Return the separately collected Exit box mark within the J move.
-7,8,s01-X7,Return,5,G,Account for each icon on new stock.
-7,8,s01-X7,Return,5,C,Match each icon to one equal place.
-8,9,s01-X8,Return,5,C,Pair one equal mark with each response.
-9,10,s01-X9,Return,5,D,Trace the interval from zero to one.
-9,10,s01-X9,Return,5,E,Mark only the unmatched span.
-10,11,s01-X10,Return,5,D,Revisit the first interval of a different graph.
-10,11,s01-X10 and s01-P10-labels,Return,5,C,Check the category labels and equal cells.
-11,12,s01-X11a and s01-X11b,Return,5,D,Return both marks and start each practice bar from zero.
-11,12,"s01-X11a, s01-X11b, s01-P11-4, s01-P11-5 and s01-P11-6",Return,5,E,Separate a total question from a comparison.
-11,12,s01-P11-parts,Pairs,5,G,Return the split and physically rejoin its parts.
-12,13,s01-X12a and s01-X12b,Return,5,E,Match on fresh bars.
-12,13,s01-X12a and s01-X12b,Return,5,D,Trace the first cell for each bar.
-13,14,s01-X13 and s01-P13-equation,Return,5,E,Align starts and compare only the extension.
-13,14,s01-X13 and s01-P13-labels,Return,5,F,Locate the missing span before calculating.
-14,15,s01-X14,Return,5,K,Place names beside the corresponding tape lengths.
-14,15,s01-X14,Return,5,F,Mark the named unknown before calculating.
-14,15,Model comparison evidence,Pairs,5,H,Name the larger owner before considering which operation fits.
-15,16,s01-X15,Return,5,F,Find the location of the missing start first.
-15,16,s01-X15,Return,5,A,Mark only the added steps.
-15,16,s01-P15-parts,Return,5,G,Return the proposed parts and test a fresh split against its fixed whole.
-16,17,s01-X16a and s01-X16b,Rehearsal,5,H,Return both marks. Name the larger amount on a fresh comparison.
-16,17,s01-X16a and s01-X16b,Rehearsal,5,K,Attach both owners to the correct lengths.
-17,18,s01-X17,Warm-up,5,,Return the first mark with a written or pictured cue during mixed facts.
-17,18,"s01-X17 grouping reasons, positions 11 and 12",Share,2,,"Hear two private grouping turns, up to 45 seconds per child, alongside the regular exit rotation."
+1,2,s01-X1a,warm-up,5,A,Hold the first number and mark each advance.
+1,2,s01-X1a,own,5,B,Derive a nearby fact when full counting was observed.
+1,2,s01-X1b,own,5,I,Show the same amount on both sides.
+1,2,Opening retrieval papers,own,5,J,Cover one part and find the other on fresh stock.
+1,7,Opening data retrieval papers,warm-up,5,,Use fresh pictured sets and pair one object with one mark.
+1,12,Opening comparison retrieval papers,warm-up,1,,Use fresh pictured sets and pair objects at a common start.
+1,15,Opening missing-start retrieval papers,Teach,1,,Use a fresh action picture and locate the starting amount.
+2,3,s01-X2a,warm-up,5,I,Read equal quantities in both directions.
+2,3,s01-X2b,own,5,J,Cover the removed group and name what stays.
+3,4,s01-X3,own,5,I,Show the same quantity on both sides.
+3,4,s01-X3,own,5,J,Cover the named part in a fresh drawing.
+3,4,s01-P3-equation,warm-up,5,F,Mark the unknown before computing.
+4,5,s01-X4,warm-up,5,B,Derive a nearby fact without recounting.
+4,5,s01-X4,own,5,A,Mark new steps only.
+5,6,s01-X5,own,5,A,Try a new count-on case.
+5,6,s01-X5,warm-up,5,G,Rejoin every part of the original total.
+6,7,s01-X6a,own,5,A,Use two genuine advances from five.
+6,7,s01-X6b and s01-X6c,own,4,J,"Return both difference papers, including the Exit box, and cover five of seven to find two."
+6,7,s01-X6c,own,1,J,Return the separately collected Exit box mark within the J move.
+7,8,s01-X7,own,5,G,Account for each icon on new stock.
+7,8,s01-X7,warm-up,5,C,Match each icon to one equal place.
+8,9,s01-X8,warm-up,5,C,Pair one equal mark with each response.
+8,9,s01-X8,own,5,C,Let each paper square of any size stand for one pencil.
+9,10,s01-X9,warm-up,5,D,Trace the interval from zero to one.
+9,10,s01-X9,own,5,E,Mark only the unmatched span.
+10,11,s01-X10,warm-up,5,D,Revisit the first interval of a different graph.
+10,11,s01-X10 and s01-P10-labels,own,5,C,Check the category labels and equal cells.
+11,12,s01-X11a and s01-X11b,own,5,D,Return both marks in the small group and start each practice bar from zero.
+11,12,"s01-X11a, s01-X11b, s01-P11-4, s01-P11-5 and s01-P11-6",warm-up,5,E,Separate a total question from a comparison.
+11,12,s01-P11-parts,own,5,G,Return the split and physically rejoin its parts.
+12,13,s01-X12a and s01-X12b,warm-up,5,E,Match on fresh bars.
+12,13,s01-X12a and s01-X12b,own,5,D,Trace the first cell for each bar.
+13,14,s01-X13 and s01-P13-equation,warm-up,5,E,Align starts and compare only the extension.
+13,14,s01-X13 and s01-P13-labels,own,5,F,Locate the missing span before calculating.
+14,15,s01-X14,warm-up,5,K,Place names beside the corresponding tape lengths.
+14,15,s01-X14,own,5,F,Mark the named unknown before calculating.
+14,15,Model comparison evidence,own,5,H,Name the larger owner before considering which operation fits.
+15,16,s01-X15,warm-up,5,F,Find the location of the missing start first.
+15,16,s01-X15,own,5,A,Mark only the added steps.
+15,16,s01-P15-parts,own,5,G,Return the proposed parts and test a fresh split against its fixed whole.
+16,17,s01-X16a and s01-X16b,warm-up,5,H,Return both marks. Name the larger amount on a fresh comparison.
+17,18,s01-X17,warm-up,1,,Return the first mark with a written or pictured cue during mixed facts.
 17,19,F first roster original and feedback,Revision,2,,Save the initial accuracy and strategy separately.
 17,20,s01-X17 retry,Return,1,,Place A in round 1 or G in round 2; instruct during the parallel group.
-18,19,s01-X18a and s01-X18b,Warm-up,5,,Return both first marks with a private cue during mixed facts.
-18,19,F second roster original and feedback,Revision,2,,Same prompts on a different roster; keep first replies.
+18,19,s01-X18a and s01-X18b,warm-up,5,,Return both first marks with a private cue during mixed facts.
+18,19,F second roster original and feedback,Revision,2,,"Same prompts on a different roster; keep first replies. Roster 28 to 30 and any child absent are heard here for the first time, two adult minutes each, while the rest revise."
 18,19,"G original graphs, tally, calculations and feedback",Revision,3,,Keep both original graphs and the marked changes with their tally.
 18,20,s01-X18a and s01-X18b retry,Return,1,,Place C or E in round 1 with fresh graph stock.
 19,20,"Closing originals and written feedback, round 1",Return,3,,"A, C, E and F in parallel. Hear the next rotating six privately where needed."
@@ -240,6 +239,7 @@ from_day,to_day,what,where,minutes,error,note
 103,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
 104,105,s06-X104,Revision,0,H,Return privately after any sampled reply. Give H/I cards in Totals. Return the coin-name marks here as well.
 104,105,s06-C-am and s06-C-pm labels,Revision,0,,Return with the first clock evidence. The joint revision takes five minutes.
+104,105,s06-P104-coin-1 s06-P104-coin-2 s06-P104-coin-3,Revision,0,,Return all three coin-name marks privately with X104 in the same five-minute revision block.
 104,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
 105,106,s06-X105,Exchange,0,I,Return privately after any sampled reply. Use H/I cards in Groups.
 105,106,s06-X105b,Exchange,0,,Return privately after any sampled reply. Use H/I cards in Groups.
@@ -255,7 +255,7 @@ from_day,to_day,what,where,minutes,error,note
 108,109,s06-R13 through s06-T written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
 108,110,s06-R13 through s06-T revised story record,assessment,0,,Score the revised record without another performance.
 109,110,s06-X109,Directions,0,H,Return privately after any sampled reply. Flag H/I for day 112. No public key on the original papers.
-110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement.
+110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement. Include s06-R-close and s06-T-close feedback with the revised stories. Keep each original and its dated revision together.
 110,112,money value and unit response,Response,5,,Use s06-M1 for coin value and s06-M1 or s06-M2 for money units. Use two five-minute rounds as needed and save each fresh retry.
 111,112,s07-X111,Workshop,5,H,"Return each exit paper privately. Repair H or J from s07-X111 and I from the day 111 mental changes. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
 111,112,Unit 6 time retry,Response,2,,"Return retries for s06-C-oral-face, s06-C-oral-hand and s06-C-draw within the first response round. Carry open clock hearings forward."
@@ -326,30 +326,46 @@ from_day,to_day,what,where,minutes,error,note
 143,144,s08-A s08-A-groups,Response,5,,Return marked A privately within the response block. Keep any new retry separate.
 143,145,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Response,0,,Reuse the existing evidence without another observation or score. Unseen entries stay open.
 143,145,Remaining Unit 8 repair and verification,Response,10,,"Use two groups of five minutes each. Prioritize C and E, substituting by actual evidence. Return prior retries privately."
+144,145,Unit 8 response cards attempted on day 144,Response,0,,Return written feedback in the first round on day 145. Keep day 145 fresh verifications separate.
+144,145,sC-144N1 sC-144N2 sC-144N3 sC-144N4 sC-144N5 sC-144N6 sC-144N7 sC-144N8 sC-144N9 sC-144N10 sC-144F sC-144A sC-144RA sC-144S sC-144RS sC-144M sC-144P,Response,0,,"Return comments in closed folders on day 145. Keep methods, counts and plot separate. Revisit gaps on days 146 and 147."
 144,154,Day 144 within-100 calculation record,Practice,0,,Teacher reference. A missing original leaves change unknown.
+12,13,s01-P12-4,own,1,D,Return the partner bars inside the zero group; check that each bar starts at 0.
+13,14,s01-P13-2 and s01-P13-6,own,1,F,Return the marked pages inside the unknown group; move any square to the extra only.
+16,18,s01-X16a and s01-X16b,warm-up,5,K,"Attach both owners to the correct lengths. With the class if more than a third showed it, otherwise with those children while the rest do two more facts."
+16,17,s01-P16-10 and s01-P16-11,warm-up,1,K,Return the marked day 16 pages with the slips. A child who marked the extra on Mia's strip or swapped the owners redraws or resays it beside the first mark.
+145,146,Day 145 unit 8 response cards,Response,1,,Return the last card privately with a next move. Carry remaining representation needs to 147.
+145,146,sC-145F1 sC-145F2 sC-145F3 sC-145F4 sC-145F5 sC-145F6 sC-145P sC-145D sC-145R sC-145T sC-145H sC-145L sC-145B sC-145C,Response,4,,Return private station feedback with calculation and story assignments. Carry representation needs to day 147.
 145,148,Unit 8 fact inventory and hearing roster,Targeted,0,,Use prior records to choose unresolved facts.
+146,147,sC-146F sC-146N sC-146D sC-146X,Response,5,,Return written notes on the three private marks and the ticket. Save original methods and individual needs.
 147,148,Days 144 to 147 response notes and open needs,Arithmetic,1,,Check original records before the day and transfer dated needs.
+147,148,sC-147E sC-147M sC-147P sC-147C sC-147S sC-147O sC-147R sC-147X,Arithmetic,0,,Include assigned Exit box marks and the half slip with day 147 notes in the same one-minute folder return. Leave unassigned items blank.
 148,149,s09-X148 s09-X148b s09-X148c,Arithmetic,5,E,Use parallel E/N cues; return all individual paper and any Exit box privately.
 148,160,Day 148 dated yearlong facts inventory updates,Partner,1,,Transfer original methods and unresolved recall gaps.
 149,150,s09-X149 s09-X149b,Warm-up,5,,Return paper and use one lingering E/N repair if needed.
 149,150,Day 149 private E and N retries,Measurement,1,,Return each first mark and next cue privately.
+149,150,s09-P149-retry-2,Measurement,0,,Include the minus-sign retry in the one-minute private E and N return.
 149,160,Day 149 dated yearlong facts inventory updates,Partner,1,,Transfer original methods and unresolved recall gaps.
 150,151,s09-X150,Measurement,1,I,Return the first estimates. Show the checked 10 cm reference while giving the unit cue.
 150,151,s09-X150c,Measurement,2,H,Return both labeled measurements. Trace intervals from zero and name the unit.
 150,151,s09-X150b s09-X150d s09-X150e,Measurement,2,,Return tool choice and both equations privately. Show the joining or comparison cue as needed.
 151,152,s09-X151 s09-X151b s09-X151c s09-X151d,Practice,5,J,Return ticket and Exit box. Practice H/I/J in parallel using fresh strips.
 151,152,Day 151 measurement record and plot,Practice,1,,Use alongside the returned ticket. Retain the child’s own readings.
+151,152,s09-P151-retry-3 s09-P151-retry-4,Practice,0,,Include the strip and plot retries with the measurement record in its one-minute return.
 152,153,s09-X152 s09-X152b s09-X152c s09-X152d,Practice,5,K,Return all work. Run K and L as needed in the same five minutes.
 153,154,s09-X153 s09-X153b s09-X153c s09-X153d s09-X153e,Practice,5,L,Use a fresh exchange to show preserved value.
+153,154,s09-P153-retry-2,Practice,0,,Return the exchange retry with X153 in the five-minute L group.
 154,155,s09-X154 s09-X154b s09-X154c,Practice,5,F,Return both calculations and linked writing; run F/G/L in parallel.
 154,155,Day 154 independent sample with private cue,Practice,1,,Return first marks privately after the new independent sample.
 154,160,Day 154 changed written fluency sample,Partner,1,,Transfer dated accuracy and strategy changes. Keep unverified changes open.
 155,156,s09-X155 s09-X155b,Practice,5,F,Return both panels and offer a fresh parallel F/G/L retry.
 155,156,Day 155 independent sample with private cue,Practice,1,,Return original marks privately.
+155,156,s09-P155-retry-3 s09-P155-retry-4,Practice,0,,Return the ten and subtraction retries with X155 in the five-minute F/G/L group.
 155,160,Day 155 changed written fluency sample,Partner,1,,Transfer dated accuracy and strategy changes. Keep unverified changes open.
 156,157,s09-X156 s09-X156b s09-X156c s09-X156d,Practice,5,B,Return card marks and Exit box. Run B/L as needed in parallel.
 157,158,s09-X157 s09-X157b s09-X157c s09-X157d,Practice,5,M,Return ticket and Exit box with a fresh jump retry.
+157,158,s09-P157-retry-2,Practice,0,,Include the equal-value retry with the private X157 return before the jump repair.
 158,159,s09-X158 s09-X158b s09-X158c s09-X158d s09-X158e,Warm-up,1,,Return all papers privately alongside familiar facts.
+158,159,s09-P158-spare s09-P158-retry-3,Warm-up,0,,Include the jump retry and any spare-story work with X158 in the first minute. Keep a clean spare for day 160. No reteaching.
 159,160,s09-X159 s09-X159b,Response,1,O,"Deliver within the first minute of Response, then start parallel repair and revision."
 159,160,s09-S s09-Q1 s09-Q2 s09-Q3 s09-Q4 s09-Q5 s09-Q6 s09-Q7 s09-Q8 s09-Q9 s09-Q10a s09-Q10b s09-Q11 s09-Q12 s09-Q13 s09-Q14,Response,9,,"Return all story, picture and equation pages with written feedback. The first parallel round includes this return and the exit return. Follow with B/D/O and date revisions. Keep originals."
-104,105,s06-P104-coin-1 s06-P104-coin-2 s06-P104-coin-3,Revision,0,,Return all three coin-name marks privately with X104 in the same five-minute revision block.
+66,67,s04-P66-match,Return,0,D,"Return privately together with s04-X66, inside that row's five minutes. No added minutes."

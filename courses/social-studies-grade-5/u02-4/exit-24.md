@@ -10,7 +10,7 @@ credit: Curio Class original work, CC BY 4.0. Historical summaries credited belo
 Name: __________________
 
 
-## Exit ticket, half slip
+## Exit ticket, half slip. Write on the back too.
 [[s02-X24]]
 
 ________________________________________________

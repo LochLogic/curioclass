@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 There are many ways to sort a set of objects. Start with a smooth white stone and a rough gray stone. Add a white feather and a piece of gray cloth. How many groups could you make from those four objects?
 
 If you sort by color, the feather belongs with the white stone. The other stone belongs with the cloth. If you sort by the kind of object instead, both stones belong together. The feather and the cloth each need a group of their own.
@@ -21,6 +22,7 @@ Sometimes you may want to answer two questions at once. Draw two large circles t
 Place the white stone in the shared space. Put the gray stone in the part of the stone circle that lies outside the other circle. The feather goes in the part for white things alone.
 
 Where should the cloth go? It is neither white nor a stone, so it belongs outside both circles. An object can still be part of your collection even when it fails both tests. Leaving a place outside the circles lets you show that result.
+<!-- reading-text:end -->
 
 ## Source
 

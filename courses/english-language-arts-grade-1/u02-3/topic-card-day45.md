@@ -4,7 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Before copying, draw Ben humming, napping, digging in sand and planting seeds in the four boxes. Cover the pictures until the child reads. Give the directions aloud without reading the lines about Ben.
+teacher_note: Before copying, draw Ben napping, digging in sand, planting seeds and humming in the four boxes. Cover the pictures until the child reads. Give the directions aloud without reading the lines about Ben.
 ---
 # Ben
 

@@ -14,17 +14,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def bundle(folder):
-    src = folder / 'src.html'
-    if not src.exists():
-        return None
-    if (folder / 'tool.draft.json').exists() and not os.environ.get('CURIO_DRAFT'):
-        return None
-    html = src.read_text(encoding='utf-8')
+def render(folder, draft=False, media=True):
+    """The bundled page of a tool with a src.html, as text; nothing is written. draft=True stands in for missing art.
+    media=False (the safety scan) puts an empty data URI for each picture and sound: all code, words and libraries are
+    there, only the encoded bytes are left out."""
+    html = (folder / 'src.html').read_text(encoding='utf-8')
 
     def data_uri(m):
+        if not media:
+            return 'data:image/webp;base64,'
         f = folder / 'art' / f'{m.group(1)}.webp'
-        if not f.exists() and os.environ.get('CURIO_DRAFT'):  # draft build: a labeled stand-in until the art is painted
+        if not f.exists() and draft:  # draft build: a labeled stand-in until the art is painted
             svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><circle cx="200" cy="200" r="190" fill="#9aa7b4" '
                    f'stroke="#fff" stroke-width="6" stroke-dasharray="18 12"/><text x="200" y="215" font-size="46" text-anchor="middle" '
                    f'font-family="sans-serif" fill="#fff">{m.group(1)}</text></svg>')
@@ -44,6 +44,9 @@ def bundle(folder):
         lines = [*spec['lines'], *(t for g in spec.get('groups', []) for t in g)]
         clips = {}
         for text in lines:
+            if not media:
+                clips[text] = 'data:audio/mpeg;base64,'
+                continue
             f = folder / 'voice' / clip_name(text)
             if not f.exists():  # not recorded yet: the tool falls back to the browser's voice for this line
                 print(f'  {folder.name}: no recording yet for "{text[:40]}" (run scripts/voice.py {folder.name})')
@@ -55,7 +58,16 @@ def bundle(folder):
     # the shared kit (kit/<name>.js and .css, docs/KIT.md): <script src="kit:curio"></script>, <link rel="stylesheet" href="kit:curio">
     out = re.sub(r'<script src="kit:([a-z0-9-]+)"></script>', lambda m: '<script>\n' + (ROOT / 'kit' / f'{m.group(1)}.js').read_text(encoding='utf-8').strip() + '\n</script>', out)
     out = re.sub(r'<link rel="stylesheet" href="kit:([a-z0-9-]+)">', lambda m: '<style>\n' + (ROOT / 'kit' / f'{m.group(1)}.css').read_text(encoding='utf-8').strip() + '\n</style>', out)
-    out = out.replace('<!--', '<!-- GENERATED from src.html by scripts/bundle_tool.py; edit src.html, not this file.\n', 1)
+    return out.replace('<!--', '<!-- GENERATED from src.html by scripts/bundle_tool.py; edit src.html, not this file.\n', 1)
+
+
+def bundle(folder):
+    if not (folder / 'src.html').exists():
+        return None
+    draft = bool(os.environ.get('CURIO_DRAFT'))
+    if (folder / 'tool.draft.json').exists() and not draft:
+        return None
+    out = render(folder, draft)
     (folder / f'{folder.name}.html').write_text(out, encoding='utf-8')
     return len(out)
 

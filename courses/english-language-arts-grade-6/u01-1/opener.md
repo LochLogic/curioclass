@@ -21,4 +21,4 @@ For error A, put a statement beside its exact line. For error B, mark the words 
 
 ## Set out
 
-Print the novella packet, quotation notes, episode map, paragraph frame, reading log, and a family note for day 1. Give the family note directly to any student age 18 or older. They make their own pass or consent choice within school rules. Keep separate half-sheet exit tickets and release passages. Use complete print beside any passage audio. Record which support a reader used.
+Print these once for the section: the novella packet (chapters 1 to 4, without its teaching notes), the quotation notes, episode map, paragraph frame, reading log, feedback slip and family note. Everything but the family note stays in the reading folder. Give the family note directly to any student age 18 or older. They make their own pass or consent choice within school rules. Keep separate half-sheet exit tickets and release passages. Use complete print beside any passage audio. Record which support a reader used.

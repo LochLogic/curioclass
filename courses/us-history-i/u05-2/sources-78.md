@@ -53,7 +53,7 @@ his commander, sent on to the Secretary of War.
 > the party, issuing proper food for the support of all ... As a means of offence therefore in the enemy's hands
 > these negroes when able bodied are of the last importance.
 
-Gloss: *pickets*, guards at the edge of a camp; *of the last importance*, very important. Three days earlier three
+Gloss: *pickets*, guards at the edge of a camp; *of the last importance*, very important. A few days earlier three
 men, Frank Baker, Shepard Mallory and James Townsend, had escaped to the fort. Butler wrote of people as property
 he could keep from the enemy; soon Union soldiers called such people "contrabands". We say "people who escaped
 slavery".

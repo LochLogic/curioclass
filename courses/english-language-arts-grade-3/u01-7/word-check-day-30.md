@@ -5,7 +5,7 @@ unit: 1.7
 version: draft, not yet taught
 credit: ours
 ---
-# Private word card (days 26 to 30)
+# Word card (days 26 to 30), one child at a time
 
 enough     laugh     through     untwist
 

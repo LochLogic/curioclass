@@ -12,7 +12,7 @@ Study this order.
 
 | First | Next | Then |
 |---|---|---|
-| Authorize construction | Present a public request | Study possible routes |
+| Present a public request | Authorize construction | Study possible routes |
 
 Point to the event that needs to come first.
 

@@ -24,4 +24,6 @@ Pip sat on the step and waited. Morning passed. Noon passed. Nobody came, and he
 "Be patient," said Gran. "A shelf is like a garden."
 
 At dusk a boy stopped. He picked a book with a red cover. Pip's heart did a flip, and she grinned.
+
+Printed with: the picture (art to make): Pip sits alone on the porch step, chin on her hands, shoulders slumped. The shelf behind her is full. Long orange shadows cover the street. Caption: none.
 <!-- reading-text:end -->

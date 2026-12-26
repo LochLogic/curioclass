@@ -5,6 +5,6 @@ unit: 1.3
 version: draft, not yet taught
 credit: ours
 ---
-# Private word
+# Word for day 15
 
 obscurity

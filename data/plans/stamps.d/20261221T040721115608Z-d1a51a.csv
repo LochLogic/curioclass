@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:health-grades-k-to-2:4,docs/courses/health-grades-k-to-2/s04.md,6e4e1a4e1be8b776,2026-12-20,docs/reviews/health-grades-k-to-2/stamp-read-unit_health-grades-k-to-2_4-claude.md,Claude (Sonnet reader),pass,delta,docs/courses/health-grades-k-to-2/s04.md@3ec2a0c30a429078,ss:health-grades-k-to-2=data/plans/health-grades-k-to-2/days.csv@018e69c40f3f6f16; docs/courses/health-grades-k-to-2/scope-and-sequence.md@459c98eac7401898,,

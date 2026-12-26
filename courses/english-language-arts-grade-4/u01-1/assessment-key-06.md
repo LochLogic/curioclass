@@ -19,11 +19,11 @@ Text: g4-u1-01 g4-u1-08; Taught December 5 first 62 words and The Missing Line f
 
 Prompt: Reading 36, phrasing: scored from your reading. Write nothing here.
 
-Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
+Answer: reads prose and poetry accurately (one or two slips are fine if the meaning holds) with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings. | Observer: ignores phrase and sentence boundaries.
+Example: Observer: accurate successive readings; phrases continue across line breaks and stops come at sentence endings. December 5: reads “I had drawn it standing / on a perfectly ordinary branch” as one thought. The Missing Line: reads “I hoped she would keep walking” in a worried voice.
 
 Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
@@ -37,7 +37,7 @@ Answer: checks letters and context to confirm or correct, then rereads. Record a
 
 Look for: reuse matching preceding-ten-day individual evidence | 15 children at two minutes each in 30 minutes; days 35/36 divide the class | use short taught spans; only missing components, no extra full readings or staged mistake; if incomplete, leave blank for next existing rotation
 
-Samples: Observer: checks all printed parts and context, then rereads. | Substitutes another word without checking letters.
+Example: Observer: checks all printed parts and context, then rereads. December 5: says “perfect” for “perfectly,” checks the ending, rereads the line. The Missing Line: says “finished” for “unfinished,” checks letters and sense, rereads.
 
 Wrong: Substitutes another word without checking letters. (H).
 
@@ -54,7 +54,7 @@ Answer: names subject for unfamiliar reader. Other grounded responses work.
 
 Look for: names subject for unfamiliar reader | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
 
-Samples: Ben finds writing ideas in ordinary events and a reader's response. | Seeds. Mountains.
+Example: Ben finds writing ideas in ordinary events and a reader's response.
 
 Wrong: Seeds. Mountains. (AE).
 
@@ -68,7 +68,7 @@ Answer: groups related facts; headings/visuals only if useful. Other grounded re
 
 Look for: groups related facts; headings/visuals only if useful | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
-Samples: Observations form one group; reader feedback forms another. | Disconnected facts copied in any order.
+Example: Observations form one group; reader feedback forms another.
 
 Wrong: Disconnected facts copied in any order. (N).
 
@@ -82,7 +82,7 @@ Answer: develops with accurate facts, details, examples or quotations. Other gro
 
 Look for: develops with accurate facts, details, examples or quotations | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting.
 
-Samples: Mina says the seed line let her see the floor. | Ben wins a poetry prize.
+Example: Mina says the seed line let her see the floor.
 
 Wrong: Ben wins a poetry prize. (O).
 
@@ -96,7 +96,7 @@ Answer: uses a phrase that gives the actual relationship. Other grounded respons
 
 Look for: uses a phrase that gives the actual relationship | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
-Samples: For example introduces a relevant instance. | Mina dislikes the line, so Ben volunteers.
+Example: For example introduces a relevant instance.
 
 Wrong: Mina dislikes the line, so Ben volunteers. (P).
 
@@ -110,7 +110,7 @@ Answer: Precise words that fit the topic. Poetry vocabulary is useful but not re
 
 Look for: precise words that fit the topic; poetry vocabulary is useful but not required | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
-Samples: Scraping chair and rough seed coat supply details for verse. | Things do things.
+Example: Scraping chair and rough seed coat supply details for verse.
 
 Wrong: Things do things. (Q).
 
@@ -124,6 +124,6 @@ Answer: returns to explanation without an unrelated new topic. Other grounded re
 
 Look for: returns to explanation without an unrelated new topic | D17a: first attempt/feedback 17, independent revision 18, score 19. Shared 35 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close; audience adds no sitting. | give the matching direction in the shared paragraph prompt before writing
 
-Samples: Observations and responses give him material for poems. | Trucks are best.
+Example: Observations and responses give him material for poems.
 
 Wrong: Trucks are best. (R).

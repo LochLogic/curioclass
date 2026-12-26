@@ -83,6 +83,9 @@ no read and no fix. Contributor reads are never --final and never turn a core no
 Green-parent cap lift (Lemay, 2026-12-20; CURIO_AHEAD_GREEN_PARENT=1): a section whose unit plan node (chain.parent_of,
 else unit:<course>:<N>) a Claude read holds on the lane's merged main (a trusted final in a chain course; elsewhere a
 held row by a Claude reader that is not a contributor) does not count toward CURIO_AHEAD. The cap holds elsewhere.
+Days-only cap (2026-12-24, CURIO_AHEAD_DAYS=1): a queue writes every section plan of a grade before its first day, so the
+plain cap stops a lane while it is still planning. With this on, only DAY jobs wait, and only sections with a written day
+count: Codex plans freely, then never holds more than about N sections of lessons that Claude has not read.
 Day rewrites (CURIO_DAY_REWRITE=1, or a comma list of lanes): after a DAY job the lane records the hashes of each
 section's plan file and its parts.csv and items.csv rows (stamp.file_hash, build/lanes/<lane>/day-plans.json); when
 they change later, the section's written days that do not hold a read are rewritten in place by a DAY job before the
@@ -207,6 +210,7 @@ READ_PLANS = os.environ.get('CURIO_READ_PLANS', '1').strip() != '0'
 FIX_ROUNDS = max(1, int(os.environ.get('CURIO_FIX_ROUNDS', '1') or 1))
 READS_ONLY = os.environ.get('CURIO_READS_ONLY', '').strip()
 AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not in ('', '0')
+AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   # only DAY jobs wait, only written days count
 FIRM_ROW = re.compile(r'^\s*\|[^\n]*\|\s*\**\s*FIRM\s*\**\s*\|', re.M | re.I)   # a findings table row whose severity is FIRM
 LANE_READER = 'Codex lane read'          # the reader name on every stamp an in-lane read files (never --final)
 LANE_REPORT = 'stamp-read-lane-'         # the filed name of every in-lane read report under docs/reviews/<course>/
@@ -390,6 +394,13 @@ class Lane:
     def mark(self, key):
         with open(self.dir / 'done.txt', 'a', encoding='utf-8') as f:
             f.write(key + '\n')
+
+    def unmark(self, key):
+        """Take key out of the lane's done.txt (a ':stopped' mark clears one wait, never the next one)."""
+        p = self.dir / 'done.txt'
+        if p.exists():
+            keep = [k for k in p.read_text(encoding='utf-8').split() if k != key]
+            p.write_text(''.join(k + '\n' for k in keep), encoding='utf-8')
 
     def stopped(self):
         return (LANES_DIR / 'STOP').exists() or (self.dir / 'STOP').exists()
@@ -639,6 +650,8 @@ class Lane:
         units = step_units(step)
         if units and all('%s:u%d' % (course, u) in exempt for u in units):
             return True
+        if AHEAD_DAYS and step['kind'] != 'DAY':      # plans and data run on; the lessons are what wait for a read
+            return True
         w, told = self.dir / 'WAITING', ''
         while True:
             # in-lane reads and day rewrites run inside the wait, so the cap never blocks the work that clears it
@@ -647,6 +660,8 @@ class Lane:
             left = not_green(self.written_sections(exempt), strict=self.reads_on())
             if AHEAD_GREEN_PARENT:            # a section under a unit plan a Claude read holds does not count
                 left = [cs for cs in left if not parent_green(*cs)]
+            if AHEAD_DAYS:                    # a section still only planned does not count
+                left = [cs for cs in left if any(done for _, _, done in section_nodes(*cs)[1])]
             if len(left) < AHEAD:
                 if told and w.exists():
                     w.unlink()
@@ -1244,8 +1259,8 @@ class Lane:
         self.log('open WAITING from the last run: %s' % key)
         return self.wait_for_lead(key, why)
 
-    def wait_for_lead(self, key, why):
-        """Write WAITING and poll until the lead marks the key done or removes WAITING. False when stopped."""
+    def wait_for_lead(self, key, why, also=''):
+        """Write WAITING and poll until the lead marks the key (or also) done or removes WAITING. False when stopped."""
         w = self.dir / 'WAITING'
         w.write_text('%s\nkey: %s\n%s\nWhen done: python -X utf8 scripts/codex_lane.py done %s %s\n'
                      % (now(), key, why, self.subj, key), encoding='utf-8')
@@ -1253,7 +1268,7 @@ class Lane:
         while True:
             if self.stopped():
                 return False
-            if key in self.done() or not w.exists():
+            if {key, also or key} & self.done() or not w.exists():
                 if w.exists():
                     w.unlink()
                 self.log('lead cleared %s; lane goes on' % key)
@@ -1667,6 +1682,10 @@ class Lane:
             m = re.search(r'python -X utf8 (scripts/\S+\.py)((?: [\w-]+)*)', d)
             code, out = self.py(m.group(1), *m.group(2).split()) if m else (1, 'no command in the line')
             self.log('%s skeletons: exit %d %s' % (step['course'], code, out.strip().splitlines()[-1:] if out.strip() else ''))
+            if code and self.texts_clear_stops(step['course'], out):
+                self.log('%s skeletons: every STOP is a core text a queued TEXT job writes; lane goes on (the text '
+                         'merge rebuilds the skeletons)' % step['course'])
+                return True, out
             return code == 0, out
         if d.startswith('KEYPREP '):
             return self.key_prep(step)
@@ -1678,6 +1697,26 @@ class Lane:
         code, out, new = self.gate(step['course'])
         self.log('%s lead gate check (%s): exit %d, %d new line(s)' % (step['course'], d[:60], code, len(new)))
         return True, out
+
+    def texts_clear_stops(self, course, out):
+        """True when section_skeleton.py failed only on core texts still to write and a TEXT job of this course's queue,
+        not done yet, writes each of those units' texts. Any other STOP, or a crash, still waits for the lead."""
+        if not re.search(r'^\d+ sections? with a STOP', out, re.M):
+            return False
+        q, done, units = self.dir / course / 'queue.txt', self.done(), set()
+        for line in q.read_text(encoding='utf-8').splitlines() if q.exists() else []:
+            p = [x.strip() for x in line.split('|', 4)]
+            if not line.startswith('#') and len(p) > 3 and p[1] == 'TEXT' and '%s:%s' % (course, p[0]) not in done:
+                units.add(p[3].lstrip('u'))
+        found = 0
+        for f in re.findall(r'^(\S+\.md): written, \d+ STOP', out, re.M):
+            unit = str(int(re.search(r'u(\d+)-\d+\.md$', f).group(1)))
+            for ln in (ROOT / f).read_text(encoding='utf-8').splitlines():
+                if '**STOP:**' in ln:
+                    if 'is still to write' not in ln or unit not in units:
+                        return False
+                    found += 1
+        return found > 0
 
     def key_prep(self, step):
         """Keys after days (Lemay 2026-12-11): build the unit's key pages and run the blind-read prep checks. On a
@@ -2010,9 +2049,12 @@ class Lane:
                 if not sha and kind in MAKE_KINDS and result == 'ok' and (STOPPED.search(job['last']) or kind in MUST_WRITE):
                     self.usage_row(step, 'stopped', t0, job, newn)
                     self.log('done %s %s %s: stopped, nothing written; not marked done' % (course, step['num'], kind))
-                    self.wait_for_lead(key + ':stopped', '%s changed no files and stopped: %s\nFix the cause, then '
-                                       'restart the lane (the job runs again; it is not marked done).'
-                                       % (key, job['last'].strip()[-1500:]))
+                    self.unmark(key + ':stopped')     # an old clear must not clear this new stop
+                    if self.wait_for_lead(key + ':stopped', '%s changed no files and stopped: %s\nFix the cause, then '
+                                          'run the command below: the job runs again. To skip the job instead: '
+                                          'python -X utf8 scripts/codex_lane.py done %s %s'
+                                          % (key, job['last'].strip()[-1500:], self.subj, key), also=key):
+                        return None if key + ':stopped' in cleared() else 'again'   # a clear on main never expires
                     return
                 self.usage_row(step, result, t0, job, newn, sha)
                 self.log('done %s %s %s: %s%s%s' % (course, step['num'], kind, result,
@@ -2094,15 +2136,20 @@ def not_green(sections, strict=False):
     """The (course, 'N.M') of sections whose node section:<course>:N.M or any of its days (days.csv unit column) is not
     held in stamp.py. stamp's caches are reset first, so stamps a sync merged in since the last call count. An error
     counts every section as not green (a half-written table holds the lane, never opens it). strict (in-lane reads on):
-    a node held only by a contributor read (node_state 'pass') is not green either."""
+    a node held only by a contributor read (node_state 'pass') is not green either. A day with no page yet (stamp has
+    no file for it, e.g. a Check day the later CHECKS job writes) is left out: counting it would hold the lane before
+    it reaches the job that writes it (computer-science-grade-1 day 5, 2026-12-19)."""
     import stamp
+
+    def page(c, d):
+        return bool(stamp.files_of('day:%s:%d' % (c, d)))
     try:
         if strict:
             reset_reads()
             days = {c: day_sections(c) for c in {c for c, _ in sections}}
             return [(c, s) for c, s in sections
                     if node_state('section:%s:%s' % (c, s)) != 'green'
-                    or any(node_state('day:%s:%d' % (c, d)) != 'green' for d, u in days[c].items() if u == s)]
+                    or any(node_state('day:%s:%d' % (c, d)) != 'green' for d, u in days[c].items() if u == s and page(c, d))]
         stamp._reset()
         days = {}
         for course in {c for c, _ in sections}:
@@ -2112,7 +2159,7 @@ def not_green(sections, strict=False):
                                 if (r.get('day') or '').strip().isdigit()]
         return [(c, s) for c, s in sections
                 if stamp.state('section:%s:%s' % (c, s)) != 'held'
-                or any(stamp.state('day:%s:%d' % (c, d)) != 'held' for u, d in days[c] if u == s)]
+                or any(stamp.state('day:%s:%d' % (c, d)) != 'held' for u, d in days[c] if u == s and page(c, d))]
     except Exception:
         return list(sections)
 
@@ -2233,10 +2280,12 @@ def node_state(node):
 
 
 def section_nodes(course, sec):
-    """(section node or None when its plan is not written, [(day, node, written)] of its days in days.csv)."""
+    """(section node or None when its plan is not written, [(day, node, written)] of its days in days.csv). A Check day
+    with no page yet is left out: the later CHECKS job writes it, and waiting on it would hold the section's read."""
     plan = section_file(course, sec).exists()
     have = {int(p.stem[1:]) for p in (ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md')}
-    days = sorted(d for d, s in day_sections(course).items() if s.strip() == sec)
+    checks = check_days(course)
+    days = sorted(d for d, s in day_sections(course).items() if s.strip() == sec and (d in have or d not in checks))
     return ('section:%s:%s' % (course, sec) if plan else None), [(d, 'day:%s:%d' % (course, d), d in have) for d in days]
 
 
@@ -2386,6 +2435,16 @@ def day_sections(course):
         return {}
     with open(f, encoding='utf-8', newline='') as h:
         return {int(r['day']): r.get('unit', '') for r in csv.DictReader(h) if (r.get('day') or '').isdigit()}
+
+
+def check_days(course):
+    """Day numbers whose days.csv `kind` is Check (end-of-unit checks, written by the CHECKS job after the unit's days)."""
+    f = ROOT / 'data' / 'plans' / course / 'days.csv'
+    if not f.exists():
+        return set()
+    with open(f, encoding='utf-8-sig', newline='') as h:
+        return {int(r['day']) for r in csv.DictReader(h)
+                if (r.get('day') or '').isdigit() and (r.get('kind') or '').strip().lower() == 'check'}
 
 
 def course_level_days(course):
@@ -2825,7 +2884,7 @@ def self_test():
     import chain
     g = globals()
     names = ('ROOT', 'LANES_DIR', 'LANE_READS', 'DAY_REWRITE', 'AHEAD', 'POLL', 'SOFT_FLOOR', 'codex_left',
-             'FIX_ROUNDS', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'claimed')
+             'FIX_ROUNDS', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'AHEAD_DAYS', 'claimed')
     keep, skeep = {k: g[k] for k in names}, (stamp.ROOT, stamp.STAMPS)
     lanes_keep = dict(LANES)
     with tempfile.TemporaryDirectory() as t:
@@ -3092,6 +3151,18 @@ def _self_test_lane(R, stamp, chain):
     g['AHEAD_GREEN_PARENT'] = False
     assert lane.ahead_wait('demo-chain', step) is False             # switch off: counted as before
     (lane.dir / 'STOP').unlink()
+    # 12b. CURIO_AHEAD_DAYS: plans never wait; a DAY job waits only on sections that hold a written day
+    g['AHEAD_DAYS'] = True
+    assert lane.ahead_wait('demo-chain', dict(step, kind='SEC', detail='u1')) is True
+    assert lane.ahead_wait('demo-chain', dict(step, kind='DATA', detail='u1')) is True
+    assert lane.ahead_wait('demo-chain', step) is False             # unread written days still hold it
+    (lane.dir / 'STOP').unlink()
+    real_nodes = g['section_nodes']
+    g['section_nodes'] = lambda c, s: (real_nodes(c, s)[0], [(d, n, False) for d, n, _ in real_nodes(c, s)[1]])
+    planned_only = lane.ahead_wait('demo-chain', step)
+    g['section_nodes'] = real_nodes
+    g['AHEAD_DAYS'] = False
+    assert planned_only is True                                     # only planned: nothing to read yet
     g['AHEAD'] = 0
     _self_test_loop(R, stamp, lane.dir)
 
@@ -3267,7 +3338,8 @@ def main(a):
     if a == ['--self-test']:
         return self_test()
     if a[:1] == ['run'] and len(a) == 2:
-        Lane(a[1]).run()
+        while Lane(a[1]).run() == 'again':      # the lead cleared a stopped job: start over, so that job runs again
+            pass
         return 0
     if a[:1] == ['status']:
         status(a[1] if len(a) > 1 else None)

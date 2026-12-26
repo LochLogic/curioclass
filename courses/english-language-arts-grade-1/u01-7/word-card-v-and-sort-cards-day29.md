@@ -17,6 +17,6 @@ Print in a column: "A scoop is a tool with a bowl. Mina uses it to move sand. Sh
 
 ## Sort cards
 
-Four word cards for the sort: scoop, sieve, sand, flour. Print each large with a small picture: a scoop, a sieve, a heap of sand, a bag of flour.
+Four word cards for the sort: scoop, sand, sieve, flour. Print each large with a small picture: a scoop, a heap of sand, a sieve, a bag of flour.
 
 Use three groups each day. Allow 30 seconds to move and read, then five turns of 66 seconds including marks. Use the six asks in order. Keep this card off the drafting tables.

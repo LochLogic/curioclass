@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 8.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Read every cue and label aloud. Use this as the only paper half slip. Keep the key in the teacher folder. Say: The top row shows every dot. Each covered row matches it. The flap begins after the first visible dot on each covered row. Leave the flap closed.
+teacher_note: Read every cue and label aloud. Use this as the only paper half slip. Keep the key in the teacher folder. Say: The top row shows every dot. Each covered row matches it. The flap begins after the first visible dot on each covered row. Leave the flap closed. Use one number for each whole row or column.
 ---
 
 # Exit ticket
@@ -40,5 +40,5 @@ body.student {font-size:18pt;line-height:1.18}
 <circle cx="39" cy="80" r="6" fill="#111" stroke="#111" stroke-width="1.8"/>
 <circle cx="39" cy="108" r="6" fill="#111" stroke="#111" stroke-width="1.8"/>
 <circle cx="39" cy="136" r="6" fill="#111" stroke="#111" stroke-width="1.8"/>
-</svg><p>What addition equation counts all the dots?</p><div class="box">Equation</div><p>Which group goes with each number you added?</p>
+</svg><p>Add rows or columns to count all the dots. Write an equation.</p><div class="box">Equation</div><p>Which group goes with each number you added?</p>
 </div>

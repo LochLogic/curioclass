@@ -1,0 +1,9 @@
+STATUS: PASS
+RIPPLE: none
+Changed: check 1 key and packet. "Landmark" became "historic landmark" on the map legend, the E1e stem and the marking note; E1c takes the number alone or 3 blocks; E2e asks for sunlight; E3b and E3c take any one real job; X71 names the Exit Card and the check 1 sheet.
+Read the whole key, the packet, day 69, day 71, cards-day71 and key-exits-71, and matched every stem and answer in both keys to items.csv.
+Holds: the legend, stem and key say the same words, and day 9 taught "a place remembered for its past". One block to a bar makes 3 blocks right. The governor and President jobs are true, and the wrong answers stay wrong. X71 fits the card children are handed.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-3:3.5": {"courses/social-studies-grade-3/u03-5/blank-day66-savings.md": "c73edf0abdc4dabf", "courses/social-studies-grade-3/u03-5/cards-day71.md": "44287359d115e02f", "courses/social-studies-grade-3/u03-5/cards-exits-65.md": "4cf93aa9cf0d138d", "courses/social-studies-grade-3/u03-5/cards-redo-day68.md": "7e54d8b0811cc699", "courses/social-studies-grade-3/u03-5/key-check1.md": "17b709bd484e8a79", "courses/social-studies-grade-3/u03-5/key-day67.md": "f14d355aa88c3490", "courses/social-studies-grade-3/u03-5/key-day68.md": "d22c006f20500dba", "courses/social-studies-grade-3/u03-5/key-exits-65.md": "bd88dc9a2a0cc105", "courses/social-studies-grade-3/u03-5/key-exits-71.md": "62342d223e464e07", "courses/social-studies-grade-3/u03-5/opener.md": "acb3bbc09355b3c2", "courses/social-studies-grade-3/u03-5/packet-check1.md": "e7fe3e617cac333b", "courses/social-studies-grade-3/u03-5/packet-day67.md": "0c5738d23496ca48", "courses/social-studies-grade-3/u03-5/written-moves-day68.md": "3b49356db79e88ba", "docs/courses/social-studies-grade-3/u03-5.md": "851b33d625367a49"}} -->

@@ -29,7 +29,8 @@ Print this section teaching sheets, repair-guide.md, fresh-slips.md and private 
 Keep key-u3.md teacher-only; cover held sources until their item day.
 Gather paper, pencils and folders. Use copied teaching summaries if no screen is available.
 Every printed stem is copied from items.csv; day writers insert the same row ids.
-Print map-access.md, separate locator references, end-assessment.md, priority-retries.md and readiness.md.
+Print map-access.md, separate locator references, the day 42 student page, priority-retries.md and readiness.md.
+end-assessment.md is one teacher copy; children never use it.
 Use the fallback schematic for the blocked map; historic-map reading remains not yet seen.
 The unverified Hewes selection is replaced by reached Congress, Parliament and Wheatley teaching selections.
 Day 41 shares one source link through simultaneous partners; collect the final written argument independently.

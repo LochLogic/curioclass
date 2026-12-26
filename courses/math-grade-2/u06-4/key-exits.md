@@ -29,7 +29,7 @@ Mark both and only the quarter designs. Names on replacement cards supply value 
 
 65 cents.
 
-When the child’s denominations are documented, judge arithmetic using those assignments and record recognition only once.
+Read the values written under the coins first. Judge the total from the child’s own values and record a recognition error only once. If a value is missing, leave recognition open and judge the total alone.
 
 - Error H. 4 cents Counts objects.
 

@@ -23,6 +23,6 @@ A paper fox trail is nine units long. A paper hare trail is two units shorter. H
 
 ## s06-P128-cover
 
-A tray holds 12 cards. Eight are circles. How many are triangles?
+A tray holds 12 cards. Eight are circles. The rest are triangles. How many are triangles?
 
 **Answer.** 4 triangles. Invented for practice. Use familiar practice after the transfer and assessment revisions.
