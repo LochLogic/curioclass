@@ -1368,3 +1368,6 @@ s09-P130-2,The result is larger,,,H,Assumes every multiplication enlarges.
 s09-P130-3,0,0,0,x,Gives the change instead of the retained factor.
 s09-P130-4,Zero becomes larger,,,J,Gives an empty copy a positive extra length.
 s09-P130-5,Both always increase it,,,J,Ignores a zero start.
+s09-P120-7,3/9 for (a),F(1+2;9),1/3,B,Treats two thirds as two ninths.
+s09-P120-8,10/16,F(13-3;16),5/8,B,Treats three eighths as three sixteenths.
+s09-P121-7,Only the first works,,,L,Treats a smaller count as a requirement.
