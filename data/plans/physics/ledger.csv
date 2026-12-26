@@ -774,3 +774,141 @@ physics,u06-3,,routine,use a private priority to revise a mechanism and make an 
 physics,u06-3,,case,"fresh solar echo sensor, 400 Hz sound path and recovered inspection strip","day 92, invented for practice, withheld",planned,
 physics,u06-3,,term,possible changes in DNA as a source of variation,"review of biology unit 6, planned only",planned,no
 physics,u06-3,,case,"unit 7 readiness only, matched cultures with differing ultraviolet exposure","day 92, invented for practice, withheld",planned,
+physics,u07-1,,case,Harbor call with a different spoken word and a supplied optical link,"review of physics u06-1, planned only",planned,
+physics,u07-1,,routine,"question board grouped by travel, brightness, effects and trust","review of physics u06-1, planned only",planned,
+physics,u07-1,,model,wave-model of the call extended to a possible indoor route,"review of physics u06-1, planned only",planned,
+physics,u07-1,,model,traveling electric and magnetic fields carrying energy through an empty gap,"review of physics u04-3, planned only",planned,
+physics,u07-1,,term,electromagnetic radiation as energy propagating in coupled fields,"review of physics u04-3, planned only",planned,no
+physics,u07-1,,term,detector: a device that registers arriving light,review of science-grade-6 u02-3 day 33,planned,no
+physics,u07-1,,term,electric field: the space around a charged thing where it can push or pull other charged things,review of science-grade-8 u03-4 day 64,planned,no
+physics,u07-1,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53,planned,no
+physics,u07-1,,model,"light-ray and cause-effect sketches extended to transmission, absorption and outcome",review of science-grade-6 u01-1 day 1,planned,
+physics,u07-1,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126,planned,
+physics,u07-1,,case,indoor radio reception beside a sunlight damage passage,"93 anchor, invented room only",planned,
+physics,u07-1,,text,"Ultraviolet (UV) Radiation, first paragraph on effects on the body","93, unit field 10, keep separate from tanning assessment",planned,
+physics,u07-1,,term,ultraviolet: radiation beyond violet at higher frequencies than visible light,93,planned,yes
+physics,u07-1,,term,UVA and UVB: two bands of ultraviolet radiation,93,planned,yes
+physics,u07-1,,case,E93 source-off baseline and a sheet blocking a response after detectors swap positions,withheld,planned,
+physics,u07-1,,term,reflect: light bounces off a surface,review of science-grade-6 u01-2 day 8,planned,no
+physics,u07-1,,term,transmit: light passes through a material,review of science-grade-6 u01-2 day 9,planned,no
+physics,u07-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10,planned,no
+physics,u07-1,,model,ray diagram for material interactions with energy labeled in the absorber,review of science-grade-6 u01-2 day 10,planned,
+physics,u07-1,,case,separate surface rays recalled with a window and dark detector,"review of physics u06-1, planned only",planned,
+physics,u07-1,,term,DNA as a molecule whose sequence carries genetic information,"review of biology u02-1, planned only",planned,no
+physics,u07-1,,term,differences among cells from changes in the sequence of DNA,"review of biology s06, planned only",planned,no
+physics,u07-1,,case,matched cultures used only for the two private readiness decisions,"review of physics u06-3, planned only",planned,
+physics,u07-1,,routine,sort sequence changes separately from claims about every cell,94,planned,
+physics,u07-1,,case,"ATCG and ATGG strips, changed and unchanged exposed lines",94,planned,
+physics,u07-1,,case,E94 mixed culture results and a separate cover with redirected and absorbed portions,withheld,planned,
+physics,u07-1,,term,"peak: the highest part, trough: the lowest part, rest position: before a disturbance",review of science-grade-4 u03-1 day 42,planned,no
+physics,u07-1,,term,amplitude: the distance from rest to a top,review of science-grade-8 u02-2 day 33,planned,no
+physics,u07-1,,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34,planned,no
+physics,u07-1,,term,frequency: the number of whole vibrations in one second,review of science-grade-8 u02-2 day 34,planned,no
+physics,u07-1,,term,pulse extended to a single disturbance traveling along a cord,"review of physics u06-1, planned only",planned,no
+physics,u07-1,,term,wave displacement: signed distance from the rest position,95,planned,yes
+physics,u07-1,,term,interference: a pattern formed when waves overlap,95,planned,yes
+physics,u07-1,,term,superposition: adding the displacements at each point in a linear system,"95, wave sense",planned,yes
+physics,u07-1,,term,reinforcement: displacements in the same direction build a larger displacement,95,planned,yes
+physics,u07-1,,term,cancellation: opposing displacements reduce or erase the combined displacement at an instant,95,planned,yes
+physics,u07-1,,model,"wave model linking a traveling field pattern to reinforcement, cancellation and continued travel",95,planned,
+physics,u07-1,,case,fresh spring pulses of different height with simultaneous arrivals and a separate ripple profile,95 and 96 retrieval,planned,
+physics,u07-1,,investigation,"trace completed pulse sequences before, during and after partial cancellation or reinforcement",95,planned,
+physics,u07-1,,routine,trace each incoming pulse by direction and compare after-frames to its original shape,95,planned,
+physics,u07-1,,case,E95 cord overlaps of two troughs and of equal opposing displacements,"withheld, 3 and 5 mm, then 7 mm either way",planned,
+physics,u07-1,,term,diffraction: spreading of waves at an opening,96,planned,yes
+physics,u07-1,,term,natural frequency: rate of free vibration,96,planned,yes
+physics,u07-1,,term,resonance: large response to a drive near the natural frequency,96,planned,yes
+physics,u07-1,,term,coherent waves here keep a stable timing relationship,96,planned,yes
+physics,u07-1,,model,field alignment predicts bright and dark regions for two openings,96,planned,
+physics,u07-1,,investigation,compare existing screen and response patterns on position and frequency axes,96,planned,
+physics,u07-1,,case,E96 further widening and a shift above peak drive,"withheld, 0.20, 0.85 and 0.20 mm",planned,
+physics,u07-1,,term,photocathode as the surface releasing electrons in an evacuated tube,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,term,photoelectric effect as release of electrons under suitable illumination,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,term,threshold frequency as the lower cutoff for electron release here,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,term,intensity as incident power divided by illuminated area,"review of physics u06-2, planned only",planned,no
+physics,u07-1,,routine,compare the two brightness settings within a fixed frequency row,"review of physics u06-2, planned only",planned,
+physics,u07-1,,term,photon: one packet of electromagnetic energy,97,planned,yes
+physics,u07-1,,term,particle model: account of individual transfers using photons,97,planned,yes
+physics,u07-1,,model,a single photon supplies energy for an emission event at a suitable frequency,97,planned,
+physics,u07-1,,investigation,compare a continuous buildup prediction with equal-time emission counts at one known cutoff,97,planned,
+physics,u07-1,,case,one surface with prolonged bright failure below threshold and shorter success above,97,planned,
+physics,u07-1,,case,E97 two unknown surface thresholds from shared frequency rows,"withheld, 490, 570 and 650 trillion cycles per second",planned,
+physics,u07-2,,term,theory as an explanation supported by many tests and open to revision,"review of physics u01-2, planned only",planned,no
+physics,u07-2,,case,an empty gap between a new source and receiver,"review of physics u06-1, planned only",planned,
+physics,u07-2,,case,changed sequences in only some exposed lines,"98, unscored readiness return",planned,
+physics,u07-2,,text,original account of fields traveling across the room for synthesis with a screen and count log,98,planned,
+physics,u07-2,,model,one light model retaining field propagation and individual absorption at different scales,98,planned,
+physics,u07-2,,routine,"match each representation to an observation, a scale and a limit before revising",98,planned,
+physics,u07-2,,text,E98 two brief technical notes on propagation and absorption beside a critic,withheld,planned,
+physics,u07-2,,case,E98 packet account used to reject a field account,withheld,planned,
+physics,u07-2,,case,new shutter timing at constant incident power and fixed area,99,planned,
+physics,u07-2,,term,"photon energy: energy carried by one photon, increasing with frequency",99,planned,yes
+physics,u07-2,,term,exposure duration: time during which radiation arrives,99,planned,yes
+physics,u07-2,,term,absorbed fraction: share of incident energy taken up by matter,99,planned,yes
+physics,u07-2,,term,absorbed dose: energy absorbed per unit mass,"99, qualitative only",planned,yes
+physics,u07-2,,model,equal-area arrival marks with count and packet size changed separately,99,planned,
+physics,u07-2,,investigation,compare complete exposure charts and retained energy bars one change at a time,99,planned,
+physics,u07-2,,case,E99 brief intense low frequency and prolonged weak high frequency without totals,withheld,planned,
+physics,u07-2,,case,solar cell with internal energy capture now powering a dial,"review of physics u06-3, planned only",planned,
+physics,u07-2,,term,thermal energy includes random particle motion and interactions between particles,review of science-grade-6 u02-4 day 39,planned,no
+physics,u07-2,,term,infrared as radiation beyond visible red,"review of chemistry s09, planned only",planned,no
+physics,u07-2,,term,microwave: electromagnetic radiation in a band below infrared in frequency,100,planned,yes
+physics,u07-2,,term,photochemical change: a chemical reaction driven by absorbed light,100,planned,yes
+physics,u07-2,,term,ionization: removal of an electron from an atom in these records,100,planned,yes
+physics,u07-2,,term,ionizing radiation: radiation capable of removing electrons from atoms,100,planned,yes
+physics,u07-2,,term,nonionizing radiation: radiation without enough energy per photon to ionize the atoms considered,100,planned,yes
+physics,u07-2,,term,X-ray: high-frequency electromagnetic radiation capable of ionization,100,planned,yes
+physics,u07-2,,model,"cause-effect paths from absorption to warming, chemical change or electron loss",100,planned,
+physics,u07-2,,case,"separate radio absorber, DNA segment and ionized atom panels",100,planned,
+physics,u07-2,,case,E100 infrared strip warming and molecular changes in an ultraviolet film,withheld,planned,
+physics,u07-2,,term,bias: a push toward one side,review of science-grade-7 u04-4 day 89,planned,no
+physics,u07-2,,term,transcript: the spoken words in print,review of science-grade-6 u05-3 day 129,planned,no
+physics,u07-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21,planned,no
+physics,u07-2,,term,source reliability judged by the support for a specific finding,"review of chemistry u01-3, planned only",planned,no
+physics,u07-2,,term,confounded comparison with two settings varying together,"review of physics u06-2, planned only",planned,no
+physics,u07-2,,routine,"inspect who reports a result, what backs it and how far it applies","review of physics u04-3, planned only",planned,
+physics,u07-2,,case,fixed tension wave test with one deliberate change,"review of physics u06-2, planned only",planned,
+physics,u07-2,,text,"Radiation Basics, vibration and electron removal extract","101 and 102, unit field 10",planned,
+physics,u07-2,,text,"Cell Phones and Cancer Risk, local heating and core temperature paragraph","101 and 102, unit field 10",planned,
+physics,u07-2,,text,original technical paragraph and video transcript on a pad center and edge,"101, both include both readings",planned,
+physics,u07-2,,case,pad center rises 1.2 degrees while edge holds steady,101,planned,
+physics,u07-2,,investigation,"check a uniform warming hypothesis across the pad log, narration and published scope",101,planned,
+physics,u07-2,,routine,trace the location of each measurement before accepting a generalization,101,planned,
+physics,u07-2,,case,E101 paired infrared absorber rises with common background warming,"withheld, four minutes",planned,
+physics,u07-2,,text,E101 complete technical paragraph and selective video transcript from field 5,withheld,planned,
+physics,u07-2,,case,a new echo observation beside a proposed boundary location,"review of physics u06-3, planned only",planned,
+physics,u07-2,,term,corroboration: checking a claim against independent evidence,102,planned,yes
+physics,u07-2,,text,original commentary stretching a local heating finding to the whole body,102,planned,
+physics,u07-2,,routine,trace two reports to their underlying measurements and distinguish a retelling from a new test,102,planned,
+physics,u07-2,,case,E102 summaries P and Q on two frequencies with unequal exposure times,"withheld, 420 and 680 trillion cycles per second",planned,
+physics,u07-3,,term,counterclaim as a competing explanation worth answering,"review of physics u02-2, planned only",planned,no
+physics,u07-3,,case,new emitting surface with incident light and escaping electrons,"review of physics u06-2, planned only",planned,
+physics,u07-3,,model,consensus diagram linking signal reception and possible ultraviolet effects through distinct interactions,103,planned,
+physics,u07-3,,routine,write a private causal cue on the draft and preserve both versions,"review of physics u06-3, planned only",planned,
+physics,u07-3,,case,indoor reception and sunlight revisited in a limited argument with a quiet receiver framing,103,planned,
+physics,u07-3,,case,E103 optical monitor caption promising safety at any intensity,withheld,planned,
+physics,u07-3,,case,fresh echo and receiver traces with the input and output distinguished,"review of physics u06-3, planned only",planned,
+physics,u07-3,,text,two annotated accounts of reception in one tested room with different generalizations,104,planned,
+physics,u07-3,,routine,retain a single formative comparison of the revised claim with the original evidence,104,planned,
+physics,u07-3,,case,E104 coating absorption attributed to an author's position,withheld,planned,
+physics,u07-3,,text,"Microwave Ovens, Microwave Ovens and Health extract",105 item 2 only,planned,
+physics,u07-3,,text,"The Risks of Tanning, Skin Cancer extract",105 item 2 only,planned,
+physics,u07-3,,case,"item 1 inspection instrument with linked fields, pulse, opening, receiver and photocathode records","105 withheld, 430 and 760 trillion cycles per second",planned,
+physics,u07-3,,case,item 2 technician inference and sealed absorber repeats beside two published claims,105 withheld,planned,
+physics,u07-3,,routine,return a private priority and attempt a new case on the chosen criterion,"review of physics u06-3, planned only",planned,
+physics,u07-3,,case,"R106 station with diffraction, 510 and 810 trillion cycles per second and equal-power timed warming",withheld main attempt,planned,
+physics,u07-3,,case,R106 equal 6 mm peak and trough continue after cancellation,withheld pulse alternative,planned,
+physics,u07-3,,case,"R106 unchanged control, ultraviolet bond change and X-ray electron removal",withheld molecular alternative,planned,
+physics,u07-3,,case,R106 matched rises of 0.7 then 0.8 degrees and omitted comparisons,withheld control alternative,planned,
+physics,u07-1,,term,linear wave system: displacements from individual waves add at each point,95,planned,yes
+physics,u07-1,,term,wave model: a description using a traveling pattern of changes,95,planned,yes
+physics,u07-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21,planned,no
+physics,u07-1,,case,"single opening with weaker side regions, joint and separate openings, and a completed response curve",96,planned,
+physics,u07-1,,model,a receiver responds most strongly near its natural frequency at fixed driving strength,96,planned,
+physics,u07-2,,term,credible source: one that we have good reason to trust,review of science-grade-7 u04-4 day 89,planned,no
+physics,u07-2,,term,validity of a claim: how well the evidence supports the stated conclusion,101,planned,yes
+physics,u07-2,,term,energy entering matter contrasted with energy delivered at the surface,"review of physics u04-3, planned only",planned,no
+physics,u07-2,,model,"sunlight across empty space, beside a sound that needs particles to push",review of science-grade-8 u04-4 day 95,planned,
+physics,u07-2,,term,electron as a negatively charged particle in an atom or released from it,"review of chemistry u01-1, planned only",planned,no
+physics,u07-3,,term,tissue: a group of similar cells,review of science-grade-6 u06-2 day 143,planned,no
+physics,u07-3,,case,E106 private comparison of original reasoning with the evidence selected for the fresh attempt,formative only,planned,
