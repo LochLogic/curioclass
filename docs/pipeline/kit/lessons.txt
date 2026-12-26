@@ -12,11 +12,14 @@ The shape of the day (where the readers' own checks fail most)
 24. The short lesson is a real plan. When it gives a part fewer minutes, it says what is left out inside that part and how the minutes that remain are split. "Eight minutes together" with ten minutes of steps still in it is a hard fault. Never cut the check of every child, the time alone or the return of a paper.
 25. When the teacher works with a few, the page gives everyone else a task that lasts the whole time, with nothing new to hand out. "Others match the two pictures" for five minutes is a hard fault. So is a coaching minute at the start of class with no task for the rest.
 26. The student word limit in DEFAULTS.md covers everything one student reads that day, added together: the student page (also when it is only shown to the room), its questions, every sheet, card and slip, and the exit. The lesson check counts the student page alone, so do the sum yourself for the longest path, with words() in scripts/lesson.py. Over the limit, cut directions said twice first. Never cut a source, a caution or a prompt that is scored.
+27. A paper handed back has its own minutes: opening the folder, one short cue the child can use alone (a picture for young children) and time to act on it. "Return the tickets as they get their folders" with no minutes is a hard fault. When the class has thirty, say how the papers reach them, such as already in the folders.
+28. A care note a teacher needs (a loss, a people, a faith, food, money at home) stands on the opener or the day page. A note in a hidden comment, a source file or the plan reaches nobody.
 
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
 2. On a daily check with a new example, notes, a class model or a definition in view are a small point and never fail a read. On a unit or course check they are away unless the page says otherwise. Page and key say the same thing about what is away.
 3. Never edit a page that has passed because of points 1 and 2.
+29. Read the page in order with each question covered. The title, the teacher's worked example and the class talk just before a question must not say its answer. Model on a different case, and mark up only what the next question does not ask for.
 
 Keys
 4. A key never pays for repeating the teacher's words, for copying a list the student holds, or for a stereotype. Credit needs the particular thing the lesson taught.
