@@ -1,8 +1,10 @@
 # Codex push with Claude's final reads beside it (from 2026-12-25)
 
 Lemay, 2026-12-24: Codex writes, and Claude keeps up with the final reads until its own weekly pool reaches 92 percent, so
-the backlog stays small and Codex works from the final reads as it goes. **Nothing starts until Lemay says go** and the
-Codex pool shows its reset.
+Codex works from the final reads as it goes.
+
+**Started 2026-12-25, 18:40 MST, uncapped** (Lemay, 2026-12-25: "Start uncapped"). No lane waits for Claude, so unread
+sections will pile up until Claude's reset; none of them count as done before their final read. The smaller subjects run too.
 
 ## Who does what
 
@@ -11,8 +13,9 @@ Codex pool shows its reset.
   sensitivity read. Claude writes no new days during the push. Repairs from a reader's exact list go to Sonnet.
 - **The loop:** a fault found in two sections becomes a line in `docs/pipeline/kit/lessons.txt`, merged the same day. Every
   Codex job, reader and fix round opens that file first.
-- **The pause:** a lane starts no more lessons while 3 of its sections with written days wait for Claude
-  (`CURIO_AHEAD=3`, `CURIO_AHEAD_DAYS=1`).
+- **No pause:** `CURIO_AHEAD=0`. The one brake: if fewer than half of a lane's first four sections pass Claude's read,
+  stop that lane, mend its instructions, then start it again.
+- **Reading order:** each lane's first section first, so a repeated fault reaches Codex's instructions early.
 
 ## Lanes, in the order each one climbs
 
@@ -23,8 +26,9 @@ Codex pool shows its reset.
 | social-studies | World History I, from unit 4 | US History I after it | done when PR 1945 merges |
 | ela | grade 7, all 160 days | none | done 2026-12-24: all 8 open texts chosen and their rights read. The lane's TEXT jobs write the 15 missing texts first; the unit 1 novella (a Klamath River family) needs Claude's sensitivity read before its days |
 
-About 390 days in the first column. Only math, science, social studies and ELA run: four lanes is what Claude can read.
-Arts stay out of Codex queues. Tool building stays paused.
+About 390 days in the first column. The smaller subjects (health, PE, library, SEL, computer science, career, English
+language development) start a few minutes later, as far as the PC holds. Arts stay out of Codex queues. Tool building stays
+paused.
 
 ## Start steps, on Lemay's go
 
@@ -43,14 +47,11 @@ Arts stay out of Codex queues. Tool building stays paused.
 
 - Claude's first-pass rate on these sections (`scripts/firstpass.py --since 2026-12-25`). It was about 61 percent in the
   December 19 to 21 burn. If a lane falls under half over its first four sections, stop it and mend its instructions.
-- What one section costs Claude, measured on the first four, sets how many lanes can run. If the pool will not reach the
-  end, stop lanes rather than thin the reads.
 - The PC: if it stays at full load, run fewer lanes.
 
 ## Stop
 
-- Claude at 92 percent: finish the reads in hand, land what passed, write the state. The pause then holds each lane at
-  about three unread sections, and it stops there until Claude's reset, 2026-12-29 at 13:00 MST. The pause is not lifted
-  without Lemay's word.
+- Claude at 92 percent: finish the reads in hand, land what passed, write the state. The lanes keep writing. Reads start
+  again at Claude's reset, 2026-12-29 at 13:00 MST.
 - Codex at 2 percent: the lanes stop by themselves.
 - At the end: days written, days passed, first-pass rate, and both pools, reported to Lemay.
