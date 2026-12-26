@@ -21,3 +21,27 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-X5g,Warm-up,0,E,File before day 6. Return privately for the opening note check. One shared minute for all routes.
 5,6,s01-X5h,Warm-up,0,F,File before day 6. Return privately for the opening note check. One shared minute for all routes.
 5,6,s01-X5i,Warm-up,0,I,File before day 6. Return privately for the opening note check. One shared minute for all routes.
+6,7,s02-X6,own,5,K,Return at opening. Rehearse page care.
+7,8,s02-X7,record,5,A,Return both papers at opening. Repair meaning in the second independent block.
+8,9,s02-X8,Warm-up,5,B,"Return, rerun and correct. Coach during independent work."
+9,10,s02-X9,Warm-up,5,I,Return and repair privately.
+10,11,s02-X10,settle,3,L,Private feedback only. Return record for revision on day 12.
+11,12,s02-E1,repair,3,A,One packet return. Six minutes per group block then four minutes revision per domain.
+11,12,s02-E2,repair,0,E,One packet return. Six minutes per group block then four minutes revision per domain.
+11,12,s02-E3,repair,0,F,One packet return. Six minutes per group block then four minutes revision per domain.
+11,12,s02-E4,repair,0,G,One packet return. Six minutes per group block then four minutes revision per domain.
+11,12,s02-E5a,repair,0,H,One packet return. Six minutes per group block then four minutes revision per domain.
+11,12,s02-E5b,repair,0,I,One packet return. Six minutes per group block then four minutes revision per domain.
+11,12,s02-E6,repair,0,J,One packet return. Six minutes per group block then four minutes revision per domain.
+12,13,s02-X12a,Set-up,0,A,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12b,Set-up,0,C,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12c,Set-up,0,D,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12d,Set-up,0,E,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12e,Set-up,0,F,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12f,Set-up,0,G,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12g,Set-up,0,H,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12h,Set-up,0,I,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12i,Set-up,0,J,File privately before day 13. Carry original counts only. Revisit on day 14.
+12,13,s02-X12j,Set-up,0,L,File privately before day 13. Carry original counts only. Revisit on day 14.
+7,8,title response,label,5,,Return at opening. Warm-up starts the ten-minute repair. First independent block finishes it.
+10,12,inquiry notebook,repair,0,L,Return with check. Use search group time for evidence and credit.
