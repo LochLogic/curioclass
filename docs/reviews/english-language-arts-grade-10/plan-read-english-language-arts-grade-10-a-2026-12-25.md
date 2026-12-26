@@ -114,3 +114,53 @@ All findings in this list originate in the unit plans. The owner should resolve 
 - The day 12 five-minute seminar fits in parallel at 1 + 1.5 + 2.25 + 0.25 minutes. Day 41’s 30 turns of 90 seconds fit exactly in 45 minutes with handoff included. Day 58’s six visits of five minutes work at five turns of 55 seconds plus 25 seconds to record and move. Day 69’s full-length rehearsal fits when the 30-second option is used. These are timetable checks, not classroom trials.
 - I checked selected local reading passages against the proposed cuts, including the numbered class edition of the play. The cold selections listed in finding 6 could not be verified against their exact classroom copies. I did not open day pages, the text catalog, instrument or source CSVs. Catalog gaps are reported from the plans and filtered ledger. I cannot certify the current rows, actual device access, room-specific support contacts, printed word counts or timed student performance.
 - **Browser check already pending.** `g10-u2-03.md:97–101` credits a checked May 24 reprint. The [original livestock primer](https://www.fda.gov/animal-veterinary/animal-cloning/primer-cloning-and-its-use-livestock-operations) still needs confirmation of the May 20 edition named in `s02.md:253`. Preserve the reprint attribution and disclosed changes in the meantime.
+
+## Fixes applied (2026-12-25)
+
+- **1** Partly. Located the ten-minute gap through “deep and everlasting regret” and protected 17 draft minutes. The scope has no extra sitting or replacement for time lost to visits.
+- **2** Partly. Documented a minimum 61 additional supervised drafting minutes for device users before feedback. No such block exists in the 700-minute allocation.
+- **3** Partly. Distinguished 33 secure minutes from four optional and the 170 target. Even all 170 need a timed completion route for Wells. Scope decision pending.
+- **4** Partly. Identified 158 print minutes before logging and visits, against 100 planned. Require the complete play and two keyed comparison cuts. Calendar and catalog remain open.
+- **5** Partly. Required count and timing before launch, late scenes before 78 and three trails before 81. The 160-minute scope and absent copy prevent confirmation.
+- **6** Partly. Confirmed missing catalog rows for the listed texts. Added launch checks, the two-page story cut and Bacon timing. Registration and exact keys await text owners.
+- **7** Applied. Moved B to a dedicated five-minute group before day 10 drafting, with date checks for peers.
+- **8** Applied. Replaced the host comparison and one play minute with retrieval, verification, notice and a check before independent work.
+- **9** Applied. Moved the storm minutes into the opening for citation repair, scan and decisions before five visits and six observations.
+- **10** Applied. Extended E55 through the resolve to keep Mhudi in his life. Excluded the complete passage from practice.
+- **11** Applied. Added IV.3.118 to 119 and distinguished a conditional opening from the complete comparison. Kept the lamb for E75.
+- **12** Applied. Modeled the II.3 handoff, reserved Walton and protected a draft switch before partner work, with a separate listening example.
+- **13** Applied. Removed the E33 outcome paragraph. E34 compares alternatives with sequence and saves its transition separately.
+- **14** Applied. E16 now tests a term of consent against an earlier difficulty with locations and a form annotation. Replaced the wood example.
+- **15** Applied. E29 uses Huxley before a bridge trial. E36 precedes an ungraded close. The reading repair precedes E42.
+- **16** Applied. Marked the grade 9 reasoning and narrative links planned only with fresh probes and local support.
+- **17** Applied. E18 now requires the proposed companion’s choice to justify the paragraph order for a familiar reader.
+- **18** Partly. Protected the full day 69 cycle. The compressed scope allows only ten paired minutes on 70. It cannot supply the thirty initial visits.
+- **19** Applied. Made the first five seminar minutes a student-led pace repair using the new dated material. Preserved 25/5/15/3/2 and both core rounds.
+- **20** Applied. Restored grade 4 day 85 allusion review and grade 9 diction as planned only. Updated the ledger.
+- **21** Applied. Staggered day 18 visits from minute zero with bookmarks, 13 net reading minutes and travel evidence during planning.
+- **22** Applied. Split the day 2 word check into Share with a separate key and Shape. E2 assesses delayed disclosure.
+- **23** Applied. Split R1 and R2 into independent records and C1 into four labeled judgments inside the original windows.
+- **24** Applied. Separated the two M1 evidence decisions and combined R5 into one supported explanation of the discrepancy.
+- **25** Applied. Split C2 to C4 into numbered single tasks within each five-minute panel. Kept independent convention marks.
+- **26** Applied. Added named signed evidence by setting, teacher verification and a witnessed day 28 opportunity. Missing moves stay pending.
+- **27** Applied. Added B on 54 and A on 55 to the repair table with priority and follow-up routes.
+- **28** Applied. Paired the two rosters for the informal openings and recorded register changes. Restored listener reading during Share.
+- **29** Applied. Protected E20 repair and the five-minute retrieval and log block. Replaced the extra comparison with margin support.
+- **30** Applied. Moved three rival-view minutes into private writing for two three-minute answers with evidence marks.
+- **31** Applied. Added first wording, visible revision and editing in a 1/2/1 split. The play dependency is counted under 4.
+- **32** Applied. Separated the petition evidence from the request performance. E69 alone links delivery and medium.
+- **33** Applied. Removed named motives from E11 and required different force, suspicion, duty and the effect on the next speaker.
+- **34** Applied. Recast linked unit 1 prompts around one decision. Separated the unscored E28 form trial.
+- **35** Applied. Integrated evidence and language checks into single responses across units 2 to 4. Kept the E34 draft application separate.
+- **36** Applied. Marked the four earlier grade 10 return lists planned only with a folder check and missing-work route.
+- **37** Applied. Replaced strong coverage claims with grade 9 planned-only probes in all four handoffs.
+- **38** Applied. Verified the three cataloged originals, corrected the 5,130-word pair and updated ledger notes. Matched the diagram to its source row.
+- **39** Applied. Budgeted 30 after 58 and 120 or 125 after 59 with priority feedback before 60.
+- **40** Applied. Put the hook before the complete history repair. Used the dated diagram and saved the council for transfer.
+- **41** Applied. Recorded the pause and tone during paired rereading. Retained the written sequence explanation.
+- **42** Applied. Accepted any verified family form fitting the counterclaim with its class and entry.
+- **43** Applied. Indexed the essay and conference before 88 and scheduled the private return of full comments and E85 on 90.
+- **44** Applied. Kept authority for review. E52 now verifies recall in the loan condition against the office’s demand.
+- **45** Applied. Limited shared notes, R6 and word selection to the inventory and cell types. Reserved the fluid route and family.
+- **46** Applied. P2 now locates the saved explanation and both versions for one judgment. The day 24 folder stays unscored.
+- **47** Applied. Staggered device turns and private model times around ten net reading minutes. Only draft time pays for the device.

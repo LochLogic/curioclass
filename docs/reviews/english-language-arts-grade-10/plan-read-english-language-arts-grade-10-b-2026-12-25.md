@@ -117,3 +117,57 @@ Catalogue availability, exact edition wording, measurements, the final graph win
 ## For the lower layers
 
 Keep the Washington and chapter 12 first readings, the opinion, the Douglass transfer and the final graph sheet physically separate from models and feedback. Verify every proposed cut and gloss against the selected edition before printing. Keep evidence missing where a device, full book, observer or make-up sitting is unavailable. No day-level verdict is implied.
+
+## Fixes applied (2026-12-25)
+
+- **F01** Partly. Recorded 17 placed minutes, 223 unplaced and the 384-minute print estimate. The scope cannot supply a complete Crane route yet.
+- **F02** Partly. Removed the claim of fit. Mill has 58 to 60 minutes placed against 225. A calendar and timed edition are still needed.
+- **F03** Partly. Returned all seven guided continuations to the unit calendar with exact deficits. No place for the additional 95 minutes within the scope.
+- **F04** Partly. Marked advance Anthony installments provisional only. The day 114 release and the fifteen extra Joseph minutes require a scope decision.
+- **F05** Applied. Distributed readers 16 to 22 over the existing exchanges on 120, 121, 122 and 124. Staggered shared peer time on 122.
+- **F06** Applied. E109 requires an inference about Paul’s group under orders. Withheld capture and final waiting from preparation.
+- **F07** Applied. E137 applies paragraph 12 to a review decision using a station rate and agency evidence. Updated the unit goal map and key.
+- **F08** Applied. Added a neutral religious exclusion notice and private support before opening the independent letter.
+- **F09** Applied. Reassigned book visits across 146 to 149. No plan conferee has a book turn on the same day.
+- **F10** Applied. Both days now use one seating minute and four switches. Listeners collect during questions, preserving all five full answers.
+- **F11** Applied. Gave eight minutes to the opening and three to the second round. Kept sixteen initial conference minutes.
+- **F12** Applied. Transferred two Share minutes to Together on 129 and 138 for a reread, scan and retry.
+- **F13** Partly. Timed a minimum 64-minute additional writing block after E121 before feedback. No authorized school slot exists. Removed mandatory home completion.
+- **F14** Applied. Separated the goal, uncoached paragraph, sealed peer concern and third counterclaim with citation. Saved the final edit for audit.
+- **F15** Applied. Protected three private minutes before any E138 feedback on 139. Peers locate unrelated dates.
+- **F16** Applied. Required the specific justice obstruction and a grounded comparison with one freedom. Moved the chart to consent.
+- **F17** Applied. Reserved the differing agency and governor estimates reported by Nadler. Keyed date, category, scope and uncertainty. Updated the ledger.
+- **F18** Applied. Replaced hypothetical reactions with the Lee offset proposal and Schumer’s request for its defeat. Kept the named opposition off the grid and updated the ledger.
+- **F19** Applied. Replaced source-only fallbacks with three reserved draft fragments and credits. Require supervised completion before a missing attempt.
+- **F20** Applied. Used Harper’s press example and excluded the attachment, unequal justice and page 159 conclusion from the model.
+- **F21** Applied. Defined release boundaries across talk, search and drafting. E132 uses the withheld snapshot credit. E141 and E144 keep separate delivery and pump challenges.
+- **F22** Applied. Folded the day 90 follow-up into Brutus and placed the day 93 group before protected reading.
+- **F23** Applied. Specified the complete 40-minute path with 30 response minutes and ten for readiness.
+- **F24** Partly. Corrected editable handoffs and unit 7 review labels. The grade 9 strategy is planned only. The family claim persists in scope and generated day notes.
+- **F25** Partly. Confirmed the credited free newspaper copies. The reserved speeches, letter, federal guidance pair and independent books still need registration and exact checks.
+- **F26** Applied. Required one contextual example of each kind and a cumulative effect in both C2 specifications.
+- **S01** Applied. Reserved the currents line from E131. E152 requires a corrected sentence addressed to the listener with its locator.
+- **S02** Applied. Staggered log allowances by appointment and moved the provisional claim check ahead of day 109 word edits.
+- **S03** Applied. Specified self-operated entries, timed turns and off-index access on 107. Missing electronic consultations stay open.
+- **S04** Applied. Assigned priority letters, simultaneous written contrasts, collection and a distinct second class route without displacing conferences.
+- **S05** Applied. Collected logs on 118, returned written cues on 119 and retained the updated log for 121 revision. Moved the marking allowance.
+- **S06** Applied. Required a comparison of the raised arms with the failed petition line before either poster.
+- **S07** Applied. Named the two written minutes and collection points on 144 and 149 outside teacher appointments.
+- **S08** Applied. Replaced parallel diagnostics with teacher examples and competing corrections. Student memos carry only numbers.
+- **S09** Applied. Recast E99, evidence 105, R2, L1, L2 and readiness as single supported decisions.
+- **S10** Applied. Integrated vocabulary, register, fairness, source limits and language annotations into the identified unit 6 tasks.
+- **S11** Applied. Separated timed familiar comparisons and graph records. Integrated the two images, argument index and reading judgments.
+- **S12** Applied. Recast the early research, hearing and memo responses as single source-based decisions or dated evidence trails.
+- **S13** Applied. Recast later slips, talk evidence and audits as single revisions, adaptations or supported decisions.
+- **S14** Applied. Limited the earlier record to credits and the mounted rider. Released neutral locators only for a new warrant comparison.
+- **S15** Applied. Limited models to single features or weak examples. Kept draft searches and spoken trials formative.
+- **S16** Applied. Collected once on 131, moved thirty marking minutes there and returned comments on 132 before revision on 133.
+- **S17** Applied. Protected both fifteen-minute seminars and identified separate late exchanges for deferred replies and signed records.
+- **S18** Applied. Released a sealed comparison self-check after collection and saved a private correction for 159. Individual marking stays after class.
+- **S19** Applied. Qualified prior-section links as planned only. Added retrieval checks and explicit review of transition and objective.
+- **S20** Applied. Reconciled 280 and 320 minutes in units 5 and 6. Counted all 1,530 unit 7 minutes including sorts and both panel batches.
+- **S21** Applied. Named the petition and painting, the two poetry lines and the II.3 voice change for repairs.
+- **S22** Applied. Added individual witnessed replies to dissent, rotated teacher samples and named later oral opportunities. Missing evidence stays pending.
+- **S23** Partly. Timed 51 minutes of draft work and the contingent history contribution. Additional supervised composition and source checks before 148 remain unplaced.
+- **S24** Applied. Excluded held results from the first search. Kept the initial reading but moved practice to the risk reduction condition.
+- **S25** Applied. Moved the four checks ahead of independent work. On 146 preserved the exchange and 32-minute rotation by moving two Share minutes.

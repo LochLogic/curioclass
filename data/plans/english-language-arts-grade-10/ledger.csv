@@ -79,7 +79,7 @@ english-language-arts-grade-10,s02,,text,g10-u2-02: Cloning Fact Sheet,anchor; N
 english-language-arts-grade-10,s02,,text,g10-u2-03: Primer on cloning and its use in livestock,anchor; Food and Drug Administration ; status to confirm,planned,
 english-language-arts-grade-10,s02,,text,g10-u2-04: Sorbonne lecture on spontaneous generation (fallback pair),paired; Louis Pasteur 1864; status to confirm,planned,
 english-language-arts-grade-10,s02,,text,g10-u2-05: Essays on the Floating-Matter of the Air (fallback pair),paired; John Tyndall 1881; status on file,planned,
-english-language-arts-grade-10,s02,,text,g10-u2-06: Essay on growing tissues and organs in the lab,anchor; Curio Class ; status to write,planned,
+english-language-arts-grade-10,s02,,text,g10-u2-06: Essay on growing tissues and organs in the lab,anchor; Curio Class; written: courses/english-language-arts-grade-10/texts/g10-u2-06.md,planned,
 english-language-arts-grade-10,s03,,skill,e10-rl-world-literature,unit 3 owns it (field 2); RL.9-10.6,planned,
 english-language-arts-grade-10,s03,,term,world literature,"first planned in unit 3 (e10-rl-world-literature, progression words)",planned,
 english-language-arts-grade-10,s03,,term,cultural experience,"first planned in unit 3 (e10-rl-world-literature, progression words)",planned,
@@ -98,7 +98,7 @@ english-language-arts-grade-10,s03,,text,"g10-u3-03: Gitanjali 35, ""Where the m
 english-language-arts-grade-10,s03,,text,g10-u3-04: Noli Me Tángere (chapters 1 to 4),anchor; José Rizal; trans. Charles Derbyshire 1912 (translation); status on file,planned,
 english-language-arts-grade-10,s03,,text,"g10-u3-05: Mhudi (chapters 1 to 4, with teacher summaries of the rest)",anchor; Sol Plaatje 1930; status on file,planned,
 english-language-arts-grade-10,s03,,text,"g10-u3-06: Native Life in South Africa (chapter 1, excerpt)",paired; Sol Plaatje 1916; status on file,planned,
-english-language-arts-grade-10,s03,,text,g10-u3-07: The Ledger at the River Landing (working title),paired; Curio Class ; status to write,planned,
+english-language-arts-grade-10,s03,,text,g10-u3-07: The Ledger at the River Landing (working title),paired; Curio Class; written: courses/english-language-arts-grade-10/texts/g10-u3-07.md,planned,
 english-language-arts-grade-10,s04,,skill,e10-rl-source-transformation,unit 4 owns it (field 2); RL.9-10.9; RL.9-10.7,planned,
 english-language-arts-grade-10,s04,,term,source material,"first planned in unit 4 (e10-rl-source-transformation, progression words)",planned,
 english-language-arts-grade-10,s04,,term,adaptation,"first planned in unit 4 (e10-rl-source-transformation, progression words)",planned,
@@ -195,8 +195,8 @@ english-language-arts-grade-10,s07,,term,audience questions,"first planned in un
 english-language-arts-grade-10,s07,,text,g10-u7-01: Sea-level reports and graphs,anchor; NOAA; NASA ; status to choose,planned,
 english-language-arts-grade-10,s07,,text,g10-u7-02: Recorded US government hearing on coastal flooding,paired; US Congress ; status to choose,planned,
 english-language-arts-grade-10,s07,,text,g10-u7-03: Recorded congressional floor debate on coastal flood funding,paired; US Congress ; status to choose,planned,
-english-language-arts-grade-10,s07,,text,g10-u7-04: News piece on one coastal community,paired; Curio Class ; status to write,planned,
-english-language-arts-grade-10,s07,,text,g10-u7-05: Opinion piece on preparing for rising seas,paired; Curio Class ; status to write,planned,
+english-language-arts-grade-10,s07,,text,g10-u7-04: News piece on one coastal community,paired; Curio Class; written: courses/english-language-arts-grade-10/texts/g10-u7-04.md,planned,
+english-language-arts-grade-10,s07,,text,g10-u7-05: Opinion piece on preparing for rising seas,paired; Curio Class; written: courses/english-language-arts-grade-10/texts/g10-u7-05.md,planned,
 english-language-arts-grade-10,u01-1,,term,ardent,"Walton and the effort behind a voyage, letter 1",planned,yes
 english-language-arts-grade-10,u01-1,,term,endeavour,"Walton and the effort behind a voyage, letter 1",planned,yes
 english-language-arts-grade-10,u01-1,,term,pursuit,"Walton and the effort behind a voyage, letter 1",planned,yes
@@ -655,7 +655,7 @@ english-language-arts-grade-10,u02-2,,case,Lena and Omar at the school exhibit,R
 english-language-arts-grade-10,u02-2,,case,Unchecked laboratory result,review of english-language-arts-grade-10 u02-1; planned only,planned,
 english-language-arts-grade-10,u02-2,,case,Walton turns back,review of english-language-arts-grade-10 u01-5; planned only,planned,
 english-language-arts-grade-10,u02-2,,case,The returned key,Day 36 teaching or folder work only. Keep separate from fresh trials.,planned,
-english-language-arts-grade-10,u02-2,,case,The interrupted chase,Day 37 teaching or folder work only. Keep separate from fresh trials.,planned,
+english-language-arts-grade-10,u02-2,,case,The interrupted chase,Keep the closing return to Walton for E37. Model the earlier switch to the creature in II.3.,planned,
 english-language-arts-grade-10,u02-2,,case,A seed saved for spring,Day 34 teaching or folder work only. Keep separate from fresh trials.,planned,
 english-language-arts-grade-10,u02-2,,case,Huxley’s water analogy,review of english-language-arts-grade-10 u02-1; planned only,planned,
 english-language-arts-grade-10,u02-2,,case,Nettle hair and living activity,review of english-language-arts-grade-10 u02-1; planned only,planned,
@@ -898,7 +898,7 @@ english-language-arts-grade-10,u03-2,,routine,bracket the main clause,review of 
 english-language-arts-grade-10,u03-2,,term,precarious,review of english-language-arts-grade-10 u03-1; planned only,planned,yes
 english-language-arts-grade-10,u03-2,,term,precariously,review of english-language-arts-grade-10 u03-1; planned only,planned,yes
 english-language-arts-grade-10,u03-2,,term,translation,review of english-language-arts-grade-10 u03-1; planned only,planned,yes
-english-language-arts-grade-10,u03-2,,term,authority,Use for the dinner. Reserve the contextual lookup in the final transaction.,planned,yes
+english-language-arts-grade-10,u03-2,,term,authority,Review the dinner usage. Keep the recall lookup in the final loan transaction for day 52.,planned,yes
 english-language-arts-grade-10,u03-2,,term,clergy,Use for the dinner. Reserve the contextual lookup in the final transaction.,planned,yes
 english-language-arts-grade-10,u03-2,,term,cultural,Use for the dinner. Reserve the contextual lookup in the final transaction.,planned,yes
 english-language-arts-grade-10,u03-2,,term,encounter,Use for the dinner. Reserve the contextual lookup in the final transaction.,planned,yes
@@ -1060,7 +1060,7 @@ english-language-arts-grade-10,u04-1,,term,ambition,"review of english-language-
 english-language-arts-grade-10,u04-1,,term,source,review of english-language-arts-grade-5 u04-5 day 145,planned,yes
 english-language-arts-grade-10,u04-1,,term,form: shape,review of english-language-arts-grade-5 u02-1 day 46,planned,yes
 english-language-arts-grade-10,u04-1,,term,trans-: across,review of english-language-arts-grade-5 u03-2 day 91,planned,yes
-english-language-arts-grade-10,u04-1,,term,allusion,"review of english-language-arts-grade-9 s02 unit 2, planned only",planned,yes
+english-language-arts-grade-10,u04-1,,term,allusion,review of english-language-arts-grade-4 u03-1 day 85 [allusion]. Check the effect of the Aeneas reference on day 62.,planned,yes
 english-language-arts-grade-10,u04-1,,term,source material,"review of english-language-arts-grade-9 s02 unit 2, planned only",planned,yes
 english-language-arts-grade-10,u04-1,,term,retelling,"review of english-language-arts-grade-9 s02 unit 2, planned only",planned,yes
 english-language-arts-grade-10,u04-1,,term,parallel structure,"review of english-language-arts-grade-9 s02 unit 2, planned only",planned,yes
@@ -1099,7 +1099,7 @@ english-language-arts-grade-10,u04-1,,skill,e9-rl-complex-characters,"review of 
 english-language-arts-grade-10,u04-1,,skill,e9-rl-word-choice-tone,"review of english-language-arts-grade-9 s08 unit 8, planned only",planned,
 english-language-arts-grade-10,u04-1,,skill,e9-w-argument,"review of english-language-arts-grade-9 s06 unit 6, planned only",planned,
 english-language-arts-grade-10,u04-1,,model,"kept, cut and invented chart",Record the two locations and an inference. Limit invention to the excerpts compared.,planned,
-english-language-arts-grade-10,u04-1,,model,shared authority diagram,Earlier account only after verification. Use a fictional council otherwise.,planned,
+english-language-arts-grade-10,u04-1,,model,shared authority diagram,Use g10-u4-rome with g10-u4-rome-polybius for the earlier Republic. Use the council only for transfer.,planned,
 english-language-arts-grade-10,u04-1,,material,numbered play and paired Lives,Keep play lines apart from reprint pages.,planned,
 english-language-arts-grade-10,u04-1,,routine,scene and word trail,Save changes under public pressure and three independently chosen words. Depends on a verified whole play.,planned,
 english-language-arts-grade-10,u04-1,,case,Council and a surrendered vote,Act I practice or contextual review. Keep the separate exits closed.,planned,
@@ -1789,10 +1789,10 @@ english-language-arts-grade-10,u07-2,,text,Sea-level reports and graphs,review o
 english-language-arts-grade-10,u07-2,,text,New York City's Changing Flood Risk,review of english-language-arts-grade-10 u07-1. planned only.,planned,
 english-language-arts-grade-10,u07-2,,investigation,The Battery local rate inquiry,"Retain question, search, source judgments and cited synthesis separately for both inquiries.",planned,
 english-language-arts-grade-10,u07-2,,investigation,Hurricane Sandy cost inquiry,"Retain question, search, source judgments and cited synthesis separately for both inquiries.",planned,
-english-language-arts-grade-10,u07-2,,case,The station period and scale,Keep separate from worked searches and cost examples on 132 to 135.,planned,
+english-language-arts-grade-10,u07-2,,case,The station period and scale,Reserve the static plot source entry and snapshot date for E132. Keep the early window and image link closed.,planned,
 english-language-arts-grade-10,u07-2,,case,Monthly values and storm duration,Keep separate from worked searches and cost examples on 132 to 135.,planned,
 english-language-arts-grade-10,u07-2,,case,Port Authority equipment estimate,Keep separate from worked searches and cost examples on 132 to 135.,planned,
-english-language-arts-grade-10,u07-2,,case,Nadler’s business losses and Schumer’s regional appeal,Keep separate from worked searches and cost examples on 132 to 135.,planned,
+english-language-arts-grade-10,u07-2,,case,Agency and governor repair estimates in Nadler’s opening,Reserve the two opening sentences for E135. Distinguish restoration from protection.,planned,
 english-language-arts-grade-10,u07-3,,term,premise,review of english-language-arts-grade-10 u06-1. planned only.,planned,yes
 english-language-arts-grade-10,u07-3,,term,validity,Apply to reasoning after independent collection.,planned,yes
 english-language-arts-grade-10,u07-3,,term,valid,review of english-language-arts-grade-10 u02-1. planned only.,planned,yes
@@ -1920,7 +1920,7 @@ english-language-arts-grade-10,u07-4,,routine,essay plan and revision goal,revie
 english-language-arts-grade-10,u07-4,,investigation,New York City flood preparation inquiry,"Use in the sustained question, search and source plan.",planned,
 english-language-arts-grade-10,u07-4,,case,Access during a power failure,Keep the separate source detail for its own task in section 7.4.,planned,
 english-language-arts-grade-10,u07-4,,case,Unopened emissions result,Keep the separate source detail for its own task in section 7.4.,planned,
-english-language-arts-grade-10,u07-4,,case,A single account and a citywide claim,Keep the separate source detail for its own task in section 7.4.,planned,
+english-language-arts-grade-10,u07-4,,case,The Lee offset proposal and Schumer’s request for defeat,Reserve this opposition for E143. Keep the two positions out of the grid and distinguish the earlier Coats proposal.,planned,
 english-language-arts-grade-10,u07-4,,case,Pump room challenge,Keep the separate source detail for its own task in section 7.4.,planned,
 english-language-arts-grade-10,u07-4,,case,Minor flood frequency,Keep the separate source detail for its own task in section 7.4.,planned,
 english-language-arts-grade-10,u07-4,,text,Preparing for Rising Seas,review of english-language-arts-grade-10 u07-3. planned only.,planned,
