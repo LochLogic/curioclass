@@ -14,11 +14,13 @@ teacher_note: Keep this adult copy off student desks. Read or sign one story and
 
 ## 1. Amira
 
-Amira has a dance game after snack. Her adult offers a banana or a rice ball. Amira says, ‘Banana because it’s yellow.’
+Amira has a dance game after snack. Her adult offers a banana or a rice ball.
 
 “What snack would you offer?”
 
-Wait for a choice on the slip. Leave both food pictures visible.
+Wait until each child’s choice is recorded on the slip. Keep both pictures visible. Then read aloud.
+
+Amira says, ‘Banana because it’s yellow.’
 
 “How could it help Amira dance?”
 

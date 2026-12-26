@@ -9,7 +9,7 @@ credit: ours
 
 # Staying well | Private record
 
-Copy for each group of six. Enter child codes across the top. Mark S for shown, H for shown with help on retry and N for not yet seen. Leave unobserved steps blank. Access alone counts as independent. Keep partial evidence below.
+Copy for each group of six. Enter child codes across the top. Mark S for shown, H for shown with help and N for not yet seen. Use H for a step seen on some tries or only on a successful prompted retry. Leave unobserved steps blank. Access alone counts as independent. Note each independent attempt separately, including partial evidence.
 
 | Step | ____ | ____ | ____ | ____ | ____ | ____ |
 |---|---|---|---|---|---|---|
