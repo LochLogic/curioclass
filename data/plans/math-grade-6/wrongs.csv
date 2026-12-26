@@ -1,0 +1,38 @@
+item_id,shown,compute,value,error,note
+s01-X1,The straight bar covers more.,,,A,Counts a move as a gain.
+s01-X2,34 square units,6*5+2*2,34,I,Adds the removed area.
+s01-X3,10 square units,7+3,10,K,Adds lengths instead of multiplying.
+s01-X4,45 cm²,9*5,45,B,Uses a sloping side as height.
+s01-R5,10 cm²,6+4,10,K,Adds lengths instead of multiplying.
+s01-X5,13/6 cm²,F(3;2)+F(2;3),13/6,K,Adds lengths instead of multiplying.
+s01-X6,20 square units,2*5*2,20,C,Credits one triangle with the whole product.
+s01-X7,54 cm²,9*6,54,C,Credits one triangle with the whole product.
+s01-R8,12 cm²,4*3,12,C,Credits one triangle with the whole product.
+s01-X8,1.2 cm²,F(15;10)*F(8;10),1.2,C,Credits one triangle with the whole product.
+s01-X9,The outside height cannot count.,,,E,Rejects an exterior height.
+s01-X9,15 cm²,6*5/2,15,B,Uses a sloping side as height.
+s01-X10,18 m²,2*3+4*3,18,C,Credits one triangle with the whole product.
+s01-X11,Cover in cm³.,,,F,Uses volume units for coverage.
+s01-X12,20 cm²,2*(6+3)+2,20,D,Omits a face.
+s01-X13,45 cm² covers the cube.,5*9,45,D,Omits a face.
+s01-X14,5³ = 15,5*3,15,G,Multiplies by the exponent.
+s01-X14,5² = 10,5*2,10,G,Multiplies by the exponent.
+s01-X15,81 cm²,(6*F(15;10))**2,81,H,Squares the face count too.
+s01-X15,18 cm²,6*F(15;10)*2,18,G,Multiplies by the exponent.
+s01-T1a,13.84 m²,10+2*F(192;100),13.84,D,Omits a face.
+s01-T1a,19.84 m³,6+10+F(384;100),19.84,F,Uses volume units for coverage.
+s01-T1b,Both fit because I left out the floor.,,,D,Omits a face.
+s01-T2a,3.84 m² for one end,F(24;10)*F(16;10),3.84,C,Credits one triangle with the whole product.
+s01-T2b,6.16 m² left without the floor,20-F(1384;100),6.16,D,Omits a face.
+s01-T2c,"Yes, 15.84 m² without the floor",12+F(384;100),15.84,D,Omits a face.
+s01-P1,9 cm²,F(36;10)*F(25;10),9,C,Credits one triangle with the whole product.
+s01-P2,20.625 cm²,F(75;10)*F(55;10)/2,20.625,B,Uses a sloping side as height.
+s01-P2,The perpendicular is outside so no height works.,,,E,Rejects an exterior height.
+s01-P3a,11.25 cm²,F(45;10)*F(25;10),11.25,B,Uses a sloping side as height.
+s01-P3b,25 cm²,5*5,25,B,Uses a sloping side as height.
+s01-P3c,14 cm²,3*2+4*2,14,C,Credits one triangle with the whole product.
+s01-P4,35 cm²,5*4+5*3,35,C,Credits one triangle with the whole product.
+s01-P5,112 cm²,4*28,112,D,Omits a face.
+s01-P5,288 cm²,64+4*8*7,288,C,Credits one triangle with the whole product.
+s01-X18,160 cm²,8+26+30+2*48,160,C,Credits one triangle with the whole product.
+s01-X18,104 cm²,26+30+48,104,D,Omits a face.
