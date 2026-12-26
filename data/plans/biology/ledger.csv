@@ -660,3 +660,141 @@ biology,u04-3,,routine,private component feedback followed by an independent rep
 biology,u04-3,,model,green shoot carbon source and separate light input,review of biology u03-1; planned only,planned,
 biology,u04-3,,case,"budget strip, fallen fruit, marked atoms, root release and green shoot","day 57, group repairs, invented for practice",planned,
 biology,u04-3,,case,hillside husks and an insect heat loop,"day 57, independent repair only, invented for practice",planned,
+biology,u05-1,,term,"population: how many of one kind in one area, not body size",review of science-grade-7 u05-1 day 97,planned,no
+biology,u05-1,,model,"system model of people, land and living things: arrows from what gives or acts to what it affects, ? on untested links",review of science-grade-7 u05-1 day 98,planned,
+biology,u05-1,,model,"population counter model: six starters, two clips each to survive, one young for a pair with three clips each",review of science-grade-7 u05-3 day 109,planned,
+biology,u05-1,,model,"food arrow: food to staying alive and to young, both to the population, with a second resource",review of science-grade-7 u05-3 day 112,planned,
+biology,u05-1,,term,food web: linked feeding routes from food to eater,review of science-grade-7 u03-4 day 58,planned,no
+biology,u05-1,,term,producer: makes its own food from matter around it and energy from light,review of science-grade-7 u04-1 day 70,planned,no
+biology,u05-1,,term,consumer: obtains food by eating other organisms or their parts,review of science-grade-5 u02-3 day 28,planned,no
+biology,u05-1,,term,"predation: one organism eats another; predator counts rise after prey counts rise, then prey counts fall",review of science-grade-7 u05-4 day 115,planned,no
+biology,u05-1,,term,competition: two populations use the same scarce resource; no fighting needed,review of science-grade-7 u05-4 day 115,planned,no
+biology,u05-1,,term,predator (an animal that hunts other animals for food),review of science-grade-7 u05-4 day 115,planned,no
+biology,u05-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,planned,no
+biology,u05-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18,planned,
+biology,u05-1,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,planned,
+biology,u05-1,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
+biology,u05-1,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,no
+biology,u05-1,,term,carrying capacity,"review of science-grade-7 s05, planned only. Define support over time on day 58.",planned,yes
+biology,u05-1,,term,limiting factor,"review of science-grade-7 s05, planned only. Show a constraint on growth on day 58.",planned,yes
+biology,u05-1,,term,disruption,"review of science-grade-7 s05, planned only. Show an interrupted food supply.",planned,no
+biology,u05-1,,model,stability-change,"review of science-grade-7 s05, planned only. Use the new pond series to distinguish a change from permanence.",planned,
+biology,u05-1,,model,feeding routes and the starting supply for each share,"review of biology u04-1, planned only. Supply a fresh food link and fraction.",planned,
+biology,u05-1,,case,hillside husks and outward heat,"review of biology u04-3, planned only. Day 58. Supply a new floating leaf and a light input.",planned,
+biology,u05-1,,routine,matching conditions before comparing light treatments,"review of biology u03-1, planned only. Day 59. Rebuild the comparison.",planned,
+biology,u05-1,,routine,comparing gains from measured starts,"review of biology u03-3, planned only. Day 61. Give new dry masses.",planned,
+biology,u05-1,,term,density-dependent,Day 58. An effect per individual varies with crowding.,planned,yes
+biology,u05-1,,term,density-independent,Day 58. The effect in this example does not depend on crowding.,planned,yes
+biology,u05-1,,term,resource threshold,Day 60. Starting count that switches the supplied rates.,planned,yes
+biology,u05-1,,term,model run,Day 60. Sequence of expected counts from one start and one rule.,planned,yes
+biology,u05-1,,term,association,Day 58. Two observations vary together.,planned,yes
+biology,u05-1,,model,data-graph of producer decline and separate winter estimates,Day 58. Retain gaps and label scales.,planned,
+biology,u05-1,,model,island system-model and food-web with tentative population effects,Day 58. Retain through day 72.,planned,
+biology,u05-1,,model,computational-model of annual births and deaths as shares of the old population,Days 60 to 62. Closed boundary with a rate switch.,planned,
+biology,u05-1,,notation,new equals old plus births minus deaths,Day 60. Expected counts retain fractions.,planned,
+biology,u05-1,,routine,"predict before changing one input, reset and compare with observations",Days 60 to 62. Individual turns and paper records.,planned,
+biology,u05-1,,routine,"question board for population limits, survey reach and causal evidence",Day 58. Close on day 72.,planned,
+biology,u05-1,,investigation,compare resource limits from the same starting population,Days 58 to 62. Interpret a crossing of two runs.,planned,
+biology,u05-1,,text,"Winter counts, Predator relationships and island relocation timeline",Unit field 10. Original graphs from 1980 through 2024 and background.,planned,
+biology,u05-1,,case,island moose and wolf winter estimates with missing years,Days 58 and 72. Keep timing separate from causal claims.,planned,
+biology,u05-1,,case,fictional ridge series without an island attribution,Day 58 invented fallback only.,planned,
+biology,u05-1,,case,floating leaf and declining pond producers,"Day 58 retrieval and repair, invented for practice.",planned,
+biology,u05-1,,case,rafter gliders losing sleeping holes,"E58 only, invented for practice.",planned,
+biology,u05-1,,case,food scatter and pond feeding edges within a park and climate belts,"Day 59 practice, invented for practice.",planned,
+biology,u05-1,,case,"nesting cover, seed competition and regional frost","E59 only, invented for practice.",planned,
+biology,u05-1,,case,annual percent retrieval and closed meadow rate switch,"Days 60 and 61 practice, invented for practice.",planned,
+biology,u05-1,,case,salt pool grazers with a truncated final cell,"E60 only, invented for practice.",planned,
+biology,u05-1,,case,ledge crawlers after sustained mortality change,"E61 only, invented for practice.",planned,
+biology,u05-1,,case,closed basin runs meeting after different resource thresholds,"Day 62 practice, invented for practice.",planned,
+biology,u05-1,,case,tunnel feeders gaining access to side tunnels,"E62 only, invented for practice.",planned,
+biology,u05-2,,term,"biodiversity: the variety of living things, compared here by counting different species",review of science-grade-7 u05-5 day 121,planned,no
+biology,u05-2,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event",review of science-grade-7 u06-1 day 131,planned,no
+biology,u05-2,,term,mean: add the readings and divide by how many there are,review of science-grade-8 u03-5 day 68,planned,no
+biology,u05-2,,routine,"median and range of three results: put them in order, take the middle one, then highest take away lowest; a small range means steady",review of science-grade-8 u01-4 day 20,planned,
+biology,u05-2,,term,watershed: land draining to a common outlet,review of science-grade-5 u05-1 day 88,planned,no
+biology,u05-2,,routine,restricting a claim to a station footprint,"review of biology u04-2, planned only. Day 63. Supply a new drainage boundary.",planned,
+biology,u05-2,,routine,identify a transfer base,"review of biology u04-1, planned only. Day 64. Use a new growth transfer.",planned,
+biology,u05-2,,routine,retain an earlier account when new evidence arrives,"review of biology u03-4, planned only. Day 65. Model both versions in the notebook.",planned,
+biology,u05-2,,term,species richness,Day 63. Count distinct species.,planned,yes
+biology,u05-2,,term,abundance,Day 63. Count individuals.,planned,yes
+biology,u05-2,,term,sample,Day 63. Part of the larger set surveyed.,planned,yes
+biology,u05-2,,term,pooled richness,Day 64. Count each species once across the combined lists.,planned,yes
+biology,u05-2,,model,data-graph of paired plot means at local and watershed scales,Days 63 to 65. Keep measures separate and revise the inference.,planned,
+biology,u05-2,,routine,translate a written survey into paired displays and back into words,Days 63 and 64. Label each base.,planned,
+biology,u05-2,,routine,compare relative changes within each network before revising,Days 64 and 65. Preserve what the first account can support.,planned,
+biology,u05-2,,investigation,test a local recovery against wider habitat coverage,Days 63 to 65. Invented for practice.,planned,
+biology,u05-2,,case,before and after drying plant counts,"Day 63 retrieval, invented for practice.",planned,
+biology,u05-2,,case,fenced garden and watershed path plots,Days 63 to 65. Local and watershed surveys invented for practice.,planned,
+biology,u05-2,,case,lichen richness on basalt and chalk,"E63 only, invented for practice.",planned,
+biology,u05-2,,case,overlapping plot lists of four kinds,"Day 64 practice, invented for practice.",planned,
+biology,u05-2,,case,sandbar recovery against delta losses of bare sand,"E64 only, invented for practice.",planned,
+biology,u05-2,,case,second network reaching eroded steep banks,"Day 65 second survey, invented for practice.",planned,
+biology,u05-2,,case,valley blooms at one visit versus weekly coverage,"E65 only, invented for practice.",planned,
+biology,u05-3,,term,rival cause: a second cause that could also explain a change,review of science-grade-7 u05-2 day 106,planned,no
+biology,u05-3,,routine,small-change audit: trace a chain and mark each link evidence or no evidence yet,review of science-grade-7 u05-4 day 119,planned,
+biology,u05-3,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141,planned,no
+biology,u05-3,,term,survival,review of science-grade-4 u06-3 day 105,planned,no
+biology,u05-3,,term,reproduction,review of science-grade-4 u06-3 day 105,planned,no
+biology,u05-3,,term,inherited (passed from parents to young; said of a trait when a record names the parents),review of science-grade-3 u03-2 day 43,planned,no
+biology,u05-3,,term,offspring (the young),review of science-grade-3 u03-2 day 43,planned,no
+biology,u05-3,,case,"musk ox ring, wolf pack, school of fish and honeybee colony cards",review of science-grade-3 u04-1 day 60,planned,
+biology,u05-3,,term,behavior and reproductive outcomes,"review of science-grade-8 s06, planned only. Supply the complete comparison and explanation on day 69.",planned,no
+biology,u05-3,,term,generation,"review of science-grade-8 s06, planned only. Supply the complete comparison and explanation on day 69.",planned,no
+biology,u05-3,,model,natural selection through unequal transmission of an inherited tendency,"review of science-grade-8 s06, planned only. Supply the complete comparison and explanation on day 69.",planned,
+biology,u05-3,,routine,checking the boundaries of two source records,"review of biology u04-2, planned only. Days 66 and 70. Provide new records.",planned,
+biology,u05-3,,model,feeding links with growth and standing amounts kept separate,"review of biology u04-1, planned only. Days 67 to 69. Rebuild a seed store.",planned,
+biology,u05-3,,term,stability,Day 66. Interaction patterns and membership remain fairly steady despite variation.,planned,yes
+biology,u05-3,,term,disturbance,Day 67. Event or shift that disrupts conditions or interactions.,planned,yes
+biology,u05-3,,term,resilience,Day 67. Ability of an ecosystem to recover.,planned,yes
+biology,u05-3,,term,equilibrium,Day 67. Dynamic balance as gains replace losses.,planned,yes
+biology,u05-3,,term,succession,Day 67. Community membership changes over time.,planned,yes
+biology,u05-3,,term,new ecosystem,Days 67 and 68. Different kinds and interactions persist under changed conditions.,planned,yes
+biology,u05-3,,term,community composition,Day 66. Which kinds of organisms are present.,planned,yes
+biology,u05-3,,term,group behavior,Day 69. Actions of individuals acting together.,planned,yes
+biology,u05-3,,term,cooperation,Day 69. Individuals working together in a shared activity.,planned,yes
+biology,u05-3,,term,flocking,Day 69. Birds moving together.,planned,yes
+biology,u05-3,,term,schooling,Day 69. Fish swimming together in a coordinated group.,planned,yes
+biology,u05-3,,term,herding,Day 69. Animals gathering or traveling as a herd.,planned,yes
+biology,u05-3,,term,recruit,Day 69. Here a young animal reaching its next breeding season.,planned,yes
+biology,u05-3,,model,"stability-change model of resource renewal, recovery and persistent replacement",Days 66 to 68. Keep the time limit visible.,planned,
+biology,u05-3,,model,inherited tendency transmitted through individuals and relatives,Day 69. Conditional on costs and unequal reproductive success.,planned,
+biology,u05-3,,routine,"evidence coverage check for relevance, sufficiency and rival causes","Days 66 and 70. Match measured outcome, reach and comparison.",planned,
+biology,u05-3,,routine,reasoned challenge with counterpoint and dated revision,Day 68. Keep both diagrams.,planned,
+biology,u05-3,,investigation,compare interactions across stable and disturbed communities,Days 66 to 68. Use composition and resource links.,planned,
+biology,u05-3,,investigation,test whether coordinated action changes an island feeding link,Days 69 to 72. Carry encounter evidence into a conditional model.,planned,
+biology,u05-3,,text,"hunting study Methods, Results and Figure 1",Day 70. Unit field 10. Distinguish participating hunters from all pack members.,planned,
+biology,u05-3,,text,Behavioral biology background on cooperation and kin selection,"Day 69. Unit field 10, teacher background only.",planned,
+biology,u05-3,,case,thicket seed supply and feeding groups,"Day 66 worked argument, invented for practice.",planned,
+biology,u05-3,,case,crevice runner lines taking shorter paths,"E66 only, invented for practice.",planned,
+biology,u05-3,,case,renewed food and seasonal flood with returning shoots,"Day 67 stability and recovery panels, invented for practice.",planned,
+biology,u05-3,,case,moderate hunting with replacement by young,"Days 67 and 68, invented for practice.",planned,
+biology,u05-3,,case,sea level rise and salt-tolerant plants without former grazers,"Days 67 and 68, invented for practice.",planned,
+biology,u05-3,,case,volcanic burial and new colonizers,"Days 67 and 68, invented for practice.",planned,
+biology,u05-3,,case,shell beds with different burial durations,"E67 only, invented for practice.",planned,
+biology,u05-3,,case,lagoon mats replacing rooted shelter providers,"E68 only, invented for practice.",planned,
+biology,u05-3,,case,guarded and unguarded fledging records,"Day 69 retrieval, invented for practice.",planned,
+biology,u05-3,,case,"pack hunting, flock turns, schooling survival, calf herd and social insect helpers","Day 69 behavior panels, invented for practice.",planned,
+biology,u05-3,,case,lookout with unmeasured survival and protected young,"E69 only, invented for practice.",planned,
+biology,u05-3,,case,participating hunters and encounter success,"Day 70 study, unit field 10.",planned,
+biology,u05-3,,case,paired hunters and trios over 43 attempts each,"Day 70 fallback only, invented for practice.",planned,
+biology,u05-3,,case,ravine climbers changing temperature and order,"E70 only, invented for practice.",planned,
+biology,u05-4,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,planned,
+biology,u05-4,,model,food supply as a constraint on growth,"review of biology u04-1, planned only. Day 72. Give an independent feeding example.",planned,
+biology,u05-4,,routine,identify the reach of one reading,"review of biology u04-2, planned only. Days 71 and 75. Supply fresh maps.",planned,
+biology,u05-4,,routine,private return and independent correction,"review of biology u04-3, planned only. Day 75. Model a group box and an individual box.",planned,
+biology,u05-4,,model,conditional group-hunting link and paired annual prey losses,Day 71. Never use capture fractions as annual loss rates.,planned,
+biology,u05-4,,model,"island consensus joining model runs, survey reach, stability and hunting evidence",Day 72. Separate island records and analogies.,planned,
+biology,u05-4,,routine,save initial conclusions before uncovering a second panel,Days 73 and 74. Individual work only.,planned,
+biology,u05-4,,routine,private component sort and new case on the weakest inference,Day 75. Preserve original assessment.,planned,
+biology,u05-4,,case,closed prey trial with altered annual mortality,"Day 71 practice, invented for practice.",planned,
+biology,u05-4,,case,equal captures under different snow conditions,"E71 only, invented for practice.",planned,
+biology,u05-4,,case,highland seep and wider grazer counts after channel opening,"E72 only, invented for practice.",planned,
+biology,u05-4,,case,snail pond and regional wetland with drought reset and separate park factors,"Day 73 item 1 only, invented for practice.",planned,
+biology,u05-4,,case,plant plots and two regional networks with different water access,"Day 73 item 2 only, invented for practice.",planned,
+biology,u05-4,,case,woodland windstorm recovery and repeated fire replacement,"Day 74 item 3 only, invented for practice.",planned,
+biology,u05-4,,case,reed bird breeders with and without sibling helpers,"Day 74 item 4 only, invented for practice.",planned,
+biology,u05-4,,case,"equal-area contrast, repeated symbols, lost feeding pair and inherited branches","Day 75 group repairs only, invented for practice.",planned,
+biology,u05-4,,case,hollows with a temporary excess,"E75 limits only, invented for practice.",planned,
+biology,u05-4,,case,boardwalk stems from one species,"E75 survey only, invented for practice.",planned,
+biology,u05-4,,case,spring pool without mud feeders,"E75 stability only, invented for practice.",planned,
+biology,u05-4,,case,related scouts sharing seed caches on sheltered slopes,"E75 group evidence only, invented for practice.",planned,
