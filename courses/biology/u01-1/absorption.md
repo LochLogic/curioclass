@@ -12,7 +12,7 @@ Cells in the small intestine lining take up water and nutrients. Water and simpl
 
 **Supply route. Curio Class original, invented for practice.**
 
-Intestine → blood vessel → **X (blockage)** → working tissue
+Intestine → blood vessel → working tissue
 
 A vessel carrying water and simple sugars away from the intestine is blocked before it reaches a working tissue. Mark where delivery stops. Explain what the tissue loses and why.
 
