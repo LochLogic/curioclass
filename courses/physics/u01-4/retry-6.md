@@ -1,0 +1,15 @@
+---
+piece: blank
+course: physics
+unit: 1.4
+version: draft
+credit: ours
+---
+
+# Day 18 · X6
+
+Name ___________________
+
+Invented for practice. A scooter's repeated accelerations are 1.7, 1.8 and 1.9 m/s² at one fixed mass and net force. Give one claim bounded by the repeat range and what remains untested.
+
+<div style="height:2in;border-bottom:1px dashed"></div>
