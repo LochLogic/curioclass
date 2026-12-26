@@ -18,7 +18,7 @@ Mill → border → city abroad
 
 The idle mill site becomes gardens. Explain one possible connection to wider population shifts and a limit.
 
-Support your correction with a clue.
+Support your answer with a clue.
 
 .................................................................
 
