@@ -1239,3 +1239,105 @@ physics,u09-4,,case,"R145 rigid lid, circulating wax, tilted upland and closed s
 physics,u09-4,,case,"R145 alternate prompts on weak echo, underwater bank, old outer block and converging markers",Day 145. Withhold for the named task.,planned,
 physics,u09-4,,case,unit 10 readiness P Q R fossil layers and later crack,Day 145. Withhold for the named task.,planned,
 physics,u09-4,,case,unit 10 readiness tilted layers and an erosional gap,Day 145. Withhold for the named task.,planned,
+physics,u10-1,,routine,question board,review of science-grade-7 u01-2 day 10.,planned,
+physics,u10-1,,term,layer order: lower formed earlier in an undisturbed column,review of science-grade-6 u04-1 day 93.,planned,no
+physics,u10-1,,term,"relative age: older and younger from position, dates from separate evidence",review of science-grade-6 u04-4 day 110.,planned,no
+physics,u10-1,,term,geologic time scale: organizes Earth history using rock and fossil evidence,review of science-grade-6 u04-4 day 110.,planned,no
+physics,u10-1,,term,crystallization: crystals grow as melted rock cools to solid,review of science-grade-6 u04-3 day 105.,planned,no
+physics,u10-1,,term,disk,review of science-grade-8 u04-6 day 101.,planned,no
+physics,u10-1,,term,galaxy,review of science-grade-8 u04-6 day 102.,planned,no
+physics,u10-1,,term,plate: a large piece of Earth's outer rock layer that moves slowly,review of science-grade-6 u04-2 day 100.,planned,no
+physics,u10-1,,term,crust: the outer rock layer,review of science-grade-6 u04-2 day 97.,planned,no
+physics,u10-1,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94.,planned,no
+physics,u10-1,,term,weathering: breaking rock material down,review of science-grade-6 u04-5 day 113.,planned,no
+physics,u10-1,,term,erosion,review of science-grade-6 u04-5 day 113.,planned,no
+physics,u10-1,,term,rock cycle: rock material changes by more than one route and is never used up,review of science-grade-7 u06-4 day 143.,planned,no
+physics,u10-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58.,planned,no
+physics,u10-1,,model,plate-model,review of science-grade-7 u06-4 day 145.,planned,
+physics,u10-1,,term,density: mass in a given volume,review of science-grade-7 u01-2 day 7.,planned,no
+physics,u10-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123.,planned,no
+physics,u10-1,,term,magma and lava,review of science-grade-6 u04-3 day 105.,planned,no
+physics,u10-1,,term,half-life in a sequence of remaining fractions,review of chemistry unit 8 (half-life). planned only.,planned,no
+physics,u10-1,,term,parent changes into daughter during radioactive decay,review of chemistry unit 8 (radioactive decay). planned only.,planned,no
+physics,u10-1,,case,Atlantic bands as a reminder of a pattern in the age record,review of physics u09-1. planned only.,planned,
+physics,u10-1,,model,earth-sun-moon with the inward pull indicated on a planet path,review of physics u03-2. planned only.,planned,
+physics,u10-1,,model,nested size comparison from a moon to a galaxy,review of physics u08-1. planned only.,planned,
+physics,u10-1,,model,cycling matter and plates with a path below the surface,review of physics u09-1. planned only.,planned,
+physics,u10-1,,model,rock changes and scale-proportion with a destination for removed material,review of physics u09-2. planned only.,planned,
+physics,u10-1,,model,renewal of ocean floor and the age pattern it leaves,review of physics u09-3. planned only.,planned,
+physics,u10-1,,term,closure and the event a radiometric age can date,review of physics u09-3. planned only.,planned,no
+physics,u10-1,,routine,apply one physical law to observations at widely separated times,review of physics u08-4. planned only.,planned,
+physics,u10-1,,routine,act on the two independent ordering and missing-time cues,review of physics u09-4. planned only.,planned,
+physics,u10-1,,term,meteorite: material from space that survives passage to the ground,Day 146. Distinguish its fall from the age of a component.,planned,yes
+physics,u10-1,,term,inclusion: a piece enclosed in other material,Day 146. Date the included material.,planned,yes
+physics,u10-1,,term,alteration: a later change in material that can form new minerals,Day 146. Murchison carbonate.,planned,yes
+physics,u10-1,,term,basalt: rock that forms as a particular kind of lava cools,Day 146. Lunar example.,planned,yes
+physics,u10-1,,term,zircon: a mineral whose crystals can preserve an early date,Day 146. Earth sample.,planned,yes
+physics,u10-1,,term,radiometric dating: using radioactive decay to infer time since a dated system closed,Days 148 and 149.,planned,yes
+physics,u10-1,,term,minimum age: the youngest age consistent with the evidence,Day 148. A surviving grain.,planned,yes
+physics,u10-1,,term,accretion: growth by gathering material,Day 150. Disk model.,planned,yes
+physics,u10-1,,term,differentiation: separation into layers of different density,Day 150. Early heated Earth.,planned,yes
+physics,u10-1,,term,asteroid: a small rocky or metallic body orbiting the Sun,Day 150. Compare sizes and materials.,planned,yes
+physics,u10-1,,term,impact crater: a hollow made by a collision,Day 150. Preview the surface comparison.,planned,yes
+physics,u10-1,,term,solar system formation around 4.6 billion years ago,Days 146 and 150. Compare the Earth estimate with early materials.,planned,no
+physics,u10-1,,model,initial hand timeline separating body history from dated events,Day 146. Add a gap on day 148.,planned,
+physics,u10-1,,model,drawn formation timeline with sample events and a possible growth stage,Days 149 and 150.,planned,
+physics,u10-1,,model,"disk with differences in solid material, growth and retention",Day 150. Connect size and composition to accretion.,planned,
+physics,u10-1,,text,"What Ages Record, Curio Class version 1",Days 148 and 149. Original reading paired with graph and source details.,planned,
+physics,u10-1,,routine,"separate fall year, age, material, possible event and uncertainty before ordering",Days 146 and 149.,planned,
+physics,u10-1,,routine,track parent lost beside fraction left at each equal interval,Days 147 and 149. Forward comparison only.,planned,
+physics,u10-1,,case,Allende inclusions and Murchison carbonates beside the shared 1969 fall year,Days 146 and 149. Different minerals and different clocks.,planned,
+physics,u10-1,,case,"highland sample 60025, younger lunar basalt, Acasta rock and Earth zircon",Days 146 to 149. Preserve sample identity.,planned,
+physics,u10-1,,case,new curved band map with observed and inferred entries,Day 146. Retrieval.,planned,
+physics,u10-1,,case,"E146 crystal center, outer band and museum receipt",Invented for practice. Reserve for the exit.,planned,
+physics,u10-1,,case,"paper beds with a cut, a missing strip and an incomplete volcanic sequence",Day 147. Invented for practice.,planned,
+physics,u10-1,,case,E147 shell fragments in mud with a filled channel,Invented for practice. Exit only.,planned,
+physics,u10-1,,case,new cliff transport and separate rock and plate process sketches,Day 148. Invented for practice.,planned,
+physics,u10-1,,case,E148 river grains and offshore sinking sediment beside a meteorite,Invented for practice. Exit only.,planned,
+physics,u10-1,,case,960 through 120 parent series at nine-million-year intervals,Day 149. Invented for practice.,planned,
+physics,u10-1,,case,E149 West basalt range and Ridge fragments within that range,"Exit only. Lunar sample reports for sites 11 and 16, aliases on slip.",planned,
+physics,u10-1,,case,equal volumes of unequal mass and a hotter disk region with fewer solids,Day 150. Separate practice examples.,planned,
+physics,u10-1,,case,"E150 metal-rich inner planet, small moon and large icy planet",Invented for practice. Exit only.,planned,
+physics,u10-2,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71.,planned,
+physics,u10-2,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8.,planned,no
+physics,u10-2,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126.,planned,
+physics,u10-2,,term,anomaly: a result needing investigation,review of science-grade-5 u01-4 day 12.,planned,no
+physics,u10-2,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",review of science-grade-7 u06-4 day 145.,planned,
+physics,u10-2,,investigation,what a tabletop water comparison can represent about mantle flow,review of physics u09-2. planned only.,planned,
+physics,u10-2,,model,interior heat source and a path for circulating matter,review of physics u09-1. planned only.,planned,
+physics,u10-2,,model,local contrast that breaks a simple age pattern in continental belts,review of physics u09-3. planned only.,planned,
+physics,u10-2,,term,"theory, explanation supported by independent tests, distinguished from a law",review of physics u08-4. planned only.,planned,no
+physics,u10-2,,routine,test whether apparently separate reports rely on one observation,review of physics u08-4. planned only.,planned,
+physics,u10-2,,routine,use private feedback to repair one link and apply it to a fresh case,review of physics u09-4. planned only.,planned,
+physics,u10-2,,term,counterclaim considered on its strongest evidence,review of physics u07-3. planned only.,planned,no
+physics,u10-2,,term,measurement step and possible calibration error,review of physics u01-2. planned only.,planned,no
+physics,u10-2,,model,extend the dated event tracks with surface changes and confidence in each link,review of physics u10-1. planned only.,planned,
+physics,u10-2,,term,impact crater and the original edge needed for a later cut,review of physics u10-1. planned only.,planned,no
+physics,u10-2,,routine,compare fractions left with amounts lost in successive halvings,review of physics u10-1. planned only.,planned,
+physics,u10-2,,case,"earlier meteorite, Earth and lunar samples revisited for a written argument",review of physics u10-1. planned only.,planned,
+physics,u10-2,,term,exposure time: how long a surface has been open to new impacts,Day 151. Compare areas under matched conditions.,planned,yes
+physics,u10-2,,term,resurfacing: covering or replacing an older surface,Days 151 and 152.,planned,yes
+physics,u10-2,,term,secondary impact: another impact made by material thrown out by the first,Day 151. Count limitation.,planned,yes
+physics,u10-2,,term,impact melt: material melted by the energy of a collision,Before the day 155 exit. Distinguish melting from solidification.,planned,yes
+physics,u10-2,,term,saturation: new craters can erase earlier marks as fast as new ones appear,Day 152. Counting limitation.,planned,no
+physics,u10-2,,term,crater calibration against independent dates,Day 152. Relative exposure versus numerical age.,planned,no
+physics,u10-2,,investigation,alternate two smooth spheres at one low height over damp sand for three trials apiece,Day 151. Teacher demonstration with shared rim readings.,planned,
+physics,u10-2,,material,drawn crater-count grid with a scale bar and diameter band,Day 151. Use a center list if the printed scale fails.,planned,
+physics,u10-2,,routine,flag failed readings and keep the full invented series apart from the measured one,Day 151. Use the same comparison on either path.,planned,
+physics,u10-2,,routine,"mark centers once in equal squares and check detection, size and preservation before comparing",Day 151. Retain unclear rims separately.,planned,
+physics,u10-2,,model,surface track linking a buried edge and relative exposure to a longer body history,Days 151 and 152.,planned,
+physics,u10-2,,model,"growth, heating, density separation, cooling and later record loss supported by independent clues",Days 152 and 153. Revise specific links.,planned,
+physics,u10-2,,routine,keep one unscored comparison with the revised counterargument for both later checks,Day 153 or folded day 152. No second collection.,planned,
+physics,u10-2,,text,Reed and Lake on removal versus incomplete coverage,Day 153. Original accounts invented for practice.,planned,
+physics,u10-2,,case,"damp bed widths 26, 28, 27 and 53, 55, 54 millimeters",Day 151 fallback only. Invented for practice.,planned,
+physics,u10-2,,case,equal lunar squares in Tranquillitatis and the highlands with a three to six kilometer band,Day 151. Field 10 mosaic and matched record list.,planned,
+physics,u10-2,,case,E151 unequal northern and southern belts with 36 and 27 craters,Invented for practice. Exit only.,planned,
+physics,u10-2,,case,new planetary heating sketch and objection that one disk should produce identical bodies,Day 152. Practice.,planned,
+physics,u10-2,,case,E152 flow cooling between pits L and T with an undated dense center,Invented for practice. Exit only.,planned,
+physics,u10-2,,case,"two reports, limited search area, moved fragments and a confirmed early crust grain",Day 153. Invented for practice.,planned,
+physics,u10-2,,case,E153 Oak and Pine on pale and dark grains after heating,Invented for practice. Exit only.,planned,
+physics,u10-2,,case,"item 1 ancient components, zircon and younger rocks, composition cards and Martian plains with separate cut rims",Day 154. Invented for practice. Assessment only.,planned,
+physics,u10-2,,case,item 2 closed mineral with twelve-million-year half-life and anomalous older mineral,Day 154. Invented for practice. Assessment only.,planned,
+physics,u10-2,,case,new belt exception and private revision of an age claim,Day 155. Invented for practice.,planned,
+physics,u10-2,,case,"parallel vein, two metal-rich fragments, 352 to 22 parents or east and west cooling order",Day 155. Invented for practice. Withhold for individual retry.,planned,
+physics,u10-2,,case,"E155 original asteroid crust, impact melt and cutting crater",Day 155. Invented for practice. Fresh exit only.,planned,
