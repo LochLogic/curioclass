@@ -163,3 +163,437 @@ algebra-i,s07,,term,proof,seeded from alg1-rational-irrational words (stage 4 fi
 algebra-i,s07,,term,complete the square,seeded from alg1-vertex-form-max-min words (stage 4 fix 2026-11-24),planned,yes
 algebra-i,s07,,term,compare,seeded from alg1-vertex-form-max-min words (stage 4 fix 2026-11-24),planned,yes
 algebra-i,s07,,term,system,seeded from alg1-vertex-form-max-min words (stage 4 fix 2026-11-24),planned,yes
+algebra-i,u01-1,,term,statistical question,"review of math-grade-6 unit 8 (statistical question), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,data,"review of math-grade-6 unit 8 (data), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,observation,"review of math-grade-6 unit 8 (observation), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,variability,"review of math-grade-6 unit 8 (variability), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,distribution,"review of math-grade-6 unit 8 (distribution), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,dot plot,"review of math-grade-6 unit 8 (dot plot), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,histogram,"review of math-grade-6 unit 8 (histogram), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,bin,"review of math-grade-6 unit 8 (bin), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,frequency,"review of math-grade-6 unit 8 (frequency), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,box plot,"review of math-grade-6 unit 8 (box plot), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,quartile,"review of math-grade-6 unit 8 (quartile), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,five-number summary,"review of math-grade-6 unit 8 (five-number summary), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,median,"review of math-grade-6 unit 8 (median), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,mean,"review of math-grade-6 unit 8 (mean), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,mean absolute deviation,"review of math-grade-6 unit 8 (mean absolute deviation), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,interquartile range,"review of math-grade-6 unit 8 (interquartile range), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,spread,"review of math-grade-6 unit 8 (spread), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,range,"review of math-grade-6 unit 8 (range), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,term,center,"review of math-grade-6 unit 8 (center), planned only. Rebuild from the supplied records.",planned,no
+algebra-i,u01-1,,model,dot-plot,"review of math-grade-6 unit 8 (dot-plot), planned only. Connect marks to frequencies and ordered positions on day 2.",planned,
+algebra-i,u01-1,,model,histogram,"review of math-grade-6 unit 8 (histogram), planned only. Connect marks to frequencies and ordered positions on day 2.",planned,
+algebra-i,u01-1,,model,box-plot,"review of math-grade-6 unit 8 (box-plot), planned only. Connect marks to frequencies and ordered positions on day 2.",planned,
+algebra-i,u01-1,,term,sample,"review of math-grade-7 unit 8 (sample), planned only. Probe selection and restrict comparisons on day 3.",planned,no
+algebra-i,u01-1,,term,population,"review of math-grade-7 unit 8 (population), planned only. Probe selection and restrict comparisons on day 3.",planned,no
+algebra-i,u01-1,,term,random sample,"review of math-grade-7 unit 8 (random sample), planned only. Probe selection and restrict comparisons on day 3.",planned,no
+algebra-i,u01-1,,term,categorical data,"review of math-grade-8 unit 4 (categorical data), planned only. Sort kinds separately from counts.",planned,no
+algebra-i,u01-1,,model,equation-balance,"review of math-grade-8 unit 5 (equation-balance), planned only. Retrieve equal operations in the algebra openings.",planned,
+algebra-i,u01-2,,term,shape,"review of math-grade-6 unit 8 (shape), planned only. Read from a picture before choosing a summary.",planned,no
+algebra-i,u01-2,,term,symmetric,"review of math-grade-6 unit 8 (symmetric), planned only. Read from a picture before choosing a summary.",planned,no
+algebra-i,u01-2,,term,skewed,"review of math-grade-6 unit 8 (skewed), planned only. Read from a picture before choosing a summary.",planned,no
+algebra-i,u01-2,,term,cluster,"review of math-grade-8 unit 4 (cluster), planned only. Locate a dense region on one axis.",planned,no
+algebra-i,u01-2,,term,row,"review of math-grade-8 unit 4 (row), planned only. Connect positions to cell addresses.",planned,no
+algebra-i,u01-2,,term,column,"review of math-grade-8 unit 4 (column), planned only. Connect positions to cell addresses.",planned,no
+algebra-i,u01-3,,term,square root,"review of math-grade-8 unit 8 (square root), planned only. Day 10 contrasts the principal root with both equation solutions.",planned,no
+algebra-i,u01-4,,term,outlier,"review of math-grade-6 unit 8 (outlier), planned only. Investigate a flagged value in its original record.",planned,no
+algebra-i,u01-5,,term,inequality,"review of math-grade-7 unit 6 (inequality), planned only. Readiness only on day 17. Unit 2 takes the results.",planned,no
+algebra-i,u01-5,,term,boundary,"review of math-grade-7 unit 6 (boundary), planned only. Readiness only on day 17. Unit 2 takes the results.",planned,no
+algebra-i,u01-5,,term,solution set,"review of math-grade-7 unit 6 (solution set), planned only. Readiness only on day 17. Unit 2 takes the results.",planned,no
+algebra-i,u01-5,,term,reverse the inequality,"review of math-grade-7 unit 6 (reverse the inequality), planned only. Readiness only on day 17. Unit 2 takes the results.",planned,no
+algebra-i,u01-1,,term,tally,review of math-grade-2 u01-2 day 7 [tally]. One mark for one object.,planned,no
+algebra-i,u01-1,,routine,"One tally per object, then audit the tray","review of math-grade-2 u01-2 day 7 [One tally per object, then audit the tray]. Swap and touch each slip against its tally.",planned,
+algebra-i,u01-1,,model,number-line,review of math-grade-5 u02-1 day 17 [number-line]. Review a value as a point and keep equal units.,planned,
+algebra-i,u01-1,,term,numerical data,Counts and measurements with meaningful arithmetic.,planned,yes
+algebra-i,u01-1,,term,non-statistical question,Here a single fixed count is sought.,planned,yes
+algebra-i,u01-1,,routine,Notice and wonder about supplied counts,Day 1. No personal information is collected.,planned,
+algebra-i,u01-1,,routine,Anonymous packet reports,Sort fixed and varying prompts. Shuffle slips within rows and combine tallies.,planned,
+algebra-i,u01-1,,routine,Defend a display to another pair,Day 3. Exchange a written defense and respond to the feature named.,planned,
+algebra-i,u01-1,,case,Packet wrapper and counter sort,"Practice only. Five rows of 67,67,69,69,69,71.",planned,
+algebra-i,u01-1,,case,E1 tray prediction,"Reserve 4,6,4,7 for sorting and tally.",planned,
+algebra-i,u01-1,,case,Readiness packs and top shelf,"Readiness 1,2,3,5 only. Two each at 2,3,5,6.",planned,
+algebra-i,u01-1,,case,Readiness sample variation,"Readiness 4 only. Samples 15,17,17,19 and 13,17,17,21.",planned,
+algebra-i,u01-1,,case,Seven-mark hinge repair,"Practice 71,73,75,79,83,85,87. Exchange 75 for 77 to preserve the box.",planned,
+algebra-i,u01-1,,case,E2 three views and hidden detail,"Reserve 8,8,10,12,12,14 and cuts 7,10,13,16.",planned,
+algebra-i,u01-1,,case,E3 exact packet repeat,"Reserve 9,11,11,13,15,17,19. Added endpoints avoid forcing the repeat from the box.",planned,
+algebra-i,u01-1,,notation,"[a,b)",Include the left endpoint only. Print the convention on readiness.,planned,
+algebra-i,u01-2,,term,tail,A sparse end of the distribution.,planned,yes
+algebra-i,u01-2,,term,gap,An empty interval between observed values.,planned,yes
+algebra-i,u01-2,,term,bimodal,Two distinct peaks.,planned,yes
+algebra-i,u01-2,,term,uniform,Frequencies stay roughly level across equal intervals.,planned,yes
+algebra-i,u01-2,,term,resistant,A summary changes little under an isolated extreme change.,planned,yes
+algebra-i,u01-2,,term,cell,"One position in a table, identified by column and row.",planned,yes
+algebra-i,u01-2,,notation,IQR and MAD,Upper minus lower quartile and mean absolute distance from the mean.,planned,
+algebra-i,u01-2,,notation,Cell references in a mean rule,Day 4 traces =(B1+B2)/2 before day 6 independent use.,planned,
+algebra-i,u01-2,,model,Addressed cell grid,Draw the same table on paper. Trace each occupied cell to the divisor.,planned,
+algebra-i,u01-2,,routine,Shape before summaries,"Classify sketches, identify influential features and choose a pair for the purpose.",planned,
+algebra-i,u01-2,,routine,Trace a rule and check by hand,"Estimate, trace the cells, recompute and verify the unit.",planned,
+algebra-i,u01-2,,routine,Align scales before comparing,Repair ticks and units before reading apparent width.,planned,
+algebra-i,u01-2,,case,Two peaks and a thin left tail,"Practice separate sketches and the two-cell example 81,85.",planned,
+algebra-i,u01-2,,case,E4 clustered list,Reserve the cluster from 3 through 9 with a gap before 24.,planned,
+algebra-i,u01-2,,case,E5 mound and right tail,Reserve two verbal descriptions with justifications.,planned,
+algebra-i,u01-2,,case,Five-cell mean and graph,"Practice B1 through B5 holding 90,92,94,96,98.",planned,
+algebra-i,u01-2,,case,E6 three-cell rule,"Reserve A1 through A3 with 23,27,31.",planned,
+algebra-i,u01-2,,case,Unequal screen scales,Practice spans 100 to 110 and 100 to 120 grams.,planned,
+algebra-i,u01-2,,case,E7 cycle times,"Reserve 35,37,39 and 39,41,43 seconds.",planned,
+algebra-i,u01-3,,term,standard deviation,Use the population root of the mean squared distance from the mean.,planned,yes
+algebra-i,u01-3,,term,shift,Add the same amount to every observation.,planned,yes
+algebra-i,u01-3,,model,Sliding data line,"Move a whole row, then contrast positive scaling and moving one point.",planned,
+algebra-i,u01-3,,model,Squared-distance table,One entry for each observation. Take the root after averaging squares.,planned,
+algebra-i,u01-3,,routine,Predict before changing a column,Mark a distance before revealing transformed values.,planned,
+algebra-i,u01-3,,routine,Audit a spread label,"Check scale, then distances and their squared mean.",planned,
+algebra-i,u01-3,,case,Slide and double,"Practice on 91,95,99. Contrast changing only 99.",planned,
+algebra-i,u01-3,,case,E8 summary predictions,"Reserve 50,49,6,4 with addition of seven and tripling.",planned,
+algebra-i,u01-3,,case,Three balances at 86,"Practice pairs 81 and 91, two 86s, 83 and 89.",planned,
+algebra-i,u01-3,,case,E9 card stacks,"Reserve 6,10,10,14 and 2,10,10,18.",planned,
+algebra-i,u01-3,,case,Equal-area squares,Practice opposite offsets of six and return to the five-cell row.,planned,
+algebra-i,u01-3,,case,E10 measured lengths,"Reserve 2,5,5,8 centimeters.",planned,
+algebra-i,u01-3,,case,Resized plot labels,"Practice pairs 70 and 78, 82 and 98, 101 and 105.",planned,
+algebra-i,u01-3,,case,E11 times around 43,"Reserve pairs at 40 and 46 against 42,43,43,44.",planned,
+algebra-i,u01-4,,term,fence,A cutoff 1.5 interquartile ranges beyond the corresponding quartile.,planned,yes
+algebra-i,u01-4,,term,verified,Confirmed against the source record.,planned,yes
+algebra-i,u01-4,,model,Box with lower and upper fences,Locate cutoffs from hinges without changing min-to-max whiskers.,planned,
+algebra-i,u01-4,,routine,Verify before exclusion,"Check the log, distinguish a copying error and disclose the effect.",planned,
+algebra-i,u01-4,,routine,Test and revise a comparison,"Choose a question and assumption, draw, compare, check raw observations and bound the claim.",planned,
+algebra-i,u01-4,,case,Two practice logs,Hinges 101 and 107. Confirmed 90 and miscopied 91.,planned,
+algebra-i,u01-4,,case,E12 verified count,"Reserve 9,10,10,11,11,12,12,41 and the omission comparison.",planned,
+algebra-i,u01-4,,case,Puzzle score comparison,Practice symmetric scores around 114 and 115 points.,planned,
+algebra-i,u01-4,,case,E13 copying times,Reserve reversed center rankings with means 62 and 64 seconds.,planned,
+algebra-i,u01-4,,case,Trial scores,"Practice A 60,64,68,72 and B 48,60,72,84.",planned,
+algebra-i,u01-4,,case,E14 strip construction,"Retained only. 14,16,16,18,18,20,20,22 centimeters. Revise on day 15.",planned,
+algebra-i,u01-5,,case,Tile tick critique,"Practice 38,39,47. Fix unequal units.",planned,
+algebra-i,u01-5,,case,E15 batch comparison,"Retained model. Use E14 as A and 14,14,14,16,16,18,18,34 as B.",planned,
+algebra-i,u01-5,,case,Assessment bead counts,Reserve display choice and cycle lists centered at 28 with a verified replacement of 52.,planned,
+algebra-i,u01-5,,case,Nearest rack retry,"Reserve 30,32,32,34,34,36,36,58 for one independent repair.",planned,
+algebra-i,u01-5,,case,Next readiness rays,Day 17 only. Two-step inequalities with endpoints 6 and negative 4.,planned,
+algebra-i,u01-5,,routine,Private correction and fresh retry,"Sort by one priority, repair in four groups and verify one component independently.",planned,
+algebra-i,u02-1,,term,estimate,"review of math-grade-5 u01-4 day 12 [estimate]. First give a close number quickly, then check the event total.",planned,no
+algebra-i,u02-1,,term,equation,review of math-kindergarten u04-4 day 78 [equation]. Read the equality in either direction.,planned,no
+algebra-i,u02-1,,term,expression,review of math-grade-5 u01-2 day 6 [expression]. An expression gives a value without an equal sign.,planned,no
+algebra-i,u02-1,,term,quantity,"review of math-grade-6 unit 2 (quantity), planned only. Identify what the event counts or measures.",planned,no
+algebra-i,u02-1,,term,unit,"review of math-grade-6 unit 3 (unit), planned only. Attach units to the banner lengths.",planned,no
+algebra-i,u02-1,,term,variable,"review of math-grade-6 unit 6 (variable), planned only. Give each letter a role and test in the original statement.",planned,no
+algebra-i,u02-1,,term,solution,"review of math-grade-6 unit 6 (solution), planned only. Give each letter a role and test in the original statement.",planned,no
+algebra-i,u02-1,,term,integer,"review of math-grade-7 unit 5 (integer), planned only. Use whole counts for attendance.",planned,no
+algebra-i,u02-1,,term,inequality,"review of math-grade-7 unit 6 (inequality), planned only. Use the day 17 evidence to select an endpoint or direction test.",planned,no
+algebra-i,u02-1,,term,boundary,"review of math-grade-7 unit 6 (boundary), planned only. Use the day 17 evidence to select an endpoint or direction test.",planned,no
+algebra-i,u02-1,,term,reverse the inequality,"review of math-grade-7 unit 6 (reverse the inequality), planned only. Use the day 17 evidence to select an endpoint or direction test.",planned,no
+algebra-i,u02-1,,term,variable on both sides,"review of math-grade-8 unit 5 (variable on both sides), planned only. Supply the equations and recover the moves by substitution.",planned,no
+algebra-i,u02-1,,term,distributive property,"review of math-grade-8 unit 5 (distributive property), planned only. Supply the equations and recover the moves by substitution.",planned,no
+algebra-i,u02-1,,term,input,"review of math-grade-8 unit 6 (input), planned only. Connect each drawing to its stroke count.",planned,no
+algebra-i,u02-1,,term,output,"review of math-grade-8 unit 6 (output), planned only. Connect each drawing to its stroke count.",planned,no
+algebra-i,u02-1,,model,function-table,"review of math-grade-8 unit 6 (function-table), planned only. Tie the square row to its count and remove the supplied table on day 21.",planned,
+algebra-i,u02-1,,routine,Notice and wonder about supplied counts,"review of algebra-i u01-1 (Notice and wonder about supplied counts), planned only. Distinguish the given guest number from a proposed spending limit.",planned,
+algebra-i,u02-1,,model,number-line,"review of algebra-i u01-1 (number-line), planned only. Reconstruct equal intervals and paired operations from the readiness work.",planned,
+algebra-i,u02-1,,model,equation-balance,"review of algebra-i u01-1 (equation-balance), planned only. Reconstruct equal intervals and paired operations from the readiness work.",planned,
+algebra-i,u02-1,,case,Next readiness rays,"review of algebra-i u01-5 (Next readiness rays), planned only. Return the two graphs on day 18 for support only.",planned,
+algebra-i,u02-1,,term,constraint,A condition limiting possible choices.,planned,yes
+algebra-i,u02-1,,term,viable,A choice that meets every condition.,planned,yes
+algebra-i,u02-1,,model,Consecutive squares with shared edges,Day 20. Count one initial upright and three new strokes per square.,planned,
+algebra-i,u02-1,,routine,Test each limit in its own column,Write a truth value for each condition before deciding whether the whole choice works.,planned,
+algebra-i,u02-1,,routine,Check in the original equation,Evaluate both sides with the proposed value. Solve different equations by equal operations.,planned,
+algebra-i,u02-1,,case,Event with 24 guests,"Day 18 hook only. Six portions per tray, eleven dollars per tray and thirteen for delivery.",planned,
+algebra-i,u02-1,,case,Two lengths for a banner,Day 19. Total 56 centimeters and a first length of at least 32.,planned,
+algebra-i,u02-1,,case,Row of joined squares,Day 20 practice. One to five squares in consecutive order.,planned,
+algebra-i,u02-1,,case,Separate fraction tests and solves,Day 21. Test fourteen with three sevenths. Solve the grouped two fifths and independent seven eighths examples.,planned,
+algebra-i,u02-1,,case,E18 smallest tray order,"Reserve fourteen guests, servings of three, nine dollars plus eight for delivery.",planned,
+algebra-i,u02-1,,case,E19 full hall and allowable attendance,Reserve 72 seats and the adult and child counts 28 and 39.,planned,
+algebra-i,u02-1,,case,E20 columns with end tiles,"Reserve rows 1, 2 and 4 with totals 7, 11 and 19.",planned,
+algebra-i,u02-1,,case,E21 proposed six,Reserve the five sixths equation with added three and total thirteen.,planned,
+algebra-i,u02-2,,term,similar,"review of math-grade-8 unit 2 (similar), planned only. Rebuild corresponding rise and run in the opening.",planned,no
+algebra-i,u02-2,,term,slope,"review of math-grade-8 unit 3 (slope), planned only. Compare equal changes and test the origin independently.",planned,no
+algebra-i,u02-2,,term,rise,"review of math-grade-8 unit 3 (rise), planned only. Compare equal changes and test the origin independently.",planned,no
+algebra-i,u02-2,,term,run,"review of math-grade-8 unit 3 (run), planned only. Compare equal changes and test the origin independently.",planned,no
+algebra-i,u02-2,,term,slope triangle,"review of math-grade-8 unit 3 (slope triangle), planned only. Compare equal changes and test the origin independently.",planned,no
+algebra-i,u02-2,,term,proportional,"review of math-grade-8 unit 3 (proportional), planned only. Compare equal changes and test the origin independently.",planned,no
+algebra-i,u02-2,,term,linear relationship,"review of math-grade-8 unit 3 (linear relationship), planned only. Compare equal changes and test the origin independently.",planned,no
+algebra-i,u02-2,,term,ordered pair,"review of math-grade-8 unit 6 (ordered pair), planned only. Check coordinates and the unique output condition.",planned,no
+algebra-i,u02-2,,term,function,"review of math-grade-8 unit 6 (function), planned only. Check coordinates and the unique output condition.",planned,no
+algebra-i,u02-2,,model,coordinate-plane,"review of math-grade-8 unit 1 (coordinate-plane), planned only. Use uniformly spaced marks on each labeled axis.",planned,
+algebra-i,u02-2,,term,graph,"review of math-grade-7 unit 6 (graph), planned only. Distinguish every permitted point from a finite sample.",planned,no
+algebra-i,u02-2,,term,solution set,"review of math-grade-7 unit 6 (solution set), planned only. Distinguish every permitted point from a finite sample.",planned,no
+algebra-i,u02-2,,term,term,"review of math-grade-6 unit 6 (term), planned only. Interpret the individual charges and rate on day 23.",planned,no
+algebra-i,u02-2,,term,coefficient,"review of math-grade-6 unit 6 (coefficient), planned only. Interpret the individual charges and rate on day 23.",planned,no
+algebra-i,u02-2,,term,factor,review of math-grade-3 u01-3 day 11 [factor]. A number multiplied by another. Attach the meaning to each factor.,planned,no
+algebra-i,u02-2,,model,equation-balance,"review of math-grade-8 unit 5 (equation-balance), planned only. Use matching changes and inverse arrows.",planned,
+algebra-i,u02-2,,term,square root,"review of math-grade-8 unit 8 (square root), planned only. Supply the square and test both signs before selecting a length.",planned,no
+algebra-i,u02-2,,term,equivalent equations,Equations with exactly the same solution set.,planned,yes
+algebra-i,u02-2,,term,justify,Give a mathematical reason establishing that a step works.,planned,yes
+algebra-i,u02-2,,term,literal equation,An equation relating quantities represented by letters.,planned,yes
+algebra-i,u02-2,,term,rearrange,Change the form while preserving the allowed solutions.,planned,yes
+algebra-i,u02-2,,term,solve for,Isolate the selected quantity using equivalent steps.,planned,yes
+algebra-i,u02-2,,term,formula,"review of math-grade-5 u01-2 day 5 [formula]. A rule linking quantities, now with a chosen target.",planned,no
+algebra-i,u02-2,,notation,±√p,"For nonnegative p record both real candidates, identical at zero.",planned,
+algebra-i,u02-2,,routine,Reverse the proposed step,"Look for a counterexample, then prove both directions with equal operations.",planned,
+algebra-i,u02-2,,routine,Separate zero before division,Decide what the original equation says when the proposed divisor vanishes.,planned,
+algebra-i,u02-2,,model,Paired operation arrows,Day 23. Match the operation across the balance and undo both arrows.,planned,
+algebra-i,u02-2,,case,Strip with two equal folds,Day 22. A six centimeter tab and two folds. Vary the total.,planned,
+algebra-i,u02-2,,case,Read a vertical gap,Day 22. Compare the required height nine with the marked seven.,planned,
+algebra-i,u02-2,,case,Bags with a label fee,Day 23. Nine dollars per bag and sixteen for labels.,planned,
+algebra-i,u02-2,,case,Double and halve both sides,Day 23. Compare 8x + 11 = 51 with its double.,planned,
+algebra-i,u02-2,,case,Distribution repair for a shifted unknown,Day 24. Three times the difference of u and eight equals 33.,planned,
+algebra-i,u02-2,,case,Grouped product and signed squares,Day 24. Demonstrate inverse operations and check both signs for 100.,planned,
+algebra-i,u02-2,,case,E22 off-line test,"Reserve twice x plus y equal to fifteen and the point (3,8).",planned,
+algebra-i,u02-2,,case,E23 rental justification,"Reserve the hourly charge of seven, fixed twelve and total 47.",planned,
+algebra-i,u02-2,,case,E24 canceled unknown,Reserve the equality between four and nine multiples of z.,planned,
+algebra-i,u02-3,,model,Addressed cell grid,"review of algebra-i u01-2 (Addressed cell grid), planned only. Copy a cargo rule down a named column.",planned,
+algebra-i,u02-3,,routine,Trace a rule and check by hand,"review of algebra-i u01-2 (Trace a rule and check by hand), planned only. Supply all cell values and axis intervals. Verify predictions independently.",planned,
+algebra-i,u02-3,,routine,Align scales before comparing,"review of algebra-i u01-2 (Align scales before comparing), planned only. Supply all cell values and axis intervals. Verify predictions independently.",planned,
+algebra-i,u02-3,,term,square root,"review of algebra-i u01-3 (square root), planned only. Recover both signs and distinguish the principal value.",planned,no
+algebra-i,u02-3,,term,real number,"review of math-grade-8 unit 8 (real number), planned only. Substitute signed candidates and then apply the context.",planned,no
+algebra-i,u02-3,,term,intercept,"review of math-grade-8 unit 3 (intercept), planned only. Read the changing position in centimeters against time in seconds.",planned,no
+algebra-i,u02-3,,term,rate of change,"review of math-grade-8 unit 3 (rate of change), planned only. Read the changing position in centimeters against time in seconds.",planned,no
+algebra-i,u02-3,,term,initial value,"review of math-grade-8 unit 3 (initial value), planned only. Read the changing position in centimeters against time in seconds.",planned,no
+algebra-i,u02-3,,model,graph-of-function,"review of math-grade-8 unit 3 (graph-of-function), planned only. Relate positions to the rule on day 27 and withdraw completed grids on day 28.",planned,
+algebra-i,u02-3,,term,side length,review of math-grade-3 u02-2 day 27 [side length]. Measure distance along one edge.,planned,no
+algebra-i,u02-3,,term,quantity of interest,The quantity we want alone in the formula.,planned,yes
+algebra-i,u02-3,,term,slope-intercept form,The form y = mx + b displays the slope and vertical intercept.,planned,yes
+algebra-i,u02-3,,term,standard form,Write Ax + By = C with A and B not both zero.,planned,yes
+algebra-i,u02-3,,routine,Group before dividing,Draw one fraction bar beneath the entire difference and multiply back.,planned,
+algebra-i,u02-3,,routine,Compare candidates with physical limits,Check both signed squares before interpreting a measurement.,planned,
+algebra-i,u02-3,,routine,Choose a form for a feature,Select a form for reading a rate or finding intercepts.,planned,
+algebra-i,u02-3,,case,Supplied kinetic energy rule,"Day 25. Hold speed fixed, then isolate mass with nonzero speed. Use 54 joules and three meters per second.",planned,
+algebra-i,u02-3,,case,Grouped duration product,Day 25. Undo the outer factor before the added quantity. Check 96 with 8 and 5.,planned,
+algebra-i,u02-3,,case,Padded cargo load,Day 26. Total 154 kilograms with ten for padding and crate and box masses of twelve and eight.,planned,
+algebra-i,u02-3,,case,Shifted square and two signs,Day 26. Recover both candidates from twice a square plus eleven equal to 83.,planned,
+algebra-i,u02-3,,case,Marker crossing zero,Day 27. Begin at negative 24 centimeters and advance six centimeters per second for seven seconds.,planned,
+algebra-i,u02-3,,case,Assigned forms on blank grids,Day 28. Match a slope of three with a vertical intercept of negative twelve.,planned,
+algebra-i,u02-3,,case,E25 affine formula,Reserve the solution for b when a is 40 with multiplier seven and added five.,planned,
+algebra-i,u02-3,,case,E26 scaled square,"Reserve the positive coefficient, nonnegative side and zero coefficient with nine.",planned,
+algebra-i,u02-3,,case,E27 draining tank,Reserve 45 liters decreasing by three per minute.,planned,
+algebra-i,u02-3,,case,E28 useful form,Reserve four times x plus five times y equal to forty.,planned,
+algebra-i,u02-4,,term,system of equations,"review of math-grade-8 unit 5 (system of equations), planned only. Supply a pair, verify both constraints and retain an equation when replacing a variable.",planned,no
+algebra-i,u02-4,,term,simultaneous,"review of math-grade-8 unit 5 (simultaneous), planned only. Supply a pair, verify both constraints and retain an equation when replacing a variable.",planned,no
+algebra-i,u02-4,,term,point of intersection,"review of math-grade-8 unit 5 (point of intersection), planned only. Supply a pair, verify both constraints and retain an equation when replacing a variable.",planned,no
+algebra-i,u02-4,,term,substitution,"review of math-grade-8 unit 5 (substitution), planned only. Supply a pair, verify both constraints and retain an equation when replacing a variable.",planned,no
+algebra-i,u02-4,,term,no solution,"review of math-grade-8 unit 5 (no solution), planned only. Supply a pair, verify both constraints and retain an equation when replacing a variable.",planned,no
+algebra-i,u02-4,,term,solution of a system,One assignment that satisfies every equation together.,planned,yes
+algebra-i,u02-4,,term,intersection,The points common to both graphs.,planned,yes
+algebra-i,u02-4,,model,Two tests for one ordered pair,Day 29. Link both columns to the same crossing and remove the table on day 30.,planned,
+algebra-i,u02-4,,routine,Refine a graphical estimate,Compare readings at two scales with the exact substituted heights.,planned,
+algebra-i,u02-4,,routine,Replace and recover,Substitute an equal expression and recover the second coordinate in the retained equation.,planned,
+algebra-i,u02-4,,case,Two markers on one track,Day 29. Starts at 2 and 27 centimeters with signed rates 4 and negative 2.,planned,
+algebra-i,u02-4,,case,E29 crossing between ticks,Reserve the sum of ten and the slope of one and a half with intercept negative one.,planned,
+algebra-i,u02-4,,case,Replacement with a retained equation,"Day 30 practice. Check the separate pairs (16,8), (6,31) and (25,7).",planned,
+algebra-i,u02-4,,case,M1 perimeter verification,Reserve perimeter 34 and length eleven for the mid-unit assessment.,planned,
+algebra-i,u02-4,,case,M2 membership comparison,Reserve same input two and heights six and five for the equation with total eighteen.,planned,
+algebra-i,u02-4,,case,M3 simultaneous graph check,"Reserve the crossing (3,5) and separate proposed point (2,6).",planned,
+algebra-i,u02-4,,case,M4 coefficient cases,Reserve the three quarters equation and the exceptional parameter case with total nineteen.,planned,
+algebra-i,u02-5,,term,system of equations,"review of math-grade-8 unit 5 [system of equations], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,simultaneous,"review of math-grade-8 unit 5 [simultaneous], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,point of intersection,"review of math-grade-8 unit 5 [point of intersection], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,substitution,"review of math-grade-8 unit 5 [substitution], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,no solution,"review of math-grade-8 unit 5 [no solution], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,one solution,"review of math-grade-8 unit 5 [one solution], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,infinitely many solutions,"review of math-grade-8 unit 5 [infinitely many solutions], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,parallel lines,"review of math-grade-8 unit 5 [parallel lines], planned only. Reconstruct the two equalities and check the common pairs on days 31 to 34.",planned,no
+algebra-i,u02-5,,term,slope,"review of math-grade-8 unit 3 [slope], planned only. Compare a fixed gap with two lines that coincide.",planned,no
+algebra-i,u02-5,,term,intercept,"review of math-grade-8 unit 3 [intercept], planned only. Compare a fixed gap with two lines that coincide.",planned,no
+algebra-i,u02-5,,model,coordinate-plane,"review of math-grade-8 unit 1 [coordinate-plane], planned only. Draw the retained and replaced lines on the same axes.",planned,
+algebra-i,u02-5,,model,equation-balance,"review of math-grade-8 unit 5 [equation-balance], planned only. Stack the equal quantities on two paper strips before subtracting.",planned,
+algebra-i,u02-5,,routine,Replace and recover,"review of algebra-i u02-4 [Replace and recover], planned only. Use the retained row to obtain both coordinates.",planned,
+algebra-i,u02-5,,model,Paired operation arrows,"review of algebra-i u02-2 [Paired operation arrows], planned only. Show every product in the replacement, then remove the arrows.",planned,
+algebra-i,u02-5,,term,solution of a system,"review of algebra-i u02-4 [solution of a system], planned only. Check the same values in both originals.",planned,no
+algebra-i,u02-6,,term,boundary,"review of math-grade-7 unit 6 [boundary], planned only. Show the order comparison and check inclusion with a new number line.",planned,no
+algebra-i,u02-6,,term,inequality,"review of math-grade-7 unit 6 [inequality], planned only. Show the order comparison and check inclusion with a new number line.",planned,no
+algebra-i,u02-6,,term,solution set,"review of math-grade-7 unit 6 [solution set], planned only. Show the order comparison and check inclusion with a new number line.",planned,no
+algebra-i,u02-6,,term,reverse the inequality,"review of math-grade-7 unit 6 [reverse the inequality], planned only. Show the order comparison and check inclusion with a new number line.",planned,no
+algebra-i,u02-6,,term,coefficient,"review of math-grade-6 unit 6 [coefficient], planned only. Decide its sign before division.",planned,no
+algebra-i,u02-6,,model,number-line,"review of algebra-i u01-1 [number-line], planned only. Supply equal intervals on the day 36 strip.",planned,
+algebra-i,u02-6,,case,Next readiness rays,"review of algebra-i u01-5 [Next readiness rays], planned only. Use only the prior diagnosis on day 35. Supply a new comparison if absent.",planned,
+algebra-i,u02-6,,routine,Test each limit in its own column,"review of algebra-i u02-1 [Test each limit in its own column], planned only. Test the count restriction separately from the resource limit.",planned,
+algebra-i,u02-6,,routine,Separate zero before division,"review of algebra-i u02-2 [Separate zero before division], planned only. Evaluate the constant comparison first.",planned,
+algebra-i,u02-6,,term,constraint,"review of algebra-i u02-1 [constraint], planned only. Define the units and test admissibility in the ink problem.",planned,no
+algebra-i,u02-6,,term,viable,"review of algebra-i u02-1 [viable], planned only. Define the units and test admissibility in the ink problem.",planned,no
+algebra-i,u02-6,,term,quantity,"review of algebra-i u02-1 [quantity], planned only. Define the units and test admissibility in the ink problem.",planned,no
+algebra-i,u02-6,,term,variable,"review of algebra-i u02-1 [variable], planned only. Define the units and test admissibility in the ink problem.",planned,no
+algebra-i,u02-7,,model,number-line,"review of algebra-i u01-1 [number-line], planned only. Extend each allowed horizontal coordinate to every height.",planned,
+algebra-i,u02-7,,routine,Align scales before comparing,"review of algebra-i u01-2 [Align scales before comparing], planned only. Align origins and check both tick sizes before overlaying regions.",planned,
+algebra-i,u02-7,,model,coordinate-plane,"review of math-grade-8 unit 1 [coordinate-plane], planned only. Supply the axes and test marks on a common scale.",planned,
+algebra-i,u02-7,,term,vertical line,"review of math-grade-8 unit 3 [vertical line], planned only. Fix one coordinate and vary the other.",planned,no
+algebra-i,u02-7,,term,horizontal line,"review of math-grade-8 unit 3 [horizontal line], planned only. Fix one coordinate and vary the other.",planned,no
+algebra-i,u02-7,,term,ordered pair,"review of math-grade-8 unit 6 [ordered pair], planned only. Read the horizontal value first and test both coordinates together.",planned,no
+algebra-i,u02-7,,routine,Test each limit in its own column,"review of algebra-i u02-1 [Test each limit in its own column], planned only. Require two true entries before keeping the point.",planned,
+algebra-i,u02-7,,term,intersection,"review of algebra-i u02-4 [intersection], planned only. Read all points common to two regions.",planned,no
+algebra-i,u02-8,,routine,Test and revise a comparison,"review of algebra-i u01-4 [Test and revise a comparison], planned only. Supply the decision criteria and require a fresh test after a change.",planned,
+algebra-i,u02-8,,routine,Private correction and fresh retry,"review of algebra-i u01-5 [Private correction and fresh retry], planned only. Return a single priority and verify the corresponding component.",planned,
+algebra-i,u02-8,,routine,Refine a graphical estimate,"review of algebra-i u02-4 [Refine a graphical estimate], planned only. Use the tick intervals to judge how close an estimate is.",planned,
+algebra-i,u02-8,,term,viable,"review of algebra-i u02-1 [viable], planned only. Require all limits at once.",planned,no
+algebra-i,u02-8,,term,constraint,"review of algebra-i u02-1 [constraint], planned only. Require all limits at once.",planned,no
+algebra-i,u02-8,,term,line of fit,"review of math-grade-8 unit 4 [line of fit], planned only. Provide the prediction rule directly on day 46. No fitting required.",planned,no
+algebra-i,u02-8,,term,initial value,"review of math-grade-8 unit 3 [initial value], planned only. Use the starting amount and amount per day in the mural fund.",planned,no
+algebra-i,u02-8,,term,rate of change,"review of math-grade-8 unit 3 [rate of change], planned only. Use the starting amount and amount per day in the mural fund.",planned,no
+algebra-i,u02-8,,term,square root,"review of math-grade-8 unit 8 [square root], planned only. Check the two signed values before deciding what can be a length.",planned,no
+algebra-i,u02-8,,model,coordinate-plane,"review of math-grade-8 unit 1 [coordinate-plane], planned only. Students make labeled axes and choose a scale for the crossing.",planned,
+algebra-i,u02-5,,term,elimination,Combine equations so one variable has coefficient zero.,planned,yes
+algebra-i,u02-5,,term,equivalent systems,Exactly the same ordered pairs solve both systems.,planned,yes
+algebra-i,u02-5,,term,inconsistent system,No pair satisfies both equations.,planned,yes
+algebra-i,u02-5,,term,dependent system,Here the two linear equations describe the same line.,planned,yes
+algebra-i,u02-5,,term,coincident lines,Every point on either line lies on the other.,planned,yes
+algebra-i,u02-5,,notation,E1 and E2,Labels for the first and second equations in a replacement.,planned,
+algebra-i,u02-5,,routine,Keep one equality and undo the change,"Show what old solutions satisfy, then recover the missing equality at any new solution.",planned,
+algebra-i,u02-5,,model,Stacked equation strips,Day 31. Line up the two sides and mark the retained row before removing equal groups.,planned,
+algebra-i,u02-5,,case,Mid-unit private retries,"Day 31 uses the point (9,22). Day 32 separates grouping, membership and zero checks.",planned,
+algebra-i,u02-5,,case,Two equal y groups,"Day 31. Totals 26 and 56 intersect at (10,8). Compare ordinary sum, difference and four copies.",planned,
+algebra-i,u02-5,,case,Combined strip orders,Day 32. Two strip lengths of 10 and 13 centimeters give orders of 23 and 95 centimeters.,planned,
+algebra-i,u02-5,,case,Three copies to cancel y,"Day 33. Use (8,3) for totals 41 and 29. Combined total 152.",planned,
+algebra-i,u02-5,,case,Sliding intercept,Day 34. Hold slope negative three and move the vertical intercept from eleven to sixteen.,planned,
+algebra-i,u02-5,,case,E31 prescribed sum,"Reserve totals 17 and 8 and the common pair (5,7).",planned,
+algebra-i,u02-5,,case,E32 directed difference,"Reserve totals 18 and 9 and the recovery proof at (6,3).",planned,
+algebra-i,u02-5,,case,E33 independent x cancellation,"Reserve totals 27 and 15 with common pair (5,3).",planned,
+algebra-i,u02-5,,case,E34 common first line,"Reserve slope two, intercept three and the two symbolic classifications.",planned,
+algebra-i,u02-6,,term,strict inequality,The two sides cannot be equal for a solution.,planned,yes
+algebra-i,u02-6,,term,linear inequality,Compare linear expressions using an order symbol.,planned,yes
+algebra-i,u02-6,,routine,Compare the two sides of an endpoint,Decide equality separately. Test a value on each side in the original statement.,planned,
+algebra-i,u02-6,,routine,Sort the coefficient by sign,"Handle positive, negative and zero separately before solving.",planned,
+algebra-i,u02-6,,model,Reflected number line,"Day 36. Reflect through zero, then scale distances by a positive factor.",planned,
+algebra-i,u02-6,,case,Ink for complete prints,Day 35. Seven milliliters per print from 86 allow zero through twelve.,planned,
+algebra-i,u02-6,,case,Remaining cord,"Day 36. Begin at 38 centimeters, lose three per cut and keep more than fourteen.",planned,
+algebra-i,u02-6,,case,Zero threshold comparison,Day 36. Use ax at least zero and contrast the false strict zero case.,planned,
+algebra-i,u02-6,,case,Opposite fifths,Day 37. Compare positive and negative three fifths against 21. Also check a seven eighths equality.,planned,
+algebra-i,u02-6,,case,Full lengths from a roll,Day 37. Twenty-two meters yield fourteen full lengths of one and a half meters.,planned,
+algebra-i,u02-6,,case,E35 training and setup,"Reserve minimum 20, overhead 15 and capacity 60 minutes with proposed 40 and 48.",planned,
+algebra-i,u02-6,,case,E36 negative multiple,Reserve negative four times x at least 28. Require two tests and a closed ray.,planned,
+algebra-i,u02-6,,case,E37 retained club constraint E9,"Reserve room 19 dollars, kits 6.50 dollars, budget 91 dollars and the strict parameter task. Revise day 38.",planned,
+algebra-i,u02-7,,term,half-plane,"One side of a straight line in the plane, with the boundary included for a non-strict inequality.",planned,yes
+algebra-i,u02-7,,term,boundary line,The points where the two expressions have equal values.,planned,yes
+algebra-i,u02-7,,term,dashed,A broken stroke means equality fails.,planned,yes
+algebra-i,u02-7,,term,solid,"For a boundary stroke, an unbroken line means equality is allowed by that inequality.",planned,yes
+algebra-i,u02-7,,term,solution region,The part of the plane that meets all the stated conditions.,planned,yes
+algebra-i,u02-7,,term,system of inequalities,The same values must satisfy every inequality together.,planned,yes
+algebra-i,u02-7,,term,test point,Substitute both coordinates to decide if that point belongs.,planned,yes
+algebra-i,u02-7,,model,Overlapping hatch patterns,Day 41. Use separate pencil directions for the two half-planes and retain only their overlap.,planned,
+algebra-i,u02-7,,routine,Test the edge and the side separately,Use equality to decide the stroke and an off-line point for the side.,planned,
+algebra-i,u02-7,,case,Extend the number line vertically,"Day 38. Use x below negative two, then compare two strokes at height seven and tilt the boundary.",planned,
+algebra-i,u02-7,,case,Signs and flags,Day 39. Require at least twice as many signs as flags. Exclude partial objects.,planned,
+algebra-i,u02-7,,case,Four strokes and sides,Day 40. Four regions share slope negative two and intercept eleven. Draw a separate line of slope three.,planned,
+algebra-i,u02-7,,case,Two lower limits,Day 41. Begin at horizontal coordinate negative one and height three. Then use an upper x limit of eight.,planned,
+algebra-i,u02-7,,case,Incorrect edge cards,"Day 42. Test the vertical edges at negative four and eleven, leaving the interior intact.",planned,
+algebra-i,u02-7,,case,E38 interior and boundary,"Reserve x plus twice y below nine with probes (1,3) and (3,3).",planned,
+algebra-i,u02-7,,case,E39 ticket purchases,Reserve adult and child costs five and two with budget 34 and all three pairs.,planned,
+algebra-i,u02-7,,case,E40 strips and stars,"Reserve dashed intercepts nine and three and test (1,5).",planned,
+algebra-i,u02-7,,case,E41 two heights,"Reserve the wedge ending at (6,4) with two tests at x equal to four.",planned,
+algebra-i,u02-7,,case,E42 union repair,"Reserve the rising strict edge and height six with included mistake (5,1).",planned,
+algebra-i,u02-8,,term,horizon,The span of time used to compare the options.,planned,yes
+algebra-i,u02-8,,routine,Revise one condition and retest,Keep the other constraints fixed and report the effect on the recommendation.,planned,
+algebra-i,u02-8,,model,Whole points in the overlap,Day 43. List integer heights by column and exclude the rest of the real region.,planned,
+algebra-i,u02-8,,case,Seven display spaces,Day 43. A drawing minimum of one becomes three. Keep at least two photos.,planned,
+algebra-i,u02-8,,case,Mural fund and fixed cost,Day 44 launch. Start at 36 dollars and add 12 per day toward 108.,planned,
+algebra-i,u02-8,,case,E43 whole packs,"Reserve large and small packs, four large available and 60 dollars. Revise the target from 40 to 46 pieces.",planned,
+algebra-i,u02-8,,case,E44 heating quotes,"Reserve initial prices 1200 and 2100 with rates 240 and 155, then 180. Revise on day 45. Use one record for E5, E8, E10 and E12.",planned,
+algebra-i,u02-8,,case,E1 reversible chain and sign cases,Reserve the grouped two thirds equation and letter comparison for day 45. Read E11 from the same chain.,planned,
+algebra-i,u02-8,,case,E2 cube edge branches,Reserve the weighted sum and cube surface formula on day 45.,planned,
+algebra-i,u02-8,,case,E3 graph beyond the list,"Reserve the pairs (4,2) and (1,4) with total fourteen on day 45.",planned,
+algebra-i,u02-8,,case,E4 arbitrary multiple,Reserve the system with totals thirteen and zero and the proof for all real multiples.,planned,
+algebra-i,u02-8,,case,E5 exact and classified pairs,"Reserve exact pair (4,3) and both line classifications. Read the earlier estimate once.",planned,
+algebra-i,u02-8,,case,E6 mixed wedge,"Reserve the dashed falling edge and solid rising edge with (3,4) and (2,4).",planned,
+algebra-i,u02-8,,case,E7 rule and cost parts,"Reserve (2,17) and (5,32) and the five dollar ordered and extra packs.",planned,
+algebra-i,u02-8,,case,Day 46 equality and order retries,Reserve the grouped solution eleven and the open ray above negative seven.,planned,
+algebra-i,u02-8,,case,Day 46 region and proof retries,Reserve height nine above an included rising edge and reversal by four copies.,planned,
+algebra-i,u02-8,,case,Day 46 branch and divisor retries,Reserve twice a square equal to 98 and the shifted letter product with added seventeen.,planned,
+algebra-i,u02-8,,case,Day 46 pair and rate retries,"Reserve common point (11,61) and the separate 13 dollar rate per meter.",planned,
+algebra-i,u02-8,,case,Supplied drawing prediction,Day 46 transfer only. Eight minutes predicts 24 centimeters.,planned,
+algebra-i,u03-1,,term,two-way table,"review of math-grade-8 unit 4 [two-way table], planned only. Recover both labels and the comparison group from the sort.",planned,no
+algebra-i,u03-1,,term,relative frequency,"review of math-grade-8 unit 4 [relative frequency], planned only. Recover both labels and the comparison group from the sort.",planned,no
+algebra-i,u03-1,,term,association,"review of math-grade-8 unit 4 [association], planned only. Recover both labels and the comparison group from the sort.",planned,no
+algebra-i,u03-1,,term,row,"review of math-grade-8 unit 4 [row], planned only. Recover both labels and the comparison group from the sort.",planned,no
+algebra-i,u03-1,,term,column,"review of math-grade-8 unit 4 [column], planned only. Recover both labels and the comparison group from the sort.",planned,no
+algebra-i,u03-1,,model,two-way-table,"review of math-grade-8 unit 4 [two-way-table], planned only. Link one placement to one count. Remove filled tables on day 49.",planned,
+algebra-i,u03-1,,term,categorical data,"review of algebra-i u01-1 [categorical data], planned only. Review labels and counts on the shape cards.",planned,no
+algebra-i,u03-1,,term,frequency,"review of algebra-i u01-1 [frequency], planned only. Review labels and counts on the shape cards.",planned,no
+algebra-i,u03-1,,term,tally,"review of algebra-i u01-1 [tally], planned only. Review labels and counts on the shape cards.",planned,no
+algebra-i,u03-1,,term,cell,"review of algebra-i u01-2 [cell], planned only. Locate the crossing of two labels.",planned,no
+algebra-i,u03-1,,routine,"One tally per object, then audit the tray","review of algebra-i u01-1 [One tally per object, then audit the tray], planned only. Check both totals against the pile.",planned,
+algebra-i,u03-1,,routine,Group before dividing,"review of algebra-i u02-3 [Group before dividing], planned only. Keep the whole numerator together in formula retrieval.",planned,
+algebra-i,u03-1,,term,inequality,"review of algebra-i u02-6 [inequality], planned only. Test the endpoint in the opening.",planned,no
+algebra-i,u03-1,,case,Supplied drawing prediction,"review of algebra-i u02-8 [Supplied drawing prediction], planned only. Recover the meanings of the two coordinates before the new opening equation.",planned,
+algebra-i,u03-1,,term,joint frequency,The count where two labels meet.,planned,yes
+algebra-i,u03-1,,term,marginal frequency,A count for one label across the other categories.,planned,yes
+algebra-i,u03-1,,term,joint relative frequency,The share of all records in one interior cell.,planned,yes
+algebra-i,u03-1,,term,marginal relative frequency,The share of all records with one label.,planned,yes
+algebra-i,u03-1,,term,conditional relative frequency,The share within the named group that also has the other label.,planned,yes
+algebra-i,u03-1,,term,margin,The outside row or column that holds totals.,planned,yes
+algebra-i,u03-1,,routine,Cover outside the given group,Mark the whole before forming the ratio. Switch directions without changing the cell.,planned,
+algebra-i,u03-1,,case,Twelve shape cards,"Blue 6 round and 2 square, yellow 1 round and 3 square. Hook and denominator repair.",planned,
+algebra-i,u03-1,,case,Ten shape records,"Round 4 blue and 2 yellow, square 1 blue and 3 yellow. Retrieval only.",planned,
+algebra-i,u03-1,,case,Patterned tiles,"Rows 14,21 and 21,14 for independent fraction audits.",planned,
+algebra-i,u03-1,,case,Two racks of lamps,"Rows 15,10 and 27,18. Unequal counts with equal rates.",planned,
+algebra-i,u03-1,,case,E47 book covers and text,"6,3 and 2,5. Count and explain once.",planned,
+algebra-i,u03-1,,case,E48 press quality,"18,6 and 9,7. Four annotated fractions.",planned,
+algebra-i,u03-1,,case,E49 crate damage,"8,2 and 24,16. Compare both directions.",planned,
+algebra-i,u03-2,,model,scatter-plot,"review of math-grade-8 unit 4 [scatter-plot], planned only. Rebuild points from paired values and keep each input fixed for a gap.",planned,
+algebra-i,u03-2,,term,scatter plot,"review of math-grade-8 unit 4 [scatter plot], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,positive,"review of math-grade-8 unit 4 [positive], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,negative,"review of math-grade-8 unit 4 [negative], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,linear,"review of math-grade-8 unit 4 [linear], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,nonlinear,"review of math-grade-8 unit 4 [nonlinear], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,line of fit,"review of math-grade-8 unit 4 [line of fit], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,linear model,"review of math-grade-8 unit 4 [linear model], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,term,predict,"review of math-grade-8 unit 4 [predict], planned only. Use a hand line on labeled axes before the electronic fit.",planned,no
+algebra-i,u03-2,,model,coordinate-plane,"review of algebra-i u02-8 [coordinate-plane], planned only. Mark equal intervals and both units before plotting.",planned,
+algebra-i,u03-2,,term,slope,"review of algebra-i u02-2 [slope], planned only. Read changes on the fitted line.",planned,no
+algebra-i,u03-2,,term,ordered pair,"review of algebra-i u02-2 [ordered pair], planned only. Read changes on the fitted line.",planned,no
+algebra-i,u03-2,,term,coefficient,"review of algebra-i u02-2 [coefficient], planned only. Read changes on the fitted line.",planned,no
+algebra-i,u03-2,,term,intercept,"review of algebra-i u02-3 [intercept], planned only. Decide whether zero was measured.",planned,no
+algebra-i,u03-2,,term,rate of change,"review of algebra-i u02-3 [rate of change], planned only. Decide whether zero was measured.",planned,no
+algebra-i,u03-2,,term,initial value,"review of algebra-i u02-3 [initial value], planned only. Decide whether zero was measured.",planned,no
+algebra-i,u03-2,,routine,Align scales before comparing,"review of algebra-i u02-3 [Align scales before comparing], planned only. Keep both candidates on one grid.",planned,
+algebra-i,u03-2,,routine,Check in the original equation,"review of algebra-i u02-1 [Check in the original equation], planned only. Verify a recovered input by substitution.",planned,
+algebra-i,u03-2,,model,Squared-distance table,"review of algebra-i u01-3 [Squared-distance table], planned only. Square each vertical gap before adding.",planned,
+algebra-i,u03-2,,term,line of best fit,Here the least squares line minimizes the sum of squared vertical gaps.,planned,yes
+algebra-i,u03-2,,term,linear regression,A method for fitting a line by minimizing that sum.,planned,yes
+algebra-i,u03-2,,term,residual,The observation minus its prediction at the same input.,planned,yes
+algebra-i,u03-2,,term,residual plot,Plot each input against its signed residual.,planned,yes
+algebra-i,u03-2,,term,precision,Report only detail supported by the measurements.,planned,yes
+algebra-i,u03-2,,model,Signed gaps on a zero line,Day 52. Translate the fit to zero at each input and carry the offsets. Remove arrows before the exit.,planned,
+algebra-i,u03-2,,routine,Pair the lists before fitting,"Estimate direction, check the pair order, fit with a free intercept and read the equation.",planned,
+algebra-i,u03-2,,case,Seconds and centimeters retrieval,"At 1,2,3 seconds use 4,6,7 centimeters for a hand estimate.",planned,
+algebra-i,u03-2,,case,Moving pointer,"At seconds 6 through 9 use 32,37,36,43 centimeters to demonstrate regression.",planned,
+algebra-i,u03-2,,case,Descending marker,"At seconds 11 through 14 use 33,24,27,18 centimeters. Audit paired entries.",planned,
+algebra-i,u03-2,,case,Offset gauge,"At inputs 6 through 9 read 23,24,29,30 against 2.5x + 8.",planned,
+algebra-i,u03-2,,case,E50 card count and height,"2,4,6,8 cards with heights 7,12,17,23 millimeters.",planned,
+algebra-i,u03-2,,case,E51 cart fits,"At 1,2,3 seconds use 2,5,5 centimeters. Compare with twice the time.",planned,
+algebra-i,u03-2,,case,E52 curved measurements,"At inputs 0 through 3 use 2,5,10,17 against 5x + 1.",planned,
+algebra-i,u03-3,,model,scatter-plot,"review of math-grade-8 unit 4 [scatter-plot], planned only. Inspect direction and tightness before computing.",planned,
+algebra-i,u03-3,,term,rate of change,"review of algebra-i u02-3 [rate of change], planned only. Track units separately from the unitless statistic.",planned,no
+algebra-i,u03-3,,term,intercept,"review of algebra-i u02-3 [intercept], planned only. Track units separately from the unitless statistic.",planned,no
+algebra-i,u03-3,,term,correlation coefficient,A number from −1 to 1 that summarizes direction and strength of a linear relationship.,planned,yes
+algebra-i,u03-3,,term,strong,The points follow a line closely when the magnitude of the coefficient is near one.,planned,yes
+algebra-i,u03-3,,term,weak,The linear association is weak when the coefficient is near zero.,planned,yes
+algebra-i,u03-3,,notation,r,Read the signed coefficient to hundredths. Check that the display gives r rather than its square.,planned,
+algebra-i,u03-3,,routine,Predict direction before computing r,"Check paired lists, record the electronic result and return to the cloud.",planned,
+algebra-i,u03-3,,case,Rising readings,"Inputs 11 through 14 and readings 28,31,37,40. First cohort practices only.",planned,
+algebra-i,u03-3,,case,R53 elapsed minutes,"1 through 5 with 4,4,5,9,13 centimeters. Retain the residual plot.",planned,
+algebra-i,u03-3,,case,E53 line and bend,Match the descending triple and challenge a claim about the symmetric curve.,planned,
+algebra-i,u03-3,,case,Paired lengths computation,"Reserved 1,2,3,4 with 7,9,10,14. One eligible turn per student across days 54 to 56.",planned,
+algebra-i,u03-3,,case,E54 distance remaining,Interpret −0.82 separately from −1.4t + 23 for seconds 2 through 10.,planned,
+algebra-i,u03-4,,model,scatter-plot,"review of math-grade-8 unit 4 [scatter-plot], planned only. Remove supplied axes for the strip construction.",planned,
+algebra-i,u03-4,,model,coordinate-plane,"review of algebra-i u02-8 [coordinate-plane], planned only. Build both scales independently.",planned,
+algebra-i,u03-4,,routine,Verify before exclusion,"review of algebra-i u01-4 [Verify before exclusion], planned only. Retain a surprising measurement and request a check.",planned,
+algebra-i,u03-4,,term,causation,Changing one quantity produces a change in another.,planned,yes
+algebra-i,u03-4,,term,lurking variable,A factor outside the recorded pair that may influence both quantities.,planned,yes
+algebra-i,u03-4,,routine,Trace both arrows,Name a possible common influence and compare its arrows with what was recorded.,planned,
+algebra-i,u03-4,,case,Bell and wet path,Compare timing with a possible rain explanation.,planned,
+algebra-i,u03-4,,case,Rehearsal lights and seats,Check which quantities were recorded and which were changed deliberately.,planned,
+algebra-i,u03-4,,case,E55 vans and parcel volume,Observed warehouse days with coefficient 0.90.,planned,
+algebra-i,u03-4,,case,E56 card width and strip length,"Widths 2,4,6,8,10 and lengths 11,12,18,24,25. Retain one model.",planned,
+algebra-i,u03-5,,model,two-way-table,"review of math-grade-8 unit 4 [two-way-table], planned only. Combine classification with validation on supplied records.",planned,
+algebra-i,u03-5,,model,scatter-plot,"review of math-grade-8 unit 4 [scatter-plot], planned only. Combine classification with validation on supplied records.",planned,
+algebra-i,u03-5,,routine,Test and revise a comparison,"review of algebra-i u01-4 [Test and revise a comparison], planned only. Check the held record and keep the unusual observation visible.",planned,
+algebra-i,u03-5,,routine,Verify before exclusion,"review of algebra-i u01-4 [Verify before exclusion], planned only. Check the held record and keep the unusual observation visible.",planned,
+algebra-i,u03-5,,routine,Private correction and fresh retry,"review of algebra-i u01-5 [Private correction and fresh retry], planned only. Use a new problem for the priority component.",planned,
+algebra-i,u03-5,,model,function-table,"review of algebra-i u02-1 [function-table], planned only. Compare inputs and outputs after the independent retry.",planned,
+algebra-i,u03-5,,routine,"Cover, predict and uncover",Commit the prediction before inspecting a held observation. Revise the scope of the claim.,planned,
+algebra-i,u03-5,,investigation,E57 institution comparison,Six fictional colleges and a seventh observation. Classify by size and test the visits model. Unscored.,planned,
+algebra-i,u03-5,,case,Hidden dial reading,Practice planning with a covered output.,planned,
+algebra-i,u03-5,,case,Batch sealing assessment,"A 20,10 and B 5,15. Include margins, both conditions and association.",planned,
+algebra-i,u03-5,,case,Printing seconds assessment,Interpret 0.4n + 12 over 20 to 80 pages.,planned,
+algebra-i,u03-5,,case,Two negative coefficients assessment,Compare −0.94 with −0.20 on a fresh five-point plot.,planned,
+algebra-i,u03-5,,case,Exhibit staffing assessment,Evaluate a hiring claim based on observed ticket sales.,planned,
+algebra-i,u03-5,,case,Strip precision assessment,Use the retained context to justify reporting precision at width 7.,planned,
+algebra-i,u03-5,,case,Retry L and M,"12,4 and 6,10. Construct and select one whole.",planned,
+algebra-i,u03-5,,case,Retry zero sum,"0,1,2 with 3,3,9 against 3x + 2.",planned,
+algebra-i,u03-5,,case,Retry dispatch delay,Observed order volume and delay with coefficient −0.86.,planned,
+algebra-i,u03-5,,case,Retry increasing cloud,"4,8,12 with 16,23,31. Defend the direction.",planned,
+algebra-i,u03-5,,case,Retry measured lengths,Use 1.8t + 9 for 4 to 12 seconds and the assigned limit.,planned,
