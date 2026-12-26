@@ -106,3 +106,108 @@ computer-science-grade-3,u01-1,,case,show times and reply,R2 only. Join endpoint
 computer-science-grade-3,u01-1,,case,trophy luggage tag,R3 only. Leave just the team news and trophy.,planned,
 computer-science-grade-3,u01-1,,case,pet feeder taps,R4 only. Consider repeated portions.,planned,
 computer-science-grade-3,u01-1,,case,old pool listings,R5 only. Consider unnecessary trips across town.,planned,
+computer-science-grade-3,u02-1,,term,algorithm,review of computer-science-grade-2 u02-1 [algorithm]. A plan of steps in order. Run the morning plan on day 7.,planned,yes
+computer-science-grade-3,u02-1,,term,event,review of computer-science-grade-2 u02-1 [event]. What happens to start the plan. Wait for the bell.,planned,yes
+computer-science-grade-3,u02-1,,term,step,review of computer-science-grade-2 u02-1 [step]. One action on a picture card.,planned,no
+computer-science-grade-3,u02-1,,term,order,review of computer-science-grade-2 u02-1 [order]. Follow the cards from the start to the shared last step.,planned,no
+computer-science-grade-3,u02-1,,term,repeat,review of computer-science-grade-2 u02-1 [repeat]. Do the enclosed steps again up to the given count.,planned,yes
+computer-science-grade-3,u02-1,,term,loop,review of computer-science-grade-2 u02-1 [loop]. A ring of string or a group of steps we return to.,planned,no
+computer-science-grade-3,u02-1,,term,pass,review of computer-science-grade-2 u02-1 [pass]. One trip through the entire repeat pocket.,planned,no
+computer-science-grade-3,u02-1,,term,count,review of computer-science-grade-2 u02-1 [count]. Move a counter after a complete pass.,planned,no
+computer-science-grade-3,u02-1,,term,times,"review of computer-science-grade-2 u02-1 [times]. How many complete passes to make, including the first.",planned,no
+computer-science-grade-3,u02-1,,term,start card,review of computer-science-grade-2 u02-1 [start card]. Find the event before beginning the ordered moves.,planned,no
+computer-science-grade-3,u02-1,,term,repeat pocket,review of computer-science-grade-2 u02-1 [repeat pocket]. Keep the repeated action inside its border.,planned,no
+computer-science-grade-3,u02-1,,term,run,review of computer-science-grade-2 u02-1 [run]. Do the actions as written. Contrast moving quickly.,planned,no
+computer-science-grade-3,u02-1,,term,change,review of computer-science-grade-2 u02-1 [change]. Alter a move and keep the rest.,planned,no
+computer-science-grade-3,u02-1,,term,compare,review of computer-science-grade-2 u02-1 [compare]. Check the observed moves against the predicted ones.,planned,no
+computer-science-grade-3,u02-1,,term,turn,review of computer-science-grade-2 u02-1 [turn]. Day 10. A chance to use the station.,planned,no
+computer-science-grade-3,u02-1,,term,rule,review of computer-science-grade-2 u02-1 [rule]. Use the directions that determine who starts.,planned,no
+computer-science-grade-3,u02-1,,term,fair,review of computer-science-grade-2 u02-1 [fair]. Judge who has a chance to start under a fixed rule.,planned,no
+computer-science-grade-3,u02-1,,term,equal chance,review of computer-science-grade-2 u02-1 [equal chance]. Check whether each player has the same opportunity to begin.,planned,no
+computer-science-grade-3,u02-1,,term,sequence,review of computer-science-grade-2 u03-1 [sequence]. Actions put in order. Trace the whistle game on day 8.,planned,yes
+computer-science-grade-3,u02-1,,term,signal,review of computer-science-grade-2 u03-1 [signal]. The cue the start card waits for.,planned,no
+computer-science-grade-3,u02-1,,term,quarter turn,review of computer-science-grade-2 u03-1 [quarter turn]. Turn one square corner without leaving the spot.,planned,no
+computer-science-grade-3,u02-1,,term,turn in place,review of computer-science-grade-2 u03-1 [turn in place]. Face the new direction on the same spot.,planned,no
+computer-science-grade-3,u02-1,,term,modify,review of computer-science-grade-2 u03-1 [modify]. Teacher word for a change to a working game.,planned,no
+computer-science-grade-3,u02-1,,term,debug,review of computer-science-grade-2 u03-1 [debug]. Find and fix a mistake and test the plan again.,planned,no
+computer-science-grade-3,u02-1,,term,retest,review of computer-science-grade-2 u03-1 [retest]. Try the revised game from the original start.,planned,no
+computer-science-grade-3,u02-1,,term,credit,review of computer-science-grade-2 u01-1 [credit]. Keep the author code with the work for the later build.,planned,no
+computer-science-grade-3,u02-1,,term,driver,review of computer-science-grade-3 u01-1 [driver]. planned only. Move the token during one half of a paired run.,planned,no
+computer-science-grade-3,u02-1,,term,navigator,review of computer-science-grade-3 u01-1 [navigator]. planned only. Check the move against the current card.,planned,no
+computer-science-grade-3,u02-1,,term,trace,review of computer-science-grade-3 u01-1 [trace]. planned only. Track one object or token through the questions.,planned,no
+computer-science-grade-3,u02-1,,term,predict,review of computer-science-grade-3 u01-1 [predict]. planned only. Show where each starting hand will finish before trying the game.,planned,no
+computer-science-grade-3,u02-1,,term,test,review of computer-science-grade-3 u01-1 [test]. planned only. Run the game from a specified start to see what actually happens.,planned,no
+computer-science-grade-3,u02-1,,term,fix,review of computer-science-grade-3 u01-1 [fix]. planned only. Replace a move that sent a runner the wrong way.,planned,no
+computer-science-grade-3,u02-1,,term,reset,review of computer-science-grade-3 u01-1 [reset]. planned only. Recreate the initial hand before another trial.,planned,no
+computer-science-grade-3,u02-1,,term,sort,review of computer-science-grade-3 u01-1 [sort]. planned only. Separate the three pictured objects by one question at a time.,planned,no
+computer-science-grade-3,u02-1,,term,share,review of computer-science-grade-3 u01-1 [share]. planned only. Consider who can see the invented bus trip.,planned,no
+computer-science-grade-3,u02-1,,term,click,review of computer-science-grade-3 u01-1 [click]. planned only. Choose the pictured drum to hear a beat.,planned,no
+computer-science-grade-3,u02-1,,term,input,review of computer-science-grade-3 u01-1 [input]. planned only. The drum click starts this sound trial.,planned,no
+computer-science-grade-3,u02-1,,term,output,review of computer-science-grade-3 u01-1 [output]. planned only. The beat ends the sound trial.,planned,no
+computer-science-grade-3,u02-1,,term,speaker,review of computer-science-grade-3 u01-1 [speaker]. planned only. The part that plays the drum sound.,planned,no
+computer-science-grade-3,u02-1,,term,software,review of computer-science-grade-3 u01-1 [software]. planned only. Day 8. The music program directs the device to play a beat.,planned,no
+computer-science-grade-3,u02-1,,term,program,review of computer-science-grade-3 u01-1 [program]. planned only. Supply the missing action between a drum click and the beat.,planned,no
+computer-science-grade-3,u02-1,,term,instruction,review of computer-science-grade-3 u01-1 [instruction]. planned only. The direction to play the chosen sound.,planned,no
+computer-science-grade-3,u02-1,,term,device,review of computer-science-grade-3 u01-1 [device]. planned only. Trace the beat through the pictured equipment.,planned,no
+computer-science-grade-3,u02-1,,term,network,review of computer-science-grade-3 u01-1 [network]. planned only. Follow the connected links between two classrooms.,planned,no
+computer-science-grade-3,u02-1,,term,router,review of computer-science-grade-3 u01-1 [router]. planned only. Show the transfer on the message route.,planned,no
+computer-science-grade-3,u02-1,,term,message,review of computer-science-grade-3 u01-1 [message]. planned only. Day 9. Send an invented riddle across the links.,planned,no
+computer-science-grade-3,u02-1,,term,benefit,review of computer-science-grade-3 u01-1 [benefit]. planned only. Show who gets enough time to finish at the station.,planned,no
+computer-science-grade-3,u02-1,,term,risk,review of computer-science-grade-3 u01-1 [risk]. planned only. Mark a rule that could leave someone without enough time.,planned,no
+computer-science-grade-3,u02-1,,term,route,review of computer-science-grade-3 u01-1 [route]. planned only. Trace a way to the garden using the printed features.,planned,no
+computer-science-grade-3,u02-1,,term,timeline,review of computer-science-grade-1 u05-1 [timeline]. A strip that shows what came when. Mark one minute per square here.,planned,no
+computer-science-grade-3,u02-1,,term,choice,Day 7. A yes or no question picks one path.,planned,yes
+computer-science-grade-3,u02-1,,term,path,The steps for one answer. Contrast a route through the garden.,planned,yes
+computer-science-grade-3,u02-1,,term,if,Introduces the question that decides the next move.,planned,no
+computer-science-grade-3,u02-1,,term,otherwise,Use this move when the answer is no.,planned,no
+computer-science-grade-3,u02-1,,term,author code,A teacher-assigned mark identifying a pair's work without names.,planned,no
+computer-science-grade-3,u02-1,,term,time slot,The part of the station schedule set aside for one user.,planned,no
+computer-science-grade-3,u02-1,,term,step-free,A route with no stairs to climb on this map.,planned,no
+computer-science-grade-3,u02-1,,model,step-card,review of computer-science-grade-2 u02-1 [step-card]. Day 7. Follow one picture at a time. Add a question and two paths.,planned,
+computer-science-grade-3,u02-1,,model,counted repeat pocket,review of computer-science-grade-2 u02-1 [counted repeat pocket]. Keep the signal outside. Count complete taps in the game.,planned,
+computer-science-grade-3,u02-1,,model,system-diagram,review of computer-science-grade-3 u01-1 [system-diagram]. planned only. Day 8. Give children a blank middle between click and beat.,planned,
+computer-science-grade-3,u02-1,,model,network-diagram,review of computer-science-grade-3 u01-1 [network-diagram]. planned only. Day 9. Supply linked classroom endpoints for the riddle.,planned,
+computer-science-grade-3,u02-1,,model,benefit-risk-chart,review of computer-science-grade-3 u01-1 [benefit-risk-chart]. planned only. Day 10. Put one rule on each chart. Mark help and barriers for the same people.,planned,
+computer-science-grade-3,u02-1,,model,timeline,review of computer-science-grade-1 u05-1 [timeline]. Day 10. Draw two strips starting together at the bell.,planned,
+computer-science-grade-3,u02-1,,model,choice card,Day 7. The two paths join again at the outside step.,planned,
+computer-science-grade-3,u02-1,,model,sorting tree,"Day 7. Split the whole group, then split the metal group separately.",planned,
+computer-science-grade-3,u02-1,,model,garden routes,"Day 10. Compare the short stairs, marked crossing with stairs and step-free ramp.",planned,
+computer-science-grade-3,u02-1,,routine,count complete passes,review of computer-science-grade-2 u02-1 [count complete passes]. Day 7. Mark only the end of each pass.,planned,
+computer-science-grade-3,u02-1,,routine,change one card,review of computer-science-grade-2 u02-1 [change one card]. Day 8. Keep the other steps fixed during each edit.,planned,
+computer-science-grade-3,u02-1,,routine,try a partner strip,review of computer-science-grade-2 u02-1 [try a partner strip]. Day 9. Run a neighboring pair's cards without hints.,planned,
+computer-science-grade-3,u02-1,,routine,rule replay,review of computer-science-grade-2 u02-1 [rule replay]. Day 10. Repeat one setup unchanged to see who can never start.,planned,
+computer-science-grade-3,u02-1,,routine,three fairness tests,"review of computer-science-grade-2 u02-1 [three fairness tests]. Check equal chance, who misses out and whether the same player can always start.",planned,
+computer-science-grade-3,u02-1,,routine,fill the gaps,review of computer-science-grade-2 u03-1 [fill the gaps]. Cover one move on the morning strip and restore it from the plan.,planned,
+computer-science-grade-3,u02-1,,routine,driver and navigator,review of computer-science-grade-3 u01-1 [driver and navigator]. planned only. Trade moving and checking at the midpoint of each paired task.,planned,
+computer-science-grade-3,u02-1,,routine,find the first mismatch,review of computer-science-grade-3 u01-1 [find the first mismatch]. planned only. Look for the earliest unexpected move during the game.,planned,
+computer-science-grade-3,u02-1,,routine,reset and retest,review of computer-science-grade-3 u01-1 [reset and retest]. planned only. Set up both original hands again after a change.,planned,
+computer-science-grade-3,u02-1,,routine,test story,review of computer-science-grade-3 u01-1 [test story]. planned only. Connect the edit and the observed result in one brief record.,planned,
+computer-science-grade-3,u02-1,,routine,message relay,review of computer-science-grade-3 u01-1 [message relay]. planned only. Day 9. Move a token from one classroom to another along the links.,planned,
+computer-science-grade-3,u02-1,,routine,cover the unused path,"Day 7. Follow one answer, then uncover the step both paths share.",planned,
+computer-science-grade-3,u02-1,,routine,test both paths,Day 8. Use two starts giving different answers and compare the runs.,planned,
+computer-science-grade-3,u02-1,,routine,exchange and return,"Day 9. Pass coded sets one pair along, mark both trials and return for revision.",planned,
+computer-science-grade-3,u02-1,,material,choice card and cover,Day 7. Hide one action without covering the shared ending.,planned,
+computer-science-grade-3,u02-1,,material,minute squares,Day 10. Use the aligned station strips and player tokens.,planned,
+computer-science-grade-3,u02-1,,case,roadwork and shared family route,review of computer-science-grade-3 u01-1 [roadwork and shared family route]. planned only. Day 7. Recall the map sharing decision before the bus case.,planned,
+computer-science-grade-3,u02-1,,case,Play to speaker,review of computer-science-grade-3 u01-1 [Play to speaker]. planned only. Day 8. Retrieve the sound path using a different click.,planned,
+computer-science-grade-3,u02-1,,case,class news and reply,review of computer-science-grade-3 u01-1 [class news and reply]. planned only. Day 9. Retrieve a classroom link with a riddle.,planned,
+computer-science-grade-3,u02-1,,case,square drawing,review of computer-science-grade-2 u02-1 [square drawing]. Practice only. Turn after the earlier sides and stop at the last one.,planned,
+computer-science-grade-3,u02-1,,case,shared bus trip,Day 7. Limit who can see a pretend trip on the map.,planned,
+computer-science-grade-3,u02-1,,case,chime and claps,"Day 7. Open hands, clap three times and fold hands.",planned,
+computer-science-grade-3,u02-1,,case,sunny morning,Day 7. Repair the unconditional umbrella with rain and hat paths.,planned,
+computer-science-grade-3,u02-1,,case,metal key and spoon,"Day 7. Separate paper first, then use the lock question.",planned,
+computer-science-grade-3,u02-1,,case,moon envelope,E7 only. A moon sends the runner to the fold action.,planned,
+computer-science-grade-3,u02-1,,case,drum click,Day 8. Follow the sound through the music program to the speaker.,planned,
+computer-science-grade-3,u02-1,,case,whistle game,"Day 8. Face the cone, tap twice and choose by the starting hand.",planned,
+computer-science-grade-3,u02-1,,case,ferry game,E8 only. Change one path and show its effect on a bridge trial.,planned,
+computer-science-grade-3,u02-1,,case,classroom riddle,Day 9. Trace a connected message path.,planned,
+computer-science-grade-3,u02-1,,case,coded pair build,E9 only. Each author relates a change to a trial on the original set.,planned,
+computer-science-grade-3,u02-1,,case,pond and trail,E9 teacher key only. Two different landing spaces test the repaired choice.,planned,
+computer-science-grade-3,u02-1,,case,nearest goes first,Day 10 retrieval only. Fixed distances always give the same token first turn.,planned,
+computer-science-grade-3,u02-1,,case,Ash and Beck,Day 10. Compare uninterrupted arrival order with fixed slots. Save for day 24.,planned,
+computer-science-grade-3,u02-1,,case,garden visitors,Day 10. Only the ramp avoids steps. Only the longer stair route has a marked crossing.,planned,
+computer-science-grade-3,u02-1,,case,art room doors,E10 only. Compare door count with width for two carriers.,planned,
+computer-science-grade-3,u02-1,,text,station change,Day 10. Original two-sentence read-aloud in unit field 2 about the switch from line to slots.,planned,
+computer-science-grade-3,u02-1,,investigation,two starting hands,Day 8. Change a game move and check both starts against predictions.,planned,
+computer-science-grade-3,u02-1,,investigation,coded card exchange,Day 9. Test another design and repair the returned set. Keep it for day 15.,planned,
+computer-science-grade-3,u02-1,,investigation,two-rule charts,"Day 10. Keep the players fixed across two schedules, then trace routes for the same travelers.",planned,
