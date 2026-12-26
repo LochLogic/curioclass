@@ -13,4 +13,6 @@ Hold the cards on day 73, share on 74 and hide after feedback on 75. Cover befor
 
 Say “We made up these stories.” Read or sign one view at a time. Voice distress yourself. Let children pass, direct figures privately, use any language, dictate or take extra time. Enlarge or trace raised outlines. Ask about characters only. Never rate a child's feelings, conduct or vote. Leave home, health, family and culture private.
 
-For harm or risk, listen privately without probing or promising secrecy. Explain who helps next, follow the school reporting route and involve the counselor. At home follow health's disclosure steps with another trusted adult.
+If a child tells you about harm or danger, listen privately without probing or promising secrecy. Explain who helps next. At school, follow the school reporting route and involve the counselor.
+
+At home, involve another trusted adult. In the US, call the [national child abuse hotline](https://childhelphotline.org/) at 1-800-422-4453 for guidance about possible abuse. For help in an emotional crisis, call [988](tel:988).
