@@ -170,6 +170,11 @@ RETRO_SUBJ = {k: re.sub(r'-\d+$', '', k[len('retro-'):]) for k in RETRO}   # lan
 LANES.update(RETRO)
 GEN_SUBJ.update(RETRO_SUBJ)
 RETRO_BRIEF = KIT / 'retrofit.txt'
+# A second worktree of a core lane on its own courses (Lemay 2026-12-25: use the pool by a deadline). CURIO_LANE_COURSES
+# (a comma list) is that worktree's whole ladder and CURIO_LANE_BRANCH its branch; both unset: the lane as always. The
+# subject's main lane names the same courses in its SKIP file. Core lanes only: a chain lane's gate reads its next course.
+SPLIT_COURSES = [c.strip() for c in os.environ.get('CURIO_LANE_COURSES', '').split(',') if c.strip()]
+LANE_BRANCH = os.environ.get('CURIO_LANE_BRANCH', '').strip()
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
 SESSIONS = Path.home() / '.codex' / 'sessions'
 SOFT_FLOOR = float(os.environ.get('CURIO_SOFT_FLOOR', '1.0'))   # Lemay: no budget guard; no job starts at or below this % left (2 until Dec 11 23:00 MST, then 1)
@@ -353,6 +358,12 @@ class Lane:
     def __init__(self, subj):
         if subj not in LANES:
             sys.exit('no lane %r (lanes: %s)' % (subj, ', '.join(LANES)))
+        if SPLIT_COURSES:
+            bad = [c for c in SPLIT_COURSES if c not in LANES[subj]]
+            if bad or subj not in CORE_LANES or not LANE_BRANCH:
+                sys.exit('CURIO_LANE_COURSES needs a core lane, its own courses and CURIO_LANE_BRANCH (%s: %s)'
+                         % (subj, ', '.join(bad) or 'no branch, or not a core lane'))
+            LANES[subj] = SPLIT_COURSES
         self.subj = subj
         self.dir = LANES_DIR / subj
         self.dir.mkdir(parents=True, exist_ok=True)
@@ -1594,7 +1605,7 @@ class Lane:
             if code:
                 self.log('commit failed: %s' % out.strip()[:300])
                 return ''
-            push(self.log, 'lane/' + self.subj)
+            push(self.log, LANE_BRANCH or 'lane/' + self.subj)
             return git('rev-parse', '--short', 'HEAD')[1].strip()
 
     # ------------------------------------------------------------ one Codex job
