@@ -6,6 +6,10 @@ Codex works from the final reads as it goes.
 **Started 2026-12-25, 18:40 MST, uncapped** (Lemay, 2026-12-25: "Start uncapped"). No lane waits for Claude, so unread
 sections will pile up until Claude's reset; none of them count as done before their final read. The smaller subjects run too.
 
+**Deadline, 2026-12-25 21:15 MST** (Lemay): use the Codex pool by 2026-12-26 15:00 MST, since another reset is expected
+by 17:00 MST. Ten split lanes were added, one course each, on their own worktree and branch (`run-sd-split.cmd`): math 6,
+7 and 8, biology, chemistry, US History I, civics, World Geography II, English 8 and 9. Each subject's main lane skips them.
+
 ## Who does what
 
 - **Codex** writes section plans, plan data and days, reads its own section in a fresh session, and fixes it, up to 3 rounds.
