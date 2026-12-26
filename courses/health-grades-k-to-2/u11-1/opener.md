@@ -23,6 +23,6 @@ Model notice, choose, explain with the welcome step card. Offer “I see ___.”
 
 ## Private work
 
-Read or sign every line. Enlarge or trace raised outlines. Accept sketches, gaze, pointing, familiar symbols and any language. Record dictated words exactly. Keep the next prompt covered. Allow 45 seconds per dictated response plus access time in a separate supervised period. Withhold feedback until all answers are secure. Repeat the six-minute repair for later responders.
+Read or sign every line. Enlarge or trace raised outlines. Accept sketches, gaze, pointing, familiar symbols and any language. Record dictated words exactly. Keep the next prompt covered. Allow 45 seconds per dictated response plus access time in a separate supervised period. Secure all library answers before returning slips privately at morning folder time before day 54. Withhold assessment feedback and the six-minute repair until all assessment answers are secure.
 
 Keep aisles clear. Pass papers at seats. Without copies, draw one panel at a time on the board and use folded scraps. Erase between scenes.
