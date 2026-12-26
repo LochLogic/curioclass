@@ -114,3 +114,47 @@ In particular, do not restore the unit's combined sale description to E29. Do no
 - Filtered social studies ledger results show written World History I anchors in 1.1 days 1, 4 and 5 (migration, source plan, parallel timeline), 1.3 day 11 (source checks), 2.1 day 20 (perspective) and 3.2 days 35 and 36 (interpretation and claim paragraph). The “Black Death” and “pandemic” results for 6.3 are planned only, as 4.1 and 4.4 state. The older written irrigation definition does not establish delivery of the later cotton sequence. Cross-subject delivery in Algebra I and Biology cannot be verified with this ledger.
 - The [Jamaica Letter](https://cervantesvirtual.com/portales/constitucion_1812/obra-visor/doctrina-del-libertador--0/html/ff6f5f94-82b1-11df-acc7-002185ce6064_28.html) has distinct economic restrictions and officeholding passages for day 10. The [Moyn interview](https://www.magazine.columbia.edu/article/human-rights-newer-you-think) supports retaining the common English usage qualification in P5. The day 38 compact prompts and summaries total 345 words before excerpts, as u03-5.md:261 projects. Day 57’s quoted directions total 193 words before identifiers. These are text checks only.
 - Private, nongraphic testimony choices and the distinction between denial and evidence are explicit in u04-3.md:11-13,75-76,95-98,110-122. Keep these protections. Pending sensitivity work, final translations, permissions, image correctness, the last return outside each supplied boundary, actual marking pace and physical packet fit remain unverified. I inspected no day files or raw CSVs. The sources ledger and unmade materials were outside this read.
+
+## Fixes applied (2026-12-25)
+
+1. **Applied** (FIRM, unit plan). Separated the forced sale of people from crop production and trading receipts through the error model, retrieval and 3b.
+2. **Applied** (FIRM, unit plan). Filed the January 1804 generals’ pledge with its translated offline selection in field 10. Article 2 stays separate.
+3. **Applied** (FIRM, section plan). Merged paired annotation with Together and moved the five-minute model ahead of the individual five plus eight.
+4. **Applied** (FIRM, section plan). Funded distribution, contrast, revision and the new probe from explanation time. E9 stays filed.
+5. **Partly** (FIRM, unit plan). Day 37 now uses 5 + 27 + 6 + 4 + 4 + 4. Search moves to 36. Full writing pace still needs a classroom trial.
+6. **Applied** (FIRM, section plan). Allowed sealed numbered exchanges and separate supervised five plus four for adult feedback before scoring.
+7. **Applied** (FIRM, section plan). Reserved the coast and withheld the ruler panel until a student places and labels a point. Both inset comparisons remain.
+8. **Applied** (FIRM, unit plan). Replaced three trajectory answers with paired territorial outlines. Require each starting position and direction. Day 3 in days.csv and s01.md both require “Recall Louis XIV and England as the exception, then explain Peter the Great, serfdom's spread and the rise of Prussia, Poland and Sweden”.
+9. **Applied** (FIRM, unit plan). Reserved the Belgium and Holland decision. The key requires a barrier mechanism, comparison and surviving reform. Day 6 in days.csv and s01.md both require “Explain Napoleon and the conservative order of the Congress of Vienna (1815)”.
+10. **Applied** (FIRM, section plan). Modeled pending consent on an invented agreement and reserved the Senate record for E52.
+11. **Applied** (FIRM, unit plan). Either supported entry reason suffices. The sample retains both and separate service, labor and consequence evidence.
+12. **Applied** (FIRM, unit plan). Added executions, civic equality and the 1793 Convention versus 1805 emperor comparison.
+13. **Applied** (FIRM, unit plan). Completed the finance counterfactual and the 1836 boys’ limited verdict with a generalization test.
+14. **Applied** (FIRM, unit plan). Required Morel’s challenge to imperial success and the agency limit in the existing selection score.
+15. **Applied** (FIRM, section plan). Assigned one status per item. Kept component evidence diagnostic and gave central errors priority.
+16. **Applied** (FIRM, unit plan). Marked historical returns planned only. Kept the written sourcing routine and supplied route and context work.
+17. **Applied** (FIRM, section plan). Marked the unit 2 historical links planned only and supplied the cloth, trial, price, voting and argument examples.
+18. **Applied** (FIRM, unit plan). Assigned individual retrieval evidence inside repair time across units 1 to 3. Transfers stay independent.
+19. **Applied** (FIRM, section plan). Added the surviving crown versus tax consent and the access versus influence contrasts at the receiving openings.
+20. **Applied** (FIRM, section plan). Moved two rereading minutes into day 24’s opening for a 1 + 5 + 2 return.
+21. **Applied** (SOFT, section plan). E37 corrects an inspector using both scales, the constant layer, tariff aim and council choice.
+22. **Applied** (SOFT, section plan). Replaced petition fees with a growth versus distribution disagreement. Kept the assembly case unseen.
+23. **Applied** (SOFT, section plan). Withheld dated land receipts and treaty-port evidence for 5A. Students qualify their political comparison with the economic constraints.
+24. **Applied** (SOFT, section plan). Kept the partial reply on 43. Substituted a single-route challenge for ranking before E44.
+25. **Applied** (SOFT, unit plan). E54 requires a remaining risk uncertainty. Both E55 arguments use only the harbor picture. Actual recovery can remain unknown.
+26. **Applied** (SOFT, unit plan). Recast the revolution transfers as annotated judgments and moved both supporting outlines to the day 12 planning record.
+27. **Applied** (SOFT, unit plan). Separated recall, trend, judgment and contemporary name spaces under the original check numbers.
+28. **Applied** (SOFT, unit plan). Gave the industry chain, table, forecast and weighted diagram distinct evidence fields. Separated movement and vote.
+29. **Applied** (SOFT, unit plan). Split empire work into annotated comparisons, branches, provenance and labeled assessment evidence without merging scores.
+30. **Applied** (SOFT, unit plan). Consolidated war transfers and separated the mandate and genocide evidence fields.
+31. **Applied** (SOFT, section plan). Added ownership Shape lines pointing to the controlled 3.5 tasks.
+32. **Applied** (SOFT, section plan). Marked petition and diaspora as review. Kept the right to petition for the independent case.
+33. **Partly** (SOFT, section plan). Replaced simultaneous reading with 2 + 3 + 4 + 1. The bilingual delivery still needs timing with the prepared reading.
+34. **Applied** (SOFT, unit plan). Required relative industrial advantage on E18 and carried the organizer contrast and consequence into day 19. Day 18 in days.csv and s02.md both require “Explain how industry spread to Europe, the United States and Meiji Japan and shifted the balance of power”.
+35. **Applied** (SOFT, section plan). Reserved ten seconds per desk including movement and the first partner minute for every writer’s revision.
+36. **Partly** (SOFT, unit plan). Allocated seven one-minute responses and two 2.5-minute responses with prepared fields. Full slow-writer testing remains.
+37. **Applied** (SOFT, section plan). Kept one E9 status with separate time horizons and two 50-minute marking blocks before the private cue.
+38. **Applied** (SOFT, section plan). Moved process reflection to the last five parallel minutes. E26 now corrects the newspaper with two details.
+39. **Applied** (SOFT, unit plan). Named the Huexotzinco Nahua legal challenge and distinguished Mexica preparations from Soconusco’s documented regional tribute. No identity inferred for producers.
+40. **Applied** (SOFT, unit plan). Required a named movement’s governing problem and audience limit. Added a leader and region check before release. Day 10 in days.csv and s01.md both require “Explain Latin American independence (Hidalgo and Morelos, Bolivar, San Martin), with Bolivar's Jamaica Letter as a source”.
+41. **Applied** (SOFT, section plan). Limited two-paper returns to day 54. Writers retain the appraisal. E55 returns on 56 and E56 with its cue on 58.
