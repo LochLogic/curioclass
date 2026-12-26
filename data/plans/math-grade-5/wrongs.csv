@@ -1286,7 +1286,6 @@ s09-P2c,Two dots mean 2 liters.,,,G,Counts plot marks as the total measured quan
 s09-P2d,Four marks mean 4 liters.,,,G,Counts plot marks as the total measured quantity.
 s09-P2e,"Four dots mean 4 liters, hence 1 liter each.",,,G,Counts plot marks as the total measured quantity.
 s09-M1a,"7,040",1408*(2+3),7040,K,Leaves the tens partial product in the ones position.
-s09-M1b,"14,616 by placing twenty tens as twenty ones.",609*(4+20),14616,K,Leaves the tens partial product in the ones position.
 s09-S1a,All products must be larger.,,,H,Believes multiplication always increases a positive quantity.
 s09-S1b1,Every factor adds copies.,,,H,Believes multiplication always increases a positive quantity.
 s09-S1b2,Zero grows when doubled.,,,J,Says multiplying zero by a factor above one makes zero larger.
@@ -1371,3 +1370,16 @@ s09-P130-5,Both always increase it,,,J,Ignores a zero start.
 s09-P120-7,3/9 for (a),F(1+2;9),1/3,B,Treats two thirds as two ninths.
 s09-P120-8,10/16,F(13-3;16),5/8,B,Treats three eighths as three sixteenths.
 s09-P121-7,Only the first works,,,L,Treats a smaller count as a requirement.
+s09-P122-7,3 5/12 for (a),3+F(8-3;12),41/12,C,Reverses the fractional subtraction.
+s09-P123-7,4 3/10 liters,F(7;2)+F(4;5),43/10,x,Adds the gain to the end amount.
+s09-P124-7,4/10 for (a),F(1+3;6+4),2/5,A,Adds both denominators.
+s09-P125-8,5 liters after the fifth mark,5,5,G,Counts marks as liters.
+s09-P127-8,3/6 for the tape with 9 boxes,F(9-6;6),1/2,x,Counts only the boxes past one copy.
+s09-P127-9,7/3 for the tape of three squares,F(7;3),7/3,x,Compares the copy with the new tape.
+s09-P128-7,Greater than 5/7,,,H,Assumes any multiplication enlarges.
+s09-P128-8,(3/7) × (1/2),F(3;7),3/7,x,Labels only the added part.
+s09-P129-8,17/16 is closest,,,x,Compares the added parts by their bottom numbers.
+s09-P129-9,1/2 and 2,,,x,Uses a factor below one and exactly twice.
+s09-P130-6,3/8 for (a),F(3;8),3/8,x,Uses only the added part.
+s09-P130-7,3/11 is right,F(3;11),3/11,x,Names the part taken away.
+s09-M1b,"14,616 from writing the hundreds row one place too far right.",609*(4+20),14616,x,Writes the hundreds partial product in the tens position.
