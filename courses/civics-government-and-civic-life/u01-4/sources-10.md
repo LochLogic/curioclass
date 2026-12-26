@@ -15,7 +15,7 @@ Curio Class paraphrase from a university transcript and Library of Congress acco
 
 Curio Class summary. Reference only.
 
-**10B • Congress, 1988 resolution, preamble.** Congress credited the Haudenosaunee Confederacy’s political system with influencing the union of the colonies. A preamble gives reasons for a public statement.
+**10B • Congress, 1988 resolution, preamble.** Congress said the Haudenosaunee Confederacy’s political system influenced the union of the colonies and many democratic principles in the Constitution. A preamble gives reasons for a public statement.
 
 Curio Class summary of a public domain resolution.
 
