@@ -1027,3 +1027,231 @@ geometry,u05-4,,case,Day 102 evidence: perimeter to area bound,Reserve for indep
 geometry,u05-4,,case,Day 102 evidence: tube opening and clearance,Reserve for independent evidence. Keep out of examples and practice.,planned,
 geometry,u05-4,,case,Day 102 evidence: equal groups of 840 residents,Reserve for independent evidence. Keep out of examples and practice.,planned,
 geometry,u05-4,,case,Day 102 evidence: moving prism edge with area 74,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u06-1,,term,function notation,"review of algebra-i u04-1 [function notation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,input,"review of algebra-i u04-1 [input], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,output,"review of algebra-i u04-1 [output], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,ordered pair,"review of algebra-i u04-1 [ordered pair], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,function,"review of algebra-i u04-1 [function], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,routine,Trace from each input,"review of algebra-i u04-1 [Trace from each input], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,distance,"review of math-grade-8 s08 [distance], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,right triangle,"review of math-grade-8 s08 [right triangle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,leg,"review of math-grade-8 s08 [leg], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,hypotenuse,"review of math-grade-8 s08 [hypotenuse], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,Pythagorean theorem,"review of math-grade-8 s08 [Pythagorean theorem], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,rigid transformation,"review of geometry u01-2 [rigid transformation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,translation,"review of geometry u01-2 [translation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,reflection,"review of geometry u01-2 [reflection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,image,"review of geometry u01-2 [image], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,sequence of transformations,"review of geometry u01-2 [sequence of transformations], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,horizontal stretch,"review of geometry u01-2 [horizontal stretch], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,origin,"review of geometry u01-2 [origin], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,routine,match corresponding vertices,"review of geometry u01-2 [match corresponding vertices], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,model,coordinate-plane,"review of geometry u01-2 [coordinate-plane], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,model,transformation,"review of geometry u01-2 [transformation], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,case,sliding quadrilateral and stretched slanted square,"review of geometry u01-2 [sliding quadrilateral and stretched slanted square], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,congruent,"review of geometry u02-1 [congruent], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,rigid motion,"review of geometry u02-1 [rigid motion], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,invariant,"review of geometry u02-1 [invariant], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,side-side-side,"review of geometry u02-1 [side-side-side], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,dilation,"review of geometry u03-1 [dilation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,model,center rays and a scale strip,"review of geometry u03-1 [center rays and a scale strip], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,similar,"review of geometry u03-2 [similar], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,tangent,"review of geometry u04-1 [tangent], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,model,function-table,"review of geometry u05-2 [function-table], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,square root,"review of geometry u05-2 [square root], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,circle,"review of geometry u01-1 [circle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,center,"review of geometry u01-1 [center], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,radius,"review of geometry u01-1 [radius], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,equidistant,"review of geometry u01-1 [equidistant], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,compass,"review of geometry u01-1 [compass], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,straightedge,"review of geometry u01-1 [straightedge], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,reflection,"review of geometry u01-2 [reflection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,routine,transfer a length,"review of geometry u01-1 [transfer a length], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,model,area-model,"review of geometry u05-2 [area-model], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,case,four regions for x plus 3 and a reduced parallelogram,"review of geometry u05-2 [four regions for x plus 3 and a reduced parallelogram], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,term,area scale factor,"review of geometry u05-2 [area scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,square root,"review of geometry u05-2 [square root], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,circumference,"review of geometry u05-3 [circumference], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,parabola,"review of algebra-i s06 [parabola], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,axis of symmetry,"review of algebra-i s06 [axis of symmetry], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,vertex form,"review of algebra-i s06 [vertex form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,perfect square,"review of algebra-i s07 [perfect square], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,completing the square,"review of algebra-i s07 [completing the square], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,absolute value,"review of algebra-i u04-5 [absolute value], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,vertex,"review of algebra-i u04-5 [vertex], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,routine,Check in the original equation,"review of algebra-i u04-2 [Check in the original equation], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,term,Pythagorean theorem,"review of math-grade-8 s08 [Pythagorean theorem], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,translation,"review of geometry u01-2 [translation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-3,,term,unique parallel,"review of geometry u01-3 [unique parallel], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,converse,"review of geometry u02-1 [converse], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,rise,"review of geometry u04-1 [rise], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,run,"review of geometry u04-1 [run], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,slope triangle,"review of geometry u04-1 [slope triangle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,model,graph-of-function,"review of geometry u05-4 [graph-of-function], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-3,,term,domain,"review of geometry u05-2 [domain], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,square root,"review of geometry u05-2 [square root], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,slope,"review of algebra-i u02-2 [slope], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,rearrange,"review of algebra-i u02-2 [rearrange], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,literal equation,"review of algebra-i u02-2 [literal equation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,slope-intercept form,"review of algebra-i u02-3 [slope-intercept form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,standard form,"review of algebra-i u02-3 [standard form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,intercept,"review of algebra-i u02-3 [intercept], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,system of equations,"review of algebra-i u02-4 [system of equations], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,substitution,"review of algebra-i u02-4 [substitution], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,intersection,"review of algebra-i u02-4 [intersection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,point of intersection,"review of algebra-i u02-4 [point of intersection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,solution of a system,"review of algebra-i u02-4 [solution of a system], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,routine,Replace and recover,"review of algebra-i u02-4 [Replace and recover], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-3,,term,parallel lines,"review of algebra-i u02-5 [parallel lines], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,coincident lines,"review of algebra-i u02-5 [coincident lines], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,horizontal line,"review of algebra-i u02-7 [horizontal line], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,vertical line,"review of algebra-i u02-7 [vertical line], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,vertex form,"review of algebra-i s06 [vertex form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,minimum,"review of algebra-i u04-2 [minimum], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,perpendicular,"review of math-grade-8 u02-1 [perpendicular], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,midpoint,"review of geometry u01-1 [midpoint], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,perpendicular,"review of geometry u01-1 [perpendicular], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,directed line segment,"review of geometry u01-2 [directed line segment], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,proof,"review of geometry u01-3 [proof], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,routine,proof chain,"review of geometry u01-3 [proof chain], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,routine,parallel transfer,"review of geometry u01-3 [parallel transfer], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,case,Day 25 evidence: E1 to E9 reserved forms and connected parallel proof,"review of geometry u01-3 [Day 25 evidence: E1 to E9 reserved forms and connected parallel proof], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,base angles,"review of geometry u02-1 [base angles], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,isosceles,"review of geometry u02-1 [isosceles], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,side-angle-side,"review of geometry u02-1 [side-angle-side], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,rectangle,"review of geometry u02-2 [rectangle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,parallelogram,"review of geometry u02-2 [parallelogram], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,diagonal,"review of geometry u02-2 [diagonal], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,quadrilateral,"review of geometry u02-2 [quadrilateral], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,case,UV equivalence and JKL base angles,"review of geometry u02-3 [UV equivalence and JKL base angles], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,midsegment,"review of geometry u03-1 [midsegment], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,ratio,"review of geometry u03-1 [ratio], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,dilation,"review of geometry u03-1 [dilation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,model,ratio-table,"review of geometry u03-1 [ratio-table], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,model,coordinate-plane,"review of geometry u03-1 [coordinate-plane], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,altitude,"review of geometry u03-3 [altitude], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,Pythagorean theorem,"review of geometry u03-3 [Pythagorean theorem], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,area,"review of geometry u03-3 [area], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,case,E6 five length labels and E8 TUV midpoint proof,"review of geometry u03-3 [E6 five length labels and E8 TUV midpoint proof], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,perimeter,"review of geometry u04-2 [perimeter], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,area scale factor,"review of geometry u05-2 [area scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,circumference,"review of geometry u05-3 [circumference], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,model,"review of geometry u05-4 [model], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,constraint,"review of geometry u05-4 [constraint], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,units,"review of geometry u05-4 [units], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,design,"review of geometry u05-4 [design], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,routine,Test each limit in its own column,"review of geometry u05-4 [Test each limit in its own column], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,routine,Private correction and fresh retry,"review of geometry u05-4 [Private correction and fresh retry], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,model,number-line,"review of algebra-i u04-5 [number-line], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,model,function-table,"review of algebra-i u04-7 [function-table], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,radius,"review of math-grade-8 u02-3 [radius], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,pi,"review of math-grade-7 u03-1 [pi], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,mapping,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,input point,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,output point,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,coordinate rule,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,translation rule,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,reflection rule,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-2,,term,distance formula,Day 109. Name the squared-change relationship and the fixed-radius condition.,planned,yes
+geometry,u06-2,,term,circle equation,Day 109. Name the squared-change relationship and the fixed-radius condition.,planned,yes
+geometry,u06-2,,term,focus,Day 112. Use the fixed point and the fixed line to construct equal distances.,planned,yes
+geometry,u06-2,,term,directrix,Day 112. Use the fixed point and the fixed line to construct equal distances.,planned,yes
+geometry,u06-3,,term,point-slope form,Day 114. Relate the equation to signed changes from a known point.,planned,yes
+geometry,u06-3,,term,opposite reciprocal,Day 116. Turn a direction with both components nonzero.,planned,yes
+geometry,u06-4,,term,coordinate proof,Day 119. Choose axes and justify a general claim by algebra.,planned,yes
+geometry,u06-4,,term,directed segment,Day 120. Measure a fraction from a specified endpoint.,planned,yes
+geometry,u06-4,,term,partition,Day 120. Measure a fraction from a specified endpoint.,planned,yes
+geometry,u06-4,,term,weighted average,Day 120. Measure a fraction from a specified endpoint.,planned,yes
+geometry,u06-4,,term,median,Day 121. Use median in its triangle sense and show the common point.,planned,yes
+geometry,u06-4,,term,centroid,Day 121. Use median in its triangle sense and show the common point.,planned,yes
+geometry,u06-4,,term,concurrent,Day 121. Use median in its triangle sense and show the common point.,planned,yes
+geometry,u06-1,,notation,"T(x,y) and ordered images",Days 106 and 107. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,notation,"(-y,x) and (y,-x)",Days 106 and 107. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,routine,track the intermediate point before the second motion,Days 107 and 108. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,model,signed changes on turned axes,Day 107. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,notation,(x-h)²+(y-k)²=r²,Day 109. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,model,center-to-point right triangle,Day 109. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,routine,set both binomials to zero,Days 110 and 111. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,routine,undo both added corners,Days 110 and 111. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,investigation,focus folds and the moving perpendicular foot,Day 112. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,model,crease crossing at the perpendicular through a target,Day 112. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,routine,mark the moving foot before squaring,Days 112 and 113. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,notation,y-k=m(x-h),Day 114. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,model,translated direction triangle,Days 115 and 116. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,model,turned direction triangle,Days 115 and 116. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,routine,establish the motion then use uniqueness,Days 115 and 116. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,routine,check direction and membership separately,Day 117. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,model,shared points on a circle and line,Day 118. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,routine,restore both signs before plotting,Day 118. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,model,equal steps on a directed segment,Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,notation,A+t(B-A),Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,notation,AP:PB,Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,routine,mark the start before assigning weights,Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,model,vertex and opposite midpoint weights,Day 121. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,routine,cycle the vertex labels,Day 121. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,investigation,three altitude lines in one acute triangle,Day 122. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,model,fictional coordinate parcel grid,Day 124. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,routine,test interior separation and unused area,Day 124. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,case,translated hook triangles and distance readiness repair,Day 106 practice only. Keep independent evidence separate.,planned,
+geometry,u06-1,,case,Day 106 evidence: fixed Q and a reflected endpoint,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-1,,case,triangle with equal legs at negative horizontal inputs,Day 107 practice only. Keep independent evidence separate.,planned,
+geometry,u06-1,,case,Day 107 evidence: six left and seven up before clockwise turn,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-1,,case,separate maps on one square,Day 108 practice only. Keep independent evidence separate.,planned,
+geometry,u06-1,,case,Day 108 evidence: three functions with a vertical quadrupling,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,offsets against radius ten at four negative six,Day 109 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 109 evidence: diameter on row eleven,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,one expanded square beside a factored one,Day 110 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 110 evidence: scattered trinomials with constant 73,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,one missing corner with right side eleven,Day 111 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 111 evidence: disputed point at negative fourteen negative two,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,crease to a target at seven on the horizontal axis,Day 112 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 112 evidence: two rows crossing the right-opening trace,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,an upward graph and a separate right-opening sketch,Day 113 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 113 evidence: transposed downward parabola,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,equivalent lines with intercept negative twenty-two,Day 114 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 114 evidence: detached arrow and point at negative eleven eight,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,translation with slope negative four ninths,Day 115 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 115 evidence: two arbitrary parallel rails and converse,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,counterclockwise turn of an arbitrary direction,Day 116 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 116 evidence: clockwise turn at the crossing and converse,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,test proposed perpendicular at four four,Day 117 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 117 evidence: two companions from axis intercepts,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,negative diagonal and shifted radius root thirty-two,Day 118 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 118 evidence: sliding vertical through negative nine,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,sheared parallelogram and diagonal midpoints,Day 119 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 119 evidence: rectangle corners and a common circle,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,folded descending interval eighteen to two,Day 120 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 120 evidence: seven fourths remaining from U toward V,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,median triangle with peak at two six and cyclic weights,Day 121 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 121 evidence: three piece comparisons through three seven,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,acute altitude example at five five,Day 122 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 122 evidence: right corner with equal numerical measures,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,tilted rectangle measurement and proof critique,Day 123 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 123 evidence: E6 doubled-letter proof and E8 dated evidence index,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,two separate sample map scales,Day 124 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 124 evidence: E7 fictional eight by six parcel design,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E1 paired circle tasks,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E2 unrelated focus and line pairs,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E3 two slope proofs and four applications,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E4 diagonal and two horizontal counts,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E5 directed two to three from negative three two,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E9a and E9b turn sequence and horizontal stretch,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,concurrent revision panels,Day 126 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 126 evidence: nearest point on row thirteen,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: reverse slope from eleven over six,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: equidistant vertical at eleven,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: diameter on row negative twelve,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: return from negative thirteen,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: shift recovered from a turned origin,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: thirteen squares below 470,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: radius three and triangle angles 47 and 68,Reserve for independent work. No worked example or practice may use this case.,planned,
