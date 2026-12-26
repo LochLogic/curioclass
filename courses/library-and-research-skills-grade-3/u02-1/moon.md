@@ -26,4 +26,4 @@ Made-up catalog. Match every search word to a topic word in one entry. Singular 
 | Left, reference | Start | Right, nonfiction |
 | Dictionaries and encyclopedias |   | By subject number |
 
-Use the short names in your notebook. Open the folded pages after searching.
+Use short names in your notebook. Search, then unfold.

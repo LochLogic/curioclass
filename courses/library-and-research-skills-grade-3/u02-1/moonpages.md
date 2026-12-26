@@ -10,11 +10,11 @@ teacher_note: Use one reading set only. Fold under the catalog and read aloud in
 
 **TS • Two Sides of the Moon** by Curio Class • Explanation
 
-Craters dot the far side. Both sides get about the same sunlight over time.
+Craters dot the far side. Both sides get about equal sunlight over time.
 
 **MP • Moon Palace** by Curio Class • Story
 
-A palace sang on the far side of the Moon.
+A palace sang on the far side.
 
 **MM • Moon Model** by Curio Class • Drawing
 
@@ -24,7 +24,7 @@ A plain ball stands for the Moon.
 
 **ML • Moon Log** by Curio Class • Invented log
 
-We met after lunch to sketch the Moon.
+We sketched the Moon after lunch.
 
 **MA • Moon Map** by Curio Class • Diagram
 
@@ -34,4 +34,4 @@ The near side faces Earth. The far side faces away.
 
 **MS • Moon Song** by Curio Class • Story
 
-The Moon hummed a tune for a star.
+The Moon hummed to a star.
