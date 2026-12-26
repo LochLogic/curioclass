@@ -1176,3 +1176,74 @@ s08-S1c,37.5 inches,F(375;10),37.5,E,Uses factor ten for feet and inches.
 s08-S1d,0.96 feet,F(96;100),0.96,E,Uses factor ten for feet and inches.
 s08-S1d,115.2 feet,96*F(12;10),115.2,F,Always multiplies during conversion to a larger unit.
 s08-S1f,Multiply with either count choice.,,,F,Always multiplies during conversion to a larger unit.
+s08-P110-1,Twice as much.,2*700,1400,H,Doubles instead of grouping by tens.
+s08-P110-2,1.31,F(125;100)+F(6;100),1.31,x,Adds six hundredths.
+s08-P110-3,The 6 always means six ones.,6,6,x,Ignores place.
+s08-P110-4,0.580,F(580;1000),0.58,C,Appends a zero.
+s08-P110-5,0.912 on the second row,912/1000,0.912,x,Skips a column.
+s08-P110-6,76,76,76,x,Drops the interior zero.
+s08-P110-7,0.0372,F(372;1000)/10,0.0372,x,Shifts right.
+s08-P110-8,The intervals still represent tenths.,1/10,0.1,x,Ignores the change of scale.
+s08-P111-1,5.27,5+2/10+7/100,5.27,x,Loses the hundredths placeholder.
+s08-P111-2,18 for nine tens,9*2,18,H,Doubles.
+s08-P111-3,Zero for the last rung,0,0,J,Confuses the exponent with the value.
+s08-P111-4,10,10,10,B,Counts the old zero as a new one.
+s08-P111-5,100,10*10,100,x,Stops one place early.
+s08-P111-6,0,581*0,0,J,Takes the power as zero.
+s08-P111-7,10 for a step,10,10,x,Uses the number of steps as their size.
+s08-P112-1,612 for the second row,306*2,612,G,Uses two ones instead of two tens.
+s08-P112-2,200 centimeters,2*100,200,x,Counts one strip.
+s08-P112-3,149 meters,149*100/100,149,I,Uses a hundred in place of a thousand.
+s08-P112-4,20 for the power,10*2,20,A,Uses the exponent as a multiplier.
+s08-P112-4,"8,100",810*10,8100,B,Counts the existing zero as new.
+s08-P112-5,0,0,0,J,Takes the exponent as the value.
+s08-P112-6,3.0800 centimeters,30800/10000,3.08,C,Appends zeros.
+s08-P112-7,41 meters,41*100/100,41,I,Uses a hundred.
+s08-P113-1,4.96,603/100-107/100,4.96,x,Subtracts seven hundredths instead of seven tenths.
+s08-P113-2,1.6300,16300/10000,1.63,C,Appends zeros.
+s08-P113-3,135 meters,180-45,135,D,Carries the meter label onto the centimeter count.
+s08-P113-4,"728,000 kilometers",728*1000,728000,F,Multiplies when grouping.
+s08-P113-5,0.0264 kilometer,264/10000,0.0264,x,Divides one extra time.
+s08-P113-6,572 kilometers,836-264,572,D,Loses the meter label.
+s08-P114-1,3.82,3+(132-50)/100,3.82,x,Subtracts the five tenths but omits the four hundredths in the subtrahend.
+s08-P114-2,52 kilometers,1360-1308,52,D,Gives the difference the other label.
+s08-P114-3,"1,308,000 kilometers",1308*1000,1308000,F,Always multiplies.
+s08-P114-4,"817,000 kilometers",817*1000,817000,F,Multiplies instead of grouping.
+s08-P114-4,0.817 meters,817/1000,0.817,D,Keeps the old unit.
+s08-P114-5,222 centimeters,222,222,x,Stops at the full length.
+s08-P114-6,32 kilometers,3200/100,32,I,Uses one hundred at the second step.
+s08-P114-7,136 meters,136*100/100,136,x,Stops after two shifts.
+s08-P115-1,"3,621 as the second row",1207*3,3621,G,Treats three tens as three ones.
+s08-P115-2,25 milliliters,25*100/100,25,I,Uses a hundred.
+s08-P115-3,"1,295 milliliters for the remaining part",1295,1295,x,Counts the whole bottle.
+s08-P115-4,10²,10**2,100,I,Uses a hundred.
+s08-P115-5,0.659 meters,659/1000,0.659,D,Keeps the old label.
+s08-P115-6,13 liters,1300/100,13,I,Uses a hundred.
+s08-P115-7,5.4 kilograms,540/100,5.4,I,Uses a hundred.
+s08-P115-8,"3,300 milliliters",2000+1300,3300,x,Combines the volumes.
+s08-P116-1,11 units,3+8,11,x,Counts only two sides.
+s08-P116-2,5 inches for half a foot,10/2,5,E,Uses ten intervals.
+s08-P116-3,1.56 feet,156/10/10,1.56,E,Divides by ten.
+s08-P116-4,35 inches,35/10*10,35,E,Assumes ten inches per foot.
+s08-P116-5,160 grams,16/10*100,160,I,Uses a hundred.
+s08-P116-6,5.4 feet,54/10,5.4,E,Uses ten instead of twelve.
+s08-P116-7,7.8 feet,78/10,7.8,E,Divides by ten.
+s08-P118-1,3.407,3407/1000,3.407,x,Uses the number of digits.
+s08-P118-2,20,10*2,20,A,Uses the exponent as a multiplier.
+s08-P118-2,"9,200",920*10,9200,B,Loses a place.
+s08-P118-2,0 on the bottom rung,0,0,J,Uses the exponent as the value.
+s08-P118-3,3.4070,34070/10000,3.407,C,Attaches a zero.
+s08-P118-3,80,40*2,80,H,Doubles four tens.
+s08-P118-4,0.659 meters,659/1000,0.659,D,Retains the unit.
+s08-P118-4,"817,000 kilometers",817*1000,817000,F,Always multiplies.
+s08-P118-4,160 grams,16*100/10,160,I,Uses one hundred.
+s08-P118-5,60 inches,6*10,60,E,Uses ten for feet.
+s08-P118-6,45 kilometers,4500/100,45,I,Groups by hundreds.
+s08-P118-7,100,10**2,100,x,Shifts twice.
+s08-P118-8,0.28,28/100,0.28,x,Drops a zero.
+s08-P118-9,5 inches,10/2,5,E,Uses ten inches for the foot.
+s08-P118-10,10 for the missing factor,10,10,B,Loses an existing zero.
+s08-P118-11,0.6790,6790/10000,0.679,C,Appends a zero.
+s08-P118-12,"456,000 kilometers",456*1000,456000,F,Always multiplies.
+s08-P118-13,11.4 feet,114/10,11.4,E,Uses a factor of ten.
+s08-P118-14,670 meters,67*100/10,670,I,Scales by a hundred.
