@@ -1,0 +1,44 @@
+item_id,shown,compute,value,error,note
+s01-X1,Cross land to the Arabian Sea.,,,H,Contrast with connected route through bay to ocean.
+s01-X1,Put the bay on the west coast.,,,R,Contrast with connected route through bay to ocean.
+s01-X2,Bangladesh is a capital.,,,B,Contrast with both roles of the point and the country area.
+s01-X2,"Dhaka is at 90° N, 24° E.",,,A,Contrast with both roles of the point and the country area.
+s01-X3,Everyone must farm.,,,C,Contrast with valley water to farming and homes.
+s01-X3,Both depend on identical rains.,,,I,Contrast with valley water to farming and homes.
+s01-X4,Both moves cross borders.,,,P,Contrast with urban concentration with internal and international moves.
+s01-X4,Trees prove people left to plant forests.,,,J,Contrast with urban concentration with internal and international moves.
+s01-X4,Departures cannot affect land use.,,,N,Contrast with urban concentration with internal and international moves.
+s01-X5,A grid proves one king ran every city.,,,K,Contrast with specific feature and connected inference.
+s01-X5,They cooperated. No clue needed.,,,M,Contrast with specific feature and connected inference.
+s01-X6,Use the publication year as the ancient date.,,,F,Contrast with no agreed reading.
+s01-X6,The weight alone gives both answers.,,,S,Contrast with no agreed reading.
+s01-X7,The excavator made it.,,,O,Contrast with maker of impression with clue.
+s01-X7,Finding it here proves it was pressed here.,,,E,Contrast with maker of impression with clue.
+s01-X8,Discovery proves local production.,,,E,Contrast with origin supported beyond record.
+s01-X8,The boast alone tells us everything.,,,S,Contrast with origin supported beyond record.
+s01-X9,It was organized because I say so.,,,M,Contrast with feature supporting a narrow claim.
+s01-X9,The weights identify a particular king.,,,K,Contrast with feature supporting a narrow claim.
+s01-X11,I just know.,,,M,Contrast with specific assigned panel detail connected to decision.
+s01-E1,Bay west of India.,,,R,Contrast with regional outlines.
+s01-E1,The plain is a country.,,,B,Contrast with regional outlines.
+s01-E1,The gap looks short so it must be 10 km.,,,T,Contrast with regional outlines.
+s01-E1,Label the western shore as the Ganges outlet.,,,H,Contrast with regional outlines.
+s01-E2,Karachi is the capital.,,,B,Contrast with categories.
+s01-E2,"Kathmandu lies at 85° N, 28° E.",,,A,Contrast with categories.
+s01-E2,Ignore the bar and call the gap 100 km.,,,T,Contrast with categories.
+s01-E2,Both places are places.,,,M,Contrast with categories.
+s01-E3,Climate makes everyone farm.,,,C,"Contrast with plain factors linked to settlement, capacity and economy."
+s01-E3,Both have abundant rainfall everywhere.,,,I,"Contrast with plain factors linked to settlement, capacity and economy."
+s01-E4,All growth comes from arrivals.,,,D,Contrast with worldwide redistribution.
+s01-E4,Land use stays unchanged.,,,N,Contrast with worldwide redistribution.
+s01-E4,All moves cross borders.,,,P,Contrast with worldwide redistribution.
+s01-E4,Totals prove everyone came for work.,,,J,Contrast with worldwide redistribution.
+s01-E5,The carving proves a king ran every city.,,,K,Contrast with early craft evidence and settlement.
+s01-E5,The peak covers all Indus history.,,,L,Contrast with early craft evidence and settlement.
+s01-E5,There was trade because I think so.,,,M,Contrast with early craft evidence and settlement.
+s01-E6,Modern excavators made it.,,,O,Contrast with companion support throughout.
+s01-E6,The findspot proves the workshop.,,,E,Contrast with companion support throughout.
+s01-E6,Restating X suffices.,,,S,Contrast with companion support throughout.
+s01-E6,It was made in 2010 when the report appeared.,,,F,Contrast with companion support throughout.
+s01-E6,Matching clues establish every detail.,,,Q,Contrast with companion support throughout.
+s01-X8,Reading the boast twice gives two independent clues.,,,G,Trace the repeated words back to one source.
