@@ -19,7 +19,7 @@ Say “We made up these stories for practice. You can watch or pass. You can tal
 
 Point to the portraits. A family is a group of people who belong together. A caregiver looks after a child. Different means not all alike. Respect means treating each person as someone who matters. Welcome shows you're glad someone came. Include means letting someone take part.
 
-Model notice, choose, explain with the welcome step card. Offer “I see ___.” “I could say ___.” “That helps because ___.” Trade host and listener roles. With one child, take the other role. Put the story, frames, scraps and steps away before solo work.
+Model notice, choose, explain with the welcome step card. Offer “I see ___.” “I could say ___.” “That helps because ___.” Trade host and listener roles. With one child, take the other role. Put the story, scraps and steps away before solo work.
 
 ## Private work
 

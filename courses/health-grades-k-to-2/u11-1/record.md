@@ -5,6 +5,8 @@ unit: 11.1
 stretch: 11
 version: draft 1
 credit: ours
+rows: 30
+exitlooks: 53
 ---
 
 # Private record
