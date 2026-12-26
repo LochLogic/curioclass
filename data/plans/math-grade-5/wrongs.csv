@@ -1135,3 +1135,44 @@ sC-X109d,248 is more than 3,,,DD,Compares as whole numbers.
 sC-X109d,A wrong place unit in the reason,,,BB,The wrong place unit.
 sC-X109d,7.3 for the tenth,F(73;10),7.3,JJ,The wrong digit is used.
 sC-X109d,7.24,F(724;100),7.24,FF,The last digit is dropped.
+s08-X110,It doubled.,,,H,Claims a one-place digit shift doubles its value.
+s08-X111,10 × 3,10*3,30,A,Reads an exponent as a multiplier of ten.
+s08-X111,"47,000",470*100,47000,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X111,Only three ending zeros.,,,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X112,2.4600 centimeters,F(246;100),2.46,C,Multiplies a decimal by appending zeros.
+s08-X113,"6,840 meters",F(684;10)*100,6840,F,Always multiplies during conversion to a larger unit.
+s08-X114,120 meters,92+28,120,D,Labels a computed result with the unit used before conversion.
+s08-X115,23.4 kilograms,F(2340;100),23.4,I,"Uses factor 100 where the given metric relationship is 1,000."
+s08-X116,55 inches for the longer side,F(55;10)*10,55,E,Uses factor ten for feet and inches.
+s08-X118a,40,10*4,40,A,Reads an exponent as a multiplier of ten.
+s08-X118b,"35,000",350*100,35000,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X118b,Only three zeros.,,,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X118c,7.2400,F(724;100),7.24,C,Multiplies a decimal by appending zeros.
+s08-X118d,63 meters,97-34,63,D,Labels a computed result with the unit used before conversion.
+s08-X118e,27.5 inches,275*F(10;100),27.5,E,Uses factor ten for feet and inches.
+s08-X118f,"36,500 meters",365*100,36500,F,Always multiplies during conversion to a larger unit.
+s08-X118g,16.28,814*F(2;100),16.28,H,Claims a one-place digit shift doubles its value.
+s08-X118h,57 milliliters,57*F(100;100),57,I,"Uses factor 100 where the given metric relationship is 1,000."
+s08-X118i,0,903*0,0,J,Evaluates 10^0 as zero.
+s08-M1a,46.5 meters,84-F(375;10),46.5,D,Labels a computed result with the unit used before conversion.
+s08-M1b,46.5 meters,F(465;10),46.5,D,Labels a computed result with the unit used before conversion.
+s08-M1b,0.465 centimeters,F(465;1000),0.465,D,Labels a computed result with the unit used before conversion.
+s08-M1b,"4,650 meters",465*10,4650,F,Always multiplies during conversion to a larger unit.
+s08-C1a,42.5 inches for the strip,F(425;10),42.5,E,Uses factor ten for feet and inches.
+s08-P1a,10 × 5,10*5,50,A,Reads an exponent as a multiplier of ten.
+s08-P1a,50,10*5,50,A,Reads an exponent as a multiplier of ten.
+s08-P1b,"2,300 for the first",230*10,2300,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-P1b,"4,600",230*20,4600,A,Reads an exponent as a multiplier of ten.
+s08-P1b,460,23*20,460,A,Reads an exponent as a multiplier of ten.
+s08-P1c,Both have two because the exponent is 2.,,,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-P1d,0,640*0,0,J,Evaluates 10^0 as zero.
+s08-P2a,6.3800,F(638;100),6.38,C,Multiplies a decimal by appending zeros.
+s08-P2a,6.380,F(638;100),6.38,C,Multiplies a decimal by appending zeros.
+s08-P2a,127.6,638*F(20;100),127.6,A,Reads an exponent as a multiplier of ten.
+s08-P2c,2.635,F(527;10)/20,2.635,A,Reads an exponent as a multiplier of ten.
+s08-P2e,It tells how many zeros to put on.,,,C,Multiplies a decimal by appending zeros.
+s08-S1b,"28,600 meters",286*100,28600,F,Always multiplies during conversion to a larger unit.
+s08-S1c,37.5 inches,F(375;10),37.5,E,Uses factor ten for feet and inches.
+s08-S1d,0.96 feet,F(96;100),0.96,E,Uses factor ten for feet and inches.
+s08-S1d,115.2 feet,96*F(12;10),115.2,F,Always multiplies during conversion to a larger unit.
+s08-S1f,Multiply with either count choice.,,,F,Always multiplies during conversion to a larger unit.
