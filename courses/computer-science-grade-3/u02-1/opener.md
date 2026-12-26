@@ -13,7 +13,7 @@ During day 8’s paper diagram review, remind children to carry devices with two
 
 Give each pair scrap cards and large tokens. Trace raised folds for paths. Use one notch for yes and two for no. Read each line aloud. Offer large print, drawings, home language or private dictation. The driver moves pieces. The navigator predicts and checks. Switch halfway. At home the adult takes the other role.
 
-Print morning with sort, game with square and station with garden. Copy movable lines onto scraps. Keep the sheet intact. Hide worked sets before day 9. Assign 15 codes privately. Pass sets one pair along, last to first. Return them for repair. File revised cards by code for day 15.
+Print morning with sort, game with square and station with garden. Children mark movable lines on blank scraps. Keep the sheet intact. No day needs a student device. With one shared screen show only the current model, keep trials on paper and blank it before each slip. Hide worked sets before day 9. Assign 15 codes privately. Pass sets one pair along, last to first. Return them for repair. File revised cards by code for day 15.
 
 Cover practice before each half slip. On day 9 leave only the authors’ own cards out. Read each slip exactly. Keep unfinished work private and allow completion before feedback. Return slips in folders next meeting. Clear the desks before the independent check.
 
