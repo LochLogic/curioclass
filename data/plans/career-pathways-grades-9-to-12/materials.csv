@@ -10,7 +10,7 @@ grouping line,7,7 8 9 10 11 12,closed folder,student,"grouping.md, first draft. 
 own decision,9,9 10 11 12,closed folder,student,"decision.md and two attached job.md records, first draft. Kept beside the revision and not scored.",no
 job evidence,6,6 7 8 9 10 11 12,closed folder,student,"job.md, keep the original if reused in the decision",yes 11
 shared case,8,8 9 10,closed folder,student,decision.md and job.md,no
-folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
+folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
 portfolio index,1,1 10 11 12,closed folder,student,portfolio.md,no
 Sam accounts,1,1,closed folder,student,sam.md and job.md,no
 family note,1,1,closed folder,student,family.md,no
@@ -79,7 +79,7 @@ block 3 turn 3,35,35 36 37 38 39 40 41 42,private folder,student,"Selected field
 block 3 turn 4,36,36 37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
 block 3 turn 5,37,37 38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
 block 3 turn 6,38,38 39 40 41 42,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 41
-block 3 revision,40,40 41 42,private folder,student,revision.md with marked originals.,yes 41
+block 3 revision,40,40 41 42,private folder,student,courses/career-pathways-grades-9-to-12/u02-1/revision.md with marked originals.,yes 41
 block 3 insert,41,41,private folder,student,Fresh selected questions and separate covered short key.,no
 station kit,15,15 17 18 24 26 27 33 35 36,teacher cabinet,room,"Counted coins, card, scrap, school scissors, classroom clock, trial and twist fallback.",no
 employer sheet,16,16 17 21 22 40 41,private folder,student,"Label order with written cue, revise before final score.",yes 41
@@ -93,3 +93,4 @@ metric ruler,17,17 18 26 27,field folder,student,One per architecture or interio
 ecology draw kit,18,18 27,teacher cabinet,room,"Two opaque containers and two distinguishable sets of six numbered slips. Supply two opaque folded paper pockets and twelve prepared labels for home or paper use. Mark each set 1 to 6, one red and one blue.",no
 ecology exit lists,18,18 27,covered exit,student,"Print both independently shuffled lists on each ecology order-055, one for shaded and one for open plots, each numbered 1 to 12 once. Supply the same covered order at home. Reveal only at the exit.",no
 block 2 revision,29,29 30,private folder,student,Draft on the existing turn and plan lines. Return a written cue on the problem and measure before the full revision.,no
+block 3 revision,39,39 40,private folder,student,Unscored draft on the selected piece and job study plan line. Keep written comments for revision on day 40.,no
