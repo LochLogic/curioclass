@@ -11,7 +11,7 @@ Place the attributed statement and the surviving tablet on different lines. Use 
 
 Return the day 9 slip face down before the check. Put notes away. Fold the large evidence sheet so students see A alone. Close each panel before the next. Leave X, Y and Z together. Offer enlarged copies, reading aloud or a scribe while students make each decision. Use the printed object description if the image fails. Keep Physical map comparison private until all work is in.
 
-Reserve three separate hours for marking before day 11. Return results privately. Use two seven-minute meetings during Groups. Others work in pairs on written corrections. Give one fresh panel per person after repair. Show only the matching part of Transfer examples for private checking. Students keep their panel and reflection.
+Reserve three separate hours for marking before day 11. Return results privately. Use two seven-minute meetings during Groups. Others work in pairs on written corrections. Give one fresh panel per person after repair. Show the five named Transfer examples together for two minutes. Each student reads only the one for their panel. Students keep their panel and reflection.
 
 ## Working together
 
@@ -21,7 +21,7 @@ Keep exit evidence covered until the slip. Collect both together. Give anyone wh
 
 ## Written moves for pairs
 
-Display these during Groups. Use the returned paper. Choose your assigned move and explain one correction. Switch roles. Each partner writes independently. Cover the moves before transfer.
+These are for the teacher. Display the short list on the day 11 page during Groups. Students use the returned paper. They choose the assigned move and explain one correction. They switch roles, and each partner writes independently. Cover the list before transfer.
 
 - Maps. Recheck a margin, point symbol or border. Follow the channel or lay a paper strip alongside the scale bar.
 - Regions. Connect one condition to a possible job and a place to live. Add another choice.
