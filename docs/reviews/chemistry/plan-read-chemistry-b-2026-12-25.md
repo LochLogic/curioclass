@@ -120,3 +120,62 @@ Change the unit plans at the locations in the table. Preserve the upper goals an
 - I checked review claims through filtered science ledger lookups. Written examples include grade 7 section 3.4 day 60 for the atom account, grade 7 section 2.3 day 34 for the prototype and grade 8 section 3.2 day 57 for the system boundary. I checked selected earlier goals and the course-check and readiness boundaries in the permitted days rows. Days 100 to 102 are a separate course check and response. The day 112 split matches the receiving goals on days 114 and 115.
 - Source coverage was checked against each unit’s named references and pending checks. No source rows, day pages, stock sheets or live classroom trials were reviewed. I could not verify actual equipment, readings, local approvals, later page execution or the proposed tools. No lower-layer defect was used to judge a plan.
 - The initial course gate exited 0 with zero failing chemistry lines. It reported nonzero individual exits for `index-reports` and `plan-links`. No new failing line was printed.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Recomputed the 100 g fallback as 1,254 J original, 418 J control and 2,090 J refined.
+2. Applied. Reserved two minutes for every student to demonstrate safe rolling and stopping before fraction support. Withheld dice until correct.
+3. Applied. Left remaining destinations blank on the student record. The key retains the 1,440 J account.
+4. Applied. Separated the teacher master from T2 and delayed T3 gains, flows and donor evidence.
+5. Applied. Specified matched opaque surfaces and zero transmission for the absorption ranking.
+6. Applied. Withheld the fusion product count and identities. The key alone supplies two protons.
+7. Applied. Moved worked corrections into Together and required every student to revise and file the thermal report and calculation.
+8. Applied. Combined the gap repair and both pack explanations on the retained record for every student.
+9. Applied. Integrated guided log cues into the common seven-minute comparisons and three-minute evidence decisions.
+10. Applied. Split each readiness round into five guided and five private minutes. Protected the E57 application.
+11. Applied. Replaced day 81 retrieval with LM and seven tokens. Reserved the XY system and budget.
+12. Applied. Specified an initially hotter part cooling toward the other and a fixed cooler target in both prompts.
+13. Applied. Qualified Chemistry and Biology throughout, supplied diagrams and taught separation and formation locally.
+14. Applied. Marked all four earlier sections planned only and supplied local examples and the capacity definition.
+15. Applied. Qualified Biology and Chemistry, retained the complete worked update and supplied unit checks.
+16. Applied. Qualified earlier structure and inventory work and supplied fresh drawings.
+17. Applied. Qualified the handoffs and concentration review. Corrected the graph reference to 4.3 and retained 4.1 particles.
+18. Applied. Qualified Chemistry and Biology. Retained the written grade 7 and grade 8 routines and supplied local examples.
+19. Applied. Qualified earlier model and atom returns and supplied boundary, input and cluster labels.
+20. Applied. Extended planned-only coverage to unit cancellation, energy paths, specific heat and efficiency.
+21. Applied. Budgeted twenty marking minutes on day 109. Collected and returned proposals with written advice for revision.
+22. Applied. Protected ten solo minutes on days 63 and 68 and full private revisions on days 67 and 72.
+23. Applied. Moved viewing to the hook, protected ten solo minutes on day 57 and put guided day 59 repair in Share.
+24. Applied. Unified the exposure verdicts, exhibit correction, thread argument and weather and light readiness tasks.
+25. Applied. Capped portions at 100 mL for two runs and budgeted the unequal comparison at 75 and 100 mL.
+26. Applied. Changed four day 112 bank cases and keys to incoming count, alpha parent, beta charge audit and gamma record choice.
+27. Applied. Kept board questions collective. Reserved the air versus wall test question for E57.
+28. Applied. Made E63 repair a predicted sub-step contrast and justify two feasible runs.
+29. Applied. Added a disputed subtraction claim requiring both gross gains and a matched retest.
+30. Applied. Made E110 a correction of a faulty joint population and energy exhibit.
+31. Applied. Made E66 test a zero-loss assertion with nominal opposing changes and display limits.
+32. Applied. Withheld the compression verdict and required evidence about both interventions.
+33. Applied. Used the controlled detector difference to test an equal-output prediction.
+34. Applied. Reserved the paired textile records and competing dates together, allowing individual fraction practice.
+35. Applied. Added complete annotated rate and equilibrium models. Corrected the inventory to 30 X and 12 Y including the XY groups.
+36. Applied. Replaced the false maximum with a true D versus C comparison that isolates the safety error.
+37. Applied. Named fission and fusion and completed the inventories and outward energy paths.
+38. Applied. Added private E72 and E85 cues with correction and collection before transfer. Kept both full responses.
+39. Applied. Named supervised classroom study, roster capacity, author minutes, changes and the rule for outstanding evidence.
+40. Applied. Isolated waste and equipment before cleanup and counted clearance, gear care, removal and washing with fallback.
+41. Applied. Routed missing starts to a complete-row contrast and failed updates to cell references without assigning unrelated letters.
+42. Applied. Added the day 74 unresolved-link roster and used it for targeted day 75 review.
+43. Applied. Required a separate adult sink or paper records.
+44. Applied. Separated E105 fragment and neutron recovery from E106 daughter and emission repair.
+45. Applied. Extended planned-only notes to the omitted model, energy and inventory returns and supplied the relevant labels.
+46. Applied. Assigned T1 to T3 to section 5.4 and retitled U3 and U6 for unit 5.
+47. Applied. Assigned both items to section 7.3 and retitled U3 for unit 7.
+48. Applied. Added exclusive T1 and T2 Shape reservations in the owner sections pointing to 6.3.
+49. Applied. Combined the block, wall, missing-start and boundary checks into single annotated asks.
+50. Applied. Integrated measurement, sensitivity, discrepancy, carrier, ledger and drum evidence into single records.
+51. Applied. Unified E75 to E77, E80, E82 and E83 around one qualified model or judgment apiece.
+52. Applied. Reframed both transfers, the energy critique and insulation comparison as single justified responses.
+53. Applied. Integrated the device questions, test rows, calculations, inspection, balance and retest into their respective products.
+54. Applied. Recast the two transfer tasks worth twenty points together as one recommendation and one component plan. Added the acceptance test to the corrected joint.
+55. Applied. Embedded open questions and evidence limits in the models, graph and dating derivation.
+56. Applied. Allocated 45 minutes for revisions plus 45 for 180 fresh and readiness responses before their returns.
