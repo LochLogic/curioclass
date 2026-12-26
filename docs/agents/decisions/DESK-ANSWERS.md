@@ -3033,3 +3033,9 @@ lanes", "The lanes") and ENGINES.md.
 - **Brain Breaks shelf** (Lemay, 2026-12-25: "build the container and make them live, I'll check them there"): 60 short
   classroom resets at /closet/brain-breaks/, by grade band and kind. Break Box keeps its name for now. Rules and next
   steps: SUPPLY-CLOSET-PLAN.md, Brain Breaks.
+- **What counts toward the reading limit** (Lemay, 2026-12-26: "Split long days"): only what a student must read alone.
+  Text read aloud by the teacher does not count. The limits stay as they are; a day over its limit becomes two lessons.
+  Home: LESSON-DAY.md, the student page row. Passed days are not reopened (L302).
+- **Spoken answers in K to 2 computer science** (Lemay, 2026-12-26: "Pictures, then listen"): every child answers alone in
+  pictures, the scored record, then tells a partner. The teacher privately hears any child whose picture is unclear.
+  For days where one adult cannot hear all thirty. Homes: each course's frame.md, Evidence; kit/lessons.txt 30.
