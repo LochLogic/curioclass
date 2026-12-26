@@ -1,0 +1,2 @@
+instrument,title,unit,days,mark,job,print_cannot,note
+motion-and-collision,Motion and collision replay,1.2,8,light,Compare synchronized runs after an input change.,Replay two traces in step while changing one input.,Optional specification only. Use paper overlays. Simulation cannot validate its own law.
