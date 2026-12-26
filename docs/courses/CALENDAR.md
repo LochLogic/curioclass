@@ -234,7 +234,7 @@ The weeks each course-level check falls in. A scope and sequence places its chec
 | 9 | social-and-emotional-learning-grades-9-to-12 | Grade 9 mid-year check ( week 15, Grade 9 year-end check ( week 32 | 31 |
 | 9 | world-history-i | 1, course-level check (w week 10, 2, mid-year course-level weeks 18 to 19, 3, year-end course-level week 32 | 31 |
 | 10 | computer-science-grade-10 | Course-level check, mid- week 15, Course-level check, year weeks 31 to 32 | 31 |
-| 10 | career-pathways-grades-9-to-12 | Course-level check 1, mi week 14, Course-level check 2, ye week 32 | 32 |
+| 10 | career-pathways-grades-9-to-12 | Course-level check 1, mi week 15, Course-level check 2, ye week 32 | 32 |
 | 10 | english-language-arts-grade-10 | Check 1 week 9, Check 2 week 18, Check 3 week 32 | 31 |
 | 10 | english-language-development-grades-9-to-12 | Grade 10 mid-year (week  week 17, Grade 10 year-end (week  week 32 | 32 |
 | 10 | library-and-research-skills-grades-9-to-12 | 3, grade 10 mid-year week 15, 4, grade 10 year-end week 31 | 29 |
