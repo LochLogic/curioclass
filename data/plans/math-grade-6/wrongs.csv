@@ -7,7 +7,7 @@ s01-R5,10 cm²,6+4,10,K,Adds lengths instead of multiplying.
 s01-X5,13/6 cm²,F(3;2)+F(2;3),13/6,K,Adds lengths instead of multiplying.
 s01-X6,20 square units,2*5*2,20,C,Credits one triangle with the whole product.
 s01-X7,54 cm²,9*6,54,C,Credits one triangle with the whole product.
-s01-R8,12 cm²,4*3,12,C,Credits one triangle with the whole product.
+s01-R8,42 cm²,14*3,42,C,Credits one triangle with the whole product.
 s01-X8,1.2 cm²,F(15;10)*F(8;10),1.2,C,Credits one triangle with the whole product.
 s01-X9,The outside height cannot count.,,,E,Rejects an exterior height.
 s01-X9,15 cm²,6*5/2,15,B,Uses a sloping side as height.

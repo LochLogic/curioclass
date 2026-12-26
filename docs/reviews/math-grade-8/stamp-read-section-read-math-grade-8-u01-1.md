@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: section math-grade-8 1.1
+RIPPLE: none
+
+Read the plan, every row and every piece of days 1 to 6 and worked each question and predicted wrong answer. Fixed: readiness questions R1 to R4 and exits E3, E5 and E6 were packed with labels or left the task unclear, now plain sentences. Fixed: on the Fixed elbow page the predicted wrong turn ran off the grid, so the L sits three squares to the right and both turns fit. Figures are to scale by coordinates. Day minutes add to fifty. Left as soft: E6 is full for five minutes; the family note says su hijo o hija.
+
+<!-- read-hashes {"section:math-grade-8:1.1": {"docs/courses/math-grade-8/u01-1.md": "6751970d5e3c49b5", "courses/math-grade-8/u01-1/arrow-route.md": "69e7a4665d10ce0d", "courses/math-grade-8/u01-1/bent-arms.md": "07e44f0c19206ccf", "courses/math-grade-8/u01-1/doorstop.md": "3f0eb5d61a556f72", "courses/math-grade-8/u01-1/family.md": "69dc62faffbbd0d9", "courses/math-grade-8/u01-1/fixed-elbow.md": "09553ababc5015af", "courses/math-grade-8/u01-1/fold-figures.md": "c6242a7b79f4579d", "courses/math-grade-8/u01-1/grid.md": "1dd611ada9c2f5ae", "courses/math-grade-8/u01-1/opener.md": "10167c6352f3704f", "courses/math-grade-8/u01-1/pennant.md": "23a9d634dffe33a5", "courses/math-grade-8/u01-1/puzzle.md": "b708e50c05fc2850", "courses/math-grade-8/u01-1/quadrants.md": "cf20f15eed9dff9b", "courses/math-grade-8/u01-1/readiness.md": "d5d7be4394be220b", "courses/math-grade-8/u01-1/record.md": "cf3c814656d8e841"}} -->
