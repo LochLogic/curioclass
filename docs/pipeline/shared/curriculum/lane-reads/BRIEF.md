@@ -68,6 +68,15 @@ substance; a page contradicting itself or the layers above; a ladder gap; a goal
 FAIL line of the checks. Everything else is SOFT and never fails the read: at most about 4 SOFTs a day and 6 for the
 section plan.
 
+Before you call a finding FIRM (calibrated 2026-12-26 against a Claude read of the same text, which held 2 of 8):
+- Name the line it breaks in "what is wrong": the rule, the plan line it lost, the line it contradicts or the arithmetic.
+  A finding with no such line is SOFT.
+- A lost hand-off means the layer above names the hand-off, or a page promises it, and the receiving page does not carry
+  it. A miss outside the plan's lettered errors with no repair of its own is SOFT when that student still has a repair
+  slot. When the student has no slot at all, or the plan names that repair, it is FIRM.
+- A fault that shows in several files, or in the section plan and its day, is one finding, counted once where it starts.
+- A part that cannot run in its minutes is FIRM on the short path too: show the arithmetic.
+
 ## Output
 Your last message is the whole output, in Markdown, no em dashes: {count}, each starting on its own marker line, in
 this order, with nothing before the first marker:
