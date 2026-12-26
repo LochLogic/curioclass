@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Use the given protocol and travel-time map to assign fictional non-graphic calls on paper.
 
-Map from desk to library seven minutes or hall nine. A at desk, B at library. Library to hall four. Send one to each lost-sign call within eight minutes. Protocol nearest free worker, simultaneous calls, paper only.
+Map from desk to library seven minutes or hall nine. A at desk, B at library. Library to hall four. Two lost-sign calls come at once, one at the library and one at the hall. Send one worker to each within eight minutes. Protocol: take the hall first, send the nearest free worker, paper only.
 
 Turn 4. Sketch three ideas. Join two. Record your test and compare with the limit.
 

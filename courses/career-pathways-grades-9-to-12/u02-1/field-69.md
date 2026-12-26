@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Build a paper turnaround schedule and check baggage against the case weight limit.
 
-Sketch bags then boarding. Bags take 22 minutes and boarding 24. Reveal two bags weigh 19 and 26 kg against 22 kg each. Repacking on paper adds nine minutes. Flight window 61 minutes.
+Sketch bags then boarding. Bags take 22 minutes and boarding 24. Reveal two bags weigh 17 and 26 kg against 22 kg each. Repacking on paper adds nine minutes. Flight window 61 minutes.
 
 Turn 3. Cover the reveal until your first try. Record failure, a steering habit and your changed test.
 

@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • Room J holds 10 people and Room K 12. Each block is two people. From 0, J ▮▮▮▮▮ and K ▮▮▮▮▮▮ look close, which is fair. From 8, J ▮ and K ▮▮ look doubled, which misleads. Cover the model.
+
 Use zone readings to schedule watering. Repair a misleading chart and identify a sensor limit.
 
 Moisture by zone at dawn A 27%, B 34%, C 41%. Water below 32%. First draw bars starting at 26. Reveal: teacher requires a zero baseline. One probe per zone.

@@ -11,7 +11,7 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Teacher master. Separate before distribution. Give everyone the planning strip first. After planning, assign turns by readiness and give each presenter only that turn’s private key. Copy each learner slip twice. Hold finals separately.
+Teacher master. Separate before distribution. Give everyone the planning strip first. Lay the covered keys and opening slips with each trio before class. Pencil turns on the strips by readiness during planning and confirm them as it ends. Each presenter opens only that turn’s private key, during the opening check. Copy each learner slip twice. Hold finals separately.
 
 ## Presenter planning strip
 

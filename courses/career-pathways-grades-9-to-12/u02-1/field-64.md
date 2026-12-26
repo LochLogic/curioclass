@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • “The tray is empty. We lack a receipt. Check the handoff list.” Report in the same three lines: what happened, what it means, what to do. Cover the model.
+
 Write a factual report for a nonviolent invented incident. Read staffing and training figures.
 
 First draft says red bag left by owner. Reveal witness only saw a red parcel beside the desk at noon. Duty roster lists three aides with six hours training each. Avoid identity guesses.

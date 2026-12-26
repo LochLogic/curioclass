@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • “The receipt carries a signature. We can trace the handoff. File it with the order.” This tells what happened, what it means and what to do. Cover the model.
+
 Arrange a fictional repair dispute's timeline and evidence from the documents.
 
 Bench order signed May 2. Photo shows crack May 7. Invoice bills May 9. Shop says crack came later. Contract covers cracks recorded before billing. Separate statements from records.

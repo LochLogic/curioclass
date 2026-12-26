@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • Proof takes one day, then review takes two. Booking a room takes two days alongside. The longest chain is 1 + 2 = 3 days, so a late proof moves the end and a booking one day late does not. Cover the model.
+
 Replan an event timeline after a delay on its longest chain of dependent tasks.
 
 Build chains from Monday morning. Draft two days then print three. Parallel catering takes four. Open after both by day seven end. Reveal: paper takes three extra days. Express printing saves two days.

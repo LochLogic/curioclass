@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • From the center, up, right, left ends one square above the center. Up alone ends there too. The routine drops from three moves to one. Check every required visit before counting a saving. Cover the model.
+
 Run and shorten a paper grid routine. Compare step counts for the same completed moves.
 
 From upper left of a three by three paper grid, deliver at upper right then lower right. Trial moves right left right right down down. Keep both stops. Count one square per move.

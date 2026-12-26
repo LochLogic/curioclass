@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • “The receipt carries a signature. We can trace the handoff. File it with the order.” This tells what happened, what it means and what to do. Cover the model.
+
 Price and plan a small exhibit using a materials and time sheet and an artist's statement.
 
 Three prints need $41 mounting each plus two shared hours at $26. Hall takes a flat $35. Artist writes “These prints follow one river from bank to bridge.” Choose order and price to recover costs.

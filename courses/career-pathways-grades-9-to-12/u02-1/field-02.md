@@ -11,6 +11,8 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • “The receipt carries a signature. We can trace the handoff. File it with the order.” This tells what happened, what it means and what to do. Cover the model.
+
 Rank 20 paper tickets by impact and urgency. Defend the queue and write one reply.
 
 Code in order by scope (S site, T team, I individual), then urgency (B blocked, W workaround), then arrival. Requests 1 to 20: IW TB SW IB TW SB IB IW TW SW TB IW IB TB SB IW SW TW IB SB. All ask for a missing template. A paper copy is available at reception for W. Reply to one.
