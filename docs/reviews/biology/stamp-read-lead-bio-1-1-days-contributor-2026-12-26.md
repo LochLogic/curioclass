@@ -15,7 +15,7 @@ Cold contributor read by Claude for the lead (not a final read, not signed). The
 | d002.md Exit ticket | SOFT | timing | Tearing, filing and notices came first, with no minutes. | 4 minutes for the caption, then 1 for the strip and filing. |
 | d002.md side 1 | SOFT | other | One line spilled to a second side, but the teacher is told to copy one page. | A repeated direction and a label were cut. It prints on one side. |
 | d001.md side 1 | SOFT | content | P1-4 speaks of reduced gas passage, but the page never says that it fell. | Left. The teacher contrasts the two records first. |
-| d003.md P3-2 | SOFT | answer given | The X is printed where students mark the stop. | Left. The explanation carries the item. |
+| d003.md P3-2, absorption.md | FIRM, fixed | answer given | The X was printed where students mark the stop. | X taken off the route. Students place it from the stem. |
 | d003.md X3 | SOFT | key | The stem supplies half the key. | Left. The carrier is still inferred. |
 
 Counts as received: 4 FIRM, 7 SOFT. Counts now: 0 FIRM, 3 SOFT
@@ -28,4 +28,4 @@ Checked / not checked:
 - Not checked: web sources, the original leaf study, blind keys, live timing.
 Fixed and re-checked: the FIRM rows above
 
-<!-- read-hashes {"day:biology:1": {"courses/biology/u01-1/d001.md": "2b8262355ad701d5"}, "day:biology:2": {"courses/biology/u01-1/d002.md": "21f9712d9ade8919"}, "day:biology:3": {"courses/biology/u01-1/d003.md": "72ed60d13e937905"}} -->
+<!-- read-hashes {"day:biology:1": {"courses/biology/u01-1/d001.md": "2b8262355ad701d5"}, "day:biology:2": {"courses/biology/u01-1/d002.md": "21f9712d9ade8919"}, "day:biology:3": {"courses/biology/u01-1/d003.md": "882c585f2187ff78"}} -->
