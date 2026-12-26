@@ -133,3 +133,54 @@ All 120 full-day schedules total 50 minutes each. For comparison, the observed r
 I checked the 26 distinct grade 7 ELA skill IDs with filtered ledger lookups and checked the disputed goals against their individual day rows. I used the plans’ own quoted passages, locators, word counts and source lists. I did not inspect the text inventory, source rows, manuscripts, day files, unassigned course checks or performances. I could not independently certify registration, exact outside quotations, manuscript block keys, the cross-subject myth assumption, actual playback times or final print totals. The calculations in finding 1 use plan counts and a count of the embedded article and prompts before layout.
 
 Keep the stated holds on the route miniature, cold readings, reference sets and production evidence (u01-2.md:93, u01-9.md:199, u02-3.md:201, u02-7.md:198, u03-7.md:198, u04-4.md:183, u04-8.md:192). The plans name the sources and provide protective limits on personal disclosure, historical accusations, health experiments and staging. I found no separate unsafe activity in the plans. Registration and source verification remain separate checks.
+
+## Fixes applied (2026-12-25)
+
+| Finding | Decision | Change or remaining work |
+|---|---|---|
+| 1 | Partly | Corrected page-based counting in the sections and added daily holds in s01 to s04. The template cap conflicts with required independent reading. The lead must resolve it before release. |
+| 2 | Applied | A86.2 now tests “silent” through the contrast with the correction log. The filed article already supplies both clues. Provisional stays incidental. |
+| 3 | Partly | Removed the appositive from s02, separated the glossary and locked A60.1 before supported A60.2. The text owner must align Cold A line 5 and its reading note. |
+| 4 | Partly | Reserved “We the People” and keyed the civic appeal without naming the echo in the prompt. Hold for the text owner to align Cold A line 9. |
+| 5 | Applied | A123.2 uses the unworked curtain and hall contrast, muffled and amplified. Updated the key, repair and ledger without moving the root review. |
+| 6 | Applied | Reserved blank maps and replaced the A46.3 glossary, false entry, worked answer and repair with discrepancy and reconcile. |
+| 7 | Applied | E58 returns in the first five reflection minutes on 59 after the product closes. Only unresolved cues carry to 62. |
+| 8 | Applied | E84 returns after submission on 85. Each group uses five unobserved minutes for a paper retry, preserving the frozen release and day 88 reteaching. |
+| 9 | Applied | Day 16 now has 5 feedback, 15 evidence, 15 sentence, 10 independent transfer and 5 review minutes. All three language repairs fit. |
+| 10 | Applied | Separated the full absence sitting, marking, supervised repairs, E16 and a private five-minute return in 1.6. |
+| 11 | Applied | E88 K uses the two senses of case in feature 9. X now tests H2’s coverage beyond listed drugs and people. Both have new faults, keyed clues and holds. |
+| 12 | Applied | E53 uses only the request for a full list and page 4. B’s solution stays covered. |
+| 13 | Applied | A86.4 tests restore in a supplied paraphrase with conserve. The noun lookup and lost-ink distinction remain. |
+| 14 | Applied | Replaced broad assurances with planned-only status or specific written evidence. The live ledger now shows eight cited skills written in grade 7 days 1 to 8. No stages changed. |
+| 15 | Applied | E36 compares Blessings and Posterity with the held Article V proposal and ratification sentences. Updated both the map and key. |
+| 16 | Applied | E26 requires H13 evidence for the key tester and the departing visitor’s hypothetical role. The editing brief withholds both answers. |
+| 17 | Applied | Kept card 14. Students infer application from the assimilated ad- in apply and verify the movement onto a surface. External alone earns no credit. |
+| 18 | Applied | An owed E79 gets six minutes before 80 or a supervised sequence including marking, repair and the full paired lab before revision. |
+| 19 | Applied | Days 22 and 24 convert the optional comparison to a five-minute model and retry before drafting on a common miss. |
+| 20 | Applied | E88 reserves the final comparison minute for ticket reading. Preassign partners or book a separate observed trio when peers owe another route. |
+| 21 | Applied | Day 30 restores five feedback minutes and ten revision minutes. Both goals are logged, with reading passed to 31. |
+| 22 | Applied | s01 assigns separate practice examples and reserves all four clean notebook prompts without answers for 15. |
+| 23 | Applied | E55 uses the feature’s first-house visit count against a new claim of cures. Clarkson remains with E45. |
+| 24 | Applied | E68 and E71 each use the verified word part in one explanation of the passage. |
+| 25 | Applied | E1, E6, A28.1 and A28.5 use evidence comparisons. E2, E18, A28.2, E65 and A86.1 use annotated summaries with distinct criteria. |
+| 26 | Applied | E14 and A29.5 each request one marked copy with both corrections and their purposes. |
+| 27 | Applied | A60.1 uses a meaning and tone chart, A86.4 an annotated reference record and A87.6 a final claim row. |
+| 28 | Applied | E41 now joins two held spoken excerpts. The question concerns testing an authorship cue, with hypothetical confusion and an irrelevant prize. Separated concession practice on 39. |
+| 29 | Applied | T47 now contrasts the vote and debate order. The filed count version stays closed. Use the keyed hints comparison in 2.3 until the text owner updates T47. |
+| 30 | Applied | Reserved different feature evidence for E51 and E54 to E58. E52 keeps the burial comparison, E49 its warning and E62 its separate pairing. |
+| 31 | Applied | E56 presents the same three elements in two neutral orders. Both can earn credit through the missing connection. |
+| 32 | Applied | E16 names C8, C9 and Handling and gives a separate Shape line per held route. |
+| 33 | Applied | Section 2.1 indexes all three diagnostic shapes. Sections 2.5 and 2.6 describe teaching coverage only. |
+| 34 | Applied | E80 and E84 require second genuine dated records, separate keys and supervised returns if neither record is available. |
+| 35 | Applied | Day 109 uses twelve minutes for T109 and the scan. The opening trial and E109 divide the ten planning minutes. |
+| 36 | Applied | The ajar contrast now precedes viewing. The scored pair and post-collection review retain their slots. |
+| 37 | Applied | E115 supplies two sensory wordings. Score selection and connotation with textual reasons. New prose stays in the draft. |
+| 38 | Applied | Day 101 stops at “at arm’s length” after three reading minutes in Teach. The comparison moves to the solo map with scene timing checked before use. |
+| 39 | Applied | Require full runs, line or beat logs at five and ten minutes, completion by fifteen and a timed accessible backup for both casts. |
+| 40 | Applied | Sections 1.1 and 3.1 index field 5 ownership and item shapes. Other sections identify teaching and administration without changing sittings. |
+| 41 | Applied | Unified the E17, E39, E40, E42 to E44, E55, E77, E84 and E100 decisions and applications in single products. |
+| 42 | Applied | A108.2 to A108.6 use anchored revision notes on working copies. A122.4 places the defense and mentor locator beside the sensory choice. |
+| 43 | Applied | Day 15 protects forty work minutes and five for collection. The private process note is optional during filing. |
+| 44 | Applied | Day 49 saves a reason about a supplied ending. Day 57 retrieves that criterion without implying feedback on a personal draft. |
+| 45 | Applied | Marked the five retrieval sites with planned-only limits and specific current written exceptions. Local checks remain. |
+| 46 | Applied | Added table preparation on 78, early notes and dictation, and a length check before using optional exchange time on 79. Preserved 350 words and the full feedback rounds. |
