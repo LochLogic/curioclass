@@ -23,4 +23,6 @@ A claim needs the reason that connects it to evidence. If a reader keeps returni
 
 ## Content notes
 
-The Bells face a fishing closure, lost income and a grandparent’s illness. Stop jokes about hardship. Offer private follow-up. Nobody needs to share personal experiences or speak for a Tribe. Offer enlarged print or a live voice with the same text. Record the support used.
+The Bells face a fishing closure, lost income and a grandparent’s illness. Grandma does not die. Stop jokes about hardship. Offer private follow-up. Nobody needs to share personal experiences or speak for a Tribe. Offer enlarged print or a live voice with the same text. Record the support used.
+
+The Bells are not written as members of a Tribe. Their first fish breakfast is an invented family custom, not a Native ceremony. Do not compare the two or ask a Native student to explain one. If someone asks why Tribes may fish when others may not, answer plainly. Tribes are governments. Native nations fished this river long before California was a state, and the Yurok and Hoopa Valley Tribes manage their own fisheries. In 2023 the Yurok Tribe closed its own commercial and subsistence fishing to protect the run.
