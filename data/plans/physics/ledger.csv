@@ -622,3 +622,155 @@ physics,u05-3,,term,noise: unwanted change added to a signal,"review of science-
 physics,u05-3,,term,transmission through material and absorption within it,"review of science-grade-6 u02-3 day 32, readiness only",planned,no
 physics,u05-3,,term,reflection,"review of science-grade-6 u01-1 day 2, readiness only",planned,no
 physics,u05-3,,case,"equal-spacing wave heights, changed middle digit and pane, mirror and dark card","day 76 unit 6 readiness only, invented for practice",planned,
+physics,u06-1,,model,"first sound model: source, gap and receiver, each part marked observed or idea to test",review of science-grade-8 u02-1 day 27,planned,
+physics,u06-1,,routine,question board in three columns with evidence for each proposed answer,review of science-grade-8 u02-1 day 28,planned,
+physics,u06-1,,term,"message, signal, sender and receiver",review of science-grade-6 u05-4 day 130,planned,no
+physics,u06-1,,term,wave: a change that travels,review of science-grade-4 u03-1 day 42,planned,no
+physics,u06-1,,term,"radiation: energy carried by waves, here light",review of science-grade-6 u02-6 day 46,planned,no
+physics,u06-1,,model,material motion for sound and a field carrying energy across empty space,"review of physics u04-3, planned only",planned,
+physics,u06-1,,model,field-model and energy-transfer retained with the electrical source marked,"review of physics u05-3, planned only",planned,
+physics,u06-1,,term,transmitter: the device that sends a signal,day 77,planned,yes
+physics,u06-1,,term,pulse: a brief change in a signal level,day 77,planned,yes
+physics,u06-1,,term,waveform: a graph of a signal changing over time,day 77,planned,yes
+physics,u06-1,,case,"Harbor spoken, sent as light across an ocean cable and reconstructed at the far end","day 77, invented for practice",planned,
+physics,u06-1,,text,"Harbor sequence with written word, waveform, arriving light and reconstructed word","day 77, invented for practice",planned,
+physics,u06-1,,routine,"sort questions by travel, number choices and detection and date each change to the call",day 77,planned,
+physics,u06-1,,model,wave-model of the call with an observation and a proposed mechanism kept distinct,day 77,planned,
+physics,u06-1,,case,E77 same optical input reaching a buzzer and a display,"day 77, invented for practice, exit only",planned,
+physics,u06-1,,case,bicycle wheel dynamo with a flickering lamp and a possible explanation,"review of physics u05-1, planned only",planned,
+physics,u06-1,,term,amplitude: the distance from rest to a top,review of science-grade-8 u02-2 day 33,planned,no
+physics,u06-1,,model,energy goes up with the square of amplitude at a fixed frequency and time,review of science-grade-8 u02-4 day 43,planned,
+physics,u06-1,,term,digital signal: a signal using distinct patterns,review of science-grade-6 u05-4 day 130,planned,no
+physics,u06-1,,term,noise: unwanted change added to a signal,review of science-grade-6 u05-4 day 130,planned,no
+physics,u06-1,,term,reflect: light bounces off a surface,review of science-grade-6 u01-2 day 8,planned,no
+physics,u06-1,,term,transmit: light passes through a material,review of science-grade-6 u01-2 day 9,planned,no
+physics,u06-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10,planned,no
+physics,u06-1,,model,two-direction consensus ray model with absorption kept,review of science-grade-6 u01-3 day 12,planned,
+physics,u06-1,,term,decision boundary: the cutoff for choosing between two levels,day 78,planned,yes
+physics,u06-1,,routine,"check the rest line, restore a level and follow energy arrows in separate repairs",day 78,planned,
+physics,u06-1,,case,"offset amplitude marks, the 0.45 cutoff and rays at separate surfaces","day 78, invented for practice",planned,
+physics,u06-1,,case,"E78 taller transmitter sketch, changed zero and a partly reflecting window","day 78, invented for practice, exit only",planned,
+physics,u06-1,,routine,inspect repeated trial ranges before comparing sets,"review of physics u04-1, planned only",planned,
+physics,u06-1,,term,reading precision and timing limits on a moving disturbance,"review of physics u01-2, planned only",planned,no
+physics,u06-1,,term,wave speed: distance the disturbance travels per unit time,day 79,planned,yes
+physics,u06-1,,material,"low-tension wave spring, marked floor lane and two sideways offsets",day 79,planned,
+physics,u06-1,,investigation,first outward spring passage at two small amplitudes with three trials each,day 79,planned,
+physics,u06-1,,routine,"keep both grips until slack, time the marked interval and retain failed trials apart from supplied times",day 79,planned,
+physics,u06-1,,model,data-graph showing a pulse profile and its progress along the lane,day 79,planned,
+physics,u06-1,,case,"cart height spread, single interval and six timestamped passages over 2.70 m as fallback","day 79, invented for practice",planned,
+physics,u06-1,,case,E79 four times at fixed stretch with equal mean times but different spreads,"day 79, invented for practice, exit only",planned,
+physics,u06-1,,term,"vibration: a motion to one side of a rest position, back, to the other side and back again",review of science-grade-8 u02-1 day 31,planned,no
+physics,u06-1,,term,frequency: the number of whole vibrations in one second,review of science-grade-8 u02-2 day 34,planned,no
+physics,u06-1,,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34,planned,no
+physics,u06-1,,model,one wave shown two ways: displacement against time and displacement against distance,review of science-grade-8 u02-2 day 34,planned,
+physics,u06-1,,routine,rearrange a supplied energy relation and check the result for a raised bin,"review of physics u04-1, planned only",planned,
+physics,u06-1,,term,hertz: one cycle per second,day 80,planned,yes
+physics,u06-1,,term,period: the time for one wave cycle,day 80,planned,yes
+physics,u06-1,,notation,"v = f?, f = v/? and ? = v/f with meters, seconds and Hz",day 80,planned,
+physics,u06-1,,model,one wavelength of advance in one period for a repeating traveling wave,day 80,planned,
+physics,u06-1,,routine,"check horizontal axes, count intervals and reverse a wave calculation to check units",day 80,planned,
+physics,u06-1,,case,"train advancing 12 meters each second, four peaks across nine meters and missing frequency on a second train","day 80, invented for practice",planned,
+physics,u06-1,,case,E80 test cord sensor and spatial snapshot,"day 80, invented for practice, exit only",planned,
+physics,u06-1,,term,medium: the material that a sound travels through,review of science-grade-8 u02-3 day 38,planned,no
+physics,u06-1,,term,vacuum: a space with no material in it,review of science-grade-8 u02-3 day 37,planned,no
+physics,u06-1,,term,"compression: a crowded place in the air, where particles are squeezed close together",review of science-grade-8 u02-3 day 40,planned,no
+physics,u06-1,,term,seismic wave: a disturbance traveling through Earth,day 81,planned,yes
+physics,u06-1,,term,shear wave: material moves across the direction of propagation,day 81,planned,yes
+physics,u06-1,,model,fixed cycle count across a stationary boundary with changed spatial spacing,day 81,planned,
+physics,u06-1,,text,"relative light speeds, sound speed bars and two different arrivals in rock","day 81, invented for practice",planned,
+physics,u06-1,,case,"evacuated tube, glass speed fraction and a doubled-spacing claim","day 81, invented for practice",planned,
+physics,u06-1,,case,E81 five missing wavelengths and an independent bulk shear passage test,"day 81, invented for practice, exit only",planned,
+physics,u06-2,,routine,separate a planned change from an event that happens at the same time,"review of physics u05-2, planned only",planned,
+physics,u06-2,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,no
+physics,u06-2,,term,association between measured quantities,"review of physics u05-2, planned only",planned,no
+physics,u06-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21,planned,no
+physics,u06-2,,term,confounded comparison: changes are mixed so their effects cannot be separated,day 82,planned,yes
+physics,u06-2,,model,"wave-model revised with fixed source frequency, changed spacing and limits on causal claims",day 82,planned,
+physics,u06-2,,routine,mark settings and add a missing matched comparison to the log,day 82,planned,
+physics,u06-2,,case,"switch beside a blinking clock, fixed driver and repeated vibrating line speeds","day 82, invented for practice",planned,
+physics,u06-2,,case,E82 two repeated sound surveys with different temperature controls,"day 82, invented for practice, exit only",planned,
+physics,u06-2,,routine,identify a mismatch before using a coil comparison,"review of physics u05-1, planned only",planned,
+physics,u06-2,,term,encode: turn information into agreed symbols in order,review of science-grade-4 u03-3 day 48,planned,no
+physics,u06-2,,term,decode: recover information using the agreed symbol and ordering rules,review of science-grade-4 u03-3 day 48,planned,no
+physics,u06-2,,term,code key: agreed symbol meanings and reading order,review of science-grade-4 u03-3 day 48,planned,no
+physics,u06-2,,term,storage: keeping a copy for later,review of science-grade-6 u05-4 day 130,planned,no
+physics,u06-2,,term,transmission: sending a message,review of science-grade-6 u05-4 day 130,planned,no
+physics,u06-2,,term,bit: one binary digit,day 83,planned,yes
+physics,u06-2,,term,pixel: one picture element,day 83,planned,yes
+physics,u06-2,,term,sample: a reading of a signal at a selected instant,day 83,planned,yes
+physics,u06-2,,term,carrier: the wave used to send information,day 83,planned,yes
+physics,u06-2,,term,slot: the time interval assigned to one digit here,day 83,planned,yes
+physics,u06-2,,material,reusable pixel and high or low optical pulse cards,day 83,planned,
+physics,u06-2,,notation,four sample levels mapped to ordered pairs of bits and equal light slots,day 83,planned,
+physics,u06-2,,model,signal grid aligning memory positions with separate optical slots,day 83,planned,
+physics,u06-2,,routine,read the key in order and group recovered digits into pairs before decoding,day 83,planned,
+physics,u06-2,,case,"three picture squares, a separate 001 pulse exercise and reverse sample lookup","day 83, invented for practice",planned,
+physics,u06-2,,case,E83 alternating pixels and voice levels 3 then 0,"day 83, invented for practice, exit only",planned,
+physics,u06-2,,routine,retain the original observation when a reference shifts,"review of physics u05-2, planned only",planned,
+physics,u06-2,,term,analog signal: a signal that varies smoothly,review of science-grade-6 u05-4 day 130,planned,no
+physics,u06-2,,skill,restore distinguishable levels before copying and retain raw evidence,review of science-grade-6 u05-4 day 130,planned,
+physics,u06-2,,term,regenerate: restore the chosen signal level before sending it again,day 84,planned,yes
+physics,u06-2,,model,"wave-model revised with a decision boundary, a noise limit and a persistent error",day 84,planned,
+physics,u06-2,,investigation,pass continuous and regenerated values through signed offsets and then test a boundary crossing,day 84,planned,
+physics,u06-2,,routine,save each raw input and output and trace what the next stage receives,day 84,planned,
+physics,u06-2,,case,"continuous start 0.36, two offsets and a separate +0.53 disturbance","day 84, invented for practice",planned,
+physics,u06-2,,case,E84 competing 0.40 and 0.60 boundaries and one changed arrival,"day 84, invented for practice, exit only",planned,
+physics,u06-2,,routine,link an observation to the limits of a lamp claim,"review of physics u05-3, planned only",planned,
+physics,u06-2,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,planned,no
+physics,u06-2,,term,retention: keeping stored information intact over time,day 85,planned,yes
+physics,u06-2,,term,unauthorized access: obtaining access without permission,day 85,planned,yes
+physics,u06-2,,routine,challenge an assumed benefit and specify a measure and comparison for a system question,day 85,planned,
+physics,u06-2,,model,distinguish copy integrity from permission to read or delete a stored copy,day 85,planned,
+physics,u06-2,,text,open and restricted timetable feeds with a limited speed trial,"day 85, invented for practice",planned,
+physics,u06-2,,case,timetable updates and an argument about an extra regeneration stage,"day 85, invented for practice",planned,
+physics,u06-2,,case,E85 permanent numerical archive and a question about universal storage,"day 85, invented for practice, exit only",planned,
+physics,u06-2,,model,radiation delivering energy to a new dark tile,"review of physics u04-3, planned only",planned,
+physics,u06-2,,term,detector: a device that registers arriving light,review of science-grade-6 u02-3 day 33,planned,no
+physics,u06-2,,term,core: the guiding interior of an optical fiber,day 86,planned,yes
+physics,u06-2,,term,cladding: the layer surrounding the core,day 86,planned,yes
+physics,u06-2,,term,photocathode: a surface that can emit electrons when it absorbs light,day 86,planned,yes
+physics,u06-2,,term,collector: the part that receives emitted electrons,day 86,planned,yes
+physics,u06-2,,term,photoelectric effect: electron emission from a material after light absorption here,day 86,planned,yes
+physics,u06-2,,term,threshold frequency: minimum light frequency needed for emission in this model,day 86,planned,yes
+physics,u06-2,,term,intensity: energy arriving per unit area per unit time,day 86,planned,yes
+physics,u06-2,,model,guided ray at a core boundary and an independent vacuum detector with a charge path,day 86,planned,
+physics,u06-2,,routine,hold frequency constant when comparing electron counts at different intensities,day 86,planned,
+physics,u06-2,,case,"clear cover over a dark detector, separate guide and evacuated tube at two frequencies","day 86, invented for practice",planned,
+physics,u06-2,,case,E86 split window and guide feeding a photocathode with a 625 trillion Hz threshold,"day 86, invented for practice, exit only",planned,
+physics,u06-3,,term,solar cell: a device that converts sunlight into electrical energy,review of science-grade-4 u02-4 day 30,planned,no
+physics,u06-3,,term,circuit: a complete conducting loop,review of science-grade-4 u02-2 day 20,planned,no
+physics,u06-3,,term,current: electric charge moving along a path,review of science-grade-4 u02-2 day 20,planned,no
+physics,u06-3,,model,a battery clock with the chemical store distinguished from transfer through the circuit,"review of physics u05-1, planned only",planned,
+physics,u06-3,,term,energy capture: collecting incoming energy for use by a device,day 87,planned,yes
+physics,u06-3,,model,"solar absorption, internal charge separation and contact collection contrasted with emission into a vacuum",day 87,planned,
+physics,u06-3,,case,steady sunlight driving a fan through a solar cell,"day 87, invented for practice",planned,
+physics,u06-3,,case,E87 independent solar turn counter in darkness,"day 87, invented for practice, exit only",planned,
+physics,u06-3,,term,"reflect, absorb, transmit, for sound",review of science-grade-8 u02-3 day 40,planned,no
+physics,u06-3,,model,coordinated local movement in a vibrating drumhead,"review of physics u04-3, planned only",planned,
+physics,u06-3,,term,medical imaging: making pictures from signals about internal structures,day 88,planned,yes
+physics,u06-3,,term,ultrasound: sound above the usual range of human hearing,day 88,planned,yes
+physics,u06-3,,term,transducer: a device converting between electrical signals and vibration here,day 88,planned,yes
+physics,u06-3,,term,echo: sound that returns after reflection,day 88,planned,yes
+physics,u06-3,,model,drive to sound to tissue boundary to returning vibration to electrical output,day 88,planned,
+physics,u06-3,,case,one tissue boundary and the displayed strength of a single return,"day 88, invented for practice",planned,
+physics,u06-3,,case,E88 later return from the deeper of two tissue boundaries,"day 88, invented for practice, exit only",planned,
+physics,u06-3,,term,generator: a device converting motion energy to electrical energy,review of science-grade-4 u02-2 day 22,planned,no
+physics,u06-3,,case,a fresh stream drive and its input to a generator,"review of physics u05-3, planned only",planned,
+physics,u06-3,,text,technical explanation of a microphone output and sampling,"day 89, invented for practice",planned,
+physics,u06-3,,model,separate power and information paths for a solar intercom with independent light monitoring,day 89,planned,
+physics,u06-3,,routine,draft the individual intercom record and keep the written causal cue beside the first version,day 89,planned,
+physics,u06-3,,case,reverse reading of a four-slot light strip and separate intercom record starting at 10110,"day 89, invented for practice",planned,
+physics,u06-3,,case,E89 microphone levels 1 and 3 with uncertain optical arrivals,"day 89, invented for practice, exit only",planned,
+physics,u06-3,,routine,check a proposed explanation against a lamp observation,"review of physics u05-3, planned only",planned,
+physics,u06-3,,model,consensus call model from input samples through memory and guided pulses to reconstructed speech,day 90,planned,
+physics,u06-3,,routine,individual revision in four forms with six seated speaking groups and one teacher record,day 90,planned,
+physics,u06-3,,case,E90 numerical count sent to a display with an independent light monitor,"day 90, invented for practice, exit only",planned,
+physics,u06-3,,text,"technical note, joined diagram and station records reserved for the assessment","day 91, invented for practice, assessment only",planned,
+physics,u06-3,,case,item 1 controlled sound path and separate survey at a remote inspection station,"day 91, invented for practice, assessment only",planned,
+physics,u06-3,,case,"item 2 paired design questions, three copy stages, changed pixel and retention evidence","day 91, invented for practice, assessment only",planned,
+physics,u06-3,,case,"item 3 solar ultrasound station, guided image transmission and separate vacuum monitor","day 91, invented for practice, assessment only",planned,
+physics,u06-3,,routine,use a controlled compass contrast to locate one cause,"review of physics u05-2, planned only",planned,
+physics,u06-3,,routine,use a private priority to revise a mechanism and make an independent attempt,"review of physics u05-3, planned only",planned,
+physics,u06-3,,case,"fresh solar echo sensor, 400 Hz sound path and recovered inspection strip","day 92, invented for practice, withheld",planned,
+physics,u06-3,,term,possible changes in DNA as a source of variation,"review of biology unit 6, planned only",planned,no
+physics,u06-3,,case,"unit 7 readiness only, matched cultures with differing ultraviolet exposure","day 92, invented for practice, withheld",planned,

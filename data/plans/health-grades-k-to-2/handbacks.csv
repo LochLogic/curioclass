@@ -208,11 +208,15 @@ from_day,to_day,what,where,minutes,error,note
 46,47,s09-X46b,On your own,,B,One folded replay with Nia for all four marks.
 46,47,s09-X46c,On your own,,E,One folded replay with Nia for all four marks.
 46,47,s09-X46d,On your own,,G,One folded replay with Nia for all four marks.
+46,47,s09-P46-1 s09-P46-2 s09-P46-3 s09-P46-4 s09-P46-5 s09-P46-6,On your own: E46 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 47,48,s09-X47a,On your own,5,I,Return both together. Rebuild Bo’s call.
 47,48,s09-X47b,On your own,,D,Return both together. Rebuild Bo’s call.
+47,48,s09-P47-1 s09-P47-2 s09-P47-3 s09-P47-4 s09-P47-5 s09-P47-6,On your own: E47 return and solo goal,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 48,49,s09-X48a,Warm-up,5,A,One welcome replay. Give written picture feedback before drafting.
 48,49,s09-X48b,Warm-up,,G,One welcome replay. Give written picture feedback before drafting.
+48,49,s09-P48-1 s09-P48-2 s09-P48-3 s09-P48-4 s09-P48-5,Warm-up: E48 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 49,50,Goal plan copy,assessment,8,,Written picture feedback on the draft and private revision on day 49 before copying. Score revised work with day 50 marks.
+49,56,s09-P49-1 s09-P49-2 s09-P49-3,Groups,5,,Coach and retry during day 49 rehearsal. Revisit remaining needs in the first shared Unit 9 round on day 56. Use the rest goal to link an action to its benefit and order the steps before the check.
 49,56,s09-X49a,Groups,,B,Five minutes together in the first classroom routine after 50. Replay the welcome. Further practice on 56.
 49,56,s09-X49b,Groups,,J,Five minutes together in the first classroom routine after 50. Replay the welcome. Further practice on 56.
 49,56,s09-X49c,Groups,,G,Five minutes together in the first classroom routine after 50. Replay the welcome. Further practice on 56.
