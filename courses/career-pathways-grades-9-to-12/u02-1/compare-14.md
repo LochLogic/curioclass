@@ -21,11 +21,13 @@ US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openi
 2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
 
 1. Logistics • fast-paced scheduling, sometimes over 40 hours. CSU supply chain management.
-2. Stock • warehouse orders, possible night shifts. Madison College supply chain assistant diploma, 1 year, $5,723.10 before experience.
+2. Stock • warehouse orders, possible night shifts. Madison College supply chain assistant diploma, 1 year, estimated program cost $5,741.10.
 
 Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
 
-Row 2 starting offer • California JC-535717 • Warehouse Worker, journey level, filing date 11/5/2026. New hire, lowest base range $3,875/month before any leave exchange.
+Row 2 entry • Temporary warehouse worker I, Kennewick, Washington, posting 202500020, August 19, 2025. Starting base $28.02/hour plus $1.25/hour in place of benefits. Full time up to six months. No experience required. Applicants needed a high school diploma or equivalent, a home within 20 miles of headquarters, computer skills, a 25-word-per-minute typing test and a Washington driver’s license. Class A commercial driving qualification due within 12 months of hire. Compare base pay with the optional one-year diploma above. The posting gives no training length or fee.
+
+Experienced hire • California Warehouse Worker, JC-535717, November 5, 2026 filing deadline. Base floor $3,875/month before any leave exchange. Requires a qualifying license and one year of relevant experience.
 
 Field interview • Ryan Farrell • May 2026 • US Bureau of Labor Statistics, public domain. Wallace Sermons learned procurement in federal contracting jobs. He helped state agencies work through purchasing problems.
 
@@ -63,7 +65,7 @@ Practice forecast for 2027 / A 41 openings, B 34 openings.
 
 Dated US pay and outlook ______ Colorado pay ______
 
-Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+Schedules and conditions ______ Temporary starting base and date ______ Credential, time and cost ______
 
 District pay, hours, conditions and cost A ______ B ______
 

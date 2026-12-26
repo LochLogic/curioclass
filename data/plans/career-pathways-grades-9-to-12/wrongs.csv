@@ -974,3 +974,11 @@ s02-P15-9,"Gold 1, blue 2.",,,F,"Gold 2, blue 1. Record the actual response even
 s02-P15-10,Only men can file.,,,D,Filing orders by customer and receipts by date both show filing experience. Both applicants qualify regardless of gender.
 s02-P17-5,"Three posts each hour cover the daily total, so keep them.",,,F,"Starting capacity of 54 covers 42 and 31 but misses 14 at noon. Move one late post to noon. The 3, 4 and 2 posts total nine and cover 54, 72 and 36 visits against 42, 68 and 31."
 s02-P18-4,Only the total matters.,,,F,"For 3, 4 and 2 posts, 54 minus 42 leaves 12 places, 72 minus 68 leaves 4 and 36 minus 31 leaves 5. Nine paid hours cover every interval. Credit an accurate audit of the actual plan identifying any shortfall."
+s02-X6,Only people like the current workers can check folds,,,D,Use the matching private contrast.
+s02-X23,Reach alone settles it,,,F,Use the matching private contrast.
+s02-X38,Ignore the added effect in the total,,,G,Use the matching private contrast.
+s02-X53,Count only the cost of L,,,G,Use the matching private contrast.
+s02-X92,The gap proves next year’s timetable too,,,A,Use the matching private contrast.
+s02-P13-3,The national median is Sam’s offer.,,,A,It gives a national comparison for the named year. The actual starting offer needs the posting.
+s02-P16-5,Everything changes.,,,F,Identify the affected test or comparison and explain how the changed requirement affects the verdict. A recorded observation may stay the same.
+s02-P20-3,The whole piece is better.,,,F,Locate a specific change beside the original and explain which feedback or criterion it addresses.

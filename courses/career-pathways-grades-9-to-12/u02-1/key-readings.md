@@ -552,6 +552,15 @@ s02-Q84 / First field / reading-84. By what percent did the fee fall?
 
 ## Order key by day and item
 
+Mark the specific error below when it appears. Keep F for the general misses. Return one matching private strip with the ticket.
+
+- X1 • B for choosing by pay alone, C for assuming two degrees. Check the deadline or both credentials on day 14.
+- X6 • D for limiting fold checks to people like current workers. Compare qualifications with the task.
+- X23 • F for using reach alone. Check crew qualifications too.
+- X38 • G for ignoring the added effect. Include its power in the interval where it runs.
+- X53 • G for counting only L’s cost. Trace both packs to the total.
+- X92 • A for extending the gap to next year. Check the timetable year.
+
 Day 13 / s02-X1 / Curio Class, 2026, invented for practice / Cite the 2026 sheet. Seven weeks fits with four spare. Nineteen is eight too long despite higher pay. Accept a correct dated contrast on timing alone.
 
 Day 20 / s02-X2 / Curio Class, 2026, invented for practice / Accept an achievable revised step tied to the change and actual draft. Verify the new start while taking a listed prerequisite because the funded seat moved. If unaffected document why the current step still fits.

@@ -11,7 +11,7 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Assistant to the record auditor • School course Service Records after Intro Lab. Then 11 weeks of supervised assistant to the record auditor training, $487. Pass a work sample for a first certificate. Entry $21/hour, 36 hours weekly, daytime team shifts with written handoffs.
+Assistant to the record auditor • School course Service Records after Intro Lab. Then 11 weeks of supervised assistant to the record auditor training, $487. Pass a demonstration for a first badge. Entry $21/hour, 36 hours weekly, daytime team shifts with written handoffs.
 
 Evening option adds 18 lab hours at no extra fee. Scheduled classes total 89 hours before extra labs. Compare load and access. Keep the turn log.
 
