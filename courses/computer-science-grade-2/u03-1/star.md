@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 19 only. Read left to right, top row first. Keep laid blocks in place for the private turn.
+teacher_note: Day 19 only. Read left to right, top row first. Keep laid blocks in place for the recount.
 ---
 # Greeting pictures
 

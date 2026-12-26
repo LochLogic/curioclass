@@ -82,7 +82,7 @@ CT8 (day 17), CT6 and CT9 (day 16), IC5 (days 14 to 17: the navigator reads and 
 robot on the paper path, runs them; switch at the halfway signal), IC3 and ESR2 (day 18).
 
 Assessment: the end-of-unit assessment on day 19 (label three new pieces of information; lay block cards for a new
-algorithm; find and fix one bug; spoken, the steps taken and whose idea), response time day 20. E2-PRO-RD-06 is met
+algorithm; find and fix one bug; in pictures, the steps taken and whose idea), response time day 20. E2-PRO-RD-06 is met
 twice: the block look-for on day 17 (after days 14 and 15 taught what each block does) and the steps on day 19. Both
 times each child answers alone in pictures, the scored record, and then says it aloud. The teacher privately hears
 children whose sheet is unclear: up to six on day 18 and seven on day 19, 60 seconds each.
@@ -105,9 +105,11 @@ the new model. Practices: CT7 (days 21, 24), CT6 (day 22), ESR1 and HCD10 (days 
 met (math grade 2 unit 1, weeks 1 to 4).
 
 Assessment: the year-end course-level check on day 26 stands for this unit's end-of-unit assessment, and day 27 is the
-unit's respond day. E2-DAT-DI-09 is heard from fifteen children on each of days 23 (the last 5 minutes) and 25 (the
-last 7 minutes), after day 22 taught it: each child refines one new vague prompt card, said or drawn to the teacher,
-and both days' goals name the task. Day 24, the training set's first day, carries no look-for so the new model's day
+unit's respond day. E2-DAT-DI-09 is drawn by fifteen children at once on each of days 23 (the last 5 minutes) and 25
+(the last 7 minutes), after day 22 taught it: each child refines one new vague prompt card alone. The drawing is the
+scored record. The teacher privately hears up to three children on day 23 and five on day 25 whose question is unclear
+or who need to say it, 60 seconds each. Both days' goals name the task. On day 26 every child draws who a way of asking
+leaves out and why, tells a partner, and the teacher hears up to seven children whose sheet is unclear. Day 24, the training set's first day, carries no look-for so the new model's day
 stays whole. Day 25 carries `observe` as the close of that observation, a real record, and day 26 records it without
 collecting again.
 
@@ -123,7 +125,7 @@ since the three ids ask for different cases. Each society day gives two views wi
 ESR1 (days 28, 29), HCD10 (days 28, 29), IC3 (days 28 to 30).
 
 Assessment: the end-of-unit assessment on day 31 (match two new machines; place a new case card and say what problem the
-tool solved or what idea it helped its people share; spoken, an interest and a computing job), response time day 32.
+tool solved or what idea it helped its people share; in pictures, then told to a partner, an interest and a computing job), response time day 32.
 Each case card on the timeline is a span, not a point: from the earliest use its source documents to today where the
 source says it is still used. The Computer History Museum's abacus page gives no origin date (used for centuries,
 still common today). Give the abacus card an open left edge labeled ‘earlier use, start unknown’. Mark documented periods without ranking spans with unknown endpoints. Show khipu as the Smithsonian National Museum of the
@@ -141,24 +143,25 @@ for the sensitivity read; the NFB braille page is a "browser check" for the lead
 | Check | Day (week) | Respond day (week) | Samples |
 |---|---|---|---|
 | Mid-year, standing for unit 2's end-of-unit assessment | 11 (week 11) | 12 (week 12) | Unit 2 in full on unseen items: E2-ALG-PS-01, E2-ALG-IM-03 (spoken). Unit 1 in new forms: E2-SYS-HW-11, E2-SYS-SE-12 |
-| Year-end, standing for unit 4's end-of-unit assessment | 26 (week 26) | 27 (week 27) | Unit 4 in full on unseen items: E2-DAT-DC-08, E2-DAT-IM-10 (spoken), E2-ALG-ML-02, E2-DAT-DI-09 (recorded from days 23 and 25). Units 1 to 3 in new forms: E2-PRO-TR-07, E2-PRO-VD-05 |
+| Year-end, standing for unit 4's end-of-unit assessment | 26 (week 26) | 27 (week 27) | Unit 4 in full on unseen items: E2-DAT-DC-08, E2-DAT-IM-10 (drawn, then told), E2-ALG-ML-02, E2-DAT-DI-09 (recorded from days 23 and 25). Units 1 to 3 in new forms: E2-PRO-TR-07, E2-PRO-VD-05 |
 
 E2-SYS-SE-12 is sampled on the mid-year check only: the year-end check drops it so its paper part fits 10 minutes.
 
 **How each assessment day runs** (days 5, 11, 19, 26 and 31). Not at once: first the paper items, read aloud to the
-whole class together, about 10 minutes, collected from every child; then the day's one spoken item heard in five
-groups of six, about 3 minutes a group (about 15 minutes), while the rest of the class does a quiet unscored picture
-task (draw your own step-card, or color the next unit's anchor card). The sitting opens with settling and instructions,
+whole class together, about 10 minutes, collected from every child; then the day's one explaining item, about
+15 minutes. On days 19, 26 and 31 every child answers alone in pictures (the scored record), then tells a partner, and
+the teacher privately hears up to seven children whose sheet is unclear, 60 seconds each. The written lessons of days 5
+and 11 hear a short whispered answer in five groups of six, about 3 minutes a group; they move to pictures first when
+they are next opened. The rest of the class does a quiet unscored picture task (draw your own step-card, or color the
+next unit's anchor card). The sitting opens with settling and instructions,
 not a retrieval task: with them that is about 27 to 28 of 30 minutes, and the last minutes put the picture task away.
-Day 19 is the exception to the five groups: its item asks for two answers, so all children draw them at once in the same
-15 minutes, then tell a partner, and the teacher hears only the unclear ones (unit 3 plan, field 5).
 
 Neither check follows a separate end-of-unit assessment: each is its unit's end-of-unit assessment, so its unit items
 are unseen and its earlier-unit items are new forms, never the cards of days 5 or 19 (both more than two weeks before).
 
 **Owned codes not sampled on a course-level check**, and why: E2-SYS-IM-13 (unit 1's day 5 record is carried unscored
 on day 11; the mid-year check holds one spoken item already); E2-PRO-PD-04 and E2-PRO-RD-06 (unit 3's day 19 record,
-each child's laid program and recounted steps, is carried unscored on day 26, where the one spoken item is E2-DAT-IM-10);
+each child's laid program and recounted steps, is carried unscored on day 26, where the one explaining item is E2-DAT-IM-10);
 E2-SOC-HU-15, E2-SOC-HI-14 and E2-SOC-CE-16 (unit 5 follows the year-end check and is checked by its own day 31). The
 frame sets both checks this way; any change is the frame's.
 
@@ -171,9 +174,10 @@ is a special, so rule 1 does not count it (For the lead 2).
 **A shorter period (25 minutes).** The three-minute retrieval and the four put-away minutes stay; the cut comes from
 practice time. Device days keep about 8 to 15 minutes at the keys (day 2 and days 14 to 18), the worked example and its
 trace are never cut, and the five assessment days (5, 11, 19, 26, 31) open with settling and instructions, not a
-retrieval task, at every length. At 25 minutes, two minutes of settling, 10 minutes of paper items read aloud and four
-spoken groups (12 minutes) fill the sitting; the fifth group of six is heard at the respond day's opening in place of
-its retrieval. Day 19 has no groups: its 12 minutes hold the same drawing time and four private turns.
+retrieval task, at every length. At 25 minutes, two minutes of settling, 10 minutes of paper items read aloud, 12 for the
+explaining item and one to pack fill the sitting. On days 19, 26 and 31 the 12 minutes hold the same drawing time and
+four private turns. On days 5 and 11 they hold four spoken groups, and the fifth group of six is heard at the respond
+day's opening in place of its retrieval.
 
 **A year about 10 school days short (two weeks, two sessions).** Two fold-in days, both Fluency, nothing assessed and no
 owned part on them alone:
