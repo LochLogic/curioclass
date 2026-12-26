@@ -134,3 +134,68 @@ The filtered social studies ledger supports the grade 6 source log and corrobora
 The reserved Ategawa passage, Mendoza 20r and Poma [218] stay distinct from the specified teaching selections. The court-poet topic recurs in Unit 2 U1 and Unit 3 H and F2. The descriptions distinguish the Dugha incident, but the full H and F2 wording is outside this read. Check the passage boundaries before printing. Day 49’s receipt of E46 and days 64 to 66’s receipt and repair of readiness are outside the assigned sections.
 
 Source review checked named references, evidence printed in the plans, pending checks and fallbacks. The brief excludes source CSVs, day pages and final pieces, so I could not certify URL checks and dates, exact excerpt boundaries, final page caps or printed key separation. Unit 1 and Unit 3 list earlier refusals without dependent student facts. I found no new browser-check dependency. Timing is a desk estimate. No classroom trial is implied.
+
+## Fixes applied (2026-12-25)
+
+Rejected here means the runner protects written days 1 to 46, including matching section plans and upstream changes for those days. These findings remain open for the written-day reads.
+
+- F01 rejected. Captive inventory and coercion key on day 32. Protected written work unchanged.
+- F02 rejected. Supported reading of Card C and alternate sitting. Protected written work unchanged.
+- F03 rejected. Missing voices printed in A7b sources. Protected written work unchanged.
+- F04 rejected. Retry answers on student materials. Protected written work unchanged.
+- F05 rejected. E26 map answer in the ordering card. Protected written work unchanged.
+- F06 rejected. Conquest, jurisdiction and pepper-route keys. Protected written work unchanged.
+- F07 rejected. Force and choice inference from silence. Protected written work unchanged.
+- F08 rejected. E30 repeat teaching and tradition selection. Protected written work unchanged.
+- F09 rejected. Succession evidence and elimination in E31 and E41. Protected written work unchanged.
+- F10 rejected. Route coverage, branch count and sitting time. Protected written work unchanged.
+- F11 rejected. E36 source choice, counterclaim and net benefit. Protected written work unchanged.
+- F12 rejected. E7 two-way land and trade model. Protected written work unchanged.
+- F13 rejected. Day 12 gallery time and missing building. Protected written work unchanged.
+- F14 rejected. Unit 3 survey coverage. Protected written work unchanged.
+- F15 rejected. Day 28 map make-up before extended papers. Protected written work unchanged.
+- F16 rejected. Day 8 full-team repair contingency. Protected written work unchanged.
+- F17 applied. Day 50 separates guided contrasts, two private checks and the final armor claim.
+- F18 applied. s04 and 4.1 now allocate six guided and four independent minutes per repair plus five alone for application.
+- F19 applied. Day 57 protects both R3 slots, preflags chart feedback and moves the harbor sort into Together.
+- F20 rejected. Day 44 speaking rounds. Protected written work unchanged.
+- F21 rejected. Unchosen packet reading time. Protected written work unchanged.
+- F22 rejected. Days 22 to 24 repair turns. Protected written work unchanged.
+- F23 rejected. Day 15 oral readiness timing. Protected written work unchanged.
+- F24 rejected. Day 31 class repair versus independent time. Protected written work unchanged.
+- F25 rejected. Overflow above the eight-person group cap. Protected written work unchanged.
+- F26 rejected. Day 37 case O and E36 repair collision. Protected written work unchanged.
+- F27 rejected. Day 46 key access for unfinished writers. Protected written work unchanged.
+- F28 rejected. Day 15 absence and readiness overlap. Protected written work unchanged.
+- F29 rejected. Unit 1 prior-teaching claims. Protected written work unchanged.
+- F30 rejected. Unit 2 Rome prerequisites. Protected written work unchanged.
+- F31 rejected. Unit 3 editorial prerequisites. Protected written work unchanged.
+- F32 applied. s04 and 4.2 now use the grade 6 source log and days 1 and 26. Grade 7 is an expectation only.
+- F33 rejected. Written day 11 and 24 ledger labels and matching plans. Protected written work unchanged.
+- S01 rejected. U4a example missing visible support. Protected written work unchanged.
+- S02 rejected. Patronage question wording. Protected written work unchanged.
+- S03 rejected. Day 25 scale and region retrieval. Protected written work unchanged.
+- S04 rejected. Day 31 perspective check. Protected written work unchanged.
+- S05 rejected. Day 37 sampled comments. Protected written work unchanged.
+- S06 rejected. Unit 2 packet count. Protected written work unchanged.
+- S07 rejected. Days 22 and 23 per-face load. Protected written work unchanged.
+- S08 rejected. Unit 1 shapes. Protected written work unchanged.
+- S09 rejected. Unit 2 shapes. Protected written work unchanged.
+- S10 rejected. Unit 3 shapes. Protected written work unchanged.
+- S11 partly. Split s04 readiness decisions and added shape controls. Units 2 and 3 remain protected.
+- S12 partly. Split A7 cause, contrast and limits under existing boxes in s04 and 4.4. Units 1 to 3 remain protected.
+- S13 applied. E60 and E61 now bound one claim. Revision marks evidence and R1 uses two inventories with a journey to infer.
+- S14 rejected. E2 and E8 transfer. Protected written work unchanged.
+- S15 rejected. E22 uniqueness claim. Protected written work unchanged.
+- S16 rejected. Days 42 to 44 supported tries. Protected written work unchanged.
+- S17 rejected. Early units’ lost class attempts. Protected written work unchanged.
+- S18 rejected. Day 13 reasoning and counterclaim retrieval. Protected written work unchanged.
+- S19 rejected. 1054 blame statement. Protected written work unchanged.
+- S20 rejected. Day 8 saved-set contingency. Protected written work unchanged.
+- S21 applied. Day 62 requires a simultaneous accessible class set with concealed A8.
+- S22 rejected. Unit 3 marking sequence. Protected written work unchanged.
+- S23 rejected. Day 30 recall order. Protected written work unchanged.
+- S24 rejected. Unit 2 correction slot. Protected written work unchanged.
+- S25 rejected. Han dating qualification. Protected written work unchanged.
+- S26 rejected. Units 1 to 3 review labels. Protected written work unchanged.
+- S27 applied. s04 accepts any accurate historical region for Europe. A3 keeps the one-degree site rule and rejects swaps.
