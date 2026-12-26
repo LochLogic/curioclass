@@ -39,7 +39,7 @@ s01-P1-1,I need to look it up,,,E,The visitor remembers the action.
 s01-P1-2,I know it is red.,,,G,A prediction is not evidence.
 s01-P1-3,I need to look it up,,,C,The future draw has no result yet.
 s01-P2-1,There are tracks in mud.,,,A,States a visible detail.
-s01-P3-1,The spider made it.,,,J,Confuses the subject with the maker.
+s01-P3-1,The spider made it.,,,J,"Confuses the subject with the maker. On the town path, names the place shown instead of the credited maker."
 s01-P3-2,Yes,,,K,"The sketch shows color, not shade times."
 s01-P5-1,Yes,,,E,Overlooks a remembered route.
 s01-X5g,Nobody can look this up. There is no record.,,,F,Dismisses the remembered placement.
@@ -98,3 +98,7 @@ s01-P2-8,I know it,,,G,Round 2. Tomorrow’s chance result has not happened.
 s01-P2-8,I need to look it up,,,C,Round 2. Tomorrow’s chance result has not happened.
 s01-P5-2,At noon. Pond log by the park team.,,,I,Noon is when the gate is shady.
 s01-P5-2,At dusk. Gate log by the park team.,,,J,"The time fits the pond, but the title credits the wrong log."
+s01-X3,Dew. A Web Up Close by Megan Casteel.,,,I,The familiar photo alone supplies no new finding.
+s01-E1,What is in the hump? What does the hump hold? What is inside the hump?,,,L,Three versions of the same request count once.
+s01-X5j,Where does the tunnel stop?,,,L,Repeats the request for the end location.
+s01-X5j,The tunnel runs under a hill.,,,A,Statement.

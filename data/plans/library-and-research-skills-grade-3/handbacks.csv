@@ -5,7 +5,7 @@ from_day,to_day,what,where,minutes,error,note
 2,3,s01-X2b,Warm-up,0,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
 2,3,s01-X2c,Warm-up,0,E,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
 3,4,s01-X3,settle,3,I,"Private note before assessment. Put notebook away. After sharing on day 5, use the first two repair minutes for any outstanding finding or credit correction with the note and original source, even when an assessment miss determines the retry."
-4,5,s01-E1,repair,4,A,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For Q1 repair A with a question word or C with the three-way sort. Require a fresh researchable builder question for either."
+4,5,s01-E1,repair,4,A,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For Q1 repair A with a question word or C with the three-way sort. Require a fresh researchable builder question for either. For L compare duplicate gate questions in job 1, replace one independently in the first two solo minutes and check both facts. Give s01-X5j for a different builder question."
 4,5,s01-E2,repair,0,B,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
 4,5,s01-E3,repair,0,D,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
 4,5,s01-E4,repair,0,E,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S1 (remembered count), give s01-X5g for E or F."
@@ -45,3 +45,4 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s02-X12j,Set-up,0,L,File privately before day 13. Carry original counts only. Revisit on day 14.
 7,8,title response,label,5,,Return at opening. Warm-up starts the ten-minute repair. First independent block finishes it.
 10,12,inquiry notebook,repair,0,L,Return with check. Use search group time for evidence and credit.
+5,6,s01-X5j,Warm-up,0,L,File before day 6. Return privately for the opening note check. One shared minute for all routes.
