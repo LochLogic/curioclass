@@ -535,3 +535,90 @@ physics,u04-3,,case,"support, neighbor motion, detector gap, raised load and for
 physics,u04-3,,case,E62 magnetic couplers and warming rail,"invented for practice, independent attempt only",planned,
 physics,u04-1,,case,separate rising object and level runner for the two supplied relations,"day 48, invented for practice",planned,
 physics,u04-3,,case,"stopped roller casing, radiating warm plate, suspended charges and doubled speed on a level line","day 62 repair, invented for practice",planned,
+physics,u05-1,,term,current: electric charge moving along a path,review of science-grade-4 u02-2 day 20,planned,no
+physics,u05-1,,term,generator: a device converting motion energy to electrical energy,review of science-grade-4 u02-2 day 22,planned,no
+physics,u05-1,,term,"coil: wire wound in many turns, with a current it acts like a magnet",review of science-grade-8 u03-1 day 47,planned,no
+physics,u05-1,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53,planned,no
+physics,u05-1,,term,compass needle: a small magnet that turns until it lines up with the field and shows direction,review of science-grade-8 u03-2 day 53,planned,no
+physics,u05-1,,term,circuit: a complete conducting loop,review of science-grade-4 u02-2 day 20,planned,no
+physics,u05-1,,term,stored energy: energy kept for later transfer,review of science-grade-4 u02-2 day 20,planned,no
+physics,u05-1,,model,closed circuit lines distinguished from battery-to-output energy arrows,review of science-grade-4 u02-2 day 20,planned,
+physics,u05-1,,investigation,swing card and compass observations with the current reversed,"review of science-grade-8 u03-1 days 47 and 51, reminder only",planned,
+physics,u05-1,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71,planned,
+physics,u05-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21,planned,no
+physics,u05-1,,term,baseline: a starting record for comparison,review of science-grade-4 u04-2 day 61,planned,no
+physics,u05-1,,routine,put visible changes in the question board before proposing causes,"review of physics u04-1, planned only",planned,
+physics,u05-1,,model,"field-model with a wire source, a compass response and a changing field driving charges","review of physics u03-2, planned only",planned,
+physics,u05-1,,term,chemical energy associated with the arrangement of particles in a cell,"review of physics u04-3, planned only",planned,no
+physics,u05-1,,term,induced electric field around a region of changing magnetic field,"review of physics u03-2, planned only",planned,no
+physics,u05-1,,term,measurement resolution and the uncertainty of an instrument reading,"review of physics u01-2, planned only",planned,no
+physics,u05-1,,routine,distinguish a position change from independent evidence of magnetic force,"review of physics u04-2, planned only",planned,
+physics,u05-1,,term,dynamo: a generator driven here by a bicycle wheel,day 66,planned,yes
+physics,u05-1,,term,deflection: the turn from a needle’s starting direction,day 67,planned,yes
+physics,u05-1,,term,electromagnet: a coil used as a magnet when it carries current,"day 67, supplied here without assuming earlier vocabulary",planned,yes
+physics,u05-1,,term,load: the part receiving energy from a circuit,day 67,planned,yes
+physics,u05-1,,term,induction: a changing magnetic field produces an electric field that can drive current in a closed coil,day 68,planned,yes
+physics,u05-1,,term,microampere: one millionth of an ampere,day 68,planned,yes
+physics,u05-1,,notation,"µA for microamperes, signed peaks at fixed leads, degrees from the open reference",day 68,planned,
+physics,u05-1,,case,"bicycle wheel dynamo, lamp dark, dim, brighter and dark again","day 66 original anchor sequence, invented for practice",planned,
+physics,u05-1,,model,initial dynamo field-model with a proposed current loop and mechanical input,"day 66, keep for revision",planned,
+physics,u05-1,,routine,"question board grouped by brightness, fields and energy","days 66, 68, 72 and 74",planned,
+physics,u05-1,,case,E66 rocking buoy with a sliding magnet and two flashes,"invented for practice, exit only",planned,
+physics,u05-1,,case,"reversed test lead, steady buzzer and separate steady heater",day 67 invented retrieval and practice,planned,
+physics,u05-1,,case,E67 stitching machine pauses between seams,"invented for practice, exit only",planned,
+physics,u05-1,,case,"E68 shared bench, movable detector and two selectable faces","invented for practice, timed planning exit only",planned,
+physics,u05-1,,text,Bicycle observation sequence and cutaway,"original, day 66",planned,
+physics,u05-1,,text,Five-step test wire and isolated induction procedure,"original, days 68 to 71",planned,
+physics,u05-1,,material,protected momentary switch with a teacher-set limiting resistor and fixed test lead,"day 68 demonstration, supervised individual use from day 69",planned,
+physics,u05-1,,material,isolated signed microampere meter and covered magnet on a marked coil path,"day 68 demonstration, first turns on days 69 to 71",planned,
+physics,u05-1,,investigation,guided repeated tap and passage readings before individual plan decisions,"day 68, teacher operates, unscored",planned,
+physics,u05-1,,case,selectable wire positions and gentle and brisk induction series on a centered meter,"invented for practice, days 68 to 71 fallback only",planned,
+physics,u05-1,,routine,"date separate detector decisions, justify precision and repeats, flag unusable readings and retain revisions","day 68, before independent physical evidence",planned,
+physics,u05-2,,term,repeatability across matched trials,"review of physics u01-4, planned only",planned,no
+physics,u05-2,,routine,use the spread of repeated measurements before drawing conclusions,"review of physics u04-1, planned only",planned,
+physics,u05-2,,case,a fresh isolated charged pair with a remaining field,"review of physics u04-2, planned only, day 70 invented retrieval",planned,
+physics,u05-2,,model,field sources and the direction of a compass turn,"review of physics u03-2, planned only",planned,
+physics,u05-2,,routine,separate a force reading from motion evidence,"review of physics u04-2, planned only",planned,
+physics,u05-2,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141,planned,no
+physics,u05-2,,routine,"steps, own readings, a weakness and a tested change",review of science-grade-8 u03-4 day 64,planned,
+physics,u05-2,,term,association: a pattern of things varying together,day 72,planned,yes
+physics,u05-2,,investigation,individual repeated disconnected and tapped wire comparisons at fixed compass geometry,"days 69 to 71, current focus day 69",planned,
+physics,u05-2,,investigation,"individual repeated holds, passages and withdrawals at fixed coil and meter connections","days 69 to 71, induction focus day 70",planned,
+physics,u05-2,,investigation,repeat a selected comparison after improving control or measurement quality,"day 71, keep original and dated revisions",planned,
+physics,u05-2,,routine,"three-minute supervised turns with individual written feedback, supervised retries and dated observations","days 69 to 71, paper route cannot show conduct",planned,
+physics,u05-2,,routine,select a matched pair before revealing covered readings and label provenance,"days 69 to 71, failed readings kept",planned,
+physics,u05-2,,model,current-to-field and changing-field-to-current arrows revised with controlled contrasts,days 69 to 72,planned,
+physics,u05-2,,case,E69 simultaneous opposite compass turns across a straight test lead,"invented for practice, exit only",planned,
+physics,u05-2,,case,E70 four half turns of a rotating pole and four pauses,"invented for practice, exit only",planned,
+physics,u05-2,,case,centimeter height strip and altered lead reference between two positive meter peaks,day 71 invented retrieval and conflict analysis,planned,
+physics,u05-2,,text,two positive peaks and a reversed-leads margin note,"original day 71 report, resolve against fixed-lead procedure",planned,
+physics,u05-2,,case,E71 reversing current with a changed compass distance,"invented for practice, exit only",planned,
+physics,u05-2,,case,wall clock beside a turning compass and separate stationary magnet detectors,day 72 invented for practice,planned,
+physics,u05-2,,case,E72 muted recorder and controlled pass and wait log,"invented for practice, exit only",planned,
+physics,u05-2,,routine,separate coincident timing from deliberate changes and qualify each causal arrow,day 72,planned,
+physics,u05-3,,term,electric field: the space around a charged thing where it can push or pull other charged things,review of science-grade-8 u03-4 day 64,planned,no
+physics,u05-3,,term,"turbine: a wheel turned by flowing water or air, coupled to a generator",review of science-grade-4 u02-4 day 31,planned,no
+physics,u05-3,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
+physics,u05-3,,model,"energy-transfer across the chosen boundary, with the field included","review of physics u04-2, planned only",planned,
+physics,u05-3,,routine,combine an observed result and a diagram in an explanation,"review of physics u04-3, planned only",planned,
+physics,u05-3,,routine,correct one mechanism from private feedback and try a fresh case,"review of physics u04-3, planned only",planned,
+physics,u05-3,,term,motor: a device using forces on current-carrying conductors to produce motion,day 73,planned,yes
+physics,u05-3,,model,revised dynamo from rider input through changing field and induced current to lamp output,"day 73, retain alongside first proposal",planned,
+physics,u05-3,,model,"water turbine, generator and lines delivering energy to many loads",day 73,planned,
+physics,u05-3,,model,"separate battery, motor coil, shaft and fan with magnetic forces",day 73,planned,
+physics,u05-3,,case,"raised curtain, water-driven generator and separate fan motor",day 73 invented for retrieval and practice,planned,
+physics,u05-3,,routine,"organize, develop with evidence, vary links and sentences, use precise language and conclude from evidence","days 73 and 74, formative explanation",planned,
+physics,u05-3,,case,E73 slowing conveyor supplies a heater through a generator,"invented for practice, exit only",planned,
+physics,u05-3,,case,warming bearing and contrasting accounts of the bicycle input,day 74 invented retrieval and practice,planned,
+physics,u05-3,,text,two bicycle captions for an illustrator,"original day 74 comparison, unscored",planned,
+physics,u05-3,,case,E74 loom passes with paired opposite current signs,"invented for practice, exit only",planned,
+physics,u05-3,,case,door-powered sensor and separate battery test coil,"day 75 items 1 to 4 only, invented for practice",planned,
+physics,u05-3,,text,"harvester procedure, conflicting accounts P and Q and faulty dual-change proposal","original, reserved for day 75 only",planned,
+physics,u05-3,,case,falling counterweight turning a generator feeding a lifting motor,"day 75 item 5 only, invented for practice",planned,
+physics,u05-3,,case,"separating magnets followed by a fresh drum, separate switch and clock record",day 76 invented retrieval and independent response,planned,
+physics,u05-3,,term,amplitude: the distance from rest to a top,"review of science-grade-8 u02-2 day 33, readiness only",planned,no
+physics,u05-3,,term,digital signal: a signal using distinct patterns,"review of science-grade-6 u05-4 day 130, readiness only",planned,no
+physics,u05-3,,term,noise: unwanted change added to a signal,"review of science-grade-6 u05-4 day 130, readiness only",planned,no
+physics,u05-3,,term,transmission through material and absorption within it,"review of science-grade-6 u02-3 day 32, readiness only",planned,no
+physics,u05-3,,term,reflection,"review of science-grade-6 u01-1 day 2, readiness only",planned,no
+physics,u05-3,,case,"equal-spacing wave heights, changed middle digit and pane, mirror and dark card","day 76 unit 6 readiness only, invented for practice",planned,
