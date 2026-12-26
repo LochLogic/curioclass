@@ -4,7 +4,7 @@ course: biology
 unit: 1.2
 version: draft
 credit: ours
-teacher_note: Cut apart. Give only the chosen route at the exit ticket.
+teacher_note: Display only the chosen route at the exit ticket. Keep the other route covered.
 ---
 
 # Day 6 replacement strip | pulse
