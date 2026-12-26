@@ -13,7 +13,7 @@ Label each original whole before joining amounts (D). Compare a benchmark with a
 
 Fold a paper edge three times or use a flat eighth-inch ruler. Equal steps keep gaps proportional (F). A stack counts readings. Write the value beside every dot before adding (G). Share a whole-number total by drawing equal portions. Use supplied measures only.
 
-Keep Two lengths for revision tomorrow. Give Tile readings feedback in class. On day 126 use the front of Container readings first. Keep the back covered until the operations. Use a fresh Unit 9 Drawing grid for day 125 and Missing mark for day 126.
+Return Two lengths for revision at the next meeting, day 125 if day 124 folds into day 123. Mark Tile readings during six-minute Partners or after class if Partners is shorter or omitted. On day 126 use the front of Container readings first. Keep the back covered until the operations. Use a fresh Unit 9 Drawing grid for day 125 and Missing mark for day 126.
 
 ## Before class
 
