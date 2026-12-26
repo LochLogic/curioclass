@@ -1,0 +1,17 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+2,3,s01-X2,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+3,4,s01-X3,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+4,5,s01-X4,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+5,6,s01-X5,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+6,7,s01-X6,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+7,8,s01-X7,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+8,9,s01-X8,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+9,10,s01-X9,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+10,12,s01-X10,Groups,1,,Return privately. Use the separate repair groups after comparison.
+12,13,s01-X12,Warm-up,5,,Return privately. Embed one common repair in retrieval.
+1,2,s01-R1,Teach,5,,Return with E1. Pool both slots for the ten-minute refresher. Use all ten for a single need.
+1,2,s01-R2,Teach,5,,Return with E1. Pool both slots for the ten-minute refresher. Use all ten for a single need.
+11,12,s01-E1,Groups,1,,Return all components together with private written feedback during the opening.
+11,12,s01-E2,Groups,1,,Return all components together with private written feedback during the opening.
+11,12,s01-E3,Groups,1,,Return all components together with private written feedback during the opening.
