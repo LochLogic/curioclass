@@ -52,7 +52,7 @@ Who counted in giving consent? Compare the formal rule with a demand for change,
 
 Miss: Two copies of the rule give both viewpoints.
 
-**s01-X4** independent check of backing. use bounded by sponsor purpose
+**s01-X4** independent check of backing. supported use based on sponsor purpose. limit on battle evidence
 
 Identify who backs the site through independent reporting. The commission helps explain later commemoration. Verify battle details separately.
 
