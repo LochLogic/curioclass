@@ -788,3 +788,242 @@ geometry,u04-2,,case,cylinder of radius 3 and height 8 under doubling,Day 81 con
 geometry,u04-2,,case,R1 prism with a base-parallel slice,Day 81 unit 5 readiness only. Keep a separate unscored record.,planned,
 geometry,u04-2,,case,R2 circle with radius 5 and two measures,Day 81 unit 5 readiness only. Keep a separate unscored record.,planned,
 geometry,u04-2,,case,R3 cone with radius 2 and height 9 and sphere with radius 3,Day 81 unit 5 readiness only. Keep a separate unscored record.,planned,
+geometry,u05-1,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,cylinder,"review of geometry u02-3 [cylinder], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,radius,"review of geometry u02-3 [radius], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,diameter,"review of geometry u02-3 [diameter], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,volume,"review of geometry u02-3 [volume], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,model,cylinder with a usable fill line,"review of geometry u02-3 [cylinder with a usable fill line], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,case,paper tube radius 12 depth 14,"review of geometry u02-3 [paper tube radius 12 depth 14], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,term,dilation,"review of geometry u03-1 [dilation], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,center of dilation,"review of geometry u03-1 [center of dilation], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,parallel,"review of geometry u03-1 [parallel], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,model,center rays and a scale strip,"review of geometry u03-1 [center rays and a scale strip], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,routine,turn and trace,"review of geometry u03-1 [turn and trace], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,term,similar,"review of geometry u03-2 [similar], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,routine,match corresponding vertices,"review of geometry u03-2 [match corresponding vertices], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,case,R1 prism with a base-parallel slice,"review of geometry u04-2 [R1 prism with a base-parallel slice], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,term,cross section,"review of math-grade-7 s07 [cross section], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,prism,"review of math-grade-7 s07 [prism], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,pyramid,"review of math-grade-7 s07 [pyramid], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,semicircle,"review of math-grade-7 u03-1 [semicircle], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,cone,"review of math-grade-8 s06 [cone], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,sphere,"review of math-grade-8 s06 [sphere], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,hemisphere,"review of math-grade-8 s06 [hemisphere], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-2,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,dilation,"review of geometry u03-1 [dilation], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,square with a diagonal fold,"review of geometry u04-1 [square with a diagonal fold], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,right triangle,"review of geometry u04-1 [right triangle], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,ratio-table,"review of geometry u04-2 [ratio-table], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,routine,request measurements before revealing readings,"review of geometry u04-2 [request measurements before revealing readings], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,routine,reverse lookup and forward check,"review of geometry u04-2 [reverse lookup and forward check], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,cylinder,"review of geometry u02-3 [cylinder], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,unit cube,review of math-grade-5 u01-1 [unit cube]. Recover scale factors on days 85 to 89.,planned,no
+geometry,u05-2,,term,layer,review of math-grade-5 u01-1 [layer]. Recover scale factors on days 85 to 89.,planned,no
+geometry,u05-2,,term,volume,review of math-grade-5 u01-1 [volume]. Recover scale factors on days 85 to 89.,planned,no
+geometry,u05-2,,term,surface area,"review of math-grade-6 u01-3 [surface area], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,area-model,"review of algebra-i s06 [area-model], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,quadratic,"review of algebra-i s06 [quadratic], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,function notation,"review of algebra-i u04-1 [function notation], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,domain,"review of algebra-i u04-1 [domain], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,function-table,"review of algebra-i u04-1 [function-table], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,model,graph-of-function,"review of algebra-i u04-2 [graph-of-function], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,graph,"review of algebra-i u02-2 [graph], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,inverse function,"review of algebra-i s04 [inverse function], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,square root,"review of algebra-i s07 [square root], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,ordered pair,"review of algebra-i s02 [ordered pair], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,cube root,"review of math-grade-8 s08 [cube root], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-3,,term,cylinder,"review of geometry u02-3 [cylinder], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,radius,"review of geometry u02-3 [radius], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,diameter,"review of geometry u02-3 [diameter], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,volume,"review of geometry u02-3 [volume], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,similar triangles,"review of geometry u03-2 [similar triangles], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,Pythagorean theorem,"review of geometry u03-3 [Pythagorean theorem], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,triangle proportionality,"review of geometry u03-3 [triangle proportionality], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,parallel cut with two remainder pieces,"review of geometry u03-3 [parallel cut with two remainder pieces], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,tangent,"review of geometry u04-1 [tangent], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,angle-to-ratio table,"review of geometry u04-1 [angle-to-ratio table], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,inscribed,"review of geometry u04-2 [inscribed], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,limit,"review of geometry u04-2 [limit], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,lower bound,"review of geometry u04-2 [lower bound], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,inscribed polygons with bisected central triangles,"review of geometry u04-2 [inscribed polygons with bisected central triangles], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,case,R2 circle with radius 5 and two measures,"review of geometry u04-2 [R2 circle with radius 5 and two measures], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,case,R3 cone with radius 2 and height 9 and sphere with radius 3,"review of geometry u04-2 [R3 cone with radius 2 and height 9 and sphere with radius 3], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,routine,select a ratio from the known and wanted sides,"review of geometry u04-2 [select a ratio from the known and wanted sides], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,circumference,"review of math-grade-7 u03-1 [circumference], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,circle,"review of math-grade-7 u03-1 [circle], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,area-model,"review of math-grade-7 u03-1 [area-model], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,prism,"review of math-grade-7 s07 [prism], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,pyramid,"review of math-grade-7 s07 [pyramid], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,cross section,"review of math-grade-7 s07 [cross section], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,cone,"review of math-grade-8 s06 [cone], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,sphere,"review of math-grade-8 s06 [sphere], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,hemisphere,"review of math-grade-8 s06 [hemisphere], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,layer,review of math-grade-5 u01-1 [layer]. Review with layered solids on days 90 to 96.,planned,no
+geometry,u05-3,,term,liter,"review of math-grade-6 s03 [liter], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,kilogram,"review of math-grade-6 s03 [kilogram], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,exponential,"review of algebra-i s05 [exponential], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-4,,model,cylinder with a usable fill line,"review of geometry u02-3 [cylinder with a usable fill line], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,volume,"review of geometry u02-3 [volume], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,density,"review of geometry u03-3 [density], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,constraint,"review of geometry u03-3 [constraint], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,model,usable play area and people per square meter,"review of geometry u03-3 [usable play area and people per square meter], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,case,ten by six play grid and forward capacity,"review of geometry u03-3 [ten by six play grid and forward capacity], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,model,ratio-table,"review of geometry u04-2 [ratio-table], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,routine,predict a dimension and revise against a reading,"review of geometry u04-2 [predict a dimension and revise against a reading], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,routine,request measurements before revealing readings,"review of geometry u04-2 [request measurements before revealing readings], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,routine,Private correction and fresh retry,"review of geometry u04-2 [Private correction and fresh retry], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,lower bound,"review of geometry u04-2 [lower bound], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,routine,Test each limit in its own column,"review of algebra-i u02-1 [Test each limit in its own column], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,estimate,"review of algebra-i u02-1 [estimate], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,open endpoint,"review of algebra-i u04-4 [open endpoint], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,filled endpoint,"review of algebra-i u04-4 [filled endpoint], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,domain,"review of algebra-i u04-4 [domain], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,piecewise function,"review of algebra-i s04 [piecewise function], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,step function,"review of algebra-i s04 [step function], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,absolute value,"review of algebra-i s04 [absolute value], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,model,graph-of-function,"review of algebra-i u04-2 [graph-of-function], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,model,function-table,"review of algebra-i u04-2 [function-table], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,square root,"review of algebra-i s07 [square root], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,surface area,"review of math-grade-6 u01-3 [surface area], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,model,net,"review of math-grade-6 u01-3 [net], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,net,"review of math-grade-6 u01-3 [net], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,scale,"review of math-grade-7 u01-2 [scale], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,origin,"review of math-grade-7 s02 [origin], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,model,"review of math-grade-8 s06 [model], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,cube root,"review of math-grade-8 s08 [cube root], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,unit rate,"review of math-grade-8 u02-2 [unit rate], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,liter,"review of math-grade-6 s03 [liter], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,kilogram,"review of math-grade-6 s03 [kilogram], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-1,,term,solid of rotation,Day 82. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,axis,Day 82. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,plane region,Day 82. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,oblique,Day 83. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,ellipse,Day 83. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,cutting plane,Day 83. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,apex,Day 84. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,model,paper region about an edge,Day 82. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-1,,model,plane across a solid outline,Day 83. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-1,,model,parallel layers on apex rays,Day 84. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-1,,material,paper spinner,Day 82. Offer the paper alternative.,planned,
+geometry,u05-1,,material,tabletop clay and thread,Day 83. Offer the paper alternative.,planned,
+geometry,u05-1,,investigation,two adjacent axes of one rectangle,Day 82. Introduce during guided work.,planned,
+geometry,u05-1,,investigation,change the cutting plane,Day 83. Introduce during guided work.,planned,
+geometry,u05-1,,investigation,align a stack of scaled layers,Day 84. Introduce during guided work.,planned,
+geometry,u05-1,,routine,trace a radial path before naming the solid,Day 82. Introduce during guided work.,planned,
+geometry,u05-1,,routine,draw a section face on,Day 83. Introduce during guided work.,planned,
+geometry,u05-1,,notation,distance from tip divided by full height,Day 84. Introduce during guided work.,planned,
+geometry,u05-2,,term,area scale factor,Day 85. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,term,volume scale factor,Day 87. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,term,square-root function,Day 86. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,term,cube-root function,Day 88. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,notation,k² as area multiplier,Day 85. Introduce during guided work.,planned,
+geometry,u05-2,,notation,k³ as volume multiplier,Day 87. Introduce during guided work.,planned,
+geometry,u05-2,,notation,y = √x,Day 86. Introduce during guided work.,planned,
+geometry,u05-2,,notation,y = ∛x,Day 88. Introduce during guided work.,planned,
+geometry,u05-2,,model,unit cube array with hidden layers,Day 87. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-2,,investigation,rescale a partition in two directions,Day 85. Introduce during guided work.,planned,
+geometry,u05-2,,investigation,count hidden layers and check a cylinder by substitution,Day 87. Introduce during guided work.,planned,
+geometry,u05-2,,investigation,measure corresponding box edges,Day 89. Introduce during guided work.,planned,
+geometry,u05-2,,routine,reverse the measurement columns and check the power,Day 86. Introduce during guided work.,planned,
+geometry,u05-2,,routine,separate the physical branch from the mathematical graph,Day 88. Introduce during guided work.,planned,
+geometry,u05-2,,routine,identify the known factor before changing columns,Day 89. Introduce during guided work.,planned,
+geometry,u05-3,,term,circumscribed polygon,Day 90. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,Cavalieri's principle,Day 91. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,perpendicular height,Day 91. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,dissection,Day 93. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,composite solid,Day 96. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,notation,C/2 times r,Day 90. Introduce during guided work.,planned,
+geometry,u05-3,,notation,B(1 − z/h)²,Day 94. Introduce during guided work.,planned,
+geometry,u05-3,,model,alternating disk wedges,Day 90. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,model,sheared card stack,Day 91. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,model,cube partition with a corner apex,Day 93. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,model,corresponding pyramid and cone sections,Day 94. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,material,matching corner pyramid nets,Day 93. Offer the paper alternative.,planned,
+geometry,u05-3,,investigation,refine inner and outer regular polygons,Day 90. Introduce during guided work.,planned,
+geometry,u05-3,,investigation,slide corresponding layers sideways,Day 91. Introduce during guided work.,planned,
+geometry,u05-3,,investigation,assemble a cube from interchangeable corner pieces,Day 93. Introduce during guided work.,planned,
+geometry,u05-3,,routine,compare areas at all corresponding heights,Day 91. Introduce during guided work.,planned,
+geometry,u05-3,,routine,carry the unit through each product,Day 92. Introduce during guided work.,planned,
+geometry,u05-3,,routine,substitute a dimension back into the volume rule,Day 95. Introduce during guided work.,planned,
+geometry,u05-3,,routine,mark seams before adding or subtracting volumes,Day 96. Introduce during guided work.,planned,
+geometry,u05-4,,term,design,Day 97. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,idealization,Day 97. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,per unit,Day 98. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,mass density,Day 98. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,population density,Day 98. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,units,Day 98. Introduce during guided work.,planned,no
+geometry,u05-4,,model,open tray with a fixed base area,Day 97. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-4,,model,separate material and district quotients,Day 98. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-4,,model,closed container and measured prototype,Day 100. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-4,,investigation,revise a tray under a material allowance,Day 97. Introduce during guided work.,planned,
+geometry,u05-4,,investigation,validate nominal capacity with independent readings,Day 100. Introduce during guided work.,planned,
+geometry,u05-4,,routine,put the requested quotient unit first,Day 98. Introduce during guided work.,planned,
+geometry,u05-4,,routine,interpret zero and one interval on each axis,Day 99. Introduce during guided work.,planned,
+geometry,u05-4,,routine,compare measured capacity with tolerance,Day 100. Introduce during guided work.,planned,
+geometry,u05-4,,notation,g/cm³ and residents/km²,Day 98. Introduce during guided work.,planned,
+geometry,u05-4,,notation,open and filled endpoints for step intervals,Day 99. Introduce during guided work.,planned,
+geometry,u05-3,,routine,recover height or area by reversing the volume calculation,Day 94. Introduce during guided work.,planned,
+geometry,u05-4,,routine,derive a root rule from a measured power,Day 99. Introduce during guided work.,planned,
+geometry,u05-1,,case,compare a long and short axis and scale a 4 by 5 cylinder,Day 82 practice only. Use invented measurements.,planned,
+geometry,u05-1,,case,Day 82 evidence: midpoint fold on a 26 by 17 rectangular slip,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-1,,case,single cuts of filled solids and three invented spans,Day 83 practice only. Use invented measurements.,planned,
+geometry,u05-1,,case,Day 83 evidence: hollow tube in three orientations,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-1,,case,three rectangular layers and a two-fifths section,Day 84 practice only. Use invented measurements.,planned,
+geometry,u05-1,,case,Day 84 evidence: off-center pentagon frame with heights 15 and 35,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,four regions for x plus 3 and a reduced parallelogram,Day 85 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 85 evidence: frame opening enlarged by five fourths,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,reverse the linear rule and bound the root of 30,Day 86 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 86 evidence: tile with area ratio 121 over 25,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,single unit to block and symbolic cylinder,Day 87 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 87 evidence: unit arrays with edge counts six and fifteen,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,signed table and twentyfold target,Day 88 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 88 evidence: display with volume factor 125 over 64,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,box spans 24 and 36 and a missing table column,Day 89 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 89 evidence: coated finial with coverage factor 81 over 49,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,radius 6 and joined cylinders of common height,Day 90 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 90 evidence: unequal seam on cylinder spanning 2.6 and height 23,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,Day 90 evidence: paired polygon gap and wedge annotations,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,shifted equal cards and matched rectangular bases,Day 91 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 91 evidence: red stripe with concealed stack tops,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,doubled sample and braced 45 degree prism,Day 92 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 92 evidence: oblique prism with base 38 and projection 7,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,corner solids and matching triangular faces,Day 93 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 93 evidence: ABCF ABEF ADEF exploded triangular prism,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,cone of radius 7 and matching areas at level four,Day 94 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 94 evidence: cone of radius 17 measured down from the tip,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,pyramid volume 324 and cone volume 84 pi,Day 95 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 95 evidence: vary the dimensions holding 775 pi fixed,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,rotated taper and prism with pyramid roof,Day 96 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 96 evidence: hemispherical hollow across 22 in cube of edge 26,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,open tray 28 by 5 by 4 with a shorter rim,Day 97 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 97 evidence: closed pair at limits 690 and 495,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,32 by 5 prism and district of 936 residents,Day 98 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 98 evidence: 0.32 liter cell with mass 896 grams,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 98 evidence: merged districts of 3750 and 2250 residents,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,shifted root graphs and a step at two,Day 99 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 99 evidence: signed displacement window from negative 125 to 125,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 99 evidence: four blank grids with unit step at zero,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,turn a prism to a different face,Day 100 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 100 evidence: square inside base seven and contents mass 1078 grams,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 100 evidence: closed storage design at 0.6 liter and measured prototype,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 100 evidence: nominal material and district projection with mass graph,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: six slice outlines and three rotations,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: six pyramids meeting at cube center,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: wedge area reconstruction,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: oblique cylinder with base area 20,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: two polygon bounds and common limit,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: general cone extension,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: four volume estimates and formulas,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: paired cone and pyramid scaling,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,four simultaneous correction tables,Day 102 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 102 evidence: top-view chord width,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: oblique cone of base area 51,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: shifted root outputs zero and negative one,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: 0.14 liter label,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: perimeter to area bound,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: tube opening and clearance,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: equal groups of 840 residents,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: moving prism edge with area 74,Reserve for independent evidence. Keep out of examples and practice.,planned,
