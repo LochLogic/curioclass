@@ -12,7 +12,7 @@ Read the steps before proposing changes. Rotate jobs each day. Stop for discomfo
 
 ## Pulse
 
-Clear the space. Work as timer, observer and recorder. A seated volunteer counts their own wrist beats for 30 seconds. Follow with 30 seconds of optional light movement. Sit for readings. Count whole beats for 30 seconds starting at recovery minutes 0, 1, 2 and 3. Use the final 30 seconds to log. Use a timer showing seconds. For the seated comparison replace movement with rest.
+Clear the space. Work as timer, observer and recorder. A seated volunteer counts their own wrist beats for 30 seconds. Follow with 30 seconds of optional light movement, such as marching in place. Sit for readings. Count whole beats for 30 seconds starting at recovery minutes 0, 1, 2 and 3. Use the final 30 seconds to log. Use a timer showing seconds.
 
 Keep counts folded. Share only an anonymous change with permission. Time or log windows while seated. Mark a missed start or unclear beat count missing. Rest before another try. Use the printed series if needed.
 
