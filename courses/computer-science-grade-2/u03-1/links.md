@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use the actual lantern build. Leave every box empty. Read the three row names aloud. A missing part may come from the mixed spare blocks.
+teacher_note: Use the actual lantern build. Leave every box empty. Read the three row names aloud. A child draws only the marked rows, or one row for practice. A missing part may come from the mixed spare blocks.
 ---
 # My lantern trial
 

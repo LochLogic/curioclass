@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Four empty frames. The small pictures are mixed on purpose, so do not read them as an order. A child may copy a picture or draw their own.
+teacher_note: Four empty frames. The small pictures are mixed on purpose, so do not read them as an order. A child may start from a picture, but a copied picture alone is unclear. Each frame needs the child's own block, run or change.
 ---
 # How I built it
 
