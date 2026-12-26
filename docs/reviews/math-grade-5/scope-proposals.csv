@@ -9,3 +9,24 @@ when,course,day,column,scope_value,proposed
 2026-12-25 23:04:05,math-grade-5,116,retrieves,,m4-area-perimeter-formulas
 2026-12-25 23:04:05,math-grade-5,118,retrieves,,m5-read-compare-thousandths
 2026-12-25 23:44:47,math-grade-5,114,assess,,observe
+2026-12-26 02:44:21,math-grade-5,119,retrieves,,m5-decimal-operations; m4-equivalent-fractions; m4-fraction-add-sub; m4-mixed-numbers; m4-factors-multiples
+2026-12-26 02:44:21,math-grade-5,120,retrieves,,m5-decimal-operations
+2026-12-26 02:44:21,math-grade-5,121,retrieves,,m5-multiply-algorithm
+2026-12-26 02:44:21,math-grade-5,122,retrieves,,m5-decimal-operations
+2026-12-26 02:44:21,math-grade-5,123,assess,,observe
+2026-12-26 02:44:21,math-grade-5,123,retrieves,,m5-read-compare-thousandths; m4-compare-fractions
+2026-12-26 02:44:21,math-grade-5,124,retrieves,,m5-multiply-algorithm
+2026-12-26 02:44:21,math-grade-5,125,retrieves,,m5-decimal-operations; m4-line-plots-eighths
+2026-12-26 02:44:21,math-grade-5,126,assess,,observe
+2026-12-26 02:44:21,math-grade-5,126,retrieves,,m5-fraction-as-division
+2026-12-26 02:44:21,math-grade-5,127,retrieves,,m5-multiply-algorithm; m4-multiply-multidigit; m4-mult-comparison; m5-fraction-times-whole
+2026-12-26 02:44:21,math-grade-5,128,retrieves,,m5-fraction-times-whole
+2026-12-26 02:44:21,math-grade-5,129,retrieves,,m5-fraction-as-division
+2026-12-26 02:44:21,math-grade-5,130,assess,,observe
+2026-12-26 02:44:21,math-grade-5,130,retrieves,,m5-multiply-algorithm
+2026-12-26 02:44:21,math-grade-5,131,retrieves,,m5-fraction-times-whole
+2026-12-26 02:44:21,math-grade-5,132,assess,,observe
+2026-12-26 02:44:21,math-grade-5,132,retrieves,,m5-fraction-times-whole
+2026-12-26 02:44:21,math-grade-5,134,skills,m5-add-sub-unlike; m5-fraction-add-sub-problems; m5-line-plots; m5-scaling,m5-add-sub-unlike; m5-fraction-add-sub-problems; m5-line-plots; m5-scaling; m5-multiply-algorithm
+2026-12-26 02:44:21,math-grade-5,134,codes,5.NF.A.1; 5.NF.A.2; 5.MD.B.2; 5.NF.B.5a; 5.NF.B.5b,5.NF.A.1; 5.NF.A.2; 5.MD.B.2; 5.NF.B.5a; 5.NF.B.5b; 5.NBT.B.5
+2026-12-26 02:44:21,math-grade-5,134,retrieves,,m5-read-compare-thousandths

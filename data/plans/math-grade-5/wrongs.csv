@@ -1247,3 +1247,51 @@ s08-P118-11,0.6790,6790/10000,0.679,C,Appends a zero.
 s08-P118-12,"456,000 kilometers",456*1000,456000,F,Always multiplies.
 s08-P118-13,11.4 feet,114/10,11.4,E,Uses a factor of ten.
 s08-P118-14,670 meters,67*100/10,670,I,Scales by a hundred.
+s09-X119,2/10,F(1+1;4+6),1/5,A,Adds denominators when adding fractions.
+s09-X120,11/12 − 1/12 = 10/12,F(11-1;12),5/6,B,Changes a denominator without changing the numerator.
+s09-X121,96 is invalid because 24 works.,,,L,Rejects a common denominator because it is not least.
+s09-X122,2 5/8,2+F(6-1;8),21/8,C,Subtracts the smaller fractional part from the larger regardless of order.
+s09-X123,Exactly 2 meters from rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-X124,4/14,F(3+1;10+4),2/7,A,Adds denominators when adding fractions.
+s09-X124,Only 20 works because it is least.,,,L,Rejects a common denominator because it is not least.
+s09-X125,Three marks mean 3 inches.,,,G,Counts plot marks as the total measured quantity.
+s09-X125,Three equally spaced marks.,,,F,Uses unequal intervals for equal measurement increments on a plot.
+s09-X126,Four marks mean 4 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-X127,Both larger because multiplication increases size.,,,H,Believes multiplication always increases a positive quantity.
+s09-X128,Beyond 3/4 because multiplying enlarges.,,,H,Believes multiplication always increases a positive quantity.
+s09-X129,Multiplication makes all three larger.,,,H,Believes multiplication always increases a positive quantity.
+s09-X130,Every factor enlarges it.,,,H,Believes multiplication always increases a positive quantity.
+s09-X131,4/21,F(4;7*3),4/21,B,Changes a denominator without changing the numerator.
+s09-X132,Above 5/4 because multiplication enlarges.,,,H,Believes multiplication always increases a positive quantity.
+s09-X132,5/18,F(5;6*3),5/18,B,Changes a denominator without changing the numerator.
+s09-X134a,12/22,F(7+5;10+12),6/11,A,Adds denominators when adding fractions.
+s09-X134b,4/27,F(4;27),4/27,B,Changes a denominator without changing the numerator.
+s09-X134c,2 5/24,2+F(9-4;24),53/24,C,Subtracts the smaller fractional part from the larger regardless of order.
+s09-X134d,5/6 of either ribbon,F(1;2)+F(1;3),5/6,D,Combines fractions of incompatible wholes as fractions of one whole.
+s09-X134e,Exactly 1 1/2 meters by rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-X134f,Equal gaps between the three readings.,,,F,Uses unequal intervals for equal measurement increments on a plot.
+s09-X134g,Three dots mean 3 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-X134h,Larger because multiplication enlarges.,,,H,Believes multiplication always increases a positive quantity.
+s09-X134i,"Adding three works, giving 6/10.",F(3+3;7+3),3/5,I,Adds the same number to numerator and denominator to make an equivalent fraction.
+s09-X134j,Greater because the factor exceeds one.,,,J,Says multiplying zero by a factor above one makes zero larger.
+s09-X134k,"4,248 + 2,124 = 6,372",708*6+708*3,6372,K,Leaves the tens partial product in the ones position.
+s09-X134l,No because 28 works.,,,L,Rejects a common denominator because it is not least.
+s09-P1a,1 5/7 meters,1+F(2+3;3+4),12/7,A,Adds denominators when adding fractions.
+s09-P1a,Exactly 2 1/2 meters by rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-P1b,Exactly 1 1/2 meters by rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-P0,Six marks mean 6 inches.,,,G,Counts plot marks as the total measured quantity.
+s09-P2a,Equal gaps between the three occupied positions.,,,F,Uses unequal intervals for equal measurement increments on a plot.
+s09-P2b,Four dots mean 4 liters and no difference.,,,G,Counts plot marks as the total measured quantity.
+s09-P2c,Two dots mean 2 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-P2d,Four marks mean 4 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-P2e,"Four dots mean 4 liters, hence 1 liter each.",,,G,Counts plot marks as the total measured quantity.
+s09-M1a,"7,040",1408*(2+3),7040,K,Leaves the tens partial product in the ones position.
+s09-M1b,"14,616 by placing twenty tens as twenty ones.",609*(4+20),14616,K,Leaves the tens partial product in the ones position.
+s09-S1a,All products must be larger.,,,H,Believes multiplication always increases a positive quantity.
+s09-S1b1,Every factor adds copies.,,,H,Believes multiplication always increases a positive quantity.
+s09-S1b2,Zero grows when doubled.,,,J,Says multiplying zero by a factor above one makes zero larger.
+s09-S1b3,Add four to get 7/9.,F(3+4;5+4),7/9,I,Adds the same number to numerator and denominator to make an equivalent fraction.
+s09-C1a1,12/15,F(5+7;6+9),4/5,A,Adds denominators when adding fractions.
+s09-C1a2,21/24 − 1/24 = 20/24,F(21-1;24),5/6,B,Changes a denominator without changing the numerator.
+s09-C1b1,3 6/9,3+F(6;9),11/3,A,Adds denominators when adding fractions.
+s09-C1b2,3 7/12,3+F(9-2;12),43/12,C,Subtracts the smaller fractional part from the larger regardless of order.
