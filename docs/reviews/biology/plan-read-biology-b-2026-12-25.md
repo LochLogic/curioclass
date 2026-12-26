@@ -120,3 +120,66 @@ I applied the single-ask check to distinct deliverables. Evidence supporting one
 I checked the supplied keys against the packets. For example the ten bean rows sum to 12, 20, 36, 20 and 12. The nonyellow dog expectation is 9 to 3. The later ridge median is six because positions 40 and 41 both fall in the last group. The island loss rates differ by a factor of 300,000. Day 109's six seated five-minute rounds fit if the reply and recording stay inside each minute. Preserve the bean allergy check, no-handling fallback, washing capacity and full cleanup.
 
 I used filtered science ledger queries and the named source maps. No day pages, source CSVs, adjacent units or live tools were inspected. The handoffs from days 57 and 78, the receiving work on days 76 to 78 and 124, and the match to Unit 9 field 4 remain unverified. Page fit, classroom speed and source-row dates cannot be certified here. The pre-write course gate reported zero failing biology lines, with index-reports and plan-links nonzero and no new biology lines.
+
+## Fixes applied (2026-12-25)
+
+1. Partly. s08.md:83. Moved C outside listening and preserved six five-minute rounds in the section. Unit 8 field 5 and the generated day 120 row still follow the 18-minute scope requirement. The lead must reconcile that schedule.
+2. Partly. s08.md:83. Preserved day 121 and excluded the plateau ending from the two points. The scope and day 121 row still require the 50-minute saving. The lead must resolve it.
+3. Applied. u06-3.md:67-69. Day 85 separates D and G before 13 minutes alone.
+4. Applied. u06-3.md:157-164. Day 87 funds alignment and cleanup. Day 88 moves bin guidance ahead of graphing.
+5. Applied. u05-3.md:56. Day 70 separates F, G and H before 11 independent minutes.
+6. Applied. u05-2.md:43. Day 65 protects both five-minute groups and ten minutes alone.
+7. Applied. u08-2.md:64. Day 120 uses the date comparison slot for the range correction before listening.
+8. Applied. u07-4.md:62. Day 109 separates C and D. Folded reconciliation uses silent time and feedback returns before the sitting.
+9. Applied. u06-4.md:86. The fold requires a separate supervised 15-minute return or retention of both meetings.
+10. Applied. u05-4.md:94. Folded day 71 keeps both revisions, the seep boundary, E71 and immediate corrections with residual needs on day 75.
+11. Applied. u05-1.md:56. Moved all five guided retries before the full day 58 to 62 records.
+12. Applied. u05-2.md:43. Moved day 63 and 64 guidance before graphing and ranking.
+13. Applied. u05-3.md:56. Moved day 66 to 69 guidance before the complete independent records.
+14. Applied. u05-4.md:133. Moved both full-day conferences before the independent work and provided a private fold comparison.
+15. Applied. u06-1.md:44. Reserved separate conferences before day 79 to 81 solo work.
+16. Applied. u06-2.md:87. Replaced optional exchanges with guidance before days 82 to 84 individual records.
+17. Applied. u06-3.md:140. Separated quota and inherited-only checks from the independent blocks on days 86 and 89.
+18. Applied. u06-4.md:148-150. Day 91 uses the caption slot for expression repair before 13 minutes alone.
+19. Applied. u07-1.md:51. Placed guided retries ahead of days 95 to 98 independent work.
+20. Applied. u07-2.md:42. Moved the theory and acquired-trait groups before the day 99 and 101 records.
+21. Applied. u07-3.md:92. Protected the full day 102 to 104 blocks, including graph setup.
+22. Applied. u07-4.md:99. Used heading and legend slots for day 106 and 110 guidance.
+23. Applied. u08-1.md:111. Day 115 gives everyone the soil conflict after separate timeline support.
+24. Applied. u08-2.md:128-130. Day 119 protects 15 independent minutes after the barrier check.
+25. Applied. u05-1.md:18. Marked sections 3.1, 3.3, 4.1 and 4.3 planned only with supplied records.
+26. Applied. u05-2.md:130. Qualified the station, comparison and revision links and supplied their models.
+27. Applied. u05-3.md:186. Qualified the food and source links and supplied the records.
+28. Applied. u05-4.md:17. Qualified the boundary and production links and made day 77 conditional.
+29. Applied. u08-1.md:18. Qualified the map, fossil, selection, gas, matter and share dependencies with replacements.
+30. Applied. u08-2.md:18. Qualified prior biology work and supplied maps, comparisons and critique support.
+31. Applied. u08-3.md:138. Qualified section 7.2 and rebuilt the order from the cold example.
+32. Applied. u06-3.md:114. Qualified section 5.1 and distinguished the supplied spinner bridge from completed math work.
+33. Applied. u06-1.md:77-79. Day 79 reserves three opening minutes for the sketch and checks observations in Together.
+34. Applied. u06-4.md:199. Qualified section 5.3 and supplied the two-pool comparison.
+35. Applied. u05-3.md:30-34. E67 now follows a single-site recruitment audit.
+36. Applied. u06-4.md:46-52. Day 91 tests parental evidence and reserves the combined universal claims.
+37. Applied. u08-2.md:32-36. Day 118 uses unresolved breeding and partial searches before the reserved comparison.
+38. Applied. u06-3.md:47-51. The worked relation uses supplied axes and endpoints. E89 reserves construction and interpolation.
+39. Applied. u06-4.md:75-82. E94 requires the egg route and the limit of scale evidence.
+40. Applied. u05-4.md:85-90. Placed a distinct Shape line after each E75, E94 and E112 version.
+41. Applied. u05-1.md:42-46. Integrated E61, E68 and E70 evidence into a prediction, replacement diagram and design correction.
+42. Applied. u05-2.md:35. Recast the seven cited exits as single evidence-bearing responses.
+43. Applied. s05.md:74. Unit 5 and the section use separate cues within four scored records.
+44. Applied. s06.md:72. Unit 6 keeps E84 recognition through selectable labels and splits the remaining graph, question, council and scored prompts.
+45. Applied. s07.md:49. Unit 7 separates evidence cues in retained and sitting tasks and integrates the four exits and map.
+46. Applied. s08.md:69. Unit 8 uses separate scoring cues, a bounded rebuttal and unified pond, woodland and coast tasks.
+47. Applied. u08-2.md:38. Unified the dating and pond decisions and aligned the latter with unit 9.
+48. Applied. u05-1.md:131. Restored the day 60 rates explicitly for the basin.
+49. Applied. u05-2.md:106. Expanded coverage to place and time before the reserved bloom case.
+50. Applied. u05-4.md:86. Specified complete counts of all species within one fixed plot.
+51. Applied. u07-1.md:104. Identified amino acid and habitat as prior reviews.
+52. Applied. u07-2.md:95-97. Held pod supply fixed while changing access in the run and recall.
+53. Applied. u07-3.md:117. Allowed 25 minutes for each set of exits and individual retained-work cues.
+54. Applied. u07-5.md:67. Separated the two map flags and selected the shell group from current evidence.
+55. Applied. u08-1.md:42-46. Changed meadow runoff to sediment and supplied matched pond counts without an animal verdict.
+56. Applied. u08-1.md:145-146. Added four timed count pairs with rates and three timelines with generation and coverage details.
+57. Applied. u07-4.md:97-99. Made the nectar writing model unconditional.
+58. Applied. u08-3.md:120-126. Moved three explanation and two collection minutes after the coast response.
+59. Applied. u06-2.md:139. Marked section 5.3 planned only and supplied the rival explanation.
+60. Applied. u07-3.md:45-49. Finished F in the opening and protected both revisions with the wax return on day 106.
