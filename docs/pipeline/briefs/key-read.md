@@ -21,6 +21,10 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
   sets out, or on a practice item. `--ids` takes only check items, so copy a practice item's exact words into this file.
   Name the sheet students really use, in the order they use it. **Never put an answer, an expected result or how
   something is scored in this file.** The tool catches only a full printed answer of 5 words or more, so read it yourself.
+- **Kindergarten to grade 2, and ELD, always need a directions file** (2026-12-26: two units came back with most items
+  unsolved because the teacher speaks every question). Copy the day script's words for each item, in the order children
+  hear them. Give a made-up record for any class trial, partner's line or earlier work the item needs.
+- **Commit titles.** Name only the course and unit when you commit a repair to a check item. Titles get seen.
 - **Class data.** Give made-up data for an item that needs it, labeled "Sample for checking keys only. Not class
   results." Otherwise the reader must leave that item unsolved.
 - Before the reader starts, run `python -X utf8 scripts/keyread.py draw {course} {unit}` outside the sandbox. Add `--directions {directions}` if there is a file.
@@ -54,6 +58,7 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
    - Don't open, search or list items.csv, wrongs.csv, plans, days, keys, openers, the ledger, docs/reviews/, any
      course folder, the run's pictures folder, git history, the script's code, kit files or anything else in
      _scratch/. File names count too.
+   - Run no git command and list no folder before reveal. Commit titles named answers to two readers on 2026-12-26.
    - Put helper files in a new folder, `_scratch/l87/tmp/{course}-read-u{unit}/`. If it already has files, add `-2`,
      then `-3`. Check that exact path only; don't list the folder around it.
    - If you see an answer by any route, stop looking. Write down the item id and what you saw. It goes in `--exposed`.
