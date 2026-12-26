@@ -83,7 +83,9 @@ robot on the paper path, runs them; switch at the halfway signal), IC3 and ESR2 
 
 Assessment: the end-of-unit assessment on day 19 (label three new pieces of information; lay block cards for a new
 algorithm; find and fix one bug; spoken, the steps taken and whose idea), response time day 20. E2-PRO-RD-06 is met
-twice: the block look-for on day 17 (after days 14 and 15 taught what each block does) and the spoken steps on day 19.
+twice: the block look-for on day 17 (after days 14 and 15 taught what each block does) and the steps on day 19. Both
+times each child answers alone in pictures, the scored record, and then says it aloud. The teacher privately hears
+children whose sheet is unclear: up to six on day 18 and seven on day 19, 60 seconds each.
 Day 17's pair program also has a three-line product look-for, by exception and unscored, that day 20 uses: it has a
 start (event); the repeat holds the steps that repeat; it was tested and changed when it went wrong. Day 19 stays the
 scored code item.
@@ -148,13 +150,15 @@ whole class together, about 10 minutes, collected from every child; then the day
 groups of six, about 3 minutes a group (about 15 minutes), while the rest of the class does a quiet unscored picture
 task (draw your own step-card, or color the next unit's anchor card). The sitting opens with settling and instructions,
 not a retrieval task: with them that is about 27 to 28 of 30 minutes, and the last minutes put the picture task away.
+Day 19 is the exception to the five groups: its item asks for two answers, so all children draw them at once in the same
+15 minutes, then tell a partner, and the teacher hears only the unclear ones (unit 3 plan, field 5).
 
 Neither check follows a separate end-of-unit assessment: each is its unit's end-of-unit assessment, so its unit items
 are unseen and its earlier-unit items are new forms, never the cards of days 5 or 19 (both more than two weeks before).
 
 **Owned codes not sampled on a course-level check**, and why: E2-SYS-IM-13 (unit 1's day 5 record is carried unscored
 on day 11; the mid-year check holds one spoken item already); E2-PRO-PD-04 and E2-PRO-RD-06 (unit 3's day 19 record,
-each child's laid program and spoken steps, is carried unscored on day 26, where the one spoken item is E2-DAT-IM-10);
+each child's laid program and recounted steps, is carried unscored on day 26, where the one spoken item is E2-DAT-IM-10);
 E2-SOC-HU-15, E2-SOC-HI-14 and E2-SOC-CE-16 (unit 5 follows the year-end check and is checked by its own day 31). The
 frame sets both checks this way; any change is the frame's.
 
@@ -169,7 +173,7 @@ practice time. Device days keep about 8 to 15 minutes at the keys (day 2 and day
 trace are never cut, and the five assessment days (5, 11, 19, 26, 31) open with settling and instructions, not a
 retrieval task, at every length. At 25 minutes, two minutes of settling, 10 minutes of paper items read aloud and four
 spoken groups (12 minutes) fill the sitting; the fifth group of six is heard at the respond day's opening in place of
-its retrieval.
+its retrieval. Day 19 has no groups: its 12 minutes hold the same drawing time and four private turns.
 
 **A year about 10 school days short (two weeks, two sessions).** Two fold-in days, both Fluency, nothing assessed and no
 owned part on them alone:
