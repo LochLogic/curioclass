@@ -20,6 +20,10 @@ Trace the two families in different inks. Keep the origin of a bar separate from
 
 ## What to do with a miss
 
+Start On your own with one minute of prompting for the group from yesterday’s tickets, or everyone if more than ten share a miss. Others begin alone. For four minutes each student corrects or confirms the work independently on their own page. Check silently. Keep storage separate.
+
+In order from day 111, look for both growth causes, both parental bars inside the nucleus, an instruction arrow to a separate protein, separate routes for making and using food, the gene and the protein’s job on the cattle model, then a measured result and a limit of the birth record.
+
 | Letter | Contrast to show and day | If more than ten miss, use five minutes |
 |---|---|---|
 | K | Day 111. “Only feed matters.” Differences at birth predate later feed. | During On your own put the birth record beside the feed arrow and add inheritance. |
