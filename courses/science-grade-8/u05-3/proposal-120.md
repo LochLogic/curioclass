@@ -8,5 +8,3 @@ credit: ours
 # A scarce crop
 
 Invented for practice. A valley has few seeds of a grain that grows in dry ground. A grower proposes selling the first new seed packets only to farms that can pay in advance.
-
-[[s05-P120-2]]

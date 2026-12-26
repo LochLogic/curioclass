@@ -5,22 +5,12 @@ unit: 5.3
 version: draft
 credit: ours
 ---
-# Three private records
+# Drafts
 
-### Side 1
-
-**Nursery**
-
-[[s05-P3]]
+**1.** [[s05-P3]]
 
 <div style="page-break-before:always"></div>
 
-### Side 2
+**2.** [[s05-P1]]
 
-**Pond animal**
-
-[[s05-P1]]
-
-**Pond cells**
-
-[[s05-P2]]
+**3.** [[s05-P2]]
