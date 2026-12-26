@@ -98,3 +98,44 @@ One row counts one correction, grouping repeated instances with the same cause. 
 - The two unit transitions agree on the three R2 flags. Days 136, 139 and 144 receive structure, support and research respectively. The first narrative, explanation and argument drafts remain unscored until revision. The separate diagnostic sorts and 0 to 2 component scores apply to different records.
 - No demand for personal disclosure, athletic performance, belief, impersonation, water testing or a vote over Tribal rights surfaced. Keep the originals linked and distinguish the temperature simulation from measurements. The unit plans name the historical, literary and river sources. Keep the stated checks on the Hermes gloss, advocacy attribution, image rights and link availability open.
 - This read covers the plans and filtered ledger claims. The file boundary excluded the text and source inventories, day pages and actual playback. I could not independently confirm registration, final manuscript wording and lengths, every protected word in those manuscripts, linked text coverage, finished film effects or printed page fit. The conditional camera key stays provisional. No lower-layer finding was used to fail a section.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Restored the registered Birch editorial and kept judgments about the recommendations off the student text.
+2. Partly. Reserved locations in the assigned works for E114 to E123, E126, E127, E133 and E134. E128 and E130 explicitly name separately registered cold works. Refer their eligibility under the cold-text exception to the lead before release.
+3. Applied. Replaced invented transfer cards with held readings, data and claims from unit 6. Kept the existing E149 and E151 tasks.
+4. Applied. Removed speed from the Hermes gloss. Credit requires connecting the messenger role to the handoff.
+5. Applied. Removed the interpretation from the Ariadne gloss and kept the inference in the key.
+6. Partly. Aligned live and optional playback routes and required observed evidence. Day 148 stays formative. Scope relies on rehearsal to fill gaps, while field 5 forbids this. Leave unobserved components pending and refer coverage before scoring.
+7. Applied. Day 123 now fits one minute for setup, two for preparation, six for turns and one for notes.
+8. Applied. Separated the R1 and E113 repairs even when both need a whole-class response.
+9. Applied. Moved the day 137 repair out of the model and protected the reading.
+10. Applied. Gave the day 126 repair a distinct slot from the opening and return.
+11. Applied. Separated repairs from the required openings on days 129 and 151.
+12. Applied. Preserved eight minutes of argument revision and five of E152 display repair on day 155.
+13. Applied. Identified citation as review from grade 6 days 148 and 154 and distinguished the new publisher information.
+14. Applied. Supplied the Schenk chart and federal monitoring page with full source strips and keyed both at E146.
+15. Applied. Held Charis and the opening appeal for E127 while keeping Zeus in instruction.
+16. Applied. Required collection of prior responses before issuing 131.4 on a separate sheet.
+17. Applied. E152 now asks speakers to correct a visitor’s unit error with a fresh pair of dates and a gesture.
+18. Applied. Returned the claim before E133 and aligned the partner citation, sound and turn with the judgment.
+19. Applied. Split day 131 into six, three and two keyed parts before the delayed comparison. Split day 132 into five timed responses.
+20. Applied. Gave each recommendation a row with four independently keyed spaces and required reasons.
+21. Applied. Combined the linked unit 5 prompts into single interpretations with supporting annotations.
+22. Applied. Separated the word record from the source judgment and connected evidence to each unit 6 decision.
+23. Partly. Changed the tested rhyme to hide and outside. Kept bold in the registered P1 text and required a new contextual reading. Replacing its wording needs a text change outside this job.
+24. Applied. Limited judged practice to interaction and kept personal revisions unjudged.
+25. Applied. Practiced labels or gaps separately and held the complete source judgments for the exits.
+26. Applied. Kept maps and practice notes in folders and specified the returns needed for revision on days 130 and 134.
+27. Applied. Scheduled supervised playback before day 125 or a dated pending makeup if access still fails.
+28. Applied. Collect logs after reading and packets only after speakers finish on day 152.
+29. Applied. Assigned marking batches to specific evenings, protected both 165-minute blocks and flagged unavailable return windows.
+30. Applied. Placed the five-minute check after the 25-minute day 151 argument.
+31. Applied. Treated Goodman as a bibliographic lead only until the actual evidence check on day 146.
+32. Applied. Identified the whole sediment reading and allocated 7:10 and 6:50 for the 792- and 751-word accounts. Referred the excerpt and scope discrepancies without shortening the readings.
+33. Applied. Scheduled full supervised makeups before the next return, with feedback held until collection.
+34. Applied. Added a private handoff before day 157 for both passage records and E156.
+35. Applied. Budgeted 45-second moves on days 147 and 155 and clarified the day 152 transitions.
+36. Applied. Put Shape lines on their own for each owned task.
+37. Applied. Joined linked stems into single evidence-based responses with the corresponding keys.
+38. Applied. Added review origins and distinguished oral accuracy from accuracy against the record.

@@ -130,3 +130,62 @@ If the school cannot supply the time for the slower reading path in finding 12, 
 - I treated an explanation with required support as one ask. Separate outputs are flagged even where the same record holds both. The one-ask findings are SOFT where the work remains teachable and the evidence survives. Unjudged folder writing does not by itself violate the shape rule. I found no mixed scale on a single record. The day 29 six-group discussion fits its normal 36 minutes plus five changes. The day 83 performances fit in parallel when all six recording setups work.
 - Safety provisions include private participation, no forced disclosure or historical impersonation, no illness enactment and no repetition of racial insults. The day 71 claim needs the source action above. No external source access was attempted in this plan read.
 - I could compare the assessment texts printed in the plans and trace named holds. I could not independently verify the registered manuscripts, excerpt contents, paragraph boundaries, text status, source rows, actual films or recordings, measured complexity or rendered page limits. In particular, honor the production holds in u02-6.md:281, u03-3.md:219, u03-6.md:280 and u04-5.md:223. The day 57 to 60 interval is outside these units. I could trace the day 58 reuse and day 60 retrieval requests only from these plans. No day files or other data tables were opened directly.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. The instrument inference now uses A2’s pencil and questions. Record the noun role and context clue before releasing the reference.
+2. Applied. Specified fifteen paired recording and playback stations, private storage and supervised overflow before day 83. Kept six performance groups separate.
+3. Applied. E10 and the unit map now require a first-half summary with citations spanning the opening, change and held episode.
+4. Applied. Extended protection of B4, E4, I7 and J4 through E86, including filtered links and pending access.
+5. Applied. Held the drawing passage for E12 and redirected the preceding notes to the report opening.
+6. Applied. E8 requires both adjective tests and a marked base, dropped letter and suffix before dictionary confirmation.
+7. Applied. Day 18 now discusses what to keep from a failed trial while reserving the seat and bell decision.
+8. Applied. Delayed the demographic entry until after students submit the contextual inference.
+9. Applied. Replaced surveillance in 84.2 with date recall in A3, preserving the day 76 teaching.
+10. Applied. Reserved H2 for the day 82 response for every research group, including polio.
+11. Applied. Moved day 36 practice to the machinery passage and separated the releases of paragraphs 44 and 45.
+12. Applied. Converted optional shares to reading and scheduled supervised support of four, three and fifteen minutes without requiring home reading.
+13. Applied. Day 87 gives 21 minutes together, including a separate five-minute foundation repair.
+14. Applied. Scheduled a private E42 retry before day 43 and reserved a discussion cue for day 44.
+15. Applied. Separated the day 69 and 70 rosters and put E72 feedback in parallel on day 74 to protect individual work.
+16. Applied. Day 75 gives 26 minutes for searching and handles the question cue at the opening.
+17. Applied. Converted the five-minute shares to independent work on group days to preserve individual time.
+18. Applied. Day 52 now uses a text discussion with 21 minutes of exchange and three for reflection.
+19. Applied. Protected 35 minutes for scene work and 22 for planning with the preview on day 47.
+20. Applied. Protected 40 minutes for drafting, 29 for revision and publication, eight for replies and twenty for final revision and planning.
+21. Applied. A short conference fills a partial gap only. A missing discussion requires the full exchange and reconsideration.
+22. Applied. Replaced the blanket claim about compounds with the difference between addition with “and” and consequence with “so”.
+23. Applied. E42 now asks for a clean contextual paragraph with embedded errors. The two isolated repairs stay cold for 43.5.
+24. Applied. Held the refrigeration sentence for E63 and delayed its entry until minute four. Kept immunity in instruction.
+25. Rejected. The checked g7-u3-src18 supports losses among all three named peoples. Retained the statement and added its locator.
+26. Applied. Protected writing and revision blocks of 39, 39, 38 and 22 minutes.
+27. Applied. Moved modeling into eight minutes together and protected eighteen minutes for the day 68 discussion.
+28. Applied. Reserved 25 minutes for the seminar with six rounds, an observation roster and missing evidence left open.
+29. Partly. Short day 29 fits agreements and six 45-second turns. Day 30 keeps the required 15/15/10 split with nine and six minutes for the checks. The suggested 20-minute check conflicts with days.csv.
+30. Applied. E81 now uses the food route and leaves the water route for E82.
+31. Applied. Separated boundary practice from work with a printed base and kept the complete proofread for E8.
+32. Applied. Restored fifteen minutes each for reading and sentence repair before the full transfer on day 44.
+33. Applied. Day 77 now provides twenty minutes for paired turns, regrouping and individual records.
+34. Applied. Matched each E86 gap to the missing move and allowed nine minutes for the response.
+35. Applied. Held Rowan 9’s final sentence out of timelines and notes until E69.
+36. Applied. Budgeted two private one-minute exchanges and three minutes of individual correction.
+37. Applied. Moved sorting of E25, E52 and E56 out of exit time.
+38. Applied. Aligned the page and wording notes with the checked source records for pages 117 to 120.
+39. Applied. Named and preplaced the retrieval material from unit 3 in unit 4.
+40. Applied. Replaced the invented live-domain path with a local broken-link control.
+41. Applied. Corrected Lin’s dialogue to favorite.
+42. Applied. Required both the Ames 8 and Kenyon 42.1 details in the master and response.
+43. Applied. Gave each owned task its own Shape line and carried that convention to day 107.
+44. Applied. Joined linked unit 1 prompts into annotated answers with separate keys and holds.
+45. Applied. Used one connected summary or proof per unit 2 prompt, retaining all evidence.
+46. Applied. Used annotated unit 3 responses and separated the E74 repair from the new question.
+47. Applied. Consolidated unit 4 editorial, comparison and media responses into one judgment apiece.
+48. Applied. Updated the unit 1 to 4 masters to match the connected responses and separated the E74 repair.
+49. Applied. Marked prior unit links planned only in unit 2 and supplied local cues with grade 6 origins.
+50. Applied. Marked earlier units planned only in unit 3 and supplied local cues with grade 6 origins.
+51. Applied. Marked earlier units planned only in unit 4 and supplied local cues with grade 6 origins.
+52. Applied. Gave day 36 a 24-minute discussion block.
+53. Applied. Required collection before the E96 and E99 cues.
+54. Applied. Required immediate correction on day 71 and a separate supervised K4 retry before day 72.
+55. Applied. Scheduled supervised makeups outside protected independent typing time.
+56. Applied. Added the clause and multimedia origins from grade 6 day 51 and grade 5 day 141.
