@@ -607,3 +607,137 @@ science-grade-8,u05-1,110,case,"birth record of the cattle: 35.7, 37.0 and 40.1 
 science-grade-8,u05-1,110,case,"lamb pedigree: families P and Q in one field, with the same milk",invented for practice; circles are females and squares are males,written,
 science-grade-8,u05-1,110,model,"growth model with food, exercise and something passed on from the parents, each with its evidence","review of science-grade-8 u05-1 day 105, revised; goes to day 111",written,
 science-grade-8,u05-1,110,case,X110 exit: two rabbit families in one room,"exit only, never in practice; invented for practice",written,
+science-grade-8,u05-2,,term,"trait: a feature of a living thing, such as muscle size or coat color",review of science-grade-8 u05-1 day 105,planned,no
+science-grade-8,u05-2,,term,inherited: passed on from parents to their young,review of science-grade-8 u05-1 day 106,planned,no
+science-grade-8,u05-2,,term,"pedigree: a drawing with one circle for each plant or animal, and lines from two parents to their young",review of science-grade-8 u05-1 day 106,planned,no
+science-grade-8,u05-2,,term,offspring: the young,review of science-grade-3 u03-2 day 43,planned,no
+science-grade-8,u05-2,,term,"muscle cell: a long, thin cell",review of science-grade-8 u05-1 day 107,planned,no
+science-grade-8,u05-2,,term,cell: the smallest unit counted as alive,review of science-grade-6 u06-2 day 143,planned,no
+science-grade-8,u05-2,,term,cell wall: supports and shapes a plant cell,review of science-grade-6 u06-4 day 153,planned,no
+science-grade-8,u05-2,,term,cell membrane: controls what enters and leaves the cell,review of science-grade-6 u06-4 day 153,planned,no
+science-grade-8,u05-2,,term,chloroplast: the part of a plant cell where food is made,review of science-grade-7 u04-2 day 77,planned,no
+science-grade-8,u05-2,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,planned,no
+science-grade-8,u05-2,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,planned,no
+science-grade-8,u05-2,,term,mitochondria: where respiration that uses oxygen happens,review of science-grade-7 u03-4 day 62,planned,no
+science-grade-8,u05-2,,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u04-3 day 85,planned,
+science-grade-8,u05-2,,model,linked-unit molecule model for protein,review of science-grade-7 u03-1 day 43,planned,
+science-grade-8,u05-2,,term,conservation of atoms: count every kind separately,review of science-grade-7 u01-4 day 20,planned,no
+science-grade-8,u05-2,,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,planned,
+science-grade-8,u05-2,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
+science-grade-8,u05-2,,term,receptor: a part of the body that responds to one kind of input,review of science-grade-8 u02-4 day 42,planned,no
+science-grade-8,u05-2,,term,newton: the unit of force,review of science-grade-8 u01-2 day 8,planned,no
+science-grade-8,u05-2,,term,"scale for space: one centimeter for 10,000,000 kilometers",review of science-grade-8 u04-5 day 98,planned,no
+science-grade-8,u05-2,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,planned,
+science-grade-8,u05-2,,routine,"question board: each question can be answered by looking, counting or measuring",review of science-grade-8 u05-1 day 107,planned,
+science-grade-8,u05-2,,routine,"four questions for a comparison: what is compared, what is the same, what do the numbers show, what can this record not tell us",review of science-grade-8 u05-1 day 108,planned,
+science-grade-8,u05-2,,case,"lamb pedigree: families P and Q in one field, with the same milk",review of science-grade-8 u05-1 day 110,planned,
+science-grade-8,u05-2,,case,"three outlines of cattle, Groups 1, 2 and 3",review of science-grade-8 u05-1 day 105,planned,
+science-grade-8,u05-2,,model,"growth model with food, exercise and something passed on from the parents, each with its evidence",review of science-grade-8 u05-1 day 110,planned,
+science-grade-8,u05-2,,term,chromosome: a structure containing DNA that carries many genes,day 111,planned,yes
+science-grade-8,u05-2,,term,DNA: material that carries genetic information,day 111,planned,yes
+science-grade-8,u05-2,,term,"gene: a stretch of DNA, here with instructions for a protein",day 111,planned,yes
+science-grade-8,u05-2,,term,nucleus: the cell part containing the chromosomes in our models,day 112,planned,yes
+science-grade-8,u05-2,,term,organelle: a working part inside a cell,day 113,planned,yes
+science-grade-8,u05-2,,term,protein: a molecule that can do a job in a cell,day 113,planned,yes
+science-grade-8,u05-2,,term,mutation: a change in genetic material,day 115,planned,yes
+science-grade-8,u05-2,,term,"beneficial, harmful and neutral: helps, hurts or has no measured effect here",day 115,planned,yes
+science-grade-8,u05-2,,case,two cattle pedigrees overlaid on the three study groups by number of changed copies,day 111,planned,
+science-grade-8,u05-2,,model,"one pair with a matching gene site, one chromosome from each parent",day 111,planned,
+science-grade-8,u05-2,,model,whole animal and green leaf cells with part functions and exchange arrows,day 112,planned,
+science-grade-8,u05-2,,material,animal and leaf mats with eight movable part cards,day 112,planned,
+science-grade-8,u05-2,,investigation,trace food use and selective exchange on both cell mats,day 113,planned,
+science-grade-8,u05-2,,model,protein model with distinct arrows for instructions and matter,day 114,planned,
+science-grade-8,u05-2,,model,particle-model: tally the same labeled atoms in two arrangements,day 114,planned,
+science-grade-8,u05-2,,case,"muscle limit and hard births, contrasted with a flower protein retaining water",day 115,planned,
+science-grade-8,u05-2,,case,"X111 to X116: tuft pedigree, glider tissues, dark leaf oval, rock grip, night hunter, fish or pond leaf","exit only, invented for practice",planned,
+science-grade-8,u05-2,,case,M1 and M2: bite forces and a light-use treatment with separate food supplies,"day 121 only, invented for practice",planned,
+science-grade-8,u05-3,,term,frequency: the number of whole vibrations in one second,review of science-grade-8 u02-2 day 34,planned,no
+science-grade-8,u05-3,,term,mean: add the readings and divide by how many there are,review of science-grade-8 u03-5 day 68,planned,no
+science-grade-8,u05-3,,routine,"ask a source three questions, and join two sources in one explanation",review of science-grade-8 u02-4 day 42,planned,
+science-grade-8,u05-3,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,planned,no
+science-grade-8,u05-3,,term,credible source: one that we have good reason to trust,review of science-grade-7 u04-4 day 89,planned,no
+science-grade-8,u05-3,,term,bias: a push toward one side,review of science-grade-7 u04-4 day 89,planned,no
+science-grade-8,u05-3,,routine,"four questions for a source: who wrote it, how do they know, what do they want, what is missing",review of science-grade-7 u04-4 day 89,planned,
+science-grade-8,u05-3,,routine,"unmarked exit: a right answer is read aloud, students mend, and a circle picks the next small group",review of science-grade-8 u03-1 day 48,planned,
+science-grade-8,u05-3,,term,allele: a version of a gene,day 117,planned,yes
+science-grade-8,u05-3,,term,sexual reproduction: egg and sperm combine inherited material,day 117,planned,yes
+science-grade-8,u05-3,,term,genetic variation: differences in inherited information,day 117,planned,yes
+science-grade-8,u05-3,,term,dominant: one copy suffices for the trait in this simple model,day 117,planned,yes
+science-grade-8,u05-3,,term,recessive: two copies are needed for this alternative trait,day 117,planned,yes
+science-grade-8,u05-3,,term,Punnett square: a grid of possible pairings of parental contributions,day 117,planned,yes
+science-grade-8,u05-3,,notation,"matching upper and lower case letters for two versions at one site, with a separate key for dominance",day 117,planned,
+science-grade-8,u05-3,,model,chromosome diagram and Punnett square with equal-chance paths,day 117,planned,
+science-grade-8,u05-3,,material,"chromosome mat, eight large allele cards and two coins",day 117,planned,
+science-grade-8,u05-3,,investigation,"sample one chromosome per parent, replace and repeat, then pool class counts",day 117,planned,
+science-grade-8,u05-3,,case,middle-form cattle crossed with unchanged cattle and a separate simple spot example,day 117,planned,
+science-grade-8,u05-3,,case,curled-tail offspring reveals one contribution from a hidden parent,day 118,planned,
+science-grade-8,u05-3,,model,data-graph: predicted and observed proportions on the same zero-to-one axis,day 118,planned,
+science-grade-8,u05-3,,term,selective breeding or artificial selection: choosing parents for inherited traits,day 118,planned,yes
+science-grade-8,u05-3,,case,maize breeding history or an invented dry-land crop if unavailable,day 118,planned,
+science-grade-8,u05-3,,term,genetic engineering: changing genetic material directly,day 119,planned,yes
+science-grade-8,u05-3,,term,gene therapy: using genetic material to treat disease,day 119,planned,yes
+science-grade-8,u05-3,,term,somatic: in body cells,day 119,planned,yes
+science-grade-8,u05-3,,term,society,"review of science-grade-7 s04; planned only, use the new question about access",planned,no
+science-grade-8,u05-3,,text,"crop methods, gene therapy introduction and ethics paragraph about inheritance","days 118 to 120, retained for day 129",planned,
+science-grade-8,u05-3,,text,invented advertisement promising every altered trait passes on,day 119,planned,
+science-grade-8,u05-3,,model,separate body-cell and reproductive-cell routes,day 119,planned,
+science-grade-8,u05-3,,investigation,marked copy across two generations after selecting an offspring,day 119,planned,
+science-grade-8,u05-3,,case,"scarce crop proposal, gains and access",day 120,planned,
+science-grade-8,u05-3,,case,"X117 to X120: crested siblings, narrow-fin batches, pollen-selection notices, snail pairs","exit only, invented for practice",planned,
+science-grade-8,u05-3,,case,"nursery synthesis, pond animal changes and pond cells with free passage","retained assessment records on days 120, 129 and 130",planned,
+science-grade-8,u05-3,,case,M3: missing moth parent and fourteen offspring,"day 121 only, invented for practice",planned,
+science-grade-8,u05-4,,routine,year safety sheet: freeze on the word Stop,review of science-grade-8 u01-1 day 1,planned,
+science-grade-8,u05-4,,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,planned,
+science-grade-8,u05-4,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
+science-grade-8,u05-4,,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34,planned,no
+science-grade-8,u05-4,,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,
+science-grade-8,u05-4,,routine,range of three results: highest take away lowest,review of science-grade-8 u01-4 day 20,planned,
+science-grade-8,u05-4,,term,pollination as pollen transfer,review of science-grade-7 u05-5 day 121,planned,no
+science-grade-8,u05-4,,term,fertilization: further inside joining step needed for seed development,review of science-grade-4 u06-3 day 108,planned,no
+science-grade-8,u05-4,,term,"stamen, pistil and ovule",review of science-grade-4 u06-4 day 109,planned,no
+science-grade-8,u05-4,,case,mint pieces from one plant: mean of 15 leaves with little water and 29 with enough,review of science-grade-8 u05-1 day 106,planned,
+science-grade-8,u05-4,,term,extraction: separating material from a sample,day 122,planned,yes
+science-grade-8,u05-4,,investigation,"strawberry extraction or equivalent supplied observations, with a failed recovery kept",day 122,planned,
+science-grade-8,u05-4,,material,"nested fruit bags, cup and filter trays with splash protection",day 122,planned,
+science-grade-8,u05-4,,term,precipitate: material that comes out of solution,day 123,planned,yes
+science-grade-8,u05-4,,term,anther: the part that releases pollen,day 123,planned,yes
+science-grade-8,u05-4,,term,stigma: the part that receives pollen,day 123,planned,yes
+science-grade-8,u05-4,,model,flower section with the visitor path across exposed structures,day 123,planned,
+science-grade-8,u05-4,,term,pollen tube: a path for sperm to reach the ovule,day 124,planned,yes
+science-grade-8,u05-4,,term,embryo: the young plant inside the seed,day 124,planned,yes
+science-grade-8,u05-4,,model,pollen transfer followed by joining of sperm and egg contributions within an ovule,day 124,planned,
+science-grade-8,u05-4,,material,paper flower with four observation cards,day 124,planned,
+science-grade-8,u05-4,,term,asexual reproduction: copying without egg and sperm joining,day 125,planned,yes
+science-grade-8,u05-4,,term,clone: a genetic copy apart from rare new changes,day 125,planned,yes
+science-grade-8,u05-4,,term,runner: a sideways stem from which another plant can grow,day 125,planned,yes
+science-grade-8,u05-4,,case,plantlet on a leaf edge and a separate stem plantlet,day 125,planned,
+science-grade-8,u05-4,,model,whole inherited set copied versus one contribution through each sex cell,day 125,planned,
+science-grade-8,u05-4,,case,"X122 to X126: purple fruit, root and leaf recovery, stalled tube, reef bud, two tag routes","exit only, invented for practice",planned,
+science-grade-8,u05-4,,case,P4: pond plant runner and seeds with a separate pollen source,day 130 only,planned,
+science-grade-8,u05-5,,model,"sunlight across empty space, beside a sound that needs particles to push",review of science-grade-8 u04-4 day 95,planned,
+science-grade-8,u05-5,,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,
+science-grade-8,u05-5,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,planned,
+science-grade-8,u05-5,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,planned,
+science-grade-8,u05-5,,routine,"four questions for a comparison: what is compared, what is the same, what do the numbers show, what can this record not tell us",review of science-grade-8 u05-1 day 108,planned,
+science-grade-8,u05-5,,term,"individual growth: the change in size or mass of one organism, not the count",review of science-grade-7 u05-3 day 110,planned,no
+science-grade-8,u05-5,,term,rival cause: a second cause that could also explain a change,review of science-grade-7 u05-2 day 106,planned,no
+science-grade-8,u05-5,,term,variable: a condition that can change,review of science-grade-6 u05-2 day 120,planned,no
+science-grade-8,u05-5,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141,planned,no
+science-grade-8,u05-5,,term,"fossil, layer, older, younger, undisturbed",review of science-grade-6 u04-4 day 110,planned,no
+science-grade-8,u05-5,,model,"growth model with food, exercise and something passed on from the parents, each with its evidence",review of science-grade-8 u05-1 day 110,planned,
+science-grade-8,u05-5,,term,genetic factor: an inherited influence,day 127,planned,yes
+science-grade-8,u05-5,,term,environment: the surroundings,day 127,planned,no
+science-grade-8,u05-5,,case,"one flatworm line under different light, shade recorded in words","day 127, invented fallback pending source",planned,
+science-grade-8,u05-5,,case,two grain lines on different sites with different temperatures,day 127,planned,
+science-grade-8,u05-5,,model,scatter plot of individual growth by light hours with a different symbol for each line,day 128,planned,
+science-grade-8,u05-5,,investigation,"contrast field notes with matched wheat plots, checking rival causes",day 128,planned,
+science-grade-8,u05-5,,case,"X127 to X129: airflow and stem thickness, converging ration plot, confounded field survey","exit only, invented for practice",planned,
+science-grade-8,u05-5,,model,"cattle explanation joining birth, chromosome, protein, food and exercise records",day 129,planned,
+science-grade-8,u05-5,,case,P5: two bean lines by water level,day 130 only,planned,
+science-grade-8,u05-5,,case,"repair rechecks: geranium and peas, clam bays and root, litter and skin, seller label","day 131 only, invented for practice",planned,
+science-grade-8,u05-5,,case,"readiness: L to N, inland shells, detection counts, dry intervals, group survival","day 131 only, unit 6 prompts",planned,
+science-grade-8,u05-3,,term,technology: a way people use knowledge to solve a problem,day 119,planned,yes
+science-grade-8,u05-3,,routine,"predict, draw, reveal the feedback, compare frequencies and check the sampling method",days 118 and 119,planned,
+science-grade-8,u05-3,,case,"uniform pairings before a switch to a mixed parent, and the six-trial comparison","day 118, invented for practice",planned,
+science-grade-8,u05-4,,case,"repair cards: scent, instruction, exchange, food use and small chance samples","day 122, invented for practice",planned,
+science-grade-8,u05-5,,case,matched wheat lines plotted against light hours,"day 128, invented for practice",planned,
