@@ -1,0 +1,18 @@
+---
+piece: blank
+course: science-grade-8
+unit: 5.1
+version: draft
+credit: Adapted from OpenSciEd Unit 8.5, lesson 1, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+---
+# Right drawing for the exit ticket (day 105)
+
+**The case** is on the day 105 exit ticket. The alpacas are invented for practice.
+
+**(a)** A right model has one cause inside and one cause outside. Each has an arrow to the wool. Your causes may differ from ours.
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="610" role="img" aria-label="An alpaca with long wool. An arrow goes to the wool from the words Inside, born with it, from its parents. An arrow goes to the wool from the words Outside, nobody cut its wool." font-family="Helvetica" font-size="14" fill="#111"><path d="M262 176 V232 h12 V178 M286 180 V232 h12 V180 M356 180 V232 h12 V180 M382 176 V232 h12 V174" fill="#fff" stroke="#111" stroke-width="1.8"/><path d="M250 150 C240 120 262 104 300 104 C340 98 390 100 402 122 C414 142 408 168 396 178 C360 190 290 192 262 180 C252 174 250 162 250 150 Z" fill="#eee" stroke="#111" stroke-width="2"/><path d="M252 136 C244 104 240 78 238 58 C236 40 252 34 264 42 C274 54 276 84 288 110" fill="#eee" stroke="#111" stroke-width="2"/><path d="M240 44 C226 44 214 50 212 58 C212 66 226 68 240 66 M246 38 L244 20 L254 36 M258 38 L262 22 L266 42" fill="#fff" stroke="#111" stroke-width="1.8"/><circle cx="236" cy="53" r="2" fill="#111"/><path d="M268 122 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M285 129 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M302 122 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M319 129 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M336 122 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M353 129 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M370 122 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M387 129 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M262 152 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M280 158 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M298 152 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M316 158 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M334 152 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M352 158 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M370 152 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><path d="M388 158 q-4 18 2 36" fill="none" stroke="#555" stroke-width="1.3"/><text x="300" y="84" text-anchor="start" font-weight="bold">long wool, 25 centimeters</text><text x="8" y="128" text-anchor="start">Inside: born with it,</text><text x="8" y="146" text-anchor="start">from its parents</text><line x1="146" y1="136" x2="244" y2="136" stroke="#111"/><path d="M244 136 l-8 -4 v8 z" fill="#111"/><text x="518" y="128" text-anchor="start">Outside: nobody</text><text x="518" y="146" text-anchor="start">cut its wool</text><line x1="510" y1="136" x2="414" y2="136" stroke="#111"/><path d="M414 136 l8 -4 v8 z" fill="#111"/></svg>
+
+Inside causes: born with it, or from its parents. Outside causes: food, cold, or nobody cut its wool. A cause that turns out wrong still counts.
+
+**(b)** Name something to see, count or measure. For the inside cause: “Look at its parents’ wool.” For the outside cause: “Cut the wool of this alpaca and of a typical one on the same day, and measure both a year later.”
