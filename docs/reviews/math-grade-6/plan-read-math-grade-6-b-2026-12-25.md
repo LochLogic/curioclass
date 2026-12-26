@@ -107,3 +107,41 @@ The course gate before writing exited 0 and stored the baseline. It listed two b
 | Precision | 0 | 1 |
 | One ask | 0 | 9 |
 | **Total** | **5** | **29** |
+
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Collect S1 and the S2 expression before releasing the equation with the repeated domain. The first ten minutes include exchange.
+2. Applied. P1-only students correct a copy of their attempted step and close it before F review. The eight-minute P1 and ten-minute readiness slots remain.
+3. Applied. E96 starts with an invented tank change and requires an independent tape, equation and starting amount.
+4. Applied. Corrected the unit key to describe the compact set without claiming symmetry. Both supported choices remain valid.
+5. Applied. Day 101 cites section 2.1 for Trace both scaling arrows, planned only.
+6. Applied. Day 154 uses retrieval for bracket repair and a changed endpoint. The full comparison survives the shorter path.
+7. Applied. Day 157 collects a private evidence mark and remaining question during application. Only the teacher group has spoken follow-up.
+8. Applied. Pre-positioned feedback and allowed 45 seconds per partner including writing, then thirty seconds to scan.
+9. Applied. Moved the stall estimate before retrieval and made the five-minute repair replace mixed practice when needed.
+10. Applied. Counted three guided measurement and variable minutes in the hook toward thirteen guided minutes.
+11. Applied. Allowed two 30-minute feedback batches per sitting on days 130 and 140. Final scoring stays separate.
+12. Applied. Booked missing sitting time before day 95 feedback and specified the late sequence through revision and retry.
+13. Applied. Day 96 distributes the operation-specific calculations in parallel and reserves the later group for unresolved errors.
+14. Applied. Added private filing of P1, F and E141 before day 142. Readiness graphs still return on day 143.
+15. Applied. The protected day 157 application includes moving an endpoint on O and labeling a second length on P.
+16. Applied. Marked section 2.1 as planned only and modeled both scaling arrows.
+17. Applied. Restored P1, P2 and S1 through S4 ownership and shapes to 5.1. Distinguished preparation and administration from new S5 and S6 samples.
+18. Applied. Restored all P1 parts to 8.1 and placed F1 through F4 shapes with their assigned sections. Kept one administration.
+19. Applied. Added all six M1 and eight S1 substituted judgments. Identified the shorter quotations as excerpts.
+20. Applied. Separated the operation tie from the power example. Day 110 now reconstructs a grouping step before E110.
+21. Applied. Replaced the decimal pair in repair C with a single point and reversed direction arrow.
+22. Applied. Modeled the zero exponent with base six and reserved base five for E109.
+23. Applied. Required both outputs on C, an input-to-output reason on P and contextual length meanings on H.
+24. Applied. Added independent reconstructions for 0.36 × 0.7 and 3.8 × 1.4, giving 0.252 and 5.32.
+25. Applied. Located 6.384 left of the midpoint before naming its nearer hundredth.
+26. Applied. Separated E82, E83 and E90 work areas, P1 decisions and product checks on P2, S5 and S6.
+27. Applied. Separated the E86 reverse explanation, E92 rewrite and quotient, and the trial, equation and reason fields in sections 6.1 through 6.3.
+28. Applied. Used distinct representation, trial, label, equation and justification spaces on the unit 6 checks. Retained one component record.
+29. Applied. Separated power and order work. Linked equations, tables and graphs with labeled variables and focused explanations.
+30. Applied. Recast signed-number and inequality responses as annotated drawings, context rows and trial records.
+31. Applied. Separated coordinate plots from explanations, lengths from one another and packet decisions from factoring.
+32. Applied. Gave the unit 7 checks individual condition, reflection, distance and factor spaces. R2 has separate comparison lines. Area remains unscored.
+33. Applied. Separated choice, measurement, display and interpretation evidence on E142, E143, E145 and E152 through E154.
+34. Applied. Separated report calculations and defenses, display panels, classification and measure rows. Retry A asks for one justified revision.

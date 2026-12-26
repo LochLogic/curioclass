@@ -114,3 +114,47 @@ The unit writer owns the following rows. Resolve the cited goal, key, shape or t
 ## For the lower layers
 
 Keep the teacher-only totals off the student paper, especially the long tent calculation and the paint total. Confirm actual strip length, page caps, diagram labels, collection order and the day 80 return when those materials are available. No day files, finished pages or classroom trials were examined.
+
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Specified a rectangular plot in S3 and kept the 13/14 km width and product check.
+2. Applied. Removed the quart total from P4. The conversion equality remains available.
+3. Applied. E41 now requires a student-selected reference with both units. The ribbon conversion is separate practice.
+4. Applied. E42 requires marking both tracks between common endpoints. The scale check and matching steps protect reduced copies.
+5. Applied. Day 31 reads (4,11) in heading order before E31. Graphing stays on day 33.
+6. Applied. Days 10 and 11 start with parallel five-minute guides, then individual drawing with a second cue as needed. No storage time is taken from these drawings.
+7. Applied. Days 48 and 55 protect thirteen independent minutes after up to ten minutes of repair.
+8. Applied. Day 73 assigns separate five-minute slots to M3, M2 completion, E72 repair and the grid. Partner turns take two minutes.
+9. Applied. Day 74 repairs E73 in the opening and checks 27 cubes together. Traced folds and stacking get six and seven minutes. Missing work precedes feedback.
+10. Applied. Kept early K and B repairs on whole bundles and equal shares. C uses eighths before the later unlike-fraction contrast.
+11. Partly. Qualified grade 5 conversion and grade 6 paired scales as planned only. Cited grade 4 section 6.2 day 83. The day 41 note in days.csv still says “last taught in grade 5”. The lead must change that source and regenerate the read-only day list.
+12. Applied. Day 49 uses original credit. Lesson 9 stays on day 48.
+13. Applied. E60 compares with both benchmarks. E61 and E62 require labeled matches with alternatives and written evidence.
+14. Applied. E69 now derives 9/4 from a missing factor and checks 6/5 by multiplication.
+15. Applied. E34 offers three blank representations and requires a justified fourfold scale to 28 beads.
+16. Applied. Day 3 separates loose-piece trials from tracing parallel sides on a different figure.
+17. Applied. Day 13 totals one net and checks edges on another. Collision testing stays in Together.
+18. Applied. S1 corrects reversed captions on a grouped collection. E23 generates a match and rules out the additive change.
+19. Applied. M1 interprets unlabeled reciprocal expressions in a sealing job. S1 checks a proposed distance with units.
+20. Applied. M3b and M3c now have separate shapes for accumulated distance and speed. The first sheet is collected before the second.
+21. Applied. Separated the three diagnostic shape notes. Day 68 compares different inputs and restores 9/11 meter in Together.
+22. Applied. Removed the evaluation of the reversed E62 expression in both plans.
+23. Applied. Day 76 supplies the three-panel strip and blank factor. S1 retains independent interpretation.
+24. Applied. Sections 1.1 through 1.3 finish incomplete slips under supervision before class and before feedback.
+25. Applied. Excluded E26 and E27 from routine return. Both stay filed until day 29.
+26. Applied. Distinguished E55 and E56 from the staged eight-minute E59 sitting. Day 79 includes incomplete revisions in the continuation before scoring.
+27. Applied. Day 73 now budgets forty minutes for marking, thirty for revisions and ten for E73.
+28. Applied. Completed M3 unit calculations, S2 reference labels and S3 equivalent pairs and speed explanation.
+29. Applied. Unified the geometry drawings and comparisons. Moved whole-number substitutions to practice, linked E18 on one prism net and separated tent and P3 decisions.
+30. Applied. Used linked ratio records, one endpoint for E29 and a chart for E30. Separated assessment directions and shape notes while preserving unscored R1 work.
+31. Applied. Used shared rate and percent displays, separate assessment decisions and staged E59 collection. The paint plan still counts once.
+32. Applied. Linked width and strips on E72, height and layers on E74 and E79, and the two meanings on E76. Collected sharing separately and split assessment prompts without dropping components.
+33. Applied. Split E12 into a dimension statement and a short net prompt.
+34. Applied. Qualified the unit 1 links throughout unit 2 field 8 as planned only.
+35. Applied. Separated the new labeling job from the earlier per-one idea and qualified the grade 6 links throughout unit 3.
+36. Applied. Traced Four tags and the bracket to their original sections through the intermediate reviews. Added the missing planned-only links.
+37. Applied. Marked the box and mixed-number work as grade 5 review before extension.
+38. Applied. Both measurement periods budget exchange, showing and correction. E42 keeps two ruler turns and a collection minute.
+39. Applied. Named the ordinary roles in units 1 and 2 with fifteen guided minutes and five partner minutes.
+40. Applied. Aligned the two merged paths with the source map. Kept retrieval first on day 1 as days.csv specifies, followed by the hook. Used square halves and an optional same-net report on day 11.
