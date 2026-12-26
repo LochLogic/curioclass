@@ -1,0 +1,28 @@
+item_id,shown,compute,value,error,note
+s01-R1,The stomach contains the digestive system.,,,A,Anticipated. Apply only for this misconception.
+s01-X1,The gut supplies all muscle cells directly.,,,B,Anticipated. Apply only for this misconception.
+s01-R3,The intestine sends nutrients straight to each cell.,,,B,Anticipated. Apply only for this misconception.
+s01-X2,The jet organ contains the nervous system.,,,A,Anticipated. Apply only for this misconception.
+s01-X3,The intestine delivers both directly to every fan cell.,,,B,Anticipated. Apply only for this misconception.
+s01-X4,One final image proves recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X5,Plot just the last 32 to show everyone recovered.,,,F,Anticipated. Apply only for this misconception.
+s01-X6,Only the last reading matters for recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X7,Use just one final reading to establish recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X8,Remove the final observation because it spoils the prediction.,,,G,Anticipated. Apply only for this misconception.
+s01-X9,Regulation failed because the readings differ.,,,C,Anticipated. Apply only for this misconception.
+s01-X10,Both are positive because they help.,,,D,Anticipated. Apply only for this misconception.
+s01-X11,The balance organ contains the nervous system.,,,A,Anticipated. Apply only for this misconception.
+s01-E1,The lung contains the respiratory system.,,,A,Anticipated. Apply only for this misconception.
+s01-E1,The intestine delivers directly to the calf.,,,B,Anticipated. Apply only for this misconception.
+s01-E2,Only identical temperatures count.,,,C,Anticipated. Apply only for this misconception.
+s01-E2,Positive means helpful.,,,D,Anticipated. Apply only for this misconception.
+s01-E2,One reading establishes recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-E3,Erase 58.,,,G,Anticipated. Apply only for this misconception.
+s01-E3,Keep only the last count to prove recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X13a,The pump contains that system.,,,A,Anticipated. Apply only for this misconception.
+s01-X13a,The gut delivers directly to all pad cells.,,,B,Anticipated. Apply only for this misconception.
+s01-X13b,Positive means good for the colony.,,,D,Anticipated. Apply only for this misconception.
+s01-X13c,Every value must match.,,,C,Anticipated. Apply only for this misconception.
+s01-X13d,That one count establishes recovery.,,,F,Anticipated. Apply only for this misconception.
+s01-X13d,A falling pulse alone proves the mechanism.,,,E,Anticipated. Apply only for this misconception.
+s01-X13e,Delete the larger count.,,,G,Anticipated. Apply only for this misconception.
