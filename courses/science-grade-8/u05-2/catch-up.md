@@ -36,7 +36,7 @@ The gene supplies instructions. Food supplies matter for the protein. Myostatin 
 
 Invented for practice. In dry soil one seedling’s changed root protein admits enough water for growth. The other admits too little and the plant may wilt. A flower’s changed protein holds as much water as before in the test room. That result applies to the condition tested.
 
-In the 2002 federal cattle study, larger muscles could mean more meat for growers. Difficult births were more frequent among first-time mothers when calves carried one or two changed copies.
+In the 2002 federal cattle study, larger muscles could mean more meat for growers. Difficult births were more frequent among first-time mothers when calves carried one or two changed copies. Myostatin helps explain muscle growth. The birth comparison shows an association with copy count but cannot by itself explain why births were difficult.
 
 ---
 
