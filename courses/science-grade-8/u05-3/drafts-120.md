@@ -13,6 +13,8 @@ credit: ours
 
 [[s05-P3]]
 
+<div style="page-break-before:always"></div>
+
 ### Side 2
 
 **Pond animal**
