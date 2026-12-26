@@ -16,10 +16,10 @@ Cross section, from the outside in
 |---|---|---|---|
 | Connective tissue | Elastic tissue and smooth muscle | Thin sheet | Flow |
 
-Observation A. Pressure rises and the elastic wall stretches. Pressure falls and the wall springs back.
+Observation A. Pressure rises and the wall stretches. Pressure falls and the wall springs back.
 
 Observation B. After a nerve signal, smooth muscle contracts and the passage narrows.
 
-Mark the tissue supporting recoil. Redraw the wall below. Use different marks for a message and a material.
+Mark the middle layer tissue that supports recoil. Use A and B to explain your choice. Redraw the wall below. Use different marks for a message and a material.
 
 My line key __________________________________________

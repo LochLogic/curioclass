@@ -14,11 +14,11 @@ Keep a question open while the class gathers evidence for a hidden link.
 
 ## How the days run
 
-Begin with two records. Cover them before readiness. Return the panels on day 2 and rebuild levels for four minutes. Start transport for one minute and finish it in two during independent work. Spend three more on the light path. On day 3 organize a headed graphic.
+Begin with two records. Cover them before readiness. Return the panels on day 2 and rebuild levels for four minutes. Before the artery evidence, take one minute to model how blood carries water and nutrients from the intestine to distant working tissue. During independent work, give the group two minutes to retrace and explain that route and three to repair the light path. On day 3 organize a headed graphic beside the first two foldout views.
 
 ## The ideas, at an adult's level
 
-Nesting shows membership. An arrow shows transfer or action. Compare passive recoil with active narrowing before asking which mark a record supports.
+Nesting shows membership. An arrow shows transfer or action. Check each tissue choice against the records before explaining passive recoil and active narrowing.
 
 ## The errors, in plain words
 
