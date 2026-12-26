@@ -122,3 +122,56 @@ All 81 listed day blocks sum to 50 minutes by their headings. Days 64 to 66 belo
 Filtered ledger evidence supports the grade 4 day 22 fragment and run-on language, the grade 6 day 25 pronoun terms and day 77 substitution routine, and the grade 6 research, attribution and revision routines. Grade 8 skill rows support conditional retrieval only. The day 50 five-feature record reaches days 52 and 56 for the fragment, 54 for the splice, 56 for person, 58 for number and 59 for reference. The order issue on 52 remains.
 
 I checked source assignments, release order, safety directions, timing and answer logic from the plans. The copies, source and text catalogs, edition-specific paragraph wording, live equipment, visitors, final page lengths and actual classroom speeds were not independently verified. No claim of a missing record rests on opening the excluded CSVs. No day pages were read.
+
+## Fixes applied (2026-12-25)
+
+- F01 Applied. Budgeted packet openings in supervised advance reading and kept ten private minutes on 23 to 31. School access and print clearance are prerequisites.
+- F02 Applied. Released only More 359 with a neutral referent on 47. Kept 358 and shipping analysis for 49.
+- F03 Applied. Changed the unit rule to sampled observation plus individual preparation, witness and reply records. Gaps stay open.
+- F04 Applied. Moved one setup minute into four panel handovers on 61.
+- F05 Applied. Placed the fragment repair before joining clauses and gave the inference repair its own five minutes.
+- F06 Applied. Placed the five-minute Poe retry before the continuous Jacobs reading on 7.
+- F07 Applied. Booked the private evidence retry at supervised folder return before 20 and named it at both ends.
+- F08 Applied. Moved the start of XIX to supervised reading, separated P11 and protected ten solo plus four paired revision minutes.
+- F09 Applied. Moved E67 word work ahead of the 24 independent minutes on 68.
+- F10 Applied. Placed the E40 retry at supervised folder return before 41. Kept the edit and preparation minutes private.
+- F11 Applied. Split both discussion blocks into six core and four extension minutes, including movement and witness time.
+- F12 Applied. Kept one public challenge per block on 45 and 68 with switch time and individual synthesis.
+- F13 Applied. Moved selection into the optional exchange for the repair group. Preserved all drafting and book minutes.
+- F14 Applied. Scheduled up to 24 minutes of speeches and four 15-second handovers with offsetting shorter talks.
+- F15 Applied. Cited written grade 5 day 1 for infer in the section and ledger. The grade 9 return remains planned only.
+- F16 Partly. Made the roots an unscored probe with meanings supplied. Scope line 204 and the generated day 9 note still attribute the list to grade 8. The scope owner must reconcile that attribution.
+- S01 Applied. Aligned the goal map and E12 to an attribution justified by both the closing comment and an inner clue.
+- S02 Applied. Made the two conditions practice for an inference from linked details on day 5.
+- S03 Applied. Held the resignation sense until collection and practiced lookup on credulity.
+- S04 Applied. Made the sealed A5 available for viewing only during A8.
+- S05 Applied. Timed all four discussion stages, reference releases and shorter visits on the 35 and 40 minute paths.
+- S06 Applied. Separated proposed paper updates from P8 and budgeted the outstanding 220 device minutes.
+- S07 Applied. Protected 33 and 17 drafting minutes and required completion, response and revision before full portfolio credit.
+- S08 Applied. Made E37 a revised explanation of agency for a new reader with XVIII.20 as evidence.
+- S09 Applied. Used both forms productively in the private comparison and explained the noun ending.
+- S10 Applied. Gave E1 to E4 a full 25 revision minutes and split shorter sittings with supervised completion.
+- S11 Applied. Moved the two passage applications to the opening of paired rereading on 59.
+- S12 Applied. Required a witnessed trust claim from 6 to 9 and a written equivalent before E58.
+- S13 Applied. Checked numbered course copies and budgeted the longer readings with overflow on 55 and 70. Update the differing day-table counts upstream.
+- S14 Applied. Changed T75 to diagnose an overclaim and E75 to test S2 against both populations and the known naming passage. Kept 77 independent.
+- S15 Applied. Modeled fact versus prediction in III.7 and left the fog for M1.
+- S16 Applied. Supplied a mismatched locator for correction in two audience captions. Rehearsal uses another finding.
+- S17 Applied. Identified paragraph 6 alone on the check and kept the sentence number in the key.
+- S18 Applied. Required a sixth held research leaf, a clean original conclusion and a memoir claim to correct.
+- S19 Applied. Added the paper search rotation and timed live completion for both pending trails.
+- S20 Partly. Made the credited Black-led context card a release condition and used book time first. The source owner still needs to file the card.
+- S21 Applied. Routed four discussion repairs to 57. Use words for missing interpretation pending the unit owner’s decision on proposed Q.
+- S22 Applied. Marked formal and register as review with written grade 6 references.
+- S23 Applied. Cited written grade 6 vocabulary and grade 5 influence while preserving planned-only links.
+- S24 Applied. Bound the narrative exits to their evidence and separated turns and annotations under the same assessment IDs.
+- S25 Applied. Separated word, revision, placement, summary, readiness and construction lines. Kept independent evidence under each parent.
+- S26 Applied. Linked syntax to interpretation and separated form, editing and log spaces.
+- S27 Applied. Separated form, source, caption, filing and correction work and preserved separate media judgments.
+- S28 Partly. Confirmed registered Vanka 15 to 22. Keep Sredni Vashtar and the Washington memoir sealed pending catalog, edition and credit work.
+- S29 Applied. Used the filed 1990 reprint credit and 32:00 wording. Require matched chart credits and frame before scoring.
+- S30 Applied. Reserved up to three minutes for overflow and two for simultaneous evidence exchanges.
+- S31 Applied. Required the adjective formed from derive within a reordered telling without printing the answer.
+- S32 Applied. Made E72 a correction of a viewer’s claim and kept the form label separate.
+- S33 Applied. Required defense against a rival using three blank authority and usefulness rows.
+- S34 Applied. Named E8 return with the word sheets and the first five practice minutes at both ends.

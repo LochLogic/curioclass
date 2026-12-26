@@ -126,3 +126,62 @@ Recheck packet totals, reserved lines, variant keys and the schedule for private
 The filtered ledger supported written returns such as grade 6 day 67 for rhetorical situation, day 148 for the argument map and research cycle, and day 154 for citation. Grade 8 conflicting viewpoints and texts, the argument skills, the paragraph and comparison skills, and the dialogue and literary word-choice links returned planned rows. Earlier grade 9 section records consulted were planned. The ELA lookup cannot establish actual civics, algebra or biology delivery.
 
 I checked source alignment against unit field 10 and the texts embedded in the plans. I could not independently certify current text-catalog status, external editions, paragraph numbering, map bands, audio alignment, classroom access, final print counts or the student-selected species variants. The stated times are planning estimates. No classroom trial, page read or blind key read is implied.
+
+## Fixes applied (2026-12-25)
+
+- 1. Partly. Retitled C130 At the Harbor, removed the supplied answers and solved the integrated wording task on the 350-word version. Hold the mismatched catalog copy.
+- 2. Applied. Selected five numbered excerpts from the registered editorial and the B4 and B6 methods evidence. The maximum is 251 plus 95 plus 10 plus 85, or 441 words. The sample still distinguishes sampling from assignment.
+- 3. Applied. Unified the unit and section on one direct sample per group, signed listener evidence for every turn and private follow-up.
+- 4. Partly. Kept every scene, quiet access and full drafts. The unit now counts all print and holds excessive paths for a course decision.
+- 5. Partly. Protected the complete model and draft with advance review and bounded verification. The daily print limit still blocks full-copy use.
+- 6. Partly. Budgeted oral access and bounded rereads. Full peer reading and accessible complete copies still need a course decision.
+- 7. Partly. Budgeted oral readings and a 450-word total across extracts, book and other print. Full-print access still needs clearance.
+- 8. Applied. Aligned field 10 with the checked replacement recorded in sources.csv g9-u7-02b. B’s last sentence supports the survival sampling judgment. Credit the separate relatedness note independently.
+- 9. Partly. Removed the verdict from X105 and required a sourced qualification. The registered letter still needs the matching change.
+- 10. Partly. Replaced the X109 answer with a staffing schedule and cross-school objection. The registered extract still needs alignment.
+- 11. Applied. Reserved Washington 12’s first two sentences for parallelism and audience effect. Moved the fire to open reading and updated ledger roles.
+- 12. Applied. Changed the comparison to frightening and required a supported difference in association or degree across lines 9 to 14.
+- 13. Applied. Moved R102 causation to the practice scatter plot. Reserved the state comparison and causal limit.
+- 14. Applied. Paired D with Animals paragraph 2 sentence 3 and held both from rehearsal. The key distinguishes transmission from ancestry.
+- 15. Applied. Grounded E95 in the sacrifice and continuing cause. Renewed freedom needs additional evidence.
+- 16. Applied. Moved the inference check to paragraph 1 and protected six uninterrupted minutes.
+- 17. Applied. Required a fresh dated introduction on 126, feedback and revision for P128a. Excluded the practice version and E125.
+- 18. Applied. Separated the 2 plus 3 retry, paper retry and lab continuation. Protected replacement, written cues and subsequent revision time.
+- 19. Applied. Moved link, tone and close repairs outside the independent replacement and peer reading on 111.
+- 20. Applied. Moved guided work outside private minutes and counted the two chart minutes separately on 137.
+- 21. Applied. Restored 25 and 27 reading minutes, ten discussion minutes before reflection and supervised slower starts.
+- 22. Applied. Removed coaching from the 105 to 107 solo blocks and restored the book interval.
+- 23. Applied. Moved coaching to Share or opening on 121 and 126. On 124 counted private book reading after deducting conferences.
+- 24. Applied. Protected sample repair and both research turns. Added a checked map-to-report comparison.
+- 25. Applied. Replaced per-sheet limits with combined daily budgets and live reading for open surplus. Hold over-limit paths.
+- 26. Applied. Separated the E147 retry from ten completion and thirteen peer reading minutes, deducting the actual conference.
+- 27. Applied. Preserved the 113 fold and booked a supervised continuation after marking. Split all eight confirmations and response for shorter periods.
+- 28. Applied. Preserved the 149 fold and scheduled the remaining repairs, rehearsal and E151 outside checks before 152.
+- 29. Applied. Counted roles, checking and one volunteer inside nine minutes while preserving synthesis.
+- 30. Partly. Retained registration holds for g9-u5-06 and g9-u5-07 and specified offline sets. Neither row is present. The catalog is outside this job.
+- 31. Partly. A g9-u7-c130 row now exists but its filed version gives away answers. The text owner must align it before release.
+- 32. Rejected. The current C154 catalog row points to the numbered fourteen-line copy with both permitted glosses. Removed the obsolete missing-row note and retained the seal.
+- 33. Partly. Moved all locks before 119 and required matching captions, three unused passages, locators and variant keys including the actual revision. The catalog lacks a complete species set.
+- 34. Applied. Required one version note with Mina as actor, parallel verbs and both linked changes.
+- 35. Applied. Marked grade 8 and grade 9 routines planned only and cited the five written grade 6 returns.
+- 36. Applied. Changed E87 to one qualified response defending a priority with fresh evidence.
+- 37. Applied. Reserved a staffed private turn for each missing defense before feedback, up to 65 minutes including switches.
+- 38. Applied. Named the teacher’s five-minute morning folder period before 96 and a private equivalent for absentees.
+- 39. Applied. Integrated each judgment with its required evidence on the ten named slips.
+- 40. Applied. Booked supervised completion before feedback and transcription before 113 with stored drafts.
+- 41. Partly. Verified g9-u6-x108-114 and g9-u6-c115. The latter supports the selected excerpts. Hold X109 for the change in finding 10.
+- 42. Applied. Connected both sentence jobs to the conclusion in E120 and required a contrast-preserving formal close in E126.
+- 43. Applied. Timed 40 and 35 minute talks and reading checks. The same 350-word body awaits filing under finding 31.
+- 44. Applied. Corrected the earlier routine to one phrase and checked two quotation locations on 137.
+- 45. Applied. Carried dated exclusions through writing, conferences, exchange and feedback with alternative act 5 material.
+- 46. Applied. Booked supervised paper entry before 149 and required a written cue and second save in each wave.
+- 47. Applied. Named a supervised return outside 156, including private completion before feedback.
+- 48. Applied. Distinguished planned-only motive and sonnet from written clause, conflict, refrain and revise.
+- 49. Applied. Marked sequence, tone, connotation and formal language as grade 6 review.
+- 50. Applied. Added occasion and textual position labels within the unscored retrieval.
+- 51. Applied. Verified registered masters and 786, 786, 784 and 818 prose words. Specified numbered offline copies and script. Refresh stale generated day notes upstream.
+- 52. Applied. Verified the 729-word packet, 1,613-word model and 242-word nine-stanza Child 84A copy. Matched the last stanza to the exit.
+- 53. Applied. Required the shift from dedicating the site to the living audience’s commitment in E90.
+- 54. Applied. Bound each response to the relevant line, word, source or revision and preserved the separate evidence criteria.
+- 55. Applied. Made each substitution serve one comparison of claims or change in scale.
+- 56. Applied. Required the effect of fearful anticipation on proceeding. Gloss repetition earns no tone credit.
