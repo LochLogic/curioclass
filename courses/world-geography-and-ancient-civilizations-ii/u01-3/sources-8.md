@@ -21,7 +21,7 @@ CDLI P227509, catalog summary by Curio Class.
 
 Earlier statement ______ → Later copy ______
 
-## Independent evidence
+## Excavated goods
 
 Archaeologists report Indus goods in Mesopotamia.
 
