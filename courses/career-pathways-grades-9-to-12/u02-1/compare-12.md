@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -25,7 +25,9 @@ US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openi
 
 Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
 
-Row 2 starting offer • California JC-507836 • Cook Specialist I, filing date 3/10/2026. New hire, lowest base range $3,799/month before any leave exchange.
+Row 2 starting offer • California JC-507836 • Cook Specialist I, filing date 3/10/2026. Base pay $3,799 to $4,656/month. New state hires start at the minimum before any leave exchange.
+
+California EX-2689 requires a year performing Food Service Technician I duties in California state service or a year helping a cook prepare and cook varied menus. For the second route, each month of recognized full-time cook training can replace two months of experience. Verify recognition before counting the example diploma.
 
 Field interview • Steven Marcroft • December 2021 • US Bureau of Labor Statistics, public domain. Linda Berns learned to cook with her grandmother. She adapted menus to individual requests and catered events.
 

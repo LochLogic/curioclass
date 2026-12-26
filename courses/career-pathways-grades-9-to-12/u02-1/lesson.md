@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -11,11 +11,13 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Teacher master. Separate before distribution. Give each presenter only one private key and a planning strip. Copy each learner slip twice. Hold finals separately.
+Teacher master. Separate before distribution. Give everyone the planning strip first. After planning, assign turns by readiness and give each presenter only that turn’s private key. Copy each learner slip twice. Hold finals separately.
 
 ## Presenter planning strip
 
-Plan privately. Point ______ Reason ______ Example ______
+Plan together with unrelated symbols. Each person records a point ______ Reason ______ Example ______
+
+Opening check ______ Final check ______
 
 Collect both openings in two minutes. Teach for six. Allow five for application. Hide examples. Use two for the new check, return and cue change.
 

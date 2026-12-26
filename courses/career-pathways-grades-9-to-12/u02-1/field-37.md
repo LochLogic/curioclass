@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Plan and teach a 15-minute lesson to a small group. Compare the two checks and revise from the results.
 
-Teach a file sorting rule. Plan privately with only your presenter strip. Rehearse with unrelated shapes. Keep your rule hidden until both opening slips are in.
+Teach a file sorting rule. Use the shared planning strip with unrelated shapes. Get your turn and private rule after planning. Keep your rule hidden until both opening slips are in.
 
 Model • Point, reason, example. Keep tabs visible so readers can locate files. A tab above the edge stays visible. Now teach a rule and revise a cue using two checks. Cover this example.
 

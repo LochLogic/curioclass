@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 2, not ready, not yet taught
+version: draft 3, not ready, not yet taught
 credit: ours
 ---
 
@@ -561,9 +561,9 @@ Mark the specific error below when it appears. Keep F for the general misses. Re
 - X53 • G for counting only L’s cost. Trace both packs to the total.
 - X92 • A for extending the gap to next year. Check the timetable year.
 
-Day 13 / s02-X1 / Curio Class, 2026, invented for practice / Cite the 2026 sheet. Seven weeks fits with four spare. Nineteen is eight too long despite higher pay. Accept a correct dated contrast on timing alone.
+Day 13 / s02-X1 / Curio Class, 2026, invented for practice / Require both pieces. Check both real jobs against the selected sheet for dated local and US pay with units, training time and cost, hours, conditions and projected openings with period. Accept labeled gaps where the source lacks data. On the separate 2026 slip the aide’s seven weeks leave four spare. The coordinator’s 19 weeks exceed 11 by eight despite higher pay.
 
-Day 20 / s02-X2 / Curio Class, 2026, invented for practice / Accept an achievable revised step tied to the change and actual draft. Verify the new start while taking a listed prerequisite because the funded seat moved. If unaffected document why the current step still fits.
+Day 20 / s02-X2 / Curio Class, 2026, invented for practice / Require a feasible next step on the actual plan line and one retained or updated dated figure from that comparison. Explain how the figure and delay support the change or why the step still fits.
 
 Day 14 / s02-X3 / First field / order-001 / Limit the trend to recorded months or obtain May. Blank need not mean zero. Credit equivalent supported actions under the printed conditions.
 

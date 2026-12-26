@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -25,7 +25,9 @@ US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openi
 
 Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
 
-Row 1 starting offer • California JC-522645 • Graphic Designer I, filing date 7/6/2026. New hire, lowest base range $4,644/month. The notice describes a temporary 3% cut for leave through June 2027.
+Row 1 starting offer • California JC-522645 • Graphic Designer I, filing date 7/6/2026. Base pay $4,644 to $5,814/month. New state hires start at the minimum before a temporary 3% cut for leave through June 2027.
+
+California EX-3034 requires one year of page layout, drawing, photo editing, type formatting and electronic file preparation. Complete 12 college semester units, including at least two each in graphic design theory, graphics software applications and printing technology. The example degree alone does not establish eligibility.
 
 Field interview • Ryan Farrell • September 2020 • US Bureau of Labor Statistics, public domain. Olivia Sloan changed majors and attended fashion school. She guided clothing for men and boys from initial ideas through production.
 
