@@ -1,13 +1,13 @@
 material,made_day,used_days,kept_in,per,note,scored
-goal steps,2,2 8 9 10 11 12,closed folder,student,goals.md,yes 11
-values decision,3,3 8 9 10 11 12,closed folder,student,choice.md,yes 11
-learner timeline,4,4 8 9 10 11 12,closed folder,student,timeline.md,yes 11
-course plan,5,5 7 8 9 10 11 12,closed folder,student,school.md,yes 11
-study log,5,5 6 7 8 9 10 11 12,"student-held private trial record until day 8, then closed folder",student,"log.md, detachable dated trial record retained through school day 13 and returned on day 8 for rating and revision",yes 11
-study ratings,9,9 10 11 12,closed folder,student,"log.md, rating lines",yes 11
+goal steps,2,2 8 9 10 11 12,closed folder,student,"goals.md, first draft. Kept beside the revision and not scored.",no
+values decision,3,3 8 9 10 11 12,closed folder,student,"choice.md, first draft. Kept beside the update and not scored.",no
+learner timeline,4,4 8 9 10 11 12,closed folder,student,"timeline.md, first draft. Kept beside the revision and not scored.",no
+course plan,5,5 7 8 9 10 11 12,closed folder,student,"school.md, first draft. Kept beside the revision and not scored.",no
+study log,5,5 6 7 8 9 10 11 12,"student-held private trial record until day 8, then closed folder",student,"log.md, detachable dated trial record retained through school day 13 and returned on day 8 for rating and revision. The returned record has its own row.",no
+study ratings,9,9 10 11 12,closed folder,student,"log.md, rating lines, first draft. Kept beside the revision and not scored.",no
 three sorts,6,6 7 8 9 10 11 12,closed folder,student,sorts.md,yes 11
-grouping line,7,7 8 9 10 11 12,closed folder,student,grouping.md,yes 11
-own decision,9,9 10 11 12,closed folder,student,decision.md and two attached job.md records,yes 11
+grouping line,7,7 8 9 10 11 12,closed folder,student,"grouping.md, first draft. Kept beside the revision and not scored.",no
+own decision,9,9 10 11 12,closed folder,student,"decision.md and two attached job.md records, first draft. Kept beside the revision and not scored.",no
 job evidence,6,6 7 8 9 10 11 12,closed folder,student,"job.md, keep the original if reused in the decision",yes 11
 shared case,8,8 9 10,closed folder,student,decision.md and job.md,no
 folder,1,1 2 3 4 5 6 7 8 9 10 11 12,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
@@ -46,3 +46,11 @@ exit 8,8,8 9,closed folder,student,exit-08.md,no
 exit 9,9,9 10,closed folder,student,exit-09.md,no
 exit 10,10,10 12,closed folder,student,exit-10.md,no
 school example,6,6,closed folder,student,"school.md, fresh copy of the invented example for the return only",no
+goal steps,10,10 11 12,closed folder,student,"goals.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
+learner timeline,10,10 11 12,closed folder,student,"timeline.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
+course plan,10,10 11 12,closed folder,student,"school.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
+study log,8,8 9 10 11 12,closed folder,student,"log.md, the finished trial record handed in on day 8. Written feedback after class on day 9. Read as the evidence behind the ratings.",yes 11
+study ratings,10,10 11 12,closed folder,student,"log.md, rating lines, revised after the written feedback returned on day 10. Score this version only.",yes 11
+grouping line,10,10 11 12,closed folder,student,"grouping.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
+own decision,10,10 11 12,closed folder,student,"decision.md and two attached job.md records, revised after the written feedback returned on day 10. Score this version only.",yes 11
+values decision,10,10 11 12,closed folder,student,"choice.md, updated on day 9 and revised after the written feedback returned on day 10. Score this version only.",yes 11
