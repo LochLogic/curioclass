@@ -118,3 +118,59 @@ Resolve these in the unit plans. Preserve each scored requirement while those de
 - I checked review terms through filtered math ledger queries. The matching review notes citing Geometry, Algebra I and grades 6 to 8 carry “planned only.” The ledger findings above concern missing qualifications in the plans themselves. The grade 3 tally routine is written in math-grade-3 u01-1 day 2. The grade 4 terms cited in 7.2 are written too. The math ledger alone cannot establish the writing stage of the Biology handoff at u08-3.md:163,292. The plant calculation is self-contained.
 - Independent checks included the day 100 prototype at 578.18 versus 660.13 cubic centimeters, the day 124 example with 1,200 square meters unused, the day 142 radii of about 5.637 and 1.658 centimeters, and the day 156 draw with eight qualifying ordered pairs among ten ending blue. The supplied fictional cases, construction alternatives and paper paths require no live map, visitor or personal data.
 - This is a plan read. I could check planned supports, error routes, answer requirements and time allocations. Actual print scale, visible answer cues on future diagrams, final page lengths, classroom pace and delivery of feedback remain untested. No day files were opened. Direct CSV inspection was limited to the questioned days.csv rows for days 95 to 97.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Moved F and P into concurrent partner overlays and folded A into measurement, preserving all thirteen independent minutes.
+2. Applied. Specified both calendars. If day 96 drops, day 97 receives X95, repairs the cone share and variation and handles H separately.
+3. Applied. Corrected the circumcircle and incircle claims using equal vertex distances and perpendicular side distances.
+4. Partly. Clarified in s05 field 5 that P98 stays dated and formative for grouping. Only revised day 100 district and material evidence earns credit. The lead must clarify the generated day 100 and 101 notes at their days.csv source and regenerate. Those rows are outside this job.
+5. Applied. Added all four joint quotients and both independence conclusions to the sample.
+6. Applied. Used absolute differences for leg lengths and showed both the circle derivation and balanced square completion.
+7. Applied. Assigned transfer from marked priorities, protected ten independent minutes and deferred teacher reading until after class.
+8. Applied. Replaced blank placeholders with inventory, copy recovery and original-length supervised makeup before annotation. E8 stays open until complete.
+9. Applied. Used guided diagram review and independent contrast cards for large groups, preserving thirteen solo minutes and the chord comparison.
+10. Applied. Matched each priority to a single probe, adding circle, signed-distance, slope-proof and stretch variants.
+11. Applied. Separated construction and cyclic probes and added diameter, incircle and area-scaling variants within eight minutes.
+12. Applied. Matched X157 to the repaired letter. Added tree, complement, finite-log and reverse-share probes and separated E and I.
+13. Applied. Replaced dial relabeling with a mixed-unit full-turn check. The turns fall 10° short.
+14. Applied. Practice reconstructs a missing cell among 60 flags with 40 true positives. Reserved the majority reversal for X153.
+15. Applied. Replaced the opening step construction with readings from a three-level graph with right-closed breaks.
+16. Applied. Changed the cone, sphere and cylinder demonstrations to protect all three complete cuts.
+17. Applied. Separated the bound and wedge annotations from the seam exit in the existing eight minutes.
+18. Applied. Separated each density context and scaling row with its own prompt and reservation.
+19. Applied. Required one annotated graph decision and a volume rule. Replaced the missing-width rehearsal with a perpendicularity check.
+20. Applied. Kept the conjecture limit and fixed-capacity variation within their respective products.
+21. Applied. Required and collected one assumption-based recommendation with both calculations.
+22. Applied. Combined the prediction and observed sweep in one diagram, prediction first.
+23. Applied. Split the long marking windows across planning and evening blocks before each return.
+24. Applied. Added solo anchoring, tracing, covering and recording options wherever a helper was assumed.
+25. Applied. Qualified grade 8, Algebra I and earlier Geometry returns in section 6.1.
+26. Applied. Qualified prior algebra and Geometry and rebuilt one balanced corner before completing two squares.
+27. Applied. Qualified formula, system, vertex and Geometry reviews as planned only.
+28. Applied. Qualified the three earlier triangle proofs and dated evidence until available.
+29. Applied. Separated the circle, parabola, slope and system components. Integrated motion order into the image.
+30. Applied. Integrated the ratio, measures and placement warrant into the proofs and used single annotated transfers.
+31. Applied. Required a standard-form derivation, neutral two-way rail proof and sliding-line count diagram.
+32. Applied. Unified the two circle and two parabola exits and collected both geometric readings on X110.
+33. Applied. Required one labeled distance certificate and one justified point rule.
+34. Applied. Retained all five Teach minutes with alternate scaled boundary work.
+35. Applied. Qualified earlier Geometry and supplied fresh radius and straight-angle diagrams.
+36. Applied. Corrected the day 5 retrieval to angle bisection and demonstrated the off-line fold. Distinguished earlier planned Geometry from grade 4 reviews.
+37. Applied. Qualified the prior construction, circle and correction links as planned only.
+38. Applied. Integrated both angle relationships and the secant distinction into the diagram arguments.
+39. Applied. Required the center name on the equal-distance proof diagram.
+40. Applied. Unified the unit-circle mark, fan materials calculation and conditional beam estimate.
+41. Applied. Clarified the area multiple, full-turn arc argument and US spellings.
+42. Applied. Separated model, empty-condition and independence tasks by decision. Kept annotated membership, tree, table and everyday arguments.
+43. Applied. Integrated the fast-run estimate into the two-direction independence argument.
+44. Applied. Used an annotated lantern table and a single marked stamp register.
+45. Applied. Used the ordered tree leaves as the complete list with the qualifying endings circled.
+46. Applied. Kept the full guided sequence and ten application minutes on day 155.
+47. Applied. Covered annotations during the pen-down comparison and hid the numerical key before written repair.
+48. Applied. Gave all four graphs separate protected instructions, domains and endpoint expectations.
+49. Applied. Kept large-group solo repairs independent and split the two day 91 annotation retries.
+50. Applied. Added N and O for prism and formula confusion and tagged the solid-volume errors D and H.
+51. Applied. Made pyramid similarity explicit for factors 4 and 64.
+52. Applied. Separated product directions across two pictures before the independent number-property case.
+53. Applied. Reserved and routed the circle and triangle retrievals separately.
