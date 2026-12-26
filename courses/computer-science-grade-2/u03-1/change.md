@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Cover the second row until launch. Count after both moves.
+teacher_note: Show Button and Tone for the opening question. Show Pat and Wink for the pass count. Cover the prediction and result spaces until Launch.
 ---
 # One change
 
