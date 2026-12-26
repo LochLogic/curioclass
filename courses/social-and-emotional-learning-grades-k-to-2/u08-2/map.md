@@ -1,0 +1,11 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 8.2
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Map maker at the block table. Drawing supplies are still packed. Lower strip starts at left. Use with the half slip.
+---
+# View 78
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:4px"><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/><path d="M22 100v-14q23 -36 46 0v14" fill="#aadada"/><g transform="translate(0 0)"><circle cx="45" cy="45" r="27" fill="#ffebcf"/><circle cx="35" cy="41" r="2" fill="#173347"/><circle cx="35" cy="41" r="1" fill="#173347"/><circle cx="55" cy="41" r="2" fill="#173347"/><circle cx="55" cy="41" r="1" fill="#173347"/><path d="M37 55 Q45 58 53 55" fill="none"/></g><rect x="75" y="76" width="98" height="8" fill="#ffd486"/><path d="M81 84v13 M165 84v13" fill="none"/><rect x="83" y="54" width="23" height="22" fill="#aadada"/><rect x="108" y="54" width="23" height="22" fill="#aadada"/><rect x="133" y="54" width="23" height="22" fill="#aadada"/><rect x="111" y="32" width="23" height="22" fill="#aadada"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/><path d="M38 91V43H141V91Z M66 43V20H112V43 M92 43L117 9 125 16 105 43Z" fill="#ffd486"/><rect x="46" y="24" width="35" height="19" fill="white"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg></div>
