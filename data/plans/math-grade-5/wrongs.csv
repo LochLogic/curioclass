@@ -1199,7 +1199,7 @@ s08-P112-4,"8,100",810*10,8100,B,Counts the existing zero as new.
 s08-P112-5,0,0,0,J,Takes the exponent as the value.
 s08-P112-6,3.0800 centimeters,30800/10000,3.08,C,Appends zeros.
 s08-P112-7,41 meters,41*100/100,41,I,Uses a hundred.
-s08-P113-1,5.96,603/100-107/100,4.96,x,Subtracts seven hundredths instead of seven tenths.
+s08-P113-1,4.96,603/100-107/100,4.96,x,Subtracts seven hundredths instead of seven tenths.
 s08-P113-2,1.6300,16300/10000,1.63,C,Appends zeros.
 s08-P113-3,135 meters,180-45,135,D,Carries the meter label onto the centimeter count.
 s08-P113-4,"728,000 kilometers",728*1000,728000,F,Multiplies when grouping.
