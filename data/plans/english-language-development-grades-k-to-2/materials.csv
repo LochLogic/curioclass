@@ -453,3 +453,46 @@ choice opener,207,207,teacher envelope,room,opener.md. Read before setting out t
 choice family,207,207,private folder,student,family.md. Send home.,no
 choice record,207,207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226,teacher envelope,room,record.md. Keep private. File by child and tick the visit date once.,no
 choice kit,207,207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226,table basket,room,"Scrap boards, pencils, blank cover sheets, scraps, puppet and private folders. Adult cuts. Sketch extra copies as needed.",no
+sound game,227,227 228 229 235 236 237 245,teacher file,pair,"game.md. Cut apart. Place wait outside the gate. Stack the bottom cards face down. Turn one, name it and pass the pile.",no
+sound bank,228,228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245,private folder,student,"bank.md. Cut by row. Add rows on 228, 231 and 239. Shuffle individual words. Keep through 245.",no
+sound marks,227,227 229 230 231 232 233 234 235 236 237 238 239 240 241 242 245,private folder,student,marks.md. Use individual tokens on practice sketches only. Introduce moving and still on 229. Read each mark.,no
+sound models,227,227 228 230 231 237 239 240,teacher file,room,models.md. Read only the drum on 227. Add game on 228 and box on 239. Cover before checks.,no
+sound frames,228,228 229 230 231 232 233 234 235 236 237 238 239 240 241 245,teacher file,pair,"frames.md. Cut into lines. Release game on 228, sound on 230 and light on 239. Use opener withdrawal dates.",no
+sound chunks,231,231 232 238,teacher file,pair,chunks.md. Cut each full phrase with its matching picture. Lift one at a time. Keep ordered.,no
+sound chain,228,228 230 231 232 233 234 235 236 237 238 239 240 241 242 245,private folder,student,chain.md. Enlarge for shared work. Remove filled copies before 241. Use a clean copy for a new link.,no
+sound papers,228,228 243 244,private folder,student,papers.md. Read each label. Use with the old push view. Reuse for unrelated partner talk only.,no
+sound self,238,238 239 244,private folder,student,self.md. Read each icon aloud after the line. Mark the judgment on this page only. Child keeps it.,no
+sound start,227,227,private folder,student,start.md. A hand reaches into the bag beside empty shape spaces. Show only after the guitar question.,no
+sound color,228,228,private folder,student,color.md. Shade descending stripes red and rising stripes blue. First player places red on red. A hand passes the only guide. Waiting player has blue and no guide.,no
+sound listen,229,229,private folder,student,listen.md. Read three questions in order. Child marks one question and one choice on each short row. Use as the response surface.,no
+sound tray,231,231,private folder,student,tray.md. Attach full phrases to corresponding pictures. Shuffle separately from the three job symbols. Read on request.,no
+sound scraps,235,235,private folder,student,scraps.md. Show marked sheets mixed with clean paper beside an empty scrap box.,no
+sound patterns,236,236,teacher file,pair,"patterns.md. Cut into private rows. Name dot, square, triangle, end and each signal. Give each pair two copies of one row.",no
+sound match,242,242 243 244,teacher file,room,match.md. Adult cuts loose pictures. Place one set on a board. Put the other set and empty tray apart. No sequence displayed.,no
+sound puzzle,245,245,private folder,student,puzzle.md. Show fitting one piece and a raised hand separately. A screen hides the board from the waiting player but leaves the signal visible. Shuffle.,no
+sound readiness,228,228,teacher file,room,readiness.md. Retrieval only before new game forms.,no
+sound family,227,227,private folder,student,family.md. Send home at the start.,no
+sound opener,227,227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245,teacher file,room,opener.md. Read before preparing folders.,no
+sound record,227,227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245,teacher file,room,record.md. One per child. Keep private. Use unit field 5 samples by entry point.,no
+sound roster,242,242 243 244 245,teacher file,room,"roster.md. Enter dates. First ten on 242, next ten on 243, last ten on 244. Arrange private makeups before feedback.",no
+sound view227,227,227,private folder,student,view227.md. Mount dated records before copying. Guitar still with heard mark. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view229,229,229,private folder,student,"view229.md. Mount dated records before copying. Pluck then hold, motion and hearing. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.",no
+sound view230,230,230,private folder,student,view230.md. Mount dated records before copying. Sounding then still band. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view232,232,232,private folder,student,view232.md. Mount dated records before copying. Before and after touch with volume or silence. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view233,233,233,private folder,student,view233.md. Mount dated records before copying. Still before pluck and moving during sound. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view234,234,234,private folder,student,view234.md. Mount dated records before copying. Equal plucks free and held at matched later marks. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view237,237,237,private folder,student,view237.md. Mount dated records before copying. Drum tap stopped by hand. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view238,238,238,private folder,student,view238.md. Mount dated records before copying. Pluck with motion and sound. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view239,239,239,private folder,student,"view239.md. Mount dated records before copying. Shut flap, beam off and on with visible target. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.",no
+sound view240,240,240,private folder,student,view240.md. Mount dated records before copying. Flap and flashlight with fixed floor mark. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.,no
+sound view241,241,241,private folder,student,"view241.md. Mount dated records before copying. Free drum or open flap, separate trials. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.",no
+sound view242,242,242,private folder,student,"view242.md. Mount dated records before copying. Touched drum, dark shut box, open box. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.",no
+sound view245,245,245,private folder,student,"view245.md. Mount dated records before copying. Speaker strip off and on for a or c, different pair for b or g, separate flap and flashlight for d. Enlarge cells to fit. Cover unused rows. Separate copies for different tests.",no
+sound practice,227,227 229 230 231 232 233 234 235 237 238 239 240 241 242 243 245,teacher file,pair,"practice.md. Mount practice records separately for drum taps, sealed rice and box. Show only named views. Cut apart for ordering.",no
+sound trials,227,227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245,teacher file,room,trials.md. Enter data for each distinct record before release. See opener for missing trials.,no
+sound sound,242,242 243 244,private folder,student,"sound.md. Mount equal taps on one drum, free and held at the same later mark. Mount sealed rice off and on separately. No causal lines. Keep an unmarked copy for talk.",no
+sound box,242,242 243 244,private folder,student,"box.md. Mount actual dark, open and flashlight looks. Use an unmarked reference for writing.",no
+sound fold,242,242 243,private folder,student,fold.md. Fold responses away individually. Fit clean reduced record copies under 1c and 1d for marking. Keep full sources open.,no
+sound page,243,243 244,private folder,student,page.md. Use for item 2. Read each cue separately. Keep first work visible to its author. Add one written cue before revision.,yes 244
+sound repair,245,245,private folder,student,repair.md. For one assigned retry only. A draws freely across both spaces. C marks the source instead. B or G can draw or dictate.,no
+sound kit,227,227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245,teacher file,room,"Boards, covers, scraps, pencils, folders and adult-cut cards. Use section 9.1 bench on 227 and section 4.1 trials on 228.",no

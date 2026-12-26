@@ -250,3 +250,24 @@ from_day,to_day,what,where,minutes,error,note
 224,226,s09-I1a s09-I1b s09-I1c1 s09-I1c2 s09-I1d s09-I2 s09-I3,Return,2,,Privately return papers and visit feedback including early speakers. Route by first missing form. In 20-minute periods include 222 and 223 visits. Open preplaced feedback with the other returns after the last visit on 226.
 225,226,s09-I3b,Return,1,,Privately return papers and visit feedback including early speakers. Route by first missing form. In 20-minute periods include the last five visits on 226. Give feedback at the common return after minute ten.
 226,228,s09-R226a s09-R226b s09-R226c s09-R226d,own,1,,Close repairs on 226. Preplace marked retries and observed reply cues in private folders for 228. Children find their cue while taking out their picture labels. No further group or public response.
+227,228,s10-X227a s10-X227b,own,4,A,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+228,229,s10-X228,Warm-up,5,E,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+229,230,s10-X229,Warm-up,5,A,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+230,231,s10-X230,Warm-up,5,G,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+231,232,s10-X231a s10-X231b,Warm-up,5,B,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+232,233,s10-X232,Warm-up,5,D,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+233,234,s10-X233a s10-X233b s10-X233c,Warm-up,5,C,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+234,235,s10-X234a s10-X234b,Warm-up,5,D,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+235,236,s10-X235,Warm-up,5,F,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+236,237,s10-X236a s10-X236b s10-X236c,Warm-up,5,E,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+237,238,s10-X237,Warm-up,5,B,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+238,239,s10-X238,Warm-up,5,B,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+239,240,s10-X239,Warm-up,5,G,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+240,241,s10-X240,Warm-up,5,D,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+241,242,s10-X241,Warm-up,1,G,Use private picture cue and independent trace. Live follow-up on 245.
+228,229,s10-Q1 s10-Q2,own,1,,Retrieval retried on 228. Return private cue with picture labels.
+242,245,s10-X242,return,1,,Return mixed records. Route C or B to the matching repair.
+243,244,s10-I2a s10-I2b s10-I2c,Return,3,,Private written cue for light only. Revise independently before scoring on 244.
+243,245,s10-I1a s10-I1b s10-I1c s10-I1d1 s10-I1d2,return,1,,Return listening sheets including early group and revised light pages.
+244,245,s10-I3a1 s10-I3a2 s10-I3b1 s10-I3b2 s10-I3b3,return,1,,Give private talk feedback to all three groups. Finish missing turns before sharing.
+245,248,s10-R245a s10-R245c s10-R245b s10-R245d s10-R245e s10-R245f,Return,1,,Close repair on 245. Preplace private marked slips with the return folders on 248. No repair on 246. Record only heard speech.
