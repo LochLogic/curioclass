@@ -78,6 +78,16 @@ Use the seat order of the papers. Write M for met or N for not yet. Leave missin
 
 Start from the individual day 11 record. For any miss there, choose the first step still needing help or the first original miss if all have improved. Otherwise use the first day 13 need. Give one job only. Do not display the fresh cases or answers during practice.
 
+**Board lines.** Copy these before class. Read them aloud, then let pairs work from the line for their job. Erase them before the exit.
+
+- **Job 1.** Write two new park questions. Draw the page that could answer each one.
+- **Jobs 2 and 3.** When is the gate shady? How do shade times at the gate and pond differ? Draw the logs each question needs.
+- **Job 4.** What color is the awning? Draw the page that shows it. Circle the clue.
+- **Jobs 5 to 7.** Keep the sketch shut. Sort the gate you remember, the awning color you never saw and tomorrow’s lucky draw. Draw what you would use.
+- **Jobs 8 to 11.** Search park path, then park trail. Write both results, the shelf area and another place to look.
+- **Jobs 12 to 16.** 12 scary box. 13 location box. 14 red or kitebeancupdrum. 15 password on a poster. 16 cluttered desk. Act out your safe move. Draw it and write why.
+- **Time left?** Make up another case for your partner.
+
 **Writing and sorting.** For job 1, say “The gate is here. Where is the gate? Where is it located?” Trace the same place twice. Ask for something else a record could show. For jobs 2 and 3 use the gate log alone for noon and both logs for comparing noon with dusk. For job 4 the sketch shows green. For jobs 5 to 7 have partners imagine remembering the gate they used, never seeing the sketch and waiting for tomorrow’s random gate draw. Sort as know, look up and nobody can look this up. With the sketch open, the color is now known.
 
 **Searching.** For jobs 8 to 11 keep the need for a park path. Match all topic words. Park path misses. Park trail finds *Park Paths*. Keep both results. Point to the reference shelf as another resource. Follow 912 to the right.

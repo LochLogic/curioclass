@@ -30,7 +30,7 @@ three pair logs,8,8 9 10,folder,student,Reuse drum listing for credit.,no
 four scenes,9,9,desk,student,Fold feedback inside.,no
 cycle strip,10,10,wall,room,Remove before assessment.,no
 host folder,10,10,sealed packet,pair,"Two copies of selected catalog, map, record and folded readings. Use the Moon set if a host packet is missing. If unavailable, hand-copy the pond catalog, map and both passages from section plan field 3, even without the printed pond folder.",no
-inquiry notebook,10,10 11 12,folder,student,Private note before check. Revise on day 12. Keep the selected source sheet with the notebook for the day 12 evidence repair.,no
+inquiry notebook,10,10 11 12 14,folder,student,Private note before check. Revise on day 12. Return on day 14 only if day 12 is lost. Keep the selected source sheet with the notebook for the day 12 evidence repair.,no
 check packet,11,11 12 14,closed folder,student,"New catalog, map, blank plan and four situations. Print School password above the puppet scene for class and home.",no
 class record,11,11 12 13 14,teacher file,room,Carry original counts only.,no
 repair sheet,12,12,folder,student,Fold back feedback.,no
@@ -38,7 +38,7 @@ fresh slips,12,12 13,folder,student,Assign one. For the log cut two search recei
 robot lists,2,2,table envelope,student,Cut both lists from each robot sheet. Tuck one set of six numbered fronts into each notebook. Pack lists with cards before the exit.,no
 midyear sheets,13,13 14,closed folder,student,Separate sheets for questions and situations. Keep the second out of sight until collection. Return both in folders.,no
 midyear key and record,13,13 14,closed folder,room,key-midyear.md. Keep private. Carry the original class counts once.,no
-job sheets,14,14,desk folder,student,One double-sided sheet. Assign just one case and collect only the reply on the half slip.,no
+job sheets,14,14,desk folder,student,"Two separate sheets, jobs 1 to 8 and jobs 9 to 16. Hand out only the one with the assigned case. Collect only the reply on the half slip.",no
 weather supplies,15,15 16 17 18 19 20,desk folder,student,"Pencils, scraps, private folders and paper boards.",no
 storm panels,15,15 16 17 20,desk folder,student,storm.md. Fold the bell lines back until day 17. On day 20 fold to the panel in the private note. Pre-cut one demonstration set.,no
 source and notes card,15,15 16 17,teacher file,pair,card.md. Hold one until pairs receive copies on day 17. Hide before each exit.,no
