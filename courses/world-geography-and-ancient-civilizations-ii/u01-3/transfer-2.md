@@ -12,7 +12,7 @@ Invented for practice.
 
 A clay bank beside a town has a level shelf and a long dry season. Explain how these conditions could affect settlement and work.
 
-Support your correction with a clue.
+Support your answer with a clue.
 
 .................................................................
 

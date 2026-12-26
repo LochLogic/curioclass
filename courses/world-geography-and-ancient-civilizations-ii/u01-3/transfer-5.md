@@ -12,7 +12,7 @@ Invented for practice.
 
 A carved direction board turned up beside a road. A town order from 1887 requests signs for arriving travelers from local woodworkers. A separate sketch matches the lettering. Infer the assigned maker, date, origin or audience, or explain one limit.
 
-Support your correction with a clue.
+Support your answer with a clue.
 
 .................................................................
 

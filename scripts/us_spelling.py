@@ -148,6 +148,11 @@ def courses():
 
 
 def main(a):
+    takes = ('--course', '--skip')   # these two are followed by a value; anything else unknown must never start a rewrite
+    odd = [x for i, x in enumerate(a) if x not in takes + ('--dry-run',) and not (i and a[i - 1] in takes)]
+    if odd or (a and a[-1] in takes):
+        print(__doc__)
+        return 0 if set(odd) <= {'-h', '--help'} and odd else 2
     dry = '--dry-run' in a
     scope = [a[a.index('--course') + 1]] if '--course' in a else courses()
     skip = set(a[a.index('--skip') + 1].split(',')) if '--skip' in a else set()   # courses another worker holds

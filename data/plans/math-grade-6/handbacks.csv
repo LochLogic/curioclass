@@ -1,0 +1,20 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,On your own,5,A,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+2,3,s01-X2,On your own,5,I,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+3,4,s01-X3,On your own,5,K,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+4,5,s01-X4,On your own,5,B,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+5,6,s01-X5 s01-R5,On your own,5,K,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+6,7,s01-X6,On your own,5,C,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+7,8,s01-X7,On your own,5,C,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+8,9,s01-X8 s01-R8,On your own,5,C,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+9,10,s01-X9,On your own,5,B,Return privately in Warm-up. Run B and E guides concurrently.
+10,11,s01-X10,On your own,5,C,Return privately in Warm-up. Run C and the J sort guide concurrently.
+11,12,s01-X11,On your own,5,F,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+12,13,s01-X12,On your own,5,D,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+13,14,s01-X13,On your own,5,D,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+14,15,s01-X14,On your own,5,G,Private return in Warm-up. Repair during solo time. Include everyone if more than a third missed.
+15,18,s01-X15,Groups,5,H,Return in Warm-up on day 18. Use G or H guide.
+18,19,s01-X18,Warm-up,1,,Return retry separately from revised papers.
+16,18,s01-T1a s01-T1b s01-T2a s01-T2b s01-T2c,Return,5,,Written cues before revision. Keep tent solutions private.
+17,18,s01-R5 s01-R8 s01-P1 s01-P2 s01-P3a s01-P3b s01-P3c s01-P4 s01-P5,Share,5,,Written cues before revision. Use Return and repair if Share drops. Compare P1 through P4 only.
+18,19,Revised tent and short answers,Warm-up,1,,Return privately with the separate retry.

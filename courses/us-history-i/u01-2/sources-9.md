@@ -12,7 +12,7 @@ credit: ours
 | Occasion | Record |
 |---|---|
 | Stamp Act resistance | Merchants agreed to withhold orders. The Sons of Liberty organized opposition. |
-| Boston, March 1770 | British soldiers fired during a confrontation. Crispus Attucks was among the people killed. Check the identification against the written account. |
+| Boston, March 1770 | British soldiers fired during a confrontation. Crispus Attucks, a dockworker who had been enslaved, was among the people killed. |
 | Boston, 1773 | Samuel Adams helped organize opposition through a correspondence network. The Boston Sons of Liberty tried to prevent tea sales. Protesters destroyed tea in the harbor. |
 
 Curio Class summaries of The American Yawp and the National Park Service biography of Adams.
@@ -33,6 +33,6 @@ Was snatch'd from Afric's fancy'd happy seat:”
 
 Later she asks what sorrow her parent felt.
 
-Whence means from where. Sprung means arose. Snatch’d means seized. Afric means Africa. Seat here means home.
+Whence means from where. Sprung means arose. Snatch’d means seized. Fancy’d means imagined. Afric means Africa. Seat here means home.
 
 Mark the change from a public good to a personal memory. What might this appeal ask a powerful reader to consider?

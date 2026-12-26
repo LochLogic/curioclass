@@ -55,7 +55,7 @@ Day 2 sources,2,2 3 4 13 17,folder,student,courses/us-history-i/u01-1/sources-2.
 Day 3 sources,3,3 4 13 17,folder,student,courses/us-history-i/u01-1/sources-3.md. Keep raw sources separate from annotations.
 Day 4 sources,4,4 9 13 17 18,folder,student,courses/us-history-i/u01-1/sources-4.md. Only the covered register for Task 8 on day 18.
 Day 5 sources,5,5 10,folder,student,courses/us-history-i/u01-2/sources-5.md. Keep raw sources separate from annotations.
-Day 6 sources,6,6 7,folder,student,courses/us-history-i/u01-2/sources-6.md. Keep raw sources separate from annotations.
+Day 6 sources,6,6,folder,student,courses/us-history-i/u01-2/sources-6.md. Keep raw sources separate from annotations.
 Day 7 sources,7,7 8 10,folder,student,courses/us-history-i/u01-2/sources-7.md. Keep raw sources separate from annotations.
 Day 8 sources,8,8 10,folder,student,courses/us-history-i/u01-2/sources-8.md. Keep raw sources separate from annotations.
 Day 9 sources,9,9 17,folder,student,courses/us-history-i/u01-2/sources-9.md. Keep raw sources separate from annotations.
@@ -71,7 +71,7 @@ notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,folder,student,
 portfolio folder,2,2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,folder,student,
 eight-source register,4,4 13 17 18,folder,student,Students keep the raw extracts and private source list covered. Collect the detachable eight-entry practice record and separate draft on day 4 and return both with comments on day 13.
 ruler or paper edge,14,14 15 16,folder,student,
-readiness sheet,1,1 2 3,folder,student,On day 3 open question 3 only.
+readiness sheet,1,1 2 3 6,folder,student,On day 3 open question 3 only. On day 6 open question 1 only.
 response sheet,19,19,folder,student,
 policy grid,18,18 19,folder,student,
 assessment booklet,18,18 19,folder,student,
