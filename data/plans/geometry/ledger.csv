@@ -465,3 +465,153 @@ geometry,u02-3,,case,"Day 45 evidence: exchanged ends, shared peak, two witnesse
 geometry,u02-3,,case,garden target 150 liters with 5 centimeters left empty,Day 43 original formative record for E8 and E9 only.,planned,
 geometry,u02-3,,case,linked ABCD proof sheet with missing half,Day 44 reserved assessment panels. E7 reuses E4.,planned,
 geometry,u02-3,,case,UV equivalence and JKL base angles,Day 44 reserved assessment panels. E7 reuses E4.,planned,
+geometry,u03-1,,term,ratio,"review of math-grade-6 s02 [ratio], planned only. Day 49. Rebuild labeled rows with one constant multiplier. Carry to day 59, then withdraw.",planned,no
+geometry,u03-1,,term,equivalent ratios,"review of math-grade-6 s02 [equivalent ratios], planned only. Day 49. Rebuild labeled rows with one constant multiplier. Carry to day 59, then withdraw.",planned,no
+geometry,u03-1,,model,ratio-table,"review of math-grade-6 s02 [ratio-table], planned only. Day 49. Rebuild labeled rows with one constant multiplier. Carry to day 59, then withdraw.",planned,
+geometry,u03-1,,term,scale drawing,"review of math-grade-7 s01 [scale drawing], planned only. Days 49 and 50. Test a common scale on two dimensions or several distances.",planned,no
+geometry,u03-1,,term,scaled copy,"review of math-grade-7 s01 [scaled copy], planned only. Days 49 and 50. Test a common scale on two dimensions or several distances.",planned,no
+geometry,u03-1,,term,dilation,"review of math-grade-8 s02 [dilation], planned only. Day 49. Fix the center and multiply each entire ray distance by the same positive number.",planned,yes
+geometry,u03-1,,term,center of dilation,"review of math-grade-8 s02 [center of dilation], planned only. Day 49. Fix the center and multiply each entire ray distance by the same positive number.",planned,yes
+geometry,u03-1,,term,scale factor,"review of math-grade-8 s02 [scale factor], planned only. Day 49. Fix the center and multiply each entire ray distance by the same positive number.",planned,yes
+geometry,u03-1,,term,parallel,"review of geometry u01-1 [parallel], planned only. Days 49 to 53. Recall construction language on the drawings.",planned,no
+geometry,u03-1,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Days 49 to 53. Recall construction language on the drawings.",planned,no
+geometry,u03-1,,term,ray,"review of geometry u01-1 [ray], planned only. Days 49 to 53. Recall construction language on the drawings.",planned,no
+geometry,u03-1,,term,segment,"review of geometry u01-1 [segment], planned only. Days 49 to 53. Recall construction language on the drawings.",planned,no
+geometry,u03-1,,term,midpoint,"review of geometry u01-1 [midpoint], planned only. Days 49 to 53. Recall construction language on the drawings.",planned,no
+geometry,u03-1,,term,translation,"review of geometry u01-2 [translation], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,no
+geometry,u03-1,,term,image,"review of geometry u01-2 [image], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,no
+geometry,u03-1,,term,identity,"review of geometry u01-2 [identity], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,no
+geometry,u03-1,,model,coordinate-plane,"review of geometry u01-2 [coordinate-plane], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,
+geometry,u03-1,,notation,P → P′ and P″,"review of geometry u01-2 [P → P′ and P″], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,
+geometry,u03-1,,material,tracing paper,"review of geometry u01-2 [tracing paper], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,
+geometry,u03-1,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Days 49 to 52. Read image marks and overlay directions on paper.",planned,
+geometry,u03-1,,term,corresponding angles,"review of geometry u01-3 [corresponding angles], planned only. Days 49 and 52. Use a transversal to justify angle comparisons.",planned,no
+geometry,u03-1,,term,vertical angles,"review of geometry u01-3 [vertical angles], planned only. Days 49 and 52. Use a transversal to justify angle comparisons.",planned,no
+geometry,u03-1,,routine,parallel transfer,"review of geometry u01-3 [parallel transfer], planned only. Days 49 and 52. Use a transversal to justify angle comparisons.",planned,
+geometry,u03-1,,term,diagonal,"review of geometry u02-2 [diagonal], planned only. Day 53. Locate the two matching halves.",planned,no
+geometry,u03-1,,term,bisect,"review of geometry u02-2 [bisect], planned only. Day 53. Locate the two matching halves.",planned,no
+geometry,u03-1,,routine,proof chain,"review of geometry u02-3 [proof chain], planned only. Day 53. Connect image endpoints to both conclusions.",planned,
+geometry,u03-1,,term,enlarge,Days 49 and 51. Compare image size with the input for factors above or below one.,planned,yes
+geometry,u03-1,,term,reduce,Days 49 and 51. Compare image size with the input for factors above or below one.,planned,yes
+geometry,u03-1,,term,midsegment,Day 53. Join the midpoints of two sides of a triangle.,planned,yes
+geometry,u03-1,,notation,OP′ = k × OP,"Day 49. State the center, ray and positive multiplier.",planned,
+geometry,u03-1,,model,center rays and a scale strip,Day 49. Compare the two distances from the same zero before multiplying.,planned,
+geometry,u03-1,,routine,mark the center and check both arm ratios,Day 49. Test one multiplier on a bent path.,planned,
+geometry,u03-1,,investigation,one origin for space distances,Day 50. Test supplied scales on a table strip. Invented for practice.,planned,
+geometry,u03-1,,investigation,measure image spans across one,Days 51 and 52. Separate observed evidence from direction and length arguments.,planned,
+geometry,u03-1,,investigation,trace a line through or away from the center,Days 51 and 52. Separate observed evidence from direction and length arguments.,planned,
+geometry,u03-1,,material,table string,Day 50. Keep the teacher demonstration flat on the table. Students can mark a paper line.,planned,
+geometry,u03-2,,term,similar,"review of math-grade-8 s02 [similar], planned only. Day 54. Match every point by a sequence of rigid motions and positive dilations.",planned,yes
+geometry,u03-2,,term,similarity transformation,"review of math-grade-8 s02 [similarity transformation], planned only. Day 54. Match every point by a sequence of rigid motions and positive dilations.",planned,yes
+geometry,u03-2,,term,corresponding,"review of math-grade-8 s01 [corresponding], planned only. Days 54 and 57. Match positions in order and establish the two-angle criterion by congruence.",planned,yes
+geometry,u03-2,,term,angle-angle,"review of math-grade-8 s01 [angle-angle], planned only. Days 54 and 57. Match positions in order and establish the two-angle criterion by congruence.",planned,yes
+geometry,u03-2,,term,proportional,"review of math-grade-8 s03 [proportional], planned only. Day 54. The second lengths are one fixed positive multiple of the first lengths.",planned,yes
+geometry,u03-2,,term,circle,"review of geometry u01-1 [circle], planned only. Day 56. Trace an arbitrary radius from the chosen center.",planned,no
+geometry,u03-2,,term,radius,"review of geometry u01-1 [radius], planned only. Day 56. Trace an arbitrary radius from the chosen center.",planned,no
+geometry,u03-2,,term,reflection,"review of geometry u01-2 [reflection], planned only. Days 54 and 56. Track the order and reverse each move.",planned,no
+geometry,u03-2,,term,rotation,"review of geometry u01-2 [rotation], planned only. Days 54 and 56. Track the order and reverse each move.",planned,no
+geometry,u03-2,,term,translation,"review of geometry u01-2 [translation], planned only. Days 54 and 56. Track the order and reverse each move.",planned,no
+geometry,u03-2,,term,sequence of transformations,"review of geometry u01-2 [sequence of transformations], planned only. Days 54 and 56. Track the order and reverse each move.",planned,no
+geometry,u03-2,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Days 54 and 56. Track the order and reverse each move.",planned,
+geometry,u03-2,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Day 58. Find the remaining angle.",planned,no
+geometry,u03-2,,routine,match corresponding vertices,"review of geometry u02-1 [match corresponding vertices], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,
+geometry,u03-2,,term,rigid motion,"review of geometry u02-1 [rigid motion], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,term,corresponding parts,"review of geometry u02-1 [corresponding parts], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,term,congruent,"review of geometry u02-1 [congruent], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,term,side-side-side,"review of geometry u02-1 [side-side-side], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,term,included side,"review of geometry u02-1 [included side], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,term,angle-side-angle,"review of geometry u02-1 [angle-side-angle], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,term,criterion,"review of geometry u02-1 [criterion], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,no
+geometry,u03-2,,routine,align a side and justify the last vertex,"review of geometry u02-1 [align a side and justify the last vertex], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,
+geometry,u03-2,,notation,ASA,"review of geometry u02-1 [ASA], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,
+geometry,u03-2,,notation,SSS,"review of geometry u02-1 [SSS], planned only. Days 54 to 58. Identify the rigid match after scaling.",planned,
+geometry,u03-2,,case,free hinge and nested right triangles,"review of geometry u02-1 [free hinge and nested right triangles], planned only. Day 57. Recall only the hinge before fixing the endpoint angles.",planned,
+geometry,u03-2,,term,rectangle,"review of geometry u02-2 [rectangle], planned only. Day 56. A width can vary without changing the angles.",planned,no
+geometry,u03-2,,notation,LMN ∼ WVZ,Day 54. Read the triangle names in matching order.,planned,
+geometry,u03-2,,notation,AA,Day 57. Use the abbreviation only after establishing the criterion.,planned,
+geometry,u03-2,,term,similar triangles,Days 54 and 55. Explain both directions using a single sequence and all corresponding parts.,planned,yes
+geometry,u03-2,,model,intermediate triangle with one matched side,Day 57. Scale the side between marked angles and use congruence.,planned,
+geometry,u03-2,,routine,trace a target point backward,Day 56. Use the inverse radius factor and reverse the slide to prove coverage.,planned,
+geometry,u03-2,,investigation,vary width with fixed right angles,Day 56. Test a claim about all shapes using one changed dimension.,planned,
+geometry,u03-3,,term,Pythagorean theorem,"review of math-grade-8 s08 [Pythagorean theorem], planned only. Days 59 and 62. Rebuild square areas, then give a new similarity derivation.",planned,yes
+geometry,u03-3,,term,right triangle,"review of math-grade-8 s08 [right triangle], planned only. Days 59 and 62. Rebuild square areas, then give a new similarity derivation.",planned,no
+geometry,u03-3,,term,leg,"review of math-grade-8 unit 8 (leg), planned only. Days 59 and 62. Rebuild square areas, then give a new similarity derivation.",planned,no
+geometry,u03-3,,term,hypotenuse,"review of math-grade-8 s08 [hypotenuse], planned only. Days 59 and 62. Rebuild square areas, then give a new similarity derivation.",planned,no
+geometry,u03-3,,term,square root,"review of algebra-i s07 [square root], planned only. Days 62 and 63. Take the positive root for length.",planned,no
+geometry,u03-3,,term,area,"review of algebra-i s06 [area], planned only. Day 65. Label both length factors in the rectangle product.",planned,no
+geometry,u03-3,,term,square unit,"review of math-grade-6 s01 [square unit], planned only. Day 65. Mark one unit tile before describing occupancy.",planned,no
+geometry,u03-3,,term,constraint,"review of geometry u01-1 [constraint], planned only. Days 61 and 65. Mark a right angle and check the site boundary.",planned,no
+geometry,u03-3,,term,perpendicular,"review of geometry u01-1 [perpendicular], planned only. Days 61 and 65. Mark a right angle and check the site boundary.",planned,no
+geometry,u03-3,,term,horizontal stretch,"review of geometry u01-2 [horizontal stretch], planned only. Day 64. Compare horizontal length with its original.",planned,no
+geometry,u03-3,,term,alternate interior angles,"review of geometry u01-3 [alternate interior angles], planned only. Days 59 to 61. Mark the angle pair needed for similarity.",planned,no
+geometry,u03-3,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Days 59 to 61. Mark the angle pair needed for similarity.",planned,no
+geometry,u03-3,,routine,parallel transfer,"review of geometry u01-3 [parallel transfer], planned only. Days 59 to 61. Mark the angle pair needed for similarity.",planned,
+geometry,u03-3,,term,converse,"review of geometry u02-1 [converse], planned only. Days 59 to 63. Test both implications and mark side pairs before computing.",planned,no
+geometry,u03-3,,term,if and only if,"review of geometry u02-1 [if and only if], planned only. Days 59 to 63. Test both implications and mark side pairs before computing.",planned,no
+geometry,u03-3,,term,invariant,"review of geometry u02-1 [invariant], planned only. Days 59 to 63. Test both implications and mark side pairs before computing.",planned,no
+geometry,u03-3,,term,included side,"review of geometry u02-1 [included side], planned only. Days 59 to 63. Test both implications and mark side pairs before computing.",planned,no
+geometry,u03-3,,term,correspondence,"review of geometry u02-1 [correspondence], planned only. Days 59 to 63. Test both implications and mark side pairs before computing.",planned,no
+geometry,u03-3,,routine,match corresponding vertices,"review of geometry u02-1 [match corresponding vertices], planned only. Days 59 to 63. Test both implications and mark side pairs before computing.",planned,
+geometry,u03-3,,routine,label before reasons,"review of geometry u02-2 [label before reasons], planned only. Days 59 and 61. Record matching corners before writing the claim.",planned,
+geometry,u03-3,,routine,proof chain,"review of geometry u02-3 [proof chain], planned only. Days 59 and 62. Remove frames and justify each implication.",planned,
+geometry,u03-3,,term,triangle proportionality,Day 59. A parallel cut gives equal side ratios. Prove the converse separately.,planned,yes
+geometry,u03-3,,term,side splitter,Day 59. A parallel cut gives equal side ratios. Prove the converse separately.,planned,yes
+geometry,u03-3,,term,proportion,Day 59. A parallel cut gives equal side ratios. Prove the converse separately.,planned,yes
+geometry,u03-3,,term,indirect measurement,Day 60. Use a justified correspondence to estimate an inaccessible length.,planned,yes
+geometry,u03-3,,term,altitude,Day 61. Draw the perpendicular from a vertex to the line containing the opposite side.,planned,yes
+geometry,u03-3,,term,density,Day 65. Use people per square meter of usable area. This is a model assumption.,planned,yes
+geometry,u03-3,,notation,r/(1 + r) and t/(1 − t),Day 59. Convert between a near-to-far ratio and a near fraction of a whole.,planned,
+geometry,u03-3,,model,parallel cut with two remainder pieces,Day 59. Read a common fraction of each whole side.,planned,
+geometry,u03-3,,model,simultaneous vertical shadow triangles,Days 60 and 64. State the equal angles needed for AA. Invented for practice.,planned,
+geometry,u03-3,,model,three outlines at a hypotenuse altitude,Days 61 to 63. Tag the matching corners before writing ratios.,planned,
+geometry,u03-3,,model,equal-angle ground mirror,Day 64. Compare vertical heights to their horizontal runs. Invented for practice.,planned,
+geometry,u03-3,,model,usable play area and people per square meter,Day 65. Relate two scaled dimensions to area and then occupancy. Invented for practice.,planned,
+geometry,u03-3,,routine,compare the near piece with the whole and the remainder,Day 59. Rebuild both denominators and test the implications separately.,planned,
+geometry,u03-3,,routine,align right corners before matching acute angles,"Day 61. Separate the triangles, turn and relabel.",planned,
+geometry,u03-3,,investigation,test the cut after displacing one endpoint,Day 59. Test which equality is lost.,planned,
+geometry,u03-3,,investigation,height assumptions with a tilted post and uneven ground,Day 60. Identify the lost angle condition. Invented for practice.,planned,
+geometry,u03-3,,investigation,compare shadow and sight-line assumptions,Day 64. Keep the two rehearsal targets separate. Invented for practice.,planned,
+geometry,u03-1,,case,map rectangle and four meters per centimeter,Day 49 practice only. Keep independent evidence separate.,planned,
+geometry,u03-1,,case,Day 49 evidence: displaced center O and additive triangle rival,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-1,,case,seventeen million on a 23 centimeter strip,Day 50 practice only. Keep independent evidence separate.,planned,
+geometry,u03-1,,case,Day 50 evidence: 62 centimeter wall and three space readings,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-1,,case,48 and 44 millimeter forward measurements,Day 51 practice only. Keep independent evidence separate.,planned,
+geometry,u03-1,,case,Day 51 evidence: 10 and 25 centimeter images with mixed factors,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-1,,case,one oblique line and a separate traced corner,Day 52 practice only. Keep independent evidence separate.,planned,
+geometry,u03-1,,case,Day 52 evidence: intercept line and double slope through the origin,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-1,,case,half image from a chosen vertex,Day 53 practice only. Keep independent evidence separate.,planned,
+geometry,u03-1,,case,Day 53 evidence: RST midpoints and far side 34,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-2,,case,mirrored outline at three fifths,Day 54 practice only. Keep independent evidence separate.,planned,
+geometry,u03-2,,case,Day 54 evidence: ordered triples and shift by eight and one,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-2,,case,"14, 16, 22 triangle and its intermediate match",Day 55 practice only. Keep independent evidence separate.,planned,
+geometry,u03-2,,case,Day 55 evidence: universal converse for positive t,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-2,,case,backward map with radii 22 and 11,Day 56 practice only. Keep independent evidence separate.,planned,
+geometry,u03-2,,case,Day 56 evidence: circle U to V and two rectangles,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-2,,case,scale between two marked turns,Day 57 practice only. Keep independent evidence separate.,planned,
+geometry,u03-2,,case,Day 57 evidence: JKL and RST repair with 41 and 76 degrees,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-2,,case,shared opening and reflected angle route,Day 58 practice only. Keep independent evidence separate.,planned,
+geometry,u03-2,,case,Day 58 evidence: sides opposite 30 degrees with 12 and 21,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,legs 7 and 24 retrieval and a movable parallel cut,Day 59 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 59 evidence: PQR mixed denominator and separate forward cut,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,vertical reference three over five and tilted rival,Day 60 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 60 evidence: vertical 1.6 meter reference and a later reading,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,three outlines with a 32 degree angle,Day 61 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 61 evidence: slanted XY with ZH and shared X,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,single projected piece from 12 and 37,Day 62 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 62 evidence: PQR with 6 and 8 and foot S,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,one leg or one projection from a marked match,Day 63 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 63 evidence: JLM and split lengths 9 and 16,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,separate post and mirror targets,Day 64 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 64 evidence: same target from pole 2.2 and mirror run 13.6,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,ten by six play grid and forward capacity,Day 65 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,Day 65 evidence: fixed width proposal for 36,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,Day 66 evidence: E1a and E1b grid experiments with fifths and quarters,Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,three simultaneous revision groups,Day 67 practice only. Keep independent evidence separate.,planned,
+geometry,u03-3,,case,"Day 67 evidence: offsets 27 and 18, complementary cuts or fixed group density",Reserve for independent work. Do not reuse in practice or examples.,planned,
+geometry,u03-3,,case,site 25 by 17 for 96,Reserve for day 65 retained formative record. Invented for practice.,planned,
+geometry,u03-3,,case,E2 coordinate match and replacement vertex,Reserve for day 66.,planned,
+geometry,u03-3,,case,E3 arbitrary angles and E4 positive radii,Reserve for day 66.,planned,
+geometry,u03-3,,case,E5 strict interior points and numerical remainder,Reserve for day 66. E7 reads this same work.,planned,
+geometry,u03-3,,case,E6 five length labels and E8 TUV midpoint proof,Reserve for day 66.,planned,
+geometry,u03-3,,case,right triangle with legs 20 and 21 then reduction,Reserve for day 67 closing retrieval.,planned,
+geometry,u03-3,,material,centimeter measuring tapes,Day 64. Two simultaneous shadow readings on the optional outdoor route. Use the indoor paper case if equipment is unavailable.,planned,
