@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:math-grade-6:1,docs/courses/math-grade-6/s01.md,028d1df9316c10f9,2026-12-26,docs/reviews/math-grade-6/stamp-read-math-grade-6-u1-delta-1226.md,Claude contributor read,pass,delta,,"ss:math-grade-6=docs/courses/math-grade-6/scope-and-sequence.md@6e98a1bc2bdf1e21; data/plans/math-grade-6/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@486c95f1de42f19f",,

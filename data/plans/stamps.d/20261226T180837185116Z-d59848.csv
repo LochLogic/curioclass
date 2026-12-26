@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:algebra-i:2,docs/courses/algebra-i/s02.md,fdfd5ec798916fdd,2026-12-26,docs/reviews/algebra-i/stamp-read-algebra-i-u2-delta-1226.md,Claude contributor read,pass,delta,,"ss:algebra-i=docs/courses/algebra-i/scope-and-sequence.md@37aa00b363993c57; data/plans/algebra-i/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@29f2204d5998a730",,
