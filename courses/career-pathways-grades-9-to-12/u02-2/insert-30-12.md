@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Hospitality, Events & Tourism
+# Day 31 • Hospitality, Events & Tourism
 
 Curio Class, 2026, invented for practice.
 

@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Public Service & Safety
+# Day 31 • Public Service & Safety
 
 Curio Class, 2026, invented for practice.
 

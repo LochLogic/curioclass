@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Marketing & Sales
+# Day 31 • Marketing & Sales
 
 Curio Class, 2026, invented for practice.
 

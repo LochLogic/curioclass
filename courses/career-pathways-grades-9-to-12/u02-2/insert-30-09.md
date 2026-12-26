@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Energy & Natural Resources
+# Day 31 • Energy & Natural Resources
 
 Curio Class, 2026, invented for practice.
 

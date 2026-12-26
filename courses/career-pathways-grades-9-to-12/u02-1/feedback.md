@@ -11,7 +11,7 @@ credit: ours
 
 Tick met or not yet for each line on the selected brief or its attached replacement log. On repeated turns date a fresh set of marks alongside the first. Return it with the written change.
 
-Return only the matching strip after the ticket. Follow the letter marked on your ticket. On day 14 use B or C during the two-minute route check. On later returns use one minute to compare, three to amend and one to verify.
+Return only the matching strip after the ticket. Follow the letter marked on your ticket. On day 14 use A in the first three minutes on your own. On day 15 use B or C during the two-minute route check. On later returns use one minute to compare, three to amend and one to verify.
 
 A • “My starting rate here” beside “US median for the printed year.” Trace the heading to the number. Restore year, area, group and unit. For a timetable, limit the claim to the year shown.
 

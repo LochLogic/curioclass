@@ -9,7 +9,7 @@ credit: ours
 
 # What decision does this field make?
 
-Use the private ballot for block 1. Never repeat a cluster. Choose one row below. All numbered resources live in u02-1. Copy only its comparison and the brief for each turn. Repeat numbers mean continue on the same sheet. Use the matching position among the first fourteen exit versions. Order the check insert by distinct brief number. The first 72 readings follow the brief numbers. Follow with only the chosen decision, parent plan and review items. On day 40 add the six final attachments. Hold keys until all assigned responses are in.
+Use the private ballot for block 1. Never repeat a cluster. Choose one row below. All numbered resources live in u02-1. Copy only its comparison and the brief for each turn. Repeat numbers mean continue on the same sheet. Use the matching position among the first fourteen exit versions. Order the check insert by distinct brief number. The first 72 readings follow the brief numbers. Follow with only the chosen decision, parent plan and review items. On day 41 add the six final attachments. Hold keys until all assigned responses are in.
 
 01 • Digital Technology • 01, 02, 03, 04, 05, 06
 
@@ -45,7 +45,7 @@ Confirm the day 12 notice before copying. At 18 students choose directly under s
 
 ## Teaching
 
-Model one unrelated fragment and withdraw it before independent work. Use the picture pairs and let every learner show one mark. A median divides ordered pay in half. Compare like periods within columns. Gross hours equal fee divided by hourly wage. For grade 9 use the count model on 58, 18 and both replacements for 46. Repeat on day 19. Count changes • Book returns rise from 125 to 155. The gain is 30, so 30 ÷ 125 × 100 = 24% more. Visits fall from 200 to 134. The loss is 66, so 66 ÷ 200 × 100 = 33% fewer. Divide by the starting count because it represents the original whole. For percentage points subtract percentages. Use the federal table for national patterns only. Name missing evidence. The district is imaginary.
+Model one unrelated fragment and withdraw it before independent work. Use the picture pairs and let every learner show one mark. A median divides ordered pay in half. Compare like periods within columns. Gross hours equal fee divided by hourly wage. For grade 9 use the count model on 58, 18 and both replacements for 46. Repeat on day 20. Count changes • Book returns rise from 125 to 155. The gain is 30, so 30 ÷ 125 × 100 = 24% more. Visits fall from 200 to 134. The loss is 66, so 66 ÷ 200 × 100 = 33% fewer. Divide by the starting count because it represents the original whole. For percentage points subtract percentages. Use the federal table for national patterns only. Name missing evidence. The district is imaginary.
 
 Use the private feedback strip daily. Write one specific cue on the piece and plan before revision. Keep the original. Reserve supervised makeup time equal to missed work before scoring. Mark met or not yet by evidence alone. Keep language notes separate. For 30 students use simultaneous pairs at 45 seconds each or ten teaching trios. At home simulate both learners on paper. One projector can show the headings while folders stay closed.
 
@@ -56,7 +56,7 @@ Use paper except seated scrap cutting and card loads. Count tools and coins out 
 Read the relevant perspective strip aloud. Do not grade opinions or recruit. Keep all choices private.
 
 
-Use key-readings.md for the teacher print guide. Match exits by day and field position. Read the order on the named slip with the printed prompt immediately below it. Day 38 has one version per cluster in the same order. Use selection.md for a private index.
+Use key-readings.md for the teacher print guide. Match exits by day and field position. Read the order on the named slip with the printed prompt immediately below it. Day 39 has one version per cluster in the same order. Use selection.md for a private index.
 
 
 Use context.md with perspectives.md for dated accounts. Read only the paragraph for the selected task. For a sensitive brief listen, promise no secrecy and follow school reporting duties. Identify the next adult. Do not handle a disclosure alone.

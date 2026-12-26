@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Healthcare & Human Services
+# Day 31 • Healthcare & Human Services
 
 Curio Class, 2026, invented for practice.
 

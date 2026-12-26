@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Supply Chain & Transportation
+# Day 31 • Supply Chain & Transportation
 
 Curio Class, 2026, invented for practice.
 

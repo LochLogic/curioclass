@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Arts, Entertainment, & Design
+# Day 31 • Arts, Entertainment, & Design
 
 Curio Class, 2026, invented for practice.
 

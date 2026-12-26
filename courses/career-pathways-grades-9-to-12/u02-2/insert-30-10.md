@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Financial Services
+# Day 31 • Financial Services
 
 Curio Class, 2026, invented for practice.
 

@@ -47,6 +47,8 @@ s01-P4-1,Precision used to lead.,,,G,Gives a former rank without deciding what t
 s01-P5-1,The editor trimmed a pause.,,,H,Repeats the event instead of giving a possible belief.
 s01-P7-1,They teach because the buyer is a school.,,,X,Sorts by buyer.
 s01-P7-2,Field always tells us the required degree.,,,C,Treats a field label as a degree requirement.
+s02-X316,Sam starts at $17.80 because that one is local.,,,A,Use the matching private contrast.
+s02-X316,"Sam will earn $34,600 a year.",,,A,Use the matching private contrast.
 s02-X1,Coordinators win on pay,,,B,Use the matching private contrast.
 s02-X1,Both jobs need degrees,,,C,Use the matching private contrast.
 s02-X2,Take the highest wage instead,,,B,Use the matching private contrast.
@@ -906,7 +908,7 @@ s02-X314,Skip directly to the demonstration,,,F,Use the matching private contras
 s02-X315,Enroll in a four-year degree first,,,C,Use the matching private contrast.
 s02-X315,Skip directly to the demonstration,,,F,Use the matching private contrast.
 s02-P13-1,Sam works at a desk.,,,F,Helping someone regain access to an account identifies the work. Accept another specific support duty.
-s02-P13-2,All columns report yearly pay.,,,E,US dollars per year and Colorado dollars per hour. The invented district offers pay per hour.
+s02-P13-2,All columns report yearly pay.,,,E,"US dollars per year, 2025. Colorado dollars per hour, May 2023."
 s02-P14-1,Dollars per week.,,,E,"Dollars per hour, or another named currency per hour."
 s02-P14-2,The title proves the memo.,,,F,"Accept a task and a relevant heading, such as checking a memo against the visits column."
 s02-P15-1,Sam intended to send it.,,,F,A dated transfer entry naming the receiving desk would show a handoff. Accept any recorded transfer.
@@ -984,6 +986,9 @@ s02-X38,Ignore the added effect in the total,,,G,Use the matching private contra
 s02-X53,Count only the cost of L,,,G,Use the matching private contrast.
 s02-X92,The gap proves next year’s timetable too,,,A,Use the matching private contrast.
 s02-P13-3,The national median is Sam’s offer.,,,A,It gives a national comparison for the named year. The actual starting offer needs the posting.
+s02-P13-4,They both tell what I would make.,,,A,A median counts everyone’s pay. Only the posted offer is for a new hire.
+s02-P13-5,"$38,140 and $18.12, so the first is higher.",,,E,The first is dollars a year and the second is dollars an hour. Use one column.
+s02-P13-6,"The course takes seven weeks, so the fee is seven weeks of pay.",,,E,Weeks measure the course. Divide the fee by hourly pay for paid hours.
 s02-P16-5,Everything changes.,,,F,Identify the affected test or comparison and explain how the changed requirement affects the verdict. A recorded observation may stay the same.
 s02-P20-3,The whole piece is better.,,,F,Locate a specific change beside the original and explain which feedback or criterion it addresses.
 s02-P22-1,Group by the largest paycheck.,,,B,Pay alone does not establish preparation.

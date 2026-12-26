@@ -554,212 +554,215 @@ s02-Q84 / First field / reading-84. By what percent did the fee fall?
 
 Mark the specific error below when it appears. Keep F for the general misses. Return one matching private strip with the ticket.
 
-- X1 • B for choosing by pay alone, C for assuming two degrees. Check the deadline or both credentials on day 14.
+- X316 • A for using a median as starting pay. Trace the heading, then write the posted rate with its date on day 14.
+- X1 • B for choosing by pay alone, C for assuming two degrees. Check the deadline or both credentials on day 15.
 - X6 • D for limiting fold checks to people like current workers. Compare qualifications with the task.
 - X23 • F for using reach alone. Check crew qualifications too.
 - X38 • G for ignoring the added effect. Include its power in the interval where it runs.
 - X53 • G for counting only L’s cost. Trace both packs to the total.
 - X92 • A for extending the gap to next year. Check the timetable year.
 
-Day 13 / s02-X1 / Curio Class, 2026, invented for practice / Require both pieces. Check both real jobs against the selected sheet for dated local and US pay with units, training time and cost, hours, conditions and projected openings with period. Accept labeled gaps where the source lacks data. On the separate 2026 slip the aide’s seven weeks leave four spare. The coordinator’s 19 weeks exceed 11 by eight despite higher pay.
+Day 13 / s02-X316 / Curio Class, 2026, invented for practice / $15.40 an hour, from the June 2026 posting at one kennel. The US figure is the middle of yearly pay for kennel aides across the country in 2025. The county figure is the middle of hourly pay for kennel aides there in 2023. Both count workers with experience and neither is an offer to a beginner. To get ready, Sam needs a three-week certificate that costs $185. Accept plain wording for “middle.”
 
-Day 20 / s02-X2 / Curio Class, 2026, invented for practice / Require a feasible next step on the actual plan line and one retained or updated dated figure from that comparison. Explain how the figure and delay support the change or why the step still fits.
+Day 14 / s02-X1 / Curio Class, 2026, invented for practice / Require both pieces. Check both real jobs against the selected sheet for dated local and US pay with units, training time and cost, hours, conditions and projected openings with period. Accept labeled gaps where the source lacks data. On the separate 2026 slip the aide’s seven weeks leave four spare. The coordinator’s 19 weeks exceed 11 by eight despite higher pay.
 
-Day 14 / s02-X3 / First field / order-001 / Limit the trend to recorded months or obtain May. Blank need not mean zero. Credit equivalent supported actions under the printed conditions.
+Day 21 / s02-X2 / Curio Class, 2026, invented for practice / Require a feasible next step on the actual plan line and one retained or updated dated figure from that comparison. Explain how the figure and delay support the change or why the step still fits.
 
-Day 14 / s02-X4 / First field / order-002 / Renegotiate the limit or lower costs enough to break even by 41. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X3 / First field / order-001 / Limit the trend to recorded months or obtain May. Blank need not mean zero. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X5 / First field / order-003 / Arrange at least six direct deliveries or equivalent extra space. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X4 / First field / order-002 / Renegotiate the limit or lower costs enough to break even by 41. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X6 / First field / order-004 / Gauge creases at the fold before passing work on. Cite the first failed inspection. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X5 / First field / order-003 / Arrange at least six direct deliveries or equivalent extra space. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X7 / First field / order-005 / Arrange arrival by May 24. Seven remaining May days plus June give 37. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X6 / First field / order-004 / Gauge creases at the fold before passing work on. Cite the first failed inspection. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X8 / First field / order-006 / Change lightness or add contrasting backing and verify the date survives. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X7 / First field / order-005 / Arrange arrival by May 24. Seven remaining May days plus June give 37. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X9 / First field / order-007 / Bid installation at most $40 per hour. Reserve setup first. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X8 / First field / order-006 / Change lightness or add contrasting backing and verify the date survives. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X10 / First field / order-008 / Elicit the actual reading order, for example by having learners mark their starting end. Names alone miss the reversal. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X9 / First field / order-007 / Bid installation at most $40 per hour. Reserve setup first. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X11 / First field / order-009 / Shift a pump to noon. It fits with six units spare and relieves dusk. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X10 / First field / order-008 / Elicit the actual reading order, for example by having learners mark their starting end. Names alone miss the reversal. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X12 / First field / order-010 / Reverse the added income and deduct the refund. The till establishes direction. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X11 / First field / order-009 / Shift a pump to noon. It fits with six units spare and relieves dusk. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X13 / First field / order-011 / Cover changes with a scheduler. A greeter alone lacks permission. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X12 / First field / order-010 / Reverse the added income and deduct the refund. The till establishes direction. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X14 / First field / order-012 / Replace both roll and sauce. Require documented ingredients meeting the exclusion for each substitute. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X13 / First field / order-011 / Cover changes with a scheduler. A greeter alone lacks permission. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X15 / First field / order-013 / Restore workshop access first under the town rule. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X14 / First field / order-012 / Replace both roll and sauce. Require documented ingredients meeting the exclusion for each substitute. Credit equivalent supported actions under the printed conditions.
 
-Day 14 / s02-X16 / First field / order-014 / Start loading by 2:52 to preserve the full 48 minutes. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X15 / First field / order-013 / Restore workshop access first under the town rule. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X17 / First field / order-015 / Handle search first by the 73 affected readers versus 29. Credit equivalent supported actions under the printed conditions.
+Day 15 / s02-X16 / First field / order-014 / Start loading by 2:52 to preserve the full 48 minutes. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X18 / First field / order-016 / Keep one copy and reduce the total by $97. Both lines share one receipt. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X17 / First field / order-015 / Handle search first by the 73 affected readers versus 29. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X19 / First field / order-017 / Sample noncarriers before generalizing. All 83 came from one group. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X18 / First field / order-016 / Keep one copy and reduce the total by $97. Both lines share one receipt. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X20 / First field / order-018 / Stop for the consecutive 58 and 59. The 57 passes. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X19 / First field / order-017 / Sample noncarriers before generalizing. All 83 came from one group. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X21 / First field / order-019 / Expand vines at $234 per season against $163. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X20 / First field / order-018 / Stop for the consecutive 58 and 59. The 57 passes. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X22 / First field / order-020 / Hang one per rail or obtain 115 cm for two. Include the shared gap. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X21 / First field / order-019 / Expand vines at $234 per season against $163. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X23 / First field / order-021 / Delay or secure a qualified crew for sufficient reach. The covered model is short by one meter. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X22 / First field / order-020 / Hang one per rail or obtain 115 cm for two. Include the shared gap. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X24 / First field / order-022 / Add an unfamiliar-symbol trial or bridge to it. Cite the 13 of 31 transfer result. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X23 / First field / order-021 / Delay or secure a qualified crew for sufficient reach. The covered model is short by one meter. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X25 / First field / order-023 / Repair bank. Eleven fits and the more severe site exceeds capacity. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X24 / First field / order-022 / Add an unfamiliar-symbol trial or bridge to it. Cite the 13 of 31 transfer result. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X26 / First field / order-024 / Update to $436 using the new boundary, a $45 increase. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X25 / First field / order-023 / Repair bank. Eleven fits and the more severe site exceeds capacity. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X27 / First field / order-025 / Repair the import rule for letters and recheck the 47 gaps against originals. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X26 / First field / order-024 / Update to $436 using the new boundary, a $45 increase. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X28 / First field / order-026 / Reassign or delay to 1:11 or later. Only 27 minutes remain. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X27 / First field / order-025 / Repair the import rule for letters and recheck the 47 gaps against originals. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X29 / First field / order-027 / Use the signed delivery date, two days after the promise. Payment dates do not prove delivery. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X28 / First field / order-026 / Reassign or delay to 1:11 or later. Only 27 minutes remain. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X30 / First field / order-028 / Divert or delay at least 13 cases. The arrival brings stock to 106. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X29 / First field / order-027 / Use the signed delivery date, two days after the promise. Payment dates do not prove delivery. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X31 / First field / order-029 / Add two clerks for the 16 extra filings. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X30 / First field / order-028 / Divert or delay at least 13 cases. The arrival brings stock to 106. Credit equivalent supported actions under the printed conditions.
 
-Day 15 / s02-X32 / First field / order-030 / Add two clerks for the 16 extra filings. On a second route use the same gap between trainees and lab places, eight per added group. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X31 / First field / order-029 / Add two clerks for the 16 extra filings. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X33 / First field / order-031 / Change field retention first. Resubmit and check that the field persists. Credit equivalent supported actions under the printed conditions.
+Day 16 / s02-X32 / First field / order-030 / Add two clerks for the 16 extra filings. On a second route use the same gap between trainees and lab places, eight per added group. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X34 / First field / order-032 / Move rehearsal after inspection and shift its dependent tasks. Check their order. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X33 / First field / order-031 / Change field retention first. Resubmit and check that the field persists. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X35 / First field / order-033 / Replace the loaded question with neutral wording allowing the full range. Test a negative response. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X34 / First field / order-032 / Move rehearsal after inspection and shift its dependent tasks. Check their order. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X36 / First field / order-034 / Annotate a tie joining the feet to limit spreading. Retest at the same load and check both marks while the support holds. Credit other feasible changes with both checks. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X35 / First field / order-033 / Replace the loaded question with neutral wording allowing the full range. Test a negative response. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X37 / First field / order-035 / Redraw a uniform scale and replot. The last gap must span five times the first. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X36 / First field / order-034 / Annotate a tie joining the feet to limit spreading. Retest at the same load and check both marks while the support holds. Credit other feasible changes with both checks. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X38 / First field / order-036 / Move the effect to a spare interval with enough capacity. Recheck the original cue at 26 W below the limit. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X37 / First field / order-035 / Redraw a uniform scale and replot. The last gap must span five times the first. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X39 / First field / order-037 / Deduct the landing before checking the slope and extend or turn the path if needed. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X38 / First field / order-036 / Move the effect to a spare interval with enough capacity. Recheck the original cue at 26 W below the limit. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X40 / First field / order-038 / Compare attendance shares for the same period, then revise the note from those shares. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X39 / First field / order-037 / Deduct the landing before checking the slope and extend or turn the path if needed. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X41 / First field / order-039 / Add at least two panels if space allows. Two supply 182. Test against the new demand. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X40 / First field / order-038 / Compare attendance shares for the same period, then revise the note from those shares. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X42 / First field / order-040 / Flag a $26 shortfall and retest a payment no higher than $817 across all months. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X41 / First field / order-039 / Add at least two panels if space allows. Two supply 182. Test against the new demand. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X43 / First field / order-041 / Hold the match and reconcile both entries against their unique record codes. Verify one match. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X42 / First field / order-040 / Flag a $26 shortfall and retest a payment no higher than $817 across all months. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X44 / First field / order-042 / Move the table clear by at least 23 cm and recheck all clearances. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X43 / First field / order-041 / Hold the match and reconcile both entries against their unique record codes. Verify one match. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X45 / First field / order-043 / Mark discovery time unknown and identify the recorded hand-in time separately. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X44 / First field / order-042 / Move the table clear by at least 23 cm and recheck all clearances. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X46 / First field / order-044 / Reschedule loading no earlier than 8:43 after clearance. Retest the departure window. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X45 / First field / order-043 / Mark discovery time unknown and identify the recorded hand-in time separately. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X47 / First field / order-045 / Open east for at least 13 more slots and recheck coverage. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X46 / First field / order-044 / Reschedule loading no earlier than 8:43 after clearance. Retest the departure window. Credit equivalent supported actions under the printed conditions.
 
-Day 16 / s02-X48 / First field / order-046 / Open east for at least 13 more slots and recheck coverage. On a route use two training centers with these places. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X47 / First field / order-045 / Open east for at least 13 more slots and recheck coverage. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X49 / First field / order-047 / Schedule both beds for 53 minutes. Fourteen remain, three above reserve. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X48 / First field / order-046 / Open east for at least 13 more slots and recheck coverage. On a route use two training centers with these places. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X50 / First field / order-048 / Combine for 52 places. Verify the extra 51 fit with one spare. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X49 / First field / order-047 / Schedule both beds for 53 minutes. Fourteen remain, three above reserve. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X51 / First field / order-049 / Pair both for 37 at $977, leaving $6. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X50 / First field / order-048 / Combine for 52 places. Verify the extra 51 fit with one spare. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X52 / First field / order-050 / Combine the center fold with edge returns or another brace. Record the new supported count. At least 13 passes. Credit an accurate report of failure too. Without equipment use the covered twist log. Braced holds 14 and passes, unbraced holds 11 and fails. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X51 / First field / order-049 / Pair both for 37 at $977, leaving $6. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X53 / First field / order-051 / One of each yields 72 for $52. Check both limits. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X52 / First field / order-050 / Combine the center fold with edge returns or another brace. Record the new supported count. At least 13 passes. Credit an accurate report of failure too. Without equipment use the covered twist log. Braced holds 14 and passes, unbraced holds 11 and fails. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X54 / First field / order-052 / Combine the features for 137 cm. Check the scale drawing against 131. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X53 / First field / order-051 / One of each yields 72 for $52. Check both limits. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X55 / First field / order-053 / Join a return with a separate level turn. Verify 160 sloped units and preserve the landing. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X54 / First field / order-052 / Combine the features for 137 cm. Check the scale drawing against 131. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X56 / First field / order-054 / Lines between 1 and 2 and between 4 and 5 enclose all three marks. Showing A, B, A matches all three turns, so pass. A border excluding 4 fails on B even with correct signals. Credit either verdict supported by the actual border, positions and signal trace. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X55 / First field / order-053 / Join a return with a separate level turn. Verify 160 sloped units and preserve the landing. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X57 / First field / order-055 / Use a fixed position rule on each shuffled list, independent of plot numbers. Mark five distinct plots per side and explain why the draw avoids preference. Verify equal coverage and 5 + 5 = 10. Accept equivalent fair selections. Sample response / I used the first five positions in each shuffle so no plot number was favored. Shaded 1, 8, 10, 11, 5. Open 1, 11, 7, 4, 5. Each side has five distinct plots. Equal shares and 5 + 5 = 10 meet both limits.
+Day 18 / s02-X56 / First field / order-054 / Lines between 1 and 2 and between 4 and 5 enclose all three marks. Showing A, B, A matches all three turns, so pass. A border excluding 4 fails on B even with correct signals. Credit either verdict supported by the actual border, positions and signal trace. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X58 / First field / order-056 / $70,000 + $1,500 − $400 = $71,100. The benchmark is 97 × $733 = $71,101. The $1 difference passes the $50 limit. Require both adjustments and the test. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X57 / First field / order-055 / Use a fixed position rule on each shuffled list, independent of plot numbers. Mark five distinct plots per side and explain why the draw avoids preference. Verify equal coverage and 5 + 5 = 10. Accept equivalent fair selections. Sample response / I used the first five positions in each shuffle so no plot number was favored. Shaded 1, 8, 10, 11, 5. Open 1, 11, 7, 4, 5. Each side has five distinct plots. Equal shares and 5 + 5 = 10 meet both limits.
 
-Day 17 / s02-X59 / First field / order-057 / Use 26 for the 25-minute reset and 23 for the 22-minute one. One minute remains in each. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X58 / First field / order-056 / $70,000 + $1,500 − $400 = $71,100. The benchmark is 97 × $733 = $71,101. The $1 difference passes the $50 limit. Require both adjustments and the test. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X60 / First field / order-058 / Both give 18 for $262, leaving $9. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X59 / First field / order-057 / Use 26 for the 25-minute reset and 23 for the 22-minute one. One minute remains in each. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X61 / First field / order-059 / Link the two trips to that crew. Both can return by 5:04, six minutes before closing. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X60 / First field / order-058 / Both give 18 for $262, leaving $9. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X62 / First field / order-060 / Apply both for a gap of two. Check the absolute difference. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X61 / First field / order-059 / Link the two trips to that crew. Both can return by 5:04, six minutes before closing. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X63 / First field / order-061 / Use both for 40 and verify the extra place. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X62 / First field / order-060 / Apply both for a gap of two. Check the absolute difference. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X64 / First field / order-062 / Use both for 40 and verify the extra place. On a route use early and late course sections. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X63 / First field / order-061 / Use both for 40 and verify the extra place. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X65 / First field / order-063 / Use Service groups for this goal. It found 17 of 21 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 18 / s02-X64 / First field / order-062 / Use both for 40 and verify the extra place. On a route use early and late course sections. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X66 / First field / order-064 / Use Time grid for this goal. It found 13 of 14 versus 8 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X65 / First field / order-063 / Use Service groups for this goal. It found 17 of 21 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X67 / First field / order-065 / Use Room matching for this goal. It found 13 of 16 versus 8 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X66 / First field / order-064 / Use Time grid for this goal. It found 13 of 14 versus 8 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X68 / First field / order-066 / Use Due dates for this goal. It found 14 of 15 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X67 / First field / order-065 / Use Room matching for this goal. It found 13 of 16 versus 8 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X69 / First field / order-067 / Use Unit column for this goal. It found 17 of 21 versus 12 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X68 / First field / order-066 / Use Due dates for this goal. It found 14 of 15 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X70 / First field / order-068 / Use Timed rehearsal for this goal. It found 13 of 16 versus 7 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X69 / First field / order-067 / Use Unit column for this goal. It found 17 of 21 versus 12 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X71 / First field / order-069 / Use Crew chart for this goal. It found 11 of 14 versus 6 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X70 / First field / order-068 / Use Timed rehearsal for this goal. It found 13 of 16 versus 7 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X72 / First field / order-070 / Use Diagram for this goal. It found 16 of 19 versus 12 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X71 / First field / order-069 / Use Crew chart for this goal. It found 11 of 14 versus 6 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X73 / First field / order-071 / Use Row flags for this goal. It found 13 of 17 versus 6 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X72 / First field / order-070 / Use Diagram for this goal. It found 16 of 19 versus 12 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X74 / First field / order-072 / Use Cost column for this goal. It found 11 of 14 versus 5 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X73 / First field / order-071 / Use Row flags for this goal. It found 13 of 17 versus 6 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X75 / First field / order-073 / Use Date filter for this goal. It found 17 of 21 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X74 / First field / order-072 / Use Cost column for this goal. It found 11 of 14 versus 5 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X76 / First field / order-074 / Use Timeline for this goal. It found 23 of 26 versus 13 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X75 / First field / order-073 / Use Date filter for this goal. It found 17 of 21 versus 9 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X77 / First field / order-075 / Use Parallel calendars for this goal. It found 17 of 21 versus 6 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X76 / First field / order-074 / Use Timeline for this goal. It found 23 of 26 versus 13 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X78 / First field / order-076 / Use Marked intervals for this goal. It found 13 of 15 versus 8 on equal trials. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X77 / First field / order-075 / Use Parallel calendars for this goal. It found 17 of 21 versus 6 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X79 / First field / order-077 / Choose the daily calendar, 19 of 23 versus 11 of 23. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X78 / First field / order-076 / Use Marked intervals for this goal. It found 13 of 15 versus 8 on equal trials. Credit equivalent supported actions under the printed conditions.
 
-Day 18 / s02-X80 / First field / order-078 / Choose the daily calendar, 19 of 23 versus 11 of 23. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X79 / First field / order-077 / Choose the daily calendar, 19 of 23 versus 11 of 23. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X81 / First field / order-079 / Fix keyboard navigation before release. Space exceeds need by 12 GB but focus still fails. Credit equivalent supported actions under the printed conditions.
+Day 19 / s02-X80 / First field / order-078 / Choose the daily calendar, 19 of 23 versus 11 of 23. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X82 / First field / order-080 / Seek coverage for August 20 to 22 before clearing the file. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X81 / First field / order-079 / Fix keyboard navigation before release. Space exceeds need by 12 GB but focus still fails. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X83 / First field / order-081 / Remove the universal early claim. Cite the on-time shipments and distinguish on time from early. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X82 / First field / order-080 / Seek coverage for August 20 to 22 before clearing the file. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X84 / First field / order-082 / Restore the stop before accepting savings. Compare only complete routines. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X83 / First field / order-081 / Remove the universal early claim. Cite the on-time shipments and distinguish on time from early. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X85 / First field / order-083 / Hold 173 and assign 270 per zone. Confirm the total. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X84 / First field / order-082 / Restore the stop before accepting savings. Compare only complete routines. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X86 / First field / order-084 / Find another interval or extend availability by six minutes. Only 51 coincide. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X85 / First field / order-083 / Hold 173 and assign 270 per zone. Confirm the total. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X87 / First field / order-085 / Recover four days or move handover by four. Use the slack once. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X86 / First field / order-084 / Find another interval or extend availability by six minutes. Only 51 coincide. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X88 / First field / order-086 / Arrange at least 12 more places or a second sitting. Cite the shortfall. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X87 / First field / order-085 / Recover four days or move handover by four. Use the slack once. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X89 / First field / order-087 / Add 22 units before fall or flag the shortfall. Preserve the deadline. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X88 / First field / order-086 / Arrange at least 12 more places or a second sitting. Cite the shortfall. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X90 / First field / order-088 / Retain at least $60 more in accessible funds by May. Later access misses the deadline. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X89 / First field / order-087 / Add 22 units before fall or flag the shortfall. Preserve the deadline. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X91 / First field / order-089 / Transfer the 11 classifications to trained reviewers under the printed rule. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X90 / First field / order-088 / Retain at least $60 more in accessible funds by May. Later access misses the deadline. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X92 / First field / order-090 / Arrange an earlier accessible arrival or delay departure at least four minutes. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X91 / First field / order-089 / Transfer the 11 classifications to trained reviewers under the printed rule. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X93 / First field / order-091 / Count only 37 confirmed credits. Seek documentation for the other 16 before comparing routes. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X92 / First field / order-090 / Arrange an earlier accessible arrival or delay departure at least four minutes. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X94 / First field / order-092 / Start with the request, $18 cheaper. Cite both prices. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X93 / First field / order-091 / Count only 37 confirmed credits. Seek documentation for the other 16 before comparing routes. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X95 / First field / order-093 / Provide at least 12 extra afternoon places. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X94 / First field / order-092 / Start with the request, $18 cheaper. Cite both prices. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X96 / First field / order-094 / Provide at least 12 extra afternoon places. On a route use afternoon workshop seats. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X95 / First field / order-093 / Provide at least 12 extra afternoon places. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X97 / First field / order-095 / Schedule at least eight further reviews. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X96 / First field / order-094 / Provide at least 12 extra afternoon places. On a route use afternoon workshop seats. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X98 / First field / order-096 / Schedule at least eight further reviews. On a route use undated training certificates. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X97 / First field / order-095 / Schedule at least eight further reviews. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X99 / First field / order-097 / Arrange or shift 16 units. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X98 / First field / order-096 / Schedule at least eight further reviews. On a route use undated training certificates. Credit equivalent supported actions under the printed conditions.
 
-Day 19 / s02-X100 / First field / order-098 / Arrange or shift 16 units. On a route use required training hours against evening availability. Credit equivalent supported actions under the printed conditions.
+Day 20 / s02-X99 / First field / order-097 / Arrange or shift 16 units. Credit equivalent supported actions under the printed conditions.
+
+Day 20 / s02-X100 / First field / order-098 / Arrange or shift 16 units. On a route use required training hours against evening availability. Credit equivalent supported actions under the printed conditions.
 
 ## Practice notes
 

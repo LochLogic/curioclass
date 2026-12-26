@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Management & Entrepreneurship
+# Day 31 • Management & Entrepreneurship
 
 Curio Class, 2026, invented for practice.
 

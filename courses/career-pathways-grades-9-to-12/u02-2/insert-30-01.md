@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Digital Technology
+# Day 31 • Digital Technology
 
 Curio Class, 2026, invented for practice.
 

@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Day 30 • Alternate readings 73 to 78
+# Day 31 • Alternate readings 73 to 78
 
 Curio Class, 2026, invented for practice.
 

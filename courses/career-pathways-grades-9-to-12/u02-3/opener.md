@@ -9,7 +9,7 @@ credit: ours
 
 # What evidence supports your own choice?
 
-Use the private ballot for block 3. Never repeat a cluster. Choose one row below. All numbered resources live in u02-1. Copy only its comparison and the brief for each turn. Repeat numbers mean continue on the same sheet. Use the matching position among the first fourteen exit versions. Order the check insert by distinct brief number. The first 72 readings follow the brief numbers. Follow with only the chosen decision, parent plan and review items. On day 40 add the six final attachments. Hold keys until all assigned responses are in.
+Use the private ballot for block 3. Never repeat a cluster. Choose one row below. All numbered resources live in u02-1. Copy only its comparison and the brief for each turn. Repeat numbers mean continue on the same sheet. Use the matching position among the first fourteen exit versions. Order the check insert by distinct brief number. The first 72 readings follow the brief numbers. Follow with only the chosen decision, parent plan and review items. On day 41 add the six final attachments. Hold keys until all assigned responses are in.
 
 01 • Digital Technology • 01, 02, 03, 04, 05, 06
 
@@ -56,7 +56,7 @@ Use paper except seated scrap cutting and card loads. Count tools and coins out 
 Read the relevant perspective strip aloud. Do not grade opinions or recruit. Keep all choices private.
 
 
-Use key-readings.md for the teacher print guide. Match exits by day and field position. Read the order on the named slip with the printed prompt immediately below it. Day 38 has one version per cluster in the same order. Use selection.md for a private index.
+Use key-readings.md for the teacher print guide. Match exits by day and field position. Read the order on the named slip with the printed prompt immediately below it. Day 39 has one version per cluster in the same order. Use selection.md for a private index.
 
 
 Use context.md with perspectives.md for dated accounts. Read only the paragraph for the selected task. For a sensitive brief listen, promise no secrecy and follow school reporting duties. Identify the next adult. Do not handle a disclosure alone.
