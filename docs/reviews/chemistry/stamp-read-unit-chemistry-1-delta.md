@@ -1,7 +1,7 @@
 STATUS: PASS
 RIPPLE: none
 
-Small change read. The register in field 6 now gives error L its first contrast on day 5, where section 1.1 teaches it, and holds the row for error N that section 1.1 and the error rows already used. No day, code, item, key or point changed.
+Small change read. In the exit list, the two day 6 prompts are printed in the plain wording of section 1.2. The day 11 row now states the leftover oxygen molecule that section 1.3 prints and counts it on both sides. I recounted the atoms: one carbon, four hydrogens and six oxygens on each side. No day, code or point changed.
 
 <!-- read-kind delta -->
-<!-- read-hashes {"unit:chemistry:1": {"docs/courses/chemistry/s01.md": "a016f99324cab0c8"}} -->
+<!-- read-hashes {"unit:chemistry:1": {"docs/courses/chemistry/s01.md": "c809b71ab0719c6a"}} -->
