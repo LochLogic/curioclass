@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "macros.html" import crumbs %}
+{% block title %}Brain Breaks to cut out, {{ s.label | lower | replace('k-', 'K-') }} · Curio Class{% endblock %}
+{% block description %}Print and cut out {{ s.cards | length }} brain break cards for {{ s.label | lower | replace('k-', 'K-') }}, three to a page.{% endblock %}
+{% block main %}
+<div class="wrap brk-print">
+  <div class="no-print">
+    {{ crumbs([('Supply Closet', '/closet/'), ('Brain Breaks', '/closet/brain-breaks/'), (s.label, '/closet/brain-breaks/#' ~ s.id), ('Print', None)]) }}
+    <div class="page-head"><h1>{{ s.label }}: cards to cut out</h1><p>{{ s.cards | length }} cards on {{ kinds | length }} pages, one page for each kind. Cut on the dashed lines. This page shows the answers to the jokes, so open it away from the projector.</p></div>
+    <p><button class="btn primary" type="button" onclick="print()">Print</button>{% for b, name in bands.items() if b != s.b %} <a class="btn" href="/closet/brain-breaks/print/{{ b }}/">{{ name }}</a>{% endfor %}</p>
+  </div>
+  {% for kind, name in kinds.items() %}
+  <section class="brk-sheet {{ kind }}">
+    <p class="brk-top"><b>{{ s.label }}: {{ name }}</b> <span>Everyone stays in. Anyone may pass.</span></p>
+    <div class="brk-cards">
+      {% for c in s.cards if c.kind == kind %}
+      <article class="brk-cut">
+        <header><h2>{{ c.title }}</h2><p><b>{{ c.time }}</b> · {{ c.noise | capitalize }}{{ ' noise' if c.noise == 'medium' }} · {{ c.space | capitalize }}{% if c.goes != 'many' %} · {{ c.goes }} uses{% endif %}</p></header>
+        <div class="brk-two{{ '' if c.use else ' one' }}">
+          {% if c.use %}<section><h3>{{ c.use.head }}</h3>{{ c.use.paper | safe }}</section>{% endif %}
+          <section><h3>What to do</h3>{{ c.html['What to do'] | safe }}</section>
+        </div>
+        <div class="brk-two brk-end">
+          <section><h3>Seated way</h3>{{ c.html['Seated way'] | safe }}</section>
+          <section class="brk-land"><h3>To bring the class back</h3>{{ c.html['Landing line'] | safe }}</section>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="brk-credit">Brain Breaks · Curio Class, curioclass.org/closet/brain-breaks/ · free under CC BY 4.0</p>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

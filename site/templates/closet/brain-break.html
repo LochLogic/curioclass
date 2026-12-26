@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "macros.html" import crumbs %}
+{% set COLOR = {'jokes': 'ela', 'twisters': 'lang', 'call': 'arts', 'leader': 'math', 'stretch': 'science'} %}
+{% block title %}{{ c.title }}: a brain break for {{ bands[c.band] | lower | replace('k-', 'K-') }} · Curio Class{% endblock %}
+{% block description %}{{ c.idea }} {{ c.time }}, no materials, with a seated way and a line to bring the class back.{% endblock %}
+{% block main %}
+<div class="wrap brk-page" style="--band: var(--{{ COLOR[c.kind] }})">
+  <div class="no-print">
+    {{ crumbs([('Supply Closet', '/closet/'), ('Brain Breaks', '/closet/brain-breaks/'), (bands[c.band], '/closet/brain-breaks/#grades-' ~ c.band), (c.title, None)]) }}
+  </div>
+  <article class="brk">
+    <header>
+      <p class="eyebrow">Brain Breaks · {{ bands[c.band] }} · {{ kinds[c.kind] }}</p>
+      <h1>{{ c.title }}</h1>
+      <dl class="gfacts brk-facts">
+        <div><dt>Time</dt><dd>{{ c.time }}</dd></div>
+        <div><dt>Noise</dt><dd>{{ c.noise | capitalize }}</dd></div>
+        <div><dt>Space</dt><dd>{{ c.space | capitalize }}</dd></div>
+        <div><dt>Fresh for</dt><dd>{{ 'Many uses' if c.goes == 'many' else c.goes ~ ' uses' }}</dd></div>
+      </dl>
+    </header>
+    <div class="brk-body{{ '' if c.use else ' one' }}">
+      {% if c.use %}<section class="brk-use"><h2>{{ c.use.head }}</h2>
+        {% if c.use.hidden %}<p class="brk-hint no-print">The answers are hidden. Tap a line to show one.</p>{% endif %}
+        {{ c.use.screen | safe }}</section>{% endif %}
+      <section class="brk-steps"><h2>What to do</h2>{{ c.html['What to do'] | safe }}</section>
+    </div>
+    <div class="brk-foot">
+      <section><h2>Seated way</h2>{{ c.html['Seated way'] | safe }}</section>
+      <section class="brk-land"><h2>To bring the class back</h2>{{ c.html['Landing line'] | safe }}</section>
+    </div>
+    <p class="brk-source">Everyone stays in, and anyone may pass. The time is an estimate. {{ c.source }}</p>
+    <p class="print-foot">{{ c.title }} · Brain Breaks · Curio Class, curioclass.org{{ c.url }} · free under CC BY 4.0</p>
+  </article>
+  <div class="no-print brk-more">
+    <p><button class="btn primary" type="button" onclick="print()">Print this card</button> <a class="btn" href="/closet/brain-breaks/print/{{ c.band }}/">Print all {{ bands[c.band] | lower | replace('k-', 'K-') }} cards</a></p>
+    <p>More like this: {% for x in box %}<a href="{{ x.url }}">{{ x.title }}</a> ({{ x.time }}){{ ', ' if not loop.last }}{% endfor %}</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}{% if c.use and c.use.hidden %}
+<script>
+/* a printed card shows its answers: open them for the printer, then close them again */
+(function () {
+  var shut = [];
+  addEventListener('beforeprint', function () { shut = [].slice.call(document.querySelectorAll('.brk-joke:not([open])')); shut.forEach(function (d) { d.open = true; }); });
+  addEventListener('afterprint', function () { shut.forEach(function (d) { d.open = false; }); });
+})();
+</script>{% endif %}{% endblock %}
