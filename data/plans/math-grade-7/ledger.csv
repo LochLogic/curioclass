@@ -142,3 +142,85 @@ math-grade-7,s08,,term,difference in centers,seeded from m7-compare-populations 
 math-grade-7,s08,,term,mean absolute deviation,seeded from m7-compare-populations words (stage 4 fix 2026-11-24),planned,yes
 math-grade-7,s08,,term,compare,seeded from m7-compare-populations words (stage 4 fix 2026-11-24),planned,yes
 math-grade-7,s08,,model,box-plot,built here; seeded from m7-compare-populations model_out (stage 4 fix 2026-11-24),planned,
+math-grade-7,u01-1,,term,scaled copy,Day 1. One positive multiplier changes every distance while matching turns stay equal.,planned,yes
+math-grade-7,u01-1,,term,corresponding,"Day 2. Points, segments or turns in matching positions in the two figures.",planned,yes
+math-grade-7,u01-1,,term,scale factor,"review of math-grade-5 u09-3 (scale factor), planned only. Day 2 develops the geometric meaning locally with paired path lengths.",planned,yes
+math-grade-7,u01-1,,term,ratio,"review of math-grade-6 s02 unit 2 (ratio), planned only. Day 1 rebuilds paired groups.",planned,no
+math-grade-7,u01-1,,term,for every,"review of math-grade-6 s02 unit 2 (for every), planned only. Day 1 describes paired quantities.",planned,no
+math-grade-7,u01-1,,term,equivalent ratios,"review of math-grade-6 s02 unit 2 (equivalent ratios), planned only. Day 1 uses four equal groups.",planned,no
+math-grade-7,u01-1,,term,decimal,"review of math-grade-6 s05 unit 5 (decimal), planned only. Day 2 regroups tenths.",planned,no
+math-grade-7,u01-1,,term,reciprocal,"review of math-grade-6 s04 unit 4 (reciprocal), planned only. Day 2 ties the reverse factor to a product of one.",planned,no
+math-grade-7,u01-1,,term,angle,review of math-grade-4 u09-1 day 130 (angle). Two rays that start at the same point.,planned,no
+math-grade-7,u01-1,,term,ray,review of math-grade-4 u09-1 day 128 (ray). Trace the starting ray.,planned,no
+math-grade-7,u01-1,,term,degree,review of math-grade-4 u09-2 day 133 (degree). One of the 360 equal turns in a full turn.,planned,no
+math-grade-7,u01-1,,term,protractor,review of math-grade-4 u09-2 day 134 (protractor). Align the zero on the starting ray.,planned,no
+math-grade-7,u01-1,,term,scale,review of math-grade-4 u09-2 day 134 (scale). A row of numbers on a protractor.,planned,no
+math-grade-7,u01-1,,term,vertex,review of math-grade-4 u09-2 day 134 (vertex). Place the center mark here.,planned,no
+math-grade-7,u01-1,,term,millimeter,"review of math-grade-5 u08-1 (millimeter), planned only. Show ten ruler steps per centimeter locally.",planned,no
+math-grade-7,u01-1,,model,ratio-table,"review of math-grade-6 s02 unit 2 (ratio-table), planned only. Tie paired lengths to products on day 2.",planned,
+math-grade-7,u01-1,,model,double-number-line,"review of math-grade-6 s02 unit 2 (double-number-line), planned only. Align zeros and lengths on day 2. Withdraw supplied lines on day 4.",planned,
+math-grade-7,u01-1,,model,Path tracing with matched bends,Days 1 to 3. Overlay the corner and compare distances separately.,planned,
+math-grade-7,u01-1,,routine,Partner turns,review of math-grade-3 u08-3 day 144 (Partner turns). Trade the tracing and a reason.,planned,
+math-grade-7,u01-1,,routine,Warm-up and repair,review of math-grade-1 u01-1 day 2 (Warm-up and repair). Retrieve on paper and repair one common miss.,planned,
+math-grade-7,u01-1,,routine,Trace a turn and test two length quotients,Day 3. Reject a stretch even if all its angles match.,planned,
+math-grade-7,u01-1,,notation,Forward and reverse arrows,Day 2. Label an arrow from original to copy with the multiplier and reverse it with its reciprocal.,planned,
+math-grade-7,u01-1,,case,Opening pairs and products on days 1 to 3,Retrieval. 2 to 3 becomes 8 to 12. Three groups of 1.6 make 4.8. 3 to 7 becomes 9 to 21 with area 21.,planned,
+math-grade-7,u01-1,,case,Park loops and stretches,"Day 1. Compare 4 by 11 with 12 by 33 and 12 by 11. Sort 1 by 4, 4 by 16 and 4 by 13.",planned,
+math-grade-7,u01-1,,case,Open zigzag with unchanged turns,"Reserved day 1 exit. Correct 4, 6, 9 against 2, 3, 4.",planned,
+math-grade-7,u01-1,,case,Quarter turn from a full turn,Reserved day 1 readiness 1. Explain 90 degrees.,planned,
+math-grade-7,u01-1,,case,Leftward baseline at 65 degrees,Reserved day 1 readiness 2. Mark center and zero.,planned,
+math-grade-7,u01-1,,case,Paper quarters and a 40 degree opening,Day 2 refresher. Contrast 70 degrees with the wrong scale reading of 110 (error G).,planned,
+math-grade-7,u01-1,,case,"Bent path with 4, 8 and 10 cm arms","Day 2. Pair 6, 12 and 15 cm with the originals. Read back by 2/3.",planned,
+math-grade-7,u01-1,,case,Triangles ABC and DEF at factor 2.5,"Reserved day 2 exit. Sides 7, 9, 12 and 17.5, 22.5, 30 cm.",planned,
+math-grade-7,u01-1,,case,Midpoint gap in doubled perpendicular arms,Day 3. Arms 3 and 4 become 6 and 8. Gaps 2.5 and 5 cm.,planned,
+math-grade-7,u01-1,,case,Tests on a 3 by 5 outline and an 80 degree turn,"Day 3. Contrast addition (error A), stretching (error D) and angle scaling (error B) with doubling lengths.",planned,
+math-grade-7,u01-1,,case,Triple the 2 by 7 rectangle,Reserved day 3 exit. Compare 6 by 21 with adding 3 (error A).,planned,
+math-grade-7,u01-2,,term,area,"review of math-grade-6 s01 unit 1 (area), planned only. Restore coverage using rows of squares.",planned,no
+math-grade-7,u01-2,,term,square unit,review of math-grade-3 u02-1 day 24 (square unit). The amount of area one unit square covers.,planned,no
+math-grade-7,u01-2,,term,exponent,"review of math-grade-6 s06 unit 6 (exponent), planned only. Day 5 connects two equal factors to a power.",planned,no
+math-grade-7,u01-2,,term,squared,"review of math-grade-6 s01 unit 1 (squared), planned only. Relate both dimensions to the area product.",planned,no
+math-grade-7,u01-2,,term,scale drawing,Day 6. A view of a place drawn with one fixed relationship between drawing and actual lengths.,planned,yes
+math-grade-7,u01-2,,term,scale,Day 6. The correspondence between drawing lengths and actual lengths. Distinguish the numbered row on a protractor.,planned,yes
+math-grade-7,u01-2,,term,actual length,Day 6. The distance in the place represented by the drawing.,planned,yes
+math-grade-7,u01-2,,model,area-model,"review of math-grade-6 s01 unit 1 (area-model), planned only. Link tiles to products on day 5, use outlines on day 6.",planned,
+math-grade-7,u01-2,,material,Fraction Strips page,review of math-grade-4 u02-1 day 10 (Fraction Strips page). Day 4 uses equal wholes.,planned,
+math-grade-7,u01-2,,notation,k? for the area factor,Day 5. Write k times k beside a tiled enlargement.,planned,
+math-grade-7,u01-2,,routine,Check the other column,Day 4. Complete separate blanks before partners check directions and retry.,planned,
+math-grade-7,u01-2,,case,"Opening quotients, triangle and area on days 4 to 6",Retrieval. 3/4 divided by 1/2 and reverse. Triangle base 8 height 5 and 3 squared. 4 to 9 becomes 8 to 18 with area 36.,planned,
+math-grade-7,u01-2,,case,Separate blanks for factors 5/3 and 2/5,"Day 4. Images of 6 and 9, original for 25, then recover originals for 8 and 14.",planned,
+math-grade-7,u01-2,,case,Fractional edge round trip,Reserved day 4 exit. 4/5 cm at 7/4 gives 7/5 cm and returns by 4/7.,planned,
+math-grade-7,u01-2,,case,Double a 2 by 4 tile array,Day 5. Compare 8 and 32 squares.,planned,
+math-grade-7,u01-2,,case,Triple a 3 by 5 tile array,Day 5. Area 15 becomes 135 square units.,planned,
+math-grade-7,u01-2,,case,Halve a 4 by 6 rectangle,Reserved day 5 exit. Two rows of three tiles.,planned,
+math-grade-7,u01-2,,case,School hall with a corner missing,Day 6. A 6 by 4 cm outline minus a 2 cm square at 6 m per cm gives 720 square meters.,planned,
+math-grade-7,u01-2,,case,Public garden at 10 m per cm,Reserved day 6 exit. 3.2 by 1.5 cm gives 32 by 15 m and 480 square meters.,planned,
+math-grade-7,u01-2,,case,Trail at 7 m per cm,Reserve day 11 item 1. Drawn segment 6.5 cm. No practice.,planned,
+math-grade-7,u01-2,,case,Planting bed at 4 m per cm,Reserve day 11 item 2. Drawing 5.5 by 2.5 cm. No practice.,planned,
+math-grade-7,u01-3,,term,centimeter,review of math-grade-4 u06-2 day 83 (centimeter). Label the drawing length.,planned,no
+math-grade-7,u01-3,,term,meter,review of math-grade-4 u06-2 day 83 (meter). Use 100 centimeters per meter.,planned,no
+math-grade-7,u01-3,,term,convert,"review of math-grade-6 s03 unit 3 (convert), planned only. Supply the map key locally.",planned,no
+math-grade-7,u01-3,,term,unit rate,"review of math-grade-6 s03 unit 3 (unit rate), planned only. Day 7 distinguishes distance per minute from distance per centimeter.",planned,no
+math-grade-7,u01-3,,term,constant speed,"review of math-grade-6 s03 unit 3 (constant speed), planned only. Use equal distances in equal times.",planned,no
+math-grade-7,u01-3,,model,Traced route beside a distance table,Day 7. Preserve bends and sum each leg once.,planned,
+math-grade-7,u01-3,,notation,Scale without units,Day 7. A drawing-to-actual ratio in matching units. Retrieve on day 10.,planned,
+math-grade-7,u01-3,,routine,Compare both routes through a scale change,Day 8. Go through actual distances and compare with multiplying by the old rate divided by the new. Rehearse on day 9.,planned,
+math-grade-7,u01-3,,case,Opening key and rectangles on days 7 to 9,Retrieval. 4 cm at 250 m per cm. 5 to 8 becomes 15 to 24 and 7 to 9 becomes 14 to 18.,planned,
+math-grade-7,u01-3,,case,Gate route around the lawn,"Day 7. Legs 2, 4 and 5 cm at 30 m per cm in 15 minutes. Lawn area 7200 square meters.",planned,
+math-grade-7,u01-3,,case,Two park legs against a six minute claim,"Reserved day 7 exit. 1.8 and 2.6 cm at 50 m per cm, 40 m per minute.",planned,
+math-grade-7,u01-3,,case,School reading room on two sheets,"Day 8. Actual 42 by 35 m, keys 7 and 14 m per cm.",planned,
+math-grade-7,u01-3,,case,School rectangle in a 10 cm square,Reserved day 8 exit. Fit 18 by 30 m with 6 m per cm.,planned,
+math-grade-7,u01-3,,case,Workshop with a square notch,Days 9 and 10. Change 12 to 9 m per cm. Both outlines represent 3564 square meters.,planned,
+math-grade-7,u01-3,,case,Stage from 2 to 6 m per cm,Reserved day 9 exit. Redraw 8.4 by 3.6 cm and compare routes.,planned,
+math-grade-7,u01-3,,case,School courtyard from 5 to 3 m per cm,Reserve day 11 item 3. Original 7.2 by 4.8 cm. No practice.,planned,
+math-grade-7,u01-3,,term,equivalent scales,Day 7. Different labels describe the same drawing-to-actual ratio in matching units.,planned,yes
+math-grade-7,u01-4,,material,Scale-sort slips,Day 10. Circle equivalent keys on an uncut strip or group labels in a notebook.,planned,
+math-grade-7,u01-4,,routine,Restore units before sorting scales,"Day 10. Restore equal units, convert and justify each group.",planned,
+math-grade-7,u01-4,,routine,Private component repair and change record,"Day 12. Match one saved need, solve a parallel case and name the evidence for the change.",planned,
+math-grade-7,u01-4,,case,Ratio and rectangle openings on days 10 to 12,"Retrieval. 4 to 7 becomes 20 to 35, 3 to 8 becomes 12 to 32, 5 to 9 becomes 10 to 18.",planned,
+math-grade-7,u01-4,,case,"Matching labels for 300, 450 and 900","Day 10. Interpret 1 to 300, then group equivalent keys for 1 to 450 and 1 to 900.",planned,
+math-grade-7,u01-4,,case,Shelter at 8 m per cm,Reserved day 10 exit. Supply 1 to 800 and a millimeter equivalent.,planned,
+math-grade-7,u01-4,,case,Parallel edge test on 4 by 9 and 12 by 27,Day 12 correspondence retry. Both factors are 3.,planned,
+math-grade-7,u01-4,,case,Trace an opening of 55 degrees,Day 12 turn retry. Extend the arms and remeasure.,planned,
+math-grade-7,u01-4,,case,Double a five-square strip,Day 12 coverage retry. Two rows of ten.,planned,
+math-grade-7,u01-4,,case,Two paths of 26 and 39 meters,Day 12 direction retry at 13 m per cm. Extend with a second key.,planned,
+math-grade-7,u01-4,,case,Plaza at 3.5 m per cm,Reserved day 12 exit. Repair a drawing of 24.5 by 17.5 m.,planned,
