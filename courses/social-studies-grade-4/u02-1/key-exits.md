@@ -110,8 +110,8 @@ Before day 22, put a loose slip over the frame space on Side 1. Have children wr
 
 ## Day 21
 
-- **X21** asks: Made-up sign: This park opened in 1950. It has the friendliest ducks. Explain how you would judge the sign's opening-year claim.
-  - Answer: Check 1950 in an independent town opening record. Preference neither proves nor cancels the date.
+- **X21** asks: Made-up sign: This park opened in 1950. It has the friendliest ducks. Write which sentence is an opinion. Explain how you would check the other one.
+  - Answer: The ducks sentence is an opinion. Check 1950 in an independent record, such as the town's opening record. Accept asking someone who was there when it opened. Liking the ducks neither proves nor cancels the date.
   - Wrong: A liking proves a fact. (error C, Printed preference is factual proof. Compare the stimulus; judge content separately from English grammar)
   - Wrong: One opinion makes all false. (error K, One opinion makes all claims false. Compare the stimulus; judge content separately from English grammar)
   - Wrong: Checkable means true. (error L, Checkable means verified true. Compare the stimulus; judge content separately from English grammar)

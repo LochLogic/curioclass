@@ -23,6 +23,8 @@ Plan quality (what the earlier runs found most):
 - A hand-off promises only what the next day gives. Any fact rests on a source the unit plan names or is marked "source to check" (the data job settles it).
 - Where the unit plan has a "hinge" (a visitor, a local page, a photo, a text not yet written), name a fallback so the days do not stall.
 
+{VOICE}
+
 {COMMON}
 
 Edit only your own section plan files and the ledger (through scripts/ledger.py only).

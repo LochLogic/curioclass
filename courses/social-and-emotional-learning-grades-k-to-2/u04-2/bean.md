@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 4.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Show the helper tying the stem to a stick.
+teacher_note: Say the plant drooped. Do not name the helper's job.
 ---
 # Bean plant
 

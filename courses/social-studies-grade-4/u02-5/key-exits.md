@@ -49,10 +49,11 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 
 ## Day 36
 
-- **X36** asks: Made-up article: Canadian books reached Mexico in April. They are the best books. Could a dated shipping record verify the April shipment? Explain using its needed details.
-  - Answer: Yes, if the record identifies books shipped to Mexico in April. It cannot verify that they are best.
+- **X36** asks: Made-up article: Canadian books reached Mexico in April. They are the best books. Could a dated shipping record verify the April arrival? Explain what the record must show.
+  - Answer: Yes, if the record shows Canadian books arriving in Mexico in April. It cannot verify that they are best.
   - Wrong: A liking proves a fact. (error C, Printed preference is factual proof. Compare the stimulus; judge content separately from English grammar)
   - Wrong: This evidence proves an unrelated claim. (error D, Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar)
+  - Wrong: A record showing only that books left Canada on April 30. (error D, A sending date cannot show an April arrival. Compare the stimulus; judge content separately from English grammar)
 - **P36** asks: Match the already labeled practice claims to their metadata.
   - Answer: Match the reviewed notice's maker caretakers' office, date 2010, audience caretakers, purpose equipment preparation and format posted notice to their fields.
   - Wrong: Audience: 2010. (error B, Date and intended readers are distinct)
@@ -78,8 +79,8 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 - **E2a** asks: Name two source kinds for deciding whether bicycle trade helps everyone.
   - Answer: Order records plus affected buyer/producer accounts; accept complementary relevant kinds.
   - Wrong: Pretty pictures only. (error J, Decoration determines usefulness. Compare the stimulus; judge content separately from English grammar)
-- **E2b** asks: Choose two of D, E and F that pass both tests. Test 1: they show different groups' views. Test 2: each gives its maker, kind and date. Write each letter with its group.
-  - Answer: D and E: D speaks for a Canadian workshop and its suppliers, E for United States buyers and rival assemblers, and both give maker, kind and date. Any pair with F fails: F is undated and gives only the seller's side.
+- **E2b** asks: Choose two of D, E and F that pass both tests. Test 1: they show different groups' views. Test 2: each gives its maker, kind and date. Write each letter with the group that made it.
+  - Answer: D and E: a Canadian workshop made D, and United States buyers made E. Both give maker, kind and date. Any pair with F fails: F is undated.
   - Wrong: F and D, because both say trade helps. (error A, Only agreeing views count. Compare the stimulus; judge content separately from English grammar)
 - **E2c** asks: Gather one useful detail each from D and E.
   - Answer: D: imported components, order growth or group effects. E: buyer prices or rival assembler losses. Name each.
@@ -111,7 +112,7 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
   - Wrong: A goods list explains reliance. (error E, Listing goods explains reliance. Compare the stimulus; judge content separately from English grammar)
   - Wrong: Each makes everything alone. (error O, Specialized producers make everything alone. Compare the stimulus; judge content separately from English grammar)
 - **E5b** asks: Complete the effects table using D and E.
-  - Answer: Canada: workshop workers gain shifts, rival assemblers lose orders. Mexico: supplying workers gain orders, rival tube makers lose sales. United States: buyers pay less, rival assemblers lose orders. Link each to changed purchases.
+  - Answer: Canada: the workshop adds shifts because United States buyers order more of its bicycles; rival assemblers lose orders because buyers switch. Mexico: the suppliers get more orders because the workshop needs more tubes; rival tube makers lose sales because the orders go to those suppliers. United States: buyers pay less because they buy the Canadian bicycles; rival assemblers lose orders because buyers switch.
   - Wrong: Every person in Canada gains. (error F, Everyone in a country gains or loses together. Compare the stimulus; judge content separately from English grammar)
 - **E6** asks: Write a claim about how the three countries are tied together in this case. Support it with one detail each from D and E.
   - Answer: Bounded argument for shared reliance or unequal effects; D's components/orders and E's buyer/rival effects linked. Score claim/reasoning here once; source support separately E10.

@@ -15,6 +15,10 @@ Circle ten of the loose squares; six stay loose. In 63 the values are 60 and 3. 
 
 Circle a new ten; four stay loose. The values in 57 are 50 and 7. The two missing counts are 113 and 115. Use 81 > 77. Ten more than 52 is 62 and ten less is 42. Shade 34 spaces.
 
+### Days 77 and 78 place retry slips
+
+The 5 in 359 is worth 50. The six-grid picture shows 609, with a zero for no tens. The 7 in 472 is worth 70.
+
 ### Facts and calculations
 
 17 + 3 = 20 and 20 minus 7 is 13. 33 + 26 = 59 and 74 minus 43 is 31. The separately modeled gap from 43 to 74 is also 31. Day 80: 38 + 17 = 55 and 85 minus 38 is 47.

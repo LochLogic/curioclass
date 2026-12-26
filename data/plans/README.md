@@ -16,6 +16,7 @@ Column names lag the words (docs/GLOSSARY.md): `stretch` holds the unit number, 
 | `items.csv` | one question a student answers: on a readiness check, an end-of-unit assessment, an exit ticket, or inside a lesson day | `check` (readiness, end, exit; and for lesson days example, tool, fix, practice, challenge), `day`, `code`, `part`, `judged` (key or teacher), `stem`, `answer` (as printed), `compute`, `value`, `skill` (the progression skill_id the item checks, `-` where none fits; metadata that moves no day mark or key read: scripts/skills.py) |
 | `wrongs.csv` | one wrong answer we expect to an item | `shown`, `compute`, `value`, `error` (a letter in the error register), `note` |
 | `errors.csv` | one lettered error of a unit | `source`, `example`, `day`, `if_many` |
+| `words.csv` | one word rule: a pattern no question stem may match | `pattern`, `use` (what to say instead), `reason`, `unit` (optional: `1` or `1; 2`; blank is the whole course; a unit the course lacks fails; course-level rows stay under every rule) |
 
 `data/plans/defects.csv` is the defect ledger for all courses: what was found, by which reader, at which layer.
 
@@ -109,7 +110,7 @@ Tool rounds need no file of their own: they are already item rows with `check` t
 
 What the gates hold (plan.py; lesson.py where a written day file is read):
 
-- **handbacks:** both days exist in days.csv; `to_day` is later; a written `to_day` file names the day it comes
+- **handbacks:** both days exist in days.csv; `to_day` is later, or the same day when `what` holds item ids and the page says each slip is returned; a written `to_day` file names the day it comes
   from; the minutes landing in one part of a day fit that part's minutes (a NOTE when they may not).
 - **materials:** every day in `used_days` exists; a written day that is listed names the material in its Materials
   or Before class section; no day before `made_day` uses it.

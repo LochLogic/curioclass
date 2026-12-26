@@ -1,5 +1,7 @@
 # The probe and the guard: what counts as on and off (pre-work P4)
 
+> **Record, not current (2026-12-21):** the probe phase is over; courses run by COURSE-RUN.md. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Written 2026-11-13 for docs/PRODUCTION-PATH.md P4, before any plan is written, so no result is judged by a line
 drawn after seeing it. Shown to Cory on the Desk (card q-probe-guard) before the first probe runs.
 

@@ -15,7 +15,7 @@ The story is invented for practice. An adult prepares separate real trial record
 
 Show the spring after release. Everyone shows the chosen part and gestures the evidence while saying the sentence.
 
-**s04-X28.** Invented for practice. A spring doorstop sticks out from the bottom of a wall. A finger flicks its tip and lets go, and a sound is heard; short motion lines are drawn on each side of the spring. Pip says the finger is making the sound. Touch the part that is moving fast back and forth while we hear it. Cards: the doorstop spring; the finger; the wall.
+**s04-X28.** Invented for practice. A spring doorstop sticks out from the bottom of a wall. A finger flicks its tip and lets go, and a sound is heard. Pip says the finger is making the sound. Touch the part that is moving fast back and forth while we hear it. Cards: the doorstop spring; the finger; the wall.
 
 **s04-X28b.** Invented for practice. The same doorstop card. Say: I think ___ makes the sound, because I saw ___.
 

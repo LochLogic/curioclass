@@ -1,5 +1,5 @@
 ---
-piece: record
+piece: story
 course: math-kindergarten
 unit: C
 stretch: C
@@ -113,9 +113,9 @@ Correct the matching picture.
 
 Complete this guess-to-count record.
 
-**Answer.** Initial guess retained; fourteen tracked once; organized drawing and checked numeral 14; more-than-ten picture marked.
+**Answer.** Initial guess retained; fourteen tracked once; drawing and checked numeral 14; more-than-ten picture marked.
 
-**Look-fors and setup.** Fresh ticket: fourteen short bars in two rows of seven. Eye row and hand row each have fewer/same/more picture choices relative to ten, read aloud. Blank Exit box and numeral box receive organized count and label. Explain fields before one spoken stem. Pause for initial mark before organizing/counting. | Look for: First mark precedes count; all fourteen tracked once; checked 14 agrees. A changed guess is accepted. Judge exact count/record, never guessing accuracy; no formal comparison-standard claim above ten.
+**Look-fors and setup.** Fresh ticket: fourteen short bars in two rows of seven. Guess row and Check row each have fewer/same/more picture choices relative to ten, read aloud. Blank Exit box and numeral box receive organized count and label. Explain fields before one spoken stem. Pause for initial mark before organizing/counting. Say "Draw the bars in your own way in the Exit box. Write how many in the small square. Then mark Check." | Look for: First mark precedes count; all fourteen tracked once; checked 14 agrees. A changed guess is accepted. Judge exact count/record, never guessing accuracy; no formal comparison-standard claim above ten.
 
 **Samples.** Shown: First guesses fewer, then draws ten/four, writes 14 and marks more; initially correct guesses also accepted. | Not yet seen: Records fifteen after revisiting one bar; initial wrong guess alone is not an error. (error B)
 

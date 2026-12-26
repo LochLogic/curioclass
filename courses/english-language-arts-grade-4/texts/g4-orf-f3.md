@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 Every Saturday, Ben and his cousin made a town in the middle of the living room rug. Ben built the houses from blocks while Rose laid out the streets with strips of paper. A wide blue ribbon served as a river.
 
 One morning Rose brought a small cardboard station with a clock above the door. She wanted to set it in the center of town. Ben pointed to the stone tower that already stood there.
@@ -25,6 +26,7 @@ While Rose went to find more paper, Ben turned the station over in his hands. A 
 Together they lowered the station over the tower until its bottom edges rested on the rug. The top of the tower rose through the opening like a tall gray hat.
 
 Rose took the clock off the door and fixed it near the top of the tower. Now people on both sides of the river could see when the next train was due.
+<!-- reading-text:end -->
 
 ## Sources
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 6.5
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Read the story aloud twice at the start of its three minutes, never naming the operation. Say once per block: draw the story in the big box and write its equation in the small box. Collect the paper; written feedback is private.
+teacher_note: Read the story aloud twice at the start of its two and a half minutes, never naming the operation. Say once per block: draw the story in the big box and write its equation in the small box. Collect the paper; written feedback is private.
 ---
 # Story record 10
 

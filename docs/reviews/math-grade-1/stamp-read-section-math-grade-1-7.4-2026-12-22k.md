@@ -1,0 +1,14 @@
+STATUS: PASS
+
+Node: math-grade-1 section 7.4.
+
+FIRM: none.
+
+Checked: quiet-practice.md printed again after the fix: the corner row holds only the tilted rectangle and the slanted four-sided shape, so it agrees with key-practice.md:11 and item s07-P146-o1; the marks row is 5 and 3, 8 altogether as keyed. The 141 exit turn is about 20 seconds in plan, day and slip (6 x 20 = 120 seconds); the motion strip has no midline; card 13 is 14 - 5 = 9 on card, item and key; slip 2 of day 150 matches its item.
+
+SOFT: none.
+
+RIPPLE: none
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:math-grade-1:7.4": {"courses/math-grade-1/u07-4/clock-motion-cards.md": "7e71cd38d9979967", "courses/math-grade-1/u07-4/counting-148.md": "57dc671392ea8d84", "courses/math-grade-1/u07-4/display-147-numbers.md": "5ba9c61492418d7b", "courses/math-grade-1/u07-4/display-147-stories-2.md": "bac6178a90aa4d00", "courses/math-grade-1/u07-4/display-147-stories.md": "fea3cf4c5eff7b8c", "courses/math-grade-1/u07-4/exit-141.md": "c911a1c560badccb", "courses/math-grade-1/u07-4/exit-142.md": "6205d9182919b7dd", "courses/math-grade-1/u07-4/exit-143.md": "e6a01bfaad7e0c26", "courses/math-grade-1/u07-4/exit-144.md": "23a76ea71b5a41da", "courses/math-grade-1/u07-4/exit-145-clock.md": "e66eee117ef52b9f", "courses/math-grade-1/u07-4/exit-145-copy.md": "e981cd1f9a47660e", "courses/math-grade-1/u07-4/exit-149.md": "10a8f846a974ba31", "courses/math-grade-1/u07-4/exit-150.md": "09c89d86a5240486", "courses/math-grade-1/u07-4/exit-box-145.md": "f6e07c10d8741c82", "courses/math-grade-1/u07-4/half-hour-practice.md": "42ef21d7c8d89a7c", "courses/math-grade-1/u07-4/key-147-150.md": "50b5bcd8972c3313", "courses/math-grade-1/u07-4/key-assessments.md": "d25e830296eba16d", "courses/math-grade-1/u07-4/key-exits.md": "aaaf977d5180bd05", "courses/math-grade-1/u07-4/key-practice.md": "8c0d41fb5b7ee4c4", "courses/math-grade-1/u07-4/opener.md": "1077c684599654d3", "courses/math-grade-1/u07-4/paper-clock.md": "f935b13843eadc72", "courses/math-grade-1/u07-4/quiet-practice.md": "44ccab6bf41ab9ed", "courses/math-grade-1/u07-4/r4-clock-record.md": "43635bb2c86cd029", "courses/math-grade-1/u07-4/r4-reading-cards.md": "1b35dd9c720d2a81", "courses/math-grade-1/u07-4/record-147-150.md": "fe12ded8b50cb794", "courses/math-grade-1/u07-4/s1-share-supplement.md": "e43dd9c23ba68bf5", "courses/math-grade-1/u07-4/s2-clock-supplement.md": "c32ecd711e39a422", "courses/math-grade-1/u07-4/school-event-practice.md": "075f239baa5eb615", "courses/math-grade-1/u07-4/started-clock-review.md": "71dee9c95b4f1462", "courses/math-grade-1/u07-4/station-147-148.md": "fbfe5e526627c555", "courses/math-grade-1/u07-4/strategy-148.md": "f8e23dc0d27291aa", "courses/math-grade-1/u07-4/whole-hour-practice.md": "db035e52888d4bd4", "docs/courses/math-grade-1/u07-4.md": "915c11f387a8f855"}} -->

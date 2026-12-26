@@ -1,5 +1,5 @@
 ---
-piece: teacher
+piece: blank
 course: social-studies-grade-5
 unit: 3.1
 stretch: 3
@@ -116,14 +116,14 @@ What each card or record shows, and how the task differs from practice. These ar
 
 ## Day 27
 
-- **X27a** asks: Write one supporting question about an idea people could interpret differently.
-  - Answer: Whose consent makes authority rightful? Consent could mean direct agreement or elected representation. Accept other interpretive ideas.
+- **X27a** asks: Write a new supporting question for the club. Ask about an idea people could interpret differently, and underline that idea. Choose an idea other than authority.
+  - Answer: What makes a rule unfair? (underlined: unfair) People could mean that nobody agreed to it, or that it treats some people worse. Accept another new question with an open idea underlined. A copied board question, or one about authority, does not meet the key.
   - Wrong: A date is an interpretive idea. (error V, Assign only for this expressed misconception, never blank work. Contrast a factual label with competing meanings of authority)
 - **X27b** asks: Explain how your question could help another reader.
-  - Answer: A reader could judge whose consent gives authority. Accept a specific historical use.
+  - Answer: A reader could judge whether people had a fair reason to refuse a rule. Accept a specific historical use.
   - Wrong: The question matters only to its asker. (error U, Assign only for this expressed misconception, never blank work. Connect inquiry to another reader useful historical decision)
 - **P27** asks: Sort the supplied questions by the days that could help answer them.
-  - Answer: Questions grouped with appropriate answer days; annotations may show uncertainty.
+  - Answer: War costs: row 1, days 28 to 30. Who claimed authority: row 2, day 31. Protest methods: row 3, days 32 and 36 to 37. Notes may show uncertainty.
   - Wrong: A conclusion not supported by the supplied record. (error x, Any other wrong answer; give component feedback without inventing a diagnostic error)
 - **F27** asks: What does this log leave unknown?
   - Answer: Whether the roof was repaired.

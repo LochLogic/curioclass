@@ -33,11 +33,11 @@ Sheets C35 and C37 go with a page of the day's own text, read aloud again; they 
 
 **Picture:** two pictures side by side. Left, at sunrise: a goat sits on a hill under a gray sky. Right, at noon: the same goat lies on the same hill in bright sun.
 
-**Spoken, to the day's six, item a:** "Tell me what changed between the two pictures." **Item b:** say, "The goat looked at the big one." Then ask, "What could you say to me?"
+**Spoken, to the day's six, item a:** "Tell me what changed between the two pictures. Tell how it was first and how it is now." **Item b:** say, "The goat looked at the big one." Then ask, "What could you say to me?"
 
 ## Key (teacher)
 
 - Day 35: item a, a very windy mountaintop (wind on Mount Washington); not yet: the flag or the coats (B, a detail named as the topic). Item b, thick coats; not yet: sun hats or boots (A, from another page).
 - Day 36: snow falls on the snowman; the spoken sentence names the thing and what it does ("Snow falls." "Snow falls on the snowman."). Not yet: "Snow" or "snowman" alone (AE); "It is cold and white and nice" (F). A voice too quiet is E, written apart.
 - Day 37: a question that names the word: "What are mittens?" "What does mittens mean?" Not yet: "Why is it cold there?" or "Where is the town?" (AB, not about a word).
-- Day 38: item a, gray sky then sun, or cooler then warmer, with a detail from each picture. Not yet: "The goat" or "a goat on a hill" (I); one picture only (F). Item b, "Which one?" or "Can you say that again?" Not yet: nothing said, or "OK" (AT).
+- Day 38: item a, gray sky then sun, cooler then warmer, or the goat sitting then lying down, with a detail from each picture. Not yet: "The goat" or "a goat on a hill" (I); one picture only (F). Item b, "Which one?" or "Can you say that again?" Not yet: nothing said, or "OK" (AT).

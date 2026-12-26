@@ -77,7 +77,7 @@ One scale: shown; shown with help; not yet seen. Access support is separate.
 ## Day 26
 
 - **X26** asks: Explain how the recorded work connects Montreal to other places.
-  - Answer: The federal record describes cargo loaded at Montreal for transport to another port. Loading puts goods into a shipment connecting places.
+  - Answer: The federal record describes cargo loaded at Montreal. Cargo is goods a ship carries, so the loaded goods can travel to other places and the loading work connects Montreal to them.
   - Wrong: Every person does the same thing. (error I, One sample describes everyone. Compare the stimulus; judge content separately from English grammar)
   - Wrong: This evidence proves an unrelated claim. (error D, Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar)
   - Wrong: Everyone in Montreal loads ships. (error I, Anticipated component error; content separate from grammar)

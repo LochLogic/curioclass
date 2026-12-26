@@ -1,0 +1,103 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,recall,5,C,Both papers together. Move a report to know and ask for the gap.
+1,2,s01-X1b,recall,0,C,Both papers together. Move a report to know and ask for the gap.
+2,3,s01-X2,repair,5,C,"Return at opening. Compare openings, reports and future taste during independent work."
+3,4,s01-X3,own,5,A,Trace the height evidence before checking the chosen page.
+4,6,s01-X4,repair,5,F,Return privately at setup. Shed comparison concurrent with assessment groups.
+4,6,inquiry drawing,share,2,,Trace evidence and review feedback privately.
+5,6,s01-E1a,repair,0,A,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E1b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E2a,repair,0,A,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E2b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E3a,repair,0,A,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E3b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E4,repair,0,C,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E5,repair,0,D,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+7,8,s02-X7,own,5,A,"Return privately by symbol. Find the number first, then compare letters."
+7,8,s02-X7,own,0,B,"Return privately by symbol. Find the number first, then compare letters."
+8,9,s02-X8,warm,2,A,Return face down. Point to the right slot without moving the first placement.
+9,12,s02-X9,repair,2,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+10,12,s02-X10,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+10,12,s02-X10,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+10,12,s02-X10,repair,0,I,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E1,repair,4,B,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E1,repair,0,A,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E1,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E2,repair,0,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E2,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E3,repair,0,A,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E4,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E5,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+11,12,s02-E6,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+15,16,s03-X15,own,4,A,"Return face down with a private cue. Ask the box question, then give a reason from the note."
+15,16,s03-X15,own,0,B,Return with the same slip. Point from the place clue to its question.
+16,17,s03-X16,own,3,E,Return with a private cue. Which record could know about that bell?
+17,20,s03-X17,repair,2,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+17,20,s03-X17,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+18,20,s03-X18,repair,2,K,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+18,20,s03-X18,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+18,20,s03-X18,repair,0,J,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E1a,repair,4,A,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E1b,repair,0,B,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E2a,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E2b,repair,0,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E2c,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E3a,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E3b,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E3c,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E3c,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+19,20,s03-E3d,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+20,21,s03-X20a s03-X20b s03-X20c s03-X20d s03-X20e s03-X20f s03-X20g s03-X20h,warm,0,,Hand back the folded retry slips to go home.
+21,22,s04-X21,own,4,E,Return with a private cue as children sit. Point to the garden topic and change the question.
+21,22,s04-X21,own,0,H,Return with the same slip. Start the topic with a question word.
+22,23,s04-X22,own,2,J,"Return the strip with a tick. Match asker, reply and speaker to the real exchange."
+22,23,s04-X22,own,0,G,Return with the same strip. Act out what that one person did.
+23,24,s04-X23,own,2,B,Return the closed draft with one ticked question. Trace the finding to its cover.
+23,24,s04-X23,own,0,A,Return with the same draft. Ask whether the detail answers the class question.
+23,24,s04-X23,own,0,I,Return with the same draft. Match the finding to the place it came from.
+23,24,s04-X23,own,0,K,Return with the same draft. Trace the finding into the sketch.
+24,26,s04-E1,repair,4,A,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E1,repair,0,B,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E1,repair,0,I,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E1,repair,0,K,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E2,repair,0,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E2,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E3a,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+24,26,s04-E3b,repair,0,D,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E4,repair,4,C,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E4,repair,0,L,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E5a,repair,0,E,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E5a,repair,0,H,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E5b,repair,0,F,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E6,repair,0,G,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+25,26,s04-E6,repair,0,J,Return at setup. Repairs run at the same time in groups. Fix one missed move.
+12,13,s02-X12a s02-X12b s02-X12c s02-X12d s02-X12e s02-X12f s02-X12g,Put away,0,,"Give each child the folded retry slip to take home as the check sheet comes in, never before the check."
+13,14,sC-E13-1a,Fix,8,A,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-1b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-2a,Fix,0,A,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-2b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-3a,Fix,0,A,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-3b,Fix,0,B,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,C,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-4,Fix,0,E,Returned at the start in a folder. The four tables work at the same time on one missed step.
+13,14,sC-E13-5,Fix,0,D,Returned at the start in a folder. The four tables work at the same time on one missed step.
+14,15,sC-X14a sC-X14b sC-X14c sC-X14d,Warm-up,0,,"Mark after class. Day 15 hands back day 14's exit ticket in its folder, with the check sheet, to take home."
+26,27,s04-X26a s04-X26b s04-X26c s04-X26d s04-X26e s04-X26f,Put away,0,,"Give each child the folded retry slip to take home as the check sheets come in, never before the check."
+27,28,sC-E27-1a,Fix,8,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-1b,Fix,0,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-1b,Fix,0,G,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-2a,Fix,0,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-2b,Fix,0,F,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-2b,Fix,0,G,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-3,Fix,0,H,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-4,Fix,0,J,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-4,Fix,0,K,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-4,Fix,0,L,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-5a,Fix,0,M,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-5b,Fix,0,N,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-6,Fix,0,O,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-6,Fix,0,P,Returned at the start in a folder. The five tables work at the same time on one missed step.
+27,28,sC-E27-7,Fix,0,I,Returned at the start in a folder. The five tables work at the same time on one missed step.
+28,29,sC-X28a sC-X28b sC-X28c sC-X28d sC-X28e sC-X28f sC-X28g sC-X28h,Return,3,,Mark after class on day 28. Return in the folder with the check sheets. Children who still need the step get a last try. All of it goes home on day 29.
+29,29,sC-X29a sC-X29b sC-X29c,Take it home,0,,Read during the last partner turns and clean-up. The sheet goes home the same day.

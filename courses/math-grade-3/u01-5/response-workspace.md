@@ -4,7 +4,7 @@ course: math-grade-3
 unit: 1.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Give one transfer prompt by need on the day student page or print just one chosen item. Collect before sharing any key.
+teacher_note: Print only the chosen prompt for each child. Collect before sharing any key.
 ---
 # My Next Try
 

@@ -8,7 +8,7 @@ teacher_note: Issue only with the held text or media. Collect as the day’s sin
 ---
 # Open an announcement
 
-How would you open an announcement for grounds staff about this city's example?
+How would you open an announcement for grounds staff about this city's example? Report it, then propose an action.
 
 **Reported practice**
 

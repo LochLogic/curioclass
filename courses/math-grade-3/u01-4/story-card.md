@@ -4,7 +4,7 @@ course: math-grade-3
 unit: 1.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Print two-sided. Keep the array side face down until the first story is written. Print stems once on the day student page. Cue privately on day 20.
+teacher_note: Print two-sided. Keep the array side face down until the first story is written. Keep the second student prompt covered until the first response. Cue privately on day 20.
 ---
 # My Multiplication Story Card
 

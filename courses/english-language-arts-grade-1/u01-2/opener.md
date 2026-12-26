@@ -42,6 +42,6 @@ Shown, shown with help, not yet seen. On the check day mark each item on the rec
 Keep this key out of view. Say the word twice. Read the sentence on the slip with the word in place. Collect one slip per child. Accept equivalent details grounded in the passage. Record the support used.
 
 - **Day 5.** s01-X5. Three phrases, Wipe, wipe, wipe / little sponge / wipe the table clean, said with a steady repeated beat. For s01-X5-2, dictate **bad**. Compare each sound in order.
-- **Day 6.** s01-X6. Any fact from the card, such as Its soft strings soak up spills. For s01-X6-2, dictate **math**. Compare each sound in order.
+- **Day 6.** s01-X6. Any true fact about the mop from the card's words or picture, such as Its soft strings soak up spills. For s01-X6-2, dictate **math**. Compare each sound in order.
 - **Day 7.** s01-X7. Its jaws grip the paper, or It keeps the drawings together. For s01-X7-2, dictate **sad**. Compare each sound in order.
 - **Day 9.** s01-X9v2. The long handle keeps the cook's hand away from the hot pot. For s01-X9-2, dictate **dash**. Compare each sound in order.

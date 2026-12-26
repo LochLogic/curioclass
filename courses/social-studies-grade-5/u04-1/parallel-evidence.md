@@ -9,11 +9,11 @@ credit: Curio Class original invented records, CC BY 4.0.
 
 Name: __________________
 
-Both records are made up. They describe the same public reading room.
+Both records are made up. They describe the same public boat dock.
 
-U, town notice: Every resident may use the public reading room.
+U, town notice: Every resident may use the public boat dock.
 
-V, Wednesday work record: The room's only entrance was closed for repairs.
+V, Wednesday work record: The dock's only gate was closed for repairs.
 
 Label Record U’s maker and Record V’s reported action.
 

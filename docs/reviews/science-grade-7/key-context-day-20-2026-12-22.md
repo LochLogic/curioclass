@@ -1,0 +1,2 @@
+STATUS: PASS
+The page still gives a fair chance at s01-E3: students trace and count atoms in water, then account for escaping gas in a second case, and the reworded After tracing line asks them to say what stayed the same instead of printing the rule. The class discussion teaches the idea that a closed system keeps its mass, but nobody sees the peroxide case, its counts or its readings before side 2 at minute 31, and practice is put away first. The key holds: 4 hydrogen and 4 oxygen atoms before and after, and 142.6 - 141.9 = 0.7 g of oxygen gas let out.

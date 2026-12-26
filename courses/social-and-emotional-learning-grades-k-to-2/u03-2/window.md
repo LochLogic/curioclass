@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 3.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut apart. Keep out of rehearsal. Show only the chosen beat and its options for the last independent turn.
+teacher_note: Cut apart. Keep out of rehearsal. Show only the chosen beat and its options for the last independent turn. For “Mina alone” at the shade, point to the shade with nobody by it.
 ---
 # The shop window
 

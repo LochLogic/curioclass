@@ -19,3 +19,11 @@ I left a line for rain.
 *[Ren returns to the others and lifts one corner of the map.]*
 
 **Ren:** Scoot over a bit, will you? I've got the rest of the story.
+
+**Compare how the words in the story, play and poem fit each situation.**
+
+____________________________________________________________
+
+____________________________________________________________
+
+____________________________________________________________

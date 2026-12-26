@@ -23,7 +23,7 @@ Answer: Orients a reader new to the notebook by identifying a source, person, or
 
 Look for: Assess unfamiliar-reader context in the shared paragraph | feedback 17, revise 18, score 19
 
-Samples: Ben keeps a notebook of poems, and Mina is a reader who responds to one. | As you know, she liked that part.
+Example: Ben keeps a notebook of poems, and Mina is a reader who responds to one.
 
 Wrong: As you know, she liked that part. (AE).
 
@@ -37,7 +37,7 @@ Answer: Each entry contributes a detail that the writer connects to what inspire
 
 Look for: Use the retained paragraph, no separate task | Judge how the child's selected detail from each entry explains Ben's inspiration. Record source accuracy under A17-develop only. If the saved response omits the detail or claim needed for this judgment, leave it pending. | feedback 17, revise 18, score 19
 
-Samples: Ben writes about spilled seeds after seeing them scatter. Mina's response to his line leads him to notice the sounds and textures around him. | There were spilled seeds and Mina spoke. That proves cold weather inspires Ben.
+Example: Ben writes about spilled seeds after seeing them scatter. Mina's response to his line leads him to notice the sounds and textures around him.
 
 Wrong: There were spilled seeds and Mina spoke. That proves cold weather inspires Ben. (A).
 
@@ -51,7 +51,7 @@ Answer: This row scores only the introduction: it names the subject for an unfam
 
 Look for: introduction names the subject for an unfamiliar reader; other rows score the rest | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: Williams combines writing with another kind of work. | Seeds. Mountains.
+Example: Williams combines writing with another kind of work.
 
 Wrong: Seeds. Mountains. (AE).
 
@@ -59,13 +59,13 @@ Wrong: Seeds. Mountains. (AE).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Grouping and useful format, 27: scored from your retained work. Write nothing here.
+Prompt: Grouping and useful format, 27: scored from your retained work.
 
 Answer: groups related facts; headings/visuals only if useful. Other grounded responses work.
 
 Look for: groups related facts; headings/visuals only if useful | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: The first body paragraph groups career facts. The second groups poem features. | Life facts and poem details are scattered without grouping.
+Example: The first body paragraph groups career facts. The second groups poem features.
 
 Wrong: Life facts and poem details are scattered without grouping. (N).
 
@@ -73,13 +73,13 @@ Wrong: Life facts and poem details are scattered without grouping. (N).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Development, 27: scored from your retained work. Write nothing here.
+Prompt: Development, 27: scored from your retained work.
 
 Answer: develops with accurate facts, details, examples or quotations. Other grounded responses work.
 
 Look for: develops with accurate facts, details, examples or quotations | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: Biography reports medical practice; poem divides object words. | A patient ordered Williams to write the poem.
+Example: Biography reports medical practice; poem divides object words.
 
 Wrong: A patient ordered Williams to write the poem. (O).
 
@@ -87,13 +87,13 @@ Wrong: A patient ordered Williams to write the poem. (O).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Links, 27: scored from your retained work. Write nothing here.
+Prompt: Links, 27: scored from your retained work.
 
 Answer: uses a phrase that gives the actual relationship. Other grounded responses work.
 
 Look for: uses a phrase that gives the actual relationship | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: Williams notices everyday subjects. For example, his poem describes a wheelbarrow. | He worked as a doctor because the poem has short lines.
+Example: Williams notices everyday subjects. For example, his poem describes a wheelbarrow.
 
 Wrong: He worked as a doctor because the poem has short lines. (P).
 
@@ -101,13 +101,13 @@ Wrong: He worked as a doctor because the poem has short lines. (P).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Precise language, 27: scored from your retained work. Write nothing here.
+Prompt: Precise language, 27: scored from your retained work.
 
 Answer: Uses a precise word of any fitting part of speech and at least one correctly used poetry term.
 
 Look for: Uses a precise word of any fitting part of speech and at least one correctly used poetry term. | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: Red wheelbarrow and white chickens are precise images. | Things do things.
+Example: Red wheelbarrow and white chickens are precise images.
 
 Wrong: Things do things. (Q).
 
@@ -115,13 +115,13 @@ Wrong: Things do things. (Q).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Conclusion, 27: scored from your retained work. Write nothing here.
+Prompt: Conclusion, 27: scored from your retained work.
 
 Answer: returns to explanation without an unrelated new topic. Other grounded responses work.
 
 Look for: returns to explanation without an unrelated new topic | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: The poem invites close attention to everyday objects. | Trucks are best.
+Example: The poem invites close attention to everyday objects.
 
 Wrong: Trucks are best. (R).
 
@@ -129,12 +129,12 @@ Wrong: Trucks are best. (R).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Task, purpose and audience, 27: scored from your retained work. Write nothing here.
+Prompt: Task, purpose and audience, 27: scored from your retained work.
 
 Answer: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows.
 
 Look for: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows. | Written feedback 26, independent revision 27, score 36. Shared 40 minutes: 8 topic/groups, 10 development, 6 links, 5 precision, 6 close, 5 process. No extra sitting for records.
 
-Samples: The writer explains what an unfamiliar reader needs to know about a source example. | A source example assumes that the reader already knows the poem.
+Example: The writer explains what an unfamiliar reader needs to know about a source example.
 
 Wrong: A source example assumes that the reader already knows the poem. (N).

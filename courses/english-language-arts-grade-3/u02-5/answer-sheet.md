@@ -21,7 +21,7 @@ __________________________________________
 
 __________________________________________
 
-Use the webbed-foot drawing and the Toes paragraph to write what webbing does
+Use the webbed-foot drawing and the Toes paragraph. Write where the webbing is and what it does
 
 __________________________________________
 

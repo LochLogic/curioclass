@@ -55,7 +55,7 @@ The readiness check is on day 15, not the unit opener: `sk-sun-warms` was last e
 
 Bridges are counted in the relevant days. Math's multistep work comes later, units 6 and 8 at school days 77 to 95 and 113 to 127: day 24 uses two steps of whole-number addition and subtraction. Large-number work starts school day 58: day 34 uses teacher-prepared shares out of ten, labels within 1,000 and adult reading of larger totals, with no percent. ELA note-taking spans school days 39 to 77 and overlaps this work, so day 31 supplies the two-column source sheet. Regional resources in social studies come on school days 107 to 132; day 30 supplies the resource facts itself.
 
-Day 36 assesses `4-PS3-2` through new sound, light, heat and current observation stations, and `4-PS3-4` through previously collected individual design-test-refine evidence plus an unfamiliar converting-device trace. The actual build record is scored once here; a new build or interview is not required. Each child independently identifies starting and ending forms and the converting part. For 30 students, the day runs four consecutive five-minute adult demonstrations, each seen in two seated waves of fifteen, then five minutes for the generator record and five to locate portfolio evidence, with three minutes to launch, seven to synthesize and five to clean up. The adult pretests the sunlight and circuit evidence and places those stations together for supervision. The sunlight contingency records its limitation and reserves a live retry.
+Day 36 assesses `4-PS3-2` through new sound, light, heat and current demonstrations, and `4-PS3-4` through previously collected individual design-test-refine evidence plus an unfamiliar converting-device trace. The actual build record is scored once here; a new build or interview is not required. Each child independently identifies starting and ending forms and the converting part. For 30 students, the day runs four consecutive five-minute adult demonstrations, each seen in two seated waves of fifteen, then five minutes for the generator record and five to locate portfolio evidence, with three minutes to launch, seven to synthesize and five to clean up. The adult pretests the sunlight and circuit evidence and places those demonstrations together for supervision. The sunlight contingency records its limitation and reserves a live retry.
 
 Day 37 independently assesses `4-ESS3-1` using two new sources: natural origin, energy need, renewal, technology extracting or using the resource, environmental effects, and how an improvement changes one effect while others remain. Day 33 teaches this with a sourced before-and-after pollution-control comparison, kept qualitative. Day 38 supplies the single response allocation for both assessment days. The lid alarm uses stored battery energy for sound within the device boundary; an optional rubber-band car needs its own controls and the same evidence. A solar-heater observation can support transfer but cannot replace the qualifying device. Neither choice adds a day.
 
@@ -111,7 +111,7 @@ This table traces the elements to teaching evidence and the end-of-unit slot. Co
 |---|---|---|
 | 4-PS3-1 | Days 2 to 6: repeated cup-distance evidence supports an explanation of speed and energy; arrows show energy passing between objects | 14 |
 | 4-PS3-3 | Days 7 to 13: testable questions and predictions relate changed speed to energy transfer at contact, changed motion, sound and slight warming; transfer modes extend in unit 2 | 14 |
-| 4-PS3-2 | Days 16 to 23: observations of sound, light, heat and current support where energy starts and goes; crank motion becomes current; collision arrows recur | 36, new observation stations |
+| 4-PS3-2 | Days 16 to 23: observations of sound, light, heat and current support where energy starts and goes; crank motion becomes current; collision arrows recur | 36, new demonstrations |
 | 4-PS3-4 | Days 24 to 29: apply energy ideas to design, test and refine; compare proposals against available resources, desired features and limits; stored energy becomes useful output | 36, individual design/test/refine evidence scored once plus new case |
 | 4-ESS3-1 | Days 30 to 34: combine sources linking natural origins, renewal, human energy need, extraction/use technology and environmental effects; day 33 contrasts an improvement and its remaining effects | 37 |
 | 4-PS4-1 | Days 42 to 47: develop and revise models of repeating motion, qualitative height and spacing differences, and a floating object's observed local motion, including possible drift, compared with the traveling pattern; compare pattern similarities and differences | 55, revised day 46 record |
@@ -126,6 +126,24 @@ This table traces the elements to teaching evidence and the end-of-unit slot. Co
 | 4-LS1-1 | Days 104 to 112: argue from evidence that plant and animal inside/outside structures support all four functions; explain interacting system parts and judge evidence relevance and sufficiency | 116, two arguments |
 
 Nature-of-science and technology connections are deliberately placed on days 27, 33, 46, 48, 53, 69, 82, 90 and 97, rather than left as incidental teacher remarks. The later handoff retains energy arrows for grade 5 food-energy work, roots and transport for plant-matter arguments, land-water-ice maps for water distribution, erosion evidence for interacting Earth systems, and design/test/refinement records for grade 5's full prototype fair tests. No grade 5 particle model, plate explanation or numerical energy model is assumed here.
+
+## Practice and crosscutting concept coverage
+
+Each cell lists the course days on which students do the practice or reason with the concept, read from the section plans (field 1), the unit plans and days.csv as written; a label in passing does not count, and "none" means no day in that row is written to use it. Respond days count only where the plan says what students do. The course-level check and response days have their own row.
+
+Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Using Models; I, Planning and Carrying Out Investigations; D, Analyzing and Interpreting Data; Mth, Using Mathematics and Computational Thinking; E, Constructing Explanations and Designing Solutions; A, Engaging in Argument from Evidence; O, Obtaining, Evaluating, and Communicating Information. Crosscutting concepts: Pat, Patterns; CE, Cause and Effect; Sc, Scale, Proportion, and Quantity; Sys, Systems and System Models; EM, Energy and Matter; SF, Structure and Function; SC, Stability and Change.
+
+| Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Faster and harder (days 1 to 15) | 1, 7, 11, 14 | 1, 10, 12, 15 | 2, 3, 8, 9 | 4 | 4 | 5, 6, 11, 13, 14 | 5, 10 | none | 4 | 2 to 6 | none | none | 5 to 14 | none | none |
+| 2. Energy on the move (days 16 to 38) | 16, 24 | 16, 19, 23, 35, 38 | 17 to 22, 36 | 26, 28, 34 | 34 | 23, 25 to 29, 32, 33, 36, 37 | 17, 28, 34 | 30 to 34, 37 | none | 22, 32, 33, 37 | none | none | 16 to 23, 25, 27, 29, 35, 36 | none | none |
+| 3. Waves and messages (days 42 to 56) | 42, 49 | 42, 44 to 47, 54 to 56 | 43, 51, 52 | 53 | none | 49, 50 | 47, 53 | 48 | 42 to 46, 48 to 50, 53 to 55 | none | none | none | 42, 45 | none | none |
+| 4. The changing land (days 57 to 73) | 57 | 57, 66 to 68, 70, 73 | 59 to 61, 65, 71 | 58, 62 | 60, 62 | 62, 66, 69 to 72 | 63, 69 | 69 | 67 to 70, 72 | 58 to 65, 71 | 66, 70 | none | none | none | 66, 70 |
+| 5. Earth's patterns and hazards (days 77 to 93) | 77 | 77, 78, 81 | 85, 87, 88 | 79 to 82, 92 | 89 | 84, 86, 88, 91, 92 | 90 | 83 | 77, 79 to 82, 91, 92 | 83 to 85, 87 to 90, 92 | none | none | none | none | none |
+| 6. Senses and structures (days 94 to 117) | 94, 104 | 94, 96 to 99, 101 to 103, 113 to 115, 117 | 95, 100, 107 | 100 to 102, 106 | none | 98, 105 | 106, 107, 110 to 112, 114, 116, 117 | none | none | 95 to 97, 103, 115 | none | 99 to 103, 107, 109 to 113, 115 to 117 | none | 104 to 113, 116 | none |
+| Course checks and responses (days 39 to 41, 74 to 76, 118 to 120) | 39, 74 | 74, 118, 119 | 75 | 75, 118 | none | 39, 74, 75, 118 | 39, 40, 119 | 40 | 74, 75, 118 | 40, 75, 118 | none | 119 | 39 | 119 | none |
+
+Gaps: none; every practice and concept has at least one day. The thinnest: Scale, Proportion, and Quantity (days 66, 70); Stability and Change (days 66, 70).
 
 ## Course-level checks
 

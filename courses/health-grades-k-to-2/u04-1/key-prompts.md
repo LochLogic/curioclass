@@ -39,4 +39,4 @@ Hide all step cards. Read top to bottom, left to right. Name each picture on its
 
 ## Day 23 • slide.md
 
-**X23** A child sees a vape beside the park slide. From the top the child backs away and tells an adult where it is, asks a friend to guard it, or covers it with a toy. The reasons from the top are “Nobody can see it.” “A grown-up can take care of it.” “A friend can watch it.” “Join the safest ending to the reason it helps.”
+**X23** A child sees a vape beside the park slide. Down the left side the child backs away and tells an adult where it is, asks a friend to guard it, or covers it with a toy. The reasons down the right side are “Nobody can see it.” “A grown-up can take care of it.” “A friend can watch it.” “Join the safest ending to the reason it helps.”

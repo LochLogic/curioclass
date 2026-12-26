@@ -13,7 +13,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 102 card E102
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E102: "An acacia tree has green leaves. Giraffes eat the leaves." Three question cards, each with a picture: a giraffe reaching up to acacia leaves; a giraffe lying down asleep; an acacia tree in the dark with a moon. Ask: "Which question can this card answer?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E102: "An acacia tree has green leaves. Giraffes eat the leaves." Three question cards, each with a picture and a question read aloud: a giraffe lying down asleep, "Where does a giraffe sleep?"; a giraffe reaching up to acacia leaves, "What do giraffes eat from the acacia tree?"; an acacia tree in the dark with a moon, "What does the tree look like at night?" Ask: "Which question can this card answer?"
 
 **Topic b.** On the same reading, ask every child, "How would you find the answer?"
 
@@ -21,7 +21,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 103 card E103
 
-**Topic a.** Read page 4 of The Sugar Maple aloud with its picture covered; today the lesson worked on pages 1 to 3 only. Ask: Which drawing joins what this tree gives and who uses it? Children point to strip E103: a maple branch holding a songbird's nest, with an arrow from the branch to the bird; the same branch and bird with no arrow; the branch with a squirrel at the nest, with an arrow.
+**Topic a.** Read page 4 of The Sugar Maple aloud with its picture covered; today the lesson worked on pages 1 to 3 only. Ask: Which drawing joins what this tree gives and who uses it? Children point to strip E103: a maple branch holding a songbird's nest, with no arrow; the branch with a squirrel at the nest, with an arrow; the branch holding a songbird's nest, with an arrow from the branch to the bird.
 
 **Topic b.** On the same reading, ask every child, How do the branches and the songbird go together?
 
@@ -45,11 +45,11 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 106 card E106
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E106: "A baobab tree has big white flowers that open at night. Bats visit the flowers." Three picture notes: a bat at a big white flower with a baobab sticker; a bat eating a fruit; a bat flying far from the tree. Ask: "Which picture note belongs in our group notes?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E106: "A baobab tree has big white flowers that open at night. Bats visit the flowers." Three picture notes: a bat eating a fruit; a bat flying far from the tree; a bat at a big white flower with a baobab sticker. Ask: "Which picture note belongs in our group notes?"
 
 **Topic b.** On the same reading, ask every child, "Which words tell us?"
 
-**Foundations F.** Show these words on separate cards in mixed order without pictures. or, for. Read the words. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
+**Foundations F.** Show these words on separate cards in mixed order without pictures. or, for. Read the words. Read them right away, without sounding out. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Key (teacher)
 
@@ -65,7 +65,7 @@ Record a, b and F separately for all 30. Use shown, shown with help or not yet s
 
 ### Day 103
 
-- **a.** The branch holding the nest, with an arrow to the songbird. Watch for The same branch and bird with no arrow (A). The squirrel at the nest instead of the songbird (B).
+- **a.** The branch holding the nest, with an arrow to the songbird. Watch for The branch and bird with no arrow (A). The squirrel at the nest instead of the songbird (B).
 
 - **b.** The branches hold the songbird's nest up high, so the maple gives it shelter. Watch for names the branches and the bird but not how they go together (A).
 

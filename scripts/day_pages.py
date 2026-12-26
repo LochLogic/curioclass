@@ -59,10 +59,21 @@ def child_copy(text):
     return TEACHER_SECTION.sub(one, text), cut[0]
 
 
+DAY_FILE = re.compile(r'd\d{3}-(?:teacher|student|student-large|exit|key|display|home)\.html$')   # the day's own pages; d158-ticket is a sheet
 INTERNAL_ROWS = re.compile(r'<tr><td>(?:Day|Leans on|Version|At home|Uses when it exists)</td><td>.*?</td></tr>', re.S)
 # a source file named in a print line, "(pod-pictures.md)" or "(u06-1 record.md)": the sheet's title says it already
 MD_REF = re.compile(r'(?:(?:courses|docs)/[A-Za-z0-9/_-]*/)?(u\d\d-\d+ )?\b([A-Za-z0-9][A-Za-z0-9-]*)\.md\b')   # any other mention of a source file
 MD_NAME = re.compile(r'\s*\((?:u\d\d-\d+ )?[a-z0-9-]+\.md\)')
+
+
+def held(course):
+    """Section ids of a course kept off every public page (data/plans/holds.csv), as {'7.2'}. The row says why and
+    what ends the hold; deleting it shows the section again."""
+    p = ROOT / 'data' / 'plans' / 'holds.csv'
+    if not p.exists():
+        return set()
+    with open(p, encoding='utf-8') as f:
+        return {r['section'] for r in csv.DictReader(f) if r['course'] == course}
 
 
 def body(path):
@@ -132,10 +143,11 @@ def load(course, unit_urls):
     if not root.is_dir():
         return {}
     rows = days_csv(course)
+    off = held(course)
     out = {}
     for folder in sorted(p for p in root.iterdir() if p.is_dir() and FOLDER.match(p.name)):
         un, sn = (int(x) for x in FOLDER.match(folder.name).groups())
-        if un not in unit_urls:
+        if un not in unit_urls or '%d.%d' % (un, sn) in off:
             continue
         url = '%ssection-%d/' % (unit_urls[un], sn)
         built = LESSONS / course / folder.name
@@ -169,8 +181,8 @@ def load(course, unit_urls):
         sheets = []
         if built.is_dir():
             for f in sorted(built.glob('*.html')):
-                if not re.match(r'd\d{3}-', f.name):
-                    key = bool(re.search(r'(^|-)(?:answer-)?keys?(-|\.html$)', f.name))   # key-x, teacher-key-x, x-keys
+                if not DAY_FILE.match(f.name):
+                    key = bool(re.search(r'(^|-)(?:answer-)?keys?(-|\.html$)', f.name)) and f.name != 'keys-student.html'   # key-x, teacher-key-x, x-keys; a sheet about keys is not one
                     cut = not key and child_copy(f.read_text(encoding='utf-8'))[1]
                     sheets.append(dict(file=f.name, title=title_of(f), key=key, src=f,
                                        teacher_copy=f.name[:-5] + '-teacher.html' if cut else None))

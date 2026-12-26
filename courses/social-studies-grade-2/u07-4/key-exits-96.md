@@ -17,7 +17,7 @@ Compare both marked responses for each child. Accept a supported harbor claim in
 
 - **X96a** asks: Orchard Gap. Circle what both notes say: three awnings or a cart.
   - Answer: Three awnings.
-  - Wrong: A cart is circled. (error N, a detail only Note 2 says taken as in both)
+  - Wrong: A cart is circled. (error N, a detail only the Note from a visitor says taken as in both)
 - **X96b** asks: Make a harbor claim with a pictured detail. My source is the ___ Card.
   - Answer: A claim, a detail the card shows and the card named.
   - Wrong: The harbor is good. (error S, a claim with no detail or card)

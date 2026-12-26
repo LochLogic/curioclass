@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.6
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and teacher key, section 2.6
 
@@ -13,7 +14,7 @@ Teacher copy. Keep the key covered. Prepare plain line drawings or loose strips 
 
 Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X56v2** Reread page 5 of Sky Patterns aloud: "Some nights it is round and bright. Some nights it is a thin curve. Then it grows round again." Show two strips: a round moon, a thin curve, a round moon; and one round moon low, then higher, then high. Say: "Point to the strip that shows what the page says."
+**s02-X56v2** Reread page 5 of Sky Patterns aloud: "Some nights it is round and bright. Some nights it is a thin curve. Then it grows round again." Show two strips: one round moon low, then higher, then high; and a round moon, a thin curve, a round moon. Say: "Point to the strip that shows what the page says."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -33,7 +34,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X58v2** Reread page 2 of the star article aloud: "they are very, very far away. That is why they look like tiny dots of light." Show two log pictures: a star as a tiny dot far above a hill, and a star as a small ball near a roof. Say: "Point to the log picture that goes with the page."
+**s02-X58v2** Reread page 2 of the star article aloud: "they are very, very far away. That is why they look like tiny dots of light." Show two log pictures: a star as a small ball near a roof, and a star as a tiny dot far above a hill. Say: "Point to the log picture that goes with the page."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -41,9 +42,9 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 ## Day 59
 
-Topic exit, 9 minutes. 30 private turns of 12 seconds, marks included. Before copying, draw the dark pond with stars and the daytime pond with ducks in the two boxes. Read both lists with the same pauses. Check the two pointing responses separately.
+Topic exit, 9 minutes. 30 private turns of 12 seconds, marks included. Before copying, draw the daytime pond with ducks and the dark pond with stars in the two boxes. Read both lists with the same pauses. Check the two pointing responses separately.
 
-**s02-X59a** This card is invented for practice. Read aloud the sentence: "The stars come out when the sky is dark." Show two pictures: a dark sky with stars above a pond, and a bright daytime pond with ducks. Say: "Point to the picture that helps a listener see what the sentence says."
+**s02-X59a** This card is invented for practice. Read aloud the sentence: "The stars come out when the sky is dark." Show two pictures: a bright daytime pond with ducks, and a dark sky with stars above a pond. Say: "Point to the picture that helps a listener see what the sentence says."
 
 **s02-X59b** This card is invented for practice. Show two printed lists and read each aloud: "hat scarf mittens" and "hat, scarf, mittens". Say: "Point to the list written right."
 

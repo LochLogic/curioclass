@@ -8,11 +8,13 @@ teacher_note: Release only in Exit ticket on day 1. Use the large-print or acces
 ---
 # Day 1 exit ticket
 
+Name: ____________________________    Date: ______________
+
 (1) Rafi kept his clay bird under a bowl while the others painted.
 (2) When a child asked about its beak, Rafi lifted the bowl and turned the bird toward her.
 
 **RL.6.1.** How would you describe Rafi’s change using one quotation?
 
-__________________________________________
-
-__________________________________________
+| Your answer |
+|---|
+| <br><br><br><br><br><br><br><br>&nbsp; |

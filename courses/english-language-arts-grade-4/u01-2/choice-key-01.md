@@ -15,13 +15,13 @@ Never use these completed responses as practice models.
 
 ## s01-X06b
 
-Text: g4-u1-01; Part 3 November 12 before Then I tried a pocket; isolated label choice, not another exit
+Text: g4-u1-01; Part 3 November 12 before Then I tried a pocket; independent location, not another exit
 
-Prompt: Before the pocket passage, choose the comparison using like: treasure chest; real ship.
+Prompt: Which comparison uses like? Mark the words.
 
-Answer: Treasure chest is the explicit comparison; a real ship is absent.
+Answer: Mark “our display box was like a treasure chest” or the identifying phrase “like a treasure chest.”
 
-Look for: Treasure chest is the explicit comparison; a real ship is absent. | Accept other supported responses. | Shape: recognize one supplied comparison, not an explanation | collect independently with the first November 12 span before any answer-bearing comparison practice or example
+Look for: Treasure chest is the explicit comparison; a real ship is absent. | Accept other supported responses. | Shape: locate a simile before any labels | collect independently with the first November 12 span before any answer-bearing comparison practice or example
 
 Samples: Treasure chest is the explicit comparison; a real ship is absent. | A real ship.
 
@@ -71,15 +71,15 @@ Wrong: The bird is a literal heart. (Y).
 
 ## s01-P6-2
 
-Text: g4-u1-06; A Birthday line 7, gladder; supplied related intensity label delighted
+Text: g4-u1-06; A Birthday, line 7, gladder
 
-Prompt: Order glad and delighted from weaker to stronger happiness.
+Prompt: Order glad and delighted from weaker to stronger happiness. Then read line 7 of A Birthday. Copy the word that shows which strength fits the heart.
 
-Answer: Glad, then delighted. The labels compare intensity, not opposites.
+Answer: Glad, then delighted. The word gladder shows strong happiness, so delighted fits. The labels compare strength, not opposites.
 
-Look for: accurate selection, location or isolated repair | no full held response model
+Look for: Order the two words by strength. | Find gladder in line 7: the heart is happier than all the things named before. | Match that strength to delighted.
 
-Samples: glad; delighted | Both always have identical strength.
+Samples: glad; delighted. Gladder, so delighted fits. | Both always have identical strength.
 
 Wrong: Both always have identical strength. (AJ).
 
@@ -169,14 +169,14 @@ Wrong: Tap every letter. (E).
 
 ## s01-P5-4
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; September 4, the second gate try
 
-Prompt: The gate grumbled in the wind. Choose its real action: making noise; talking.
+Prompt: In September 4, Ben writes about the gate's third complaint. Find the line in that second try that names the real sound. Then choose what the gate really does: makes noise; talks.
 
-Answer: Making noise. Grumbled imagines the sound as a complaint.
+Answer: The line says the loose latch clacked twice. The gate makes noise. Complaint imagines the sound as grumbling.
 
-Look for: Making noise. Grumbled imagines the sound as a complaint.
+Look for: The line says the loose latch clacked twice. The gate makes noise. Complaint imagines the sound as grumbling.
 
-Samples: Making noise. Grumbled imagines the sound as a complaint. | Talking with a mouth.
+Samples: The latch clacked. It makes noise. | It talks with a mouth.
 
-Wrong: Talking with a mouth. (Y).
+Wrong: It talks with a mouth. (Y).

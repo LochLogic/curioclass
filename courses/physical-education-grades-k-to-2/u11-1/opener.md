@@ -17,8 +17,8 @@ Plan pairs privately. Keep an arm's length clear all around, with extra room for
 
 ## First tries
 
-Watch before independent practice. Mark the first one-hand attempt before coaching. Give one quiet cue and let the child try again. Follow specialist, nurse and family guidance. Offer a stable seat, a slower ball, a closer spot, a feeding role or rest as directed. Use sound or contrast and preview boundaries by touch. Take missed turns later. Rehearse whole movements without equipment, then borrow both kinds of ball for the watch.
+Watch before independent practice. Mark the first one-hand attempt before coaching. Give one quiet cue and let the child try again. Practice runs on one signal between visits, set out in lanes.md, so you are free to watch. Follow specialist, nurse and family guidance. Offer a stable seat, a slower ball, a closer spot, a feeding role or rest as directed. Use sound or contrast and preview boundaries by touch. Take missed turns later. Rehearse whole movements without equipment, then borrow both kinds of ball for the watch.
 
-Read pictures aloud. Fold the bottom of pocket.md up and tape the sides. Tuck in the cut strip from calm.md. On day 119 draw one movement reminder and read it privately. Hide all aids before exits and checks.
+Read pictures aloud. Fold the bottom of pocket.md behind the sheet and tape the sides. Tuck in the cut strip from calm.md. Before day 119 draw three small pictures under “My next try”: hand pressing down, flat hand under a ball, floor then catch. On day 119 ring one and read it privately. Hide all aids before exits and checks.
 
 Say, “These situations are made up. You can pass, answer privately or take a break and watch one cue.” Accept signs and home languages. Offer resets freely. Never assign one as punishment. Name the school counselor. If a child shares harm, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.

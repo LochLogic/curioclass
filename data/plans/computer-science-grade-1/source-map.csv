@@ -1,0 +1,34 @@
+source,title,goals,standards,unit,days,decision,why,order_conflict,harms_learning
+year2-l5,Using IT safely,Keep shared tools usable,E1-SYS-IM-13,1.1,1,ours,Original rule replay before part matching. Archive objectives for background only. No lesson material reused.,Lesson 5 precedes lesson 1 for safe handling.,no
+year2-l1,What is IT?,Identify parts by job,E1-SYS-HW-11,1.1,2,ours,Original drawing task and control comparison. Archive objectives for background only. No lesson material reused.,Lesson 5 precedes lesson 1 for safe handling.,no
+ours,Ready for the next pair,Test handoffs and revisit misses,E1-SYS-IM-13; E1-SYS-HW-11; E1-SYS-SE-12,1.1,3 4 5 6,ours,"Original station, paper account, check and retries.",,
+robot-l1,Giving instructions,Trace steps,E1-ALG-PS-01,2.1,7,ours,Sequence only. Original paper tasks and drawings.,,
+robot-l6,Break it down,Plan parts,E1-ALG-PS-01,2.1,7,ours,Sequence only. Original paper tasks and drawings.,Lesson 6 comes before 2 to establish parts.,no
+robot-l2,Same but different,Compare orders,E1-ALG-IM-03,2.1,8,ours,Sequence only. Original paper tasks and drawings.,Lesson 6 comes before 2 to establish parts.,no
+robot-l3,Making predictions,Predict an edit,E1-ALG-IM-03; E1-ALG-PS-01,2.1,9,ours,Sequence only. Original paper tasks and drawings.,,
+robot-l5,Algorithm design,Design and test,E1-ALG-PS-01,2.1,10,ours,Sequence only. Original paper tasks and drawings.,,
+ours,Check a guess,Use examples,E1-ALG-ML-02; E1-ALG-IM-03,2.1,11,ours,Original example and observation.,,
+ours,Who can do it,Compare strengths,E1-SOC-HU-15; E1-ALG-IM-03,2.1,12,ours,Original example and observation.,,
+ours,Two moments,Sort changing information,E1-PRO-VD-05,3.1,15,ours,Original cases and independent work.,,
+quiz-l1,Block recap,Build a sequence,E1-PRO-PD-04,3.1,16,keep,Original paper programs and pictures. Archive sequence only.,,
+quiz-l2,Outcomes,Predict a run,E1-PRO-RD-06,3.1,17,keep,Original paper programs and pictures. Archive sequence only.,,
+robot-l4,Mats and routes,Test a route,E1-PRO-TR-07,3.1,18,keep,Original paper programs and pictures. Archive sequence only.,,
+quiz-l4,Changing a design,Modify one command,E1-PRO-PD-04; E1-PRO-TR-07,3.1,19,keep,Original paper programs and pictures. Archive sequence only.,Modify before using a design so children can change a working model before building.,no
+quiz-l3,Using a design,Build from panels,E1-PRO-PD-04; E1-PRO-TR-07; E1-PRO-RD-06,3.1,20,merge,Original paper programs and pictures. Archive sequence only.,Modify before using a design so children can change a working model before building.,no
+quiz-l6,Evaluating,Check against the plan,E1-PRO-PD-04; E1-PRO-TR-07; E1-PRO-RD-06,3.1,20,merge,Original paper programs and pictures. Archive sequence only.,Modify before using a design so children can change a working model before building.,no
+ours,Independent programs,Check four parts,E1-PRO-PD-04; E1-PRO-RD-06; E1-PRO-TR-07; E1-PRO-VD-05,3.1,21,ours,Original cases and independent work.,,
+ours,Fresh tries,Repair missed parts,E1-PRO-PD-04; E1-PRO-RD-06; E1-PRO-TR-07; E1-PRO-VD-05,3.1,22,ours,Original cases and independent work.,,
+pictograms-l1,Counting and comparing,Count one mark per object,E1-DAT-DC-08,4.1,23,merge,Original paper work follows the archive sequence in pairs.,,
+pictograms-l4,What is an attribute?,Describe a feature,E1-DAT-DC-08,4.1,23,merge,Original paper work follows the archive sequence in pairs.,Describe features before making the picture rows that need them.,no
+pictograms-l3,Creating pictograms,Make picture rows,E1-DAT-DC-08,4.1,24,merge,Original paper work follows the archive sequence in pairs.,Describe features before making the picture rows that need them.,no
+pictograms-l6,Presenting information,Use records for a decision,E1-DAT-DC-08,4.1,24,merge,Original paper work follows the archive sequence in pairs.,,
+ours,Window choices,Sort by method,E1-DAT-DI-09,4.1,25,ours,Original invented cases.,,
+ours,Public questions,Connect wording to need,E1-DAT-IM-10,4.1,26,ours,Original invented cases.,,
+ours,Fresh records,Compare and interpret,E1-DAT-DC-08; E1-DAT-DI-09; E1-DAT-IM-10; E1-PRO-RD-06; E1-PRO-TR-07; E1-SYS-SE-12,4.1,27,ours,Original invented cases.,,
+ours,New attempts,Retry missed moves,E1-DAT-DC-08; E1-DAT-DI-09; E1-DAT-IM-10; E1-PRO-RD-06; E1-PRO-TR-07; E1-SYS-SE-12,4.1,28,ours,Original invented cases.,,
+year2-l2,IT in school,Link a device to school work,E1-SOC-CE-16,5.1,29,merge,Objectives only. Original walk. Packages and third-party rights unverified.,Archive lessons 2 to 4 follow lesson 5 so safe handling comes first.,no
+year2-l3,IT in the world,Find uses in the community,E1-SOC-CE-16,5.1,29,merge,Objectives only. Original walk. Packages and third-party rights unverified.,Archive lessons 2 to 4 follow lesson 5 so safe handling comes first.,no
+year2-l4,The benefits of IT,Trace a benefit to a user,E1-SOC-CE-16,5.1,29,merge,Objectives only. Original walk. Packages and third-party rights unverified.,Archive lessons 2 to 4 follow lesson 5 so safe handling comes first.,no
+ours,Two ways,Compare methods,E1-SOC-HI-14,5.1,30,ours,Original invented cases.,,
+ours,New scenes,Describe uses and compare methods,E1-SOC-CE-16; E1-SOC-HI-14,5.1,31,ours,Original invented cases.,,
+ours,Fresh tries,Retry missed components,E1-SOC-CE-16; E1-SOC-HI-14,5.1,32,ours,Original invented cases.,,

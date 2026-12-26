@@ -20,6 +20,7 @@ export default {
     let path;
     try { path = decodeURIComponent(url.pathname); } catch { path = url.pathname; }
     if (path === '/api/message') return message(request, env);
+    if (path === '/ops/messages.json') return messageCount(request, env);
     if (/^\/ops(?:\/[a-z0-9-]+)*$/.test(path)) return Response.redirect(url.origin + path + '/' + url.search, 301);
     const o = OPS.exec(path);
     if (o && ['GET', 'HEAD'].includes(request.method)) {
@@ -67,6 +68,19 @@ function reply(status, body) {
   });
 }
 
+// How many messages nobody has pulled yet (scripts/messages.py marks them read), for the work board at /ops. The address
+// is open to anyone who has it, so it gives the number only: never a message, an email, a kind or a date.
+async function messageCount(request, env) {
+  if (!['GET', 'HEAD'].includes(request.method)) return reply(405, { ok: false });
+  let res;
+  try {
+    const row = await env.MSG.prepare('SELECT COUNT(*) AS n FROM messages WHERE read = 0').first();
+    res = reply(200, { waiting: row.n });
+  } catch { res = reply(503, { ok: false }); }
+  res.headers.set('x-robots-tag', 'noindex, nofollow');
+  return res;
+}
+
 async function message(request, env) {
   if (request.method !== 'POST') return reply(405, { ok: false, error: 'Send with POST.' });
   if (new URL(request.url).origin !== request.headers.get('origin')) return reply(403, { ok: false, error: 'Wrong origin.' });
@@ -78,8 +92,10 @@ async function message(request, env) {
   if (d.website) return reply(200, { ok: true });  // the hidden trap field: only robots fill it in
   const text = String(d.message || '').trim();
   const kind = KINDS.includes(d.kind) ? d.kind : 'feedback';
-  const role = ROLES.includes(d.role) ? d.role : '';
-  const email = String(d.email || '').trim();
+  const said = String(d.role || '').toLowerCase();
+  const role = ROLES.includes(said) ? said : '';
+  // A student's email is never taken: the page hides the field, and this drops one that arrives anyway.
+  const email = role === 'student' ? '' : String(d.email || '').trim();
   const page = String(d.page || '').slice(0, 200);
   if (text.length < 2) return reply(400, { ok: false, error: 'Write a message first.' });
   if (text.length > 2000) return reply(400, { ok: false, error: 'Please keep it under 2,000 characters.' });

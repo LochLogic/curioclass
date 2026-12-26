@@ -17,7 +17,7 @@ Teacher only. Never print this page for children. Mark each response shown, show
 
 ## Day 39
 
-- **s02-X39v2.** "But the jar has just a bit of cash" (page 2): he needs more money for the toy boat. Watch for B (Roy gets a job because he likes sticks.) / B (Because the shop is closed.)
+- **s02-X39v2.** "But the jar has just a bit of cash" (page 2): he needs more money for the toy boat. "He needs it!" (page 1), about the boat, is also right. Watch for B (Roy gets a job because he likes sticks.) / B (Because the shop is closed.)
 
 **s02-XF39.** soy. Mark Y for soi. Check every letter before clearing the cards.
 

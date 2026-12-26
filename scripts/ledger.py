@@ -512,6 +512,24 @@ def days_of(course):
         return {int(r['day']): section_where(r['unit']) for r in csv.DictReader(f) if r['day'].isdigit()}
 
 
+def held_check(rs):
+    """True when planned rows wait only on Check days that have no page yet: every row's days (its own day, else its
+    section's days) are kind Check in days.csv with no day page. The CHECKS job writes them later and they teach nothing
+    new, so a citation of them must not hold a later unit (ELA grade 5 u03-9, 2026-12-20)."""
+    root = PLANS.parent.parent
+    for r in rs:
+        p = PLANS / r['course'] / 'days.csv'
+        if not p.exists():
+            return False
+        with open(p, encoding='utf-8-sig', newline='') as f:
+            days = [d for d in csv.DictReader(f) if d['day'].isdigit() and
+                    (d['day'] == r['day'] if r['day'] else section_where(d['unit']) == r['where'])]
+        if not days or any((d.get('kind') or '').strip().lower() != 'check' or
+                           any((root / 'courses' / r['course']).glob('u*/d%03d.md' % int(d['day']))) for d in days):
+            return False
+    return bool(rs)
+
+
 def gate(subject, course, first, last):
     if subject not in LADDER or course not in LADDER[subject]:
         sys.exit('ledger gate: %s is not on the %s ladder' % (course, subject))
@@ -545,8 +563,8 @@ def gate(subject, course, first, last):
                 t['where'] is None and t['unit'] is not None and any(s and s.startswith('u%02d-' % t['unit']) for s in secs)))
             if own:
                 continue
-            st, _ = resolve(t, ix)
-            if st == 'written' or t['text'] in seen:
+            st, hit = resolve(t, ix)
+            if st == 'written' or t['text'] in seen or (st == 'planned' and held_check(hit)):
                 continue
             seen.add(t['text'])
             blockers.append('blocked: %s is %s (cited by %s)' % (t['text'], 'planned only' if st else 'not in the ledger', rowname(r)))

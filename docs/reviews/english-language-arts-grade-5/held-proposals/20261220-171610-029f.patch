@@ -1,0 +1,70 @@
+diff --git a/courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md b/courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md
+index d1df7e5cf..c2062212b 100644
+--- a/courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md
++++ b/courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 1.1
+ version: draft, not yet taught
+diff --git a/courses/english-language-arts-grade-5/u01-1/fall-word-card.md b/courses/english-language-arts-grade-5/u01-1/fall-word-card.md
+index 04b932820..c09a2cc12 100644
+--- a/courses/english-language-arts-grade-5/u01-1/fall-word-card.md
++++ b/courses/english-language-arts-grade-5/u01-1/fall-word-card.md
+@@ -5,7 +5,7 @@ unit: 1.1
+ version: draft, not yet taught
+ credit: ours
+ ---
+-# Private word card
++# Fall word card
+ 
+ unoccupied
+ 
+diff --git a/courses/english-language-arts-grade-5/u01-2/discussion-roster.md b/courses/english-language-arts-grade-5/u01-2/discussion-roster.md
+index 30a9292c5..66c43b0c3 100644
+--- a/courses/english-language-arts-grade-5/u01-2/discussion-roster.md
++++ b/courses/english-language-arts-grade-5/u01-2/discussion-roster.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 1.2
+ version: draft, not yet taught
+diff --git a/courses/english-language-arts-grade-5/u01-3/word-card-day15.md b/courses/english-language-arts-grade-5/u01-3/word-card-day15.md
+index 670a43e11..987261822 100644
+--- a/courses/english-language-arts-grade-5/u01-3/word-card-day15.md
++++ b/courses/english-language-arts-grade-5/u01-3/word-card-day15.md
+@@ -5,6 +5,6 @@ unit: 1.3
+ version: draft, not yet taught
+ credit: ours
+ ---
+-# Private word
++# Word card
+ 
+ obscurity
+diff --git a/courses/english-language-arts-grade-5/u01-3/word-sentence-day15.md b/courses/english-language-arts-grade-5/u01-3/word-sentence-day15.md
+index b28b8d523..62131ad06 100644
+--- a/courses/english-language-arts-grade-5/u01-3/word-sentence-day15.md
++++ b/courses/english-language-arts-grade-5/u01-3/word-sentence-day15.md
+@@ -5,6 +5,6 @@ unit: 1.3
+ version: draft, not yet taught
+ credit: ours
+ ---
+-# Private reading line
++# Sentence card
+ 
+ The sign faded into obscurity.
+diff --git a/courses/english-language-arts-grade-5/u01-6/word-reading-log.md b/courses/english-language-arts-grade-5/u01-6/word-reading-log.md
+index 565e1be17..06980dc6e 100644
+--- a/courses/english-language-arts-grade-5/u01-6/word-reading-log.md
++++ b/courses/english-language-arts-grade-5/u01-6/word-reading-log.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: blank
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 1.6
+ version: draft, not yet taught

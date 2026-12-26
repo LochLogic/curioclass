@@ -5,7 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft 1
 credit: ours
-teacher_note: Cut, mix and duplicate. Name across before mixing. wait, adult, worry, puppet, Asha, listen, leave, again, talk, friend, plan together, blank. Supply blanks.
+teacher_note: Cut, mix and duplicate. Name across before mixing. wait, adult, worry, puppet, Asha, listen, leave, again, talk, friend, together, blank. Supply blanks.
 ---
 
 # Day 38

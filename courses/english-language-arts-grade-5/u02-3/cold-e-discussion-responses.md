@@ -15,4 +15,10 @@ stretch: 2
 
 [[s02-A54D2]]
 
+[[s02-A54E]]
+
+[[s02-A54F]]
+
+Keep the next task covered until discussion and writing are finished.
+
 [[s02-A54G]]

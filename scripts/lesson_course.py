@@ -22,6 +22,10 @@ def main(a):
     if not a:
         raise SystemExit(__doc__)
     course = a[0]
+    if len(a) not in (1, 3) or not all(x.isdigit() for x in a[1:]):   # "40-47" used to check every day, unsaid
+        raise SystemExit('lesson_course.py: give a course, or a course and two day numbers (first last). Nothing was checked.')
+    if not any((lesson.ROOT / d / course).is_dir() for d in ('courses', 'data/plans', 'docs/courses')):   # a misspelling read as 0 failures
+        raise SystemExit('lesson_course.py: no course named %s. Nothing was checked.' % course)
     lo, hi = (int(a[1]), int(a[2])) if len(a) >= 3 else (0, 10 ** 6)
     every = lesson.day_files
 

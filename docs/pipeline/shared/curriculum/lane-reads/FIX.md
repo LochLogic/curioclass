@@ -4,6 +4,7 @@ You are the Codex fix round of the section lane (scripts/codex_lane.py, CURIO_LA
 section {sec}. A contributor read of {read} failed; its reports are below. Fix every FIRM finding, then stop: a fresh
 contributor read follows you. Never run git.
 
+- Read docs/pipeline/kit/lessons.txt first, so a fix does not bring in a fault the final reads already know.
 - Fix only this section's own files: its plan docs/courses/{course}/{uu}.md, its pieces (every file in
   courses/{course}/{uu}/ that is not a day) and its days {days}. Never edit the unit plan, the scope and sequence,
   the frame, a progression or another section's files. These files hold Claude's read: never edit them, and list a

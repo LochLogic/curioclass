@@ -11,11 +11,15 @@ teacher_note: Day 10 is a teacher-held oral prompt. Print only day 11 or 12 as a
 
 ## Day 10
 
+Use January 9 and Dream Variation.
+
 Name: ____________________    Date: ____________________
 
 Discuss what inspires Ben's writing, using a prepared detail and a response to a partner.
 
 ## Day 11
+
+Use February 6.
 
 Name: ____________________    Date: ____________________
 
@@ -26,6 +30,8 @@ Response: ________________________________________
 __________________________________________________
 
 ## Day 12
+
+Use February 21.
 
 Name: ____________________    Date: ____________________
 

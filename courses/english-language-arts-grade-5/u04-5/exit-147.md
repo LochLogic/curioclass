@@ -8,7 +8,7 @@ teacher_note: Issue with the held reading and diagram. Use this as the half slip
 ---
 # A choice for the paved stretch
 
-Which surface would you recommend for the paved stretch shown here?
+Which surface would you recommend for the paved stretch shown here? Use Rain on a Paved Stretch and Where Rain Goes. Give two reasons in order using the reading and diagram.
 
 **Opening** ____________________________________________________________
 

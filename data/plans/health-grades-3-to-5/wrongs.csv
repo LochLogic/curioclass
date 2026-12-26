@@ -1,0 +1,44 @@
+item_id,shown,compute,value,error,note
+s01-X1,Wash hands.,,,A,Code only the idea shown. Credit other correct components independently.
+s01-X1r,Pick first because she likes the cover.,,,O,Choice without a relevant benefit.
+s01-X2,Under a tree so no sun can reach us at all.,,,C,Code only the idea shown. Credit other correct components independently.
+s01-X2,By the gate because I like green.,,,O,Choice without a relevant benefit.
+s01-X3,Freeze right away to settle down.,,,L,Code only the idea shown. Credit other correct components independently.
+s01-X3,Race back because it's fun.,,,O,Choice without a relevant benefit.
+s01-E1,Just wash my hands.,,,A,Code only the idea shown. Credit other correct components independently.
+s01-E2,Wash before eating with soap and water. It only helps Sam.,,,B,Code only the idea shown. Credit other correct components independently.
+s01-E3,Shade keeps all sun away so nothing else is needed.,,,C,Code only the idea shown. Credit other correct components independently.
+s01-E4,Keep it loud. It cannot hurt ears.,,,D,Code only the idea shown. Credit other correct components independently.
+s01-E5,Brush the outsides again.,,,E,Code only the idea shown. Credit other correct components independently.
+s01-E6,Move the sign closer.,,,F,Code only the idea shown. Credit other correct components independently.
+s01-E7,No change. Today counts for tomorrow.,,,G,Code only the idea shown. Credit other correct components independently.
+s01-E8,Climb with long breaks.,,,H,Code only the idea shown. Credit other correct components independently.
+s01-E9,None. One is enough.,,,I,Code only the idea shown. Credit other correct components independently.
+s01-E10,Saturday alone is enough for each.,,,J,Code only the idea shown. Credit other correct components independently.
+s01-E11,Start at full speed.,,,K,Code only the idea shown. Credit other correct components independently.
+s01-E12a,Stop all at once.,,,L,Code only the idea shown. Credit other correct components independently.
+s01-E12b,After only.,,,M,Code only the idea shown. Credit other correct components independently.
+s01-E13,You must dance now.,,,N,Code only the idea shown. Credit other correct components independently.
+s01-E14r,It sounds fun.,,,O,Code only the idea shown. Credit other correct components independently.
+s01-E5r,The brush already cleans every gap.,,,E,Judge the reason separately from the choice.
+s01-E6r,Sleep has no effect on attention.,,,F,Judge the reason separately from the choice.
+s01-E8r,Most of the hour is for strength alone.,,,H,Judge the reason separately from the choice.
+s01-E11r,Breathing should jump to the fastest rate right away.,,,K,Judge the reason separately from the choice.
+s01-E12ar,A sudden stop settles breathing gradually.,,,L,Judge the reason separately from the choice.
+s01-E12br,Only the last drink replaces lost fluid.,,,M,Judge the reason separately from the choice.
+s02-X5,Sal likes swings.,,,A,Credit independent evidence separately.
+s02-X6,A pear is dairy because it is white inside.,,,B,Credit independent evidence separately.
+s02-X6,Oats because I like them.,,,F,Credit independent evidence separately.
+s02-X7,Three grams because I like sweet milk.,,,F,Credit independent evidence separately.
+s02-X7,Three grams because it comes first.,,,H,Credit independent evidence separately.
+s02-X8,A medal hangs on a ribbon.,,,A,Credit independent evidence separately.
+s02-X8,It looks like winning. Try it because quitting is easy.,,,D,Credit independent evidence separately.
+s02-X8,It looks like a prize. Join in because the cloud is clean air.,,,E,Credit independent evidence separately.
+s02-E1,Alex is at the rink.,,,A,Credit independent evidence separately.
+s02-E2,Mira should sleep.,,,A,Credit independent evidence separately.
+s02-E3,Rice builds bones because it is white like milk.,,,B,Credit independent evidence separately.
+s02-E4,M because ten is less than twelve.,,,C,Credit independent evidence separately.
+s02-E5,Stopping will be easy because weekends are short.,,,D,Credit independent evidence separately.
+s02-E6,Use the second bench because a vape makes clean air.,,,E,Credit independent evidence separately.
+s02-E7,Plain milk because it is my favorite.,,,F,Credit independent evidence separately.
+s02-E8,Seeing one smoker shows what most kids do.,,,G,Credit independent evidence separately.

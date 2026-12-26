@@ -5,11 +5,12 @@ unit: 3.8
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s03-X110 -->
 # Exit cards, days 108 to 113
 
 Give each child the Unit slip and the named text or panel. Use the student page for an exit box. Keep answers private. Read the slip twice before independent writing.
 
-- **Day 108 (s03-X108), Exit.** Invented for practice. Strip: [Wren pauses.] Wren: Did you take the mittens? Ask: Write what a reader's voice does at the bracket.
+- **Day 108 (s03-X108), Exit.** Invented for practice. Strip: [Wren pauses.] Wren: Did you take the mittens? Ask: Write what the voice does at the bracket and which words are not said.
 - **Day 108 (s03-X108b), Exit box.** Invented for practice. Strip: Sana asks Rafe to hold the tape measure. Rafe says yes. Ask: Write one opening sentence for a scene about this. Tell who is where.
 - **Day 109 (s03-X109), Exit.** Invented for practice. Strip: A listener asks where Pia is. The opening says: Pia sat on the porch step. She asked, "Um, is it my turn?" She twisted her scarf. Then she laughed. Ask: Write the words that tell the listener where Pia is.
 - **Day 109 (s03-X109b), Exit box.** Invented for practice. Strip: The opening says: Orin stood by the shed door. He asked, "Er, could you hold this?" He looked at his shoes. Then he grinned. Ask: Write one thing Orin says or does that shows he hesitates.

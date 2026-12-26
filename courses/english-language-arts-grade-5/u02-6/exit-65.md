@@ -4,10 +4,10 @@ course: english-language-arts-grade-5
 unit: 2.6
 version: draft, not yet taught
 credit: ours
-teacher_note: Keep sealed until Exit. Use this leaf for the half ticket or print its source together with the generated stems.
+teacher_note: Keep sealed until Exit. Give with the matching half slip. Collect the slip before discussing the reading.
 ---
 
-# Exit ticket 65
+# Reading leaf 65
 
 **Waiting Beneath the Leaves**
 
@@ -27,14 +27,10 @@ His grandmother turned the book toward the light.
 
 There was a bare space between the marks and the drawing.
 
-**Claim**
+**Claims**
+
+Isa shows where she heard the taps.
 
 Both drawings prove the children saw everything they heard.
 
-1. Cross out the claim the two endings cannot support.
-
-2. Write a conclusion the two exchanges do support.
-
-______________________________________________________
-
-______________________________________________________
+Gabriel keeps the sound marks apart from his drawing.

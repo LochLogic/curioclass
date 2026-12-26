@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-kindergarten
+unit: 4.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Name the puddles and the open and closed umbrellas on the schoolyard rack.
+---
+# Rainy yard
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 550 350" width="550" height="350" style="width:min(100%,1068px);height:auto" role="img" aria-label="Rainy yard"><g stroke="#163449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M15 188H520M30 188V212M505 188V212" fill="none"/><g transform="translate(15 100) scale(1)"><path d="M50 45V85Q70 99 70 78M5 48Q50 -26 95 48Q73 37 50 48Q27 37 5 48Z" fill="white"/></g><g transform="translate(115 100) scale(1)"><path d="M50 55V85Q70 99 70 78M50 5L35 60H65Z" fill="white"/></g><g transform="translate(215 100) scale(1)"><path d="M50 55V85Q70 99 70 78M50 5L35 60H65Z" fill="white"/></g><g transform="translate(315 100) scale(1)"><path d="M50 45V85Q70 99 70 78M5 48Q50 -26 95 48Q73 37 50 48Q27 37 5 48Z" fill="white"/></g><g transform="translate(415 100) scale(1)"><path d="M50 55V85Q70 99 70 78M50 5L35 60H65Z" fill="white"/></g><g transform="translate(15 0) scale(1)"><path d="M15 10L5 30M48 40L38 60M75 15L65 35" fill="none"/></g><g transform="translate(101 0) scale(1)"><path d="M15 10L5 30M48 40L38 60M75 15L65 35" fill="none"/></g><g transform="translate(187 0) scale(1)"><path d="M15 10L5 30M48 40L38 60M75 15L65 35" fill="none"/></g><g transform="translate(273 0) scale(1)"><path d="M15 10L5 30M48 40L38 60M75 15L65 35" fill="none"/></g><g transform="translate(359 0) scale(1)"><path d="M15 10L5 30M48 40L38 60M75 15L65 35" fill="none"/></g><g transform="translate(445 0) scale(1)"><path d="M15 10L5 30M48 40L38 60M75 15L65 35" fill="none"/></g><g transform="translate(15 210) scale(1)"><path d="M5 38Q10 22 40 30Q80 15 90 43Q90 60 55 58Q-2 70 5 38Z" fill="#bcd4df"/></g><g transform="translate(285 210) scale(1)"><path d="M5 38Q10 22 40 30Q80 15 90 43Q90 60 55 58Q-2 70 5 38Z" fill="#bcd4df"/></g><g transform="translate(130 265) scale(1)"><path d="M5 38Q10 22 40 30Q80 15 90 43Q90 60 55 58Q-2 70 5 38Z" fill="#bcd4df"/></g><g transform="translate(412 265) scale(1)"><path d="M5 38Q10 22 40 30Q80 15 90 43Q90 60 55 58Q-2 70 5 38Z" fill="#bcd4df"/></g></g></svg>

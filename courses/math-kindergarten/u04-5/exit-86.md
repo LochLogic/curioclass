@@ -28,7 +28,7 @@ Fix this delivery record.
 
 <div style="border:2px solid;padding:10px;min-height:3.3in">
 
-Draw just enough rings to give every stamp a partner.
+Draw just enough rings to give every stamp a partner. Draw a line from each stamp to its ring.
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" width="100%" role="img"><g fill="white" stroke="black" stroke-width="2.5" stroke-linejoin="round"><rect x="25" y="40" width="28" height="28"/><rect x="73" y="40" width="28" height="28"/><rect x="121" y="40" width="28" height="28"/><rect x="169" y="40" width="28" height="28"/><rect x="217" y="40" width="28" height="28"/><rect x="25" y="105" width="28" height="28"/><rect x="73" y="105" width="28" height="28"/><rect x="121" y="105" width="28" height="28"/><rect x="169" y="105" width="28" height="28"/><rect x="330" y="15" width="330" height="200"/></g></svg>
 </div>

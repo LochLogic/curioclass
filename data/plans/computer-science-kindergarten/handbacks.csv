@@ -3,7 +3,7 @@ from_day,to_day,what,where,minutes,error,note
 1,2,s01-X1b,own,2,B,One shared five-minute replay for A to C.
 1,2,s01-X1c,own,2,C,One shared five-minute replay for A to C.
 1,2,s01-X1d,own,0,,One shared five-minute replay for A to C.
-2,3,s01-X2,Warm-up,3,D,Replay waiting. Finish at the paper station.
+2,3,s01-X2,Warm-up,3,D,Replay waiting for every early grab. Confirm the reason privately before assigning D. Finish at the paper station.
 2,3,paper handoff,own,2,D,"Ask, wait and pass during the first paper turn."
 3,4,s01-X3,own,5,E,Check unclear reasons and replay E and K together.
 4,6,s01-X4a,privacy,1,I,Return with the privacy set after all sitting turns.
@@ -23,15 +23,144 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E3d,privacy,0,G,Private cue within shared repair after table five.
 5,6,s01-E3e,privacy,1,G,Private cue within shared repair after table five.
 6,7,s01-P1a,own,1,B,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P1b,own,0,A,Private follow-up by missed component. Keep unheard reasons blank.
+6,7,s01-P1b,own,0,A,"During the shared tool minute, match to the job the child marked. Clarify an unclear dot privately."
 6,7,s01-P1c,own,0,,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P1d,own,0,A,Private follow-up by missed component. Keep unheard reasons blank.
+6,7,s01-P1d,own,0,A,"During the shared tool minute, match to the job the child marked. Clarify an unclear dot privately."
 6,7,s01-P1e,own,0,,Private follow-up by missed component. Keep unheard reasons blank.
 6,7,s01-P1f,own,0,,Private follow-up by missed component. Keep unheard reasons blank.
 6,7,s01-P1g,own,0,C,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P2,own,2,D,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P3a,own,2,I,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P3b,own,0,H,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P3c,own,0,F,Private follow-up by missed component. Keep unheard reasons blank.
-6,7,s01-P3d,own,0,G,Private follow-up by missed component. Keep unheard reasons blank.
+6,7,s01-P2,own,2,D,Hear open cart answers privately on day 7. Others sketch the action and effect during routines. Keep unheard reasons open.
+6,7,s01-P3a,own,2,I,Replay permission versus required privacy with invented icons in the shared two minutes.
+6,7,s01-P3b,own,0,H,Replay permission versus required privacy with invented icons in the shared two minutes.
+6,7,s01-P3c,own,0,F,Replay permission versus required privacy with invented icons in the shared two minutes.
+6,7,s01-P3d,own,0,G,Replay permission versus required privacy with invented icons in the shared two minutes.
 6,7,s01-P3e,own,0,G,Private follow-up by missed component. Keep unheard reasons blank.
+7,8,s02-X7a,own,5,A,"Three minutes to trace unseen steps, two to name. All retry. Leave unseen taps and unheard names open."
+7,8,s02-X7b,own,0,C,"Three minutes to trace unseen steps, two to name. All retry. Leave unseen taps and unheard names open."
+8,9,s02-X8a,own,5,A,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8b,own,0,A,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8c,own,0,N,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8d,own,0,A,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8e,own,0,I,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9a,own,5,G,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9b,own,0,F,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9c,own,0,H,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9d,own,0,H,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9e,own,0,I,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9f,own,0,J,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+10,11,s02-X10a,Warm-up,5,M,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10b,Warm-up,0,M,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10c,Warm-up,0,M,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10d,Warm-up,0,E,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10e,Warm-up,0,D,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10f,Warm-up,0,E,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10g,Warm-up,0,D,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+11,13,s02-X11a,repair and retry,0,A,Private day 11 reminder after interviews. Already retried in class on day 11.
+11,13,s02-X11b,repair and retry,0,A,Private day 11 reminder after interviews. Already retried in class on day 11.
+11,13,s02-X11c,repair and retry,0,O,Private day 11 reminder after interviews. Already retried in class on day 11.
+12,13,s02-E1a,repair and retry,15,A,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E1b,repair and retry,0,A,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E1c,repair and retry,0,A,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E1d,repair and retry,0,B,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E2a,repair and retry,0,D,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E2b,repair and retry,0,M,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E2c,repair and retry,0,M,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E2d,repair and retry,0,E,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E5,repair and retry,0,K,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E6,repair and retry,0,L,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E1e,repair and retry,0,C,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E3a,repair and retry,0,G,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E3b,repair and retry,0,F,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E3c,repair and retry,0,H,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E3d,repair and retry,0,H,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E4a,repair and retry,0,I,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+12,13,s02-E4b,repair and retry,0,J,"After interviews, four groups share six minutes of repair, seven for missed picture rows and two for missed names. Leave unheard speech blank."
+10,11,pattern retry,own,1,M,Flagged group checks outsider and size claim again.
+14,15,s03-X14a,own,5,F,"Signal replay 3, nose 2."
+14,15,s03-X14b,own,0,I,"Signal replay 3, nose 2."
+15,16,s03-X15a,own,5,A,"Band 2, pivot 3."
+15,16,s03-X15b,own,0,D,"Band 2, pivot 3."
+16,17,s03-X16a,own,5,A,Use the actual block choice. Share two minutes matching bends and three for a fixed pivot. All retry.
+16,17,s03-X16b,own,0,D,Use the actual block choice. Share two minutes matching bends and three for a fixed pivot. All retry.
+17,18,s03-X17a,own,5,C,"Retell 2, pivot 3."
+17,18,s03-X17b,own,0,D,"Retell 2, pivot 3."
+17,18,s03-X17c,own,0,D,"Retell 2, pivot 3."
+17,18,s03-X17d,own,0,D,"Retell 2, pivot 3."
+17,18,s03-X17e,own,0,D,"Retell 2, pivot 3."
+18,19,s03-X18a,own,5,E,Compare facing at the fork.
+18,19,s03-X18b,own,0,E,Compare facing at the fork.
+19,20,s03-X19a,own,5,I,"Last card 2, nearer goal 3."
+19,20,s03-X19b,own,0,J,"Last card 2, nearer goal 3."
+19,20,s03-X19c,own,0,J,"Last card 2, nearer goal 3."
+19,20,s03-X19d,own,0,H,"Last card 2, nearer goal 3."
+20,22,s03-X20a,repair,6,A,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20b,repair,0,C,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20c,repair,0,D,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20d,repair,0,E,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20e,repair,0,E,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20f,repair,0,H,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+21,22,s03-E1a,repair,0,A,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E1b,repair,0,C,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E2c,repair,0,D,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E2d,repair,0,C,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E2e,repair,0,C,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E2f,repair,0,D,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E3g,repair,0,E,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20. Compare facing with the prints before the next step."
+21,22,s03-E4h,repair,0,F,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E4i,repair,0,G,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20."
+21,22,s03-E4j,repair,0,F,"Finish ten private turns before feedback, or all twelve at tables four and five in minutes 2 to 10 after a short day 21. Share repair with day 20. Check meaning and action for the book bin separately."
+22,23,s03-P22-Xa,own,2,B,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xb,own,0,C,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xc,own,0,D,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xd,own,0,C,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xe,own,0,D,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xf,own,0,E,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xg,own,0,K,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xh,own,0,K,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+22,23,s03-P22-Xi,own,0,K,"Return privately together. Hall cues share 45 seconds for directions, 45 for parallel marks and private clarification, 30 for collection and logging. Leave uncertain readings open."
+23,24,s04-X23,own,5,D,"Two minutes checking marks and three pairing groups. Everyone retries, including those unheard."
+24,25,s04-X24,own,5,A,"Touch and sort sky features. Retry a countable question. Everyone retries, including those unheard."
+25,26,s04-X25,own,5,E,"Compare by rule for three minutes. Use trays and retry the show link for two. Everyone retries, including those unheard."
+26,28,s04-P26-1,repair,0,B,"Immediate day 26 feedback and retry in the exit block before cleanup. Return saved graphs privately after all day 28 interviews, in the shared six-minute repair."
+26,28,s04-X26,repair,0,D,"Immediate day 26 feedback and retry in the exit block before cleanup. Return saved graphs privately after all day 28 interviews, in the shared six-minute repair."
+27,28,s04-E2a,repair,0,B,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E2b,repair,0,D,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E2c,repair,0,D,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E3a,repair,0,D,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E4a,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E4b,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E4c,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E4d,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E5,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E6,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E7,repair,0,x,"After interviews, share six minutes of repair and ten for fresh tries. Read close, shelve and open aloud. Confirm meaning before assigning unit 3 K."
+27,28,s04-E8,repair,0,x,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E1,repair,6,A,"After interviews, share six minutes of repair and ten of retries. Save each flag question strip. Schedule unclear questions privately before reporting gains."
+27,28,s04-E3b,repair,0,E,"After all private turns close on day 28. Six minutes in parallel stations, then ten for fresh tries. Everyone retries, including those unheard."
+27,28,s04-E2g,repair,0,C,"After interviews, share six minutes of repair. Check five single pickups during the retry. Leave unseen pickups open. Judge grouping separately."
+23,24,s04-P23-5,own,0,x,Return both hall marks privately with day 23 feedback. A place alone leaves the instruction open. Use unit 3 K only for a correct reading paired with a conflicting action.
+23,24,s04-P23-6,own,0,x,Return both hall marks privately with day 23 feedback. A place alone leaves the instruction open. Use unit 3 K only for a correct reading paired with a conflicting action.
+28,29,s04-X28,own,1,D,Return the sealed rack choice and separate comparison during the first minute of tool introductions. Use support notes. Keep unclear flag questions open for scheduled private checks.
+29,30,s05-X29,own,5,A,"After the cook contrast everyone retries the park story, including unheard children. Look for the device indicated and a possible use by the worker."
+30,32,s05-X30a,repair,0,C,Immediate feedback for all in the final five minutes of day 30. Return saved strips privately in the day 32 C/D repair after all turns.
+30,32,s05-X30b,repair,0,D,Immediate feedback for all in the final five minutes of day 30. Return saved strips privately in the day 32 C/D repair after all turns.
+31,32,s05-E1a1,repair,2,A,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E1a2,repair,0,A,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E1a3,repair,0,A,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E1b,repair,0,B,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E2a1,repair,3,C,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E2a2,repair,0,C,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E2b,repair,0,D,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+28,29,s04-P28-X1,own,0,A,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision. Schedule private clarification before crediting unclear questions.
+28,29,s04-P28-X2,own,0,C,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X3,own,0,B,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X4,own,0,D,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X5,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X6,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X7,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X8,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X9,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X10,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X11,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X12,own,0,x,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.
+28,29,s04-P28-X13,own,0,E,Shared one-minute return during tool introductions. Return the saved retry privately with the rack decision.

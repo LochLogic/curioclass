@@ -16,7 +16,7 @@ Score the fresh work from days 75 to 77, outside lesson minutes. Award a point o
 | V | A call and mates explanation that uses six against three | End 2 | 0 or 1 | S or N |
 | V | A link to young that uses five against one from the separate record | End 3 | 0 or 1 | S or N |
 | V | Model arrows from each difference to its outcome that do not promise success | End 4 | 0 or 1 | S or N |
-| G | Links the two jobs: while one animal watches for danger, others can dig for food. | End 5 | 0 or 1 | S or N |
+| G | A food link: something the group does (looking for food together, digging, or a lookout watching while others dig) helps it get food. | End 5 | 0 or 1 | S or N |
 | G | A protection link supported by the call and the retreat | End 6 | 0 or 1 | S or N |
 | G | A cold wind link supported by the shared shelter | End 7 | 0 or 1 | S or N |
 | G | A comparison of the small group and its jobs with the larger colony | End 8 | 0 or 1 | S or N |

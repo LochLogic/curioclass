@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 The art show opened in an hour, and one frame still hung empty. Maya had promised to bring a picture of the oldest person on her street. She had spent the whole week trying to finish it.
 
 The trouble was that her neighbor never sat still. Each time Maya started drawing, he got up to fix something. On Monday he fixed a kitchen drawer. On Tuesday he carried a broken clock out to his bench.
@@ -29,6 +30,7 @@ Her teacher studied the drawings. "I think I know this person," she said.
 Maya spread the drawings on the floor. She moved them around until the hands were just below the glasses. Then she put the elbows on either side. It took both of them to lift the frame down from the wall.
 
 When her neighbor arrived, he stopped beside the picture and smiled. "I see you caught me at work," he said.
+<!-- reading-text:end -->
 
 ## Source
 

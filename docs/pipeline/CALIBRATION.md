@@ -1,5 +1,7 @@
 # Calibration before trust: testing the expert reader (pre-work P5d)
 
+> **Record, not current (2026-12-21):** calibration from before the lanes. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Written 2026-11-13 for docs/PRODUCTION-PATH.md P5d. There are no people reading yet, so the expert agent and Codex
 are the reviewers of every progression, frame, scope and sequence and unit. Before their reads are trusted, both
 read a small test set whose faults we already know, and we count what each catches and what each flags wrongly.

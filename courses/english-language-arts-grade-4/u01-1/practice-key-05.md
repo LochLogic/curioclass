@@ -45,17 +45,17 @@ Wrong: A person is beside the wheelbarrow. (O).
 
 ## s01-P4-8
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01, g4-u1-03; October 16, stanza 4; September 4, the second gate try; XXII, last stanza
 
-Prompt: Read tulip and rabbit. Mark syllables. Check the spelling of latch against the reference.
+Prompt: In October 16, find what Leila draws with a folded corner. In XXII, find the birds beside the wheelbarrow. Mark the syllables in both words. Then check your spelling of the loose gate part in September 4.
 
-Answer: tu/lip begins with an open syllable; rab/bit uses closed syllables. Compare latch letter by letter.
+Answer: la/bel begins with an open syllable; chick/ens has closed syllables. Compare latch letter by letter.
 
-Look for: tu/lip begins with an open syllable; rab/bit uses closed syllables. Compare latch letter by letter.
+Look for: la/bel begins with an open syllable; chick/ens has closed syllables. Compare latch letter by letter.
 
-Samples: tu/lip begins with an open syllable; rab/bit uses closed syllables. Compare latch letter by letter. | tu uses a short u; rabbit has one syllable.
+Samples: la/bel; chick/ens; latch | lab/el, said with a short a; chick.
 
-Wrong: tu uses a short u; rabbit has one syllable. (H).
+Wrong: lab/el, said with a short a; chick. (H).
 
 ## s01-P4-9
 

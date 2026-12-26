@@ -10,7 +10,7 @@ credit: Curio Class original work, CC BY 4.0. Historical summaries credited belo
 Each panel names the question it serves. M2, M3, M4, M5 and M6 are printed on the day 25 student page (d025.md) beside their questions; children read them.
 You may read a printed panel aloud as an option, word for word as printed, without supplying the answer.
 Read the spoken panels (M1, the M2 lead-in, M7 and M8) within their question's allocation.
-Read A and B first, within five minutes. The source sheet credits them.
+Read A (at the foot of Side 1) and B (at the top of Side 2) first, within five minutes. The source sheet credits them.
 Q1 four minutes; Q2 four; Q3 four; Q4 three; Q5 two; Q6 three; Q7 three; Q8 six; Q9 one.
 
 **M1, spoken, with Q1a (question 1).** Virginia passed a maternal-status law in 1662 and a baptism-status law in 1667.
@@ -25,7 +25,7 @@ Printed beside question 3 (Q1c): "1703: 42 percent of New York City households e
 
 **M4, printed with Q4 (questions 9 and 10).** The made-up Mara record.
 
-**M5, the work panel, printed at the top of Side 2 for Q5 and Q8b (questions 11 and 17).** "Thomas Fell's 1770 tailoring notice seeks two skilled enslaved men. Their wages went to their enslavers."
+**M5, the work panel, printed near the top of Side 2 for Q5 and Q8b (questions 11 and 17).** "Thomas Fell's 1770 tailoring notice seeks two skilled enslaved men. Their wages went to their enslavers."
 Do not explain its legal effect for students.
 
 **M6, printed beside Q6a (question 12), headed "made-up records".** "A service term ended. A grant frees someone now. A court declares someone free. Lawmakers have an unanswered petition."

@@ -1,0 +1,8 @@
+STATUS: PASS
+RIPPLE: none
+
+Read the section and unit diffs and changed lines. Exit 60's stem and key agree. The record.md look-fors for E1c, E1d, E2a, E3a, E3c and E4a match the item rows. Copying the lesson's own question is refused.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-4:4.1": {"courses/social-studies-grade-4/u04-1/exit-60.md": "ad6ce3ce7064d930", "courses/social-studies-grade-4/u04-1/exit-61.md": "e94d20e792dc631c", "courses/social-studies-grade-4/u04-1/exit-62.md": "41c0e1c0c2c56314", "courses/social-studies-grade-4/u04-1/exit-63.md": "c8631b69157ed72b", "courses/social-studies-grade-4/u04-1/family.md": "84fc8250d858662d", "courses/social-studies-grade-4/u04-1/living-peoples.md": "95c802530ed66841", "courses/social-studies-grade-4/u04-1/opener.md": "3395955b90e62b51", "courses/social-studies-grade-4/u04-1/practice-60.md": "310bad32470f2643", "courses/social-studies-grade-4/u04-1/practice-61.md": "122be50f14a9c399", "courses/social-studies-grade-4/u04-1/practice-62.md": "891c35cb9aab9c87", "courses/social-studies-grade-4/u04-1/practice-63.md": "bd3febd675e99da0", "courses/social-studies-grade-4/u04-1/question-board.md": "81969654055a3f5c", "courses/social-studies-grade-4/u04-1/record.md": "374dc50f68e4bb5d", "courses/social-studies-grade-4/u04-1/source-decisions.md": "0b068adf8f47a8e0", "courses/social-studies-grade-4/u04-1/source-log.md": "385b566448727afc", "courses/social-studies-grade-4/u04-1/teacher-key.md": "e67385ae5554acfa", "courses/social-studies-grade-4/u04-1/voyage-accounts.md": "137c390495115279", "courses/social-studies-grade-4/u04-1/voyage-map.md": "a425aa83e67f0a66", "docs/courses/social-studies-grade-4/u04-1.md": "d7cc5bb237fce0e1"}} -->

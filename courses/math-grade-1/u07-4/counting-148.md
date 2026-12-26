@@ -22,7 +22,7 @@ Write the numbers from 106 to 111.
 
 How many squares? Write the number.
 
-<pre style="font: 13pt/1.3 monospace;">▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯
+<pre style="font: 11pt/1.4 monospace;">▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯
 ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯
 ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯▯▯▯▯
 

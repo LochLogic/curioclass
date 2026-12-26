@@ -1,0 +1,11 @@
+---
+piece: blank
+course: math-grade-4
+unit: 9.3
+version: draft, not yet taught
+credit: ours
+teacher_note: For the teacher, day 138. One copy, on card if you have it. Keep both pieces for day 139.
+---
+# Paper Angles
+
+<div style="font-size:13pt;line-height:1.25"><p style="margin:.03in 0 .03in;">Cut out both pieces on the lines. The two straight sides of each piece are the rays. The dot is the vertex.</p><div style="margin:.15in 0 .3in"><svg role="img" aria-label="A paper angle of 45 degrees to cut out." width="15.34cm" height="10.95cm" viewBox="0 0 15.34 10.95" style="flex:none;display:block" xmlns="http://www.w3.org/2000/svg"><line x1="0.220" y1="10.727" x2="15.220" y2="10.727" stroke="#000" stroke-width="0.05"/><line x1="0.220" y1="10.727" x2="10.827" y2="0.120" stroke="#000" stroke-width="0.05"/><polyline points="15.220,10.727 15.199,9.942 15.138,9.159 15.035,8.380 14.892,7.608 14.709,6.844 14.486,6.091 14.224,5.351 13.923,4.626 13.585,3.917 13.210,3.227 12.800,2.557 12.355,1.910 11.877,1.287 11.367,0.690 10.827,0.120" fill="none" stroke="#000" stroke-width="0.05"/><text transform="translate(8.535 7.282)" y="0.468" font-size="1.3" text-anchor="middle" font-family="sans-serif">45°</text><circle cx="0.220" cy="10.727" r="0.1" fill="#000"/><text transform="translate(2.622 9.732)" y="0.151" font-size="0.42" text-anchor="middle" font-family="sans-serif">vertex</text></svg></div><svg role="img" aria-label="A paper angle of 35 degrees to cut out." width="15.34cm" height="8.94cm" viewBox="0 0 15.34 8.94" style="flex:none;display:block" xmlns="http://www.w3.org/2000/svg"><line x1="0.220" y1="8.724" x2="15.220" y2="8.724" stroke="#000" stroke-width="0.05"/><line x1="0.220" y1="8.724" x2="12.507" y2="0.120" stroke="#000" stroke-width="0.05"/><polyline points="15.220,8.724 15.197,7.891 15.128,7.061 15.012,6.236 14.851,5.419 14.645,4.612 14.395,3.818 14.101,3.038 13.764,2.277 13.385,1.535 12.966,0.815 12.507,0.120" fill="none" stroke="#000" stroke-width="0.05"/><text transform="translate(8.803 6.017)" y="0.468" font-size="1.3" text-anchor="middle" font-family="sans-serif">35°</text><circle cx="0.220" cy="8.724" r="0.1" fill="#000"/><text transform="translate(2.700 7.942)" y="0.151" font-size="0.42" text-anchor="middle" font-family="sans-serif">vertex</text></svg></div>

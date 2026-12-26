@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: C
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Days 158 to 160 check cards (teacher only, unseen until the day)
 
@@ -33,8 +34,8 @@ The excerpt read aloud and reread, and the sentence for the sense check, for eac
 ## Day 158, set A
 
 - Long and short vowels: clamp, drake, plank, flute, prize.
-- Additional vowel teams: sprawl, thaw, gauze, jaunt, spawn.
-- Two-syllable words with a long vowel: tadpole, inflate, remote, stampede, decade.
+- Additional vowel teams: sprawl, flaunt, gauze, jaunt, spawn.
+- Two-syllable words with a long vowel: tadpole, invade, remote, stampede, decade.
 - Prefixes: detach, disband, inform, imprint, inland.
 - Endings: hurries, fairies, worries, trimmed, skidding.
 - Patterns that do not always sound the same: threat, breast, flood, blood, tough.
@@ -45,25 +46,25 @@ The excerpt read aloud and reread, and the sentence for the sense check, for eac
 ## Day 159, set B
 
 - Long and short vowels: blimp, stake, robe, frisk, drive.
-- Additional vowel teams: squawk, bawl, lawful, flawed, awning.
+- Additional vowel teams: squawk, bawl, lawful, scrawl, awning.
 - Two-syllable words with a long vowel: inhale, decline, deny, decay, debate.
-- Prefixes: disgust, discount, disobey, inject, inspect.
-- Endings: patted, sobbing, spies, gloomy, lumpy.
+- Prefixes: disgust, discount, disown, inject, inspect.
+- Endings: dimmed, sobbing, spies, gloomy, lumpy.
 - Patterns that do not always sound the same: pleasant, treasure, hoof, hood, dough.
 - Words with an unusual part: laughter, guy, choir, gauge, sword.
 
-**Narrative prompt card, a new school situation.** "The lights go out in your classroom for a few minutes. Write what happens, with what you do, what you think and feel, and how it ends. You may draw first."
+**Narrative prompt card, a new school situation.** "The lights go out in your classroom for a few minutes. Write what happens, with what you do, what you think and feel, and how it ends. Use time words. You may draw first."
 
 ## Day 160 retry cards (new, kept unseen until the retry)
 
 Use the day 160 key. Give every child one private Topic card and one private Foundations reading or word card. Give all three builds to everyone. Copy only the passage, word list, fact strips or comparison texts for the child. Keep directions and tile words private.
 
-- Reading card: "Dru and Fenn packed the paddles in the shed. They checked each strap twice. Then they carried the boat down to the lake."
+- Reading card: "Dru and Fenn packed the oars in the shed. They checked each strap twice. Then they carried the boat down to the lake."
 - R4, prefixes: unfair, rewrap, imprison, deplane, inbox.
-- R5, words with two parts: vacate, bagpipe, concave, compete. Record each of these four words separately.
+- R5, words with two parts: vacate, bagpipe, concave, compete, explode. Record each of these five words separately.
 - Tile words, said once each: spool, bloat, wispy.
-- Choice card, read aloud twice: "Choice: put a pencil jar at each table. A: A jar at each table saves a long walk. B: The jar has a blue lid." Two fact strips.
-- Two cards for comparing. Card U: "Beans grow in the school bed. They need sun and water." Card V: "Herbs grow in a window box. They need sun and a little water."
+- Choice card, read aloud twice: "Choice: put a pencil jar at each table. A: The jar has a blue lid. B: A jar at each table saves a long walk." Two fact strips.
+- Two cards for comparing. Card U: "Beans grow in the school bed. They need sun and water." Card V: "Radishes grow in a clay pot. They need sun and a little water."
 
 **Teacher prompts.** For the choice read twice and show both strips. Say "Say one sentence with an opinion, a link word and the fact that helps." Show U and V together for comparison. Say "Say one thing both cards share and one thing that is different." For the reading card say "Read it to me so it sounds like talking, then tell me what they did last." For R4 or R5 say "Read each word." Lay out letter tiles. Say each word once and have the child build it.
 

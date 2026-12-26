@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.8
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Cycle 17 sample for day 108, teacher copy
 

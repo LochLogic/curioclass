@@ -1,0 +1,17 @@
+STATUS: PASS
+RIPPLE: none
+Nodes read: section:english-language-arts-grade-5:2.1 day:english-language-arts-grade-5:42 day:english-language-arts-grade-5:43 day:english-language-arts-grade-5:44 day:english-language-arts-grade-5:45 day:english-language-arts-grade-5:46 day:english-language-arts-grade-5:47
+
+Read the pack, the six day pages, section plan u02-1 and packets of A Year Above the Forest Floor. Sound as found. Every ticket and cue word is in the paragraph the page opens: uncertain, interrupted, overlapping, available, unanswered, simplified; interaction, upward, return, biodiversity, readable, formed. Keys for division and meaning are right. No opened paragraph shows a dictated word. Day 46 spelling key now reads structure, formation, which is what the page dictates. The line that taught the ask is the Skills routine in each day's Together: Word study (circle the part, tap syllables, tell what it means).
+
+| file:line or item | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| d042.md, teacher page | SOFT | "Species uncertain" is said in class the same day as the ticket word uncertain. The word is heard, not divided or explained. | none needed |
+
+Counts: 0 FIRM, 1 SOFT.
+CSV changes for the lead: none
+Fixed and re-checked: none
+Checked / not checked: Checked: words, keys, wrongs, opened paragraphs, home routes, days.csv Read notes 42 to 47. Not checked: the site build, the gate, page fit, unchanged days beyond the lines the changes touch.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-5:2.1": {"courses/english-language-arts-grade-5/u02-1/dictation-45.md": "36c71fb7de698e9e", "courses/english-language-arts-grade-5/u02-1/family.md": "038cd43e4c52df3b", "courses/english-language-arts-grade-5/u02-1/forest-feeding-links.md": "1f344a318a05a2af", "courses/english-language-arts-grade-5/u02-1/forest-layers.md": "0eaf812b0671cd77", "courses/english-language-arts-grade-5/u02-1/opener.md": "f56ccb9f18673a4c", "courses/english-language-arts-grade-5/u02-1/record.md": "483939b24e88df2b", "courses/english-language-arts-grade-5/u02-1/sentence-card-45-reserve.md": "5d42af3387963e79", "courses/english-language-arts-grade-5/u02-1/sentence-card-45.md": "69420bc130fb8308", "courses/english-language-arts-grade-5/u02-1/source-notes.md": "20412a00fcd158a7", "courses/english-language-arts-grade-5/u02-1/visit-record.md": "c88626802dbe5790", "courses/english-language-arts-grade-5/u02-1/word-card-45-reserve.md": "73edabfb3817a012", "courses/english-language-arts-grade-5/u02-1/word-card-45.md": "260c241ea30ca705", "courses/english-language-arts-grade-5/u02-1/word-strategy-45.md": "febbbfb3de8100eb", "docs/courses/english-language-arts-grade-5/u02-1.md": "e0cce641230f1c36"}, "day:english-language-arts-grade-5:42": {"courses/english-language-arts-grade-5/u02-1/d042.md": "70e5abff9895a557"}, "day:english-language-arts-grade-5:43": {"courses/english-language-arts-grade-5/u02-1/d043.md": "6fecd90aa62a1192"}, "day:english-language-arts-grade-5:44": {"courses/english-language-arts-grade-5/u02-1/d044.md": "6ea30da406e53fa5"}, "day:english-language-arts-grade-5:45": {"courses/english-language-arts-grade-5/u02-1/d045.md": "d019f1e84d26afad"}, "day:english-language-arts-grade-5:46": {"courses/english-language-arts-grade-5/u02-1/d046.md": "a59f61fe9ba9b9e2"}, "day:english-language-arts-grade-5:47": {"courses/english-language-arts-grade-5/u02-1/d047.md": "b82e1f2dfd29318a"}} -->

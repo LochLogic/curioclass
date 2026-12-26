@@ -20,11 +20,11 @@ Display the choices without names. Give each group only its lines. The teacher t
 
 **c2-P159-2v2.** Card, from New Well, Shared Work, page 7. Mr. Kioko says: "The sand holds a lot ... But it is not endless. What if a few families took all they wanted today? How much would be left for the last family on the list?" Ask: Say the lesson.
 
-**c2-P159-6.** Card: Dad said, "Let us break the ice." Ask: Write what it means.
+**c2-P159-6.** Card: At a new club, nobody talked. Dad said, "Let us break the ice." Ask: Write what it means.
 
 ### Group 2
 
-**c2-P159-4v2.** Card, from New Well, Shared Work, page 5: "That is not fair," Mutheu whispered. ... But the narrator thinks the plan was fair. Ask: Say who thinks the plan is fair.
+**c2-P159-4v2.** Card, from New Well, Shared Work, page 5. It says: "That is not fair," Mutheu whispered. Later it says: "To me, the plan was fair." Ask: Say who thinks the plan is fair, and who does not.
 
 **c2-P159-5v2.** Card, from The Courtyard Club, chapter 1 of each book. Book 1: Ms. Alvarez asks the club to plan "a reading corner for our classroom." Book 2: Ms. Alvarez asks Ada to draw a plan "for the courtyard." Ask: Circle what is the same. Underline what is different.
 

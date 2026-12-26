@@ -30,7 +30,7 @@ Shape: Evaluate three exposures, including a color-only competitor.
 
 Answer: The near and far fossils in the same order support a tentative match. The other exposure shares only colors. Its different order and missing rooted plants do not support a match.
 
-Look-fors: N, 2 points: one for the near and far match linked to ordered fossils, kept tentative; one for rejecting the color-only match.
+Look-fors: N, 2 points: one for the near and far match linked to ordered fossils; one for rejecting the color-only match.
 
 Meets: The near and far layers probably match because their fossils are in the same order. The other one shares only colors. | Does not meet: Matching color alone proves a match. (error G).
 

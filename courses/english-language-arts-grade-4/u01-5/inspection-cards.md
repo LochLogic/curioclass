@@ -21,9 +21,10 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-Which sentence closes its quotation?
-A. The reader said, "I see red.
-B. The reader said, "I see red."
+Look at the start of XXII. Which sentence copies its words and closes the quotation?
+A. The poem begins, "so much depends.
+B. The poem begins, "so much depends."
+C. The poem begins, "so much rains."
 
 Response: ________________________________________
 
@@ -31,9 +32,10 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-Choose the correctly capitalized sentence.
-A. mina reads a poem.
-B. Mina reads a poem.
+Read stanza 1 of November 3. Choose the true sentence with correct capitals.
+A. mina thinks the rider is tired.
+B. Mina thinks the rider is tired.
+C. Omar thinks the rider is tired.
 
 Response: ________________________________________
 
@@ -55,9 +57,10 @@ Read the faulty essay sheet. Circle the opening word that hides its subject.
 
 Response: ________________________________________
 
-Choose the complete thought.
-A. While the reader waits.
-B. While the reader waits, the clock ticks.
+Read November 1. Choose the true, complete thought.
+A. While Grandma waited on the bench.
+B. While Grandma waited, Ben looked at clocks.
+C. While Grandma waited, Ben sorted coats.
 
 Response: ________________________________________
 

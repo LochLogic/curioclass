@@ -13,9 +13,11 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s01-X12a and s01-X12b,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 13,14,s01-X13a and s01-X13b and s01-X13c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 14,15,s01-X14a and s01-X14b and s01-X14c,Partners,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+15,16,s01-M,warm-up,5,,First 15 privately. Continue use coaching for five minutes in Together.
 16,17,s01-X16a and s01-X16b and s01-X16c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 17,18,s01-X17,Return,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 18,19,s01-X18,Together,2,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+18,19,s01-M,warm-up,5,,Remaining 15. Finish probes before feedback. Continue in Together with part feedback.
 19,20,s01-X19a and s01-X19b and s01-X19c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 20,21,s01-X20,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 21,22,s01-X21a and s01-X21b and s01-X21c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
@@ -25,9 +27,205 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s01-X25a and s01-X25b and s01-X25c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 26,27,s01-X26a and s01-X26b,own,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 27,30,s01-X27,Guided,1,,Return E27 in the final round on 27. Revisit the recorded clue privately in the first minute of guided practice with a familiar toy.
-30,31,s01-R30a and s01-R30b and s01-R30c and s01-R30d and s01-R30e and s01-R30f and s01-R30g and s01-R30h,warm-up,1,,Return the retry in cleanup on 30. Give a private reminder of the observed form during the opening say-back gesture on 31. No inferred marks.
-15,16,s01-M,warm-up,5,,First 15 privately. Continue use coaching for five minutes in Together.
-18,19,s01-M,warm-up,5,,Remaining 15. Finish probes before feedback. Continue in Together with part feedback.
 28,29,bookend draft,Set-up,2,,Private written feedback on bookend draft before independent revision. Withhold facts and all linked scores until all T turns finish.
 28,30,s01-I1a and s01-I1b and s01-I1c and s01-I3 and s01-I2a and s01-I2b and s01-T and s01-Tb,Groups,2,,All three talk rosters and listening forms. Return privately.
 29,30,s01-W,Groups,1,,Return final page privately with one focus.
+30,31,s01-R30a and s01-R30b and s01-R30c and s01-R30d and s01-R30e and s01-R30f and s01-R30g and s01-R30h,warm-up,1,,Return the retry in cleanup on 30. Give a private reminder of the observed form during the opening say-back gesture on 31. No inferred marks.
+31,32,s02-X31,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+32,33,s02-X32a and s02-X32b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+33,34,s02-X33a and s02-X33b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+34,35,s02-X34,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+35,36,s02-X35,warm-up,5,,Private return after both turns. One common retry. All respond on paper.
+36,37,s02-X36a and s02-X36b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+37,38,s02-X37,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+38,39,s02-X38a and s02-X38b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+39,40,s02-X39,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+40,41,s02-X40,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+41,42,s02-X41a and s02-X41b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+42,43,s02-X42,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+43,44,s02-X43,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+44,45,s02-X44,warm-up,5,,Private return after both turns. One common retry. All respond on paper.
+45,46,s02-X45,Further,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+46,47,s02-M,warm-up,5,,First 15. Continue for five minutes in Together using different practice pictures.
+47,48,s02-X47,own,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+47,48,s02-M,warm-up,5,,Second 15. Return privately.
+48,49,s02-X48,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+49,50,s02-X49a and s02-X49b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+50,51,s02-X50,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+51,52,s02-X51,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+52,53,s02-X52,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+53,54,s02-X53,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+54,55,s02-X54,warm-up,5,,Private return after both turns. One common retry. All respond on paper.
+55,56,s02-X55,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+56,57,s02-X56,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+57,58,s02-X57,own,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+58,61,s02-X58,Guided,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+59,60,weather draft,Feedback,4,,Read written cues privately before independent revision. No feedback on T or S.
+59,61,s02-I1a and s02-I1b and s02-I1c and s02-I2 and s02-I3 and s02-I4 and s02-T and s02-S and s02-Sb,Return,2,,All three rosters after visits.
+60,61,s02-W,Return,1,,Revised pages privately.
+61,80,s02-R61,Partners: Partner page repair,8,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+62,63,s03-X62,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+63,64,s03-X63,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+64,65,s03-X64,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+65,66,s03-X65,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+66,67,s03-X66,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+67,68,s03-X67a and s03-X67b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+68,69,s03-X68a and s03-X68b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+69,70,s03-X69,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+70,71,s03-X70,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+71,72,s03-X71a and s03-X71b and s03-X71c,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+72,73,s03-X72a and s03-X72b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+73,74,s03-X73 and s03-AltX73,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+74,75,s03-X74a and s03-X74b and s03-AltX74a and s03-AltX74b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+75,76,s03-X75a and s03-X75b and s03-X75c and s03-AltX75a and s03-AltX75b and s03-AltX75c,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+76,77,s03-X76 and s03-AltX76,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+77,78,s03-X77a and s03-X77b and s03-AltX77a and s03-AltX77b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+78,79,s03-X78a and s03-X78b and s03-AltX78a and s03-AltX78b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+79,80,s03-X79,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+80,81,s03-X80a and s03-X80b and s03-AltX80a and s03-AltX80b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+81,82,s03-X81a and s03-X81b and s03-AltX81a and s03-AltX81b,own,5,,Every child follows private written cues alone during five available minutes. Live follow-up on 85.
+82,85,s03-X82a and s03-X82b,repair,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+83,84,report draft,self-check,5,,Private written feedback after both oral tasks. Revise before scoring.
+83,85,s03-I1 and s03-I2 and s03-I3 and s03-T and s03-N and s03-AltI1 and s03-AltI2 and s03-AltI3 and s03-AltT,sort,1,,Return all rosters privately. Use only assigned route.
+84,85,s03-Wa and s03-Wb and s03-Wc and s03-Wd and s03-AltWa and s03-AltWb and s03-AltWc and s03-AltWd and s03-We and s03-Wf,sort,1,,Return all rosters privately. Use only assigned route.
+85,113,s03-R85 s03-R85b,Groups: Return and sort,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+86,87,sealed map folders,Set-up,1,,Return closed folders. No clues before outstanding visits.
+86,88,sC-86a sC-86b sC-86c sC-86d sC-86e sC-86f sC-86i sC-86n,Return,1,,Private picture feedback after final visits. Include map and listening evidence.
+87,88,sC-87i sC-87n,Return,1,,"Return the route heard, privately, after any remaining visits."
+88,89,sC-88a sC-88b sC-88i sC-88o sC-88t sC-88n,Warm-up,1,,Return private picture reminders during the wagon recall. Only observed turns have feedback. Others silently recall their own retry.
+89,90,s04-X89a s04-X89b,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+90,91,s04-X90a s04-X90b,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+91,92,s04-X91,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+92,93,s04-X92,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+93,94,s04-X93,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+94,95,s04-X94a s04-X94b,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+95,96,s04-X95,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+96,97,s04-X96,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+97,98,s04-X97,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+98,99,s04-X98,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+99,100,s04-X99,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+100,101,s04-X100,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+101,102,s04-X101,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+102,103,s04-X102,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+103,104,s04-X103a s04-X103b,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+104,105,s04-X104a s04-X104b s04-X104c s04-X104d,Warm-up,5,,Written cue and oral revision. All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+105,106,s04-X105,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+106,107,s04-X106a s04-X106b,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+107,108,s04-X107a s04-X107b s04-X107c,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+108,109,s04-X108a s04-X108b s04-X108c,Warm-up,5,,Written cue and oral revision. All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+109,110,s04-X109,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+110,113,s04-X110,repair,5,,Immediate second telling on 110. Revisit missing results with the results group. Include outstanding day 109 reasons in parallel.
+111,112,bench draft,self-check,5,,Private written clarity cue before revision. Withhold answers and conference comments.
+111,113,s04-I1 s04-I2a s04-I2b s04-T s04-J,repair,1,,Return private cues at group change after all visits. Include early and late rosters.
+112,113,s04-Wa s04-Wb s04-Wc s04-Wd,repair,1,,Return revised drafts with private feedback.
+114,115,s05-X114,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+115,116,s05-X115,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+116,117,s05-X116,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+117,118,s05-X117,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+118,119,s05-X118,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+119,120,s05-X119,own,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+120,121,s05-X120,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+121,122,s05-X121,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+122,123,s05-X122,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+123,124,s05-X123,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+124,125,s05-X124,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+125,126,s05-X125,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+126,127,s05-X126,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+127,128,s05-X127,own,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+128,129,s05-X128,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+129,130,s05-X129,Warm-up,5,,Return comments privately. Children keep pages.
+130,131,s05-X130,Warm-up,5,,"Private cue after linked responses. Everyone retries, including unheard speakers. Rotate observations."
+131,132,s05-X131,own,5,,Prepared cues during visits. Check first in closing retry. Carry unresolved needs to 135.
+132,135,s05-X132,sort,1,,Private return after all visits. After the two-minute echo on 132 revisit remaining reasons in the vote group.
+133,135,s05-I1 s05-I2 s05-I3a s05-I4a,sort,1,,"Private return after all visits. Include all rosters, even early visits."
+134,135,s05-I3b s05-I4b,sort,1,,"Private return after all visits. Include all rosters, even early visits."
+136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
+138,139,sC-138a sC-138b sC-138c sC-138d sC-138n,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+139,140,s06-X139,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+140,141,s06-X140,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+141,142,s06-X141,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+142,143,s06-X142,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+143,144,s06-X143,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+144,145,s06-X144,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+145,146,s06-X145,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+146,147,s06-X146,own,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+147,148,s06-X147,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+148,149,s06-X148,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+149,150,s06-X149,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+150,151,s06-X150,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+151,152,s06-X151,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+152,153,s06-X152,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+153,154,s06-X153,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+154,155,s06-X154,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+155,156,s06-X155,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+156,157,s06-X156,own,5,,"Prepared cue before visits. Independent retry, sample first at close. Revisit outstanding needs on 160."
+157,160,s06-X157,repair,5,,First comparison group after the paired retry on 157. Include all remaining naming or direction needs.
+158,159,sort draft,Set-up,2,,Return sort draft with private written feedback. Revise independently before scoring. Hold oral feedback.
+158,160,s06-I1a s06-I1b s06-I1c s06-I1d s06-I2 s06-I3a s06-I4a,sort,2,,"Return choices, revised page and both early talk rosters privately after all visits."
+159,160,s06-I3b s06-I4b,sort,1,,Return last roster privately. Respond by priority in groups.
+160,162,s06-R160a s06-R160b s06-R160c s06-R160d,Warm-up: Return,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+161,162,s07-X161,own,5,,Fold the name and detail contrast into retrieval. Give the private E161 cue during independent drawing. Check the new feature as each child places a word.
+162,163,s07-X162,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+163,164,s07-X163,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+164,165,s07-X164,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+165,166,s07-X165,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+166,167,s07-X166,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+167,168,s07-X167,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+168,169,s07-X168,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+169,170,s07-X169,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+170,171,s07-X170,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+171,172,s07-X171,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+172,173,s07-X172,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+173,174,s07-X173,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+174,175,s07-X174,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+175,176,s07-X175,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+176,177,s07-X176,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+177,178,s07-X177,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+178,179,s07-X178,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+179,180,s07-X179,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+180,181,s07-X180,Warm-up,1,,Private cue at opening. Retry in solo time and revisit remaining needs in workshops on 184.
+181,184,s07-X181,own,5,,Last workshop. Contrast placing with using. Include the unheard pairs.
+182,184,s07-I1 s07-I2 s07-I3 s07-I4 s07-I5 s07-I6,sort,2,,Return marked pages and early visit records privately after every visit ends.
+183,184,s07-I4b s07-I5b s07-I6b,sort,1,,Return final visit records in the same private sort.
+184,205,s07-R184a s07-R184b s07-R184c s07-R184d s07-R184e s07-R184f,Set-up: Return,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+185,186,s08-X185,Together,4,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Restore the farewell during retrieval.
+186,187,s08-X186a s08-X186b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Invite the missing step.
+187,188,s08-X187a s08-X187b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Order the cape and invite more.
+188,189,s08-X188a s08-X188b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Name Ana backstage.
+189,190,s08-X189,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Check the supported detail.
+190,191,s08-X190a,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Place two actions.
+190,191,s08-X190b,own,5,L,Small group with individual retry. Compare go and went.
+191,192,s08-X191,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Contrast now and yesterday.
+192,193,s08-X192,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Restore the time flags.
+193,194,s08-X193a s08-X193b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Restore the gap in the game.
+194,195,s08-X194,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Explain the empty stage.
+195,196,s08-X195a,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Compare action and thought.
+195,196,s08-X195b,own,5,K,Small group with individual retry. Verify a heard action.
+196,197,s08-X196,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Supply a place.
+196,197,closing from s08-X196,own,5,D,Small group with individual retry. Continue beyond the last action.
+197,198,s08-X197,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Test the cape lesson.
+198,199,s08-X198,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Return sketches and continue past the fix.
+199,200,s08-X199,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Return trip drafts and add a link.
+200,201,s08-X200a s08-X200b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Name the speaker and listener benefit.
+201,202,s08-X201a s08-X201b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Distinguish a conclusion from a move.
+202,203,s08-X202,Warm-up,1,,"Preplace face down. Thirty seconds for private return and event pointing, then thirty for the shared signal."
+202,206,island follow-up,Closing,1,C,Check the island link in the closing group.
+203,206,s08-X203a,Closing,5,D,Include unheard pairs. Retry beyond the last action.
+203,206,s08-X203b,Sequence,5,E,Include unheard pairs. Restore time words.
+204,205,story draft,Revision,5,,Preplace each story draft face down with written feedback in the return folder. Open privately at setup. Use this protected slot to read the cue again and revise before scoring.
+204,206,s08-I1 s08-I2 s08-I3 s08-I4 s08-I5 s08-I6,sort,2,,"Return revised story and all listening and visit feedback privately, including the first ten from 203 and last ten from 205."
+205,206,s08-I3b s08-I5b s08-I6b,sort,1,,Return the final ten visit records in the same private sort.
+206,225,s08-R206a s08-R206b s08-R206c s08-R206d s08-R206e,Set-up: Return,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
+248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+296,298,sC-296a sC-296b sC-296c sC-296d sC-296w sC-296t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+297,298,sC-297t,Return,1,,Return second visit feedback privately. Mark only observed features.
+298,299,sC-298a sC-298b sC-298c sC-298d sC-298e sC-298f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+401,403,sC-401a sC-401b sC-401c sC-401w sC-401t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+402,403,sC-402t,Return,1,,Return second visit feedback privately. Mark only observed features.
+403,404,sC-403a sC-403b sC-403c sC-403d sC-403e sC-403f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+453,455,sC-453a sC-453b sC-453c sC-453d sC-453w sC-453t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+454,455,sC-454t,Return,1,,Return second visit feedback privately. Mark only observed features.
+455,456,sC-455a sC-455b sC-455c sC-455d sC-455e sC-455f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.

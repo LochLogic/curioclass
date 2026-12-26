@@ -4,7 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Before copying, draw an arrow from the sun to the moon in one box and a lamp inside the moon in the other. Fold the bottom strip behind the card. Keep it hidden until the child has written the corrected name. Use the My arrow box on the day page for the drawing.
+teacher_note: Before copying, draw a lamp inside the moon in the first box and an arrow from the sun to the moon in the second. Fold the bottom strip behind the card. Keep it hidden until the child has written the corrected name. Use the My arrow box on the day page for the drawing.
 ---
 # My edits
 

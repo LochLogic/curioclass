@@ -19,6 +19,6 @@ Model the pulse-check over clothing. Count silently during ten seconds at rest a
 
 ## Give one cue at a time
 
-Read all pictures aloud. Accept signs and home languages. Bring back the kick card and tap card from Unit 4 and the paddle card from Unit 5. Watch from the side. Notice what happens just after contact. Keep a first record before offering help. Tick one box on the folded slip, say what to try and watch again. On the calendar day mark each idea separately. Keep all slips closed between turns. Put pictures away before every exit and throughout days 133 and 134.
+Read all pictures aloud. Accept signs and home languages. Bring back the kick card and tap card from Unit 4 and the paddle card from Unit 5. Watch from the side. Notice what happens just after contact. Keep a first record before offering help. Tick one box on the folded slip, say what to try and watch again. On the foot day mark Step and Taps separately. On the calendar day mark each idea separately. Keep all slips closed between turns. Put pictures away before every exit and throughout days 133 and 134.
 
 Keep counts, drawings and effort choices private and ungraded. No comparisons, penalty exercise or public picks. Allow a reset as a cue watcher. Name the school counselor. If a child shares harm, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.

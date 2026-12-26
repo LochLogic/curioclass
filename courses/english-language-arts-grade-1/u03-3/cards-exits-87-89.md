@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.3
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and key, days 87 to 89
 
@@ -17,9 +18,9 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 88
 
-**s03-X88a** This card is invented for practice. Show the card and read it aloud: "Lea waited by the window. A bird took a sip from a puddle and tipped its head up." Show three pictures: a bird at a puddle, a bird flying away, a cat. Say: "Point to the picture that goes with a question you could ask a partner about what Lea saw." Every child marks the choice independently.
+**s03-X88a** This card is invented for practice. Show the card and read it aloud: "Lea waited by the window. A bird took a sip from a puddle and tipped its head up." Show three pictures: a cat, a bird flying away, a bird at a puddle. Say: "Point to the picture that goes with a question you could ask a partner about what Lea saw." Every child marks the choice independently.
 
-**s03-X88b** This card is invented for practice. The same card stays in view. Say: "A partner asks, 'What did the bird do?' Answer from the card." Every child answers independently. Have each child sketch both actions in order.
+**s03-X88b** This card is invented for practice. The same card stays in view. Say: "A partner asks, 'What did the bird do?' Tell both things it did, from the card." Every child answers independently. Have each child sketch both actions in order.
 
 ## Day 89
 

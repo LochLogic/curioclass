@@ -50,6 +50,8 @@ Why: ______ Use the words balanced or unbalanced and a number from your table.
 
 Keep the original numbers when you revise. Write changes in a second color.
 
+Before the exit ticket on day 7, turn your team plan and your record face down.
+
 ## Look-for checklist (the teacher fills it before day 8)
 
 A tick for each look-for shown, a blank for not yet, one question stamped, about 1 minute a child. No score.

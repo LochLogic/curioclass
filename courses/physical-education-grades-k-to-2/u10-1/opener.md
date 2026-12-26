@@ -11,7 +11,7 @@ Place a soft ball between two spots. Ask, “How can my partner and I roll, toss
 
 ## Before class
 
-Use lanes.md. Check dry footing, shoes, seams and flat markers. Keep an arm's length clear all around, including at the farthest spot. Leave extra space for aids. Avoid doors and walls. Set partners privately. Agree on a voice and raised palm to stop and an accessible signal to start. No contact. Send one way below shoulders, away from faces. Stop all balls before reversing or walking to retrieve on release.
+Use lanes.md. Check dry footing, shoes, seams and flat markers. Keep an arm's length clear all around, including at the farthest spot. Leave extra space for aids. Avoid doors and walls. Set partners privately. Agree on a voice and raised palm to stop and an accessible signal to start. No contact. Toss one way below shoulders, away from faces. Only slow floor returns come back, each in its own lane. Stop all balls before changing direction or walking to retrieve on release.
 
 Shorten sends on hard floors. Move indoors for rain or unsafe heat. Offer shade and water breaks in warmth. Use snug rolled socks for short tosses and tape for targets. In a small room watch one lane while others rehearse empty-handed on clear spots. Move to parallel lanes for the short course opening on day 109. Follow nurse and family guidance. Offer a closer spot, an approved seated send or a seated watcher role during rest.
 
@@ -19,6 +19,6 @@ Shorten sends on hard floors. Move indoors for rain or unsafe heat. Offer shade 
 
 On day 102 watch each first floor try before the partner send. Record the first partner step and swing before feedback. A catch can hide a same-side step. Watch from beside the lane. Try the whole shift slowly with empty hands. If a roll hops, lower the release. If a catch slips through, pause with hands out before the feed.
 
-Cut movement.md and faces.md apart. Read practice cards aloud. Keep the bottom pair of faces for day 112. Hide examples before exits. Put movement pictures away before day 109. Keep each check picture in its own envelope. Use record.md privately.
+Cut movement.md apart for each pair. Print faces.md whole for each child and fold back the bottom row until day 112. Read practice cards aloud. Hide examples before exits. Put movement pictures away before day 109. Keep each check picture in its own envelope. Use record.md privately. Two kinds of practice, roll-back runs and called tosses, are set out in lanes.md. Teach the first on day 102 with one slow walk-through and the second the same way on day 104. The class needs only one stop a minute, so you can visit six children, 20 seconds each.
 
 Say, “These players are made up. Only your partner knows how they feel.” Accept signs or home language. Allow a private reply or a pass during talk. Offer a quiet reset and refer lasting distress to the counselor. If a child discloses harm, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.

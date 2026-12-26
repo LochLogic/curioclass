@@ -57,7 +57,7 @@ Check the first mark from everyone in Together. Recheck after pointing back to t
 ## Day 123
 
 - **X123** asks: Compare resource links to settlement and movement with our Northeast case.
-  - Answer: C links grain use at a mill to nearby homes; D links forest use to boards shipped away. Compare with Paterson: built systems use resources for work, while the particular resources, products or uses differ. Accept a supported comparison without requiring unshown routes or an extra limit statement.
+  - Answer: C links grain use at a mill to nearby homes: the mill makes oats into oatmeal and sells it to nearby shops. D links forest use to boards shipped away: the sawmill makes logs into boards, and ships carry them to distant buyers. Compare with Paterson: built systems use resources for work, while the particular resources, products or uses differ. Accept a supported comparison without requiring unshown routes or an extra limit statement.
   - Wrong: Every Western resident cuts trees. (error G, Predicted response; one error only. Shape: Compare new regional models with a previously taught Northeast case)
   - Wrong: Grain, forest, water. (error U, Cold-solved predicted response; one error only. Routes to next-day repair)
 - **P123-1** asks: Record one supported connection for each regional account.

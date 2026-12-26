@@ -1,0 +1,11 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 6.3
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Goal left. Result right. Each needs a stamp. Which letter shows how it went?
+---
+# Post office 10
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="600" height="96" viewBox="0 0 600 96" style="width:100%;max-width:6.40in;height:auto"><g fill="none" stroke="#203947" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="146" height="92" fill="white"/><g transform="translate(8 14)"><rect x="0" y="0" width="40" height="27" rx="2" fill="white"/><path d="M1 2L20 16L39 2M1 25L14 12M39 25L26 12"/><rect x="26" y="2" width="12" height="12" fill="white" stroke-width="1.6"/><path d="M29 5H35V11H29Z" fill="#203947" stroke="none"/></g><g transform="translate(55 14)"><rect x="0" y="0" width="40" height="27" rx="2" fill="white"/><path d="M1 2L20 16L39 2M1 25L14 12M39 25L26 12"/><rect x="26" y="2" width="12" height="12" fill="white" stroke-width="1.6"/><path d="M29 5H35V11H29Z" fill="#203947" stroke="none"/></g><g transform="translate(102 14)"><rect x="0" y="0" width="40" height="27" rx="2" fill="white"/><path d="M1 2L20 16L39 2M1 25L14 12M39 25L26 12"/><rect x="26" y="2" width="12" height="12" fill="white" stroke-width="1.6"/><path d="M29 5H35V11H29Z" fill="#203947" stroke="none"/></g><rect x="152" y="2" width="146" height="92" fill="white"/><g transform="translate(158 14)"><rect x="0" y="0" width="40" height="27" rx="2" fill="white"/><path d="M1 2L20 16L39 2M1 25L14 12M39 25L26 12"/><rect x="26" y="2" width="12" height="12" fill="white" stroke-width="1.6"/><path d="M29 5H35V11H29Z" fill="#203947" stroke="none"/></g><g transform="translate(205 14)"><rect x="0" y="0" width="40" height="27" rx="2" fill="white"/><path d="M1 2L20 16L39 2M1 25L14 12M39 25L26 12"/><rect x="26" y="2" width="12" height="12" fill="white" stroke-width="1.6"/><path d="M29 5H35V11H29Z" fill="#203947" stroke="none"/></g><g transform="translate(223 56)"><rect x="0" y="0" width="40" height="27" rx="2" fill="white"/><path d="M1 2L20 16L39 2M1 25L14 12M39 25L26 12"/></g></g><g transform="translate(300 0) scale(1)"><rect x="2" y="2" width="296" height="92" fill="white"/></g></g></svg></div>

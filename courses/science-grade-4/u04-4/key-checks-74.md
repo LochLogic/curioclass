@@ -45,7 +45,7 @@ Wrong: A wins because it is fastest. Error S.
 
 Answer: Test five messages in quiet and five with conversation at identical positions. Keep an agreed message list. Record each decoded meaning and whole-second elapsed duration. Check five correct within 35 seconds in each condition. Retain failed trials.
 
-Look for: Look for both conditions, fixed positions, decoded accuracy, elapsed duration and both success rules. An untested proposal has no claimed performance.
+Look for: Look for both conditions, something kept the same (such as the positions), decoded accuracy, elapsed duration and both success rules. An untested proposal has no claimed performance.
 
 Wrong: One quiet success proves it works in every condition. Error T.
 
@@ -69,13 +69,13 @@ Wrong: A black cell can go anywhere because order does not matter. Error U.
 
 Answer: Voice is encoded as ordered digits, transmitted, then decoded with an agreed rule to recover voice. Digital information can travel far with little loss when digits and order are preserved.
 
-Look for: Look for encoding into digits and decoding into sound, with agreed order preserved. No device or voice recording required.
+Look for: Look for encoding into digits and decoding into sound. No device or voice recording required.
 
 Wrong: Digits become any voice without a decoding rule. Error U.
 
 ## C-E74-question
 
-Answer: Does rolling the same cylinder faster make the same swinging panel move farther after contact? Keep cylinder, panel and surface unchanged. Other speed questions tied to observable motion or sound count.
+Answer: Does rolling the same cylinder faster make the same panel move farther after contact? Keep cylinder, panel and surface unchanged. Other speed questions tied to observable motion or sound count.
 
 Look for: Look for changed speed and observable collision effect; best or nicest alone is not observable.
 
@@ -85,7 +85,7 @@ Wrong: Which speed is nicest? Error C.
 
 Answer: Before: motion energy in cylinder, panel still. After: less cylinder motion energy as it slows; energy transfers to panel motion, sound and slight warming of objects and air. A slower repeat predicts less panel motion from the repeated record. Continuing cylinder motion retains energy. Warming is inferred, not measured.
 
-Look for: Look for both objects before/after, evidence-linked slower prediction, sound/warming destinations and measured/inferred distinction. No unsupported sound-volume prediction required.
+Look for: Look for both objects before/after, evidence-linked slower prediction and sound/warming destinations. No unsupported sound-volume prediction required.
 
 Wrong: Energy disappears when the cylinder slows. Error B.
 

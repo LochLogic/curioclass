@@ -17,8 +17,8 @@ the course has changes but no baseline (it refuses `--baseline` then, so a broke
 baseline). `--changed` checks the courses your uncommitted files touch, and
 `--all --site` is the whole repository (the lead runs it before and after each larger step). In CI a pull request
 that touches only course homes, progressions and read records runs only the gates that can see it (`gate.py plan`,
-"Pull requests" in its docstring), with the base commit gated beside it; anything else, and every push to main, runs
-every gate. The chain lock and trusted final reads always run in full (Lemay, 2026-12-03). On a pull request from an
+"Pull requests" in its docstring), with the base commit gated beside it; anything else runs every gate, and so does a
+push to main unless its pull request ran every gate on exactly the same files (`scripts/gate_reuse.py`). The chain lock and trusted final reads always run in full (Lemay, 2026-12-03). On a pull request from an
 `outside/<issue>-<name>` branch or a fork, "Outside scope" (`scripts/outside_scope.py`, Lemay 2026-12-08) fails any
 file the issue's "Files in scope" does not list, and always fails `.github/`, existing scripts, deploy, the rules and
 non-chain curriculum; it replaces a person's collateral-damage review, so a clean outside pull request merges on the
@@ -57,8 +57,8 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   requests can conflict: keep side by side work to different courses where possible, and settle any conflict in the
   later pull request.
 - **Lanes (since 2026-12-01, L179).** `scripts/codex_lane.py` (sections and days) pushes to `lane/<subject>`,
-  `scripts/codex-night/unit_lanes.py` (unit plans) to `lane/units-<lane>` and the older `scripts/section_run.py` to
-  `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
+  `scripts/codex-night/unit_lanes.py` (unit plans, idle: the CurioUnits tasks are disabled) to `lane/units-<lane>` and
+  the older `scripts/section_run.py` (retired) to `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
   waterfall"; `codex_lane.py lead-commit` pushes to
   `lead/lane-commits`. Nothing pushes to main. A lane is one agent working its units in order: before each job it
   waits while the job's unit is claimed by a `unit/` branch. The lead opens and merges the lane's pull request once
@@ -67,7 +67,7 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
 Agents may work side by side when each works in a different course. Two workers never write the same course, or
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate
 courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are the lead's to change.
-`python -X utf8 scripts/turn.py status` shows the queue. The pipeline guide is docs/pipeline/README.md.
+The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipeline guide is docs/pipeline/README.md.
 
 ## Reads and stamps
 
@@ -107,7 +107,13 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files of the layer read that contradict each other or
   the layer above, or a ladder gap. A weaker exit, an exit passable by pointing, or taste is SOFT and never fails a
-  read (Cory, 2026-12-01).
+  read (Cory, 2026-12-01). An answer given away is FIRM in a page read too, as in a key read (Lemay, 2026-12-08), but
+  only when the child can copy the answer to that same question: it was just said, or it is printed in the stem, the
+  scene line or something the child holds. On a daily check that uses a new example or situation, notes, a class model
+  or a definition in view is SOFT and never blocks a grade: being asked what was just taught is normal. On a unit or
+  course check, notes, models and definitions are away unless the page says otherwise (Cory, 2026-12-23). This never
+  reopens a page or key that has passed. Reading a picture, retelling or acting out is the skill itself and passes. The final reader lists each
+  scored question with where it is taught and where they looked for its answer.
 - **Layers align up** (Lemay, 2026-12-03). The progression is the top; frame, scope and sequence, unit plans and days
   align up to it in that order. A read of a layer may consider the layers below but never fails it for disagreeing
   with them: that disagreement is the lower page's fault, listed for its own read, and a fix changes the lower page,
@@ -125,6 +131,16 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
 - **Fixes never align down.** A fix makes the lower page fit the higher one. Before a fix changes what an item, day or
   plan line tests, quote the days.csv goal and the plan line above it; if the fix would make it test less, change how
   it is printed instead or stop and list it for the lead (key reads, social studies grades 2 to 4).
+- **Keys before new units** (Lemay, 2026-12-22). A stream finishes the units it has started, then brings its written
+  units to a key pass before it starts another. A unit is started once it has a day page, or a writer on one.
+  `scripts/keyread.py count` lists the written units by key status. A grade may land with keys still open, but nobody
+  calls a unit, grade or course done or finished until its keys pass; the pull request names the ones that do not.
+- **Before a train opens** (the lead, 2026-12-22): a key fix is finished only when each page it edited has its small-change
+  read filed, and every written day in the train has its own read on file (a section's read does not count for its days).
+  Rewording a question also makes its day's read mark out of date: check that the picture notes still match the question, have
+  the day read, then refresh that day's mark only. Run `scripts/index.py --reports` on the whole train; course gates miss this.
+- **Marking after class** is about 15 minutes on an ordinary day for thirty children. Scored long writing may take more:
+  spread it over evenings and say the minutes on the page. Never cut what a check shows to save marking.
 - **Key reads** (the blind solve of every check item, scripts/keyread.py) run as a loop per unit, recipe in
   COURSE-RUN.md stage 5: prep checks first (printday, keypages, keyprep), round 1 reads every item with the blocking
   bar, fixes go through a page delta read before the blind reread of only the changed items, a unit still failing
@@ -154,6 +170,11 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
+  In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
+  final for landing, and only a key pass makes the unit done (Lemay, 2026-12-22): `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
+  never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
+  (later.csv L220).
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
@@ -195,7 +216,8 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   whose grade below in its family has not finished it is `chain: queued`. Every layer issue lists its "Files in
   scope". A layer issue carries `outside-ok`, so outside workers may take it (CONTRIBUTING.md), only while it is open,
   the kit is ready for its layer (`scripts/kit.py ready <subject> <layer>`) and the subject's pilot course has
-  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music (#658), library and
+  finished that layer; otherwise the lead does it. Pilots: Music K to 2 for Arts and Music units (#658; its
+  sections and days pilot on visual arts K to 2, open to outside work, `kit.OUTSIDE_PILOTS`), library and
   research skills K for every generic subject (computer science, health, PE, library, SEL, ELD, CTE).
 - **Kits come from profiles (Lemay, 2026-12-08).** Each subject has one row in data/kits/subjects.csv: its files,
   read slots, skeleton lines, named unitplan.py checks and pilot. `scripts/unit_skeleton.py` and `unitplan.py` read

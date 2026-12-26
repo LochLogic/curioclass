@@ -47,6 +47,6 @@ Use a ball and a wall map. Draw the grid on the floor with tape or chalk. Descri
 
 ## Preparing the fresh copies
 
-Day 3 needs a new globe view and flat view with Asia, Africa and the Indian Ocean visible and labeled on both. Day 4 needs a new outline with both lines and a dot for Dakar on the west coast of Africa. Day 5 uses columns A to D west to east and rows 1 to 4 south to north. Mark the star in C3. Day 6 uses only the new Lowlands Card.
+Day 3 needs a new globe view and flat view with Asia, Africa and the Indian Ocean visible and labeled on both. Day 4 needs a new outline with both lines and a dot for Dakar on the west coast of Africa. Day 5's Exit Grid is printed on its slips (blank-exit-day5). No printer: draw columns A to D west to east and rows 1 to 4 south to north, with the star in C3. Day 6 uses only the new Lowlands Card.
 
 Location chart overlay, sources 4A to 4G. Lima, South America, south and west. Oslo, Europe, north and east. Sydney, Australia, south and east. Vancouver, North America, north and west. Tokyo, Asia, north and east. Cape Town, Africa, south and east. Mexico City, North America, north and west. Fill our town from its dot.

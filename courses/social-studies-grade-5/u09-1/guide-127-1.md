@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-07 U9-08 U9-09
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X127** Visitors could learn why people still faced barriers after laws changed.
+**X127** A visitor could see that a right in law still needs people to make officials follow it, or could check whether a right is really open to everyone today. Repeating the question is not a reason.
 
 Contrast: Only our class grade matters. (N)
 

@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 2.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Hide until the final retry. Cut into separate beats. Read only the assigned scene.
+teacher_note: Hide until the final retry. Cut into separate beats. Show only the assigned scene.
 ---
 # Lantern display
 

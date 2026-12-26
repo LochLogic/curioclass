@@ -28,7 +28,7 @@ Unscored. Watch the floor try first. Note the first partner send before helping.
 
 ## Daily watch
 
-Copy for each day. Rotate the close look through the five names. Keep private feedback and retries separate from independent evidence.
+Copy for each day. Rotate the close look through the five names. After each group jot the miss seen most. Keep private feedback and retries separate from independent evidence.
 
 | Child | Day and task | Seen | Heard | Actual response | Cue or help | Next try |
 |---|---|---|---|---|---|---|
@@ -40,17 +40,31 @@ Copy for each day. Rotate the close look through the five names. Keep private fe
 
 ## Day 109 in play order
 
-Rate conduct once here. Carry those marks to the assigned group day. Leave the last column for closure.
+Rate the cheer and the restart once here. Carry those marks to the assigned group day. In the toss box tick look, step, low swing and arrival in that order. Leave the last column for closure.
 
-| Child | Feed | Face 1 | Roll | Cheer | Toss | Face 2 | Restart | Recall |
-|---|---|---|---|---|---|---|---|---|
-| 1 |    |    |    |    |    |    |    |    |
-| 2 |    |    |    |    |    |    |    |    |
-| 3 |    |    |    |    |    |    |    |    |
-| 4 |    |    |    |    |    |    |    |    |
-| 5 |    |    |    |    |    |    |    |    |
+| Child | Cheer | Toss | Restart | Recall |
+|---|---|---|---|---|
+| 1 |    |    |    |    |
+| 2 |    |    |    |    |
+| 3 |    |    |    |    |
+| 4 |    |    |    |    |
+| 5 |    |    |    |    |
 
-## Day 110 or 111
+## Feelings, day 110 or 111
+
+The whole group signs at once. Mark each card.
+
+| Child | Before the roll | After the toss |
+|---|---|---|
+| 1 |    |    |
+| 2 |    |    |
+| 3 |    |    |
+| 4 |    |    |
+| 5 |    |    |
+
+## Sends, day 110 or 111
+
+Note here if this group had the day 110 toss repair just before its check.
 
 In each try box tick look, step, low swing and arrival in that order. Total arrivals and complete tries separately. Compare step and swing only with this child's first partner send.
 
@@ -63,6 +77,8 @@ In each try box tick look, step, low swing and arrival in that order. Total arri
 | 5 |    |    |    |    |    |    |    |    |    |    |
 
 ## Follow-up
+
+Draw one sign per child on a scrap slip for day 112. Eye, look. Foot, step. Low curve, swing low. Short arrow, soften. Open hand, offer another turn.
 
 | Child | Change since 102 | Help | Missing and why | Return cue | Retry date |
 |---|---|---|---|---|---|

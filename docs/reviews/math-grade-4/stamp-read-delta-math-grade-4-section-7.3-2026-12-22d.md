@@ -1,0 +1,20 @@
+STATUS: PASS
+
+Node: section:math-grade-4:7.3 (change read, 2026-12-22)
+
+Read: the whole diff of docs/courses/math-grade-4/u07-3.md, one line. Its parent did not change.
+
+Checked:
+- When the packet gives no letter, the teacher uses the letter on the day 108 exit. This now comes last, after the first wrong or blank part. Day 109's page has the same order.
+
+FIRM: none.
+
+SOFT: none.
+
+<!-- read-hashes {"section:math-grade-4:7.3": {"courses/math-grade-4/u07-3/assessment-packet-large-b.md": "ae728fc1bbdbc5be", "courses/math-grade-4/u07-3/assessment-packet-large.md": "92732cdcd1620b3c", "courses/math-grade-4/u07-3/assessment-packet.md": "c0e637a7b0138162", "courses/math-grade-4/u07-3/check-two-b.md": "b7255efccad8c235", "courses/math-grade-4/u07-3/check-two-c.md": "3918a61f5a218e66", "courses/math-grade-4/u07-3/check-two-large-b.md": "21683a72f0b5d69d", "courses/math-grade-4/u07-3/check-two-large-c.md": "73940cc1c9dd1649", "courses/math-grade-4/u07-3/check-two-large-d.md": "84bc73318e33de7f", "courses/math-grade-4/u07-3/check-two-large-e.md": "1c5fdbfcefba47b3", "courses/math-grade-4/u07-3/check-two-large-f.md": "b2bf06d616d5864f", "courses/math-grade-4/u07-3/check-two-large.md": "14458c699ba4e970", "courses/math-grade-4/u07-3/check-two.md": "a7bd2f5f70430dad", "courses/math-grade-4/u07-3/exit-107.md": "491785a71c201d52", "courses/math-grade-4/u07-3/exit-108.md": "94a511f8196ea666", "courses/math-grade-4/u07-3/exit-110.md": "7f49d5b3cda19fa8", "courses/math-grade-4/u07-3/exit-112.md": "a481a9a26afbf746", "courses/math-grade-4/u07-3/fix-and-go-further-two.md": "6de2714baa140354", "courses/math-grade-4/u07-3/key-check-two.md": "18ba2aad94d8291e", "courses/math-grade-4/u07-3/key-practice.md": "7f92a2a85807af8c", "courses/math-grade-4/u07-3/large-product-stories.md": "24d66992760c5fa2", "courses/math-grade-4/u07-3/opener.md": "783edbfc456562e1", "courses/math-grade-4/u07-3/repair-and-new-numbers-b.md": "136530c00d37db86", "courses/math-grade-4/u07-3/repair-and-new-numbers.md": "9f3fd49827ea71bf", "courses/math-grade-4/u07-3/two-records-one-product.md": "b0ef788898c658a5", "docs/courses/math-grade-4/u07-3.md": "9faee7c6421d7834"}} -->
+<!-- read-kind delta -->
+
+RIPPLE: none
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:math-grade-4:7.3": {"courses/math-grade-4/u07-3/assessment-packet-large-b.md": "ae728fc1bbdbc5be", "courses/math-grade-4/u07-3/assessment-packet-large.md": "92732cdcd1620b3c", "courses/math-grade-4/u07-3/assessment-packet.md": "c0e637a7b0138162", "courses/math-grade-4/u07-3/check-two-b.md": "b7255efccad8c235", "courses/math-grade-4/u07-3/check-two-c.md": "3918a61f5a218e66", "courses/math-grade-4/u07-3/check-two-large-b.md": "21683a72f0b5d69d", "courses/math-grade-4/u07-3/check-two-large-c.md": "73940cc1c9dd1649", "courses/math-grade-4/u07-3/check-two-large-d.md": "84bc73318e33de7f", "courses/math-grade-4/u07-3/check-two-large-e.md": "1c5fdbfcefba47b3", "courses/math-grade-4/u07-3/check-two-large-f.md": "b2bf06d616d5864f", "courses/math-grade-4/u07-3/check-two-large.md": "14458c699ba4e970", "courses/math-grade-4/u07-3/check-two.md": "a7bd2f5f70430dad", "courses/math-grade-4/u07-3/exit-107.md": "491785a71c201d52", "courses/math-grade-4/u07-3/exit-108.md": "94a511f8196ea666", "courses/math-grade-4/u07-3/exit-110.md": "7f49d5b3cda19fa8", "courses/math-grade-4/u07-3/exit-112.md": "a481a9a26afbf746", "courses/math-grade-4/u07-3/fix-and-go-further-two.md": "6de2714baa140354", "courses/math-grade-4/u07-3/key-check-two.md": "18ba2aad94d8291e", "courses/math-grade-4/u07-3/key-practice.md": "7f92a2a85807af8c", "courses/math-grade-4/u07-3/large-product-stories.md": "24d66992760c5fa2", "courses/math-grade-4/u07-3/opener.md": "783edbfc456562e1", "courses/math-grade-4/u07-3/repair-and-new-numbers-b.md": "136530c00d37db86", "courses/math-grade-4/u07-3/repair-and-new-numbers.md": "9f3fd49827ea71bf", "courses/math-grade-4/u07-3/two-records-one-product.md": "b0ef788898c658a5", "docs/courses/math-grade-4/u07-3.md": "9faee7c6421d7834"}} -->

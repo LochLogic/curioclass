@@ -5,6 +5,7 @@ unit: 2.8
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s02-X68d -->
 # Exit cards, days 67 to 72
 
 Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Keep device cards private. Collect one named response per child. Use the day key for each part.
@@ -19,9 +20,9 @@ Cut by day. Keep each card covered until its turn. Use these as display masters.
 
 ## Day 68
 
-**Write (s02-X68).** Invented for practice. Plan card: "Plan a page on the swamp frog. Notes: strong back legs; webbed toes; eggs laid in a pool; tadpoles hide." Ask: Write the topic sentence for the page.
+**Write (s02-X68).** Invented for practice. Plan card: "Plan a page on the swamp frog's body and home. Notes: strong back legs; webbed toes; eggs laid in a pool; tadpoles hide." Ask: Write the topic sentence for the page.
 
-**Write (s02-X68b).** Use the same card. Ask: Write which two notes go in the body paragraph.
+**Write (s02-X68b).** Use the same card. Ask: Write which two notes go in the paragraph about the frog's body.
 
 **Write (s02-X68c).** Use the same card. Ask: Write what the closing paragraph will do.
 

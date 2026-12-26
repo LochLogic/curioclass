@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 Every day at noon a little bell rang in the hallway of the building. Whenever the bell rang, a dog in an apartment downstairs began to sing. It was a low song with one long note at the end.
 
 Ben liked that song, especially the ending. He would settle on the top step of the staircase and sing the last note too.
@@ -29,6 +30,7 @@ Ben nodded. "Are you looking for the elevator?"
 Ben felt his face get warm. What could he say? He took a deep breath and sang the long last note.
 
 The dog wagged its tail. The girl put her hand over her mouth. Then she tipped back her head and sang along.
+<!-- reading-text:end -->
 
 ## Source
 

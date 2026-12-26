@@ -42,8 +42,8 @@ s03-X25b. Accept evidence from either chosen box. Look for both the match and th
 Dandelion leaves: parent 120 by 30, young 60 by 15.
 
 - s03-X27a. Dots at jagged edges or the long leaf shape on both.
-- s03-X27b. A ring showing the shorter or narrower young blade.
+- s03-X27b. A point or ring at the shorter or narrower young blade, or at both blades.
 - s03-X27c. Dots at both flat beaks, feathers, two legs, webbed feet or gray coloring.
-- s03-X27d. A ring locating the white neck band or wing tip, with the change of position indicated.
+- s03-X27d. A ring locating the white neck band or wing tip.
 
  Wrong: "That is not its young, plants have no babies" is error C; "The young one looks different, so it is another kind" is error B; "They are copies" is error A.

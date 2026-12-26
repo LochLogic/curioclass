@@ -92,6 +92,7 @@ def student_side(raw):
 
 def check(course, only=None):
     fails = []
+    check.read = 0
     base = keyread.ROOT / 'courses' / course
     every = keyread.read_csv(keyread.plans(course) / 'items.csv')
     checks = {r['item_id'] for r in every if keyread.is_check(r)}
@@ -106,6 +107,7 @@ def check(course, only=None):
                 fails.append('FAIL held %s: prints the answer of %s; declare choices or move the answer'
                              % (p, ', '.join(ids)))
         for f in sorted(base.glob(keyread.unit_dir(u) + '/*.md')):
+            check.read += 1
             raw = f.read_text(encoding='utf-8', errors='replace')
             shown = keyread.refusal(f) is None
             day = bool(re.fullmatch(r'd\d+\.md', f.name))
@@ -174,7 +176,7 @@ def main(argv):
     fails = check(argv[1], argv[2] if len(argv) > 2 else None)
     for f in fails:
         print(f)
-    print('keyprep %s: %d fault(s)' % (argv[1], len(fails)))
+    print('keyprep %s: %d page(s) read, %d fault(s)' % (argv[1], check.read, len(fails)))
     return 1 if fails else 0
 
 

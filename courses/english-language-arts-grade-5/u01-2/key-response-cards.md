@@ -23,7 +23,7 @@ Use after the check responses have been collected. Give a fresh retry by compone
 - Cause. The low flag was difficult to see, so Lina moved it higher.
 - Evidence. Moving a bright lamp closer to the book supports the claim about needing light.
 - Prepare. Line A gives the model detail.
-- Role and turn. The reader, questioner or summarizer matches the student's agreed role.
+- Role and turn. The evidence-finder, questioner or summarizer matches the student's agreed role.
 - Reply. Accept a question tied to the partner's reason, such as “Where does the smaller sign fit?”
 - Conclusion. Test the poster from the reader's position or make its writing easier to see.
 

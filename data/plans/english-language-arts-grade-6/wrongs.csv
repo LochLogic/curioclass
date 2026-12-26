@@ -1,14 +1,14 @@
 item_id,shown,compute,value,error,note
 s01-X1,He kept it covered.,,,A,Contradicts the lifted bowl.
 s01-X1,He wanted to sell the bird.,,,B,No words suggest a sale.
-s01-X2a,Kit helps before the display tilts.,,,E,Reverses cause and response.
+s01-X2a,Ana helps before the display tilts.,,,E,Reverses cause and response.
 s01-X2b,Carrying.,,,C,Names a subject without a message.
 s01-X3,It fell at the exhibition.,,,A,Contradicts the outcome.
 s01-X3,The model stood through the exhibition.,,,F,Gives a detail without a theme or explanation.
 s01-X4,Food.,,,C,Names a topic.
 s01-X4,The boy buys the sweet.,,,A,The boy buys thread instead.
 s01-X5a,Neri was foolish.,,,D,Substitutes an opinion for the events.
-s01-X5b,You said she refused.,,,U,Replaces a partner’s claim that Neri tested the labels.
+s01-X5b,You said Neri refused.,,,U,Replaces a partner’s claim that Neri tested the labels.
 s01-X5b,She changed her mind.,,,R,Gives no located detail.
 s01-X5b,Both turns are taken by one speaker.,,,S,Leaves the agreed turn unused.
 s01-X5b,I agree.,,,T,Adds no question or reason.
@@ -49,7 +49,7 @@ s01-B2,It is cold there in winter.,,,V,Leaves the requested cause and mapped exp
 s01-B2,It floods there at every thaw.,,,B,The records do not support that prediction.
 s01-C1a,They rehearse by the river.,,,A,The riverside room remains closed.
 s01-C1b,He dislikes music.,,,B,No detail supports this motive.
-s01-C2a,They establish all future flood heights.,,,B,Exceeds what past marks can establish.
+s01-C2a,They show how high every future flood will be.,,,B,Exceeds what past marks can establish.
 s01-C2b,The survey proves it has never flooded.,,,B,Extends one recorded event to all past events.
 s01-C3a,Music.,,,C,Names a topic in place of a theme.
 s01-C3b,Dev is stupid.,,,D,Judges the character.
@@ -82,13 +82,13 @@ s01-X20a,Packing.,,,C,Names the subject instead of stating a message.
 s01-X20b,The team watches a spaceship land.,,,H,The outcome does not follow from the matching mark.
 s01-X21,"After I showed the question at the exhibition, I went home to write it.",,,E,Reverses the supplied order.
 s01-X22,Then the club launched a rocket.,,,H,Adds an ending unrelated to the inquiry.
-s01-X22,"The stamp was smudged, but it proved the exact day the photograph was taken.",,,B,Overstates what a stamped envelope can establish.
+s01-X22,"The postmark was smudged, but it proved the exact day the photograph was taken.",,,B,Overstates what a postmark can establish.
 s01-X23a,"I checked it. I read it. I fixed it. Yo, the official report concludes.",,,J,Simply copies the draft.
-s01-X23a,I held it up. I saw a corner. I pulled it free. I fixed it.,,,P,Repeats the same short opening pattern despite the pacing cue.
+s01-X23a,I held it up. I saw a corner. I pulled it free. I fixed it.,,,P,"The discovery still feels rushed, since every short sentence starts the same way."
 s01-X23a,I eased the corner free. The agency hereby certifies completion.,,,Q,Shifts from personal narration to unexplained report language.
 s01-X23b,When I held the page to the lamp.,,,F,Quotes the new line without saying what it does.
 s01-X24a,"I, I, mine.",,,K,Uses a subject form after to.
-s01-X24b,Myself wrote my name on it.,,,L,Replaces the subject with the intensive.
+s01-X24b,Myself wrote my name on it.,,,L,"Crosses out the printed I, so the intensive replaces the subject."
 s01-X25,I checked my labels because you wanted them accurate. The workers carried their boxes. Ana offered Jo a date.,,,M,Leaves an unintended shift to the listener.
 s01-X25,I checked my labels because I wanted them accurate. The workers carried her boxes. Ana offered Jo a date.,,,W,Leaves a singular owner where the owners are plural.
 s01-X25,"I checked my labels because I wanted them accurate. The workers carried their boxes. When Ana met Jo, she offered a date.",,,N,Leaves two possible people for she.
@@ -108,3 +108,1007 @@ s01-X29,The mason lives near a river.,,,V,Substitutes unrelated information for 
 s01-X30,I would copy the two sentences neatly and leave them as they are.,,,J,Makes no change that answers the reader’s question.
 s01-X32a,Flowers.,,,C,Names the topic instead of a message.
 s01-X32b,No birds visited the flower beds on Monday.,,,B,Treats an unobserved place as evidence that no birds visited.
+s01-Q1d,"She knows, because Grandpa hates the river.",,,B,No words say he hates the river.
+s01-Q2o,The house has two front doors.,,,A,Reads two drawings as two real doors.
+s01-Q2p,He wants to sell the counter.,,,B,No words suggest a sale.
+s01-Q2c,"Unfair, because Kit tears up the notice.",,,A,He adds a question mark and does not tear it.
+s01-Q3o,Repairs.,,,C,"Names a topic, with no action."
+s01-Q3c,"“A name, a rough idea of the repair, and a time were all there.”",,,F,Copies the line and explains nothing.
+s01-Q3d,"Yes, because all eleven things were fixed.",,,A,Nine were repaired.
+s01-Q4a,On the bank of the river both times.,,,A,Takes a place in the story Yu tells for the place where he tells it.
+s01-Q4b,"Yes, because the story tells exactly what they said.",,,A,Treats imagined dialogue as a record.
+s01-Q4c,Both stories have a lot of water in them.,,,C,Gives a subject the stories share and no job.
+s01-Q4c,Yi helped them sow and Ji found the food.,,,A,Swaps the two jobs.
+s01-Q4d,She points at a chair.,,,A,Turns a measure of space into pointing at furniture.
+s01-Q4e,She pushed them sideways.,,,F,Repeats the action and gives no meaning.
+s01-Q4e,She wants a chair.,,,A,Misses that the second movement makes the space wider.
+s01-Q4f,Teamwork.,,,C,Names a topic and stops.
+s01-Q4f,Floods can be stopped if people dig enough.,,,B,"Only one story is about digging, and it never promises that."
+s01-Q4g,"The messenger, because it is important.",,,T,Gives no reason that comes from the story.
+s01-Q5a,Yu worries too much about baskets.,,,D,Gives a judgment where the event should be.
+s01-Q5b,Bea is nice to everyone.,,,R,Points to no detail in the story.
+s01-Q5c,"Luckily, Mara had a smart idea.",,,D,Praises the idea and never says what it was.
+s01-Q5c,Mara called out that the repairs were being done.,,,A,"She thinks of calling out, but she moves chairs and writes a sign."
+s01-Q5d,Food and farming.,,,C,Names two topics and no message.
+s01-Q5d,Food is good for you.,,,B,Nothing in the story shows this.
+s01-Q5e,They both dug channels.,,,A,The digging belongs to other workers.
+s01-Q5f,"Mara, because she is the main character.",,,R,Points to no detail from the day.
+s01-Q5f,I agree with him.,,,T,Adds no reason or question.
+s01-Q5g,Mara and Bea did everything.,,,A,Loses who did what.
+s01-Q7a,"Ruth, because she knows the old shop.",,,A,"Ruth talks about the map and the shed, not the things in the boxes."
+s01-Q7b,Everything in the shop can be saved.,,,B,Nate took what he could and left five things on the list.
+s01-Q7c,"The door, because everyone used it.",,,A,Nate left the door in place.
+s01-Q7c,"The bell, because I like bells.",,,R,Points to nothing in the chapter.
+s01-Q7d,"Yes, because she is sharing the paper.",,,F,Names the action and does not show what it changed from.
+s01-Q13o,She drew the whole street.,,,A,The text says only the stranger's hands are drawn.
+s01-Q13a,They sent the gray version only.,,,A,The text says both copies.
+s01-Q13b,Mara made a foolish submission.,,,D,Keeps a judgment in the account.
+s01-Q13c,P for Grandpa's thumb.,,,A,"Ruth was not in the kitchen, and no paper shows his hand."
+s01-Q13d,"No, because he shouts at Mara.",,,A,He does not shout. His words are quiet and practical.
+s01-Q14o,Nobody has to do anything.,,,B,Each condition needs a person to keep it.
+s01-Q14a,Every afternoon.,,,B,He cannot promise to come back at two.
+s01-Q14b,She sets the final schedule alone.,,,A,The porch scene is about calling customers.
+s01-Q14c,Bea sent it.,,,A,"The email is from Ruth, in answer to what the family sent."
+s01-Q14d,She writes that everyone will help.,,,A,The text gives the exact words she writes.
+s01-Q14e,Grandpa has to find somebody else.,,,A,Changes who has to look.
+s01-Q14f,Switchback Road.,,,A,The caption sends people up Switchback Road. It does not list water there.
+s01-Q14g,"Bea's, because she is nicer.",,,B,"The question is about hours, and the answer uses none."
+s01-Q16a,Mara’s mother takes Wednesday.,,,A,Her day is Friday.
+s01-Q16b,Saturday already has all its staffing.,,,A,The text says that Saturday depended on volunteers.
+s01-Q16o,A building of her own.,,,A,The town keeps the front room on its own books.
+s01-Q16c,"Yes, because it is open every day.",,,A,Ruth says there will not be a sign saying OPEN every day.
+s01-Q8a,Both marks mean there was water.,,,A,The two marks have different lines in the key.
+s01-Q8b,"No, the bus garage stayed dry.",,,B,A blank is not a dry mark.
+s01-Q8c,"Yes, a flood has to be deep.",,,B,The definition names no depth.
+s01-Q8d,She should look for water on the playing field.,,,A,The map already marks water on the playing field with [W].
+s01-Q8f,The crew reported a dry floor near the bend.,,,A,The two reports have been given to one source.
+s01-Q8e,"Yes, because the crew proved that it is safe.",,,A,"The owner made the report, and it covers one flood."
+s01-Q8o,She gives it to Ruth.,,,A,The chapter says she did not turn it in.
+s01-Q8p,Saving boxes.,,,C,This is still a topic.
+s01-Q9o,The survey crew measured the floor.,,,A,The key gives [D] to the owner.
+s01-Q9p,"Claim 1, because nobody looked at the field.",,,B,"The field has a [W], so the survey recorded it."
+s01-Q9e,"Price, road, question.",,,E,Ms. Idris offers the price after they have walked back up.
+s01-Q9a,The road closure sign says the floor is dry.,,,A,Ms. Idris is the one who reports on the floor.
+s01-Q9b,They always take several days.,,,B,The page says within 6 hours.
+s01-Q9c,"She wants the floor, and then she goes home.",,,B,The change and its reason are missing.
+s01-Q9d,She was right because sheds are ugly.,,,B,Nothing in chapter 6 says so.
+s01-Q10o,"She says “The floor” first, inside the shed.",,,E,She says it after the walk to the road.
+s01-Q10p,"Yes, because there is a flood in the book.",,,B,A past flood does not prove the next one.
+s01-Q10d,Bea is silly to say no to a desk.,,,D,This judges Bea and gives no fact.
+s01-Q10a,He asks about the survey crew.,,,A,"Kit asks, “Where's my mom's?”"
+s01-Q10b,The budget is silly.,,,D,This judges the budget and asks nothing.
+s01-Q10c,Same.,,,T,A reply needs a reason or a question.
+s01-Q11o,Grandpa was foolish about the shed.,,,D,One judging word has replaced another.
+s01-Q11p,Bea wants to work for free.,,,U,The speaker said nothing about free work.
+s01-Q11r,He is happy.,,,B,No words on the list support it.
+s01-Q11b,The shelf is made of wood and is under a window.,,,I,This describes the building and starts no story.
+s01-Q11a,"Ruth moves everyone, and then the cart arrives.",,,E,The cart is stopped before Ruth moves anyone.
+s01-Q11c,"The fruit seller, because he is funny.",,,B,Nothing here is about the plan.
+s01-Q12o,Ruth's photograph makes the cart turn.,,,E,The photograph comes after the cart has stopped.
+s01-Q12p,The building has two rooms.,,,I,This is a report with no teller.
+s01-Q12r,He wants a louder bell.,,,B,He asks for a name in place of the bell.
+s01-Q12a,Only Mara's family.,,,A,The note names two other people.
+s01-Q12c,Sharing.,,,C,This is a topic.
+s01-Q12d,"Yes, because the town drew the first one.",,,E,Mara drew both plans before they were sent.
+s01-Q12b,All city ground soaks water up quickly.,,,B,The page says the opposite.
+s01-Q17o,They wanted to sell the seed.,,,A,Nobody sells the seed. Ji looks at the wet soil.
+s01-Q17a,"Selling it, because it is old.",,,B,"No line, and the chapter never says that age is the reason."
+s01-Q17b,"Jo tells it, and she wants a path.",,,A,Jo asks the question. The teller says “my grandfather.”
+s01-Q17c,One day somebody came. Something happened with a thing.,,,G,"No reader could say who, where or what."
+s01-Q17d,When she knelt to count the bolts.,,,E,"The second event is missing, so nothing follows the first."
+s01-Q18o,The person was angry about the repairs.,,,B,The chapter shows someone watching how the crowd moved. It doesn't say angry.
+s01-Q18a,She forgets what was on her card.,,,A,She sets the card down on purpose.
+s01-Q18b,"The front room, because rooms are good.",,,R,No person and no detail from the meeting.
+s01-Q18c,The river flooded because it rained a lot.,,,I,That is a fact about a flood. Nobody has to choose.
+s01-Q18d,I like yours.,,,T,Agreement gives the writer nothing to add to the map.
+s01-Q19o,She wanted to throw it away.,,,A,She wants its old shape back.
+s01-Q19a,"Yes, because Mae is a carpenter.",,,B,Says who could do the cutting and gives neither the gain nor the loss.
+s01-Q19b,“I kept the painted border.”,,,E,That comes before the drawing is shown.
+s01-Q19c,Then she decided to stay at the bakery and it was the right choice.,,,I,It tells us about the choice afterward. There is no moment to stand in.
+s01-Q19d,The drill.,,,R,"One word, with no detail and no place."
+s01-Q19e,It was good and I liked it.,,,T,The writer cannot tell which line did it.
+s01-Q20o,She wants to paint the window.,,,A,Nobody paints. She wants a shelf that reaches the window.
+s01-Q20a,Customers. People with broken things would come in.,,,A,That word was already there. She adds to it.
+s01-Q20b,Doors.,,,C,A topic. It says nothing about people.
+s01-Q20c,Same as him.,,,T,Agrees and adds nothing.
+s01-Q20d,Lena wins a pony.,,,H,Nothing in the choice led to a pony.
+s01-Q21o,They wait for Hal to buy a new drawer.,,,B,The chapter says nothing about a new drawer.
+s01-Q21a,“Friday came.”,,,E,This tells when the chapter begins. It does not move Mara out of the office.
+s01-Q21b,"Nothing happened, because the book doesn't say.",,,B,A jump in time leaves events out. It does not mean there were none.
+s01-Q21c,When the bridge light went red. Ori put the drum down.,,,V,"The opening part has been cut off, so it is not a sentence and has not been moved."
+s01-Q21d,Then I went. Then I was there. Then it was over.,,,E,No jump tells the reader when or where.
+s01-Q22o,She hears the bell.,,,A,The sound in this part is a heel on the floor.
+s01-Q22a,“I changed my drawing.” The bench is just there.,,,H,"It names no sense detail, and it leaves the bench without a cause."
+s01-Q22b,“She pointed to the gap.”,,,A,This comes just before. It has none of the words that return.
+s01-Q22c,"Yes, because a good book is short.",,,V,The reason is not about this ending.
+s01-Q22d,Then I woke up.,,,H,Nothing earlier in the story leads to this.
+s01-Q22e,Is it good?,,,V,No reader could tell where to look.
+s01-Q23o,"He drew the bell, and she threw the paper away.",,,A,"Mara drew the bell herself, and she kept the paper."
+s01-Q23a,It is a short sentence.,,,F,"True, and it does not say what a reader notices."
+s01-Q23b,"Note 1, because it is nicer.",,,V,"It is kind, and it gives the writer nowhere to begin."
+s01-Q23c,It was great.,,,V,No place and no question.
+s01-Q23d,I will write it out neatly.,,,J,The words stay the same.
+s01-Q23e,The room has a door.,,,V,This names a thing and not what it lets people do.
+s02-Q33o,All four want their chairs.,,,A,A mark shows a call was made. The list gives no answers.
+s02-Q33a,Tablets are clay.,,,A,Names what a tablet is made of. It gives no job and no detail.
+s02-Q33b,The fastest anyone has ever done something.,,,E,That is another meaning of the word. It does not fit a reader who consults the tablet.
+s02-Q33c,The official gave the field back.,,,A,The letter asks for this. Nothing in it says that it happened.
+s02-Q33d,He was a tall king.,,,A,The stone is over two meters tall. The question asks how the king presents himself.
+s02-Q33e,Described out loud.,,,E,"A look-alike word. Stone is a surface that is written on, and the dictionary check settles it."
+s02-Q33f,The clay pressed into the tip and left wedge-shaped marks.,,,R,The joining has changed who does what. The tip does the pressing.
+s02-Q33g,"The stone, because it is big.",,,K,Gives a fact about the object with no question it could answer.
+s02-X33a,Clay,,,A,Names a thing in the passage instead of an idea that the details explain.
+s02-X33b,A record is the best score.,,,E,Uses another meaning of record. The passage is about an amount kept in writing.
+s02-Q34o,Old.,,,B,Old tells which customers. Kindly is the writer's opinion of Grandpa.
+s02-Q34a,S for the official giving the field back.,,,A,The writer asks for the field. The feature never says that it came back.
+s02-Q34b,It is useful because the man won.,,,A,No line says how the dispute ended.
+s02-Q34c,"The first one, because it is about a field.",,,A,Matches the topic. The paragraph says the result is unknown.
+s02-Q34d,A brave writer demands a field.,,,B,"Praise is a judgment too, and the request for a reply has gone."
+s02-Q34e,Hammurabi was a great and fair king.,,,B,Gives a verdict on the king. The paragraph reports what he says about himself.
+s02-Q34f,The writer needed grain because he was hungry.,,,G,Nothing in the letter paragraph points to hunger. An inference needs a line behind it.
+s02-X34a,Hours,,,A,Names one thing in the passage. It is not an idea that the details explain.
+s02-X34b,The rule is wonderful.,,,B,Praises the rule and leaves out what happens.
+s02-Q35o,Dry up.,,,E,"The sentence is about water getting into the soil, not about water disappearing."
+s02-Q35a,Graph means a chart.,,,E,"That is a whole word. As a part of photograph, graph means write or record."
+s02-Q35b,A sign that is a photograph.,,,E,"The two parts look alike. Put light into the sentence, and it no longer makes sense."
+s02-Q35c,1857: they found the stone.,,,A,The 1857 test used another king's inscription. The stele was found in the winter of 1901 to 1902.
+s02-Q35d,The offices hurt people's eyes.,,,C,Takes the figure literally. Look at what the offices actually do.
+s02-Q35e,Farmer.,,,D,Farmer names a job. It does not say whether the person did it well.
+s02-Q35f,The stele deciphered the stone.,,,E,A stele is the monument. Readers do the deciphering.
+s02-Q35g,"The photograph, because it shows everything.",,,G,A photograph shows marks. Reading them takes knowledge of the script.
+s02-X35a,A stone,,,A,Names the object. It is not an idea that links the details.
+s02-X35b,Phonetic means photographed.,,,E,Mixes up two parts that look alike. The note linked a sign to its sound.
+s02-Q36o,Number 1.,,,A,The key says exactly this.
+s02-Q36a,"Yes, because he protected people from harm.",,,T,Turns the king's claim into a result. Ask who says so.
+s02-Q36b,"A Stone in Paris, because that is where it is.",,,A,"True, but it is one detail. A heading for the whole has to cover the sections."
+s02-Q36c,To write a law.,,,E,Uses the part and stops there. The sentence is about telling what the stone is.
+s02-Q36d,Hammurabi made a brilliant code.,,,B,Praises the king. The summary needs the idea and its details.
+s02-Q36e,They found a stone in Susa.,,,A,One detail stands in for the whole feature.
+s02-Q36f,How tall is the stone?,,,K,"It can be answered, but it does not test a promise."
+s02-X36a,The copies were amazing.,,,B,Gives an opinion of the copies in place of the idea.
+s02-X36b,They carried the stone over a bridge.,,,C,Takes bridge literally. In the sentence the writing itself is the bridge.
+s01-Q28o,The wheels.,,,A,The drill has no wheels. He left out a hole.
+s01-Q28a,Chapter 10: she draws the final door with the landing.,,,E,That drawing comes at the end of chapter 16.
+s01-Q28b,She made a mistake the first time.,,,A,Nothing says that the first drawing is wrong. She keeps it.
+s01-Q29o,"Yes, it must be safe there.",,,B,No observation is not the same as no water.
+s01-Q29b,It proves the river will flood Mill Street.,,,B,A story about another river cannot establish that.
+s01-Q29a,Yu: scientists measured the flood.,,,A,Nobody in the story takes a scientific measurement.
+s01-Q29c,It rains a lot in some places.,,,V,"True, but it does no work for a claim about the town."
+s01-Q30o,She was decorating them.,,,A,The text gives a use for the marks.
+s01-Q30a,I copied it out neatly.,,,J,"No change to the meaning, and no effect on a reader."
+s01-Q30b,I agree with her.,,,T,"Adds no reason, line or question."
+s01-Q30c,She keeps it because it is worth a lot of money.,,,A,Nothing in the chapter gives it a price.
+s01-Q30d,Everybody was right.,,,T,Names no line and no idea.
+s01-Q32o,It would tell them that everybody likes the room.,,,B,A number of visits does not show what people think.
+s01-Q32a,Friendship.,,,C,A topic. It says nothing about people.
+s02-Q37o,The sign would be too big.,,,A,Nothing in the chapter concerns the size of the sign. The hours are the problem.
+s02-Q37a,“The sign told her when the shed opened.”,,,F,That sentence reports a detail. It does not say what she wants the council to do.
+s02-Q37b,She opens that way because she wants to persuade people.,,,F,Names a purpose and stops. It does not say what the wait does to a reader.
+s02-Q37c,They both tell us the stone is old.,,,F,Names a fact about the stone. It leaves out what each writer does with the person.
+s02-Q37d,"B goes, because she wants every rule posted.",,,F,She wants every rule in one public set. She says it does not need a crowded board on every street.
+s02-Q37e,It tells us about reservations.,,,F,Names the topic. It gives no effect on a reader.
+s02-Q37f,I vote yes. Rules are good.,,,F,Gives a verdict and no detail. It says nothing about why the writer chose anything.
+s02-X37a,The writer wants to tell us about gates.,,,F,Gives a topic from sentence 3 in place of the request.
+s02-X37b,The writer wants to tell us about gates.,,,F,Names a topic. No chosen detail and no effect on a reader.
+s02-Q38o,Somebody painted eyes on the board.,,,C,"Takes the comparison as a real thing. The board has knots, and Mara sees them as eyes."
+s02-Q38a,Because the board has lost gloves on it.,,,G,The gloves are in paragraph 1. They do not support the point about the ramp.
+s02-Q38b,Real bushes in the square.,,,C,Takes the figure literally. The sentence is about forms and dates.
+s02-Q38c,"It means people who are interested in paper, so nothing changes.",,,D,Treats a mocking word as neutral.
+s02-Q38d,The full shelves prove that you get an answer the same day.,,,G,Ties the shelves to a claim about time. They show only where the files are.
+s02-Q38e,"Every request gets a reply the same day, because the shelves are full.",,,G,The shelves show where files are kept. The circle should be open.
+s02-Q38f,They both like old things.,,,F,Names a topic. It leaves out what each detail is meant to do to a reader.
+s02-Q38g,The readers were very objective to the stone.,,,E,Uses the word without its meaning. Objective describes a report without personal judgment.
+s02-Q38h,"The clerk, because he will end confusion for good.",,,G,"Leans on a promise. His only reason is that there is one clerk's desk, and that does not show confusion will end."
+s02-X38a,The four prove lasting harmony.,,,G,The four checks show people used the rule. They cannot show harmony.
+s02-X38b,"A metal key opens a lock, and fussy is neutral.",,,C,"Takes the figure literally, and misses the insult in fussy (error D)."
+s02-Q39o,It shows that everyone who needs the bus takes it.,,,G,Makes the count prove more than it can. Amel says some people are not in it.
+s02-Q39a,"Tidy boards will make people read, because he said so.",,,G,Saying a thing again is not a reason for it.
+s02-Q39b,Paperwork-hungry: people who are obsessed with forms.,,,D,The rewording keeps the insult.
+s02-Q39c,Reyes wants a clerk. “A sheet stays silent.”,,,H,The quotation stands alone. It needs a “so” that explains what it shows.
+s02-Q39d,"The stand was big, so the rule is useless.",,,G,The size of a stand cannot show whether a rule is useful.
+s02-Q39e,Imani Cole is right. “Four of those seven brought the slip.”,,,H,Gives a verdict and a bare quotation. Nothing explains what the four show.
+s02-Q39f,"Weaker, because the plan will take too much time.",,,G,She says nobody knows how much time it takes. This turns an unknown into a claim.
+s02-X39a,"Both are proven, because two visitors missed it.",,,G,Two missed readings cannot show that disputes will end.
+s02-X39b,“Three visitors read its time.”,,,H,Copies the line and explains nothing.
+s02-Q40o,She said Mara can't have the room.,,,P,Changes a caution into a refusal.
+s02-Q40a,"The council could change the direction, and we will display a copy.",,,P,"Moves the time and the speaker, so it no longer says what Cole said."
+s02-Q40b,"It was fair, because he is right about boards.",,,G,Agreeing with Reyes about boards does not show that he described her plan fairly.
+s02-Q40c,Dana agrees with me.,,,P,Dana had a doubt. The report leaves it out.
+s02-Q40d,I still think the same thing.,,,H,"Gives no detail from the table, so nothing shows the claim was tested."
+s02-X40a,Five proves nobody will be confused.,,,G,The count shows that people looked for the hours. It cannot show what happens to everyone later.
+s02-X40b,My partner agrees with me.,,,P,"Never says what the partner thinks. The partner questioned the count, and the report leaves that doubt out."
+s01-Q24o,Gun's walls never helped anybody.,,,A,The third paragraph says the first wall kept ground dry long enough to bring in food.
+s01-Q24a,Me does something because Grandpa is talking.,,,K,Who is talking does not decide the form. In this sentence me comes after to.
+s01-Q24b,"Mara and me had worked out a rectangle, because he said to Mara and me.",,,K,The word has a different job here. It does the working out.
+s01-Q24c,"Himself means he drew them alone, with nobody in the room.",,,B,The word puts weight on Grandpa. The scene shows other people working on the drawing with him.
+s01-Q24d,"The second, because he already tells us who it is.",,,L,He is the one doing the boxing in. Himself tells who got stuck.
+s01-Q24r,Took. It should be take.,,,,"Changing took alone does not match: Kit take. If a writer wants the present, the first line becomes Kit takes the pencil."
+s01-Q24e,I wrote it out again so it's neater.,,,J,Nothing has changed for the reader.
+s01-Q24f,I used he a lot.,,,K,This names a word and leaves out its job.
+s01-Q25o,It takes 6 hours to get 6 inches deep.,,,A,Six inches is the usual depth. The page gives less than one hour for the creek.
+s01-Q25a,"It's Bea, because Kit was looking at Bea.",,,N,That tells what Kit meant. The words alone could also mean Ruth.
+s01-Q25b,It's the grandfather both times.,,,M,"You speaks to the reader, so the grandfather has dropped out of the second half."
+s01-Q25c,"Him, because Grandpa is on the porch.",,,W,"The marks belong with four people, so the word has to stand for more than one."
+s01-Q25d,"Yes, because it's polite to use names.",,,B,The chapter shows a question about who was meant. It says nothing about manners.
+s01-Q25e,They all make sense to me.,,,N,The writer knows who was meant. The check is whether the words show it.
+s01-Q25f,I threw out the old one and started a different story.,,,I,"The clean copy carries the same story to its readers, with the new passage in it."
+s01-Q26o,It's where she writes her name.,,,A,Her name goes by the first dot.
+s01-Q26a,She fixes it because Jo can't talk right.,,,O,"Jo is talking to Ana, who understands. The note has different readers."
+s01-Q26b,She's correcting him because he talks wrong.,,,O,This ranks Grandpa. The page tells who each one is talking to.
+s01-Q26c,"Friend: “The boat left.” Notice: “The boat left, and he should talk better.”",,,O,A notice tells its readers something. It does not judge a speaker.
+s01-Q26d,This is my story for ELA.,,,I,This names an assignment and leaves out a reader.
+s01-Q26e,"Good job, I liked it.",,,,This could go on any story. Ask where the reader was in the story.
+s01-Q27o,"The cart is too full, so they take things out.",,,A,It is Bea’s empty cart. The handle needs the space.
+s01-Q27a,Bea promised to fix it on Saturday.,,,A,"Bea says she could look at it, and only if she can borrow a machine."
+s01-Q27b,"The second, because long words are better writing.",,,Q,The long words change who seems to be speaking.
+s01-Q27c,My partner said it was good.,,,Q,"This leaves out the place and the words, so a slip in the voice could stay."
+s01-Q27d,I wrote it out again in pen.,,,J,A neater copy leaves the reader with the same question.
+s01-Q27e,I added a sentence.,,,F,This names a change without telling what it does.
+s02-Q41o,Mara told him he had to wait.,,,A,He asks before he sits down. Nobody had told him to wait.
+s02-Q41a,She counted that nobody will complain.,,,G,Nobody has counted that. She says that it will happen after the sign goes up.
+s02-Q41b,The sheets prove the rule will work.,,,G,The sheets were made before any trial. They show the old waits and nothing about the new rule.
+s02-Q41c,She wants to tell them about the attendant.,,,F,Names a topic. It leaves out what the detail does to a listener.
+s02-Q41d,It means a kind of insertion.,,,E,Matches the look of another word. The parts and the sentence were not tested.
+s02-Q41e,"Both groups knew the time, so we read the wording.",,,R,"The knowing now comes first, so the sentence says something new."
+s02-Q41f,"Yes, because she was very sure.",,,G,Being sure is not a count. The vote needs something she saw.
+s02-X41a,"Everyone will remember, because two of six came late.",,,G,Arriving late says nothing about remembering. The promise has nothing under it.
+s02-X41b,“Yesterday two of six arrived after it ended.”,,,H,Repeats the count and does not say what it supports.
+s02-Q42o,The earth would fall out.,,,A,Nothing in the story says the basket is broken. The trouble is who needs it.
+s02-Q42a,It was his job because he should do it.,,,H,The reason says the opinion again. Nothing from the story explains it.
+s02-Q42b,C at “He has even practiced the expression he will wear.”,,,J,That is a detail from the story. The rest of the piece is not set up to prove it.
+s02-Q42c,*Law*. It is about laws.,,,J,Names a topic word. It does not join two ideas.
+s02-Q42d,"3, there was a jar with a crack.",,,J,A thing in the story. Nobody chose it.
+s02-Q42e,Listening.,,,O,One word is a topic. It does not say what the story shows about listening.
+s02-Q42f,“Could we hear her from here?”,,,H,Copies his words and explains nothing.
+s02-Q42g,The end. Do you like clay?,,,J,Neither line has anything to do with the claim.
+s02-X42a,Copying.,,,O,A topic. It does not say anything about copying or people.
+s02-X42b,She made a copy. There were goods. They had a tally.,,,J,Three facts in a row. Nothing ties them to a claim.
+s02-Q43o,Walls and water.,,,O,Two topics. A theme says something about them.
+s02-Q43a,"There is a hearing, a jar and a rope.",,,J,Lists what is in the story. There is no claim for the rest to prove.
+s02-Q43b,"In section 3 he says, “This is where it ends.”",,,H,Quotes him and stops. The reader is left to work out why it matters.
+s02-Q43c,I made my handwriting neater.,,,J,"The words are the same, so the argument sounds the same."
+s02-Q43d,Another thing is that he moved over again.,,,J,"Says the first reason a second time, so the argument does not grow."
+s02-Q43e,That is all I have to say about the jar.,,,J,Stops the paper. It does not finish the argument.
+s02-X43a,1: “I was at the door.”,,,H,A line from the story. It explains nothing about a choice or a theme.
+s02-X43b,Everything is good.,,,J,"Names no row, so nobody can tell what was checked."
+s02-Q44o,Crosses out *carved*.,,,B,Takes out a fact and leaves the praise.
+s02-Q44a,"Marks “to destroy” and says, “That is what he did.”",,,T,An aim is read as a result.
+s02-Q44b,He sounds powerful.,,,F,No words from the opening behind it.
+s02-Q44c,Anu and Bel made Babylon great and founded a kingdom.,,,R,"The king is gone, so his claim turns into a fact."
+s02-Q44d,The keeper stops Iddin and asks whether everyone can hear.,,,R,The person who acts has changed.
+s02-Q44e,Gods.,,,A,A topic with nothing said about it.
+s02-Q44f,Checks the first sentence.,,,T,A claim of the king is reported as something that happened.
+s02-Q44g,He will light up the houses.,,,C,The picture is taken as a real light.
+s02-Q44h,How tall is the stone?,,,K,A true subject that does not reach the question.
+s02-X44a,They sew the books at noon.,,,C,The stitch is read as real thread.
+s02-X44b,To persuade.,,,F,A purpose with no words behind it.
+s02-X44b,Decree is the count.,,,E,A meaning that does not fit the sentence.
+s02-M2a,Archive means storehouse.,,,E,A nearby word in the paragraph is taken as the meaning.
+s02-M2a,A mesh tool.,,,C,The comparison is read as a real tool.
+s02-M2b,Stingy is neutral.,,,D,The blame in the word is missed.
+s02-M1a,Baskets.,,,A,A topic is given for the idea.
+s02-M1b,There was a painted rectangle.,,,H,The detail is copied and nothing says what it shows.
+s02-M1c,An excellent decision.,,,B,Praise takes the place of what happened.
+s02-M3a,Verify means decorate.,,,E,A meaning that was never tested in the sentence.
+s02-M3b,I just knew.,,,G,Being sure stands in for a clue.
+s02-M3c,The clerk verified the basket with paint.,,,E,The word is used with a meaning that does not fit.
+s02-M3d,The archive is a big basket.,,,E,The word is misused aloud.
+s02-Q46a,Baskets are in the article.,,,A,Still a topic.
+s02-Q46b,Connects “I have” to “in Babylon.”,,,E,The nearest words are taken without testing the sentence.
+s02-Q46c,"A visitor said that he was like a father, so people loved him.",,,G,Praise the king wrote is taken as proof.
+s02-Q46d,"Strongest, because everybody agreed with him.",,,G,Nothing in the text shows that anyone agreed.
+s02-X46a,Two listeners prove lasting peace.,,,G,A small count is used to prove a promise.
+s02-X46b,Preserve means change.,,,E,The opposite of the meaning.
+s02-X46b,To inform.,,,F,A purpose with no words behind it.
+s02-Q47o,A receipt is the goods.,,,E,The record is mixed up with the thing.
+s02-Q47a,"If a man owns a field, then he must own the farmer.",,,A,The law is misread.
+s02-Q47b,The careless neighbor floods the farmer’s field.,,,R,The join changes who does what.
+s02-Q47c,Nothing. Lazy means that he did not do the work.,,,D,The attitude is missed.
+s02-Q47d,"He has an obligation, so he can choose to cultivate it or not.",,,E,An obligation is not a choice.
+s02-Q47e,He has to keep the tablet clean.,,,C,"Only the washing is seen, with nothing about the debt."
+s02-Q47f,To inform.,,,F,No words from the law are tied to the purpose.
+s02-Q47g,"45, because then the owner has to pay for the storm.",,,A,In law 45 the loss falls on the tiller.
+s02-X47a,Light a lamp.,,,C,The picture is taken as a real lamp.
+s02-X47a,Officious simply means official.,,,D,The critic’s disapproval is missed.
+s02-X47a,A receipt is the grain.,,,E,The record is mixed up with the goods.
+s02-X47b,To persuade.,,,F,A purpose with no words behind it.
+s02-Q48o,Nowhere. He wants no rules posted.,,,A,His request is misread.
+s02-Q48a,"Yes, so weak people were safe in Babylon.",,,T,A stated aim is reported as a result.
+s02-Q48b,The agent pays the merchant six times the sum in law 107.,,,R,It changes who pays whom.
+s02-Q48c,It shows that scribes helped everyone who came.,,,G,What is imagined is taken as proof.
+s02-Q48d,Rules in our town.,,,O,A topic with no position.
+s02-Q48e,Rules should be posted because Hammurabi’s stone is in Paris.,,,K,A true fact that does not support the reason.
+s02-Q48e,"Seven visitors, a tall stone, lost gloves.",,,J,Facts in a list with no reason over them.
+s02-Q48f,"Also, another thing is the stone.",,,J,The words add a detail and do not connect the reasons.
+s02-Q48g,"If you do this, nobody will ever argue again.",,,G,A promise nothing supports.
+s02-X48a,"The speaker guarantees peace, so it is certain.",,,G,Confidence is taken as evidence.
+s02-X48b,"The speaker guarantees peace, so it is certain.",,,G,The promise is used as proof.
+s02-X48b,"Receipts concern property, so posting always works.",,,K,A true fact does not reach the reason.
+s02-X48b,Receipt. Two readers. Amount. Quarrels.,,,J,Loose details with no reason over them.
+s02-Q49o,It tells us that posting works everywhere.,,,G,A small count is stretched to the whole town.
+s02-Q49a,"1, because it is true.",,,K,A true fact that does not reach the reason.
+s02-Q49a,"3, because Nia says so.",,,G,A prediction is taken as evidence.
+s02-Q49b,"Reyes is wrong, because I like Cole.",,,B,A judgment in place of the argument’s parts.
+s02-Q49c,This is about rules.,,,O,A topic with no position.
+s02-Q49d,“Then both groups knew which time to use.”,,,H,A quotation is left to explain itself.
+s02-Q49e,This will end confusion for good.,,,G,A promise nothing supports.
+s02-X49a,Both matched.,,,H,A line from the case with no claim.
+s02-X49a,The visitor proves every rule is fair.,,,K,The case is used for a point it cannot reach.
+s02-X49b,Both matched.,,,H,The detail is left to explain itself.
+s02-X49b,The visitor proves every rule is fair.,,,K,A true case is used for a point it cannot reach.
+s02-Q50o,She thinks that posting the rules is a bad idea.,,,P,A limit in the records comes back as a refusal.
+s02-Q50a,"1, because the shed is a big building.",,,K,A fact is offered that the count does not contain and that does not help the reason.
+s02-Q50b,“Seven visitors consulted it for that purpose.”,,,H,The count is quoted and left to explain itself.
+s02-Q50c,Is it good?,,,Q,"Asks for praise, so the reader has nothing to look for in the evidence."
+s02-Q50d,"It proves everything, so don't change a word.",,,G,Sureness stands where a place and a request belong.
+s02-Q50e,My partner agrees with me now.,,,P,"The partner had raised a doubt, and it comes back as agreement."
+s02-Q50f,I put a comma after Saturdays.,,,Q,The edit leaves the cue unanswered.
+s02-Q50f,I threw the old one away and only have this.,,,I,"The earlier version is gone, so nobody can see the change."
+s02-X50a,The reader agrees that the notice solves every problem.,,,P,A doubt comes back as agreement.
+s02-X50b,"The notice solves every problem, because one visitor has read it.",,,Q,"A comma and a verb changed, and the claim is as big as before."
+s02-Q51o,Because then nobody will ever have to wait.,,,T,A record she asks for is reported as a cure for waiting.
+s02-Q51a,Nothing. Both words join the sentence.,,,L,"The link is seen, and its job is missed."
+s02-Q51b,The action should stay by the ramp because a reminder should be close.,,,R,What stays by the ramp has changed.
+s02-Q51c,"No, because she is on the other side.",,,G,"Being an opponent is offered as proof, with no line behind it."
+s02-Q51d,Look at the board again.,,,E,"Only the parts of the word are used, and the sentence is not tested."
+s02-Q51e,"Because some people like short signs, the full rule helped at the shed.",,,L,Two ideas that pull apart are joined as cause and effect.
+s02-Q51f,"Because we need a date on each rule, drafts get old.",,,L,Cause and effect have traded places along with the order.
+s02-X51,"Visitors could not read it because it survived. A reader explained it, so they understood the hours.",,,L,Survival is made the cause of not being able to read.
+s02-X51,"Although the copy survived, the visitors explained it to the reader because they understood the hours.",,,R,The visitors and the reader have traded jobs.
+s02-Q52o,She needed him to give her the tablet to keep.,,,A,"The waiting is seen, and what she was waiting for is misread."
+s02-Q52a,It brings back that scribes had to be good at writing.,,,N,The last sentence is tied to an idea the argument never made.
+s02-Q52b,"The first one makes it stronger, because it shows who is right.",,,M,An insult is taken for a reason.
+s02-Q52b,The second one is good because it is another true thing about scribes.,,,N,A new subject is allowed in because it is true.
+s02-Q52c,Nobody's. Niche just means small.,,,D,The push in the word is missed.
+s02-Q52d,The pickup rule only matters to a handful of fussy people.,,,D,The new words push as hard as the old one.
+s02-Q52e,"Rules, signs and help.",,,J,The reasons stand in a row and nothing says what they add up to.
+s02-Q52f,"So vote yes, and please give the town a skate park too.",,,N,The last request has nothing under it.
+s02-Q52f,Only a silly person would vote no.,,,M,An insult stands where the reason should be.
+s02-Q52g,I marked the whole page because all of it is mine.,,,S,No break in the voice is picked out.
+s02-Q52h,"I looked up *official* and it looks like *office*, so it means a room.",,,E,A look-alike part is used in place of the meaning.
+s02-Q52i,"The new one, because I fixed the spelling.",,,Q,"An edit is given as the gain, and the reader is left out."
+s02-X52a,Posting helped two readers find the rule. Those fools deserve silence. Keep the notice up.,,,M,One insult has replaced another.
+s02-X52a,Posting helped two readers find the rule. Some residents disagree. Therefore the council should build a pond.,,,N,The last request still has nothing to do with the notice.
+s02-X52a,"Posting helped two readers find the rule. Some residents disagree. Keep the notice up, or it is bedtime for the lot of you!",,,S,A joke breaks the voice at the end.
+s02-X52b,"Fussy, now picky. It means the same, so the attitude is the same.",,,D,"Both words sneer at the people, and that is not seen."
+s02-Q53o,That the last copy is the only one that matters.,,,I,The earlier copies are treated as if they show nothing.
+s02-Q53a,"1, because then everybody will agree with it.",,,G,A hope is given as if it were a reason.
+s02-Q53b,final,,,I,Nothing tells one dated copy from another.
+s02-Q53c,I typed the old draft and fixed the capitals.,,,Q,The new versions are left on the changes sheets.
+s02-Q53d,"2 pages, because that was the goal.",,,T,The goal is reported as if it had happened.
+s02-Q53e,Found. I trust you.,,,G,Trust stands in for looking.
+s02-Q53f,I made the letters bigger.,,,Q,The comment is not answered.
+s02-Q53g,It is better.,,,H,Nothing says what is different or why it helps.
+s02-X53a,"The council should repair it, so the latch sprang open during both sound tests. Schedule a repair before the next recording.",,,L,The repair is still made the cause of the fault.
+s02-X53a,"The latch sprang open, because the council should repair it. Therefore, schedule a repair before the next recording.",,,Q,Two commas were added and the reason is still backward.
+s02-X53b,The first file has been typed over and saved as Exit 53.,,,I,The first version is gone.
+s02-Q54o,It is about clay tablets from Babylon.,,,A,"The topic is longer now, and it still says nothing about tablets."
+s02-Q54a,"After “a,” because it is a hard word coming up.",,,E,The pause marks the hard word and cuts it off from its meaning.
+s02-Q54b,"After “rental,” where the first comma is.",,,L,"The first comma is taken for the end, and two more conditions are left out."
+s02-Q54c,The listener will think the tiller made the storm.,,,R,"The pause moves a boundary, and nothing in it makes the tiller act on the weather."
+s02-Q54d,A receipt is the price. It works.,,,E,"A shop meaning is kept, and the sentence about goods handed over was not tested."
+s02-Q54e,The scribe wonderfully left a record of a loan.,,,B,The praise has moved to another word.
+s02-Q54f,How long is the feature?,,,x,"A fair question, and not one about a word."
+s02-Q54g,She read it fast.,,,x,Speed is not what the pair is listening for.
+s02-X54a,Every word with a stop after it.,,,x,Write down which words were hard. Nothing is scored.
+s02-X54b,"A scribe is a stone, and the receipt is on it.",,,E,A word is guessed and never tested in its line.
+s02-X54b,Amounts.,,,A,A topic stands in for the idea.
+s02-X54b,The witness read the inscription and the scribe checked the receipt.,,,R,The two people have traded jobs.
+s02-Q55o,"Yes, eight groups used it.",,,T,A request is read as a result. The eight groups came before any trial.
+s02-Q55a,"All three happened, because she said them.",,,T,Saying a thing is taken for the thing taking place.
+s02-Q55b,"Nia Ortiz tried a new rule, so five groups waited more than half an hour.",,,T,"Asking has turned into trying, and the wait has become its result."
+s02-Q55c,"They’re all right, I remember them.",,,E,Nothing was looked up.
+s02-Q55d,I made the title bigger.,,,Q,"The page looks different, and the reader still can’t find the fact."
+s02-Q55e,Do you like it?,,,x,A question about the piece as a whole gives the evidence no test.
+s02-X55a,"Choose the pads because the trial reduced noise (minutes, line 2).",,,T,"The line has changed, and an aim is still reported as something that happened."
+s02-X55a,"Choose the pads, because they stopped the noise (minutes, line 1).",,,Q,"A comma was added, and the claim is the same."
+s02-X55b,It sounds nicer.,,,Q,"A change of sound is named, and the reader learns nothing from it."
+s02-Q56o,That you wrote a lot.,,,I,Two copies are counted and not compared.
+s02-Q56a,Every comma.,,,x,"Marks are counted, and nobody says what they did for a listener."
+s02-X56a,My spelling.,,,Q,"A correction is named, and no reader’s comment."
+s02-X56b,"I only fixed a spelling, so the reason is stronger.",,,Q,"The surface was mended, and the reason is said to have moved."
+s02-P0,"Stone, parks, scribes, weather.",,,J,Facts sit side by side and recommend nothing.
+s02-P7,Three neat copies with only the spelling different.,,,Q,Nothing in the argument has moved.
+s02-P7,One last page.,,,I,"The history is gone, or was never kept."
+s02-P1,"Stone, parks, scribes, weather.",,,J,No claim holds the list together.
+s02-P2,"The stone is tall, so posting works.",,,K,A true fact is given that does not help the claim.
+s02-P2,"Posting ended the waiting at Larch Park (talk, paragraph 4).",,,T,A promise is reported as something that happened.
+s02-P3,"Because some people like short signs, the full rule is needed.",,,L,Two ideas that pull apart are joined as cause and effect.
+s02-P4,Only fools object.,,,M,The people are attacked and their idea is not answered.
+s02-P5,Therefore the town needs a playground.,,,N,Nothing above it leads there.
+s02-P6,A funny story about a scribe with no request in it.,,,J,"It may be a good story, and a council could do nothing with it."
+s02-P8,The visitors explained it to the reader.,,,R,The two sides traded places when the sentences were joined.
+s02-P9,"The joke is my favorite part, so I left it.",,,S,One line speaks to a friend and the rest to a council.
+s02-R1a,The rules in Fen.,,,A,A topic is given for the idea.
+s02-R1a,Dates are wonderful.,,,B,A judgment is given for the idea.
+s02-R1b,There was a register. There was an east entrance.,,,H,Two details are copied and nothing says what they show.
+s02-R1c,The clerk did an excellent job. Everybody should do it like this.,,,B,Praise takes the place of what happened.
+s02-R2a,The clerk sews the record with thread.,,,C,A figure of speech is taken for a real object.
+s02-R2a,Meddlesome means helpful.,,,D,The blame in the word is missed.
+s02-R2a,A register is where you pay.,,,E,A familiar meaning is used and not tested in the line.
+s02-R2b,"meddlesome, technical",,,D,The attitude in the word is not noticed.
+s02-R3a,Revise means copy without change.,,,E,The meaning is the opposite of what the helpers do.
+s02-R3b,I just knew.,,,E,No check is named.
+s02-R3c,"The clerk revised the notice, so it stayed the same.",,,E,The word and the sentence say opposite things.
+s02-R9,"Graph, a chart with bars. It is a chart about animals.",,,E,"The part gets its math meaning, and the word is guessed from its sound."
+s02-R4a,To tell us about rules.,,,F,"A topic is named, and not what the writer wants."
+s02-R4b,It says “doorway.” It says “four of ten.”,,,F,"The choices are listed, and what they do is not said."
+s02-R4b,The notice has a door in it.,,,C,The picture is taken for a real door.
+s02-R5a,Claim: a notice is a doorway.,,,A,A picture along the way is taken for the main point.
+s02-R5b,That four visitors had no device.,,,G,"A counted fact is called bare, and the promise goes by unnoticed."
+s02-R5c,“Four of ten visitors had no device with them.”,,,H,The line is quoted and left to explain itself.
+s02-R5c,"The writer is very sure, so every claim is proven.",,,G,Confidence is taken for evidence.
+s02-R6a,She talks about signs.,,,A,A topic is given for the request.
+s02-R6b,No mistakes ever again: because he guarantees it.,,,G,The promise itself is taken for proof.
+s02-R6c,C beside every row.,,,T,A reason about later is marked as if somebody had counted it.
+s02-R7,"One page with no date, for the whole unit.",,,I,A single page cannot show a range.
+s02-Q58a,"The first answer again, copied neatly.",,,Q,The page is tidier and the answer has not moved.
+s02-Q58b,"More, because the visitor says he is like a father.",,,G,The praise is taken for a real reply.
+s02-Q58c,She agrees with me.,,,P,"The partner had a doubt, and it comes back as agreement."
+s02-Q58d,A person who writes.,,,E,"The part is known, and the whole word is not checked."
+s02-Q58e,Yes. Rules. Because.,,,L,The link is there and joins nothing.
+s02-Q58f,Read more.,,,x,A wish with no book and no time.
+s02-X58a,Approved means it is a nice time.,,,E,The word is not tested against the notice.
+s02-X58a,To inform.,,,F,"A purpose is named, and nobody could tell which notice it belongs to."
+s02-X58b,Nothing. The notice guarantees that both gates agree.,,,G,One notice is taken as proof about another gate.
+s03-X63a,The front side of the storm.,,,AA,"The everyday sense is used, and no second kind of air is named."
+s03-X63b,When will the rain stop?,,,W,No words from the passage led to the question.
+s03-X64a,A unit of weight for weather.,,,V,"A word part is used alone, and the label is ignored."
+s03-X64b,What date will a tornado strike?,,,W,Nothing in the passage could help with the question.
+s03-X65a,A watch means a tornado is coming for sure.,,,A,A possible event is called certain.
+s03-X65b,It will rain for 60 percent of the afternoon.,,,B,The chance is read as a share of the time.
+s03-X66a,Both of them say a tornado is certain.,,,A,"A possible event is called certain, and nothing new is named."
+s03-X66b,It sounds serious.,,,W,No words are copied from either place.
+s03-X67a,"The ad, because it sounds sure.",,,C,A confident voice is taken as a reason to believe.
+s03-X67b,It never misses.,,,W,"The claim is copied, and nothing from the ad shows what is missing."
+s03-X68a,I want to talk about heat.,,,X,starts over and leaves the partner out
+s03-X68b,How cold will it get?,,,W,"neither page helps, and no detail is given"
+s03-Q69o,A useful notice should be close to the action.,,,E,one word is changed and the rest is copied
+s03-Q69c,Nothing. You can search for it.,,,S,a title alone is taken as enough
+s03-Q69d,That the gadget works.,,,C,an exact quotation is taken as proof
+s03-Q69e,"Yes, if the wind is strong.",,,W,no words from the page
+s03-X69a,"Quotation marks are right, and the gaps in the entry are empty.",,,S,only the printed title and address stand
+s03-X69b,Meteorologists often rely on large computer programs (National Severe Storms Laboratory).,,,E,one word is swapped and the rest is copied
+s03-X69b,Big programs help judge if tornadoes could form.,,,R,the idea has no credit
+s03-Q70b,When will the rain reach town?,,,D,still asks for the time
+s03-Q70d,"Neither one, because forecasts are guesses.",,,W,no words from the page
+s03-Q70f,I kept “what day will the next blizzard come?” because I want to know.,,,D,keeps a demand that no page can meet
+s03-X70a,What day will hail hit my street?,,,D,keeps the date that no page can give
+s03-X70b,They grow differently.,,,W,no page is named and no detail is given
+s03-Q71a,In the left box: Mara felt that it was her fault.,,,U,a guess is written as something that happens
+s03-Q71b,"One, because rain does that.",,,M,a story detail is used as evidence about real storms
+s03-Q71c,It rained at noon.,,,I,an expected line is read as something seen
+s03-X71a,The storm will reach us before supper.,,,U,a prediction is called something seen
+s03-X71b,The farm log proves that the storm will reach them.,,,M,a story log is used as scientific proof
+s03-Q72a,Radar,,,F,names the topic and no plan
+s03-Q72b,Sun. Ground. Air.,,,G,a list that explains nothing
+s03-Q72f,It rained at noon.,,,I,a prediction reported as seen
+s03-Q72g,Keep the second one because it is longer.,,,G,gives no idea that the detail helps
+s03-X72a,Hail Facts,,,F,names a topic and shows no plan
+s03-X72b,Hail → ice → storm (Hail Basics),,,G,does not explain why ice looks different
+s03-X72b,"Fast freezing traps bubbles, so the ice is cloudy.",,,R,no credit
+s03-Q73a,It looks neat.,,,F,praises the layout and says nothing it does
+s03-Q73d,Hail can be big. I just know it.,,,W,no page behind the fact
+s03-Q73e,Fact 1; Fact 2; Fact 3,,,F,numbers in place of groups
+s03-Q73f,A drawing of a cloud.,,,G,shows the topic and explains nothing
+s03-X73a,Both are icy.,,,W,one idea for both rows and no words from the page
+s03-X73b,It looks neat.,,,F,says nothing about what a reader can compare
+s03-Q74a,Big machines,,,G,as vague as before
+s03-Q74b,At 11:00 it was raining in town.,,,I,an expected thing reported as seen
+s03-Q74e,Hail is stuff that falls.,,,G,says the topic again with no detail
+s03-X74a,Snow is snowy.,,,G,repeats the topic
+s03-X74a,Snowflakes are just groups of ice crystals that cling to each other as they fall toward the ground.,,,E,one word changed in a copied sentence
+s03-X74b,Wind blows snow around (National Severe Storms Laboratory).,,,G,neither place is named
+s03-X74b,Wind can blow falling snow or pick up snow from the ground.,,,R,no credit
+s03-Q75a,Therefore in pair 1,,,H,a balloon does not cause a station to measure
+s03-Q75b,Our forecasters are the best you can get.,,,J,still selling
+s03-Q75c,"A, because computers are always right.",,,K,promises more than the page does
+s03-Q75f,So radar always knows.,,,K,a guarantee
+s03-X75a,Drops freeze. Therefore summer is fun.,,,H,the two ideas have no such link
+s03-X75a,"Drops freeze, and this amazing guide explains it.",,,J,still selling
+s03-X75a,So all dark clouds make hail.,,,K,the page promises no such thing
+s03-X75b,I changed *Therefore* because it sounded better.,,,H,does not say how the ideas are related
+s03-Q76a,It means four.,,,V,a guess from the sound
+s03-X76a,I still think you need a lot of snow.,,,X,leaves out the partner's evidence
+s03-X76b,Wind makes blizzards. So every windy day is a blizzard.,,,K,a new guarantee the page does not support
+s03-X76b,"Every blizzard needs heavy snowfall, and it is very cold.",,,X,neither note was used
+s03-Q77o,"Eli, because he comes first.",,,Y,*his* could mean the driver
+s03-Q77a,"Eli called him, and he found the road.",,,Y,now two words are unclear
+s03-Q77b,It sounds right the way it is.,,,Z,nothing was checked
+s03-X77a,She described the visibility.,,,Y,she could be either sister
+s03-X77a,Mara described the visability.,,,Z,the page has the spelling
+s03-X77a,Mara described the visibility. Buy it now!,,,J,still selling
+s03-X77b,It helped me a lot.,,,W,nothing from the page is named
+s03-X77b,I spelled it how it sounds.,,,Z,the page was not used
+s03-Q78a,Pages pasted from another file.,,,L,not one sitting
+s03-Q78b,"The fact is there, and the agency is not.",,,R,the credit was lost in typing
+s03-X78a,"One page from home and two from today, called three.",,,L,joined from different days
+s03-X78a,Some hail melts before it lands. (No agency named.),,,R,the credit was lost
+s03-X78b,"I posted it, so I have worked with a reader.",,,T,no reader has answered yet
+s03-Q79c,"Thank you, I will think about it.",,,T,nothing in the report changed
+s03-Q79e,Now forecasters always know.,,,K,a guarantee
+s03-X79a,I read the comment. (The line is the same.),,,T,posting and reading are not a revision
+s03-X79a,"Fog is thick. As a result, heat alerts are orange.",,,H,one idea does not cause the other
+s03-X79b,It just sounds right.,,,H,no relationship from the page
+s03-Q80o,"C, A, B",,,N,the ending comes before the question
+s03-Q80b,It looked nice.,,,O,the display is praised and not used
+s03-Q80c,Nothing changed.,,,P,misses the change of voice
+s03-Q80e,"Three facts from three parts, in no order",,,N,nothing leads to the next fact
+s03-Q80g,A big cloud with no words,,,O,a picture that explains nothing
+s03-Q80f,Precipitation: when it precipitates.,,,P,the same word again
+s03-Q80j,I only heard “radar.”,,,Q,the end of the line was lost
+s03-X80a,Grows. Falls. Melts. Ice.,,,N,steps in no order
+s03-X80a,Two balls of ice with no labels,,,O,a picture that explains nothing
+s03-X80b,Hail is frozen precipitation that can grow to very large sizes.,,,P,"the page’s own sentence, said again"
+s03-Q81a,A large storm cloud with no words,,,O,decoration
+s03-Q81d,I only heard the start.,,,Q,the end of the line was lost
+s03-X81a,Brief shower → strong wind,,,O,the display still says something the entry does not
+s03-X81b,"Brief, intense snow showers accompanied by strong, gusty winds.",,,P,the entry read out again
+s03-P1,"None of the pages gives a date, so I will guess.",,,D,
+s03-P2,"The ad sounds certain, so it is my strongest source.",,,C,
+s03-P3,"Winter Types, as the whole entry",,,S,
+s03-P4,Snow is frozen. Wind moves. Some snow fell yesterday.,,,F,
+s03-P5,Visibility drops because it is reduced.,,,G,
+s03-P6,Snow fell yesterday; therefore my report has three headings.,,,H,
+s03-P7,The radar echo is tomorrow’s forecast.,,,I,
+s03-P8,"Buy it, this gadget is awesome!",,,J,
+s03-P9,The gadget will catch every storm.,,,K,
+s03-P10,I posted it and left it.,,,T,
+s03-T1,Loose facts with no path to an answer,,,N,
+s03-T2,Holds up a picture of a storm and says nothing about it,,,O,
+s03-T3,"The formal line said again, word for word",,,P,
+s03-Q82o,The storm is sure to come in both.,,,A,a watch read as certain
+s03-Q82a,A heart that weighs a gram.,,,V,the part is guessed and not checked
+s03-Q82b,"It was 10:30, therefore it was closer.",,,H,a link of cause between two times
+s03-Q82c,Reflected: thought about.,,,AA,an everyday sense that does not fit
+s03-Q82d,"Therefore, because it sounds formal.",,,H,chosen for its sound
+s03-Q82f,The listener lost the last two words.,,,Q,the voice fell away
+s03-X82a,Cleaning off the dust,,,AA,the everyday sense
+s03-X82b,"Showers vary, therefore flurries are light.",,,H,a link of cause for a difference
+s03-X82b,"Showers will cover the ground, but flurries won’t.",,,K,possible has become certain
+s03-X85a,"An updraft always makes hail, and it always lands.",,,K,the promise is still there
+s03-X85a,A careful sentence beside “Updraft → hail always reaches the ground”,,,O,the old diagram is left
+s03-X85a,The hail falls when the updraft can no longer support the weight of the hailstone.,,,E,the printed line
+s03-X85b,It has arrows and it is neat.,,,O,no label matched with the claim
+s03-X86a,Reader B is right because weather changes.,,,X,Reader A is left out
+s03-X86a,Several runs guarantee one exact result.,,,E,the printed view copied
+s03-X86b,"Reader B, because nobody can know the weather.",,,W,no words from the passage
+s03-X86b,"Reader A, because they ran it several times.",,,W,the second sentence is not used
+s03-T1b,Loose facts with no path to an answer,,,N,
+s03-T2b,Holds up a picture of a storm and says nothing about it,,,O,
+s03-T3b,"The formal line said again, word for word",,,P,
+s03-T1c,Loose facts with no path to an answer,,,N,
+s03-T2c,Holds up a picture of a storm and says nothing about it,,,O,
+s03-T3c,"The formal line said again, word for word",,,P,
+s04-Q87e,He wrote a letter to London.,,,A,tells what he did and stops there
+s04-Q87e,He was a genius.,,,J,no place in the profile is given
+s04-X87a,Her name is Asha and she is a reader.,,,A,names her and stops
+s04-X87a,She compared three copies.,,,A,repeats what she did
+s04-X87b,Because she is a careful person.,,,J,no detail from the opening
+s04-Q88e,"He wrote a letter, then he read the names, then he went to Egypt.",,,A,"events in a row, with nothing said about what each adds"
+s04-Q88e,He was very smart and never gave up.,,,J,no place in the profile
+s04-X88a,It is about Luis and a mark.,,,A,names the subject and stops
+s04-X88b,It says he grouped the marks.,,,A,repeats the sentence with nothing about what it adds
+s04-Q89c,"Yes, *that* has *hat* in it, so it means something you wear.",,,D,a familiar piece settles the whole word
+s04-Q89e,It is about three members of the crew.,,,B,"the topic, with nothing about its job"
+s04-X89a,It is about a child who carved on a box.,,,B,"the topic, with nothing about its job"
+s04-X89b,Somebody who makes things.,,,D,nothing from the part *glyph*
+s04-Q90b,It means writing.,,,D,the root alone; *re-* is left out
+s04-X90a,It is about clay.,,,B,"the topic, with nothing about chapter 1"
+s04-X90b,The tablet was full of postscript.,,,D,any writing at all; *post-* is left out
+s04-Q91a,"I guessed right, so I didn't look.",,,F,no check
+s04-Q91b,"Meaning 1, having the power to decide.",,,E,"the first meaning, with no look at the chapter"
+s04-X91a,It is about matching copies.,,,B,"the title, with no problem named"
+s04-X91b,"Meaning 2, sending a page by telephone line. It was in the entry.",,,E,no look at the passage
+s04-X91b,"My guess was a sketch, and that is fine.",,,F,no check
+s04-Q92f,The last chapter is about letters.,,,B,"the topic, with nothing about chapter 1"
+s04-X92a,It is about signs for sounds.,,,A,names the subject and explains no example
+s04-X92b,It adds a chapter called Sounds.,,,B,the title does all the work
+sC-A59a,"A, painted it a new color",,,A,"The thread was the wrong color, and nobody painted the goose."
+sC-A59b,"B, he is angry that Mr. Abara knocked",,,B,"Corin smiles politely, and no words show anger."
+sC-A59c,On Friday he tells the truth.,,,G,Only one end of the change is there.
+sC-A59d,It was silly of Corin to hide it.,,,D,A judgment takes the place of an event.
+sC-A59e,"C, D, A, B",,,E,"The bag comes on Wednesday, after the curtain."
+sC-A59f,"A, Puppets and floods.",,,C,A topic is chosen for a theme.
+sC-A59g,He opened the door.,,,F,The detail never answers the reader.
+sC-A59h,"A, within one hour",,,A,The hour belongs to the mountain creek in paragraph 2.
+sC-A59i,"A, a blue sky is a sign that rain is near",,,B,No line in the article says so.
+sC-A59j,Marsh End has the best crew.,,,D,A judgment takes the place of information.
+sC-A59k,"A, Floods, snow and creeks.",,,C,A topic is chosen for a central idea.
+sC-A59l,A creek can be six inches deep.,,,F,The fact never answers the reader.
+sC-A60a,I; Her; her's,,,H,The forms do not fit their jobs in the sentence.
+sC-A60b,Herself read the gauge.,,,I,The intensive pronoun stands where the subject should be.
+sC-A60c,he; you,,,J,The number and the person still shift.
+sC-A60d,Mr. Dunn told him that he had left his lantern.,,,K,Two men could still own the pronoun.
+sC-A60e,"Nothing, because she just talks badly.",,,L,"A way of speaking is ranked, and no words are found."
+sC-A60f,Me and Rafe been here for a month.,,,L,The line still fits the kitchen and not the record.
+sC-A60g,He has a sore knee and hates Tuesdays.,,,B,The stairs in paragraph 8 go against it.
+sC-A60g,He comes up the stairs two at a time.,,,F,Nothing says what the detail shows.
+sC-A60h,My talking is wrong.,,,L,"A way of speaking is ranked, and no words are compared."
+sC-A60i,I checked it and it is fine.,,,N,Nobody can tell what it was checked against.
+sC-P61a,"The first answer again, copied neatly.",,,M,Copying is taken for revising.
+sC-P61b,Basil handed I and Greta the paint.,,,H,The words traded places and the form stayed.
+sC-P61c,Mr. Dunn told Mr. Pike that he left it.,,,K,Two men could still own the pronoun.
+sC-X61a,She is annoyed.,,,B,"She leaves the umbrella by the door for him, and no words are given."
+sC-X61b,Odile told her that she had left her gloves.,,,K,Two women could still own the pronoun.
+sC-P62a,He gets better at drums.,,,B,"The lines show waiting, not skill."
+sC-P62b,It shows that he changed a lot.,,,F,Nothing says what the detail shows.
+sC-P62c,"The first paragraph again, copied neatly.",,,M,Copying is taken for revising.
+sC-P62d,I checked them.,,,N,Nobody can tell what they were checked against.
+sC-X62,He counts his steps on the ramp.,,,F,Nothing says what the detail shows.
+sC-X62,He said it was good enough.,,,B,The line goes against the claim and is not explained.
+s04-Q93c,Pair 2: a letter is a kind of word.,,,G,treats a part as a member of a group
+s04-Q93e,It is about an ox.,,,B,gives the topic and no job
+s04-Q93f,The chapter is about clay.,,,B,gives the topic and no job
+s04-X93a,"Copying, in every row.",,,B,gives one topic for three different jobs
+s04-X93b,Pressure is a kind of transfer.,,,G,names the wrong link
+s04-Q94a,It is about the word for door.,,,A,names the subject and no way of introducing it
+s04-Q94e,A letter causes a block.,,,G,gives one kind of link to any related pair
+s04-Q94h,It is about the word for door.,,,A,names the subject and shows no development
+s04-X94a,It is about a writing club.,,,A,names the subject and no way of introducing it
+s04-X94b,There are two labels.,,,A,names a detail and not what it does for the idea
+s04-Q95a,"He wants to make a movie, I think.",,,J,gives no words from the page
+s04-Q95d,Korean families all teach this way.,,,N,one invented family stands for everybody
+s04-Q95d,He is nicer now.,,,J,gives no detail from the story
+s04-X95a,Every Korean child feels shy about this.,,,N,one invented child stands for everybody
+s04-X95a,He feels better.,,,J,gives no action from the card
+s04-X95b,He said it to Grandmother.,,,J,tells who spoke and nothing the words show
+s04-Q96c,It is about hats.,,,A,names the subject and nothing it shows
+s04-Q96g,I like my example better.,,,J,gives no reason from the page
+s04-X96a,I like my idea better.,,,J,leaves out both ideas and gives no reason
+s04-X96b,Do you like signs? Yes.,,,J,a question the paragraph can't settle
+s04-Q97b,Champollion,,,H,lifts out the words that name the person
+s04-Q97c,"Yes, it is still a good sentence.",,,H,keeps the grammar and loses the person
+s04-Q97e,2 is E.,,,H,takes out the words that tell which people
+s04-Q97f,"The student, who forgot her lunch, sat by the door.",,,H,sets off the words that tell which student
+s04-X97a,(The booklet) a four-chapter explanation describes writing systems.,,,H,sets off the words that name the subject
+s04-X97b,Because there is a pause there.,,,H,listens for a pause and never tests who is meant
+s04-Q98d,desine,,,I,writes the word the way it sounds
+s04-X98a,"The, booklet, a short guide explains an inscription.",,,H,sets off the word that names the subject
+s04-X98a,"The booklet, a short guide, explains an inscripshun.",,,I,keeps the spelling that matches the sound
+s04-Q99c,Construction.,,,D,*Re-* has been left out. Ask what has happened before.
+s04-Q99d,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-X99a,It means classified.,,,D,"*Re-* is left out, so nothing has changed."
+s04-X99b,Because “The reader” is extra.,,,H,"That part tells who did it. Cover it, and ask who is left."
+s04-X100b,The second code is better.,,,J,The chart shows a difference. It doesn’t say what the code is for.
+s04-Q101d,Lina was a fast learner. The end.,,,O,Nothing happens. Ask to see her do it.
+s04-X101a,The learner was good. The end.,,,O,A trait is named and nothing happens. Ask what the learner does.
+s04-Q102e,nolij,,,I,It’s spelled as it sounds. *Know* is inside it.
+s04-X102a,It means wrote.,,,D,*Re-* is left out. Ask what was there before.
+s04-X102b,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-Q103b,The last sentence is copied.,,,L,Read the three in one voice and listen for the change.
+s04-Q103c,"The same sentence, tidier.",,,M,Ask what a reader can see now that wasn’t there.
+s04-Q103g,"Everyone, the same.",,,L,Read one line from each aloud and ask who would say it.
+s04-X103a,Both sentences copied.,,,M,The feedback names a job. Ask which words it is about.
+s04-X103a,"The guide a short booklet, explains symbols.",,,H,"The marks go around the needed words, or one is missing."
+s04-X103b,They sound the same.,,,L,No words are named. Ask who could say “my partner.”
+s04-Q104d,Carry it.,,,D,The parts have been left out. Ask what a route is.
+s04-Q104f,We’d lose the tablecloths.,,,B,That is what the paragraph is about. Ask what it does.
+s04-X104a,It’s about Nia and two copies.,,,B,A topic is named. Ask what paragraph 2 does for the other two.
+s04-X104b,Messy.,,,C,A usual meaning with no clue. Ask what the other copy was like.
+s04-Q105e,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-X105a,"Yes, because it is more interesting.",,,J,No part of paragraph 1 or 2 is used.
+s04-X105b,It is the last paragraph.,,,C,"That is the usual meaning of *conclusion*, the end."
+s04-X105b,It fits.,,,F,Nothing from the article is beside the entry.
+s04-A1,It is about Clarke.,,,A,"He is named, and no paragraph adds anything."
+s04-A2,C2 is about printing.,,,B,Only the topic. Its place between two parts is missing.
+s04-A3a,An opinion.,,,C,The usual meaning. It has not been tried in the sentence.
+s04-A4a,Writing.,,,D,"*Trans-* has been left out, so nothing goes across."
+s04-A5,An idea formed about someone.,,,E,"The first sense on the card, and not the one that C2 needs."
+s04-A6,I was right.,,,F,Nothing sits beside the first meaning.
+s04-A7,"Ink causes it, the chapter causes C2, a copy causes a transcription.",,,G,One kind of link is used for all three.
+s04-A8a,Marks around *The Cambridge cast*.,,,H,"The words that name the thing are marked, and not the extra ones."
+s04-A9,"evidense, possesion",,,I,"Spelled the way they sound, with no look at the text."
+s04-A10,Only London could study it.,,,J,C3 says that copies reached readers elsewhere.
+s04-A11,Today’s sheets.,,,K,One sitting. Look for the dates of the report.
+s04-Q107a,"The same answer, neater.",,,M,No new words. Ask what the cue wants.
+s04-Q107c,It is about a house.,,,B,Only the topic. Ask what comes next.
+s04-Q107d,A cat.,,,C,"A look-alike word, with no test in the sentence."
+s04-Q107e,I was right.,,,F,Nothing from the entry is beside the guess.
+s04-X107a,It is about the class.,,,B,Only the topic. The step between 1 and 3 is missing.
+s04-X107b,(The new copy) a clearer version changed their reading.,,,H,"The words that name the thing are marked, and not the extra ones."
+s04-Q108d,They are both words.,,,G,The link doesn’t tell us anything about either one.
+s04-Q108e,It is about houses.,,,B,Only the topic.
+s04-Q108g,The same answer.,,,M,No new words. Ask what the cue wants.
+s04-X108a,A glyph is a word.,,,C,"The first idea in paragraph 1, before it changed."
+sC-A109a,"A, the sign on one tablet means “flood”",,,O,That is a piece of evidence in paragraph 2.
+sC-A109b,"2 F, 3 C",,,O,"Both letters name evidence, and neither is a claim."
+sC-A109c,S for paragraph 4,,,P,"Three sentences say the same thing, and none gives a reason or evidence."
+sC-A109c,B for paragraph 5,,,P,The desk by the door and the May work list are missed.
+sC-A109d,"C, the work list for May",,,Q,The list is evidence. It backs the reason up.
+sC-A109e,“because they know this ground”,,,Q,That is the reason.
+sC-A109f,"Say that the shops would do much, much better.",,,R,"It is the same opinion, only louder."
+sC-A109g,"140 people came, and it was an open day.",,,F,The evidence is told again and never tied to the claim.
+sC-A110a,Some people want the room open and some don't.,,,U,No side is taken.
+sC-A110b,"Damp air, 90 tablets, and that is why, and the lids.",,,U,"The reasons run together, and the claim never comes."
+sC-A110c,The library was a school until 1931.,,,T,"It is true, and it helps neither side."
+sC-A110c,Lots of people wanted to get in.,,,V,No count and no source.
+sC-A110d,Also it was damp. Also there are 312.,,,W,"Facts stand in a row, and no link says what they do."
+sC-A110e,"Come on, only a fool would lock it up.",,,X,It insults people and chats.
+sC-A110f,The town should build a pool.,,,Y,A new claim arrives with nothing under it.
+sC-A110g,It should be open because of what she said.,,,Z,The council can't tell who “she” is or what is to be open.
+sC-P111a,"The first answer again, copied neatly.",,,M,Copying is taken for revising.
+sC-P111b,"D, F, B, C, E, A",,,U,"Both reasons come first, and the stalls end up behind the cost."
+sC-P111c,"However, the water for a whole month costs four dollars.",,,W,*However* turns away from the reason that this fact backs up.
+sC-X111a,Fourteen people found the door locked.,,,F,The evidence is told again and never tied to the hours.
+sC-X111b,"A, B, C, D",,,U,The count comes before anybody knows what it is for.
+sC-P112e,"The first part again, copied neatly.",,,M,Copying is taken for revising.
+sC-X112a,Ivo is right.,,,AA,"A side is taken, and neither idea is said back."
+sC-X112b,Why is Bea so hard to please?,,,BB,"The question is about a person, and no fact would answer it."
+s05-Q113a,A player.,,,B,The player is what the wind is compared to.
+s05-Q113c,Flour.,,,B,The flour is what the light is compared to. Read the next two lines.
+s05-Q113f,It’s personification.,,,B,The label is right. What does it make the dough seem like?
+s05-X113a,The gutter has a voice.,,,B,That is the comparison. Ask what you’d hear if you stood under it.
+s05-X113b,They’re both personification.,,,B,A name for the comparison. Ask how the place feels because of it.
+s05-Q114c,It does the same thing.,,,A,Move a hand the way each verb moves.
+s05-Q114f,*Gentle* is just nicer.,,,A,Ask what the ball and the net do now.
+s05-X114a,It would still be raining on it.,,,A,Tap the desk for each verb. Ask what is different.
+s05-X114b,It sounds nicer.,,,A,"Ask what the speaker is doing in the second line, and whether it still makes sense."
+s05-Q115e,They both mean it’s light rain.,,,C,That is the shared part. Ask which one could turn bold.
+s05-X115a,"A, because it’s nicer.",,,G,"A liking, and no line. Ask what each listener does."
+s05-X115b,They both mean quiet.,,,C,"That is the part they share. Ask who whispers to you, and who mutters."
+s05-Q116d,It’s the second one.,,,D,"That is its place. Cover it, and ask what goes wrong later."
+s05-Q116g,My stanza is best.,,,N,Nobody else’s idea is in it. Ask who spoke before you.
+s05-X116a,It comes in the middle.,,,D,"Its place, and not its job. Cover it, and ask why the notebook opens."
+s05-X116b,I think the leaf is pretty.,,,N,"Kai’s idea is missing. Ask what Kai said, and start there."
+s05-Q117f,It’s the third stanza.,,,D,Its place. Ask what we find out just after it.
+s05-Q117g,The singer takes a breath.,,,A,That is what it says. Ask why the singer waited until then.
+s05-X117a,It’s in the middle.,,,D,"Its place, and not its job. Cover it, and ask where the second shadow came from."
+s05-X117b,It was not fast.,,,A,The same words again. Ask why somebody would move like that.
+s05-Q118c,Nothing is lost.,,,A,Ask what has teeth in this poem.
+s05-Q118d,It’s the same.,,,A,"Act out both, and ask who seems to care more."
+s05-Q118e,He really vanished.,,,B,"Read the two lines after it, and ask where his hands are."
+s05-X118a,"Yes, because rain is nice.",,,G,"A liking, and no line. Ask how somebody sounds who insists."
+s05-X118b,It means the same.,,,A,Say “I insist” and “I request” aloud. Ask who would take no for an answer.
+s05-Q119e,It says I.,,,E,"Ask what this person has seen, and then what they want."
+s05-Q119f,It’s told by “I.”,,,E,Put a finger on the first line and the last. Ask what this person wants in each.
+s05-X119a,"It says I, so it’s the speaker’s view.",,,E,"That tells who sees. Ask what they see first, and what they look at later."
+s05-Q120e,It says “me.”,,,E,Ask what the speaker saw just before saying it.
+s05-Q120f,The fish are really leaving.,,,B,"Ask what the fish are made of, and who would like to go."
+s05-X120a,A bully is hurting the speaker.,,,B,Ask what is making the noise. Then ask how it seems to the speaker.
+s05-X120b,It says I.,,,E,"Ask what the speaker could think about at the start, and what at the end."
+s05-Q121f,Kit says I.,,,E,"Ask what Kit has seen by this line, and what is still in Jo’s pocket."
+s05-X121a,Because it’s told with “I.”,,,E,That tells who sees. Ask what this person believed before the lid came off.
+s05-Q122e,A blue stool. A blue stool.,,,F,"That’s what they share. Ask whose stool it is in the story, and what the poem says about who sits there."
+s05-Q122f,They both have a back.,,,F,Ask who tells you about the back in each one.
+s05-X122a,They both wave at a window.,,,F,That’s what matches. Ask what one tells you that the other leaves out.
+s05-X122b,It’s in the middle.,,,D,"Its place, and not its job. Cover it, and ask where “us” came from."
+s05-Q123e,It says he’s a man.,,,B,"Ask when he comes, and what you’d hear if you were in bed."
+s05-Q123f,They’re both about wind.,,,F,"Ask who the wind is in each, and who is watching or listening."
+s05-X123a,"The gate is scared, and the latch talks to it.",,,B,That’s how it seems. Ask what you’d see and hear if you stood there.
+s05-X123b,Both poems have wind.,,,F,That’s what matches. Ask what the wind moves in each one.
+s05-Q124b,It was nice.,,,J,Ask which word was different from the first column.
+s05-Q124c,A piece of the house came off.,,,B,Ask what you would hear if you stood on the porch.
+s05-Q124d,It’s the same.,,,A,"Make both sounds, and ask which one you’d back away from."
+s05-Q124e,It was better out loud.,,,J,"Ask what was in the first column, and which word changed it."
+s05-Q124g,I liked mine.,,,N,Say what the other person heard first.
+s05-X124a,I see ABC on the leaves.,,,,"That's a picture. Ask what can be heard, or if it's quiet."
+s05-X124b,It was nice.,,,J,"Look back at box 1. Ask which word sounded the same, or different."
+s05-Q125f,It’s the first scene.,,,D,Cover scene 1. Ask which line in scene 2 stops making sense.
+s05-X125a,A cup rattles.,,,,"Ask what Nia thought before the cup, and what she knows after it."
+s05-X125b,It’s the first scene.,,,D,"That’s where it is. Cover it, and ask what you’d stop knowing."
+s05-Q126e,It’s how the play finishes.,,,D,Ask what would still bother you if scene 4 were missing.
+s05-X126a,They can both sit.,,,,"That’s the result. Ask what was wrong at first, and who did something about it."
+s05-X126b,It’s the end of the play.,,,D,That’s where it is. Ask what Ash seems to think now about sitting alone.
+s05-Q127e,I was helpful to everyone.,,,K,"Ask what the teller did with their hands, and write that."
+s05-X127a,I found a mitten by the door.,,,,That’s the first teller. Ask whose hand is in the pocket.
+s05-X127b,I was kind.,,,K,"Ask what you did or said, so that a reader can see it."
+s05-Q128i,"The same words, copied neatly.",,,L,Put the two versions side by side. Ask what a reader can find in the new one that isn’t in the old.
+s05-Q128j,I know who she means.,,,M,Cover the names and ask a partner who *she* is.
+s05-Q128j,"*You* for the teller, partway through.",,,O,Trace the teller through every sentence.
+s05-X128a,"The same draft, copied out.",,,L,Read the comment aloud. Ask which word in the first sentence it changes.
+s05-X128a,Then you looked at the rain.,,,O,Ask who looked. Ask what Sam calls himself or herself.
+s05-X128a,She held it out and she took it.,,,M,"Ask who gives and who takes, and use a name or *I*."
+s05-X128b,It sounds good.,,,,"Ask whether it’s long or short, and what a reader feels or finds out because of that."
+s05-Q129b,There are ants on the paper.,,,B,Ask how big an ant looks from across a room.
+s05-X129a,The leaves aren’t moving.,,,P,"Ask what the leaves are doing to the glass, and whether they have stopped."
+s05-X129b,Because the line ends there.,,,,"Ask what a listener knows by then, and what comes next."
+s05-Q130c,It was good.,,,J,"Ask which line, and what the voice did there."
+s05-Q130d,I liked it better out loud.,,,J,"Ask which line changed, and how it had sounded in their head."
+s05-Q130e,It’s the scene that comes before.,,,D,Ask what goes wrong in it that line 3 doesn’t say.
+s05-X130a,I liked the reading.,,,J,"Look at the left side. Ask what was the same, or what wasn’t."
+s05-X130b,It’s in the middle.,,,D,Take scene 2 away. Ask how scene 1 could ever get to scene 3.
+s05-Q131b,It was good.,,,J,"Ask which line, and what the voice did there."
+s05-Q131c,They both have a turning point.,,,F,That’s what matches. Ask what the story tells us that the play has to show.
+s05-Q131f,My answer is the right one.,,,N,Ask the chair to say the question back first.
+s05-X131a,I think it does change.,,,N,That’s your idea. Ask what the partner thinks.
+s05-X131b,They both have a map.,,,F,"That’s what matches. Ask what the poem counts, and what the story tells you that Milo did."
+s05-Q132a,It was better.,,,J,Ask what the speaker seems to feel now.
+s05-P1b,I liked the acting.,,,J,"No voice, hand or wait. Ask what Sam’s voice did in line 6."
+s05-P1d,It was more fun.,,,J,A liking. Ask what the student noticed in one line.
+s05-P1e,It comes third.,,,D,Only its place. Ask what scene 4 uses that scene 3 made.
+s05-P1f,It would be shorter.,,,D,Ask what in scene 4 would puzzle somebody.
+s05-Q133o,They’re the same.,,,C,Ask which one they’d rather be called.
+s05-Q133b,The child says *I* all the time.,,,E,Every line does. Ask which words are about the man.
+s05-Q133c,It means stop.,,,C,"That’s the part they share. Say both to a friend, and ask which one stings."
+s05-Q133d,Real fish swim on him.,,,B,Hold up a hand in front of a lamp. Ask what lands on the wall.
+s05-Q133e,The author uses *I*.,,,E,Every line does. Ask which line lets us see him differently.
+s05-X133a,A robber came to the garden.,,,B,"Nobody came. Ask what the wind did, and why somebody might call that stealing."
+s05-X133b,The speaker says *I*.,,,E,"That’s who is talking. Ask what the speaker sees in line 2, and then in line 4."
+s05-A1b,The same.,,,A,Both words get the water past the line. Ask how each one gets there.
+s05-A2,The arrow was talking and showing off.,,,B,"An arrow on paper can’t talk. Ask who drew it, and how sure that person was."
+s05-A3b,There’s no difference.,,,C,"They share a meaning. Ask which one the storyteller likes, and why."
+s05-A4a,It’s the middle stanza.,,,D,Only its place. Ask what the speaker believed before it.
+s05-A5,It’s told with I.,,,E,Naming the teller isn’t the view. Ask what the teller thinks of the chart in paragraph 1.
+s05-A6a,They’re both about rain.,,,F,"That’s the topic, and the question gives it. Ask what the person in each one finds out."
+s05-A6b,I liked the story more.,,,G,A liking. Ask which words in each text would show the difference.
+s05-A8,Each one is a part of the other.,,,I,One kind of link is used for all three. Ask whether a gust is a piece of a rattle.
+s05-A7,Today’s paragraph.,,,H,One sitting. Look for the dates of the report.
+s05-Q135a,"The same words, neater.",,,L,Ask which words are new.
+s05-Q135c,It’s still light.,,,A,It is. Ask how it gets to the floor each time.
+s05-Q135d,It’s near the end.,,,D,That’s where it is. Ask what the speaker has just seen.
+s05-Q135e,They’d both be about a dog.,,,F,That’s the topic. Ask what the story tells that a poem might only hint at.
+s05-X135a,A monster ate the hello.,,,B,There’s still a creature. Ask what somebody in the front row would hear.
+s05-X135b,I made it better.,,,,"Ask for the one word, and what a reader would picture without it."
+s05-Q136b,I liked the poem.,,,G,"Ask for one line, and what it made them think."
+s05-Q136g,I still think the same.,,,N,"That’s fine. Ask what the other person said, and why it didn’t change your mind."
+s05-X136a,That’s wrong.,,,N,That’s a reply. Ask what the partner thinks first.
+s05-X136b,I like the voice.,,,N,Answer the partner. Does the storm stop? Which words tell you?
+s06-Q137o,When there’s going to be a tornado.,,,,Ask how the office would know.
+s06-Q137b,It was Cline’s fault.,,,E,The profile doesn’t say that. Ask which words tell what made it hard.
+s06-Q137c,O beside “easy to miss.”,,,,Ask whether anybody could point at that on the beach.
+s06-Q137e,He saw that the storm was dangerous.,,,,"Ask what he could see or count, and what he worked out from it."
+s06-Q137f,Both are about warnings.,,,A,Ask what each warning rests on.
+s06-X137a,They’re both about a message.,,,A,That’s what they share. Ask which thing happened first.
+s06-X137a,"The message arrived, and then the water was measured.",,,,Point to “came first.”
+s06-X137b,The clerk saw the water rise.,,,E,Ask which words put the clerk by the water.
+s06-X137b,The reading came first.,,,,"That’s in the clerk’s words, but the observer took the reading. Ask what happened where the clerk was."
+s06-Q138a,By “On September 8.”,,,,"That jump goes forward, back to the storm. Ask for the one that goes back."
+s06-Q138c,They both start with a storm.,,,A,Put a finger on the first event in each one.
+s06-Q138d,It shows that he was great.,,,E,"Ask who says so, and which word does it."
+s06-Q138d,Then he moved to New Orleans in 1901.,,,,That tells the life again. Ask what the jump does for a reader.
+s06-X138a,The gate.,,,,That’s one. Ask what else is in both.
+s06-X138b,They both tell about a gate.,,,A,That’s what they share. Ask what the attendant says first.
+s06-X138b,The attendant did it at 10:20.,,,,Both have that time. Ask how it’s told.
+s06-Q139c,The barometer was low in all three.,,,E,"Ask for the line in the biography. There isn’t one, and that’s a finding."
+s06-Q139d,They all tell about swells.,,,A,"Ask which one has the minutes in it, and who is counting."
+s06-Q139h,Cline’s brother said he was scared.,,,E,"No page tells us that. Name who is missing, and stop there."
+s06-X139a,Both tell about a warning.,,,A,That’s what they share. Ask how big each one makes it sound.
+s06-X139b,Everybody got it at dawn.,,,E,Dawn is when the reading was taken. Ask what the log shows.
+s06-X139b,Why the reading was high.,,,,The historian says nothing about that. Ask what the historian says is missing.
+s06-Q140a,“Sustained” in both.,,,,Both messages have that word. Ask which word is different.
+s06-Q140c,How deep it is in the street.,,,C,Put a finger on the zero. Ask what the bar is counted from.
+s06-Q140d,"That part is safe, because the path misses it.",,,K,Ask what T stands for in the key.
+s06-Q140e,A surge watch comes within 48 hours.,,,,That’s a detail. Ask what the whole first part is telling you about.
+s06-Q140f,There’s a map and a graph.,,,B,Draw a line from one label to one phrase. Ask why it goes there.
+s06-Q140f,The bar shows the water is 7.5 feet deep on land.,,,C,Ask what the bar is counted from.
+s06-X140a,"It’s off the line, so it’s safe.",,,K,"Trace the line, and then trace the shaded area."
+s06-X140a,It’s a station.,,,,Ask what the map shows around it.
+s06-X140b,The water there is 3 meters deep.,,,C,Three meters is counted from the zero. Mark the ground on the same ruler.
+s06-X140b,The bars show the tide and the surge.,,,B,Ask which bar to set beside the ground.
+s06-Q141c,"They had numbers, and then more numbers.",,,D,Ask what the first number came from.
+s06-Q141d,The water is gone.,,,C,"The zero is a mark, and not the bottom of the sea."
+s06-Q141f,It adds numbers.,,,B,"Ask which two numbers, and what they show about “continue.”"
+s06-Q141f,The street was 2.6 meters deep.,,,C,That’s a height above the gauge’s zero. Ask what it’s counted from.
+s06-Q141g,It said the numbers out loud.,,,D,Ask what the voice explained that no number shows.
+s06-X141a,The table shows that it’s over.,,,E,The claim has two halves. Ask what the table says about the second one.
+s06-X141a,1.2 and 1.8.,,,,That’s a rise. Ask where it falls.
+s06-X141b,The voice read out the numbers.,,,D,Ask what it said the numbers are not.
+s06-X141b,Because more waves may come.,,,,That’s the warning. Ask what you heard.
+s06-Q142o,It has to be long.,,,,Ask what a reader would miss if one part were gone.
+s06-Q142a,"Dangerous, because it’s scary.",,,,Ask which word tells how sure they are.
+s06-Q142b,"Ice covered the bridge, and also the bus was late.",,,B,Ask if one made the other happen.
+s06-Q142c,I heard that there were numbers.,,,D,"Point to one line of the script, and ask where the graph says that."
+s06-Q142d,A bar labeled “deep.”,,,C,"The number counts from the gauge’s zero, and not from the ground. Ask where zero is."
+s06-P1h,A chart with no sentence about it.,,,B,Ask which sentence needs it.
+s06-X142a,Message 1 says possible rise. Message 2 says observed rise.,,,B,Nothing joins the rows. Ask what happened in between.
+s06-X142b,"It said the same thing, that messages change.",,,D,The text says that already. Ask what the voice said about the first message.
+s06-Q143a,They start building in June.,,,E,Send the student back to “another vote.”
+s06-Q143c,C beside “Where does the walk end?”,,,,That’s his opening. Ask what he wants the council to do.
+s06-Q143g,The survey proves that the wall would work.,,,E,The survey shows where water reached. Ask which writer hopes for more.
+s06-X143a,Has the archive counted the pages?,,,E,The notice says so. Ask what it doesn’t tell you.
+s06-X143b,"Letter 1. The pages are counted, so it’s all ready.",,,E,Counting doesn’t show that a scan can be read. Go back to the last line of the notice.
+s06-Q144o,It proves that it works.,,,E,Ask whose words they are.
+s06-Q144a,Seen: the town stayed dry.,,,E,Ask where the tray was.
+s06-Q144b,They show where Bellwether floods.,,,E,Point to the words at the top of the page.
+s06-Q144d,"“concrete floodwalls,” because concrete stops water.",,,J,That tells what it’s made of. Ask which words tell how much it can do.
+s06-Q144e,The wall keeps it out.,,,J,The rain is already inside. Ask which way it needs to go.
+s06-Q144g,Field: the strip stayed white.,,,E,The strip was behind the panels. Ask what was past the last one.
+s06-X144a,"All of it, because it stayed dry.",,,E,"Ask how high the water was, and how many times."
+s06-X144b,Nothing is missing. It’s a wall.,,,J,Read the label in the middle of the sketch.
+s06-Q145a,Nothing. It’s true.,,,F,It can be true and still belong to somebody. Ask who wrote it.
+s06-Q145b,The proposed wall crosses the path of the pipe and shows no outlet.,,,F,These are the council’s words with a few left out. Say it with the page covered.
+s06-Q145d,Will the wall stop all floods?,,,E,No source here could answer that. Ask what one of them could answer.
+s06-Q145e,Water would pond inside the leveed area.,,,F,These are copied words. Ask whose they are.
+s06-X145a,Will it stop every flood?,,,E,The card tells about two trials. Ask what it could answer.
+s06-X145b,The gate was closed during two low-water trials.,,,F,"Copied words need marks, and the note needs who, title and date."
+s06-Q146b,Pumps always get the water out.,,,E,Ask when the page says they’re used.
+s06-Q146c,Reason 1: the flyer says that every street has a dry side.,,,E,A seller’s promise isn’t proof. Ask who else says so.
+s06-Q146e,“I agree.”,,,I,"Say back the part you agree with, and add one line."
+s06-X146a,I agree with you.,,,I,Say the partner’s reason first. Then look at which gate trial it was.
+s06-X146b,Claim: it works for everything. Reason: they did a trial.,,,E,One trial had one condition. Ask which one.
+s06-Q147a,The best result so far.,,,H,"Put that into the line, and read it again."
+s06-Q147d,"Script, 1, a set of signs.",,,H,Actors can hold a script. Put your meaning into the line.
+s06-Q147e,The tide record is a script.,,,H,A script holds words to say. Ask what the tide record holds.
+s06-Q147f,Hear the waves with your ears.,,,H,Read the next two sentences. Ask what the sensor does.
+s06-X147a,First: a kind of phone. After: blank.,,,,The first idea can stay. Ask what the fold says.
+s06-X147b,A rock to step on in a river.,,,H,Put it in the line. Ask what the card does for the reader.
+s06-Q148o,It’s the one I thought of first.,,,,Ask what the reader would want to know first.
+s06-Q148a,"The bars, because six and six is easy to see.",,,B,Ask what the river was doing on those days.
+s06-Q148b,That the water stayed for four whole days.,,,E,Ask how many times a day the worker looked.
+s06-Q148d,"The tray stayed dry, so the promise is true.",,,E,"Ask how deep the water in the tray was, and for how long."
+s06-Q148f,Bars with no labels.,,,B,Ask what a new listener would read first.
+s06-Q148g,It proves that the river fills the gutter.,,,E,Point to the two days when the river was low.
+s06-Q148i,"A script is only a kind of writing, like cuneiform.",,,H,That is meaning 2. Ask what a speaker holds.
+s06-X148a,No more tests are needed. It was dry both times.,,,E,"Ask where the gate was, both times."
+s06-X148b,The open gate is safe too.,,,E,Read the box again. Ask what was tried.
+s06-P2,"Buy the panels, because the flyer says they stop floods.",,,E,"Ask who says so, besides the seller."
+s06-P2b,"The tray stayed dry, so the wall will work.",,,E,Ask how a tray differs from Mill Street.
+s06-P2i,Water would pond inside the leveed area.,,,F,These are copied words. Ask whose they are.
+s06-Q150a,The table.,,,B,"Ask which row, and what it told you."
+s06-Q150c,"The marks are added, and the name is still missing.",,,F,Ask who wrote the words.
+s06-Q150e,Point: my display.,,,B,"Ask which label, and what it shows."
+s06-X150a,“Look at the display.”,,,B,Ask what that row tells the council.
+s06-P3a,"A wall stops every flood, so vote yes.",,,E,Ask which source says so.
+s06-P3a2,"A wall stops every flood, so vote yes.",,,E,Ask which source says so.
+s06-P3c,“Here’s my chart.”,,,B,Ask what a listener should see in it.
+s06-P3c2,“Here’s my chart.”,,,B,Ask what a listener should see in it.
+s06-Q151a,The internet.,,,F,Ask which page in the folder it is on.
+s06-Q151b,The wall would stop it. The flyer says so.,,,E,Ask for a source that isn’t selling something.
+s06-X151a,“Three and two.”,,,B,Ask what is counted there.
+s06-X151b,“The gate was open in two of them.”,,,E,Read the label again. Ask what was written down.
+s06-X152a,"“Both routes are on the map, so both are safe.”",,,E,Ask what the second row says.
+s06-A1a,Both are about warnings.,,,A,That’s the subject. Ask what both writers count.
+s06-A1b,One is about sheets and one is about boards.,,,A,"Close. Ask which sentence comes first, and what it makes you look at."
+s06-A2a,"West 22, East 26.",,,B,Those were delivered. Ask how many each district had to put up.
+s06-A2b,The map shows two areas and the table has numbers.,,,B,Ask what the gray box means for the people in it.
+s06-A3a,The voice gave the same numbers.,,,D,Play back one line. Ask where the leaf says it.
+s06-A3b,It doesn’t change. It’s still 26.,,,D,Ask how many of the 26 could go on a board.
+s06-A4a,The east had more spares.,,,E,The table shows what was delivered. Ask what it doesn’t show.
+s06-A4b,"The first writer is in charge, so it must be right.",,,E,Ask what number would show it.
+s06-Q154c,They took a long time.,,,H,Put it in the line. Ask if Cline is pleased or not.
+s06-Q154f,I agree.,,,I,Say it back first. Then add a line.
+s06-Q154g,We all agreed.,,,I,Ask what one person said first.
+s06-X154a,Both are about a notice.,,,A,That’s what they share. Ask what we’d lose without the volunteer.
+s06-X154b,There’s a bridge in the photograph.,,,H,Read what the photograph shows. Ask what a bridge is for.
+s06-Q155o,"It was off the line, so it was safe.",,,K,"Trace the line, and then trace the band."
+s06-Q155c,"There were lots of numbers, and the script had a buoy.",,,B,Ask what the water did between two of them.
+s06-Q155c,The water was 2.603 meters deep on the street.,,,C,Lay a ruler on the zero. Ask what the number is measured from.
+s06-X155a,It says that the water will rise.,,,E,Find the word before *rise*. Ask if that’s a promise.
+s06-X155b,Yes. It’ll go back up to 1.4.,,,E,Ask when the 1.4 was measured.
+s06-Q156a,"The editor said it, so it’s right.",,,E,Ask which number tests it.
+s06-P4a,"I have all nine, so I’m a good writer.",,,G,Ask which page would show that to a stranger.
+s06-P4b,My log is full.,,,G,Ask for one thing that happened in one of them.
+s06-Q156b,I finished all nine pieces.,,,G,That’s a full folder. Ask for a line that shows a skill.
+s06-Q156d,A selection is a vote.,,,H,"Put it in the line. Ask who chose, and what was chosen."
+s06-X156b,I don’t have any. My folder’s full.,,,G,Pick a line that somebody could read two ways.
+sC-A157a,Somebody hung a curtain across the street.,,,CC,The figure is taken as something real.
+sC-A157b,They both mean that you can see them.,,,DD,"The shared meaning is given, and no feeling."
+sC-A157c,They’re both in the story.,,,EE,The link between the words isn’t named.
+sC-A157d,"It’s the same, they still walk.",,,DD,The change in movement and in tone is missed.
+sC-A157e,It’s the middle stanza.,,,FF,"The stanza is placed, and its work isn’t told."
+sC-A157f,The umbrella is broken.,,,FF,"An event is told, and no idea that it helps to build."
+sC-A157g,It’s told with *I*.,,,GG,"The word I is named, and no view."
+sC-A157h,Both are about an umbrella.,,,HH,The comparison stops at the topic.
+sC-A157i,I liked the umbrella better.,,,V,No detail from either text.
+sC-A157j,"A first sentence, and nothing after it.",,,Y,The paragraph stops short.
+sC-A158a,A ceilometer is used at airports.,,,V,"Only one fact, and none of the three jobs."
+sC-A158b,It goes up and comes back and then it knows.,,,U,"No name, and nobody can tell what goes up."
+sC-A158c,It takes a picture of the clouds.,,,A,A fact is misread. The instrument times light.
+sC-A158d,I read it somewhere.,,,V,No source that a reader could find.
+sC-A158e,It has a laser and it is on the ground and it is at airports.,,,W,The ideas sit side by side.
+sC-A158f,It uses a pulse and a base.,,,II,"The words are used, and never explained."
+sC-A158g,"You have GOT to see this thing, it’s awesome!",,,X,The line sells the instrument.
+sC-A158h,That’s all I know.,,,Y,"It stops, and nothing follows."
+sC-A158i,It does the thing with the light.,,,Z,A new reader would ask what thing.
+sC-P159w,"I don’t know, ask someone.",,,BB,"The question is dropped, and the text is never opened."
+sC-P159r,The roof one.,,,DD,"No word, and nothing about how it sounds."
+sC-P159a,"The first answer again, copied neatly.",,,M,Copying is taken for revising.
+sC-P159o,The river rose and also the path was closed.,,,W,The link doesn’t show the cause.
+sC-P159b,A E B D C,,,U,The bubble comes before anybody knows what it is in.
+sC-P159c,"A hammer is useful, too.",,,Y,The ending starts something new.
+sC-X159a,The gate is a dragon.,,,CC,The figure is taken as something real.
+sC-X159a,The storyteller is scared of the gate.,,,GG,Only one end of the change is there.
+sC-X159b,"It has marks, and you look at it.",,,Z,A new reader wouldn’t know what it is.
+sC-P160o,"The same words, written darker.",,,M,Copying is taken for revising.
+sC-P160h,I like stories and facts.,,,V,No line from a page.
+sC-P160a,"The first part again, copied neatly.",,,M,Copying is taken for revising.
+sC-P160b,"It points up, it sends light, it is on the ground, it is at airports.",,,W,The ideas are strung together with commas.
+sC-P160c,"The explanation is calm, and the new line shouts.",,,X,The voice changes in the middle.
+sC-P160d,All of them are good.,,,V,No piece and no line.
+sC-P160e,I got better at writing.,,,V,Nothing on a page shows it.
+sC-P160f,Be better.,,,V,Nobody could tell when it was done.
+sC-P160i,Goal: talk.,,,BB,Nobody could tell whether it was met.
+sC-P160j,Do you like it?,,,BB,No page could answer it.
+sC-X160a,They were all nice.,,,AA,Nobody’s idea is said back.
+sC-X160b,I’ll remember all of it.,,,V,No line is named.

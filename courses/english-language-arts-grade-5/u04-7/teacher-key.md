@@ -12,7 +12,7 @@ Collect the first responses before using this key.
 
 ## s04-X154
 
-Monitoring means checking repeatedly. Stern names it as a way to watch for drought. In the separate park case crews checked for breaks after repair and restored pressure. They needed successful pumping over time to refill the tanks. Repeated checks help guide decisions.
+Monitoring means checking repeatedly. Stern names it as a way to watch for drought. In the separate park case crews repaired the line, restored pressure and checked for breaks. They needed successful pumping over time to refill the tanks. Repeated checks help guide decisions.
 
 Lead with the repaired line and define monitoring. Keep the park and drought cases distinct.
 
@@ -31,7 +31,7 @@ Accept other accurately supported points from paragraph 4. Selections describe p
 
 One possible line: In 2022 the agency chose projects to repair older equipment that delivers and stores water.
 
-Judge the brief oral line only. A written copy is a filing trace. Hear the recording or book a named private turn.
+Check the brief oral line only. A written copy is a filing trace. Hear station 1 live on day 155 and the other stations in day 156 Choice reading.
 
 - Error D. Visitors already know what infrastructure means. Leaves audience-specific language unexplained.
 
@@ -39,6 +39,6 @@ Judge the brief oral line only. A written copy is a filing trace. Hear the recor
 
 Name a contribution from 06, 07 and the issued community pack. Link the details to the stated action. Keep each place and date with its own fact.
 
-Give a descriptive cue only during Response. The scored component is verified once from the saved day 155 record.
+Read this key aloud in Exit filing. Each child underlines the link or marks a gap.
 
 - Error V. The federal account, the city account and the park notice. Gives titles without an integrated explanation.

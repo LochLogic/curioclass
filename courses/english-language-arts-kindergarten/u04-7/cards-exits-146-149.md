@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.7
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 146, 147 and 149
 
@@ -14,8 +15,8 @@ Cards E146 and E149 are made up: say aloud "This card is made up for practice", 
 ## Day 146 card E146
 
 **Read:** "Opinion: I like to watch the seeds spin down. Source: Winged seeds twirl from a maple tree."
-**Pictures:** three finished cards: one with readable words and a painted twirling seed; one with paint over the words; one with painted flowers and readable words.
-**Ask:** "Mark the card that keeps the words readable and shows what the source says." Right: the first card. Wrong: the flowers (K). Paint over the words has no register letter; the repair is to blot with a dry towel and write the words again in dark pencil.
+**Pictures:** three finished cards: one with paint over the words; one with readable words and a painted twirling seed; one with painted flowers and readable words.
+**Ask:** "Mark the card that keeps the words readable and shows what the source says." Right: the card with readable words and the painted twirling seed. Wrong: the flowers (K). Paint over the words has no register letter; the repair is to blot with a dry towel and write the words again in dark pencil.
 
 ## Day 147 sheet E147: page 2 of Trees Help Our Community and page 7 of Planting Together
 

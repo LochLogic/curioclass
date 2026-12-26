@@ -1,10 +1,11 @@
 ---
 piece: story
+audience: teacher
 course: english-language-arts-grade-5
 unit: 4.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Teacher only. Prioritize six three-minute makeups during day 156 Choice reading and date the remaining private turns.
+teacher_note: Teacher only. Partners run makeups at a station during day 156 Choice reading. Date the remaining private turns.
 ---
 # Private pending-turn log
 

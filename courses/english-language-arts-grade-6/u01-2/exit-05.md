@@ -8,14 +8,22 @@ teacher_note: Release only in Exit ticket on day 5. Use the large-print or acces
 ---
 # Day 5 exit ticket
 
+Name: ____________________________    Date: ______________
+
 (1) Neri planned a display alone.
 (2) Bo proposed larger labels, and Neri tried them.
 (3) Visitors could read them from the doorway.
 
-**Writing slip.** How would you summarize the display story without giving your opinion?
+**1. Write alone.** How would you summarize the display story without giving your opinion?
 
-__________________________________________
+| Your summary |
+|---|
+| <br><br><br><br><br>&nbsp; |
 
-__________________________________________
+**2. Then talk.** How would you describe Neri’s response to Bo? Point to a sentence, take turns, and add a reason or a question.
 
-**Partner card.** How would you describe Neri’s response to Bo?
+| What my partner meant |
+|---|
+| <br><br><br>&nbsp; |
+
+☐ My partner says this is right.

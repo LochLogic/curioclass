@@ -8,14 +8,14 @@ credit: ours
 # Observation Route
 
 ~~~text
- Entry >----------+
-                  |
-                  +--- [screen]   ?
-                     You are here
+ Entry       Flag      Screen       Box
+   X----------o----------|-----------[]
 ~~~
 
 Sketch for a classroom story. Invented for practice.
 
-Shade the place you can see from the entry.
+Start at X. The tall screen blocks your view straight ahead.
+
+Shade the object you can see.
 
 What is hidden from this spot? __________________________

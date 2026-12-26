@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 One Saturday a blue ribbon appeared on a bike outside the market. The next week a fresh ribbon was tied to a different bike. Who put the ribbons there? What did they mean?
 
 Rosa thought the ribbons might be prizes for the cleanest bike. Her brother shook his head. The last bike had thick mud on both wheels.
@@ -27,6 +28,7 @@ The man looked puzzled until he noticed the ribbon. Then he laughed and lifted t
 "I deliver vegetables to people who live nearby," he explained. "Blue means that I pick up the basket with the blue tag and go to the blue gate."
 
 Rosa looked past the farm stand. A girl on a bike was just turning the corner. A bright yellow ribbon flew behind her. Rosa knew exactly where to look for a yellow gate.
+<!-- reading-text:end -->
 
 ## Source
 

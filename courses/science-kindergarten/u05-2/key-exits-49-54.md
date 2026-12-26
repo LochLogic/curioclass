@@ -40,15 +40,15 @@ Read the invented prompts from the cards. All thirty show each response on signa
   - Wrong: Touches the flowers and says it will look better so it works. (error E, takes looks for the job)
   - Wrong: Touches the farther cover. (error D, a cover standing off does not shade the open half)
 - **X50b** asks: Same card. Say: I think, because I saw.
-  - Answer: I think the open half needs cover, because I saw the card say it was warmer. Saying because it is nicest is error E.
+  - Answer: I think the open half needs cover, or names the change it needs, because I saw that the open half was in the sun, or that the card says it was warmer. Saying because it is nicest is error E.
   - Wrong: Because it is nicest. (error E, takes looks for evidence)
 
 ## Day 51
 
-- **X51a** asks: Invented for practice. A canopy has a shadow that misses a stone seat. The caption, read aloud, says the open seat was warmer than its covered match. Touch yes or no: is the seat that the shadow misses shaded?
+- **X51a** asks: Invented for practice. Look at the canopy, its shadow and the two stone seats. Touch yes or no: is the seat beside the canopy shaded?
   - Answer: No. Touching yes, because the canopy is close by, is error D.
   - Wrong: Touches yes and says the canopy is close by. (error D, near is taken for shaded)
-- **X51b** asks: Same card. Why does the card say the open seat was warmer?
+- **X51b** asks: Same card. The caption, read aloud, says the open seat was warmer than its covered match. Why was the open seat warmer?
   - Answer: The sun reached it. Saying because it was later in the day is error H.
   - Wrong: Because it was later in the day. (error H, treats the time as the cause)
 
