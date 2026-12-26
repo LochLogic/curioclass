@@ -15,4 +15,4 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 
 Uses · Obsidian ____ Jade ____ Cacao ____
 
-**Sort cards** · Copan, Classic period / Cusco, 1400s / Tikal, Classic period / Tenochtitlan, 1400s. Sort by region. Check the century separately.
+**Sort cards** · Copan, in today’s Honduras, Classic period / Cusco, in today’s Peru, 1400s / Tikal, in today’s Guatemala, Classic period / Tenochtitlan, at today’s Mexico City, 1400s. Sort by region. Check the century separately.
