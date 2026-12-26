@@ -9,7 +9,13 @@ credit: ours
 
 Animal _________________________  Date ______________
 
-What do I want to find out? _____________________________________________
+What do I want to find out?
+
+| Aspect | My question | What I found and where |
+|---|---|---|
+| Body | ______________ | ______________________________ |
+| Habitat | ______________ | ______________________________ |
+| Defense | ______________ | ______________________________ |
 
 | My category | Note | Source title and location |
 |---|---|---|

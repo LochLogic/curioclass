@@ -11,6 +11,6 @@ credit: ours
 
 **Located evidence.** In __________________, the words “__________________” show __________________.
 
-**Explanation.** This detail matters because __________________________.
-
-_______________________________________________________________________
+| Explanation. This detail matters because |
+|---|
+| <br><br><br><br><br><br><br><br><br>&nbsp; |

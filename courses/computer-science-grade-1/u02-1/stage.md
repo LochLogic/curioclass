@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 2.1
 version: draft, not yet taught
 credit: ours
-teacher_note: The stand needs open feet to stay upright. A puppet must be ready behind it. Leave the drawing for someone away today.
+teacher_note: The show needs an upright stage with a puppet ready behind it. Leave the drawing for someone away today.
 ---
 # Paper show
 

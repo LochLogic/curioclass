@@ -1,0 +1,5 @@
+item_id,stretch,unit,day,check,n,code,part,practice,judged,stem,answer,compute,value,path,figure,steps,samples,source,version,skill
+s01-X8a,1,1.1,8,exit,1,SHAPE.S3.2.3,share,,teacher,Decide who uses it first.,Agree on a first user before moving.,,,spoken,,Agree on a first user before moving.,Points to partner and gets a nod. | Claims the spot without agreement.,,,k-share-space
+s01-X8b,1,1.1,8,exit,2,SHAPE.S3.2.4,signals,,teacher,"At the agreed starting marker, say “Walk on go.”",Wait for go to begin walking.,,,spoken,,Wait for go to begin walking.,Starts walking at the sweep. | Starts early.,,2,k-share-space
+s01-X8c,1,1.1,8,exit,3,SHAPE.S3.2.4,signals,,teacher,"During each partner walk, say “Stop.”",Freeze promptly under control.,,,spoken,,Freeze promptly under control.,Stops at the palm. | Continues walking.,,2,k-share-space
+s01-P8-1,1,1.1,8,practice,1,SHAPE.S3.2.3,share,Oral discussion during movement. Give immediate feedback.,teacher,How do you know it's your turn?,Indicate a partner's agreement in words or signs.,,,spoken,,Indicate a partner's agreement in words or signs.,She nodded. | I go when I want.,,,k-share-space

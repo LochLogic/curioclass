@@ -41,7 +41,8 @@ AGENTS.md first.
    - Nothing is scored twice. If a child's own question, display, graph or earlier answer has an error, score it
      once. Judge later answers against the child's own work.
    - Every scoring step rests on something someone is asked or told to do, and the evidence is kept.
-   - Nothing printed gives the answer away. That includes labels, samples, other items and nearby text.
+   - Nothing printed gives the answer to that same question. That includes labels, samples, other items and nearby text.
+     On a daily check with a new example, notes, a model or a definition may stay in view (AGENTS.md, "What a read fails on").
    - The item tests its day's goal. Student words suit the grade. Each item asks for one thing. Sentences in items for
      grades 3 to 5 have 15 words at most.
    Look for the same fault in the unit's other check items. Fix clear cases only in items that already need a new
@@ -80,7 +81,7 @@ AGENTS.md first.
 Put helper files only in `_scratch/l87/tmp/{course}-fix-u{unit}/`. If it already has files, add `-2`, then `-3`. Never
 run git, start another agent or work around a blocked command: report it.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
 
 Your last message, under 200 words: what you fixed, what you left and why, the lead's changes, the ids to solve again,
 both gate results, and what you did not check.

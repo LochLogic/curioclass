@@ -6,26 +6,18 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Show only the requested form during the individual turn. Give no pronunciation or meaning cue. Collect or close this leaf before giving the numbered dictation slip.
 ---
-# Day 120 private reading prompts
+# Day 120: Read words and sentences aloud
 
-Read the word alone first. Then read the sentence.
+Read both words first. Keep the sentences covered until then.
 
-## Word 1
+## Words
 
-Read the word aloud.
+Read the word aloud. multilingual
 
-**multilingual**
+Read the word aloud. reconstructive
 
-Read the sentence aloud.
+## Sentences
 
-The multilingual team could greet visitors in several languages.
+Read the sentence aloud. The multilingual team could greet visitors in several languages.
 
-## Word 2
-
-Read the word aloud.
-
-**reconstructive**
-
-Read the sentence aloud.
-
-The builders used reconstructive work to restore the arch.
+Read the sentence aloud. The builders used reconstructive work to restore the arch.

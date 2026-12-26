@@ -10,10 +10,10 @@ teacher_note: Use the same page in Hook and Retrieval. Point to common zero usin
 
 *invented for practice*
 
-**Picture graph: Game requests**
+**Picture graph: Classroom requests**
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 214" role="img" aria-label="Picture graph of game requests" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
-<text x="4" y="27">Relay</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 214" role="img" aria-label="Picture graph of classroom requests" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
+<text x="4" y="27">Drawing</text>
 <circle cx="119" cy="22" r="4.5" fill="#171717"/>
 <circle cx="140" cy="22" r="4.5" fill="#171717"/>
 <circle cx="161" cy="22" r="4.5" fill="#171717"/>
@@ -21,13 +21,13 @@ teacher_note: Use the same page in Hook and Retrieval. Point to common zero usin
 <circle cx="203" cy="22" r="4.5" fill="#171717"/>
 <circle cx="224" cy="22" r="4.5" fill="#171717"/>
 <line x1="108" y1="36" x2="550" y2="36" stroke="#aaa" stroke-width="1.3"/>
-<text x="4" y="63">Tag</text>
+<text x="4" y="63">Building</text>
 <circle cx="119" cy="58" r="4.5" fill="#171717"/>
 <circle cx="140" cy="58" r="4.5" fill="#171717"/>
 <circle cx="161" cy="58" r="4.5" fill="#171717"/>
 <circle cx="182" cy="58" r="4.5" fill="#171717"/>
 <line x1="108" y1="72" x2="550" y2="72" stroke="#aaa" stroke-width="1.3"/>
-<text x="4" y="99">Maze</text>
+<text x="4" y="99">Puzzles</text>
 <circle cx="119" cy="94" r="4.5" fill="#171717"/>
 <circle cx="140" cy="94" r="4.5" fill="#171717"/>
 <circle cx="161" cy="94" r="4.5" fill="#171717"/>
@@ -37,7 +37,7 @@ teacher_note: Use the same page in Hook and Retrieval. Point to common zero usin
 <circle cx="245" cy="94" r="4.5" fill="#171717"/>
 <circle cx="266" cy="94" r="4.5" fill="#171717"/>
 <line x1="108" y1="108" x2="550" y2="108" stroke="#aaa" stroke-width="1.3"/>
-<text x="4" y="135">Toss</text>
+<text x="4" y="135">Cards</text>
 <circle cx="119" cy="130" r="4.5" fill="#171717"/>
 <circle cx="140" cy="130" r="4.5" fill="#171717"/>
 <line x1="108" y1="144" x2="550" y2="144" stroke="#aaa" stroke-width="1.3"/>
@@ -45,9 +45,9 @@ teacher_note: Use the same page in Hook and Retrieval. Point to common zero usin
 <text x="135" y="176">One dot shows one request.</text>
 </svg>
 
-**Bar graph: Game requests**
+**Bar graph: Classroom requests**
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" role="img" aria-label="Bar graph of the same game requests" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" role="img" aria-label="Bar graph of the same classroom requests" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <line x1="112" y1="167" x2="562" y2="167" stroke="#111" stroke-width="1.3"/>
 <line x1="112" y1="8" x2="112" y2="167" stroke="#111" stroke-width="1.8"/>
 <line x1="162.0" y1="8" x2="162.0" y2="167" stroke="#aaa" stroke-width="1.3"/>
@@ -68,13 +68,13 @@ teacher_note: Use the same page in Hook and Retrieval. Point to common zero usin
 <line x1="512.0" y1="167" x2="512.0" y2="173" stroke="#111" stroke-width="1.3"/>
 <line x1="562.0" y1="8" x2="562.0" y2="167" stroke="#aaa" stroke-width="1.3"/>
 <line x1="562.0" y1="167" x2="562.0" y2="173" stroke="#111" stroke-width="1.3"/>
-<text x="4" y="29">Relay</text>
+<text x="4" y="29">Drawing</text>
 <rect x="112" y="12" width="300.0" height="23" fill="#c2c2c2" stroke="#111"/>
-<text x="4" y="66">Tag</text>
+<text x="4" y="66">Building</text>
 <rect x="112" y="49" width="200.0" height="23" fill="#c2c2c2" stroke="#111"/>
-<text x="4" y="103">Maze</text>
+<text x="4" y="103">Puzzles</text>
 <rect x="112" y="86" width="400.0" height="23" fill="#c2c2c2" stroke="#111"/>
-<text x="4" y="140">Toss</text>
+<text x="4" y="140">Cards</text>
 <rect x="112" y="123" width="100.0" height="23" fill="#c2c2c2" stroke="#111"/>
 <text x="112.0" y="191" text-anchor="middle">0</text>
 <text x="162.0" y="191" text-anchor="middle">1</text>

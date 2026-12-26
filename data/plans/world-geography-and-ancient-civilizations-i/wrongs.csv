@@ -154,3 +154,1119 @@ s02-P23-2,Both say every resident lived better.,,,F,Converts evidence of proximi
 s02-P23-3,Fishing ended when herding began.,,,V,Loses a continuing task.
 s02-P23-4,Every person benefited because people lived close together.,,,F,Generalizes from one settlement to everyone.
 s02-P25-1,Both strips give the same number of years for a centimeter.,,,x,Recheck the two keys separately. Unit 1 error C applies only to the scale.
+s03-X26a,Use a narrow river ending inland.,,,I,Give a private cue for this error only. Accept other supported wording.
+s03-X26b,It's a natural strait.,,,I,Give a private cue for this error only. Accept other supported wording.
+s03-X27a,Jordan is the capital.,,,A,Give a private cue for this error only. Accept other supported wording.
+s03-X27b,Area lettering marks a capital.,,,A,Give a private cue for this error only. Accept other supported wording.
+s03-X28a,"6° W, 32° N for P.",,,P,Give a private cue for this error only. Accept other supported wording.
+s03-X28a,Both east.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-X28b,East and west mean the same place.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-X29,The drive is 210 km.,,,C,Give a private cue for this error only. Accept other supported wording.
+s03-X30a,Nobody can live there because it is dry.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-X30b,No work is possible in dry land.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-X31,July in A gets 31 millimeters.,,,E,Give a private cue for this error only. Accept other supported wording.
+s03-X32,Oil guarantees crowds without water.,,,J,Give a private cue for this error only. Accept other supported wording.
+s03-X32,New homes show the exact population increase.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-X33a,The map proves why every family moved.,,,F,Give a private cue for this error only. Accept other supported wording.
+s03-X33b,House marks give the exact population change.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-X33b,All motives are visible.,,,F,Give a private cue for this error only. Accept other supported wording.
+s03-X34a,The map alone describes supply everywhere.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X34b,The report covers every home.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X35a,Post a slogan because that proves savings.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X35b,Displaying a slogan proves water was saved.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X38,The answer is different.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-X55a,Everyone now has service.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X55a,Our message proves we improved supply.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X55b,Every gate has markers.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X55b,The sign proves better service.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-E1-1,The dug link is the Bosporus.,,,I,Give a private cue for this error only. Accept other supported wording.
+s03-E1-2,Dry cells must all be empty.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-E2-1,Tunisia is a city.,,,A,Give a private cue for this error only. Accept other supported wording.
+s03-E2-2,Tunis is west of zero.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-E2-2,"10° E, 37° N.",,,P,Give a private cue for this error only. Accept other supported wording.
+s03-E2-3,7° E.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-E2-4,North.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E2-5,240 km by road.,,,C,Give a private cue for this error only. Accept other supported wording.
+s03-E3-1,0 °C from the bar.,,,E,Give a private cue for this error only. Accept other supported wording.
+s03-E3-2,39.6 millimeters.,,,E,Give a private cue for this error only. Accept other supported wording.
+s03-E3-3,Dry land has no residents.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-E3-4,The coast guarantees drinking water.,,,L,Give a private cue for this error only. Accept other supported wording.
+s03-E3-5,Oil explains every job.,,,J,Give a private cue for this error only. Accept other supported wording.
+s03-E3-6,Oil guarantees growth.,,,J,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-1,A private family album.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-2,Both 2011.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-3,On the Black Sea.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-4,Red means fire.,,,K,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-4,Colors show why people moved.,,,F,Give a private cue for this error only. Accept other supported wording.
+s03-E4b-1,Rain made the islands.,,,M,Give a private cue for this error only. Accept other supported wording.
+s03-E4b-2,Water played no part.,,,N,Give a private cue for this error only. Accept other supported wording.
+s03-E4b-3,Buildings prove the population doubled.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-P26-1,Everyone chose this place for the same reason.,,,F,Separate what is visible from individual decisions.
+s03-P26-2,It tells what every resident wants.,,,F,A water line gives no motives.
+s03-P26-3,The Persian Gulf is land surrounded by water.,,,x,Check which side of the shore is land.
+s03-P27-1,Two identical lines with no distinction.,,,x,Use a separate line convention for each.
+s03-P27-2,A country outline alone locates the government office by city.,,,A,A boundary does not locate a seat.
+s03-P28-1,East points right.,,,x,Turn all four directions with north.
+s03-P28-2,Longitude stays fixed.,,,x,Follow the horizontal line to its side label.
+s03-P29-1,"9° E, 16° N.",,,P,Start at the side margin.
+s03-P29-2,Use the straight gap again.,,,C,Each turn adds a segment to measure.
+s03-P30-1,Equal rain forces the same settlement pattern.,,,x,Compare building space or access.
+s03-P30-2,One population count proves growth.,,,G,Growth needs comparable evidence over time.
+s03-P30-3,Either place must work equally well because rainfall matches.,,,x,Look for protection and access.
+s03-P31-1,A dark cell proves the population rose.,,,G,One estimate does not give a change.
+s03-P31-2,The high points show summer rain.,,,E,Check which unit belongs to a point.
+s03-P31-3,A dry month proves nobody lives there.,,,D,Distinguish a climate reading from evidence of residents.
+s03-P31-4,A river line proves all homes have drinking water.,,,L,Seek actual access evidence.
+s03-P32-1,Degrees Celsius.,,,E,Trace the bars to the rain label.
+s03-P32-2,Soil under both keys.,,,K,Read the local key for each view.
+s03-P32-3,The project says all residents have the same job.,,,x,A survey topic cannot describe every resident.
+s03-P32-4,Loss of water could never affect travel.,,,N,Check which paths depend on usable water.
+s03-P33-1,The image shows why every resident left.,,,F,A surface does not reveal motives.
+s03-P33-2,A dark patch proves every fisher returned to work.,,,F,Look for evidence of actual livelihoods.
+s03-P34-1,Every route would close.,,,O,Limit the effect to paths that depend on the stop.
+s03-P35-1,Nothing could interrupt it once we share.,,,H,Trace what needs to happen after sharing.
+s03-P36-1,Our audience got better water service because we shared.,,,H,Use the observed handoff or presentation.
+s03-P55-1,Stop because sharing proves access improved.,,,H,Compare the purpose with documented results.
+s03-P34-2,Supply can never affect movement.,,,N,Trace what happens to a trip when a stop disappears.
+s03-P35-2,Either plan guarantees savings once we share it.,,,H,Separate what people can do from what might follow.
+s03-P36-2,We already improved the supply.,,,H,Find the step the class can carry out.
+s03-P55-2,Sharing guaranteed the predicted result.,,,H,Recover what the result depended on.
+s04-X39,A river always feeds everyone.,,,A,Use the matching contrast. Correct the first unsupported step only.
+s04-X39b,All the land grows crops.,,,Z,Use the matching contrast. Correct the first unsupported step only.
+s04-X40,1200 comes first because it is smallest.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-X40,Ur began exactly then.,,,AD,Use the matching contrast. Correct the first unsupported step only.
+s04-X40,Assur belongs on the southern Euphrates.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,More crops always means more per worker.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,All these methods began together.,,,K,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,Copper occurs in every field.,,,W,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,The plow cannot help growth.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-X41b,They gave up nothing.,,,D,Use the matching contrast. Correct the first unsupported step only.
+s04-X41b,There is no cost without payment.,,,Y,Use the matching contrast. Correct the first unsupported step only.
+s04-X41c,Only rulers are affected.,,,X,Use the matching contrast. Correct the first unsupported step only.
+s04-X42a,Any increase in total output proves productivity.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-X42a,Everyone gains equally.,,,L,Use the matching contrast. Correct the first unsupported step only.
+s04-X42b,They gave up nothing.,,,D,Use the matching contrast. Correct the first unsupported step only.
+s04-X43,All farmers were enslaved.,,,E,Use the matching contrast. Correct the first unsupported step only.
+s04-X43,Only men did productive work.,,,M,Use the matching contrast. Correct the first unsupported step only.
+s04-X43,Occupations and the power to command labor have no connection.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-X44a,One god only.,,,P,Use the matching contrast. Correct the first unsupported step only.
+s04-X44b,The platform must be a tomb.,,,O,Use the matching contrast. Correct the first unsupported step only.
+s04-X44b,The rolled pattern must be writing.,,,S,Use the matching contrast. Correct the first unsupported step only.
+s04-X44c,All readily agreed.,,,AF,Use the matching contrast. Correct the first unsupported step only.
+s04-X45,Cuneiform was one language.,,,F,Use the matching contrast. Correct the first unsupported step only.
+s04-X45,All four just decorate the clay.,,,U,Use the matching contrast. Correct the first unsupported step only.
+s04-X46,The narrator watched it happen.,,,V,Use the matching contrast. Correct the first unsupported step only.
+s04-X47,All residents agreed the king helped them.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-X47,Royal praise has no value as evidence.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-X47,He personally saw every dispute.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-X48,Everyone gets the same injury.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-X48,The laws prove what every court did.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-X49,"I like planting, so I can ignore the fine.",,,I,Use the matching contrast. Correct the first unsupported step only.
+s04-X50,Fair because I say so.,,,AC,Use the matching contrast. Correct the first unsupported step only.
+s04-X50,Every judge enforced both.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-X50,Every injury brought identical retaliation.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-X51,Only a larger crew could make more.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-X51,Every household certainly received more cloth.,,,L,Use the matching contrast. Correct the first unsupported step only.
+s04-X52a,Umma began in 2037 BCE.,,,AD,Use the matching contrast. Correct the first unsupported step only.
+s04-X52a,It goes after 2000 because 2037 is larger.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-X52b,A seal proves a king was present.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-1,Tigris runs west of the Euphrates.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-2,Shade the whole desert.,,,Z,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-3,Cities needed no work.,,,A,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-4,All western land grew crops.,,,Z,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-1,650 belongs at the earliest end.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-1,These are founding dates.,,,AD,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-2,Nineveh was Sumerian.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-3,Uruk named at the northern Tigris dot.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-4,Smaller BCE always earlier.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-5,Earlier peoples vanished.,,,J,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-1,"Mining b, finds copper in every field.",,,W,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-1,"Wheel i, adds nothing useful.",,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-2,Transport cannot help settlements grow.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2b-1,Only rulers can benefit.,,,X,Use the matching contrast. Correct the first unsupported step only.
+s04-E2b-2,Nothing waits.,,,D,Use the matching contrast. Correct the first unsupported step only.
+s04-E2b-2,No coins means no cost.,,,Y,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-1,More workers alone proves productivity.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-2,Surplus cannot support skilled work.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-3,More useful goods cannot improve life.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-4,Everyone gains equally.,,,L,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-1,"Priest h, has the same job as everyone.",,,AG,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-1,"Craftsperson c, makes goods, a job only men did.",,,M,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-2,Orders have no link to power.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-3,All farmers were enslaved.,,,E,Use the matching contrast. Correct the first unsupported step only.
+s04-E3b-1,Only one god.,,,P,Use the matching contrast. Correct the first unsupported step only.
+s04-E3b-1,Cuneiform is a god.,,,T,Use the matching contrast. Correct the first unsupported step only.
+s04-E3b-2,Worship and resources cannot connect.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-1,All are tombs.,,,O,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-1,Every mark is writing.,,,S,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-2,Forms cannot indicate power.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-2,Building proves everyone agreed.,,,AF,Use the matching contrast. Correct the first unsupported step only.
+s04-E3d-1,Cuneiform is a single language.,,,F,Use the matching contrast. Correct the first unsupported step only.
+s04-E3d-2,All are decoration.,,,U,Use the matching contrast. Correct the first unsupported step only.
+s04-E3d-3,No information survives.,,,U,Use the matching contrast. Correct the first unsupported step only.
+s04-E3e-1,"Farms, records and rulers are unrelated.",,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3e-2,Monuments prove prosperity for all.,,,AE,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-1,Gilgamesh wrote the laws.,,,AA,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-2,Eyewitness building report.,,,V,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-2,Court witness statement.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-3,Always a fine.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-4,Identical retaliation for everyone.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-1,An eyewitness tenant.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-2,The king recorded each case as witness.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-3,Eighteenth century CE.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-4,No possible audience because biased.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-5,No purpose can be inferred.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-6,Royal interests make the card useless.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-7,No perspective is missing.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-8,The promise proves every outcome.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-E4c-1,The king was bad and I need no evidence.,,,AC,Use the matching contrast. Correct the first unsupported step only.
+s04-E4c-1,The promise proves fair outcomes.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-E4c-2,Replace it with a festival rule.,,,I,Use the matching contrast. Correct the first unsupported step only.
+s04-X54,I changed my answer because it was wrong.,,,AC,Use the matching contrast. Correct the first unsupported step only.
+s04-P39-1,The river did all the work.,,,A,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P39-2,The north arrow brings water.,,,AH,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P39-3,Clue 1 means nobody needed to manage water.,,,A,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P40-1,I marked the upper Tigris at the top.,,,AH,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P40-2,The end with larger BCE numbers.,,,B,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P40-3,The later reference means all earlier residents vanished.,,,J,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P41-1,"Only the total matters, even if hours changed.",,,C,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P41-2,They gave up nothing.,,,D,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P41-3,Only the ruler could be affected.,,,X,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P42-1,Extra grain automatically helps every household.,,,L,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P43-1,Everyone received equal shares.,,,L,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P43-2,A court appearance proves every farmer was owned.,,,E,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P43-3,Only men could direct production.,,,M,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P44-1,Both duties were patrolling the gate.,,,AG,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P44-2,Any scratch must spell the user's name.,,,S,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P45-1,A writer must have scratched each peak as a word.,,,S,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P45-2,The number just fills space in a pattern.,,,U,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P46-1,Both were just patterns for decoration.,,,U,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P46-2,The narrator must have watched everything the hero did.,,,V,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P47-1,I would just accept that everyone agreed with its message.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P47-2,Hammurabi's laws were the first because more survive.,,,H,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P48-1,He proved that every weak person was safe.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P48-2,The promise proves the injured person received justice.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P49-1,The rule proves everyone paid.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P49-2,My change is good so it cannot burden anyone.,,,I,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P50-1,My change automatically became part of the ancient collection.,,,I,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P50-2,The challenges prove every judge kept the royal promise.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P48-3,It concerns irrigation.,,,x,Trace the relevant clause or motion before choosing a problem or task.
+s04-P41-4,A bigger total with more workers proves a higher rate.,,,C,Trace the relevant clause or motion before choosing a problem or task.
+s04-P40-4,The southern Euphrates.,,,AH,Trace the relevant clause or motion before choosing a problem or task.
+s04-P40-5,At the Gulf shore.,,,AH,Trace the relevant clause or motion before choosing a problem or task.
+s04-P40-6,The century with the largest BCE labels.,,,B,Trace the relevant clause or motion before choosing a problem or task.
+s04-P39-4,A river guarantees everyone plenty of food.,,,A,Ask for a possible recipient and leave actual distribution open.
+s04-P43-4,The second crew was more productive because it hauled twelve crates.,,,C,Review the matching comparison privately.
+s04-P43-5,Neither job has to wait.,,,D,Review the matching comparison privately.
+s04-P43-6,Everyone gets an equal share because there is extra stock.,,,L,Review the matching comparison privately.
+s04-P44-3,Yes. Everyone who cuts grain is enslaved.,,,E,Review the matching comparison privately.
+s04-P44-4,Only men could organize the spinning.,,,M,Review the matching comparison privately.
+s04-P44-5,Assigning dye has no connection to what workers produce.,,,N,Review the matching comparison privately.
+s04-P44-6,"Priests and soldiers have the same duties, so either group must patrol.",,,AG,Review the matching comparison privately.
+s04-P45-3,Yes. The one name proves people believed in only one god.,,,P,Review the matching comparison privately.
+s04-P45-4,Yes. Every large building was a tomb.,,,O,Review the matching comparison privately.
+s04-P45-5,Yes. Every mark must be writing.,,,S,Review the matching comparison privately.
+s04-P45-6,Yes. Everyone listed agreed to work.,,,AF,Review the matching comparison privately.
+s04-P46-3,Yes. Cuneiform is the name of a god.,,,T,Review the matching comparison privately.
+s04-P46-4,Yes. Cuneiform could record only Sumerian.,,,F,Review the matching comparison privately.
+s04-P46-5,Nothing. The total was just decoration.,,,U,Review the matching comparison privately.
+s04-P47-3,The hill really spoke because the story says so.,,,V,Separate what the storyteller imagines from what a witness observed.
+s04-P47-4,The governor's intention proves completion.,,,G,Check the crew record for work still to do.
+s04-P47-5,The plaque proves every builder agreed.,,,G,Ask whose views are missing from the plaque.
+s04-P47-6,Royal praise reveals nothing about purpose.,,,Q,"After the first attempt, trace what the king promises to prevent."
+s04-P48-4,The complete rule must be earlier.,,,H,Compare dates before comparing how much survives.
+s04-P48-5,The king must have composed the poem.,,,AA,Identify the writer and the person praised.
+s04-P48-6,The writer witnessed the theft.,,,AB,Look for testimony that a particular theft occurred.
+s04-P48-7,Praise makes the source useless.,,,Q,Point to the word describing the donor.
+s04-P48-8,The promise proves completion.,,,G,Ask what an inspection could confirm.
+s04-P48-9,The neighbor caused the drought.,,,x,Check whether weather or careless watering caused the loss.
+s04-P49-3,Everyone pays the same charge.,,,R,Mark who is exempt.
+s04-P49-4,Everyone complied because the order exists.,,,G,Ask what evidence would show whether people followed the order.
+s04-P49-5,"My proposal is good, so the existing rule needs no assessment.",,,I,Apply the same borrower protection test to both lines.
+s04-P50-3,Staggering wins because I prefer it.,,,I,Ask how easily people can use the path under each arrangement.
+s04-P50-4,The rule was fair because I say so.,,,AC,Connect the verdict to the condition and answer the objection with a reason.
+s04-P51-1,The repair rule proves every wall was fixed.,,,G,Check the cited clue and allow a supported alternative.
+s04-P51-2,The work entry shows everyone agreed.,,,G,Check the cited clue and allow a supported alternative.
+s04-P51-3,The toll protects them because it is good.,,,AC,Check the cited clue and allow a supported alternative.
+s04-P51-4,Everyone owes the same fee.,,,R,Check the cited clue and allow a supported alternative.
+s04-P51-5,Every refund was paid because it was promised.,,,G,Check the cited clue and allow a supported alternative.
+s04-P51-6,Officials gained most because I say so.,,,AC,Check the cited clue and allow a supported alternative.
+s04-P52-1,Nineveh on the lower Euphrates.,,,AH,Check the cited clue and allow a supported alternative.
+s04-P52-2,The first millennium BCE comes before the fourth.,,,B,Check the cited clue and allow a supported alternative.
+s04-P52-3,A platform establishes the population density.,,,N,Check the cited clue and allow a supported alternative.
+s04-P52-4,Equal loads prove equal productivity.,,,C,Check the cited clue and allow a supported alternative.
+s04-P52-5,Traders must get supplies from both.,,,L,Check the cited clue and allow a supported alternative.
+s04-P52-6,It stays the same because the box count stays the same.,,,C,Check the cited clue and allow a supported alternative.
+s04-P52-7,The whole town is assured extra supplies.,,,L,Check the cited clue and allow a supported alternative.
+s04-P52-8,The town began on the date of the list.,,,AD,Check the cited clue and allow a supported alternative.
+s04-P52-9,The count and the official have nothing to do with each other.,,,N,Check the cited clue and allow a supported alternative.
+s03-P55-3,"We displayed the guide, so everyone has better water access.",,,H,Separate sharing from observed use and service change.
+s05-X56,Upper belongs at the top edge,,,A,Use only for this misconception. Credit supported alternatives.
+s05-X57,No repairs are needed because the Nile does everything,,,B,Use only for this misconception. Credit supported alternatives.
+s05-X57,Nothing crosses desert,,,I,Use only for this misconception. Credit supported alternatives.
+s05-X57,The flood season has no bearing on planting,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X58,A height record,,,C,Use only for this misconception. Credit supported alternatives.
+s05-X58,A dynasty is a building,,,J,Use only for this misconception. Credit supported alternatives.
+s05-X58,Only a religious figure with no government role,,,X,Use only for this misconception. Credit supported alternatives.
+s05-X59,The builders must have welcomed it,,,K,Use only for this misconception. Credit supported alternatives.
+s05-X59,Hatshepsut left no known project,,,W,Use only for this misconception. Credit supported alternatives.
+s05-X60,Anyone making jars was enslaved,,,D,Use only for this misconception. Credit supported alternatives.
+s05-X60,A meal proves consent,,,L,Use only for this misconception. Credit supported alternatives.
+s05-X60,The store depends on nobody,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-X61,Everyone obeyed,,,M,Use only for this misconception. Credit supported alternatives.
+s05-X61,This proves events after death,,,E,Use only for this misconception. Credit supported alternatives.
+s05-X61,Just one god,,,N,Use only for this misconception. Credit supported alternatives.
+s05-X61,Both judged in the same role,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-X61,Only to show riches,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-X61,Conduct did not matter,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-X61,Costly burial guaranteed honesty,,,U,Use only for this misconception. Credit supported alternatives.
+s05-X62,Middle came first,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-X62,No measurement helps,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-X62,Irrigation changes nothing,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X62,Numbers began with this crew,,,F,Use only for this misconception. Credit supported alternatives.
+s05-X63,Papyrus is the language,,,O,Use only for this misconception. Credit supported alternatives.
+s05-X63,Hieroglyphs are the sheet,,,T,Use only for this misconception. Credit supported alternatives.
+s05-X63,Stars have no link to dates,,,AD,Use only for this misconception. Credit supported alternatives.
+s05-X63,Giza belongs in Middle,,,AF,Use only for this misconception. Credit supported alternatives.
+s05-X63,Everything began in one reign,,,F,Use only for this misconception. Credit supported alternatives.
+s05-X64,Nubian peoples vanished,,,P,Use only for this misconception. Credit supported alternatives.
+s05-X64,The organization witnessed ancient smelting.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X64,Meroe only copied Egypt,,,G,Use only for this misconception. Credit supported alternatives.
+s05-R65,Everyone agreed,,,V,Use only for this misconception. Credit supported alternatives.
+s05-R65,Praise tells us nothing,,,H,Use only for this misconception. Credit supported alternatives.
+s05-X65,Every Nubian woman served in this role,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X65,The ancient maker wrote the modern label,,,AG,Use only for this misconception. Credit supported alternatives.
+s05-X66,They prove the procession happened,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X66,They give everyone's view,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X66,Only royal finds count,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-X67,Only imitation,,,G,Use only for this misconception. Credit supported alternatives.
+s05-X67,Kandake was a personal name,,,Q,Use only for this misconception. Credit supported alternatives.
+s05-X67,Every woman had equal power,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X67,Shared poses mean identical societies,,,AJ,Use only for this misconception. Credit supported alternatives.
+s05-W68,Water organized crews.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-W68,Only the palace matters.,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-X68,The river made all the choices,,,B,Use only for this misconception. Credit supported alternatives.
+s05-X68,Royal pictures show every household,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X68,Only another royal picture counts,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-E1-1,Upper Egypt is north because it is at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E1-2,Downstream points south away from the sea.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E1-3,Upper Egypt is north because it is at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E2-1,A named Nile feature had no consequence for human life.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E2-1,Desert stopped all contact.,,,I,Use only for this misconception. Credit supported alternatives.
+s05-E2-2,The Nile built Egypt without human choices.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-E2-3,Even a flood too low to reach the fields cannot hurt crops.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E3-1,A pharaoh's sacred and governmental authority were unrelated.,,,X,Use only for this misconception. Credit supported alternatives.
+s05-E3-2,Bigger royal figures were physically taller.,,,C,Use only for this misconception. Credit supported alternatives.
+s05-E3-3,Royal art represents every subject.,,,K,Use only for this misconception. Credit supported alternatives.
+s05-E3-4,A dynasty is a monument.,,,J,Use only for this misconception. Credit supported alternatives.
+s05-E3-5,Hatshepsut left no identifiable achievement.,,,W,Use only for this misconception. Credit supported alternatives.
+s05-E4-1,Social groups worked without depending on one another.,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-E4-2,All manual workers were enslaved.,,,D,Use only for this misconception. Credit supported alternatives.
+s05-E4-3,Food rations prove freedom.,,,L,Use only for this misconception. Credit supported alternatives.
+s05-E5-1,Egyptian polytheism meant worship of one god.,,,N,Use only for this misconception. Credit supported alternatives.
+s05-E5-2,All Egyptian gods had the same role.,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-E5-3,Judgment after death was unrelated to conduct.,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-E5-4,Mummification served only to display wealth.,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Can show what happened after death.,,,E,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Can show how everyone behaved.,,,M,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Can show that wealth made people good.,,,U,Use only for this misconception. Credit supported alternatives.
+s05-E6-1,The New Kingdom preceded the Old Kingdom.,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-E6-2,Any kingdom's achievement can be placed in any period.,,,AF,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,A named Nile feature had no consequence for human life.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Egyptian mathematics had no practical use.,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Star observations were unrelated to reckoning time.,,,AD,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Papyrus is a language.,,,O,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Hieroglyphs are the writing surface.,,,T,Use only for this misconception. Credit supported alternatives.
+s05-E6-4,All achievements were invented in one kingdom.,,,F,Use only for this misconception. Credit supported alternatives.
+s05-E7-1,A shared feature makes two societies identical.,,,AJ,Use only for this misconception. Credit supported alternatives.
+s05-E7-2,Kush merely copied Egypt.,,,G,Use only for this misconception. Credit supported alternatives.
+s05-E7-2,Huy served Egypt during the later period of Kushite rule over Egypt.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-E7-3,"Report K adds nothing, since only royal records count.",,,AI,Use only for this misconception. Credit supported alternatives.
+s05-E7-4,Kandake was one queen's personal name.,,,Q,Use only for this misconception. Credit supported alternatives.
+s05-E8-1,A modern source record has the same maker as its ancient subject.,,,AG,Use only for this misconception. Credit supported alternatives.
+s05-E8-2,Insufficient evidence for a claim proves its opposite.,,,AH,Use only for this misconception. Credit supported alternatives.
+s05-E8-2,A biased source is useless.,,,H,Use only for this misconception. Credit supported alternatives.
+s05-E8-3,Selected representations prove everyone's status or experience.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-E8-4,Two pictures automatically prove an event.,,,R,Use only for this misconception. Credit supported alternatives.
+s05-E8-4,A later source is an eyewitness to an earlier event.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X70,I changed it because I got a mark.,,,AH,Use only for this misconception. Credit supported alternatives.
+s05-X70b,One order gives everyone’s views.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-P56-1,Water built the offices by itself.,,,B,Link a find to a human task.
+s05-P56-2,The Nile now flows toward Aswan from the sea.,,,A,Check the mouth against the current.
+s05-P56-3,Nubia starts exactly at the modern line because that is where history starts.,,,A,Check the extent on both sides of the line.
+s05-P57-1,The river built every bank people needed.,,,B,Accept a supported mark for water management.
+s05-P57-2,No one could reach the market across dry land.,,,I,Trace a possible journey and a cost.
+s05-P57-3,Plant the whole dry field because the calendar says so.,,,AB,Accept other feasible choices linked to water level and timing.
+s05-P58-1,River level makes no difference to work.,,,AB,Look for a task that responds to a condition.
+s05-P58-2,The official must be twice as tall.,,,C,Compare the same two people across views.
+s05-P58-3,Kneeling proves that every visitor agreed with the ruler.,,,K,Accept interpretations grounded in the setting and a visible choice. Require a genuine unknown.
+s05-P59-1,A royal beard proves everyone supported the ruler.,,,K,Separate a symbol from public reaction.
+s05-P59-2,Only the statue tells us where the expedition went.,,,W,Require the account that names the expedition.
+s05-P59-3,Everyone on the journey chose the scene together.,,,K,Separate a plausible royal interest from knowledge of a particular decision.
+s05-P59-4,"The scene shows riches, so everyone at Punt was pleased.",,,K,"Check a claim, attributed detail, reasoning about selection and a specific unanswered viewpoint."
+s05-P60-1,The ruler spoke for every builder.,,,K,Accept a specific voice absent from the display.
+s05-P60-2,The order affects nobody else’s work.,,,Y,Listen for the displaced task.
+s05-P60-3,A bakery proves everyone volunteered.,,,L,"Require a find, its role in support and a particular unknown about choice."
+s05-P61-1,Anubis and every other god had exactly the same job.,,,Z,Check one attributed role against the description.
+s05-P61-2,The denial proves that nobody caused hunger.,,,M,Accept a marked purpose or denial with a plausible explanation.
+s05-P61-3,An expensive preparation proves a person was honest.,,,U,Check a plausible resource inference and a limit specific to conduct.
+s05-P62-1,1600 BCE is earlier because the number is smaller.,,,AE,Follow the direction toward the Common Era.
+s05-P62-2,That year must be when people invented canals.,,,F,Distinguish the dated example from the origin of a practice.
+s05-P62-3,Measurement cannot help anyone distribute water.,,,AC,Accept any relevant dimension tied to a decision and an explicit limit of this model.
+s05-P63-1,The season never affected planting.,,,AB,Check for a water change linked to timing.
+s05-P63-2,Reading the stone itself gives the meaning without comparing signs.,,,T,Look for comparison across versions of the same message.
+s05-P63-3,Once there is a date the flood must arrive exactly on schedule.,,,AD,Require a link between entries and scheduling with a plausible limit.
+s05-P64-1,A resource on a map proves that every nearby person made the same product.,,,V,Accept a specific feature linked to a plausible activity.
+s05-P64-2,A line for gold tells us everything about city life.,,,AI,"Require a settlement detail, its contribution beyond the route and a specific gap."
+s05-P65-1,The scene must express the wishes of every person shown.,,,V,Accept a plausible interest grounded in a particular choice.
+s05-P65-2,Davies chose the ancient procession and interviewed everyone in it.,,,AG,"Attribute the ancient selection, connect it to an inference and ask about an unrecorded experience."
+s05-P66-1,Two independent witnesses made separate reports of the scene.,,,R,Trace both back to one selection.
+s05-P66-2,Only a king’s words can establish a royal project.,,,AI,Accept a specific independently preserved trace and what it bears on.
+s05-P66-3,The royal names translate the entire message and settle every question about life there.,,,V,"Check attribution, an inference from local evidence and a question tied to language or time."
+s05-P67-1,We know every resident's view because we can read the signs.,,,V,Restrict the claim to recognized evidence.
+s05-P67-2,Egypt controlled Kush in both periods and Kush had no power of its own.,,,G,Match each direction with its period.
+s05-P67-3,One building site and one ironworking site reveal every job in both societies.,,,V,Check a date or period and evidence on both sides. Record the limit separately.
+s05-P57-4,The river ends at the first cataract.,,,A,Look for the branching coastal end before turning maps.
+s05-P56-4,North must be at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-P57-5,Upper belongs at the top edge.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-P58-4,The river will manage the closed gate by itself.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-P58-5,No traveler can cross.,,,I,Use only for this misconception. Credit supported alternatives.
+s05-P58-6,Planting time cannot change.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P59-5,It establishes actual height.,,,C,Use only for this misconception. Credit supported alternatives.
+s05-P59-6,The palace must change for a dynasty to change.,,,J,Use only for this misconception. Credit supported alternatives.
+s05-P59-7,A religious claim means the ruler has no governmental authority.,,,X,Use only for this misconception. Credit supported alternatives.
+s05-P58-7,The river makes no difference to carrying grain.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P58-8,Every part of the field has the same planting conditions.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P58-9,Stronger floods always produce larger harvests.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X57,Boats made no difference to moving goods.,,,AB,Use for a missed transport consequence. Credit supported alternatives.
+s05-P60-4,The praise tells us the builders agreed.,,,K,Use only for this misconception. Credit supported alternatives.
+s05-P60-5,Hatshepsut ordered no expedition.,,,W,Use only for this misconception. Credit supported alternatives.
+s05-P61-4,Making sandals establishes enslavement.,,,D,Use only for this misconception. Credit supported alternatives.
+s05-P61-5,Lunch establishes voluntary service.,,,L,Use only for this misconception. Credit supported alternatives.
+s05-P61-6,Each group works without relying on another.,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-P62-4,The hope proves an afterlife event.,,,E,Use only for this misconception. Credit supported alternatives.
+s05-P62-5,Everyone followed the written ideal.,,,M,Use only for this misconception. Credit supported alternatives.
+s05-P62-6,One god.,,,N,Use only for this misconception. Credit supported alternatives.
+s05-P62-7,Both gods performed the same duty.,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-P62-8,Preservation only displayed wealth.,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-P62-9,Conduct had no bearing on judgment.,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-P62-10,A modest burial proves poor conduct.,,,U,Use only for this misconception. Credit supported alternatives.
+s05-P63-4,Width cannot help a construction crew.,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-P63-5,A canal makes no difference to a dry plot.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P63-6,The plan establishes the first canal.,,,F,Use only for this misconception. Credit supported alternatives.
+s05-P63-7,New Kingdom comes first.,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-P64-3,The Foundation speaks for every Nubian person.,,,V,Accept equivalent wording for the limit and the Foundation's own aim.
+s05-P65-3,Nubian peoples vanished long ago.,,,P,Connect the Foundation's support for artists to living communities without assuming practices never change.
+s05-P65-4,The club witnessed ancient weaving.,,,S,Separate a modern aim from evidence of ancient practice.
+s05-P65-5,Kush only copied Egypt and made nothing locally.,,,G,Connect the firing evidence to local production. The design's origin remains open.
+s05-P64-4,Papyrus is the language on the roll.,,,O,Identify papyrus as the writing surface.
+s05-P64-5,The hieroglyphs are the plant sheet.,,,T,Identify the ink signs as writing.
+s05-P64-6,A returning star tells us nothing about the seasons.,,,AD,Credit seasonal recurrence tracked by a recurring star observation.
+s05-P64-7,File 1400 BCE under the Middle Kingdom.,,,AF,Place the date in the New Kingdom band.
+s05-P64-8,Yes. Ink was invented when this roll was made.,,,F,Credit no. Evidence of use cannot establish first use.
+s05-P65-6,The plaque proves that all visitors loved the gift.,,,V,Identify the donor and guests. Attribute the praise and leave universal agreement unproved.
+s05-P65-6,"The praise is biased, so we learn nothing from the plaque.",,,H,Identify the donor and guests. Attribute the praise and leave universal agreement unproved.
+s05-P65-7,"The king speaks for both sides, so the stone records how everyone responded.",,,V,Identify the Egyptian royal voice and the absence of a reply from people facing conquest.
+s05-P65-8,The boast makes the sign useless even for identifying its sponsor and audience.,,,H,Identify the general as sponsor and arriving traders as audience.
+s05-P66-4,The collector painted the animal and labeled it a prize.,,,AG,Separate the artist who made the image from the collector who interpreted it.
+s05-P66-5,The label proves that every owner won the pot as a prize.,,,V,"Accept an unresolved question about the owners, their status or their use of the pot."
+s05-P66-6,"The collector could be wrong, so the label tells us nothing.",,,H,Credit the label as evidence of the later interpretation.
+s05-P66-7,The later buildings and stela confirm that Senwosret advanced the border.,,,S,"For each source require kind, period, independence and a question grounded in the evidence. The boundary claim stands alone. The buildings and stela are separate evidence of royal projects at other times. Neither verifies the border advance."
+s05-P66-7,Only the royal texts count. The burial buildings add no evidence.,,,AI,"For each source require kind, period, independence and a question grounded in the evidence. The boundary claim stands alone. The buildings and stela are separate evidence of royal projects at other times. Neither verifies the border advance."
+s05-P67-4,Two copies mean two independent drawings.,,,R,Count the shared original once.
+s05-P67-5,The later hearth confirms the feast in the drawing.,,,S,Credit no. The later hearth cannot verify a particular earlier meal.
+s05-P67-6,Only royal drawings can tell us about meals.,,,AI,Credit possible domestic cooking as an inference from the hearth.
+s05-P67-7,"If no meal is recorded, nobody ate.",,,AH,Credit no. Silence cannot establish the opposite claim.
+s05-P67-8,The royal feast shows what all families ate then.,,,V,Accept a specific missing perspective bounded by the royal scene and the later date of the house.
+s05-P68-1,The river does everything once the channel is open.,,,B,Ask who keeps the channel open.
+s05-P70-1,The digger observed a family cooking supper.,,,x,Ask what was in the ground. The cooking is an inference.
+sC-E71-1,"From left to right, 3500 BCE, 4500 BCE, 500 CE and 1500 CE.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-E71-2,The four letters are spaced evenly along the line.,,,B,Use only for this misconception. Credit supported alternatives.
+sC-E71-3,"Event D, because 518 is smaller than 1275.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-E71-4,Event A is in the 8th century. Event D is in the 5th century.,,,F,Use only for this misconception. Credit supported alternatives.
+sC-E71-5,"Seven years, because 4 and 3 make 7.",,,C,Use only for this misconception. Credit supported alternatives.
+sC-E71-6,500 CE and 700 CE.,,,D,Use only for this misconception. Credit supported alternatives.
+sC-E71-7,It means that he began to rule in exactly 1275 BCE.,,,G,Use only for this misconception. Credit supported alternatives.
+sC-E71-8,Yes. An era is the same as a century.,,,E,Use only for this misconception. Credit supported alternatives.
+sC-E71-9,"It is at the top, above Mali.",,,H,Use only for this misconception. Credit supported alternatives.
+sC-E71-10,P is on an oil and gas field.,,,J,Use only for this misconception. Credit supported alternatives.
+sC-E71-11,"There is soil, rain and oil in Algeria.",,,L,Use only for this misconception. Credit supported alternatives.
+sC-E71-12,"The student is right, because a desert has no water.",,,I,Use only for this misconception. Credit supported alternatives.
+sC-E71-13,"Yes. Oil brings money, so most people live next to it.",,,J,Use only for this misconception. Credit supported alternatives.
+sC-E71-14,Yes. The sea has plenty of water.,,,K,Use only for this misconception. Credit supported alternatives.
+sC-E71-15,"Teaching, anywhere, nothing.",,,L,Use only for this misconception. Credit supported alternatives.
+sC-E72-1,"Food surplus, 2, wet land.",,,P,Use only for this misconception. Credit supported alternatives.
+sC-E72-2,Record keeping. They did not have any.,,,Q,Use only for this misconception. Credit supported alternatives.
+sC-E72-3,They cannot learn any more.,,,Q,Use only for this misconception. Credit supported alternatives.
+sC-E72-4,Yes. People without writing cannot know much.,,,M,Use only for this misconception. Credit supported alternatives.
+sC-E72-5,"Yes. There was a lot of rice, so everyone had plenty.",,,O,Use only for this misconception. Credit supported alternatives.
+sC-E72-6,Yes. More traits means a better people.,,,N,Use only for this misconception. Credit supported alternatives.
+sC-E72-7,Yes. L. W. King wrote them in 1900.,,,V,Use only for this misconception. Credit supported alternatives.
+sC-E72-8,Nobody.,,,U,Use only for this misconception. Credit supported alternatives.
+sC-E72-9,He rebuilt fortresses.,,,U,Use only for this misconception. Credit supported alternatives.
+sC-E72-10,The fortresses were strong and everybody was happy.,,,T,Use only for this misconception. Credit supported alternatives.
+sC-E72-11,"It tells us everything, because the king wrote it.",,,R,Use only for this misconception. Credit supported alternatives.
+sC-E72-12,The same inscription again.,,,R,Use only for this misconception. Credit supported alternatives.
+sC-E72-13,Yes. A source with an opinion tells us nothing.,,,S,Use only for this misconception. Credit supported alternatives.
+sC-P73-1,"Nothing, because nobody paid money.",,,x,Ask what the group or the town still does without.
+sC-P73-2,"The gate, the bridge and then the well.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-P73-3,"The desert, because copper is worth more.",,,J,Use only for this misconception. Credit supported alternatives.
+sC-X73,"The inn, because 205 is smaller.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-X73b,"The hill, because everyone wants gold.",,,J,Use only for this misconception. Credit supported alternatives.
+sC-P74-1,No. Only people who stay in one place produce food.,,,x,Ask what people can get from a goat.
+sC-P74-2,"Social classes, because there are houses.",,,P,Use only for this misconception. Credit supported alternatives.
+sC-P74-3,It shows that everyone loved the park.,,,R,Use only for this misconception. Credit supported alternatives.
+sC-X74,Yes. Only a full-time weaver could make cloth.,,,O,Use only for this misconception. Credit supported alternatives.
+sC-X74b,I fixed it.,,,T,Use only for this misconception. Credit supported alternatives.
+s06-X75,The Red Sea is between Greece and Asia Minor.,,,A,Use only for this misconception. Credit supported alternatives.
+s06-X75,Phoenicia is on the mainland of Greece.,,,R,Use only for this misconception. Credit supported alternatives.
+s06-P75-2,The name on the jar proves that it sailed from Tyre.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-P75-2,Baalay wrote the name.,,,Q,Use only for this misconception. Credit supported alternatives.
+s06-X76,"This coast has clay and olives, so it will always be rich.",,,B,Use only for this misconception. Credit supported alternatives.
+s06-X76,"The grain port buys the oil, so the Phoenicians rule it.",,,W,Use only for this misconception. Credit supported alternatives.
+s06-X76,They trade because there is a route.,,,T,Use only for this misconception. Credit supported alternatives.
+s06-X76,The grain port has the same clay and olives.,,,S,Use only for this misconception. Credit supported alternatives.
+s06-P76-3,The harbor made them rich without any work.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-X77,The trader only sells.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-X77,The lender sells the timber.,,,U,Use only for this misconception. Credit supported alternatives.
+s06-X77,The trader can keep the loan money.,,,J,Use only for this misconception. Credit supported alternatives.
+s06-P77-1,The voyage.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-P77-2,Dov is the seller both times.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-P77-3,Nobody pays Mika back after a poor sale.,,,J,Use only for this misconception. Credit supported alternatives.
+s06-X78,A good harbor means the merchant controls the trade.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-X78,Silver takes away every cost.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-X78,Saved silver will always buy the same number of tools.,,,L,Use only for this misconception. Credit supported alternatives.
+s06-P78-2,Paying 12 coins at East ends every cost.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-P78-3,No. Coins ended credit.,,,D,Use only for this misconception. Credit supported alternatives.
+s06-X79,"Yes, because a new idea always makes a profit.",,,E,Use only for this misconception. Credit supported alternatives.
+s06-X79,The merchant and the crew only risk money.,,,M,Use only for this misconception. Credit supported alternatives.
+s06-X79,"The crew chose this job, so they were free.",,,I,Use only for this misconception. Credit supported alternatives.
+s06-X79,The merchant gave up the steering gear.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-P79-1,The voyage.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-P79-2,Yes. Every person with a job was free.,,,I,Use only for this misconception. Credit supported alternatives.
+s06-P79-3,Everyone who worked with dye got rich.,,,E,Use only for this misconception. Credit supported alternatives.
+s06-X80,The hand is only a picture.,,,F,Use only for this misconception. Credit supported alternatives.
+s06-X80,Phoenicians did not say vowels.,,,N,Use only for this misconception. Credit supported alternatives.
+s06-X80,Everyone could read the letters.,,,P,Use only for this misconception. Credit supported alternatives.
+s06-X80,The letters were the first writing.,,,G,Use only for this misconception. Credit supported alternatives.
+s06-X81,Latin writers copied Phoenician letters exactly.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-P81-1,The word has no vowel.,,,N,Use only for this misconception. Credit supported alternatives.
+s06-P81-2,The jar proves that Baalay sailed to Cyprus.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-P81-2,Baalay wrote the label.,,,Q,Use only for this misconception. Credit supported alternatives.
+s06-W82,The jar proves that this ship sailed to Greece.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-X82,"The coast has seawater, so it was sure to be rich.",,,B,Use only for this misconception. Credit supported alternatives.
+s06-X82,The inland buyers copied the orders exactly.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-X82,By 600 BCE everyone could read.,,,V,Use only for this misconception. Credit supported alternatives.
+s06-E1,B is between Africa and Arabia.,,,A,Use only for this misconception. Credit supported alternatives.
+s06-E1,A is on the mainland of Greece.,,,R,Use only for this misconception. Credit supported alternatives.
+s06-E2-1,Harbors made them rich.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-E2-2,The sea did it all.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-E2-3,Nothing. They ruled every port.,,,W,Use only for this misconception. Credit supported alternatives.
+s06-E3-1,The merchant is the seller in every row.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-E3-1,"Loan, the lender sells jars.",,,U,Use only for this misconception. Credit supported alternatives.
+s06-E3-2,The merchant only sells jars.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-E3-3,Neither one matters. A loan is a gift.,,,J,Use only for this misconception. Credit supported alternatives.
+s06-E4-1,It makes everything free.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-E4-2,None.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-E4-3,It will always buy the same amount.,,,L,Use only for this misconception. Credit supported alternatives.
+s06-E4-4,a is F. Coins began trade.,,,D,Use only for this misconception. Credit supported alternatives.
+s06-E4-4,b is T. Coins ended swapping.,,,D,Use only for this misconception. Credit supported alternatives.
+s06-E5-1,"b is N, because the trial is sure to make money.",,,E,Use only for this misconception. Credit supported alternatives.
+s06-E5-2,A better container always makes a profit.,,,E,Use only for this misconception. Credit supported alternatives.
+s06-E5-3,The trial.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-E5-4,Both only risk money.,,,M,Use only for this misconception. Credit supported alternatives.
+s06-E5-5,"Yes. They had jobs, so they were free.",,,I,Use only for this misconception. Credit supported alternatives.
+s06-E6-1,The cedar and shellfish reach buyers with no work.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-E6-2,Both coasts have the same things.,,,S,Use only for this misconception. Credit supported alternatives.
+s06-E6-2,Because the lines go both ways.,,,T,Use only for this misconception. Credit supported alternatives.
+s06-E7-1,"2 is a drawing, not writing.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-E7-2,"Sign for a sound, model 3 only.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-E7-4,Nobody changed them. Latin writers copied them.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-E7-5,Everyone could read the letters.,,,P,Use only for this misconception. Credit supported alternatives.
+s06-E7-6,a is F. They had no vowels.,,,N,Use only for this misconception. Credit supported alternatives.
+s06-E7-6,b is T. Phoenicians began writing.,,,G,Use only for this misconception. Credit supported alternatives.
+s06-E8-3,Nothing. Everyone copied the visitors.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-E8-4,They copied the letters exactly.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-E8-5,a is yes.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-E8-5,c is yes.,,,V,Use only for this misconception. Credit supported alternatives.
+s03-X36a,The inbox entry proves better supply.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X36b,The inbox entry.,,,H,Give a private cue for this error only. Accept other supported wording.
+s06-E8-1,b is T. A Phoenician trader wrote it.,,,Q,Use only for this misconception. Credit supported alternatives.
+s06-E8-2,The bowl sailed on every line of Chart R.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-P80-2,"The visitor is right, because wedges and pictures have no sounds.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-X81,"The jar marks match the crew’s letters, so a crew member made them.",,,Q,Use only for this misconception. Credit supported alternatives.
+s07-R85,It proves that everything on the card happened.,,,L,Use only for this misconception. Credit supported alternatives.
+s07-R85,It tells a historian nothing.,,,U,Use only for this misconception. Credit supported alternatives.
+s07-P85-1,The card proves that the family stayed in Haran for years.,,,L,Use only for this misconception. Credit supported alternatives.
+s07-P85-1,"The card is no use, so cross it out.",,,U,Use only for this misconception. Credit supported alternatives.
+s07-P85-2,"It is the same land, so the names and borders were always the same.",,,A,Use only for this misconception. Credit supported alternatives.
+s07-X86,"One arrow from Haran, labeled Moses and Abraham.",,,B,Use only for this misconception. Credit supported alternatives.
+s07-P86-1,Yes. They both went to Canaan.,,,B,Use only for this misconception. Credit supported alternatives.
+s07-P86-2,The stone shows where Abraham stopped.,,,M,Use only for this misconception. Credit supported alternatives.
+s07-X87,Babylon destroyed the second temple.,,,C,Use only for this misconception. Credit supported alternatives.
+s07-X87,"There was only one temple, and Rome destroyed it.",,,C,Use only for this misconception. Credit supported alternatives.
+s07-P87-1,"Yes. The stone names David, so his kingdom was huge.",,,L,Use only for this misconception. Credit supported alternatives.
+s07-X88,A ruler can choose which laws to keep.,,,D,Use only for this misconception. Credit supported alternatives.
+s07-X88,"The ruler is like a god, so it is fine.",,,W,Use only for this misconception. Credit supported alternatives.
+s07-P88-1,Judaism has many gods too.,,,AF,Use only for this misconception. Credit supported alternatives.
+s07-P88-2,"Every king kept it, because it was the rule.",,,L,Use only for this misconception. Credit supported alternatives.
+s07-X89,Judaism ended when the temple was destroyed.,,,E,Use only for this misconception. Credit supported alternatives.
+s07-X89,"Everyone left the land, so nobody was there to learn.",,,N,Use only for this misconception. Credit supported alternatives.
+s07-P89-1,Nothing. The religion stopped.,,,E,Use only for this misconception. Credit supported alternatives.
+s07-P89-2,It tells how many people go to a synagogue each week.,,,AG,Use only for this misconception. Credit supported alternatives.
+s07-X90,Jesus was not Jewish.,,,F,Use only for this misconception. Credit supported alternatives.
+s07-X90,The Jewish people killed Jesus.,,,O,Use only for this misconception. Credit supported alternatives.
+s07-P90-1,Caesar shows that Jesus was a Roman.,,,F,Use only for this misconception. Credit supported alternatives.
+s07-X91,"Nothing is wrong, because Genesis is a Gospel.",,,Z,Use only for this misconception. Credit supported alternatives.
+s07-X91,"Take Genesis away, because Christians do not use it.",,,G,Use only for this misconception. Credit supported alternatives.
+s07-P91-1,"The Gospel, because Jesus wrote it to the communities.",,,P,Use only for this misconception. Credit supported alternatives.
+s07-P91-1,"Exodus, because it is a Gospel too.",,,Z,Use only for this misconception. Credit supported alternatives.
+s07-P91-2,They are books in the New Testament.,,,AC,Use only for this misconception. Credit supported alternatives.
+s07-X92,Every emperor always punished Christians everywhere.,,,Q,Use only for this misconception. Credit supported alternatives.
+s07-P92-1,Christians stayed in Jerusalem.,,,AE,Use only for this misconception. Credit supported alternatives.
+s07-P92-1,"Once they had the letter, every group did the same things.",,,H,Use only for this misconception. Credit supported alternatives.
+s07-P92-1,They stopped being Jewish in one day.,,,AA,Use only for this misconception. Credit supported alternatives.
+s07-P92-2,In 2020 about 2.3 billion people went to church every week.,,,AG,Use only for this misconception. Credit supported alternatives.
+s07-X93,Muhammad lived before Jesus.,,,R,Use only for this misconception. Credit supported alternatives.
+s07-P93-1,No. We cannot tell if he lived before Jesus.,,,R,Use only for this misconception. Credit supported alternatives.
+s07-X94,The hijra is a holy book.,,,I,Use only for this misconception. Credit supported alternatives.
+s07-X94,The hijra happened after Muhammad died.,,,X,Use only for this misconception. Credit supported alternatives.
+s07-X94,The Qur’an is a new book about Muhammad’s life.,,,Y,Use only for this misconception. Credit supported alternatives.
+s07-P94-1,"The history account, because the Qur’an is a new book about his life.",,,Y,Use only for this misconception. Credit supported alternatives.
+s07-X95,All visitors must fast in the museum.,,,J,Use only for this misconception. Credit supported alternatives.
+s07-X95,"Every Muslim must fast, even people who are ill.",,,S,Use only for this misconception. Credit supported alternatives.
+s07-P95-1,It is one of the five books.,,,AD,Use only for this misconception. Credit supported alternatives.
+s07-P95-1,It lists all five duties.,,,AD,Use only for this misconception. Credit supported alternatives.
+s07-X96,They are the same faith with three names.,,,K,Use only for this misconception. Credit supported alternatives.
+s07-X96,"One faith is better, so the others do not count.",,,T,Use only for this misconception. Credit supported alternatives.
+s07-P96-1,It shows how many people pray every day.,,,AG,Use only for this misconception. Credit supported alternatives.
+s07-P96-1,The group that grew most is the best one.,,,T,Use only for this misconception. Credit supported alternatives.
+s07-P96-2,Both are the same text about Abraham.,,,K,Use only for this misconception. Credit supported alternatives.
+s07-W97,"All three are the same, because they all name Abraham.",,,K,Use only for this misconception. Credit supported alternatives.
+s07-W97,The newest faith took the place of the others.,,,T,Use only for this misconception. Credit supported alternatives.
+s07-X97,Both cards say that Jesus is God.,,,K,Use only for this misconception. Credit supported alternatives.
+s07-X97,One card is true and the other faith is worse.,,,T,Use only for this misconception. Credit supported alternatives.
+s07-E1,1 is between the two long rivers.,,,V,Use only for this misconception. Credit supported alternatives.
+s07-E1,4 and 7 are both on every map.,,,A,Use only for this misconception. Credit supported alternatives.
+s07-E2-1,One arrow for all three journeys.,,,B,Use only for this misconception. Credit supported alternatives.
+s07-E2-2,c is M.,,,B,Use only for this misconception. Credit supported alternatives.
+s07-E2-3,He was Abraham’s guide.,,,B,Use only for this misconception. Credit supported alternatives.
+s07-E2-4,Nothing. The map proves every stop.,,,M,Use only for this misconception. Credit supported alternatives.
+s07-E3-1,Nothing. The card is no use.,,,U,Use only for this misconception. Credit supported alternatives.
+s07-E3-2,All of them kept the same days.,,,H,Use only for this misconception. Credit supported alternatives.
+s07-E3-3,Nothing. It proves that the belief is true.,,,L,Use only for this misconception. Credit supported alternatives.
+s07-E4-1,There are many gods.,,,AF,Use only for this misconception. Credit supported alternatives.
+s07-E4-2,Other people. A ruler can lie to protect the kingdom.,,,D,Use only for this misconception. Credit supported alternatives.
+s07-E4-2,Other people. A king is a god.,,,W,Use only for this misconception. Credit supported alternatives.
+s07-E4-3,"It protects only the king, who matters most.",,,D,Use only for this misconception. Credit supported alternatives.
+s07-E5-1,a is 3 and c is 5.,,,C,Use only for this misconception. Credit supported alternatives.
+s07-E5-2,"David is 1, Saul is 2 and Solomon is 3.",,,C,Use only for this misconception. Credit supported alternatives.
+s07-E5-3,Rome built the first temple there.,,,C,Use only for this misconception. Credit supported alternatives.
+s07-E5-4,Rome sent them away and nobody came back.,,,N,Use only for this misconception. Credit supported alternatives.
+s07-E5-4,Babylon let them go home.,,,C,Use only for this misconception. Credit supported alternatives.
+s07-E5-5,586 BCE.,,,C,Use only for this misconception. Credit supported alternatives.
+s07-E6-1,Romans who were not Jewish.,,,F,Use only for this misconception. Credit supported alternatives.
+s07-E6-2,Jesus told everyone to split on one day.,,,AA,Use only for this misconception. Credit supported alternatives.
+s07-E6-3,It did not. It stayed in Jerusalem.,,,AE,Use only for this misconception. Credit supported alternatives.
+s07-E6-4,Every emperor always punished them everywhere.,,,Q,Use only for this misconception. Credit supported alternatives.
+s07-E7-1,He was a Roman who taught against Jewish people.,,,F,Use only for this misconception. Credit supported alternatives.
+s07-E7-2,The Jewish people did it.,,,O,Use only for this misconception. Credit supported alternatives.
+s07-E7-3,He wrote the books Messiah and Salvation.,,,AC,Use only for this misconception. Credit supported alternatives.
+s07-E7-4,b is N.,,,P,Use only for this misconception. Credit supported alternatives.
+s07-E7-4,c is X.,,,G,Use only for this misconception. Credit supported alternatives.
+s07-E8-1,Mecca and Medina are in Egypt.,,,V,Use only for this misconception. Credit supported alternatives.
+s07-E8-2,South.,,,V,Use only for this misconception. Credit supported alternatives.
+s07-E9-1,They use the same scriptures.,,,K,Use only for this misconception. Credit supported alternatives.
+s07-E9-1,The cards tell nothing about it.,,,U,Use only for this misconception. Credit supported alternatives.
+s07-E9-2,There is no difference.,,,K,Use only for this misconception. Credit supported alternatives.
+s07-E9-2,The last one replaced the others.,,,T,Use only for this misconception. Credit supported alternatives.
+s07-E10-1,A bar before Jesus’s life.,,,R,Use only for this misconception. Credit supported alternatives.
+s07-E10-2,H is after the end of the bar.,,,X,Use only for this misconception. Credit supported alternatives.
+s07-E10-3,It is a book that someone wrote lately about his life.,,,Y,Use only for this misconception. Credit supported alternatives.
+s07-E10-4,Prayer is e.,,,AD,Use only for this misconception. Credit supported alternatives.
+s07-E10-5,"Say nothing, because the buyer did not ask.",,,AB,Use only for this misconception. Credit supported alternatives.
+s07-X92b,"All Christians lived the same way, so one letter is enough.",,,H,Use only for this misconception. Credit supported alternatives.
+s07-X95b,Giving is the name of a book.,,,AD,Use only for this misconception. Credit supported alternatives.
+s08-X100,Both arrows are cloth. Only goods move.,,,A,Use only for this misconception. Credit supported alternatives.
+s08-X100,People in P will become just like the people in Q.,,,L,Use only for this misconception. Credit supported alternatives.
+s08-X101,W joined because it wanted to trade.,,,B,Use only for this misconception. Credit supported alternatives.
+s08-X101,All three towns were linked in 600 BCE.,,,C,Use only for this misconception. Credit supported alternatives.
+s08-X102,"Only people in T care, because the rulers live there.",,,D,Use only for this misconception. Credit supported alternatives.
+s08-X103,Nothing will change inland.,,,D,Use only for this misconception. Credit supported alternatives.
+s08-X103,The port shut because the workshop ran out of metal.,,,P,Use only for this misconception. Credit supported alternatives.
+s08-X103,Every workshop in the land will close.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-X104,"Z is at 70° N, 20° E.",,,S,Use only for this misconception. Credit supported alternatives.
+s08-X104,The route is 3 km long.,,,R,Use only for this misconception. Credit supported alternatives.
+s08-X105,The big question never changes. Small questions only collect facts.,,,G,Use only for this misconception. Credit supported alternatives.
+s08-X106,"They do not agree, because they do not say the same words.",,,F,Use only for this misconception. Credit supported alternatives.
+s08-X106,They agree because a label repeats them.,,,F,Use only for this misconception. Credit supported alternatives.
+s08-X106b,Yes. An old source and a new source always see things differently.,,,H,Use only for this misconception. Credit supported alternatives.
+s08-X107,"Sol’s, because an official list must be right.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-X107b,None. One slip proves that everyone was paid.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-X108,Is this the oldest device? Old things matter most.,,,M,Use only for this misconception. Credit supported alternatives.
+s08-X108,Who invented it? Later crews used it with no change.,,,E,Use only for this misconception. Credit supported alternatives.
+s08-X109,12 baskets of grain. Each one left with a full sack.,,,J,Use only for this misconception. Credit supported alternatives.
+s08-X109,Everyone in the town had plenty to eat.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-X110,"Looms stood outside four houses, and people worked at them all morning.",,,J,Use only for this misconception. Credit supported alternatives.
+s08-X110,"Oren was a famous traveler, so Reed Village was first.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-X111,"Yes. They look the same, so one came from the other.",,,N,Use only for this misconception. Credit supported alternatives.
+s08-X111,"Yes, and both groups used it to mean the same thing.",,,O,Use only for this misconception. Credit supported alternatives.
+s08-E1-1,"Import, cotton cloth. Export, wine.",,,A,Use only for this misconception. Credit supported alternatives.
+s08-E1-2,One long road goes all the way there.,,,K,Use only for this misconception. Credit supported alternatives.
+s08-E1-3,"N, M, T, K.",,,Q,Use only for this misconception. Credit supported alternatives.
+s08-E1-3,They were all there at the same time.,,,C,Use only for this misconception. Credit supported alternatives.
+s08-E1-4,Everyone in India wrote in Greek.,,,L,Use only for this misconception. Credit supported alternatives.
+s08-E1-5,Only the ivory moved. Designs stay with the people who made them.,,,A,Use only for this misconception. Credit supported alternatives.
+s08-E1-6,Yes. The same letters and designs made them all alike.,,,L,Use only for this misconception. Credit supported alternatives.
+s08-E1-6,Yes. These cards are proof about everyone.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-E1-7,Both were ways to trade in peace.,,,B,Use only for this misconception. Credit supported alternatives.
+s08-E1-8,Nothing. The army brought them trade.,,,B,Use only for this misconception. Credit supported alternatives.
+s08-E2-1,Sandares ruled Calliena. No other place was touched by it.,,,D,Use only for this misconception. Credit supported alternatives.
+s08-E2-1,"Ships went to Barygaza, so that is why Sandares took control.",,,P,Use only for this misconception. Credit supported alternatives.
+s08-E2-2,It tells us that he won a big war.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-E3-1,"They invented it all by themselves, just as it is now.",,,E,Use only for this misconception. Credit supported alternatives.
+s08-E3-2,It was handed down and never changed.,,,E,Use only for this misconception. Credit supported alternatives.
+s08-E3-3,"It works just as it did then, and nobody added anything.",,,E,Use only for this misconception. Credit supported alternatives.
+s08-E3-4,Nobody could disagree. My sources prove everything.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-E3-5,"Whole lines are pasted in, and no source is named.",,,J,Use only for this misconception. Credit supported alternatives.
+s08-E4,"My partner and I agree, so the experts agree.",,,F,Use only for this misconception. Credit supported alternatives.
+s08-E5-1,It just gave me facts. The big question has nothing to do with it.,,,G,Use only for this misconception. Credit supported alternatives.
+s08-E5-2,It did not guide anything. I only looked up small facts.,,,G,Use only for this misconception. Credit supported alternatives.
+s08-E6-1,"Leaf A is old and B is new, so they must help in different ways.",,,H,Use only for this misconception. Credit supported alternatives.
+s08-E6-2,"One is a book and one is a web page, so their views differ.",,,H,Use only for this misconception. Credit supported alternatives.
+s08-E7-1,"It is very old, so it is right.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-E7-2,I left out nothing. Every line proves my claim.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-E8-1,It is the same question. Nothing I read could change it.,,,G,Use only for this misconception. Credit supported alternatives.
+s08-E8-2,"It is very old, so it matters.",,,M,Use only for this misconception. Credit supported alternatives.
+s08-E8-2,"Ours looks the same, so it came straight from them.",,,N,Use only for this misconception. Credit supported alternatives.
+s08-X113,I changed it because the new one sounds better.,,,O,Use only for this misconception. Credit supported alternatives.
+s07-X85,Mesopotamia is along the one river that runs north to the sea.,,,V,Use only for this misconception. Credit supported alternatives.
+s07-X93,Mecca is the dot farthest south.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-X118,The lake is east of the ocean.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-P118-1,Africa is sand from end to end.,,,A,Use only for this misconception. Credit supported alternatives.
+s09-P118-1,Africa is one country with one kind of land.,,,L,Use only for this misconception. Credit supported alternatives.
+s09-X119,"The capital is at 10° S, 2° W.",,,Z,Use only for this misconception. Credit supported alternatives.
+s09-X119,"The capital is at 2° N, 10° W.",,,B,Use only for this misconception. Credit supported alternatives.
+s09-X119,"The capital is at 8° N, 2° W.",,,M,Use only for this misconception. Credit supported alternatives.
+s09-X119,The capital is all the land inside the line.,,,Y,Use only for this misconception. Credit supported alternatives.
+s09-P119-1,"Pell is at 8° N, 4° E.",,,B,Use only for this misconception. Credit supported alternatives.
+s09-P119-1,"Fenn is at 8° N, 4° E.",,,Z,Use only for this misconception. Credit supported alternatives.
+s09-P119-1,Pell and Fenn are both capitals.,,,M,Use only for this misconception. Credit supported alternatives.
+s09-X120,Yes. A screen shows the true sizes.,,,N,Use only for this misconception. Credit supported alternatives.
+s09-X120,Yes. The land itself got bigger.,,,C,Use only for this misconception. Credit supported alternatives.
+s09-P120-1,The land under the patch got bigger.,,,C,Use only for this misconception. Credit supported alternatives.
+s09-P120-2,The bars do not have to match the trails.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-X121,"The bars reach 350 and 950, but the symbols are switched.",,,D,Use only for this misconception. Credit supported alternatives.
+s09-X121,"Site K gets the square, because rain makes a market permanent.",,,W,Use only for this misconception. Credit supported alternatives.
+s09-P121-1,Site A has the most rain.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-P121-2,Nothing else. Rain decides it.,,,W,Use only for this misconception. Credit supported alternatives.
+s09-P1,"The key says 900, but the mark is beside Site E.",,,D,Use only for this misconception. Credit supported alternatives.
+s09-P2,"The steps go 0, 300, 600, 900, 1,500 with the same space between each two.",,,D,Use only for this misconception. Credit supported alternatives.
+s09-P3,The saved map has rainfall but shows the markets in the wrong places.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-P4,The bars do not match the table.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-P5,Rain makes the markets permanent.,,,W,Use only for this misconception. Credit supported alternatives.
+s09-X122,Dry weather forces everyone to fish.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-P122-1,The same weather means that everyone does the same work.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-P122-2,Nothing. The weather is still the same.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-X123,Yes. The dry year caused thirty years of damage.,,,AB,Use only for this misconception. Credit supported alternatives.
+s09-X123,Yes. A dry year proves that people made a desert.,,,F,Use only for this misconception. Credit supported alternatives.
+s09-X123b,It cannot help. They will fight.,,,O,Use only for this misconception. Credit supported alternatives.
+s09-P123-1,The maps show that the herders were at war.,,,O,Use only for this misconception. Credit supported alternatives.
+s09-P123-2,"No. The dry years caused it all, so turns cannot help.",,,AB,Use only for this misconception. Credit supported alternatives.
+s09-P123-2,No. A dry year proves that people cannot fix the land.,,,F,Use only for this misconception. Credit supported alternatives.
+s09-X124b,Everyone in the kingdom changed faith within a week.,,,G,Use only for this misconception. Credit supported alternatives.
+s09-X124b,King Ezana brought Christianity and Islam on the same day.,,,P,Use only for this misconception. Credit supported alternatives.
+s09-P124-1,"The guide, because writing is always fair and true.",,,S,Use only for this misconception. Credit supported alternatives.
+s09-P124-2,It shows that everyone was Christian by then.,,,G,Use only for this misconception. Credit supported alternatives.
+s09-X125,Both arrows say April to August.,,,Q,Use only for this misconception. Credit supported alternatives.
+s09-X125b,"Outsiders made all the choices, and Africans only watched.",,,H,Use only for this misconception. Credit supported alternatives.
+s09-X125b,"Islam began in Axum, and ships carried it away.",,,U,Use only for this misconception. Credit supported alternatives.
+s09-X125b,One ship had to carry the faith straight there.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-P125-1,Arab settlers brought the whole culture with them.,,,H,Use only for this misconception. Credit supported alternatives.
+s09-P125-2,Yes. One ship brought them straight from China.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-X126,"The X is on the south coast, in today’s Ghana.",,,I,Use only for this misconception. Credit supported alternatives.
+s09-X126,"The X is at Timbuktu, because it was the capital.",,,R,Use only for this misconception. Credit supported alternatives.
+s09-X126b,"Al-Bakri says so, so every king in Africa taxed gold this way.",,,T,Use only for this misconception. Credit supported alternatives.
+s09-P126-1,"Al-Bakri’s report, and it tells about every town in Africa.",,,T,Use only for this misconception. Credit supported alternatives.
+s09-P126-2,It proves that every town in Africa sold ivory.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P126-3,"Yes, if the kingdom grew rich.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X127,Nothing is needed. One visit makes the town Muslim.,,,AD,Use only for this misconception. Credit supported alternatives.
+s09-X127b,"It was fine, because it made the towns rich.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X127b,"It was the same, because the traders paid and the people agreed.",,,AA,Use only for this misconception. Credit supported alternatives.
+s09-P127-1,Camels made every kingdom in Africa strong.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P127-2,"Nobody did, because the traders paid.",,,AA,Use only for this misconception. Credit supported alternatives.
+s09-P127-2,"It was worth it, because towns grew.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X128,The recording is only a made-up story.,,,K,Use only for this misconception. Credit supported alternatives.
+s09-X128,The book’s copier saw everything in it.,,,AC,Use only for this misconception. Credit supported alternatives.
+s09-X128b,Nothing. One record tells about everyone.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P128-1,"The story is made up, so the order does not matter.",,,K,Use only for this misconception. Credit supported alternatives.
+s09-P128-1,Pickett was there and wrote what he saw.,,,AC,Use only for this misconception. Credit supported alternatives.
+s09-P128-2,"Yes. He wrote it, so he must have been there.",,,AC,Use only for this misconception. Credit supported alternatives.
+s09-P128-2,Yes. Writing is always fair.,,,S,Use only for this misconception. Credit supported alternatives.
+s09-W129,Every crossing was good for everyone.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-W129,"Forced crossings were fine, because trade grew.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X129,"Everywhere, because lost land always means war.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-X129,Nowhere. The land only needs rain.,,,AB,Use only for this misconception. Credit supported alternatives.
+s09-X129b,Nothing can help. They must fight.,,,O,Use only for this misconception. Credit supported alternatives.
+s09-E1-1,The Atlantic is F and the Indian Ocean is A.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E1-2,West is J and East is H.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E1-2,"It is one country, so there are no regions.",,,L,Use only for this misconception. Credit supported alternatives.
+s09-E1-3,Every letter is the Sahara.,,,A,Use only for this misconception. Credit supported alternatives.
+s09-E1-3,The Cape of Good Hope is Q.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E2-1,Gaborone is the country.,,,Y,Use only for this misconception. Credit supported alternatives.
+s09-E2-1,Francistown is the capital.,,,M,Use only for this misconception. Credit supported alternatives.
+s09-E2-2,"25° N, 26° E.",,,Z,Use only for this misconception. Credit supported alternatives.
+s09-E2-2,"26° S, 25° E.",,,B,Use only for this misconception. Credit supported alternatives.
+s09-E2-3,It is southwest of the capital.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E3-1,"Africa shrank, so it is smaller on the globe.",,,C,Use only for this misconception. Credit supported alternatives.
+s09-E3-2,"Map 5, because Africa really is that small.",,,C,Use only for this misconception. Credit supported alternatives.
+s09-E3-2,"Either one, if it is on a screen.",,,N,Use only for this misconception. Credit supported alternatives.
+s09-E3-3,Nothing. Some maps have no distortion.,,,N,Use only for this misconception. Credit supported alternatives.
+s09-E4-1,The weather makes them all farm.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-E4-2,Dry land means that everyone has the same job.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-E4-3,The drought. It proves that a desert came.,,,F,Use only for this misconception. Credit supported alternatives.
+s09-E4-3,The drought caused twenty years of damage.,,,AB,Use only for this misconception. Credit supported alternatives.
+s09-E4-4,"X on everything, because war will come everywhere.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-E4-5,"It cannot help, because people always fight over land.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-E4-6,"It must fail, because war is certain.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-E5-1,Axum is 3 and Kilwa is 2.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E5-2,It ruled every port in Africa.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-E5-3,Everyone changed at once.,,,G,Use only for this misconception. Credit supported alternatives.
+s09-E5-3,They became Muslim that same year.,,,P,Use only for this misconception. Credit supported alternatives.
+s09-E5-4,Islam began in Axum.,,,U,Use only for this misconception. Credit supported alternatives.
+s09-E5-4,They did nothing. Only outsiders did.,,,H,Use only for this misconception. Credit supported alternatives.
+s09-E5-5,"One line goes straight from Kilwa to China, because no one stopped.",,,V,Use only for this misconception. Credit supported alternatives.
+s09-E5-6,Chinese dishes left Africa.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-E5-7,"The wind always blows to India, so ships rowed home.",,,Q,Use only for this misconception. Credit supported alternatives.
+s09-E6-1,Ancient Ghana is 5.,,,I,Use only for this misconception. Credit supported alternatives.
+s09-E6-1,"Timbuktu is 1, because it was Ghana’s capital.",,,R,Use only for this misconception. Credit supported alternatives.
+s09-E6-2,"It had ports on the coast, where Ghana is now.",,,I,Use only for this misconception. Credit supported alternatives.
+s09-E6-3,It was the capital of ancient Ghana.,,,R,Use only for this misconception. Credit supported alternatives.
+s09-E6-4,Card M proves that every port sold ivory.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-E6-4,"Card M is written, so it must be right about Africa.",,,S,Use only for this misconception. Credit supported alternatives.
+s09-E6-5,Yes. Someone paid for them.,,,AA,Use only for this misconception. Credit supported alternatives.
+s09-E6-5,"It does not matter, because traders made money.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-E6-6,Nothing. The writer knew everything.,,,AC,Use only for this misconception. Credit supported alternatives.
+s09-E6-7,"One Muslim merchant came, so the whole town changed.",,,AD,Use only for this misconception. Credit supported alternatives.
+s09-E6-8,Nothing. The stories were only made up.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-P132-1,One card speaks for all four peoples.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-P132-2,The map tells how everyone there lives.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-X132,"It is old news, because Taíno people vanished.",,,E,Use only for this misconception. Credit supported alternatives.
+s10-X132,"It could be any of the four, because they are all alike.",,,K,Use only for this misconception. Credit supported alternatives.
+s10-P133-1,Hispaniola is written as the name of a country.,,,B,Use only for this misconception. Credit supported alternatives.
+s10-P133-1,Haiti is on the east side of the island.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-P133-2,It sails 4 degrees.,,,H,Use only for this misconception. Credit supported alternatives.
+s10-P133-3,"Map 1, because each island is one country.",,,B,Use only for this misconception. Credit supported alternatives.
+s10-X133,The label Gulf of Mexico is on the water north of Panama.,,,A,Use only for this misconception. Credit supported alternatives.
+s10-X133,The label Caribbean Sea is on the water south of Panama.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-X133b,Panama City is a country.,,,B,Use only for this misconception. Credit supported alternatives.
+s10-X133b,Panama City is on the Caribbean coast.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-R134,A river always makes a big town.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-P134-1,The land forced them to build there.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-P134-2,Yes. The heat from the volcano makes the storm.,,,I,Use only for this misconception. Credit supported alternatives.
+s10-X134,Rain makes people live there.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-X134b,The storm makes a volcano erupt.,,,I,Use only for this misconception. Credit supported alternatives.
+s10-P135-1,Only the coast is traced.,,,D,Use only for this misconception. Credit supported alternatives.
+s10-P135-1,The storm runs from west to east.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-X135,The student draws a coast and no points.,,,D,Use only for this misconception. Credit supported alternatives.
+s10-X135,72° W is to the left of 76° W.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-X135b,It moved east.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-M136,Only the coast is traced.,,,D,Use only for this misconception. Credit supported alternatives.
+s10-M136,East and west are reversed.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-M136b,The storm hit all three towns.,,,J,Use only for this misconception. Credit supported alternatives.
+s10-P136-1,It will rain the same next year.,,,M,Use only for this misconception. Credit supported alternatives.
+s10-X136,The storm crossed both towns.,,,J,Use only for this misconception. Credit supported alternatives.
+s10-X136b,Yes. Only places on the line feel the storm.,,,J,Use only for this misconception. Credit supported alternatives.
+s10-X136b,"Yes, and the next storm will miss it too.",,,M,Use only for this misconception. Credit supported alternatives.
+s10-P137-1,The forest makes them build canoes.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-P137-2,They all live the same way.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-X137,The coast made them have a council.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-X137,All four peoples have this same council.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-R138,A big monument proves that everyone was rich.,,,P,Use only for this misconception. Credit supported alternatives.
+s10-P138-1,Nothing. The letter tells what happened.,,,F,Use only for this misconception. Credit supported alternatives.
+s10-P138-2,"It proves what Columbus did on October 12, 1492.",,,L,Use only for this misconception. Credit supported alternatives.
+s10-P138-2,"It cannot be true, because they vanished.",,,E,Use only for this misconception. Credit supported alternatives.
+s10-X138,"A visitor has no side, so the letter is fair.",,,F,Use only for this misconception. Credit supported alternatives.
+s10-X138b,An interview with a fisher this year.,,,L,Use only for this misconception. Credit supported alternatives.
+s10-X138b,Another letter from the agent.,,,F,Use only for this misconception. Credit supported alternatives.
+s10-P139-1,Both groups do the same thing.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-P139-2,Nothing. Their way of life never changes.,,,O,Use only for this misconception. Credit supported alternatives.
+s10-X139,Both cards tell about the same people.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-X139b,The land makes them do it.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-X139b,Every family has always done this and always will.,,,O,Use only for this misconception. Credit supported alternatives.
+s10-P140-1,"The hiker is right, because the land decides.",,,C,Use only for this misconception. Credit supported alternatives.
+s10-W140,Only the land matters.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-W140,One card tells about all of them.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-X140,"They are the same, because the bay is the same.",,,C,Use only for this misconception. Credit supported alternatives.
+s10-E1-1,Caribbean Sea 2. Gulf of Mexico 7.,,,A,Use only for this misconception. Credit supported alternatives.
+s10-E1-1,Pacific Ocean 3.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-E1-2,It is a river that was always there.,,,G,Use only for this misconception. Credit supported alternatives.
+s10-E1-3,3 degrees.,,,H,Use only for this misconception. Credit supported alternatives.
+s10-E2-1,Haiti 7. Dominican Republic 12.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-E2-2,The student writes a country’s number for a city.,,,B,Use only for this misconception. Credit supported alternatives.
+s10-E2-3,Barbados 9. Saint Vincent and the Grenadines 7.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-E2-3,The student counts degrees as kilometers.,,,H,Use only for this misconception. Credit supported alternatives.
+s10-E2-4,Hispaniola is a country in the Caribbean.,,,B,Use only for this misconception. Credit supported alternatives.
+s10-E2-4,Haiti is on the east side.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-E3-1,Land always decides how many people live there.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-E3-2,Everyone must be a farmer because of the soil.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-E3-3,"The road does not matter, because only the soil decides.",,,C,Use only for this misconception. Credit supported alternatives.
+s10-E3-4,It is 14 degrees outside.,,,H,Use only for this misconception. Credit supported alternatives.
+s10-E3-5,An eruption could start a hurricane.,,,I,Use only for this misconception. Credit supported alternatives.
+s10-E4-1,"All three, because they are on the map.",,,J,Use only for this misconception. Credit supported alternatives.
+s10-E4-2,Nothing. Storms take the same path.,,,M,Use only for this misconception. Credit supported alternatives.
+s10-E4-2,The map is fine if the coast is right.,,,D,Use only for this misconception. Credit supported alternatives.
+s10-E5-1,Any card fits any people.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-E5-1,"No card is about the Taíno, because they are gone.",,,E,Use only for this misconception. Credit supported alternatives.
+s10-E5-2,They all live the same way.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-E5-2,They live just as they did in 1492.,,,O,Use only for this misconception. Credit supported alternatives.
+s10-E5-3,a. yes.,,,E,Use only for this misconception. Credit supported alternatives.
+s10-E5-3,b. yes.,,,K,Use only for this misconception. Credit supported alternatives.
+s10-E5-3,c. no.,,,O,Use only for this misconception. Credit supported alternatives.
+s10-E6-1,"He only told what he saw, so he had no reason.",,,F,Use only for this misconception. Credit supported alternatives.
+s10-E6-2,Nothing. He saw it all himself.,,,F,Use only for this misconception. Credit supported alternatives.
+s10-E6-3,The coast makes them share.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-E6-4,The sea makes them the same.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-E6-4,Line 2 proves what the islanders thought in 1493.,,,L,Use only for this misconception. Credit supported alternatives.
+s07-P90-2,She wanted people to see that she was weak.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P91-3,They wrote only stories.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P92-3,"The stone is enough, because a king made it.",,,x,Use only for this misconception. Credit supported alternatives.
+s07-P93-2,Greece and Asia Minor.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P93-3,The first century BCE.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P94-2,"It could not spread, because it belongs to the weavers.",,,x,Use only for this misconception. Credit supported alternatives.
+s07-P94-3,Medina.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P95-2,Leave the town.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P95-3,It is a new book about Muhammad’s life.,,,Y,Use only for this misconception. Credit supported alternatives.
+s07-P96-3,One team made it up.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P96-4,Muslims.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P97-1,"Nothing. The king was there, so it shows everything.",,,x,Use only for this misconception. Credit supported alternatives.
+s07-P97-2,Muslims keep the New Testament as their scripture.,,,x,Use only for this misconception. Credit supported alternatives.
+s07-P99-1,Everyone in the town could write.,,,x,Use only for this misconception. Credit supported alternatives.
+s08-P100-1,Nobody changed the letters.,,,x,Use only for this misconception. Credit supported alternatives.
+s08-P101-2,"They were the same, because both joined places.",,,B,Use only for this misconception. Credit supported alternatives.
+s08-P101-2,The army used the road to send its messages to Darius I.,,,C,Use only for this misconception. Credit supported alternatives.
+s08-P102-1,"Paul’s letter, Tyre, the move to Medina.",,,x,Use only for this misconception. Credit supported alternatives.
+s08-P102-2,"Nobody lost anything, because Alexander won.",,,B,Use only for this misconception. Credit supported alternatives.
+s08-P102-2,Only the king lost something.,,,D,Use only for this misconception. Credit supported alternatives.
+s08-P103-1,Riding on with the message.,,,x,Use only for this misconception. Credit supported alternatives.
+s08-P103-2,"Babylon gave up, so Alexander won the battle.",,,P,Use only for this misconception. Credit supported alternatives.
+s08-P103-2,Alexander won. The end.,,,D,Use only for this misconception. Credit supported alternatives.
+s08-P104-1,They tell how far east or west a place is.,,,S,Use only for this misconception. Credit supported alternatives.
+s08-P104-2,5 km,,,R,Use only for this misconception. Credit supported alternatives.
+s08-P104-2,45 km,,,R,Use only for this misconception. Credit supported alternatives.
+s08-P104-3,The north arrow. We cannot tell which way is north.,,,x,Use only for this misconception. Credit supported alternatives.
+s08-P105-1,Which old building is the best? I like the pyramids.,,,x,Use only for this misconception. Credit supported alternatives.
+s08-P106-1,"We did not need to, because a king’s message in stone must be true.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-P106-2,"Leaf A, because an old source is always the best one.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-P106-2,"Leaf B and Leaf C, because they are both from today.",,,x,Use only for this misconception. Credit supported alternatives.
+s08-P106-3,"They agree, because they both use the same word.",,,F,Use only for this misconception. Credit supported alternatives.
+s08-P101-1,"Both of them, because Ana crossed the bridge on Monday and Beto crossed it on Tuesday.",,,B,Use only for this misconception. Credit supported alternatives.
+s08-P107-1,"Three, because there are three notes.",,,F,Use only for this misconception. Credit supported alternatives.
+s08-P107-2,"The one on Leaf A, because it is the oldest and it must be right.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-P108-2,My question is the same. No words could change it.,,,G,Use only for this misconception. Credit supported alternatives.
+s08-P108-3,It is worth studying because it is very old.,,,M,Use only for this misconception. Credit supported alternatives.
+s08-P108-3,"One people made it, and it never changed.",,,E,Use only for this misconception. Credit supported alternatives.
+s08-P108-1,"None. The earlier answer came first, so it must be right.",,,I,Use only for this misconception. Credit supported alternatives.
+s08-P109-1,It proves that the two towns traded every year.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-P109-2,Yes. The planner surely wanted carts to pass.,,,O,Use only for this misconception. Credit supported alternatives.
+s08-P109-2,"It fits, because it is an old sketch.",,,M,Use only for this misconception. Credit supported alternatives.
+s08-P110-1,"Always change it, because the reader did not like it.",,,O,Use only for this misconception. Credit supported alternatives.
+s08-P110-2,A market in the shade.,,,J,Use only for this misconception. Credit supported alternatives.
+s08-P111-1,Coins matter because they are old.,,,M,Use only for this misconception. Credit supported alternatives.
+s08-P111-2,It matters because it is old.,,,M,Use only for this misconception. Credit supported alternatives.
+s08-P111-2,"One people made it, and it is still just the same.",,,E,Use only for this misconception. Credit supported alternatives.
+s08-P113-1,It is east of the equator and south of the 0° line.,,,S,Use only for this misconception. Credit supported alternatives.
+s09-P118-3,The Sahara has always been as dry as it is today.,,,x,Use only for this misconception. Credit supported alternatives.
+s09-P119-3,Point P is north of the equator.,,,Z,Use only for this misconception. Credit supported alternatives.
+s09-P119-3,Point P is 6 degrees west and 4 degrees north.,,,B,Use only for this misconception. Credit supported alternatives.
+s09-P120-3,Kett is farther west.,,,x,Use only for this misconception. Credit supported alternatives.
+s09-P120-3,"They are in the same place, because the numbers match.",,,x,Use only for this misconception. Credit supported alternatives.
+s09-P121-3,The canals made more rain fall.,,,x,Use only for this misconception. Credit supported alternatives.
+sC-E114-1,"A, D, B, C.",,,W,Use only for this misconception. Credit supported alternatives.
+sC-E114-2,"The donkeys went, and then the merchant sold the cloth.",,,X,Use only for this misconception. Credit supported alternatives.
+sC-E114-3,"The houses in Kanesh burned, and people there had to build new ones.",,,Y,Use only for this misconception. Credit supported alternatives.
+sC-E114-4,"Nothing would change, because Assur is far away.",,,Y,Use only for this misconception. Credit supported alternatives.
+sC-E114-5,"The student is right. 1835 is smaller than 1900, so the fire came first.",,,W,Use only for this misconception. Credit supported alternatives.
+sC-E114-7,"52° N, 33° E.",,,Z,Use only for this misconception. Credit supported alternatives.
+sC-E114-8,None. The map does not go up to 46° N.,,,Z,Use only for this misconception. Credit supported alternatives.
+sC-E114-9,"Isfahan, because it is in the middle.",,,AA,Use only for this misconception. Credit supported alternatives.
+sC-E114-10,"4 kilometers, because I counted 4 bars.",,,AB,Use only for this misconception. Credit supported alternatives.
+sC-E114-11,Yes. The map shows how long every trip is.,,,AC,Use only for this misconception. Credit supported alternatives.
+sC-E114-12,Shiraz is a very nice city. Everyone should visit it.,,,AD,Use only for this misconception. Credit supported alternatives.
+sC-E114-6,"Yes. The fire was very big, so it changed everyone.",,,O,Use only for this misconception. Credit supported alternatives.
+sC-E115-2,They are the same. It is all one source.,,,AF,Use only for this misconception. Credit supported alternatives.
+sC-E115-3,He liked gifts.,,,AG,Use only for this misconception. Credit supported alternatives.
+sC-E115-4,Yes. A story tells us nothing true.,,,S,Use only for this misconception. Credit supported alternatives.
+sC-E115-5,"A newer copy of the same text, to see if the words match.",,,AH,Use only for this misconception. Credit supported alternatives.
+sC-E115-6,"The ships carried fish and rope, so nothing else came.",,,AI,Use only for this misconception. Credit supported alternatives.
+sC-E115-7,"It did not help. They were talking, not writing.",,,AJ,Use only for this misconception. Credit supported alternatives.
+sC-E115-8,It could not help. Each people makes up its own letters.,,,AK,Use only for this misconception. Credit supported alternatives.
+sC-E115-9,"Yes. They had an alphabet, so they could all read.",,,O,Use only for this misconception. Credit supported alternatives.
+sC-E115-10,The prince was more powerful because he was a very strong man.,,,T,Use only for this misconception. Credit supported alternatives.
+sC-E115-11,Nothing. The card tells everything about them.,,,R,Use only for this misconception. Credit supported alternatives.
+sC-E115-1,"Yes. He says “me,” so he must be the writer.",,,AE,Use only for this misconception. Credit supported alternatives.
+sC-P116-1,"It did not help, because all the money was lost.",,,x,Ask how much one friend would lose by renting the stall alone.
+sC-P116-2,The bridge fell. The farmers were sad. The juice makers were sad.,,,X,Use only for this misconception. Credit supported alternatives.
+sC-P116-3,Nemm is a city on the map.,,,AD,Use only for this misconception. Credit supported alternatives.
+sC-X116,"The walnut trees died, and it was very cold in Penna.",,,X,Use only for this misconception. Credit supported alternatives.
+sC-X116b,"Nothing. It has the same two numbers, so it is the same place.",,,Z,Use only for this misconception. Credit supported alternatives.
+sC-P117-1,It could not. Everyone has to farm.,,,x,Ask who feeds the potter.
+sC-P117-2,"The song, because it is nicer to read.",,,AF,Use only for this misconception. Credit supported alternatives.
+sC-P117-3,The road was good.,,,T,Use only for this misconception. Credit supported alternatives.
+sC-X117,"The traders only came to sell things, so they did not help.",,,AI,Use only for this misconception. Credit supported alternatives.
+sC-X117b,I fixed it.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P122-3,"It changes nothing, because the land is dry.",,,E,Use only for this misconception. Credit supported alternatives.
+s09-P123-4,The flood stopped people from farming that year.,,,x,Use only for this misconception. Credit supported alternatives.
+s09-P124-3,"He stayed in one city, so only that city heard about it.",,,x,Use only for this misconception. Credit supported alternatives.
+s09-P125-3,Islam began on the coast of East Africa.,,,U,Use only for this misconception. Credit supported alternatives.
+s09-P126-4,Egypt made the iron and sent it to Meroe.,,,x,Use only for this misconception. Credit supported alternatives.
+s09-P127-3,One merchant carried it all the way.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-P128-4,The first scientists made it all up.,,,x,Any other wrong answer. Credit supported alternatives.
+s09-P129-2,The Greeks made up every letter alone.,,,x,Any other wrong answer. Credit supported alternatives.
+s09-P131-1,Extra grain makes everyone rich.,,,x,Any other wrong answer. Credit supported alternatives.
+s10-P132-3,It shows how the people there live.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-P133-4,"With north at the top, east is on the left.",,,N,Use only for this misconception. Credit supported alternatives.
+s10-P133-4,A scale bar tells how many degrees north a place is.,,,H,Use only for this misconception. Credit supported alternatives.
+s10-P135-2,The X is on the 54° W line.,,,N,Use only for this misconception. Credit supported alternatives.
+s10-P136-2,It tells how much rain will fall next year.,,,M,Use only for this misconception. Credit supported alternatives.
+s10-P137-3,No one. The king had no reason of his own.,,,F,Use only for this misconception. Credit supported alternatives.
+s10-P139-3,Only its age. An old source is always true.,,,P,Use only for this misconception. Credit supported alternatives.
+s10-P140-2,Nothing more. The river decided everything in Egypt.,,,C,Use only for this misconception. Credit supported alternatives.
+s10-P142-1,"Nothing changed, because they copied every letter.",,,x,Any other wrong answer. Credit supported alternatives.
+s11-P143-1,The Atlantic Ocean is on the west side.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-P143-1,The Maya homelands are written on the Andes.,,,A,Use only for this misconception. Credit supported alternatives.
+s11-P143-2,I travel west to the Atlantic Ocean.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-P143-3,It is 3 degrees long.,,,J,Use only for this misconception. Credit supported alternatives.
+s11-X143,The ocean is the Atlantic Ocean.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-X143,The mountains are the Maya mountains.,,,A,Use only for this misconception. Credit supported alternatives.
+s11-X143b,"Maya homelands are in the Andes, but the map is too small.",,,A,Use only for this misconception. Credit supported alternatives.
+s11-P144-1,French Guiana is counted as a country.,,,P,Use only for this misconception. Credit supported alternatives.
+s11-P144-3,"Santiago is at 71° S, 33° W.",,,Q,Use only for this misconception. Credit supported alternatives.
+s11-P144-4,Santiago is east of Buenos Aires.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-X144,"Guayaquil is the capital, because its dot is bigger.",,,B,Use only for this misconception. Credit supported alternatives.
+s11-X144b,"Quito is at 78° S, 0° W.",,,Q,Use only for this misconception. Credit supported alternatives.
+s11-R145,"It is dry, so nobody can live there.",,,K,Use only for this misconception. Credit supported alternatives.
+s11-P145-1,Nobody lives in the mountains.,,,C,Use only for this misconception. Credit supported alternatives.
+s11-P145-2,"They must have the same heat, because the latitude is the same.",,,S,Use only for this misconception. Credit supported alternatives.
+s11-P145-3,The rain made people live there.,,,K,Use only for this misconception. Credit supported alternatives.
+s11-X145,Bench A must have better weather.,,,K,Use only for this misconception. Credit supported alternatives.
+s11-X145,Nobody lives that high.,,,C,Use only for this misconception. Credit supported alternatives.
+s11-X145b,"The trail does not matter, because only weather matters.",,,K,Use only for this misconception. Credit supported alternatives.
+s11-P146-1,"Yes. The number got smaller, so the forest grew back.",,,D,Use only for this misconception. Credit supported alternatives.
+s11-P146-2,Yes. Most of it was for mines.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-P146-3,"Nothing changes, because the city is far away.",,,L,Use only for this misconception. Credit supported alternatives.
+s11-P146-4,"Everyone gains, because there is more money.",,,R,Use only for this misconception. Credit supported alternatives.
+s11-X146,Yes. The forest gained 7 square kilometers.,,,D,Use only for this misconception. Credit supported alternatives.
+s11-X146b,Only the people beside the field feel any change.,,,L,Use only for this misconception. Credit supported alternatives.
+s11-X146b,Everyone gains.,,,R,Use only for this misconception. Credit supported alternatives.
+s11-P147-1,Maya farmers are gone.,,,E,Use only for this misconception. Credit supported alternatives.
+s11-P147-2,"Nothing is lost, because carved stones tell about everyone.",,,T,Use only for this misconception. Credit supported alternatives.
+s11-P147-3,The ancient Maya wrote this card.,,,M,Use only for this misconception. Credit supported alternatives.
+s11-X147,Everyone in the city lived like the ruler.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-X147b,"The sign is right, because the cities are empty.",,,E,Use only for this misconception. Credit supported alternatives.
+s11-X147b,"Record B, because the academy works for the ruler.",,,M,Use only for this misconception. Credit supported alternatives.
+s11-P148-1,Nothing. There is no writing on it.,,,N,Use only for this misconception. Credit supported alternatives.
+s11-P148-2,It proves who made this jar.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-P148-3,"We know nothing, because there is no writing.",,,N,Use only for this misconception. Credit supported alternatives.
+s11-P148-3,They were all made for one reason.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-P148-4,"It says the same thing, so it adds nothing.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-X148,"We know nothing about the maker, because there is no writing.",,,N,Use only for this misconception. Credit supported alternatives.
+s11-X148,Every Nazca person prayed to this bird.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-X148b,Nothing. Nazca and Aymara are the same people.,,,M,Use only for this misconception. Credit supported alternatives.
+s11-R149,"Yes. Two accounts agree, so it must be true.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-P149-1,The Maya are placed in Peru.,,,A,Use only for this misconception. Credit supported alternatives.
+s11-P149-2,I will find more facts about everything.,,,G,Use only for this misconception. Credit supported alternatives.
+s11-X149,Can you tell me more?,,,G,Use only for this misconception. Credit supported alternatives.
+s11-X149b,"Any book, because more facts are better.",,,G,Use only for this misconception. Credit supported alternatives.
+s11-P150-1,"They say the same thing, so it is proved.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-P150-2,The scholar was there and saw it.,,,U,Use only for this misconception. Credit supported alternatives.
+s11-P150-3,It has more facts.,,,G,Use only for this misconception. Credit supported alternatives.
+s11-X150,"Record D, because you can see the crop.",,,G,Use only for this misconception. Credit supported alternatives.
+s11-X150b,Yes. Two records say the same thing.,,,F,Use only for this misconception. Credit supported alternatives.
+s11-P151-1,"One source repeats the other, so the idea is proved.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-P151-2,They show how everyone lived.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-X151,"The list copied the find sheet, so it must be true.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-X151,Everyone in the town was a weaver.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-X151b,Nothing. The weavers were all free and well paid.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-P152-1,"First canals, then pots, then temples.",,,H,Use only for this misconception. Credit supported alternatives.
+s11-X152,Canals carried water. Farmers gathered grain. Potters received grain.,,,H,Use only for this misconception. Credit supported alternatives.
+s11-P153-1,"They are wrong, because my sources prove everything.",,,T,Use only for this misconception. Credit supported alternatives.
+s11-P153-2,My only weakness is spelling.,,,O,Use only for this misconception. Credit supported alternatives.
+s11-X153,Yes. Two pictures show the same baskets.,,,F,Use only for this misconception. Credit supported alternatives.
+s11-X153b,"The spelling, as the writer says.",,,O,Use only for this misconception. Credit supported alternatives.
+s11-X153b,Nothing. All families had plenty.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-P154-1,Everything on the page is certain.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-X154,The pass proves that a trader sold them.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-X154b,"Any book, because more facts are better.",,,G,Use only for this misconception. Credit supported alternatives.
+s11-E1-1,Atlantic Ocean 2. Pacific Ocean 8.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-E1-2,The Atlantic Ocean.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-E1-3,4 degrees.,,,J,Use only for this misconception. Credit supported alternatives.
+s11-E2-1,Chile 11. Argentina 6.,,,I,Use only for this misconception. Credit supported alternatives.
+s11-E2-2,It is its own country.,,,P,Use only for this misconception. Credit supported alternatives.
+s11-E2-3,"São Paulo is the capital, because its dot is the biggest.",,,B,Use only for this misconception. Credit supported alternatives.
+s11-E2-4,"Lima is at 77° S, 12° W.",,,Q,Use only for this misconception. Credit supported alternatives.
+s11-E3-1,"It cannot be cooler, because the latitude is the same.",,,S,Use only for this misconception. Credit supported alternatives.
+s11-E3-2,Weather alone decides where people live.,,,K,Use only for this misconception. Credit supported alternatives.
+s11-E3-2,Nobody lives in high places.,,,C,Use only for this misconception. Credit supported alternatives.
+s11-E3-3,The weather gives everyone a job.,,,K,Use only for this misconception. Credit supported alternatives.
+s11-E4-1,The forest grew back.,,,D,Use only for this misconception. Credit supported alternatives.
+s11-E4-2,"They cannot, because the city is far away.",,,L,Use only for this misconception. Credit supported alternatives.
+s11-E4-3,"Everyone gains, because there is more work.",,,R,Use only for this misconception. Credit supported alternatives.
+s11-E4-4,Yes. The stream runs past the pasture.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-E5-1,The scholar was there and saw the canals being built.,,,U,Use only for this misconception. Credit supported alternatives.
+s11-E5-2,"Source 2 repeats Source 1, so it is proved.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-E5-3,Nothing. Every family grew maize.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-E5-4,I would find more facts.,,,G,Use only for this misconception. Credit supported alternatives.
+s11-E6-1,The Maya are placed in Peru.,,,A,Use only for this misconception. Credit supported alternatives.
+s11-E6-2,"There is no writing, so we know nothing.",,,N,Use only for this misconception. Credit supported alternatives.
+s11-E6-3,Those people are all gone.,,,E,Use only for this misconception. Credit supported alternatives.
+s11-E6-3,Quechua women today are the same as the Moche.,,,M,Use only for this misconception. Credit supported alternatives.
+s11-E6-4,I read more because I needed more facts.,,,G,Use only for this misconception. Credit supported alternatives.
+s11-E6-5,"One source repeats the other, so it is proved.",,,F,Use only for this misconception. Credit supported alternatives.
+s11-E6-5,My sources show how everyone lived.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-E6-6,The report is a list of facts.,,,H,Use only for this misconception. Credit supported alternatives.
+s11-E6-7,My only weakness is spelling.,,,O,Use only for this misconception. Credit supported alternatives.
+s11-P143-4,It shows which government rules each place.,,,,No letter. Correct it in class.
+s11-P144-5,You say longitude first.,,,Q,Use only for this misconception. Credit supported alternatives.
+s11-P146-5,The farmers plant it again right away.,,,,No letter. Correct it in class.
+s11-P144-2,"Neither. Each one has a border, so each one is a country.",,,P,Use only for this misconception. Credit supported alternatives.
+s11-P147-4,"It was only a picture, so it had no job in the writing.",,,,No letter. Correct it in class.
+s11-P148-5,"They did not matter, because Egypt had already told it all.",,,,No letter. Correct it in class.
+s11-P150-4,"The label, because its writer saw the room in use.",,,U,Use only for this misconception. Credit supported alternatives.
+s11-P151-3,Always. Two records that agree must be true.,,,F,Use only for this misconception. Credit supported alternatives.
+s11-P152-2,"There is a new road, and there is a town.",,,H,Use only for this misconception. Credit supported alternatives.
+s11-P153-3,A list of all the facts.,,,H,Use only for this misconception. Credit supported alternatives.
+s11-P154-2,Nothing. It shows that everyone there could write.,,,T,Use only for this misconception. Credit supported alternatives.
+s11-P156-1,"They shared a faith, and they traded.",,,H,Use only for this misconception. Credit supported alternatives.
+sC-E157-1,"Source 2, because the scholars studied the town.",,,AL,Use only for this misconception. Credit supported alternatives.
+sC-E157-2,They ate bananas. Source 1 says so.,,,AM,Use only for this misconception. Credit supported alternatives.
+sC-E157-3,"Yes. Two pages say it, so it is true.",,,AH,Use only for this misconception. Credit supported alternatives.
+sC-E157-4,Nothing. They tell us what everyone ate.,,,O,Use only for this misconception. Credit supported alternatives.
+sC-E157-5,Tilby is in the hills and Lune is in the sea.,,,AO,Use only for this misconception. Credit supported alternatives.
+sC-E157-6,My map has no key. I know what my marks mean.,,,AN,Use only for this misconception. Credit supported alternatives.
+sC-E157-7,Dorn has 240 homes.,,,AP,Use only for this misconception. Credit supported alternatives.
+sC-E157-8,There is water there.,,,L,Use only for this misconception. Credit supported alternatives.
+sC-E157-9,"Yes. The map proves it, because all the small places have salty wells.",,,AQ,Use only for this misconception. Credit supported alternatives.
+sC-E158-1,The four letters are spaced evenly along the line.,,,B,Use only for this misconception. Credit supported alternatives.
+sC-E158-2,"A, then C. A came first, because 206 is smaller.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-E158-3,"Event A is in the 2nd century, and event D is in the 11th century.",,,F,Use only for this misconception. Credit supported alternatives.
+sC-E158-4,"More. It is 828 years, and a millennium is 100 years.",,,D,Use only for this misconception. Credit supported alternatives.
+sC-E158-5,Circa means that it happened in exactly 1470 BCE.,,,G,Use only for this misconception. Credit supported alternatives.
+sC-E158-6,Petra was in the desert. There were traders. There was water. Then there were ships.,,,X,Use only for this misconception. Credit supported alternatives.
+sC-E158-7,"My writing is neat, and I wrote five sentences.",,,AR,Use only for this misconception. Credit supported alternatives.
+sC-E158-8,My spelling is bad. A dictionary could help.,,,AR,Use only for this misconception. Credit supported alternatives.
+sC-E158-9,Nothing. The card tells everything about Petra.,,,R,Use only for this misconception. Credit supported alternatives.
+sC-P159-1,The sailors wanted to rest.,,,x,Use only for this misconception. Credit supported alternatives.
+sC-P159-2,"They had boats, because the song says so.",,,AM,Use only for this misconception. Credit supported alternatives.
+sC-P159-3,One village is beside a lake.,,,AP,Use only for this misconception. Credit supported alternatives.
+sC-P159-4,The two dates are the same distance from the era line.,,,B,Use only for this misconception. Credit supported alternatives.
+sC-X159,"They sold cloth, because the trader said so.",,,AM,Use only for this misconception. Credit supported alternatives.
+sC-X159b,"Yes. The small farms are on windy hills, so the wind did it.",,,AQ,Use only for this misconception. Credit supported alternatives.
+sC-P160-1,One good source is enough.,,,x,Use only for this misconception. Credit supported alternatives.
+sC-P160-2,B is to the left of A.,,,A,Use only for this misconception. Credit supported alternatives.
+sC-P160-3,I like events A and 5.,,,X,Use only for this misconception. Credit supported alternatives.
+sC-P160-4,It was fun. You will like it.,,,T,Use only for this misconception. Credit supported alternatives.
+sC-X160,I made it longer and neater.,,,AR,Use only for this misconception. Credit supported alternatives.
+sC-X160b,"622 CE came first, because it is a bigger number.",,,A,Use only for this misconception. Credit supported alternatives.
+s11-E6-1,The Moche are shaded on the south coast of Peru.,,,V,Use only for this misconception. Credit supported alternatives.
+s11-E6-3,"The whole report has one credit, “a website.”",,,W,Use only for this misconception. Credit supported alternatives.

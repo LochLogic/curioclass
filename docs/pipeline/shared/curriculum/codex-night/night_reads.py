@@ -154,7 +154,8 @@ Files under read (every one of them, in full): {files}
 {tail}"""
 
 GEN_SEVERITY = r"""Severity: FIRM only for a hard fault: unsafe; wrong content or a wrong key (a right answer marked wrong, or a wrong one
-credited); a key or scored answer printed on something the child holds; a part that cannot run in its minutes (show the
+credited); a key, or the answer to that same question, printed on something the child holds (on a daily check with a new example,
+a model or definition in view is SOFT); a part that cannot run in its minutes (show the
 arithmetic); a claim the ledger or a source does not support; two of our files that contradict each other; or a gap or
 overlap that breaks the grade ladder. An exit or check that measures a different skill than its goal names is FIRM only
 when no reasonable reading of it fits the goal.

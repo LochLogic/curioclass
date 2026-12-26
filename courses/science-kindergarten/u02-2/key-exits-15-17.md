@@ -38,7 +38,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-1
   - Answer: A question the rows can answer, such as which place had more thunder days or how many squares a place has; for example I want to find out which place had more thunder days.
   - Wrong: Says both places are the same. (error G, gives every region the same pattern)
   - Wrong: I want to find out what the weather was in July. (no letter, the rows show only August; no register letter fits, record not yet seen, or shown with help after a prompt)
-- **X17b** asks: Here is a real page for one day in June. It says a few storms could come late in the day, but not many. Say when we should plan indoor play.
+- **X17b** asks: Here is a real page for one day in June. It says a few storms could come late in the day, but not many. Say when in the day we should get ready to play inside.
   - Answer: Before the afternoon: the school plans first, before danger.
   - Wrong: Touches after the first thunder. (error F, waits for the danger before getting ready)
 

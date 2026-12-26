@@ -1,12 +1,12 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10,unit folder,student,Use paper for all responses.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 37 40 56 57 58 59 60 61 62 63 64 65 66 67,unit folder,student,Use paper for all responses.,no
 question board,1,1 2 3 4 5 6 7 8 10,wall,room,Supporting questions with answer days. Cover on check day.,no
 unit record,1,1 2 3 4 5 6 7 8 9 10,teacher folder,room,One row per learner. Keep private.,no
-ruler,4,4 5 6 7 8 9 10,unit folder,student,Verify the calibration bar before distributing.,no
-paper strips,4,4 5 6 7 8 10,unit folder,student,Join edge to edge with tape. Allow margins and a separate zoom sheet.,no
-timeline pair,6,6 7 8 10,unit folder,student,Personal and class lines. Cover both during the check.,no
+ruler,4,4 5 6 7 8 9 10 37 62,unit folder,student,Verify the calibration bar before distributing.,no
+paper strips,4,4 5 6 7 8 10 27 41,unit folder,student,Join edge to edge with tape. Allow margins and a separate zoom sheet.,no
+timeline pair,6,6 7 8 10 52,unit folder,student,Personal and class lines. Cover both during the check.,no
 tape,6,6,unit folder,pair,Join without overlaps.,no
-family note,1,1,unit folder,student,English and Spanish.,no
+family note,1,1 26 39 56,unit folder,student,English and Spanish.,no
 exit slip 1,1,1,unit folder,student,Attach the half slip to the separate Side 2 Exit box. Issue both with the case only at the exit.,no
 exit slip 2,2,2,unit folder,student,Half slip. Issue the separate stimulus only at the exit.,no
 exit slip 3,3,3,unit folder,student,Half slip. Issue the separate stimulus only at the exit.,no
@@ -109,3 +109,599 @@ Cereal studies,23,23,private folder,student,courses/world-geography-and-ancient-
 Evidence,24,24,private folder,student,courses/world-geography-and-ancient-civilizations-i/u02-4/sources-24.md • Seal until check.,no
 Unit 2 record,11,11 12 13 14 15 16 17 18 19 20 21 22 23 24 25,private folder,student,courses/world-geography-and-ancient-civilizations-i/u02-1/record.md • Give only at the named activity.,no
 Object and cases,24,24,private folder,student,courses/world-geography-and-ancient-civilizations-i/u02-4/cases-24.md • Seal with Evidence until check.,no
+Delta window,26,26 30 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/delta.md Give at the named activity.,no
+River windows,26,26 27 28 30 31 32 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/region.md Give at the named activity.,no
+Two narrow links,26,26,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/links.md Give at the named activity.,no
+Survey A,26,26,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/retrieve.md Give at the named activity.,no
+Survey B,26,26,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/repair.md Give at the named activity.,no
+Recent timeline,26,26 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/recent.md Give at the named activity.,no
+Crossing,26,26,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/crossing.md Give at the named activity.,no
+Egypt transfer,27,27,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/egypt.md Give at the named activity.,no
+Iraq transfer,27,27,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/iraq.md Give at the named activity.,no
+Three names,27,27,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/roles.md Give at the named activity.,no
+Survey pin,28,28,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/survey.md Give at the named activity.,no
+Crossings,28,28,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/crossings.md Give at the named activity.,no
+Town note,29,29,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/town.md Give at the named activity.,no
+Ferry note,29,29,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/ferry.md Give at the named activity.,no
+Strip trials,28,28 29 30,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/strips.md Give at the named activity.,no
+Cairo cells,30,30 31 32,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/cells.md Give at the named activity.,no
+Regional frame,30,30 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/frame.md Give at the named activity.,no
+Bend example,30,30,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/model.md Give at the named activity.,no
+New crossing,30,30,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/flood.md Give at the named activity.,no
+Dry basin,30,30,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/basin.md Give at the named activity.,no
+Cairo climate,31,31 32 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/cairo.md Give at the named activity.,no
+Baghdad climate,31,31 32 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/baghdad.md Give at the named activity.,no
+Two stations,31,31,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/stations.md Give at the named activity.,no
+Water paths,32,32,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/resources.md Give at the named activity.,no
+Marsh voices,32,32 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/voices.md Give at the named activity.,no
+Marsh views,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/marsh.md Give at the named activity.,no
+Delta in 1984,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/before.md Give at the named activity.,no
+Settlement paragraph,33,33 34,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/claim.md Give at the named activity.,no
+Station plan,32,32,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/station.md Give at the named activity.,no
+Water edges,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/edges.md Give at the named activity.,no
+Public evidence,34,34 35 36 55,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/public.md Give at the named activity.,no
+Dated choices,34,34 35 36 55,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/choices.md Give at the named activity.,no
+Class Decision Record,34,34 35 36 55,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-3/decision.md Give at the named activity.,no
+Class ballot,34,34 35 55,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/ballot.md Give at the named activity.,no
+District file,34,34,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/district.md Give at the named activity.,no
+Supply notice,35,35,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/notice.md Give at the named activity.,no
+Delivery log,36,36,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/log.md Give at the named activity.,no
+Looking back,55,55 56,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-4/follow.md Give at the named activity.,no
+Friday,55,55,Unit 3 folder,student,"courses/world-geography-and-ancient-civilizations-i/u03-4/friday.md Issue Friday only unless disclosed, then substitute Monday. Hold West gate until after correction.",no
+Monday,55,55,Unit 3 folder,student,"courses/world-geography-and-ancient-civilizations-i/u03-4/monday.md Issue Friday only unless disclosed, then substitute Monday. Hold West gate until after correction.",no
+West gate,55,55,Unit 3 folder,student,"courses/world-geography-and-ancient-civilizations-i/u03-4/gate.md Issue Friday only unless disclosed, then substitute Monday. Hold West gate until after correction.",no
+Land,37,37,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/land.md Keep sealed until the named check.,no
+Coasts,37,37,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/coast.md Keep sealed until the named check.,no
+Muscat,37,37,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/seeb.md Keep sealed until the named check.,no
+Dubai,37,37,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/pair.md Keep sealed until the named check.,no
+Wellfield,37,37,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/wells.md Keep sealed until the named check.,no
+Group practice,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/groups.md Give at the named activity.,no
+Made-up retry 1,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r1.md Cut apart. Give only the assigned probe.,no
+Made-up retry 2,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r2.md Cut apart. Give only the assigned probe.,no
+Made-up retry 3,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r3.md Cut apart. Give only the assigned probe.,no
+Made-up retry 4,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r4.md Cut apart. Give only the assigned probe.,no
+Made-up retry 5,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r5.md Cut apart. Give only the assigned probe.,no
+Made-up retry 6,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r6.md Cut apart. Give only the assigned probe.,no
+Made-up retry 7,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r7.md Cut apart. Give only the assigned probe.,no
+Made-up retry 8,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r8.md Cut apart. Give only the assigned probe.,no
+Made-up retry 9,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r9.md Cut apart. Give only the assigned probe.,no
+Made-up retry 10,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r10.md Cut apart. Give only the assigned probe.,no
+Made-up retry 11,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r11.md Cut apart. Give only the assigned probe.,no
+Made-up retry 12,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r12.md Cut apart. Give only the assigned probe.,no
+Made-up retry 13,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r13.md Cut apart. Give only the assigned probe.,no
+Made-up retry 14,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r14.md Cut apart. Give only the assigned probe.,no
+Made-up retry 15,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r15.md Cut apart. Give only the assigned probe.,no
+Made-up retry 16,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/r16.md Cut apart. Give only the assigned probe.,no
+Outlet,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/outlet.md Give at the named activity.,no
+Turned rose,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/bearing.md Give at the named activity.,no
+Survey credit,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/surveyors.md Give at the named activity.,no
+Clay route,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/pass.md Cover all but the assigned probe.,no
+Unit 3 record,26,26 27 28 29 30 31 32 33 34 35 36 37 38 55,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-1/record.md Give at the named activity.,no
+Unit 3 teacher key,26,26 27 28 29 30 31 32 33 34 35 36 37 38 55,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-1/teacher-key.md Teacher only. Never show future keys.,no
+Sealed teacher key,37,37,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-3/end-key.md Teacher only. Keep sealed until marking.,no
+Response key,38,38,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-3/response-key.md Keep private until the comparison.,no
+map supplies,26,26 27 28 29 30 31 32 33 34 35 36 37 38 55,Unit 3 folder,student,"Pencil, ruler, paper strips, blank paper and folder. Preserve scale when enlarging.",no
+regional question board,26,26 29 32 33 34 55,Unit 3 folder,room,Keep supporting questions and return dates.,no
+regional response paper,37,37,Unit 3 folder,student,Fresh packet. Print response cues once on the student page and separate 4a before 4b.,no
+Map repair strips,27,27 28 29 30,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-1/repairs.md Give at the named activity.,no
+Evidence repair,31,31 32 33 34,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/evidence.md Give at the named activity.,no
+Reach and result,35,35 36 55,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/audit.md Give at the named activity.,no
+Inquiry folder,39,39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54,Class file,student,"Pencils, ruler, scrap paper, loose arrows and personal copies. Close before checks.",no
+Question board,39,39 40 41 42 43 44 45 46 47 48 49 50 51,Class file,room,Supporting questions and answer dates.,no
+Filed water claim,39,39 43 44 51,Class file,student,Keep attribution and uncertainty.,no
+Work and art notes,43,43 44 50 51 52,Class file,student,Keep corrected links.,no
+Royal source notes,47,47 48 49 50 51,Class file,student,"Keep opening, laws and argument.",no
+City judgment,51,51 52,Class file,student,Return written comments.,no
+Independent packet,53,53 54,Class file,student,Close until setup. Return privately.,no
+Mesopotamia half slips,39,39 40 41 42 43 44 45 46 47 48 49 50 51 52 54,Class file,student,Fresh copies. On 41 and 44 put the third question in the Exit box.,no
+River windows,39,39 40 43 44 51 52 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/channels.md Issue only at the assigned step.,no
+Changing centers,40,40 42 52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/bands.md Issue only at the assigned step.,no
+Moving a load,41,41,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/motion.md Issue only at the assigned step.,no
+Bench comparison,42,42,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/benches.md Issue only at the assigned step.,no
+Store release,42,42 43,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/release.md Issue only at the assigned step.,no
+Evidence checklist,43,43 52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/traits.md Issue only at the assigned step.,no
+Whose account survives?,43,43 50 51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/households.md Issue only at the assigned step.,no
+Follow an edge,44,44 45 51 52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/edges.md Issue only at the assigned step.,no
+What was owed?,45,45,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/signs.md Issue only at the assigned step.,no
+A voice of praise,46,46,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/opening.md Issue only at the assigned step.,no
+The promise,47,47 48 50 51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/prologue.md Issue only at the assigned step.,no
+Read one clause at a time,48,48 49 50 51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/clauses.md Issue only at the assigned step.,no
+"One problem, two tests",49,49,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/criteria.md Issue only at the assigned step.,no
+A single rule,50,50 51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/claim.md Issue only at the assigned step.,no
+Five voices and silences,51,51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/file.md Issue only at the assigned step.,no
+Period windows,52,52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/review.md Issue only at the assigned step.,no
+Field plan,39,39,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/held-39.md Issue only at the assigned step.,no
+Site strip,40,40,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/held-40.md Issue only at the assigned step.,no
+Farm choice,41,41,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/held-41.md Issue only at the assigned step.,no
+Pottery note,42,42,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/held-42.md Issue only at the assigned step.,no
+Work account,43,43,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/held-43.md Issue only at the assigned step.,no
+Shrine file,44,44,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/held-44.md Issue only at the assigned step.,no
+Tablet summaries,45,45,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/held-45.md Issue only at the assigned step.,no
+Creation lines,46,46,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/held-46.md Issue only at the assigned step.,no
+Water claim,47,47,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/held-47.md Issue only at the assigned step.,no
+Rules 200 and 201,48,48,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/held-48.md Issue only at the assigned step.,no
+Garden case,49,49,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/held-49.md Issue only at the assigned step.,no
+Rules 117 and 233,50,50,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/held-50.md Issue only at the assigned step.,no
+Workshop Cards,51,51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/held-51.md Issue only at the assigned step.,no
+Harvest strip,52,52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/held-52.md Issue only at the assigned step.,no
+Second try,52,52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/later.md Issue only at the assigned step.,no
+Panel 1,53,53 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/panel-1.md Issue only at the assigned step.,no
+Panel 2,53,53 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/panel-2.md Issue only at the assigned step.,no
+Panel 3,53,53 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/panel-3.md Issue only at the assigned step.,no
+Panel 4,53,53 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/panel-4.md Issue only at the assigned step.,no
+Panel 2 answer sheet,53,53 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/answers-2.md Issue only at the assigned step.,no
+Panel 4 answer sheet,53,53 54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/answers-4.md Issue only at the assigned step.,no
+Made-up river plan,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/water.md Issue only at the assigned step.,no
+Time and place,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/time.md Issue only at the assigned step.,no
+Mill record,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/mill.md Issue only at the assigned step.,no
+Production choices,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/landing.md Issue only at the assigned step.,no
+Work clues,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/society.md Issue only at the assigned step.,no
+Institutional clues,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/connections.md Issue only at the assigned step.,no
+Clay fragments,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/uses.md Issue only at the assigned step.,no
+Epic and law recall,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/texts.md Issue only at the assigned step.,no
+Two made-up records,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/praise.md Issue only at the assigned step.,no
+Hall notices,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/hall.md Issue only at the assigned step.,no
+Mesopotamia comparison sheet,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/self.md Issue only at the assigned step.,no
+Section 4.1 teacher key,39,39 40 41 42 43,Unit 4 folder,room,courses/world-geography-and-ancient-civilizations-i/u04-1/key.md Issue only at the assigned step.,no
+Section 4.2 teacher key,43,43 44 45 46 47,Unit 4 folder,room,courses/world-geography-and-ancient-civilizations-i/u04-2/key.md Issue only at the assigned step.,no
+Section 4.3 teacher key,47,47 48 49 50 51,Unit 4 folder,room,courses/world-geography-and-ancient-civilizations-i/u04-3/key.md Issue only at the assigned step.,no
+Section 4.4 teacher key,51,51 52 53 54,Unit 4 folder,room,courses/world-geography-and-ancient-civilizations-i/u04-4/key.md Issue only at the assigned step.,no
+Private response key,54,54,Unit 4 folder,room,courses/world-geography-and-ancient-civilizations-i/u04-4/retry-key.md Issue only at the assigned step.,no
+Second try 40,40,40,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/repair-40.md Issue only at the assigned step.,no
+Second try 41,41,41,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/repair-41.md Issue only at the assigned step.,no
+Second try 42,42,42,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-1/repair-42.md Issue only at the assigned step.,no
+Second try 43,43,43,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/repair-43.md Issue only at the assigned step.,no
+Second try 44,44,44,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/repair-44.md Issue only at the assigned step.,no
+Second try 45,45,45,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/repair-45.md Issue only at the assigned step.,no
+Second try 46,46,46,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-2/repair-46.md Issue only at the assigned step.,no
+Second try 47,47,47,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/repair-47.md Issue only at the assigned step.,no
+Second try 48,48,48,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/repair-48.md Issue only at the assigned step.,no
+Second try 49,49,49,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/repair-49.md Issue only at the assigned step.,no
+Second try 50,50,50,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-3/repair-50.md Issue only at the assigned step.,no
+Independent practice 51,51,51,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/repair-51.md Issue only at the assigned step.,no
+Independent practice 52,52,52,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/repair-52.md Issue only at the assigned step.,no
+Comparison strips 1,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-1.md Issue only at the assigned step.,no
+Comparison strips 2,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-2.md Issue only at the assigned step.,no
+Comparison strips 3,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-3.md Issue only at the assigned step.,no
+Comparison strips 4,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-4.md Issue only at the assigned step.,no
+Comparison strips 5,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-5.md Issue only at the assigned step.,no
+Unit 4 record,39,39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54,Class file,room,courses/world-geography-and-ancient-civilizations-i/u04-1/record.md Private component marks and feedback.,no
+Sideways channel,56,56,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/held-56.md Release with this check only.,no
+Flood message,57,57,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/held-57.md Release with this check only.,no
+Court strip,58,58,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/held-58.md Release with this check only.,no
+Stone entrance,59,59,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/held-59.md Release with this check only.,no
+Store orders,60,60,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/held-60.md Release with this check only.,no
+Field statement,61,61,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/held-61.md Release with this check only.,no
+Office notes,62,62,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/held-62.md Release with this check only.,no
+Desk clues,63,63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/held-63.md Release with this check only.,no
+Two columns,64,64,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/held-64.md Release with this check only.,no
+Palace inscription,65,65,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/retrieval.md Release with this check only.,no
+Wooden figure,65,65,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/held-65.md Release with this check only.,no
+Temple cache,66,66,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/held-66.md Release with this check only.,no
+Bronze detail,67,67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/held-67.md Release with this check only.,no
+Evidence,69,69 70,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-4/panels.md Keep out of sight until the assessment. Returned with the scored work on day 70.,no
+River turn,56,56 57 64 67 68,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/river.md ,no
+Border window,56,56,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/border.md ,no
+A settlement at Giza,56,56 60 63 67 68,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/site.md ,no
+Question board,56,56 57 61 63 67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/board.md ,no
+Water edge,57,57,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/basin.md ,no
+Travel costs,57,57,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/route.md ,no
+Kneeling figure,58,58 59 67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/pose.md ,no
+Size and rank,58,58,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/scale.md ,no
+Journey on a temple wall,58,58 59 62,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/journey.md ,no
+Work and choice,60,60,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/labor.md ,no
+A hope for continued life,60,60 61 70,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/belief.md ,no
+Two funerary sources,61,61,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/hope.md ,no
+Kingdom windows,62,62 63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/bands.md ,no
+A water allotment,62,62,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/plots.md ,no
+Movable signs,63,63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/changes.md ,no
+A year of work,63,63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/seasons.md ,no
+After collection,63,63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/caption.md ,no
+Living arts,64,64,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/voices.md ,no
+Nile sites,64,64 67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/sites.md ,no
+Production beside the river,64,64 67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/exchange.md ,no
+A royal border claim,65,65 66,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/boundary.md ,no
+A procession detail,65,65 66 68,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/copy.md ,no
+Local monuments,66,66 67 68,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/monuments.md ,no
+Testing agreement,66,66,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/compare.md ,no
+Who governed?,67,67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/rule.md ,no
+Second try 57,57,57,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/repair-57.md ,no
+Second try 58,58,58,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/repair-58.md ,no
+Second try 59,59,59,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/repair-59.md ,no
+Second try 60,60,60,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/repair-60.md ,no
+Second try 61,61,61,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/repair-61.md ,no
+Second try 62,62,62,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/repair-62.md ,no
+Second try 63,63,63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/repair-63.md ,no
+Second try 64,64,64,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/repair-64.md ,no
+Second try 65,65,65,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/repair-65.md ,no
+Second try 66,66,66,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/repair-66.md ,no
+Second try 67,67,67,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/repair-67.md ,no
+Second try 68,68,68,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/repair-68.md Eight copies for the small group.,no
+Victory notice,65,65,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-3/notice.md ,no
+Retry River,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-river.md One card for each student who needs it.,no
+Retry Bank,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-bank.md One card for each student who needs it.,no
+Retry Wall,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-wall.md One card for each student who needs it.,no
+Retry Flax,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-flax.md One card for each student who needs it.,no
+Retry Care,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-care.md One card for each student who needs it.,no
+Retry Fold,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-fold.md One card for each student who needs it.,no
+Retry Power,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-power.md One card for each student who needs it.,no
+Retry Port,70,70,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/retry-port.md One card for each student who needs it.,no
+Compass turn,56,56,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/compass.md ,no
+Words beside evidence,56,56 57 58 59,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-1/vocabulary.md Cut rows. Release only introduced words.,no
+Words for the record,60,60 61 62 63,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-2/vocabulary.md Release one term when introduced.,no
+Reading a source,65,65 66 67,Unit 5 folder,student,"courses/world-geography-and-ancient-civilizations-i/u05-3/vocabulary.md Issue only taught terms, after retrieval.",no
+Unit 5 record,56,56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 75 76 79 80 81 82 84,Unit 5 folder,room,courses/world-geography-and-ancient-civilizations-i/u05-1/record.md ,no
+Repair guide River,70,70,Unit 5 folder,room,"courses/world-geography-and-ancient-civilizations-i/u05-4/guide-river.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide Society and belief,70,70,Unit 5 folder,room,"courses/world-geography-and-ancient-civilizations-i/u05-4/guide-society.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide Achievements,70,70,Unit 5 folder,room,"courses/world-geography-and-ancient-civilizations-i/u05-4/guide-achievements.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide Kush and sources,70,70,Unit 5 folder,room,"courses/world-geography-and-ancient-civilizations-i/u05-4/guide-kush.md Four copies, so another table can borrow one. Put away before the retry.",no
+Evidence pages 3 and 4,69,69 70,Unit 5 folder,student,courses/world-geography-and-ancient-civilizations-i/u05-4/panels-2.md Staple behind pages 1 and 2 to make the booklet.,no
+Evidence day 71,71,71 73,Course check folder,student,courses/world-geography-and-ancient-civilizations-i/u05-4/check-71.md Two sides. Keep out of sight until the check. Goes back on day 73.,no
+Evidence day 72,72,72 74,Course check folder,student,courses/world-geography-and-ancient-civilizations-i/u05-4/check-72.md Two sides. Keep out of sight until the check. Goes back on day 74.,no
+Course check 1 teacher key,71,71 72 73 74,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/key-check.md Teacher only.,no
+Course check 1 record,71,71 72 73 74 75,Course check folder,room,"courses/world-geography-and-ancient-civilizations-i/u05-4/check-record.md One sheet for each student, printed on two sides. Keep private.",no
+Repair guide day 73,73,73,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/check-guide-73.md Eight copies. Put away before Side 2.,no
+Repair guide day 74,74,74,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u05-4/check-guide-74.md Eight copies. Put away before Side 2.,no
+Unit 6 record,75,75 76 77 78 79 80 81 82 83 84,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/record.md Teacher keeps it. One row for each check.,no
+Unit 6 family note,75,75,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/family.md Send home on day 75.,no
+Unit 6 question board,75,75 76 77 78 79 82,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-1/board.md Leave space for students’ questions.,no
+Words for trade by sea,75,75 76 77 78 79,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-1/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Map and jar,75,75 76 81 82 84,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/map.md Two sides. Keep it for the closing claim.,no
+Two views,75,75,Unit 6 folder,room,"courses/world-geography-and-ancient-civilizations-i/u06-1/views.md Fifteen copies, one for each pair.",no
+A coast for ships,75,75 76 79,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/coast.md The scale map must print at the same size as its bar.,no
+Paper strip,76,76 104 119,Unit 6 folder,student,One plain strip of scrap paper for measuring.,no
+Deals behind a voyage,75,75 77,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/deals.md Two sides.,no
+Four ways to pay,75,75 78,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/pay.md Two sides.,no
+"Dye, ships and the people who worked",75,75 79,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/work.md Two sides.,no
+Fresh coastline,75,75,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/held-75.md Release with this check only.,no
+A made-up Phoenician coast,76,76,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/held-76.md Release with this check only.,no
+Getting the ship ready,77,77,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/held-77.md Release with this check only.,no
+Fish and tools,78,78,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/held-78.md Release with this check only.,no
+New steering gear,79,79,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-1/held-79.md Release with this check only.,no
+Three cards,80,80,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-2/held-80.md Release with this check only.,no
+A repaired landing,81,81,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-2/held-81.md Release with this check only.,no
+Salt orders,82,82 84,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-2/held-82.md Release with this check only.,no
+Second try 76,76,76,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-1/repair-76.md Eight copies for the small group.,no
+Second try 77,77,77,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-1/repair-77.md Eight copies for the small group.,no
+Second try 78,78,78,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-1/repair-78.md Eight copies for the small group.,no
+Second try 79,79,79,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-1/repair-79.md Eight copies for the small group.,no
+Second try 80,80,80,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/repair-80.md Eight copies for the small group.,no
+Second try 81,81,81,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/repair-81.md Eight copies for the small group.,no
+Second try 82,82,82,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/repair-82.md Eight copies for the small group.,no
+Words for writing,80,80 81 82,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Three ways to write,80,80 81 84,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-2/signs.md Two sides.,no
+How the letters traveled,81,81 82 84,Unit 6 folder,student,courses/world-geography-and-ancient-civilizations-i/u06-2/path.md Two sides. Keep it for the closing claim.,no
+"Closing claim, unit 6",82,82 84,Unit 6 folder,student,Lined paper. Students write W82 with Map and jar and How the letters traveled open.,no
+"Evidence, pages 1 and 2, unit 6",83,83 84,Unit 6 folder,student,"courses/world-geography-and-ancient-civilizations-i/u06-2/panels.md Holds questions 3.1 and 6.1, and Map A for 1.1. Keep out of sight until the assessment. Returned with the scored work on day 84.",no
+"Evidence, pages 3 and 4, unit 6",83,83 84,Unit 6 folder,student,"courses/world-geography-and-ancient-civilizations-i/u06-2/panels-2.md Holds questions 7.1, 7.2, 8.1 and 8.5. Staple behind pages 1 and 2 to make the booklet.",no
+Repair guide: Geography,84,84,Unit 6 folder,room,"courses/world-geography-and-ancient-civilizations-i/u06-2/guide-geography.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Exchanges and risk,84,84,Unit 6 folder,room,"courses/world-geography-and-ancient-civilizations-i/u06-2/guide-exchange.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Writing,84,84,Unit 6 folder,room,"courses/world-geography-and-ancient-civilizations-i/u06-2/guide-writing.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: How ideas spread,84,84,Unit 6 folder,room,"courses/world-geography-and-ancient-civilizations-i/u06-2/guide-spread.md Four copies, so another table can borrow one. Put away before the retry.",no
+Retry Outline,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-outline.md One card for each student who needs it.,no
+Retry Landing,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-landing.md One card for each student who needs it.,no
+Retry Receipts,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-receipts.md One card for each student who needs it.,no
+Retry Fair,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-fair.md One card for each student who needs it.,no
+Retry Frame,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-frame.md One card for each student who needs it.,no
+Retry Draft,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-draft.md One card for each student who needs it.,no
+Retry Ferry,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-ferry.md One card for each student who needs it.,no
+Retry View,84,84,Unit 6 folder,room,courses/world-geography-and-ancient-civilizations-i/u06-2/retry-view.md One card for each student who needs it.,no
+Unit 7 record,85,85 86 87 88 89 90 91 92 93 94 95 96 97 98 99,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/record.md Teacher keeps it. One row for each check.,no
+Unit 7 family note,85,85,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/family.md Send home on day 85.,no
+Unit 7 question board,85,85 86 87 88 89 90 91 92 93 94 95 96 97,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-1/board.md Leave space for students’ questions.,no
+"Words for maps, texts and stones",85,85 86 87 88 89,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-1/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Three accounts of Abraham,85,85 96,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-1/accounts.md In the section 7.1 pack, handed out on day 85. Give out the Genesis card first. Collect it unmarked for day 96.",no
+Places and dates,85,85 86,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-1/places.md In the section 7.1 pack, handed out on day 85. Two sides.",no
+Two journeys,85,85 86 87,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-1/journeys.md In the section 7.1 pack, handed out on day 85. Two sides.",no
+A kingdom and a stone,85,85 87 88,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-1/kingdom.md In the section 7.1 pack, handed out on day 85. Two sides.",no
+Laws for everyone,85,85 88 89,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-1/laws.md In the section 7.1 pack, handed out on day 85. Two sides.",no
+After the temple,85,85 89 90,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-1/after.md In the section 7.1 pack, handed out on day 85. Two sides.",no
+A question about Caesar,90,90 91,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-2/payment.md In the section 7.2 pack, handed out on day 90. Two sides.",no
+"Gospels, letters and older books",90,90 91 92,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-2/writings.md In the section 7.2 pack, handed out on day 90. Two sides.",no
+From city to city,90,90 92 93,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-2/network.md In the section 7.2 pack, handed out on day 90. Two sides.",no
+Arabia and a life,93,93 94 95,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-3/arabia.md In the section 7.3 pack, handed out on day 93. Two sides.",no
+A move and a message,93,93 94 95,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-3/move.md In the section 7.3 pack, handed out on day 93. Two sides.",no
+Duties and care,93,93 95 96,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-3/duties.md In the section 7.3 pack, handed out on day 93. Two sides.",no
+"One ancestor, three accounts",93,93 96 97,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-3/compare.md In the section 7.3 pack, handed out on day 93. Two sides.",no
+A map with no names,85,85,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/held-85.md Release with this check only.,no
+"Two journeys, no arrows",86,86,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/held-86.md Release with this check only.,no
+A line to fix,87,87,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/held-87.md Release with this check only.,no
+A ruler speaks,88,88,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/held-88.md Release with this check only.,no
+Two notes,89,89 90,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-1/held-89.md Release with this check only.,no
+One line from Mark,90,90,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-2/held-90.md Release with this check only.,no
+A library sign,91,91,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-2/held-91.md Release with this check only.,no
+An answer from the emperor,92,92,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-2/held-92.md Release with this check only.,no
+Four dots,93,93,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-3/held-93.md Release with this check only.,no
+An entry to fix,94,94,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-3/held-94.md Release with this check only.,no
+A museum sign,95,95,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-3/held-95.md Release with this check only.,no
+A note to fix,96,96,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-3/held-96.md Release with this check only.,no
+Two lines about Jesus,97,97,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-4/held-97.md Release with this check only.,no
+Second try 86,86,86,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-1/repair-86.md Eight copies for the small group.,no
+Second try 87,87,87,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-1/repair-87.md Eight copies for the small group.,no
+Second try 88,88,88,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-1/repair-88.md Eight copies for the small group.,no
+Second try 89,89,89,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-1/repair-89.md Eight copies for the small group.,no
+Second try 90,90,90,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-2/repair-90.md Eight copies for the small group.,no
+Second try 91,91,91,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-2/repair-91.md Eight copies for the small group.,no
+Second try 92,92,92,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-2/repair-92.md Eight copies for the small group.,no
+Second try 93,93,93,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-3/repair-93.md Eight copies for the small group.,no
+Second try 94,94,94,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-3/repair-94.md Eight copies for the small group.,no
+Second try 95,95,95,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-3/repair-95.md Eight copies for the small group.,no
+Second try 96,96,96,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-3/repair-96.md Eight copies for the small group.,no
+Second try 97,97,97,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/repair-97.md Eight copies for the small group.,no
+Words for the first Christian communities,90,90 91 92,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-2/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for the beginnings of Islam,93,93 94 95 96,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-3/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Four voices and a chart,97,97,Unit 7 folder,student,courses/world-geography-and-ancient-civilizations-i/u07-4/closing.md Two sides.,no
+"Closing claim, unit 7",97,97 99,Unit 7 folder,student,Lined paper. Students write W97 with Four voices and a chart open.,no
+"Evidence, pages 1 and 2, unit 7",98,98 99,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-4/panels.md Holds questions 1.1, 2.1 and 2.2, and Card P. Print on one side only. Page 1 is Set 1. Page 2 is in Set 2, with page 3 and Side 1 of the student page. Collect Set 1 before Set 2 goes out. Keep out of sight until the assessment. Returned with the scored work on day 99.",no
+"Evidence, pages 3 and 4, unit 7",98,98 99,Unit 7 folder,student,"courses/world-geography-and-ancient-civilizations-i/u07-4/panels-2.md Holds questions 5.1, 5.2, 7.4, 8.1, 10.1, 10.2 and 10.4, and the cards for Parts 4 and 9. Print on one side only. Page 3 is in Set 2. Page 4 is in Set 3, with Side 2 of the student page. Collect Set 2 before Set 3 goes out at Part 8. Returned with the scored work on day 99.",no
+"Repair guide: Places, journeys and time",99,99,Unit 7 folder,room,"courses/world-geography-and-ancient-civilizations-i/u07-4/guide-places.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: What a source can show,99,99,Unit 7 folder,room,"courses/world-geography-and-ancient-civilizations-i/u07-4/guide-sources.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: How communities began and changed,99,99,Unit 7 folder,room,"courses/world-geography-and-ancient-civilizations-i/u07-4/guide-communities.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Beliefs and teachings,99,99,Unit 7 folder,room,"courses/world-geography-and-ancient-civilizations-i/u07-4/guide-teachings.md Four copies, so another table can borrow one. Put away before the retry.",no
+Retry Turned map,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-map.md One card for each student who needs it.,no
+Retry Journey note,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-journey.md One card for each student who needs it.,no
+Retry Governor’s letter,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-letter.md One card for each student who needs it.,no
+Retry Two groups,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-network.md One card for each student who needs it.,no
+Retry Palace witness,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-palace.md One card for each student who needs it.,no
+Retry Rebuilding record,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-rebuild.md One card for each student who needs it.,no
+Retry An index to fix,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-index.md One card for each student who needs it.,no
+Retry Two teachings,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-teachings.md One card for each student who needs it.,no
+Retry A life and duties,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-life.md One card for each student who needs it.,no
+Retry Wheel shop,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-shop.md One card for each student who needs it.,no
+Retry Town survey,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-survey.md One card for each student who needs it.,no
+"Question board, unit 8",100,100 101 105 111,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/board.md One copy. Leave room for student questions.,no
+Unit 8 record,100,100 101 102 103 104 105 106 107 108 109 110 111 112 113,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/record.md Teacher keeps it. One row for each check.,no
+"Family note, unit 8",100,100,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/family.md Send home on day 100.,no
+Words for linked places,100,100 101,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Linked routes,100,100 101 104,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/routes.md Two sides. First sheet of the stapled pack for days 100 to 104.,no
+Roads and armies,100,100 101 102,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/roads.md Two sides. Second sheet of the pack.,no
+The battle at Gaugamela,100,100 102 103,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/battle.md Two sides. Third sheet of the pack. Revise the same chain on day 103.,no
+"Grid, scale and dates",100,100 104 105,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/grid.md Two sides. Last sheet of the pack. Needs one plain paper strip.,no
+Words for research,105,105 106 107 108,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-2/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+A market in the shade,105,105 107 109 110,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-2/market.md One side. First sheet of the section 8.2 pack. Take back before students write on days 109 and 110.,no
+Two studies of the market,105,105 106 108,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-2/studies.md One side. Printed on the back of A market in the shade, in the section 8.2 pack.",no
+Four contributions to choose from,105,105,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-2/topics.md One side, with the Question slip on the back. Second sheet of the section 8.2 pack. Count hands for each topic at the end of On your own. The sheet stays in the student’s folder.",no
+Question slip,105,105 106 107 108 109 110 111,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-2/questions.md Student keeps it. Part 8.1 needs the first question. Print it on the back of Four contributions to choose from.,no
+Practice leaves: Letters,106,106 107 108,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-2/leaves-letters.md Give only the topic the student chose, copied on the back of the day 106 student page. Practice only. Take back before day 109 work.",no
+Practice leaves: A year of 365 days,106,106 107 108,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-2/leaves-calendar.md Give only the topic the student chose, copied on the back of the day 106 student page. Practice only. Take back before day 109 work.",no
+Practice leaves: Counting by sixties,106,106 107 108,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-2/leaves-sixty.md Give only the topic the student chose, copied on the back of the day 106 student page. Practice only. Take back before day 109 work.",no
+Practice leaves: Algebra,106,106 107 108,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-2/leaves-algebra.md Give only the topic the student chose, copied on the back of the day 106 student page. Practice only. Take back before day 109 work.",no
+Research pack: Letters,109,109 110 111 113,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-3/pack-letters.md Sealed until day 109. Give only the chosen topic, clipped to the record and report sheet. Clean copies of a topic the student has not read serve the day 113 retry.",no
+Research pack: A year of 365 days,109,109 110 111 113,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-3/pack-calendar.md Sealed until day 109. Give only the chosen topic, clipped to the record and report sheet. Clean copies of a topic the student has not read serve the day 113 retry.",no
+Research pack: Counting by sixties,109,109 110 111 113,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-3/pack-sixty.md Sealed until day 109. Give only the chosen topic, clipped to the record and report sheet. Clean copies of a topic the student has not read serve the day 113 retry.",no
+Research pack: Algebra,109,109 110 111 113,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-3/pack-algebra.md Sealed until day 109. Give only the chosen topic, clipped to the record and report sheet. Clean copies of a topic the student has not read serve the day 113 retry.",no
+Market paragraphs,109,109 110,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/model.md Show one paragraph a day. Cover it before students write.,no
+Research record,109,109 110 111 112 113,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/record.md Holds parts 4 to 8. Written cues after day 109. Scored after day 111.,yes 111
+Report sheet,109,109 110 111 112 113,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/report.md Holds part 3. Written cues after day 109. Scored after day 111.,yes 111
+Feedback slip,109,109 110 111,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/feedback.md Teacher circles at most three cues after day 109. Returned in the first five minutes of day 110.,no
+Partner checklist,110,110,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/checklist.md One side. Goes back with the draft.,no
+A study of shaded stalls,111,111,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/seasons.md One side.,no
+Two towns,100,100,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/held-100.md Release with this check only.,no
+Three towns,101,101,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/held-101.md Release with this check only.,no
+Port T,102,102,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/held-102.md Release with this check only.,no
+Notice at Reed Bay,103,103,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/held-103.md Release with this check only.,no
+Port Z,104,104,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-1/held-104.md Release with this check only.,no
+Two questions about water,105,105,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-2/held-105.md Release with this check only.,no
+Four cards about counting signs,106,106,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-2/held-106.md Release with this check only.,no
+Canal records,107,107,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-2/held-107.md Release with this check only.,no
+The lifting device,108,108,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/held-108.md Release with this check only.,no
+Storehouse records,109,109,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/held-109.md Release with this check only.,no
+A draft about weaving,110,110,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/held-110.md Release with this check only.,no
+Two marks,111,111,Unit 8 folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/held-111.md Release with this check only.,no
+Second try 101,101,101,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/repair-101.md Eight copies for the small group.,no
+Second try 102,102,102,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/repair-102.md Eight copies for the small group.,no
+Second try 103,103,103,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/repair-103.md Eight copies for the small group.,no
+Second try 104,104,104,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-1/repair-104.md Eight copies for the small group.,no
+Second try 105,105,105,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-2/repair-105.md Eight copies for the small group.,no
+Second try 106,106,106,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-2/repair-106.md Eight copies for the small group.,no
+Second try 107,107,107,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-2/repair-107.md Eight copies for the small group.,no
+Second try 108,108,108,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/repair-108.md Eight copies for the small group.,no
+Second try 109,109,109,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/repair-109.md Eight copies for the small group.,no
+Second try 110,110,110,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/repair-110.md Eight copies for the small group.,no
+Second try 111,111,111,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/repair-111.md Eight copies for the small group.,no
+"Evidence, pages 1 and 2, unit 8",112,112 113,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-3/panels.md Holds questions 1.1 and 1.3, Map 1, and Cards N, P and R. Keep out of sight until the assessment. Returned with the scored work on day 113.",no
+"Evidence, page 3, unit 8",112,112 113,Unit 8 folder,student,"courses/world-geography-and-ancient-civilizations-i/u08-3/panels-2.md Holds Map 2 and Card Q for part 2. A loose sheet, handed out face down. Students turn it over when the teacher starts part 2.",no
+Repair guide: Links and dates,113,113,Unit 8 folder,room,"courses/world-geography-and-ancient-civilizations-i/u08-3/guide-links.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Force and effects,113,113,Unit 8 folder,room,"courses/world-geography-and-ancient-civilizations-i/u08-3/guide-force.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Sources,113,113,Unit 8 folder,room,"courses/world-geography-and-ancient-civilizations-i/u08-3/guide-sources.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Questions and claims,113,113,Unit 8 folder,room,"courses/world-geography-and-ancient-civilizations-i/u08-3/guide-claims.md Four copies, so another table can borrow one. Put away before the retry.",no
+Retry Map,113,113,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/retry-map.md One card for each student who needs it.,no
+Retry Grid,113,113,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/retry-grid.md One card for each student who needs it.,no
+Retry Pass,113,113,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/retry-pass.md One card for each student who needs it.,no
+Retry Borders,113,113,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/retry-signs.md One card for each student who needs it.,no
+Retry Research,113,113,Unit 8 folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/retry-research.md One card for each student who needs it.,no
+Unit 9 record,118,118 119 120 121 122 123 124 125 126 127 128 129 130 131,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-1/record.md Teacher keeps it. One row for each check.,no
+Unit 9 family note,118,118,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-1/family.md Send home on day 118.,no
+Unit 9 question board,118,118 121 122 123 124 125 126 127 128 129,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-1/board.md Leave space for students’ questions.,no
+Words for reading maps of Africa,118,118 119 120 121,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-1/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for land and sharing,122,122 123,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-2/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for trade and power,124,124 125 126 127,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-3/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for records,128,128 129,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+"Africa, near and far",118,118 119 120,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-1/africa.md In the section 9.1 pack, handed out on day 118. Two sides.",no
+Old routes across sand and sea,118,118,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-1/routes.md In the section 9.1 pack, handed out on day 118. Two sides.",no
+Reading a political map,118,118 119,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-1/places.md In the section 9.1 pack, handed out on day 118. Two sides.",no
+Two flat maps of one round Earth,118,118 120,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-1/sizes.md In the section 9.1 pack, handed out on day 118. Two sides.",no
+Rain and markets in a made-up basin,118,118 121 122,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-1/rain.md In the section 9.1 pack, handed out on day 118. Two sides.",no
+"People, land and choices",122,122,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-2/upland.md In the section 9.2 pack, handed out on day 122. Two sides.",no
+"Grass, herds and time",122,122 123 129,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-2/sahel.md In the section 9.2 pack, handed out on day 122. Two sides.",no
+Axum and its port,124,124,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-3/axum.md In the section 9.3 pack, handed out on day 124. Two sides.",no
+Kilwa and the Swahili coast,124,124 125,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-3/kilwa.md In the section 9.3 pack, handed out on day 124. Two sides.",no
+"Salt, gold and a kingdom",124,124 126 127,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-3/ghana.md In the section 9.3 pack, handed out on day 124. Two sides.",no
+"Trading towns, faith and freedom",124,124 127,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-3/towns.md In the section 9.3 pack, handed out on day 124. Two sides.",no
+Portfolio P: rain and markets,122,122 123 130 131,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-2/basin.md Two sides. Written comments on day 122, revised and scored on day 123.",yes 130
+Portfolio P: device card,122,122 123,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-2/device.md Only where every student has a device.,no
+A question to answer alone,126,126 127,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-3/private-126.md A few copies. Give one in private to a student who made mistake J.,no
+Four records from West Africa,128,128,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-4/records.md Two sides.,no
+Three clean leaves,129,129 131,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-4/leaves.md Two sides, the leaves and a plan.",no
+"Closing claim, unit 9",129,129 131,Unit 9 folder,student,Lined paper. Students write W129 with Three clean leaves open.,no
+A coast with no names,118,118,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-1/held-118.md Release with this check only.,no
+The country of Velo,119,119,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-1/held-119.md Release with this check only.,no
+"One map, two ways to see it",120,120,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-1/held-120.md Release with this check only.,no
+Two sites,121,121,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-1/held-121.md Release with this check only.,no
+A town on a dry coast,122,122,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-2/held-122.md Release with this check only.,no
+A hill above two districts,123,123,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-2/held-123.md Release with this check only.,no
+A sign with a mistake,124,124,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-3/held-124.md Release with this check only.,no
+A trip on the wind,125,125,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-3/held-125.md Release with this check only.,no
+A map with one place missing,126,126,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-3/held-126.md Release with this check only.,no
+A chain with a gap,127,127,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-3/held-127.md Release with this check only.,no
+Two labels in an archive,128,128,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-4/held-128.md Release with this check only.,no
+Steps on a hillside,129,129,Unit 9 folder,student,courses/world-geography-and-ancient-civilizations-i/u09-4/held-129.md Release with this check only.,no
+Second try 119,119,119,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-1/repair-119.md Eight copies for the small group.,no
+Second try 120,120,120,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-1/repair-120.md Eight copies for the small group.,no
+Second try 121,121,121,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-1/repair-121.md Eight copies for the small group.,no
+Second try 122,122,122,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-1/repair-122.md Eight copies for the small group.,no
+Second try 123,123,123,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-2/repair-123.md Eight copies for the small group.,no
+Second try 124,124,124,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-2/repair-124.md Eight copies for the small group.,no
+Second try 125,125,125,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-3/repair-125.md Eight copies for the small group.,no
+Second try 126,126,126,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-3/repair-126.md Eight copies for the small group.,no
+Second try 127,127,127,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-3/repair-127.md Eight copies for the small group.,no
+Second try 128,128,128,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-3/repair-128.md Eight copies for the small group.,no
+Second try 129,129,129,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/repair-129.md Eight copies for the small group.,no
+"Evidence, pages 1 and 2, unit 9",130,130 131,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-4/panels.md Holds questions 1.1, 1.2, 1.3 and 2.1, and Maps 1 to 4. Keep out of sight until the assessment. Returned with the scored work on day 131.",no
+"Evidence, pages 3 and 4, unit 9",130,130 131,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-4/panels-2.md Holds question 4.4, Maps 5 and 6 and the valley case. Staple page 5 behind them. Keep them apart from pages 1 and 2, which are collected first.",no
+"Evidence, pages 5 and 6, unit 9",130,130 131,Unit 9 folder,student,"courses/world-geography-and-ancient-civilizations-i/u09-4/panels-3.md Holds questions 5.1, 5.5 and 6.1, Map 7 and Cards M and T. Print page 5 and page 6 on separate sheets. Staple page 5 behind pages 3 and 4. Page 6 is a loose sheet, face down until Part 6.",no
+Repair guide for unit 9: Places and degrees,131,131,Unit 9 folder,room,"courses/world-geography-and-ancient-civilizations-i/u09-4/guide-locations.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide for unit 9: Maps and graphs,131,131,Unit 9 folder,room,"courses/world-geography-and-ancient-civilizations-i/u09-4/guide-construction.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide for unit 9: Land and people,131,131,Unit 9 folder,room,"courses/world-geography-and-ancient-civilizations-i/u09-4/guide-environment.md Four copies, so another table can borrow one. Put away before the retry.",no
+"Repair guide for unit 9: Trade, faith and evidence",131,131,Unit 9 folder,room,"courses/world-geography-and-ancient-civilizations-i/u09-4/guide-history.md Four copies, so another table can borrow one. Put away before the retry.",no
+Retry: a new grid,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-grid.md One card for each student who needs it.,no
+Retry: a new crop,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-coast.md One card for each student who needs it.,no
+Retry: a stretched patch,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-patch.md One card for each student who needs it.,no
+Retry: three pits,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-pits.md One card for each student who needs it.,no
+Retry: along a stream,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-stream.md One card for each student who needs it.,no
+Retry: one gate,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-gate.md One card for each student who needs it.,no
+Retry: rain and grazing,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-strip.md One card for each student who needs it.,no
+Retry: a copied math book,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-copy.md One card for each student who needs it.,no
+Retry: which link fits,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-route.md One card for each student who needs it.,no
+Unit 10 record,132,132 133 134 135 136 137 138 139 140 141 142 143,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-1/record.md Teacher keeps it. One row for each check.,no
+Unit 10 family note,132,132,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-1/family.md Send home on day 132.,no
+Unit 10 question board,132,132 133 134 135 136 137 138 139 140,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-1/board.md Leave space for students’ questions.,no
+Words for places and peoples,132,132 133 134,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-1/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for a storm map,135,135 136,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-2/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+"Words for people, power and evidence",137,137 138 139 140,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Four peoples speak,132,132 133,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-1/voices.md In the section 10.1 pack, handed out on day 132. Two sides.",no
+Two blank maps,132,132 133 134,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-1/blank.md In the section 10.1 pack, handed out on day 132. Two sides. For day 134, copy side 1 on the back of the student page.",no
+Lark and other places,132,132 134,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-1/island.md In the section 10.1 pack, handed out on day 132. Two sides.",no
+Storm tables,135,135 136 142,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-2/storm.md In the section 10.2 pack, handed out on day 135. One side.",no
+Map practice,135,135 136,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-2/practice.md In the section 10.2 pack, handed out on day 135. Two sides.",no
+Places and people’s choices,137,137,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-3/ways.md In the section 10.3 pack, handed out on day 137. One side.",no
+A letter and its silences,137,137 138,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-3/letter.md In the section 10.3 pack, handed out on day 137. Two sides.",no
+Two organizations,137,137 139,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-3/compare.md In the section 10.3 pack, handed out on day 137. One side.",no
+Finished storm map,135,135 136 137 138 139 141,Unit 10 folder,room,"courses/world-geography-and-ancient-civilizations-i/u10-2/storm-clean.md Teacher copy. Print one on clear film for scoring, and a few on paper for students whose maps are not done.",no
+The steep trail,140,140,Unit 10 folder,room,"courses/world-geography-and-ancient-civilizations-i/u10-3/trail.md Show it, then take it down.",no
+Three cards,140,140 142,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-3/closing.md Copied on the back of the day 140 student page. The section 10.3 pack is collected on day 139.,no
+"Closing claim, unit 10",140,140 142,Unit 10 folder,student,"Lined paper. Students write W140 with Three cards open. Sorted, no score.",no
+A news item,132,132,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-1/held-132.md Release with this check only.,no
+A map and a report,133,133,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-1/held-133.md Release with this check only.,no
+An island card,134,134,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-1/held-134.md Release with this check only.,no
+June reports,135,135,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-2/held-135.md Release with this check only.,no
+A bulletin,136,136,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-2/held-136.md Release with this check only.,no
+What a council can do,137,137,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-3/held-137.md Release with this check only.,no
+A shipping agent’s letter,138,138,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-3/held-138.md Release with this check only.,no
+Two cards with no names,139,139,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-3/held-139.md Release with this check only.,no
+Two towns on one bay,140,140 142,Unit 10 folder,student,courses/world-geography-and-ancient-civilizations-i/u10-3/held-140.md Release with this check only.,no
+Second try 133,133,133,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-1/repair-133.md Eight copies for the small group.,no
+Second try 134,134,134,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-1/repair-134.md Eight copies for the small group.,no
+Second try 135,135,135,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-2/repair-135.md Eight copies for the small group.,no
+Second try 136,136,136,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-2/repair-136.md Eight copies for the small group.,no
+Second try 137,137,137,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/repair-137.md Eight copies for the small group.,no
+Second try 138,138,138,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/repair-138.md Eight copies for the small group.,no
+Second try 139,139,139,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/repair-139.md Eight copies for the small group.,no
+Second try 140,140,140 142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/repair-140.md Eight copies for the small group.,no
+"Evidence, pages 1 and 2, unit 10",141,141 142,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-3/panels.md Holds questions 1.1, 2.1 and 2.2. Keep out of sight until the assessment. Returned with the scored work on day 142.",no
+"Repair guide: Seas, countries and distance",142,142,Unit 10 folder,room,"courses/world-geography-and-ancient-civilizations-i/u10-3/guide-places.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Why people live and work there,142,142,Unit 10 folder,room,"courses/world-geography-and-ancient-civilizations-i/u10-3/guide-settlement.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: What a storm map shows,142,142,Unit 10 folder,room,"courses/world-geography-and-ancient-civilizations-i/u10-3/guide-storm.md Four copies, so another table can borrow one. Put away before the retry.",no
+Repair guide: Peoples and sources,142,142,Unit 10 folder,room,"courses/world-geography-and-ancient-civilizations-i/u10-3/guide-peoples.md Four copies, so another table can borrow one. Put away before the retry.",no
+Retry Turned map,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-map.md One card for each student who needs it.,no
+Retry Map line,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-scale.md One card for each student who needs it.,no
+Retry A high flat place,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-plateau.md One card for each student who needs it.,no
+Retry May reports,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-reports.md One card for each student who needs it.,no
+Retry A finished map,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-finished.md One card for each student who needs it.,no
+Retry An island’s name,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-people.md One card for each student who needs it.,no
+Retry A ferry request,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-ferry.md One card for each student who needs it.,no
+Retry Across the water,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-club.md One card for each student who needs it.,no
+Storm map,135,135 136 137 138 139 141 142,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-2/storm-map.md Two copies for each student, both in the section 10.2 pack. The first is the draft, with one check in class and no score. The last sheet stays clean for the final map on day 136, scored with three marks. Print at full size.",yes 136
+Retry Three places to sort,142,142,Unit 10 folder,room,courses/world-geography-and-ancient-civilizations-i/u10-3/retry-city.md One card for each student who needs it.,no
+Maps 1 and 2,132,132 133 134 136 137 139 140 142,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-1/maps.md In the section 10.1 pack, handed out on day 132. Two sides.",no
+"Map 3, unit 10",132,132 133 134 137 139,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-1/map-3.md In the section 10.1 pack, behind Maps 1 and 2, handed out on day 132. One side.",no
+"Evidence, pages 3 and 4, unit 10",141,141 142,Unit 10 folder,student,"courses/world-geography-and-ancient-civilizations-i/u10-3/panels-2.md Holds questions 2.3, 5.1 and 5.3, Card V, Lines 1 and 2 and Cards J to M. Tuck behind pages 1 and 2. Do not staple the two sheets together, because students hand in pages 1 and 2 first.",no
+Retry Museum label,99,99,Unit 7 folder,room,courses/world-geography-and-ancient-civilizations-i/u07-4/retry-label.md One card for each student who needs it.,no
+Evidence day 114,114,114 116,Course check folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/check-114.md Two sides. Keep out of sight until the check. Goes back on day 116.,no
+Course check 2 teacher key,114,114 115 116 117,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/key-check-2.md Teacher only.,no
+Course check 2 record,114,114 115 116 117,Course check folder,room,"courses/world-geography-and-ancient-civilizations-i/u08-3/check-record-2.md One sheet for each student, printed on two sides. Keep private.",no
+Evidence day 115,115,115 117,Course check folder,student,courses/world-geography-and-ancient-civilizations-i/u08-3/check-115.md Two sides. Keep out of sight until the check. Goes back on day 117.,no
+Repair guide day 116,116,116,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/check-guide-116.md Eight copies. Put away before Side 2.,no
+Repair guide day 117,117,117,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u08-3/check-guide-117.md Eight copies. Put away before Side 2.,no
+Retry: journeys and choices,131,131,Unit 9 folder,room,courses/world-geography-and-ancient-civilizations-i/u09-4/retry-journeys.md One card for each student who needs it.,no
+Unit 11 record,143,143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-1/record.md Teacher keeps it. One row for each check.,no
+Unit 11 family note,143,143,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-1/family.md Send home on day 143.,no
+Unit 11 question board,143,143 144 145 146 147 148 149 150 151 152 153 154 155,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-1/board.md Leave space for students’ questions.,no
+Words for section 11.1,143,143 144 145 146,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-1/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for section 11.2,147,147 148,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-2/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Words for section 11.3,149,149 150 151 152 153 154,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/vocabulary.md Cut apart. Post a word on the day it is taught.,no
+Two blank maps,143,143 144,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-1/blank.md In the section 11.1 pack, handed out on day 143. Two sides.",no
+High places and low places,143,143 145,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-1/heights.md In the section 11.1 pack, handed out on day 143. Two sides.",no
+Forest and choices,143,143 146,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-1/amazon.md In the section 11.1 pack, handed out on day 143. Two sides.",no
+"Maya people, then and now",147,147,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-2/maya.md In the section 11.2 pack, handed out on day 147. Two sides.",no
+Early life in the Andes,147,147 148,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-2/andes.md In the section 11.2 pack, handed out on day 147. Two sides.",no
+Your report,149,149 150 151 152 153 154 155 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-3/brief.md In the section 11.3 pack, handed out on day 149. One side. The teacher ticks or circles its seven rows in class. Holds rows 6.1 to 6.7.",no
+Three societies,149,149 150,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-3/guides.md In the section 11.3 pack, handed out on day 149. One side.",no
+Report map and time line,149,149 150 152 153 154 155 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-3/report.md In the section 11.3 pack, handed out on day 149. One side. Handed in with the report.",no
+Source log,149,149 150 151 152 153 154 155 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-3/log.md In the section 11.3 pack, handed out on day 149. Two sides. Handed in with the report.",no
+The worn tile,149,149 150 151 152 153,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-3/tile.md In the section 11.3 pack, handed out on day 149. Two sides.",no
+Maya sources,150,150 151 152 153 154,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/pack-maya.md One pack for each student who chose this society. Two sides.,no
+More Maya sources,151,151 152 153 154,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/more-maya.md One sheet for each student who chose this society.,no
+Moche sources,150,150 151 152 153 154,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/pack-moche.md One pack for each student who chose this society. Two sides.,no
+More Moche sources,151,151 152 153 154,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/more-moche.md One sheet for each student who chose this society.,no
+Nazca sources,150,150 151 152 153 154,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/pack-nazca.md One pack for each student who chose this society. Two sides.,no
+More Nazca sources,151,151 152 153 154,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/more-nazca.md One sheet for each student who chose this society.,no
+Report,151,151 152 153 154 155 156,Unit 11 folder,student,"Lined paper, 250 to 350 words. Rows are ticked in class. On the evening of day 154 the teacher reads circled rows, underlined words and the four details of row 2, about 30 seconds each.",yes 154
+Partner and gallery notes,154,154 156,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/gallery.md One side. No mark.,no
+Map X,143,143,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-1/held-143.md Release with this check only.,no
+A map and a report,144,144,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-1/held-144.md Release with this check only.,no
+Two benches,145,145,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-1/held-145.md Release with this check only.,no
+A cleared slope,146,146,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-1/held-146.md Release with this check only.,no
+Two records,147,147,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-2/held-147.md Release with this check only.,no
+Two more records,148,148,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-2/held-148.md Release with this check only.,no
+A plan and a dig,149,149,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/held-149.md Release with this check only.,no
+Four records,150,150,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/held-150.md Release with this check only.,no
+Two records from one town,151,151,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/held-151.md Release with this check only.,no
+A mixed-up draft,152,152,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/held-152.md Release with this check only.,no
+A draft about baskets,153,153,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/held-153.md Release with this check only.,no
+Beads by the sea,154,154 156,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-3/held-154.md Release with this check only.,no
+Second try 144,144,144,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-1/repair-144.md Eight copies for students who need them.,no
+Second try 145,145,145,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-1/repair-145.md Eight copies for students who need them.,no
+Second try 146,146,146,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-1/repair-146.md Eight copies for students who need them.,no
+Second try 147,147,147,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-2/repair-147.md Eight copies for students who need them.,no
+Second try 148,148,148,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-2/repair-148.md Eight copies for students who need them.,no
+Second try 149,149,149,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/repair-149.md Eight copies for students who need them.,no
+Second try 150,150,150,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/repair-150.md Eight copies for students who need them.,no
+Second try 151,151,151,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/repair-151.md Eight copies for students who need them.,no
+Second try 152,152,152,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/repair-152.md Eight copies for students who need them.,no
+Second try 153,153,153,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/repair-153.md Eight copies for students who need them.,no
+Second try 154,154,154,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-3/repair-154.md Eight copies for students who need them.,no
+"Evidence, pages 4 and 5, unit 11",155,155 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-4/panels-2.md Holds Cards H and F and Sources 1 and 2. Do not staple to pages 1 to 3, because students hand those in first.",no
+Repair guide: Places and distance,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/guide-maps.md Four copies. Put away before the retry.,no
+Repair guide: People and land,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/guide-land.md Four copies. Put away before the retry.,no
+Repair guide: What sources can show,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/guide-sources.md Four copies. Put away before the retry.,no
+Repair guide: Your report,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/guide-report.md Four copies. Put away before the retry.,no
+Retry Turned map,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-map.md One card for each student who needs it.,no
+Retry Map line,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-line.md One card for each student who needs it.,no
+Retry Three lands,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-lands.md One card for each student who needs it.,no
+Retry Market on the hill,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-market.md One card for each student who needs it.,no
+Retry Paper orders,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-orders.md One card for each student who needs it.,no
+Retry Glass on the floor,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-glass.md One card for each student who needs it.,no
+Retry Report parts,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-report.md One card for each student who needs it.,no
+Retry The locked gate,156,156,Unit 11 folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/retry-gate.md One card for each student who needs it.,no
+First look at a worn tile,147,147 148,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-2/andes-2.md In the section 11.2 pack, behind Early life in the Andes, handed out on day 147. One side.",no
+"Evidence, pages 1 and 2, unit 11",155,155 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-4/panels.md Holds Part 1 and questions 2.1 to 2.3. Keep out of sight until the assessment. Marked as they come in, if no one needs the teacher.",no
+"Evidence, page 3, unit 11",155,155 156,Unit 11 folder,student,courses/world-geography-and-ancient-civilizations-i/u11-4/panels-3.md Holds question 2.4. Staple behind pages 1 and 2.,no
+South America maps 1 and 2,143,143 144 147 148 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-1/maps.md In the section 11.1 pack, handed out on day 143. Two sides.",no
+South America maps 3 and 4,143,143 144 145 146 156,Unit 11 folder,student,"courses/world-geography-and-ancient-civilizations-i/u11-1/maps-2.md In the section 11.1 pack, behind maps 1 and 2, handed out on day 143. Two sides.",no
+Evidence day 157,157,157 158 159,Course check folder,student,courses/world-geography-and-ancient-civilizations-i/u11-4/check-157.md Two sides. Keep out of sight until the check. Students draw the map on page 2. Goes back on day 159.,no
+Evidence day 158,158,158 159 160,Course check folder,student,courses/world-geography-and-ancient-civilizations-i/u11-4/check-158.md Two sides. Keep out of sight until the check. Goes back on day 159 and again on day 160.,no
+Course check 3 teacher key,157,157 158 159 160,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/key-check-3.md Teacher only.,no
+Course check 3 record,157,157 158 159 160,Course check folder,room,"courses/world-geography-and-ancient-civilizations-i/u11-4/check-record-3.md One sheet for each student, printed on two sides. Keep private.",no
+Repair guide day 159,159,159,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/check-guide-159.md Nine copies. Put away before Side 2.,no
+Repair guide day 160,160,160,Course check folder,room,courses/world-geography-and-ancient-civilizations-i/u11-4/check-guide-160.md Six copies.,no

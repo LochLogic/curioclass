@@ -13,7 +13,7 @@
     {{ crumbs([(grade_label(m.grade), grade_href(m.grade)), (t.subject_info.short, '/subjects/' ~ m.subject ~ '/'), (t.title, t.url), ('Sub Day', None)]) }}
     <p class="eyebrow">Supply Closet · Sub Day</p>
     <h1>Sub Day packet: {{ t.title }}</h1>
-    <p class="lede">Five pages to print and leave on the desk: a cover page you fill in by hand, the lesson plan, the teacher notes, exit tickets, and a backup sheet in case the tool will not open. Nothing you write here is saved; print it, then write on the paper.</p>
+    <p class="lede">Print it and leave it on the desk: a cover page you fill in by hand, the lesson plan, the teacher notes, exit tickets, and a backup {{ 'worksheet with its answers' if band == 'k2' else 'sheet' }} in case the tool will not open. Nothing you write here is saved; print it, then write on the paper.</p>
     <div class="actions">
       <button class="btn primary" type="button" onclick="print()">Print the packet</button>
       <a class="btn" href="{{ t.url }}">Back to the tool</a>
@@ -44,7 +44,7 @@
     <ul class="sub-given">
       <li>{{ {'teacher': 'You drive it on the big screen. Students watch and answer.', 'students': 'Students use it on their own devices.', 'students or teacher': 'Students on their own devices, or you drive it on the big screen.'}[t.meta.driver] }}</li>
       <li>The lesson takes {{ t.plan.meta.minutes }} minutes. Page 2 has every step.</li>
-      <li>If the tool will not load, use page 5, the backup sheet.</li>
+      <li>If the tool will not load, use part 5 at the end, the backup sheet.</li>
     </ul>
     <div class="sub-blanks">
       {% for label, n in [('Date', 1), ('Class and period times', 2), ('Devices and the projector remote are', 1), ('Helpers', 1), ('Watch for', 2), ('Early finishers can', 2), ('Leave the exit tickets', 1)] %}
@@ -120,20 +120,16 @@
   </section>
 
   <section class="sub-part sub-backup band-{{ band }}" id="sub-backup">
-    <p class="eyebrow">Backup sheet · use this if the tool will not open</p>
     {% if band == 'k2' %}
-    <h2 class="sub-title">{{ m.title }}</h2>
-    <p class="sub-how">For the substitute: read each part out loud. Children draw and point; nobody needs to read.</p>
-    <div class="backup-box draw"><b>Draw it:</b> draw a picture about {{ m.title | lower }}.</div>
-    <div class="backup-say">
-      <b>Show me (read these out loud; children answer with fingers, faces or a word):</b>
-      <ol>{% for _, prompt, _ in ex['items'] %}<li>{{ prompt }}</li>{% endfor %}</ol>
-      {% if words %}<p><b>Words to say together:</b> {{ words | map(attribute='word') | join(', ') }}</p>{% endif %}
-    </div>
-    <div class="backup-faces"><b>How did you do? Color one face.</b>
-      <span>{% for mouth in ['M10 22 q8 7 16 0', 'M10 23 h16', 'M10 26 q8 -7 16 0'] %}<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="#000" stroke-width="1.6"/><circle cx="12" cy="14" r="2"/><circle cx="24" cy="14" r="2"/><path d="{{ mouth }}" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"/></svg>{% endfor %}</span>
+    <p class="eyebrow no-print">Backup sheet · use this if the tool will not open</p>
+    <div class="ws-view">{{ sheet.html | safe }}</div>
+    <div class="ws-view show-key sub-ws-key">
+      <p class="eyebrow">Backup sheet, your copy with the answers · use it if the tool will not open</p>
+      <p class="sub-how">Copy the sheet before this one (all of its pages), one for each child: <b>{{ sheet.title }}</b>, {{ sheet.label }}, about {{ sheet.minutes }} minutes. You need: {{ sheet.materials }}. Read the directions out loud first.</p>
+      {{ sheet.html | safe }}
     </div>
     {% else %}
+    <p class="eyebrow">Backup sheet · use this if the tool will not open</p>
     <h2 class="sub-title">{{ m.title }}</h2>
     <p class="backup-name">Name <span></span> Date <span></span></p>
     {% if band == '912' %}

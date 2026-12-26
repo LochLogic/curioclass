@@ -17,7 +17,7 @@ Log the six comments only in Heard. Check the dock choice and the turn independe
 
 ## Day 28
 
-- **X28a** asks: Invented for practice. People want a toy boat to stop at its dock. A toy boat is pushed on a dry floor, touches a card guide, and turns away from the dock. Touch the place where the boat should end to say the guide worked.
+- **X28a** asks: Invented for practice. The small picture shows what people want the toy boat to do. In the big picture, a toy boat is pushed on a dry floor with a card guide on it. Look at the boat's path. Touch the place in the big picture where the boat should end to say the guide worked.
   - Answer: The dock: the boat would have to end at the dock. Touching the guide, or the place the boat turned to, is error E. This exit is response and is not scored.
   - Wrong: Touches the guide. (error E, lets the look of the guide outweigh the result)
   - Wrong: Says the guide is neat. (error E, ignores the result picture)

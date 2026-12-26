@@ -1,79 +1,234 @@
 from_day,to_day,what,where,minutes,error,note
 1,2,s01-X1,repair,5,A,Return both individual cues. Use one matching repair per pupil for A or B.
 2,3,s01-X2a s01-X2b,repair,5,C,Return the first map and caption; parallel C or E repair.
-3,4,s01-X3,repair,5,F,Return the slip; match error F to meaning and error A to an exact line.
-4,5,s01-X4,repair,5,C,Return the comparison; repair C or A in the same part.
-5,7,s01-X5a s01-X5b,repair,0,D,"Return summary, partner record and cue during the shared five-minute priority block. Use D, R, S, T or U only if there is no higher-priority check repair."
-5,9,discussion preparation cues and any pending private E5 turn,preparation,3,,Use the written cue to revise. Hear up to four single pending 45-second turns while others prepare; carry any remainder to day ten’s discussion.
-6,7,s01-A1a s01-A1b s01-A2 s01-A3a s01-A3b s01-A4 s01-A5,repair,5,,Return written component cues. Revise first work in the separate five-minute earlier-answer part. A5 stays an evidence note.
-7,8,s01-X7,repair,5,C,Return individual replies; repair C or A in parallel.
-7,8,named private reading follow-ups,annotations,16,,Up to eight two-minute turns while others annotate. Keep the remaining names for day nine.
-8,9,s01-X8a s01-X8b,repair,5,B,Return both parts; repair observed fact or the limit of a caption.
-8,9,remaining private reading follow-ups,maps,16,,Up to eight two-minute turns replace coaching. Continue named remainder on day ten.
-9,10,s01-X9,repair,5,E,Return the episode link. Repair sequence or support.
+3,4,s01-X3,repair,5,F,Return the slip. Error F explains Bea’s second movement; error A finds the exact lines first.
+4,5,s01-X4,repair,5,C,Return the slip. A 1 turns a topic into a message; a 2 finds what Yi and Ji do.
+5,7,s01-X5a s01-X5b,repair,0,D,Return with the check leaves. Use its letter only when the check gave none.
+5,9,discussion preparation cues and any pending private E5 turn,preparation,3,,Students use the last line of their day 5 sheet to write one better line on the back. Hear up to three single pending 45-second turns while others prepare; any remainder joins the teacher’s groups on day ten.
+6,7,s01-A1a s01-A1b s01-A2 s01-A3a s01-A3b s01-A4 s01-A5,repair,5,,Leaf 1 is marked in class and leaf 2 after class in ten minutes. Return one priority letter. The second try follows in its own five minutes and is read during chapter 5. A5 stays an evidence note.
+7,8,s01-X7,repair,5,C,"Slips come back numbered: 1 for a fact that slipped (A), 2 for a message that was only a topic (C). The day 8 page opens with both."
+7,8,named private reading follow-ups,annotations,14,,Up to seven two-minute turns while others answer the map questions. Keep the remaining names for day nine.
+8,9,s01-X8a s01-X8b,repair,5,B,"Numbered 1 (A) or 2 (B and all others). Match a mark to its source, or name the claim that goes too far."
+8,9,remaining private reading follow-ups,maps,10,,Up to five two-minute turns during the first independent part. Continue the named remainder on day ten.
+9,10,s01-X9,repair,5,E,"Numbered 1 (E) or 2 (B and all others). Order two events, or say what line a claim would need."
 9,10,remaining private reading follow-ups,conferences,14,,Up to seven two-minute turns. Pass only pending names to day eleven.
-10,11,s01-X10a s01-X10b,repair,5,D,"Return each summary and discussion cue. Match priority repair to D, T or U."
+10,11,s01-X10a s01-X10b,repair,5,D,"Numbered 1 (D) or 2 (T, U and all others), with any written discussion cue attached."
 10,11,remaining spring reading follow-ups,conferences,14,,Up to seven two-minute replacements; one more can use Plot link.
-10,11,one extra private reading follow-up if due,link,2,,The eighth pupil can use a two-minute replacement here.
+10,11,one extra private reading follow-up if due,conferences,0,,No separate turn. Seven two-minute turns fit in the conference time; day 11 is the last day for them.
 10,19,day ten written discussion cues,preparation,3,,Second cohort revises its claim or question before day twenty. Keep the other cohort’s scored evidence separate.
-10,20,pending E10 private speech turns and paired discussion cues,discussion,0,,"Use concurrent groups and the named teacher follow-up rotation. Label peer evidence, observed turns and pending components separately."
-10,30,s01-P7 earlier day ten discussion observations,submit,0,,"Reuse dated notes, day five cues and day nine preparation. Collect inside the portfolio submission block."
-11,12,s01-X11a s01-X11b,repair,5,I,Return the explanation and opening; use the G or I repair as indicated.
-12,13,s01-X12,repair,5,E,Return slips and the drawing timeline. Use one ordered-event or theme cue.
-13,14,s01-X13a1 s01-X13a2 s01-X13b1 s01-X13b2,repair,5,D,Return every independent summary and dated listener cue. Keep reading turns separately.
+10,20,pending E10 private speech turns and paired discussion cues,discussion,0,,"A name still pending from day 10 sits in the first fifteen on day 20. Label peer evidence, observed turns and pending components separately."
+10,30,s01-P7 earlier day ten discussion observations,submit,0,,Practice only. Not scored.
+11,12,s01-X11a s01-X11b,repair,5,I,"Numbered 1 (E) or 2 (G, I and all others). Order two events, or give an opening a teller and a place."
+12,13,s01-X12,repair,5,E,Slips come back numbered 1 (E) or 2 (C and all others). The timeline and the newer episode map are in the folder.
+13,14,s01-X13a1 s01-X13a2 s01-X13b1 s01-X13b2,warm-up,5,D,"Return every independent summary and dated listener cue. Numbers: 1 for A, 2 for D, 3 for a missing action."
 13,14,named E13 private reading follow-up,conferences,9,,Up to six named 90-second replacement turns. Work through the remaining cohort in order and keep absences pending.
 13,16,named E13 private reading follow-up,conferences,9,,Up to six named 90-second replacement turns. Work through the remaining cohort in order and keep absences pending.
 13,20,named E13 private reading follow-up,conferences,9,,Up to six named 90-second replacement turns. Work through the remaining cohort in order and keep absences pending.
-13,21,named E13 private reading follow-up,conferences,9,,Up to six named 90-second replacement turns. Work through the remaining cohort in order and keep absences pending.
-14,16,s01-X14,hand-back,0,B,Return the private inference cue inside the same hand-back block as the cold work. Use one priority repair.
-15,16,s01-B1a s01-B1b s01-B2 s01-B3,hand-back,5,,Return written feedback. Use the separate repair and revision parts. The log stays an evidence note.
-16,17,s01-X16,repair,5,B,Return first work and a cue about an evidence limit or exact fact. Carry the chapter twelve record.
-20,30,s01-P7 earlier day twenty discussion observations,submit,0,,Reuse the second cohort’s notes and preserve the dated preparation and feedback.
-30,32,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5 s01-P6 s01-P7,hand-back,0,,Return private portfolio feedback inside the shared return block. Day thirty speech and annotation carry no new score.
-31,32,s01-C1a s01-C1b s01-C2a s01-C2b s01-C3a s01-C3b s01-C4 s01-C5 s01-C6 s01-C7 s01-C8 s01-C9,hand-back,5,,Return cold component feedback. Use separate repair and earlier-answer revision time.
+13,21,named E13 private reading follow-up,conferences,9,,"The last six named 90-second turns, with three spare minutes after the day 20 group. An absent reader has 90 seconds on day 23, minutes 1 to 5 of On your own, up to three readers. If a third discussion group needs those minutes, or the reader is away again, the reader goes first on day 28's private reading list."
+14,16,s01-X14,groups,0,B,"Return the slip inside the same block as the cold work. Numbers: 2 for B, 3 when the slip does not say what changed, 4 for E."
+15,16,s01-B1a s01-B1b s01-B2 s01-B3,groups,10,,"Return both leaves, each with one number at most beside the answer it belongs to: 1 for A, 2 for B, 3 for V or a missing part, 5 on a second leaf with nothing to fix. Students start with the second leaf and write the new part on its back. The log stays an evidence note."
+16,17,s01-X16,repair,5,B,"Return the slip inside the day 15 leaves. Numbers: 1 for A, 2 for B or a dropped question. A student who took the day 15 check late writes the day 16 exit in the first four minutes."
+20,30,s01-P7 earlier day twenty discussion observations,submit,0,,Keep the first fifteen’s day 20 scores. Score only the other fifteen on day 30.
+30,32,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5 s01-P6 s01-P7,hand-back,0,,"The N1 story comes back on top, with one line under the ending. Cues for talk were given at the table on day 30."
+31,32,s01-C1a s01-C1b s01-C2a s01-C2b s01-C3a s01-C3b s01-C4 s01-C5 s01-C6 s01-C7 s01-C8 s01-C9,hand-back,5,,"One number a student: 1 A, 2 B, 3 C, 4 D, 5 E, 6 F, 7 V or a part left out. Component marks for later leaves are finished in class on day 32 and in quiet reading on day 33. A 6 on an unread third leaf means say more. A student absent on day 31 gets the number, slip and better answer in day 35 reading time."
 1,2,s01-Q1a s01-Q1b s01-Q1c,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 2,3,s01-Q2a s01-Q2b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 3,4,s01-Q3a s01-Q3b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
-4,5,s01-Q4a s01-Q4b s01-Q4c,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
-5,7,s01-Q5a s01-Q5b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
-7,8,s01-Q7a s01-Q7b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
+4,5,s01-Q4a s01-Q4b s01-Q4c,repair,0,,Cued in class with a dot or a word. The dated paragraph stays in the folder unscored.
+5,7,s01-Q5a s01-Q5b,repair,0,,Cued in class. The page stays in the folder unscored.
+5,7,s01-X5b letter R,repair,0,R,A partner line with no detail behind it. Day 7 table of letters.
+5,7,s01-X5b letter T,repair,0,T,A partner line that only agrees. Day 7 table of letters.
+5,7,s01-X5b letter U,repair,0,U,A partner line that changes the speaker’s point. Day 7 table of letters.
+7,8,s01-Q7a s01-Q7b,repair,0,,Cued in class. The page stays in the folder unscored.
 8,9,s01-Q8a s01-Q8b s01-Q8c,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 9,10,s01-Q9a s01-Q9b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 10,11,s01-Q10a s01-Q10b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 11,12,s01-Q11a,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 12,13,s01-Q12a s01-Q12b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 13,14,s01-Q13a s01-Q13b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
+13,28,named E13 private reading follow-up,partners,5,,"Up to three readers still owed the reread after day 23, 90 seconds each, first on the day 28 list. They read in the last five minutes of Partners."
 14,16,s01-Q14a s01-Q14b,hand-back,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
-16,17,s01-Q16a s01-Q16b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
-17,18,s01-X17,repair,5,G,Return every first slip privately. Give one cue about narrator and situation or reader and form.
-18,19,s01-X18,repair,5,H,"Return first maps. Cue one choice and its outcome, or return the writer to narrative form."
-19,20,s01-X19a s01-X19b,repair,5,F,Return the scene and margin privately. Cue the effect of one detail or a narrative rather than instructions.
-20,21,s01-X20a s01-X20b,repair,5,H,"Return both first responses and a separate discussion cue. Match one priority about theme, outcome, evidence or turn-taking."
-21,22,s01-X21,repair,5,E,Return the scene. Use two released event tags if the order or transition needs work.
-22,23,s01-X22,repair,5,H,Return first ending and cue its cause or the limit of the evidence. Give a separate adult draft comment inside the same block.
-23,24,s01-X23a s01-X23b,repair,5,J,"Return each first revision and margin. Select one cue on meaning, sentence pattern, evidence or tone."
-24,25,s01-X24a s01-X24b,repair,5,K,Return the role and intensive slips. Match case to its job or remove emphasis to locate the subject.
-25,26,s01-X25,repair,5,N,"Return first paper or file with one written cue. Name the intended speaker, plural owners or unclear referent."
-26,27,s01-X26a s01-X26b,repair,5,O,Return the private explanation and update. Cue audience fit or the subject form. Keep pending digital acts separate.
-27,28,s01-X27a s01-X27b,repair,5,J,"Return the revision and effect note. Cue a change to meaning, the narrator’s voice or the effect on a reader."
-28,29,s01-X28a1 s01-X28a2 s01-X28b1 s01-X28b2,repair,5,C,"Return every first map and a listener cue, with one priority on sequence, theme or reading. Preserve peer and teacher listening evidence separately."
-29,30,s01-X29,repair,5,B,Return the first synthesis. Cue the scope of the test or selection of a relevant detail.
-30,32,s01-X30,repair,0,J,Give each student the E30 cue within the ten-minute priority repair. Use a separate R or T cue for the practice discussion when needed.
-32,33,s01-X32a s01-X32b,opening,5,B,Return both first slips and a written cue. Hold the first five minutes for the receiving section’s opening to use a matching released repair.
+15,17,day 15 check leaves for the folder,repair,0,,Each leaf goes back with the day 16 slip and is filed the same day.
+16,17,s01-Q16a s01-Q16b,repair,0,,Students tick or mend both answers from the board in the last minute of the Warm-up. The day 16 page stays in the folder.
+17,18,s01-X17,repair,5,G,"Numbers: 1 for G or a missing next event, 2 for I."
+18,19,s01-X18,repair,5,H,"Numbers: 1 for I, 2 for H or a missing link."
+19,20,s01-X19a s01-X19b,repair,5,F,"Numbers: 1 for F or a general note, 2 for I or a scene with no speech or no exact detail."
+20,21,s01-X20a s01-X20b,repair,5,H,"Numbers: 1 for C, 2 for H. Speakers copy the ticked move from the discussion record to the feedback slip."
+21,22,s01-X21,repair,5,E,"Numbers: 1 for E, order two events from chapters 15 and 16; 2 for a missing time or place."
+22,23,s01-X22,repair,5,H,"Numbers: 1 for H, 2 for B, 3 for a missing detail or next step."
+23,24,s01-X23a s01-X23b,repair,5,J,"Numbers: 1 for J, 2 for P or Q, 3 for F or a missing reason."
+24,25,s01-X24a s01-X24b,repair,5,K,"Numbers: 1 for K, 2 for L, 3 for an empty blank."
+25,26,s01-X25,repair,5,N,"Numbers: 1 for M, 2 for W, 3 for N, 4 for a line left out."
+26,27,s01-X26a s01-X26b,repair,5,O,"Numbers: 1 for O, 2 for K, 3 for a missing part or no particular words to check."
+27,28,s01-X27a s01-X27b,repair,5,J,"Numbers: 1 for J, 2 for F or a missing reason, 3 for Q."
+28,29,s01-X28a1 s01-X28a2 s01-X28b1 s01-X28b2,repair,5,C,"Numbers: 1 for C, 2 for E, 3 for A or a missing action. Underlined words are the reading cue. The cards return to the teacher for private readings."
+29,30,s01-X29,repair,5,B,"Numbers: 1 for B, 2 for V or a source left out. The ticket travels inside the N1 folder."
+30,32,s01-X30,hand-back,0,J,A caret marks where the reason belongs. The ticket sits under the N1 story in the hand-back stack.
+32,33,s01-X32a s01-X32b,opening,5,B,"Numbers: 1 for C, 2 for B, with a few words on the next move."
 20,23,P7 missing private discussion contexts,feedback,10,,Use the given prepared detail and cue. Hear two groups of five in five minutes each while classmates exchange written feedback.
 20,23,P7 third private discussion group,approach,5,,Use the first five minutes for up to one more group of five. Save the context and date or carry the pending evidence.
-22,23,dated N1 first draft and adult comments,repair,0,,Give each student a separate written adult comment in the same first-answer return.
-23,24,"dated N1 draft, comments and revision plan",revise,0,,Attach both written comments and keep the reasons for the change with the first version.
+22,23,dated N1 first draft and adult comments,repair,0,,"The one question was left beside the starred lines in class, for twelve writers on day 21 and eighteen on day 22. Students read it in the same return."
+23,24,"dated N1 draft, comments and revision plan s01-Q23o s01-Q23a s01-Q23b s01-Q23c s01-Q23d s01-Q23e",revise,0,,Attach both written comments and keep the reasons for the change with the first version.
 26,27,"pending N1 files, publication, comments and replies",respond,0,,Log the actual school digital act. Keep paper as language evidence where school access is pending.
 27,29,day 27 held language samples and written cues,retry,5,,Give the written cue and only the matched independent card. Finish longer written retries during Synthesis.
-27,29,dated P4 private first turns and spoken retries,synthesis,16,,"Use up to twenty-one 45-second turns. Start with up to eleven first turns, then the matched spoken retries. Give written cues for any new retry needed. Carry the remainder to days 35, 36 and 40."
-27,30,s01-P1 s01-P2 s01-P3 s01-P5 s01-P6 N1 versions and digital acts,submit,0,,Gather the actual dated artifacts and reading records. Record evidence or pending access without a new task.
+27,29,dated P4 private first turns and spoken retries,synthesis,15,,"Nineteen 45-second turns: eleven first turns, then up to eight retries. Carry the rest to days 35, 36 and 40."
+27,30,s01-P1 s01-P2 s01-P3 s01-P5 s01-P6 N1 versions and digital acts,submit,0,,Folders come in at the start of day 28 and are read in class on days 28 to 31. They go back for day 30.
 29,30,s01-P4 earlier application and matched retry,submit,0,,"Use the first response, written cue and independent retry together. Keep missing evidence pending by part and mode."
-29,35,P4 overflow private spoken turns,conferences,7,,Use up to nine 45-second replacement turns for dated gaps. Give a written cue before any independent retry. Update the pending part and mode on the earlier record. Use the named roster and keep absences pending.
-28,29,E28 first group of six named private reading turns,conferences,5,,"Replace extended conferences with six 45-second individual reads of the pupil’s held form. Enter words, phrasing and any self-correction separately."
-28,32,E28 second group of six named private reading turns,conferences,5,,"Replace extended conferences with six 45-second individual reads of the pupil’s held form. Enter words, phrasing and any self-correction separately."
-28,35,E28 third group of six named private reading turns,conferences,5,,"Replace extended conferences with six 45-second individual reads of the pupil’s held form. Enter words, phrasing and any self-correction separately."
-28,36,E28 fourth group of six named private reading turns,conferences,5,,"Replace extended conferences with six 45-second individual reads of the pupil’s held form. Enter words, phrasing and any self-correction separately."
+29,35,P4 overflow private spoken turns,conferences,6,,Up to six one-minute turns with the change of seats. First turns come before cued retries. Names still waiting go to day 40.
+28,29,E28 first group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
+28,32,E28 second group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
+28,35,E28 third group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
+28,36,E28 fourth group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
 32,33,dated next reading actions and pending roster,opening,0,,Keep each goal and named gap with the first and revised work. Carry the date and context to the next eligible individual record.
-29,36,P4 overflow private spoken turns second group,conferences,7,,Use up to nine 45-second replacement turns for dated gaps. Give a written cue before any independent retry. Update the pending part and mode on the earlier record. Use the named roster and keep absences pending.
-29,40,P4 overflow private spoken turns last group,conferences,2,,Use up to two 45-second replacement turns for dated gaps. Give a written cue before any independent retry. Update the pending part and mode on the earlier record. Use the named roster and keep absences pending.
+29,36,P4 overflow private spoken turns second group,conferences,6,,Up to six one-minute turns with the change of seats. First turns come before cued retries. Names still waiting go to day 40.
+29,40,P4 overflow private spoken turns last group,conferences,2,,Use up to two one-minute replacement turns for dated gaps. Give a written cue before any independent retry. Update the pending part and mode on the earlier record. Use the named roster and keep absences pending.
+33,34,s02-X33a s02-X33b,warm-up,5,A,"Numbers: 1 for a topic alone (A), 2 for a word with the wrong meaning (E), 3 for a missing part."
+34,35,s02-X34a s02-X34b,warm-up,5,B,"Numbers: 1 for a topic alone (A), 2 for a judging word (B), 3 for a missing part."
+35,36,s02-X35a s02-X35b,warm-up,5,E,"Numbers: 1 for a mixed-up word part (E), 2 for a topic alone (A), 3 for a missing limit."
+36,37,s02-X36a s02-X36b,warm-up,5,C,"Numbers: 1 for a figure taken literally (C), 2 for a judging word (B), 3 for a word left out."
+37,38,s02-X37a s02-X37b,warm-up,2,F,"Numbers: 1 for a topic or purpose alone (F), 2 for a sentence that makes no request, 3 for a missing part."
+38,39,s02-X38a s02-X38b repair number,warm-up,3,G,"The number is on the day 39 student page, with a job from released lines. Numbers: 1 for support that cannot hold the claim (G), 2 for a literal picture (C), 3 for a loaded word called neutral (D), 4 for a missing part. The ticket waits, because fussy returns on day 39."
+38,40,s02-X38a s02-X38b,warm-up,1,,The ticket itself comes back while the day 39 tickets go out. Look over it and file it.
+39,40,s02-X39a s02-X39b,warm-up,3,H,"Numbers: 1 for a quotation with no explanation (H), 2 for a promise called proven (G), 3 for a literal picture or a missed insult (C, D), 4 for a missing part."
+40,41,s02-X40a s02-X40b,warm-up,5,P,"Numbers: 1 for a partner's view that was changed (P), 2 for a promise called proven (G), 3 for a missing part. A student who was away on day 40 writes the first answer in this warm-up and does the partner half with the teacher in conference time."
+41,42,s02-X41a s02-X41b,warm-up,3,G,"Numbers: 1 for a promise called proven (G), 2 for a count tied to no claim (H), 3 for a missing part. The teacher reads the lines twice to everyone, and a student who was away on day 41 writes the ticket then."
+42,43,s02-X42a s02-X42b,warm-up,2,O,"Numbers: 1 for a theme that is one word or a retelling (O), 2 for facts with no claim over them (J), 3 for a detail not explained (H), 4 for a missing part. Students make the repair in their own plan for the scribe story."
+43,44,s02-X43a s02-X43b s02-Q43a s02-Q43b s02-Q43c s02-Q43d s02-Q43e,warm-up,5,H,"The argument goes back with its ticket. Numbers: 1 for a theme that is one word or a retelling (O), 2 for facts without a claim (J), 3 for a line not explained (H), 4 for a part still to be written. Writers with a 4 finish it in the day 44 reading time."
+44,46,s02-X44a s02-X44b,groups,5,C,"Returned with the day 45 leaves, one cue at most: Idea? for a topic (A), Picture? for a stitch made of thread (C), Meaning? for a wrong sense of decree (E), Why? for a purpose with no words behind it (F). A day 45 cue goes first. A student who was away on day 44 takes the ticket in minutes 4 to 9 and gets it back on day 47, under that day's one cue. A student who takes the check on day 46 gets this ticket back on day 47."
+45,46,s02-M1a s02-M1b s02-M1c s02-M2a s02-M2b s02-M3a s02-M3b s02-M3c s02-M3d,groups,5,A,"One cue: Idea? (A), Opinion? (B), Detail? (H), Picture? (C), Attitude? (D), Meaning? (E). A repair slip, then five minutes on the answer itself. A student who was away on day 45 takes the check from minute 0."
+45,47,s02-M3a s02-M3c,warm-up,,E,Only for a third leaf marked after class on day 46 with a wrong meaning. It shares the one five-minute repair with the day 46 exit ticket.
+46,47,s02-X46a s02-X46b,warm-up,5,G,"One cue at most: How do you know? (G), Meaning? (E), Why? (F), or the cue for a missing part. A student who took the check on day 46 has that cue here. A student who was away on day 46 hears the lines quietly from the teacher as day 47 begins and takes the ticket apart from the talk. The day 46 student pages go back too."
+47,48,s02-X47a s02-X47b,warm-up,3,D,"One cue at most: Picture? (C), Attitude? (D), Meaning? (E), Why? (F), or the cue for a missing part. A student who was away on day 47, or took the reserve set that day, takes the ticket at a quiet desk in this Warm-up, before getting the day 48 page."
+48,49,s02-X48a s02-X48b,warm-up,4,G,"One cue at most: How do you know? (G), Does it fit? (K), Group it (J), or the name of a missing part. The council plan goes back on top, unmarked. A student who was away on day 48 hears the lines and takes both halves in this Warm-up."
+49,50,s02-X49a s02-X49b,warm-up,3,H,"How? for a line that explains nothing (H), Fits? for a case used beyond its reach (K). The draft goes back with its margin cue and its plan. A student who was away on day 49 starts the draft on day 50, takes this ticket in the first five minutes of reading time before getting the day 50 page, and drafts in reading time on days 50 and 51."
+50,51,s02-X50a s02-X50b,warm-up,3,Q,"One cue at most: Same meaning? (P), Still too big? (Q), Council voice?, or the name of a missing part. A student who was away on day 50 takes the ticket in this Warm-up, before getting the day 51 page."
+51,52,s02-X51,warm-up,3,L,"One cue at most: Which way round? (L), Who did it? (R), A reason?, Same start? or Council voice? A student who was away on day 51 takes the ticket in this Warm-up, before getting the day 52 page."
+52,53,s02-X52a s02-X52b,warm-up,3,N,"One cue at most: Attack? (M), Does it follow? (N), One voice? (S), Attitude? (D), or the name of a missing part. A student who was away on day 52 takes the ticket in this Warm-up, before getting the day 53 page."
+53,54,s02-X53a s02-X53b,warm-up,3,L,"One cue at most: Which came first? (L), Still the same reason? (Q), Source?, or the name of a missing part. It goes back at the day 55 Warm-up if day 54 folds into its neighbor. A student who was away on day 53 takes the file or the paper form on day 54, before seeing that cue table."
+54,55,s02-X54a s02-X54b,warm-up,3,E,"One cue at most: Meaning? (E), Whole idea? (A), Who did it? (R), or the name of a missing part. A student who was away on day 54 takes the ticket in this Warm-up, before getting the day 55 page."
+55,56,s02-X55a s02-X55b,warm-up,2,T,"One cue at most: Proposed or done? (T), Which line?, Same words? (Q), or the name of a missing part. A student who was away on day 55 takes the ticket in this Warm-up, closes the argument in the first part of the long block, and fills in rows 2 to 4 of the index."
+56,58,s02-X56a s02-X56b,groups,2,Q,"No score. A few words of answer, or an underline. A student who was away on day 56 writes the slip in day 58 reading time."
+56,72,unit 2 portfolio comments,on your own,4,,"Marked on the evenings of days 65 to 71. Each student reads the comment, finds its place and writes one habit on the report sheet, in the first four minutes of the long work."
+57,58,s02-R1a s02-R1b s02-R1c s02-R2a s02-R2b s02-R6b,groups,8,G,"One cue at most: Idea? (A), Opinion? (B), Detail? (H), Picture? (C), Attitude? (D), Meaning? (E), Proof? (G). The third and fourth leaves, and the rest of the fifth, are marked on the evenings of days 61 to 64 and go back in day 65 reading time. A student who was away on day 57 takes form B on day 58 from minute 0."
+58,61,s02-X58a s02-X58b,on your own,1,G,"First minute of the reading time. One cue at most: Meaning? (E), Why? (F), Proof? (G), Partner? A student who took form B on day 58, or was away that day, takes the ticket just before this."
+59,61,sC-A59a sC-A59b sC-A59c sC-A59d sC-A59e sC-A59f sC-A59g sC-A59h sC-A59i sC-A59j sC-A59k sC-A59l,groups,11,B,"One cue at most, with the number of its question: Line? (A), Too far? (B), Topic? (C), Opinion? (D), Order? (E), Both days? (G), So? (F). Mended in the next part. A student who was away on day 59 takes form B on day 61 and gets it back in the day 62 Warm-up."
+60,61,sC-A60a sC-A60b sC-A60c sC-A60d sC-A60e sC-A60f,teach,7,K,"One number is circled: 1 (H), 2 (I), 3 (J), 4 (K), 5 or 6 (L). A student who was away on day 60 takes form B on day 61, or on day 62 after two days away."
+60,62,sC-A60g sC-A60h sC-A60i,on your own,18,F,"One cue at most: Answer? (B, C), Proof? (B), So? (F), Who? (K), Which line? (N). The new paragraph is looked at seat to seat."
+61,62,sC-X61a sC-X61b,warm-up,3,K,"A dot by box 1: a guess with no words (B). A dot by box 2: a pronoun that is still two people (K). Not made up later, because the day 62 ticket asks for the same two things."
+62,65,sC-X62,on your own,1,F,"Tucked into the unit 2 test, which goes back in the same three minutes. One word: Proof? (B), So? (F, or the first sentence said again), Who? (K). A student who was away on day 62 takes the ticket then. Form B of the check from day 62 goes back here too."
+63,64,s03-X63a s03-X63b,warm-up,3,AA,"A dot by box 1: *front* in its everyday sense (AA), or one kind of air missing. A dot by box 2: a question with no words from the passage (W). A student who was away on day 63 takes the ticket in this Warm-up, before the new page."
+64,65,s03-X64a s03-X64b,warm-up,3,V,"A dot by box 1: the word part used alone (V). A dot by box 2: no words that would help with the question (W). Away on day 64: takes it in this Warm-up, before the new page."
+65,66,s03-X65a s03-X65b,warm-up,3,A,"A dot by box 1: a watch called certain (A), or one alert missing. A dot by box 2: the chance read as part of the day (B), or no place or time. Away on day 65: takes it in this Warm-up, before the new page."
+66,67,s03-X66a s03-X66b,warm-up,3,A,"A dot by box 1: both messages called certain (A), or one of the two parts missing. A dot by box 2: words from one place, none, or none from paragraph 2 that show a possibility (W). Away on day 66: hears the last sentence read aloud once and takes it in this Warm-up."
+67,68,s03-X67a s03-X67b,warm-up,3,C,"A dot by box 1: a sure voice taken for proof (C), or the fact or the detail missing. A dot by box 2: the claim without the words that undo it (W). Away on day 67: hears the three lines read aloud once and takes it first on day 68."
+68,69,s03-X68a s03-X68b,warm-up,3,X,"A dot by box 1: the partner's idea is lost (X). A dot by box 2: one page would do, or a detail has no page (W). Away on day 68: takes it in this Warm-up, before the new page."
+69,70,s03-X69a s03-X69b,warm-up,3,E,"A dot by box 1: loose marks or inexact words, or an entry with the laboratory, undated or the section left out (S). A dot by box 2: a word swapped (E) or no credit (R). Away on day 69: takes it in this Warm-up, before the day 70 page and leaves."
+70,71,s03-X70a s03-X70b,warm-up,3,D,"A dot by box 1: still asks for a date or a street (D), or two of the pages cannot answer it. A dot by box 2: a page or its detail is missing (W). Away on day 70: takes it in this Warm-up, before the new page."
+71,72,s03-X71a s03-X71b,warm-up,3,U,"A dot by box 1: a guess called something seen (U). A dot by box 2: the log used as proof (M), or one part missing: what the details show, or why they fall short. Away on day 71: reads story leaf 1 and takes it first on day 72. Story leaf 3 waits for the ticket."
+72,73,s03-X72a s03-X72b,warm-up,3,F,"A dot by box 1: a topic with no plan, or the readers' question copied (F). A dot by box 2: the chart does not explain how the ice gets its look (G) or has no credit (R). Away on day 72: takes it in this Warm-up, before the new page."
+73,74,s03-X73a s03-X73b,warm-up,3,W,"A dot by box 1: a row is empty or mixed up, or has no words from the page (W). A dot by box 2: nothing about what a reader can compare (F). Away on day 73: takes it in this Warm-up, before the new page."
+73,74,report plans,on your own,1,,"A tick, or a question mark beside one fact that seems out of place. No score."
+74,75,s03-X74a s03-X74b,warm-up,3,G,"A dot by box 1: still vague or wrong (G), or copied with a word changed (E). A dot by box 2: a place is missing (G) or no credit (R). Away on day 74: takes it first on day 75."
+74,75,first part of the report draft,on your own,1,,"A tick, or a ring beside the first fact with no credit. No score."
+75,76,s03-X75a s03-X75b,warm-up,3,K,"A dot by box 1: the page's sentences copied (E), a link that does not fit (H), a sales line (J) or an ending that promises too much (K). A dot by box 2: no reason about meaning, voice or evidence (H). Away on day 75: takes it first on day 76."
+75,76,report draft with one written line,partners,1,,"The written teacher feedback for day 76, beside the margin question. No score."
+76,77,s03-X76a s03-X76b,warm-up,3,K,"A dot by box 1: the partner's evidence is left out (X) or the note is copied (E). A dot by box 2: the claim did not change (X), or the ending promises too much (K). Away on day 76: takes it first on day 77."
+77,78,final draft with a tick or one word in the margin,preparation,0,,"On the desk before typing starts, with a day 78 ticket clipped to it. No mending time is taken from the sitting."
+77,79,s03-X77a s03-X77b,warm-up,3,Y,"A dot by box 1: an unclear she (Y), the misspelling (Z) or the sales line (J). A dot by box 2: no use of the page is named (W, Z). Day 78 is all typing. Away on day 77: takes it first on day 79."
+78,79,s03-X78a s03-X78b,on your own,5,R,"A tick, or a cue to the flagged paragraph or its credit (R). Pages from another day do not join the sitting (L)."
+79,80,s03-X79a s03-X79b,warm-up,3,T,"A dot by box 1: the line did not change (T), or the link does not fit the page (H). A dot by box 2: nothing from the page (H). Away on day 79: takes it first on day 80 with the spare note."
+80,81,s03-X80a s03-X80b,warm-up,3,O,"A dot by box 1: steps missing or out of order (N), no labels to explain the drawing (O), or the entry copied (E). A dot by box 2: the page’s sentence again (P), or not true, or not about how they form. Away on day 80: takes it first on day 81."
+81,82,s03-X81a s03-X81b,warm-up,3,O,"A dot by box 1: a feature is missing, or one still causes the other (O), or the entry copied (E). A dot by box 2: no words from the entry, or not in everyday words (P). Away on day 81: takes it first on day 82."
+81,85,s03-P1 s03-P2 s03-P3 s03-P4 s03-P5 s03-P6 s03-P7 s03-P8 s03-P9 s03-P10,groups,2,G,"The folder goes back with one cue. Scored on the evenings of days 81 to 84: 5, 5, 10 and 10 folders, four minutes each."
+81,85,s03-T1 s03-T2 s03-T3,groups,1,N,"One talk cue for each of the eight students heard on day 81, from the talk record. Cues for all thirty go back together."
+82,85,s03-X82a s03-X82b,groups,1,H,"Practice, no score. A dot by box 1: an everyday meaning that does not fit (AA). A dot by box 2: the link does not fit (H), or possible has become certain (K). Away on day 82: takes it first on day 85, before the others go back."
+83,85,s03-T1b s03-T2b s03-T3b,groups,0,N,"One talk cue for each of the eleven students heard on day 83, on the same return note."
+84,85,s03-T1c s03-T2c s03-T3c,groups,0,N,"One talk cue for each of the eleven students heard on day 84, on the same return note."
+85,86,s03-X85a s03-X85b,warm-up,3,K,"A dot by box 1: the claim or diagram still promises, or never tells when a stone can fall (K), the old diagram is kept (O), or the printed sentences are copied (E). A dot by box 2: no label matched with the claim (O). Away on day 85: takes it first on day 86."
+86,87,s03-X86a s03-X86b,on your own,5,X,"Practice, no score. A dot by box 1: a view left out or unfair (X), or the printed views copied (E). A dot by box 2: no words from the passage, or not explained (W). Section 4.1 gives these cues five minutes on day 87."
+87,88,s04-X87a s04-X87b,warm-up,3,A,"Practice, no score. A dot by box 1: names Asha or repeats what she did (A). A dot by box 2: no detail (J), or not explained."
+88,89,s04-X88a s04-X88b,warm-up,3,A,"Practice, no score. A dot by box 1: says only who or what the sentence is about (A). A dot by box 2: nothing new is named."
+88,92,s04-Q88e,on your own,4,A,"One star and one cue, no score, read over four evenings. No place given (J), or events only listed (A)."
+89,90,s04-X89a s04-X89b,warm-up,3,B,"Practice, no score. A dot by box 1: topic in place of job (B). A dot by box 2: leaves out the part glyph (D)."
+90,91,s04-X90a s04-X90b,warm-up,3,B,"Practice, no score. A dot by box 1: topic, nothing about chapter 1 (B). A dot by box 2: leaves out one part of the word (D), or copied from the passage."
+91,92,s04-X91a s04-X91b,warm-up,3,E,"Practice, no score. A dot by box 1: topic, no problem named (B), or the chapter copied. A dot by box 2: meaning picked without the passage (E), or no check (F)."
+92,93,s04-X92a s04-X92b,on your own,5,B,"Practice, no score. A dot by box 1: no example explained (A), or the chapter copied. A dot by box 2: title or topic only (B), or the chapter copied. Section 4.2 gives these cues five minutes on day 93."
+93,94,s04-X93a s04-X93b,warm-up,3,B,"Practice, no score. A dot by box 1: a row gives only the topic or repeats another row (B), or is copied. A dot by box 2: the wrong link (G), or no reason beyond the card's own words."
+94,95,s04-X94a s04-X94b,warm-up,3,A,"Practice, no score. A dot by box 1: the club and no problem (A), or the first sentence copied. A dot by box 2: nothing quoted (J), or the words not explained."
+94,98,s04-Q94h,on your own,5,A,"One star and one cue, no score, read ten an evening on 94, 95 and 97. Places listed and none explained (A)."
+95,96,s04-X95a s04-X95b,warm-up,3,J,"Practice, no score. A dot by box 1: no change, nothing Min does (J), or people in general (N). A dot by box 2: the words repeated with nothing about what they show."
+96,97,s04-X96a s04-X96b,warm-up,3,J,"Practice, no score. A dot by box 1: one speaker's idea missing, or the card copied. A dot by box 2: the paragraph doesn't answer the question (J), or its words are only repeated."
+96,97,s04-Q96g,on your own,2,J,"The talk log with one cue, no score. Students write under it what they will say next time. The cue is kept for 105."
+97,98,s04-X97a s04-X97b,warm-up,3,H,"Practice, no score. A dot by box 1: marks around needed words (H), or one mark missing. A dot by box 2: the test not tried on this sentence, or the feedback copied."
+98,99,s04-X98a s04-X98b,on your own,5,H,"Practice, no score. A dot by box 1: marks around needed words or one missing (H), or the last word spelled by its sound (I). A dot by box 2: a pair missing, or the pair already used. Section 4.3 gives these cues five minutes on day 99."
+99,100,s04-X99a s04-X99b,Warm-up,3,D,"Practice, no score. Box 1: a part of the word left out, or no clue. Box 2: only a pause, or marks around needed words (H)."
+100,101,s04-X100a s04-X100b,Warm-up,3,J,"Practice, no score. Box 1: a heading or a row missing, or a fact in the wrong row. Box 2: the card repeated, or one code called better with nothing from the chart to show why."
+100,102,script explanation,on your own,5,,"One comment, no score. Students bracket the sentence to change on day 103."
+101,102,s04-X101a s04-X101b,Warm-up,3,O,"Practice, no score. Box 1: no talk, no time link, or a trait in place of an event. Box 2: a general word."
+101,103,learning scene,on your own,3,,"One comment, no score. Read before one sentence is changed in each piece."
+102,103,s04-X102a s04-X102b,Warm-up,3,D,"Practice, no score. Box 1: a part left out, or no clue. Box 2: only called right, or the entry copied (F)."
+103,104,s04-X103a s04-X103b,Warm-up,3,M,"Practice, no score. Box 1: unchanged, a mark missing, or marks around needed words (H). Box 2: no words named, or the two voices called the same (L)."
+104,105,s04-X104a s04-X104b,Warm-up,3,B,"Practice, no score. Box 1: a topic only, a paragraph left out, or copied. Box 2: a usual meaning with no clue (C)."
+105,107,s04-X105a s04-X105b,Warm-up,3,J,"Practice, no score. Box 1: no reason, or nothing from paragraph 1 or 2. Box 2: the end (C), or only called right (F). Day 106 is the assessment."
+105,107,script explanation and learning scene,on your own,2,,"A tick, or a dot where a reader still needs something. No score."
+106,107,s04-A1 s04-A2 s04-A3a s04-A3b s04-A3c s04-A4a s04-A4b s04-A4c,groups,10,A,"One cue at most: Moves? (A), Between? (B), Here? (C), Clue? (J), Parts? (D). A student who sat late gets these back on day 111."
+106,108,s04-A5 s04-A6 s04-A7 s04-A8a s04-A8b s04-A9 s04-A10,on your own,3,H,"One cue at most: Fits? (E), Check? (F), Link? (G), Marks? (H), Letters? (I), Both? (J). A sheet 4 that is still unmarked goes back on day 111."
+107,108,s04-X107a s04-X107b,Warm-up,3,B,"Practice, no score. Box 1: a topic only, or copied. Box 2: a mark missing, or marks around needed words (H)."
+108,111,s04-Q108a s04-Q108b s04-Q108c s04-Q108d s04-Q108e s04-Q108f s04-Q108g s04-X108a s04-X108b,on your own,1,,"The student page of day 108, with any new mark after the slash. It is on the desk before reading time. The goal slip stays with the student, and anyone away on day 108 writes it here. One mended answer at most is still owed."
+109,111,sC-A109a sC-A109b sC-A109c sC-A109d sC-A109e sC-A109f sC-A109g,groups,12,F,"One cue at most, with its question number: Claim? (O), Sort? (P), Which part? (Q), What would help? (R), Link? (F). Mended in the next part. A student who was away on day 109 sits form B on day 110, or on day 111 after two days away, and gets it back in the day 112 Warm-up."
+110,112,sC-A110a sC-A110b sC-A110c sC-A110d sC-A110e sC-A110f sC-A110g,"One part, rewritten",19,V,"One cue at most: Claim? (U), Order? (U), Proof? (V), So? (T), Link? (W), Voice? (X), Ending? (Y), Readers? (Z), or Reply? for all 2s. The new part is looked at seat to seat."
+111,112,sC-X111a sC-X111b,warm-up,5,F,A dot by box 1: the count is never tied to the hours (F). A dot by box 2: the order (U). Not made up later. A student who was away does the slip then.
+112,113,sC-X112a sC-X112b,on your own,2,AA,"A dot by box 1: a reader missing or copied (AA). A dot by box 2: a question nobody could look up (BB). A student who was away on day 112 takes the ticket then, about five minutes. Form B of the check from day 112 goes back here too, or in the reading time on day 115."
+113,114,s05-X113a s05-X113b,Warm-up,3,B,"Practice, no score. Box 1: a comparison told as real, a poem missing, or copied lines. Box 2: only a name for the comparison, or one missing."
+114,115,s05-X114a s05-X114b,Warm-up,3,A,"Practice, no score. Box 1: no change in the action, or the word repeated. Box 2: no feeling, or nothing from the second line."
+115,116,s05-X115a s05-X115b,Warm-up,3,C,"Practice, no score. Box 1: a choice with no reason from the second lines, or only one of them (G). Box 2: the same feeling for both, or one missing."
+116,117,s05-X116a s05-X116b,Warm-up,3,D,"Practice, no score. Box 1: a place, a copy, or a neighbor left out. Box 2: Kai’s idea missing, or no line (N)."
+117,118,s05-X117a s05-X117b,Warm-up,3,D,"Practice, no score. Box 1: a place given for a job, or a neighbor left out. Box 2: the words said again (A)."
+118,119,s05-X118a s05-X118b,Warm-up,3,A,"Practice, no score. Box 1: only yes or no, nothing about *insisted*, or no other line (G). Box 2: no difference, or the verb repeated. Section 5.2 gives this its minutes."
+119,120,s05-X119a s05-X119b,Warm-up,3,E,"Practice, no score. Box 1: no change, fewer than two lines, or only the word I. Box 2: the knees said again."
+120,121,s05-X120a s05-X120b,Warm-up,3,B,"Practice, no score. Box 1: a person who bullies, or the word repeated. Box 2: no change, or only the word I (E)."
+121,122,s05-X121a s05-X121b,Warm-up,3,E,"Practice, no score. Box 1: only the word I or the place of the sentence. Box 2: the chair moved again, with no thought."
+122,123,s05-X122a s05-X122b,Warm-up,3,F,"Practice, no score. Box 1: only what is shared, or words from one text. Box 2: a place given for a job, or a neighbor left out (D)."
+123,124,s05-X123a s05-X123b,Warm-up,3,B,"Practice, no score. Box 1: a gate that feels, with nothing real. Box 2: only what is shared, or one poem missing (F)."
+124,125,s05-X124a s05-X124b,Warm-up,3,J,"Practice, no score. Box 1: something seen or something heard missing. Box 2: only a liking, or no word and no pause. Section 5.3 gives this its minutes. A student who was away hears the two lines read after box 1."
+125,126,s05-X125a s05-X125b,Warm-up,3,D,"Practice, no score. Box 1: no change, because what Nia thought or what she finds out is missing. Box 2: only the place of the scene, or a line with no link to what comes later."
+126,127,s05-X126a s05-X126b,Warm-up,3,D,"Practice, no score. Box 1: the problem is neither said nor clearly meant, or what somebody does about it is missing. Box 2: only the place of the scene, or the action told again with no idea."
+127,128,s05-X127a s05-X127b,Warm-up,3,K,"Practice, no score. Box 1: the finder still tells it, the mitten or the cold hand is missing, or the friend knows too much. Box 2: nobody speaks, or a quality with no event."
+128,129,s05-X128a s05-X128b,Warm-up,3,O,"Practice, no score. Box 1: copied words (L), you for the teller (O), a giver nobody can name (M), or the announcement left in. Box 2: nothing about what length or order does."
+129,130,s05-X129a s05-X129b,Warm-up,3,P,"Practice, no score. Box 1: leaves that are still or resting, or no words from the lines. Box 2: no slash, or only the end of the line or a breath as a reason."
+130,131,s05-X130a s05-X130b,Warm-up,3,J,"Practice, no score. Box 1: one side empty, or only a liking (J). Box 2: only the place of the scene, or nothing about what it changes for Rin, makes possible next or shows about Jo (D). Section 5.4 gives this its minutes, and returns the listening notes too. A student who was away hears scene 3 and the ticket’s play read aloud."
+131,132,s05-X131a s05-X131b,Warm-up,3,F,"Practice, no score. Box 1: the partner's words copied, or the student's own view (N). Box 2: one text missing, or only what they share."
+132,133,s05-P1a s05-P1b s05-P1c s05-P1d s05-P1e s05-P1f,Warm-up,3,D,"One dot at most. Boxes 1 to 4: only liked, or a side missing (J). Boxes 5 and 6: only its place (D). A paper written late on day 133 goes back on day 135."
+133,135,s05-X133a s05-X133b,Warm-up,3,E,"Practice, no score. Nothing goes back on day 134. Box 1: a real robber, or only wind (B). Box 2: no change named, no word from the last line, or only that the speaker says I."
+134,135,s05-A1a s05-A1b s05-A1c s05-A2 s05-A3a s05-A3b s05-A4a s05-A4b s05-A5,groups,10,D,"One cue at most: Word? (A), Picture? (B), Feeling? (C), Job? (D), View? (E). A form B goes back in the first reading time of unit 6."
+134,136,s05-A6a s05-A6b s05-A8,on your own,3,F,"One cue at most: Both? (F), Detail? (G), Link? (I)."
+135,136,s05-X135a s05-X135b,Warm-up,3,B,"Practice, no score. Box 1: a creature is still there, or half of the comment has no answer. Box 2: no changed word, or no reason."
+135,140,s05-Q135a s05-Q135b s05-Q135c s05-Q135d s05-Q135o s05-Q135e,on your own,2,L,"The day 135 page, with mended marks after the slash. In the first reading time of unit 6, with the storm scenes and any form B."
+136,137,s05-X136a s05-X136b,Warm-up,3,N,"Practice, no score. Box 1: the partner's words copied, or the student's own view. Box 2: no reply to the partner, or no words from the poem. Section 6.1 gives this its minutes."
+137,138,s06-X137a s06-X137b,Warm-up,3,A,"Practice, no score. Box 1: no order, a turned order, only the same subject, or one account left out. Box 2: the clerk is said to have seen the water (E), or no words from the account."
+138,139,s06-X138a s06-X138b,Warm-up,3,A,"Practice, no score. Box 1: an event is missing. Box 2: no difference is named, or words from one account only."
+139,140,s06-X139a s06-X139b,Warm-up,3,E,"Practice, no score. Box 1: an empty row, or only that both tell of a warning (A). Box 2: everybody is said to have the warning, or no words from the historian."
+140,141,s06-X140a s06-X140b,Warm-up,3,K,"Practice, no score. Box 1: called safe because it is off the line, or the map or the text is missing. Box 2: a height read as a depth (C), or bars named and not compared (B)."
+141,142,s06-X141a s06-X141b,Warm-up,3,D,"Practice, no score. Box 1: the whole claim is accepted (E), or a level is missing. Box 2: the voice only read numbers, or one of the two sources is missing. Section 6.2 gives this its minutes."
+142,143,s06-X142a s06-X142b,Warm-up,3,B,"Practice, no score. Not collected. The student checks it against a pair. Box 1: two rows with no link. Box 2: the voice only repeats (D)."
+142,145,s06-P1a s06-P1b s06-P1c s06-P1d s06-P1e s06-P1f s06-P1g s06-P1h,On your own,5,B,"One written cue on the first draft, and five minutes for one change. No score yet. A missing ending is written in the reading time."
+142,150,s06-P1a s06-P1b s06-P1c s06-P1d s06-P1e s06-P1f s06-P1g s06-P1h,On your own,1,B,"The eight marks on the explanation, read at the start of the reading time. Nothing is redone."
+143,144,s06-X143a s06-X143b,Warm-up,3,E,"Practice, no score. Box 1: the notice already answers the question, no source could answer it, or none is named. Box 2: a letter is chosen without the notice or without the other letter, or a count is taken as proof."
+144,145,s06-X144a s06-X144b,Warm-up,3,E,"Practice, no score. Box 1: the whole promise is accepted, or the trials are not mentioned. Box 2: no test is missing (J), or what it could show is left out."
+145,146,s06-X145a s06-X145b,Warm-up,3,F,"Practice, no score. Box 1: a question wider than the card (E). Box 2: copied words without marks, or who, title or date is missing."
+146,147,s06-X146a s06-X146b,Warm-up,3,I,"Practice, no score. Box 1: the view is not said back, or no evidence answers it. Box 2: claim, reason or ending is missing, or one trial proves everything (E)."
+147,148,s06-X147a s06-X147b,Warm-up,3,H,"Practice, no score. Box 1: no first idea, or no checked meaning. Box 2: a real stone, or nothing about reading the word."
+148,150,s06-X148a s06-X148b,Warm-up,3,E,"Practice, no score. Nothing interrupts 149. Box 1: claim, reason with evidence or ending missing, or two trials made to prove everything. Box 2: the open gate called safe, failed or zero."
+149,150,s06-P2 s06-P2a s06-P2b s06-P2c s06-P2d s06-P2e s06-P2f s06-P2g s06-P2h s06-P2i,On your own,8,E,"One written cue on the first draft, and eight minutes for one change, with the reading time to finish. No score yet. Cue 3 is F."
+149,156,s06-P2 s06-P2a s06-P2b s06-P2c s06-P2d s06-P2e s06-P2f,On your own,2,E,"Six marks on the changed argument, read before the nine pieces are sorted. Nothing is redone."
+151,154,s06-P3a s06-P3b s06-P3c s06-P3d,Warm-up,1,B,"One letter, a to d, from the talk record, used in the discussion the same day."
+152,154,s06-P3a2 s06-P3b2 s06-P3c2 s06-P3d2,Warm-up,1,B,As for the talks of 151.
+153,154,s06-A1a s06-A1b s06-A1c s06-A2a s06-A2b s06-A3a s06-A3b,Groups,9,A,"Marks and one cue. A, B or D by the lowest mark; a slip of the same number, then one mended answer."
+153,156,s06-A4a s06-A4b,Warm-up,3,E,The mark and one cue. One line mended.
+154,155,s06-X154a s06-X154b,Warm-up,3,H,"Practice, no score. Not collected. Each student checks beside a pair. The teacher looks for box 2 with a real bridge in it."
+154,155,s06-Q154a,On your own,8,D,"The mended answer on Side 1 of the day 154 page, 15 seconds each. The new mark goes after the slash on the end record."
+155,156,s06-X155a s06-X155b,Warm-up,2,E,"Practice, no score. Not collected. Each student checks beside a pair. The teacher looks for box 2 with a guess about what comes next."
+156,159,s06-X156a s06-X156b,Warm-up,3,G,"Practice, no score. Days 157 and 158 are checks. Box 1: a row with no line from the text, or no meaning. Box 2: no question about a text."
+157,159,sC-A157a sC-A157b sC-A157c sC-A157d sC-A157e sC-A157f sC-A157g sC-A157h sC-A157i sC-A157j,groups,12,GG,"One cue at most: Picture? (CC), Feeling? or Word? (DD), Link? (EE), Job? (FF), View? (GG), Both? or Detail? (HH). Mended in the next part. A form B card from day 158 or 159 goes back at the start of day 160."
+158,160,sC-A158a sC-A158b sC-A158c sC-A158d sC-A158e sC-A158f sC-A158g sC-A158h sC-A158i,Partners,8,II,"One cue at most: Name it? (U), Own words?, Facts? or Source? (V), Exact word? (II), Link? (W), Voice? (X), Ending? (Y), Reader? (Z), or Vary? for all 2s. The new part is looked at seat to seat. A form B card from day 159 goes back at the same moment."
+159,160,sC-X159a sC-X159b,Warm-up,3,GG,"A tick, or one dot by the first box to mend. This ticket isn’t made up by a student who was away."

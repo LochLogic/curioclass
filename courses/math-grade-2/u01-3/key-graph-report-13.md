@@ -18,4 +18,4 @@ Hoops  |##|##|##|##|##|  |  |  |  |  |  |  |  |  |  |  |
        +--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+</pre>
 
 
-The cone bar ends at 16. The hoop bar ends at 5. Both start at zero. The square (□) stands for how many more cones there are. How can two labeled strips from zero show both lengths and □?
+The cone bar ends at 16. The hoop bar ends at 5. Both start at zero. Draw a cone strip and a hoop strip, both from zero, and label them. Put a □ on how many more cones there are.

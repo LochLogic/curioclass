@@ -13,15 +13,15 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 111 card E111
 
-**Topic a.** Read page 5 of The Oak aloud again with its picture covered; today the class works The Sugar Maple. Show a collage page that names the oak and shows its need, water. Ask: Which picture goes next, to show who depends on the tree? Children point to strip E111: a songbird on its nest in the oak's branches; the oak alone in summer; a bird at a birdhouse far from any tree.
+**Topic a.** Read page 5 of The Oak aloud again with its picture covered; today the class works The Sugar Maple. Show a collage page that names the oak and shows its need, water. Ask: Which picture goes next, to show who depends on the tree? Children point to strip E111: the oak alone in summer; a songbird on its nest in the oak's branches; a bird at a birdhouse far from any tree.
 
 **Topic b.** On the same reading, ask every child, Which words on the page tell us?
 
-**Foundations F.** Show these words on separate cards in mixed order without pictures. be, by. Read the words. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
+**Foundations F.** Show these words on separate cards in mixed order without pictures. be, by. Read the words. Read them right away, without sounding out. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 112 card E112
 
-**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E112: "A beech tree grows tall. Wild turkeys eat its nuts." Three strips read aloud, each with a picture: (a) "Wild turkeys eat the nuts." with a turkey under a beech; (b) "Beeches are the best trees." with a beech; (c) "Wild turkeys gobble loudly." with a turkey. Ask: "Which strip is a fact from the card for the collage?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E112: "A beech tree grows tall. Wild turkeys eat its nuts." Three strips read aloud, each with a picture: (a) "Beeches are the best trees." with a beech; (b) "Wild turkeys gobble loudly." with a turkey; (c) "Wild turkeys eat the nuts." with a turkey under a beech. Ask: "Which strip is a fact from the card for the collage?"
 
 **Topic b.** Say to each child, Tell me a fact from the card that you would draft for our collage.
 
@@ -51,13 +51,13 @@ Record a, b and F separately for all 30. Use shown, shown with help or not yet s
 
 - **a.** The songbird on its nest in the oak's branches. Watch for The oak alone in summer (J). The bird at a birdhouse far from the tree (D).
 
-- **b.** "Some birds build nests in the oak.". Watch for saying words about the oak alone, not the birds (J).
+- **b.** "Some birds build nests in the oak." "A songbird sits on its nest" also counts. Watch for saying words about the oak alone, not the birds (J).
 
 - **F.** Recognizes be, by as whole words in the order presented. Watch for Rebuilds by sound by sound. (S).
 
 ### Day 112
 
-- **a.** Strip (a), "Wild turkeys eat the nuts.". Watch for Strip (b), "Beeches are the best trees." (D). Strip (c), "Wild turkeys gobble loudly." (D).
+- **a.** Strip (c), "Wild turkeys eat the nuts.". Watch for Strip (a), "Beeches are the best trees." (D). Strip (b), "Wild turkeys gobble loudly." (D).
 
 - **b.** A fact the card gives, in the child's own words: Wild turkeys eat beech nuts, or A beech tree grows tall. Watch for Beeches are the best trees (D).
 

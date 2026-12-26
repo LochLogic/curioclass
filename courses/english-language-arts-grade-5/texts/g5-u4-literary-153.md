@@ -10,7 +10,7 @@ use: "Day 153 cold literary companion for 153c to e. Read all four parts indepen
 days: "153"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
@@ -72,3 +72,7 @@ Issue the two stories for 153c and d. Print the poem and scene on a separate pag
 - *The dry shelf*. 150 words, Flesch-Kincaid grade estimate 4.8.
 
 **Complexity.** The opening of *Where I start* puts the telling itself in focus. Readers reconstruct the sequence and assess the reliability of the remembered prediction. *The dry shelf* is chronological, with the value of the seeds implied by tags and Tess's careful actions. The jar's two lines imply separate times within a single image. The staged request is explicit. These short pieces permit independent transfer in the allotted time. Confirm high-band evidence against the independent read and full dated portfolio.
+
+## Sources
+
+- Original literary work by Curio Class. The characters and events are invented.

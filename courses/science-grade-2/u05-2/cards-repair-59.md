@@ -39,7 +39,7 @@ Read each exact stem from the key without showing answers. Prepare loose choices
 
 - a. Draw Pell Hollow with a pond between low hills. Its stream passes the right hill to the ocean. Show two arrows from the pond, one over the hill and one along the low way. A friend chose the high arrow. Arrows: high / low. Reasons: water runs downhill / water climbs hills / water stays level.
 - b. Show the keyed map with a lake and snowfield beside a poster listing favorite picnic spots by name only. Leave out directions and water locations on the poster. Read the full question from the key. Choices: map / poster.
-- c. Pip says heating and cooling always undo each other. Show a juice pop melting and freezing solid again beside batter cooked to a pancake and cooled, still a pancake. Records: pop / pancake. Evidence: solid again / still cooked after cooling / liquid when warm.
+- c. Pip says heating and cooling always undo each other. Say once, before the choice cards, "The pancake card is the batter record." Show a juice pop melting and freezing solid again beside batter cooked to a pancake and cooled, still a pancake. Records: pop / pancake. Evidence: solid again / still cooked after cooling / liquid when warm.
 - d. Show matched wind tests with a limit of 7 cm lost per run. Read the full question from the key. Choices: fence P (6, 6) / fence Q (3, 8).
 
 Cut out one copy of the final sheet per child. Keep the case sets separate. Give only the assigned retry and then each exit set in turn. Dotted letters mark evidence choices.
@@ -51,9 +51,9 @@ Cut out one copy of the final sheet per child. Keep the case sets separate. Give
 <p><b>g</b> Invented for practice, not scored. A boiled potato slice is soft. It cools on a plate and is still soft. Pip says cooling made it hard again. Touch yes or no: is Pip right?</p>
 <p><b>h</b> Invented for practice, not scored. A beach looks the same flat sand on Monday, Tuesday and Wednesday. A photo from last year shows a tall dune where the flat sand is now. Touch yes or no: did the beach change?</p>
 <p><b>i</b> Invented for practice, not scored. Two lids were tested for keeping water in a pot. Water lost in centimeters, first run then second run: lid A lost 1 then 5, and lid B lost 3 then 3. The limit is: lose at most 4 each run. Touch the lid that stays under the limit both times.</p>
-<p><b>a</b> Invented for practice, not scored. At Pell Hollow a stream flows from a pond between hills past the right hill into the ocean. A friend drew an arrow up the hill. Touch the arrow that fits the stream and the reason it fits.</p>
+<p><b>a</b> Invented for practice, not scored. At Pell Hollow there are hills, a pond, a stream and the ocean. A friend drew an arrow up the hill. Touch the arrow that fits the stream and the reason it fits.</p>
 <p><b>b</b> Invented for practice, not scored. Card 1 is a keyed map of a lake and a snowfield. The poster card is a poster of the lake's best picnic spots. Pip says use the poster because picnics are fun. Touch the card that tells where the water is.</p>
-<p><b>c</b> Invented for practice, not scored. Pip says heating and cooling always undo each other. A juice pop melts and freezes solid again. Batter cooks into a pancake and cools, still a pancake. Touch the record that proves Pip wrong and the evidence in it.</p>
+<p><b>c</b> Invented for practice, not scored. Pip says heating and cooling always undo each other. One record is a juice pop, warmed and then cooled. The other is batter, cooked and then cooled. Touch the record that proves Pip wrong and the evidence in it.</p>
 <p><b>d</b> Invented for practice, not scored. Two fences keep sand off a path. In matched wind tests, sand lost in centimeters, first run then second run: fence P lost 6 then 6, and fence Q lost 3 then 8. The limit is: lose at most 7 each run. Touch the fence that has a run over the limit.</p>
 </div>
 

@@ -15,11 +15,11 @@ credit: ours
 <path d="M35 100 q10 -10 20 0 t20 0 t20 0 M35 110 q10 -10 20 0 t20 0 t20 0 M130 68 h165 M130 98 h165 M130 128 h165" stroke-dasharray="0"/>
 <path d="M130 68 h165 M130 98 h165 M130 128 h165" stroke="white" stroke-width="5" stroke-dasharray="5 10"/>
 <circle cx="365" cy="100" r="12"/><path d="M433 105 l20 -18 20 18 M580 125 V49 l-7 16 7 -16 7 16 M548 90 h64"/>
-<path d="M25 181 v10 h128 v-10 M25 236 q10 -10 20 0 t20 0 t20 0 M193 236 h60" stroke-dasharray="0"/>
+<path d="M25 181 v10 h100 v-10 M25 236 q10 -10 20 0 t20 0 t20 0 M193 236 h60" stroke-dasharray="0"/>
 <path d="M193 236 h60" stroke="white" stroke-width="5" stroke-dasharray="5 10"/>
 <circle cx="439" cy="235" r="12"/><path d="M530 239 l20 -18 20 18"/>
 </g>
-<text x="572" y="36">N</text><text x="165" y="194">6 paces</text><text x="346" y="194" font-weight="bold">Key</text>
+<text x="572" y="36">N</text><text x="137" y="194">6 paces</text><text x="346" y="194" font-weight="bold">Key</text>
 <text x="95" y="244">pond</text><text x="260" y="244">bean rows</text><text x="460" y="244">well</text><text x="578" y="244">shed</text>
 </svg></div>
 
@@ -59,6 +59,7 @@ Dune Gate is a town in a desert region. Invented for practice. Made by Curio Cla
 <text x="50" y="200">7</text><text x="327" y="25">8</text><text x="241" y="148">9</text><text x="438" y="235">10</text><text x="371" y="301">11</text><text x="621" y="180">12</text></svg></div>
 
 <div style="font-size:18pt;line-height:1.85">
+A name may take two numbers.<br>
 Asia ___ &nbsp; Africa ___ &nbsp; North America ___<br>
 Australia ___ &nbsp; Europe ___ &nbsp; Antarctica ___<br>
 South America ___<br>

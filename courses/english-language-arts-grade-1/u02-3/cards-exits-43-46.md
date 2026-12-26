@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.3
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and teacher key, section 2.3
 
@@ -13,7 +14,7 @@ Teacher copy. Keep the key covered. Prepare plain line drawings or loose strips 
 
 Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X43v2** Reread the end of page 6 of the Chinese tale aloud, from "But they looked across". Show three pictures: a sad face, a loom, and a house. Say: "Point to the picture that shows how the people on the earth felt inside."
+**s02-X43v2** Reread the end of page 6 of the Chinese tale aloud, from "But they looked across". Show three pictures: a loom, a sad face, and a house. Say: "Point to the picture that shows how the people on the earth felt inside."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -23,7 +24,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Topic exit, 10 minutes. 30 private turns of 14 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X44v2** Hold up two pages and read a part of each. Quiet Sky, page 1: "The first small star blinks on, as bright as morning dew." The star article, page 3: "The stars are still up there." Say: "Tell one way the poem page is different from the star article page."
+**s02-X44v2** Hold up two pages and read a part of each. Quiet Sky, page 1: "The first small star blinks on, as bright as morning dew." The star article, page 3: "The stars are still up there." Say: "Tell one way the poem page is different from the star article page. Say what each page does."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -31,9 +32,9 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 ## Day 45
 
-Topic exit, 12 minutes. 30 private turns of 18 seconds, marks included. Before copying, draw Ben humming, napping, digging in sand and planting seeds in the four boxes. Cover the pictures until the child reads. Give the directions aloud without reading the lines about Ben.
+Topic exit, 12 minutes. 30 private turns of 18 seconds, marks included. Before copying, draw Ben napping, digging in sand, planting seeds and humming in the four boxes. Cover the pictures until the child reads. Give the directions aloud without reading the lines about Ben.
 
-**s02-X45** This card is invented for practice. The child reads this card: "Ben hums. Ben naps. Ben digs." Show four pictures out of order: Ben humming, Ben napping, Ben digging in sand, Ben planting seeds. Say: "Read the card. Point to the picture of what Ben does last."
+**s02-X45** This card is invented for practice. The child reads this card: "Ben hums. Ben naps. Ben digs." Show four pictures out of order: Ben napping, Ben digging in sand, Ben planting seeds, Ben humming. Say: "Read the card. Point to the picture of what Ben does last."
 
 Foundations exit, 5 minutes. Give out the separate half-sheet ticket. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 

@@ -10,10 +10,10 @@ credit: Curio Class original, CC BY 4.0. U9-01 U9-02 U9-03 U9-06 U9-08 U9-09 U9-
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**Q5** Delayed rules prompted a sit-in. Protest and a delegation helped secure regulations. Their pressure targeted the very delay officials resolved.
+**Q5** Officials delayed the rules, so the law could not be enforced and organizers protested. Officials then signed the rules. The protest kept pressure on the officials who were holding the rules back. Dates alone do not explain this. A child may add that a delegation also helped get the rules signed. The delegation is not a cause of the sit-in.
 
 Contrast: The dates prove causation. (F) The sit-in alone produced every later gain. (M)
 
-**Q6** Rights still needed enforcement. E changed voting protection by barring sex discrimination. Racist barriers remained. E shows why one protection could leave another barrier in place. F2 shows delayed rules made organizing necessary to put rights into practice.
+**Q6** A law did not make everyone follow it, and one law could leave out other barriers, so people kept working. Any two named sources count. For example, E changed voting because votes could not be denied because of sex. D shows unfair treatment at work remained, so women had to demand enforcement. Listing two details without explaining them does not meet the last two steps.
 
 Contrast: E concerns voting. F2 concerns protest. (G) One law guaranteed everyone equal access. (A)

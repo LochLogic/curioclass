@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 2.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Precut the four bottom cards. Shuffle and seal separately with the rows. Use adhesive.
+teacher_note: Precut the four bottom cards. Shuffle and seal separately with the rows. Use adhesive. Read the headings and cards only after every shelf answer is folded under.
 ---
 # Two rows
 

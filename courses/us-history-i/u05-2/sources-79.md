@@ -25,7 +25,7 @@ Gloss: *call out*, order into the army; *legally exempted*, excused by law.
 
 > The present seems to be the most propitious time since the commencement of the war ... to enter Maryland.
 
-Gloss: *propitious*, favourable. Printed copies differ on one word where the dots stand.
+Gloss: *propitious*, favorable. Printed copies differ on one word where the dots stand.
 
 **Source C. Ulysses S. Grant, Personal Memoirs, 1885, chapters 33 and 34, on the Vicksburg campaign of April and May
 1863.** Public domain. Written twenty-two years after the events, while Grant was dying, to support his family.

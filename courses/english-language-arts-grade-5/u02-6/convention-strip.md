@@ -9,23 +9,20 @@ teacher_note: Give during Editing after the unrelated practice. Collect the orig
 
 # Day 65 convention strip
 
-**Evidence**
+**Look back**
 
-The shelter kept notes dry. Drips and calls remained audible.
+Use Isa’s story. Mark each place you check.
 
-**Exact source quotation**
+- Part 1: the title, the first sentence, the guide’s arrival, the first pair of sounds, the bench and the bottle.
+- Part 2: the sentences about the stem.
 
-The notes stayed dry.
+**Lines to finish and edit**
 
-**Reference**
+**Line 1.** in ______________ with ______________ isa heard a steady ______________ quick ______________ and a sharp ______________.
 
-The last word of the title is spelled shelter.
+**Line 2.** ________ ______________ a ______________ struck a dry stem didnt it.
 
-**Ending to edit**
-
-yes lea after waiting we heard drips calls and wind didnt we.
-
-In Under the Sheltr the narrator says The notes stayed dry.
+**Line 3.** In ______________ Beneath the ______________ Isa says The stem gave a ______________ wooden knock.
 
 **Edit here**
 
@@ -33,16 +30,19 @@ ______________________________________________
 
 ______________________________________________
 
-1. Fix the capital letters.
-2. Set off yes.
-3. Set off the name spoken to.
-4. Mark where the opening phrase ends.
-5. Separate the things they heard.
-6. Set off the tag question.
-7. Mark the work's title.
-8. Check the title's spelling in the reference.
-9. Mark the exact words from the source.
-10. Add a conclusion that follows the evidence.
+______________________________________________
+
+1. Write the forest’s name in line 1. Fix that line’s capital letters.
+2. Did water make the knock? Start line 2 with yes or no and set that word off.
+3. Who pointed back at Isa’s bottle? Write that name in line 2 and set it off.
+4. Write the guide’s name in line 1. Mark where the opening phrase ends.
+5. Fill in the three sounds Isa heard. Separate them in line 1.
+6. What struck the dry stem? Fill line 2 and set off its tag question.
+7. Write the missing first word of the story’s title. Mark the whole title in line 3.
+8. Write the last word of the story’s title in line 3. Check each letter on its first page.
+9. Find Isa’s sentence about the stem. Fill line 3 and mark her exact words.
+10. Close with one sentence about the knock. Use two facts from Isa’s story.
+
 
 ______________________________________________________
 

@@ -33,7 +33,7 @@ Use only revised products. On day 26 children match counters to graph pictures a
 
 ## Row 5: the address strips
 
-Five strips in a mixed order (not the order of the rings), the same for every child, large print: **Ohio** | **Meadow Lane** | **United States** | **9** | **Clearwater**. The teacher touches and reads one strip at a time for each cue and rereads on request. Each child places number, street, town, state and country pictures on the strips. **Spoken:** "Name the number, the street, the town, the state and the country."
+Five strips in a mixed order (not the order of the rings), the same for every child, large print: **Ohio** | **Meadow Lane** | **United States** | **9** | **Clearwater**. The teacher touches and reads one strip at a time for each cue and rereads on request. Each child places number, street, town, state and country pictures on the strips. Have a picture of Ohio's outline ready for a child still learning the state's name; pointing to it while you say the name is shown with help. **Spoken:** "Name the number, the street, the town, the state and the country."
 
 ## Row 6: our own state and street
 

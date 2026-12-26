@@ -22,5 +22,5 @@ body.student {font-size:18pt;line-height:1.22}
 
 <style>@page {size:8.5in 5.5in;margin:.32in} body.student h1 {font-size:20pt;margin:.2em 0}</style>
 
-<div class="u5-panel"><p>What sum belongs beside 582?</p><div class="u5-row"><div class="u5-card" style="min-height:45px">582</div><div class="u5-card" style="min-height:45px">500 + 8 + 2</div><div class="u5-box" style="min-height:32px">New sum</div></div></div>
+<div class="u5-panel"><p>Write 582 in expanded form.</p><div class="u5-row"><div class="u5-card" style="min-height:45px">582</div><div class="u5-card" style="min-height:45px">500 + 8 + 2</div><div class="u5-box" style="min-height:32px">New sum</div></div></div>
 <div class="u5-panel"><p>What number belongs beside this sum?</p><div class="u5-row"><div class="u5-card" style="min-height:45px">4 + 900 + 30</div><div class="u5-box" style="min-height:32px">Numeral</div></div></div>

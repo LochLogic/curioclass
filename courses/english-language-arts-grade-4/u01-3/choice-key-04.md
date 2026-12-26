@@ -57,17 +57,22 @@ Wrong: Replace the first attempt with an adult answer. (x).
 
 ## s01-P13-2
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; February 3, stanza 1; February 10, stanzas 1 and 3; February 14, stanza 3
 
-Prompt: Read cabin, hotel, farmer, and handle silently. Check their spellings.
+Prompt: Find four words silently.
+1. In February 3, what never asked questions.
+2. In February 10, what the reading table stands by.
+3. In February 10, what was unfolding.
+4. In February 14, who chose the no-name box.
+Check their spellings.
 
-Answer: cab/in; ho/tel; far/mer; han/dle. Retrieve familiar patterns silently and compare complete spellings with the reference; no new check-word practice.
+Answer: mir/ror; win/dow; pa/per; wri/ter. Retrieve familiar patterns silently and compare complete spellings with the reference; no new check-word practice.
 
-Look for: cab/in; ho/tel; far/mer; han/dle. Retrieve familiar patterns silently and compare complete spellings with the reference; no new check-word practice.
+Look for: mir/ror; win/dow; pa/per; wri/ter. Retrieve familiar patterns silently and compare complete spellings with the reference; no new check-word practice.
 
-Samples: cab/in; ho/tel; far/mer; han/dle. Retrieve familiar patterns silently and compare complete spellings with the reference; no new check-word practice. | Replace hotel with house.
+Samples: mirror; window; paper; writer | Replace mirror with minor.
 
-Wrong: Replace hotel with house. (H).
+Wrong: Replace mirror with minor. (H).
 
 ## s01-P13-3
 

@@ -25,3 +25,13 @@ During the lively game, the classroom was a beehive.
 Faulty gloss: Insects had built a nest in the room.
 
 Circle the words that help you check the gloss.
+
+---
+
+## Card C
+
+A reader wrote just one word for the message of the stage scene.
+
+Draft theme: Curtains.
+
+Circle the draft if it gives only a topic.

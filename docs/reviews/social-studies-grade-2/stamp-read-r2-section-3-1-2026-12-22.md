@@ -1,0 +1,8 @@
+STATUS: PASS
+RIPPLE: none
+Changed: cards-changing-land and the day 31 exit card carry the new finger code, one for change, two for adapt, three for both. Read both pages whole with days 31 and 32.
+Holds: all four places agree, and day 43 uses the same code. No other signal in the section uses the old order.
+
+<!-- read-kind delta -->
+
+<!-- read-hashes {"section:social-studies-grade-2:3.1": {"courses/social-studies-grade-2/u03-1/blank-frame-strip-day-32.md": "fd00f8b78f0ae3f7", "courses/social-studies-grade-2/u03-1/blank-practice-explanation.md": "ec6c8ec57935b408", "courses/social-studies-grade-2/u03-1/cards-changing-land.md": "4b6fd142f286515f", "courses/social-studies-grade-2/u03-1/cards-communities-day-32.md": "86204e8ef848ccea", "courses/social-studies-grade-2/u03-1/cards-disasters-day-33.md": "7bead2ba349a85f1", "courses/social-studies-grade-2/u03-1/cards-exits-30-33.md": "8179e4bc6118a77f", "courses/social-studies-grade-2/u03-1/cards-hook-day-30.md": "613c868eb8df1187", "courses/social-studies-grade-2/u03-1/cards-place-cards.md": "27be924d00a9aa29", "courses/social-studies-grade-2/u03-1/cards-practice-day-30.md": "873b0daacaafbb8f", "courses/social-studies-grade-2/u03-1/cards-repairs-30-33.md": "8f2747078691f6c3", "courses/social-studies-grade-2/u03-1/cards-settlement-maps.md": "7bbeb35b07f4f228", "courses/social-studies-grade-2/u03-1/family.md": "7e7ed6d74e9eedec", "courses/social-studies-grade-2/u03-1/key-exits-30-33.md": "f6a0939c23d92b72", "courses/social-studies-grade-2/u03-1/opener.md": "945a6e3dfc5d2c5a", "courses/social-studies-grade-2/u03-1/record.md": "9afa10aa5a20987b", "docs/courses/social-studies-grade-2/u03-1.md": "638a4ea5dd393ee3"}} -->

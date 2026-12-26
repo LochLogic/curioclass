@@ -33,7 +33,7 @@ Marks 870 and 87 as the same amount. Error C. Treats the missing placeholder as 
 
 ### s05-X78
 
-582 = 500 + 80 + 2. Look for the three values adding to the target; accept a reordered exact expansion.
+582 = 500 + 80 + 2. Look for 500, 80 and 2, each once, in any order. Zero addends are fine. A true sum that splits 582 another way is not expanded form.
 
 5 + 8 + 2 Error D. Uses the digit face values. 500 + 8 + 2 Error D. Treats eight tens as eight ones.
 

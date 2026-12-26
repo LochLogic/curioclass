@@ -28,7 +28,7 @@ For entry points 1 and 2 offer “This is a ___. It is ___.” Add “It is abou
 
 ## Listen and respond
 
-Allow 45 seconds a turn. Hear three rotating pairs during practice except during individual checks. Everyone answers each exit in parallel pairs or independently on paper. Listen to a different pair per cue. A spoken exit also ends with a move every child shows at once, a drawing held up, a touch, a mime or a placement, and you scan all 30. Record only direct evidence. Keep linked responses private until everyone finishes. Return one contrast and a fresh try to everyone. If more than a third miss, teach it together. Otherwise coach a small group while others work alone.
+Allow 45 seconds a turn. Hear three rotating pairs during practice except during individual checks. Everyone answers each exit in parallel pairs or independently on paper. Listen to a different pair per cue. Where a spoken exit has a move every child can show, a drawing held up, a touch, a mime or a placement, all show it at once before any partner talk, and you scan all 30. Record only direct evidence. Keep linked responses private until everyone finishes. Return one contrast and a fresh try to everyone. If more than a third miss, teach it together. Otherwise coach a small group while others work alone.
 
 - A and B. If a detail takes over, show the whole. For an unsupported detail, replay the words and touch the evidence.
 - C and D. Trace a misplaced label back to its part. Contrast inside with beside on either side of a box.

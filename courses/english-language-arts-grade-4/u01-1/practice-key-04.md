@@ -31,17 +31,17 @@ Wrong: Ben insists Leila must help. (O).
 
 ## s01-P3-7
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; October 2, stanza 3; October 12, stanza 2; October 16, stanza 6
 
-Prompt: Read music and basket. Mark syllables. Check the spelling of notebook against the reference.
+Prompt: In October 2, find when Ben watches the doorstop. In October 12, find what the sleeves swallow. Mark the syllables in both words. Then check your spelling of the thing where Ben writes three questions in October 16.
 
-Answer: mu/sic begins with an open syllable; bas/ket uses closed syllables. Compare every letter in notebook and correct any mismatch.
+Answer: re/cess begins with an open syllable; fin/gers begins with a closed syllable. Compare every letter in notebook and correct any mismatch.
 
-Look for: mu/sic begins with an open syllable; bas/ket uses closed syllables. Compare every letter in notebook and correct any mismatch.
+Look for: re/cess begins with an open syllable; fin/gers begins with a closed syllable. Compare every letter in notebook and correct any mismatch.
 
-Samples: mu/sic begins with an open syllable; bas/ket uses closed syllables. Compare every letter in notebook and correct any mismatch. | mu has a short u; bas is an open syllable.
+Samples: re/cess; fin/gers; notebook | rec/ess, said with a short e; fing.
 
-Wrong: mu has a short u; bas is an open syllable. (H).
+Wrong: rec/ess, said with a short e; fing. (H).
 
 ## s01-P4-1
 

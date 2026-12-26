@@ -9,7 +9,7 @@ credit: ours
 
 Teacher only. Keep apart from packet-check1.md. Score each part once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part by name (map, grid, leaders, choice, claim), not a total. Spelling and handwriting are not scored. Read each answer for meaning.
 
-- Day 69 marking notes. Keep these explanations for feedback. Card 1: a landmark is a place people know and visit, here the old mill; a physical feature is made by nature. Card 2: the equator is the line around the middle of Earth; the prime meridian is the line that splits east from west; places near the equator get more direct sunlight than places near a pole.
+- Day 69 marking notes. Keep these explanations for feedback. Card 1: a historic landmark is a place remembered for its past, here the old mill; a physical feature is made by nature. Card 2: the equator is the line around the middle of Earth; the prime meridian is the line that splits east from west; places near the equator get more direct sunlight than places near a pole.
 - Day 70 read-aloud notes. Card 4: tax money is the money the town collects; a cost is what is paid or given up; a benefit is a good thing a choice gives.
 - Sources for E3 to E3c: U2H and U2R (town), U2A and U2D (state), U2A (country).
 
@@ -26,13 +26,13 @@ Collect every child's paper. Record any help separately. On day 71 return a circ
   - Answer: South. The arrow points to the left edge, so the right side of the page is south.
   - Wrong: East. (error x, right of the page taken as east; turn the card with the arrow)
 - **E1c** asks: About how many whole bars apart are the library and the school?
-  - Answer: About 3 bars.
+  - Answer: About 3 bars. The number alone is enough. About 3 blocks is right too.
   - Wrong: 3 steps. (error x, bars counted as footsteps; lay a paper strip along the bar)
 - **E1d** asks: Name one physical feature on the Wren Hollow Map.
   - Answer: Linden Creek, the wavy blue line. A feature that nature made.
   - Wrong: The school. (error x, a made thing named a physical feature)
-- **E1e** asks: Name one landmark on the Wren Hollow Map.
-  - Answer: The old mill, which the legend names a landmark.
+- **E1e** asks: Use the legend. Name the historic landmark on the Wren Hollow Map.
+  - Answer: The old mill, which the legend names a historic landmark: a place remembered for its past.
   - Wrong: The creek. (error x, a physical feature named a landmark)
 - **E2** asks: World Grid Card. A dot marks Mexico City, Mexico. Write its grid cell.
   - Answer: B2: the column letter first, then the row number.
@@ -46,17 +46,17 @@ Collect every child's paper. Record any help separately. On day 71 return a circ
 - **E2d** asks: World Warm Card. Which is warmer, dot K or dot L?
   - Answer: Dot K, the dot near the equator.
   - Wrong: L. (error x, warm and cold swapped)
-- **E2e** asks: World Warm Card. Write why that dot is warmer.
+- **E2e** asks: World Warm Card. Use sunlight to tell why that dot is warmer.
   - Answer: Places near the equator get more direct sunlight.
   - Wrong: It is near the pole and the sun is strong there. (error x, sunlight angle not used)
 - **E3** asks: Name one thing a town mayor or Select Board does for a town.
   - Answer: Any real town job: makes town policy, proposes the town budget or picks a town manager.
   - Wrong: They make laws for the whole country. (error x, level mixed up)
 - **E3b** asks: Name one thing a state governor does for a state.
-  - Answer: Leads the state executive branch and carries out the state laws.
+  - Answer: Any one real job of a governor for the state: carries out the state's laws, leads the state's executive branch, looks after state roads, or signs state bills into law. One job earns full credit. Leading the whole country or deciding court cases does not.
   - Wrong: The governor leads the country. (error x, level mixed up)
 - **E3c** asks: Name one thing the President does for the country.
-  - Answer: Leads the executive branch and carries out the country laws.
+  - Answer: Any one real job of the President for the country: carries out the country's laws, leads the executive branch, leads the armed forces, or signs bills into law. One job earns full credit. Making the laws or deciding court cases does not.
   - Wrong: The President decides every court case. (error x, executive and courts mixed)
 
 ## Day 70

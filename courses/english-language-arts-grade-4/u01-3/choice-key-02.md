@@ -117,14 +117,18 @@ Wrong: Face up matches the printed opening. (G).
 
 ## s01-P11-5
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; February 3, stanzas 3 and 6; February 10, title
 
-Prompt: Read farmer, handle, and remember by chunks. Check remember in a dictionary.
+Prompt: Find three words.
+1. In February 3, the part of the box Ben talks about first.
+2. In the last stanza of February 3, what Ben found easier to do with Dad's answer.
+3. In the title of February 10, the place it names.
+Read each by chunks. Check word 2 in a dictionary.
 
-Answer: far/mer; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle.
+Answer: han/dle; re/mem/ber; cor/ner. Blend all chunks, then check the full spelling. The r affects the vowel in corner; consonant-le forms the final chunk in handle.
 
-Look for: far/mer; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle.
+Look for: han/dle; re/mem/ber; cor/ner. Blend all chunks, then check the full spelling. The r affects the vowel in corner; consonant-le forms the final chunk in handle.
 
-Samples: far/mer; han/dle; re/mem/ber. Blend all chunks, then check the full spelling. The r affects the vowel; consonant-le forms the final chunk in handle. | Replace remember with member.
+Samples: han/dle; re/mem/ber; cor/ner | Replace remember with member.
 
 Wrong: Replace remember with member. (H).

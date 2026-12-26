@@ -15,8 +15,8 @@ Print one card for each child. These are the prompts for the day 75 items; the c
 - Write a sentence about the frog with drink in the past.
 - Write a sentence about the frog with watch in the past.
 - Write grow in the past, now and later: three sentences about one tadpole.
-- One stick is long. Write one sentence that compares two sticks.
-- An otter swims slowly. Write one sentence that compares how two otters swim, with slowly.
+- Two sticks are not the same length. Write one sentence with than that compares them.
+- Two otters do not swim at the same speed. Write one sentence with slowly and than that compares them.
 - Join two related ideas about a muskrat with because.
 - Write one simple, one compound and one complex sentence about a frog and a beetle.
 - Write the sentence your teacher reads aloud.

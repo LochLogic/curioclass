@@ -4,11 +4,11 @@ course: math-grade-1
 unit: C
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut the four slips apart and give each child only the slip for their group; a child with no open number or story gap gets slip 1. Keep slips closed until Transfer. Read each slip's words aloud to its group once; children do not read. Slip 4: say "Write the number one hundred six." No pieces on any slip. Teacher key at courses/math-grade-1/u07-4/key-147-150.md.
+teacher_note: Cut the four slips apart and give each child only the slip for their group; a child with no open number or story gap gets slip 1. Keep slips closed until Transfer. Read each slip's words aloud to its group once; children do not read. Slip 4: say "Write the number one hundred four." No pieces on any slip. Teacher key at courses/math-grade-1/u07-4/key-147-150.md.
 ---
 # Transfer slips, day 149
 
-<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; } .student h2, .student h2 + p { break-after: avoid; }</style>
 
 Invented for practice.
 

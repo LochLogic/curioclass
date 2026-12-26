@@ -33,25 +33,25 @@ credit: ours
 
 ### s05-M-units
 
-Nine tens and one ten compose a hundred; seven ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation.
+Nine tens and one ten compose a hundred; seven ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation. If the first response already shows the letter, record it once.
 
 Cycles the tens without forming a hundred. Error G. Cycles the tens without forming a hundred.
 
 ### s05-M-b-units
 
-Open a hundred into ten tens; remove one ten. Two ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation.
+Open a hundred into ten tens; remove one ten. Two ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation. If the first response already shows the letter, record it once.
 
 Wraps the tens to nine without removing a hundred. Error G. Wraps the tens to nine without removing a hundred.
 
 ### s05-M-c-units
 
-Add a hundred to four hundreds. Tens and ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation.
+Add a hundred to four hundreds. Tens and ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation. If the first response already shows the letter, record it once.
 
 Adds one one instead of one hundred. Error H. Adds one one instead of one hundred.
 
 ### s05-M-d-units
 
-Remove one of seven hundreds. Tens and ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation.
+Remove one of seven hundreds. Tens and ones stay. Reopen the numbered panel only after all four original answers are saved. Accept directed marks, words or a short dictated explanation. If the first response already shows the letter, record it once.
 
 Takes one one instead of a hundred. Error H. Takes one one instead of a hundred.
 
@@ -75,9 +75,9 @@ Names 641 larger but writes <. Error F. The response shows the named error. Assi
 
 ### s05-O-b-place
 
-Mark the tens on both sides. Mark the first differing place or all tied places. Record marks before discussion.
+Mark the tens on both sides. Mark the first place that differs, in both numbers. Record marks before discussion.
 
-Marks the ones as deciding. Looks past the first differing place.
+Marks the ones as deciding. Error O. Looks past the first differing place.
 
 ### s05-O-c
 
@@ -87,21 +87,21 @@ Names 739 larger but writes >. Error F. The response shows the named error. Assi
 
 ### s05-O-c-place
 
-Mark the ones on both sides. Mark the first differing place or all tied places. Record marks before discussion.
+Mark the ones on both sides. Mark the first place that differs, in both numbers. Record marks before discussion.
 
-Marks the hundreds as deciding. Marks a tied place as the one that decides.
+Marks the hundreds as deciding. Error O. Marks a tied place as the one that decides.
 
 ### s05-O-d
 
 =. Score the sign independently of the deciding-place mark.
 
-Writes > in the sign box. Misses that every place ties.
+Writes > in the sign box. Error O. Misses that every place ties.
 
 ### s05-O-d-place
 
 Mark all matching places. Mark the first differing place or all tied places. Record marks before discussion.
 
-Marks only the hundreds as matching. Stops before checking every place.
+Marks only the hundreds as matching. Error O. Stops before checking every place.
 
 ### s05-O-first
 
@@ -201,61 +201,61 @@ Draws six loose ones for the 6. Error B. Gives the tens digit face value in ones
 
 ### s05-N
 
-852. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+852. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 15 Error D. Adds the face values rather than building a numeral.
 
 ### s05-N-name-sum
 
-800 + 50 + 2. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+800 + 50 + 2. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums. A sum shows each nonzero digit value once, in any order. If the first response already shows the letter, record it once.
 
 8 + 5 + 2 Error D. Uses face values as addends.
 
 ### s05-N-silent-name
 
-Nine hundred four. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+Nine hundred four. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 Ninety-four Error C. Drops the empty tens place.
 
 ### s05-N-silent-sum
 
-900 + 4 or 900 + 0 + 4. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+900 + 4 or 900 + 0 + 4. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums. A sum shows each nonzero digit value once, in any order. If the first response already shows the letter, record it once.
 
 90 + 4 Error C. Drops the empty tens place.
 
 ### s05-N-end
 
-1000. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+1000. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 100 Error C. Drops a zero after identifying one thousand.
 
 ### s05-N-end-name
 
-One thousand. If the child misread the end tag, score the name against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the name as the true name of the child's own end-tag numeral. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+One thousand. If the child misread the end tag, score the name against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the name as the true name of the child's own end-tag numeral. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 One hundred thousand. Error B. Says a place word for each zero instead of reading the number.
 
 ### s05-N-end-sum
 
-1000; accept 1000 + 0 + 0 + 0 or any true sum of place values equal to 1000, such as 900 + 100. If the child misread the end tag, score the sum against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Score the sum as a true place-value sum of the child's own end-tag numeral. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+1000, or 1000 with zero addends, such as 1000 + 0 + 0 + 0. A sum that splits 1000 another way, such as 900 + 100, is not expanded form. If the child misread the end tag, score the sum against the child's own end-tag numeral, since s05-N-end scores the numeral. Read the cue aloud; leave any target numeral or expanded input silent. Look for each nonzero digit value of the child's own end-tag numeral once, in any order. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 1 + 0 + 0 + 0. Error D. Uses face values as addends.
 
 ### s05-N-sum-numeral
 
-769. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+769. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 22 Error D. Adds only the face values 7, 6 and 9.
 
 ### s05-N-sum-name
 
-Seven hundred sixty-nine. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+Seven hundred sixty-nine. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums. If the first response already shows the letter, record it once.
 
 Twenty-two Error D. Adds only the face values.
 
 ### s05-N-match
 
-Nine hundred four. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, and in names, and explicit zero addends in sums.
+Nine hundred four. Read the cue aloud; leave any target numeral or expanded input silent. Accept recognizable spelling, the word “and” in a number name, and explicit zero addends in sums.
 
 Ninety-four Error C. Drops the empty tens place.
 

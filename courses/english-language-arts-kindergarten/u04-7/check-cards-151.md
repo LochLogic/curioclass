@@ -4,6 +4,7 @@ course: english-language-arts-kindergarten
 unit: 4.7
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Check sheet, day 151 (C4)
 

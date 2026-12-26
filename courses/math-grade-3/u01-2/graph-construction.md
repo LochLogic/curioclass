@@ -17,11 +17,15 @@ teacher_note: Print separately for independent construction. Collect and date th
 | Puzzles | 10 |
 | Cards | 40 |
 
+Draw both graphs for the choices above. Give each a title.
+
 **Picture graph**
 
 Title ______________________________
 
-One mark shows five choices.
+One mark shows five choices. Label each row.
+
+My key _____________________________
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 116" role="img" aria-label="Blank picture grid with four rows" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <rect x="104" y="1" width="430" height="112" fill="none" stroke="#111"/>

@@ -26,13 +26,13 @@ Use Rossetti and November 12 before the pocket passage.
 |---|---|
 | simile; metaphor | ____________________ |
 | glad; delighted | ____________________ |
-| sad | ____________________ |
+| sadder; happier | ____________________ |
 
 Order glad and delighted from weaker to stronger happiness.
 
 My order: ____________________
 
-Choose glad's opposite: sad; delighted.
+Find the feeling word in line 7 of A Birthday. Choose its opposite: sadder; happier.
 
 My choice: ____________________
 

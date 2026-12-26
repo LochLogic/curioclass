@@ -1,6 +1,6 @@
 # The course-run kit
 
-KIT-VERSION: 20 (2026-12-15)
+KIT-VERSION: 21 (2026-12-22)
 
 The job templates, notes and rules that `scripts/coursegen.py` fills to write a course run's job queue, in the order of
 docs/COURSE-RUN.md (stages 5 and 6, with the retool and sweep rules of its sections 1 and 4). Built from the
@@ -11,7 +11,8 @@ it used.
 ## The retool rule
 
 - **The kit is frozen within a grade.** Templates, notes and rules do not change while a grade's jobs run, and no
-  lead run notes are added to prompts: if a rule is missing, the job is a faulty job, fixed after the grade.
+  lead run notes are added to prompts: if a rule is missing, the job is a faulty job, fixed after the grade. One exception (2026-12-24): lessons.txt, the
+  faults the final reads keep finding, is read live by every job and may change within a grade.
 - **Changes land only between grades** (and after a subject's first-grade probe, once, in a subject's first grade).
   Each change is logged in RETOOL.md with the date, the finding it answers (with the stage that found it and the stage
   that made it) and the new KIT-VERSION, which is bumped in this file. The remaining queue is then regenerated.
@@ -78,10 +79,11 @@ generation date.
 | continuity-fix | one fix per grade | |
 | sweep | a fault made earlier is fixed there, then looked for in every unused piece | FAULT FOUND_AT MADE_AT TEST SCOPE TOOL GATES |
 | text, text2 | ELA core texts and commissioned texts (optional, `--texts`) | UNIT UU |
+| voice | the kit 21 writing rules (plain sentences, steps, preparation, paper, marking, slack, look-back, hard-to-see rows), put into section, day and checks jobs as VOICE; `scripts/kit21.py` counts them | |
 | common, gate-line | shared rules (never-open list, no git, CSV safety, sources, cost, gate counts), ledger gate step | |
 
 Other tokens, set by the generator: COURSE, SUBJ (ledger name), SUBJWORD, DATE (today), KITVERSION, JOB (temp folder
-name), GATE (the course gate command, `scripts/gate.py --course <course>`, consolidation 4.G), COMMON, GATELINE, GRADENOTE and SUBJNOTE.
+name), GATE (the course gate command, `scripts/gate.py --course <course>`, consolidation 4.G), COMMON, VOICE, GATELINE, GRADENOTE and SUBJNOTE.
 Tokens are upper-case words in braces and are filled in one pass: no token can sit inside another word (the old
 UNIT-in-UNIT-PLAN.md bug) and an unknown token stops generation. Lower-case braces such as `{course}` in a brief's own
 wording are left alone.

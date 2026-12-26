@@ -10,7 +10,7 @@ teacher_note: Use during the day 75 audit. Give the component prompts separately
 
 Number the pages you select. Keep the pages with this sheet.
 
-| Page or file name | Location | Date |
+| Page or file name | Where I found the evidence | Date |
 |---|---|---|
 | ______________________ | ______________________ | __________ |
 | ______________________ | ______________________ | __________ |

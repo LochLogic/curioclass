@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Made-up Orchard Cold Store: Power failed; stored crates spoiled. A distant bakery lost its ingredient order from the store. The bakery's supplier quoted a higher cost.
+Made-up Orchard Cold Store: Power failed; stored crates spoiled. A distant bakery lost its ingredient order from the store. The bakery's supplier quoted a higher price.
 
 ## ours
 

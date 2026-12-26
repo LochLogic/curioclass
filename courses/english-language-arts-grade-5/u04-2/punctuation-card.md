@@ -8,11 +8,19 @@ teacher_note: Keep sealed until day 135 Punctuation. Give four minutes for the f
 ---
 # Punctuation check
 
-Add punctuation. We protect streams ponds and wetlands.
+Write one sentence. Use commas.
+
+The water table lists freshwater outside of ice and snow. Name its three sources.
 
 ____________________________________________________________
 
-Add commas. Yes Maya we can help. No we should not rinse the bucket here. It drains to the pond doesn't it?
+Answer Maya's two questions with Yes or No. Use Maya's name once.
+
+She asks if southern Nevada used less water as it grew.
+
+She asks if the farmer was sure of his supply.
+
+End with a tag question.
 
 ____________________________________________________________
 

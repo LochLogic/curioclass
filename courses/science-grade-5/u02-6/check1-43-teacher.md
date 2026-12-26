@@ -39,7 +39,7 @@ Meets: Dead leaves to decomposers to soil minerals to plant roots shows matter r
 
 Food carries sunlight-derived energy used for growth, repair, movement and warmth; food matter also builds and repairs bodies. Energy leaves as warmth rather than cycling from soil back to plants. No full new model is required.
 
-Components: food energy origin and uses | food matter for building and repair | outward warmth without energy cycling.
+Components: food energy first from sunlight, with any two uses: growth, repair, movement or warmth | food matter for building and repair | outward warmth without energy cycling.
 
 Meets: Food carries energy first from sunlight for growth, repair, movement and warmth. Its matter builds and repairs the animal. Energy leaves as warmth rather than cycling through soil. | Not yet: Soil returns the energy to plant food. (error N)
 

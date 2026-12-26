@@ -10,7 +10,7 @@ teacher_note: Teacher only. Keep away from student packets.
 
 Keep covered. Read the invented scenes and questions from the day in order. For the live turn use separate screens and give no hints. Allow equivalent responses, private signs or dictation in any language. Record shown, shown with help or not yet seen. Leave unseen work blank.
 
-**s04-X36** Thanks for tying up our plant. Instruction only. Accept a thanks sign and a drawing of the tie around the stem. Read before assembly.
+**s04-X36** Thanks for tying up our plant. Instruction only. Accept a thanks sign and a drawing of the tie around the stem or thanks for holding up the plant. Read before assembly.
 
 **s04-P36-X2** Want to play the ring game? Instruction only. Credit a question about joining the pictured game, including a question sign directed to the newcomer with the ribbon game. An object offer alone leaves play unclear.
 

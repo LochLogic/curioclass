@@ -97,7 +97,7 @@ On day 92 check the strips yourself first. The estimates below are examples. Jud
 
 **sC-90B2** 64 
 
-66 (error L). Reverses the ones.
+76 (error L). Reverses the ones.
 
 **sC-90B3** 94 
 
@@ -150,7 +150,7 @@ I borrowed. (error S). Names a step without showing equal value.
 
 10 ones (error A). Use A only if the child counts ten single ones.
 
-**sC-91W** 100 to 900 in order of hundreds, one through nine hundreds respectively. Zero tens and zero ones throughout. Check all nine labels separately against their numerals. Each needs the hundreds count and both empty places.
+**sC-91W** 7, 2, 4, 9, 1, 6, 8, 3, 5 hundreds in printed order, each with 0 tens and 0 ones. Check all nine labels separately against their numerals. Each needs the hundreds count and both empty places.
 
 400 as 4 ones (error B). Treats the hundreds digit as ones.
 
@@ -174,7 +174,7 @@ Forty-six (error C). Drops the empty tens place.
 
 77 (error x). Omits the tens term.
 
-**sC-91N5** 1000 Match the given form independently. Accept clear spelling, optional and, or zero terms in a place-value sum.
+**sC-91N5** 1000 The picture shows ten pieces of 100 cm. Accept the numeral with or without cm.
 
 100 (error C). Drops a zero.
 
@@ -182,7 +182,7 @@ Forty-six (error C). Drops the empty tens place.
 
 One hundred (error C). Reads the numeral without its last zero.
 
-**sC-91N7** 1000 or 1000 + 0 + 0 + 0 Use the numeral on the second roll card, independent of the previous answer. Accept clear spelling and optional zero terms.
+**sC-91N7** 1000 + 0 + 0 + 0 Use the numeral on the second roll card, independent of the previous answer. Look for the value in all four places, with the three zero places shown. The numeral 1000 alone copies the card and leaves this open.
 
 1 + 0 + 0 + 0 (error D). Uses the digit faces.
 
@@ -198,7 +198,7 @@ Tens first (error E). Uses a lower place too early.
 
 &lt; (error F). Reverses the sign after identifying the larger amount.
 
-**sC-91RB** Tens, 8 is greater than 7. Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.
+**sC-91RB** Both have 6 hundreds. Then 8 tens is greater than 7 tens. Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.
 
 Hundreds only (error x). Matching hundreds do not settle this pair.
 
@@ -214,7 +214,7 @@ Hundreds only (error x). Matching hundreds do not settle this pair.
 
 &gt; (error F). Reverses the sign after identifying the larger amount.
 
-**sC-91RD** Ones, 3 is less than 7. Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.
+**sC-91RD** Both have 9 hundreds and 2 tens. Then 3 ones is less than 7 ones. Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.
 
 Hundreds only (error x). Matching hundreds do not settle this pair.
 

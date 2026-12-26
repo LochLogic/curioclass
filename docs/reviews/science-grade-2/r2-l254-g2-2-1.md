@@ -1,0 +1,17 @@
+STATUS: PASS
+Line: delta section:science-grade-2:2.1
+RIPPLE: yes: day 11 At home (d011.md:84) still has the older question
+
+## What I checked
+
+E11: the "looked the same" clause is gone and only the last picture has the hollow. E14: the caption is gone, and the two drawings show sharp ledge and rounded slope. Item, card, key and plan agree; the key takes either drawing.
+
+| file:line | FIRM or SOFT | issue | exact words that mend it |
+|---|---|---|---|
+| courses/science-grade-2/u02-1/d011.md:84 | SOFT | day 11 At home has the parent ask "which picture shows a change", not the new stem, and names the drawing after the question. Day 11 is outside this list. | Draw three ground pictures marked Monday, Friday and one month later, only the last with a hollow. Do not say what they show. Your child does [[s02-X11]], alone. |
+
+<!-- read-hashes {"section:science-grade-2:2.1": {"courses/science-grade-2/u02-1/cards-exits-11-15.md": "044e2abde2970461", "courses/science-grade-2/u02-1/change-chart.md": "38691a0413b42a9e", "courses/science-grade-2/u02-1/family.md": "ec63fbf4e11ff841", "courses/science-grade-2/u02-1/fast-cards-day12.md": "b256536d13b0e15c", "courses/science-grade-2/u02-1/key-cards-exits-11-15.md": "d971693aa353060c", "courses/science-grade-2/u02-1/key-fast-cards-day12.md": "761de00fefd6342c", "courses/science-grade-2/u02-1/key-marsh-hill-day13.md": "41b8fc7cb82fcc5f", "courses/science-grade-2/u02-1/key-path-cards-day15.md": "1ef743db47f23858", "courses/science-grade-2/u02-1/key-slow-cards-day14.md": "140faedeb856e603", "courses/science-grade-2/u02-1/marsh-hill-day13.md": "d56d6e5af4bdd84c", "courses/science-grade-2/u02-1/opener.md": "1bf6db85d911380b", "courses/science-grade-2/u02-1/path-cards-day15.md": "970721f0867daff0", "courses/science-grade-2/u02-1/pictures-day11.md": "b048d8d26dbc8122", "courses/science-grade-2/u02-1/record.md": "66d3d4c4d6926868", "courses/science-grade-2/u02-1/retrieval-cards-day11.md": "b650092001d3de45", "courses/science-grade-2/u02-1/slow-cards-day14.md": "ef51adedae60702c", "docs/courses/science-grade-2/u02-1.md": "cd21d8944a1533d2"}} -->
+<!-- read-kind delta -->
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:science-grade-2:2.1": {"courses/science-grade-2/u02-1/cards-exits-11-15.md": "044e2abde2970461", "courses/science-grade-2/u02-1/change-chart.md": "38691a0413b42a9e", "courses/science-grade-2/u02-1/family.md": "ec63fbf4e11ff841", "courses/science-grade-2/u02-1/fast-cards-day12.md": "b256536d13b0e15c", "courses/science-grade-2/u02-1/key-cards-exits-11-15.md": "d971693aa353060c", "courses/science-grade-2/u02-1/key-fast-cards-day12.md": "761de00fefd6342c", "courses/science-grade-2/u02-1/key-marsh-hill-day13.md": "41b8fc7cb82fcc5f", "courses/science-grade-2/u02-1/key-path-cards-day15.md": "1ef743db47f23858", "courses/science-grade-2/u02-1/key-slow-cards-day14.md": "140faedeb856e603", "courses/science-grade-2/u02-1/marsh-hill-day13.md": "d56d6e5af4bdd84c", "courses/science-grade-2/u02-1/opener.md": "1bf6db85d911380b", "courses/science-grade-2/u02-1/path-cards-day15.md": "970721f0867daff0", "courses/science-grade-2/u02-1/pictures-day11.md": "b048d8d26dbc8122", "courses/science-grade-2/u02-1/record.md": "66d3d4c4d6926868", "courses/science-grade-2/u02-1/retrieval-cards-day11.md": "b650092001d3de45", "courses/science-grade-2/u02-1/slow-cards-day14.md": "ef51adedae60702c", "docs/courses/science-grade-2/u02-1.md": "cd21d8944a1533d2"}} -->

@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: C
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Day 78 retry cards (made up for practice)
 

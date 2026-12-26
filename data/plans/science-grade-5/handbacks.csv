@@ -365,3 +365,4 @@ from_day,to_day,what,where,minutes,error,note
 2,3,s01-P2-1 s01-P2-2,Warm-up,0,,Return the individual practice page with its Exit box. Keep it in the evidence folder.
 3,4,s01-P3-1 s01-P3-2 s01-P3-3,Warm-up,0,,Return the individual practice page with its Exit box. Keep it in the evidence folder.
 118,120,c5-E118-all c5-E118-fresh c5-E118-inset c5-E118-limit,own,5,,One independent graph move before the two day 119 moves.
+89,90,s05-P89-change,warm-up,0,,Return retained notes with folder; no added conference or score.

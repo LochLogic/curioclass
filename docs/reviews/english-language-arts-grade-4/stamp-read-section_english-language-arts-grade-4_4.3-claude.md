@@ -1,0 +1,16 @@
+STATUS: PASS
+Line: delta section:english-language-arts-grade-4:4.3
+RIPPLE: yes (day 132 looked at and already aligned; ledger.csv row for s04-X132 stale)
+
+The section plan changed in four places: the X132 reserved selection (now installment 10 from "Inside the tin" through "Questions", with a new prompt "Briefly summarize the problem with the note and Maya's decision. Leave out opinions." and a fuller key), the matching row of the exit table, the Skills 132 teacher key (review sentences "The trail was visible through the mist" and "Our school held an audition for a play"), and the Day 132 outline (whole held episode at the exit, same 37 words for all five observed readers, partners read twice alone, 4 x 45 s then 1 min to file). The parent diff (s04.md row 132) now matches the section's X132 text and items.csv. The new key matches items.csv, wrongs.csv and the 33 and 37 word counts check out. Minutes add up: exit 2 + 3, observed readings 6 + 4 (4 x 45 s + 1 min), 7-min preparation block 2 + 4 + 1. One FIRM: the Day 132 "Reading release" line and the 7-min preparation line still said to give only the last paragraph at the exit and to finish the held prose afterward, contradicting the new X132 and the Day 132 outline in the same file. Fixed. unitplan check and daycheck u04-3 are clean after the fix.
+
+| File:line | Severity | What | Fix |
+|---|---|---|---|
+| docs/courses/english-language-arts-grade-4/u04-3.md:283 | FIRM | Reading release said "Give just the last paragraph at the exit. Finish the held prose in order during Skills", against X132 (whole episode, line 56) and the Day 132 exit line (289) | FIXED: now gives the whole held episode "Inside the tin" through "Questions" at the exit, two minutes to read and three to write, nothing held back |
+| docs/courses/english-language-arts-grade-4/u04-3.md:293 | FIRM | "while finishing the held prose" in the 7-min block, but the held prose is now read at the exit | FIXED: "while rereading the held episode" |
+
+For the layer above: none.
+Data fixes for the lead: data/plans/english-language-arts-grade-4/ledger.csv line 1122 (u04-3, day 132 case) still says "Installment 10 ending, apart from its rehearsed summary: Maya found a second date..."; it should say the new selection "from Inside the tin through Questions, first released at this exit". Also courses/english-language-arts-grade-4/texts/g4-u4-01.md Reading notes still say "Give just the final paragraph at the exit" for installment 10 (a general note; installment 10 is now an exception).
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-4:4.3": {"courses/english-language-arts-grade-4/u04-3/discussion-cards.md": "1a1d5d1a5d0e2259", "courses/english-language-arts-grade-4/u04-3/meaning-cards.md": "28629a607021fc1b", "courses/english-language-arts-grade-4/u04-3/opener.md": "2a43d23cc5d08c65", "courses/english-language-arts-grade-4/u04-3/pattern-134-key.md": "63750c5bd46c3fc7", "courses/english-language-arts-grade-4/u04-3/pattern-134.md": "4ebe1fa9d5740779", "courses/english-language-arts-grade-4/u04-3/pattern-135-key.md": "e813edf89c8718f2", "courses/english-language-arts-grade-4/u04-3/pattern-135.md": "6ceb1191f23c923e", "courses/english-language-arts-grade-4/u04-3/two-dates.md": "f00f39c9d67172a8", "docs/courses/english-language-arts-grade-4/u04-3.md": "8c14685a1f182af7"}} -->

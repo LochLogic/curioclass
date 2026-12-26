@@ -1,5 +1,5 @@
 ---
-piece: assessment
+piece: opener
 course: social-studies-grade-5
 unit: 3.1
 stretch: 3
@@ -16,15 +16,11 @@ Keys are in key-u3.md. Do not print keys on the reverse.
 
 Made-up archive club: Was refusing an unfair rule justified?
 
+The first question is in the covered Exit box on the student page. The half slip holds the second one only.
+
 ## Day 27 half slip
 
 Name: __________________
-
-Write one supporting question about an idea people could interpret differently.
-
-________________________________________________
-
-________________________________________________
 
 Explain how your question could help another reader.
 
@@ -54,15 +50,11 @@ Panel A: War ended in 1763. Britain still owed debts and paid defense costs.
 
 Panel B: The Proclamation reserved western lands for Native nations. It restricted settlement and private land purchases.
 
+The first question is in the covered Exit box on the student page. The half slip holds the second one only.
+
 ## Day 29 half slip
 
 Name: __________________
-
-Explain why Britain sought revenue after the war.
-
-________________________________________________
-
-________________________________________________
 
 Explain why Britain restricted western settlement.
 

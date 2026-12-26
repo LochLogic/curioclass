@@ -8,6 +8,10 @@ teacher_note: Print two half slips per sheet. Issue this response space only wit
 ---
 # Day 114 exit ticket
 
+Passage sheet 01:70 and 05:32 and 62 (sentences 1 to 4).
+
+Put all three records under your headings. You may use names.
+
 How could two headings group what these records show?
 
 | Heading ____________________ | Heading ____________________ |

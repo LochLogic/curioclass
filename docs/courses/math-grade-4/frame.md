@@ -148,7 +148,7 @@ and 6 have no angle-measure standard. Grade 6 uses reflections across coordinate
 
 | Check | After unit | Check days | Respond days | What it checks |
 |---|---|---|---|---|
-| Check 1 | 4 | 1 | 1 | Selected samples: 4.OA.B.4; 4.NF.A.1; 4.NF.A.2; 4.NF.B.3b; 4.NF.B.4b; 4.NF.C.5; 4.NF.C.7. New error-repair cases on earlier fraction strips and lengths; no repeat of unit 4 representation completion. Other coverage stays in unit records |
+| Check 1 | 4 | 1 | 1 | Selected samples: 4.OA.B.4; 4.NF.A.1; 4.NF.A.2; 4.NF.B.3b; 4.NF.B.4b; 4.NF.C.5; 4.NF.C.7. New cases on earlier fraction strips and lengths; no repeat of unit 4 representation completion. Other coverage stays in unit records |
 | Check 2 | 7 | 1 | 1 | Selected samples: 4.NBT.A.2; 4.NBT.A.3; 4.NBT.B.4; 4.NBT.B.5; 4.OA.A.2; 4.MD.A.1. New missing-information case file on earlier place-value and measurement contexts, not the recent unit 7 pattern/product form |
 | Year review, part 1 | 9 | 3 | 0 | The first 3 of the 7 review days from the base text's unit 9 (fractions, whole-number operations, multiplication and division problems), before check 3, so that check 3 falls in week 31 and ELA's year-end check holds week 32 alone (docs/courses/CALENDAR.md, the stagger rule) |
 | Check 3 | 9 | 2 | 2 | Day 153: 4.NF.A.1; 4.NF.A.2; 4.NF.B.3c; 4.NF.B.4b; 4.NF.C.6; 4.NF.C.7; 4.NBT.B.4, including a direct independent algorithm station. Day 154: 4.NBT.B.5; 4.NBT.B.6; 4.OA.A.3; 4.MD.A.3. New project-record cases; carry days 145 to 148 geometry records unchanged without new scores or repeated performances |

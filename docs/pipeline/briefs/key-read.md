@@ -70,7 +70,8 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
    - **Items that score earlier work:** solve every item they score in this run first. Then write what finished work
      must show for full credit, and where each part is found. Never call your answers a real student's work. If you
      can't see something an item scores or needs, use `--unsolved`.
-   - As you solve, note any second right answer, unclear words, an answer given away, two questions in one, a missing
+   - As you solve, note any second right answer, unclear words, an answer given away (the child can copy the answer to that same question; a model or
+     definition in view on a daily check with a new example is a small point), two questions in one, a missing
      fact or sheet, a sentence too long for the grade, or a picture that does not match.
 
 ## Part 2: reveal, compare and report
@@ -128,7 +129,7 @@ words in a `--directions` file, word for word, never with an answer or how it is
 Run one simple command at a time. If a command is denied, stop and report it. Never run git, start another agent or
 work around a blocked command.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
 
 Your last message, under 200 words: the run, exactly what `close` printed, how many items you solved, exposed or left
 unsolved, each fault (blocking or small) with your suggested change, and what you did not check.

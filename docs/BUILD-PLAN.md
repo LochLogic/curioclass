@@ -1,5 +1,7 @@
 # Build plan: the bench, one fresh agent at a time
 
+> **Record, not current (2026-12-21):** the old tool build waves; the catalog is a parts bin (DESK-ANSWERS 2026-12-09) and tool order is ROADMAP Track 1. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Agreed with Cory 2026-10-25. 532 concepts are on the bench. They get built in waves, each tool by its own fresh
 agents, so nothing drifts over a long run and the 300th tool gets the same care as the first.
 

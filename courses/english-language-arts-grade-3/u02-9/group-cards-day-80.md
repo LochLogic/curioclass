@@ -20,7 +20,7 @@ Display each sort without names. Use the letter on the private note. Give childr
 
 **c1-P80-3v2.** Latona at the Pool: "The sun beat down on the stones." Ask: Write what it means and what it does not mean.
 
-**c1-P80-4v2.** The frog book, page 12, read aloud: "A female lays her eggs on a leaf." "About two weeks later, the eggs hatch." "Then they drop from the leaf into the stream." Ask: Write the order with first, next and last.
+**c1-P80-4v2.** The frog book, page 12, read aloud: "A female lays her eggs on a leaf that hangs over a stream." "About two weeks later, the eggs hatch." "Then they drop from the leaf into the stream below." Ask: Write the order with first, next and last.
 
 **c1-P80-5v2.** The frog book, the contents and the index on page 19. Ask: Which heading and which pages tell about toads?
 

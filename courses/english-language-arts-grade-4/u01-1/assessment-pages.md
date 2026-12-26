@@ -50,7 +50,7 @@ What does Ben ask in A Whole Afternoon? Cite a detail from the entry.
 
 __________________________________________________
 
-What does that request in A Whole Afternoon suggest about Ben's confidence? Use both entries.
+What does that request in A Whole Afternoon suggest about Ben's confidence? Use The Tray and A Whole Afternoon.
 
 __________________________________________________
 

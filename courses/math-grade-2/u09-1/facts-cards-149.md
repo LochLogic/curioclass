@@ -28,6 +28,6 @@ body.student {font-size:18pt;line-height:1.15}
 <div class="pair"><!-- item s09-P149-3 -->
 <section class="task"><p>Find 2 + 6.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P149-4 -->
 <section class="task"><p>Find 14 − 4.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P149-5 -->
-<section class="task"><p>Find 5 + 4.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P149-6 -->
+<section class="task"><p>Find 3 + 5.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P149-6 -->
 <section class="task"><p>Find 12 − 2.</p><div class="box" style="min-height:1.25em"></div></section></div>
 </div>

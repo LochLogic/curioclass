@@ -20,7 +20,7 @@ Shown: Traces the complete joins and marks the outside edge contacts.
 
 Not yet seen: Marks only the rim as the whole cover.
 
-- Error E. Draws a wider last column and calls its cells matching squares. Changes tile size.
+- Error E. Draws extra lines through one row and calls all the pieces matching squares. Changes tile size.
 - Error F. Marks only the outside squares as covering the panel. Omits the middle.
 ### s08-X142
 

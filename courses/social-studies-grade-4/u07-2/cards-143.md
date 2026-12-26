@@ -10,13 +10,13 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## JA-T
 
-After California's 1920 land restrictions, many Japanese immigrants entered urban gardening.
+A 1920 California law barred Japanese immigrants from owning or leasing land. Many then left farm work for city gardening.
 
 Source: Japanese American National Museum.
 
 ## IN-T
 
-In 1942, the government forced Japanese Americans into confinement. Citizens were among those denied freedom.
+In 1942, government forced Japanese Americans into confinement. Citizens were among those denied freedom.
 
 Source: National Archives.
 

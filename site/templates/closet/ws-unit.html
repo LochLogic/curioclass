@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {% from "macros.html" import crumbs %}
-{% block title %}{{ d.label }} worksheets: {{ rows | length }} printable sheets · Curio Class{% endblock %}
-{% block description %}{{ rows | length }} printable {{ d.label }} worksheets in teaching order, each with an answer key: {{ rows[:4] | map(attribute='title') | join(', ') }} and more.{% endblock %}
+{% block title %}{{ d.label }} worksheets{% if ready %}: {{ ready }} ready to print{% endif %} · Curio Class{% endblock %}
+{% block description %}{{ d.label }} worksheets in teaching order, each with an answer key{% if ready %}, {{ ready }} ready to print{% endif %}: {{ rows[:4] | map(attribute='title') | join(', ') }} and more.{% endblock %}
 {% block main %}
 <div class="wrap">
   {{ crumbs([('Supply Closet', '/closet/'), ('Worksheets', '/closet/worksheets/'), (d.label, None)]) }}
   <div class="page-head">
     <h1>{{ d.label }} worksheets</h1>
-    <p>{{ rows | length }} sheets for the year, in teaching order. {% if ready %}<b>{{ ready }} ready to print</b>; the rest are planned and arrive in build waves.{% else %}All planned; they arrive in build waves.{% endif %} Every sheet comes with an answer key and a teacher page.</p>
+    <p>A year of sheets in teaching order: {% if ready %}<b>{{ ready }} ready to print</b>{% if rows | length > ready %}, {{ rows | length - ready }} planned{% endif %}{% else %}{{ rows | length }} planned{% endif %}. Every sheet comes with an answer key and a teacher page.</p>
   </div>
   {% for g in groups %}
   <section class="ws-module">

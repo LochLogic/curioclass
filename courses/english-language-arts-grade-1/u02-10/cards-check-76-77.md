@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: C
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Days 76 and 77 check cards (teacher only, unseen until the day)
 

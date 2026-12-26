@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.3
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 126 to 128
 
@@ -15,7 +16,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 126 (s04-X126v2).** Read aloud twice the chorus of The Garden Refrain (06-b). Show two picture cards: children planting flowers one after another in a row; one child sitting still beside a bare pot. Say: "Mark the picture that fits the chorus."
+- **Day 126 (s04-X126v2).** Read aloud twice the chorus of The Garden Refrain (06-b). Show two picture cards: one child sitting still beside a bare pot; children planting flowers one after another in a row. Say: "Mark the picture that fits the chorus."
 - **Day 126 (s04-X126bv2).** Same chorus. Say: "Say what the repeated words plant a flower add."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -42,7 +43,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Two rounds of 30 × 12 seconds, including marks. Allow 16 minutes for Topic including reading and response.
 
-- **Day 128 (s04-X128v2).** Reread aloud twice the end of each telling. Show two pictures: the ant shutting her door; the grasshopper wrapping her wings. Say: "Mark what changes at the end of the second telling."
+- **Day 128 (s04-X128v2).** Reread aloud twice the end of each telling. Show two pictures: the grasshopper wrapping her wings; the ant shutting her door. Say: "Mark what changes at the end of the second telling."
 - **Day 128 (s04-X128bv2).** Same endings. Say: "Say what the ant does at the end of the second telling."
 - **Day 128 (s04-X128cv2).** Reread aloud twice the jaguar's words in the hummingbird tale, paragraph 5. Say: "Read the jaguar's line in the voice the jaguar would use."
 

@@ -14,7 +14,7 @@ Say “We made up these people and places for practice.” Read or sign every la
 
 needs.md and helpers.md
 
-Give a loose audio player, scale, barcode scanner and doorbell camera for each scene.
+Give the four loose pictures for each scene. Name them “scanner, camera, scale, player.”
 
 - “A resident wants to see outside without opening the door.” “Place a helper beside this picture. (Door)”
 - “A pupil wants to hear a recorded story at the listening table.” “Place a helper beside this picture. (Listening table)”
@@ -26,4 +26,4 @@ journey.md and strip.md
 
 pairs.md
 
-After placements are secure, let the child choose any one of the three pictures. “Say who uses the device for what in this picture.” Offer “The ___ uses it to ___.”
+After placements are secure, let the child choose any one of the three pictures. “Say who uses the device for what in this picture.” Offer “The ___ uses it to ___.” If asked, name what is drawn: a person on the screen, a bird, a jar.

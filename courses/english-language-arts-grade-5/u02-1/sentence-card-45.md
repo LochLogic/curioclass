@@ -6,8 +6,8 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Open after the isolated read. Record connected reading and strategy separately.
 ---
-# Private sentence card 45
+# Sentence card 45
 
-The biographer described the scientist’s life.
+The microbiologist examined the tiny cells.
 
-The class was reconstructing its model.
+Deconstruction of the stage took hours.

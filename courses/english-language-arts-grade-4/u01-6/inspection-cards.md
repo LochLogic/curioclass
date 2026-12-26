@@ -12,8 +12,8 @@ teacher_note: Print only the current day. Keep the inspection answer key separat
 
 Name: ____________________    Date: ____________________
 
-Opening: These choices matter.
-Mark the missing information: subject or lunch menu.
+This opening is about paragraph 1 of the Williams profile: These choices matter.
+It does not name its subject. Mark the missing subject: medicine and writing, or music and sailing.
 
 Response: ________________________________________
 
@@ -36,12 +36,13 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-Which word identifies a poem feature precisely: thing or stanza?
+Omar's card in January 6 has a long ____ that narrows into a short one.
+Which word fits and names a poem feature precisely: thing, line or stanza?
 
 Response: ________________________________________
 
-The rain stopped because my notebook is blue.
-Cross out the link that falsely claims a cause.
+The poems slid out because Omar's bag was open.
+Check December 2. Cross out the link that falsely claims a cause.
 
 Response: ________________________________________
 
@@ -49,8 +50,9 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-Body topic: Poem features.
-Detail: My sandwich has cheese.
-Cross out the misplaced detail.
+Body topic: How XXII looks on the page.
+Detail 1: Compound words are divided between lines.
+Detail 2: Williams was born in Rutherford.
+Check paragraphs 1 and 3 of the Williams profile. Cross out the misplaced detail.
 
 Response: ________________________________________

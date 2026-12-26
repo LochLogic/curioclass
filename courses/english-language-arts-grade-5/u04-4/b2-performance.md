@@ -4,6 +4,7 @@ course: english-language-arts-grade-5
 unit: 4.4
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # A Penny of Light performance
 

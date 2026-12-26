@@ -1,0 +1,54 @@
+diff --git a/courses/english-language-arts-grade-5/u04-1/device-turn-log.md b/courses/english-language-arts-grade-5/u04-1/device-turn-log.md
+index a4c18cabd..f539b4554 100644
+--- a/courses/english-language-arts-grade-5/u04-1/device-turn-log.md
++++ b/courses/english-language-arts-grade-5/u04-1/device-turn-log.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 4.1
+ version: draft, not yet taught
+diff --git a/courses/english-language-arts-grade-5/u04-2/punctuation-card.md b/courses/english-language-arts-grade-5/u04-2/punctuation-card.md
+index 8c6597134..859b7e1f9 100644
+--- a/courses/english-language-arts-grade-5/u04-2/punctuation-card.md
++++ b/courses/english-language-arts-grade-5/u04-2/punctuation-card.md
+@@ -19,3 +19,5 @@ ____________________________________________________________
+ ____________________________________________________________
+ 
+ ____________________________________________________________
++
++<!-- keyread: choices s04-A135D -->
+diff --git a/courses/english-language-arts-grade-5/u04-2/recording-roster.md b/courses/english-language-arts-grade-5/u04-2/recording-roster.md
+index 96a2eb325..01f15ea45 100644
+--- a/courses/english-language-arts-grade-5/u04-2/recording-roster.md
++++ b/courses/english-language-arts-grade-5/u04-2/recording-roster.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 4.2
+ version: draft, not yet taught
+diff --git a/courses/english-language-arts-grade-5/u04-4/b1-performance.md b/courses/english-language-arts-grade-5/u04-4/b1-performance.md
+index ef8760226..c6bdd2b55 100644
+--- a/courses/english-language-arts-grade-5/u04-4/b1-performance.md
++++ b/courses/english-language-arts-grade-5/u04-4/b1-performance.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 4.4
+ version: draft, not yet taught
+diff --git a/courses/english-language-arts-grade-5/u04-4/b2-performance.md b/courses/english-language-arts-grade-5/u04-4/b2-performance.md
+index d89513ac6..b2f32879e 100644
+--- a/courses/english-language-arts-grade-5/u04-4/b2-performance.md
++++ b/courses/english-language-arts-grade-5/u04-4/b2-performance.md
+@@ -1,5 +1,6 @@
+ ---
+ piece: story
++audience: teacher
+ course: english-language-arts-grade-5
+ unit: 4.4
+ version: draft, not yet taught

@@ -8,9 +8,9 @@ teacher_note: Curio Class rendering. Issue only to the assigned group after clos
 ---
 # Retry E
 
-Convention records show organizers' demands. They cannot alone establish what officials later enforced. Historians need records of actions as well as demands.
+By Curio Class. Black organizers met at conventions. Their records list the laws they wanted. What officials did next is often in other papers, such as laws and court records. A reader who stops at the convention records learns only half the story.
 
-Summarize this historian's central claim.
+In your own words, summarize the writer's central claim.
 
 ____________________________________________
 
