@@ -11,7 +11,7 @@ credit: ours
 
 Civilian, B and job card by Curio Class, 2026, invented for practice.
 
-Compare three routes to one skilled job using time, pay, obligations, possible deployment and credential transfer.
+Compare three routes to one skilled job. Start with a pay-only chart. Then compare all terms.
 
 Equipment supply work • A is an Army unit supply specialist (92Y). Separate federal records illustrate the route. Terms vary by contract.
 
@@ -22,11 +22,9 @@ Equipment supply work • A is an Army unit supply specialist (92Y). Separate fe
 
 Invented alternatives • Civilian program 11 months, $17 hourly after, no service or deployment. B includes 12 months of training in three active years plus five reserve years. Deployment possible. Active pay $2,470 monthly. School accepts the civilian certificate and reviews B individually. Paid hours unknown.
 
-Turn 5. Name a helpful condition. Try two learning methods on similar steps. Record effects and choose a next use.
+Turn 5. Name a helpful condition. Try two learning methods on similar steps.
 
-Turn 6. Record the final action and its dated support.
-
-First record routes, then compare all terms. Start with a pay-only chart. Reveal the need to include service terms before judging it.
+Turn 6. Record your final action.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 

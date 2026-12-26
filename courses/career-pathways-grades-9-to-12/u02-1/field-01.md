@@ -11,7 +11,7 @@ credit: ours
 
 Practice table, job card and memo by Curio Class, 2026, invented for practice.
 
-Model • Each column has one rule. Desk allows East or West. Calls allow whole numbers from 0 to 60. Staff allows whole numbers from 1 to 5.
+Model • Desk, East or West. Calls, whole numbers 0 to 60. Staff, whole numbers 1 to 5.
 
 | Desk | Calls | Staff |
 |---|---|---|
@@ -22,7 +22,7 @@ East is listed. Eight whole calls fit 0 to 60. Two staff fit 1 to 5.
 
 [[s02-P14-8]]
 
-Each block spans two calls. Read right from the printed baseline.
+Each block spans two calls. Read from the printed baseline.
 
 | Calls | Fair, start at 0 | Misleading, start at 6 |
 |---|---|---|
@@ -30,8 +30,6 @@ Each block spans two calls. Read right from the printed baseline.
 | West | 0 ▮▮▮▮▮ 10 | 6 ▮▮ 10 |
 
 [[s02-P14-9]]
-
-Cover the example. Now audit a simulated machine-made summary using three different measures.
 
 [[s02-P14-7]]
 
@@ -43,13 +41,11 @@ US Bureau of Labor Statistics, table 1.2, US employment projections, 2025 to 203
 | User support | 750.6 | 724.4 | 39.7 |
 | Software development | 1,717.8 | 1,892.6 | 95.3 |
 
-Use a separate set of bars from zero for each column. Label each scale. Compare openings with projected changes in job counts.
+Use separate labeled scales from zero for each column. Compare openings with projected job changes.
 
 Simulated machine memo • Software development leads employment in 2025. User support jobs will increase. Every projected opening is a new job.
 
-Turn 1. Explain why accuracy matters.
-
-Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
+Work on the back. Show dated measure, units, decision and evidence.
 
 ## Job card
 
