@@ -1536,3 +1536,257 @@ math-grade-7,u06-6,,routine,Label the common factor,"review of math-grade-7 u06-
 math-grade-7,u06-6,,case,Opposite of a group with a negative constant,"review of math-grade-7 u06-5 [Opposite of a group with a negative constant], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
 math-grade-7,u06-6,,case,Undivided constant in four equal rows,"review of math-grade-7 u06-5 [Undivided constant in four equal rows], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
 math-grade-7,u06-6,,case,Unlike units at zero,"review of math-grade-7 u06-5 [Unlike units at zero], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
+math-grade-7,u07-1,,term,angle,review of math-grade-4 u09-1 [angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,vertex,review of math-grade-4 u09-1 [vertex]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,ray,review of math-grade-4 u09-1 [ray]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,line,review of math-grade-4 u09-1 [line]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,intersecting,review of math-grade-4 u09-1 [intersecting]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,acute angle,review of math-grade-4 u09-1 [acute angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,obtuse angle,review of math-grade-4 u09-1 [obtuse angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,right angle,review of math-grade-4 u09-1 [right angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,full turn,review of math-grade-4 u09-1 [full turn]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,model,Paper corner for a right angle,review of math-grade-4 u09-1 [Paper corner for a right angle]. Use the earlier meaning in geometry.,planned,
+math-grade-7,u07-1,,model,Tracing laid over an angle,review of math-grade-4 u09-1 [Tracing laid over an angle]. Use the earlier meaning in geometry.,planned,
+math-grade-7,u07-1,,notation,"Angle ABC, vertex in the middle","review of math-grade-4 u09-1 [Angle ABC, vertex in the middle]. Use the earlier meaning in geometry.",planned,
+math-grade-7,u07-1,,term,degree,review of math-grade-4 u09-2 [degree]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,protractor,review of math-grade-4 u09-2 [protractor]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,scale,review of math-grade-4 u09-2 [scale]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,starting ray,review of math-grade-4 u09-2 [starting ray]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,perpendicular,review of math-grade-4 u09-2 [perpendicular]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,straight angle,review of math-grade-4 u09-3 [straight angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,term,overlap,review of math-grade-4 u09-3 [overlap]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-1,,model,Paper angle pieces that fill a whole,review of math-grade-4 u09-3 [Paper angle pieces that fill a whole]. Use the earlier meaning in geometry.,planned,
+math-grade-7,u07-1,,notation,part + n = whole for angles,review of math-grade-4 u09-3 [part + n = whole for angles]. Use the earlier meaning in geometry.,planned,
+math-grade-7,u07-1,,case,"Bent path with 4, 8 and 10 cm arms","review of math-grade-7 u01-1 [Bent path with 4, 8 and 10 cm arms]. planned only. Give a local reminder.",planned,
+math-grade-7,u07-1,,model,Path tracing with matched bends,review of math-grade-7 u01-1 [Path tracing with matched bends]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,model,equation-balance,review of math-grade-7 u06-2 [equation-balance]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,routine,Annotate both sides,review of math-grade-7 u06-2 [Annotate both sides]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,routine,Line up arithmetic with algebra,review of math-grade-7 u06-3 [Line up arithmetic with algebra]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,term,variable,review of math-grade-7 u06-1 [variable]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,two-step equation,review of math-grade-7 u06-1 [two-step equation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,equation,review of math-grade-7 u06-1 [equation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,expression,review of math-grade-7 u06-1 [expression]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,unknown,review of math-grade-7 u06-1 [unknown]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,inverse operation,review of math-grade-7 u06-2 [inverse operation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,coefficient,review of math-grade-7 u06-2 [coefficient]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,solution,review of math-grade-7 u06-2 [solution]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,substitute,review of math-grade-7 u06-2 [substitute]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,rational coefficient,review of math-grade-7 u06-2 [rational coefficient]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,case,Three groups and the extra two,review of math-grade-7 u06-2 [Three groups and the extra two]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-2,,term,trapezoid,review of math-grade-4 u09-4 [trapezoid]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,rhombus,review of math-grade-4 u09-4 [rhombus]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,rectangle,review of math-grade-4 u09-4 [rectangle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,square,review of math-grade-4 u09-4 [square]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,quadrilateral,review of math-grade-4 u09-4 [quadrilateral]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,parallel,review of math-grade-4 u09-4 [parallel]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,right angle,review of math-grade-4 u09-4 [right angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,protractor,review of math-grade-4 u09-2 [protractor]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,degree,review of math-grade-4 u09-2 [degree]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,segment,review of math-grade-4 u09-1 [segment]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,vertex,review of math-grade-4 u09-1 [vertex]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,ray,review of math-grade-4 u09-1 [ray]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-2,,term,hierarchy,review of math-grade-5 u10-2 [hierarchy]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,model,shape-hierarchy,review of math-grade-5 u10-2 [shape-hierarchy]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-2,,term,polygon,review of math-grade-7 u03-2 [polygon]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,radius,review of math-grade-7 u03-1 [radius]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,circle,review of math-grade-7 u03-1 [circle]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,arc,review of math-grade-7 u03-1 [arc]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,scaled copy,review of math-grade-7 u01-1 [scaled copy]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,counterexample,review of math-grade-7 u02-2 [counterexample]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,congruent,review of math-grade-6 u01-2 [congruent]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,prism,review of math-grade-6 u01-3 [prism]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,pyramid,review of math-grade-6 u01-3 [pyramid]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,net,review of math-grade-6 u01-3 [net]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,surface area,review of math-grade-6 u01-3 [surface area]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,edge,review of math-grade-6 u01-3 [edge]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,vertex,review of math-grade-6 u01-3 [vertex]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,face,review of math-grade-6 u01-3 [face]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,cube,review of math-grade-6 u01-3 [cube]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,model,net,review of math-grade-6 u01-3 [net]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,routine,Match every panel once,review of math-grade-6 u01-3 [Match every panel once]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,routine,Form the base product first,review of math-grade-6 u04-4 [Form the base product first]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,notation,V = Bh,review of math-grade-6 u04-4 [V = Bh]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,term,base area,review of math-grade-6 u04-4 [base area]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,model,Fractional cube stack,review of math-grade-6 u04-4 [Fractional cube stack]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,model,Congruent triangle pair,review of math-grade-6 u01-2 [Congruent triangle pair]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,term,volume,review of math-grade-5 u01-1 [volume]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,layer,review of math-grade-5 u01-1 [layer]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,unit cube,review of math-grade-5 u01-1 [unit cube]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,right rectangular prism,review of math-grade-5 u01-1 [right rectangular prism]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing]. Use the earlier meaning in geometry.,planned,
+math-grade-7,u07-3,,term,base,review of math-grade-5 u01-2 [base]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,height,review of math-grade-5 u01-2 [height]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,cubic centimeter,review of math-grade-5 u01-2 [cubic centimeter]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,additive,review of math-grade-5 u01-3 [additive]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,non-overlapping,review of math-grade-5 u01-3 [non-overlapping]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,total volume,review of math-grade-5 u01-3 [total volume]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,model,Level cut and upright cut,review of math-grade-5 u01-3 [Level cut and upright cut]. Use the earlier meaning in geometry.,planned,
+math-grade-7,u07-3,,term,perpendicular,review of math-grade-4 u09-2 [perpendicular]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,trapezoid,review of math-grade-4 u09-4 [trapezoid]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,right triangle,review of math-grade-4 u09-4 [right triangle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-3,,term,polygon,review of math-grade-7 u03-2 [polygon]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,area,review of math-grade-7 u03-2 [area]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,decompose,review of math-grade-7 u03-2 [decompose]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,square unit,review of math-grade-7 u03-2 [square unit]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,case,School hall with a corner missing,review of math-grade-7 u01-2 [School hall with a corner missing]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,model,equation-balance,review of math-grade-7 u06-2 [equation-balance]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,model,equation-balance,review of math-grade-7 u06-2 [equation-balance]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,model,area-model,review of math-grade-7 u01-2 [area-model]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,model,area-model,review of math-grade-7 u01-2 [area-model]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,model,net,review of math-grade-6 u01-3 [net]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,term,net,review of math-grade-6 u01-3 [net]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,surface area,review of math-grade-6 u01-3 [surface area]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,volume,review of math-grade-5 u01-1 [volume]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,non-overlapping,review of math-grade-5 u01-3 [non-overlapping]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,total volume,review of math-grade-5 u01-3 [total volume]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,unit rate,review of math-grade-7 u02-1 [unit rate]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,routine,Private component repair and change record,review of math-grade-7 u06-6 [Private component repair and change record]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,term,area,review of math-grade-7 u03-2 [area]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,square unit,review of math-grade-7 u03-2 [square unit]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,decompose,review of math-grade-7 u03-2 [decompose]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,perimeter,review of math-grade-7 u03-1 [perimeter]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,routine,Warm-up and repair,review of math-grade-7 u06-6 [Warm-up and repair]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-2,,routine,Warm-up and repair,review of math-grade-7 u06-6 [Warm-up and repair]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,routine,Warm-up and repair,review of math-grade-7 u06-6 [Warm-up and repair]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,routine,Warm-up and repair,review of math-grade-7 u06-6 [Warm-up and repair]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,routine,Partner turns,review of math-grade-7 u06-6 [Partner turns]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-2,,routine,Partner turns,review of math-grade-7 u06-6 [Partner turns]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-3,,routine,Partner turns,review of math-grade-7 u06-6 [Partner turns]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,routine,Partner turns,review of math-grade-7 u06-6 [Partner turns]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,term,terminating decimal,review of math-grade-7 u05-4 [terminating decimal]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,terminating decimal,review of math-grade-7 u05-4 [terminating decimal]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,terminating decimal,review of math-grade-7 u05-4 [terminating decimal]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,terminating decimal,review of math-grade-7 u05-4 [terminating decimal]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-1,,term,sum,review of math-grade-7 u05-1 [sum]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,sum,review of math-grade-7 u05-1 [sum]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,sum,review of math-grade-7 u05-1 [sum]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,sum,review of math-grade-7 u05-1 [sum]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,two-step equation,review of math-grade-7 u06-1 [two-step equation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,two-step equation,review of math-grade-7 u06-1 [two-step equation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,two-step equation,review of math-grade-7 u06-1 [two-step equation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,material,Compass and pivot strip,review of math-grade-7 u03-1 [Compass and pivot strip]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-2,,term,inverse operation,review of math-grade-7 u06-2 [inverse operation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,inverse operation,review of math-grade-7 u06-2 [inverse operation]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,routine,Annotate both sides,review of math-grade-7 u06-2 [Annotate both sides]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,term,straight angle,review of math-grade-4 u09-3 [straight angle]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,protractor,review of math-grade-4 u09-2 [protractor]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,trapezoid,review of math-grade-4 u09-4 [trapezoid]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,notation,V = Bh,review of math-grade-6 u04-4 [V = Bh]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-4,,term,base,review of math-grade-5 u01-2 [base]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,height,review of math-grade-5 u01-2 [height]. Use the earlier meaning in geometry.,planned,no
+math-grade-7,u07-4,,term,prism,review of math-grade-6 u01-3 [prism]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,pyramid,review of math-grade-6 u01-3 [pyramid]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,routine,Check the missing factor,review of math-grade-7 u05-4 [Check the missing factor]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,term,baseline,Day 121. The line through the zero mark and center used to align the starting ray.,planned,yes
+math-grade-7,u07-1,,term,adjacent,Day 122. Two angles share a vertex and a side and have no interior overlap.,planned,yes
+math-grade-7,u07-1,,term,complementary,Day 122. Two measures add to 90 degrees. Each angle is the other's complement.,planned,yes
+math-grade-7,u07-1,,term,supplementary,Day 122. Two measures add to 180 degrees. Each angle is the other's supplement.,planned,yes
+math-grade-7,u07-1,,term,complement,Day 122. The partner needed to make a right angle in measure.,planned,yes
+math-grade-7,u07-1,,term,supplement,Day 122. The partner needed to make 180 degrees.,planned,yes
+math-grade-7,u07-1,,term,opposite rays,Day 123. Two rays from one point that continue in opposite directions along a line.,planned,yes
+math-grade-7,u07-1,,term,vertical angles,Day 123. Opposite openings where two lines cross. Their measures agree.,planned,yes
+math-grade-7,u07-1,,term,unknown angle,Day 124. An opening whose measure is to be found.,planned,yes
+math-grade-7,u07-1,,investigation,Changing arm lengths and holding the turn,"Day 121. Match, overlay and choose an instrument before sorting.",planned,
+math-grade-7,u07-1,,routine,Mark the common neighbor,Day 123. Subtract the same angle from each straight turn.,planned,
+math-grade-7,u07-1,,model,Crossed strips with a movable third ray,Day 123. Trace equal opposite angles and vary an adjacent pair.,planned,
+math-grade-7,u07-1,,case,Turn and equation opening,Day 121. Read 55 degrees and recover 7 from 3x + 9 = 30.,planned,
+math-grade-7,u07-1,,case,Unequal arms and tilted corners,"Day 121. Sort 73, 117 and 58 degrees against a right angle.",planned,
+math-grade-7,u07-1,,case,Opposite scales at the marked vertex,Reserved exit 121. Inner 32 and outer 148.,planned,
+math-grade-7,u07-1,,case,Right and straight completions and a full turn,"Day 122. Complete 53 and 107 separately, then join 150, 130 and 80.",planned,
+math-grade-7,u07-1,,case,Two separated pairs,Day 122. Test 22 with 68 and 43 with 137.,planned,
+math-grade-7,u07-1,,case,Two partners of 36 degrees,Reserved exit 122. Find 54 and 144.,planned,
+math-grade-7,u07-1,,case,Moving an outside ray,Day 123. Neighbors of 20 and 35 total 55.,planned,
+math-grade-7,u07-1,,case,Opposite 67 and adjoining 24 and 41,Reserved exit 123. Equal opposite and nonstraight sum.,planned,
+math-grade-7,u07-1,,case,Geometry mixed openings 123 to 125,"Signed sums, decimal expansions and checks of both equation forms.",planned,
+math-grade-7,u07-1,,case,Split corner and subdivided neighbor,Day 124. Check 4x + 13 = 73 and 5(y + 2) = 45.,planned,
+math-grade-7,u07-1,,case,Opposite expression with adjacent recovery,Reserved exit 124. Recover x = 22 and 96 degrees.,planned,
+math-grade-7,u07-1,,case,Fractional groups and a three-part full turn,Day 125. Compare a grouped multiplier with 0.6w + 14 = 80.,planned,
+math-grade-7,u07-1,,case,Decimal straight pair,Reserved exit 125. Parameter 84 and parts 84 and 96.,planned,
+math-grade-7,u07-1,,case,Angle repair contrasts,"Days 121 to 125. Equal 45s, 61 versus 119, 32 plus 51, opposite 68 and 0.4v = 16.",planned,
+math-grade-7,u07-2,,term,construct,Day 126. Make a drawing or model that meets the stated conditions.,planned,yes
+math-grade-7,u07-2,,term,given conditions,Day 126. Measurements or relationships a drawing must satisfy.,planned,yes
+math-grade-7,u07-2,,term,compass,Day 127. An instrument that sweeps an arc at a fixed distance from a center.,planned,yes
+math-grade-7,u07-2,,term,triangle inequality,Day 127. The sum of any two side lengths must exceed the remaining length.,planned,yes
+math-grade-7,u07-2,,term,unique triangle,"Day 128. Only one size and shape fits, even if it turns or flips.",planned,yes
+math-grade-7,u07-2,,term,included angle,Day 130. The angle formed where the two specified sides meet.,planned,yes
+math-grade-7,u07-2,,material,Loose strips and hinged frames,Day 126. Reuse adult-secured samples. Students pivot unpunched strips on paper.,planned,
+math-grade-7,u07-2,,model,Two arc intersections on a fixed base,Day 127. Compare reach to separation and overlay the reflected solutions.,planned,
+math-grade-7,u07-2,,model,dynamic-geometry,Days 129 and 130. Students set lengths and angles and save their own constructions.,planned,
+math-grade-7,u07-2,,routine,Sketch before constructing,Day 128. Save the initial prediction and test it physically.,planned,
+math-grade-7,u07-2,,routine,Save and clear a personal construction,Days 129 and 130. Record dimensions locally before passing control.,planned,
+math-grade-7,u07-2,,investigation,Flexible and rigid strip frames,Day 126. Hold lengths fixed and vary a corner.,planned,
+math-grade-7,u07-2,,investigation,Changing the gap between arc centers,"Day 127. Two crossings, contact or no reach.",planned,
+math-grade-7,u07-2,,investigation,Side placement and size,Days 129 and 130. Distinguish an included length from a length opposite an angle.,planned,
+math-grade-7,u07-2,,case,Obtuse reading and nested classes,Day 126. Measure 115 degrees and include a nonsquare rectangle.,planned,
+math-grade-7,u07-2,,case,Four equal strips of six centimeters,Reserved exit 126. Square and nonright rhombus.,planned,
+math-grade-7,u07-2,,case,Construction mixed openings 127 to 130,"Four different sets for signed arithmetic, decimal conversion and equations.",planned,
+math-grade-7,u07-2,,case,Two radii of four and nine,"Day 127. Test bases 10, 6 and 12, with limits 5 and 13.",planned,
+math-grade-7,u07-2,,case,Single straight contact on a base of eight,Reserved exit 127. Radii 3 and 5.,planned,
+math-grade-7,u07-2,,case,Flipped scalene tracing and two loose arms,"Day 128. Compare 4, 6, 8 copies, then vary the opening between 5 and 9.",planned,
+math-grade-7,u07-2,,case,Three freehand outlines with one changed length,"Reserved exit 128. Two 4, 5, 7 copies against 4, 5, 6.",planned,
+math-grade-7,u07-2,,case,A nine centimeter side in two positions,Day 129. Right triangles with acute angles 35 and 55.,planned,
+math-grade-7,u07-2,,case,Fixed segment between 50 and 70 degrees,Reserved exit 129. Reproduce a 3 cm segment and two rays on paper and screen.,planned,
+math-grade-7,u07-2,,case,Scaled outlines and fixed hinge,"Day 130. Compare 45, 55, 80 copies and test included placement.",planned,
+math-grade-7,u07-2,,case,Three independent construction decisions,"C1. Day 130, revise day 132. Reserve 5, 6, 7 and 2, 3, 6 plus unspecified 4 with 40 and 70 degrees.",planned,
+math-grade-7,u07-2,,case,Included 60 against a right angle triple,"Reserved exit 130. Sides 4 and 7 versus 25, 65 and 90 degrees.",planned,
+math-grade-7,u07-3,,term,plane,Day 131. A flat surface extending without end in every direction along it.,planned,yes
+math-grade-7,u07-3,,term,slice,Day 131. The flat region where the plane meets the solid.,planned,yes
+math-grade-7,u07-3,,term,cross section,"Day 131. Another name for that flat intersection, also called a plane section.",planned,yes
+math-grade-7,u07-3,,term,apex,Day 131. The point where the triangular faces above a pyramid base come together.,planned,yes
+math-grade-7,u07-3,,term,right prism,Day 132. Its side edges run perpendicular to its two matching parallel bases.,planned,yes
+math-grade-7,u07-3,,term,composite figure,Day 133. A figure made from simpler regions.,planned,yes
+math-grade-7,u07-3,,material,Paper solids and marked plane views,"Day 131. Adult-folded solids and flat cards, no cutting.",planned,
+math-grade-7,u07-3,,investigation,Sliding and tilting a plane,"Day 131. Compare level, upright and tilted cuts in two solids.",planned,
+math-grade-7,u07-3,,routine,Follow a plane across one face at a time,Day 131. Link consecutive marked points before shading.,planned,
+math-grade-7,u07-3,,model,Marked edge intersections,Day 131. Use a flat card beside a paper solid to read the boundary.,planned,
+math-grade-7,u07-3,,routine,Mask both contact patches,Day 134. Remove the hidden portions from each outside area.,planned,
+math-grade-7,u07-3,,case,Net retrieval and five plane positions,"Day 131. Cube net, level and centered pyramid cuts, upright box and two sloping triangles.",planned,
+math-grade-7,u07-3,,case,Level prism and off-center upright pyramid,"Reserved exit 131. Rectangle and trapezoid, unscored.",planned,
+math-grade-7,u07-3,,case,Fractional box and triangle retrieval,"Day 132. Triangle area 12, half-depth box volume 3.",planned,
+math-grade-7,u07-3,,case,Joined stacks and missing whole layers,"Day 132. Add 9 and 15, extend 10 through 1.5, recover five layers from 90.",planned,
+math-grade-7,u07-3,,case,Half layer after four whole layers,Reserved exit 132. Base 14 and volume 63.,planned,
+math-grade-7,u07-3,,case,Measurement mixed openings 133 and 134,"Signed sums, twentieths and equation checks.",planned,
+math-grade-7,u07-3,,case,Doubled trapezoid and partitioned footprint,"Day 133. Parallel lengths 9 and 13, perpendicular height 5 and a separate composite.",planned,
+math-grade-7,u07-3,,case,Different bases and different depths,Day 133. Join volumes of 110 and 100.,planned,
+math-grade-7,u07-3,,case,Missing square through a rectangular prism,"Reserved exit 133. Base 41, height 3.",planned,
+math-grade-7,u07-3,,case,Triangular and pentagonal covers,Day 134. Areas 168 and 166.,planned,
+math-grade-7,u07-3,,case,Cube chain and partial contact,Day 134. Count 14 faces and then 58 exposed square units.,planned,
+math-grade-7,u07-3,,case,Three unequal edge lengths on a closed box,"Reserved exit 134. Edges 3, 4 and 6.",planned,
+math-grade-7,u07-3,,case,Prism repair contrasts,"Days 132 to 134. Base 16 and volume 64, 9 by 7 less 2 by 4, edge 5 cover.",planned,
+math-grade-7,u07-4,,term,equilateral triangle,Day 135. A triangle with all three sides the same length.,planned,yes
+math-grade-7,u07-4,,routine,Match the material to its unit,Days 135 and 136. Distinguish a flat charge from a fill quantity.,planned,
+math-grade-7,u07-4,,routine,Written boundary question and individual revision,Day 136. Preserve each independent diagram and return one peer question.,planned,
+math-grade-7,u07-4,,case,Applications and assessment mixed openings,"Days 135 to 138. Distinct signed sums, decimal conversions and equation forms.",planned,
+math-grade-7,u07-4,,case,Two closed cartons and a missing width,Day 135. Estimate and check a 10 by 5 by 9 carton and width 11 for volume 660.,planned,
+math-grade-7,u07-4,,case,Height and unnamed wrapping quantity,"Reserved exit 135. Base 35, volume 210.",planned,
+math-grade-7,u07-4,,case,Paving and filling paired beds,Day 136. Invented rates for a 12 by 5 bed and depth 0.2.,planned,
+math-grade-7,u07-4,,case,Platform with a missing corner and a touching cube,Saved P1. Day 136. Base area 42 and total volume 29.,planned,
+math-grade-7,u07-4,,case,Extrusion of a rectangle and triangle,Reserved exit 136. Area 20 and volume 140.,planned,
+math-grade-7,u07-4,,case,Crossing with two interior rays,Day 137 A1. Reserve opposite parts 29 and 49 and the inset right angle.,planned,
+math-grade-7,u07-4,,case,Equilateral frame with an offset,Day 137 A2. Perimeter 111 and added length 2.5.,planned,
+math-grade-7,u07-4,,case,Three marked plane sections,Day 137 S1. Level and slanted rectangles and a tilted trapezoid.,planned,
+math-grade-7,u07-4,,case,Three short spatial calculations,"Day 137 P2. Trapezoid area 36, prism volume 120 and exterior 40.",planned,
+math-grade-7,u07-4,,case,Split right angle with repeated openings,Day 138 retry. Recover q = 27.,planned,
+math-grade-7,u07-4,,case,Two reaches for six and nine,Day 138 retry. Compare 14 and 16.,planned,
+math-grade-7,u07-4,,case,Level midpoint section,Day 138 retry. A 10 by 6 pyramid base.,planned,
+math-grade-7,u07-4,,case,Three unit cubes in an L,"Day 138 retry. Footprint, fill and cover.",planned,
+math-grade-7,u07-4,,case,Verbal vertical relationship at 86 degrees,Reserved exit 138. Recover u = 36.,planned,
+math-grade-7,u07-1,,term,scale factor,review of math-grade-7 u01-1 [scale factor]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-2,,term,diameter,review of math-grade-7 u03-1 [diameter]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-3,,term,scale factor,review of math-grade-7 u01-1 [scale factor]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,term,scale factor,review of math-grade-7 u01-1 [scale factor]. planned only. Give a local reminder.,planned,no
+math-grade-7,u07-4,,routine,Line up arithmetic with algebra,review of math-grade-7 u06-3 [Line up arithmetic with algebra]. planned only. Give a local reminder.,planned,
+math-grade-7,u07-1,,case,Last length comparisons in the angle block,Days 121 to 125. Scale an edge of 10 by 1.3 through 2.7 or invert the relationship.,planned,
+math-grade-7,u07-2,,case,Diameter returns in the construction block,"Days 126 to 130. Halve 26, 34, 38, 46 and 22 to recover radii.",planned,
+math-grade-7,u07-2,,case,Two perpendicular endpoint rays,Day 130. Two right angles prevent closure.,planned,
+math-grade-7,u07-3,,case,Corresponding edges in the prism block,"Days 131 to 134. Recover factors for 12, 15, 17 and 19 against 10.",planned,
+math-grade-7,u07-4,,case,Three unequal lengths and a perimeter,"Day 135. Sides 9, 10 and 12 give 31.",planned,
+math-grade-7,u07-4,,case,Two kinds of measure in a cube contrast,Days 135 and 138. Compare separate square and cubic units and a cube of edge 5.,planned,
+math-grade-7,u07-2,,case,Product restored after a decimal division,Day 126. Restore 16 from a factor of 0.4 and a quotient of 40.,planned,
+math-grade-7,u07-3,,case,Two opposite base choices,Day 132. Check that turning the prism preserves perpendicular distance.,planned,
