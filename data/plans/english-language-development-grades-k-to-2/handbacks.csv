@@ -244,9 +244,9 @@ from_day,to_day,what,where,minutes,error,note
 219,220,s09-X219,Warm-up,5,G,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
 220,221,s09-X220,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
 221,222,s09-X221a s09-X221b,Warm-up,5,H,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
-222,223,s09-X222,own,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
-223,226,s09-X223a s09-X223b,Test,5,A,Return during setup. Check cart features against preferences.
-223,226,s09-X223c,Link,5,B,Test the detail against the need.
+222,223,s09-X222,own,5,B,"Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. On 226 preplace unfinished tickets separately. Finish privately in the first five-minute rotation outside the teacher group before opening matching feedback, then resume rehearsal."
+223,226,s09-X223a s09-X223b,Test,5,A,"Return during setup. Check cart features against preferences. On 226 preplace unfinished tickets separately. Finish privately in the first five-minute rotation outside the teacher group before opening matching feedback, then resume rehearsal."
+223,226,s09-X223c,Link,5,B,"Test the detail against the need. On 226 preplace unfinished tickets separately. Finish privately in the first five-minute rotation outside the teacher group before opening matching feedback, then resume rehearsal."
 224,226,s09-I1a s09-I1b s09-I1c1 s09-I1c2 s09-I1d s09-I2 s09-I3,Return,2,,Privately return papers and visit feedback including early speakers. Route by first missing form.
 225,226,s09-I3b,Return,1,,Privately return papers and visit feedback including early speakers. Route by first missing form.
 226,228,s09-R226a s09-R226b s09-R226c s09-R226d,own,1,,Close repairs on 226. Preplace marked retries and observed reply cues in private folders for 228. Children find their cue while taking out their picture labels. No further group or public response.

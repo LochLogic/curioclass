@@ -11,7 +11,7 @@ teacher_note: Read before setting out the kit.
 
 Read the bench story. Ask “What should our class choose, and why?” Argue means giving a choice and a reason another person can weigh. Show a vote if the host class has yet to vote. A losing vote can have a strong reason.
 
-Say daily “We made these school stories up for practice.” Read every label and cue. Show one scene at a time. In Tell and Ask, tell, listen to a question, answer and switch. Give each of 15 pairs six turns of 45 seconds. Hear six children in rotation. On spoken tickets give both partners a turn, then scan everyone's sign together. Record only what you see or hear. Leave unheard wording blank.
+Say daily “We made these school stories up for practice.” Read every label and cue. Show one scene at a time. In Tell and Ask, tell, listen to a question, answer and switch. Give each of 15 pairs six turns of 45 seconds. Hear six children in rotation. On shared questions everyone whispers or signs privately at once. Hear two children separately out of earshot and scan all signs before partner practice. Keep the live negotiation on 218. Record only what you see or hear. Leave unheard wording blank.
 
 Offer pictures and individual words through 225. On 208 offer levels 1 and 2 the opinion cloze and short replies. Add we should on 214. At 3 and 4 give reasoned replies, adding the vote line on 214. Remove reply and vote cues before voting on 220. Keep claim frames through 222 at 1 to 4. At 5 and 6 remove claim frames after 215 and reply frames after 218. Clear charts and frames before 223. Restore for repair on 226.
 

@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
-teacher_note: Use lower row as a weather chart. Separate the top cards for sorting.
+teacher_note: Use lower row as a weather chart. Separate the top cards for sorting. On 213 share the weather row and have each child copy both symbols onto separate scraps.
 ---
 # Check or like?
 
