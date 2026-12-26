@@ -1,0 +1,65 @@
+item_id,shown,compute,value,error,note
+s01-X1,The porch light tells me everything.,,,A,One line is treated as several pieces.
+s01-X2,Oren stupidly ruins supper.,,,B,A summary includes personal judgment.
+s01-X2,It happens in the yard.,,,D,Setting is named without an effect.
+s01-X3,Oren recalls the swimming teacher.,,,Z,"Details are given to the wrong narrator, or the two voices merge."
+s01-X4,Which sibling do you like?,,,P,An unsupported preference substitutes for prepared discussion.
+s01-X4,Talk until time runs out without checking the goal.,,,Q,The agreed progress check is ignored.
+s01-X5,There is a riverbank.,,,D,Setting is named without an effect.
+s01-X5,Tradition.,,,C,A topic word is offered as a theme.
+s01-X6,I shouted because it was sad.,,,AA,Emphasis in reading aloud is chosen with no located word behind it.
+s01-X6,I read one page.,,,T,A reading log records volume without comprehension.
+s01-X7,Mae is nice and Oren is careless.,,,E,A fixed label replaces analysis of viewpoint.
+s01-X8,"Cool, hard because every pair gets a comma.",,,N,Every pair of adjectives receives a comma.
+s01-X8,Determenation looks right.,,,O,A spelling is guessed without checking.
+s01-X9,What is your favorite tool?,,,R,A question takes talk away from the text.
+s01-X9,I changed because everyone agreed.,,,S,Agreement with the group is offered as evidence.
+s01-X10,Oren foolishly wants the hall.,,,B,A summary includes personal judgment.
+s01-X10,The whole story is in 9.57.,,,A,One line is treated as several pieces.
+s01-X11,Family.,,,C,A topic word is offered as a theme.
+s01-X12,Every salmon population recovered.,,,W,One local observation is generalized to the whole watershed.
+s01-X12,Oren counted the nests.,,,X,Fiction is cited as evidence of what happened in the real river.
+s01-X12,A prediction alone proves the outcome.,,,U,A proposed method is treated as a completed result.
+s01-X13,One is clever and one stubborn.,,,E,A fixed label replaces analysis of viewpoint.
+s01-X13,No. Give me the time. That is my whole explanation.,,,F,Quotations are listed without reasoning.
+s01-X14,I fixed the capital only.,,,L,Spelling correction is offered as revision of meaning.
+s01-X14,Very very many real buyers.,,,M,Extra intensifiers are treated as precision.
+s01-X14,Oren counts the cars that he counts.,,,Y,A redundant or wordy phrase is left in.
+s01-X16,One line proves both points.,,,A,One line is treated as several pieces.
+s01-X16,Mae foolishly runs.,,,B,A summary includes personal judgment.
+s01-X16,Kindness.,,,C,A topic word is offered as a theme.
+s01-X16,There is a rock.,,,D,Setting is named without an effect.
+s01-X16,He is nice.,,,E,A fixed label replaces analysis of viewpoint.
+s01-X16,I copied the lines without a link.,,,F,Quotations are listed without reasoning.
+s01-X16,Mae says she tried to stay asleep.,,,Z,"Details are given to the wrong narrator, or the two voices merge."
+s01-A1,He draws a trailer (25). That proves both points.,,,A,One line is treated as several pieces.
+s01-A2,Mae selfishly spoils everything.,,,B,A summary includes personal judgment.
+s01-A2,Change.,,,C,A topic word is offered as a theme.
+s01-A3,They are near a river.,,,D,Setting is named without an effect.
+s01-A4,He is shy and she is brave.,,,E,A fixed label replaces analysis of viewpoint.
+s01-A5,From here. You could have the breakfast anywhere.,,,F,Quotations are listed without reasoning.
+s01-A6,Dev likes cards because he holds some (1).,,,A,One line is treated as several pieces.
+s01-A7,Foolish Lin ruins everything.,,,B,A summary includes personal judgment.
+s01-A7,Surveys.,,,C,A topic word is offered as a theme.
+s01-A8,At school.,,,D,Setting is named without an effect.
+s01-A9,Lin is bad and Dev is good.,,,E,A fixed label replaces analysis of viewpoint.
+s01-A10,A list of quotations without a link.,,,F,Quotations are listed without reasoning.
+s01-A11,Something happened somewhere.,,,G,Narrative orientation is missing.
+s01-A12,We talked and finished.,,,H,Events are reported without narrative development.
+s01-A13,An unexplained jump to tomorrow reads as continuous action.,,,I,A time shift is unmarked.
+s01-A14,It was nice stuff.,,,J,Vague words replace relevant description.
+s01-A15,A surprise prize solves everything.,,,K,An unrelated event solves the ending.
+s01-A16,I only corrected a spelling.,,,L,Spelling correction is offered as revision of meaning.
+s01-A17,I added very three times.,,,M,Extra intensifiers are treated as precision.
+s01-A17,I left repeat again unchanged.,,,Y,A redundant or wordy phrase is left in.
+s01-A18,"Worn, leather because every pair needs a comma.",,,N,Every pair of adjectives receives a comma.
+s01-A19,She smiled hopefuly. I guessed.,,,O,A spelling is guessed without checking.
+s01-A20,I like Mae.,,,P,An unsupported preference substitutes for prepared discussion.
+s01-A21,Keeps talking off topic after the progress signal.,,,Q,The agreed progress check is ignored.
+s01-A22,What is your favorite food?,,,R,A question takes talk away from the text.
+s01-A23,I changed because everyone agreed.,,,S,Agreement with the group is offered as evidence.
+s01-A24,I read twenty chapters.,,,T,A reading log records volume without comprehension.
+s01-A25,I read the report.,,,T,A reading log records volume without comprehension.
+s01-A26,One photograph proves basin recovery.,,,W,One local observation is generalized to the whole watershed.
+s01-A27,The monitoring plan proves recovery.,,,U,A proposed method is treated as a completed result.
+s01-A28,One undated final page.,,,V,One final piece is treated as evidence of routine writing.

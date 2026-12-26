@@ -1,0 +1,34 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,warm-up,5,A,Return privately. Repair one common need. Use the solo group for a smaller need. A
+2,3,s01-X2,warm-up,5,B,"Return privately. Repair one common need. Use the solo group for a smaller need. B, D"
+2,3,Second group for day 2,own,5,D,Use during independent work for a distinct second need only. D
+3,4,s01-X3,warm-up,5,Z,Return privately. Repair one common need. Use the solo group for a smaller need. Z
+4,5,s01-X4,warm-up,5,P,"Return privately. Repair one common need. Use the solo group for a smaller need. P, Q"
+4,5,Second group for day 4,own,5,Q,Use during independent work for a distinct second need only. Q
+5,6,s01-X5,warm-up,5,D,"Return privately. Repair one common need. Use the solo group for a smaller need. D, C"
+5,6,Second group for day 5,own,5,C,Use during independent work for a distinct second need only. C
+6,7,s01-X6,warm-up,5,AA,"Return privately. Repair one common need. Use the solo group for a smaller need. AA, T"
+6,7,Second group for day 6,own,5,T,Use during independent work for a distinct second need only. T
+7,8,s01-X7,warm-up,5,E,Return privately. Repair one common need. Use the solo group for a smaller need. E
+8,9,s01-X8,warm-up,5,N,"Return privately. Repair one common need. Use the solo group for a smaller need. N, O"
+8,9,Second group for day 8,own,5,O,Use during independent work for a distinct second need only. O
+9,10,s01-X9,warm-up,5,R,"Return privately. Repair one common need. Use the solo group for a smaller need. R, S"
+9,10,Second group for day 9,own,5,S,Use during independent work for a distinct second need only. S
+10,11,s01-X10,warm-up,5,B,"Return privately. Written feedback for revision on day 13. Repair one common need. Use the solo group for a smaller need. B, A"
+10,11,Second group for day 10,own,5,A,Use during independent work for a distinct second need only. A
+11,12,s01-X11,warm-up,5,C,Return privately. Repair one common need. Use the solo group for a smaller need. C
+12,13,s01-X12,warm-up,5,W,"Return privately. Repair one common need. Use the solo group for a smaller need. W, X, U"
+12,13,Second group for day 12,own,5,X,"Use during independent work for a distinct second need only. X, U"
+13,14,s01-X13,warm-up,5,E,"Return privately. Repair one common need. Use the solo group for a smaller need. E, F"
+13,14,Second group for day 13,own,5,F,Use during independent work for a distinct second need only. F
+16,17,s01-X16,warm-up,5,A,"Return privately. Repair one common need. Use the solo group for a smaller need. A, B, C, D, E, F, Z"
+16,17,Second group for day 16,own,5,B,"Use during independent work for a distinct second need only. B, C, D, E, F, Z"
+6,7,Phrasing reports,Share,5,,"Recheck uncertain readings privately, up to five. Finish any remaining checks in roster order during oral rotations through day 10."
+10,13,First-half summary,warm-up,0,,Revise in the last three minutes of the same claim repair. Preserve both versions.
+14,16,s01-X14,warm-up,1,Y,Return with the assessment. Mark wordiness during the same group repair.
+14,17,Analysis draft,warm-up,1,,Return written feedback before extension.
+15,16,s01-A1 s01-A2 s01-A3 s01-A4 s01-A5,Groups,5,,Return one integrated record privately. Group by priority cue before independent revision.
+27,28,s01-A6 s01-A7 s01-A8 s01-A9 s01-A10,preparation,5,,Return one integrated record privately. Written paired repair before revision.
+28,29,s01-A11 s01-A12 s01-A13 s01-A14 s01-A15 s01-A16 s01-A17 s01-A18 s01-A19,discussion,5,,Return one integrated record privately. Silent pairs during waiting time.
+29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,own,5,,Return one integrated record privately. First five minutes for written repair.
+30,31,s01-A26 s01-A27 s01-A28,warm-up,5,,Return one integrated record privately. One priority repair and unmarked retrieval observations.
