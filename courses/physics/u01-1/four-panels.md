@@ -32,7 +32,7 @@ v (m/s)   First       Recheck
  4 |   •             |      •
  2 |•                |   •
  0 +---------        +•--------
-    0  1  2 s         0  1  2 s
+    0  1  2 s         0  2  4 s
 </pre>
 
 First ______ Recheck ______ Shift the clock forward one second and compare.
