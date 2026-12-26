@@ -143,3 +143,69 @@ The planned rows accurately describe their stage. The claims that overstate them
 ## For the lower layers
 
 Before printing, count every heading, gloss and source label on the actual forms. Time the oral directions with the slowest writing path, especially days 14, 29, 46 and 62. Schedule the marking blocks before any feedback depends on them. Do not use practice scores in place of unseen work. No lower-layer discrepancy was inferred from an unopened day.
+
+## Fixes applied (2026-12-25)
+
+- F01. Applied. Added an issue association, binding rules, civic expectations and both declaring authorities. Eight cells now have eight minutes.
+- F02. Applied. Specified congressional direction in the declaration or presidential direction for the Coast Guard exception.
+- F03. Applied. Keyed R to representation versus assembly size and withheld side labels.
+- F04. Applied. Restored introduction, referral, floor sequence, return with objections and reconsideration.
+- F05. Applied. Unified routing on missing or developing. The 25 decisions require 188 minutes for 30.
+- F06. Applied. Double repair on 2 converts sharing to solo work, retaining 15 minutes.
+- F07. Applied. Day 3 runs B then Q with an independent diagram finish and parallel Q route.
+- F08. Applied. Day 31 uses five guided and fifteen solo minutes including application.
+- F09. Applied. Day 41 separates a five-minute common model from ten minutes of parallel comparison.
+- F10. Applied. Scheduled three 105-minute blocks for 1,260 decisions before day 30.
+- F11. Applied. Required three rounds, a fourth independent repair and five minutes per additional gap before reuse.
+- F12. Applied. Required the third round on 47 and assigned written corrections and timed follow-up before the course check.
+- F13. Partly. Qualified grade 7 as planned only with written earlier anchors. Generated day notes still require their owner.
+- F14. Partly. Replaced the scored grievances with court establishment and district representation. Keep the scheduled familiar passages for review. The day 17 and 18 source notes still name the old reservations.
+- F15. Applied. Added the mixed ratification case to the unit. Only 32 approvals count against 38 needed.
+- F16. Applied. Used two dated peace notices and kept the start year in the correction.
+- F17. Applied. Asked how compulsory return denied freedom across the boundary.
+- F18. Applied. Replaced two copies with a retelling and the later congressional acknowledgment. Require purpose, time and dependence.
+- F19. Applied. Required both state interests and the unresolved safeguard, then a concession and reply to the curator.
+- F20. Applied. Replaced a stated jurisdiction defect with conflicting grants and a first filing.
+- F21. Applied. Replaced the ad choice with a qualified reply using a close vote and district turnout.
+- F22. Applied. Added a club rule and voluntary pledge alongside certification limits.
+- F23. Applied. Replaced the ambiguous suggestion with an instruction to change the statute without Congress.
+- F24. Applied. Limited glosses to vocabulary and supplied the dated Franklin paraphrase for both panel judgments.
+- F25. Applied. Moved purposes to the key and required message evidence and an original table and method check.
+- F26. Applied. Asked for rate and survey base. Separate division errors from denominator mistakes.
+- S01. Applied. Separated event and technical hearing practice from the two exit combinations.
+- S02. Partly. Added a compact cue grid, actor initials and effect links. Slow-writer timing on the final form remains untested.
+- S03. Applied. Moved owed slips to supervised pre-opening slots throughout unit 1.
+- S04. Applied. Routed E13 tags into the day 15 correction even with a complete assessment.
+- S05. Applied. Reserved five supervised minutes per missing readiness answer before day 16 or on return.
+- S06. Applied. Restored both holding arrows to the day 43 opening.
+- S07. Applied. Used the saved table before clean copies and kept E61 feedback sealed until 63.
+- S08. Applied. Reserved the pair and changed E13 to reranking under a direct-experience standard.
+- S09. Applied. Mirrored each reserved shape in the owning sections including both 4b owners.
+- S10. Applied. Gave both retrievals their own keys and shapes and separated four transfer shapes.
+- S11. Applied. Kept the ambassador gloss on the slip and modeled the secretary.
+- S12. Applied. Retained the dated three-text and two-year comparisons as separate evidence.
+- S13. Applied. Removed transit from E61 and kept the five assessment cards.
+- S14. Applied. Removed the alternatives and required an independently chosen challenge.
+- S15. Applied. Linked pamphlet readers to consent, concentrated power and the risk to liberty.
+- S16. Applied. Required a chamber reconstruction and a limit on sole credit.
+- S17. Applied. Added a later use for dissent and collected the petition link before assessment.
+- S18. Applied. Added presidential duration and separated the election ceiling.
+- S19. Applied. Allowed twelve minutes for ten minutes of scans and two of movement.
+- S20. Applied. Qualified unit 1 references and identified grade 5 and 6 anchors.
+- S21. Applied. Qualified earlier civics work and supplied the comparison and reply prompts.
+- S22. Applied. Labeled grade 5 grievance, alliance, voting, unrest, apportionment and review returns.
+- S23. Applied. Defined corroboration through independent grounds and reserved the repeated-text demonstration.
+- S24. Applied. Separated retrieval and decision spaces and integrated the labeled comparisons.
+- S25. Applied. Recast E11 to E13 as defended judgments and divided the six checks into component spaces.
+- S26. Applied. Used evidence labels and separate chronology, reaction and authorship entries.
+- S27. Applied. Separated all five numbered sets into single component prompts under one record.
+- S28. Applied. Split branch recall, adoption, appointments and opinion decisions. E35 applies both origins to one judgment.
+- S29. Applied. Mapped each independent ask to the numbered component grid while sharing 3 and 5.
+- S30. Applied. Used route and comparison records, term and threshold fields and separate inference lines.
+- S31. Applied. Numbered the revised 25 judgments and separated calculated and interpretive entries.
+- S32. Applied. Shortened the five sets of directions and counted their labels against the allocation.
+- S33. Partly. Added printed cues and private rereads. The assembled accessible packet still needs its final word count.
+- S34. Applied. Corrected the E3 and E6 marking descriptions without changing the allowance.
+- S35. Applied. Replaced index references with the closing petition and reproduced Franklin comparison. Use paraphrases only.
+- S36. Applied. Withheld optional current claims pending official source checks.
+- S37. Applied. Marked the added passages and results for source checks before use.
