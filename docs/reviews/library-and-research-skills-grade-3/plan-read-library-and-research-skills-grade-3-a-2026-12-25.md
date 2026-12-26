@@ -83,3 +83,36 @@ Filtered ledger checks found written grade 2 anchors for question words and the 
 The day 5 folder reaches day 6, and the day 20 note reaches day 21. The receiving plans for days 13, 14, 29 and 30 are outside this read. The class counts, response slots and timing match scope-and-sequence.md:173-174,201-202. Confirm actual delivery when those pages exist. No day pages were inspected.
 
 This read checks named references and pending source checks at plan level. The finished packets, image details, authorship, source rows, student word totals, physical folds and classroom timing remain unverified. Keep the day 19 purpose key and later note directions out of sight for the relevant items. Check the Moon and password references in s02.md:107-109 and the science and shelter details in s03.md:104-106 and u03-1.md:268 before print. The presentation mentioned in s02.md:109 is an existing sensitivity-only browser check. No lesson depends on it and no new page was refused.
+
+
+## Fixes applied (2026-12-25)
+
+In finding order, 21 applied, 0 rejected, 1 partly applied. One FIRM remains for the lead.
+
+1. Partly applied (FIRM, day 23 timing). Retained the section's 3 + 29 + 3 minutes, live reports and separate private responses. The 21-minute estimate and short path remain unresolved. The frame, scope and day row require a lead decision before the unit timing can change.
+2. Applied (FIRM, day 22). Recorded snail hits 1, 2, 4, 5 and stone hits 1, 5 separately from the chosen morning log and diagram.
+3. Applied (FIRM, day 19). Collect both choices and reasons before opening or reading the item 5 fold. Keep all four sources available.
+4. Applied (FIRM, day 19). Removed purpose statements from the unit packet and Jo's letter. Kept all four purpose judgments and the teacher key.
+5. Applied (FIRM, E17). Changed the second storm location and key to the school library across both plans.
+6. Applied (FIRM, day 4). Modeled and timed independent edits for several facts in one source. Preserve Q1 credit and hold Q2 pending a scorable revision without B or H.
+7. Applied (FIRM, day 8). Corrected the title search reference to section 1.1 day 3, planned only. Kept the written grade 2 Leaf Prints task.
+8. Applied (FIRM, day 3). Protected four opening minutes and the first Groups minute for evidence repair. Only the extra park search can drop.
+9. Applied (FIRM, days 25 and 26). Flag missing findings, preserve drafts, support a separate addition and provide an unseen alternative with a screened later exchange, including for absences.
+10. Applied (SOFT, E18). Added a credited photo with later caption and a derived diagram to the sealed gym set, with index entries, evidence limits and short readings. Neither kind is scored.
+11. Applied (SOFT, day 22). Rehearse a sourced morning finding and record its contributor and clue. Keep noon private.
+12. Applied (SOFT, day 8). Complete ten minutes of lookup support before three four-minute searches. Retain five minutes for E7.
+13. Applied (SOFT, day 11). Split the puppet card into 5a and 5b with separate shapes and H and I feedback under one situation score.
+14. Applied (SOFT, day 19). Split items 1, 2 and 5 into individual prompts with shapes and practice exclusions. Keep a reason with each item 4 choice.
+15. Applied (SOFT, E1). Replaced the quilt example with a posted winner and a route question requiring a map and log. Retained both labels.
+16. Applied (SOFT, E21 and E23). Varied the unit and section cases with two distinct drawings and a corrected stamp comparison. E23 stays unscored.
+17. Applied (SOFT, day 12 G). Reserved an invented club's school request for a new privacy decision without a reward.
+18. Applied (SOFT, day 6). Named grade 2 section 4.1 day 21 as the stop routine review and retained a full demonstration.
+19. Applied (SOFT, day 16). Identified short notes and explaining fit as grade 2 review. Distinguished two student questions, checking and credit.
+20. Applied (SOFT, day 18). Return E17 during distribution and verify corrections within the five-minute turtle repair on the alternate schedule.
+21. Applied (SOFT, day 23 access). Made five minutes a minimum for additional meetings and reserved actual supported response time with peers and unheard findings.
+22. Applied (SOFT, day 5). Separated the single-builder retry from the two-crew extension requiring both records.
+
+### For the lead
+
+- Unit plan, inherited from the frame and scope and sequence. Day 23's goal in days.csv and s04.md reads "Observed team meeting: each student reports one source-supported finding and names one thing a teammate added; the teacher scores two results per student, about 3 minutes a team, seven teams, about 21 minutes". Thirty 45-second reports alone take 22½ minutes. Seven concurrent response rounds and transitions bring the observation to 29 minutes. Resolve frame.md lines 65 and 175, scope-and-sequence.md lines 147 to 148 and 191 to 193 and the day row together. Reserve 35 minutes on both paths or authorize separate observation blocks. No score was dropped.
+- Unit plan, corrected. s01.md now covers the labeling boundary. s03.md removes purpose cues, changes E17 and documents the inquiry voices. s04.md varies both recall cases. No brief or template fault was found.
