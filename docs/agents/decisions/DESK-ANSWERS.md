@@ -3030,3 +3030,6 @@ lanes", "The lanes") and ENGINES.md.
   next-edited pages only.
 - **The next Codex push** (Lemay, 2026-12-24): Codex writes and Claude gives the final reads beside it, until Claude's weekly
   pool reaches 92 percent, so little waits and Codex learns from the reads as it goes. Starts only on Lemay's word.
+- **Brain Breaks shelf** (Lemay, 2026-12-25: "build the container and make them live, I'll check them there"): 60 short
+  classroom resets at /closet/brain-breaks/, by grade band and kind. Break Box keeps its name for now. Rules and next
+  steps: SUPPLY-CLOSET-PLAN.md, Brain Breaks.
