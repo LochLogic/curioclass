@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Draw a room to budget and defend its wheelchair clearance with scaled dimensions.
 
-Room 5 by 4 m. Scale 1 cm per meter. Desk 2 by 1 m costs $274, rack 1 by 1 costs $137. Cap $455. Show a continuous 1.4 m path from west wall center to desk.
+Room 5 by 4 m. Use the metric ruler or checked paper strip. Scale 1 cm per meter. Desk 2 by 1 m costs $274, rack 1 by 1 costs $137. Cap $455. Show a continuous 1.4 m path from west wall center to desk.
 
 Turn 4. Sketch three ideas. Join two. Record your test and compare with the limit.
 
@@ -28,3 +28,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • room layout
+- [ ] M [ ] N • scaled clearance and cost
+- [ ] M [ ] N • course → training → credential

@@ -15,7 +15,9 @@ Use two years of sales to plan seasonal stock and staffing. Settle a customer ca
 
 Winter/summer sales 2024 141/191 and 2025 159/213. Draw grouped bars and a seasonal line per year. Stock for a repeat of the latest year plus ten per season. Assign one shift per 55 sales. Policy exchanges sealed returns only. Case has torn seal.
 
-Turn 1. Rebuild your first task. Explain why accuracy matters.
+Model • Draw winter and summer bars at 30 and 50 hats. Put points at those heights on matching axes and join them. Both show a rise of 20. Now compare years, plan shifts and apply a return rule. Cover this example.
+
+Turn 1. Explain why accuracy matters.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • stock, shifts and exchange
+- [ ] M [ ] N • seasonal displays and policy
+- [ ] M [ ] N • course → training → credential

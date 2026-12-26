@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Redesign the entrance on paper using the case's slope rule, landings and dimensions.
 
-Rise 0.6 m. Start with 5 m run. Reveal rule: at least ten horizontal per vertical. Add level pads 1.3 m each at both ends. Site 10 m long. Scale 1 cm to one meter.
+Rise 0.6 m. Start with 5 m run. Reveal rule: at least ten horizontal per vertical. Add level pads 1.3 m each at both ends. Site 10 m long. Use the metric ruler or checked paper strip. Scale 1 cm to one meter.
 
 Turn 3. Cover the reveal until your first try. Record failure, a steering habit and your changed test.
 
@@ -30,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • entrance redesign
+- [ ] M [ ] N • scaled run and landings
+- [ ] M [ ] N • course → training → credential

@@ -31,3 +31,9 @@ Written cue __________ Correction and result __________
 
 
 Keep examples fictional. Pass or contact a trusted adult privately.
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • assignment
+- [ ] M [ ] N • protocol and travel times
+- [ ] M [ ] N • course → training → credential

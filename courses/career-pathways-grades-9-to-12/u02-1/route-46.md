@@ -16,3 +16,9 @@ Assistant to the meter analyst • School course Earth Systems after Intro Lab. 
 Evening option adds 7 lab hours at no extra fee. Scheduled classes total 78 hours before extra labs. Compare load and access. Keep the turn log.
 
 Job ______ Duty ______ Course ______ First credential ______ Measure and decision ______
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • evening access decision
+- [ ] M [ ] N • scheduled plus extra lab hours
+- [ ] M [ ] N • course → training → credential

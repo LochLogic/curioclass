@@ -13,10 +13,10 @@ Curio Class, 2026, invented for practice.
 
 Use only the marked line.
 
-A fund of $350 sets aside $49 for labels. Share ______
+[[s02-P14-3]] ______
 
-District median hourly pay for aides in 2025 was $16. Record its limits ______
+[[s02-P14-4]] ______
 
-A nursery worker tends seedlings. Field ______
+[[s02-P14-5]] ______
 
-A $63 fee and $21 hourly pay. Gross hours ______
+[[s02-P14-6]] ______

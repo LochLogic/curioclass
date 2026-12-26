@@ -11,42 +11,53 @@ credit: ours
 
 Check these figures this school year.
 
-US Bureau of Labor Statistics • Occupational projections and worker characteristics. Annual median US dollars in 2025. Openings are projected annual averages in thousands for 2025 to 2035. Last column only from Colorado wage estimates, May 2023, hourly median.
+US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openings in thousands, 2025 to 2035. Colorado hourly medians, May 2023.
 
 | Occupation | US/year | Openings | Typical entry education | Colorado/hour |
 |---|---|---|---|---|
-| Lodging managers | $69,250 | 5.5 | High school diploma or equivalent | $47.00 |
-| Chefs and head cooks | $62,470 | 25.2 | High school diploma or equivalent | $30.51 |
+| Meeting, convention and event planners | $61,160 | 16.8 | Bachelor's degree | $28.91 |
+| Institution and cafeteria cooks | $37,450 | 62.9 | No formal credential | $18.47 |
 
-Do not subtract hourly from annual pay. These are separate snapshots. Openings are projections. Local offers and actual training costs unavailable.
+2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
+
+1. Planning • full-time events, travel and long weeks. CSU hospitality and event management.
+2. Cooking • institutional kitchens, possible early starts. Madison College culinary production diploma, 1½ years, $6,066.49.
+
+Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
+
+Row 2 starting offer • California JC-507836 • Cook Specialist I, filing date 3/10/2026. New hire, lowest base range $3,799/month before any leave exchange.
+
+Field interview • Steven Marcroft • December 2021 • US Bureau of Labor Statistics, public domain. Linda Berns learned to cook with her grandmother. She adapted menus to individual requests and catered events.
 
 ## Practice district
 
-Curio Class, 2026, invented for practice. These are two separate training posts in the field. Keep them apart from national jobs.
+Curio Class, 2026, invented for practice. Intro Lab → Guest Services → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
 
-A. Menu planner • School course Guest Services after Intro Lab. Then 8 weeks of supervised menu planner training, $485. Pass a work sample for a first certificate. Entry $20/hour, 32 hours weekly, daytime team shifts with written handoffs.
+A. Menu planner • 8 weeks, $485, work sample for certificate. Start $20/hour, 32 hours/week.
 
-B. Assistant to the room coordinator • School course Guest Services after Intro Lab. Then 10 weeks of supervised assistant to the room coordinator training, $505. Pass a supervised demonstration for an introductory badge. Entry $21/hour, 33 hours weekly, daytime team shifts with written handoffs.
+B. Assistant to the room coordinator • 10 weeks, $505, demonstration for badge. Start $21/hour, 33 hours/week.
 
-Robin uses a wheelchair and directs the team’s menu planner work at an adjustable station. Ari checks each handoff during a quiet shift. Post A handles Culinary & Food Services. Post B supports Accommodations. Either may take the work sample through the district evening lab after the same prerequisites.
+Robin uses a wheelchair and directs the team’s menu planner work at an adjustable station. Ari checks each handoff during a quiet shift. A serves the first branch below, B the second.
 
 ## Map and wage sheet
 
-Connect each branch to the field above. Write the job and program next to each on the reverse.
+Map every branch, job and program. Each line ends in supervised training → certificate.
 
-Culinary & Food Services • menu planner • Guest Services → supervised training → certificate ______
+Culinary & Food Services • menu planner • Guest Services ______
 
-Accommodations • room coordinator • Guest Services → supervised training → certificate ______
+Accommodations • room coordinator • Guest Services ______
 
-Conferences & Events • event designer • Guest Services → supervised training → certificate ______
+Conferences & Events • event designer • Guest Services ______
 
-Travel & Leisure • trip planner • Guest Services → supervised training → certificate ______
+Travel & Leisure • trip planner • Guest Services ______
 
 Practice forecast for 2027 / A 39 openings, B 36 openings.
 
-US comparison and outlook with dates __________ State comparison or gap __________
+Dated US pay and outlook ______ Colorado pay ______
 
-District entry pay, hours, conditions and cost A ______ B ______
+Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+
+District pay, hours, conditions and cost A ______ B ______
 
 Training weeks and fee in gross paid hours A ______ B ______
 

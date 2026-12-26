@@ -15,7 +15,9 @@ Back-plan sowing from a sale date. Use tray yield, cost and a dated guide to def
 
 2026 guide: sow four weeks before sale on October 28. Expect 32 sprouts per tray less three losses. Trays cost $13 each. Supply 111 plants within $55.
 
-Turn 1. Rebuild your first task. Explain why accuracy matters.
+Model • For a two-week crop due July 29, count back 14 days to July 15. Now include losses and defend the number of trays within budget. Cover this example.
+
+Turn 1. Explain why accuracy matters.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • sowing plan
+- [ ] M [ ] N • dates, yield and cost
+- [ ] M [ ] N • course → training → credential

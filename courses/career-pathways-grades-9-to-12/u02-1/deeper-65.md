@@ -16,3 +16,9 @@ Lighting and paving wait lists, January 41 and 52, May 39 and 47. Plot two lines
 Budget aide • School course Civics after Intro Lab. Then 12 weeks of supervised budget aide training, $497. Pass a work sample for a first certificate. Entry $18/hour, 36 hours weekly, daytime team shifts with written handoffs.
 
 Complete the field log for this turn. Decision and units ______ Evidence ______
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • wait list trends
+- [ ] M [ ] N • two dated lines
+- [ ] M [ ] N • course → training → credential

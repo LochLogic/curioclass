@@ -30,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • accessible itinerary
+- [ ] M [ ] N • connections and cost
+- [ ] M [ ] N • course → training → credential

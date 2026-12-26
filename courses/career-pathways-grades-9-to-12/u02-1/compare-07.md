@@ -11,42 +11,53 @@ credit: ours
 
 Check these figures this school year.
 
-US Bureau of Labor Statistics • Occupational projections and worker characteristics. Annual median US dollars in 2025. Openings are projected annual averages in thousands for 2025 to 2035. Last column only from Colorado wage estimates, May 2023, hourly median.
+US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openings in thousands, 2025 to 2035. Colorado hourly medians, May 2023.
 
 | Occupation | US/year | Openings | Typical entry education | Colorado/hour |
 |---|---|---|---|---|
 | Carpenters | $60,580 | 62.8 | High school diploma or equivalent | $27.78 |
 | Cost estimators | $78,740 | 17.6 | Bachelor's degree | $38.43 |
 
-Do not subtract hourly from annual pay. These are separate snapshots. Openings are projections. Local offers and actual training costs unavailable.
+2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
+
+1. Carpentry • full-time building work, possible weekends. Madison College construction and remodeling diploma, 1 year, $6,789.34 before journey experience.
+2. Estimating • full-time office work and site visits. CSU construction management.
+
+Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
+
+Row 1 starting offer • California JC-536908 • Carpenter I, journey level, filing date 11/16/2026. New hire, lowest base range $4,930/month before any leave exchange.
+
+Field interview • Ryan Farrell • July 2024 • US Bureau of Labor Statistics, public domain. Aaron Lussier learned through a four-year apprenticeship and worked with iron and steel on large projects.
 
 ## Practice district
 
-Curio Class, 2026, invented for practice. These are two separate training posts in the field. Keep them apart from national jobs.
+Curio Class, 2026, invented for practice. Intro Lab → Technical Drawing → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
 
-A. Shop apprentice • School course Technical Drawing after Intro Lab. Then 11 weeks of supervised shop apprentice training, $410. Pass a work sample for a first certificate. Entry $19/hour, 34 hours weekly, daytime team shifts with written handoffs.
+A. Shop apprentice • 11 weeks, $410, work sample for certificate. Start $19/hour, 34 hours/week.
 
-B. Assistant to the rental inspector • School course Technical Drawing after Intro Lab. Then 13 weeks of supervised assistant to the rental inspector training, $430. Pass a supervised demonstration for an introductory badge. Entry $20/hour, 35 hours weekly, daytime team shifts with written handoffs.
+B. Assistant to the rental inspector • 13 weeks, $430, demonstration for badge. Start $20/hour, 35 hours/week.
 
-Robin uses a wheelchair and directs the team’s shop apprentice work at an adjustable station. Ari checks each handoff during a quiet shift. Post A handles Skilled Trades. Post B supports Equipment Operation & Maintenance. Either may take the work sample through the district evening lab after the same prerequisites.
+Robin uses a wheelchair and directs the team’s shop apprentice work at an adjustable station. Ari checks each handoff during a quiet shift. A serves the first branch below, B the second.
 
 ## Map and wage sheet
 
-Connect each branch to the field above. Write the job and program next to each on the reverse.
+Map every branch, job and program. Each line ends in supervised training → certificate.
 
-Skilled Trades • shop apprentice • Technical Drawing → supervised training → certificate ______
+Skilled Trades • shop apprentice • Technical Drawing ______
 
-Equipment Operation & Maintenance • rental inspector • Technical Drawing → supervised training → certificate ______
+Equipment Operation & Maintenance • rental inspector • Technical Drawing ______
 
-Architecture & Civil Engineering • site designer • Technical Drawing → supervised training → certificate ______
+Architecture & Civil Engineering • site designer • Technical Drawing ______
 
-Construction Planning & Development • building estimator • Technical Drawing → supervised training → certificate ______
+Construction Planning & Development • building estimator • Technical Drawing ______
 
 Practice forecast for 2027 / A 34 openings, B 41 openings.
 
-US comparison and outlook with dates __________ State comparison or gap __________
+Dated US pay and outlook ______ Colorado pay ______
 
-District entry pay, hours, conditions and cost A ______ B ______
+Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+
+District pay, hours, conditions and cost A ______ B ______
 
 Training weeks and fee in gross paid hours A ______ B ______
 

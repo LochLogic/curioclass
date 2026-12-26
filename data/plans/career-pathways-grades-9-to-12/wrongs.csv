@@ -917,3 +917,39 @@ s02-P19-1,Use only the release year.,,,A,Use the year counted.
 s02-P19-2,I will use the newest number I can find.,,,F,"Accept a constraint and a matching dated record, such as storage capacity on the invented district sheet for 2026."
 s02-P20-1,Sam could just feel ready.,,,F,Sam could check whether a new worker completed a task from Sam’s directions. Accept an observable step toward training.
 s02-P20-2,Write the same words more neatly.,,,F,Replace the vague cost description with a documented charge from the invoice. Accept an equivalent checkable change.
+s02-P14-3,49%,,,E,"14%, from 49 divided by 350 times 100."
+s02-P14-4,Every new hire earns $16.,,,A,Aides in the district had median pay of $16 per hour in 2025.
+s02-P14-5,Retail because nurseries sell plants.,,,F,"Agriculture, because the worker grows plants."
+s02-P14-6,63 hours.,,,E,"Three gross hours, $63 divided by $21 per hour."
+s02-P15-3,Three packs give 150 usable sheets.,,,H,"Four packs give 172 usable sheets and 28 lost. Stock costs $116, labor $52.50, total $168.50 within $181. Three yield only 129 usable sheets."
+s02-P15-3,Four packs cost $116 in total.,,,G,Include three paid hours at $17.50.
+s02-P41-1,Orders in 2023.,,,A,"11 district orders in 2022, the count year."
+s02-P41-2,Choose U because it is cheaper.,,,B,"Course V, $287, meets the evening requirement and earns a qualifying certificate."
+s02-P41-2,Neither qualifies without a degree.,,,C,"Course V, $287, meets the evening requirement and earns a qualifying certificate."
+s02-P41-3,Only men can file.,,,D,The first applicant filed 11 labels. The sign gives no filing evidence.
+s02-P41-4,77 marks per minute.,,,E,"11 marks per minute, dividing 77 by seven."
+s02-P41-5,I worked harder.,,,F,"Three more correct on the same list, from 11 to 14."
+s02-P41-6,$24 for everything.,,,G,$35 including $24 for folders and $11 shipping.
+s02-P41-7,11 packs.,,,H,12 packs cover 34 cards. 11 packs leave one card bare.
+s02-P41-8,Orders in 2023.,,,A,"13 district orders in 2022, the count year."
+s02-P41-9,Choose U because it is cheaper.,,,B,"Course V, $287, meets the evening requirement and earns a qualifying certificate."
+s02-P41-9,Neither qualifies without a degree.,,,C,"Course V, $287, meets the evening requirement and earns a qualifying certificate."
+s02-P41-10,Only men can file.,,,D,The first applicant filed 13 labels. The sign gives no filing evidence.
+s02-P41-11,91 marks per minute.,,,E,"13 marks per minute, dividing 91 by seven."
+s02-P41-12,I worked harder.,,,F,"Three more correct on the same list, from 13 to 16."
+s02-P41-13,$24 for everything.,,,G,$37 including $24 for folders and $13 shipping.
+s02-P41-14,13 packs.,,,H,14 packs cover 40 cards. 13 packs leave one card bare.
+s02-P41-15,Orders in 2023.,,,A,"15 district orders in 2022, the count year."
+s02-P41-16,Choose U because it is cheaper.,,,B,"Course V, $287, meets the evening requirement and earns a qualifying certificate."
+s02-P41-16,Neither qualifies without a degree.,,,C,"Course V, $287, meets the evening requirement and earns a qualifying certificate."
+s02-P41-17,Only men can file.,,,D,The first applicant filed 15 labels. The sign gives no filing evidence.
+s02-P41-18,105 marks per minute.,,,E,"15 marks per minute, dividing 105 by seven."
+s02-P41-19,I worked harder.,,,F,"Three more correct on the same list, from 15 to 18."
+s02-P41-20,$24 for everything.,,,G,$39 including $24 for folders and $15 shipping.
+s02-P41-21,15 packs.,,,H,16 packs cover 46 cards. 15 packs leave one card bare.
+s02-P15-4,All residents could reply.,,,F,"All residents are the target. Only residents reached at the pool can reply, so nonvisitors are excluded."
+s02-P17-3,Four labels always pass.,,,F,Blue 2 repeats. Draw a different blue label at random without replacement to keep two distinct labels per box.
+s02-P19-3,B because Help appears.,,,F,A reaches Home using the keyboard. B traps focus at Help.
+s02-P14-7,Every opening adds a job.,,,A,"Use separate labeled scales in thousands. Software leads in 2025. User support declines from 750.6 to 724.4 despite 39.7 thousand annual openings, so openings need not be new jobs. Projections cannot guarantee hiring."
+s02-P19-4,The district manager measured the Snake River flow.,,,A,"The Tribe raised treaty impacts of dams in 2024. Reclamation reported 487,000 acre-feet of extra flow for water year 2024. Accept equivalent facts linked to the correct accounts."
+s02-P19-5,The schedule proves habitat recovered.,,,A,The Tribe identified a spawning habitat risk in 2025. The forest schedule lists restoration work in the plan that year. Accept equivalent facts linked to the correct accounts.

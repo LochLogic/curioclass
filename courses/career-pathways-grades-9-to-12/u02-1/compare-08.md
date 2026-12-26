@@ -11,42 +11,51 @@ credit: ours
 
 Check these figures this school year.
 
-US Bureau of Labor Statistics • Occupational projections and worker characteristics. Annual median US dollars in 2025. Openings are projected annual averages in thousands for 2025 to 2035. Last column only from Colorado wage estimates, May 2023, hourly median.
+US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openings in thousands, 2025 to 2035. Colorado hourly medians, May 2023.
 
 | Occupation | US/year | Openings | Typical entry education | Colorado/hour |
 |---|---|---|---|---|
 | Preschool teachers, except special education | $38,140 | 66.7 | Associate's degree | $21.62 |
-| Kindergarten teachers, except special education | $62,680 | 11.9 | Bachelor's degree | unavailable |
+| Childcare workers | $34,980 | 150.3 | High school diploma or equivalent | $18.12 |
 
-Do not subtract hourly from annual pay. These are separate snapshots. Openings are projections. Local offers and actual training costs unavailable.
+2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
+
+1. Teaching • school classrooms, often ten months. Madison College early childhood education associate, 2 years, $10,891.20.
+2. Care • center supervision, sometimes irregular hours. Madison College child care services diploma, 1 year, $5,049.49.
+
+Row 1 starting offer • Mountain Village, Colorado • Preschool Lead Teacher, opened 12/15/2025. Hiring floor $27.91/hour, upper hiring rate $32.80. Bachelor’s preferred.
+
+Field interview • Kathleen Green • October 2018 • US Bureau of Labor Statistics, public domain. Lisa Hann completed a master’s in deaf education with supervised practice. She taught vocabulary in American Sign Language.
 
 ## Practice district
 
-Curio Class, 2026, invented for practice. These are two separate training posts in the field. Keep them apart from national jobs.
+Curio Class, 2026, invented for practice. Intro Lab → Learning Lab → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
 
-A. Tutor • School course Learning Lab after Intro Lab. Then 8 weeks of supervised tutor training, $422. Pass a work sample for a first certificate. Entry $17/hour, 29 hours weekly, daytime team shifts with written handoffs.
+A. Tutor • 8 weeks, $422, work sample for certificate. Start $17/hour, 29 hours/week.
 
-B. Assistant to the tutor • School course Learning Lab after Intro Lab. Then 9 weeks of supervised assistant to the tutor training, $439. Pass a supervised demonstration for an introductory badge. Entry $17/hour, 29 hours weekly, daytime team shifts with written handoffs.
+B. Assistant to the tutor • 9 weeks, $439, demonstration for badge. Start $17/hour, 29 hours/week.
 
-Robin uses a wheelchair and directs the team’s tutor work at an adjustable station. Ari checks each handoff during a quiet shift. Post A handles Teaching, Training & Facilitation. Post B supports Teaching, Training & Facilitation. Either may take the work sample through the district evening lab after the same prerequisites.
+Robin uses a wheelchair and directs the team’s tutor work at an adjustable station. Ari checks each handoff during a quiet shift. A serves the first branch below, B the second.
 
 ## Map and wage sheet
 
-Connect each branch to the field above. Write the job and program next to each on the reverse.
+Map every branch, job and program. Each line ends in supervised training → certificate.
 
-Teaching, Training & Facilitation • tutor • Learning Lab → supervised training → certificate ______
+Teaching, Training & Facilitation • tutor • Learning Lab ______
 
-Education Administration & Leadership • attendance analyst • Learning Lab → supervised training → certificate ______
+Education Administration & Leadership • attendance analyst • Learning Lab ______
 
-Early Childhood Development • activity leader • Learning Lab → supervised training → certificate ______
+Early Childhood Development • activity leader • Learning Lab ______
 
-Learner Support & Community Engagement • outreach aide • Learning Lab → supervised training → certificate ______
+Learner Support & Community Engagement • outreach aide • Learning Lab ______
 
 Practice forecast for 2027 / A 35 openings, B 40 openings.
 
-US comparison and outlook with dates __________ State comparison or gap __________
+Dated US pay and outlook ______ Colorado pay ______
 
-District entry pay, hours, conditions and cost A ______ B ______
+Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+
+District pay, hours, conditions and cost A ______ B ______
 
 Training weeks and fee in gross paid hours A ______ B ______
 

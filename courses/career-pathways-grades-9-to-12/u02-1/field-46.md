@@ -9,11 +9,13 @@ credit: ours
 
 # Resource Extraction
 
-Curio Class, 2026, invented for practice.
+District and job card by Curio Class, 2026, invented for practice.
 
 Plan reclamation using soil volume, area, schedule and cost. Read the dated jobs and safety figures.
 
 Restore 420 square meters at 0.25 m depth. Soil $17 per cubic meter. Crew covers 76 square meters daily at $211 daily. Cap $3200. District 2025/2026 jobs 91/87, reported incidents 7/4. Do not infer cause.
+
+[[s02-P19-5]]
 
 Turn 6. Record the final action and its dated support.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • reclamation plan
+- [ ] M [ ] N • volume, budget and both sources
+- [ ] M [ ] N • course → training → credential

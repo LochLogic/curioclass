@@ -9,11 +9,13 @@ credit: ours
 
 # Water Systems
 
-Curio Class, 2026, invented for practice.
+District and job card by Curio Class, 2026, invented for practice.
 
 Allocate a capped water supply under the given rule and write the users' notice.
 
 District supply 985 units. Orchard requests 610, nursery 520. Both must share the shortage equally. Show revised allocations and one concern each user could raise.
+
+[[s02-P19-4]]
 
 Turn 6. Record the final action and its dated support.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • allocation notice
+- [ ] M [ ] N • shortage rule and both sources
+- [ ] M [ ] N • course → training → credential

@@ -11,42 +11,53 @@ credit: ours
 
 Check these figures this school year.
 
-US Bureau of Labor Statistics • Occupational projections and worker characteristics. Annual median US dollars in 2025. Openings are projected annual averages in thousands for 2025 to 2035. Last column only from Colorado wage estimates, May 2023, hourly median.
+US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openings in thousands, 2025 to 2035. Colorado hourly medians, May 2023.
 
 | Occupation | US/year | Openings | Typical entry education | Colorado/hour |
 |---|---|---|---|---|
 | Market research analysts and marketing specialists | $78,760 | 82.0 | Bachelor's degree | $37.14 |
 | Advertising sales agents | $64,820 | 7.8 | High school diploma or equivalent | $33.22 |
 
-Do not subtract hourly from annual pay. These are separate snapshots. Openings are projections. Local offers and actual training costs unavailable.
+2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
+
+1. Research • full-time data analysis during business hours. CSU marketing.
+2. Sales • full-time client visits under quotas. Madison College marketing essentials certificate, 1 semester, $2,370.57.
+
+Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
+
+Row 1 starting offer • California JC-511393 • Recruitment Design and Marketing Analyst, filing date 4/5/2026. New hire, lowest base range $3,861/month before any leave exchange.
+
+Field interview • Ryan Farrell • May 2023 • US Bureau of Labor Statistics, public domain. After retail work and a 60-hour licensing class, Jeremy Rosenthal worked with marketers on materials to attract real estate clients.
 
 ## Practice district
 
-Curio Class, 2026, invented for practice. These are two separate training posts in the field. Keep them apart from national jobs.
+Curio Class, 2026, invented for practice. Intro Lab → Consumer Studies → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
 
-A. Stock planner • School course Consumer Studies after Intro Lab. Then 11 weeks of supervised stock planner training, $347. Pass a work sample for a first certificate. Entry $16/hour, 31 hours weekly, daytime team shifts with written handoffs.
+A. Stock planner • 11 weeks, $347, work sample for certificate. Start $16/hour, 31 hours/week.
 
-B. Assistant to the poll designer • School course Consumer Studies after Intro Lab. Then 13 weeks of supervised assistant to the poll designer training, $367. Pass a supervised demonstration for an introductory badge. Entry $17/hour, 32 hours weekly, daytime team shifts with written handoffs.
+B. Assistant to the poll designer • 13 weeks, $367, demonstration for badge. Start $17/hour, 32 hours/week.
 
-Robin uses a wheelchair and directs the team’s stock planner work at an adjustable station. Ari checks each handoff during a quiet shift. Post A handles Retail & Customer Experience. Post B supports Market Research, Analytics, & Ethics. Either may take the work sample through the district evening lab after the same prerequisites.
+Robin uses a wheelchair and directs the team’s stock planner work at an adjustable station. Ari checks each handoff during a quiet shift. A serves the first branch below, B the second.
 
 ## Map and wage sheet
 
-Connect each branch to the field above. Write the job and program next to each on the reverse.
+Map every branch, job and program. Each line ends in supervised training → certificate.
 
-Retail & Customer Experience • stock planner • Consumer Studies → supervised training → certificate ______
+Retail & Customer Experience • stock planner • Consumer Studies ______
 
-Market Research, Analytics, & Ethics • poll designer • Consumer Studies → supervised training → certificate ______
+Market Research, Analytics, & Ethics • poll designer • Consumer Studies ______
 
-Strategic Sales • sales adviser • Consumer Studies → supervised training → certificate ______
+Strategic Sales • sales adviser • Consumer Studies ______
 
-Marketing & Advertising • ad editor • Consumer Studies → supervised training → certificate ______
+Marketing & Advertising • ad editor • Consumer Studies ______
 
 Practice forecast for 2027 / A 30 openings, B 45 openings.
 
-US comparison and outlook with dates __________ State comparison or gap __________
+Dated US pay and outlook ______ Colorado pay ______
 
-District entry pay, hours, conditions and cost A ______ B ______
+Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+
+District pay, hours, conditions and cost A ______ B ______
 
 Training weeks and fee in gross paid hours A ______ B ______
 

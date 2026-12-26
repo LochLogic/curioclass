@@ -13,19 +13,19 @@ Curio Class, 2026, invented for practice.
 
 Cover the check below. Follow your letter. Explain one change on the back.
 
-A. A district counted 11 orders in 2022. The bulletin appeared in 2023. Label the measure ______
+A. [[s02-P41-1]] ______
 
-B/C. Worker needs evening training. Course U runs mornings for $231. V runs evenings for $287. Either certificate qualifies. Route and reason ______
+[[s02-P41-2]] ______
 
-D. One applicant filed 11 labels. Another designed a sign. Who has documented filing experience? ______
+D. [[s02-P41-3]] ______
 
-E. 77 marks in seven minutes. Per minute ______
+E. [[s02-P41-4]] ______
 
-F. Draft “I improved.” Log first try 11 correct, next 14 on the same list. Support the claim ______
+F. [[s02-P41-5]] ______
 
-G. Six folders at $4 each plus 11 dollars shipping. Total ______
+G. [[s02-P41-6]] ______
 
-H. Cover 34 cards with sleeves sold by threes. Packs ______
+H. [[s02-P41-7]] ______
 
 ## Fold away
 

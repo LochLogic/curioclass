@@ -11,46 +11,55 @@ credit: ours
 
 Check these figures this school year.
 
-US Bureau of Labor Statistics • Occupational projections and worker characteristics. Annual median US dollars in 2025. Openings are projected annual averages in thousands for 2025 to 2035. Last column only from Colorado wage estimates, May 2023, hourly median.
+US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openings in thousands, 2025 to 2035. Colorado hourly medians, May 2023.
 
 | Occupation | US/year | Openings | Typical entry education | Colorado/hour |
 |---|---|---|---|---|
 | Agricultural technicians | $49,630 | 2.8 | Associate's degree | $24.76 |
-| Food science technicians | $52,130 | 3.0 | Associate's degree | $28.23 |
+| Crop, nursery and greenhouse farmworkers and laborers | $35,660 | 72.5 | No formal credential | $17.94 |
 
-Do not subtract hourly from annual pay. These are separate snapshots. Openings are projections. Local offers and actual training costs unavailable.
+2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
+
+1. Technician • full-time field or lab sampling. Chippewa Valley Technical College agronomy management associate, 2 years, $12,049.
+2. Farmwork • seasonal outdoor crop care. Fox Valley Technical College optional horticulture and landscape certificate, 9 credits, $1,600.
+
+Row 1 starting offer • California JC-537718 • Agricultural Technician I, seasonal, filing date 11/17/2026. New hire, lowest base range $18.30/hour before any leave exchange.
+
+Field interview • Elsbeth Hamilton • June 2025 • US Bureau of Labor Statistics, public domain. Greg Hockerman studied animal and dairy science and interned in cattle genetics. He oversaw milking and herd care.
 
 ## Practice district
 
-Curio Class, 2026, invented for practice. These are two separate training posts in the field. Keep them apart from national jobs.
+Curio Class, 2026, invented for practice. Intro Lab → Agricultural Science → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
 
-A. Nursery aide • School course Agricultural Science after Intro Lab. Then 6 weeks of supervised nursery aide training, $374. Pass a work sample for a first certificate. Entry $19/hour, 31 hours weekly, daytime team shifts with written handoffs.
+A. Nursery aide • 6 weeks, $374, work sample for certificate. Start $19/hour, 31 hours/week.
 
-B. Assistant to the crop analyst • School course Agricultural Science after Intro Lab. Then 8 weeks of supervised assistant to the crop analyst training, $394. Pass a supervised demonstration for an introductory badge. Entry $20/hour, 32 hours weekly, daytime team shifts with written handoffs.
+B. Assistant to the crop analyst • 8 weeks, $394, demonstration for badge. Start $20/hour, 32 hours/week.
 
-Robin uses a wheelchair and directs the team’s nursery aide work at an adjustable station. Ari checks each handoff during a quiet shift. Post A handles Plant Systems. Post B supports Agribusiness. Either may take the work sample through the district evening lab after the same prerequisites.
+Robin uses a wheelchair and directs the team’s nursery aide work at an adjustable station. Ari checks each handoff during a quiet shift. A serves the first branch below, B the second.
 
 ## Map and wage sheet
 
-Connect each branch to the field above. Write the job and program next to each on the reverse.
+Map every branch, job and program. Each line ends in supervised training → certificate.
 
-Plant Systems • nursery aide • Agricultural Science → supervised training → certificate ______
+Plant Systems • nursery aide • Agricultural Science ______
 
-Agribusiness • crop analyst • Agricultural Science → supervised training → certificate ______
+Agribusiness • crop analyst • Agricultural Science ______
 
-Agricultural Technology & Automation • sensor technician • Agricultural Science → supervised training → certificate ______
+Agricultural Technology & Automation • sensor technician • Agricultural Science ______
 
-Animal Systems • feed planner • Agricultural Science → supervised training → certificate ______
+Animal Systems • feed planner • Agricultural Science ______
 
-Food Science & Processing • batch planner • Agricultural Science → supervised training → certificate ______
+Food Science & Processing • batch planner • Agricultural Science ______
 
-Water Systems • water dispatcher • Agricultural Science → supervised training → certificate ______
+Water Systems • water dispatcher • Agricultural Science ______
 
 Practice forecast for 2027 / A 32 openings, B 43 openings.
 
-US comparison and outlook with dates __________ State comparison or gap __________
+Dated US pay and outlook ______ Colorado pay ______
 
-District entry pay, hours, conditions and cost A ______ B ______
+Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+
+District pay, hours, conditions and cost A ______ B ______
 
 Training weeks and fee in gross paid hours A ______ B ______
 

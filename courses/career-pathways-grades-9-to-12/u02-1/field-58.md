@@ -15,7 +15,9 @@ Plan and cost a menu for 100 with a prep timeline, allergen labels and a costed 
 
 Menu for 100. Each ten plates use one $31 base pack and one $12 dairy topping pack. Bean topping $15 replaces dairy. Label milk on original. Cap $490. Allow 39 minutes preparation then 14 packing before noon.
 
-Turn 1. Rebuild your first task. Explain why accuracy matters.
+Model • A soup kit serves 8 and costs $6. For 24 bowls buy 3 kits for $18. Now price a swap, label ingredients and schedule preparation. Cover this example.
+
+Turn 1. Explain why accuracy matters.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • menu and swap
+- [ ] M [ ] N • timeline, labels and costs
+- [ ] M [ ] N • course → training → credential

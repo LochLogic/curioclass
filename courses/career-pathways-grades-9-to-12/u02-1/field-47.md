@@ -15,7 +15,9 @@ Build the current quarter's income statement and explain the largest comparable 
 
 Prior and current quarter sales $1870/$2060, wages $766/$847, rent $491/$496. Rank absolute dollar changes. Show net income.
 
-Turn 1. Rebuild your first task. Explain why accuracy matters.
+Model • April income statement in dollars. Sales revenue 930 less separate expenses of 310 for wages and 140 for rent leaves 480 net income. Now compare quarters and rank changes by size regardless of sign. Cover this example.
+
+Turn 1. Explain why accuracy matters.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • income statement
+- [ ] M [ ] N • net and largest change
+- [ ] M [ ] N • course → training → credential

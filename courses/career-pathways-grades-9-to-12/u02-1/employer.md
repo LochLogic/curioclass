@@ -11,7 +11,7 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Supply at least 167 usable sheets. Each $29 pack yields 43 usable sheets after seven lost sheets. Paid preparation takes three hours at $17.50 per hour. Cap $181. Choose a feasible purchase.
+[[s02-P15-3]]
 
 Packs ______ Used and wasted ______ Labor ______ Total and defense ______
 

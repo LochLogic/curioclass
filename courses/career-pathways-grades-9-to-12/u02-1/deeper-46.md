@@ -16,3 +16,9 @@ East evening readings 571 and 681 kWh. West 742 and 709 kWh. Identify peaks by r
 Meter analyst • School course Earth Systems after Intro Lab. Then 12 weeks of supervised meter analyst training, $434. Pass a work sample for a first certificate. Entry $21/hour, 33 hours weekly, daytime team shifts with written handoffs.
 
 Complete the field log for this turn. Decision and units ______ Evidence ______
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • peak identification
+- [ ] M [ ] N • east and west readings
+- [ ] M [ ] N • course → training → credential

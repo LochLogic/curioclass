@@ -15,7 +15,9 @@ Revise a client's design twice, check contrast against the brief, and quote the 
 
 Client wants two bold words and a contrast score above six. Gray on cream scores four. Ink on cream scores nine. Revise weight then palette. Each pass takes 35 minutes at $30 per hour.
 
-Turn 1. Rebuild your first task. Explain why accuracy matters.
+Model • A caption takes 18 minutes. At $20 per hour, 18/60 × $20 = $6. Now price two revisions and check the contrast score. Cover this example.
+
+Turn 1. Explain why accuracy matters.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 
@@ -28,3 +30,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • design revisions and quote
+- [ ] M [ ] N • contrast and paid time
+- [ ] M [ ] N • course → training → credential

@@ -15,7 +15,9 @@ Plan and teach a 15-minute lesson to a small group. Compare the two checks and r
 
 Teach a sorting rule. Triangle files get two tabs, circles one, squares none. Use the lesson strip and different symbols each turn. Compare learner marks.
 
-Turn 1. Rebuild your first task. Explain why accuracy matters.
+Model • Point, reason, example. Keep tabs visible so readers can locate files. A tab above the edge stays visible. Now teach a rule and revise a cue using two checks. Cover this example.
+
+Turn 1. Explain why accuracy matters.
 
 Turn 2. Report what happened, what it means and what to do.
 
@@ -32,3 +34,9 @@ Branch ______ Duty ______ School → training → first credential _____________
 Plan step and reason __________ Skill used, why it matters and proof __________
 
 Written cue __________ Correction and result __________
+
+Teacher ticks one per line for today’s work. M = met, N = not yet.
+
+- [ ] M [ ] N • lesson and revision
+- [ ] M [ ] N • before and after checks
+- [ ] M [ ] N • course → training → credential

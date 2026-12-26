@@ -11,46 +11,57 @@ credit: ours
 
 Check these figures this school year.
 
-US Bureau of Labor Statistics • Occupational projections and worker characteristics. Annual median US dollars in 2025. Openings are projected annual averages in thousands for 2025 to 2035. Last column only from Colorado wage estimates, May 2023, hourly median.
+US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openings in thousands, 2025 to 2035. Colorado hourly medians, May 2023.
 
 | Occupation | US/year | Openings | Typical entry education | Colorado/hour |
 |---|---|---|---|---|
 | Logisticians | $82,320 | 26.6 | Bachelor's degree | $43.94 |
-| Cargo and freight agents | $52,260 | 9.0 | High school diploma or equivalent | $23.00 |
+| Stockers and order fillers | $37,330 | 430.7 | No formal credential | $18.76 |
 
-Do not subtract hourly from annual pay. These are separate snapshots. Openings are projections. Local offers and actual training costs unavailable.
+2026 Occupational Outlook Handbook schedules and settings. Program examples checked December 2026. Other hiring rules may apply.
+
+1. Logistics • fast-paced scheduling, sometimes over 40 hours. CSU supply chain management.
+2. Stock • warehouse orders, possible night shifts. Madison College supply chain assistant diploma, 1 year, $5,723.10 before experience.
+
+Colorado State University (CSU) bachelor’s • $13,803 resident base tuition and fees after stipend, 2025-26, 15 credits/term. Four years unchanged would cost $55,212 before extras.
+
+Row 2 starting offer • California JC-535717 • Warehouse Worker, journey level, filing date 11/5/2026. New hire, lowest base range $3,875/month before any leave exchange.
+
+Field interview • Ryan Farrell • May 2026 • US Bureau of Labor Statistics, public domain. Wallace Sermons learned procurement in federal contracting jobs. He helped state agencies work through purchasing problems.
 
 ## Practice district
 
-Curio Class, 2026, invented for practice. These are two separate training posts in the field. Keep them apart from national jobs.
+Curio Class, 2026, invented for practice. Intro Lab → Logistics → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
 
-A. Route planner • School course Logistics after Intro Lab. Then 10 weeks of supervised route planner training, $512. Pass a work sample for a first certificate. Entry $17/hour, 32 hours weekly, daytime team shifts with written handoffs.
+A. Route planner • 10 weeks, $512, work sample for certificate. Start $17/hour, 32 hours/week.
 
-B. Assistant to the inventory clerk • School course Logistics after Intro Lab. Then 12 weeks of supervised assistant to the inventory clerk training, $532. Pass a supervised demonstration for an introductory badge. Entry $18/hour, 33 hours weekly, daytime team shifts with written handoffs.
+B. Assistant to the inventory clerk • 12 weeks, $532, demonstration for badge. Start $18/hour, 33 hours/week.
 
-Robin uses a wheelchair and directs the team’s route planner work at an adjustable station. Ari checks each handoff during a quiet shift. Post A handles Planning & Logistics. Post B supports Purchasing & Warehousing. Either may take the work sample through the district evening lab after the same prerequisites.
+Robin uses a wheelchair and directs the team’s route planner work at an adjustable station. Ari checks each handoff during a quiet shift. A serves the first branch below, B the second.
 
 ## Map and wage sheet
 
-Connect each branch to the field above. Write the job and program next to each on the reverse.
+Map every branch, job and program. Each line ends in supervised training → certificate.
 
-Planning & Logistics • route planner • Logistics → supervised training → certificate ______
+Planning & Logistics • route planner • Logistics ______
 
-Purchasing & Warehousing • inventory clerk • Logistics → supervised training → certificate ______
+Purchasing & Warehousing • inventory clerk • Logistics ______
 
-Air & Space Transportation • flight planner • Logistics → supervised training → certificate ______
+Air & Space Transportation • flight planner • Logistics ______
 
-Marine Transportation • load planner • Logistics → supervised training → certificate ______
+Marine Transportation • load planner • Logistics ______
 
-Ground & Rail Transportation • transit scheduler • Logistics → supervised training → certificate ______
+Ground & Rail Transportation • transit scheduler • Logistics ______
 
-Maintenance & Repair • repair estimator • Logistics → supervised training → certificate ______
+Maintenance & Repair • repair estimator • Logistics ______
 
 Practice forecast for 2027 / A 41 openings, B 34 openings.
 
-US comparison and outlook with dates __________ State comparison or gap __________
+Dated US pay and outlook ______ Colorado pay ______
 
-District entry pay, hours, conditions and cost A ______ B ______
+Schedules and conditions ______ Posted rate and date ______ Credential, time and cost ______
+
+District pay, hours, conditions and cost A ______ B ______
 
 Training weeks and fee in gross paid hours A ______ B ______
 

@@ -25,4 +25,10 @@ Curio Class, 2026, invented for practice.
 
 Duty ______ Course ______ Training ______ Credential ______ Step ______
 
+Use the criteria on the attached replacement. Tick one per line for this turn. M = met, N = not yet.
+
+- [ ] M [ ] N • assigned decision ______
+- [ ] M [ ] N • supporting measure or constraint ______
+- [ ] M [ ] N • course → training → credential
+
 Skill, reason and trace ______ Written cue ______ Repair ______

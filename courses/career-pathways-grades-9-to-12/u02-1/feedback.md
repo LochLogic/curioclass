@@ -9,6 +9,8 @@ credit: ours
 
 # Private return strip
 
+Tick met or not yet for each line on the selected brief or its attached replacement log. On repeated turns date a fresh set of marks alongside the first. Return it with the written change.
+
 Use one minute to compare, three to amend and one to verify.
 
 A • “My starting rate here” beside “US median for the printed year.” Trace the heading to the number. Restore year, area, group and unit.
