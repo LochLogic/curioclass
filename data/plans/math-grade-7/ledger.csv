@@ -638,3 +638,341 @@ math-grade-7,u04-3,,case,Small shares and repeating blocks,Day 58. Test 0.6% of 
 math-grade-7,u04-3,,case,Equal gains on unequal bases,Day 58. Teacher example compares a gain of 9 on 150 and on 225.,planned,
 math-grade-7,u04-3,,case,Machine coverage and a missing starting volume,Reserve exit 58. Area 2/3 square meter per 4/9 liter and final 84 liters at 120%.,planned,
 math-grade-7,u04-3,,case,Earlier work across the mid-unit check,"Days 55 to 58. Test factor 13, halve 37, undo factor 9, read (1,19), scale 11 by 8, read (7,119) and square factor 4.",planned,
+math-grade-7,u04-4,,term,percent,"review of math-grade-6 u03-3 [percent], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-4,,term,whole,"review of math-grade-6 u03-3 [whole], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-4,,term,100%,"review of math-grade-6 u03-3 [100%], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-4,,routine,Align the whole with 100%,"review of math-grade-6 u03-3 [Align the whole with 100%], planned only. Choose the reference from the local labels before taking a share.",planned,
+math-grade-7,u04-4,,model,double-number-line,"review of math-grade-6 u03-3 [double-number-line], planned only. Rebuild the representation on blank paper and connect the labels to a calculation.",planned,
+math-grade-7,u04-4,,model,tape-diagram,"review of math-grade-6 u03-3 [tape-diagram], planned only. Rebuild the representation on blank paper and connect the labels to a calculation.",planned,
+math-grade-7,u04-4,,routine,Warm-up and repair,"review of math-grade-7 u03-3 [Warm-up and repair], planned only. Show one response per student and exchange explanations in simultaneous pairs.",planned,
+math-grade-7,u04-4,,routine,Partner turns,"review of math-grade-7 u03-3 [Partner turns], planned only. Show one response per student and exchange explanations in simultaneous pairs.",planned,
+math-grade-7,u04-4,,notation,y = kx,"review of math-grade-7 u02-2 [y = kx], planned only. Check an earlier rule with new inputs.",planned,
+math-grade-7,u04-4,,term,base,"review of math-grade-7 u04-2 [base], planned only. Identify the amount multiplied in the new setting.",planned,no
+math-grade-7,u04-4,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Identify the amount multiplied in the new setting.",planned,no
+math-grade-7,u04-4,,term,percent increase,"review of math-grade-7 u04-2 [percent increase], planned only. Compare the amount gained or lost with the original price.",planned,no
+math-grade-7,u04-4,,term,percent decrease,"review of math-grade-7 u04-2 [percent decrease], planned only. Compare the amount gained or lost with the original price.",planned,no
+math-grade-7,u04-4,,term,discount,"review of math-grade-7 u04-2 [discount], planned only. Compare the amount gained or lost with the original price.",planned,no
+math-grade-7,u04-4,,term,unit rate,"review of math-grade-6 u02-2 [unit rate], planned only. Name the denominator unit before dividing.",planned,no
+math-grade-7,u04-4,,term,per,"review of math-grade-6 u02-2 [per], planned only. Name the denominator unit before dividing.",planned,no
+math-grade-7,u04-4,,routine,Label the divisor before scaling,"review of math-grade-7 u04-1 [Label the divisor before scaling], planned only. Use a fresh fractional rate with its own unit labels.",planned,
+math-grade-7,u04-4,,term,ratio of fractions,"review of math-grade-7 u04-1 [ratio of fractions], planned only. Use a fresh fractional rate with its own unit labels.",planned,no
+math-grade-7,u04-4,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Keep the initial quantity visible when finding the final amount.",planned,
+math-grade-7,u04-4,,term,square meter,"review of math-grade-6 u01-2 [square meter], planned only. Label each direction of the saved coverage rate.",planned,no
+math-grade-7,u04-4,,term,liter,"review of math-grade-7 u04-1 [liter], planned only. Keep unit labels in fractional quotients.",planned,no
+math-grade-7,u04-4,,term,hour,"review of math-grade-7 u04-1 [hour], planned only. Keep unit labels in fractional quotients.",planned,no
+math-grade-7,u04-4,,term,scale factor,"review of math-grade-7 u01-1 [scale factor], planned only. Use new lengths in retrieval.",planned,no
+math-grade-7,u04-4,,term,radius,"review of math-grade-7 u03-1 [radius], planned only. Retrieve the two-to-one length relationship with fresh values.",planned,no
+math-grade-7,u04-4,,term,diameter,"review of math-grade-7 u03-1 [diameter], planned only. Retrieve the two-to-one length relationship with fresh values.",planned,no
+math-grade-7,u04-4,,term,point,"review of math-grade-7 u02-4 [point], planned only. Read distance at a stated time in a short return task.",planned,no
+math-grade-7,u04-4,,routine,Test every row,"review of math-grade-7 u02-1 [Test every row], planned only. Day 60. Test both pairs before accepting a multiplier.",planned,
+math-grade-7,u04-4,,routine,Check against one percent,"review of math-grade-7 u04-3 [Check against one percent], planned only. Use the relevant benchmark or mass label in fresh calculations.",planned,
+math-grade-7,u04-4,,term,kilogram,"review of math-grade-7 u04-3 [kilogram], planned only. Use the relevant benchmark or mass label in fresh calculations.",planned,no
+math-grade-7,u04-4,,term,gram,"review of math-grade-7 u04-3 [gram], planned only. Use the relevant benchmark or mass label in fresh calculations.",planned,no
+math-grade-7,u04-4,,case,Loom making fourteen rows per minute,"review of math-grade-7 u02-2 [Loom making fourteen rows per minute], planned only. Day 62 changes the question to fiber mass per hour. Use no prior numbers.",planned,
+math-grade-7,u04-4,,term,tax,Day 59. A charge set by the stated rule on a specified amount.,planned,yes
+math-grade-7,u04-4,,term,tip,Day 59. An amount added for service using the supplied terms.,planned,yes
+math-grade-7,u04-4,,term,gratuity,Day 59. Another word for the stated tip.,planned,yes
+math-grade-7,u04-4,,term,markup,Day 60. A price increase measured from the cost given.,planned,yes
+math-grade-7,u04-4,,term,markdown,Day 60. A price reduction measured from the listed amount.,planned,yes
+math-grade-7,u04-4,,term,surcharge,Day 60. An extra charge added to the given price.,planned,yes
+math-grade-7,u04-4,,term,commission,Day 60. Pay calculated as a stated share of sales.,planned,yes
+math-grade-7,u04-4,,term,fee,Day 60. A charge for a service that can be fixed or proportional to a named amount.,planned,yes
+math-grade-7,u04-4,,term,flat fee,Day 60. A fee that stays the same when the amount of sales changes.,planned,yes
+math-grade-7,u04-4,,term,interest,Day 61. Money earned on a stated amount over time in the supplied examples.,planned,yes
+math-grade-7,u04-4,,term,simple interest,Day 61. The same rate applies to the original amount in every year.,planned,yes
+math-grade-7,u04-4,,term,principal,Day 61. The original amount used to calculate simple interest.,planned,yes
+math-grade-7,u04-4,,term,annual,Day 61. For each year.,planned,yes
+math-grade-7,u04-4,,term,balance,Day 61. The starting money together with interest earned so far.,planned,yes
+math-grade-7,u04-4,,term,net percent change,Day 61. Compare the overall change with the initial amount and give its direction.,planned,yes
+math-grade-7,u04-4,,material,Uncut charge statements,Days 60 and 61. Label slips by number and refer to them on one intact page.,planned,
+math-grade-7,u04-4,,routine,Trace each charge to its base,Days 59 and 60. Draw an arrow to the stated amount before calculating.,planned,
+math-grade-7,u04-4,,routine,Audit successive changes,"Day 61. Plan the order, estimate, calculate and revise the first incompatible step.",planned,
+math-grade-7,u04-4,,case,Day 59 divisor and whole labels,Compare 39 g along 13 cm and 198 at 110%. Retry 65 g along 13 cm or 187 at 110%.,planned,
+math-grade-7,u04-4,,case,Taxable part and separate service terms,Day 59. Contrast 55 with 57.20 and restrict tax to 42 on a separate order.,planned,
+math-grade-7,u04-4,,case,Tips after tax at two prices,Day 59. Use 42 and 32.80 at 9% tax with a 14% tip on each taxed amount.,planned,
+math-grade-7,u04-4,,case,Incorrect tip on an untaxed bill,Reserve exit 59. Check the 75 dollar receipt and correct the total to 93.,planned,
+math-grade-7,u04-4,,case,Independent price tags,Day 60. Work with 95 plus 19 and 132 less 33. Recover the cost behind 156 and reduce 260.,planned,
+math-grade-7,u04-4,,case,Fees and commissions on separate slips,Day 60. Compare 7 flat with 3% of 220. Compute 6.4% of 375 and 4% of 220 and 330. Take a quarter of the latter commission.,planned,
+math-grade-7,u04-4,,case,Partial exemption on an order,Day 60 repair. Exclude 11 from 66 before charging 4%.,planned,
+math-grade-7,u04-4,,case,Two missing rates and a commission record,Reserve exit 60. Trace 60 to 78 to 70.20. Check 3.5% on 480 before a fee of 4.,planned,
+math-grade-7,u04-4,,case,Equal additions and a known annual amount,Day 61. Use 320 at 1.5% and an annual 8.40 at 3%. Repair 6.4% on 125 separately.,planned,
+math-grade-7,u04-4,,case,Two reductions on a single tag,"Day 61. After the 100 to 110 to 99 contrast, audit 14 off 140 then a quarter off the remainder.",planned,
+math-grade-7,u04-4,,case,Discount before tax and two years of interest,Reserve exit 61. Check the 108 claim on a 120 purchase and the 180 agreement at 2.5%.,planned,
+math-grade-7,u04-4,,case,Constant yearly addition and recovery,Day 62. Contrast 100 and 105. Infer a rate from 33 earned over three years on 275. Repair with 210 or halve 128 twice.,planned,
+math-grade-7,u04-4,,case,Fiber mass over a shift,Day 62. Use 5/11 kg in 2/7 hour and extend to 11 hours. Mix with a 12% increase on 225.,planned,
+math-grade-7,u04-4,,case,Saved coating rate pair,Reserve S1. Use 2/5 liter and 3/4 square meter on day 62 only. Revise on day 63.,planned,
+math-grade-7,u04-4,,case,Saved comparison of fixed balances,"Reserve S2. Compare 250 at zero and 2.4% for one, three and five years. Revise on day 63.",planned,
+math-grade-7,u04-4,,case,Backward from a four-year balance,Reserve exit 62. Infer 3.75% from 480 becoming 552 and compare at year two.,planned,
+math-grade-7,u04-4,,case,Offers with separate fees and posted estimate,Reserve N2 for day 67. Offer bases 80 and 90. Use 68.40 only in this decision.,planned,
+math-grade-7,u04-4,,case,Two charges on a single untaxed bill,Reserve N3 for day 67. Both charges use 36.,planned,
+math-grade-7,u04-4,,case,Net rate and a flat deduction from commission,Reserve N4 for day 67. Use 50 for the price and 350 for sales.,planned,
+math-grade-7,u04-4,,case,Returns among money tasks,"Days 59 to 62. Check factors 17 and 11, reverse 162 and 184, compare 184 with 92, read the 117 m point, divide 3/8 by 5/7 and double radii 13.4 and 14.3.",planned,
+math-grade-7,u04-5,,term,percent,"review of math-grade-6 u03-3 [percent], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-6,,term,percent,"review of math-grade-6 u03-3 [percent], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-5,,term,whole,"review of math-grade-6 u03-3 [whole], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-6,,term,whole,"review of math-grade-6 u03-3 [whole], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-5,,term,100%,"review of math-grade-6 u03-3 [100%], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-6,,term,100%,"review of math-grade-6 u03-3 [100%], planned only. Choose the reference from the local labels before taking a share.",planned,no
+math-grade-7,u04-5,,routine,Align the whole with 100%,"review of math-grade-6 u03-3 [Align the whole with 100%], planned only. Choose the reference from the local labels before taking a share.",planned,
+math-grade-7,u04-6,,routine,Align the whole with 100%,"review of math-grade-6 u03-3 [Align the whole with 100%], planned only. Choose the reference from the local labels before taking a share.",planned,
+math-grade-7,u04-5,,model,double-number-line,"review of math-grade-6 u03-3 [double-number-line], planned only. Rebuild the representation on blank paper and connect the labels to a calculation.",planned,
+math-grade-7,u04-6,,model,double-number-line,"review of math-grade-6 u03-3 [double-number-line], planned only. Rebuild the representation on blank paper and connect the labels to a calculation.",planned,
+math-grade-7,u04-5,,model,tape-diagram,"review of math-grade-6 u03-3 [tape-diagram], planned only. Rebuild the representation on blank paper and connect the labels to a calculation.",planned,
+math-grade-7,u04-6,,model,tape-diagram,"review of math-grade-6 u03-3 [tape-diagram], planned only. Rebuild the representation on blank paper and connect the labels to a calculation.",planned,
+math-grade-7,u04-5,,routine,Warm-up and repair,"review of math-grade-7 u03-3 [Warm-up and repair], planned only. Show one response per student and exchange explanations in simultaneous pairs.",planned,
+math-grade-7,u04-6,,routine,Warm-up and repair,"review of math-grade-7 u03-3 [Warm-up and repair], planned only. Show one response per student and exchange explanations in simultaneous pairs.",planned,
+math-grade-7,u04-5,,routine,Partner turns,"review of math-grade-7 u03-3 [Partner turns], planned only. Show one response per student and exchange explanations in simultaneous pairs.",planned,
+math-grade-7,u04-6,,routine,Partner turns,"review of math-grade-7 u03-3 [Partner turns], planned only. Show one response per student and exchange explanations in simultaneous pairs.",planned,
+math-grade-7,u04-5,,notation,y = kx,"review of math-grade-7 u02-2 [y = kx], planned only. Check an earlier rule with new inputs.",planned,
+math-grade-7,u04-6,,notation,y = kx,"review of math-grade-7 u02-2 [y = kx], planned only. Check an earlier rule with new inputs.",planned,
+math-grade-7,u04-5,,term,base,"review of math-grade-7 u04-2 [base], planned only. Identify the amount multiplied in the new setting.",planned,no
+math-grade-7,u04-6,,term,base,"review of math-grade-7 u04-2 [base], planned only. Identify the amount multiplied in the new setting.",planned,no
+math-grade-7,u04-5,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Identify the amount multiplied in the new setting.",planned,no
+math-grade-7,u04-6,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Identify the amount multiplied in the new setting.",planned,no
+math-grade-7,u04-6,,term,percent increase,"review of math-grade-7 u04-2 [percent increase], planned only. Compare the amount gained or lost with the original price.",planned,no
+math-grade-7,u04-6,,term,percent decrease,"review of math-grade-7 u04-2 [percent decrease], planned only. Compare the amount gained or lost with the original price.",planned,no
+math-grade-7,u04-6,,term,discount,"review of math-grade-7 u04-2 [discount], planned only. Compare the amount gained or lost with the original price.",planned,no
+math-grade-7,u04-6,,term,unit rate,"review of math-grade-6 u02-2 [unit rate], planned only. Name the denominator unit before dividing.",planned,no
+math-grade-7,u04-6,,term,per,"review of math-grade-6 u02-2 [per], planned only. Name the denominator unit before dividing.",planned,no
+math-grade-7,u04-6,,routine,Label the divisor before scaling,"review of math-grade-7 u04-1 [Label the divisor before scaling], planned only. Use a fresh fractional rate with its own unit labels.",planned,
+math-grade-7,u04-6,,term,ratio of fractions,"review of math-grade-7 u04-1 [ratio of fractions], planned only. Use a fresh fractional rate with its own unit labels.",planned,no
+math-grade-7,u04-6,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Keep the initial quantity visible when finding the final amount.",planned,
+math-grade-7,u04-6,,term,square meter,"review of math-grade-6 u01-2 [square meter], planned only. Label each direction of the saved coverage rate.",planned,no
+math-grade-7,u04-6,,term,liter,"review of math-grade-7 u04-1 [liter], planned only. Keep unit labels in fractional quotients.",planned,no
+math-grade-7,u04-6,,term,hour,"review of math-grade-7 u04-1 [hour], planned only. Keep unit labels in fractional quotients.",planned,no
+math-grade-7,u04-5,,term,scale factor,"review of math-grade-7 u01-1 [scale factor], planned only. Use new lengths in retrieval.",planned,no
+math-grade-7,u04-5,,term,radius,"review of math-grade-7 u03-1 [radius], planned only. Retrieve the two-to-one length relationship with fresh values.",planned,no
+math-grade-7,u04-6,,term,radius,"review of math-grade-7 u03-1 [radius], planned only. Retrieve the two-to-one length relationship with fresh values.",planned,no
+math-grade-7,u04-5,,term,diameter,"review of math-grade-7 u03-1 [diameter], planned only. Retrieve the two-to-one length relationship with fresh values.",planned,no
+math-grade-7,u04-6,,term,diameter,"review of math-grade-7 u03-1 [diameter], planned only. Retrieve the two-to-one length relationship with fresh values.",planned,no
+math-grade-7,u04-5,,term,point,"review of math-grade-7 u02-4 [point], planned only. Read distance at a stated time in a short return task.",planned,no
+math-grade-7,u04-5,,case,Three squares measured twice,"review of math-grade-7 u03-1 [Three squares measured twice], planned only. Day 63. Compare readings of one edge with new lengths.",planned,
+math-grade-7,u04-5,,term,measurement noise,"review of math-grade-7 u03-1 [measurement noise], planned only. Day 63. Compare readings of one edge with new lengths.",planned,no
+math-grade-7,u04-5,,term,millimeter,"review of math-grade-7 u01-1 [millimeter], planned only. Distinguish ruler steps from measured gaps.",planned,no
+math-grade-7,u04-5,,term,centimeter,"review of math-grade-7 u01-3 [centimeter], planned only. Compare equal lengths in the same unit.",planned,no
+math-grade-7,u04-5,,term,gram,"review of math-grade-7 u04-3 [gram], planned only. Keep units attached to absolute differences.",planned,no
+math-grade-7,u04-5,,term,milliliter,"review of math-grade-7 u04-3 [milliliter], planned only. Keep units attached to absolute differences.",planned,no
+math-grade-7,u04-5,,term,denominator,"review of math-grade-7 u04-1 [denominator], planned only. Label the positive reference quantity below the fraction bar.",planned,no
+math-grade-7,u04-5,,term,interval,"review of math-grade-6 u02-2 [interval], planned only. Day 65. Extend the familiar span between marks to all permitted readings.",planned,no
+math-grade-7,u04-5,,term,at most,"review of math-grade-6 s07 [at most], planned only. Include equality when testing a limit.",planned,no
+math-grade-7,u04-6,,term,unlike denominators,"review of math-grade-5 u09-1 [unlike denominators], planned only. Day 68 readiness only. Use equal units to combine or remove parts. Send separate evidence to day 71.",planned,no
+math-grade-7,u04-6,,term,common denominator,"review of math-grade-5 u09-1 [common denominator], planned only. Day 68 readiness only. Use equal units to combine or remove parts. Send separate evidence to day 71.",planned,no
+math-grade-7,u04-6,,term,same whole,"review of math-grade-5 u09-1 [same whole], planned only. Day 68 readiness only. Use equal units to combine or remove parts. Send separate evidence to day 71.",planned,no
+math-grade-7,u04-6,,term,equivalent,"review of math-grade-5 u09-1 [equivalent], planned only. Day 68 readiness only. Use equal units to combine or remove parts. Send separate evidence to day 71.",planned,no
+math-grade-7,u04-6,,model,fraction-strip,"review of math-grade-5 u09-1 [fraction-strip], planned only. Day 68 readiness only. Use equal units to combine or remove parts. Send separate evidence to day 71.",planned,
+math-grade-7,u04-6,,term,assumption,"review of math-grade-6 u02-3 [assumption], planned only. Day 66. State the allocation rule and the evidence needed to test it.",planned,no
+math-grade-7,u04-6,,case,Steady school cleaning plans,"review of math-grade-7 u02-5 [Steady school cleaning plans], planned only. Day 66. Use a fresh water rate and identify an unsupported outcome.",planned,
+math-grade-7,u04-6,,routine,Separate water totals from cleaning outcomes,"review of math-grade-7 u02-5 [Separate water totals from cleaning outcomes], planned only. Day 66. Use a fresh water rate and identify an unsupported outcome.",planned,
+math-grade-7,u04-6,,case,Wire at twelve grams per centimeter,"review of math-grade-7 u02-4 [Wire at twelve grams per centimeter], planned only. Day 68. Reverse the rate at a new length.",planned,
+math-grade-7,u04-6,,routine,Private component repair and change record,"review of math-grade-7 u03-3 [Private component repair and change record], planned only. Day 68. Return a priority privately and verify the change on a fresh case.",planned,
+math-grade-7,u04-6,,case,"Length ratio, extended rectangle and speed","review of math-grade-7 u04-1 [Length ratio, extended rectangle and speed], planned only. Reserve the original assessment items for day 67 only.",planned,
+math-grade-7,u04-6,,case,Five views of trim and panel,"review of math-grade-7 u04-1 [Five views of trim and panel], planned only. Reserve the original assessment items for day 67 only.",planned,
+math-grade-7,u04-6,,case,Two independent decimal expansions,"review of math-grade-7 u04-2 [Two independent decimal expansions], planned only. Reserve these for the final sheet on day 67.",planned,
+math-grade-7,u04-6,,case,Surcharge identity,"review of math-grade-7 u04-2 [Surcharge identity], planned only. Reserve these for the final sheet on day 67.",planned,
+math-grade-7,u04-6,,term,long division,"review of math-grade-7 u04-2 [long division], planned only. Day 67. Require written evidence of termination or a cycle.",planned,no
+math-grade-7,u04-6,,term,remainder,"review of math-grade-7 u04-2 [remainder], planned only. Day 67. Require written evidence of termination or a cycle.",planned,no
+math-grade-7,u04-6,,term,terminating decimal,"review of math-grade-7 u04-2 [terminating decimal], planned only. Day 67. Require written evidence of termination or a cycle.",planned,no
+math-grade-7,u04-6,,term,repeating decimal,"review of math-grade-7 u04-2 [repeating decimal], planned only. Day 67. Require written evidence of termination or a cycle.",planned,no
+math-grade-7,u04-6,,notation,Bar notation and repeating dots,"review of math-grade-7 u04-2 [Bar notation and repeating dots], planned only. Day 67. Require written evidence of termination or a cycle.",planned,
+math-grade-7,u04-6,,term,constant of proportionality,"review of math-grade-7 u04-1 [constant of proportionality], planned only. Day 67. Read the five supplied views and account for units in both directions.",planned,no
+math-grade-7,u04-6,,term,graph,"review of math-grade-7 u04-1 [graph], planned only. Day 67. Read the five supplied views and account for units in both directions.",planned,no
+math-grade-7,u04-6,,model,coordinate-plane,"review of math-grade-7 u04-1 [coordinate-plane], planned only. Day 67. Read the five supplied views and account for units in both directions.",planned,
+math-grade-7,u04-6,,model,ratio-table,"review of math-grade-7 u04-1 [ratio-table], planned only. Day 67. Read the five supplied views and account for units in both directions.",planned,
+math-grade-7,u04-5,,term,accepted value,Day 63. The supplied reference against which to compare a reading.,planned,yes
+math-grade-7,u04-5,,term,measured value,Day 63. The reading obtained when an object is measured.,planned,yes
+math-grade-7,u04-5,,term,precision,Day 63. How finely the scale can distinguish readings in this comparison.,planned,yes
+math-grade-7,u04-5,,term,absolute error,Day 63. The distance from the reading to the accepted value in the original units.,planned,yes
+math-grade-7,u04-5,,term,percent error,Day 63. Absolute error expressed as a percent of the positive accepted value.,planned,yes
+math-grade-7,u04-5,,term,maximum error,Day 65. The largest permitted distance from the reference.,planned,yes
+math-grade-7,u04-5,,term,inclusive interval,"Day 65. All values from the lower limit through the upper limit, including both.",planned,yes
+math-grade-7,u04-5,,routine,Compare gaps against their references,Day 63. Align zeros and compare each difference with its own whole.,planned,
+math-grade-7,u04-5,,routine,Test both directions of a reading,Day 64. Substitute each candidate and verify the relative distance.,planned,
+math-grade-7,u04-5,,routine,Mark equal distances about a reference,Day 65. Shade through both included endpoints for a maximum.,planned,
+math-grade-7,u04-5,,case,Fixed additions before revision,Day 63. Contrast 4% of 325 and 338 and retry with 425.,planned,
+math-grade-7,u04-5,,case,Pencil read at two precisions,Day 63. Measure twice with different steps. Fall back to 16 cm and 157 mm.,planned,
+math-grade-7,u04-5,,case,Equal gaps on different lengths,Day 63. Compare 42 against 40 and 123 against 125. Use a gap of 4 on 160 and 320.,planned,
+math-grade-7,u04-5,,case,Two errors on one short reading,Reserve exit 63. Compare a 27 cm measurement with 30 cm.,planned,
+math-grade-7,u04-5,,case,Reference and two possible readings,Day 64. Contrast 18 and 20. Generate both readings exactly 4% from 350 mL and repair 7 against 140.,planned,
+math-grade-7,u04-5,,case,Two references for one volume,Day 64. A reading of 297 mL at 10% error allows 270 and 330.,planned,
+math-grade-7,u04-5,,case,Scale label test,Reserve exit 64. Check 54 g against 60 g with an 8% limit.,planned,
+math-grade-7,u04-5,,case,Exact or maximum distance,Day 65. Sort statements for 100 mL and restore the limit opposite 390 about 375 g.,planned,
+math-grade-7,u04-5,,case,Readings generated inside a liquid range,Day 65. Use 450 mL with a 3% limit. Repair 9 g against 150 g.,planned,
+math-grade-7,u04-5,,case,Length just beyond the allowed span,Reserve exit 65. Check 233 against the full interval for 240 mm at 2.5%.,planned,
+math-grade-7,u04-5,,case,Mixed returns during error work,"Days 63 to 65. Use 8.2 and 8.3 cm, 145 to 174, factors 16 and 13, 19 to 133, 11 against 220, the 136 m point and diameter 39.",planned,
+math-grade-7,u04-6,,term,receipts,Day 66. In the storehouse model these are the incoming units.,planned,yes
+math-grade-7,u04-6,,material,Garden resource statements,Day 66. One page of invented totals and plot counts replaces outside reports.,planned,
+math-grade-7,u04-6,,routine,Compare totals with equal shares,Day 66. State how the quantity is divided and test the assumption against what the statement supplies.,planned,
+math-grade-7,u04-6,,case,Last boundary repair,Day 66. Compare 4% about 150 and 3% about 500.,planned,
+math-grade-7,u04-6,,case,Imagined storehouse receipts,Day 66. Use 5% of 340 arriving units and distinguish 300 already available.,planned,
+math-grade-7,u04-6,,case,Changing garden counts,Day 66. Compare 360 L for 12 plots with 414 for 18. Pose a new question for 525 L and 420 L over 21 and 14 plots.,planned,
+math-grade-7,u04-6,,case,Household deliveries and a tax claim,Reserve exit 66. Total rises from 200 to 250 with a stated 2% share of the new total.,planned,
+math-grade-7,u04-6,,case,Return of rate and whole contrasts,"Day 68. Use 9 m in 4 seconds, 130 plus 13, 112 at 80% and two halvings of 160.",planned,
+math-grade-7,u04-6,,case,Return of decimal and context contrasts,"Day 68. Use 0.8%, one third, 3% on 400, 88 against 96 and two splits of 140.",planned,
+math-grade-7,u04-6,,case,Rate or ray retry,"Day 68. Use 7/10 m in 2/9 minute or a ray through (6,21).",planned,
+math-grade-7,u04-6,,case,Whole and decimal retries,"Day 68. Increase 175 by 12%, recover 230, reduce 320 twice, take 0.4% of 550 or divide 2 by 11.",planned,
+math-grade-7,u04-6,,case,Context retries and a counterexample,"Day 68. Use 450 at 4%, 160 of 210, 171 against 190, 650 at 2%, splits of 132 or gains of 12 on 150 and 300.",planned,
+math-grade-7,u04-6,,case,Water joined in a container,Reserve day 68 readiness. Join 1/3 liter and 1/4 liter with one common whole.,planned,
+math-grade-7,u04-6,,case,Ribbon remaining after use,Reserve day 68 readiness. Subtract 1/4 meter from 5/6 meter with an explanation.,planned,
+math-grade-7,u04-6,,case,Returns across the unit decision,"Days 66 to 68. Use 11 L per minute for seven minutes, radius 9.6, factor 23, wire length 11 and 17 to 119.",planned,
+math-grade-7,u04-5,,term,principal,"review of math-grade-7 u04-4 [principal], planned only. Day 63. Check the unchanged amount before revising the saved sheet.",planned,no
+math-grade-7,u04-5,,term,simple interest,"review of math-grade-7 u04-4 [simple interest], planned only. Day 63. Check the unchanged amount before revising the saved sheet.",planned,no
+math-grade-7,u04-6,,term,tax,"review of math-grade-7 u04-4 [tax], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,tip,"review of math-grade-7 u04-4 [tip], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,gratuity,"review of math-grade-7 u04-4 [gratuity], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,markup,"review of math-grade-7 u04-4 [markup], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,markdown,"review of math-grade-7 u04-4 [markdown], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,commission,"review of math-grade-7 u04-4 [commission], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,fee,"review of math-grade-7 u04-4 [fee], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,principal,"review of math-grade-7 u04-4 [principal], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,simple interest,"review of math-grade-7 u04-4 [simple interest], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,surcharge,"review of math-grade-7 u04-4 [surcharge], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,net percent change,"review of math-grade-7 u04-4 [net percent change], planned only. Check each named amount in the assessment or the returned record.",planned,no
+math-grade-7,u04-6,,term,absolute error,"review of math-grade-7 u04-5 [absolute error], planned only. Day 67. Evaluate a price estimate and identify both allowed limits.",planned,no
+math-grade-7,u04-6,,term,accepted value,"review of math-grade-7 u04-5 [accepted value], planned only. Day 67. Evaluate a price estimate and identify both allowed limits.",planned,no
+math-grade-7,u04-6,,term,percent error,"review of math-grade-7 u04-5 [percent error], planned only. Day 67. Evaluate a price estimate and identify both allowed limits.",planned,no
+math-grade-7,u04-6,,term,inclusive interval,"review of math-grade-7 u04-5 [inclusive interval], planned only. Day 67. Evaluate a price estimate and identify both allowed limits.",planned,no
+math-grade-7,u05-1,,routine,Warm-up and repair,"review of math-grade-7 u04-6 [Warm-up and repair], planned only. Check each written response. Pairs alternate one minute each before comparing.",planned,
+math-grade-7,u05-1,,routine,Partner turns,"review of math-grade-7 u04-6 [Partner turns], planned only. Check each written response. Pairs alternate one minute each before comparing.",planned,
+math-grade-7,u05-1,,term,percent,"review of math-grade-7 u04-2 [percent], planned only. Use a new amount for an unmarked opening. Supply the whole or recover it from the multiplier.",planned,no
+math-grade-7,u05-1,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Use a new amount for an unmarked opening. Supply the whole or recover it from the multiplier.",planned,no
+math-grade-7,u05-1,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Identify the starting amount before calculating a change.",planned,
+math-grade-7,u05-1,,model,number-line,"review of math-grade-6 s07 unit 7 [number-line], planned only. Reconstruct equal intervals on paper. Label zero and the positive direction.",planned,
+math-grade-7,u05-2,,routine,Warm-up and repair,"review of math-grade-7 u04-6 [Warm-up and repair], planned only. Check each written response. Pairs alternate one minute each before comparing.",planned,
+math-grade-7,u05-2,,routine,Partner turns,"review of math-grade-7 u04-6 [Partner turns], planned only. Check each written response. Pairs alternate one minute each before comparing.",planned,
+math-grade-7,u05-2,,term,percent,"review of math-grade-7 u04-2 [percent], planned only. Use a new amount for an unmarked opening. Supply the whole or recover it from the multiplier.",planned,no
+math-grade-7,u05-2,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Use a new amount for an unmarked opening. Supply the whole or recover it from the multiplier.",planned,no
+math-grade-7,u05-2,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Identify the starting amount before calculating a change.",planned,
+math-grade-7,u05-2,,model,number-line,"review of math-grade-6 s07 unit 7 [number-line], planned only. Reconstruct equal intervals on paper. Label zero and the positive direction.",planned,
+math-grade-7,u05-3,,routine,Warm-up and repair,"review of math-grade-7 u04-6 [Warm-up and repair], planned only. Check each written response. Pairs alternate one minute each before comparing.",planned,
+math-grade-7,u05-3,,routine,Partner turns,"review of math-grade-7 u04-6 [Partner turns], planned only. Check each written response. Pairs alternate one minute each before comparing.",planned,
+math-grade-7,u05-3,,term,percent,"review of math-grade-7 u04-2 [percent], planned only. Use a new amount for an unmarked opening. Supply the whole or recover it from the multiplier.",planned,no
+math-grade-7,u05-3,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Use a new amount for an unmarked opening. Supply the whole or recover it from the multiplier.",planned,no
+math-grade-7,u05-3,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Identify the starting amount before calculating a change.",planned,
+math-grade-7,u05-3,,model,number-line,"review of math-grade-6 s07 unit 7 [number-line], planned only. Reconstruct equal intervals on paper. Label zero and the positive direction.",planned,
+math-grade-7,u05-1,,term,positive,"review of math-grade-6 s07 unit 7 [positive], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,negative,"review of math-grade-6 s07 unit 7 [negative], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,integer,"review of math-grade-6 s07 unit 7 [integer], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,rational number,"review of math-grade-6 s07 unit 7 [rational number], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,opposite,"review of math-grade-6 s07 unit 7 [opposite], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,zero,"review of math-grade-6 s07 unit 7 [zero], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,order,"review of math-grade-6 s07 unit 7 [order], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,absolute value,"review of math-grade-6 s07 unit 7 [absolute value], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,distance from zero,"review of math-grade-6 s07 unit 7 [distance from zero], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,magnitude,"review of math-grade-6 s07 unit 7 [magnitude], planned only. Day 69. Rebuild positions on the scale and distinguish their order from their distances to zero.",planned,no
+math-grade-7,u05-1,,term,commutative,"review of math-grade-6 s06 unit 6 [commutative], planned only. Day 70. Demonstrate the difference between moving terms and moving grouping marks.",planned,no
+math-grade-7,u05-1,,term,associative,"review of math-grade-6 s06 unit 6 [associative], planned only. Day 70. Demonstrate the difference between moving terms and moving grouping marks.",planned,no
+math-grade-7,u05-1,,term,addend,review of math-grade-3 u04-1 [addend]. Day 70. A number being added labels an arrow.,planned,no
+math-grade-7,u05-1,,term,endpoint,review of math-grade-4 u09-1 [endpoint]. Day 70. The point at which the drawn arrow stops.,planned,no
+math-grade-7,u05-1,,term,unlike denominators,"review of math-grade-5 u09-1 [unlike denominators], planned only. Day 71. Reconstruct the unit before counting or comparing parts.",planned,no
+math-grade-7,u05-1,,term,common denominator,"review of math-grade-5 u09-1 [common denominator], planned only. Day 71. Reconstruct the unit before counting or comparing parts.",planned,no
+math-grade-7,u05-1,,term,same whole,"review of math-grade-5 u09-1 [same whole], planned only. Day 71. Reconstruct the unit before counting or comparing parts.",planned,no
+math-grade-7,u05-1,,term,benchmark,"review of math-grade-5 u09-1 [benchmark], planned only. Day 71. Reconstruct the unit before counting or comparing parts.",planned,no
+math-grade-7,u05-1,,model,fraction-strip,"review of math-grade-5 u09-1 [fraction-strip], planned only. Day 71. Draw equal wholes for sizes and keep signs on the line.",planned,
+math-grade-7,u05-1,,term,equivalent,"review of math-grade-7 u04-6 [equivalent], planned only. Day 71. Rename fractions without changing their value.",planned,no
+math-grade-7,u05-1,,term,sum,"review of math-grade-7 u04-2 [sum], planned only. Days 70 to 72. Keep signs attached to the terms when grouping. Rebuild the multiplier in review.",planned,no
+math-grade-7,u05-1,,term,decimal,"review of math-grade-7 u04-2 [decimal], planned only. Days 70 to 72. Keep signs attached to the terms when grouping. Rebuild the multiplier in review.",planned,no
+math-grade-7,u05-1,,term,percent decrease,"review of math-grade-7 u04-2 [percent decrease], planned only. Days 70 to 72. Keep signs attached to the terms when grouping. Rebuild the multiplier in review.",planned,no
+math-grade-7,u05-1,,term,fraction,"review of math-grade-7 u04-1 [fraction], planned only. Days 69 to 71. Relate each count to its unit.",planned,no
+math-grade-7,u05-1,,term,denominator,"review of math-grade-7 u04-1 [denominator], planned only. Days 69 to 71. Relate each count to its unit.",planned,no
+math-grade-7,u05-1,,term,unit rate,"review of math-grade-7 u04-1 [unit rate], planned only. Days 69 to 71. Relate each count to its unit.",planned,no
+math-grade-7,u05-1,,term,balance,"review of math-grade-7 u04-4 [balance], planned only. Day 72. Use the amount after a particular entry in the supplied record.",planned,no
+math-grade-7,u05-1,,case,Wire at twelve grams per centimeter,"review of math-grade-7 u04-1 [Wire at twelve grams per centimeter], planned only. Day 69 opening only. A new 13 cm length has mass 156 g.",planned,
+math-grade-7,u05-1,,term,signed change,Day 69. A change with a direction relative to the labeled scale.,planned,yes
+math-grade-7,u05-1,,term,sign,Day 69. A plus or minus tells the direction of a nonzero change.,planned,yes
+math-grade-7,u05-1,,term,zero pair,Day 70. Two numbers whose sum is zero.,planned,yes
+math-grade-7,u05-1,,term,additive inverse,Day 70. The number to add to a given number to make zero.,planned,yes
+math-grade-7,u05-1,,term,credit,Day 72. An entry that raises this balance.,planned,yes
+math-grade-7,u05-1,,term,debit,Day 72. An entry that lowers this balance.,planned,yes
+math-grade-7,u05-1,,model,Directed addend arrows,Day 70. The first arrow starts at zero. Each subsequent arrow starts at the previous tip. The final point represents the sum.,planned,
+math-grade-7,u05-1,,material,Paper thermometer record,"Day 69. One degree Celsius per original interval, with student partitions for fractional readings.",planned,
+math-grade-7,u05-1,,routine,Aim the arrow before placing its tail,Days 69 and 70. Use the change to choose direction and then locate the starting point.,planned,
+math-grade-7,u05-1,,notation,Parentheses around a negative addend,Day 70. Read the outside operation separately from the sign inside.,planned,
+math-grade-7,u05-1,,case,Signed readings and return to zero,"Day 69. Order −7 and 3. Use −6 °C at the hook, compare readings, and trace one return per start.",planned,
+math-grade-7,u05-1,,case,Loading record with a matched loss,Exit 69 only. Mark +3.25 kg then return to zero.,planned,
+math-grade-7,u05-1,,case,Opening changes in section 5.1,Days 70 to 72. A 15% cut of 60 leaves 51. An added fifth gives 6/5. A 30% drop from 90 leaves 63.,planned,
+math-grade-7,u05-1,,case,Direction and cancellation contrasts,Day 70. Compare −2 + 5 with a reversed arrow. Return from 6 with −6.,planned,
+math-grade-7,u05-1,,case,Reordered arrows and grouped totals,Day 70. Opposite eights leave 11. The reordered decimals end at 1.1.,planned,
+math-grade-7,u05-1,,case,Crossing left and naming an inverse,"Exit 70 only. From 1.5 move −4, ending at −2.5 with opposite +2.5.",planned,
+math-grade-7,u05-1,,case,Readiness rebuild with twelfths,Day 71. Addition reaches 11/12. The path has 7/12 mile left. Contrast sixths with adding denominators.,planned,
+math-grade-7,u05-1,,case,Elevation changes and two groupings,Day 71. Compare signed fifths with −7/10. Pair decimal opposites or make one from eighths.,planned,
+math-grade-7,u05-1,,case,Mixed thirds and decimal move,Exit 71 only. Opposites cancel and one quarter unit left remains.,planned,
+math-grade-7,u05-1,,case,Theater ledger,"Day 72. Check 11 less 15, a partial credit from −3.30 to −2.20 and two debits on 14.",planned,
+math-grade-7,u05-1,,case,Two credits after a negative opening,"Exit 72 only. Cancel −6.50 with a credit, leaving +2.25.",planned,
+math-grade-7,u05-1,,case,Model lift net travel,M1 only. Two changes of opposite sign and size 13 m.,planned,
+math-grade-7,u05-1,,case,Temperature crossing and return,M2 only. Rise 7 from −4.5 °C then return from +2.5 °C.,planned,
+math-grade-7,u05-1,,case,Sixths and quarters with subtraction,M4 only. Combine opposite sixths and group the quarters for −1/2.,planned,
+math-grade-7,u05-1,,case,Tank flows with matching sizes,N1 only. Opposite 2.75 L changes.,planned,
+math-grade-7,u05-1,,case,Horizontal fractional return,N2 only. Move −2 from 5/4 and return to zero from −3/4.,planned,
+math-grade-7,u05-1,,case,Decimal cancellation and subtraction,N4 only. Opposite tenths leave 2.6 less 0.6.,planned,
+math-grade-7,u05-2,,term,difference,"review of math-grade-5 u09-1 [difference], planned only. Day 73. Review subtraction as finding a missing part, then extend to a signed change.",planned,no
+math-grade-7,u05-2,,term,distance,"review of math-grade-6 s07 unit 7 [distance], planned only. Day 74. Restore distance from zero on a line. Measure a change by its magnitude.",planned,no
+math-grade-7,u05-2,,term,absolute value,"review of math-grade-6 s07 unit 7 [absolute value], planned only. Day 74. Restore distance from zero on a line. Measure a change by its magnitude.",planned,no
+math-grade-7,u05-2,,term,part-part-whole problem,"review of math-grade-6 u02-4 [part-part-whole problem], planned only. Day 75. Reconstruct full and partly filled groups from nine boxes.",planned,no
+math-grade-7,u05-2,,model,tape-diagram,"review of math-grade-7 u04-6 [tape-diagram], planned only. Day 75. Draw equal positive counts. Use arrows for signed changes.",planned,
+math-grade-7,u05-2,,term,ratio,"review of math-grade-7 u04-1 [ratio], planned only. Day 75. Draw one group before repeating it.",planned,no
+math-grade-7,u05-2,,term,equation,"review of math-grade-7 u02-2 [equation], planned only. Day 73. Label the unknown change in a sum.",planned,no
+math-grade-7,u05-2,,term,variable,"review of math-grade-7 u02-2 [variable], planned only. Day 73. Label the unknown change in a sum.",planned,no
+math-grade-7,u05-2,,term,percent increase,"review of math-grade-7 u04-2 [percent increase], planned only. Day 74. Recover the new amount by multiplying the original.",planned,no
+math-grade-7,u05-2,,term,additive inverse,"review of math-grade-7 u05-1 [additive inverse], planned only. Days 73 to 75. Reconstruct a return to the reference before naming the inverse.",planned,no
+math-grade-7,u05-2,,term,signed change,"review of math-grade-7 u05-1 [signed change], planned only. Days 73 to 75. Reconstruct a return to the reference before naming the inverse.",planned,no
+math-grade-7,u05-2,,case,Theater ledger,"review of math-grade-7 u05-1 [Theater ledger], planned only. Day 73. Hide the change from −3.30 to −2.20, then recover the 1.10 credit.",planned,
+math-grade-7,u05-2,,model,Directed addend arrows,"review of math-grade-7 u05-1 [Directed addend arrows], planned only. Day 73. Draw the missing arrow from the known addend to the sum.",planned,
+math-grade-7,u05-2,,term,missing-addend equation,Day 73. An addition equation with an unknown amount being added.,planned,yes
+math-grade-7,u05-2,,term,signed difference,Day 74. Final position minus initial position retains the direction.,planned,yes
+math-grade-7,u05-2,,term,offset,Day 75. Hours ahead of or behind a supplied time reference.,planned,yes
+math-grade-7,u05-2,,term,UTC,Day 75. Coordinated universal time is the given reference for these clocks.,planned,yes
+math-grade-7,u05-2,,term,inventory,Day 75. A record of quantities here expressed relative to a target.,planned,yes
+math-grade-7,u05-2,,notation,Absolute value of a difference,Day 74. Read |p − q| as the distance between the two positions.,planned,
+math-grade-7,u05-2,,model,Two tiers on one scale,Day 73. Compare the missing arrow with the point reached by adding an opposite.,planned,
+math-grade-7,u05-2,,model,Clock line from UTC,Day 75. Mark earlier and later hours on a supplied east and west diagram.,planned,
+math-grade-7,u05-2,,routine,Test a difference by restoring the endpoint,Day 73. Add the change to the original position.,planned,
+math-grade-7,u05-2,,case,Multiplier and signed openings,"Days 73 to 75. Removing an eighth leaves 0.875, raising 145 by 20% gives 174, and 96 at 80% restores 120.",planned,
+math-grade-7,u05-2,,case,Target and missing arrow,"Day 73. Test 4 − (−2), the arrow from 7 to −8 and an inverse in sevenths.",planned,
+math-grade-7,u05-2,,case,Two decimal representations on one scale,Exit 73 only. The missing change from −2.5 to 1.75 equals +4.25.,planned,
+math-grade-7,u05-2,,case,Reversing an elevation trip,"Day 74. Descend from 17 to 12 meters. Locate points from a known gap, including zero.",planned,
+math-grade-7,u05-2,,case,Ordered markers and their separation,Exit 74 only. First minus second is −4 m and the separation is 4 m.,planned,
+math-grade-7,u05-2,,case,Full and partly filled boxes,Day 75. Six of nine are full at a ratio of two to one.,planned,
+math-grade-7,u05-2,,case,Stock relative to forty boxes,"Day 75. Starting at 32, restore the initial reading after opposite entries of 14.",planned,
+math-grade-7,u05-2,,case,Single clocks beside UTC,Day 75. Label noon from 08:00 and +4. Find the reference or one western reading.,planned,
+math-grade-7,u05-2,,case,Two changes and linked clocks,Exit 75 only. A net of −6 units and 10:00 on the second clock.,planned,
+math-grade-7,u05-2,,case,Upward marker crossing,M3 only. Verify the +5.75 m change by a missing addend.,planned,
+math-grade-7,u05-2,,case,Downward marker crossing,N3 only. Verify −4.8 m and distinguish the distance.,planned,
+math-grade-7,u05-3,,term,quotient,"review of math-grade-6 s04 unit 4 [quotient], planned only. Day 76. Test division by multiplying back.",planned,no
+math-grade-7,u05-3,,term,product,"review of math-grade-6 s05 unit 5 [product], planned only. Day 76. Interpret the decimal product before using a signed rate.",planned,no
+math-grade-7,u05-3,,term,tenths,"review of math-grade-6 s05 unit 5 [tenths], planned only. Day 76. Interpret the decimal product before using a signed rate.",planned,no
+math-grade-7,u05-3,,term,factor,"review of math-grade-6 s06 unit 6 [factor], planned only. Day 76. Identify the roles of both inputs.",planned,no
+math-grade-7,u05-3,,term,rate,"review of math-grade-6 u03-2 [rate], planned only. Day 76. Restore the amount per unit before attaching a direction.",planned,no
+math-grade-7,u05-3,,term,unit rate,"review of math-grade-7 u04-1 [unit rate], planned only. Day 76. Recover a fractional unit rate by division.",planned,no
+math-grade-7,u05-3,,term,distributive property,"review of math-grade-7 u04-3 [distributive property], planned only. Day 77. Expand both terms of a difference before extending the property to signed factors.",planned,no
+math-grade-7,u05-3,,term,elapsed time,"review of math-grade-7 u02-3 [elapsed time], planned only. Day 77. State duration separately from the signed time label.",planned,no
+math-grade-7,u05-3,,routine,Private component repair and change record,"review of math-grade-7 u04-6 [Private component repair and change record], planned only. Day 79. Return a private priority and record one revision.",planned,
+math-grade-7,u05-3,,term,signed change,"review of math-grade-7 u05-1 [signed change], planned only. Days 76 and 77. Trace equal moves and identify sums fixed at zero.",planned,no
+math-grade-7,u05-3,,term,zero pair,"review of math-grade-7 u05-1 [zero pair], planned only. Days 76 and 77. Trace equal moves and identify sums fixed at zero.",planned,no
+math-grade-7,u05-3,,term,signed difference,"review of math-grade-7 u05-2 [signed difference], planned only. Day 76. Rebuild a clock reading during repair.",planned,no
+math-grade-7,u05-3,,term,offset,"review of math-grade-7 u05-2 [offset], planned only. Day 76. Rebuild a clock reading during repair.",planned,no
+math-grade-7,u05-3,,model,Directed addend arrows,"review of math-grade-7 u05-1 [Directed addend arrows], planned only. Day 76. Repeat equal arrows at equal times.",planned,
+math-grade-7,u05-3,,case,Model lift net travel,"review of math-grade-7 u05-1 [Model lift net travel], planned only. Day 78 only. Same reserved assessment item administered here once. Do not use for instruction.",planned,
+math-grade-7,u05-3,,case,Temperature crossing and return,"review of math-grade-7 u05-1 [Temperature crossing and return], planned only. Day 78 only. Same reserved assessment item administered here once. Do not use for instruction.",planned,
+math-grade-7,u05-3,,case,Sixths and quarters with subtraction,"review of math-grade-7 u05-1 [Sixths and quarters with subtraction], planned only. Day 78 only. Same reserved assessment item administered here once. Do not use for instruction.",planned,
+math-grade-7,u05-3,,case,Upward marker crossing,"review of math-grade-7 u05-2 [Upward marker crossing], planned only. Day 78 only. Same reserved assessment item administered here once. Do not use for instruction.",planned,
+math-grade-7,u05-3,,term,signed rate,Day 76. Change per unit with a sign giving direction.,planned,yes
+math-grade-7,u05-3,,term,negative time,Day 77. A time label for an instant before the reference event.,planned,yes
+math-grade-7,u05-3,,term,negative times negative,"Day 77. A product of two negative factors, justified by distribution.",planned,yes
+math-grade-7,u05-3,,model,Product table with a fixed factor,Day 77. Vary one factor across zero. Check the pattern by distribution.,planned,
+math-grade-7,u05-3,,routine,Distribute over a zero sum,Day 77. Use one known product to force its opposite.,planned,
+math-grade-7,u05-3,,case,Opening quotient and decimal product,Day 76. Check 3/2 by multiplication and interpret 1.2 by place value.,planned,
+math-grade-7,u05-3,,case,Offset and stock repairs,Day 76. UTC 19:00 and a new reading +8.,planned,
+math-grade-7,u05-3,,case,Supplied equal negative arrows,Day 76. Three changes of −8 give −24. From 18 three jumps of −6 end at zero.,planned,
+math-grade-7,u05-3,,case,Descent over positive intervals,Day 76. From 10 descend 3.5 meters. Half a minute at −1.8 m per minute gives −0.9 meter.,planned,
+math-grade-7,u05-3,,case,Four seconds of leftward motion,Exit 76 only. Four equal jumps of −1.5 m end at −6 m.,planned,
+math-grade-7,u05-3,,case,Distribution and mixed openings,Days 77 to 79. Distribute to get 48. Retrieve 91 and −7 privately. Restore 57 and −77.,planned,
+math-grade-7,u05-3,,case,Negative factor column,Day 77. Extend the column for −2 across zero. Test the unit product and a decimal zero sum.,planned,
+math-grade-7,u05-3,,case,Cart before a positive reference position,Day 77. One second before passing +8 meters the cart was at +14 meters.,planned,
+math-grade-7,u05-3,,case,Opposite rates and a forward path,"Exit 77 only. Fixed time −4 seconds, earlier position +12 m. Draw motion toward zero.",planned,
+math-grade-7,u05-3,,case,Time split for the moving marker,M5 only. Distribute over opposite times to establish +14 m two seconds earlier.,planned,
+math-grade-7,u05-3,,case,Restoring game penalties,N5 only. Cancel three penalties of −9 points.,planned,
+math-grade-7,u05-3,,case,Repair contrasts for arrows and fractions,"Day 79. Trace opposite steps of 16, an increase of 11, the missing change to 8, a span of 17 or four ninths.",planned,
+math-grade-7,u05-3,,case,Independent inverse and distance retries,"Day 79. Choose the missing opposite, corrected arrow, common unit, missing start or symmetric locations.",planned,
+math-grade-7,u05-3,,case,Independent product and time retries,Day 79. Restore +40 in the column or recover +37 meters before the reference.,planned,
+math-grade-7,u05-3,,case,Strictly between the addends,Day 79. A positive pair refutes the claim. Opposite nonzero signs suffice.,planned,
+math-grade-7,u05-3,,case,Rewriting and proving signs,Exit 79 only. Add 9 to −4 and justify the product +10 separately.,planned,
