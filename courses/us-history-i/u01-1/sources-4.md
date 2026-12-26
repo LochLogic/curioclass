@@ -8,23 +8,23 @@ credit: ours
 # Checking the trail
 
 **Invented festival site**  
-Harbor Festival Guide. Our festival reaches every district. Published by Harbor Events.
+Harbor Events’ guide says the festival reaches every district.
 
 **Funding notice**  
-Harbor Events thanks the Festival Committee for covering all printing costs. The committee reprints the Guide’s claim.
+The Festival Committee funds printing and reposts the claim.
 
 **Independent directory**  
-The municipal clerk lists Harbor Events as operator and the committee as grant provider. The clerk lists no attendance totals.
+Town clerk’s listing. Harbor Events operates the site. The committee provides the grant. Attendance unlisted.
 
-**A public print, described**
+**Public print**
 
-Paul Revere, Boston, 1770. A line of soldiers fires into a crowd. The National Gallery of Art points out that the print omits earlier actions by people in the crowd, including thrown snowballs. The gallery reads the image as an effort to persuade viewers to oppose British rule.
+Paul Revere, Boston, 1770. Soldiers in line fire into a crowd. The National Gallery of Art notes that Revere omits earlier crowd actions, including throwing snowballs. The gallery sees an appeal to oppose British rule.
 
-Curio Class description and summary of the gallery’s appraisal of Revere’s public-domain engraving.
+Curio Class describes the public-domain engraving and summarizes the appraisal.
 
-**Archive for private selection**
+**Private archive**
 
-Choose two independently. Keep choices covered. These four records date to 1776. The conventions addressed the public in their states.
+1776. Conventions addressed the public in their states. Choose two independently. Keep choices covered.
 
 - North Carolina convention, declaration XV. “the freedom of the press is one of the great bulwarks of liberty” (bulwarks means defenses).
 - Pennsylvania convention, declaration I. “all men are born equally free and independent”
@@ -37,14 +37,14 @@ All four extracts are public domain.
 
 Name _____   My question _____
 
-Cover raw extracts. Circle two choices and underline details. Use detachable leaves.
+Circle choices. Underline details.
 
 Draw eight boxes on separate notebook leaves. Use the two day 1 colonial texts, the Declaration, Fiske, Becker, Revere and your two choices. Keep raw details separate from practice comments.
 
-| Record | Maker and date | Detail gathered | Possible use |
+| Record | Maker and date | Detail | Use |
 |---|---|---|---|
 | ___ | ___ | ___ | ___ |
 
 Across the set note authority, form, context and independent support. Justify both choices privately. On a separate draft explain how an expert’s reason affects one use.
 
-Include origins. Submit entries and draft privately. Keep the register covered.
+Include origins. Submit detachable entries and draft privately. Keep the raw register covered.
