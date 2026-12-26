@@ -1,0 +1,41 @@
+STATUS: FAIL
+Line: days social-and-emotional-learning-grades-k-to-2 73-75
+
+I read days 73, 74 and 75 in order, including their headers, teacher and student pages, home adaptations, referenced pieces and every associated practice and exit item. The standard schedules total 20 minutes, and the daily exits have been taught without revealing their answers. Day 73 loses the carried chart and weakens its pre-release check. Day 74 repeats the combined-route teaching-order fault. Day 75 has no independent FIRM finding.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d073.md:18-21,45 | FIRM | lost | The day teaches the four new feelings but never retrieves or rebuilds the original feelings chart before adding them. The smiling visitor supplies one recalled feeling. The tower sheet supplies the four new ones. Neither supplies the saved four-face chart required by ledger.csv:713 and the progression's `g1-sa-name-feelings` row. | Add the saved Feelings faces chart to preparation or have the teacher sketch its four original faces before class. During Teach, retrieve one old face, then add the four new tower faces to that chart and trace both clues. Supply the original four with the one-step bridge when kindergarten unit 2 was omitted. |
+| d073.md:20,49-51 | FIRM | engine | The print instruction folds the response card to show just the hand. The subsequent `Show: cards` checks who raises that hand picture. With the only visible response already selected, raising the card does not demonstrate that the child knows which step precedes grabbing. The teacher's scan cannot distinguish knowing the step from displaying the supplied answer. | Before Together, expose separate hand, balloon and count pictures in each folder. Ask `s08-P73-3` without naming the step. Each child independently selects or points to the picture. Scan every response, freeze the reach and repeat with the pictures rearranged after a miss. |
+| d074.md:20 | FIRM | ladder | On the once-weekly route with kindergarten unit 2 omitted, the paired bus comparison precedes the grade 1 two-clue model. The ordinary route has already taught both clues. The omitted-unit route has only taught the one-step calm cue and face matching at that point. | Use the bridge's bus exchange for face matching only. In the following four minutes model the face-plus-event reason and give a supported partner try before independent interpretation. Keep the total at 10 + 4 + 3 + 3 = 20 minutes. |
+| d074.md:37 | SOFT | handoff | The error B repair uses five counts for both errors. The new demonstration is valid, but errors.csv:97 and u08-1.md:38 specifically call for a mimed breath before stacking. | Demonstrate saying “count” versus completing five counts for A, then stacking immediately versus pausing through one mimed breath for B. Keep both in the same one-minute contrast. |
+| d074.md:59, bridge.md:11 | SOFT | content | The independent task asks for the flat mouth. The spare face drawings have a shallow curved mouth and a smile. The intended changed face is identifiable by position but is not precisely named. | Refer to the quiet face at the lower left of the bridge sheet. Keep the crossing visible and change only the face. |
+| d075.md:20,57 | SOFT | handoff | The shortened-year route correctly substitutes bus evidence for E74, but the main independent-work paragraph still refers only to the day 74 group and Nico. A teacher following the timed parts can miss the substitution. | Add “In the shortened year use the opening's bus group and bus picture” directly to the independent part. |
+| d075.md:69 | SOFT | safety | Loose buttons are unnecessary for the home adaptation. The rest of this unit already provides a finger-figure alternative. | Replace buttons with fingers or large folded paper figures. |
+
+Counts: 3 FIRM, 4 SOFT.
+
+- Day 73: 2 FIRM, 0 SOFT.
+- Day 74: 1 FIRM, 2 SOFT.
+- Day 75: 0 FIRM, 2 SOFT.
+
+Data fixes for the lead: The saved-chart option requires the same `materials.csv:42`, `sources.csv:30` and days 73-74 `days.csv` changes listed in the section report. No exit stem, standard, answer, wrong-answer or handback row needs changing.
+
+For the layer above: Correct the omitted-unit combined route in u08-1.md:104 as specified in the section report. Preserve the two-clue goal and independent exit.
+
+Checked / not checked:
+
+- **Day 73.** Retrieval at lines 35-39 recalls the pause taught in d012.md:36-48. Together at lines 47-53 has a teacher response but the preselected-card fault above. Independent work at lines 59-61 uses figures and names support from the opening. Day 72 closed its own retries and discarded its records at d072.md:55-57. The exit at lines 63-65 and Tomorrow at line 91 connect to day 74.
+- **Day 74.** Retrieval at lines 35-39 includes the E73 return. Together at lines 41-45 checks every child's event clue and supplies a correction. Lines 57-59 name the E73 support group. Lines 61-63 and 89 send the caption evidence to day 75.
+- **Day 75.** Retrieval at lines 35-39 returns E74 and checks both clues. Together at lines 41-45 checks the losing player and redirects misses. Lines 55-57 identify the E74 group. Lines 59-61 and 87 send the drawings to d076.md:35-39, which returns them and repairs error D.
+- **Timing.** Day 73 totals 4 + 3 + 2 + 5 + 3 + 3 = 20. Its two exchanges use 2 × 2 × 45 = 180 seconds, leaving 120 seconds for the optional repeat. Days 74 and 75 each total 5 + 2 + 5 + 2 + 3 + 3 = 20. The first partner part uses 30 + 3 × 90 = 300 seconds. The repeat uses 90 + 30 = 120 seconds. Fifteen pairs work concurrently. Six sampled children over five minutes allow 50 seconds each, including movement and notes. No serial hearing of 30 responses is required.
+- **Exit and marking time.** E73 uses 30 + 90 + 60 = 180 seconds with simultaneous repeated moves. E74 and E75 each give 120 seconds for parallel responses and 60 seconds for collection. Each paper day allows 30 × 20 = 600 seconds of marking after class. Each home version totals 15 minutes. The ordinary combined route totals 4 + 5 + 5 + 3 + 3 = 20. The shortened-year substitutions fit their assigned slots.
+- **E73, `s08-X73`.** The stop, balloon breath and count are taught at d073.md:39-53 and independently practiced at line 61. I checked the tent picture, scene, card, student mat and spoken stem. The zipper situation supplies no completed routine. The teacher-only key accepts either performed tool.
+- **E74, `s08-X74`.** The facial feature and event relationship is modeled at d073.md:45 and d074.md:39-45, then rehearsed at lines 49-59. I checked the parade scene, caption space, loose symbols, bridge pictures, mat and stem. The child must connect a plausible feeling to both clues. No completed caption or evidence marks are supplied.
+- **E75, `s08-X75`.** The choice and other character's response are modeled at d073.md:53-61 and rehearsed at d075.md:43-57. I checked the game, relay views, loose symbols, two blank frames, mat and stem. The teammate's expression is concealed. The key accepts plausible effects, including unwelcome ones.
+- All ten practice references and three exits match their CSV IDs. The three exit stems match the section plan word for word. The copied day metadata, materials, safety and dependency lists agree with the ledger. The cases are original. No outside source or memory-derived claim was needed.
+- Both verbose day-shape reports were clear for these days. The full lesson check stopped on the sandbox temporary-directory restriction. The scoped non-rendering check reported zero failures, with one informational day 75 reference note. The structural frame check passed. Printed fit and actual classroom execution remain unverified. No files changed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:73": {"courses/social-and-emotional-learning-grades-k-to-2/u08-1/d073.md": "a0190fd5b38e54f5"}, "day:social-and-emotional-learning-grades-k-to-2:74": {"courses/social-and-emotional-learning-grades-k-to-2/u08-1/d074.md": "27a7f6ae535dd99d"}, "day:social-and-emotional-learning-grades-k-to-2:75": {"courses/social-and-emotional-learning-grades-k-to-2/u08-1/d075.md": "4564c147c6c44e3d"}} -->
