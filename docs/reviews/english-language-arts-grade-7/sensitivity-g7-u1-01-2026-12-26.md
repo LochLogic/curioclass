@@ -133,3 +133,10 @@ Everything else I tracked agrees. I found no long repeated passage; the longest 
 - How heavy the smoke was on the middle river in September 2023. I have fire dates and no local smoke record.
 - Whether steelhead was open on every reach near an invented town. The novella makes no claim that depends on it.
 - How the story lands with Klamath families. This read stands in for a community reader and is not one.
+
+## Applied by the lead, 2026-12-26
+
+All four FIRM fixes are in the novella, with soft findings 1 (the river note) and 3 (the line at the end of 4.16). A second
+fetch of the Yurok Tribe's July 26, 2023 page confirmed the canceled subsistence and commercial fishing. Word counts were
+recounted: installment 2 is 3,000 words, installment 6 is 3,348 and the whole is 31,701. The reading minutes do not change.
+The other soft findings are open.
