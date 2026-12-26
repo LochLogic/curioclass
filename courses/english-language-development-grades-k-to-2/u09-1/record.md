@@ -3,6 +3,7 @@ piece: record
 course: english-language-development-grades-k-to-2
 unit: 9.1
 stretch: 9
+rows: 30
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
 teacher_note: Keep private. File by child and tick the visit date once.
