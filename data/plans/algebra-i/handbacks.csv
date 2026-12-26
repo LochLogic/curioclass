@@ -1,0 +1,23 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1; s01-P1-3; s01-P1-4; s01-P1-5,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+2,3,s01-X2a; s01-X2b; s01-P2-3; s01-P2-4,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+2,3,s01-R1; s01-R2a; s01-R2b,Together,5,,"Concurrent dot and bin reminders, one minute model, three guided, one independent."
+3,4,s01-X3; s01-P3-3,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+3,4,s01-R3; s01-R4; s01-R5,Teach,5,,"Parallel box, spread and sampling reminders."
+3,4,written defense,Warm-up,1,,Return folder with exit.
+4,5,s01-X4a; s01-X4b; s01-P4-3; s01-P4-4; s01-P4-5,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+5,6,s01-X5a; s01-X5b; s01-P5-3,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+6,7,s01-X6; s01-P6-3; s01-P6-4,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+7,8,s01-X7; s01-P7-3,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+8,9,s01-X8; s01-P8-3; s01-P8-4,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+9,10,s01-X9; s01-P9-3; s01-P9-4,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+10,11,s01-X10; s01-P10-2; s01-P10-3,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+11,12,s01-X11; s01-P11-3; s01-P11-4,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+12,13,s01-X12; s01-P12-3; s01-P12-4; s01-P12-5,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+13,14,s01-X13; s01-P13-3,own,5,,Return practice and ticket together privately at opening. Use the first five independent minutes for the priority error shown in the folder.
+14,15,s01-X14a; s01-X14b,revise,5,,Strip record with written feedback. Revise privately before scoring on day 16.
+14,15,s01-P14-3,Warm-up,1,,Return trial calculations with the face-down Strip record. Keep the record closed until revision.
+15,16,s01-X15a; s01-X15b,revision,5,,Batch record with written feedback. Revise after short work before scoring.
+15,17,s01-P15-3,repair,1,,Return the tile critique at the start of the group contrast. Use the spacing feedback for scale repairs.
+16,17,s01-E1; s01-E2a; s01-E2b; s01-E3a; s01-E3b; s01-E1c; s01-E1d; s01-E3c; s01-E3d,Warm-up,5,,Return all marked records privately. Sort by priority.
+17,18,s01-X17; s01-P17-A; s01-P17-B; s01-P17-C; s01-P17-D; s01-P17-E; s01-P17-F; s01-P17-G; s01-P17-H; s01-P17-I; s01-P17-J; s01-P17-K; s01-P17-L; s01-P17-M; s02-R1; s02-R2; s01-P17-3; s01-P17-4; s01-P17-5; s01-P17-6; s01-P17-7; s01-P17-8; s01-P17-9; s01-P17-10; s01-P17-11; s01-P17-12; s01-P17-13; s01-P17-14; s01-P17-15; s01-P17-16,Warm-up,2,,"Return the folder with the assigned practice, retry and both graphs together. Test the boundary."

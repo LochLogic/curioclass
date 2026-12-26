@@ -128,3 +128,71 @@ The day 39 goal is “Annotate a water-properties model connecting the practical
 - Filtered science-ledger checks support the grade 5 equipment distinction, grade 6 plan table and cycle work, grade 7 question board, atom accounting, crystal grid, material processing, ratios and moisture and plate records, and grade 8 charge. In particular, science-grade-7 u04-4 day 88 covers the wheat and polyethylene comparison, u02-2 day 32 the constant ratio, u06-2 day 135 moisture and u06-4 day 145 the linked plate model. Science-grade-8 u03-3 day 63 supports charge. The separate electric-force title is planned only.
 - Day 16 readiness reaches days 17 and 18, day 31 reaches days 32 and 33, and day 41 reaches day 45. The timing of the repairs is a separate issue. Day 28’s 30 one-minute slots fit exactly at fixed seats if notation is included. Day 39’s six 90-second visits consume nine minutes. Six parallel sinks at five turns of 45 seconds take 3 minutes 45 seconds, and ten at three one-minute turns take three minutes. Neither calculation verifies local facilities.
 - Checked the questioned day goals and notes only. No day pages, other courses’ pages, source ledgers or equipment inventories were inspected. Cross-subject delivery, actual print density, site procedures, stock sheets, pilots, unpublished records and the receiving side of day 54 remain unverified. Preserve the named paper alternatives and outstanding practical evidence. No new chemistry failure lines appeared in the baseline gate. The runner owns the post-job comparison.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Corrected M to 71 to 78 °C with uncertainty. L remains 43 to 50.
+2. Applied. Replaced CO oxidation practice with tracing four H through water decomposition. Reserved the full NO inventory for E44 and renamed the ledger case.
+3. Applied. Kept the basin intact. The unit map, U3, E39 and ledger now require a diversion prediction and a discriminating measurement.
+4. Applied. Separated both notation repairs from the mole comparison. Moved E44 through E47 corrections to guided examples.
+5. Applied. Moved day 42 counter work to opening and Share. Days 43 and 44 use guided frames before private work.
+6. Applied. Placed E48 mass accounting before the comparison. Guided examples carry the next two repairs.
+7. Applied. Budgeted three five-minute runs in equipped single-student instruction with three labeled comparison rows or all six paper rows.
+8. Applied. Folded charge repair into opening retrieval. Each turn gets 45 seconds plus 15 for notes. Day 29 opens with fiber repair.
+9. Applied. Used Share on day 32. Day 33 now has two ten-minute repairs, ten planning minutes and ten private minutes. Day 34 separates follow-up.
+10. Applied. Embedded cave and crack conclusions in the first five R1 minutes. Preserved five private R1 minutes and all basin time.
+11. Applied. Moved day 17 support to Share and the day 18 reveal to Together, protecting ten silent comparison minutes.
+12. Applied. Moved conferences before individual records on days 19 to 24 with parallel contrast cards. Retained safety minutes.
+13. Applied. Moved pressure and chain help to Share. Restricted day 26 support to the first seven minutes.
+14. Applied. Moved days 1 to 5 conferences before independent work. Separated the fresh count and booked supervised makeups.
+15. Applied. Moved days 6 to 10 conferences before writing and scheduled separate eight-minute and fourteen-minute makeups.
+16. Applied. Moved days 11 to 14 conferences before writing and booked private missed exits before release.
+17. Applied. Moved E33 to E35 support into Share while protecting ten personal record minutes.
+18. Applied. Moved E37 support to Partners before thirteen minutes of individual revision.
+19. Applied. Added a private E29 cue before selection and collection before transfer. Full repair remains on day 31.
+20. Partly. Handoff and retrieval now say Biology planned only and supply the written grade 7 review. Lead must correct the day 1 source note and regenerate the day list.
+21. Partly. Qualified Biology graph work as planned only with local axes and an example. Lead must correct the day 17 source note and regenerate the day list.
+22. Partly. Named written grade 7 plate and grade 6 mantle support and marked Biology planned only. Lead must correct the day 32 source note and regenerate the day list.
+23. Partly. Qualified Biology and earlier Chemistry, named written grade 7 conservation and separated the grade 5 cases. Lead must correct the day 42 source note and regenerate the day list.
+24. Applied. Restricted gloved recording to station grids and pens. Moved day 42 cleanup ahead of personal papers and retained fallback.
+25. Applied. Specified paper at home in the family note and both plans. Limited optional live repeats to equipped supervised instruction.
+26. Applied. Preserved full single-student rounds and paired cup observations. Split dry work if needed.
+27. Applied. Added the second marked cup, separate tubs, rinse water, strainers and dispensers with an availability check.
+28. Applied. Aligned four checkboxes with starter links and specified five supervised revision minutes before selection if delayed.
+29. Applied. Distinguished supplied-data reasoning and justified unresolved results from unearned collection credit.
+30. Applied. Added recording review time and cost, metal cohesion and interactions limiting chain movement.
+31. Applied. Relabeled component excerpts and supplied full evidence and mechanism models for all four records.
+32. Applied. Identified partial samples and added the balanced inventory, conversions, masses and measurement limit.
+33. Applied. Doubled the entire reaction and distinguished the carbon tally from the full doubled counts.
+34. Applied. Counted three initial oxygen pairs, two consumed and one unchanged, on both inventories.
+35. Applied. Required a different matched archived trial with fresh specimens while retaining the uncertain result.
+36. Applied. Changed E38 to unmatched compositions, retained pressure control, reserved the pressure dispute for T2b and renamed the case.
+37. Applied. Split practice into isolated decision cards with a teacher-compiled protocol. E19 alone integrates the design.
+38. Applied. Changed the E repair to complete-array counting and separated all three bonding shapes.
+39. Applied. Replaced simple phase tracing with a tagged-route decision against a competing interpretation.
+40. Applied. Booked a 35-minute supervised makeup including speech and final pass with fifteen protected revision minutes.
+41. Applied. Added the identity and water check on day 37 and a parallel H card with fresh marks on day 38.
+42. Applied. Returned a private E14 cue before selection without coaching. Day 16 retains response.
+43. Applied. Scheduled a protected 50-minute assessment and 40-minute response with readiness on schedule.
+44. Applied. Supplied a new water inset and table and labeled earlier Chemistry planned only.
+45. Applied. Kept nonneutral ratios descriptive. Added a day 7 opening charge card separate from shielding.
+46. Applied. Marked grade 9 argument as an assumption and supplied the grade 7 day 12 three-box link.
+47. Applied. Distinguished planned cycle titles from written grade 6 models on days 64 and 114.
+48. Applied. Qualified earlier Chemistry and traced front multipliers to naming on day 43 and practice on day 44.
+49. Applied. Identified the grade 7 boundary review and distinguished the grade 5 sealed bag from fizzing trials.
+50. Applied. Marked the geological pamphlet for browser check in both plans for slab water release and melting onset.
+51. Applied. Replaced the indexed oxidation reference with the reader-opened university equation. Restricted it to invented paper masses.
+52. Applied. Integrated E1’s test question and E4’s outer counts into their respective explanations.
+53. Applied. Split E6 into four-minute trend and neutral-ratio checks with separate shapes and keys in the section and separate checks in the unit.
+54. Applied. Integrated the contact inset into R, preserved E8 and unified the E9 layout and E10 sealed prediction record.
+55. Applied. Reframed E12 to E14, evidence, contact and readiness as single annotated products.
+56. Applied. Embedded the test on E17 and separated E18 into two four-minute checks with distinct exclusions.
+57. Applied. Made the wire and binding corrections evidence-labeled diagrams.
+58. Applied. Reframed the illustrated table, fiber comparison, solid account, transfer panels and water route as one product each.
+59. Applied. Integrated the test label and cycle locations into the two drawings.
+60. Applied. Rewrote R1 and E34 to E37 as single records with controls, limits and warranted conclusions.
+61. Applied. Consolidated E38, E39, R2, coastal and notation prompts into single evidence products with labels.
+62. Applied. Rewrote E42 to E44 as one labeled diagram, corrected inventory or annotated equation each.
+63. Applied. Joined calculations to the mass comparison, ratio defense and atom audit.
+64. Applied. Consolidated repeat, apparatus, decomposition, transfer and response prompts while retaining their evidence requirements.
+65. Applied. Integrated conditions, trial corrections, graph caveats and confounded evidence requests into E20 to E22 and E24.
