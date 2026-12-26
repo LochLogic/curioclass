@@ -554,7 +554,7 @@ algebra-i,u03-2,,case,Descending marker,"At seconds 11 through 14 use 33,24,27,1
 algebra-i,u03-2,,case,Offset gauge,"At inputs 6 through 9 read 23,24,29,30 against 2.5x + 8.",planned,
 algebra-i,u03-2,,case,E50 card count and height,"2,4,6,8 cards with heights 7,12,17,23 millimeters.",planned,
 algebra-i,u03-2,,case,E51 cart fits,"At 1,2,3 seconds use 2,5,5 centimeters. Compare with twice the time.",planned,
-algebra-i,u03-2,,case,E52 curved measurements,"At inputs 0 through 3 use 2,5,10,17 against 5x + 1.",planned,
+algebra-i,u03-2,,case,E52 partial residual plot,"At inputs 0 through 3 use 2,7,10,16 against 5x + 1. Supply the third residual.",planned,
 algebra-i,u03-3,,model,scatter-plot,"review of math-grade-8 unit 4 [scatter-plot], planned only. Inspect direction and tightness before computing.",planned,
 algebra-i,u03-3,,term,rate of change,"review of algebra-i u02-3 [rate of change], planned only. Track units separately from the unitless statistic.",planned,no
 algebra-i,u03-3,,term,intercept,"review of algebra-i u02-3 [intercept], planned only. Track units separately from the unitless statistic.",planned,no
@@ -563,7 +563,7 @@ algebra-i,u03-3,,term,strong,The points follow a line closely when the magnitude
 algebra-i,u03-3,,term,weak,The linear association is weak when the coefficient is near zero.,planned,yes
 algebra-i,u03-3,,notation,r,Read the signed coefficient to hundredths. Check that the display gives r rather than its square.,planned,
 algebra-i,u03-3,,routine,Predict direction before computing r,"Check paired lists, record the electronic result and return to the cloud.",planned,
-algebra-i,u03-3,,case,Rising readings,"Inputs 11 through 14 and readings 28,31,37,40. First cohort practices only.",planned,
+algebra-i,u03-3,,case,Three practice readings,"Inputs 11 through 13 and readings 28,34,31. First cohort corrects a preloaded list in place.",planned,
 algebra-i,u03-3,,case,R53 elapsed minutes,"1 through 5 with 4,4,5,9,13 centimeters. Retain the residual plot.",planned,
 algebra-i,u03-3,,case,E53 line and bend,Match the descending triple and challenge a claim about the symmetric curve.,planned,
 algebra-i,u03-3,,case,Paired lengths computation,"Reserved 1,2,3,4 with 7,9,10,14. One eligible turn per student across days 54 to 56.",planned,
@@ -657,7 +657,7 @@ algebra-i,u04-2,,notation,"[a,b]",Day 68. Include the two indicated bounds and e
 algebra-i,u04-2,,model,Secant through endpoints,Join two endpoint readings across the valley before calculating average change.,planned,
 algebra-i,u04-2,,case,Separate recovery equation,"Use 6x + 11 and outputs 77,95,101 independently of construction.",planned,
 algebra-i,u04-2,,case,Length in twelve seconds,"L(t) = 4t + 11 over zero to twelve seconds. Test outputs 47,63,55.",planned,
-algebra-i,u04-2,,case,Two triangles retrieval,"Seconds and centimeters (0,2), (2,6), (4,10). Unit requires these points again within E71.",planned,
+algebra-i,u04-2,,case,Two triangles retrieval,"Seconds and centimeters (0,3), (2,7), (4,11). Compare rises on a line separate from E71.",planned,
 algebra-i,u04-2,,case,Signed position through zero,"Trace (0,-16), (6,-10), (13,4) and distinguish sign from direction.",planned,
 algebra-i,u04-2,,case,Separate peak,Mark height 9 at time 4 without treating height as time.,planned,
 algebra-i,u04-2,,case,Valley secant,"Connect (10,31), (12,19), (16,49) and take the full rate.",planned,
@@ -800,7 +800,7 @@ algebra-i,u04-7,,case,Retry shared four,"Only judge the forward relation on (1,4
 algebra-i,u04-7,,case,Retry two directions,"Reserve (1,7),(3,7),(5,12).",planned,
 algebra-i,u04-7,,case,Retry liters and minutes,Interpret and plot the reading at minute three for 4t + 6.,planned,
 algebra-i,u04-7,,case,Retry signed height,"Reserve (0,-3),(2,3),(5,0) with one diagnosed feature.",planned,
-algebra-i,u04-7,,case,Retry count limit,Use whole items from zero through seven.,planned,
+algebra-i,u04-7,,case,Retry count limit,Infer isolated whole counts from a bin of seven blocks with passing allowed.,planned,
 algebra-i,u04-7,,case,Retry open stop,Use elapsed time below seven from a closed zero.,planned,
 algebra-i,u04-7,,case,Retry charge graph,Reserve a jump from two to five at hour three through six.,planned,
 algebra-i,u04-7,,case,Retry raised vertex,Reserve distance from five plus two.,planned,
@@ -997,7 +997,7 @@ algebra-i,u05-4,,case,Four curves through 32,"Day 95. Compare 1.5, 1.25, 0.5 and
 algebra-i,u05-4,,case,Length labels on two plots,Day 96. Reconstruct growth from 32 and decay from 125.,planned,
 algebra-i,u05-4,,case,E93 unequal spans,Reserve doubling from twelve for rates of 12 and 36.,planned,
 algebra-i,u05-4,,case,E94 four bounce records,"Reserve 100, 61, 35, 22 centimeters. Accept supported alternatives.",planned,
-algebra-i,u05-4,,case,E95 retained hourly sketch,Reserve eighty units retaining three quarters. Revise on day 96.,planned,
+algebra-i,u05-4,,case,E95 retained hourly sketch,Reserve 96 units retaining three quarters. Compare with half at fixed start. Revise on day 96.,planned,
 algebra-i,u05-4,,case,E96 volume rule,Reserve 45 liters with factor 1.2 for an interpreted percent rate.,planned,
 algebra-i,u05-5,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Compare a boundary with the allowed side in the opening.,planned,no
 algebra-i,u05-6,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Compare a boundary with the allowed side in the opening.,planned,no
@@ -1143,15 +1143,15 @@ algebra-i,u05-7,,case,Assessment retained sample,Day 106. Reserve 200 grams reta
 algebra-i,u05-7,,case,Assessment mixed rule sources,Day 106. Reserve the table from nine and doubling from thirty.,planned,
 algebra-i,u05-7,,case,Assessment explicit mass and process,Day 106. Reserve forty grams losing one quarter.,planned,
 algebra-i,u05-7,,case,Assessment term inventory,Day 106. Reserve the 120 dollar deposit with half-year factor 1.03 and eight extra dollars.,planned,
-algebra-i,u05-7,,case,Assessment lasting lead,Day 106. Reserve the line from thirty against doubling from two grams.,planned,
-algebra-i,u05-7,,case,Retry quantities from 360,Day 107. Retain two thirds and correct the fixed loss.,planned,
-algebra-i,u05-7,,case,Transfer falling scores,"Reserve 225, 180 and 144.",planned,
+algebra-i,u05-7,,case,Assessment lasting lead,Day 106. Reserve the line from thirty against doubling from four grams.,planned,
+algebra-i,u05-7,,case,Retry quantities from 360,"Day 107. Supply only turns one and two, 240 and 160. Recover 360 using two thirds.",planned,
+algebra-i,u05-7,,case,Transfer falling scores,Give only 180 and 144 at turns one and two. Recover 225.,planned,
 algebra-i,u05-7,,case,Retry grouped half-years,Day 107. Use the factor 1.06 and test the stated annual rate.,planned,
 algebra-i,u05-7,,case,Transfer mixed cycle,Reserve a quarter gain then a twelve percent loss.,planned,
 algebra-i,u05-7,,case,Retry completed move labels,"Day 107. Use 17, 38 and 59 at moves one, four and seven.",planned,
 algebra-i,u05-7,,case,Transfer two score points,Reserve 73 and 49 at moves two and six.,planned,
 algebra-i,u05-7,,case,Retry early rounding,Day 107. Compare 1.125 and 1.1 from 144 against a record of 183.,planned,
-algebra-i,u05-7,,case,Transfer later reversal,Compare 207 and 211 against two supplied estimates.,planned,
+algebra-i,u05-7,,case,Transfer later reversal,"Compare 207 and 211 against calculated, unrounded estimates from 144(1.125)^n.",planned,
 algebra-i,u06-1,,case,Day 144 ordered extension,review of math-grade-3 u08-3 day 144 [Day 144 ordered extension]. Use half-centimeter widths on both sides of the square.,planned,
 algebra-i,u06-1,,term,pattern,review of math-grade-3 u03-1 day 40 [pattern]. Identify the rule behind a change.,planned,no
 algebra-i,u06-1,,term,perimeter,review of math-grade-5 u03-2 day 25 [perimeter]. Hold boundary length fixed and compare square coverage.,planned,no
@@ -1200,12 +1200,12 @@ algebra-i,u06-1,,case,Five splitting clusters,Day 112. Double from five at stage
 algebra-i,u06-1,,case,E112 three tile designs,"Reserve 2n + 3, (n + 1)² and 3(2^n) at stages zero through three.",planned,
 algebra-i,u06-1,,case,Stage seven dot count,Day 113. Write D(7) = 43.,planned,
 algebra-i,u06-1,,case,Two equal squares,Day 113. Rebuild 2n² with a missing third stage.,planned,
-algebra-i,u06-1,,case,E113 square and loose tile,"Use side n + 5 with one extra tile. Reserve 26,37,50,65. Avoid the earlier E52 row.",planned,
+algebra-i,u06-1,,case,E113 square and loose tile,"Use side n + 5 with one extra tile. Reserve 26,37,50,65.",planned,
 algebra-i,u06-1,,case,Powers backward from two,Day 114. Evaluate 2^0 and 2^(−2).,planned,
 algebra-i,u06-1,,case,Dot doubling against a square,"Day 114. Compare n² and 2^n at stages three, five and six.",planned,
 algebra-i,u06-1,,case,Later cube and fourth-power crossings,"Day 114. Compare with doubling at 9 and 10, then 15 and 17.",planned,
 algebra-i,u06-1,,case,E114 four rows through five,"Reserve 4^n versus three powers, ranked at three and five.",planned,
-algebra-i,u06-1,,case,Item 2 two graph windows,Reserve the five-family evidence with a line for day 129.,planned,
+algebra-i,u06-1,,case,Item 2 two graph windows,Reserve 3 · 2^n against the line and three powers in both windows on day 129.,planned,
 algebra-i,u06-2,,routine,Mark the allowed interval,review of math-grade-8 u06-2 [Mark the allowed interval]. planned only. Mark only the modeled part of the graph.,planned,
 algebra-i,u06-2,,term,increasing,review of math-grade-8 u06-1 [increasing]. planned only. Label the flight curve on either side of its turning point.,planned,no
 algebra-i,u06-2,,term,decreasing,review of math-grade-8 u06-1 [decreasing]. planned only. Label the flight curve on either side of its turning point.,planned,no
@@ -1352,7 +1352,7 @@ algebra-i,u06-4,,case,Reconstruction from two and eight,"Day 122. The point (3,�
 algebra-i,u06-4,,investigation,One standard coefficient at a time,Day 122. Vary one coefficient and compare a predicted height with the changed curve.,planned,
 algebra-i,u06-4,,case,Fixed six then a drop of eight,"Day 122. Compare x² + 6, 3x² + 6 and 3x² − 2.",planned,
 algebra-i,u06-4,,case,Change the linear coefficient to negative eight,Days 122 and 123. Connect x² − 8x to x(x − 8).,planned,
-algebra-i,u06-4,,case,E122 three value rows and one claim,"Reserve the parent, double outputs and a rise of three. Test the added linear term 2x.",planned,
+algebra-i,u06-4,,case,E122 four value rows,"Reserve the parent, double outputs, a rise of three and x² + 2x for one annotated comparison.",planned,
 algebra-i,u06-4,,case,Negative seven boundary,Day 123. Solve −7x < 84.,planned,
 algebra-i,u06-4,,case,Equal heights at negative seven and three,Day 123. Locate the missing axis.,planned,
 algebra-i,u06-4,,case,Recover negative two from the third point,"Day 123. Crossings −5 and −1 with (−4,6).",planned,
@@ -1485,7 +1485,7 @@ algebra-i,u06-6,,routine,Test the spacing before subtracting twice,review of alg
 algebra-i,u06-6,,case,Strict boundary at seventeen,Day 128. Solve −4x < −68 and test 18.,planned,
 algebra-i,u06-6,,investigation,Adjustable drawn fountain,Day 128. Compare a predicted gap with the point obstacle. Revise the multiplier and state the limitation.,planned,
 algebra-i,u06-6,,case,Alternate twelve-meter span,Day 128. Begin at −1/8 and test clearance at two. Keep separate from the revised draft.,planned,
-algebra-i,u06-6,,case,E128 shared ground points,Reserve both vertex rules centered at five and the obstacle at the center.,planned,
+algebra-i,u06-6,,case,E128 shared ground points,"Supply the peak (5,5), two ground points, the lower rule and the obstacle. Reserve the upper rule for construction.",planned,
 algebra-i,u06-6,,case,Tripling from thirteen,"Day 130. Restore the factor across 13, 39 and 117.",planned,
 algebra-i,u06-6,,case,Retry changing square gaps,"Reserve 5, 10, 17, 26 at unit intervals for the linearity decision.",planned,
 algebra-i,u06-6,,case,Retry base three against fourth power,Reserve 3^n and n⁴ at five and eight.,planned,
@@ -1684,3 +1684,205 @@ algebra-i,u07-4,,case,Signed square at eighteen,Day 143. Both signs produce 324.
 algebra-i,u07-4,,case,Private check of a divisor,Day 144. Undo division by eleven.,planned,
 algebra-i,u07-4,,case,Missing constant after division,Day 144. Divide the entire equality by two and check each term.,planned,
 algebra-i,u07-4,,case,Five private retries,"Days 143 and 144. Use one unseen variant per opening, matching the private cue.",planned,
+algebra-i,u07-5,,term,quadratic formula,"For ax² + bx + c = 0 with a nonzero, find real roots as (−b ± √(b² − 4ac))/(2a) when the radicand is nonnegative.",planned,yes
+algebra-i,u07-5,,term,discriminant,"The quantity under the radical in the quadratic formula. Its sign distinguishes two, one or no real roots.",planned,yes
+algebra-i,u07-5,,term,irrational solution,A value that makes an equation true but cannot equal a ratio of two integers.,planned,yes
+algebra-i,u07-5,,notation,Δ = b² − 4ac,Read delta as the discriminant. Substitute signed coefficients before computing.,planned,
+algebra-i,u07-5,,routine,Check both branches against the scale,Locate each exact candidate between ticks before refining a graph estimate.,planned,
+algebra-i,u07-5,,routine,Audit the whole fraction,Check the signed coefficients and the denominator before evaluating either branch.,planned,
+algebra-i,u07-5,,case,Day 145 signed square at twelve,Expand (w − 12)² for retrieval.,planned,
+algebra-i,u07-5,,case,Bounds on eleven,Locate √11 by neighboring squares and narrow the interval by hand.,planned,
+algebra-i,u07-5,,case,Two roots centered at two,Use 2x² − 8x − 2 = 0 and vary the constant to 8 and 10.,planned,
+algebra-i,u07-5,,case,E145 two radical crossings,Reserve x² − 6x = 1 and the unlabeled curve for the exit.,planned,
+algebra-i,u07-5,,case,Day 146 forbidden divisor,Test when k − 8 is nonzero.,planned,
+algebra-i,u07-5,,case,Twice a shifted square equals fourteen,Connect (−24 ± √112)/4 with −6 ± √7.,planned,
+algebra-i,u07-5,,case,One branch at three,Check 5x² − 30x + 45 = 0 and merge the identical answers.,planned,
+algebra-i,u07-5,,case,E146 two methods for thirds,Reserve 3x² + 7x + 2 = 0 and a factoring comparison.,planned,
+algebra-i,u07-5,,case,Day 147 fractional count,Reject 6.25 as a count. Review the two time signs for a square of 25.,planned,
+algebra-i,u07-5,,case,Item 6 workshop kits,"Private target 286 dollars. Draft day 147, revise day 148, score day 156.",planned,
+algebra-i,u07-5,,case,E147 restricted sensor,"Reserve output 48 and inputs −8, 6, 8. Leave points unlabeled for the student to mark (6,48).",planned,
+algebra-i,u07-5,,case,Day 148 negative input for j,Evaluate 9 − 5t at −4.,planned,
+algebra-i,u07-5,,case,Formula denominator at three,Audit 3z² + 2z − 5 = 0 and compare its product form.,planned,
+algebra-i,u07-5,,case,Inspection and a merged pair,Compare r² = 196 and (r + 9)² = 0 with a level of 14 on 2r² − 18.,planned,
+algebra-i,u07-5,,case,E148 inputs giving zero,Reserve f(x) = x² − 3x − 1 for the independent audit.,planned,
+algebra-i,u07-5,,case,Item 2 six method decisions,Day 156 only. Keep the five real methods and impossible case together. Section 7.3 holds part c.,planned,
+algebra-i,u07-5,,case,Display for nineteen,Use 4.359² to test a display while repairing a rounding claim.,planned,
+algebra-i,u07-5,,term,square root,"review of math-grade-8 s08 [square root]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,perfect square,"review of math-grade-8 s08 [perfect square]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,approximate,"review of math-grade-8 s08 [approximate]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,model,number-line,"review of math-grade-8 s08 [number-line]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,term,irrational number,"review of math-grade-8 s08 [irrational number]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,notation,≈,"review of math-grade-7 u03-1 [≈]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,routine,Group before dividing,"review of algebra-i u02-3 [Group before dividing]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,routine,Refine a graphical estimate,"review of algebra-i u02-4 [Refine a graphical estimate]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,term,function notation,"review of algebra-i u04-1 [function notation]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,domain,"review of algebra-i u04-4 [domain]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,routine,Partner turns,"review of algebra-i u05-1 [Partner turns]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,routine,Mark the allowed interval,"review of algebra-i u06-2 [Mark the allowed interval]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,routine,Compare the full curve with the allowed segment,"review of algebra-i u06-2 [Compare the full curve with the allowed segment]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,model,coordinate-plane,"review of algebra-i u06-2 [coordinate-plane]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,model,graph-of-function,"review of algebra-i u06-2 [graph-of-function]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,model,function-table,"review of algebra-i u06-2 [function-table]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,term,expand,"review of algebra-i u06-3 [expand]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,case,Ball from sixty-four feet,"review of algebra-i u07-1 [Ball from sixty-four feet]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,term,viable,"review of algebra-i u07-1 [viable]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,constraint,"review of algebra-i u07-1 [constraint]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,quadratic equation,"review of algebra-i u07-1 [quadratic equation]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,radical,"review of algebra-i u07-2 [radical]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,notation,±,"review of algebra-i u07-2 [±]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,term,root,"review of algebra-i u07-2 [root]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,no real solution,"review of algebra-i u07-2 [no real solution]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,inspection,"review of algebra-i u07-2 [inspection]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,repeated root,"review of algebra-i u07-2 [repeated root]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,leading coefficient,"review of algebra-i u07-3 [leading coefficient]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,routine,Check the product and the sum,"review of algebra-i u07-3 [Check the product and the sum]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-5,,term,exact,"review of algebra-i u07-4 [exact]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,normalize,"review of algebra-i u07-4 [normalize]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,term,completing the square,"review of algebra-i u07-4 [completing the square]. planned only. Use with exact roots, estimates and allowed inputs.",planned,no
+algebra-i,u07-5,,routine,"Halve, square and balance","review of algebra-i u07-4 [Halve, square and balance]. planned only. Use with exact roots, estimates and allowed inputs.",planned,
+algebra-i,u07-6,,term,derive,Obtain a result by a sequence of justified steps from known facts.,planned,yes
+algebra-i,u07-6,,term,closed,A set is closed under an operation if performing it on any two members always gives a member.,planned,yes
+algebra-i,u07-6,,term,proof by contradiction,"Show that an assumption leads to an impossibility, so the assumption cannot hold.",planned,yes
+algebra-i,u07-6,,routine,Recover the irrational input,Assume a rational output and undo the operation. Check that the inverse is legal.,planned,
+algebra-i,u07-6,,model,Fraction strips with a common subdivision,Use a finer partition to connect rational addition to a shared denominator.,planned,
+algebra-i,u07-6,,case,Letter divisor for thirty-seven,Solve hp = 37 and state the restriction.,planned,
+algebra-i,u07-6,,case,General square with either sign of a,Build the general solution and compare branches at a = −4.,planned,
+algebra-i,u07-6,,case,E149 unfinished symbolic square,"Correct the false equality and finish the e, f, g derivation with both signs and real conditions.",planned,
+algebra-i,u07-6,,case,Day 150 squared distance fifteen,Evaluate the principal root after squaring −15.,planned,
+algebra-i,u07-6,,case,Thirteen and eleven fourths,Retrieval compares √13 and 2.75.,planned,
+algebra-i,u07-6,,case,Intercepts at the roots of seventeen,"Contrast x² − 17, x² + 7 and 9x² = 4. Check the display 4.123.",planned,
+algebra-i,u07-6,,case,E150 shifted irrational roots,Reserve the shift by seven and the display of twice √3.,planned,
+algebra-i,u07-6,,case,Day 151 undo subtracting seventeen,Add seventeen to restore equality.,planned,
+algebra-i,u07-6,,case,Repeating block twelve,Subtract after scaling by one hundred to obtain 12/99.,planned,
+algebra-i,u07-6,,case,Recovering u from a rational shift and scale,Solve 4x² = 7 and justify the general s + tu argument independently.,planned,
+algebra-i,u07-6,,case,E151 scaled irrational difference,"Reserve the scaled difference r(v − 2), the general contradiction and the zero exception.",planned,
+algebra-i,u07-6,,case,Item 3 four number arguments,Day 156 only. Require closure twice and both mixed claims including zero.,planned,
+algebra-i,u07-6,,term,rational number,review of math-grade-8 s08 [rational number]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,irrational number,review of math-grade-8 s08 [irrational number]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,repeating,review of math-grade-8 s08 [repeating]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,decimal expansion,review of math-grade-8 s08 [decimal expansion]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,model,number-line,review of math-grade-8 s08 [number-line]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,routine,Separate zero before division,review of algebra-i u02-2 [Separate zero before division]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,routine,Reverse the proposed step,review of algebra-i u02-2 [Reverse the proposed step]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,term,absolute value,review of algebra-i u04-5 [absolute value]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,notation,Absolute value bars,review of algebra-i u04-5 [Absolute value bars]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,term,proof,review of algebra-i u05-6 [proof]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,model,function-table,review of algebra-i u06-4 [function-table]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,model,coordinate-plane,review of algebra-i u06-4 [coordinate-plane]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,model,graph-of-function,review of algebra-i u06-4 [graph-of-function]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,term,zero product property,review of algebra-i u07-2 [zero product property]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,completing the square,review of algebra-i u07-4 [completing the square]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,model,Two equal strips and a corner,review of algebra-i u07-4 [Two equal strips and a corner]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,model,equation-balance,review of algebra-i u07-4 [equation-balance]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-6,,term,equivalent equations,review of algebra-i u07-4 [equivalent equations]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,quadratic formula,review of algebra-i u07-5 [quadratic formula]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,discriminant,review of algebra-i u07-5 [discriminant]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,term,irrational solution,review of algebra-i u07-5 [irrational solution]. planned only. Connect reversible steps to the formula and number arguments.,planned,no
+algebra-i,u07-6,,notation,Δ = b² − 4ac,review of algebra-i u07-5 [Δ = b² − 4ac]. planned only. Connect reversible steps to the formula and number arguments.,planned,
+algebra-i,u07-7,,term,interior maximum,A greatest output reached at an input strictly between the endpoints of the interval.,planned,yes
+algebra-i,u07-7,,term,compare,Use evidence from each representation to describe how properties agree or differ.,planned,yes
+algebra-i,u07-7,,term,system,Short name for equations whose conditions hold at the same time.,planned,no
+algebra-i,u07-7,,routine,Compensate inside the group,Insert a square and its opposite before applying the outside multiplier.,planned,
+algebra-i,u07-7,,model,Gap between a border and an edge,Read the vertical difference as a square that vanishes at one input.,planned,
+algebra-i,u07-7,,case,Day 152 compare at four,Compare 3x − 4 with the three-row table at four.,planned,
+algebra-i,u07-7,,case,Generality and zero contrasts,Contrast one sum in fifths with general closure and test 0√23.,planned,
+algebra-i,u07-7,,case,Shifted squares with minimum seven,Distinguish the two centers by testing −5 in the form sort.,planned,
+algebra-i,u07-7,,case,E152 monic form conversion,Reserve x² − 14x + 45 and its two rewrites.,planned,
+algebra-i,u07-7,,case,Day 153 two peak heights,Compare a rule peaking at eighteen with a graph reaching twenty-one.,planned,
+algebra-i,u07-7,,case,Four changes from negative one,"Compare the two turns at input one, then read four output changes over a common interval.",planned,
+algebra-i,u07-7,,case,E153 four outputs at two,"Reserve the exponential value 18, distance graph and quadratic maximum of 15.",planned,
+algebra-i,u07-7,,case,Item 7 drone and positive minimum,"Draft day 153, revise day 154 and score day 156. Restrict the timed arc and justify the other minimum.",planned,
+algebra-i,u07-7,,case,Day 154 common output seventeen,"Test (5,17) against two lines. Compare the start values of a line and an exponential separately.",planned,
+algebra-i,u07-7,,case,Border touching a straight edge,"Plot the drawing from four to eight and justify the single contact (6,4).",planned,
+algebra-i,u07-7,,case,E154 two crossings on a scaled grid,Reserve y = 2x + 3 with y = x² for independent verification.,planned,
+algebra-i,u07-7,,case,Item 4 interior maximum,Day 156. Reserve the full four representations over inputs zero through four.,planned,
+algebra-i,u07-7,,case,Item 5 shifted parabola and rising line,Day 156. Reserve y = x + 2 and y = x² − 4 on blank axes.,planned,
+algebra-i,u07-7,,routine,Hold one input fixed,"review of math-grade-8 u06-1 [Hold one input fixed]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,linear function,"review of math-grade-8 s06 [linear function]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,model,function-table,"review of math-grade-8 s06 [function-table]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,routine,Check a crossing in both equations,"review of math-grade-8 u05-3 [Check a crossing in both equations]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,solution pair,"review of math-grade-8 u05-3 [solution pair]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,routine,Replace and recover,"review of algebra-i u02-4 [Replace and recover]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,system of equations,"review of algebra-i u02-4 [system of equations]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,solution of a system,"review of algebra-i u02-4 [solution of a system]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,point of intersection,"review of algebra-i u02-4 [point of intersection]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,substitution,"review of algebra-i u02-4 [substitution]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,absolute value,"review of algebra-i u04-5 [absolute value]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,distance from zero,"review of algebra-i u04-5 [distance from zero]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,routine,Partner turns,"review of algebra-i u05-1 [Partner turns]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,exponential,"review of algebra-i u05-1 [exponential]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,parabola,"review of algebra-i u06-2 [parabola]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,axis of symmetry,"review of algebra-i u06-2 [axis of symmetry]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,factored form,"review of algebra-i u06-3 [factored form]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,standard form,"review of algebra-i u06-3 [standard form]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,zero,"review of algebra-i u06-3 [zero]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,case,Arch with a missing right half,"review of algebra-i u06-4 [Arch with a missing right half]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,routine,Mirror across the midpoint,"review of algebra-i u06-4 [Mirror across the midpoint]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,model,graph-of-function,"review of algebra-i u06-4 [graph-of-function]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,model,coordinate-plane,"review of algebra-i u06-4 [coordinate-plane]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,maximum,"review of algebra-i u06-4 [maximum]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,minimum,"review of algebra-i u06-4 [minimum]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,extrema,"review of algebra-i u06-4 [extrema]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,vertex,"review of algebra-i u06-4 [vertex]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,term,opening,"review of algebra-i u06-4 [opening]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,model,Paired heights on a parabola,"review of algebra-i u06-4 [Paired heights on a parabola]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,vertex form,"review of algebra-i u06-5 [vertex form]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-7,,notation,a(x − h)² + k,"review of algebra-i u06-5 [a(x − h)² + k]. planned only. Read the feature from the rule, table or graph.",planned,
+algebra-i,u07-7,,term,completing the square,"review of algebra-i u07-4 [completing the square]. planned only. Read the feature from the rule, table or graph.",planned,no
+algebra-i,u07-8,,term,demand,The number expected to attend at a given ticket price in this model.,planned,yes
+algebra-i,u07-8,,term,revenue,The amount collected from ticket sales before any costs are subtracted.,planned,yes
+algebra-i,u07-8,,model,Concert attendance and revenue,Multiply price by predicted attendance and restrict whole prices using capacity.,planned,
+algebra-i,u07-8,,routine,Revise a recommendation after testing,Keep the original prediction separate from observed values. Limit the new claim to tested cases.,planned,
+algebra-i,u07-8,,case,Day 155 common point at six,"Recover (6,16) by substituting into the line and the shifted square.",planned,
+algebra-i,u07-8,,case,Earlier count and forecast,Compare 68 predicted with 73 observed and find the gap.,planned,
+algebra-i,u07-8,,case,Item 8 concert price recommendation,Private draft and revision on day 155. Score the constrained model once on day 156.,planned,
+algebra-i,u07-8,,case,Concert validation at three prices,"Release 25, 30 and 35 dollar observations only after revision. Keep validation formative.",planned,
+algebra-i,u07-8,,case,E155 greenhouse fit,Reserve the two temperature rules and observations for the independent exit.,planned,
+algebra-i,u07-8,,case,Day 157 factor at nineteen,Retrieve the zero of x − 19 before work on one private error.,planned,
+algebra-i,u07-8,,case,Day 157 forecast contrast,Compare 44 with 41 without using any retry numbers.,planned,
+algebra-i,u07-8,,case,Retry A both signed roots of the shifted square with target 100,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry B nonzero product 56 rearranged to zero,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry C middle term five with product −50,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry D corner for linear coefficient 22,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry E balanced change for coefficient 20 and target 6,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry F normalization by five,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry G formula with discriminant 33,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry H impossible square at −5,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry I rounded display of √29,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry J two arbitrary rational summands,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry K general multiplier proof including zero,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry L peak at input eleven,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry M zeros of the two supplied factors,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry N descent from fifteen meters,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry O predicted and observed ticket revenue at twelve dollars,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry P width rule for area 120,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry Q ordered intersections on the line offset by six,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,case,Retry R comparison with a table value of 24,Day 157 only. Withhold the U3 prompt until the assigned independent retry.,planned,
+algebra-i,u07-8,,term,absolute error,"review of math-grade-7 u04-5 [absolute error]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,constraint,"review of algebra-i u02-6 [constraint]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,viable,"review of algebra-i u02-6 [viable]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,linear model,"review of algebra-i u03-2 [linear model]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,residual,"review of algebra-i u03-2 [residual]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,routine,Partner turns,"review of algebra-i u05-1 [Partner turns]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,routine,Predict before revealing the count,"review of algebra-i u05-7 [Predict before revealing the count]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,term,held-out count,"review of algebra-i u05-7 [held-out count]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,routine,Return and repair,"review of algebra-i u05-7 [Return and repair]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,model,function-table,"review of algebra-i u06-4 [function-table]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,model,coordinate-plane,"review of algebra-i u06-4 [coordinate-plane]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,model,graph-of-function,"review of algebra-i u06-4 [graph-of-function]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,term,axis of symmetry,"review of algebra-i u06-4 [axis of symmetry]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,maximum,"review of algebra-i u06-4 [maximum]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,vertex form,"review of algebra-i u06-5 [vertex form]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,routine,Private correction and fresh retry,"review of algebra-i u06-6 [Private correction and fresh retry]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 2c product seventy,"review of algebra-i u07-3 [Item 2c product seventy]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 1 numeric and general squares,"review of algebra-i u07-4 [Item 1 numeric and general squares]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,term,completing the square,"review of algebra-i u07-4 [completing the square]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,quadratic formula,"review of algebra-i u07-5 [quadratic formula]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,term,discriminant,"review of algebra-i u07-5 [discriminant]. planned only. Use in modeling, evidence review or the private repair.",planned,no
+algebra-i,u07-8,,case,Item 6 workshop kits,"review of algebra-i u07-5 [Item 6 workshop kits]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 2 six method decisions,"review of algebra-i u07-5 [Item 2 six method decisions]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 3 four number arguments,"review of algebra-i u07-6 [Item 3 four number arguments]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 4 interior maximum,"review of algebra-i u07-7 [Item 4 interior maximum]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 5 shifted parabola and rising line,"review of algebra-i u07-7 [Item 5 shifted parabola and rising line]. planned only. Use in modeling, evidence review or the private repair.",planned,
+algebra-i,u07-8,,case,Item 7 drone and positive minimum,"review of algebra-i u07-7 [Item 7 drone and positive minimum]. planned only. Use in modeling, evidence review or the private repair.",planned,
