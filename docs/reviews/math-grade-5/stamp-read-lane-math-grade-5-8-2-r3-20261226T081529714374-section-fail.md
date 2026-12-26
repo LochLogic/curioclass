@@ -1,0 +1,35 @@
+STATUS: FAIL  
+Line: section math-grade-5 8.2
+
+I read the complete section plan, all 21 supporting pieces, the unit plan, the relevant course rules and the associated data rows. The mathematical sequence is sound, and the assessment questions match their item rows. One FIRM remains in the scoring record for the saved assessment sheets. The shorter timetable also exposes a conflict between the unit plan and the source map that needs a decision at the layer above.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| data/plans/math-grade-5/materials.csv:407-410 | FIRM | handoff | Both sizes of the powers and conversions sheets say `scored=no`. Section plan `u08-2.md:195,210,227` scores only two explanations on day 117 and checks the remaining fifteen decisions on day 118, including teacher judgment of circled answers. `data/plans/README.md:128-140` explicitly requires the later score day for work made earlier, including assessment pages scored on a response day. | Set `scored` to `yes 118` on all four rows. Preserve the original responses, the day 117 explanation marks and the separate revision mark. |
+| docs/courses/math-grade-5/u08-2.md:120,214 | SOFT | timing | The general exit rule gives every eight-minute exit one minute of reading and five of writing. Day 118 specifically gives three minutes of reading and three protected writing minutes. Both add to eight, but the general instruction obscures the exception. | Begin line 120 with “On days 114 to 116” and explicitly refer to day 118's separate reading allowance. |
+| docs/courses/math-grade-5/u08-2.md:197 | SOFT | handoff | The unclassified routes name P1, P2, metric length and feet. A student with a clean assessment and a remaining unlettered liquid-volume or mass difficulty has no equally explicit selection. Day 116 already gives that student a repair slot. | Add “For an unresolved liquid-volume or mass miss without a letter, use the metric table and question 8.” |
+| courses/math-grade-5/u08-2/key-saved.md:12 | SOFT | key | The first conversion mark lists 84 and 0.375. The unit table at `s08.md:68` also makes an exception for a correctly labeled millimeter conversion. The general equivalent-forms rule helps, but a teacher using only the saved key could overlook that route. | Add “Also accept a correctly labeled equivalent conversion, such as 0.84 meters = 840 millimeters.” |
+
+Counts: 1 FIRM, 3 SOFT
+
+Data fixes for the lead: In `materials.csv`, change `scored` from `no` to `yes 118` for `Unit 8 powers`, `Unit 8 powers, large print`, `Unit 8 conversions` and `Unit 8 conversions, large print`. No changes to item stems, answers or error letters.
+
+For the layer above:
+
+- Reconcile `source-map.csv:101,103,104` with `s08.md:109` and `scope-and-sequence.md:164-166`. The source map moves five minutes of repeated practice from days 113, 115 and 116 into the following warm-ups on days 114, 116 and 118 respectively. The unit's 45-minute schedule gives days 114 and 116 only three opening minutes each. Five minutes cannot fit in three, even before retrieval. Day 118 has six opening minutes for returning and checking the assessment. Adding five minutes there would leave one minute for all fifteen decisions, or four seconds per decision before distribution, reading and collection. The unit's specified response schedule already totals 45 minutes.
+- Amend the three source-map `why` cells to omit the duplicate practice after retaining a representative independent case on the original day, as the map already does for day 114. Preserve the named assessment and response windows. If the repeated cases must be retained, the lead needs to allocate their minutes explicitly in the unit plan.
+
+For the layers below: Day 114's partner allocation differs from the section plan. The days report gives the finding and the smaller clarifications for the other pages.
+
+Checked / not checked:
+
+- Read `lessons.txt` first, the full section and unit plans, every section piece, the specified course rules and relevant CSV rows. Checked the earlier teaching and the incoming and outgoing handoffs.
+- Both verbose day-shape reports completed. Neither named section 8.2 or days 114 to 118. The reported faults were in other sections.
+- The ordinary lesson check stopped because the sandbox had no usable temporary directory. With browser printing disabled, the complete filtered check reported zero failures on every scoped piece and day. The repository-wide process exited 1. The separate course-range check reported zero failures. `frame.py check math-grade-5` reported zero failures.
+- Compared all 33 exit and assessment stems against both print sizes and their data rows. The wording matched. The supplied keys agree with the intended numerical results.
+- Verified the public base lessons for [metric length](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-5/lesson.html), [metric liquid volume](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-6/lesson.html) and [customary length](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-7/lesson.html), including their displayed [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/). The classroom cases are adapted or original as described.
+- The error hypotheses are explicitly marked from memory in the plan and register. Classroom timing is untested. I did not use prior reviews, inspect rendered output or access restricted assessment material.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:math-grade-5:8.2": {"courses/math-grade-5/u08-2/conversions-large.md": "e26d6021d2ad7c8b", "courses/math-grade-5/u08-2/conversions.md": "8413407bfe0fb2fe", "courses/math-grade-5/u08-2/exit-114-large.md": "8175d0354794c842", "courses/math-grade-5/u08-2/exit-114.md": "efe3ef7bfd9f5d18", "courses/math-grade-5/u08-2/exit-115-large.md": "af3c70aa69163f73", "courses/math-grade-5/u08-2/exit-115.md": "e23debebce3e3ad2", "courses/math-grade-5/u08-2/exit-116-large.md": "5d8be43715f41253", "courses/math-grade-5/u08-2/exit-116.md": "611d4712ca2ca8b8", "courses/math-grade-5/u08-2/exit-118-large.md": "254405c682d4ea53", "courses/math-grade-5/u08-2/exit-118.md": "6add8f7085d27711", "courses/math-grade-5/u08-2/key-board.md": "243acc7204072eab", "courses/math-grade-5/u08-2/key-check.md": "561873d2feae56e9", "courses/math-grade-5/u08-2/key-exits.md": "5f9fd25d7918efff", "courses/math-grade-5/u08-2/key-saved.md": "54b95a7fd3b1def0", "courses/math-grade-5/u08-2/opener.md": "33bbbbec00510d22", "courses/math-grade-5/u08-2/powers-large.md": "c846f24bda24ad02", "courses/math-grade-5/u08-2/powers.md": "c40e6cb2b247ef49", "courses/math-grade-5/u08-2/ribbon-large.md": "4f6f8638a82a0077", "courses/math-grade-5/u08-2/ribbon.md": "a545a2e906ed13cf", "courses/math-grade-5/u08-2/strip-large.md": "02c453bf5557dc63", "courses/math-grade-5/u08-2/strip.md": "323a462afe3eb07c", "docs/courses/math-grade-5/u08-2.md": "79d66d9cf700d13c"}} -->
