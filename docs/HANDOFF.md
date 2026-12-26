@@ -12,8 +12,8 @@ Where every kind of file lives and who writes it: [../data/homes.csv](../data/ho
 
 ## The push from 2026-12-22 13:00 MST: Claude only
 
-Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stay off until Lemay's word.
-The next Codex push is planned and waits for that word (2026-12-24):
+Lemay, 2026-12-22: Claude only, on the new models. Codex lanes stayed off until 2026-12-25.
+The Codex push is running since 2026-12-25, 18:40 MST, uncapped on Lemay's word:
 [pipeline/shared/plan-docs/2026-12-25-codex-push-plan.md](pipeline/shared/plan-docs/2026-12-25-codex-push-plan.md).
 
 | Job | Model |
@@ -38,7 +38,7 @@ written. No thread is running. Every finished piece is landed or in PRs #1945, #
 | World History I | units 1 to 3 (days 1 to 46) | unit 4, day 47 |
 | US History I | unit 5 only (days 72 to 92) | units 1 to 4 (days 1 to 71), then unit 6 |
 
-- **Next:** the Codex push, on Lemay's word (link above). Claude reads beside it until its pool is at 92 percent.
+- **Now:** the Codex push (link above). Claude reads beside it until its pool is at 92 percent.
 - **Still closed until Lemay's word:** tool building (needs an approved design), public course release, anything sent or spent.
 - **Parked work:** data/plans/later.csv, newest rows L272 to L300.
 - **Before a landing** also run `scripts/print_check.py` on the changed pages and the gate's shared checks.
