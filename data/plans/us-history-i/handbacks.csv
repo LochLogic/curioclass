@@ -41,7 +41,7 @@ from_day,to_day,what,where,minutes,error,note
 76,77,s05-W76,warm-up,1,AD,"explanations back with four ticks, kept beside the draft"
 77,81,essay 1 draft 1 with written feedback s05-W77 s05-X77,warm-up,5,I,the draft with its exit slip and four one-line comments; written over the evenings of days 77 to 80; read in the warm-up
 1,6,s01-R1,warm-up,5,A,Return all on day 2. Model this gap here. Continue in Teach for five minutes.
-1,2,s01-R2,warm-up,5,B,Return all on day 2. Model this gap here. Continue in Teach for five minutes.
+1,2,s01-R2,warm-up,5,B,Return all on day 2. Model this gap here. Continue in Teach for five minutes. For late makeups check and return privately after class. In a separate supervised ten minutes later on day 2 spend five modeling consent and what eligible voters might expect about taxes. Others finish at the bell.
 1,3,s01-R3,warm-up,5,M,Return all on day 2. Model this gap here. Continue in Teach for five minutes.
 1,14,s01-R4,warm-up,5,F,Return all on day 2. Model this gap here. Finish on day 16.
 1,16,s01-R4,warm-up,5,F,Finish significance retry.
@@ -50,10 +50,10 @@ from_day,to_day,what,where,minutes,error,note
 19,21,s02-R3,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
 19,22,s02-R4,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
 19,29,s02-R5,warm-up,0,,Return on day 20. Revisit during the unit 2 readiness repair.
-1,2,s01-X1,warm-up,0,B,Return with R2. Trace the eligible group during the same consent model.
-2,3,s01-X2,own,5,K,Return privately at opening. For a few misses meet during independent work. For many revisit one question per reading and recurring issue of power.
-3,4,s01-X3,warm-up,5,M,Return privately at opening. For a few misses meet during independent work. For many revisit question connected to change and follow-up from contrasting uses.
-4,5,s01-X4,warm-up,5,N,Return privately at opening. For a few misses meet during independent work. For many revisit independent check of backing and use bounded by sponsor purpose.
+1,2,s01-X1,warm-up,0,B,Return with R2. Trace the eligible group during the same consent model. For late X1 misses use the same supervised day 2 session as late R2 misses after checking and returning papers privately. Link voters to tax expectations.
+2,3,s01-X2,own,5,K,"Return privately at opening. For a few misses meet during independent work. For many revisit one question per reading and recurring issue of power. After class on day 3 check late slips at 16 seconds each and return privately. For missed or incomplete answers supervise five separate minutes later that day. Use two for a question per reading, two for recurring disputes over power and one to rule out a date-only answer."
+3,4,s01-X3,warm-up,5,M,Return privately at opening. For a few misses meet during independent work. For many revisit question connected to change and follow-up from contrasting uses. After class on day 4 check late slips at 16 seconds each and return privately. For either missed part supervise five separate minutes later that day. Trace common sponsorship for two and use three to revise the change question and follow-up from contrasting uses of the rule and petition.
+4,5,s01-X4,warm-up,5,N,"Return privately at opening. For a few misses meet during independent work. For many revisit the independent check of backing, the use supported by the sponsor’s purpose and the limit on battle evidence."
 5,6,s01-X5,own,5,A,Return privately at opening. For a few misses meet during independent work. For many revisit one force and mechanism joining it to the grievance.
 6,7,s01-X6,warm-up,5,G,Return privately at opening. For a few misses meet during independent work. For many revisit land and trade in wider war and likely effect for each.
 7,8,s01-X7,warm-up,5,C,Return privately at opening. For a few misses meet during independent work. For many revisit three interests distinguished and reason to object to duty.
@@ -75,13 +75,13 @@ from_day,to_day,what,where,minutes,error,note
 17,20,closing argument,warm-up,0,,"Return descriptive feedback on accuracy, sources, reasoning and counterclaim."
 19,20,s01-P19-1 s01-P19-2 s01-P19-3 s01-P19-4,warm-up,0,,Return the assigned correction with comments.
 18,19,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6 s01-E7 s01-E8 s01-E9 s01-E10 s01-E11 s01-E12 s01-E13 s01-E14,return,5,,Return revised portfolio and sitting together. Prioritize one incomplete component before groups.
-1,2,s01-R2,teach,5,,"Three minutes of guided practice, two for a changed retry."
+1,2,s01-R2,teach,5,,"Three minutes of guided practice, two for a changed retry. Late makeups use the last five minutes of the separate day 2 session for the same three minutes on permission versus agreement and two on the governor rule."
 1,3,s01-R3,teach,5,,"Three minutes of guided practice, two for a changed retry."
 1,6,s01-R1,teach,5,,"Three minutes of guided practice, two for a changed retry."
 2,13,s01-P2-1,warm-up,0,,Return with the written inquiry comments.
 3,13,s01-P3-1,warm-up,0,,Return with the written inquiry comments.
-4,13,s01-P4-1,warm-up,0,,Return with the written inquiry comments.
-4,13,s01-P4-2,warm-up,0,,Return with the written inquiry comments.
+4,13,s01-P4-1,warm-up,0,,"Collect the eight practice entries privately on day 4, each with maker, date, gathered detail and possible use. Comment over evenings 5 through 12 and return the leaves with written feedback on day 13."
+4,13,s01-P4-2,warm-up,0,,"Collect the separate draft privately on day 4 with all five checks across the set, both selection reasons and the expert appraisal applied to a use. Comment over evenings 5 through 12 and return the draft with written feedback on day 13."
 5,6,s01-P5-1,warm-up,0,,Notebook stays with the writer. Confirm the checked entry at the next opening.
 7,8,s01-P7-1,warm-up,0,,Notebook stays with the writer. Confirm the checked entry at the next opening.
 8,9,s01-P8-1,warm-up,0,,Notebook stays with the writer. Confirm the checked entry at the next opening.

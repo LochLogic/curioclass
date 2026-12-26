@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private marks
+# My observation tally
 
 Leave your name off. Fold this sheet. Keep personal counts with you. Use one row per run. Write missing for an unreadable observation.
 
