@@ -12,7 +12,7 @@ teacher_note: Read one line at a time.
 
 Say “These stories are made up for practice.” Read or sign each line. Wait for each private mark. Cover each panel before the next. Use courses/health-grades-k-to-2/u09-1/symbols.md as loose mixed vocabulary throughout. Accept drawing on blank paper or record signs and points verbatim. Use the day's half slip for the first two exit marks and its Exit box for any others. The two extra sessions each have their own slip.
 
-Day 49 before Ren, use courses/health-grades-k-to-2/u09-1/frame.md in duplicate. “Uma has a studio day at school. Pick a habit from our class safe list. What could Uma try?” Offer a private voluntary plan instead. “Show the benefit.” “Add a helper.” “Show how they help.” “Draw two or three actions in order.” “Add when we will check.” On day 50 use the revised copy for 1 to 3 only. If missing, offer a fresh frame and repeat the Uma setup. Close it before 4. Use separate covered spaces for 4 to 6.
+Day 49 before Ren, use courses/health-grades-k-to-2/u09-1/frame.md. “Uma has a studio day at school. Pick a habit from our class safe list. What could Uma try?” Offer a private voluntary plan instead. “Show the benefit.” “Add a helper.” “Show how they help.” “Draw two or three actions in order.” “Add when we will check.” This plan is a draft. It goes home and isn’t scored.
 
 Day 46. courses/health-grades-k-to-2/u09-1/fran.md
 
@@ -57,45 +57,4 @@ Only if unit 10 is omitted, before the check. Day 50. courses/health-grades-k-to
 
 49e “When could they check how it went?”
 
-Day 50. courses/health-grades-k-to-2/u09-1/frame.md
-
-“Use your finished plan. Mark each detail or draw it now.”
-
-1a “Show what the plan says to try.”  
-1b “How does that help?”  
-2a “Who can help with this plan?”  
-2b “What could that person do?”  
-3a “Show two or three things to do in order.”  
-3b “When will you check at the end?”
-
-Day 50. courses/health-grades-k-to-2/u09-1/ride.md
-
-“At park day Jay's friend is about to ride a skateboard without a helmet.”
-
-4a “How can Jay help before the ride?”
-
-Day 50. courses/health-grades-k-to-2/u09-1/fall.md
-
-“The friend put the skateboard away and tripped on the path. The friend says their knee hurts.”
-
-4b “What should Jay do for the friend now?”
-
-Day 50. courses/health-grades-k-to-2/u09-1/square.md
-
-“At the park chalk game players squeeze together and rush past each other to get to a square.”
-
-5a “Players squeeze together. What rule would help?”  
-5b “Players rush past each other. What different rule would help?”
-
-Day 50. courses/health-grades-k-to-2/u09-1/break.md
-
-“The players get thirsty. The leader calls a break.”
-
-5c “What should the leader offer at the break?”
-
-Day 50. courses/health-grades-k-to-2/u09-1/lee.md
-
-“After the game Lee can rest in the park reading tent or wash up at the sink before a picnic snack.”
-
-6a “What could Lee choose?”  
-6b “Why might that be good for Lee?”
+For the day 50 check, read from courses/health-grades-k-to-2/u09-1/checkscript.md.

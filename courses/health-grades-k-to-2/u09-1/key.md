@@ -10,7 +10,7 @@ teacher_note: Adult copy only. Keep hidden.
 
 # Private key
 
-Use the child’s own earlier response. Credit other sound answers and equivalent marks. Clarify ambiguous marks privately. Record a repeated error once. The last two entries apply only when unit 10 is omitted.
+Use the child’s own earlier response. Credit other sound answers and equivalent marks. Clarify ambiguous marks privately. Record a repeated error once. The last two entries apply only when unit 10 is omitted. For 1 to 3 mark only the fresh plan made on day 50. The day 49 draft isn’t scored. Credit any safe-list goal and mark the steps, never the choice.
 
 **46a** Set a limit or directly seek help without retaliation. Shown. Stop. It's my turn. Not yet seen. I'll grab it back.
 
@@ -38,7 +38,7 @@ Use the child’s own earlier response. Credit other sound answers and equivalen
 
 **1b** Link a relevant benefit to the actual goal. Shown. That gives me time to rest. Not yet seen. The screen has a blue edge.
 
-**2a** Name a person available for this goal. A role is enough. Shown. My aunt who is with me. Not yet seen. A person I can't reach.
+**2a** Name a person available for this goal. A role is enough. The story names no helper, so accept anyone Gus could plausibly reach. Shown. My aunt who is with me. Not yet seen. A person I can't reach.
 
 **2b** Describe a possible contribution for the chosen role. Do not charge an earlier access error twice. Shown. She can remind me when to put the screen away. Not yet seen. My aunt will count the chairs.
 
