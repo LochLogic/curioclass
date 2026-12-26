@@ -32,3 +32,26 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s01-A11 s01-A12 s01-A13 s01-A14 s01-A15 s01-A16 s01-A17 s01-A18 s01-A19,discussion,5,,Return one integrated record privately. Silent pairs during waiting time.
 29,30,s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25,own,5,,Return one integrated record privately. First five minutes for written repair.
 30,31,s01-A26 s01-A27 s01-A28,warm-up,5,,Return one integrated record privately. One priority repair and unmarked retrieval observations.
+17,18,s01-X17,warm-up,5,D,Private return. Repair one priority in the group or with an individual cue. D
+17,18,Small group for day 17,own,5,,Use for a smaller group or a second need during independent work. D
+18,19,s01-X18,warm-up,5,E,"Private return. Repair one priority in the group or with an individual cue. E, S"
+18,19,Small group for day 18,own,5,,"Use for a smaller group or a second need during independent work. E, S"
+19,20,s01-X19,warm-up,5,C,Private return. Repair one priority in the group or with an individual cue. C
+19,20,Small group for day 19,own,5,,Use for a smaller group or a second need during independent work. C
+20,21,s01-X20,warm-up,5,X,"Private return. Repair one priority in the group or with an individual cue. X, T"
+20,21,Small group for day 20,own,5,,"Use for a smaller group or a second need during independent work. X, T"
+21,22,s01-X21,warm-up,5,G,Private return. Repair one priority in the group or with an individual cue. G
+21,22,Small group for day 21,own,5,,Use for a smaller group or a second need during independent work. G
+22,23,s01-X22,warm-up,5,H,Private return. Repair one priority in the group or with an individual cue. H
+22,23,Small group for day 22,own,5,,Use for a smaller group or a second need during independent work. H
+23,24,s01-X23,warm-up,5,I,"Private return. Repair one priority in the group or with an individual cue. I, J"
+23,24,Small group for day 23,own,5,,"Use for a smaller group or a second need during independent work. I, J"
+24,25,s01-X24,warm-up,5,K,Private return. Repair one priority in the group or with an individual cue. K
+24,25,Small group for day 24,own,5,,Use for a smaller group or a second need during independent work. K
+25,26,s01-X25,warm-up,5,L,Private return. Repair one priority in the group or with an individual cue. L
+25,26,Small group for day 25,own,5,,Use for a smaller group or a second need during independent work. L
+26,28,s01-X26,preparation,5,N,"Private return. Repair one priority in the group or with an individual cue. N, O, Y"
+20,21,Literary analysis,warm-up,0,,"Return the marked extract with the federal slip in the same repair. Keep the submission unchanged. F, V"
+20,22,Reading extracts,own,6,,Revise both samples from written cues in the reading block. File separately for day 29.
+24,25,Episode draft,warm-up,0,,Return the written reader question with the slip before revision.
+26,28,Edited episode and notes,revision,10,,Revise from written feedback before submitting the episode and trail.

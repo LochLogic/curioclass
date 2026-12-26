@@ -63,3 +63,18 @@ s01-A25,I read the report.,,,T,A reading log records volume without comprehensio
 s01-A26,One photograph proves basin recovery.,,,W,One local observation is generalized to the whole watershed.
 s01-A27,The monitoring plan proves recovery.,,,U,A proposed method is treated as a completed result.
 s01-A28,One undated final page.,,,V,One final piece is treated as evidence of routine writing.
+s01-X17,They are outside beside a truck.,,,D,Setting is named without an effect.
+s01-X18,Mae is creative and Oren is greedy.,,,E,A fixed label replaces analysis of viewpoint.
+s01-X18,"Everyone agreed, so that must be right.",,,S,Agreement with the group is offered as evidence.
+s01-X19,Family traditions.,,,C,A topic word is offered as a theme.
+s01-X20,Their picnic proves the salmon returned.,,,X,Fiction is cited as evidence of what happened in the real river.
+s01-X20,I read twenty chapters and a page.,,,T,A reading log records volume without comprehension.
+s01-X21,"It broke, I fixed it, we left.",,,G,Narrative orientation is missing.
+s01-X22,We talked about music and stopped.,,,H,Events are reported without narrative development.
+s01-X23,I bit into my lunch at school. I was waking up on the ferry.,,,I,A time shift is unmarked.
+s01-X23,The paper felt interesting.,,,J,Vague words replace relevant description.
+s01-X24,Then a stranger gave us a prize.,,,K,An unrelated event solves the ending.
+s01-X25,I fixed a spelling and left the confusing place unchanged.,,,L,Spelling correction is offered as revision of meaning.
+s01-X26,"The patient, careful narrator returned to check the replacement needle. I added the comma because every adjective pair needs one.",,,N,Every pair of adjectives receives a comma.
+s01-X26,"The patient, careful narrator returned to check the replacment needle.",,,O,A spelling is guessed without checking.
+s01-X26,"The patient, careful narrator returned back to check the replacement needle.",,,Y,A redundant or wordy phrase is left in.
