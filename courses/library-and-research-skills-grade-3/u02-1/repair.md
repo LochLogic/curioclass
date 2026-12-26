@@ -16,6 +16,8 @@ Made up for practice. Work on one job in each round.
 3. Follow 912 on the library map.
 4. Check the gate's location inside Park Paths. Find the credit.
 
+**If you chose a page for its looks**, open your notebook and source sheet. Cover the decoration. Point to a detail on the page you credited. Tell your partner how it supports your answer. If it does not, find a passage that helps and give it credit. Revise beside your first answer.
+
 ## Safety round
 
 1. An upsetting box covers the list. Play both roles.
