@@ -13,7 +13,9 @@ Invented for practice.
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 108" width="100%" role="img" aria-label="Keyboard, Monitor, Web browser, Drawing app"><g stroke="#163447" stroke-width="2.5" fill="#d5eeee" stroke-linejoin="round"><g transform="translate(0 0)"><rect x="15" y="17" width="130" height="48" rx="4"/><path fill="none" d="M15 33H145M15 49H145M41 17V49M67 17V49M93 17V49M119 17V49"/><text x="80" y="99" font-size="19" font-family="Arial" text-anchor="middle" stroke="none" fill="#163447">Keyboard</text></g><g transform="translate(160 0)"><rect x="25" y="4" width="110" height="74" rx="4"/><path fill="none" d="M80 78V84H50M80 84H110"/><text x="80" y="99" font-size="19" font-family="Arial" text-anchor="middle" stroke="none" fill="#163447">Monitor</text></g><g transform="translate(320 0)"><rect x="27" y="9" width="106" height="65" rx="4"/><path fill="none" d="M27 24H133"/><path fill="none" d="M39 36H115M39 48H110M39 60H80"/><text x="80" y="99" font-size="19" font-family="Arial" text-anchor="middle" stroke="none" fill="#163447">Web browser</text></g><g transform="translate(480 0)"><rect x="27" y="9" width="106" height="65" rx="4"/><path fill="none" d="M27 24H133"/><path fill="none" d="M47 66L101 31L112 39L55 71Z"/><text x="80" y="99" font-size="19" font-family="Arial" text-anchor="middle" stroke="none" fill="#163447">Drawing app</text></g></g></svg>
 
-A child clicks Undo after adding a stripe.
+A child wants to read the rules on a club's website, then draw a badge.
+
+The child clicks Undo after adding a stripe.
 
 ## 2
 
