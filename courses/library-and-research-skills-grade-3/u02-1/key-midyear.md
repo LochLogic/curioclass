@@ -35,7 +35,7 @@ Copy the original day 11 class counts here once. Keep these totals separate from
 |---|---|---|---|
 | Kept meaning | ____ | Stopped and told | ____ |
 | Used a synonym | ____ | Protected information | ____ |
-| Named two kinds of places | ____ | Chose and protected a password | ____ |
+| Named the catalog and one other kind of place | ____ | Chose and protected a password | ____ |
 | Recorded both results | ____ | Shared safely | ____ |
 | Located the book | ____ | | |
 

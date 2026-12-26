@@ -31,7 +31,7 @@ Question ______________________________________
 
 Key words _____________________________________
 
-Where to look • Two different kinds of places
+Where to look • Name the place you search on this page and one different kind of place
 
 ________________________________________________
 
