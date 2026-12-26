@@ -131,3 +131,59 @@ Finding 1 belongs to the sending section. Unit 3 reserves the last ten minutes f
 ## For the lower layers
 
 The receiving pages for the course check and unit 5 were outside this read. Confirm the day 45 return before day 46, N1 to N3 from day 48, and the day 81 returns and repairs on days 82, 90, 94 and 96 when those pages are read. Actual diagram accuracy, 12-point layout, final word counts, source credits, hidden panels and classroom pace cannot be established from plans alone. No day-page judgment is included.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Matched the 12 and 35 enlargement and invariant ratio across days 67 and 68 and the ledger. The 20 and 21 comparison is fresh.
+2. Applied. Required both bisector implications, including the on-line case, and the shared SAS base-angle proof. Moved the numbers into practice.
+3. Applied. Reserved nine minutes for the nested bisection and rectangle tests. Moved the equation into practice.
+4. Applied. Added the general AA and reverse dilation proof to the ratio repair and retained both numerical checks.
+5. Applied. Replaced the supplied correct match with a far-projection error. Students derive both leg ratios.
+6. Applied. Added strip closure and corresponding-angle transfer to day 2, with AD repair on day 20 and recheck on day 21.
+7. Applied. Kept the exact complement identity and used an approximation for 0.616 throughout E2.
+8. Applied. Moved supervised shadows to Together after the mirror demonstration. Preserved fifteen indoor independent minutes.
+9. Applied. Moved tool storage into Partners before two two-minute challenges.
+10. Applied. Gave F a supervised repair before day 43, with a separate delayed retry before day 44 and residual work on day 45.
+11. Applied. Assigned concurrent U, X and O cards, a day 3 arc retry and replacement practice for owed readiness.
+12. Applied. Closed the restored row before revealing the sine display for the audit.
+13. Applied. Replaced the selectable wording with a dot on a reference diagram.
+14. Applied. Guided a half-turn, a composed motion and one angle transfer. Reserved the complete independent proof routes.
+15. Applied. Separated hinge, visible crossing and distance constraints from orientation, uniqueness and SSS stopping decisions.
+16. Applied. Rehearsed fragments, tip counts and detached angle tests. Reserved the assembled proofs and SSA disproof.
+17. Applied. Modeled one projection and separate factoring. Reserved the two-product argument and sum.
+18. Applied. Separated the triangle fold and quarter-turn orbit from the tilted-square proof.
+19. Applied. Changed X70 to a reversed-angle repair requiring the exact altitude and ratio.
+20. Applied. Used a rounded tie at 44 and reserved the split-chord comparison for X78.
+21. Applied. Specified clause blanks, ordered image cells, reason lines and preprinted targets. Classroom timing with a slower writer remains untested.
+22. Applied. Protected ten revision minutes after two repairs and added supervised completion before scoring.
+23. Applied. Added two-pivot edge tracing and concurrent direction retries.
+24. Applied. Reserved one comparison minute for clearing materials and a face-down handoff at the boundary.
+25. Applied. Aligned day 81 marking to 30 minutes for revisions and 55 total.
+26. Applied. Named supervised makeup, private feedback, revision and delayed score returns.
+27. Applied. Moved owed slips ahead of opening comparisons with private marking.
+28. Applied. Rebuilt blank ratio columns on day 68 after withdrawal.
+29. Applied. Qualified prior unit preparation as planned only and named evidence to inspect.
+30. Applied. Qualified earlier motions, angles, congruence and cylinder work and grouped by actual readiness papers.
+31. Applied. Marked the three grade 4 reviews and introduced rotational symmetry from tracings.
+32. Applied. Qualified grade 8 right-triangle work and earlier Geometry as planned only and retained the local rebuilds.
+33. Applied. Qualified Algebra I precision and grade 7 complementary angles as planned only.
+34. Applied. Used concentric dilation and an oblique parallelogram in practice. Reserved the composed inverse and rectangle comparison.
+35. Applied. Reserved the independent joined diameter argument while retaining the informal limit lesson.
+36. Applied. Removed the two products from the X62 stem and justified the split in the key.
+37. Applied. Protected all six method decisions separately with rejection reasons.
+38. Applied. Required one justified route simplification by same-center cancellation.
+39. Applied. Separated readiness, M1, M2 and E6 through E8 components with individual spaces and reservations.
+40. Applied. Unified the wall counts, shortage and model limit in one labeled decision.
+41. Applied. Reframed the image, hinge, rectangle, diagonal and locus items as single annotated arguments.
+42. Applied. Linked the flow diagram to numbered proof sentences so reasons are written once.
+43. Applied. Separated motion decisions, criterion arguments, proof chains and water recommendations within existing records.
+44. Applied. Reframed dilation, scale, line, circle, proof and measurement comparisons as single supported products.
+45. Applied. Separated E2 mapping, converse and perturbation and E5 proof and calculation with protected reveals.
+46. Applied. Unified the error report, staged height record and solved triangle sketch.
+47. Applied. Separated R2, R3 and E1 through E3 spaces and reservations. Kept one roof model and hid the change until last.
+48. Applied. Specified a vertex circle cutting two distinct rays of an angle between 0° and 180°.
+49. Applied. Kept the dilation on ray OP and named the reciprocal.
+50. Applied. Provided a 27 cm strip with a 23 cm display limit and labeled the 2.5 cm excess.
+51. Applied. Corrected the design review to day 23.
+52. Applied. Corrected the decimeter spellings in the unit item and key.
+53. Applied. Standardized center and metric spellings in the similarity and trigonometry keys.
