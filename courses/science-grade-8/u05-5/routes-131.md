@@ -16,7 +16,7 @@ Fold to show only the assigned route. Circle your letter.
 | Letter | Repair using evidence, invented for practice |
 | --- | --- |
 | A | One grain line grows more in stronger light. Add the missing arrow. |
-| G | Copies grow apart in unequal shade. Trace both causes. |
+| G | Copies grow apart with unequal water. Trace both causes. |
 | H | Compare a hill and valley record with a matched trial. |
 | K | Two lines differ under equal light. Show the inherited input. |
 | B C D E F | Use the matching day 122 strip. |
