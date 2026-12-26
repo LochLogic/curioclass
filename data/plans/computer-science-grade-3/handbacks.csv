@@ -1,0 +1,20 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,own,5,C,Insert the missing instruction.
+2,3,s01-X2,own,5,D,First five. Reconnect both groups.
+2,3,s01-X2,own,0,E,Same trace through the router.
+2,3,s01-X2,own,5,F,Second five. Match action to recipient.
+3,4,s01-X3,own,5,G,First five. Mask the remaining clue.
+3,4,s01-X3,own,5,H,Second five. Trace another reader.
+4,5,s01-X4,Set-up,1,I,Private feedback only. Repair in day 4 exit.
+6,7,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5,Warm-up,1,,Return fresh work in folders before retrieval.
+5,6,s01-E1,repair,7,A,Return before scoring. Five minutes for main miss plus Devices round.
+5,6,s01-E1,repair,0,B,Return before scoring. Same main repair and four shared rounds. Devices
+5,6,s01-E1,repair,0,C,Return before scoring. Same main repair and four shared rounds. Devices
+5,6,s01-E2,repair,2,D,Return before scoring. Same main repair and four shared rounds. Networks
+5,6,s01-E2,repair,0,E,Return before scoring. Same main repair and four shared rounds. Networks
+5,6,s01-E2,repair,0,F,Return before scoring. Same main repair and four shared rounds. Networks
+5,6,s01-E3,repair,2,G,Return before scoring. Same main repair and four shared rounds. Sharing
+5,6,s01-E3,repair,0,H,Return before scoring. Same main repair and four shared rounds. Sharing
+5,6,s01-E4,repair,2,I,Return before scoring. Same main repair and four shared rounds. Effects
+5,6,s01-E5,repair,0,J,Return before scoring. Same main repair and four shared rounds. Effects
+5,6,s01-E5,repair,0,K,Return before scoring. Same main repair and four shared rounds. Effects

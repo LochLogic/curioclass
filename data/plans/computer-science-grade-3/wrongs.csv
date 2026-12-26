@@ -1,0 +1,30 @@
+item_id,shown,compute,value,error,note
+s01-X1,The screen just did it when tapped.,,,C,Check meaning before coding. Do not infer a belief from a blank.
+s01-X2,The cloud is one big computer.,,,D,Check meaning before coding. Do not infer a belief from a blank.
+s01-X2,The laptop goes straight to the cloud without the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-X2,Read a saved page to send the question.,,,F,Check meaning before coding. Do not infer a belief from a blank.
+s01-X3,Show it all since there are no faces.,,,G,Check meaning before coding. Do not infer a belief from a blank.
+s01-X3,Leave the list for our friends. Only they can read this page.,,,H,Check meaning before coding. Do not infer a belief from a blank.
+s01-X4,"Always share because the map helps, so nothing bad can happen.",,,I,Check meaning before coding. Do not infer a belief from a blank.
+s01-E1,The music player app is hardware.,,,A,Check meaning before coding. Do not infer a belief from a blank.
+s01-E1,The browser's only job is to run the separate music player's saved track.,,,B,Check meaning before coding. Do not infer a belief from a blank.
+s01-E1,The touchpad turns off the headphones by itself.,,,C,Check meaning before coding. Do not infer a belief from a blank.
+s01-E2,One computer holds the internet.,,,D,Check meaning before coding. Do not infer a belief from a blank.
+s01-E2,Tablet straight to cloud without the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-E2,Open the library hours page to talk to a cousin.,,,F,Check meaning before coding. Do not infer a belief from a blank.
+s01-E3,Keep the whole doorway picture because no face shows.,,,G,Check meaning before coding. Do not infer a belief from a blank.
+s01-E3,Only friends can see this public post.,,,H,Check meaning before coding. Do not infer a belief from a blank.
+s01-E4,There is no risk because the camera helps them.,,,I,Check meaning before coding. Do not infer a belief from a blank.
+s01-E5,One rider missing a bus is the whole town effect.,,,J,Check meaning before coding. Do not infer a belief from a blank.
+s01-E5,The times must always be right.,,,K,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1,The drawing app is hardware.,,,A,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1,The browser only plays the music player's saved song.,,,B,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1,The click alone erases the stripe.,,,C,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,One central computer is the internet.,,,D,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,Skip the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,Read a poster to send a reply.,,,F,Check meaning before coding. Do not infer a belief from a blank.
+s01-P3,Keep the tag because no face shows.,,,G,Check meaning before coding. Do not infer a belief from a blank.
+s01-P3,Only friends can see it.,,,H,Check meaning before coding. Do not infer a belief from a blank.
+s01-P4,It helps so nothing can go wrong.,,,I,Check meaning before coding. Do not infer a belief from a blank.
+s01-P5,Only one swimmer makes a wasted trip so that covers the whole town.,,,J,Check meaning before coding. Do not infer a belief from a blank.
+s01-P5,All listings must be right.,,,K,Check meaning before coding. Do not infer a belief from a blank.
