@@ -901,3 +901,19 @@ s02-X314,Enroll in a four-year degree first,,,C,Use the matching private contras
 s02-X314,Skip directly to the demonstration,,,F,Use the matching private contrast.
 s02-X315,Enroll in a four-year degree first,,,C,Use the matching private contrast.
 s02-X315,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-P13-1,Sam works at a desk.,,,F,Helping someone regain access to an account identifies the work. Accept another specific support duty.
+s02-P13-2,All columns report yearly pay.,,,E,US dollars per year and Colorado dollars per hour. The invented district offers pay per hour.
+s02-P14-1,Dollars per week.,,,E,"Dollars per hour, or another named currency per hour."
+s02-P14-2,The title proves the memo.,,,F,"Accept a task and a relevant heading, such as checking a memo against the visits column."
+s02-P15-1,Sam intended to send it.,,,F,A dated transfer entry naming the receiving desk would show a handoff. Accept any recorded transfer.
+s02-P15-2,The first page is always enough.,,,F,"Accept a relevant original, such as the numbered requests for the help desk."
+s02-P16-1,Going faster always improves the result.,,,F,The worker might miss a detail that changes the result. Accept a concrete loss of accuracy or completeness.
+s02-P16-2,I will make a better design.,,,F,"Accept a testable requirement, such as meeting the opening date in the event brief."
+s02-P17-1,Everyone must earn a degree first.,,,C,Check the next course’s entry rule and whether prior work meets it.
+s02-P17-2,I will see if it looks nice.,,,F,"Accept a quantity or observable condition tied to the brief, such as elapsed survey time."
+s02-P18-1,A check beside the title alone.,,,F,"A previously empty check beside a step now completed, with a correction on the work."
+s02-P18-2,I will sit somewhere quiet.,,,F,"Accept an action with a record, such as comparing each entry to its source and marking mismatches."
+s02-P19-1,Use only the release year.,,,A,Use the year counted.
+s02-P19-2,I will use the newest number I can find.,,,F,"Accept a constraint and a matching dated record, such as storage capacity on the invented district sheet for 2026."
+s02-P20-1,Sam could just feel ready.,,,F,Sam could check whether a new worker completed a task from Sam’s directions. Accept an observable step toward training.
+s02-P20-2,Write the same words more neatly.,,,F,Replace the vague cost description with a documented charge from the invoice. Accept an equivalent checkable change.

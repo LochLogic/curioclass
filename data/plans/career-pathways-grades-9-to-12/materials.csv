@@ -10,7 +10,7 @@ grouping line,7,7 8 9 10 11 12,closed folder,student,"grouping.md, first draft. 
 own decision,9,9 10 11 12,closed folder,student,"decision.md and two attached job.md records, first draft. Kept beside the revision and not scored.",no
 job evidence,6,6 7 8 9 10 11 12,closed folder,student,"job.md, keep the original if reused in the decision",yes 11
 shared case,8,8 9 10,closed folder,student,decision.md and job.md,no
-folder,1,1 2 3 4 5 6 7 8 9 10 11 12,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
+folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,closed folder,student,"Folded paper, spare paper and pencils. Preview all six models with blank plan pages.",no
 portfolio index,1,1 10 11 12,closed folder,student,portfolio.md,no
 Sam accounts,1,1,closed folder,student,sam.md and job.md,no
 family note,1,1,closed folder,student,family.md,no
@@ -23,7 +23,7 @@ sound notes,4,4,closed folder,student,notes.md,no
 practice week,5,5 9 10 11,closed folder,student,week.md,no
 job deck,6,6 7 8 9 10 11 12,closed folder,student,deck.md on two separate sheets with legend,no
 placements,6,6 7 10 11 12,teacher file,room,key-sorts.md,no
-cluster map,1,1 3 6 7 8 9 10 11 12,closed folder,student,map.md,no
+cluster map,1,1 3 6 7 8 9 10 11 12 13 14,closed folder,student,map.md,no
 decision card,1,1 2 8 9 10 12,closed folder,student,steps.md,no
 exhibit table,8,8,closed folder,student,exhibit.md,no
 anonymous ballots,8,8,closed folder,student,ballot.md plus spare runoff slips,no
@@ -34,7 +34,7 @@ assessment set,11,11 12,closed folder,student,"assessment.md, response.md, index
 decision key,11,11 12,teacher file,room,key-decision.md,no
 route sheets,12,12,closed folder,student,"Cut practice and retry strips by letter. Fold practice answers away. Hold key-data, key-choice, key-learning and key-plan separately.",no
 unit 2 note,12,12,closed folder,student,next-note.md and applicable rows from activity-strips.md only,no
-next check,12,12,closed folder,student,next-readiness.md,no
+next check,12,12 13 14,closed folder,student,next-readiness.md,no
 exit 1,1,1 2,closed folder,student,exit-01.md,no
 exit 2,2,2 3,closed folder,student,exit-02.md,no
 exit 3,3,3 4,closed folder,student,exit-03.md,no
@@ -46,7 +46,7 @@ exit 8,8,8 9,closed folder,student,exit-08.md,no
 exit 9,9,9 10,closed folder,student,exit-09.md,no
 exit 10,10,10 12,closed folder,student,exit-10.md,no
 school example,6,6,closed folder,student,"school.md, fresh copy of the invented example for the return only",no
-goal steps,10,10 11 12,closed folder,student,"goals.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
+goal steps,10,10 11 12 20,closed folder,student,"goals.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
 learner timeline,10,10 11 12,closed folder,student,"timeline.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
 course plan,10,10 11 12,closed folder,student,"school.md, revised after the written feedback returned on day 10. Score this version only.",yes 11
 study log,8,8 9 10 11 12,closed folder,student,"log.md, the finished trial record handed in on day 8. Written feedback after class on day 9. Read as the evidence behind the ratings.",yes 11
