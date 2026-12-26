@@ -83,6 +83,7 @@ data/tool-stages.csv,source,scripts/tool_stages.py set,tool_stages.py check,"one
 data/concepts/**,source,tool catalog,check_concepts.py,deferred with the catalog
 data/modules/**,source,tool catalog,,deferred with the catalog
 docs/agents/catalog/shape/**,source,tool catalog,,deferred with the catalog
+data/closet/brain-breaks/**,source,tool catalog,check_brain_breaks.py,Brain Breaks cards; the shelf at /closet/brain-breaks/ is built from them
 data/closet/**,source,tool catalog,,worksheets and topic pages sit inside it; deferred with the catalog
 data/*.csv,source,lead,,shared site and tool tables
 data/kits/*.csv,source,lead,kit.py check,subject profiles the kit generator reads (scripts/kit.py)
