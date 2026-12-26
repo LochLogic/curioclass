@@ -1,0 +1,17 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,grid retrieval,warm-up,5,,Unmarked bridge. Use with everyone above one third.
+1,2,map retry,own,5,,Unmarked bridge. Use with everyone above one third.
+1,2,settlement retrieval,own,10,,Unmarked bridge. Use with everyone above one third.
+6,7,Kush retrieval,warm-up,5,,Unmarked bridge. Use with everyone above one third.
+6,7,Kush comparison,own,5,,Unmarked bridge. Use with everyone above one third.
+1,2,s01-X1,own,5,,Return privately at opening. Repair in practice.
+2,3,s01-X2,own,5,,Return privately at opening. Repair in practice.
+3,4,s01-X3,own,5,,Return privately at opening. Repair in practice.
+4,5,s01-X4,own,5,,Return privately at opening. Repair in practice.
+5,6,s01-X5,own,5,,Return privately at opening. Repair in practice.
+6,7,s01-X6,own,5,,Return privately at opening. Repair in practice.
+7,8,s01-X7,own,5,,Return privately at opening. Repair in practice.
+8,9,s01-X8,own,5,,Return privately at opening. Repair in practice.
+9,10,s01-X9,Set-up,1,,Face down with process cue. File before check.
+9,11,E9 claim repair,own,5,,Link one clue to the claim before transfer.
+10,11,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6,Groups,5,,Private return by component. Two conferences follow during repair.

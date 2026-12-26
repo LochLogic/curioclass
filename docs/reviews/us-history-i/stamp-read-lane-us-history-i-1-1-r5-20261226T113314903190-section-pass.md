@@ -1,0 +1,39 @@
+STATUS: PASS
+Line: section us-history-i 1.1
+
+I read the complete section plan, all nine accompanying pieces, the unit plan, the relevant course rules and data rows, and the four days that implement the section. The section establishes a coherent progression from colonial self-government to independent historical inquiry. Its assessment boundaries, source choices and feedback schedule support that progression. I found no blocking fault originating in the section plan. The daily reading load needs correction before the days advance.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u01-1.md:28; readiness.md:18-24 | SOFT | content | The section promises the four unit field 4 questions unchanged. R2 rephrases the question in s01.md:58, and R3 changes the sentence boundary in s01.md:59. Both retain the intended evidence and answer. | Restore the exact unit wording in the two item stems. Keep readiness.md linked to those rows. |
+| u01-1.md:60,141; sources-4.md:10-17 | SOFT | content | The plan describes separate printed pages for lateral reading. The supplied sheet places the listing, funding notice and directory together. Students can still compare their origins, but the physical routine differs from the plan. | Specify three labeled panels on one sheet. Have students cover the listing while consulting the funding notice and independent directory, then return to it. |
+| u01-1.md:177; opener.md:12; sources-4.md:25-34 | SOFT | other | The section still describes the archive entries and town meeting background as awaiting source checks. The corresponding source rows already identify checked texts, and the supplied passages agree with them. | Replace the outstanding-check sentence with references to U1-23, U1-39 through U1-41 and U1-47. Retain the distinction between the historical texts and modern commentary. |
+| sources-2.md:32-42; sources-4.md:29-34 | SOFT | other | The public-domain statements are grouped after two historical passages and four archive extracts respectively. LESSON-DAY.md:441-445 calls for a rights line under each source. The existing statements establish the intended rights, but an extract separated from the sheet loses that identification. | Attach a short public-domain credit to each extract, consolidating redundant attribution elsewhere to preserve the reading allowance. |
+
+Counts: 0 FIRM, 4 SOFT.
+
+Data fixes for the lead:
+
+- `items.csv`, `s01-R2`, `stem` = `A government repeatedly violates rights. In the Declaration's argument, who may replace it, and why?`
+- `items.csv`, `s01-R3`, `stem` = `A printed article says Parliament had no reason to tax. Its sponsor page identifies a campaigning group; an independent history identifies war debt. What should you check before trusting the claim?`
+- `sources.csv`, `U1-8` and `U1-9`, change `kind` from `primary` to `interpretation`. The two histories are being used as later interpretations of the Revolution, consistent with s01.md:220 and the [Library of Congress distinction between primary and secondary sources](https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/). Preserve their publication dates, rights and quotations.
+
+For the layer above:
+
+- **Resolve the assessment petition discrepancy.** The governing unit plan at s01.md:78-80,88,90-91,222 reserves the January 1777 Massachusetts freedom petition. `items.csv` rows s01-E5, s01-E7 and s01-E8 instead specify the 1779 Fairfield petition, and `sources.csv` U1-51 reserves that document. Align the assessment rows and packet with the unit plan's [1777 Massachusetts petition](https://constitutioncenter.org/the-constitution/historic-document-library/detail/prince-hall-petition-to-the-massachusetts-legislature), including the maker, date, place, audience and sample answers. If Fairfield is an intentional replacement, resolve that change at the unit-plan layer first. Neither document appears in section 1.1's teaching materials. This discrepancy does not fail this section.
+- **Clarify the readiness recheck instruction.** At s01.md:63, replace the blanket direction to recheck misses through that day's exit with a direction to use the changed retry and the next applicable exit. The prescribed day 2 exit at line 127 assesses competing assembly interpretations, while the readiness repair distinguishes popular consent from official permission. The day 3 exit at line 128 likewise does not directly reassess sponsor tracing. Preserve the prescribed exits and their distinct goals.
+
+For the layers below: Correct the combined student reading load on days 2 through 4. See the days report. Preserve the four fresh exit situations, the private archive choices, the five checks and the individual feedback obligations.
+
+Checked / not checked:
+
+- Read all eleven section-plan fields, all nine pieces, s01.md in full, the specified frame and scope provisions, DEFAULTS.md, the engine and lesson rules, and the applicable section data. Checked readiness, exit, practice, wrong-answer, handback, material, source and ledger relationships.
+- Verified the colonial quotations against the [Massachusetts Body of Liberties, provisions 68 and 74](https://history.hanover.edu/texts/masslib.html), [Pennsylvania Charter of Privileges, article II](https://avalon.law.yale.edu/18th_century/pa07.asp), and [Declaration of Independence](https://www.archives.gov/founding-docs/declaration-transcript). The [National Park Service account of Samuel Adams](https://www.nps.gov/articles/000/samuel-adams-boston-revolutionary.htm) supports the opener's 1756 election example.
+- Verified the historical interpretations against [Fiske, The American Revolution](https://www.gutenberg.org/files/41266/41266-h/41266-h.htm) and [Becker, The Eve of the Revolution](https://www.gutenberg.org/cache/epub/3093/pg3093-images.html). The excerpts support the intended comparison. The [National Gallery of Art's Revere analysis](https://www.nga.gov/stories/articles/paul-revere-artist-american-revolution) supports both the omitted crowd actions and the persuasive purpose.
+- Verified the private selections against the 1776 constitutions of [North Carolina](https://avalon.law.yale.edu/18th_century/nc07.asp), [Pennsylvania](https://avalon.law.yale.edu/18th_century/pa08.asp) and [New Jersey](https://avalon.law.yale.edu/18th_century/nj15.asp), and [Abigail Adams's March 31 letter](https://www.americanyawp.com/reader/the-american-revolution/abigail-and-john-adams-converse-on-womens-rights-1776/).
+- Both dayshape reports identified no section 1.1 fault. The frame check returned zero failures. The filtered lesson check found zero failures on each piece after disabling browser-dependent printing because the read-only sandbox supplied no usable temporary directory. The repository-wide command exited 1 outside the filtered results.
+- No classroom trial, print rendering, independent sensitivity review or full assessment key read was conducted. Anticipated student errors remain the authors' stated memory-based judgments. No historical finding above relies solely on memory.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:us-history-i:1.1": {"courses/us-history-i/u01-1/family.md": "8b68d002b95c6f20", "courses/us-history-i/u01-1/key.md": "16e0d2fe1b91fb0b", "courses/us-history-i/u01-1/opener.md": "c716727d3d098af1", "courses/us-history-i/u01-1/readiness.md": "cb7aaf8abb93eba9", "courses/us-history-i/u01-1/record.md": "3354e132bc1ae469", "courses/us-history-i/u01-1/sources-1.md": "1d2093c0c80e27ce", "courses/us-history-i/u01-1/sources-2.md": "7a7d4fa937f297d2", "courses/us-history-i/u01-1/sources-3.md": "68817a0979aa79db", "courses/us-history-i/u01-1/sources-4.md": "54aa9c68b0047d29", "docs/courses/us-history-i/u01-1.md": "79fd213770f5ef45"}} -->

@@ -331,6 +331,7 @@ s02-X106,Follow the first field’s rule whatever the request,,,F,Use the matchi
 s02-X107,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X108,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X109,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X109,Spend the entire cap on installation,,,G,Use the matching private contrast.
 s02-X110,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X111,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
 s02-X112,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
@@ -344,6 +345,7 @@ s02-X119,Send it along without checking,,,F,Use the matching private contrast.
 s02-X120,Send it along without checking,,,F,Use the matching private contrast.
 s02-X121,Send it along without checking,,,F,Use the matching private contrast.
 s02-X122,Send it along without checking,,,F,Use the matching private contrast.
+s02-X122,Two frames fit because only their widths count,,,G,Use the matching private contrast.
 s02-X123,Send it along without checking,,,F,Use the matching private contrast.
 s02-X124,Send it along without checking,,,F,Use the matching private contrast.
 s02-X125,Send it along without checking,,,F,Use the matching private contrast.
@@ -363,6 +365,7 @@ s02-X138,Keep the plan and call the result close enough,,,F,Use the matching pri
 s02-X139,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X140,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X141,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X141,One panel is close enough,,,H,Use the matching private contrast.
 s02-X142,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X143,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
 s02-X144,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
@@ -382,6 +385,7 @@ s02-X157,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X158,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X159,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X160,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X160,One row seats nearly enough,,,H,Use the matching private contrast.
 s02-X161,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X162,Use my favorite sketch,,,F,Use the matching private contrast.
 s02-X163,Use my favorite sketch,,,F,Use the matching private contrast.
@@ -982,3 +986,28 @@ s02-X92,The gap proves next year’s timetable too,,,A,Use the matching private 
 s02-P13-3,The national median is Sam’s offer.,,,A,It gives a national comparison for the named year. The actual starting offer needs the posting.
 s02-P16-5,Everything changes.,,,F,Identify the affected test or comparison and explain how the changed requirement affects the verdict. A recorded observation may stay the same.
 s02-P20-3,The whole piece is better.,,,F,Locate a specific change beside the original and explain which feedback or criterion it addresses.
+s02-P22-1,Group by the largest paycheck.,,,B,Pay alone does not establish preparation.
+s02-P22-2,Both show local dollars per hour.,,,A,The place and period were lost.
+s02-P22-3,Any two dollar amounts will do.,,,E,The time units may differ.
+s02-P23-1,Annual wage.,,,B,Pay does not locate the workplace.
+s02-P23-2,I will pick a column because it comes first.,,,F,Position supplies no reason for using the column.
+s02-P24-1,Use last month’s timetable without checking the date.,,,A,The source covers a different period.
+s02-P24-2,I can decide from the job title alone.,,,F,The title supplies no work evidence.
+s02-P25-1,Reread only the title.,,,F,A correct title can sit above an incomplete record.
+s02-P25-2,I will just try harder.,,,F,Effort gives no test of the result.
+s02-P26-1,Check only the time saved.,,,F,Speed alone gives no evidence of precision.
+s02-P26-2,The sketch should look impressive.,,,F,Appearance alone does not test a requirement.
+s02-P27-1,The learner enjoyed the demonstration.,,,F,Enjoyment gives no evidence of independent work.
+s02-P27-2,I need a quieter seat.,,,F,A condition alone does not say how to check.
+s02-P28-1,Sam must have a different task now.,,,F,The same work can happen in a new place.
+s02-P28-2,Use the current rule without identifying a year or record.,,,A,The date and source cannot be verified.
+s02-P29-1,Show only the date on a clean copy.,,,F,The date cannot show the effect of feedback.
+s02-P29-2,I will copy it neatly without checking the comment.,,,F,Appearance does not address the marked problem.
+s02-P29-3,The highest wage replaces every goal.,,,B,Pay alone ignores the stated purpose.
+s02-X102,I’ll attend winter orientation before enrolling in Computing.,,,F,"The sequence works, but the line lacks a dated job comparison figure and its link to the decision."
+s02-P24-3,"Nobody, because the poll is for all riders.",,,F,"Look for evening riders, who received no invitation even though the poll targets both groups."
+s02-P26-3,Two red and two blue entries pass.,,,F,Flag the second red 4. Only one distinct red label and two distinct blue labels appear. Red falls short of two.
+s02-P28-3,Keep pressing Tab between Zoom and Fit.,,,F,"Require Tab from Fit to Zoom, then Shift plus Tab from Zoom to Close. Accept extra loops followed by that escape."
+s02-P25-3,K leads by five percentage points.,,,E,Five is the gap in students. Divide each count by its own enrollment before comparing shares.
+s02-P26-4,31 stems per square meter,,,E,The scale gives counts for whole plots.
+s02-P26-5,Neither year needs relief because both sign counts fit.,,,G,Pair signs with benches in each year before testing crew capacity.
