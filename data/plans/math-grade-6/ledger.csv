@@ -178,3 +178,476 @@ math-grade-6,s08,,term,symmetric,seeded from m6-summarize-data words (stage 4 fi
 math-grade-6,s08,,term,skewed,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
 math-grade-6,s08,,term,outlier,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
 math-grade-6,s08,,term,summary,seeded from m6-summarize-data words (stage 4 fix 2026-11-24),planned,yes
+math-grade-6,u01-1,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-2,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-3,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-1,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-2,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-3,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-4,,model,area-model,review of math-grade-5 u03-4 [area-model].,planned,
+math-grade-6,u01-1,,term,compose,review of math-kindergarten u03-4 [compose].,planned,no
+math-grade-6,u01-1,,term,decompose,review of math-kindergarten u05-1 [decompose].,planned,no
+math-grade-6,u01-1,,term,rectangle,review of math-kindergarten u03-1 [rectangle].,planned,no
+math-grade-6,u01-1,,term,square,review of math-kindergarten u03-1 [square].,planned,no
+math-grade-6,u01-1,,term,area,review of math-grade-5 u03-2 [area].,planned,no
+math-grade-6,u01-1,,term,square unit,review of math-grade-5 u03-2 [square unit].,planned,no
+math-grade-6,u01-1,,term,unit square,review of math-grade-3 u02-1 [unit square].,planned,no
+math-grade-6,u01-1,,term,tile,review of math-grade-3 u02-1 [tile].,planned,no
+math-grade-6,u01-1,,term,square centimeter,review of math-grade-3 u02-2 [square centimeter].,planned,no
+math-grade-6,u01-1,,model,array,review of math-grade-5 u01-1 [array].,planned,
+math-grade-6,u01-1,,model,Cut and rearrange equal-area shares,review of math-grade-2 u06-2 [Cut and rearrange equal-area shares].,planned,
+math-grade-6,u01-1,,model,Paper corner for a right angle,review of math-grade-4 u09-1 [Paper corner for a right angle].,planned,
+math-grade-6,u01-1,,term,parallel,review of math-grade-4 u09-1 [parallel].,planned,no
+math-grade-6,u01-1,,term,angle,review of math-grade-4 u09-1 [angle].,planned,no
+math-grade-6,u01-1,,term,perpendicular,review of math-grade-4 u09-2 [perpendicular].,planned,no
+math-grade-6,u01-1,,term,right angle,review of math-grade-3 u08-1 [right angle].,planned,no
+math-grade-6,u01-1,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram].,planned,no
+math-grade-6,u01-1,,term,hierarchy,review of math-grade-5 unit 10 [hierarchy]. planned only.,planned,no
+math-grade-6,u01-1,,term,formula,review of math-grade-5 u01-2 [formula].,planned,no
+math-grade-6,u01-1,,term,expression,review of math-grade-5 u01-2 [expression].,planned,no
+math-grade-6,u01-1,,term,evaluate,review of math-grade-5 u01-2 [evaluate].,planned,no
+math-grade-6,u01-1,,term,parentheses,review of math-grade-5 u01-2 [parentheses].,planned,no
+math-grade-6,u01-1,,term,estimate,review of math-grade-5 u01-4 [estimate].,planned,no
+math-grade-6,u01-1,,term,product,review of math-grade-3 u01-3 [product].,planned,no
+math-grade-6,u01-1,,term,factor,review of math-grade-3 u01-3 [factor].,planned,no
+math-grade-6,u01-1,,term,fraction,review of math-grade-3 u06-1 [fraction].,planned,no
+math-grade-6,u01-1,,term,decimal,review of math-grade-4 u04-2 [decimal].,planned,no
+math-grade-6,u01-1,,term,base,Day 4. The side chosen for measuring a flat figure. Its length is b. Contrast the face in grade 5 prism work.,planned,yes
+math-grade-6,u01-1,,term,height,Day 3. The perpendicular distance to the opposite line. Day 4 ties it to the chosen base.,planned,yes
+math-grade-6,u01-1,,term,substitute,Day 4. Put a given length in place of its letter.,planned,yes
+math-grade-6,u01-1,,notation,A = bh,Day 4. The two letters together mean multiply the matching lengths.,planned,
+math-grade-6,u01-1,,notation,cm²,Day 4. Read square centimeters. Connect to equal factors on day 14.,planned,
+math-grade-6,u01-1,,model,Parallelogram end cut,Days 3 and 4. Slide a wedge to make a rectangle and retain the distance between parallel lines.,planned,
+math-grade-6,u01-1,,routine,Estimate and retry a substitution,"Day 5. Estimate, substitute, explain the factors, check against one worked line and retry without a timer.",planned,
+math-grade-6,u01-1,,case,Separated mosaics,Day 1. Identical nonoverlapping tile sets with and without spaces.,planned,
+math-grade-6,u01-1,,case,Diagonal seams,Day 1. Compare two ways of covering one square.,planned,
+math-grade-6,u01-1,,case,Middle notch and H,Day 2. Compare a shared enclosure with the pieces inside it.,planned,
+math-grade-6,u01-1,,case,Two shallow slants,Day 3. Match two arrangements to the same rectangle.,planned,
+math-grade-6,u01-1,,case,Turned base guide,Day 4. Slide a folded corner to test perpendicular distances.,planned,
+math-grade-6,u01-1,,case,Incomplete parallelogram products,Day 5. Fill gaps from dimensioned drawings.,planned,
+math-grade-6,u01-2,,term,triangle,review of math-kindergarten u03-1 [triangle].,planned,no
+math-grade-6,u01-2,,term,right triangle,review of math-grade-4 u09-4 [right triangle].,planned,no
+math-grade-6,u01-2,,term,trapezoid,review of math-grade-4 u09-4 [trapezoid].,planned,no
+math-grade-6,u01-2,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram].,planned,no
+math-grade-6,u01-2,,term,obtuse angle,review of math-grade-4 u09-1 [obtuse angle].,planned,no
+math-grade-6,u01-2,,term,vertex,review of math-grade-4 u09-1 [vertex].,planned,no
+math-grade-6,u01-2,,model,Paper corner for a right angle,review of math-grade-4 u09-1 [Paper corner for a right angle].,planned,
+math-grade-6,u01-2,,term,polygon,review of math-grade-3 u08-2 [polygon].,planned,no
+math-grade-6,u01-2,,term,rhombus,review of math-grade-3 u08-1 [rhombus].,planned,no
+math-grade-6,u01-2,,term,quadrilateral,review of math-grade-2 u06-1 [quadrilateral].,planned,no
+math-grade-6,u01-2,,term,square meter,review of math-grade-3 u02-2 [square meter].,planned,no
+math-grade-6,u01-2,,term,congruent,Day 6. Same size and shape. One copy fits the other exactly.,planned,yes
+math-grade-6,u01-2,,term,exterior height,Day 9. A perpendicular from the opposite vertex meets the base line beyond the segment.,planned,yes
+math-grade-6,u01-2,,notation,A = (1/2)bh,Day 7. One triangle takes half of a matching parallelogram.,planned,
+math-grade-6,u01-2,,notation,m²,Day 10. Square meters for a paper design.,planned,
+math-grade-6,u01-2,,model,Congruent triangle pair,Days 6 and 7. A half turn around a side midpoint makes a parallelogram.,planned,
+math-grade-6,u01-2,,model,Extended base line,Day 9. Follow a straightedge beyond a vertex before dropping the perpendicular.,planned,
+math-grade-6,u01-2,,case,Two seams on acute copies,Day 6. Rotate and trace nonright copies.,planned,
+math-grade-6,u01-2,,case,Two diagonal splits,Day 7. Start from whole areas 38 and 46.,planned,
+math-grade-6,u01-2,,case,Partial triangle calculations,Day 8. Complete and check values by doubling.,planned,
+math-grade-6,u01-2,,case,Turned obtuse outlines,"Day 9. Compare feet without lengths, then evaluate one separate case.",planned,
+math-grade-6,u01-2,,case,Opposite corners clipped,Day 10. Remove two right triangles from a 12 by 10 rectangle.,planned,
+math-grade-6,u01-3,,term,volume,review of math-grade-5 u01-1 [volume].,planned,no
+math-grade-6,u01-3,,term,layer,review of math-grade-5 u01-1 [layer].,planned,no
+math-grade-6,u01-3,,term,solid,review of math-grade-5 u01-1 [solid].,planned,no
+math-grade-6,u01-3,,term,unit cube,review of math-grade-5 u01-1 [unit cube].,planned,no
+math-grade-6,u01-3,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit].,planned,no
+math-grade-6,u01-3,,term,right rectangular prism,review of math-grade-5 u01-1 [right rectangular prism].,planned,no
+math-grade-6,u01-3,,term,cube,review of math-grade-5 u01-1 [cube].,planned,no
+math-grade-6,u01-3,,term,face,review of math-grade-5 u01-1 [face].,planned,no
+math-grade-6,u01-3,,term,edge length,review of math-grade-5 u01-2 [edge length].,planned,no
+math-grade-6,u01-3,,term,cubic centimeter,review of math-grade-5 u01-2 [cubic centimeter].,planned,no
+math-grade-6,u01-3,,term,formula,review of math-grade-5 u01-2 [formula].,planned,no
+math-grade-6,u01-3,,model,Layer drawing,review of math-grade-5 u01-1 [Layer drawing].,planned,
+math-grade-6,u01-3,,term,power of ten,review of math-grade-5 u08-1 [power of ten]. planned only.,planned,no
+math-grade-6,u01-3,,term,exponent,review of math-grade-5 u08-1 [exponent]. planned only.,planned,no
+math-grade-6,u01-3,,notation,10³,review of math-grade-5 u08-1 [power of ten]. planned only. Rebuild the product from three tens on day 14.,planned,
+math-grade-6,u01-3,,term,edge,Day 11. A segment where two faces meet.,planned,yes
+math-grade-6,u01-3,,term,vertex,Day 11. A corner where edges of a solid meet.,planned,yes
+math-grade-6,u01-3,,term,prism,Day 11. Extend the familiar box to right prisms with matching parallel bases and rectangular side faces.,planned,yes
+math-grade-6,u01-3,,term,pyramid,Day 11. A solid with a polygon base and triangular faces meeting at one point above the base.,planned,yes
+math-grade-6,u01-3,,term,net,Day 11. A flat pattern that folds to make a solid.,planned,yes
+math-grade-6,u01-3,,term,surface area,Day 11. The total area of all outside faces.,planned,yes
+math-grade-6,u01-3,,term,squared,Day 14. Use the number twice as a factor.,planned,yes
+math-grade-6,u01-3,,term,cubed,Day 14. Use the number three times as a factor.,planned,yes
+math-grade-6,u01-3,,model,net,Day 11 introduces the unfolded cover. Tie to the sum on day 12 and remove supplied outlines on day 13.,planned,
+math-grade-6,u01-3,,material,Hinged paper panels,Days 11 to 13. Trace matching edges or fold a shared paper pattern.,planned,
+math-grade-6,u01-3,,notation,6 × (s × s),Day 12. Six copies of one square face.,planned,
+math-grade-6,u01-3,,notation,6s²,Day 14. Square the edge length before multiplying by six.,planned,
+math-grade-6,u01-3,,notation,cm³,Day 11. Cubic centimeters measure filling. Connect the power to three factors on day 14.,planned,
+math-grade-6,u01-3,,routine,Match every panel once,Days 11 to 13. Number the positions on the solid and trace each to a distinct panel.,planned,
+math-grade-6,u01-3,,case,One unfolded box,Day 11. Match opposite panels of a 4 by 3 by 4 box.,planned,
+math-grade-6,u01-3,,case,Three folded patterns,"Day 12. Trace a rectangular prism, a square pyramid and a triangular prism with 6, 8, 10 ends.",planned,
+math-grade-6,u01-3,,case,Two ends on one rim,Day 13. Test closure for a square-ended box of length 11 and side 4.,planned,
+math-grade-6,u01-3,,case,Separate square and stack,Day 14. Compare seven squared with three cubed.,planned,
+math-grade-6,u01-3,,case,Partial six-face sums,"Day 15. Different edges, student drawings and estimated totals.",planned,
+math-grade-6,u01-4,,routine,Saved problem,review of math-grade-4 u06-2 [Saved problem].,planned,
+math-grade-6,u01-4,,term,pentagon,review of math-grade-2 u06-1 [pentagon].,planned,no
+math-grade-6,u01-4,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper].,planned,
+math-grade-6,u01-4,,case,T1 closed tent net,"Day 16 only. Invented for practice. Floor and roofs, two ends, length 2.5 or 3 m, limit 20 square meters.",planned,
+math-grade-6,u01-4,,case,T2 end argument and comparison,Day 16 only. Same tent sheet. Count the half product once and compare fabric needs.,planned,
+math-grade-6,u01-4,,case,P1 right triangle enclosure,Day 17 only. Legs 3.6 and 2.5 cm.,planned,
+math-grade-6,u01-4,,case,P2 turned exterior choice,"Day 17 only. Use 7.5 and 4.4 cm, with 5.5 cm on the slope.",planned,
+math-grade-6,u01-4,,case,P3 three quadrilaterals,"Day 17 only. Parallelogram, rhombus and centered trapezoid.",planned,
+math-grade-6,u01-4,,case,P4 pentagonal paper label,Day 17 only. Invented for practice. Rectangle with a triangular top.,planned,
+math-grade-6,u01-4,,case,P5 closed square pyramid,Day 17 only. Invented for practice. Base side 8 cm and face height 7 cm.,planned,
+math-grade-6,u01-1,,case,E1 L to straight bar,Day 1 exit only. Six plus three tiles.,planned,
+math-grade-6,u01-1,,case,E2 Missing square corner,Day 2 exit only. 6 by 5 less 2 by 2.,planned,
+math-grade-6,u01-1,,case,E3 Lettered wedge transfer,Day 3 exit only. Base 7 and height 3.,planned,
+math-grade-6,u01-1,,case,E4 Three parallelogram labels,"Day 4 exit only. 9, 5 and 4 cm.",planned,
+math-grade-6,u01-1,,case,E5 Bare whole and reciprocal pairs,Day 5 exit only. 6 with 4 and 3/2 with 2/3.,planned,
+math-grade-6,u01-2,,case,E6 Joined right triangle copies,Day 6 exit only. Legs 5 and 2.,planned,
+math-grade-6,u01-2,,case,E7 Single measured triangle proof,Day 7 exit only. Base 9 and height 6.,planned,
+math-grade-6,u01-2,,case,E8 Two bare triangle assignments,Day 8 exit only. 4 with 3 and 3/2 with 0.8.,planned,
+math-grade-6,u01-2,,case,E9 Two heights on ABC,"Day 9 exit only. AB 6, outside height 4, BC 5 and height 4.8.",planned,
+math-grade-6,u01-2,,case,E10 Paper banner,"Day 10 exit only. Invented for practice. Bases 2 and 6, height 3.",planned,
+math-grade-6,u01-3,,case,E11 Two face inventories,Day 11 exit only. 7 by 2 by 1 prism and square pyramid.,planned,
+math-grade-6,u01-3,,case,E12 Blank prism net,Day 12 exit only. 3 by 2 by 1.,planned,
+math-grade-6,u01-3,,case,E13 Three cube drawings,"Day 13 exit only. Cross, staircase and missing flap, edge 3.",planned,
+math-grade-6,u01-3,,case,E14 One edge and two powers,Day 14 exit only. Edge 5 cm.,planned,
+math-grade-6,u01-3,,case,E15 Decimal cube explanation,Day 15 exit only. Edge 1.5 cm.,planned,
+math-grade-6,u01-4,,case,E18 Exterior height and prism labels,"Day 18 exit only. Base 11 height 2, prism 2 by 5 by 6.",planned,
+math-grade-6,u02-1,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper].,planned,
+math-grade-6,u02-1,,term,base,review of math-grade-6 u01-1 [base]. planned only.,planned,no
+math-grade-6,u02-1,,term,height,review of math-grade-6 u01-1 [height]. planned only.,planned,no
+math-grade-6,u02-1,,term,area,review of math-grade-6 u01-1 [area]. planned only.,planned,no
+math-grade-6,u02-1,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only.,planned,no
+math-grade-6,u02-2,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper].,planned,
+math-grade-6,u02-2,,term,base,review of math-grade-6 u01-1 [base]. planned only.,planned,no
+math-grade-6,u02-2,,term,height,review of math-grade-6 u01-1 [height]. planned only.,planned,no
+math-grade-6,u02-2,,term,area,review of math-grade-6 u01-1 [area]. planned only.,planned,no
+math-grade-6,u02-2,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only.,planned,no
+math-grade-6,u02-2,,model,net,review of math-grade-6 u01-3 [net]. planned only.,planned,
+math-grade-6,u02-2,,case,One unfolded box,review of math-grade-6 u01-3 [One unfolded box]. planned only.,planned,
+math-grade-6,u02-3,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper].,planned,
+math-grade-6,u02-3,,term,base,review of math-grade-6 u01-1 [base]. planned only.,planned,no
+math-grade-6,u02-3,,term,height,review of math-grade-6 u01-1 [height]. planned only.,planned,no
+math-grade-6,u02-3,,term,area,review of math-grade-6 u01-1 [area]. planned only.,planned,no
+math-grade-6,u02-3,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only.,planned,no
+math-grade-6,u02-3,,model,net,review of math-grade-6 u01-3 [net]. planned only.,planned,
+math-grade-6,u02-3,,case,One unfolded box,review of math-grade-6 u01-3 [One unfolded box]. planned only.,planned,
+math-grade-6,u02-4,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper].,planned,
+math-grade-6,u02-4,,term,base,review of math-grade-6 u01-1 [base]. planned only.,planned,no
+math-grade-6,u02-4,,term,height,review of math-grade-6 u01-1 [height]. planned only.,planned,no
+math-grade-6,u02-4,,term,area,review of math-grade-6 u01-1 [area]. planned only.,planned,no
+math-grade-6,u02-4,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only.,planned,no
+math-grade-6,u02-4,,model,net,review of math-grade-6 u01-3 [net]. planned only.,planned,
+math-grade-6,u02-4,,case,One unfolded box,review of math-grade-6 u01-3 [One unfolded box]. planned only.,planned,
+math-grade-6,u02-2,,routine,Saved problem,review of math-grade-4 u06-2 day 84 [Saved problem].,planned,
+math-grade-6,u02-4,,routine,Saved problem,review of math-grade-4 u06-2 day 84 [Saved problem].,planned,
+math-grade-6,u02-1,,case,Turned base guide,review of math-grade-6 u01-1 [Turned base guide]. planned only.,planned,
+math-grade-6,u02-1,,case,Two shallow slants,review of math-grade-6 u01-1 [Two shallow slants]. planned only.,planned,
+math-grade-6,u02-1,,routine,Estimate and retry a substitution,review of math-grade-6 u01-1 [Estimate and retry a substitution]. planned only.,planned,
+math-grade-6,u02-4,,routine,Match every panel once,review of math-grade-6 u01-3 [Match every panel once]. planned only.,planned,
+math-grade-6,u02-1,,model,array,review of math-grade-6 u01-1 [array]. planned only.,planned,
+math-grade-6,u02-1,,model,area-model,review of math-grade-6 u01-4 [area-model]. planned only.,planned,
+math-grade-6,u02-1,,term,scaling,review of math-grade-5 u09-3 [scaling]. planned only.,planned,no
+math-grade-6,u02-1,,term,numerator,review of math-grade-5 u03-1 day 24 [numerator].,planned,no
+math-grade-6,u02-1,,term,denominator,review of math-grade-5 u03-1 day 24 [denominator].,planned,no
+math-grade-6,u02-1,,model,fraction-strip,review of math-grade-5 u03-4 day 32 [fraction-strip].,planned,
+math-grade-6,u02-1,,model,tape-diagram,review of math-grade-5 u07-3 day 102 [tape-diagram].,planned,
+math-grade-6,u02-1,,term,tape diagram,review of math-grade-4 u06-2 day 86 [Tape diagram]. Review equal lengths as equal amounts.,planned,no
+math-grade-6,u02-1,,term,factor,review of math-grade-6 u01-1 [factor]. planned only.,planned,no
+math-grade-6,u02-2,,model,number-line,review of math-grade-5 u06-3 day 87 [number-line].,planned,
+math-grade-6,u02-2,,term,standard algorithm,review of math-grade-5 u05-2 day 60 [standard algorithm].,planned,no
+math-grade-6,u02-2,,term,partial product,review of math-grade-5 u07-2 day 97 [partial product].,planned,no
+math-grade-6,u02-2,,term,interval,review of math-grade-3 u07-2 day 122 [interval].,planned,no
+math-grade-6,u02-3,,term,row,review of math-grade-3 u08-2 day 143 [row].,planned,no
+math-grade-6,u02-3,,term,column,review of math-grade-3 u08-2 day 143 [column].,planned,no
+math-grade-6,u02-3,,term,compare,review of math-grade-3 u06-3 day 107 [compare].,planned,no
+math-grade-6,u02-3,,term,table,review of math-grade-5 unit 10 [table]. planned only.,planned,no
+math-grade-6,u02-3,,term,pattern,review of math-grade-5 unit 10 [pattern]. planned only.,planned,no
+math-grade-6,u02-3,,term,origin,review of math-grade-5 unit 10 [origin]. planned only.,planned,no
+math-grade-6,u02-3,,term,axis,review of math-grade-5 unit 10 [axis]. planned only.,planned,no
+math-grade-6,u02-3,,term,coordinate,review of math-grade-5 unit 10 [coordinate]. planned only.,planned,no
+math-grade-6,u02-3,,term,ordered pair,review of math-grade-5 unit 10 [ordered pair]. planned only.,planned,no
+math-grade-6,u02-3,,term,graph,review of math-grade-5 unit 10 [graph]. planned only.,planned,no
+math-grade-6,u02-3,,term,plot,review of math-grade-5 unit 10 [plot]. planned only.,planned,no
+math-grade-6,u02-3,,term,point,review of math-grade-5 unit 10 [point]. planned only.,planned,no
+math-grade-6,u02-3,,term,first quadrant,review of math-grade-5 unit 10 [first quadrant]. planned only.,planned,no
+math-grade-6,u02-3,,model,coordinate-plane,review of math-grade-5 unit 10 [coordinate-plane]. planned only.,planned,
+math-grade-6,u02-3,,term,assume,review of math-grade-5 u01-4 day 12 [assume].,planned,no
+math-grade-6,u02-3,,term,strategy,review of math-grade-3 u04-3 day 74 [strategy].,planned,no
+math-grade-6,u02-4,,term,part,review of math-grade-5 u07-1 day 96 [part].,planned,no
+math-grade-6,u02-4,,term,total,review of math-grade-5 u07-1 day 96 [total].,planned,no
+math-grade-6,u02-4,,term,whole,review of math-grade-3 u07-1 day 117 [whole].,planned,no
+math-grade-6,u02-4,,term,estimate,review of math-grade-5 u07-3 day 104 [estimate].,planned,no
+math-grade-6,u02-4,,term,equal parts,review of math-grade-4 u02-1 day 9 [equal parts].,planned,no
+math-grade-6,u02-4,,model,tape-diagram,review of math-grade-5 u07-3 day 102 [tape-diagram].,planned,
+math-grade-6,u02-1,,term,quantity,Day 19. An amount we count or measure.,planned,yes
+math-grade-6,u02-1,,term,ratio,Day 19. A comparison of two quantities in a stated order.,planned,yes
+math-grade-6,u02-1,,term,to,Day 19. Read the first quantity before the second.,planned,yes
+math-grade-6,u02-1,,term,for every,Day 19. Names the amounts that go together in each group.,planned,yes
+math-grade-6,u02-1,,term,colon,Day 19. The two dots separating the numbers in a ratio.,planned,yes
+math-grade-6,u02-1,,term,discrete diagram,Day 20. One mark for each object.,planned,yes
+math-grade-6,u02-1,,term,batch,Day 21. One complete recipe.,planned,yes
+math-grade-6,u02-1,,term,equivalent ratios,Day 23. Multiply both quantities by the same positive factor to get a ratio with the same relationship.,planned,yes
+math-grade-6,u02-2,,term,double number line,Day 24. Two scales with aligned marks for amounts that go together.,planned,yes
+math-grade-6,u02-2,,term,per,Day 26. For one unit of the named quantity.,planned,yes
+math-grade-6,u02-2,,term,rate,Day 26. A comparison of amounts in different units here.,planned,yes
+math-grade-6,u02-2,,term,unit rate,Day 26. The amount for one. Diagnostic only.,planned,yes
+math-grade-6,u02-2,,term,unit price,Day 26. Cost for one item.,planned,yes
+math-grade-6,u02-2,,term,constant speed,Day 27. Equal distances in equal lengths of time throughout the run.,planned,yes
+math-grade-6,u02-3,,term,same rate,Day 30. Equivalent ratios with matching units.,planned,yes
+math-grade-6,u02-3,,term,ratio table,Day 31. A row of paired amounts for each chosen multiple.,planned,yes
+math-grade-6,u02-3,,term,assumption,Day 34. A choice treated as true for a model.,planned,yes
+math-grade-6,u02-4,,term,part-part-whole problem,Day 35. Use the relationship between the parts and their total.,planned,yes
+math-grade-6,u02-1,,notation,a : b,Day 19. Read a to b in the order named. Keep this separate from fraction notation.,planned,
+math-grade-6,u02-1,,model,Discrete ratio diagram,Day 20. Label one mark per object before grouping on a tape.,planned,
+math-grade-6,u02-1,,material,Paper ingredient cards,Day 21. Repeated recipe panels on one page. Draw the labels on scrap instead.,planned,
+math-grade-6,u02-1,,routine,Trace both scaling arrows,Day 21. Match both amounts to the same number of copies.,planned,
+math-grade-6,u02-2,,model,double-number-line,Day 24. Anchor zeroes and align pairs. Students draw their own on day 25.,planned,
+math-grade-6,u02-2,,routine,Circle the quantity brought to one,Day 26. Name the unit on the facing line.,planned,
+math-grade-6,u02-3,,model,ratio-table,Day 31. Tie both entries to one multiplier. Remove supplied rows on day 34.,planned,
+math-grade-6,u02-3,,routine,Compare at a common amount,Day 30. Match one amount first and read both partners. Repeat with tables on day 33.,planned,
+math-grade-6,u02-3,,routine,Request the missing amount,"Day 34. Ask for the needed fact, state an assumption and test a change.",planned,
+math-grade-6,u02-3,,material,Folded information cards,Day 34. Keep the question and needed fact apart until requested.,planned,
+math-grade-6,u02-4,,routine,Bracket the whole tape,Day 35. Count all equal parts before finding the value of one.,planned,
+math-grade-6,u02-4,,investigation,School drawing estimate,Day 37. Pose one question under assumptions. Score only previously taught work after revision.,planned,
+math-grade-6,u02-1,,case,Two paper collections,Day 19. Four triangles with six circles and eight with twelve. Hook only. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Half a batch on strips,Day 19. Half of 3/4 cup and three fourths of eight cups. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Single ordered square array,Day 19. Ten squares and fifteen circles. One direction. Invented for practice.,planned,
+math-grade-6,u02-1,,case,E19 Two orders,Day 19. Nine triangles and fifteen circles. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Striped and plain buttons,Day 20. Six and ten in twos. Eight more shown in fours. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Pin marks from blocks,Day 20. Four and seven blocks of two. Invented for practice.,planned,
+math-grade-6,u02-1,,case,E20 Stars and dots,Day 20. Five stars and nine dots drawn in two ways. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Lina’s lime panels,"Day 21. Three measures with thirteen of water, doubled. Invented for practice.",planned,
+math-grade-6,u02-1,,case,Sam’s lemon panels,Day 21. Two with nine in four batches. Invented for practice.,planned,
+math-grade-6,u02-1,,case,E21 Two juices,Day 21. Seven cups orange and four apple in three batches. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Noor’s purple strips,Day 22. Three with ten against six with thirteen. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Black and white ink,Day 22. Two with seven against four with sixteen. Invented for practice.,planned,
+math-grade-6,u02-1,,case,E22 Red and yellow,Day 22. Four with seven tested against twelve with twenty-one and eight with eleven. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Two and five groups,Day 23. Triple the pair. Separately test adding six. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Halving a grouped sketch,Day 23. Fourteen and twenty-two in two equal sets. Invented for practice.,planned,
+math-grade-6,u02-1,,case,Fourth copy of a sketch,Day 23. Three and thirteen repeated four times. Invented for practice.,planned,
+math-grade-6,u02-1,,case,E23 Two proposed changes,Day 23. Compare 18:33 and 9:14 with 6:11. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Thirteen trays,Day 24. Twenty-four pins on each tray. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Loop and knot scale,Day 24. Thirteen knots with four loops. Invented for practice.,planned,
+math-grade-6,u02-2,,case,E24 Printer alignment,Day 24. Three pages every five minutes through fifteen minutes. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Blank loop lines,Day 25. Six loops with seven knots through four groups. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Tray and stamp jumps,Day 25. Twenty trays with fifty-five stamps in five equal steps. Invented for practice.,planned,
+math-grade-6,u02-2,,case,E25 Time for a model,Day 25. Eight meters every three seconds up to forty meters. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Four tags,Day 26. Eight dollars for four tags. Locate the requested unit. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Stamp price marks,Day 26. Five stamps at fifteen dollars. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Grouped label prices,Day 26. Ten labels at twenty-five dollars. Invented for practice.,planned,
+math-grade-6,u02-2,,case,E26 Single card diagram,Day 26. Six cards at twenty-one dollars. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Cart readings,Day 27. Ten meters every two seconds. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Three-second readings,"Day 27. Zero through nine seconds, twelve meters per interval. Invented for practice.",planned,
+math-grade-6,u02-2,,case,E27 Longer and shorter runs,Day 27. Twenty-eight meters in eight seconds. Mark sixteen seconds and one second. Invented for practice.,planned,
+math-grade-6,u02-2,,case,M1 Squares first,Day 28. Fourteen squares and twenty-one circles. Invented for practice.,planned,
+math-grade-6,u02-2,,case,M2 Changed mixture,Day 28. Eight to thirteen compared with twelve to seventeen. Invented for practice.,planned,
+math-grade-6,u02-2,,case,M3 Run through twelve seconds,Day 28. Six meters every four seconds. Invented for practice.,planned,
+math-grade-6,u02-2,,case,Loop order and line repairs,Day 29. Eleven loops and two knots. Three trays with forty-two pins. Two loops for nine knots on the independent retry. Invented for practice.,planned,
+math-grade-6,u02-2,,case,E29 Triple and draw,Day 29. Five squares for eight circles. Three groups in words and two on lines. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Two striped mixtures,Day 30. Nine to six and thirteen to ten at thirty plain measures. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Cart comparison,Day 30. Eleven meters every two seconds against thirty-one in six. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Twenty labels,Day 30. Five labels cost seven dollars. Test thirty dollars for twenty. Invented for practice.,planned,
+math-grade-6,u02-3,,case,E30 Three comparisons,"Day 30. Blue and white, vehicle distances and card prices in separate pairs. Invented for practice.",planned,
+math-grade-6,u02-3,,case,Nonconsecutive loop rows,"Day 31. Four loops and eleven knots taken once, three times and six times. Invented for practice.",planned,
+math-grade-6,u02-3,,case,Ties and tags,Day 31. Seven ties for thirteen tags. Two and five copies. Invented for practice.,planned,
+math-grade-6,u02-3,,case,E31 Red and white gaps,Day 31. Nine red and four white counters with alternating missing entries. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Bin and spool jumps,Day 32. Six bins with twenty-five spools. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Two independent table routes,Day 32. Sixteen loops with forty-four knots. Two trays with twenty-six pins. Invented for practice.,planned,
+math-grade-6,u02-3,,case,E32 Two packing targets,Day 32. Twelve bags with thirty-six cards to four and twenty-four bags. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Two patterns from zero,Day 33. Add two and five. Match one pair across views. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Six blue measures,Day 33. Nine to two against eleven to three. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Loop point and skipped rows,Day 33. Six with fourteen. Separate plot of multiples of three to four. Invented for practice.,planned,
+math-grade-6,u02-3,,case,E33 Travel in three views,Day 33. Eight meters every five seconds through two intervals. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Five trays under assumptions,Day 34. Seven or nine pins on each. Invented for practice.,planned,
+math-grade-6,u02-3,,case,Bin information request,Day 34. Eight bins with eleven labels each. Test ten instead. Invented for practice.,planned,
+math-grade-6,u02-3,,case,E34 Flag decoration,Day 34. Seven beads for four flags to sixteen flags. Invented for practice.,planned,
+math-grade-6,u02-4,,case,Thirty paper pins,Day 35. Two striped parts and three plain parts. Invented for practice.,planned,
+math-grade-6,u02-4,,case,Eleven blocks for labels,Day 35. Three and eight parts across forty-four labels. Invented for practice.,planned,
+math-grade-6,u02-4,,case,E35 Stars on a tape,Day 35. Four stars for five dots with sixty-three objects. Invented for practice.,planned,
+math-grade-6,u02-4,,case,Ties and a total column,Day 36. Two striped to seven plain with fourteen striped. Invented for practice.,planned,
+math-grade-6,u02-4,,case,Twelve blue measures,Day 36. Eleven to four against thirteen to six. Invented for practice.,planned,
+math-grade-6,u02-4,,case,E36 Two shape counts,Day 36. Three triangles to seven circles with ninety in all. Invented for practice.,planned,
+math-grade-6,u02-4,,case,R1 Drawing supply question,"Day 37. Twenty to thirty children, eight to twelve classes and two or three sheets each. Invented for practice.",planned,
+math-grade-6,u02-4,,case,R2 Sheets to children,Day 37. Both scales from the same independent estimate. Invented for practice.,planned,
+math-grade-6,u02-4,,case,S1 Two triangle orders,Day 38. Sixteen triangles and twenty-eight circles. Invented for practice.,planned,
+math-grade-6,u02-4,,case,S2 Yellow-blue table and plot,Day 38. Five to three with a fourth distinct pair. Invented for practice.,planned,
+math-grade-6,u02-4,,case,S3 Compare at fifteen blue,Day 38. Seven to five against mixture A. Invented for practice.,planned,
+math-grade-6,u02-4,,case,S4 Counter sum,Day 38. Three stars to five circles among fifty-six counters. Invented for practice.,planned,
+math-grade-6,u02-4,,case,Revised tie comparison,Day 39. One striped for four plain with five striped. Invented for practice.,planned,
+math-grade-6,u02-4,,case,E39 Red and blue retry,Day 39. One to two with eighteen total. Plot and test six with ten. Invented for practice.,planned,
+math-grade-6,u03-1,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper]. Scan all thirty responses before releasing students to work alone.,planned,
+math-grade-6,u03-1,,term,area,review of math-grade-6 u01-1 [area]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-1,,term,base,review of math-grade-6 u01-1 [base]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-1,,term,height,review of math-grade-6 u01-1 [height]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-1,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only. Retrieve half the corresponding parallelogram with fresh measures.,planned,no
+math-grade-6,u03-1,,model,ratio-table,review of math-grade-6 u02-3 [ratio-table]. planned only. Preserve corresponding quantities under one common scale change.,planned,
+math-grade-6,u03-1,,model,double-number-line,review of math-grade-6 u02-2 [double-number-line]. planned only. Keep matching quantities aligned and both origins at zero.,planned,
+math-grade-6,u03-1,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Check both entries against the same multiplier.,planned,no
+math-grade-6,u03-2,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper]. Scan all thirty responses before releasing students to work alone.,planned,
+math-grade-6,u03-2,,term,area,review of math-grade-6 u01-1 [area]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-2,,term,base,review of math-grade-6 u01-1 [base]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-2,,term,height,review of math-grade-6 u01-1 [height]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-2,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only. Retrieve half the corresponding parallelogram with fresh measures.,planned,no
+math-grade-6,u03-2,,model,ratio-table,review of math-grade-6 u02-3 [ratio-table]. planned only. Preserve corresponding quantities under one common scale change.,planned,
+math-grade-6,u03-2,,model,double-number-line,review of math-grade-6 u02-2 [double-number-line]. planned only. Keep matching quantities aligned and both origins at zero.,planned,
+math-grade-6,u03-2,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Check both entries against the same multiplier.,planned,no
+math-grade-6,u03-2,,model,tape-diagram,review of math-grade-6 u02-4 [tape-diagram]. planned only. Keep equal lengths for equal amounts. Students draw their own on checks.,planned,
+math-grade-6,u03-3,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper]. Scan all thirty responses before releasing students to work alone.,planned,
+math-grade-6,u03-3,,term,area,review of math-grade-6 u01-1 [area]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-3,,term,base,review of math-grade-6 u01-1 [base]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-3,,term,height,review of math-grade-6 u01-1 [height]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-3,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only. Retrieve half the corresponding parallelogram with fresh measures.,planned,no
+math-grade-6,u03-3,,model,ratio-table,review of math-grade-6 u02-3 [ratio-table]. planned only. Preserve corresponding quantities under one common scale change.,planned,
+math-grade-6,u03-3,,model,double-number-line,review of math-grade-6 u02-2 [double-number-line]. planned only. Keep matching quantities aligned and both origins at zero.,planned,
+math-grade-6,u03-3,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Check both entries against the same multiplier.,planned,no
+math-grade-6,u03-3,,model,tape-diagram,review of math-grade-6 u02-4 [tape-diagram]. planned only. Keep equal lengths for equal amounts. Students draw their own on checks.,planned,
+math-grade-6,u03-3,,routine,Saved problem,review of math-grade-4 u06-2 day 84 [Saved problem]. Read private feedback and revise before a single score.,planned,
+math-grade-6,u03-3,,term,part,review of math-grade-6 u02-4 [part]. planned only. Use a fresh total and bracket the reference amount.,planned,no
+math-grade-6,u03-3,,term,whole,review of math-grade-6 u02-4 [whole]. planned only. Use a fresh total and bracket the reference amount.,planned,no
+math-grade-6,u03-3,,case,Thirty paper pins,review of math-grade-6 u02-4 [Thirty paper pins]. planned only. Use a fresh total and bracket the reference amount.,planned,
+math-grade-6,u03-4,,routine,Show each answer on paper,review of math-grade-5 u07-3 day 102 [Show each answer on paper]. Scan all thirty responses before releasing students to work alone.,planned,
+math-grade-6,u03-4,,term,area,review of math-grade-6 u01-1 [area]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-4,,term,base,review of math-grade-6 u01-1 [base]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-4,,term,height,review of math-grade-6 u01-1 [height]. planned only. Retrieve a product of perpendicular measures with fresh dimensions.,planned,no
+math-grade-6,u03-4,,term,triangle,review of math-grade-6 u01-2 [triangle]. planned only. Retrieve half the corresponding parallelogram with fresh measures.,planned,no
+math-grade-6,u03-4,,model,ratio-table,review of math-grade-6 u02-3 [ratio-table]. planned only. Preserve corresponding quantities under one common scale change.,planned,
+math-grade-6,u03-4,,model,double-number-line,review of math-grade-6 u02-2 [double-number-line]. planned only. Keep matching quantities aligned and both origins at zero.,planned,
+math-grade-6,u03-4,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Check both entries against the same multiplier.,planned,no
+math-grade-6,u03-4,,model,tape-diagram,review of math-grade-6 u02-4 [tape-diagram]. planned only. Keep equal lengths for equal amounts. Students draw their own on checks.,planned,
+math-grade-6,u03-4,,routine,Saved problem,review of math-grade-4 u06-2 day 84 [Saved problem]. Read private feedback and revise before a single score.,planned,
+math-grade-6,u03-4,,term,part,review of math-grade-6 u02-4 [part]. planned only. Use a fresh total and bracket the reference amount.,planned,no
+math-grade-6,u03-4,,term,whole,review of math-grade-6 u02-4 [whole]. planned only. Use a fresh total and bracket the reference amount.,planned,no
+math-grade-6,u03-4,,case,Thirty paper pins,review of math-grade-6 u02-4 [Thirty paper pins]. planned only. Use a fresh total and bracket the reference amount.,planned,
+math-grade-6,u03-1,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Use new quantities in a scaled mixture on day 42.,planned,no
+math-grade-6,u03-1,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Use new quantities in a scaled mixture on day 42.,planned,
+math-grade-6,u03-1,,term,per,review of math-grade-6 u02-2 [per]. planned only. Recall how to locate one with a new job or a changed scale.,planned,no
+math-grade-6,u03-1,,term,rate,review of math-grade-6 u02-2 [rate]. planned only. Recall how to locate one with a new job or a changed scale.,planned,no
+math-grade-6,u03-1,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Recall how to locate one with a new job or a changed scale.,planned,no
+math-grade-6,u03-1,,routine,Circle the quantity brought to one,review of math-grade-6 u02-2 [Circle the quantity brought to one]. planned only. Recall how to locate one with a new job or a changed scale.,planned,
+math-grade-6,u03-1,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Recall how to locate one with a new job or a changed scale.,planned,
+math-grade-6,u03-1,,case,Loop and knot scale,review of math-grade-6 u02-2 [Loop and knot scale]. planned only. Recall how to locate one with a new job or a changed scale.,planned,
+math-grade-6,u03-1,,model,number-line,review of math-grade-5 u06-2 day 84 [number-line]. Day 40. Use equal intervals on each measured scale.,planned,
+math-grade-6,u03-1,,term,convert,review of math-grade-5 u08-1 [convert]. planned only. Days 41 and 42. Verify prior knowledge by measuring and matching endpoints.,planned,no
+math-grade-6,u03-1,,term,metric,review of math-grade-5 u08-1 [metric]. planned only. Days 41 and 42. Verify prior knowledge by measuring and matching endpoints.,planned,no
+math-grade-6,u03-1,,term,larger unit,review of math-grade-5 u08-1 [larger unit]. planned only. Days 41 and 42. Verify prior knowledge by measuring and matching endpoints.,planned,no
+math-grade-6,u03-1,,term,smaller unit,review of math-grade-5 u08-1 [smaller unit]. planned only. Days 41 and 42. Verify prior knowledge by measuring and matching endpoints.,planned,no
+math-grade-6,u03-1,,model,Paired length scales,review of math-grade-5 u08-1 [Paired length scales]. planned only. Days 41 and 42. Verify prior knowledge by measuring and matching endpoints.,planned,
+math-grade-6,u03-1,,term,customary,review of math-grade-5 u08-2 [customary]. planned only. Day 41. Establish the system from the marked ruler.,planned,no
+math-grade-6,u03-1,,term,meter,review of math-grade-4 u06-2 day 83 [meter]. Days 40 to 43. Read units before scaling a known measurement.,planned,no
+math-grade-6,u03-1,,term,centimeter,review of math-grade-4 u06-2 day 83 [centimeter]. Days 40 to 43. Read units before scaling a known measurement.,planned,no
+math-grade-6,u03-1,,term,inch,review of math-grade-4 u06-2 day 87 [inch]. Days 40 to 43. Read units before scaling a known measurement.,planned,no
+math-grade-6,u03-1,,term,foot,review of math-grade-4 u06-2 day 87 [foot]. Days 40 to 43. Read units before scaling a known measurement.,planned,no
+math-grade-6,u03-1,,term,liter,review of math-grade-4 u06-2 day 85 [liter]. Days 40 to 43. Read units before scaling a known measurement.,planned,no
+math-grade-6,u03-1,,model,Measurement scale,review of math-grade-4 u06-2 day 84 [Measurement scale]. Days 40 to 43. Read units before scaling a known measurement.,planned,
+math-grade-6,u03-1,,model,Two-column table of units,review of math-grade-4 u06-2 day 83 [Two-column table of units]. Days 40 to 43. Read units before scaling a known measurement.,planned,
+math-grade-6,u03-1,,term,yard,review of math-grade-4 u06-3 day 91 [yard]. Days 41 and 43. Supply the equality with three feet.,planned,no
+math-grade-6,u03-1,,skill,Check by the opposite,review of math-grade-5 u07-1 day 95 [Check by the opposite]. Day 43. Reverse one conversion at a time.,planned,
+math-grade-6,u03-1,,term,conversion rate,Day 41. The number of one unit equal to one of another unit.,planned,yes
+math-grade-6,u03-1,,term,quart,"Day 42. A US liquid measure, four to a gallon.",planned,yes
+math-grade-6,u03-1,,term,gallon,Day 42. A US liquid measure that holds four quarts.,planned,yes
+math-grade-6,u03-1,,material,Three matching closed clips and a marked strip,Day 42. Leave clips closed. A repeated traced length replaces each clip.,planned,
+math-grade-6,u03-1,,investigation,One span with single and triple steps,Day 42. Recount from the same start to the same end with a different step.,planned,
+math-grade-6,u03-1,,routine,Mark the endpoints before changing units,Days 41 to 43. The measured length stays fixed as the count changes.,planned,
+math-grade-6,u03-1,,case,Packing empty crates,"Day 40. Eight in twelve minutes, then three groups. Invented for practice.",planned,
+math-grade-6,u03-1,,case,Labeling record,Day 40. Fifteen labels over six minutes. Invented for practice.,planned,
+math-grade-6,u03-1,,case,Knots in ten minutes,Day 40. Trace 26 knots back to thirteen and one. Invented for practice.,planned,
+math-grade-6,u03-1,,case,E40 Pump and tank,Reserve 34 liters in five minutes for seven minutes. Invented for practice.,planned,
+math-grade-6,u03-1,,case,Book edge and pencil,Day 41. Measure first. Fallback readings of eleven and seven inches. Invented for practice.,planned,
+math-grade-6,u03-1,,case,E41 Ribbon and meter reference,Reserve 250 centimeters and a justified object. Invented for practice.,planned,
+math-grade-6,u03-1,,case,Single clips on a marked span,Day 42. Two triple steps cover six singles. Invented for practice.,planned,
+math-grade-6,u03-1,,case,Inch pair and liquid containers,Day 42. Double the inch pair. Scale quarts with gallons separately. Invented for practice.,planned,
+math-grade-6,u03-1,,case,E42 Longer unit marks,Reserve eight three-centimeter steps and six-centimeter units. Invented for practice.,planned,
+math-grade-6,u03-1,,case,Yards through feet,Day 43. Follow thirteen yards to inches via feet. Invented for practice.,planned,
+math-grade-6,u03-1,,case,E43 Opposite metric conversions,Reserve 3.5 meters and 980 centimeters. Invented for practice.,planned,
+math-grade-6,u03-2,,term,fraction,review of math-grade-5 u02-1 day 15 [fraction]. Day 44. Share three wholes among four.,planned,no
+math-grade-6,u03-2,,model,fraction-strip,review of math-grade-5 u02-1 day 15 [fraction-strip]. Day 44. Share three wholes among four.,planned,
+math-grade-6,u03-2,,term,quotient,review of math-grade-5 u05-3 day 66 [quotient]. Day 44. Use nearby products and groups of twelve.,planned,no
+math-grade-6,u03-2,,term,partial quotient,review of math-grade-5 u05-3 day 66 [partial quotient]. Day 44. Use nearby products and groups of twelve.,planned,no
+math-grade-6,u03-2,,term,divisor,review of math-grade-5 u05-3 day 66 [divisor]. Day 44. Use nearby products and groups of twelve.,planned,no
+math-grade-6,u03-2,,term,estimate,review of math-grade-5 u05-3 day 66 [estimate]. Day 44. Use nearby products and groups of twelve.,planned,no
+math-grade-6,u03-2,,term,partial product,review of math-grade-5 u03-2 day 28 [partial product]. Day 44. Break eighteen into ten and eight before multiplying.,planned,no
+math-grade-6,u03-2,,term,pattern,review of math-grade-5 u10-3 [pattern]. planned only. Day 46. Start both at zero and build the pairs in class.,planned,no
+math-grade-6,u03-2,,term,corresponding terms,review of math-grade-5 u10-3 [corresponding terms]. planned only. Day 46. Start both at zero and build the pairs in class.,planned,no
+math-grade-6,u03-2,,routine,Trace both scaling arrows,review of math-grade-6 u02-1 [Trace both scaling arrows]. planned only. Day 46. Reverse labeled quantities and scale both together.,planned,
+math-grade-6,u03-2,,case,Noor’s purple strips,review of math-grade-6 u02-1 [Noor’s purple strips]. planned only. Day 46. Reverse labeled quantities and scale both together.,planned,
+math-grade-6,u03-2,,term,rate,review of math-grade-6 u02-2 [rate]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,no
+math-grade-6,u03-2,,term,per,review of math-grade-6 u02-2 [per]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,no
+math-grade-6,u03-2,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,no
+math-grade-6,u03-2,,term,unit price,review of math-grade-6 u02-2 [unit price]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,no
+math-grade-6,u03-2,,term,constant speed,review of math-grade-6 u02-2 [constant speed]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,no
+math-grade-6,u03-2,,case,Cart readings,review of math-grade-6 u02-2 [Cart readings]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,
+math-grade-6,u03-2,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,
+math-grade-6,u03-2,,routine,Circle the quantity brought to one,review of math-grade-6 u02-2 [Circle the quantity brought to one]. planned only. Days 44 to 47. Use new readings and write what one counts.,planned,
+math-grade-6,u03-2,,routine,Compare at a common amount,review of math-grade-6 u02-3 [Compare at a common amount]. planned only. Days 46 and 48. Compare quotients or enough for the same job.,planned,
+math-grade-6,u03-2,,case,Two patterns from zero,review of math-grade-6 u02-3 [Two patterns from zero]. planned only. Days 46 and 48. Compare quotients or enough for the same job.,planned,
+math-grade-6,u03-2,,term,reciprocal,Day 45. For positive quantities the reversed rates have numerical values whose product is one.,planned,yes
+math-grade-6,u03-2,,notation,m/s,Day 47. Meters for one second.,planned,
+math-grade-6,u03-2,,routine,Check the first sufficient purchase,Day 48. Estimate a unit price and test the least number of whole packs that will suffice.,planned,
+math-grade-6,u03-2,,case,Bead price against a limit,Day 44. Thirteen beads for 26 dollars. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Stamp ceiling and speed target,Day 44. Compare a single offer or trip with a stated threshold. Invented for practice.,planned,
+math-grade-6,u03-2,,case,E44 Two rankings,Reserve the two sheet prices and the two distances per second. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Five meters in two seconds,Day 45. Mark the two ones separately. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Knots stamps and beads,Day 45. Recover a missing direction or unit on separate records. Invented for practice.,planned,
+math-grade-6,u03-2,,case,E45 Nine-minute card job,Reserve fourteen cards in nine minutes. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Multiples of thirteen to four,Day 46. Test one changed denominator. Invented for practice.,planned,
+math-grade-6,u03-2,,case,E46 Added travel quantities,Reserve 21 in six and the two proposed pairs. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Speed labels and half steps,Day 47. Find time from equal jumps and check a distance label. Invented for practice.,planned,
+math-grade-6,u03-2,,case,E47 Two train unknowns,Reserve 84 kilometers in three hours with 2.5 hours and 112 kilometers. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Lina and Noor choose notebook packs,Day 48. Compare enough for two or five. Invented for practice.,planned,
+math-grade-6,u03-2,,case,Whole thread spools,Day 48. Compare 150 centimeters with the two-meter job. Invented for practice.,planned,
+math-grade-6,u03-2,,case,E48 Ribbon sold to length,Reserve twelve feet at proportional prices. Invented for practice.,planned,
+math-grade-6,u03-2,,case,M1 Poster rates,Day 49. Eleven posters in four minutes. Invented for practice.,planned,
+math-grade-6,u03-2,,case,M2a Folder prices,Day 49. Fifteen dollars for six against twenty for ten. Invented for practice.,planned,
+math-grade-6,u03-2,,case,M2b Longer train trip,Day 49. Use 72 kilometers in three hours. Invented for practice.,planned,
+math-grade-6,u03-2,,case,M3a Feet and inches,Day 49. Convert five feet and 84 inches. Invented for practice.,planned,
+math-grade-6,u03-2,,case,M3b Model train distance,Day 49. Collect the distance before giving the next record. Invented for practice.,planned,
+math-grade-6,u03-2,,case,M3c Second model speed,Day 49. Divide 54 centimeters by nine seconds. Invented for practice.,planned,
+math-grade-6,u03-3,,term,first place that differs,review of math-grade-5 u06-2 day 83 [first place that differs]. Day 50. Compare tenths before smaller places.,planned,no
+math-grade-6,u03-3,,term,thousandth,review of math-grade-5 u06-1 day 79 [thousandth]. Day 50. Align 0.375 with 0.400.,planned,no
+math-grade-6,u03-3,,model,area-model,review of math-grade-5 u03-2 day 25 [area-model]. Day 54. Use equal square rows to link one fourth to the total.,planned,
+math-grade-6,u03-3,,term,benchmark,review of math-grade-4 u02-1 day 13 [benchmark]. Day 53. Use familiar fractions as comparison values.,planned,no
+math-grade-6,u03-3,,routine,Bracket the whole tape,review of math-grade-6 u02-4 [Bracket the whole tape]. planned only. Day 52. Locate all equal parts before labeling a fraction.,planned,
+math-grade-6,u03-3,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Day 54. Change the order and the labels together.,planned,no
+math-grade-6,u03-3,,term,percent,Day 50. A rate for each hundred of the reference quantity.,planned,yes
+math-grade-6,u03-3,,term,per hundred,Day 50. Compare with one hundred of the reference amount.,planned,yes
+math-grade-6,u03-3,,term,100%,Day 50. The full reference amount.,planned,yes
+math-grade-6,u03-3,,term,benchmark percentage,Day 52. A familiar rate per hundred related to a simple fraction.,planned,yes
+math-grade-6,u03-3,,notation,%,"Day 50. Read as percent, or per hundred.",planned,
+math-grade-6,u03-3,,routine,Align the whole with 100%,"Days 50 to 54. Mark the reference, then locate the given comparison.",planned,
+math-grade-6,u03-3,,model,Percent tape,Day 52. Label equal lengths with both amounts and percentages.,planned,
+math-grade-6,u03-3,,case,Stamp rate repair,Day 50. Forty-six stamps over two minutes. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Decimal and fraction retrieval,Day 50. Compare 0.375 with 0.4 and find three fourths of 28. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Beyond the whole,Day 50. Extend twenty by half and divide 88 into quarters separately. Invented for practice.,planned,
+math-grade-6,u03-3,,case,E50 Bag and box,Reserve 125 percent of 64 counters. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Two incomplete percent lines,Day 51. Recover sixty and locate one quarter of 132. Invented for practice.,planned,
+math-grade-6,u03-3,,case,E51 Two 35 percent marks,Reserve 240 as one whole and 63 as the other part. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Four blocks and ten blocks,Day 52. Split 92 and 170 separately. Check a block of 31. Invented for practice.,planned,
+math-grade-6,u03-3,,case,E52 Single block of counters,Reserve fourteen at twenty percent. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Benchmark routes,Day 53. Compare halves and quarters on 148 and triple one quarter of 116. Invented for practice.,planned,
+math-grade-6,u03-3,,case,E53 Connected benchmarks,Reserve the four rates on 360. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Shaded rows,Day 54. Compare one row with four and shade part of 200 squares. Invented for practice.,planned,
+math-grade-6,u03-3,,case,Unknown strip length,Day 54. Thirty percent measures 33 centimeters. Invented for practice.,planned,
+math-grade-6,u03-3,,case,E54 Unmarked part and whole,Reserve 36 percent of 250 and 96 at forty percent. Invented for practice.,planned,
+math-grade-6,u03-4,,model,area-model,review of math-grade-6 u01-1 [area-model]. planned only. Day 57. Supply blank grid space only.,planned,
+math-grade-6,u03-4,,term,square foot,review of math-grade-3 u02-2 day 28 [square foot]. Day 55. Multiply sides in feet and label coverage.,planned,no
+math-grade-6,u03-4,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Days 57 to 59. Retain each separate meaning once.,planned,no
+math-grade-6,u03-4,,term,unit price,review of math-grade-6 u02-2 [unit price]. planned only. Days 57 to 59. Retain each separate meaning once.,planned,no
+math-grade-6,u03-4,,term,constant speed,review of math-grade-6 u02-2 [constant speed]. planned only. Days 57 to 59. Retain each separate meaning once.,planned,no
+math-grade-6,u03-4,,routine,Trace both scaling arrows,review of math-grade-6 u02-1 [Trace both scaling arrows]. planned only. Day 59. Use the same multiplier twice.,planned,
+math-grade-6,u03-4,,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Identify the reference amount before finding the missing quantity.,planned,no
+math-grade-6,u03-4,,term,per hundred,review of math-grade-6 u03-3 [per hundred]. planned only. Identify the reference amount before finding the missing quantity.,planned,no
+math-grade-6,u03-4,,term,100%,review of math-grade-6 u03-3 [100%]. planned only. Identify the reference amount before finding the missing quantity.,planned,no
+math-grade-6,u03-4,,routine,Align the whole with 100%,review of math-grade-6 u03-3 [Align the whole with 100%]. planned only. Identify the reference amount before finding the missing quantity.,planned,
+math-grade-6,u03-4,,routine,Name the missing quantity,"Day 56. Locate the missing part, whole or rate per hundred before solving.",planned,
+math-grade-6,u03-4,,case,Short percent rows,"Day 55. Compare 30 percent and 15 percent on 320, then check fresh rows. Invented for practice.",planned,
+math-grade-6,u03-4,,case,E55 Multiplier for 175,Reserve 28 percent and a justification. Invented for practice.,planned,
+math-grade-6,u03-4,,case,Three covered positions,Day 56. Compare unknowns in a relationship with 155 and 31. Invented for practice.,planned,
+math-grade-6,u03-4,,case,Comparisons against 44 and 66,Day 56. Locate eleven and 99 on different scales. Invented for practice.,planned,
+math-grade-6,u03-4,,case,E56 Identify two unknowns,Reserve 39 compared with 65 and eighteen at forty percent. Invented for practice.,planned,
+math-grade-6,u03-4,,case,P1 Display faces and gallons,Day 57. Convert the dimensions and later the total liquid amount. Invented for practice.,planned,
+math-grade-6,u03-4,,case,P2 Coverage in two directions,Day 57. Two quarts for 54 square feet. Invented for practice.,planned,
+math-grade-6,u03-4,,case,P3 Whole cans,Day 57. Estimate coverage and compare sufficient purchases. Invented for practice.,planned,
+math-grade-6,u03-4,,case,P4 Accent allocation,Day 57. Split area and paint without printing the required total. Invented for practice.,planned,
+math-grade-6,u03-4,,case,S1 Seven-hour train trip,Day 58. Use thirty kilometers in two hours. Invented for practice.,planned,
+math-grade-6,u03-4,,case,S2a Paper stock,Day 58. Recover the stock from 42 sheets at 35 percent. Invented for practice.,planned,
+math-grade-6,u03-4,,case,S2b Rate for 54 of 180,Day 58. Express the comparison per hundred. Invented for practice.,planned,
+math-grade-6,u03-4,,case,S3a Inch pair,Day 58. Reserve seven inches and 25.4 centimeters. Invented for practice.,planned,
+math-grade-6,u03-4,,case,S3b Model speed,Day 58. Divide 75 meters by five seconds. Invented for practice.,planned,
+math-grade-6,u03-4,,case,Minutes to seconds repair,Day 59. Scale eight minutes using sixty seconds each. Invented for practice.,planned,
+math-grade-6,u03-4,,case,Changed ratio and percent repairs,Day 59. Triple 13:6 or find one fifth of 185. Invented for practice.,planned,
+math-grade-6,u03-4,,case,E59 Card machine and common reference,Day 59. Collect the ten-minute result before revealing the percent blanks. Invented for practice.,planned,
