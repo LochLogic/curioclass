@@ -9,7 +9,7 @@ credit: ours
 
 **11A • Grinde and Johansen, Exemplar of Liberty, chapter 2.** The authors stress encounters through which colonial observers learned about Haudenosaunee government. They argue that examples of political cooperation helped shape American political thinking.
 
-**11B • Jack Rakove, 2005.** Rakove asks what the constitutional debates record. He finds little significant reference there to the Confederacy. He also points to European examples available to the founders.
+**11B • Jack Rakove, 2005.** Rakove asks what the constitutional debates record. He reports no significant references there to the Confederacy. He also points to European examples available to the founders.
 
 Curio Class summaries of two interpretations. Reference only.
 

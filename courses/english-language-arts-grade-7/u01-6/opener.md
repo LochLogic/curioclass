@@ -25,4 +25,6 @@ Keep each slip separate from the developing episode. On day 23 set aside one sho
 
 ## Content notes
 
-An ordinary invented errand is enough. No writer needs to tell a family story or represent a community. Offer accessible print and private exchanges.
+An ordinary invented errand is enough. No writer needs to tell a family story. The day 22 ticket opens a talk between Oren and Grandma, who is ill, about who may see her as she is now. Read it plainly and stop jokes about her body or her illness. Offer private follow-up.
+
+The episode stays with the Bells, who are not written as members of a Tribe. Do not ask for or accept an invented Tribal ceremony or a voice speaking for the Yurok, Karuk or Hoopa Valley people. Offer accessible print and private exchanges.

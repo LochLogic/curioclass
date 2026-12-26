@@ -8,7 +8,7 @@ credit: ours
 
 # Individual model record
 
-Make a labeled model of neutral sulfur-32 that justifies its table position and usual covalent bond count. Labels cover particle charges and counts, proton order, occupied levels and the group pattern. A contact inset explains resistance to compression.
+Draw a model of a neutral sulfur-32 atom. Label each kind of particle with its charge and count, and show how many electrons sit in each level. Use your model to explain sulfur’s atomic number, period and group, and how many covalent bonds it usually makes. Add a close-up of two surfaces pressed together. Label what makes them resist being pressed closer.
 
 Name ____________   Date ____________
 
@@ -24,7 +24,7 @@ _______________________________
 
 Table and bond reasoning ____________
 
-Contact inset ____________
+Close-up of the two surfaces ____________
 
 Private feedback ____________
 

@@ -1,0 +1,12 @@
+STATUS: PASS
+RIPPLE: none
+
+# Computer science grade 3, section 1.1 (days 1 to 6): final read
+
+Read the changed lines against the full pages of days 2 and 3, after a cold Claude read of the whole section. Two hard faults were found and fixed, both idle time while the teacher runs a small group. On day 2 the other children now redraw the seed news path from memory and repair it. On day 3 the second profile now has a task for each of the two turns. The plan says the same. Minutes are unchanged at 40 a day and 30 on the short lesson.
+
+FIRM left: none.
+Soft, for the next edit: day 6 station 4 speaks of bus times, but the station sheet shows a parking sign.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:computer-science-grade-3:1.1": {"docs/courses/computer-science-grade-3/u01-1.md": "0e02182b5636fe01", "courses/computer-science-grade-3/u01-1/check.md": "ebdd99d2741039f7", "courses/computer-science-grade-3/u01-1/click.md": "7edac89ee395a336", "courses/computer-science-grade-3/u01-1/family.md": "d860d5a075fa91c1", "courses/computer-science-grade-3/u01-1/fresh.md": "959423f6875b961a", "courses/computer-science-grade-3/u01-1/hike.md": "21133b081ba734f2", "courses/computer-science-grade-3/u01-1/museum.md": "d06971c46e8118d4", "courses/computer-science-grade-3/u01-1/opener.md": "dc005ffccc3bce8a", "courses/computer-science-grade-3/u01-1/profile.md": "9694c61e4722ef47", "courses/computer-science-grade-3/u01-1/puppet.md": "9ab849e854c24a97", "courses/computer-science-grade-3/u01-1/record.md": "47cfa4611c21316c", "courses/computer-science-grade-3/u01-1/relay.md": "3ebb4571d5d3b6e9", "courses/computer-science-grade-3/u01-1/sort-key.md": "6384c3afd6fd41c8", "courses/computer-science-grade-3/u01-1/stations.md": "3b27d5579e85ffa1", "courses/computer-science-grade-3/u01-1/views.md": "9d2cfd0ecfd83367", "courses/computer-science-grade-3/u01-1/writing.md": "33008559dc157c6a"}, "day:computer-science-grade-3:1": {"courses/computer-science-grade-3/u01-1/d001.md": "6450223686a15f18"}, "day:computer-science-grade-3:2": {"courses/computer-science-grade-3/u01-1/d002.md": "cc6f9aa3fca023fe"}, "day:computer-science-grade-3:3": {"courses/computer-science-grade-3/u01-1/d003.md": "a8df84f547485af6"}, "day:computer-science-grade-3:4": {"courses/computer-science-grade-3/u01-1/d004.md": "ceb72dfb7c8d876c"}, "day:computer-science-grade-3:5": {"courses/computer-science-grade-3/u01-1/d005.md": "7d537600ec0a6883"}, "day:computer-science-grade-3:6": {"courses/computer-science-grade-3/u01-1/d006.md": "a21270479c01b5a3"}} -->

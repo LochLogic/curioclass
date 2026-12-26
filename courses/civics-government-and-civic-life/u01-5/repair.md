@@ -15,7 +15,7 @@ Use the route marked on your paper. Each partner takes a minute to explain a lin
 
 **Rights.** Identify who grants power in Locke. Divide making, enforcing and judging among desks. Underline the status word in “free person.” Attach an action to a writ. Distinguish making a law from approving one.
 
-**Source limits.** Mark a current council responsibility and who chooses chiefs. Place a witness and a later author on a line. Connect a summary to its original. Separate contact, resemblance and evidence of use.
+**Source limits.** On your returned source panel, mark one thing the Grand Council does today and who chooses chiefs. Place a witness and a later author on a line. Connect a summary to its original. Separate contact, resemblance and evidence of use.
 
 **Argument.** Underline a shared issue. Grant one valid detail. Answer with a different detail or narrow the claim.
 
