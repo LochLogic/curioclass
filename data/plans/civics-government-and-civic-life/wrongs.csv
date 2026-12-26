@@ -1,0 +1,75 @@
+item_id,shown,compute,value,error,note
+s01-X1b,Everyone had an equal vote.,,,A,Excluding foreign residents denies people a voice even when public rules apply.
+s01-X1b,The word court alone disproves equality.,,,G,Excluding foreign residents denies people a voice even when public rules apply.
+s01-X2,"Citizens need only vote, so nobody needs to serve.",,,Q,service makes an independent funding check work
+s01-X2,The commanders are exactly the three modern branches.,,,B,service makes an independent funding check work
+s01-X2b,All voters still meet to pass each national law.,,,O,Representatives can meet without gathering all voters across the country.
+s01-X3,Rome had the same three branches as today.,,,B,vote
+s01-X3,Every national law goes to all voters.,,,O,vote
+s01-X4,Locke would only insist on three branches.,,,C,consent and rights
+s01-X5,Locke would demand three branches.,,,C,consent applied to this council
+s01-X5,Montesquieu would welcome unchecked authority.,,,H,consent applied to this council
+s01-X5,Publication by itself proves the council adopted both ideas.,,,N,consent applied to this council
+s01-X6b,Everyone gained a vote.,,,D,Clause 39 names free people. The protections confer no universal vote. Accept another supported limit.
+s01-X6,Nobody could be arrested.,,,I,seizure
+s01-X6,The four rights limited rulers.,,,R,seizure
+s01-X7,Neither group practiced government.,,,M,both kinds of public decision
+s01-X7b,Blackstone said liberty.,,,R,An inherited legal safeguard against arbitrary confinement is independent of a personal favor.
+s01-X8,An earlier date proves influence.,,,N,specific possible evidence
+s01-X9,This is a government that disappeared.,,,K,conditional agreement after deliberation
+s01-X10,The retelling adds an independent eyewitness.,,,L,derivative account and original aim
+s01-X10,Congress observed the drafting.,,,F,derivative account and original aim
+s01-X10,Franklin knew of union so the framers must have borrowed it.,,,P,derivative account and original aim
+s01-X11,The visit proves adoption.,,,P,first strength and limit
+s01-X11,Any similarity settles borrowing.,,,E,first strength and limit
+s01-X12,Roads are a rival explanation for governing practice.,,,G,ranking and named evidence for both
+s01-X12,Service is irrelevant because I say so.,,,J,ranking and named evidence for both
+s01-X13,Awareness proves borrowing.,,,P,criterion applied to ranking
+s01-X13,Ignore the other account.,,,J,criterion applied to ranking
+s01-X13,Likeness alone proves influence.,,,E,criterion applied to ranking
+s01-E1,Everyone could vote.,,,A,excluded group
+s01-E1,National laws pass in meetings of all voters.,,,O,excluded group
+s01-E1,Law is important.,,,R,excluded group
+s01-E2,The four roles are identical to our branches.,,,B,commanders and role
+s01-E2,Voting completes all duties.,,,Q,commanders and role
+s01-E3,Locke supplied the three functions.,,,C,consent thinker
+s01-E3,Montesquieu favored unlimited rulers.,,,H,consent thinker
+s01-E4,The charter freed everyone.,,,D,charter restraint
+s01-E4,Habeas corpus banned arrests.,,,I,charter restraint
+s01-E4,All four restrained power.,,,R,charter restraint
+s01-E4,Colonists had no governing practice.,,,M,charter restraint
+s01-E5,The Confederacy no longer governs.,,,K,accurate living government
+s01-E5,M witnessed the drafting.,,,F,accurate living government
+s01-E5,Similarity proves total copying.,,,E,accurate living government
+s01-E5,Franklin’s contact guarantees adoption.,,,P,accurate living government
+s01-E6,One side favors union and the other describes roads.,,,G,opposing positions on union
+s01-E6,Similarities settle both arguments.,,,E,opposing positions on union
+s01-E6,I treat the committee as eyewitnesses.,,,F,opposing positions on union
+s01-E6,No reason is needed to reject the rival.,,,J,opposing positions on union
+s01-E6,Any meeting would prove borrowing.,,,P,opposing positions on union
+s01-E6,Two copies of one letter would independently confirm it.,,,L,opposing positions on union
+s02-N1,They opposed every tax.,,,x,"Unscored here. Unit 2 readiness error A, political cause."
+s02-N2,The announcement ended the war.,,,x,"Unscored here. Unit 2 readiness error B, declaration versus outcome."
+s01-P1-1,All residents.,,,A,eligibility
+s01-P1-2,It had a name.,,,R,group judgment under law
+s01-P1-3,Roads are a counterclaim because they differ.,,,G,same issue
+s01-P2-1,A tribune was a modern court.,,,B,restraint on acting alone
+s01-P1-4,The law has a title.,,,R,judgment
+s01-P2-2,A tribune is the Supreme Court.,,,B,offices
+s01-P3-1,All citizens vote on federal bills.,,,O,decision makers
+s01-P4-1,The people keep three branches.,,,C,retained power
+s01-P5-1,The later date proves transmission.,,,N,author
+s01-P6-1,Every prisoner must go free.,,,I,legal grounds
+s01-P7-1,Nobody made public decisions.,,,M,participants
+s01-P8-1,The earlier date proves influence.,,,N,dated action
+s01-P9-1,They only had authority in the past.,,,K,named account
+s01-P10-1,Congress recorded drafting firsthand.,,,F,makers
+s01-P11-1,Any resemblance proves adoption.,,,E,observation
+s01-P12-1,My opponent is wrong without explanation.,,,J,claim
+s01-P13-1,No competing evidence matters.,,,J,ranking
+s01-P15-1,The offices are interchangeable.,,,B,claim
+s01-P15-2,All arrests are forbidden.,,,I,claim
+s01-P15-3,The celebration witnessed the proposal.,,,F,claim
+s01-P15-4,Consulting proves adoption.,,,P,claim
+s01-P15-5,My first answer stands because I say so.,,,J,new reason
+s01-X1,Public law is only a title and officials can ignore it.,,,R,Missing restraint.
