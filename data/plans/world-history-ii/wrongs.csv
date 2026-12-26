@@ -1,0 +1,69 @@
+item_id,shown,compute,value,error,note
+s01-X1,Neither needs evidence.,,,H,Use only for this expressed misconception.
+s01-X1,The promise gave everyone a vote.,,,E,Use only for this expressed misconception.
+s01-X2,Every territory became fully independent immediately.,,,M,Use only for this expressed misconception.
+s01-X3,All kings had unlimited power.,,,B,Use only for this expressed misconception.
+s01-X3,Training freed serfs.,,,I,Use only for this expressed misconception.
+s01-X3,All three powers kept growing.,,,N,Use only for this expressed misconception.
+s01-X3,Everyone could vote.,,,S,Use only for this expressed misconception.
+s01-X3,Courtiers received sovereign states.,,,L,Use only for this expressed misconception.
+s01-X3,Parliament abolished the crown.,,,P,Use only for this expressed misconception.
+s01-X4,Bread prices alone explain everything.,,,C,Use only for this expressed misconception.
+s01-X5,Rights prevented repression.,,,E,Use only for this expressed misconception.
+s01-X5,The Directory came before the Terror.,,,R,Use only for this expressed misconception.
+s01-X6,Restoration erased all reforms.,,,Q,Use only for this expressed misconception.
+s01-X7,Preference proves the cause.,,,H,Use only for this expressed misconception.
+s01-X7,The declaration guaranteed equal participation.,,,E,Use only for this expressed misconception.
+s01-X8,France freely granted liberation.,,,D,Use only for this expressed misconception.
+s01-X8,Independence ended outside financial pressure.,,,G,Use only for this expressed misconception.
+s01-X9,Each declaration secured equal access.,,,E,Use only for this expressed misconception.
+s01-X9,Article 36 proves there was no influence.,,,A,Use only for this expressed misconception.
+s01-X10,The quotation explains itself.,,,A,Use only for this expressed misconception.
+s01-X10,His experience covers every region.,,,F,Use only for this expressed misconception.
+s01-X11,Independence made the economies alike.,,,K,Use only for this expressed misconception.
+s01-X11,Indigenous peoples disappeared.,,,J,Use only for this expressed misconception.
+s01-X12,My preference decides.,,,H,Use only for this expressed misconception.
+s01-X12,The declaration guaranteed equality.,,,E,Use only for this expressed misconception.
+s01-X13,Every promise meant equal access.,,,E,Use only for this expressed misconception.
+s01-X13,I disagree without evidence.,,,A,Use only for this expressed misconception.
+s01-X15,Permission guaranteed everyone could meet.,,,E,Use only for this expressed misconception.
+s01-X15,Either opinion needs no test.,,,H,Use only for this expressed misconception.
+s01-E1,All kings became unlimited.,,,B,Use only for this expressed misconception.
+s01-E1a,All modern states appeared instantly.,,,M,Use only for this expressed misconception.
+s01-E1b,Versailles gave nobles independent governments.,,,L,Use only for this expressed misconception.
+s01-E1c,Westernization freed serfs.,,,I,Use only for this expressed misconception.
+s01-E1c,All three grew throughout the eighteenth century.,,,N,Use only for this expressed misconception.
+s01-E2,Parliament abolished monarchy.,,,P,Use only for this expressed misconception.
+s01-E2,Everyone gained the vote.,,,S,Use only for this expressed misconception.
+s01-E2,The king could still tax at will.,,,B,Use only for this expressed misconception.
+s01-E3,Philosophy alone toppled the king.,,,C,Use only for this expressed misconception.
+s01-E4,Rights protected everyone automatically.,,,E,Use only for this expressed misconception.
+s01-E4,The Directory preceded the Terror.,,,R,Use only for this expressed misconception.
+s01-E4,A citation alone proves arbitrary arrest.,,,A,Use only for this expressed misconception.
+s01-E5,Both secured equal voting rights.,,,E,Use only for this expressed misconception.
+s01-E5,France gave Haiti freedom.,,,D,Use only for this expressed misconception.
+s01-E5,Plantation slavery was voluntary.,,,O,Use only for this expressed misconception.
+s01-E5,P2 alone describes French government.,,,A,Use only for this expressed misconception.
+s01-E5,France revolted for one reason only.,,,C,Use only for this expressed misconception.
+s01-E6,All Latin American regions were identical.,,,F,Use only for this expressed misconception.
+s01-E6,Indigenous peoples vanished.,,,J,Use only for this expressed misconception.
+s01-E6,Independence made industries identical.,,,K,Use only for this expressed misconception.
+s01-E6,Independence eliminated economic dependence.,,,G,Use only for this expressed misconception.
+s01-E7,Choose by preference alone.,,,H,Use only for this expressed misconception.
+s01-E8,Any definition is equally true.,,,H,Use only for this expressed misconception.
+s01-E8,The date alone proves political freedom.,,,A,Use only for this expressed misconception.
+s01-E5a,All gained equal rights.,,,E,Use only for this expressed misconception.
+s01-E5a,The declarations need no explanation.,,,A,Use only for this expressed misconception.
+s01-E6a,All regions followed one path.,,,F,Use only for this expressed misconception.
+s01-E6a,Independence guaranteed equal access.,,,E,Use only for this expressed misconception.
+s01-E6a,All industrialized like Britain.,,,K,Use only for this expressed misconception.
+s01-E6a,Independence ended economic dependence.,,,G,Use only for this expressed misconception.
+s01-E9,Independence kept every promise.,,,E,Use only for this expressed misconception.
+s01-E9,An unsupported opinion is enough.,,,A,Use only for this expressed misconception.
+s01-P1org,A second copy proves the claim.,,,A,Use only for this expressed misconception.
+s01-P2org,All lands became independent in 1648.,,,M,Use only for this expressed misconception.
+s01-P3org,All kings could do anything.,,,B,Use only for this expressed misconception.
+s01-P4org,One idea alone caused revolt.,,,C,Use only for this expressed misconception.
+s01-P5org,Rights prevented repression.,,,E,Use only for this expressed misconception.
+s01-P6org,Every legal reform vanished.,,,Q,Use only for this expressed misconception.
+s01-P12org,Only taste matters.,,,H,Use only for this expressed misconception.
