@@ -22,7 +22,7 @@ Wait until each child’s choice is recorded on the slip. Keep both pictures vis
 
 Amira says, ‘Banana because it’s yellow.’
 
-“How could it help Amira dance?”
+“How could the snack you picked help Amira dance?”
 
 ## 2. Dev
 
@@ -34,7 +34,7 @@ It’s the morning of the class play. Dev wakes up after a restful night.
 
 Rosa’s wrist hurt on the way to the library. It still hurts at story time.
 
-“What could Rosa tell a grown-up about when to get help?”
+“What could Rosa tell a grown-up now?”
 
 ## 4. The art table
 
