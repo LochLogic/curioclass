@@ -9,7 +9,9 @@ credit: ours
 
 Compare the assembly with the elected House. Ask which traditions most shaped the founders’ plan and where the evidence falls short. Use the unmarked prompts before releasing accounts. Record participation, opposition and divided power separately. Explain that enslavers forced people to work. Keep eligibility on historical cards. Never sort students.
 
-Day 2 starts with the private tribune question. If both repairs are needed, give participation five opening and five independent minutes, then opposition ten. Public rules repair (error R) is independent on the cards. After both other repairs it takes five more minutes and partner time, or both cases in five minutes on a 45-minute day. On day 3 use the first sequence for restraint and service. Voting on federal laws (error O) always uses the final ten minutes. After two repairs use partner time for individual revision. Save the revised comparison for the transition to consent.
+Day 2 starts with the private tribune question. Give participation five opening and five investigation minutes, then opposition ten if needed. For public rules (R), use the final ten investigation minutes alone. Allow two for the fee, three for the permit and five to compare the legal limits with a Roman restraint, citing Polybius.
+
+On day 3 use the same opening and first 15 investigation minutes for restraint and service as needed. For direct voting (O), use the final ten for the independent comparison. Allow three minutes to label and reverse-check roles and correct the diagram, five for the two-source contrast and two for a different bill. After two or more repairs use partner time for individual revision. In 45 minutes omit Partners and keep the last three minutes of opposition or service independent before the final ten. Save the revised comparison for the transition to consent.
 
 ## In the room
 
