@@ -163,3 +163,24 @@ s03-P20-X4,No retest,,,H,Reset and run again.
 s03-P20-X5,Two individual moves in all for two pairs,,,I,Distinguish moves from passes.
 s03-P20-X6,Only the finished program,,,J,Return to the first build step.
 s03-P20-X7,Claims the supplied plan,,,K,Match the contribution to its maker.
+s03-P13-1,Button,,,x,Follow the picture to where it appears.
+s03-P13-2,Wheel count changes,,,B,Touch corresponding wheels in both views.
+s03-P13-3,The clap picture is wrong,,,G,Save the count comparison for day 16.
+s03-P13-4,The outside name,,,A,Slide the point card inside.
+s03-P14-1,Wave,,,L,Try the wave before tapping.
+s03-P14-2,After the clap,,,I,Touch both commands before counting.
+s03-P14-3,Hands up after the pocket,,,E,Trace around both moves on the plan.
+s03-P15-2,Button,,,x,Separate the press from the sound.
+s03-P15-3,Eight,,,I,Count only after the wink.
+s03-P15-4,Four pairs,,,F,Touch the new count before running.
+s03-P16-1,Screen,,,x,Follow the press to the result.
+s03-P16-2,Forward,,,G,Compare facing before the step.
+s03-P16-3,The fourth stomp,,,G,Freeze before the extra stomp.
+s03-P16-4,One clap,,,N,Compare the signal with the start block.
+s03-P17-2,Blink before the tap,,,N,Pause before tapping.
+s03-P17-3,First move instead of signal,,,C,Find the start card before the pocket.
+s03-P18-1,Kind because it shares a picture,,,K,Match the drawing to the maker.
+s03-P18-2,The puppet,,,K,Place the original beside the paper notice.
+s03-P18-3,The change,,,J,Replay the trial before the decision.
+s03-P20-1,Fair because both know the rule,,,x,Change the starting places and try again.
+s03-P14-4,Four means four separate moves.,,,I,Follow one whole pass before counting.
