@@ -34,7 +34,7 @@ It’s the morning of the class play. Dev wakes up after a restful night.
 
 Rosa’s wrist hurt on the way to the library. It still hurts at story time.
 
-“What could Rosa tell a grown-up now?”
+“What should Rosa do now?”
 
 ## 4. The art table
 

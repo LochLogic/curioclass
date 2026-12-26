@@ -66,7 +66,7 @@ The slip is collected. The child has a sheet of six empty boxes, courses/health-
 | Item | What the child has and hears |
 |---|---|
 | s12-E2 | “It’s the morning of the class play. Dev wakes up after a restful night.” “What difference could that rest make to Dev today?” |
-| s12-E3 | “Rosa’s wrist hurt on the way to the library. It still hurts at story time.” “What could Rosa tell a grown-up now?” |
+| s12-E3 | “Rosa’s wrist hurt on the way to the library. It still hurts at story time.” “What should Rosa do now?” |
 | s12-E4 | “At the art table children pass a stamp around before snack.” “How could a child keep germs on the stamp from reaching the snack?” |
 | s12-E5 | “Pat is sick and stays home with a grown-up instead of going to music club. Pat sends the club a recorded song.” “How could staying home help the other singers?” |
 | s12-E6 | “At a checkup a child is offered a vaccine. The child says, ‘But I feel fine.’” “How could the vaccine help this child later?” |
