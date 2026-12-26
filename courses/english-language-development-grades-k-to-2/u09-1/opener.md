@@ -17,4 +17,16 @@ Offer pictures and individual words through 225. On 208 offer levels 1 and 2 the
 
 Welcome any language for planning. Never score accent, dialect or home language as an error. Offer a private turn, pointing, signing, large pictures and verbatim dictation. Keep every entitled aid, including a frame. No one translates for others. Use invented choices only. On disclosure listen, promise no secrecy and follow school reporting steps. Name the adult who helps next.
 
-Keep check papers folded and tray cards private. Hear ten different children daily on 223 to 225. Allow 100 seconds each. Mark book panels after 224 in 25 minutes and messages after 225 in 20. Return all check feedback privately on 226. At home an adult reads and takes the other side.
+Keep check papers folded and tray cards private. In 30-minute periods hear ten different children daily on 223 to 225. Allow 100 seconds each, including the question and switch. Mark book panels after 224 in 25 minutes and messages after 225 in 20. Return all check feedback privately on 226. At home an adult reads and takes the other side.
+
+**Twenty-minute periods.** Preplace covered papers and pockets. Seat the next speaker out of hearing. Tick each child once with day, card, evidence and reply. Keep entitled aids. Use 17 seconds for the log, 13 for the preference and question, 60 to reply and ten to mark and switch.
+
+| Day | Roster | Card and preference | Time | Others |
+| --- | --- | --- | --- | --- |
+| 222 | 1 to 4, I3 | Original, square | 6:40 | Rehearse recess in pairs. Hide frames and charts for visits only. |
+| 223 | 5 to 11, I3 | Exchanged, round | 11:40 | Sort, trade drawing reasons and sketch. |
+| 224 | 12 to 16, I3 | Original, square | 8:20 | After all book prompts and the towel log, trade helper reasons and write. |
+| 225 | 17 to 25, I3b | Exchanged, round | 15:00 | Exchange, finish and check every message. |
+| 226 | 26 to 30, I3b | Exchanged, round | 8:20 | After 1:40 for the cart check, finish outstanding tickets and work alone on helpers. |
+
+Use the original script on 224 for 222 and the exchanged script on 225 for 226. Keep feedback closed through the final visit. Then allow one minute for private returns and grouping, one to model all four repairs, two for simultaneous group practice and six for the fresh retry.

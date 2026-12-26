@@ -445,9 +445,9 @@ choice jars,222,222,private folder,student,jars.md. Keep covered until the ticke
 choice sign,223,223,private folder,student,sign.md. Keep covered until the ticket.,no
 choice voices,224,224,private folder,student,voices.md. Give only these two location pictures and a blank space for 1a. Fold the response back.,no
 choice books,224,224,private folder,student,books.md. Reveal after 1a. Mask later rows and claims. Keep the record visible. Use separate marks or a sign in the space for proof.,no
-choice towel,224,224 225,private folder,student,towel.md. Show separately after books. Each dot is one puddle. Read even the empty row. Return unfinished without feedback.,no
-choice tray,224,224,teacher envelope,room,tray.md. Private listener card. Show this version alone.,no
-choice swap,223,223 225,teacher envelope,room,swap.md. Private listener card. Show this version alone.,no
+choice towel,224,224 225,private folder,student,towel.md. Show separately after books. Each dot is one puddle. Read even the empty row. Return every message without feedback.,no
+choice tray,222,222 224,teacher envelope,room,tray.md. Private listener card. Show this version alone. Use on 222 only in 20-minute periods.,no
+choice swap,223,223 225 226,teacher envelope,room,swap.md. Private listener card. Show this version alone. Use on 226 only in 20-minute periods.,no
 choice wind,226,226,private folder,student,wind.md. Give one group cue only. For spoken replies use the views alone.,no
 choice opener,207,207,teacher envelope,room,opener.md. Read before setting out the kit.,no
 choice family,207,207,private folder,student,family.md. Send home.,no

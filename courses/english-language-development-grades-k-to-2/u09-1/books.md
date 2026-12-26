@@ -4,7 +4,7 @@ course: english-language-development-grades-k-to-2
 unit: 9.1
 stretch: 9
 version: draft 1, not yet taught
-credit: Curio Class originals, CC BY 4.0.
+credit: Curio Class original. Publication rights pending.
 teacher_note: Reveal after 1a. Mask later rows and claims. Keep the record visible. Use separate marks or a sign in the space for proof.
 ---
 # Books on the floor

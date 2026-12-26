@@ -4,7 +4,7 @@ course: english-language-development-grades-k-to-2
 unit: 9.1
 stretch: 9
 version: draft 1, not yet taught
-credit: Curio Class originals, CC BY 4.0.
+credit: Curio Class original. Publication rights pending.
 teacher_note: Read the model aloud. Cover before independent work.
 ---
 # Where should the bench go?
