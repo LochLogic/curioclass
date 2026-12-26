@@ -130,3 +130,66 @@ No day files were opened. Confirm the prospective day 121 handoff against its ac
 ## Browser check
 
 - u06-3.md:225 and s06.md:156 flag the [Rangitāne statement](https://rangitane.org.nz/panui/control-and-manage-agreement-for-te-pokohiwi-o-kupe) about the 2026 management agreement for Te Pokohiwi o Kupe. Use the named 2025 meeting update only for pursuit of responsibility. Leave completion unclaimed. This flag comes from the plan.
+
+
+## Fixes applied (2026-12-25)
+
+- **F01** Applied. T replaces invented people with attributed Central Land Council and Taonui examples of action.
+- **F02** Applied. Q uses a neutral Oceania sentence so the map classification remains open.
+- **F03** Applied. V requires a limit on a vessel or route inference beyond the island disclaimer.
+- **F04** Applied. S retains provenance and requires inferring purpose from wording and delegated authority.
+- **F05** Applied. R conditions must be applied to S statuses. U leaves the purpose for students to infer.
+- **F06** Applied. E60 requires a qualified causal judgment from port evidence and differing climates.
+- **F07** Applied. Day 85 requires a rival explanation and limit in the prompt, model and record.
+- **F08** Applied. Day 91 teaches majority with a 4/3/3 split and the denominator. Day 92 marks the earlier work planned only.
+- **F09** Applied. Days 52 to 54 move coaching into partner time and preserve 13 minutes alone.
+- **F10** Applied. Day 55 reallocates practice and coaching by moving three partner minutes to individual alignment, leaving two one-minute checks.
+- **F11** Applied. Day 76 budgets 69 short decisions plus feedback per paper, a modeled 630 minutes for 30 before day 77.
+- **F12** Applied. Days 79 and 80 use linked five-minute checks, parallel written retries and supervised completion of owed slips.
+- **F13** Applied. Day 85 budgets 55 decisions and reasons per paper, a modeled 540 minutes for 30 before day 86.
+- **F14** Applied. Day 99 budgets 32 short decisions plus language and claim review, a modeled 420 minutes for 30 before day 100.
+- **F15** Applied. Day 120 reserves the first five minutes for day 119 and scans by minute 13 of writing so corrections precede the decision.
+- **S16** Applied. E53 includes dated temple evidence and continuing shrine practice.
+- **S17** Applied. E58 asks how rainfall constrains choices without settling dates.
+- **S18** Applied. E74 requires a label revision after a second panel and checks the log separately.
+- **S19** Applied. The I and C samples now judge specific periods.
+- **S20** Applied. E77 distinguishes purpose from issuer and offers separate alternatives.
+- **S21** Applied. Day 92 separates drafting from introduction by a member and accepts qualified writers.
+- **S22** Applied. The key compares escape in Attica with negotiated departure at Ithome and limits the inference.
+- **S23** Applied. Temple and conquest reference days 44 and 22 respectively.
+- **S24** Applied. Day 62 writes the fourth route during rounds, protecting five revision and ten transfer minutes.
+- **S25** Applied. Day 59 preprints variable rows. A modeled 234 words at ten per minute plus marks and reading took 29.65 of 35 minutes. No classroom trial.
+- **S26** Applied. Day 59 models 12 minutes per paper for feedback and 21 for revised scoring, 360 and 630 minutes for 30.
+- **S27** Applied. Days 68 to 70 incorporate the map retry into the new models.
+- **S28** Applied. Day 88 checks key choice and control separately.
+- **S29** Applied. Day 120 reallocates two minutes to a fresh observation if records are missing.
+- **S30** Applied. Day 67 has everyone trace both oceans toward Southeast Asia.
+- **S31** Applied. Day 72 distinguishes oral ecological evidence and community significance using Parks Australia and an Aṉangu ranger account.
+- **S32** Applied. Day 92 compares three decision makers and merges and shortlists actions before day 93.
+- **S33** Partly. Unit 8 and its section present successive reforms. The day 90 joint constitution wording in days.csv and the generated table requires a goal change by the lead.
+- **S34** Applied. U supplies the same authorized extract in print or a credited original editorial with its own attribution and key. The ledger records the fallback.
+- **S35** Applied. Day 62 repairs E60 with a contrast between a possible mapped route and an actual shipment.
+- **S36** Applied. E84 provides supervised completion before day 85 and repair on day 86.
+- **S37** Applied. Day 121 receives E120 in the opening with a retry and small-group option. Day 119 readiness stays separate.
+- **S38** Applied. Day 59 budgets 288, 57 and 55 words. Day 61 budgets 270 and 130.
+- **S39** Applied. Day 99 caps the complete print at 400 words including credits.
+- **S40** Applied. Day 52 keeps records separate to reserve the combined map reconstruction.
+- **S41** Applied. Day 71 holds the council passage. Day 72 critiques one writer.
+- **S42** Applied. Each E77 route has a separate Shape, including the kinship alternative.
+- **S43** Applied. Day 83 reconstructs a missing reference and reserves the earlier date rollover.
+- **S44** Applied. E93 weighs a feasible shelf request against renovation.
+- **S45** Applied. Day 97 tests a supplied claim and avoids rehearsing the two motives together.
+- **S46** Applied. Days 52 to 54 use a dated route, an institutional explanation and an annotated chart.
+- **S47** Applied. Days 55 to 58 each ask for one bounded comparison.
+- **S48** Applied. I, C and items 1 to 3 have separate response spaces. E59 and E60 each seek a qualified judgment.
+- **S49** Applied. Days 67 to 70 use integrated locator, sentence, chart and comparison responses.
+- **S50** Applied. Days 71 and 72 each ask for a single limited inference.
+- **S51** Applied. Days 73 to 75 each use one product. Day 76 separates numbered components.
+- **S52** Applied. Days 78 to 81 use a keyed trace, sentence, bounded account and annotated key.
+- **S53** Applied. Days 82 to 84 use an argument, navigation log and table. Day 85 separates component cues.
+- **S54** Applied. Day 86 separates C and J routes.
+- **S55** Applied. Days 87 to 91 each require one integrated product.
+- **S56** Applied. Days 92 to 94 use a comparison, recommendation and bounded status judgment.
+- **S57** Applied. Days 95 to 98 integrate the prompts. Day 99 separates component cells.
+- **S58** Applied. Day 100 asks for a single map or perspective judgment on each route.
+- **S59** Applied. Day 120 asks for one recommendation justified by the direct-vote contrast.
