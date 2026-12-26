@@ -19,7 +19,7 @@ Mark each step separately with shown, shown with help or not yet seen. Leave uns
 |47|Who / injury / appeal / urgency| | |
 |48|Action / benefit| | |
 |49|Helper / order / reason| | |
-|49 draft|Written cue / revision / help given| | |
+|49 draft, not scored|Cue given / revision| | |
 |50.1|Goal / benefit| | |
 |50.2|Helper / contribution| | |
 |50.3|Count / order / later time| | |
