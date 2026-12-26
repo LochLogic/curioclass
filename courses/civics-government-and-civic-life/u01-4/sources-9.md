@@ -7,7 +7,7 @@ credit: ours
 ---
 # Public responsibilities
 
-**9A • Haudenosaunee Confederacy, Government.** The Great Law of Peace guides the Confederacy (9F). Chiefs from the nations gather in Grand Council to address disputes and plan for people’s well-being. A Clan Mother chooses a chief to represent a clan.
+**9A • Haudenosaunee Confederacy, Government.** The Great Law of Peace guides the Confederacy. Chiefs from the nations gather in Grand Council to address disputes and plan for people’s well-being. A Clan Mother chooses a chief to represent a clan.
 
 Curio Class summary of the Confederacy’s public account. Reference only.
 

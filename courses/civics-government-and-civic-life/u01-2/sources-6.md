@@ -7,9 +7,9 @@ credit: ours
 ---
 # Limits across centuries
 
-**6A • Magna Carta, 1215, clause 39.** Before depriving a free person of land, the ruler owed lawful judgment by peers or action under the law of the land.
+**6A • Magna Carta, 1215, clause 39.** Before depriving a free person of land, the ruler owed lawful judgment by peers or action under the law of the land. Many people in England were villeins, unfree peasants bound to a lord.
 
-Curio Class paraphrase. Online translation for reference only.
+Curio Class paraphrase. Online translation and British Library essay for reference only.
 
 **6B • Habeas Corpus Act, 1679, II and III.** For cases covered by the act, a court order could require a jailer to bring the prisoner before a judge. The jailer had to report the grounds for detention. A writ is a written order.
 
