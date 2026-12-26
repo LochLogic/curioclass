@@ -18,6 +18,15 @@ Trace the two families in different inks. Keep the origin of a bar separate from
 | 115 | two effects | 50 |
 | 116 | cattle consensus | 50 |
 
+## After an absence
+
+Keep two masters in the teacher folder. During return prep put only the missed work at the student’s seat before Warm-up. Keep current tickets and teacher keys covered. Read the examples aloud or enlarge them as needed.
+
+* Copy the Cell model catch-up example (cells-112.md) for each student who missed day 112. Use it for the pair review and revise both sketches on that copy in Groups. Save it for days 114 and 116.
+* Separate Examples from missed days (catch-up.md) by heading. Use Family bars for 111, Cell jobs and paths for 113, Muscle growth for 114, Effects for 115 and Two working proteins for 116. Send the last strip with the day 117 returns.
+
+Students use the example in place of a missing page or slip, then consult it independently while correcting their work. File examples before the exit. Skip late tickets.
+
 ## What to do with a miss
 
 Start On your own with one minute of prompting for the group from yesterday’s tickets, or everyone if more than ten share a miss. Others begin alone. For four minutes each student corrects or confirms the work independently on their own page. Check silently. Keep storage separate.
@@ -32,7 +41,7 @@ In order from day 111, look for both growth causes, both parental bars inside th
 | D | Day 113. “The wall chooses what enters.” The membrane controls exchange. | In the first five minutes of Groups, trace the particle through the wall to its stop at the membrane. |
 | E | Day 113. “Plants only make food.” They also use it in mitochondria. | Day 114 Warm-up. Put the food-use arrow back. |
 | C | Day 114. “A gene grows into muscle.” The cell uses instructions to make a protein. | After day 112, 114 or 116 trace what stays and what changes in the next solo slot. |
-| B | Day 115. “Every mutation hurts.” A change may leave a protein working. | Day 116 Warm-up. Compare two settings and circle the outcome actually measured. |
+| B | Day 115. “Every mutation hurts.” A change may leave a protein working. | Day 116 Warm-up. Contrast the flower test with an untested setting. In the first minute of On your own trace the hunter’s gene, ear protein, hearing and hunting success. |
 
 ## Private work
 
