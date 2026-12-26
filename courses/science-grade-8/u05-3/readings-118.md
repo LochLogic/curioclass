@@ -5,22 +5,14 @@ unit: 5.3
 version: draft
 credit: ours
 ---
-# Three readings
+# Readings
 
-## Crop methods
+## Food and Drug Administration
 
-US Food and Drug Administration
+**1. Crop methods.** Growers cross chosen plants. Scientists can remove genes or copy one into corn for insect resistance.
 
-Growers choose plants to cross. Scientists can remove genes or copy a gene into corn for insect resistance.
+## National Library of Medicine
 
-## Gene therapy
+**2. Gene therapy.** Adding genes to cells can treat disease.
 
-US National Library of Medicine
-
-Adding a gene to cells can treat disease.
-
-## Ethical issues in gene therapy
-
-US National Library of Medicine
-
-Changes confined to somatic (body) cells cannot pass to children.
+**3. Ethical issues.** Changes confined to somatic (body) cells cannot reach children.
