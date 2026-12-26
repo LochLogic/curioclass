@@ -1176,7 +1176,7 @@ s05-X112,The wing gene turned into wing tissue and is gone,,,C,Match this miscon
 s05-X113,The leaf has no mitochondria.,,,E,Match this misconception only. Charge a slip once.
 s05-X114,The gene becomes the foot pad,,,C,Match this misconception only. Charge a slip once.
 s05-X115,It must hurt the hunter,,,B,Match this misconception only. Charge a slip once.
-s05-X116,Why might siblings inherit different versions?” is one valid question. Accept other open sibling questions. “The gene itself becomes muscle,,,C,Match this misconception only. Charge a slip once.
+s05-X116,The gene itself becomes muscle.,,,C,Match this misconception only. Charge a slip once.
 s05-X117,Every two births must split evenly,,,F,Match this misconception only. Charge a slip once.
 s05-X118,Exactly four had to have it,,,F,Match this misconception only. Charge a slip once.
 s05-X119,Every four seedlings must include exactly one ll,,,F,Match this misconception only. Charge a slip once.
@@ -1242,3 +1242,4 @@ s05-P116-2,The nucleus is where all food enters.,,,x,Check for nuclear storage o
 s05-P116-3,The leaf wall chooses what enters.,,,D,Check for stored instructions in each system.
 s05-P116-4,The birth weights prove genes alone set final size.,,,A,Check for dated change with gene and protein.
 s05-P116-5,Only animal cells use food.,,,E,Check for mitochondria in both cells.
+s05-P115-7,A wider chromosome drawing means a wider calf.,,,x,Check the scale and the limit of each drawing.
