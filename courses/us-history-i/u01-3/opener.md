@@ -15,6 +15,14 @@ A claim of equality needs evidence of enforcement. Keep the Virginia law local. 
 
 Finish four folders on evening 11 and two on evening 12. Remove filled sourcing and corroboration examples before day 13. Return written comments, give eight minutes for revision and collect the new judgment. Allow fifteen minutes after class for brief written comments on thirty judgments. Return day 14.
 
+## Content notes
+
+The Onondaga, Seneca and the other Haudenosaunee nations govern today. Name the nation and use the present tense for its government. The Declaration's grievance about Native people contains a slur and was written to win support. If a student finds the line, name it as a slur, do not repeat it, and return to its purpose.
+
+Say who acted. Enslavers held people in bondage in every colony. On day 12 the ticket tells how an American army, on Washington's orders, attacked Onondaga, burned homes and killed or captured people. Warn students before they read it. Anyone may answer in writing later that day.
+
+No student speaks for a nation or a race. Ask nobody to imagine being enslaved or attacked.
+
 ## Before class
 
 Set out one reading sheet and half slip per student on teaching days, notebooks, portfolio folders and the private teacher key (key.md). Use the unit record for assessment. For maps add rulers or paper edges. Keep the grid and folded response pages separate. Offer enlarged print, neutral reading or a scribe. Do not ask for personal information or reenactments.

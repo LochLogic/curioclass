@@ -27,4 +27,6 @@ A correction can fix spelling while leaving a reader lost. Ask which question th
 
 ## Content notes
 
-Offer private or signed turns. Keep personal hardship private. Credit the Yurok and Karuk Tribes as research collaborators when reading the methods sheet. Never ask students to speak for them.
+Offer private or signed turns. The day 29 passages come from a book with a grandmother’s long illness, a salmon closure and lost income. Never ask about illness or money at home. Stop jokes about hardship and offer private follow-up.
+
+The methods sheet names the Yurok and Karuk Tribes, who worked with the federal scientists to set up the river stations. They are governments of people living today. Credit them by name. Never ask a Native student to speak for them.
