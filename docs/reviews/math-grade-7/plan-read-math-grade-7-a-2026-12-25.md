@@ -116,3 +116,48 @@ These findings originate in the unit plan. Keep the section aligned until the ow
 - The situations are supplied or invented. The plans provide paper paths, measuring substitutes and a teacher-supplied record when equipment fails. I found no real-world number requiring an external source check, no request for household disclosures and no need for a live visitor or local web page.
 - The grade-level check on days 45 and 46 and the receiving end on day 71 are outside these section files. I could check only the stated handoffs. No day files, finished figures or printed sheets were read. Final calibration, printed word counts, item placement and the actual absence of answer cues remain unverified.
 - The pre-write course gate exited 0 with 19 gates and zero failing lines. It stored the baseline and named two nonzero subchecks, `index-reports` and `plan-links`. No new failing line was printed. The runner handles the post-job comparison.
+
+## Fixes applied (2026-12-25)
+
+1. **Applied.** N5 now collects rules from tapes before four separate evidence marks. The five minutes include the reveal.
+2. **Applied.** M3 uses $12 for 3 meters and E2 uses $7 for 4 meters. Picture evidence stays separate.
+3. **Applied.** Day 38 requires a drawn split of an unsplit L, exact area and a bounded curved estimate.
+4. **Applied.** Return marked exit 20 privately before M2. The slip requires the limit on unlisted pairs and coaching stays on day 22.
+5. **Applied.** Return and file exit 31 privately before E1 to E4. Keep the group response on day 33.
+6. **Applied.** Day 38 models bounds and scans a row in 17 guided minutes before 18 minutes of individual work including repair.
+7. **Applied.** Day 40 uses precut sets, concurrent building, tracing and inspection, 13 protected solo minutes and synthesis after turns.
+8. **Applied.** Day 1 keeps 13 guided and 13 solo minutes. The short home path gives readiness separately.
+9. **Applied.** Day 15 compares the panel multiplier with a second uneven table showing a fixed gap of 12.
+10. **Applied.** Day 55 recovers a growth factor from rows and tests a supplied sum. Verbal construction stays on the exit.
+11. **Partly.** s02 fields 3 and 4 qualify grade 6 as planned only. Day 13 checks every labeled quotient. The day 14 source note, its generated copy and scope line 65 still claim prior teaching. The lead must reconcile them.
+12. **Applied.** Day 60 reviews discount and introduces surcharge with a separate flat charge before the reserved identity.
+13. **Applied.** Day 67 allows 300 provisional minutes in three batches before day 68, with all components and earlier scores retained.
+14. **Applied.** Days 21 and 32 allow 90 and 150 provisional minutes including comments before return. Time a full record first.
+15. **Applied.** Day 36 now maps circumference per unit diameter, both plotted pairs and the unit interpretation.
+16. **Applied.** Day 63 maps distinguishing and calculating the two errors to a produced response.
+17. **Applied.** Day 2 keeps turn work in the opening or refresher. Length pairs and final-row filing protect table time.
+18. **Applied.** Day 17 builds a rule from two independent rows. Day 19 explicitly requires a written rule.
+19. **Applied.** Day 24 reserves four minutes for turns, one for exchange, three to record and two to scan and reveal.
+20. **Applied.** Day 26 now addresses scale and cart needs in parallel with separate product checks.
+21. **Applied.** Signed plotting starts as an unmarked probe. Restore point and ray and replot before the first quadrant.
+22. **Applied.** Day 36 uses scatter to select remeasurements. Reserve the mixed-data fit and unit annotation on ticked axes.
+23. **Applied.** Day 40 now connects the hatched arcs and radius to the area product in both map and slip.
+24. **Applied.** Day 42 includes half-area and rounding retries. Day 44 has a separate approximation route.
+25. **Applied.** Day 49 models reciprocal mass and length rates. Travel practice keeps one direction per case.
+26. **Applied.** Days 51 and 54 use strip matching, recovered changes and proposed starts on partial lines before independent production.
+27. **Applied.** Day 53 uses 85 plus 17 in the error register. The 70 to 84 relationship stays on day 58.
+28. **Applied.** Day 58 assigns A only for shown reversal and queries an unexplained copy of the area.
+29. **Applied.** Day 61 gives both paths fixed-principal practice, then one minute of contrast, twelve for audits and two for verification and retrieval.
+30. **Applied.** Day 64 separates the required contrast from a 15% low inverse model and requires a fresh gap calculation.
+31. **Applied.** Day 66 requires a supporting fraction, allocation reasoning and the corrected tax on the new base.
+32. **Applied.** Sections 1.2 to 1.4 qualify earlier grade 7 work as planned only. Square unit is grade 3 review.
+33. **Applied.** All unit 2 sections distinguish planned-only links and retain local reminders, including input and output variables.
+34. **Applied.** All unit 3 sections qualify grade 6 and earlier grade 7 reviews as planned only. The grade 4 arc link stands.
+35. **Applied.** Day 55 names the planned-only grade 6 s07 factor link beside its local reminder.
+36. **Applied.** Unit 3 now illustrates both sector views. Unit 4 supplies complete component examples with units and intermediate work.
+37. **Applied.** The maps and slips now call for one comparison, plan, area record, machine log or audit with both required entries.
+38. **Applied.** Independent prompts use separate response spaces and Shape notes under the existing checks, times and component scales.
+39. **Applied.** Added unscored, private reflection shapes for days 21, 32, 57 and 67 after collection.
+40. **Applied.** Each cited unit 1 and 2 slip now requests one supported product. Day 24 keeps the second panel concealed.
+41. **Applied.** Each cited unit 3 and 4 slip now asks for one annotated product, comparison or correction with the original evidence.
+42. **Rejected.** The proposed 42-minute source edit conflicts with scope line 140 and the day 25 source row. Leave the generated list untouched. Section 2.3 and unit focus already show 42, totaling 762. The lead must reconcile the scope total of 765 and the source allocation.
