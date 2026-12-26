@@ -828,3 +828,23 @@ s10-R245b,Strip caused speaker sound.,,,G,Check the intended meaning first. Use 
 s10-R245d,Bigger flap wins.,,,D,Check the intended meaning first. Use repair D on the record.
 s10-R245e,Raise hand first.,,,E,Check the intended meaning first. Use repair E on the record.
 s10-R245f,Because hands go up.,,,F,Check the intended meaning first. Use repair F on the record.
+s10-P227-1,Because it is the gate.,,,F,Check the meaning privately and model the missing distinction.
+s10-P227-2,Only mentions the tap.,,,B,Check the meaning privately and model the missing distinction.
+s10-P228-1,Only the player holding the pile.,,,F,Check the meaning privately and model the missing distinction.
+s10-P229-1,Pass before turning a card.,,,E,Check the meaning privately and model the missing distinction.
+s10-P230-1,Chooses the drum color.,,,A,Check the meaning privately and model the missing distinction.
+s10-P231-1,The sound started the shaking.,,,G,Check the meaning privately and model the missing distinction.
+s10-P231-2,Only the time of the tap.,,,B,Check the meaning privately and model the missing distinction.
+s10-P232-1,Makes hearing the cause of motion.,,,G,Check the meaning privately and model the missing distinction.
+s10-P233-1,Indicates the tap action alone.,,,C,Check the meaning privately and model the missing distinction.
+s10-P234-1,Points only to the hand before contact.,,,C,Check the meaning privately and model the missing distinction.
+s10-P235-1,At the louder starting tap alone.,,,D,Check the meaning privately and model the missing distinction.
+s10-P236-1,Only the person who has just played.,,,F,Check the meaning privately and model the missing distinction.
+s10-P237-1,Pass the pile first.,,,E,Check the meaning privately and model the missing distinction.
+s10-P238-1,Names only the hand before the tap.,,,C,Check the meaning privately and model the missing distinction.
+s10-P239-1,Selects the result as its own reason.,,,G,Check the meaning privately and model the missing distinction.
+s10-P240-1,Names the observer outside.,,,C,Check the meaning privately and model the missing distinction.
+s10-P240-2,Names only a favorite setup.,,,D,Check the meaning privately and model the missing distinction.
+s10-P241-1,Picks the prettier flap.,,,D,Check the meaning privately and model the missing distinction.
+s10-P242-1,Selects the shut cover as the result.,,,G,Check the meaning privately and model the missing distinction.
+s10-P245-1,Because hiding is the rule.,,,F,Check the meaning privately and model the missing distinction.
