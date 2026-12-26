@@ -8,8 +8,8 @@ Course `math-grade-6` (catalogue id `math-k8`), grade 6, draft frame (2026-11-13
   ratios, unit rates and percentages, dividing fractions, decimal arithmetic, expressions and equations, rational
   numbers, data. IM's optional ninth unit is left out (Source map).
 - **Days.** 160 course days, one 50-minute lesson a day: 153 in units, 7 for course-level checks and respond days (checks 1 and 2 of 1 day and
-  check 3 of 2 days, each followed by 1 respond day). Each unit's days are its IM lessons as kept in the source map plus Curio
-  Class days: an end-of-unit assessment and its respond day in every unit; in unit 2 a mid-unit assessment and its
+  check 3 of 2 days, each followed by 1 respond day). Each unit's days are its IM lessons as kept in the source map plus
+  Curio Class days: an end-of-unit assessment and its respond day in every unit; in unit 2 a mid-unit assessment and its
   respond day; in units 3, 4, 6 and 7 one mid-unit assessment whose respond work runs in the 5-minute openings of the next two
   lessons; and, where days allow, one mixed-practice day. Each unit's Curio Class days are named in the source map.
   Spaced, mixed practice runs in the daily openings. A row last used in grade g receives retrieval in g+1 and readiness in g+2 or later. Readiness comes before the unit in the previous unit's last ten minutes or an intervening respond day; unit 1 alone uses day 1 after the hook if it has an older assumed row. Retrieval does not reset last use.
