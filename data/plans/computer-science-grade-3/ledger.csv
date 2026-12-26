@@ -211,3 +211,144 @@ computer-science-grade-3,u02-1,,text,station change,Day 10. Original two-sentenc
 computer-science-grade-3,u02-1,,investigation,two starting hands,Day 8. Change a game move and check both starts against predictions.,planned,
 computer-science-grade-3,u02-1,,investigation,coded card exchange,Day 9. Test another design and repair the returned set. Keep it for day 15.,planned,
 computer-science-grade-3,u02-1,,investigation,two-rule charts,"Day 10. Keep the players fixed across two schedules, then trace routes for the same travelers.",planned,
+computer-science-grade-3,u03-1,,term,event,review of computer-science-grade-2 u03-1 [event]. The happening that releases a waiting program.,planned,yes
+computer-science-grade-3,u03-1,,term,repeat,review of computer-science-grade-2 u03-1 [repeat]. Return through the enclosed steps until the count is met.,planned,yes
+computer-science-grade-3,u03-1,,term,trace,review of computer-science-grade-2 u03-1 [trace]. Track the current command on every trip through the blocks.,planned,yes
+computer-science-grade-3,u03-1,,term,bug,review of computer-science-grade-2 u03-1 [bug]. An insect or a mistake in a program. Find the first incorrect action.,planned,yes
+computer-science-grade-3,u03-1,,term,step,review of computer-science-grade-2 u03-1 [step]. One action to translate from a card.,planned,no
+computer-science-grade-3,u03-1,,term,sequence,review of computer-science-grade-2 u03-1 [sequence]. Actions put in order. Keep setup before use.,planned,no
+computer-science-grade-3,u03-1,,term,algorithm,review of computer-science-grade-2 u03-1 [algorithm]. Use the saved plan to decide which blocks are needed.,planned,no
+computer-science-grade-3,u03-1,,term,order,review of computer-science-grade-2 u03-1 [order]. Keep the pictured actions in place within each pass.,planned,no
+computer-science-grade-3,u03-1,,term,pass,review of computer-science-grade-2 u03-1 [pass]. Finish every enclosed move once.,planned,no
+computer-science-grade-3,u03-1,,term,count,review of computer-science-grade-2 u03-1 [count]. Move one counter per completed pass.,planned,no
+computer-science-grade-3,u03-1,,term,repeat pocket,review of computer-science-grade-2 u03-1 [repeat pocket]. Keep the repeating pictures inside the boundary.,planned,no
+computer-science-grade-3,u03-1,,term,run,review of computer-science-grade-2 u03-1 [run]. Show running feet and carrying out a program.,planned,no
+computer-science-grade-3,u03-1,,term,change,review of computer-science-grade-2 u03-1 [change]. Replace a single block while preserving the others.,planned,no
+computer-science-grade-3,u03-1,,term,compare,review of computer-science-grade-2 u03-1 [compare]. Check the forecast against the observed run.,planned,no
+computer-science-grade-3,u03-1,,term,signal,review of computer-science-grade-2 u03-1 [signal]. The cue a start block waits for.,planned,no
+computer-science-grade-3,u03-1,,term,quarter turn,review of computer-science-grade-2 u03-1 [quarter turn]. Turn one square corner without leaving the spot.,planned,no
+computer-science-grade-3,u03-1,,term,turn in place,review of computer-science-grade-2 u03-1 [turn in place]. Change facing without advancing.,planned,no
+computer-science-grade-3,u03-1,,term,modify,review of computer-science-grade-2 u03-1 [modify]. Teacher term for day 14 changes to working blocks.,planned,no
+computer-science-grade-3,u03-1,,term,debug,review of computer-science-grade-2 u03-1 [debug]. Find and fix a mistake and test the program again.,planned,no
+computer-science-grade-3,u03-1,,term,retest,review of computer-science-grade-2 u03-1 [retest]. Try the revised program from the original start.,planned,no
+computer-science-grade-3,u03-1,,term,credit,review of computer-science-grade-2 u03-1 [credit]. Say whose work helped with each part.,planned,no
+computer-science-grade-3,u03-1,,term,driver,review of computer-science-grade-2 u03-1 [driver]. Carry out the program at the desk.,planned,no
+computer-science-grade-3,u03-1,,term,navigator,review of computer-science-grade-2 u03-1 [navigator]. Read and place the instructions for the driver.,planned,no
+computer-science-grade-3,u03-1,,term,predict,review of computer-science-grade-2 u03-1 [predict]. Anticipate the new run before trying a change.,planned,no
+computer-science-grade-3,u03-1,,term,test,review of computer-science-grade-2 u03-1 [test]. Run from rest to see whether the result fits the goal.,planned,no
+computer-science-grade-3,u03-1,,term,fix,review of computer-science-grade-2 u03-1 [fix]. Correct the cause of the earliest mismatch.,planned,no
+computer-science-grade-3,u03-1,,term,reset,review of computer-science-grade-2 u03-1 [reset]. Restore the starting square and direction for the next trial.,planned,no
+computer-science-grade-3,u03-1,,term,input,review of computer-science-grade-2 u03-1 [input]. Identify the press that sends information.,planned,no
+computer-science-grade-3,u03-1,,term,output,review of computer-science-grade-2 u03-1 [output]. Identify the visible result or sound.,planned,no
+computer-science-grade-3,u03-1,,term,screen,review of computer-science-grade-2 u03-1 [screen]. Follow the current block here.,planned,no
+computer-science-grade-3,u03-1,,term,program,review of computer-science-grade-2 u03-1 [program]. The instructions that wait for a signal and then run.,planned,no
+computer-science-grade-3,u03-1,,term,device,review of computer-science-grade-2 u03-1 [device]. Use school equipment for the block workspace.,planned,no
+computer-science-grade-3,u03-1,,term,command,review of computer-science-grade-2 u03-1 [command]. One direction in a run.,planned,no
+computer-science-grade-3,u03-1,,term,code,review of computer-science-grade-2 u03-1 [code]. Instructions shown in blocks. Distinguish a teacher code used for credit.,planned,no
+computer-science-grade-3,u03-1,,term,block,review of computer-science-grade-2 u03-1 [block]. One piece of code.,planned,no
+computer-science-grade-3,u03-1,,term,start block,review of computer-science-grade-2 u03-1 [start block]. Wait for the matching signal.,planned,no
+computer-science-grade-3,u03-1,,term,event block,review of computer-science-grade-2 u03-1 [event block]. Start block for one particular cue.,planned,no
+computer-science-grade-3,u03-1,,term,repeat block,review of computer-science-grade-2 u03-1 [repeat block]. Block enclosing the actions and giving the number of passes.,planned,no
+computer-science-grade-3,u03-1,,term,button,review of computer-science-grade-2 u03-1 [button]. The pictured control that starts the run.,planned,no
+computer-science-grade-3,u03-1,,term,tap,review of computer-science-grade-2 u03-1 [tap]. Touch the indicated shape once.,planned,no
+computer-science-grade-3,u03-1,,term,first wrong,review of computer-science-grade-2 u03-1 [first wrong]. The earliest difference in the run. Trace back to its cause.,planned,no
+computer-science-grade-3,u03-1,,term,score,review of computer-science-grade-2 u03-1 [score]. Points earned in a game.,planned,no
+computer-science-grade-3,u03-1,,term,name,"review of computer-science-grade-2 u03-1 [name]. What we keep track of in a box, such as score.",planned,no
+computer-science-grade-3,u03-1,,term,label,review of computer-science-grade-2 u03-1 [label]. The mark or words on the outside that show the name.,planned,no
+computer-science-grade-3,u03-1,,term,box,review of computer-science-grade-2 u03-1 [box]. A holder for one value card at a time.,planned,no
+computer-science-grade-3,u03-1,,term,value,review of computer-science-grade-2 u03-1 [value]. The information inside right now.,planned,no
+computer-science-grade-3,u03-1,,term,recount,review of computer-science-grade-2 u03-1 [recount]. Tell the events of the build in order.,planned,no
+computer-science-grade-3,u03-1,,term,stays the same,review of computer-science-grade-2 u03-1 [stays the same]. The token has the same label in both pictures.,planned,no
+computer-science-grade-3,u03-1,,term,changes,review of computer-science-grade-2 u03-1 [changes]. The two pictured values differ.,planned,no
+computer-science-grade-3,u03-1,,term,row,review of computer-science-grade-2 u04-1 [row]. planned only. Write one horizontal line after each step.,planned,no
+computer-science-grade-3,u03-1,,term,column,review of computer-science-grade-2 u04-1 [column]. planned only. Keep successive values under one heading.,planned,no
+computer-science-grade-3,u03-1,,term,table,review of computer-science-grade-2 u04-1 [table]. planned only. Supply the grid here and trace down it.,planned,no
+computer-science-grade-3,u03-1,,term,software,review of computer-science-grade-3 u01-1 [software]. planned only. Give the program the job of responding to the flag click.,planned,no
+computer-science-grade-3,u03-1,,term,click,review of computer-science-grade-3 u01-1 [click]. planned only. Choose a pictured flag with the control.,planned,no
+computer-science-grade-3,u03-1,,term,instruction,review of computer-science-grade-3 u01-1 [instruction]. planned only. Read a single direction beside its block.,planned,no
+computer-science-grade-3,u03-1,,term,choice,review of computer-science-grade-3 u02-1 [choice]. planned only. Test the question each time the player reaches it.,planned,no
+computer-science-grade-3,u03-1,,term,path,review of computer-science-grade-3 u02-1 [path]. planned only. Follow only the moves for the actual answer.,planned,no
+computer-science-grade-3,u03-1,,term,if,review of computer-science-grade-3 u02-1 [if]. planned only. Use this word to introduce the test in code.,planned,yes
+computer-science-grade-3,u03-1,,term,otherwise,review of computer-science-grade-3 u02-1 [otherwise]. planned only. Connect this card word to else in a block.,planned,no
+computer-science-grade-3,u03-1,,term,author code,review of computer-science-grade-3 u02-1 [author code]. planned only. Keep the mark from the student plan when adding the build credit.,planned,no
+computer-science-grade-3,u03-1,,model,named-box,review of computer-science-grade-2 u03-1 [named-box]. Exchange the current card in the labeled cup and hide the example on day 18.,planned,
+computer-science-grade-3,u03-1,,model,two views over time,review of computer-science-grade-2 u03-1 [two views over time]. Align pictures of one game before and after the click.,planned,
+computer-science-grade-3,u03-1,,model,block-program,review of computer-science-grade-2 u03-1 [block-program]. Day 13 add if and else to the event and repeat.,planned,
+computer-science-grade-3,u03-1,,model,robot grid,review of computer-science-grade-2 u03-1 [robot grid]. Restore facing and starting position between runs of the Cone Game.,planned,
+computer-science-grade-3,u03-1,,model,counted repeat pocket,review of computer-science-grade-2 u03-1 [counted repeat pocket]. Match the border to the group enclosed in the repeat block.,planned,
+computer-science-grade-3,u03-1,,model,system-diagram,review of computer-science-grade-3 u01-1 [system-diagram]. planned only. Day 16 supply a missing middle for a click that calls up a flag.,planned,
+computer-science-grade-3,u03-1,,model,step-card,review of computer-science-grade-3 u02-1 [step-card]. planned only. Day 15 translate the student plan into blocks.,planned,
+computer-science-grade-3,u03-1,,model,choice card,review of computer-science-grade-3 u02-1 [choice card]. planned only. Provide both actions and test one starting case at a time.,planned,
+computer-science-grade-3,u03-1,,material,named cup and value cards,review of computer-science-grade-2 u03-1 [named cup and value cards]. One label outside and one removable card inside.,planned,
+computer-science-grade-3,u03-1,,material,choice card and cover,review of computer-science-grade-3 u02-1 [choice card and cover]. planned only. Move the cover when the answer to the question changes.,planned,
+computer-science-grade-3,u03-1,,routine,driver and navigator,review of computer-science-grade-2 u03-1 [driver and navigator]. Exchange control and checking halfway through every paired task.,planned,
+computer-science-grade-3,u03-1,,routine,label and swap,review of computer-science-grade-2 u03-1 [label and swap]. Match a cup name and exchange only the value inside.,planned,
+computer-science-grade-3,u03-1,,routine,test both signals,review of computer-science-grade-2 u03-1 [test both signals]. Try the unwanted cue and requested cue separately from rest.,planned,
+computer-science-grade-3,u03-1,,routine,find the first mismatch,review of computer-science-grade-2 u03-1 [find the first mismatch]. Stop at the earliest unexpected move and locate its cause.,planned,
+computer-science-grade-3,u03-1,,routine,reset and retest,review of computer-science-grade-2 u03-1 [reset and retest]. Return to rest before testing the fix from the signal.,planned,
+computer-science-grade-3,u03-1,,routine,test story,review of computer-science-grade-2 u03-1 [test story]. Record the change and observed test result.,planned,
+computer-science-grade-3,u03-1,,routine,count complete passes,review of computer-science-grade-2 u03-1 [count complete passes]. Mark the end of each trip through the choice.,planned,
+computer-science-grade-3,u03-1,,routine,change one card,review of computer-science-grade-2 u03-1 [change one card]. Keep all other blocks fixed during each trial.,planned,
+computer-science-grade-3,u03-1,,routine,credited build story,review of computer-science-grade-2 u03-1 [credited build story]. Recall two steps in order using the saved build if needed.,planned,
+computer-science-grade-3,u03-1,,routine,cover the unused path,review of computer-science-grade-3 u02-1 [cover the unused path]. planned only. Move a cover to keep just one action available for the answer.,planned,
+computer-science-grade-3,u03-1,,routine,test both paths,review of computer-science-grade-3 u02-1 [test both paths]. planned only. Choose starts that force different answers.,planned,
+computer-science-grade-3,u03-1,,routine,exchange and return,review of computer-science-grade-3 u02-1 [exchange and return]. planned only. Send the draft one place along and give the form back to its authors.,planned,
+computer-science-grade-3,u03-1,,case,square drawing,review of computer-science-grade-2 u03-1 [square drawing]. Day 19 retrieval only. Close the missing side with a fourth pass.,planned,
+computer-science-grade-3,u03-1,,case,whistle game,review of computer-science-grade-3 u02-1 [whistle game]. planned only. Day 13 recall the taps and cone. Supply a new collision rule and Start event.,planned,
+computer-science-grade-3,u03-1,,case,coded pair build,review of computer-science-grade-3 u02-1 [coded pair build]. planned only. Retrieve day 9 sets for block translation and feedback. Reserve unseen student sets for solo work.,planned,
+computer-science-grade-3,u03-1,,term,else,Take this path when the if question has a no answer.,planned,yes
+computer-science-grade-3,u03-1,,term,feedback,Tell what worked and suggest one helpful change.,planned,yes
+computer-science-grade-3,u03-1,,term,variable,Day 18. A named place holding one current value in a running program.,planned,yes
+computer-science-grade-3,u03-1,,term,builder code,The assigned mark for the person or pair making the blocks.,planned,no
+computer-science-grade-3,u03-1,,term,comment,A note for readers that makes no move during the run.,planned,no
+computer-science-grade-3,u03-1,,term,condition,Teacher word for the question tested as the choice runs.,planned,no
+computer-science-grade-3,u03-1,,term,update,Teacher word for replacing a stored value using the preceding value here.,planned,no
+computer-science-grade-3,u03-1,,term,edit,Change one part of a saved program.,planned,no
+computer-science-grade-3,u03-1,,term,save,Keep a local copy of the work under its assigned code.,planned,no
+computer-science-grade-3,u03-1,,notation,gets,Read score gets score plus one as taking the current points and replacing them with one more.,planned,
+computer-science-grade-3,u03-1,,notation,first comment line,Place author and builder marks above the event in a note.,planned,
+computer-science-grade-3,u03-1,,model,block-and-text-view,Show one program as blocks next to their text on day 13. Never type the text.,planned,
+computer-science-grade-3,u03-1,,model,trace-table,Day 18. Use one value column and a row after every step. Remove worked rows before solo tracing.,planned,
+computer-science-grade-3,u03-1,,material,feedback form,"Day 16 record both codes, agreement with the plan, clarity, a success and one suggestion.",planned,
+computer-science-grade-3,u03-1,,material,choice block,Day 13 use loose if and else pieces and mark the two paths.,planned,
+computer-science-grade-3,u03-1,,material,test line,Each child keeps a short account of an edit and the trial that reached it.,planned,
+computer-science-grade-3,u03-1,,routine,read both views,Point from each block to its text before advancing.,planned,
+computer-science-grade-3,u03-1,,routine,two-code credit,Pair the student author mark with the builder mark in the first comment.,planned,
+computer-science-grade-3,u03-1,,routine,feedback trade,"Day 16 describe a success, request a change kindly, save a revision and test it.",planned,
+computer-science-grade-3,u03-1,,routine,cover a block,Day 17 trace without one part to explain what the user loses.,planned,
+computer-science-grade-3,u03-1,,routine,step and record,"Day 18 write the value after every step, including a step that leaves it alone.",planned,
+computer-science-grade-3,u03-1,,case,button blinks,Day 13 retrieval. Two blinks followed by darkness.,planned,
+computer-science-grade-3,u03-1,,case,Cone Game,Days 13 and 14. A blocked move bumps twice. Checking ahead turns then moves. Compare with repeating until Stop.,planned,
+computer-science-grade-3,u03-1,,case,stripe badge,E13 only. A dot without a stripe leads to one clap.,planned,
+computer-science-grade-3,u03-1,,case,shut gate,Day 14 retrieval. Wait at a closed gate.,planned,
+computer-science-grade-3,u03-1,,case,two-square approach,E14 only. Stop before the cone without turning.,planned,
+computer-science-grade-3,u03-1,,case,brush and wet paint,E15 teacher sample only. Repair the dry path to wait.,planned,
+computer-science-grade-3,u03-1,,case,flag click,Day 16 retrieval. The program directs the screen to show a flag.,planned,
+computer-science-grade-3,u03-1,,case,bubble wait,Day 16. Leave the picture alone and lengthen its pause.,planned,
+computer-science-grade-3,u03-1,,case,sled on ice,E16 teacher sample only. Change from gliding to crawling.,planned,
+computer-science-grade-3,u03-1,,case,roof and balloon,Day 17. Opening the roof permits escape.,planned,
+computer-science-grade-3,u03-1,,case,brush stroke,Day 17. Contact makes a mark. Without a lift the next move also paints.,planned,
+computer-science-grade-3,u03-1,,case,cave fork sign,E17 only. The ring remains without the direction.,planned,
+computer-science-grade-3,u03-1,,case,game clock and token,Day 18 retrieval. Time and points change with the token unchanged.,planned,
+computer-science-grade-3,u03-1,,case,score update,Day 18. Replace nine with ten. Then add one twice from eight.,planned,
+computer-science-grade-3,u03-1,,case,bead and beads,Day 18. Keep distinct labels on separate cups.,planned,
+computer-science-grade-3,u03-1,,case,pause and points,Day 18. Move the pause and compare two four-step traces.,planned,
+computer-science-grade-3,u03-1,,case,earned stars,E18 only. Six becomes eight and stays eight on display.,planned,
+computer-science-grade-3,u03-1,,case,rough tile points,Day 19. Correct the smooth test. One point becomes three after the two rough tiles.,planned,
+computer-science-grade-3,u03-1,,case,lid and pour,Day 19. Open before pouring.,planned,
+computer-science-grade-3,u03-1,,case,character click,Day 19. Replace Go with the matching click.,planned,
+computer-science-grade-3,u03-1,,case,extra dip,Day 19. Reduce four passes to three.,planned,
+computer-science-grade-3,u03-1,,case,weather trunk,E19 only. Replace sunny with rainy to pack a hat then boots.,planned,
+computer-science-grade-3,u03-1,,case,field-day solo build,Day 20 item 1. Use the returned student algorithm or a different unseen student set.,planned,
+computer-science-grade-3,u03-1,,case,Greeter,Day 20 item 2 only. Move the spoken cue before the two waves.,planned,
+computer-science-grade-3,u03-1,,case,Lantern Score,"Day 20 items 3 and 4 only. Display the earned total. Trace 2, 5, 9, 9.",planned,
+computer-science-grade-3,u03-1,,case,ferry signs,Day 20 item 5 only. Test for star to sail and dock for circle.,planned,
+computer-science-grade-3,u03-1,,case,bell display,Day 20 item 5 only. Fourth ring is extra. Reduce the count to three.,planned,
+computer-science-grade-3,u03-1,,case,cart beep,Day 21 group work. Test for a triangle instead of a square.,planned,
+computer-science-grade-3,u03-1,,case,six moves,Day 21 group work. Keep two moves and the repeat body.,planned,
+computer-science-grade-3,u03-1,,case,five plus one,Day 21 group work. Match six to its exact label.,planned,
+computer-science-grade-3,u03-1,,case,Done sign,R2 possible suggestion only. Check the new ending on each path.,planned,
+computer-science-grade-3,u03-1,,case,seed pump,R3 only. Without switching on the pump the seeds stay dry.,planned,
+computer-science-grade-3,u03-1,,case,gem points,"R4 only. Trace 7, 7, 11 and keep gem apart from gems.",planned,
+computer-science-grade-3,u03-1,,case,crate labels,R5 only. Test for narrow to send wide right and narrow left.,planned,
+computer-science-grade-3,u03-1,,case,extra stamps,R5 only. The third stamp exceeds the target of two.,planned,
