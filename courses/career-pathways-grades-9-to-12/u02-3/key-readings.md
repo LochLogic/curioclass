@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Teacher only ? short keys
+# Teacher only • short keys
 
 Copy only selected lines after all readings are complete. Keep unassigned keys closed.
 
@@ -181,7 +181,7 @@ s02-Q426 / 10%
 
 ## Print guide for the teacher
 
- ? secure insert order
+ • secure insert order
 
 Use only the selected lines. Copy the named record immediately above its exact item prompt. No other field or key goes on the insert.
 
@@ -714,7 +714,7 @@ Day 37 / s02-X280 / Independent field / order-212 / Choose Route total for short
 
 Day 37 / s02-X281 / Independent field / order-213 / Choose Weekly totals for permit appointment clashes. It found 8 versus 4, despite fewer total catches (9 versus 12). Credit equivalent supported actions under the printed conditions.
 
-Day 37 / s02-X282 / Independent field / order-214 / Choose Weekly totals for training timetable clashes. It found 8 versus 4, despite fewer total catches (9 versus 12). For the route version substitute training timetable clashes for training timetable clashes throughout. Credit equivalent supported actions under the printed conditions.
+Day 37 / s02-X282 / Independent field / order-214 / Choose Weekly totals for training timetable clashes. It found 8 versus 4, despite fewer total catches (9 versus 12). Credit equivalent supported actions under the printed conditions.
 
 Day 38 / s02-X283 / Independent field / order-079 / Fix keyboard navigation before release. Space exceeds need by 12 GB but focus still fails. Credit equivalent supported actions under the printed conditions.
 
