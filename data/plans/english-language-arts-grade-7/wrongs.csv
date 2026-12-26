@@ -78,3 +78,48 @@ s01-X25,I fixed a spelling and left the confusing place unchanged.,,,L,Spelling 
 s01-X26,"The patient, careful narrator returned to check the replacement needle. I added the comma because every adjective pair needs one.",,,N,Every pair of adjectives receives a comma.
 s01-X26,"The patient, careful narrator returned to check the replacment needle.",,,O,A spelling is guessed without checking.
 s01-X26,"The patient, careful narrator returned back to check the replacement needle.",,,Y,A redundant or wordy phrase is left in.
+s01-P1-1,Both only hear the river.,,,Z,Merges the two observations.
+s01-P1-2,He wants a picture.,,,x,No sound supports the guess.
+s01-P1-3,The shoes never hit the wall.,,,x,Denies a sound the recording kept.
+s01-P2-1,He asks about Oren’s fish before tapping.,,,x,Reverses two events.
+s01-P2-2,It is expensive.,,,x,Adds a cost the scene never gives.
+s01-P2-3,The lunch window.,,,D,Misses the earlier stopping point.
+s01-P2-4,Ruth makes a ridiculous demand.,,,B,Judges the request.
+s01-P3-1,Ruth selfishly asks.,,,B,Keeps the judgment and drops the object.
+s01-P3-2,"Grandma’s, because she speaks first.",,,Z,Treats the first person quoted as the narrator.
+s01-P3-3,Grandma says each pea lands like a marble.,,,Z,Assigns the description to the next speaker.
+s01-P3-4,Mae made the sign.,,,Z,Changes the speaker without checking the exchange.
+s01-P3-5,Grandma forgot the story.,,,x,Confuses a recording problem with memory.
+s01-P4-1,Mae says she wants to record it.,,,Z,Gives Oren’s wish to Mae.
+s01-P4-2,I like Grandma best.,,,P,Replaces a located detail with preference.
+s01-P4-3,She wants a good painter.,,,P,Gives a wish without the warning.
+s01-P4-4,She needs a mixer operator.,,,x,Confuses Mom’s request with Ruth’s need.
+s01-P4-5,Mae says Mom demanded help.,,,x,Turns a possibility into a fact.
+s01-P5-1,I like the bus story.,,,P,Gives a preference instead of evidence.
+s01-P5-2,Oren eats toast.,,,D,Names an action that does not change travel options.
+s01-P5-3,They are near a path.,,,D,Names a place without the useful condition.
+s01-P5-4,One wave means stop.,,,x,Reverses the signals.
+s01-P6-1,They are outside.,,,D,Names a place without its effect.
+s01-P6-2,Learning.,,,C,Gives only the topic.
+s01-P6-3,She promises right away.,,,x,Misses the uncertainty.
+s01-P6-4,After “paint” and before “that.”,,,AA,Splits the request without a change of voice.
+s01-P6-5,The break between the question and answer splits a phrase.,,,AA,Mistakes a change of speaker for a broken phrase.
+s01-P7-1,I would shout because I like Oren.,,,AA,Gives no cue in print.
+s01-P7-2,Grandma is difficult.,,,E,Substitutes another trait.
+s01-P7-3,Len dislikes his own fish.,,,Z,Makes Len the judge.
+s01-P7-4,He is nice.,,,E,Uses a trait in place of a choice.
+s01-P7-5,A bell because all fish ring.,,,AA,Ignores the words used for this fish.
+s01-P8-1,She is bossy.,,,E,Keeps a fixed label.
+s01-P8-2,"The saw, which belonged to Len lay across the two empty chairs at the end of the table.",,,x,Does not close the added information.
+s01-P8-3,Recognizeed.,,,O,Keeps an extra e.
+s01-P8-4,[narrow paper] strip,,,N,Treats the material as a separate equal description.
+s01-P8-5,I always separate two adjectives.,,,N,Uses a universal comma rule.
+s01-P9-1,"We folded a tiny, paper boat.",,,N,Separates a material from its object.
+s01-P9-2,Carefull.,,,O,Doubles the final letter without checking the suffix.
+s01-P9-3,I like painting.,,,R,Wanders from the wording.
+s01-P9-4,Everyone thinks he hates change.,,,S,Uses agreement instead of a detail.
+s01-P9-5,The school bell.,,,x,Names an unrelated sound.
+s01-P10-1,Everybody thinks she will do it.,,,S,Treats agreement as evidence.
+s01-P10-2,What color boots do you like?,,,R,Asks about taste instead of the passage.
+s01-P10-3,Grandma wisely made a sign.,,,B,Keeps the praise.
+s01-P10-4,Oren tells the story badly.,,,B,Substitutes a verdict for an action.
