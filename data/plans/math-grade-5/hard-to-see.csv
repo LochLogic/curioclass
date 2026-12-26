@@ -117,3 +117,15 @@ day,idea,kind,note
 116,Half a foot spans six of twelve equal inch intervals.,picture is enough,Count spaces from zero to the midpoint.
 117,The exponent alone cannot show which zeros were already in a factor.,hidden,Keep the written reasoning with the products for tomorrow.
 118,A later step can be correct for an earlier number even when that number was wrong.,hidden,Check the new place or operation against the student's own result.
+119,A cut changes the count but leaves the length fixed.,hidden,Match the old endpoints after each split.
+120,An added region can cross into another whole.,picture is enough,Continue the same size pieces past the boundary.
+121,Either partition can produce the same small pieces.,hidden,Count the groups in both directions.
+122,The whole count falls as the part count grows.,moves,Track one whole into the group of fifteen.
+123,A quarter can describe two different amounts.,hidden,Label the whole that each quarter comes from.
+124,Two different part counts can name one exact sum.,hidden,Check whether both counts change together.
+125,The height counts readings while the position gives their value.,hidden,Read downward before combining the amounts.
+126,Sharing again changes each amount but preserves their sum.,moves,Check whether the equal shares rebuild the original total.
+127,Taking part of a copy can move the endpoint closer to zero.,moves,Track the old and new ends from one starting point.
+128,A selected part of a region becomes the new reference.,hidden,Identify the full region for the next cut.
+129,The same product can be above one factor and below the other.,hidden,Name the reference before inspecting the other factor.
+130,The extra part is measured against the starting amount.,hidden,Locate the original copy inside the new length.
