@@ -120,3 +120,14 @@ from_day,to_day,what,where,minutes,error,note
 29,34,s02-A5,papers back,0,Q,"the day 28 map and claim, scored on the evenings of days 28 and 33, in the same set"
 30,34,s02-X30,papers back,0,,"day 30 exit, read during the readiness check; back with Papers 3 and 4"
 30,34,s02-X30b,papers back,0,Q,"day 30 exit, on the same slip"
+47,49,sC-A47a sC-A47b sC-A47c,warm-up,1,,Return day 47 with the first missed check flagged. Keep the packet closed through day 48.
+48,49,sC-A481 sC-A482 sC-A483 sC-A484 sC-A485 sC-A486 sC-A487,warm-up,1,,Return the displays and knowledge responses with the timeline cue. Route chronology misses to the timeline group.
+49,49,sC-X49,exit ticket,2,S,Return each slip after sorting. Correct the interval and the source limit before readiness. Use piles for the next source check.
+49,50,s04-R1,warm-up,5,,Return day 49 research results after the hook. Contrast commission with household evidence. Unit 4 error B.
+49,50,s04-R1,Together: research repair,1,,Check the marks at the start of the research repair.
+49,50,s04-R1,On your own,4,,Test a fresh household claim independently.
+49,50,s04-R2,Together: research repair,6,,Trace copies to the same caption. Unit 4 error I.
+49,50,s04-R2,On your own,4,,Check a new object record against copies independently.
+49,57,s04-R3,warm-up,5,,Recheck both locations on a fresh outline. Keep the research step distinct. Unit 4 error N.
+49,57,s04-R3,Partners,5,,"Sort dated cases by region, correcting any missed locations."
+46,49,s03-P46-1-v2 s03-P46-2-v2,feedback,0,,Return both written tasks with the day 46 exit in the opening packet.
