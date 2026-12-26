@@ -1004,3 +1004,6 @@ s02-X102,I’ll attend winter orientation before enrolling in Computing.,,,F,"Th
 s02-P24-3,"Nobody, because the poll is for all riders.",,,F,"Look for evening riders, who received no invitation even though the poll targets both groups."
 s02-P26-3,Two red and two blue entries pass.,,,F,Flag the second red 4. Only one distinct red label and two distinct blue labels appear. Red falls short of two.
 s02-P28-3,Keep pressing Tab between Zoom and Fit.,,,F,"Require Tab from Fit to Zoom, then Shift plus Tab from Zoom to Close. Accept extra loops followed by that escape."
+s02-P25-3,K leads by five percentage points.,,,E,Five is the gap in students. Divide each count by its own enrollment before comparing shares.
+s02-P26-4,31 stems per square meter,,,E,The scale gives counts for whole plots.
+s02-P26-5,Neither year needs relief because both sign counts fit.,,,G,Pair signs with benches in each year before testing crew capacity.
