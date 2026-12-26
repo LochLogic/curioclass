@@ -1,8 +1,8 @@
-STATUS: PASS
+STATUS: FAIL
 Line: section career-pathways-grades-9-to-12 2.1
 RIPPLE: none
 
-A cold read of the section plan and its pieces as a new teacher, then the round 6 lane report was judged finding by finding. Four hard faults in the plan and pieces were real and are fixed. One FIRM is open. Day 13 prints more than 450 words per student and waits for the lead. The pass at the top was filed before this correction and does not cover the pages changed since.
+A cold read of the section plan and its pieces as a new teacher, then the round 6 lane report was judged finding by finding. Four hard faults in the plan and pieces were real and are fixed. One FIRM is open. Day 13 prints more than 450 words per student and waits for the lead. Marked FAIL until the day 13 reading limit is settled.
 
 | file:line | FIRM or SOFT | kind | what was wrong | the change made |
 |---|---|---|---|---|

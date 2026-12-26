@@ -1,8 +1,8 @@
-STATUS: PASS
+STATUS: FAIL
 Line: days career-pathways-grades-9-to-12 13-20
 RIPPLE: none
 
-Days 13 to 20 were read as a new teacher. Two hard faults touched the day pages and are fixed. The section report lists the others.
+Days 13 to 20 were read as a new teacher. Marked FAIL until the day 13 reading limit is settled; see the section report. Two hard faults touched the day pages and are fixed. The section report lists the others.
 
 | file:line | FIRM or SOFT | kind | what was wrong | the change made |
 |---|---|---|---|---|
