@@ -92,3 +92,43 @@ I checked the arithmetic independently. The day 116 residual is +4. Day 129 net 
 The filtered science ledger supports the written grade 6 weather and light vocabulary, grade 7 day 146 stock and transfer work and grade 7 day 143 deposit history. Biology and earlier chemistry section records consulted were planned only. I did not verify other subjects against their own ledgers. No day files or separate data CSVs were opened. The date labels and source references in unit field 10 are planning evidence. I could not certify final cell selection, the actual word counts or reading times of unmade exhibits, or classroom performance. The [gas spectrum record](https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Type=IR-SPEC&Index=1) identifies the sample and path. The two numerical transmission comparisons still need the curve check named in u09-2.md:199. Keep the checks at s09.md:157,160 and u09-4.md:245 open for the groundwater account and 2050 projections, and verify the reserved land, ocean and regional cells at u10-2.md:215 and u10-3.md:181 before printing.
 
 The course gate stored its baseline with zero failing lines for chemistry. It reported nonzero exits for index-reports and plan-links. No new chemistry line was printed.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Kept both exponent repairs and twenty minutes of chemistry with a pH retry and ten solo minutes. Moved J to day 137 Share on both sides.
+2. Applied. Gave days 150 and 151 twenty minutes each for two supports and ten independent minutes including the wash retest.
+3. Applied. Moved the E123 contrast into a separate five minutes before revision. Preserved the model and argument blocks.
+4. Applied. Reserved four private minutes per day 114 round and seven per day 115 round.
+5. Applied. Expanded days 119, 122 and 125 to twenty minutes each with ten uninterrupted after the two supports.
+6. Applied. Shifted three, one and one exchange minutes into individual work on days 146 to 148, retaining supplies and partner turns.
+7. Applied. E127 now resolves a falling local gauge against a global fitted rate and labeled scenario ranges. Updated the ledger note.
+8. Applied. Reserved the attribution judgment for E118 with a regional cooling dispute and two withheld spectral bands.
+9. Applied. Kept the day 149 choice and required a produced justification with calculated comparable costs and shared criteria.
+10. Applied. Changed E133 to reconcile nine total entering with five leaving each year. The result is 54 carbon units. Renamed the case.
+11. Applied. Replaced the proportional split with gross uptake 13 and return 3 in the unit, section and ledger. Kept E135’s missing sinks.
+12. Applied. Separated the measured start from assumed annual flows and required a conditional plot and observation check.
+13. Applied. Identified grade 7 day 131 trend and grade 8 day 82 fixed-axis work as written reviews. Kept separate planned terms qualified.
+14. Applied. Separated local observations from gas properties and withheld global return arrows and conclusions.
+15. Applied. Made item 2 a monitoring recommendation and item 3 a scenario judgment. Preserved all components and added short-label samples.
+16. Applied. Moved the F cue to the first five forecast revision minutes, keeping argument revision separate.
+17. Applied. Specified face-down E128 and E141 slips at selection, closed before transfer without discussion.
+18. Applied. Made both comparisons mandatory, including five minutes of methods inside drafting and five in the exchange.
+19. Applied. Preloaded covered exhibits, distributed captions across the three timed parts and required a long-description timing check before print.
+20. Applied. Cut the argument prompts to 80 words and kept all labels, credits, links and notices inside the 450-word budget.
+21. Applied. Replaced named time bands with mixed indexed plots and a disputed seasonal interpretation.
+22. Applied. Separated groundwater and sediment mechanisms in practice and reserved the barrier comparison for the recommendation.
+23. Applied. Restricted practice to isolated cards and source-receiver pairs. Reserved the complete coastal model.
+24. Applied. Replaced the omitted-air retry with a double-counted burning arrow. The corrected air gain is four and total change zero.
+25. Applied. Made E151 audit an all-criteria claim using both price gaps and hauling burdens.
+26. Applied. Added notices with different dates and audiences on either side of hiring and required a qualified settlement inference.
+27. Applied. Embedded questions, duration, surface and gas paths, discriminating measurements and time limits into the five products.
+28. Applied. Combined return tests, trade-offs, forecast limits and action evidence into the respective claims and models.
+29. Applied. Integrated the unresolved transfer, burial horizon, threshold claim, output limits and simultaneous sinks into single responses.
+30. Applied. Integrated the board question, deposit forecast, map limit, exposure, shared ranking and procurement rows into single products.
+31. Applied. Linked employment and source limits to qualified recommendations and the new budget to a required test.
+32. Applied. Identified written grade 7 mechanism and climate records and explicitly reviewed both feedback signs with Biology planned only.
+33. Applied. Qualified geography, Biology and earlier Chemistry routines including both unit 11 returns. Retained written trade-off and reuse reviews.
+34. Applied. Screened for mandatory safety before ranking protection of a valued place against tied costs.
+35. Applied. Required the ice contribution for H and a specific orbital or weathering rival for D or J on the assigned panel.
+36. Applied. Corrected vapor, favors, centered and meters in the unit 9 source prose.
+37. Partly. Corrected editable US spelling and metric units across all three plans. Lead must regenerate day 132 and 149 notes from corrected source rows.
