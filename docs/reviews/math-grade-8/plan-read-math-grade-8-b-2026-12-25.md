@@ -116,3 +116,45 @@ The unit plan owns the following changes. Preserve each assessment demand and ti
 ## For the lower layers
 
 No day files were read. Check both ends of the outside handoffs when those pages are read. Day 71 supplies retrieval notes (u05-1.md:13), day 116 receives E115 (u06-4.md:238), day 117 supplies the power response (u07-1.md:83), and days 158 to 160 receive evidence and remaining needs (u08-4.md:15,230). Keep the 750 teacher and 400 student word limits, 12-point student type and 170-word home cap from DEFAULTS.md:5-8. The ordinary three-way exit sort and the unit 8 binary component record belong on separate records (u08-4.md:55,116,211).
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Changed the sphere trials to radii two and four. Their volumes are 32π/3 and 256π/3, with two closer to 40π.
+2. Applied. Matched the outgoing J and K repairs to the day 105 examples and 2 + 3 + 3 + 2 schedule. Reserved 7 + 3².
+3. Applied. Corrected E1 to D for a truth and E for a contradiction. The first reduction reaches 0 = 0.
+4. Applied. Changed E76 to require collection on both sides after distribution. The reduction still gives w = 7.
+5. Applied. Removed the completed graph from the replacement model. Required the table, rule, graph, meanings and limits. Only the comparison route receives a line.
+6. Applied. Used an odd signed power and an outside minus with a different base before the matched even-power exit.
+7. Applied. Changed E121 to completion of a partial denominator. Two more factors allow four cancellations and leave one.
+8. Applied. Verified reciprocal ladder entries one step at a time. Reserved the product identity for E123.
+9. Applied. Gave only the triangular half for E138. The reconstructed area is 29 square units, bounding the side between five and six.
+10. Applied. Used a disputed 21.9 reading at scale three. The exact lengths √53 and √477 put the larger below 21.85.
+11. Applied. Supplied two fresh partitions and required the entire equal-area argument for proof gaps and blanks. Reserved a marked corner alone for isolated angle misses.
+12. Applied. Moved the rate repair to Together. The start repair precedes five independent track minutes and ten for Tank.
+13. Applied. Reserved the opening and two five-minute repair slots on day 87. All students then sketch, rearrange and compare independently for thirteen minutes.
+14. Applied. Reallocated Unit 7 partner and guided time to keep thirteen independent minutes after repairs, including both alignment rounds on day 133.
+15. Applied. Protected independent time on the named Unit 8 days. On 141 and 154 independent cards run alongside equation repair with a later card slot for that group.
+16. Applied. Placed ten minutes of signed repair after retrieval before the coordinate triangle. Five minutes for the box leave seventeen for individual constructions.
+17. Applied. Kept day 72 repair in guided work and extended the named single-repair blocks to eighteen minutes.
+18. Applied. Expanded Unit 6 single-repair blocks to eighteen minutes and double-repair blocks to 23 with thirteen independent minutes remaining.
+19. Applied. Changed E146 precision to a direction decision. E157 tests equality inside a bracket and recovers height 12 from two diagonals. Distinguished other retries from repair.
+20. Applied. Reworked exponent retries to recover missing counts, bases, signs or divisors and justify each result. Kept inverse tasks off correction cards.
+21. Applied. Marked grade 8 routine and line reviews planned only throughout Unit 5. Kept the written substitution anchor and local procedures.
+22. Applied. Marked the Unit 5 links and grade 6 cube planned only and supplied local cube and routine directions.
+23. Applied. Marked named Unit 8 look-backs planned only, including grade 7 unique triangle and repeating decimal work. Retained local examples and constructions.
+24. Applied. Supplied only the √10 bracket on day 141 and recovered the √5 bounds from earlier squares.
+25. Applied. Named project exceptions for short day 89 and day 90. Kept ten guided minutes on short 89 and separated six silent minutes from seven guided on 90.
+26. Applied. Linked E79 to one edited identity and E87 to one changed condition. Split E4 inspection from graph and substitution within twelve minutes.
+27. Applied. Separated the line and example, trace and sketch, power items and Container panels. Preserved block times and independent records.
+28. Applied. Numbered M4, M5 and F1 decisions, both F2 ratios and the unscored route tasks. Gave each its own shape and reasoning space.
+29. Applied. Separated F1, F2, F4 and F5 prompts, shapes, answer spaces and component marks. Kept partitions with the forward proof only.
+30. Applied. Used one annotated relation or corrected trace per route. Separated parameter comparisons and requested a counterexample to the constant-rate claim.
+31. Applied. Added individual Shape notes for the selectable retries and alternatives. Separated F3a through F3d.
+32. Applied. Included deferred E89 alongside day 91 evidence before day 92 F/G assignment on the short path.
+33. Applied. Capped setup and orientation at three minutes and protected two silent one-minute power responses.
+34. Applied. Required everyone’s equation from the arrows. Rechecked grouping around p + 11.
+35. Applied. Asked whether peg number determines one visit time and required the record as evidence.
+36. Applied. Completed the Tank, Container and F2 meeting samples with representations, estimates and minute-four values of 10 and 3 liters.
+37. Applied. Replaced ambiguous multiplicative counts with factors of ten and wrote the quotient as 10⁵.
+38. Applied. Introduced order of magnitude in the day 128 chart and retrieved the term on day 129.
+39. Applied. Classified √121 as rational and included a labeled F6 triangle with corner (3,2), legs nine and six and diagonal √117.

@@ -106,3 +106,50 @@ These findings originate in the unit plans. Change those instructions first and 
 - Filtered math ledger checks support the grade 3 midpoint (u06-4, day 112), grade 3 turnable outline (u08-1, day 134), grade 4 symmetry term and fold (u09-4 and u09-5, days 144 and 147), grade 4 angle tools (u09-1, days 129 and 131), straight angle (u09-3, day 139) and grade 5 denominator (u04-1, day 44). I treated future handoffs as plans. Explicit earlier-unit reviews must carry the ledger stage. The math lookup cannot certify the writing record e7-argument-writing in s01.md:215.
 - Construction, plotting and marking still require the listed paper masters. For a teacher with no preparation time, the critical materials are the separately released plots, the private response slips and the answer-free peer criteria. The measurement tasks have paper alternatives, and the supplied poll fallback protects privacy. No outside factual or safety source gap emerged in the planned cases.
 - This read covers the four unit plans, their sections and the defaults. I checked questioned goals against the corresponding day rows. The read cannot establish actual student writing speed, printed word counts, diagram accuracy on the finished pages or the availability of extra supervised periods. No day pages were inspected. The initial course gate reported zero failing course lines, with index-reports and plan-links returning nonzero at the check level.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Kept the tank key private through revision and scoring on both calendars. Partners use criteria and ask an evidence question.
+2. Applied. Defined congruence by complete coincidence under rigid moves and tested a doubled square against side length.
+3. Applied. Limited the opening repair to ramp records. Tunnel names return after collection on day 58.
+4. Applied. Ordered the matched logs by elapsed time and required a name beside each pair.
+5. Applied. Accepted the slide to (4,-1) and turn about (0.5,-2.5). K applies to reversing the sample moves unchanged.
+6. Applied. Returned E61 and E67 privately for two minutes before opening the checks. Three minutes remain for directions.
+7. Applied. Returned E18 and E34 before the day 19 and 35 packets. Removed the delayed returns.
+8. Applied. Reserved full ten-minute private sittings for E1 and M1 to M3 before feedback. Protected the rebuild and later instruction.
+9. Applied. Named the day 18 project schedule. Protected ten guided minutes, 15 for P2, ten for P1 and five each for opening, feedback and exit.
+10. Applied. Gave the balance substitutions five guided minutes and the limit three on both calendars. The short path keeps two optional minutes.
+11. Applied. Kept both centers given in day 24 fluency. Students measure corresponding distances before the new construction.
+12. Applied. Changed S3b to correction of a faulty transfer at U and S3c to competing exterior sums on KLM. Preserved separate general arguments.
+13. Applied. Linked E6 evidence on one annotated board. Gave E7 five minutes for the verified translation and three for a separate scored reflection.
+14. Applied. Separated S4a sequence and S4b counterexample spaces and criteria in nine and four minutes.
+15. Applied. Added a cluster retry requiring both coordinate ranges after repair on the returned panel.
+16. Applied. Moved the star inside the cluster, added two intermediate points and reserved (53,95) as the trend exception.
+17. Applied. Marked the Unit 1 puzzle, ordered pairs and grade 7 radius planned only. Kept the edge match, perpendicular and ring.
+18. Applied. Marked the Unit 1 links planned only. Rebuilt congruence by tracing and the angle pair on a line.
+19. Applied. Marked the transversal, exterior angle and radius links planned only. Supplied local reconstruction steps.
+20. Applied. Marked partner turns and Unit 2 review links planned only. Rebuilt the unit rate from a plotted rise and run.
+21. Applied. Marked earlier triangle, coordinate and transversal reviews planned only. Drew legs and matched angles before division.
+22. Applied. Marked Unit 1 and 2 reviews planned only. Kept concurrent turns and drew the separated legs.
+23. Applied. Marked Unit 2 reviews planned only and reconstructed the graph from zero to (4,12).
+24. Applied. Marked grade 6 through 8 reviews planned only. Defined an outlier on the plot and marked a two-meter spread unit.
+25. Applied. Marked earlier routines planned only. Reopened the comparison and drew both legs before the ratios.
+26. Applied. Marked chance and earlier grade 8 links planned only. Rebuilt shares, zero input and the measured interval. Kept the denominator review.
+27. Applied. Made E36 one justified dilation from the common apex with angle evidence and factor two.
+28. Applied. Made E53 one prediction through a similarity-based proportional rule, giving 140 at run 88.
+29. Applied. Replaced two E61 selections with one support grid covering direction, shape, association and both causal claims.
+30. Applied. Requested a single cautious minute-48 label using both coefficients and the modeled estimate of 36 grams.
+31. Applied. Separated quoted readiness prompts from teacher timing, codes and marking notes. Kept both path distances.
+32. Applied. Required a verdict on this line using the given points and repeated step.
+33. Applied. Combined the seam, outside corner images and equal measurements in one annotated reflection.
+34. Applied. Linked E22’s multiplier to the marked rays and E42’s graph to its attached time-length table.
+35. Applied. Required the two within-color fractions and their comparison as annotations on one table.
+36. Applied. Withdrew the incomplete P1 passage as a meeting sample. The full argument supplies both transfers and revision relationships.
+37. Applied. Added the 7.5 m estimate before the 8 m result and the dilation rule (2x+2,2y−3) about B.
+38. Applied. Completed the S2 meeting sample with the two substitutions giving −7 and −1.
+39. Applied. Completed E1 with the falling curve and M2 with the prediction purpose of a fitted line.
+40. Applied. Corrected the B panel return date. Reused the drum caption on day 64 and the saved bend plot on day 65.
+41. Applied. Named teacher-supervised make-up periods and a sealed next-meeting fallback with full missed teaching, feedback and separate revision.
+42. Applied. Marked grade 7 vertical angles planned only at first use and retained the crossing half-turn.
+43. Applied. Separated derivation from proof, linked membership to the rule and compared both motions through one pivot. Unified the E69 pattern and clearance prompts.
+44. Applied. Corrected the retrieval key to distinguish a testable vertex claim from naming the actual moves.

@@ -195,7 +195,7 @@ math-grade-8,u01-1,,case,E3 bent arms about H,Reserved exit. Print two bent arms
 math-grade-8,u01-1,,case,E4 pennant and intermediate dot,"Reserved exit. On a grid with a marked center draw a pennant two right and one up from the center. Other corners lie five right and one up, and two right and three up. Star the first corner.",planned,
 math-grade-8,u01-1,,case,E5 fixed elbow with two directions,"Reserved exit. Show an L on a grid with elbow on a cross, arms eight up and three right. “Keep the elbow fixed. Point the long arm right and the short arm down.",planned,
 math-grade-8,u01-1,,case,Parallel mirrors and a slide,Unit 1 case for section 1.,planned,
-math-grade-8,u01-1,,case,E6 invented game board reflection,"Reserved exit. “A game board plan, invented for practice, has vertices (-4,1),(2,1),(2,-3),(-4,-3), one unit per square.",planned,
+math-grade-8,u01-1,,case,E6 invented game board reflection,"Reserved exit. Annotate the board and its vertical-axis reflection with image coordinates, quadrants, sign changes, absolute width and area.",planned,
 math-grade-8,u01-2,,term,absolute value,review of math-grade-6 unit 7 (absolute value); planned only,planned,no
 math-grade-8,u01-2,,term,quadrant,review of math-grade-6 unit 7 (quadrant); planned only,planned,no
 math-grade-8,u01-2,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair); planned only,planned,no
@@ -215,16 +215,16 @@ math-grade-8,u01-2,,routine,Choose and compare overlay and measurement,Unit 1 ro
 math-grade-8,u01-2,,model,Slanted ladder for line and angle tests,Unit 1 model for section 2.,planned,
 math-grade-8,u01-2,,model,Half-turn about the midpoint between crossings,Unit 1 model for section 2.,planned,
 math-grade-8,u01-2,,investigation,Four preservation tests under each rigid move,Unit 1 investigation for section 2.,planned,
-math-grade-8,u01-2,,case,E7 triangle rule with a separate reflection,"Reserved exit. “For triangle (-3,-4),(2,-4),(-3,-2), (a) write the rule for moving three left and two up. Verify all images. Use absolute values to show the horizontal side keeps its length.",planned,
+math-grade-8,u01-2,,case,E7 triangle rule with a separate reflection,"Reserve the three-left, two-up rule, vertex checks and absolute length comparison. Score horizontal-axis reflection of the original in its own row.",planned,
 math-grade-8,u01-2,,case,E8 short tick on a turned strip,Reserved exit. Print a gridded strip between parallel lines with a five-square marked segment along one edge. A diagonal ray from its left end rises one for each square right.,planned,
 math-grade-8,u01-2,,case,Alternating triangle border,Unit 1 case for section 2.,planned,
 math-grade-8,u01-2,,case,E9 four blades and an interior dot,Reserved exit. Print a four-blade arrangement around O with a dot in each blade. The first dot lies three right and two below O. Make successive blades by clockwise quarter-turns.,planned,
-math-grade-8,u01-2,,case,E10 slide beyond a printed line,"Reserved exit. “A line goes through (1,-6) and (3,-1). It slides four right and ten up. Why is its image the same line or a distinct parallel?” Give an open grid.",planned,
+math-grade-8,u01-2,,case,E10 slide beyond a printed line,"Reserved exit. Determine the image line from (1,-6), (3,-1) and a slide four right and ten up. Justify with the given points.",planned,
 math-grade-8,u01-2,,case,M1 translated line with marked endpoints,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
 math-grade-8,u01-2,,case,M2 turn of a 62 degree opening,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
 math-grade-8,u01-2,,case,M3 vertical pair across a mirror,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
 math-grade-8,u01-2,,case,Triangular composite around a corner,Unit 1 case for section 2.,planned,
-math-grade-8,u01-2,,case,E11 reflected square seam,Reserved exit. Print one square with labeled corners and empty grid space to its right. Mark its right edge as the seam. “Complete the pair by reflecting the left square across the seam.,planned,
+math-grade-8,u01-2,,case,E11 reflected square seam,Reserve one reflected seam drawing annotated with outside corner images and equal measurements.,planned,
 math-grade-8,u01-3,,term,quadrilateral,review of math-grade-4 u09-1,planned,no
 math-grade-8,u01-3,,term,vertical angles,review of math-grade-7 unit 7 (vertical angles); planned only,planned,no
 math-grade-8,u01-3,,term,supplementary,review of math-grade-7 unit 7 (supplementary); planned only,planned,no
@@ -437,8 +437,8 @@ math-grade-8,u02-3,,case,P1 pole and second vertical object,"Invented for practi
 math-grade-8,u02-3,,case,E34 triangular courtyard plan,"Reserved. Invented for practice, 13 cm for 39 m and a leg of 8.9 cm.",planned,
 math-grade-8,u02-3,,case,"S2 triangle with center B at (-2,3)",Day 35. Reserve separate images and size effects.,planned,
 math-grade-8,u02-3,,case,S3a parallel crossings P and Q,Day 35. Reserve three general relationships.,planned,
-math-grade-8,u02-3,,case,S3b auxiliary parallel through T,Day 35. Reserve arbitrary TUV.,planned,
-math-grade-8,u02-3,,case,S3c extension beyond V to W,Day 35. Reserve exterior TVW.,planned,
+math-grade-8,u02-3,,case,S3b faulty transfer on the parallel through U,Day 35. Correct a faulty angle transfer at U to prove the sum for arbitrary TUV.,planned,
+math-grade-8,u02-3,,case,S3c extension beyond L to N,Day 35. Decide between K + M and K + L for exterior MLN from the triangle sum.,planned,
 math-grade-8,u02-3,,case,S3d general ABC and DEF angle argument,Day 35. Reserve arbitrary alignment and dilation argument.,planned,
 math-grade-8,u02-3,,case,"E36 marked 38 degree angle about (3,1)",Independent dilation retry.,planned,
 math-grade-8,u02-3,,case,E36 circles of radii 12 and 3,Independent sequence retry.,planned,
@@ -892,7 +892,7 @@ math-grade-8,u05-2,,case,Shift down 23,Day 79. Unit 5. Keep independent cases of
 math-grade-8,u05-2,,case,Build backward from minus four,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
 math-grade-8,u05-2,,case,Cancel the coefficient twelve,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
 math-grade-8,u05-2,,case,Three equations,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
-math-grade-8,u05-2,,case,E79 claim about h and change to j,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
+math-grade-8,u05-2,,case,E79 claim about h and single change to a contradiction,Day 79. Unit 5. Keep independent cases off practice pages.,planned,
 math-grade-8,u05-2,,case,Fall from 94,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
 math-grade-8,u05-2,,case,Filling and draining tanks,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
 math-grade-8,u05-2,,case,Opposing lifts,Day 80. Unit 5. Keep independent cases off practice pages.,planned,
@@ -1123,8 +1123,8 @@ math-grade-8,u06-3,,case,M5 height intervals and flattening rise,Day 104. Keep f
 math-grade-8,u06-3,,case,Mixed power rebuild and decimal cube evidence,Day 105. Use the section plan and its original practice data.,planned,
 math-grade-8,u06-3,,case,E105 negative inputs sharing fourteen,Day 105. Keep for independent evidence.,planned,
 math-grade-8,u06-3,,case,E105 marked beam length and comparison,Day 105. Keep for independent evidence.,planned,
-math-grade-8,u06-3,,case,E105 descending line and counterexample,Day 105. Keep for independent evidence.,planned,
-math-grade-8,u06-3,,case,E105 isolated decline and steepening rise,Day 105. Keep for independent evidence.,planned,
+math-grade-8,u06-3,,case,E105 counterexample to a constant rate claim,Day 105. Keep for independent evidence.,planned,
+math-grade-8,u06-3,,case,E105 correct a rise following a steady decline,Day 105. Keep for independent evidence.,planned,
 math-grade-8,u06-3,,case,Diameter ten and prism with base area eighteen,Day 106. Use the section plan and its original practice data.,planned,
 math-grade-8,u06-3,,case,Fresh square of seven tenths,Day 106. Keep for independent evidence.,planned,
 math-grade-8,u06-3,,case,Four layers of thirty cubes,Day 106. Use the section plan and its original practice data.,planned,
@@ -1253,7 +1253,7 @@ math-grade-8,u07-3,,term,one significant digit,Day 128. Round at the first nonze
 math-grade-8,u07-3,,term,times as much,Day 128. Use larger divided by smaller in a common unit.,planned,yes
 math-grade-8,u07-3,,model,Scaled line in ten equal intervals,Day 128. Relate a step length to a power of ten.,planned,
 math-grade-8,u07-3,,routine,Estimate before checking the arithmetic,Day 128. Keep the estimate visible before revealing the arithmetic record.,planned,
-math-grade-8,u07-3,,term,order of magnitude,Day 129. A change by one order is a factor of ten.,planned,yes
+math-grade-8,u07-3,,term,order of magnitude,Day 128. A change by one order is a factor of ten. Retrieve on day 129.,planned,yes
 math-grade-8,u07-3,,term,micrometer,Day 131. Read the supplied length equalities before choosing a unit.,planned,yes
 math-grade-8,u07-3,,term,megameter,Day 131. Read the supplied length equalities before choosing a unit.,planned,yes
 math-grade-8,u07-3,,term,scientific notation,Day 132. Use a positive coefficient at least one and below ten.,planned,yes
@@ -1347,7 +1347,7 @@ math-grade-8,u07-4,,case,E137 factor count on forty-three,Day 137. Reserve for i
 math-grade-8,u07-4,,case,E137 groups of forty-seven,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
 math-grade-8,u07-4,,case,E137 quotient of fifty-threes,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
 math-grade-8,u07-4,,case,E137 zero count on fifty-nine,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
-math-grade-8,u07-4,,case,E137 undefined seventh reciprocal,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
+math-grade-8,u07-4,,case,E137 forbidden input for a shifted seventh power,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
 math-grade-8,u07-4,,case,E137 reciprocal of nine fourteenths,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
 math-grade-8,u07-4,,case,E137 sign of negative eighteen squared,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
 math-grade-8,u07-4,,case,E137 pairs of eleven and twelve,Day 137. Reserve for independent work. Keep off earlier examples and cards.,planned,
@@ -1365,7 +1365,7 @@ math-grade-8,u08-1,,case,3(x − 2) = x + 8,Day 141. Equation retrieval. Expect 
 math-grade-8,u08-1,,case,4(x − 3) = 20,Day 138. Equation retrieval. Expect 8.,planned,
 math-grade-8,u08-1,,case,5(x − 4) = 3x + 18,Day 139. Equation retrieval. Expect 19.,planned,
 math-grade-8,u08-1,,case,Composite rectangle with a 2 by 3 corner,Day 138. Use for instruction or retrieval only.,planned,
-math-grade-8,u08-1,,case,E138 half-shaded seven-unit frame,"Day 138. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
+math-grade-8,u08-1,,case,E138 surviving triangular half of a tilted square,"Day 138. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-1,,case,E139 area 52.4,"Day 139. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-1,,case,E140 fractional radical and finite lookalike,"Day 140. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-1,,case,E141 misplaced tick for root fourteen,"Day 141. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
@@ -1550,15 +1550,15 @@ math-grade-8,u08-4,,case,Cylinder of volume 72π and height two,Day 152. Use for
 math-grade-8,u08-4,,case,E152 linked 216 and 512,"Day 152. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E153 pure repeat 18,"Day 153. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E154 gap between root twelve and pi,"Day 154. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
-math-grade-8,u08-4,,case,E155 two rounded hypotenuses,"Day 155. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
+math-grade-8,u08-4,,case,E155 scale three and a disputed rounded hypotenuse,"Day 155. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 6.32 display,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 arbitrary point expansion,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 area between squared endpoints,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
-math-grade-8,u08-4,,case,E157 changing legs and the central angle,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
+math-grade-8,u08-4,,case,E157 general area proof and isolated angle variant,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 cube 0.008,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 cube 729,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,"E157 distance from (-9,1) to (1,12)","Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
-math-grade-8,u08-4,,case,E157 height six above root 73,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
+math-grade-8,u08-4,,case,E157 recover box height from diagonals 5 and 13,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 missing leg under 29,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 prefix three repeating 90,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
 math-grade-8,u08-4,,case,E157 principal root 196,"Day 157. Reserve for independent evidence. See field 3 for the prompt, key and shape.",planned,
@@ -1632,3 +1632,4 @@ math-grade-8,u08-4,,term,similar,review of math-grade-8 u02-2 [similar]. planned
 math-grade-8,u08-4,,term,terminating decimal,review of math-grade-7 u04-2 [terminating decimal]. planned only.,planned,no
 math-grade-8,u08-4,,term,unit cube,review of math-grade-5 u01-1 day 2 [unit cube].,planned,no
 math-grade-8,u08-4,,term,volume,review of math-grade-5 u01-1 day 1 [volume].,planned,no
+math-grade-8,u04-3,,case,E69 cluster spans in tenths,Day 69. Reserve the dense group on a rising plot for the cluster retry.,planned,
