@@ -1487,3 +1487,174 @@ geometry,u07-3,,term,incircle,"review of geometry u07-2 [incircle], planned only
 geometry,u07-3,,term,incenter,"review of geometry u07-2 [incenter], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
 geometry,u07-3,,term,circumcenter,"review of geometry u07-2 [circumcenter], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
 geometry,u07-3,,term,cyclic quadrilateral,"review of geometry u07-2 [cyclic quadrilateral], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
+geometry,u08-1,,term,probability,"review of math-grade-7 s08 [probability], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,chance,"review of math-grade-7 s08 [chance], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,probability model,"review of math-grade-7 s08 [probability model], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,outcome,"review of math-grade-7 s08 [outcome], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,event,"review of math-grade-7 s08 [event], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,sample space,"review of math-grade-7 s08 [sample space], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,compound event,"review of math-grade-7 s08 [compound event], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,equally likely,"review of math-grade-7 s08 [equally likely], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,uniform,"review of math-grade-7 s08 [uniform], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,trial,"review of math-grade-7 s08 [trial], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,observed frequency,"review of math-grade-7 s08 [observed frequency], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,relative frequency,"review of math-grade-7 s08 [relative frequency], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,organized list,"review of math-grade-7 s08 [organized list], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,tree diagram,"review of math-grade-7 s08 [tree diagram], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,model,tree-diagram,"review of math-grade-7 s08 [tree-diagram], planned only. Day 144 rebuilds both stages. Day 146 links leaves to event fractions.",planned,
+geometry,u08-1,,case,Day 143 evidence: N2 fair A to D spinner followed by card one or two,"review of geometry u07-3 [Day 143 evidence: N2 fair A to D spinner followed by card one or two], planned only. Use only the existing diagnostic to choose the day 144 group.",planned,
+geometry,u08-1,,term,sector,"review of geometry u07-3 [sector], planned only. Day 144. Find a turn share from an angle.",planned,no
+geometry,u08-1,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Day 145. Fold endpoints together.",planned,no
+geometry,u08-1,,term,side-angle-side,"review of geometry u02-1 [side-angle-side], planned only. Day 146. Identify the angle between the known sides.",planned,no
+geometry,u08-1,,material,paper spinner,"review of geometry u05-1 [paper spinner], planned only. Day 144. Read the three equal sectors.",planned,
+geometry,u08-1,,term,subset,Day 144. Select outcomes of the space by a shared property.,planned,yes
+geometry,u08-1,,notation,P(event),Day 144. Read the chance of the named set of results.,planned,
+geometry,u08-1,,model,ordered outcome grid,Day 146. Match each row to a first branch and each entry to a path.,planned,
+geometry,u08-1,,routine,pair each first label with every allowed ending,Day 146. Audit a tree by rows of a list.,planned,
+geometry,u08-1,,routine,update the running share,Day 145. Carry forward both the hits and the trials.,planned,
+geometry,u08-1,,material,two-sided chance tokens,Days 144 and 145. Use paper alternatives and count the set back.,planned,
+geometry,u08-1,,material,opaque draw bag,Days 144 and 145. Use paper alternatives and count the set back.,planned,
+geometry,u08-1,,material,labeled category slips,Days 144 and 145. Use paper alternatives and count the set back.,planned,
+geometry,u08-1,,investigation,twenty paired coin tosses,Day 144. Pool ten trios and compare matches with a uniform model.,planned,
+geometry,u08-1,,investigation,repeated slip pairs with replacement,Day 145. Compare two batches and the cumulative tally.,planned,
+geometry,u08-1,,case,fair cube multiples of three in eleven of thirty rolls,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,U and V with an independent three-sector spin,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,120 degree turn share,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,matching ordered pairs with nine of twenty fallback,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,Day 144 evidence: nine-stop dial with seven hits in 162 pairs,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-1,,case,folding a 74 millimeter segment,Day 145. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,J through N slip matches and two further hypothetical batches,Day 145. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,Day 145 evidence: ten lights in 26 trials with five active keys of thirteen,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-1,,case,five hits in ten and an eleventh trial,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,included 46 degrees with sides thirteen and seventeen,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,W through Z with endings zero through two,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,north or south with five gates,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,Day 146 evidence: P Q R code with an extra ending after R,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-2,,term,two-way table,"review of algebra-i u03-1 [two-way table], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,relative frequency,"review of algebra-i u03-1 [relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,joint frequency,"review of algebra-i u03-1 [joint frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,marginal frequency,"review of algebra-i u03-1 [marginal frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,joint relative frequency,"review of algebra-i u03-1 [joint relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,marginal relative frequency,"review of algebra-i u03-1 [marginal relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,conditional relative frequency,"review of algebra-i u03-1 [conditional relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,association,"review of algebra-i u03-1 [association], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,categorical data,"review of algebra-i u03-1 [categorical data], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,cell,"review of algebra-i u03-1 [cell], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,margin,"review of algebra-i u03-1 [margin], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,row,"review of algebra-i u03-1 [row], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,column,"review of algebra-i u03-1 [column], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,model,two-way-table,"review of algebra-i u03-1 [two-way-table], planned only. Day 147. Connect margins to reference groups.",planned,
+geometry,u08-2,,routine,Cover outside the given group,"review of algebra-i u03-1 [Cover outside the given group], planned only. Day 147. Expose the eligible records before dividing.",planned,
+geometry,u08-2,,routine,"One tally per object, then audit the tray","review of math-grade-3 u01-1 [One tally per object, then audit the tray]. Day 147. Reconcile the four cells to the collection.",planned,
+geometry,u08-2,,term,perimeter,"review of geometry u06-4 [perimeter], planned only. Day 147. Recover side lengths from coordinates.",planned,no
+geometry,u08-2,,term,angle-angle,"review of geometry u03-2 [angle-angle], planned only. Day 148. Verify two corresponding angle pairs.",planned,no
+geometry,u08-2,,term,angle bisector,"review of geometry u01-1 [angle bisector], planned only. Day 149. Fold the rays together.",planned,no
+geometry,u08-2,,case,north or south with five gates,"review of geometry u08-1 [north or south with five gates], planned only. Day 147. Repair partial paths.",planned,
+geometry,u08-2,,term,subset,"review of geometry u08-1 [subset], planned only. Day 148. Select faces by a property.",planned,no
+geometry,u08-2,,term,conditional probability,Day 147. Name the chance within the group that remains.,planned,yes
+geometry,u08-2,,term,given,Day 147. Name the chance within the group that remains.,planned,yes
+geometry,u08-2,,term,union,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,intersection,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,complement,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,overlap,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,addition rule,Day 149. Subtract one shared weight. Disjoint sets have zero overlap.,planned,yes
+geometry,u08-2,,term,mutually exclusive,Day 149. Subtract one shared weight. Disjoint sets have zero overlap.,planned,yes
+geometry,u08-2,,term,and,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,term,or,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,term,not,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,term,double counting,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,notation,P(A or B) = P(A) + P(B) − P(A and B),Day 149. Count the shared region once.,planned,
+geometry,u08-2,,model,Venn diagram,Day 148. Use two loops inside a visible sample space.,planned,
+geometry,u08-2,,material,number cube,Day 147. Read six labeled faces or use a paper spinner.,planned,
+geometry,u08-2,,routine,pair the marks in the overlap,Day 149. Erase a single duplicate per shared result.,planned,
+geometry,u08-2,,case,opposite rectangle corners negative two three and five eight,Day 147. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,striped and plain triangles and circles with counts 3 6 5 6,Day 147. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,cube parity against a cut below four,Day 147. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,Day 147 evidence: 31 lanterns classified by position and tassels,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-2,,case,triangle angle sets 38 and 65 against 77 and 38,Day 148. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,even cube faces and faces above four,Day 148. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,odd numbers and multiples of three through ten,Day 148. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,Day 148 evidence: seven stamps with curls and dots,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-2,,case,folding a 94 degree angle,Day 149. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,decimal regions with weights 0.21 0.16 0.32 0.31,Day 149. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,disjoint cube faces below three and above five,Day 149. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,Day 149 evidence: 41 badge report with borders pins and seven shared,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,term,coordinate proof,"review of geometry u06-4 [coordinate proof], planned only. Day 150. Compare opposite diagonal midpoints.",planned,no
+geometry,u08-3,,term,midpoint,"review of geometry u06-4 [midpoint], planned only. Day 150. Compare opposite diagonal midpoints.",planned,no
+geometry,u08-3,,term,area,"review of geometry u06-4 [area], planned only. Day 152. Find a triangle base and altitude on the grid.",planned,no
+geometry,u08-3,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Days 151 and 155. Multiply segment lengths.",planned,no
+geometry,u08-3,,term,inscribed angle,"review of geometry u07-1 [inscribed angle], planned only. Day 153. Read the intercepted arc.",planned,no
+geometry,u08-3,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Day 154. Find a line of equal distances.",planned,no
+geometry,u08-3,,term,sector,"review of geometry u07-3 [sector], planned only. Day 157. Rebuild a fractional turn.",planned,no
+geometry,u08-3,,routine,Private correction and fresh retry,"review of geometry u07-3 [Private correction and fresh retry], planned only. Day 157. Separate revision from the unscored transfer.",planned,
+geometry,u08-3,,case,even cube faces and faces above four,"review of geometry u08-2 [even cube faces and faces above four], planned only. Day 150. Restore only the missing copy or remove an extra one.",planned,
+geometry,u08-3,,term,conditional probability,"review of geometry u08-2 [conditional probability], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,given,"review of geometry u08-2 [given], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,overlap,"review of geometry u08-2 [overlap], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,addition rule,"review of geometry u08-2 [addition rule], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,union,"review of geometry u08-2 [union], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,complement,"review of geometry u08-2 [complement], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,intersection,"review of geometry u08-2 [intersection], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,model,two-way-table,"review of geometry u08-2 [two-way-table], planned only. Day 151. Link to conditional notation. Compare with trees on day 154.",planned,
+geometry,u08-3,,routine,Cover outside the given group,"review of geometry u08-2 [Cover outside the given group], planned only. Days 151 to 154. Label the reference total.",planned,
+geometry,u08-3,,term,subset,"review of geometry u08-1 [subset], planned only. Day 155. Define which outcomes win.",planned,no
+geometry,u08-3,,model,tree-diagram,"review of math-grade-7 s08 [tree-diagram], planned only. Day 151. Attach conditional weights and multiply along a branch.",planned,
+geometry,u08-3,,term,independent events,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,dependent events,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,independence,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,joint probability,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,multiplication rule,Day 151. Read a branch in the group left by the first event.,planned,yes
+geometry,u08-3,,term,without replacement,Day 151. Read a branch in the group left by the first event.,planned,yes
+geometry,u08-3,,term,base rate,"Day 153. Use only invented, impersonal screening counts.",planned,yes
+geometry,u08-3,,term,false positive,"Day 153. Use only invented, impersonal screening counts.",planned,yes
+geometry,u08-3,,term,fair game,Day 155. Equal winning probabilities in a two-player game with no ties.,planned,yes
+geometry,u08-3,,term,empirical distribution,Days 150 to 154. Teacher language for counts and weights.,planned,no
+geometry,u08-3,,term,reference group,Days 150 to 154. Teacher language for counts and weights.,planned,no
+geometry,u08-3,,term,branch probability,Days 150 to 154. Teacher language for counts and weights.,planned,no
+geometry,u08-3,,notation,P(A and B) = P(A)P(B),Day 150. This equality characterizes independence.,planned,
+geometry,u08-3,,notation,P(A given B) = P(A and B)/P(B),Day 151. Require a positive denominator.,planned,
+geometry,u08-3,,notation,P(A)P(B given A) = P(B)P(A given B),Day 151. Recover the joint probability from either positive starting group.,planned,
+geometry,u08-3,,routine,reverse the restriction and label each factor,Day 151. Keep the joint set fixed.,planned,
+geometry,u08-3,,routine,compare a trial log with the model,Day 154. Keep a sample conclusion local.,planned,
+geometry,u08-3,,routine,four concurrent probability revision groups,Day 157. Repair one step and transfer alone.,planned,
+geometry,u08-3,,model,weighted path tree,Day 151. Sum weights when different paths have different chances.,planned,
+geometry,u08-3,,material,blank game cards,Day 154. Students label four equal cards in each trio.,planned,
+geometry,u08-3,,investigation,tall and low dot game,Day 154. Seven draws with replacement per trio. Compare table and tree.,planned,
+geometry,u08-3,,investigation,three-toss rule revision and validation,Day 155. Independent assessment only. Keep written feedback for day 156.,planned,
+geometry,u08-3,,case,diagonal midpoints meeting at two five,Day 150. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,cube parity with four thresholds,Day 150. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 150 evidence: long ridged tile inventory of 77,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,length 44 at three quarters,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,80 fictional plants with 18 observed,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,eight signs with five arrows and three striped,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,three triangle and two square counters without replacement,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,park hill lake routes with one fork,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 151 evidence: multiples of three and numbers above eight through fifteen,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,coordinate triangle with base nine and height six,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,high and low notes by round,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,shift opening counts 3 8 9 7,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,ink and pencil strokes 9 3 6 2,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 152 evidence: fast runs and chimes across 49 records,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,146 degree intercepted arc,Day 153. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,500 fictional records with 40 and 90 positive flags,Day 153. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 153 evidence: 1000 fictional records with 18 and 98 positive flags,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,horizontal segment from negative seven to three at height four,Day 154. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,seven draws per trio and fallback 17 13 11 29,Day 154. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 154 evidence: star landings on jumps and slides,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,length 39 at two thirds,Day 155. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,ten regions split seven to three or five apiece,Day 155. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,independent coin and three-sector spinner with two winning pairs,Day 155. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 155 evidence: E0a three ordered tosses first heads and all matching,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 155 evidence: E0b union rule and six trial fallback,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 155 evidence: coin game stopping immediately on tails,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E1a and E1b four red and two blue labeled discs,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E2 sun moon shape counts 8 16 12 24,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E3 clay and morning workshop choices,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E4a and E4b linked game and draw tests,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,135 degree sector fraction,Day 157. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,two starts four endings and missing path,Day 157. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,fourteen record margin repair,Day 157. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 157 evidence: even or below five on zero through ten,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 157 evidence: wrapped and stamped parcels with changed condition,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 157 evidence: five numbered keys and four numbered rings,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 157 evidence: 32 turns with thirteen left and sixteen scores,Invented for practice. Reserve for independent evidence.,planned,
