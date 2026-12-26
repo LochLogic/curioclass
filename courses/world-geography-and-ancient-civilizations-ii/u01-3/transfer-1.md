@@ -14,9 +14,9 @@ Invented for practice.
 
 Star • capital city    Dot • other town    Thick line • ridge    Thin line • stream flowing from west    Ovals • lakes
 
-Correct the assigned reading. Locate the capital from the ridge or by coordinates. Other options include town category, town direction and distance from the capital, or stream outlet.
+Make only the reading your teacher assigns. Choices are the capital’s place from the ridge, its coordinates, the town’s category, the town’s direction and distance from the capital, or the stream’s outlet.
 
-Support your correction with a clue.
+Support your answer with a clue.
 
 .................................................................
 
