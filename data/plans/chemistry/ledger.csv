@@ -1037,3 +1037,98 @@ chemistry,u06-3,,case,light onset and a partial opening diagram,Day 87 evidence 
 chemistry,u06-3,,case,collector shortfall with continuing events,Day 87 inventory recheck.,planned,
 chemistry,u06-3,,case,catalyst shipping deadline and revised contract,Day 87 design recheck.,planned,
 chemistry,u06-3,,case,matched cooling losses and a new covering comparison,Unit 7 readiness only.,planned,
+chemistry,u07-1,,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 u05-2 day 107. Use a measurable gain.,planned,no
+chemistry,u07-1,,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107. Hold cost and safety limits.,planned,no
+chemistry,u07-1,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21. Weigh reliable delivery against cost.,planned,no
+chemistry,u07-1,,term,criteria,review of biology unit 9 (criteria). planned only. Supply the numerical and social tests here.,planned,no
+chemistry,u07-1,,term,reliability,review of biology unit 9 (reliability). planned only. Ask whether the service can be counted on.,planned,no
+chemistry,u07-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57. Trace the box edge.,planned,no
+chemistry,u07-1,,term,system: parts studied together,review of science-grade-6 u02-1 day 20. Include the selected load.,planned,no
+chemistry,u07-1,,term,surroundings,review of science-grade-5 u02-1 day 19. Name receivers outside the box.,planned,no
+chemistry,u07-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25. Use paired warming records.,planned,no
+chemistry,u07-1,,term,input: energy supplied to a sample,review of science-grade-6 u02-5 day 42. Specify incident energy at the chosen boundary.,planned,no
+chemistry,u07-1,,term,output,review of chemistry u05-3. planned only. Define useful delivery to water here.,planned,yes
+chemistry,u07-1,,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-7 u02-1 day 24. Compare a fixed material.,planned,no
+chemistry,u07-1,,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25. Use water mass in grams.,planned,no
+chemistry,u07-1,,term,joule: the unit of energy,review of science-grade-8 u01-3 day 12. Label total energy.,planned,no
+chemistry,u07-1,,term,specific heat,review of chemistry u05-2. planned only. Supply energy per gram per degree here.,planned,yes
+chemistry,u07-1,,term,energy conservation,review of chemistry u05-3. planned only. Track every destination on the new sketch.,planned,no
+chemistry,u07-1,,term,insulator: a material that slows energy transfer; it never makes cold,review of science-grade-6 u02-6 day 46. Rebuild the covering comparison.,planned,no
+chemistry,u07-1,,term,insulation,review of chemistry u06-3. planned only. Repair both readiness ideas on day 89.,planned,no
+chemistry,u07-1,,term,reflect: light bounces off a surface,review of science-grade-6 u03-7 day 85. Follow redirected light.,planned,no
+chemistry,u07-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10. Distinguish the receiver from foil.,planned,no
+chemistry,u07-1,,term,convection: moving air or water carries energy,review of science-grade-6 u02-6 day 46. Connect covering and reduced air exchange.,planned,no
+chemistry,u07-1,,term,generator: a device converting motion energy to electrical energy,review of science-grade-4 u02-2 day 23. Review the direction only.,planned,no
+chemistry,u07-1,,term,efficiency,review of chemistry unit 5 (efficiency). planned only. Define the useful fraction locally.,planned,yes
+chemistry,u07-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Read supplied ranges.,planned,no
+chemistry,u07-1,,term,sub-problem,A smaller job within a need that can be tested.,planned,yes
+chemistry,u07-1,,term,energy conversion,Energy changes form.,planned,yes
+chemistry,u07-1,,term,feasible,Meeting every mandatory limit.,planned,yes
+chemistry,u07-1,,term,storage,Keeping energy for later use.,planned,yes
+chemistry,u07-1,,notation,water gain = mass times specific heat times temperature rise,Cancel g and degrees Celsius to obtain J. Use water at approximately 4.18 J per gram per degree Celsius.,planned,
+chemistry,u07-1,,model,energy-transfer,review of chemistry u05-1. planned only. Supply the steam conversion and box paths.,planned,
+chemistry,u07-1,,model,system-model,review of chemistry u05-3. planned only. Redraw the system and destinations for this load.,planned,
+chemistry,u07-1,,model,design-cycle,review of chemistry u06-3. planned only. State all stages for the new heating need.,planned,
+chemistry,u07-1,,model,personal and class solar box energy paths,Draw the boundary on day 88 and add quantities on day 91.,planned,
+chemistry,u07-1,,routine,question board,review of chemistry u06-1. planned only. Provide a new board with observations and open questions.,planned,
+chemistry,u07-1,,routine,"estimate, cancel units and check the surviving label",review of chemistry u04-2. planned only. Model the full water calculation.,planned,
+chemistry,u07-1,,routine,screen hard limits before ranking benefits,review of chemistry u06-3. planned only. Give a complete set of local priorities.,planned,
+chemistry,u07-1,,routine,test each connection between heating jobs,"Connect capture, transfer, insulation and measurement.",planned,
+chemistry,u07-1,,case,ammonia eligibility strips,review of chemistry u06-3. planned only. Supply the earlier factory limits as a reminder only.,planned,
+chemistry,u07-1,,case,matched cooling losses and a new covering comparison,review of chemistry u06-3. planned only. Readiness returns only. Replace missing records with drawings.,planned,
+chemistry,u07-1,,case,unequal solar box cheese and open water recordings,Unit anchor or invented frames. No food handling.,planned,
+chemistry,u07-1,,case,"warm block and bench, warm plate and shelf, cooling tray",Boundary and direction reminders.,planned,
+chemistry,u07-1,,case,steam engine thermal to motion conversion,World History II reminder only.,planned,
+chemistry,u07-1,,case,public water system with a stalled pump,Teaching only. Trace the supply network.,planned,
+chemistry,u07-1,,case,"rim, seat, lining and probe depth bench records",Day 90 component comparisons under twelve credits.,planned,
+chemistry,u07-1,,case,cold basin warming on a pad and a loose support,Day 91 screen and boundary review.,planned,
+chemistry,u07-1,,case,"125 g worked gain, 50 g missing rise and 75 g unit audit",Day 91 teaching only.,planned,
+chemistry,u07-1,,case,two reading pages lit from a separate hand crank and belt,E88 only. Use two remote heads and a shared housing.,planned,
+chemistry,u07-1,,case,ice carrier with a time limit and protected edges,E89 only.,planned,
+chemistry,u07-1,,case,wind comparison and smooth or sharp covered heaters,E90 only.,planned,
+chemistry,u07-1,,case,80 g and 160 g water loads with opposing rise ranking,E91 only.,planned,
+chemistry,u07-1,,investigation,one cover change with fixed incident energy,Day 90 paper prediction and reveal.,planned,
+chemistry,u07-2,,term,"prototype: a first working version of a design, built to test",review of science-grade-7 u02-3 day 34. Use a real box.,planned,no
+chemistry,u07-2,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8. Hold footprint and exposure.,planned,no
+chemistry,u07-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Use the bare comparison cup.,planned,no
+chemistry,u07-2,,term,trial: one test under stated conditions,review of science-grade-6 u05-2 day 121. Separate successive readings from a restart.,planned,no
+chemistry,u07-2,,term,refine: make a change intended to improve a design,review of science-grade-5 u05-4 day 99. Physically alter one feature.,planned,no
+chemistry,u07-2,,term,retest: repeat the test under comparable conditions after a change,review of science-grade-6 u05-3 day 126. Compare documented input windows.,planned,no
+chemistry,u07-2,,term,iterate,review of science-grade-7 unit 2 (iterate). planned only. Supply the meaning locally with the second build.,planned,yes
+chemistry,u07-2,,term,resolution,review of chemistry u05-2. planned only. Give each instrument step.,planned,no
+chemistry,u07-2,,term,independent trial,review of chemistry u06-1. planned only. Show a fresh start.,planned,no
+chemistry,u07-2,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key",review of science-grade-6 u02-1 day 19. Align elapsed time on offset windows.,planned,
+chemistry,u07-2,,model,solar box path revised with unmeasured destinations,Use the day 93 log and revise again after retest.,planned,
+chemistry,u07-2,,routine,personal records from rotating reading jobs,review of chemistry u05-2. planned only. Give the full job rotation.,planned,
+chemistry,u07-2,,routine,"plan table with one change, controls and repeated trials",review of chemistry u06-1. planned only. Supply the match and restart tests.,planned,
+chemistry,u07-2,,routine,retain failed readings separately from invented fallback records,review of chemistry u06-1. planned only. Keep the actual observations unchanged.,planned,
+chemistry,u07-2,,routine,individual plan and investigation revision from private advice,review of chemistry u05-2. planned only. Return dated feedback before modification.,planned,
+chemistry,u07-2,,routine,alternating device and control readings on one probe,Test stability in the available minute before using this schedule.,planned,
+chemistry,u07-2,,routine,initial the physical joint and preserve the original sketch,Require a personal construction decision.,planned,
+chemistry,u07-2,,investigation,build a solar water box and test it against a bare cup,Days 92 and 93. Six supervised trays.,planned,
+chemistry,u07-2,,investigation,refine one subsystem and retest at matched input,Days 95 and 96. Keep the incident area fixed.,planned,
+chemistry,u07-2,,material,recycled box with a low fixed foil lining and vented clear wrap,First joint construction as a solar collector.,planned,
+chemistry,u07-2,,case,mass strips and a tilted support,Day 92 and 93 repairs on paper.,planned,
+chemistry,u07-2,,case,paired ten-minute warming traces with 14000 J nominal input,Invented fallback only. Hold the revision until day 96.,planned,
+chemistry,u07-2,,case,"warm vessel and support, two stands, cloud over a timed test","Daily boundary, variable and exposure prompts.",planned,
+chemistry,u07-2,,case,"sleeve, pad and both with an unchanged baseline",Isolate the cause on day 96 and revisit on day 99.,planned,
+chemistry,u07-2,,case,trapped cup under sagging film,E92 only.,planned,
+chemistry,u07-2,,case,paired gains from a common 21 degree start,E93 only.,planned,
+chemistry,u07-2,,case,box and water with 5000 J entering and two measured gains,E94 only.,planned,
+chemistry,u07-2,,case,disputed seal effect after a reflector change,E95 only.,planned,
+chemistry,u07-2,,case,increase from 1200 J to 1800 J on doubled input,E96 only.,planned,
+chemistry,u07-3,,routine,personal evidence selection and revision,review of chemistry u06-3. planned only. Provide a fresh sequence for dated evidence.,planned,
+chemistry,u07-3,,routine,score earlier evidence before returning unscored transfer drafts,review of chemistry u06-3. planned only. Score each component once.,planned,
+chemistry,u07-3,,routine,four repair routes with a private parallel test,review of chemistry u06-3. planned only. Assign one error and issue a new case.,planned,
+chemistry,u07-3,,routine,compare a prediction with a new record,review of chemistry u05-3. planned only. State the predicted range locally.,planned,
+chemistry,u07-3,,model,consensus solar heating account and linked criteria,Reconcile water gain and other destinations with the tested change.,planned,
+chemistry,u07-3,,case,over-budget factory proposal and shaded collector,Day 97 retrieval and link check.,planned,
+chemistry,u07-3,,case,greenhouse with collection and delivery in separate intervals,E97 only.,planned,
+chemistry,u07-3,,case,community garden wind backup with a guarded drive and evening signal,Day 98 only. Two independent sheets for one assembly record.,planned,
+chemistry,u07-3,,case,reading outside the 29 to 31 prediction,Day 99 retrieval.,planned,
+chemistry,u07-3,,case,"wheel and brake, shiny lining, water portions, disconnected hose and glare screen",Day 99 repair examples.,planned,
+chemistry,u07-3,,case,polished vane and strip after darkness,Parallel paths only.,planned,
+chemistry,u07-3,,case,wash tank with triple the water and missing input,Parallel quantities only.,planned,
+chemistry,u07-3,,case,packets wider than a chute,Parallel connections only.,planned,
+chemistry,u07-3,,case,drying rack without locking feet,Parallel protection only.,planned,
+chemistry,u07-3,,case,feed reset with fixed replacement rollers,Parallel attribution only.,planned,
