@@ -61,4 +61,10 @@ Trace the path. Mark the pond. Check this claim against the map.
 
 “The gate is by the fountain.”
 
-Circle the title and maker.
+Draw the path on scrap for a visitor. Name three places.
+
+Write where the gate is.
+
+________________________________________________
+
+Circle the title and maker. Copy them under your sentence.

@@ -12,17 +12,17 @@ Made up for practice. Work on one job in each round.
 ## Park round
 
 1. Try park path and park trail. Which word changes?
-2. Match each try to a result. Point to another place to look.
+2. Match each try to a result. Name another place.
 3. Follow 912 on the library map.
 4. Check the gate's location inside Park Paths. Find the credit.
 
-**If you chose a page for its looks**, open your notebook and source sheet. Cover the decoration. Point to a detail on the page you credited. Tell your partner how it supports your answer. If it does not, find a passage that helps and give it credit. Revise beside your first answer.
+**If you chose a page for its looks**, use your notebook and source sheet instead. Cover the decoration. Show your partner how a detail supports your answer. If none does, find a passage that helps and credit it.
 
 ## Safety round
 
 1. An upsetting box covers the list. Play both roles.
 2. A page asks for a place. Show your move.
-3. Compare the word pieces or put the lock where it belongs.
+3. Compare the word pieces or place the lock.
 4. Clear a desk and switch readers.
 
 ## Garden round
@@ -33,13 +33,11 @@ Gate ⟶ Flower bed
 
 Topic words • garden, trail    Shelf label • 712
 
-Match every search word to a topic word in one entry. Singular and plural count. No match means nothing came back.
+Every search word must match a topic word. No match means nothing came back.
 
-Try garden path and garden trail.
+Try garden path and garden trail. Do your same search job alone. For job 4, point to the destination and maker.
 
-Do your search job alone. Circle the change or mark the hit. Find another resource or trace the label. Point to the destination or maker.
-
-For safety, act out your scene with the sign. A scary page, a photo box or a lock covers it. For a password choice, point to the harder one to guess, red or kitebeancupdrum. For turns, show a switch at the sign. Explain why.
+For safety, act out your scene with the sign. A scary page, a photo box or a lock covers it. Or choose the harder one to guess, red or kitebeancupdrum. Or switch readers. Explain why.
 
 **My garden record**
 
@@ -61,6 +59,6 @@ Safety move and reason
 
 Fold back. Check after your turn.
 
-Did your new word keep the meaning? Can you show both results? Did you follow the label? Does the map support your claim? Can someone find the maker?
+Same meaning? Both results? Right area? Does the map support your claim? Is the maker named?
 
-Who helped? What stayed private? Which words made guessing harder? Was the device steady when the next turn began?
+Who helped? What stayed private? Which choice was longer? Was the device steady?
