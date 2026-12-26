@@ -29,31 +29,31 @@ Wrong: Delete Ben keeps earlier drafts. (O).
 
 ## s01-P14-2
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanza 6; the sound cards in the entries
 
-Prompt: Replace things in the sign model with a more precise noun.
+Prompt: The last sign in January 17 uses the word things. Replace things with a more precise noun that fits this display.
 
-Answer: A context-fitting precise phrase, such as poem cards or display materials, replaces things.
+Answer: A precise noun that fits the display, such as sounds, poems or poem cards, replaces things.
 
-Look for: accurate selection, location or isolated repair | no full held response model
+Look for: A precise noun that fits the display, such as sounds, poems or poem cards, replaces things.
 
-Samples: poem cards | stuff
+Samples: Here are sounds we noticed. | Here are stuff we noticed.
 
-Wrong: stuff (Q).
+Wrong: Here are stuff we noticed. (Q).
 
 ## s01-P15-1
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanzas 6 and 7
 
-Prompt: Choose a related sign ending: Help visitors read. Or: My lunch is cold.
+Prompt: An explanation is about January 17. Choose its related ending: These words let visitors choose. Or: This space lets Ben turn.
 
-Answer: Help visitors read returns to visitor access; lunch is unrelated.
+Answer: These words let visitors choose. It returns to the sign. The turning space belongs to January 13.
 
-Look for: accurate selection, location or isolated repair | no full held response model
+Look for: These words let visitors choose. It returns to the sign. The turning space belongs to January 13.
 
-Samples: Help visitors read. | My lunch is cold.
+Samples: These words let visitors choose. | This space lets Ben turn.
 
-Wrong: My lunch is cold. (R).
+Wrong: This space lets Ben turn. (R).
 
 ## s01-P15-2
 
@@ -71,31 +71,36 @@ Wrong: total disappearance of grief (O).
 
 ## s01-P16-1
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanzas 2 and 5
 
-Prompt: Find the misplaced detail: poem-card cover; sign instructions; lunch temperature.
+Prompt: Notes to explain the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
+Check the entry. Find the misplaced detail.
 
-Answer: Lunch temperature is unrelated to the visitor-sign purpose.
+Answer: The bowl Dad moves. It belongs to January 13, not to the ideas for the sign.
 
-Look for: accurate selection, location or isolated repair | no full held response model
+Look for: The bowl Dad moves. It belongs to January 13, not to the ideas for the sign.
 
-Samples: lunch temperature | sign instructions
+Samples: the bowl Dad moves | Mina's question
 
-Wrong: sign instructions (N).
+Wrong: Mina's question (N).
 
 ## s01-P16-2
 
-Text: g4-u1-01; March 4: three pages and process order; supplied folder labels
+Text: g4-u1-01; January 17, stanzas 2 to 5
 
-Prompt: Order these folder labels: revision; plan; feedback; draft.
+Prompt: Match these January 17 pieces to plan, draft, feedback and revision. Then put them in order.
+Mina's question instead of steps.
+Leila's drawing of three steps.
+It sounded like homework.
+Ben's four-step invitation.
 
-Answer: Plan, draft, feedback, revision.
+Answer: Plan: Leila's drawing. Draft: Ben's four-step invitation. Feedback: it sounded like homework. Revision: Mina's question.
 
-Look for: accurate selection, location or isolated repair | no full held response model
+Look for: Find each piece in the entry. | The drawing comes first. | The invitation is read aloud and sounds like homework. | Mina's question is tried next, to answer that note.
 
-Samples: plan, draft, feedback, revision | revision, plan, draft, feedback
+Samples: plan, Leila's drawing; draft, Ben's invitation; feedback, sounded like homework; revision, Mina's question | revision, Ben's invitation; draft, Mina's question
 
-Wrong: revision, plan, draft, feedback (S).
+Wrong: revision, Ben's invitation; draft, Mina's question (S).
 
 ## s01-P14-probe-paper
 
@@ -105,7 +110,7 @@ Prompt: Mark familiar parts in returning and carefully.
 
 Answer: re-turn-ing; care-ful-ly. Base turn/care, prefix re- and suffixes ing/ful/ly.
 
-Look for: five-minute paper probe within ten Word work minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech
+Look for: five-minute paper probe in the last five Independent reading minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech | Shape: Mark parts of two unseen words.
 
 Samples: re / turn / ing; care / ful / ly | care / ful / y
 
@@ -115,11 +120,11 @@ Wrong: care / ful / y (AL).
 
 Text: Self-contained task; original probe sentence: After returning, I placed the torn page carefully beside my notebook.
 
-Prompt: Read returning and carefully alone and in the printed sentence.
+Prompt: Read each word alone. Now read the sentence.
 
 Answer: Read every letter and familiar part, preserving returning and carefully; then confirm meaning in the printed sentence.
 
-Look for: five-minute paper probe within ten Word work minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech
+Look for: five-minute paper probe in the last five Independent reading minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech | Shape: Read fresh words alone and in context.
 
 Samples: Observer: both whole words decoded fully alone and in the sentence. | Says caring for carefully without reading every part.
 
@@ -129,16 +134,15 @@ Wrong: Says caring for carefully without reading every part. (H).
 
 Text: g4-u1-01; February 3: The rehearsal, taught day 11
 
-Prompt: February 3: Visitors ask questions; Ben practices with Dad; Tansy sleeps.
-Select two connected actions.
+Prompt: In February 3, Ben feels unprepared. Which setback and later action show this?
 
-Answer: Visitors ask questions; Ben practices with Dad to prepare for real questions.
+Answer: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order.
 
-Look for: Visitors ask questions; Ben practices with Dad to prepare for real questions.
+Look for: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order.
 
-Samples: Visitors ask questions; Ben practices with Dad to prepare for real questions. | Visitors ask questions; Tansy sleeps.
+Samples: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order. | Ben is always lazy, so he never practices.
 
-Wrong: Visitors ask questions; Tansy sleeps. (D).
+Wrong: Ben is always lazy, so he never practices. (D).
 
 ## s01-P14-4
 
@@ -170,15 +174,17 @@ Wrong: Supported: happiness explains every choice. (A).
 
 ## s01-K14-1
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanza 1
 
-Prompt: Visitors or cooks; explain or entertain; paragraph or recipe.
-Choose the sign explanation's reader, purpose and form.
+Prompt: Read January 17. Choose the reader, purpose and form for an explanation of the sign.
+Reader: neighboring class or older poets.
+Purpose: explain or entertain.
+Form: paragraph or recipe.
 
-Answer: Visitors; explain display use; informative paragraph.
+Answer: Neighboring class; explain how the sign helps; informative paragraph.
 
-Look for: Visitors; explain display use; informative paragraph.
+Look for: Neighboring class; explain how the sign helps; informative paragraph.
 
-Samples: Visitors; explain display use; informative paragraph. | Cooks; entertain; recipe.
+Samples: Neighboring class; explain; paragraph. | Older poets; entertain; recipe.
 
-Wrong: Cooks; entertain; recipe. (x).
+Wrong: Older poets; entertain; recipe. (x).

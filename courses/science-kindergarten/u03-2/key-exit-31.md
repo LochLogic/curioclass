@@ -13,7 +13,7 @@ Teacher only. Keep this page apart from the [picture sets](cards-check-mid.md). 
 
 ## Day 31
 
-- **X31a** asks: Invented for practice, not scored. Pip pushes a toy truck gently, then harder. Two picture pairs: pair one is the same truck both times from the same line, pair two is a different truck for the harder push. Touch the pair that tests how hard.
+- **X31a** asks: Invented for practice, not scored. Pip pushes a toy truck gently, then harder. Two picture pairs. Look at the truck and the start line in each pair. Touch the pair that tests how hard.
   - Answer: Pair one: the same truck, the same line, only the push changed.
   - Wrong: Touches pair two because a bigger truck is stronger. (error A, changes the object while testing how hard)
 - **X31b** asks: Invented for practice, not scored. A friend says afternoons are always warmer than mornings. Three days show afternoon marks: cooler, cooler, warmer. Touch a day that does not fit the friend's idea.

@@ -4,7 +4,6 @@ s01-X1b,Crosses out the reversed equation.,,,I,Rejects a total on the left despi
 s01-X2a,Rejects the addition with the total on the left.,,,I,The child explains that an answer must come last.
 s01-X2b,6 - 6 = 6,6,6,J,The removed group is counted as the part that remains.
 s01-X3,Crosses out the reversed sum.,,,I,The child rejects 19 on the left of the addition equation.
-s01-X3,16,16,16,J,The part subtracted is also given as the remaining part.
 s01-X4,Count all the dots.,,,B,The chosen route starts a new count instead of using the fact.
 s01-X4,Count five numbers with 14 first.,,,A,The starting amount is counted as one of the advances.
 s01-X5,42,14+16+13-1,42,A,Counts the held subtotal as the first of the thirteen advances.
@@ -57,16 +56,11 @@ s01-S2,20,6+14,20,F,Combines the start and the already enlarged result.
 s01-S3,18,13+5,18,F,Adds the change to the ending group.
 s01-S4,23,17+6,23,F,Adds removed counters to the starting group.
 s01-S5,31,19+12,31,F,Joins the starting and remaining groups.
-s01-S6,7,11-4,7,F,Treats the remaining quantity as the starting amount and subtracts from it.
-s01-S7,4,7-3,4,F,Finds the difference between two parts instead of their whole.
 s01-S9,4 red and 6 blue.,,,G,Accepts a split without rejoining to check against nine.
-s01-S10a,26,16+10,26,E,Adds the two counts instead of comparing them.
-s01-S10b,26,16+10,26,E,Treats the second direction as a combined total.
 s01-S11a,3,8-5,3,H,Chooses subtraction solely from the word fewer.
 s01-S11b,Noor’s tape is drawn longer.,,,K,The extra is assigned to the wrong person.
 s01-S11c,8 - 5 = □,,,H,Uses fewer as the operation cue even when finding the larger quantity.
 s01-S11d,Fewer means I subtract.,,,H,Uses the comparison word without connecting it to the relative lengths.
-s01-S12,22,18+4,22,H,Takes more as an instruction to add while finding the smaller owner.
 s01-S13,9,12-3,9,K,Assigns the smaller quantity to Lian and subtracts.
 s01-S14,26,20+6,26,F,Combines given counts without locating the smaller amount.
 s01-R1,Leaves out equations with the total alone on the left.,,,I,Rejects reversed addition equality.
@@ -76,7 +70,7 @@ s01-P3-equation,10 + 12 = □,,,F,Adds two given amounts without locating the mi
 s01-P11-parts,12 and 3.,,,G,The two groups are accepted without verifying the fixed whole.
 s01-P13-labels,Puts the square on the entire longer tape.,,,F,The child assigns the unknown to a given quantity.
 s01-P15-parts,8 and 3.,,,G,Accepts eleven pieces as all twelve without checking the joined whole.
-s01-X1a,Uncovers both dots to count both from one.,,,B,Shows where to practice deriving a nearby fact; record that the flap was lifted.
+s01-X1a,Uncovers both dots to count both from one.,,,B,Shows where to practice deriving a nearby fact. Write B on the slip.
 s01-S8,27,19+8,27,F,Adds a part to its whole as if the two groups were separate.
 s02-X20,159,98+61,159,D,Adds the covered holes to the whole.
 s02-X20,37 because I subtracted,,,H,Names a procedure without linking it to tens or ones.
@@ -201,7 +195,7 @@ s03-S12,42 cm from counting the start line,57-16+1,42,C,Counts the line at 57 as
 s03-S13,59 cm,41+18,59,L,Reports the first result as the final length.
 s03-D-length,29 + 12 = □,,,K,Puts the unknown at the total instead of the difference.
 s03-L-story,Draws the parts side by side and marks the gap.,,,G,Models a join as a comparison.
-s03-D-story,Brackets the full longer track.,,,H,Marks the whole longer track instead of the extra length.
+s03-D-story,Colors or brackets the whole long track.,,,H,Marks the whole longer track instead of the extra length.
 s03-F-L,53 cm,37+26-10,53,M,Drops the newly composed ten.
 s03-R39a,Gapped row,,,A,Ignores the uncovered sections.
 s03-R39c,34 units,,,H,Uses the longer whole.
@@ -319,11 +313,11 @@ s05-O,Writes > because nine tens exceed zero tens.,,,E,The response shows the na
 s05-O,"Names 491 smaller, then writes >.",,,F,Correct amount judgment with a reversed sign.
 s05-O-place,Marks the tens as deciding.,,,E,Looks past the unequal hundreds.
 s05-O-b,Names 641 larger but writes <.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-b-place,Marks the ones as deciding.,,,,Looks past the first differing place.
+s05-O-b-place,Marks the ones as deciding.,,,O,Looks past the first differing place.
 s05-O-c,Names 739 larger but writes >.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-c-place,Marks the hundreds as deciding.,,,,Marks a tied place as the one that decides.
-s05-O-d,Writes > in the sign box.,,,,Misses that every place ties.
-s05-O-d-place,Marks only the hundreds as matching.,,,,Stops before checking every place.
+s05-O-c-place,Marks the hundreds as deciding.,,,O,Marks a tied place as the one that decides.
+s05-O-d,Writes > in the sign box.,,,O,Misses that every place ties.
+s05-O-d-place,Marks only the hundreds as matching.,,,O,Stops before checking every place.
 s05-O-first,Pins it at 440.,,,M,Counts 400 as the first space.
 s05-O-middle,Pins it at 510.,,,M,Counts 400 as the first space.
 s05-O-last,Pins it at 570.,,,M,Counts 400 as the first space.
@@ -524,7 +518,7 @@ s08-X139b,Maps two addends to the same complete panel.,,,D,Assign here only if t
 s08-X140,10 from the two dimensions.,5+5,10,C,Counts row and column dimensions.
 s08-X140,50 after combining both directional totals.,25+25,50,D,Counts each dot twice.
 s08-X140b,Links two addends to the same full row.,,,D,Code here only if the first response did not already show the same double count.
-s08-X141,Draws a wider last column and calls its cells matching squares.,,,E,Changes tile size.
+s08-X141,Draws extra lines through one row and calls all the pieces matching squares.,,,E,Changes tile size.
 s08-X141,Marks only the outside squares as covering the panel.,,,F,Omits the middle.
 s08-X142,A wider middle column.,,,E,Changes the reference width.
 s08-X142b,8 on a complete partition after counting only the rim.,3+3+1+1,8,F,Leaves out the center.
@@ -567,11 +561,11 @@ s09-X154,816,579+247-10,816,F,Accept any drawn decomposition that accounts for a
 s09-X154b,31,(6-3)*10+(9-8),31,G,Any correct independent strategy works. Mark support separately.
 s09-X155,74,58+26-10,74,F,Take the first answer while the second panel is covered. Credit any independent route.
 s09-X156c,109,71+38,109,B,Accept a sound drawing or equation. Record a repeated misread only once.
-s09-X156d,Cross it out because that is the rule,,,L,Credit a marked link from a ten to ten ones or another valid equality reason.
+s09-X156d,Cross it out because that is the rule,,,L,Look for the opened ten. Credit a marked link from a ten to ten ones or another valid equality reason. Repeating the two labels as equal gives no reason yet.
 s09-X157b,From 0 to 19,,,M,"Credit the correct start, direction and end. Read the line left to right."
 s09-X158b,44 low notes,33+11,44,B,"Accept an equivalent open equation. If the selection was wrong, note an equation consistent with their tape separately."
 s09-X158d,22 notes in all,33-11,22,A,Use the counts in the child’s own drawing. A stop after the first step is recorded once.
-s09-X159,Asks how many remain,,,O,Accept any single-actor classroom scene with an answerable start question. Record neutral dictation as support.
+s09-X159,Asks how many remain,,,O,"Accept any scene and any number of people. The story takes 19 away, leaves 36 and asks for the start. Record neutral dictation as support."
 s09-X159b,17 first,36-19,17,B,Accept any coherent drawing showing the whole. Note a drawing consistent with the child’s own story separately if the story misplaced the unknown.
 s09-X160,26 tiles,35-9,26,A,Credit the requested removal. Count an intermediate-value substitution only once.
 s09-X160b,"44 before the addition, then 4 removed",48-(35+9),4,B,Accept valid forward or backward marks for both actions. Assess the two relationships separately from a carried arithmetic slip.
@@ -705,7 +699,6 @@ s01-P15-3,1,7-6,1,F,Subtracts the givens without locating the start.
 s01-W17a,10,2+9-1,10,A,Counts the held 9 as the first advance.
 s01-W17b,6,6,6,J,Gives the 6 taken away as what is left.
 s01-P17-1,5,9-4,5,H,"Subtracts because of the word fewer, though Bex is the larger."
-s01-P17-2,2,6-4,2,K,"Gives Dot the extra, making Dot larger."
 s01-P17-3,28,22+16-10,28,x,Leaves out one ten.
 s01-P17-4,38,35+13-10,38,x,Leaves out one ten.
 s01-P17-5,13,7+7-1,13,A,Counts the held 7 as the first advance.
@@ -715,6 +708,129 @@ s01-W18a,10,3+8-1,10,A,Counts the held 8 as the first advance.
 s01-W18b,10,10,10,J,Gives the 10 taken away as what is left.
 s01-W19a,14,6+9-1,14,A,Counts the held 9 as the first advance.
 s01-W19b,6,6,6,J,Gives the 6 taken away as what is left.
+s01-P1-17,9,9+1-1,9,A,Says nine: the held 9 is counted as the one new count.
+s01-P1-18,2,2,2,J,Gives the 2 taken away as what is left.
+s01-P1-19,9,5+5-1,9,A,"Says five, six, seven, eight, nine: the held 5 is counted as a step."
+s01-P1-21,7,6+2-1,7,A,"Says six, seven: the held 6 is counted as the first advance."
+s01-P1-23,5,3+3-1,5,A,Counts the held 3 as the first advance.
+s01-P1-24,9,8+2-1,9,A,"Says eight, nine: the held 8 is counted as a step."
+s01-P1-25,10,9+2-1,10,A,"Says nine, ten: the held 9 is counted as a step."
+s01-P1-26,4,6-3+1,4,A,"Counts back six, five, four: the start is counted as a step."
+s01-P2-8,4,4,4,J,Gives the 4 taken away as what is left.
+s01-P2-9,11,7+4,11,I,Adds both numbers because the total comes first.
+s01-P2-4,2,2,2,J,Gives the 2 taken away as what is left.
+s01-P2-5,1,1,1,J,Gives the 1 taken away as what is left.
+s01-P2-6,14,8+6,14,I,Adds both numbers because the total comes first.
+s01-P2-7,16,9+7,16,I,Adds both numbers because the total comes first.
+s01-P3-6,27,10+17,27,F,Adds the given numbers without finding the change.
+s01-P3-7,10,10,10,J,Writes the part that stays as the part taken away.
+s01-P3-8,16,12+4,16,F,Adds the given numbers without finding the missing part.
+s01-P3-9,27,18+9,27,F,Adds the given numbers without finding the change.
+s01-P3-10,16,11+5,16,F,Adds the given numbers without finding the missing part.
+s01-P4-8,6,3+4-1,6,A,Counts the held 3 as the first advance.
+s01-P4-9,14,7+7,14,B,Uses the double 7 + 7 without the one more.
+s01-P4-13,17,9+9-1,17,A,Counts on from the held 9 and counts it as a step.
+s01-P4-15,11,8+4-1,11,A,"Says eight, nine, ten, eleven: the held 8 is counted as a step."
+s01-P5-5,46,32+15-1,46,A,Counts on from 32 and counts it as the first step.
+s01-P5-6,38,28+11-1,38,A,Counts on from 28 and counts it as the first step.
+s01-P5-7,312,312,312,G,Writes 3 tens and 12 ones as 312 without making a new ten.
+s01-P5-8,218,218,218,G,Writes 2 tens and 18 ones as 218 without making a new ten.
+s01-P6-13,46,33+14-1,46,A,Counts on from 33 and counts it as the first step.
+s01-P6-14,311,311,311,G,Writes 3 tens and 11 ones as 311 without making a new ten.
+s01-P1-20,5,5,5,J,Gives the 5 taken away as what is left.
+s01-P1-22,5,4+2-1,5,A,"Says four, five: the held 4 is counted as a step."
+s01-P4-10,10,18-9+1,10,A,Counts back from 18 and counts the start as a step.
+s01-P4-11,19,10+10-1,19,A,Counts on from the held 10 and counts it as a step.
+s01-P4-12,20,10+10,20,B,Uses the double 10 + 10 without the one less.
+s01-P4-14,10,4+7-1,10,A,Counts on from the held 4 and counts it as a step.
+s01-P4-16,11,20-10+1,11,A,Counts back from 20 and counts the start as a step.
+s01-P6-11,16,10+7-1,16,A,Counts on from the held 10 and counts it as a step.
+s01-P6-12,8,8,8,J,Gives the 8 taken away as what is left.
+s01-P7-5,3,6-3,3,x,Finds the difference for a together question.
+s01-P7-6,8,6+2,8,E,Adds the two groups instead of matching them.
+s01-P7-7,Seven marks.,,,G,"One bead is tallied twice, so the marks do not match the group."
+s01-P7-8,3,7-4,3,x,Finds the difference for a together question.
+s01-P7-9,11,7+4,11,E,Adds the two groups instead of matching them.
+s01-P7-10,2,6-4,2,x,Finds the difference for a together question.
+s01-P7-11,13,7+6,13,E,Adds the two groups instead of matching them.
+s01-P7-12,11,7+4,11,G,"Leaves the beads out, so the groups do not make the whole."
+s01-P8-6,4,6-2,4,x,Finds the difference for a together question.
+s01-P8-7,9,7+2,9,E,Adds the two rows instead of matching them.
+s01-P8-8,13,7+6,13,E,Adds the two rows instead of matching them.
+s01-P8-9,13,6+7,13,G,"Leaves the blue row out, so the rows do not make the whole."
+s01-P8-10,"2 big dots, each for two books.",,,C,Changes the size of a mark to stand for more than one book.
+s01-P9-5,16,10+6,16,x,Adds the total and the part that shows.
+s01-P9-6,"Stars shaded from 1 to 7, six cells.",,,D,"Starts the bar at tick 1, so it holds one cell too few."
+s01-P9-7,2,7-5,2,x,Finds the difference for a together question.
+s01-P9-8,10,7+3,10,E,Adds the two bars instead of matching them.
+s01-P9-9,8,5+3,8,E,Adds the two bars instead of matching them.
+s01-P9-10,12,7+5,12,G,"Leaves the hearts out, so the bars do not make the whole."
+s01-P10-5,"Scarves shaded from 1 to 7, six cells.",,,D,"Starts the bar at tick 1, so it holds one cell too few."
+s01-P10-6,2,5-3,2,x,Finds the difference for a together question.
+s01-P10-7,10,7+3,10,E,Adds the two counts instead of matching them.
+s01-P10-8,5 marks for balls.,,,D,"Reads the ball bar from tick 1, so it seems one cell shorter."
+s01-P10-9,3,6-3,3,x,Finds the difference for a together question.
+s01-P10-10,7,6+1,7,E,Adds the two bars instead of matching them.
+s01-P10-11,9,6+3,9,G,"Leaves the ropes out, so the bars do not make the whole."
+s01-P11-7,3,9-6,3,x,Finds the difference for a together question.
+s01-P11-8,15,9+6,15,G,"Leaves the corn out, so the bars do not make the whole."
+s01-P11-9,12,9+3,12,E,Adds the two bars instead of matching them.
+s01-P11-10,18,9+6+3,18,x,Gives the whole instead of the part that is not beans.
+s01-P11-11,9,6+3,9,E,Adds the two bars instead of matching them.
+s01-P12-5,16,9+7,16,E,Joins the two bars instead of matching them.
+s01-P12-6,2,3-1,2,D,Reads the bugs bar from tick 1 as 2 cells.
+s01-P12-7,13,9+4,13,E,Joins the two bars instead of matching them.
+s01-P12-7,6,9-(4-1),6,D,Reads the birds bar from tick 1 as 3 cells.
+s01-P12-8,9 + 4 = 13,9+4,13,E,Writes a total for a comparison.
+s01-P12-9,10,7+3,10,E,Joins the two bars instead of matching them.
+s01-P12-10,11,7+4,11,E,Joins the two bars instead of matching them.
+s01-P12-11,12,9+3,12,E,Joins the two bars instead of matching them.
+s01-P12-12,9 + 3 = 12,9+3,12,E,Writes a total for a comparison.
+s01-P13-2,Square on the whole pens tape.,,,F,Puts the unknown on an amount that is already given.
+s01-P13-3,13,8+5,13,E,Joins both tapes.
+s01-P13-4,19,13+6,19,E,Joins both tapes.
+s01-P13-5,6 + 13 = □,6+13,19,E,Adds both whole lengths to find the extra.
+s01-P13-6,Square on the whole long tape.,,,F,Puts the unknown on an amount that is already given.
+s01-P13-7,18,11+7,18,E,Joins both tapes.
+s01-P13-8,"Boats tape begun one cell late, 3 long.",,,D,"Starts the tape at 1, so it holds one unit too few."
+s01-P13-9,14,10+4,14,E,Joins both tapes.
+s01-P14-4,3,6-3,3,K,Makes Dee the larger owner.
+s01-P14-5,17,10+7,17,E,Joins both tapes.
+s01-P14-6,17,13+4,17,H,"Adds because of the word more, though Fen is the larger."
+s01-P14-7,4,6-2,4,H,"Subtracts because of the word fewer, though Rue is the larger."
+s01-P14-8,20,15+5,20,K,Makes Rue the larger owner.
+s01-P14-9,24,18+6,24,H,"Adds because of the word more, though Dee is the larger."
+s01-P14-10,24,15+9,24,E,Joins both tapes.
+s01-P14-11,5,8-3,5,H,"Subtracts because of the word fewer, though Fen is the larger."
+s01-P15-5,13,10+3,13,F,Adds the givens without locating the start.
+s01-P15-6,4,8-4,4,F,Subtracts the givens without locating the start.
+s01-P15-7,16,11+5,16,F,Adds the givens without locating the start.
+s01-P15-8,6,9-3,6,F,Subtracts the givens without locating the start.
+s01-P15-9,5,9-4,5,K,Makes Oli the larger owner.
+s01-P15-10,19,14+5,19,K,Makes Oli the larger owner.
+s01-P16-5,Not true,,,x,Any other wrong judgment; ask the child to draw both strips.
+s01-P16-6,True,,,K,"Attaches the extra 7 to Eve, the smaller owner."
+s01-P16-7,Hal,,,K,Names the smaller owner as larger.
+s01-P16-8,Not true,,,x,Any other wrong judgment; ask the child to draw both strips.
+s01-P16-9,True,,,K,"Attaches the extra 6 to Kip, the smaller owner."
+s01-P16-10,Extra marked on Mia’s strip.,,,K,Attaches the extra to the smaller owner.
+s01-P16-11,Lou has 3 fewer than Mia.,,,K,Swaps the owners when the word changes.
+s01-P16-12,35,15+20,35,E,Joins both amounts.
+s01-P17-10,23,2*10+4-1,23,A,Says 20 as the first of the singles.
+s01-P17-11,20,4*5,20,x,Leaves out the singles.
+s01-P17-12,43,4*10+3,43,x,Swaps the tens and the ones.
+s01-P17-13,7,5+2,7,x,Counts each five as one.
+s01-P17-14,27,14+23-10,27,x,Leaves out one ten.
+s01-P17-15,37,31+16-10,37,x,Leaves out one ten.
+s01-P18-2,4,2*2,4,C,Gives each vote two cells.
+s01-P18-3,7,1+6,7,D,Starts the bar at 1.
+s01-P18-4,5,5,5,x,Leaves out the single mark.
+s01-P18-5,13,8+6-1,13,A,Counts the held 8 as the first advance.
+s01-P18-6,8,8,8,J,Gives the 8 taken away as what is left.
+s01-P18-7,11,5+7-1,11,A,Counts the held 5 as the first advance.
+s01-P17-2,Dot's,,,K,"Gives Dot the extra, making Dot larger."
+s01-P18-1,Rob's,,,K,"Gives Rob the extra, making Rob larger."
+s01-P18-8,6,6,6,J,Gives the 6 taken away as what is left.
 s02-W20a,12,12,12,x,One short. Check whether the child counted the starting number.
 s02-W20b,19,19,19,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
 s02-P20-hook,63,63,63,D,Combines both counts instead of matching them.
@@ -756,7 +872,7 @@ s02-W36a,47,47,47,C,Keeps the exchanged ten as well as its ten ones.
 s02-W36b,36,36,36,A,Leaves the new ten out of the sum.
 s02-W37a,12,12,12,x,One short. Trace the last count before assigning a cause.
 s02-W37b,12,12,12,x,One short. Trace the last count before assigning a cause.
-s02-W38a,72,72,72,A,Leaves the new ten out of the sum.
+s02-W38a,83,83,83,A,Leaves the new ten out of the sum.
 s02-W38b,52,52,52,x,One short. Trace the last count before assigning a cause.
 s03-W39a,15,15,15,x,One short. Check the count before inferring a cause.
 s03-W39b,6,6,6,x,One short. Check the count before inferring a cause.
@@ -775,7 +891,7 @@ s03-P40-I,21,21,21,x,Unit 2 error I. The parts would total 58.
 s03-W41a,12,12,12,x,One short. Check the count before inferring a cause.
 s03-W41b,9,9,9,x,One short. Check the count before inferring a cause.
 s03-P41,Two centimeters for two lines,,,C,Counts both boundary lines.
-s03-P41-gap,83,83,83,H,Labels the whole longer tape.
+s03-P41-gap,86,86,86,H,Labels the whole longer tape.
 s03-W42a,60,60,60,x,One short. Check the count before inferring a cause.
 s03-P42,8 cm for four boundaries,,,C,Counts the four edges as repeats.
 s03-W43a,10,10,10,x,One short. Check the count before inferring a cause.
@@ -1121,7 +1237,7 @@ sC-90S14,27,53-26,27,P,Uses the cue word alone.
 sC-90S15,129,98+31,129,P,Uses the cue word alone.
 sC-90T,66,39+27,66,Q,Stops at the first total.
 sC-90B1,84,64+21-1,84,x,Misses one.
-sC-90B2,66,60+9-3,66,L,Reverses the ones.
+sC-90B2,76,(9-2)*10+(9-3),76,L,Reverses the ones.
 sC-90B3,84,55+39-10,84,K,Loses the new ten.
 sC-90B4,53,89-37+1,53,x,Removes one too few.
 sC-90B5,78,36+14+28,78,R,Leaves out the last group.
@@ -1441,3 +1557,123 @@ s07-P130-a,56,56,56,x,Include both ones groups.
 s07-P130-b,34,34,34,x,Remove the ones too.
 s07-P131-a,19,19,19,x,Count the last step.
 s07-P131-b,12,12,12,x,Check the distance to twenty.
+s08-P132-a,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P132-b,63,63,63,x,One too many. Check the last step before assigning a cause.
+s08-P132-c,37,37,37,x,One too many. Check the last step before assigning a cause.
+s08-P132-d,85,85,85,x,One too many. Check the last step before assigning a cause.
+s08-P132-e,317,317,317,x,One too many. Check the last step before assigning a cause.
+s08-P132-f,468,468,468,x,One too many. Check the last step before assigning a cause.
+s08-P133-a,11,11,11,x,One too many. Check the last step before assigning a cause.
+s08-P133-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P133-c,29,29,29,x,One too many. Check the last step before assigning a cause.
+s08-P133-d,82,82,82,x,One too many. Check the last step before assigning a cause.
+s08-P133-e,38,38,38,x,One too many. Check the last step before assigning a cause.
+s08-P133-f,76,76,76,x,One too many. Check the last step before assigning a cause.
+s08-P133-g,534,534,534,x,One too many. Check the last step before assigning a cause.
+s08-P133-h,498,498,498,x,One too many. Check the last step before assigning a cause.
+s08-P134-a,78,78,78,x,One too many. Check the last step before assigning a cause.
+s08-P134-b,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P134-c,48,48,48,x,One too many. Check the last step before assigning a cause.
+s08-P134-d,37,37,37,x,One too many. Check the last step before assigning a cause.
+s08-P134-e,83,83,83,x,One too many. Check the last step before assigning a cause.
+s08-P134-f,28,28,28,x,One too many. Check the last step before assigning a cause.
+s08-P134-g,85,85,85,x,One too many. Check the last step before assigning a cause.
+s08-P135-a,12,12,12,x,One too many. Check the last step before assigning a cause.
+s08-P135-b,26,26,26,H,Adds the removed part instead of taking it away.
+s08-P135-c,6,6,6,G,Stops at the smaller double.
+s08-P135-d,22,22,22,H,Adds the removed part instead of taking it away.
+s08-P135-e,17,17,17,x,One too many. Check the last step before assigning a cause.
+s08-P135-f,19,19,19,H,Adds the removed part instead of taking it away.
+s08-P136-a,44,44,44,x,One too many. Check the last step before assigning a cause.
+s08-P137-a,11,11,11,x,One too many. Check the last step before assigning a cause.
+s08-P137-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P138-a,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P138-b,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P139-a,19,19,19,H,Adds the removed part instead of taking it away.
+s08-P139-b,14,14,14,x,One too many. Check the last step before assigning a cause.
+s08-P140-a,36,36,36,x,One too many. Check the last step before assigning a cause.
+s08-P140-b,75,75,75,x,One too many. Check the last step before assigning a cause.
+s08-P141-a,14,14,14,x,One too many. Check the last step before assigning a cause.
+s08-P141-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P141-c,68,68,68,x,One too many. Check the last step before assigning a cause.
+s08-P141-d,55,55,55,x,One too many. Check the last step before assigning a cause.
+s08-P141-e,82,82,82,x,One too many. Check the last step before assigning a cause.
+s08-P141-f,48,48,48,x,One too many. Check the last step before assigning a cause.
+sC-144N1,76,26+50,76,x,A one-off slip.
+sC-144N2,21,20+1,21,L,Takes two from three in the ones.
+sC-144N3,81,37+54-10,81,K,Drops the ten formed by eleven ones.
+sC-144N4,28,89-61,28,x,A one-off slip.
+sC-144N5,76,59+27-10,76,K,Drops the ten formed by sixteen ones.
+sC-144N6,66,60+6,66,L,Takes one from seven in the ones.
+sC-144N7,73,41+32,73,x,A one-off slip.
+sC-144N8,47,78-31,47,x,A one-off slip.
+sC-144N9,90,74+26-10,90,K,Drops the ten made from the ones.
+sC-144N10,61,60+1,61,L,Takes six from seven in the ones.
+sC-144F,108,33+28+47,108,R,Misses the last amount.
+sC-144A,833,468+375-10,833,K,Loses the ten from the ones.
+sC-144RA,I just carried.,,,S,Names a move without explaining value.
+sC-144S,324,300+20+4,324,L,Takes smaller from larger in both lower places.
+sC-144RS,I borrowed.,,,S,Names a move without explaining value.
+sC-144M,"9, 6, 9, 7 cm",8+1|5+1|8+1|6+1,9|6|9|7,M,Counts the starting tick too.
+sC-144P,Only one mark over 8.,,,I,Merges the matching readings.
+sC-145F1,19,6+13,19,x,A one-off slip. Keep the observed method separate.
+sC-145F2,6,13-7,6,x,A one-off slip. Keep the observed method separate.
+sC-145F3,16,11+5,16,x,A one-off slip. Keep the observed method separate.
+sC-145F4,14,19-5,14,x,A one-off slip. Keep the observed method separate.
+sC-145F5,15,14+1,15,x,A one-off slip. Keep the observed method separate.
+sC-145F6,10,20-10,10,x,A one-off slip. Keep the observed method separate.
+sC-145P,Odd after skipping a vote.,,,x,Skips a mark. Check the actual pairing.
+sC-145D,6 + 8 = 14,6+8,14,J,Unequal groups reach the same total.
+sC-145R,5 + 3 = 8,5+3,8,N,Adds the two dimensions.
+sC-145T,6:08 a.m.,,,W,Reads eight as minutes.
+sC-145H,Short hand on 2.,,,X,Does not advance the hour hand.
+sC-145L,a.m.,,,x,Period reversed.
+sC-145B,31¢,20+5+5+1,31,Y,Uses the cents symbol for dollars.
+sC-145C,$67,25+25+10+5+1+1,67,Y,Uses the dollar symbol for cents.
+sC-146F,5,11-6,5,x,One extra count.
+sC-146N,34,30+4,34,L,Reverses the ones.
+sC-146D,347,604-267+10,347,x,Does not reduce the new tens after trading one for ones.
+sC-146X,23,67-44,23,Q,Stops when the first tickets leave.
+sC-147E,13 inches,,,V,Uses the wrong unit.
+sC-147M,"14, 12, 14 cm",13+1|11+1|13+1,14|12|14,U,Aligns at one and reads the endpoint.
+sC-147P,One mark each at 11 and 13.,,,I,Drops a repeat.
+sC-147C,$28,25+10+5+1+1+1-15,28,Y,Labels cents as dollars.
+sC-147S,One half and two fourths.,,,Z,Only counts three pieces.
+sC-147O,"No, with the spare overlooked.",,,x,Misses one kite.
+sC-147R,4 + 3 = 7,4+3,7,N,Adds row count and row size.
+sC-147X,Leaves just one mark at 9.,,,I,Does not count the repeated length.
+s09-P148-mix-1,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P150-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P150-mix-2,10,9+1,10,N,Reads minus as plus. Match the sign to removal.
+s09-P151-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P151-mix-2,56,(7-2)*10+(8-2),56,G,Reverses the ones. Open a ten before removing ones.
+s09-P152-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P152-mix-2,11,10+1,11,N,Reads minus as plus. Match the sign to removal.
+s09-P153-mix-1,54,35+29-10,54,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P153-mix-2,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
+s09-P154-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P154-mix-2,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P155-mix-1,52,37+25-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P155-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.
+s09-P156-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P156-mix-2,10,9+1,10,N,Reads minus as plus. Match the sign to removal.
+s09-P157-mix-1,62,27+45-10,62,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P157-mix-2,56,(7-2)*10+(8-2),56,G,Reverses the ones. Open a ten before removing ones.
+s09-P158-banner,46,63-17,46,A,Stops at the original lower count. Mark the new lower amount after the addition.
+s09-P158-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P158-mix-2,11,10+1,11,N,Reads minus as plus. Match the sign to removal.
+s09-P159-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P159-mix-2,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P159-mix-3,53,28+35-10,53,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P159-mix-4,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
+s09-P160-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P160-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.
+s06-R-close,R2 adds 21 and 82 to get 103.,21+82,103,R,The child combines the start with the total instead of finding the missing change.
+s06-R-close,R9 splits the labels into 33 and 34.,33+34,67,S,The two parts fall one short of 68.
+s06-R-close,R13 subtracts 13 from 49 to get 36.,49-13,36,T,Code only if fewer drove the subtraction despite the larger shelf being unknown.
+s06-T-close,T ends with 91 folders.,36+55,91,U,The second panel omits the removal.
+s01-X3,15,15,15,J,The part subtracted is also given as the remaining part.
+s01-S15,37,21+17-1,37,A,Counts the held number as the first of the advances.
+s01-S16,41,28+14-1,41,A,Counts the held number as the first of the advances.
+s01-S16,312,,312,G,Writes 3 tens and 12 ones side by side and never makes the new ten.
+s01-S7,4,7-3,4,F,Finds the difference between two parts instead of their whole.

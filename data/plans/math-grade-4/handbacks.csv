@@ -1,0 +1,229 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,4,C,Return the slips. The whole class labels 7 × 3 = 21 and reads both sentences aloud.
+1,2,s01-X1,On your own,8,C,"Small group: a wrong side length or no ""5 times"" reason draws rows of 4 to 24. Any student who turned the words around labels 6 × 4 = 24 and 9 × 4 = 36 instead."
+1,2,Facts sample from Rectangle Products,Warm-up,4,,The facts left blank or worked out choose the related facts for this and the next warm-ups.
+2,3,s01-X2,Warm-up,5,A,Return the slips. Finish the list for 40.
+2,3,s01-X2,On your own,8,A,First set in the small group: search 56 in order.
+2,3,s01-X2,On your own,0,B,"Second set in the same eight minutes: build 3 rows of 5, turn it and record it once."
+3,4,s01-X3,Warm-up,5,E,"Return the slips. One shared repair with error F: count the factors of 1, 2, 4 and 13."
+3,4,s01-X3,Warm-up,0,F,Inside the shared five-minute repair.
+3,4,s01-X3,On your own,8,E,"Small group: build every rectangle with 1, 2, 3 and 6 tiles."
+3,4,s01-X3,On your own,0,F,Inside the same small group.
+3,4,s01-X3,On your own,0,A,A skipped test on 41: ask for the missing tests while walking.
+4,5,s01-X4,Warm-up,5,D,Return the slips. Place 35 between 32 and 36.
+4,5,s01-X4,On your own,8,D,Small group: test 58 in groups of 8.
+5,6,s01-X5,Warm-up,5,G,Return the slips. One shared repair with error H on the factors of 14.
+5,6,s01-X5,Warm-up,0,H,Inside the shared five-minute repair.
+5,6,s01-X5,On your own,8,G,Small group: find every factor of 26.
+5,6,s01-X5,On your own,0,H,Inside the same small group.
+6,8,s01-X6,Groups: return and sort,2,A,Return with the packet. Day 7 stays independent. Use the exit with the packet to choose the repair letter.
+6,8,s01-X6,Groups: return and sort,0,D,Inside the same return.
+7,8,s01-E1a s01-E1b s01-E1c s01-E2a s01-E2b s01-E3a s01-E3b s01-E4a s01-E4b s01-E4c s01-E5a s01-E5b,Groups: return and sort,8,,Return the packet with circled parts and a repair letter. Students rewrite the first reason that has a circle in the next part.
+7,8,Repair box A,Groups: one repair,10,A,Four groups work at the same time for ten minutes.
+7,8,Repair box B,Groups: one repair,0,B,Four groups work at the same time for ten minutes.
+7,8,Repair box C,Groups: one repair,0,C,Four groups work at the same time for ten minutes.
+7,8,Repair box D,Groups: one repair,0,D,Four groups work at the same time for ten minutes.
+7,8,Repair box E,Groups: one repair,0,E,Four groups work at the same time for ten minutes.
+7,8,Repair box F,Groups: one repair,0,F,Four groups work at the same time for ten minutes.
+7,8,Repair box G,Groups: one repair,0,G,Four groups work at the same time for ten minutes.
+7,8,Repair box H,Groups: one repair,0,H,Four groups work at the same time for ten minutes.
+8,9,s01-X8,Warm-up,1,A,Return the slips. A gap is repaired in the unit 2 warm-ups.
+8,9,s01-X8,Warm-up,0,B,Inside the same warm-up.
+9,10,s02-X9,Warm-up,5,H,Outline one whole. Error B students join the day 10 small group.
+10,11,s02-X10,Warm-up,5,E,"Errors E, F and G go to the day 11 small group."
+11,12,s02-X11,Warm-up,4,D,
+12,13,s02-X12,Warm-up,4,B,
+13,14,s02-X13,Warm-up,4,H,Error G is read in the day 14 small group.
+14,15,s02-X14,Warm-up,5,D,
+15,16,s02-X15,Warm-up,5,J,
+16,17,s02-X16,Warm-up,5,J,
+17,18,s02-X17,Warm-up,4,D,
+18,19,s02-X18,Warm-up,5,D,
+19,20,s02-X19,Warm-up,4,I,Error F goes to the day 20 small group.
+20,21,s02-X20,Warm-up,5,D,Error G is read in the same minutes.
+21,22,s02-X21,Warm-up,5,E,
+22,23,s02-X22,Warm-up,5,D,
+23,25,s02-X23,Groups,5,C,Returned with the day 24 packets.
+24,25,Unit 2 assessment packet,Groups,5,,"Circles, one letter and short answers. No reason is re-taught before the rewrite."
+24,25,Unit 2 assessment packet,On your own,10,,"The rewritten reason, collected before repair."
+25,26,s02-X25,Warm-up,5,,Written feedback and revision; then the day 24 component scores are final.
+26,27,s03-X26,Warm-up,4,G,
+27,28,s03-X27,Warm-up,4,B,
+28,29,s03-X28,Warm-up,4,G,
+29,30,s03-X29,Warm-up,4,B,
+30,31,s03-X30,Warm-up,4,I,
+31,32,s03-X31,Warm-up,5,B,
+32,33,s03-X32,Warm-up,4,D,
+33,34,s03-X33,Warm-up,4,C,
+34,35,s03-X34,Warm-up,4,H,
+35,36,s03-X35,Warm-up,4,F,
+36,37,s03-X36,Warm-up,4,H,
+37,38,s03-X37,Warm-up,4,F,
+38,39,s03-X38,Warm-up,3,F,
+39,40,s03-E1,Warm-up,5,,"The assessed story. Students improve the circled part, then the score is final."
+39,40,s03-X39,Warm-up,0,,Inside the same warm-up.
+40,41,s03-X40,Warm-up,4,K,
+41,42,s03-X41,Warm-up,3,A,
+42,43,s03-E2a s03-E2b s03-E2c,Set-up,3,,"The assessed plot. Students improve the circled part before the packet, with questions on the board."
+42,44,s03-X42,Groups,5,,Returned inside the day 43 packet.
+43,44,s03-E3 s03-E4 s03-E5a s03-E5b s03-E6 s03-E7 s03-E8,On your own,10,,Short answers are marked first. The first circled reason is rewritten.
+44,45,s03-X44,Warm-up,2,B,Return the slips. A gap is repaired in the unit 4 warm-ups.
+44,45,s03-R1,Warm-up,1,,The money check shapes the unit 4 opening.
+45,46,s04-X45,Warm-up,4,A,
+46,47,s04-X46,Warm-up,4,B,
+47,48,s04-X47,Warm-up,4,C,
+48,49,s04-X48,Warm-up,4,D,
+49,50,s04-X49,Warm-up,4,E,
+50,51,s04-X50,Warm-up,4,G,
+51,52,s04-X51,Warm-up,4,F,
+52,53,s04-X52,Warm-up,4,G,
+53,55,s04-X53,Groups,5,,Returned inside the day 54 packet.
+54,55,s04-E1a s04-E1b s04-E1c s04-E2a s04-E2b s04-E3a s04-E3b,On your own,10,,Short answers are marked first. The first circled reason is rewritten.
+55,57,s04-X55,Groups,2,,The slip is read before day 57 and returned then.
+58,59,s05-X58,Warm-up,4,H,
+59,60,s05-X59,Warm-up,4,B,
+60,61,s05-X60,Warm-up,4,A,
+61,62,s05-X61,Warm-up,4,A,
+62,63,s05-X62,Warm-up,4,A,
+63,64,s05-X63,Warm-up,4,K,
+64,65,s05-X64,Warm-up,4,C,
+65,66,s05-X65,Warm-up,4,C,
+66,67,s05-X66,Warm-up,4,D,
+67,68,s05-X67,Warm-up,4,E,
+68,69,s05-X68,Warm-up,4,F,
+69,70,s05-X69,Warm-up,4,D,
+70,71,s05-X70,Warm-up,4,G,
+71,72,s05-X71,Warm-up,4,H,
+72,73,s05-X72,Warm-up,5,G,
+73,74,s05-X73,Warm-up,4,H,
+74,76,s05-X74,Groups,2,,Returned inside the day 75 packet.
+75,76,s05-E1a s05-E1b s05-E2a s05-E2b s05-E2c s05-E2d s05-E3a s05-E3b s05-E3c s05-E4a s05-E4b s05-E4c s05-E4d,On your own,9,,Short answers are marked first. The first circled reason or label is rewritten.
+76,77,s05-X76 s05-R1,Warm-up,4,,
+56,57,sC-E56a sC-E56b sC-E56c sC-E56d sC-E56e sC-E56f sC-E56g sC-E56h sC-E56i sC-E56j sC-E56k sC-E56l sC-E56m sC-E56n sC-E56o sC-E56p,Groups,8,,The packet comes back with one box name at the top.
+57,58,sC-X57,Warm-up,1,,Students read the note as they sit down. Nothing is repaired.
+77,78,s06-X77,Warm-up,4,A,
+78,79,s06-X78,Warm-up,4,B,
+79,80,s06-X79,Warm-up,4,B,
+80,81,s06-X80,Warm-up,4,A,
+81,82,s06-X81,Warm-up,4,A,
+82,83,s06-X82,Warm-up,4,A,
+83,84,s06-X83,Warm-up,4,D,
+84,85,s06-X84,Warm-up,0,,Returned inside the five minutes for P1. No class repair.
+85,86,s06-X85,Warm-up,4,E,
+86,87,s06-X86,Warm-up,0,,Returned inside the five minutes for P2. No class repair.
+87,88,s06-X87,Warm-up,4,E,
+88,89,s06-X88,Warm-up,2,,
+89,90,s06-X89,Warm-up,2,,
+90,91,s06-X90,Warm-up,2,,
+91,92,s06-X91,Warm-up,2,,
+92,93,s06-X92,Warm-up,2,,
+84,85,s06-P1,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+86,87,s06-P2,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+88,89,s06-P4,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+89,90,s06-P3 s06-P6,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+90,91,s06-P5,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+91,92,s06-P7,Warm-up,5,,Returned with one circle; the student improves that part in a different color.
+92,93,s06-P1 s06-P2 s06-P3 s06-P4 s06-P5 s06-P6 s06-P7,On your own,10,,"The record is put in order in a folder and collected. Most of it is scored in class, and the rest after class."
+93,95,s06-X93,Groups,2,,Returned inside the day 94 packet.
+94,95,s06-E1a s06-E1b s06-E2a s06-E2b s06-E2c s06-E2d s06-E3a s06-E3b s06-E3c,On your own,9,,"Short answers are marked first. One circled sentence, tape or reason is rewritten."
+77,78,s06-X77,Warm-up,0,I,Inside the shared four-minute repair.
+78,79,s06-X78,Warm-up,0,I,Inside the shared four-minute repair.
+79,80,s06-X79,Warm-up,0,C,Inside the shared four-minute repair.
+85,86,s06-X85,Warm-up,0,D,Inside the shared four-minute repair.
+87,88,s06-X87,Warm-up,0,D,Inside the shared four-minute repair.
+84,85,s06-X84,On your own,8,F,Small group.
+84,85,s06-X84,On your own,0,B,Inside the same small group.
+86,87,s06-X86,On your own,8,B,Small group.
+86,87,s06-X86,On your own,0,D,Inside the same small group.
+86,87,s06-X86,On your own,0,E,Inside the same small group.
+88,89,s06-X88,On your own,8,E,Small group.
+88,89,s06-X88,On your own,0,D,Inside the same small group.
+88,89,s06-X88,On your own,0,F,Inside the same small group.
+89,90,s06-X89,On your own,8,G,Small group.
+89,90,s06-X89,On your own,0,B,Inside the same small group.
+90,91,s06-X90,On your own,8,D,Small group.
+90,91,s06-X90,On your own,0,E,Inside the same small group.
+90,91,s06-X90,On your own,0,A,Inside the same small group.
+90,91,s06-X90,On your own,0,C,Inside the same small group.
+91,92,s06-X91,On your own,8,H,Small group.
+91,92,s06-X91,On your own,0,G,Inside the same small group.
+91,92,s06-X91,On your own,0,D,Inside the same small group.
+91,92,s06-X91,On your own,0,E,Inside the same small group.
+92,93,s06-X92,On your own,8,A,Small group.
+92,93,s06-X92,On your own,0,C,Inside the same small group.
+92,93,s06-X92,Warm-up,4,A,"Whole class repair, after the slips are read."
+92,93,s06-X92,Warm-up,0,C,Inside the shared four-minute repair.
+95,96,s06-X95,Warm-up,4,B,
+95,96,s06-X95,Warm-up,0,A,Inside the shared four-minute repair.
+96,97,s07-X96,Warm-up,4,A,
+97,98,s07-X97,Warm-up,4,C,
+98,99,s07-X98,Warm-up,4,,
+99,100,s07-X99,Warm-up,4,,
+100,101,s07-X100,Warm-up,4,E,
+101,102,s07-X101,Warm-up,4,D,
+102,103,s07-X102,Warm-up,4,E,
+103,104,s07-X103,Warm-up,4,D,
+104,105,s07-X104,Warm-up,4,E,
+105,106,s07-X105,Warm-up,4,E,
+106,107,s07-X106,Warm-up,4,E,
+107,108,s07-X107,Warm-up,4,D,
+96,97,s07-X96,Warm-up,0,B,Inside the shared repair.
+100,102,Day 100 facts sample,Warm-up,1,,One fact that many students missed is asked in the day 102 warm-up.
+108,110,s07-X108,Groups,0,,Returned inside the day 110 packet.
+109,110,s07-E1a s07-E1b s07-E1c s07-E2a s07-E2b s07-E2c s07-E3a s07-E3b s07-E3c s07-E3d s07-E4a s07-E4b s07-E4c,On your own,9,,Short answers are marked in Groups. One circled drawing or reason is rewritten.
+110,111,s07-X110,Set-up,3,,"Only the pattern part is looked at again. The product part waits for day 112, because the check asks for products."
+113,114,s08-X113,Warm-up,4,N,
+114,115,s08-X114,Warm-up,4,N,
+115,116,s08-X115,Warm-up,4,H,
+116,117,s08-X116,Warm-up,4,C,
+117,118,s08-X117,Warm-up,4,C,
+118,119,s08-X118,Warm-up,4,O,
+119,120,s08-X119,Warm-up,4,A,
+120,121,s08-X120,Warm-up,4,G,
+121,122,s08-X121,Warm-up,4,B,
+122,123,s08-X122,Warm-up,4,G,
+123,124,s08-X123,Warm-up,5,H,
+124,125,s08-X124,Warm-up,4,K,
+125,127,s08-X125,Groups,0,,Returned with the packet.
+127,128,s08-X127,Warm-up,4,,
+125,127,s08-E1a s08-E1b s08-E1c s08-E2a s08-E2b s08-E2c s08-E2d,Groups,9,,"Returned with the day 126 packet, so no answer is seen before the last item. Students check the short answers from the board key."
+126,127,s08-E3a s08-E3b s08-E3c s08-E3d s08-E4a s08-E4b s08-E4c s08-E5a s08-E5b s08-E5c s08-E5d s08-E6a s08-E6b s08-E7a s08-E7b s08-E8a s08-E8b,On your own,9,,Short answers are marked in Groups. One drawing or reason with a note is rewritten.
+110,112,s07-X110,Groups,2,,The product part. Returned inside the course check.
+111,112,sC-E111a sC-E111b sC-E111c sC-E111d sC-E111e sC-E111f sC-E111g sC-E111h sC-E111i sC-E111j sC-E111k sC-E111l sC-E111m sC-E111n sC-E111o sC-E111p sC-E111q sC-E111r sC-E111s sC-E111t sC-E111u,Groups,8,,Students check the short answers. The first x or circle names the box.
+112,113,sC-X112,Warm-up,1,,Students put the slip in their folders as they sit down. The warm-up product is the repair for everyone.
+128,129,s09-X128,Warm-up,4,A,
+129,130,s09-X129,Warm-up,4,L,
+130,131,s09-X130,Warm-up,4,M,
+131,132,s09-X131,Warm-up,4,B,
+132,133,s09-X132,Warm-up,4,P,
+133,134,s09-X133,Warm-up,4,D,
+134,135,s09-X134,Warm-up,4,C,
+135,136,s09-X135,Warm-up,4,T,
+136,137,s09-X136,Warm-up,4,C,
+137,138,s09-X137,Warm-up,4,V,
+138,139,s09-X138,Warm-up,4,E,
+139,140,s09-X139,Warm-up,4,W,
+140,141,s09-X140,Warm-up,4,X,
+141,142,s09-X141,Warm-up,4,I,
+142,143,s09-X142,Warm-up,4,H,
+143,144,s09-X143,Warm-up,4,Y,
+144,145,s09-X144,Warm-up,4,G,
+146,147,s09-X146,On your own,8,AB,
+146,147,s09-E2a s09-E2b,Warm-up,5,,
+147,148,s09-E3a s09-E3b s09-E3c s09-E3d,Set-up,5,,
+147,149,s09-X147,sort,10,AB,
+148,149,s09-E4a s09-E4b s09-E5a s09-E5b s09-E5c s09-E5d s09-E6a s09-E6b s09-E7a s09-E7b s09-E7c s09-E7d s09-E7e s09-E7f,repair,14,,
+149,150,s09-X149,Warm-up,4,X,
+145,146,s09-X145,Warm-up,4,AA,
+145,146,s09-E1a s09-E1b s09-E1c,Warm-up,4,,Returned with a dot. Students revise one part.
+150,151,sC-X150,Warm-up,4,Y,
+151,152,sC-X151,Warm-up,4,I,
+152,156,sC-X152,Groups,2,M,"Held over the check, because it would help with part A. Students with error M fix it in the Exchanges box."
+153,155,sC-E153g sC-E153h sC-E153i sC-E153j sC-E153k sC-E153l sC-E153m sC-E153n sC-E153o sC-E153p sC-E153q sC-E153r sC-E153s sC-E153t,Groups,5,,Parts B and C come back with one box name at the top. Form 2 papers from day 155 come back on days 157 and 159.
+153,156,sC-E153a sC-E153b sC-E153c sC-E153d sC-E153e sC-E153f,Groups,1,,Part A waits for the operations day.
+154,156,sC-E154a sC-E154b sC-E154c sC-E154d sC-E154e sC-E154f sC-E154g sC-E154h sC-E154i sC-E154j sC-E154k sC-E154l sC-E154m sC-E154n,Groups,4,,Parts D to G come back with one box name at the top.
+155,156,sC-X155,Groups,4,H,Students fix the slip before the check pages.
+156,157,sC-X156,Warm-up,4,M,
+157,158,sC-X157,Warm-up,4,V,
+158,159,sC-X158,Warm-up,4,T,
+159,160,sC-X159,Warm-up,3,U,

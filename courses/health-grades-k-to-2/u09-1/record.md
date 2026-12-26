@@ -24,7 +24,7 @@ Mark each step separately with shown, shown with help or not yet seen. Leave uns
 |50.2|Helper / contribution| | |
 |50.3|Count / order / later time| | |
 |50.4|Prevention / adult help| | |
-|50.5|Space / turns / water| | |
+|50.5|Squeezing rule / rushing rule / water| | |
 |50.6|Link to choice| | |
 |Extra sessions|Reminder / time| | |
 |56|Step / retry| | |

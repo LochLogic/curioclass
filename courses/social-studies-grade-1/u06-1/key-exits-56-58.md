@@ -39,8 +39,6 @@ Teacher only. Read one follow-up for all. Scan every indication. Record only the
 
 - **X58** asks: Place one token on Sapporo and one on Nairobi.
   - Answer: One token on each named city dot using the key.
-  - Wrong: The snow makes them speak Japanese. (error B, weather taken as the cause of a language)
-  - Wrong: The rain is why they eat what they eat. (error B, weather taken as the cause of a custom)
   - Wrong: Swaps the two tokens. (no letter, a swapped pair: read the key again, no letter)
 - **X58b** asks: Show what people wear in each view. Or show what weather can change on the way to school.
   - Answer: Identifies coats, hats or boots in snow and raincoats or umbrellas in rain, or links weather to clothing instead of language or customs. Ask everyone. Scan each child's indication on cue and record only the evidence shown.

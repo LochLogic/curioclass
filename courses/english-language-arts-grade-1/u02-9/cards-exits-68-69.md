@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.9
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and teacher key, section 2.9
 
@@ -27,7 +28,7 @@ Topic exit, 14 minutes. 30 private turns of 21 seconds, marks included. Keep per
 
 **s02-X69a** This card is invented for practice. Read aloud the poem: "First a cat jumped up on the step. Then its warm fur brushed my hand. Last the cat curled up to nap. I feel glad." Say: "Rehearse the plan aloud: tell the three things the cat does, in order."
 
-**s02-X69bv2** Reread the first line of page 5 of the Chinese tale: "Zhinu was sad to go." Show two pictures: a sad face, and a silver pin. Say: "Point to the picture for the feeling word."
+**s02-X69bv2** Reread the first line of page 5 of the Chinese tale: "Zhinu was sad to go." Show two pictures: a silver pin, and a sad face. Say: "Point to the picture for the feeling word."
 
 **s02-X69c** Keep the cat poem in view. Say: "Which time words tell the order?"
 

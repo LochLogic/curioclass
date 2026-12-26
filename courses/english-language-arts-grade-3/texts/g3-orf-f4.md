@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 A paper pocket has an open top and three closed sides. You can make one to hold a note or a small drawing. Choose a colorful piece of paper and find a roll of tape. Start with a long strip of paper and two pieces of tape.
 
 Lay the strip flat on a desk. Put one short end close to you. Lift that end and fold it up toward the opposite end. Stop a little way from the top. Run your hand along the fold to make a straight bottom edge.
@@ -21,6 +22,7 @@ Now look at the sides of the paper. Can you see a gap on each side? A small note
 Test the finished pocket with a folded message. Hold the pocket up with the fold at the bottom. Give it a little shake. If the message stays in place, the pocket is ready.
 
 There is a bit of paper left at the top. You can put a name on it. You can also fold it down over the open end to keep the note out of sight.
+<!-- reading-text:end -->
 
 ## Source
 

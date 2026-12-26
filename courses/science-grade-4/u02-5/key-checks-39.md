@@ -37,7 +37,7 @@ Wrong: Which speed is nicest? Error C.
 
 Answer: Compared with a faster repeat, predict less gate motion and usually quieter sound. The toy loses motion energy as it slows, transferring energy to gate motion, sound and slight warming of objects and air. Retain motion energy for any continuing motion. Warming is account-based, not measured here.
 
-Look for: Look for both objects and motion-energy changes, slower/faster comparison, sound/warming destinations and evidence/account distinction. One category per component.
+Look for: Look for both objects and motion-energy changes, slower/faster comparison and sound/warming destinations. One category per component.
 
 Wrong: Energy disappears when the toy slows. Error B.
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Preparing a supported announcement
 
-The announcement gives listeners a point they can follow and a concrete detail that supports it. A useful display clarifies that point. Use isolated fragments to inspect exact words, sentence links and punctuation. Give one written comment on the first draft and save both versions for the later writing audit.
+The announcement gives listeners a point they can follow and a concrete detail that supports it. A useful display clarifies that point. Use isolated fragments to inspect exact words, sentence links and punctuation. Give one written note on the first draft and save both versions for the later writing audit.
 
 Teach register through the relationship and purpose. A familiar audience may understand a short reference. New listeners often need the project named. To repair a missed connection, ask which specific detail a listener needs. A source date also gives limited information about what a writer could see. Keep the original wording and compare the makers’ access after collection.
 

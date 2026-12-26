@@ -10,12 +10,11 @@ use: "Model on days 4 and 7, practice on day 8, and consult reserved entries on 
 days: "4, 7, 8, 9, 38"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: 2026-12-20
 ---
 
 <!-- reading-text:start -->
 # Unit 1 Glossary
-<!-- reading-text:end -->
 
 ## Day 4 lookup
 
@@ -42,7 +41,6 @@ Adjective. Having the right to get or do something.
 
 The rules say each player is entitled to one turn.
 
-<!-- reading-text:start -->
 ## Day 9 only
 
 **residence**  

@@ -19,7 +19,7 @@ Practice card, Another Map Card. A farm map. A scale bar shows one bar. The gate
 
 Move. Trace the distance and say the unit with the count.
 
-Confirm Card A. Dune Cove Map. The arrow points up. Legend: a triangle is the library; a square is the school; a wavy line is the creek. The library is north of the school. The creek is 2 bars from the school.
+Confirm Card A. Dune Cove Map. The arrow points up. Legend: a triangle is the library; a square is the school; a wavy line is the creek. The library is up the page from the school. The creek is 2 bars from the school.
 
 ## Group B: leaders and consent
 

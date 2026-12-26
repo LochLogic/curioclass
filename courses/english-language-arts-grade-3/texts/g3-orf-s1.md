@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 The class chose a play about a storm. Everyone wanted to be the wind. Each gust of wind got a silver cape and a chance to race across the stage.
 
 Ellis reached the front of the line. Only one part was left. He would stand behind a curtain and make the sound of rain.
@@ -25,6 +26,7 @@ The next day he got a wide tray from the school kitchen. He dropped a single bea
 When the curtain opened that afternoon, Ellis could see the silver capes through a tiny hole in the cloth. He lifted the first bean and waited.
 
 A child in the back row whispered, "I hope we remembered to close the windows."
+<!-- reading-text:end -->
 
 ## Source
 

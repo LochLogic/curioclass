@@ -27,7 +27,7 @@ One scale: shown; shown with help; not yet seen. Record access support separatel
 The 1662 law follows maternal status. The 1667 law denies freedom through baptism.
 Hereditary means passing from parent to child. Discuss law without religious activity.
 The Middle Passage is the forced Atlantic crossing from Africa to the Americas.
-Teach the Triangular Trade as new; the diagnostic establishes no completed instruction.
+Review the Triangular Trade from grade 3 (u05-7 day 114); use the diagnostic to choose reteaching.
 Actual voyages varied. Keep people visually separate from goods.
 Smith's chapter 2 is reminder teaching only, never a held assessment case.
 

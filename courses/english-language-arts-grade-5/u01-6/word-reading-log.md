@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Use the 41D teacher look-fors. Keep dated first and corrected evidence. Score the saved record on day 41.
 ---
-# Private word-reading log
+# Word-reading log
 
 Student ________________________  Date ________________________
 

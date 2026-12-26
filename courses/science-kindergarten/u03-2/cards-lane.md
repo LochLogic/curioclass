@@ -12,7 +12,7 @@ Held back. Not shown, handled or taught from before day 27 (in 20-minute periods
 ## Day 27 cards
 
 - **Goal card, spoken.** The teacher says: "People want the ball to end up in the bay and not in the walking strip." The card shows the ball in the bay, large, with a tick.
-- **Delivery and materials cards.** After the questions, show a faster start and a turn into the bay. Say "People want a faster start and a turn into the bay so nobody has to chase the ball. We have cardboard, tape, low books and blocks." Show these four materials.
+- **Delivery and materials cards.** After the questions, cover the goal card. Show no picture of a start or a turn. Say "The first ball started too slowly. The next ball rolled straight past the bay. People do not want to chase the ball. We have cardboard, tape, low books and blocks." Show these four materials.
 - **P1c cards (two).** The ball in the bay. The ball in the walking strip.
 - **P2b cards (five).** A ball with a double arrow at a small start line: starts faster. A ball turning into the bay: turns into the bay. A ball beside a tall tower: is tall. A ball on a red patch: is red. A ball with small sparkle marks: is shiny. Every card shows a ball.
 - **Question card.** A single large question mark. A question no card answers goes on the not-on-this-page card.

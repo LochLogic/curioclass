@@ -2,6 +2,7 @@
 piece: story
 course: science-kindergarten
 unit: 5.2
+audience: teacher
 version: draft, not yet taught
 credit: ours
 ---

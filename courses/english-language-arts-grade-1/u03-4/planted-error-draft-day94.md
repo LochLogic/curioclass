@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.4
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Day 94 draft with one planted error, teacher copy
 

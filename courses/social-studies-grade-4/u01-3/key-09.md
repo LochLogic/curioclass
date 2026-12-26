@@ -44,7 +44,7 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Wrong: I like this map. (error H, Does not meet the geographic or source look-for)
   - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
 - **X9** asks: Use the indexed inset to explain Prince Edward Island's kind of Canadian division.
-  - Answer: Prince Edward Island is a province within Canada, not an independent country.
+  - Answer: The inset has diagonal hatching. The legend says hatching means a province, so Prince Edward Island is a province within Canada.
   - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
   - Wrong: Prince Edward Island is an independent country. (error E, Confuses Canadian province with independent country)
   - Wrong: Prince Edward Island is a territory. (error E, Reads the wrong division category)

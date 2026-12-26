@@ -10,20 +10,21 @@ teacher_note: Read separate fragments, leaving their disorder visible. Contrast 
 
 Read the separate fragments.
 
-Fragment A: My lunch is packed.
+Fragment A: Tansy steps on the notebook.
 
-Fragment B: The loose hinge creaks.
+Fragment B: The loose latch clacks.
 
-Fragment C: This talk examines a gate sound.
+Fragment C: This talk examines Ben's gate sound.
 
-Visual: hinge beside the gate.
+Visual: latch beside the metal post.
 
 ```text
-POST     GATE
- |       |
- O-------|
- |
-hinge
+METAL    GATE
+POST      |
+ |        |
+ |  O-----|
+ |  |
+   latch
 ```
 
 

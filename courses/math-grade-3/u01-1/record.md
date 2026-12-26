@@ -51,4 +51,6 @@ Learner ______________________________________
 
 Portfolio: first work filed _____ Written cue filed _____ Revision filed _____
 
+Day 19 story and date _________ Array and equation with date _________
+
 Day 22 transfer and next step ______________________________________

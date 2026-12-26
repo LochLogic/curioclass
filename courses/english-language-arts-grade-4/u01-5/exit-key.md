@@ -11,57 +11,56 @@ Teacher only. Keep separate from student copies.
 
 ## s01-X18-2
 
-Source: g4-u1-07, Rossetti paragraph 1 sentence 3; paragraph 2 sentences 2 and 4.
-
-Shape: Classify two supplied claims using the reserved Rossetti sentences.
+Rossetti paragraph 1 sentence 3; paragraph 2 sentences 2 and 4
 
 First claim: stated. Second claim: inferred. The later book contains poems for children, suggesting she wanted children to read her poems. Full credit needs only the two labels.
 
-- A: First: inferred. Second: stated.
-- O: Her later book was about a prize.
+First: stated. Second: inferred. | First: inferred. Second: stated.
+
+A • First: inferred. Second: stated.
+
+O • Her later book was about a prize.
 
 ## s01-X19
 
-Source: g4-u1-07, Dickinson paragraph 2 sentences 1, 3 and 4.
+Dickinson paragraph 2 sentences 1, 3 and 4
 
-Shape: Explain how a located detail supports a qualified inference.
+A source detail must support a possible reason. Making booklets suggests she valued keeping her poems together. Accept other supported readings without requiring a hedge.
 
-Saving poems in handmade booklets despite limited recognition suggests that keeping work mattered beyond fame. Qualify the inference; her private motive is not documented.
+She saved poems in handmade booklets, though most of her work was not widely known. This suggests keeping poems mattered to her, but the reading does not give her reason. | She wanted fame because I do.
 
-- A: She wanted fame because I do.
-- O: She kept poems because she won a prize.
+A • She wanted fame because I do.
+
+O • She kept poems because she won a prize.
 
 ## s01-X20
 
-Source: g4-u1-07, Frost paragraph 2 sentences 1 and 2; Dickinson paragraph 1 sentences 1 to 3.
-
-Shape: Choose an essay subject with a source-grounded reason.
+Frost paragraph 2 sentences 1 and 2; Dickinson paragraph 1 sentences 1 to 3
 
 Either poet with a relevant located detail. Frost met fellow writers; Dickinson had a room and garden. The detail must actually guide the choice; no poet is the single correct selection.
 
-- O: I choose Frost because this profile says he disliked poetry.
+I choose Dickinson. She had a room of her own and space to garden, so I want to explain her writing life at home. | I choose Frost because this profile says he disliked poetry.
+
+O • I choose Frost because this profile says he disliked poetry.
 
 ## s01-X21
 
-Source: g4-u1-07, Frost paragraph 1 sentences 1 and 3; paragraph 4 sentences 1 and 2.
+Frost profile paragraphs 1, 2 and 4, Stopping by Woods lines 13 to 16
 
-Shape: Gather source details under two purposeful headings.
+Accept any two supported influences with purposeful headings. Across both texts require a fact, an exact quotation and an example, with locations. Landscape: New England settings (profile 2), woods (line 13). Speech: “And miles to go before I sleep” (lines 15 and 16) sounds steady (profile 4).
 
-Life/background: born in San Francisco in 1874; poetry interest in high school. Poem/repetition: final line twice; an onward-movement interpretation. Equivalent accurate purposeful headings work.
+Landscape: New England settings (profile 2), woods (line 13). Speech: “And miles to go before I sleep” (lines 15 and 16) sounds steady (profile 4). | One unsorted list without headings.
 
-- N: One unsorted list without headings.
-- O: His birthplace explains why he won a prize.
+N • One unsorted list without headings.
+
+O • His birthplace explains why he won a prize.
 
 ## s01-X22-1
 
-Source: reading-022.md; g4-u1-07, mixed notes from Hughes paragraphs 1 and 3.
-
-Shape: Write one topic sentence and organize the new details in two groups.
+Hughes paragraphs 1 and 3; four mixed notes on u01-5/reading-022.md
 
 The opening gives an organizing focus for these notes. It may identify the poet from context without using Hughes's name. Group the two life details together and the two details about the speaker together, or use another coherent grouping of all four notes. Accept labels, lists or another clear way to show the groups. Keep order and wording flexible.
 
-Look for: The opening gives an organizing focus for these notes. It may identify the poet from context without using Hughes's name. Group the two life details together and the two details about the speaker together, or use another coherent grouping of all four notes. Accept labels, lists or another clear way to show the groups. Keep order and wording flexible. | One scale: shown; shown with help; not yet seen.
+These notes show two sides of Hughes: his life and the world of his poem. Life: his grandmother helped raise him and he worked at sea. Poem: the speaker dances in sunlight and rests under a tree. | Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.
 
-Samples: These notes show two sides of Hughes: his life and the world of his poem. Life: his grandmother helped raise him and he worked at sea. Poem: the speaker dances in sunlight and rests under a tree. | Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.
-
-- N: Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.
+N • Hughes. Group 1: grandmother and sunlight. Group 2: work at sea and rest under a tree.

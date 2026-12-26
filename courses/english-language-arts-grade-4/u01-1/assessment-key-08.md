@@ -15,140 +15,140 @@ Never use these completed responses as practice models.
 
 ## s01-A27-process
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Day 27 essay versions, dated feedback and explanation of a change.
 
-Prompt: Revision process, 27: scored from your versions. Write nothing here.
+Prompt: Explain one change you made after feedback.
 
-Answer: Plan, draft, dated written feedback, later meaningful independent revision and editing are retained.
+Answer: The child explains a change made in response to feedback. Verify it against the dated plan, draft, written note and later independent revision.
 
 Look for: eligible day 27 revision after day 26 feedback, score 36 | no new day 36 writing
 
-Samples: Observer: revision groups facts after the written grouping note. | I recopied the same words neatly.
+Example: After the grouping note, I moved the two lines about rhythm together.
 
 Wrong: I recopied the same words neatly. (S).
 
 ## s01-A27-sentence
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 25 with independent day 27 edit.
 
-Prompt: Complete thought, 27: scored from your convention slips. Write nothing here.
+Prompt: Complete thought, 27: scored from your convention slips.
 
-Answer: produces a complete sentence. These teacher-only illustrations are not practice prompts.
+Answer: produces a complete sentence.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The short lines focus attention. | Because the lines are short.
+Example: The doorstop holds the classroom door.
 
-Wrong: Because the lines are short. (T).
+Wrong: Beside the classroom door. (T).
 
 ## s01-A27-fragment
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 25 with independent day 27 edit.
 
-Prompt: Fragment repair, 27: scored from your convention slips. Write nothing here.
+Prompt: Fragment repair, 27: scored from your convention slips.
 
-Answer: makes a complete thought: attaches dependent clause to complete thought, or removes the word that makes it dependent. These teacher-only illustrations are not practice prompts.
+Answer: makes a complete thought: attaches dependent clause to complete thought, or removes the word that makes it dependent.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: Because the lines are short, I slow down. | Because the lines are short.
+Example: When the cloth handle came loose, the poems slid onto the table.
 
-Wrong: Because the lines are short. (T).
+Wrong: When the cloth handle came loose. (T).
 
 ## s01-A27-runon
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 25 with independent day 27 edit.
 
-Prompt: Run-on repair, 27: scored from your convention slips. Write nothing here.
+Prompt: Run-on repair, 27: scored from your convention slips.
 
-Answer: correctly joins or separates fused independent clauses. These teacher-only illustrations are not practice prompts.
+Answer: correctly joins or separates fused independent clauses.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The lines are short. I slow down. | The lines are short I slow down.
+Example: Omar tapped the rhythm. Ben wrote a long line.
 
-Wrong: The lines are short I slow down. (U).
+Wrong: Omar tapped the rhythm Ben wrote a long line. (U).
 
 ## s01-A27-name
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Proper-name capitals, 27: scored from your convention slips. Write nothing here.
+Prompt: Proper-name capitals, 27: scored from your convention slips.
 
-Answer: capitalizes proper names and titles. These teacher-only illustrations are not practice prompts.
+Answer: capitalizes proper names and titles.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: I read about William Carlos Williams. | I read about william Carlos Williams.
+Example: Today Nina read A Birthday.
 
-Wrong: I read about william Carlos Williams. (V).
+Wrong: Today nina read a birthday. (V).
 
 ## s01-A27-opening
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Day 24 sentence opening on the convention slip.
 
-Prompt: Sentence-opening capital, 27: scored from your convention slips. Write nothing here.
+Prompt: Sentence-opening capital, 27: scored from your convention slips.
 
 Answer: Repairs the opening capital in the supplied sentence while preserving its meaning.
 
 Look for: Check the opening capital in C24-opening's supplied sentence. Accept a repair that keeps its meaning. A substitute sentence gives no evidence of this repair. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The page rests beside a lamp. | the page rests beside a lamp.
+Example: The cat came in from the wet porch.
 
-Wrong: the page rests beside a lamp. (AF).
+Wrong: the cat came in from the wet porch. (AF).
 
 ## s01-A27-speech-comma
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Speech comma, 27: scored from your convention slips. Write nothing here.
+Prompt: Speech comma, 27: scored from your convention slips.
 
-Answer: puts comma after reporting clause. These teacher-only illustrations are not practice prompts.
+Answer: puts comma after reporting clause.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The reader said, "I notice the colors." | The reader said "I notice the colors."
+Example: Leila said, "Please do not use that."
 
-Wrong: The reader said "I notice the colors." (AG).
+Wrong: Leila said "Please do not use that." (AG).
 
 ## s01-A27-speech-marks
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Speech quotation marks, 27: scored from your convention slips. Write nothing here.
+Prompt: Speech quotation marks, 27: scored from your convention slips.
 
-Answer: encloses speech with paired marks. These teacher-only illustrations are not practice prompts.
+Answer: encloses speech with paired marks.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: The reader said, "I notice the colors." | The reader said, "I notice the colors.
+Example: Leila said, "Please do not use that."
 
-Wrong: The reader said, "I notice the colors. (W).
+Wrong: Leila said, "Please do not use that. (W).
 
 ## s01-A27-quote-comma
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Text quotation comma, 27: scored from your convention slips. Write nothing here.
+Prompt: Text quotation comma, 27: scored from your convention slips.
 
-Answer: uses comma introducing quotation. These teacher-only illustrations are not practice prompts.
+Answer: uses comma introducing quotation.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: Williams begins, "so much depends"; the thought continues on the next line. | Williams begins "so much depends"; the thought continues.
+Example: The page states, "The latch clacked twice."
 
-Wrong: Williams begins "so much depends"; the thought continues. (AG).
+Wrong: The page states "The latch clacked twice." (AG).
 
 ## s01-A27-quote-marks
 
-Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
+Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Text quotation marks, 27: scored from your convention slips. Write nothing here.
+Prompt: Text quotation marks, 27: scored from your convention slips.
 
-Answer: marks exact borrowed words with paired marks. These teacher-only illustrations are not practice prompts.
+Answer: marks exact borrowed words with paired marks.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Samples: Williams begins, "so much depends"; the thought continues on the next line. | Williams begins, "so much depends; the thought continues.
+Example: The page states, "The latch clacked twice."
 
-Wrong: Williams begins, "so much depends; the thought continues. (W).
+Wrong: The page states, "The latch clacked twice. (W).

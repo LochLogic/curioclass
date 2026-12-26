@@ -41,7 +41,7 @@ Use the plain weekly passage for pairs and the marked copy for the model. Each p
 
 ## Marking
 
-Same scale: shown, shown with help, not yet seen. Reading records are filed on the check sheet for days 35 and 36. A recording note names one move the child made and one next try, for example: "You paused at each full stop. Next, reread the long sentence more slowly." Scores come only from the records, never from an exit.
+Same scale: shown, shown with help, not yet seen. Reading records are filed on the check sheet for days 35 and 36. A recording note names one move the child made and one next try, for example: "You paused at each period. Next, reread the long sentence more slowly." Scores come only from the records, never from an exit.
 
 ## Exit records
 

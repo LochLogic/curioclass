@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards for the teacher, days 78 to 81
 
@@ -11,7 +12,7 @@ Read one prompt at a time. Announce invented cases. Keep each new card covered u
 
 ## Day 78
 
-- **s03-X78v2.** Reread aloud twice the first paragraph of A Butterfly Visits (Butterflies visit in the daytime); say first that probes means pokes in to look. Say: "Tell why the butterfly probes the flower, with so or because."
+- **s03-X78v2.** Reread aloud twice the first paragraph of A Butterfly Visits (Butterflies visit in the daytime); say first that probes means pokes in to look. Say: "Why does the butterfly want what it finds in the flower? Name what it finds. Use so or because."
 - **s03-X78bv2.** Reread aloud twice article 01-c, paragraph 4 (A big difference). Say: "Say the word for an animal like the butterfly that moves pollen between plants."
 - **s03-X78F.** Say "rattle." Read "I hear a rattle." Repeat "rattle." Write the word you hear. Child slip: Write the missing word. I hear a ____.
 
@@ -40,7 +41,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 ## Day 81
 
 - **s03-X81.** This card is invented for practice. Show a flower picture with three numbered arrows. Read aloud twice: "A bumblebee reaches into a bell-shaped flower. Pollen sticks to her. Then she flies to a second bell-shaped flower. Pollen touches its sticky top." Say: "Point to the arrow that matches Then she flies to a second bell-shaped flower."
-- **s03-X81b.** Same card and picture. Say: "Say what moves along that arrow."
+- **s03-X81b.** Same card and picture. Say: "Say what moves from the first flower to the second, and what carries it."
 - **s03-X81F.** Say "beetle." Read "A beetle can crawl." Repeat "beetle." Write the word you hear. Child slip: Write the missing word. A ____ can crawl.
 
 Point to the numbered arrow on the exit picture and mime what travels.

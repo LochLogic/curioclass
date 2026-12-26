@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 Grandpa had a box of buttons on his desk, beside a basket of colorful thread. Nell liked to sort them while he worked. She made a row of blue ones and a ring of green ones around a silver coin. The red ones made a fine long train.
 
 One chilly morning a shiny red button fell off her coat. It rolled under the bed and slipped into a crack. Nell took her coat to Grandpa and showed him the empty spot.
@@ -27,6 +28,7 @@ She went back to the box and found a large black button. It had a bright gold ri
 "Now it has an engine," she said. "You can take the last car."
 
 Grandpa put the button on her coat. When Nell went out to play, she looked down at the bright red spot. One little part of her train was going on a very long trip.
+<!-- reading-text:end -->
 
 ## Source
 

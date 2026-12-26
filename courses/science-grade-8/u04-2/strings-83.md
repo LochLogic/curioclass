@@ -1,0 +1,16 @@
+---
+piece: blank
+course: science-grade-8
+unit: 4.2
+version: draft
+credit: Adapted from OpenSciEd Unit 8.4, lesson 3, https://openscied.org/instructional-materials/8-4-earth-in-space/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+---
+# Printed strings for day 83
+
+Print at full size, 100 percent. Each line is as long as the lit part of one circle on the ball, worked out for the set-up in class. Measure each line from end to end.
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 30" width="400" role="img" aria-label="A bar of 10 centimeters." font-family="Helvetica" font-size="14" fill="#111"><line x1="6" y1="24" x2="384.0" y2="24" stroke="#111" stroke-width="2.5"/><line x1="6" y1="18" x2="6" y2="30" stroke="#111" stroke-width="2.5"/><line x1="384.0" y1="18" x2="384.0" y2="30" stroke="#111" stroke-width="2.5"/><text x="195.0" y="16" text-anchor="middle">This bar must measure 10 centimeters.</text></svg>
+
+<div style="margin:.16in 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 48" width="560" role="img" aria-label="Place 1, northern circle. A line with a short mark at each end." font-family="Helvetica" font-size="14" fill="#111"><text x="2" y="14" text-anchor="start" font-weight="bold">Place 1, northern circle</text><line x1="6" y1="34" x2="520.0" y2="34" stroke="#111" stroke-width="4"/><line x1="6" y1="26" x2="6" y2="42" stroke="#111" stroke-width="2"/><line x1="520.0" y1="26" x2="520.0" y2="42" stroke="#111" stroke-width="2"/></svg></div><div style="margin:.16in 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 48" width="560" role="img" aria-label="Place 1, southern circle. A line with a short mark at each end." font-family="Helvetica" font-size="14" fill="#111"><text x="2" y="14" text-anchor="start" font-weight="bold">Place 1, southern circle</text><line x1="6" y1="34" x2="308.4" y2="34" stroke="#111" stroke-width="4"/><line x1="6" y1="26" x2="6" y2="42" stroke="#111" stroke-width="2"/><line x1="308.4" y1="26" x2="308.4" y2="42" stroke="#111" stroke-width="2"/></svg></div><div style="margin:.16in 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 48" width="560" role="img" aria-label="Place 2, northern circle. A line with a short mark at each end." font-family="Helvetica" font-size="14" fill="#111"><text x="2" y="14" text-anchor="start" font-weight="bold">Place 2, northern circle</text><line x1="6" y1="34" x2="308.4" y2="34" stroke="#111" stroke-width="4"/><line x1="6" y1="26" x2="6" y2="42" stroke="#111" stroke-width="2"/><line x1="308.4" y1="26" x2="308.4" y2="42" stroke="#111" stroke-width="2"/></svg></div><div style="margin:.16in 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 48" width="560" role="img" aria-label="Place 2, southern circle. A line with a short mark at each end." font-family="Helvetica" font-size="14" fill="#111"><text x="2" y="14" text-anchor="start" font-weight="bold">Place 2, southern circle</text><line x1="6" y1="34" x2="520.0" y2="34" stroke="#111" stroke-width="4"/><line x1="6" y1="26" x2="6" y2="42" stroke="#111" stroke-width="2"/><line x1="520.0" y1="26" x2="520.0" y2="42" stroke="#111" stroke-width="2"/></svg></div>
+
+At both places the lamp was 45 centimeters from the middle of the ball. N leaned toward the lamp at place 1, and away from it at place 2.

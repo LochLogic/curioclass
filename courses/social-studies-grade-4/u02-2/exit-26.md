@@ -8,7 +8,7 @@ teacher_note: Use this slip only. Keep any accompanying source visible. Collect 
 ---
 # Day 26 exit ticket
 
-Federal policy scenario: cargo is loaded at Montreal for transport to another port.
+Federal policy scenario: cargo is loaded at Montreal.
 Maker: Transport Canada. Purpose: explain cargo rules. Date: undated.
 Original factual summary of its [cargo policy](https://tc.canada.ca/en/corporate-services/policies/domestic-international-cargo-canada-s-coasting-trade).
 

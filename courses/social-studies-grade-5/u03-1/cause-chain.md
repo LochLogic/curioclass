@@ -1,5 +1,5 @@
 ---
-piece: sheet
+piece: opener
 course: social-studies-grade-5
 unit: 3.1
 stretch: 3

@@ -8,3 +8,50 @@ WIDA.ELD-LA.K.Inform.Expressive,report,introduce,Introduce a topic and give two 
 WIDA.ELD-LA.K.Inform.Expressive,page,introduce,Introduce a topic and show two facts with drawings and labels,1,1.1
 ~WIDA.ELD-SI.K-3.Inform,describe,describe,"Describe a named object with color, part and use",1,1.1
 ~WIDA.ELD-SI.K-3.Inform,step,follow,Follow one nearby direction,1,1.1
+~WIDA.ELD-SI.K-3.Narrate,tell,share,Share two witnessed steps with time cues and matching pictures,2,2.1
+~WIDA.ELD-SI.K-3.Narrate,echo,respond,Say back an action the partner named,2,2.1
+WIDA.ELD-LA.K.Narrate.Interpretive,who,identify,Name the character,2,2.1
+WIDA.ELD-LA.K.Narrate.Interpretive,place,locate,Locate the starting place,2,2.1
+WIDA.ELD-LA.K.Narrate.Interpretive,detail,identify,Find a telling detail,2,2.1
+WIDA.ELD-LA.K.Narrate.Interpretive,order,sequence,Put three events in order,2,2.1
+WIDA.ELD-LA.K.Narrate.Interpretive,ask,ask,Ask what a word means,2,2.1
+WIDA.ELD-LA.K.Narrate.Interpretive,answer,answer,Answer about a word in a new context,2,2.1
+WIDA.ELD-LA.K.Narrate.Expressive,retell,narrate,Introduce who and where and tell three linked parts with time cues and past actions,2,2.1
+WIDA.ELD-LA.K.Narrate.Expressive,page,narrate,Set up and draw a connected story with time labels,2,2.1
+WIDA.ELD-SC.K.Inform.Interpretive,topic,identify,Identify the subject from hearing,3,3.1
+WIDA.ELD-SC.K.Inform.Interpretive,group,classify,Group by a heard clue,3,3.1
+WIDA.ELD-SC.K.Inform.Interpretive,facts,match,Match details to pictures,3,3.1
+WIDA.ELD-SC.K.Inform.Expressive,talk,describe,Introduce a topic and give spoken details,3,3.1
+WIDA.ELD-SC.K.Inform.Expressive,page,describe,Show a topic and its details with labels,3,3.1
+~WIDA.ELD-SI.K-3.Narrate,tell,recount,Tell three observations with time language and picture matches,3,3.1
+~WIDA.ELD-SI.K-3.Narrate,echo,respond,Return one part to a partner,3,3.1
+~WIDA.ELD-SI.K-3.Explain,reason,explain,Join a choice to a pictured reason with because,3,3.1
+WIDA.ELD-SC.K.Explain.Interpretive,question,match,Find the test question or design problem,4,4.1
+WIDA.ELD-SC.K.Explain.Interpretive,pattern,identify,Find the repeated result,4,4.1
+WIDA.ELD-SC.K.Explain.Interpretive,cause,identify,Match the observation to its cause,4,4.1
+WIDA.ELD-SC.K.Explain.Expressive,test,tell,State the test question and compare results against the goal with a cause,4,4.1
+WIDA.ELD-SC.K.Explain.Expressive,link,report,Report what happened and connect it to its cause,4,4.1
+WIDA.ELD-SC.K.Explain.Expressive,labels,label,Label the action and result for a reader,4,4.1
+~WIDA.ELD-SI.K-3.Explain,purpose,explain,Show and explain ordered actions with details for the listener and a closing purpose,4,4.1
+WIDA.ELD-SS.K.Inform.Interpretive,clues,identify,Identify work from heard details,5,5.1
+WIDA.ELD-SS.K.Inform.Expressive,page,show,Represent work for a reader,5,5.1
+WIDA.ELD-SS.K.Inform.Expressive,service,describe,Describe a helper and the service provided,5,5.1
+~WIDA.ELD-SI.K-3.Argue,vote,give,Give a reasoned choice and respond to another view,5,5.1
+WIDA.ELD-MA.K.Inform.Interpretive,name,identify,Identify a named solid,6,6.1
+WIDA.ELD-MA.K.Inform.Interpretive,clue,use,Use a feature clue to find a solid,6,6.1
+WIDA.ELD-MA.K.Inform.Interpretive,hear,match,Match a heard comparison to two groups,6,6.1
+WIDA.ELD-MA.K.Inform.Interpretive,read,match,Match a supported printed relation to two groups,6,6.1
+WIDA.ELD-MA.K.Inform.Expressive,page,show,"Show the sort, shape detail and comparison for a reader",6,6.1
+WIDA.ELD-MA.K.Inform.Expressive,report,describe,"Describe groups, a feature and a comparison for a listener",6,6.1
+~WIDA.ELD-SI.K-3.Argue,reply,defend,Defend a placement and respond to another rule,6,6.1
+WIDA.ELD-LA.1.Inform.Interpretive,heading,identify,Identify the topic through a heading and organize heard facts around it,7,7.1
+WIDA.ELD-LA.1.Inform.Interpretive,caption,identify,Identify the caption giving a pictured fact,7,7.1
+WIDA.ELD-LA.1.Inform.Expressive,page,compose,"Compose a fact page with heading, caption, two facts and closing",7,7.1
+WIDA.ELD-LA.1.Inform.Expressive,tell,tell,Tell facts about a pictured tool,7,7.1
+~WIDA.ELD-SI.K-3.Inform,guide,give,"Give a partner usable information about a tool or routine, building to two ordered commands and a listener check",7,7.1
+~WIDA.ELD-SI.K-3.Inform,follow,follow,Follow two ordered classroom actions,7,7.1
+~WIDA.ELD-SI.K-3.Narrate,exchange,recount,Recount a shared event in three parts with time words and ask what happened next.,8,8.1
+WIDA.ELD-LA.1.Narrate.Interpretive,follow,follow,"Follow who, where and the sequence of events in a heard story.",8,8.1
+WIDA.ELD-LA.1.Narrate.Interpretive,lesson,infer,Infer a lesson from events and distinguish a closing from an action.,8,8.1
+WIDA.ELD-LA.1.Narrate.Expressive,retell,retell,"Retell with characters, setting, past actions, time links and a lesson.",8,8.1
+WIDA.ELD-LA.1.Narrate.Expressive,compose,compose,Compose linked events in the past with a closing that conveys learning.,8,8.1

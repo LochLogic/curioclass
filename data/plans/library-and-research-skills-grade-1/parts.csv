@@ -1,0 +1,18 @@
+code,part,verb,text,stretch,unit
+AASL.I.A.2,know,say,Say a true fact from memory before looking.,1,1.1
+~AASL.V.C.1,wonder,say,Say one question about the topic.,1,1.1
+~AASL.IV.A.2,choice,list,Choose a likely book for a fact question from two kinds.,1,1.1
+~AASL.IV.A.2,reason,list,Explain how a book feature helps answer the question.,1,1.1
+~AASL.IV.B.1,heading,search,Select a useful heading for a question.,2,2.1
+~AASL.IV.B.1,number,search,Track the heading to its page number.,2,2.1
+~AASL.IV.B.1,detail,search,Find evidence on the given page.,2,2.1
+~AASL.VI.A.1,stop,use,Close a surprise and alert an adult who reassures.,2,2.1
+~AASL.VI.A.1,privacy,use,Keep name and school off a page.,2,2.1
+~AASL.III.D.1,finding,speak up,Tell a visible detail from the given picture.,3,3.1
+~AASL.II.A.1,helper,notice and name,Identify what a teammate actually did.,3,3.1
+~AASL.VI.B.2,title,name,Copy the words naming the book.,3,3.1
+~AASL.VI.B.2,author,name,Copy the name of its writer.,3,3.1
+~AASL.I.B.3,page,make,Make a labeled drawing and a sentence answering a research question.,4,4.1
+~AASL.I.C.1,learn,respond,Tell what another page taught you.,4,4.1
+~AASL.I.C.2,star,give,Identify a specific strength.,4,4.1
+~AASL.I.C.2,wish,give,"Offer a kind, useful change to the work.",4,4.1

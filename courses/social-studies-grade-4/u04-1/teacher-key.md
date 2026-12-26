@@ -17,9 +17,10 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 
 ## Day 60
 
-- **X60-1** asks: Write a supporting question for this exhibit.
-  - Answer: How did voyages change control of land already inhabited?
+- **X60-1** asks: For this exhibit, write your own supporting question, not one from the lesson. Ask how arrivals changed one part of life for people already there. Say which part.
+  - Answer: Example: How did the arrivals change where people on shore could fish?
   - Wrong: Which ship looks prettiest? (error R, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+  - Wrong: How did arrivals affect people on shore? (error x, Repeats the directions and names no part of life. Judge evidence separately from spelling; permit dictation)
 - **X60-2** asks: Explain why answering your question matters to these descendants.
   - Answer: They need accurate labels about their ancestors and living communities.
   - Wrong: I like ships. (error R, Predicted, untested. Judge evidence separately from spelling; permit dictation)

@@ -3,6 +3,7 @@ piece: story
 course: science-kindergarten
 unit: 3.2
 version: retrofit draft 2026-12-15, not yet taught
+audience: teacher
 credit: ours
 ---
 # Check cards, days 29 to 31 (mid-year)
@@ -69,7 +70,7 @@ Prepare 30 named sets of four pictures with separate large paper pointers. Keep 
 
 **Picture 31a.** A toy truck at one line. First pair, the same truck both times. Second pair, a larger truck for the harder push. Use thin then thick arrows in both pairs.
 
-**Read aloud.** "Invented for practice, not scored. Pip pushes a toy truck gently, then harder. Two picture pairs: pair one is the same truck both times from the same line, pair two is a different truck for the harder push. Touch the pair that tests how hard."
+**Read aloud.** "Invented for practice, not scored. Pip pushes a toy truck gently, then harder. Two picture pairs. Look at the truck and the start line in each pair. Touch the pair that tests how hard."
 
 **Picture 31b.** Three morning and afternoon pairs. Afternoon marks show cooler, cooler, warmer.
 

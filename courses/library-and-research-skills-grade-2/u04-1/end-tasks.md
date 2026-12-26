@@ -1,0 +1,11 @@
+---
+piece: blank
+course: library-and-research-skills-grade-2
+unit: 4.1
+version: draft
+credit: Curio Class
+teacher_note: One for the room and one per table on day 28. Children match the picture on their returned sheet to a table. Take every copy away before the fresh try.
+---
+# Five tables
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 112" width="100%" height="112" role="img" aria-label="Five table pictures: Kinds, Credit, Find it, Boxes, Reports"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(60 44) scale(1)"><ellipse cx="-6" cy="-6" rx="26" ry="26" fill="#cfe9f5"/><path d="M13 14 L34 34" fill="none"/></g><text x="60" y="102" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Kinds</text><g transform="translate(180 44) scale(1)"><rect x="-30" y="-32" width="60" height="64" rx="4" fill="#ffdf85"/><path d="M-18 -14 H18 M-18 0 H18" fill="none"/><text x="0" y="24" font-family="Arial" font-size="16" fill="#102833" stroke="none" text-anchor="middle">by</text></g><text x="180" y="102" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Credit</text><g transform="translate(300 44) scale(1)"><rect x="-22" y="-32" width="44" height="64" rx="4" fill="#cfe9f5"/><rect x="-16" y="0" width="32" height="24" rx="2" fill="white"/><path d="M-10 8 h20 M-10 16 h20" fill="none"/></g><text x="300" y="102" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Find it</text><g transform="translate(420 44) scale(1)"><rect x="-42" y="-22" width="38" height="44" rx="6" fill="white"/><rect x="4" y="-22" width="38" height="44" rx="6" fill="white"/></g><text x="420" y="102" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Boxes</text><g transform="translate(540 44) scale(1)"><rect x="-40" y="-32" width="36" height="62" rx="4" fill="#badbc0"/><rect x="4" y="-32" width="36" height="62" rx="4" fill="#ffdf85"/><path d="M-32 -14 h20 M-32 0 h20 M12 -14 h20 M12 0 h12" fill="none"/></g><text x="540" y="102" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Reports</text></g></svg></div>

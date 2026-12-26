@@ -35,6 +35,6 @@ Papers in a folder with a single strip below them. Print “the folder holds pap
 
 ## Day 33 (s01-X33)
 
-This card is invented for practice. A speaker (the teacher) says: "A tub in the yard has a hole near the top. Extra rain goes out of the hole." A partner (the teacher) says: "I heard where the extra rain goes." Show two pictures: rain running out of the hole onto the grass; rain sitting on the lid. Ask: "Which picture supports both speakers?" Every child points and holds the choice.
+This card is invented for practice. A speaker (the teacher) says: "A tub in the yard has a hole near the top. Extra rain goes out of the hole." A partner (the teacher) says: "I heard where the extra rain goes." Show two pictures: rain running out of the hole onto the grass; rain sitting on the lid. Ask: "Which picture supports both speakers?" Every child points and holds the choice. Then say: "Add one fact, or ask one question."
 
 Rain leaving a hole in a tub onto grass beside rain resting on a lid.

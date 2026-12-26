@@ -36,8 +36,10 @@ Ledger: look terms up with `python -X utf8 scripts/ledger.py show {SUBJ} --befor
 
 Gates: run {GATE}, from the very first run, before you change anything (that run stores the baseline itself); never run plan.py check or lesson.py check on their own. Run it after your last day, and again after fixes. Before you report, look in its output for your day numbers and "materials": every materials.csv FAIL naming your days is yours to fix (add the day to the existing row's used_days, or drop a day the day never names). Failures for days not yet written are expected.
 
+{VOICE}
+
 {COMMON}
 
-Edit only: your days' files, data/plans/{COURSE}/ rows for your days, and the ledger through ledger.py.
+Edit only: your days' files, data/plans/{COURSE}/ rows (hard-to-see.csv included) for your days, and the ledger through ledger.py.
 
-Last message, under 250 words: per day, the file, teacher prose words, student page words and sides; ledger rows added (and any planned-only review you taught as new); gate failures left and why; template points; any change to days.csv or the plan; anything a reader should look at first.
+Last message, under 250 words: per day, the file, preparation and marking minutes, teacher prose words, student page words and sides; ledger rows added (and any planned-only review you taught as new); gate failures left and why; template points; any change to days.csv or the plan; anything a reader should look at first.

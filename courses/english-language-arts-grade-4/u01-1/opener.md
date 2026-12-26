@@ -81,10 +81,13 @@ respond privately, reread. Keep dated work and supports without scores.
 Day 1 uses September 4's gate draft and revision only.
 Day 2 keeps September 20, on reading-002.md, for its exit. Day 3 keeps October 9,
 on reading-003.md, for its exit, and October 5 for day 4. Day 4 releases October 5's
-opening poem, on reading-004.md, for X04. The separate rhythm response, P4-X1, uses the first
-two Independent reading minutes. The commentary, on reading-004-later.md, follows its collection.
-The day 3 summary uses the final three Skills minutes, after the exit.
+opening poem, on reading-004.md, for X04. The separate rhythm response, P4-X1, uses minutes two and three of Independent reading. The commentary, on reading-004-later.md, follows its collection. Hold the rest from “Omar read it fast” until after X33.
+The day 3 summary uses the last three Independent reading minutes (the last two listeners use the first three), after the exit.
 Use extra-records.md for these paper responses, not a spoken substitute.
-Role listening: six pairs on day 1, children 1 to 12; six pairs on day 4,
-children 13 to 24. Day 8 reaches children 25 to 30 in three pairs.
+Role listening: three pairs on day 1, children 1 to 6, and three on day 4,
+children 7 to 12. Hear six pairs on day 8, children 13 to 24.
 Each pair has two minutes. Retain actual speech separately from the paper role notes.
+
+## Skills papers
+
+In Together use the two practice words and the sentence for the day on the blank practice sheet (u01-1/dictation.md). Keep the spelling slip (u01-1/spelling.md) separate. At the Skills exit use the teacher’s word-key.md for two fresh words. Collect both spellings before uncovering today’s section of word-boxes.md. Mark the division and meaning separately on the unit record. Return the four marks privately at the next teaching warm-up for word work.

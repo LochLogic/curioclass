@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 When the costume for the school play arrived, Dev was delighted to find a pocket inside the long green coat. The outside pockets were only painted squares. This one was deep enough to hold the wooden key he would need in the final scene.
 
 He slipped the key inside and practiced his entrance in front of his sister. By the time he reached the painted castle door, the key had disappeared.
@@ -25,6 +26,7 @@ Dev considered the question. His character was supposed to be a traveler who had
 He threaded a green ribbon through the handle of the key and tied the ribbon to his belt. At the castle door he lifted the key slowly, giving everyone a chance to see it.
 
 That evening his sister repaired the pocket anyway. On opening night it held a tiny folded note wishing him luck.
+<!-- reading-text:end -->
 
 ## Sources
 

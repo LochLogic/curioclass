@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1
 credit: ours
-teacher_note: Keep sealed until 4b. The friend put the skateboard away and tripped on the path. The friend says their knee hurts. An adult is nearby.
+teacher_note: Keep sealed until 4b. The friend put the skateboard away and tripped on the path. The friend says their knee hurts.
 ---
 
 # Day 50 · 4b

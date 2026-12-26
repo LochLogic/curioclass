@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit prompts, section 1.1
 
@@ -19,5 +20,5 @@ Teacher copy. Keep covered until the ticket. Use one prompt per child. For a pap
 - **Foundations 4 (s01-XF4).** Dictate twice: “The cat hid in a box.” Repeat “box.” Each child spells it alone with letter cards. Collect every strip. Key: box. Mark Q for a missed spelling pattern.
 - **Day 5 (s01-X5v2).** Reread aloud twice chapter 5 from "A boy with a striped hat" to "I remember." Say: "Tell me why Mira almost smiles, and how Leo helps her remember him."
 - **Foundations 5 (s01-XF5).** Dictate twice: “The frog sat on a stone.” Repeat “stone.” Each child spells it alone with letter cards. Collect every strip. Key: stone. Mark Q for a missed spelling pattern.
-- **Day 6 (s01-X6v2).** Reread aloud twice chapter 6 from "Mira's hands started to fold" to "a warm desk." Say: "Tell me what Mira looks at that helps her change."
+- **Day 6 (s01-X6v2).** Reread aloud twice chapter 6 from "Mira's hands started to fold" to "Can I be your partner for turn and talk?" Say: "Tell me what Mira looks at that helps her change, and what she does then."
 - **Foundations 6 (s01-XF6).** Dictate twice: “Let us wait for the train.” Repeat “train.” Each child spells it alone with letter cards. Collect every strip. Key: train. Mark Q for a missed spelling pattern.

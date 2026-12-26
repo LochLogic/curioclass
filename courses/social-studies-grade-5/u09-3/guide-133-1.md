@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-08 U9-11 U9-12 U9-16 U9-17
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X133** Officials blocked entry despite the ruling. Federal enforcement helped students enter.
+**X133** Brown said separating public schools by race denied equal protection. State officials still blocked the students, so the ruling had to be enforced. It took federal action to get them inside. Copying the card without saying that the ruling needed action does not meet the second step.
 
 Contrast: Brown made every school immediately equal. (A)
 

@@ -51,7 +51,7 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Wrong: Every nation must be an independent country. (error L, Use L only if the child volunteers this incorrect claim. The item requires present government evidence, not a separate independent-country comparison)
   - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
   - Wrong: Chickasaw Nation has no government today. (error F, Card H describes elected officials and a court in the present)
-- **A3a** asks: Describe how E's library, park and lake lie relative to one another.
+- **A3a** asks: Describe where E's library is compared with the park. Then describe where the park is compared with the lake.
   - Answer: The library is northwest of the park, and the park is beside Lake Monona. Accept west of the park for the library.
   - Wrong: Library, park, lake. (error O, A feature list gives no location. Look for a library-to-park relationship and a park-to-lake relationship on E)
   - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)

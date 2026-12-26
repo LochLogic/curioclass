@@ -17,15 +17,15 @@ Look for: Cross out the entire claim; no dragon appears in the profile.
 
 ## s01-P19-1
 
-B closes the spoken words with paired marks.
+B copies the poem's words and closes them with paired marks.
 
-Look for: B closes the spoken words with paired marks.
+Look for: B copies the poem's words and closes them with paired marks.
 
 ## s01-P20-1
 
-B capitalizes the proper name and first word.
+B. It matches the entry and capitalizes the proper name and first word.
 
-Look for: B capitalizes the proper name and first word.
+Look for: B. It matches the entry and capitalizes the proper name and first word.
 
 ## s01-P21-1
 
@@ -41,9 +41,9 @@ Look for: Circle It; the opening gives no subject to an unfamiliar reader.
 
 ## s01-P22-2
 
-B contains a main clause and the dependent clause.
+B. It contains a main clause and the dependent clause, and it matches the entry.
 
-Look for: B contains a main clause and the dependent clause.
+Look for: B. It contains a main clause and the dependent clause, and it matches the entry.
 
 ## s01-R10
 

@@ -21,13 +21,15 @@ Keep each new case hidden until its exit. Read one item at a time exactly as pri
 
 **Item s02-X11b.** Invented for practice. The same pea shoot picture. Touch the part that faces the light. Cards: roots; leaves; flower.
 
-**Item s02-X11c.** Invented for practice. Three pictures of a pea shoot on a sill. In picture one, on Monday morning, the lamp is on the left and the shoot is straight. In picture two, on Monday afternoon, the lamp is now on the right and the shoot is still straight. Picture three is covered. The lamp stayed on the right until Thursday. Touch the picture of the shoot on Thursday. Cards: still straight; leaning to the right.
+**Item s02-X11c.** Invented for practice. Three pictures of a pea shoot on a sill. In picture one, on Monday morning, the lamp is on the left and the shoot is straight. In picture two, on Monday afternoon, the lamp is now on the right and the shoot is still straight. Picture three is covered. The lamp stayed on the right until Thursday. Move your finger along the pictures in day order. Then touch the picture of the shoot on Thursday. Cards: still straight; leaning to the right.
 
 All trace the dates before showing their choice.
 
 ## Day 12
 
-**Item s02-X12a.** Invented for practice. A vine by a window. One leaf is joined to its stem and tilted toward the window. One leaf has fallen and lies on the sill. Touch the leaf that the plant can use to face the light. Cards: the joined leaf; the fallen leaf.
+**Picture 12a, not read aloud.** The joined leaf is held up on its stem and tilted toward the window. The fallen leaf lies flat on the sill. For a child who cannot see a picture on this page, describe each part of it without saying which to choose. This is access, not help.
+
+**Item s02-X12a.** Invented for practice. Here are two leaves of a vine by a window. Look at each leaf. Touch the leaf that the plant can use to face the light.
 
 **Item s02-X12b.** Invented for practice. A bean sprout grows in a closed box with one hole on the left side; a lamp shines outside the hole. Picture one, Monday: the sprout is small and straight. The picture for Thursday is covered. Touch where the sprout points on Thursday. Cards: toward the hole; straight up; away from the hole.
 

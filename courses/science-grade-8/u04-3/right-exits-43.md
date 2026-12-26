@@ -1,0 +1,26 @@
+---
+piece: blank
+course: science-grade-8
+unit: 4.3
+version: draft
+credit: Adapted from OpenSciEd Unit 8.4, lessons 6 and 7, https://openscied.org/instructional-materials/8-4-earth-in-space/, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+---
+# Right answers for days 88 and 90
+
+## The Moon with sunlight from the top, day 88
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="480" role="img" aria-label="The same drawing with the dark halves shaded, and Earth’s shadow pointing down the page." font-family="Helvetica" font-size="14" fill="#111"><line x1="60" y1="26" x2="60" y2="66" stroke="#111"/><path d="M60 66 l-4 -8 h8 z" fill="#111"/><line x1="120" y1="26" x2="120" y2="66" stroke="#111"/><path d="M120 66 l-4 -8 h8 z" fill="#111"/><line x1="180" y1="26" x2="180" y2="66" stroke="#111"/><path d="M180 66 l-4 -8 h8 z" fill="#111"/><line x1="240" y1="26" x2="240" y2="66" stroke="#111"/><path d="M240 66 l-4 -8 h8 z" fill="#111"/><line x1="300" y1="26" x2="300" y2="66" stroke="#111"/><path d="M300 66 l-4 -8 h8 z" fill="#111"/><line x1="360" y1="26" x2="360" y2="66" stroke="#111"/><path d="M360 66 l-4 -8 h8 z" fill="#111"/><text x="8" y="18" text-anchor="start" font-weight="bold">sunlight</text><circle cx="200" cy="150" r="30" fill="#fff" stroke="#111" stroke-width="2"/><path d="M170.0 150.0 A30 30 0 0 0 230.0 150.0 z" fill="#888" stroke="#111"/><text x="162" y="155" text-anchor="end">Earth</text><circle cx="308.3" cy="212.5" r="20" fill="#fff" stroke="#111" stroke-width="2"/><path d="M288.3 212.5 A20 20 0 0 0 328.3 212.5 z" fill="#888" stroke="#111"/><text x="338.3" y="217.5" text-anchor="start">Moon</text><path d="M170 151 L230 151 L222 280 L178 280 z" fill="#ccc" stroke="none"/><circle cx="200" cy="150" r="30" fill="#fff" stroke="#111" stroke-width="2"/><path d="M170.0 150.0 A30 30 0 0 0 230.0 150.0 z" fill="#888" stroke="#111"/><text x="170" y="260" text-anchor="end">Earth’s shadow</text><line x1="228.6" y1="166.5" x2="289.2" y2="201.5" stroke="#111"/><line x1="291.3" y1="241.9" x2="325.3" y2="183.1" stroke="#111" stroke-width="3"/></svg>
+
+(b) More than half. The side that faces Earth has more of the lit half than of the dark half.
+
+(c) Earth’s shadow points down the page. The Moon is off to one side of it.
+
+<div style="page-break-before:always"></div>
+
+## Planet Ono, day 90
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" width="640" role="img" aria-label="Planet Ono from the side, with the shadows drawn. In P the moon’s shadow falls on Ono. In Q the moon is below Ono’s shadow." font-family="Helvetica" font-size="14" fill="#111"><line x1="312.0" y1="54.0" x2="272.0" y2="54.0" stroke="#111"/><path d="M272.0 54.0 l8 -4 v8 z" fill="#111"/><line x1="312.0" y1="99.0" x2="272.0" y2="99.0" stroke="#111"/><path d="M272.0 99.0 l8 -4 v8 z" fill="#111"/><line x1="312.0" y1="144.0" x2="272.0" y2="144.0" stroke="#111"/><path d="M272.0 144.0 l8 -4 v8 z" fill="#111"/><text x="8.0" y="16" text-anchor="start" font-weight="bold">P</text><text x="312.0" y="171.0" text-anchor="end">starlight</text><path d="M160.0 73.0 L6.0 82.9 L6.0 115.1 L160.0 125.0 z" fill="#ccc" stroke="none"/><line x1="56.0" y1="99.0" x2="264.0" y2="99.0" stroke="#444" stroke-width="1.5" stroke-dasharray="6 4"/><circle cx="160.0" cy="99.0" r="26" fill="#fff" stroke="#111" stroke-width="2"/><path d="M160.0 73.0 A26 26 0 0 0 160.0 125.0 z" fill="#888" stroke="#111"/><rect x="138.0" y="90.0" width="44" height="18" fill="#fff" stroke="none"/><text x="160.0" y="104.0" text-anchor="middle">Ono</text><path d="M245.0 90.0 L185.5 94.0 L185.5 104.0 L245.0 108.0 z" fill="#999" stroke="none"/><circle cx="245.0" cy="99.0" r="9" fill="#fff" stroke="#111" stroke-width="2"/><path d="M245.0 90.0 A9 9 0 0 0 245.0 108.0 z" fill="#888" stroke="#111"/><text x="245.0" y="84.0" text-anchor="middle">moon</text><line x1="632.0" y1="54.0" x2="592.0" y2="54.0" stroke="#111"/><path d="M592.0 54.0 l8 -4 v8 z" fill="#111"/><line x1="632.0" y1="99.0" x2="592.0" y2="99.0" stroke="#111"/><path d="M592.0 99.0 l8 -4 v8 z" fill="#111"/><line x1="632.0" y1="144.0" x2="592.0" y2="144.0" stroke="#111"/><path d="M592.0 144.0 l8 -4 v8 z" fill="#111"/><text x="328.0" y="16" text-anchor="start" font-weight="bold">Q</text><text x="632.0" y="171.0" text-anchor="end">starlight</text><path d="M480.0 73.0 L326.0 82.9 L326.0 115.1 L480.0 125.0 z" fill="#ccc" stroke="none"/><line x1="376.0" y1="99.0" x2="584.0" y2="99.0" stroke="#444" stroke-width="1.5" stroke-dasharray="6 4"/><circle cx="480.0" cy="99.0" r="26" fill="#fff" stroke="#111" stroke-width="2"/><path d="M480.0 73.0 A26 26 0 0 0 480.0 125.0 z" fill="#888" stroke="#111"/><rect x="458.0" y="90.0" width="44" height="18" fill="#fff" stroke="none"/><text x="480.0" y="104.0" text-anchor="middle">Ono</text><circle cx="395.0" cy="151.0" r="9" fill="#fff" stroke="#111" stroke-width="2"/><path d="M395.0 142.0 A9 9 0 0 0 395.0 160.0 z" fill="#888" stroke="#111"/><text x="395.0" y="179.0" text-anchor="middle">moon</text></svg>
+
+P is a solar eclipse. The moon’s shadow falls on part of Ono.
+
+Q is not an eclipse. The moon passes below Ono’s shadow. It would have to be level, straight behind Ono.

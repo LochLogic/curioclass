@@ -1,0 +1,110 @@
+day,idea,kind,note
+1,"The taller solid and the longer one hold the same twelve cubes, so neither takes up more space.",moves,Students who choose by height want to line the two up.
+2,"A box with one empty place still has the same space inside, even though the count is one less.",hidden,The missing cube is the part that nobody counts.
+3,"The total grows by a whole layer each time, not by one cube or one row.",moves,Lifting on a layer in one piece shows it.
+4,"Cubes at the back and inside are there, though the picture never shows them.",hidden,Taking the top layer off shows a cube that no face showed.
+5,"The area of the base counts the cubes in one layer, though one is flat and the other fills space.",picture is enough,A gridded base beside the prism shows it.
+6,Parentheses make the whole sum repeat. Without them only the second number does.,picture is enough,One bar and equal bars show it.
+7,The same number of cubic inches and cubic centimeters is not the same space.,picture is enough,A cube of each size in the hand shows it.
+8,"The top part of a stepped solid is shorter than the full height, because the cut is not at the ground.",picture is enough,Measuring from the cut shows it.
+9,"Two cuts give different parts and the same total, because no space moves.",many tries,Shading each part in its own color finds space counted twice.
+10,Two heights over one base add before they multiply.,picture is enough,A stack with one base shows it.
+11,"Any face can be the base, and the volume stays the same.",moves,Turning a box shows it.
+12,"A container drawn as a prism has no walls, doors or bent sides, and that is a choice.",hidden,Students know what a real container has.
+13,The check shows what each student can do alone.,none,No new idea.
+14,"One mistake can be named, fixed and tried on a new solid or expression.",picture is enough,A right example beside a wrong one.
+15,"Three sandwiches for four people can be shared with nothing left over, and the share is three fourths of one sandwich.",moves,Folding each strip and laying the shaded parts end to end shows it.
+16,Two drawings can be cut in different ways and still give each person the same amount.,picture is enough,Two drawings side by side can be compared by length.
+17,"A share is a number with one place on the line, the same place as its fraction.",picture is enough,"The strips, the equation and the line show one share."
+18,"What is left over can be cut, and the number of groups sets the size of the parts.",moves,Students see the last liters cut into as many parts as there are jars.
+19,"The same cut is made in every whole, so the reason works for any number of wholes.",hidden,A drawing shows one number of wholes. The reason is about all of them.
+20,The check shows what each student can do alone.,none,No new idea.
+21,"One mistake can be named, fixed and tried on a new sharing problem.",picture is enough,A right example beside a wrong one.
+32,"A part of a part is still a part of the whole strip, so all the other parts must be cut the same way.",moves,Folding one strip twice and opening it again shows all the equal parts.
+33,"Two cuts, one each way, make rows times columns of equal parts, even where the lines are not drawn.",moves,Folding a square both ways shows the parts that a single cut hides.
+34,"The side of a tile is a length, and its area is a much smaller part of one square unit.",many tries,Counting the tiles in one square unit for several sizes shows the pattern.
+35,"In 1/3 of a rope the whole is the rope, and in 1/3 meter the whole is a meter.",picture is enough,One tape with the whole meter in view shows both.
+36,A tape and a square look different and show the same fraction of a different whole.,picture is enough,"The tape is drawn above the square, with the same cuts."
+37,"A rectangle can go past the unit square, and the tiles are still named by the unit square.",hidden,A thick outline shows where one square unit ends.
+38,The same cut works for any amount and any number of equal shares.,hidden,A tape with no length on it stands for every amount.
+39,The same product can be a length in one story and an area in another.,picture is enough,A traced side and a shaded inside show the difference.
+40,The check shows what each student can do alone.,none,No new idea.
+41,"One mistake can be named, fixed and tried on a new problem.",picture is enough,A right example beside a wrong one.
+22,"One share is a division, and it is also a fraction of all the ribbon.",moves,Taking one part from each strip and laying the parts end to end shows both.
+23,"One tape can be cut in two ways, and the shaded amount is the same.",picture is enough,"One tape drawn twice, one above the other, shows it."
+24,"The denominator makes the shares, and the numerator takes some of them.",moves,Shading one share and then one more shows it.
+25,A tile with a side of 1/3 unit covers only 1/9 of the unit square.,picture is enough,Counting the tiles in one unit square shows it.
+26,"The rows are the shares, so counting tiles and multiplying the sides agree.",picture is enough,Covering all the rows but one shows one share.
+27,A product with a fraction can be more than the other number.,moves,"Rows are added one at a time, past one whole group."
+28,"The small part of the side is multiplied too, not just added.",picture is enough,Counting the parts inside the narrow rectangle shows it.
+29,"The braces hold one side of the rectangle, not one part of the area.",picture is enough,An expression beside a split rectangle shows it.
+30,One rectangle has a length unit for its edge and a square unit for its inside.,picture is enough,The edge in one color and the inside in another show it.
+31,"The side gets a new name, and the rectangle does not change.",moves,"Counting the rows aloud, whole by whole, shows it."
+42,"The first number is the total, even when it is smaller than the second number.",moves,"Folding one part of a sheet, and then counting parts across two sheets, shows both kinds of question."
+43,"One small piece is named by the whole tape, and not by the part it was cut from.",picture is enough,Carrying the small cuts across the whole tape shows it.
+44,"The shares put back together make the unit fraction again, and not one whole.",moves,Laying the shares end to end on the shaded part shows it.
+45,"The answer counts pieces, so it can be larger than the number of wholes.",moves,"Jumping along a number line, whole by whole, shows it."
+46,"The groups use up the whole total, and not just one whole.",moves,Jumping along the number line until the last jump lands on the total shows it.
+47,The same two numbers can measure a share or count groups.,picture is enough,"Two drawings side by side show it, one with a share marked and one with groups to count."
+48,"A quotient can be larger than the total, because the pieces are smaller than 1.",moves,"Cutting the same length into whole meters, and then into smaller pieces, shows it."
+49,"Every whole in a mixed number is cut into the same parts, and all the parts are counted.",hidden,A thick outline around one square meter shows where a whole ends.
+50,"The numbers in a story do not choose the operation, and the unknown does.",picture is enough,A table puts three stories with the same two numbers side by side.
+51,The same picture can be read as a division and as a multiplication.,picture is enough,Pointing to each number in one labeled tape shows both.
+52,"A larger denominator makes a smaller part, but it lets more parts fit.",many tries,Listing every pair of cards with its value shows why no other pair wins.
+53,The check shows what each student can do alone.,none,No new idea.
+54,"One mistake can be named, fixed and tried on a new problem.",picture is enough,A right example beside a wrong one.
+57,"The 2 in 24 stands for 20 groups, so its part is ten times as large as it looks.",picture is enough,Two products side by side show how far off the answer is when the 2 counts as ones.
+58,An empty part of the rectangle is a product that is missing from the total.,picture is enough,A drawn rectangle shows the empty part.
+59,"One short row holds three parts at once, and nothing is lost.",moves,"Moving three parts together into one row, with each digit still in its column, shows it."
+55,The check shows what each student can do alone.,none,No new idea.
+56,"A picture, an equation and a story can say the same thing.",picture is enough,Each repair box puts two of them side by side.
+60,"Ten of one unit become one of the next unit, and the small number stands for them.",moves,Ringing ten ones and moving them to the tens column shows it.
+61,"Each row holds one whole strip of the rectangle, and the second strip is much larger than it looks.",picture is enough,Two strips beside two rows show it.
+62,The same small digit is tens in one row and hundreds in the other.,picture is enough,A record in two colors keeps the two rows apart.
+63,"A zero still takes a step, and new tens can land in its place.",picture is enough,A finished record with the zero circled shows it.
+64,"Three products sit inside one row, and new units join them on the way.",picture is enough,The six products written beside the two rows show it.
+65,An estimate can be judged before the exact answer only when both numbers moved the same way.,many tries,Trying several pairs of easier numbers shows it.
+66,"What is left after a step is a number of people, and it still has to be put into groups.",picture is enough,A rectangle with a part that has no length yet shows it.
+67,"Two different cuts give the same whole length, because more groups first means fewer groups after.",moves,One cut that slides along the same rectangle shows it.
+68,"Each subtracted number stands for a number of whole groups, and only the groups are added.",picture is enough,A record with amounts on one side and groups on the other shows it.
+69,A first step can be close to the estimate and still be too many groups.,many tries,Trying a few more and a few less groups beside the total shows it.
+70,"A place with no groups still needs a zero, because what is left is less than ten groups.",picture is enough,The amount left beside the amount in ten groups shows it.
+71,"The area already counts every square, so it is the total and never a side.",picture is enough,A rectangle with the total written inside and a question mark on one side shows it.
+72,"What is left is still shared by every group, so each share gets one small part of every liter left.",picture is enough,One liter cut into 25 equal parts shows it.
+73,"A long sum of fractions is one division, because only the number of parts grows and their size stays the same.",picture is enough,A chain of equations with the same denominator in view shows it.
+74,"The same story numbers can ask for a product or a quotient, and only the missing number tells which.",picture is enough,One equation with a question mark that changes its place shows it.
+75,"One rectangle gives two questions: its area goes inside and is a product, and its length goes beside and is a factor.",picture is enough,A rectangle with numbers beside it and inside it shows it.
+76,"Each number in a record counts something, such as cubic feet, groups or bins.",picture is enough,A record with a word beside each number shows it.
+77,The check shows what each student can do alone.,none,No new idea.
+78,"One mistake can be named, fixed and tried on a new problem.",picture is enough,A right example beside a wrong one.
+79,"One tiny strip is one of 1,000 equal parts of the whole square, not one of ten.",hidden,"The other 999 strips are too small and too many to see on paper. One small square drawn larger, with an arrow to its place, shows where the strip belongs."
+80,"One shaded amount has several names, and only the size of the counted part changes.",picture is enough,"One shaded grid, counted in columns, squares and strips, shows it."
+81,"A digit tells how many, and its place tells of what.",picture is enough,A chart with one digit in each column shows it.
+82,"Ten of a smaller unit make one of the next, so the two directions are 10 and 1/10.",moves,"Trading one tenth for ten hundredths, with both pans still level, shows it."
+83,All the smaller places together cannot make up for one more of a larger place.,picture is enough,"A chart that lines up the units, with 85 thousandths beside one tenth, shows it."
+84,"Zooming in makes a step look larger, but the whole and the size of a thousandth stay the same.",moves,"Going from a line of tenths to hundredths to thousandths, one piece at a time, shows where the small steps sit."
+85,Two different masses can have the same rounded number.,picture is enough,Two points on one line that are nearer to the same mark show it.
+86,The two neighbors and the middle change when the place changes.,many tries,"One number rounded to several places, with a new line each time, shows it."
+87,Two decimals that look like neighbors have many numbers between them.,picture is enough,A line from 8.14 to 8.15 with ten steps shows it.
+88,A rounding can hide a difference that a finer place shows.,picture is enough,"Two numbers rounded side by side to ones, tenths and hundredths show the change."
+89,The check shows what each student can do alone.,none,No new idea.
+90,"One mistake can be named, fixed and tried on a new problem.",picture is enough,A right example beside a wrong one.
+91,"Ten hundredths are one tenth, so the trade changes the pieces and keeps the amount.",picture is enough,"Circling ten drawn dots, and drawing one line for them, shows it."
+92,A sum near the estimate has its digits in the right places.,none,The two easier numbers are written beside the sum.
+93,Digits in one column can be added only when they name the same unit.,picture is enough,A chart with one digit in each column shows which units met.
+94,A whole must be opened before hundredths can come from an empty tenths place.,moves,"One square becomes ten lines, and then one line becomes ten dots. Two drawings, before and after, show it."
+95,A right difference and the number taken away add back to the start.,none,The addition is written below the subtraction.
+96,One story fits both an addition and a subtraction equation.,picture is enough,"One bar for the total, with its two parts inside, gives both."
+97,"Twelve hundredths are 0.12, and not 1.2, because the count keeps its unit.",picture is enough,Twelve dots beside twelve small squares of a hundred square show the size.
+98,"One whole-number fact gives two decimal products, because only the unit changes.",none,"The fact is written once, with each unit named below it."
+99,"Every part of the decimal is multiplied, and each product has its own unit.",picture is enough,A long rectangle with a product in each part shows it.
+100,A tenth of a tenth is a hundredth.,moves,"Ten rows cross ten columns, and only the small squares where they cross count. A square drawn in two steps shows it."
+101,A rectangle for two decimals with two parts each has four parts.,picture is enough,An empty part of the drawing shows what was left out.
+102,Dividing by a tenth gives more groups than wholes.,picture is enough,"A bar of three wholes, with one whole cut into ten parts, shows it."
+103,"When one whole does not hold an exact number of groups, one place unit for both numbers does.",picture is enough,"A bar of 30 tenths, marked in groups of 6 tenths, shows it."
+104,A whole that is left over can be opened into ten tenths and shared again.,moves,"One bar is drawn in steps: share the ones, open the one that is left, and then share the tenths."
+105,"Every tenth has the same size, because the whole is the same for both numbers.",picture is enough,One bar shows the whole meter and the two more tenths side by side.
+106,The check shows what each student can do alone.,none,No new idea.
+107,"One mistake can be named, fixed and tried on a new problem.",picture is enough,A right example beside a wrong one.
+108,The check shows what each student can do alone.,none,No new idea.
+109,A repaired record can be proved a second way.,picture is enough,"Each repair box puts a right record beside a wrong one, and the retry asks for a proof."

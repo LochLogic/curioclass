@@ -18,4 +18,4 @@ Written cue ____________________________________________
 
 Independent correction date ______________________________
 
-Use the unit record scale. Mark each result separately. Keep the unaided first reading and closed-card spelling distinct.
+Mark met, partly met or not yet. Mark each result separately. Keep the unaided first reading and closed-card spelling distinct.

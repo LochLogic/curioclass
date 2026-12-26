@@ -82,7 +82,7 @@ In Warm-up, scan recall before giving reminders. Keep retrieval unscored. In Tog
   - Answer: Polk treats the land as United States land that Mexico invaded. Gutiérrez says both countries claimed it, and connects the war to United States expansion.
   - Wrong: Both say United States ownership was uncontested. (error G, One predicted content diagnosis; equivalent supported wording accepted)
 - **X89-2** asks: Name one claim that a boundary map could help test.
-  - Answer: The claim that the land belonged only to the United States, tested against the disputed boundaries.
+  - Answer: The claim that the land belonged only to the United States, or the claim that both countries claimed the strip between the rivers. A dated map of both claims can test either one. It cannot decide rightful ownership.
   - Wrong: Both accounts prove all their claims equally. (error G, One predicted content diagnosis; equivalent supported wording accepted)
 - **P89-1** asks: Identify the maker of the town notice.
   - Answer: The made-up town clerk.

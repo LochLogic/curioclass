@@ -9,13 +9,15 @@ credit: ours
 
 ## The mathematical work
 
-Review Partner turns and Return and repair from kindergarten. Start with the hook and
+Review Partner turns and Return and repair from kindergarten. Start with the warm-up dots and
 the nine grade 1 retrieval tasks. If the old facts record or dated work is available,
 read the supports used and the next practice need. Otherwise file day 1’s marks for the
 scheduled returns. Send the family note home on day 1.
 
 A related fact uses the same two parts and total. Cover or remove one part on a paper
-ten-frame and point to the other. Read equals as “is the same amount as.” Show the
+ten-frame and point to the other. Read equals as “is the same amount as.” Call
+7 = 5 + 2 a balanced equation: both sides are the same amount, so the total can come first
+or last. Show the
 part and whole for each equation before switching its sides. On day 3 use two frames
 for totals within 20. Locate an unknown change in a single arrival or removal before
 looking for its value.
@@ -36,8 +38,9 @@ letter. Keep the first mark and return it with the private cue on the named day.
 
 ## Before the section
 
-Prepare the hook, retrieval pictures, ten-frames, number and part cards, route strip,
-ten-cell strips, two-pile record and game strip. Fold wide paper scraps for cards,
+Prepare the warm-up dots, retrieval pictures, ten-frames, number and part cards, route strip,
+ten-cell strips, two-pile record and game strip. Keep the unit 1 quick record first; its back is
+for short notes on particular children. Fold wide paper scraps for cards,
 rule equal boxes for frames and use large paper squares for counters. Keep pieces on
 the table. Choose paired move cards and mixed-fact prompts in advance. Keep all
 reserved checks, including related equations in other orders, off the practice deck.

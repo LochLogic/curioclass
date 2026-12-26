@@ -184,7 +184,7 @@ s02-R26i,It is important.,,,R,Diagnose only if expressed. Visitor identifies pre
 s02-P15-1,All ask about maps.,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
 s02-P15-2,What caused ship illness?,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
 s02-P16-1,Father.,,,I,Diagnose only if expressed. Mother.
-s02-P16-2,1667 arrival.,,,A,Diagnose only if expressed. 1619 Virginia arrival; 1662 maternal law; 1667 baptism law.
+s02-P16-2,1667 arrival.,,,x,Match each event label to its year.
 s02-P17-1,Europe to Africa.,,,B,Diagnose only if expressed. Africa to Americas.
 s02-P17-2,Confined means choosing a route.,,,B,Diagnose only if expressed. Little space; held within; fresh air moving through.
 s02-P18-1,1619.,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
@@ -200,8 +200,8 @@ s02-P22-2,Legislature.,,,N,Diagnose only if expressed. Court.
 s02-P23-1,Everyone immediately.,,,P,Diagnose only if expressed. 28.
 s02-P23-2,Guaranteed equality.,,,O,Diagnose only if expressed. Property; no voting guarantee established.
 s02-P24-1,Source names without details.,,,H,"Diagnose only if expressed. Supported claim uses Smith chapter 2 and Vassall 1781. Each detail has a link. Keep separate components, not a paragraph."
-s02-R1a,People moved voluntarily.,,,B,"Diagnostic only, teach as new on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe."
-s02-R1b,People moved voluntarily.,,,B,"Diagnostic only, teach as new on 16. People have rights and were forced; goods are objects."
+s02-R1a,All arrows reversed.,,,x,"Diagnostic only, review on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe."
+s02-R1b,People moved voluntarily.,,,B,"Diagnostic only, review on 16. People have rights and were forced; goods are objects."
 s02-R2,Water alone explains every job.,,,H,"Diagnostic only, teach as new on 16. Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage."
 s02-P15-3,Both are the same account.,,,x,This response does not establish the intended distinction; no specific registered misconception is inferred.
 s02-P16-3,Father sets status in 1662.,,,I,"Diagnose only if expressed. Virginia General Assembly, 1662 and 1667; maternal status and baptism, respectively."
@@ -437,9 +437,9 @@ s04-P46-alt,U proves everyone entered every day.,,,x,Incorrect requested source 
 s04-K47-A,The request proves access.,,,A,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-F47-A,The path must be open.,,,A,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-K48-X,New Jersey.,,,X,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
-s04-F48-X,New York.,,,X,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
+s04-F48-X,Trenton is in New York and Saratoga is in New Jersey.,,,X,Reverses the states. Trace each site to its state again.
 s04-K48-Y,The deliveries repaired the bridge.,,,Y,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
-s04-F48-Y,Food access opened the storehouse.,,,Y,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
+s04-F48-Y,Trenton led to the French alliance. Saratoga gave Americans hope.,,,Y,Reverses the two effects. Match each win to what it changed.
 s04-K49-C,Building shelters is a battle.,,,C,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-F49-C,Winning a battle.,,,C,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
 s04-K49-L,Every army stopped fighting.,,,L,"Goes beyond or reverses the printed evidence. Invented record, not historical testimony."
@@ -762,7 +762,7 @@ s07-X100b,Legal permission means everyone agreed.,,,J,Compare with the correspon
 s07-X101,The Court ordered removal.,,,A,Compare with the corresponding idea in the key.
 s07-X101,The treaty proves everyone left willingly.,,,J,Compare with the corresponding idea in the key.
 s07-X102,They claimed control over every nation's land.,,,B,Compare with the corresponding idea in the key.
-s07-X103,Everyone chose a pleasant trip.,,,J,Compare with the corresponding idea in the key.
+s07-X103,Everyone chose to move.,,,J,Compare with the corresponding idea in the key.
 s07-X103b,All followed a single march.,,,K,Compare with the corresponding idea in the key.
 s07-X103b,The nations ceased to exist.,,,C,Compare with the corresponding idea in the key.
 s07-X104,Everyone in each group agreed.,,,D,Compare with the corresponding idea in the key.
@@ -783,7 +783,6 @@ s07-X110,Wanting freedom guaranteed success.,,,T,Compare with the corresponding 
 s07-X110b,They picked someone. He earned money.,,,H,Compare with the corresponding idea in the key.
 s07-X110b,Keeping earnings challenged control of labor. That is my only evidence.,,,U,Compare with the corresponding idea in the key.
 s07-Q1a,Worcester ordered removal.,,,A,Compare with the corresponding idea in the key.
-s07-Q1a,Printing first established Cherokee government.,,,I,Compare with the corresponding idea in the key.
 s07-Q1b,He governed every nation.,,,B,Compare with the corresponding idea in the key.
 s07-Q1c,The Supreme Court signed it.,,,A,Compare with the corresponding idea in the key.
 s07-Q1c2,Everyone freely agreed to move.,,,J,Compare with the corresponding idea in the key.
@@ -824,7 +823,7 @@ s07-P103,Every arrow represents the same Cherokee march.,,,K,Check the relevant 
 s07-P104,He thought that because it was his opinion.,,,R,Check the relevant clue separately. Accept equivalent supported responses.
 s07-P105,Every state gets F because Northern laws ended slavery everywhere.,,,V,Check the relevant clue separately. Accept equivalent supported responses.
 s07-P105w,Both families agreed to move.,,,J,Check the relevant clue separately. Accept equivalent supported responses.
-s07-P106,Both lines document a sale.,,,H,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P106,Both lines document a sale.,,,x,Point to the sale words in each account.
 s07-P107,One speaker did all the work alone.,,,G,Check the relevant clue separately. Accept equivalent supported responses.
 s07-P99w,Printing.,,,I,Check the review label before adding the next idea.
 s07-P100w,Newspaper readers gained that power by reading.,,,I,Check the review label before adding the next idea.
@@ -832,7 +831,7 @@ s07-P101w,The Supreme Court.,,,A,Check the review label before adding the next i
 s07-P102w,A leader of every nation.,,,B,Check the review label before adding the next idea.
 s07-P103w,The exact path each person walked.,,,K,Check the review label before adding the next idea.
 s07-P104w,Everyone in that nation agreed.,,,D,Check the review label before adding the next idea.
-s07-P106w,Everyone agreed to the work.,,,J,Check the review label before adding the next idea.
+s07-P106w,Everyone agreed to the work.,,,x,Ask whether a person in forced labor could say no.
 s07-P107w,One speech automatically changes the law.,,,G,Check the review label before adding the next idea.
 s07-P108,He was the enslaver who stopped the lessons.,,,Q,Check this component separately. Accept equivalent supported answers.
 s07-P109,The students must have written it because they delivered the request.,,,x,Check this component separately. Accept equivalent supported answers.
@@ -848,8 +847,8 @@ s07-R112FQ,Leaving out names means his whole account is false.,,,F,Check this co
 s07-R112OP,The earlier action had nothing to do with equal treatment.,,,O,Check this component separately. Accept equivalent supported answers.
 s07-R112HUT,They asked. A lamp appeared.,,,H,Check this component separately. Accept equivalent supported answers.
 s07-R112Other,I am done.,,,x,Check this component separately. Accept equivalent supported answers.
-s08-X113a,Which color do I like?,,,G,Mark only this gap. Accept equivalent supported reasoning.
-s08-X113b,I enjoy battle stories.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X113a,Which color do I like?,,,L,Mark only this gap. Accept equivalent supported reasoning.
+s08-X113b,I enjoy battle stories.,,,L,Mark only this gap. Accept equivalent supported reasoning.
 s08-X114,Lincoln founded the whole party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
 s08-X114,The party dispute had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
 s08-X115,They wanted only lower taxes.,,,A,Mark only this gap. Accept equivalent supported reasoning.
@@ -865,7 +864,7 @@ s08-X120a,Only white citizens had protection.,,,K,Mark only this gap. Accept equ
 s08-X120a,All citizens could safely vote immediately.,,,H,Mark only this gap. Accept equivalent supported reasoning.
 s08-X120b,The amendment stopped every exclusion.,,,H,Mark only this gap. Accept equivalent supported reasoning.
 s08-X121a,Officials acted without Black participation.,,,F,Mark only this gap. Accept equivalent supported reasoning.
-s08-X121b,Only officials kept the school open.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-X121b,The claim is right. The Bureau ran the schools alone.,,,F,Mark only this gap. Accept equivalent supported reasoning.
 s08-X122,The amendments disappeared when troops withdrew.,,,H,Mark only this gap. Accept equivalent supported reasoning.
 s08-X123,It mentions parties and states.,,,E,Mark only this gap. Accept equivalent supported reasoning.
 s08-X124a,War was interesting.,,,G,Mark only this gap. Accept equivalent supported reasoning.
@@ -877,7 +876,6 @@ s08-Q1d,The outcomes just happened next.,,,A,Mark only this gap. Accept equivale
 s08-Q2a,P is Vicksburg and V is Gettysburg.,,,B,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q2b,Grant led the Confederacy against Lee at Gettysburg.,,,B,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q3a,Lincoln created the party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
-s08-Q3b,The order freed everyone nationwide.,,,D,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q3c,Lincoln changed the Constitution by signing orders.,,,C,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q4a,All slave states were covered.,,,D,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q4b,All three ended slavery.,,,I,Mark only this gap. Accept equivalent supported reasoning.
@@ -889,16 +887,12 @@ s08-Q6b,The vote never affected who could represent people.,,,F,Mark only this g
 s08-Q7a,It was a good war.,,,G,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q7b,Both sources are old.,,,G,Mark only this gap. Accept equivalent supported reasoning.
 s08-Q7c,G says territories. E says land.,,,G,Mark only this gap. Accept equivalent supported reasoning.
-s08-X126,A correction needs no evidence.,,,G,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126A,Their concern had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126J,Being nominated proves he alone founded it.,,,J,Mark only this gap. Accept equivalent supported reasoning.
-s08-R126B,Grant's Confederate army surrendered to Union commander Lee.,,,B,Mark only this gap. Accept equivalent supported reasoning.
-s08-R126C,Only presidents can enforce it.,,,C,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126D,Every part of every seceded state was included.,,,D,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126I,It only ends slavery.,,,I,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126K,Only white citizens receive this protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126E,It mentions conventions.,,,E,Mark only this gap. Accept equivalent supported reasoning.
-s08-R126G,It has words about demands.,,,G,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126F,People took no action for their rights.,,,F,Mark only this gap. Accept equivalent supported reasoning.
 s08-R126H,A written right proves everyone was safe.,,,H,Mark only this gap. Accept equivalent supported reasoning.
 s08-P113,They only debated the boundary.,,,A,Accept other accurate evidence. Use the cue only for this gap.
@@ -950,7 +944,6 @@ s09-Q6,One law guaranteed everyone equal access.,,,A,Address only this misconcep
 s09-R142AL,Passengers freely chose it.,,,L,Address only this misconception. Allow equivalent supported reasoning.
 s09-R142AL,Constitutional protection prevented the rule.,,,A,Address only this misconception. Allow equivalent supported reasoning.
 s09-R142B,Communities did nothing.,,,B,Address only this misconception. Allow equivalent supported reasoning.
-s09-R142C,All supporters opposed women's votes.,,,C,Address only this misconception. Allow equivalent supported reasoning.
 s09-R142K,Citizenship automatically granted women's votes.,,,K,Address only this misconception. Allow equivalent supported reasoning.
 s09-R142D,No woman voted before 1920.,,,D,Address only this misconception. Allow equivalent supported reasoning.
 s09-R142J,Advocacy had ended.,,,J,Address only this misconception. Allow equivalent supported reasoning.
@@ -973,7 +966,7 @@ s09-P134,Only one leader kept it going.,,,M,Address only this misconception. All
 s09-P135,Every clause guarantees equal results.,,,A,Address only this misconception. Allow equivalent supported reasoning.
 s09-P136,Women no longer challenged barriers.,,,J,Address only this misconception. Allow equivalent supported reasoning.
 s09-P137,Helpers did everything for disabled organizers.,,,H,Address only this misconception. Allow equivalent supported reasoning.
-s09-P138,Only school officials needed the listings.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-P138,Only school officials needed the listings.,,,x,Who reads job openings to find work?
 s09-P139,The dates alone explain all later legal changes.,,,F,Address only this misconception. Allow equivalent supported reasoning.
 s09-P140,There are three different dates.,,,G,Address only this misconception. Allow equivalent supported reasoning.
 sC-A146,The later crowd caused the vote.,,,x,Check the order and explain how each earlier detail could affect the vote.
@@ -1040,7 +1033,7 @@ s10-R160O,Great claim.,,,O,Diagnose only this misconception.
 s10-R160GHI,Most agree so stop listening.,,,G,Diagnose only this misconception.
 s10-R160GHI,Anyone worried is bad.,,,H,Diagnose only this misconception.
 s10-R160GHI,Quiet is guaranteed.,,,I,Diagnose only this misconception.
-s10-R160J,Planning proves completion.,,,J,Diagnose only this misconception.
+s10-R160J,"Monday, because they planned it.",,,J,Diagnose only this misconception.
 s10-R160P,Assembly proves it helped.,,,P,Diagnose only this misconception.
 s10-X160,My answer changed because I was told.,,,F,Diagnose only this misconception.
 s10-P147,Only one judge did all the work.,,,N,Accept equivalent supported responses. Mark only this misconception.
@@ -1052,3 +1045,10 @@ s10-P152,Every page of one history counts as a separate work.,,,L,Accept equival
 s10-P153,My list of three facts needs no links.,,,F,Accept equivalent supported responses. Mark only this misconception.
 s10-P154,"I like the writing, so the word fits.",,,O,Accept equivalent supported responses. Mark only this misconception.
 s10-P155,Changing the plan guarantees safety.,,,I,Treats a possible result as certain.
+s04-X56a,British troops burned the villages.,,,x,Misreads who acted; the source names American troops.
+s09-R142C,Nobody in the family wanted women to vote.,,,C,Address only this misconception. Allow equivalent supported reasoning.
+s08-Q3b,Everyone it named was free the same day.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-X126,I got it wrong. I will try harder.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126B,"The Union gave up, because Lee led the Union army.",,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126C,"Lincoln wanted it, so it became law.",,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126G,"No, because the records list their demands.",,,G,Mark only this gap. Accept equivalent supported reasoning.

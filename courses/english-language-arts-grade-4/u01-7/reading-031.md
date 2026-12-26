@@ -44,4 +44,7 @@ She had made ordinary stairs
 appear in our classroom  
 without carrying a single board.  
 I put a small star beside my arrow.  
-No one needed to see that either.
+
+## Loose notes
+
+Pretend you wrote this poem: The Quiet Arrow. A pencil points instead of a voice. Ben points back to the islands. Leila reads about muddy boots. Ben has words in his head but stays quiet.

@@ -13,16 +13,16 @@ Read each row from left to right. Accept equivalent words, gestures, pictures an
 
 | Item | Look for | Meets | Miss and possible code |
 |---|---|---|---|
-| E1 | Offer a concrete way to share access. Explain how both children benefit. | Read together so we both get a turn. | Wash her hands to keep germs away. (A) Pick first because she likes the cover. (O) |
+| E1 | Offer a concrete way to share access. Explain a benefit for Maya, her friend or both. Tie the sharing to this one book. “Take turns” or “both can play” repeated from the wheel, with no book or reading idea, is not yet. | Read together so we both get a turn. | Wash her hands to keep germs away. (A) Pick first because she likes the cover. (O) |
 | E2 | Choose a feasible shaded place within the pickup area. Identify one or both people protected. Explain reduced exposure without promising complete protection. | Wait under the awning so we both get less sun on our skin. | Under a tree so no sun can reach us at all. (C) By the gate because I like green. (O) |
 | E3 | Set a gradually slower pace. Name Eli or the players. Link slowing to breathing or heartbeat settling. | Walk slower and slower so everyone's heart can slow down gently. | Freeze right away to settle down. (L) Race back because it's fun. (O) |
 | 1 | A concrete physical action. A fitting action for thinking or feelings. A fitting way to get along with others. | Wash before snack. Tell a teacher about the worry. Invite my classmate. | Just wash my hands. (A) |
 | 2 | Wash hands with soap and water. After passing the ball and before eating. Before snack in this scene suffices. Less transfer to Sam, for example from hands to mouth. Less transfer to classmates, for example through shared objects. | Wash with soap and water before snack. Fewer germs reach Sam's mouth or things friends touch. | Wash before eating with soap and water. It only helps Sam. (B) |
-| 3 | Sunscreen on exposed skin. UV-blocking sunglasses for eyes. | Sunscreen and sunglasses that block UV. | Shade keeps all sun away so nothing else is needed. (C) |
+| 3 | Sunscreen on exposed skin. Sunglasses for eyes. Give the UV-blocking detail as feedback. | Sunscreen and sunglasses that block UV. | Shade keeps all sun away so nothing else is needed. (C) |
 | 4 | Reduce the loud sound reaching listeners. Accept turning it down or off. No reason required. | Turn down the music. | Keep it loud. It cannot hurt ears. (D) |
-| 5 | Floss or another appropriate way to clean between teeth. Explain reaching plaque in the gap. | Floss to get between teeth where the brush missed. | Brush the outside again. That cleans the gaps too. (E) |
-| 6 | Choose enough sleep. Link sleep to attention or following directions. | Enough sleep helps Jo pay attention. | Move the sign. Sleep makes no difference to attention. (F) |
-| 7 | Plan at least an hour tomorrow, possibly in parts. Use moderate to vigorous effort, including a clear example. | Plan an hour of brisk play tomorrow too. | No change. Today counts for tomorrow. (G) |
+| 5 | Floss or another appropriate way to clean between teeth. Explain reaching plaque in the gap. Repeating that plaque is there is not enough. | Floss to get between teeth where the brush missed. | Brush the outside again. That cleans the gaps too. (E) |
+| 6 | Choose enough sleep. Link sleep to attention, focus or listening. Repeating that Jo would not lose track of directions is not enough. | Enough sleep helps Jo pay attention. | Move the sign. Sleep makes no difference to attention. (F) |
+| 7 | Plan at least an hour tomorrow, possibly in parts. Specify moderate to vigorous effort, in words or through a clear example. | Plan an hour of brisk play tomorrow too. | No change. Today counts for tomorrow. (G) |
 | 8 | Brisk dance over climbing with long breaks. Most time should sustain heart-pumping activity. Climbing can also raise heart rate. | Dance briskly to keep the heart pumping most of the hour. | Climb with long breaks. Muscle work should take most of the hour. (H) |
 | 9 | Two more to reach the minimum of three vigorous days. Accept a larger feasible addition if the minimum is clear. | Two more days. | None. One is enough. (I) |
 | 10 | At least three days for climbing. At least three for jumping. The days may overlap. Accept three for each in one phrase. | Three days each. | Saturday alone is enough for each. (J) |
@@ -30,6 +30,6 @@ Read each row from left to right. Accept equivalent words, gestures, pictures an
 | 12a | Ease the pace down. Breathing or heartbeat settles gradually. | Slow down bit by bit to let breathing settle. | Stop all at once to cool down. (L) |
 | 12b | Include before, during and after play. Replace fluid lost in sweat. | Drink before, during and after to replace water lost through sweat. | Wait until the very end to drink. (M) |
 | 13 | Offer a way in that leaves a choice. Explain why the watcher might benefit from a chance to join now. Feedback only toward grade 4 advocacy. | Want to pick a move with us? They might like a turn. | You must dance now. (N) |
-| 14 | Judge only the relevant sleep and attention link supporting the choice. Any priority can earn credit with that link. | Ask for help with signs so Jo can rest and focus tomorrow. | Pick the most fun thing. (O) |
+| 14 | Any priority can earn credit with a reason. Credit any true link from sleep or rest to attention, energy or feelings. “Because Jo is tired” only repeats the story. | Ask for help with signs so Jo can rest and focus tomorrow. | Pick the most fun thing. (O) |
 
 For the assessment use met for complete, partly for relevant but incomplete and not yet for absent or incorrect evidence. For example, washing without naming soap and water is partly for method. Judge timing and both effects separately. Give feedback on the offer and its occasion separately in 13. Keep those marks separate from the two grade 3 standards. On 14 leave the preference unrated.

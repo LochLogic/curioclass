@@ -24,5 +24,5 @@ body.student {font-size:18pt; line-height:1.15}
 <style>@page{size:8.5in 5.5in;margin:.3in}.u7 h1{font-size:20pt}</style>
 
 <div class="u7">
-<p>Invented for practice.</p><p>Show all the tiles after one ten opens.</p><div class="u7-row"><span class="u7-card">Tray  782 tiles</span><span class="u7-card">266 tiles to leave</span></div><div class="u7-box" style="min-height:2.0em">Before removing tiles: drawing&nbsp;</div><div class="u7-box" style="min-height:1.35em">Before removing tiles: numbers&nbsp;</div>
+<p>Invented for practice.</p><p>Show all the tiles after one ten opens.</p><div class="u7-row"><span class="u7-card">Tray  782 tiles</span><span class="u7-card">266 tiles to leave</span></div><div class="u7-box" style="min-height:5em">Before removing tiles: drawing&nbsp;</div><div class="u7-box" style="min-height:2.2em">Before removing tiles: numbers&nbsp;</div>
 </div>

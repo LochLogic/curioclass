@@ -12,6 +12,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-1
 ## Card notes
 
 - Five day squares, 4 to 8 August: rain on four of the five days.
+- July row totals: sunny fourteen, cloudy thirteen, rainy eight, windy thirteen.
 - The rule used, checked against the archive on 2026-11-22: a day is the sky with the greatest coverage in any layer at 3 p.m. local time, sunny for few or clear and cloudy for broken or overcast; days whose greatest coverage is scattered, 2, 6, 11 and 20 July, sit in neither the sunny nor the cloudy row. Rainy is any report of rain in that day; windy is a sustained wind of 20 knots or more at any time that day.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -29,7 +30,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-exits-1
   - Answer: Each wind square is touched once, one touch for each number the teacher says; the teacher says the total, thirteen, since it is over ten.
   - Wrong: Touches a wind square twice, so the count runs to fourteen. (error B, counts a date twice)
   - Wrong: Touches two squares twice, so the count runs to fifteen. (error B, counts a date twice)
-- **X14b** asks: In the same record, the ringed square sits in the rainy row and in the windy row. Is that one day or two days? Say one or two.
+- **X14b** asks: In the same record, the ringed square sits in the rainy row and in the windy row. Point to it in each row. Is that one day or two days? Say one or two.
   - Answer: One day: the same date square sits in both rows.
   - Wrong: Says two days, because the day is in two rows. (error C, adds overlapping rows into more days)
 - **X14c** asks: Look at the sunny row and the rainy row. Say what this month shows: more sunny days or more rainy days.

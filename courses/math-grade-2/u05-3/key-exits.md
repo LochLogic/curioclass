@@ -9,7 +9,7 @@ credit: ours
 
 ### s05-X84
 
-895 < 902 becomes 902 < 905. Ten tens form a new hundred. Look for coherent before and after rows and a trade mark or unit words on the arrow.
+895 < 902 becomes 902 < 905. Ten tens form a new hundred. Look for coherent before and after rows and a trade mark or unit words, on the arrow or in the Show the trade box.
 
 805 < 902 after the change. Error G. Cycles the tens without exchanging a hundred. Puts 895 after 902 before the change. Error E. Uses the tens first.
 
@@ -21,7 +21,7 @@ Chooses 589 as greater and points to its tens. Error E. Compares tens before une
 
 ### s05-X86
 
-796 < 802 < 814 becomes 802 < 806 < 814. The extra ten completes a hundred. Look for the replacement card inserted at its correct new position, with a trade mark or words.
+796 < 802 < 814 becomes 802 < 806 < 814. The extra ten completes a hundred. Look for the replacement card inserted at its correct new position, with a trade mark or words. The rows need no signs. Error F, reversed signs, applies only when a child adds signs.
 
 Leaves 706 first after the change. Error G. Cycles the tens without forming a hundred. Writes 802 > 806 > 814 on the final row. Error F. Orders correctly but reverses signs.
 

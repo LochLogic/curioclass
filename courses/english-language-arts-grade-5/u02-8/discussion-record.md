@@ -17,7 +17,9 @@ Question I asked _________________________________________________
 
 An answer I built on ______________________________________________
 
-What the evidence changed in my conclusion __________________________
+Write what the evidence changed in your conclusion.
+
+ __________________________
 
 _______________________________________________________________
 

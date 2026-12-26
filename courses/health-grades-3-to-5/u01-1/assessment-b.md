@@ -18,4 +18,4 @@ Name _______________________
 
 <div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>5.</b> After brushing, sticky plaque stays between Sam's teeth. What would help there, and why?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
 
-<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>6.</b> Jo slept little for several nights and loses track of directions. Which would help Jo focus, enough sleep or moving the sign closer? Why?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
+<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>6.</b> Jo slept little for several nights and loses track of directions. Which would help with that problem, enough sleep or moving the sign closer? Why?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>

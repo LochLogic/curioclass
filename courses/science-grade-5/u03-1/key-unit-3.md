@@ -72,7 +72,7 @@ Look-fors: contrasting dissolving observations | matched starting powder weights
 
 Samples: Meets: T retains grains; the comparison clears. Weigh equal starting portions in grams. | Not yet: Weigh starting portions but omit grams
 
-Expected wrong answers: Weigh starting portions but omit grams (B): B: A measurement needs no unit.; White means salt (A): A: One shared visible property identifies a substance.
+Expected wrong answers: Weigh starting portions but omit grams (B): B: A measurement needs no unit.; Grains alone prove salt (A): A: One observed property does not establish identity; the record never gives color.
 
 ## s03-X48
 

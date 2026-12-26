@@ -8,25 +8,25 @@ teacher_note: Issue in the last six minutes of Revision only. Keep the private k
 ---
 # Check four spellings
 
-Correct four spellings. Record the words you checked in a dictionary.
+Four words from your sources are misspelled. Find each one in print. Write the heading above it and the correct spelling.
 
-The evidense came from a table.
+The river is a shared resourse.
 
-I marked its heading.
+Seven states depend on it.
 
-The comunity used the report.
+Mexico had a seperate agreement.
 
-The date appeared on the first page.
+Those were plans from 2021.
 
-I copied the name of each resourse.
+The nation asked for more athority over its water.
 
-My note kept the same meaning.
+It had already left water in Lake Mead.
 
-The audiance could follow the note.
+One reservoir helped a farmer in his vally.
 
-The last line explained our next step.
+He wanted more storage.
 
-| Word on this page | Dictionary entry | Corrected word |
+| Word on this page | Heading in your source | Corrected word |
 |---|---|---|
 | ____________________ | ____________________ | ____________________ |
 | ____________________ | ____________________ | ____________________ |

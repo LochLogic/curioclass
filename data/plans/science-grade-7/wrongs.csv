@@ -11,7 +11,7 @@ s01-X2,They are different drawings.,,,x,no drawing chosen; ask which drawing agr
 s01-X3,"Bubbles show a reaction, so her claim is proved.",,,E,
 s01-X3,Test it again.,,,x,"a test with no result named; written comment, no letter"
 s01-X4,"The evidence is enough: it dried up, so the water is gone.",,,D,
-s01-X4,Look at it again.,,,x,a second look is not a second kind of evidence; written comment
+s01-X4,Not seeing it proves it went into the air.,,,x,losing sight does not show where the water went; written comment
 s01-X5,Equal readings show gas has no mass.,,,C,
 s01-X5,A closed pouch that makes gas should read lower.,,,F,
 s01-X5,It fell by 1.0 g.,F(612;10)-F(602;10),1.0,x,the readings subtracted wrongly
@@ -84,7 +84,6 @@ s01-P12-1,The first density match proves it.,,,H,
 s01-P17-1,Bubbles alone prove both treatments caused reactions.,,,E,
 s01-P23-1,Matching odor proves identity.,,,H,
 s01-P23-2,Matching profiles prove that particles can never regroup in any change.,,,I,
-s01-P23-3,One of each vanished.,,,D,
 s01-P23-4,All molecules trigger identical receptor sets.,,,K,
 s01-P7-1,White identifies both samples.,,,A,
 s01-K7-1,The piece is less dense because it has less mass.,,,x,Compare equal volumes.
@@ -112,3 +111,1121 @@ s01-P12-2,Colorless gases are the same.,,,A,
 s01-P12-3,One match already proves it.,,,H,
 s01-P12-4,Ignore any run that disagrees.,,,x,Inspect the test conditions before judging that run.
 s01-P12-5,"Both are less dense than air, so they must be identical.",,,H,
+s01-P14-1,Their shared burning result establishes identity.,,,H,
+s01-P14-2,The fizz proves a reaction.,,,E,
+s01-P15-1,Mixing by itself proves a new substance formed.,,,B,
+s01-P15-2,The water pieces would be gone.,,,D,
+s01-P15-3,Bubbles alone prove a reaction.,,,E,
+s01-P16-1,Some water particles vanish.,,,D,
+s01-P16-2,The two Linen readings prove a change of substance regardless of temperature.,,,x,Use a written comment.
+s01-P16-3,Matching density proves the condensate is water.,,,H,
+s01-P17-2,The second electrical output must be water because neither burns.,,,H,
+s01-P18-1,A famous investigator's name settles the question.,,,x,Use a written comment.
+s01-P18-2,Water must have stayed in whole groups because no matter was lost.,,,I,
+s01-P19-1,Every two sites begin a separate molecule.,,,x,Use a written comment.
+s01-P19-2,Each row is a separate molecule.,,,x,Use a written comment.
+s01-P20-1,The oxygen atoms disappear.,,,D,
+s01-P20-2,A density match proves identity and tells us where every atom came from.,,,H,
+s01-P20-3,Atoms in the escaping gas stop existing.,,,D,
+s01-P21-1,All three models activate the same set.,,,K,
+s01-P21-2,The molecule itself travels along a nerve to the brain.,,,x,Use a written comment.
+s01-P23-5,Equal total mass identifies the gas.,,,J,
+s01-P23-6,Breaking into fragments proves a reaction.,,,G,
+s01-P23-7,Atoms outside the boundary have vanished.,,,D,
+s01-P23-8,Both activate the same receptors.,,,K,
+s01-P14-3,Bubbles alone prove a reaction.,,,E,
+s01-P16-4,A square vanished during regrouping.,,,D,
+s01-P17-3,White means unchanged.,,,A,
+s01-P18-3,The shared flame response settles identity.,,,H,
+s01-P19-3,Gas carries no mass.,,,C,
+s01-P20-4,An oxygen atom is gone.,,,D,
+s01-P21-3,Every molecule activates identical receptors.,,,K,
+s02-X24,How can we make the soup as hot as possible?,,,C,
+s02-X24,Why does it get hot?,,,,Written comment only. No matching letter.
+s02-X25,Cold flows from 3 into 2.,,,A,
+s02-X26,"Yes, the 4 g pack guarantees 45 °C.",,,D,
+s02-X27,"Yes, the label says 60 °C.",,,D,
+s02-X28,Warming proves a reaction.,,,B,
+s02-X28,Cold enters the cup from the room.,,,A,
+s02-X29,P warms because cold leaves the water as it falls to 20.4.,,,A,
+s02-X30,R because it reached 29.,,,C,
+s02-X30,One run at 24 proves S always works.,,,E,
+s02-X31,"Water and salt mass could both change, and the results would still tell us what changing water alone did.",,,F,
+s02-X31,Final temperature was the input.,,,,Written comment only. No matching letter.
+s02-X32,"Yes, the rise increases every time.",,,,Written comment only. No matching letter.
+s02-X33,Use unlimited salt for the highest peak.,,,C,
+s02-X33,One success means no further trial is needed.,,,E,
+s02-X34,Cold is a substance flowing into the food.,,,A,
+s02-X35,The 26 °C reading was a design input.,,,,Written comment only. No matching letter.
+s02-X36,No lid because Y got hottest.,,,C,
+s02-X37,"Yes, the sleeve stops cold entering.",,,A,
+s02-X38,Choose bare because 31 is highest.,,,C,
+s02-X39,It reached 24.4 once so it always works.,,,E,
+s02-X39,Make it better.,,,,Written comment only. No matching letter.
+s02-X40,Change water and sleeve together.,,,F,
+s02-W27,Warming proves a reaction.,,,B,
+s02-W32,Double both water and salt to isolate salt effects.,,,F,
+s02-W35,My prediction counts as measured.,,,D,
+s02-W39,Change both mass and fit to isolate fit.,,,F,
+s02-E1,I measured all four rows with the model.,,,D,
+s02-E1,One test proves it always works.,,,E,
+s02-E2,Cold flows into the wax.,,,A,
+s02-E2,The drop proves a reaction.,,,B,
+s02-E2,Change salt and sleeve together to isolate the sleeve.,,,F,
+s02-E3,My partner built it and I copied the graph.,,,G,
+s02-E3,I recorded my prediction as a measurement.,,,D,
+s02-P24-1,Just make the heater as hot as possible.,,,C,
+s02-P25-1,The proposed temperature is the reading we got.,,,D,
+s02-P26-1,Take only the highest heater reading.,,,C,
+s02-P26-2,Change both the material amount and the sleeve to find the sleeve effect.,,,F,
+s02-P27-1,Compare with a meal starting hotter in another room.,,,F,
+s02-P28-1,The temperature change proves the grains reacted.,,,B,
+s02-P28-2,Cold flows into the heater from the room.,,,A,
+s02-P29-1,Cold moves from the compartment to the target.,,,A,
+s02-P30-1,One good run settles the ranking forever.,,,E,
+s02-P31-1,Plot final temperature as the rise.,,,x,Use a written comment.
+s02-P33-1,Warm enough needs a brighter marker.,,,x,Use a written comment.
+s02-P33-2,Only the highest peak matters to the demonstrator.,,,C,
+s02-P34-1,Cold flows into the warm target.,,,A,
+s02-P34-2,I measured my estimate before building.,,,D,
+s02-P35-1,The wrap makes cold.,,,A,
+s02-P36-1,One good run proves the feature always works.,,,E,
+s02-P37-1,Changing both together would isolate the effect of the wrap.,,,F,
+s02-P38-1,I measured the numbers in the prediction table.,,,D,
+s02-P39-1,"Our team built it, so everyone has construction evidence.",,,G,
+s02-P40-1,Warming proves the salt formed a new substance.,,,B,
+s03-P42-1,"Brain, nerve tissue, nerve cell, nervous system. The muscle works by itself.",,,E,
+s03-P42-4,"Only the stomach is drawn, with the word pain.",,,E,
+s03-X42,(a) Why are the legs weak? (b) Only the legs are drawn. Breathing has nothing to do with legs.,,,E,
+s03-P43-1,"G and H both match, because they are both white.",,,,Matches by looks alone. No unit 3 letter.
+s03-P43-2,"Change 2, because the color got lighter.",,,,Uses color alone. No unit 3 letter.
+s03-P43-3,"They are all the same size, because the drawings are the same width.",,,,Reads drawn width as real size. No unit 3 letter.
+s03-P43-4,"Starch: one starch atom, repeated.",,,A,
+s03-P43-5,They are different atoms.,,,A,
+s03-X43,(a) Each one is one atom. (b) The inulin atom is longer.,,,A,
+s03-P44-1,"Fifteen, because every circle is a molecule.",,,A,
+s03-P44-2,It proves that the powder is sugar.,,,,Claims more than the record shows. No unit 3 letter.
+s03-P44-3,"Nowhere, because food disappears after you swallow it.",,,C,
+s03-P44-4,"Record 2 is not about the stomach, so it does not fit.",,,E,
+s03-W44,Ari has a disease. The records prove it.,,,,Names an illness and overclaims. No unit 3 letter.
+s03-X44,"(a) None of them. (b) Lunch size has nothing to do with being tired, so leave it out.",,,E,
+s03-P45-1,None. Breakfast has nothing to do with being tired.,,,E,
+s03-P45-2,The sugar is gone.,,,C,
+s03-P45-3,The healthy lining. 2 left the healthy piece and 11 left the damaged piece.,,,,Reads what stayed as what left. No unit 3 letter.
+s03-P45-4,The damaged lining is bad.,,,,"A judgment, not an observation. No unit 3 letter."
+s03-P45-5,Nothing. The sugar units were used up.,,,C,
+s03-X45,(a) One is damaged. (b) Nothing. The healthy intestine destroyed the water.,,,C,
+s03-P46-1,"Fewer, because some atoms were used up.",,,C,
+s03-P46-2,"It was destroyed, because the puddle is smaller.",,,C,
+s03-P46-3,All eight points are joined in one line.,,,,A graphing slip. No unit 3 letter.
+s03-P46-4,They both go down.,,,,Misses the rise. No unit 3 letter.
+s03-P46-5,The total falls because the protein was destroyed.,,,C,
+s03-X46,(a) The small molecules are used up and gone. (b) None is needed.,,,C,
+s03-X47,(a) The sugar. (b) Fill bag B with starch and sugar too.,,,x,no register letter fits a missed control
+s03-X48,The bag is exactly how the intestine works.,,,F,
+s03-X49,Nothing reaches it. The food has disappeared.,,,C,
+s03-X50,The starch just vanished.,,,C,
+s03-X51,(a) One dot for the whole chain. (b) A dot.,,,A,
+s03-X52,Some hydrogen is lost in the breakup.,,,C,
+s03-P53-1,4 carbon and 7 hydrogen. The oxygen is lost when it breaks.,,,C,
+s03-P53-2,"Keep it. A model is a fact, so the test must be wrong.",,,,No unit 3 letter.
+s03-P53-3,"All three are solid, because the bag is an intestine.",,,F,
+s03-P53-4,One arrow from the mouth to the stomach. The food is used up there.,,,C,
+s03-P53-5,I made it neater.,,,,No unit 3 letter.
+s03-P53-6,None of them. A drawing does not need evidence.,,,,No unit 3 letter.
+s03-X53,"(a) None of them. (b) Blood is a different system, so it has nothing to do with the intestine.",,,E,
+s03-E1,"(b) One dot is the whole carbohydrate, because every molecule is one atom.",,,A,
+s03-E1,(c) The diamond is a pile of separate carbon molecules.,,,B,
+s03-X54,"(b) None. The membrane is an intestine, so it proves how the organ works.",,,F,
+s03-P55-1,Nothing changes. The muscles are not part of the gut.,,,E,
+s03-P55-2,"The hand warmer should be really hot, really fast.",,,,No unit 3 letter.
+s03-P55-3,I colored it in.,,,,No unit 3 letter.
+s03-P55-4,A cell: drawing 1. The whole piece is one big cell.,,,,No unit 3 letter.
+s03-P55-5,They show the same thing.,,,,No unit 3 letter.
+s03-P55-6,"A bag with holes, and sugar falling out.",,,F,
+s03-P55-7,"The hole in the tube, then the blood. The tubing had everything.",,,F,
+s03-X55,(a) P. (b) The smooth folds let the food slide past faster.,,,,No unit 3 letter.
+s03-P56-1,"Both are 8 units long, so they touch the same amount.",,,,No unit 3 letter.
+s03-P56-2,"Yes, because both cups have the same powder.",,,,No unit 3 letter.
+s03-P56-3,"The flat cloth, because it lies flat.",,,,No unit 3 letter.
+s03-P56-4,"Villi: 12 to 80, because those are the smallest and the largest.",,,,No unit 3 letter.
+s03-W56,Folds are in the intestine. They only matter to the intestine.,,,E,
+s03-P56-5,The arrow stops at the lining.,,,E,
+s03-X56,(a) Less sugar crosses. (b) Nothing else changes. Only the intestine is affected.,,,E,
+s03-P57-1,The stomach and the intestine. The rest of the body is separate.,,,E,
+s03-P57-2,The unknown is K for sure.,,,,No unit 3 letter.
+s03-P57-3,"4. Answered. The lining is damaged, because Ari is tired.",,,,No unit 3 letter.
+s03-P57-4,Leg muscles: they get food straight from the stomach.,,,E,
+s03-P57-5,Ari must have a sick intestine. That proves it.,,,,No unit 3 letter.
+s03-P57-6,What is the small intestine?,,,,No unit 3 letter.
+s03-X57,(a) Why are there fewer folds? (b) It is only about the gut. The muscles cannot be affected by the gut.,,,E,
+s03-P58-1,"One arrow, labeled ""food turns into energy.""",,,D,
+s03-P58-2,An arrow goes straight from the mushroom to the beetle.,,,,"Skips the soil, air and plant. No unit 3 letter."
+s03-P58-3,0 grams. The other 6 grams became energy.,,,D,
+s03-P58-4,"Stomach, then muscle.",,,E,
+s03-P58-5,Sam is right. The bird used up 42 g as energy.,,,D,
+s03-P58-6,The arrows stop at the decomposer.,,,,Matter has no way back to a plant. No unit 3 letter.
+s03-X58,"The rabbit with one arrow to a flash labeled ""used up as energy.""",,,D,
+s03-P59-1,All four are circled.,,,D,
+s03-P59-2,It stopped existing.,,,C,
+s03-P59-3,"4,996 g, because the candle lost 4 g.",,,C,
+s03-P59-4,Mass: the oil was destroyed in the open dish.,,,C,
+s03-P59-5,"Cracker, measured: 5 g turned into gas.",,,,Puts a reason in the measured column. No unit 3 letter.
+s03-P59-6,"The cracker, because it lost 5 g.",,,C,
+s03-P59-7,"When food burns, it turns into ash and energy.",,,D,
+s03-X59,(a) Nowhere. The 9 g were destroyed. (b) 10 g went down to 1 g.,,,C,
+s03-P60-1,They are gone.,,,C,
+s03-P60-2,"3 atoms, one for each molecule.",,,A,
+s03-P60-3,Oxygen 6 before and 18 after.,,,,Leaves out the oxygen molecules. No unit 3 letter.
+s03-P60-4,Oxygen 2 before and 6 after.,,,,Leaves out the oxygen molecules. No unit 3 letter.
+s03-P60-5,Oxygen: 3 before and 9 after.,,,,Leaves out the oxygen molecules. No unit 3 letter.
+s03-P60-6,Nothing. Some atoms turn into energy.,,,D,
+s03-W60,"Sugar burns with oxygen, and the carbon turns into energy.",,,D,
+s03-X60,(a) 5 carbon atoms. (b) None. The carbon turned into energy.,,,D,
+s03-P61-1,"(a) Heart, heart muscle tissue, heart muscle cell, circulatory system. (b) The heart makes its own.",,,E,
+s03-P61-2,On the energy arrow.,,,D,
+s03-P61-3,The arrows go from the lungs to the body and stop.,,,E,
+s03-P61-4,"Through the body: oxygen up 55, carbon dioxide down 5.",,,,Reads the rows in reverse order. No unit 3 letter.
+s03-P61-5,"The lungs change the air only, so the blood stays the same.",,,E,
+s03-P61-6,(a) Both went down. (b) The cells were resting.,,,,Reads one gas for both. No unit 3 letter.
+s03-P61-7,"Yes, the leg muscle.",,,,Claims more than pooled blood can show. No unit 3 letter.
+s03-X61,"(a) You cannot tell, because the lungs only change the air. (b) Nothing.",,,E,
+s03-P62-1,The lungs and the muscle are drawn apart with no line between them.,,,E,
+s03-P62-2,Nothing. It crosses whole.,,,,Forgets that only small molecules cross. No unit 3 letter.
+s03-P62-3,5 is carbon.,,,D,
+s03-P62-4,Sugar that reacts with oxygen: it becomes energy.,,,D,
+s03-P62-5,"Food goes in, and one arrow comes out labeled energy.",,,D,
+s03-P62-6,Nia is right. Growing needs new atoms.,,,G,
+s03-P62-7,They are the same. Both use up food.,,,C,
+s03-X62,"(a) The energy arrow stays, and food atoms become energy. (b) They store food.",,,D,
+s03-P63-1,"Oxygen goes straight from the lungs to the muscle, and carbon dioxide leaves through the kidneys.",,,,No unit 3 letter.
+s03-P63-2,"The starch crossed, because there was more of it.",,,,No unit 3 letter.
+s03-P63-3,"The nervous system and the kidneys have no arrows, because they do other jobs.",,,E,
+s03-P63-4,"All three have a record, because they are in our drawing.",,,,No unit 3 letter.
+s03-P63-5,Both go to the kidneys and leave in urine.,,,,No unit 3 letter.
+s03-P63-6,"Ari's legs are tired, and the stomach has nothing to do with it.",,,E,
+s03-E3,(d) The food atoms disappear and become energy.,,,D,
+s03-E3,(b) The cell makes brand new atoms when it grows.,,,G,
+s03-P64-1,"Both are records, because both could be true.",,,,No unit 3 letter.
+s03-P64-2,Its atoms are bigger.,,,I,
+s03-E4,"(e) The trouble in the lungs cannot affect the muscles, because each system works alone.",,,E,
+s03-E4,"(b) The heart and the intestine are organs, so they have no cells.",,,H,
+s03-X64,"(a) None, because a fox is not a person. (b) Yes, because the fox is tired too.",,,,No unit 3 letter.
+s03-E2,(c) The silicon crystal is a pile of separate silicon molecules.,,,B,
+s03-E2,(d) A larger piece has bigger atoms.,,,I,
+s03-P66-1,I wrote it more neatly.,,,,No unit 3 letter.
+s03-P66-2,"Food goes into the muscle, and an energy arrow is all that comes out.",,,D,
+s03-P66-3,I made it bigger and added color.,,,,No unit 3 letter.
+s03-P66-4,Watch the fox and see if it looks tired.,,,,No unit 3 letter.
+s03-X66,"(b) The blocked vessel cannot affect the muscle's repair, because blood and muscle are separate systems.",,,E,
+s04-R1,Soil and sunlight.,,,A,
+s04-R2,The energy came from the soil.,,,,Names a wrong energy source. No unit 4 letter.
+s04-R3,The leaf rots away and its matter is gone.,,,E,
+s04-P69-1,(a) Nothing. The muscle works without the stomach. (b) Oxygen.,,,,"Unit 3 letter E, systems work alone. No unit 4 letter."
+s04-P69-2,"Leaf, leaf cell, leaf tissue, whole plant.",,,,Puts an organ below its cells. No unit 4 letter.
+s04-P69-3,The sunlight is the sugar.,,,B,
+s04-P69-4,Maple syrup: a bottle from the store.,,,,Stops before the plant. No unit 4 letter.
+s04-P69-5,They are all seeds.,,,,Reads only some rows. No unit 4 letter.
+s04-P69-6,"A solid arrow labeled ""sunlight turns into sugar.""",,,B,
+s04-P69-7,"Soil, because the roots are in it.",,,A,
+s04-X69,The cow makes its milk from sunlight.,,,B,
+s04-P70-1,"(a) The air arrow. (b) You cannot see air, so it is not matter.",,,,Treats air as not matter. No unit 4 letter.
+s04-P70-2,To use up the extra strips.,,,,Misses the comparison. No unit 4 letter.
+s04-P70-3,(a) Mostly soil. (b) Sunlight.,,,A,
+s04-P70-4,"Fallen petals, decomposers, nothing.",,,E,
+s04-P70-5,"Dead caterpillar to decomposers, and the route stops there.",,,E,
+s04-P70-6,The number of beans is circled.,,,,Changes the wrong thing. No unit 4 letter.
+s04-P70-7,Change: water and light.,,,,Changes two things at once. No unit 4 letter.
+s04-P70-8,One cup only.,,,,Leaves out the comparison. No unit 4 letter.
+s04-P70-9,The wet beans swell.,,,,Gives a result that fits the first idea. No unit 4 letter.
+s04-X70,(a) All three are matter. (b) The amount of light.,,,B,
+s04-P71-1,Three solid arrows.,,,B,
+s04-P71-2,The whole sentence is underlined.,,,H,
+s04-P71-3,The plant in the light looked nice.,,,H,
+s04-P71-4,Do you like maple syrup?,,,,Not about where plant food comes from. No unit 4 letter.
+s04-P71-5,Record: ask a friend who is sure about it.,,,H,
+s04-P71-6,"Nothing. Everyone agrees, so it is true.",,,H,
+s04-X71,(a) 1. (b) The color shows what the potato is made of.,,,H,
+s04-P72-1,Nothing. Jo is sure.,,,H,
+s04-P72-2,Use the same amount of salt in both cups.,,,,Removes the change that the test needs. No unit 4 letter.
+s04-P72-3,Both cups will have green leaves tomorrow.,,,,Expects too much in one day. No unit 4 letter.
+s04-P72-4,"Water cup: 3 beans, big.",,,,Leaves out the measurement. No unit 4 letter.
+s04-P72-5,Light is shown as matter going into the beans.,,,B,
+s04-P72-6,Kept the same: water.,,,,Lists the changed thing as kept the same. No unit 4 letter.
+s04-P72-7,(a) Nothing. The beans are still dry. (b) Leave it.,,,,Misses the second change. No unit 4 letter.
+s04-P72-8,(a) That plants are made of water. (b) Nothing.,,,H,
+s04-X72,(a) The seeds. (b) The temperature and the water.,,,,Lists the changed thing as kept the same. No unit 4 letter.
+s04-P73-1,(a) The light and the water. (b) The cup.,,,,Changes two things at once. No unit 4 letter.
+s04-P73-2,(a) Less than 35 g. (b) The gas has no mass.,,,,Leaves out the gas. No unit 4 letter.
+s04-P73-3,"Yes, because anything longer has made new matter.",,,,Length is not evidence of new plant matter. No unit 4 letter.
+s04-P73-4,Water cup: it ate the water.,,,,Writes a reason in place of an observation. No unit 4 letter.
+s04-P73-5,"Table 2: soil down 10,000 g.",,,A,
+s04-P73-6,From the light on the beans.,,,B,
+s04-P73-7,"Rafa is right. The tree gained 10,000 g from the soil.",,,A,
+s04-P73-8,Fig tree: it shows that soil made the wood.,,,A,
+s04-X73,(a) The soil gave the plant its mass. (b) Nothing. It shows everything.,,,A,
+s04-P74-1,(a) 800 g. (b) 0 g.,,,A,
+s04-P74-2,Water: 1 atom. Carbon dioxide: 1 atom.,,,,Counts a molecule as one atom. No unit 4 letter.
+s04-P74-3,"1 carbon, 1 hydrogen and 1 oxygen.",,,,Lists the kinds and does not count. No unit 4 letter.
+s04-P74-4,Light: carbon.,,,B,
+s04-P74-5,"Potassium and light, because plants need both.",,,B,
+s04-P74-6,A solid arrow for sunlight going into the sugar.,,,B,
+s04-W74,"I added more sunlight, because sunlight turns into sugar.",,,B,
+s04-P74-7,How many atoms are in glucose?,,,,The page already answers it. No unit 4 letter.
+s04-X74,"It could be, because light would turn it into sugar.",,,B,
+s04-P75-1,"Yes, strong light would add what is missing.",,,B,
+s04-P75-2,(a) Egg white has no food in it. (b) Nothing.,,,,Reads one test as a test for everything. No unit 4 letter.
+s04-P75-3,"Down, because red comes after purple.",,,,Reads the key as an order of time. No unit 4 letter.
+s04-P75-4,"Red, because colors do not change.",,,,Predicts with no reason about the leaf. No unit 4 letter.
+s04-P75-5,"A: up. B, C and D: down.",,,,Reads the color key backward. No unit 4 letter.
+s04-P75-6,"A and C, because both are in light.",,,,Compares two tubes with the same light. No unit 4 letter.
+s04-P75-7,"Nothing, because it has no leaf.",,,,Misses the use of a comparison tube. No unit 4 letter.
+s04-P75-8,"Yes, because the color stayed the same.",,,,Ignores the unequal time. No unit 4 letter.
+s04-P75-9,"The leaf turned light into gas, because tube A was in light.",,,B,
+s04-P75-10,"Nothing is wrong, because red means no gas.",,,,Reads no color change as no gas. No unit 4 letter.
+s04-P75-11,An arrow for light going into the leaf that turns into gas.,,,B,
+s04-P75-12,"A tube with more light, more leaves and more time.",,,,Changes three things at once. No unit 4 letter.
+s04-X75,The plant turned the light into gas.,,,B,
+s04-P76-1,The light turned into carbon dioxide.,,,B,
+s04-P76-2,(a) It disappeared. (b) The bottle has no gas.,,,,Treats gas as gone or as having no mass. No unit 4 letter.
+s04-P76-3,Up by 104.,,,,Reads the row from right to left. No unit 4 letter.
+s04-P76-4,"Oxygen down 700, because the plant breathes it.",,,,Expects a plant to lower oxygen and does not read the row. No unit 4 letter.
+s04-P76-5,The tree gained 164 pounds of soil.,,,A,
+s04-P76-6,The pot.,,,,Names something that could not add matter. No unit 4 letter.
+s04-P76-7,The oxygen arrow starts at the light and points away from the leaf.,,,B,
+s04-P76-8,"Oxygen, because sugar needs air.",,,,Names a gas that is leaving. No unit 4 letter.
+s04-P76-9,It would give the leaves more air.,,,,Misses the use of a comparison. No unit 4 letter.
+s04-P76-10,"Yes, because the soil lost almost nothing.",,,,Rules out soil and stops there. No unit 4 letter.
+s04-X76,(a) An oxygen arrow going out from the light. (b) The oxygen is made out of the light.,,,B,
+s04-P77-1,Sunlight turned into the carbon dioxide instead.,,,B,
+s04-P77-2,The hairs pull the water up like straws.,,,,Gives a structure a job it does not have and leaves out surface. No unit 4 letter.
+s04-P77-3,About 45 millimeters.,,,,Drops the unit on the scale bar. No unit 4 letter.
+s04-P77-4,A line from the top of the leaf straight down with the light.,,,,Sends the gas through the leaf skin. No unit 4 letter.
+s04-P77-5,Openings: sunlight goes in to become food.,,,B,
+s04-P77-6,Sunlight goes in through the opening and becomes sugar.,,,B,
+s04-P77-7,(a) Oxygen moving out. (b) The openings.,,,,Mixes up what is seen and what is worked out. No unit 4 letter.
+s04-P77-8,The air holds the leaf up.,,,,Gives a job that is not about food. No unit 4 letter.
+s04-X77,(a) Sunlight goes in through the openings to make food. (b) Sunlight.,,,B,
+s04-P78-1,Sunlight goes in. Nothing goes out.,,,B,
+s04-P78-2,"Longer, because the sleeve makes heat.",,,,Treats a sleeve as a source of energy. No unit 4 letter.
+s04-P78-3,"6, because there are 6 of each counter.",,,,Leaves out the light rule. No unit 4 letter.
+s04-P78-4,Trial 1: 6. Trial 2: 6. Trial 3: 6.,,,,Moves counters in dark turns or without a partner. No unit 4 letter.
+s04-P78-5,"Trials 2 and 3, because both are low.",,,,Compares two trials with two differences. No unit 4 letter.
+s04-P78-6,"3 water counters, because the light was gone.",,,,Does not follow the counters. No unit 4 letter.
+s04-P78-7,"Water supplies the energy, so the cell got tired.",,,,Swaps the jobs of water and light. No unit 4 letter.
+s04-P78-8,Because light is too small to see.,,,,Gives size as the reason. No unit 4 letter.
+s04-P78-9,"A real cell is not on paper, so it does not need water.",,,,Gives a difference that is false. No unit 4 letter.
+s04-X78,(a) The same amount. (b) Light is the only thing that matters.,,,B,
+s04-P79-1,The light was not strong enough.,,,B,
+s04-P79-2,(a) Starch atoms. (b) Energy.,,,,Leaves out the water that joins each unit. No unit 4 letter.
+s04-P79-3,"6 pairs, because there is plenty of light.",,,B,
+s04-P79-4,"Run 5: 8, water.",,,,Uses water with no carbon dioxide partner. No unit 4 letter.
+s04-P79-5,"It made more food, because there was more water.",,,,Expects any extra input to help. No unit 4 letter.
+s04-P79-6,A dashed arrow for light turns into sugar.,,,B,
+s04-P79-7,More light always makes more food. Run 1 had the most light.,,,B,
+s04-P79-8,There were no more light atoms.,,,B,
+s04-P79-9,"Run 3, because clouds bring rain.",,,,Matches a word and not the inputs. No unit 4 letter.
+s04-X79,"(a) Plant P. (b) Sunlight, because sunlight is its food.",,,B,
+s04-P80-1,Sunlight. More sun would give it more food.,,,B,
+s04-P80-2,Steam left the jar.,,,,Lets matter leave a sealed jar. No unit 4 letter.
+s04-P80-3,The carbon comes from sunlight.,,,B,
+s04-P80-4,"Sunlight: matter, in.",,,B,
+s04-P80-5,A solid arrow for sunlight going into the sugar.,,,B,
+s04-P80-6,Nothing is wrong. Light has a little mass.,,,B,
+s04-W80,Light goes into the leaf and turns into sugar. More light gives more sugar.,,,B,
+s04-X80,"(a) Water. (b) The lamp light turns into sugar, and water is only for drinking.",,,B,
+s04-P81-1,Nothing is wrong. The pink light turns into the plant.,,,B,
+s04-P81-2,"Cup 1, because the water turned into a gas.",,,,Takes boiling for a chemical change. No unit 4 letter.
+s04-P81-3,Because the mass went from 90.0 g to 89.4 g.,,,,Repeats the evidence and gives no reason. No unit 4 letter.
+s04-P81-4,"Where the atoms come from: day 79, more light turns gave more food.",,,B,
+s04-P81-5,"A thick solid arrow from the soil, labeled food.",,,A,
+s04-P81-6,"They are all the same, because they are all about plants.",,,,Sees no difference between a model and a plant. No unit 4 letter.
+s04-P81-7,Can you write more neatly?,,,,Asks about looks and not about the evidence. No unit 4 letter.
+s04-P81-8,I changed nothing.,,,,Leaves the question unanswered. No unit 4 letter.
+s04-W81,"The bamboo got its stems from food in the soil, because plants grow in soil.",,,A,
+s04-X81,"(a) The soil fed the cactus, and the light turned into the rest of it. (b) 40 g, because it is big.",,,A,
+s04-E1,(b) The pondweed took its food from the minerals and the bottom of the tank.,,,A,
+s04-E1,(e) The sunlight turned into plant atoms.,,,B,
+s04-P83-1,"The starch was destroyed, and new sugar atoms were made.",,,E,
+s04-P83-2,The light went into the pondweed and became sugar.,,,B,
+s04-P83-3,Leave out the minerals and put the vessel in the dark.,,,,Changes two things at once. No unit 4 letter.
+s04-P83-4,The tree grew new leaves and made more starch.,,,,Reads the wrong rows of the table. No unit 4 letter.
+s04-P83-5,"Yes, because the sun shines in March and sunlight is sugar.",,,B,
+s04-P83-6,Underlines the whole note.,,,,Treats an idea as something that was seen. No unit 4 letter.
+s04-P83-7,"B: yes, because I like maple syrup best.",,,,Takes a question about taste for one a test can answer. No unit 4 letter.
+s04-P83-8,Why are maples so nice?,,,,Asks a question that no measurement can answer. No unit 4 letter.
+s04-X83,(a) How does the spring sunlight turn into the sugar? (b) How sunny it is.,,,B,
+s04-P84-1,The tree stores sunlight in its roots as sugar.,,,B,
+s04-P84-2,(a) Carbon dioxide. (b) Oxygen and energy.,,,I,
+s04-P84-3,"Both the same, because leaves do nothing in the dark.",,,C,
+s04-P84-4,Carbon dioxide: down 160. Oxygen: up 500.,,,,Subtracts in the right way but reverses the direction. No unit 4 letter.
+s04-P84-5,"Light and dark: carbon dioxide down, oxygen up.",,,C,
+s04-P84-6,"Water vapor. Yes, because it went up in the light.",,,,Uses one tub and does not compare. No unit 4 letter.
+s04-P84-7,"Light: photosynthesis. Dark: photosynthesis, because leaves always do it.",,,C,
+s04-P84-8,"They are not alike, because only animals use oxygen.",,,C,
+s04-P84-9,"Yes, because the oxygen went up.",,,C,
+s04-X84,(a) Photosynthesis. (b) Plants always take in one gas and give out oxygen.,,,C,
+s04-P85-1,"The box had a leak, because plants cannot use oxygen.",,,C,
+s04-P85-2,They turned the oxygen into energy.,,,I,
+s04-P85-3,In light: up 10. In the dark: 0.,,,C,
+s04-P85-4,Mitochondria use sugar and oxygen: dark.,,,C,
+s04-P85-5,No arrows at all in the dark cell.,,,C,
+s04-P85-6,"It is gone, because it turned into energy.",,,I,
+s04-P85-7,The mitochondria stop working in the light.,,,C,
+s04-P85-8,"No change, because the leaf has gone to sleep.",,,C,
+s04-X85,(a) The cell needs no energy until morning. (b) The chloroplasts.,,,C,
+s04-P86-1,Nothing is wrong. A plant sleeps at night.,,,C,
+s04-P86-2,Light. The Dry cup was in the dark.,,,,Forgets which one thing was changed. No unit 4 letter.
+s04-P86-3,"No, because beans have no lungs.",,,,Thinks that only animals change the air. No unit 4 letter.
+s04-P86-4,Water cup: big. Dry cup: small.,,,,Leaves out the number and the unit. No unit 4 letter.
+s04-P86-5,They show that the beans made food from light.,,,,"Claims photosynthesis, which nobody measured. No unit 4 letter."
+s04-P86-6,"A and D, because one is yellow and one is blue.",,,,"Chooses by the result, so three things differ. No unit 4 letter."
+s04-P86-7,"Nothing, because nothing happened in jar D.",,,,Thinks that a jar with no change gives no information. No unit 4 letter.
+s04-P86-8,Yes. Seeds give out carbon dioxide only when it is dark.,,,C,
+s04-P86-9,"Yes, because the colors match.",,,,Reads an exact amount from a color. No unit 4 letter.
+s04-W86,"The beans are making food from light, so the jar turned yellow.",,,B,
+s04-X86,(a) The food turned into energy. (b) It is gone.,,,I,
+s04-P87-1,Sam is right. The food was burned up into energy.,,,I,
+s04-P87-2,"None, because the rest turned into energy.",,,I,
+s04-P87-3,"From the dark, because it grows there.",,,,Names no source of matter. No unit 4 letter.
+s04-P87-4,Seed halves: 220 mg. Young plant: 140 mg. Whole seedling: 360 mg.,,,,Loses the signs and adds the two changes. No unit 4 letter.
+s04-P87-5,It was used up and turned into energy.,,,I,
+s04-P87-6,"One solid arrow from the seed halves to the shoot, labeled energy.",,,I,
+s04-P87-7,It cannot show that the seed halves lost mass.,,,,Names something that the table does show. No unit 4 letter.
+s04-P87-8,It gets its food from the soil.,,,A,
+s04-W87,"The seedling took its food from the wet towel, and it grew by itself.",,,A,
+s04-X87,(a) It will grow the same. (b) It gets its matter and energy from the soil.,,,A,
+s04-P88-1,Kim is right. Roots are made of soil.,,,A,
+s04-P88-2,"Crushing, because the pieces are smaller.",,,,Takes a new size for a new substance. No unit 4 letter.
+s04-P88-3,"Yes, because flour is white and soft.",,,F,
+s04-P88-4,"Everything changed, because flour is a powder.",,,F,
+s04-P88-5,"The gas just froze, so they are the same.",,,,Takes a new substance for a change of state. No unit 4 letter.
+s04-P88-6,"Flour and polyethylene are both synthetic, because machines make them.",,,F,
+s04-P88-7,"Sea salt: synthetic, because the water is gone.",,,F,
+s04-W88,"Processing is done by hand, and synthetic things are made by machines.",,,F,
+s04-X88,(a) Case 1: S. Case 2: S. (b) Two solids made from crude oil.,,,F,
+s04-P89-1,Mia is right. Anything from a factory is synthetic.,,,F,
+s04-P89-2,"Less than 55 g, because a gas weighs nothing.",,,,Thinks that a gas has no mass. No unit 4 letter.
+s04-P89-3,Circled: petroleum.,,,,Marks the starting material as the change. No unit 4 letter.
+s04-P89-4,Source 3: it knows because every shop agrees.,,,H,
+s04-P89-5,It is used for bags.,,,,Names a use and no property. No unit 4 letter.
+s04-P89-6,I agree with my partner.,,,,Gives an opinion and no line from the source. No unit 4 letter.
+s04-W89,"I trust Source 3 most, because it sounds the most sure.",,,H,
+s04-X89,(a) Tapping the sap from the trees. (b) It is used for tires.,,,F,
+s04-P90-1,"Digging it up, because that is where the clay comes from.",,,F,
+s04-P90-2,Ask many people if they agree.,,,H,
+s04-P90-3,Benefit: they are the strongest in the world (Source 3). Harm: none.,,,H,
+s04-P90-4,"Yes, because every shop agrees.",,,H,
+s04-W90,"(c) No harm, because plant plastic disappears anywhere. (d) I trust C most, because it is sure.",,,G,
+s04-X90,"(a) They are made from plants, so they break down anywhere and do no harm. (b) Strong, because the shop sounds sure.",,,H,
+s04-P91-1,"Nothing is wrong. Corn is a plant, so the forks will rot.",,,G,
+s04-P91-2,"The bee is gone, so there are no steps.",,,E,
+s04-P91-3,Nowhere. The leaf disappeared.,,,E,
+s04-P91-4,"Dark: 520 and 620. Light: 525 and 600, with no signs.",,,,Leaves out the direction of the change. No unit 4 letter.
+s04-P91-5,"It takes in carbon dioxide and gives out oxygen, like a leaf. It needs light.",,,,Treats a mold as a producer. No unit 4 letter.
+s04-P91-6,They both lost leaves because time passed.,,,,"Uses time, which was the same for both bags. No unit 4 letter."
+s04-W91,"The leaves rotted away, so the 45 g is gone.",,,E,
+s04-P91-7,They cannot show that the leaves lost mass.,,,,Names something that the record does show. No unit 4 letter.
+s04-P91-8,"Mei is right, because fungi need energy.",,,I,
+s04-X91,"(a) The apples rotted and were destroyed. (b) Nothing, because they turned into energy.",,,E,
+s04-P92-1,Kai is right. The pumpkin is gone.,,,E,
+s04-P92-2,"The carbon dioxide arrow, because we cannot see a gas.",,,,Uses the dashed line for things that cannot be seen. No unit 4 letter.
+s04-P92-3,"One arrow goes from the owl to the fungi and bacteria, and it stops there.",,,E,
+s04-P92-4,A dashed arrow goes from the fungi and bacteria back to the sun.,,,D,
+s04-W92,The leaf rots away. Then the mouse gets carbon from a new leaf.,,,E,
+s04-P92-5,Energy goes round from the sun to the tree to the owl and back to the tree.,,,D,
+s04-P92-6,Only the seed. No energy leaves.,,,,Forgets that food carries stored energy. No unit 4 letter.
+s04-P92-7,It looks good.,,,,Gives praise with no arrow named. No unit 4 letter.
+s04-X92,"(a) An arrow from the decomposers to the algae, labeled energy. (b) The energy goes round again.",,,D,
+s04-P93-1,Nothing. The algae get their energy from the decomposers.,,,D,
+s04-P93-2,It is a wall that keeps everything in.,,,,Thinks that a boundary stops things from crossing. No unit 4 letter.
+s04-P93-3,"Nothing crosses, because the forest is closed.",,,,Thinks that a boundary stops things from crossing. No unit 4 letter.
+s04-P93-4,"All the arrows are solid, and the heat goes back to the cordgrass.",,,D,
+s04-P93-5,It leaves out nothing.,,,,Thinks that a model shows everything. No unit 4 letter.
+s04-E2,(c) Heat goes back to the sun to be used again.,,,D,
+s04-E2,(b) The fungi remove the atoms.,,,E,
+s04-P94-1,"Oats come from the roots, and syrup comes from the leaves.",,,,Has lost the plant parts from day 69. No unit 4 letter.
+s04-P94-2,Nothing. The cordgrass uses the heat again.,,,D,
+s04-P94-3,Nowhere. My body used it up.,,,I,
+s04-P94-4,Growing tree: it got big. Leaves: they are green. Seeds: they sprout. Leaf bags: they rot.,,,,Gives no fact from the records. No unit 4 letter.
+s04-W94,"The energy in the oats goes round and round, from me to the soil to the next plant.",,,D,
+s04-E3,"(c) It is all good, because plant plastic disappears anywhere.",,,G,
+s04-E3,"(d) Claim C is the best source, because it is the most sure.",,,H,
+s04-E4,"(c) Light is plant matter, so light can take the place of carbon dioxide.",,,B,
+s04-E4,(d) The starch turns into energy and is gone.,,,I,
+s04-E4,(e) No. Plants respire only in the dark.,,,C,
+s04-P96-1,I would make it neater.,,,,Changes the look and not the science. No unit 4 letter.
+s04-P96-2,Copies the question again.,,,,Changes nothing in the starred box. No unit 4 letter.
+s04-P96-3,(a) From the dark. (b) From the soil.,,,A,
+s04-P96-4,Nia is right. Plants use oxygen only at night.,,,C,
+s04-X96,One loop carries both the atoms and the energy.,,,D,
+s05-R1,The adult bird is resting.,,,,Not graded. Day 100 of unit 5 answers this.
+s05-R2,"Plan B, because people will learn about the insects.",,,,Not graded. Day 101 of unit 5 answers this.
+s05-R3,"Plan B, because the dirty water is far away.",,,,Not graded. Day 101 of unit 5 answers this.
+s02-P40-2,We can change the wrap and the salt together the first time and know which one helped.,,,F,
+s02-P40-3,"It worked today, so it will always work.",,,E,
+c1-E67a,"Atoms stop existing: for, record B, because the bowl lost 4 g.",,,A,
+c1-E67b,Add 1 carbon atom and 2 oxygen atoms to one ethanol molecule.,,,B,Changes what ethanol is made of instead of adding a molecule.
+c1-E67c,The bowl went down because 4 g of the dough was used up and is gone.,,,A,
+c1-E67d,"The cell keeps ""Sugar atoms turn into energy"" and adds only a bigger energy arrow.",,,C,
+c1-E67e,"The sugar gives energy, and the energy makes the new atoms for the cells.",,,D,
+c1-E67f,"The air bubbles are warm, so they heat the tank.",,,E,Leaves out the reaction with oxygen.
+c1-E67g,"Change 1, because the fat turned into a clear liquid and the powder still looks the same.",,,F,
+c1-E67h,"Use 30 g, because more powder always makes a better warmer.",,,G,
+c1-P68-1,"More, because there is more water to react with the salt.",,,,No course check letter.
+c1-P68-2,I wrote it more neatly.,,,,No course check letter.
+c1-P68-3,"One more carbon dioxide molecule, because burning makes gas.",,,B,
+c1-P68-4,The atoms come from energy in the food.,,,D,
+c1-P68-5,Weigh the open bowl again tomorrow.,,,,No course check letter.
+c1-X68,"(a) The food went from 5 g to 4 g, so 1 g became energy. (b) In the crickets' energy.",,,C,
+s05-P97-1,The atom rots away and is gone.,,,,Unit 4 work: atoms are not destroyed. No unit 5 letter.
+s05-P97-2,It goes round into the new leaf with the atom.,,,,The unit 4 error of sending energy round. No unit 5 letter.
+s05-P97-3,The families did a bad thing.,,,L,"A judgment, not a prediction about the count."
+s05-P97-4,"Year 20: forest 8, oil palm 37, village 5, seen in forest 9, seen in oil palm 0.",,,,Misreads the oil palm row. No unit 5 letter.
+s05-P97-5,The farmers ruined the land.,,,L,"A judgment, not something the record shows."
+s05-P97-6,Nothing.,,,,Not an error in the register.
+s05-P97-7,"Less forest, because I think so.",,,,No record named.
+s05-P97-8,Year 1: 45 percent. Year 20: 8 percent.,,,,Reads the count of squares as the percent.
+s05-P97-9,That is right. They are all gone.,,,,Does not read the table.
+s05-P97-10,They show that the palms killed the orangutans.,,,E,Two records together do not prove a cause.
+s05-X97,Why did the farmers ruin the grassland?,,,L,Blame or a value judgment in place of a testable question.
+s05-X97,The wheat made the birds leave.,,,E,"A claim of cause, and not a question."
+s05-P98-1,1,,,L,"Asks for blame, which no record can answer."
+s05-P98-1,3,,,E,Takes the cause as settled.
+s05-P98-2,The water.,,,,Water is the thing changed.
+s05-P98-3,Orangutans.,,,,"A user, not a resource."
+s05-P98-4,"An arrow from orangutans to forest trees labeled ""fruit"".",,,,Arrow drawn backward.
+s05-P98-4,"An arrow from forest trees to orangutans labeled ""more trees, so they grow forever"".",,,B,One resource read as unlimited growth.
+s05-P98-5,Why are people so careless?,,,L,Blame in place of a question.
+s05-P98-6,"Palms made the river dirty, right?",,,E,A claim of cause asked as a question.
+s05-P98-7,Ask someone who is sure.,,,,No record.
+s05-P98-8,"The soil does not matter, because it is not alive.",,,C,Only living parts counted.
+s05-X98,"Shrimp ponds to fishing families, ""they should not dig ponds"".",,,L,"A value choice, not a link."
+s05-X98,"Mangrove trees to young fish, ""more trees, the fish grow forever"".",,,B,One resource read as unlimited growth.
+s05-P99-1,More fruit trees.,,,B,Only the one resource.
+s05-P99-2,The soil.,,,,Not the meaning of dry mass.
+s05-P99-3,A photo of one thin orangutan and a story about palms.,,,E,One sighting taken as a test.
+s05-P99-3,The mass of the orangutans.,,,A,Body size read as population size.
+s05-P99-4,Count the palms twice.,,,,Says nothing about where orangutans went.
+s05-P99-5,The counts would be the same either way.,,,,Names no result that counts for or against.
+s05-P99-6,"Nothing. The palms came, so it was the palms.",,,E,No rival considered.
+s05-X99,Weigh the deer near the highway.,,,A,Individual size read as population size.
+s05-X99,A photo of a deer by the road.,,,E,One association taken as a test.
+s05-P100-1,a,,,A,Body size read as population size.
+s05-P100-1,d,,,E,One sighting read as a measure.
+s05-P100-2,"Carbon, water and light.",,,,Unit 4 work. No unit 5 letter.
+s05-P100-3,Parent does: 1 and 2. Danger: 3 and 4.,,,,Mixes actions and dangers.
+s05-P100-4,The bird is just resting.,,,,No link to survival.
+s05-P100-5,"The egg grows into a bigger chick, so there are more penguins.",,,A,Size read as number.
+s05-P100-5,The father likes to hold it.,,,C,Drops the cold ice.
+s05-P100-6,They all do it because they are nice.,,,,No link to survival.
+s05-P100-7,The fox is scared by the wing.,,,,The record says the parent moves away; it does not scare the fox.
+s05-P100-8,Both are done by animals.,,,,No shared way of helping.
+s05-P100-9,Grow bigger.,,,A,Size in place of an action that protects.
+s05-P100-E1,Nothing would change.,,,,Ignores the record.
+s05-P100-E2,"Young to mother labeled ""carries"".",,,,Arrow backward.
+s05-P100-E3,One photo of a mother and young.,,,E,One sighting taken as a test.
+s05-X100,"The fanned eggs grow into bigger fish, so there are more fish.",,,A,Size read as number.
+s05-X100,"Fanning scares away egg eaters, so the water does not matter.",,,C,Drops the nonliving condition the record gives.
+s05-P101-1,"A snake to the eggs, eats them.",,,C,"A living thing, not a nonliving one."
+s05-P101-2,The kind of bean.,,,,Kept the same.
+s05-P101-3,2,,,,"A change to the population, not the place."
+s05-P101-4,They need a sign.,,,I,No need that can be met or measured.
+s05-P101-5,A bird ate them all.,,,C,Drops the physical change.
+s05-P101-6,Stops: 1 and 2. Moves: 3.,,,,Moving inside the same pool read as stopping.
+s05-P101-7,"Plan B, because the oil is far from here.",,,,Moving read as protecting.
+s05-P101-8,"Clearing, then fewer orangutans.",,,C,No physical step or link shown.
+s05-P101-9,"Either one, just protect it better.",,,I,No reason that could be checked.
+s05-P101-10,I know it is true.,,,,No record.
+s05-P101-11,Make the forest better.,,,I,A goal with no action.
+s05-P101-12,Nothing. It will surely work.,,,,Claims more than the record shows.
+s05-P101-E1,"The small one, because it is closer to the village.",,,,Reason unrelated to what the animals need.
+s05-P101-E2,Nothing else happens. It is a small patch.,,,,Stops at the cleared patch.
+s05-X101,(a) Fish ate the insects. (b) Plant the hillside again.,,,C,Drops the physical change.
+s05-X101,(a) The soil fills their spaces. (b) Make the stream better.,,,I,A goal with no action.
+s05-P108-1,Help the orangutans more.,,,I,A goal with nothing that can be measured.
+s05-P108-3,"C 0.7, D 0.4, E 1, F 2.",,,,Divides the area by the count. No unit 5 letter.
+s05-P108-4,"Lowest 6, highest 40.",,,,Reads the raw counts. No unit 5 letter.
+s05-P108-5,"25, 20 and 30.",,,,Copies the counts. No unit 5 letter.
+s05-P108-6,"Thirty is the most, so it is full.",,,,Reads the highest count as a fixed limit. No unit 5 letter.
+s05-P108-7,Fruit trees make the orangutans bigger.,,,A,Reads a count as the size of an animal.
+s05-P108-8,Nothing. The table proves it is the fruit.,,,E,"Two things that go together, read as proof of a cause."
+s05-X108,(a) A's rabbits must be smaller to fit.,,,A,Body size in place of the area.
+s05-X108,"(b) B has more land, so its rabbits will keep increasing.",,,B,Land read as growth without end.
+s05-X108,"(b) Meadow B, because 150 is more.",,,,Compares the raw counts. No unit 5 letter.
+s05-P109-2,They were exactly the same.,,,,Takes the model for the real thing. No unit 5 letter.
+s05-P109-3,The number of clips.,,,,Names the one thing that is changed. No unit 5 letter.
+s05-P109-4,"12 clips: 6 starters alive, 0 young, 6 in all, 0 clips left.",,,,"Shares two clips to everyone first, which breaks the feeding rule. No unit 5 letter."
+s05-P109-5,The number of counters at the start.,,,,"Reads a result, or a broken rule, as the change. No unit 5 letter."
+s05-P109-6,The counters got bigger with more food.,,,A,Size in place of the count.
+s05-P109-7,"Pair 1, because it ate too much.",,,,Misreads the feeding order. No unit 5 letter.
+s05-P109-8,Counters need food.,,,,Names something the model does show. No unit 5 letter.
+s05-X109,"Box 2 will have bigger beetles, but the same number.",,,A,Body size in place of the count.
+s05-X109,"Box 2, and it will keep increasing forever.",,,B,Food read as growth without end.
+s05-P110-1,2 milligrams.,,,A,The size of one animal in place of the count.
+s05-P110-2,The cells make new atoms.,,,,The unit 3 error of making atoms. No unit 5 letter.
+s05-P110-3,There will be more clips.,,,,"Changes the food, which stays the same. No unit 5 letter."
+s05-P110-4,"12 clips: 2 starters alive, 1 young, 3 in all.",,,,A miscount. No unit 5 letter.
+s05-P110-5,Nothing stayed the same.,,,,"Looks at which pair lived, not at the counts. No unit 5 letter."
+s05-P110-6,There were more caterpillars with more leaves.,,,A,A mass record read as a count.
+s05-P110-7,(3) P,,,A,The mass of one animal read as a population.
+s05-P110-8,"No, because the plants are smaller.",,,A,Body size in place of the count.
+s05-P110-9,One trial is enough to prove it.,,,E,One result taken as proof.
+s05-X110,"Population change, because the goats got heavier.",,,A,Mass in place of the count.
+s05-P111-1,Individual growth.,,,A,A change in count read as growth.
+s05-P111-2,It needed more light.,,,,Names an input that was plentiful. No unit 5 letter.
+s05-P111-3,It will go up forever.,,,B,Food read as growth without end.
+s05-P111-4,"6 starters alive, 6 young, 12 in all.",,,B,Gives a pair a second young for extra food.
+s05-P111-5,Water for 9: 12 in all.,,,B,Counts only the food and leaves out the water limit.
+s05-P111-6,More clips gave more counters.,,,B,Expects more food always to give more.
+s05-P111-7,The extra food was bad.,,,,Invents a cause the rule does not have. No unit 5 letter.
+s05-P111-8,They ran out of food.,,,,Names the thing that was left over. No unit 5 letter.
+s05-P111-9,Nothing else matters.,,,B,Sees no other limit.
+s05-X111,The mice grew bigger instead.,,,A,Body size in place of the count.
+s05-X111,"Extra food should make it rise forever, so the count is wrong.",,,B,Food read as growth without end.
+s05-P112-1,Grass.,,,,Names the resource that is plentiful. No unit 5 letter.
+s05-P112-2,"A title, a picture and an ending.",,,,Names parts of a report. No unit 5 letter.
+s05-P112-3,"The third point is at 12, so the line keeps rising.",,,B,Draws a rise that the record does not show.
+s05-P112-4,More food made each counter bigger.,,,A,Size in place of the count.
+s05-P112-5,More food made more caterpillars.,,,A,A mass record read as a count.
+s05-P112-6,"Food, then bigger animals, then population.",,,A,Goes through size and not through the count.
+s05-P112-7,"It stays the same, because food only changes their size.",,,A,Food tied to size and not to the count.
+s05-X112,(a) More food always makes a population grow without end.,,,B,Food read as growth without end.
+s05-X112,(a) The hares on P got fatter.,,,A,Body size in place of the count.
+s05-M1,"(c) The grazers got bigger, so the population got bigger.",,,A,Size of one animal in place of the count.
+s05-M1,(c) With more and more food the population will grow forever.,,,B,Food read as growth without end.
+s05-M2,"(a) The plants died, so the insects died. The water had nothing to do with it.",,,C,Leaves out the nonliving change.
+s05-M2,(c) Two plots are too few to matter.,,,D,A small change read as a small effect.
+s05-M2,"(d) The student is right, because it was measured at the same time.",,,E,Two things in one record read as cause.
+s05-P102-1,"Make the pond much, much cleaner.",,,I,Still nothing to measure.
+s05-P102-2,The crushing made the oil.,,,,Unit 4 work on processing. No unit 5 letter.
+s05-P102-3,"Fewer fields, because the crop makes less.",,,,Reverses the comparison.
+s05-P102-4,Oil palm 36. Sunflower 7.2. Soybean 6.,,,,Multiplies 12 by the yield.
+s05-P102-5,3.6 fields.,,,,Multiplies 12 by 0.3.
+s05-P102-6,Oil palm: 2.7 tonnes. Soybean: 16 tonnes.,,,,Divides the fields by the yield.
+s05-P102-7,"It tells you everything, because it shows which crop is best.",,,K,Lets yield alone decide.
+s05-P102-8,Nothing. The most oil wins.,,,K,Lets yield alone decide.
+s05-X102,"It is only one switch, so the effect is small.",,,D,Judges the size of the effect by the size of the change.
+s05-X102,"It will not. Crop B makes sweetener too, and that is all that counts.",,,K,Lets the product alone decide.
+s05-P103-1,"Only 2 fields, so it hardly matters.",,,D,Counts one small change and stops.
+s05-P103-2,"It keeps making food, because it has plenty of light.",,,B,Reads one plentiful resource as enough.
+s05-P103-3,"Very well, because it is hot.",,,B,One condition read as enough.
+s05-P103-4,/ only in row 3.,,,,Reads the range as the hottest row only.
+s05-P103-5,"E1, A3, B3, C3, E3, F3, A4, C4 and F4.",,,B,"Counts E1, which has rain but is too cold, and F3, which has no rain reading."
+s05-P103-6,All of them.,,,,Does not check F4.
+s05-P103-7,Oil palms like to be near the forest.,,,,No condition named.
+s05-P103-8,"Nothing is wrong. It is warm, so oil palm will grow well.",,,B,One condition read as enough.
+s05-P103-9,No question. Both marks mean that it is fine.,,,K,Lets growing well decide everything.
+s05-X103,"Place 3, because it has the most rain.",,,B,One resource read as enough.
+s05-X103,"Place 1, because it is warm.",,,B,One condition read as enough.
+s05-P104-1,"Yes, because it is warm enough.",,,B,One condition read as enough.
+s05-P104-2,Nothing. The label says so.,,,,Unit 4 work on sources. No unit 5 letter.
+s05-P104-3,"Worker: underlines nothing, because a worker has no say.",,,L,A judgment put in place of what the account says.
+s05-P104-4,Farmer: needs to stop farming.,,,L,"A judgment, not a need in the account."
+s05-P104-5,They all need more oil palm.,,,K,Puts the crop in place of a need.
+s05-P104-6,Yes. Farmers who grow oil palm are bad.,,,L,A judgment read as evidence.
+s05-P104-7,Does the worker own the land?,,,,The account already answers it.
+s05-P105-1,1,,,K,Lets one output decide.
+s05-P105-1,3,,,L,A choice that the account does not make.
+s05-P105-2,Nothing did. The leaves just disappeared.,,,,Unit 4 work on decomposers. No unit 5 letter.
+s05-P105-3,The number of beetles.,,,,That is what is compared.
+s05-P105-4,"1, 3, 4 and 6",,,,Keeps the two records that do not match.
+s05-P105-5,"They found fewer beetles, so they must be wrong.",,,,"Drops a record for its result, not for how it was made."
+s05-P105-6,"North: beetles 50, then 4.",,,,Uses record 3.
+s05-P105-7,"Count only the shaded plots, because snails like shade.",,,E,Drops the comparison.
+s05-P105-8,"(a) Nothing. The shade was lost, so that was the cause. (b) None.",,,E,No other cause considered.
+s05-X105,"(a) They are different places, so count only the garden. (b) Do not reach in.",,,E,Drops the comparison.
+s05-X105,(a) Count for 10 minutes in both. (b) Reach in quickly.,,,,Keeps the risk. No unit 5 letter.
+s05-P106-1,Dig only by the pond.,,,E,Drops the comparison.
+s05-P106-2,"The flat one, because food slides along it faster.",,,,Unit 3 work on the lining. No unit 5 letter.
+s05-P106-3,"Fell by 3. About 7 percent, from 3 out of 45.",,,,"Compares with the end, not the start."
+s05-P106-4,It could not. Six plots is too few to matter.,,,D,Judges the effect by the size of the change.
+s05-P106-5,"Yes. The leaves were raked that year, so that was the cause.",,,E,Two things that happen together taken as proof.
+s05-P106-6,Nothing. The logs are proved to be the cause.,,,E,One record taken as proof.
+s05-P106-7,"No arrow, because the oil palms already explain it.",,,E,No other cause considered.
+s05-P106-8,A record that agrees with it.,,,,Could not count against the arrow.
+s05-X106,"Only an arrow from the dock, because 10 cm is too small to matter.",,,D,Judges the effect by the size of the change.
+s05-X106,"Only an arrow from the dock, because it opened that year.",,,E,Two things that happen together taken as proof.
+s05-P107-1,"Yes, because 3 trees out of 200 is tiny.",,,D,Judges the effect by the size of the change.
+s05-P107-2,1,,,I,Takes the measure of success as the limit.
+s05-P107-3,Whether they are happy enough.,,,I,Nothing to measure.
+s05-P107-4,Forest animals: make life better for them.,,,I,No number or measure.
+s05-P107-5,Everyone should stop buying palm oil.,,,L,Gives a judgment and a solution in place of the problem.
+s05-P107-6,(1) criterion (2) constraint (3) criterion,,,I,Accepts a goal with nothing to measure.
+s05-P107-7,"Nobody. It is good for nature, so it is good for everyone.",,,L,Puts a value in place of an effect on people.
+s05-X107,(a) Make it good for butterflies. (b) The budget.,,,I,No number or measure.
+s05-X107,(a) At least two games a week. (b) Butterflies matter more than sport.,,,L,A value in place of a limit.
+s05-P109-1,"West Valley, because 12 is more than 10.",,,,Compares the raw counts. No unit 5 letter.
+s05-X104,A,,,K,Lets one output decide.
+s05-X104,B,,,B,Reads one resource as growth without limit.
+s05-X104,D,,,L,A choice that the account does not make.
+s05-P108-2,4 °C for each gram.,,,,"Divides 12 by 3, one number from each test. No unit 5 letter."
+s05-P114-1,"It got bigger, because the hares got heavier.",,,A,Mass in place of the count.
+s05-P114-2,A tube in the light with a bigger leaf.,,,,Changes the wrong thing. No unit 5 letter.
+s05-P114-3,"Both, because more food makes everything bigger.",,,A,Growth of one animal and the count taken as one thing.
+s05-P114-4,"The count must be wrong, because more food means more woodlice every year.",,,B,Food read as growth without end.
+s05-P114-5,"The bats died, so there were fewer bats.",,,C,Leaves out the change in a nonliving part.
+s05-P114-6,"The student is right, because 19 caves are still open.",,,D,A small change read as a small effect.
+s05-P114-7,"The student is right, because insects and bats both went down.",,,E,"Two things that changed together, read as cause."
+s05-P114-8,Orangutans to fruit to a bigger orangutan.,,,A,Ends with the size of one animal.
+s05-P114-8,Hornbills to fruit trees to orangutans.,,,C,Has no nonliving part.
+s05-P114-9,Count the orangutans once.,,,E,One record with nothing to compare it with.
+s05-P114-10,Cutting trees always removes orangutans.,,,E,"Two things that go together, read as proof."
+s05-X114,More hay means more ponies every year.,,,B,Keeps the claim of growth without end.
+s05-X114,"Each pony will get fatter, so the herd is bigger.",,,A,Body size in place of the count.
+s05-P115-1,They ran out of seed.,,,B,Sees food as the only limit.
+s05-P115-2,"The seed is used up, so the atom is gone.",,,,Atoms taken as destroyed. No unit 5 letter.
+s05-P115-3,They will both stay the same.,,,,Gives no reason. No unit 5 letter.
+s05-P115-4,Year 5 for both.,,,,Reads one row for both counts. No unit 5 letter.
+s05-P115-5,The owls went up when the rats went down.,,,E,"Two counts that change together, read as proof of feeding."
+s05-P115-6,The owls killed everything on the farm.,,,G,Predators read as destroying a whole place.
+s05-P115-7,The hornbills go up with the gibbons.,,,,Reads the column the wrong way. No unit 5 letter.
+s05-P115-8,"Gibbons, because hornbills eat them.",,,,Reads one animal as the food of the other. No unit 5 letter.
+s05-P115-9,"Forest: they do not fight, so there is no pattern.",,,F,Competition taken to need a fight.
+s05-P115-10,"The visitor is right, because nobody saw a fight.",,,F,Competition taken to need a fight.
+s05-P115-11,Nothing. The table proves it was the gibbons.,,,E,"Two things that go together, read as proof."
+s05-X115,"(a) Not competition, because they never fight.",,,F,Competition taken to need a fight.
+s05-X115,(a) Predation. (b) P was eating Q.,,,E,"A cause claimed from the counts, against what the beetles eat."
+s05-P116-1,"There is no pattern, because they never fight.",,,F,Competition taken to need a fight.
+s05-P116-2,It takes in carbon dioxide and gives out oxygen.,,,,Mixes up the mold with a plant in light. No unit 5 letter.
+s05-P116-3,"One wins and goes up, because they will fight.",,,F,Competition taken to need a fight with one winner.
+s05-P116-4,"Change A: ground squirrels down, because hawks keep the place healthy.",,,,Turns the direction around. No unit 5 letter.
+s05-P116-5,"Change C: no change, because oysters and barnacles never fight.",,,F,Competition taken to need a fight.
+s05-P116-6,"They are the same, because something left.",,,,Looks only at the direction of the counts. No unit 5 letter.
+s05-P116-7,Nothing. A pattern is always right.,,,E,A pattern taken as proof of what must happen.
+s05-P116-8,"The sign is right, because hawks kill animals.",,,G,Predators seen only as harm.
+s05-P116-9,A cat eats a mouse.,,,,"Gives predation, not competition. No unit 5 letter."
+s05-X116,(a) The trout will wipe out every living thing in the lake.,,,G,Predators read as destroying a whole place.
+s05-X116,"(a) Shrimp go up. (b) Competition, but they never fight.",,,F,Mixes up feeding with competition.
+s05-P117-1,"Both do better, because the hunters are gone.",,,G,Predators seen only as harm.
+s05-P117-2,From the soil.,,,,Soil taken as food for a plant. No unit 5 letter.
+s05-P117-3,The tree gains nothing.,,,H,Only one partner is seen to gain.
+s05-W117,"The bat could do the same job, because it eats fruit too.",,,,Treats two fruit eaters as the same. No unit 5 letter.
+s05-P117-4,"The student is right, because the fruit is gone.",,,H,Only one partner is seen to gain.
+s05-P117-5,"One arrow, from the trees to the orangutans.",,,H,Leaves out the gain of one partner.
+s05-P117-6,"No, because it could not do it for Tree 1.",,,,Carries one result over to a different tree. No unit 5 letter.
+s05-X117,"(b) Nothing. Only the thrush gains, and the vine loses its berries.",,,H,Only one partner is seen to gain.
+s05-P118-1,Only the bee gains.,,,H,Only one partner is seen to gain.
+s05-P118-2,"5, because there are 5 carbon dioxide counters.",,,,Counts the input that was left over. No unit 5 letter.
+s05-P118-3,"Both 9, because no animal was hurt.",,,C,Sees only direct harm to an animal as a cause.
+s05-P118-4,"Dry year: 5 starters alive, 3 young, 8 in all.",,,,Gives a young one to a pair with only one partner fed. No unit 5 letter.
+s05-P118-5,"The orangutans died, so there were fewer.",,,C,Leaves out the nonliving change.
+s05-P118-6,They must have fought.,,,F,Competition taken to need a fight.
+s05-P118-7,Nothing. The model shows what will happen.,,,E,A model result taken as proof about a real forest.
+s05-X118,Weather cannot change the foxes. Only other animals can.,,,C,Leaves out the nonliving change.
+s05-X118,"There was rain, and then there were fewer foxes, so the rain did it.",,,E,Two events put together with no steps between them.
+s05-P119-1,"Ice is not alive, so it cannot matter.",,,C,Leaves out the nonliving change.
+s05-P119-3,"None, because only two squares are cleared.",,,D,A small change read as a small effect.
+s05-P119-4,"Squares A cleared: 8 trees, 24 clips, 9 in all.",,,D,Leaves out the lost path to the other trees.
+s05-P119-5,2 percent and 5 percent.,,,,Writes the fall in counters as a percent. No unit 5 letter.
+s05-P119-6,A was bigger than B.,,,D,Looks for a bigger change to explain a bigger effect.
+s05-P119-7,"E, E, E.",,,E,A model result taken as proof about a real forest.
+s05-P119-8,Run the counters again.,,,E,More model trials in place of a real record.
+s05-X119,(a) No chain. The trail is too small to matter.,,,D,A small change read as a small effect.
+s05-X119,(b) No circle. The trail and the fall prove it.,,,E,A record taken to prove a step that it does not show.
+s05-P120-1,None. The record proves every step.,,,E,Reads one count as proof of the whole chain.
+s05-P120-2,Keep the streams nice.,,,I,A goal with nothing to measure.
+s05-P120-3,"An observation, because the manager works there.",,,L,Takes a judgment for evidence because of who says it.
+s05-P120-4,"Earned as much as before, large plantation: 10, because the pay is steady.",,,,Makes up a number from a sentence with none. No unit 5 letter.
+s05-P120-5,The strips have 16 and the mixed farms have 5.,,,,Compares tonnes with orangutans. No unit 5 letter.
+s05-P120-6,Nothing else. The most fruit wins.,,,K,Checks yield and stops.
+s05-W120,(c) Four days is too short to matter.,,,D,Judges the effect by the size of the change.
+s05-W120,"(d) Yes, because birds eat fish.",,,E,Leaves out that the birds came after the count.
+s05-X120,(a) The cleared fields. (b) They give 10 bags and not 6.,,,K,Uses the yield in place of the criterion.
+s05-X120,(a) The shade. (b) Growers know what is best.,,,L,Uses who said it in place of a count.
+s05-P121-1,"Yes, because it picks the most fruit.",,,K,Yield in place of the criterion.
+s05-P121-2,The leaves turn into soil by themselves.,,,,Leaves out the living things. No unit 5 letter.
+s05-P121-3,"Neither, because both have 12 animals.",,,J,Counts animals in place of kinds.
+s05-P121-4,Box 1: more sun. Box 2: the village uses more water.,,,,Two links that the record does not show. No unit 5 letter.
+s05-P121-5,Pollination: the bee gets nectar.,,,,Names what the bee gets and leaves out people. No unit 5 letter.
+s05-P121-7,Three squares are too few to matter.,,,D,Judges the effect by the size of the change.
+s05-X121,"(b) Not much, because it is one tiny fly.",,,D,Judges the effect by the size of the fly.
+s05-X121,"(b) Nothing, because there are plenty of other insects.",,,J,Counts insects and leaves out what this kind does.
+s05-P122-1,"Nothing, because worms are small.",,,D,Judges the effect by the size of the animal.
+s05-P122-2,"Yes, because it got warm.",,,I,Judges with no threshold.
+s05-P122-3,"Earnings, large plantation: meets, because it sells the most fruit.",,,K,Rates from yield where there is no matching number.
+s05-P122-4,"The strips do not meet it, because I do not like them.",,,L,A feeling in place of the number.
+s05-W122,(a) They need to plant a flower strip.,,,,Names a plan in place of the need. No unit 5 letter.
+s05-W122,(b) Make the orchard better.,,,I,A criterion with nothing to measure.
+s05-P122-5,Ask the manager if the plantation is good.,,,L,An opinion in place of a count.
+s05-X122,The park worker says that the tall grass looks lovely.,,,L,An opinion in place of a count.
+s05-X122,The park saves money by not cutting the grass.,,,K,Evidence for a different measure.
+s05-P123-1,"It does change it, because the owner knows the pond best.",,,L,An opinion in place of a count.
+s05-P123-2,"There is no cost, because warmer is better.",,,,Leaves out the cost. No unit 5 letter.
+s05-P123-3,"2 C, because clean streams are science.",,,L,Takes a line about what matters most for a finding.
+s05-P123-4,Science proves that the strips are the best.,,,L,Says that science picks what is best.
+s05-W123,"(a) The plantation, because it picks the most fruit.",,,K,Checks yield and stops.
+s05-E1,"(a) It is not competition, because the grasses never fight.",,,F,Thinks that competition needs a fight.
+s05-E1,(b) The crabs only harm the dunes.,,,G,Leaves out what predation does to other living things.
+s05-E1,"(c) Only the moth gains, because it gets the nectar.",,,H,Gives a gain for one partner only.
+s05-X123,(a) Statement 1. (b) It is against the garden.,,,L,Takes a finding for a value because of the side it seems to help.
+s05-X123,(b) Science can decide it by weighing the vegetables.,,,L,Thinks that a measure can settle what matters most.
+s05-P124-1,Science can tell them that pools are better.,,,L,Says that science picks what is best.
+s05-P124-2,"4 starters live, because each gets two clips.",,,,"Shares two clips to each, which breaks the feeding rule. No unit 5 letter."
+s05-P124-3,Both go up.,,,,Leaves out what the change costs. No unit 5 letter.
+s05-P124-4,"1 forest and 9 mixed squares, because that has the most clips.",,,,"Changes 8 squares, which goes past the limit of 4. No unit 5 letter."
+s05-P124-5,"We gain everything, and nobody gives anything up.",,,,Leaves out the cost. No unit 5 letter.
+s05-P124-6,How many clips does a forest square give?,,,L,Takes a number for a value choice.
+s05-E2,(b) Just make it the best orchard.,,,I,A criterion with nothing to measure.
+s05-E2,(a) They need to plant a flower strip.,,,,Names a plan in place of the need. No unit 5 letter.
+s05-X124,Make the fields better.,,,I,A goal with nothing to measure.
+s05-X124,Plant as much bamboo as you can.,,,I,Sets no limit.
+s05-P125-1,Spend only a little.,,,I,A limit with no number.
+s05-P125-2,It has no benefit at all.,,,,Leaves out one side of the trade-off. No unit 5 letter.
+s05-P125-3,Map 2 has more mixed farm squares.,,,,Judges by eye without counting. No unit 5 letter.
+s05-P125-4,Map 1: 12 clips and 6 in all.,,,,Counts squares that cannot be reached. No unit 5 letter.
+s05-P125-5,We put the mixed farm squares in the other three corners.,,,,Leaves squares that cannot be reached. No unit 5 letter.
+s05-P125-6,We changed it because it looks better.,,,L,A liking in place of a number.
+s05-E3,"(b) Plan A, because it has the most fruit.",,,K,Checks yield and stops.
+s05-E3,"(b) Plan B, because it has the most plants.",,,J,Counts plants in place of kinds.
+s05-E3,(d) Four plots can only help four plots.,,,D,Judges the effect by the size of the change.
+s05-E3,(e) Science proves that the families must choose plan B.,,,L,Says that science picks what matters.
+s05-X125,(a) Trial 1. (b) More cows earn more money.,,,K,Uses what the cows earn in place of the criterion.
+s05-X125,(b) More grass means more kinds of plants.,,,J,Takes an amount for a number of kinds.
+s05-P119-2,2 percent and 12 percent.,,,,Writes the amounts as percents. No unit 5 letter.
+s05-W123,(c) Science proves that the strips are right for the village.,,,L,Says that science picks what people should want.
+s05-P121-6,"(b) Nothing, because only the ants were helped.",,,H,Gives a gain to one partner only.
+s05-P121-6,"(a) The trees have no pattern, because they never fight.",,,F,Thinks that competition needs a fight.
+s05-P126-1,Our plan is the best one.,,,I,No measure is given.
+s05-P126-2,Starch does not dissolve in blood.,,,,Does not use the size of the holes. No unit 5 letter.
+s05-P126-3,"It is true, because our totals went up.",,,E,A trial result taken as proof.
+s05-P126-4,"More forest, more everything.",,,B,No limit and no evidence.
+s05-P126-5,They should just like the plan.,,,L,Science cannot decide what people should want.
+s05-E4,"(a) A gate is not alive, so it cannot change how many salmon there are.",,,C,Leaves out a nonliving cause.
+s05-E4,(c) Four days is too short to matter.,,,D,A small change read as a small effect.
+s05-E4,"(d) The student is right, because there were more birds in year 2.",,,E,Two things in one year read as cause.
+s05-X126,"(a) The puddle claim, because a garden is too small to matter.",,,D,A small change read as a small effect.
+s05-X126,"(b) The garden doubled the dragonflies, because gardens bring insects.",,,E,A claim kept with no count behind it.
+s05-E5,"(b) The seedlings with more water were bigger, so the population grew.",,,A,The size of one plant read as a count.
+s05-E5,(d) There will still be 24 pairs if there is plenty of food.,,,B,One plentiful need taken to remove every limit.
+s05-P128-1,Nothing. Clean water means more turtles.,,,E,A claim kept with no count behind it.
+s05-P128-2,From the oxygen that I breathed in.,,,,Oxygen has no carbon atoms. No unit 5 letter.
+s05-P128-3,I changed it because there was a star.,,,,No record is named. No unit 5 letter.
+s05-P128-4,"The neighbor is right, because light bothers moths.",,,E,The order of events is left out.
+s05-P128-5,"Field A, because it has 90 birds.",,,J,A count of all the birds read as variety.
+s05-X128,"(a) The sign is right, because the lizards went down after the playground came.",,,E,Two things in one record read as cause.
+s05-X128,(b) No small change could do that.,,,D,A small change read as a small effect.
+s06-R1,"(b) Coal, because there is a lot of it underground.",,,,Not graded. Day 143 of unit 6 answers this.
+s06-P129-1,"It is only one hedge, so nothing changes.",,,,A small change read as a small effect. No unit 6 letter.
+s06-P129-2,The rain only makes the soil wet.,,,,Leaves out the soil that moves. No unit 6 letter.
+s06-P129-3,The ponds are drying up because people wasted the water.,,,,Blames people and treats a guess as settled. No unit 6 letter.
+s06-P129-4,Both places had a flood.,,,,Reads one account for both places. No unit 6 letter.
+s06-P129-5,They are different because one is in the west.,,,,Leaves out the water. No unit 6 letter.
+s06-P129-6,Why do people live there?,,,,Asks about people and not about the water. No unit 6 letter.
+s06-P129-7,I would look it up.,,,,Names no measurement. No unit 6 letter.
+s06-P129-8,"They built ponds, and that is good.",,,,Says that the action is good but not what it does to the water. No unit 6 letter.
+s06-P129-9,The rain is changing in both places.,,,A,"A claim about a long change, taken from one or two events."
+s06-X129,The spring dried up because of climate change.,,,A,"A claim and not a question, from one account."
+s06-X129,Who used too much water?,,,,Asks whom to blame and not what changed in the water. No unit 6 letter.
+s06-P130-1,Why does the farm take too much water?,,,,Still takes the cause as settled. No unit 6 letter.
+s06-P130-2,"The arrow from the puddle to the air, because the water moves.",,,,Takes moving matter as energy. No unit 6 letter.
+s06-P130-3,"Nothing, because the same rain falls.",,,,Leaves out the path that the rain takes. No unit 6 letter.
+s06-P130-4,"Pond to air to the same pond: more evaporation, so more rain on the pond.",,,D,Leaves out the moving air.
+s06-P130-5,People to water: use it.,,,,The label does not say what changes. No unit 6 letter.
+s06-P130-6,"Rain to pond, with no labels.",,,,No process is named. No unit 6 letter.
+s06-P130-7,"I chose the Sun, because it is important.",,,,Does not link the arrow to the change. No unit 6 letter.
+s06-P130-8,A photo of one dry pond.,,,A,One picture at one time cannot show a change.
+s06-X130,"Lake to clouds to lake: more water evaporates, so more rain falls back on the lake.",,,D,"Leaves out the moving air, and would not lower the lake."
+s06-X130,Summer to lake: makes it low.,,,,Names no process. No unit 6 letter.
+s06-P131-1,"Yes, because water goes up and comes back down.",,,D,Leaves out the moving air.
+s06-P131-2,They should have measured a river.,,,,Changes the question and not the plan. No unit 6 letter.
+s06-P131-3,"One year, because this winter had no snow.",,,A,One winter read as a trend.
+s06-P131-4,How deep was the water in the street that day?,,,A,One day read as a long change.
+s06-P131-5,Is the pond getting smaller?,,,,Needs a long record. No unit 6 letter.
+s06-P131-6,Why did it hail on Friday?,,,A,Still asks about one event.
+s06-P131-7,Rain; everywhere; once.,,,A,One reading for a question about change.
+s06-P131-8,"It could, if we measured carefully.",,,A,Careful measuring does not make one year a trend.
+s06-P131-9,"Record A, because it is newer.",,,A,A short record read as a trend.
+s06-X131,"4 T, because the sentence says that the region is drying.",,,A,One dry well read as a trend.
+s06-P132-1,A photo from the day after the storm.,,,A,One event used to prove a trend.
+s06-P132-2,"The average is 5, because it is in the middle.",,,,Takes the middle number as the average. No unit 6 letter.
+s06-P132-3,"Yes, because the average went up.",,,,Reads a rise in the average as a rise every year. No unit 6 letter.
+s06-P132-4,Arizona precipitation: up 1.4 inches.,,,,Subtracts and loses the direction. No unit 6 letter.
+s06-P132-5,"Precipitation, because both states get rain.",,,,Does not compare the averages. No unit 6 letter.
+s06-P132-6,"Yes, it went down, because the last line is lower than the first.",,,,Uses only the two ends. No unit 6 letter.
+s06-P132-7,"It went up to 65 inches, so Maryland is getting wetter.",,,A,One wet year read as the long change.
+s06-P132-8,"The visitor is right, because 6 inches is the lowest of all.",,,A,One extreme year used to prove a trend.
+s06-P132-9,"The world did not change, because 1.5 is small.",,,,Reads a small number as no change. No unit 6 letter.
+s06-X132,"One winter had only 60 days, so that winter proves the change.",,,A,One extreme year used to prove a trend.
+s06-X132,"The ice changes every winter, so nobody can tell.",,,,Sees the swings and misses the long change. No unit 6 letter.
+s06-P133-1,"Yes, because 66 is lower than 70.",,,A,One summer read as the end of a trend.
+s06-P133-2,"The road did it, because it came first.",,,B,"Two things close in time, read as proof."
+s06-P133-3,"B: L, because Ellicott City is in Maryland.",,,,Takes the average of a whole state as one place. No unit 6 letter.
+s06-P133-4,Rain to flood: floods.,,,,Names no process. No unit 6 letter.
+s06-P133-5,Two new arrows with no letters.,,,,Names no record. No unit 6 letter.
+s06-P133-6,"It flooded in 2018, so the climate caused it.",,,A,One event used as proof of a trend and its cause.
+s06-P133-6,"Maryland got more rain and the town flooded, so the state average caused the floods.",,,B,"Two things that go together, read as cause."
+s06-P133-7,It is good.,,,,Gives no check. No unit 6 letter.
+s06-X133,"Paving and floods both went up, so that proves it.",,,B,A match and no mechanism.
+s06-P134-1,"There is no other cause, because both changed together.",,,B,Two matching changes taken as proof.
+s06-P134-2,Make both cups hot.,,,,Takes away the one change that the test is about. No unit 6 letter.
+s06-P134-3,"Neither cup, because water only leaves when it boils.",,,,Boiling taken for the only way that water leaves. No unit 6 letter.
+s06-P134-6,The lost water goes through the bottom of the cup.,,,,Leaves out evaporation into the air. No unit 6 letter.
+s06-P134-8,One line that joins dots and X marks.,,,,Mixes the two cups in one line. No unit 6 letter.
+s06-X134,(b) Nothing. It proves that warming dries out regions.,,,B,Two dishes taken as proof about a whole region.
+s06-P135-1,It shows that windy towns are always dry.,,,B,A small test taken as proof about a whole town.
+s06-P135-2,It picks up oxygen in the body.,,,,Mixes up the two gases. No unit 6 letter.
+s06-P135-3,Rain falls straight back at every number.,,,D,"Rain falls where the water left, with no moving air."
+s06-P135-4,"Place 2, because water is moving there.",,,D,Takes the place where rain falls for the place where water leaves.
+s06-P135-5,"More water evaporates, so more rain falls and the soil gets wet.",,,D,Rain returned to the place where the water left.
+s06-P135-6,The flood of 2018 proves that the climate changed.,,,A,One event taken as proof of a trend.
+s06-P135-7,"The student is right, because what goes up comes down in the same place.",,,D,More evaporation read as more rain everywhere.
+s06-X135,"(a) The plain gets more rain too, because more water evaporates.",,,D,More evaporation read as more rain everywhere.
+s06-P136-1,"It rains back on the lake, so the lake stays the same.",,,D,Rain returned to the place where the water left.
+s06-P136-2,They are used up.,,,,Matter taken to disappear. No unit 6 letter.
+s06-P136-3,"Yes, 98 is bigger, so sea level changed more.",,,,Compares numbers with different units. No unit 6 letter.
+s06-P136-4,Sea level: up 40.,,,,Subtracts the last two numbers and not the first and last. No unit 6 letter.
+s06-P136-5,Less sea ice → more rain on the sea ice.,,,D,Rain returned to the same place.
+s06-P136-6,"The sea: up, because the sea ice melted into it.",,,,Floating ice taken for ice on land. No unit 6 letter.
+s06-P136-7,The water going in and out is the same.,,,,Does not link a shrinking store to its flows. No unit 6 letter.
+s06-P136-8,"It is a lake, but it is a very deep one.",,,H,Keeps the picture of an underground lake.
+s06-X136,A brighter Sun melted the snow.,,,C,"Names a cause that the record does not show, and leaves out the rivers."
+s06-X136,More evaporation brings more snow to the mountain.,,,D,More evaporation read as more snow everywhere.
+s06-P137-1,"The groundwater record, because it drops every year.",,,A,A short run of years taken as a trend.
+s06-P137-2,One photo of the pond with no frogs in it.,,,A,One look taken as a record.
+s06-P137-3,"No one could doubt it, because we all agreed.",,,B,Agreement taken as evidence.
+s06-P137-4,W for every fact.,,,B,No other cause is looked for.
+s06-P137-5,"Ellicott City flooded in 2018 and Earth is warmer, so warming did it.",,,B,"Two things that go together, with no steps between them."
+s06-P137-5,The flood of 2018 proves it.,,,A,One event taken as proof.
+s06-P137-6,"warmer air → drier soil, with nothing on the arrow",,,B,A link with no steps to explain it.
+s06-P137-7,+ because it is neat.,,,,The reason is not about the evidence. No unit 6 letter.
+s06-P137-8,I would not change anything.,,,,Leaves the critique unanswered. No unit 6 letter.
+s06-X137,"Evidence 1, because a very dry summer lowers the water.",,,A,One dry summer taken as proof of a 20-year change.
+s06-P138-1,"No record, because the reservoir is full.",,,A,One wet week taken as a trend.
+s06-P138-2,The idea that it came from the air.,,,,Reads the soil record as a record of the air. No unit 6 letter.
+s06-P138-3,The sea must have risen 20 centimeters.,,,,Leaves out a change in the land. No unit 6 letter.
+s06-P138-6,A photo of the wall.,,,A,One look taken as a record.
+s06-P138-7,"Any record, because the model is finished.",,,B,Treats the untested arrows as proved.
+s06-P138-8,"The neighbor is right, because the sea is rising everywhere.",,,B,One real cause taken as the only cause.
+s06-X138,"Pumping cannot matter, because groundwater never runs out.",,,H,Groundwater taken as a supply without limit.
+s06-X133,The state record shows that more rain caused the floods.,,,,Gives a cause that the state record does not support. No unit 6 letter.
+s06-P138-5,Yes for all three causes.,,,B,A possible cause taken as a measured one.
+s06-P138-4,Three solid arrows.,,,B,A possible cause taken as a measured one.
+s06-P134-9,"The cups leave out nothing, because water is water.",,,B,A small model taken as proof about the whole system.
+s06-P139-1,"Nothing, because groundwater never runs out.",,,H,Groundwater taken as a supply without limit.
+s06-P139-2,"11 percent, from 8 divided by 72.",,,,Divides by the new count. No unit 6 letter.
+s06-P139-3,"Starting value 401, a rise of 31 percent.",,,,"Uses the new value, and reads the difference as a percent. No unit 6 letter."
+s06-P139-4,"Down 13 percent, from 190 divided by 1,450.",,,,Divides by the new value. No unit 6 letter.
+s06-P139-5,"Methane: up 116, then up 61.",,,,Writes the difference and not the percent. No unit 6 letter.
+s06-P139-6,"Population, up 14. Carbon dioxide, up 8. Methane, up 3. Water per person, down 32.",,,,"Orders with up and down as signs, so the fall comes last. The question counts a fall as a change. No unit 6 letter."
+s06-P139-7,"Nothing is missing, because all three went up.",,,B,Records that rise together taken as proof of a cause.
+s06-P139-8,"Methane rose more, because 116 is bigger than 24.",,,,Compares numbers with different units. No unit 6 letter.
+s06-X139,"20 percent, from 10 divided by 50.",,,,Divides by the new value. No unit 6 letter.
+s06-X139,"10 percent, because 50 minus 40 is 10.",,,,Reads the difference as a percent. No unit 6 letter.
+s06-P140-1,"Down 25 percent, with a circle around 160.",,,,Divides by the new value. No unit 6 letter.
+s06-P140-2,Cold moves from the air into the pack.,,,,Cold taken for a thing that moves. No unit 6 letter.
+s06-P140-3,A new arrow that starts at the Sun.,,,,Follows the sunlight and not the infrared energy. No unit 6 letter.
+s06-P140-4,"Nitrogen and oxygen, because there is the most of them.",,,,Goes by the amount and not by what the gas absorbs. No unit 6 letter.
+s06-P140-5,"Air 2: 2 packets to space, with the 4 that passed straight through left out.",,,,Leaves out the energy that was not absorbed. No unit 6 letter.
+s06-P140-6,"More leaves for space, because there is more gas to carry it.",,,,Reads the table the wrong way around. No unit 6 letter.
+s06-P140-7,More arrows from the Sun in picture B.,,,C,Puts the warming down to more sunlight.
+s06-P140-8,Because there is too little nitrogen.,,,,Goes by the amount and not by what the gas absorbs. No unit 6 letter.
+s06-P140-9,"An arrow to the sea, because all water shrinks when it gets warmer.",,,,"The sea has gone up, as the day 136 record shows. No unit 6 letter."
+s06-X140,"It warms, because the Sun gets brighter.",,,C,Puts the change in the energy that comes in.
+s06-X140,"It warms, because gas Q lets more sunlight in.",,,,Changes the sunlight and not the energy that leaves the ground. No unit 6 letter.
+s06-X140,"It stays the same, because the energy passes through.",,,,Uses the description of gas R. No unit 6 letter.
+s06-P134-4,"Mass lost by the warm cup from minute 10 to minute 20, in place of from minute 0.",,,,Subtracts from the last reading and not from minute 0. No unit 6 letter.
+s06-P134-5,"Changed: the water, the cup and the place.",,,,"Lists more than one change, so the test would not be fair. No unit 6 letter."
+s06-P134-7,"Nothing, because the warm cup still loses water.",,,B,Skips the comparison that tests the cause.
+s06-P134-10,"The warm cup lost water, and cool water does not evaporate.",,,,Misses that the cooler water evaporates too. No unit 6 letter.
+s06-P141-1,It turns into sunlight.,,,,Mixes up the energy that comes in and the energy that leaves. No unit 6 letter.
+s06-P141-2,"Yes, because it was a record summer.",,,A,One event taken as a trend.
+s06-P141-3,M for all five.,,,B,Two things that change together taken as a mechanism.
+s06-P141-4,"The Sun has high points, so it caused the warming.",,,C,Reads a short swing as a lasting rise.
+s06-P141-5,Carbon dioxide went up and then the temperature went up.,,,B,Repeats the match and gives no mechanism.
+s06-P141-5,More sunlight gets in through the carbon dioxide.,,,,Changes the sunlight and not the energy that leaves. No unit 6 letter.
+s06-P141-6,A steeper curve.,,,B,"Looks for a better match, and not for a mechanism or another cause."
+s06-P141-7,“Is the Sun hot?”,,,,No record over time could answer it. No unit 6 letter.
+s06-P141-7,“Was there a big eruption in 1991?”,,,A,Asks about one event.
+s06-P141-8,One day of measuring the Sun.,,,A,One day cannot show a trend.
+s06-X141,"No record is needed. Both rose together, so the plant did it.",,,B,A match taken as proof.
+s06-X141,The hot summer of 1998 shows it.,,,A,One event taken as a trend.
+s06-X141,How much warm water the plant poured out.,,,,Tests the plant and not a natural cause. No unit 6 letter.
+s06-P142-1,"Nothing more, because both went up.",,,B,A match taken as proof.
+s06-P142-2,"The very warm year, because it is the highest.",,,A,One year taken as a trend.
+s06-P142-3,About 100 years.,,,,Leaves out that the scale counts thousands of years. No unit 6 letter.
+s06-P142-4,It is about the same as the old peaks.,,,,Does not compare the line with the scale. No unit 6 letter.
+s06-P142-5,How cold Antarctica was in the past.,,,,The graph does show this. No unit 6 letter.
+s06-P142-6,"Past 70, recent 110.",,,,Compares the amounts and not the rates. No unit 6 letter.
+s06-P142-7,Temperatures are rising because carbon dioxide and temperature both went up.,,,B,A match with no mechanism.
+s06-P142-7,The Sun got brighter.,,,C,Does not fit the record of the Sun.
+s06-P142-8,"The student is right, because it always goes up and down.",,,,Leaves out how fast the change is. No unit 6 letter.
+s06-X142,"The past warming was faster, because 4 is more than 1.",,,,Compares the amounts and not the rates. No unit 6 letter.
+s06-P143-1,"No, because the panels use the sunlight up.",,,,Takes the use of sunlight for a supply that shrinks. No unit 6 letter.
+s06-P143-2,"Yes, because oil keeps forming.",,,G,Leaves out how slowly it forms.
+s06-P143-3,"Rock B is circled, because it is deep underground.",,,F,Takes depth as enough for any deposit.
+s06-P143-4,The oil moves up before heat and pressure make it.,,,,Puts the movement before the making. No unit 6 letter.
+s06-P143-5,"Drill deeper, because gas is lower down.",,,F,Gas is taken to be under every place.
+s06-P143-6,A river of gas ran under the ground until it got to well 1.,,,,Leaves out the living things and the layers. No unit 6 letter.
+s06-P143-7,No sea life was ever there.,,,,The map shows the same dark mudstone under well 3. No unit 6 letter.
+s06-P143-8,"It will not run out, because new gas is forming.",,,G,New gas is taken to keep up with the pumping.
+s06-P149-1,I got some wrong.,,,,Names no part of the answer. No unit 6 letter.
+s06-P149-3,"The Sun did get brighter, but only a little.",,,C,Keeps the Sun as the cause.
+s06-P149-3,"The gases rose too, so they are the cause.",,,B,Gives the match and no mechanism.
+s06-P149-4,More evaporation means more rain in every place.,,,D,Leaves out the movement of the vapor.
+s06-P149-5,"c: 1, because a flood is a sign of warming.",,,A,One event taken as proof of a trend.
+s06-P149-5,"b: 2, because both numbers rose.",,,B,Gives the match and no mechanism.
+s06-P149-5,"d: 2, because the vapor stays over the lake.",,,D,Leaves out the movement of the vapor.
+s06-P149-6,Oxygen.,,,,Mixes up what goes in and what comes out in photosynthesis. No unit 6 letter.
+s06-P149-7,"Case B: 94, 88, 82.",,,E,Takes away what leaves and forgets what enters.
+s06-P149-8,Case B goes down from 100.,,,E,Shows more uptake as a fall in the amount.
+s06-P149-9,"Case B, because the forest takes in more.",,,E,Looks only at what leaves.
+s06-P149-10,"The visitor is right, because 6 is more than 5.",,,E,Compares two uptakes and not uptake with what enters.
+s06-P149-11,"Nothing, because the numbers are exact.",,,,Takes a model for the real world. No unit 6 letter.
+s06-X149,"Plan P goes down by 3, because less carbon enters.",,,E,A cut in what enters taken as a fall in the amount.
+s06-X149,"Plan Q goes down by 4, because more leaves than before.",,,E,Compares two uptakes and not uptake with what enters.
+s06-P150-1,"Down, because the tap is lower.",,,E,A cut in what enters taken as a fall in the amount.
+s06-P150-2,"1,200 plants.",,,,Multiplies and does not share out. No unit 6 letter.
+s06-P150-5,"It should be the same, because both have four people.",,,J,Goes by the number of people and not by the use of each home.
+s06-P150-6,"Row 3: 5,400, because each home still uses 2.7.",,,J,Leaves out the change in the number of homes.
+s06-P150-7,Each home must be using more.,,,J,Looks at only one of the two causes.
+s06-P150-8,"600 tonnes is a lot, so the problem is solved.",,,,Gives a size with nothing to compare it with. No unit 6 letter.
+s06-P150-8,"It is only 1 percent, so it does nothing.",,,,Takes a small part for zero. No unit 6 letter.
+s06-X150,"The lights, because 150 is more than 45.",,,,Compares a month with a year. No unit 6 letter.
+s06-X150,"The bus, because 45 times 12 is 540.",,,,Uses 12 months and not the 10 school months. No unit 6 letter.
+s06-P151-1,"The second tap, because 400 is more than 10.",,,,Compares a week with a year. No unit 6 letter.
+s06-P151-2,"The ground with plants, because plants push the water off.",,,,Turns the effect of plants around. No unit 6 letter.
+s06-P151-3,"a: 100,000 tonnes.",,,,Reads the amount before the program and not the change. No unit 6 letter.
+s06-P151-4,One tree does nothing.,,,,Takes a small effect for none. No unit 6 letter.
+s06-P151-5,"180 homes, from 600 times 0.3.",,,,Multiplies and does not divide. No unit 6 letter.
+s06-P151-6,Trees: 8 grams of mud.,,,M,Gives one number with nothing to compare it with.
+s06-P151-7,"The student is right, because science picks the biggest number.",,,K,Takes a choice for a finding.
+s06-P151-8,The test makes the stream cleaner.,,,L,Takes measuring for fixing.
+s06-X151,"The river is safe now, because the city measures it.",,,L,Takes measuring for fixing.
+s06-X151,One house can do the same if it tries hard.,,,,Leaves out the size of the area. No unit 6 letter.
+s06-P152-1,It keeps the river low.,,,L,Takes measuring for fixing.
+s06-P152-2,a: constraint. b: criterion.,,,,Swaps the two words. No unit 6 letter.
+s06-P152-3,Nothing.,,,,Gives no reason. No unit 6 letter.
+s06-P152-4,The gauge shows less water.,,,L,Uses the measuring tool as the action.
+s06-P152-5,Drain B is a spare in case A breaks.,,,M,Does not use B as a comparison.
+s06-P152-6,"Result 1 worked, because 6,000 is less than 9,000 last month.",,,M,Compares two different storms and leaves out Drain B.
+s06-P152-7,1: put in a gauge.,,,L,Plans a measurement and no action.
+s06-P152-7,5: compare with how it looks now.,,,M,No matched place and no number.
+s06-P152-8,It is good.,,,,Names no part of the design. No unit 6 letter.
+s06-X152,(a) If the field looks nicer. (b) A picture.,,,M,No measurement and no matched comparison.
+s06-X152,(a) The puddles. (b) A dry day.,,,M,Compares a storm with no storm.
+s06-P153-1,There is no other reason. The tank works.,,,M,Does not check the size of the storm.
+s06-P153-2,a: value. b: consequence.,,,,Swaps the two words. No unit 6 letter.
+s06-P153-3,"1 is R, because the meters save water.",,,L,Takes measuring for fixing.
+s06-P153-4,"Row 3: Plan A, because it is the better plan.",,,K,Uses an opinion and not the criterion.
+s06-P153-5,"Row 3: B, 140 against 125; gives up nothing.",,,,Leaves out the trade-off. No unit 6 letter.
+s06-P153-6,"Plan A, because saving water is the right thing to do.",,,K,Uses a value in place of the criterion.
+s06-P153-7,"Science is right, so the town has nothing to decide.",,,K,Takes a choice for a finding.
+s06-P153-8,I like Plan B too.,,,,Says a favorite and checks nothing. No unit 6 letter.
+s06-X153,"Plan T, because science says that nature is best.",,,K,Uses a value in place of the criterion.
+s06-X153,"Plan S, and the town gives up nothing.",,,,Leaves out the trade-off. No unit 6 letter.
+s06-P144-1,"That is right, because oil keeps forming.",,,G,New oil is taken to keep up with the pumping.
+s06-P144-2,Measure the mud in the stream every week.,,,L,Measuring is taken for protecting.
+s06-P144-3,Only more people could do it.,,,J,The use per person is left out.
+s06-P144-4,"Fish Bay: 1,020, then 1,520, then 2,020.",,,,Adds and does not multiply. No unit 6 letter.
+s06-P144-5,Mill Town must have lost some people.,,,J,Only the number of people is taken to change a total.
+s06-P144-6,"Nothing else could do it, because the table shows the catch.",,,B,Records that change together taken as proof of a cause.
+s06-P144-7,"I agree, because more people always means more harm.",,,J,Only the number of people is used.
+s06-P144-8,"Counting protects the fish, because people know the number.",,,L,Measuring is taken for protecting.
+s06-P144-9,"2 M, because science says what a town should do.",,,K,Science is taken to choose what people should do.
+s06-P145-1,"Nothing changes, because the village has the same number of people.",,,J,The use per person is left out.
+s06-P145-2,"The paved lot, because more water runs there.",,,,Mixes up running off and soaking in. No unit 6 letter.
+s06-P145-3,The water soaked into the ground and turned into salt.,,,,Water is taken to turn into salt. No unit 6 letter.
+s06-P145-4,A: gold is in every river if you look long enough.,,,F,Gold is taken to be in every place.
+s06-P145-5,A big underground lake with no sand.,,,,Groundwater is taken for a lake. No unit 6 letter.
+s06-P145-6,"River E has gold too, but no one has dug deep enough.",,,F,Gold is taken to be in every place.
+s06-P145-7,"That is right, because rain brings new soil.",,,I,New soil is taken to form right away.
+s06-X145,"Copper is everywhere, and people just found it there first.",,,F,Copper is taken to be under every place.
+s06-X145,A river carried the copper up to the volcanoes.,,,,"Uses the river from the gold case, and has it flow uphill. No unit 6 letter."
+s06-P150-4,"Lake Road: heat less is rank 1, because 60 is the biggest number printed.",,,,Ranks numbers that cover different times. No unit 6 letter.
+s06-P146-1,"That is right, but it is hard to reach.",,,F,Ore is taken to be under every place.
+s06-P146-2,Both take carbon dioxide out of the air.,,,,Has respiration the wrong way around. No unit 6 letter.
+s06-P146-3,"It goes down, because the tap was turned down.",,,E,A smaller flow in is taken to make the stock fall.
+s06-P146-4,"Round 2 ends at 21, because less fuel was burned.",,,E,A smaller flow in is taken to make the stock fall.
+s06-P146-5,The carbon in the air went down in round 2.,,,E,A smaller flow in is taken to make the stock fall.
+s06-P146-6,An arrow from the Sun to the air for carbon.,,,C,"Sunlight is energy, and no carbon comes from it."
+s06-P146-7,"21, because the change is 1.",,,,Adds the change and leaves out the flows. No unit 6 letter.
+s06-P146-8,"Nothing is wrong, because more carbon means a hotter year.",,,A,One year is taken for the trend.
+s06-X146,"(b) The amount goes down, because the arrow got smaller.",,,E,A smaller flow is taken to mean a smaller stock.
+s06-X146,(a) The path from the Sun changed.,,,C,The Sun is put in place of the carbon path.
+s06-P150-3,"Yes, because both have four people.",,,J,Goes by the number of people and not by the use of each home. A fair first idea.
+s06-P147-1,"Yes, because less goes in.",,,E,A smaller flow in is taken to make the stock fall.
+s06-P147-2,"The cool cup, because cold air is dry.",,,,Has the result the wrong way around. No unit 6 letter.
+s06-P147-3,"The Sun: N, F.",,,C,Takes the Sun’s ups and downs for a lasting rise.
+s06-P147-4,The two curves match.,,,B,A match is given with no mechanism.
+s06-P147-5,Box 1: carbon dioxide lets more sunlight in.,,,C,Extra sunlight is put in place of the energy path.
+s06-P147-6,"The Sun got brighter, and people made it a little worse.",,,C,The Sun is given as the main cause.
+s06-P147-7,Is it bad that the river is warmer?,,,,A question that no measurement can answer. No unit 6 letter.
+s06-P147-8,"It does prove it, because the stream dried up.",,,A,One event is taken for a trend.
+s06-X147,"More evaporation means more rain, so the lake should grow.",,,D,Water that evaporates is taken to fall again in the same place.
+s06-X147,"Carbon dioxide lets more sunlight in, and it dries the lake.",,,C,Extra sunlight is put in place of the energy path.
+s06-M1,"(f) It can, because the flood came after the warming.",,,A,One event is taken as proof of a trend.
+s06-M1,"(c) Carbon dioxide and temperature went up together, so that proves it.",,,B,A match is given with no mechanism.
+s06-M1,"(d) The Sun got brighter, and that is the main cause.",,,C,The record shows no lasting rise in the output of the Sun.
+s06-M1,(a) Did a big storm happen?,,,,No measurement here can test a cause of the warming. No unit 6 letter.
+s06-P149-2,“Was there a big eruption in 1991?”,,,A,Asks about one event.
+s06-P154-1,"Plan J, because it costs less.",,,,Uses a different criterion from the one given. No unit 6 letter.
+s06-P154-1,Science says that Plan K is the best plan.,,,K,Lets science choose what matters most.
+s06-P154-2,Three trays grow more plants.,,,,Names more plants and not more trust in the result. No unit 6 letter.
+s06-P154-3,The mud gets the insects dirty.,,,,Leaves out the path and the spaces where the insects live. No unit 6 letter.
+s06-W154,1. A gauge in the stream that shows how much mud there is.,,,L,The gauge measures the mud and keeps none of it out.
+s06-W154,"1. The tank for roof water, because it costs only 70 units.",,,,The tank does not catch the water that crosses the yard. No unit 6 letter.
+s06-W154,3. I compare this storm with the next storm.,,,M,A different storm can bring a different amount of rain.
+s06-P154-6,It is good.,,,,Names no box and asks nothing. No unit 6 letter.
+s06-X154,"Yes, because they will measure the creek.",,,L,Measuring does not cut the water.
+s06-X154,"Yes, because gravel is natural.",,,K,Uses a value in place of a mechanism.
+s06-X154,"Yes, because the criterion says one quarter.",,,,Reads the goal as the result. No unit 6 letter.
+s06-P155-1,The gauge cuts the water if someone reads it every day.,,,L,Still treats the measurement as the action.
+s06-P155-2,It keeps the energy forever.,,,,Leaves out the energy that is sent out again. No unit 6 letter.
+s06-E1,"(e) The resident is right, because the aquifer fell when more people came.",,,J,Leaves out the use per person.
+s06-E1,"(c) The aquifer is fine, because rain always fills it.",,,H,Treats groundwater as having no limit.
+s06-E1,(e) Science shows that the town must buy the taps.,,,K,Lets science choose what matters most.
+s06-E1,"(c) The number of people and the dry wetland both changed, so that is the cause.",,,B,Gives a match in time and no mechanism.
+s06-P156-1,"Yes, because there is less litter now.",,,,Any drop is taken as enough. No unit 6 letter.
+s06-P156-2,"They lost the same, because the cups matched.",,,,Leaves out the difference in temperature. No unit 6 letter.
+s06-E2,(a) I will put a gauge in the stream to show the mud.,,,L,The gauge measures the mud and keeps none of it out.
+s06-E2,"(d) It worked, because the mud went down from 12 to 9.",,,M,Takes any drop as proof and leaves out the criterion.
+s06-E2,(e) Two storms prove that it will work for the whole town.,,,,Stretches a small pilot past what was tested. No unit 6 letter.
+s06-P156-3,The plan is cheap and it works.,,,,Names two gains and no loss. No unit 6 letter.
+s06-P156-4,The same water that dries up falls back in the same place.,,,D,Leaves out the moving air.
+s06-P156-4,One big flood shows that the climate changed.,,,A,Uses one event as a trend.
+s06-E3,(a) There is metal under every place if you dig deep enough.,,,F,Spreads the resource evenly.
+s06-E3,(b) New oil will fill the rock again in a few years.,,,G,Leaves out the millions of years.
+s06-E3,"(c) The wells can pump forever, because rain adds water each year.",,,H,Leaves out that 6 is more than 2.
+s06-E3,(d) New soil will be there next spring.,,,I,Leaves out how slowly soil forms.
+s06-P158-1,Count the moths at the lamp again.,,,,The lamp count says nothing about the flowers. No unit 6 letter.
+s06-P158-2,A graph with more years on it.,,,B,A longer match is still only a match.
+s06-P158-3,E3 (c). I made it longer.,,,,Says nothing about the science. No unit 6 letter.
+s06-P158-4,"People to air, pollution.",,,,Names no change and no record. No unit 6 letter.
+s06-P158-5,Should people have nice yards?,,,K,"Asks about a value, and no measurement can answer it."
+s06-P158-6,I can answer all of them.,,,,Names no question and no evidence. No unit 6 letter.
+s06-X158,Why is Earth warming? I would ask people what they think.,,,,Opinions do not measure the cause. No unit 6 letter.
+s06-X158,Is it bad to waste water? I would measure the water.,,,K,"The question asks about a value, so the measurement cannot answer it."
+s06-P154-4,Nothing. The test shows that the paving works in every storm.,,,,One storm is stretched to all storms. No unit 6 letter.
+s06-P155-3,I will write more neatly.,,,,Changes the page and not the plan. No unit 6 letter.
+s06-X156,"Keep it. 12 is less than 30, so the moths are back at the flowers.",,,,The moths at the flowers were never counted. No unit 6 letter.
+s06-X156,"Count the moths each night, so that fewer come.",,,L,Counting does not lower the number of visits.
+s06-X156,"Keep it, because science shows that moths matter more than steps.",,,K,Lets science choose what matters most.
+s06-X143,(a) No. (b) Coal is everywhere if you dig deep enough.,,,F,Coal is taken to be under every place.
+s06-X143,"(a) Yes, because new coal keeps forming.",,,G,New coal is taken to keep up with the digging.
+s06-X144,"(b) The town did not take more water, because the number of people is the same.",,,J,The use per person is left out.
+s06-X144,(a) The town measured the river too little.,,,L,Measuring is taken to change the river.
+s06-M1,"(e) More evaporation means more rain everywhere, so the wells fill up.",,,D,Vapor is taken to fall again where it left.
+c2-E159a,"Most of the mass comes from the soil: for, record C, because the soil lost 3 g.",,,H,3 g is far less than 300 g.
+c2-E159a,"A beet stops using food when it is picked: for, record D, because the shed is dark.",,,I,The sugar went down and the gases changed.
+c2-E159b,"Box 3: carbon dioxide and light go in, and oxygen comes out.",,,I,Shows the root making food in the dark.
+c2-E159b,"Box 3: the sugar leaves as energy, on a solid arrow.",,,C,
+c2-E159c,"The sunlight goes into the leaf and becomes sugar, and then the root holds it.",,,H,Gives light the job of matter.
+c2-E159d,"First step: the terns got cold, living, record E. Second step: the terns died, living, record G.",,,K,Leaves out the ice and the mink.
+c2-E159e,"2 °C is too small to matter, so something else must have happened.",,,J,
+c2-E159f,"The claim is right, because the cold winter and the fewer nests happened in the same year.",,,K,Two things at the same time are not proof.
+c2-E159h,"(a) 240 fields, then 320 fields. (b) More people came, so more fields are needed.",,,M,Keeps the use at 4 kilograms for each person.
+c2-P160-1,"The jar gets 2 g heavier, because rust is heavier.",,,,Counts the oxygen atoms twice. No check 2 letter.
+c2-P160-2,I wrote it more neatly.,,,,No check 2 letter.
+c2-P160-3,The light went through the glass and turned into moss.,,,H,
+c2-P160-4,One dam is too small to do that.,,,J,
+c2-P160-4,The frogs grew because it was a good year.,,,K,A good year would help both streams.
+c2-P160-5,"The claim is right, because 4,000 is less than 5,000.",,,M,
+c2-P160-6,The claim is wrong because I do not agree with it.,,,,Uses no record. No check 2 letter.
+c2-P160-7,Food comes from the store.,,,,Uses no evidence from class. No check 2 letter.
+c2-P160-8,Are bees nice?,,,,Asks for a feeling. No check 2 letter.
+c2-X160,"(b) There is less light, so there are fewer turtles.",,,J,Jumps over the seagrass. No link is given for the change.
+c2-X160,"(a) The fisher is right, because fishers know the bay.",,,K,Takes the cause with no test.
+c2-E159g,"Site 2, because it has sea life and it is the oldest.",,,L,Leaves out the heat and pressure.
+c2-E159g,"Site 1, because it is the deepest and it was hot.",,,L,Leaves out the remains of living things.
+s01-P23-3,"One of each vanished. The mass goes down, because a gas weighs nothing.",,,D,Loses atoms (error D) and gives the gas no mass (error C).

@@ -1,0 +1,177 @@
+diff --git a/courses/math-grade-3/u01-1/d001.md b/courses/math-grade-3/u01-1/d001.md
+index ab2a5af1f..93c6766f7 100644
+--- a/courses/math-grade-3/u01-1/d001.md
++++ b/courses/math-grade-3/u01-1/d001.md
+@@ -16,7 +16,7 @@ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-1.md;
+ 
+ ### Before class
+ 
+-Set out Game Station Graphs and paper squares for each pair to share. Give each child both graphs on one sheet. Check any Grade 2 handoff for marked work, fact notes and unheard names. Keep originals with their keys in a separate folder. Prepare Introducing Multiplication for families. Hide Pet Tokens with the half slips and keep the teacher key private.
++Set out Game Station Graphs and paper squares for each pair to share. Give each child both graphs on one sheet. Check any Grade 2 handoff for marked work, fact notes and unheard names. Keep originals with their keys in a separate folder. Prepare Introducing Multiplication for families. Check that only Mice is shaded. On older copies with two shaded bars, credit either 21 gecko tokens or 23 mouse tokens. Hide Pet Tokens with the half slips and keep the teacher key private.
+ 
+ ### The day
+ 
+diff --git a/courses/math-grade-3/u01-1/pet-tokens.md b/courses/math-grade-3/u01-1/pet-tokens.md
+index 9345ec6bc..6fb34dc8d 100644
+--- a/courses/math-grade-3/u01-1/pet-tokens.md
++++ b/courses/math-grade-3/u01-1/pet-tokens.md
+@@ -4,7 +4,7 @@ course: math-grade-3
+ unit: 1.1
+ version: draft, not yet taught
+ credit: ours
+-teacher_note: Attach the Pet Tokens stimulus to the half slip. On a hand-drawn copy show common zero, the tick labeled 20 and the visible unit cells.
++teacher_note: Attach the Pet Tokens stimulus to the half slip. On a hand-drawn copy show common zero, the tick labeled 20 and the visible unit cells. Outline Geckos on white and shade only Mice.
+ ---
+ # Pet Tokens
+ 
+@@ -64,7 +64,7 @@ teacher_note: Attach the Pet Tokens stimulus to the half slip. On a hand-drawn c
+ <line x1="562.0" y1="8" x2="562.0" y2="93" stroke="#aaa" stroke-width="1.3"/>
+ <line x1="562.0" y1="93" x2="562.0" y2="99" stroke="#111" stroke-width="1.3"/>
+ <text x="4" y="29">Geckos</text>
+-<rect x="112" y="12" width="378.0" height="23" fill="#c2c2c2" stroke="#111"/>
++<rect x="112" y="12" width="378.0" height="23" fill="white" stroke="black"/>
+ <text x="4" y="66">Mice</text>
+ <rect x="112" y="49" width="414.0" height="23" fill="#414141" stroke="#111"/>
+ <text x="112.0" y="117" text-anchor="middle">0</text>
+diff --git a/courses/math-grade-3/u02-2/d030.md b/courses/math-grade-3/u02-2/d030.md
+index 63fddaa23..50ffcdaaf 100644
+--- a/courses/math-grade-3/u02-2/d030.md
++++ b/courses/math-grade-3/u02-2/d030.md
+@@ -56,7 +56,7 @@ Everyone works alone on the student page. Pull the small group from day 29's exi
+ 
+ Use five minutes for error B. Restore squares briefly on a spare first outline, fill a missing patch and check again. Use five for error A. Trace one side, shade a whole square and retry its label. Put the squares away. The group then enters the first line from plain side labels. Everyone outside the group starts at once: uncover the second outline, fill its line and verify it by turning the copy.
+ 
+-At minute ten uncover the third outline for everyone. Spend the last twelve minutes finishing the table and checking by equal jumps. Children outside the group get more than fifteen minutes of paper area model practice with feedback. Check four thirteens as 26 + 26 and five fifteens as 30 + 30 + 15. Point to the missing row if a count stops early.
++At minute ten uncover the third outline for everyone. Spend the last twelve minutes finishing the table and checking by equal jumps. Children outside the group get more than fifteen minutes of paper area model practice with feedback. Check six fourteens as three pairs of rows, 28 + 28 + 28 and five fifteens as 30 + 30 + 15. Point to the missing row if a count stops early.
+ 
+ #### 7 min. Partners: compare strategies
+ 
+diff --git a/courses/math-grade-3/u02-2/side-table.md b/courses/math-grade-3/u02-2/side-table.md
+index 453321a17..f43fe7b47 100644
+--- a/courses/math-grade-3/u02-2/side-table.md
++++ b/courses/math-grade-3/u02-2/side-table.md
+@@ -16,7 +16,7 @@ Lengths in units.
+ 
+ 
+ 
+-<svg xmlns="http://www.w3.org/2000/svg" width="145mm" height="46mm" viewBox="0 0 145 46" role="img" aria-label="Paper model" fill="none" stroke="black" stroke-width=".32"><rect x="6" y="9" width="104" height="32" fill="none"/><text x="58" y="6" fill="black" stroke="none" text-anchor="middle" font-size="4">13</text><text x="116" y="27" fill="black" stroke="none" text-anchor="middle" font-size="4">4</text></svg>
++<svg xmlns="http://www.w3.org/2000/svg" width="145mm" height="62mm" viewBox="0 0 145 62" role="img" aria-label="Paper model" fill="none" stroke="black" stroke-width=".32"><rect x="6" y="9" width="112" height="48" fill="none"/><text x="62" y="6" fill="black" stroke="none" text-anchor="middle" font-size="4">14</text><text x="124" y="35" fill="black" stroke="none" text-anchor="middle" font-size="4">6</text></svg>
+ 
+ 
+ 
+diff --git a/courses/math-grade-3/u02-3/d038.md b/courses/math-grade-3/u02-3/d038.md
+index 438fcbc93..a60aa7aa9 100644
+--- a/courses/math-grade-3/u02-3/d038.md
++++ b/courses/math-grade-3/u02-3/d038.md
+@@ -15,7 +15,7 @@ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-3.md;
+ 
+ ### Before class
+ 
+-Preset closed packets with day 37's assessment, revision and feedback, plus day 36's exit ticket on Liner with its separate cue. Choose one fresh slip each. Check centimeter sizes. Cut a duplicate set of strips into three pieces. Prepare matching loose squares and a spare. Display the three route names. Hide slips and keys. Adult prepares all cut pieces.
++Preset closed packets with day 37's assessment, revision and feedback, plus day 36's exit ticket on Liner with its separate cue. Choose one fresh slip each. Check centimeter sizes. Keep the bold seam on 1b, stripes on 1c and both U shapes on 1d visible. Cut a duplicate set of strips into three pieces. Prepare matching loose squares and a spare. Display the three route names. Hide slips and keys. Adult prepares all cut pieces.
+ 
+ ### The day
+ 
+@@ -69,7 +69,7 @@ For error F and liner needs give five minutes. Align a strip along the full elev
+ 
+ Close all work. Release only one matching Retry slip. With no gap choose an untried route. Read the printed prompt privately if needed. Children work alone on their slips, using the back for space. Collect every slip. Keep results separate from assessment marks.
+ 
+-- 1a to 1d for square, side, area or reason. Offer Checked scales.
++- 1a to 1d for square, side, area or reason. Offer Checked scales. For 1d read the shading guide without pointing to either cover.
+ - 2a for area, 2b or 2c to fix a gap or stack, 2d or 2e to explain one.
+ - 31 to 35 for square centimeters, inches, feet, meters or paper squares respectively.
+ - 4a to 4d for tiling, area, equation or reason.
+@@ -85,7 +85,7 @@ After class allow 30 × 30 seconds, 15 minutes, to mark each transfer as shown,
+ 
+ ### Other rooms
+ 
+-Copy only the assigned slip. Match the scale of measured squares. Trace folded grids for repairs.
++Copy only the assigned slip. Keep the tiles on 1b and 1c one centimeter wide. Preserve all markings on the selected slip. Trace folded grids for repairs.
+ 
+ ### At home
+ 
+diff --git a/courses/math-grade-3/u02-3/retry-1b.md b/courses/math-grade-3/u02-3/retry-1b.md
+index 75b9c3f22..897e88ef3 100644
+--- a/courses/math-grade-3/u02-3/retry-1b.md
++++ b/courses/math-grade-3/u02-3/retry-1b.md
+@@ -10,12 +10,8 @@ teacher_note: Give only the selected slip. Use a checked centimeter scale for un
+ 
+ Invented for practice.
+ 
+-Label one side of this centimeter square.
+-
+-
+-
+-<svg xmlns="http://www.w3.org/2000/svg" width="30mm" height="20mm" viewBox="0 0 30 20" role="img" aria-label="Paper model" fill="none" stroke="black" stroke-width=".32"><rect x="5" y="5" width="10" height="10" fill="none"/></svg>
+-
++These are centimeter squares. Label the length of the bold line.
+ 
++<svg xmlns="http://www.w3.org/2000/svg" width="40mm" height="30mm" viewBox="0 0 40 30" role="img" aria-label="Three tiles across the top and one below the middle. The shared horizontal edge is bold." fill="none" stroke="black" stroke-width=".32"><rect x="5" y="5" width="10" height="10" fill="white"/><rect x="15" y="5" width="10" height="10" fill="white"/><rect x="25" y="5" width="10" height="10" fill="white"/><rect x="15" y="15" width="10" height="10" fill="white"/><path d="M15 15H25" stroke-width="1.4"/></svg>
+ 
+ My work ____________________________________________
+diff --git a/courses/math-grade-3/u02-3/retry-1c.md b/courses/math-grade-3/u02-3/retry-1c.md
+index 360362e8e..a24399fd6 100644
+--- a/courses/math-grade-3/u02-3/retry-1c.md
++++ b/courses/math-grade-3/u02-3/retry-1c.md
+@@ -10,12 +10,8 @@ teacher_note: Give only the selected slip. Use a checked centimeter scale for un
+ 
+ Invented for practice.
+ 
+-Label the area of this centimeter square.
+-
+-
+-
+-<svg xmlns="http://www.w3.org/2000/svg" width="30mm" height="20mm" viewBox="0 0 30 20" role="img" aria-label="Paper model" fill="none" stroke="black" stroke-width=".32"><rect x="5" y="5" width="10" height="10" fill="none"/></svg>
+-
++These are centimeter squares. Label the area of the striped tile.
+ 
++<svg xmlns="http://www.w3.org/2000/svg" width="40mm" height="40mm" viewBox="0 0 40 40" role="img" aria-label="A stair of five tiles. The middle tile has stripes." fill="none" stroke="black" stroke-width=".32"><rect x="5" y="5" width="10" height="10" fill="white"/><rect x="5" y="15" width="10" height="10" fill="white"/><rect x="15" y="15" width="10" height="10" fill="white"/><rect x="15" y="25" width="10" height="10" fill="white"/><rect x="25" y="25" width="10" height="10" fill="white"/><path d="M17 15v10" stroke-width=".55"/><path d="M19 15v10" stroke-width=".55"/><path d="M21 15v10" stroke-width=".55"/><path d="M23 15v10" stroke-width=".55"/></svg>
+ 
+ My work ____________________________________________
+diff --git a/courses/math-grade-3/u02-3/retry-1d.md b/courses/math-grade-3/u02-3/retry-1d.md
+index 656a234ee..aed282cd0 100644
+--- a/courses/math-grade-3/u02-3/retry-1d.md
++++ b/courses/math-grade-3/u02-3/retry-1d.md
+@@ -10,8 +10,8 @@ teacher_note: Give only the selected slip. Use a checked centimeter scale for un
+ 
+ Invented for practice.
+ 
+-How can copies of one square measure a region?
+-
++Gray squares are tiles. White squares are bare. Explain which cover measures the whole U.
+ 
++<svg xmlns="http://www.w3.org/2000/svg" width="85mm" height="43mm" viewBox="0 0 85 43" role="img" aria-label="Two identical U outlines. In A the middle square on the right is white. All other squares in A and B are gray." fill="none" stroke="black" stroke-width=".32"><text x="20" y="6" text-anchor="middle" font-size="5" stroke="none" fill="black">A</text><rect x="5" y="9" width="10" height="10" fill="#888"/><rect x="5" y="19" width="10" height="10" fill="#888"/><rect x="5" y="29" width="10" height="10" fill="#888"/><rect x="15" y="29" width="10" height="10" fill="#888"/><rect x="25" y="29" width="10" height="10" fill="#888"/><rect x="25" y="19" width="10" height="10" fill="white"/><rect x="25" y="9" width="10" height="10" fill="#888"/><text x="65" y="6" text-anchor="middle" font-size="5" stroke="none" fill="black">B</text><rect x="50" y="9" width="10" height="10" fill="#888"/><rect x="50" y="19" width="10" height="10" fill="#888"/><rect x="50" y="29" width="10" height="10" fill="#888"/><rect x="60" y="29" width="10" height="10" fill="#888"/><rect x="70" y="29" width="10" height="10" fill="#888"/><rect x="70" y="19" width="10" height="10" fill="#888"/><rect x="70" y="9" width="10" height="10" fill="#888"/></svg>
+ 
+ My work ____________________________________________
+diff --git a/docs/courses/math-grade-3/u01-1.md b/docs/courses/math-grade-3/u01-1.md
+index 083fe450e..9ea413956 100644
+--- a/docs/courses/math-grade-3/u01-1.md
++++ b/docs/courses/math-grade-3/u01-1.md
+@@ -17,7 +17,7 @@ Open with retrieval and the grade 2 handoff if available. Send E4 cues and the s
+ 
+ **Unit assessment items owned:** None. Item 1 begins on day 6. Label all supplied displays and stories “invented for practice.” Read stems aloud. Each child marks paper independently before any key is visible. Give each response one judgment: shown, shown with help, or not yet seen. Record the error letter separately.
+ 
+-- **E1.** Pet tokens: zero-based horizontal bars, one token per space. Geckos reach 21 and mice reach 23. Shade the mouse bar. A smudge hides its endpoint label, but the 20 tick and all unit spaces are visible. “What caption belongs on the shaded bar?” Key: 23 mouse tokens. Wrong: reports 24 after labeling the three steps past 20 as 21, 22 and 24 (B).
++- **E1.** Pet tokens: zero-based horizontal bars, one token per space. Geckos reach 21 and mice reach 23. Outline the gecko bar in black on white. Shade only the mouse bar. A smudge hides its endpoint label, but the 20 tick and all unit spaces are visible. “What caption belongs on the shaded bar?” Key: 23 mouse tokens. Wrong: reports 24 after labeling the three steps past 20 as 21, 22 and 24 (B).
+   - Shape: Recover a missing endpoint and name what that whole bar counts. Practice traces unshaded choice bars between representations and answers count questions. Keep a highlighted interpretation slip off practice.
+   - Printed half-slip item s01-X1: “What does the shaded bar on Pet Tokens count? Include the number.” Use courses/math-grade-3/u01-1/pet-tokens.md.
+ - **E2.** Snack tally with conventional groups of five. Wafers have 5 + 5 + 3 strokes, plums 5 + 2, crackers 5 + 4. Supply a grid with space for a title and a count axis. Each space stands for one snack. “Make a bar graph that shows this tally.” Key: title and category labels, common zero, equal single-unit intervals, endpoints 13, 7, 9. Wrong: equal spaces labeled 0, 1, 2, 3, 5 (B).
+diff --git a/docs/courses/math-grade-3/u02-3.md b/docs/courses/math-grade-3/u02-3.md
+index c510de028..5f3f05cc1 100644
+--- a/docs/courses/math-grade-3/u02-3.md
++++ b/docs/courses/math-grade-3/u02-3.md
+@@ -51,7 +51,7 @@ Day 33 opens with section 2.2's papers, cues and actual hearing roster. Day 36 r
+ 
+ | Route | Fresh paper and key | Shape |
+ |---|---|---|
+-| Item 1 | Choose one action: draw a square with sides one centimeter, label a side one centimeter on a supplied square, label its area one square centimeter, or explain how copies cover a region once. Wrong area label: one centimeter (A). | Shape: Produce just the missing unit-square evidence. Repair traces or shades an already identified part. |
++| Item 1 | Give one task. For 1a draw a square with one-centimeter sides. For 1b label the bold seam in a T of centimeter squares (1 cm). For 1c label the striped face in a different arrangement (1 square centimeter). For 1d explain why B alone measures the U. Equal tiles cover each patch once. A leaves a gap. A length for area shows error A. Accepting a gap shows B. | Shape: Produce just the missing unit-square evidence. Repair traces or shades an already identified part. |
+ | Item 2 | Use a zigzag of eleven cells. Give a cover of ten tiles leaving one gap, or one of twelve with a stack over one cell. Give only the missing prompt, “Correct this cover” or “Why does this cover fail?” Fill the gap or remove the duplicate. A gap misses space and a stack counts it twice. For a counted-area gap use the complete cover and ask for its area: eleven square units. Wrong: accepts ten with one patch bare (B), or counts twelve with a stack (C). | Shape: Correct a specific cover on a fresh irregular outline or count its complete cover. Practice shows an open gap or stack on a plain strip. |
+ | Item 3 | Give a filled shape made from perpendicular strips of twelve cells sharing one cell, with the missed unit named. Ask for the area with that unit. Key: 23 square centimeters, square inches, square feet, square meters or improvised squares, as labeled. Wrong: 24 from counting the common cell twice (C), or 23 in length units (A). | Shape: Count and label one crossing cover in the selected square unit. Repair dots separate cells or traces a single square. |
+ | Item 4 | Use a 3-by-22 outline. Ask for the missing component only: complete its tiling, label its area, give the product or explain why both counts agree. Supply a full grid or the product where it leaves the missing part open. Key: three rows of 22, 66 square units, and the factors count the rows and the squares per row. Wrong: 25 from adding sides (E). | Shape: Supply one component of a tile-to-product argument without a row rehearsal on this outline. |
+warning: in the working copy of 'courses/math-grade-3/u02-2/side-table.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-3/d038.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-3/retry-1b.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-3/retry-1c.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-3/retry-1d.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/courses/math-grade-3/u02-3.md', LF will be replaced by CRLF the next time Git touches it

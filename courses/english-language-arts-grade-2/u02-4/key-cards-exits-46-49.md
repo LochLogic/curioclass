@@ -26,7 +26,7 @@ Teacher only. Never print this page for children. Mark each response shown, show
 
 ## Day 48
 
-- **s02-X48v2.** Explain how: it tells the steps by which a shell's shape becomes a fossil, a mold or a cast. Watch for D (The author wants to sell seashells.) / D (Describe what a seashell looks like.)
+- **s02-X48v2.** Explain how: it tells the steps by which a shell's shape becomes a fossil, a mold or a cast. Explaining what a mold and a cast are is also right. Watch for D (The author wants to sell seashells.) / D (Describe what a seashell looks like.)
 - **s02-X48bv2.** Describe what: it tells what Lyme Regis is like, a town on the coast with tall cliffs full of fossils. Watch for D (Explain how.)
 
 **s02-XF48.** tapping. Mark AB for taping. Check every letter before clearing the cards.

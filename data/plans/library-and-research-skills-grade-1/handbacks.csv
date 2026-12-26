@@ -1,0 +1,75 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,own,5,A,Check bag use against the outline and fantasy.
+2,3,s01-X2a,own,5,A,"Shared umbrella demonstration for both slips. Test the claim and turn a notice into a question. If folded, day 4 instead."
+2,3,s01-X2b,own,0,C,"Shared umbrella demonstration for both slips. Test the claim and turn a notice into a question. If folded, day 4 instead."
+2,3,paired sheets,own,1,,"Return both with comments alongside the exit slips. If folded, day 4 instead."
+3,4,s01-X3a,choice,5,D,"One comparison for both marks. Trace height evidence, then compare the slice and dot."
+3,4,s01-X3b,choice,0,E,"One comparison for both marks. Trace height evidence, then compare the slice and dot."
+4,6,s01-X4,pointing,5,F,Return the marked original and drawing before reflection. Compare zipper views.
+4,6,inquiry drawing,return,1,,Return first marks and finding with private feedback.
+5,6,s01-E1,repair,5,A,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+5,6,s01-E2,repair,0,C,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+5,6,s01-E3,corner,5,D,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+5,6,s01-E4,corner,0,E,"Return privately in Groups. Share five minutes per pair of moves, bag or sunflower spreads."
+7,8,s02-X7,own,5,A,Compare height with distance around.
+8,9,s02-X8a,own,5,A,Return both choices. Track the list to its number.
+8,9,s02-X8b,own,0,B,Return both choices. Track the list to its number.
+9,10,s02-X9a,own,5,D,Freeze before calling. Rehearse closure and alert together.
+9,10,s02-X9b,own,0,G,Freeze before calling. Rehearse closure and alert together.
+10,12,s02-X10a,circle,5,H,Return both marks. Trace from soil to endpoint.
+10,12,s02-X10b,circle,0,H,Return both marks. Trace from soil to endpoint.
+10,12,root drawing,return,1,,Give back face down with written feedback before the share.
+11,12,s02-E1a,Book,5,A,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+11,12,s02-E1b,Book,0,B,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+11,12,s02-E2,Book,0,C,Return the overhead garden choice privately. Compare the selected view with the question in Book repair.
+11,12,s02-E3a,Screen,5,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+11,12,s02-E3b,Screen,0,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+11,12,s02-E4,Screen,0,E,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+13,14,sC-E13-1,Boxes,3,A,Return both sheets privately. Include B in the same comparison.
+13,14,sC-E13-2,Boxes,2,C,Change a notice to a question.
+13,14,sC-E13-3,Books,2,D,Compare purposes and repeat the choice.
+13,14,sC-E13-4,Books,3,E,Trace a useful detail to the question.
+15,16,s03-X15,Job,5,E,Return privately after both turns. Combine related misses in one comparison. Watch the assigned holder action.
+16,17,s03-X16b,Cover,0,C,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+16,17,s03-X16a,Cover,5,D,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+16,17,s03-X16c,Cover,0,F,Return privately after both turns. Combine related misses in one comparison. Check delivery against the child’s note. Do not count a prior omission again. Mark the strip separately from directly heard speech.
+17,18,s03-X17a,Return,5,A,Return privately after both turns. Combine related misses in one comparison. Accept equivalent signs or a precise point. Record the sketch separately from heard speech.
+17,18,s03-X17b,Return,0,F,Return privately after both turns. Combine related misses in one comparison. Accept equivalent complete credit. Keep strip evidence separate from heard words.
+18,20,s03-X18a,circle,4,A,Return privately after both turns. Combine related misses in one comparison. Use one route only. For the loose cup replace the mural prompt with “What mix would make this cup hold together?” Judge advice against the chosen page.
+18,20,s03-X18b,circle,0,F,Return privately after both turns. Combine related misses in one comparison. Accept equivalent full credit. Compare the attached note with its cover separately. Do not infer speech from it.
+18,20,s03-X18c,circle,0,B,Return privately after both turns. Combine related misses in one comparison. Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+18,20,bird drawing,return,1,,Return with private written feedback before revision. No later score.
+19,20,s03-E1,Picture,5,A,Return privately after both turns. Combine related misses in one comparison. Check the child’s own view. Accept equivalent aided or home-language accounts.
+19,20,s03-E2,Picture,0,B,Return privately after both turns. Combine related misses in one comparison. Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+19,20,s03-E3,Note,5,C,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+19,20,s03-E4,Note,0,D,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+28,29,sC-E28-1a,Contents,2,F,Use the question to compare heading meanings. Return privately. Group by first miss.
+28,29,sC-E28-1b,Contents,1,G,Align a paper edge with the chosen line. Return privately. Group by first miss.
+28,29,sC-E28-2a,Cover,2,H,Separate the book name from the writer. Return privately. Group by first miss.
+28,29,sC-E28-2b,Cover,1,I,Trace the byline to the name. Return privately. Group by first miss.
+28,29,sC-E28-3a,Boxes,1,A,Include copies of the cue (error B). Check a remembered use against the reveal. Return privately. Group by first miss.
+28,29,sC-E28-3b,Boxes,1,C,Turn a notice into a question. Return privately. Group by first miss.
+28,29,sC-E28-4,Stop,2,J,Rehearse closure and adult help with reassurance. Return privately. Group by first miss.
+21,22,s04-X21,Reader,5,D,Return every sketch or gesture record privately. Accept any finding supported by picture or sentence. Clarify a lone label. Repair preferences with the feeding example.
+22,23,s04-X22a,Find,5,A,Return both marks and sketch. Contrast lost place with wrong evidence.
+22,23,s04-X22b,Find,0,A,Return both marks and sketch. Contrast lost place with wrong evidence.
+22,23,s04-X22c,Find,0,G,Return both marks and sketch. Contrast lost place with wrong evidence.
+23,24,s04-X23a,Page,5,A,"One comparison for observation, label and credit. Return the scrap and note."
+23,24,s04-X23b,Page,0,B,"One comparison for observation, label and credit. Return the scrap and note."
+23,24,s04-X23c,Page,0,H,"One comparison for observation, label and credit. Return the scrap and note."
+24,25,s04-X24a,Warm-up,5,I,Return observed feedback privately. Recast on the egg page for all. Sample unheard wishes during exchange.
+24,25,s04-X24b,Warm-up,0,E,Return observed feedback privately. Recast on the egg page for all. Sample unheard wishes during exchange.
+25,27,s04-X25a,repair,3,D,Carry flags through day 26. Hear everyone on fresh prompts then. Include all flags in the last three minutes of the shared demonstration.
+25,27,s04-X25b,repair,0,E,Carry flags through day 26. Hear everyone on fresh prompts then. Include all flags in the last three minutes of the shared demonstration.
+26,27,s04-E1,repair,2,A,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+26,27,s04-E2,repair,0,C,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+26,27,s04-E3,repair,0,D,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+26,27,s04-E4,repair,0,E,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+23,24,draft,Page,0,,Return private written feedback with the scrap. Revise on day 25. No later score.
+29,30,sC-X29a sC-X29b sC-X29c sC-X29d,last try,2,,Original went home. Use the private record of the park point or cover copy for feedback. Practice the missed step with the Paint Time list or cover.
+29,30,sC-X29e sC-X29f,last try,1,,Original went home. Recall or ask about paintbrushes with the cards shut.
+29,30,sC-X29g,last try,2,,Original went home. Use the recorded sequence from the triangle for private feedback. Respond to a pretend surprise. Adult reassures.
+6,6,s01-X6a,exit,3,,Marked and returned to each child as the bins are put away.
+6,6,s01-X6b,exit,0,,Marked and returned to each child as the bins are put away.
+6,6,s01-X6c,exit,0,,Marked and returned to each child as the bins are put away.
+6,6,s01-X6d,exit,0,,Marked and returned to each child as the bins are put away.

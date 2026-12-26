@@ -56,6 +56,10 @@ For each day: does the day run its engine in substance, not just in names?
 3. Facts right (science and social studies content, sources as cited), safety (choking-size pieces, scissors, food,
    movement), no child made to disclose family, home or money. Five-year-olds can do it.
 4. Keys: check one only where it looks wrong; a key that marks a right answer wrong is FIRM.
+5. Exit and check questions, one at a time (the kinds readers missed in the planted-fault test, 2026-12-22): name the line
+   of this day or an earlier one that taught each thing the question asks for; when there is none, that is FIRM. Then look
+   for its answer in everything students read, hear or keep that day, story and source files too; an answer they can copy is
+   FIRM, never SOFT. A thing a step uses that no materials or print line lists is FIRM when the step cannot run without it.
 
 ## Severity
 FIRM: unsafe; wrong content or fact; a key that marks a right answer wrong or a giveaway on a child's page; a part

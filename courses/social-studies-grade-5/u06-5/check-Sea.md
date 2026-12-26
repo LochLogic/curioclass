@@ -10,7 +10,9 @@ teacher_note: Release only with the matching question. Read the adult lines in o
 
 A Trade ban
 
-B Forced service
+B Sailors taken
+
+Clues
 
 Mississippi victory, 1815
 

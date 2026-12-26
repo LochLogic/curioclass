@@ -1,0 +1,66 @@
+when,course,day,column,scope_value,proposed
+2026-12-20 22:12:51,math-grade-3,23,retrieves,,m2-partition-rows-columns;m3-equal-groups
+2026-12-20 22:12:51,math-grade-3,27,retrieves,,m2-arrays-equal-addends
+2026-12-20 22:12:51,math-grade-3,28,retrieves,,m2-measure-with-tools
+2026-12-20 22:12:51,math-grade-3,31,retrieves,,m2-measure-with-tools
+2026-12-20 22:12:51,math-grade-3,36,assess,,observe
+2026-12-20 22:12:51,math-grade-3,36,retrieves,,m2-length-problems
+2026-12-20 22:52:31,math-grade-3,23,retrieves,,m2-partition-rows-columns;m3-equal-groups
+2026-12-20 22:52:31,math-grade-3,27,retrieves,,m2-arrays-equal-addends
+2026-12-20 22:52:31,math-grade-3,28,retrieves,,m2-measure-with-tools
+2026-12-20 22:52:31,math-grade-3,31,retrieves,,m2-measure-with-tools
+2026-12-21 00:12:46,math-grade-3,39,retrieves,,m2-three-digit-place-value; m2-add-within-1000; m2-subtract-within-1000; m2-fluency-within-100
+2026-12-21 00:12:46,math-grade-3,40,retrieves,,m2-explain-strategies; m2-odd-even
+2026-12-21 00:12:46,math-grade-3,41,retrieves,,m2-number-line
+2026-12-21 00:12:46,math-grade-3,45,retrieves,,m2-subtract-within-1000
+2026-12-21 00:12:46,math-grade-3,50,retrieves,,m2-compare-three-digit; m2-number-line
+2026-12-21 00:12:46,math-grade-3,54,retrieves,,m2-one-step-problems; m2-two-step-problems
+2026-12-21 00:12:46,math-grade-3,59,skills,m3-add-sub-1000; m3-round,m3-add-sub-1000; m3-round; m3-two-step-problems; m3-mult-fluency
+2026-12-21 02:35:12,math-grade-3,62,retrieves,,m2-arrays-equal-addends;m3-equal-groups
+2026-12-21 02:35:12,math-grade-3,69,retrieves,,m2-fluency-within-20
+2026-12-21 02:35:12,math-grade-3,70,retrieves,,m2-odd-even;m2-explain-strategies
+2026-12-21 02:35:12,math-grade-3,73,retrieves,,m3-equal-groups
+2026-12-21 02:35:12,math-grade-3,75,assess,,observe
+2026-12-21 04:37:34,math-grade-3,73,retrieves,,m3-equal-groups
+2026-12-21 05:10:57,math-grade-3,78,retrieves,,m2-hundreds-unit; m2-mental-ten-hundred
+2026-12-21 05:10:57,math-grade-3,79,retrieves,,m2-one-step-problems
+2026-12-21 05:10:57,math-grade-3,81,assess,,observe
+2026-12-21 05:10:57,math-grade-3,84,assess,,observe
+2026-12-21 05:10:57,math-grade-3,84,retrieves,,m2-two-step-problems; m3-two-step-problems
+2026-12-21 05:10:57,math-grade-3,86,assess,,observe
+2026-12-21 05:10:57,math-grade-3,88,assess,,observe
+2026-12-21 05:10:57,math-grade-3,89,assess,,observe
+2026-12-21 05:10:57,math-grade-3,91,skills,m3-multiples-of-ten; m3-mult-div-problems; m3-two-step-problems,m3-multiples-of-ten; m3-mult-div-problems; m3-two-step-problems; m3-properties; m3-add-sub-1000; m3-mult-fluency
+2026-12-21 06:53:37,math-grade-3,92,retrieves,,m2-halves-thirds-fourths;m2-measure-with-tools
+2026-12-21 06:53:37,math-grade-3,97,retrieves,,m2-number-line
+2026-12-21 06:53:37,math-grade-3,108,assess,,observe
+2026-12-21 06:53:37,math-grade-3,112,assess,,observe
+2026-12-21 06:53:37,math-grade-3,114,skills,m3-partition-shapes; m3-unit-fractions; m3-fractions-number-line; m3-equivalent-fractions; m3-compare-fractions,m3-partition-shapes; m3-unit-fractions; m3-fractions-number-line; m3-equivalent-fractions; m3-compare-fractions; m3-mult-fluency; m3-add-sub-1000
+2026-12-21 07:19:23,math-grade-3,92,retrieves,,m2-halves-thirds-fourths; m2-measure-with-tools
+2026-12-21 07:19:23,math-grade-3,97,retrieves,,m2-number-line
+2026-12-21 08:14:59,math-grade-3,108,assess,,observe
+2026-12-21 08:14:59,math-grade-3,112,assess,,observe
+2026-12-21 08:45:17,math-grade-3,116,retrieves,,m3-mult-fluency; m3-add-sub-1000
+2026-12-21 09:40:42,math-grade-3,117,retrieves,,m2-measure-with-tools; m3-fractions-number-line
+2026-12-21 09:40:42,math-grade-3,120,retrieves,,m2-line-plots
+2026-12-21 09:40:42,math-grade-3,121,assess,,observe
+2026-12-21 09:40:42,math-grade-3,123,assess,,observe
+2026-12-21 09:40:42,math-grade-3,124,assess,,observe
+2026-12-21 09:40:42,math-grade-3,125,retrieves,,m2-time-five-minutes
+2026-12-21 10:13:43,math-grade-3,121,codes,3.MD.B.4; 3.OA.C.7; 3.NBT.A.2,3.MD.B.4
+2026-12-21 10:13:43,math-grade-3,121,assess,,observe
+2026-12-21 10:13:43,math-grade-3,121,note,"Base 3.6.5. Independent measurement-and-plot record supplies 3.MD.B.4 evidence at the unit end; no fraction arithmetic. Warm-up: short spaced mixed multiplication and related division facts, feedback, no visible timer. Maintain written addition and subtraction within 1000 in the same five-minute rotation. Focus budget: 5 of 60 instructional minutes on grade 3 major-cluster codes; remaining 55 minutes on supporting, additional or earlier-grade work, counted once.","Base 3.6.5. Independent measurement-and-plot record supplies 3.MD.B.4 evidence at the unit end; no fraction arithmetic. Warm-up: short spaced mixed multiplication and related division facts, feedback, no visible timer. Maintain written addition and subtraction within 1000 in the same five-minute rotation. Focus budget: 5 of 60 instructional minutes on grade 3 major-cluster codes; remaining 55 minutes on supporting, additional or earlier-grade work, counted once. Observe measurement work only. Keep 3.OA.C.7 and 3.NBT.A.2 as unscored practice in the rotation."
+2026-12-21 10:13:43,math-grade-3,123,codes,3.MD.A.2; 3.OA.C.7; 3.NBT.A.2,3.MD.A.2
+2026-12-21 10:13:43,math-grade-3,123,assess,,observe
+2026-12-21 10:13:43,math-grade-3,123,note,"Base 3.6.7. Use a fixed equal cup to compare, then label liter amounts without conversion. Sensitivity and safety: no drinking; mop spills; dry hands near electrical devices. Warm-up: short spaced mixed multiplication and related division facts, feedback, no visible timer. Maintain written addition and subtraction within 1000 in the same five-minute rotation. Continue the individual estimate-and-measure window, including a recorded liter measurement using the shared suitable container; informal cup comparisons alone do not complete the record. Focus budget: 55 of 60 instructional minutes on grade 3 major-cluster codes; remaining 5 minutes on supporting, additional or earlier-grade work, counted once.","Base 3.6.7. Use a fixed equal cup to compare, then label liter amounts without conversion. Sensitivity and safety: no drinking; mop spills; dry hands near electrical devices. Warm-up: short spaced mixed multiplication and related division facts, feedback, no visible timer. Maintain written addition and subtraction within 1000 in the same five-minute rotation. Continue the individual estimate-and-measure window, including a recorded liter measurement using the shared suitable container; informal cup comparisons alone do not complete the record. Focus budget: 55 of 60 instructional minutes on grade 3 major-cluster codes; remaining 5 minutes on supporting, additional or earlier-grade work, counted once. Observe measurement work only. Keep 3.OA.C.7 and 3.NBT.A.2 as unscored practice in the rotation."
+2026-12-21 10:13:43,math-grade-3,124,codes,3.MD.A.2; 3.OA.C.7; 3.NBT.A.2,3.MD.A.2
+2026-12-21 10:13:43,math-grade-3,124,assess,,observe
+2026-12-21 10:13:43,math-grade-3,124,note,"Base 3.6.8. Kept check-set emphasis: vertical scale. Scale diagrams support interpretation and calculation only. Complete the individual actual-measurement record using shared suitable equipment within this window. If suitable equipment cannot be accessed, mark the measuring component pending; do not record full 3.MD.A.2 coverage. Never infer mass from volume or convert units. Safety: no drinking; mop spills; dry hands near electrical devices. Warm-up: short spaced mixed multiplication and related division facts, feedback, no visible timer. Maintain written addition and subtraction within 1000 in the same five-minute rotation. Focus budget: 55 of 60 instructional minutes on grade 3 major-cluster codes; remaining 5 minutes on supporting, additional or earlier-grade work, counted once.","Base 3.6.8. Kept check-set emphasis: vertical scale. Scale diagrams support interpretation and calculation only. Complete the individual actual-measurement record using shared suitable equipment within this window. If suitable equipment cannot be accessed, mark the measuring component pending; do not record full 3.MD.A.2 coverage. Never infer mass from volume or convert units. Safety: no drinking; mop spills; dry hands near electrical devices. Warm-up: short spaced mixed multiplication and related division facts, feedback, no visible timer. Maintain written addition and subtraction within 1000 in the same five-minute rotation. Focus budget: 55 of 60 instructional minutes on grade 3 major-cluster codes; remaining 5 minutes on supporting, additional or earlier-grade work, counted once. Observe measurement work only. Keep 3.OA.C.7 and 3.NBT.A.2 as unscored practice in the rotation."
+2026-12-21 11:51:59,math-grade-3,134,retrieves,,m2-shape-attributes
+2026-12-21 11:51:59,math-grade-3,138,assess,,observe
+2026-12-21 11:51:59,math-grade-3,139,retrieves,,m2-length-problems
+2026-12-21 11:51:59,math-grade-3,143,retrieves,,m2-arrays-equal-addends; m3-area-multiply
+2026-12-21 11:51:59,math-grade-3,144,assess,,observe
+2026-12-21 11:51:59,math-grade-3,145,assess,,observe
+2026-12-21 12:19:10,math-grade-3,134,retrieves,,m2-shape-attributes
+2026-12-21 12:19:10,math-grade-3,139,retrieves,,m2-length-problems

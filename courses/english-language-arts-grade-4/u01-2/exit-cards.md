@@ -11,6 +11,8 @@ teacher_note: Print only the current day as a half slip. Use separate reading co
 
 ## Day 5
 
+Use Frost and November 3.
+
 Name: ____________________    Date: ____________________
 
 Compare the poem and Ben's response, using one detail from each.
@@ -20,6 +22,8 @@ Response: ________________________________________
 __________________________________________________
 
 ## Day 6
+
+Use November 12 pocket lines.
 
 Name: ____________________    Date: ____________________
 
@@ -31,6 +35,8 @@ __________________________________________________
 
 ## Day 7
 
+Use December 13.
+
 Name: ____________________    Date: ____________________
 
 Explain 'practice makes perfect' using Omar's attempts and Leila's help.
@@ -40,6 +46,8 @@ Response: ________________________________________
 __________________________________________________
 
 ## Day 8
+
+Use The Missing Line endings.
 
 Name: ____________________    Date: ____________________
 

@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 A simple grid can help you make a bigger copy of a picture. A grid is a set of lines that cross to form little squares. Each square holds just one part of the picture.
 
 Imagine a drawing of a sailboat with a tall sail and a round window. Draw a box around the boat. Divide the box into four equal squares by drawing one line across the middle and another from top to bottom.
@@ -21,6 +22,7 @@ On a fresh sheet of paper, draw a larger box with the same shape. Divide it into
 Look at the square in the upper left corner of the small box. Perhaps the tip of the sail touches the top edge. Find the same square in the larger box. Draw the tip so that it touches the top edge there, too.
 
 Copy each of the other squares in turn. Check the places where the lines of the boat meet the edges of the squares. Do the two parts of the sail meet at the same point? If they do, the sail will look like one piece when you erase the grid.
+<!-- reading-text:end -->
 
 ## Source
 

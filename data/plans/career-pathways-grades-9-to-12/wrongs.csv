@@ -1,0 +1,49 @@
+item_id,shown,compute,value,error,note
+s01-R1,18%,18,18,S,Whole is ignored
+s01-R2,Library technicians in our town.,,,A,Geographic scope is missing
+s01-R2,$21.43 per year.,,,T,Unit is lost
+s01-R3,Friday's action is the near goal.,,,U,Target is confused with step
+s01-R4,Choose next.,,,V,Evidence was skipped
+s01-X1,Still collecting pictures,,,W,Different outcome is missed
+s01-X2,Make a request November 11,,,Q,Decision is treated as final
+s01-X3,I want control because I like it,,,G,Verdict is missing
+s01-X4,I lost a piece,,,H,Learner belief is missing
+s01-X5,Switch to research because it sounds fun,,,K,Prior goal was never tested
+s01-X6,"Hospitality, Events & Tourism, high school, greenhouse",,,X,Work is ignored
+s01-X6,"Agriculture, bachelor's degree, greenhouse",,,C,Entry routes differ
+s01-X7,I'll use work setting. It's best,,,E,Need is missing
+s01-X8,"The delivery puzzle fits, but only the solo vote counts",,,Y,Votes are confused with ballots
+s01-X9,I'd choose straight from the list without checking the notice,,,V,Evidence was skipped
+s01-X10,The new page looks tidy,,,Z,Presentation replaces evidence
+s01-Q1,I choose training. It is best.,,,E,Need is missing
+s01-Q2,Variety matters to me.,,,F,Choice point is missing
+s01-Q3,Variety led and schedule mattered less. I am done.,,,G,Verdict is missing
+s01-Q4,I drew a diagram.,,,H,Learner belief is missing
+s01-Q5,My diagram in class showed I could begin alone.,,,I,Second shift is missing
+s01-Q6,Both steady because I am a good student. Two sets Tuesday.,,,J,Self-label replaces evidence
+s01-Q6,Both steady on five dated tries. I will do better.,,,R,No time or method
+s01-Q7,A data course sounds good.,,,K,Prior goal was never tested
+s01-Q8,Complete table and defense but no six-step record.,,,L,Comparison lacks workings
+s01-Q8,Only pay matters.,,,B,Other criteria disappear
+s01-Q8,Add unweighted ratings.,,,P,Priority is lost
+s01-Q8,Decide with no later check.,,,Q,Decision is treated as final
+s01-Q9,I will look up each requirement next term.,,,M,Intent replaces progress
+s01-Q10,"A clinic here pays $51,140.",,,A,Geographic scope is missing
+s01-Q10,This is the current median.,,,N,Date is missing
+s01-Q10,This is starting pay.,,,O,Middle is mistaken for offer
+s01-Q11,Agriculture wins 5 to 4.,,,P,Priority is lost
+s01-Q11,Education wins without a later check.,,,Q,Decision is treated as final
+s01-B1,720%,720,720,S,Whole is ignored
+s01-B2,"My town pays $39,530.",,,A,Geographic scope is missing
+s01-B2,"New hires start at $39,530.",,,O,Middle is mistaken for offer
+s01-B3,Marketing because customers buy the goods.,,,X,Work is ignored
+s01-B4,10/3 hours using $81 as hourly pay.,270/81,10/3,T,Unit is lost
+s01-X12,"For P, B leads 6 to 5 without weighting.",,,P,Compare with the key for the actual letter received.
+s01-P1-1,It lists something already done.,,,U,Confuses an action with its aim.
+s01-P1-2,The opening must pay the national figure.,,,A,Treats national pay as a local offer.
+s01-P2-1,Both have the same goal because both study music.,,,W,Confuses field with aim.
+s01-P3-1,Press Save again on March 6.,,,Q,Repeats the action without testing it.
+s01-P4-1,Precision used to lead.,,,G,Gives a former rank without deciding what to do now.
+s01-P5-1,The editor trimmed a pause.,,,H,Repeats the event instead of giving a possible belief.
+s01-P7-1,They teach because the buyer is a school.,,,X,Sorts by buyer.
+s01-P7-2,Field always tells us the required degree.,,,C,Treats a field label as a degree requirement.

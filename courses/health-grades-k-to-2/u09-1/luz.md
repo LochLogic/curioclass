@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1
 credit: ours
-teacher_note: Keep sealed until 48a. Luz wants to feel ready for the school day.
+teacher_note: Keep sealed until 48a. Luz wants a good school day.
 ---
 
 # Day 48 · 48a

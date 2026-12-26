@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-4
+unit: 8.2
+version: draft, not yet taught
+credit: ours
+teacher_note: Two slips to a page. Copy 15 pages and cut on the dashed line. Hold until the exit.
+---
+# Exit, Day 121
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 121</p><p style="margin:.02in 0">(a) Find 2,128 ÷ 7. Show your work. </p><div style="border:1px solid #000;height:1.25in"></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"><strong>Quotient:</strong></div><p style="margin:.02in 0">(b) Write the digit in the tens place of your quotient. Tell why that digit belongs there. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"><strong>Digit:</strong></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(c) Write a multiplication equation that checks your work.</p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div></div>
+
+<div style="height:4.50in;box-sizing:border-box;overflow:hidden;font-size:13pt;line-height:1.22;break-inside:avoid;border-top:1px dashed #000;padding-top:.1in"><p style="margin:0 0 .05in">Name <span class="blank" style="width:3.20in"></span> &nbsp; Day 121</p><p style="margin:.02in 0">(a) Find 2,128 ÷ 7. Show your work. </p><div style="border:1px solid #000;height:1.25in"></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"><strong>Quotient:</strong></div><p style="margin:.02in 0">(b) Write the digit in the tens place of your quotient. Tell why that digit belongs there. </p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"><strong>Digit:</strong></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div><p style="margin:.02in 0">(c) Write a multiplication equation that checks your work.</p><div style="border-bottom:1px solid #000;height:0.40in;box-sizing:border-box;padding-top:0.10in;line-height:1.1"></div></div>

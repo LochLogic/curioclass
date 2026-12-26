@@ -1,5 +1,7 @@
 # Consolidation plan: one flat product, then an architecture that scales
 
+> **Record, not current (2026-12-21):** steps 0 to 4 are done; the open step 5 items are later.csv L131; step 6 never ran. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Status: 2026-11-25. Steps 0 to 4 are done (reports in docs/reviews/consolidation/; step 4 closed with 4.L and the
 pedagogy-architecture review's changes 1 to 9). Step 5: items 1 and 5 are done; items 2 to 4 and 6 are tool work and
 wait for Cory's go (the tool catalog is deferred, curriculum first). Step 6, the close, is not done. Curriculum writing
@@ -98,7 +100,7 @@ HANDOFF links to it rather than copying it.
 | Where every kind of file lives and who writes it | data/homes.csv (4.H) | lint, turn.py and kit lists, HANDOFF link |
 | Grade bands and subject ids | data/bands.csv and one shared module (4.H) | every script that needs a band |
 | Parked work | data/plans/later.csv | Desk Dashboard |
-| What is in the live bucket | the two R2 manifests (sync_media.py) | none |
+| What is in the live bucket | data/media-manifest.txt and the bucket's own documents list (sync_media.py) | none |
 
 ### How we get there
 
@@ -187,9 +189,9 @@ during step 4 data/closet/words kept its never-touch rule whole:
    never renamed. Step 4 changes each live thing the same way: the scripts that read it change first, the gates pass on
    the new source, and only then does the old file go to the archive (or, for generated files, is removed), so
    nothing old is left standing beside the new. The deferred tool catalog includes the Word Wall, the worksheets and
-   the topic pages: none of it changes in step 4. The two R2 manifests (`data/media-manifest.txt`,
-   `data/docs-manifest.txt`) are the exception: they are the record of what is in the live bucket, not a duplicate of
-   anything, so they stay committed and are changed only by sync_media.py.
+   the topic pages: none of it changes in step 4. The picture manifest (`data/media-manifest.txt`)
+   is the exception: it is the record of which pictures are in the live bucket, not a duplicate of anything, so it
+   stays committed and is changed only by sync_media.py. (The documents' list moved into the bucket, 2026-12-23.)
 
 ## The order
 

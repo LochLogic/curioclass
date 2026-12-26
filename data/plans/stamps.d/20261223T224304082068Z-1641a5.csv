@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:science-grade-8:2,docs/courses/science-grade-8/s02.md,3a27e4f785e1977c,2026-12-23,docs/reviews/science-grade-8/stamp-read-r2-d3-unit2.md,Claude final read,pass,delta,,"ss:science-grade-8=docs/courses/science-grade-8/scope-and-sequence.md@a92fa714d8eb5c95; data/plans/science-grade-8/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@266a195abfa4988c",,

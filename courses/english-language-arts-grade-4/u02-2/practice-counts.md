@@ -17,4 +17,4 @@ Each block stands for two counters.
 | A | ■ ■ ■ | __________ |
 | B | ■ ■ ■ ■ ■ | __________ |
 
-How many more counters does the larger box hold? __________
+How many more counters does the box with more counters hold? __________

@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 At first glance, the floor of a certain meeting hall appears to be covered with hundreds of different designs. A closer look reveals that the entire pattern comes from square tiles decorated with two curved stripes.
 
 Imagine placing one tile on a table. One stripe runs from the middle of the top edge to the middle of the right edge. A second stripe curves around the opposite corner. Turn the tile a quarter turn to the right. The first stripe now connects the right edge with the bottom edge.
@@ -21,6 +22,7 @@ Now picture four tiles together. Turn them so their stripes bend around the poin
 What did the designer of this particular floor choose to do? By rotating just one tile, the designer opened two loops toward each other. A stripe from one loop runs right into a stripe from its neighbor. Together they make a larger shape. Turning more tiles joins more loops.
 
 A visitor can trace a single stripe with a finger on a drawing of the floor. Some paths return almost immediately to the starting point. Others wander across most of the room before finally meeting the place where they began.
+<!-- reading-text:end -->
 
 ## Sources
 

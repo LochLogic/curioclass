@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-1
+unit: 4.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Show the first row, then uncover the second. Do not supply totals.
+---
+# Apron order
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="600" height="430" style="width:100%;height:auto" role="img" aria-label="Apron order"><g stroke="#183b4e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><g transform="translate(0 9) scale(1)"><rect x="10" y="0" width="578" height="196" rx="8" fill="white"/><g transform="translate(96 96) scale(1.55)"><path d="M-17 -22Q0 -73 17 -22" fill="none" stroke-width="3"/><path d="M-17 -25H17Q19 -4 32 -1L39 45H-39L-32 -1Q-19 -4 -17 -25Z" fill="#c6eceb" stroke-width="3"/><rect x="-17" y="9" width="34" height="21" rx="8" fill="white"/></g><g transform="translate(266 77) scale(1.4)"><path d="M-23 28L7 -10L20 2L-12 37Z" fill="#ffd179" stroke-width="3"/><path d="M5 -10Q7 -28 32 -34Q25 -24 26 -10Q27 0 20 2Z" fill="#f5ab87" stroke-width="3"/></g><text x="266" y="169" font-size="27" stroke="none" font-family="sans-serif" fill="#183b4e" text-anchor="middle">Painters</text><rect x="362" y="18" width="205" height="158" rx="8" fill="white"/><text x="465" y="116" font-size="50" stroke="none" font-family="sans-serif" fill="#183b4e" text-anchor="middle">?</text></g><g transform="translate(0 221) scale(1)"><rect x="10" y="0" width="578" height="196" rx="8" fill="white"/><g transform="translate(96 96) scale(1.55)"><path d="M-17 -22Q0 -73 17 -22" fill="none" stroke-width="3"/><path d="M-17 -25H17Q19 -4 32 -1L39 45H-39L-32 -1Q-19 -4 -17 -25Z" fill="#c6eceb" stroke-width="3"/><rect x="-17" y="9" width="34" height="21" rx="8" fill="white"/></g><g transform="translate(266 77) scale(1.4)"><path d="M-24 24V-3C-51 -9 -33 -42 -13 -28C-9 -47 16 -43 18 -28C44 -36 47 -5 24 -3V24Z" fill="none" stroke-width="3"/><path d="M-24 10H24M-10 10L-14 -7M10 10L14 -7" fill="none" stroke-width="3"/></g><text x="266" y="169" font-size="27" stroke="none" font-family="sans-serif" fill="#183b4e" text-anchor="middle">Cooks</text><rect x="362" y="18" width="205" height="158" rx="8" fill="white"/><text x="465" y="116" font-size="50" stroke="none" font-family="sans-serif" fill="#183b4e" text-anchor="middle">?</text></g></g></svg>

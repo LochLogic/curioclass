@@ -26,7 +26,7 @@ teacher_note: Print on two sides if needed: sorts on the first side, build and t
 
 <p style="font-size:18pt;margin:3px 0">Draw around your triangle.</p>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 88" role="img" aria-label="Blank drawing area" style="display:block;max-width:100%;height:88px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="590" height="80" /></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 150" role="img" aria-label="Blank drawing area" style="display:block;max-width:100%;height:150px;margin:1px auto"><g fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"><rect x="5" y="4" width="590" height="142" /></g></svg>
 
 <p style="font-size:18pt;margin:3px 0">Mark what makes your drawing a triangle.</p>
 

@@ -4,9 +4,11 @@ course: english-language-arts-grade-6
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold until day 27 private language samples. Voice the companion sailor line from the teacher key before the first written response.
+teacher_note: Hold until On your own on day 27. Say the sailor line from the private language key before students begin part E. Students work alone.
 ---
-# Day 27 language samples
+# Day 27 language sheet
+
+Name: ____________________________    Date: ______________
 
 ### A. Stage cue
 
@@ -14,7 +16,11 @@ Them lift the backdrop. The director calls they. The backdrop is their.
 
 How would the crew write each pronoun with its case beside it?
 
-__________ __________    __________ __________    __________ __________
+| Sentence | Pronoun | Case |
+|---|---|---|
+| 1 | <br>&nbsp; | <br>&nbsp; |
+| 2 | <br>&nbsp; | <br>&nbsp; |
+| 3 | <br>&nbsp; | <br>&nbsp; |
 
 ### B. Emphasis
 
@@ -57,3 +63,9 @@ ____________________________________________________________________
 How did comparing the sailor’s speech with the written log guide your choice?
 
 ____________________________________________________________________
+
+____________________________________________________________________
+
+**Your teacher writes here.** Card to try on day 29:   A   B   C   D   E   spoken
+
+Look again at ________________________________________________________________

@@ -11,7 +11,7 @@ Teacher's copy: children use the day 25 student page (d025.md), not this sheet.
 # End-of-unit assessment, day 25
 Name: __________________
 How did enslaved and free Africans shape the colonies? How did they seek freedom?
-Use the separate source sheet. Panels M2, M5 and M6 are printed beside their questions.
+Children use the panels printed on the day 25 page.
 
 ## Side 1, Q1 to Q3
 Map M3 is not to scale. Real voyages varied.
@@ -58,7 +58,7 @@ ________________________________________________
 
 [[s02-Q4a]]
 
-Mark the source sheet.
+Mark the panel on the day 25 page.
 
 [[s02-Q4b]]
 
@@ -88,7 +88,7 @@ ________________________________________________
 
 [[s02-Q8a]]
 
-Mark the source sheet.
+Mark the panel on the day 25 page.
 
 [[s02-Q8b]]
 

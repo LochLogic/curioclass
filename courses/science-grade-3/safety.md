@@ -53,7 +53,7 @@ Day 110: the adult alone plugs the guarded fan into a ground-fault outlet, runs 
 
 ## Magnets and small parts
 
-Large encased or ceramic classroom magnets only; no loose small strong magnets, which are dangerous if swallowed. Count magnets, washers, clips and paper bits out and back; nothing goes in a mouth. Fingers clear of pinches; magnets away from phones. Nothing is thrown; pushes stay in the tray (days 2 to 7, 15, 16). No child sits on a swing during an investigation; string stays off necks.
+Large encased or ceramic classroom magnets only; no loose small strong magnets, which are dangerous if swallowed. Count magnets, washers, clips and paper bits out and back; nothing goes in a mouth. Fingers clear of pinches; magnets away from phones. Magnets stay at least 15 centimeters (6 inches) from any medical device in or on the body; tell everyone, and never ask who has one. Nothing is thrown; pushes stay in the tray (days 2 to 7, 15, 16). No child sits on a swing during an investigation; string stays off necks.
 
 ## Glass
 

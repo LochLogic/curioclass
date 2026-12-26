@@ -12,7 +12,7 @@ teacher_note: Day 4 only. Keep under a cover until its turn. Reveal one question
 
 Name _______________________ 
 
-<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>10.</b> Sam climbs and jumps only on Saturday. Climbing builds muscles. Jumping builds bones. How many days each week should Sam plan for each?<div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
+<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>10.</b> Sam chooses climbing for muscle work and jumping for bone work. Both are on Saturday only. How many days each week should Sam plan for each?<div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
 
 <div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>11.</b> How should Sam start the fair dance, and why?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
 

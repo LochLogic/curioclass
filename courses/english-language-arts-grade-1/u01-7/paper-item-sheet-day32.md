@@ -32,7 +32,7 @@ Ear or eye?
 
 ___ The tractor pulls heavy machines.
 
-___ The tractor is red.
+___ The tractor sits at the edge of the field.
 
 Draw the tractor’s job. Use words and picture.
 

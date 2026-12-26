@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import shelf, crumbs %}
 {% block title %}{{ code }} ({{ framework }}) · Curio Class{% endblock %}
+{% block description %}Curio Class topics and tools aligned to {{ code }} ({{ framework }}).{% endblock %}
 {% block robots %}<meta name="robots" content="noindex">{% endblock %}
 {% block head %}<style>.map-spots { list-style: none; padding: 0; display: grid; gap: 8px; } .map-spots li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; } .map-spots svg { max-width: 100%; height: auto; }</style>{% endblock %}
 {% block main %}
@@ -10,7 +11,7 @@
 
   <section class="group">
     <h2>Topics</h2>
-    <p>Each topic page has its tools, lesson plans and printables in one place.</p>
+    <p>Each topic page gathers what is ready for that topic and shows what is planned.</p>
     <ul class="module-list">
       {% for m in mods %}<li><a href="{{ m.url }}"><b>{{ m.title }}</b></a><span>{{ grade_label(m.grade) }} · {{ subjects[m.subject].short }} · {{ m.description }}</span>{% if m.module_id in walls %}<a class="wall-link" href="{{ m.url }}words/">Word Wall</a>{% endif %}</li>{% endfor %}
     </ul>
@@ -28,7 +29,7 @@
 
   <section class="group">
     <h2>Tools</h2>
-    <p class="count">{{ items | length }} tool{{ 's' if items | length != 1 }}</p>
+    <p class="count">{{ count }}</p>
     {{ shelf(items) }}
   </section>
 </div>

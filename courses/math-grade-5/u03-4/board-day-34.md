@@ -1,0 +1,11 @@
+---
+piece: blank
+course: math-grade-5
+unit: 3.4
+version: draft, not yet taught
+credit: ours
+teacher_note: One copy, two sides, for day 34. Picture 1 is for Teach, and picture 2 is for Together. Draw the tile marks in picture 2 with the class. It prints no answer. Take it down before the exit.
+---
+# Board Pictures, Day 34
+
+<div style="font-size:16pt;line-height:1.25"><p style="margin:.1in 0 .08in"><b>Picture 1.</b> A unit square, cut into square tiles</p><svg viewBox="0 0 357.0 320.0" width="4.96in" style="display:block;max-width:100%;margin:.04in 0" role="img" aria-label="A unit square cut into 3 rows and 3 columns." xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif"><rect x="63.04" y="26.00" width="290.00" height="290.00" fill="#fff" stroke="#000" stroke-width="1.6"/><line x1="159.71" y1="26.00" x2="159.71" y2="316.00" stroke="#000" stroke-width="1"/><line x1="256.37" y1="26.00" x2="256.37" y2="316.00" stroke="#000" stroke-width="1"/><line x1="63.04" y1="122.67" x2="353.04" y2="122.67" stroke="#000" stroke-width="1"/><line x1="63.04" y1="219.33" x2="353.04" y2="219.33" stroke="#000" stroke-width="1"/><rect x="63.04" y="26.00" width="290.00" height="290.00" fill="none" stroke="#000" stroke-width="1.8"/><text x="208.04" y="21.00" font-size="17" text-anchor="middle">1 unit</text><text x="57.04" y="176.95" font-size="17" text-anchor="end">1 unit</text></svg><div style="page-break-before:always"></div><p style="margin:.1in 0 .08in"><b>Picture 2.</b> The gray rectangle is 1/2 unit by 1/5 unit.</p><svg viewBox="0 0 440.0 354.0" width="6.11in" style="display:block;max-width:100%;margin:.04in 0" role="img" aria-label="A unit square. A gray rectangle in one corner is 1/2 unit by 1/5 unit." xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif"><rect x="78.00" y="26.00" width="300.00" height="300.00" fill="#fff" stroke="#000" stroke-width="1.8"/><rect x="78.00" y="26.00" width="150.00" height="60.00" fill="#d9d9d9" stroke="#000" stroke-width="1.8"/><text x="153.00" y="19.00" font-size="17" text-anchor="middle">1/2 unit</text><text x="72.00" y="62.00" font-size="17" text-anchor="end">1/5 unit</text><text x="228.00" y="346.00" font-size="17" text-anchor="middle">1 unit</text><text x="386.00" y="182.00" font-size="17" text-anchor="start">1 unit</text></svg></div>

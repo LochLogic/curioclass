@@ -10,6 +10,8 @@ check: readiness
 
 # Unit 5 readiness check
 
+## Teacher
+
 Teacher use, day 76, last ten minutes: three for the map, three for the paper model, four collecting and sorting.
 Use existing C-R76-water and its original day 76 map, not a second diagnostic.
 The key was solved independently: crosshatched Ice field A is solid water;
@@ -26,9 +28,8 @@ Island map, invented for practice. Wait until the teacher uncovers the map.
 | B: ~ ~ ~ | A: # # # |
 | B: ~ ~ ~ | D: . . . C: ~ ~ ~ |
 
-Map key: waves (~) mark liquid water; crosshatching (#) marks ice.
-Dots mark dry land.
-B is ocean. C is a lake within land D. A is an ice field.
+Map symbols: waves (~), crosshatching (#) and dots (.).
+B is ocean; C is a lake within land D; A is an ice field.
 
 ## Items
 

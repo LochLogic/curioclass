@@ -1,0 +1,28 @@
+---
+piece: blank
+course: math-grade-4
+unit: C
+version: draft, not yet taught
+credit: ours
+---
+# Course Check 3, large print, part D
+
+<style>@page { size: letter landscape; margin: .5in; } body { max-width: none; font-size: 18pt; }</style>
+
+<div style="font-size:18pt;line-height:1.25"><p style="margin:0 0 .15em">Name <span class="blank" style="width:3in"></span> Date <span class="blank" style="width:1.6in"></span></p>
+
+<p style="margin:.02in 0 .04in"><b>The Greenhouse Record.</b> A class built a small greenhouse and kept a record. Invented for practice.</p>
+
+<p style="margin:0.04in 0 .03in;line-height:1.25"><b>D1.</b> Find 4,283 × 7. Draw a rectangle. Write every partial product. Then write the total.</p>
+
+<div style="height:3.6in"></div>
+
+<div style="border-bottom:1px solid #000;height:0.60in;box-sizing:border-box;padding-top:0.30in;line-height:1.1"><strong>4,283 × 7 =</strong></div>
+
+<div style="page-break-before:always"></div>
+
+<p style="margin:0.02in 0 .03in;line-height:1.25">More room for D1</p>
+
+<div style="height:6.2in"></div>
+
+</div>

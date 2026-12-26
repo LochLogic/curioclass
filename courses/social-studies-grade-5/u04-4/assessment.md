@@ -17,13 +17,13 @@ A, Congress, 1776 Declaration: equal inherent rights; consent; repeated abuses j
 
 B, Dartmouth Black petitioners, 1780: taxed without votes; Black military service; request relief.
 
-P: Oneida American allies at Saratoga; Bay of Quinte ancestors British allies. Free and enslaved Black people served both sides; freedom varied. Made-up households: loyal to Britain; avoiding armies for safety.
+P: Oneida American allies at Saratoga; most Haudenosaunee nations British allies. Free and enslaved Black people served both sides; freedom varied. Made-up households: loyal to Britain; avoiding armies for safety.
 
 L: Washington sustained an army; Franklin negotiated French assistance.
 
 R, Articles: retained state powers; state taxation/contributions; unanimous amendment. Massachusetts, 1786: scarce cash, debts/taxes, property threatened, little petition relief, court closures; reform already underway.
 
-F, made up: prices generally keep rising; savings fixed. Later prices generally keep falling; crop receipts fall; debt remains eighteen dollars. Then an available adult seeks paid work, finding none.
+F, made up: prices generally keep rising; savings fixed. Later prices generally keep falling; crop receipts fall; debt remains $18. Then an available adult seeks paid work, finding none.
 
 **Q1a.** Use A to explain Congress's separation argument, including the jury grievance.
 
@@ -37,7 +37,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q2a.** Label M's four dots: Trenton, Saratoga, Valley Forge, Yorktown.
+**Q2a.** Label M's dots: Trenton, Saratoga, Valley Forge, Yorktown.
 
 ________________________________________________
 
@@ -45,7 +45,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q2c.** Describe the Valley Forge winter and its effect.
+**Q2c.** Describe Valley Forge's winter and how soldiers improved there.
 
 ________________________________________________
 
@@ -57,7 +57,7 @@ ________________________________________________
 
 ________________________________________________
 
-**Q3.** Use P to correct: Everyone wanted independence and shared one status and outcome.
+**Q3.** Use P to correct each claim. (1) All colonists wanted independence. (Give two facts.) (2) All Native nations backed Britain. (3) All Black people had one status, side and outcome.
 
 ________________________________________________
 
@@ -65,11 +65,11 @@ ________________________________________________
 
 ________________________________________________
 
-**Q5a1.** Use R to explain states' acceptance of a league.
+**Q5a1.** Give one shared purpose you learned for the states' league. Use R to show what they kept.
 
 ________________________________________________
 
-**Q5a2.** Explain one weakness and its effect on the plan.
+**Q5a2.** Explain one weakness of the league and its effect.
 
 ________________________________________________
 
@@ -77,11 +77,11 @@ ________________________________________________
 
 ________________________________________________
 
-**Q6a.** For each condition in F, in order, write its name and meaning.
+**Q6a.** Name and define each condition in F, in order.
 
 ________________________________________________
 
-**Q6b.** Explain one effect on F's made-up family.
+**Q6b.** Explain one effect on F's family.
 
 ________________________________________________
 
@@ -89,7 +89,7 @@ ________________________________________________
 
 **Q7b.** Compare A/B's shared principle, gap, makers, and purposes.
 
-**Q7c.** State a historical claim answering the unit question.
+**Q7c.** State a claim answering the exhibit question.
 
 **Q7d.** Select one attributed detail per source supporting your answer.
 
@@ -111,4 +111,4 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Curio Class, CC BY 4.0. Sources: public-domain originals; paraphrased facts.
+Curio Class summaries, CC BY 4.0.

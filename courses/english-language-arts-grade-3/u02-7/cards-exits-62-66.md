@@ -43,7 +43,7 @@ Wildlife page, Habitat. “Meadow frogs need still, shallow water for eggs.”
 
 ## Day 65
 
-**Write (s02-X65).** Invented for practice. Strip: "Green treefrogs live near lakes and streams. Many green plants grow there. The frogs are hard to see among them." Ask: Write one question that this strip answers.
+**Write (s02-X65).** Invented for practice. Strip: "Green treefrogs live near lakes and streams. Many green plants grow there. The frogs are hard to see among them." Ask: Write one why question that this strip answers.
 
 **Write (s02-X65b).** Answer your question in one sentence. Use because.
 

@@ -42,7 +42,7 @@ Wrong answers are voiced as "someone might say". No child is the example of a mi
 
 ## Supplies
 
-Day 23: comb, wool cloth, paper bits, distance strips. A latex-free balloon on hair is by choice only, after latex and allergy checks, inflated by an adult, who removes fragments. Day 24: the teacher demonstrator and eye protection for every child. Days 26 and 27: six cardboard cupboard models, 12 magnets, 18 washers, tape, eye protection. Count magnets and washers out and back. Keep magnets from phones and tablets.
+Day 23: comb, wool cloth, paper bits, distance strips. A latex-free balloon on hair is by choice only, after latex and allergy checks, inflated by an adult, who removes fragments. Day 24: the teacher demonstrator and eye protection for every child. Days 26 and 27: six cardboard cupboard models, 12 magnets, 18 washers, tape, eye protection. Count magnets and washers out and back. Keep magnets from phones, tablets and medical devices.
 
 ## A room with nothing
 

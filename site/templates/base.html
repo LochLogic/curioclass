@@ -7,6 +7,16 @@
 <meta name="description" content="{% block description %}Free interactive tools for K-12 teachers. Project them, share them or download them. No accounts, no ads, no tracking.{% endblock %}">
 {% block robots %}{% endblock %}
 <link rel="canonical" href="https://curioclass.org{{ path }}">
+<meta property="og:site_name" content="Curio Class">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ self.title() | trim }}">
+<meta property="og:description" content="{{ self.description() | trim }}">
+<meta property="og:url" content="https://curioclass.org{{ path }}">
+<meta property="og:image" content="https://curioclass.org/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Curio Class: free classroom tools, worksheets and printables">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/curio.css">
@@ -39,7 +49,7 @@
   <div class="wrap">
     <div>
       <a class="logo" href="/"><img src="/assets/logo.webp" alt="" width="34" height="34">Curio Class</a>
-      <p>Hands-on lessons for every grade. Free forever. Content CC BY 4.0, code MIT.</p>
+      <p>Free classroom tools, worksheets and printables. Content CC BY 4.0, code MIT.</p>
     </div>
     <div><h4>Browse</h4>{% if courses_shown %}<a href="/courses/">Courses</a>{% endif %}<a href="/classrooms/">Classrooms by grade and subject</a>{% if library_live %}<a href="/library/">Reading Room</a>{% endif %}{% if recess_live %}<a href="/recess/">Recess</a>{% endif %}<a href="/standards/">Standards</a><a href="/collections/">Collections</a><a href="/styles/">Play styles</a>{% if map_live %}<a href="/map/">Teaching map</a>{% endif %}</div>
     <div><h4>Teachers</h4><a href="/teachers/">Using Curio Class</a>{% if closet_live %}<a href="/closet/">Supply Closet</a>{% endif %}<a href="/tools/">Ready to use</a></div>

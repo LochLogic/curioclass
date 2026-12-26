@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 A large room full of empty chairs can be hard to describe. Imagine trying to tell a friend exactly where to sit before either of you walks into the room. In a small theater, a few carefully printed marks on a ticket can solve that problem.
 
 The first mark on this ticket is a letter. It tells you which row to find. The row closest to the stage has the first letter of the alphabet. Look for the letter on a little sign at the end of each row.
@@ -21,6 +22,7 @@ The next mark is a number. Every row begins with seat one on the side nearest th
 What if two friends want to sit together? They can look for the same letter and two numbers that come one after the other. There is one more detail to check. A path runs down the middle of the room between seats six and seven.
 
 The two friends can still sit in those seats and see the stage. If they want to share a program, though, they will need to pick another pair.
+<!-- reading-text:end -->
 
 ## Sources
 

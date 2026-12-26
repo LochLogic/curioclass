@@ -8,7 +8,7 @@ teacher_note: Issue with the diagram and the one held Stern sentence. Use this a
 ---
 # Monitoring for a new listener
 
-Use the diagram. How would you explain monitoring to a visitor who has read Stern?
+Use Four Steps on the Waterline and Stern’s sentence. Starting with the repair, how would you explain repeated checks to Stern’s readers? Say what monitoring means.
 
 ____________________________________________________________
 

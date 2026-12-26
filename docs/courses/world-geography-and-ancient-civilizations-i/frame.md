@@ -63,6 +63,12 @@ Course `world-geography-and-ancient-civilizations-i` (catalogue id `world-geo-6`
   Kalinago, Lenca and Miskito peoples: each people's own organizations and councils, such as the Kalinago Territory's
   council and Taino organizations' pages); unit 11 (Maya, Quechua and Aymara peoples: their own organizations' pages
   and Maya and Andean scholars).
+- **End-of-unit tests fit their minutes.** A student writing 10 words a minute finishes inside the minutes given.
+  Count every printed word a student must read, directions and sources included. Reading at 120 words a minute, plus
+  writing at 10 words a minute, must fit inside the minutes given. Leave time over for finding questions,
+  drawing and marking boxes. Shortest full-credit answers total at most 7.5
+  written words for each minute given. Marking is booked at 5 seconds a mark plus reading. Each unit
+  plan's field 7 states its own count.
 - **Paper path.** Every source, map, data set and task has a printed version; no day needs a device, an internet
   connection or a student account. Unit 9's electronic map has its paper path (the same keyed map traced and colored
   by hand); where a unit uses an online map or archive, the teacher prints the pages from it. In a room with no

@@ -20,5 +20,3 @@ Draw tens and ones for each order. Circle ones that make a new ten.
 <div style="height: 1.5in; border: 1px solid;"></div>
 
 Total  ______
-
-Invented for practice.

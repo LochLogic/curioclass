@@ -21,6 +21,7 @@
       <p class="eyebrow">{{ t.format_info.label }} · {{ t.meta.grades_label }}{% if t.meta.status == 'beta' %} · Beta{% endif %}</p>
       <h1>{{ t.title }}</h1>
       <p class="hook">{{ t.meta.hook }}</p>
+      {% if t.tool_id in WIDE %}<p class="turn-phone">This tool is wide. On a phone, turn it sideways to see it larger.</p>{% endif %}
       <div class="actions">
         <a class="btn primary" href="{{ t.url }}{{ t.tool_id }}" target="_blank" rel="noopener">▶ Play full screen</a>
         <a class="btn" href="{{ t.url }}{{ t.tool_id }}" download="{{ t.file }}">Download</a>
@@ -57,7 +58,7 @@
     <p style="color:var(--muted);font-size:14px">National frameworks. Your state's standards are usually built on these.</p>
   </div>
   <div class="panel" role="tabpanel" id="p-embed" aria-labelledby="t-embed" hidden>
-    <p>Paste this into Google Classroom, Canvas, Schoology or a class website:</p>
+    <p>Paste this into Canvas, Schoology or a class website. In Google Classroom, share the page's link instead:</p>
     <div class="embed-box">&lt;iframe src="https://curioclass.org{{ t.url }}{{ t.tool_id }}" width="100%" height="640" title="{{ t.title }}" loading="lazy"&gt;&lt;/iframe&gt;</div>
     <p>Or <a href="{{ t.url }}{{ t.tool_id }}" download="{{ t.file }}">download the single HTML file</a>. It runs offline in any browser, from a USB stick or a shared drive.</p>
   </div>

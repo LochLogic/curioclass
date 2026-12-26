@@ -1,0 +1,14 @@
+diff --git a/courses/math-grade-3/u03-1/cue.md b/courses/math-grade-3/u03-1/cue.md
+index b0f68a4e0..4d32dd63b 100644
+--- a/courses/math-grade-3/u03-1/cue.md
++++ b/courses/math-grade-3/u03-1/cue.md
+@@ -5,7 +5,7 @@ unit: 3.1
+ version: draft, not yet taught
+ credit: ours
+ ---
+-# Private math cue
++# Math cue
+ 
+ Name ____________________   Day ______
+ 
+warning: in the working copy of 'courses/math-grade-3/u03-1/cue.md', LF will be replaced by CRLF the next time Git touches it
