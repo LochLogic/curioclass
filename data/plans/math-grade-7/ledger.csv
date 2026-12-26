@@ -1348,3 +1348,191 @@ math-grade-7,u06-3,,case,Nine pins and a matched removal,Day 105 equality retry.
 math-grade-7,u06-3,,case,Missing factor for negative seven ninths,Day 105 sign retry. Restore a positive product of 21.,planned,
 math-grade-7,u06-3,,case,Extra tiles on a display of 140,Day 105 percent retry. Show a 35 percent increase in two ways.,planned,
 math-grade-7,u06-3,,case,Unchanged total after a claimed division,Reserve exit 105. Repair the right side for three groups of x plus 2.5 totaling 28.5.,planned,
+math-grade-7,u06-4,,term,inequality,"review of math-grade-6 s07 [inequality], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,yes
+math-grade-7,u06-4,,term,solution set,"review of math-grade-6 s07 [solution set], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,yes
+math-grade-7,u06-4,,term,greater than,"review of math-grade-6 s07 [greater than], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,no
+math-grade-7,u06-4,,term,less than,"review of math-grade-6 s07 [less than], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,no
+math-grade-7,u06-4,,term,at least,"review of math-grade-6 s07 [at least], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,yes
+math-grade-7,u06-4,,term,at most,"review of math-grade-6 s07 [at most], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,yes
+math-grade-7,u06-4,,term,infinitely many,"review of math-grade-6 s07 [infinitely many], planned only. Day 106. Supply the comparison, show the endpoint decision and extend past all marked values.",planned,no
+math-grade-7,u06-4,,term,ray,review of math-grade-4 u09-1 [ray]. Day 106. One endpoint and one direction. Use a separate mark for membership.,planned,no
+math-grade-7,u06-4,,term,endpoint,review of math-grade-4 u09-1 [endpoint]. Day 106. One endpoint and one direction. Use a separate mark for membership.,planned,no
+math-grade-7,u06-4,,model,number-line,"review of math-grade-7 u05-1 [number-line], planned only. Days 106 and 107. Use a fresh signed scale and compare balances as time increases.",planned,
+math-grade-7,u06-4,,term,integer,"review of math-grade-7 u05-1 [integer], planned only. Days 106 and 107. Use a fresh signed scale and compare balances as time increases.",planned,no
+math-grade-7,u06-4,,term,order,"review of math-grade-7 u05-1 [order], planned only. Days 106 and 107. Use a fresh signed scale and compare balances as time increases.",planned,no
+math-grade-7,u06-4,,term,opposite,"review of math-grade-7 u05-1 [opposite], planned only. Days 106 and 107. Use a fresh signed scale and compare balances as time increases.",planned,no
+math-grade-7,u06-4,,case,Theater ledger,"review of math-grade-7 u05-1 [Theater ledger], planned only. Days 106 and 107. Use a fresh signed scale and compare balances as time increases.",planned,
+math-grade-7,u06-4,,term,long division,"review of math-grade-7 u05-4 [long division], planned only. Days 107 to 110. Compare the direction with the sign and restore the dividend.",planned,no
+math-grade-7,u06-4,,term,quotient,"review of math-grade-7 u05-4 [quotient], planned only. Days 107 to 110. Compare the direction with the sign and restore the dividend.",planned,no
+math-grade-7,u06-4,,term,sign,"review of math-grade-7 u05-4 [sign], planned only. Days 107 to 110. Compare the direction with the sign and restore the dividend.",planned,no
+math-grade-7,u06-4,,term,signed rate,"review of math-grade-7 u05-4 [signed rate], planned only. Days 107 to 110. Compare the direction with the sign and restore the dividend.",planned,no
+math-grade-7,u06-4,,routine,Check the missing factor,"review of math-grade-7 u05-4 [Check the missing factor], planned only. Days 107 to 110. Compare the direction with the sign and restore the dividend.",planned,
+math-grade-7,u06-4,,term,scale,"review of math-grade-7 u01-2 [scale], planned only. Day 109. Use a new length and units per centimeter.",planned,no
+math-grade-7,u06-4,,term,actual length,"review of math-grade-7 u01-2 [actual length], planned only. Day 109. Use a new length and units per centimeter.",planned,no
+math-grade-7,u06-4,,case,School hall with a corner missing,"review of math-grade-7 u01-2 [School hall with a corner missing], planned only. Day 109. Use a new length and units per centimeter.",planned,
+math-grade-7,u06-4,,routine,Warm-up and repair,"review of math-grade-7 u05-6 [Warm-up and repair], planned only. Days 106 to 110. Return the previous paper privately before the unmarked retrieval.",planned,
+math-grade-7,u06-4,,routine,Partner turns,"review of math-grade-7 u05-5 [Partner turns], planned only. Days 106 to 109. Exchange one explanation each.",planned,
+math-grade-7,u06-4,,model,equation-balance,"review of math-grade-7 u06-2 [equation-balance], planned only. Day 106. Reconstruct equal operations for the previous exit. Use tests for the new comparisons.",planned,
+math-grade-7,u06-4,,routine,Annotate both sides,"review of math-grade-7 u06-2 [Annotate both sides], planned only. Day 106. Reconstruct equal operations for the previous exit. Use tests for the new comparisons.",planned,
+math-grade-7,u06-4,,term,coefficient,"review of math-grade-7 u06-2 [coefficient], planned only. Day 106. Reconstruct equal operations for the previous exit. Use tests for the new comparisons.",planned,no
+math-grade-7,u06-4,,term,solution,"review of math-grade-7 u06-2 [solution], planned only. Day 106. Reconstruct equal operations for the previous exit. Use tests for the new comparisons.",planned,no
+math-grade-7,u06-4,,term,substitute,"review of math-grade-7 u06-2 [substitute], planned only. Day 106. Reconstruct equal operations for the previous exit. Use tests for the new comparisons.",planned,no
+math-grade-7,u06-4,,term,variable,"review of math-grade-7 u06-1 [variable], planned only. Day 110. Separate the starting bonus from points earned per visit.",planned,no
+math-grade-7,u06-4,,term,fixed amount,"review of math-grade-7 u06-1 [fixed amount], planned only. Day 110. Separate the starting bonus from points earned per visit.",planned,no
+math-grade-7,u06-4,,term,repeated amount,"review of math-grade-7 u06-1 [repeated amount], planned only. Day 110. Separate the starting bonus from points earned per visit.",planned,no
+math-grade-7,u06-4,,term,fee,"review of math-grade-7 u04-4 [fee], planned only. Day 110. Separate the flat charge from the charge per unit.",planned,no
+math-grade-7,u06-4,,case,Unchanged total after a claimed division,"review of math-grade-7 u06-3 [Unchanged total after a claimed division], planned only. Day 106. Return and repair only.",planned,
+math-grade-7,u06-4,,term,boundary,Day 106. In these comparisons the two sides agree at this value.,planned,yes
+math-grade-7,u06-4,,term,strict inequality,Day 106. Equality is excluded.,planned,yes
+math-grade-7,u06-4,,term,inclusive inequality,Day 106. Equality is allowed.,planned,yes
+math-grade-7,u06-4,,term,open endpoint,Day 106. A hollow circle leaves the boundary out.,planned,yes
+math-grade-7,u06-4,,term,closed endpoint,Day 106. A filled point includes the boundary.,planned,yes
+math-grade-7,u06-4,,term,reverse the inequality,Day 107. Multiplying or dividing by a negative changes which side is greater.,planned,yes
+math-grade-7,u06-4,,notation,≤ and ≥,Day 106. Read less than or equal to and greater than or equal to.,planned,
+math-grade-7,u06-4,,notation,Open and solid points with rays,Day 106. Record equality and direction separately.,planned,
+math-grade-7,u06-4,,routine,Locate equality and test both sides,Day 107. Use inputs on either side in the original comparison and decide membership at equality.,planned,
+math-grade-7,u06-4,,routine,Separate the ray from possible counts,Days 106 to 110. Mark admissible whole values only after finding the real solutions.,planned,
+math-grade-7,u06-4,,case,Comparison and mixed returns on days 106 to 110,"Compare four and six to the open limit, alternate signed fractions and eighths, check both equation forms and restore 42.",planned,
+math-grade-7,u06-4,,case,Three points above two,"Day 106. Plot 2.5, 3 and 4 before extending the ray.",planned,
+math-grade-7,u06-4,,case,Minimum strip length,Day 106. Compare three lengths around thirteen.,planned,
+math-grade-7,u06-4,,case,Round bonus and sevenfold product,Day 106. Test the score from nine and distinguish two endpoints at nine.,planned,
+math-grade-7,u06-4,,case,Chair limit,Reserve exit 106. Fewer than 28 chairs.,planned,
+math-grade-7,u06-4,,case,Negative double below ten,Day 107. Compare outputs at negative six and negative four.,planned,
+math-grade-7,u06-4,,case,Penalty score at fourteen,Day 107. Compare eight and ten penalties around nine.,planned,
+math-grade-7,u06-4,,case,Disputed right ray,Reserve exit 107. Negative four times the input plus seven above nineteen.,planned,
+math-grade-7,u06-4,,case,Two given rays and decreasing product,"Day 108. Match endpoints 12 and 11, then compare outputs 86 and 72. Compare two signed multiples.",planned,
+math-grade-7,u06-4,,case,Negative half with offset,Reserve exit 108. Negative half times the input plus two below five.,planned,
+math-grade-7,u06-4,,case,Open limit at eight,Day 109. Check equality in the strict comparison.,planned,
+math-grade-7,u06-4,,case,Rehearsal scenes and point blocks,Day 109. Eight is a maximum for scenes and a minimum for blocks.,planned,
+math-grade-7,u06-4,,case,Two item caps with matching counts,Reserve exit 109. Three per item and five outside with limits 24 and 23.,planned,
+math-grade-7,u06-4,,case,Visit bonus and complete packet contrast,Day 110. Earn 13 per visit after 17. Reject 3.5 as a complete count.,planned,
+math-grade-7,u06-4,,case,Strict packet budget,Reserve I1 on day 110. Eight plus 2.50 per packet below 27.,planned,
+math-grade-7,u06-4,,case,Reel with a strict remainder,Reserve I2 on day 110. Start at fifteen meters and remove 1.5 per cut. Leave more than six.,planned,
+math-grade-7,u06-4,,case,Largest inclusive packet order,Reserve exit 110. Eleven plus 1.75 per packet with a cap of thirty.,planned,
+math-grade-7,u06-5,,term,equivalent,"review of math-grade-6 s06 [equivalent], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,no
+math-grade-7,u06-5,,term,distributive property,"review of math-grade-6 s06 [distributive property], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,no
+math-grade-7,u06-5,,term,term,"review of math-grade-6 s06 [term], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,no
+math-grade-7,u06-5,,term,like terms,"review of math-grade-6 s06 [like terms], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,yes
+math-grade-7,u06-5,,term,expand,"review of math-grade-6 s06 [expand], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,yes
+math-grade-7,u06-5,,term,factor,"review of math-grade-6 s06 [factor], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,yes
+math-grade-7,u06-5,,term,expression,"review of math-grade-6 s06 [expression], planned only. Days 111 and 112. Supply grouped expressions, identify their parts and connect a product to the sum.",planned,no
+math-grade-7,u06-5,,term,common factor,"review of math-grade-6 s07 [common factor], planned only. Day 111. Find the largest whole factor dividing both coefficients.",planned,no
+math-grade-7,u06-5,,term,greatest common factor,"review of math-grade-6 s07 [greatest common factor], planned only. Day 111. Find the largest whole factor dividing both coefficients.",planned,no
+math-grade-7,u06-5,,model,area-model,"review of math-grade-7 u03-2 [area-model], planned only. Days 111 to 113. Draw only positive regions and remove labels before withdrawal.",planned,
+math-grade-7,u06-5,,model,number-line,"review of math-grade-7 u05-1 [number-line], planned only. Day 111. Mark whole points during the count repair. Cancel each signed term separately.",planned,
+math-grade-7,u06-5,,term,additive inverse,"review of math-grade-7 u05-1 [additive inverse], planned only. Day 111. Mark whole points during the count repair. Cancel each signed term separately.",planned,no
+math-grade-7,u06-5,,term,difference,"review of math-grade-7 u05-2 [difference], planned only. Days 111 and 113. Turn subtraction into addition of the opposite.",planned,no
+math-grade-7,u06-5,,term,negative times negative,"review of math-grade-7 u05-3 [negative times negative], planned only. Days 111 and 114. Use cancellation to verify the new signs.",planned,no
+math-grade-7,u06-5,,routine,Distribute over a zero sum,"review of math-grade-7 u05-3 [Distribute over a zero sum], planned only. Days 111 and 114. Use cancellation to verify the new signs.",planned,
+math-grade-7,u06-5,,term,sign,"review of math-grade-7 u05-4 [sign], planned only. Day 114. Check both signed factors in the opening.",planned,no
+math-grade-7,u06-5,,term,product,"review of math-grade-7 u05-4 [product], planned only. Day 114. Check both signed factors in the opening.",planned,no
+math-grade-7,u06-5,,routine,Warm-up and repair,"review of math-grade-7 u05-5 [Warm-up and repair], planned only. Days 111 to 114. Return the last slip and plan one minute each for paired reasoning.",planned,
+math-grade-7,u06-5,,routine,Partner turns,"review of math-grade-7 u05-5 [Partner turns], planned only. Days 111 to 114. Return the last slip and plan one minute each for paired reasoning.",planned,
+math-grade-7,u06-5,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Day 111. Label the starting length before and after halving.",planned,
+math-grade-7,u06-5,,term,base,"review of math-grade-7 u04-2 [base], planned only. Day 111. Label the starting length before and after halving.",planned,no
+math-grade-7,u06-5,,term,percent increase,"review of math-grade-7 u04-2 [percent increase], planned only. Day 111. Label the starting length before and after halving.",planned,no
+math-grade-7,u06-5,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Day 111. Label the starting length before and after halving.",planned,no
+math-grade-7,u06-5,,routine,Test every row,"review of math-grade-7 u02-1 [Test every row], planned only. Day 112. Compare the rates of both rows and identify the unit output.",planned,
+math-grade-7,u06-5,,term,constant of proportionality,"review of math-grade-7 u02-1 [constant of proportionality], planned only. Day 112. Compare the rates of both rows and identify the unit output.",planned,no
+math-grade-7,u06-5,,term,unit rate,"review of math-grade-7 u02-1 [unit rate], planned only. Day 112. Compare the rates of both rows and identify the unit output.",planned,no
+math-grade-7,u06-5,,term,equation,"review of math-grade-7 u02-2 [equation], planned only. Day 112. Record the constant rate as a multiplier.",planned,no
+math-grade-7,u06-5,,term,constant term,"review of math-grade-7 u06-1 [constant term], planned only. Days 111 to 114. Keep units of one separate from copies of the variable.",planned,no
+math-grade-7,u06-5,,term,coefficient,"review of math-grade-7 u06-2 [coefficient], planned only. Days 112 to 114. Identify the signed multiplier. Use a fresh uncut sheet on day 114.",planned,no
+math-grade-7,u06-5,,term,rational coefficient,"review of math-grade-7 u06-2 [rational coefficient], planned only. Days 112 to 114. Identify the signed multiplier. Use a fresh uncut sheet on day 114.",planned,no
+math-grade-7,u06-5,,routine,Sort expressions by value for every input,"review of math-grade-7 u06-2 [Sort expressions by value for every input], planned only. Days 112 to 114. Identify the signed multiplier. Use a fresh uncut sheet on day 114.",planned,
+math-grade-7,u06-5,,material,Uncut expression-sort slips,"review of math-grade-7 u06-2 [Uncut expression-sort slips], planned only. Days 112 to 114. Identify the signed multiplier. Use a fresh uncut sheet on day 114.",planned,
+math-grade-7,u06-5,,term,linear expression,Day 111. In this section a multiple of one variable plus a constant.,planned,yes
+math-grade-7,u06-5,,term,combine like terms,Day 112. Add the signed coefficients of copies of the same variable. Collect constants separately.,planned,yes
+math-grade-7,u06-5,,routine,Cancel the entire group,Day 111. Pair each term with its opposite before moving terms.,planned,
+math-grade-7,u06-5,,routine,Label the common factor,Days 112 and 113. Distinguish copies of the variable from units of one.,planned,
+math-grade-7,u06-5,,case,Returns for signs and rates on days 111 to 114,"Use four rows, factors of twelve and eighteen, a table of outputs seven and fourteen, a signed difference and a decimal product.",planned,
+math-grade-7,u06-5,,case,Opposite of a group with a negative constant,Day 111. Contrast 3x plus five with the missed opposite. Include the decimal group and seven eighths cancellation.,planned,
+math-grade-7,u06-5,,case,Design growth and a halved base,Day 111. Compare 35 percent of 80 with the same share of 40. Complete the signed factor of negative 1.2 separately.,planned,
+math-grade-7,u06-5,,case,Opposite in a difference of binomials,Reserve exit 111. Five x minus four less the group two x minus seven.,planned,
+math-grade-7,u06-5,,case,Three halves and two partial areas,Day 112. Expand from widths 8x and six. Recover widths from areas 14x and 21 separately.,planned,
+math-grade-7,u06-5,,case,Undivided constant in four equal rows,Day 112. Restore eight from four times two.,planned,
+math-grade-7,u06-5,,case,Missing widths and signed factors,"Day 112. Complete the negative five fourths expansion, the factor nine halves and the factor negative seven.",planned,
+math-grade-7,u06-5,,case,Shared x and rational totals,Day 112. Compare decimal coefficients by distribution and recover the constant negative thirteen.,planned,
+math-grade-7,u06-5,,case,Three fifths return trip,Reserve exit 112. Expand and restore the original factor from 6x minus nine.,planned,
+math-grade-7,u06-5,,case,Unlike units at zero,Day 113. Test two x plus three at zero.,planned,
+math-grade-7,u06-5,,case,Four signed terms and two missing coefficients,Day 113. Obtain 1.2x plus 22 and recover 0.8 and 2.5 in two incomplete identities.,planned,
+math-grade-7,u06-5,,case,Decimal expression table,Reserve exit 113. Supply signed totals for the two decimal pairs.,planned,
+math-grade-7,u06-5,,case,Parenthesis moved past five,Day 114. Sort the eight x claims and trace five across the closing parenthesis in the thirteen x pair.,planned,
+math-grade-7,u06-5,,case,Negative distributed after nine,Reserve exit 114. Diagnose the product of negative two with negative four.,planned,
+math-grade-7,u06-6,,term,radius,"review of math-grade-7 u03-1 [radius], planned only. Day 115. Mark a new radius and recover the full circumference.",planned,no
+math-grade-7,u06-6,,term,diameter,"review of math-grade-7 u03-1 [diameter], planned only. Day 115. Mark a new radius and recover the full circumference.",planned,no
+math-grade-7,u06-6,,term,circumference,"review of math-grade-7 u03-1 [circumference], planned only. Day 115. Mark a new radius and recover the full circumference.",planned,no
+math-grade-7,u06-6,,term,pi,"review of math-grade-7 u03-1 [pi], planned only. Day 115. Mark a new radius and recover the full circumference.",planned,no
+math-grade-7,u06-6,,case,Whole rims and a quarter disk,"review of math-grade-7 u03-1 [Whole rims and a quarter disk], planned only. Day 115. Mark a new radius and recover the full circumference.",planned,
+math-grade-7,u06-6,,routine,Bracket the original,"review of math-grade-7 u04-2 [Bracket the original], planned only. Days 115 to 118. Label each amount that a rate acts on.",planned,
+math-grade-7,u06-6,,term,original amount,"review of math-grade-7 u04-2 [original amount], planned only. Days 115 to 118. Label each amount that a rate acts on.",planned,no
+math-grade-7,u06-6,,term,percent increase,"review of math-grade-7 u04-2 [percent increase], planned only. Days 115 to 118. Label each amount that a rate acts on.",planned,no
+math-grade-7,u06-6,,term,percent decrease,"review of math-grade-7 u04-2 [percent decrease], planned only. Days 115 to 118. Label each amount that a rate acts on.",planned,no
+math-grade-7,u06-6,,term,decimal multiplier,"review of math-grade-7 u04-2 [decimal multiplier], planned only. Days 115 to 118. Label each amount that a rate acts on.",planned,no
+math-grade-7,u06-6,,term,base,"review of math-grade-7 u04-2 [base], planned only. Days 115 to 118. Label each amount that a rate acts on.",planned,no
+math-grade-7,u06-6,,routine,Audit successive changes,"review of math-grade-7 u04-4 [Audit successive changes], planned only. Day 116. Compare two starting bases for the later increase.",planned,
+math-grade-7,u06-6,,term,long division,"review of math-grade-7 u05-4 [long division], planned only. Days 117 and 118. Verify a decimal and restore a signed product.",planned,no
+math-grade-7,u06-6,,term,sign,"review of math-grade-7 u05-4 [sign], planned only. Days 117 and 118. Verify a decimal and restore a signed product.",planned,no
+math-grade-7,u06-6,,routine,Check the missing factor,"review of math-grade-7 u05-4 [Check the missing factor], planned only. Days 117 and 118. Verify a decimal and restore a signed product.",planned,
+math-grade-7,u06-6,,routine,Warm-up and repair,"review of math-grade-7 u05-5 [Warm-up and repair], planned only. Days 115 to 118. Retrieve before feedback and name the change on each side.",planned,
+math-grade-7,u06-6,,routine,Partner turns,"review of math-grade-7 u05-5 [Partner turns], planned only. Days 115 to 118. Retrieve before feedback and name the change on each side.",planned,
+math-grade-7,u06-6,,term,inverse operation,"review of math-grade-7 u05-5 [inverse operation], planned only. Days 115 to 118. Retrieve before feedback and name the change on each side.",planned,no
+math-grade-7,u06-6,,routine,Private component repair and change record,"review of math-grade-7 u05-6 [Private component repair and change record], planned only. Day 118. Use the individual priority and verify one repair.",planned,
+math-grade-7,u06-6,,model,tape-diagram,"review of math-grade-7 u06-1 [tape-diagram], planned only. Day 118. Rebuild repeated groups or mark a percent base.",planned,
+math-grade-7,u06-6,,term,variable,"review of math-grade-7 u06-1 [variable], planned only. Day 118. Rebuild repeated groups or mark a percent base.",planned,no
+math-grade-7,u06-6,,term,two-step equation,"review of math-grade-7 u06-1 [two-step equation], planned only. Day 118. Rebuild repeated groups or mark a percent base.",planned,no
+math-grade-7,u06-6,,term,fixed amount,"review of math-grade-7 u06-1 [fixed amount], planned only. Day 118. Rebuild repeated groups or mark a percent base.",planned,no
+math-grade-7,u06-6,,term,repeated amount,"review of math-grade-7 u06-1 [repeated amount], planned only. Day 118. Rebuild repeated groups or mark a percent base.",planned,no
+math-grade-7,u06-6,,model,equation-balance,"review of math-grade-7 u06-2 [equation-balance], planned only. Day 118. Sketch a positive balance for a matched removal and use algebra for signed steps.",planned,
+math-grade-7,u06-6,,routine,Annotate both sides,"review of math-grade-7 u06-2 [Annotate both sides], planned only. Day 118. Sketch a positive balance for a matched removal and use algebra for signed steps.",planned,
+math-grade-7,u06-6,,term,rational coefficient,"review of math-grade-7 u06-2 [rational coefficient], planned only. Day 118. Sketch a positive balance for a matched removal and use algebra for signed steps.",planned,no
+math-grade-7,u06-6,,term,equivalent equations,"review of math-grade-7 u06-2 [equivalent equations], planned only. Day 118. Sketch a positive balance for a matched removal and use algebra for signed steps.",planned,no
+math-grade-7,u06-6,,routine,Line up arithmetic with algebra,"review of math-grade-7 u06-3 [Line up arithmetic with algebra], planned only. Days 117 and 118. Compare steps independently before returning earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,Three groups and the extra two,"review of math-grade-7 u06-3 [Three groups and the extra two], planned only. Days 117 and 118. Compare steps independently before returning earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,Clay pieces with three loose grams,"review of math-grade-7 u06-3 [Clay pieces with three loose grams], planned only. Days 117 and 118. Compare steps independently before returning earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,Positive eight divided by negative two,"review of math-grade-7 u06-3 [Positive eight divided by negative two], planned only. Days 117 and 118. Compare steps independently before returning earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,A fifth attached to the original strip,"review of math-grade-7 u06-3 [A fifth attached to the original strip], planned only. Days 117 and 118. Compare steps independently before returning earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,term,equivalent,"review of math-grade-6 s06 [equivalent], planned only. Days 115 and 116. Restore the full expression by distributing to each term.",planned,no
+math-grade-7,u06-6,,term,distributive property,"review of math-grade-6 s06 [distributive property], planned only. Days 115 and 116. Restore the full expression by distributing to each term.",planned,no
+math-grade-7,u06-6,,term,expand,"review of math-grade-6 s06 [expand], planned only. Days 115 and 116. Restore the full expression by distributing to each term.",planned,no
+math-grade-7,u06-6,,term,factor,"review of math-grade-6 s06 [factor], planned only. Days 115 and 116. Restore the full expression by distributing to each term.",planned,no
+math-grade-7,u06-6,,term,like terms,"review of math-grade-6 s06 [like terms], planned only. Days 115 and 116. Restore the full expression by distributing to each term.",planned,no
+math-grade-7,u06-6,,case,Circle and mixed openings on days 115 to 118,"Use radius four, a gain on ninety, eighths, both equation forms and a product of 108.",planned,
+math-grade-7,u06-6,,case,Missing terms and two equivalences,Day 115. Restore negative five and negative nine then justify collecting and subtraction.,planned,
+math-grade-7,u06-6,,case,Two missing factors in signed products,Day 115. Recover seven and the group negative four x minus six.,planned,
+math-grade-7,u06-6,,case,Increase before or after credit,Reserve R1 on days 115 and 116. Compare a twelve percent increase and four dollar credit in two orders.,planned,
+math-grade-7,u06-6,,case,Negative decimal product restored,Reserve exit 115. Verify a factorization of negative 1.5x plus 4.5.,planned,
+math-grade-7,u06-6,,case,Two tags and their double,"Day 116. Add, subtract and double charges of 0.6p and 0.3p. Recover eight in a different tag and combine three prices.",planned,
+math-grade-7,u06-6,,case,Two bases for the second rise,Day 116. Contrast successive and shared bases for ten and twenty percent on fifty.,planned,
+math-grade-7,u06-6,,case,Single markdown by two methods,Reserve exit 116. Find the remaining proportion after a fifteen percent reduction.,planned,
+math-grade-7,u06-6,,case,Falling tank to fifteen liters,Reserve N1 on day 117. Recover elapsed minutes from 46.5 liters losing 2.25 per minute.,planned,
+math-grade-7,u06-6,,case,Two negative six solutions,Reserve N2 on day 117. Verify both forms and align arithmetic for the fractional group.,planned,
+math-grade-7,u06-6,,case,Four independent rational transformations,"Reserve N3 on day 117. Keep the decimal sum, difference in thirds, fractional factorization and negative expansion together.",planned,
+math-grade-7,u06-6,,case,Cloth and repeated edging,Day 118. Remove 1.1 meters per kit from seven equal shares of 84.,planned,
+math-grade-7,u06-6,,case,Matched subtraction before signed division,Day 118. Restore 67 with negative seven.,planned,
+math-grade-7,u06-6,,case,Score floor with seven per penalty,Day 118. Compare seven and eight penalties against a floor of eighteen.,planned,
+math-grade-7,u06-6,,case,Two growing lengths with trimming,Day 118. Verify two copies with a forty percent gain and two losses of three.,planned,
+math-grade-7,u06-6,,case,Price target becomes a cap,Reserve exit 118. Compare a total of 45 to the strict cap with a quarter added.,planned,
+math-grade-7,u06-5,,case,Strict packet budget,"review of math-grade-7 u06-4 [Strict packet budget], planned only. Day 111. Return the papers privately. Revise the saved models and repair the count separately.",planned,
+math-grade-7,u06-5,,case,Reel with a strict remainder,"review of math-grade-7 u06-4 [Reel with a strict remainder], planned only. Day 111. Return the papers privately. Revise the saved models and repair the count separately.",planned,
+math-grade-7,u06-5,,case,Largest inclusive packet order,"review of math-grade-7 u06-4 [Largest inclusive packet order], planned only. Day 111. Return the papers privately. Revise the saved models and repair the count separately.",planned,
+math-grade-7,u06-6,,case,Strict packet budget,"review of math-grade-7 u06-4 [Strict packet budget], planned only. Day 117. Read the frozen scores only.",planned,
+math-grade-7,u06-6,,case,Reel with a strict remainder,"review of math-grade-7 u06-4 [Reel with a strict remainder], planned only. Day 117. Read the frozen scores only.",planned,
+math-grade-7,u06-6,,model,number-line,"review of math-grade-7 u06-4 [number-line], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,term,boundary,"review of math-grade-7 u06-4 [boundary], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,no
+math-grade-7,u06-6,,term,inequality,"review of math-grade-7 u06-4 [inequality], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,no
+math-grade-7,u06-6,,term,solution set,"review of math-grade-7 u06-4 [solution set], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,no
+math-grade-7,u06-6,,term,reverse the inequality,"review of math-grade-7 u06-4 [reverse the inequality], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,no
+math-grade-7,u06-6,,routine,Locate equality and test both sides,"review of math-grade-7 u06-4 [Locate equality and test both sides], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,routine,Separate the ray from possible counts,"review of math-grade-7 u06-4 [Separate the ray from possible counts], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,case,Negative double below ten,"review of math-grade-7 u06-4 [Negative double below ten], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,case,Open limit at eight,"review of math-grade-7 u06-4 [Open limit at eight], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,case,Three points above two,"review of math-grade-7 u06-4 [Three points above two], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,case,Visit bonus and complete packet contrast,"review of math-grade-7 u06-4 [Visit bonus and complete packet contrast], planned only. Day 118. Use the matching contrast for the constraint route only.",planned,
+math-grade-7,u06-6,,term,linear expression,"review of math-grade-7 u06-5 [linear expression], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,no
+math-grade-7,u06-6,,term,combine like terms,"review of math-grade-7 u06-5 [combine like terms], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,no
+math-grade-7,u06-6,,routine,Cancel the entire group,"review of math-grade-7 u06-5 [Cancel the entire group], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,routine,Label the common factor,"review of math-grade-7 u06-5 [Label the common factor], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,Opposite of a group with a negative constant,"review of math-grade-7 u06-5 [Opposite of a group with a negative constant], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,Undivided constant in four equal rows,"review of math-grade-7 u06-5 [Undivided constant in four equal rows], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
+math-grade-7,u06-6,,case,Unlike units at zero,"review of math-grade-7 u06-5 [Unlike units at zero], planned only. Days 115 to 118. Reuse familiar operations. Keep earlier contrasts for repair only.",planned,
