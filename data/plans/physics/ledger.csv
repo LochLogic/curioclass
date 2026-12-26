@@ -405,9 +405,9 @@ physics,u03-3,,case,solar longitude comparison with a reference ephemeris or a s
 physics,u03-3,,case,imposed heading reversal on a twelve-division circular route,"day 42, invented for practice",planned,
 physics,u03-3,,case,scout calibration beside the dated arrival explanation,"days 43 and 44, invented calibration retained for 1e",planned,
 physics,u03-3,,case,E41 and E42: clockwise relay dial and courier breaks near a companion star and loose panel,"exits only, invented for practice",planned,
-physics,u03-3,,case,E43 and E44: ring fragment by a beacon and altitude against signed offset,"exits only, invented for practice",planned,
+physics,u03-3,,case,E43 and E44: ring fragment by a beacon and rival signed offsets against tracking,"exits only, invented for practice",planned,
 physics,u03-3,,case,"planetary survey, charged dust, detector, planet A and planet B with two circular logs and interrupted route","day 45 assessment only, invented for practice",planned,
-physics,u03-3,,case,"E46: contracting point pair, separating like charges, beacon clock and temporary tug","day 46 priority attempts only, invented for practice",planned,
+physics,u03-3,,case,"E46: priority retries on point pairs, fields, focus, laws, period, coefficient, tug, mutual pulls and rival buoy charts","day 46 priority attempts only, invented for practice",planned,
 physics,u03-3,,case,cart energy points and two Earth-block configurations,"day 46 readiness only, invented for practice",planned,
 physics,u03-3,,text,Testing a spacecraft forecast,"days 41 to 43, original, to make",planned,
 physics,u03-3,,text,Encounter and collision routes,"day 42 exit only, supplied boundary conditions",planned,
@@ -784,7 +784,7 @@ physics,u07-1,,term,electric field: the space around a charged thing where it ca
 physics,u07-1,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53,planned,no
 physics,u07-1,,model,"light-ray and cause-effect sketches extended to transmission, absorption and outcome",review of science-grade-6 u01-1 day 1,planned,
 physics,u07-1,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u05-6 day 126,planned,
-physics,u07-1,,case,indoor radio reception beside a sunlight damage passage,"93 anchor, invented room only",planned,
+physics,u07-1,,case,indoor radio beside a sunlight passage or paired sunlight detectors,"93 anchor, invented room and alternate detector log for practice",planned,
 physics,u07-1,,text,"Ultraviolet (UV) Radiation, first paragraph on effects on the body","93, unit field 10, keep separate from tanning assessment",planned,
 physics,u07-1,,term,ultraviolet: radiation beyond violet at higher frequencies than visible light,93,planned,yes
 physics,u07-1,,term,UVA and UVB: two bands of ultraviolet radiation,93,planned,yes
@@ -799,7 +799,7 @@ physics,u07-1,,term,differences among cells from changes in the sequence of DNA,
 physics,u07-1,,case,matched cultures used only for the two private readiness decisions,"review of physics u06-3, planned only",planned,
 physics,u07-1,,routine,sort sequence changes separately from claims about every cell,94,planned,
 physics,u07-1,,case,"ATCG and ATGG strips, changed and unchanged exposed lines",94,planned,
-physics,u07-1,,case,E94 mixed culture results and a separate cover with redirected and absorbed portions,withheld,planned,
+physics,u07-1,,case,"E94 mixed culture results under a cover with redirected, transmitted and absorbed portions",withheld,planned,
 physics,u07-1,,term,"peak: the highest part, trough: the lowest part, rest position: before a disturbance",review of science-grade-4 u03-1 day 42,planned,no
 physics,u07-1,,term,amplitude: the distance from rest to a top,review of science-grade-8 u02-2 day 33,planned,no
 physics,u07-1,,term,"wavelength: the distance from one top to the next, read from a distance graph",review of science-grade-8 u02-2 day 34,planned,no
@@ -821,7 +821,7 @@ physics,u07-1,,term,resonance: large response to a drive near the natural freque
 physics,u07-1,,term,coherent waves here keep a stable timing relationship,96,planned,yes
 physics,u07-1,,model,field alignment predicts bright and dark regions for two openings,96,planned,
 physics,u07-1,,investigation,compare existing screen and response patterns on position and frequency axes,96,planned,
-physics,u07-1,,case,E96 further widening and a shift above peak drive,"withheld, 0.20, 0.85 and 0.20 mm",planned,
+physics,u07-1,,case,E96 narrower slit and a shift above peak drive,"withheld, invented for practice, 12 degrees and partial curve at 0.20 and 0.85 mm",planned,
 physics,u07-1,,term,photocathode as the surface releasing electrons in an evacuated tube,"review of physics u06-2, planned only",planned,no
 physics,u07-1,,term,photoelectric effect as release of electrons under suitable illumination,"review of physics u06-2, planned only",planned,no
 physics,u07-1,,term,threshold frequency as the lower cutoff for electron release here,"review of physics u06-2, planned only",planned,no
@@ -885,7 +885,7 @@ physics,u07-3,,term,counterclaim as a competing explanation worth answering,"rev
 physics,u07-3,,case,new emitting surface with incident light and escaping electrons,"review of physics u06-2, planned only",planned,
 physics,u07-3,,model,consensus diagram linking signal reception and possible ultraviolet effects through distinct interactions,103,planned,
 physics,u07-3,,routine,write a private causal cue on the draft and preserve both versions,"review of physics u06-3, planned only",planned,
-physics,u07-3,,case,indoor reception and sunlight revisited in a limited argument with a quiet receiver framing,103,planned,
+physics,u07-3,,case,indoor reception and sunlight revisited in a limited argument with a quiet detector alternative,103,planned,
 physics,u07-3,,case,E103 optical monitor caption promising safety at any intensity,withheld,planned,
 physics,u07-3,,case,fresh echo and receiver traces with the input and output distinguished,"review of physics u06-3, planned only",planned,
 physics,u07-3,,text,two annotated accounts of reception in one tested room with different generalizations,104,planned,
@@ -894,7 +894,7 @@ physics,u07-3,,case,E104 coating absorption attributed to an author's position,w
 physics,u07-3,,text,"Microwave Ovens, Microwave Ovens and Health extract",105 item 2 only,planned,
 physics,u07-3,,text,"The Risks of Tanning, Skin Cancer extract",105 item 2 only,planned,
 physics,u07-3,,case,"item 1 inspection instrument with linked fields, pulse, opening, receiver and photocathode records","105 withheld, 430 and 760 trillion cycles per second",planned,
-physics,u07-3,,case,item 2 technician inference and sealed absorber repeats beside two published claims,105 withheld,planned,
+physics,u07-3,,case,item 2 technician inference and sealed absorber repeats beside two published claims on either route,"105 withheld, detector alternative uses the wave overview and solar cell primer with an invented tissue sensor",planned,
 physics,u07-3,,routine,return a private priority and attempt a new case on the chosen criterion,"review of physics u06-3, planned only",planned,
 physics,u07-3,,case,"R106 station with diffraction, 510 and 810 trillion cycles per second and equal-power timed warming",withheld main attempt,planned,
 physics,u07-3,,case,R106 equal 6 mm peak and trough continue after cancellation,withheld pulse alternative,planned,
@@ -1015,7 +1015,7 @@ physics,u08-2,,case,three helium-4 nuclei forming carbon-12 on the individual dr
 physics,u08-2,,routine,check total nucleons separately from the number of outlines,Day 118. Unit 8 evidence and modeling.,planned,
 physics,u08-2,,text,microphone signal explanation as a model for causal writing,review of physics u06-3. planned only,planned,
 physics,u08-2,,case,fresh microphone drawing with a missing causal link,Day 119. Unit 8 evidence and modeling.,planned,
-physics,u08-2,,routine,stagger group hearings within revision and retain one dated four-form communication for later scoring,Day 119. Unit 8 evidence and modeling.,planned,
+physics,u08-2,,routine,hear six seated groups after individual revision and retain one dated four-form communication for later scoring,Day 119. Unit 8 evidence and modeling.,planned,
 physics,u08-2,,case,E119 late massive star ejecting magnesium and a neon-20 plus helium-4 panel,Day 119. Withhold for the named check.,planned,
 physics,u08-3,,term,a planet’s orbit around one star,review of physics u03-2. planned only,planned,no
 physics,u08-3,,term,relation between frequency and energy per photon,review of physics u07-2. planned only,planned,no
@@ -1294,7 +1294,7 @@ physics,u10-1,,case,"paper beds with a cut, a missing strip and an incomplete vo
 physics,u10-1,,case,E147 shell fragments in mud with a filled channel,Invented for practice. Exit only.,planned,
 physics,u10-1,,case,new cliff transport and separate rock and plate process sketches,Day 148. Invented for practice.,planned,
 physics,u10-1,,case,E148 river grains and offshore sinking sediment beside a meteorite,Invented for practice. Exit only.,planned,
-physics,u10-1,,case,960 through 120 parent series at nine-million-year intervals,Day 149. Invented for practice.,planned,
+physics,u10-1,,case,960 through 120 parent series at nine-million-year intervals and a separate one-sixteenth reverse row,Day 149. Invented for practice.,planned,
 physics,u10-1,,case,E149 West basalt range and Ridge fragments within that range,"Exit only. Lunar sample reports for sites 11 and 16, aliases on slip.",planned,
 physics,u10-1,,case,equal volumes of unequal mass and a hotter disk region with fewer solids,Day 150. Separate practice examples.,planned,
 physics,u10-1,,case,"E150 metal-rich inner planet, small moon and large icy planet",Invented for practice. Exit only.,planned,
@@ -1337,7 +1337,7 @@ physics,u10-2,,case,E152 flow cooling between pits L and T with an undated dense
 physics,u10-2,,case,"two reports, limited search area, moved fragments and a confirmed early crust grain",Day 153. Invented for practice.,planned,
 physics,u10-2,,case,E153 Oak and Pine on pale and dark grains after heating,Invented for practice. Exit only.,planned,
 physics,u10-2,,case,"item 1 ancient components, zircon and younger rocks, composition cards and Martian plains with separate cut rims",Day 154. Invented for practice. Assessment only.,planned,
-physics,u10-2,,case,item 2 closed mineral with twelve-million-year half-life and anomalous older mineral,Day 154. Invented for practice. Assessment only.,planned,
+physics,u10-2,,case,item 2 paired closed mineral clocks at one eighth and one sixteenth with an anomalous older mineral,Day 154. Invented for practice. Assessment only.,planned,
 physics,u10-2,,case,new belt exception and private revision of an age claim,Day 155. Invented for practice.,planned,
 physics,u10-2,,case,"parallel vein, two metal-rich fragments, 352 to 22 parents or east and west cooling order",Day 155. Invented for practice. Withhold for individual retry.,planned,
 physics,u10-2,,case,"E155 original asteroid crust, impact melt and cutting crater",Day 155. Invented for practice. Fresh exit only.,planned,
