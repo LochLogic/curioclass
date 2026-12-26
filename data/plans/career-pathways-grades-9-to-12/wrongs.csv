@@ -1000,3 +1000,7 @@ s02-P28-2,Use the current rule without identifying a year or record.,,,A,The dat
 s02-P29-1,Show only the date on a clean copy.,,,F,The date cannot show the effect of feedback.
 s02-P29-2,I will copy it neatly without checking the comment.,,,F,Appearance does not address the marked problem.
 s02-P29-3,The highest wage replaces every goal.,,,B,Pay alone ignores the stated purpose.
+s02-X102,I’ll attend winter orientation before enrolling in Computing.,,,F,"The sequence works, but the line lacks a dated job comparison figure and its link to the decision."
+s02-P24-3,"Nobody, because the poll is for all riders.",,,F,"Look for evening riders, who received no invitation even though the poll targets both groups."
+s02-P26-3,Two red and two blue entries pass.,,,F,Flag the second red 4. Only one distinct red label and two distinct blue labels appear. Red falls short of two.
+s02-P28-3,Keep pressing Tab between Zoom and Fit.,,,F,"Require Tab from Fit to Zoom, then Shift plus Tab from Zoom to Close. Accept extra loops followed by that escape."

@@ -554,7 +554,7 @@ s02-Q255 / Second field / reading-84. By what percent did the fee fall?
 
 Day 22 / s02-X101 / Curio Class, 2026, invented for practice / use the 2026 source and at least three accurate figures covering both roles and opposing considerations. For instance, $27.70 against $19.30 pays more but the planner faces 43 projected openings against 71. Also accept a supported training disadvantage.
 
-Day 29 / s02-X102 / Curio Class, 2026, invented for practice / place orientation before the named course, changing the date if necessary. Accept replacing the course with a documented route whose requirements are satisfied.
+Day 29 / s02-X102 / Curio Class, 2026, invented for practice / Place winter orientation before enrollment in the named course, adjusting dates as needed, or document an alternative route whose requirements are met. In either case, require an accurate dated figure from the job comparison and an explanation of how it supports the revised step.
 
 Day 23 / s02-X103 / Second field / order-001 / Limit the trend to recorded months or obtain May. Blank need not mean zero. Credit equivalent supported actions under the printed conditions.
 

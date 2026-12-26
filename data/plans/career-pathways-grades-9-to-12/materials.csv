@@ -63,12 +63,12 @@ block 1 turn 5,18,18 19 20 21 39 40 41,private folder,student,"Selected field br
 block 1 turn 6,19,19 20 21 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Tick the brief or replacement strip per turn. Attach turn log to swaps. Keep written feedback.",yes 21 40
 block 1 revision,20,20 21 41,private folder,student,revision.md with marked originals.,yes 21
 block 1 insert,21,21,private folder,student,Fresh selected questions and separate covered short key.,no
-block 2 comparison,22,22 23 24 25 26 27 28 29 30 31 39 40 41,private folder,student,"Selected compare sheet, wage record and map. Return written cue before revision.",yes 30 40
+block 2 comparison,22,22 23 24 25 26 27 28 29 30 31 39 40 41,private folder,student,"Selected compare sheet, wage record and map. Return written cue before revision. For a Judicial Systems leave-out replace B with the assistant to the budget aide from route-63 before copying. Keep both jobs and label the replacement forecast invented.",yes 30 40
 block 2 turn 1,23,23 24 25 26 27 28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 30 40
 block 2 turn 2,24,24 25 26 27 28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 30 40
 block 2 turn 3,25,25 26 27 28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 30 40
 block 2 turn 4,26,26 27 28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 30 40
-block 2 turn 5,27,27 28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 30 40
+block 2 turn 5,27,27 28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback. For Environmental Protection draw the six readings as labeled bars grouped by reach from zero in units, with the limit at 61.",yes 30 40
 block 2 turn 6,28,28 29 30 39 40 41,private folder,student,"Selected field brief, job card, plan, skills and trial. Use deeper or route with turn log for a swap. Keep written feedback.",yes 30 40
 block 2 revision,29,29 30 41,private folder,student,courses/career-pathways-grades-9-to-12/u02-1/revision.md with marked originals.,yes 30
 block 2 insert,30,30,private folder,student,Fresh selected questions and separate covered short key.,no
@@ -89,7 +89,7 @@ retry slip,14,14,private folder,student,Readiness retry with Unit 1 studio and m
 group rounds,41,41,private folder,student,Three covered repair rounds.,no
 teaching strip,14,14 15 23 24 32 33,private folder,student,Education trios. File results in field brief.,no
 field model,13,13 22 31,teacher cabinet,room,Withdraw model and picture prompts after use.,no
-metric ruler,16,16 17,field folder,student,One per architecture or interiors student. Supply a metric ruler or a paper copy with millimeters verified against 10 cm at actual size. Keep for scale orders and home use.,no
-ecology draw kit,17,17,teacher cabinet,room,"Two opaque containers and two distinguishable sets of six numbered slips. Supply two opaque folded paper pockets and twelve prepared labels for home or paper use. Mark each set 1 to 6, one red and one blue.",no
-ecology exit lists,17,17,covered exit,student,"Print both independently shuffled lists on each ecology order-055, one for shaded and one for open plots, each numbered 1 to 12 once. Supply the same covered order at home. Reveal only at the exit.",no
+metric ruler,16,16 17 25 26,field folder,student,One per architecture or interiors student. Supply a metric ruler or a paper copy with millimeters verified against 10 cm at actual size. Keep for scale orders and home use.,no
+ecology draw kit,17,17 26,teacher cabinet,room,"Two opaque containers and two distinguishable sets of six numbered slips. Supply two opaque folded paper pockets and twelve prepared labels for home or paper use. Mark each set 1 to 6, one red and one blue.",no
+ecology exit lists,17,17 26,covered exit,student,"Print both independently shuffled lists on each ecology order-055, one for shaded and one for open plots, each numbered 1 to 12 once. Supply the same covered order at home. Reveal only at the exit.",no
 block 2 revision,28,28 29,private folder,student,Draft on the existing turn and plan lines. Return a written cue on the problem and measure before the full revision.,no
