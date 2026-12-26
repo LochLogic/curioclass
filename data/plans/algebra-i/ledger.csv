@@ -1506,3 +1506,181 @@ algebra-i,u06-6,,case,Repair square borders and later multipliers,Day 130. Borde
 algebra-i,u06-6,,case,Repair signs with a zero sum,Day 130. Pair products of negative three with opposite fives.,planned,
 algebra-i,u06-6,,case,Repair opposite distances,Day 130. Mark both positions six units from zero.,planned,
 algebra-i,u06-6,,case,Repair unequal spacing,Day 130. Contrast gaps of one and three before forming differences.,planned,
+algebra-i,u07-1,,term,square root,"review of math-grade-8 s08 [square root]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,irrational number,"review of math-grade-8 s08 [irrational number]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,perfect square,"review of math-grade-8 s08 [perfect square]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,constraint,"review of algebra-i u02-1 [constraint]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,equation,"review of algebra-i u02-1 [equation]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,variable,"review of algebra-i u02-1 [variable]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,viable,"review of algebra-i u02-1 [viable]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,solution,"review of algebra-i u02-1 [solution]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,function,"review of algebra-i u04-1 [function]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,input,"review of algebra-i u04-1 [input]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,output,"review of algebra-i u04-1 [output]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,function notation,"review of algebra-i u04-1 [function notation]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,domain,"review of algebra-i u04-1 [domain]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,quadratic function,"review of algebra-i u06-1 [quadratic function]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,first difference,"review of algebra-i u06-1 [first difference]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,second difference,"review of algebra-i u06-1 [second difference]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,parabola,"review of algebra-i u06-2 [parabola]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,elapsed time,"review of algebra-i u06-2 [elapsed time]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,zero,"review of algebra-i u06-2 [zero]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,term,intersection,"review of algebra-i u02-4 [intersection]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,no
+algebra-i,u07-1,,case,Seven-second ball,"review of algebra-i u06-2 [Seven-second ball]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-1,,routine,Mark allowed inputs before heights,"review of algebra-i u06-2 [Mark allowed inputs before heights]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-1,,routine,Refine a graphical estimate,"review of algebra-i u02-4 [Refine a graphical estimate]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-1,,routine,Test the spacing before subtracting twice,"review of algebra-i u06-1 [Test the spacing before subtracting twice]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-1,,routine,Partner turns,"review of algebra-i u05-1 [Partner turns]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-2,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-3,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-4,,routine,Partner turns,review of algebra-i u05-1 [Partner turns]. planned only. Rebuild the square and check equality through the inverse move.,planned,
+algebra-i,u07-1,,model,coordinate-plane,"review of algebra-i u06-2 [coordinate-plane]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-1,,model,graph-of-function,"review of algebra-i u06-2 [graph-of-function]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-1,,model,function-table,"review of algebra-i u06-2 [function-table]. planned only. Supply the rule, trace the target and mark the allowed inputs.",planned,
+algebra-i,u07-2,,model,coordinate-plane,review of algebra-i u06-2 [coordinate-plane]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,model,graph-of-function,review of algebra-i u06-2 [graph-of-function]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,model,function-table,review of algebra-i u06-2 [function-table]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-3,,model,coordinate-plane,review of algebra-i u06-2 [coordinate-plane]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-3,,model,graph-of-function,review of algebra-i u06-2 [graph-of-function]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-3,,model,function-table,review of algebra-i u06-2 [function-table]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-1,,term,quadratic equation,Day 132. Collect terms on one side. The highest surviving power is two.,planned,yes
+algebra-i,u07-1,,routine,Fix the output and trace back,Follow a level to all meetings and down to the input axis.,planned,
+algebra-i,u07-2,,term,square root,review of math-grade-8 s08 [square root]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,real number,review of math-grade-8 s08 [real number]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,radical,review of math-grade-8 s08 [radical]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,principal square root,review of algebra-i u06-5 [principal square root]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,case,Shifted square and two signs,review of algebra-i u02-3 [Shifted square and two signs]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,routine,Separate zero before division,review of algebra-i u02-2 [Separate zero before division]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-3,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-2,,routine,Compare candidates with physical limits,review of algebra-i u02-3 [Compare candidates with physical limits]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,model,number-line,review of algebra-i u02-6 [number-line]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,model,equation-balance,review of algebra-i u02-2 [equation-balance]. planned only. Check proposed roots and distinguish inputs from full points.,planned,
+algebra-i,u07-2,,term,factor,review of algebra-i u06-4 [factor]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,factored form,review of algebra-i u06-4 [factored form]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,zero,review of algebra-i u06-4 [zero]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,horizontal intercept,review of algebra-i u06-4 [horizontal intercept]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,ordered pair,review of algebra-i u06-4 [ordered pair]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,substitution,review of algebra-i u06-4 [substitution]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,point of intersection,review of algebra-i u02-4 [point of intersection]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,viable,review of algebra-i u02-1 [viable]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,root,An input satisfying the equation.,planned,yes
+algebra-i,u07-2,,term,no real solution,No real input makes the equality true.,planned,yes
+algebra-i,u07-2,,term,zero product property,A real product is zero exactly when at least one factor is zero.,planned,yes
+algebra-i,u07-2,,term,repeated root,One input sets both copies of a repeated factor to zero.,planned,yes
+algebra-i,u07-2,,notation,±,Read both branches and merge identical results at zero.,planned,
+algebra-i,u07-2,,routine,Subtract the target before reading intercepts,Restore the old height for original intersections.,planned,
+algebra-i,u07-2,,model,Target and difference graphs,Match inputs across two vertical scales on day 135.,planned,
+algebra-i,u07-3,,term,linear equation in one variable,review of math-grade-8 u05-1 [linear equation in one variable]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,distributive property,review of math-grade-8 u05-1 [distributive property]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,expand,review of math-grade-8 u05-1 [expand]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,sum,review of math-grade-7 u05-1 [sum]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,model,area-model,review of math-grade-5 u07-2 day 99 [area-model]. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-4,,model,area-model,review of math-grade-5 u07-2 day 99 [area-model]. Rebuild the square and check equality through the inverse move.,planned,
+algebra-i,u07-3,,model,Signed product array,review of algebra-i u06-3 [Signed product array]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-3,,routine,Trace all four pairings,review of algebra-i u06-3 [Trace all four pairings]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-3,,case,Two cuts at five and nine,review of algebra-i u06-3 [Two cuts at five and nine]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-3,,term,product,review of algebra-i u06-3 [product]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,coefficient,review of algebra-i u06-3 [coefficient]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,factor,review of algebra-i u06-3 [factor]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,binomial,review of algebra-i u06-3 [binomial]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,factored form,review of algebra-i u06-3 [factored form]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,standard form,review of algebra-i u06-3 [standard form]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,zero,review of algebra-i u06-4 [zero]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,vertex,review of algebra-i u06-4 [vertex]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,axis of symmetry,review of algebra-i u06-4 [axis of symmetry]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,term,maximum,review of algebra-i u06-4 [maximum]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,no
+algebra-i,u07-3,,routine,Mirror across the midpoint,review of algebra-i u06-4 [Mirror across the midpoint]. planned only. Reverse the expansion and verify the coefficients before testing roots.,planned,
+algebra-i,u07-3,,term,monic,The leading coefficient is one.,planned,yes
+algebra-i,u07-3,,term,nonmonic,The leading coefficient differs from one.,planned,yes
+algebra-i,u07-3,,term,leading coefficient,The multiplier of the highest power after collecting terms.,planned,yes
+algebra-i,u07-3,,term,difference of squares,One square minus another can be written as a product of a sum and a difference.,planned,yes
+algebra-i,u07-3,,term,conjugate factors,The same two terms joined by addition in one factor and subtraction in the other.,planned,yes
+algebra-i,u07-3,,routine,Check the product and the sum,Compare corner and combined strips.,planned,
+algebra-i,u07-3,,routine,Check weighted cross products,Include both leading multipliers.,planned,
+algebra-i,u07-4,,term,perfect square,review of math-grade-8 s08 [perfect square]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,term,square root,review of math-grade-8 s08 [square root]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,term,radical,review of math-grade-8 s08 [radical]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,model,equation-balance,review of algebra-i u02-2 [equation-balance]. planned only. Rebuild the square and check equality through the inverse move.,planned,
+algebra-i,u07-4,,model,Paired operation arrows,review of algebra-i u02-2 [Paired operation arrows]. planned only. Rebuild the square and check equality through the inverse move.,planned,
+algebra-i,u07-4,,term,equivalent equations,review of algebra-i u02-2 [equivalent equations]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,term,coefficient,review of algebra-i u02-2 [coefficient]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,term,binomial,review of algebra-i u06-3 [binomial]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,term,expand,review of algebra-i u06-3 [expand]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,routine,Reverse the proposed step,review of algebra-i u02-2 [Reverse the proposed step]. planned only. Rebuild the square and check equality through the inverse move.,planned,
+algebra-i,u07-4,,routine,Private correction and fresh retry,review of algebra-i u06-6 [Private correction and fresh retry]. planned only. Rebuild the square and check equality through the inverse move.,planned,
+algebra-i,u07-4,,term,perfect-square trinomial,Three terms equal the square of a binomial.,planned,yes
+algebra-i,u07-4,,term,completing the square,Add the square of half the linear coefficient after making the quadratic monic. Keep equal sides balanced.,planned,yes
+algebra-i,u07-4,,term,normalize,Divide both sides term by term by the nonzero leading coefficient.,planned,yes
+algebra-i,u07-4,,routine,"Halve, square and balance",Distinguish the added width from its square.,planned,
+algebra-i,u07-4,,model,Two equal strips and a corner,Link the area to a squared sum on day 141. Withdraw drawings on day 143.,planned,
+algebra-i,u07-1,,case,Principal nine and signed nines,Day 131. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,Ball from sixty-four feet,Day 131. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,Changing gaps from one to nine,Day 131. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,Border around a six-unit square,Day 131. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,Growing right triangle,Day 131. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,E131 widths for area ninety-six,Day 131. Reserve for the independent exit.,planned,
+algebra-i,u07-1,,case,Output at negative five,Day 132. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,Area seventy-two condition,Day 132. Use only for instruction or retrieval.,planned,
+algebra-i,u07-1,,case,E132 level twelve,Day 132. Reserve for the independent exit.,planned,
+algebra-i,u07-2,,case,Signed six retrieval,Day 133. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,Selected level of thirty-three,Day 133. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,Distance from negative eight,Day 133. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,Three square targets,Day 133. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,E133 opposite targets at six,Day 133. Reserve for the independent exit.,planned,
+algebra-i,u07-2,,case,Two sides of negative twelve,"Day 134. Subtract seventeen, then divide by three.",planned,
+algebra-i,u07-2,,case,Zero beside forty-two,Day 134. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,Twin factors at eleven,Day 134. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,E134 product with constants four and negative twelve,Day 134. Reserve for the independent exit.,planned,
+algebra-i,u07-2,,case,Threshold at negative nine,Day 135. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,Thirty seconds of a moving mark,Day 135. Use only for instruction or retrieval.,planned,
+algebra-i,u07-2,,case,E135 square display,Day 135. Reserve for the independent exit.,planned,
+algebra-i,u07-3,,case,Five from twenty-three and four products,Day 136. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Unknown strip beside eleven,Day 136. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Opposite signs with product negative eighteen,Day 136. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,E136 four regions for thirty-six,Day 136. Reserve for the independent exit.,planned,
+algebra-i,u07-3,,case,Signed expansion with eleven,Day 137. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Alternating factor claims,Day 137. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,E137 negative forty-five,Day 137. Reserve for the independent exit.,planned,
+algebra-i,u07-3,,case,Equal factors from seventeen,Day 138. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Conjugates around thirty,Day 138. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Scaled conjugate audit,Day 138. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,E138 sixteen squares minus eighty-one,Day 138. Reserve for the independent exit.,planned,
+algebra-i,u07-3,,case,Zero from a single factor,Day 139. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Five on the product side,Day 139. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Line against an expanded square,Day 139. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,E139 product thirty-five,Day 139. Reserve for the independent exit.,planned,
+algebra-i,u07-3,,case,Reading a turn from heights,Day 140. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,Drawn jump with unequal factors,Day 140. Use only for instruction or retrieval.,planned,
+algebra-i,u07-3,,case,E140 half and negative three,Day 140. Reserve for the independent exit.,planned,
+algebra-i,u07-4,,case,Two equal factors with negative seven,Day 141. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,Split a strip of fourteen,Day 141. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,E141 square with middle eighteen,Day 141. Reserve for the independent exit.,planned,
+algebra-i,u07-4,,case,Equal additions to twelve,Day 142. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,Odd and fractional corners,Day 142. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,First private repair pair,Day 143. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,Fractional line audit,Day 143. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,E143 three halves,Day 143. Reserve for the independent exit.,planned,
+algebra-i,u07-4,,case,Second private repair pair,Day 144. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,Reassemble divided equations,Day 144. Use only for instruction or retrieval.,planned,
+algebra-i,u07-4,,case,E144 normalize to seven,Day 144. Reserve for the independent exit.,planned,
+algebra-i,u07-3,,case,M1 scaled squares,"Day 142. Structure, product, expansion and zeros.",planned,
+algebra-i,u07-3,,case,M2 three real solution sets,"Day 142. Inspection, offsets and impossibility.",planned,
+algebra-i,u07-3,,case,M3 nonmonic zeros with proof,Day 142. Check both inputs and justify completeness.,planned,
+algebra-i,u07-3,,case,Item 2c product seventy,Day 156. Withhold the factorization and zeros.,planned,
+algebra-i,u07-4,,case,Item 1 numeric and general squares,Day 156. Numerical work alongside the full derivation.,planned,
+algebra-i,u07-2,,term,inspection,review of math-grade-8 u05-3 [inspection]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,solution set,review of algebra-i u02-6 [solution set]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,one solution,review of algebra-i u04-6 [one solution]. planned only. Check proposed roots and distinguish inputs from full points.,planned,no
+algebra-i,u07-2,,term,two solutions,Day 133. Opposite nonzero offsets give two distinct inputs.,planned,no
+algebra-i,u07-3,,term,zero of a function,review of algebra-i u06-4 [zero]. planned only. Day 138. An input giving output zero.,planned,no
+algebra-i,u07-4,,term,reversible move,review of math-grade-8 u05-1 [reversible move]. planned only. Rebuild the square and check equality through the inverse move.,planned,no
+algebra-i,u07-4,,term,exact,Keep fractions and radicals without rounding.,planned,no
+algebra-i,u07-2,,case,Negative seven square bound,Day 134. Contrast a negative output with real squares.,planned,
+algebra-i,u07-2,,case,Factor sign at eight,Check the input that makes z + 8 vanish.,planned,
+algebra-i,u07-3,,case,Factor sign at eight,Day 138. Use the pair of factors with constants eight and negative six in a sign repair.,planned,
+algebra-i,u07-4,,case,Corner width sixteen,Day 141. Split a strip of width sixteen into widths of eight.,planned,
+algebra-i,u07-4,,case,Signed square at eighteen,Day 143. Both signs produce 324.,planned,
+algebra-i,u07-4,,case,Private check of a divisor,Day 144. Undo division by eleven.,planned,
+algebra-i,u07-4,,case,Missing constant after division,Day 144. Divide the entire equality by two and check each term.,planned,
+algebra-i,u07-4,,case,Five private retries,"Days 143 and 144. Use one unseen variant per opening, matching the private cue.",planned,
