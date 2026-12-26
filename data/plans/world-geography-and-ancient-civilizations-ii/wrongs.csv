@@ -106,3 +106,116 @@ s01-P11-5,Everyone must make pots.,,,C,Connect a local condition to possible wor
 s01-P11-6,The gardens prove why people moved.,,,J,Connect movement to a land change without claiming certainty.
 s01-P11-7,The peak includes all earlier work.,,,L,Use a production clue and a correct time relationship.
 s01-P11-8,The roadside must be the workshop.,,,E,Use a companion clue for the assigned inference.
+s02-X12,Ancestors decide language and faith.,,,P,Plausible spread | Limit on founding claim
+s02-X12,One army began the religion.,,,A,Plausible spread | Limit on founding claim
+s02-X13,All Hindus worship identically.,,,I,Both texts and four connected ideas | Diversity
+s02-X13,Duty means the result of an action.,,,S,Both texts and four connected ideas | Diversity
+s02-X13,Scripture records every household’s behavior.,,,T,Both texts and four connected ideas | Diversity
+s02-X14,Both lists must match.,,,B,Two levels | Mechanism over time
+s02-X14,One order created every boundary overnight.,,,J,Two levels | Mechanism over time
+s02-X15,The ban ended exclusion everywhere.,,,C,Legal change | Challenge to continuing exclusion
+s02-X16,Every need must disappear.,,,D,Four connected truths | Two practices with roles
+s02-X16,An order can force awakening.,,,K,Four connected truths | Two practices with roles
+s02-X16,Everyone must accept this account.,,,X,Four connected truths | Two practices with roles
+s02-X17,There was no conquest.,,,Q,Claimed change | Plausible continuity
+s02-X18,Everyone obeyed.,,,E,Relative usefulness | Wording and context supporting limit
+s02-X18,A ruler’s view tells us nothing.,,,L,Relative usefulness | Wording and context supporting limit
+s02-X19,The later story settles the route.,,,F,Limits of memory for both claims | Independent travel test
+s02-X19,Everyone they met converted.,,,M,Limits of memory for both claims | Independent travel test
+s02-X20,Ashoka ruled the Guptas.,,,G,Buddhist sculpture and detail | Sanskrit literature and detail
+s02-X20,The same king must have commissioned both.,,,N,Buddhist sculpture and detail | Sanskrit literature and detail
+s02-X21,Both have six tens.,,,V,"Both place values | Distinguish mathematical, astronomical and medical work"
+s02-X21,Aryabhata invented all three.,,,H,"Both place values | Distinguish mathematical, astronomical and medical work"
+s02-X22,All had Gupta royal patrons.,,,N,"Structures, carving, painting and metalwork | Chronology and donor evidence"
+s02-X22,One king invented them all.,,,R,"Structures, carving, painting and metalwork | Chronology and donor evidence"
+s02-X23,I like this explanation.,,,O,Source-based claim | Alternative with limit
+s02-X23,Every household received relief.,,,E,Source-based claim | Alternative with limit
+s02-E1,One founder created Hinduism.,,,A,Development A | Sacred texts T | Principles S | Diversity and attribution I
+s02-E1,The texts report every household.,,,T,Development A | Sacred texts T | Principles S | Diversity and attribution I
+s02-E1,Karma means release.,,,S,Development A | Sacred texts T | Principles S | Diversity and attribution I
+s02-E1,Every Hindu understands the divine identically.,,,I,Development A | Sacred texts T | Principles S | Diversity and attribution I
+s02-E2,Four categories describe all local life.,,,B,"Distinction B | Development J | Harm, change, continuity and resistance C"
+s02-E2,One decree created every group.,,,J,"Distinction B | Development J | Harm, change, continuity and resistance C"
+s02-E2,The law ended exclusion.,,,C,"Distinction B | Development J | Harm, change, continuity and resistance C"
+s02-E3,All ordinary needs must stop.,,,D,Truths D | Linked practices K | Setting W | Attribution X
+s02-E3,Force brings awakening.,,,K,Truths D | Linked practices K | Setting W | Attribution X
+s02-E3,He taught at the Gupta court.,,,W,Truths D | Linked practices K | Setting W | Attribution X
+s02-E3,This must describe every person.,,,X,Truths D | Linked practices K | Setting W | Attribution X
+s02-E4,Ashoka was Gupta.,,,G,Order and culture G | Harm and response Q | Backing and regions F | Three evidence types F | Conversion M
+s02-E4,His remorse means nobody suffered.,,,Q,Order and culture G | Harm and response Q | Backing and regions F | Three evidence types F | Conversion M
+s02-E4,The chronicle verifies every route.,,,F,Order and culture G | Harm and response Q | Backing and regions F | Three evidence types F | Conversion M
+s02-E4,Travel proves everyone converted.,,,M,Order and culture G | Harm and response Q | Backing and regions F | Three evidence types F | Conversion M
+s02-E5,Bias makes it useless.,,,L,Both inquiries L | Five details used E | Limit and corroboration U
+s02-E5,The carvers alone chose the policy.,,,E,Both inquiries L | Five details used E | Limit and corroboration U
+s02-E5,Every traveler had water because the ruler said so.,,,U,Both inquiries L | Five details used E | Limit and corroboration U
+s02-E6a,Aryabhata invented all five.,,,H,Fields and feature H | Numeral and position V
+s02-E6a,Write 32 because the empty place adds nothing.,,,V,Fields and feature H | Numeral and position V
+s02-E6b,One Gupta king made both at once.,,,R,Date comparison R
+s02-P12-1,B tells us how each person worshiped.,,,P,Use the assigned source details and explain the link.
+s02-P13-1,Both texts tell what everyone actually did.,,,T,Use the assigned source details and explain the link.
+s02-P14-1,All boundaries started together.,,,J,Use the assigned source details and explain the link.
+s02-P15-1,The law ended every barrier.,,,C,Use the assigned source details and explain the link.
+s02-P16-1,An order produces understanding.,,,K,Use the assigned source details and explain the link.
+s02-P17-1,He never used force.,,,Q,Use the assigned source details and explain the link.
+s02-P18-1,A ruler’s order is worthless.,,,L,Use the assigned source details and explain the link.
+s02-P19-1,Boarding proves conversion.,,,M,Use the assigned source details and explain the link.
+s02-P20-1,Ashoka must have made Gupta sculpture.,,,G,Use the assigned source details and explain the link.
+s02-P21-1,Aryabhata compiled all three.,,,H,Use the assigned source details and explain the link.
+s02-P22-1,One period proves one patron.,,,N,Use the assigned source details and explain the link.
+s02-P23-1,My preference proves it.,,,O,Use the assigned source details and explain the link.
+s02-P25-1,That author founded the religion.,,,A,Unscored. Use a detail to justify a distinction.
+s02-P25-2,The categories tell the entire story.,,,B,Unscored. Use a detail to justify a distinction.
+s02-P25-3,Force brings awakening.,,,K,Unscored. Use a detail to justify a distinction.
+s02-P25-4,Gupta rulers sent Ashoka.,,,G,Unscored. Use a detail to justify a distinction.
+s02-P25-5,The promise proves everyone received grain.,,,U,Unscored. Use a detail to justify a distinction.
+s02-P25-6,The same ruler invented both.,,,R,Unscored. Use a detail to justify a distinction.
+s02-X25,I prefer my answer.,,,O,One specific clue linked to a decision. Unscored.
+s02-P12-2,All people believe what rulers command.,,,E,Unscored. Accept an equivalent supported connection.
+s02-P12-3,One voice describes everyone.,,,I,Unscored. Accept an equivalent supported connection.
+s02-P12-4,Sacred texts identify ancestry.,,,P,Unscored. Accept an equivalent supported connection.
+s02-P13-2,It fixes worship.,,,P,Unscored. Accept an equivalent supported connection.
+s02-P13-3,An act is the same as release.,,,S,Unscored. Accept an equivalent supported connection.
+s02-P13-4,A sacred text documents every action.,,,T,Unscored. Accept an equivalent supported connection.
+s02-P14-2,Every place changed at once.,,,J,Unscored. Accept an equivalent supported connection.
+s02-P14-3,A list of categories explains every marriage.,,,B,Unscored. Accept an equivalent supported connection.
+s02-P14-4,A classification records actual neighbors.,,,B,Unscored. Accept an equivalent supported connection.
+s02-P15-2,Each generation began with one decree.,,,J,Unscored. Accept an equivalent supported connection.
+s02-P15-3,The law made organizing unnecessary.,,,C,Unscored. Accept an equivalent supported connection.
+s02-P15-4,Nobody needed to organize.,,,C,Unscored. Accept an equivalent supported connection.
+s02-P16-2,Legal protection guarantees access.,,,C,Unscored. Accept an equivalent supported connection.
+s02-P16-3,A king can order insight.,,,K,Unscored. Accept an equivalent supported connection.
+s02-P16-4,The aim is to stop every feeling.,,,D,Unscored. Accept an equivalent supported connection.
+s02-P17-2,Every ordinary need.,,,D,Unscored. Accept an equivalent supported connection.
+s02-P17-3,Nobody was harmed.,,,Q,Unscored. Accept an equivalent supported connection.
+s02-P17-4,His later message means there was no fighting.,,,Q,Unscored. Accept an equivalent supported connection.
+s02-P18-2,The claim proves universal protection.,,,E,Unscored. Accept an equivalent supported connection.
+s02-P18-3,The order shows that they always obeyed.,,,E,Unscored. Accept an equivalent supported connection.
+s02-P18-4,The ruler’s purpose makes the order useless.,,,L,Unscored. Accept an equivalent supported connection.
+s02-P19-2,Both prove journeys.,,,F,Unscored. Accept an equivalent supported connection.
+s02-P19-3,Draw a verified route to every region.,,,F,Unscored. Accept an equivalent supported connection.
+s02-P19-4,Every marked place converted.,,,M,Unscored. Accept an equivalent supported connection.
+s02-P20-2,Every visitor converted everyone.,,,M,Unscored. Accept an equivalent supported connection.
+s02-P20-3,One creator made everything at once.,,,R,Unscored. Accept an equivalent supported connection.
+s02-P20-4,Period proves patron.,,,N,Unscored. Accept an equivalent supported connection.
+s02-P21-2,The values stay equal.,,,V,Unscored. Accept an equivalent supported connection.
+s02-P21-3,98 has the same value.,,,V,Unscored. Accept an equivalent supported connection.
+s02-P21-4,Medical compilers invented the rotation account.,,,H,Unscored. Accept an equivalent supported connection.
+s02-P22-2,Position does not matter.,,,V,Unscored. Accept an equivalent supported connection.
+s02-P22-3,The century names the donor.,,,N,Unscored. Accept an equivalent supported connection.
+s02-P22-4,One inventor made all metalwork.,,,R,Unscored. Accept an equivalent supported connection.
+s02-P23-2,My favorite is stronger evidence.,,,O,Unscored. Accept an equivalent supported connection.
+s02-P23-3,Modern law proves ancient compliance.,,,E,Unscored. Accept an equivalent supported connection.
+s02-P23-4,Personal preference proves the claim.,,,O,Unscored. Accept an equivalent supported connection.
+s02-P25-7,A copy proves that people complied.,,,E,Trace the copy back to its source.
+s02-P12-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P13-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P14-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P15-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P16-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P17-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P18-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P19-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P20-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P21-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P22-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
+s02-P23-5,My preference alone settles the answer.,,,O,"Unmarked retrieval. Check the clue, not wording."
