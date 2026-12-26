@@ -15,3 +15,4 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s01-X9,Set-up,1,,Face down with process cue. File before check.
 9,11,E9 claim repair,own,5,,Link one clue to the claim before transfer.
 10,11,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6,Groups,5,,Private return by component. Two conferences follow during repair.
+11,11,s01-X11,Exit ticket,5,M,Return feedback immediately at the desk. Each student retains the panel with the reflection.
