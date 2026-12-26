@@ -114,3 +114,57 @@ The named source lists and “source to check” notes are planning commitments.
 The planned silent routes, nongraphic accounts, private case choice, adult mediation and option of reasoned non-action protect participation. Preserve those choices in the materials. A rotating six at 45 seconds plus 30 seconds for changes fits five minutes. Fifteen pairs speaking concurrently for a minute each way fit two. A full individual round of 30 at 45 seconds needs 22.5 minutes before changes. The chief scheduling risks are the protected writing blocks and the evidence a single teacher can hear while circulating.
 
 The plans require prepared sources, glossed alternatives and response packets. The ten-minute preparation estimates cover distribution and copying only. Classroom writing speed, actual 12-point fit, the second class and the calendar for returning long work remain untested. No day, data row or read record was changed.
+
+## Fixes applied (2026-12-25)
+
+1. **Applied** (FIRM, unit plan). Changed Goal 2 and K to annual output per labor day. The earlier invented example counts workers.
+2. **Applied** (FIRM, section plan). Both routes save a common Kigali note and inquiry detail alongside the two 139 records without exposing depth choices.
+3. **Applied** (FIRM, section plan). Day 152 hears twenty in rounds and ten through timed evidence answers. Day 156 has separate rosters.
+4. **Applied** (FIRM, unit plan). Changed the question to output per person. Supplied 10 to 6 and 36,000 to 40,000 separately from worker shares.
+5. **Applied** (FIRM, section plan). Wrote compact act descriptions, attributed killing evidence and two depth versions. The proposed copy counts 370 and 376 words including survey labels.
+6. **Applied** (FIRM, unit plan). Replaced cue-copying choices with evidence judgments. Each judgment requires its cue. Congo requires both scales.
+7. **Applied** (FIRM, unit plan). Required eight complete 42-word printed cores with accessible enrichment and all required paired content.
+8. **Partly** (FIRM, section plan). Recovered independent drafting and revision, separated the fifth reading and budgeted 105 minutes including log prose. A slower unaided 800-word trial is still needed.
+9. **Applied** (FIRM, unit plan). Marked the grade 8 and 9 cycle planned only. Supply it before retrieval. Grade 6 supports comparison only.
+10. **Partly** (FIRM, section plan). Reduced quoted cues to 172 words before the nine-word strip direction. Final proof awaits actual reserved strip details and typesetting.
+11. **Applied** (FIRM, section plan). Moved four minutes to independent chart analysis and one to distribution. Preserved 4 + 2 + 2.
+12. **Applied** (FIRM, unit plan). E123 compares two assigned cases using unused findings. The detector now models practice only. Day 123 in days.csv and s09.md both require “Survey the 20th century science cases (Einstein to Jane Goodall) for what each changed”.
+13. **Applied** (FIRM, unit plan). E127 links export demand to conflict and cooperation at two scales with a conditional institution. Day 127 in days.csv and s09.md both require “Explain how competition for scarce resources brings both cooperation and conflict, between countries and within them”.
+14. **Applied** (FIRM, unit plan). Paired the attributed coalition strike with Mourad’s separate account. Require a service consequence without inferring allegiance. Day 129 in days.csv and s09.md both require “Explain the Arab uprisings, the wars in Syria and Yemen, ISIS, youth demographics, Kurdish autonomy and the Gulf states' challenges”.
+15. **Applied** (FIRM, section plan). Every 5a to 5i explanation must connect a marked detail to its mechanism.
+16. **Applied** (FIRM, unit plan). Added export processing, water pressure, both share declines, pandemic disruption and the limit on discharge attribution.
+17. **Applied** (FIRM, section plan). Ran the prior repair during optional reading and protected the three grid and ten comparison minutes.
+18. **Applied** (FIRM, section plan). Added separate state-duty and individual-conduct findings for application alongside the protection route.
+19. **Applied** (FIRM, section plan). Separated F and M origin records from the audit and protected thirteen minutes of independent application.
+20. **Partly** (FIRM, unit plan). Reserved two eight-minute supervised periods before 142 and 143. The responses study and closing claim stay intact. The lead must confirm those periods are available.
+21. **Applied** (FIRM, unit plan). Connected systematic killing to threatened community survival and intent toward a substantial part of the protected group.
+22. **Applied** (FIRM, section plan). Restored 32 independent search minutes and moved the 144 retry before launch.
+23. **Applied** (FIRM, section plan). Separated attribution and climate retrieval, kept reading time intact and used five comparison minutes for environmental repair.
+24. **Applied** (FIRM, section plan). Protected day 149 revision, 152 written feedback and 156 adaptation, including the full exchange.
+25. **Applied** (FIRM, section plan). Restored 10 decision, 25 action or non-action and 10 reflection minutes before the exit.
+26. **Applied** (FIRM, unit plan). P5 uses the revised day 154 capacity and risk reflection. Day 157 is an unscored follow-up.
+27. **Applied** (FIRM, unit plan). Reserved the agency notice for 154 and substituted map access options on 153.
+28. **Applied** (FIRM, unit plan). Added movement away from a goal and separated the direction of emissions from causal attribution.
+29. **Applied** (SOFT, unit plan). Specified independent feedback and reflection. Even the final ten speakers retain fifteen solo minutes.
+30. **Applied** (SOFT, section plan). Reserved supervised makeup with feedback, revision, four plus two delivery and matched audiences. Missing audiences stay pending.
+31. **Applied** (SOFT, section plan). Assigned alternative controlled-comparison and next-test corrections on day 124 by gap.
+32. **Applied** (SOFT, section plan). Staged early evidence notes and a five-minute cue circuit before the last three revision minutes.
+33. **Applied** (SOFT, section plan). Marked observation, inference, consent, scarcity, displacement and jurisdiction as review. Tariff and platform are planned only.
+34. **Applied** (SOFT, section plan). Split decay and fission, consolidated daily transfers and specified one labeled space per scored distinction.
+35. **Applied** (SOFT, section plan). Removed the demonstrated gap verdict and substituted competing explanations of a wage change.
+36. **Applied** (SOFT, section plan). Specified four hours or 150 minutes on consecutive evenings and flagged calendar shortfalls before grouping.
+37. **Applied** (SOFT, section plan). Day 141 sorts actions. Day 142 retains the revised chain. The new commission pairing tests the limit on inferring command.
+38. **Applied** (SOFT, unit plan). Separated the 2013 change and dispute from the UN account of formal disavowal in February 2014.
+39. **Applied** (SOFT, section plan). Labeled earlier cases planned only and distinguished reviewed terms from the new legal application.
+40. **Applied** (SOFT, section plan). Separated the corroboration, responsibility, justice, warning, origin, civilian, policy and recovery prompts and shapes.
+41. **Applied** (SOFT, section plan). Added individual act-to-purpose, pressure-to-choice and warning-to-consequence checks with fresh retries.
+42. **Applied** (SOFT, section plan). Removed the designation cue from the heading and kept the exact sequence and mixed verdict on the ticket.
+43. **Applied** (SOFT, section plan). Added the catalog error, dated editorial correction and listener misunderstanding while retaining full portfolio work.
+44. **Applied** (SOFT, section plan). Introduced interpretation and opportunity cost as review with a time-allocation application.
+45. **Applied** (SOFT, section plan). Separated compact row judgments from transfer explanations. Consolidated recommendation, audience and decision products. Kept follow-up private.
+46. **Applied** (SOFT, section plan). Shortened headings and questions. Table and prompts count 134 words plus two inclusive 150-word readings. Give the invented-case notice aloud.
+47. **Applied** (SOFT, unit plan). E151 now reconciles a night bus budget, cancellations and historical interpretation instead of repeating the mobile-service decision. Day 151 in days.csv and s11.md both require “Hand in the report, one product in two scored parts (history scores the argued recommendation)”.
+48. **Applied** (SOFT, section plan). Return E154 once sealed. Reopen on 156. Orientation takes two and inventory four plus one for E155.
+49. **Applied** (SOFT, section plan). Separated the audience retry from cycle retrieval. Added a parallel geographic barrier correction during the decision block.
+50. **Applied** (SOFT, section plan). Specified reserved Shape variants and keyed links by group, including the four day 157 strips.
+51. **Applied** (SOFT, section plan). Named the next supervised makeup and private hand-back. Separate missed tickets, full grids, retries and unseen work.
