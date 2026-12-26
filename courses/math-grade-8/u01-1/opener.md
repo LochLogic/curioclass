@@ -23,5 +23,7 @@ Give each student a folder, squared paper, notebook, pencil and tracing paper or
 - F  A rotation description needs no center. Use opposite ends as centers.
 - O  Clockwise and counterclockwise give the same quarter-turn image. Trace both arcs.
 - K  Changing sequence order never changes the image. Compare reversed moves.
+- J  Equal area guarantees congruence. Compare longest sides with a strip.
+- Q  A rigid move changes a segment's length. Overlay endpoints.
 - R  Polygon area is the sum of side lengths. Tile and count rows.
 - S  Reflection across the vertical axis changes the vertical sign. Join points on one row.
