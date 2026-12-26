@@ -322,3 +322,92 @@ physics,u02-3,,case,automated seed-sample carrier at a sorting rail,"day 29 asse
 physics,u02-3,,routine,identify four later applications and explain an evidence link from the retained record,"day 29, score once",planned,
 physics,u02-3,,routine,"group by mechanism, decision, testing or trace, revise and retry independently",day 30,planned,
 physics,u02-3,,case,"positive charges, turning compass, changed ball mass and moon without inward attraction","day 30 readiness only, invented for practice",planned,
+physics,u03-1,,routine,"question board with separate questions about forces, paths and trust",review of science-grade-8 u01-1 day 4,planned,
+physics,u03-1,,case,unequal skaters with a changed load,"review of physics u01-1 (skaters), planned only",planned,
+physics,u03-1,,model,force-diagram for each receiver of a distant pull,"review of physics u02-1 (force-diagram), planned only",planned,
+physics,u03-1,,model,system-model around an isolated pair,"review of physics u02-1 (system-model), planned only",planned,
+physics,u03-1,,model,data-graph comparing attraction with center distance,"review of physics u02-1 (data-graph), planned only",planned,
+physics,u03-1,,term,acceleration inferred from the turn in a velocity arrow,"review of physics u01-1 (acceleration), planned only",planned,no
+physics,u03-1,,term,Newton's second law applied to unequal masses under equal pulls,"review of physics u01-2 (Newton's second law), planned only",planned,no
+physics,u03-1,,term,"force arrow: starts on the thing pushed, points the way the push goes",review of science-grade-8 u01-1 day 2,planned,no
+physics,u03-1,,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25,planned,no
+physics,u03-1,,term,newton: the unit of force,review of science-grade-8 u01-2 day 8,planned,no
+physics,u03-1,,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72,planned,no
+physics,u03-1,,term,"charge: two kinds, same kinds repel and different kinds attract",review of science-grade-8 u03-3 day 63,planned,no
+physics,u03-1,,term,gravitational field: the space around a thing with mass where it pulls other things,review of science-grade-8 u03-5 day 71,planned,no
+physics,u03-1,,term,electric field: the space around a charged thing where it can push or pull other charged things,review of science-grade-8 u03-4 day 64,planned,no
+physics,u03-1,,term,"magnetic field: the space around a magnet where it can push or pull another magnet, or pull iron and steel",review of science-grade-8 u03-2 day 53,planned,no
+physics,u03-1,,term,electric attraction and separation energy for comparable substances,"review of chemistry s02 (electric force), planned only",planned,no
+physics,u03-1,,model,earth-sun-moon with the path and direction of pull marked separately,"review of chemistry s09 (earth-sun-moon), planned only",planned,
+physics,u03-1,,model,"computational-model with a starting location, movement rule and next mark","review of chemistry s10 (computational-model), planned only",planned,
+physics,u03-1,,model,"field-model: three fields in one table, magnets, charged things, Earth and a book",review of science-grade-8 u03-6 day 74,planned,
+physics,u03-1,,case,charged pads at different gaps,review of science-grade-8 u03-6 day 74,planned,
+physics,u03-1,,case,dated Galileo route and aim-point inset,"day 31, unit field 10 mission history, source to check",planned,
+physics,u03-1,,case,"compass shift, stationary spheres and moon coasting beside a turning track","day 32, invented for practice",planned,
+physics,u03-1,,case,"loaded lifts, floats, balance, winch and vacuum rail","days 33 and 34, invented for practice",planned,
+physics,u03-1,,case,fixed source with a second test mass and separate charge map,"day 35, invented for practice",planned,
+physics,u03-1,,case,E31 and E32: outbound probe and relay by alternative moons,"withheld exits, invented for practice with a separate dated observation on E31",planned,
+physics,u03-1,,case,"E33 to E35: rock instrument proposals, sorting chamber switch and two near and far field maps","withheld exits, invented for practice",planned,
+physics,u03-1,,term,gravitational force: the pull between masses,day 33,planned,yes
+physics,u03-1,,term,center separation: the distance between the two centers,day 33,planned,yes
+physics,u03-1,,term,inverse square: the quantity scales as one divided by the square of distance,"days 33 and 35, fixed sources",planned,yes
+physics,u03-1,,term,magnitude: the size of a quantity without its direction,day 33,planned,yes
+physics,u03-1,,term,point charge: a charge treated as located at one point,day 34,planned,yes
+physics,u03-1,,term,coulomb: the unit of electric charge,day 34,planned,yes
+physics,u03-1,,term,Coulomb's law: the electric force size for two stationary point charges in vacuum scales with the absolute charge product divided by squared separation,day 34,planned,yes
+physics,u03-1,,term,field strength: force magnitude per unit test mass or per unit test charge magnitude,days 34 and 35,planned,yes
+physics,u03-1,,notation,"F = GMm/r² and F = ke times the absolute charge product divided by r², with SI units and directions separate",days 33 to 35,planned,
+physics,u03-1,,model,quantitative field-model with strength and direction at each point,day 35,planned,
+physics,u03-1,,routine,"read symbols, estimate size, substitute and check against a graph or a reverse calculation",days 33 and 34,planned,
+physics,u03-1,,investigation,compare fixed-pair force records by multiplying each magnitude by squared distance,"days 33 to 35, constructed records",planned,
+physics,u03-1,,text,Force and field guide,"days 33 to 36, original, to make",planned,
+physics,u03-2,,term,current: electric charge moving along a path,review of science-grade-4 u02-2 day 20,planned,no
+physics,u03-2,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12,planned,no
+physics,u03-2,,term,"stored energy of a pair: belongs to both magnets together, goes down as motion energy goes up",review of science-grade-8 u03-1 day 52,planned,no
+physics,u03-2,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,planned,no
+physics,u03-2,,term,readable scale division on a printed orbit,"review of physics u01-2 (measurement resolution), planned only",planned,no
+physics,u03-2,,term,astronomical unit as the solar relation's length unit,"review of science-grade-8 s04 (astronomical unit), planned only",planned,no
+physics,u03-2,,term,induced electric field: an electric field produced by a changing magnetic field,day 36,planned,yes
+physics,u03-2,,term,ellipse: a path on which distances to two fixed points have a constant sum,day 37,planned,yes
+physics,u03-2,,term,focus: one of the two fixed points of an ellipse,"day 37, plural foci",planned,yes
+physics,u03-2,,term,major axis: the full longest diameter of an ellipse,day 37,planned,yes
+physics,u03-2,,term,semimajor axis: half the length of the major axis,day 37,planned,yes
+physics,u03-2,,term,eccentricity: separation of the foci divided by major axis length,day 37,planned,yes
+physics,u03-2,,term,swept area: the area covered by the line from the central body to the orbiter over an interval,day 38,planned,yes
+physics,u03-2,,term,period: time for one full orbit,day 39,planned,yes
+physics,u03-2,,term,"satellite: an object orbiting a larger body, natural or launched",day 39,planned,yes
+physics,u03-2,,term,coefficient: the multiplier linking cubed orbital size to squared period for stated units and central body,day 39,planned,yes
+physics,u03-2,,term,ephemeris: a table of calculated positions at stated times,"day 39, applied on day 41",planned,yes
+physics,u03-2,,term,"Kepler's laws: patterns of orbit shape, swept area and period",days 37 to 39,planned,yes
+physics,u03-2,,notation,"a, T and k in T² = ka³, with a reference period squared times a cubed size ratio for the same central body",days 39 and 40,planned,
+physics,u03-2,,model,"field-model with source conditions, response and an energy path",day 36,planned,
+physics,u03-2,,model,"earth-sun-moon with fixed size, changing reach, speed marks and a central body for each period",days 37 to 40,planned,
+physics,u03-2,,model,computational-model with one circular step per equal time interval,days 39 and 40,planned,
+physics,u03-2,,investigation,"trace complete paths, measure spans by grid divisions and bound the areas of two short sectors","days 37 and 38, keep fallback readings separate",planned,
+physics,u03-2,,routine,"choose the central body and units, find the orbit size, check a root by reversing the power",days 39 and 40,planned,
+physics,u03-2,,case,"steady interval and ramp in a driven loop, opposite charges approaching","day 36, invented for practice",planned,
+physics,u03-2,,case,"visible focus dots, gridded turn sectors and complete solar rows","days 37 to 39, constructed diagrams and tables to check",planned,
+physics,u03-2,,case,same-parent moons and a separate launched satellite record,"day 40, invented for practice",planned,
+physics,u03-2,,case,"E36 to E38: four windows with an off-axis bead, tilted trace from offsets and mirrored comet sectors","exits only, invented for practice",planned,
+physics,u03-2,,case,"E39 and E40: Copper and Reed archive, moon scaling and an unrelated satellite coefficient","exits only, invented for practice",planned,
+physics,u03-2,,text,Field source and response panels,"day 36 exit only, constructed illustrations",planned,
+physics,u03-2,,text,Reading orbit evidence,"days 37 to 40, original, to make",planned,
+physics,u03-3,,term,law as a supported pattern distinguished from an explanation,"review of physics u01-2 (law), planned only",planned,no
+physics,u03-3,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1,planned,no
+physics,u03-3,,routine,compare a revision against equivalent conditions before defending it,"review of physics u02-2, planned only",planned,
+physics,u03-3,,routine,"return one priority privately, correct and make a fresh attempt","review of physics u02-3, planned only",planned,
+physics,u03-3,,model,"computational-model with matched times, changed start, covered reference and event restart",days 41 and 42,planned,
+physics,u03-3,,model,"consensus explanation joining field-model, earth-sun-moon and computational-model with a limit",day 43,planned,
+physics,u03-3,,routine,"record a forecast before uncovering its reference, compare like times and identify how the reference was made",day 41,planned,
+physics,u03-3,,routine,"keep the initial choice, revise the field annotation and use evidence to defend a representation","days 43 and 44, retained application only",planned,
+physics,u03-3,,investigation,change one start longitude or reversal time and compare paths at like times,days 41 and 42,planned,
+physics,u03-3,,case,solar longitude comparison with a reference ephemeris or a separate invented circle,"day 41, archive extract to check",planned,
+physics,u03-3,,case,imposed heading reversal on a twelve-division circular route,"day 42, invented for practice",planned,
+physics,u03-3,,case,scout calibration beside the dated arrival explanation,"days 43 and 44, invented calibration retained for 1e",planned,
+physics,u03-3,,case,E41 and E42: clockwise relay dial and courier breaks near a companion star and loose panel,"exits only, invented for practice",planned,
+physics,u03-3,,case,E43 and E44: ring fragment by a beacon and altitude against signed offset,"exits only, invented for practice",planned,
+physics,u03-3,,case,"planetary survey, charged dust, detector, planet A and planet B with two circular logs and interrupted route","day 45 assessment only, invented for practice",planned,
+physics,u03-3,,case,"E46: contracting point pair, separating like charges, beacon clock and temporary tug","day 46 priority attempts only, invented for practice",planned,
+physics,u03-3,,case,cart energy points and two Earth-block configurations,"day 46 readiness only, invented for practice",planned,
+physics,u03-3,,text,Testing a spacecraft forecast,"days 41 to 43, original, to make",planned,
+physics,u03-3,,text,Encounter and collision routes,"day 42 exit only, supplied boundary conditions",planned,
