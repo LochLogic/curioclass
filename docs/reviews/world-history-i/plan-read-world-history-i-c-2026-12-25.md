@@ -101,3 +101,47 @@ The reserved road observation is supported by the [Japanese library entry](https
 ## For the lower layers
 
 No day pages or data tables were inspected. The named sources and pending checks are a plan for sourcing. This read cannot certify the source rows, the outstanding community studies, exact image pairs, the ten four-source options, final printed word counts or classroom timing. At packet preparation, check all alternatives against every scoring criterion, keep the two national histories distinct and keep private sharing available. The receiving pages beyond day 155 were outside the read. No finding here depends on a later page.
+
+## Fixes applied (2026-12-25)
+
+- F1 applied. E153 now tests the causal claim without a printed diagnosis. A missing citation alone earns no credit.
+- F2 applied. E130 adds a fresh observation and rival predictions to the historical caption.
+- F3 applied. Located two journey preparations in Kaempfer volume II, book V, chapter I, p. 397 and a separate interpreter account on p. 396. Reserved the road judgment.
+- F4 applied. Modeled a source limit and scheduled written checks before submission plus a supervised five-minute return and retry before 136.
+- F5 applied. Matched both folds by error A through P with separate details and reasons.
+- F6 applied. E134 names the strait limit and one measure for both changes.
+- F7 applied. Day 134 uses simultaneous pairs and samples one speaker per minute across six pairs.
+- F8 applied. Moved the guided location retry into Together and protected sharing after fifteen minutes alone.
+- F9 applied. Integrated grid and strait retrieval on 132 and used the same scaled port route for diagnosis and correction on 133.
+- F10 applied. Show all four kiln records before narrowing. Day 147 tests representation and dependence before writing.
+- F11 applied. The third A1 point now requires a cause of the 1688 change as well as change and continuity.
+- F12 applied. Replaced the models with a global trade chain, checked science explanations, dated map placements, an edition-linked report and two visible geographic features. Match actual views before print.
+- F13 applied. W uses the tax grant, consent and two named histories. P checks an invented reading-room notice against two located records.
+- F14 applied. X now budgets three minutes for feedback, fifteen for roughly 150 fresh words and two to check all six criteria. The worked example fits.
+- F15 applied. The court inquiry is unverified. Unit 6 is planned only. Supply the passage and organizer using days 13 and 35 to 36 as anchors.
+- F16 applied. Replaced assumed folders with fresh organizers and an invented route diagnostic.
+- F17 applied. Changed the planned duty note through the ledger command and named the grade 5 return and new application.
+- S1 applied. Added criterion-specific contrasts and retries for day 155, including order, citations and evaluation against purpose.
+- S2 applied. Day 153 embeds the objection in revision and protects ten silent sharing minutes before exchange.
+- S3 applied. Added loan versus pooled risk and the inferred lens purchase. Use the separate risk mark with E127.
+- S4 applied. Paired the instrument sentence, M133 placement and R135 report with their slips for grouping only.
+- S5 applied. Separated assessment prompts and added response-specific shapes without changing scores.
+- S6 applied. Recast E130, E131 and E135 as one bounded judgment each.
+- S7 applied. Linked each E138 to E141 response to one dispute or comparison.
+- S8 applied. Linked inquiry, inclusion and divided power to the respective E143 to E145 judgments.
+- S9 applied. Recast E146 through E150 as one qualified response each with both evidence requirements.
+- S10 applied. Recast E151, E152 and E155 as source tests or defended judgments.
+- S11 applied. Moved both glosses to the folded slip and separated the X shape.
+- S12 applied. Named the consecutive evening loads, criterion grids, sample timing and scheduling referral.
+- S13 applied. Added supervised ordered make-ups for the report and sitting, both long products and the last portfolio session. Keep late sharing on 160.
+- S14 applied. Integrated grant versus consent and repeatability versus resolution in receiving examples.
+- S15 applied. File the day 139 chain and issue a fresh diagram or supply a tax summary on 140.
+- S16 applied. Use the branch example and retry for a widespread reach miss. Reserve the library case for the small group.
+- S17 applied. Moved the scope and objection work into the gardener and gate openings to protect drafting.
+- S18 applied. Added verified review anchors for charter, consent, conquest, coercion and compass direction.
+- S19 applied. Added review anchors for revenue, consent, democratic principle, natural rights, federal and charter. Aligned planned ledger notes.
+- S20 applied. Corrected the count to six empires with separate Chinese layers.
+- S21 applied. Attached distinct Mohegan and Mashpee Wampanoag teacher sources for both days without inferring anyone’s vote.
+- S22 applied. Separated the Journal and Yates locators and allowed confirmation or date clarification according to the selected claim.
+- S23 applied. Budgeted prompt, quotation, summary, metadata and layout words within 450. Final master still needs counting.
+- S24 applied. Named Galileo and Kepler as the pair and Tycho as the source of measurements.
