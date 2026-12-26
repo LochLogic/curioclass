@@ -1,0 +1,81 @@
+item_id,shown,compute,value,error,note
+s01-R1,A rectangle diagonal works.,,,A,Any line dividing equal areas is a symmetry line.
+s01-R2,"First plot (3,-4).",,,B,The first coordinate gives vertical position.
+s01-R2,"Across the horizontal axis (-4,3) goes to (4,-3).",,,C,Reflection across the horizontal axis changes both signs.
+s01-R3,Horizontal distance 3.,5-2,3,D,Crossing-zero distance is the difference of endpoint magnitudes.
+s01-R3,Vertical distance 2.,4-2,2,D,Crossing-zero distance is the difference of endpoint magnitudes.
+s01-R4,Area 9 square meters.,5+4,9,R,Polygon area is the sum of side lengths.
+s01-X2,Only the tail moves down.,,,E,Vertices may travel different displacements in a translation.
+s01-X3,Turn a quarter-turn counterclockwise.,,,F,A rotation description needs no center.
+s01-X3,Turn clockwise a quarter-turn about H.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
+s01-X4,Turning first puts the star one right and five up.,,,K,Changing sequence order never changes the image.
+s01-X5,Arms eight left and three up.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
+s01-X6,"First corner (1,-4).",,,B,The first coordinate gives vertical position.
+s01-X6,Width 2.,4-2,2,D,Crossing-zero distance is the difference of endpoint magnitudes.
+s01-X6,Area 10.,6+4,10,R,Polygon area is the sum of side lengths.
+s01-X6,"Image starts at (-4,-1).",,,S,Reflection across the vertical axis changes the vertical sign.
+s01-X7,"Second point moves to (0,-2).",,,E,Vertices may travel different displacements in a translation.
+s01-X7,Original length 1.,3-2,1,D,Crossing-zero distance is the difference of endpoint magnitudes.
+s01-X7b,"(3,4),(-2,4),(3,2).",,,C,Reflection across the horizontal axis changes both signs.
+s01-X8,A turn can shorten the bar.,,,Q,A rigid move changes a segment's length.
+s01-X8,The opening grows by the turn.,,,G,Rotating an angle adds the turn to its measure.
+s01-X8,The pair becomes perpendicular.,,,H,A parallel pair can become perpendicular under one rigid motion.
+s01-X9,Clockwise to two left and three down.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
+s01-X9,A quarter-turn counterclockwise.,,,F,A rotation description needs no center.
+s01-X10,The far end bends away.,,,I,A rigid motion can turn a line into a curve.
+s01-X10,Move just the first point.,,,E,Vertices may travel different displacements in a translation.
+s01-X11,New side five units.,,,Q,A rigid move changes a segment's length.
+s01-X11,The seam curves.,,,I,A rigid motion can turn a line into a curve.
+s01-M1,"B goes to (3,5).",,,E,Vertices may travel different displacements in a translation.
+s01-M1,A curved image line.,,,I,A rigid motion can turn a line into a curve.
+s01-M1,Image length 6.,,,Q,A rigid move changes a segment's length.
+s01-M2,Opening 152°.,62+90,152,G,Rotating an angle adds the turn to its measure.
+s01-M2,Clockwise quarter-turn.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
+s01-M3,One horizontal and one vertical after reflection.,,,H,A parallel pair can become perpendicular under one rigid motion.
+s01-X12,Both areas are 100 so they match.,,,J,Equal area guarantees congruence.
+s01-X13,Slide two left and five down before turning about the origin.,,,K,Changing sequence order never changes the image.
+s01-X13,Turn clockwise a quarter-turn then slide two left and five down.,,,F,A rotation description needs no center.
+s01-X14,Stretch 11 to 13 while sliding.,,,Q,A rigid move changes a segment's length.
+s01-X15,Turn halfway somewhere.,,,F,A rotation description needs no center.
+s01-X15,Measuring this pair proves it always works.,,,L,Measuring examples establishes a universal angle claim.
+s01-X16,They fill 360°.,,,P,A triangle's interior angles total 360 degrees.
+s01-X16,My measured sum proves it.,,,L,Measuring examples establishes a universal angle claim.
+s01-X17,MLD equals KLM.,,,N,An exterior angle equals its adjacent interior angle.
+s01-X17,The same-side interior angles along KL must be equal.,,,M,Same-side interior angles on parallel lines are always equal.
+s01-X18,Slide each panel seven but its dot twelve.,,,E,Vertices may travel different displacements in a translation.
+s01-S1,Curved line after turning.,,,I,A rigid motion can turn a line into a curve.
+s01-S1,Reflected length 9.,,,Q,A rigid move changes a segment's length.
+s01-S1,B alone goes one extra unit up.,,,E,Vertices may travel different displacements in a translation.
+s01-S2,Rotated opening 137°.,47+90,137,G,Rotating an angle adds the turn to its measure.
+s01-S2,Clockwise rotation sends the first ray down.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
+s01-S3,One rotated line horizontal and the other vertical.,,,H,A parallel pair can become perpendicular under one rigid motion.
+s01-S4a,Slide five up then turn 90° counterclockwise about the origin.,,,K,Changing sequence order never changes the image.
+s01-S4a,Turn counterclockwise 90° then slide five up.,,,F,A rotation description needs no center.
+s01-S4b,Yes because both areas are 12.,,,J,Equal area guarantees congruence.
+s01-P1,Measurements prove every triangle sum.,,,L,Measuring examples establishes a universal angle claim.
+s01-P1,Same-side angles always agree.,,,M,Same-side interior angles on parallel lines are always equal.
+s01-P1,Exterior equals adjacent C.,,,N,An exterior angle equals its adjacent interior angle.
+s01-P1,Interior total 360°.,,,P,A triangle's interior angles total 360 degrees.
+s01-P2,Turn about an unspecified point.,,,F,A rotation description needs no center.
+s01-P2,Shift only one corner farther.,,,E,Vertices may travel different displacements in a translation.
+s01-T1,Fold diagonally.,,,A,Any line dividing equal areas is a symmetry line.
+s01-T1,Width 5.,8-3,5,D,Crossing-zero distance is the difference of endpoint magnitudes.
+s01-T1,Area 19.,11+8,19,R,Polygon area is the sum of side lengths.
+s01-T2,"Start at (-6,-8).",,,B,The first coordinate gives vertical position.
+s01-T2,"Horizontal gives (8,6).",,,C,Reflection across the horizontal axis changes both signs.
+s01-T2,"Vertical gives (-8,6).",,,S,Reflection across the vertical axis changes the vertical sign.
+s01-T3,Bar turns upward.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
+s01-T3,Length changes to eight.,,,Q,A rigid move changes a segment's length.
+s01-T3,Opening 125°.,35+90,125,G,Rotating an angle adds the turn to its measure.
+s01-T3,Lines meet at right angles.,,,H,A parallel pair can become perpendicular under one rigid motion.
+s01-T3,Upper line bends.,,,I,A rigid motion can turn a line into a curve.
+s01-T4,Move the far end only six down.,,,E,Vertices may travel different displacements in a translation.
+s01-T5,Shift first then turn about the origin.,,,K,Changing sequence order never changes the image.
+s01-T5,Turn without a center.,,,F,A rotation description needs no center.
+s01-T6,Yes because both cover 81.,,,J,Equal area guarantees congruence.
+s01-T7,Exterior 69°.,180-43-68,69,N,An exterior angle equals its adjacent interior angle.
+s01-T7,Triangle totals 360°.,,,P,A triangle's interior angles total 360 degrees.
+s01-T8,Same-side interior 43°.,,,M,Same-side interior angles on parallel lines are always equal.
+s01-T8,Measuring proves the general claim.,,,L,Measuring examples establishes a universal angle claim.
+s01-T9,One corner moves ten.,,,E,Vertices may travel different displacements in a translation.
+s01-X20,The order never matters because both moves keep lengths.,,,K,Changing sequence order never changes the image.

@@ -1,0 +1,43 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-R1 s01-R2 s01-R3 s01-R4 s01-Puzzle s01-Hook s01-Double s01-Straight,Warm-up,1,,Return privately before new work. Include unscored practice.
+2,3,s01-X2 s01-Strips s01-Supplement s01-Locate,Warm-up,1,,Return privately before new work. Include unscored practice.
+2,3,s01-X2,On your own,5,,Equal arrows. Use a changed example with the small group.
+3,4,s01-X3,Warm-up,1,,Return privately before new work.
+3,4,s01-X3,On your own,5,,Turn centers and direction. Use a changed example with the small group.
+4,5,s01-X4,Warm-up,1,,Return privately before new work.
+4,5,s01-X4,On your own,5,,Order of moves. Use a changed example with the small group.
+5,6,s01-X5,Warm-up,1,,Return privately before new work.
+5,6,s01-X5,On your own,5,,Direction of turn. Use a changed example with the small group.
+6,7,s01-X6 s01-Quadrant,Warm-up,1,,Return privately before new work. Include unscored practice.
+6,7,s01-X6,On your own,5,,"Sides, signs and units. Use a changed example with the small group."
+7,8,s01-X7 s01-X7b s01-Across,Warm-up,1,,Return privately before new work. Include unscored practice.
+7,8,s01-X7 s01-X7b,On your own,5,,Axis crossings. Use a changed example with the small group.
+8,9,s01-X8 s01-Ladder,Warm-up,1,,Return privately before new work. Include unscored practice.
+8,9,s01-X8,On your own,5,,Rails and endpoints. Use a changed example with the small group.
+9,10,s01-X9,Warm-up,1,,Return privately before new work.
+9,10,s01-X9,On your own,5,,Directed arc. Use a changed example with the small group.
+10,11,s01-X10,Together,1,,Return privately after M3.
+10,11,s01-X10,On your own,5,,Line images. Use a changed example with the small group.
+11,12,s01-X11,Warm-up,1,,Return privately before new work.
+11,12,s01-X11,On your own,5,,Seam lengths. Use a changed example with the small group.
+12,13,s01-X12,Warm-up,1,,Return privately before new work.
+12,13,s01-X12,On your own,5,,Area versus longest edge. Use a changed example with the small group.
+13,14,s01-X13,Warm-up,1,,Return privately before new work.
+13,14,s01-X13,On your own,5,,Missing center. Use a changed example with the small group.
+14,15,s01-X14 s01-Argument,Warm-up,1,,Return privately before new work. Include unscored practice.
+14,15,s01-X14,On your own,5,,Side mismatch. Use a changed example with the small group.
+15,16,s01-X15,Warm-up,1,,Return privately before new work.
+15,16,s01-X15,On your own,5,,Ray match. Use a changed example with the small group.
+16,17,s01-X16,Warm-up,1,,Return privately before new work.
+16,17,s01-X16,On your own,5,,General reasons. Use a changed example with the small group.
+17,18,s01-X17,Warm-up,1,,Return privately before new work.
+18,19,s01-X18,Set-up,2,,Return privately before new work.
+1,2,s01-R1,On your own,5,,Fold and plot. Retry independently.
+1,3,s01-R2,Warm-up,4,,Signs and axis crossings. Retry independently.
+1,4,s01-R3,Warm-up,4,,Count intervals. Retry independently.
+1,6,s01-R4,Together,4,,Rectangle dimensions and coverage. Retry independently.
+11,12,s01-M1 s01-M2 s01-M3,Warm-up,5,,Return all three. Compare short results and repair M1.
+11,13,s01-M2 s01-M3,Warm-up,5,,Repair turns and parallel pairs concurrently by need.
+18,19,Pattern and angle drafts,On your own,10,,After collecting S4 return both drafts with written peer feedback. Revise independently five minutes each before scoring.
+19,20,s01-S1 s01-S2 s01-S3 s01-S4a s01-S4b s01-P1 s01-P2,feedback,5,,Return at sorting. Give separate feedback on each component including both revisions.
+20,21,s01-T1 s01-T2 s01-T3 s01-T4 s01-T5 s01-T6 s01-T7 s01-T8 s01-T9 s01-X20,Warm-up,1,,Return the assigned retry privately.
