@@ -446,3 +446,8 @@ s08-P78-1,Raises a finger before the line ends.,,,x,Watch the timing of the sign
 s08-P80-1,Straightens the edge without pausing.,,,B,Accept a pause with either whole tool or its mime.
 s08-P73-4,Names only Kit's feeling.,,,x,Accept a deliberate next action shown or said for Kit. Voice Jo's possible response separately.
 s08-P74-3,Points only to the builder's smile.,,,x,"Accept a description or indication of the changed event, including the bus crossing or the gap closing."
+s08-P76-4,Puts paper on the clutter.,,,F,Accept pointing to or naming a cleared space.
+s08-P76-5,Gives only a preference.,,,G,Look for another worker using the chosen picture.
+s08-P76-6,Shelves the empty box and leaves the pieces out.,,,x,Look for gathering the pieces before shelving the box.
+s08-P76-7,Names both jobs without choosing.,,,x,Accept any clear choice of one job.
+s08-P77-3,Points only to the speaker.,,,x,Look for the next mark after the comment.
