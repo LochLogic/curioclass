@@ -21,6 +21,9 @@ reveal, open only this brief, your job file and what step 2 allows. That rule co
   sets out, or on a practice item. `--ids` takes only check items, so copy a practice item's exact words into this file.
   Name the sheet students really use, in the order they use it. **Never put an answer, an expected result or how
   something is scored in this file.** The tool catches only a full printed answer of 5 words or more, so read it yourself.
+  The packet prints the whole file at once, so a later line can give away an earlier answer. When the teacher's words
+  for one question show the answer to another, give the first its own short file that stops at that question, in a run
+  of its own with a new reader.
 - **Class data.** Give made-up data for an item that needs it, labeled "Sample for checking keys only. Not class
   results." Otherwise the reader must leave that item unsolved.
 - Before the reader starts, run `python -X utf8 scripts/keyread.py draw {course} {unit}` outside the sandbox. Add `--directions {directions}` if there is a file.
