@@ -10,6 +10,10 @@ sections will pile up until Claude's reset; none of them count as done before th
 by 17:00 MST. Ten split lanes were added, one course each, on their own worktree and branch (`run-sd-split.cmd`): math 6,
 7 and 8, biology, chemistry, US History I, civics, World Geography II, English 8 and 9. Each subject's main lane skips them.
 
+**Fix loop, 2026-12-25 23:30 MST**: lanes run up to 5 fix rounds and give up only after 2 rounds in a row with no fewer
+FIRMs (`CURIO_FIX_ROUNDS=5`, `CURIO_FIX_PATIENCE=2`). A cold re-read often finds faults the last one missed, and lanes were
+giving up after one round.
+
 ## Who does what
 
 - **Codex** writes section plans, plan data and days, reads its own section in a fresh session, and fixes it, up to 3 rounds.
