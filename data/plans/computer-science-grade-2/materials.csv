@@ -1,5 +1,5 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 11 12,private folder,student,Include scrap and a cover sheet.,no
+pencil,1,1 2 3 4 5 6 11 12 13 14 15 16 17 18 19 20,private folder,student,Include scrap and a cover sheet.,no
 record sheet,1,1 2 3 4 5 6,section envelope,room,Separate copies for first evidence and revisions.,no
 family note,1,1,private folder,student,Send home.,no
 part cards,1,1 2 6 12,private folder,student,parts.md. Precut one set each.,no
@@ -46,3 +46,23 @@ player slip,10,10 12,private folder,student,players.md. Hold for exit.,no
 check inserts,11,11 12,private folder,student,"fence.md, printmap.md, notice.md and seats.md. Keep covered until called. Precut tabs and provide glue.",no
 replay cards,10,10 12,unit envelope,pair,"Day 10 bell dance replay. On day 12 add paper headphones, announcement, puppet and counters drawn on scraps.",no
 retry sheets,12,12 13,private folder,student,"Day 12 border tabs, half slip and Exit box. Keep only assigned panels visible. Return privately on day 13.",no
+view cards,13,13,private folder,student,views and sort,no
+cup cards,13,13 14 20,private folder,student,cups and values. Draw cups on scrap.,no
+anchor cards,13,13 16 20,unit envelope,room,"anchor, tape, front grid and saved bug",no
+block kit,14,14 15 16 17 18 20,unit envelope,pair,"Two sets per envelope. Use blocks, mat and blanks.",no
+dance cards,14,14 15 16 18,private folder,student,dance and gaps. Cover whole model.,no
+test story,15,15 16 17 18 20,private folder,student,Fresh trial each time. Return privately.,no
+repair kit,16,16,private folder,student,routes and bug,no
+compact plan,17,17,unit envelope,pair,Day 9 compact plan or square on mat.,no
+pair build,17,17 18 20,unit envelope,pair,Keep unchanged with notes. Product unscored.,no
+ribbon cards,18,18,private folder,student,ribbon and roles,no
+sail notice,18,18,unit envelope,room,"sail, paper only",no
+covered packet,19,19 20,private folder,student,"Separate star, moon, boxes and credit sheets. Keep private.",no
+retry packet,20,20 21,private folder,student,"studio, lantern, kite, links and credit. Return next lesson.",no
+replay cards,20,20,unit envelope,pair,Dot and Ring plus saved anchor.,no
+program exit sets,13,13 14 15 16 17 18,private folder,student,"Keep separate and covered until use. Precut, secure tabs and collect privately.",no
+score cup,14,14,unit envelope,room,Use the saved Score label and value cards. The teacher swaps the card by hand.,no
+robot mat,14,14 15 16 17 20,unit envelope,pair,Use the saved grid in the block kit with a token that shows facing. Keep the square plan separate.,no
+role strip,19,19 20,private folder,student,Whose idea? Use a fresh copy with each check. Roles are loose choices.,no
+family note,13,13,family message,student,Send Programs that repeat in both languages.,no
+block explanations,17,17 18 20,private folder,student,Record each child's own words and pointing on day 17. Score from the original notes on day 18. Return on day 20 before entering scores. Keep retry evidence separate from the unscored pair build.,yes 18

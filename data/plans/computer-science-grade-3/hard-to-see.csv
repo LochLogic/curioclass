@@ -1,0 +1,11 @@
+day,idea,kind,note
+1,The app gives an instruction between a click and a visible change.,hidden,"The click and the result are visible, but the step that connects them is not."
+2,The cloud in a drawing hides many links between networks.,hidden,Opening the cloud reveals equipment and groups of connected devices at both ends.
+3,An unfamiliar reader can put scattered clues together.,hidden,A place and a regular meeting time can point to a player even without a face.
+4,Many separate route choices can change the same street for everyone.,many tries,Build up traffic one traveler at a time and compare the street with a single trip.
+5,A single picture can reveal both who and where.,picture is enough,The evidence sits in different parts of the same scene.
+6,Following a changed link can reveal the first point of failure.,moves,A learner must follow the change through the rest of the path and test the result again.
+7,The skipped move stays on the card.,hidden,The runner takes just one path and then reaches the shared ending.
+8,A change can affect just one of two runs.,many tries,Repeat both starts after an edit to see which finish stayed the same.
+9,A working first trial can hide a gap in the other path.,many tries,The second start must change the answer to reach the other move.
+10,A reserved minute can pass before its user arrives.,hidden,Beck arrives when the second square begins and cannot recover the first square.
