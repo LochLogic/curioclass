@@ -7,7 +7,7 @@ credit: ours
 ---
 # Check by doubling
 
-Estimate each triangle area. Use the marked heights. Double each answer to check. Try one again.
+Estimate each triangle area. Use the marked heights. Double each answer to check. Try one again. Sketch sizes are approximate.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="160" viewBox="0 0 520 160" style="max-width:100%;height:auto" role="img" aria-label=""><path d="M10 125h180l-115 -105Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M75 20v105m0 -9h9v9" fill="none" stroke="#172e42" stroke-width="1" stroke-dasharray="4 3"/><text x="85" y="83" font-family="Helvetica" font-size="15" fill="#111111">1.4</text><text x="80" y="145" font-family="Helvetica" font-size="15" fill="#111111">2.2</text><path d="M265 125h180l-115 -105Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M330 20v105m0 -9h9v9" fill="none" stroke="#172e42" stroke-width="1" stroke-dasharray="4 3"/><text x="340" y="83" font-family="Helvetica" font-size="15" fill="#111111">7</text><text x="335" y="145" font-family="Helvetica" font-size="15" fill="#111111">10</text></svg>
 
