@@ -17,7 +17,7 @@ Keep dated reports beside the book. Release A1 through A3 and all but the last s
 
 Return the summary with a written cue. Save its revision. Keep the short draft and the language ticket separate. Return the ticket with the mid-unit work on day 16 and the annotated draft on day 17.
 
-For the check, supply clean chapters 1 through 14 only. Put models, notes and later chapters away. Allow five minutes per paper after class. Return one private cue per reader and group by the most useful repair. Give students who owe a response private time before releasing feedback.
+For the check, supply clean chapters 1 through 14 only. Put models, notes and later chapters away. Allow five minutes per paper after class. Write one private cue per reader with the day 16 repair group beside it. Give students who owe a response private time before releasing feedback.
 
 ## The ideas and errors
 
@@ -25,4 +25,8 @@ A prediction keeps its original date even when a reader knows what happened late
 
 ## Content notes
 
-Name the communities credited in the reading. Never ask students to represent a community or describe hardship at home. Record reading support separately from comprehension.
+These chapters show a grandmother in a long illness that is never named. Some days she is too tired to take part. She does not die. The family loses income in a recreational salmon closure. Nobody shares family money, illness at home or a community’s experience. Stop jokes about hardship and offer private follow-up.
+
+The Bells are not written as members of a Tribe. Chapter 12 names the Yurok, Hoopa Valley and Karuk Tribes and their work to restore habitat and study fish and water. Tribes are governments of people living today. In 2023 the Yurok Tribe closed its own commercial and subsistence fishing to protect the run. Say who did the work when you discuss it. Never ask a Native student to explain a Tribe or speak for one.
+
+Record reading support separately from comprehension.

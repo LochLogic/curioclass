@@ -38,7 +38,7 @@ biology,9,science,unit,6,Inheritance and variation (weeks 16 to 19). Anchor: two
 biology,9,science,unit,7,The evidence for evolution (weeks 19 to 23). Anchor: stickleback fish that moved,95,112,95,112,19,23
 biology,9,science,unit,8,Life and Earth change each other (weeks 23 to 25). Anchor: rocks older than abou,113,123,113,123,23,25
 biology,9,science,unit,9,Designing for a river (weeks 25 to 28). Design problem: a river once full of sal,124,140,124,140,25,28
-biology,9,science,unit,10,Testing rules before the ocean does (weeks 29 to 31). Anchor: the cod off Newfou,141,155,141,155,29,31
+biology,9,science,unit,10,Testing rules before the ocean does (weeks 29 to 31). Anchor: Indigenous people ,141,155,141,155,29,31
 biology,9,science,check,10,"Course-level check 3, year-end",156,158,156,158,32,32
 biology,9,science,respond,10,"Course-level check 3, year-end",159,160,159,160,32,32
 calculus,12,math,unit,1,Approaching a value: How can we say what a function is heading toward at an inpu,1,14,1,14,1,3
@@ -70,10 +70,10 @@ career-exploration-grades-6-to-8,8,cte,unit,7,"The next step. What will I need f
 career-exploration-grades-6-to-8,8,cte,check,7,"Course-level check 2, year-end",95,95,159,159,32,32
 career-exploration-grades-6-to-8,8,cte,respond,7,"Course-level check 2, year-end",96,96,160,160,32,32
 career-pathways-grades-9-to-12,10,cte,unit,1,"Where my plan stands. What do I know now about myself and the world of work, and",1,12,2,20,1,4
-career-pathways-grades-9-to-12,10,cte,unit,2,"Three clusters, broad to narrow. What work is done in each of my studied clusters,",13,41,22,69,5,14
-career-pathways-grades-9-to-12,10,cte,check,2,"Course-level check 1, mid-year",42,42,70,70,14,14
-career-pathways-grades-9-to-12,10,cte,respond,2,"Course-level check 1, mid-year",43,43,72,72,15,15
-career-pathways-grades-9-to-12,10,cte,unit,3,"Who does which job, and why. What shapes who does each job, and what shapes my o",44,54,74,90,15,18
+career-pathways-grades-9-to-12,10,cte,unit,2,"Three clusters, broad to narrow. What work is done in each of my studied cluster",13,42,22,70,5,14
+career-pathways-grades-9-to-12,10,cte,check,2,"Course-level check 1, mid-year",43,43,72,72,15,15
+career-pathways-grades-9-to-12,10,cte,respond,2,"Course-level check 1, mid-year",44,44,74,74,15,15
+career-pathways-grades-9-to-12,10,cte,unit,3,"Who does which job, and why. What shapes who does each job, and what shapes my o",45,54,75,90,15,18
 career-pathways-grades-9-to-12,10,cte,unit,4,"One job, the full plan. Which one job will I study in depth, and what is my plan",55,67,92,112,19,23
 career-pathways-grades-9-to-12,10,cte,unit,5,"Getting work. How do I show an employer, or a client, that I can do the job I ch",68,80,114,134,23,27
 career-pathways-grades-9-to-12,10,cte,unit,6,The applied project. Can I solve a real problem from my chosen job's field and d,81,94,135,157,27,32
@@ -82,7 +82,7 @@ career-pathways-grades-9-to-12,10,cte,respond,6,"Course-level check 2, year-end"
 chemistry,10,science,unit,1,"The table that predicts (weeks 1 to 4). Anchor: lithium, sodium and potassium al",1,16,1,16,1,4
 chemistry,10,science,unit,2,"Strong pulls, weak pulls (weeks 4 to 7). Anchor: matched drops of water and rubb",17,31,17,31,4,7
 chemistry,10,science,unit,3,Water shapes the land (weeks 7 to 9). Anchor: rain soaking through limestone hol,32,41,32,41,7,9
-chemistry,10,science,unit,4,Counting atoms by weighing (weeks 9 to 11). Anchor: baking soda and vinegar in a,42,53,42,53,9,11
+chemistry,10,science,unit,4,Counting atoms by weighing (weeks 9 to 11). Anchor: Weigh the baking soda and vi,42,53,42,53,9,11
 chemistry,10,science,check,4,Course-level check 1,54,55,54,55,11,11
 chemistry,10,science,respond,4,Course-level check 1,56,56,56,56,12,12
 chemistry,10,science,unit,5,Hot packs and cold packs (weeks 12 to 15). Anchor: squeeze one first-aid pack an,57,74,57,74,12,15
@@ -91,8 +91,8 @@ chemistry,10,science,unit,7,Design an energy device (weeks 18 to 20). Design pro
 chemistry,10,science,check,7,"Course-level check 2, mid-year",100,101,100,101,20,21
 chemistry,10,science,respond,7,"Course-level check 2, mid-year",102,102,102,102,21,21
 chemistry,10,science,unit,8,Inside the nucleus (weeks 21 to 23). Anchor: a mammoth bone can be dated by how ,103,112,103,112,21,23
-chemistry,10,science,unit,9,Earth's energy budget (weeks 23 to 26). Anchor: the Arctic sea ice each Septembe,113,130,113,130,23,26
-chemistry,10,science,unit,10,Following the carbon (weeks 27 to 29). Anchor: the carbon in a tank of fuel burn,131,143,131,143,27,29
+chemistry,10,science,unit,9,Earth's energy budget (weeks 23 to 26). Anchor: September mean Arctic sea-ice ex,113,130,113,130,23,26
+chemistry,10,science,unit,10,Following the carbon (weeks 27 to 29). Anchor: Over the period shown in the glob,131,143,131,143,27,29
 chemistry,10,science,unit,11,"Where people live, and why (weeks 29 to 31). Anchor: large cities and fertile fa",144,155,144,155,29,31
 chemistry,10,science,check,11,"Course-level check 3, year-end",156,158,156,158,32,32
 chemistry,10,science,respond,11,"Course-level check 3, year-end",159,160,159,160,32,32
@@ -343,7 +343,7 @@ dance-grades-k-to-2,2,arts,respond,11,"Year 2 year-end (week 25, days 177 and 17
 dance-grades-k-to-2,2,arts,unit,12,Where dances come from. How is a dance tied to the people and the place it comes,179,192,127,159,26,32
 earth-and-space-science,12,science,unit,1,Reading a landscape (weeks 1 to 4). Anchor: Mount Monadnock in New Hampshire sta,1,18,1,18,1,4
 earth-and-space-science,12,science,unit,2,The rock record (weeks 4 to 7). Anchor: at Siccar Point on the coast of Scotland,19,33,19,33,4,7
-earth-and-space-science,12,science,unit,3,Cascadia's hidden earthquake (weeks 7 to 11). Anchor: along the Copalis River in,34,51,34,51,7,11
+earth-and-space-science,12,science,unit,3,"Cascadia's hidden earthquake (weeks 7 to 11). Anchor: along the Copalis River, i",34,51,34,51,7,11
 earth-and-space-science,12,science,check,3,Course-level check 1,52,53,52,53,11,11
 earth-and-space-science,12,science,respond,3,Course-level check 1,54,54,54,54,11,11
 earth-and-space-science,12,science,unit,4,"When the creek rises (weeks 11 to 15). Anchor: Ellicott City, Maryland, flooded ",55,71,55,71,11,15
@@ -400,7 +400,7 @@ english-language-arts-grade-11,11,ela,unit,5,"Douglass: the Narrative and the Fo
 english-language-arts-grade-11,11,ela,unit,6,"The Scarlet Letter: guilt and the community, the 1640s seen from 1850 (weeks 20 ",96,116,96,116,20,24
 english-language-arts-grade-11,11,ela,check,6,Check 2,117,119,117,119,24,24
 english-language-arts-grade-11,11,ela,respond,6,Check 2,120,120,120,120,24,24
-english-language-arts-grade-11,11,ela,unit,7,"The self in American poetry: Dickinson and Whitman, 1855 to 1890 (weeks 25 to 26",121,130,121,130,25,26
+english-language-arts-grade-11,11,ela,unit,7,The self in American poetry: Dickinson and Whitman (weeks 25 to 26). How do Dick,121,130,121,130,25,26
 english-language-arts-grade-11,11,ela,unit,8,"How the other half lived: Riis and the tenement, 1890 (weeks 27 to 28). What did",131,138,131,138,27,28
 english-language-arts-grade-11,11,ela,unit,9,"Inside the marriage, 1892 to 1916: Chopin, Gilman and Glaspell, with a satire pa",139,155,139,155,28,31
 english-language-arts-grade-11,11,ela,check,9,Check 3,156,158,156,158,32,32
@@ -452,7 +452,7 @@ english-language-arts-grade-5,5,ela,unit,4,"Water we share. ""How much of Earth'
 english-language-arts-grade-5,5,ela,check,4,Check 2,157,158,157,158,32,32
 english-language-arts-grade-5,5,ela,respond,4,Check 2,159,160,159,160,32,32
 english-language-arts-grade-6,6,ela,unit,1,"River town: the flood year. ""What does a river town keep, and what does it chang",1,32,1,32,1,7
-english-language-arts-grade-6,6,ela,unit,2,"The first written laws: Hammurabi's code. ""How did Hammurabi want his people to ",33,58,33,58,7,12
+english-language-arts-grade-6,6,ela,unit,2,"Laws on stone in ancient Babylon. ""How did Hammurabi want people to see him, and",33,58,33,58,7,12
 english-language-arts-grade-6,6,ela,check,2,Check 1,59,60,59,60,12,12
 english-language-arts-grade-6,6,ela,respond,2,Check 1,61,62,61,62,13,13
 english-language-arts-grade-6,6,ela,unit,3,"Reading the sky: how forecasters see a storm coming. ""How do forecasters know a ",63,86,63,86,13,18
@@ -492,7 +492,7 @@ english-language-arts-grade-9,9,ela,unit,3,"Four stories in translation: Russia,
 english-language-arts-grade-9,9,ela,check,3,Check 1,64,65,64,65,13,13
 english-language-arts-grade-9,9,ela,respond,3,Check 1,66,66,66,66,14,14
 english-language-arts-grade-9,9,ela,unit,4,Crossing into new worlds: four lives in print and on film (weeks 14 to 17). What,67,84,67,84,14,17
-english-language-arts-grade-9,9,ela,unit,5,"Speaking for the union, 1796 to 1863 (weeks 17 to 19). How did each speaker try ",85,95,85,95,17,19
+english-language-arts-grade-9,9,ela,unit,5,"Appeals for union, 1796 to 1863 (weeks 17 to 19). How did each writer or speaker",85,95,85,95,17,19
 english-language-arts-grade-9,9,ela,check,5,Check 2,96,98,96,98,20,20
 english-language-arts-grade-9,9,ela,respond,5,Check 2,99,99,99,99,20,20
 english-language-arts-grade-9,9,ela,unit,6,"Should school start later? Teen sleep, data and argument (weeks 20 to 24). Does ",100,116,100,116,20,24
@@ -669,15 +669,15 @@ english-language-development-grades-k-to-2,2,eld,respond,19,Grade 2 year-end (we
 english-language-development-grades-k-to-2,2,eld,unit,20,Fables and folktales. How does the problem get solved?,456,480,136,160,28,32
 environmental-science,12,science,unit,1,What sets the number of species? (weeks 1 to 4). Anchor: in a hay meadow at Roth,1,18,1,18,1,4
 environmental-science,12,science,unit,2,"Holding the soil (weeks 4 to 7). Anchor: on China's Loess Plateau, over the deca",19,33,19,33,4,7
-environmental-science,12,science,unit,3,"The water you drink (weeks 7 to 11). Anchor: in August 2014 about 400,000 people",34,51,34,51,7,11
+environmental-science,12,science,unit,3,"The water you drink (weeks 7 to 11). Anchor: about 400,000 people in and around ",34,51,34,51,7,11
 environmental-science,12,science,check,3,Course-level check 1,52,53,52,53,11,11
 environmental-science,12,science,respond,3,Course-level check 1,54,54,54,54,11,11
 environmental-science,12,science,unit,4,Turning off coal (weeks 11 to 14). Anchor: in 2012 Britain made about 40 per cen,55,69,55,69,11,14
-environmental-science,12,science,unit,5,The mines left behind (weeks 14 to 17). Anchor: more than 500 abandoned uranium ,70,85,70,85,14,17
+environmental-science,12,science,unit,5,The mines left behind (weeks 14 to 17). Anchor: abandoned uranium mines from the,70,85,70,85,14,17
 environmental-science,12,science,unit,6,"Two countries, two futures (weeks 18 to 20). Anchor: Japan's population has been",86,100,86,100,18,20
 environmental-science,12,science,check,6,"Course-level check 2, mid-year",101,102,101,102,21,21
 environmental-science,12,science,respond,6,"Course-level check 2, mid-year",103,103,103,103,21,21
-environmental-science,12,science,unit,7,Snakes in the Everglades (weeks 21 to 24). Anchor: in the far south of Everglade,104,117,104,117,21,24
+environmental-science,12,science,unit,7,Snakes in the Everglades (weeks 21 to 24). Anchor: in southern Everglades Nation,104,117,104,117,21,24
 environmental-science,12,science,unit,8,"The hottest blocks (weeks 24 to 27). Anchor: on one summer afternoon in 2017, vo",118,135,118,135,24,27
 environmental-science,12,science,unit,9,Designing for our own place (weeks 28 to 31). Anchor: in 2011 Philadelphia chose,136,155,136,155,28,31
 environmental-science,12,science,check,9,"Course-level check 3, year-end",156,158,156,158,32,32
@@ -959,7 +959,7 @@ math-grade-3,3,math,review,8,"Year review, part 1",149,151,149,151,30,31
 math-grade-3,3,math,check,8,Check 3,152,153,152,153,31,31
 math-grade-3,3,math,respond,8,Check 3,154,155,154,155,31,31
 math-grade-3,3,math,review,8,"Year review, part 2",156,160,156,160,32,32
-math-grade-4,4,math,unit,1,"Factors and multiples. ""How many rectangles can you make with a given area?""",1,8,1,8,1,2
+math-grade-4,4,math,unit,1,"Factors and multiples. ""How many rectangles with whole-number side lengths can y",1,8,1,8,1,2
 math-grade-4,4,math,unit,2,"Fraction equivalence and comparison. ""How can two different fractions be the sam",9,25,9,25,2,5
 math-grade-4,4,math,unit,3,"Fraction operations. ""What does it mean to add, subtract or multiply fractions?""",26,44,26,44,6,9
 math-grade-4,4,math,unit,4,"Tenths, hundredths and decimals. ""How can a decimal and a fraction name the same",45,55,45,55,9,11
@@ -1409,7 +1409,7 @@ physical-education-grades-k-to-2,2,physical-education,check,21,"Grade 2 year-end
 physical-education-grades-k-to-2,2,physical-education,respond,21,"Grade 2 year-end (week 27, days 66 and 67)",228,228,136,136,28,28
 physical-education-grades-k-to-2,2,physical-education,unit,22,"Safe near water, and looking back. What keeps me safe near water, and what did I",229,240,138,160,28,32
 physics,11,science,unit,1,"Push, pull, bounce (weeks 1 to 4). Anchor: two skaters standing still push off e",1,18,1,18,1,4
-physics,11,science,unit,2,Softer landings (weeks 4 to 6). Design problem: a bicycle helmet liner or a mode,19,30,19,30,4,6
+physics,11,science,unit,2,Softer landings (weeks 4 to 6). Design problem: a model crumple zone or parcel c,19,30,19,30,4,6
 physics,11,science,unit,3,Where will the spacecraft be? (weeks 7 to 10). Anchor: a spacecraft launched yea,31,46,31,46,7,10
 physics,11,science,unit,4,The first hill (weeks 10 to 13). Anchor: a cart released on a track (or a gravit,47,62,47,62,10,13
 physics,11,science,check,4,Course-level check 1,63,64,63,64,13,13

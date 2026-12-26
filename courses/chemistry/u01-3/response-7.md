@@ -9,7 +9,7 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 # Contact conference
 
-Sketch the book and shelf at rest with a label explaining the source of the supporting push.
+A book rests on a shelf. Sketch the place where the two surfaces meet. Label your sketch to explain where the push that holds the book up comes from.
 
 My independent response
 
