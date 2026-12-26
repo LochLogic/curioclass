@@ -3,7 +3,7 @@ from_day,to_day,what,where,minutes,error,note
 2,3,s01-X2,own,5,D,First five. Reconnect both groups.
 2,3,s01-X2,own,0,E,Same trace through the router.
 2,3,s01-X2,own,5,F,Second five. Match action to recipient.
-3,4,s01-X3,own,5,G,First five. Mask the remaining clue.
+3,4,s01-X3,own,5,G,First five. Mask the remaining clue. A safe rewrite missing the news also uses this slot to restore the news without exposing anyone. Do not assign G from that omission alone.
 3,4,s01-X3,own,5,H,Second five. Trace another reader.
 4,5,s01-X4,Set-up,1,I,Private feedback only. Repair in day 4 exit.
 6,7,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5,Warm-up,1,,Return fresh work in folders before retrieval.
