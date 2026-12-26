@@ -134,3 +134,146 @@ math-grade-8,s08,,term,distance,seeded from m8-coordinate-distance words (stage 
 math-grade-8,s08,,term,coordinate,seeded from m8-coordinate-distance words (stage 4 fix 2026-11-24),planned,yes
 math-grade-8,s08,,term,horizontal,seeded from m8-coordinate-distance words (stage 4 fix 2026-11-24),planned,yes
 math-grade-8,s08,,term,vertical,seeded from m8-coordinate-distance words (stage 4 fix 2026-11-24),planned,yes
+math-grade-8,u01-1,,term,line of symmetry,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,parallel,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,right triangle,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,parallelogram,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,rectangle,review of math-grade-4 u09-4,planned,no
+math-grade-8,u01-1,,term,point,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,endpoint,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,ray,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,line,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,segment,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,angle,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,vertex,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-1,,term,degree,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-1,,term,perpendicular,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-1,,term,protractor,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-1,,term,straight angle,review of math-grade-4 u09-3,planned,no
+math-grade-8,u01-1,,term,square unit,review of math-grade-5 u03-2,planned,no
+math-grade-8,u01-1,,model,Paper triangle folded on its line of symmetry,review of math-grade-4 u09-5,planned,
+math-grade-8,u01-1,,model,Turnable outline and marked corners,review of math-grade-3 u08-1,planned,
+math-grade-8,u01-1,,routine,Partner turns,review of math-grade-3 u05-1,planned,
+math-grade-8,u01-1,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair); planned only,planned,no
+math-grade-8,u01-1,,term,x-coordinate,review of math-grade-6 unit 7 (x-coordinate); planned only,planned,no
+math-grade-8,u01-1,,term,y-coordinate,review of math-grade-6 unit 7 (y-coordinate); planned only,planned,no
+math-grade-8,u01-1,,term,origin,review of math-grade-6 unit 7 (origin); planned only,planned,no
+math-grade-8,u01-1,,term,quadrant,review of math-grade-6 unit 7 (quadrant); planned only,planned,no
+math-grade-8,u01-1,,term,absolute value,review of math-grade-6 unit 7 (absolute value); planned only,planned,no
+math-grade-8,u01-1,,term,distance,review of math-grade-6 unit 7 (distance); planned only,planned,no
+math-grade-8,u01-1,,model,coordinate-plane,review of math-grade-6 unit 6 (coordinate-plane); planned only,planned,
+math-grade-8,u01-1,,term,scale drawing,review of math-grade-7 unit 1 (scale drawing); planned only,planned,no
+math-grade-8,u01-1,,term,scale factor,review of math-grade-7 unit 1 (scale factor); planned only,planned,no
+math-grade-8,u01-1,,term,scaled copy,review of math-grade-7 unit 1 (scaled copy); planned only,planned,no
+math-grade-8,u01-1,,term,triangle inequality,review of math-grade-7 unit 7 (triangle inequality); planned only,planned,no
+math-grade-8,u01-1,,term,supplementary,review of math-grade-7 unit 7 (supplementary); planned only,planned,no
+math-grade-8,u01-1,,term,polygon,review of math-grade-6 unit 1 (polygon); planned only,planned,no
+math-grade-8,u01-1,,term,reflection,review of math-grade-6 unit 7 (reflection); planned only; build the motion sense from the tracing,planned,yes
+math-grade-8,u01-1,,term,transformation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,translation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,rotation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,clockwise,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,counterclockwise,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,center of rotation,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,line of reflection,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,term,image,Unit 1 term for section 1.,planned,yes
+math-grade-8,u01-1,,notation,P′ for the image of P,Unit 1 notation for section 1.,planned,
+math-grade-8,u01-1,,notation,"(x,y) to (x+a,y+b)",Unit 1 notation for section 1.,planned,
+math-grade-8,u01-1,,notation,"Axis rules (x,-y) and (-x,y)",Unit 1 notation for section 1.,planned,
+math-grade-8,u01-1,,model,Tracing with a fixed reference point and marked paths,Unit 1 model for section 1.,planned,
+math-grade-8,u01-1,,routine,Exchange instructions without the prediction,Unit 1 routine for section 1.,planned,
+math-grade-8,u01-1,,routine,Replay a numbered chain,Unit 1 routine for section 1.,planned,
+math-grade-8,u01-1,,material,Translucent paper overlay with movable corner marks,Unit 1 material for section 1.,planned,
+math-grade-8,u01-1,,case,Turned flipped and doubled triangle puzzle,Unit 1 case for section 1.,planned,
+math-grade-8,u01-1,,case,Readiness 1 rectangle and scalene fold inventory,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Readiness 2 signed four-point plot,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Readiness 3 broken axis path,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Readiness 4 invented garden plan,Reserved for the final ten minutes on day 1. Record separately.,planned,
+math-grade-8,u01-1,,case,Strip closure and supplementary partner,Unit 1 case for section 1.,planned,
+math-grade-8,u01-1,,case,E2 crooked arrow route,"Reserved exit. Print three successive outlines of a crooked arrow on a square grid with the tail marked. For production move it seven left, then two down without turning.",planned,
+math-grade-8,u01-1,,case,E3 bent arms about H,Reserved exit. Print two bent arms on a grid about H. The first elbow is four squares right of H. Tips lie two farther right and one above the elbow.,planned,
+math-grade-8,u01-1,,case,E4 pennant and intermediate dot,"Reserved exit. On a grid with a marked center draw a pennant two right and one up from the center. Other corners lie five right and one up, and two right and three up. Star the first corner.",planned,
+math-grade-8,u01-1,,case,E5 fixed elbow with two directions,"Reserved exit. Show an L on a grid with elbow on a cross, arms eight up and three right. “Keep the elbow fixed. Point the long arm right and the short arm down.",planned,
+math-grade-8,u01-1,,case,Parallel mirrors and a slide,Unit 1 case for section 1.,planned,
+math-grade-8,u01-1,,case,E6 invented game board reflection,"Reserved exit. “A game board plan, invented for practice, has vertices (-4,1),(2,1),(2,-3),(-4,-3), one unit per square.",planned,
+math-grade-8,u01-2,,term,absolute value,review of math-grade-6 unit 7 (absolute value); planned only,planned,no
+math-grade-8,u01-2,,term,quadrant,review of math-grade-6 unit 7 (quadrant); planned only,planned,no
+math-grade-8,u01-2,,term,ordered pair,review of math-grade-6 unit 7 (ordered pair); planned only,planned,no
+math-grade-8,u01-2,,model,coordinate-plane,review of math-grade-6 unit 6 (coordinate-plane); planned only,planned,
+math-grade-8,u01-2,,model,Paper corner for a right angle,review of math-grade-4 u09-1,planned,
+math-grade-8,u01-2,,model,Tracing laid over an angle,review of math-grade-4 u09-1,planned,
+math-grade-8,u01-2,,term,protractor,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-2,,term,parallel,review of math-grade-4 u09-2,planned,no
+math-grade-8,u01-2,,term,vertical angles,review of math-grade-7 unit 7 (vertical angles); planned only,planned,no
+math-grade-8,u01-2,,term,corresponding,review of math-grade-7 unit 1 (corresponding); planned only; build the motion sense from the tracing,planned,yes
+math-grade-8,u01-2,,term,rigid transformation,Unit 1 term for section 2.,planned,yes
+math-grade-8,u01-2,,term,supporting line,Unit 1 term for section 2.,planned,yes
+math-grade-8,u01-2,,term,midpoint,review of math-grade-3 u06-4,planned,no
+math-grade-8,u01-2,,notation,x = c and y = c for vertical and horizontal lines,Unit 1 notation for section 2.,planned,
+math-grade-8,u01-2,,routine,Test a spoken rule at each corner,Unit 1 routine for section 2.,planned,
+math-grade-8,u01-2,,routine,Choose and compare overlay and measurement,Unit 1 routine for section 2.,planned,
+math-grade-8,u01-2,,model,Slanted ladder for line and angle tests,Unit 1 model for section 2.,planned,
+math-grade-8,u01-2,,model,Half-turn about the midpoint between crossings,Unit 1 model for section 2.,planned,
+math-grade-8,u01-2,,investigation,Four preservation tests under each rigid move,Unit 1 investigation for section 2.,planned,
+math-grade-8,u01-2,,case,E7 triangle rule with a separate reflection,"Reserved exit. “For triangle (-3,-4),(2,-4),(-3,-2), (a) write the rule for moving three left and two up. Verify all images. Use absolute values to show the horizontal side keeps its length.",planned,
+math-grade-8,u01-2,,case,E8 short tick on a turned strip,Reserved exit. Print a gridded strip between parallel lines with a five-square marked segment along one edge. A diagonal ray from its left end rises one for each square right.,planned,
+math-grade-8,u01-2,,case,Alternating triangle border,Unit 1 case for section 2.,planned,
+math-grade-8,u01-2,,case,E9 four blades and an interior dot,Reserved exit. Print a four-blade arrangement around O with a dot in each blade. The first dot lies three right and two below O. Make successive blades by clockwise quarter-turns.,planned,
+math-grade-8,u01-2,,case,E10 slide beyond a printed line,"Reserved exit. “A line goes through (1,-6) and (3,-1). It slides four right and ten up. Why is its image the same line or a distinct parallel?” Give an open grid.",planned,
+math-grade-8,u01-2,,case,M1 translated line with marked endpoints,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
+math-grade-8,u01-2,,case,M2 turn of a 62 degree opening,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
+math-grade-8,u01-2,,case,M3 vertical pair across a mirror,Reserved for day 11 opening. Return before the day 12 comparison.,planned,
+math-grade-8,u01-2,,case,Triangular composite around a corner,Unit 1 case for section 2.,planned,
+math-grade-8,u01-2,,case,E11 reflected square seam,Reserved exit. Print one square with labeled corners and empty grid space to its right. Mark its right edge as the seam. “Complete the pair by reflecting the left square across the seam.,planned,
+math-grade-8,u01-3,,term,quadrilateral,review of math-grade-4 u09-1,planned,no
+math-grade-8,u01-3,,term,vertical angles,review of math-grade-7 unit 7 (vertical angles); planned only,planned,no
+math-grade-8,u01-3,,term,supplementary,review of math-grade-7 unit 7 (supplementary); planned only,planned,no
+math-grade-8,u01-3,,term,congruent,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,sequence of transformations,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,map onto,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,transversal,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,alternate interior angles,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,corresponding angles,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,term,same-side interior angles,Unit 1 term for section 3.,planned,yes
+math-grade-8,u01-3,,model,Hinged square with changed openings,Unit 1 model for section 3.,planned,
+math-grade-8,u01-3,,model,Wedge carried between crossings,Unit 1 model for section 3.,planned,
+math-grade-8,u01-3,,routine,Check every vertex in boundary order,Unit 1 routine for section 3.,planned,
+math-grade-8,u01-3,,routine,Challenge a claim with an invariant measurement,Unit 1 routine for section 3.,planned,
+math-grade-8,u01-3,,case,E12 equal-area square and slanted parallelogram,"Reserved exit. Print two closed outlines with equal area marked on each. One is a square of side ten. The other is a parallelogram with base ten, height ten and top shifted sideways.",planned,
+math-grade-8,u01-3,,case,E13 route through a required first stop,"Reserved exit. On one grid label the corners in order (1,4),(1,7),(3,7),(4,4) and their targets (2,-6),(5,-6),(5,-8),(2,-9). The first corner must visit (4,-1) after move one.",planned,
+math-grade-8,u01-3,,case,One by sixteen and four by four comparison,Unit 1 case for section 3.,planned,
+math-grade-8,u01-3,,case,Curved outline span test,Unit 1 case for section 3.,planned,
+math-grade-8,u01-3,,case,E14 frames of perimeter 36,Reserved exit. “Two rectangular frames each have a boundary length of 36 units. One is 7 by 11. The other is 5 by 13.,planned,
+math-grade-8,u01-3,,case,E15 sideways transversal UXY and VYX,Reserved exit. Print two vertical parallel lines cut by a line climbing right. Label crossings X on the left and Y on the right. Put U above X on the left line and V below Y on the right.,planned,
+math-grade-8,u01-4,,model,Paper angle pieces that fill a whole,review of math-grade-4 u09-3,planned,
+math-grade-8,u01-4,,term,straight angle,review of math-grade-4 u09-3,planned,no
+math-grade-8,u01-4,,term,adjacent,review of math-grade-7 unit 7 (adjacent); planned only,planned,no
+math-grade-8,u01-4,,routine,Return and repair,review of math-grade-3 u05-1,planned,
+math-grade-8,u01-4,,term,angle sum,Unit 1 term for section 4.,planned,yes
+math-grade-8,u01-4,,term,exterior angle,Unit 1 term for section 4.,planned,yes
+math-grade-8,u01-4,,term,repeating unit,Unit 1 term for section 4.,planned,yes
+math-grade-8,u01-4,,model,Two turned triangle copies on a common parallel,Unit 1 model for section 4.,planned,
+math-grade-8,u01-4,,investigation,Rearrange corners and justify a straight angle,Unit 1 investigation for section 4.,planned,
+math-grade-8,u01-4,,routine,Written seam and angle questions before independent revision,Unit 1 routine for section 4.,planned,
+math-grade-8,u01-4,,case,E16 wide corner objection,"Reserved exit. Print a wide obtuse triangle with corners named R, S and T. Beside it draw a straight edge with a single point marked.",planned,
+math-grade-8,u01-4,,case,Exterior calculation with 39 and 74 degrees,Unit 1 case for section 4.,planned,
+math-grade-8,u01-4,,case,E17 ray LH splitting MLD,Reserved exit. Print triangle KLM with K left of L and M above the base between them horizontally. Extend KL beyond L to D. Draw ray LH parallel to KM pointing up and right inside angle MLD.,planned,
+math-grade-8,u01-4,,case,Parallelogram border anchor,Unit 1 case for section 4.,planned,
+math-grade-8,u01-4,,case,P1 parallel through A with exterior at C,Day 18 draft with peer questions. Independent revision and sole score on day 19.,planned,
+math-grade-8,u01-4,,case,P2 right triangle repeat in two directions,Day 18 draft with peer questions. Independent revision and sole score on day 19.,planned,
+math-grade-8,u01-4,,case,E18 alternating dots in a marked strip,Reserved exit. Print a row of equal upright rectangles seven wide and five high. Mark each with a dot. In the first and third the dot is one right and two up from the lower left.,planned,
+math-grade-8,u01-4,,case,S1 three images of a five-unit segment and line,Day 19 independent work. Keep this case out of practice.,planned,
+math-grade-8,u01-4,,case,S2 three images of a 47 degree opening,Day 19 independent work. Keep this case out of practice.,planned,
+math-grade-8,u01-4,,case,S3 horizontal pair under three moves,Day 19 independent work. Keep this case out of practice.,planned,
+math-grade-8,u01-4,,case,S4 triangle sequence and equal-area rectangles,Unit 1 case for section 4.,planned,
+math-grade-8,u01-4,,case,Retry opposite corners and symmetry fold,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry scaffold with a 35 degree opening,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry quadrilateral route or square area comparison,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry exterior and transversal from 43 degrees,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-4,,case,Retry square neighbors in rows and columns,Reserved for day 20 independent retry after group repair.,planned,
+math-grade-8,u01-1,,case,"Horizontal-first rebuild at (5,-3)",Day 2 guided practice.,planned,
+math-grade-8,u01-1,,case,"Move (6,-7) four left and eight up","Day 6 worked rule gives (2,1).",planned,
+math-grade-8,u01-1,,case,Seven by three coverage retry model,Day 6 guided rectangle. Count 21 squares.,planned,
+math-grade-8,u01-2,,case,28 degree practice ray,Day 8 scale reading before the angle tests.,planned,
+math-grade-8,u01-3,,case,64 degree transversal wedge,Day 15 practice. Same-side partner 116 degrees.,planned,
+math-grade-8,u01-4,,case,103 degree adjacent angle,Day 16 example. Exterior 77 degrees.,planned,
