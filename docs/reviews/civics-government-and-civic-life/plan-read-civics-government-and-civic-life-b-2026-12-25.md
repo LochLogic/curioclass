@@ -136,3 +136,70 @@ The following numbers refer to the exact changes in the table. Resolve these at 
 - **Minutes and marking.** The named blocks total 50 on all 63 days. A single serial 45-second response from each of 30 students takes 22½ minutes. Simultaneous pair turns count once per pair round. The 15 one-minute conferences on each of days 88 and 89 fit the 20 remaining writing minutes. Daily sorting and component marks belong to separate records. I found no requirement to combine two scales on the same record.
 - **Numerical checks.** E116 gives 20/100 and 25/110, or 20% and about 22.7%. E117 has pair totals 36, 39 and 47. The day 118 employment and labor-force data yield 10% and 12.5%, and output rises 3%. Item 5 on day 129 gives falls of 13 and 8 units. Those keys agree with the data.
 - **Source limits.** This was a plan read. The linked source checks in the table are targeted. I did not inspect source CSVs, day pages or other grades’ day materials. The only schedule rows queried were 87, 93, 100, 112, 113, 115 and 116. I cannot certify dated source rows, print rights for the final Squaxin Island Tribe selection, unmade local variants, the final word counts, sensitivity review or classroom speed. The blocked public-question bank already has a Constitution fallback at u05-1.md:140. No newly refused source is being relied on.
+
+## Fixes applied (2026-12-25)
+
+- 1. Applied. Kept Plessy and Brown and required actual dissents from Plessy and Obergefell. The scope allows at least two decisions. Brown’s contrary argument stays attributed to lower courts.
+- 2. Applied. Reallocated one rehearsal minute for four 15-second changes.
+- 3. Applied. Replaced fictional tax pairings with unpaired Massachusetts and Boston evidence plus a separate state application.
+- 4. Applied. Added Chapter V, Section II and a bounded comparison, distinct from New York and the class state.
+- 5. Applied. Used the named Puyallup sources and Medicine Creek Treaty. Only the town and setting are fictional.
+- 6. Applied. Replaced conclusions with a dated balance, disputed distribution, invoice, payroll and labor proposal.
+- 7. Applied. Labeled grade 7 section 8.1 planned only and supplied the participation evidence.
+- 8. Applied. Replaced the assumed chart with an extension of grade 5 day 4.
+- 9. Applied. Provided supervised completion, delayed comments and five protected interpretation minutes before revision.
+- 10. Applied. Moved duplicate-source and amendment repairs into distinct work slots on 79 and assigned the other contrasts to work.
+- 11. Applied. Added notice and opportunity to answer to the permit repair with a joint recheck.
+- 12. Applied. Made secession motive an inference from the reported demand and vote rather than a stated purpose.
+- 13. Applied. Separated opening cues from work repairs and protected conferences and day 93 credit checks.
+- 14. Applied. Added component-specific transfer prompts and keys within the four seating groups.
+- 15. Applied. Restored 13 solo minutes on 113, 115 and 116 including ten unaided.
+- 16. Partly. Qualified the Roman and civics returns. The scope and generated day 100 note still assert grade 7 use.
+- 17. Applied. Required one matched adoption test with two specific decision records.
+- 18. Applied. Moved owed slips before opening and retained 15 minutes for the claim.
+- 19. Applied. Used an incomplete answer about Congress and required the editor to correct the inference.
+- 20. Applied. Required a replacement rule showing both eligibility and fair procedure.
+- 21. Applied. Required a supported civic obligation to both affected parties.
+- 22. Partly. Counted the four complete fictional records at 178 words with shared headings. The combined order and accessible form still need a final count.
+- 23. Applied. Changed the juror practice to photographs and staggered route dates on one timeline.
+- 24. Partly. Assigned all of R to oral reading and supplied numbered cues. The licensed or credited selections and accessible packet still need a combined count.
+- 25. Applied. Required a public servant’s evidence in a constructive recommendation.
+- 26. Applied. Separated the credited visitor-guide diagnostic from the court opinion exit.
+- 27. Applied. Limited modeling to a single position and paired practice to source independence.
+- 28. Applied. Integrated the paired judgments into annotated products.
+- 29. Applied. Separated P and N, individual response spaces and the movement-to-goal readiness link.
+- 30. Applied. Used one supported judgment or annotated response for each listed exit.
+- 31. Applied. Replaced area command lists with research questions and supplied component cues and a bounded comparison.
+- 32. Applied. Scheduled two 90-minute marking blocks between classes including a daytime option.
+- 33. Applied. Tied the next check to the underlined detail on 95.
+- 34. Applied. Marked supplemental sources for checking and retained constitutional fallbacks.
+- 35. Applied. Added a fourth file with screening pending after the test.
+- 36. Applied. Added a separately credited email outreach note to P.
+- 37. Applied. Added training and a separate group discussion passage for teaching. Reserved email outreach.
+- 38. Applied. Replaced rehearsed verdicts with isolated source-reading operations.
+- 39. Applied. Used annotated maps, directory entries, captions and bounded comparisons.
+- 40. Applied. Used process traces, linked arrows and distinct seat and graph cells.
+- 41. Applied. Added exact short cues for the full sitting and payment arrows with reasons.
+- 42. Applied. Added separate reservation notes for each transfer variant.
+- 43. Partly. Specified cue, source and heading budgets and subdivided the six minutes. Full two-state packet counts and a timed trial await the selected state and permitted passage.
+- 44. Applied. Recast the slips as single evidence-based claims.
+- 45. Applied. Used one judgment per record and separate institution and site responses.
+- 46. Applied. Replaced the ferry duplicate-name concern with an access objection.
+- 47. Applied. Switched E125 to lighting inspections and restored all testing context on 126.
+- 48. Applied. Moved sorting after class and reserved a minute for seated returns.
+- 49. Partly. Reconciled provisional marking at 90 and 60 minutes for 30. Timed marking samples remain outstanding.
+- 50. Partly. Specified two federal passages and separate panel budgets. The assembled source and response folio needs counting.
+- 51. Applied. Added real income and a qualified budget inference while retaining rates and the six-measure practice.
+- 52. Applied. Removed the generic transfer question and added the clinic authority limit.
+- 53. Applied. Matched fresh records to acquisition, eligibility and independent judgment within groups.
+- 54. Applied. Added an aid order and partial delivery record for a provisional leadership judgment.
+- 55. Applied. Required repair of a mismatched opinion citation from scattered attributes.
+- 56. Applied. Separated fund entries and appropriations so the tax links must be traced.
+- 57. Applied. Added an all-student continuity arrow and retry before writing.
+- 58. Applied. Added a factory contract and negotiated pay to the nonprofit placement.
+- 59. Applied. Restored 5.1 ownership and pointed to the numbered shapes in 5.4.
+- 60. Applied. Restored 7.1 ownership with all subparts and linked the complete 7.6 shape set.
+- 61. Applied. Identified grade 5 day 120 as the written due-process review.
+- 62. Applied. Tied repair to actual comments or moved it ahead of the ten-minute revision.
+- 63. Applied. Identified grade 3 property tax review and the planned-only 7.5 link.
+- 64. Applied. Added T to the register and citizenship route while preserving B.
