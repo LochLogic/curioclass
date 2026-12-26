@@ -1,0 +1,32 @@
+material,made_day,used_days,kept_in,per,note,scored
+pencil,1,1 2 3 4 5 6 7 8 9 10 11,folder,student,Provide blank paper too.,no
+ruler,1,1 2 10 11,folder,student,Or mark a strip from the scale.,no
+notebook,1,1 2 3 4 5 6 7 8 9 11,folder,student,Put away before check.,no
+question board,1,1 3 4 5 8 9,wall,room,Keep supporting questions visible during practice.,no
+record sheet,1,1 2 3 4 5 6 7 8 9 10 11,teacher folder,room,Use private notes and a single component scale.,no
+family note,1,1,home,student,English and Spanish.,no
+boards,2,2,folder,student,Use paper held up as needed.,no
+sources-1.md,1,1 2 3,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-1.md,1,1,folder,student,Cover until exit. Pair with half slip.,no
+sources-2.md,2,2,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-2.md,2,2,folder,student,Cover until exit. Pair with half slip.,no
+sources-3.md,3,3 4,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-3.md,3,3,folder,student,Cover until exit. Pair with half slip.,no
+sources-4.md,4,4,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-4.md,4,4,folder,student,Cover until exit. Pair with half slip.,no
+sources-5.md,5,5 9,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-5.md,5,5,folder,student,Cover until exit. Pair with half slip.,no
+sources-6.md,6,6 9,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-6.md,6,6,folder,student,Cover until exit. Pair with half slip.,no
+sources-7.md,7,7,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-7.md,7,7,folder,student,Cover until exit. Pair with half slip.,no
+sources-8.md,8,8 9,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-8.md,8,8,folder,student,Cover until exit. Pair with half slip.,no
+sources-9.md,9,9,folder,student,Two-sided source sheet. Keep for listed days.,no
+evidence-9.md,9,9,folder,student,Cover until exit. Pair with half slip.,no
+half slip,1,1 2 3 4 5 6 7 8 9,teacher folder,student,Fresh daily copy. Return privately.,no
+packet.md,10,10 11,teacher folder,student,"Folded assessment evidence. Collect, then return privately.",no
+response sheet,10,10 11,teacher folder,student,Numbered check and room for grid responses.,no
+key-map.md,10,10 11,teacher folder,room,Defer if work is owed.,no
+transfer panel,11,11,folder,student,Choose transfer-1.md through transfer-5.md by need. Scan s01-X11 at the desk during the day 11 exit. Give feedback immediately. Students keep their papers throughout.,no
+key-transfer.md,11,11,teacher folder,room,Reveal assigned example only after individual work.,no
