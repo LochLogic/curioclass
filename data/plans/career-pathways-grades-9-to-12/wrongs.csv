@@ -982,3 +982,21 @@ s02-X92,The gap proves next year’s timetable too,,,A,Use the matching private 
 s02-P13-3,The national median is Sam’s offer.,,,A,It gives a national comparison for the named year. The actual starting offer needs the posting.
 s02-P16-5,Everything changes.,,,F,Identify the affected test or comparison and explain how the changed requirement affects the verdict. A recorded observation may stay the same.
 s02-P20-3,The whole piece is better.,,,F,Locate a specific change beside the original and explain which feedback or criterion it addresses.
+s02-P22-1,Group by the largest paycheck.,,,B,Pay alone does not establish preparation.
+s02-P22-2,Both show local dollars per hour.,,,A,The place and period were lost.
+s02-P22-3,Any two dollar amounts will do.,,,E,The time units may differ.
+s02-P23-1,Annual wage.,,,B,Pay does not locate the workplace.
+s02-P23-2,I will pick a column because it comes first.,,,F,Position supplies no reason for using the column.
+s02-P24-1,Use last month’s timetable without checking the date.,,,A,The source covers a different period.
+s02-P24-2,I can decide from the job title alone.,,,F,The title supplies no work evidence.
+s02-P25-1,Reread only the title.,,,F,A correct title can sit above an incomplete record.
+s02-P25-2,I will just try harder.,,,F,Effort gives no test of the result.
+s02-P26-1,Check only the time saved.,,,F,Speed alone gives no evidence of precision.
+s02-P26-2,The sketch should look impressive.,,,F,Appearance alone does not test a requirement.
+s02-P27-1,The learner enjoyed the demonstration.,,,F,Enjoyment gives no evidence of independent work.
+s02-P27-2,I need a quieter seat.,,,F,A condition alone does not say how to check.
+s02-P28-1,Sam must have a different task now.,,,F,The same work can happen in a new place.
+s02-P28-2,Use the current rule without identifying a year or record.,,,A,The date and source cannot be verified.
+s02-P29-1,Show only the date on a clean copy.,,,F,The date cannot show the effect of feedback.
+s02-P29-2,I will copy it neatly without checking the comment.,,,F,Appearance does not address the marked problem.
+s02-P29-3,The highest wage replaces every goal.,,,B,Pay alone ignores the stated purpose.
