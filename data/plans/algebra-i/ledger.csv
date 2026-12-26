@@ -840,3 +840,162 @@ algebra-i,u04-7,,case,Double after subtracting,review of algebra-i u04-6 [Double
 algebra-i,u04-7,,term,inverse function,review of algebra-i u04-6 [inverse function]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
 algebra-i,u04-7,,case,Negative rise repair,Contrast a rise from negative eighteen to negative twelve with positive height.,planned,
 algebra-i,u04-7,,case,Axis order recall,"Read the input in (31,87) while sorting returned work.",planned,
+algebra-i,u05-1,,model,tape-diagram,review of math-grade-7 u04-2 [tape-diagram]. planned only. Restore the whole from ten equal spans on day 84.,planned,
+algebra-i,u05-1,,term,percent increase,review of math-grade-7 u04-2 [percent increase]. planned only. Restore the whole from ten equal spans on day 84.,planned,no
+algebra-i,u05-1,,term,percent decrease,review of math-grade-7 u04-2 [percent decrease]. planned only. Restore the whole from ten equal spans on day 84.,planned,no
+algebra-i,u05-1,,term,decimal multiplier,review of math-grade-7 u04-2 [decimal multiplier]. planned only. Restore the whole from ten equal spans on day 84.,planned,no
+algebra-i,u05-1,,term,linear function,review of math-grade-8 s06 [linear function]. planned only. Check the effect of equal changes in input.,planned,no
+algebra-i,u05-1,,term,function,review of math-grade-8 s06 [function]. planned only. Check the effect of equal changes in input.,planned,no
+algebra-i,u05-1,,term,integer exponent,review of math-grade-8 s07 [integer exponent]. planned only. Check a short chain of powers both ways.,planned,no
+algebra-i,u05-1,,term,zero exponent,review of math-grade-8 s07 [zero exponent]. planned only. Check a short chain of powers both ways.,planned,no
+algebra-i,u05-1,,term,negative exponent,review of math-grade-8 s07 [negative exponent]. planned only. Check a short chain of powers both ways.,planned,no
+algebra-i,u05-1,,term,power,review of math-grade-8 s07 [power]. planned only. Check a short chain of powers both ways.,planned,no
+algebra-i,u05-1,,term,initial value,review of math-grade-8 u03-1 [initial value]. planned only. Rebuild one expression and explain a step to a partner.,planned,no
+algebra-i,u05-1,,routine,Supply a missing representation,review of math-grade-8 u03-1 [Supply a missing representation]. planned only. Rebuild one expression and explain a step to a partner.,planned,
+algebra-i,u05-1,,routine,Partner turns,review of math-grade-8 u03-1 [Partner turns]. planned only. Rebuild one expression and explain a step to a partner.,planned,
+algebra-i,u05-1,,term,quotient,review of math-grade-8 u03-2 [quotient]. planned only. Divide the later amount by the earlier one.,planned,no
+algebra-i,u05-1,,case,Unit 5 growing strip,review of algebra-i u04-7 [Unit 5 growing strip]. planned only. Return the readiness work and use a different length for support.,planned,
+algebra-i,u05-1,,case,Unit 5 shrinking strip,review of algebra-i u04-7 [Unit 5 shrinking strip]. planned only. Return the readiness work and use a different length for support.,planned,
+algebra-i,u05-1,,model,function-table,review of algebra-i u04-7 [function-table]. planned only. Build both counter columns from the updates.,planned,
+algebra-i,u05-1,,term,function notation,review of algebra-i u04-7 [function notation]. planned only. Build both counter columns from the updates.,planned,no
+algebra-i,u05-1,,term,predict,review of algebra-i u04-7 [predict]. planned only. Build both counter columns from the updates.,planned,no
+algebra-i,u05-1,,routine,Mark the common vertical slice,review of algebra-i u04-3 [Mark the common vertical slice]. planned only. Compare the outputs at one shared input.,planned,
+algebra-i,u05-1,,case,Two rising distances,review of algebra-i u04-3 [Two rising distances]. planned only. Compare the outputs at one shared input.,planned,
+algebra-i,u05-1,,term,input,review of algebra-i u04-1 [input]. planned only. Label rounds and counts separately.,planned,no
+algebra-i,u05-1,,term,output,review of algebra-i u04-1 [output]. planned only. Label rounds and counts separately.,planned,no
+algebra-i,u05-1,,term,interval,review of algebra-i u04-2 [interval]. planned only. Locate the start and mark equal input widths.,planned,no
+algebra-i,u05-1,,model,graph-of-function,review of algebra-i u04-2 [graph-of-function]. planned only. Locate the start and mark equal input widths.,planned,
+algebra-i,u05-1,,term,vertical intercept,review of algebra-i u04-2 [vertical intercept]. planned only. Locate the start and mark equal input widths.,planned,no
+algebra-i,u05-1,,term,equation,review of algebra-i u02-1 [equation]. planned only. Substitute the recovered input to test the rule.,planned,no
+algebra-i,u05-1,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Substitute the recovered input to test the rule.,planned,
+algebra-i,u05-1,,term,factor,review of algebra-i u02-2 [factor]. planned only. Keep the initial factor separate. Reverse a linear rule for retrieval.,planned,no
+algebra-i,u05-1,,term,formula,review of algebra-i u02-2 [formula]. planned only. Keep the initial factor separate. Reverse a linear rule for retrieval.,planned,no
+algebra-i,u05-1,,term,rearrange,review of algebra-i u02-2 [rearrange]. planned only. Keep the initial factor separate. Reverse a linear rule for retrieval.,planned,no
+algebra-i,u05-1,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Test the boundary and inclusion.,planned,no
+algebra-i,u05-1,,term,linear,review of algebra-i u03-2 [linear]. planned only. Compare a fixed gain with repeated scaling.,planned,no
+algebra-i,u05-1,,term,nonlinear,review of algebra-i u03-2 [nonlinear]. planned only. Compare a fixed gain with repeated scaling.,planned,no
+algebra-i,u05-1,,term,equal differences,Day 85. Subtracting successive outputs over equal input widths always gives the same change.,planned,yes
+algebra-i,u05-1,,term,equal factors,Day 85. Dividing each output by the preceding one gives the same number over equal input steps.,planned,yes
+algebra-i,u05-1,,term,constant rate,Day 85. Each input unit brings the same signed change in output.,planned,yes
+algebra-i,u05-1,,term,percent rate,Day 85. The change per hundred of the current amount for one step.,planned,yes
+algebra-i,u05-1,,term,exponential,Day 85. A positive amount changes by a fixed positive multiplier other than one for each unit step.,planned,yes
+algebra-i,u05-1,,term,exponential growth,Day 85. The repeated factor exceeds one.,planned,yes
+algebra-i,u05-1,,term,exponential decay,Day 85. The repeated factor lies between zero and one.,planned,yes
+algebra-i,u05-1,,term,growth factor,Day 86. The multiplier for one input step.,planned,yes
+algebra-i,u05-1,,notation,a(b)^n,Separate the starting amount from n copies of the base.,planned,
+algebra-i,u05-1,,model,Copies and product arrows,Day 86. One arrow links the original cluster to its three copies.,planned,
+algebra-i,u05-1,,routine,Check the gaps before the ratios,Measure each input interval before comparing changes.,planned,
+algebra-i,u05-1,,case,Add or multiply from ten,Contrast the first three entries for adding three and tripling.,planned,
+algebra-i,u05-1,,case,Counter race,Day 84. Add five from 20 or double from two. The lead changes at round five.,planned,
+algebra-i,u05-1,,case,Ten spans of fifty centimeters,Day 84. Remove two equal spans for the readiness repair.,planned,
+algebra-i,u05-1,,case,Function and doubling retrieval,"Day 84. Compare 2n + 3 with 4, 8, 16 and recover two powers.",planned,
+algebra-i,u05-1,,case,Missing equal step,Day 85. Insert 23 between 17 and 29 when the gap spans two steps.,planned,
+algebra-i,u05-1,,case,Two falling rows,Day 85. Contrast steady losses from 37 with retention from 125.,planned,
+algebra-i,u05-1,,case,Doubling seven,Day 85. Check the change arrows through 56.,planned,
+algebra-i,u05-1,,case,Copies of four dots,Day 86. Count steps to 108 and locate the first height.,planned,
+algebra-i,u05-1,,case,Products starting at seven,Day 86. Fill the fourth height at 189.,planned,
+algebra-i,u05-1,,case,E84 later lead,Reserve the two short rows starting at one and ten.,planned,
+algebra-i,u05-1,,case,E85 unnamed tables,Reserve the 18 and 80 starts. Keep the second row off practice displays before E95.,planned,
+algebra-i,u05-1,,case,E86 twenty tiles,Reserve tripling and the zero-round explanation.,planned,
+algebra-i,u05-2,,term,percent decrease,review of math-grade-7 u04-2 [percent decrease]. planned only. Use the shorter length as the next whole.,planned,no
+algebra-i,u05-2,,term,decimal multiplier,review of math-grade-7 u04-2 [decimal multiplier]. planned only. Use the shorter length as the next whole.,planned,no
+algebra-i,u05-2,,routine,Step back to zero input,review of math-grade-8 u03-2 [Step back to zero input]. planned only. Day 87. Undo the factor by division.,planned,
+algebra-i,u05-2,,term,ordered pair,review of math-grade-8 s06 [ordered pair]. planned only. Check for adjacent inputs before taking ratios.,planned,no
+algebra-i,u05-2,,term,initial value,review of algebra-i u04-2 [initial value]. planned only. Restore the point at zero and check the next height.,planned,no
+algebra-i,u05-2,,model,coordinate-plane,review of algebra-i u04-2 [coordinate-plane]. planned only. Restore the point at zero and check the next height.,planned,
+algebra-i,u05-2,,model,function-table,review of algebra-i u04-2 [function-table]. planned only. Restore the point at zero and check the next height.,planned,
+algebra-i,u05-2,,term,intercept,review of algebra-i u04-2 [intercept]. planned only. Restore the point at zero and check the next height.,planned,no
+algebra-i,u05-2,,term,decreasing,review of algebra-i u04-2 [decreasing]. planned only. Restore the point at zero and check the next height.,planned,no
+algebra-i,u05-2,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Label the quantity named by the output.,planned,no
+algebra-i,u05-2,,routine,Group before dividing,review of algebra-i u02-3 [Group before dividing]. planned only. Keep the adjusted output together on day 88.,planned,
+algebra-i,u05-2,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Verify the order sign and test equality.,planned,no
+algebra-i,u05-2,,routine,Private correction and fresh retry,review of algebra-i u04-7 [Private correction and fresh retry]. planned only. Day 89. Correct the retained rule and then try a new match.,planned,
+algebra-i,u05-2,,case,Retention grid repair,Use a hundred grid to separate the 20 percent lost from the 80 percent remaining.,planned,
+algebra-i,u05-2,,term,decay factor,Day 87. The share of the current amount kept in one step of repeated loss.,planned,yes
+algebra-i,u05-2,,term,unitless,Day 87. Dividing quantities in identical units leaves no measurement unit.,planned,yes
+algebra-i,u05-2,,routine,Recover one step and check forward,"Divide adjacent positive outputs, work back to zero and verify both points.",planned,
+algebra-i,u05-2,,model,Nested length marks,Day 87. Mark each eighth on the newly shortened segment.,planned,
+algebra-i,u05-2,,routine,Sort two representations at a time,Day 89. Remove descriptions before matching plotted points.,planned,
+algebra-i,u05-2,,case,Eighth of a shrinking length,Start at 96 centimeters and keep seven eighths twice.,planned,
+algebra-i,u05-2,,case,Missing start before 28,Adjacent outputs 28 and 11.2 give 70 at zero.,planned,
+algebra-i,u05-2,,case,Two thirds from 81,Compare successive losses through 24.,planned,
+algebra-i,u05-2,,case,Half steps from 112,Read the next height from a graph with a visible start.,planned,
+algebra-i,u05-2,,case,Adjacent pairs without units,Use 48 and 16 to recover 144 and use 12 and 8 to recover 27.,planned,
+algebra-i,u05-2,,case,Two separate decay decks,Match half and one third before plotting a two-thirds row.,planned,
+algebra-i,u05-2,,case,E87 colored square,Reserve the 64-square-centimeter area with a quarter lost.,planned,
+algebra-i,u05-2,,case,E88 marked mass graph,Reserve 30 and 15 grams at hours one and two. Revise on day 89.,planned,
+algebra-i,u05-2,,case,E89 two close matches,Reserve the choice between 30 and 32 at round two.,planned,
+algebra-i,u05-3,,term,negative exponent,review of math-grade-8 s07 [negative exponent]. planned only. Step back through the reference time by division.,planned,no
+algebra-i,u05-3,,term,zero exponent,review of math-grade-8 s07 [zero exponent]. planned only. Step back through the reference time by division.,planned,no
+algebra-i,u05-3,,term,scale,review of math-grade-8 u03-1 [scale]. planned only. Check what one space represents in each direction.,planned,no
+algebra-i,u05-3,,term,origin,review of math-grade-8 u03-1 [origin]. planned only. Check what one space represents in each direction.,planned,no
+algebra-i,u05-3,,routine,Read axis units before comparing slopes,review of math-grade-8 u03-1 [Read axis units before comparing slopes]. planned only. Check what one space represents in each direction.,planned,
+algebra-i,u05-3,,term,elapsed time,review of math-grade-7 u02-3 [elapsed time]. planned only. Contrast a duration with a completed move.,planned,no
+algebra-i,u05-3,,term,independent variable,review of math-grade-7 u02-2 [independent variable]. planned only. Day 91. Decide which input determines the score.,planned,no
+algebra-i,u05-3,,term,dependent variable,review of math-grade-7 u02-2 [dependent variable]. planned only. Day 91. Decide which input determines the score.,planned,no
+algebra-i,u05-3,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Identify the time and the value at that time separately.,planned,no
+algebra-i,u05-3,,notation,f(x) and y = f(x),review of algebra-i u04-1. planned only. Locate the input in parentheses before labeling its height.,planned,
+algebra-i,u05-3,,term,ordered pair,review of algebra-i u04-1 [ordered pair]. planned only. Identify the time and the value at that time separately.,planned,no
+algebra-i,u05-3,,case,Two lamp displays,review of algebra-i u04-1 [Two lamp displays]. planned only. Identify the time and the value at that time separately.,planned,
+algebra-i,u05-3,,term,domain,review of algebra-i u04-4 [domain]. planned only. Decide which inputs and heights belong before connecting points.,planned,no
+algebra-i,u05-3,,term,range,review of algebra-i u04-4 [range]. planned only. Decide which inputs and heights belong before connecting points.,planned,no
+algebra-i,u05-3,,term,continuous,review of algebra-i u04-4 [continuous]. planned only. Decide which inputs and heights belong before connecting points.,planned,no
+algebra-i,u05-3,,term,discrete,review of algebra-i u04-4 [discrete]. planned only. Decide which inputs and heights belong before connecting points.,planned,no
+algebra-i,u05-3,,model,coordinate-plane,review of algebra-i u04-4 [coordinate-plane]. planned only. Decide which inputs and heights belong before connecting points.,planned,
+algebra-i,u05-3,,model,graph-of-function,review of algebra-i u04-2 [graph-of-function]. planned only. Find what happens on the axes and where the inputs stop.,planned,
+algebra-i,u05-3,,term,vertical intercept,review of algebra-i u04-2 [vertical intercept]. planned only. Find what happens on the axes and where the inputs stop.,planned,no
+algebra-i,u05-3,,term,horizontal intercept,review of algebra-i u04-2 [horizontal intercept]. planned only. Find what happens on the axes and where the inputs stop.,planned,no
+algebra-i,u05-3,,model,function-table,review of algebra-i u04-2 [function-table]. planned only. Find what happens on the axes and where the inputs stop.,planned,
+algebra-i,u05-3,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Test the endpoint after reversing the inequality.,planned,no
+algebra-i,u05-3,,term,reference time,Day 90. The moment labeled zero for measuring earlier and later offsets.,planned,yes
+algebra-i,u05-3,,term,exponential function,Day 91. A rule of the form f(t) = a(b)^t with positive a and positive b other than one.,planned,yes
+algebra-i,u05-3,,model,Reference line with reversible arrows,Place the observation at zero and work outward both ways.,planned,
+algebra-i,u05-3,,routine,Mark allowed inputs before heights,Choose the input set before placing the graph points.,planned,
+algebra-i,u05-3,,case,Earlier half steps from 48,Trace back to 192 and select a window that includes it.,planned,
+algebra-i,u05-3,,case,Three halves around 32,Keep fractional heights exact before plotting.,planned,
+algebra-i,u05-3,,case,Completed moves and points,Begin at five points and quadruple through move three.,planned,
+algebra-i,u05-3,,case,Elapsed time overlays,Use a rising curve from 16 and a falling curve from 36.,planned,
+algebra-i,u05-3,,case,E90 hours around twelve,Reserve the tripling clock with two earlier hours.,planned,
+algebra-i,u05-3,,case,E91 folds and volume,Reserve the six-fold drawing and the continuous liquid graph.,planned,
+algebra-i,u05-3,,case,E92 two domains on blank grids,Reserve starts of six and eighteen for the two graphs. Revise on day 93.,planned,
+algebra-i,u05-4,,term,line of symmetry,review of math-grade-8 u01-1 [line of symmetry]. planned only. Compare heights at equal distances from a candidate mirror.,planned,no
+algebra-i,u05-4,,term,reflection,review of math-grade-8 u01-1 [reflection]. planned only. Compare heights at equal distances from a candidate mirror.,planned,no
+algebra-i,u05-4,,term,percent increase,review of math-grade-7 u04-2 [percent increase]. planned only. Recover the change per hundred after accounting for the original.,planned,no
+algebra-i,u05-4,,term,percent decrease,review of math-grade-7 u04-2 [percent decrease]. planned only. Recover the change per hundred after accounting for the original.,planned,no
+algebra-i,u05-4,,term,decimal multiplier,review of math-grade-7 u04-2 [decimal multiplier]. planned only. Recover the change per hundred after accounting for the original.,planned,no
+algebra-i,u05-4,,case,Valley secant,review of algebra-i u04-2 [Valley secant]. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,
+algebra-i,u05-4,,notation,"[a,b]",review of algebra-i u04-2. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,
+algebra-i,u05-4,,term,secant,review of algebra-i u04-2 [secant]. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,no
+algebra-i,u05-4,,term,maximum,review of algebra-i u04-2 [maximum]. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,no
+algebra-i,u05-4,,term,minimum,review of algebra-i u04-2 [minimum]. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,no
+algebra-i,u05-4,,term,increasing,review of algebra-i u04-2 [increasing]. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,no
+algebra-i,u05-4,,term,decreasing,review of algebra-i u04-2 [decreasing]. planned only. Trace between labeled endpoints and distinguish an attained height from a limit.,planned,no
+algebra-i,u05-4,,term,average rate of change,review of algebra-i u04-3 [average rate of change]. planned only. Day 93. Keep both changes in matching order.,planned,no
+algebra-i,u05-4,,model,Secant through endpoints,review of algebra-i u04-3 [Secant through endpoints]. planned only. Day 93. Keep both changes in matching order.,planned,
+algebra-i,u05-4,,notation,(f(b) - f(a))/(b - a),review of algebra-i u04-3. planned only. Divide changes taken in the same direction on day 93.,planned,
+algebra-i,u05-4,,model,scatter-plot,review of algebra-i u03-2 [scatter-plot]. planned only. Connect a vertical gap to the recorded quantity and report to the supported place.,planned,
+algebra-i,u05-4,,term,scatter plot,review of algebra-i u03-2 [scatter plot]. planned only. Connect a vertical gap to the recorded quantity and report to the supported place.,planned,no
+algebra-i,u05-4,,case,Offset gauge,review of algebra-i u03-2 [Offset gauge]. planned only. Connect a vertical gap to the recorded quantity and report to the supported place.,planned,
+algebra-i,u05-4,,term,precision,review of algebra-i u03-2 [precision]. planned only. Connect a vertical gap to the recorded quantity and report to the supported place.,planned,no
+algebra-i,u05-4,,term,residual,review of algebra-i u03-2 [residual]. planned only. Connect a vertical gap to the recorded quantity and report to the supported place.,planned,no
+algebra-i,u05-4,,routine,Align scales before comparing,review of algebra-i u04-3 [Align scales before comparing]. planned only. Use one pair of axes for the different factors.,planned,
+algebra-i,u05-4,,term,domain,review of algebra-i u04-4 [domain]. planned only. Use whole bounce counts and continuous elapsed hours.,planned,no
+algebra-i,u05-4,,model,coordinate-plane,review of algebra-i u04-4 [coordinate-plane]. planned only. Use whole bounce counts and continuous elapsed hours.,planned,
+algebra-i,u05-4,,model,function-table,review of algebra-i u04-7 [function-table]. planned only. Rebuild interval evidence before revising the marked graph feature.,planned,
+algebra-i,u05-4,,term,function notation,review of algebra-i u04-7 [function notation]. planned only. Rebuild interval evidence before revising the marked graph feature.,planned,no
+algebra-i,u05-4,,term,slope,review of algebra-i u04-7 [slope]. planned only. Rebuild interval evidence before revising the marked graph feature.,planned,no
+algebra-i,u05-4,,routine,Private correction and fresh retry,review of algebra-i u04-7 [Private correction and fresh retry]. planned only. Rebuild interval evidence before revising the marked graph feature.,planned,
+algebra-i,u05-4,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Compare the boundary with the full solution.,planned,no
+algebra-i,u05-4,,term,end behavior,Day 95. What happens to outputs as inputs continue farther along the domain.,planned,yes
+algebra-i,u05-4,,term,extrema,Day 95. The maximum and minimum values if attained.,planned,yes
+algebra-i,u05-4,,routine,Hold the start and vary the factor,Predict the order at positive times before uncovering curves.,planned,
+algebra-i,u05-4,,model,Curves through one initial point,Compare four factors on identical scales.,planned,
+algebra-i,u05-4,,investigation,Compare trial bounce factors,Day 94. Choose an origin and scales to compare estimates with supplied records. Practice only.,planned,
+algebra-i,u05-4,,case,Secants on a doubling table,Day 93. Compare slopes on the record beginning at 14.,planned,
+algebra-i,u05-4,,case,Release from 150 centimeters,Day 94. Compare factors 0.7 and 0.5 with five heights.,planned,
+algebra-i,u05-4,,case,Four curves through 32,"Day 95. Compare 1.5, 1.25, 0.5 and 0.25 at positive times.",planned,
+algebra-i,u05-4,,case,Length labels on two plots,Day 96. Reconstruct growth from 32 and decay from 125.,planned,
+algebra-i,u05-4,,case,E93 unequal spans,Reserve doubling from twelve for rates of 12 and 36.,planned,
+algebra-i,u05-4,,case,E94 four bounce records,"Reserve 100, 61, 35, 22 centimeters. Accept supported alternatives.",planned,
+algebra-i,u05-4,,case,E95 retained hourly sketch,Reserve eighty units retaining three quarters. Revise on day 96.,planned,
+algebra-i,u05-4,,case,E96 volume rule,Reserve 45 liters with factor 1.2 for an interpreted percent rate.,planned,
