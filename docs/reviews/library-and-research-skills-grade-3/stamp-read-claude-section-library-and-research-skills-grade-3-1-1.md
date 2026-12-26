@@ -20,6 +20,8 @@ For the layer above:
 
 For the layers below: see the days report.
 
+Late leans: g3-research-questions on ela:e3-short-research, (d) it stands as written. The section teaches its own question words and uses no lesson from that course.
+
 Checked: goals, minutes, look-fors, repairs, hand-offs, pieces, credits. Not checked: classroom timing with children.
 
 Fixed and re-checked (this reader's own lines):
