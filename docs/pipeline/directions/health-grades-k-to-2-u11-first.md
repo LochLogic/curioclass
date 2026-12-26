@@ -31,20 +31,3 @@ The teacher reads two greetings with the same warmth and a pause between them.
 | Item | What the child has and hears |
 |---|---|
 | s11-E1 | The concert picture and the empty bubble. “Which greeting fits this family?” The bubble is collected before anything else is read |
-
-### Day 54, items 3 and 4. courses/health-grades-k-to-2/u11-1/drawing.md
-
-The concert is covered. The picture shows Jay asking to join, a friend at a drawing table with extra paper, and a free seat. The child has an empty bubble for 3. The spaces for 4a and 4b are on a separate strip.
-
-The story: “Jay wants to draw with a friend and asks to join the drawing table. There is a spare seat and paper.”
-
-The teacher reads two replies with a pause between them.
-
-- “You can draw next to me.”
-- “I'd love to show you my picture when it's done.”
-
-| Item | What the child has and hears |
-|---|---|
-| s11-E3 | The drawing table picture and the empty bubble. “Which reply lets Jay join in now?” |
-| s11-E4a | The child’s own bubble from s11-E3 stays in view but cannot be changed. “How might Jay feel?” |
-| s11-E4b | Read only after s11-E4a is marked. “What in the reply could make Jay feel that way?” Answer from the reply you chose |
