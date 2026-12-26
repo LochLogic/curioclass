@@ -13,4 +13,4 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 
 **Debate** · Song module and the philosophical history of Song and Ming Confucianism. Buddhist explanations of reality posed questions for Confucian teachers. They developed accounts of human nature in language also used in Buddhist and Daoist discussion. Some Confucian teachers argued that caring for family helped people develop virtue. They criticized what they saw as advice in some Buddhist and Daoist teachings to withdraw from family ties.
 
-Mark makers and dates. Choose one work. Detail ____ My interpretation of how it shows learning ____ What would I need to ask the maker? ____
+Mark makers and dates. Choose one work and a feature other than the mist or the shapes of Su Shi’s words. Detail ____ My interpretation of how it shows learning ____ What would I need to ask the maker? ____
