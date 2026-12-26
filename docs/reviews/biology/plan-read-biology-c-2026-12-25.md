@@ -97,3 +97,38 @@ The following findings belong to the unit plans. Resolve them there before revis
 | time | 3 | 0 |
 | time risk | 0 | 1 |
 | **Total** | **16** | **16** |
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Days 146 and 148 complete paper drafts before the first private edit.
+2. Applied. Shared checked runs support writing and verification for every editor. The fold requires a timed rehearsal retaining all three revisions or both days.
+3. Applied. Assigned parallel D/E and B/G boxes on one five-minute record per day.
+4. Applied. Added conditional renewal, floor and binding-limit work before an independent timed build on day 151.
+5. Applied. Both paths use a load veto and separate total-cost comparison after E138.
+6. Applied. Unit 10 conceals the bird diagnosis, repair and example price effect in teacher material.
+7. Applied. E132 identifies the failed mass limit against a passing service measure. Revision follows on day 133.
+8. Applied. E130 revises a fish, sediment and habitat model with a time series and opposing returns.
+9. Applied. E136 requires a passage-specific access selection. The research trace retains both queries.
+10. Applied. E147 weighs overlapping survival ranges against a binding service threshold.
+11. Applied. Both units and the ledger use residents and per-resident use. Day 141 repairs with a new resident example.
+12. Applied. Added common dock, auction, fleet and surge inputs and check rows, distinct from the urban model.
+13. Applied. Funded 12 teaching and seven checking minutes on day 143 and the full inquiry before day 144 editing.
+14. Applied. Both E138 leaves return privately before day 139 on either path.
+15. Applied. Preserved full missing stages, concealed results and advice before refinements.
+16. Applied. Marked biology recalls planned only and supplied fallback evidence including a kelp comparison.
+17. Applied. Moved the dated prediction to item 2 with a lock before item 1 and credit only in item 3.
+18. Applied. Separated monitoring, full-log audit and fixed-location effort practice from the three exits.
+19. Applied. Separated unit 9 component cues and reservations and integrated tickets and readiness.
+20. Applied. Aligned unit 10 single-product tickets, transfer boxes and reservations.
+21. Applied. E131 derives costs, conditional richness and margins.
+22. Applied. E133 requires a justified next trial using daily gain, mechanism and land cost.
+23. Applied. E152 distinguishes declining observations from an estimate of protection and requires matched evidence.
+24. Applied. The ranking log keeps the initial choice, cue, threshold, mechanism, revised evidence and uncertainty.
+25. Applied. Closed independent choices at minute 20 and indexed additional passages with individual reasons.
+26. Applied. E132 uses a storm outlet trap with corresponding day 133 return labels.
+27. Applied. Covered prior calculations and replaced the repeated exclusion with a dock unit check.
+28. Applied. Identified the seven definitions as written reviews with grade and day references.
+29. Applied. Unit 9 reserves 60 printed sides for the assessment and uses local copies, displays and reusable indexes elsewhere.
+30. Applied. Unit 10 reserves 60 printed sides for transfer and uses notebook grids and attributed reusable evidence.
+31. Applied. Kept the load and leak proposal entirely on paper.
+32. Applied. Required staged cues and timed returns on the fold and a three-position device rehearsal before transfer. Actual classroom speed remains unmeasured.
