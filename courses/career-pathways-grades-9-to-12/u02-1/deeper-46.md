@@ -1,0 +1,18 @@
+---
+piece: blank
+course: career-pathways-grades-9-to-12
+unit: 2.1
+stretch: 2
+version: draft 1, not ready, not yet taught
+credit: ours
+---
+
+# Utilities
+
+Curio Class, 2026, invented for practice.
+
+East evening readings 571 and 681 kWh. West 742 and 709 kWh. Identify peaks by reading number.
+
+Meter analyst • School course Earth Systems after Intro Lab. Then 12 weeks of supervised meter analyst training, $434. Pass a work sample for a first certificate. Entry $21/hour, 33 hours weekly, daytime team shifts with written handoffs.
+
+Complete the field log for this turn. Decision and units ______ Evidence ______

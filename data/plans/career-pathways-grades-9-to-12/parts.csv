@@ -9,3 +9,270 @@ ALL1.R3,a,rate,Rate habits and plan improvement,1,1.1
 CD3.R4,a,sort,Sort and judge against a need,1,1.1
 CD2.A2,a,make,Make a choice using the steps,1,1.1
 CD2.R2,a,compare,Compare decision methods and justify a preference,1,1.1
+CTE.Career Clusters.Digital Technology.Data Science & Artificial Intelligence,a,read,Read field data,2,2.1
+CTE.Career Clusters.Digital Technology.Information Technology (IT) Support & Services,a,read,Read field data,2,2.1
+CTE.Career Clusters.Digital Technology.Software Solutions,a,read,Read field data,2,2.1
+CTE.Career Clusters.Digital Technology.Unmanned Vehicle Technology,a,read,Read field data,2,2.1
+CTE.Career Clusters.Digital Technology.Network Systems & Cybersecurity,a,read,Read field data,2,2.1
+CTE.Career Clusters.Digital Technology.Web & Cloud,a,read,Read field data,2,2.1
+CTE.Career Clusters.Management & Entrepreneurship.Entrepreneurship & Small Business,a,read,Read field data,2,2.1
+CTE.Career Clusters.Management & Entrepreneurship.Business Information Management,a,read,Read field data,2,2.1
+CTE.Career Clusters.Management & Entrepreneurship.Project Management,a,read,Read field data,2,2.1
+CTE.Career Clusters.Management & Entrepreneurship.Leadership & Operations,a,read,Read field data,2,2.1
+CTE.Career Clusters.Management & Entrepreneurship.Regulation,a,read,Read field data,2,2.1
+CTE.Career Clusters.Marketing & Sales.Retail & Customer Experience,a,read,Read field data,2,2.1
+"CTE.Career Clusters.Marketing & Sales.Market Research, Analytics, & Ethics",a,read,Read field data,2,2.1
+CTE.Career Clusters.Marketing & Sales.Strategic Sales,a,read,Read field data,2,2.1
+CTE.Career Clusters.Marketing & Sales.Marketing & Advertising,a,read,Read field data,2,2.1
+CTE.Career Clusters.Advanced Manufacturing.Production & Automation,a,read,Read field data,2,2.1
+CTE.Career Clusters.Advanced Manufacturing.Safety & Quality Assurance,a,read,Read field data,2,2.1
+CTE.Career Clusters.Advanced Manufacturing.Engineering,a,read,Read field data,2,2.1
+CTE.Career Clusters.Advanced Manufacturing.Industrial Machinery,a,read,Read field data,2,2.1
+CTE.Career Clusters.Advanced Manufacturing.Robotics,a,read,Read field data,2,2.1
+CTE.Career Clusters.Agriculture.Plant Systems,a,read,Read field data,2,2.1
+CTE.Career Clusters.Agriculture.Agribusiness,a,read,Read field data,2,2.1
+CTE.Career Clusters.Agriculture.Agricultural Technology & Automation,a,read,Read field data,2,2.1
+CTE.Career Clusters.Agriculture.Animal Systems,a,read,Read field data,2,2.1
+CTE.Career Clusters.Agriculture.Food Science & Processing,a,read,Read field data,2,2.1
+CTE.Career Clusters.Agriculture.Water Systems,a,read,Read field data,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design.Design & Digital Arts",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design.Fine Arts",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design.Lighting & Sound Technology",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design.Fashion & Interiors",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design.Media Production & Broadcasting",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design.Performing Arts",a,read,Read field data,2,2.1
+CTE.Career Clusters.Construction.Skilled Trades,a,read,Read field data,2,2.1
+CTE.Career Clusters.Construction.Equipment Operation & Maintenance,a,read,Read field data,2,2.1
+CTE.Career Clusters.Construction.Architecture & Civil Engineering,a,read,Read field data,2,2.1
+CTE.Career Clusters.Construction.Construction Planning & Development,a,read,Read field data,2,2.1
+"CTE.Career Clusters.Education.Teaching, Training & Facilitation",a,read,Read field data,2,2.1
+CTE.Career Clusters.Education.Education Administration & Leadership,a,read,Read field data,2,2.1
+CTE.Career Clusters.Education.Early Childhood Development,a,read,Read field data,2,2.1
+CTE.Career Clusters.Education.Learner Support & Community Engagement,a,read,Read field data,2,2.1
+CTE.Career Clusters.Energy & Natural Resources.Utilities,a,read,Read field data,2,2.1
+CTE.Career Clusters.Energy & Natural Resources.Conservation & Land Management,a,read,Read field data,2,2.1
+CTE.Career Clusters.Energy & Natural Resources.Clean & Alternative Energy,a,read,Read field data,2,2.1
+CTE.Career Clusters.Energy & Natural Resources.Ecological Research & Development,a,read,Read field data,2,2.1
+CTE.Career Clusters.Energy & Natural Resources.Environmental Protection,a,read,Read field data,2,2.1
+CTE.Career Clusters.Energy & Natural Resources.Resource Extraction,a,read,Read field data,2,2.1
+CTE.Career Clusters.Financial Services.Accounting,a,read,Read field data,2,2.1
+CTE.Career Clusters.Financial Services.Insurance,a,read,Read field data,2,2.1
+CTE.Career Clusters.Financial Services.Banking & Credit,a,read,Read field data,2,2.1
+CTE.Career Clusters.Financial Services.Real Estate,a,read,Read field data,2,2.1
+CTE.Career Clusters.Financial Services.Financial Strategy & Investments,a,read,Read field data,2,2.1
+CTE.Career Clusters.Healthcare & Human Services.Physical Health,a,read,Read field data,2,2.1
+CTE.Career Clusters.Healthcare & Human Services.Health Data & Administration,a,read,Read field data,2,2.1
+CTE.Career Clusters.Healthcare & Human Services.Biotechnology Research & Development,a,read,Read field data,2,2.1
+CTE.Career Clusters.Healthcare & Human Services.Personal Care Services,a,read,Read field data,2,2.1
+CTE.Career Clusters.Healthcare & Human Services.Community & Social Services,a,read,Read field data,2,2.1
+CTE.Career Clusters.Healthcare & Human Services.Behavioral & Mental Health,a,read,Read field data,2,2.1
+"CTE.Career Clusters.Hospitality, Events & Tourism.Culinary & Food Services",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Hospitality, Events & Tourism.Accommodations",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Hospitality, Events & Tourism.Conferences & Events",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Hospitality, Events & Tourism.Travel & Leisure",a,read,Read field data,2,2.1
+"CTE.Career Clusters.Public Service & Safety.Local, State & Federal Services",a,read,Read field data,2,2.1
+CTE.Career Clusters.Public Service & Safety.Judicial Systems,a,read,Read field data,2,2.1
+CTE.Career Clusters.Public Service & Safety.Public Safety,a,read,Read field data,2,2.1
+CTE.Career Clusters.Public Service & Safety.Emergency Response,a,read,Read field data,2,2.1
+CTE.Career Clusters.Public Service & Safety.Military & National Security,a,read,Read field data,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation.Planning & Logistics,a,read,Read field data,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation.Purchasing & Warehousing,a,read,Read field data,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation.Air & Space Transportation,a,read,Read field data,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation.Marine Transportation,a,read,Read field data,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation.Ground & Rail Transportation,a,read,Read field data,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation.Maintenance & Repair,a,read,Read field data,2,2.1
+CTE.Career Clusters.Digital Technology,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Management & Entrepreneurship,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Marketing & Sales,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Advanced Manufacturing,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Agriculture,a,defend,Defend a cluster plan step,2,2.1
+"CTE.Career Clusters.Arts, Entertainment, & Design",a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Construction,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Education,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Energy & Natural Resources,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Financial Services,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Healthcare & Human Services,a,defend,Defend a cluster plan step,2,2.1
+"CTE.Career Clusters.Hospitality, Events & Tourism",a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Public Service & Safety,a,defend,Defend a cluster plan step,2,2.1
+CTE.Career Clusters.Supply Chain & Transportation,a,defend,Defend a cluster plan step,2,2.1
+ALL1.R2,a,review,Review a revision,2,2.1
+CTE.Career Clusters.Digital Technology.Data Science & Artificial Intelligence,a,read,Read field data,2,2.2
+CTE.Career Clusters.Digital Technology.Information Technology (IT) Support & Services,a,read,Read field data,2,2.2
+CTE.Career Clusters.Digital Technology.Software Solutions,a,read,Read field data,2,2.2
+CTE.Career Clusters.Digital Technology.Unmanned Vehicle Technology,a,read,Read field data,2,2.2
+CTE.Career Clusters.Digital Technology.Network Systems & Cybersecurity,a,read,Read field data,2,2.2
+CTE.Career Clusters.Digital Technology.Web & Cloud,a,read,Read field data,2,2.2
+CTE.Career Clusters.Management & Entrepreneurship.Entrepreneurship & Small Business,a,read,Read field data,2,2.2
+CTE.Career Clusters.Management & Entrepreneurship.Business Information Management,a,read,Read field data,2,2.2
+CTE.Career Clusters.Management & Entrepreneurship.Project Management,a,read,Read field data,2,2.2
+CTE.Career Clusters.Management & Entrepreneurship.Leadership & Operations,a,read,Read field data,2,2.2
+CTE.Career Clusters.Management & Entrepreneurship.Regulation,a,read,Read field data,2,2.2
+CTE.Career Clusters.Marketing & Sales.Retail & Customer Experience,a,read,Read field data,2,2.2
+"CTE.Career Clusters.Marketing & Sales.Market Research, Analytics, & Ethics",a,read,Read field data,2,2.2
+CTE.Career Clusters.Marketing & Sales.Strategic Sales,a,read,Read field data,2,2.2
+CTE.Career Clusters.Marketing & Sales.Marketing & Advertising,a,read,Read field data,2,2.2
+CTE.Career Clusters.Advanced Manufacturing.Production & Automation,a,read,Read field data,2,2.2
+CTE.Career Clusters.Advanced Manufacturing.Safety & Quality Assurance,a,read,Read field data,2,2.2
+CTE.Career Clusters.Advanced Manufacturing.Engineering,a,read,Read field data,2,2.2
+CTE.Career Clusters.Advanced Manufacturing.Industrial Machinery,a,read,Read field data,2,2.2
+CTE.Career Clusters.Advanced Manufacturing.Robotics,a,read,Read field data,2,2.2
+CTE.Career Clusters.Agriculture.Plant Systems,a,read,Read field data,2,2.2
+CTE.Career Clusters.Agriculture.Agribusiness,a,read,Read field data,2,2.2
+CTE.Career Clusters.Agriculture.Agricultural Technology & Automation,a,read,Read field data,2,2.2
+CTE.Career Clusters.Agriculture.Animal Systems,a,read,Read field data,2,2.2
+CTE.Career Clusters.Agriculture.Food Science & Processing,a,read,Read field data,2,2.2
+CTE.Career Clusters.Agriculture.Water Systems,a,read,Read field data,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design.Design & Digital Arts",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design.Fine Arts",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design.Lighting & Sound Technology",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design.Fashion & Interiors",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design.Media Production & Broadcasting",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design.Performing Arts",a,read,Read field data,2,2.2
+CTE.Career Clusters.Construction.Skilled Trades,a,read,Read field data,2,2.2
+CTE.Career Clusters.Construction.Equipment Operation & Maintenance,a,read,Read field data,2,2.2
+CTE.Career Clusters.Construction.Architecture & Civil Engineering,a,read,Read field data,2,2.2
+CTE.Career Clusters.Construction.Construction Planning & Development,a,read,Read field data,2,2.2
+"CTE.Career Clusters.Education.Teaching, Training & Facilitation",a,read,Read field data,2,2.2
+CTE.Career Clusters.Education.Education Administration & Leadership,a,read,Read field data,2,2.2
+CTE.Career Clusters.Education.Early Childhood Development,a,read,Read field data,2,2.2
+CTE.Career Clusters.Education.Learner Support & Community Engagement,a,read,Read field data,2,2.2
+CTE.Career Clusters.Energy & Natural Resources.Utilities,a,read,Read field data,2,2.2
+CTE.Career Clusters.Energy & Natural Resources.Conservation & Land Management,a,read,Read field data,2,2.2
+CTE.Career Clusters.Energy & Natural Resources.Clean & Alternative Energy,a,read,Read field data,2,2.2
+CTE.Career Clusters.Energy & Natural Resources.Ecological Research & Development,a,read,Read field data,2,2.2
+CTE.Career Clusters.Energy & Natural Resources.Environmental Protection,a,read,Read field data,2,2.2
+CTE.Career Clusters.Energy & Natural Resources.Resource Extraction,a,read,Read field data,2,2.2
+CTE.Career Clusters.Financial Services.Accounting,a,read,Read field data,2,2.2
+CTE.Career Clusters.Financial Services.Insurance,a,read,Read field data,2,2.2
+CTE.Career Clusters.Financial Services.Banking & Credit,a,read,Read field data,2,2.2
+CTE.Career Clusters.Financial Services.Real Estate,a,read,Read field data,2,2.2
+CTE.Career Clusters.Financial Services.Financial Strategy & Investments,a,read,Read field data,2,2.2
+CTE.Career Clusters.Healthcare & Human Services.Physical Health,a,read,Read field data,2,2.2
+CTE.Career Clusters.Healthcare & Human Services.Health Data & Administration,a,read,Read field data,2,2.2
+CTE.Career Clusters.Healthcare & Human Services.Biotechnology Research & Development,a,read,Read field data,2,2.2
+CTE.Career Clusters.Healthcare & Human Services.Personal Care Services,a,read,Read field data,2,2.2
+CTE.Career Clusters.Healthcare & Human Services.Community & Social Services,a,read,Read field data,2,2.2
+CTE.Career Clusters.Healthcare & Human Services.Behavioral & Mental Health,a,read,Read field data,2,2.2
+"CTE.Career Clusters.Hospitality, Events & Tourism.Culinary & Food Services",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Hospitality, Events & Tourism.Accommodations",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Hospitality, Events & Tourism.Conferences & Events",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Hospitality, Events & Tourism.Travel & Leisure",a,read,Read field data,2,2.2
+"CTE.Career Clusters.Public Service & Safety.Local, State & Federal Services",a,read,Read field data,2,2.2
+CTE.Career Clusters.Public Service & Safety.Judicial Systems,a,read,Read field data,2,2.2
+CTE.Career Clusters.Public Service & Safety.Public Safety,a,read,Read field data,2,2.2
+CTE.Career Clusters.Public Service & Safety.Emergency Response,a,read,Read field data,2,2.2
+CTE.Career Clusters.Public Service & Safety.Military & National Security,a,read,Read field data,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation.Planning & Logistics,a,read,Read field data,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation.Purchasing & Warehousing,a,read,Read field data,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation.Air & Space Transportation,a,read,Read field data,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation.Marine Transportation,a,read,Read field data,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation.Ground & Rail Transportation,a,read,Read field data,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation.Maintenance & Repair,a,read,Read field data,2,2.2
+CTE.Career Clusters.Digital Technology,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Management & Entrepreneurship,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Marketing & Sales,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Advanced Manufacturing,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Agriculture,a,defend,Defend a cluster plan step,2,2.2
+"CTE.Career Clusters.Arts, Entertainment, & Design",a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Construction,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Education,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Energy & Natural Resources,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Financial Services,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Healthcare & Human Services,a,defend,Defend a cluster plan step,2,2.2
+"CTE.Career Clusters.Hospitality, Events & Tourism",a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Public Service & Safety,a,defend,Defend a cluster plan step,2,2.2
+CTE.Career Clusters.Supply Chain & Transportation,a,defend,Defend a cluster plan step,2,2.2
+ALL1.R2,a,review,Review a revision,2,2.2
+CTE.Career Clusters.Digital Technology.Data Science & Artificial Intelligence,a,read,Read field data,2,2.3
+CTE.Career Clusters.Digital Technology.Information Technology (IT) Support & Services,a,read,Read field data,2,2.3
+CTE.Career Clusters.Digital Technology.Software Solutions,a,read,Read field data,2,2.3
+CTE.Career Clusters.Digital Technology.Unmanned Vehicle Technology,a,read,Read field data,2,2.3
+CTE.Career Clusters.Digital Technology.Network Systems & Cybersecurity,a,read,Read field data,2,2.3
+CTE.Career Clusters.Digital Technology.Web & Cloud,a,read,Read field data,2,2.3
+CTE.Career Clusters.Management & Entrepreneurship.Entrepreneurship & Small Business,a,read,Read field data,2,2.3
+CTE.Career Clusters.Management & Entrepreneurship.Business Information Management,a,read,Read field data,2,2.3
+CTE.Career Clusters.Management & Entrepreneurship.Project Management,a,read,Read field data,2,2.3
+CTE.Career Clusters.Management & Entrepreneurship.Leadership & Operations,a,read,Read field data,2,2.3
+CTE.Career Clusters.Management & Entrepreneurship.Regulation,a,read,Read field data,2,2.3
+CTE.Career Clusters.Marketing & Sales.Retail & Customer Experience,a,read,Read field data,2,2.3
+"CTE.Career Clusters.Marketing & Sales.Market Research, Analytics, & Ethics",a,read,Read field data,2,2.3
+CTE.Career Clusters.Marketing & Sales.Strategic Sales,a,read,Read field data,2,2.3
+CTE.Career Clusters.Marketing & Sales.Marketing & Advertising,a,read,Read field data,2,2.3
+CTE.Career Clusters.Advanced Manufacturing.Production & Automation,a,read,Read field data,2,2.3
+CTE.Career Clusters.Advanced Manufacturing.Safety & Quality Assurance,a,read,Read field data,2,2.3
+CTE.Career Clusters.Advanced Manufacturing.Engineering,a,read,Read field data,2,2.3
+CTE.Career Clusters.Advanced Manufacturing.Industrial Machinery,a,read,Read field data,2,2.3
+CTE.Career Clusters.Advanced Manufacturing.Robotics,a,read,Read field data,2,2.3
+CTE.Career Clusters.Agriculture.Plant Systems,a,read,Read field data,2,2.3
+CTE.Career Clusters.Agriculture.Agribusiness,a,read,Read field data,2,2.3
+CTE.Career Clusters.Agriculture.Agricultural Technology & Automation,a,read,Read field data,2,2.3
+CTE.Career Clusters.Agriculture.Animal Systems,a,read,Read field data,2,2.3
+CTE.Career Clusters.Agriculture.Food Science & Processing,a,read,Read field data,2,2.3
+CTE.Career Clusters.Agriculture.Water Systems,a,read,Read field data,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design.Design & Digital Arts",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design.Fine Arts",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design.Lighting & Sound Technology",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design.Fashion & Interiors",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design.Media Production & Broadcasting",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design.Performing Arts",a,read,Read field data,2,2.3
+CTE.Career Clusters.Construction.Skilled Trades,a,read,Read field data,2,2.3
+CTE.Career Clusters.Construction.Equipment Operation & Maintenance,a,read,Read field data,2,2.3
+CTE.Career Clusters.Construction.Architecture & Civil Engineering,a,read,Read field data,2,2.3
+CTE.Career Clusters.Construction.Construction Planning & Development,a,read,Read field data,2,2.3
+"CTE.Career Clusters.Education.Teaching, Training & Facilitation",a,read,Read field data,2,2.3
+CTE.Career Clusters.Education.Education Administration & Leadership,a,read,Read field data,2,2.3
+CTE.Career Clusters.Education.Early Childhood Development,a,read,Read field data,2,2.3
+CTE.Career Clusters.Education.Learner Support & Community Engagement,a,read,Read field data,2,2.3
+CTE.Career Clusters.Energy & Natural Resources.Utilities,a,read,Read field data,2,2.3
+CTE.Career Clusters.Energy & Natural Resources.Conservation & Land Management,a,read,Read field data,2,2.3
+CTE.Career Clusters.Energy & Natural Resources.Clean & Alternative Energy,a,read,Read field data,2,2.3
+CTE.Career Clusters.Energy & Natural Resources.Ecological Research & Development,a,read,Read field data,2,2.3
+CTE.Career Clusters.Energy & Natural Resources.Environmental Protection,a,read,Read field data,2,2.3
+CTE.Career Clusters.Energy & Natural Resources.Resource Extraction,a,read,Read field data,2,2.3
+CTE.Career Clusters.Financial Services.Accounting,a,read,Read field data,2,2.3
+CTE.Career Clusters.Financial Services.Insurance,a,read,Read field data,2,2.3
+CTE.Career Clusters.Financial Services.Banking & Credit,a,read,Read field data,2,2.3
+CTE.Career Clusters.Financial Services.Real Estate,a,read,Read field data,2,2.3
+CTE.Career Clusters.Financial Services.Financial Strategy & Investments,a,read,Read field data,2,2.3
+CTE.Career Clusters.Healthcare & Human Services.Physical Health,a,read,Read field data,2,2.3
+CTE.Career Clusters.Healthcare & Human Services.Health Data & Administration,a,read,Read field data,2,2.3
+CTE.Career Clusters.Healthcare & Human Services.Biotechnology Research & Development,a,read,Read field data,2,2.3
+CTE.Career Clusters.Healthcare & Human Services.Personal Care Services,a,read,Read field data,2,2.3
+CTE.Career Clusters.Healthcare & Human Services.Community & Social Services,a,read,Read field data,2,2.3
+CTE.Career Clusters.Healthcare & Human Services.Behavioral & Mental Health,a,read,Read field data,2,2.3
+"CTE.Career Clusters.Hospitality, Events & Tourism.Culinary & Food Services",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Hospitality, Events & Tourism.Accommodations",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Hospitality, Events & Tourism.Conferences & Events",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Hospitality, Events & Tourism.Travel & Leisure",a,read,Read field data,2,2.3
+"CTE.Career Clusters.Public Service & Safety.Local, State & Federal Services",a,read,Read field data,2,2.3
+CTE.Career Clusters.Public Service & Safety.Judicial Systems,a,read,Read field data,2,2.3
+CTE.Career Clusters.Public Service & Safety.Public Safety,a,read,Read field data,2,2.3
+CTE.Career Clusters.Public Service & Safety.Emergency Response,a,read,Read field data,2,2.3
+CTE.Career Clusters.Public Service & Safety.Military & National Security,a,read,Read field data,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation.Planning & Logistics,a,read,Read field data,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation.Purchasing & Warehousing,a,read,Read field data,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation.Air & Space Transportation,a,read,Read field data,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation.Marine Transportation,a,read,Read field data,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation.Ground & Rail Transportation,a,read,Read field data,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation.Maintenance & Repair,a,read,Read field data,2,2.3
+CTE.Career Clusters.Digital Technology,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Management & Entrepreneurship,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Marketing & Sales,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Advanced Manufacturing,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Agriculture,a,defend,Defend a cluster plan step,2,2.3
+"CTE.Career Clusters.Arts, Entertainment, & Design",a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Construction,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Education,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Energy & Natural Resources,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Financial Services,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Healthcare & Human Services,a,defend,Defend a cluster plan step,2,2.3
+"CTE.Career Clusters.Hospitality, Events & Tourism",a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Public Service & Safety,a,defend,Defend a cluster plan step,2,2.3
+CTE.Career Clusters.Supply Chain & Transportation,a,defend,Defend a cluster plan step,2,2.3
+ALL1.R2,a,review,Review a revision,2,2.3
+CTE.Career Ready Practices.8,a,combine,Combine and test ideas,2,2.3
+CTE.Career Ready Practices.9,a,budget,Budget and compare routes,2,2.3
+CD1.A4,a,adapt,Adapt after a failed trial,2,2.3
+CD1.R4,a,rate,Rate a steering habit,2,2.3
+ALL1.R4,a,judge,Judge a change of strategy,2,2.3
+CD4.R3,a,rate,Rate skills from evidence,2,2.3

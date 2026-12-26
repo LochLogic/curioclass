@@ -47,3 +47,857 @@ s01-P4-1,Precision used to lead.,,,G,Gives a former rank without deciding what t
 s01-P5-1,The editor trimmed a pause.,,,H,Repeats the event instead of giving a possible belief.
 s01-P7-1,They teach because the buyer is a school.,,,X,Sorts by buyer.
 s01-P7-2,Field always tells us the required degree.,,,C,Treats a field label as a degree requirement.
+s02-X1,Coordinators win on pay,,,B,Use the matching private contrast.
+s02-X1,Both jobs need degrees,,,C,Use the matching private contrast.
+s02-X2,Take the highest wage instead,,,B,Use the matching private contrast.
+s02-X2,All routes are closed,,,F,Use the matching private contrast.
+s02-X3,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X4,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X5,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X6,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X7,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X8,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X9,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X10,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X11,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X12,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X13,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X14,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X15,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X16,Use my usual plan because it worked before,,,F,Use the matching private contrast.
+s02-X17,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X18,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X19,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X20,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X21,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X22,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X23,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X24,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X25,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X26,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X27,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X28,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X29,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X30,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X31,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X32,It looks tidy so leave it,,,F,Use the matching private contrast.
+s02-X33,Try the same plan again,,,F,Use the matching private contrast.
+s02-X34,Try the same plan again,,,F,Use the matching private contrast.
+s02-X35,Try the same plan again,,,F,Use the matching private contrast.
+s02-X36,Try the same plan again,,,F,Use the matching private contrast.
+s02-X37,Try the same plan again,,,F,Use the matching private contrast.
+s02-X38,Try the same plan again,,,F,Use the matching private contrast.
+s02-X39,Try the same plan again,,,F,Use the matching private contrast.
+s02-X40,Try the same plan again,,,F,Use the matching private contrast.
+s02-X41,Try the same plan again,,,F,Use the matching private contrast.
+s02-X42,Try the same plan again,,,F,Use the matching private contrast.
+s02-X43,Try the same plan again,,,F,Use the matching private contrast.
+s02-X44,Try the same plan again,,,F,Use the matching private contrast.
+s02-X45,Try the same plan again,,,F,Use the matching private contrast.
+s02-X46,Try the same plan again,,,F,Use the matching private contrast.
+s02-X47,Try the same plan again,,,F,Use the matching private contrast.
+s02-X48,Try the same plan again,,,F,Use the matching private contrast.
+s02-X49,The pictures look good together,,,F,Use the matching private contrast.
+s02-X50,The pictures look good together,,,F,Use the matching private contrast.
+s02-X51,The pictures look good together,,,F,Use the matching private contrast.
+s02-X52,The pictures look good together,,,F,Use the matching private contrast.
+s02-X53,The pictures look good together,,,F,Use the matching private contrast.
+s02-X54,The pictures look good together,,,F,Use the matching private contrast.
+s02-X55,The pictures look good together,,,F,Use the matching private contrast.
+s02-X56,The pictures look good together,,,F,Use the matching private contrast.
+s02-X57,The pictures look good together,,,F,Use the matching private contrast.
+s02-X58,The pictures look good together,,,F,Use the matching private contrast.
+s02-X59,The pictures look good together,,,F,Use the matching private contrast.
+s02-X60,The pictures look good together,,,F,Use the matching private contrast.
+s02-X61,The pictures look good together,,,F,Use the matching private contrast.
+s02-X62,The pictures look good together,,,F,Use the matching private contrast.
+s02-X63,The pictures look good together,,,F,Use the matching private contrast.
+s02-X64,The pictures look good together,,,F,Use the matching private contrast.
+s02-X65,The new one feels easier,,,F,Use the matching private contrast.
+s02-X66,The new one feels easier,,,F,Use the matching private contrast.
+s02-X67,The new one feels easier,,,F,Use the matching private contrast.
+s02-X68,The new one feels easier,,,F,Use the matching private contrast.
+s02-X69,The new one feels easier,,,F,Use the matching private contrast.
+s02-X70,The new one feels easier,,,F,Use the matching private contrast.
+s02-X71,The new one feels easier,,,F,Use the matching private contrast.
+s02-X72,The new one feels easier,,,F,Use the matching private contrast.
+s02-X73,The new one feels easier,,,F,Use the matching private contrast.
+s02-X74,The new one feels easier,,,F,Use the matching private contrast.
+s02-X75,The new one feels easier,,,F,Use the matching private contrast.
+s02-X76,The new one feels easier,,,F,Use the matching private contrast.
+s02-X77,The new one feels easier,,,F,Use the matching private contrast.
+s02-X78,The new one feels easier,,,F,Use the matching private contrast.
+s02-X79,The new one feels easier,,,F,Use the matching private contrast.
+s02-X80,The new one feels easier,,,F,Use the matching private contrast.
+s02-X81,It should work,,,F,Use the matching private contrast.
+s02-X82,It should work,,,F,Use the matching private contrast.
+s02-X83,It should work,,,F,Use the matching private contrast.
+s02-X84,It should work,,,F,Use the matching private contrast.
+s02-X85,It should work,,,F,Use the matching private contrast.
+s02-X86,It should work,,,F,Use the matching private contrast.
+s02-X87,It should work,,,F,Use the matching private contrast.
+s02-X88,It should work,,,F,Use the matching private contrast.
+s02-X89,It should work,,,F,Use the matching private contrast.
+s02-X90,It should work,,,F,Use the matching private contrast.
+s02-X91,It should work,,,F,Use the matching private contrast.
+s02-X92,It should work,,,F,Use the matching private contrast.
+s02-X93,It should work,,,F,Use the matching private contrast.
+s02-X94,It should work,,,F,Use the matching private contrast.
+s02-X95,It should work,,,F,Use the matching private contrast.
+s02-X96,It should work,,,F,Use the matching private contrast.
+s02-X97,It should work,,,F,Use the matching private contrast.
+s02-X98,It should work,,,F,Use the matching private contrast.
+s02-X99,It should work,,,F,Use the matching private contrast.
+s02-X100,It should work,,,F,Use the matching private contrast.
+s02-Q1,28 uses Hill's prior year,,,A,Use the matching private contrast.
+s02-Q2,7/63 uses all requests,,,E,Use the matching private contrast.
+s02-Q3,25% reads P,,,A,Use the matching private contrast.
+s02-Q4,3 gives only the per-lane rate,,,E,Use the matching private contrast.
+s02-Q5,3 compares counts,,,E,Use the matching private contrast.
+s02-Q6,$15 omits the monthly base charge,,,G,Use the matching private contrast.
+s02-Q7,9 ignores supplies,,,G,Use the matching private contrast.
+s02-Q8,12.5 reverses the division,,,E,Use the matching private contrast.
+s02-Q9,9 days uses the earlier schedule,,,A,Use the matching private contrast.
+s02-Q10,9 treats the three-hour total as an hourly count,,,E,Use the matching private contrast.
+s02-Q11,75% ignores the update,,,G,Use the matching private contrast.
+s02-Q12,36 units reads 2025,,,A,Use the matching private contrast.
+s02-Q13,60 gives the count choosing something else,,,E,Use the matching private contrast.
+s02-Q14,$81 gives only the discount,,,E,Use the matching private contrast.
+s02-Q15,3 visits compares raw counts,,,E,Use the matching private contrast.
+s02-Q16,Fold at 42 uses 2025,,,A,Use the matching private contrast.
+s02-Q17,87.5% counts acceptable parts,,,E,Use the matching private contrast.
+s02-Q18,150% gives total relative load,,,E,Use the matching private contrast.
+s02-Q19,54 labels hours as shifts,,,E,Use the matching private contrast.
+s02-Q20,70 subtracts the saving only once,,,E,Use the matching private contrast.
+s02-Q21,6 trays supply only 126,,,H,Use the matching private contrast.
+s02-Q22,$58 per row uses receipts alone,,,G,Use the matching private contrast.
+s02-Q23,4 uses 2025,,,A,Use the matching private contrast.
+s02-Q24,$2.22/lb reverses the rate,,,E,Use the matching private contrast.
+s02-Q25,"3.33 is a scale factor, not a mass",,,E,Use the matching private contrast.
+s02-Q26,560 is the first zone's share,,,E,Use the matching private contrast.
+s02-Q27,About 0.19 divides the hourly rate by the budget,,,E,Use the matching private contrast.
+s02-Q28,$63 omits materials,,,G,Use the matching private contrast.
+s02-Q29,130 watts uses 2025,,,A,Use the matching private contrast.
+s02-Q30,6 m reverses the scale,,,E,Use the matching private contrast.
+s02-Q31,20% is the reserved share,,,E,Use the matching private contrast.
+s02-Q32,$460 gives the two-week total,,,E,Use the matching private contrast.
+s02-Q33,10.5 covers only waste,,,E,Use the matching private contrast.
+s02-Q34,$46/day leaves out delivery,,,G,Use the matching private contrast.
+s02-Q35,14 uses the earlier run,,,A,Use the matching private contrast.
+s02-Q36,270% treats dollars as a percent,,,E,Use the matching private contrast.
+s02-Q37,5 reads the older class,,,A,Use the matching private contrast.
+s02-Q38,92% gives attendance,,,E,Use the matching private contrast.
+s02-Q39,4 leaves two children beyond the limit,,,H,Use the matching private contrast.
+s02-Q40,21 gives families per session,,,E,Use the matching private contrast.
+s02-Q41,"26,950 multiplies",,,E,Use the matching private contrast.
+s02-Q42,40% is reserved,,,E,Use the matching private contrast.
+s02-Q43,0.125 confuses the annual fraction with years,,,E,Use the matching private contrast.
+s02-Q44,9 uses the earlier count,,,A,Use the matching private contrast.
+s02-Q45,81.25% counts those at or below it,,,E,Use the matching private contrast.
+s02-Q46,350 gives area,,,E,Use the matching private contrast.
+s02-Q47,Up $56 counts income alone,,,G,Use the matching private contrast.
+s02-Q48,"$2,210 uses the wrong unit",,,E,Use the matching private contrast.
+s02-Q49,"$7,380 gives the dollars remaining",,,E,Use the matching private contrast.
+s02-Q50,$160 gives the unit price alone,,,E,Use the matching private contrast.
+s02-Q51,"$12,400 gives the balance after the fee",,,E,Use the matching private contrast.
+s02-Q52,6 treats the three-hour total as an hourly count,,,E,Use the matching private contrast.
+s02-Q53,3/8 uses the wrong denominator,,,E,Use the matching private contrast.
+s02-Q54,17 uses 2025,,,A,Use the matching private contrast.
+s02-Q55,5 drops reset time,,,G,Use the matching private contrast.
+s02-Q56,75 gives the count requiring appointments,,,E,Use the matching private contrast.
+s02-Q57,80% gives the filled share,,,E,Use the matching private contrast.
+s02-Q58,85% is the remaining cost share,,,E,Use the matching private contrast.
+s02-Q59,3 people can finish only 21 rooms,,,H,Use the matching private contrast.
+s02-Q60,8 uses 2025,,,A,Use the matching private contrast.
+s02-Q61,$90 is per traveler for all days,,,E,Use the matching private contrast.
+s02-Q62,$700 uses 2025,,,A,Use the matching private contrast.
+s02-Q63,18 gives the hourly rate,,,E,Use the matching private contrast.
+s02-Q64,84% gives the complete share,,,E,Use the matching private contrast.
+s02-Q65,27 minutes gives the sum,,,E,Use the matching private contrast.
+s02-Q66,12 years treats months as years,,,E,Use the matching private contrast.
+s02-Q67,624 multiplies,,,E,Use the matching private contrast.
+s02-Q68,42 omits the reserve,,,G,Use the matching private contrast.
+s02-Q69,75% arrive by the cutoff,,,E,Use the matching private contrast.
+s02-Q70,5 tons reads 2025,,,A,Use the matching private contrast.
+s02-Q71,16 minutes gives one segment,,,E,Use the matching private contrast.
+s02-Q72,$114.80/hour includes parts,,,E,Use the matching private contrast.
+s02-Q73,8 exceeds the budget,,,H,Use the matching private contrast.
+s02-Q74,6 repeats the weekly rate,,,E,Use the matching private contrast.
+s02-Q75,60% counts completed requests,,,E,Use the matching private contrast.
+s02-Q76,60% counts completed hours,,,E,Use the matching private contrast.
+s02-Q77,Down 6 reverses the years,,,A,Use the matching private contrast.
+s02-Q78,32 reads 2025,,,A,Use the matching private contrast.
+s02-Q79,6 repeats the rate,,,E,Use the matching private contrast.
+s02-Q80,18 repeats the rate,,,E,Use the matching private contrast.
+s02-Q81,82.5% counts complete entries,,,E,Use the matching private contrast.
+s02-Q82,85% counts other hours,,,E,Use the matching private contrast.
+s02-Q83,92% is the remaining share,,,E,Use the matching private contrast.
+s02-Q84,90% is the remaining share,,,E,Use the matching private contrast.
+s02-Q85,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q86,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q87,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q88,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q89,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q90,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q91,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q92,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q93,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q94,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q95,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q96,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q97,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q98,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q99,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q100,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q101,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q102,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q103,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q104,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q105,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q106,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q107,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q108,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q109,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q110,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q111,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q112,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q113,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q114,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q115,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q116,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q117,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q118,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q119,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q120,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q121,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q122,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q123,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q124,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q125,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q126,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q127,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q128,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q129,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q130,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q131,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q132,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q133,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q134,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q135,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q136,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q137,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q138,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q139,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q140,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q141,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q142,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q143,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q144,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q145,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q146,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q147,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q148,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q149,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q150,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q151,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q152,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q153,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q154,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q155,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q156,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q157,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q158,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q159,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q160,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q161,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q162,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q163,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q164,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q165,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q166,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q167,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q168,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q169,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q170,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q171,“I fixed what was marked.” No change or next step,,,F,Use the matching private contrast.
+s02-X101,Higher pay makes the planner best,,,B,Use the matching private contrast.
+s02-X101,The planner has 43 guaranteed local offers,,,A,Use the matching private contrast.
+s02-X102,Add orientation someday after enrollment,,,F,Use the matching private contrast.
+s02-X102,A degree always replaces orientation,,,C,Use the matching private contrast.
+s02-X103,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X104,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X105,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X106,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X107,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X108,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X109,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X110,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X111,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X112,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X113,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X114,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X115,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X116,Follow the first field’s rule whatever the request,,,F,Use the matching private contrast.
+s02-X117,Send it along without checking,,,F,Use the matching private contrast.
+s02-X118,Send it along without checking,,,F,Use the matching private contrast.
+s02-X119,Send it along without checking,,,F,Use the matching private contrast.
+s02-X120,Send it along without checking,,,F,Use the matching private contrast.
+s02-X121,Send it along without checking,,,F,Use the matching private contrast.
+s02-X122,Send it along without checking,,,F,Use the matching private contrast.
+s02-X123,Send it along without checking,,,F,Use the matching private contrast.
+s02-X124,Send it along without checking,,,F,Use the matching private contrast.
+s02-X125,Send it along without checking,,,F,Use the matching private contrast.
+s02-X126,Send it along without checking,,,F,Use the matching private contrast.
+s02-X127,Send it along without checking,,,F,Use the matching private contrast.
+s02-X128,Send it along without checking,,,F,Use the matching private contrast.
+s02-X129,Send it along without checking,,,F,Use the matching private contrast.
+s02-X130,Send it along without checking,,,F,Use the matching private contrast.
+s02-X131,Send it along without checking,,,F,Use the matching private contrast.
+s02-X132,Send it along without checking,,,F,Use the matching private contrast.
+s02-X133,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X134,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X135,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X136,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X137,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X138,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X139,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X140,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X141,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X142,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X143,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X144,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X145,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X146,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X147,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X148,Keep the plan and call the result close enough,,,F,Use the matching private contrast.
+s02-X149,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X150,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X151,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X152,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X153,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X154,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X155,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X156,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X157,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X158,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X159,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X160,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X161,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X162,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X163,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X164,Use my favorite sketch,,,F,Use the matching private contrast.
+s02-X165,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X166,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X167,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X168,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X169,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X170,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X171,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X172,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X173,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X174,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X175,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X176,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X177,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X178,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X179,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X180,Take the most catches regardless of false alarms,,,F,Use the matching private contrast.
+s02-X181,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X182,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X183,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X184,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X185,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X186,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X187,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X188,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X189,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X190,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X191,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X192,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X193,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X194,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X195,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X196,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X197,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X198,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X199,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-X200,The worker’s background decides the assignment,,,D,Use the matching private contrast.
+s02-Q172,28 uses Hill's prior year,,,A,Use the matching private contrast.
+s02-Q173,7/63 uses all requests,,,E,Use the matching private contrast.
+s02-Q174,25% reads P,,,A,Use the matching private contrast.
+s02-Q175,3 gives only the per-lane rate,,,E,Use the matching private contrast.
+s02-Q176,3 compares counts,,,E,Use the matching private contrast.
+s02-Q177,$15 omits the monthly base charge,,,G,Use the matching private contrast.
+s02-Q178,9 ignores supplies,,,G,Use the matching private contrast.
+s02-Q179,12.5 reverses the division,,,E,Use the matching private contrast.
+s02-Q180,9 days uses the earlier schedule,,,A,Use the matching private contrast.
+s02-Q181,9 treats the three-hour total as an hourly count,,,E,Use the matching private contrast.
+s02-Q182,75% ignores the update,,,G,Use the matching private contrast.
+s02-Q183,36 units reads 2025,,,A,Use the matching private contrast.
+s02-Q184,60 gives the count choosing something else,,,E,Use the matching private contrast.
+s02-Q185,$81 gives only the discount,,,E,Use the matching private contrast.
+s02-Q186,3 visits compares raw counts,,,E,Use the matching private contrast.
+s02-Q187,Fold at 42 uses 2025,,,A,Use the matching private contrast.
+s02-Q188,87.5% counts acceptable parts,,,E,Use the matching private contrast.
+s02-Q189,150% gives total relative load,,,E,Use the matching private contrast.
+s02-Q190,54 labels hours as shifts,,,E,Use the matching private contrast.
+s02-Q191,70 subtracts the saving only once,,,E,Use the matching private contrast.
+s02-Q192,6 trays supply only 126,,,H,Use the matching private contrast.
+s02-Q193,$58 per row uses receipts alone,,,G,Use the matching private contrast.
+s02-Q194,4 uses 2025,,,A,Use the matching private contrast.
+s02-Q195,$2.22/lb reverses the rate,,,E,Use the matching private contrast.
+s02-Q196,"3.33 is a scale factor, not a mass",,,E,Use the matching private contrast.
+s02-Q197,560 is the first zone's share,,,E,Use the matching private contrast.
+s02-Q198,About 0.19 divides the hourly rate by the budget,,,E,Use the matching private contrast.
+s02-Q199,$63 omits materials,,,G,Use the matching private contrast.
+s02-Q200,130 watts uses 2025,,,A,Use the matching private contrast.
+s02-Q201,6 m reverses the scale,,,E,Use the matching private contrast.
+s02-Q202,20% is the reserved share,,,E,Use the matching private contrast.
+s02-Q203,$460 gives the two-week total,,,E,Use the matching private contrast.
+s02-Q204,10.5 covers only waste,,,E,Use the matching private contrast.
+s02-Q205,$46/day leaves out delivery,,,G,Use the matching private contrast.
+s02-Q206,14 uses the earlier run,,,A,Use the matching private contrast.
+s02-Q207,270% treats dollars as a percent,,,E,Use the matching private contrast.
+s02-Q208,5 reads the older class,,,A,Use the matching private contrast.
+s02-Q209,92% gives attendance,,,E,Use the matching private contrast.
+s02-Q210,4 leaves two children beyond the limit,,,H,Use the matching private contrast.
+s02-Q211,21 gives families per session,,,E,Use the matching private contrast.
+s02-Q212,"26,950 multiplies",,,E,Use the matching private contrast.
+s02-Q213,40% is reserved,,,E,Use the matching private contrast.
+s02-Q214,0.125 confuses the annual fraction with years,,,E,Use the matching private contrast.
+s02-Q215,9 uses the earlier count,,,A,Use the matching private contrast.
+s02-Q216,81.25% counts those at or below it,,,E,Use the matching private contrast.
+s02-Q217,350 gives area,,,E,Use the matching private contrast.
+s02-Q218,Up $56 counts income alone,,,G,Use the matching private contrast.
+s02-Q219,"$2,210 uses the wrong unit",,,E,Use the matching private contrast.
+s02-Q220,"$7,380 gives the dollars remaining",,,E,Use the matching private contrast.
+s02-Q221,$160 gives the unit price alone,,,E,Use the matching private contrast.
+s02-Q222,"$12,400 gives the balance after the fee",,,E,Use the matching private contrast.
+s02-Q223,6 treats the three-hour total as an hourly count,,,E,Use the matching private contrast.
+s02-Q224,3/8 uses the wrong denominator,,,E,Use the matching private contrast.
+s02-Q225,17 uses 2025,,,A,Use the matching private contrast.
+s02-Q226,5 drops reset time,,,G,Use the matching private contrast.
+s02-Q227,75 gives the count requiring appointments,,,E,Use the matching private contrast.
+s02-Q228,80% gives the filled share,,,E,Use the matching private contrast.
+s02-Q229,85% is the remaining cost share,,,E,Use the matching private contrast.
+s02-Q230,3 people can finish only 21 rooms,,,H,Use the matching private contrast.
+s02-Q231,8 uses 2025,,,A,Use the matching private contrast.
+s02-Q232,$90 is per traveler for all days,,,E,Use the matching private contrast.
+s02-Q233,$700 uses 2025,,,A,Use the matching private contrast.
+s02-Q234,18 gives the hourly rate,,,E,Use the matching private contrast.
+s02-Q235,84% gives the complete share,,,E,Use the matching private contrast.
+s02-Q236,27 minutes gives the sum,,,E,Use the matching private contrast.
+s02-Q237,12 years treats months as years,,,E,Use the matching private contrast.
+s02-Q238,624 multiplies,,,E,Use the matching private contrast.
+s02-Q239,42 omits the reserve,,,G,Use the matching private contrast.
+s02-Q240,75% arrive by the cutoff,,,E,Use the matching private contrast.
+s02-Q241,5 tons reads 2025,,,A,Use the matching private contrast.
+s02-Q242,16 minutes gives one segment,,,E,Use the matching private contrast.
+s02-Q243,$114.80/hour includes parts,,,E,Use the matching private contrast.
+s02-Q244,8 exceeds the budget,,,H,Use the matching private contrast.
+s02-Q245,6 repeats the weekly rate,,,E,Use the matching private contrast.
+s02-Q246,60% counts completed requests,,,E,Use the matching private contrast.
+s02-Q247,60% counts completed hours,,,E,Use the matching private contrast.
+s02-Q248,Down 6 reverses the years,,,A,Use the matching private contrast.
+s02-Q249,32 reads 2025,,,A,Use the matching private contrast.
+s02-Q250,6 repeats the rate,,,E,Use the matching private contrast.
+s02-Q251,18 repeats the rate,,,E,Use the matching private contrast.
+s02-Q252,82.5% counts complete entries,,,E,Use the matching private contrast.
+s02-Q253,85% counts other hours,,,E,Use the matching private contrast.
+s02-Q254,92% is the remaining share,,,E,Use the matching private contrast.
+s02-Q255,90% is the remaining share,,,E,Use the matching private contrast.
+s02-Q256,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q257,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q258,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q259,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q260,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q261,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q262,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q263,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q264,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q265,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q266,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q267,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q268,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q269,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q270,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q271,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q272,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q273,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q274,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q275,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q276,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q277,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q278,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q279,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q280,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q281,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q282,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q283,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q284,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q285,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q286,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q287,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q288,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q289,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q290,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q291,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q292,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q293,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q294,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q295,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q296,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q297,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q298,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q299,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q300,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q301,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q302,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q303,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q304,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q305,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q306,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q307,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q308,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q309,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q310,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q311,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q312,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q313,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q314,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q315,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q316,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q317,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q318,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q319,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q320,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q321,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q322,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q323,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q324,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q325,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q326,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q327,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q328,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q329,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q330,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q331,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q332,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q333,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q334,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q335,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q336,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q337,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q338,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q339,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q340,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q341,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q342,“I fixed what was marked.” No change or next step,,,F,Use the matching private contrast.
+s02-X201,The higher rate guarantees local training,,,B,Use the matching private contrast.
+s02-X201,Both rates are national averages,,,A,Use the matching private contrast.
+s02-X202,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X202,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X203,Check everything later,,,F,Use the matching private contrast.
+s02-X203,Ask only about the highest wage,,,B,Use the matching private contrast.
+s02-X204,I circled a date only.,,,F,Use the matching private contrast.
+s02-X205,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X206,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X207,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X208,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X209,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X210,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X211,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X212,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X213,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X214,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X215,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X216,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X217,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X218,Whatever the example chose,,,F,Use the matching private contrast.
+s02-X219,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X220,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X221,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X222,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X223,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X224,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X225,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X226,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X227,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X228,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X229,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X230,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X231,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X232,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X233,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X234,Ask someone else to decide,,,F,Use the matching private contrast.
+s02-X235,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X236,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X237,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X238,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X239,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X240,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X241,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X242,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X243,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X244,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X245,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X246,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X247,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X248,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X249,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X250,Record a pass because I tried,,,F,Use the matching private contrast.
+s02-X251,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X252,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X253,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X254,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X255,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X256,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X257,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X258,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X259,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X260,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X261,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X262,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X263,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X264,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X265,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X266,There are several ideas so it passes,,,F,Use the matching private contrast.
+s02-X267,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X268,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X269,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X270,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X271,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X272,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X273,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X274,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X275,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X276,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X277,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X278,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X279,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X280,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X281,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X282,Use the highest overall total,,,F,Use the matching private contrast.
+s02-X283,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X284,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X285,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X286,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X287,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X288,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X289,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X290,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X291,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X292,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X293,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X294,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X295,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X296,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X297,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X298,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X299,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X300,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X301,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-X302,Leave it unchanged because that is quicker,,,F,Use the matching private contrast.
+s02-Q343,28 uses Hill's prior year,,,A,Use the matching private contrast.
+s02-Q344,7/63 uses all requests,,,E,Use the matching private contrast.
+s02-Q345,25% reads P,,,A,Use the matching private contrast.
+s02-Q346,3 gives only the per-lane rate,,,E,Use the matching private contrast.
+s02-Q347,3 compares counts,,,E,Use the matching private contrast.
+s02-Q348,$15 omits the monthly base charge,,,G,Use the matching private contrast.
+s02-Q349,9 ignores supplies,,,G,Use the matching private contrast.
+s02-Q350,12.5 reverses the division,,,E,Use the matching private contrast.
+s02-Q351,9 days uses the earlier schedule,,,A,Use the matching private contrast.
+s02-Q352,9 treats the three-hour total as an hourly count,,,E,Use the matching private contrast.
+s02-Q353,75% ignores the update,,,G,Use the matching private contrast.
+s02-Q354,36 units reads 2025,,,A,Use the matching private contrast.
+s02-Q355,60 gives the count choosing something else,,,E,Use the matching private contrast.
+s02-Q356,$81 gives only the discount,,,E,Use the matching private contrast.
+s02-Q357,3 visits compares raw counts,,,E,Use the matching private contrast.
+s02-Q358,Fold at 42 uses 2025,,,A,Use the matching private contrast.
+s02-Q359,87.5% counts acceptable parts,,,E,Use the matching private contrast.
+s02-Q360,150% gives total relative load,,,E,Use the matching private contrast.
+s02-Q361,54 labels hours as shifts,,,E,Use the matching private contrast.
+s02-Q362,70 subtracts the saving only once,,,E,Use the matching private contrast.
+s02-Q363,6 trays supply only 126,,,H,Use the matching private contrast.
+s02-Q364,$58 per row uses receipts alone,,,G,Use the matching private contrast.
+s02-Q365,4 uses 2025,,,A,Use the matching private contrast.
+s02-Q366,$2.22/lb reverses the rate,,,E,Use the matching private contrast.
+s02-Q367,"3.33 is a scale factor, not a mass",,,E,Use the matching private contrast.
+s02-Q368,560 is the first zone's share,,,E,Use the matching private contrast.
+s02-Q369,About 0.19 divides the hourly rate by the budget,,,E,Use the matching private contrast.
+s02-Q370,$63 omits materials,,,G,Use the matching private contrast.
+s02-Q371,130 watts uses 2025,,,A,Use the matching private contrast.
+s02-Q372,6 m reverses the scale,,,E,Use the matching private contrast.
+s02-Q373,20% is the reserved share,,,E,Use the matching private contrast.
+s02-Q374,$460 gives the two-week total,,,E,Use the matching private contrast.
+s02-Q375,10.5 covers only waste,,,E,Use the matching private contrast.
+s02-Q376,$46/day leaves out delivery,,,G,Use the matching private contrast.
+s02-Q377,14 uses the earlier run,,,A,Use the matching private contrast.
+s02-Q378,270% treats dollars as a percent,,,E,Use the matching private contrast.
+s02-Q379,5 reads the older class,,,A,Use the matching private contrast.
+s02-Q380,92% gives attendance,,,E,Use the matching private contrast.
+s02-Q381,4 leaves two children beyond the limit,,,H,Use the matching private contrast.
+s02-Q382,21 gives families per session,,,E,Use the matching private contrast.
+s02-Q383,"26,950 multiplies",,,E,Use the matching private contrast.
+s02-Q384,40% is reserved,,,E,Use the matching private contrast.
+s02-Q385,0.125 confuses the annual fraction with years,,,E,Use the matching private contrast.
+s02-Q386,9 uses the earlier count,,,A,Use the matching private contrast.
+s02-Q387,81.25% counts those at or below it,,,E,Use the matching private contrast.
+s02-Q388,350 gives area,,,E,Use the matching private contrast.
+s02-Q389,Up $56 counts income alone,,,G,Use the matching private contrast.
+s02-Q390,"$2,210 uses the wrong unit",,,E,Use the matching private contrast.
+s02-Q391,"$7,380 gives the dollars remaining",,,E,Use the matching private contrast.
+s02-Q392,$160 gives the unit price alone,,,E,Use the matching private contrast.
+s02-Q393,"$12,400 gives the balance after the fee",,,E,Use the matching private contrast.
+s02-Q394,6 treats the three-hour total as an hourly count,,,E,Use the matching private contrast.
+s02-Q395,3/8 uses the wrong denominator,,,E,Use the matching private contrast.
+s02-Q396,17 uses 2025,,,A,Use the matching private contrast.
+s02-Q397,5 drops reset time,,,G,Use the matching private contrast.
+s02-Q398,75 gives the count requiring appointments,,,E,Use the matching private contrast.
+s02-Q399,80% gives the filled share,,,E,Use the matching private contrast.
+s02-Q400,85% is the remaining cost share,,,E,Use the matching private contrast.
+s02-Q401,3 people can finish only 21 rooms,,,H,Use the matching private contrast.
+s02-Q402,8 uses 2025,,,A,Use the matching private contrast.
+s02-Q403,$90 is per traveler for all days,,,E,Use the matching private contrast.
+s02-Q404,$700 uses 2025,,,A,Use the matching private contrast.
+s02-Q405,18 gives the hourly rate,,,E,Use the matching private contrast.
+s02-Q406,84% gives the complete share,,,E,Use the matching private contrast.
+s02-Q407,27 minutes gives the sum,,,E,Use the matching private contrast.
+s02-Q408,12 years treats months as years,,,E,Use the matching private contrast.
+s02-Q409,624 multiplies,,,E,Use the matching private contrast.
+s02-Q410,42 omits the reserve,,,G,Use the matching private contrast.
+s02-Q411,75% arrive by the cutoff,,,E,Use the matching private contrast.
+s02-Q412,5 tons reads 2025,,,A,Use the matching private contrast.
+s02-Q413,16 minutes gives one segment,,,E,Use the matching private contrast.
+s02-Q414,$114.80/hour includes parts,,,E,Use the matching private contrast.
+s02-Q415,8 exceeds the budget,,,H,Use the matching private contrast.
+s02-Q416,6 repeats the weekly rate,,,E,Use the matching private contrast.
+s02-Q417,60% counts completed requests,,,E,Use the matching private contrast.
+s02-Q418,60% counts completed hours,,,E,Use the matching private contrast.
+s02-Q419,Down 6 reverses the years,,,A,Use the matching private contrast.
+s02-Q420,32 reads 2025,,,A,Use the matching private contrast.
+s02-Q421,6 repeats the rate,,,E,Use the matching private contrast.
+s02-Q422,18 repeats the rate,,,E,Use the matching private contrast.
+s02-Q423,82.5% counts complete entries,,,E,Use the matching private contrast.
+s02-Q424,85% counts other hours,,,E,Use the matching private contrast.
+s02-Q425,92% is the remaining share,,,E,Use the matching private contrast.
+s02-Q426,90% is the remaining share,,,E,Use the matching private contrast.
+s02-Q427,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q428,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q429,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q430,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q431,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q432,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q433,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q434,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q435,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q436,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q437,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q438,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q439,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q440,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q441,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q442,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q443,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q444,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q445,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q446,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q447,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q448,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q449,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q450,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q451,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q452,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q453,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q454,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q455,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q456,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q457,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q458,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q459,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q460,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q461,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q462,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q463,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q464,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q465,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q466,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q467,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q468,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q469,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q470,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q471,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q472,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q473,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q474,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q475,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q476,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q477,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q478,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q479,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q480,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q481,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q482,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q483,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q484,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q485,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q486,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q487,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q488,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q489,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q490,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q491,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q492,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q493,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q494,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q495,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q496,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q497,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q498,“It looks better now.” No constraint or measurement,,,F,Use the matching private contrast.
+s02-Q499,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q500,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q501,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q502,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q503,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q504,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q505,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q506,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q507,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q508,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q509,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q510,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q511,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q512,“I chose education because every job requires four years of college.” No specific route or evidence,,,C,Use the matching private contrast.
+s02-Q513,“I fixed what was marked.” No change or next step,,,F,Use the matching private contrast.
+s02-Q514,“My three drawings use different colors. I picked blue.” No combination or test,,,F,Use the matching private contrast.
+s02-Q515,“I picked whichever route paid the most.” Omits training time and cost,,,B,Use the matching private contrast.
+s02-Q516,“I kept going.” No change identified,,,F,Use the matching private contrast.
+s02-Q517,“I'm good at everything.” No evidence or growth step,,,F,Use the matching private contrast.
+s02-Q518,“I'm a visual learner.” No tested change,,,F,Use the matching private contrast.
+s02-Q519,“People in this job are naturally dependable.” No evidence from work,,,D,Use the matching private contrast.
+s02-X303,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X303,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X304,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X304,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X305,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X305,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X306,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X306,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X307,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X307,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X308,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X308,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X309,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X309,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X310,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X310,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X311,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X311,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X312,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X312,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X313,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X313,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X314,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X314,Skip directly to the demonstration,,,F,Use the matching private contrast.
+s02-X315,Enroll in a four-year degree first,,,C,Use the matching private contrast.
+s02-X315,Skip directly to the demonstration,,,F,Use the matching private contrast.

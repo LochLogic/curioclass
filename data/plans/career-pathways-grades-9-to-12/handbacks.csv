@@ -47,3 +47,858 @@ from_day,to_day,what,where,minutes,error,note
 12,14,s01-B2,Readiness reteach,,A,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
 12,14,s01-B3,Readiness reteach,,X,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
 12,14,s01-B4,Readiness reteach,,T,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
+13,14,s02-X1,field work,2,,One shared return for the selected set. Check the marked line privately.
+20,22,s02-X2,Warm-up,5,,One shared return for the selected set. On the short path return on 31 instead.
+14,15,s02-X3,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X4,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X5,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X6,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X7,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X8,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X9,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X10,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X11,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X12,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X13,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X14,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X15,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+14,15,s02-X16,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X17,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X18,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X19,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X20,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X21,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X22,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X23,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X24,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X25,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X26,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X27,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X28,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X29,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X30,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X31,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+15,16,s02-X32,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X33,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X34,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X35,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X36,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X37,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X38,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X39,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X40,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X41,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X42,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X43,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X44,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X45,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X46,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X47,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+16,17,s02-X48,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X49,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X50,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X51,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X52,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X53,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X54,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X55,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X56,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X57,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X58,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X59,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X60,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X61,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X62,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X63,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+17,18,s02-X64,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X65,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X66,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X67,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X68,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X69,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X70,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X71,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X72,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X73,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X74,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X75,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X76,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X77,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X78,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X79,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+18,19,s02-X80,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X81,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X82,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X83,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X84,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X85,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X86,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X87,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X88,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X89,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X90,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X91,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X92,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X93,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X94,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X95,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X96,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X97,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X98,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X99,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+19,20,s02-X100,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+21,22,s02-Q1,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q2,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q3,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q4,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q5,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q6,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q7,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q8,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q9,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q10,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q11,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q12,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q13,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q14,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q15,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q16,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q17,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q18,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q19,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q20,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q21,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q22,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q23,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q24,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q25,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q26,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q27,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q28,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q29,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q30,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q31,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q32,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q33,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q34,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q35,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q36,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q37,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q38,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q39,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q40,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q41,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q42,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q43,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q44,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q45,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q46,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q47,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q48,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q49,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q50,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q51,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q52,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q53,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q54,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q55,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q56,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q57,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q58,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q59,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q60,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q61,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q62,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q63,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q64,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q65,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q66,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q67,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q68,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q69,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q70,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q71,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q72,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q73,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q74,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q75,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q76,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q77,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q78,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q79,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q80,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q81,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q82,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q83,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q84,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q85,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q86,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q87,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q88,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q89,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q90,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q91,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q92,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q93,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q94,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q95,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q96,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q97,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q98,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q99,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q100,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q101,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q102,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q103,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q104,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q105,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q106,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q107,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q108,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q109,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q110,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q111,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q112,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q113,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q114,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q115,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q116,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q117,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q118,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q119,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q120,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q121,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q122,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q123,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q124,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q125,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q126,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q127,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q128,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q129,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q130,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q131,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q132,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q133,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q134,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q135,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q136,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q137,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q138,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q139,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q140,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q141,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q142,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q143,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q144,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q145,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q146,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q147,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q148,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q149,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q150,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q151,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q152,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q153,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q154,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q155,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q156,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q157,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q158,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q159,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q160,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q161,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q162,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q163,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q164,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q165,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q166,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q167,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q168,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q169,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q170,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+21,22,s02-Q171,Warm-up,,,One shared return for the selected set. On the short path return on 31 instead.
+22,23,s02-X101,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+29,31,s02-X102,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X103,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X104,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X105,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X106,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X107,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X108,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X109,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X110,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X111,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X112,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X113,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X114,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X115,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+23,24,s02-X116,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X117,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X118,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X119,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X120,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X121,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X122,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X123,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X124,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X125,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X126,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X127,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X128,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X129,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X130,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X131,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+24,25,s02-X132,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X133,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X134,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X135,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X136,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X137,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X138,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X139,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X140,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X141,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X142,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X143,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X144,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X145,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X146,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X147,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+25,26,s02-X148,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X149,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X150,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X151,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X152,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X153,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X154,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X155,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X156,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X157,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X158,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X159,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X160,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X161,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X162,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X163,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+26,27,s02-X164,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X165,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X166,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X167,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X168,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X169,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X170,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X171,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X172,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X173,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X174,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X175,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X176,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X177,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X178,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X179,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+27,28,s02-X180,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X181,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X182,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X183,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X184,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X185,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X186,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X187,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X188,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X189,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X190,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X191,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X192,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X193,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X194,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X195,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X196,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X197,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X198,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X199,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+28,29,s02-X200,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q172,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q173,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q174,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q175,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q176,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q177,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q178,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q179,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q180,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q181,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q182,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q183,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q184,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q185,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q186,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q187,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q188,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q189,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q190,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q191,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q192,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q193,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q194,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q195,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q196,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q197,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q198,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q199,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q200,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q201,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q202,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q203,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q204,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q205,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q206,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q207,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q208,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q209,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q210,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q211,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q212,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q213,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q214,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q215,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q216,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q217,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q218,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q219,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q220,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q221,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q222,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q223,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q224,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q225,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q226,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q227,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q228,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q229,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q230,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q231,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q232,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q233,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q234,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q235,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q236,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q237,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q238,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q239,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q240,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q241,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q242,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q243,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q244,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q245,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q246,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q247,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q248,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q249,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q250,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q251,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q252,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q253,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q254,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q255,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q256,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q257,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q258,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q259,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q260,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q261,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q262,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q263,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q264,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q265,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q266,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q267,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q268,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q269,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q270,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q271,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q272,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q273,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q274,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q275,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q276,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q277,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q278,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q279,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q280,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q281,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q282,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q283,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q284,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q285,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q286,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q287,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q288,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q289,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q290,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q291,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q292,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q293,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q294,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q295,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q296,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q297,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q298,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q299,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q300,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q301,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q302,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q303,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q304,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q305,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q306,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q307,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q308,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q309,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q310,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q311,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q312,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q313,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q314,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q315,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q316,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q317,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q318,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q319,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q320,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q321,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q322,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q323,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q324,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q325,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q326,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q327,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q328,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q329,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q330,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q331,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q332,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q333,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q334,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q335,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q336,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q337,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q338,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q339,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q340,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q341,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+30,31,s02-Q342,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+31,32,s02-X201,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X202,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+39,41,s02-X203,Groups,5,,One shared return for the selected set. Check the marked line privately.
+41,43,s02-X204,Groups,1,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X205,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X206,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X207,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X208,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X209,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X210,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X211,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X212,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X213,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X214,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X215,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X216,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X217,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+32,33,s02-X218,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X219,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X220,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X221,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X222,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X223,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X224,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X225,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X226,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X227,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X228,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X229,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X230,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X231,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X232,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X233,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+33,34,s02-X234,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X235,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X236,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X237,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X238,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X239,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X240,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X241,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X242,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X243,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X244,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X245,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X246,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X247,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X248,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X249,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+34,35,s02-X250,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X251,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X252,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X253,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X254,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X255,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X256,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X257,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X258,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X259,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X260,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X261,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X262,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X263,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X264,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X265,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+35,36,s02-X266,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X267,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X268,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X269,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X270,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X271,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X272,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X273,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X274,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X275,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X276,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X277,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X278,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X279,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X280,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X281,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+36,37,s02-X282,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X283,Warm-up,5,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X284,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X285,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X286,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X287,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X288,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X289,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X290,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X291,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X292,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X293,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X294,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X295,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X296,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X297,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X298,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X299,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X300,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X301,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+37,38,s02-X302,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q343,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q344,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q345,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q346,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q347,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q348,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q349,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q350,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q351,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q352,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q353,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q354,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q355,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q356,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q357,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q358,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q359,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q360,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q361,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q362,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q363,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q364,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q365,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q366,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q367,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q368,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q369,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q370,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q371,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q372,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q373,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q374,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q375,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q376,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q377,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q378,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q379,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q380,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q381,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q382,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q383,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q384,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q385,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q386,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q387,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q388,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q389,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q390,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q391,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q392,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q393,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q394,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q395,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q396,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q397,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q398,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q399,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q400,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q401,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q402,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q403,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q404,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q405,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q406,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q407,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q408,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q409,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q410,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q411,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q412,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q413,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q414,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q415,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q416,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q417,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q418,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q419,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q420,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q421,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q422,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q423,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q424,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q425,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q426,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q427,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q428,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q429,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q430,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q431,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q432,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q433,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q434,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q435,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q436,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q437,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q438,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q439,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q440,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q441,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q442,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q443,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q444,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q445,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q446,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q447,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q448,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q449,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q450,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q451,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q452,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q453,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q454,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q455,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q456,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q457,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q458,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q459,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q460,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q461,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q462,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q463,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q464,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q465,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q466,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q467,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q468,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q469,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q470,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q471,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q472,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q473,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q474,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q475,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q476,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q477,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q478,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q479,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q480,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q481,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q482,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q483,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q484,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q485,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q486,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q487,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q488,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q489,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q490,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q491,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q492,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q493,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q494,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q495,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q496,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q497,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q498,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q499,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q500,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q501,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q502,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q503,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q504,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q505,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q506,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q507,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q508,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q509,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q510,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q511,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q512,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q513,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q514,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q515,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q516,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q517,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q518,Groups,,,One shared return for the selected set. Check the marked line privately.
+40,41,s02-Q519,Groups,,,One shared return for the selected set. Check the marked line privately.
+14,15,block 1 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+15,16,block 1 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+16,17,block 1 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+17,18,block 1 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+18,19,block 1 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+19,20,block 1 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+13,14,block 1 comparison and wage sheet,field work,,,With the returned exit.
+23,24,block 2 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+24,25,block 2 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+25,26,block 2 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+26,27,block 2 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+27,28,block 2 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+28,29,block 2 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+22,23,block 2 comparison and wage sheet,Warm-up,,,With the returned exit.
+32,33,block 3 turn 1 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+33,34,block 3 turn 2 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+34,35,block 3 turn 3 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+35,36,block 3 turn 4 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+36,37,block 3 turn 5 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+37,38,block 3 turn 6 and plan,Warm-up,,,Same five minutes as the ticket. Verify corrections.
+31,32,block 3 comparison and wage sheet,Warm-up,,,With the returned exit.
+38,39,s02-X303,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X304,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X305,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X306,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X307,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X308,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X309,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X310,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X311,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X312,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X313,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X314,Warm-up,,,One shared return for the selected set. Check the marked line privately.
+38,39,s02-X315,Warm-up,,,One shared return for the selected set. Check the marked line privately.
