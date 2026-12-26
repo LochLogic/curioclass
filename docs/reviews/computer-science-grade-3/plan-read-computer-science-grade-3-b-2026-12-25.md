@@ -34,3 +34,15 @@ Source coverage was checked against unit field 10 and the section's “source to
 ## Counts
 
 **6 FIRM, 3 SOFT.** Transfer 1, repair 1, evidence 1, time 1, one ask 2, cueing 1, marking 1, review 1.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. The invented museum visits run from a 1995 swipe through 2005 cash to a 2020 tap. The print key is 3, 2, 1. The first-to-last comparison differs from the shop.
+2. Applied. Error A now covers a missing or mismatched action even with the right tool. Day 29 starts there and day 32 repeats the result check. B and F remain distinct.
+3. Applied. E30 requires the hands-free need to draw support from the dated spoken-request account. Flour supplies context only.
+4. Applied. Day 30 uses 3, 5, 7, 10, 4, 8 and 3 minutes. Independent strips cover C and D, partners test G and unfinished E29 work has eight supervised minutes before class.
+5. Applied. Item 1 and R1 remain one numbered worker task each. Both matches, one use and one backup have separate cells and flags.
+6. Applied. Item 2 and R2 keep one timeline each with separately keyed order and comparison cells.
+7. Applied. E28 removes the elimination clue and room column. Equal icons leave the lookup action to the child.
+8. Applied. Seven decisions per full paper take 52½ minutes for 30. Allow 60 with grouping and up to 68 for retries with grade 4 notes.
+9. Applied. Field 9 marks job as a task, need, older, newer and timeline as review, adds an occupation contrast and preserves planned-only qualifications.

@@ -83,3 +83,37 @@ I used the 40-minute day in DEFAULTS.md, a class of 30 and concurrent pairs. The
 I traced the two bumps and the corrected turn followed by a move, the smooth/rough/rough scores (2, 2, 2 before repair and 1, 2, 3 after), and the lantern trace (2, 5, 9, 9). Beck gets squares 2 through 4 in the reserved slot. The weather records give four cold days out of four windy days and two out of six calm days. The car records give four far runs on tile and two on felt. The sorter misses 2, 7 and 9 first, then only 4. The two year-end score keys match their programs.
 
 The day 4 views point to dated sources in s01 field 10. I checked source attribution at plan level. Original lesson downloads and third-party rights remain open where the plans identify them. The editor and preloaded graph display are specified only. I did not test equipment, classroom pacing or final page layout. The receiving pages for days 11, 12, 26 and 27 were outside this read. I checked their goals and notes in the four permitted day rows against the unit allocations and section reservations. No day files or source tables were opened.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Day 19 now gives both repairs five minutes apiece, then everyone five for the three strips, seven for E19 and one for review.
+2. Applied. Day 21 practice restores six required moves from two. The first extra stamp and its fix stay sealed for R5. Updated the unit and ledger.
+3. Applied. Only the metal key and spoon get the lock question. Paper stops at the first no.
+4. Applied. Unit 3 and both receiving plans cap short-period one-screen turns at 5, 5, 3, 3, 3, 3. Two supervised 20-minute sittings cover eight more. Displaced turns need separate time and stay partial until built.
+5. Applied. Day 23 integrates both flags into independent five-record batches. Three-device rotations wait until minute 20. Private turns move out if drawing or repair would be lost.
+6. Applied. Day 27 uses six ordered repair panels in eight minutes after the common opener. All 25 retry minutes remain.
+7. Applied. Day 12 has four two-minute practice rounds. The five-minute limit applies to teaching days.
+8. Applied. Day 2 reserves five minutes for the relay, two for checks and replay, three for search and call. Each partner gets 90 seconds.
+9. Applied. Day 16 reviewers retain the drafts, record codes and match during tracing, then use independent trigger and credit strips while completing both form halves.
+10. Applied. Day 3 limits guidance to three minutes and day 4 to two. Both preserve ten minutes alone even with both flags.
+11. Applied. The signature group opens its own training flap early and records guesses privately before the final key reveal.
+12. Applied. Unit 4 and its reservations require choosing the comparable stamp retest and correcting a larger-test claim about leaves. The original gains and added kinds remain.
+13. Applied. Unit 3 replaces the cross-day queue with timed daily waves, prepared workspaces, halfway switches and paper work between keyboard trials. Solo turns stay separate.
+14. Rejected. The conflict is real. The frame at lines 119 to 125 and 268 assigns all nine days to devices. STANDARD.md lines 208 to 209 requires an unplugged Understanding day. The lead must resolve this above the unit. One FIRM remains.
+15. Applied. Unit 4 marks earlier data, station and score work planned only, preserving the written grade 2 named-box review.
+16. Applied. Units 2 and 3 qualify planned handoffs and provide reminders. Recover the student-authored cards before day 15.
+17. Applied. Log distinct paper and device sets before assessment. Hold the device set and R1 apart and score the actual build.
+18. Applied. The fixed script uses the supplied weather log. A substitute requires matching scale, rebuilt references, counts, conclusion, display and print.
+19. Applied. Day 5 now has one direction per product with labeled fields. Day 6 mirrors the records without dropping components.
+20. Applied. Item 5 uses a single repair log with ferry and bell rows. R5 uses the matching rows. Both faults retain eleven minutes in the full sitting.
+21. Applied. E2 asks for a single captioned path. The child chooses a concrete use of the connection.
+22. Applied. E15 accepts a specific card-to-block change with a new start and observed result on a correct first build. Mismatches require repair and retest.
+23. Applied. Day 9 restores eight minutes each for exchange and revision. Explanations occur within the retests.
+24. Applied. Day 4 uses a simultaneous risk signal for grouping. The teacher checks three links after class in eight minutes.
+25. Applied. Day 18 compares views. Score and time change while the token label stays fixed.
+26. Applied. All four word lists now distinguish returning meanings from newly spoken labels and retain planned-only limits.
+27. Applied. Day 1 keeps the teacher hook, then children predict and vote before a child operates the offline trial. Day 2 stays teacher-led.
+28. Applied. Days 22 through 26 receive coded results privately, with a minute in day 26 settling. Late misses get eight supervised minutes and a next-meeting return.
+29. Applied. Day 7 keeps map retrieval separate. The R3 group masks a new name and address, preserves team news and checks readers.
+30. Applied. R4 asks for one points record with a neutral same-or-different field and a reason.
+31. Applied. Day 23 pairs predict before minute 22, switch at 26 and start E23 at 30. No prediction minute counts toward screen time.
