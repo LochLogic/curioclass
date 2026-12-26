@@ -49,8 +49,8 @@ s02-X8,Autumn wreath again,,,B,Use only for the demonstrated error.
 s02-X8,Spring wreath,,,A,Use only for the demonstrated error.
 s02-X9,Give it back before lunch.,,,I,Use only for the demonstrated error.
 s02-X10,The shiny border proves it.,,,L,Use only for the demonstrated error.
-s02-X10,It rested in the band.,,,M,Use only for the demonstrated error.
-s02-X10,"Flat stone, Pond Parade by Curio Class.",,,N,Use only for the demonstrated error.
+s02-X10,It rested in the band.,,,x,The claimed detail is not supported by the passage.
+s02-X10,"Flat stone, Pond Parade by Curio Class.",,,x,The title or maker does not lead back to the supporting passage.
 s02-E1,Bicycle horn,,,A,Use only for the demonstrated error.
 s02-E1,Flat bicycle tire twice,,,B,Use only for the demonstrated error.
 s02-E1,Catalog and catalog,,,D,Use only for the demonstrated error.
@@ -74,8 +74,8 @@ s02-X12h,Share it.,,,I,Use only for the demonstrated error.
 s02-X12i,Keep going.,,,J,Use only for the demonstrated error.
 s02-X12i,Throw it.,,,K,Use only for the demonstrated error.
 s02-X12j,Gold scarf because of the border.,,,L,Use only for the demonstrated error.
-s02-X12j,"Red hat, Show Log by the drama club.",,,M,Use only for the demonstrated error.
-s02-X12j,"Red scarf, Show Log.",,,N,Use only for the demonstrated error.
+s02-X12j,"Red hat, Show Log by the drama club.",,,x,The claimed detail is not supported by the passage.
+s02-X12j,"Red scarf, Show Log.",,,x,The title or maker does not lead back to the supporting passage.
 s01-P2-2,Thick,,,B,Round 1. Red’s report gives the finish.
 s01-P2-2,I need to look it up,,,E,Round 2. I remember Red’s finish.
 s01-P2-2,Nobody can look this up,,,F,Round 2. I remember Red’s finish.

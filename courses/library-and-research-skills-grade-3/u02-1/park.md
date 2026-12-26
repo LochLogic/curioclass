@@ -14,7 +14,11 @@ Sand Shapes   551
 
 Winter Tracks   591
 
-Find Winter Tracks and say its shelf label. Show it here __________
+Write your answer alone. Show only your teacher. Wait for the signal to speak.
+
+Find Winter Tracks and say its shelf label.
+
+My label __________
 
 ---
 
