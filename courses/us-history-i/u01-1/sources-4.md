@@ -37,10 +37,14 @@ All four extracts are public domain.
 
 Name _____   My question _____
 
+Keep this list and your raw extracts under cover. Circle your two archive choices above. Underline each detail in the original text. Write the eight practice entries once, in phrases, on detachable leaves.
+
 Draw eight boxes on separate notebook leaves. Use the two day 1 colonial texts, the Declaration, Fiske, Becker, Revere and your two choices. Keep raw details separate from practice comments.
 
 | Record | Maker and date | Detail gathered | Possible use |
 |---|---|---|---|
 | ___ | ___ | ___ | ___ |
 
-Across the set note authority, form, context and independent support. Justify both choices privately. On a separate draft explain how an expert’s reason affects one use. Fold this cover over your register.
+Across the set note authority, form, context and independent support. Justify both choices privately. On a separate draft explain how an expert’s reason affects one use.
+
+On that draft identify the records by origin and include the other four checks and both reasons. Turn in the leaves and draft privately for comments on day 13. Fold this cover over your register.
