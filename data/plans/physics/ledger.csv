@@ -253,3 +253,72 @@ physics,u01-4,,skill,split a device task into cushioning and attachment,"review 
 physics,u01-4,,routine,"use one priority component for group correction, independent revision and a withheld transfer",day 18,planned,
 physics,u01-4,,case,"X1 to X6: paddleboard, powered vehicle, robot, gliders, rolling case, scooter","invented for practice, day 18 fresh questions only",planned,
 physics,u01-4,,case,"X7 to X11: suitcase diagram, station wagons, rafts, coupled carts, boat and dock","invented for practice, day 18 fresh questions only",planned,
+physics,u02-1,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1,planned,no
+physics,u02-1,,term,Newton's third law: two touching objects push each other with equal and opposite forces,review of science-grade-8 u01-2 day 10,planned,no
+physics,u02-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25,planned,no
+physics,u02-1,,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 u05-2 day 107,planned,no
+physics,u02-1,,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107,planned,no
+physics,u02-1,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21,planned,no
+physics,u02-1,,term,peak force: the largest force during a bump,review of science-grade-8 u01-4 day 19,planned,no
+physics,u02-1,,model,crushing and peak comparisons restricted to the tested records,review of science-grade-8 u01-4 day 21,planned,
+physics,u02-1,,routine,"question board sorted by mechanism, testing and priorities",review of science-grade-8 u01-1 day 4,planned,
+physics,u02-1,,skill,translate competing needs into limits for the protected bay,"review of biology s09 (criteria), planned only",planned,
+physics,u02-1,,skill,separate slowing and retention into independently testable jobs,"review of chemistry s07 (sub-problem), planned only",planned,
+physics,u02-1,,model,"design-cycle: state the need, build, compare, change and repeat","review of chemistry s07 (design-cycle), planned only",planned,
+physics,u02-1,,term,momentum from the load and its directed speed,"review of physics u01-3 (momentum), planned only",planned,no
+physics,u02-1,,term,impulse from a net push during a stop,"review of physics u01-3 (impulse), planned only",planned,no
+physics,u02-1,,model,force-diagram with distinct receivers at the dock,"review of physics u01-1 (force-diagram), planned only",planned,
+physics,u02-1,,model,system-model with the cart inside and barrier outside,"review of physics u01-3 (system-model), planned only",planned,
+physics,u02-1,,model,data-graph with a marked time window and signed change,"review of physics u01-1 (data-graph), planned only",planned,
+physics,u02-1,,case,parcel trolley reminder before the new loading dock problem,"review of physics u01-4 (parcel trolley), planned only",planned,
+physics,u02-1,,skill,control a pull comparison and rearrange the net force relation,"review of physics u01-2, planned only",planned,
+physics,u02-1,,term,crumple zone: a region designed to fold during a collision,day 19,planned,yes
+physics,u02-1,,term,deceleration: slowing along the direction of motion,"day 19, read magnitude on the stopping interval",planned,yes
+physics,u02-1,,term,priority: a need given more weight when choosing among acceptable designs,day 20,planned,yes
+physics,u02-1,,term,collision time: the interval from first contact to rest for these stops without rebound,day 21,planned,yes
+physics,u02-1,,term,average net force: a steady net force giving the same momentum change over the same time,day 21,planned,yes
+physics,u02-1,,term,force trace: a graph of force over time,day 21,planned,yes
+physics,u02-1,,notation,"average net force = Δp / Δt, signed change in kg·m/s or N·s and duration in seconds",day 21,planned,
+physics,u02-1,,case,frontal test and matching dummy channel with historical rates or a parcel strip and damage counts,"day 19, source to check or invented for practice",planned,
+physics,u02-1,,case,"jar crate and dock, rolling sign, loaded dolly and equation retrieval","days 19 to 22, invented for practice",planned,
+physics,u02-1,,investigation,adult cart demonstration with folding nose and fixed block or matching drawings,day 19,planned,
+physics,u02-1,,case,"class packer, operator and builder requirements for the folding cart front","day 20, invented for practice",planned,
+physics,u02-1,,case,triangular stop and inverse calculation from a steady equivalent,"day 21, invented for practice",planned,
+physics,u02-1,,case,"E19 to E22: tunnel pod, loom shuttle, scanner head and mismatched stopwatch runs","invented for practice, exits only",planned,
+physics,u02-1,,text,Curio Class Softer Landings Mechanism and Investigation Procedure,"original, days 21 to 24 and retest",planned,
+physics,u02-1,,routine,"bracket contact, calculate the equivalent steady force and locate the peak separately",day 21,planned,
+physics,u02-1,,routine,read the procedure against the control columns and mark a stop condition,day 22,planned,
+physics,u02-1,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,no
+physics,u02-2,,term,prototype: a model built to test a design idea,review of science-grade-5 u06-2 day 103,planned,no
+physics,u02-2,,term,decision matrix: a table that judges every design by the same criteria and constraints,review of science-grade-8 u01-4 day 21,planned,no
+physics,u02-2,,routine,"median and range of three results: put them in order, take the middle one, then highest take away lowest",review of science-grade-8 u01-4 day 20,planned,
+physics,u02-2,,investigation,matched retest of cushion settings with a new time comparison,review of science-grade-8 u01-5 day 24,planned,
+physics,u02-2,,skill,select before and after readings and account for a transfer outside the selected objects,"review of physics u01-3, planned only",planned,
+physics,u02-2,,model,retain both extremes and limit claims about reliability,"review of physics u01-4 (data-graph), planned only",planned,
+physics,u02-2,,term,resolution and calibration of the test records,"review of physics u01-2, planned only",planned,no
+physics,u02-2,,case,unequal skaters and acceleration under equal pushes,"review of physics u01-1 (skaters), planned only",planned,
+physics,u02-2,,term,test: run a planned comparison against a stated requirement,day 23,planned,yes
+physics,u02-2,,term,unintended effect: a consequence outside the purpose of the change,day 25,planned,yes
+physics,u02-2,,term,counterclaim: a competing claim that deserves a fair response,day 25,planned,yes
+physics,u02-2,,term,refine: change a design in response to evidence,day 26,planned,yes
+physics,u02-2,,term,stopping travel: distance from contact to rest along the lane,day 24,planned,no
+physics,u02-2,,investigation,"assemble three copies, test against a fixed barrier and repeat with one fold setting changed","days 23, 24, 26 and 27, class trials or selected records",planned,
+physics,u02-2,,text,Curio Class Softer Landings Trace Pack,"collection plan and separate invented alternative, days 24 and 27",planned,
+physics,u02-2,,case,"tight, middle and wide accordion fronts at fixed moving mass and entry speed","invented for practice, separate from measured runs",planned,
+physics,u02-2,,case,"mail tub, wheel stop, repeated pull and loaded rack","invented for practice, retrieval only",planned,
+physics,u02-2,,case,"E23 to E27: stage lift, book return sled, paint tray, glass tile and revised carrier records","invented for practice, exits only",planned,
+physics,u02-2,,routine,"check clearance and matching, flag failures and replace incomplete series separately",days 23 to 27,planned,
+physics,u02-2,,routine,"argue from a measured shortcoming, answer an objection and propose a side effect check",day 25,planned,
+physics,u02-2,,model,"design-cycle updated with both ranges, new effects and a revision drawing",days 25 and 27,planned,
+physics,u02-3,,skill,connect an illustration to a signed result and write a limited conclusion,"review of physics u01-4, planned only",planned,
+physics,u02-3,,term,"charge: two kinds, same kinds repel and different kinds attract",review of science-grade-8 u03-3 day 63,planned,no
+physics,u02-3,,model,field direction at a compass needle,review of science-grade-8 u03-2 day 53,planned,
+physics,u02-3,,term,gravitational field: the space around a thing with mass where it pulls other things,review of science-grade-8 u03-5 day 71,planned,no
+physics,u02-3,,model,"consensus mechanism linking fold, protected space, time, change in momentum and average force",day 28,planned,
+physics,u02-3,,routine,revise annotation and retest judgment after written feedback before defending a trade-off,day 28,planned,
+physics,u02-3,,case,freight bin and packing height restriction,"days 28 and 30, invented for practice",planned,
+physics,u02-3,,case,sliding shelf and folding music stand,"E28 and E30 only, invented for practice",planned,
+physics,u02-3,,case,automated seed-sample carrier at a sorting rail,"day 29 assessment only, invented for practice",planned,
+physics,u02-3,,routine,identify four later applications and explain an evidence link from the retained record,"day 29, score once",planned,
+physics,u02-3,,routine,"group by mechanism, decision, testing or trace, revise and retry independently",day 30,planned,
+physics,u02-3,,case,"positive charges, turning compass, changed ball mass and moon without inward attraction","day 30 readiness only, invented for practice",planned,
