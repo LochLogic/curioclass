@@ -13,7 +13,7 @@ Open view233.md. Sample for checking keys only. Not class results.
 | 1 | Before the pluck | Still | Silent |
 | 2 | After the pluck | Moving | Heard |
 
-**s10-X233a.** The teacher reads “Before the pluck, still and silent. After the pluck, moving and heard.” Then the teacher reads “Moving material made the sound.” Then the question is read. Say exactly where the child points.
+**s10-X233a.** “Point to a detail that helps show that.” The teacher reads “Before the pluck, still and silent. After the pluck, moving and heard.” Then the teacher reads “Moving material made the sound.” Then the question is read. Say exactly where the child points.
 
 **s10-X233b.** The child is now the teller, and the partner listens. The question is about the detail the child has just pointed to.
 
@@ -39,7 +39,7 @@ Ten children do this on day 242 and the others on day 243, with the same words. 
 
 The teacher reads “Equal taps on one drum. Later, free top moving, sound heard. Held top still, no sound. Separate speaker off, rice still. On, rice moving. Box dark, toy unseen. Flap open, toy seen. Flap closed, flashlight through hole, toy seen.” The box views are covered.
 
-1. **s10-I1a.** The teacher points to the two drum rows, and the question is read. The child draws or dictates in box 1a.
-2. **s10-I1b.** The next question is read. The child answers in box 1b.
-3. **s10-I1d1.** The box views are uncovered. Box 1d has small copies of the drum and box records to mark. The question is read.
+1. **s10-I1a.** “What sound question could these tries answer?” The teacher points to the two drum rows, and the question is read. The child draws or dictates in box 1a.
+2. **s10-I1b.** “Show what both tries tell about the sound.” The next question is read. The child answers in box 1b.
+3. **s10-I1d1.** “Mark what made the toy visible.” The box views are uncovered. Box 1d has small copies of the drum and box records to mark. The question is read.
 4. **s10-I1d2.** The question is read. The child marks in box 1d again.
