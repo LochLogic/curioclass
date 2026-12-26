@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-2
+unit: 3.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Cover the second row until launch. Count after both moves.
+---
+# One change
+
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 660 505" role="img" aria-label="One change"><g fill="none" stroke="#15384c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="652" height="111" rx="4"/><rect x="14.0" y="11" width="206.66666666666666" height="92" rx="4"/><text x="119.33333333333333" y="67" text-anchor="middle" font-family="Helvetica" font-size="30" stroke="none" fill="#15384c">Repeat 4</text><rect x="224.66666666666666" y="11" width="206.66666666666666" height="92" rx="4"/><g transform="translate(330.0 41) scale(0.93)"><circle cx="0" cy="-14" r="7"/><path d="M0 -7V11L-10 22 M0 11L10 22 M10 0H-10L-17 8 0 7 M10 0L17 8"/></g><text x="330.0" y="93" text-anchor="middle" font-family="Helvetica" font-size="25" stroke="none" fill="#15384c">Pat</text><rect x="435.3333333333333" y="11" width="206.66666666666666" height="92" rx="4"/><g transform="translate(540.6666666666666 41) scale(0.93)"><circle cx="-13" cy="0" r="5"/><path d="M4 0Q14 10 24 0"/></g><text x="540.6666666666666" y="93" text-anchor="middle" font-family="Helvetica" font-size="25" stroke="none" fill="#15384c">Wink</text><rect x="14.0" y="122" width="312.0" height="92" rx="4"/><g transform="translate(172.0 152) scale(0.93)"><rect x="-24" y="-18" width="48" height="36" rx="4"/><circle cx="0" cy="0" r="10"/></g><text x="172.0" y="204" text-anchor="middle" font-family="Helvetica" font-size="25" stroke="none" fill="#15384c">Button</text><rect x="330.0" y="122" width="312.0" height="92" rx="4"/><g transform="translate(488.0 152) scale(0.93)"><path d="M-22 -6H-12L0 -18V18L-12 6H-22Z M9 -10Q20 0 9 10 M16 -17Q34 0 16 17"/></g><text x="488.0" y="204" text-anchor="middle" font-family="Helvetica" font-size="25" stroke="none" fill="#15384c">Tone</text><text x="330" y="247" text-anchor="middle" font-family="Helvetica" font-size="24" stroke="none" fill="#15384c">I predict</text><rect x="5" y="257" width="650" height="100" rx="4"/><text x="330" y="389" text-anchor="middle" font-family="Helvetica" font-size="24" stroke="none" fill="#15384c">I saw</text><rect x="5" y="399" width="650" height="100" rx="4"/></g></svg>

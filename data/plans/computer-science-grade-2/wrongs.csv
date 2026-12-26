@@ -123,3 +123,43 @@ s02-X12,"Drum, repeat 2 [leaf, dot]",,,G,Compare the first mark with the goal.
 s02-P12-X2,Speaker in the left box,,,E,Follow the information from the computer.
 s02-P12-X3,Only the sender writing the time,,,F,Follow the news to the second puppet.
 s02-P12-X4,Fair because both know the rule,,,D,Trace who has a chance to start again.
+s03-X13a,8,,,A,Keep the name through a swap.
+s03-X13b,Same because the bin is the same,,,M,Look inside the box.
+s03-X14,Two elbow taps then one point down,,,E,Sweep the pocket edge.
+s03-X14,Nod before the tap,,,N,Wait through a false cue.
+s03-X15,Whistle still starts it,,,L,Compare signals.
+s03-X15,Also changes four to three,,,F,Count complete passes.
+s03-X16,Changes count to get a start,,,G,Locate the cause of the first difference.
+s03-X16,Patches without a new run,,,H,Reset and run again.
+s03-X16,Keeps heart as the trigger,,,L,Compare signals.
+s03-X16,Blinks before any tap,,,N,Wait through a false cue.
+s03-P15-1,Leaves four for a two-pass goal,,,F,Count complete passes.
+s03-P17-1,Changes a faulty count without retesting,,,H,Reset and run again.
+s03-E4a,Four means four single moves in a two-step pocket,,,I,Distinguish moves from passes.
+s03-X17,No start,,,C,Find the start.
+s03-X17,Hands on head outside,,,E,Sweep the pocket edge.
+s03-X17,Head before elbows in each pass,,,D,Check order within a pass.
+s03-X17,Three pairs,,,F,Count complete passes.
+s03-X17,No test after repair,,,H,Reset and run again.
+s03-X18a,It taps.,,,J,Return to the first build step.
+s03-X18b,I spotted it when the partner alone did.,,,K,Match the contribution to its maker.
+s03-E1a,7 for the tray,,,A,Keep the name through a swap.
+s03-E1b,Room name changes,,,B,Align the two views.
+s03-E1b,Count stays because the tray is the same,,,M,Look inside the box.
+s03-E2,Starts with bow without an event,,,C,Find the start.
+s03-E2,Knees before shoulders each pass,,,D,Check order within a pass.
+s03-E2,Knees outside,,,E,Sweep the pocket edge.
+s03-E2,Four pairs,,,F,Count complete passes.
+s03-E3,Changes the tap,,,G,Locate the cause of the first difference.
+s03-E3,Replaces 2 with 3,,,F,Count complete passes.
+s03-E3,Leaves second strip empty,,,H,Reset and run again.
+s03-E4b,It makes a greeting.,,,J,Return to the first build step.
+s03-E4c,I drew the supplied pictures.,,,K,Match the contribution to its maker.
+s03-X20a,9 for the jars,,,A,Keep the name through a swap.
+s03-X20b,Print changes,,,B,Align the two views.
+s03-P20-X3,Spread outside the pocket,,,E,Sweep the pocket edge.
+s03-P20-X3,Three passes,,,F,Count complete passes.
+s03-P20-X4,No retest,,,H,Reset and run again.
+s03-P20-X5,Two individual moves in all for two pairs,,,I,Distinguish moves from passes.
+s03-P20-X6,Only the finished program,,,J,Return to the first build step.
+s03-P20-X7,Claims the supplied plan,,,K,Match the contribution to its maker.
