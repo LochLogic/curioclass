@@ -15,7 +15,7 @@ Open Window Log. Ari heard thunder at 2:10. Would a book with the same time give
 
 Send the family page on day 15. Say “These cases and their makers are invented for practice.” The pictures stand for photos in the stories. Keep one pre-cut storm set and fold back the bell entries until day 17. Hold the skill card for two days. Pairs take it on day 17. Hide it before each exit and put it away for good before inquiry. Display only the cycle during inquiry. Clear all aids for the check.
 
-Cut the three early cases apart. Keep future cases sealed. On day 18 choose the marsh for science or the gym for a weather report. Use the other packet if one is missing. Read the index first, then each panel in order. For a short reading use the numbered or lettered lines and image descriptions without repeating headings. Keep every credit. On day 19 keep the note fold closed until both choices and reasons are in. On day 20 mark one exhibit row per reader.
+Cut the three early cases apart. Keep future cases sealed. On day 18 choose the marsh for science or the gym for a weather report. Use the other packet if one is missing. Read the index first, then each panel in order. For a short reading use the numbered or lettered lines and image descriptions without repeating headings. Keep every credit. On day 19 keep the note fold closed until both choices and reasons are in. On day 20 cut the prompts apart and give each reader the panels with one strip.
 
 ## Two rooms
 

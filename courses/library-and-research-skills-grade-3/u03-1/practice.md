@@ -15,7 +15,7 @@ Use the storm panels. Try only your marked move.
 
 **2** Separate the listeners, test a favorite with a clock or trace the banner.
 
-**3** Hide the cover. Find how air moves in Kit’s passage.
+**3** Cover the pictures. Find how air moves in Kit’s passage.
 
 **4** Shorten the air line, move its strip, explain the match or rebuild its credit.
 

@@ -4,6 +4,7 @@ course: library-and-research-skills-grade-3
 unit: 3.1
 version: draft
 credit: Curio Class
+teacher_note: Page 1 is the panels, one per child. Page 2 is the prompts. Cut along the dotted rules and give one strip each.
 ---
 # Indoor weather show
 
@@ -27,30 +28,34 @@ A round skylight sits above a striped curtain.
 
 The curtain has blue stripes.
 
+**My answer**
+
+____________________________________
+
+____________________________________
+
+____________________________________
+
 ---
 
-Answer only the marked row.
+<div style="break-before:page;border-top:1px dotted black;min-height:0.45in"><b>A</b> Which kind of source belongs on the printed letter's shelf?</div>
 
-**A** Which kind of source belongs on the printed letter's shelf?  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>B</b> Whose name goes on the writer's badge?</div>
 
-**B** Whose name goes on the writer's badge?  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>C</b> What was the writer trying to tell Lou?</div>
 
-**C** What was the writer trying to tell Lou?  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>D</b> Which other listener could check the tapping?</div>
 
-**D** Which other listener could check the tapping?  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>E</b> Copy the words that tell how Tess feels.</div>
 
-**E** Copy the words that tell how Tess feels.  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>F</b> Finish the photo caption. The striped curtain hangs ___.</div>
 
-**F** Finish the photo caption. The striped curtain hangs ___.  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>G</b> Recommend a source about the noise with a reason.</div>
 
-**G** Recommend a source about the noise with a reason.  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>H</b> Save the sound from Moe's report in key words.</div>
 
-**H** Save the sound from Moe's report in key words.  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>I</b> Write a question that ‘round skylight’ answers.</div>
 
-**I** Write a question that ‘round skylight’ answers.  ____________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>J</b> ‘Striped’ is under ‘What pattern?’ Explain the match.</div>
 
-**J** ‘Striped’ is under ‘What pattern?’ Explain the match.  ____________
-
-**K** Write the exhibit credit for the second listener's record.  ____________
-
-More room __________________________________
+<div style="border-top:1px dotted black;min-height:0.45in"><b>K</b> Write the exhibit credit for the second listener's record.</div>
