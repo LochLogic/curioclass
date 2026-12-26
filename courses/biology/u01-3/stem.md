@@ -14,8 +14,12 @@ Curio Class original, invented for practice.
 |---|---|
 | upright stem ↑ beside post ▥ | curved stem ↱ touching post ▥ |
 
-A proposed account says extra contact increases bending, which brings more stem against the post.
+A. The stem is curved and touches the post.
 
-Mark one observation and one proposed cause. Trace the effect of extra contact.
+B. Touching the post makes the stem bend.
+
+C. Bending brings more of the stem against the post.
+
+Mark each note S if the sketch shows it or P if it is a proposed cause. Then trace what more contact could do in the next round.
 
 ________________________________________________

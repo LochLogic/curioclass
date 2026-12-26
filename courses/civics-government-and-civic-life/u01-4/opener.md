@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 1.4 • Whose account is this?
 
-Start with the Haudenosaunee Confederacy and Onondaga Nation public accounts. Use the present tense. Distinguish the Chiefs Council from elected councils. Use only public responsibilities. Avoid ceremonies, simulation and personal questions. Hold the separate exit passage until collection time.
+Start with the Haudenosaunee Confederacy and Onondaga Nation public accounts. Use the present tense. Distinguish the Chiefs Council from elected councils. Use only public responsibilities. Avoid ceremonies, simulation and personal questions. Hold the separate exit passage until the exit.
 
 Compare a letter urging action with a later public acknowledgment. Ask what each writer could observe. Carry the chart into day 11.
 

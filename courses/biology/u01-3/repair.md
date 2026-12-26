@@ -10,11 +10,9 @@ credit: ours
 
 Curio Class original, invented for practice. 
 
-A light reaches a sensory organ. A nerve carries information to a processing center. A signal reaches tail muscle and the tail turns.
+Light → sensory organ → nerve → processing center → nerve → tail muscle → tail turns
 
-Heading ______
-
-Sketch the path ____________________________________
+Give this path a heading that names its job ______
 
 Which arrow in your returned work needs stronger support?
 
