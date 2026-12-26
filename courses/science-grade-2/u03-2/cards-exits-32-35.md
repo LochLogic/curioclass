@@ -25,18 +25,18 @@ Teacher preparation. Prepare one named card per child for the current day only. 
 
 ## s03-X34
 
-**Prepare.** Show the two press results. Point to a cover and separately to the evidence used, mat dent, rough feel, smooth feel or tile with no dent.
+**Prepare.** Show the two press results, a dent in the mat and none in the tile. Point to a cover and separately to the evidence used, mat after the press, rough feel, smooth feel or tile after the press.
 
-**Say.** Look at two cards. A woven doormat piece and a smooth tile were pressed with the same blunt stick and the same gentle press. The mat shows a dent. The tile shows none. A cover must not dent when pressed. Which one would you use, given what the press test showed?
+**Say.** Look at two cards. A woven doormat piece and a smooth tile were pressed with the same blunt stick and the same gentle press. Look at what the press did to each. A cover must not dent when pressed. Which one would you use, given what the press test showed? Point to it, then to what in the test tells you.
 
 ## s03-X34b
 
-**Prepare.** Show the two slopes. Point to M or N and separately to the evidence used, N slid, surface feel or M held.
+**Prepare.** Show the two slopes, the block at the top on M and at the bottom on N. Point to M or N and separately to the evidence used, block on N, surface feel or block on M.
 
-**Say.** Look at two new lining cards. The same block sat on the same slope on each. On lining M the block stayed at the top. On lining N the block slid to the bottom. A tool handle needs a grip that holds. Which lining would you use, given what the slope test showed?
+**Say.** Look at two new lining cards. The same block sat on the same slope on each. Look at where the block ended on each lining. A tool handle needs a grip that holds. Which lining would you use, given what the slope test showed? Point to it, then to what in the test tells you.
 
 ## s03-X35
 
 **Prepare.** Show Pip's choice beside A. Show the wet box under A and dry box under B. Place a pointer on the sheet Pip should use.
 
-**Say.** Look at two sheets, A and B, tested as covers for a book box in the rain. Pip chose sheet A because it is the greener one. The box stayed wet under sheet A and dry under sheet B. What should Pip change to fit what the test shows?
+**Say.** Look at two sheets, A and B, tested as covers for a book box in the rain. Pip chose sheet A because it is the greener one. Look at the box under each sheet after the test. To fit what the test shows, should Pip keep sheet A or change to sheet B?

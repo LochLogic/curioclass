@@ -8,20 +8,20 @@ teacher_note: Private guide. Display assessment portions only during key review.
 ---
 # Unit 8 | Earlier components
 
-**Q1a** Slavery linked both disputes. Delegates defended expanding slavery west against Republican limits.
+**Q1a** Slavery divided them. The delegates wanted slavery to be allowed in the western territories. Republicans wanted to stop it from spreading there.
 
-**Q1b** Delegates feared Republicans would use power to restrict expansion, so they favored leaving. Judge the causal link even if the subject was missed above.
+**Q1b** The delegates feared Republicans would use their new power to stop slavery's spread, so leaving the Union seemed the way to protect slavery. Judge this link even if the issue was missed above. Accept that they feared Republicans would act against slavery itself.
 
-**Q1c** National abolition and Reconstruction, including rebuilding governments or defining rights. Accept equivalent names.
+**Q1c** Slavery was ended across the country. The seceded states' governments had to be rebuilt during Reconstruction. Accept abolition for the first. Accept rebuilt, set up again or Reconstruction for the second. The name is not required. Also accept new state constitutions, opening the vote to Black men, or coming back into the Union under new rules.
 
-**Q1d** Union victory defeated the Confederacy and enabled national abolition. The defeated states needed governments rebuilt. Accept supported causal links to the child's own outcomes without repeating an outcome error.
+**Q1d** The Union won, so the Confederacy could no longer protect slavery and the country could ban it everywhere. The Confederacy's side lost, so its states needed new governments to be part of the Union again. Judge each link by the results the child named. Do not count a wrong result twice. A result said again without a reason does not count.
 
-**Q2a** P is Gettysburg. V is Vicksburg. Accept recognizable spellings.
+**Q2a** P is Gettysburg. V is Vicksburg. Accept any spelling that can be recognized.
 
-**Q2b** Union Grant captured Vicksburg. Confederate Lee's invasion failed at Gettysburg. Accept July 4 surrender to Grant and July 1 to 3 battle for Lee. Score side and event separately. Follow the child's labels for point references.
+**Q2b** Grant was on the Union side and captured Vicksburg. Lee was on the Confederate side, and his invasion failed at Gettysburg. Accept the July 4 surrender to Grant and the July 1 to 3 battle for Lee. If the child writes P or V, follow the child's own labels.
 
-**Q3a** Lincoln helped others build Republican support through campaigns, speeches or debates. Credit collective work with one contribution.
+**Q3a** Many people built the Republican Party. Lincoln helped it win support through speeches, debates or campaigns. Accept that others had already started the party.
 
-**Q3b** His wartime order declared freedom in designated rebellious areas. It excluded loyal slave states and some occupied areas. Accept limited scope without a full list.
+**Q3b** The order took time to change daily life. Enslavers still held control until people escaped or Union forces carried out the order. Accept that some people in places Union forces already held were free at once, if the child says why most had to wait. Accept that enslavers still held control. Accept that many people were not free until the war ended or the 13th Amendment came in 1865.
 
-**Q3c** Lincoln urged passage of the 13th. Congress proposed and states ratified amendments. The 14th and 15th followed his death. Mark each role and timing independently.
+**Q3c** Lincoln urged Congress to pass the 13th Amendment. Congress proposed it and the states ratified it. A president cannot change the Constitution alone.

@@ -1,5 +1,7 @@
 # Held key reads (2026-11-30)
 
+> **Record, not current (2026-12-21):** the held reads resumed 2026-12-01 and the keys-after-days loop (COURSE-RUN.md stage 5) replaced this; the number-reuse recheck left is later.csv L177. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 **For the lead only. Never give this file to a reader.** It lists what to read when Cory says to start again (L177).
 The full rules are in docs/pipeline/briefs/key-read.md. Run `keyread.unread(course, unit)` before each read, because
 these lists may be out of date. Use a new reader for each one, never someone who has worked on that unit. None of these

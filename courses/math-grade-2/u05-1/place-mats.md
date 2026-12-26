@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 5.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Use loose or drawn pieces in the tall spaces. Use the first short row for digits, the second for values.
+teacher_note: Print on its side, at actual size. Lay grids in the hundreds space and overlap them so an edge of each one shows. Lay strips across the tens space, one under another. Use the first short row for digits, the second for values.
 ---
 # Place mat
 
@@ -20,4 +20,15 @@ body.student {font-size:18pt;line-height:1.22}
 @media print {.u5-page {break-before:page}.u5-half {break-inside:avoid}}
 </style>
 
-<div class="u5-row"><div class="u5-box" style="min-height:160px">Hundreds</div><div class="u5-box" style="min-height:160px">Tens</div><div class="u5-box" style="min-height:160px">Ones</div></div><table class="u5-table"><thead><tr><th scope="col">Hundreds</th><th scope="col">Tens</th><th scope="col">Ones</th></tr></thead><tbody><tr><td>□</td><td>□</td><td>□</td></tr><tr><td>□</td><td>□</td><td>□</td></tr></tbody></table>
+<style>
+@page {size:letter landscape;margin:.4in}
+body.student {max-width:10.2in}
+h1 {font-size:14pt;margin:0 0 .04in}
+.foot {margin-top:.05in;padding-top:.03in}
+.student table.mat {table-layout:fixed;width:258mm;margin:0}
+.student table.mat th {text-align:center;padding:1mm}
+.student table.mat tr.pieces td {height:140mm;padding:0}
+.student table.mat tr.write td {height:11mm;padding:0}
+</style>
+
+<table class="mat"><colgroup><col style="width:106mm"><col style="width:106mm"><col style="width:46mm"></colgroup><thead><tr><th scope="col">Hundreds</th><th scope="col">Tens</th><th scope="col">Ones</th></tr></thead><tbody><tr class="pieces"><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr class="write"><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr class="write"><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>

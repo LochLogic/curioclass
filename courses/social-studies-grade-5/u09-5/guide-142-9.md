@@ -22,6 +22,6 @@ Contrast: The dates were 1917 and 1942. (G)
 
 Contrast: Only grades matter. (N)
 
-**X142** Accept a clarification tied to the fresh evidence. Record the next action without a separate score.
+**X142** Names the change and the fresh detail that supports it, then gives a next step. The slip has no separate score.
 
 Contrast: I changed it because I was told to. (G)

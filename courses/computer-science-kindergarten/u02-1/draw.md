@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-kindergarten
+unit: 2.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Separate loose icons in bottom row. Hide strip until icons are named. Use one box per cue.
+---
+# Drawing trail
+
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" style="width:100%;height:auto" role="img" aria-label="Drawing trail"><g stroke="#17334a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0) scale(1)"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/><circle cx="50" cy="50" r="30" fill="white"/></g><g transform="translate(100 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/><g transform="translate(21 1) scale(0.8)"><path d="M14 85L20 62L69 13L86 30L37 79Z" fill="#ffda86"/><path d="M20 62L37 79M60 22L77 39M15 80L20 85" fill="none"/></g><path d="M18 80L42 65L30 83L59 68L47 85L72 72" fill="none"/></g><g transform="translate(200 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/><path d="M18 78H82M50 21V63L40 53M50 63L60 53" fill="none"/></g><path d="M5 4H10V96H5Z" fill="#17334a"/></g><g transform="translate(0 100) scale(1)"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/></g><g transform="translate(100 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/></g><g transform="translate(200 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/></g><path d="M5 4H10V96H5Z" fill="#17334a"/></g><g transform="translate(0 200) scale(1)"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/><path d="M18 78H82M50 21V63L40 53M50 63L60 53" fill="none"/></g><g transform="translate(100 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/><circle cx="50" cy="50" r="30" fill="white"/></g><g transform="translate(200 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="3" fill="white"/><g transform="translate(21 1) scale(0.8)"><path d="M14 85L20 62L69 13L86 30L37 79Z" fill="#ffda86"/><path d="M20 62L37 79M60 22L77 39M15 80L20 85" fill="none"/></g><path d="M18 80L42 65L30 83L59 68L47 85L72 72" fill="none"/></g></g></g></svg>

@@ -183,7 +183,7 @@ s01-P16-2,A 1.5-centimeter strip.,,,C,Confuses the bar count with centimeters. T
 s01-P16-2,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-P16-3,Mexico lies inside the country Yucatán.,,,E,Accept equivalent supported wording. Corrects political category and containment using the new inset; Saskatchewan is reminder only.
 s01-P16-3,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
-s01-P16-4,A Native nation must be a United States state.,,,L,"Accept equivalent supported wording. Corrects the general nation/country confusion, without inventing a Native nation or asking about a child."
+s01-P16-4,A Native nation must be a United States state.,,,L,Accept equivalent supported wording. Corrects the general nation/country confusion.
 s01-P16-4,Any other unsupported response,,,x,Record the missing component; do not infer an error from silence.
 s01-P16-4,Native nations have no government today.,,,F,The government reference describes present self-government.
 s01-P16-5,Latitude measures east/west from prime meridian.,,,P,Accept equivalent supported wording. Repairs reference labels without reproducing an assessment point.
@@ -234,6 +234,7 @@ s02-X35,Two titles prove it.,,,N,Source titles replace details. Compare the stim
 s02-X35,Everyone gains.,,,F,Everyone in a country gains or loses together. Compare the stimulus; judge content separately from English grammar.
 s02-X36,A liking proves a fact.,,,C,Printed preference is factual proof. Compare the stimulus; judge content separately from English grammar.
 s02-X36,This evidence proves an unrelated claim.,,,D,Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar.
+s02-X36,A record showing only that books left Canada on April 30.,,,D,A sending date cannot show an April arrival. Compare the stimulus; judge content separately from English grammar.
 s02-E1,This evidence proves an unrelated claim.,,,D,Evidence supports an unrelated or contradicted claim. Compare the stimulus; judge content separately from English grammar.
 s02-E1,Every person does the same thing.,,,I,One sample describes everyone. Compare the stimulus; judge content separately from English grammar.
 s02-E2a,Pretty pictures only.,,,J,Decoration determines usefulness. Compare the stimulus; judge content separately from English grammar.
@@ -1243,6 +1244,8 @@ s07-X139,All African Americans had one kind of work.,,,I,"It adds Black town-bui
 s07-X140,Only European immigrants shaped the Midwest.,,,A,Arab and Chaldean Americans also contributed civic knowledge and participation in public decisions.
 s07-X141,Every African American was a soldier.,,,I,Some soldiers built roads; the claim does not cover every African American. No unstated army-post detail required.
 s07-X142,Every Western resident was a miner.,,,I,Mason supported institutions as well as owning property. Add this supported work beyond miners; no unstated identity required.
+s07-X142b,The law protected Chinese workers.,,,K,The act barred Chinese laborers from immigrating and barred citizenship. It denied rights; it did not protect.
+s07-X142b,The law kept out everyone from Asia.,,,V,The 1882 act named Chinese laborers. Other communities have their own dates and laws.
 s07-X143,They freely chose new jobs.,,,B,"Flower businesses provided livelihoods. Government removal and confinement disrupted these businesses and denied choice, unlike a freely chosen job move."
 s07-X145,The pass alone made people move.,,,D,Connect the continuing pass and changed listed goods with terrain access and relatives. Earlier vehicles and the beginning of family ties are not shown.
 s07-X146,A storm happened.,,,S,Broken pipes disrupted safe water. Officials supplied an alternative; residents helped it reach people needing water.
@@ -1335,7 +1338,7 @@ s07-K149,The downstream valley.,,,C,Use the printed evidence. The South Fork Dam
 s07-K150-R,Rain falls.,,,C,Use the printed evidence. A damaged drain.
 s07-F150,Wind bends reeds.,,,C,Use the printed evidence. A cracked signal cable stops messages.
 s07-X150,Only the closed district changed.,,,E,Both receiving towns gained temporary residents.
-s07-X151,Only the port and bridge places were affected.,,,E,Inland shops received less fruit after the port closed. Deliveries used routes through another county after the bridge closed.
+s07-X151,Only the port and bridge places were affected.,,,E,"Each record names a link to a distant place: fruit for inland shops, trucks to distant towns."
 s07-K151-R,The record shows no change in residence.,,,N,Departure: Reed Flats closed. Receiving place: residents now sleep in Fern District.
 s07-F151,Only Larch Rooms changed.,,,E,Origin: Larch Rooms. Receiving place: Elm District. Renting rooms shows a residence change.
 s07-K151-1,The bakery has no connection to the store.,,,E,"The bakery lost its ingredient order. The higher quote is stated evidence, not a rule for every outage."
@@ -1554,3 +1557,4 @@ s05-P98-R,All these communities vanished.,,,M,Use a reminder only. Keep retrieva
 s05-P99-R,100 kilometers.,,,x,Use a reminder only. Keep retrieval unscored.
 s05-P100-R,It established everyone's consent.,,,B,Use a reminder only. Keep retrieval unscored.
 s05-P101-R,Their government disappeared.,,,M,Use a reminder only. Keep retrieval unscored.
+s04-X60-1,How did arrivals affect people on shore?,,,x,Repeats the directions and names no part of life. Judge evidence separately from spelling; permit dictation.

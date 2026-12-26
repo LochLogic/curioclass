@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: The teacher models matching with the equal symbol cards. Use brush and ruler counts for the arithmetic fallback.
 ---
-# Picture graph practice rows
+# Picture graph rows
 
 <style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
 
@@ -23,5 +23,3 @@ teacher_note: The teacher models matching with the equal symbol cards. Use brush
 
 
 One mark stands for one ______________
-
-Invented for practice.

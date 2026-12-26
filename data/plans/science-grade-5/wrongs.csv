@@ -618,7 +618,7 @@ s05-P96,The graph proves every fresh source safe.,,,G,error G: Global freshwater
 s05-P97,Unsupported claims need no evidence.,,,x,error x: Component lacks a matching source locator; use descriptive feedback.
 s05-P99-design,Both devices changed in every way.,,,x,error x: Identical outlines and slot counts are ignored; only spacing differs.
 s05-P99-resource,The stream amount cannot change.,,,x,error x: Supplied matched records show fewer downstream water marks when the intake opens.
-s05-Q2a1,Endpoints do not match the supplied 975 and 25.,,,x,error x: Copying or construction gap; no specific misconception inferred.
+s05-Q2a1,"Endpoints do not match the supplied 965.4, 9.6 and 25.",,,x,error x: Copying or construction gap; no specific misconception inferred.
 s05-Q2b2,No land-ice category or dominant freshwater store is identified.,,,x,error x: Location or category evidence absent; give descriptive feedback.
 s06-X102,Separate facts without connection.,,,A,Separate facts need a combined conclusion.
 s06-X102,Unconnected boom and water labels.,,,B,Names alone omit interactions.
@@ -762,7 +762,7 @@ c5-E118-coast,Moving sand is rock breaking.,,,AG,Calls transport weathering rath
 c5-E118-life,"Crab and grass, with no water connection.",,,AF,Explains living things but omits the ocean system.
 c5-E118-air,Invisible air cannot interact.,,,AH,Rejects an interacting system because it cannot be seen.
 c5-E118-all,Every salt share is ocean.,,,AI,Confuses all salt water with its ocean subset.
-c5-E118-all,Both bars are fresh-water shares.,,,AJ,Uses the wrong whole.
+c5-E118-all,All three bars are fresh-water shares.,,,AJ,Uses the wrong whole.
 c5-E118-fresh,"Ice holds 6,870 of every 10,000 all-water shares.",,,AJ,Changes the fresh-only whole to all water.
 c5-E118-fresh,The 120 shares are only lakes and rivers.,,,AK,Deletes other stores from the remainder.
 c5-E118-inset,Draw equally long bars on different axes.,,,AM,Different scales hide unequal quantities.
@@ -799,3 +799,4 @@ s03-P58-1,"Every bubble proves new material, so I skipped the controls.",,,G,"Er
 s05-P94-bars,My bars show 100 shares of all water.,,,E,Trace the lifted fresh piece back to the parent.
 s05-P95-inset,I stretched the river scale to make its bar easier to see.,,,H,Line up equal intervals and enlarge all three together.
 s05-P97-anchor,I counted the ice shares as parts of all water.,,,E,Trace the second whole to the fresh subset before using its evidence.
+s05-P89-change,The sand is at the bottom.,,,x,Tells only the After look. A change is the difference between two looks.

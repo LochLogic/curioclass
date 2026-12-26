@@ -4,10 +4,10 @@ course: english-language-arts-grade-5
 unit: 2.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Keep sealed until Exit. Use this leaf for the half ticket or print its source together with the generated stems.
+teacher_note: Keep sealed until Exit. Give with the matching half slip. Collect the slip before discussing the reading.
 ---
 
-# Exit ticket 75
+# Reading leaf 75
 
 **The Survey Route**
 
@@ -16,19 +16,3 @@ On the survey sheet, Amina made a little sketch while each observer pointed. The
 **Partner comment**
 
 Your teller says these arrows show where the birds flew.
-
-1. Revise Gabriel’s account of the arrows to fit Amina’s sketch.
-
-______________________________________________________
-
-______________________________________________________
-
-2. What story detail supports your change?
-
-______________________________________________________
-
-______________________________________________________
-
-**In the class exchange**
-
-Save a reply to your partner that explains your change with that detail.

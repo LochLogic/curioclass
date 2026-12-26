@@ -1,0 +1,25 @@
+STATUS: PASS
+Line: section english-language-arts-grade-5 4.1
+
+Read: section plan u04-1.md in full, all 28 pieces in u04-1/, texts g5-u4-06, 07, 08 and argument-a, days.csv rows 124-129, items, wrongs, handbacks, skills-sequence rows, s04.md retrieval, error, assessment and family-note lines, DEFAULTS and ENGINES. The plan and pieces agree with the unit plan and data on days, kinds, codes, exits, keys and holds. I re-derived every X124 to A129 key from the texts and they hold. Two real faults were fixed. Mechanical checks are clean (daycheck 0 FAIL, unitplan PASS, lesson_course 124-129 0 failures, dayshape triage ok).
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/english-language-arts-grade-5/u04-1.md:10 | FIRM | other | Plan cites L.5.4a for "128 to 129"; days.csv codes L.5.4a on 129 only (plan_facts agrees). | Changed to "(129; 128 previews cause clues)". |
+| docs/courses/english-language-arts-grade-5/u04-1.md:16 | FIRM | handoff | Section 2 says the dated 78 and 113 files come "from section 3.9". Day 78 is 2.9 and day 113 is 3.6; section 8 of the same plan says 2.9 and 3.6. | Changed to "(sections 2.9 and 3.6)". |
+| courses/english-language-arts-grade-5/u04-1/family.md:13,17 | SOFT (fixed) | safety | Family note lacked the unit plan's line that children need not disclose family water access, bills or experiences. | Added one sentence to the English and Spanish text. |
+| u04-1.md:84 | SOFT | other | Section 6 preamble is one long run-on block of Skills rules. | None. |
+| 08 teacher note | SOFT | other | Says the teacher reads the complete 08 opening on 125, but the days read only paragraphs 1, 2 and part of 3. | Text owner may reword. |
+
+Counts: 2 FIRM (both fixed), 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none for 4.1. Notes: items.csv checks fail for s04-A146A, X145, X147, X148, X149 (needs_text yes, text_id empty; 60 percent need the text, 80 required); not 4.1. days.csv `shows` for days 125 and 128 cite s04-A146B/C as shown items; the lead may confirm.
+For the layer above: none. s04.md and days.csv hold for this section.
+For the layers below: none. See the days report. SOFT only: after-class marking is 135 minutes a day (45 for the unit cue plus 90 for paraphrase cues), a teacher-workload note.
+Checked / not checked:
+- Checked: plan vs days.csv rows, minutes, items and keys; piece texts against 06/07/08/argument A; release holds (continuation, 08 para 4, Stern's list, O'Toole's food sentence, dam clause); observation coverage (6 + 16 + 6 + up to 24 turns); family note, safety and dignity.
+- Not checked: days 118, 120, 121, 123 and other sections' pieces; art; the unit plan beyond the lines cited.
+The read found 2 FIRM. Fixed and re-checked: (1) L.5.4a range, u04-1.md line 10; (2) section 3.9 source, u04-1.md line 16.
+Checks after fixes: clean
+
+<!-- read-hashes {"section:english-language-arts-grade-5:4.1": {"courses/english-language-arts-grade-5/u04-1/account-openings.md": "2192bc27248d05da", "courses/english-language-arts-grade-5/u04-1/accounts-126.md": "3a39b26f6bb724dc", "courses/english-language-arts-grade-5/u04-1/accounts-127.md": "2adf15200d5e51a7", "courses/english-language-arts-grade-5/u04-1/argument-a-reading.md": "5fa5af238bc24284", "courses/english-language-arts-grade-5/u04-1/argument-map.md": "29d41c47786df24f", "courses/english-language-arts-grade-5/u04-1/device-turn-log.md": "e7f4d9df259f97f2", "courses/english-language-arts-grade-5/u04-1/exit-125.md": "074fa52a620934b1", "courses/english-language-arts-grade-5/u04-1/exit-128.md": "4fd1278207f18704", "courses/english-language-arts-grade-5/u04-1/family.md": "5fb72de7a9ed6a4b", "courses/english-language-arts-grade-5/u04-1/freshwater-exit-grid.md": "4494e7f85afd51e1", "courses/english-language-arts-grade-5/u04-1/hundredths-grids.md": "e4a067a7316e418c", "courses/english-language-arts-grade-5/u04-1/listening-exit.md": "b2170c88d76d7ea5", "courses/english-language-arts-grade-5/u04-1/listening-practice.md": "6c43f4f608666b04", "courses/english-language-arts-grade-5/u04-1/opener.md": "ca3d59c65d1a2fee", "courses/english-language-arts-grade-5/u04-1/passage-release-record.md": "1eea26435b754173", "courses/english-language-arts-grade-5/u04-1/print-128.md": "463d22b4ce939fe0", "courses/english-language-arts-grade-5/u04-1/record.md": "2d7dc2c5e8f9c7b5", "courses/english-language-arts-grade-5/u04-1/retrieval-card.md": "04b117fa85996530", "courses/english-language-arts-grade-5/u04-1/search-128.md": "eb4f5a80efd97910", "courses/english-language-arts-grade-5/u04-1/source-chart.md": "853b0adced4d3632", "courses/english-language-arts-grade-5/u04-1/storage-report.md": "4a31f6129434e0f8", "courses/english-language-arts-grade-5/u04-1/teacher-key.md": "5ead7bef97b7050e", "courses/english-language-arts-grade-5/u04-1/water-table-continuation.md": "39a80fbc5521f52c", "courses/english-language-arts-grade-5/u04-1/water-table-opening.md": "a6b1efff85442904", "docs/courses/english-language-arts-grade-5/u04-1.md": "397f24bca5ade6ae"}} -->

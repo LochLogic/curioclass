@@ -32,7 +32,7 @@ Each writes the first answer on the ticket. Read later prompts aloud only. Every
 ## Day 61
 
 - **s02-X61a.** Invented for practice. Read aloud twice: "Mei lifted the lid of an old tin. Was something moving inside? She felt scared, and then she felt glad when it was a wind-up frog." Ask "What did Mei wonder?"
-- **s02-X61b.** Use the same source. Ask "How did Mei feel?"
+- **s02-X61b.** Use the same source. Ask "How did Mei's feelings change?"
 - **s02-X61c.** Use the same source. Ask "Name one thing Mei did."
 
 Each writes the first answer on the ticket. Read later prompts aloud only. Everyone numbers and records those answers on the back. Collect all 30.
@@ -42,7 +42,7 @@ Each writes the first answer on the ticket. Read later prompts aloud only. Every
 ## Day 62
 
 - **s02-X62.** Invented for practice. Read aloud twice: "Zuri needed a clean edge on her drawing. She checked the rock. She traced the line. Last she shaded the edge." Ask "Show Zuri's first two actions with First and Next."
-- **s02-X62b.** Invented for practice. Read aloud twice: "A story is about a girl named Nia, who finds a shell." Ask "Write one opening sentence for Nia's story."
+- **s02-X62b.** Invented for practice. Read aloud twice: "A story is about a girl named Nia, who finds a shell." Ask "Write one opening sentence for Nia's story that tells who, where and when."
 
 Each writes the first answer on the ticket. Read later prompts aloud only. Everyone numbers and records those answers on the back. Collect all 30.
 

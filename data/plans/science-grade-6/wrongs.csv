@@ -354,7 +354,7 @@ s04-X97,Sunlight heats the deep rock.,,,B,"Record only the stated reasoning, onc
 s04-X97,Steam alone proves deeper rock is hotter.,,,N,"Record only the stated reasoning, once."
 s04-X98,Every rock must melt before it forms.,,,A,"Record only the stated reasoning, once."
 s04-X99,The motion must be slow throughout because all land changes slowly.,,,I,"Record only the stated reasoning, once."
-s04-X100,The whole plate stopped for twenty years because the edge held still.,,,J,"Record only the stated reasoning, once."
+s04-X100,The whole plate stopped for 75 years because the edge held still.,,,J,"Record only the stated reasoning, once."
 s04-X101,Pulling apart squeezed Site 1.,,,O,"Record only the stated reasoning, once."
 s04-X101,Continents never move.,,,F,"Record only the stated reasoning, once."
 s04-X102,Z shows meeting because the line shifted sideways.,,,S,"On day 103 compare spacing and offset during sliding, closing and opening."
@@ -591,7 +591,7 @@ c2-E159b,New seafloor forms at the trench and moves toward the ridge.,,,R,Use on
 c2-E159c,It must be exactly 800 million years old because it is the middle layer.,,,S,Use only for this reasoning. Accept a bracket on the scale with the distinction between order and dates.
 c2-E159d,The same process could never operate in the distant past.,,,T,Use only for this reasoning. Use the present pattern to support a possible past process.
 c2-E159e,The lower bend is due on a fixed date because floods repeat on schedule.,,,U,Use only for this reasoning. Require a comparison over the shared span and a limit on timing.
-c2-E159f,A gives sound immediately so everyone can use it.,,,V,Use only for this reasoning. Match both required channels and identify the delay risk. Accept a conditional choice of B that flags neither as fully adequate.
+c2-E159f,A gives sound immediately so everyone can use it.,,,V,Use only for this reasoning. Require B for sound and light plus one supported warning limit. Accept a minute being too late or detection only once water rises nearby. Accept a conditional choice of B that flags neither as fully adequate.
 c2-E159g,Digital is better because it always survives any damage.,,,W,Use only for this reasoning. Link the matched trial and copying rule to both comparisons. One tracked height across both methods and stages suffices.
 c2-E159h,Digital will restore a missing pulse even without a readable signal.,,,W,Use only for this reasoning. Link a missing or unreadable high to possible information loss.
 c2-E159i,R is many-celled because every repeated shape is a cell.,,,X,Use only for this reasoning. Use organization for both organisms and formation history for R.

@@ -7,7 +7,7 @@ credit: ours
 teacher_note: Open the verse only for the private day 66 take. Keep the excerpt and poem available for planned continuations. The numbered coding log belongs to the teacher.
 ---
 
-# Day 66 private reading leaves
+# Day 66 reading leaves
 
 **Waiting at the Marker**
 

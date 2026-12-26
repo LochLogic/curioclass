@@ -158,7 +158,7 @@ Not yet seen: 18 = 8 + 10 offered as a double.
 
 One member joins each of the matching sides, so they remain equal and there is no leftover.
 
-Accept marks or a neutral scribe showing for any paired collection within the unit limit that another complete pair adds one to each equal side. A single completed example alone gives no general reason.
+Accept marks or a neutral scribe showing for any paired collection within the unit limit that another complete pair adds one to each equal side. Also credit a general explanation or drawing showing that the old pairs stay paired and the new two pair with each other, leaving none over. A single completed example alone gives no general reason.
 
 Shown: Draws and links a new member on each side and marks that every pair uses one from each side.
 

@@ -49,6 +49,6 @@ Teacher preparation. Prepare one named card per child for the current day only. 
 
 ## s03-X31b
 
-**Prepare.** Show the two dolls under M and N. Provide separate hat and evidence rows. Hat choices are M, N or either. Evidence choices are wet doll under N, equal climbs, dry doll under M. Use one pointer per row.
+**Prepare.** Show the two dolls, dry under M and wet under N, with equal climbs on both strips. Provide separate hat and evidence rows. Hat choices are M, N or either. Evidence choices are doll under N, water climbs, doll under M. Use one pointer per row.
 
-**Say.** Look at two cards. Under hat M the doll stayed dry. Under hat N the doll got wet. The water climbed the same in both strips. What on the cards tells you which hat to use?
+**Say.** Look at two cards, a doll under hat M and a doll under hat N after the water test. The water climbed the same in both strips. What on the cards tells you which hat to use?

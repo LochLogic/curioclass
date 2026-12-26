@@ -70,7 +70,7 @@ Meets: Far farms cannot hear the notice, and the rising river can block the rout
 
 Send notices another way to the farms, or plan a high-ground route away from the river. Cost and reliability still need tests.
 
-Improvement linked to a recorded gap, with cost or reliability still untested, 2 points. Each component: 2 complete, 1 relevant incomplete, 0 absent/incorrect; unavailable evidence blank. Shape: one evidence-linked change.
+Improvement linked to a recorded gap, 2 points. Each component: 2 complete, 1 relevant incomplete, 0 absent/incorrect; unavailable evidence blank. Shape: one evidence-linked change.
 
 Meets: Use a high-ground route that does not cross the river, then test it. | Does not meet: A louder loudspeaker proves every farm is safe. (error F).
 
@@ -108,7 +108,7 @@ Meets: One earthquake is far inland, away from every belt. | Does not meet: All 
 
 ## s05-E1-limit
 
-The map shows associations, not causes. Accept that a blank area is not proved safe.
+The map shows associations, not causes. Accept that a blank area is not proved safe. Accept that dates or sizes are not given.
 
 Evidence-linked model limit, 2 points: 2 complete, 1 relevant incomplete, 0 absent/incorrect; unavailable evidence blank. Shape: one evidence-linked map limit.
 

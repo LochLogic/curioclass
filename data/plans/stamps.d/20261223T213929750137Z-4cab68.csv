@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:math-grade-3:5,docs/courses/math-grade-3/s05.md,6dd511150271309f,2026-12-23,docs/reviews/math-grade-3/stamp-read-read-math3-b--unit_math-grade-3_5.md,Claude final read (Opus 5.6),pass,delta,,"ss:math-grade-3=docs/courses/math-grade-3/scope-and-sequence.md@aab3cbab39321a63; data/plans/math-grade-3/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@d881f071f6abe5b9",,

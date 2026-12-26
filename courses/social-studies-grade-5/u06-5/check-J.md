@@ -8,4 +8,6 @@ teacher_note: Release only with the matching question. Read the adult lines in o
 ---
 # J
 
-Lewis, 1805 • Sacagawea retrieved floating gear.
+Lewis, May 16, 1805 • His account in brief
+
+Water washed light things off a boat. Sacagawea caught most of them.

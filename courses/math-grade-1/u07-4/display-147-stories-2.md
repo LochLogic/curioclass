@@ -57,9 +57,10 @@ fewer: ┌───┐
 Jo has 11 marbles. That is 4 fewer than Bo has. How many marbles does Bo have?
 
 <pre style="font: 15pt/1.3 monospace;">Jo: ├──── 11 ────┤
-Bo: ├──── ┌───┐ ────────┼── 4 ──┤
-          │ ? │
-          └───┘</pre>
+    ├────────────┼── 4 ──┤
+Bo: ├─────── ┌───┐ ──────┤
+             │ ? │
+             └───┘</pre>
 
 ## 13
 

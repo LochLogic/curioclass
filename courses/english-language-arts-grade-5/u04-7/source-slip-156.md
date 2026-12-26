@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 4.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Use after the panels. Read the slip for a descriptive cue. Score the saved day 155 evidence separately.
+teacher_note: Use after the panels. The class checks the slip from the printed key in Exit filing.
 ---
 # A source check after the panel
 

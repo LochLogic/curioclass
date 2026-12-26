@@ -7,7 +7,9 @@ credit: ours
 ---
 # The trial so far
 
-**Who and what they want** _____________________________________________
+| Who and what they want |
+|---|
+| <br><br>&nbsp; |
 
 | Event label | What happened then? | Who responds? |
 |---|---|---|
@@ -15,6 +17,14 @@ credit: ours
 | _____________ | __________________ | __________________ |
 | _____________ | __________________ | __________________ |
 
-**Link two entries with an arrow.** Write what one action made possible.
+| Link two entries with an arrow. Write what one action made possible. |
+|---|
+| <br><br>&nbsp; |
 
-_______________________________________________________________________
+| How Mara changes what she does |
+|---|
+| <br><br>&nbsp; |
+
+| Message, once the trial is over |
+|---|
+| <br><br>&nbsp; |

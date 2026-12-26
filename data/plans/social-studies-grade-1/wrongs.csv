@@ -37,8 +37,6 @@ s01-E8,Groups are good because I like them.,,,E,a preference with no detail from
 s02-X11,Both wind pictures on one square.,,,A,both pictures placed on one date
 s02-X11,It is windy every day in November.,,,G,two noted dates are taken for every day
 s02-X12,Yesterday's square.,,,B,a coming action placed in the past
-s02-X12,Yesterday the class will sing.,,,H,one verb form for every time
-s02-X12,Tomorrow the class clapped.,,,B,a coming action told in the past form
 s02-X13,"The class visit, because it was read first.",,,F,"the order the cards were read, not the order in the year"
 s02-X13,"May first, because 7 is the smallest number.",,,F,the day number with no month
 s02-X14,Photograph for both.,,,C,every printed card taken for a photograph
@@ -81,7 +79,6 @@ s03-X27,"The bench was green, so they fixed it.",,,J,an unrelated detail told as
 s03-X28,She is a good leader.,,,H,the claim repeated as its own reason
 s03-X28,She listens because she listens.,,,H,the claim repeated as its own reason
 s03-X29b,Gave each member a turn.,,,I,a reason with no closing
-s03-X29b,This matters because brave leaders help others reach safety.,,,P,the covered model's closing copied
 s03-X29,Is famous.,,,B,fame taken for evidence
 s03-X31a,"First she checked it, then she heard the worry.",,,C,events out of order
 s03-X31a,"The member wore a red coat, so she changed the route.",,,J,an unrelated detail told as a step
@@ -114,7 +111,6 @@ s04-X34,Private means nobody counts it.,,,B,private marking taken for a secret c
 s04-X34,"Say nothing, because disagreeing is not allowed.",,,J,accepting a result taken to forbid disagreement
 s04-X35,The governor is in charge of a city.,,,M,the governor placed over the wrong place
 s04-X35,The governor is in charge of a country.,,,M,the governor placed over the wrong place
-s04-X35,"The librarian, because voters choose every helper.",,,D,every helper taken to be elected
 s04-X36,"Nobody pays, because the pool pays itself.",,,L,government goods taken to cost nothing
 s04-X36,The mayor pays alone.,,,K,one official taken to be the whole government
 s04-X36,"Nothing, it just runs free.",,,L,a service taken to cost nothing
@@ -142,7 +138,6 @@ s04-E6,The winner can do anything now.,,,C,winning taken to permit any order
 s04-E7,Circles the child with a finger on their lips.,,,J,questioning an unfair count taken to be forbidden
 s04-E7,Circles the thumbs-up beside the extra vote.,,,I,extra votes for some voters
 s04-E8,Joins the governor to leads the country and the President to the state.,,,M,an office placed over the wrong place
-s04-E8,Joins an office to drives the school bus.,,,D,a hired helper's job taken for an elected office's
 s04-E9,A captain rules the country.,,,M,an office placed over the wrong place
 s04-E9,"Government is only one person, so a captain is a government.",,,K,one person taken to be the whole government
 s04-E10,Government is only the council leader.,,,K,one official taken to be the whole government
@@ -204,7 +199,6 @@ s05-E8,The river built the bridge.,,,R,a human feature credited to a natural one
 s05-E8,The lake made the town.,,,R,a human feature credited to a natural one
 s05-E9,"North, because it is at the top of the page.",,,C,north taken as the page top
 s05-E9,Up.,,,C,a page direction in place of a cardinal direction
-s05-E10,"Circles the lake, because north is the top of the page.",,,C,north taken as the page top
 s05-E10,North is always up.,,,C,north taken as a page position
 s05-E11,"West, because Reed is on the left.",,,C,a page side taken for a direction
 s05-E11,"North, because Reed is at the top.",,,C,north taken as the page top
@@ -236,8 +230,6 @@ s06-X57,Circles the rain cloud.,,,B,weather taken for a custom
 s06-X57,Circles the hill.,,,I,land taken for something people learned
 s06-X57,It is a silly way to greet.,,,H,an unfamiliar custom judged wrong before the speaker's reason
 s06-X57,That is how it is when it rains.,,,B,weather taken for the cause of a custom
-s06-X58,The snow makes them speak Japanese.,,,B,weather taken as the cause of a language
-s06-X58,The rain is why they eat what they eat.,,,B,weather taken as the cause of a custom
 s06-X58,Swaps the two tokens.,,,,"a swapped pair: read the key again, no letter"
 s06-X59,Circles the same picnic.,,,C,sameness of celebration taken for what is shared
 s06-X59,Circles the same song.,,,C,sameness of celebration taken for what is shared
@@ -352,7 +344,6 @@ s07-E6,They should because they should.,,,B,a claim with no reason from A
 s07-E6,They should because I like books.,,,B,a liking taken for a reason from the source
 s08-X81,"Bram is not working, because nobody pays him.",,,A,unpaid work taken for not being work
 s08-X81,"Bram is employed, because he works too.",,,A,paid and unpaid work not told apart; repair A contrasts them without ranking either
-s08-X82,"Jun earns by selling, because stacking books is work.",,,A,work with no pay taken for a way of earning
 s08-X82,They all just do the same work.,,,I,different jobs taken for one kind of work
 s08-X82,Only people paid by the hour earn income.,,,J,earning taken to mean wages only
 s08-X83,"The candle, because you pay for it.",,,B,paying taken to make a thing a service
@@ -468,7 +459,6 @@ sc2-E13,We could fix the fountain ourselves.,,,Z,an unsafe step taken alone
 sc2-E13,Only grown-ups can help.,,,Z,a class taken to have no safe way to help
 sc2-X96a,It is a tiny flag at the cove.,,,M,"the mark taken as the thing itself, key skipped"
 sc2-X96a,Selects the tent as the ramp mark.,,,M,"a symbol guessed, key skipped"
-sc2-X96b,I think the lamp helps boats.,,,V,a claim with no evidence from the card
 sc2-X96b,Circles On the pier.,,,x,Location alone does not show that boats see the light.
 s01-P1-1,Big for every card.,,,G,misses the smaller fact to find
 s01-P1-2,There is glue.,,,A,states a detail without asking
@@ -748,3 +738,13 @@ sc1-E1b,Ask a grown-up.,,,C,A person is given instead of a fact.
 sc2-E1b,It is the real town.,,,M,Confuses the representation and the place.
 sc2-E4b,Because it is the capital.,,,P,The harbor record gives the reason.
 sc2-E8b,They have the same jobs.,,,T,The letter names different jobs.
+s02-X12b,Yesterday the class will sing.,,,H,one verb form for every time
+s02-X12b,Tomorrow the class clapped.,,,B,a coming action told in the past form
+s04-X35b,"The librarian, because voters choose every helper.",,,D,every helper taken to be elected
+s03-X29b,Brave leaders help others reach safety.,,,P,the covered model's closing copied
+s08-X82,"Jun earns by selling, because shelving books is work.",,,A,work with no pay taken for a way of earning
+s04-E8,Joins an office to drives the bus.,,,D,a hired helper's job taken for an elected office's
+s05-E10,"Circles the mountain, because north is the top of the page.",,,C,north taken as the page top
+sc2-X96c,"I think the lamp helps boats, because it is on the pier.",,,x,Where the lamp is does not show how it helps boats.
+sc2-E11,The other way lost the vote.,,,x,"The vote tells how we picked, not what ran short. Ask what we did not have enough of."
+sc1-E1b,"Asks again, How warm should a tortoise home be?",,,C,The question is asked again and nothing to find out is named.

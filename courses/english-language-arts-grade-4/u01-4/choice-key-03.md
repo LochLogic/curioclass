@@ -15,17 +15,17 @@ Never use these completed responses as practice models.
 
 ## s01-R9
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; April 7, stanzas 2 to 4
 
-Prompt: Compare the sign folder draft and revision. Name one improvement.
+Prompt: In April 7, Ben writes a poem about Tansy. Then he starts again. Compare the two tries. Name one improvement.
 
-Answer: The revision names return instruction and its help to the next visitor; the draft leaves things unnamed.
+Answer: The second try shows things Ben noticed, such as the blanket, the lower chair, the suspicious look or the paw. The first made every line sad.
 
-Look for: The revision names return instruction and its help to the next visitor; the draft leaves things unnamed.
+Look for: The second try shows things Ben noticed, such as the blanket, the lower chair, the suspicious look or the paw. The first made every line sad.
 
-Samples: The revision names return instruction and its help to the next visitor; the draft leaves things unnamed. | The revision adds a colder lunch.
+Samples: The second try has what Tansy did; the first made every line sad. | The second try makes every line sadder.
 
-Wrong: The revision adds a colder lunch. (O).
+Wrong: The second try makes every line sadder. (O).
 
 ## s01-P16-4
 
@@ -57,15 +57,15 @@ Wrong: No relevant selection or correction. (x).
 
 ## s01-P16-6
 
-Text: Self-contained task; apply four-chunk division taught before today
+Text: g4-u1-01; November 7, stanza 6
 
-Prompt: Read invitation. Mark four syllables, then check its complete spelling in your dictionary.
+Prompt: In stanza 6 of November 7, Mina says what an empty space can be. Find that word. Mark its four syllables. Then check its complete spelling in your dictionary.
 
 Answer: in-vi-ta-tion; compare all letters, including the full tion ending.
 
 Look for: in-vi-ta-tion; compare all letters, including the full tion ending.
 
-Samples: in-vi-ta-tion; compare all letters, including the full tion ending. | invita-tion; two syllables.
+Samples: in-vi-ta-tion; four syllables | invita-tion; two syllables.
 
 Wrong: invita-tion; two syllables. (H).
 
@@ -85,72 +85,78 @@ Wrong: No relevant selection or correction. (x).
 
 ## s01-P17-1
 
-Text: Self-contained task; familiar day 14 to 16 words only
+Text: g4-u1-01; January 17, stanzas 3 and 7; April 7, stanza 5
 
-Prompt: Read returning, carefully, information and invitation silently. Check one spelling against its familiar reference.
+Prompt: Find three words silently.
+1. In January 17, what Ben writes with four steps.
+2. In January 17, what the sign should open.
+3. In April 7, how Dad wants to keep Tansy.
+Check one spelling against its familiar reference.
 
-Answer: Preserve every familiar part and full spelling; unjudged folder practice.
+Answer: Invitation, conversation, comfortable. Preserve every familiar part and full spelling; unjudged folder practice.
 
 Look for: Ungraded folder work. Retain the actual dated response and any support; do not score or display it.
 
-Samples: Preserve every familiar part and full spelling; unjudged folder practice. | carefuly
+Samples: invitation; conversation; comfortable | comfortble
 
-Wrong: carefuly (AL).
+Wrong: comfortble (AL).
 
 ## s01-P17-2
 
-Text: Self-contained task; familiar sentence-opening and name capitals; unjudged retrieval
+Text: g4-u1-01; January 17, stanza 2
 
-Prompt: Repair the capital: nora folds paper.
+Prompt: In January 17, who drew a sign? Write that name in the gap. Then repair the other capital.
+____ drew a sign. mina asked about its steps.
 
-Answer: Nora folds paper.
+Answer: Leila drew a sign. Mina asked about its steps.
 
-Look for: Nora folds paper.
+Look for: Leila drew a sign. Mina asked about its steps.
 
-Samples: Nora folds paper. | nora folds Paper.
+Samples: Leila drew a sign. Mina asked about its steps. | leila drew a sign. Mina asked about its steps.
 
-Wrong: nora folds Paper. (x).
+Wrong: leila drew a sign. Mina asked about its steps. (V).
 
 ## s01-P15-6
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; February 3, stanza 3
 
-Prompt: Sign note: These things help.
-Choose the more precise phrase: return instructions or some stuff.
+Prompt: Note about February 3: Omar turned the thing so the sign faced the visitors.
+Choose the precise noun that is true: box, shelf or stuff.
 
-Answer: Return instructions identifies what helps; some stuff stays vague.
+Answer: Box. The entry says Omar turned the box. Stuff stays vague, and shelf is not what he turned.
 
-Look for: Return instructions identifies what helps; some stuff stays vague.
+Look for: Box. The entry says Omar turned the box. Stuff stays vague, and shelf is not what he turned.
 
-Samples: Return instructions identifies what helps; some stuff stays vague. | some stuff
+Samples: box | stuff | shelf
 
-Wrong: some stuff (Q).
+Wrong: stuff (Q). shelf (O).
 
 ## s01-P16-8
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; January 17, stanza 1
 
-Prompt: Recall the sign explanation's reader, purpose and form.
+Prompt: Who will visit the display in January 17? Name the reader, purpose and form for an explanation of its sign.
 
-Answer: Visitors; explain use of display materials; informative paragraph.
+Answer: The neighboring class; explain how the sign helps; informative paragraph.
 
-Look for: Visitors; explain use of display materials; informative paragraph.
+Look for: The neighboring class; explain how the sign helps; informative paragraph.
 
-Samples: Visitors; explain use of display materials; informative paragraph. | Cooks; entertainment; recipe.
+Samples: Neighboring class; explain; paragraph. | Older poets; entertainment; recipe.
 
-Wrong: Cooks; entertainment; recipe. (x).
+Wrong: Older poets; entertainment; recipe. (x).
 
 ## s01-P16-9
 
-Text: Self-contained task; Self-contained fictional sign-inspection.md task; no separate reading text is required
+Text: g4-u1-01; November 7, stanza 4
 
-Prompt: Sign group A: cover, return instructions. Group B: cover, lunch.
-Select the group serving visitor use.
+Prompt: Check November 7. Which group is about making the box?
+Group A: Omar's handle, Leila's letters.
+Group B: Omar's handle, Tansy's basket.
 
-Answer: Group A; both details help visitor use of poem cards.
+Answer: Group A. Both details are jobs done on the box. Tansy's basket belongs to December 9.
 
-Look for: Group A; both details help visitor use of poem cards.
+Look for: Group A. Both details are jobs done on the box. Tansy's basket belongs to December 9.
 
-Samples: Group A; both details help visitor use of poem cards. | Group B: cover and lunch.
+Samples: Group A | Group B: the handle and the basket.
 
-Wrong: Group B: cover and lunch. (N).
+Wrong: Group B: the handle and the basket. (N).

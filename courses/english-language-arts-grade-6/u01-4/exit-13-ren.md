@@ -8,6 +8,8 @@ teacher_note: Release only in Exit ticket on day 13. Use the large-print or acce
 ---
 # Ren reader card
 
+Name: ____________________________    Date: ______________
+
 (1) After the town meeting, / Ren checked the labels.
 (2) When a date was uncertain, / she left a space.
 
@@ -15,8 +17,8 @@ A slash shows where a phrase ends.
 
 **Read aloud.** Read these two sentences aloud in phrases.
 
-**Write.** How would you summarize Ren’s response without judging it?
+**Write.** How would you summarize what Ren does without judging it?
 
-______________________________
-
-______________________________
+| Your summary |
+|---|
+| <br><br><br><br><br><br><br><br>&nbsp; |

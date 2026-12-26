@@ -8,7 +8,7 @@ teacher_note: Read all nine boxes aloud once at the start of the part, about 20 
 ---
 # Class display: numbers and lengths
 
-<style>body.student { font-size: 16pt; } .student pre { break-inside: avoid; } .student h2 { margin: .4em 0 0; }</style>
+<style>body.student { font-size: 16pt; } .student pre { break-inside: avoid; margin: .2em 0; } .student p { margin: .2em 0; } .student h2 { margin: .3em 0 0; }</style>
 
 Invented for practice.
 
@@ -34,7 +34,7 @@ Invented for practice.
 
 ## 5
 
-Show how you add 45 + 27. Draw tens and ones, then write the total.
+Show how you add 45 + 27. Draw tens and ones. Circle ten ones if they make a new ten. Then write the total.
 
 <pre style="font: 16pt/1.3 monospace;">45 + 27 = ┌───┐
           └───┘</pre>
@@ -76,8 +76,8 @@ How long is the pencil in squares?
 
 Which row measures the crayon the right way? Circle it.
 
-<pre style="font: 14pt/1.3 monospace;">crayon ▭▭▭▭▭▭▭▭▭▭▭▭▭▭
+<pre style="font: 14pt/1.3 monospace;">crayon ━━━━━━━━━━━━━━
        [][][]  [][][]
 
-crayon ▭▭▭▭▭▭▭▭▭▭▭▭▭▭
+crayon ━━━━━━━━━━━━━━
        [][][][][][][]</pre>

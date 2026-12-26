@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## MT
 
-Studied-West fallback: Makah people maintain contemporary community life in their homeland.
+Studied-West fallback: Makah people maintain community life in their homeland today.
 
 Source: Makah Tribe.
 

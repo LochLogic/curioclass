@@ -17,21 +17,21 @@ Read each question alone. For printed choices point in order to circle, square, 
 
 **X6.** “Paz is at a puppet show. It's snack time. Here is an empty tray.”
 
-- X6a. “Name a colorful food that helps Paz grow.”
+- X6a. “Name a colorful fruit or vegetable for Paz.”
 - X6b. “What color is it?”
 - X6c. “Name a sometimes snack.”
 - X6d. “How could the first food help Paz?”
 
 **X7.** “Kit is on an orchard trip. Here's Kit's empty cup.”
 
-- X7a. “What everyday drink goes in the cup?”
-- X7b. “Why that drink?”
+- X7a. “What drink does Kit's body need most every day?”
+- X7b. “How does that drink help Kit?”
 
-**X8.** “Bo sits before a ribbon game, moves fast with ribbons, then puts them away. Bo feels thirsty halfway through the game. There's more play ahead.”
+**X8.** “Bo sits before a ribbon game, plays with ribbons for a long time, then puts them away.”
 
 - X8a. “Where should Bo pause for water?”
 - X8b. “Why pause there?”
-- X8c. “How fast is Bo's heart beating during the game compared with sitting before it?”
+- X8c. “How does Bo's heartbeat change from sitting to playing?”
 
 **X9.** “Lou came to a parade. Ten in the morning. Lou stands beside the canopy in the open. Three in the afternoon. Lou is still in that same spot. The sun is shining in both pictures.”
 
@@ -42,9 +42,9 @@ Read each question alone. For printed choices point in order to circle, square, 
 
 **X10.** “Teo builds at block club every day. Teo always drinks sugary punch there. Here is Teo at the workbench.”
 
-- X10a. “Which side fits drinking punch every day?”
+- X10a. “Which side fits drinking punch every day? Helps, hurts.”
 - X10b. “Why put it there?”
-- X10c. “Show one habit Teo could start at club.”
+- X10c. “Show one habit from our list that Teo could start at club. Washing, water, a sleep routine, time outside.”
 - X10d. “How would that habit help?”
 
 **E1.** “Luca is going to the park.”
@@ -55,19 +55,19 @@ Read each question alone. For printed choices point in order to circle, square, 
 - E1d. “Which side fits the night scene? Hurts, helps.”
 - E1e. “Later at the park. The shadow points one way and then the other. What is Luca doing at the park? A long stay in the sun, a short visit in the sun, a quiet book at bedtime, soap and water.”
 - E1f. “Which side fits the park scene? Helps, hurts.”
-- E1g. “Why does one action belong on that side? On the left mark lunch, night or park. On the right choose a reason. Fewer germs, skin could be hurt, settling down for sleep.”
+- E1g. “Why does one action belong on that side? On the left mark lunch, night or park. On the right choose a reason. Fewer germs, harm to skin, settling down for sleep.”
 
 **E2.** “Imani is often tired when the morning library story starts. Our list has washing, water, a sleep routine and time outside.”
 
 - E2a. “Show one habit Imani could try or keep. Washing, water, a sleep routine, time outside.”
-- E2b. “How could that help at story time? Easier to listen after rest, more pages in the book, a later story.”
+- E2b. “How could that help at story time? Easier to listen, a longer story, a louder story.”
 
-**E3.** “At dance practice, thirsty Noa has a bottle to fill.”
+**E3.** “At dance practice, Noa has a bottle to fill.”
 
 - E3a. “What everyday drink goes in Noa's bottle? Lemonade with sugar, plain water, sugary punch.”
-- E3b. “Why that drink at dance practice? Bottle looks bright, body needs water, dance ends sooner.”
+- E3b. “How does that drink help Noa at dance practice? Bottle looks bright, body needs water, dance ends sooner.”
 
-**E4.** “Val is at a library picnic. Here are squash, a frosted cookie, green beans, a plum and an orange.”
+**E4.** “Val is at a library picnic. Here are squash, a frosted cookie, beans, a plum and a tangerine.”
 
 - E4a. “Pick two fruits or vegetables of different colors. Circle for your first pick. Square for your next pick.”
 - E4b. “Name the color of your first pick. Green, pink, orange, purple.”
@@ -80,7 +80,7 @@ Read each question alone. For printed choices point in order to circle, square, 
 - E5a. “When does Val's heart beat faster? Story, steps.”
 - E5b. “What can climbing often do for Val's muscles? Make them weaker, leave them unchanged, make them stronger.”
 
-**E6.** “Sol is thirsty after a game and is about to share fruit with the group.”
+**E6.** “Sol just finished a game and is about to share fruit with the group.”
 
 - E6a. “What could Sol do to help the group at snack? Pick a seat, wash hands with soap, drink water.”
 - E6b. “How would that help the group? Less thirst for Sol, fewer germs on fruit, sweeter fruit.”

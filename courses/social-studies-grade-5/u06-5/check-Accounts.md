@@ -8,6 +8,10 @@ teacher_note: Release only with the matching question. Read the adult lines in o
 ---
 # Accounts
 
-A Operative, 1845 • Exhaustion prevents learning.
+A • An Operative, 1845, arguing for reform
 
-B Averill, 1850 • Healthy workers without dependents might study.
+“unremitting labor during twelve and thirteen hours per day” [...] “the utter impossibility of improving the mind under these circumstances”
+
+B • Clementine Averill, March 23, 1850
+
+“if she has good health and no one but herself to provide for, [...] get as good an education as any lady in the country.”

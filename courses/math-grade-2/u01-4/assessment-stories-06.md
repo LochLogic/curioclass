@@ -8,72 +8,48 @@ teacher_note: Read the exact prompts in order. Uncover one response at a time. K
 ---
 # Assessment stories 6 to 10
 
-<style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 18pt; } .student h1 { font-size: 22pt; } .student h2:nth-of-type(4) { break-before: page; }</style>
 
 ## 6
 
-Jin takes away 4 paper tiles. There are 11 left. What equation shows how many there were at first?
+A box has 19 toys. There are 8 horses. The rest are phones. What equation shows how many phones there are?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">   Removed            Left     
-┌────────────┐   ┌────────────┐
-│     ▧      │   │     ▧      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Horses</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Phones</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">♘</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">☏</td></tr></table>
 
 
 Equation  ______________________   □ = ____
 
 ## 7
 
-A box has 7 round tiles and 3 square tiles. What equation shows how many tiles there are altogether?
+There are 9 tiles. Each is red or blue. Use both colors. How many of each could there be?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">    Round            Square    
-┌────────────┐   ┌────────────┐
-│     ◯      │   │     ▣      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Red</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Blue</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">▤</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">▥</td></tr></table>
 
-
-Equation  ______________________   □ = ____
+Red  ______     Blue  ______
 
 ## 8
 
-A box has 19 toys. There are 8 horses. The rest are phones. What equation shows how many phones there are?
+A box has 7 round tiles and 3 square tiles. What equation shows how many tiles there are altogether?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">    Horses           Phones    
-┌────────────┐   ┌────────────┐
-│     ♘      │   │     ☏      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Round</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Square</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">◯</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">▣</td></tr></table>
 
 
 Equation  ______________________   □ = ____
 
 ## 9
 
-There are 9 tiles. Each is red or blue. What split uses both colors?
+Lian has 3 more tiles than Ava. Ava has 12. What equation shows how many tiles Lian has?
 
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">     Red              Blue     
-┌────────────┐   ┌────────────┐
-│     ▤      │   │     ▥      │
-└────────────┘   └────────────┘</pre>
-
-Red  ______     Blue  ______
-
-
-## 10a
-
-One box has 16 crowns. The other has 10. What equation shows how many more are in the first box?
-
-<pre style="font: 13pt/1.25 monospace; white-space: pre;">  First box        Other box   
-┌────────────┐   ┌────────────┐
-│     ♕      │   │     ♕      │
-└────────────┘   └────────────┘</pre>
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Lian</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Ava</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">▧</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">▧</td></tr></table>
 
 
 Equation  ______________________   □ = ____
 
-## 10b
+## 10
 
-How many fewer are in the other box?
+Jo has 6 fewer clips than Ren. Ren has 20. What equation shows how many clips Jo has?
 
-______
+<table style="border-collapse: collapse; width: auto;"><tr><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Jo</th><th style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">Ren</th></tr><tr><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">∽</td><td style="border: 1px solid; height: auto; padding: 1pt 18pt; text-align: center;">∽</td></tr></table>
 
-Invented for practice.
+
+Equation  ______________________   □ = ____

@@ -1,0 +1,37 @@
+id,first_sort,second_sort,watch_or_change,why
+math-K-2-03,Number pieces,Ten squares in two colors with equation,changes,Child turns squares and the equation answers.
+math-K-2-04,Shape mover,Figure moved onto a target outline,changes,Child turns and resizes until the outline matches.
+math-3-5-02,Fraction line,Fraction bar and line that splits and regroups,watch,Splitting then removing pieces plays as short animation.
+math-3-5-03,Number pieces,Base ten blocks opening into smaller units,changes,Child opens units across many fresh numbers.
+math-3-5-07,Fraction line,Fraction bar and line that splits and regroups,changes,Same equal splitting; child tries many fractions.
+math-6-12-01,Shape mover,Figure moved onto a target outline,changes,Child changes a move and sees land or miss.
+math-6-12-05,Sums and powers,Partial sums at interval endpoints,watch,Fixed sums settling or growing can be recorded.
+math-6-12-08,Sums and powers,Exponent slider between whole powers,changes,Child tries exponents and closes on a target.
+math-6-12-09,Shape mover,Circle slices rearranged into a rectangle,watch,One fixed sequence of thinner slices; recording shows it.
+science-K-2-07,Life up close,Pollen riding a bee between flowers,watch,Real close film shows powder picked up and dropped.
+science-K-2-10,Life up close,Pollen riding a bee between flowers,watch,"Same bee, same transfer; real close film works."
+science-3-5-01,Waves,Wave with one marked point,watch,"Slow, pausable film shows the tag staying near."
+science-3-5-04,Life up close,Plant life cycle over months,watch,"Real time lapse shows growth, drying and new seed."
+science-3-5-05,Light and distance,Light rays spreading over an equal patch,changes,Child moves the patch and counts rays landing.
+science-3-5-07,Particles,Heat spreading along two handles,watch,One side by side run over time is enough.
+science-6-12-01,Map through time,Radar replay of a narrow snow band,watch,Real recorded radar is the picture itself.
+science-6-12-02,Particles,Zoom out from molecule and crystal,watch,One fixed zoom comparison can be recorded.
+science-6-12-04,Life up close,"Seed store, sprout and gas over days",watch,Fixed daily change; animation with rising line works.
+science-6-12-05,Particles,Gas in a pouch on a scale,watch,Sealed and open cases can be two animations.
+science-6-12-06,Water in the ground,Water moving through soil pores,changes,Changing grain size and seeing drainage is the point.
+science-6-12-08,Land and slice,Contour map with a cut line side view,changes,Child drags the cut and the side view redraws.
+science-6-12-09,Magnets and coils,Magnet and coil with a meter,changes,Controlled trials need the child to change one thing.
+science-6-12-10,Many generations,Trait counts drifting over generations,changes,Rerunning chance with changed inputs is the point.
+ela-K-2-05,"Earth, moon and sky",Moon across one night and many days,watch,Time lapse and photo series show both patterns.
+social-3-5-05,Land and slice,Soil layers with a pit dug through,watch,One fixed order of events animates well.
+social-3-5-08,Map through time,Old map fading into modern map,watch,A simple recorded fade between lined up maps works.
+social-6-12-03,Map through time,Armies on a dated campaign map,watch,Fixed history; an animated map with pauses tells it.
+social-6-12-06,Nerve gap,Messengers and drugs at a nerve gap,watch,Three fixed drug actions; short animations show each.
+social-6-12-10,"Earth, moon and sky",Turning Earth with clocks and date line,watch,Fixed rotation; simple animation shows clocks and date.
+arts-03,(none: a film of real dancers),Dancers shifting between two styles,watch,Real dance film with replay is best.
+arts-06,Ear and voice,Chord and interval naming by ear,changes,"Child answers, gets checked, and tries another."
+arts-08,Particles,"Particles in solid, liquid and gas",watch,Three fixed motions; simple animation shows them.
+arts-09,Ear and voice,Sung pitch traced against written notes,changes,Singer's own voice must drive the trace.
+other-01,Shape mover,Triangle sides swinging to meet,changes,Child changes a length and sees meeting fail.
+other-02,Line and queue,Work line with stations and waiting piles,changes,Child changes a station time and reruns the line.
+other-04,Code stepper,Code stepper with stored values,watch,Values follow fixed code; a pausable recording works.

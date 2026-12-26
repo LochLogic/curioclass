@@ -61,5 +61,5 @@ Unresolved component / receiving day: _______________________
 Return X1 through X11 next day, X12 day 13, assessment day 14.
 Return the unscored day 12 display with written feedback on day 14.
 Return the selected day 14 retry in day 15 Open inquiry.
-Return readiness in day 16 Route and harbor instruction; teach routes as new.
+Return readiness in day 16 Route and harbor instruction; review the routes from grade 3 and teach the harbor as new.
 No claim that all gaps have been repaired.

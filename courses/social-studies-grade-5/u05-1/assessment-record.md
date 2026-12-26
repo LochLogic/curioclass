@@ -13,7 +13,7 @@ Write 1 for each demonstrated component or 0 for missing evidence. Keep partial 
 
 | Item | One space per component | Cue |
 |---|---|---|
-| Q1 rights, equality, law, welfare, limits, representation | _ _ _ _ _ _ | ______ |
+| Q1 lines 1 to 6: welfare, representation, equality, limits, rights, law | _ _ _ _ _ _ | ______ |
 | Q1b promise, gap | _ _ | ______ |
 | Q2 jobs, Q2b checks | _ _ _ / _ _ | ______ |
 | Q3a levels with duties, shared right | _ _ _ / _ | ______ |

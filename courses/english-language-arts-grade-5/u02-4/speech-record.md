@@ -9,7 +9,7 @@ credit: ours
 
 | Words said aloud | Words written for later readers |
 |---|---|
-| | | |
+| | |
 
 Who hears or reads each one? ___________________________
 

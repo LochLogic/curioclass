@@ -11,7 +11,7 @@ use: Day 124 practice. Use the released table rows only.
 
 ### One estimate of global water distribution
 
-| Water source | Percent of freshwater | Percent of total water |
+| Water source | Freshwater (parts of 100) | All water (parts of 100) |
 | --- | ---: | ---: |
 | Oceans, Seas, & Bays | | 96.54 |
 | Ice caps, Glaciers, & Permanent Snow | 68.7 | 1.74 |

@@ -6,7 +6,6 @@ Gemini.*,never-touch,Cory,,a credential for tool work; never open
 data/closet/words/**,source,Word Wall build,check_words.py,Word Wall data; deferred (not a focus; editable when a plan needs it)
 closet/words/**,source,Word Wall build,,Word Wall pages; deferred
 data/media-manifest.txt,state,scripts/sync_media.py,,R2 media manifest; changed only by its script
-data/docs-manifest.txt,state,scripts/sync_media.py,,R2 docs manifest; changed only by its script
 **ela-6**,blind,none,,retired pilot; never opened by any writer
 docs/reviews/*reconcile*,blind,none,,old reconcile reports; never opened by any writer
 **math-4**,pilot,lead,gate.py --course math-4,the math 4 pilot; blind to the plan briefs; open to math course runs (Cory 2026-11-20); kept in the gate's scope but left out of the index (data/index.db) until the pilot retires
@@ -36,7 +35,7 @@ data/plans/goal-tests.csv,generated-committed,scripts/goal_tests.py --write,,the
 docs/COURSE-RUN.pdf,generated-committed,docs/COURSE-RUN.md,,print copy of COURSE-RUN.md
 data/plans/course-list.csv,source,lead,rows.py check,which courses exist
 data/plans/later.csv,source,lead,rows.py check,parked work; the Desk Dashboard reads it
-data/plans/flow-status.csv,source,lead,index.py --status,only what no file can show; the done rows stay: plan_flow reads them as done to the stage 4 bar, which the plan file alone does not show
+data/plans/flow-status.csv,source,lead,index.py --status,"only what no file can show; the done rows stay: plan_flow reads them as done to the stage 4 bar, which the plan file alone does not show"
 data/plans/debt.csv,source,gate.py --course <course> --record,rows.py check,known failing lines per course at each grade close (4.L)
 data/plans/pass-marks.csv,source,scripts/pass_marks.py add,rows.py check,reader pass marks per course at each grade close (review change 3)
 data/plans/reads.csv,source,scripts/keyread.py,keyread.py status,what each answer-key and plan read found; the latest row counts; a report file is not a pass
@@ -49,6 +48,7 @@ data/plans/*.csv,source,lead,rows.py check,cross-course plan tables
 data/plans/README.md,source,lead,,plan table formats
 data/plans/instrument-demand.csv,generated-committed,scripts/instruments.py,instruments.py check,who asks for which instrument: course and lead skill and days
 data/plans/instrument-gaps.csv,generated-committed,scripts/instruments.py,instruments.py check,units whose tool asks look incomplete and why
+data/plans/*/hard-to-see.csv,source,course runs,kit21.py check,the hardest thing to picture in each day written under kit 21 (one row a day; never names a tool)
 data/plans/*/tool-asks.csv,source,course runs,instruments.py check,a tool a course needs that data/instruments.csv does not list yet (one row each)
 data/plans/*/day-marks.csv,generated-committed,scripts/day_version.py,index.py --status,what each day was built from at its last read (upstream hash; review change 6)
 data/plans/*/item-reads.csv,generated-committed,scripts/keyread.py,keyread.py status,each check item as it stood at its last blind read
@@ -112,7 +112,7 @@ courses/*/*/d[0-9][0-9][0-9].md,source,course runs,lesson.py check,a day's teach
 courses/*/*/d[0-9][0-9][0-9]?.md,source,course runs,lesson.py check,a day's teaching (lettered day)
 courses/*/texts/*.md,source,course runs,lesson.py check,texts a course reads
 courses/*/*.md,source,course runs,lesson.py check,course-wide pages (safety)
-courses/*/*/*.md,source,course runs,lesson.py check,pieces a day hands out or reads from; reached through leans_on (piece names are free, so a stray piece is caught as an orphan by index.py --orphans, not here)
+courses/*/*/*.md,source,course runs,lesson.py check,"pieces a day hands out or reads from; reached through leans_on (piece names are free, so a stray piece is caught as an orphan by index.py --orphans, not here)"
 courses/*/*/*.svg,source,course runs,lesson.py check,figures a day uses
 courses/*/*/*.png,source,course runs,lesson.py check,figures a day uses
 courses/*/*/*.jpg,source,course runs,lesson.py check,figures a day uses

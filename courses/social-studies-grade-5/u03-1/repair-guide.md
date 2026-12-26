@@ -1,5 +1,5 @@
 ---
-piece: teacher
+piece: opener
 audience: teacher
 course: social-studies-grade-5
 unit: 3.1
@@ -15,7 +15,7 @@ Do not show a retry case during the model. Keep unresolved needs recorded.
 
 ## Day 27
 
-Read a priority cue from day 26. Model a single missing source clue.
+Read a priority cue from day 26. Model what a record leaves unknown, using the Hall petition: it asks for a law and does not say whether one passed.
 Collect s03-F27 independently after the model. Return it with the day paper on the named feedback day.
 
 ## Day 28

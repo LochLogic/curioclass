@@ -10,7 +10,7 @@ credit: Curio Class original, CC BY 4.0. U9-09 U9-10 U9-11 U9-12 U9-24 U9-27 U9-
 
 Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
 
-**X140** Legal gains left work to do. Colorado's earlier change shows access varied by state. The remaining entrance barrier shows access can still require action.
+**X140** New laws were a change, but problems continued. Colorado let women vote in 1893, which was a change. Other states still shut women out. The 1990 law required access, but the entrance still has a barrier, so someone still has to act. For each caption, one explained link is enough. Between them, the links must show a change and a continuing problem. Copying the captions does not explain a link.
 
 Contrast: Both laws gave everyone equal access. (A) Colorado voted in 1893. An entrance has a barrier. (G)
 

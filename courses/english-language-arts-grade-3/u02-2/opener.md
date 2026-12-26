@@ -20,7 +20,7 @@ Collect every exit. For speech, prepare alone, then take turns in 15 pairs. List
 ## The ideas, at an adult's level
 
 - **Verbs change for time.** Some add -ed; some change inside. Check the form against the time the sentence tells.
-- **Speech has marks.** The spoken words go inside speech marks, with a comma before the closing mark.
+- **Speech has marks.** The spoken words go inside speech marks, with a comma before the closing mark. When the speaker comes first, the comma goes before the opening mark.
 - **An ending closes the problem.** It answers what the tale opened.
 - **A word can be read by its parts.** A base and an ending say what the word means.
 

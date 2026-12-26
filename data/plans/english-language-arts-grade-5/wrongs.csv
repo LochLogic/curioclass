@@ -2,7 +2,7 @@ item_id,shown,compute,value,error,note
 s01-X1,A richer person matters more.,,,B,An inference is unwarranted by the text.
 s01-X1,Everyone deserves a car.,,,BF,"A claim or right is brought in from memory or invented, not found in the text."
 s01-X2,Runs Mom's last sentence into A month sounded without a break.,,,AP,Rushing removes meaningful phrase boundaries.
-s01-X2b,"Marks only apart, leaving the final syllable unaccounted for.",,,AQ,The reader guesses before completing decoding.
+s01-X2b,"a-part, so there is a part in town.",,,AQ,Stops before the last beat.
 s01-X3,She hates Noor.,,,B,An inference is unwarranted by the text.
 s01-X3,She made Noor play one more round fairly.,,,A,A copied quotation changes the source's words.
 s01-X4,Only the final category counts.,,,I,A word meaning ignores its contextual clue.
@@ -45,10 +45,10 @@ s01-A9B3,People can move between towns.,,,D,Only one of two main ideas is identi
 s01-A9C,A mood or condition.,,,K,An unrelated contextual sense is chosen.
 s01-A9D,People can go anywhere on vacation because I remember it.,,,BF,"A claim or right is brought in from memory or invented, not found in the text."
 s01-A9E,Welcomed.,,,I,A word meaning ignores its contextual clue.
-s01-A9F,It means going somewhere for the first time.,,,J,A morpheme is assigned the wrong meaning.
+s01-A9F,Return means going somewhere for the first time.,,,J,Drops the back sense of re-.
 s01-A9G1,Marks the last syllable as stressed.,,,I,A word meaning ignores its contextual clue.
 s01-A9G2,Duties of an office.,,,I,A word meaning ignores its contextual clue.
-s01-A12A1,a new line showing when people changed jobs,,,A,A copied quotation changes the source's words.
+s01-A12A1,a new line showing when people changed jobs,,,A,"The job switch is clear, but the quotation changes the original words. Check the explanation separately."
 s01-A12A2,She will check the old sheets because she found proof on them.,,,B,An inference is unwarranted by the text.
 s01-A12B,The article says everyone must get a free table.,,,BF,"A claim or right is brought in from memory or invented, not found in the text."
 s01-A12C,The chapter titles are Green Beans and Cucumbers.,,,G,Parts are listed without their relationship.
@@ -69,8 +69,8 @@ s01-A22D2,Maren sharpens a pencil onto the card.,,,H,A figurative phrase is read
 s01-A22E,The new directions still send people upstairs.,,,B,An inference is unwarranted by the text.
 s01-A22F1,Climb onto a tree branch to see the card.,,,H,A figurative phrase is read literally.
 s01-A22F2,The wet card is attached to a broken chain.,,,H,A figurative phrase is read literally.
-s01-A22G1,One is completely dry.,,,K,An unrelated contextual sense is chosen.
-s01-A22G2,Both refer to the same floor.,,,K,An unrelated contextual sense is chosen.
+s01-A22G1,Second. It is the other card.,,,K,"Matches the cards, not the meanings."
+s01-A22G2,Copied and carried. She did one after the other.,,,K,"Pairs two actions in order, not two opposite places."
 s01-A22G3,Both mean a stamp showing the town symbol.,,,K,An unrelated contextual sense is chosen.
 s01-A28A1,Mixes evidence about unrelated choices under one heading.,,,M,Unrelated ideas are put in one writing group.
 s01-A28A2,"Help is important, without a relevant detail.",,,L,A claim has no relevant supporting detail.
@@ -101,14 +101,14 @@ s01-A38E2,Yes. The article only protects people who keep a job.,,,B,An inference
 s01-A38F1,A neighborhood.,,,K,An unrelated contextual sense is chosen.
 s01-A38F2,A guard stationed at a door.,,,K,An unrelated contextual sense is chosen.
 s01-A38G1,Optional extras.,,,I,A word meaning ignores its contextual clue.
-s01-A38G2,"Spect means speak, so a spectator calls out the plays.",,,J,A morpheme is assigned the wrong meaning.
+s01-A38G2,Unemployment means starting a new job.,,,J,"Skips un-, which turns the meaning around."
 s01-A38G3,Stresses hood.,,,I,A word meaning ignores its contextual clue.
 s01-A38G4,A neighborhood.,,,I,A word meaning ignores its contextual clue.
 s01-A38H1,Tomas offers Mira an extra hand to keep.,,,H,A figurative phrase is read literally.
 s01-A38H2,Hands make the room brighter.,,,H,A figurative phrase is read literally.
 s01-A38I1,Both mean locked shut.,,,K,An unrelated contextual sense is chosen.
 s01-A38I2,They describe the same door position.,,,K,An unrelated contextual sense is chosen.
-s01-A38I3,"Lamp light makes the work easier, so the words have the same meaning.",,,K,An unrelated contextual sense is chosen.
+s01-A38I3,It means a glow in both places.,,,K,Uses the lamp sense in the poem too.
 s01-A38J1,"The note claims the article guarantees a new job, with no supporting line.",,,L,A claim has no relevant supporting detail.
 s01-A38J2,Uses moreover to signal a contradiction.,,,N,A transition expresses the wrong relationship.
 s01-A39A1,"Over there it happened, with no speaker or situation identified.",,,R,The narrative situation is not established.
@@ -143,28 +143,26 @@ s01-A41A3,Repeats the opening view without using the reply.,,,V,A discussion rep
 s01-A41A4,Copies the first claim without using an idea from discussion.,,,AM,The conclusion does not review discussion ideas.
 s01-A41B1,Shows a speech that assumes the new listener knows the place and problem.,,,R,The narrative situation is not established.
 s01-A41B2,Offers one undated page.,,,AR,One undated piece is used to claim routine writing.
-s01-A41C1,Mira liked apples at lunch before Tomas reached the door.,,,AS,Sentence expansion adds irrelevant information.
-s01-A41C2,Tomas opened the door and reached for Mira's box.,,,AS,Sentence expansion adds irrelevant information.
-s01-A41C3,Mira thought for another hour before she moved.,,,AS,Sentence expansion adds irrelevant information.
+s01-A41C1,Mira liked apples at lunch before Tomas reached the door.,,,AS,Adds words that have nothing to do with the scene.
+s01-A41C2,Tomas opened the door and took Mira’s box.,,,BF,Adds an action the scene does not show at the door.
+s01-A41C3,Tomas holds the door open and waits there for a long time.,,,x,Makes the line longer.
 s01-A41C4,Longer is always better.,,,AS,Sentence expansion adds irrelevant information.
-s01-A41C5,And shows the location of the paper.,,,AT,A preposition is identified as a conjunction.
-s01-A41C6,Against joins two complete thoughts.,,,AT,A preposition is identified as a conjunction.
-s01-A41C7,Oh tells where the door is.,,,AT,A preposition is identified as a conjunction.
-s01-A41C8,Mira had balance the box before Tomas opened the door.,,,AU,A perfect verb lacks its past participle.
-s01-A41C9,Mira has balance the box.,,,AU,A perfect verb lacks its past participle.
-s01-A41C10,Mira will have balance the box.,,,AU,A perfect verb lacks its past participle.
-s01-A41C11,Tomas reached the door before Mira balanced the box.,,,T,A time expression reverses the intended sequence.
-s01-A41C12,She became unsure before she balanced the box.,,,T,A time expression reverses the intended sequence.
-s01-A41C13,"If Tomas steadies the box tomorrow, Mira carried it yesterday.",,,T,A time expression reverses the intended sequence.
-s01-A41C14,Leaves offers in the past narrative.,,,AV,A past narrative shifts unintentionally to present.
-s01-A41C15,Either Mira nor Tomas; neither Mira or Tomas.,,,AW,Correlative conjunctions are mismatched.
-s01-A41C16,Inside lay books pencils and paper.,,,AX,A written series has no separators.
-s01-A41C17,After a pause Mira stopped.,,,AY,An introductory element is not separated.
-s01-A41C18,"Yes, Tomas the box is heavy, isn't it?",,,AZ,Direct address is not set off.
-s01-A41C18,"Yes Tomas, the box is heavy, isn't it?",,,BC,An introductory yes or no is not separated.
-s01-A41C18,"Yes, Tomas, the box is heavy isn't it?",,,BD,A tag question is not separated.
-s01-A41C19,No it is not.,,,BC,An introductory yes or no is not separated.
-s01-A41C20,Leaves A Shelf for Everyone unmarked.,,,BA,A work's title is left unmarked.
+s01-A41C5,Or tells where the door is.,,,x,Gives the job of a place word.
+s01-A41C6,Between joins two complete thoughts.,,,AT,Gives the job of a conjunction.
+s01-A41C7,Oh tells which end he should take.,,,x,Treats the feeling word as part of the directions.
+s01-A41C8,I had try the handle before Tomas asked.,,,AU,Uses the base verb after had.
+s01-A41C9,Tomas has clear a shelf.,,,AU,Uses the base word after has.
+s01-A41C10,They will have fill the low shelf by noon.,,,AU,Uses the base verb after will have.
+s01-A41C11,Tried is first because Mira does it.,,,T,Reverses the order in the scene.
+s01-A41C12,Both verbs tell about a time before she came.,,,x,Misses that the second verb is about now.
+s01-A41C13,"If Tomas keeps the door unlatched, Mira carried the box yesterday.",,,AV,The verbs in the two parts do not fit together.
+s01-A41C14,"Then Tomas offers to share the load, and Mira lowered the box.",,,AV,Leaves offers in a past story.
+s01-A41C15,Nor keep the door unlatched; or the second.,,,AW,Swaps the partner words.
+s01-A41C16,Tomas slides books clears a shelf and holds the door.,,,AX,Leaves the series with no commas.
+s01-A41C17,At the side entrance she tries the handle twice.,,,AY,Leaves out the comma after the opening phrase.
+s01-A41C18,"Yes, Tomas you can take this end, can’t you?",,,AZ,Leaves out the comma after the name.
+s01-A41C19,No he asks Mira where she wants to begin.,,,BC,Leaves out the comma after No.
+s01-A41C20,"In The Open Door, Tomas clears a shelf.",,,BA,Leaves the title without marks.
 s01-A41C21,Dignaty stays as printed.,,,BB,A misspelling remains after reference checking.
 s01-A41C22,I wrote dignaty because it looked familiar.,,,BB,A misspelling remains after reference checking.
 s01-A41D1,Guesses a word from the first syllable.,,,AQ,The reader guesses before completing decoding.
@@ -183,9 +181,9 @@ s01-P2-words,Reads occupied for unoccupied.,,,AQ,The reader guesses before compl
 s01-P15-word,Reads obscure after seeing only the start.,,,AQ,The reader guesses before completing decoding.
 s01-P15-line,Guesses a different word about fading.,,,AQ,The reader guesses before completing decoding.
 s01-P15-spell,Writes obscurety.,,,AQ,The reader guesses before completing decoding.
-s01-P15,Chooses a focus about how to draw a map.,,,L,A claim has no relevant supporting detail.
-s01-P19,Chooses an opening about bringing food.,,,M,Unrelated ideas are put in one writing group.
-s01-P20,Chooses the note asking for neater handwriting.,,,Q,Revision merely recopies the draft.
+s01-P15,The children fill the paper with their own words.,,,C,Notices that they write and misses the space they leave.
+s01-P19,Maren decides each step of the move.,,,B,Gives Maren choices that the paragraph gives to others.
+s01-P20,Could you make your handwriting neater?,,,Q,"Picks a change in looks, so the action is still missing."
 s01-A28A7,I added a heading to decorate the page.,,,M,The formatting choice does not help the reader follow the evidence groups.
 s01-X23,Mom: He liked them hot.,,,F,A comparison describes only one instance.
 s01-X23,Dad grew them to sell.,,,B,An inference is unwarranted by the text.
@@ -194,7 +192,7 @@ s01-X24,She improves it.,,,L,A claim has no relevant supporting detail.
 s01-X25,Leon wants to check a box on the envelope.,,,F,A comparison describes only one instance.
 s01-X25,The two characters do stuff.,,,O,A vague placeholder replaces a precise word.
 s01-X26,Mom shares the whole page.,,,B,An inference is unwarranted by the text.
-s01-X26,This shows kindness. The article says “born free and equal.”,,,L,A claim has no relevant supporting detail.
+s01-X26,This shows kindness. The article says “reason and conscience.”,,,L,A claim has no relevant supporting detail.
 s01-X27,Maren should paint the kitchen.,,,P,An informative ending introduces an unrelated claim.
 s01-X27,It helps with stuff.,,,O,A vague placeholder replaces a precise word.
 s01-X27,Before deciding Maren asks Leon about the stool.,,,AY,An introductory element is not separated.
@@ -210,16 +208,15 @@ s01-X34,Water stung my eye after Mom had show me how.,,,AU,A perfect verb lacks 
 s01-X34,Water jumps into my eye after Mom had shown me how.,,,AV,A past narrative shifts unintentionally to present.
 s01-X35,Maren let him explain.,,,Q,Revision merely recopies the draft.
 s01-X35,I fixed things with stuff.,,,O,A vague placeholder replaces a precise word.
-s01-X35b,I copied the line neatly.,,,Q,Revision merely recopies the draft.
-s01-X35b,It does stuff for the listener.,,,O,A vague placeholder replaces a precise word.
+s01-X35b,I copied the line neatly.,,,Q,"Names neat copying, not a detail or an effect."
 s01-X36,Reads as though the passage only says her shift is over.,,,AO,The reader cannot explain the passage's meaning.
 s01-X36,Rushes through the earlier and present times without separating the thoughts.,,,AP,Rushing removes meaningful phrase boundaries.
 s01-X37,The town bans children from the cupboard.,,,B,An inference is unwarranted by the text.
 s01-X37,The room is easy to use. Source: Broccoli.,,,L,A claim has no relevant supporting detail.
-s01-P25,and,,,AW,Correlative conjunctions are mismatched.
-s01-P26,"A, especially.",,,N,A transition expresses the wrong relationship.
-s01-P32,"B, a stranger brings a new stand.",,,U,A narrative ending has no preparation in prior events.
-s01-P35,"A, copy your opening in your neatest writing.",,,Q,Revision merely recopies the draft.
+s01-P25,Tray; and.,,,AW,Pairs either with and.
+s01-P26,"A, especially.",,,N,Uses a word that singles out a detail where the two wishes differ.
+s01-P32,"B, a stranger brings a new sign.",,,U,Nothing before it prepares for the stranger.
+s01-P35,"A, copy your opening in your neatest writing.",,,Q,Changes the look and still leaves the listener lost.
 s01-P37,"B, pick peas and eat from the bowl, marked as exact words from Peas.",,,A,A copied quotation changes the source's words.
 s01-P37,"C, exact words attributed to Radishes.",,,B,An inference is unwarranted by the text.
 s02-X42,The tree might eat the animal.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
@@ -264,7 +261,7 @@ s02-X57c,I got the blue part is the formal observation.,,,F,Error F in the L.5.3
 s02-X57d,The conversation is worse English.,,,F,Error F in the L.5.3b component. Apply only when the response shows this error.
 s02-X59,like wood in rain,,,Y,Error Y in the RL.5.1 component. Apply only when the response shows this error.
 s02-X59b,A lumberyard stood there.,,,Z,Error Z in the RL.5.4 component. Apply only when the response shows this error.
-s02-X60,Someone answered her first note.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
+s02-X60,Quotes “the first sound was quiet” as the exact words.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
 s02-X60b,A real island grew on the map.,,,Z,Error Z in the L.5.5a component. Apply only when the response shows this error.
 s02-X60c,She hears a second person answering.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
 s02-X60d,She wants everyone to talk.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
@@ -279,23 +276,23 @@ s02-X63b,“The dry scrape of a pencil” with no explanation.,,,M,Error M in th
 s02-X64,The lower bench faces open sky.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-X64b,"Moreover, hearing supplies a contrast to what he sees.",,,AH,Error AH in the W.5.2c component. Apply only when the response shows this error.
 s02-P45S,Leaves off the last syllable in spelling.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45I,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45C,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45L,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45Y,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45M,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45I,Reads construction for deconstruction.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45C,Drops de- in deconstruction.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45L,Gives a letter name without a sound.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45Y,Omits a syllable.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45M,Names a part without its meaning.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60S,Leaves off the last syllable in spelling.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60I,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60C,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P60L,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P60Y,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P60M,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P48W1,A story’s events.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
+s02-P60L,Gives a letter name without a sound.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P60Y,Omits a syllable.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P60M,Names a part without its meaning.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P48W1,A story’s events. Both plots had the same cover.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P48W2,A small piece of ground.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
-s02-P48W3,A whole forest.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
-s02-P48W4,The words our broken model.,,,Z,Error Z in the L.5.4a component. Apply only when the response shows this error.
+s02-P48W3,A whole forest. El Yunque fits.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
+s02-P48W4,The words fallen leaves.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P48W5,Large.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
-s02-P48W6,Before.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
+s02-P48W6,reopened. Re means before.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P48W7,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
 s02-P48W8,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
 s02-P48W9,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
@@ -311,8 +308,8 @@ s02-P48W18,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply o
 s02-P60R1,"Leaf, card, railing, arrow, with no connected sequence.",,,AE,Error AE in the RL.5.10 component. Apply only when the response shows this error.
 s02-P60R2,The teller decides which bird it was.,,,AE,Error AE in the RL.5.10 component. Apply only when the response shows this error.
 s02-P60R3,The first drop lands below the leaf.,,,AE,Error AE in the RL.5.10 component. Apply only when the response shows this error.
-s02-P60LA,Jump before checking the path.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
-s02-P60LI,Put an eye on the paper.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
+s02-P60LA,She should go around the bend quickly.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
+s02-P60LI,Maribel puts an eye on the bench.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P51D,We discussed parrots.,,,K,Error K in the SL.5.1d component. Apply only when the response shows this error.
 s02-P61D,We talked about headings.,,,K,Error K in the SL.5.1d component. Apply only when the response shows this error.
 s02-P62H,All writing must have headings.,,,L,Error L in the W.5.2a component. Apply only when the response shows this error.
@@ -352,7 +349,7 @@ s02-A54D2,Forests are nice.,,,K,Error K in the SL.5.1d component. Apply only whe
 s02-A54E,The notebook still covers one aspect.,,,AB,Error AB in the W.5.7 component. Apply only when the response shows this error.
 s02-A54F,The paragraph is still copied.,,,H,Error H in the W.5.8 component. Apply only when the response shows this error.
 s02-A54F,One title remains missing.,,,I,Error I in the W.5.8 component. Apply only when the response shows this error.
-s02-A54G,Posts make the soil wetter.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
+s02-A54G,The map proves August was drier.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
 s02-A58A1,I called and ran.,,,Y,Error Y in the RL.5.1 component. Apply only when the response shows this error.
 s02-A58A2,Waiting had felt like doing nothing.,,,AE,Error AE in the RL.5.1 component. Apply only when the response shows this error.
 s02-A58A3,The guide said to run.,,,Y,Error Y in the RL.5.1 component. Apply only when the response shows this error.
@@ -383,14 +380,14 @@ s02-A80Q4,The thing does stuff.,,,O,Error O in the W.5.2d component. Apply only 
 s02-A80Q5,Another forest is bigger.,,,P,Error P in the W.5.2e component. Apply only when the response shows this error.
 s02-A67G1,No meaning is explained.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
 s02-A80M1,No meaning is explained.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
-s02-A67G2,Keeps reading remanded for remained.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
-s02-A80M2,Keeps reading remanded for remained.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A67G2,"Leaves three or more words wrong in each reading, such as remanded for remained.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A80M2,"Leaves three or more words wrong in each reading, such as remanded for remained.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
 s02-A67G3,Guesses from the topic.,,,AD,Error AD in the RF.5.4c component. Apply only when the response shows this error.
 s02-A80M3,Guesses from the topic.,,,AD,Error AD in the RF.5.4c component. Apply only when the response shows this error.
 s02-A66F1,To get the words over with.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
 s02-A66F2,They both say to hurry.,,,AE,Error AE in the RF.5.4a component. Apply only when the response shows this error.
-s02-A66G1,Keeps reading remanded for remained.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
-s02-A66G2,Reads hurried as hurt on both tries.,,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A66G1,"Leaves three or more words wrong in each reading, such as remanded for remained.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
+s02-A66G2,"Leaves three or more words wrong on both tries, such as hurt for hurried.",,,AD,Error AD in the RF.5.4b component. Apply only when the response shows this error.
 s02-A66H,I guessed from the picture.,,,AD,Error AD in the RF.5.4c component. Apply only when the response shows this error.
 s02-A67F,Returns the same draft as revised.,,,W,Error W in the W.5.5 component. Apply only when the response shows this error.
 s02-A72A,"After that, it happened again.",,,Q,Error Q in the W.5.3a component. Apply only when the response shows this error.
@@ -414,11 +411,11 @@ s02-A76A1,Oh says where it happened.,,,U,Error U in the L.5.1a component. Apply 
 s02-A76A2,Because names a place.,,,U,Error U in the L.5.1a component. Apply only when the response shows this error.
 s02-A76A3,Beneath tells what the guide said.,,,U,Error U in the L.5.1a component. Apply only when the response shows this error.
 s02-A76B11,The guide rushed away.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
-s02-A76B12,The guide rushed away.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
+s02-A76B12,"It sounds different, with no effect identified.",,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-A76B21,The guide left the path.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
-s02-A76B22,The guide left the path.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
+s02-A76B22,"It sounds different, with no effect identified.",,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-A76B31,We left the notebook.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
-s02-A76B32,We left the notebook.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
+s02-A76B32,"It sounds different, with no effect identified.",,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-A76C1,Copies the unchanged sentence.,,,R,Error R in the W.5.3b component. Apply only when the response shows this error.
 s02-A76C2,It is slower because I wrote the same sentence.,,,R,Error R in the W.5.3b component. Apply only when the response shows this error.
 s02-A78A,The stream changed the words the observer said.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
@@ -454,38 +451,38 @@ s02-A80P,A disconnected list without a supported response.,,,AE,Error AE in the 
 s02-A80R,You know what happened.,,,Q,Error Q in the W.5.4 component. Apply only when the response shows this error.
 s02-A80S,The explanation lists quotes without explaining how they matter.,,,M,Error M in the W.5.9a component. Apply only when the response shows this error.
 s02-A80W,The cloth and island were both real.,,,Z,Error Z in the L.5.5a component. Apply only when the response shows this error.
-s02-A80X1,Jump before checking the path.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
-s02-A80X2,Put a detached eye on the paper.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
+s02-A80X1,She should go around the bend quickly.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
+s02-A80X2,Maribel puts an eye on the bench.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
 s02-A80Y,Things in places.,,,O,Error O in the L.5.6 component. Apply only when the response shows this error.
 s02-A80Y,Uses moreover to signal contrast.,,,AH,Error AH in the L.5.6 component. Apply only when the response shows this error.
 s02-A80L1,Reads statistics for statistician.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-A80L2,Reads regional for regionality.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-A80L3,Writes regional without the ending.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-A80L2,Reads original for originality.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-A80L3,Writes original without the ending.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-A80L4,Guesses without checking the full word.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-A80T1,Never uses the prepared source.,,,AJ,Error AJ in the SL.5.1a component. Apply only when the response shows this error.
 s02-A80T2,Has a role card but does not act on it.,,,AA,Error AA in the SL.5.1b component. Apply only when the response shows this error.
 s02-A80T3,I agree.,,,J,Error J in the SL.5.1c component. Apply only when the response shows this error.
 s02-A80T4,Forests are nice.,,,K,Error K in the SL.5.1d component. Apply only when the response shows this error.
-s02-A80U1,drips calls and wind,,,AG,Error AG in the L.5.2a component. Apply only when the response shows this error.
-s02-A80U2,after waiting we heard,,,AG,Error AG in the L.5.2b component. Apply only when the response shows this error.
-s02-A80U3,Yes Lea ... wind didnt we.,,,AG,Error AG in the L.5.2c component. Apply only when the response shows this error.
-s02-A80U4,The title is unmarked.,,,AJ,Error AJ in the L.5.2d component. Apply only when the response shows this error.
-s02-A80U5,Under the Sheltr,,,AJ,Error AJ in the L.5.2e component. Apply only when the response shows this error.
+s02-A80U1,a steady rumble quick ticks and a sharp knock,,,AG,Error AG in the L.5.2a component. Apply only when the response shows this error.
+s02-A80U2,In El Yunque with Carmen Isa heard,,,AG,Error AG in the L.5.2b component. Apply only when the response shows this error.
+s02-A80U3,Yes Dani a drop struck a dry stem didnt it.,,,AG,Error AG in the L.5.2c component. Apply only when the response shows this error.
+s02-A80U4,The title is unmarked.,,,AL,The complete title needs italics or underlining. Judge reference use separately in U5.
+s02-A80U5,Waiting Beneath the Leafs,,,AJ,Error AJ in the L.5.2e component. Apply only when the response shows this error.
 s02-A80V1,Both plots mean the ground.,,,Z,Error Z in the L.5.4a component. Apply only when the response shows this error.
 s02-A80V2,Micro means large.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
 s02-A80V3,One reference format was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
 s02-X65,I kept the claim because they heard the sounds.,,,P,Use error P when this response shows the stated gap. Check support separately.
 s02-X65b,Next the parrots win a prize.,,,P,Use error P when this response shows the stated gap. Check support separately.
 s02-X65b,Both things do stuff.,,,O,Use error O for this independently observed gap.
-s02-P65CAP,yes lea,,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65YES,"Yes Lea, after waiting, we heard drips, calls and wind, didn’t we?",,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65ADR,"Yes, Lea after waiting, ...",,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65INT,After waiting we heard drips.,,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65SER,drips calls and wind,,,AG,Use error AG when this response shows the stated gap. Check support separately.
-s02-P65TAG,wind didn’t we.,,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65TTL,Leaves the title unmarked.,,,AL,Use error AL when this response shows the stated gap. Check support separately.
-s02-P65SPL,Keeps Sheltr without checking the reference.,,,AJ,Use error AJ when this response shows the stated gap. Check support separately.
-s02-P65QTE,The notes were dry.,,,Y,Use error Y when this response shows the stated gap. Check support separately.
+s02-P65CAP,in el yunque with carmen isa heard,,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65YES,"No, Dani, a bird struck a dry stem, didn’t it?",,,G,Use error G when this response shows the stated gap. Check support separately.
+s02-P65ADR,"Yes, Dani a drop struck a dry stem",,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65INT,In El Yunque with Carmen Isa heard,,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65SER,a steady rumble quick ticks and a sharp knock,,,AG,Use error AG when this response shows the stated gap. Check support separately.
+s02-P65TAG,a drop struck a dry stem didn’t it.,,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65TTL,"Waiting Beneath the Leaves, with no title marking",,,AL,Use error AL when this response shows the stated gap. Check support separately.
+s02-P65SPL,Leafs,,,AJ,Use error AJ when this response shows the stated gap. Check support separately.
+s02-P65QTE,"Isa says, “The stem made a small wooden knock.”",,,Y,Use error Y when this response shows the stated gap. Check support separately.
 s02-P65END,Then everyone went to a race.,,,P,Use error P when this response shows the stated gap. Check support separately.
 s02-X68,It happened there.,,,Q,Use error Q when this response shows the stated gap. Check support separately.
 s02-X68b,One branch closed all the gaps in the forest.,,,B,Use error B when this response shows the stated gap. Check support separately.
@@ -502,9 +499,9 @@ s02-X74b,Through expresses surprise.,,,U,Use error U when this response shows th
 s02-X75,The arrows show where the birds flew behind the crown.,,,AE,Use error AE when this response shows the stated gap. Check support separately.
 s02-X75b,The arrows prove where birds went behind the leaves.,,,AE,Use error AE when this response shows the stated gap. Check support separately.
 s02-P75E,A handwritten reply is offered as proof of an online save.,,,X,Use error X when this response shows the stated gap. Check support separately.
-s02-P75WS,statistishun; regional,,,AD,Use error AD when this response shows the stated gap. Check support separately.
-s02-P75WI,Reads regional for regionality.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
-s02-P75WC,Reads regional for regionality in the second sentence.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
+s02-P75WS,statistishun; original,,,AD,Use error AD when this response shows the stated gap. Check support separately.
+s02-P75WI,Reads original for originality.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
+s02-P75WC,Reads original for originality in the second sentence.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
 s02-P75WM,I looked at the first part and guessed the rest.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
 s02-P75DA,No marked detail or source appears in the turn.,,,AJ,Use error AJ when this response shows the stated gap. Check support separately.
 s02-P75DB,The assigned evidence finder skips the lookup.,,,AA,Use error AA when this response shows the stated gap. Check support separately.
@@ -537,7 +534,7 @@ s03-X85b,He used to play sports.,,,B,Use error B when this is the pattern in the
 s03-X85c,He had earned letters and won championships.,,,B,Use error B when this is the pattern in the response.
 s03-X85d,His move to California was still ahead.,,,E,Use error E when this is the pattern in the response.
 s03-X86,Baseball.,,,B,Use error B when this is the pattern in the response.
-s03-X86a,The Monarchs traveled while Rachel remains in California.,,,F,Use error F when this is the pattern in the response.
+s03-X86a,The Monarchs traveled while Rachel completes her degree.,,,F,Use error F when this is the pattern in the response.
 s03-X87,Muchnick hired Robinson.,,,C,Use error C when this is the pattern in the response.
 s03-X89,Baseball practice.,,,B,Use error B when this is the pattern in the response.
 s03-X89a,Winning proved they already knew one another.,,,C,Use error C when this is the pattern in the response.
@@ -564,8 +561,8 @@ s03-X98b,Both explain how the error names the club.,,,I,Use error I when this is
 s03-X99,Jobs and baseball.,,,J,Use error J when this is the pattern in the response.
 s03-X99a,Seven teams admitted four hundred players.,,,G,Use error G when this is the pattern in the response.
 s03-X100,Every club benefited.,,,C,Use error C when this is the pattern in the response.
-s03-X100a,When the game ended readers still had questions.,,,AJ,Use error AJ when this is the pattern in the response.
-s03-X100b,We read Looking Back at 1947.,,,AK,Use error AK when this is the pattern in the response.
+s03-X100a,When Brooklyn changed its hiring Robinson made the first out with a teammate.,,,AJ,Use error AJ when this is the pattern in the response.
+s03-X100b,Looking Back at 1947,,,AK,Use error AK when this is the pattern in the response.
 s03-X102,There were athletes.,,,K,Use error K when this is the pattern in the response.
 s03-X102a,"The biography, the timeline, and the explainer.",,,O,Use error O when this is the pattern in the response.
 s03-X103,Me too.,,,AC,Use error AC when this is the pattern in the response.
@@ -586,10 +583,10 @@ s03-A88B1,This is about baseball.,,,B,Use error B when this is the pattern in th
 s03-A88B2,It is also about teams.,,,B,Use error B when this is the pattern in the response.
 s03-A88B3,The passage is about a sport.,,,B,Use error B when this is the pattern in the response.
 s03-A88C,Brooklyn's hire immediately changed every team.,,,C,Use error C when this is the pattern in the response.
-s03-A88E1,They will practice yesterday.,,,E,Use error E when this is the pattern in the response.
-s03-A88E2,They were ready tomorrow.,,,E,Use error E when this is the pattern in the response.
-s03-A88E3,They played tomorrow.,,,E,Use error E when this is the pattern in the response.
-s03-A88F,The coach rolls out the equipment.,,,F,Use error F when this is the pattern in the response.
+s03-A88E1,The organizer will arrange a field.,,,E,Use error E when this is the pattern in the response.
+s03-A88E2,They had a place to stay tomorrow.,,,E,Use error E when this is the pattern in the response.
+s03-A88E3,Someone told them tomorrow.,,,E,Use error E when this is the pattern in the response.
+s03-A88F,The teams reached the field and someone tells the spectators where to go.,,,F,Use error F when this is the pattern in the response.
 s03-A95B,Robinson and Joe Louis were there.,,,D,Use error D when this is the pattern in the response.
 s03-A95A,Robinson's fame made him an officer.,,,C,Use error C when this is the pattern in the response.
 s03-A95C,Two officers decided nine charges.,,,G,Use error G when this is the pattern in the response.
@@ -649,7 +646,7 @@ s03-A122H,Names baseball without stating a main idea.,,,B,Use error B when this 
 s03-A122I,Attributes the outcome to fame alone.,,,C,Use error C when this is the pattern in the response.
 s03-A122J,Lists unrelated names without an explanation.,,,D,Use error D when this is the pattern in the response.
 s03-A122K,Insists that barrier always means a fence.,,,Y,Use error Y when this is the pattern in the response.
-s03-A122L1,The word means a school kept its records separate.,,,Y,Use error Y when this is the pattern in the response.
+s03-A122L1,Prospective spectators are already sitting at the game.,,,Y,Use error Y when this is the pattern in the response.
 s03-A122L2,Inter means after.,,,AL,Use error AL when this is the pattern in the response.
 s03-A122M,Keeps an approximate reading despite the printed letters.,,,Z,Use error Z when this is the pattern in the response.
 s03-A122N1,Offers only a topic label.,,,D,Use error D when this is the pattern in the response.
@@ -678,9 +675,9 @@ s03-A122Z,Joins a subject to a nonparallel sentence element.,,,AI,Use error AI w
 s03-A122AA,Leaves out the comma after the opening clause.,,,AJ,Use error AJ when this is the pattern in the response.
 s03-A122AB,Leaves the work title unmarked.,,,AK,Use error AK when this is the pattern in the response.
 s03-A122AC,Uses a term or connector that contradicts its context.,,,Y,Use error Y when this is the pattern in the response.
-s03-P94W1,Within only one school.,,,Y,Use error Y when this is the pattern in the response.
-s03-P94W2,They kept separate records.,,,Y,Use error Y when this is the pattern in the response.
-s03-P94W3,Inter means after.,,,AL,Use error AL when this is the pattern in the response.
+s03-P94W1,Already sitting at the game.,,,Y,Use error Y when this is the pattern in the response.
+s03-P94W2,"“two teams, a field, a date, and a time”",,,Y,Use error Y when this is the pattern in the response.
+s03-P94W3,"Spect means speak, so they are talking.",,,AL,Use error AL when this is the pattern in the response.
 s03-P90I1,Drops or substitutes a syllable.,,,Z,Use error Z when this is the pattern in the response.
 s03-P90C1,Guesses from meaning and leaves out a printed syllable.,,,Z,Use error Z when this is the pattern in the response.
 s03-P90S1,Writes only the shorter familiar base.,,,Z,Use error Z when this is the pattern in the response.
@@ -698,7 +695,7 @@ s03-P105I1,credible,,,Z,Reduces the longer word to a familiar form.
 s03-P87E,A plausible line that the source does not contain.,,,A,Use error A when this is the pattern in the response.
 s03-P93D,A copied detail with no connection to the partner's idea.,,,Q,Use error Q when this is the pattern in the response.
 s03-P94R,Several names with no relationship stated.,,,D,Use error D when this is the pattern in the response.
-s03-P94D,Dict means write quietly.,,,AL,Use error AL when this is the pattern in the response.
+s03-P94D,"Dict means write, so Rickey could not write to the manager.",,,AL,Use error AL when this is the pattern in the response.
 s03-P98R,It belongs there because both sentences use the same word.,,,I,Use error I when this is the pattern in the response.
 s03-P100V1,It always means a physical fence.,,,Y,Use error Y when this is the pattern in the response.
 s03-P100V2,"Doby struck out. However, he made an out.",,,Y,Use error Y when this is the pattern in the response.
@@ -709,10 +706,9 @@ s03-X87,Three men and bats.,,,D,Alternate forecast from the section plan.
 s03-X93,Robinson taught them to pitch.,,,C,Alternate forecast from the section plan.
 s03-X106,Here are some games.,,,K,Alternate forecast from the section plan.
 s03-X107,He adapted because he was adaptable.,,,L,Alternate forecast from the section plan.
-s03-X109,Although the plaque honored Jackie it did not supply a managerial job.,,,AJ,Alternate forecast from the section plan.
-s03-A88E4,The action will happen later.,,,E,Use error E when this is the pattern in the response.
-s03-A88E5,Readiness is still in the future.,,,E,Use error E when this is the pattern in the response.
-s03-A88E6,The team already played.,,,E,Use error E when this is the pattern in the response.
+s03-A88E4,Arranged shows the action will happen later.,,,E,Use error E when this is the pattern in the response.
+s03-A88E5,A place to stay. Have shows it is still in the future.,,,E,Use error E when this is the pattern in the response.
+s03-A88E6,Where the game will be. Someone already told them.,,,E,Use error E when this is the pattern in the response.
 s03-A95B2,His name was Jackie Robinson.,,,D,Use error D when this is the pattern in the response.
 s03-X109,It ends by naming a favorite sport.,,,N,Alternate forecast from the section plan.
 s03-X91c,The score made the papers print short reports.,,,C,The passage describes different amounts of press coverage without attributing the difference to the score.
@@ -743,7 +739,7 @@ s03-P120S1,lingual,,,Z,The written form omits a sounded prefix.
 s03-P120I2,constructive,,,Z,The reading drops a printed word part.
 s03-P120C2,constructive,,,Z,The reading drops a printed word part.
 s03-P120S2,constructive,,,Z,The written form omits a sounded prefix.
-s03-P120E,I guessed from the sentence.,,,Z,Context is used in place of decoding from the printed word.
+s03-P120E,Affiliated. I guessed from the sentence.,,,Z,Context is used in place of decoding from the printed word.
 s04-X124,Fresh lakes fill 0.007 of a freshwater cell.,,,A,Use the matching unit repair on a fresh example.
 s04-X125,All pale cells count freshwater.,,,A,Use the matching unit repair on a fresh example.
 s04-X125,Low runoff made the western climate hotter.,,,AS,Use the matching unit repair on a fresh example.
@@ -782,10 +778,10 @@ s04-A129A,The damp-soil result proves that barrel lids block leaves.,,,A,Use the
 s04-A129B,Very large.,,,B,Use the matching unit repair on a fresh example.
 s04-A135A,Whispers the report so the listener cannot hear it.,,,C,Use the matching unit repair on a fresh example.
 s04-A135B,"You know, our usual spot.",,,D,Use the matching unit repair on a fresh example.
-s04-A135C,We protect streams ponds and wetlands.,,,E,Use the matching unit repair on a fresh example.
-s04-A135D,No we should not rinse the bucket here.,,,F,Use the matching unit repair on a fresh example.
-s04-A135D,"Yes, Maya we can help.",,,G,Use the matching unit repair on a fresh example.
-s04-A135D,It drains to the pond doesn't it?,,,H,Use the matching unit repair on a fresh example.
+s04-A135C,Freshwater is also in groundwater lakes and rivers.,,,E,Use the matching unit repair on a fresh example.
+s04-A135D,No the farmer was not sure of his supply.,,,F,Use the matching unit repair on a fresh example.
+s04-A135D,"Yes, Maya southern Nevada used less water.",,,G,Use the matching unit repair on a fresh example.
+s04-A135D,Planning was hard wasn’t it?,,,H,Use the matching unit repair on a fresh example.
 s04-A140A,"There is a pail, a ruler and a tube.",,,I,Use the matching unit repair on a fresh example.
 s04-A140B,She washed the ruler and lowered it.,,,J,Use the matching unit repair on a fresh example.
 s04-A140C,Water is the theme.,,,K,Use the matching unit repair on a fresh example.
@@ -793,7 +789,7 @@ s04-A140C,Leena solved the problem in the best story ever.,,,L,Use the matching 
 s04-A140D,The empty tube proves it never rained.,,,AQ,Use the matching unit repair on a fresh example.
 s04-A141A,There are marks and a sky.,,,I,Use the matching unit repair on a fresh example.
 s04-A141B,The culvert is drinking.,,,M,Use the matching unit repair on a fresh example.
-s04-A141C,The leaves are being shredded.,,,N,Use the matching unit repair on a fresh example.
+s04-A141C,The speaker makes a deposit.,,,N,Use the matching unit repair on a fresh example.
 s04-A141D,I read every word but cannot explain it.,,,O,Use the matching unit repair on a fresh example.
 s04-A141E,Keeps substituting a different word.,,,P,Use the matching unit repair on a fresh example.
 s04-A141E,Reads straight through every meaningful pause.,,,Q,Use the matching unit repair on a fresh example.
@@ -818,7 +814,7 @@ s04-A151C,The paragraph lists statements without linking them.,,,AC,Use the matc
 s04-A151D,The last sentence switches to a new action.,,,AD,Use the matching unit repair on a fresh example.
 s04-A151E,I changed only the title font.,,,AF,Use the matching unit repair on a fresh example.
 s04-A151F,There is a handwritten revision but no digital file.,,,AG,Use the matching unit repair on a fresh example.
-s04-A151G,Leaves evidense after guessing.,,,AH,Use the matching unit repair on a fresh example.
+s04-A151G,Leaves athority after guessing.,,,AH,Use the matching unit repair on a fresh example.
 s04-A152A,Lists unrelated facts without an explanatory focus.,,,AI,Use the matching unit repair on a fresh example.
 s04-A152B,Water is nice and important.,,,AJ,Use the matching unit repair on a fresh example.
 s04-A152C,Supply and Protection are two isolated lists.,,,AK,Use the matching unit repair on a fresh example.
@@ -833,7 +829,7 @@ s04-A153B,Hands in only a paper copy.,,,AG,Use the matching unit repair on a fre
 s04-A153C,Both narrators know what everyone thinks.,,,S,Use the matching unit repair on a fresh example.
 s04-A153D,One has letters and one has seeds.,,,T,Use the matching unit repair on a fresh example.
 s04-A153E,Rey refuses to shelter the seedlings.,,,AR,Use the matching unit repair on a fresh example.
-s04-A153F,The park’s decision made truck deliveries too expensive and too slow.,,,AS,Use the matching unit repair on a fresh example.
+s04-A153F,"Because the park ruled out trucks first, trucks became too costly and too slow.",,,AS,Use the matching unit repair on a fresh example.
 s04-A156A,The key fact is whispered and cannot be heard.,,,C,Use the matching unit repair on a fresh example.
 s04-A156B,The balloons are there to look cheerful.,,,AP,Use the matching unit repair on a fresh example.
 s04-A156C,"It is our usual spot, you know.",,,D,Use the matching unit repair on a fresh example.
@@ -853,3 +849,577 @@ s04-X154,My poster has stars.,,,AP,Names decoration without explaining the diagr
 s04-X155,The grid counts the projects.,,,A,Uses global water storage graphics as project evidence.
 s04-X155B,Visitors already know what infrastructure means.,,,D,Leaves audience-specific language unexplained.
 s04-P156-1,"The federal account, the city account and the park notice.",,,V,Gives titles without an integrated explanation.
+s01-X2c,She knows the apartment will be permanent.,,,B,An inference is unwarranted by the text.
+s01-X10b,The crew had a rule against drinking.,,,B,An inference is unwarranted by the text.
+s01-X1S1,"baske, pilot",,,BB,A misspelling remains after reference checking.
+s01-X1S2,"be / long / ings, places where a person fits in.",,,I,Uses belong as fit in and skips the list of what a person has.
+s01-X2S1,"lemo, wagon",,,BB,A misspelling remains after reference checking.
+s01-X2S2,"veg / e / ta / ble, a kind of farm animal.",,,I,Takes only farm from the sentence and misses what this farm grows.
+s01-X3S1,"penci, music",,,BB,A misspelling remains after reference checking.
+s01-X3S2,"man / ger, a person in charge.",,,AQ,Skips the weak middle beat.
+s01-X4S1,"ribbo, window",,,BB,A misspelling remains after reference checking.
+s01-X4S2,"break / a / ble, already in pieces.",,,J,Reads -able as finished. It means can be broken.
+s01-X5S1,"speake, silent",,,BB,A misspelling remains after reference checking.
+s01-X5S2,"mat / tress / es, small rugs for a floor.",,,I,Stops at mat and does not check the whole word in the moving scene.
+s01-X6S1,"decoratio, helicopter",,,BB,A misspelling remains after reference checking.
+s01-X6S2,"mem / ber / ship, a boat for a group.",,,J,Reads -ship as a boat. Here it means the state of being a member.
+s01-X7S1,"caterpilla, education",,,BB,A misspelling remains after reference checking.
+s01-X7S2,"neigh / bor / hoods, people who live next door.",,,I,"Names the people, but Maren and Tal add places to a city."
+s01-X8S1,"elevato, operator",,,BB,A misspelling remains after reference checking.
+s01-X8S2,"au / to / mat / i / cal / ly, run by a machine.",,,K,Picks the machine sense. Pilar does the checking herself.
+s01-X10S1,"watermelo, discovery",,,BB,A misspelling remains after reference checking.
+s01-X10S2,"im / me / di / ate / ly, after a long wait.",,,I,Uses Maren’s waiting as the meaning of how he might say yes.
+s01-X11S1,"unit, dignity",,,BB,A misspelling remains after reference checking.
+s01-X11S2,"pro / pos / al, a rule everyone must follow.",,,I,"The shelf idea still needs a decision, so it is not yet a rule."
+s01-X13S1,"abilit, quality",,,BB,A misspelling remains after reference checking.
+s01-X13S2,"sug / ges / tion, a final order.",,,I,The form is only going to the next meeting.
+s01-X14S1,"dignit, humidity",,,BB,A misspelling remains after reference checking.
+s01-X14S2,"re / spon / si / ble, able to answer a phone.",,,J,Uses answer from the root but not the job in the sentence.
+s01-X15S1,"qualit, purity",,,BB,A misspelling remains after reference checking.
+s01-X15S2,"cor / rec / tions, the hours people worked.",,,I,"Names what is on the sheet, not the changes made to it."
+s01-X16S1,"politicia, comedian",,,BB,A misspelling remains after reference checking.
+s01-X16S2,"re / frig / a / tor, a cold box for food.",,,AQ,Drops the weak er beat.
+s01-X17S1,"musicia, guardian",,,BB,A misspelling remains after reference checking.
+s01-X17S2,"meas / ure / ment, a kind of ruler.",,,I,Names a tool. Jo’s dad is talking about checking a size again.
+s01-X18S1,"clinicia, magician",,,BB,A misspelling remains after reference checking.
+s01-X18S2,"re / gard / less, only if they lived there long.",,,J,Misses -less. The length of time makes no difference.
+s01-X19S1,"libraria, politician",,,BB,A misspelling remains after reference checking.
+s01-X19S2,"con / ver / sa / tion, a loud guess.",,,I,Takes one part of the talk for the whole word.
+s01-X20S1,"musicia, unity",,,BB,A misspelling remains after reference checking.
+s01-X20S2,"tem / po / rar / i / ly, for good.",,,I,A stone moved into place for a test does not hold a door for good.
+s01-X21S1,"initia, material",,,BB,A misspelling remains after reference checking.
+s01-X21S2,"rea / son / a / ble, easy to count.",,,I,"Uses the numbers in the scene, not the sense of the answers."
+s01-X23S1,"partia, facial",,,BB,A misspelling remains after reference checking.
+s01-X23S2,"trans / par / ent, piled up high.",,,I,"Pictures the shreds in the bowl and skips trans-, through."
+s01-X24S1,"socia, residential",,,BB,A misspelling remains after reference checking.
+s01-X24S2,"res / er / va / tion, something left over.",,,K,Thinks of saving food. The form saves shelf space.
+s01-X25S1,"socia, initial",,,BB,A misspelling remains after reference checking.
+s01-X25S2,"vol / un / teered, was ordered to stay.",,,I,The words “he himself” show that Ed offered.
+s01-X26S1,"impurit, insecurity",,,BB,A misspelling remains after reference checking.
+s01-X26S2,"un / fold / ing, folding one more time.",,,J,Reads un- as again. It turns the action around.
+s01-X27S1,"inequalit, inability",,,BB,A misspelling remains after reference checking.
+s01-X27S2,"dif / fer / ent / ly, in the same words again.",,,I,Misses that Maren changes what she had planned to ask.
+s01-X29S1,"unofficia, inactivity",,,BB,A misspelling remains after reference checking.
+s01-X29S2,"un / wrapped, covered it with a towel.",,,J,"Drops the job of un-, which reverses wrap."
+s01-X30S1,"inequalit, unofficial",,,BB,A misspelling remains after reference checking.
+s01-X30S2,"un / der / side, the inside.",,,I,"The part that lay on the ground is outside, at the bottom."
+s01-X31S1,"verdic, diction",,,BB,A misspelling remains after reference checking.
+s01-X31S2,"in / tro / duced, asked him to leave.",,,I,"Skips the name Amos, which shows what Mom told them."
+s01-X32S1,"predic, dictionary",,,BB,A misspelling remains after reference checking.
+s01-X32S2,"be / fore / hand, held in front of you.",,,J,Reads hand as a body part and misses the time of the meeting.
+s01-X34S1,"verdic, dictation",,,BB,A misspelling remains after reference checking.
+s01-X34S2,"ex / cla / ma / tion, a question.",,,K,Mixes up two end marks.
+s01-X35S1,"dictat, contradict",,,BB,A misspelling remains after reference checking.
+s01-X35S2,"em / bar / rassed, proud of the drawing.",,,I,Skips that Tal drew the wet line by mistake.
+s01-X36S1,"prospec, suspect",,,BB,A misspelling remains after reference checking.
+s01-X36S2,"rec / og / nized, drew it again.",,,J,"Uses again from re- but not know, the main idea of the word."
+s01-X37S1,"expec, inspection",,,BB,A misspelling remains after reference checking.
+s01-X37S2,"o / ver / heard, did not listen.",,,J,Mixes this up with overlooked.
+s01-P1-open1,bicycle,,,BF,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P1-open2,equal in honor and rights,,,A,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P1-open3,bers,,,x,"Marks the second syllable, not the first."
+s01-P2-open1,shelter,,,BF,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P2-open2,The pipes rattled the sound came in threes.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P3-open1,Minnesota,,,BF,Names the state they move to. Leon names the one they live in now.
+s01-P3-open2,After furniture,,,AP,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P4-open1,Leon drew a knob he drew more.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P4-open2,The one-word label is the message.,,,E,Takes the topic label for the whole message.
+s01-P5-open1,Purple: the le,,,BF,"Names the door he pictured, not what the wood gave him."
+s01-P5-open2,the club,,,I,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P6-open1,rack,,,x,Finds a small word that is not the base.
+s01-P6-open2,The line matches throughout.,,,A,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P7-open1,Noor picked one root Leon put the others in the bowl.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P7-open2,Both details under pay.,,,D,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P8-open1,sing,,,x,Takes a letter from the base into the ending.
+s01-P8-open2,A third person,,,B,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P10-open1,A bare article number.,,,L,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P10-open2,new,,,x,"Marks the base, not the prefix."
+s01-P11-open1,The l alone,,,x,Marks a consonant.
+s01-P11-open2,After Nia.,,,x,Cuts the first subject from its verb.
+s01-P13-open2,Copies a title only.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P13-open1,Only age.,,,x,"Marks the ending, not the part from store."
+s01-P14-open1,Maren looked for glue she found a screwdriver.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P14-open2,Only the crayon.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P15-open2,Only the word pilot.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P15-open1,Only ss.,,,x,"Marks two letters, not the whole suffix."
+s01-P16-open1,The final beat.,,,x,Moves the stress to the end.
+s01-P16-open2,It names a reaction.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P17-open1,Maren measured only the car.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P17-open2,A model of a hall.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P18-open1,The first o only.,,,x,"Marks one vowel, not the ending."
+s01-P18-open2,A comma after Ed.,,,AY,Cuts the opening clause apart.
+s01-P19-open1,Maren turns the handle and watched.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P19-open2,Marks only set of crates.,,,x,"Marks the object, not the time words."
+s01-P20-open1,The d and i at the start.,,,x,Marks letters that do not make the sound.
+s01-P20-open2,Points first to the new version.,,,x,Puts the change before the comment that led to it.
+s01-P21-open1,Only r.,,,x,Marks one letter of the ending.
+s01-P21-open2,Darken the letters.,,,Q,"Changes how it looks, not what it tells."
+s01-P13-talk1,The wheels.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P13-talk2,To decorate the map.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P14-talk1,The handle gets longer.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P14-talk2,The school needs a new teacher.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P15-talk1,Eat and drink.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P15-talk2,The subject of the picture.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P16-talk1,The roof color is the only problem.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P16-talk2,It tells us about the bag of peppers.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P17-talk1,Tomatoes.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P17-talk2,The repair.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P18-talk1,Imani sits at the door.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P18-talk2,A table by the classroom door.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P19-talk1,Rey.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P19-talk2,Maren alone decides.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P20-talk1,Only the committee’s ideas.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P20-talk2,Only those present matter.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P21-talk1,The cart beside the door in Beets.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P21-talk2,Only the chapter numbers.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
+s01-P23-cue1,Only l.,,,x,Marks one letter of the ending.
+s01-P23-cue2,Both names are written down.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P24-cue1,There were no chairs.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P24-cue2,They are long.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P25-cue1,-ble.,,,x,Leaves a off the suffix.
+s01-P25-cue2,Only the setting.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P26-cue1,re,,,x,Circles the prefix.
+s01-P26-cue2,A word that only highlights one detail.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P27-cue1,Mom was waiting for a call.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P27-cue2,It is all stuff.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P29-cue1,She only wanted a ride.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P29-cue2,They both speak at the table.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P29-cue3,Carrots.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P30-cue1,ar-,,,x,Marks the first letters.
+s01-P30-cue2,The listener knows everything.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P30-cue3,Kira asks when they started.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P31-cue1,The last beat.,,,x,Moves the stress to the ending.
+s01-P31-cue2,At every word equally.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P31-cue3,An interjection.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P31-cue4,"After Kira clears the drain, Amos carries crates.",,,T,"After puts one job second, but the scene has both going on."
+s01-P32-cue1,He pointed before opening his mouth.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P32-cue2,Someone suddenly helps.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P32-cue3,Rey waved.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P34-cue1,He waited until three.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P34-cue2,It is better.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P34-cue3,The truck came before the clearing.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P24-cue3,Maren tightens the nut first.,,,x,Unscored retrieval. Model the missing step.
+s01-P25-cue3,Almost shut.,,,x,Unscored retrieval. Model the missing step.
+s01-P26-cue3,Maren is the dialogue.,,,x,Unscored retrieval. Model the missing step.
+s01-P27-cue3,Quotation marks around both titles.,,,BA,Marks the whole book like a chapter.
+s01-P35-cue1,juris and -tion.,,,x,Marks the first part and skips the final ending.
+s01-P35-cue2,Clear.,,,x,Unscored practice. Check the marked feature and try again.
+s01-P36-cue1,A break inside a name.,,,x,Unscored practice. Check the marked feature and try again.
+s01-P36-cue2,She is waiting for a bus.,,,x,Unscored practice. Check the marked feature and try again.
+s01-P36-cue3,-ul.,,,x,Leaves f off the suffix.
+s01-P37-cue1,Mom asked who counts the time.,,,A,Changes her words and leaves out the marks.
+s01-P37-cue2,Maren went back a page and told her own version.,,,x,Unscored practice. Check the marked feature and try again.
+s02-X42S1,"biographie, biologists",,,AD,Check all letters and spoken parts.
+s02-X42S2,"un·cer·tain, very sure",,,Z,Point back to the sentence and test the meaning there.
+s02-X43S1,"biograph, biology",,,AD,Check all letters and spoken parts.
+s02-X43S2,"in·ter·rupt·ed, joined it together",,,Z,Point back to the sentence and test the meaning there.
+s02-X44S1,"biologica, biodiversity",,,AD,Check all letters and spoken parts.
+s02-X44S2,"o·ver·lap·ping, standing far apart",,,Z,Point back to the sentence and test the meaning there.
+s02-X45S1,"biologis, biographies",,,AD,Check all letters and spoken parts.
+s02-X45S2,"a·vail·a·ble, used up",,,Z,Point back to the sentence and test the meaning there.
+s02-X46S1,"structur, formation",,,AD,Check all letters and spoken parts.
+s02-X46S2,"un·an·swered, solved",,,Z,Point back to the sentence and test the meaning there.
+s02-X47S1,"construc, reform",,,AD,Check all letters and spoken parts.
+s02-X47S2,"sim·pli·fied, made harder",,,Z,Point back to the sentence and test the meaning there.
+s02-X48S1,"constructio, uniform",,,AD,Check all letters and spoken parts.
+s02-X48S2,"meas·ure·ments, guesses",,,Z,Point back to the sentence and test the meaning there.
+s02-X49S1,"instructio, transform",,,AD,Check all letters and spoken parts.
+s02-X49S2,"suit·a·ble, wrong for the job",,,Z,Point back to the sentence and test the meaning there.
+s02-X50S1,"formatio, structure",,,AD,Check all letters and spoken parts.
+s02-X50S2,"ar·ti·fi·cial, grown in nature",,,Z,Point back to the sentence and test the meaning there.
+s02-X51S1,"geographi, geologists",,,AD,Check all letters and spoken parts.
+s02-X51S2,"des·ig·nat·ed, closed to everyone",,,Z,Point back to the sentence and test the meaning there.
+s02-X52S1,"geograph, geological",,,AD,Check all letters and spoken parts.
+s02-X52S2,"im·me·di·ate, far in the future",,,Z,Point back to the sentence and test the meaning there.
+s02-X53S1,"geologis, geographic",,,AD,Check all letters and spoken parts.
+s02-X53S2,"in·tend·ed, chosen by accident",,,Z,Point back to the sentence and test the meaning there.
+s02-X54S1,"geolog, geographical",,,AD,Give a practice cue on the missing ending at Recall.
+s02-X54S2,"cor·rect·ed, left with its mistake",,,Z,Point back to the sentence and test the meaning there.
+s02-X55S1,"geologica, geography",,,AD,Check all letters and spoken parts.
+s02-X55S2,"in·tro·duce, say goodbye",,,Z,Point back to the sentence and test the meaning there.
+s02-X56S1,"thermometer, meters",,,AD,Check all letters and spoken parts.
+s02-X56S2,"con·nec·tion, a gap between two things",,,Z,Point back to the sentence and test the meaning there.
+s02-X57S1,"thermomete, kilometers",,,AD,Check all letters and spoken parts.
+s02-X57S2,"re·mem·bered, forgot it",,,Z,Point back to the sentence and test the meaning there.
+s02-X58S1,"mete, kilometer",,,AD,Check all letters and spoken parts.
+s02-X58S2,"op·po·site, the very same",,,Z,Point back to the sentence and test the meaning there.
+s02-X59S1,"centimete, thermal",,,AD,Check all letters and spoken parts.
+s02-X59S2,"van·ished, stayed in view",,,Z,Point back to the sentence and test the meaning there.
+s02-X60S1,"thermosta, kilometer",,,AD,Check all letters and spoken parts.
+s02-X60S2,"cov·ered, open to the sky",,,Z,Point back to the sentence and test the meaning there.
+s02-X61S1,"photographi, predictions",,,AD,Check all letters and spoken parts.
+s02-X61S2,"no·tice·a·ble, easy to miss",,,Z,Point back to the sentence and test the meaning there.
+s02-X62S1,"inspecte, photographer",,,AD,Check all letters and spoken parts.
+s02-X62S2,"em·ploy·ee, a lost visitor",,,Z,Point back to the sentence and test the meaning there.
+s02-X63S1,"transformatio, active",,,AD,Check all letters and spoken parts.
+s02-X63S2,"un·fold·ed, folded it smaller",,,Z,Point back to the sentence and test the meaning there.
+s02-X64S1,"prediction, inspection",,,AD,Check all letters and spoken parts.
+s02-X64S2,"down·hill, up at the top",,,Z,Point back to the sentence and test the meaning there.
+s02-X65S1,"musicia, inspect",,,AD,Check every syllable and the letters that represent it.
+s02-X65S2,"pro·duced, stopped",,,Z,Point back to the sentence and test the meaning there.
+s02-X68S1,"telescop, paragraph",,,AD,Check every syllable and the letters that represent it.
+s02-X68S2,"sep·a·rate·ly, all mixed together",,,Z,Point back to the sentence and test the meaning there.
+s02-X69S1,"telephon, graph",,,AD,Check every syllable and the letters that represent it.
+s02-X69S2,"de·cid·ed, not chosen yet",,,Z,Point back to the sentence and test the meaning there.
+s02-X70S1,"telephon, photocopy",,,AD,Check every syllable and the letters that represent it.
+s02-X70S2,"gleam·ing, dull and dark",,,Z,Point back to the sentence and test the meaning there.
+s02-X71S1,"socia, unity",,,AD,Check every syllable and the letters that represent it.
+s02-X71S2,"un·der·neath, on top",,,Z,Point back to the sentence and test the meaning there.
+s02-X73S1,"musicia, partial",,,AD,Check every syllable and the letters that represent it.
+s02-X73S2,"door·way, the middle of a road",,,Z,Point back to the sentence and test the meaning there.
+s02-X74S1,"realit, magician",,,AD,Check every syllable and the letters that represent it.
+s02-X74S2,"for·got·ten, kept in mind",,,Z,Point back to the sentence and test the meaning there.
+s02-X75S1,"officia, security",,,AD,Check every syllable and the letters that represent it.
+s02-X75S2,"con·firmed, only guessed",,,Z,Point back to the sentence and test the meaning there.
+s02-P42-cue1,action,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P43-cue1,ward,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P44-cue1,turn,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P45-cue1,diversity,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P46-cue1,read,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P47-cue1,ed,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P48-cue1,ways,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P50-cue1,tion,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P51-cue1,climate,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P42-cue2,He saw enough to identify the species.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P43-cue2,They chose the points after labeling the photographs.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P44-cue2,All parts of the forest had the same light.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P45-cue2,Clouds were counted as new leaves.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P46-cue2,Green on the map.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P47-cue2,The arrow shows a change in shade.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P48-cue2,The line of photographs.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P50-cue2,The fruit alone supplies every need.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P51-cue2,A map shows where the forest grows.,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P52-root,short only,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P52-need,It supplies fruit.,,,x,Return to the relevant line and compare the wording.
+s02-P52-note,The forest is beautiful.,,,G,No relevant nesting detail from the named source.
+s02-P53-root,wild only,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P54-root,ward,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P55-root,out only,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P55-name,Isabelita,,,x,Return to the relevant line and compare the wording.
+s02-P56-root,class,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P56-rain,A snake hisses beside the bench.,,,x,Return to the relevant line and compare the wording.
+s02-P57-root,book,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P57-want,At the start of the path.,,,x,Return to the relevant line and compare the wording.
+s02-P57-line,He hates watching. No evidence given.,,,AE,Return to the relevant line and compare the wording.
+s02-P58-root,oculars,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P59-root,small,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P60-root,wood,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P61-root,bench,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P62-root,noon,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P63-root,faint,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P64-root,quiet,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P65-root,"Last syllable, ing.",,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P59-stream,The stream is overhead.,,,x,Unscored. Check the source words and try again.
+s02-P59-light,He has a long time to study them.,,,x,Unscored. Check the source words and try again.
+s02-P61-stripe,She wants to paint the boat gold.,,,x,Unscored. Check the source words and try again.
+s02-P61-breaths,The gate moves as she breathes.,,,x,Unscored. Check the source words and try again.
+s02-P63-light,The wings lift and blue appears.,,,x,Unscored. Check the source words and try again.
+s02-P64-sounds,The version with only clacks.,,,x,Unscored. Check the source words and try again.
+s02-P65-notice,He has a long time to study every color.,,,x,Unscored. Check the source words and try again.
+sC-A81I,Reads communication for miscommunication.,,,A,Track every syllable from the first letter.
+sC-A81S,Reads communication for miscommunication.,,,A,Keep the whole ending when reading the sentence.
+sC-A81M,I guessed from the first letter.,,,A,"Check sound, syllable and meaningful part together."
+sC-A81P,To finish quickly.,,,C,Choose what a listener should understand.
+sC-A81R,Breaks every phrase into single words on both passes.,,,B,Group words around the action.
+sC-A81V,Rushes through both lines without a phrase break on either pass.,,,B,Listen for a complete thought across lines.
+sC-A81U,Iris walks up to the leaf.,,,C,Locate one action in each selection.
+sC-A81C,I picked a word that sounded close.,,,C,Confirm the last sound and check the sentence.
+sC-A82I,Reads classification for reclassification.,,,A,Track every syllable from the first letter.
+sC-A82S,Reads classification for reclassification.,,,A,Keep the whole ending when reading the sentence.
+sC-A82M,I guessed from the first letter.,,,A,"Check sound, syllable and meaningful part together."
+sC-A82P,To finish quickly.,,,C,Choose what a listener should understand.
+sC-A82R,Breaks every phrase into single words on both passes.,,,B,Group words around the action.
+sC-A82V,Rushes through both lines without a phrase break on either pass.,,,B,Listen for a complete thought across lines.
+sC-A82U,They put the drawings in a pile.,,,C,Locate one action in each selection.
+sC-A82C,I picked a word that sounded close.,,,C,Confirm the last sound and check the sentence.
+sC-P83R,The tree disappeared.,,,x,Check the relevant line again.
+sC-P83I,It blocked the sun.,,,x,Check the relevant line again.
+sC-P83M,There was a leaf and a post.,,,x,Check the relevant line again.
+sC-P83L,The bright leaf always marks the spot.,,,x,Check the relevant line again.
+sC-P83T,Both are maps.,,,x,Check the relevant line again.
+sC-P83W,"In a different forest, because the light changed.",,,x,Check the relevant line again.
+sC-X83,Yes. “One reader put a finger beside the two dates on the right.”,,,D,Distinguish who pointed from who made the drawings.
+s03-X84S1,"inspec, ability",,,Z,Check each part against the spoken form.
+s03-X84S2,Housekeeper means someone who owns a house.,,,AL,Use the whole word to test the proposed meaning.
+s03-X85S1,"predictio, equality",,,Z,Check each part against the spoken form.
+s03-X85S2,Possibilities means things that can never happen.,,,AL,Use the whole word to test the proposed meaning.
+s03-X86S1,"submi, mission",,,Z,Check each part against the spoken form.
+s03-X86S2,Applicant means the person who gives out places.,,,AL,Use the whole word to test the proposed meaning.
+s03-X87S1,"permi, transmit",,,Z,Check each part against the spoken form.
+s03-X87S2,Sportswriter means a player who signs a team’s list.,,,AL,Use the whole word to test the proposed meaning.
+s03-X89S1,"submi, admission",,,Z,Check each part against the spoken form.
+s03-X89S2,Unspoken means said again.,,,AL,Use the whole word to test the proposed meaning.
+s03-X90S1,"missio, submission",,,Z,Check each part against the spoken form.
+s03-X90S2,Uncertainty means being completely sure.,,,AL,Use the whole word to test the proposed meaning.
+s03-X91S1,"transfor, interrupt",,,Z,Check each part against the spoken form.
+s03-X91S2,Unaware means very careful.,,,AL,Use the whole word to test the proposed meaning.
+s03-X92S1,"interac, transport",,,Z,Check each part against the spoken form.
+s03-X92S2,Confrontation means standing at the front of a line.,,,AL,Use the whole word to test the proposed meaning.
+s03-X93S1,"interstat, interview",,,Z,Check each part against the spoken form.
+s03-X93S2,Journalists means people who take journeys.,,,AL,Use the whole word to test the proposed meaning.
+s03-X94S1,"internationa, translate",,,Z,Check each part against the spoken form.
+s03-X94S2,Indefinitely means until a set date.,,,AL,Use the whole word to test the proposed meaning.
+s03-X96S1,"credite, incredibly",,,Z,Check each part against the spoken form.
+s03-X96S2,Placement means first place in a contest.,,,AL,Use the whole word to test the proposed meaning.
+s03-X97S1,"creditin, discredit",,,Z,Check each part against the spoken form.
+s03-X97S2,Observers means people who serve food.,,,AL,Use the whole word to test the proposed meaning.
+s03-X98S1,"incredibl, crediting",,,Z,Check each part against the spoken form.
+s03-X98S2,Congressional means praising a winner.,,,AL,Use the whole word to test the proposed meaning.
+s03-X99S1,"discredi, crediting",,,Z,Check each part against the spoken form.
+s03-X99S2,Incorrectly means in the right way.,,,AL,Use the whole word to test the proposed meaning.
+s03-X100S1,"incredibl, discredit",,,Z,Check each part against the spoken form.
+s03-X100S2,Precisely means before anything happens.,,,AL,Use the whole word to test the proposed meaning.
+s03-X102S1,"assistanc, massive",,,Z,Check each part against the spoken form.
+s03-X102S2,Extraordinary means extra plain.,,,AL,Use the whole word to test the proposed meaning.
+s03-X103S1,"creativ, active",,,Z,Check each part against the spoken form.
+s03-X103S2,"Disturbance means a calm, quiet time.",,,AL,Use the whole word to test the proposed meaning.
+s03-X104S1,"attendanc, creative",,,Z,Check each part against the spoken form.
+s03-X104S2,Hostility means a warm welcome for guests.,,,AL,Use the whole word to test the proposed meaning.
+s03-X105S1,"activ, effective",,,Z,Check each part against the spoken form.
+s03-X105S2,Recognition means doing a job a second time.,,,AL,Use the whole word to test the proposed meaning.
+s03-X106S1,"competitiv, competitor",,,Z,Check each part against the spoken form.
+s03-X106S2,Promotion means a move down to a lower rank.,,,AL,Use the whole word to test the proposed meaning.
+s03-X107S1,"repetitio, repeated",,,Z,Check each part against the spoken form.
+s03-X107S2,Managerial means made by the crowd.,,,AL,Use the whole word to test the proposed meaning.
+s03-X109S1,"competitio, competitive",,,Z,Check each part against the spoken form.
+s03-X109S2,Preparedness means fixing something that broke.,,,AL,Use the whole word to test the proposed meaning.
+s03-X111S1,"multist, multiday",,,Z,Reblend a missing part.
+s03-X111S2,Opposing means playing on the same side.,,,AL,Check each part against the whole meaning.
+s03-X112S1,"multicolor, multistory",,,Z,Reblend a missing part.
+s03-X112S2,Disregarded means looked at with care.,,,AL,Check each part against the whole meaning.
+s03-X113S1,"multigra, multiyear",,,Z,Reblend a missing part.
+s03-X113S2,Coordination means each runner acting alone.,,,AL,Check each part against the whole meaning.
+s03-X114S1,"multista, multipage",,,Z,Reblend a missing part.
+s03-X114S2,Responsibilities means answers to a quiz.,,,AL,Check each part against the whole meaning.
+s03-X115S1,"multirou, multiseason",,,Z,Reblend a missing part.
+s03-X115S2,Participation means splitting something into parts.,,,AL,Check each part against the whole meaning.
+s03-X119S1,"adaptati, explanation",,,Z,Reblend a missing part.
+s03-X119S2,Substantial means under the ground.,,,AL,Check each part against the whole meaning.
+s03-X120S1,"collecti, invention",,,Z,Reblend a missing part.
+s03-X120S2,Objection means a thing you can hold.,,,AL,Check each part against the whole meaning.
+s03-X112a,"He chose his name. People ate inside. Wilma Rudolph: A Public Choice, line 100.",,,M,Two facts without a link explaining the difference in participation.
+s03-P86V,First. Sought and deny.,,,F,The second verb changes time within the completed event.
+s03-P86V,Third. Officials gave him a place.,,,C,Reread the second sentence of line 118 for what officials decided.
+s03-P84-cue1,He won the World Series.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P84-cue2,"players, with play marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P85-cue1,Race and job go with performance.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P85-cue2,"biography, with graph marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P86-cue1,Leaving college.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P86-cue2,"dignity, with dig marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P87-cue1,A refusal gave him a place on the post team.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P87-cue2,"admitting, with ad marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P89-cue1,A team leader.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P89-cue2,"commitment, with ment marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P90-cue1,His batting results that season.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P90-cue2,"prospect, with pro marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P91-cue1,"1946, his first game for Brooklyn.",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P91-cue2,"authority, with au marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P92-cue1,The game took place in 2026.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P92-cue2,"transfer, with fer marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P93-cue1,He won the World Series that year.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P93-cue2,sco and rebook,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P94-cue1,The word season.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P94-cue2,"permitted, with per marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P96-focus,A newspaper headline.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P97-focus,Everyone who protested.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P98-focus,Who else speaks.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P99-focus,Smith wrote a report.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P100-focus,After Boston.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P102-focus,The season began on April 15.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P103-focus,The attendance estimate varied.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P106-focus,The hearing transcript.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
+s03-P96-cue1,The game took place in 2026.,,,x,Unscored board practice. Give immediate feedback.
+s03-P96-cue2,"dictate, with ate marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P97-cue1,Opinions.,,,x,Unscored board practice. Give immediate feedback.
+s03-P97-cue2,"credit, with it boxed",,,x,Unscored board practice. Give immediate feedback.
+s03-P98-cue1,Everyone believed the same thing.,,,x,Unscored board practice. Give immediate feedback.
+s03-P98-cue2,"credit, with edit boxed",,,x,Unscored board practice. Give immediate feedback.
+s03-P99-cue1,Stanky doubled.,,,x,Unscored board practice. Give immediate feedback.
+s03-P99-cue2,"discrimination, with tion marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P100-cue1,Brooklyn led,,,x,Unscored board practice. Give immediate feedback.
+s03-P100-cue2,"international, with nation marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P102-cue1,The hearing account.,,,x,Unscored board practice. Give immediate feedback.
+s03-P102-cue2,"appearance, with ap marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P103-cue1,Stanky played baseball.,,,x,Unscored board practice. Give immediate feedback.
+s03-P103-cue2,"attendance, with ten boxed",,,x,Unscored board practice. Give immediate feedback.
+s03-P104-cue1,I agree.,,,x,Unscored board practice. Give immediate feedback.
+s03-P104-cue2,"guidance, with guid boxed",,,x,Unscored board practice. Give immediate feedback.
+s03-P105-cue1,“a great jump at college”,,,x,Unscored board practice. Give immediate feedback.
+s03-P105-cue2,"defensive, with de marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P106-cue1,Everyone already knows this.,,,x,Unscored board practice. Give immediate feedback.
+s03-P106-cue2,"compete, with the o marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P107-1,All the books.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P109-1,Whether.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P109-2,Everywhere.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P111-1,Only the final score.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P111-2,Pitching every ball.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P111-3,The wall tells him who won.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P112-1,Throw the ball to the infield.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P112-2,The runner always has to go to third.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P113-1,"Three Athletes Who Led Change, without a line.",,,x,Unscored rehearsal. Give immediate feedback.
+s03-P114-1,Both Smith and writing about integration.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P114-2,It is interesting.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P115-1,Did.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P115-2,Another title.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P107-4,A photograph of the witness.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P107-5,Montreal promoted him long after the game.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P109-4,He always worked alone.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P109-5,Robinson walked before Stanky came up.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P111-5,"biography, with only the y marked",,,x,Unscored rehearsal. Give immediate feedback.
+s03-P112-4,The batter.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P112-5,The second join makes it the actor.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P113-4,The runner stands still.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P113-5,"unfamiliar, marked after unfa",,,x,Unscored rehearsal. Give immediate feedback.
+s03-P114-4,Two batters.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P114-5,Rudolph ran all four parts of the relay.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P115-4,First base.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P115-5,"teammate, with the final e marked",,,x,Unscored rehearsal. Give immediate feedback.
+s04-X124a,geoligist and instruction,,,AH,Return one cue on a different word.
+s04-X124b,"per·ma·nent, melting every spring",,,AL,Go back to the line and test the meaning there.
+s04-X125a,structur and geology,,,AH,Return one cue on a different word.
+s04-X125b,"es·ti·mate, an exact count",,,AL,Go back to the line and test the meaning there.
+s04-X126a,hidration and hydraulic,,,AH,Return one cue on a different word.
+s04-X126b,"es·tab·lish·ed, taken away",,,AL,Go back to the line and test the meaning there.
+s04-X127a,aquedukt and hydropower,,,AH,Return one cue on a different word.
+s04-X127b,"pro·duct·ive, too dry to grow crops",,,AL,Go back to the line and test the meaning there.
+s04-X128a,hidrant and aquatics,,,AH,Return one cue on a different word.
+s04-X128b,"re·cov·er·ed, lost for good",,,AL,Go back to the line and test the meaning there.
+s04-X130a,hydraton and hydropower,,,AH,Return one cue on a different word.
+s04-X130b,"gov·ern·ment·s, companies that sell water",,,AL,Go back to the line and test the meaning there.
+s04-X131a,divishun and action,,,AH,Return one cue on a different word.
+s04-X131b,"wat·er·way, a road beside a parking lot",,,AL,Go back to the line and test the meaning there.
+s04-X132a,qualaty and official,,,AH,Return one cue on a different word.
+s04-X132b,"re·place, water it more often",,,AL,Go back to the line and test the meaning there.
+s04-X133a,desision and material,,,AH,Return one cue on a different word.
+s04-X133b,"sus·tain, carry away",,,AL,Go back to the line and test the meaning there.
+s04-X134a,condishun and essential,,,AH,Return one cue on a different word.
+s04-X134b,"treat·ment, more salt",,,AL,Go back to the line and test the meaning there.
+s04-X136a,produse and contest,,,AH,Return one cue on a different word.
+s04-X136b,"gen·er·ous, too short",,,N,Go back to the line and test the meaning there.
+s04-X137a,rekord and present,,,AH,Return one cue on a different word.
+s04-X137b,"at·tend·ant, a person waiting for water",,,N,Go back to the line and test the meaning there.
+s04-X138a,permitt and progress,,,AH,Return one cue on a different word.
+s04-X138b,"un·screw·ed, fastened more tightly",,,N,Go back to the line and test the meaning there.
+s04-X139a,projeckt and produce,,,AH,Return one cue on a different word.
+s04-X139b,"dis·ap·pear·ed, came into view",,,N,Go back to the line and test the meaning there.
+s04-X142a,inspektion and formation,,,AH,Return one cue on a different word.
+s04-X142b,"wid·en·ed, became thinner",,,AL,Go back to the line and test the meaning there.
+s04-X143a,biografy and instruction,,,AH,Return one cue on a different word.
+s04-X143b,"cer·tain·ly, maybe later",,,AL,Go back to the line and test the meaning there.
+s04-X145a,soshal and inspect,,,AH,Give a grouping cue and retry on a different word.
+s04-X145b,"re·strict·ions, extra supplies of water",,,AL,Go back to the line and test the meaning there.
+s04-X147a,ventilashion and imagination,,,AH,Compare the last syllable to a familiar spelling and retry on a fresh word.
+s04-X147b,"infra·struct·ure, a storm with heavy rain",,,AL,Go back to the line and test the meaning there.
+s04-X148a,populasion and comparison,,,AH,Give a grouping cue and retry on a different word.
+s04-X148b,"vis·it·ors, workers who fix the pipes",,,AL,Go back to the line and test the meaning there.
+s04-X149a,transportashun and education,,,AH,Give a grouping cue and retry on a different word.
+s04-X149b,"re·quir·ing, letting people choose",,,AL,Go back to the line and test the meaning there.
+s04-X154a,transmision and inspection,,,AH,Give a grouping cue and retry on a different word.
+s04-X154b,"eco·sys·tems, large farms",,,AL,Go back to the line and test the meaning there.
+s04-X155a,desision and official,,,AH,Give a grouping cue and retry on a different word.
+s04-X155b,"vol·un·tar·y, forced on people",,,AL,Go back to the line and test the meaning there.
+s04-P145-2,The table heading.,,,W,Reread the named lines before retrying on the board.
+s04-P147-1,I lifted the board and all the plants got water.,,,x,"Unscored. Underline if and would, then distinguish nearby plants from farther ones. Retry with the condition intact."
+s04-P148-1,The farmer wanted another reservoir.,,,A,Reread the named lines before retrying on the board.
+s04-P149-1,The whole strip was water.,,,B,Reread the named lines before retrying on the board.
+s04-P154-1,Dad called Aunt Jo first.,,,B,Reread the named lines before retrying on the board.
+s04-P155-1,He wants to change the food supply.,,,A,Reread the named lines before retrying on the board.
+sC-A157P,To win a race.,,,C,Choose a purpose tied to this part.
+sC-A157R,Skips several words on both passes.,,,B,Group words around each action.
+sC-A157V,Breaks after each word on both passes.,,,B,Read through to the end of a thought.
+sC-A157U,Both speakers finish drawing.,,,C,Check the actions in each selection.
+sC-A157C,I guessed from the picture.,,,C,Reread the phrase to test the whole word.
+sC-A157I,Reads direction for misdirection.,,,A,Track each syllable in print.
+sC-A157S,Reads direction for misdirection.,,,A,Read through each ending in the sentence.
+sC-A157M,I just used the first sound.,,,A,"Match a sound, blend all beats and check meaningful parts."
+sC-A158P,To win a race.,,,C,Choose a purpose tied to this part.
+sC-A158R,Skips several words on both passes.,,,B,Group words around each action.
+sC-A158V,Breaks after each word on both passes.,,,B,Read through to the end of a thought.
+sC-A158U,Both speakers finish drawing.,,,C,Check the actions in each selection.
+sC-A158C,I guessed from the picture.,,,C,Reread the phrase to test the whole word.
+sC-A158I,Reads arrangement for rearrangement.,,,A,Track each syllable in print.
+sC-A158S,Reads arrangement for rearrangement.,,,A,Read through each ending in the sentence.
+sC-A158M,I just used the first sound.,,,A,"Match a sound, blend all beats and check meaningful parts."
+sC-A158WA,We went home. Some tags.,,,G,Locate the starting trouble before the first choice.
+sC-A158WB,We found the answer quickly.,,,G,Let someone speak and show the next small movement.
+sC-A158WC,Then we looked. Then we looked again.,,,G,Try a link that tells when one action happens in relation to another.
+sC-A158WD,I did a thing.,,,G,Name a movement and what someone senses.
+sC-A158WE,Then we won a race.,,,G,Trace the ending back to a decision.
+sC-P159N,The guide tells us waiting is bad.,,,x,Look for a change in the teller’s own thoughts.
+sC-P159T,They both spot a bird.,,,x,Find the impulse and response in each story.
+sC-P159V,All three worry about wind.,,,x,Name the particular risk each team sees.
+sC-P159R,Clips make the writing true.,,,x,Match a separate reason to each step.
+sC-P159K,Keep good notes.,,,x,Use one action from each source.
+sC-P159W,I stopped at observe.,,,x,Include the last syllable.
+sC-P159M,It must be made.,,,x,Check the consonants and what the stream did.
+sC-X159,The question proves it would happen.,,,H,Separate a question from an observation.
+sC-P160P,The first has more steps so it goes faster.,,,x,Count how many actions get separate sentences.
+sC-P160J,It names a place.,,,x,Find what Tomás wanted the reader to do.
+sC-P160T,The class will make it later.,,,x,Mark which action happened first.
+sC-P160M,Nora will lift a stack.,,,x,Check the next verb.
+sC-P160C,"After, sorting the dry labels Nora carried them to the display table.",,,x,Find the end of the whole opening.
+sC-P160S,photograf,,,x,Check both ends of the word.
+sC-P160K,A reader could see.,,,x,Find where the reader stands and what becomes clear.
+sC-P160B,Only the story uses everyday words.,,,x,Look at phrasing and audience.
+sC-X160,We saw more because the leaf grew.,,,J,Keep the stated cause.
+sC-P160F,By Friday the class made a collection of flowers.,,,x,Check the future deadline and what the class collected.
+sC-P160Y,You could show either a picture nor a caption.,,,x,Pair the joining words and keep both texts in view.
+sC-P160L,I saw the rack table and photograph.,,,x,Separate the named objects.
+sC-P160Q,I read The Caption by the Door.,,,x,Check both sides of a short story title.
+sC-P160R,"No Lee the class found three slips, didn’t it?",,,x,"Check the reply, the name and the tag."
+s02-A80C,The note gives only the dependence and never investigates protection.,,,AB,"Only one aspect is traced. Check the protection evidence in the source the child names, and the federal tags."
+sC-A157RN,The Spare Light has a lantern. The Last Ribbon has a ribbon.,,,x,"The student names an object from each story and leaves out the teller. Ask who is telling, and what that teller can know."
+sC-A157RK,Both stories show that it is dark.,,,x,The student repeats the topic given in the question. Send the student back to one paragraph in each story to find what that story adds.
+sC-A157RT,Always bring a good lantern.,,,x,"The lesson fits one story only, and is about gear. Ask what both children did after things went wrong."
+sC-A157RW,Both children say they are sorry and go home.,,,x,"Only one child says sorry, and no difference is given. Have the student put a finger on the line where each child tells the truth."
+sC-A157RA,They all think the trees will save the farm.,,,x,Only the farmer writes about saving land. Check the idea against each of the three accounts.
+sC-A157RV,Farmer: trees. Scientist: trees. Mia: trees.,,,x,The student gives the shared topic three times. Point to the sentence in each account that begins “For me” or “To me.”
+sC-A157RP,Join the patches: close trees shaded out the grass. Close together: 41 pictures of cassowaries.,,,x,The student found both pieces of evidence and switched them. Read each point aloud with its evidence and ask which one it proves.
+sC-A157RE,It supports it because he is a scientist.,,,x,The student trusts the job title in place of the evidence. Ask what the cameras or the test plot showed.
+sC-A157RC,People planted trees. It was muddy and everyone cheered.,,,x,Every fact comes from one account. Have the student label each fact with the writer it came from.
+sC-A157LC,"“Frogs clicked,” “He lifts it,” and “Easy now, little bit.”",,,x,"The first two tell what happens, and nobody says them. Look for the quotation marks in the story and the names in the scene."
+sC-A157LV,The story is right and the other two have mistakes.,,,x,"The student ranks the ways of speaking. Explain that people in many places say “fixing to,” and ask who is listening each time."
+sC-A157J,It tells where.,,,E,Check the ideas on both sides.
+sC-A157L,It shows a surprise.,,,E,Find the object and its location.
+sC-A157O,It connects the two actions.,,,E,Listen for the reaction.
+sC-A157D,"forgot, tell, will go",,,E,Check the helping verbs against each time.
+sC-A157T,"ties, was, came, found",,,E,"Mark yesterday, now and the possible future."
+sC-A157H,Joss stared at the map and winds a scrap around his thumb. He tells Mr. Okoro it is wrong.,,,E,Keep every verb in the same time.
+sC-A157Y,The teller could either say the lantern had broken nor tell the truth.,,,E,Check both halves of the pair.
+sC-A157A,"Joss tied the ribbon stared at the map, and told Mr. Okoro.",,,F,Find the three things.
+sC-A157B,"When, the lantern blinked out Aunt Delfina asked for the spare.",,,F,Find the whole opening clause.
+sC-A157F,"No Beto, it does not work. Yes we are going back. You can hear me can’t you?",,,F,Mark the pause around each part.
+sC-A157Q,"The scene is At the Trail Gate, with no title mark.",,,F,Mark the whole title so a reader can see where it starts and ends.
+sC-A157Z,cassowarys,,,F,Check both the middle and the ending against the account.
+sC-A157X,I pressed the switch quickly.,,,E,Add something the teller could hear.
+sC-A157W,We won’t cross. And the wide trail.,,,E,Keep both ideas in one whole sentence.
+sC-A157N,They walked.,,,E,"Check that a reader still knows who, what and where."
+sC-A81-quote,Grandpa gave him a rope for the boats.,,,,The student retold the sentence and did not copy it. Point to paragraph 2 and check it word by word.
+sC-A81-infer,"He feels fine, because he “said his day was fine.”",,,,The student took his words as the truth. Read the next sentence in paragraph 4 together.
+sC-A81-compare,Dario’s mother unpacks and sweeps and learns to prune trees.,,,,The student told about one person only. Ask what Dario did with his bag that same night.
+sC-A81-word,"It means broken, because the wind was strong.",,,,The string did not break. Ask what the loops did next and what kind of string lets that happen.
+sC-A81-simile,A truck was driving down the hill.,,,,The student took the comparison as something that happened. Ask what the wind and the truck have in common.
+sC-A81-metaphor,He wants to go sailing at school.,,,,The student saw the boat but not the missing dock. Read the next sentence and ask what drifting looks like at lunch.
+sC-A81-opening,Chapter 1 tells about the plates and the pear trees.,,,,"The details are true, but they do not explain the run inside. Ask what he went in to get."
+sC-A81-turn,"The wind blows, and then it is April and the tree has leaves.",,,,The student named events in order but not how one led to the next. Ask why Inez came to talk to him.
+sC-A81-challenge,He was sad about the move and then he was happy.,,,,The student named feelings but not what he did. Ask for one thing he did in each chapter.
+sC-A81-theme,It is about a boy who ties a tree to a post.,,,,"The student gave the topic, not a lesson. Ask what someone else who moves could learn from Dario."
+sC-A81-summary,Dario saves a tree with a rope. I liked that part best.,,,,The student told one event and an opinion. Ask what was wrong before the storm and what is different after it.
+sC-A82-quote,Flowers are open for one week.,,,,The student took the week from paragraph 2. That week is the wait between two kinds of flower. Reread paragraph 3.
+sC-A82-infer,The rain would be too much water and the seeds would wash away.,,,,The source does not say that. Ask what bees do in heavy rain and how long the flower waits.
+sC-A82-main,Squash bees live in the ground. Many nests are 5 to 10 inches down.,,,,"Both sentences are details about nests. Ask what problem paragraph 2 is about, and then paragraph 3."
+sC-A82-summary,The soil should be 65 degrees. The seeds go less than an inch deep.,,,,The student copied two small facts from the start. Ask what happens in summer and in fall.
+sC-A82-intact,It means empty.,,,,"The student guessed from the field that looks empty. Ask what the deep plow does to nests, and then what happens to them with a tool that does not dig so far."
+sC-A82-generation,It means one baby bee.,,,,"The student counted one bee. Reread the next sentence, which speaks of the young bees, and ask how many that could be."
+sC-A82-structure,Source 1 is about pumpkins and Source 2 is about bees.,,,,The student compared topics. Ask what comes first and next in each source.
+sC-A82-sources,a. 1; b. 1; c. 2,,,,Source 1 never names sunflowers. Ask which source lists plants by month.
+sC-A82-solve,"September, because the pumpkins are done. Source 1.",,,,Sunflowers still bloom in September. Run a finger down each month in the chart and look for an empty one.
+sC-A82-story,He is glad that the tree did not fall over.,,,,The student used a different moment. Ask who says that word first in the story and what she does just before it.
+sC-A82-open,I am going to tell you some facts.,,,,No topic is named yet. Ask what the new farmer should understand by the end.
+sC-A82-group,Bees carry pollen. Plows dig 8 inches. Flowers open in the morning. Nests are in the ground.,,,,"The facts are true but mixed. Mark each one P for helps pumpkins or B for helps bees, and then sort."
+sC-A82-develop,Bees are amazing and farmers should love them.,,,,The student gives praise and no facts. Ask what a bee does during the hours a flower is open.
+sC-A82-link,Bees fly. Flowers open. Plows dig. Pumpkins grow.,,,,"The sentences stand alone. Ask how the first one leads to the next, and add that word."
+sC-A82-words,Bees bring the yellow stuff to the flowers with the bump.,,,,"The idea is right and the words are vague. Find the two exact words in Source 1, paragraph 2."
+sC-A82-close,The end. Thank you for reading.,,,,"The piece stops but does not close. Ask what the farmer should remember, and write that."
+sC-A82-evidence,Pumpkin seeds need soil that is about 65 degrees.,,,,The fact is true but does not prove that bees and pumpkins need each other. Ask what it has to do with bees.
+sC-A82-relate,The plow digs up the pumpkins before people can pick them.,,,,The plow comes after the harvest. Ask what is under the field in fall and what comes out in summer.

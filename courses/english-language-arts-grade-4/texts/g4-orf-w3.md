@@ -12,6 +12,7 @@ days: winter screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 The last move in the dance was a quarter turn that left every dancer facing the audience. That was the plan. Whenever the music stopped, Jo found herself looking directly at the yellow curtain behind the stage.
 
 She knew the steps well enough to practice them while waiting for the bus. She could even sing the tune backward, a talent that her brother admired for about a minute. Yet something happened between the second jump and the final bow.
@@ -25,6 +26,7 @@ Jo pointed to a bright rectangle on the wall. It was the window of the little ro
 Stella led her to the other end of the stage, where the window was less distracting. They tried the dance together, keeping their eyes on the front seats as they turned.
 
 For the first time Jo finished beside Stella, facing the same direction. In the front row she could see her brother giving them both a silent round of applause.
+<!-- reading-text:end -->
 
 ## Sources
 

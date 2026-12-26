@@ -1,0 +1,18 @@
+STATUS: PASS
+RIPPLE: yes, u04-1/record.md serves every section
+Nodes read: section:english-language-arts-grade-5:4.1 day:english-language-arts-grade-5:124 day:english-language-arts-grade-5:125 day:english-language-arts-grade-5:126 day:english-language-arts-grade-5:127 day:english-language-arts-grade-5:128 day:english-language-arts-grade-5:129 section:english-language-arts-grade-5:4.2 section:english-language-arts-grade-5:4.3 section:english-language-arts-grade-5:4.4 section:english-language-arts-grade-5:4.5 section:english-language-arts-grade-5:4.6 section:english-language-arts-grade-5:4.7 day:english-language-arts-grade-5:130 day:english-language-arts-grade-5:131 day:english-language-arts-grade-5:132 day:english-language-arts-grade-5:133 day:english-language-arts-grade-5:134 day:english-language-arts-grade-5:135 day:english-language-arts-grade-5:136 day:english-language-arts-grade-5:137 day:english-language-arts-grade-5:138 day:english-language-arts-grade-5:139 day:english-language-arts-grade-5:140 day:english-language-arts-grade-5:141 day:english-language-arts-grade-5:142 day:english-language-arts-grade-5:143 day:english-language-arts-grade-5:144 day:english-language-arts-grade-5:145 day:english-language-arts-grade-5:146 day:english-language-arts-grade-5:147 day:english-language-arts-grade-5:148 day:english-language-arts-grade-5:149 day:english-language-arts-grade-5:150 day:english-language-arts-grade-5:151 day:english-language-arts-grade-5:152 day:english-language-arts-grade-5:153 day:english-language-arts-grade-5:154 day:english-language-arts-grade-5:155 day:english-language-arts-grade-5:156 day:english-language-arts-grade-5:157 day:english-language-arts-grade-5:158 day:english-language-arts-grade-5:159 day:english-language-arts-grade-5:160
+
+Read the unit plan pack against all seven sections. One scored piece, five essays a night for ten minutes, is the only work after class, except one ten-minute filing task on day 160. Every child gets feedback from a key, a partner or the teacher on each piece. The six essay standards have scored evidence. Every other standard has the child’s own checked page or recording.
+
+| file:line or item | FIRM or SOFT | what is wrong | the exact fix |
+|---|---|---|---|
+| docs/courses/english-language-arts-grade-5/s04.md:249 | FIRM | It claimed every other standard takes its roster mark from the class check. Rows that cover several items have one look-for, so the mark cannot show, for example, RL.5.2 (140c), RL.5.4 (141b) or L.5.3b (144c). | It now says the evidence is the checked page or recording kept in the folder, and the mark records the one look-for. The roster note matches. |
+| docs/courses/english-language-arts-grade-5/s04.md, class-check table | SOFT | RL.5.2, RL.5.4 and L.5.3b rest on filed pages alone; the plan lists no scored evidence for them from an earlier unit. | Lead decides: accept the filed page, or add a second look-for on 140, 141 and 144. |
+
+Counts: 1 FIRM, 1 SOFT.
+CSV changes for the lead: none
+Fixed and re-checked: 1. The evidence claim, in s04.md and the roster note.
+Checked / not checked: Checked: agreement of unit plan, section plans, pages and items; marking arithmetic; the recording schedule against the reading blocks. Recordings while children read fit every day and do not overlap the ten-minute group. Layer above: nothing wrong found in standards or days.csv. For the lead: reads.csv shows the 2026-12-21 key read of sC-A157D and sC-A157H as “fail, not settled”; I found both keys right against the text. Not checked: gate.py, a build.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"unit:english-language-arts-grade-5:4": {"docs/courses/english-language-arts-grade-5/s04.md": "abd5866a667ee8d5"}} -->

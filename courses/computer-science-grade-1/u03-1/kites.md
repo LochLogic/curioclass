@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-1
+unit: 3.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Keep the top two rows in separate groups. Reveal the bottom card for a prediction.
+---
+# Guess and uncover
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="606" viewBox="0 0 600 606" style="width:100%;height:auto" role="img" aria-label="Guess and uncover"><rect x="10" y="10" width="290" height="192" fill="white" stroke="#16334a" stroke-width="2"/><g transform="translate(155 65) rotate(0) scale(1)"><path d="M0 -38 L32 0 L0 38 L-32 0 Z M0 38 l10 63 l-16 10" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="#e3f4ef"/><path d="M0 -38 V38 M-32 0 H32 M-16 -18 H16 M-16 18 H16 M-14 -19 V19 M14 -19 V19" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="none"/></g><rect x="300" y="10" width="290" height="192" fill="white" stroke="#16334a" stroke-width="2"/><g transform="translate(445 65) rotate(0) scale(1)"><path d="M0 -38 L32 0 L0 38 L-32 0 Z M0 38 l10 17 l-16 10" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="#e3f4ef"/><path d="M0 -38 V38 M-32 0 H32 M-16 -18 H16 M-16 18 H16 M-14 -19 V19 M14 -19 V19" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="none"/></g><rect x="10" y="202" width="290" height="192" fill="white" stroke="#16334a" stroke-width="2"/><g transform="translate(155 257) rotate(0) scale(1)"><path d="M0 -38 L32 0 L0 38 L-32 0 Z M0 38 l10 17 l-16 10" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="#e3f4ef"/></g><rect x="300" y="202" width="290" height="192" fill="white" stroke="#16334a" stroke-width="2"/><g transform="translate(445 257) rotate(0) scale(1)"><path d="M0 -38 L32 0 L0 38 L-32 0 Z M0 38 l10 63 l-16 10" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="#e3f4ef"/></g><rect x="10" y="394" width="290" height="192" fill="white" stroke="#16334a" stroke-width="2"/><g transform="translate(155 449) rotate(0) scale(1)"><path d="M0 -38 L32 0 L0 38 L-32 0 Z M0 38 l10 40 l-16 10" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="#e3f4ef"/><path d="M0 -38 V38 M-32 0 H32 M-16 -18 H16 M-16 18 H16 M-14 -19 V19 M14 -19 V19" stroke="#16334a" stroke-width="3" stroke-linejoin="round" fill="none"/></g></svg>

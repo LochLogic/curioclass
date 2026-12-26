@@ -7,17 +7,17 @@ credit: ours
 ---
 # Item sheet, day 74
 
-Print one copy for the room; children answer on the day 74 student page. Silent. Items 9 to 14 use the child's own printed glass frog excerpt. Item 8 is done at the device and has no line on the child's page, so items 9 to 14 here are numbered 8 to 13 on sheet 74B.
+Print one copy for the room; children answer on the day 74 student page. Silent. Items 8 to 13 use the child's own printed glass frog excerpt. The device task has no number and no line on the child's page.
 
 ## The glass frog excerpt
 
 Use your copy of the glass frog page. Reread the Habitat part.
 
-Items 1 to 8 are about your own essay and folder; item 8 uses the one device for one minute.
+Items 1 to 7 are about your own essay and folder. The device task uses the one device for one minute.
 
 ## Then answer
 
-1. In your essay, show the topic and keep the body facts together beside a labeled drawing.
+1. In your essay, show the topic. Keep the body facts together beside a labeled drawing.
 
    ____________________________________________
 
@@ -33,7 +33,7 @@ Items 1 to 8 are about your own essay and folder; item 8 uses the one device for
 
    ____________________________________________
 
-5. Show a dated note that asked for a change, and the next draft with the change made and the spelling corrected.
+5. Show your next draft with the noted change made and the spelling fixed.
 
    ____________________________________________
 
@@ -41,34 +41,34 @@ Items 1 to 8 are about your own essay and folder; item 8 uses the one device for
 
    ____________________________________________
 
-7. Sort two notes from your folder with their sources: "see-through belly" and "forest with a stream". Write each under body or habitat.
+7. Sort these notes with sources under body or habitat: see-through belly, forest with stream.
 
    ____________________________________________
 
-8. In one minute at the device, show how you find where glass frogs live: the Habitat heading in the printed excerpt, then the keyword and the link.
+8. Read the Habitat paragraph. What does permanent mean in "permanent bodies of running water such as streams and waterfalls"?
 
    ____________________________________________
 
-9. What does permanent mean in "permanent bodies of running water such as streams and waterfalls"?
+9. Read the Habitat paragraph. What does vulnerable mean in "highly vulnerable to pollution"?
 
    ____________________________________________
 
-10. What does vulnerable mean in "highly vulnerable to pollution"?
+10. Use permanent, vulnerable and a place phrase in one sentence about glass frogs.
 
    ____________________________________________
 
-11. Use permanent, vulnerable and a place phrase in one sentence about glass frogs.
+11. Habitat paragraph: why does clean running water matter to glass frogs?
 
    ____________________________________________
 
-12. Why does clean running water matter to glass frogs?
+12. Habitat paragraph: how does sentence 4, "They range from southern Mexico...", connect to sentence 3?
 
    ____________________________________________
 
-13. How does the sentence "They range from southern Mexico..." connect to the sentence before it?
+13. Read the whole excerpt. How does the Habitat paragraph connect to the Description paragraphs?
 
    ____________________________________________
 
-14. How does the Habitat part connect to the Description part?
+**At the device.** In the printed glass frog excerpt, name the heading you open to find where glass frogs live.
 
    ____________________________________________

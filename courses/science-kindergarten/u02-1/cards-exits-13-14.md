@@ -20,13 +20,13 @@ Five day squares in a row, one date numeral on each: 4, 5, 6, 7 and 8 August. A 
 ## Day 14 cards: July in Denver
 
 Four rows of squares for the whole month of July, side by side on a wide sheet, each square clipped to its date numeral. A day that sits in two rows has the same date square drawn in both rows.
-- **Sunny row:** fourteen squares. (Dates 4, 5, 8, 10, 12, 13, 22, 23, 24, 25, 28, 29, 30, 31.)
-- **Cloudy row:** thirteen squares. (Dates 1, 3, 7, 9, 14, 15, 16, 17, 18, 19, 21, 26, 27.)
-- **Rainy row:** eight squares. (Dates 2, 13, 15, 16, 20, 21, 27, 28.)
-- **Windy row:** thirteen squares. (Dates 1, 3, 6, 7, 15, 16, 17, 19, 20, 25, 26, 27, 28.)
+- **Sunny row:** dates 4, 5, 8, 10, 12, 13, 22, 23, 24, 25, 28, 29, 30, 31.
+- **Cloudy row:** dates 1, 3, 7, 9, 14, 15, 16, 17, 18, 19, 21, 26, 27.
+- **Rainy row:** dates 2, 13, 15, 16, 20, 21, 27, 28.
+- **Windy row:** dates 1, 3, 6, 7, 15, 16, 17, 19, 20, 25, 26, 27, 28.
 
 **14a. Spoken:** "A whole month of days in Denver, in picture rows. Touch each windy day once while I count."
 
-**14b.** The 15th of July sits in the rainy row and in the windy row, marked with a ring. **Spoken:** "In the same record, the ringed square sits in the rainy row and in the windy row. Is that one day or two days? Say one or two."
+**14b.** The 15th of July sits in the rainy row and in the windy row, marked with a ring. **Spoken:** "In the same record, the ringed square sits in the rainy row and in the windy row. Point to it in each row. Is that one day or two days? Say one or two."
 
 **14c.** The sunny row and the rainy row laid side by side, squares end to end. **Spoken:** "Look at the sunny row and the rainy row. Say what this month shows: more sunny days or more rainy days."

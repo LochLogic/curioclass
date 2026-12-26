@@ -34,8 +34,9 @@ def retired():
 
 def live():
     import index
-    if not index.DB.exists():
-        index.save(index.build())
+    with index.building():          # never an index older than the files: a gate runs this beside index.py --reports
+        if index.stale():
+            index.save(index.build())
     con = sqlite3.connect(index.DB)
     try:
         return {k: (t, p) for k, t, p in con.execute('select key, type, path from nodes')}
@@ -81,18 +82,39 @@ def dropped(committed, now, retired_ids):
     return sorted(committed - now - retired_ids)
 
 
+def committed(paths):
+    """{path: its text at the last commit, '' when it was not there}, from one git process instead of one a file."""
+    import io
+    import subprocess
+    p = subprocess.run(['git', 'cat-file', '--batch'], cwd=ROOT, capture_output=True,
+                       input=''.join('HEAD:%s\n' % x for x in paths).encode('utf-8'))
+    if p.returncode:
+        raise SystemExit('ids: git cat-file failed: %s' % p.stderr.decode('utf-8', 'replace').strip())
+    out, at = {}, 0
+    for x in paths:
+        end = p.stdout.index(b'\n', at)
+        head = p.stdout[at:end].split()
+        at = end + 1
+        if head[-1:] == [b'missing']:
+            out[x] = ''
+            continue
+        size = int(head[-1])
+        out[x] = io.TextIOWrapper(io.BytesIO(p.stdout[at:at + size]), encoding='utf-8').read()
+        at += size + 1
+    return out
+
+
 def left_tables():
     """FAIL lines for each id that left a course table since the last commit without `ids.py retire`. It runs in a
     writer's gate before the commit, which is where a deletion can still be seen (close review, goal test 11)."""
-    import subprocess
     gone = {r['old_id'] for r in retired()}
     lines = []
-    for p in sorted((ROOT / 'data' / 'plans').glob('*/')):
-        c = p.name
+    homes = [p.name for p in sorted((ROOT / 'data' / 'plans').glob('*/'))]
+    olds = committed(['data/plans/%s/%s' % (c, t[0]) for c in homes for t in TABLES])
+    for c in homes:
         for name, col, key in TABLES:
             rel = 'data/plans/%s/%s' % (c, name)
-            old = subprocess.run(['git', 'show', 'HEAD:' + rel], cwd=ROOT, capture_output=True, text=True,
-                                 encoding='utf-8').stdout
+            old = olds[rel]
             if not old:
                 continue
             new = (ROOT / rel).read_text(encoding='utf-8') if (ROOT / rel).exists() else ''

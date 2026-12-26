@@ -16,7 +16,7 @@ Read the released passage to your partner. Listen for phrases and expression.
 
 One cue from my partner _________________________________________
 
-Read the passage again. Use the cue.
+Read twice more. Exchange cues about accuracy, pace and expression after each pass.
 
 One idea the passage helped me understand _________________________
 

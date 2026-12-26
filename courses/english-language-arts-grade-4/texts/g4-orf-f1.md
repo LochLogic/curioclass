@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 At the first practice for the school concert, Nina put her chair beside the drum. She had been waiting all summer to play the part of the storm. Three soft taps would tell the singers that rain was coming. Then she would make the sound of thunder rolling over the hills.
 
 The first two taps sounded like drops on a roof, but the third sounded like a spoon falling into a sink. Everyone looked at Nina.
@@ -25,6 +26,7 @@ Across the room, a boy with a silver bell turned red. He had been counting the t
 From his chair she could see only the back of the music stand. The teacher's hand was hidden behind it. Together they moved the chairs apart until both players could see the signal.
 
 This time the thunder rolled away into the distance. In the quiet that followed, a single clear note hung in the air. Nina wished the song had another storm.
+<!-- reading-text:end -->
 
 ## Sources
 

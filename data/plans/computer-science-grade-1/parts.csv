@@ -1,0 +1,33 @@
+code,part,verb,text,stretch,unit
+E1-SYS-IM-13,move,describe,Show how to keep a classroom rule,1,1.1
+E1-SYS-IM-13,why,explain,Give the purpose and the costs to self and class,1,1.1
+E1-SYS-HW-11,name,name,Name external parts,1,1.1
+E1-SYS-HW-11,job,describe,Tell what each part lets a user do,1,1.1
+E1-SYS-SE-12,private,explain,Identify private sign-in details and how they protect access,1,1.1
+E1-SYS-SE-12,out,demonstrate,Sign out,1,1.1
+E1-SYS-SE-12,help,describe,Refuse a request and tell a trusted adult,1,1.1
+E1-ALG-PS-01,parts,break,Find smaller jobs,2,2.1
+E1-ALG-PS-01,order,plan,Order actions within each part,2,2.1
+E1-ALG-IM-03,effect,explain,Connect a change of order to its result,2,2.1
+E1-ALG-ML-02,systems,identify,Recognize choices and creations based on examples,2,2.1
+E1-ALG-ML-02,guess,predict,Extend a pattern across examples,2,2.1
+E1-SOC-HU-15,sort,group,Group jobs by capability,2,2.1
+E1-SOC-HU-15,reason,explain,Explain a placement by capability,2,2.1
+E1-SYS-SE-12,private,identify,Protect the pictured sign-in secret,2,2.1
+E1-SYS-SE-12,help,describe,Decline and report a request,2,2.1
+E1-SYS-IM-13,move,describe,Ask before changing shared work,2,2.1
+E1-SYS-IM-13,why,explain,Show a consequence of breaking the rule,2,2.1
+E1-PRO-PD-04,build,build,Code the given route under one tap,3,3.1
+E1-PRO-RD-06,read,explain,Tell what starts the run and each action in order,3,3.1
+E1-PRO-TR-07,fix,fix,Find the first mismatch and test one repair,3,3.1
+E1-PRO-VD-05,sort,sort,Recognize words for information that can change,3,3.1
+E1-DAT-DC-08,collect,collect,Gather counts and descriptions and use both,4,4.1
+E1-DAT-DI-09,sort,sort,Distinguish collection from other ways to answer,4,4.1
+E1-DAT-IM-10,need,explain,Connect a wording change to a user need,4,4.1
+E1-PRO-RD-06,read,trace,Follow an event and a turn through two steps,4,4.1
+E1-PRO-TR-07,fix,fix,Locate and move the first misplaced step,4,4.1
+E1-SYS-SE-12,out,demonstrate,End access before passing a device,4,4.1
+E1-SOC-CE-16,place,describe,"Connect a need at home, school and in town to a device",5,5.1
+E1-SOC-CE-16,use,describe,Describe a user and the work a device helps with,5,5.1
+E1-SOC-HI-14,order,compare,Order two ways to do one job,5,5.1
+E1-SOC-HI-14,change,compare,Compare the work and identify a functional change,5,5.1

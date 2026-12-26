@@ -1,0 +1,42 @@
+STATUS: FAIL  
+Line: section world-geography-and-ancient-civilizations-i 4.2
+
+I read the complete section plan, all 16 supporting pieces, the unit plan, the relevant course records and the prescribed teaching rules. The historical content, treatment of enslavement and religion, separation of the two epic passages, and progression toward the unit assessment are sound. The section needs one substantive correction before final read. Its whole-class repair procedure consumes too much of the independent work period on all four days.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u04-2.md:62,98,113,130,145 | FIRM | engine | When more than a third miss, the teacher teaches everyone for five minutes. The prescribed sequence then gives three minutes for an independent retry and two for collection and checking. That leaves 16 − 10 = 6 minutes for the new source task. The explicitly independent work totals 3 + 6 = 9 minutes, 18% of the block, against the 13-minute floor. Even overlapping collection with new work gives only 11 minutes. This affects the entire class on the branch the plan expressly requires. | Keep the 16-minute part and ten-minute repair allocation. Use two minutes to return cues and model the contrast, three for each learner to complete a written comparison independently, three for the private retry, and two for the teacher to collect and scan while students begin their new source work. Continue that work for six minutes. This provides 3 + 3 + 2 + 6 = 14 independent minutes. Specify the same sequence on all four days. |
+| u04-2.md:23 | SOFT | content | The quoted N response adds “The” before both “occupations” and “power,” differing from `wrongs.csv:253`. The intended misconception is unchanged. | Use the recorded wording, “Occupations and the power to command labor have no connection.” |
+| u04-2.md:65-77 | SOFT | handoff | The error table begins with the return of E43. The C, D and L routes from E42 are available in the previous section and the day 43 piece, but the section opener does not give their contrasts. | Add a short incoming-repair entry naming comparison per worker, the displaced alternative and access to extra supplies, with a pointer to Private practice 43. |
+| u04-2.md:171 | SOFT | content | The statement that individual roles and seal authorization still need source checking is stale for the seal. `sources.csv:276` already records the checked museum entry, which explicitly supports the signature analogy. | Remove seal authorization from the outstanding work and identify the checked catalogue entry. Retain any genuinely outstanding role-source work. |
+| households.md:12,16 | SOFT | content | The summary states the court appearances directly. The household study cautions that formulaic legal records give an incomplete account of whether people represented themselves in the proceedings. This qualification would strengthen the lesson about surviving voices. | Begin line 2 with “Court records describe people contesting their enslavement and asking for release.” Retain the unsuccessful outcomes and uncertainty about what happened afterward. |
+| opener.md:10-14 | SOFT | other | The opener supplies useful safeguards and routines but gives little adult explanation of the evidence model, common misconceptions or supplies required across the section. Those details are dispersed among the day files. | Add a short paragraph distinguishing occupation, rank and legal status, another distinguishing a seal impression from writing, and a compact preparation list for folded source sheets, private repair rows, masks and held exits. |
+
+Counts: 1 FIRM, 5 SOFT
+
+Data fixes for the lead: none. The timing repair fits the existing ten-minute handback allocations. Retain `s04-X44c` as a teacher-judged practice row with a blank path, as required for a separate Exit box in `data/plans/README.md:29-31`.
+
+For the layer above:
+
+- `s04.md:133` says the shrine exit names the belief and five forms. Change “five forms” to “four forms.” The unit's assessment item 3c, its E44 entry at line 106, `items.csv:210` and the four actual forms agree. The belief is a separate fifth identification.
+
+For the layers below:
+
+- Days 43 through 46 inherit the whole-class independent-time fault.
+- Day 43 restricts the trait sort to two invented settings, losing most of the planned application of the six groups to the traits.
+
+Checked / not checked:
+
+- Read the section plan, opener, teacher key, checklist, household digest, art diagrams, writing notes, epic opening, four held sources and four repair sheets in full.
+- Read `s04.md` in full and checked the relevant frame, scope and sequence, defaults, engine, section-plan and lesson-day requirements. Checked the section's day, item, error, wrong-answer, parts, material, handback, source and ledger records.
+- Both prescribed `dayshape.py report` commands returned zero deviations. `frame.py check` returned zero failures.
+- `lesson.py check` could not obtain a writable temporary directory for print checks. Its nonprinting rerun returned zero failures for every section piece and day, with a nonzero overall exit outside the filtered results. Printed page fit remains unchecked.
+- Verified coercion, debt, court disputes and evidentiary limits against [Slaves and Households in the Near East](https://isac.uchicago.edu/publications/slaves-and-households-near-east). Verified women's textile production and management against [Gender and Methodology in the Ancient Near East](https://diposit.ub.edu/server/api/core/bitstreams/836e5712-7869-4948-8832-42a4c9f87a8f/content).
+- Checked the relevant object and architectural claims against [Irrigation tablet 56.81.51](https://www.metmuseum.org/art/collection/search/324536), [Uruk](https://www.metmuseum.org/essays/uruk-the-first-city), [Ur](https://www.metmuseum.org/essays/ur-the-ziggurat), [Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) and [Cylinder seal 329090](https://www.metmuseum.org/art/collection/search/329090).
+- Checked the script and language distinction against [The Origins of Writing](https://www.metmuseum.org/essays/the-origins-of-writing) and [Mesopotamia: Civilization Begins](https://www.getty.edu/art/exhibitions/mesopotamia/explore.html). Checked both passages, column placement, restorations and Aruru's identification against [Thompson's Tablet I](https://sacred-texts.com/ane/eog/eog03.htm).
+- Checked diagram content and source separation. Artistic quality, classroom performance and an exhaustive blind key read were outside this read.
+- The plan identifies anticipated errors as partly from memory. I treated them as forecasts. The independent-time finding follows from the printed minutes. Classroom pacing estimates remain untested.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:4.2": {"courses/world-geography-and-ancient-civilizations-i/u04-2/edges.md": "b7643fcd5bfd63ff", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-43.md": "89cc02720b2442a1", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-44.md": "415af71acd1de8d2", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-45.md": "032617c1fee941fd", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-46.md": "5b1941317e677cbe", "courses/world-geography-and-ancient-civilizations-i/u04-2/households.md": "24b443304698fc00", "courses/world-geography-and-ancient-civilizations-i/u04-2/key.md": "f838942070065b22", "courses/world-geography-and-ancient-civilizations-i/u04-2/opener.md": "dfd803fce588358d", "courses/world-geography-and-ancient-civilizations-i/u04-2/opening.md": "a920b69b97256629", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-43.md": "1d9fa4c2f80ffa88", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-44.md": "37c2840c6896d3c5", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-45.md": "17fa5169c8074e05", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-46.md": "22e612db6412784d", "courses/world-geography-and-ancient-civilizations-i/u04-2/signs.md": "dd02b1c5f3349af7", "courses/world-geography-and-ancient-civilizations-i/u04-2/traits.md": "6fb9854b8ec1a5ae", "docs/courses/world-geography-and-ancient-civilizations-i/u04-2.md": "5115d000611e6822"}} -->

@@ -1,0 +1,48 @@
+---
+piece: blank
+course: world-geography-and-ancient-civilizations-i
+unit: 3.3
+version: draft
+credit: ours
+---
+# Dated choices
+
+Date and local question _____________________________________________
+
+Fact, maker and coverage _____________________________________________
+
+Second fact, maker and coverage _____________________________________________
+
+Effect on routes or possible homes _____________________________________________
+
+Open question _____________________________________________
+
+Date and option alone _____________________________________________
+
+Possible result, reason and condition _____________________________________________
+
+Limit _____________________________________________
+
+Group option _____________________________________________
+
+Possible result, reason and condition _____________________________________________
+
+Limit _____________________________________________
+
+Audience and school route _____________________________________________
+
+Preference after comparison _____________________________________________
+
+Concern or compromise _____________________________________________
+
+Class choice and reason _____________________________________________
+
+Date and my contribution _____________________________________________
+
+Public detail checked and starting conditions _____________________________________________
+
+How the step could help access _____________________________________________
+
+What actually happened, date and audience _____________________________________________
+
+Immediate observation _____________________________________________

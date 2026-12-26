@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 3.5
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Cycle 15 sample for day 98, teacher copy
 

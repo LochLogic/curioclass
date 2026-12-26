@@ -3,8 +3,6 @@ s01-R1,They change it the same.,,,x,no difference seen between the two pushes; a
 s01-R1,"Picture 1, because gentle is careful.",,,x,"answers about manners, not about the change in motion"
 s01-R2,"On the left, because I like the left.",,,G,"the side matches, but the reason is a liking, not the pictures"
 s01-R2,High in the middle.,,,x,"copies the noon picture, not the morning pictures; point to the three mornings"
-s01-R3,2 rainy days.,,,x,a count slip; recount by touching each rainy picture
-s01-R3,"Rainy, because it was rainy three times.",,,x,writes a guess where the record holds what was seen; the record is for what we see
 s01-X1,An arrow drawn along the whole path the wagon rolls.,,,C,"the arrow shows travel, not the push"
 s01-X1,The wagon went farther.,,,C,reads arrow length as distance
 s01-X2,"North, because Thursday was north.",,,H,uses one entry as proof
@@ -204,7 +202,7 @@ s03-X49,"Yes, B has more plants, so crowding did it.",,,E,an uncontrolled compar
 s03-X49,A's plants are taller because their parents were tall.,,,C,a difference taken as all inherited; the pots differ in light and number
 s03-X50,It inherited saying hello.,,,D,a learned response taken as inherited; compare the bird before and after the cue
 s03-X50b,That kind is only ever short.,,,C,a surroundings effect taken as the kind's inherited height
-s03-X51,(b) is from the parents.,,,C,a surroundings effect taken as inherited; the dim hallway differs
+s03-X51,(b) is from the parents.,,,C,a surroundings effect taken as inherited; only the light differed
 s03-X51,(c) is only from the parents.,,,C,sun missed in the pumpkins; both kinds weighed more in the sun
 s03-X51,(d) the hen was born knowing the rattle.,,,D,a learned response taken as inherited
 s03-X52,The seedlings are different because they are different ages.,,,x,age was matched; read the record for what was kept the same
@@ -379,7 +377,7 @@ s05-X90b,The cooler water made every animal do better.,,,D,all taken alike; read
 s05-X91,The vine harmed every plant and animal the same way.,,,D,all taken alike; trace the mouse food link only
 s05-X91,"Whole-patch removal is best, because its counts are largest.",,,E,the biggest count taken as best; check the limit box first
 s05-X92,"Plot R, because 9 is the most.",,,E,the biggest count taken as best; check the limit box first
-s05-X92b,Every animal gets its food back the same way.,,,D,all taken alike; the plots show clover only
+s05-X92b,"Yes, reseeding always helps.",,,x,one record taken for every case; ask how many patches came back on the plot left alone
 s05-X93,"Yes, the log shows it is cold, so it always was.",,,A,present taken as past; set the one-week strip beside the layer
 s05-X94,"The ridges are the way they are today, so they always were.",,,A,present taken as past; read the coral and tree finds first
 s05-X94b,All the pond animals will do well.,,,D,all taken alike; the trial counts plants and larvae only
@@ -567,7 +565,7 @@ c1-E35d,Both arrows point toward the second magnet.,,,x,the push is drawn as a p
 c1-E35e,I change the gap and the kind of magnet together.,,,A,two things change at once
 c1-X36e,"It stays still because nothing is pushing it, so no arrows.",,,C,a still object is taken to have no force on it
 c1-X36e,One long arrow drawn along the drawer from front to back.,,,D,"the arrow is drawn along the path, not on the drawer"
-c1-X36f,Two magnets and tape.,,,x,a materials list is given for the need; say who needs what so that
+c1-X36f,Two magnets and tape.,,,x,a materials list is given for the need; say who needs what and why
 c1-X36g,It is a good flap.,,,x,a feeling in place of a criterion that can be checked; ask what you could test
 c1-P36-3,"Level, because it was level last.",,,E,a repeating record taken to repeat to the centimeter; level is followed by down
 c1-P36-3,"Up, exactly 36 cm again, because the order repeats exactly.",,,F,a repeating record taken to repeat to the centimeter; level is followed by down
@@ -583,11 +581,12 @@ c2-E80a,"Pink comes from their parents, so food does not matter.",,,N,a trait is
 c2-E80b,"It is inherited, because the chicks are flamingos.",,,O,a learned response is taken to be inherited
 c2-E80c,Leg length comes only from the parents.,,,N,a trait is taken to come from the family alone
 c2-E80d,"A flock does not help, since one bird can eat alone.",,,x,the numbers on the card are not used; reread the three bite counts
+c2-E80e,"Yes, a flock helps.",,,x,no numbers and no because; read the two fox lines and say why they differ
 c2-E80h,"A flock keeps every bird safe, always.",,,P,a group is taken to guarantee every member's survival
 c2-E80f,"The lagoon shrinks, so the flock is no help.",,,x,the group action on the card is not used; reread the dry spell line
 c2-E80g,"Both flocks have watchers, so they are the same.",,,Q,group size and jobs are taken not to matter
 c2-X81e,The adult turns back into a baby beetle.,,,J,the adult is taken to return as its own young
-c2-X81e,"The beetle cycle looks just like the frog cycle, stage for stage.",,,K,two cycles are taken to match stage for stage
+c2-X81e,"The beetle cycle is just like every other animal cycle, stage for stage.",,,K,two cycles are taken to match stage for stage
 c2-X81g,"The flock size does not matter, any geese will do.",,,Q,group size and jobs are taken not to matter
 c2-X81f,Day 14.,,,x,the hatching time was not added to the laying day; 120 plus 14
 c2-X81g,Flocks help because geese like company.,,,x,a liking in place of the counts; read how often each goose looks up

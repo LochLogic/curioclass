@@ -5,7 +5,7 @@ unit: 1.4
 version: draft, not yet taught
 credit: ours
 ---
-# Survey judgment guide
+# Survey marking guide
 
 Keep this copy with the teacher.
 

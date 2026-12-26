@@ -277,3 +277,29 @@ docs/reviews/day-engines/r3-retrofit-first-units-2026-12-15.md): 22 reports pass
 | One-adult arithmetic missing on exit and assessment parts, the most common FIRM (retrofit read) | ENGINES.md "One adult"; retrofit.txt and section.txt; DEFAULTS turns line |
 | A Warm-up passed I1 by naming a sheet (retrofit read; dayshape I1 checks only the part) | ENGINES.md I1 says every child retrieves something the teacher can see; retrofit.txt and section.txt |
 
+## Retool 21: KIT-VERSION 21 (2026-12-22)
+
+Source: the cleanroom review of 2026-12-21 and section E of docs/reviews/post-burn-backlog-2026-12-21.md. Days already
+written are not held to it: `scripts/kit21.py` reads only days whose header says `kit: 21`. A lane that starts under
+this version sets its old queue aside and keeps every written day.
+
+| Finding | Where it went |
+|---|---|
+| Teacher pages read as shorthand: the cap of 15 words a minute was met by dropping words, not steps | voice.txt 1 to 3: full sentences, a cap on parts and steps; lesson.py allows 24 words a minute and 150 words before class on kit 21 days; kit21.py fails a page with over 20% of sentences at five words or fewer (about 30% in the days written before) |
+| Preparation, paper and marking too heavy (backlog E1) | voice.txt 4 to 6 and the prep_min, mark_min and new_print header fields |
+| Days add up exactly, with no slack | voice.txt 7 and `drop_first` |
+| Warm-ups bring back only the last day or two | voice.txt 8 and `look_back`, at least 10 school days |
+| Repeated faults E2 to E6, E9, E10, E12 to E14, E8 | voice.txt 9 to 14 |
+| E7 (same-day decodable exits in grade 1 are right), E11 (the short path), E15 (UK spellings) | not in the kit: E7 is a note for readers, E11 is with C2, E15 stays later.csv L126 |
+| No record of what students cannot picture, for the tools study | voice.txt 15 and data/plans/<course>/hard-to-see.csv |
+
+## Retool 21a: KIT-VERSION 21, no bump (2026-12-24)
+
+Source: the final reads of 2026-12-23 and 24, and the plan to have Claude's final reads run beside Codex's writing
+(docs/pipeline/shared/plan-docs/2026-12-25-codex-push-plan.md). No bump, so no lane sets its queue aside.
+
+| Finding | Where it went |
+|---|---|
+| Codex saw a final read's lesson only at the next grade | lessons.txt, read at the start of every job through common.txt, and by the contributor reads and fixes; it may change within a grade (the one exception to the freeze) |
+| The contributor brief still failed a page for notes in view on a daily check (narrowed 2026-12-23) | lane-reads/BRIEF.md point 6 and Severity |
+| The ahead cap held a lane while it was still planning | codex_lane.py `CURIO_AHEAD_DAYS=1` |

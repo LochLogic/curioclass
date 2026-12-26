@@ -92,8 +92,8 @@ way:
   read holds (Lemay 2026-12-19 and 2026-12-20). The runner puts such edits back and keeps them, committed with the
   job, in docs/reviews/<course>/: scope-proposals.csv (cells), held-proposals.csv and held-proposals/*.patch (held
   pages). A pass after the run applies or drops each one, with a read for any it applies.
-- Restarting a lane is on purpose, on the owner's word for that run (2026-12-15: all lanes but math disabled, their
-  task definitions kept).
+- Restarting a lane is on purpose, on the owner's word for that run (since 2026-12-21, 14:12 MST: every lane soft-stopped
+  by a STOP file in its `build\lanes\<lane>\`, not permanent; remove the file, then start the task).
 
 ### The same five parts at every stage
 
@@ -189,7 +189,8 @@ way:
      <node>"`), not after every round.
 - **Retool:** after the probe only; then the kit is frozen for the grade.
 - **Keys after days** (Lemay, 2026-12-11; kit 18): a unit's key read runs after its days, on the printed day pages,
-  after the KEYPREP step. Days do not wait for a key pass; a Codex key read is a contributor read, and Claude's key
+  after the KEYPREP step. A unit's own days do not wait for its key pass, but the next unit does
+  (Lemay, 2026-12-22; AGENTS.md, "Keys before new units"); a Codex key read is a contributor read, and Claude's key
   loop turns the unit green. Queues made before kit 18 keep the old order (key read first; days wait for its pass).
 - **Gate:** the plan read has passed, and `python -X utf8 scripts/keyread.py status <course>` shows a pass for every
   unit. A passing unit has every check item marked read as it now stands, and nothing open. Passes recorded before
@@ -212,7 +213,9 @@ way:
   close shows whether the debt shrank. At grade close the lead also reads `scripts/spacing.py <course>` (gaps, and
   words taught once and never used again) and logs what it finds in the grade report. The lead also adds the sample read's measures to data/plans/pass-marks.csv
   (`scripts/pass_marks.py add`: days sampled, serious faults a day, wrong keys, tokens a day; a measure not
-  recorded stays blank) and moves the days' version lines (`scripts/day_version.py <course> grade-read <date>`).
+  recorded stays blank) and moves the days' version lines (`scripts/day_version.py <course> grade-read <date>`),
+  then runs `scripts/chain.py regreen day:<course>:<n>` for each day, or every page of the grade shows as changed since
+  its read (missed on math grade 2, 2026-12-23).
 - **Key check:** new day pages and the cleanup make read items unread. After the cleanup, new readers solve every changed
   item, and the course check items (C) if there are any. Every unit must pass again before the retool stop.
 - **Retool:** the grade report's findings go into the kit, and the next grade runs on the new version.

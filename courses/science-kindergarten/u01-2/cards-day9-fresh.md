@@ -5,7 +5,7 @@ unit: 1.2
 version: draft, not yet taught
 credit: ours
 ---
-# Fresh case cards (day 9, not scored)
+# Fresh case cards (day 9)
 
 Two spoken questions, three minutes. Say "this is invented for practice" first. Plain line drawings, no printed words, no faces on objects. A puck is a flat round disc.
 

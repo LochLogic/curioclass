@@ -17,4 +17,4 @@ Date ______  Group ______  Partners or setting ______________________
 | __________________ | ____ | ____ | ____ | ____ | ______ |
 | __________________ | ____ | ____ | ____ | ____ | ______ |
 
-Use the unit record scale. Leave an unobserved component blank. Offer a private turn before marking a pupil's role incomplete. Record a peer's name or a setting only in the teacher folder.
+Mark met, partly met or not yet. Leave an unobserved component blank. Offer a private turn before marking a pupil's role incomplete. Record a peer's name or a setting only in the teacher folder.

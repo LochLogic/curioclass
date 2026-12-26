@@ -44,7 +44,7 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Answer: Hudson Bay: broad inlet at 1. Lake Winnipeg: enclosed hatched water at 2.
   - Wrong: The bay at 1 is Lake Winnipeg. (error Q, Predicted response; use look-fors, not spelling)
 - **X2** asks: Use the Exit Water Map's key to explain which feature is a lake.
-  - Answer: Lake Winnipeg: its enclosed outline has the diagonal hatch that the key assigns to a lake.
+  - Answer: Feature 2, Lake Winnipeg: its enclosed outline has the diagonal hatch that the key assigns to a lake.
   - Wrong: The name alone proves it. (error A, Predicted response; use look-fors, not spelling)
 - **P2-RC** asks: Each new bar represents 40 meters. How far do 3 bars represent?
   - Answer: 120 meters, from three lots of 40.

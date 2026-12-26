@@ -217,9 +217,10 @@ def apply_picks(path, wide=False):
 def check(args):
     prog = progression()
     fails = []
-    gaps = 0
+    gaps = seen = 0
     for c in courses(args):
         fields, rows = read(PLANS / c / 'items.csv')
+        seen += len(rows)
         if COL not in fields:
             fails.append('%s: items.csv has no skill column (scripts/skills.py fill)' % c)
             continue
@@ -233,8 +234,8 @@ def check(args):
                 fails.append('%s %s: skill %s is not a progression skill_id' % (c, r['item_id'], s))
     for f in fails:
         print('FAIL skill: ' + f)
-    print('skills: %d failure(s); %d item(s) marked %s (no progression skill fits: a gap for the next read)'
-          % (len(fails), gaps, GAP))
+    print('skills: %d item(s) read, %d failure(s); %d item(s) marked %s (no progression skill fits: a gap for the next read)'
+          % (seen, len(fails), gaps, GAP))
     return 1 if fails else 0
 
 

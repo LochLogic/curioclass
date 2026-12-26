@@ -2,6 +2,7 @@
 piece: story
 course: science-kindergarten
 unit: 5.2
+audience: teacher
 version: draft, not yet taught
 credit: Drawings ours. Records from Dzyuban, Hondula, Coseo and others (2022), International Journal of Biometeorology 66, 345 to 356, https://doi.org/10.1007/s00484-021-02074-4, CC BY 4.0; temperatures turned into warmer and cooler by Curio Class.
 ---

@@ -8,6 +8,8 @@ teacher_note: Write private, specific feedback after day 6 and return on day 7. 
 ---
 # Graph Portfolio Feedback
 
+First drawing date __________ Feedback date __________ Revision date __________
+
 **Picture graph**
 
 One part that works _______________________________________

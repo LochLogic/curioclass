@@ -8,7 +8,7 @@ teacher_note: Distribute only with the day 100 exit. Use these prompts in the Ex
 ---
 # Exit box
 
-We read Looking Back at 1947. Mark the work title.
+Which work tells what Negro Leagues clubs lost? Write and mark its title.
 
 ____________________________________________________
 

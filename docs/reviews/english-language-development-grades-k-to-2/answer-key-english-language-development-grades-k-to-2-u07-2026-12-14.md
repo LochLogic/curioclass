@@ -1,0 +1,52 @@
+# Unit 7 cold key read | Tools and fact pages
+
+Run `english-language-development-grades-k-to-2-u07-20261219-1`. Full read, 36 items. I solved 34 cold, including the three last-visit items separately. One of those solutions, X170, was wrong for the actual setup. Two were unsolved. No exposure. Only the result of `close` counts.
+
+## Findings
+
+1. **Blocking, s07-I3, unit plan field 5 and page d182, Plan.** The key requires two different source facts. The plan says to match them to the heard page. The prompt asks for two different facts about binder clips without saying where to get them. A child could draw a clip with its handles folded down, caption it "The handles fold down," add "You can use the clip again," and supply a heading and a topical closing. Both facts are true and neither appears in the reading. That complete response fails the source test. Add "Use two different facts you heard on the binder clip page" to the spoken page directions for all groups, including the early starters and home use. Keep the reread and the entry requirements.
+
+2. **Blocking, s07-X166, section plan E166 and data stem.** "I can see two brushes" is a true sentence about these brushes with *can* and an action. It meets the instruction and fails the use-clause key. The day goal says "the job is to tell what a tool does." The unit goal map asks for a "use sentence." Ask "Use 'can' to tell what these brushes do in one sentence." Keep the signed and symbol options.
+
+3. **Blocking, s07-X161 and s07-R184c, section plan E161 and R184 Facts, data stems.** Both keys restrict credit to a visible detail. "Tell your partner one thing about this roll" and "Give a fact about this magnet" also invite accurate facts beyond the picture. A child can say "You can use this tape to mend a torn page" or "This magnet can attract iron." Neither use is shown. The visible-only rule excludes responsive facts. Ask "Tell your partner one thing you can see about this roll" and "Tell one fact you can see about this magnet." Accept equivalent tactile access. The U shape in my magnet answer already meets the key, even though the example describes lifting.
+
+4. **Small, s07-X170, data directions and picture page.** My A solution moves the cup and B starts by laying out the rectangle. I assumed the pieces on the sheet headed "Loose pieces" could all move. The blind directions omit the setup in d170 and the teacher note on view-170p. The classroom key is right. With the cup and mat fixed, get the ruler and set it beside the cup, or get the star and put it on the mat. Copy "Keep mat and cup fixed and other pieces off to one side" into the setup before the two private views. Match the mat in view-170b to the pale blue, wide mat in view-170p. It is currently green like the cup and squatter. The star and the single rectangular mat still identify the intended relation.
+
+5. **Small, s07-X167, page view-167.** I called the pointed tools pencils. The plan and d167 call them markers. Their triangular points and contrasting end blocks resemble the practice pencil. Draw broad marker tips and caps. My proposed path is usable with either, and the key scores the offer with *can*, with no naming test.
+
+6. **Small, s07-X176, unit plan field 5 and data steps.** The plan's "Get a cup. Set it on the mat" can leave this cup upside down. The actual key and d176 require it upright and allow either workable order. Change the plan example to "Turn the cup over. Set it on the mat." In the steps and blind directions close the quotation after "mat." Put the level 5 and 6 instruction outside it as d176 does, so the teacher reads only the intended cue.
+
+7. **Small, s07-X180, page d180.** Words and supports expects a caption fact and original closing at 5 and 6, while the general spoken cue makes using the caption for a fact optional. The exit key has a sample and no explicit rejection of other complete pages. For consistency give those levels the I3 cue "Give a fact in your caption and make up your own closing" before they start.
+
+## Unsolved and withheld
+
+**s07-R184a and s07-R184b, blocking for the cold read, page and data.** The single requested `view` for both IDs ran and returned "not shown until reveal: the page may print an answer." I did not retry or open it another way before reveal. The directions supplied neither the text nor the locations. Neither item could be linked and solved from that packet. I recorded both as unsolved, outside the bad list.
+
+After reveal I checked view-184a.md and d184. Children mark that very sheet, one route per child. "Combs" heads it, "tooth" labels a part and "The teeth part the yarn." sits beside the drawing. The last line exactly matches the R184b answer field. It is an unmarked choice. The page does not tell children which feature to select. Keep the student page intact. Give R184b a location key such as "The sentence beside the comb drawing. Accept any clear mark on that sentence." Supply the actual reading in order without identifying features and verify that a new cold reader can view and link the sheet for both items. No post-reveal solution counts here.
+
+## Comparison and evidence
+
+I checked the day goals, codes, answer fields, steps, examples and wrong responses in reveal.md. The grade 1 Inform work distinguishes finding features from producing a page or telling. The carried classroom language work samples exchange, giving and following. I found no other scoring difference.
+
+- X162, X163 and X178 depend on the actual partner question. I used conditional examples. Echoing a question or giving an unrelated reply cannot substitute for an answer. X164 and X169 distinguish a caption or a position from a label alone. The visible gap describes the layout. The section accepts "under." X165 allows the fact sides to trade places.
+- X168, X176, X177 and X181 require two usable actions. A pointing word alone fails the absent reader, and parking the cloth fails to convey its use. X170 following is judged against what was said, separately from directing.
+- X171, X175 and X180 require distinct facts, a picture with a caption, a heading and a close. A fact in the caption counts once. X172, X173 and R184d close on the topic. X174 permits separate facts about the handle, depth or contents. X179 uses a labeled sample I composed from the roller prompt. Only the judgment needs evidence from that page. The page itself earns no second score.
+- I1 and I2 use different marks with every location still open. I4 and I4b ask for a source fact and add the job or caption cue by level. I5 and I5b show partial coverage by the folder. I6 and I6b start after reset. R184e and R184f use different locations and separate starts. One visit per child and one retry route avoid duplicate scores. The record keeps the actual question or command, support and separate meaning and form. Unheard work stays blank.
+
+## Reuse and sources
+
+I checked UNIT-PLAN.md rule 4, d161 through d184, the opener, record, the unit and section checks, and filtered ELD ledger results for binder clip, folder, E16, E17, E18, R184, roller, ruler and cup on. The broad ledger output was truncated, so I used the narrower terms. No number-only reuse found. Counts of facts and moves are task directions. Objects and drawing elements recur, including the ruler, star, cup, tray and folder, with different arrangements and questions. X179 deliberately uses the child's fresh sketch for a new judgment. I found no worked answer or whole practice case reused. The early ten hear the article as their check on 181. The other twenty first hear it for their check on 182. Later readings support the same work. The station stays private and the retry cases wait until the exit. No earlier day page revealed a held answer.
+
+I checked the course sources.csv rows for the original s07-view sheets, s07-details and s07-keeper, s07-bank, s07-article, s07-plain and s07-views. I opened the corresponding materials listed below and the withheld sheet after reveal, plus the host g1-u1-02.md and the plans behind s07-errors and s07-adds. The invented scenes, print, heard details and positions have local source rows. I judged ordinary tool uses from the pictures and readings. I did not independently test the objects, open outside references, check live performances, render print pages or audit every practice asset. No blocked external source. No course changes or known rule breaches.
+
+## Late leans
+
+No late-lean packet was supplied. The key brief limits script calls to keyread and filtered ledger checks. In the day pages, 164 models heading and caption, 166 models the action sentence, and 168 models both commands before use. I did not run a separate calendar check.
+
+## Exposure and pre-reveal files
+
+Exposure was none. The job came in the message. I opened `docs/pipeline/briefs/key-read.md`, checked the exact path `_scratch/keyread/directions-english-language-development-grades-k-to-2-u07.md` and read its contents through the packet. In `_scratch/keyread/english-language-development-grades-k-to-2-u07-20261219-1/` I opened `packet.md` and `answers.csv`, saved with the csv module and read the save back before reveal. The packet included the student portion of d182.md.
+
+Under `courses/english-language-development-grades-k-to-2/u07-1/` the pages opened through view were `view-161.md`, `view-162.md`, `view-163.md`, `view-164.md`, `view-165.md`, `view-165m.md`, `view-166.md`, `view-167.md`, `view-168.md`, `view-169.md`, `view-170p.md`, `view-170a.md`, `view-170b.md`, `view-171.md`, `view-172.md`, `view-173.md`, `view-174.md`, `view-175.md`, `view-176.md`, `view-177.md`, `view-178.md`, `details.md`, `keeper.md`, `view-180.md`, `view-181.md`, `article.md`, `bank.md`, `plain.md`, `views.md`, `view-184b.md`, `view-184c.md`, `view-184d.md`.
+
+The PNGs opened under the run's `pictures/` directory were `5fa1a993ca11236d.png`, `95a24d85e6a8dce6.png`, `066ca43939a42688.png`, `b53dd015a815e5d7.png`, `4b55bd59e463c18d.png`, `ef46efa1bdac9259.png`, `f54166fd32a3c78b.png`, `f4378cd56c2590fb.png`, `2c57a3289cbb0f07.png`, `f0e45eb2c8122d87.png`, `cf420d827a7ec981.png`, `12f82394b1272ec2.png`, `195340c192cf788f.png`, `27b0bf010406ccff.png`, `ccc574f015303669.png`, `f042a29c721c6d3c.png`, `9f4a867198066d2f.png`, `0a2f9e75f0b426a8.png`, `4df555d731845610.png`, `5841ebaeccf9f761.png`, `5cdcf8a4498c2504.png`, `75b312a62f03f105.png`, `86ff920d42a3ee92.png`, `f7af5837523e3481.png`, `97e15b263082227a.png`, `e00152a3e3ebbd90.png`, `901b54caf34436a6.png`, `1160cfb3701532aa.png`.

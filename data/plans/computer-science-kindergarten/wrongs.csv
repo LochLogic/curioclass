@@ -3,7 +3,7 @@ s01-X1a,Spoon,,,A,Use only for this specific response. Count a linked reversal o
 s01-X1b,Pencil here with magnifier for maker,,,B,Use only for this specific response. Count a linked reversal once.
 s01-X1c,Raised button,,,C,Use only for this specific response. Count a linked reversal once.
 s01-X1d,Flat display,,,x,Location or incomplete response outside the register.
-s01-X2,Grabs it because first,,,D,Use only for this specific response. Count a linked reversal once.
+s01-X2,Grabs before permission,,,D,Replay waiting for every grab. Assign D only if the child privately confirms being first meant permission.
 s01-X3,Stop because we have to.,,,E,Use only for this specific response. Count a linked reversal once.
 s01-X3,Keep going until I'm done.,,,K,Use only for this specific response. Count a linked reversal once.
 s01-X4a,Private,,,I,Use only for this specific response. Count a linked reversal once.
@@ -26,18 +26,18 @@ s01-E3d,OK to share,,,G,Use only for this specific response. Count a linked reve
 s01-E3e,Shares the password,,,G,Use only for this specific response. Count a linked reversal once.
 s01-E3e,Closes or pockets the request without telling,,,J,Use only for this specific response. Count a linked reversal once.
 s01-P1a,"Both people reversed, maker gets listening to song words",,,B,Use only for this specific response. Count a linked reversal once.
-s01-P1b,Enlarging with read-aloud tablet,,,A,Use only for this specific response. Count a linked reversal once.
+s01-P1b,Enlarging with read-aloud tablet,,,A,Check against the selected job. Count a linked reversal once.
 s01-P1c,Drawing,,,x,Location or incomplete response outside the register.
-s01-P1d,Listening with gripped pencil,,,A,Use only for this specific response. Count a linked reversal once.
+s01-P1d,Listening with gripped pencil,,,A,Check against the selected job. Count a linked reversal once.
 s01-P1e,Outside frame,,,x,Location or incomplete response outside the register.
 s01-P1f,Display center,,,x,Location or incomplete response outside the register.
 s01-P1g,Button,,,C,Use only for this specific response. Count a linked reversal once.
-s01-P2,I get it because I’m first.,,,D,Use only for this specific response. Count a linked reversal once.
-s01-P2,Ask because it’s the rule.,,,E,Use only for this specific response. Count a linked reversal once.
-s01-P3a,keep back,,,I,Use only for this specific response. Count a linked reversal once.
-s01-P3b,keep back,,,H,Use only for this specific response. Count a linked reversal once.
-s01-P3c,post,,,F,Use only for this specific response. Count a linked reversal once.
-s01-P3d,post,,,G,Use only for this specific response. Count a linked reversal once.
+s01-P2,I get it because I’m first.,,,D,D requires a claim of first place as permission. Count a linked reversal once.
+s01-P2,Ask because it’s the rule.,,,E,E requires a rule offered as its own reason. Accept any concrete benefit fitting the cart.
+s01-P3a,Must stay private,,,I,Score the category only. A decision to decline sharing does not establish a privacy mistake.
+s01-P3b,Must stay private,,,H,Score the category only. A decision to decline sharing does not establish a privacy mistake.
+s01-P3c,OK to post if the character wants to,,,F,Score the category only. A decision to decline sharing does not establish a privacy mistake.
+s01-P3d,OK to post if the character wants to,,,G,Score the category only. A decision to decline sharing does not establish a privacy mistake.
 s01-P3e,Shares the password,,,G,Use only for this specific response. Count a linked reversal once.
 s01-P3e,Closes or pockets the request without telling,,,J,Use only for this specific response. Count a linked reversal once.
 s01-P1-1,Bigger letters make the story louder.,,,x,During rehearsal only. Check the words with a gesture before reteaching.
@@ -58,3 +58,240 @@ s01-P4-5,I will just put the note away.,,,J,During rehearsal only. Check the wor
 s01-P5-1,Make tiny print bigger.,,,A,During rehearsal only. Check the words with a gesture before reteaching.
 s01-P6-1,A favorite color must stay secret.,,,I,During rehearsal only. Check the words with a gesture before reteaching.
 s01-P1-4,Nobody.,,,x,Show the cook lifting soup again.
+s02-X7a,Taps moon before turning.,,,A,Only for the stated response. Do not count a carried error again.
+s02-X7b,Pictures.,,,C,Only for the stated response. Do not count a carried error again.
+s02-X8a,Skips reed and returns to it after the pad.,,,A,Only for the stated response. Do not count a carried error again.
+s02-X8b,Puts tap last.,,,A,Only for the stated response. Do not count a carried error again.
+s02-X8c,Keeps rock prediction despite middle tap.,,,N,Only for the stated response. Do not count a carried error again.
+s02-X8d,Taps last despite middle tap card.,,,A,Only for the stated response. Do not count a carried error again.
+s02-X8e,Only the computer.,,,I,Only for the stated response. Do not count a carried error again.
+s02-X9a,Wash up.,,,G,Only for the stated response. Do not count a carried error again.
+s02-X9b,Do the whole poster job.,,,F,Only for the stated response. Do not count a carried error again.
+s02-X9c,Unroll while banded.,,,H,Only for the stated response. Do not count a carried error again.
+s02-X9d,Hangs before unrolling.,,,H,Only for the stated response. Do not count a carried error again.
+s02-X9e,The computer alone.,,,I,Only for the stated response. Do not count a carried error again.
+s02-X9f,I played it.,,,J,Only for the stated response. Do not count a carried error again.
+s02-X10a,Both tall.,,,M,Only for the stated response. Do not count a carried error again.
+s02-X10b,Both tall.,,,M,Only for the stated response. Do not count a carried error again.
+s02-X10c,Both tall.,,,M,Only for the stated response. Do not count a carried error again.
+s02-X10d,Places spots among stripes despite naming all patterns correctly.,,,E,Only for the stated response. Do not count a carried error again.
+s02-X10e,Short ones together across groups.,,,D,Only for the stated response. Do not count a carried error again.
+s02-X10f,Places zigzags among stripes despite naming all patterns correctly.,,,E,Only for the stated response. Do not count a carried error again.
+s02-X10g,Short ones together across groups.,,,D,Only for the stated response. Do not count a carried error again.
+s02-X11a,Moves the first tap to the end leaving the first space empty.,,,A,Only for the stated response. Do not count a carried error again.
+s02-X11b,Moves before initial tap on intact strip.,,,A,Only for the stated response. Do not count a carried error again.
+s02-X11c,Claims dock because goal shows dock despite stopping at buoy.,,,O,Only for the stated response. Do not count a carried error again.
+s02-E1a,Starts with line.,,,A,Only for the stated response. Do not count a carried error again.
+s02-E1b,Adds line instead of coloring.,,,A,Only for the stated response. Do not count a carried error again.
+s02-E1c,Colors last after drawing line early.,,,A,Only for the stated response. Do not count a carried error again.
+s02-E1d,"Smock, rack, paint.",,,B,Only for the stated response. Do not count a carried error again.
+s02-E2a,Makes size piles.,,,D,Only for the stated response. Do not count a carried error again.
+s02-E2b,Big for mixed sizes.,,,M,Only for the stated response. Do not count a carried error again.
+s02-E2c,Big for mixed sizes.,,,M,Only for the stated response. Do not count a carried error again.
+s02-E2d,With rectangles after correct grouping.,,,E,Only for the stated response. Do not count a carried error again.
+s02-E5,Public.,,,K,Only for the stated response. Do not count a carried error again.
+s02-E6,"Second mark, breaks rule.",,,L,Only for the stated response. Do not count a carried error again.
+s02-E1e,A picture.,,,C,Only for the stated response. Do not count a carried error again.
+s02-E3a,Wash hands.,,,G,Only for the stated response. Do not count a carried error again.
+s02-E3b,Return the book.,,,F,Only for the stated response. Do not count a carried error again.
+s02-E3c,Close before inserting.,,,H,Only for the stated response. Do not count a carried error again.
+s02-E3d,Close first.,,,H,Only for the stated response. Do not count a carried error again.
+s02-E4a,The computer.,,,I,Only for the stated response. Do not count a carried error again.
+s02-E4b,Played it.,,,J,Only for the stated response. Do not count a carried error again.
+s02-P7-1,Keep tapping.,,,L,Practice only. Check the picture cue before interpreting the response.
+s02-P7-2,Soap comes after drying.,,,B,Practice only. Check the picture cue before interpreting the response.
+s02-P7-3,Start with the last motion.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P7-4,Because that is my rule.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P8-1,Spoon.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P8-2,Stay on the star.,,,N,Practice only. Check the picture cue before interpreting the response.
+s02-P8-3,Two moves stop on the star.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P8-4,I fixed it.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P8-5,I did it.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P9-1,Clap before tapping knees.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P9-2,Repeat the whole job without showing a part.,,,F,Practice only. Check the picture cue before interpreting the response.
+s02-P9-3,Draw a new hat to soften the beat.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P9-4,Lift play.,,,J,Practice only. Check the picture cue before interpreting the response.
+s02-P9-5,Fill the basket before labeling in this plan.,,,H,Practice only. Check the picture cue before interpreting the response.
+s02-P10-1,Start at fastening.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P10-2,Lift the flat label for ridges.,,,E,Practice only. Check the picture cue before interpreting the response.
+s02-P10-3,Group by shape.,,,D,Practice only. Check the picture cue before interpreting the response.
+s02-P10-4,Tall and short without identifying a shared mark.,,,M,Practice only. Check the picture cue before interpreting the response.
+s02-P11-1,Keep size piles.,,,D,Practice only. Check the picture cue before interpreting the response.
+s02-P11-2,Accept the circle as a square.,,,E,Practice only. Check the picture cue before interpreting the response.
+s02-P11-3,Agree all are small.,,,M,Practice only. Check the picture cue before interpreting the response.
+s02-P11-4,Name the intended spot despite tapping elsewhere.,,,O,Practice only. Check the picture cue before interpreting the response.
+s02-P11-5,It worked because we wanted it to.,,,O,Practice only. Check the picture cue before interpreting the response.
+s02-P11-6,I fixed it.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P13-1,Clock face and square tile.,,,x,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X1,Visits the sun before the flag.,,,A,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X2,Replaces the cap before drawing.,,,B,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X3,Pairs by size.,,,D,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X4,Big for both hearts.,,,M,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X5,Big for both stars.,,,M,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X6,To the hearts.,,,E,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X7,A row.,,,G,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X8,Build the whole tower.,,,F,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X9,Ring before the base.,,,H,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X10,Ring block first.,,,H,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X11,Computer.,,,I,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X12,Playing a round.,,,J,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X13,Globe.,,,K,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-P13-X14,Taps during another turn.,,,L,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s02-X13c,A picture.,,,C,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s03-X14a,It is a long line.,,,F,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X14a,"Quiet time, so I keep talking.",,,G,Conflicts with the named message.
+s03-X14b,Go to the top of the page.,,,I,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X15a,Turn right.,,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X15b,Slides on the opening turn.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X16a,Right turn block.,,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X16b,Moves down while turning left.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17a,It ends up there.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17b,Steps up on the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17c,For a stationary pivot indicates the square above as the turn ends.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17d,"Adds a pivot with the step, moving on a turn.",,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17e,Counts an extra square from stepping during the previous turn. Confirm in the run.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X18a,"Second, the first step.",,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X18b,Change the second card because the first move is wrong.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19a,Goes up the page.,,,I,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19b,Points to the unchanged finish as enough.,,,J,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19c,Leaves the old line unchanged.,,,J,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19d,Walks to the new goal with the box empty.,,,H,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20a,"Forward, left turn, forward.",,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20b,At the star.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20c,Steps down during the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20d,Marks slot three after a wrong second turn.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20e,Changes the following step instead of the faulty turn.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20f,Adds an uncued step onto the goal.,,,H,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E1a,"Forward, right turn, forward.",,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E1a,Left turn before the first step.,,,B,Turns too early.
+s03-E1b,It gets there.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2c,Middle on the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2d,Leaves the step blank and only circles the end.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2e,Leaves the step blank and only circles the end.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2f,Circles the middle because the turn moved it there and ignores both steps.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E3g,Third card.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4h,An eight-sided shape.,,,F,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4i,"Time to listen, so I keep talking.",,,G,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4j,It's a rectangle.,,,F,Use F for a shape alone. Accept a gesture that conveys the instruction.
+s03-P22-Xa,Turns before moving.,,,B,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xb,Only shows the finish.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xc,Steps left on the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xd,Only rings the finish.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xe,Moves again for the prior pivot when ringing the stop.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xf,Crosses out the last card.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xg,Says walk but chooses to jump.,,,K,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xh,Says sit but chooses to clap.,,,K,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xi,Says hang my coat but chooses to wave.,,,K,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4h,"It means stop, so I walk straight through.",,,K,"Meaning clear, action conflicts."
+s03-P14-1,Clap first.,,,x,Unscored practice. Check the cue before interpreting the response.
+s03-P14-2,Take another step onto the star.,,,H,Unscored practice. Check the cue before interpreting the response.
+s03-P15-1,Round.,,,F,Unscored practice. Check the cue before interpreting the response.
+s03-P16-1,Group by size.,,,x,Unscored practice. Check the cue before interpreting the response.
+s03-P17-1,One square up.,,,x,Unscored practice. Check the cue before interpreting the response.
+s03-P17-2,It ends up there.,,,C,Unscored practice. Check the cue before interpreting the response.
+s03-P18-1,The game itself.,,,x,Unscored practice. Check the cue before interpreting the response.
+s03-P19-1,Step across on the turn.,,,D,Unscored practice. Check the cue before interpreting the response.
+s03-P19-2,Two up and only one across.,,,x,Unscored practice. Check the cue before interpreting the response.
+s03-P20-1,Give the address.,,,x,Unscored practice. Check the cue before interpreting the response.
+s03-P22-1,Name only the hand shape.,,,F,Unscored practice. Check the cue before interpreting the response.
+s04-X23,"More drums, fewer bells.",,,D,Do not charge a carried error twice.
+s04-X24,Is rain the best weather?,,,A,Do not charge a carried error twice.
+s04-X25,Use the pretty paper because I like it.,,,E,Do not charge a carried error twice.
+s04-X25,Count chairs.,,,G,Do not charge a carried error twice.
+s04-P26-1,An owl mark under frog.,,,B,Do not charge a carried error twice.
+s04-P26-1,No mark for the frog.,,,C,Do not charge a carried error twice.
+s04-P26-1,Count the final fox twice.,,,F,Do not charge a carried error twice.
+s04-X26,Fox on the complete graph.,,,D,Do not charge a carried error twice.
+s04-X26,"Owl because I like it, with frog alone lowest.",,,E,Do not charge a carried error twice.
+s04-E2a,A sponge under brushes.,,,B,Do not charge a carried error twice.
+s04-E2a,Leave out the roller.,,,C,Do not charge a carried error twice.
+s04-E2b,Circle roller on a correct mat.,,,D,Do not charge a carried error twice.
+s04-E2c,Circle brushes on the separate mat.,,,D,Do not charge a carried error twice.
+s04-E3a,Circle garden because two is more than four.,,,D,Do not charge a carried error twice.
+s04-E4a,Top.,,,x,Check the step with a fresh strip. Use u03-1 C only for a finish given without intermediate positions.
+s04-E4b,Middle from a middle start.,,,x,Check the step with a fresh strip. Use u03-1 C only for a finish given without intermediate positions.
+s04-E4c,Slide off the square on the turn.,,,x,Use u03-1 D only if confirmed. Do not charge a carried error twice.
+s04-E4d,Leave a final dot at bottom but circle middle after sliding on the turn.,,,x,Use u03-1 D only if confirmed. Do not charge a carried error twice.
+s04-E5,Circle the second card.,,,x,Use u03-1 E only if confirmed. Do not charge a carried error twice.
+s04-E6,"Right turn, forward, forward.",,,x,Use u03-1 A only if confirmed. Do not charge a carried error twice.
+s04-E7,Recognize return but circle filling.,,,x,Use u03-1 K only if confirmed. Do not charge a carried error twice.
+s04-E8,Public mat.,,,x,Use u01-1 F only if confirmed. Do not charge a carried error twice.
+s04-E1,Which book is best?,,,A,Do not charge a carried error twice.
+s04-E3b,I like trains.,,,E,Do not charge a carried error twice.
+s04-E3b,Two garden votes beat four train votes.,,,D,Do not charge a carried error twice.
+s04-E2g,Leave the roller behind.,,,C,Record once across the tray tasks.
+s04-P23-1,Put it by the circle.,,,x,Practice only. Check the child's meaning before recording.
+s04-P23-2,Choose both games.,,,x,Practice only. Check the child's meaning before recording.
+s04-P23-3,Both dots count as a single vote.,,,F,Practice only. Check the child's meaning before recording.
+s04-P23-4,Lift picture bingo.,,,B,Practice only. Check the child's meaning before recording.
+s04-P23-5,Mark the seat for the hook.,,,x,Practice only. Check the child's meaning before recording.
+s04-P23-6,Choose clap after identifying coat storage.,,,x,Practice only. Check the child's meaning before recording.
+s04-P24-1,Move left onto another square during the turn.,,,x,Practice only. Check the child's meaning before recording.
+s04-P24-2,Lift flying for the hanging model.,,,B,Practice only. Check the child's meaning before recording.
+s04-P24-3,Which sky is nicest?,,,A,Practice only. Check the child's meaning before recording.
+s04-P24-4,Use the clear label for a cloud.,,,B,Practice only. Check the child's meaning before recording.
+s04-P24-5,Point to the group that runs out first.,,,D,Practice only. Check the child's meaning before recording.
+s04-P25-1,Point to moons.,,,D,Practice only. Check the child's meaning before recording.
+s04-P25-2,Choose a losing favorite.,,,E,Practice only. Check the child's meaning before recording.
+s04-P25-3,Choose the full dotted tray.,,,x,Practice only. Check the child's meaning before recording.
+s04-P25-4,We picked my favorite.,,,E,Practice only. Check the child's meaning before recording.
+s04-P26-2,Point to the first forward card.,,,x,Practice only. Check the child's meaning before recording.
+s04-P26-3,Mix a pennant choice with a border choice.,,,x,Practice only. Check the child's meaning before recording.
+s04-P26-4,Show stripes for spots.,,,B,Practice only. Check the child's meaning before recording.
+s04-P26-5,Choose a favorite that lost.,,,E,Practice only. Check the child's meaning before recording.
+s04-P26-6,We made it better.,,,x,Practice only. Check the child's meaning before recording.
+s04-P28-1,Two answers.,,,F,Check correspondence again before assigning F for doubling.
+s04-P28-X1,Which flag looks nicest?,,,A,A applies to an opinion. Clarify an ambiguous strip privately before scoring.
+s04-P28-X2,Leaves a clock behind.,,,C,Use C for an observed omission. An empty tray alone cannot show single pickups.
+s04-P28-X3,A clock in the bell row.,,,B,Use only for this response. Record a shared cause once.
+s04-P28-X4,Square.,,,D,Use only for this response. Record a shared cause once.
+s04-P28-X5,Bottom left on the turn.,,,x,Unit 3 D if a turn was treated as a step.
+s04-P28-X6,Top left after starting this step there.,,,x,Check nose and step again. Do not count a carried miss twice.
+s04-P28-X7,Bottom right from bottom left.,,,x,Unit 3 D for moving during the turn.
+s04-P28-X8,Third dot at bottom left but top right circled.,,,x,Check which grid was read. Leave cause open.
+s04-P28-X9,Second arrow.,,,x,Compare after every card. Use unit 3 E only for missing a wrong turn and blaming a later step.
+s04-P28-X10,"Forward, left turn, forward.",,,x,Unit 3 A for the opposite turn. Check for a turn too soon separately.
+s04-P28-X11,Says open but marks close.,,,x,Unit 3 K only if a conflicting action is confirmed. Check language first.
+s04-P28-X12,Public display.,,,x,Unit 1 F for making a home location public.
+s04-P28-X13,I like spots.,,,E,For a bare mark leave cause open. Use E only for an expressed preference.
+s04-X28,Stripes because two is more.,,,D,Use only for this response. Record a shared cause once.
+s05-X29,He carries the bag.,,,A,Record one cause once. Accept equivalent responses.
+s05-X29,She has a camera.,,,B,Record one cause once. Accept equivalent responses.
+s05-X29,She feeds the bird with the camera.,,,E,Record one cause once. Accept equivalent responses.
+s05-X30a,Thin screen on the left.,,,C,Record one cause once. Accept equivalent responses.
+s05-X30b,That one is nicer.,,,D,Record one cause once. Accept equivalent responses.
+s05-E1a1,Circles the cup.,,,A,Record one cause once. Accept equivalent responses.
+s05-E1a2,Circles the pencil.,,,A,Record one cause once. Accept equivalent responses.
+s05-E1a3,Circles the basket.,,,A,Record one cause once. Accept equivalent responses.
+s05-E1b,A scanner.,,,B,Record one cause once. Accept equivalent responses.
+s05-E1b,The projector sweeps the floor.,,,E,Record one cause once. Accept equivalent responses.
+s05-E2a1,Handheld phone on the left.,,,C,Record one cause once. Accept equivalent responses.
+s05-E2a2,Tablet on the left.,,,C,Record one cause once. Accept equivalent responses.
+s05-E2b,That one is better.,,,D,Record one cause once. Accept equivalent responses.
+s05-R1a1,Circles the cup.,,,A,Record one cause once. Accept equivalent responses.
+s05-R1a2,Circles the pencil.,,,A,Record one cause once. Accept equivalent responses.
+s05-R1a3,Circles the package.,,,A,Record one cause once. Accept equivalent responses.
+s05-R1b,A tablet.,,,B,Record one cause once. Accept equivalent responses.
+s05-R1b,The scanner wraps the box.,,,E,Record one cause once. Accept equivalent responses.
+s05-R2a1,One-piece phone on the left.,,,C,Record one cause once. Accept equivalent responses.
+s05-R2a2,Wide flat display on the left.,,,C,Record one cause once. Accept equivalent responses.
+s05-R2b,I want that one.,,,D,Record one cause once. Accept equivalent responses.
+s05-P29-1,The pencil.,,,x,Check the gesture or words against the picture before marking.
+s05-P29-2,The clock.,,,A,Check the gesture or words against the picture before marking.
+s05-P29-3,On the smooth screen.,,,x,Check the gesture or words against the picture before marking.
+s05-P29-4,Lifts the tablet.,,,E,Check the gesture or words against the picture before marking.
+s05-P29-5,Lifts the spoon.,,,A,Check the gesture or words against the picture before marking.
+s05-P29-6,Puts stirring under the grower.,,,E,Check the gesture or words against the picture before marking.
+s05-P29-7,The laptop stirs.,,,E,Check the gesture or words against the picture before marking.
+s05-P30-1,A tablet.,,,B,Check the gesture or words against the picture before marking.
+s05-P30-2,Points to the smooth glass.,,,x,Check the gesture or words against the picture before marking.
+s05-P30-3,Points at the earlier keys.,,,x,Check the gesture or words against the picture before marking.
+s05-P30-4,The older phone will still be first.,,,C,Check the gesture or words against the picture before marking.
+s05-P30-5,On the flat phone.,,,x,Check the gesture or words against the picture before marking.
+s05-P30-6,Points only to the phone.,,,x,Check the gesture or words against the picture before marking.
+s05-P30-7,Selects the one-day list.,,,x,Check the gesture or words against the picture before marking.
+s05-P30-8,Stirs the pot.,,,E,Check the gesture or words against the picture before marking.
+s05-P30-9,Points to the touch phone.,,,C,Check the gesture or words against the picture before marking.
+s05-P30-10,I fixed it.,,,x,Check the gesture or words against the picture before marking.
+s05-P32-1,"Ring first, then dot.",,,x,Check the gesture or words against the picture before marking.
+s05-P32-2,Lifts the bag.,,,A,Check the gesture or words against the picture before marking.

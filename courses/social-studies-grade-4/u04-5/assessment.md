@@ -12,31 +12,33 @@ Name: ____________________
 
 What did voyages mean for people already here?
 
-Explain what A and B each add to voyage history.
+Q1 and Q2: few words each.
+
+Name what A and B each add to voyage history.
 
 ________________________________________________________________
 
-Explain what C and D each add to voyage history.
+Name what C and D each add.
 
 ________________________________________________________________
 
-Explain C's limit as landing evidence.
+Name one thing about the landing C cannot prove.
 
 ________________________________________________________________
 
-Explain how the four source kinds strengthen history together.
+Explain how two of these sources help more together than alone.
 
 ________________________________________________________________
 
-Describe the Norse voyagers and their Atlantic route.
+Name who the Norse voyagers were, their route and about when they sailed.
 
 ________________________________________________________________
 
-Explain how A's find and saga note differ as encounter evidence.
+Explain how A's find and the sagas differ as evidence of meetings.
 
 ________________________________________________________________
 
-What remains unproved about a meeting at this camp?
+Name one thing still unproved about a meeting at this camp.
 
 ________________________________________________________________
 

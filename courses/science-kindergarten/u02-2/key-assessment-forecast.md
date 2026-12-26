@@ -28,7 +28,7 @@ Teacher only. Never print this page; it answers the printed piece [cards-assessm
   - Answer: The clock for the afternoon and evening. Record "could" when the child offers it; a silent correct touch is not marked down, and "will come" is error D.
   - Wrong: Says they will come. (error D, treats a forecast as a guarantee)
   - Wrong: Touches the morning clock. (error E, reads a forecast as a report of the past)
-- **F2b** asks: Here are two rows of days with thunder reported at a station in June in one year. Denver has eleven squares and Seattle has none. Touch the place that has storm days more often.
+- **F2b** asks: Here are two rows of days with thunder reported at a station in June in one year. The top row is Denver. The bottom row is Seattle. Touch the place that has storm days more often. Show me why.
   - Answer: Denver: eleven squares against none.
   - Wrong: Says Denver and Seattle are the same. (error G, gives every region the same pattern)
 - **F3a** asks: Touch what the school does before the storm. Cards: plan indoor play and name the shelter first; stay out until thunder.

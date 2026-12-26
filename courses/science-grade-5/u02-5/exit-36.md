@@ -13,13 +13,12 @@ Name: ____________________
 
 **s02-X36**
 
-Invented for practice. A dormouse eats hazelnuts. It grows, heals, runs and stays warm. A new shadow record is due. Model food origin, four uses and sunlight, using distinct matter and energy arrows. What keeps the new shadow reading comparable to the earlier reading?
+Invented for practice. A dormouse eats hazelnuts. It grows, heals, runs and stays warm. A new shadow record is due. Model food origin, four uses, sunlight and energy leaving, using distinct matter and energy arrows. What keeps the new shadow reading comparable to the earlier reading?
 
-________________________________________________________________
+My model:
 
-________________________________________________________________
+<div class="sketch" style="height: 1.1in"></div>
 
-________________________________________________________________
+My shadow answer:
 
-________________________________________________________________
-
+<div class="sketch" style="height: 0.45in"></div>

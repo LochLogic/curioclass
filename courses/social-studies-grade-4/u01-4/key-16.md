@@ -40,9 +40,9 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Answer: Yucatán is a state within Mexico, not a country containing Mexico.
   - Wrong: Mexico lies inside the country Yucatán. (error E, Accept equivalent supported wording. Corrects political category and containment using the new inset; Saskatchewan is reminder only)
   - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
-- **P16-4** asks: Repair Record C using the government reference.
-  - Answer: Native nations can govern themselves within the United States today.
-  - Wrong: A Native nation must be a United States state. (error L, Accept equivalent supported wording. Corrects the general nation/country confusion, without inventing a Native nation or asking about a child)
+- **P16-4** asks: Repair Record C using the government reference. Include evidence from the example.
+  - Answer: Native nations can govern within the United States. Choctaw voters elect their Tribal Council today, and the Choctaw Nation of Oklahoma is in a United States state.
+  - Wrong: A Native nation must be a United States state. (error L, Accept equivalent supported wording. Corrects the general nation/country confusion)
   - Wrong: Any other unsupported response. (error x, Record the missing component; do not infer an error from silence)
   - Wrong: Native nations have no government today. (error F, The government reference describes present self-government)
 - **P16-5** asks: Repair Record D using its zero-line diagram.

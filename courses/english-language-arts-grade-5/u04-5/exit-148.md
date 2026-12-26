@@ -8,7 +8,7 @@ teacher_note: Issue with the held notices. Use this as the half slip.
 ---
 # A refill sign for visitors
 
-What paragraph would help a visitor understand why refill signs need dates and place names?
+What paragraph would help a visitor understand why refill signs need dates and place names? Use both dated refill reports. Include evidence from each and a limit of the reports.
 
 ____________________________________________________________
 

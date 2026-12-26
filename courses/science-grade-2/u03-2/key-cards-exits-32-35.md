@@ -29,4 +29,4 @@ M with the block staying up, or contrast with N sliding. Texture alone earns no 
 
 ## s03-X35
 
-Change to B. No reason required. Keeping A because both are green suggests B. Record the observed choice and save the card for day 38.
+Change to B. No reason required. Keeping A because it is greener suggests B. Record the observed choice and save the card for day 38.
