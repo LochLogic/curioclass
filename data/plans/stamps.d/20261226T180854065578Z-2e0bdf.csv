@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:biology:4,docs/courses/biology/s04.md,ee544c00724d145b,2026-12-26,docs/reviews/biology/stamp-read-biology-u4-delta-1226.md,Claude contributor read,pass,delta,,"ss:biology=docs/courses/biology/scope-and-sequence.md@e7733508003e8f95; data/plans/biology/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@17cef08b8261beb9",,
