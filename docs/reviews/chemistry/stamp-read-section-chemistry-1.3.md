@@ -1,0 +1,11 @@
+STATUS: PASS
+Line: section chemistry 1.3
+RIPPLE: none
+
+I read section 1.3 cold: the plan, its sixteen printed pieces and its rows. I worked every item before opening its key: the methane inventory with its leftover oxygen (one carbon, four hydrogens and six oxygens on each side), the propane sites, the two metal and nonmetal cases, all seven assessment parts, the seven day 16 cases and both readiness items. I balanced the four-carbon gas (eight carbons, twenty hydrogens and twenty-six oxygens on each side for two molecules) and checked the report signals against the detection limit. The score adds to 24 and matches the unit plan. Days 11 to 16 each come to 50 minutes, and the marking times on days 15 and 16 add up. All work is on paper, with no burning, gases or heat. Invented reports are labeled.
+
+Fixed: the exit, assessment and day 16 prompts now speak to a student in whole sentences, in the plan, the item rows and the printed pages. The assessment questions no longer open with a bare part label, and the first report names its gas instead of pointing at a label. The contact case now names its book and shelf before asking about them.
+
+Soft: some sample answers carry notes meant for a marker. The two readiness questions belong to the unit 2 plan, so I left their wording alone.
+
+<!-- read-hashes {"section:chemistry:1.3": {"docs/courses/chemistry/u01-3.md": "d28267ae8284d3f6", "courses/chemistry/u01-3/carbon.md": "b25cb9f40e4aabfc", "courses/chemistry/u01-3/case-12.md": "3e1859e498353968", "courses/chemistry/u01-3/consensus.md": "2d1ae2a18eed037d", "courses/chemistry/u01-3/contrasts.md": "b89ab9862e3d531e", "courses/chemistry/u01-3/ethene.md": "0de4ddd4db8146f5", "courses/chemistry/u01-3/opener.md": "1dbce4509a1ea973", "courses/chemistry/u01-3/panels.md": "4a2bcc54b704b192", "courses/chemistry/u01-3/readiness.md": "9517d6b0da944bae", "courses/chemistry/u01-3/reports.md": "44833ac9a578bc1a", "courses/chemistry/u01-3/response-1.md": "f86d6a28b126b230", "courses/chemistry/u01-3/response-2.md": "893270d2242dabed", "courses/chemistry/u01-3/response-3.md": "e1c043cc7c7848d3", "courses/chemistry/u01-3/response-4.md": "fbff8fef97d55360", "courses/chemistry/u01-3/response-5.md": "0044295d180615ec", "courses/chemistry/u01-3/response-6.md": "919d89344e7d4617", "courses/chemistry/u01-3/response-7.md": "fd5a5b011d81a5bd"}} -->

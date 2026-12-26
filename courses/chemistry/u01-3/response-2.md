@@ -9,7 +9,7 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 # Trend
 
-Invented for practice. A report ranks three group 1 metals by water reactivity from least to greatest. Its table strip lost the top label. Justify which end of the ranking belongs at the top of the column.
+Invented for practice. A report ranks three group 1 metals by water reactivity from least to greatest. Its table strip lost the top label. Which end of the ranking belongs at the top of the column? Explain why.
 
 My independent response
 

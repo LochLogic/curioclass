@@ -9,7 +9,7 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 # Structure
 
-Neutral boron-11 has five protons. Explain its table address with a charged-particle drawing.
+Neutral boron-11 has five protons. Draw the atom with its charged particles, and use the drawing to explain its place in the periodic table.
 
 My independent response
 

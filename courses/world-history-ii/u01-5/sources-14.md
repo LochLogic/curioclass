@@ -19,7 +19,7 @@ Detained means held. Procedures are required steps. Arbitrary means imposed by p
 
 Promulgates means officially issues. Ministers are senior officers. P1 and P2 are Curio Class translations of public domain texts.
 
-**P3 · Listen to the manufacturing account.** Imports are purchases from abroad. Mechanize means use machines.
+**P3 · Listen to the manufacturing account.** Imports are purchases from abroad. Handicraft industries make goods by hand. Chafed at means was annoyed by.
 
 **P4 · [Lynn Hunt, presidential address](https://www.historians.org/presidential-address/lynn-hunt/), January 3, 2003.** Revolutionary legacies.
 

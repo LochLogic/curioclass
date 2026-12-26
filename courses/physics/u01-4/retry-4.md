@@ -10,6 +10,6 @@ credit: ours
 
 Name ___________________
 
-Invented for practice. Two gliders of masses 1.1 and 3.3 kg each experience net +6.6 N on identical surfaces. Compare their accelerations using an equation.
+Invented for practice. Two gliders, 1.1 kg and 3.3 kg, each feel a net force of +6.6 N on identical surfaces. Use an equation to find and compare their accelerations.
 
 <div style="height:2in;border-bottom:1px dashed"></div>

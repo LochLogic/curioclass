@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: section math-grade-6 1.2
+RIPPLE: none
+
+Read cold: the unit plan, the section plan, every piece and every data row of the section. Worked every question, warm-up number, worked example, predicted wrong answer and figure coordinate by hand; day minutes add to 50 and match days.csv; the largest class fits every turn. Fixed: the second height task on day 9 asked for the side already used, now it uses the slanted shorter side; the day 7 exit no longer states the relation it asks for; the day 9 exit is reworded; the day 8 sheet says its sketches are approximate; the day 8 practice row moved from day 17 to its own day with new numbers. Soft: the opener is brief.
+
+<!-- read-hashes {"section:math-grade-6:1.2": {"docs/courses/math-grade-6/u01-2.md": "741f0d68617e6763", "courses/math-grade-6/u01-2/exit-10.md": "4cb3d0beebed876f", "courses/math-grade-6/u01-2/exit-6.md": "9c16117f1175a6ec", "courses/math-grade-6/u01-2/exit-7.md": "93a212f9defb3b69", "courses/math-grade-6/u01-2/exit-8.md": "a6f9b34b4121cacb", "courses/math-grade-6/u01-2/exit-9.md": "a86c797688a8503e", "courses/math-grade-6/u01-2/opener.md": "5fdbb53b13a0f0bd", "courses/math-grade-6/u01-2/practice-10.md": "eeb9580247fbc33d", "courses/math-grade-6/u01-2/practice-6.md": "994c088b562decc1", "courses/math-grade-6/u01-2/practice-7.md": "5e9643a591db8fa1", "courses/math-grade-6/u01-2/practice-8.md": "6892cf57e464f9c9", "courses/math-grade-6/u01-2/practice-9.md": "f23b3d154538cb5e"}} -->

@@ -37,7 +37,7 @@ body.student { max-width: 9.6in; font-size: 12pt; line-height: 1.25; }
 
 <svg xmlns="http://www.w3.org/2000/svg" width="143" height="116" viewBox="0 0 175 142" role="img" aria-label="Triangle"><polyline points="20,110 100,110 20,30 20,110" fill="none" stroke="#142534" stroke-width="2"/><text x="17" y="135" font-size="18" font-family="sans-serif" fill="#101820">(0,0)</text><text x="108" y="116" font-size="18" font-family="sans-serif" fill="#101820">(2,0)</text><text x="12" y="23" font-size="18" font-family="sans-serif" fill="#101820">(0,2)</text></svg>
 
-Order (0,0), (2,0), (0,2).
+Vertex order: (0, 0), (2, 0), (0, 2).
 
 **E4a** [[s01-E4a]]  ______________________
 
@@ -52,7 +52,7 @@ Order (0,0), (2,0), (0,2).
 
 
 **E4e** [[s01-E4e]]  ______________________
-Proper means exactly one parallel pair. List all rotations modulo 360°. Describe every reflection axis.
+Symmetries are rotations from 0° up to but not including 360°, and lines of reflection. A proper trapezoid has just one pair of parallel sides.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="385" height="112" viewBox="0 0 500 145" role="img" aria-label="Four families in order"><polyline points="20,47 122,47 122,103 20,103 20,47" fill="none" stroke="#142534" stroke-width="2"/><polyline points="180,47 260,47 230,103 150,103 180,47" fill="none" stroke="#142534" stroke-width="2"/><polyline points="300,47 360,47 380,103 280,103 300,47" fill="none" stroke="#142534" stroke-width="2"/><polyline points="437,29 480.749,60.7852 464.038,112.215 409.962,112.215 393.251,60.7852 437,29" fill="none" stroke="#142534" stroke-width="2"/></svg>
 
@@ -81,7 +81,7 @@ Proper means exactly one parallel pair. List all rotations modulo 360°. Describ
 
 <div style="break-before:page"></div>
 
-P(1,1), Q(3,1) each time.
+Start each time with P(1, 1) and Q(3, 1).
 
 **E7a** [[s01-E7a]]
 
@@ -100,7 +100,7 @@ P(1,1), Q(3,1) each time.
 
 
 **E7d** [[s01-E7d]]  ______________________
-Arbitrary ABC. XAY ∥ BC. BA extends to F.
+ABC can be any triangle. Line XAY is parallel to BC. BA extends past A to F.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="322" height="145" viewBox="0 0 500 225" role="img" aria-label="Proof diagram"><polyline points="50,74 454,74" fill="none" stroke="#142534" stroke-width="2"/><polyline points="90,191 210,74 404,191 90,191" fill="none" stroke="#142534" stroke-width="2"/><polyline points="210,74 270,15.5" fill="none" stroke="#142534" stroke-width="2"/><circle cx="62" cy="74" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="68" y="67" font-size="18" font-family="sans-serif" fill="#101820">X</text><circle cx="210" cy="74" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="192" y="67" font-size="18" font-family="sans-serif" fill="#101820">A</text><circle cx="435" cy="74" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="441" y="67" font-size="18" font-family="sans-serif" fill="#101820">Y</text><circle cx="90" cy="191" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="78" y="213" font-size="18" font-family="sans-serif" fill="#101820">B</text><circle cx="404" cy="191" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="410" y="209" font-size="18" font-family="sans-serif" fill="#101820">C</text><circle cx="270" cy="15.5" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="278" y="23.5" font-size="18" font-family="sans-serif" fill="#101820">F</text></svg>
 

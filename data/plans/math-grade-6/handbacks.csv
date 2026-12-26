@@ -16,5 +16,5 @@ from_day,to_day,what,where,minutes,error,note
 15,18,s01-X15,Groups,5,H,Return in Warm-up on day 18. Use G or H guide.
 18,19,s01-X18,Warm-up,1,,Return retry separately from revised papers.
 16,18,s01-T1a s01-T1b s01-T2a s01-T2b s01-T2c,Return,5,,Written cues before revision. Keep tent solutions private.
-17,18,s01-R5 s01-R8 s01-P1 s01-P2 s01-P3a s01-P3b s01-P3c s01-P4 s01-P5,Share,5,,Written cues before revision. Use Return and repair if Share drops. Compare P1 through P4 only.
+17,18,s01-P1 s01-P2 s01-P3a s01-P3b s01-P3c s01-P4 s01-P5,Share,5,,Written cues before revision. Use Return and repair if Share drops. Compare P1 through P4 only.
 18,19,Revised tent and short answers,Warm-up,1,,Return privately with the separate retry.
