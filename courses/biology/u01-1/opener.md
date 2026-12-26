@@ -26,7 +26,7 @@ A reversed box changes which structure contains which. For a skipped carrier, as
 
 ## Supplies for the section
 
-Copy the graph with the family note behind it. Keep the light cue, readiness panels, foldout and evidence cards separate.
+Copy the runner graph and light cue on side 1 and the readiness panels on side 2. Leave the back of the bilingual strip blank. Keep the half slip, foldout and evidence cards separate. On day 2 send home only the strip. Students 18 or older receive their own notice and make their own choices under school rules. File the remaining sheet privately with the foldout for days 9 and 11.
 
 ## A room with nothing
 
