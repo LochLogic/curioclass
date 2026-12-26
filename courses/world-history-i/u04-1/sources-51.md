@@ -11,6 +11,6 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 
 **Brushwork** · Su Shi, *Former Ode on the Red Cliff*, about 1083. Ink on paper in a handscroll. The Song module presents the work among examples of poetry, painting and calligraphy. How might the shapes of written words matter to a reader?
 
-**Debate** · Song module and the philosophical history of Song and Ming Confucianism. Buddhist explanations of reality posed questions for Confucian teachers. They developed accounts of human nature in language also used in Buddhist and Daoist discussion. Sharing terms still left room for disagreement about how to live.
+**Debate** · Song module and the philosophical history of Song and Ming Confucianism. Buddhist explanations of reality posed questions for Confucian teachers. They developed accounts of human nature in language also used in Buddhist and Daoist discussion. Some Confucian teachers argued that caring for family helped people develop virtue. They criticized what they saw as advice in some Buddhist and Daoist teachings to withdraw from family ties.
 
 Mark makers and dates. Choose one work. Detail ____ My interpretation of how it shows learning ____ What would I need to ask the maker? ____

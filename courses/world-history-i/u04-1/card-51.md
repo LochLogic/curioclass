@@ -7,4 +7,4 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 ---
 # E51 · Evidence
 
-Guo Xi, *Old Trees, Level Distance*, about 1080. Trees frame a distant view. Object 1981.276. A separate brush inscription credits Zhao Mengfu (1254 to 1322). This colophon, writing added to a work, has no recorded date. Credits from the museum catalogue and inscription register.
+Guo Xi, *Old Trees, Level Distance*, about 1080. Trees frame a distant view. The museum collection record for object 1981.276 credits Zhao Mengfu (1254 to 1322) with a brush-written colophon, writing added to a work. The catalog gives no separate date for Zhao’s inscription.
