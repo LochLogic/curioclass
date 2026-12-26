@@ -171,6 +171,17 @@ def scored_work(course, allrows, r, day):
               and nums(h.get('to_day')) and nums(h['to_day'])[0] <= day
               and (legacy or (nums(h['from_day'])[0] < nums(h['to_day'])[0]
                               and h.get('where', '').strip().lower() != 'assessment'))]
+        if not fb and not legacy:
+            # A revision is scored and its draft has its own unscored row of the same name: written feedback on that
+            # draft, named for it and handed back by the day the revision is made, is the feedback before scoring.
+            name = m['material'].strip().lower()
+            drafts = [nums(x.get('made_day'))[0] for x in plan_csv(course, 'materials')
+                      if x['material'].strip().lower() == name and nums(x.get('made_day'))
+                      and nums(x['made_day'])[0] < md and x.get('scored', '').strip().lower() == 'no']
+            fb = [h for h in hand if drafts and h.get('what', '').strip().lower() == name
+                  and nums(h.get('from_day')) and nums(h.get('to_day'))
+                  and min(drafts) <= nums(h['from_day'])[0] < nums(h['to_day'])[0] <= md
+                  and h.get('where', '').strip().lower() != 'assessment']
         back = sorted({nums(h['to_day'])[0] for h in fb})
         lines.append('- Scored work: %s, made on day %d; written feedback handed back on %s (handbacks.csv)' % (
             m['material'], md, ('day ' if len(back) == 1 else 'days ') + ', '.join(map(str, back)) if back
@@ -706,6 +717,17 @@ def self_test():
             check('legacy tables still use the old name and copy rules',
                   bool(work(None)[0]) and not work(None)[1]
                   and work(None, name='pencil') == ([], []) and work(None, per='room') == ([], []))
+            def revised(hand, draft='no'):
+                material.write_text(header + ',scored\nportfolio,1,1 3,folder,student,,%s\n'
+                                    'portfolio,3,3 4,folder,student,,yes 4\n' % draft, encoding='utf-8')
+                handbacks.write_text(hand_header + hand, encoding='utf-8')
+                return any('no written feedback day' in s for s in scored_work(course, days, days[0], 4)[1])
+            check('feedback on the draft counts for its scored revision', not revised('1,3,portfolio,Revision,5,,\n'))
+            check('a revision with no feedback on its draft stops', revised(''))
+            check('feedback on another piece does not count for the revision', revised('1,3,sketch,Revision,5,,\n'))
+            check('feedback after the revision is made does not count', revised('1,4,portfolio,Revision,5,,\n'))
+            check('a draft handed on for scoring is not feedback', revised('1,3,portfolio,assessment,0,,\n'))
+            check('only a draft marked not scored counts', revised('1,3,portfolio,Revision,5,,\n', 'yes 3'))
         finally:
             u.set_data_dir(None)
     s116 = build('science-grade-4', 116)

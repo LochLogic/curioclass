@@ -1,0 +1,49 @@
+STATUS: FAIL  
+Line: section computer-science-grade-3 1.1
+
+Read the complete section plan, all 15 non-day pieces, the full unit plan, the applicable frame and scope lines, the section's ledger and assessment rows, and the specified teaching rules. The sequence builds coherently from software instructions through networks and privacy to social effects. Two FIRM findings remain. The practice sheet directs children to classify the assessment pictures, and the repair plan leaves one incomplete puppet notice without a receiving slot.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| click.md:14-18 | FIRM | content | The instruction “Mark each as hardware or software” follows the middle row containing the touchpad, headphones, browser and player. These are the same four drawings used for the assessment sort in check.md:14, with the last two exchanged. This contradicts u01-1.md:142, which reserves that row for jobs only, and items.csv:18, which explicitly restricts classification to the first and last rows. It also defeats the unseen-sort requirement in frame.md:266. | Replace line 16 with “Sort only the top and bottom rows into hardware and software. Use the middle row for jobs only.” Place the instruction above the three rows. Keep the assessment pictures and item unchanged. |
+| u01-1.md:37,200,224 | FIRM | handoff | E3 requires a picture decision, including an explicit decision to omit the picture. A child who writes “Puppet fans, our puppets can dance!” has kept the news but omitted that decision. The response exposes no clue and makes no friends-only claim. Neither the first group for visible clues or missing news nor the second group for audience errors takes this child. The child gets no repair for the missing evidence. This breaks lessons.txt:21 and the E3 requirements in items.csv:4. | Extend the first five-minute slot to include a missing picture decision. After the one-minute demonstration, have these children add a safe picture choice or explicitly omit the photo on their returned notice, then fill the family row. Preserve the original response separately. Carry the same branch into d003.md:107, d004.md:58 and handbacks.csv:6. |
+| u01-1.md:230 | SOFT | content | The day 4 source directions give publication dates but omit the dates opened required by frame.md:93-95. The source ledger already records the checks. | Add “Sources 4A, 4B and 3A were checked December 25, 2026” to the teacher-source directions and carry it into day 4. |
+| items.csv:2-15 | SOFT | key | The four exits, five assessment items and five fresh items each have one entry in `samples`. LESSON-DAY.md:100-102,428-429 calls for a meeting and a nonmeeting sample. The wrong responses exist separately, so the keys remain usable. | Append one matching nonmeeting response from wrongs.csv to each affected `samples` cell, separated by ` \| `. Preserve the meeting sample and the existing error rows. |
+| opener.md:10-18 | SOFT | other | The opener supplies routines and safety but gives little of the adult explanation or expected-error guidance requested by LESSON-DAY.md:32-35. A substitute must assemble the conceptual contrasts from the individual days. | Add four short contrasts covering physical parts versus instructions, one machine versus connected networks, hidden faces versus remaining clues, and individual benefit versus community harm. |
+
+**Counts:** 2 FIRM, 3 SOFT.
+
+**Data fixes for the lead:**
+
+- `handbacks.csv:6`, `from_day=3`, `to_day=4`, `error=G`. Retain `where=own` and `minutes=5`. Replace `note` with “First five. Mask the remaining clue. Restore missing news or add a missing picture decision on the returned notice without exposing anyone. Do not assign G from an omission alone.”
+- `items.csv`, `s01-X1` through `s01-X4`, `s01-E1` through `s01-E5`, and `s01-P1` through `s01-P5`. For the SOFT sample issue, append the first corresponding `wrongs.csv` shown response to the existing `samples` value with the sample separator. Retain the existing answers and look-fors.
+
+**For the layer above:** none.
+
+**For the layers below:** Day 3 Tomorrow and day 4 On your own need the missing-picture branch described above. Day 4 needs the source access date. The day 1 teacher directions already restrict the middle row correctly. These findings are counted at their origin.
+
+**Checked / not checked:**
+
+- Checked all eleven section fields, six planned days, fourteen scored prompts and fresh prompts, the error register, response allocation, materials, source mapping, handbacks and supporting pieces. Read day files 1-4 only.
+- Checked all five assessment items against their teaching and the material available beforehand.
+
+| Item | Teaching evidence | Answer exposure and key check |
+|---|---|---|
+| s01-E1 | d001.md:43-57,61-63 and d002.md:37 | The browser job and software trace are taught. The Mute case remains new. The classification set is exposed by click.md:14-16 as reported above. |
+| s01-E2 | d002.md:41-57,61 | Router, joined networks, path direction, lookup and contact are taught. The library and cousin purposes are reserved. |
+| s01-E3 | d003.md:42-54,66-74 | Public reach, combined clues and safe retention of news are taught. The doorway, sibling and puzzle case is new. |
+| s01-E4 | d004.md:40-52,64 | The family benefit and risk contrast is taught. The camera and clip-sharing case supplies context without stating the effects. |
+| s01-E5 | d004.md:42,48-52,60-64 | Individual and wider effects are taught. The bus timetable is reserved. The possibility of outdated information is given as a condition from which students must infer consequences. |
+
+- Checked R1 against the Devices station, R2 against Networks, R3 against Sharing, and R4 and R5 against Effects. The club rules, show times, luggage tag, feeder and pool cases are distinct from their repairs. The original keys and fresh look-fors agree on the required evidence.
+- Checked the assessment arithmetic. Day 5 uses \(5+25+5+2+3=40\) minutes and \(5+20+2+3=30\) on the short path. Day 6 uses \(3+5+13+4+12+3=40\) and \(3+3+13+9+2=30\). The short fresh turns total \(2+2+2+1.5+1.5=9\) minutes. Marking estimates give \(30×90=2,700\) seconds for day 5 and \(30×60=1,800\) seconds for day 6.
+- Verified the archived [Connecting computers](https://www.raspberrypi.org/curriculum/archived/key-stage-2/computing-systems-and-networks-connecting-computers) and [The Internet](https://www.raspberrypi.org/curriculum/archived/key-stage-2/computing-systems-and-networks-the-internet) overviews and associated lesson objectives. The [Connecting networks lesson](https://www.raspberrypi.org/curriculum/archived/key-stage-2/computing-systems-and-networks-the-internet/connecting-networks) and [Internet Society explanation](https://www.internetsociety.org/internet/how-it-works/) support the network model. The [Sharing information lesson](https://www.raspberrypi.org/curriculum/archived/key-stage-2/computing-systems-and-networks-the-internet/sharing-information) supplies web-sharing context. The privacy guidance comes from the FTC.
+- Verified milkweed against [U.S. Fish and Wildlife Service](https://www.fws.gov/story/2023-07/monarch-butterflies-emerge-closer-look-magnificent-life-cycle), alternate routes against [Arizona Department of Transportation](https://azdot.gov/news/enhanced-arizona-511-traveler-information-system-launched), and wider audiences, optional location sharing and revision dates against [FTC Heads Up](https://consumer.ftc.gov/articles/heads-up).
+- **Browser check:** The cited [December 31, 2009 military release](https://media.defense.gov/2018/Mar/28/2001896005/-1/-1/0/2009-12-31-01_VTC.PDF) was inaccessible. A [separate Army account from the same date](https://www.army.mil/article/32416/free_computers_make_difference_to_deployed_paratroopers_families) independently confirms live visual contact between separated relatives.
+- The expected errors A-G and I-K are identified as memory-derived in the unit register. H has source support. Timing feasibility is a desk calculation, untested with children.
+- Both verbose shape reports found no fault in section 1.1. They flagged an unrelated plan on day 23. The ordinary lesson check could not create a temporary print file in the sandbox. The read-only rerun without browser printing returned zero failures for all 15 pieces and the four requested days. Frame check returned zero failures. Print pagination and slip fit were not verified.
+- Checked SVG content against the tasks and keys. Visual quality was outside this read.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:computer-science-grade-3:1.1": {"courses/computer-science-grade-3/u01-1/check.md": "ebdd99d2741039f7", "courses/computer-science-grade-3/u01-1/click.md": "90cc68edc7337de7", "courses/computer-science-grade-3/u01-1/family.md": "d860d5a075fa91c1", "courses/computer-science-grade-3/u01-1/fresh.md": "959423f6875b961a", "courses/computer-science-grade-3/u01-1/hike.md": "21133b081ba734f2", "courses/computer-science-grade-3/u01-1/museum.md": "d06971c46e8118d4", "courses/computer-science-grade-3/u01-1/opener.md": "dc005ffccc3bce8a", "courses/computer-science-grade-3/u01-1/profile.md": "9694c61e4722ef47", "courses/computer-science-grade-3/u01-1/puppet.md": "9ab849e854c24a97", "courses/computer-science-grade-3/u01-1/record.md": "47cfa4611c21316c", "courses/computer-science-grade-3/u01-1/relay.md": "3ebb4571d5d3b6e9", "courses/computer-science-grade-3/u01-1/sort-key.md": "6384c3afd6fd41c8", "courses/computer-science-grade-3/u01-1/stations.md": "3b27d5579e85ffa1", "courses/computer-science-grade-3/u01-1/views.md": "9d2cfd0ecfd83367", "courses/computer-science-grade-3/u01-1/writing.md": "33008559dc157c6a", "docs/courses/computer-science-grade-3/u01-1.md": "8ef81482dfd13b32"}} -->

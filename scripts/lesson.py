@@ -3624,6 +3624,23 @@ def keep_drawings(text, convert):
     return re.sub(r'<span data-drawing="(\d+)"></span>', lambda m: held[int(m[1])], out)
 
 
+FENCE = re.compile(r'^(~~~|```)[a-z]*[ ]*\n(.*?)^\1[ ]*$', re.S | re.M)
+
+
+def fenced(text, convert):
+    """convert(text), with every drawing typed between ``` or ~~~ lines kept line for line. Without this the page ran the
+    whole drawing together as one line of prose (77 drawings, 2026-12-26). The type shrinks to fit a wide drawing."""
+    held = []
+
+    def hold(m):
+        wide = max([len(x) for x in m[2].split('\n')] + [1])
+        held.append('<pre class="typed" style="font:%.1fpt/1.15 Consolas,\'Courier New\',monospace;white-space:pre;margin:.4em 0;'
+                    'break-inside:avoid">%s</pre>' % (min(11, 820 / wide), html.escape(m[2].rstrip('\n'), quote=False)))
+        return '\n\n<div data-fence="%d"></div>\n\n' % (len(held) - 1)
+    out = convert(FENCE.sub(hold, text.replace('\r\n', '\n')) if '~~~' in text or '```' in text else text)
+    return re.sub(r'<div data-fence="(\d+)"></div>', lambda m: held[int(m[1])], out)
+
+
 def build_piece(p, items, wrongs, errors):
     h, course = p['head'], p['head']['course']
     WORD_AT[:] = [course, None]
@@ -3635,7 +3652,8 @@ def build_piece(p, items, wrongs, errors):
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
-    mdh = lambda t, *more: keep_drawings(typed_lines(boxes(t)), lambda x: markdown.markdown(x, extensions=['tables', *more]))
+    mdh = lambda t, *more: fenced(t, lambda f: keep_drawings(typed_lines(boxes(f)), lambda x: markdown.markdown(
+        x, extensions=['tables', *more])))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind in ('opener', 'family', 'story', 'blank'):
@@ -4133,6 +4151,9 @@ def self_test():
     plain = lambda x: markdown.markdown(x, extensions=['tables'])
     assert shapes_in(keep_drawings(svg, plain)) == 2          # a drawing set against other content keeps its shapes
     assert keep_drawings('One\n\nTwo', plain) == plain('One\n\nTwo')
+    typed = fenced('See:\n```text\n a  <b\n   |\n```\nThen on.', plain)   # a typed drawing keeps its lines and spaces
+    assert ' a  &lt;b\n   |</pre>' in typed and '```' not in typed and '<p>Then on.</p>' in typed
+    assert fenced('One\n\nTwo', plain) == plain('One\n\nTwo')
     # a same-day hand-back counts only when the item's own part says each slip goes back, after the item, today
     back = lambda *parts: returned_same_day({'blocks': [(5, 'Exit ticket', x) for x in parts]}, 's01-X6a')
     assert back('Read [[s01-X6a]]. Draw alone. As pairs store bins, scan, mark and return each slip privately with a cue.')

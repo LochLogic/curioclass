@@ -13,3 +13,10 @@ E2-ALG-PS-01,make,create,"Use a start, ordered steps and one repeat in a card pl
 E2-ALG-IM-03,fair,describe,Judge who gets first turn under a rule,2,2.1
 E2-SYS-HW-11,path,build,Place a part by role on a system path,2,2.1
 E2-SYS-SE-12,read,explain,Explain a consequence for the reader,2,2.1
+E2-PRO-VD-05,name,name,Name the kind of information in a box,3,3.1
+E2-PRO-VD-05,value,compare,Tell whether the value stays or changes,3,3.1
+E2-PRO-PD-04,make,create,"Start on the event, order actions and repeat the right steps for the planned passes in a tested program",3,3.1
+E2-PRO-TR-07,repair,debug,"Trace from the signal, locate the first faulty block, fix it and trace again",3,3.1
+E2-PRO-RD-06,jobs,explain,"Locate and explain the event, enclosed actions and pass count",3,3.1
+E2-PRO-RD-06,story,describe,"Recount plan, first block, test and decision in order",3,3.1
+E2-PRO-RD-06,credit,credit,Identify own work and help received,3,3.1

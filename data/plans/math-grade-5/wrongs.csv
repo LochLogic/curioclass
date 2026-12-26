@@ -1135,3 +1135,239 @@ sC-X109d,248 is more than 3,,,DD,Compares as whole numbers.
 sC-X109d,A wrong place unit in the reason,,,BB,The wrong place unit.
 sC-X109d,7.3 for the tenth,F(73;10),7.3,JJ,The wrong digit is used.
 sC-X109d,7.24,F(724;100),7.24,FF,The last digit is dropped.
+s08-X110,It doubled.,,,H,Claims a one-place digit shift doubles its value.
+s08-X111,10 × 3,10*3,30,A,Reads an exponent as a multiplier of ten.
+s08-X111,"47,000",470*100,47000,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X111,Only three ending zeros.,,,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X112,2.4600 centimeters,F(246;100),2.46,C,Multiplies a decimal by appending zeros.
+s08-X113,"6,840 meters",F(684;10)*100,6840,F,Always multiplies during conversion to a larger unit.
+s08-X114,120 meters,92+28,120,D,Labels a computed result with the unit used before conversion.
+s08-X115,23.4 kilograms,F(2340;100),23.4,I,"Uses factor 100 where the given metric relationship is 1,000."
+s08-X116,55 inches for the longer side,F(55;10)*10,55,E,Uses factor ten for feet and inches.
+s08-X118a,40,10*4,40,A,Reads an exponent as a multiplier of ten.
+s08-X118b,"35,000",350*100,35000,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X118b,Only three zeros.,,,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-X118c,7.2400,F(724;100),7.24,C,Multiplies a decimal by appending zeros.
+s08-X118d,63 meters,97-34,63,D,Labels a computed result with the unit used before conversion.
+s08-X118e,27.5 inches,275*F(10;100),27.5,E,Uses factor ten for feet and inches.
+s08-X118f,"36,500 meters",365*100,36500,F,Always multiplies during conversion to a larger unit.
+s08-X118g,16.28,814*F(2;100),16.28,H,Claims a one-place digit shift doubles its value.
+s08-X118h,57 milliliters,57*F(100;100),57,I,"Uses factor 100 where the given metric relationship is 1,000."
+s08-X118i,0,903*0,0,J,Evaluates 10^0 as zero.
+s08-M1a,46.5 meters,84-F(375;10),46.5,D,Labels a computed result with the unit used before conversion.
+s08-M1b,46.5 meters,F(465;10),46.5,D,Labels a computed result with the unit used before conversion.
+s08-M1b,0.465 centimeters,F(465;1000),0.465,D,Labels a computed result with the unit used before conversion.
+s08-M1b,"4,650 meters",465*10,4650,F,Always multiplies during conversion to a larger unit.
+s08-C1a,42.5 inches for the strip,F(425;10),42.5,E,Uses factor ten for feet and inches.
+s08-P1a,10 × 5,10*5,50,A,Reads an exponent as a multiplier of ten.
+s08-P1a,50,10*5,50,A,Reads an exponent as a multiplier of ten.
+s08-P1b,"2,300 for the first",230*10,2300,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-P1b,"4,600",230*20,4600,A,Reads an exponent as a multiplier of ten.
+s08-P1b,460,23*20,460,A,Reads an exponent as a multiplier of ten.
+s08-P1c,Both have two because the exponent is 2.,,,B,Treats the exponent as the total number of trailing zeros in every product.
+s08-P1d,0,640*0,0,J,Evaluates 10^0 as zero.
+s08-P2a,6.3800,F(638;100),6.38,C,Multiplies a decimal by appending zeros.
+s08-P2a,6.380,F(638;100),6.38,C,Multiplies a decimal by appending zeros.
+s08-P2a,127.6,638*F(20;100),127.6,A,Reads an exponent as a multiplier of ten.
+s08-P2c,2.635,F(527;10)/20,2.635,A,Reads an exponent as a multiplier of ten.
+s08-P2e,It tells how many zeros to put on.,,,C,Multiplies a decimal by appending zeros.
+s08-S1b,"28,600 meters",286*100,28600,F,Always multiplies during conversion to a larger unit.
+s08-S1c,37.5 inches,F(375;10),37.5,E,Uses factor ten for feet and inches.
+s08-S1d,0.96 feet,F(96;100),0.96,E,Uses factor ten for feet and inches.
+s08-S1d,115.2 feet,96*F(12;10),115.2,F,Always multiplies during conversion to a larger unit.
+s08-S1f,Multiply with either count choice.,,,F,Always multiplies during conversion to a larger unit.
+s08-P110-1,Twice as much.,2*700,1400,H,Doubles instead of grouping by tens.
+s08-P110-2,1.31,F(125;100)+F(6;100),1.31,x,Adds six hundredths.
+s08-P110-3,The 6 always means six ones.,6,6,x,Ignores place.
+s08-P110-4,0.580,F(580;1000),0.58,C,Appends a zero.
+s08-P110-5,0.912 on the second row,912/1000,0.912,x,Skips a column.
+s08-P110-6,76,76,76,x,Drops the interior zero.
+s08-P110-7,0.0372,F(372;1000)/10,0.0372,x,Shifts right.
+s08-P110-8,The intervals still represent tenths.,1/10,0.1,x,Ignores the change of scale.
+s08-P111-1,5.27,5+2/10+7/100,5.27,x,Loses the hundredths placeholder.
+s08-P111-2,18 for nine tens,9*2,18,H,Doubles.
+s08-P111-3,Zero for the last rung,0,0,J,Confuses the exponent with the value.
+s08-P111-4,10,10,10,B,Counts the old zero as a new one.
+s08-P111-5,100,10*10,100,x,Stops one place early.
+s08-P111-6,0,581*0,0,J,Takes the power as zero.
+s08-P111-7,10 for a step,10,10,x,Uses the number of steps as their size.
+s08-P112-1,612 for the second row,306*2,612,G,Uses two ones instead of two tens.
+s08-P112-2,200 centimeters,2*100,200,x,Counts one strip.
+s08-P112-3,149 meters,149*100/100,149,I,Uses a hundred in place of a thousand.
+s08-P112-4,20 for the power,10*2,20,A,Uses the exponent as a multiplier.
+s08-P112-4,"8,100",810*10,8100,B,Counts the existing zero as new.
+s08-P112-5,0,0,0,J,Takes the exponent as the value.
+s08-P112-6,3.0800 centimeters,30800/10000,3.08,C,Appends zeros.
+s08-P112-7,41 meters,41*100/100,41,I,Uses a hundred.
+s08-P113-1,4.96,603/100-107/100,4.96,x,Subtracts seven hundredths instead of seven tenths.
+s08-P113-2,1.6300,16300/10000,1.63,C,Appends zeros.
+s08-P113-3,135 meters,180-45,135,D,Carries the meter label onto the centimeter count.
+s08-P113-4,"728,000 kilometers",728*1000,728000,F,Multiplies when grouping.
+s08-P113-5,0.0264 kilometer,264/10000,0.0264,x,Divides one extra time.
+s08-P113-6,572 kilometers,836-264,572,D,Loses the meter label.
+s08-P114-1,3.82,3+(132-50)/100,3.82,x,Subtracts the five tenths but omits the four hundredths in the subtrahend.
+s08-P114-2,52 kilometers,1360-1308,52,D,Gives the difference the other label.
+s08-P114-3,"1,308,000 kilometers",1308*1000,1308000,F,Always multiplies.
+s08-P114-4,"817,000 kilometers",817*1000,817000,F,Multiplies instead of grouping.
+s08-P114-4,0.817 meters,817/1000,0.817,D,Keeps the old unit.
+s08-P114-5,222 centimeters,222,222,x,Stops at the full length.
+s08-P114-6,32 kilometers,3200/100,32,I,Uses one hundred at the second step.
+s08-P114-7,136 meters,136*100/100,136,x,Stops after two shifts.
+s08-P115-1,"3,621 as the second row",1207*3,3621,G,Treats three tens as three ones.
+s08-P115-2,25 milliliters,25*100/100,25,I,Uses a hundred.
+s08-P115-3,"1,295 milliliters for the remaining part",1295,1295,x,Counts the whole bottle.
+s08-P115-4,10²,10**2,100,I,Uses a hundred.
+s08-P115-5,0.659 meters,659/1000,0.659,D,Keeps the old label.
+s08-P115-6,13 liters,1300/100,13,I,Uses a hundred.
+s08-P115-7,5.4 kilograms,540/100,5.4,I,Uses a hundred.
+s08-P115-8,"3,300 milliliters",2000+1300,3300,x,Combines the volumes.
+s08-P116-1,11 units,3+8,11,x,Counts only two sides.
+s08-P116-2,5 inches for half a foot,10/2,5,E,Uses ten intervals.
+s08-P116-3,1.56 feet,156/10/10,1.56,E,Divides by ten.
+s08-P116-4,35 inches,35/10*10,35,E,Assumes ten inches per foot.
+s08-P116-5,160 grams,16/10*100,160,I,Uses a hundred.
+s08-P116-6,5.4 feet,54/10,5.4,E,Uses ten instead of twelve.
+s08-P116-7,7.8 feet,78/10,7.8,E,Divides by ten.
+s08-P118-1,3.407,3407/1000,3.407,x,Uses the number of digits.
+s08-P118-2,20,10*2,20,A,Uses the exponent as a multiplier.
+s08-P118-2,"9,200",920*10,9200,B,Loses a place.
+s08-P118-2,0 on the bottom rung,0,0,J,Uses the exponent as the value.
+s08-P118-3,3.4070,34070/10000,3.407,C,Attaches a zero.
+s08-P118-3,80,40*2,80,H,Doubles four tens.
+s08-P118-4,0.659 meters,659/1000,0.659,D,Retains the unit.
+s08-P118-4,"817,000 kilometers",817*1000,817000,F,Always multiplies.
+s08-P118-4,160 grams,16*100/10,160,I,Uses one hundred.
+s08-P118-5,60 inches,6*10,60,E,Uses ten for feet.
+s08-P118-6,45 kilometers,4500/100,45,I,Groups by hundreds.
+s08-P118-7,100,10**2,100,x,Shifts twice.
+s08-P118-8,0.28,28/100,0.28,x,Drops a zero.
+s08-P118-9,5 inches,10/2,5,E,Uses ten inches for the foot.
+s08-P118-10,10 for the missing factor,10,10,B,Loses an existing zero.
+s08-P118-11,0.6790,6790/10000,0.679,C,Appends a zero.
+s08-P118-12,"456,000 kilometers",456*1000,456000,F,Always multiplies.
+s08-P118-13,11.4 feet,114/10,11.4,E,Uses a factor of ten.
+s08-P118-14,670 meters,67*100/10,670,I,Scales by a hundred.
+s09-X119,2/10,F(1+1;4+6),1/5,A,Adds denominators when adding fractions.
+s09-X120,11/12 − 1/12 = 10/12,F(11-1;12),5/6,B,Changes a denominator without changing the numerator.
+s09-X121,96 is invalid because 24 works.,,,L,Rejects a common denominator because it is not least.
+s09-X122,2 5/8,2+F(6-1;8),21/8,C,Subtracts the smaller fractional part from the larger regardless of order.
+s09-X123,Exactly 2 meters from rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-X124,4/14,F(3+1;10+4),2/7,A,Adds denominators when adding fractions.
+s09-X124,Only 20 works because it is least.,,,L,Rejects a common denominator because it is not least.
+s09-X125,Three marks mean 3 inches.,,,G,Counts plot marks as the total measured quantity.
+s09-X125,Three equally spaced marks.,,,F,Uses unequal intervals for equal measurement increments on a plot.
+s09-X126,Four marks mean 4 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-X127,Both larger because multiplication increases size.,,,H,Believes multiplication always increases a positive quantity.
+s09-X128,Beyond 3/4 because multiplying enlarges.,,,H,Believes multiplication always increases a positive quantity.
+s09-X129,Multiplication makes all three larger.,,,H,Believes multiplication always increases a positive quantity.
+s09-X130,Every factor enlarges it.,,,H,Believes multiplication always increases a positive quantity.
+s09-X131,4/21,F(4;7*3),4/21,B,Changes a denominator without changing the numerator.
+s09-X132,Above 5/4 because multiplication enlarges.,,,H,Believes multiplication always increases a positive quantity.
+s09-X132,5/18,F(5;6*3),5/18,B,Changes a denominator without changing the numerator.
+s09-X134a,12/22,F(7+5;10+12),6/11,A,Adds denominators when adding fractions.
+s09-X134b,4/27,F(4;27),4/27,B,Changes a denominator without changing the numerator.
+s09-X134c,2 5/24,2+F(9-4;24),53/24,C,Subtracts the smaller fractional part from the larger regardless of order.
+s09-X134d,5/6 of either ribbon,F(1;2)+F(1;3),5/6,D,Combines fractions of incompatible wholes as fractions of one whole.
+s09-X134e,Exactly 1 1/2 meters by rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-X134f,Equal gaps between the three readings.,,,F,Uses unequal intervals for equal measurement increments on a plot.
+s09-X134g,Three dots mean 3 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-X134h,Larger because multiplication enlarges.,,,H,Believes multiplication always increases a positive quantity.
+s09-X134i,"Adding three works, giving 6/10.",F(3+3;7+3),3/5,I,Adds the same number to numerator and denominator to make an equivalent fraction.
+s09-X134j,Greater because the factor exceeds one.,,,J,Says multiplying zero by a factor above one makes zero larger.
+s09-X134k,"4,248 + 2,124 = 6,372",708*6+708*3,6372,K,Leaves the tens partial product in the ones position.
+s09-X134l,No because 28 works.,,,L,Rejects a common denominator because it is not least.
+s09-P1a,1 5/7 meters,1+F(2+3;3+4),12/7,A,Adds denominators when adding fractions.
+s09-P1a,Exactly 2 1/2 meters by rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-P1b,Exactly 1 1/2 meters by rounding.,,,E,Gives a benchmark estimate as the exact answer.
+s09-P0,Six marks mean 6 inches.,,,G,Counts plot marks as the total measured quantity.
+s09-P2a,Equal gaps between the three occupied positions.,,,F,Uses unequal intervals for equal measurement increments on a plot.
+s09-P2b,Four dots mean 4 liters and no difference.,,,G,Counts plot marks as the total measured quantity.
+s09-P2c,Two dots mean 2 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-P2d,Four marks mean 4 liters.,,,G,Counts plot marks as the total measured quantity.
+s09-P2e,"Four dots mean 4 liters, hence 1 liter each.",,,G,Counts plot marks as the total measured quantity.
+s09-M1a,"7,040",1408*(2+3),7040,K,Leaves the tens partial product in the ones position.
+s09-M1b,"14,616 by placing twenty tens as twenty ones.",609*(4+20),14616,K,Leaves the tens partial product in the ones position.
+s09-S1a,All products must be larger.,,,H,Believes multiplication always increases a positive quantity.
+s09-S1b1,Every factor adds copies.,,,H,Believes multiplication always increases a positive quantity.
+s09-S1b2,Zero grows when doubled.,,,J,Says multiplying zero by a factor above one makes zero larger.
+s09-S1b3,Add four to get 7/9.,F(3+4;5+4),7/9,I,Adds the same number to numerator and denominator to make an equivalent fraction.
+s09-C1a1,12/15,F(5+7;6+9),4/5,A,Adds denominators when adding fractions.
+s09-C1a2,21/24 − 1/24 = 20/24,F(21-1;24),5/6,B,Changes a denominator without changing the numerator.
+s09-C1b1,3 6/9,3+F(6;9),11/3,A,Adds denominators when adding fractions.
+s09-C1b2,3 7/12,3+F(9-2;12),43/12,C,Subtracts the smaller fractional part from the larger regardless of order.
+s09-P119-1,2/5 meter,F(2;5),2/5,A,Adds denominators.
+s09-P119-2,0.73,F(73;100),73/100,x,Drops the regrouped tenth.
+s09-P119-3,2/12,F(2;12),1/6,B,Leaves the numerator unchanged.
+s09-P119-4,1/10,F(1;10),1/10,B,Loses half the length.
+s09-P119-5,Only 15 works,,,L,Rejects the larger multiple.
+s09-P119-6,2/15,F(2;15),2/15,B,Changes only the denominator.
+s09-P119-7,10/30,F(10;30),1/3,B,Keeps the old count.
+s09-P120-1,6,8-2,6,x,Rounds the second number down.
+s09-P120-2,Exactly 2 1/2 liters,F(5;2),5/2,E,Reports the estimate as exact.
+s09-P120-3,6/10,F(7-1;10),3/5,B,Takes one tenth for one fifth.
+s09-P120-4,3/8,F(2+1;5+3),3/8,A,Adds unlike part counts and denominators.
+s09-P120-5,11/14,F(13-2;14),11/14,B,Treats two sevenths as two fourteenths.
+s09-P120-6,5/14,F(9-4;14),5/14,x,Travels backward again.
+s09-P121-1,816 for the tens row,408*2,816,K,Places twenty copies as two.
+s09-P121-2,Only 18,,,L,Rejects a larger common multiple.
+s09-P121-3,3/35,F(3;35),3/35,B,Keeps the old count after splitting.
+s09-P121-4,"3, 7, 21",,,x,Lists numbers on just one list.
+s09-P121-5,Only the first works,,,L,Treats a smaller count as a requirement.
+s09-P121-6,Reject 40,,,L,Confuses efficiency with validity.
+s09-P122-1,3.37,327+10,337,x,Keeps the traded tenth.
+s09-P122-2,Exactly 1 1/2 liters,F(3;2),3/2,E,Gives the estimate as exact.
+s09-P122-3,32/15 for the first,F(30+2;15),32/15,B,Keeps two parts after changing fifths to fifteenths.
+s09-P122-4,Reject 48,,,L,Demands the least denominator.
+s09-P122-5,3 wholes,,,x,Counts the exchanged whole twice.
+s09-P122-6,2 5/15,F(35;15),7/3,x,Discards the whole in twenty fifteenths.
+s09-P123-1,0.609 is larger,,,x,Compares 609 with 61.
+s09-P123-2,1/2 equals 1/8,F(1;8),1/8,B,Changes only the denominator.
+s09-P123-3,2 3/10,2+F(5-2;10),23/10,C,Reverses the fractional subtraction.
+s09-P123-4,Half the smaller tank,F(4;2),2,D,Counts quarters of unequal wholes as equal.
+s09-P123-5,About 3 liters,F(5;2)+F(1;2),3,x,Reverses the direction.
+s09-P123-6,Exactly 2 liters,F(5;2)-F(1;2),2,E,Substitutes the rounded gain.
+s09-P124-1,"3,618 for thirty copies",1206*3,3618,K,Places the tens row under ones.
+s09-P124-2,Exactly 1 1/2,F(36;24),3/2,E,Treats a benchmark as an exact sum.
+s09-P124-3,3/7,F(2+1;3+4),3/7,A,Adds both denominators.
+s09-P124-4,Only 24 works,,,L,Rejects a larger multiple.
+s09-P124-5,1/2 + 1/3 + 1/5,F(1;2)+F(1;3)+F(1;5),31/30,x,The last piece exceeds the gap.
+s09-P124-6,48 fails because 24 works,,,L,Confuses least with required.
+s09-P125-1,0.12,F(12;100),3/25,x,Uses hundredths instead of tenths.
+s09-P125-2,Each mark means one liter,,,G,Confuses frequency and amount.
+s09-P125-3,Use three equally spaced positions,,,F,Ignores the different gaps.
+s09-P125-4,2/6 liter for the pair,F(1+1;2+4),1/3,A,Adds unlike denominators.
+s09-P125-5,2 liters in the stack,2,2,G,Reads the height as the amount.
+s09-P125-6,1 liter each,F(4;4),1,G,Shares the count of marks.
+s09-P125-7,1/4 becomes 1/8,F(1;8),1/8,B,Keeps the old numerator.
+s09-P126-1,3/5 for the first share,F(3;5),3/5,x,Switches people and sandwiches.
+s09-P126-2,5 liters,5,5,x,Counts the shares as liters without reading their size.
+s09-P126-3,One step,1,1,F,Skips unoccupied ticks.
+s09-P126-4,Two marks at 1/8 liter total 2 liters.,1+1,2,G,Treats each observation as one liter regardless of its position.
+s09-P127-1,"1,014 for 507 × 20 in the follow-up",507*2,1014,K,Loses the tens place.
+s09-P127-2,3/4,F(3;4),3/4,x,Uses all three quarters.
+s09-P127-3,2/5,F(2;5),2/5,x,Reports only the extra part.
+s09-P127-4,3 liters,3,3,G,Counts marks as liters.
+s09-P127-5,1,1,1,x,Reports the extra copy only.
+s09-P127-6,The second grows,,,J,Expects more empty copies to make a positive amount.
+s09-P127-7,Both grow,,,J,Ignores the starting length.
+s09-P128-1,1/3,F(1;3),1/3,x,Uses the entire whole for the cut.
+s09-P128-2,Greater than 4/7,,,H,Assumes any multiplication enlarges.
+s09-P128-3,1/4 × 2/3,,,x,Labels only the added part.
+s09-P128-4,3/8,F(3;8),3/8,x,Labels the missing bands.
+s09-P128-5,The product is longer,,,H,Assumes multiplication enlarges.
+s09-P128-6,1/5,F(1;5),1/5,x,Counts only the extension.
+s09-P129-1,7/4 meter,F(7;4),7/4,x,Uses the old group size.
+s09-P129-2,13/6 is below one,,,x,Assumes all fractions are below one.
+s09-P129-3,Inspect 2/7,,,x,Uses the reference as the scale factor.
+s09-P129-4,The visible part is larger,,,H,Assumes multiplication always enlarges.
+s09-P129-5,0,0,0,x,Confuses zero change with zero copies.
+s09-P129-6,Four copies of zero go past zero,,,J,Treats extra empty copies as positive.
+s09-P129-7,It exceeds 4,,,H,Assumes multiplication always enlarges.
+s09-P130-1,2/3,F(2;3),2/3,x,Uses only the added part.
+s09-P130-2,The result is larger,,,H,Assumes every multiplication enlarges.
+s09-P130-3,0,0,0,x,Gives the change instead of the retained factor.
+s09-P130-4,Zero becomes larger,,,J,Gives an empty copy a positive extra length.
+s09-P130-5,Both always increase it,,,J,Ignores a zero start.
+s09-P120-7,3/9 for (a),F(1+2;9),1/3,B,Treats two thirds as two ninths.
+s09-P120-8,10/16,F(13-3;16),5/8,B,Treats three eighths as three sixteenths.
+s09-P121-7,Only the first works,,,L,Treats a smaller count as a requirement.

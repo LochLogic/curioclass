@@ -1,0 +1,31 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+2,3,s01-X2,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+3,4,s01-X3,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+4,5,s01-X4,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+5,6,s01-X5,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+6,7,s01-X6a,Share,5,,Private cue. Repair shielding after the opening return.
+6,7,s01-X6b,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+7,8,s01-X7,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+8,10,s01-P8,Together,7,,Review the private cue and mark the revision site.
+10,13,sulfur record,Partners,5,,Conference before eight minutes of independent revision.
+8,9,s01-X8,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+9,10,s01-X9,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+10,11,s01-X10,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+11,12,s01-X11,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+12,13,s01-X12,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+13,14,s01-X13,Warm-up,5,,Private cue. Use the matching contrast before independent work.
+14,15,s01-X14,On your own,1,Private cue before selection. Collect immediately. Repair day 16.,Private cue. Use the matching contrast before independent work.
+15,16,s01-E1,Groups,1,,Return privately with R and both transfers during sorting. R is final.
+15,16,s01-E2,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E3,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E4,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E5,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E6,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+15,16,s01-E7,On your own,1,,Return privately with R and both transfers during sorting. Use written cue in the ten-minute revision block.
+16,17,revised transfer packet,Warm-up,1,,Return final scores privately in folders.
+16,17,s02-R1,Warm-up,1,,Private folder return. Use unit 2 repair on day 18.
+16,17,s02-R2,Warm-up,1,,Private folder return. Use unit 2 repair on day 18.
+8,10,sulfur record,Together,1,,Distribute the record with written feedback before review.
+15,16,transfer packet,Groups,2,,Return written feedback. Revise both in the independent revision block.
+16,17,s01-X16a s01-X16b s01-X16c s01-X16d s01-X16e s01-X16f s01-X16g,Warm-up,1,,Return only the assigned response in the private folder with readiness on the reverse.

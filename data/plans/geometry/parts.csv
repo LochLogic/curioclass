@@ -1,0 +1,12 @@
+code,part,verb,text,stretch,unit
+G-CO.A.1,definitions,Know,"Know precise definitions of circle, segment, angle, parallel and perpendicular lines.",1,1.1
+G-CO.D.12,moves,Make,"Make copies of segments and angles, bisect both, construct perpendiculars through points on and off a line and a parallel through an outside point.",1,1.1
+G-CO.D.13,inscribe,Construct,"Construct an inscribed regular hexagon, equilateral triangle and square.",1,1.1
+G-CO.A.2,functions,Compare,Compare transformations as point functions by distance and angle preservation.,1,1.2
+G-CO.A.3,symmetry,Describe,Describe all rotations and reflections preserving each polygon family.,1,1.2
+G-CO.A.4,rules,Develop,"Develop point rules for reflections, translations and rotations including fixed cases.",1,1.2
+G-CO.A.5,images,Draw,Draw images under all three motions and specify a matching sequence.,1,1.2
+G-CO.C.9,lines,Prove,Prove vertical and parallel-line angle results and conjecture the equal-distance locus.,1,1.3
+G-CO.C.10,sum,Prove,Prove the triangle angle sum.,1,1.3
+G-MG.A.1,shape,Use,Use geometric shapes to approximate a boundary.,1,1.3
+G-MG.A.3,design,Apply,Apply geometric methods to a design with constraints.,1,1.1

@@ -1,0 +1,46 @@
+item_id,shown,compute,value,error,note
+s01-R1,It stops.,,,A,Zero net force means zero velocity.
+s01-R2,The 6 kg trolley.,,,D,Greater mass gives greater acceleration at fixed net force.
+s01-R3,The large trolley exerts more force.,,,B,Unequal motion means unequal interaction forces.
+s01-R4,"9 m/s², the last reading.",,,C,Acceleration equals a velocity reading.
+s01-R5,c = n + 4.,,,L,A fixed price per item is an added fixed charge.
+s01-X1,The front speeds up so it gets a longer arrow.,,,B,Unequal motion means unequal interaction forces.
+s01-X2,More than 13 N because the small pad moves farther.,,,B,Unequal motion means unequal interaction forces.
+s01-X3,The acceleration is -7 cm/s.,,,C,Acceleration equals a velocity reading.
+s01-X4,14 m/s² from the last height.,,,C,Acceleration equals a velocity reading.
+s01-X5,Both accelerations are 1.10.,,,C,Acceleration equals a velocity reading.
+s01-X6,The heavier cart has +0.54 N net.,,,E,The applied pull alone is the net force.
+s01-X6,Tripling mass triples acceleration.,,,D,Greater mass gives greater acceleration at fixed net force.
+s01-X7,Both fall rates are 1.80 because that is the last velocity.,,,C,Acceleration equals a velocity reading.
+s01-X8,Brightness caused the increase.,,,F,A correlation identifies its cause.
+s01-X8,Only the motor contributes to the sum.,,,E,The applied pull alone is the net force.
+s01-X9,Use -8.8 N alone to get -4 m/s².,,,E,The applied pull alone is the net force.
+s01-X10,Afterward +1 + 12 = +13 kg·m/s.,,,G,Total momentum adds speed magnitudes.
+s01-X11,Initially 0.300 + 0.100 = 0.400 kg·m/s.,,,G,Total momentum adds speed magnitudes.
+s01-X11,Each block keeps its own momentum.,,,H,Each object's momentum stays constant during contact.
+s01-X12,The buffer keeps +0.40 m/s throughout.,,,H,Each object's momentum stays constant during contact.
+s01-X13,Belt contact is internal to the trays.,,,I,The boundary makes no difference to external forces.
+s01-X14,The parcel gets a larger force.,,,B,Unequal motion means unequal interaction forces.
+s01-X15,Repeated small changes prove exact conservation.,,,M,Repeated agreement proves a law exactly.
+s01-X16,The faster float requires more force.,,,B,Unequal motion means unequal interaction forces.
+s01-X16,Final total is +1.35 from magnitudes.,,,G,Total momentum adds speed magnitudes.
+s01-E1,B has acceleration 8 from its final velocity.,,,C,Acceleration equals a velocity reading.
+s01-E1,Double mass doubles acceleration.,,,D,Greater mass gives greater acceleration at fixed net force.
+s01-E1,The report proves the motor caused it.,,,F,A correlation identifies its cause.
+s01-E1,Repeats prove exactness.,,,M,Repeated agreement proves a law exactly.
+s01-E1,Proof upgrades a law to a theory.,,,K,A proved law becomes a theory.
+s01-E2,Total 4 + 1.2 = 5.2 so velocity is 1.3 m/s.,,,G,Total momentum adds speed magnitudes.
+s01-E2,Each retains its momentum.,,,H,Each object's momentum stays constant during contact.
+s01-E2,Brake is internal to sled pair.,,,I,The boundary makes no difference to external forces.
+s01-E2,The lost 1.2 disappears.,,,J,Momentum disappears during braking.
+s01-X18a,7 m/s² from final velocity.,,,C,Acceleration equals a velocity reading.
+s01-X18b,Doubling mass doubles acceleration.,,,D,Greater mass gives greater acceleration at fixed net force.
+s01-X18c,F = a/m because acceleration increases with mass at fixed force.,,,D,Greater mass gives greater acceleration at fixed net force.
+s01-X18d,The heavier one accelerates three times faster.,,,D,Greater mass gives greater acceleration at fixed net force.
+s01-X18e,Load alone must have caused the difference.,,,F,A correlation identifies its cause.
+s01-X18f,This proves the law exactly.,,,M,Repeated agreement proves a law exactly.
+s01-X18g,Proof turns a law into theory.,,,K,A proved law becomes a theory.
+s01-X18h,The brush is internal.,,,I,The boundary makes no difference to external forces.
+s01-X18i,Total +1.2 kg·m/s from adding magnitudes.,,,G,Total momentum adds speed magnitudes.
+s01-X18j,Neither cart changes momentum.,,,H,Each object's momentum stays constant during contact.
+s01-X18k,The momentum disappears.,,,J,Momentum disappears during braking.

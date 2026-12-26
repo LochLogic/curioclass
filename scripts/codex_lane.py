@@ -213,6 +213,12 @@ READ_PLANS = os.environ.get('CURIO_READ_PLANS', '1').strip() != '0'
 # only the contributor read and fix loop, then ends. CURIO_AHEAD_GREEN_PARENT=1: a section whose unit plan node a
 # Claude read holds does not count toward CURIO_AHEAD.
 FIX_ROUNDS = max(1, int(os.environ.get('CURIO_FIX_ROUNDS', '1') or 1))
+# CURIO_FIX_PATIENCE=N (2026-12-25; default 1): the fix loop gives up only after N rounds in a row whose FIRM count is not
+# below the lowest so far. A cold re-read often finds faults the read before it missed, so one flat count is no proof the
+# fixes failed. From 2 up, a fix job also gets the reports of the rounds before, so it does not bring an old fault back.
+FIX_PATIENCE = max(1, int(os.environ.get('CURIO_FIX_PATIENCE', '1') or 1))
+PAST_NOTE = ('\n\nEARLIER ROUNDS. The reports below were fixed in rounds before this one. Do not redo them: check that nothing '
+             'you change now brings one of their faults back.\n\n')
 READS_ONLY = os.environ.get('CURIO_READS_ONLY', '').strip()
 AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not in ('', '0')
 AHEAD_DAYS = os.environ.get('CURIO_AHEAD_DAYS', '').strip() not in ('', '0')   # only DAY jobs wait, only written days count
@@ -1050,6 +1056,10 @@ class Lane:
                              ('days', ', '.join('%d' % a if a == b else '%d to %d' % (a, b) for a, b in runs(dnums))
                               or '(none written yet)'), ('keep', ', '.join(keep) or 'none')):
                     text = text.replace('{%s}' % k, v)
+                past = [p for p in pend.get('past', []) if (ROOT / p).exists() and p not in pend['reports']]
+                if past:
+                    reports += PAST_NOTE + '\n\n'.join('=== %s ===\n%s' % (p, (ROOT / p).read_text(encoding='utf-8'))
+                                                      for p in past)
                 text += reports + NO_BROWSER + python_note() + packet(course, 'DAY', sec)
                 step = dict(num='rd%sf' % sec + ('' if rnd == 1 else str(rnd)), kind='PLAN-FIX', course=course,
                             detail='read fix %s round %d' % (sec, rnd), file='', gate=None)
@@ -1103,14 +1113,20 @@ class Lane:
                 return 'ok'
             prev = pend.get('firm')
             prev = firm_count(pend['reports']) if prev is None else prev
-            if prev and firm >= prev:
+            flat = int(pend.get('flat', 0)) + 1 if prev and firm >= prev else 0
+            if flat >= FIX_PATIENCE:
                 self.log('%s %s: FIRM count did not drop in fix round %d (%d before, %d now); the loop stops, the FAIL '
                          'waits for Claude\'s fix pass' % (course, sec, rnd, prev, firm))
                 self.end_fix(key, now_fail)
                 return 'ok'
             self.log('%s %s: re-read after fix round %d failed (%d FIRM, %d before); next round' % (
                 course, sec, rnd, firm, prev))
-            pend = {'reports': now_fail, 'fixed': False, 'round': rnd + 1, 'firm': firm}
+            past = pend.get('past', []) + pend['reports'] if FIX_PATIENCE > 1 else []
+            pend = {'reports': now_fail, 'fixed': False, 'round': rnd + 1, 'firm': min(firm, prev or firm) if flat else firm}
+            if flat:
+                pend['flat'] = flat
+            if past:
+                pend['past'] = past
             self.save_fix(key, pend)
 
     def save_fix(self, key, pend):
@@ -2895,7 +2911,7 @@ def self_test():
     import chain
     g = globals()
     names = ('ROOT', 'LANES_DIR', 'LANE_READS', 'DAY_REWRITE', 'AHEAD', 'POLL', 'SOFT_FLOOR', 'codex_left',
-             'FIX_ROUNDS', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'AHEAD_DAYS', 'claimed')
+             'FIX_ROUNDS', 'FIX_PATIENCE', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'AHEAD_DAYS', 'claimed')
     keep, skeep = {k: g[k] for k in names}, (stamp.ROOT, stamp.STAMPS)
     lanes_keep = dict(LANES)
     with tempfile.TemporaryDirectory() as t:
@@ -3307,6 +3323,24 @@ def _self_test_loop(R, stamp, old_dir):
     lane.reads_loop()
     assert len(events) == n and len(syncs) == 3 and (old_dir.parent / 'STOP').exists(), syncs
     (old_dir.parent / 'STOP').unlink()
+
+    # 18. CURIO_FIX_PATIENCE=2: one flat count goes on, with the earlier reports in the next fix; two in a row stop
+    (lane.dir / 'READS_ONLY').unlink()
+    lane.pause_until = 0
+    g['LANE_READS'], g['FIX_ROUNDS'], g['FIX_PATIENCE'] = '1', 5, 2
+    line = 'Line: days %s 6' % c
+    for n, (counts, end, want) in enumerate([((1, 1), 'PASS', 'pass'), ((2, 2), 'FAIL', 'fail')]):
+        events.clear()
+        reset_reads()
+        _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6, patience %d\n' % n)
+        script[:] = [rep_('FAIL', line, k) for k in counts] + [rep_(end, line, 3) if end == 'FAIL' else rep_(end, line)]
+        fixes['rd1.3f'], fixes['rd1.3f2'] = edit(3, 6, 'p%d' % n), edit(3, 6, 'q%d' % n)
+        assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f', 'rd1.3f2'], (events, script)
+        texts = [e[3] for e in events if e[0] == 'job']
+        assert 'EARLIER ROUNDS' not in texts[0] and 'EARLIER ROUNDS' in texts[1]
+        assert all('EARLIER ROUNDS' not in x[2] for x in reads())                              # the re-read stays cold
+        reset_reads()
+        assert node_state('day:%s:6' % c) == want and lane._json('read-fixes.json') == {}
 
 
 def _self_test_merge(G, stamp):

@@ -1,0 +1,34 @@
+STATUS: FAIL
+Line: section math-grade-5 8.2
+
+I read the complete section plan, all 21 supporting pieces, the unit plan, the relevant course rules and ledger rows, and the five days against them. The assessment sequence preserves the distinction between scored metric work and formative customary work. The printed questions match their item rows, and the answers checked are mathematically sound. One timing conflict remains on day 115. The section needs a correction before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u08-2.md:152,155` | FIRM | timing | `s08.md:107,113` protects ten modeling minutes on day 115. The section allocates one minute to returning slips, four to the number line and five to the chart. That gives 1 + 4 + 5 = 10 elapsed minutes but only 9 modeling minutes. It then counts ten toward major work. The stated allocation delivers 5 + 9 + 6 + 9 = 29 of the 30 major minutes required by `s08.md:21` and `scope-and-sequence.md:152`. The same sequence appears in `d115.md:41-47`. | Put the previous slips face down in a separate compartment of the folders before class. After collecting M1, have students retrieve them while the teacher models the first liter-to-milliliter relationship for one minute. Follow with four minutes on the line and five on the chart. State the simultaneous return and modeling in both files. |
+| `u08-2.md:37-49,65-85` | SOFT | other | Several prompts have been reworded since `s08.md:121-131`. The corresponding pieces and `items.csv` agree, and the changes preserve the mathematics. The unit plan still contains the older wording. | Have the lead synchronize the unit's copies of X114, X115, X116 and X118 questions 3, 4, 7 and 8 with the current item stems. Make the same wording reconciliation for P2(b) and P2(d) at `s08.md:54`. |
+| `u08-2.md:213,227` | SOFT | handoff | The instruction to rewrite one earlier part does not explicitly distinguish an earlier scored decision from C1 or an exit. The folder contains all three kinds of work. Only a scored decision can have a second mark beside its first mark. | Specify that students rewrite one scored M1, P1, P2 or S1 part. When an exit or C1 triggered the repair, select a related scored part. Keep C1 and the exits unscored. |
+
+Counts: 1 FIRM, 2 SOFT.
+
+Data fixes for the lead: none for the section's current questions or answers. The timing correction can retain the one-minute handback in `handbacks.csv:132` if the simultaneous modeling is explicit.
+
+For the layer above:
+
+- `source-map.csv:101,103-104` moves five minutes of repeated independent work from days 113, 115 and 116 into the shorter openings of days 114, 116 and 118 respectively. `s08.md:109` gives days 114 and 116 only three opening minutes each. Five minutes cannot fit in three. Day 118 has six minutes for returning and checking the assessment, leaving no five-minute practice slot. Reconcile those three source-map rows with the unit's shorter schedule. Identify the repeated cases that can be omitted after representative practice, or name actual replacement slots without displacing the protected checks and repairs.
+- `s08.md:168` gives day 117 ten seconds per student to scan fifteen short decisions and assign a route. That is at most 0.67 seconds per decision before writing the letter and number. Day 118 also allows ten seconds per student for all circled differences and the revision. These are unusually tight estimates. Time a representative set of papers before treating the fifteen-minute marking budget as established. The section follows the unit's stated budget, so I have not charged it another finding.
+
+For the layers below: Day 115's shorter schedule falls below the individual-work floor. Day 114's partner allocation and day 117's home routing need minor clarification. See the days report.
+
+Checked / not checked:
+
+- Read the eleven section fields, the opener, four keys, and both print sizes of all eight student pieces. Compared the 33 exit and assessment item stems with each applicable print version. All matched, including both copies of each double slip.
+- Checked the 22 scored decisions, separate C1 feedback, error routes A through J, saved-work windows, model withdrawal, materials, safety provisions and incoming and outgoing handbacks.
+- Both requested `dayshape.py report` commands returned no finding for section 8.2. Their four reported exceptions belong to other sections.
+- The full `lesson.py check` stopped because the sandbox had no usable temporary directory. `frame.py check math-grade-5` returned zero failures. The supplementary course-scoped lesson check with printing disabled returned zero failures across all five days and their pieces.
+- Verified the public base lessons for [metric length](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-5/lesson.html), [metric liquid volume](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-6/lesson.html) and [customary length](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-7/lesson.html). Their instructional purposes support the adaptations.
+- The misconception register is explicitly from memory in the source material. Timing estimates remain untested. I did not inspect rendered pages, conduct a classroom trial or perform a separate blind key read.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:math-grade-5:8.2": {"courses/math-grade-5/u08-2/conversions-large.md": "e26d6021d2ad7c8b", "courses/math-grade-5/u08-2/conversions.md": "8413407bfe0fb2fe", "courses/math-grade-5/u08-2/exit-114-large.md": "8175d0354794c842", "courses/math-grade-5/u08-2/exit-114.md": "efe3ef7bfd9f5d18", "courses/math-grade-5/u08-2/exit-115-large.md": "af3c70aa69163f73", "courses/math-grade-5/u08-2/exit-115.md": "e23debebce3e3ad2", "courses/math-grade-5/u08-2/exit-116-large.md": "5d8be43715f41253", "courses/math-grade-5/u08-2/exit-116.md": "611d4712ca2ca8b8", "courses/math-grade-5/u08-2/exit-118-large.md": "254405c682d4ea53", "courses/math-grade-5/u08-2/exit-118.md": "6add8f7085d27711", "courses/math-grade-5/u08-2/key-board.md": "243acc7204072eab", "courses/math-grade-5/u08-2/key-check.md": "561873d2feae56e9", "courses/math-grade-5/u08-2/key-exits.md": "5f9fd25d7918efff", "courses/math-grade-5/u08-2/key-saved.md": "54b95a7fd3b1def0", "courses/math-grade-5/u08-2/opener.md": "33bbbbec00510d22", "courses/math-grade-5/u08-2/powers-large.md": "c846f24bda24ad02", "courses/math-grade-5/u08-2/powers.md": "c40e6cb2b247ef49", "courses/math-grade-5/u08-2/ribbon-large.md": "4f6f8638a82a0077", "courses/math-grade-5/u08-2/ribbon.md": "a545a2e906ed13cf", "courses/math-grade-5/u08-2/strip-large.md": "02c453bf5557dc63", "courses/math-grade-5/u08-2/strip.md": "323a462afe3eb07c", "docs/courses/math-grade-5/u08-2.md": "8599e734d71f30cb"}} -->

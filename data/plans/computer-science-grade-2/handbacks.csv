@@ -40,3 +40,12 @@ from_day,to_day,what,where,minutes,error,note
 8,12,s02-P8-5 s02-P8-6,Reteach,0,,Enclose the unscored trial note in the private folder for the first replay with s02-E1.
 9,12,s02-P9-6,Reteach,0,,Enclose the unscored trial note in the private folder for the first replay with s02-E1.
 12,13,s02-X12 s02-P12-X2 s02-P12-X3 s02-P12-X4,own,1,,Return day 12 slips and Exit boxes privately with the marked next step during On your own. Keep original marks separate.
+13,14,s03-X13a s03-X13b,own,5,,One shared five-minute replay including private return.
+14,15,s03-X14,own,5,,One shared five-minute replay including private return.
+15,16,s03-X15 s03-P15-1,own,5,,One shared five-minute replay including private return.
+16,17,s03-X16,own,5,,One shared five-minute replay including private return.
+17,18,s03-X17 s03-P17-1,own,5,,Return and replay together privately. On day 17 finish 11 more pairs in 22 additional minutes before day 18.
+17,20,s03-E4a,reteach,0,,Return the individual record with E18. Score from notes on day 18 after all hearings. Include unscored product notes.
+18,20,s03-X18a s03-X18b,reteach,5,,"One shared replay with assessment. Hear missed cues in pairs, flag unheard parts for R4. Keep oral marks blank unless heard."
+19,20,s03-E1a s03-E1b s03-E2 s03-E3 s03-E4b s03-E4c,warm-up,1,,Return face down only after remaining 21 private turns in 35 additional minutes. Open in reteach before recording scores.
+20,21,s03-X20a s03-X20b s03-P20-X3 s03-P20-X4 s03-P20-X5 s03-P20-X6 s03-P20-X7,Warm-up,1,,Return private retry cues before any new score.

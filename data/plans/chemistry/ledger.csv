@@ -183,3 +183,1499 @@ chemistry,s11,,term,extraction,progression row chem-resource-cost-benefit (HS-ES
 chemistry,s11,,term,recycling,progression row chem-resource-cost-benefit (HS-ESS3-2),planned,
 chemistry,s11,,term,reuse,progression row chem-resource-cost-benefit (HS-ESS3-2),planned,
 chemistry,s11,,term,reclamation,progression row chem-resource-cost-benefit (HS-ESS3-2),planned,
+chemistry,u01-1,,term,atom,review of science-grade-7 u01-4 day 18. Retained through regrouping.,planned,no
+chemistry,u01-1,,term,molecule,review of science-grade-7 u01-4 day 19. A separate group of atoms.,planned,no
+chemistry,u01-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Count every kind separately.,planned,no
+chemistry,u01-1,,term,regroup,review of science-grade-7 u01-3 day 15. Keep the same particles.,planned,no
+chemistry,u01-1,,term,chemical reaction,review of science-grade-7 u01-3 day 14. A new substance has a new property profile.,planned,no
+chemistry,u01-1,,term,property profile,review of science-grade-7 u01-2 day 7. Compare recorded properties.,planned,no
+chemistry,u01-1,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18. Labels in the retrieval.,planned,no
+chemistry,u01-1,,term,charge,review of science-grade-8 u03-3 day 63. Same kinds repel and different kinds attract.,planned,no
+chemistry,u01-1,,term,"attract, repel",review of science-grade-8 u03-1 day 51. Pull toward each other or push apart across a gap.,planned,no
+chemistry,u01-1,,term,trait,review of science-grade-3 u03-2 day 43. Use the supplied sample definition.,planned,no
+chemistry,u01-1,,term,proportion,review of biology s07 [proportion]. planned only. Compare counts out of the same total.,planned,no
+chemistry,u01-1,,term,inference,review of science-grade-2 u02-3 [inference]. planned only. Supply a possible explanation beside what was observed.,planned,no
+chemistry,u01-1,,term,mass,review of science-grade-7 s01 [mass]. planned only. Supply the meaning for E1.,planned,no
+chemistry,u01-1,,term,contact force,review of science-grade-4 s01 [contact force]. planned only. Explain bulk resistance from outer regions.,planned,no
+chemistry,u01-1,,term,claim,review of science-grade-3 u03-3 day 52. Link to an observation.,planned,no
+chemistry,u01-1,,term,evidence,review of science-grade-3 u03-3 day 52. Use a supporting observation.,planned,no
+chemistry,u01-1,,model,particle-model,review of biology s03 [particle-model]. planned only. Supply particle diagrams before adding charge.,planned,
+chemistry,u01-1,,model,patterns,review of biology s07 [patterns]. planned only. Start with the invented sample record.,planned,
+chemistry,u01-1,,model,claim-evidence-reasoning,review of biology s08 [claim-evidence-reasoning]. planned only. Rebuild the link from observations.,planned,
+chemistry,u01-1,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20. Count all labeled atoms.,planned,
+chemistry,u01-1,,routine,question board,"review of science-grade-7 u01-2 day 10. Group questions by structure, prediction and products.",planned,
+chemistry,u01-1,,term,element,review of biology s03 [element]. planned only. Supply proton identity on day 3.,planned,yes
+chemistry,u01-1,,term,nucleus,review of science-grade-8 s05 [nucleus]. planned only. Define the atomic center independently of any other sense.,planned,yes
+chemistry,u01-1,,term,proton,Positive nuclear particle.,planned,yes
+chemistry,u01-1,,term,neutron,Neutral nuclear particle.,planned,yes
+chemistry,u01-1,,term,electron,Negative particle outside the nucleus.,planned,yes
+chemistry,u01-1,,term,mass number,Proton and neutron total for the given atom.,planned,yes
+chemistry,u01-1,,term,atomic number,Proton count fixes table order.,planned,yes
+chemistry,u01-1,,term,periodic table,Model of repeating properties in proton order.,planned,yes
+chemistry,u01-1,,term,period,Horizontal row tied to occupied levels.,planned,yes
+chemistry,u01-1,,term,group,Vertical column of related elements.,planned,yes
+chemistry,u01-1,,term,energy level,"A ring represents a level, never a path.",planned,yes
+chemistry,u01-1,,term,valence electron,An outer electron in these main-group examples.,planned,yes
+chemistry,u01-1,,term,first ionization energy,Relative energy for first electron removal from a neutral gaseous atom.,planned,yes
+chemistry,u01-1,,term,shielding,Inner electrons reduce the nuclear pull felt by outer electrons.,planned,yes
+chemistry,u01-1,,term,reactivity,How readily a substance reacts under stated conditions.,planned,yes
+chemistry,u01-1,,term,ion,Charged particle after electron loss or gain here.,planned,yes
+chemistry,u01-1,,term,prediction,A forecast to test against a record.,planned,yes
+chemistry,u01-1,,term,observation,What the record reports.,planned,yes
+chemistry,u01-1,,notation,element symbol and formula subscript,Read atom labels and counts on day 1.,planned,
+chemistry,u01-1,,notation,mass label and particle charge signs,Day 2 distinguishes a count from a charge.,planned,
+chemistry,u01-1,,notation,raised ion charge,Day 5 gives charge size and sign.,planned,
+chemistry,u01-1,,model,periodic-table,Day 3 starts with proton order. Add outer counts and first removal on day 4.,planned,
+chemistry,u01-1,,model,charged atom with occupied levels and shielding,Revise the public drawing on day 5.,planned,
+chemistry,u01-1,,model,contact between approaching outer electron clouds,Keep nuclei apart on the page and desk inset.,planned,
+chemistry,u01-1,,routine,predict before the test,review of science-grade-3 u04-2 [predict before the test]. planned only. Commit before opening the paper fold.,planned,
+chemistry,u01-1,,material,reusable main-group table and folded charge panels,Issued on day 2.,planned,
+chemistry,u01-1,,material,large labeled paper atom counters,Reuse the class set for regrouping and charge balance.,planned,
+chemistry,u01-1,,case,"lithium, sodium and potassium in water beside unchanged neon",Anchor from the unit observation sources. No chemical work.,planned,
+chemistry,u01-1,,text,alkali and neon qualitative observation cards,No controlled rate claim.,planned,
+chemistry,u01-1,,case,two carbon dioxide molecules regrouped,Day 1 retrieval only.,planned,
+chemistry,u01-1,,case,C2H6 compared with C2H4 plus H2 and successive trait samples,Invented for practice. Day 1 retrieval.,planned,
+chemistry,u01-1,,case,sealed equal volumes of unequal mass with a deciding question,Invented for practice. E1 only.,planned,
+chemistry,u01-1,,case,water regrouping and partial charge regions,Day 2 retrieval and evidence work.,planned,
+chemistry,u01-1,,text,"positive, neutral and negative location clues",Day 2 class evidence cards.,planned,
+chemistry,u01-1,,case,neutral fluorine-19 reconstruction,E2 only.,planned,
+chemistry,u01-1,,case,boron through oxygen strip and two lithium nuclei,Day 3 order and position practice.,planned,
+chemistry,u01-1,,case,argon to potassium row break,E3 only.,planned,
+chemistry,u01-1,,case,period 2 pull and anchor outer counts,Day 4 reveal.,planned,
+chemistry,u01-1,,case,silicon and chlorine outer count and removal,E4 only.,planned,
+chemistry,u01-1,,case,sodium charge inset and two sheets in contact,Day 5 model explanation.,planned,
+chemistry,u01-1,,case,anonymous equal outer counts with unequal inner levels,Invented for practice. E5 only.,planned,
+chemistry,u01-2,,model,separate molecules and an extended crystal grid,review of science-grade-7 u01-4 day 19. Extend with electrical attraction.,planned,
+chemistry,u01-2,,model,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u01-2 day 12. Day 10 gap argument.,planned,
+chemistry,u01-2,,term,crystal,review of science-grade-7 u01-4 day 19. Repeating arrangement.,planned,no
+chemistry,u01-2,,term,bond,review of biology s03 [bond]. planned only. Supply the distinct mechanisms.,planned,no
+chemistry,u01-2,,term,reactant,review of biology s03 [reactant]. planned only. Starting substance.,planned,no
+chemistry,u01-2,,term,product,review of biology s03 [product]. planned only. Substance formed.,planned,no
+chemistry,u01-2,,term,electron transfer,Electron loss and gain leave opposite ions.,planned,yes
+chemistry,u01-2,,term,ionic bond,Attraction between opposite ions.,planned,yes
+chemistry,u01-2,,term,covalent bond,Shared electrons attracted to both nuclei.,planned,yes
+chemistry,u01-2,,term,shared pair,Two electrons counted at both bonded atoms.,planned,yes
+chemistry,u01-2,,term,combustion,Burning in oxygen on the day 7 card.,planned,yes
+chemistry,u01-2,,term,product prediction,Use outer electrons to forecast a product before examining evidence.,planned,yes
+chemistry,u01-2,,term,double bond,Two shared pairs between the same atoms.,planned,yes
+chemistry,u01-2,,notation,"single, double and triple lines",One line per shared electron pair on day 7.,planned,
+chemistry,u01-2,,notation,reaction arrow and number before a formula,Day 10 reads yields and counts whole units.,planned,
+chemistry,u01-2,,model,charge balance in a repeating ionic array,Use a neutral collection to infer its simplest ratio.,planned,
+chemistry,u01-2,,model,outer dots and shared bond lines,Day 7 extends the particle model.,planned,
+chemistry,u01-2,,routine,"independent record, private cue, revision and selection","Start R on day 8. Return on day 10, revise on day 13, finalize on day 14 and select on day 15.",planned,
+chemistry,u01-2,,investigation,predict a gap before reading the discovery record,Day 9 paper model test. Qualify the evidence.,planned,
+chemistry,u01-2,,text,dry oxygen and lithium product panel,Invented for practice. Day 6.,planned,
+chemistry,u01-2,,case,lithium oxide in dry oxygen and doubled sets,Invented for practice. Day 6 ratio model.,planned,
+chemistry,u01-2,,case,X below Y and the aluminum oxide ratio,Invented for practice. E6 only.,planned,
+chemistry,u01-2,,case,lithium chloride array beside methane sharing,Day 7 structural contrast.,planned,
+chemistry,u01-2,,case,N2 and O2 shared pairs,Day 7 line and dot conversion.,planned,
+chemistry,u01-2,,case,nitrogen with hydrogen and magnesium with fluorine,E7 only.,planned,
+chemistry,u01-2,,case,lithium and sodium shielding and a chlorine molecule,"Day 8 feedback panels, separate comparisons.",planned,
+chemistry,u01-2,,case,"sulfur-32 table, bond and contact record",R reserved for day 8 independent work.,planned,
+chemistry,u01-2,,case,sulfur and selenium removal,E8 comparison only.,planned,
+chemistry,u01-2,,text,gap below aluminum and later gallium evidence,Day 9. Check the paired density evidence before printing.,planned,
+chemistry,u01-2,,case,gallium placement and a limit of prediction,Day 9 historical case.,planned,
+chemistry,u01-2,,case,Q and Z placement from hydrogen observations,Invented for practice. E9 only.,planned,
+chemistry,u01-2,,text,heated sodium and chlorine observation panel,Invented for practice. Day 10 prediction first.,planned,
+chemistry,u01-2,,case,sodium chloride ion record and conserved nuclei,Invented for practice. Day 10.,planned,
+chemistry,u01-2,,case,magnesium chloride correction of MgCl,Invented for practice. E10 only.,planned,
+chemistry,u01-2,,case,"magnesium and calcium water comparison, calcium oxide, HBr and SiH4",T1 only on day 15. Exclude from every example.,planned,
+chemistry,u01-3,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60. Apply the counting routine to a different reacting system.,planned,
+chemistry,u01-3,,term,credible source,review of science-grade-7 u04-4 day 89. One we have good reason to trust.,planned,no
+chemistry,u01-3,,term,reliability,review of biology s09 [reliability]. planned only. Check methods and independent observations.,planned,no
+chemistry,u01-3,,term,state change,review of science-grade-7 u01-3 day 16. Day 16 readiness only.,planned,no
+chemistry,u01-3,,term,evaporation,review of science-grade-7 u01-4 day 21. Day 16 readiness only.,planned,no
+chemistry,u01-3,,routine,trace water particles through evaporation and condensation,review of science-grade-7 u01-3 day 16. Readiness uses the evaporation direction.,planned,
+chemistry,u01-3,,term,synthetic material,"review of science-grade-7 u04-4 day 88. Made by people through a chemical change, starting from natural resources.",planned,no
+chemistry,u01-3,,term,gas spectroscopy,Identify gases by light patterns in the supplied records.,planned,yes
+chemistry,u01-3,,term,detection limit,Smallest reliably distinguishable signal in these reports.,planned,yes
+chemistry,u01-3,,model,consensus periodic model,"Join the evidence link, particle model, patterns and table on day 14.",planned,
+chemistry,u01-3,,routine,compare test scope before revising an explanation,"Check conditions, methods and independent runs under consistent laws.",planned,
+chemistry,u01-3,,case,elemental carbon with excess oxygen,Invented for practice. Day 11 atom and bond record.,planned,
+chemistry,u01-3,,case,methane exhaust with an unused oxygen pair,"Invented for practice. E11 tracks the spectator and all bonds, distinct from the grade 7 incomplete draft.",planned,
+chemistry,u01-3,,case,ethene double bond against a methane expectation,Day 12 structure only.,planned,
+chemistry,u01-3,,case,propane overlay with a misplaced hydrogen pool,E12 only.,planned,
+chemistry,u01-3,,text,two gas reports at different oxygen supplies,Invented for practice. Day 13.,planned,
+chemistry,u01-3,,case,carbon dioxide in excess oxygen and carbon monoxide with restricted oxygen,Invented for practice. Day 13 revision.,planned,
+chemistry,u01-3,,case,XCl prediction and repeated XCl2 composition,Invented for practice. E13 only.,planned,
+chemistry,u01-3,,case,"U and V solid ratio, contact and revision",Invented for practice. E14 only.,planned,
+chemistry,u01-3,,case,unbranched C4H10 sharing and complete combustion,T2 only. Keep both reports sealed until day 15.,planned,
+chemistry,u01-3,,text,two fictional detector reports with a separate condensed water check,Invented for practice. T2 only.,planned,
+chemistry,u01-3,,case,boron-11 table address,Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,unlabeled group 1 strip oriented from water evidence,Invented for practice. Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,"potassium fluoride edge, HCl pair or carbon ring site",Day 16 parallel alternatives by bonding need.,planned,
+chemistry,u01-3,,case,O2 regrouped as O3 with a presence sensor,Invented for practice. Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,book and shelf supporting push,Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,water particle motion and spacing through evaporation,Day 16 unit 2 readiness only.,planned,
+chemistry,u01-3,,case,factory cellulose transformed into a new fiber,Invented for practice. Day 16 unit 2 readiness only.,planned,
+chemistry,u02-1,,routine,question board,"review of science-grade-7 u01-2 day 10. Group by shape, disappearance and remaining marks.",planned,
+chemistry,u02-1,,routine,question board for chemistry,review of chemistry u01-1. planned only. Use a fresh board with three columns.,planned,
+chemistry,u02-1,,model,consensus periodic model,review of chemistry u01-3. planned only. Supply the unit 1 summary for retrieval.,planned,
+chemistry,u02-1,,model,periodic-table,review of chemistry u01-1. planned only. Use a labeled strip.,planned,
+chemistry,u02-1,,model,particle-model,review of chemistry u01-1. planned only. Supply charge and motion in separate layers.,planned,
+chemistry,u02-1,,model,patterns,review of chemistry u01-1. planned only. Compare related observations.,planned,
+chemistry,u02-1,,model,claim-evidence-reasoning,review of chemistry u01-2. planned only. Provide the link from a drawing to a supporting observation.,planned,
+chemistry,u02-1,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60. Retrieve arrangement and identity.,planned,
+chemistry,u02-1,,model,data-graph,review of biology s07 (data-graph). planned only. Supply trial axes. No population content.,planned,
+chemistry,u02-1,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key",review of science-grade-6 u02-1 day 19. Return the axis and key routine with new variables.,planned,
+chemistry,u02-1,,model,"particle-model: motion arrows, many speeds, average with temperature",review of science-grade-6 u02-4 day 36. Use motion arrows during repair.,planned,
+chemistry,u02-1,,case,water regrouping and partial charge regions,review of chemistry u01-1. planned only. New inset for retrieval only.,planned,
+chemistry,u02-1,,term,atom,review of science-grade-7 u01-4 day 18. Keep each atom across a change of state.,planned,no
+chemistry,u02-1,,term,molecule,review of science-grade-7 u01-4 day 19. A separate group of atoms.,planned,no
+chemistry,u02-1,,term,charge,review of science-grade-8 u03-3 day 63. Same kinds repel and different kinds attract.,planned,no
+chemistry,u02-1,,term,"attract, repel",review of science-grade-8 u03-1 day 51. Pull toward each other or push apart across a gap.,planned,no
+chemistry,u02-1,,term,electric force,review of science-grade-8 s03 (electric force). planned only. Use local charge patches to show a push or pull.,planned,no
+chemistry,u02-1,,term,chemical reaction,review of chemistry u01-1. planned only. Supply a comparison showing a new composition.,planned,no
+chemistry,u02-1,,term,covalent bond,review of chemistry u01-2. planned only. Supply a shared pair in the warm-up.,planned,no
+chemistry,u02-1,,term,droplet,review of science-grade-6 u03-3 day 67. A tiny liquid drop.,planned,no
+chemistry,u02-1,,term,natural resource,review of science-grade-7 u04-4 day 88. Something from nature that people use.,planned,no
+chemistry,u02-1,,term,synthetic material,"review of science-grade-7 u04-4 day 88. Made by people through a chemical change, starting from natural resources.",planned,no
+chemistry,u02-1,,term,evaporation,review of science-grade-7 u01-4 day 21. Liquid to vapor with intact molecules.,planned,no
+chemistry,u02-1,,term,state change,review of science-grade-7 u01-3 day 16. Different arrangement of the same particles.,planned,no
+chemistry,u02-1,,term,evaporation and condensation,review of science-grade-6 u03-3 day 65. Review both directions.,planned,no
+chemistry,u02-1,,term,water vapor,review of science-grade-6 u03-3 day 63. Water as an invisible gas.,planned,no
+chemistry,u02-1,,routine,trace water particles through evaporation and condensation,review of science-grade-7 u01-3 day 16. Repair spacing and motion.,planned,
+chemistry,u02-1,,case,"wheat ground into flour, and ethylene joined to make polyethylene",review of science-grade-7 u04-4 day 88. Reminder only.,planned,
+chemistry,u02-1,,term,boiling point,review of science-grade-7 u01-2 day 7. Temperature at which a liquid boils at a given pressure.,planned,no
+chemistry,u02-1,,term,attraction,Pull toward another particle.,planned,yes
+chemistry,u02-1,,term,bulk property,A property of a sample as a whole.,planned,yes
+chemistry,u02-1,,term,intermolecular attraction,A pull between molecules.,planned,yes
+chemistry,u02-1,,term,equilibrium vapor pressure,Pressure of vapor when escape and return rates balance at a given temperature.,planned,yes
+chemistry,u02-1,,term,vapor pressure,Use the equilibrium sense on matched cards.,planned,yes
+chemistry,u02-1,,term,designed material,A material made to serve a purpose.,planned,yes
+chemistry,u02-1,,model,drop model with separate liquid and surface pulls,Add motion and comparison conditions on day 18.,planned,
+chemistry,u02-1,,model,closed vessel with escape and return at equal rates,Day 18 introduction.,planned,
+chemistry,u02-1,,case,"matched water, rubbing alcohol and cooking oil drops on cleaned coins",Anchor recording or invented Coin sequence.,planned,
+chemistry,u02-1,,text,Coin sequence,Invented backup frames only.,planned,
+chemistry,u02-1,,case,"three trial durations of 40, 60 and 50 seconds",Invented graph retrieval only.,planned,
+chemistry,u02-1,,case,one liquid forming a bead and a patch on two supports,Invented E17 only.,planned,
+chemistry,u02-1,,case,cooled vapor with four pairs drawn as eight loose atoms,Invented E18 only.,planned,
+chemistry,u02-1,,case,filtered natural oil reacted into a coating,Invented E18 only.,planned,
+chemistry,u02-1,,case,matched pure-liquid boiling and equilibrium records,Invented practice on separate cards.,planned,
+chemistry,u02-2,,term,fair test,review of science-grade-8 u01-2 day 8. Change one thing and keep the rest the same.,planned,no
+chemistry,u02-2,,term,trial,review of science-grade-6 u03-4 day 71. One try of the same test.,planned,no
+chemistry,u02-2,,term,uncertainty,review of science-grade-6 u02-1 day 18. What the evidence cannot settle yet.,planned,no
+chemistry,u02-2,,term,trade-off,review of science-grade-8 u01-4 day 21. Gaining on one criterion and losing on another.,planned,no
+chemistry,u02-2,,term,volume,"review of science-grade-5 u01-1 day 3. Space occupied, in milliliters.",planned,no
+chemistry,u02-2,,term,melting point,review of science-grade-7 u01-2 day 7. Compare under the same conditions.,planned,no
+chemistry,u02-2,,term,crystal,review of science-grade-7 u01-4 day 19. Repeating arrangement.,planned,no
+chemistry,u02-2,,term,ionic bond,review of chemistry u01-2. planned only. Supply the attraction between opposite ions on the salt drawing.,planned,no
+chemistry,u02-2,,term,electron,review of chemistry u01-1. planned only. Show negative charge outside the nucleus.,planned,no
+chemistry,u02-2,,term,nucleus,review of chemistry u01-1. planned only. Supply a labeled atomic center.,planned,no
+chemistry,u02-2,,model,separate molecules and an extended crystal grid,review of science-grade-7 u01-4 day 19. Extend to the five solid cards.,planned,
+chemistry,u02-2,,model,contact between approaching outer electron clouds,review of chemistry u01-1. planned only. Use a fresh inset.,planned,
+chemistry,u02-2,,model,charge balance in a repeating ionic array,review of chemistry u01-2. planned only. Use the salt grid.,planned,
+chemistry,u02-2,,routine,compare test scope before revising an explanation,review of chemistry u01-3. planned only. Supply a scope question for the account.,planned,
+chemistry,u02-2,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Extend to precision and costs.,planned,
+chemistry,u02-2,,notation,whole-second intervals,review of science-grade-5 u06-6 day 116. No finer time claim.,planned,
+chemistry,u02-2,,term,precision,Justify reported detail against the instrument and compare repeat spread separately.,planned,yes
+chemistry,u02-2,,term,resolution,Smallest step the instrument distinguishes.,planned,yes
+chemistry,u02-2,,term,endpoint,Visible event that decides when to stop.,planned,yes
+chemistry,u02-2,,term,proxy,Indirect evidence for a property.,planned,yes
+chemistry,u02-2,,term,surface tension,Tendency of a liquid surface to contract.,planned,yes
+chemistry,u02-2,,term,independent trial,Fresh start under the specified conditions.,planned,yes
+chemistry,u02-2,,term,atomic solid,"Solid with atoms as individual units, such as solid argon.",planned,yes
+chemistry,u02-2,,term,molecular solid,Separate molecules arranged together.,planned,yes
+chemistry,u02-2,,term,ionic solid,A repeating arrangement of positive and negative ions.,planned,yes
+chemistry,u02-2,,term,metallic solid,Positive cores with mobile electrons.,planned,yes
+chemistry,u02-2,,term,network solid,Strong connections extend through a structure or sheet.,planned,yes
+chemistry,u02-2,,term,repulsion,A push apart.,planned,yes
+chemistry,u02-2,,term,compression,Squeezing a material into less space.,planned,yes
+chemistry,u02-2,,notation,"degrees Celsius, kelvin and kilopascals",Keep temperature and pressure units separate.,planned,
+chemistry,u02-2,,model,data-graph with repeated trials and unfinished observations,"Days 19 to 24. Distinguish time, status and whole-drop counts.",planned,
+chemistry,u02-2,,model,solid particle model with attraction and resistance to compression,Day 23 qualitative comparison.,planned,
+chemistry,u02-2,,routine,"stop, flag and retain failed readings",Use separate backup data and leave missing measurements open.,planned,
+chemistry,u02-2,,routine,individual investigation account from the dated record,"R1. Private cue day 25, revision day 29, selection day 30.",planned,
+chemistry,u02-2,,investigation,matched-drop spreading and drying on clean coins,Day 20. Pool only comparable starts.,planned,
+chemistry,u02-2,,investigation,water-on-coin overflow with rotating jobs,Day 21. Count through the first spilling drop.,planned,
+chemistry,u02-2,,material,"dedicated plastic droppers with separate labeled liquid cups, clean coins and trays","Teacher portions water, rubbing alcohol and cooking oil under unit safeguards.",planned,
+chemistry,u02-2,,material,"splash goggles, nonlatex aprons and compatible nitrile gloves",Practical days only.,planned,
+chemistry,u02-2,,text,Coin watch,Invented dry path for day 20.,planned,
+chemistry,u02-2,,text,Overflow log,Invented separate trials for day 21.,planned,
+chemistry,u02-2,,case,whole-second display and rounded 12.4 seconds,Precision retrieval.,planned,
+chemistry,u02-2,,case,approved liquids X and Y in twenty minutes,Invented E19 only.,planned,
+chemistry,u02-2,,case,visible patch from 4 to 7 millimeters,Invented E20 only.,planned,
+chemistry,u02-2,,case,Oak and Reed overflow clips with a replay,Invented E21 only.,planned,
+chemistry,u02-2,,case,one missed clock event between ticks,Practice uncertainty without melting data.,planned,
+chemistry,u02-2,,case,pure water and isopropanol beside a mixture label,Day 22 property records.,planned,
+chemistry,u02-2,,case,salt and decomposing sugar heating records,Day 22 supplied evidence only.,planned,
+chemistry,u02-2,,case,pure U and V with opposite property trends,Invented E22 only.,planned,
+chemistry,u02-2,,case,"solid argon, salt, sugar, copper and layered graphite",Day 23 five-card comparison.,planned,
+chemistry,u02-2,,case,loose and packed arrangements of identical pieces,Day 23 qualitative possibility only.,planned,
+chemistry,u02-2,,case,connected network and separate clusters under matched heating and compression,Invented E23 only.,planned,
+chemistry,u02-2,,case,boiling records at 83 and 102 kilopascals,Invented E24 only.,planned,
+chemistry,u02-3,,term,current,review of science-grade-4 u02-3 day 24. Electric flow in a complete circuit carrying energy to an output.,planned,no
+chemistry,u02-3,,term,circuit,review of science-grade-5 u03-2 day 48. A complete conducting path through a load and both battery terminals.,planned,no
+chemistry,u02-3,,term,conductor,review of science-grade-6 u02-6 day 46. Distinguish the earlier energy-transfer sense from electrical conduction.,planned,no
+chemistry,u02-3,,term,receptor,review of science-grade-8 u02-4 day 42. Recall a part that responds to one kind of input. Extend to a molecular binding site.,planned,no
+chemistry,u02-3,,case,"wheat ground into flour, and ethylene joined to make polyethylene",review of science-grade-7 u04-4 day 88. Recall only the production example.,planned,
+chemistry,u02-3,,term,charge,review of science-grade-8 u03-3 day 63. Same kinds repel and different kinds attract.,planned,no
+chemistry,u02-3,,term,shared pair,review of chemistry u01-2. planned only. Supply the bond legend.,planned,no
+chemistry,u02-3,,model,structure-function,review of biology s03 (structure-function). planned only. Provide the link from a feature to possible movement and performance.,planned,
+chemistry,u02-3,,routine,"independent record, private cue, revision and selection",review of chemistry u01-2. planned only. Give all steps again for the conductor.,planned,
+chemistry,u02-3,,term,electrical conductor,A material through which charge can move.,planned,yes
+chemistry,u02-3,,term,electrical insulator,A material that strongly restricts charge travel under the test conditions.,planned,yes
+chemistry,u02-3,,term,ion core,Positive remainder in the supplied metal model.,planned,yes
+chemistry,u02-3,,term,mobile electrons,Electrons able to travel through the metal.,planned,yes
+chemistry,u02-3,,term,electrical resistance,Opposition to current.,planned,yes
+chemistry,u02-3,,notation,ohm,Unit for electrical resistance.,planned,
+chemistry,u02-3,,term,molecular structure,Arrangement and connections of atoms in a molecule.,planned,yes
+chemistry,u02-3,,term,polymer,Material made of large molecules with repeating units.,planned,yes
+chemistry,u02-3,,term,crosslink,Connection between chains.,planned,yes
+chemistry,u02-3,,term,flexibility,Ease of bending.,planned,yes
+chemistry,u02-3,,term,toughness,Energy absorbed before breaking for a given volume.,planned,yes
+chemistry,u02-3,,term,binding site,Region of the receptor where a candidate may attach.,planned,yes
+chemistry,u02-3,,model,copper core grid with electron drift,"Day 25, track reference sites across two frames.",planned,
+chemistry,u02-3,,model,"chain packing, connections and segment movement","Separate bend, break and release evidence.",planned,
+chemistry,u02-3,,model,local charge regions on a neutral candidate,"Day 27, outline and electrical interactions.",planned,
+chemistry,u02-3,,routine,"trace a feature, possible movement and visible consequence",Add a column to the structure chart.,planned,
+chemistry,u02-3,,case,solid metal block and fixed-charge sample in a loop,Qualitative observations only.,planned,
+chemistry,u02-3,,case,unfamiliar wire with traveling positive cores,Invented E25 only.,planned,
+chemistry,u02-3,,case,linear and branched polyethylene with qualitative bending evidence,Practice without the numerical packet.,planned,
+chemistry,u02-3,,case,easily bent sheet and separate work-to-break records,Invented practice only.,planned,
+chemistry,u02-3,,case,coiled chains with sparse or dense crosslinks,Recovery model.,planned,
+chemistry,u02-3,,case,long aligned fiber with little axial change,Invented E26 only.,planned,
+chemistry,u02-3,,case,round pocket with overall neutral candidate and local patches,Invented teaching model.,planned,
+chemistry,u02-3,,case,forked pocket with two positive patches and outward motion,Invented E27 only.,planned,
+chemistry,u02-4,,routine,compare test scope before revising an explanation,review of chemistry u01-3. planned only. Supply the limit question again.,planned,
+chemistry,u02-4,,term,water cycle,review of science-grade-6 u03-3 day 64. Connected paths through water stores.,planned,no
+chemistry,u02-4,,model,moisture transport: vapor carried by moving air falls where air rises and cools,review of science-grade-7 u06-2 day 135. Readiness on water and energy.,planned,
+chemistry,u02-4,,model,"cloud diagram with separated molecules, droplets on specks and optional ice",review of science-grade-6 u03-3 day 67. Unprompted readiness drawing.,planned,
+chemistry,u02-4,,term,precipitation,"review of science-grade-6 u03-3 day 64. Water falling from clouds as rain, snow or hail.",planned,no
+chemistry,u02-4,,term,gravity,review of science-grade-6 u03-5 day 73. A pull down.,planned,no
+chemistry,u02-4,,term,rock cycle,review of science-grade-7 u06-4 day 143. Rock material changes by more than one route and is never used up.,planned,no
+chemistry,u02-4,,term,weathering,review of science-grade-6 u04-5 day 113. Breaking rock material down.,planned,no
+chemistry,u02-4,,term,erosion,review of science-grade-6 u04-5 day 113. Movement of material.,planned,no
+chemistry,u02-4,,term,sediment,review of science-grade-6 u04-1 day 94. Loose pieces of rock or soil.,planned,no
+chemistry,u02-4,,term,deposition,review of science-grade-6 u04-5 day 114. Sediment settles.,planned,no
+chemistry,u02-4,,term,compaction,review of science-grade-6 u04-5 day 114. Pressure packs grains closer together.,planned,no
+chemistry,u02-4,,term,cementation,review of science-grade-6 u04-5 day 114. Minerals bind sediment grains together.,planned,no
+chemistry,u02-4,,model,water-cycle,review of science-grade-6 s03 (water-cycle). planned only. Independent readiness probe only.,planned,
+chemistry,u02-4,,model,rock-cycle,review of science-grade-6 s04 (rock-cycle). planned only. Independent readiness probe only.,planned,
+chemistry,u02-4,,routine,one oral revision with a private teacher record,Day 28. Reuse unchanged on day 30.,planned,
+chemistry,u02-4,,routine,compare the class table with a source before revising both records,"Day 29, retain first attempts.",planned,
+chemistry,u02-4,,model,"consensus particle, pattern and structure-function explanation",Link class evidence to electrical mechanisms.,planned,
+chemistry,u02-4,,text,What drop observations can tell us,Day 29 original short reading or printed substitute.,planned,
+chemistry,u02-4,,text,conductor explainer with an external loop and lamp counts,Day 28 writing bridge only.,planned,
+chemistry,u02-4,,case,"copper and fixed-charge trial counts, two polyethylene strips and pocket candidates J and K",Invented R2 packet. Withhold until day 28.,planned,
+chemistry,u02-4,,case,aligned and coiled fibers under the same tension,Invented E28 only.,planned,
+chemistry,u02-4,,case,competing reports on a solid with fixed charges and negligible current,Invented E29 only.,planned,
+chemistry,u02-4,,case,pure solids L and M with transition brackets and powder loads,Invented T1 only.,planned,
+chemistry,u02-4,,case,flexible contacts P and Q with lobed or smooth particles,Invented T2 only.,planned,
+chemistry,u02-4,,case,closed capsule with three phases,Day 31 independent change of state.,planned,
+chemistry,u02-4,,case,two fans and a two-second clock,Day 31 independent measurement.,planned,
+chemistry,u02-4,,case,two positive beads in a rigid cage,Day 31 independent charge explanation.,planned,
+chemistry,u02-4,,case,tree resin chemically processed into a densely linked solid,Day 31 independent materials.,planned,
+chemistry,u02-4,,case,lake to cloud to rain with energy transfers,Unit 3 readiness only.,planned,
+chemistry,u02-4,,case,route from rock through sediment to another rock,Unit 3 readiness only.,planned,
+chemistry,u02-3,,term,deflection,Displacement from the starting position under a load.,planned,yes
+chemistry,u03-1,,term,water cycle,review of science-grade-6 u03-3 day 64. Connected paths through water stores.,planned,no
+chemistry,u03-1,,term,precipitation,"review of science-grade-6 u03-3 day 64. Water falling from clouds as rain, snow or hail.",planned,no
+chemistry,u03-1,,term,gravity,review of science-grade-6 u03-5 day 73. A pull down.,planned,no
+chemistry,u03-1,,term,water vapor,review of science-grade-6 u03-3 day 63. Water as an invisible gas.,planned,no
+chemistry,u03-1,,term,groundwater,review of science-grade-6 u04-5 day 113. Water in spaces below the land surface.,planned,no
+chemistry,u03-1,,term,evaporation,review of science-grade-7 u06-2 day 134. Track energy entering.,planned,no
+chemistry,u03-1,,term,condensation,review of science-grade-6 u02-3 day 29. Water from air can collect as liquid. Extend to cloud droplets.,planned,no
+chemistry,u03-1,,term,rock cycle,review of science-grade-7 u06-4 day 143. Rock material changes by more than one route and is never used up.,planned,no
+chemistry,u03-1,,term,sediment,review of science-grade-6 u04-1 day 94. Loose pieces of rock or soil.,planned,no
+chemistry,u03-1,,term,weathering,review of science-grade-6 u04-5 day 113. Breaking rock material down.,planned,no
+chemistry,u03-1,,term,erosion,review of science-grade-6 u04-5 day 113. Movement of material.,planned,no
+chemistry,u03-1,,term,deposition,review of science-grade-6 u04-5 day 114. Sediment settles.,planned,no
+chemistry,u03-1,,term,compaction,review of science-grade-6 u04-5 day 114. Pressure packs grains closer together.,planned,no
+chemistry,u03-1,,term,cementation,review of science-grade-6 u04-5 day 114. Minerals bind sediment grains together.,planned,no
+chemistry,u03-1,,term,sedimentary rock,review of science-grade-6 u04-2 day 98. Here sediment packed and bound together.,planned,no
+chemistry,u03-1,,term,plate,review of science-grade-6 u04-2 day 100. A large piece of Earth's outer rock layer that moves slowly.,planned,no
+chemistry,u03-1,,term,mantle,review of science-grade-6 u04-2 day 97. Mostly solid rock below the crust that flows slowly.,planned,no
+chemistry,u03-1,,term,molecule,review of science-grade-7 u01-4 day 19. A separate group of atoms.,planned,no
+chemistry,u03-1,,term,atom,review of science-grade-7 u01-4 day 18. Keep the atom kinds in each group.,planned,no
+chemistry,u03-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Count each kind separately.,planned,no
+chemistry,u03-1,,term,charge,review of science-grade-8 u03-3 day 63. Same kinds repel and different kinds attract.,planned,no
+chemistry,u03-1,,term,fair test,review of science-grade-8 u01-2 day 8. Change one thing and keep the rest the same.,planned,no
+chemistry,u03-1,,term,control,review of science-grade-6 u02-1 day 21. A matched comparison that leaves out the tested change.,planned,no
+chemistry,u03-1,,term,trial,review of science-grade-6 u03-4 day 71. One try of the same test.,planned,no
+chemistry,u03-1,,term,trade-off,"review of science-grade-8 u01-4 day 21. Weigh time, cost and risk.",planned,no
+chemistry,u03-1,,model,water-cycle,review of science-grade-6 s03. planned only. Supply store and energy insets.,planned,
+chemistry,u03-1,,model,rock-cycle,review of science-grade-6 s04. planned only. Supply process pictures.,planned,
+chemistry,u03-1,,model,plate-model,review of science-grade-7 u06-4 day 145. Locate the descending plate.,planned,
+chemistry,u03-1,,model,plate-model from Biology,review of biology unit 8 (plate-model). planned only. Supply the section through solid mantle.,planned,
+chemistry,u03-1,,model,moisture transport: vapor carried by moving air falls where air rises and cools,review of science-grade-7 u06-2 day 135. Restore arrows.,planned,
+chemistry,u03-1,,model,repeated removal of dissolved limestone widens underground cracks,review of science-grade-6 u04-5 day 113. Return after first proposals.,planned,
+chemistry,u03-1,,model,claim-evidence-reasoning,review of science-grade-7 u01-4 day 18. Separate observation and mechanism.,planned,
+chemistry,u03-1,,routine,question board,review of science-grade-7 u01-2 day 10. Group possible causes.,planned,
+chemistry,u03-1,,routine,trace water particles through evaporation and condensation,review of science-grade-7 u01-3 day 16. Readiness repair.,planned,
+chemistry,u03-1,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Include reasons.,planned,
+chemistry,u03-1,,model,particle-model,review of chemistry u02-1. planned only. Draw neighboring molecules independently.,planned,
+chemistry,u03-1,,model,structure-function,review of chemistry u02-3. planned only. Connect a feature to a bulk property.,planned,
+chemistry,u03-1,,model,"consensus particle, pattern and structure-function explanation",review of chemistry u02-4. planned only. Restore the links explicitly.,planned,
+chemistry,u03-1,,case,"matched water, rubbing alcohol and cooking oil drops on cleaned coins",review of chemistry u02-1. planned only. Recall only the beading observation.,planned,
+chemistry,u03-1,,term,attraction,review of chemistry u02-1. planned only. Supply the pulling arrows.,planned,no
+chemistry,u03-1,,term,intermolecular attraction,review of chemistry u02-1. planned only. Name the pull between neighbors.,planned,no
+chemistry,u03-1,,term,covalent bond,review of chemistry u01-2. planned only. Identify the bonds within water.,planned,no
+chemistry,u03-1,,term,resolution,review of chemistry u02-2. planned only. Use the actual scale step.,planned,no
+chemistry,u03-1,,term,precision,review of chemistry u02-2. planned only. Limit reported detail to supported marks.,planned,no
+chemistry,u03-1,,term,polarity,Uneven charge distribution in a neutral water molecule.,planned,yes
+chemistry,u03-1,,term,partial charge,A slightly positive or negative region.,planned,yes
+chemistry,u03-1,,term,hydrogen bond,Here the pull between a hydrogen end and the oxygen side of a neighboring water molecule.,planned,yes
+chemistry,u03-1,,model,polar water pair with internal bonds and neighboring pulls,Day 32. Distinguish the two kinds of links.,planned,
+chemistry,u03-1,,case,limestone chamber below rain and mountain boulder with ice in a gap,"Original paired hook, return day 39.",planned,
+chemistry,u03-1,,case,cracked hillside outlet richer in dissolved calcium than rain,Invented E32 only.,planned,
+chemistry,u03-1,,case,intact water groups spread apart beside dispersed marks,Day 33 conservation repair.,planned,
+chemistry,u03-1,,case,"mixed slopes, water amounts and rocks",Invented E33 only.,planned,
+chemistry,u03-1,,routine,five proposed rows on a common test grid,"Mechanical and chemical controls, quantities and constraints.",planned,
+chemistry,u03-1,,text,comparison grid and safety limits,Day 33 paper directions.,planned,
+chemistry,u03-2,,term,volume,"review of science-grade-5 u01-1 day 3. Space occupied, measured here in milliliters.",planned,no
+chemistry,u03-2,,term,runoff,review of science-grade-5 u06-1 day 102. Rain that runs over the ground.,planned,no
+chemistry,u03-2,,term,density,review of science-grade-7 u01-2 day 7. Mass in a given volume.,planned,no
+chemistry,u03-2,,term,solubility,review of science-grade-7 u01-2 day 7. Distinguish amount possible from a timed observation.,planned,no
+chemistry,u03-2,,term,dissolve,review of science-grade-7 u01-2 day 8. Material spreads through water in parts too small to see.,planned,no
+chemistry,u03-2,,term,dissolution,review of science-grade-7 u02-2 day 29. Process of dissolving.,planned,no
+chemistry,u03-2,,term,ice crystal,review of science-grade-6 u03-3 day 67. Ordered arrangement of water particles.,planned,no
+chemistry,u03-2,,model,surface transport linked to the water cycle and gravity,review of science-grade-6 u04-5 day 113. Update runoff and settling.,planned,
+chemistry,u03-2,,term,ion,review of chemistry u01-1. planned only. Supply charged particle labels.,planned,no
+chemistry,u03-2,,term,chemical reaction,review of chemistry u02-1. planned only. Supply changed composition evidence.,planned,no
+chemistry,u03-2,,term,independent trial,review of chemistry u02-2. planned only. Start each comparison afresh.,planned,no
+chemistry,u03-2,,routine,"stop, flag and retain failed readings",review of chemistry u02-2. planned only. Keep the original alongside the substitute.,planned,
+chemistry,u03-2,,routine,individual investigation account from the dated record,"review of chemistry u02-2. planned only. Give private feedback, revise and select later.",planned,
+chemistry,u03-2,,term,weathering,review of science-grade-6 u04-5 day 113. Distinguish breakdown from transport.,planned,no
+chemistry,u03-2,,term,erosion,review of science-grade-6 u04-5 day 113. Movement by water.,planned,no
+chemistry,u03-2,,term,deposition,review of science-grade-6 u04-5 day 114. Sediment settles.,planned,no
+chemistry,u03-2,,term,headspace,Space above the fill.,planned,yes
+chemistry,u03-2,,term,frost wedging,Ice growth can help widen a rock crack.,planned,yes
+chemistry,u03-2,,term,carbonate,The part of the checked chalk that can react with acid.,planned,yes
+chemistry,u03-2,,term,acid,Here a substance in vinegar that can react with carbonate.,planned,yes
+chemistry,u03-2,,term,carbonic acid,Weak acid formed when carbon dioxide interacts with water.,planned,yes
+chemistry,u03-2,,model,open ice arrangement of equal-size molecules,Relate spacing to density.,planned,
+chemistry,u03-2,,model,separate physical and chemical routes for a changing rock,"Interpret the bottle, chalk and solution evidence.",planned,
+chemistry,u03-2,,material,flexible freezer bottle in upright secondary containment,"Student baseline marks, adult freezer handling.",planned,
+chemistry,u03-2,,material,paired shallow stream beds with matched screened soil,Two initial moisture conditions.,planned,
+chemistry,u03-2,,material,verified carbonate chalk and quartz chips in open plastic cups,Fresh chips only.,planned,
+chemistry,u03-2,,material,rock salt and quartz pieces in covered comparison cups,Separate from acid.,planned,
+chemistry,u03-2,,investigation,flexible bottle liquid baseline and frozen outline,"Days 34 and 37, six independent bottles in class or three for one student.",planned,
+chemistry,u03-2,,investigation,fresh paired stream beds at two starting moistures,"Day 35. Three pairs, fixed flow and slope.",planned,
+chemistry,u03-2,,investigation,water and household vinegar on carbonate and quartz,Day 36. Three trials of four pairings.,planned,
+chemistry,u03-2,,investigation,matched rock salt and quartz immersion,Set on day 36 and read on day 37.,planned,
+chemistry,u03-2,,routine,rotate direct observers and mark personal readings on washable strips,Transfer at dry desks.,planned,
+chemistry,u03-2,,text,Four station records,Invented for practice. Use only for failed or unavailable readings.,planned,
+chemistry,u03-2,,case,airflow comparison for drying,Day 34 review.,planned,
+chemistry,u03-2,,case,flexible wall distortion with independent volume reading,Invented E34 only.,planned,
+chemistry,u03-2,,case,shrinking puddle outline without volume marks,Day 35 review.,planned,
+chemistry,u03-2,,case,complete trap masses for dry and wetter beds,Invented E35 only.,planned,
+chemistry,u03-2,,case,two views of a drop beside a fresh drop,Day 36 review.,planned,
+chemistry,u03-2,,case,uncertain label on a quiet third chip,Invented E36 only.,planned,
+chemistry,u03-2,,case,empty cup snapshot,Day 37 review.,planned,
+chemistry,u03-2,,case,floating ice and unfamiliar acid-sensitive rock,Invented E37 only.,planned,
+chemistry,u03-3,,term,thermal energy,review of science-grade-6 u02-4 day 39. Include random motion and particle interactions.,planned,no
+chemistry,u03-3,,term,energy transfer,review of science-grade-7 u02-1 day 25. Follow movement between parts of a system.,planned,no
+chemistry,u03-3,,term,circulation,review of science-grade-6 u03-7 day 84. Movement around a returning path.,planned,no
+chemistry,u03-3,,term,transmit,review of science-grade-6 u01-2 day 9. Light passes through a material.,planned,no
+chemistry,u03-3,,term,absorb,review of science-grade-6 u01-2 day 10. Light energy goes into the material.,planned,no
+chemistry,u03-3,,term,melting point,review of science-grade-7 u01-2 day 7. Use a fixed pressure and distinguish first melt in rock.,planned,no
+chemistry,u03-3,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key",review of science-grade-6 u02-1 day 19. Repurpose axes for cave width.,planned,
+chemistry,u03-3,,model,data-graph,review of chemistry u02-1. planned only. Provide the graph scale.,planned,
+chemistry,u03-3,,routine,compare test scope before revising an explanation,review of chemistry u01-3. planned only. Supply the inference boundary again.,planned,
+chemistry,u03-3,,routine,"independent record, private cue, revision and selection",review of chemistry u01-2. planned only. Use four short written cues.,planned,
+chemistry,u03-3,,case,loose and packed arrangements of identical pieces,review of chemistry u02-2. planned only. Draw two arrangements as a reminder.,planned,
+chemistry,u03-3,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Day 41 retrieval.,planned,no
+chemistry,u03-3,,term,viscosity,Resistance to flow in an existing melt.,planned,yes
+chemistry,u03-3,,term,melting onset,Temperature where a first portion melts under stated conditions.,planned,yes
+chemistry,u03-3,,term,hydrated ion,An ion surrounded by orienting water molecules.,planned,yes
+chemistry,u03-3,,term,heat capacity,Energy needed per degree of temperature increase for a sample.,planned,yes
+chemistry,u03-3,,term,scattering,Light redirected from the original path.,planned,yes
+chemistry,u03-3,,skill,separate observations of liquid pockets from an inference of partial melting,review of science-grade-6 u04-3 day 105. Extend to water in hot rock.,planned,
+chemistry,u03-3,,term,partial melting,Only part of the rock becomes liquid.,planned,yes
+chemistry,u03-3,,notation,mg/L,Milligrams per liter in the basin evidence.,planned,
+chemistry,u03-3,,model,oriented water around opposite salt ions,Day 38. Keep ions present.,planned,
+chemistry,u03-3,,model,"joined water, rock and plate routes","Add energy, deep release and partial melting.",planned,
+chemistry,u03-3,,model,air circulation and wind transfer at a land-water boundary,Use energy storage and differential warming.,planned,
+chemistry,u03-3,,model,first melt and flow of an existing melt,Separate by starting state.,planned,
+chemistry,u03-3,,routine,four separate component cues before a model revision,Day 39 private marks.,planned,
+chemistry,u03-3,,text,paired property frames,"Invented for practice, day 38.",planned,
+chemistry,u03-3,,case,matched warming strips and delayed release,Invented thermal comparison.,planned,
+chemistry,u03-3,,case,two submerged sensors in a lit column,Invented light record.,planned,
+chemistry,u03-3,,case,same-pressure onset and timed molten travel,Invented deep comparisons.,planned,
+chemistry,u03-3,,case,disputed storage and composition-confounded onset reports,Invented E38 only.,planned,
+chemistry,u03-3,,case,constructed cave width across eight centuries,Invented graph practice only.,planned,
+chemistry,u03-3,,case,gypsum basin with matched volumes and crack observations,"Invented R2 only, retain through selection.",planned,
+chemistry,u03-3,,case,valley diversion past magnesium-bearing rock and a sediment fan with a proposed test,Invented E39 only.,planned,
+chemistry,u03-3,,case,volcanic coast with grooved halite and frost-loosened fragments,Invented T1 only.,planned,
+chemistry,u03-3,,case,coast day and night sequence with light and deep comparisons,Invented T2 only.,planned,
+chemistry,u03-3,,case,quarry mist and packed sand,Day 41 parallel water and rock routes.,planned,
+chemistry,u03-3,,case,negative ends above a moving plate,Day 41 parallel charge and mantle correction.,planned,
+chemistry,u03-3,,case,shrinking crust and grit at a bend,Day 41 parallel surface comparison.,planned,
+chemistry,u03-3,,case,rigid grid without room for ice,Day 41 parallel spacing.,planned,
+chemistry,u03-3,,case,dark tank bottom and later air warming,Day 41 parallel energy route.,planned,
+chemistry,u03-3,,case,cold ledge and molten pocket drain time,Day 41 parallel flow.,planned,
+chemistry,u03-3,,case,partner bed depth and pour height changes,Day 41 parallel investigation plan.,planned,
+chemistry,u03-3,,case,particle count of 620 million,Unit 4 readiness only.,planned,
+chemistry,u03-3,,case,four groups of two hundred thousand particles,Unit 4 readiness only.,planned,
+chemistry,u04-1,,term,atom,review of science-grade-7 u01-4 day 18. A unit retained through chemical regrouping.,planned,no
+chemistry,u04-1,,term,molecule,review of science-grade-7 u01-4 day 19. A separate group of atoms.,planned,no
+chemistry,u04-1,,term,regroup,review of science-grade-7 u01-3 day 15. Put existing pieces together in different groups.,planned,no
+chemistry,u04-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Count every kind separately.,planned,no
+chemistry,u04-1,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18. Review the two atom labels.,planned,no
+chemistry,u04-1,,term,water vapor,review of science-grade-6 u03-3 day 63. Water as an invisible gas.,planned,no
+chemistry,u04-1,,term,conservation of matter,review of biology s04 [conservation of matter]. planned only. Supply the full account of matter crossing the line.,planned,no
+chemistry,u04-1,,term,system boundary,review of science-grade-7 s04. planned only. Draw the line around what the comparison includes.,planned,no
+chemistry,u04-1,,term,gas,review of science-grade-6 s03. planned only. Give a particle drawing on both sides of the bag opening.,planned,no
+chemistry,u04-1,,term,mass,review of chemistry u01-1. planned only. Account for the gas alongside the other contents.,planned,no
+chemistry,u04-1,,term,element,review of chemistry u01-1. planned only. Keep each kind of atom distinct.,planned,no
+chemistry,u04-1,,term,chemical reaction,review of chemistry u01-1. planned only. Regroup without changing atom kinds.,planned,no
+chemistry,u04-1,,term,reactant,review of chemistry u01-2. planned only. Label what enters the reaction.,planned,no
+chemistry,u04-1,,term,product,review of chemistry u01-2. planned only. Label what forms.,planned,no
+chemistry,u04-1,,term,resolution,review of chemistry u02-2. planned only. Give the step for each display.,planned,no
+chemistry,u04-1,,term,evaporation,review of chemistry u02-1. planned only. Supply the liquid and air outlines.,planned,no
+chemistry,u04-1,,term,conservation of mass,Matter retained in a closed system keeps the same total mass through a chemical reaction.,planned,yes
+chemistry,u04-1,,term,atom inventory,A count of each kind of atom in the chosen system.,planned,yes
+chemistry,u04-1,,term,coefficient,The number in front that multiplies the whole formula.,planned,yes
+chemistry,u04-1,,term,balanced equation,An equation showing the same count of each element on both sides.,planned,yes
+chemistry,u04-1,,term,air buoyancy,The upward push from the surrounding air.,planned,yes
+chemistry,u04-1,,notation,element symbol and formula subscript,review of chemistry u01-1. planned only. Read each label and the number attached to it.,planned,
+chemistry,u04-1,,notation,reaction arrow and number before a formula,review of chemistry u01-2. planned only. Read yields and show intact copies again.,planned,
+chemistry,u04-1,,model,particle-model,review of chemistry u03-1. planned only. Provide fresh outlines for a bag and the room.,planned,
+chemistry,u04-1,,model,structure-function,review of chemistry u03-1. planned only. Relate a flexible wall to the air displaced.,planned,
+chemistry,u04-1,,model,data-graph,review of chemistry u03-3. planned only. Keep the earlier grid and supply new labels.,planned,
+chemistry,u04-1,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20. Bring the gas into the account.,planned,
+chemistry,u04-1,,model,scale-proportion,review of biology s04 [scale-proportion]. planned only. Supply full repeated formula groups on day 43.,planned,
+chemistry,u04-1,,routine,question board,review of science-grade-7 u01-2 day 10. Group questions about readings and particle counts.,planned,
+chemistry,u04-1,,routine,retain failed readings separately from invented fallback records,review of science-grade-5 u01-1 day 3. Keep missing values open.,planned,
+chemistry,u04-1,,investigation,three open and three balloon-topped small fizzing trials,review of science-grade-5 u01-4 day 13. Recall only. The new apparatus is a slack bag.,planned,
+chemistry,u04-1,,investigation,"weigh one slack bag before mixing, after mixing and after opening",Teacher only on day 42. Record ties and stop for pressure.,planned,
+chemistry,u04-1,,text,bag weighing procedure,Mark the adult actions and the opening point.,planned,
+chemistry,u04-1,,case,drying stripe and vapor in air,Day 42 retrieval.,planned,
+chemistry,u04-1,,case,Bag A with baking soda and vinegar in a slack bag,Invented fallback only. Retain the unsolved display change.,planned,
+chemistry,u04-1,,case,sealed chambers with an internal valve and a 93.4 g reading,Invented E42 only.,planned,
+chemistry,u04-1,,case,three oxygen pairs and the bag carbon paths,Day 43 retrieval and model. Retain water as solvent.,planned,
+chemistry,u04-1,,case,Catch record with a liquid loss and a gas trap gain,Invented changes only. Day 43.,planned,
+chemistry,u04-1,,case,unchanged mass with oxygen replaced by nitrogen in a drawing,Invented E43 only.,planned,
+chemistry,u04-1,,case,two fluorine pairs and whole molecule outlines,Day 44 retrieval.,planned,
+chemistry,u04-1,,case,ammonia formation with two intact product clusters,Counter and coefficient frames. Return the equation in section 4.2.,planned,
+chemistry,u04-1,,case,hydrogen fluoride multiplier and hydrogen paths in water decomposition,Separate paper strips on day 44.,planned,
+chemistry,u04-1,,case,nitrogen monoxide and oxygen forming nitrogen dioxide,E44 only. Paper.,planned,
+chemistry,u04-1,,routine,trace one element across intact formula copies,Track each label before removing the counters.,planned,
+chemistry,u04-2,,term,ionic solid,review of chemistry u02-2. planned only. Rebuild the grid before using the ratio.,planned,no
+chemistry,u04-2,,term,ion,review of chemistry u01-1. planned only. Identify each charged piece in the grid.,planned,no
+chemistry,u04-2,,term,proportion,review of chemistry u01-1. planned only. Resupply the multiplier for the new quantities.,planned,no
+chemistry,u04-2,,term,constant ratio: the same quotient,review of science-grade-7 u02-2 day 32. Review the fixed quotient with a mass per mole row.,planned,no
+chemistry,u04-2,,term,entity,The specified thing being counted.,planned,yes
+chemistry,u04-2,,term,formula unit,The ratio of ions represented by one formula in an ionic solid.,planned,yes
+chemistry,u04-2,,term,mole,A unit of amount for a specified count of entities.,planned,yes
+chemistry,u04-2,,term,molar mass,Mass per mole of a substance.,planned,yes
+chemistry,u04-2,,term,mass ratio,"A comparison by mass in a stated order, using the same mass unit.",planned,yes
+chemistry,u04-2,,notation,scientific notation and exponent,Repair shifts and repeated equal terms on day 45.,planned,
+chemistry,u04-2,,notation,"mol, g/mol and entities per mole",Give written units before calculating.,planned,
+chemistry,u04-2,,model,scale-proportion with counted groups and molar masses,Extend the intact groups to mole and gram rows.,planned,
+chemistry,u04-2,,model,equal-count frames with separate mass tags,Keep the count fixed and vary mass per entity.,planned,
+chemistry,u04-2,,routine,return two readiness papers and repair each independently,Two ten-minute intervals on day 45.,planned,
+chemistry,u04-2,,routine,"estimate, cancel units and check the surviving label",Teach both orientations before independent conversion.,planned,
+chemistry,u04-2,,routine,compare test scope before revising an explanation,review of chemistry u01-3. planned only. Supply a question about conflicting evidence.,planned,
+chemistry,u04-2,,case,particle count of 620 million,review of chemistry u03-3. planned only. Use the first readiness paper for place value.,planned,
+chemistry,u04-2,,case,four groups of two hundred thousand particles,review of chemistry u03-3. planned only. Use the second readiness paper for regrouping.,planned,
+chemistry,u04-2,,case,sodium chloride ion record and conserved nuclei,review of chemistry u01-2. planned only. Rebuild just the repeating salt ratio.,planned,
+chemistry,u04-2,,case,alternating grid and a separate cluster,New retrieval sketch on day 45.,planned,
+chemistry,u04-2,,case,eight marks per row with unequal object masses,Invented for practice. Day 45.,planned,
+chemistry,u04-2,,case,nitrogen molecules and single atom counts in full moles,Compare entity labels and normalize a doubled group.,planned,
+chemistry,u04-2,,case,equal fractional counts of atoms and molecules,Invented E45 only.,planned,
+chemistry,u04-2,,case,next display step and 1500 grams to kilograms,Independent unit reminders before day 46 conversion.,planned,
+chemistry,u04-2,,case,carbon and nitrogen equal mole frames and separate weighed samples,"Day 46 gram estimates, conversion and mass comparison.",planned,
+chemistry,u04-2,,case,helium count to amount and mass,Invented E46 only.,planned,
+chemistry,u04-2,,case,two paired hydrogen groups incorporated into larger clusters,Day 47 retrieval.,planned,
+chemistry,u04-2,,case,methane combustion mass equality and ammonia half row,Day 47 paper practice in different directions.,planned,
+chemistry,u04-2,,case,hydrogen and oxygen forming water at supplied molar masses,Invented E47 only. Three mass terms.,planned,
+chemistry,u04-2,,case,gas identity from a bubbling vial,Day 48 retrieval. Identity stays unresolved.,planned,
+chemistry,u04-2,,case,double nitrogen row with matching hydrogen and ammonia clusters,Invented practice for day 48. Keep for day 51.,planned,
+chemistry,u04-2,,case,"carbon with exactly reacting oxygen in a 9 g, 24 g, 33 g report",Invented E48 only. No excess oxygen.,planned,
+chemistry,u04-2,,routine,choose a drawing or table first and reconcile the other,Keep one individual evidence chart through day 51.,planned,
+chemistry,u04-3,,term,fair test,review of science-grade-6 u05-2 day 120. Match conditions across groups.,planned,no
+chemistry,u04-3,,term,control,review of science-grade-7 u02-1 day 27. Keep the chosen condition fixed.,planned,no
+chemistry,u04-3,,term,trial,review of science-grade-5 u03-3 day 52. Repeat a matched comparison.,planned,no
+chemistry,u04-3,,term,whole-gram resolution: the scale changes in 1 g steps,review of science-grade-6 u03-3 day 63. Review the meaning of a step and shift to tenths.,planned,no
+chemistry,u04-3,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Separate an unresolved reading from evidence of absence.,planned,no
+chemistry,u04-3,,term,precision,review of chemistry u02-2. planned only. Explain agreement across repeated readings again.,planned,no
+chemistry,u04-3,,term,independent trial,review of chemistry u03-2. planned only. Use one fresh bag per start.,planned,no
+chemistry,u04-3,,term,check mass,An unchanged object used to test the balance reading.,planned,yes
+chemistry,u04-3,,term,drift,A reading shifts over time even when what is weighed stays the same.,planned,yes
+chemistry,u04-3,,term,apparent mass,The value indicated by the balance under the measurement conditions.,planned,yes
+chemistry,u04-3,,routine,zero and verify scale with unchanged dry check object,review of science-grade-6 u02-5 day 42. Compare readings before interpreting a change.,planned,
+chemistry,u04-3,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Keep the same comparison across six starts.,planned,
+chemistry,u04-3,,routine,"stop, flag and retain failed readings",review of chemistry u02-2. planned only. Give the procedure again. Do not replace measured entries.,planned,
+chemistry,u04-3,,routine,"independent record, private cue, revision and selection",review of chemistry u01-2. planned only. Write four separate cues and score only the revised work.,planned,
+chemistry,u04-3,,routine,pool readings before comparing explanations,Keep each prediction and repeat choice individual.,planned,
+chemistry,u04-3,,material,slack soft zip bag with a separated internal cup on a tray,"First supervised student mixing of this assembly. Adult portions, checks and opens.",planned,
+chemistry,u04-3,,investigation,six matched slack bag trials on three balances,Two waves. Teacher controls venting. No increase in quantities.,planned,
+chemistry,u04-3,,model,data-graph,review of chemistry u03-3. planned only. Provide axes for change by trial and mark the balance step.,planned,
+chemistry,u04-3,,model,consensus bag model with escaped gas and air displacement,Link conserved atom counts with readings and their limits.,planned,
+chemistry,u04-3,,case,new matched drop comparison,Day 49 control retrieval.,planned,
+chemistry,u04-3,,case,"Six starts, three before and closed-after pairs per wave",Invented backup only. No personal measurements.,planned,
+chemistry,u04-3,,case,sealed vessel and unchanged object with falling readings,Invented E49 only.,planned,
+chemistry,u04-3,,case,equal drying times to whole minutes,Invented day 50 uncertainty retrieval.,planned,
+chemistry,u04-3,,case,internal gas transfer on different balances beside vented apparatus and outside collector,Invented E50 only.,planned,
+chemistry,u04-3,,case,five nitrogen pairs and a masked formation table,Day 51 retrieval and reconstruction from the earlier double row.,planned,
+chemistry,u04-3,,case,hydrogen chloride decomposition with a disputed gram ratio,Invented E51 only. Paper.,planned,
+chemistry,u04-3,,case,magnesium oxidation in a closed apparatus with a second oxide sample and cooled discrepancy,Invented report for T1 through T4 only. No handling.,planned,
+chemistry,u04-3,,case,three X pairs regrouped as two triples,Day 53 return and sort.,planned,
+chemistry,u04-3,,case,invented X2Y separation with one parallel prompt per group,Day 53 independent response only.,planned,
+chemistry,u04-3,,routine,mark a changed evidence link and a remaining question,"E53 reflection only, unscored.",planned,
+chemistry,u05-1,,routine,question board,"review of science-grade-7 u01-2 day 10. Group questions by change, evidence and destination.",planned,
+chemistry,u05-1,,routine,pack questions sorted and reopened,review of chemistry u04-1. planned only. Review the earlier board with new headings.,planned,
+chemistry,u05-1,,routine,retain failed readings separately from invented fallback records,review of science-grade-5 u01-1 day 3. Protect the real series.,planned,
+chemistry,u05-1,,routine,two independent readiness repairs,review of chemistry u04-2. planned only. Return both thermal records on day 58.,planned,
+chemistry,u05-1,,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-7 u02-1 day 24. Compare samples of one substance.,planned,no
+chemistry,u05-1,,term,thermal energy: the total motion energy of all a sample's particles,review of science-grade-6 u02-5 day 42. Review the motion contribution and extend storage to interactions.,planned,no
+chemistry,u05-1,,term,heat: energy transfer from a warmer object to a cooler object,review of science-grade-6 u02-1 day 18. Use net transfer.,planned,no
+chemistry,u05-1,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1. Connect contact to motion exchange.,planned,no
+chemistry,u05-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25. Separate monitored material from the reaction.,planned,no
+chemistry,u05-1,,term,joule: the unit of energy,review of science-grade-8 u01-3 day 12. Day 58 contrasts temperature units.,planned,no
+chemistry,u05-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57. Trace pack paths.,planned,no
+chemistry,u05-1,,term,reaction evidence from substance properties,review of science-grade-7 u02-1 day 24. Keep a temperature signal separate.,planned,no
+chemistry,u05-1,,term,new substance: material with different properties supported by controlled evidence,review of science-grade-7 u01-2 day 10. Compare identity records.,planned,no
+chemistry,u05-1,,term,state change,review of science-grade-7 u01-3 day 16. Check that a molecule stays intact.,planned,no
+chemistry,u05-1,,term,crystal: a solid with particles in a repeating pattern,review of science-grade-6 u04-3 day 105. Compare a pack crystal.,planned,no
+chemistry,u05-1,,term,dissolve: material spreads through water in parts too small to see,review of science-grade-7 u01-2 day 8. Trace intact urea.,planned,no
+chemistry,u05-1,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80. Trace energy separately.,planned,no
+chemistry,u05-1,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62. Compare energy directions.,planned,no
+chemistry,u05-1,,term,atom,review of science-grade-7 u01-4 day 18. Keep labels across rearrangement.,planned,no
+chemistry,u05-1,,term,molecule,review of science-grade-7 u01-4 day 19. Check intact groups.,planned,no
+chemistry,u05-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Count each kind.,planned,no
+chemistry,u05-1,,term,regroup,review of science-grade-7 u01-3 day 15. Track identities.,planned,no
+chemistry,u05-1,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60. Use alongside energy arrows.,planned,
+chemistry,u05-1,,notation,solid matter and dashed energy arrows,review of science-grade-7 u03-4 day 58. Keep the two paths separate.,planned,
+chemistry,u05-1,,model,"particle-model: motion arrows, many speeds, average with temperature",review of science-grade-6 u02-4 day 36. Rebuild on day 58.,planned,
+chemistry,u05-1,,routine,"linked before-and-after account: each system's temperature, particle motion and one energy arrow",review of science-grade-6 u02-5 day 41. Connect the drawings to the record.,planned,
+chemistry,u05-1,,case,"lift a thin book with a force scale to 10, 20 and 40 centimeters: same pull, longer lift",review of science-grade-8 u03-5 day 72. Recall only the height comparison.,planned,
+chemistry,u05-1,,model,three fields in one table,review of science-grade-8 u03-6 day 74. Recall a revised account of stored energy.,planned,
+chemistry,u05-1,,model,energy path into products during plant sugar formation,review of biology u03-1. planned only. Supply the light input directly.,planned,
+chemistry,u05-1,,model,energy path out of the respiration reaction,review of biology u03-2. planned only. Supply the reactants and products.,planned,
+chemistry,u05-1,,model,energy-transfer,review of biology unit 4. planned only. Rebuild the missing branch with the supplied amounts.,planned,
+chemistry,u05-1,,model,system-model,review of biology unit 4. planned only. Give a fresh boundary for the pack.,planned,
+chemistry,u05-1,,term,net energy transfer,review of biology u03-2. planned only. Use separate stage strips.,planned,no
+chemistry,u05-1,,term,bond,review of chemistry u01-2. planned only. Supply the shared line convention again.,planned,no
+chemistry,u05-1,,term,intermolecular attraction,review of chemistry u02-1. planned only. Identify neighboring pulls.,planned,no
+chemistry,u05-1,,term,dissolution,review of chemistry u03-2. planned only. Use new contents.,planned,no
+chemistry,u05-1,,term,reactant,review of chemistry u04-1. planned only. Identify the starting particles.,planned,no
+chemistry,u05-1,,term,product,review of chemistry u04-1. planned only. Identify the resulting particles.,planned,no
+chemistry,u05-1,,term,atom inventory,review of chemistry u04-1. planned only. Use a new colored cluster.,planned,no
+chemistry,u05-1,,term,coefficient,review of chemistry u04-1. planned only. Repeat intact groups.,planned,no
+chemistry,u05-1,,model,structure-function,review of chemistry u04-1. planned only. Separate a cluster from its neighbors.,planned,
+chemistry,u05-1,,model,scale-proportion,review of chemistry u04-1. planned only. Change amount while keeping average motion.,planned,
+chemistry,u05-1,,model,data-graph,review of chemistry u04-3. planned only. Rebuild time traces from a fresh record.,planned,
+chemistry,u05-1,,case,gas leaving the open reaction vessel,review of chemistry u04-1. planned only. Revisit the earlier bag contrast on paper only.,planned,
+chemistry,u05-1,,term,system: parts studied together,review of science-grade-6 u02-1 day 20. The parts selected for an account.,planned,no
+chemistry,u05-1,,term,surroundings,Everything outside the selected boundary.,planned,yes
+chemistry,u05-1,,term,closed system,Matter stays inside while energy may cross.,planned,yes
+chemistry,u05-1,,term,reaction system,The reacting substances chosen for the energy account.,planned,yes
+chemistry,u05-1,,term,bond energy,Here the energy needed to separate a bonded pair.,planned,yes
+chemistry,u05-1,,term,energy diagram,Relative levels for different arrangements of the same atoms.,planned,yes
+chemistry,u05-1,,term,endothermic,Net energy uptake in the reaction comparison.,planned,yes
+chemistry,u05-1,,term,exothermic,Net energy release in the reaction comparison.,planned,yes
+chemistry,u05-1,,term,crystallization,Growth of a repeating solid arrangement in the pack.,planned,yes
+chemistry,u05-1,,notation,relative arrangement levels and vertical change arrows,Reference separated atoms without requiring a reaction path.,planned,
+chemistry,u05-1,,model,nested thermal boundaries and collision arrows,Distinguish the observable region from the complete account.,planned,
+chemistry,u05-1,,model,reaction separation and formation compared through a common reference,Use unequal energy gaps and distinguish exchange with motion.,planned,
+chemistry,u05-1,,model,changing neighbors in a sealed pack,Compare urea dissolution with sodium acetate crystallization.,planned,
+chemistry,u05-1,,routine,separate observations from individual conjectures before sorting class questions,Keep the mechanism open on day 57.,planned,
+chemistry,u05-1,,routine,fade single-stage arrows before connecting levels and molecules,Paper practice.,planned,
+chemistry,u05-1,,investigation,teacher observation of intact urea and sodium acetate packs,Teacher alone activates and measures.,planned,
+chemistry,u05-1,,investigation,open vinegar and baking soda trial beside an intact air-activated iron pouch,"Track surface, solution and control readings separately.",planned,
+chemistry,u05-1,,case,closed urea and sodium acetate packs and Quiet packs backup,Temperature observations and composition evidence.,planned,
+chemistry,u05-1,,case,two violet pairs and a missing atom,Day 57 recall.,planned,
+chemistry,u05-1,,case,plant and cell accounts with a separate 100 in and 70 onward flow,Day 57 retrieval.,planned,
+chemistry,u05-1,,case,cooling solid block and warming air inside a sealed container,E57 only.,planned,
+chemistry,u05-1,,case,equal average motion with a triple portion and a separate ceramic bead in sand,Day 58 repairs.,planned,
+chemistry,u05-1,,case,liquid samples at 18 and 34 across a wall with a size comparison,E58 only.,planned,
+chemistry,u05-1,,case,"Open cup record with surface, solution and water control",Day 59 live or backup data.,planned,
+chemistry,u05-1,,case,surroundings of R and S with opposite trends,E59 only.,planned,
+chemistry,u05-1,,case,doubled triangle-circle clusters and single-stage energy strips,Day 60 practice.,planned,
+chemistry,u05-1,,case,rising rearrangement and unfinished motion sketch,E60 only.,planned,
+chemistry,u05-1,,case,faded single stages and a missing bonded fragment,Day 61 practice.,planned,
+chemistry,u05-1,,case,P-Q and R-S exchange with measured bath gain,E61 only.,planned,
+chemistry,u05-1,,case,sealed water pouch freezing with unchanged identity and outside warming,E62 only.,planned,
+chemistry,u05-1,,text,pack identity and composition records,Original comparisons of substances before and after.,planned,
+chemistry,u05-2,,term,thermal equilibrium: equal temperatures with no net heat transfer between the objects,review of science-grade-6 u02-5 day 41. Bound the claim by probe steps.,planned,no
+chemistry,u05-2,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u02-1 day 18. Distinguish uncertainty from display step.,planned,no
+chemistry,u05-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Choose controlled conditions.,planned,no
+chemistry,u05-2,,term,trial: one try of the same test,review of science-grade-6 u03-4 day 71. Require fresh starts.,planned,no
+chemistry,u05-2,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8. Compare plans.,planned,no
+chemistry,u05-2,,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25. Use consistent mass units.,planned,no
+chemistry,u05-2,,term,density: mass in a given volume,review of science-grade-7 u01-2 day 7. Use the local approximation for water.,planned,no
+chemistry,u05-2,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key",review of science-grade-6 u02-1 day 19. Adapt the two lines to positions.,planned,
+chemistry,u05-2,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Record the chosen conditions and times.,planned,
+chemistry,u05-2,,routine,zero and verify scale with unchanged dry check object,review of science-grade-6 u02-5 day 42. Use before the spoon comparison.,planned,
+chemistry,u05-2,,case,"warmer spoon and cooler water, two paper shade designs",review of science-grade-6 u02-1 day 18. Revisit only the spoon relationship through new practical measurements.,planned,
+chemistry,u05-2,,term,heat capacity,review of chemistry u03-3. planned only. Define the sample quantity locally.,planned,no
+chemistry,u05-2,,term,precision,review of chemistry u04-3. planned only. Restate agreement across repeats.,planned,no
+chemistry,u05-2,,term,resolution,review of chemistry u02-2. planned only. Review the smallest display step.,planned,no
+chemistry,u05-2,,term,independent trial,review of chemistry u04-3. planned only. Restart the procedure.,planned,no
+chemistry,u05-2,,term,drift,review of chemistry u04-3. planned only. Recheck a stable reference.,planned,no
+chemistry,u05-2,,term,check mass,review of chemistry u04-3. planned only. Use an unchanged dry object.,planned,no
+chemistry,u05-2,,term,proportion,review of chemistry u04-2. planned only. Show unit cancellation.,planned,no
+chemistry,u05-2,,routine,personal records from rotating reading jobs,review of chemistry u03-2. planned only. Use simultaneous displays and timed changes.,planned,
+chemistry,u05-2,,routine,keep the original measurement and attach a separate fallback,review of chemistry u02-2. planned only. Do not fill real gaps.,planned,
+chemistry,u05-2,,routine,individual plan and investigation revision from private advice,review of chemistry u02-2. planned only. Keep both attempts until selection.,planned,
+chemistry,u05-2,,term,specific heat,Capacity per unit mass.,planned,yes
+chemistry,u05-2,,term,effective heat capacity,Capacity used for a component over the selected temperature range.,planned,yes
+chemistry,u05-2,,term,insulation,A barrier that slows energy transfer.,planned,yes
+chemistry,u05-2,,term,isolated system,An ideal boundary with neither matter nor energy exchange.,planned,yes
+chemistry,u05-2,,term,convergence,The gap between readings gets smaller.,planned,yes
+chemistry,u05-2,,notation,?E = C?T and C = mass times specific heat,Use final minus initial and track joules and degrees Celsius.,planned,
+chemistry,u05-2,,model,capacity-weighted common temperature,Compare equal water portions with the ideal midpoint.,planned,
+chemistry,u05-2,,model,cup and room added to the thermal boundary,A difference alone does not locate a loss.,planned,
+chemistry,u05-2,,routine,five timed reader rotations at two probe positions,All five record both displays and read directly.,planned,
+chemistry,u05-2,,routine,"compare gap, display step and spread across runs",Protect actual limits.,planned,
+chemistry,u05-2,,investigation,equal water portions at different temperatures with two probe positions,Day 64 first trial.,planned,
+chemistry,u05-2,,investigation,two matched water runs after a justified improvement,Day 65 individual portfolio.,planned,
+chemistry,u05-2,,investigation,smooth metal spoon cooling in measured water,Day 66 compare the signed changes.,planned,
+chemistry,u05-2,,material,paired contact and immersion probes with a smooth identified spoon,Hold by the handle and check the material.,planned,
+chemistry,u05-2,,case,"new paper surfaces and drops, capacity 8 with four-degree rise",Day 63 planning.,planned,
+chemistry,u05-2,,case,unequal water amounts on whole-degree displays,E63 only.,planned,
+chemistry,u05-2,,case,100 mL portions with first gap six and two positions,Day 64 alternate run.,planned,
+chemistry,u05-2,,case,two 80 g water portions and a single falling series after the midpoint,E64 only.,planned,
+chemistry,u05-2,,case,90 mL repeats with different first gaps,Day 65 alternate runs.,planned,
+chemistry,u05-2,,case,one missing start in an unequal mixing record,E65 only.,planned,
+chemistry,u05-2,,case,30.0 g model spoon with 16 J per degree and unresolved balance,Day 66 numerical backup.,planned,
+chemistry,u05-2,,case,smooth object and water with capacities 10 and 60 and exact balance,E66 only.,planned,
+chemistry,u05-2,,case,equal final temperatures and a separately metered 140 J outward,E67 only.,planned,
+chemistry,u05-3,,model,computational-model,review of biology unit 5. planned only. Provide the whole update rule and explain it again.,planned,
+chemistry,u05-3,,term,input: energy supplied to a sample,review of science-grade-6 u02-5 day 42. Use a nonnegative boundary magnitude.,planned,no
+chemistry,u05-3,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12. Compare the speed dependence qualitatively.,planned,no
+chemistry,u05-3,,term,"radiation: energy carried by waves, here light",review of science-grade-6 u02-6 day 46. Include possible boundary transfer.,planned,no
+chemistry,u05-3,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u02-1 day 18. Use supplied intervals.,planned,no
+chemistry,u05-3,,model,"energy account at a wall: reflected, absorbed and transmitted parts add up",review of science-grade-8 u02-3 day 40. Recall conservation as the boundary changes.,planned,
+chemistry,u05-3,,model,data-graph,review of chemistry u02-2. planned only. Label the time axis again.,planned,
+chemistry,u05-3,,routine,rearrange a proportion and verify the unit,review of chemistry u04-2. planned only. Give the unit check again.,planned,
+chemistry,u05-3,,routine,trace every contribution inside the boundary,review of chemistry u04-1. planned only. Rebuild the outline before extending the sum.,planned,
+chemistry,u05-3,,routine,verify a reference before interpreting a discrepancy,review of chemistry u04-3. planned only. Revisit possible drift.,planned,
+chemistry,u05-3,,term,output,The energy sent out across the chosen boundary.,planned,yes
+chemistry,u05-3,,term,component,One part of a modeled system.,planned,yes
+chemistry,u05-3,,term,energy budget,The signed changes of parts together with net boundary flow.,planned,yes
+chemistry,u05-3,,term,energy conservation,Energy is accounted for across the complete system and surroundings.,planned,yes
+chemistry,u05-3,,term,computational model,Rules that use inputs to calculate predictions and test changes.,planned,yes
+chemistry,u05-3,,term,spreadsheet,A table whose cells can calculate with other cells.,planned,yes
+chemistry,u05-3,,term,cell reference,An address that links a formula to an entry.,planned,yes
+chemistry,u05-3,,term,donor,A part whose energy decreases.,planned,yes
+chemistry,u05-3,,notation,component sum equals input minus output,Use signed changes and nonnegative crossing amounts in joules.,planned,
+chemistry,u05-3,,notation,qualitative motion and height expressions,Compare speed or height at fixed mass.,planned,
+chemistry,u05-3,,model,two thermal components with signed changes and boundary flows,Isolate one unknown and test a linked cell.,planned,
+chemistry,u05-3,,model,"water, spoon and cup energy ledger",Include measured storage and constrain gains.,planned,
+chemistry,u05-3,,model,independent lining prediction checked against an uncertainty interval,Keep assumptions and mismatches visible.,planned,
+chemistry,u05-3,,routine,"predict on paper, author a formula, change an input and save the test",Use a separate file per learner.,planned,
+chemistry,u05-3,,routine,cover the independent measurement until the prediction is saved,Retain original and revised explanations.,planned,
+chemistry,u05-3,,case,"update 40 with 12 in and 7 out, then reconstruct thermal input",Day 68 practice.,planned,
+chemistry,u05-3,,case,"60 in, 15 out and 20 gained with a measurement link",E68 only.,planned,
+chemistry,u05-3,,case,zero boundary estimate from the earlier spoon log,Day 69 authoring.,planned,
+chemistry,u05-3,,case,35 in and output changed from 5 to 9 with first gain 12,E69 only.,planned,
+chemistry,u05-3,,case,cup prediction with two boundary changes and fixed spoon and water,Day 70 authoring.,planned,
+chemistry,u05-3,,case,holder gain 140 with proposed 90 and a 210 donor,E70 only.,planned,
+chemistry,u05-3,,case,"warm tile, pad and lining with hidden second record and overlapping ranges",Day 71 individual file.,planned,
+chemistry,u05-3,,case,prediction 160 versus 145 with uncertainty 3,E71 only.,planned,
+chemistry,u05-4,,model,claim-evidence-reasoning,review of science-grade-7 u01-4 day 18. Use the identity records in the final explanation.,planned,
+chemistry,u05-4,,routine,independent revision after written advice,review of biology u03-4. planned only. Give the full revision sequence locally.,planned,
+chemistry,u05-4,,routine,personal evidence selection and revision,review of chemistry u04-3. planned only. Keep earlier points distinct from revised transfer evidence.,planned,
+chemistry,u05-4,,model,particle arrangement and attraction,review of chemistry u02-2. planned only. Review a lattice without supplying the check diagram.,planned,
+chemistry,u05-4,,routine,follow one atom through regrouping,review of chemistry u04-1. planned only. Give a new starred cluster.,planned,
+chemistry,u05-4,,model,"consensus pack explanation joining attractions, energy paths and signed changes",Compare with bond changes and retain the original observations.,planned,
+chemistry,u05-4,,routine,sequential release of related records after surrender of predictions,Separate the room inference from the supplied output.,planned,
+chemistry,u05-4,,routine,four repair routes with a private parallel test,Day 74 preserves the original portfolio.,planned,
+chemistry,u05-4,,case,unfamiliar lattice and the final two-pack account,Day 72 synthesis.,planned,
+chemistry,u05-4,,case,"new gas substance, same-molecule crystal and two objects in contact",E72 only.,planned,
+chemistry,u05-4,,case,remote gaseous hydrogen and bromine reaction with receiver gain,T1 only.,planned,
+chemistry,u05-4,,case,"sealed carrier with glass vial, water and holder",T2 inference before T3 release.,planned,
+chemistry,u05-4,,case,"actual carrier and separate zero-flow ledger, then donor challenge",T3 only.,planned,
+chemistry,u05-4,,case,symbolic chain opening into stable fragments,Day 74 parallel reaction.,planned,
+chemistry,u05-4,,case,sealed compartments with a fourfold amount contrast,Day 74 parallel temperature.,planned,
+chemistry,u05-4,,case,cooling drum and jacket with incomplete recovery,Day 74 parallel boundary.,planned,
+chemistry,u05-4,,case,"tray, insert and a third part with unknown outward amount",Day 74 parallel computation.,planned,
+chemistry,u05-4,,text,remote laboratory and sample carrier records,Original paper records released in sequence.,planned,
+chemistry,u05-1,,text,reaction identity records for carbon dioxide and iron reacting with oxygen,Separate evidence of identity from temperature.,planned,
+chemistry,u05-2,,case,equal energy supplied to equal masses with different specific heats,Day 64 recall.,planned,
+chemistry,u05-2,,case,new pour beside two checks of the same pour,Day 65 recall.,planned,
+chemistry,u05-3,,case,unrelated spreadsheet sum with the second entry raised by one,Day 69 cell reference demonstration.,planned,
+chemistry,u05-3,,case,time axis on a cooling trace and a missing gas region in a flask,Days 69 and 70 retrieval.,planned,
+chemistry,u05-4,,case,starred atom in a cluster split,Day 74 independent sort.,planned,
+chemistry,u06-1,,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-7 u02-1 day 24. Match the substance before comparing motion.,planned,no
+chemistry,u06-1,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12. Keep average energy distinct from crowding.,planned,no
+chemistry,u06-1,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1. Extend contact to reacting partners.,planned,no
+chemistry,u06-1,,term,atom,review of science-grade-7 u01-4 day 18. Preserve each label.,planned,no
+chemistry,u06-1,,term,molecule,review of science-grade-7 u01-4 day 19. Follow intact groups.,planned,no
+chemistry,u06-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Check both particle drawings.,planned,no
+chemistry,u06-1,,term,regroup,review of science-grade-7 u01-3 day 15. Track existing atoms into different groups.,planned,no
+chemistry,u06-1,,term,dissolution: the process of dissolving,review of science-grade-6 u04-5 day 113. One influence on a fizz endpoint.,planned,no
+chemistry,u06-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Use the cool condition.,planned,no
+chemistry,u06-1,,term,variable: a condition that can change,review of science-grade-6 u02-1 day 21. Vary one condition per comparison.,planned,no
+chemistry,u06-1,,term,trial: one try of the same test,review of science-grade-6 u02-1 day 22. Start with fresh portions.,planned,no
+chemistry,u06-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Keep unresolved endpoints.,planned,no
+chemistry,u06-1,,term,volume: space occupied,review of science-grade-5 u01-1 day 3. Compare the same space in both drawings.,planned,no
+chemistry,u06-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25. Trace the destination of released energy.,planned,no
+chemistry,u06-1,,term,evaporation,review of science-grade-6 u04-1 day 92. Consider possible solvent loss.,planned,no
+chemistry,u06-1,,term,homeostasis,review of biology u01-3. planned only. Provide a new diagram of temperature regulation.,planned,no
+chemistry,u06-1,,term,feedback,review of biology u01-2. planned only. Supply the response and the change it opposes.,planned,no
+chemistry,u06-1,,term,endpoint,review of chemistry u02-2. planned only. Restate the event used to stop timing.,planned,no
+chemistry,u06-1,,term,proxy,review of chemistry u02-2. planned only. Distinguish indirect signals from product measurements.,planned,no
+chemistry,u06-1,,term,resolution,review of chemistry u05-2. planned only. Identify the display step before recording.,planned,no
+chemistry,u06-1,,term,precision,review of chemistry u05-2. planned only. Compare spread across repeats.,planned,no
+chemistry,u06-1,,term,independent trial,review of chemistry u05-2. planned only. Distinguish a fresh start from a second reading.,planned,no
+chemistry,u06-1,,term,reactant,review of chemistry u04-1. planned only. Identify the starting partners.,planned,no
+chemistry,u06-1,,term,product,review of chemistry u04-1. planned only. Track the amount formed.,planned,no
+chemistry,u06-1,,term,chemical reaction,review of chemistry u04-1. planned only. Check for regrouping.,planned,no
+chemistry,u06-1,,term,bond,review of chemistry u05-1. planned only. Show the link between atoms.,planned,no
+chemistry,u06-1,,term,energy diagram,review of chemistry u05-1. planned only. Rebuild the separated reference.,planned,no
+chemistry,u06-1,,term,bond energy,review of chemistry u05-1. planned only. Supply the input and release convention again.,planned,no
+chemistry,u06-1,,term,reaction system,review of chemistry u05-1. planned only. Trace solvent leaving an open system.,planned,no
+chemistry,u06-1,,term,concentration,review of science-grade-7 s02. planned only. Define locally as amount of one substance per volume.,planned,yes
+chemistry,u06-1,,term,reaction rate,Change in amount per unit time at fixed volume.,planned,yes
+chemistry,u06-1,,term,activation energy,Energy barrier for the modeled reaction.,planned,yes
+chemistry,u06-1,,term,encounter frequency,How often partners meet over a common time.,planned,yes
+chemistry,u06-1,,term,orientation,How the reacting partners face one another at contact.,planned,yes
+chemistry,u06-1,,term,rate constant,Identify only as a parameter distinct from stop time.,planned,no
+chemistry,u06-1,,term,dilution,Teacher-prepared vinegar comparison.,planned,no
+chemistry,u06-1,,term,acidity,Use verified percent labels only.,planned,no
+chemistry,u06-1,,term,scatter plot,Retrieve Algebra I axes and demonstrate one point.,planned,no
+chemistry,u06-1,,model,"particle-model: motion arrows, many speeds, average with temperature",review of science-grade-6 u02-4 day 36. Revisit the arrows before adding encounters.,planned,
+chemistry,u06-1,,model,duplicate a dot strip to vary particle count alone,review of science-grade-6 u02-4 day 39. Keep the relative speed distribution.,planned,
+chemistry,u06-1,,model,data-graph,review of chemistry u04-3. planned only. Build the progress axes locally.,planned,
+chemistry,u06-1,,model,energy-transfer,review of chemistry u05-1. planned only. Show motion and a path out.,planned,
+chemistry,u06-1,,model,system-model,review of chemistry u05-1. planned only. Draw the open cup boundary.,planned,
+chemistry,u06-1,,model,computational-model,review of chemistry u05-3. planned only. Recreate the changed-input test on paper.,planned,
+chemistry,u06-1,,model,counteracting feedback with a return arrow,review of biology u01-3. planned only. Give a new internal-temperature diagram.,planned,
+chemistry,u06-1,,model,cause-effect,Test warming and concentration separately.,planned,
+chemistry,u06-1,,model,stability-change in the factory trace,Leave the reason for the plateau open.,planned,
+chemistry,u06-1,,model,collision frames with encounter ticks and energy bands,Predict success from energy and alignment.,planned,
+chemistry,u06-1,,model,two complete product traces with a common endpoint,Separate time to a fixed amount from amount in an interval.,planned,
+chemistry,u06-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18. Keep the two anchor questions open.,planned,
+chemistry,u06-1,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-grade-7 u05-3 day 109. Plan two separate comparisons.,planned,
+chemistry,u06-1,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Choose the endpoint before trials.,planned,
+chemistry,u06-1,,routine,retain failed readings separately from invented fallback records,review of science-grade-5 u01-1 day 3. No measurement credit for supplied values.,planned,
+chemistry,u06-1,,routine,compare equal time windows and common speed scales before ranking motion,review of science-grade-6 u02-4 day 37. Compare the same particles.,planned,
+chemistry,u06-1,,routine,personal records from rotating reading jobs,review of chemistry u05-2. planned only. Each student reads both displays.,planned,
+chemistry,u06-1,,routine,personal evidence selection and revision,review of chemistry u05-4. planned only. Retain the first drawing and both sets of evidence.,planned,
+chemistry,u06-1,,routine,time from first contact through five seconds without new bubbles,Common endpoint after a successful pilot.,planned,
+chemistry,u06-1,,routine,individual rate synthesis with a dated change and private advice,Produce on day 80 and revise on day 82.,planned,
+chemistry,u06-1,,material,matched aspirin-free effervescent tablet quarters,First use on open trays under full protection.,planned,
+chemistry,u06-1,,material,two labeled vinegar dilutions and preweighed baking soda portions,Only the teacher dilutes and portions.,planned,
+chemistry,u06-1,,investigation,six open tablet trials at two starting temperatures,Three fresh trials per condition.,planned,
+chemistry,u06-1,,investigation,six open vinegar trials at two acidities,"Match volume, temperature and baking soda.",planned,
+chemistry,u06-1,,case,Bag A with baking soda and vinegar in a slack bag,review of chemistry u04-1. planned only. Recall only as a drawing. Use open cups here.,planned,
+chemistry,u06-1,,case,unfamiliar lattice and the final two-pack account,review of chemistry u05-4. planned only. Reopen the energy link only.,planned,
+chemistry,u06-1,,case,Two clocks and Factory shelf,Original tablet timing and ammonia plateau with invented fallback frames.,planned,
+chemistry,u06-1,,case,body temperature deviation and counteracting response,Supplied system only.,planned,
+chemistry,u06-1,,case,equal-volume gas threshold at different concentrations,Day 75 ticket only.,planned,
+chemistry,u06-1,,case,drop comparison on two new surfaces and a patch endpoint,Day 76 control review.,planned,
+chemistry,u06-1,,case,unequal tablet pieces in cool and warm water,Day 76 ticket only.,planned,
+chemistry,u06-1,,case,fresh start beside a rereading on a scale,Day 77 retrieval.,planned,
+chemistry,u06-1,,case,Clock strip,Six invented temperature and elapsed-time pairs for interrupted trials.,planned,
+chemistry,u06-1,,case,coated bead gas times in two baths,Day 77 ticket only.,planned,
+chemistry,u06-1,,case,new bonded cluster and Equal finish curves,Day 78 review and supplied progress evidence.,planned,
+chemistry,u06-1,,case,solid formation at fixed starting concentrations,Day 78 ticket only.,planned,
+chemistry,u06-1,,case,marked gas atom and Acid clock,Day 79 review and timestamped fallback.,planned,
+chemistry,u06-1,,case,colored product in the first 45 seconds,Day 79 ticket only.,planned,
+chemistry,u06-1,,case,spread over time and a mixing and surface confound,Day 80 review and model critique.,planned,
+chemistry,u06-1,,case,doubled concentration and disputed eventual amount,Day 80 ticket only.,planned,
+chemistry,u06-2,,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 u05-2 day 107. Separate the product target from the ceiling.,planned,no
+chemistry,u06-2,,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107. Hold the cost ceiling.,planned,no
+chemistry,u06-2,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21. Compare waiting and product.,planned,no
+chemistry,u06-2,,term,criteria,review of biology unit 9 (criteria). planned only. Give a fresh ranking task.,planned,no
+chemistry,u06-2,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-6 u02-1 day 20. Mark the receiver separately.,planned,no
+chemistry,u06-2,,term,condition: the stated input or setting of a test,review of science-grade-4 u05-3 day 86. Hold the other settings fixed.,planned,no
+chemistry,u06-2,,term,compression,review of chemistry u02-2. planned only. Reduce gas volume at fixed temperature.,planned,no
+chemistry,u06-2,,term,balanced equation,review of chemistry u04-1. planned only. Rebuild the ammonia clusters.,planned,no
+chemistry,u06-2,,term,coefficient,review of chemistry u04-1. planned only. Count whole reacting groups.,planned,no
+chemistry,u06-2,,term,atom inventory,review of chemistry u04-1. planned only. Verify the groups on both sides.,planned,no
+chemistry,u06-2,,term,endothermic,review of chemistry u05-1. planned only. Review the energy-absorbing direction.,planned,no
+chemistry,u06-2,,term,exothermic,review of chemistry u05-1. planned only. Review the energy-releasing direction.,planned,no
+chemistry,u06-2,,term,reversible reaction,Regrouping can occur in opposite directions.,planned,yes
+chemistry,u06-2,,term,forward reaction,Read the equation toward the designated products.,planned,yes
+chemistry,u06-2,,term,reverse reaction,Read back toward the original reactants.,planned,yes
+chemistry,u06-2,,term,equilibrium,Dynamic balance with ongoing equal forward and reverse rates.,planned,yes
+chemistry,u06-2,,term,yield,Here the product amount present at equilibrium.,planned,yes
+chemistry,u06-2,,term,Le Chatelier's principle,A shift can partially counter a disturbance.,planned,yes
+chemistry,u06-2,,term,catalyst,A lower barrier path both ways changes approach time.,planned,yes
+chemistry,u06-2,,term,plateau,A region where the amount levels off.,planned,yes
+chemistry,u06-2,,term,inventory,Groups present inside the chosen boundary.,planned,yes
+chemistry,u06-2,,term,approach time,Time to reach the indicated steady region.,planned,no
+chemistry,u06-2,,term,ammonia,Product in the supplied factory model.,planned,no
+chemistry,u06-2,,notation,⇌,Opposing reaction arrows.,planned,
+chemistry,u06-2,,model,design cycle for a heater with a separate target,"review of science-grade-7 u02-1 day 26. Review the cycle only, from criteria to a tested change.",planned,
+chemistry,u06-2,,model,design-cycle,Apply separate criteria to a factory system on paper.,planned,
+chemistry,u06-2,,model,system-model,review of chemistry u05-1. planned only. Redraw the boundary around the vessel and receiver.,planned,
+chemistry,u06-2,,model,stability-change,Opposing event rates explain unchanged amounts.,planned,
+chemistry,u06-2,,model,opposing reaction event counts and molecular inventories,One event can change multiple groups.,planned,
+chemistry,u06-2,,model,receiver and vessel after product withdrawal,Distinguish retained and collected product.,planned,
+chemistry,u06-2,,model,"separate ammonia temperature, compression and catalyst traces",Compare plateau height and time separately.,planned,
+chemistry,u06-2,,routine,predict before each covered event or condition frame,Reveal the next interval only after individual marks.,planned,
+chemistry,u06-2,,routine,separate direct intervention from later regrouping,Track one change at a time.,planned,
+chemistry,u06-2,,investigation,"matched ammonia record tests with feed, withdrawal, temperature, volume and catalyst changes",Independent paper comparisons only.,planned,
+chemistry,u06-2,,case,ammonia formation with two intact product clusters,review of chemistry u04-1. planned only. Extend to opposing directions.,planned,
+chemistry,u06-2,,case,crowded pair drawing and LM regrouping,Day 81 retrieval. Keep the transfer equation hidden.,planned,
+chemistry,u06-2,,case,seven-token ceiling with two output choices,Day 81 criteria retrieval.,planned,
+chemistry,u06-2,,case,bent and straight groups with three events each way,Day 81 ticket only.,planned,
+chemistry,u06-2,,case,collector crossing and separate nitrogen addition and ammonia withdrawal,Day 82 boundary comparison.,planned,
+chemistry,u06-2,,case,port withdrawal and partial product replacement,Day 82 ticket only.,planned,
+chemistry,u06-2,,case,release diagram with contracting ammonia reaction,Day 83 held conditions.,planned,
+chemistry,u06-2,,case,energy-absorbing gas expansion with competing times,Day 83 ticket only.,planned,
+chemistry,u06-3,,term,energy budget,review of chemistry u05-3. planned only. Show the input and use locally.,planned,no
+chemistry,u06-3,,term,input,review of chemistry u05-3. planned only. Distinguish the changed setting from its effect.,planned,no
+chemistry,u06-3,,term,output,review of chemistry u05-3. planned only. Compare results from the same starting feed.,planned,no
+chemistry,u06-3,,term,insulation,review of chemistry u05-2. planned only. Readiness only. Give no teaching before day 89.,planned,no
+chemistry,u06-3,,term,insulator,review of science-grade-7 u02-3 day 34. Unit 7 readiness only.,planned,no
+chemistry,u06-3,,term,feed,Reactant supplied to the process.,planned,no
+chemistry,u06-3,,model,claim-evidence-reasoning,review of science-grade-7 u01-4 day 18. Connect a ranked choice to a tested result.,planned,
+chemistry,u06-3,,model,consensus collision and opposing-rate account,Join the two board questions while keeping rate and yield separate.,planned,
+chemistry,u06-3,,model,ranked design tests with revised energy prices,"Test safety, cost, energy use and equilibrium amount independently.",planned,
+chemistry,u06-3,,routine,personal evidence selection and revision,review of chemistry u05-4. planned only. Collect both earlier products before transfer.,planned,
+chemistry,u06-3,,routine,four repair routes with a private parallel test,review of chemistry u05-4. planned only. Target one blocking idea first.,planned,
+chemistry,u06-3,,routine,one-condition design trial followed by a dated price revision,Retain both versions.,planned,
+chemistry,u06-3,,routine,score earlier evidence before returning unscored transfer drafts,Use one 28-point record after revision.,planned,
+chemistry,u06-3,,investigation,cooling versus compression with new cooling prices,Paper design test and refinement.,planned,
+chemistry,u06-3,,case,two-component budget and ammonia eligibility strips,Day 84 tests.,planned,
+chemistry,u06-3,,case,"safe feed, unsafe compression and unchanged catalyst amount",Day 84 ticket only.,planned,
+chemistry,u06-3,,case,revised bill and cooling cost above the cap,Day 85 challenge.,planned,
+chemistry,u06-3,,case,early cooling rejection reversed by equilibrium counts,Day 85 ticket only.,planned,
+chemistry,u06-3,,case,R2 and S2 first-minute production with separated energy reference,T1 transfer only.,planned,
+chemistry,u06-3,,case,X2 and Y2 equilibrium design with two feed additions,T2 transfer only.,planned,
+chemistry,u06-3,,case,new marked split cluster,Day 87 retrieval.,planned,
+chemistry,u06-3,,case,flowing stream with contacts and rebounds,Day 87 rate recheck.,planned,
+chemistry,u06-3,,case,light onset and a partial opening diagram,Day 87 evidence recheck.,planned,
+chemistry,u06-3,,case,collector shortfall with continuing events,Day 87 inventory recheck.,planned,
+chemistry,u06-3,,case,catalyst shipping deadline and revised contract,Day 87 design recheck.,planned,
+chemistry,u06-3,,case,matched cooling losses and a new covering comparison,Unit 7 readiness only.,planned,
+chemistry,u07-1,,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 u05-2 day 107. Use a measurable gain.,planned,no
+chemistry,u07-1,,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107. Hold cost and safety limits.,planned,no
+chemistry,u07-1,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21. Weigh reliable delivery against cost.,planned,no
+chemistry,u07-1,,term,criteria,review of biology unit 9 (criteria). planned only. Supply the numerical and social tests here.,planned,no
+chemistry,u07-1,,term,reliability,review of biology unit 9 (reliability). planned only. Ask whether the service can be counted on.,planned,no
+chemistry,u07-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57. Trace the box edge.,planned,no
+chemistry,u07-1,,term,system: parts studied together,review of science-grade-6 u02-1 day 20. Include the selected load.,planned,no
+chemistry,u07-1,,term,surroundings,review of science-grade-5 u02-1 day 19. Name receivers outside the box.,planned,no
+chemistry,u07-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25. Use paired warming records.,planned,no
+chemistry,u07-1,,term,input: energy supplied to a sample,review of science-grade-6 u02-5 day 42. Specify incident energy at the chosen boundary.,planned,no
+chemistry,u07-1,,term,output,review of chemistry u05-3. planned only. Define useful delivery to water here.,planned,yes
+chemistry,u07-1,,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-7 u02-1 day 24. Compare a fixed material.,planned,no
+chemistry,u07-1,,term,mass: how much matter is in a system,review of science-grade-6 u02-2 day 25. Use water mass in grams.,planned,no
+chemistry,u07-1,,term,joule: the unit of energy,review of science-grade-8 u01-3 day 12. Label total energy.,planned,no
+chemistry,u07-1,,term,specific heat,review of chemistry u05-2. planned only. Supply energy per gram per degree here.,planned,yes
+chemistry,u07-1,,term,energy conservation,review of chemistry u05-3. planned only. Track every destination on the new sketch.,planned,no
+chemistry,u07-1,,term,insulator: a material that slows energy transfer; it never makes cold,review of science-grade-6 u02-6 day 46. Rebuild the covering comparison.,planned,no
+chemistry,u07-1,,term,insulation,review of chemistry u06-3. planned only. Repair both readiness ideas on day 89.,planned,no
+chemistry,u07-1,,term,reflect: light bounces off a surface,review of science-grade-6 u03-7 day 85. Follow redirected light.,planned,no
+chemistry,u07-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10. Distinguish the receiver from foil.,planned,no
+chemistry,u07-1,,term,convection: moving air or water carries energy,review of science-grade-6 u02-6 day 46. Connect covering and reduced air exchange.,planned,no
+chemistry,u07-1,,term,generator: a device converting motion energy to electrical energy,review of science-grade-4 u02-2 day 23. Review the direction only.,planned,no
+chemistry,u07-1,,term,efficiency,review of chemistry unit 5 (efficiency). planned only. Define the useful fraction locally.,planned,yes
+chemistry,u07-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Read supplied ranges.,planned,no
+chemistry,u07-1,,term,sub-problem,A smaller job within a need that can be tested.,planned,yes
+chemistry,u07-1,,term,energy conversion,Energy changes form.,planned,yes
+chemistry,u07-1,,term,feasible,Meeting every mandatory limit.,planned,yes
+chemistry,u07-1,,term,storage,Keeping energy for later use.,planned,yes
+chemistry,u07-1,,notation,water gain = mass times specific heat times temperature rise,Cancel g and degrees Celsius to obtain J. Use water at approximately 4.18 J per gram per degree Celsius.,planned,
+chemistry,u07-1,,model,energy-transfer,review of chemistry u05-1. planned only. Supply the steam conversion and box paths.,planned,
+chemistry,u07-1,,model,system-model,review of chemistry u05-3. planned only. Redraw the system and destinations for this load.,planned,
+chemistry,u07-1,,model,design-cycle,review of chemistry u06-3. planned only. State all stages for the new heating need.,planned,
+chemistry,u07-1,,model,personal and class solar box energy paths,Draw the boundary on day 88 and add quantities on day 91.,planned,
+chemistry,u07-1,,routine,question board,review of chemistry u06-1. planned only. Provide a new board with observations and open questions.,planned,
+chemistry,u07-1,,routine,"estimate, cancel units and check the surviving label",review of chemistry u04-2. planned only. Model the full water calculation.,planned,
+chemistry,u07-1,,routine,screen hard limits before ranking benefits,review of chemistry u06-3. planned only. Give a complete set of local priorities.,planned,
+chemistry,u07-1,,routine,test each connection between heating jobs,"Connect capture, transfer, insulation and measurement.",planned,
+chemistry,u07-1,,case,ammonia eligibility strips,review of chemistry u06-3. planned only. Supply the earlier factory limits as a reminder only.,planned,
+chemistry,u07-1,,case,matched cooling losses and a new covering comparison,review of chemistry u06-3. planned only. Readiness returns only. Replace missing records with drawings.,planned,
+chemistry,u07-1,,case,unequal solar box cheese and open water recordings,Unit anchor or invented frames. No food handling.,planned,
+chemistry,u07-1,,case,"warm block and bench, warm plate and shelf, cooling tray",Boundary and direction reminders.,planned,
+chemistry,u07-1,,case,steam engine thermal to motion conversion,World History II reminder only.,planned,
+chemistry,u07-1,,case,public water system with a stalled pump,Teaching only. Trace the supply network.,planned,
+chemistry,u07-1,,case,"rim, seat, lining and probe depth bench records",Day 90 component comparisons under twelve credits.,planned,
+chemistry,u07-1,,case,cold basin warming on a pad and a loose support,Day 91 screen and boundary review.,planned,
+chemistry,u07-1,,case,"125 g worked gain, 50 g missing rise and 75 g unit audit",Day 91 teaching only.,planned,
+chemistry,u07-1,,case,two reading pages lit from a separate hand crank and belt,E88 only. Use two remote heads and a shared housing.,planned,
+chemistry,u07-1,,case,ice carrier with a time limit and protected edges,E89 only.,planned,
+chemistry,u07-1,,case,wind comparison and smooth or sharp covered heaters,E90 only.,planned,
+chemistry,u07-1,,case,80 g and 160 g water loads with opposing rise ranking,E91 only.,planned,
+chemistry,u07-1,,investigation,one cover change with fixed incident energy,Day 90 paper prediction and reveal.,planned,
+chemistry,u07-2,,term,"prototype: a first working version of a design, built to test",review of science-grade-7 u02-3 day 34. Use a real box.,planned,no
+chemistry,u07-2,,term,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8. Hold footprint and exposure.,planned,no
+chemistry,u07-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Use the bare comparison cup.,planned,no
+chemistry,u07-2,,term,trial: one test under stated conditions,review of science-grade-6 u05-2 day 121. Separate successive readings from a restart.,planned,no
+chemistry,u07-2,,term,refine: make a change intended to improve a design,review of science-grade-5 u05-4 day 99. Physically alter one feature.,planned,no
+chemistry,u07-2,,term,retest: repeat the test under comparable conditions after a change,review of science-grade-6 u05-3 day 126. Compare documented input windows.,planned,no
+chemistry,u07-2,,term,iterate,review of science-grade-7 unit 2 (iterate). planned only. Supply the meaning locally with the second build.,planned,yes
+chemistry,u07-2,,term,resolution,review of chemistry u05-2. planned only. Give each instrument step.,planned,no
+chemistry,u07-2,,term,independent trial,review of chemistry u06-1. planned only. Show a fresh start.,planned,no
+chemistry,u07-2,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key",review of science-grade-6 u02-1 day 19. Align elapsed time on offset windows.,planned,
+chemistry,u07-2,,model,solar box path revised with unmeasured destinations,Use the day 93 log and revise again after retest.,planned,
+chemistry,u07-2,,routine,personal records from rotating reading jobs,review of chemistry u05-2. planned only. Give the full job rotation.,planned,
+chemistry,u07-2,,routine,"plan table with one change, controls and repeated trials",review of chemistry u06-1. planned only. Supply the match and restart tests.,planned,
+chemistry,u07-2,,routine,retain failed readings separately from invented fallback records,review of chemistry u06-1. planned only. Keep the actual observations unchanged.,planned,
+chemistry,u07-2,,routine,individual plan and investigation revision from private advice,review of chemistry u05-2. planned only. Return dated feedback before modification.,planned,
+chemistry,u07-2,,routine,alternating device and control readings on one probe,Test stability in the available minute before using this schedule.,planned,
+chemistry,u07-2,,routine,initial the physical joint and preserve the original sketch,Require a personal construction decision.,planned,
+chemistry,u07-2,,investigation,build a solar water box and test it against a bare cup,Days 92 and 93. Six supervised trays.,planned,
+chemistry,u07-2,,investigation,refine one subsystem and retest at matched input,Days 95 and 96. Keep the incident area fixed.,planned,
+chemistry,u07-2,,material,recycled box with a low fixed foil lining and vented clear wrap,First joint construction as a solar collector.,planned,
+chemistry,u07-2,,case,mass strips and a tilted support,Day 92 and 93 repairs on paper.,planned,
+chemistry,u07-2,,case,paired ten-minute warming traces with 14000 J nominal input,Invented fallback only. Hold the revision until day 96.,planned,
+chemistry,u07-2,,case,"warm vessel and support, two stands, cloud over a timed test","Daily boundary, variable and exposure prompts.",planned,
+chemistry,u07-2,,case,"sleeve, pad and both with an unchanged baseline",Isolate the cause on day 96 and revisit on day 99.,planned,
+chemistry,u07-2,,case,trapped cup under sagging film,E92 only.,planned,
+chemistry,u07-2,,case,paired gains from a common 21 degree start,E93 only.,planned,
+chemistry,u07-2,,case,box and water with 5000 J entering and two measured gains,E94 only.,planned,
+chemistry,u07-2,,case,disputed seal effect after a reflector change,E95 only.,planned,
+chemistry,u07-2,,case,increase from 1200 J to 1800 J on doubled input,E96 only.,planned,
+chemistry,u07-3,,routine,personal evidence selection and revision,review of chemistry u06-3. planned only. Provide a fresh sequence for dated evidence.,planned,
+chemistry,u07-3,,routine,score earlier evidence before returning unscored transfer drafts,review of chemistry u06-3. planned only. Score each component once.,planned,
+chemistry,u07-3,,routine,four repair routes with a private parallel test,review of chemistry u06-3. planned only. Assign one error and issue a new case.,planned,
+chemistry,u07-3,,routine,compare a prediction with a new record,review of chemistry u05-3. planned only. State the predicted range locally.,planned,
+chemistry,u07-3,,model,consensus solar heating account and linked criteria,Reconcile water gain and other destinations with the tested change.,planned,
+chemistry,u07-3,,case,over-budget factory proposal and shaded collector,Day 97 retrieval and link check.,planned,
+chemistry,u07-3,,case,greenhouse with collection and delivery in separate intervals,E97 only.,planned,
+chemistry,u07-3,,case,community garden wind backup with a guarded drive and evening signal,Day 98 only. Two independent sheets for one assembly record.,planned,
+chemistry,u07-3,,case,reading outside the 29 to 31 prediction,Day 99 retrieval.,planned,
+chemistry,u07-3,,case,"wheel and brake, shiny lining, water portions, disconnected hose and glare screen",Day 99 repair examples.,planned,
+chemistry,u07-3,,case,polished vane and strip after darkness,Parallel paths only.,planned,
+chemistry,u07-3,,case,wash tank with triple the water and missing input,Parallel quantities only.,planned,
+chemistry,u07-3,,case,packets wider than a chute,Parallel connections only.,planned,
+chemistry,u07-3,,case,drying rack without locking feet,Parallel protection only.,planned,
+chemistry,u07-3,,case,feed reset with fixed replacement rollers,Parallel attribution only.,planned,
+chemistry,u08-1,,term,atom,review of science-grade-7 u01-4 day 18. Day 103. Count each kind across chemical regrouping.,planned,no
+chemistry,u08-1,,term,molecule,review of science-grade-7 u01-4 day 19. Day 103. Count each kind across chemical regrouping.,planned,no
+chemistry,u08-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Day 103. Count each kind across chemical regrouping.,planned,no
+chemistry,u08-1,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60. Day 103. Locate carbon in a food molecule.,planned,
+chemistry,u08-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57. Days 103 and 105. Identify a receiver.,planned,no
+chemistry,u08-1,,term,nucleus,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,proton,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,neutron,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,electron,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,element,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,charge,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,mass number,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,observation,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,inference,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,term,prediction,review of chemistry u01-1. planned only. Days 103 to 105. Label the atom and distinguish a trace from an interpretation.,planned,no
+chemistry,u08-1,,model,particle-model,review of chemistry u01-1. planned only. Extend the supplied atom picture.,planned,
+chemistry,u08-1,,routine,question board,"review of chemistry u01-1. planned only. Post location, energy and time questions.",planned,
+chemistry,u08-1,,case,boron through oxygen strip and two lithium nuclei,review of chemistry u01-1. planned only. Day 105. Use only the lithium pair with labels.,planned,
+chemistry,u08-1,,term,combustion,review of chemistry u01-2. planned only. Day 105. Supply the chemical contrast.,planned,no
+chemistry,u08-1,,case,elemental carbon with excess oxygen,review of chemistry u01-3. planned only. Day 105. Contrast burning with splitting.,planned,
+chemistry,u08-1,,term,atom inventory,review of chemistry u04-1. planned only. Rebuild the chemical count before changing what is counted.,planned,no
+chemistry,u08-1,,model,energy-transfer,review of chemistry u05-1. planned only. Trace a path across the edge and compare different quantities of fuel.,planned,
+chemistry,u08-1,,model,scale-proportion,review of chemistry u05-1. planned only. Trace a path across the edge and compare different quantities of fuel.,planned,
+chemistry,u08-1,,term,energy conservation,review of chemistry u05-3. planned only. Day 105. Account for the receiver of energy.,planned,no
+chemistry,u08-1,,routine,predict before each covered event or condition frame,review of chemistry u06-2. planned only. Day 105. Trace complete diagrams after prediction.,planned,
+chemistry,u08-1,,model,design-cycle,review of chemistry u07-1. planned only. Set aside during the nuclear investigation.,planned,
+chemistry,u08-1,,term,parent nucleus,Day 103. The starting nucleus in a decay record.,planned,yes
+chemistry,u08-1,,term,daughter nucleus,Day 103. The resulting nucleus after decay.,planned,yes
+chemistry,u08-1,,term,particle scattering,Day 104. A beam spreads into different directions after interactions.,planned,yes
+chemistry,u08-1,,term,angular deflection,Day 104. The turn from an incoming path.,planned,yes
+chemistry,u08-1,,term,isotope,Day 105. A form of an element distinguished by its neutron count.,planned,yes
+chemistry,u08-1,,term,nucleon,Day 105. A proton or a neutron.,planned,yes
+chemistry,u08-1,,term,fission,Day 105. A heavy nucleus splits into smaller nuclei.,planned,yes
+chemistry,u08-1,,term,fusion,Day 105. Light nuclei join to form a heavier nucleus.,planned,yes
+chemistry,u08-1,,term,photon,Day 105. A packet of electromagnetic radiation.,planned,yes
+chemistry,u08-1,,term,power,Day 105. Energy transferred per unit time. Source to check.,planned,yes
+chemistry,u08-1,,notation,element name followed by a hyphen and mass number,Day 105. Read the total of protons and neutrons.,planned,
+chemistry,u08-1,,model,personal and class nucleus sketches,Day 103. Keep tentative locations and paths open to revision.,planned,
+chemistry,u08-1,,model,diffuse positive charge and compact positive center,Day 104. Test both predictions against unusual paths.,planned,
+chemistry,u08-1,,model,whole nuclear event inventory with energy arrows,Day 105. Include incoming and outgoing free particles.,planned,
+chemistry,u08-1,,routine,compare the rare path with each prediction,Day 104. Separate the observation from an inferred feature.,planned,
+chemistry,u08-1,,routine,trace the same outgoing particle across two boundaries,Day 105. Reconcile total and fragment counts.,planned,
+chemistry,u08-1,,text,preserved mammoth bone carbon finding,Day 103. Use the dating finding only from unit field 10.,planned,
+chemistry,u08-1,,text,pellet and coal comparison,"Days 103 and 105. Use an approximate ton of coal, not an exact metric equivalent.",planned,
+chemistry,u08-1,,case,mammoth bone and fingertip fuel pellet drawings,Anchor. Return on day 110.,planned,
+chemistry,u08-1,,case,cooling lid and carbon in a food molecule,Day 103 retrieval.,planned,
+chemistry,u08-1,,case,sealed 70 to 55 parent exchange and two water heating records,E103 only. Tentative accounts.,planned,
+chemistry,u08-1,,case,positive projectile path fan at foil,Day 104. Qualitative practice from unit field 10.,planned,
+chemistry,u08-1,,case,three scattering bands with 969 small turns,E104 only. Withhold both prediction rows.,planned,
+chemistry,u08-1,,case,warm railing giving energy to air,Day 105 retrieval.,planned,
+chemistry,u08-1,,case,uranium with 141 neutrons plus capture and complete 137 and 95 fragments,"Day 105. Invented teaching frame, two free neutrons.",planned,
+chemistry,u08-1,,case,hydrogen-2 and hydrogen-3 joining,Day 105. Trace all five nucleons.,planned,
+chemistry,u08-1,,case,239 total with 144 and 93 fragments and a three-nucleon radiative join,E105 only.,planned,
+chemistry,u08-2,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12. Day 106. Follow the alpha cluster.,planned,no
+chemistry,u08-2,,term,model run,review of biology u05-1. planned only. Day 107. Define a start and repeated rule.,planned,no
+chemistry,u08-2,,term,sample,review of biology u05-2. planned only. Day 107. Distinguish a few trials from a large population.,planned,no
+chemistry,u08-2,,term,probability,review of biology s06. planned only. Day 107. Supply equal chances for odd and even faces.,planned,no
+chemistry,u08-2,,term,atomic number,review of chemistry u01-1. planned only. Day 106. Supply the proton rule.,planned,no
+chemistry,u08-2,,routine,pool readings before comparing explanations,review of chemistry u04-3. planned only. Day 107. Group counts remain visible and failed counts stay out of pooled totals.,planned,
+chemistry,u08-2,,routine,"stop, flag and retain failed readings",review of chemistry u04-3. planned only. Day 107. Group counts remain visible and failed counts stay out of pooled totals.,planned,
+chemistry,u08-2,,model,scale-proportion,review of chemistry u05-1. planned only. Day 108. Label starting amounts and remaining fractions.,planned,
+chemistry,u08-2,,model,data-graph,review of chemistry u06-1. planned only. Day 108. Give the horizontal and vertical labels.,planned,
+chemistry,u08-2,,term,input: energy supplied to a sample,review of chemistry u07-1. planned only. Day 108. Rebuild the denominator with a device record.,planned,no
+chemistry,u08-2,,term,radioactive decay,Day 106. Spontaneous change of an unstable nucleus.,planned,yes
+chemistry,u08-2,,term,alpha,Day 106. A cluster of two protons and two neutrons leaves the nucleus.,planned,yes
+chemistry,u08-2,,term,beta minus,Day 106. A neutron becomes a proton with electron and antineutrino emission.,planned,yes
+chemistry,u08-2,,term,gamma,Day 106. A photon carries away nuclear energy without altering composition.,planned,yes
+chemistry,u08-2,,term,excited nucleus,Day 106. A nucleus in a higher energy state.,planned,yes
+chemistry,u08-2,,term,half-life,Day 106. Time for half the remaining parents to decay on average.,planned,yes
+chemistry,u08-2,,term,parent population,Day 106. Collection of parent nuclei being followed.,planned,yes
+chemistry,u08-2,,term,absorbed dose,Day 106. Energy deposited per unit mass at a receiver. Source to check.,planned,yes
+chemistry,u08-2,,term,exposure route,Day 106. How radiation reaches the receiver.,planned,yes
+chemistry,u08-2,,term,duration,Day 106. How long exposure lasts.,planned,yes
+chemistry,u08-2,,term,calibration of a radiocarbon date,Day 106. Compare with independent calendar evidence. Source to check.,planned,yes
+chemistry,u08-2,,term,contamination of a dating sample,Day 106. Added carbon can change the observed ratio.,planned,yes
+chemistry,u08-2,,term,antineutrino,Day 106. Supply the beta legend and energy arrow. No recall required.,planned,no
+chemistry,u08-2,,term,stable carbon,Day 106. Supply the reference in the carbon ratio.,planned,no
+chemistry,u08-2,,term,closed dating sample,Day 106. Exclude exchanges that would change the dating signal.,planned,no
+chemistry,u08-2,,material,ten ordinary dice in a high-sided plastic counting tray,Day 107. One set per seated group of five. Use paper for unsafe or unavailable stations.,planned,
+chemistry,u08-2,,model,single emission with complete product boundary,"Day 106. Compare conversion, alpha departure and gamma energy loss.",planned,
+chemistry,u08-2,,model,parent timeline and population clock,Days 106 to 108. Separate parent count from the total nucleon inventory.,planned,
+chemistry,u08-2,,model,random survivor series beside an ideal fraction,Day 108. Use observed records or a clearly separate invented backup.,planned,
+chemistry,u08-2,,routine,reset ten dice and remove odd faces each round,Day 107. Keep both starts and report whole dice.,planned,
+chemistry,u08-2,,routine,predict a survivor count before uncovering the next frame,Day 108. Check against the remaining base.,planned,
+chemistry,u08-2,,investigation,two three-round survivor trials with an equal-start class pool,Day 107. Record variation and the limit of discrete rounds.,planned,
+chemistry,u08-2,,case,electron change around thirteen protons,Day 106 retrieval.,planned,
+chemistry,u08-2,,case,carbon-14 conversion and a recent carbon addition,Day 106. Explain direction of bias without candidate dates.,planned,
+chemistry,u08-2,,case,160 parent timeline to 80 and 40,Day 106. Invented halving picture.,planned,
+chemistry,u08-2,,case,"232, 19 and 60 nucleon decay pictures",E106 only.,planned,
+chemistry,u08-2,,case,120 losing half each equal interval,Day 107. Algebra I retrieval.,planned,
+chemistry,u08-2,,case,survivor backups through seven and four on the first rolls,"Day 107. Invented for practice, never pool with real observations.",planned,
+chemistry,u08-2,,case,twelve dice leaving five then three and eight then four,E107 only.,planned,
+chemistry,u08-2,,case,seventeen units delivered from eighty-five,Day 108 retrieval.,planned,
+chemistry,u08-2,,case,subtract ten from twenty beside repeated halving,Day 108. Contrast fixed loss and changing base.,planned,
+chemistry,u08-2,,case,640 parents and three-year interval forecast,Day 108. Check a proposed nine-year remainder.,planned,
+chemistry,u08-2,,case,96 parents in four-year table steps,E108 only.,planned,
+chemistry,u08-3,,term,chemical energy,review of biology u03-1. planned only. Day 109. Provide the chemical comparison.,planned,no
+chemistry,u08-3,,term,water vapor: water as an invisible gas,review of science-grade-6 u03-3 day 63. Day 112. Independent readiness evidence only.,planned,no
+chemistry,u08-3,,term,"precipitation: water falling from clouds as rain, snow or hail",review of science-grade-6 u03-3 day 64. Day 112. Independent readiness evidence only.,planned,no
+chemistry,u08-3,,model,rising air can expand and cool,review of science-grade-6 u03-8 day 87. Day 112. Independent readiness on rising moist air.,planned,
+chemistry,u08-3,,term,circulation: movement around a returning path,review of science-grade-6 u03-4 day 71. Day 112. Independent readiness on unequal heating.,planned,no
+chemistry,u08-3,,term,climate change,review of science-grade-7 s06. planned only. Day 112. Elicit time-scale reasoning with all observations given.,planned,no
+chemistry,u08-3,,term,tilt,review of science-grade-8 u04-2. planned only. Day 112. Supply opposite positions with parallel axes.,planned,no
+chemistry,u08-3,,term,"reflect, absorb, transmit, for light",review of science-grade-8 u04-4. planned only. Day 112. Independent readiness with opaque surfaces.,planned,no
+chemistry,u08-3,,model,wave-model,review of science-grade-8 s04. planned only. Day 112. Elicit a light path from supplied conditions.,planned,
+chemistry,u08-3,,term,combustion,review of chemistry u01-2. planned only. Day 109. Supply an intact-nuclei contrast.,planned,no
+chemistry,u08-3,,term,atom inventory,review of chemistry u04-1. planned only. Day 112. Mark the same atom after regrouping.,planned,no
+chemistry,u08-3,,term,energy diagram,review of chemistry u05-1. planned only. Day 110. Identify an outward net transfer.,planned,no
+chemistry,u08-3,,model,energy-transfer,review of chemistry u07-1. planned only. Days 109 and 110. Supply source and receiver headings.,planned,
+chemistry,u08-3,,term,efficiency,review of chemistry u07-1. planned only. Day 109. Provide the fraction delivered.,planned,no
+chemistry,u08-3,,routine,personal evidence selection and revision,review of chemistry u07-3. planned only. Days 110 to 112. Give private feedback and explain the complete revision sequence.,planned,
+chemistry,u08-3,,routine,four repair routes with a private parallel test,review of chemistry u07-3. planned only. Days 110 to 112. Give private feedback and explain the complete revision sequence.,planned,
+chemistry,u08-3,,model,consensus nuclear account of the bone and fuel records,"Day 110. Mark uncertainty, boundaries, population and energy paths.",planned,
+chemistry,u08-3,,routine,"audit dose, route and duration at the receiver",Day 109. Withhold a judgment when evidence is absent.,planned,
+chemistry,u08-3,,routine,return four drafts for revision before scoring twenty components,Day 112. Hold fresh evidence and five readiness results separate.,planned,
+chemistry,u08-3,,text,external monitor log and incomplete exposure report,Day 109. Original invented records with different gaps.,planned,
+chemistry,u08-3,,case,equal useful delivery through different efficiencies,Day 109 retrieval.,planned,
+chemistry,u08-3,,case,shorter delivery window for pellet substitution,Day 109. Compare power evidence with energy evidence.,planned,
+chemistry,u08-3,,case,unequal equal-mass fuel bars with a universal danger claim,E109 only.,planned,
+chemistry,u08-3,,case,net release from a bond rearrangement,Day 110 retrieval.,planned,
+chemistry,u08-3,,case,World History II unit 6 atomic bomb bridge,Day 110. Recall fission and energy scale without graphic detail.,planned,
+chemistry,u08-3,,case,two half-life intervals with a quarter left and equal-mass release diagram,E110 only.,planned,
+chemistry,u08-3,,case,remote station capture totaling 240 and identical light pair,Day 111 item 1. Reserved.,planned,
+chemistry,u08-3,,case,"remote emission display parents totaling 226, 32 and 60",Day 111 item 2. Reserved.,planned,
+chemistry,u08-3,,case,excavated linen with original thread and modern repair adhesive,Day 111 item 3. Reserved.,planned,
+chemistry,u08-3,,case,station generator outputs and simultaneous shield comparison,Day 111 item 4. Reserved.,planned,
+chemistry,u08-3,,case,marked atom after new chemical regrouping,Day 112 return and sort.,planned,
+chemistry,u08-3,,case,236 nucleons with fragments of 133 and 100,Day 112 fresh fission only.,planned,
+chemistry,u08-3,,case,two three-nucleon inputs with charged travelers,Day 112 fresh fusion only.,planned,
+chemistry,u08-3,,case,212 nucleon alpha parent,Day 112 fresh alpha only.,planned,
+chemistry,u08-3,,case,25 nucleon beta parent,Day 112 fresh beta minus only.,planned,
+chemistry,u08-3,,case,64 nucleon excited parent,Day 112 fresh gamma only.,planned,
+chemistry,u08-3,,case,six-year half-life and one sixteenth remaining,Day 112 fresh clock only.,planned,
+chemistry,u08-3,,case,matched lifts and equal doses for unequal outputs,Day 112 fresh scale only.,planned,
+chemistry,u08-3,,case,warm moist air rising at a colder boundary,Day 112 readiness R1 only.,planned,
+chemistry,u08-3,,case,stronger equatorial heating and a returning path,Day 112 readiness R2 only.,planned,
+chemistry,u08-3,,case,cold day against thirty rising annual averages,Day 112 readiness R3 only.,planned,
+chemistry,u08-3,,case,upper and lower orbit positions with north ends aimed upper right,Day 112 readiness R4 only.,planned,
+chemistry,u08-3,,case,opaque surfaces returning different shares of equal light,Day 112 readiness R5 only.,planned,
+chemistry,u09-1,,model,particle-model,review of chemistry u08-1. planned only. Relate warmth to motion in a supplied sketch.,planned,
+chemistry,u09-1,,model,energy-transfer,review of chemistry u08-1. planned only. Trace incoming and escaping energy.,planned,
+chemistry,u09-1,,model,scale-proportion,review of chemistry u08-1. planned only. Use common areas for the ice comparison.,planned,
+chemistry,u09-1,,model,data-graph,review of chemistry u08-2. planned only. Supply axes for year and extent.,planned,
+chemistry,u09-1,,routine,question board,review of chemistry u08-1. planned only. Keep individual ideas beside grouped questions.,planned,
+chemistry,u09-1,,model,"water, spoon and cup energy ledger",review of chemistry u05-3. planned only. Supply the thermal account before changing its boundary.,planned,
+chemistry,u09-1,,term,energy budget,"review of chemistry u05-3. planned only. Give the balance of energy entering, leaving and staying.",planned,no
+chemistry,u09-1,,term,system boundary,review of chemistry u08-1. planned only. Draw the edge around the selected parts.,planned,no
+chemistry,u09-1,,routine,trace every contribution inside the boundary,review of chemistry u05-3. planned only. Review the contribution of each transfer.,planned,
+chemistry,u09-1,,term,circulation,review of chemistry u03-3. planned only. Give the heated water path on day 114.,planned,no
+chemistry,u09-1,,term,efficiency,review of chemistry u07-1. planned only. Supply a useful output fraction on day 116.,planned,no
+chemistry,u09-1,,term,coevolution,review of biology unit 8. planned only. Supply a sketch of connected living and environmental changes.,planned,no
+chemistry,u09-1,,term,"air pressure, read in hectopascals",review of science-grade-6 u03-1 day 55. Day 114 inland section.,planned,no
+chemistry,u09-1,,term,moist air: air containing water,review of science-grade-6 u03-4 day 68. Day 114 cooling air.,planned,no
+chemistry,u09-1,,term,water vapor: water as an invisible gas,review of science-grade-6 u03-3 day 63. Distinguish vapor from cloud droplets.,planned,no
+chemistry,u09-1,,term,"precipitation: water falling from clouds as rain, snow or hail",review of science-grade-6 u03-3 day 64. Possible after droplet formation.,planned,no
+chemistry,u09-1,,term,expansion cooling: rising air expands under lower pressure and cools,review of science-grade-6 u03-4 day 69. Trace rising air on day 114.,planned,no
+chemistry,u09-1,,term,circulation: movement around a returning path,review of science-grade-6 u03-4 day 71. Trace the return through cooler air.,planned,no
+chemistry,u09-1,,term,"climate: the range of weather a place usually has over many years, and how much it changes year to year",review of science-grade-6 u03-7 day 84. Compare daily and long observations.,planned,no
+chemistry,u09-1,,term,ocean current: persistent flow of ocean water,review of science-grade-6 u03-7 day 86. Redistribute stored energy.,planned,no
+chemistry,u09-1,,model,ocean current carries stored solar energy; rotation turns the flow and is not a heat source,review of science-grade-6 u03-7 day 86. Compare global and regional boundaries.,planned,
+chemistry,u09-1,,term,climate change,review of science-grade-7 unit 6. planned only. Supply complete time records.,planned,no
+chemistry,u09-1,,term,orbit: a path around another object,review of science-grade-5 u04-3 day 72. Day 115 annual path.,planned,no
+chemistry,u09-1,,model,earth-sun-moon extended with yearly Earth orbit,review of science-grade-5 u04-3 day 72. Extend the annual path to seasonal heating.,planned,
+chemistry,u09-1,,term,tilt,review of science-grade-8 u04-2. planned only. Reconstruct seasonal lighting with a fixed axis.,planned,no
+chemistry,u09-1,,model,wave-model,review of science-grade-8 unit 4. planned only. Supply incident and outgoing paths.,planned,
+chemistry,u09-1,,term,reflect: light bounces off a surface,review of science-grade-6 u01-2 day 8. Separate returning rays.,planned,no
+chemistry,u09-1,,term,transmit: light passes through a material,review of science-grade-6 u01-2 day 9. Trace light through a layer.,planned,no
+chemistry,u09-1,,term,absorb: the light's energy goes into the material and does not pass through,review of science-grade-6 u01-2 day 10. Identify where light transfers energy.,planned,no
+chemistry,u09-1,,term,greenhouse gas: a gas that absorbs infrared energy from the ground and sends part back down,review of science-grade-7 u06-3 day 140. Add emission in multiple directions.,planned,no
+chemistry,u09-1,,term,sea-ice extent,Day 113. Count all cells meeting the ice threshold.,planned,yes
+chemistry,u09-1,,term,albedo,Day 115. Fraction of incident sunlight reflected.,planned,yes
+chemistry,u09-1,,term,infrared radiation,Day 115. Radiation emitted by the warm surface outside visible light.,planned,yes
+chemistry,u09-1,,model,surface and global budgets with transfers between regions,Day 113 to 116. Revise personal and class accounts.,planned,
+chemistry,u09-1,,model,rising parcel and returning air cell,"Day 114. Label pressure, moisture and heating separately.",planned,
+chemistry,u09-1,,model,parallel axes and seasonal beam footprints,Day 115. Keep the year separate from slow orbital change.,planned,
+chemistry,u09-1,,case,northern September extent with 1979 and 2024 squares and 2026 update,Day 113. Use the full credited series.,planned,
+chemistry,u09-1,,case,motor cooling jacket,Day 113. Invented opening.,planned,
+chemistry,u09-1,,case,dark bay growing from two to three area units,E113 only. Invented.,planned,
+chemistry,u09-1,,case,ridge cloud and inland pressure section,Day 114. Invented comparisons.,planned,
+chemistry,u09-1,,case,heated strip and wind chronology,Day 114. Invented comparisons.,planned,
+chemistry,u09-1,,case,warm current and linked air histories,Day 114. Invented comparisons.,planned,
+chemistry,u09-1,,case,"coastal front, equatorial heating and rainfall history",E114 only. Invented.,planned,
+chemistry,u09-1,,case,90 incoming and 84 released,Day 115. Invented comparisons.,planned,
+chemistry,u09-1,,case,diagonal orbit and translucent layer,Day 115. Invented comparisons.,planned,
+chemistry,u09-1,,case,north leaning right above a changing opaque surface and gas,E115 only. Invented.,planned,
+chemistry,u09-1,,case,collector delivering one fifth,Day 116. Invented comparison.,planned,
+chemistry,u09-1,,case,two regional outlines inside one system,Day 116. Invented comparison.,planned,
+chemistry,u09-1,,case,"global 110 input, 32 reflected, 74 emitted and eight transported",E116 only. Invented.,planned,
+chemistry,u09-1,,investigation,ice extent and boundary accounting,Days 113 to 116. Use observations and separate simplified comparisons.,planned,
+chemistry,u09-1,,routine,predict before revealing storage and label the evidence for a revision,Day 116. Change only one path at first.,planned,
+chemistry,u09-1,,text,September monthly means and extent definition,Day 113. Credit the complete northern series.,planned,
+chemistry,u09-2,,term,correlation and mechanism,review of science-grade-7 u06-3 day 141. Require an independent comparison. review of biology u05-3. planned only. Supply a coincident change on day 117.,planned,no
+chemistry,u09-2,,term,oxygenation,review of biology unit 8. planned only. Supply an early atmosphere sketch.,planned,no
+chemistry,u09-2,,term,concentration,review of chemistry u06-1. planned only. Supply a mixing confound.,planned,no
+chemistry,u09-2,,model,computational-model,review of chemistry u05-3. planned only. Cancel an internal exchange between two containers.,planned,
+chemistry,u09-2,,term,absorb,review of chemistry u03-3. planned only. Supply a depth diagram.,planned,no
+chemistry,u09-2,,term,weathering,review of chemistry u03-2. planned only. Supply fresh silicate surfaces.,planned,no
+chemistry,u09-2,,term,half-life,review of chemistry u08-2. planned only. Supply a time interval on day 121.,planned,no
+chemistry,u09-2,,routine,independent revision after written advice,review of chemistry u05-4. planned only. Day 121 product returns on day 124.,planned,
+chemistry,u09-2,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Read a dated layer.,planned,no
+chemistry,u09-2,,term,weathering: breaking rock material down,review of science-grade-6 u04-1 day 94. Extend to slow carbon removal.,planned,no
+chemistry,u09-2,,term,glacier: a slowly moving mass of land ice,review of science-grade-6 u04-5 day 113. Separate land ice from sea ice.,planned,no
+chemistry,u09-2,,term,timescale,Day 117. Duration characteristic of a change.,planned,yes
+chemistry,u09-2,,term,aerosol,Day 117. Tiny suspended particles or droplets in air.,planned,yes
+chemistry,u09-2,,term,transmission,Day 118. Fraction of incident radiation passing through the sample.,planned,yes
+chemistry,u09-2,,term,sea level,Day 119. Height of the ocean surface relative to a stated reference.,planned,yes
+chemistry,u09-2,,term,uplift,Day 120. Land rises and fresh rock can become exposed.,planned,yes
+chemistry,u09-2,,term,silicate weathering,Day 120. Chemical breakdown of silicate rock contributes to long-term removal.,planned,yes
+chemistry,u09-2,,case,concentration trial with altered mixing,Day 117. Invented records.,planned,
+chemistry,u09-2,,case,eruption at year zero and temporary reflection,Day 117. Invented records.,planned,
+chemistry,u09-2,,case,horizontal current shift between two regions,Day 117. Invented records.,planned,
+chemistry,u09-2,,case,two-year surface cooling with unchanged reflection and deep transfer,E117 only. Invented.,planned,
+chemistry,u09-2,,case,gas sample near 2350 and 2000 inverse centimeters,Day 118. Use the measured spectrum.,planned,
+chemistry,u09-2,,case,"human emissions, atmosphere, temperature, solar input and ocean storage in separate records",Day 118. Observed comparisons.,planned,
+chemistry,u09-2,,case,century strip and gas regions near 667 and 1000,E118 only. Pair the measured sample with an invented history.,planned,
+chemistry,u09-2,,case,stronger summer heating and retreating margin,Day 119. Constructed comparison.,planned,
+chemistry,u09-2,,case,cold sediment sequence and a modern timing claim,E119 only. Invented.,planned,
+chemistry,u09-2,,case,early oxygen from life,Day 120. Supplied histories.,planned,
+chemistry,u09-2,,case,upland exposing new rock with faster removal,Day 120. Supplied histories.,planned,
+chemistry,u09-2,,case,three million years of falling exposure with steady volcanic supply,E120 only. Invented.,planned,
+chemistry,u09-2,,case,four dated causes and five effects on the personal ice drawing,Day 121. Earlier product.,planned,
+chemistry,u09-2,,case,four mixed signals from brief reflection to prolonged drawdown,E121 only. Invented.,planned,
+chemistry,u09-2,,model,gas absorption and initial escape,Day 118. Hold temperature fixed before adjusting it.,planned,
+chemistry,u09-2,,model,"summer heating, land storage and habitat",Day 119. Separate yearly and long changes.,planned,
+chemistry,u09-2,,model,uplift and slow carbon removal,Day 120. Distinguish sustained supply from a reflective pulse.,planned,
+chemistry,u09-2,,model,one budget with four clocks and five effects,Day 121. Revise on day 124.,planned,
+chemistry,u09-2,,routine,align durations and test against independent energy evidence,Days 117 to 121. Compare causes.,planned,
+chemistry,u09-2,,investigation,"timescales of altered absorption, transport and escape",Days 117 to 121. Read existing data and constructed comparisons.,planned,
+chemistry,u09-2,,text,gas transmission spectrum and sample conditions,Day 118. Numerical extract only.,planned,
+chemistry,u09-2,,text,orbital evidence and seasonal sunlight,Days 119 and 120. Original summaries.,planned,
+chemistry,u09-2,,text,slow carbon and rock exposure,Days 119 and 120. Original summaries.,planned,
+chemistry,u09-3,,term,reef,"review of biology unit 8. planned only. Supply the sequence of waves, habitat and growth.",planned,no
+chemistry,u09-3,,term,feedback,review of biology unit 8. planned only. Supply the initial cause and return path.,planned,no
+chemistry,u09-3,,model,stability-change,review of chemistry u06-2. planned only. Give a steady system with continuing changes.,planned,
+chemistry,u09-3,,investigation,fresh paired stream beds at two starting moistures,review of chemistry u03-2. planned only. Use the supplied bed and trap sketch only.,planned,
+chemistry,u09-3,,term,runoff,review of chemistry u03-2. planned only. Trace the supplied surface route.,planned,no
+chemistry,u09-3,,term,control,review of chemistry u07-2. planned only. Supply both plots.,planned,no
+chemistry,u09-3,,term,runoff (rain that runs over the ground),review of science-grade-5 u06-1 day 102. Follow surface water.,planned,no
+chemistry,u09-3,,term,groundwater: water in spaces below the land surface,review of science-grade-6 u04-5 day 113. Compare reservoir effects.,planned,no
+chemistry,u09-3,,term,sediment: loose pieces of rock or soil,review of science-grade-6 u04-1 day 94. Compare transport downstream.,planned,no
+chemistry,u09-3,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Compare regrowth under matched rain.,planned,no
+chemistry,u09-3,,term,Earth system,"Day 122. Interacting parts such as air, water, ice, land and life.",planned,yes
+chemistry,u09-3,,term,positive feedback,Day 122. A response strengthens the initial change.,planned,yes
+chemistry,u09-3,,term,stabilizing feedback,Day 122. A response opposes the initial change.,planned,yes
+chemistry,u09-3,,term,forcing,Day 122. An influence that initiates the change.,planned,yes
+chemistry,u09-3,,term,reservoir,Day 123. A body of stored water behind a dam.,planned,yes
+chemistry,u09-3,,case,"reef growth, wave conditions and habitat",Day 122. Supplied comparison.,planned,
+chemistry,u09-3,,case,September ice and annual global temperature by year,Day 122. Real series and separate invented trials.,planned,
+chemistry,u09-3,,case,equal-light trials at different ice cover,Day 122. Real series and separate invented trials.,planned,
+chemistry,u09-3,,case,summer site and polar darkness after warming,E122 only. Invented.,planned,
+chemistry,u09-3,,case,vegetation thinning and soil loss under matched rainfall,Day 123. Invented sequences.,planned,
+chemistry,u09-3,,case,"stored water, groundwater and a sediment-starved coast",Day 123. Invented sequences.,planned,
+chemistry,u09-3,,case,"soil barrier, unchanged reservoir operation and greater radiation",E123 only. Invented.,planned,
+chemistry,u09-3,,case,"ice argument with opposing response, alternative and proposed test",Day 124. Earlier product.,planned,
+chemistry,u09-3,,case,cloud compensation in an ice basin,E124 only. Invented.,planned,
+chemistry,u09-3,,model,ice reflection amplification and opposing infrared loss,Day 122. Test the return to warming.,planned,
+chemistry,u09-3,,model,"plant cover, runoff and soil return path",Day 123. Trace the influence on regrowth.,planned,
+chemistry,u09-3,,model,"coupled air, ice, water and land model",Day 124. Distinguish observed and inferred links.,planned,
+chemistry,u09-3,,routine,mark evidence and gaps for each proposed return,Days 122 to 124. Read aligned years.,planned,
+chemistry,u09-3,,investigation,surface changes that amplify or oppose an initial change,Days 122 to 124. Compare available records.,planned,
+chemistry,u09-3,,text,sediment and groundwater mechanism notes,Day 123. Use original panels with invented site data.,planned,
+chemistry,u09-4,,model,data-graph,review of chemistry u05-2. planned only. Reconstruct a time axis and temperature change. review of chemistry u08-2. planned only. Supply a noisy count comparison.,planned,
+chemistry,u09-4,,term,efficiency,review of chemistry u07-1. planned only. Give output over different elapsed intervals.,planned,no
+chemistry,u09-4,,model,computational-model,review of chemistry u05-3. planned only. Supply the stored amount and two changes.,planned,
+chemistry,u09-4,,routine,personal evidence selection and revision,review of chemistry u08-3. planned only. Use the new selection and scoring schedule.,planned,
+chemistry,u09-4,,term,cellular respiration and photosynthesis as carbon transfers,review of biology u04-2. planned only. Supply paths between life and air.,planned,no
+chemistry,u09-4,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u02-1 day 18. Distinguish observation and response limits.,planned,no
+chemistry,u09-4,,term,rate of change,Day 125. Estimate change per elapsed interval.,planned,yes
+chemistry,u09-4,,term,temperature anomaly,Day 125. Departure from a reference mean.,planned,yes
+chemistry,u09-4,,term,baseline,Day 125. Reference period for comparing temperature or height changes.,planned,yes
+chemistry,u09-4,,term,fitted trend,Day 125. Summary across the observations in one window.,planned,yes
+chemistry,u09-4,,term,climate model,Day 125. A representation used to explore climate under given conditions.,planned,yes
+chemistry,u09-4,,term,scenario,Day 125. A set of assumptions about future conditions.,planned,yes
+chemistry,u09-4,,term,projection,Day 125. A modeled outcome under stated assumptions.,planned,yes
+chemistry,u09-4,,term,forecast,Day 125. An evidence-based account of likely change.,planned,yes
+chemistry,u09-4,,term,thermal expansion,Day 125. Increase in water volume as the ocean warms.,planned,yes
+chemistry,u09-4,,term,tide gauge,Day 125. Instrument tracking sea height relative to land.,planned,yes
+chemistry,u09-4,,term,satellite altimetry,Day 125. Measurement of height from orbit.,planned,yes
+chemistry,u09-4,,case,three tenths of a degree across fifteen years,Day 125. Invented retrieval.,planned,
+chemistry,u09-4,,case,1980 and 2000 starts with a common 2025 end,Days 125 to 127. Use measured annual values.,planned,
+chemistry,u09-4,,case,thermometers through year 20 and conditional output through year 60,E125 only. Invented.,planned,
+chemistry,u09-4,,case,forty-year and twenty-year fits with an extra 0.3 to 0.6 degrees,E126 only. Invented.,planned,
+chemistry,u09-4,,case,two observed windows and very low and very high 2100 sea levels,Day 127. Earlier product with published ranges.,planned,
+chemistry,u09-4,,case,37-year rate of 0.021 and independent coverage,E127 only. Invented trend and short local gauge with published 2100 scenario ranges.,planned,
+chemistry,u09-4,,case,regional extent mistaken for a global temperature,Day 128. Critique.,planned,
+chemistry,u09-4,,case,coastal memo and two ranges over 45 years,E128 only. Invented.,planned,
+chemistry,u09-4,,case,"mountain catchment, tree boundary, fuel inventory and coast",Item 1 only. Invented site.,planned,
+chemistry,u09-4,,case,thaw plots with competing carbon flows and roadside insulation,Item 2 only. Invented site.,planned,
+chemistry,u09-4,,case,three centered means and overlapping 2050 projections,Item 3 only. Invented temperatures plus published ranges.,planned,
+chemistry,u09-4,,case,130 incoming and eleven internally transferred,Day 130. Unscored fresh panels.,planned,
+chemistry,u09-4,,case,snow loss and two signed returns,Day 130. Unscored fresh panels.,planned,
+chemistry,u09-4,,case,0.63 degrees over thirty years with new long-horizon ranges,Day 130. Unscored fresh panels.,planned,
+chemistry,u09-4,,case,powers negative three and negative five,Day 130. Unit 10 readiness only.,planned,
+chemistry,u09-4,,case,concentration from negative seven to negative six,Day 130. Unit 10 readiness only.,planned,
+chemistry,u09-4,,model,measured series with two fitted windows,Day 125. Compare estimates to the original values.,planned,
+chemistry,u09-4,,model,conditional warming and sea-level forecast,Day 127. Link observations to an impact.,planned,
+chemistry,u09-4,,model,"consensus ice budget with radiation, storage, feedback and delay",Day 128. Return to the opening question.,planned,
+chemistry,u09-4,,routine,"check quantity, interval, units, baseline and scenario",Days 125 and 126. Keep references separate.,planned,
+chemistry,u09-4,,routine,test convergence across independent observing methods,Days 127 and 128. Compare instrument reach.,planned,
+chemistry,u09-4,,routine,select revised products before transfer and revise transfer before scoring,Days 129 and 130. Preserve original evidence.,planned,
+chemistry,u09-4,,investigation,observed rates and delayed impacts under different emissions,Days 125 to 128. Use supplied results.,planned,
+chemistry,u09-4,,text,global annual temperature record,Days 125 to 128. Keep reference labels and credits.,planned,
+chemistry,u09-4,,text,2100 sea-level scenarios and persistence evidence,Days 125 to 128. Keep reference labels and credits.,planned,
+chemistry,u09-4,,text,2050 global sea-level table extract,Day 129. Reserve numerical rows.,planned,
+chemistry,u10-1,,routine,question board,review of science-grade-7 u01-2 day 10. Post one question per person and revisit after each evidence set.,planned,
+chemistry,u10-1,,term,carbon stock and carbon flow: stored amount against yearly rate,review of science-grade-7 u06-4 day 146. Use carbon units on boxes and carbon units per year on arrows.,planned,no
+chemistry,u10-1,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u06-4 day 146. Trace opposing arrows.,planned,no
+chemistry,u10-1,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80. Separate oxygen from the carbon total.,planned,no
+chemistry,u10-1,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62. Track the return to air.,planned,no
+chemistry,u10-1,,term,fossil fuel: carbon from living things buried and pressed over millions of years,review of science-grade-7 u06-4 day 143. Keep fuel in rock storage.,planned,no
+chemistry,u10-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58. Rebuild a quantitative version.,planned,no
+chemistry,u10-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25. Close the full carbon account.,planned,no
+chemistry,u10-1,,term,weathering: breaking rock material down,review of science-grade-6 u04-5 day 113. Trace rock carbon.,planned,no
+chemistry,u10-1,,term,dissolution: the process of dissolving,review of science-grade-6 u04-5 day 113. Connect the rock to water.,planned,no
+chemistry,u10-1,,term,carbon cycle,review of biology u04-2. planned only. Supply each path anew.,planned,no
+chemistry,u10-1,,term,carbon reservoir,review of biology u04-2. planned only. Define a store by the carbon held at an instant.,planned,no
+chemistry,u10-1,,term,flux,review of biology u04-2. planned only. Supply a labeled annual arrow.,planned,no
+chemistry,u10-1,,term,net change,review of biology u04-2. planned only. Subtract departures from arrivals.,planned,no
+chemistry,u10-1,,term,parts per million,review of biology u04-2. planned only. Provide conversion assumptions if Geometry moves.,planned,no
+chemistry,u10-1,,model,matter-cycle,"review of biology u04-2. planned only. Build a new diagram with ocean, soil, life, air and rock.",planned,
+chemistry,u10-1,,skill,read the response to an altered input,review of biology unit 10 [simulation]. planned only. Supply the rule on day 131.,planned,
+chemistry,u10-1,,model,computational-model,review of chemistry u05-3. planned only. Reconstruct the boundary calculation on paper.,planned,
+chemistry,u10-1,,routine,test a changed input after recording a prediction,review of chemistry u05-3. planned only. Compare initial and revised totals.,planned,
+chemistry,u10-1,,model,radiation and storage sketch,review of chemistry u09-1. planned only. Supply the energy record for day 131.,planned,
+chemistry,u10-1,,skill,use a common basis for quantities,review of chemistry u07-1. planned only. Restore the units on day 132.,planned,
+chemistry,u10-1,,term,combustion,review of chemistry u01-2. planned only. Track the fuel atoms into gas.,planned,no
+chemistry,u10-1,,term,carbonate,review of chemistry u03-2. planned only. Supply the dissolving rock record.,planned,no
+chemistry,u10-1,,model,particle account across a reaction,review of chemistry u04-1. planned only. Reinstate conserved atoms.,planned,
+chemistry,u10-1,,routine,individual revision from a private question,review of chemistry u09-2. planned only. Return day 134 work on day 135.,planned,
+chemistry,u10-1,,term,gigatonne,Day 132. A billion metric tons. Label the substance.,planned,yes
+chemistry,u10-1,,term,ocean uptake,Day 131. Carbon entering ocean water. State when the amount is net.,planned,yes
+chemistry,u10-1,,term,residence time,Day 132 optional comparison. Typical time in a store.,planned,yes
+chemistry,u10-1,,term,organic burial,Day 132. Storage of organic matter under sediment that delays its return.,planned,yes
+chemistry,u10-1,,term,gross flow,Day 132. Transfer in one direction before subtracting the opposing flow.,planned,yes
+chemistry,u10-1,,term,human activity,Day 132. Identify human fuel use on a transfer arrow.,planned,no
+chemistry,u10-1,,notation,gigatonnes of carbon per year times years,Day 133. Multiply the signed net rate by the duration.,planned,
+chemistry,u10-1,,model,five-reservoir carbon ledger with rock and fuel combined,Days 134 and 135. Count every internal loss again as a gain.,planned,
+chemistry,u10-1,,model,separate oxygen release and delayed organic return,Day 135. Trace fast and slow paths without adding oxygen to carbon mass.,planned,
+chemistry,u10-1,,routine,pair each loss with a receiver and recheck the closed total,Days 134 and 135. Use a paper prediction before revealing the calculation.,planned,
+chemistry,u10-1,,investigation,compare historical air growth with human emissions and test the carbon account,Days 131 to 135. Use chapters 7 and 9 with original process records.,planned,
+chemistry,u10-1,,text,historical budget guide and original carbon process strips,Days 131 and 132. Keep carbon mass separate from carbon dioxide mass.,planned,
+chemistry,u10-1,,case,historical global emissions gap and shared ocean and land uptake,"Day 131. Compare the same period, never a fixed share of one tank.",planned,
+chemistry,u10-1,,case,doubling 13 then 17 and updating 20 with 7 in and 4 out,Day 131 invented retrieval.,planned,
+chemistry,u10-1,,case,sealed terrarium with a seedling and only a soil arrow,E131 only. Invented.,planned,
+chemistry,u10-1,,case,six stores with separate rock and fuel process strips,Day 132. Invented teaching rates.,planned,
+chemistry,u10-1,,case,"coastal stores of 600, 80, 200, 1000 and 40 with people burning fuel",E132 only. Invented.,planned,
+chemistry,u10-1,,case,40 with eight entering and five leaving over two years,Day 133 invented retrieval at constant annual rates.,planned,
+chemistry,u10-1,,case,soil stock of 60 with nine entering in total and five leaving yearly over three years,E133 only. Invented.,planned,
+chemistry,u10-1,,case,"air 310, ocean 920, soil 240, rock 760 and life 110",Day 134 invented individual product. Return for day 135 revision.,planned,
+chemistry,u10-1,,case,reciprocal two-year exchange from 70 with second starting stock unknown,E134 only. Invented.,planned,
+chemistry,u10-1,,case,eighteen fuel units to air with gross plant uptake of thirteen and return of three,Day 135 invented contrast.,planned,
+chemistry,u10-1,,case,nine released with four observed in air and two missing uptake arrows,E135 only. Invented.,planned,
+chemistry,u10-2,,term,concentration,review of chemistry u06-1. planned only. Compare ion numbers in equal volumes.,planned,no
+chemistry,u10-2,,term,acidity,review of chemistry u06-1. planned only. Supply a scale and particle sketch.,planned,no
+chemistry,u10-2,,term,carbonate,review of chemistry u03-2. planned only. Name the ion available for shell building.,planned,no
+chemistry,u10-2,,notation,negative powers of ten,review of chemistry u04-2. planned only. Supply the strip for both readiness repairs.,planned,
+chemistry,u10-2,,routine,two separate exponent repairs,review of chemistry u09-4. planned only. Use the two day 130 records.,planned,
+chemistry,u10-2,,term,scenario,review of chemistry u09-4. planned only. State the conditions for the comparison.,planned,no
+chemistry,u10-2,,term,baseline,review of chemistry u09-4. planned only. Supply each reference period.,planned,no
+chemistry,u10-2,,term,projection: an expected outcome that still needs observations,review of science-grade-6 u04-1 day 96. Label the future panel.,planned,no
+chemistry,u10-2,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Separate assumptions from model spread.,planned,no
+chemistry,u10-2,,term,"population: how many of one kind in one area, not body size",review of science-grade-7 u05-1 day 97. Compare mass with counts.,planned,no
+chemistry,u10-2,,term,salinity: how salty water is,review of science-grade-6 u03-7 day 85. Connect land ice to freshening.,planned,no
+chemistry,u10-2,,term,circulation: movement around a returning path,review of science-grade-6 u03-7 day 84. Treat a circulation change as possible.,planned,no
+chemistry,u10-2,,term,decomposer: breaks down dead things and waste,review of science-grade-7 u04-1 day 70. Connect thaw to carbon release.,planned,no
+chemistry,u10-2,,term,biomass,review of biology u04-1. planned only. Give mass of organisms in the stated group.,planned,no
+chemistry,u10-2,,term,atmosphere,review of biology u04-2. planned only. Identify the air in the drawing.,planned,no
+chemistry,u10-2,,term,biosphere,review of biology u04-2. planned only. Locate living parts.,planned,no
+chemistry,u10-2,,term,geosphere,review of biology u04-2. planned only. Identify solid Earth and soil.,planned,no
+chemistry,u10-2,,term,hydrosphere,review of biology u04-2. planned only. Identify the water store.,planned,no
+chemistry,u10-2,,model,system-model,"review of chemistry u09-3. planned only. Supply linked air, land, water and ice evidence.",planned,
+chemistry,u10-2,,routine,read the label and dates before comparing output,review of chemistry u09-4. planned only. Rebuild the evidence table.,planned,
+chemistry,u10-2,,model,data-graph,review of chemistry u09-4. planned only. Label both axes and compare on common dates.,planned,
+chemistry,u10-2,,term,pH,Day 136. Use a supplied scale with tenfold concentration steps.,planned,yes
+chemistry,u10-2,,term,ocean acidification,Day 136. Increasing acidity in water that can stay basic.,planned,yes
+chemistry,u10-2,,term,hydrogen ion,Day 136. A positive ion represented by a mark on the concentration drawing.,planned,yes
+chemistry,u10-2,,term,bicarbonate,Day 136. Show the product when carbonate accepts a hydrogen ion.,planned,yes
+chemistry,u10-2,,term,primary production,Day 137. Formation of organic matter by producers.,planned,yes
+chemistry,u10-2,,term,percentage point,Day 137. Difference between percentages.,planned,yes
+chemistry,u10-2,,term,standard deviation,Day 137. Measure of model spread around the mean.,planned,yes
+chemistry,u10-2,,term,model output,Day 137. A result produced under the stated rules and conditions.,planned,yes
+chemistry,u10-2,,term,carbon sink,Day 138. More carbon enters than leaves during the stated period.,planned,yes
+chemistry,u10-2,,term,cryosphere,Day 138. Frozen parts of Earth.,planned,yes
+chemistry,u10-2,,term,Earth system interaction,Day 138. Show which process changes in another sphere.,planned,no
+chemistry,u10-2,,notation,fractional pH gap and supplied concentration factor,Day 136. Magnitude and direction are separate.,planned,
+chemistry,u10-2,,model,"dissolved carbon dioxide, hydrogen ions and available carbonate",Day 136. Show the mechanism with particles on paper.,planned,
+chemistry,u10-2,,model,five-sphere carbon consensus with changes of process separated from matter transfers,Days 138 and 140. Label boundaries and evidence limits.,planned,
+chemistry,u10-2,,routine,distinguish the output quantity from a proposed biological outcome,Day 137. Require separate evidence for counts.,planned,
+chemistry,u10-2,,routine,recalculate the closed total before citing external model results,Day 140. Separate the arithmetic from the published claims.,planned,
+chemistry,u10-2,,investigation,test pathways from emissions to ocean chemistry and land storage against published results,Days 136 to 141. Keep the boundaries of different studies separate.,planned,
+chemistry,u10-2,,text,ocean concentration guide and original land process notes,Days 136 and 138. Unit field 10.,planned,
+chemistry,u10-2,,text,marine study regional reading guide and unchanged global figure 1A,Day 137. Reserve the global results for the exit.,planned,
+chemistry,u10-2,,text,scenario labels and regional warming guide,Day 139. Preserve full references and range definitions.,planned,
+chemistry,u10-2,,case,negative four against negative eight and negative eight to negative nine,Day 136 invented retries.,planned,
+chemistry,u10-2,,case,"three water records at pH 8.4, 8.3 and 7.4",E136 only. Invented.,planned,
+chemistry,u10-2,,case,regional marine production patterns beside a separate ocean uptake record,Day 137 practice. Exclude global low-emissions result.,planned,
+chemistry,u10-2,,case,global marine animal biomass under RCP2.6 without fishing,E137 only. Use the original result and spread.,planned,
+chemistry,u10-2,,case,"separate land returns, thawed soil and land ice freshening paths",Day 138. No combined transfer site.,planned,
+chemistry,u10-2,,case,two Canadian land estimates with southern Atlantic acidity projections,E138 only. Keep both uptake estimates and southern cells unseen.,planned,
+chemistry,u10-2,,case,rising annual pathway and one region under different assumptions,Day 139 practice. Withhold northern cells.,planned,
+chemistry,u10-2,,case,"intermediate projections for globe, Ontario and Quebec",E139 only. Supply ranges.,planned,
+chemistry,u10-2,,case,larger ocean transfer and a separate pair of evidence claims,Day 140. Written advice before day 141 revision.,planned,
+chemistry,u10-2,,case,Pacific acidity comparison beside falling positive emissions,E140 only. Chapter 7 and chapter 9.,planned,
+chemistry,u10-3,,routine,select earlier evidence and revise unscored transfers,review of chemistry u09-4. planned only. Allow the specified model for each item.,planned,
+chemistry,u10-3,,routine,four routes with one individual fresh case,review of chemistry u08-3. planned only. Choose one primary contrast.,planned,
+chemistry,u10-3,,model,internal movement on a three-store sketch,review of chemistry u05-3. planned only. Supply a boundary on day 143.,planned,
+chemistry,u10-3,,skill,distinguish observation from projection on a dated graph,review of chemistry u09-4. planned only. Supply a new time strip.,planned,
+chemistry,u10-3,,skill,"compare forecast limits across hazards using signs, timing and alternative paths",review of science-grade-6 u05-2 day 123. R1 checks one forecast and its timing limit.,planned,
+chemistry,u10-3,,term,deposit,review of science-grade-7 u06-4 day 143. R2 compares two formation histories.,planned,no
+chemistry,u10-3,,model,"closing account of atmosphere, seawater chemistry and biological limits",Day 141. Keep the table separate until the exit.,planned,
+chemistry,u10-3,,routine,align a whole-period source account with its annual graph,Day 141. Restore dates and substance units.,planned,
+chemistry,u10-3,,text,original historical account and graph guide,Day 141. Use chapter 9 and the consensus model.,planned,
+chemistry,u10-3,,text,reserved boreal and shelf exhibit guide with separate process cards,Item 2 only. Keep original credits and the composite boundary label.,planned,
+chemistry,u10-3,,case,annual graph beside a whole-period explanation of the emissions gap,Day 141 practice.,planned,
+chemistry,u10-3,,case,"twelve fuel units divided six, four and two",E141 only. Invented.,planned,
+chemistry,u10-3,,case,"fuel minus ten, soil minus two, life plus three and ocean plus four",Day 142 item 1 only. Invented closed transfer.,planned,
+chemistry,u10-3,,case,boreal vegetation and frozen ground beside basic shelf water,Day 142 item 2 only. Invented region with published northern and global output.,planned,
+chemistry,u10-3,,case,fuel loss eight with ocean two and soil and life one each,Day 143 fresh a only. Invented.,planned,
+chemistry,u10-3,,case,pH 8.5 to 7.5,Day 143 fresh b only. Invented.,planned,
+chemistry,u10-3,,case,plant uptake nine against eleven returned,Day 143 fresh c only. Invented.,planned,
+chemistry,u10-3,,case,two atmospheric curves from 120 with common removal of four,Day 143 fresh d only. Invented.,planned,
+chemistry,u10-3,,case,stock 90 with seven entering and two leaving over three years,Day 143 fresh e only. Invented.,planned,
+chemistry,u10-3,,case,global warming 1.6 and regional warming 3.2,Day 143 fresh f only. Invented.,planned,
+chemistry,u10-3,,case,twelve percent decline in total marine animal mass,Day 143 fresh g only. Invented.,planned,
+chemistry,u10-3,,case,sixteen removed with twelve returned and four buried,Day 143 fresh h only. Invented.,planned,
+chemistry,u10-3,,case,rising river marks and mapped floodplain path,Day 143 unit 11 R1 only. Invented.,planned,
+chemistry,u10-3,,case,coal by a buried wetland and absent from adjacent young volcanic rock,Day 143 unit 11 R2 only. Invented.,planned,
+chemistry,u11-1,,term,natural resource: material or energy supply found in nature,review of science-grade-5 u06-1. Use the water supply in the hook.,planned,no
+chemistry,u11-1,,term,fresh water: water with little dissolved salt,review of science-grade-5 u05-4. Connect irrigation to water quality.,planned,no
+chemistry,u11-1,,term,groundwater: water in spaces below the land surface,review of science-grade-6 u04-5. Trace the pump intake.,planned,no
+chemistry,u11-1,,term,hazard (a natural event that can harm people or things; a design can lessen the harm),review of science-grade-6 u05-1. Distinguish reach from harm.,planned,no
+chemistry,u11-1,,term,forecast (a page that says what may happen later),review of science-grade-6 u03-7. Compare regional chance and timing.,planned,no
+chemistry,u11-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2. Bound a warning.,planned,no
+chemistry,u11-1,,term,earthquake: shaking of the ground,review of science-grade-6 u05-1. Interpret an interruption.,planned,no
+chemistry,u11-1,,term,"tsunami: a series of ocean waves started when a large volume of water is suddenly pushed, usually by seafloor moving at a plate boundary",review of science-grade-6 u05-1. Use the process key.,planned,no
+chemistry,u11-1,,term,tide gauge measures water level,review of science-grade-6 u05-1. Compare water with local land.,planned,no
+chemistry,u11-1,,term,access: being able to enter or use a place or activity,review of science-grade-6 u06-5. Trace disruptions to work.,planned,no
+chemistry,u11-1,,term,evaporation: liquid water leaving into air,review of science-grade-6 u03-7. Trace dissolved material separately.,planned,no
+chemistry,u11-1,,term,salinity: how salty water is,review of science-grade-6 u03-7. Compare intake records.,planned,no
+chemistry,u11-1,,term,fossil fuel: carbon from living things buried and pressed over millions of years,review of science-grade-7 u06-4. Explain the long burial interval.,planned,no
+chemistry,u11-1,,term,deposit,review of science-grade-7 u06-4. Extend the teacher word to a student label for a local accumulation of material.,planned,yes
+chemistry,u11-1,,model,lifetime strip: formation time against extraction time,review of science-grade-7 u06-4. Contrast demand with long burial.,planned,
+chemistry,u11-1,,term,trade-off,review of biology unit 9 (trade-off). planned only. Supply the diversion example in full.,planned,no
+chemistry,u11-1,,term,climate change,review of chemistry u09-1. planned only. Use successive long periods.,planned,no
+chemistry,u11-1,,term,correlation and mechanism,review of chemistry u09-2. planned only. Supply the missing timing comparison.,planned,no
+chemistry,u11-1,,term,sediment: loose pieces of rock or soil,review of chemistry u09-3. planned only. Supply a delta cross section.,planned,no
+chemistry,u11-1,,term,drought,review of biology u08-1. planned only. Show a prolonged dry period on the event key.,planned,no
+chemistry,u11-1,,term,rival cause: a second cause that could also explain a change,review of biology u08-2. planned only. Test the price alternative.,planned,no
+chemistry,u11-1,,routine,question board,"review of chemistry u10-1. planned only. Rebuild notices, answered questions and open issues.",planned,
+chemistry,u11-1,,routine,"ask a source three questions, and join two sources in one explanation","review of biology u08-2. planned only. Model author, method and reach.",planned,
+chemistry,u11-1,,model,cause-effect,review of chemistry u06-1. planned only. Reconstruct one process link at a time.,planned,
+chemistry,u11-1,,model,claim-evidence-reasoning,review of chemistry u06-3. planned only. Link the revised claim to a dated record.,planned,
+chemistry,u11-1,,model,system-model,review of chemistry u10-2. planned only. Draw resources and users inside a new boundary.,planned,
+chemistry,u11-1,,model,data-graph,review of chemistry u10-2. planned only. Provide labeled axes and evidence dates.,planned,
+chemistry,u11-1,,model,particle-model,review of chemistry u09-1. planned only. Keep a drawing for the evaporation reminder.,planned,
+chemistry,u11-1,,case,rising river marks and mapped floodplain path,review of chemistry u10-3. planned only. Day 145 readiness repair only.,planned,
+chemistry,u11-1,,case,coal by a buried wetland and absent from adjacent young volcanic rock,review of chemistry u10-3. planned only. Day 145 readiness repair only.,planned,
+chemistry,u11-1,,term,delta,Day 144. Land built by sediment near a river mouth.,planned,yes
+chemistry,u11-1,,term,settlement,Day 144. Where people live.,planned,yes
+chemistry,u11-1,,term,subsidence,Day 144. Sinking of the land.,planned,yes
+chemistry,u11-1,,term,exposure,Day 144. People or assets within reach of a hazard.,planned,yes
+chemistry,u11-1,,term,fertile soil,Day 144. Soil that supports plant growth.,planned,yes
+chemistry,u11-1,,term,mineral resource,Day 146. Useful mineral material.,planned,yes
+chemistry,u11-1,,term,migration,Day 146. Moving to live elsewhere.,planned,yes
+chemistry,u11-1,,term,relative sea level,Day 146. Water height measured against local land.,planned,yes
+chemistry,u11-1,,term,crop viability,Day 146. Whether a crop can grow under the local conditions.,planned,yes
+chemistry,u11-1,,model,"dated settlement model with resource, transport, exposure and climate layers","Days 144, 146 and 148. Keep alternatives and evidence limits.",planned,
+chemistry,u11-1,,routine,"mark covered locations, interrupted activity and dated address changes separately",Day 147. Keep unknown motives open.,planned,
+chemistry,u11-1,,investigation,"delta evidence comparison across maps, histories and water records",Days 144 to 148. Distinguish observations from invented tests.,planned,
+chemistry,u11-1,,text,delta settlement and land motion evidence notes,Day 144. Original summaries from unit field 10.,planned,
+chemistry,u11-1,,text,Nile irrigation researcher perspective,Day 146. Field 10 link and attributed summary only.,planned,
+chemistry,u11-1,,case,"Nile, Ganges-Brahmaputra and Mekong settlement sketches beside dated land motion",Day 144 anchor. No fertility ranking.,planned,
+chemistry,u11-1,,case,river trade route and upstream water diversion,Day 144. Invented retrieval.,planned,
+chemistry,u11-1,,case,"X ferry closure, Y road and Z new landing with equal soil",E144 only. Invented.,planned,
+chemistry,u11-1,,case,dock built after district growth,Day 145. Invented timing repair.,planned,
+chemistry,u11-1,,case,low bridge snowmelt alert,Day 145. Invented R1 retry.,planned,
+chemistry,u11-1,,case,western valley seam over deeply buried plant remains,Day 145. Invented R2 retry.,planned,
+chemistry,u11-1,,case,V and W saline basins with regional wind chance,E145 only. Invented.,planned,
+chemistry,u11-1,,case,ash advisory without arrival time,Day 146. Invented retrieval.,planned,
+chemistry,u11-1,,case,"workshop pumping log, harvest strip, quarry payroll and kiln delivery at separate sites",Day 146. Invented source exercise.,planned,
+chemistry,u11-1,,case,growing town with four resources and one later freight log,E146 only. Invented.,planned,
+chemistry,u11-1,,case,clearing later than the first soil loss,Day 147. Invented timing test.,planned,
+chemistry,u11-1,,case,"pasture, mill, depot, shops, wells and power lines with different address coverage",Day 147. Invented unpaired events.,planned,
+chemistry,u11-1,,case,six matched hazard pairs with access and departures,E147 only. Invented.,planned,
+chemistry,u11-1,,case,"orchard flood outline, lowered gauge base and single canal district crop switch",Day 148. Separate invented practice records.,planned,
+chemistry,u11-1,,case,abandoned shore fields and inland hiring after increased rain,E148 only. Invented.,planned,
+chemistry,u11-2,,term,criterion: a way to check the need is met,review of science-grade-6 u05-3. Use measurable delivery and access conditions.,planned,no
+chemistry,u11-2,,term,constraint: the familiar limit on a design,review of science-grade-6 u05-3. Screen every candidate before comparing benefits.,planned,no
+chemistry,u11-2,,term,baseline and trade-off,review of science-grade-7 u06-5. Compare gains and costs against the starting design.,planned,no
+chemistry,u11-2,,term,"reuse, recycle",review of science-kindergarten u06-1. Distinguish using a fitting again from processing recovered material.,planned,no
+chemistry,u11-2,,term,criteria,review of biology unit 9 (criteria). planned only. Build a joint list from the current decision.,planned,no
+chemistry,u11-2,,term,reliability,review of biology unit 9 (reliability). planned only. Supply the service record.,planned,no
+chemistry,u11-2,,term,feasible,review of chemistry u07-1. planned only. Review how to check every required condition.,planned,no
+chemistry,u11-2,,term,fossil fuel: carbon from living things buried and pressed over millions of years,review of science-grade-7 u06-4. Connect depletion to replacement time.,planned,no
+chemistry,u11-2,,model,lifetime strip: formation time against extraction time,review of science-grade-7 u06-4. Return to deposit history on day 151.,planned,
+chemistry,u11-2,,model,design-cycle,"review of chemistry u07-1. planned only. Define, compare, change and test against evidence.",planned,
+chemistry,u11-2,,model,energy-transfer,review of chemistry u09-1. planned only. Supply a heat path for the recovery trial.,planned,
+chemistry,u11-2,,model,scale-proportion,review of chemistry u09-1. planned only. Supply common quantities and periods.,planned,
+chemistry,u11-2,,model,five-reservoir carbon ledger with rock and fuel combined,review of chemistry u10-1. planned only. Review fuel carbon only.,planned,
+chemistry,u11-2,,routine,screen hard limits before ranking benefits,review of chemistry u07-1. planned only. Restore the full screen on paper.,planned,
+chemistry,u11-2,,routine,"estimate, cancel units and check the surviving label",review of chemistry u07-1. planned only. Compare cost per usable output.,planned,
+chemistry,u11-2,,model,"dated settlement model with resource, transport, exposure and climate layers",review of chemistry u11-1. planned only. Use the drawing to identify affected users.,planned,
+chemistry,u11-2,,term,cost-benefit ratio,Day 149. Here total cost divided by useful delivered benefit for the same interval.,planned,yes
+chemistry,u11-2,,term,extraction,Day 149. Taking a resource from its natural location.,planned,yes
+chemistry,u11-2,,term,reclamation,Day 149. Restoring land disturbed by extraction.,planned,yes
+chemistry,u11-2,,term,resource conservation,Day 149. Reducing demand for new resources for the same service.,planned,yes
+chemistry,u11-2,,term,metal recycling,Day 151. Apply the familiar recycling distinction to metal processing.,planned,no
+chemistry,u11-2,,term,component reuse,Day 151. Apply the familiar reuse distinction to intact fittings.,planned,no
+chemistry,u11-2,,model,resource comparison matrix with separate hard limits and ranked effects,Days 149 to 151. Preserve individual records and changed tests.,planned,
+chemistry,u11-2,,routine,joint ranking followed by independent evidence and a counterargument,Days 149 to 151. Accept justified differences.,planned,
+chemistry,u11-2,,investigation,paper supply trials with covered numerical feedback,Days 150 and 151. Test eligibility after a rule or process change.,planned,
+chemistry,u11-2,,text,oil effects and recycling mechanisms,Day 151. Original conditional notes linked to unit field 10.,planned,
+chemistry,u11-2,,case,30 and 50 usable tonnes for $300 and $400,Day 149. Invented retrieval only.,planned,
+chemistry,u11-2,,case,84 useful energy units for $21 and a single paid idle period strip,Day 149. Separate invented unit examples.,planned,
+chemistry,u11-2,,case,stored irrigation reserve against an empty reservoir under equal rainfall,Day 149. Invented repair.,planned,
+chemistry,u11-2,,case,raw load supplier claim and omitted delivery limit,Day 149. Invented solo audit.,planned,
+chemistry,u11-2,,case,four days of daily and total outputs hiding equal $55 rates,E149 only. Invented.,planned,
+chemistry,u11-2,,case,six bins from bare or covered rows under a drainage rule,Day 150. Invented soil trial.,planned,
+chemistry,u11-2,,case,eleven usable tonnes from guarded and unguarded mine bids,Day 150. Invented mine screen.,planned,
+chemistry,u11-2,,case,soil nutrient savings and mine disturbance with a restoration charge,E150 only. Invented.,planned,
+chemistry,u11-2,,case,equal heat under a tighter oil and gas cap,Day 151. Invented conservation test.,planned,
+chemistry,u11-2,,case,"new, recovered or intact fittings with wash intake falling from 27 to 16",Day 151. Invented combination.,planned,
+chemistry,u11-2,,case,equal service packages at $7 and $9 with a change to $6,E151 only. Invented.,planned,
+chemistry,u11-3,,routine,select earlier evidence and revise unscored transfers,review of chemistry u10-3. planned only. Give a separate release and revision slot to each response.,planned,
+chemistry,u11-3,,routine,four routes with one individual fresh case,review of chemistry u10-3. planned only. Use a common fresh case after the single priority repair.,planned,
+chemistry,u11-3,,routine,"ask a source three questions, and join two sources in one explanation","review of chemistry u11-1. planned only. Review authorship, method and reach before applying evidence.",planned,
+chemistry,u11-3,,model,"dated settlement model with resource, transport, exposure and climate layers",review of chemistry u11-1. planned only. Revise with community needs before independent transfer.,planned,
+chemistry,u11-3,,model,resource comparison matrix with separate hard limits and ranked effects,review of chemistry u11-2. planned only. Score only the new independent portion.,planned,
+chemistry,u11-3,,routine,screen hard limits before ranking benefits,review of chemistry u11-2. planned only. Retain other effects beside the numerical screen.,planned,
+chemistry,u11-3,,case,"Nile, Ganges-Brahmaputra and Mekong settlement sketches beside dated land motion",review of chemistry u11-1. planned only. Reopen the anchor on day 153.,planned,
+chemistry,u11-3,,text,Nile irrigation researcher perspective,review of chemistry u11-1. planned only. Use the original attributed note again on day 153.,planned,
+chemistry,u11-3,,term,counterclaim,review of biology u08-1. planned only. Supply a competing reason for a different priority in practice.,planned,no
+chemistry,u11-3,,term,representation in a community account,Day 152. Check whose views are included and missing.,planned,no
+chemistry,u11-3,,model,consensus delta explanation with community choices and limits on evidence,Day 153. No Harbor Ridge entries.,planned,
+chemistry,u11-3,,routine,separate release of a resource contract and settlement evidence,Days 152 to 155. Written questions before revision and first scoring.,planned,
+chemistry,u11-3,,text,coastal forum report by S.M. Osman Gani,"Day 152 item 2 only. March 24, 2025. Link and attributed notes.",planned,
+chemistry,u11-3,,text,youth dialogue report by Md. Tahseen Ahmed and coauthors,"Day 152 item 2 only. October 2025, printed pages 12 and 13. Link and attributed notes.",planned,
+chemistry,u11-3,,text,Mekong community water project perspective,Day 153. Unit field 10 link with original factual summary.,planned,
+chemistry,u11-3,,case,sorting line energy arrow and changed eligibility at a fixed cap,Day 152. Separate invented repair strips.,planned,
+chemistry,u11-3,,case,"Harbor Ridge contract P and Q, recirculation, scrap restriction and water reset",Item 2 only. Invented. Release day 152 and revise day 153.,planned,
+chemistry,u11-3,,case,terminal hiring and competing gathering place and employment notices,E152 only. Invented.,planned,
+chemistry,u11-3,,case,device sketch with a test observation and a priority,Day 153. Invented retrieval.,planned,
+chemistry,u11-3,,case,"processing payroll after a freshwater line, drought and a shared site",E153 only. Invented.,planned,
+chemistry,u11-3,,case,"Harbor Ridge coastal and upland counts, relative gauge, address evidence and six events",Item 1 only. Invented. Release day 154 and revise day 155.,planned,
+chemistry,u11-3,,case,"Harbor Ridge restored conditions and $95,000 annual budget",Day 154 independent unscored probe only. Invented.,planned,
+chemistry,u11-3,,case,regional coverage claim and four private repair routes,Day 155. Invented isolated contrasts before revision.,planned,
+chemistry,u11-3,,case,port jobs maintained by a pipe and a metal reuse route across a meeting place,Day 155 fresh unscored case only. Invented.,planned,

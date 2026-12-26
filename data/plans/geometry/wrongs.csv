@@ -1,0 +1,100 @@
+item_id,shown,compute,value,error,note
+s01-R1a,Draw a corner where the strips do not meet.,,,A,An eyeballed construction is exact.
+s01-R1b,Any three lengths close.,,,J,Any three positive side lengths make a triangle.
+s01-R2a,x = 68° because neighbors match.,,,K,Adjacent angles on a straight line are equal.
+s01-R2b,112° because opposite angles add to 180°.,,,M,Vertical angles are supplementary.
+s01-R2c,112° because corresponding angles supplement each other.,,,AD,A corresponding angle on parallel lines is the supplement of the given angle.
+s01-R3a,"(5, 2)",,,L,Reflection across the vertical axis swaps coordinates.
+s01-R3b,Equal axis distances alone guarantee a reflection even with different heights.,,,E,Equal distances from a mirror line suffice to define reflection.
+s01-R3c,Every segment grows.,,,AC,Reflection changes lengths.
+s01-R3d,Checking one right corner proves all angles stay equal.,,,N,A transformation preserving one right angle is rigid.
+s01-R4a,"(1, −3)",,,C,Clockwise is used for a counterclockwise turn.
+s01-R4b,"Move only the grid origin and leave the point at (3, 1).",,,F,A motion moves only one selected vertex.
+s01-N1,"Move only (0, 0) to (6, 0).",,,F,A motion moves only one selected vertex.
+s01-N2,"I assumed 2 cm was the diameter without checking the stated radius, so I got 9π cm³.",,,AB,A numerical model needs no assumption test.
+s01-X1,Include B and all points inside.,,,U,A circle includes its interior.
+s01-X2,Mark whichever crossing looks right.,,,A,An eyeballed construction is exact.
+s01-X3,Guess the middle and draw a line by eye.,,,A,An eyeballed construction is exact.
+s01-X3,Only the midpoint qualifies.,,,Z,Only a segment midpoint is equidistant from its endpoints.
+s01-X4,Place the peak by eye.,,,A,An eyeballed construction is exact.
+s01-X5,Use unequal radii at the two equally distant marks.,,,Q,Unequal-radius arcs bisect an angle.
+s01-X6,Draw a parallel just beside H.,,,S,A parallel through an external point may miss that point.
+s01-X7,"I measured four equal sides and right angles, so it always works.",,,I,Measurement of examples proves a general theorem.
+s01-X8,The second radius stays fixed only because the picture looks unchanged.,,,A,An eyeballed construction is exact.
+s01-X9,Share only the midpoint as a tie.,,,Z,Only a segment midpoint is equidistant from its endpoints.
+s01-X10,Both are rigid because the axes still meet at right angles.,,,N,A transformation preserving one right angle is rigid.
+s01-X11,"(9, −5) is equally far across the line but has an oblique connector.",,,E,Equal distances from a mirror line suffice to define reflection.
+s01-X12,Only J moves.,,,F,A motion moves only one selected vertex.
+s01-X13,"First image starts at (−4, −6).",,,C,Clockwise is used for a counterclockwise turn.
+s01-X13,Move only the bend.,,,F,A motion moves only one selected vertex.
+s01-X15,"Send the lower endpoint to (−3, −4).",,,C,Clockwise is used for a counterclockwise turn.
+s01-X16,Move one corner while fixing all others.,,,F,A motion moves only one selected vertex.
+s01-X17,Start at 36° and stop at 324°.,,,H,The identity rotation is omitted.
+s01-X18,Move only the middle vertex.,,,F,A motion moves only one selected vertex.
+s01-X19,Any two half-turns cancel regardless of center.,,,B,A turn is specified without its center.
+s01-X20,Opposite angles total 180°.,,,M,Vertical angles are supplementary.
+s01-X20,Measuring both proves it.,,,I,Measurement of examples proves a general theorem.
+s01-X21,This would still work after tilting just one parallel.,,,Y,Parallel-line angle results hold for nonparallel lines.
+s01-X22,I measured this triangle and got 180°.,,,I,Measurement of examples proves a general theorem.
+s01-X23,Guess the remaining corners.,,,A,An eyeballed construction is exact.
+s01-X23,Draw tangent sides.,,,D,An inscribed polygon has its sides tangent to the circle.
+s01-X24,Build all four walls.,,,AA,A new-wall model includes the existing back boundary.
+s01-X24,Accept the estimate without checking its scope.,,,AB,A numerical model needs no assumption test.
+s01-X26a,Guess the endpoint.,,,A,An eyeballed construction is exact.
+s01-X26b,Reflection can lengthen that distance.,,,AC,Reflection changes lengths.
+s01-X26c,Crossing alone guarantees perpendicularity.,,,W,Any intersecting lines are perpendicular.
+s01-X26d,Use all 17 m without checking the gate.,,,AB,A numerical model needs no assumption test.
+s01-M1a,Equal distance on opposite sides suffices even with a slanted connector.,,,E,Equal distances from a mirror line suffice to define reflection.
+s01-M1b,Move only the origin.,,,F,A motion moves only one selected vertex.
+s01-M1c,"(0, −2)",,,C,Clockwise is used for a counterclockwise turn.
+s01-M2a,Estimate the middle by eye.,,,A,An eyeballed construction is exact.
+s01-M2b,Widen it.,,,O,A segment copy may change its compass opening.
+s01-M2c,Use the longer chord.,,,P,An angle copy may use a different chord at the same radius.
+s01-M2d,Use unequal arcs.,,,Q,Unequal-radius arcs bisect an angle.
+s01-M2e,Sketch by eye.,,,A,An eyeballed construction is exact.
+s01-M2f,Choose the one missing H.,,,R,A perpendicular through an external point may miss that point.
+s01-M2g,Any parallel works.,,,S,A parallel through an external point may miss that point.
+s01-E1a,A degree measure.,,,T,An angle is its numerical measure.
+s01-E1b,Include inside points.,,,U,A circle includes its interior.
+s01-E1c,Separate short strokes suffice.,,,V,Short nonintersecting segments establish parallel lines.
+s01-E1d,Any crossing.,,,W,Any intersecting lines are perpendicular.
+s01-E1e,An endless line.,,,X,A line segment has no endpoints.
+s01-E1f,An endless segment and its length.,,,X,A line segment has no endpoints.
+s01-E1g,The radius can stop anywhere inside the circle.,,,U,A circle includes its interior.
+s01-E2a,Use a wider opening.,,,O,A segment copy may change its compass opening.
+s01-E2b,Change the chord at the same radius.,,,P,An angle copy may use a different chord at the same radius.
+s01-E2c,Guess the midpoint.,,,A,An eyeballed construction is exact.
+s01-E2d,Use unequal openings from matching ray marks.,,,Q,Unequal-radius arcs bisect an angle.
+s01-E2e,Guess a right angle.,,,A,An eyeballed construction is exact.
+s01-E2f,Draw it beside Q.,,,R,A perpendicular through an external point may miss that point.
+s01-E2g,Draw y = 4.,,,S,A parallel through an external point may miss that point.
+s01-E3a,Estimate six gaps.,,,A,An eyeballed construction is exact.
+s01-E3b,Use tangent sides.,,,D,An inscribed polygon has its sides tangent to the circle.
+s01-E3c,Put the side midpoints on the circle.,,,D,An inscribed polygon has its sides tangent to the circle.
+s01-E4a,Move only the first point.,,,F,A motion moves only one selected vertex.
+s01-E4b,Double only the first input point and leave the rest unchanged.,,,F,A motion moves only one selected vertex.
+s01-E4c,Each acts on a single chosen point only.,,,F,A motion moves only one selected vertex.
+s01-E4d,Both preserve distances because one right angle remains.,,,N,A transformation preserving one right angle is rigid.
+s01-E4e,Both preserve every angle because one right angle remains.,,,N,A transformation preserving one right angle is rigid.
+s01-E5a,Both diagonals are axes.,,,G,A nonsquare rectangle has diagonal reflection axes.
+s01-E5b,Only 180°.,,,H,The identity rotation is omitted.
+s01-E5c,No rotations.,,,H,The identity rotation is omitted.
+s01-E5d,Only positive multiples below 360°.,,,H,The identity rotation is omitted.
+s01-E6a,Any line equally far from the points works.,,,E,Equal distances from a mirror line suffice to define reflection.
+s01-E6b,Only the tail moves.,,,F,A motion moves only one selected vertex.
+s01-E6c,Give a turn without a center.,,,B,A turn is specified without its center.
+s01-E6c,Reverse the directed angle.,,,C,Clockwise is used for a counterclockwise turn.
+s01-E7a,Move only P.,,,F,A motion moves only one selected vertex.
+s01-E7b,"Join (1, 1) to (1, 3).",,,L,Reflection across the vertical axis swaps coordinates.
+s01-E7b,Double the reflected length.,,,AC,Reflection changes lengths.
+s01-E7c,"Join (1, −1) to (1, −3).",,,C,Clockwise is used for a counterclockwise turn.
+s01-E7d,Move P alone.,,,F,A motion moves only one selected vertex.
+s01-E8a,Measure both angles.,,,I,Measurement of examples proves a general theorem.
+s01-E8b,Any line through A will work.,,,Y,Parallel-line angle results hold for nonparallel lines.
+s01-E8c,The drawing looks equal on a protractor.,,,I,Measurement of examples proves a general theorem.
+s01-E8d,Assume the transfer works with nonparallel lines.,,,Y,Parallel-line angle results hold for nonparallel lines.
+s01-E8e,Only their midpoint.,,,Z,Only a segment midpoint is equidistant from its endpoints.
+s01-E9,My triangle measures 180°.,,,I,Measurement of examples proves a general theorem.
+s01-E10,Count four new runs.,,,AA,A new-wall model includes the existing back boundary.
+s01-E11,Accept a total without testing it.,,,AB,A numerical model needs no assumption test.
+s01-T8,A freely placed peak must work because it looks right.,,,A,An eyeballed construction is exact.
