@@ -1,0 +1,50 @@
+STATUS: PASS
+Line: section math-grade-5 8.1
+
+I read the complete section plan and all 13 non-day pieces against the unit plan, course requirements, relevant data rows and lesson engines. Section 8.1 is ready for Claude's final read. The mathematical progression, four exits, assessment preparation and repair routes hold. Five SOFT findings remain. The shorter versions of the day pages need separate attention, as detailed below.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `courses/math-grade-5/u08-1/record.md:7-8,16` | SOFT | other | The supplied grids correctly provide 22 scoring cells, but `scripts/lesson.py:3723-3750` also generates an assessment grid from 19 end-item rows. Without a `lookfors` setting, M1a, P1a and P1b each receive one cell despite requiring two decisions each. The complete handwritten grid remains available. | Add `lookfors: M1a=2; P1a=2; P1b=2` to the record header. Identify the handwritten grid as the one that also records revisions. |
+| `docs/courses/math-grade-5/u08-1.md:38` and `courses/math-grade-5/u08-1/key-exits.md:14` | SOFT | key | Unit plan `s08.md:118` identifies both `10 × 3` and an answer of `30` as A. The section, key and wrong-answer rows identify only the expression. The student still receives the day 112 repair for a missed power. | Add “30 is also error A” to E111 and X111. Add the corresponding wrong-answer row below. |
+| `docs/courses/math-grade-5/u08-1.md:58-67` | SOFT | content | Day 112 practice encounters error I twice, in `wrongs.csv:1196,1201`. Field 4 omits it, although `UNIT-PLAN.md:254-256` asks for each letter encountered. Day 112 already provides a three-shift correction, and the unit's scheduled I repair remains available. | Add an I row contrasting 149 with 1,490 meters for 1.49 kilometers. Have students mark the given factor of 1,000 and trace three shifts during the existing day 112 modeling check. |
+| `docs/courses/math-grade-5/u08-1.md:162` and `courses/math-grade-5/u08-1/opener.md:22-24` | SOFT | other | The unit promises a vocabulary card in `s08.md:111`. The section supplies the words and sentence frame but does not tell the teacher to make the card. The listed paper makes this possible without another printed sheet. | Tell the teacher to write the four named terms and the sentence frame on a folded piece of paper for lessons, with no completed conversions. Put it away for checks. |
+| `courses/math-grade-5/u08-1/exit-110.md:11` through `exit-113.md:11`, including all four large-print versions | SOFT | other | Every master runs parts (a) and (b) together in one paragraph. `LESSON-DAY.md:221` calls for each part to start on its own line. The questions are present and legible in the source. | Insert a line break before (b) in every copy, preserving the exact stem, answer area and printed units. Check the resulting print fit. |
+
+Counts: 0 FIRM, 5 SOFT.
+
+**Data fixes for the lead:** In `data/plans/math-grade-5/wrongs.csv`, add the following row for the additional A response specified in `s08.md:118`.
+
+```csv
+s08-X111,30,10*3,30,A,Reads an exponent as a multiplier of ten.
+```
+
+**For the layer above:** The shorter-period instructions differ. `scope-and-sequence.md:164` gives 5 + 10 + 15 + 10 + 5 = 45 minutes, including 15 independent minutes. `s08.md:109` gives 5 + 8 + 18 + 6 + 8 = 45, with guided work inside the 18 practice minutes. Clarify the unit-specific exception in the scope's shorter-path guidance, including how the retained eight-minute exit and 11-minute minimum independent block fit. The scope describes its selections as drafts subject to unit planning. This difference does not fail the section.
+
+**For the layers below:**
+
+- `d110.md:94` needs an executable short practice allocation. The regular independent steps at lines 61-63 take 2 + 8 + 10 = 20 minutes for the repair group. The short path gives 12 and adds the displaced sum. Specify two minutes for the marked correction, two for the sum, four for the inverse equations and four for the missing row. Name the shortened partner steps as well.
+- `d111.md:97`, `d112.md:98` and `d113.md:97` retain six partner minutes without specifying which two minutes leave the regular eight-minute sequence. On day 111 reduce drawing from four minutes to two, retaining two minutes of speaking and two of comparison. On days 112 and 113 retain the four minutes of turns and comparison and reduce the final four-minute activity to two.
+- `d113.md:45-47,97` retains two five-minute modeling steps in an eight-minute short block. Specify four minutes for the rail, subtraction and inverse check, then four for the two divisions and labeling. Prepare the rail endpoints before class.
+- `d114.md:32,54-58` receives E113, including the equation, digit places, explanation and grouping or labeling errors. `d115.md:35` receives G. No missing repair route was found at the section boundary.
+
+**Checked / not checked:**
+
+- Read `lessons.txt` first, then the section plan, all 13 pieces, the full unit plan, applicable course and engine rules, and the relevant CSV records. Compared day-page passages for timing, instruction, answer exposure and hand-offs.
+- Both requested `dayshape.py report` runs flagged only days 52, 75, 76 and 97. `frame.py check math-grade-5` returned zero failures.
+- The filtered `lesson.py check` reported zero failures on all four days and all 13 pieces. The separate course-range check confirmed zero failures. Browser printing was disabled to preserve read-only operation. Rendered page fit was not checked, and the repository-wide process had not finished its other files when the scoped results were complete.
+- **Engine and minutes.** Days 110, 111 and 113 each total 8 + 10 + 6 + 20 + 8 + 8 = 60. Day 112 totals 8 + 20 + 16 + 8 + 8 = 60. Its four individual repair minutes and eleven independent conversion minutes give 15 actual individual minutes after excluding common feedback. Each day retrieves prior learning, checks simultaneous boards before release, names the teacher's repair group and ends with individual evidence.
+- **One adult.** Fifteen pairs speaking simultaneously use two minutes for one minute per speaker. Each exit fits 1 + 1 + 5 + 1 = 8 minutes. Sorting 30 × 20 seconds takes 600 seconds, or ten minutes. Setup is outside the lesson, with eight minutes normally and twelve for the 15 ruler kits. These are planning estimates, untested in class.
+- **E110.** Lines 90-93 teach adjacent values, repeated increases, division and inverse equations. Checked the chart examples, practice rows, student prompts and both slip sizes. The 3.92 sequence and first digit comparison remain fresh.
+- **E111.** Lines 108-111 teach factor notation, exponent zero and the distinction between existing and new zeros. Checked the ladder, 620 and 408 examples, partner line and slips. The ladder is covered, and the 470 product is reserved.
+- **E112.** Lines 108, 125-127 teach notation, metric equivalence and shifts by two or three factors. Checked the supplied factors, repair examples, scale rows and slips. The 2.46-meter case remains fresh. The key explicitly limits credit for copying the stated equality alone.
+- **E113.** Lines 140-144 teach the reverse conversion, successive division, place labels and multiplication checks. Checked the rail example, kilometer table, partner comparison and slips. The 68.4-centimeter case remains fresh.
+- **P1 and P2.** Lines 108-111 prepare P1(a-d), including exponent zero and both origins of trailing zeros. Lines 90-93, 108, 125-127 and 140-144 prepare P2(a-e), including the exponent explanation. Checked the section's examples, practice rows, repair cases and student-facing pieces against `s08.md:53-54`. The fifth power and its value, paired product audit and two-direction place interview remain reserved.
+- All four exit stems match `items.csv:412-415` exactly in the section plan, both standard copies and the large-print copies. The four correct-answer strings match the exit key. The assessment record contains 30 student rows and all 22 intended decisions in its handwritten grids.
+- Checked ruler inspection, flat use, paper alternatives, invented measurements, private records and optional public participation. No required personal disclosure or unsafe activity found.
+- Verified the public base-lesson sequence against [Place Value Patterns](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-1/preparation.html), [Powers of 10](https://im.kendallhunt.com/K5/teachers/grade-5/unit-6/lesson-2/preparation.html), [Metric Conversion and Multiplication](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-3/preparation.html) and [Metric Conversion and Division](https://im.kendallhunt.com/k5/teachers/grade-5/unit-6/lesson-4/preparation.html). The misconception register is marked from memory in the plan and data. No finding relies on a claim about how frequently students make those errors.
+- No files changed. No visual-quality review, classroom trial or separate blind key read performed.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:math-grade-5:8.1": {"courses/math-grade-5/u08-1/exit-110-large.md": "b5e31432e69120e7", "courses/math-grade-5/u08-1/exit-110.md": "51aa36dc44affaa2", "courses/math-grade-5/u08-1/exit-111-large.md": "4598d928ba88d887", "courses/math-grade-5/u08-1/exit-111.md": "5b80a163464b9e82", "courses/math-grade-5/u08-1/exit-112-large.md": "0d8b52ad9a002b3f", "courses/math-grade-5/u08-1/exit-112.md": "4f04bbe5cbede227", "courses/math-grade-5/u08-1/exit-113-large.md": "835a72ad549adbfd", "courses/math-grade-5/u08-1/exit-113.md": "1c3adfee1a685819", "courses/math-grade-5/u08-1/family.md": "809a1ff32b30a052", "courses/math-grade-5/u08-1/key-exits.md": "d5925f8d0cf16b83", "courses/math-grade-5/u08-1/opener.md": "88bb6b373c26a356", "courses/math-grade-5/u08-1/quick-record.md": "ca1cec3098e1fdd0", "courses/math-grade-5/u08-1/record.md": "c91e78d5c0767ed0", "docs/courses/math-grade-5/u08-1.md": "41e4cd8e003ec484"}} -->
