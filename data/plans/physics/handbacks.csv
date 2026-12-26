@@ -1,0 +1,26 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-R1,Groups,5,,Balance
+1,2,s01-R2,Groups,5,,Mass
+1,2,s01-R3,Groups,5,,"Contact, then five optional mirror minutes"
+1,2,s01-R4,On your own,10,,Slope
+1,2,s01-R5,On your own,10,,Multiplier
+1,2,s01-X1,Warm-up,5,,Return with readiness and check recipients
+2,3,s01-X2,Warm-up,5,,Separate recipients
+3,4,s01-X3,Warm-up,5,,Velocity heights
+4,5,s01-X4,Warm-up,5,,Slope triangle
+5,6,s01-X5,Warm-up,5,,Starting heights
+6,7,s01-X6,Warm-up,5,,Mass or resistance
+7,8,s01-X7,Warm-up,5,,Elapsed time
+8,9,s01-X8,Warm-up,5,,Confounding
+9,10,s01-X9,Warm-up,5,,Opposing forces
+10,11,s01-X10,Warm-up,5,,Signed products
+11,12,s01-X11,Warm-up,5,,Individual versus total
+12,13,s01-X12,Warm-up,5,,Pair balance
+13,14,s01-X13,Warm-up,5,,Boundary crossing
+14,15,s01-X14,Warm-up,5,,Contact arrows
+15,16,s01-X15,Warm-up,5,,Limits of repeated data
+16,17,s01-X16,Set-up,2,,Read privately and refile before directions. Defer coaching to day 18.
+15,16,graph analysis,On your own,3,,"Return with E15. Revise after written feedback, unscored."
+17,18,s01-E1,Warm-up,2,,Private feedback on A.
+17,18,s01-E2,Warm-up,3,,Private feedback on B and priority group.
+18,19,s01-X18a s01-X18b s01-X18c s01-X18d s01-X18e s01-X18f s01-X18g s01-X18h s01-X18i s01-X18j s01-X18k,Warm-up,2,,Return only the assigned slip with one private next step before momentum retrieval.
