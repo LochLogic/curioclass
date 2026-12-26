@@ -173,3 +173,295 @@ geometry,s08,,term,double counting,seeded from geo-addition-rule words (stage 4 
 geometry,s08,,term,independent events,seeded from geo-conditional-independence words (stage 4 fix 2026-11-24),planned,yes
 geometry,s08,,term,multiplication rule,seeded from geo-conditional-independence words (stage 4 fix 2026-11-24),planned,yes
 geometry,s08,,term,fraction of outcomes,seeded from geo-conditional-independence words (stage 4 fix 2026-11-24),planned,yes
+geometry,u01-1,,term,construction,Day 1. Carry a fixed span and join marked points with an unmarked edge.,planned,yes
+geometry,u01-1,,term,straightedge,Day 1. Carry a fixed span and join marked points with an unmarked edge.,planned,yes
+geometry,u01-1,,term,point,"review of math-grade-4 u09-1 [point]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,segment,"review of math-grade-4 u09-1 [segment]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,ray,"review of math-grade-4 u09-1 [ray]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,angle,"review of math-grade-4 u09-1 [angle]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,arc,"review of math-grade-4 u09-1 [arc]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,vertex,"review of math-grade-4 u09-1 [vertex]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,parallel,"review of math-grade-4 u09-1 [parallel]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,right angle,"review of math-grade-4 u09-1 [right angle]. Review labeled paths, openings and relationships before using precise definitions.",planned,no
+geometry,u01-1,,term,perpendicular,review of math-grade-4 u09-2 [perpendicular]. Review the right-angle test on days 3 and 5.,planned,no
+geometry,u01-1,,term,midpoint,review of math-grade-3 u06-4 [midpoint]. Use halfway along a segment on day 3.,planned,no
+geometry,u01-1,,term,straight angle,review of math-grade-4 u09-3 [straight angle]. Review half of a full turn before splitting an angle.,planned,no
+geometry,u01-1,,term,triangle,review of math-kindergarten u03-1 [triangle]. Review the outlines before imposing equalities.,planned,no
+geometry,u01-1,,term,square,review of math-kindergarten u03-1 [square]. Review the outlines before imposing equalities.,planned,no
+geometry,u01-1,,term,hexagon,review of math-kindergarten u03-1 [hexagon]. Review the outlines before imposing equalities.,planned,no
+geometry,u01-1,,term,circle,review of math-kindergarten u02-3 [circle]. Review a round outline. Day 1 specifies all points at a fixed positive distance.,planned,yes
+geometry,u01-1,,term,constraint,"review of algebra-i s02 [constraint], planned only. Opening retrieval of an equation relating equal spans.",planned,no
+geometry,u01-1,,term,vertex form,"review of algebra-i s06 [vertex form], planned only. Opening retrieval locates a possible center.",planned,no
+geometry,u01-1,,term,compass,"review of math-grade-7 s07 [compass], planned only. Model holding one opening before transferring length.",planned,yes
+geometry,u01-1,,term,triangle inequality,"review of math-grade-7 s07 [triangle inequality], planned only. Check strip reach on day 2 and rebuild on day 3.",planned,no
+geometry,u01-1,,term,plane,"review of math-grade-7 s07 [plane], planned only. Use one flat surface for all constructions.",planned,no
+geometry,u01-1,,term,radius,"review of math-grade-8 s06 [radius], planned only. Define from the chosen distance on day 1.",planned,yes
+geometry,u01-1,,term,diameter,"review of math-grade-7 s03 [diameter], planned only. Day 7 uses a chord through the center.",planned,yes
+geometry,u01-1,,term,center,"review of math-grade-8 s02 [center], planned only. Day 1 fixes the point the compass turns around.",planned,no
+geometry,u01-1,,term,perpendicular bisector,Day 3 distinguishes equal-distance witnesses from the claim about a whole line.,planned,yes
+geometry,u01-1,,term,equidistant,Day 3 distinguishes equal-distance witnesses from the claim about a whole line.,planned,yes
+geometry,u01-1,,term,conjecture,Day 3 distinguishes equal-distance witnesses from the claim about a whole line.,planned,yes
+geometry,u01-1,,term,chord,"Day 4 steps radii, compares chords and locates all vertices on the rim.",planned,yes
+geometry,u01-1,,term,equilateral triangle,"Day 4 steps radii, compares chords and locates all vertices on the rim.",planned,yes
+geometry,u01-1,,term,regular polygon,"Day 4 steps radii, compares chords and locates all vertices on the rim.",planned,yes
+geometry,u01-1,,term,inscribed,"Day 4 steps radii, compares chords and locates all vertices on the rim.",planned,yes
+geometry,u01-1,,term,angle bisector,Day 5 locates an interior ray by equal arcs.,planned,yes
+geometry,u01-1,,term,free point,Day 8 distinguishes a movable choice from a forced intersection.,planned,yes
+geometry,u01-1,,term,dependent point,Day 8 distinguishes a movable choice from a forced intersection.,planned,yes
+geometry,u01-1,,term,service region,Day 9 assigns places by straight distance.,planned,no
+geometry,u01-1,,model,construction,Day 3 ties compass crossings to distance equalities. Recipes retire on day 23.,planned,
+geometry,u01-1,,material,drawing compass,Day 1 desk kit. Offer a nonpointed transfer method and folded bisectors.,planned,
+geometry,u01-1,,material,unmarked card edge,Day 1 desk kit. Offer a nonpointed transfer method and folded bisectors.,planned,
+geometry,u01-1,,material,pivoting marked strip,Day 1 desk kit. Offer a nonpointed transfer method and folded bisectors.,planned,
+geometry,u01-1,,routine,label before reasons,Days 1 to 9. Identify the center and the opening before drawing or explaining.,planned,
+geometry,u01-1,,routine,transfer a length,Days 1 to 9. Identify the center and the opening before drawing or explaining.,planned,
+geometry,u01-1,,routine,exchange construction directions,Day 2. A second reader executes the recipe and locates an ambiguous decision.,planned,
+geometry,u01-1,,investigation,crossing count by common opening,Day 3. Vary a common radius with centers fixed.,planned,
+geometry,u01-1,,investigation,drag test,Day 8. Rebuild a triangle from a moving base and compare a free peak with an intersection.,planned,
+geometry,u01-2,,term,rigid transformation,"review of math-grade-8 s01 [rigid transformation], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,translation,"review of math-grade-8 s01 [translation], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,rotation,"review of math-grade-8 s01 [rotation], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,reflection,"review of math-grade-8 s01 [reflection], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,center of rotation,"review of math-grade-8 s01 [center of rotation], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,line of reflection,"review of math-grade-8 s01 [line of reflection], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,image,"review of math-grade-8 s01 [image], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,congruent,"review of math-grade-8 s01 [congruent], planned only. Days 10 to 15. Trace the move before giving its point rule.",planned,yes
+geometry,u01-2,,term,sequence of transformations,"review of math-grade-8 s01 [sequence of transformations], planned only. Specify ordered moves on day 18.",planned,no
+geometry,u01-2,,term,function,"review of math-grade-8 s06 [function], planned only. Day 10 reestablishes one image for every plane point.",planned,no
+geometry,u01-2,,term,input,"review of math-grade-8 s06 [input], planned only. Day 10 reestablishes one image for every plane point.",planned,no
+geometry,u01-2,,term,output,"review of math-grade-8 s06 [output], planned only. Day 10 reestablishes one image for every plane point.",planned,no
+geometry,u01-2,,term,ordered pair,"review of math-grade-8 s06 [ordered pair], planned only. Day 10 reestablishes one image for every plane point.",planned,no
+geometry,u01-2,,term,stretch,"review of algebra-i s06 [stretch], planned only. Day 10 tests a changed span. Do not assume graph shifts establish plane maps.",planned,no
+geometry,u01-2,,term,origin,"review of math-grade-7 s02 [origin], planned only. Day 10 locates the grid center for a directed turn.",planned,no
+geometry,u01-2,,term,protractor,review of math-grade-4 u09-2 [protractor]. Compare openings in degrees on day 10.,planned,no
+geometry,u01-2,,term,trapezoid,review of math-grade-4 u09-4 [trapezoid]. Days 16 and 17. Review inclusive classification and exact matching folds.,planned,no
+geometry,u01-2,,term,parallelogram,review of math-grade-4 u09-4 [parallelogram]. Days 16 and 17. Review inclusive classification and exact matching folds.,planned,no
+geometry,u01-2,,term,rhombus,review of math-grade-4 u09-4 [rhombus]. Days 16 and 17. Review inclusive classification and exact matching folds.,planned,no
+geometry,u01-2,,term,line of symmetry,review of math-grade-4 u09-4 [line of symmetry]. Days 16 and 17. Review inclusive classification and exact matching folds.,planned,no
+geometry,u01-2,,term,rectangle,review of math-kindergarten u03-1 [rectangle]. Review the outline and test midlines.,planned,no
+geometry,u01-2,,term,quadrilateral,review of math-grade-3 u08-1 [quadrilateral]. Classify four-sided figures before testing axes.,planned,no
+geometry,u01-2,,term,polygon,review of math-grade-3 u08-2 [polygon]. Review a closed outline with straight sides that do not cross.,planned,no
+geometry,u01-2,,term,fixed point,Day 10 compares all-point preservation with one retained feature.,planned,yes
+geometry,u01-2,,term,horizontal stretch,Day 10 compares all-point preservation with one retained feature.,planned,yes
+geometry,u01-2,,term,directed line segment,Day 12 gives a length and direction or fixes all points.,planned,yes
+geometry,u01-2,,term,zero arrow,Day 12 gives a length and direction or fixes all points.,planned,yes
+geometry,u01-2,,term,directed angle,Day 15 uses a named center and a specified sense of turn.,planned,yes
+geometry,u01-2,,term,symmetry,Days 16 and 17. Match whole boundaries. Count the unchanged position separately from nontrivial turns.,planned,yes
+geometry,u01-2,,term,carries onto,Days 16 and 17. Match whole boundaries. Count the unchanged position separately from nontrivial turns.,planned,yes
+geometry,u01-2,,term,proper trapezoid,Days 16 and 17. Match whole boundaries. Count the unchanged position separately from nontrivial turns.,planned,yes
+geometry,u01-2,,term,identity,Days 16 and 17. Match whole boundaries. Count the unchanged position separately from nontrivial turns.,planned,yes
+geometry,u01-2,,term,rotational symmetry,Days 16 and 17. Match whole boundaries. Count the unchanged position separately from nontrivial turns.,planned,yes
+geometry,u01-2,,model,coordinate-plane,"review of math-grade-8 s01 [coordinate-plane], planned only. Day 10 ties traced moves to image labels and point rules. Withdraw grids on day 20.",planned,
+geometry,u01-2,,model,transformation,"review of math-grade-8 s01 [transformation], planned only. Day 10 ties traced moves to image labels and point rules. Withdraw grids on day 20.",planned,
+geometry,u01-2,,notation,P → P′ and P″,Days 10 and 18. Label the image and the next image in order.,planned,
+geometry,u01-2,,material,tracing paper,Day 10. A thin sheet over a paper grid carries a whole figure.,planned,
+geometry,u01-2,,routine,turn and trace,Days 13 and 18. Trace an intermediate image and check whole sides.,planned,
+geometry,u01-2,,routine,match corresponding vertices,Days 13 and 18. Trace an intermediate image and check whole sides.,planned,
+geometry,u01-2,,investigation,symmetry fold and turn tests,Days 16 and 17. Check corner order and side lengths before listing possible symmetries.,planned,
+geometry,u01-3,,term,proof,"review of math-grade-8 s08 [proof], planned only. Day 20 separates a general chain of reasons from a measured instance.",planned,yes
+geometry,u01-3,,term,vertical angles,"review of math-grade-7 s07 [vertical angles], planned only. Day 20 uses equal supplements of one shared angle.",planned,yes
+geometry,u01-3,,term,transversal,"review of math-grade-8 s01 [transversal], planned only. Day 21 reestablishes angle positions before proving equalities.",planned,yes
+geometry,u01-3,,term,alternate interior angles,"review of math-grade-8 s01 [alternate interior angles], planned only. Day 21 reestablishes angle positions before proving equalities.",planned,yes
+geometry,u01-3,,term,corresponding angles,"review of math-grade-8 s01 [corresponding angles], planned only. Day 21 reestablishes angle positions before proving equalities.",planned,yes
+geometry,u01-3,,term,angle sum,"review of math-grade-8 s01 [angle sum], planned only. Day 22 proves the result with a parallel.",planned,no
+geometry,u01-3,,term,cylinder,review of math-kindergarten u07-3 [cylinder]. Day 26 recognizes the solid on the next readiness check.,planned,no
+geometry,u01-3,,term,volume,review of math-grade-5 u01-1 [volume]. Day 26 recalls space occupied by a solid.,planned,no
+geometry,u01-3,,term,assumption,Day 20. Separate givens from conclusions and pair neighboring angles that make a straight angle.,planned,yes
+geometry,u01-3,,term,theorem,Day 20. Separate givens from conclusions and pair neighboring angles that make a straight angle.,planned,yes
+geometry,u01-3,,term,adjacent angles,Day 20. Separate givens from conclusions and pair neighboring angles that make a straight angle.,planned,yes
+geometry,u01-3,,term,supplement,Day 20. Separate givens from conclusions and pair neighboring angles that make a straight angle.,planned,yes
+geometry,u01-3,,term,unique parallel,State the plane postulate before the proof on day 21.,planned,no
+geometry,u01-3,,model,open rectangular boundary,Day 24. Omit an existing edge when modeling new runs.,planned,
+geometry,u01-3,,routine,parallel transfer,"Days 20 to 22. Name rays, justify equal measures and substitute in a straight sum.",planned,
+geometry,u01-3,,routine,proof chain,"Days 20 to 22. Name rays, justify equal measures and substitute in a straight sum.",planned,
+geometry,u01-3,,routine,pattern record,Day 23. Record each mark with the condition forcing it.,planned,
+geometry,u01-3,,investigation,wall estimate,Day 24. Check an invented supply against counted runs. Keep dated feedback without a score.,planned,
+geometry,u01-1,,case,freehand loop and single circle,Day 1 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 1 evidence: Nested H circles after resetting HB to HK,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,chain of circle recipes,Day 2 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 2 evidence: nearer line crossing toward D,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,changing overlap and strip reach,Day 3 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 3 evidence: shortcut LT across bend LMT,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,radius fan and six-step rim,Day 4 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 4 evidence: outside face on edge RS opposite T,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,symmetric spans at a point,Day 5 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 5 evidence: wide clipped notch at N,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,angle chord and segment transfer,Day 6 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 6 evidence: parallel beyond edge FG through H,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,perpendicular diameter overlays,Day 7 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 7 evidence: tilted square with central angle only,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,moving base and free peak,Day 8 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 8 evidence: sliding F on fixed circle W,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,depot pair test points,Day 9 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-1,,case,Day 9 evidence: triangular repair park with J and K,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,sliding quadrilateral and stretched slanted square,Day 10 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,Day 10 evidence: fold and vertical triple on marked rays,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,ungridded mirror feet,Day 11 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,"Day 11 evidence: diagonal crease at (−6, 8)",Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,coincident displacement lines,Day 12 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,"Day 12 evidence: universal arrow from (−7, 6) to (−2, −2)",Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,repeated traced quarter-turn,Day 13 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,"Day 13 evidence: bent path from (6, −4) through two turns",Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,overlapping circle argument repair,Day 14 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,Day 14 evidence: M1 and M2 complete motion rules and marked bisector decisions,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,individual dot orbits,Day 15 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,"Day 15 evidence: offset segment about (−5, −4)",Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,single fold tests on polygon families,Day 16 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,Day 16 evidence: unequal-diagonal rhombus axis exhaustion,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,individual angle tests by outline,Day 17 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,Day 17 evidence: regular decagon rotation list,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,closed triangle partial matching,Day 18 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,Day 18 evidence: ordered bends reflected and moved seven down,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-2,,case,slide detour with common displacement,Day 19 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-2,,case,Day 19 evidence: half-turn routes about R and S,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,measured ink claim,Day 20 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-3,,case,Day 20 evidence: vertical proof for JM and KN,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,oblique parallels with horizontal transversal,Day 21 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-3,,case,Day 21 evidence: vertical parallels at J and K,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,triangle transfer labels at different vertices,Day 22 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-3,,case,Day 22 evidence: obtuse LPR with transfer to L,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,repeating lens border,Day 23 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-3,,case,Day 23 evidence: four-spoke border seeded by BF,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,two invented five-meter runs and estimate twelve,Day 24 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-3,,case,Day 24 evidence: open 3 by 2 wall with supply 15,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,Day 25 evidence: E1 to E9 reserved forms and connected parallel proof,Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-3,,case,parallel revision groups,Day 26 practice only. Follow the separate shape reservations.,planned,
+geometry,u01-3,,case,"Day 26 evidence: missing endpoint, impossible mirror, equal neighbors or gate span",Reserved independent work. Keep this case out of practice and worked examples.,planned,
+geometry,u01-1,,case,Readiness 1 and 2 strip reach and crossing with 68 degrees,Use the unit plan readiness form only. No rehearsal or new unit score.,planned,
+geometry,u01-1,,case,Readiness 3 and 4 reflection and separate point moves,Use the unit plan readiness form only. No rehearsal or new unit score.,planned,
+geometry,u01-3,,case,N1 translated triangle and N2 cylinder with radius 2 and height 9,Use the unit plan readiness form only. No rehearsal or new unit score.,planned,
+geometry,u01-3,,skill,cylinder volume,"review of math-grade-8 s06 [volume], planned only. Day 26 checks why the circular base uses the radius squared.",planned,
+geometry,u01-3,,term,pi,"review of math-grade-8 unit 6 (pi), planned only. Keep the cylinder result exact on the readiness sheet.",planned,no
+geometry,u02-1,,term,translation,"review of geometry u01-2 [translation], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,reflection,"review of geometry u01-2 [reflection], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,rotation,"review of geometry u01-2 [rotation], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,line of reflection,"review of geometry u01-2 [line of reflection], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,center of rotation,"review of geometry u01-2 [center of rotation], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,ordered pair,"review of geometry u01-2 [ordered pair], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,image,"review of geometry u01-2 [image], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,fixed point,"review of geometry u01-2 [fixed point], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,sequence of transformations,"review of geometry u01-2 [sequence of transformations], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,term,rigid transformation,"review of geometry u01-2 [rigid transformation], planned only. Days 27 to 31. Rebuild point moves on a tracing.",planned,no
+geometry,u02-1,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Day 27. Check the labels after moving the whole sheet.",planned,
+geometry,u02-1,,routine,match corresponding vertices,"review of geometry u01-2 [match corresponding vertices], planned only. Day 27. Check the labels after moving the whole sheet.",planned,
+geometry,u02-1,,model,transformation,"review of geometry u01-2 [transformation], planned only. Days 27 and 31. Link images to labels and limit grid use to examples.",planned,
+geometry,u02-1,,model,coordinate-plane,"review of geometry u01-2 [coordinate-plane], planned only. Days 27 and 31. Link images to labels and limit grid use to examples.",planned,
+geometry,u02-1,,model,construction,"review of geometry u01-1 [construction], planned only. Day 34. Equal spans support written implications.",planned,
+geometry,u02-1,,case,moving base and free peak,"review of geometry u01-1 [moving base and free peak], planned only. Day 30. Recall a moving vertex before fixing two rays.",planned,
+geometry,u02-1,,term,equilateral triangle,"review of geometry u01-1 [equilateral triangle], planned only. Days 30 and 34. Mark the defining facts before reasoning.",planned,no
+geometry,u02-1,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Days 30 and 34. Mark the defining facts before reasoning.",planned,no
+geometry,u02-1,,term,angle bisector,"review of geometry u01-1 [angle bisector], planned only. Days 30 and 34. Mark the defining facts before reasoning.",planned,no
+geometry,u02-1,,term,equidistant,"review of geometry u01-1 [equidistant], planned only. Days 30 and 34. Mark the defining facts before reasoning.",planned,no
+geometry,u02-1,,routine,proof chain,"review of geometry u01-3 [proof chain], planned only. Days 29 to 34. Recover the reasons for equalities.",planned,
+geometry,u02-1,,routine,parallel transfer,"review of geometry u01-3 [parallel transfer], planned only. Days 29 to 34. Recover the reasons for equalities.",planned,
+geometry,u02-1,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Days 33 and 34. Supply a labeled angle sketch.",planned,no
+geometry,u02-1,,term,corresponding angles,"review of geometry u01-3 [corresponding angles], planned only. Days 33 and 34. Supply a labeled angle sketch.",planned,no
+geometry,u02-1,,term,supplement,"review of geometry u01-3 [supplement], planned only. Days 33 and 34. Supply a labeled angle sketch.",planned,no
+geometry,u02-1,,term,congruent,"review of math-grade-8 unit 1 (congruent), planned only. Day 27. Use the moving sheet to reestablish an exact match.",planned,no
+geometry,u02-1,,term,ray,review of math-grade-4 u09-1 [ray]. Day 31. An endpoint and one direction leave the distance open.,planned,no
+geometry,u02-1,,term,midpoint,review of math-grade-3 u06-4 [midpoint]. Day 34. Locate the point halfway along the segment.,planned,no
+geometry,u02-1,,term,protractor,review of math-grade-4 u09-2 [protractor]. Day 28. Compare an opening with a scale.,planned,no
+geometry,u02-1,,term,counterexample,"review of math-grade-5 u10-2 [counterexample], planned only. Days 30 and 34. Establish meanings from the actual drawings.",planned,no
+geometry,u02-1,,term,isosceles,"review of math-grade-5 u10-2 [isosceles], planned only. Days 30 and 34. Establish meanings from the actual drawings.",planned,no
+geometry,u02-1,,term,converse,"review of math-grade-8 unit 8 (converse), planned only. Day 34. Exchange the starting fact and the conclusion.",planned,no
+geometry,u02-1,,term,equation,"review of algebra-i unit 2 (equation), planned only. Day 34. Match two expressions for equal lengths.",planned,no
+geometry,u02-1,,term,rigid motion,Days 27 and 28. Pair an original with its image and track what stays unchanged.,planned,yes
+geometry,u02-1,,term,corresponding parts,Days 27 and 28. Pair an original with its image and track what stays unchanged.,planned,yes
+geometry,u02-1,,term,correspondence,Days 27 and 28. Pair an original with its image and track what stays unchanged.,planned,yes
+geometry,u02-1,,term,invariant,Days 27 and 28. Pair an original with its image and track what stays unchanged.,planned,yes
+geometry,u02-1,,term,if and only if,Day 29. Justify each implication.,planned,yes
+geometry,u02-1,,term,criterion,Day 30. A test that guarantees the result.,planned,yes
+geometry,u02-1,,term,included angle,Day 32. Match the angle at the common endpoint.,planned,yes
+geometry,u02-1,,term,side-angle-side,Day 32. Match the angle at the common endpoint.,planned,yes
+geometry,u02-1,,term,included side,Day 33. The side connects the known angles.,planned,yes
+geometry,u02-1,,term,angle-side-angle,Day 33. The side connects the known angles.,planned,yes
+geometry,u02-1,,term,base angles,Day 34. Locate the angles opposite the equal sides.,planned,yes
+geometry,u02-1,,term,side-side-side,Day 35. Match the last vertex by the bisector result.,planned,yes
+geometry,u02-1,,notation,ABC ≅ DEF in corresponding order,Day 27. Read the names in pairs under the same motion.,planned,
+geometry,u02-1,,notation,SAS,"Days 32, 33 and 35 respectively. Write only after deriving each criterion.",planned,
+geometry,u02-1,,notation,ASA,"Days 32, 33 and 35 respectively. Write only after deriving each criterion.",planned,
+geometry,u02-1,,notation,SSS,"Days 32, 33 and 35 respectively. Write only after deriving each criterion.",planned,
+geometry,u02-1,,routine,align a side and justify the last vertex,Days 29 through 35. Separate the reason for the ray from the reason for its endpoint.,planned,
+geometry,u02-1,,material,folded strip joint,Day 28. Permit opening changes without piercing paper.,planned,
+geometry,u02-1,,investigation,vary one triangle condition,Day 30. Change the opening while preserving the arm lengths.,planned,
+geometry,u02-2,,term,vertical angles,"review of geometry u01-3 [vertical angles], planned only. Days 36 to 39. Rebuild the angle transfer before its converse.",planned,no
+geometry,u02-2,,term,alternate interior angles,"review of geometry u01-3 [alternate interior angles], planned only. Days 36 to 39. Rebuild the angle transfer before its converse.",planned,no
+geometry,u02-2,,term,transversal,"review of geometry u01-3 [transversal], planned only. Days 36 to 39. Rebuild the angle transfer before its converse.",planned,no
+geometry,u02-2,,term,unique parallel,"review of geometry u01-3 [unique parallel], planned only. Days 36 to 39. Rebuild the angle transfer before its converse.",planned,no
+geometry,u02-2,,term,corresponding angles,"review of geometry u01-3 [corresponding angles], planned only. Days 36 to 39. Rebuild the angle transfer before its converse.",planned,no
+geometry,u02-2,,routine,label before reasons,"review of geometry u01-1 [label before reasons], planned only. Day 40. Identify the center of each radius.",planned,
+geometry,u02-2,,routine,transfer a length,"review of geometry u01-1 [transfer a length], planned only. Day 40. Identify the center of each radius.",planned,
+geometry,u02-2,,term,angle bisector,"review of geometry u01-1 [angle bisector], planned only. Days 37 and 40. Make the defining marks visible.",planned,no
+geometry,u02-2,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Days 37 and 40. Make the defining marks visible.",planned,no
+geometry,u02-2,,term,equidistant,"review of geometry u01-1 [equidistant], planned only. Days 37 and 40. Make the defining marks visible.",planned,no
+geometry,u02-2,,term,radius,"review of geometry u01-1 [radius], planned only. Days 37 and 40. Make the defining marks visible.",planned,no
+geometry,u02-2,,term,circle,"review of geometry u01-1 [circle], planned only. Days 37 and 40. Make the defining marks visible.",planned,no
+geometry,u02-2,,term,parallelogram,"review of math-grade-4 u09-4 [parallelogram]. Days 36 and 39. Count parallel pairs, including the two-pair case.",planned,no
+geometry,u02-2,,term,trapezoid,"review of math-grade-4 u09-4 [trapezoid]. Days 36 and 39. Count parallel pairs, including the two-pair case.",planned,no
+geometry,u02-2,,term,rectangle,review of math-kindergarten u03-1 [rectangle]. Day 38. Return to four square corners.,planned,no
+geometry,u02-2,,term,quadrilateral,review of math-grade-3 u08-1 [quadrilateral]. Day 36. Identify four sides in boundary order.,planned,no
+geometry,u02-2,,term,diagonal,Day 36. Join two opposite corners.,planned,yes
+geometry,u02-2,,term,side-side-angle,Day 37. The known angle is away from the joint of the known sides.,planned,yes
+geometry,u02-2,,term,consecutive interior angles,Day 38. On one side of the transversal between the lines.,planned,yes
+geometry,u02-2,,term,bisect,Day 39. Show how a reason leads to equal halves.,planned,yes
+geometry,u02-2,,term,flow diagram,Day 39. Show how a reason leads to equal halves.,planned,yes
+geometry,u02-2,,notation,SSA,Day 37. This combination cannot guarantee congruence.,planned,
+geometry,u02-2,,model,braced quadrilateral frame,Day 36. Attach an angle reason to each traced corner.,planned,
+geometry,u02-2,,routine,work backward from a diagonal half,Day 39. Identify a triangle match that would force the target equality.,planned,
+geometry,u02-2,,investigation,changing radius and ray crossing count,Day 37. Keep the center and ray fixed and compare possible tip positions.,planned,
+geometry,u02-3,,routine,proof chain,"review of geometry u01-3 [proof chain], planned only. Day 42. Recover the reason behind each arrow.",planned,
+geometry,u02-3,,case,N1 translated triangle and N2 cylinder with radius 2 and height 9,"review of geometry u01-3 [N1 translated triangle and N2 cylinder with radius 2 and height 9], planned only. Day 43 repeats only N2 for two minutes without a new judgment.",planned,
+geometry,u02-3,,term,diameter,"review of geometry u01-1 [diameter], planned only. Day 43. Mark the center and halve the inside width.",planned,no
+geometry,u02-3,,term,radius,"review of geometry u01-1 [radius], planned only. Day 43. Mark the center and halve the inside width.",planned,no
+geometry,u02-3,,term,rhombus,review of math-grade-4 u09-4 [rhombus]. Day 41. Use the equal-sided frame.,planned,no
+geometry,u02-3,,term,cylinder,review of math-kindergarten u07-3 [cylinder]. Day 43. Identify the solid and state the circular interior assumption.,planned,no
+geometry,u02-3,,term,volume,review of math-grade-5 u01-1 [volume]. Day 43. Interpret space in unit cubes.,planned,no
+geometry,u02-3,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit]. Day 43. Interpret space in unit cubes.,planned,no
+geometry,u02-3,,term,liter,review of math-grade-3 u05-2 [liter]. Day 43. Recall liquid volume.,planned,no
+geometry,u02-3,,term,pi,"review of math-grade-8 unit 6 (pi), planned only. Day 43. Show the area relationship before using the volume formula.",planned,no
+geometry,u02-3,,term,formula,review of math-grade-5 u01-2 [formula]. Day 43. Review units in a product and derive the circular base substitution.,planned,no
+geometry,u02-3,,term,decimeter,Day 43. Convert before multiplying and account for unfilled space.,planned,yes
+geometry,u02-3,,term,usable depth,Day 43. Convert before multiplying and account for unfilled space.,planned,yes
+geometry,u02-3,,routine,compare a paragraph and a flow diagram,Day 42. Match each conclusion to the same evidence in two formats.,planned,
+geometry,u02-3,,model,cylinder with a usable fill line,Day 43. Tie the labeled depth to the height factor and keep the first judgment formative.,planned,
+geometry,u02-3,,investigation,shared garden storage and empty space,Day 43. Reconsider the depth available to store an invented quantity.,planned,
+geometry,u02-1,,case,unlabeled triangles and side midpoint turn,Day 27 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 27 evidence: horizontal reflection followed by two right and five up,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,shortest and longest strip match,Day 28 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 28 evidence: ABC to DEF or FDE length audit,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,hidden peak windows,Day 29 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 29 evidence: rotation fixing U and V in JKL match,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,free hinge and nested right triangles,Day 30 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 30 evidence: unequal equilateral drawings and 50 degree hinge,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,zigzag arrows and pinned pivot,Day 31 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 31 evidence: vertical AB onto horizontal DE,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,redundant side marks,Day 32 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 32 evidence: opposite orientations at 40 degrees,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,broken outlines with two rays,Day 33 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 33 evidence: 45 and 65 degrees on length 7,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,equal spans with a folded vertex angle,Day 34 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 34 evidence: ZQ and ZR with exterior angle XSU,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,joined strips with two distance witnesses,Day 35 practice only. Keep the independent form separate.,planned,
+geometry,u02-1,,case,Day 35 evidence: distinct or coincident third vertices over aligned bases,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,braced frame with separated corners,Day 36 practice only. Keep the independent form separate.,planned,
+geometry,u02-2,,case,Day 36 evidence: JKLM free diagonal proof,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,backward extension of a chord,Day 37 practice only. Keep the independent form separate.,planned,
+geometry,u02-2,,case,Day 37 evidence: two crossings from AB length 10 with radius 6,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,sheared paper rectangle,Day 38 practice only. Keep the independent form separate.,planned,
+geometry,u02-2,,case,Day 38 evidence: HJKL classification and diagonal argument,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,separate diagonal fragments,Day 39 practice only. Keep the independent form separate.,planned,
+geometry,u02-2,,case,Day 39 evidence: PQRS half equation and WXYZ crossing,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,changing one arc opening,Day 40 practice only. Keep the independent form separate.,planned,
+geometry,u02-2,,case,Day 40 evidence: OAP and OBP with arbitrary Y on XM,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-3,,case,braced rhombus and two frames,Day 41 practice only. Keep the independent form separate.,planned,
+geometry,u02-3,,case,Day 41 evidence: WZE and YXF inset points,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-3,,case,rectangle paragraph and arrow audit,Day 42 practice only. Keep the independent form separate.,planned,
+geometry,u02-3,,case,Day 42 evidence: HJKL bisection at O in two formats,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-3,,case,paper tube radius 12 depth 14,Day 43 practice only. Keep the independent form separate.,planned,
+geometry,u02-3,,case,Day 43 evidence: one decimeter radius with 30 centimeter depth,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-3,,case,Day 44 evidence: motion rival and triangle proof panels E1 through E3,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-3,,case,concurrent comparison and revision groups,Day 45 practice only. Keep the independent form separate.,planned,
+geometry,u02-3,,case,"Day 45 evidence: exchanged ends, shared peak, two witnesses, 112 degree corner or insert area",Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-3,,case,garden target 150 liters with 5 centimeters left empty,Day 43 original formative record for E8 and E9 only.,planned,
+geometry,u02-3,,case,linked ABCD proof sheet with missing half,Day 44 reserved assessment panels. E7 reuses E4.,planned,
+geometry,u02-3,,case,UV equivalence and JKL base angles,Day 44 reserved assessment panels. E7 reuses E4.,planned,
