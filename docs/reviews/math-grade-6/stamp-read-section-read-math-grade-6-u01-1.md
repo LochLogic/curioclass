@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: section math-grade-6 1.1
+RIPPLE: none
+
+Read cold: the unit plan, the section plan, every piece and every data row of the section. Worked every question, warm-up number, worked example, predicted wrong answer and figure coordinate by hand; day minutes add to 50 and match days.csv; the largest class fits every turn. Fixed: five exit questions reworded into whole sentences a student can follow; the day 5 practice row moved from day 17 to the day that prints it, and dropped from the day 17 hand back. Soft: the opener is brief for an adult who needs the math explained.
+
+<!-- read-hashes {"section:math-grade-6:1.1": {"docs/courses/math-grade-6/u01-1.md": "9aa4e25f3f81fbd7", "courses/math-grade-6/u01-1/exit-1.md": "d7d717956b033c2a", "courses/math-grade-6/u01-1/exit-2.md": "04c7c00895a0fd11", "courses/math-grade-6/u01-1/exit-3.md": "10db39e9889650b9", "courses/math-grade-6/u01-1/exit-4.md": "1bb80a50f8ec09af", "courses/math-grade-6/u01-1/exit-5.md": "4478dbc475ff3ca0", "courses/math-grade-6/u01-1/family.md": "9abcf7ad6e0b8eb6", "courses/math-grade-6/u01-1/opener.md": "2bd05c2b006bc771", "courses/math-grade-6/u01-1/practice-1.md": "22d81e29931f39ba", "courses/math-grade-6/u01-1/practice-2.md": "485eec2c85c62ce7", "courses/math-grade-6/u01-1/practice-3.md": "e79c3eb093ca1db1", "courses/math-grade-6/u01-1/practice-4.md": "8071f8981a002e56", "courses/math-grade-6/u01-1/practice-5.md": "e1e7f4eed559e3e1", "courses/math-grade-6/u01-1/record.md": "3b4ba937c51037e8"}} -->

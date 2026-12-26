@@ -1,0 +1,9 @@
+day,idea,kind,note
+13,The name lasts through a change of value,hidden,A plant can grow while the name on both cards stays the same.
+14,A repeat sends the next step back to the first enclosed command,moves,The last raise ends the final pass. Earlier raises send the run back to clap.
+15,Changing the start leaves the repeat intact,many tries,Test each signal from rest so the first run cannot mask the effect of the change.
+16,The first wrong action may be caused by a different block,moves,A fourth clap reveals a count error even though the clap command is correct.
+17,A working pair program can hide a misunderstanding of the count,hidden,Pointing to a number and explaining the length of one pass give different evidence.
+18,The finished program does not show who made each decision,hidden,The trial and the choice that followed it help identify a contribution.
+19,A first trace must preserve the faulty program even when the intended run is clear,moves,The actual stopping point can disappear from memory after the repair.
+20,The same repeat number can work in one program and fail in another,many tries,Compare each run with its own plan before deciding whether to keep the count.

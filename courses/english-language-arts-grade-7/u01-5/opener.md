@@ -25,4 +25,6 @@ On day 20 release the river flow sheet only with the slip. Keep the methods shee
 
 ## Content notes
 
-Keep the fishing closure, illness and income questions with the fictional family. Never ask for personal accounts or for anyone to speak for a Tribe.
+Grandma’s long illness is never named. In chapter 18 she is too tired to come to the hall, and Mom is worried. She does not die. In chapter 17 the family counts what is left after the salmon closure and talks about renting out the lunch room. A falling frame nearly pulls Mae down and leaves her shaking. In chapter 18 two people watching a scene fear that someone in it has drowned. Read these parts plainly and do not act them out.
+
+Never ask about illness, money or loss at home. Stop jokes about hardship and offer private follow-up. The Bells are not written as members of a Tribe. The Yurok and Karuk Tribes are governments of people living today. Never ask a Native student to speak for them.

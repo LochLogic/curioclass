@@ -1,0 +1,124 @@
+item_id,shown,compute,value,error,note
+s01-X1,The screen just did it when tapped.,,,C,Check meaning before coding. Do not infer a belief from a blank.
+s01-X2,The cloud is one big computer.,,,D,Check meaning before coding. Do not infer a belief from a blank.
+s01-X2,The laptop goes straight to the cloud without the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-X2,Read a saved page to send the question.,,,F,Check meaning before coding. Do not infer a belief from a blank.
+s01-X3,Show it all since there are no faces.,,,G,Check meaning before coding. Do not infer a belief from a blank.
+s01-X3,Leave the list for our friends. Only they can read this page.,,,H,Check meaning before coding. Do not infer a belief from a blank.
+s01-X4,"Always share because the map helps, so nothing bad can happen.",,,I,Check meaning before coding. Do not infer a belief from a blank.
+s01-E1,The music player app is hardware.,,,A,Check meaning before coding. Do not infer a belief from a blank.
+s01-E1,The browser's only job is to run the separate music player's saved track.,,,B,Check meaning before coding. Do not infer a belief from a blank.
+s01-E1,The touchpad turns off the headphones by itself.,,,C,Check meaning before coding. Do not infer a belief from a blank.
+s01-E2,One computer holds the internet.,,,D,Check meaning before coding. Do not infer a belief from a blank.
+s01-E2,Tablet straight to cloud without the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-E2,Open the library hours page to talk to a cousin.,,,F,Check meaning before coding. Do not infer a belief from a blank.
+s01-E3,Keep the whole doorway picture because no face shows.,,,G,Check meaning before coding. Do not infer a belief from a blank.
+s01-E3,Only friends can see this public post.,,,H,Check meaning before coding. Do not infer a belief from a blank.
+s01-E4,There is no risk because the camera helps them.,,,I,Check meaning before coding. Do not infer a belief from a blank.
+s01-E5,One rider missing a bus is the whole town effect.,,,J,Check meaning before coding. Do not infer a belief from a blank.
+s01-E5,The times must always be right.,,,K,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1,The drawing app is hardware.,,,A,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1,The browser only plays the music player's saved song.,,,B,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1,The click alone erases the stripe.,,,C,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,One central computer is the internet.,,,D,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,Skip the box.,,,E,Check meaning before coding. Do not infer a belief from a blank.
+s01-P2,Read a poster to send a reply.,,,F,Check meaning before coding. Do not infer a belief from a blank.
+s01-P3,Keep the tag because no face shows.,,,G,Check meaning before coding. Do not infer a belief from a blank.
+s01-P3,Only friends can see it.,,,H,Check meaning before coding. Do not infer a belief from a blank.
+s01-P4,It helps so nothing can go wrong.,,,I,Check meaning before coding. Do not infer a belief from a blank.
+s01-P5,Only one swimmer makes a wasted trip so that covers the whole town.,,,J,Check meaning before coding. Do not infer a belief from a blank.
+s01-P5,All listings must be right.,,,K,Check meaning before coding. Do not infer a belief from a blank.
+s01-P1-1,Speaker in and mouse out.,,,x,Check against the pictured case during practice.
+s01-P1-2,The mouse drew it alone.,,,C,Check against the pictured case during practice.
+s01-P1-3,The game is hardware.,,,A,Check against the pictured case during practice.
+s01-P1-4,The browser’s only job is playing the separate player’s saved track.,,,B,Check against the pictured case during practice.
+s01-P1-5,"Mouse → circle, with no app.",,,C,Check against the pictured case during practice.
+s01-P1-6,The picture on paper makes the real letters vanish.,,,x,Check against the pictured case during practice.
+s01-P1-7,I changed the letters and left the backward arrow.,,,x,Check against the pictured case during practice.
+s01-P1-8,The screen still shows MINT.,,,x,Check against the pictured case during practice.
+s01-P2-1,The tap makes sound by itself.,,,C,Check against the pictured case during practice.
+s01-P2-2,One giant computer.,,,D,Check against the pictured case during practice.
+s01-P2-3,The sender skips the router and goes straight to the first network.,,,E,Check against the pictured case during practice.
+s01-P2-4,Opening the wildlife page tells the grandparent.,,,F,Check against the pictured case during practice.
+s01-P2-5,The speaker decides to start again by itself.,,,C,Check against the pictured case during practice.
+s01-P2-6,The reply skips the router.,,,E,Check against the pictured case during practice.
+s01-P2-7,The sender skips the router.,,,E,Check against the pictured case during practice.
+s01-P2-8,Reading the page speaks to a relative.,,,F,Check against the pictured case during practice.
+s01-P3-1,Only the first reader can see it.,,,H,Check against the pictured case during practice.
+s01-P3-2,The mouse starts it by itself.,,,C,Check against the pictured case during practice.
+s01-P3-3,"There is no face, so there are no clues.",,,G,Check against the pictured case during practice.
+s01-P3-4,Only the team can see a public tip.,,,H,Check against the pictured case during practice.
+s01-P3-5,Only the game tip matters.,,,G,Check against the pictured case during practice.
+s01-P3-6,Skip the router.,,,E,Check against the pictured case during practice.
+s01-P3-6,One machine is the whole internet.,,,D,Check against the pictured case during practice.
+s01-P3-7,The cook hears from me when I read the recipe.,,,F,Check against the pictured case during practice.
+s01-P3-8,Keep the meeting place because no face shows.,,,G,Check against the pictured case during practice.
+s01-P3-9,Enter an address to collect the prize.,,,x,Check against the pictured case during practice.
+s01-P3-10,No picture of a face means nobody can find the player.,,,G,Check against the pictured case during practice.
+s01-P4-1,"If they have fun, nothing can go wrong.",,,I,Check against the pictured case during practice.
+s01-P4-2,Just opening a page to read.,,,F,Check against the pictured case during practice.
+s01-P4-3,Nobody could see it because the map helps.,,,I,Check against the pictured case during practice.
+s01-P4-4,One driver turned. That tells us the whole town effect.,,,J,Check against the pictured case during practice.
+s01-P4-5,"The face is hidden, so no clue remains.",,,G,Check against the pictured case during practice.
+s01-P4-6,Only teammates can see it.,,,H,Check against the pictured case during practice.
+s01-P4-7,Turning off sharing stops traffic.,,,x,Check against the pictured case during practice.
+s01-P4-8,Use a louder voice to hide the shared trip.,,,x,Check against the pictured case during practice.
+s01-P4-9,Drawing a different road hides the location while sharing stays on.,,,x,Check against the pictured case during practice.
+s01-P4-10,"It helps, so there cannot be a problem.",,,I,Check against the pictured case during practice.
+s01-P6-1,One computer holds the whole internet.,,,D,Check against the pictured case during practice.
+s01-P6-2,Only our group.,,,H,Check against the pictured case during practice.
+s01-P6-3,Sharing for the cloud.,,,x,Check against the pictured case during practice.
+s01-P6-4,The glass opens the page by itself.,,,C,Check against the pictured case during practice.
+s01-P6-5,Skip the router on the way back.,,,E,Check against the pictured case during practice.
+s01-P6-6,Leave the school visible because the face is covered.,,,G,Check against the pictured case during practice.
+s01-P6-6,Only teammates can see a public copy.,,,H,Check against the pictured case during practice.
+s01-P6-7,The old sign is always right.,,,K,Check against the pictured case during practice.
+s01-P6-7,Only one driver turning away describes the whole town.,,,J,Check against the pictured case during practice.
+s01-P6-8,Finding the lot is useful so nothing can go wrong.,,,I,Check against the pictured case during practice.
+s01-P6-9,A changed sign can never change a trip.,,,x,Check against the pictured case during practice.
+s02-X7,Draw a circle and fold the paper.,,,A,Check vocabulary first. Code only the observed error.
+s02-X8,I erased the crossing. Only tokens off the bridge can move now.,,,C,Check vocabulary first. Code only the observed error.
+s02-X9,We tested the pond and added a boat. Dry land still has no move.,,,C,Check vocabulary first. Code only the observed error.
+s02-X10,The short way is always best.,,,D,Check vocabulary first. Code only the observed error.
+s02-E1,At the bell open the bag. Repeat 3 [pack one beanbag]. Add both water and a jacket.,,,A,Check vocabulary first. Code only the observed error.
+s02-E2,A list is fair because it is a list.,,,D,Check vocabulary first. Code only the observed error.
+s02-E3,The key pushes paper out.,,,E,Check vocabulary first. Code only the observed error.
+s02-E4,Only Paper Moon School.,,,F,Check vocabulary first. Code only the observed error.
+s02-P1,At curtain rise enter. Repeat 4 [step]. Wave and call hello.,,,A,Check vocabulary first. Code only the observed error.
+s02-P2,Bookings are always good.,,,D,Check vocabulary first. Code only the observed error.
+s02-P3,The button makes the arrow by itself.,,,E,Check vocabulary first. Code only the observed error.
+s02-P4,Only Sample Sketch.,,,F,Check vocabulary first. Code only the observed error.
+s02-E1,At the bell repeat three times [pack one beanbag]. I did that once total. Hot gets water and cool gets a jacket.,,,B,Only when the run shows a single pass.
+s02-P7-1,Keep it public.,,,x,Check the observed move against the case during practice.
+s02-P7-2,One clap.,,,B,Check the observed move against the case during practice.
+s02-P7-3,Is it morning?,,,x,Check the observed move against the case during practice.
+s02-P7-4,Take an umbrella.,,,x,Check the observed move against the case during practice.
+s02-P7-5,Take both the umbrella and hat in sunshine.,,,A,Check the observed move against the case during practice.
+s02-P7-6,Group the spoon with paper.,,,x,Check the observed move against the case during practice.
+s02-P7-7,Send the spoon with the key again.,,,x,Check the observed move against the case during practice.
+s02-P7-8,Cover only Pat Example.,,,F,Check the observed move against the case during practice.
+s02-P7-9,Send paper through both questions.,,,x,Check the observed move against the case during practice.
+s02-P7-10,Check paper against the lock too.,,,x,Check the observed move against the case during practice.
+s02-P8-1,The click makes the beat on its own.,,,E,Check the observed move against the case during practice.
+s02-P8-2,Pass the ball and move to the cone in one run.,,,A,Check the observed move against the case during practice.
+s02-P8-3,Both players stay still.,,,x,Check the observed move against the case during practice.
+s02-P8-4,Empty hands have no move.,,,C,Check the observed move against the case during practice.
+s02-P8-5,Right of the dot again.,,,x,Check the observed move against the case during practice.
+s02-P8-6,Take both items before going outside.,,,A,Check the observed move against the case during practice.
+s02-P8-7,Drop the move for empty hands.,,,C,Check the observed move against the case during practice.
+s02-P8-8,Test just the first start.,,,x,Check the observed move against the case during practice.
+s02-P9-1,The sender has no link to the router.,,,x,Check the observed move against the case during practice.
+s02-P9-2,Both starts give the same answer.,,,x,Check the observed move against the case during practice.
+s02-P9-3,Only the yes case has a move.,,,C,Check the observed move against the case during practice.
+s02-P9-4,Give just a yes move for the choice.,,,C,Check the observed move against the case during practice.
+s02-P9-5,Run the repeat only once despite a higher count.,,,B,Check the observed move against the case during practice.
+s02-P9-6,Use both moves during each trial.,,,A,Check the observed move against the case during practice.
+s02-P10-1,Both tokens get an equal chance because the rule sounds fair.,,,D,Check the observed move against the case during practice.
+s02-P10-2,Beck starts in square 2 while Ash is still there.,,,x,Check the observed move against the case during practice.
+s02-P10-3,Beck uses all four squares including the first.,,,x,Check the observed move against the case during practice.
+s02-P10-4,Ash loses the first minute of a reserved slot.,,,x,Check the observed move against the case during practice.
+s02-P10-5,Fastest is always best for everyone.,,,D,Check the observed move against the case during practice.
+s02-P10-6,Leave the second start without a move.,,,C,Check the observed move against the case during practice.
+s02-P10-7,The rule is fair to everyone.,,,D,Check the observed move against the case during practice.
+s02-P10-8,Beck is short just one minute.,,,x,Check the observed move against the case during practice.
+s02-P10-9,Both finish because Ash leaves two squares unused.,,,x,Check the observed move against the case during practice.
