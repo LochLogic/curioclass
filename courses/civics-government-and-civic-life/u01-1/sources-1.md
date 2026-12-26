@@ -7,7 +7,7 @@ credit: ours
 ---
 # Who made the choice?
 
-**1A • Aristotle, Constitution of the Athenians 43 and 63.** At one assembly meeting citizens voted on keeping officials in office. Lots helped select citizens for jury service. Jurors judged cases together.
+**1A • Aristotle, Constitution of the Athenians 43, 55 and 63.** At one assembly meeting citizens voted on keeping officials in office. Lots helped select citizens for jury service. Jurors judged cases together. Officials called archons swore to follow the laws.
 
 Curio Class summary of an ancient account, Kenyon translation.
 
