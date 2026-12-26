@@ -1,0 +1,21 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 13.1
+stretch: 13
+version: draft 1
+credit: ours
+teacher_note: Name actions. Draw the symbol for a fitting action beside each risk. Allow repeats. Read two risks at a time.
+---
+
+# Find a match
+
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="44" viewBox="0 0 294 44" style="width:100%;height:auto;max-width:6in" role="img" aria-label="helmet arrow door adult belt roll eye" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M4 23Q6 6 20 6Q35 6 36 23H4ZM10 23L19 35L29 23M15 12L13 17M22 12L20 17"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M4 20H36L25 9M36 20L25 31"/></g><g transform="translate(84 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M6 36V4H34V36M11 36V9H29V36M24 23h1M3 36H37"/></g><g transform="translate(126 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><circle cx="20" cy="12" r="8"/><path d="M5 36Q7 21 20 21T35 36M14 23L20 29L26 23M17 11v1M23 11v1"/></g><g transform="translate(168 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M5 11H17V28H5ZM17 16H27V23H17M27 11H35V28H27M9 19H14"/></g><g transform="translate(210 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M8 16A13 13 0 1 1 9 28M8 6V16H17"/></g><g transform="translate(252 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M3 20Q20 1 37 20Q20 39 3 20ZM14 20a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"/></g></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="44" viewBox="0 0 219 44" style="width:100%;height:auto;max-width:4in" role="img" aria-label="head sick" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><circle cx="20" cy="20" r="15"/><path d="M14 15v2M26 15v2"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M10 6Q6 16 10 34M30 6Q34 16 30 34M18 11V19Q27 12 27 23T14 27L18 23"/></g><rect x="86" y="2" width="131" height="40" rx="2"/></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="44" viewBox="0 0 219 44" style="width:100%;height:auto;max-width:4in" role="img" aria-label="waves heat" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M3 16q4 -6 8 0t8 0t8 0t8 0M3 26q4 -6 8 0t8 0t8 0t8 0"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M4 32H36M10 27q5 -5 0 -11t0 -11M20 27q5 -5 0 -11t0 -11M30 27q5 -5 0 -11t0 -11"/></g><rect x="86" y="2" width="131" height="40" rx="2"/></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="44" viewBox="0 0 219 44" style="width:100%;height:auto;max-width:4in" role="img" aria-label="crash flame" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M3 13L15 15L19 4L24 15L37 11L28 23L34 34L20 29L7 35L12 22Z"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M21 3C23 15 6 16 9 28Q19 42 31 29Q36 20 27 12L25 19Z"/></g><rect x="86" y="2" width="131" height="40" rx="2"/></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="44" viewBox="0 0 219 44" style="width:100%;height:auto;max-width:4in" role="img" aria-label="shirt sick" fill="none" stroke="#183949" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M13 5Q20 13 27 5L37 12L32 20L29 17V36H11V17L8 20L3 12Z"/></g><g transform="translate(42 1) scale(1)"><rect x="1" y="1" width="40" height="40" rx="2"/><path d="M10 6Q6 16 10 34M30 6Q34 16 30 34M18 11V19Q27 12 27 23T14 27L18 23"/></g><rect x="86" y="2" width="131" height="40" rx="2"/></svg>

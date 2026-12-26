@@ -529,3 +529,31 @@ s12-P60-2,Stops at two squares.,,,x,Indicate the fourth picture for picking with
 s12-P60-3,The toast has corners.,,,A,Identify the effect tied to Luz’s need.
 s12-P60-4,Marks a shape with no effect.,,,A,Show an effect for each food and indicate which guided Bo. Both may give energy.
 s12-P57-5,The others win the game.,,,E,Look for less contact or less chance of spreading illness.
+s13-X62,Performer mid-song with no chance to listen.,,,A,Match a reachable listener to the marked place. Accept any workable listener who can hear now.
+s13-X62,The empty gym.,,,Q,Match a reachable listener to the marked place. Accept any workable listener who can hear now.
+s13-X63,I'll wait for somebody.,,,D,"Record 911 in order with both ones, the fall with no response and a usable location. Accept pictures including the field sign. Either message order works."
+s13-X63,911. A runner fell and won't answer.,,,E,"Record 911 in order with both ones, the fall with no response and a usable location. Accept pictures including the field sign. Either message order works."
+s13-X64a,Stay close to see better.,,,R,Accept any safe way to keep clear of the moving pot.
+s13-X64b,The pot looks ugly.,,,J,Judge the heat or burn link to the child's own advice. Record a missing tip once and leave an unobservable link blank.
+s13-X65a,Refuses and leaves but tells nobody.,,,H,"Look for refusal, moving clear and reporting the offer to a reachable trusted adult. Accept gestures or symbols."
+s13-X65b,The vape looked ugly.,,,J,"Accept a protective reason such as avoiding mist or further pressure, including one already in the report. Judge only the reason."
+s13-E1,Guard out at the street.,,,A,Mark a fitting available school adult at the corresponding place by symbol or name.
+s13-E2,Guard at the crossing.,,,A,Mark an available clinician at a staffed care site by symbol or name.
+s13-E2,Health center with no clinician there.,,,Q,Mark an available clinician at a staffed care site by symbol or name.
+s13-E3,Call 911 before asking the librarian.,,,B,Get the available adult immediately for this ordinary hurt.
+s13-E4,Come quick.,,,C,"Give the fall or injury and signal the need for help, independent of the first move."
+s13-E5,Wait for a grown-up.,,,D,Call 911 immediately from the safe spot.
+s13-E6,A grown-up fell and won't answer.,,,E,Convey the unresponsive fallen adult and enough location to find the gate. Accept either order regardless of first move.
+s13-E7,Lee swims so nobody needs to watch.,,,F,Connect watching to spotting trouble and getting help.
+s13-E8,Only busy roads need helmets.,,,G,Link possible falls even here to head protection.
+s13-E9,Refuse and leave but keep it secret.,,,H,"Refuse, take any workable way clear of pressure and report the offer to an available trusted adult."
+s13-E10,Most smoke or vape.,,,I,Most do neither. Record a single product as partial and clarify privately.
+s13-E11a,Right beside the pot to see it better.,,,R,Record the placement for 11b. A safe spot is clear of heat. Score only the combined health link once.
+s13-E11b,The table is ugly.,,,J,Credit any viable placement supported by a unit health fact. Use the child's mark and reason together. No second penalty for placement.
+s13-E12,Go back for the bag first.,,,K,Avoid fire or smoke.
+s13-E13,Running puts it out faster.,,,L,Rolling helps extinguish burning clothes.
+s13-E14,It's safe to touch with an adult there.,,,M,Indicate a possible burn.
+s13-E15,It's safe to try medicine alone.,,,N,Link wrong medicine to illness.
+s13-E16,It's safe to taste a little.,,,O,Indicate sickness from swallowing cleaner.
+s13-E17,Buckles are only for long rides.,,,P,Connect a proper restraint to protection in a crash even on this ride.
+s13-X66,Sun Market alone.,,,E,For the location retry give the market and changed stall. For another missed step record only that step separately using the matching contrast in field 4.
