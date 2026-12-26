@@ -1,20 +1,34 @@
 material,made_day,used_days,kept_in,per,note,scored
-1818 novel,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,book box,student,Use the course text with all marked omissions. Supply clean II.7 on day 14.,no
+1818 novel,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 24 25 26 27 28,book box,student,Use the course text with all marked omissions. Supply clean II.7 on day 14.,no
 family note,1,1,home,student,Fill in school contacts before sending.,no
-record sheet,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,teacher folder,room,Private. Keep a separate observation row for each setting.,no
-folder guide,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,folder,student,"Keep dated writing, reading log and notebook sections apart.",no
-reading log,3,3 4 5 6 7 13 18 19 20 21 24 27,folder,student,Bookmark each stopping point. Record actual progress and help.,no
-The Time Machine,3,3 4 5 6 7 13,book box,student,Use the complete library copy. Record unfinished reading.,no
+record sheet,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28,teacher folder,room,Private. Keep a separate observation row for each setting.,no
+folder guide,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28,folder,student,"Keep dated writing, reading log and notebook sections apart.",no
+reading log,3,3 4 5 6 7 13 16 17 18 19 20 21 22 24 27,folder,student,Bookmark each stopping point. Record actual progress and help.,no
+The Time Machine,3,3 4 5 6 7 13 16 17,book box,student,Use the complete library copy. Record unfinished reading.,no
 quotation model,1,1 2 3 4 5,board,room,Use a public benefit in letter 1. Clear before exits and retire on day 5.,no
-reference copies,2,2 3 6 8 9 11 13,reference shelf,student,General print dictionaries and dated electronic literary glossary. Log actual access.,no
+reference copies,2,2 3 6 8 9 11 13 16 21 28,reference shelf,student,General print dictionaries and dated electronic literary glossary. Log actual access.,no
 word log,2,2 6 8 9 11 13 15 16 21 23 26,folder,student,Return written comments for revision on days 16 and 21. Reuse score on day 26.,yes 23
 practice paragraph,4,4 5,folder,student,Revise for a familiar reader. Unscored.,no
-support notice,9,9 10 13 14,folder,student,Insert school contacts before copying.,no
+support notice,9,9 10 13 14 16 19 20 21 22,folder,student,Insert school contacts before copying.,no
 feedback sheet,10,10 11 16,folder,student,Write a question on the draft and preserve both versions.,no
 structural analysis,10,10 11 16 23 25,folder,student,Written comment on day 11. Revise on day 16. Day 25 checks range only.,yes 23 25
 discussion roster,11,11 12 22 26,teacher folder,room,Record observer and initials. Keep actual turns on separate notes.,no
 teacher-led notes,11,11 12 22 26,folder,student,Signed evidence use and decisions. Practice from written feedback before the observed exchange.,yes 26
 seminar notes,12,12 13 22 26,folder,student,Signed evidence use and decisions. Practice from written feedback before the observed exchange.,yes 26
 seminar planning sheet,12,12 13 22 26,group folder,group,Record actual agreements. Revise procedures before the next seminar.,yes 26
-objective summary,13,13 21 22 24 26 27,folder,student,Finish day 22. Return comments and revise day 24. Reuse unchanged day 27.,yes 26
+objective summary,13,13 19 20 21 22 24 26 27,folder,student,Finish day 22. Return comments and revise day 24. Reuse unchanged day 27.,yes 26
 mid-unit assessment,14,14 15,folder,student,One double-sided student page with all three responses. No extra slip.,no
+paragraph stops,16,16 17 18 19 20 21 22,teacher folder,room,Mark boundaries only. Preserve omissions.,no
+conference roster,18,18 19 20 21 24,teacher folder,room,One two-minute visit per reader.,no
+essay plan,18,18 20 24 25,folder,student,Keep the chosen goal with the draft for written feedback.,yes 25
+essay draft,20,20 24 25,folder,student,Return written feedback for substantive revision.,yes 25
+invention excerpt,20,20 28,folder,student,Use only the single paragraph before the timed judgment.,no
+1831 introduction,23,23,book box,student,Clean whole text.,no
+group exchange,22,22 24 26,folder,student,Use the existing planning sheet and signed turns. Return written feedback before checking the record.,yes 26
+revision log,24,24 25,folder,student,Keep both passages and the audience comparison. Use written peer feedback before submission.,yes 25
+linked essay,24,24 25,private school folder,student,Save the private published version before updating from feedback.,yes 25
+school editor,24,24 25,classroom,pair,Two shifts. Keep access gaps open.,no
+end-of-unit assessment,23,23 25 26 27 28,folder,student,Separate daily student pages. Keep the last selection sealed. Return comments on day 28.,no
+sealed selection,27,27,sealed packet,student,Separate cold reading sheet. Confirm edition and catalog before release.,no
+response sheet,28,28,folder,student,Two practice excerpts. Use the book separately for the exit.,no
+repair comparisons,28,28,teacher folder,room,Display only the selected contrast.,no
