@@ -1,0 +1,12 @@
+---
+piece: blank
+course: geometry
+unit: 1.1
+version: draft, not yet taught
+credit: ours
+---
+# Reach strips
+
+Separate the strips before use. The dots mark each span.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="384" viewBox="0 0 500 400" role="img" aria-label="Two sets of strips"><polyline points="30,26 210,26 210,54 30,54 30,26" fill="none" stroke="#142534" stroke-width="0.7"/><circle cx="45" cy="40" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><circle cx="195" cy="40" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="60" y="46" font-size="18" font-family="sans-serif" fill="#101820">3</text><polyline points="30,81 260,81 260,109 30,109 30,81" fill="none" stroke="#142534" stroke-width="0.7"/><circle cx="45" cy="95" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><circle cx="245" cy="95" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="60" y="101" font-size="18" font-family="sans-serif" fill="#101820">4</text><polyline points="30,136 310,136 310,164 30,164 30,136" fill="none" stroke="#142534" stroke-width="0.7"/><circle cx="45" cy="150" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><circle cx="295" cy="150" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="60" y="156" font-size="18" font-family="sans-serif" fill="#101820">5</text><polyline points="30,236 160,236 160,264 30,264 30,236" fill="none" stroke="#142534" stroke-width="0.7"/><circle cx="45" cy="250" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><circle cx="145" cy="250" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="60" y="256" font-size="18" font-family="sans-serif" fill="#101820">2</text><polyline points="30,291 210,291 210,319 30,319 30,291" fill="none" stroke="#142534" stroke-width="0.7"/><circle cx="45" cy="305" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><circle cx="195" cy="305" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="60" y="311" font-size="18" font-family="sans-serif" fill="#101820">3</text><polyline points="30,346 410,346 410,374 30,374 30,346" fill="none" stroke="#142534" stroke-width="0.7"/><circle cx="45" cy="360" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><circle cx="395" cy="360" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="60" y="366" font-size="18" font-family="sans-serif" fill="#101820">7</text></svg>
