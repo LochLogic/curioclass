@@ -14,7 +14,7 @@ body.student { max-width: 9.6in; font-size: 12pt; line-height: 1.25; }
 .student svg { display: block; margin: 0 auto; }
 </style>
 
-Compass and straightedge. Leave marks.
+Use a compass and straightedge. Leave your marks.
 
 **E2a** [[s01-E2a]]
 
@@ -74,7 +74,7 @@ Compass and straightedge. Leave marks.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="402" height="190" viewBox="0 0 500 236" role="img" aria-label="E2g"><polyline points="24,168 470,168" fill="none" stroke="#142534" stroke-width="2"/><text x="25" y="155" font-size="18" font-family="sans-serif" fill="#101820">ℓ</text><circle cx="188" cy="168" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="191" y="191" font-size="18" font-family="sans-serif" fill="#101820">P</text><circle cx="268" cy="68" r="3" stroke="#142534" stroke-width="2" fill="#142534"/><text x="274" y="61" font-size="18" font-family="sans-serif" fill="#101820">Q</text></svg>
 
-Annotate why each polygon’s vertices lie on the circle.
+Beside each polygon, write why its vertices lie on the circle.
 
 **E3a** [[s01-E3a]]
 

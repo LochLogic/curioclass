@@ -7,7 +7,9 @@ credit: ours
 ---
 # Private feedback • Name __________
 
-Keep your original. Date each change.Panel __________   Date __________   Written cue ____________________
+Keep your original. Date each change.
+
+Panel __________   Date __________   Written cue ____________________
 
 <div style="border:1px solid #888;height:42px"></div>
 

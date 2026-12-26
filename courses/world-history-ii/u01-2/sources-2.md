@@ -11,7 +11,7 @@ credit: ours
 
 **Motive strip.** Protect a religious community. Check a rival family. Secure territory. Sort by purpose and flag overlapping motives.
 
-**1648.** Imperial estates were political members of the Holy Roman Empire. The treaties secured territorial powers. Some Christians outside the established church gained protection for private worship and public worship at set times.
+**1648.** Imperial estates were political members of the Holy Roman Empire. The treaties confirmed the estates’ control over their own territories. An estate could make alliances with foreign rulers, but not against the Emperor or the Empire. Some Christians outside the established church gained protection for private worship and public worship at set times.
 
 Curio Class summaries of the treaty, the German historical map and accounts of royal authority.
 
