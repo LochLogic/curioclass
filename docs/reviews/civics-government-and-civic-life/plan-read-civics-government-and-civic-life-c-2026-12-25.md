@@ -100,3 +100,37 @@ The [city evaluation summary](https://www.boston.gov/departments/transportation/
 ### Browser check
 
 [u09-3.md:127, Delano’s position on rider contributions](https://pioneerinstitute.org/fare-free-public-transit-in-boston-a-holistic-view/), also s09.md:105 and u09-4.md:199. The unit records blocked direct access. No independently opened substitute established his argument. Keep the invented opposing voice clearly labeled and unattributed through the closing work pending a direct check.
+
+## Fixes applied (2026-12-25)
+
+- 1. Applied. Restored 20 independent minutes on 150 and the separate 25-minute observation and ten-minute decision on 151.
+- 2. Applied. Moved ordinary panel cues after assembly and integrated early repairs into the draft with cues before revision.
+- 3. Applied. Converted extra challenge time into protected independent work on 153.
+- 4. Applied. Replaced the printed form answer and unique agreement label with competing grants and fallback rules.
+- 5. Applied. Required a justified choice between two affordable repairs with a funding limit and uncertain approval.
+- 6. Applied. Attributed the driver appeal only to the repeating page and required an independent fee check.
+- 7. Applied. Credited a reported increase only. The bills cannot be checked without amounts and comparable periods.
+- 8. Applied. Restored the sample review for everyone on 137 with first riders and no early survey puzzle.
+- 9. Applied. Budgeted initial card cues and matched follow-up feedback after collection. Returned both before revision.
+- 10. Applied. Placed language, attribution and evidence checks before release on both schedules.
+- 11. Applied. Used E144 as the final five-minute reflection after a full fifteen-minute transfer.
+- 12. Applied. Qualified grade 7 dependencies as planned only and supplied hypothetical examples and rules.
+- 13. Applied. Routed on the first missing or developing component and preserved secure work.
+- 14. Applied. Dated the rental entry and required a bounded recommendation.
+- 15. Applied. Split six observations between exchange and handoffs with an early-route completion slot.
+- 16. Applied. Integrated the clearance, competing accounts and editorial authorship asks.
+- 17. Applied. Added planned-only authority and incorporation returns and the written rival-cause anchor.
+- 18. Applied. Separated modeled checks and combined each diagnostic or exit into one question.
+- 19. Applied. Linked each judgment to the image, fairness claim or missing survey detail.
+- 20. Applied. Recast the seven numbered checks and closing slips while retaining all evidence spaces.
+- 21. Applied. Matched concert corrections to slips and carried persistent E142 needs into the additional pass.
+- 22. Applied. Integrated contributions, procedure choice and fair comparison.
+- 23. Applied. Qualified grade 7 deliberation and identified grade 6 day 35 review.
+- 24. Applied. Condensed the scale, strategy and shared-booking questions.
+- 25. Partly. Separated consequence chains from the assessment matrix. A slow-writer trial remains outstanding.
+- 26. Applied. Used individual performance records and single audience and response questions.
+- 27. Applied. Modeled conflicting dates and added three sealed alternatives with keys.
+- 28. Applied. Integrated the six influence cells into opening and teaching with a separate three-minute choice.
+- 29. Applied. Added the volunteers-over-assembly choice and specified the authority of each group.
+- 30. Applied. Kept C on E149 and reserved scored popularity error A for E157.
+- 31. Applied. Kept invented results separate and required a missing-evaluation caveat. The opposing voice remains invented pending browser check.
