@@ -23,6 +23,7 @@ import check_plans  # noqa: E402
 import check_words  # noqa: E402
 import check_games  # noqa: E402
 import check_breaks  # noqa: E402
+import check_brain_breaks  # noqa: E402
 import qr  # noqa: E402
 import check_charts  # noqa: E402
 import check_worksheets  # noqa: E402
@@ -409,6 +410,11 @@ if _bad:
     sys.exit('; '.join(_bad[:5]) + ' (python scripts/check_breaks.py)')
 for b in breaks.values():
     b['html'] = {name: markdown.markdown(text) for name, text in b['parts']}
+# Brain Breaks (docs/SUPPLY-CLOSET-PLAN.md, Brain Breaks): short classroom resets, one card each; a bad card stops a closet build
+brain = check_brain_breaks.load() if CLOSET_LIVE else {}
+_bad = [p for c in brain.values() for p in check_brain_breaks.problems(c)] + (check_brain_breaks.set_problems(brain) if CLOSET_LIVE else [])
+if _bad:
+    sys.exit('; '.join(_bad[:5]) + ' (python scripts/check_brain_breaks.py)')
 
 # Posters and Anchor Charts (Phase D): a chart per module, and posters by band; a bad or overfull chart stops the build
 charts = check_charts.load('chart') if CLOSET_LIVE else {}
@@ -591,6 +597,8 @@ CLOSET = [  # slug, label, what it holds
     ('game-night', 'Family Game Night', 'Games to play at home with paper, pencils, cards or dice. Nothing to buy.'),
     ('break-box', 'Break Box', 'Projects for a school break, K to 12: build, make, cook, play or explore for an hour or two. '
      'One printed sheet each, written for the child, with a note for the grown-up.'),
+    ('brain-breaks', 'Brain Breaks', 'Quick resets for the classroom, 30 seconds to 4 minutes: jokes, tongue twisters, call and response, '
+     'leader games and stretches. No materials, and nobody is ever out.'),
     ('worksheets', 'Worksheets', 'Printable practice sheets for K-12 classes, each with an answer key and a teacher page. '
      'New sheets are added over time.'),
     ('printables', 'Printables', 'Everyday paper for the classroom: handwriting and graph paper, graphic organizers, '
@@ -746,6 +754,12 @@ break_sections = [dict(id=f'grade-{gr}', g=gr, label=grade_label(gr),
 break_sections = [s for s in break_sections if s['sheets']]
 if breaks:
     counts['break-box'] = f'{len(breaks)} projects and a blank one'
+# Brain Breaks: one shelf page with a section per grade band, a page per card to read from the screen, a cut-out page set per band
+brain_sections = [dict(id=f'grades-{bid}', b=bid, label=label, cards=[c for k in check_brain_breaks.KINDS for c in sorted(
+                       (c for c in brain.values() if (c['band'], c['kind']) == (bid, k)), key=lambda c: int(c['order']))])
+                  for bid, label in check_brain_breaks.BANDS.items()] if brain else []
+if brain:
+    counts['brain-breaks'] = f'{len(brain)} cards'
 for g in games.values():
     render('closet/game.html', g['url'], g=g, subject=subjects[g['subject']], subject_es=SUBJECT_ES[g['subject']],
            tools=[t for mid in g['module_ids'] for t in by_module[mid] if t['built']])
@@ -829,6 +843,14 @@ for sid, label, what in CLOSET:
         for b in breaks.values():
             render('closet/break.html', b['url'], b=b)
         render('closet/break.html', '/closet/break-box/my-own-idea/', b=dict(id='my-own-idea', url='/closet/break-box/my-own-idea/'))
+    elif sid == 'brain-breaks' and brain:
+        ctx = dict(kinds=check_brain_breaks.KINDS, bands=check_brain_breaks.BANDS)
+        render('closet/brain-breaks.html', '/closet/brain-breaks/', label=label, what=what, sections=brain_sections, **ctx)
+        for s in brain_sections:
+            render('closet/brain-break-print.html', f"/closet/brain-breaks/print/{s['b']}/", index=False, s=s, **ctx)
+            for c in s['cards']:
+                box = [x for x in s['cards'] if x['kind'] == c['kind'] and x is not c]
+                render('closet/brain-break.html', c['url'], c=c, box=box, **ctx)
     else:
         render('closet/shelf.html', f'/closet/{sid}/', label=label, what=what, groups=[], index=False)
 
@@ -1079,6 +1101,8 @@ if CLOSET_LIVE:  # Supply Closet items, so "fractions vocabulary" or "photosynth
               for g in games.values()]
     index += [{'t': f"Break Box: {b['title']}", 'u': b['url'], 'g': grade_label(b['grade']), 's': 'Supply Closet',
                'f': 'Break Box', 'w': b['kind'], 'c': '', 'd': b['idea'], 'b': True} for b in breaks.values()]
+    index += [{'t': f"Brain break: {c['title']}", 'u': c['url'], 'g': check_brain_breaks.BANDS[c['band']], 's': 'Supply Closet',
+               'f': 'Brain Break', 'w': check_brain_breaks.KINDS[c['kind']], 'c': '', 'd': c['idea'], 'b': True} for c in brain.values()]
     index += [{'t': ti, 'u': f'/closet/printables/{i}/', 'g': 'Grades K-12', 's': 'Supply Closet', 'f': 'Printable', 'w': h, 'c': '',
                'd': b, 'b': True} for h, _, items in PRINTABLES for i, ti, b in items]
     index += [{'t': label, 'u': f'/closet/{sid}/', 'g': 'Grades K-12', 's': 'Supply Closet', 'f': 'Shelf', 'w': '', 'c': '', 'd': what, 'b': True}
