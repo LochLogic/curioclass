@@ -8,18 +8,20 @@ credit: ours
 # Who could know?
 
 **Invented chronicle**  
-Makeups follow Show (4 minutes).
+Day 1 makeups: do this after Together.
 
 A chronicle praising a king's victory was written by his own court historian twenty years after the battle. Name two things about its maker, date, audience or purpose to weigh before using it as evidence of what happened. Say what it is still good evidence for.
-
-**Five checks**  
-Origin (maker, date), authority (knowledge), structure (arrangement, gaps), context (place, time, audience, purpose), support (independent corroboration).
 
 **Invented letter**  
 Merchant to packer, yesterday’s crate. “I lifted the lid and found the base split. Please send a replacement.”
 
 **Curio Class summaries**  
-Fiske describes rival political principles in Britain. Becker describes years of controversy over political rights.
+Fiske describes rival political principles with supporters in both countries. Becker describes ten years of controversy over political rights.
+
+**Cover from here down.**
+
+**Five checks**  
+Origin (maker, date), authority (knowledge), structure (arrangement, gaps), context (place, time, audience, purpose), support (independent corroboration).
 
 **Cover until independent work.**
 
