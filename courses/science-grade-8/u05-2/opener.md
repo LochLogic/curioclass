@@ -37,7 +37,7 @@ In order from day 111, look for both growth causes, both parental bars inside th
 |---|---|---|
 | K | Day 111. “Only feed matters.” Differences at birth predate later feed. | During On your own put the birth record beside the feed arrow and add inheritance. |
 | A | Day 111. “Birth settles size.” Goats grew differently with different food. | In the same comparison restore the food arrow beside the inherited one. |
-| F | Day 112. “One match fixes the next.” The same match can recur. | Move Share to Warm-up. Cover birth order and trace both young before the five-minute plant review. |
+| F | Day 112. “One match fixes the next.” The same match can recur. | In 50 minutes, move Share to Warm-up. Cover birth order and trace both young before the five-minute plant review. In 45 minutes, keep the seven-minute Warm-up and omit Share. Start On your own with everyone. Show for one minute how a match can repeat. For four minutes each student independently traces both young and draws a parental pair inside one nucleus. |
 | D | Day 113. “The wall chooses what enters.” The membrane controls exchange. | In the first five minutes of Groups, trace the particle through the wall to its stop at the membrane. |
 | E | Day 113. “Plants only make food.” They also use it in mitochondria. | Day 114 Warm-up. Put the food-use arrow back. |
 | C | Day 114. “A gene grows into muscle.” The cell uses instructions to make a protein. | After day 112, 114 or 116 trace what stays and what changes in the next solo slot. |
