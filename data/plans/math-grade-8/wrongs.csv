@@ -5,6 +5,8 @@ s01-R2,"Across the horizontal axis (-4,3) goes to (4,-3).",,,C,Reflection across
 s01-R3,Horizontal distance 3.,5-2,3,D,Crossing-zero distance is the difference of endpoint magnitudes.
 s01-R3,Vertical distance 2.,4-2,2,D,Crossing-zero distance is the difference of endpoint magnitudes.
 s01-R4,Area 9 square meters.,5+4,9,R,Polygon area is the sum of side lengths.
+s01-X1,Both fit because each one covers six squares.,,,J,Equal area guarantees congruence.
+s01-X1,Neither fits. Turning A changed the length of its long edge.,,,Q,A rigid move changes a segment's length.
 s01-X2,Only the tail moves down.,,,E,Vertices may travel different displacements in a translation.
 s01-X3,Turn a quarter-turn counterclockwise.,,,F,A rotation description needs no center.
 s01-X3,Turn clockwise a quarter-turn about H.,,,O,Clockwise and counterclockwise give the same quarter-turn image.
