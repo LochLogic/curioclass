@@ -24,3 +24,7 @@ Coordinate adjectives describe the noun equally. Try reversing them and joining 
 ## Content notes
 
 Offer a private or signed reading and note what you observed. Leave spelling decisions to the writer. The fictional narrators speak for themselves.
+
+These chapters show a grandmother short of breath in a long illness that is never named. She does not die. The family loses income in a recreational salmon closure. An adult cuts wood with a saw, and earlier a riverbank breaks. Nobody shares family money, illness at home or a community’s experience. Stop jokes about hardship and offer private follow-up.
+
+The Bells are not written as members of a Tribe. Their first fish breakfast is an invented family custom. Do not compare it with a Native ceremony or ask a Native student to explain one. If someone asks why Tribes may fish when others may not, answer plainly. Tribes are governments, and the Yurok and Hoopa Valley Tribes manage their own fisheries. In 2023 the Yurok Tribe closed its own commercial and subsistence fishing to protect the run.
