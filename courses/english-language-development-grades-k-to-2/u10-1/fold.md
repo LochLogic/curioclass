@@ -5,7 +5,7 @@ unit: 10.1
 stretch: 10
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Fold responses away individually. Fit clean reduced record copies under 1c and 1d for marking. Keep full sources open.
+teacher_note: Boxes are in asking order, so 1d comes before 1c. Fold responses away individually. Fit clean reduced record copies under 1d and 1c for marking. Keep full sources open.
 ---
 # My record
 
@@ -17,7 +17,7 @@ teacher_note: Fold responses away individually. Fit clean reduced record copies 
 | &nbsp; | &nbsp; |
 | &nbsp; | &nbsp; |
 
-| 1c | 1d |
+| 1d | 1c |
 | --- | --- |
 | &nbsp; | &nbsp; |
 | &nbsp; | &nbsp; |

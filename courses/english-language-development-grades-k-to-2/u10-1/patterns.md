@@ -5,7 +5,7 @@ unit: 10.1
 stretch: 10
 version: draft 1, not yet taught
 credit: Curio Class original, CC BY 4.0.
-teacher_note: Cut into private rows. Name dot, square, triangle, end and each signal. Give each pair two copies of one row.
+teacher_note: Cut into private rows. Name dot, square, triangle, end and each signal. Give each pair two copies of one row. Then say “The last picture on your strip shows what to do once, when you reach the end.”
 ---
 # Start at the dot
 
