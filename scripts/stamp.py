@@ -235,6 +235,15 @@ def prog_grades(subject):
     return out
 
 
+def prog_parts(subject):
+    """The nodes a whole subject's progression is read in: its grades, or for arts and music its band and strand slices
+    (backlog B8: the dashboard showed the whole file unread while all 20 slices were held)."""
+    import chain
+    if subject == chain.CHAIN['arts'] and chain.is_chain_subject(subject):
+        return sorted({chain.prog_node(c) for c in chain.chain_courses() if chain._meta()[c]['subject'] == 'arts'})
+    return ['prog:%s:%s' % (subject, g) for g in prog_grades(subject)]
+
+
 def state(node):
     """'held' (a passing read, every file unchanged), 'changed' (a passing read, a file differs since), 'failed' (the
     latest read failed on the text that is there now) or 'bare' (never read, or changed since a failed read).
@@ -244,7 +253,7 @@ def state(node):
     r = latest().get(node)
     p = node.split(':')
     if p[0] == 'prog' and len(p) == 2 and (not r or _own_state(r) != 'held'):
-        gs = [state('%s:%s' % (node, g)) for g in prog_grades(p[1])]
+        gs = [state(n) for n in prog_parts(p[1])]
         if gs and all(x == 'held' for x in gs):
             return 'held'
         if 'failed' in gs:
@@ -525,7 +534,7 @@ def work(node):
         return 't' if _base(r['report']) in triage() else 'f'
     p = node.split(':')
     if p[0] == 'prog' and len(p) == 2:       # a whole subject: its most urgent grade
-        ls = [work('%s:%s' % (node, g)) for g in prog_grades(p[1])]
+        ls = [work(n) for n in prog_parts(p[1])]
         return next((x for x in 'ftpr' if x in ls), None)
     return None
 
@@ -600,7 +609,7 @@ def _on_record(node):
     if node in latest() or (node.startswith('day:') and moved(node)):
         return True
     p = node.split(':')
-    return p[0] == 'prog' and len(p) == 2 and any('prog:%s:%s' % (p[1], g) in latest() for g in prog_grades(p[1]))
+    return p[0] == 'prog' and len(p) == 2 and any(n in latest() for n in prog_parts(p[1]))
 
 
 def day_shown(course, day, written, closed):

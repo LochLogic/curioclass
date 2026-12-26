@@ -35,12 +35,12 @@ ______________________________
 
 ## 5
 
-Write one sentence that describes the label.
+Write one sentence with a describing word that tells about the label.
 
 ______________________________
 
 ## 6
 
-Write one sentence that tells how Jo wrote the label.
+Write one sentence with a describing word that tells how Jo wrote the label.
 
 ______________________________

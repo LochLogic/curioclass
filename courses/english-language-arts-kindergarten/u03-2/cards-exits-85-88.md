@@ -21,7 +21,7 @@ In three minutes read and collect private choices for a. Every child points or s
 
 ## Day 88 card E88
 
-**Topic a.** Read page 2 of The Oak aloud twice with its picture covered; the class first reads The Oak on day 92. Ask: Which arrow picture shows how the facts on this page go together? Children point to strip E88: an acorn in soil with an arrow to a small oak; an acorn with an arrow to a truck; a cloud with an arrow to an acorn.
+**Topic a.** Read page 2 of The Oak aloud twice with its picture covered; the class first reads The Oak on day 92. Ask: Which arrow picture shows how the facts on this page go together? Children point to strip E88: an acorn with an arrow to a truck; a cloud with an arrow to an acorn; an acorn in soil with an arrow to a small oak.
 
 **Topic b.** On the same reading, ask every child, What does the connection on this page explain?
 

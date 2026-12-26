@@ -57,6 +57,7 @@ whose items change later reads "changed" until `pack --changed` is read: the uni
 plan_flow.py, section_run.py and the job runners ask passed() here; none of them looks for a report file.
 """
 import argparse
+import concurrent.futures
 import csv
 import datetime
 import glob
@@ -1149,6 +1150,46 @@ def status(course, unit):
     return 'pass', r['report']
 
 
+def course_checks(c):
+    """(unread, all): the check questions no unit's read covers: stretch C, given on a written day with no unit in
+    days.csv. They need their own read: pack <course> C."""
+    owned = {r['day'] for r in read_csv(plans(c) / 'days.csv') if (r.get('unit') or '').strip()}
+    written = {str(int(m.group(1))) for d in (ROOT / 'courses' / c).glob('*/d[0-9]*.md')
+               if (m := re.match(r'd(\d+)$', d.stem))}
+    ids = [r['item_id'] for r in unit_items(c, 'C') if r.get('day') in written - owned]
+    return ([i for i in unread(c, 'C') if i in set(ids)] if ids else []), ids
+
+
+def count_course(c):
+    """({state: [written units]}, course check questions unread and in all) for one course; a written unit has at least
+    one day page."""
+    by, checks = {}, ([], [])
+    if (plans(c) / 'days.csv').is_file():
+        for u in sorted({int(m.group(1)) for d in (ROOT / 'courses' / c).glob('u*/d[0-9]*.md')
+                         if (m := re.match(r'u0*(\d+)', d.parent.name))}):
+            by.setdefault(status(c, str(u))[0], []).append(u)
+        checks = course_checks(c)
+    return c, by, len(checks[0]), len(checks[1])
+
+
+def count(course=None):
+    """Written units by key status: one line per course, then the total (four courses at a time). A unit's pass does not
+    cover course check days that belong to no unit, so their unread questions are counted beside it."""
+    states, total, left, asked = ('pass', 'fail', 'incomplete', 'changed', 'none'), {}, 0, 0
+    cs = sorted(p.name for p in (ROOT / 'courses').iterdir() if p.is_dir() and course in (None, p.name))
+    with concurrent.futures.ProcessPoolExecutor(4) as pool:
+        for c, by, new, n in pool.map(count_course, cs):
+            left, asked = left + new, asked + n
+            for s, v in by.items():
+                total[s] = total.get(s, 0) + len(v)
+            if by:
+                print('%-46s %2d of %2d pass  %s' % (c, len(by.get('pass', [])), sum(map(len, by.values())), '; '.join(
+                    ['%s: %s' % (s, ', '.join(map(str, by[s]))) for s in states[1:] if s in by]
+                    + (['course checks: %d of %d questions unread (pack %s C)' % (new, n, c)] if new else []))))
+    print('written units: %d; %s' % (sum(total.values()), ', '.join('%s %d' % (s, total.get(s, 0)) for s in states)))
+    print('course check questions outside every unit: %d; %d unread' % (asked, left))
+
+
 def passed(course, unit):
     return status(course, unit)[0] == 'pass'
 
@@ -1715,6 +1756,8 @@ def main():
     p.add_argument('--dry-run', action='store_true')
     p = sub.add_parser('status')
     p.add_argument('course', nargs='?')
+    p = sub.add_parser('count', help='written units by key status, one line per course')
+    p.add_argument('course', nargs='?')
     a = ap.parse_args()
     ids = lambda s: [x.strip() for x in s.split(',') if x.strip()]  # noqa: E731
     if a.cmd == 'draw':
@@ -1731,6 +1774,8 @@ def main():
         record(a)
     elif a.cmd == 'accept':
         accept(a.course, a.unit, ids(a.ids), a.report, a.reader, ids(a.pages), a.open)
+    elif a.cmd == 'count':
+        count(a.course)
     elif a.cmd == 'settle':
         settle(a.course, a.unit, a.point, a.report)
     elif a.cmd == 'ctx':

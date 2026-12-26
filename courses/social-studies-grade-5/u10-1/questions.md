@@ -27,7 +27,11 @@ Separate slip. Another possible meaning ______________________________
 
 Written cue ____ Date ____
 
-Revised inquiry idea and meanings ______________________________
+Revised inquiry. Idea in our question ____
+
+One meaning ____ In my topic it would look like ____
+
+Another meaning ____ In my topic it would look like ____
 
 | My question | How its answer helps |
 |---|---|

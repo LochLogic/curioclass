@@ -2,6 +2,7 @@ r"""Course chain: each course of a chain subject is a tree of layers, and only w
 change (Lemay, 2026-12-02; the test runs on Arts and Music only).
 
     python -X utf8 scripts/chain.py status [<course>] [--all]    the tree: every node's own stamp state and chain state
+    python -X utf8 scripts/chain.py older <course>               held nodes whose parent changed after their read
     python -X utf8 scripts/chain.py queue [--final]              the next read line for every workable node (--final:
                                                                  the trusted final reads that are ready)
     python -X utf8 scripts/chain.py regreen <node> [--dry-run]   a spelling or punctuation edit turns a node green again
@@ -242,7 +243,7 @@ def _fh(files, hashes):
 
 
 def _unfh(s):
-    return dict(x.rsplit('@', 1) for x in s.split('; ') if '@' in x) if s else {}
+    return dict(x.rsplit('@', 1) for x in re.split(r'; | \| ', s) if '@' in x) if s else {}   # ' | ' joins a band's grades
 
 
 def _rows_of(node):
@@ -268,6 +269,12 @@ def anchor_for(node, files, hashes, result, kind, ripple):
     if kind == 'mechanical':
         old = stamp.latest().get(node) or {}
         return anchor, old.get('parents') or ''
+    if kind in ('carried', 'codex'):
+        # a carry files the same read again as final: it keeps that read's anchor and the parent it saw, so the
+        # layers below, read against that anchor, stay in step (a fresh anchor would leave them all out of date)
+        old = stamp.held_row(node) or {}
+        if old.get('anchor'):
+            return old['anchor'], old.get('parents') or (('%s=%s' % (p, latest_anchor(p))) if p else '')
     return anchor, ('%s=%s' % (p, latest_anchor(p))) if p else ''
 
 
@@ -354,14 +361,31 @@ def switch_on_files(node):
     return fs, hs
 
 
-def carry(node, why):
+# Codex passes count as final in the side subjects (Cory, 2026-12-21: "the codex pass can count as long as it's
+# marked"): carry(node, why, codex=True) writes kind 'codex' and a reader line that names the Codex pass, so a stamp
+# row never shows it as a Claude read. Not math, ELA, science, social studies or arts.
+CODEX_FINAL = ON - {'arts'}
+
+
+def codex_ok(node):
+    p = node.split(':')
+    slug = p[1] if p[0] == 'prog' else None
+    if slug is None:
+        r = _meta().get(p[1]) if len(p) >= 2 else None
+        return bool(r and r['subject'] in CODEX_FINAL)
+    return slug in {CHAIN[s] for s in CODEX_FINAL}
+
+
+def carry(node, why, codex=False):
     """Carry a ready node's contributor read over as final with no new read (a 'carried' row, the owner's call for reads
-    on file before final reads began). It is a final row like any other: only a trusted commit may add it. A node read
+    on file before final reads began; with codex, a 'codex' row: a side subject's Codex pass counted as final). It is a final row like any other: only a trusted commit may add it. A node read
     before its subject ran as a chain (no parent recorded) is carried when git shows the read saw its parent's text as
     it stands (switch_on_files)."""
     if is_band(node):
-        out = [carry(m, why) for m in members(node) if not green(m)]
+        out = [carry(m, why, codex) for m in members(node) if not green(m)]
         return all(ok for ok, _ in out), '; '.join(w for _, w in out) or 'green already'
+    if codex and not codex_ok(node):
+        return False, 'not a side subject: a Codex pass counts as final only outside math, ELA, science, social studies and arts'
     r = stamp.held_row(node)
     if chain_state(node) == 'ready':
         fs, hs = r['files'].split('; '), r['hashes'].split('; ')
@@ -370,10 +394,34 @@ def carry(node, why):
         if not got:
             return False, 'not ready (%s)' % chain_state(node)
         fs, hs = got
-    stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=fs, hashes=hs, result='pass',
-              kind='carried', trust='final')
+    if codex:
+        stamp.add(node, r['report'], 'Codex pass counted as final, not a Claude read (%s): %s' % (r['reader'], why),
+                  files=fs, hashes=hs, result='pass', kind='codex', trust='final')
+    else:
+        stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=fs, hashes=hs, result='pass',
+                  kind='carried', trust='final')
     reset()
-    return True, 'green, carried from %s' % r['report']
+    return True, 'green, %s from %s' % ('Codex pass' if codex else 'carried', r['report'])
+
+
+def carry_course(course, why):
+    """Carry every ready node of a side-subject course as final, top down, until none is left (a node turns ready only
+    when the one above it is green). A node whose passing read is Codex's gets a 'codex' row; one whose passing read
+    is Claude's (a contributor or re-check read never marked final) gets a 'carried' row. Returns [(node, why)]."""
+    done = []
+    while True:
+        ready = [m for _, _, _, ns in layers(course) for m, s, _ in ns if s == 'ready' and not is_band(m)]
+        added = False
+        for m in ready:
+            if not codex_ok(m):
+                continue
+            claude = (stamp.held_row(m) or {}).get('reader', '').startswith('Claude')
+            ok, w = carry(m, why, codex=not claude)
+            if ok:
+                done.append((m, w))
+                added = True
+        if not added:
+            return done
 
 
 def final_ready(nodes):
@@ -731,6 +779,36 @@ def _parent_then(node, full):
     return out
 
 
+def older(course):
+    """[(node, parent, files)] of the held nodes whose parent text moved since the read, by more than its spelling
+    (backlog B7: a compare with the parent's latest stamp row raised false alarms on chain courses, whose reads record
+    the parent's anchor). `files` is None when the parent text read is not on record."""
+    out = []
+    for node, p in tree(course):
+        if not p or stamp.state(node) != 'held':
+            continue
+        r = stamp.latest().get(node)
+        was = _parent_then(node, r) if r else None
+        if was is None:
+            out.append((node, p, None))
+            continue
+        base = {f.split('#')[0]: (f, h) for f, h in was.items()}
+        moved = []
+        for f, h in _unfh(parent_text(p)).items():
+            wf, wh = (f, was[f]) if f in was else base.get(f.split('#')[0], (None, None))
+            if wf is None or (wf, wh) == (f, h):
+                continue
+            old = text_at(wf, wh)
+            if old is not None and wf != f:
+                old = _slice_text(f, old.encode('utf-8'))
+            cur = (text_at(f, h) if in_chain(node) else text_now(f)) or ''
+            if old is None or not mechanical(old, cur)[0]:
+                moved.append(f)
+        if moved:
+            out.append((node, p, moved))
+    return out
+
+
 def delta_ready(node):
     d = drift(node)
     if not tracked(node):
@@ -766,7 +844,7 @@ def delta_info(node):
         else:
             base = {wf.split('#')[0]: wf for wf in was}
             for f, h in now.items():
-                wf = base.get(f.split('#')[0])
+                wf = f if f in was else base.get(f.split('#')[0])      # a band's grades share one file name
                 if wf is None and was:        # a parent file not on record with the read: checked as it stands
                     continue
                 if wf == f and was[f] == h:
@@ -1164,11 +1242,11 @@ def pilot_pending(course, k, cache=None):
     if subj is None:
         return None
     prof = kit.profiles()[subj]
-    pc = prof.get('pilot_course', '')
+    pc, issue = kit.OUTSIDE_PILOTS.get((subj, k), (prof.get('pilot_course', ''), prof.get('pilot_issue', '')))
     if not pc or pc not in _meta() or not is_chain(pc):
         return None
     st = {kk: s for kk, _, s, _ in issue_layers(pc, cache)}.get(k)
-    return None if st == 'green' else (pc, prof.get('pilot_issue', ''))
+    return None if st == 'green' else (pc, issue)
 
 
 # What a layer's work may change ("Files in scope", scripts/outside_scope.py), besides the read records.
@@ -1177,6 +1255,10 @@ SCOPE = {'prog': (), 'frame': ('docs/courses/{c}/frame.md',),
          'unit': ('docs/courses/{c}/s??.md',),
          'section': ('docs/courses/{c}/u??-*.md', 'courses/{c}/u*/*.md'),
          'day': ('courses/{c}/u*/d???.md',)}
+# Arts sections and days come from the core kit, whose jobs also write the ledger and the plan data (2026-12-24); the
+# chain lock still judges which layer a row belongs to.
+SCOPE_ARTS = {'section': ('docs/courses/{c}/u??-*.md', 'data/plans/{c}/ledger.csv', 'data/plans/{c}/tool-asks.csv'),
+              'day': ('courses/{c}/u*/*.md', 'data/plans/{c}/*.csv')}
 RECORDS = ('docs/reviews/{c}/**', 'data/plans/stamps.csv', 'data/plans/stamps.d/*.csv')
 GRADE_WORDS = re.compile(r'-(kindergarten|grade-\d+|grades-[k0-9]+-to-\d+)$')
 
@@ -1223,7 +1305,8 @@ def outside_ok(course, k, st, cache=None):
     if st != 'open' or not kit_brief(course, k):
         return False
     p = pilot_pending(course, k, cache)
-    return p is None
+    import kit
+    return p is None or (p[0] == course and (_kit_subject(course), k) in kit.OUTSIDE_PILOTS)
 
 
 def _gh(*a, data=None):
@@ -1287,7 +1370,8 @@ def _body(course, title, ln, row=None, cache=None):
                       for n, r in fails[:30]]
     if st in ('open', 'final read', 'queued'):
         lines += ['', '### Files in scope', '']
-        lines += ['- `%s`' % g.format(c=course) for g in SCOPE[k] + RECORDS]
+        lines += ['- `%s`' % g.format(c=course) for g in
+                  (SCOPE_ARTS.get(k) if _kit_subject(course) == 'arts' and k in SCOPE_ARTS else SCOPE[k]) + RECORDS]
         lines += ['', 'The gate\'s "Outside scope" step fails an `outside/` pull request that touches any other file.']
     lines += ['', '| Node | Chain | Own stamp |', '|---|---|---|']
     lines += ['| `%s` | %s | %s |' % (n, s, o) for n, s, o in ns[:200]]
@@ -1490,6 +1574,7 @@ def self_test():
             reset()
             assert not green('day:demo-k-2:1') and next_line('day:demo-k-2:1') == 'regreen day:demo-k-2:1'
             assert regreen('day:demo-k-2:1')[0] and green('day:demo-k-2:1')
+            assert older('demo-k-2') == [], older('demo-k-2')
             # a sign-off moves only the version line: re-greened as status, never as a text change
             assert _no_version('---\nversion: draft 1\n---\nA\n') == _no_version('---\nversion: draft 1, signed off 2026-12-16\n---\nA\n')
             assert _no_version('---\nversion: x\n---\nA\n') != _no_version('---\nversion: x\n---\nB\n')
@@ -1521,6 +1606,9 @@ def self_test():
             except SystemExit:
                 pass
             stamp.accept(str(rep), 'contributor')                                 # a full read: the anchor moves
+            reset()
+            assert [x[:2] for x in older('demo-k-2')] == [('section:demo-k-2:1.1', 'unit:demo-k-2:1')], older('demo-k-2')
+            assert _unfh('a.csv#1@x | a.csv#2@y; b@z') == {'a.csv#1': 'x', 'a.csv#2': 'y', 'b': 'z'}
             reset()
             assert chain_state('unit:demo-k-2:1') == 'ready' and chain_state('section:demo-k-2:1.1') == 'blocked'
             assert [x[2] for x in layers('demo-k-2')][3] == 'final read'
@@ -1684,8 +1772,12 @@ def main(a):
     p = sub.add_parser('trust')
     p.add_argument('--base', required=True)
     p = sub.add_parser('carry')
-    p.add_argument('nodes', nargs='+')
+    p.add_argument('nodes', nargs='*')
     p.add_argument('--why', required=True)
+    p.add_argument('--codex', action='store_true', help='a side subject\'s Codex pass counts as final (marked kind codex)')
+    p.add_argument('--course', help='with --codex: every ready node of this side-subject course, top down')
+    p = sub.add_parser('older', help='held nodes whose parent changed after they were read')
+    p.add_argument('course')
     p = sub.add_parser('issues')
     p.add_argument('--apply', action='store_true')
     o = ap.parse_args(a)
@@ -1724,8 +1816,19 @@ def main(a):
         print('trusted final reads: %d problems' % len(bad))
         return 1 if bad else 0
     elif o.cmd == 'carry':
+        if o.course:
+            if not o.codex:
+                sys.exit('chain carry: --course needs --codex')
+            for n, w in carry_course(o.course, o.why):
+                print('%s: %s' % (n, w))
         for n in o.nodes:
-            print('%s: %s' % (n, carry(n, o.why)[1]))
+            print('%s: %s' % (n, carry(n, o.why, o.codex)[1]))
+    elif o.cmd == 'older':
+        got = older(o.course)
+        for n, p, fs in got:
+            print('%-55s %s' % (n, 'read against a parent not on record' if fs is None else
+                                '%s moved since: %s' % (p, ', '.join(fs))))
+        print('chain older %s: %d held node(s) read against an older parent' % (o.course, sum(1 for x in got if x[2])))
     elif o.cmd == 'issues':
         for x in issues(apply=o.apply):
             print(x)

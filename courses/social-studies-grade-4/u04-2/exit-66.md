@@ -20,7 +20,7 @@ Trace the next part of the voyage, using the travel note.
 
 October 14, 1492, our summary of the journal: Columbus ordered seven island residents taken to Spain to learn his language.
 
-Explain one consequence this order could have for the people taken.
+How could being taken to Spain affect where and with whom these people live?
 
 ________________________________________________________________
 

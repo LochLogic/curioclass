@@ -1,0 +1,127 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-R1 s01-X1,Warm-up,10,,"Three short repairs. With the whole class when more than a third missed one, and with a small group if not."
+2,3,s01-X2a s01-X2b,Warm-up,5,A,
+3,4,s01-X3,Warm-up,5,D,
+4,5,s01-X4,Warm-up,5,C,
+5,6,s01-X5,Warm-up,5,D,
+6,7,s01-X6,Warm-up,5,F,
+7,8,s01-X7,Warm-up,5,I,
+8,9,s01-X8,Warm-up,5,E,
+9,10,s01-X9,Warm-up,5,K,
+10,11,s01-X10,Warm-up,5,F,
+11,12,s01-E4a s01-E4b s01-E5c s01-E4d s01-E5e,Warm-up,8,,"Returned with one dot and a short question. Students revise in a second color, and the sheet comes back to the teacher."
+11,12,s01-X11,Warm-up,0,A,The teacher meets the students with a square unit or a sum for three of the eight minutes above.
+12,14,s01-X12,Groups,0,,Returned in the folder.
+12,14,s01-E6a s01-E6b s01-E6c s01-E6d,Groups,0,,Returned in the folder. A circle shows each part that is 0 or blank.
+13,14,s01-E1b s01-E2a s01-E3a s01-E3b s01-E3c s01-E3d s01-E7a s01-E7b s01-E7c s01-E8a,Groups,10,,Students check the short answers from the board and change nothing. The covered answers are shown one item at a time.
+13,14,s01-E1a s01-E1c s01-E2b s01-E8b,On your own,5,,"Each student rewrites one part that has a circle, a reason first, in a second color."
+14,15,s01-X14a s01-X14b s01-X14c s01-X14d,Warm-up,3,,The first warm-up of unit 2.
+15,16,s02-X15,Warm-up,5,C,Label one strip “1 meter” and count only its parts.
+16,17,s02-X16,Warm-up,5,D,"Compare the amounts, not the number of pieces."
+17,18,s02-X17,On your own,8,A,Small group. The slips go back at the start of the warm-up.
+18,19,s02-X18,Warm-up,5,B,Ask into how many parts the last meter is cut.
+19,21,s02-X19,Groups,0,,Returned in the folder. A letter on the slip helps to form a group.
+20,21,s02-E2b s02-E2c1 s02-E3a1 s02-E3a2 s02-E3c1,Groups,7,,Students put a check or an x beside each short answer and change nothing. The covered answers are shown one item at a time.
+20,21,s02-E1a s02-E1b s02-E2a s02-E2c2 s02-E3b s02-E3c2,On your own,5,,"Each student rewrites one part that has a circle or an x, a reason first, in a different color. A student with neither fixes the day 19 exit, or adds a labeled drawing to one reason."
+21,22,s02-X21a s02-X21b s02-X21c s02-X21d,Warm-up,3,,The first warm-up of unit 3.
+32,33,s03-X32,Warm-up,5,I,"Shade a part of a part, and name it as a fraction of the whole strip."
+33,34,s03-X33,Warm-up,5,B,"Draw the rows and the columns, and count all the parts."
+34,35,s03-X34,Warm-up,5,C,"Fill one square unit with the tiles, and count them."
+35,36,s03-X35,Warm-up,5,I,"Ask, “Is it a part of the ribbon, or a part of a meter?”"
+36,37,s03-X36,Warm-up,5,A,"Cut every part of the tape again, and count the parts in the whole."
+37,38,s03-X37,Warm-up,5,C,Name the area of one tile before the area of the rectangle.
+38,39,s03-X38,Warm-up,4,B,"Sketch the rows and the columns, and count all the parts."
+39,41,s03-X39,Groups,0,,Returned in the folder. A letter on the slip helps to form a group.
+39,40,s03-E1b1 s03-E2b1 s03-E3b1 s03-E3b2 s03-E3c1 s03-E3c2 s03-E1a s03-E1b2 s03-E1c s03-E2a s03-E2b2 s03-E2c s03-E3a,On your own,10,,"Sheet 1 comes back with a dot at the first part of each question that is blank, has no label or has a wrong number. Students improve it in a different color, and the teacher collects it."
+40,41,s03-E1b1 s03-E2b1 s03-E3b1 s03-E3b2 s03-E3c1 s03-E3c2 s03-E4a1 s03-E5a,Groups,8,,Students put a check or an x beside each short answer and change nothing. The covered answers are shown one question at a time.
+40,41,s03-E1a s03-E1b2 s03-E1c s03-E2a s03-E2b2 s03-E2c s03-E3a s03-E4a2 s03-E4b s03-E5b s03-E5c,On your own,5,,"Each student rewrites one part that has a circle or an x, in a different color. A student with neither fixes the day 39 exit, or adds a labeled drawing to one reason."
+41,42,s03-X41a s03-X41b s03-X41c s03-X41d,Warm-up,4,,The first warm-up of unit 4.
+22,23,s03-X22,Warm-up,5,I,"Outline one meter, and count one fourth from each strip. The small group on day 23 is for E and I."
+23,24,s03-X23,Warm-up,5,I,Outline one meter to show the difference. The small group on day 24 is for E and I.
+24,25,s03-X24,Warm-up,5,E,"Ask for one share first, and then three. The small group on day 25 is for E and I."
+25,26,s03-X25,Warm-up,5,C,"Trace one side of a tile, and then shade the tile. The small group on day 26 is for C."
+26,27,s03-X26,Warm-up,5,C,Count the 9 tiles in one unit square. The small group on day 27 is for C.
+27,28,s03-X27,Warm-up,5,H,Mark the 6 rows that make one whole group. The small group on day 28 is for H.
+28,29,s03-X28,Warm-up,5,G,Point to the part that is 1/2 unit wide. The small group on day 29 is for F and G.
+29,30,s03-X29,Warm-up,5,G,Point to both parts of the side in braces. The small group on day 30 is for G. F waits for the day 31 lesson.
+30,31,s03-X30,Warm-up,5,D,"Shade the inside, and trace the edge. The small group on day 31 is for D. The teacher meets E while walking."
+31,32,s03-X31,Warm-up,5,F,Count the parts in the whole first. The first five minutes of day 32.
+42,43,s04-X42,Warm-up,5,C,"Name the total first, and then cut every part of the meter. The small group on day 43 is for C and A. B and H wait for day 45, which teaches how to count groups."
+43,44,s04-X43,Warm-up,5,I,Carry the small cuts across the whole tape. The small group on day 44 is for every letter on the day 43 slips.
+44,45,s04-X44,Warm-up,5,A,"Multiply the share, and see if it makes the total again. The small group on day 45 is for every letter on the day 44 slips."
+45,46,s04-X45,Warm-up,5,B,"Count the groups in one whole, and then in every whole. This is for B and H."
+46,47,s04-X46,Warm-up,5,H,"Multiply the answer by the size of one group, and see if the total comes back. The warm-up shows H and B. The small group on day 47 is for every letter on the day 46 slips."
+47,48,s04-X47,Warm-up,5,C,"Write the total first, and then the equation. The warm-up shows C and A. The small group on day 48 is for every letter on the day 47 slips."
+48,49,s04-X48,Warm-up,5,F,"Count the whole meters, and then the smaller pieces, in the same length. If another letter is more common, it takes these minutes."
+49,50,s04-X49,Warm-up,5,D,"Rewrite the mixed number with equal parts, and then multiply. The warm-up shows D and E. The small group on day 50 is for every letter on the day 49 slips."
+50,51,s04-X50,Warm-up,4,E,"Name every part of the whole meter after the second cut. If B, C or H is more common, it takes these minutes. There is no small group on day 51, so the teacher looks first at the boards of students with another letter."
+51,52,s04-X51,Warm-up,5,A,"Name the share as a part of the whole kilogram. It comes back after sheet 1 is collected. If another letter is more common, it takes these minutes. The small group is for the other letters."
+51,52,s04-E1a1 s04-E1a2 s04-E1a3 s04-E1b1 s04-E1b2 s04-E1b3 s04-E2a1 s04-E2a2 s04-E2a3 s04-E2b1 s04-E2b2 s04-E2b3,Set-up,10,,"Sheet 1 comes back with a dot at the first part of each story that is blank, has no label or is wrong. Students improve it in a different color, and the teacher collects it."
+52,54,s04-X52,Groups,0,,Returned in the folder. A letter on the slip can be the repair letter.
+53,54,s04-E1a2 s04-E1a3 s04-E1b2 s04-E1b3 s04-E3c s04-E3e s04-E4c s04-E4e,Groups,8,,Students put a check or an x beside each short answer and change nothing. The covered answers are shown one question at a time.
+53,54,s04-E1a1 s04-E1b1 s04-E2a1 s04-E2a2 s04-E2a3 s04-E2b1 s04-E2b2 s04-E2b3 s04-E3a s04-E3b s04-E3d s04-E4a s04-E4b s04-E4d,On your own,5,,"Each student rewrites one part that has a circle or an x, in a different color. A student with neither fixes the day 52 exit, or adds a labeled drawing to one answer."
+57,58,s05-X57,Warm-up,5,A,"Name what the tens digit is worth, and find the tens part first. The small group on day 58 is for students who counted the tens digit as ones (A). Students who missed the estimate, or have no marks, join them. Students with error D on the day 57 boards join them too."
+58,59,s05-X58,Warm-up,5,C,"Count the parts of the rectangle, and match each one to a product. The small group on day 59 is for C and A. Students with another letter join them."
+59,60,s05-X59,Warm-up,5,C,Match each part to one row. The day 60 page names its small group.
+54,56,s04-X54a s04-X54b s04-X54c s04-X54d,Groups,0,,Returned inside the check sheets.
+55,56,sC-E55a sC-E55d sC-E55j sC-E55k sC-E55m sC-E55o sC-E55q,On your own,5,,"Each student rewrites one part that has a circle or an x, in color. A student with none fixes the day 54 exit."
+55,56,sC-E55b sC-E55c sC-E55e sC-E55f sC-E55g sC-E55l sC-E55n sC-E55p sC-E55r,Groups,9,,Students put a check or an x beside each short answer and change nothing. The board key is uncovered one box at a time.
+56,57,sC-X56a sC-X56b sC-X56c sC-X56d,Warm-up,0,,"Students put the sheets in their folders, and no one repairs them. The letters tell the teacher whom to see first in the small group."
+60,61,s05-X60,Warm-up,5,B,"Name what made each new unit, and add it in its new place. The small group on day 61 is for students who lost a new unit (B). Students who could not say what made each new unit join them, and so do students with another letter, or with 0 and no letter for the product."
+61,62,s05-X61,Warm-up,5,A,"Name the tens row before adding. The small group on day 62 is for A. Students with C, B or another letter join them, and so do students with 0 and no letter for a product or for what a row multiplies by."
+62,63,s05-X62,Warm-up,5,A,"Write the second factor as tens and ones, and tick each small number. The small group on day 63 is for A. Students with B, C or another letter join them. So do students who could not tell what a small number is worth, or with 0 and no letter for a product or for what a row multiplies by."
+63,64,s05-X63,Warm-up,5,G,"Name the empty place before multiplying. The small group on day 64 is for G. Students with A, B or another letter join them. So do students who could not tell what a zero means, or with 0 and no letter for a product or for what a row multiplies by."
+64,65,s05-X64,Warm-up,5,A,"Name what the second row multiplies by. The small group on day 65 is for A. Students with B or another letter join them, and so do students with 0 and no letter for a product or for what a row multiplies by."
+65,66,s05-X65,Warm-up,5,D,Write “about” beside the estimate and “exactly” beside the product. The day 66 page names its small group.
+66,67,s05-X66,Warm-up,5,E,"Write “people” or “groups” beside each number, and divide the people who are left into groups. The small group on day 67 is for E. Students with F, G, A, D or another letter join them, and so do students with 0 and no letter."
+67,68,s05-X67,Warm-up,5,E,"Write “left, not groups” beside the amount that is left. The small group on day 68 is for E. Students with F, A or another letter join them. So do students who could not give the two numbers that compare the records, or with 0 and no letter."
+68,69,s05-X68,Warm-up,5,E,"Write the number of groups beside each subtraction. The small group on day 69 is for E. Students with F, A or another letter join them. So do students who could not say how many groups a number is, or with 0 and no letter."
+69,70,s05-X69,Warm-up,5,E,"Write “about” beside the estimate, and “groups” beside each partial quotient. The small group on day 70 is for E. Students with F, D, G, A or another letter join them, and so do students with 0 and no letter."
+70,71,s05-X70,Warm-up,5,G,"Write the quotient as hundreds, tens and ones, and name the empty place. The day 71 page names its small group."
+71,72,s05-X71,Warm-up,5,I,"Label what is missing, write known number × missing number = total, and then divide. The small group on day 72 is for I. Students with G, E, F or another letter join them. So do students who wrote “square meters” for a length, or with 0 and no letter."
+72,73,s05-X72,Warm-up,5,H,"Draw one liter that is left, and cut it into one part for each group. The small group on day 73 is for H. Students with E or another letter join them. So do students who could not give the liters left or their fraction, or with 0 and no letter."
+73,74,s05-X73,Warm-up,5,H,"Write what is left as a fraction of each share. The small group on day 74 is for H. Students who wrote 266/28, or could not write the sum as a division or a whole number, join them. So do students with another letter, or with 0 and no letter."
+74,75,s05-X74,Warm-up,5,I,"Ask whether the total or a factor is missing, and write an equation first. The day 75 page names its small group."
+75,76,s05-E1a s05-E1b s05-E1c s05-E1d s05-E1e,Set-up,10,,"Sheet 1 comes back with one dot in 1(a) and one in 1(b), at the first part that is blank, has no label or is wrong. Students improve it in a different color, and the teacher collects it."
+75,76,s05-X75,On your own,8,I,"The slip is on the desk in Together. The small group is for I and G, and for a number with nothing compared. Students with B, C or another letter, or with 0 and no letter, join them."
+76,77,s05-E2a s05-E2b s05-E2c s05-E2d,Set-up,5,,"Sheet 2 comes back with one dot in 2(a) and one in 2(b), at the first row or total that is blank or wrong. Students improve it in a different color, and the teacher collects it."
+76,78,s05-X76,Groups,0,,Returned in the folder. A letter on the slip can be the repair letter.
+77,78,s05-E1a s05-E1b s05-E1c s05-E1d s05-E2b s05-E2d s05-E3b s05-E3c s05-E4a s05-E4b,Groups,8,,"Students tick an answer that means the same as the key, circle one that does not, and put a dash when there is no answer anywhere in the question. They change nothing. The covered answers are shown one question at a time."
+77,78,s05-E1e s05-E2a s05-E2c s05-E3a s05-E3d s05-E4c s05-E4d,On your own,5,,"Each student rewrites one part that has a circle or a dash, in a different color. A student with neither fixes the day 76 exit, or adds a labeled rectangle to one answer."
+78,79,s05-X78a s05-X78b s05-X78c s05-X78d,Warm-up,0,,"Stays in the unit folder, which goes home or into the class files. Day 79 does not wait for a score. The letters on the record show who still needs help."
+79,80,s06-X79,Warm-up,5,B,"Count how many of the part fill the whole square, and then say its name. The small group on day 80 is for B and A. Students with no marks join them."
+80,81,s06-X80,Warm-up,5,B,"Count how many of the part fill the whole square, and then say its name. The small group on day 81 is for B. Students who miscounted the grid, or used three units in the name, join them."
+81,82,s06-X81,Warm-up,5,C,"Write each digit in a chart, with a 0 in every empty column. The small group on day 82 is for C and B. Students with no marks, or who did not tell what the 0 means, join them."
+82,83,s06-X82,Warm-up,5,A,"Shade all ten tiny strips of one small square, and say both sentences aloud. The day 83 page names its small group."
+83,84,s06-X83,Warm-up,5,D,"Line up the units, and circle the first place that differs. The small group on day 84 is for D, E and C, and any other letter. Students with no marks join them."
+84,85,s06-X84,On your own,2,D,"The warm-up is full, so students fix the slip in the first two minutes. The small group is for D and B, and any other letter. Students with no marks, and those who missed the rounding question, join them. If more than a third share a miss, Partners is six minutes of repair with everyone."
+85,86,s06-X85,Warm-up,5,F,"Write the two neighbors and the halfway number, and then choose. The small group on day 86 is for F and H, and any other letter. Students with no marks join them."
+86,87,s06-X86,Warm-up,5,F,"Write the two neighbors and the halfway number, and then choose. The day 87 page names its small group."
+87,88,s06-X87,Warm-up,5,D,"Put three new decimals in order, and write two in thousandths. The small group is for D, and any other letter. Students with no marks join them."
+88,89,s06-E1a s06-E1b s06-E1c s06-E1d s06-E1e s06-E1f s06-E1g s06-E1h,Set-up,8,,"Unit 6 Check, Sheet 1 comes back with a dot at the first part of 1(a), 1(b) and 1(c) that is blank or wrong. Students improve it in a different color, and the teacher collects it."
+88,90,s06-X88,Groups,0,,Returned in the folder. A letter on the slip can be the repair letter. No lesson is taught on day 89.
+89,90,s06-E1a s06-E1b s06-E1c s06-E1d s06-E1e s06-E1h s06-E2a s06-E2b s06-E2c s06-E3a s06-E3c s06-E4a s06-E4b s06-E4c,Groups,8,,"Both check sheets come back. Students tick an answer that means the same as the key, circle one that does not, and put a dash when there is no answer anywhere in the question. They change nothing. The covered answers are shown one question at a time."
+89,90,s06-E1f s06-E1g s06-E2d s06-E3b s06-E4d s06-E4e,On your own,5,,"Each student rewrites one part that has a circle or a dash, in the same colored pencil. A student with neither fixes the day 88 exit, or adds a line with a halfway number to question 1."
+90,91,s06-X90a s06-X90b s06-X90c s06-X90d,Warm-up,0,,"Stays in the unit folder, which goes home or into the class files. Day 91 does not wait for a score. The letters on the record show who still needs help."
+91,92,s07-X91,Warm-up,5,H,"Circle ten pieces, draw the one new piece, and write it above the next column. The small group on day 92 is for any mistake on the slip."
+92,93,s07-X92,Warm-up,5,A,"Name each digit’s unit in a chart, with one digit in each column, before adding. The small group on day 93 is for any mistake on the slip."
+93,94,s07-X93,On your own,2,A,"The day 94 warm-up is full, so everyone fixes a slip, or rereads it, in the first two minutes of the work alone. The small group follows."
+94,95,s07-X94,Warm-up,5,B,"Draw the first number only, and cross out the second. Open a piece when there are too few. The small group on day 95 is for any mistake on the slip."
+95,96,s07-X95,Warm-up,5,B,"Subtract again, with an estimate and one named trade. There is no small group on day 96, because the unit check takes the time."
+96,97,s07-E1a s07-E1b s07-E1c s07-E1d s07-E2a s07-E2b s07-E2c s07-E2d,Set-up,8,,"Unit 7 Check, Sheet 1 comes back with a dot at the first part of each question that is blank or wrong. Students improve it in a different color before any teaching, and the teacher collects it."
+96,97,s07-X96,On your own,2,J,"The day 97 warm-up is full, so everyone fixes a slip, or rereads it, in the first two minutes of the work alone. The small group follows. Draw one bar for the total, and put the known part inside it."
+97,98,s07-X97,Warm-up,5,E,"Draw the groups again, write the count over 100, and then as a decimal. The small group on day 98 is for any mistake on the slip."
+98,99,s07-X98,Warm-up,5,E,"Use a whole-number fact again, and name the unit. The small group on day 99 is for any mistake on the slip."
+99,100,s07-X99,On your own,2,H,"The day 100 warm-up is full, so everyone fixes a slip, or rereads it, in the first two minutes of the work alone. The small group follows."
+100,101,s07-X100,Warm-up,5,C,"Shade the overlap in the Whole Square again, and label one small square “one hundredth”. The small group on day 101 is for any mistake on the slip."
+101,102,s07-X101,Warm-up,5,C,"Shade the overlap in a square, and label one small square “one hundredth”."
+102,103,s07-X102,Warm-up,5,D,"Draw one whole in ten groups again, and find how many groups of 0.1 and of 0.01 fit in 15. The small group on day 103 is for any mistake on the slip."
+103,104,s07-X103,Warm-up,5,D,"Draw one whole in groups of 0.5 again, and count the groups in 6 wholes. The small group on day 104 is for any mistake on the slip."
+104,105,s07-X104,Warm-up,5,E,"Share 6.93 into 3 labeled groups, and check by multiplying. There is no small group on day 105, because the unit check takes the time."
+105,106,s07-E3a s07-E3b s07-E3c s07-E4a s07-E4b s07-E4c,Set-up,8,,"Unit 7 Check, Sheet 2 comes back with a dot at the first scored part of each question that is blank or wrong. Students improve it in a different color, and the teacher collects it."
+105,107,s07-X105,Groups,0,,Returned in the folder. A letter on the slip can be the repair letter. No lesson is taught on day 106.
+106,107,s07-E3b s07-E3c s07-E4b s07-E5d s07-E6b,Groups,8,,"Sheets 1 to 3 come back in one folder. Students tick an answer that means the same as the key, circle one that does not, and put a dash when there is no answer anywhere in the question. They change nothing. The covered answers are shown one at a time."
+106,107,s07-E3a s07-E4a s07-E4c s07-E5a s07-E5b s07-E5c s07-E5e s07-E6a,On your own,5,,"Each student rewrites one part, in the same colored pencil: the part named at the top of Sheet 3, or the first one with a circle or a dash. It may be a part of Sheet 1. A student with none of these fixes the day 105 exit slip, or writes a second reason for question 6(a)."
+107,109,s07-X107a s07-X107b s07-X107c s07-X107d s07-X107e,Groups,0,,"Stays in the unit folder. The piles and letters on the record are for the response on day 109. Day 108 is a check, and does not wait for them."
+108,109,sC-E108a sC-E108c sC-E108e sC-E108h sC-E108m sC-E108s,On your own,5,,"Each student rewrites one part that has a circle or an x, in color, or the day 107 exit slip if it has a 0 or a circle. A student with none writes a second check for question 3(b)."
+108,109,sC-E108b sC-E108d sC-E108f sC-E108g sC-E108i sC-E108j sC-E108k sC-E108l sC-E108n sC-E108o sC-E108p sC-E108q sC-E108r,Groups,9,,Students put a check or an x beside each short answer and change nothing. The board key is uncovered one box at a time.

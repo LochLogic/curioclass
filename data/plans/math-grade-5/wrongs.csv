@@ -1,0 +1,1137 @@
+item_id,shown,compute,value,error,note
+s01-R1,12 squares,,,,A counting slip. Mark each square once and count again. No letter fits.
+s01-R1,1 unit,,,,The square unit is not named. Trace the square and label it. No letter fits.
+s01-X1,"Yes, there are eight tiles.",,,,"The covering gap that day 2 repairs. This item is about area, so no letter fits."
+s01-X2a,13 square units,,,A,The count is right and the unit is square.
+s01-X2a,8 cubic units,2*4,8,C,Counts only the cubes seen from above.
+s01-X2b,1 square unit,1*1,1,A,Names the unit of a face.
+s01-X3,3 × 7,3*7,21,D,Gives one layer only.
+s01-X3,3 + 7 + 5,3+7+5,15,J,Adds the numbers.
+s01-X4,33 cubic units,6*2*4-5*3,33,C,Counts only the cubes that show.
+s01-X4,44 cubic units,6*4+6*2+2*4,44,L,Counts the square faces that show.
+s01-X5,16 cubic units,8*2,16,D,Gives the area of the base.
+s01-X5,80 square units,8*2*5,80,A,The number is right and the unit is square.
+s01-X5,15,8+2+5,15,J,Adds the three edges.
+s01-X6,12 + 8 × 7 × 4,12+8*7*4,236,F,The sum has no grouping.
+s01-X6,B is 3 more than A,,,H,"Reads ""times as large"" as ""more""."
+s01-X7,140 square centimeters,7*4*5,140,A,The number is right and the unit is square.
+s01-X7,28 cubic centimeters,7*4,28,D,Gives the area of the base.
+s01-X7,16,7+4+5,16,J,Adds the three edges.
+s01-X7,"They are the same, because the numbers are the same.",,,I,Does not look at the size of the unit.
+s01-X8,192,6*4*8,192,E,Uses the box around the solid.
+s01-X8,160,6*4*4+2*4*8,160,K,"Adds 96 and 64, so the bottom of the tall part counts twice."
+s01-X8,128 square units,6*4*4+2*4*4,128,A,The number is right and the unit is square.
+s01-X9,260,7*5*4+3*5*8,260,K,"Adds 140 and 120, so the bottom of the tall part counts twice."
+s01-X9,280,7*5*8,280,E,Uses the box around the solid.
+s01-X10,68,12+8*7,68,F,The sum has no grouping.
+s01-X10,27,12+8+7,27,G,Adds where the words need multiplying.
+s01-X11,336 square feet,48*7,336,A,The number is right and the unit is square.
+s01-X11,55,48+7,55,J,Adds the two numbers.
+s01-X12,144 square meters,12*3*4,144,A,The number is right and the unit is square.
+s01-X12,36,12*3,36,D,"Gives the floor, from 12 × 3."
+s01-X12,19,12+3+4,19,J,Adds the three edges.
+s01-X14a,26 cubic units,,,B,Leaves out the empty place.
+s01-X14a,27 square units,26+1,27,A,The number is right and the unit is square.
+s01-X14b,21 cubic units,7*3,21,D,"Gives one layer, as Ana did."
+s01-X14b,14,7+3+4,14,J,Adds the three numbers.
+s01-X14c,280,8*5*7,280,E,Uses the box around the solid.
+s01-X14c,190,8*5*3+2*5*7,190,K,"Adds 120 and 70, so the bottom of the tall part counts twice."
+s01-X14d,59,14+9*5,59,F,Multiplies only the second number.
+s01-X14d,79,14*5+9,79,F,Multiplies only the first number.
+s01-X14d,28,14+9+5,28,G,Adds all three numbers.
+s01-X14d,It is 5 more.,,,H,"Reads ""times as large"" as ""more""."
+s01-E4b,Only the cubes on the outside,,,C,Leaves out cubes that a picture hides.
+s01-E5c,24 cubic centimeters,6*4,24,D,Gives the area of the base.
+s01-E5c,72 square centimeters,6*4*3,72,A,The number is right and the unit is square.
+s01-E5c,13,6+4+3,13,J,Adds the three edges.
+s01-E4d,(6 × 4) × 3 and (4 × 6) × 3,,,,The same two factors are grouped both times. Ask for a layer on another face. No letter fits.
+s01-E6b,"One box marked 5, 3, 3",,,E,Draws the box around the solid.
+s01-E6c,45 cubic meters,5*3*3,45,E,Uses the box around the solid.
+s01-E6c,36 square meters,5*3*2+2*3*1,36,A,The number is right and the unit is square.
+s01-E6c,48 cubic meters,5*3*2+2*3*3,48,K,"Takes the top part down to the ground, so its space below counts twice."
+s01-E1a,A flat square,,,A,Draws a unit for area.
+s01-E1b,1 square centimeter,1*1,1,A,Names the unit of a face.
+s01-E1c,Because I counted a face.,,,A,"Thinks of covering, not of filling."
+s01-E2a,19 square units,,,A,The number is right and the unit is square.
+s01-E2b,"Gaps are fine, because there are still 19 cubes.",,,B,Does not need the whole space filled.
+s01-E3a,10 square centimeters,2*5,10,A,The count is right and the unit is square.
+s01-E3a,5,5,5,D,Counts one layer only.
+s01-E3b,9 square inches,3*3,9,A,The count is right and the unit is square.
+s01-E3b,3,3,3,D,Counts one layer only.
+s01-E3c,8 square feet,2*4,8,A,The count is right and the unit is square.
+s01-E3c,4,4,4,D,Counts one layer only.
+s01-E3d,6 square units,3*2,6,A,The count is right and the unit is square.
+s01-E3d,2,2,2,D,Counts one layer only.
+s01-E7a,42,4*9+6,42,F,Multiplies only the first number.
+s01-E7a,33,9+6*4,33,F,Multiplies only the second number.
+s01-E7a,19,9+6+4,19,G,Adds all three numbers.
+s01-E7b,43,3*13+4,43,F,Multiplies only the first number.
+s01-E7b,25,13+4*3,25,F,Multiplies only the second number.
+s01-E7b,20,13+4+3,20,G,Adds all three numbers.
+s01-E7c,27,2*11+5,27,F,Multiplies only the first number.
+s01-E7c,21,11+5*2,21,F,Multiplies only the second number.
+s01-E7c,18,11+5+2,18,G,Adds all three numbers.
+s01-E8a,6 × 27 + 15,6*27+15,177,F,The sum has no grouping.
+s01-E8b,Five more,,,H,"Reads ""times as large"" as ""more""."
+s01-P1-1,"B, because it is taller.",,,,"Compares height, not cubes. Move the cubes of B back into A. No letter fits."
+s01-P7-1,9 + 11 × 4 = 53,9+11*4,53,F,The sum has no grouping.
+s01-P10-1,5 + 15 × 6 = 95,5+15*6,95,F,The sum has no grouping.
+s01-P12-1,33 cubic units,,,B,Leaves out the empty place.
+s01-P11-1,"B, because it is longer.",,,,"Compares length, not cubes. Count the cubes in each layer. No letter fits."
+s02-X15,2/14 meter,F(2;14),2/14,C,Counts the parts of both strips together.
+s02-X15,"7/2 meters, or 7 ÷ 2 = 7/2",F(7;2),7/2,A,Turns the amount and the people around.
+s02-X15,"2/7, with no unit",,,C,The whole is not named.
+s02-X16,Drawing B,,,D,Counts the pieces and not the amounts.
+s02-X16,Both drawings,,,D,Accepts unequal amounts as equal shares.
+s02-X16,The 2 counts the people,,,E,Gives the people to the numerator.
+s02-X17,11 ÷ 6 = 11/6 meters,F(11;6),11/6,A,Turns the amount and the people around. The point is between 1 and 2.
+s02-X17,"A point past 1, at the sixth of 11 parts from 0 to 2",F(12;11),12/11,C,"Cuts the whole line from 0 to 2 into 11 parts, and not the space from 0 to 1."
+s02-X17,"6/11, with no unit",,,C,The whole is not named.
+s02-X18,7 1/29 is kept,7+F(1;29),7 1/29,B,Uses the total as the denominator.
+s02-X18,7 with 1 left over,,,G,The last liter is not shared.
+s02-X18,28 and 32,,,F,"Gives liters for all the groups, not for one share."
+s02-X18,8 and 9,,,F,The share is less than 8.
+s02-X19,12 ÷ n = 12/19 is kept,F(12;19),12/19,A,The amount and the people stay turned around.
+s02-X19,n = 19,,,E,Takes the number of strips for the number of people.
+s02-E1a,b/a,,,A,Turns the wholes and the people around.
+s02-E1a,One example given as the reason,,,H,One pair of numbers does not show every pair.
+s02-E1b,One example given as the reason,,,H,One pair of numbers does not show every pair.
+s02-E2a,Shares with different total amounts,,,D,Counts pieces and not amounts.
+s02-E2a,A label that says 5/8 of all the ribbon,,,C,"The fraction is of 1 meter, not of all 5 meters."
+s02-E2a,"Fifths, for 8 meters and 5 people",,,A,Draws the amount and the people turned around.
+s02-E2b,8 ÷ 5 = 8/5 meters,F(8;5),8/5,A,Turns the amount and the people around.
+s02-E2b,5/40 meter,F(5;40),5/40,C,Counts the parts of all five strips together.
+s02-E2b,"5/8, with no unit",,,C,The whole is not named.
+s02-E2c1,1 and 2,,,F,"The share is less than 1. If the student’s own share is 8/5, this pair fits it and counts."
+s02-E2c2,No reason about the two numbers,,,F,The share is not compared with whole numbers.
+s02-E3a1,6 ÷ 17 = 6/17,F(6;17),6/17,A,Turns the amount and the groups around.
+s02-E3a1,"17 ÷ 6 = 2, with 5 left over",,,G,The last 5 kilograms are not shared.
+s02-E3a2,2 5/17 kilograms,2+F(5;17),2 5/17,B,Uses the total as the denominator.
+s02-E3a2,2 with 5 left over,,,G,The last 5 kilograms are not shared.
+s02-E3a2,17/6 kilograms,,,B,The mixed number is not given.
+s02-E3a2,"2 5/6, with no unit",,,C,The whole is not named.
+s02-E3b,"6 × 2 = 12, with 5 left",6*2,12,G,The part that is left is not in the share.
+s02-E3c1,3 and 4,,,F,The share is less than 3.
+s02-E3c1,12 and 18,,,F,"Gives kilograms for all the groups, not for one share."
+s02-E3c2,No reason about the two numbers,,,F,The share is not compared with whole numbers.
+s02-X21a,14 ÷ 9 = 14/9,F(14;9),14/9,A,Turns the amount and the people around.
+s02-X21a,The 9 counts the people,,,E,Gives the people to the numerator.
+s02-X21b,3 4/31 kilograms,3+F(4;31),3 4/31,B,Uses the total as the denominator.
+s02-X21b,3 with 4 left over,,,G,The last 4 kilograms are not shared.
+s02-X21b,4 and 5,,,F,The share is less than 4.
+s02-X21c,3/21,F(3;21),3/21,C,Counts the parts of all the strips together.
+s02-X21c,Shares with different total amounts,,,D,Counts pieces and not amounts.
+s02-X21d,One example given as the reason,,,H,One number does not show every number.
+s02-X21d,10/a,,,A,Turns the sandwiches and the people around.
+s02-P15-1,300 cubes,60*5,300,,Multiplies by the layers again. No letter fits.
+s02-P15-2,12 sandwiches,48/4,12,,Shares only the first tray. No letter fits.
+s02-P16-1,7 + 5 × 3 = 22,7+5*3,22,,The sum has no grouping. No letter of this unit fits.
+s02-P17-1,They are the same.,,,,Compares the numbers and not the units. No letter of this unit fits.
+s02-P18-1,480 cubic units,30*16,480,,Multiplies the two volumes. No letter fits.
+s02-P18-2,5 fifths,3+2,5,,Adds the whole number and the numerator. No letter fits.
+s02-P19-1,One of them must be wrong.,,,,Does not see that both cuts fill one solid. No letter fits.
+s02-P21-1,10 cubic inches for the block,5+3+2,10,,Adds the three edges. No letter fits.
+s03-X32,1/3,F(1;3),1/3,I,"Names a part of the small part, not of the whole strip."
+s03-X32,1/10,F(1;7+3),1/10,B,Adds 7 and 3.
+s03-X33,1/13,F(1;4+9),1/13,B,Adds 4 and 9.
+s03-X33,1/4,F(1;4),1/4,I,"Names a part of one column, not of the whole square."
+s03-X33,1/9,F(1;9),1/9,I,"Names a part of one row, not of the whole square."
+s03-X34,6/18,6*F(1;18),6/18,C,Uses the side of a square as its area.
+s03-X34,1/15,F(1;6+9),1/15,B,Adds 6 and 9.
+s03-X35,3/7 meter,F(3;7),3/7,A,The parts are not cut again.
+s03-X35,3/11 meter,F(3;4+7),3/11,B,Adds 4 and 7.
+s03-X35,1/4 meter,F(1;4),1/4,I,"Takes a part of a meter, not of the strip."
+s03-X35,"A story that uses “1/4 meter” of a strip of 3/7 meter, or “3/7 meter” of a strip of 1/4 meter",,,I,"The second fraction is a part of a meter, not of the strip."
+s03-X36,5/8,F(5;8),5/8,A,The eighths are not cut again.
+s03-X36,5/11,F(5;3+8),5/11,B,Adds 3 and 8.
+s03-X37,30/8,30*F(1;8),30/8,C,Uses the side of a square as its area.
+s03-X37,15/12,F(3*5;8+4),15/12,B,Adds 8 and 4.
+s03-X38,28/21,F(4*7;9+12),28/21,B,Adds 9 and 12.
+s03-X38,28/12,F(4*7;12),28/12,A,Keeps only the second denominator.
+s03-X39,16/9,16*F(1;9),16/9,C,Uses the side of a small square as its area.
+s03-X39,Both fractions are called parts of the unit square,,,I,"The first fraction is a part of the rows, not of the whole square."
+s03-E1a,"5 is cut into 3 equal shares, and 7 are taken",,,E,Changes the places of the 3 and the 7.
+s03-E1a,"All five wholes together are labeled 1, and one small part is labeled 1/35",F(1;5*7),1/35,I,Counts all five wholes as one whole.
+s03-E1b1,35/3,F(7;3)*5,35/3,E,Uses 7/3 of 5.
+s03-E1b1,2 with 1 left over,,,E,The last part is not named. E is the letter for any other number.
+s03-E1b1,15/35,F(15;35),15/35,I,Counts all five wholes as one whole.
+s03-E1b2,"Seven shares, or shares of 5/3",,,E,Changes the places of the 3 and the 7.
+s03-E1b2,15 of 35 parts of the whole,,,I,Counts all five wholes as one whole.
+s03-E1c,Only 3/7 of a meter is used in all,,,I,"Takes a part of one meter, not of the 5 meters."
+s03-E1c,7/3 of the ribbon is used,,,E,Changes the places of the 3 and the 7.
+s03-E2a,The sevenths are not cut again,,,A,The cut into fifths is missing.
+s03-E2a,3/5 of the whole meter is marked,,,I,"Takes a part of the meter, not of the strip."
+s03-E2b1,12/7,F(3*4;7),12/7,A,Keeps only the second denominator.
+s03-E2b1,12/12,F(3*4;5+7),12/12,B,Adds 5 and 7.
+s03-E2b2,12,5+7,12,B,Adds 5 and 7.
+s03-E2b2,7,7,7,A,The sevenths are not cut again.
+s03-E2c,"3/5 of a meter is used, or 4/7 of a meter is used",,,I,"Takes a part of a meter, not of the strip."
+s03-E3a,"No side is labeled, or the side is labeled 1/36",,,C,Mixes up the side of a square and its area.
+s03-E3a,"The pieces are not squares, or they leave gaps",,,C,The area of one piece cannot be used.
+s03-E3b1,12,5+7,12,C,Adds the squares along two sides and does not count the squares that cover.
+s03-E3b2,1/6,F(1;6),1/6,C,Uses the side of a square as its area.
+s03-E3c1,35/6,35*F(1;6),35/6,C,Uses the side of a square as its area.
+s03-E3c1,35/12,F(5*7;6+6),35/12,B,Adds 6 and 6.
+s03-E3c2,Meters,,,D,Names a length and not an area.
+s03-E4a1,63/4,F(7;4)*9,63/4,E,Uses 7/4 of 9.
+s03-E4a1,36/63,F(36;63),36/63,I,Counts all nine meters as one whole.
+s03-E4a1,5 with 1 left over,,,E,The last part is not named. E is the letter for any other number.
+s03-E4a2,Seven shares divided into four,,,E,Changes the places of the 4 and the 7.
+s03-E4b,One example given as the reason,,,J,One set of numbers does not show every rope.
+s03-E4b,"a equal shares, and b are taken",,,E,Changes the places of a and b.
+s03-E5a,6/21,F(2*3;7+14),6/21,B,Adds 7 and 14.
+s03-E5a,6/14,F(2*3;14),6/14,A,Keeps only the second denominator.
+s03-E5a,12/14,12*F(1;14),12/14,C,"Uses the side of each square tile, 1/14, as its area."
+s03-E5b,Only one side of the square is cut,,,A,The cut for the first fraction is missing.
+s03-E5c,21 parts and 6 shaded,7+14,21,B,Adds 7 and 14.
+s03-E5c,14 parts and 6 shaded,14,14,A,The square is cut only one way.
+s03-E5c,12 tiles of 1/14,12*F(1;14),12/14,C,Uses the side of each square tile as its area.
+s03-X41a,48/5,F(8;5)*6,48/5,E,Uses 8/5 of 6.
+s03-X41b,6/7,F(3*2;7),6/7,A,The sevenths are not cut again.
+s03-X41b,6/14,F(3*2;7+7),6/14,B,Adds 7 and 7.
+s03-X41b,3/7 of a meter is used,,,I,"Takes a part of a meter, not of the strip."
+s03-X41c,1/5 for one square,F(1;5),1/5,C,Uses the side of a square as its area.
+s03-X41c,8/5,8*F(1;5),8/5,C,Uses the side of a square as its area.
+s03-X41c,Meters for the area,,,D,Names a length and not an area.
+s03-X41d,One example given as the reason,,,J,One length does not show every length.
+s03-X22,"6/11, or 6 ÷ 11",F(6;11),6/11,E,Turns the amount and the number of shares around.
+s03-X22,1/6,F(1;6),1/6,I,Treats the whole line as 1.
+s03-X23,9 × 5 = 45 meters,9*5,45,E,"Takes 9 groups of 5 meters, and not one of 9 equal shares."
+s03-X23,5/45 meter,F(5;45),5/45,I,Counts the parts of all five meters together.
+s03-X23,1/9 meter,F(1;9),1/9,I,"Takes one ninth of 1 meter, and not of 5 meters."
+s03-X24,"5 ÷ 3 for one share, or 8/3 × 5",8*F(5;3),40/3,E,Makes 3 shares and takes 8.
+s03-X24,15/40,F(15;40),15/40,I,Treats all five strips as one whole.
+s03-X25,One tile is 1/5 square unit,F(1;5),1/5,C,Uses the side of the tile as its area.
+s03-X25,"The area is 15/5, or 3",15*F(1;5),15/5,C,Counts 15 tiles as if each were 1/5 square unit.
+s03-X25,The area is 3/5 unit,F(3;5),3/5,D,Gives a length unit for an area.
+s03-X26,"42/7, or 6",42*F(1;7),6,C,Uses the side of the tile as its area.
+s03-X26,One tile is 1/7 square unit,F(1;7),1/7,C,Uses the side of the tile as its area.
+s03-X26,The area is 6/7 unit,F(6;7),6/7,D,Gives a length unit for an area.
+s03-X27,“It cannot be more than 3”,,,H,Takes every fraction to be less than 1.
+s03-X27,27/7 units,F(27;7),27/7,D,Gives a length unit for an area.
+s03-X28,23/8 for the side,F(23;8),23/8,F,Joins the digits of 2 3/8.
+s03-X28,6 + 3/8,6+F(3;8),6 3/8,G,Does not multiply the 3/8 by 3.
+s03-X28,57/8 units,F(57;8),57/8,D,Gives a length unit for an area.
+s03-X29,3 + 3/7 = 24/7,3+F(3;7),24/7,G,Multiplies only the first number in the braces.
+s03-X29,13/7 for the side,F(13;7),13/7,F,Joins the digits of 1 3/7.
+s03-X30,28/9 meters,F(28;9),28/9,D,Gives a length unit for an area.
+s03-X30,“It measures how long the garden is”,,,D,Says that the unit measures a length.
+s03-X30,9/4 × 7 = 63/4,F(9;4)*7,63/4,E,Turns the fraction around.
+s03-X31,"24/7, and then 120/7",F(24;7)|F(24;7)*5,24/7|120/7,F,Joins the digits of 2 4/7.
+s03-X31,90/7 units,F(90;7),90/7,D,Gives a length unit for an area.
+s03-X34,6/324 units,F(6;324),6/324,D,Gives a length unit for an area.
+s04-X42,5 ÷ 1/6 for A and 1/6 ÷ 5 for B,,,C,Turns the total and the divisor around.
+s04-X42,1/5 for A,F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole meter."
+s04-X42,5/6 for B,5*F(1;6),5/6,B,Multiplies 5 and 1/6.
+s04-X42,6 for B,1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X43,1/3,F(1;3),1/3,A,"Names the share as a part of the eighth, and not of the whole."
+s04-X43,3/8,3*F(1;8),3/8,B,Multiplies 3 and 1/8.
+s04-X43,24 for the quotient,3/F(1;8),24,C,Finds 3 ÷ 1/8.
+s04-X43,1/10,F(1;7+3),1/10,I,Counts 7 large parts and 3 small ones.
+s04-X44,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole meter."
+s04-X44,7/4,7*F(1;4),7/4,B,Multiplies 7 and 1/4.
+s04-X44,"28, or a story for 7 ÷ 1/4",7/F(1;4),28,C,Turns the total and the divisor around.
+s04-X44,1/10,F(1;3+7),1/10,I,Counts 3 large parts and 7 small ones.
+s04-X45,4/8,4*F(1;8),4/8,B,Multiplies 4 and 1/8.
+s04-X45,1/32,F(1;8)/4,1/32,C,Finds 1/8 ÷ 4.
+s04-X45,8,1/F(1;8),8,H,Counts the groups in one whole only.
+s04-X46,3/5,3*F(1;5),3/5,B,Multiplies 3 and 1/5.
+s04-X46,"1/15, or a story for 1/5 ÷ 3",F(1;5)/3,1/15,C,Turns the total and the divisor around.
+s04-X46,5,1/F(1;5),5,H,Counts the groups in one whole only.
+s04-X47,1/7 for (a),F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
+s04-X47,7/6 for (a) or (b),7*F(1;6),7/6,B,Multiplies 7 and 1/6.
+s04-X47,"42 for (a), or a story where 7 people share 1/6 meter for (b)",7/F(1;6),42,C,Turns the total and the divisor around.
+s04-X47,6 for (b),1/F(1;6),6,H,Counts the pieces in one meter only.
+s04-X47,1/12 for (a),F(1;5+7),1/12,I,Counts 5 large parts and 7 small ones.
+s04-X48,“less than 1” for (a),,,F,"Says that division makes a number smaller. If the quotient is 1/40, it is C."
+s04-X48,8/5 for (a),8*F(1;5),8/5,B,Multiplies 8 and 1/5.
+s04-X48,5/8 for (b),5*F(1;8),5/8,B,Multiplies 5 and 1/8.
+s04-X48,1/40 for (a) and 40 for (b),F(1;5)/8|5/F(1;8),1/40|40,C,Turns the total and the divisor around.
+s04-X48,1/5 for (b),F(1;5),1/5,A,"Names the share as one of 5, and forgets the whole."
+s04-X48,5 for (a),1/F(1;5),5,H,Counts the groups in one whole only.
+s04-X48,1/12 for (b),F(1;7+5),1/12,I,Counts 7 large parts and 5 small ones.
+s04-X49,31/3 for 3 1/3,F(31;3),31/3,D,Joins the 3 and the 1.
+s04-X49,30/8,F(3*10;8),30/8,E,Keeps only the first denominator.
+s04-X49,30/3,F(3*10;3),30/3,E,Keeps only the second denominator.
+s04-X50,20/8 for story A,F(4*5;8),20/8,E,Keeps only one denominator.
+s04-X50,20/7 for story A,F(4*5;7),20/7,E,Keeps only one denominator.
+s04-X50,6/10 for story B,6*F(1;10),6/10,B,Multiplies 6 and 1/10.
+s04-X50,1/60 for story B,F(1;10)/6,1/60,C,Turns the total and the divisor around.
+s04-X50,10 for story B,1/F(1;10),10,H,Counts the tiles in one meter only.
+s04-X51,14/3 for (a),F(7*2;3),14/3,E,Keeps only one denominator.
+s04-X51,14/8 for (a),F(7*2;8),14/8,E,Keeps only one denominator.
+s04-X51,1/3 is kept for (b),F(1;3),1/3,A,"Names the share as one of 3, and forgets the whole liter."
+s04-X51,3/13 for (b),F(1;13)*3,3/13,B,Multiplies 1/13 and 3.
+s04-X51,39 for (b),3/F(1;13),39,C,Turns the total and the divisor around.
+s04-X51,1/15 for (b),F(1;12+3),1/15,I,Counts 12 large parts and 3 small ones.
+s04-X52,7 × 1/8 for (a),7*F(1;8),7/8,G,Picks the largest denominator.
+s04-X52,2 × 1/8 for (a),2*F(1;8),2/8,G,Picks the largest denominator.
+s04-X52,8/7 for (b),8*F(1;7),8/7,B,Multiplies 8 and 1/7.
+s04-X52,7/8 for (b),7*F(1;8),7/8,B,Multiplies 7 and 1/8.
+s04-X52,1/56 for (b),F(1;7)/8,1/56,C,Turns the total and the divisor around.
+s04-E1a1,"Only the ink is drawn, in 4 parts, and the whole liter is missing",,,A,"Names the share as one of 4, and forgets the whole liter."
+s04-E1a1,"4 liters are drawn, each cut into 9",,,C,Turns the total and the divisor around.
+s04-E1a1,8 large parts and 4 small ones are counted as 12,8+4,12,I,Counts pieces that are not equal.
+s04-E1a2,1/4,F(1;4),1/4,A,"Names the share as one of 4, and forgets the whole liter."
+s04-E1a2,"4/9, or 4 × 1/9",4*F(1;9),4/9,B,Multiplies 4 and 1/9.
+s04-E1a2,"36, or 4 ÷ 1/9",4/F(1;9),36,C,Turns the total and the divisor around.
+s04-E1a2,1/12,F(1;8+4),1/12,I,Counts 8 large parts and 4 small ones.
+s04-E1b1,"Only one meter is drawn, with 7 leads",1/F(1;7),7,H,Counts the leads in one meter only.
+s04-E1b1,One seventh of a meter is cut into 5,,,C,Turns the total and the divisor around.
+s04-E1b2,"5/7, or 5 × 1/7",5*F(1;7),5/7,B,Multiplies 5 and 1/7.
+s04-E1b2,"1/35, or 1/7 ÷ 5",F(1;7)/5,1/35,C,Turns the total and the divisor around.
+s04-E1b2,7,1/F(1;7),7,H,Counts the leads in one meter only.
+s04-E2a2,15/9,F(3*5;9),15/9,E,Keeps only one denominator.
+s04-E2a2,15/4,F(3*5;4),15/4,E,Keeps only one denominator.
+s04-E2b2,22/3 for 2 2/3,F(22;3),22/3,D,Joins the 2 and the 2.
+s04-E2b2,11/2 for 1 1/2,F(11;2),11/2,D,Joins the 1 and the 1.
+s04-E2b2,24/2,F(3*8;2),24/2,E,Keeps only one denominator.
+s04-E2b2,24/3,F(3*8;3),24/3,E,Keeps only one denominator.
+s04-E3a,A story for 2 ÷ 1/11,,,C,Turns the total and the divisor around.
+s04-E3b,"Only the 1/11 is drawn, in 2 parts, and the whole meter is missing",,,A,"Names the share as one of 2, and forgets the whole meter."
+s04-E3b,Ten large parts and 2 small ones are counted as 12,10+2,12,I,Counts pieces that are not equal.
+s04-E3b,"2 meters are drawn, each cut into 11",,,C,Turns the total and the divisor around.
+s04-E3c,1/2,F(1;2),1/2,A,"Names the share as one of 2, and forgets the whole meter."
+s04-E3c,2/11,2*F(1;11),2/11,B,Multiplies 2 and 1/11.
+s04-E3c,22,2/F(1;11),22,C,Turns the total and the divisor around.
+s04-E3c,1/12,F(1;10+2),1/12,I,Counts 10 large parts and 2 small ones.
+s04-E3d,"It counts pieces or people, and the story and quotient in 3(a) and 3(c) do not",,,C,Turns the total and the divisor around.
+s04-E4a,A story for 1/9 ÷ 2,,,C,Turns the total and the divisor around.
+s04-E4b,"Only one meter is drawn, with 9 pieces",1/F(1;9),9,H,Counts the pieces in one meter only.
+s04-E4b,One ninth of a meter is cut into 2,,,C,Turns the total and the divisor around.
+s04-E4c,2/9,2*F(1;9),2/9,B,Multiplies 2 and 1/9.
+s04-E4c,1/18,F(1;9)/2,1/18,C,Turns the total and the divisor around.
+s04-E4c,9,1/F(1;9),9,H,Counts the pieces in one meter only.
+s04-E4d,"It measures one share, and the story and quotient in 4(a) and 4(c) do not",,,C,Turns the total and the divisor around.
+s04-E4d,"It is a part of the 2 meters, and the story and quotient in 4(a) and 4(c) do not say so",,,B,Reads the quotient as a fraction of the total.
+s04-X54a,1/7,F(1;7),1/7,A,"Names the share as one of 7, and forgets the whole liter."
+s04-X54a,"70, or 7 ÷ 1/10",7/F(1;10),70,C,Turns the total and the divisor around.
+s04-X54a,1/16,F(1;9+7),1/16,I,Counts 9 large parts and 7 small ones.
+s04-X54a,7/10,7*F(1;10),7/10,B,Multiplies 7 and 1/10.
+s04-X54b,9/6,9*F(1;6),9/6,B,Multiplies 9 and 1/6.
+s04-X54b,6,1/F(1;6),6,H,Counts the ties in one meter only.
+s04-X54b,1/54,F(1;6)/9,1/54,C,Turns the total and the divisor around.
+s04-X54b,“It must be less than 9”,,,F,Says that division makes a number smaller.
+s04-X54b,"“Fewer, because 1/12 is larger”",,,G,Takes a larger denominator for a larger part.
+s04-X54c,23/5 for 2 3/5,F(23;5),23/5,D,Joins the 2 and the 3.
+s04-X54c,39/5,F(3*13;5),39/5,E,Keeps only one denominator.
+s04-X54c,39/7,F(3*13;7),39/7,E,Keeps only one denominator.
+s04-X54d,14/10,F(2*7;10),14/10,E,Keeps only one denominator.
+s04-X54d,14/9,F(2*7;9),14/9,E,Keeps only one denominator.
+s05-X57,"800 for the estimate, also written as 200 × 40 = 800",200*4,800,A,Counts the tens digit as ones: 200 × 4.
+s05-X57,"600 for the estimate, also written as 200 × 30 = 600",200*3,600,A,Counts the tens digit as ones: 200 × 3.
+s05-X57,“Yes”,217*6+217*3,1953,A,"Accepts 1,302 + 651, where the 3 counts as 3 ones."
+s05-X57,"3, or 3 ones",,,A,Reads the tens digit as ones.
+s05-X58,4 and 2 in place of 40 and 2,263*4+263*2,1578,A,"Reads the tens digit as ones. The total is then 1,578, which earns its own mark."
+s05-X58,"A side piece left off, such as the 3",,,C,Leaves out the parts that the 3 makes.
+s05-X58,"A part that is empty, or not drawn although both of its side numbers are there",,,C,Leaves out one part of the rectangle.
+s05-X58,"11,040, when 3 × 2 is shown in the drawing",263*42-3*2,11040,C,Leaves out 3 × 2 when adding.
+s05-X58,"10,046",263*42-1000,10046,B,Loses the new thousand when adding.
+s05-X59,408 for the ones row,400+8,408,C,Leaves out 100.
+s05-X59,500 for the ones row,400+100,500,C,Leaves out 8.
+s05-X59,108 for the ones row,100+8,108,C,Leaves out 400.
+s05-X59,"254 × 3 = 762, or 254 × 30 = 762",254*3,762,A,Counts the tens digit as ones.
+s05-X59,"254 × 3 = 7,620",,,A,Names the tens digit as 3 and not as 30.
+s05-X59,"6,620 for the tens row",254*30-1000,6620,B,Loses the new thousand.
+s05-X59,"7,500 for the tens row",6000+1500,7500,C,Leaves out 120.
+s05-X59,"6,120 for the tens row",6000+120,6120,C,"Leaves out 1,500."
+s05-X59,"A number that is in no row, beside two right rows",,,C,One part has not been matched to a row.
+sC-E55a,24,8*3,24,D,Only one layer.
+sC-E55a,18,3*6,18,D,Two edges only.
+sC-E55a,48,8*6,48,D,Two edges only.
+sC-E55a,29,8*3+5,29,C,The cubes that show.
+sC-E55a,17,8+3+6,17,J,All the edges added.
+sC-E55a,26,8+3*6,26,J,Adds an edge that should multiply.
+sC-E55a,30,8*3+6,30,J,Adds an edge that should multiply.
+sC-E55a,66,(8+3)*6,66,J,Adds an edge that should multiply.
+sC-E55b,Square units,,,A,Names what covers a face.
+sC-E55c,"S, and then T",,,D,Names the wrong layer.
+sC-E55c,R in either place,9*3,27,D,One layer only.
+sC-E55d,11 × 3 = 33,11*3,33,D,The 4 is left out.
+sC-E55d,44,11*4,44,D,The base area only.
+sC-E55d,12,4*3,12,D,Two edges only.
+sC-E55d,18,11+4+3,18,J,All the edges added.
+sC-E55d,45,(11+4)*3,45,J,Adds an edge that should multiply.
+sC-E55d,47,11*4+3,47,J,Adds an edge that should multiply.
+sC-E55e,33,11*3,33,D,Two edges only.
+sC-E55e,44,11*4,44,D,Two edges only.
+sC-E55e,12,4*3,12,D,Two edges only.
+sC-E55e,18,11+4+3,18,J,All the edges added.
+sC-E55e,45,(11+4)*3,45,J,Adds an edge that should multiply.
+sC-E55e,47,11*4+3,47,J,Adds an edge that should multiply.
+sC-E55f,W for (a),,,F,Another part is found first.
+sC-E55f,V for (b),,,F,Another part is found first.
+sC-E55f,Z for (c),,,F,The 7 joins the 4 first.
+sC-E55j,18 + 13 × 5,18+13*5,83,F,The group is left out.
+sC-E55j,5 × 18 + 13,5*18+13,103,F,The group is left out.
+sC-E55j,18 + (13 × 5),18+(13*5),83,F,The group is in the wrong place.
+sC-E55j,18 + 13 + 5,18+13+5,36,G,Adds the 5.
+sC-E55k,“6 more” again,2570+384+6,2960,H,Reads times as more.
+sC-E55k,"Another number more that is not 14,770",,,H,Reads times as more.
+sC-E55l,E,,,K,The meters and the people are traded.
+sC-E55l,Y,,,L,Only one meter is shared.
+sC-E55m,13 ÷ 4 with Card Q or Y,13/4,13/4,K,The people come first.
+sC-E55m,13 ÷ 1 with Card Y,13/1,13,K,The people come first.
+sC-E55m,4 ÷ 13 = 4/52,4/52,4/52,L,All the parts of four strips are counted.
+sC-E55m,4 ÷ 13 = 3 1/4,13/4,13/4,K,The answer belongs to 13 ÷ 4.
+sC-E55m,1 ÷ 13 with Card Q or E,1/13,1/13,L,Only one meter is shared.
+sC-E55m,"3 alone, with Card E",,,N,The last meter is not shared.
+sC-E55n,6 3/45,6+F(3;45),273/45,B,The total is the denominator.
+sC-E55n,"6 alone, or 6 R3",6,6,N,The last 3 are not shared.
+sC-E55n,7/45,7/45,7/45,K,The boxes come first.
+sC-E55o,42 3/7,7*6+F(3;7),297/7,P,The fraction is not multiplied.
+sC-E55o,7 × 6 3/45 = 45,,,B,Forced to fit.
+sC-E55o,7 × 6 + 3 = 45 beside 6 3/45,,,B,The check does not use 3/45.
+sC-E55o,45 × 7/45 = 7,45*F(7;45),7,K,It does not multiply by the 7 boxes.
+sC-E55p,56 and 64,,,M,These are the multiples.
+sC-E55p,8 and 59,,,M,These are the people and the meters.
+sC-E55p,6 and 7,,,M,The share is more than 7.
+sC-E55q,"The floor, the base or one layer",8*2,16,D,Only one layer.
+sC-E55q,The edges added,8+2+2,12,J,Adds the edges.
+sC-E55r,9/32 kept,9/32,9/32,K,The pens come first.
+sC-E55r,3 5/32,3+F(5;32),101/32,B,The total is the denominator.
+sC-E55r,3 alone,3,3,N,The last 5 are not shared.
+sC-E55r,12/9,(8+2+2)/9,12/9,J,The edges are added.
+sC-E55r,16/9,(8*2)/9,16/9,D,One edge is left out.
+sC-E55r,4/9,(2*2)/9,4/9,D,One edge is left out.
+sC-X56a,42,7*6,42,D,Two edges only.
+sC-X56a,28,7*4,28,D,Two edges only.
+sC-X56a,24,6*4,24,D,Two edges only.
+sC-X56a,17,7+6+4,17,J,All the edges added.
+sC-X56a,46,7*6+4,46,J,Adds an edge that should multiply.
+sC-X56a,52,(7+6)*4,52,J,Adds an edge that should multiply.
+sC-X56a,Square units,,,A,Names what covers a face.
+sC-X56a,“The cubes I see” for (b),,,C,Counts what shows.
+sC-X56b,111,15+12*8,111,F,The group is left out.
+sC-X56b,132,8*15+12,132,F,The group is left out.
+sC-X56b,35,15+12+8,35,G,Adds the 8.
+sC-X56b,8 more,15+12+8,35,H,Reads times as more.
+sC-X56c,11/7,11/7,11/7,K,The people come first.
+sC-X56c,7 ÷ 11 = 7/77,7/77,7/77,L,All the parts of seven strips are counted.
+sC-X56c,1 ÷ 11,1/11,1/11,L,Only one meter is shared.
+sC-X56d,22,11*2,22,D,Two edges only.
+sC-X56d,4,2*2,4,D,Two edges only.
+sC-X56d,15,11+2+2,15,J,All the edges added.
+sC-X56d,24,11*2+2,24,J,Adds an edge that should multiply.
+sC-X56d,26,(11+2)*2,26,J,Adds an edge that should multiply.
+sC-X56d,6 2/44,6+F(2;44),266/44,B,The total is the denominator.
+sC-X56d,"6 alone, or 6 R2",6,6,N,The last 2 are not shared.
+sC-X56d,7/44,7/44,7/44,K,The students come first.
+sC-X56d,42 and 49,,,M,These are the multiples.
+sC-E55g,(a) 57,4*16-7,57,F,The group is not used.
+sC-E55g,(a) 13,4+(16-7),13,G,From 4 + 9.
+sC-E55g,(b) 36,4*(16-7),36,F,Another group first.
+sC-E55g,(b) 13,4+16-7,13,G,From 4 + 16 − 7.
+sC-E55g,(c) 44,16+7*4,44,F,Only one number in the group is multiplied.
+sC-E55g,(c) 71,16*4+7,71,F,Only one number in the group is multiplied.
+sC-E55g,(c) 27,16+7+4,27,G,All added.
+s05-X60,"1,086",279*4-30,1086,B,Loses the 3 new tens from 36 ones.
+s05-X60,816,279*4-300,816,B,Loses the 3 new hundreds from 31 tens.
+s05-X60,886,6+80+800,886,B,Loses the new tens and the new hundreds.
+s05-X61,624 for the tens row,312*2,624,A,Counts the tens digit as ones.
+s05-X61,"1,560 for the total",936+624,1560,A,"Adds 936 and 624, so the tens digit counts as ones."
+s05-X61,"6,176 for the total",312*23-1000,6176,B,Loses the new thousand when adding.
+s05-X61,"Only one row, such as 936 alone",312*3,936,C,Leaves out the row for the other digit.
+s05-X61,"“× 2” for the second row, beside 6,240",,,A,Names the tens digit as ones.
+s05-X62,"2,348 for the second row",587*4,2348,A,Counts the tens digit as ones.
+s05-X62,"5,870 for the total",3522+2348,5870,A,"Adds 3,522 and 2,348, so the tens digit counts as ones."
+s05-X62,"3,482 for the first row",587*6-40,3482,B,Loses the 4 new tens from 42 ones.
+s05-X62,"3,022 for the first row",587*6-500,3022,B,Loses the 5 new hundreds from 52 tens.
+s05-X62,"3,082 for the first row",2+80+3000,3082,B,Loses the new tens and the new hundreds.
+s05-X62,"26,002 for the total",587*46-1000,26002,B,Loses the new thousand when adding.
+s05-X62,"26,902 for the total",587*46-100,26902,B,Loses the new hundred when adding.
+s05-X62,Only one row,,,C,Leaves out the row for the other digit.
+s05-X62,"“4”, or “4, and add a zero”, beside 23,480",,,A,Names the tens digit as ones.
+s05-X63,"4,530 for the second row",906*5,4530,A,Counts the tens digit as ones.
+s05-X63,480 for the second row,96*5,480,A,"Counts the tens digit as ones, and reads 906 as 96."
+s05-X63,"10,872 for the total",6342+4530,10872,A,"Adds 6,342 and 4,530."
+s05-X63,"1,152 for the total",672+480,1152,A,Adds 672 and 480.
+s05-X63,672 for the first row,96*7,672,G,Reads 906 as 96.
+s05-X63,"4,800 for the second row",96*50,4800,G,Reads 906 as 96.
+s05-X63,"5,472 for the total",96*57,5472,G,Finds 96 × 57.
+s05-X63,"6,302 for the first row",906*7-40,6302,B,Loses the 4 new tens from 42 ones.
+s05-X63,"45,000 for the second row",906*50-300,45000,B,Loses the 3 new hundreds from 30 tens.
+s05-X63,"41,642 for the total",906*57-10000,41642,B,Loses the new ten thousand when adding.
+s05-X63,Only one row,,,C,Leaves out the row for the other digit.
+s05-X63,"“5 × 6 is 30”, beside 45,300",,,A,Names the tens digit as ones.
+s05-X64,"9,662",1386*7-40,9662,B,Loses the 4 new tens from 42 ones.
+s05-X64,"9,102",1386*7-600,9102,B,Loses the 6 new hundreds from 60 tens.
+s05-X64,"7,702",1386*7-2000,7702,B,Loses the 2 new thousands from 27 hundreds.
+s05-X64,"3,424 for the total",2140+1284,3424,A,Keeps the printed mistake.
+s05-X64,"1,284 for the second row, with any total but 14,980",428*3,1284,A,Counts the tens digit as ones.
+s05-X64,"12,640 for the second row",428*30-200,12640,B,Loses the 2 new hundreds from 24 tens.
+s05-X64,“3” for the second row,,,A,Names the tens digit as ones.
+s05-X65,"1,200 for the estimate",400*3,1200,A,Counts the tens digit as ones: 400 × 3.
+s05-X65,"1,350 for the estimate",450*3,1350,A,Counts the tens digit as ones: 450 × 3.
+s05-X65,An estimate that uses 3 or 4 in place of 30 or 40,,,A,Counts the tens digit as ones.
+s05-X65,"1,326 for the second row",442*3,1326,A,Counts the tens digit as ones.
+s05-X65,"3,094 for the total",1768+1326,3094,A,"Adds 1,768 and 1,326."
+s05-X65,"1,668 for the first row",442*4-100,1668,B,Loses the new hundred from 16 tens.
+s05-X65,"14,028 for the total",442*34-1000,14028,B,Loses the new thousand when adding.
+s05-X65,"14,928 for the total",442*34-100,14928,B,Loses the new hundred and does not make the new thousand.
+s05-X65,Only one row,,,C,Leaves out the row for the other digit.
+s05-X65,"12,000 as the exact volume",400*30,12000,D,Gives the estimate as the exact answer.
+s05-X66,"20 × 10 = 2,000 for the estimate",,,G,The number of groups is ten times too small.
+s05-X66,20 × 13 = 260 for the estimate,20*13,260,G,The number of groups is ten times too small.
+s05-X66,"22 × 10 = 2,200 for a step",,,G,The number of groups is ten times too small for the amount.
+s05-X66,22 × 20 = 44 for a step,22*2,44,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X66,"22 × 200 = 4,400 for a step",22*200,4400,F,Takes away more than there is.
+s05-X66,606 for the number of groups,100+506,606,E,Adds 100 groups and 506 people.
+s05-X66,"The estimate as the exact number, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X67,508 for Record A,60+448,508,E,Adds 60 groups and an amount of 448.
+s05-X67,"32 × 15 = 480 after 1,920",32*15,480,F,Takes away more than the 448 that are left.
+s05-X67,32 × 60 = 192,32*6,192,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X67,198 for Record B,70+128,198,E,Adds 70 groups and an amount of 128.
+s05-X67,"32 × 5 = 160 after 2,240",32*5,160,F,Takes away more than the 128 that are left.
+s05-X67,32 × 70 = 224,32*7,224,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X68,"2,240 subtracted from 2,184",28*80,2240,F,Takes away more than there is.
+s05-X68,196 for 70 groups,28*7,196,A,"Counts the tens digit as ones, so the product is ten times too small."
+s05-X68,294 for the quotient,70+224,294,E,Adds 70 groups and an amount of 224.
+s05-X69,30 × 100 = 300 for the estimate,,,A,The product is ten times too small for its factors.
+s05-X69,30 × 10 = 300 for the estimate,30*10,300,G,The number of groups is ten times too small.
+s05-X69,"4,080 taken away for 120 groups",34*120,4080,F,Takes away more than there is.
+s05-X69,576 for the quotient,100+476,576,E,Adds 100 groups and an amount of 476.
+s05-X69,"The estimate as the exact quotient, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X70,15 for the quotient,,,G,"Writes 1 and 5 side by side, and leaves out the empty tens place."
+s05-X70,305 for the quotient,100+205,305,E,Adds 100 groups and an amount of 205.
+s05-X70,"41 × 110 = 4,510 taken away",41*110,4510,F,Takes away more than there is.
+s05-X71,"101,866, or 3,286 × 31",3286*31,101866,I,Multiplies the area by the width.
+s05-X71,16 for the length,,,G,Leaves out the empty tens place.
+s05-X71,286 for the length,100+186,286,E,Adds 100 and the 186 square meters that are left.
+s05-X71,"31 × 110 = 3,410 taken away",31*110,3410,F,Takes away more than there is.
+s05-X71,"2,376 × 54 = h",,,I,Multiplies the volume by the area of the base.
+s05-X72,63 liters,58+5,63,H,Adds the 5 liters that are left as whole liters for every station.
+s05-X72,"58, or 58 with 5 left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X72,5 whole liters for each station from the liters left,,,H,Gives every station all the liters that are left.
+s05-X72,"No fraction, because the 5 liters are left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X72,295 liters,50+245,295,E,Adds 50 liters for each station and 245 liters that are left.
+s05-X72,"1,745 × 30 = 52,350",1745*30,52350,I,Multiplies the total by the number of stations.
+s05-X72,"30 × 60 = 1,800 taken away",30*60,1800,F,Takes away more than there is.
+s05-X73,25 for the mixed number,18+7,25,H,Adds the 7 fourteenths as 7 wholes.
+s05-X73,"18, or 18 with 7 left over",,,H,Leaves the 7 fourteenths out of the number.
+s05-X73,129 for the mixed number,10+119,129,E,Adds 10 and the 119 that are left.
+s05-X73,14 × 20 = 280 taken away,14*20,280,F,Takes away more than there is.
+s05-X74,"600 × 3 = 1,800 for the estimate",600*3,1800,A,Counts the tens digit as ones.
+s05-X74,"600 × 30 = 1,800 for the estimate",,,A,The product is ten times too small for its factors.
+s05-X74,"6,120 for the exact volume",4896+1224,6120,A,Counts the 2 in 28 as 2 ones.
+s05-X74,"17,126 for the exact volume",17136-10,17126,B,Loses a new ten.
+s05-X74,"17,036 for the exact volume",17136-100,17036,B,Loses a new hundred.
+s05-X74,"16,136 for the exact volume",17136-1000,16136,B,Loses a new thousand.
+s05-X74,"4,896 for the exact volume",612*8,4896,C,Writes only the ones row.
+s05-X74,"12,240 for the exact volume",612*20,12240,C,Writes only the tens row.
+s05-X74,"The estimate as the exact volume, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X74,"155,232 cartons",5544*28,155232,I,Multiplies the total by the volume of one carton.
+s05-X74,"200 cartons, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X74,"2,844 cartons",100+2744,2844,E,"Adds 100 cartons and 2,744 cubic inches."
+s05-X74,"28 × 200 = 5,600 taken away",28*200,5600,F,Takes away more than there is.
+s05-E1a,"2,934",2282+652,2934,A,Counts the tens digit as ones.
+s05-E1a,"8,702",8802-100,8702,B,Loses a new unit.
+s05-E1a,"8,762",8802-40,8762,B,Loses a new unit.
+s05-E1a,"2,282",326*7,2282,C,Leaves out a part.
+s05-E1a,"6,520",326*20,6520,C,Leaves out a part.
+s05-E1a,"9,000, from 300 × 30",300*30,9000,D,Gives the estimate as the exact answer.
+s05-E1a,353,326+27,353,,No letter. Adds the sides.
+s05-E1a,706,2*(326+27),706,,No letter. Adds all four sides.
+s05-E1b,meters,,,,No letter. A unit of length.
+s05-E1b,square feet,,,,No letter. Another unit.
+s05-E1b,"squares, with no size",,,,No letter. The size of a square is missing.
+s05-E1c,"79,968, or 2,856 × 28",2856*28,79968,I,Multiplies the total by the known number.
+s05-E1c,"12, or 28 × 12 = 2,856",,,G,Leaves out the empty tens place.
+s05-E1c,156,100+56,156,E,Adds 100 and the 56 that are left.
+s05-E1c,"103, from 28 × 103 = 2,884",28*103,2884,F,Takes away more than there is.
+s05-E1c,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-E1c,"102, with no equation",,,,No letter. The equation is missing.
+s05-E1c,"28 × 100 = 2,800, and no equation with 102",28*100,2800,,No letter. An equation only for a step.
+s05-E1d,square meters,,,,No letter. The unit of the area.
+s05-E1e,"2,856 on a side, with 28 on the other",,,I,Puts the area beside the rectangle.
+s05-E1e,"28 and 102 on the sides, and no area",,,,No letter. The area has no number.
+s05-E1e,A question mark for the length,,,,No letter. The length has no number.
+s05-E2a,"12,216, not moved, with no total or any other total",4072*3,12216,A,Counts the tens digit as ones.
+s05-E2a,"3,776, from 472 × 38",472*8,3776,G,"Leaves out the 0 in 4,072."
+s05-E2a,"14,160, from 472 × 38",472*30,14160,G,"Leaves out the 0 in 4,072."
+s05-E2a,"32,566",32576-10,32566,B,Loses a new unit.
+s05-E2a,"32,076",32576-500,32076,B,Loses a new unit.
+s05-E2a,"120,160",122160-2000,120160,B,Loses a new unit.
+s05-E2a,Only one row,,,C,Leaves out a part.
+s05-E2a,"154,736, with no rows",4072*38,154736,,No letter. The rows are missing.
+s05-E2a,A list of all the partial products,,,,No letter. The sheet names the method.
+s05-E2b,"44,792, with no rows",32576+12216,44792,A,Counts the tens digit as ones.
+s05-E2b,"17,936, with no rows",472*38,17936,G,"Leaves out the 0 in 4,072."
+s05-E2b,"154,636",154736-100,154636,B,Loses a new unit.
+s05-E2c,"2,732, not moved, with no total or any other total",683*4,2732,A,Counts the tens digit as ones.
+s05-E2c,"4,761",4781-20,4761,B,Loses a new unit.
+s05-E2c,"4,281",4781-500,4281,B,Loses a new unit.
+s05-E2c,"27,220",27320-100,27220,B,Loses a new unit.
+s05-E2c,"24,320",27320-3000,24320,B,Loses a new unit.
+s05-E2c,Only one row,,,C,Leaves out a part.
+s05-E2c,"32,101, with no rows",683*47,32101,,No letter. The rows are missing.
+s05-E2c,A list of all the partial products,,,,No letter. The sheet names the method.
+s05-E2d,"7,513, with no rows",4781+2732,7513,A,Counts the tens digit as ones.
+s05-E2d,"32,001",32101-100,32001,B,Loses a new unit.
+s05-E2d,"31,101",32101-1000,31101,B,Loses a new unit.
+s05-E2d,"22,101",32101-10000,22101,B,Loses a new unit.
+s05-E3a,"4,736 × 32",4736*32,151552,I,Multiplies the total by the known number.
+s05-E3a,32 × 40 = 128,,,A,The product is ten times too small for its factors.
+s05-E3a,"10 groups for 3,200",,,G,The number of groups is ten times too small.
+s05-E3a,"4,800 for 150 groups",32*150,4800,F,Takes away more than there is.
+s05-E3a,256 groups for 256,,,E,Uses an amount as its own number of groups.
+s05-E3a,"Long division that shows only digits, or 1 group for 32",,,,No letter. The amounts are not the true ones.
+s05-E3a,"148, with no steps",,,,No letter. The steps are missing.
+s05-E3b,"151,552, or 4,736 × 32",4736*32,151552,I,Multiplies the total by the known number.
+s05-E3b,"13, when it is not the true sum of the student’s own groups",1+4+8,13,G,"Adds the digits 1, 4 and 8."
+s05-E3b,"1,636",100+1536,1636,E,"Adds 100 groups and the 1,536 that are left."
+s05-E3b,"150, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-E3b,"140, with 256 left",4736-32*140,256,,No letter. Full groups are still left.
+s05-E3b,"100 + 40 + 8, with no sum",,,,No letter. The quotient is one number.
+s05-E3c,"4,736 × 32 = 148",,,I,Multiplies the total by the known number.
+s05-E3c,"32 ÷ 4,736 = 148",,,,No letter. The total and the divisor have traded places.
+s05-E3c,"32 × 148, with no equal sign",,,,No letter. It is not an equation.
+s05-E3d,"3,200 on a side, with 100 inside",,,,No letter. The groups and the amount have traded places.
+s05-E3d,"One piece of 32 by 148, after three steps",,,,No letter. A step has no part.
+s05-E3d,"One 4,736 across several parts",,,,No letter. Each part needs its area.
+s05-E4a,"1,578, not moved, even with the total 17,884",526*3,1578,A,Counts the tens digit as ones.
+s05-E4a,"15,680",15780-100,15680,B,Loses a new unit.
+s05-E4a,"Only 2,104 written again",,,C,Leaves out a part.
+s05-E4a,"2,104 changed to a wrong number",,,,No letter. A wrong fact in a row.
+s05-E4a,"17,884, with no rows",526*34,17884,,No letter. The rows are missing.
+s05-E4b,"3,682",2104+1578,3682,A,Keeps the printed total.
+s05-E4b,"2,104 as the total",526*4,2104,C,Leaves out a part.
+s05-E4b,"15,780 as the total",526*30,15780,C,Leaves out a part.
+s05-E4c,the ones row,,,,No letter. It does not give the multiplication.
+s05-E4c,"4 × 6, 4 × 2 and 4 × 5",,,,No letter. Digits only.
+s05-E4d,526 × 3,526*3,1578,A,Keeps the printed mistake.
+s05-E4d,"× 3, or 3 ones",,,A,Counts the 3 in 34 as 3 ones.
+s05-E4d,the tens row,,,,No letter. It does not give the multiplication.
+s05-E4d,add a zero,,,,No letter. It does not give the multiplication.
+s05-X75,"343,000, from 9,800 × 35",9800*35,343000,I,Multiplies the total by the known number.
+s05-X75,"2,200, from 1,375 + 825",1375+825,2200,A,Counts the tens digit as ones.
+s05-X75,28 for the length,,,G,Leaves out the last 0.
+s05-X75,"9,605",9625-20,9605,B,Loses a new unit.
+s05-X75,"9,525",9625-100,9525,B,Loses a new unit.
+s05-X75,"9,325",9625-300,9325,B,Loses a new unit.
+s05-X75,"1,375",275*5,1375,C,Leaves out a part.
+s05-X75,"8,250",275*30,8250,C,Leaves out a part.
+s05-X75,"3,000, from 200 + 2,800",200+2800,3000,E,"Adds 200 groups and the 2,800 that are left."
+s05-X75,"300, from 35 × 300 = 10,500",35*300,10500,F,Takes away more than there is.
+s05-X75,"12,000, with no exact number",300*40,12000,D,Gives the estimate as the exact answer.
+s05-X75,310,275+35,310,,No letter. Adds the sides.
+s05-X75,“No” alone,,,,No letter. Nothing is compared.
+s05-X75,"“Yes” beside 9,800 > 9,625",,,,No letter. The answer does not follow.
+s05-X75,"“No, it is too big,” with no number found",,,,No letter. The slip has no number to compare.
+s05-X75,"“No” beside 9,625 or 280, with no story number and no word that compares",,,,No letter. Nothing is compared.
+s05-X75,"“No, 9,625 is more than 275”",,,,No letter. Sets an area beside a length.
+s05-X76,"40 × 8,000 = 320,000 for the estimate",40*8000,320000,I,Multiplies the total by the known number.
+s05-X76,40 × 20 = 800 for the estimate,40*20,800,G,The number of carts is ten times too small.
+s05-X76,40 × 200 = 800 for the estimate,,,A,The product is ten times too small for its factors.
+s05-X76,An estimate with no equation,,,,No letter. The question asks for an equation.
+s05-X76,"36 × 220 = 7,920 for the estimate",36*220,7920,,No letter. It is the exact equation.
+s05-X76,"30 × 200 = 6,000 for the estimate",30*200,6000,,No letter. It is too far away.
+s05-X76,"285,120, or 7,920 × 36",7920*36,285120,I,Multiplies the total by the known number.
+s05-X76,22 carts,,,G,Leaves out the last 0.
+s05-X76,920 carts,200+720,920,E,Adds 200 carts and 720 cubic feet.
+s05-X76,"230 carts, from 8,280",36*230,8280,F,Takes away more than there is.
+s05-X76,"200 carts, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X76,"200 carts, with 720 left",7920-7200,720,,No letter. Full carts are still left.
+s05-X76,"36 × 22 = 7,920",,,,No letter. The equation is false.
+s05-X76,"7,920 ÷ 36 = 220 for the check",7920//36,220,,No letter. It only repeats the division.
+s05-X78a,"600 × 5 = 3,000 for the estimate",600*5,3000,A,Counts the tens digit as ones.
+s05-X78a,"600 × 50 = 3,000 for the estimate",,,A,The product is ten times too small for its factors.
+s05-X78a,An estimate with no equation,,,,No letter. The question asks for an equation.
+s05-X78a,"7,308, from 4,872 + 2,436",4872+2436,7308,A,Counts the tens digit as ones.
+s05-X78a,"3,312, from 69 × 48",69*48,3312,G,Leaves out the 0 in 609.
+s05-X78a,"29,162",29232-70,29162,B,Loses a new unit.
+s05-X78a,"28,932",29232-300,28932,B,Loses a new unit.
+s05-X78a,"29,132",29232-100,29132,B,Loses a new unit.
+s05-X78a,"28,232",29232-1000,28232,B,Loses a new unit.
+s05-X78a,"4,872",609*8,4872,C,Leaves out a part.
+s05-X78a,"24,360",609*40,24360,C,Leaves out a part.
+s05-X78a,The estimate given as the exact product,,,D,Gives the estimate as the exact answer.
+s05-X78a,"“× 4” for the second row, when that row is 24,360",,,A,Counts the tens digit as ones.
+s05-X78a,A name for only one of two rows,,,,No letter. One name is missing.
+s05-X78b,"4,601 × 43",4601*43,197843,I,Multiplies the total by the known number.
+s05-X78b,43 × 100 = 430,,,A,The product is ten times too small for its factors.
+s05-X78b,"10 groups beside 4,300",,,G,The number of groups is ten times too small.
+s05-X78b,"4,730 for 110 groups",43*110,4730,F,Takes away more than there is.
+s05-X78b,301 groups for 301,,,E,Uses an amount as its own number of groups.
+s05-X78b,"Long division that shows only digits, or 1 group for 43",,,,No letter. The amounts are not the true ones.
+s05-X78b,"197,843, or 4,601 × 43",4601*43,197843,I,Multiplies the total by the known number.
+s05-X78b,"17, when it is not the true sum of the student’s own groups",,,G,Leaves out the empty tens place.
+s05-X78b,401,100+301,401,E,Adds 100 groups and the 301 that are left.
+s05-X78b,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X78b,"100, with 301 left",4601-4300,301,,No letter. Full groups are still left.
+s05-X78b,"100 + 7, with no sum",,,,No letter. The quotient is one number.
+s05-X78c,"128, from 109 + 19",109+19,128,H,Adds the 19 liters that are left as whole liters for every tank.
+s05-X78c,"109, or 109 with 19 left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X78c,"63,240, or 2,635 × 24",2635*24,63240,I,Multiplies the total by the known number.
+s05-X78c,19 19/24,,,G,Leaves out the empty tens place.
+s05-X78c,"335, from 100 + 235",100+235,335,E,Adds 100 liters for each tank and 235 liters that are left.
+s05-X78c,"110, from 2,640",24*110,2640,F,Takes away more than there is.
+s05-X78c,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X78c,"109 19/2,635",,,,No letter. The parts are not one for each tank.
+s05-X78c,19 whole liters,,,H,Gives every tank all the liters that are left.
+s05-X78c,"None, because they are left over",,,H,"Leaves the last part over, when all of it is shared."
+s05-X78c,19 ÷ 24,,,,No letter. It is not written as a fraction.
+s05-X78c,1/24,,,,No letter. It is the share from only one liter.
+s05-X78c,109 19/24 for the fraction,,,,No letter. It is the whole share.
+s05-X78d,"94,770, or 3,510 × 27",3510*27,94770,I,Multiplies the total by the known number.
+s05-X78d,"13, or 27 × 13 = 3,510",,,G,Leaves out the last 0.
+s05-X78d,"910, from 100 + 810",100+810,910,E,Adds 100 and the 810 that are left.
+s05-X78d,"140, from 3,780",27*140,3780,F,Takes away more than there is.
+s05-X78d,"100, with no step shown",,,D,Gives the estimate as the exact answer.
+s05-X78d,"130, with no equation",,,,No letter. The equation is missing.
+s05-X78d,square meters,,,,No letter. The unit of the area.
+s05-X78d,"3,510 named as a side, with the student’s own product named as the area",,,I,Multiplies the total by the known number.
+s05-X78d,One or two of the three names,,,,No letter. A name is missing.
+s06-X79,7/100 for the fraction,,,B,Uses the wrong place unit.
+s06-X79,7/10 for the fraction,,,B,Counts only the pieces in one part.
+s06-X79,7/110 for the fraction,100+10,110,B,Adds the two numbers of cuts.
+s06-X79,0.07 for the decimal,,,B,Uses the wrong place unit. It earns the mark after 7/100.
+s06-X79,0.7 for the decimal,,,B,Uses the wrong place unit. It earns the mark after 7/10.
+s06-X79,0.0007 for the decimal,,,B,Uses the wrong place unit.
+s06-X79,1/10 in the first blank of (b),,,A,Trades the two comparisons.
+s06-X79,10 in the second blank of (b),,,A,Trades the two comparisons.
+s06-X80,2.64,,,B,Uses the wrong place unit.
+s06-X80,26.4,,,B,Uses the wrong place unit.
+s06-X80,264,,,B,"Counts the strips, with no place unit."
+s06-X80,0.0264,,,B,Uses the wrong place unit.
+s06-X80,Two hundred sixty-four hundredths,,,B,Uses the wrong place unit. It earns the mark after 2.64.
+s06-X80,Two hundred sixty-four tenths,,,B,Uses the wrong place unit. It earns the mark after 26.4.
+s06-X80,"Two hundred sixty-four thousands, or thousand",,,B,Names a whole-number place.
+s06-X80,"Two hundred sixty-four, with no unit",,,B,Leaves out the unit. It earns the mark after 264.
+s06-X80,Zero point two six four,,,B,Says “point” and no unit.
+s06-X81,4 × (1/100),,,B,Uses the wrong place unit.
+s06-X81,4 × 10,,,B,Uses a whole-number place.
+s06-X81,6 × (1/100),,,C,Drops the zero.
+s06-X81,6 × 1000,,,B,Uses a whole-number place.
+s06-X81,"There are no tenths, no thousandths or no hundreds, or the 0 holds one of those places",,,B,Names the wrong place for the 0.
+s06-X81,"The 0 can be left out, or does not matter",,,C,Drops the zero.
+s06-X82,3 for the value,,,B,"Gives the digit, not its value."
+s06-X82,0.03 for the value,,,B,Uses the wrong place unit.
+s06-X82,3 weights,,,B,Counts tenths as hundredths. It earns the mark after 0.03.
+s06-X82,300 weights,,,B,Counts 0.001 weights. It earns the mark after 3.
+s06-X82,1/10 in the first blank of (b),,,A,Trades the two comparisons.
+s06-X82,10 in the second blank of (b),,,A,Trades the two comparisons.
+s06-X82,Ten tenths make one hundredth,,,A,Trades the two places.
+s06-X81,"5 or 2 with any other place unit, such as 5 × 100, 5 × 1 or 2 × 10",,,B,Uses the wrong place unit.
+s06-X83,< for the first pair,,,D,Takes the longer number as the greater one.
+s06-X83,= for the first pair,,,C,Drops the zero inside the number.
+s06-X83,> for the second pair,,,E,Lets the last zero add to the value.
+s06-X83,"7.603 is longer, or 603 is more than 63",,,D,Takes the longer number as the greater one.
+s06-X83,"The 0 does not count, for the first pair",,,C,Drops the zero inside the number.
+s06-X83,3 tenths are more than 0 tenths,,,B,Uses the wrong place unit.
+s06-X83,"The last 0 makes it more, 7.630 is longer, or 630 is more than 63",,,E,Lets the last zero add to the value.
+s06-X83,Zero more hundredths,,,B,Uses the wrong place unit.
+s06-X84,"0.872 at the place for 0.88, or to the right of it",,,D,Takes the longer number as the greater one.
+s06-X84,0.88 on the eighth mark,,,B,Counts thousandths as hundredths.
+s06-X84,Yes,,,D,Takes the longer number as the greater one.
+s06-X84,0.872 > 0.88,,,D,Takes the longer number as the greater one.
+s06-X84,"It has more digits, or 872 is more than 88",,,D,Takes the longer number as the greater one.
+s06-X84,8 tenths are more than 7 tenths,,,B,Uses the wrong place unit.
+s06-X85,"2 for either coin, to the nearest whole gram",,,F,Drops the last digits.
+s06-X85,2.7 for 2.768,,,F,Drops the last digits.
+s06-X85,"The coins are the same, with or without “neither”",,,H,Takes equal rounded numbers as equal masses. First look at the student’s own rounded numbers.
+s06-X85,"Both round to 3, so the coins are the same",,,H,Takes equal rounded numbers as equal masses.
+s06-X86,8 for the whole number,,,F,Drops the last digits.
+s06-X86,8.9 for the tenth,,,F,Drops the last digits.
+s06-X86,8.96 for the hundredth,,,F,Drops the last digits.
+s06-X86,"8.9 and 9.0, with or without 8.95",,,G,Names the neighbors of the wrong place.
+s06-X86,I dropped the 5,,,F,Drops the last digits.
+s06-E1a,170 for either time,,,G,Rounds a rounded number.
+s06-E1a,One empty box,,,,No letter. One number is missing.
+s06-E1b,164 for either time,,,F,Drops the last digits.
+s06-E1c,164.9 for either time,,,F,Drops the last digits.
+s06-E1c,164.10,,,,No letter. Ten tenths make one.
+s06-E1d,164.95 or 164.9 for 164.958,,,F,Drops the last digits.
+s06-E1d,164.97 for 164.962,,,G,Rounds by the wrong digit.
+s06-E1d,165.0,,,,No letter. It is in tenths.
+s06-E1e,"164.9 and 165.0, or 164 and 165, with or without a halfway number",,,G,Names the neighbors of the wrong place.
+s06-E1e,"164.95 and 164.96, with no halfway number",,,,No letter. One number is missing.
+s06-E1f,164.95,,,F,Drops the last digits.
+s06-E1f,"164.96, because 8 rounds up",,,,No letter. It does not use the halfway number.
+s06-E1f,164.955 is halfway,,,,No letter. It compares nothing.
+s06-E1f,164.96 with no reason,,,,No letter. The reason is missing.
+s06-E1g,"Yes, or equal because both are 164.96",,,H,Takes equal rounded numbers as equal first numbers.
+s06-E1g,"No, with no original times",,,,No letter. The two times are missing.
+s06-E1g,"No, 164.958 is greater than 164.962",,,,No letter. The statement is false.
+s06-E1h,"The nearest tenth, or the nearest hundredth, when the student’s own table gives two equal times",,,,No letter. The choice gives two equal times.
+s06-E2a,"60, 6, 0.06, 0.006",,,B,Uses the wrong place unit.
+s06-E2a,"Tens, ones, tenths and hundredths, with no number",,,,No letter. The numbers are missing.
+s06-E2b,1/10,F(1;10),1/10,A,Trades ten times and one tenth.
+s06-E2c,10,10,10,A,Trades ten times and one tenth.
+s06-E2c,Ten times less,,,,No letter. The sheet asks how many times as much.
+s06-E2d,Ten tenths make one hundredth,,,A,Trades ten times and one tenth.
+s06-E2d,They are in different places,,,,No letter. It adds nothing.
+s06-E2d,The decimal point moves one place,,,,"No letter. It tells a step, not what the places are worth."
+s06-E3a,"Twenty-seven hundredths, tenths, thousands or thousand, or no unit",,,B,Uses the wrong place unit.
+s06-E3a,A name that says “point”,,,B,Uses the wrong place unit.
+s06-E3a,Forty-eight for 408,,,C,Drops the zero inside the number.
+s06-E3a,Two hundredths and seven thousandths,,,,No letter. It uses two units.
+s06-E3b,2 × (1/10) + 7 × (1/100),,,C,Works from 408.27.
+s06-E3b,4 × 10 + 8 × 1,,,C,Works from 48.
+s06-E3b,A digit with any other wrong place unit,,,B,Uses the wrong place unit.
+s06-E3b,27 × (1/1000) as one part,,,,No letter. Each digit needs its own part.
+s06-E3c,63.5,,,C,Drops the zero inside the number.
+s06-E3c,63.005,,,B,Uses the wrong place unit.
+s06-E4a,<,,,D,Takes the longer number as the greater one.
+s06-E4a,=,,,,No letter.
+s06-E4b,=,,,C,Drops the zero inside the number.
+s06-E4b,>,,,D,Takes the longer number as the greater one.
+s06-E4c,>,,,E,Lets the last zero add to the value.
+s06-E4c,<,,,,No letter.
+s06-E4d,"14.527 is longer, or 527 is more than 53",,,D,Takes the longer number as the greater one.
+s06-E4d,3 tenths are more than 2 tenths,,,B,Uses the wrong place unit.
+s06-E4d,14.530 is more than 14.527,,,,No letter. It names no place unit.
+s06-E4e,"The last 0 makes it more, 14.530 is longer, or 530 is more than 53",,,E,Lets the last zero add to the value.
+s06-E4e,Zero more hundredths,,,B,Uses the wrong place unit.
+s06-E4e,The 0 at the end means nothing,,,,No letter. It names no place unit.
+s06-X87,0.493 last,,,D,Takes the longer number as the greater one.
+s06-X87,"0.493 has more digits, or 493 is more than 5",,,D,Takes the longer number as the greater one.
+s06-X87,5 hundredths are more than 4 hundredths,,,B,Uses the wrong place unit.
+s06-X87,"0.500 is more than 0.493, for the reason",,,,No letter. It names no place unit.
+s06-X87,0.494 after a right order,,,,No letter. It is not between them.
+s06-X87,49 thousandths for 0.49,,,B,Uses the wrong place unit.
+s06-X87,0.49 copied with no change,,,,No letter. It is not in thousandths.
+s06-X88,31.28 for 31.286,,,F,Drops the last digits.
+s06-X88,31.86 or 31.2086 for the second length,,,,No letter. The digits are not in their places.
+s06-X88,Both 31.3,,,,No letter. They are in tenths.
+s06-X90a,0.08 and 0.008,,,B,Uses the wrong place unit.
+s06-X90a,1/10 for the first compared with the second,,,A,Trades ten times and one tenth.
+s06-X90a,10 for the second compared with the first,,,A,Trades ten times and one tenth.
+s06-X90a,Ten tenths make one hundredth,,,A,Trades ten times and one tenth.
+s06-X90b,9 × (1/100),,,C,Drops the zero inside the number.
+s06-X90b,A digit with any other wrong place unit,,,B,Uses the wrong place unit.
+s06-X90b,"Twenty-nine, with any unit",,,C,Drops the zero inside the number.
+s06-X90b,"Two hundred nine, with hundredths, tenths, thousands, thousand or no unit",,,B,Uses the wrong place unit.
+s06-X90b,A name that says “point”,,,B,Uses the wrong place unit.
+s06-X90c,< for the first pair,,,D,Takes the longer number as the greater one.
+s06-X90c,> for the second pair,,,E,Lets the last zero add to the value.
+s06-X90c,"9.689 is longer, or 689 is more than 7",,,D,Takes the longer number as the greater one.
+s06-X90c,7 hundredths are more than 6 hundredths,,,B,Uses the wrong place unit.
+s06-X90c,"9.700 is more than 9.689, for the reason",,,,No letter. It names no place unit.
+s06-X90c,"The last 0 makes it more, 4.280 is longer, or 280 is more than 28",,,E,Lets the last zero add to the value.
+s06-X90c,Zero more hundredths,,,B,Uses the wrong place unit.
+s06-X90d,18.26 for 18.267,,,F,Drops the last digits.
+s06-X90d,18.28 for 18.274,,,G,Rounds by the wrong digit.
+s06-X90d,"18.25, from 18.2 and 18.3",,,G,Names the neighbors of the wrong place.
+s06-X90d,"Yes, or equal because both are 18.27",,,H,Takes equal rounded numbers as equal first numbers.
+s06-X90d,"No, with no original times",,,,No letter. The two times are missing.
+s06-E1f,"164.96, because 8 thousandths are more than 5 thousandths",,,,No letter. It does not use the halfway number.
+s06-E2d,It is in the tenths place,,,,No letter. It adds nothing.
+s06-E3b,"0.02, 2/100, 0.007 or 7/1000 alone",,,,No letter. The multiplication is missing.
+s07-X91,"8 lines and 5 dots, or 7 lines and 2 dots, for one number",,,E,Gives the wrong place unit.
+s07-X91,0.75,F(58;100)+F(27;100)-F(1;10),0.75,H,Leaves out the new unit.
+s07-X91,0.715 or 7.15,,,H,Writes two digits in one place.
+s07-X91,8.5,,,E,Gives the wrong place unit.
+s07-X91,Ten tenths for one hundredth,,,E,Gives the wrong place unit.
+s07-X91,"Only 8 lines and 5 dots, for both numbers",,,,No letter. It shows neither number.
+s07-X91,All 15 dots circled,,,,No letter. A trade is exactly ten.
+s07-X91,Ten dots for one line,,,,No letter. It names no place unit.
+s07-X92,7.13,F(684;100)+F(29;100),7.13,A,Lines up the last digits.
+s07-X92,8.74 or 8.174,,,H,Leaves out the new unit.
+s07-X92,97.4,,,E,Gives the wrong place unit.
+s07-X92,Ten tenths for one ten,,,E,Gives the wrong place unit.
+s07-X92,Ten hundredths for one tenth,,,A,Lines up the last digits.
+s07-X92,9.74 for the estimate,,,,No letter. The exact answer is not an estimate.
+s07-X92,"10 with no numbers, for the estimate",,,,No letter. The easier numbers are missing.
+s07-X93,Nothing is wrong,,,A,Lines up the last digits.
+s07-X93,36.10 or 36.1,F(3526;100)+F(84;100),36.10,A,Lines up the last digits.
+s07-X93,The points are not lined up,,,,No letter. It names no place unit.
+s07-X93,They added 8 and 2,,,,No letter. It names no place unit.
+s07-X93,One unit alone,,,,No letter. Two place units are asked for.
+s07-X94,4 squares and 2 lines,,,E,Gives the wrong place unit.
+s07-X94,3.66,3+F(6;10)+F(6;100),3.66,B,Takes the smaller digit from the larger.
+s07-X94,"3.34, 2.44 or 3.44",,,I,Does not lower the place that was opened.
+s07-X94,One tenth for ten ones,,,E,Gives the wrong place unit.
+s07-X94,"1.68 drawn beside 4.02, with nothing crossed out",,,,No letter. Nothing is taken away.
+s07-X94,5.70,F(402;100)+F(168;100),5.70,,No letter. It adds.
+s07-X94,One of the two trades alone,,,,No letter. The slip asks for each trade.
+s07-X95,4.93,F(586;100)-F(93;100),4.93,A,Lines up the last digits.
+s07-X95,4.56 or 3.56,,,B,Takes the smaller digit from the larger.
+s07-X95,"4.44, 3.54 or 4.54",,,I,Does not lower the place that was opened.
+s07-X95,34.4,,,E,Gives the wrong place unit.
+s07-X95,One tenth for ten ones,,,E,Gives the wrong place unit.
+s07-X95,3.44 for the estimate,,,,No letter. The exact answer is not an estimate.
+s07-X95,"3 with no numbers, for the estimate",,,,No letter. The easier numbers are missing.
+s07-X95,I borrowed from the 3,,,,No letter. It names no place unit.
+s07-X96,8.30 + 2.65 = 10.95,F(830;100)+F(265;100),10.95,J,Chooses the operation by a word.
+s07-X96,10.95,F(830;100)+F(265;100),10.95,J,Chooses the operation by a word.
+s07-X96,6.35,,,B,Takes the smaller digit from the larger.
+s07-X96,"6.65, 5.75 or 6.75",,,I,Does not lower the place that was opened.
+s07-X96,56.5,,,E,Gives the wrong place unit.
+s07-X96,"8.30 is called a part, or 2.65 is called the total",,,J,Trades the two roles.
+s07-X96,2.65 − 8.30,,,,No letter. The order does not fit the story.
+s07-X96,"Whole and piece, for total and part",,,,No letter. The slip names the two words.
+s07-X96,"An exact copy of the equation in (a), for the check",,,,No letter. The slip asks for a second equation.
+s07-E1a,24.08,,,,No letter. The exact answer is not an estimate.
+s07-E1b,7.6 drawn as 7 tenths and 6 hundredths,,,A,Lines up the last digits.
+s07-E1b,No labels,,,,No letter. The sheet asks for labels.
+s07-E1b,No trade shown,,,,No letter. The sheet asks for the circled trade.
+s07-E1c,17.24,F(1648;100)+F(76;100),17.24,A,Lines up the last digits.
+s07-E1c,24.8 or 240.8,,,E,Gives the wrong place unit.
+s07-E1c,"23.08, 14.08, 13.08 or 23.108",,,H,Leaves out the new unit.
+s07-E1c,24.08 with no step,,,,No letter. The sheet asks for steps.
+s07-E1d,Ten hundredths for one tenth,,,A,Lines up the last digits.
+s07-E1d,Ten tenths for one ten,,,E,Gives the wrong place unit.
+s07-E2a,7.57,,,,No letter. The exact answer is not an estimate.
+s07-E2b,No labels,,,,No letter. The sheet asks for labels.
+s07-E2b,"Dots for 4.78 beside 12.35, with nothing crossed out",,,,No letter. Nothing is taken away.
+s07-E2c,12.43 or 8.43,,,B,Takes the smaller digit from the larger.
+s07-E2c,"8.57, 7.67, 17.57 or two of these mistakes together, such as 8.67",,,I,Does not lower the place that was opened.
+s07-E2c,17.13,F(1235;100)+F(478;100),17.13,J,Chooses the operation by a word.
+s07-E2c,75.7,,,E,Gives the wrong place unit.
+s07-E2c,7.57 with no step,,,,No letter. The sheet asks for steps.
+s07-E2d,One tenth for ten ones,,,E,Gives the wrong place unit.
+s07-X97,"Eight columns of a hundred square, or eight pieces labeled as tenths, in each group",,,E,Gives the wrong place unit.
+s07-X97,"4.8, 0.048 or 48",,,E,Gives the wrong place unit.
+s07-X97,"6 groups of 8 tenths, or 48 tenths",,,E,Gives the wrong place unit.
+s07-X97,Eight separate groups of six,,,,No letter. The slip asks for 6 groups of 0.08.
+s07-X97,48 pieces in no groups,,,,No letter. The groups must show.
+s07-X97,"The number 0.08 in circles, jumps or parts of a bar, with no pieces",,,,No letter. The eight hundredths must show.
+s07-X97,0.14,F(6;100)+F(8;100),0.14,,No letter. It adds.
+s07-X97,"It is 48 hundredths, with no count, no groups and no 6 × 8",,,,No letter. It repeats the answer.
+s07-X97,"6 × 8 = 48, so 0.48",,,,No letter. It names no place unit.
+s07-X97,I moved the point,,,,No letter. It names no place unit.
+s07-X98,"9.1, 0.091 or 91",,,E,Gives the wrong place unit.
+s07-X98,"0.13 is 13 tenths, or 91 tenths",,,E,Gives the wrong place unit.
+s07-X98,0.20,F(7;100)+F(13;100),0.20,,No letter. It adds.
+s07-X98,It is 91 hundredths,,,,No letter. It does not tell where the 91 came from.
+s07-X98,"7 × 13 = 91, so 0.91",,,,No letter. It names no place unit.
+s07-X98,I divided by 100,,,,No letter. It names no place unit.
+s07-X98,I moved the point,,,,No letter. It names no place unit.
+s07-X99,"8 × 0.7 for the 7, or 8 × 2 for the 2",,,E,Gives the wrong place unit.
+s07-X99,"5.6 or 56 for 8 × 0.07, or 16 or 0.16 for 8 × 0.2",,,E,Gives the wrong place unit.
+s07-X99,"9.16, 10.06, 9.06 or 9.116",,,H,Leaves out the new unit.
+s07-X99,8.72,8+F(16;100)+F(56;100),8.72,A,Adds 16 and 56 as like units.
+s07-X99,"101.6, 1016 or 10.016",,,E,Gives the wrong place unit.
+s07-X99,Parts with no multiplication,,,,No letter. The slip asks for a multiplication for each part.
+s07-X99,"8 × 1.27 in columns, for (a)",,,,No letter. It shows no parts.
+s07-X99,One missing product,,,,No letter. The slip asks for each product.
+s07-X100,3.6,,,C,Calls a tenth times a tenth a tenth.
+s07-X100,36 or 0.036,,,E,Gives the wrong place unit.
+s07-X100,"Tenths, with any reason",,,C,Calls a tenth times a tenth a tenth.
+s07-X100,Hundreds,,,E,Gives the wrong place unit.
+s07-X100,1.3,F(4;10)+F(9;10),1.3,,No letter. It adds.
+s07-X100,36 small squares in another shape,,,,No letter. The two sides do not show.
+s07-X100,Four rows and nine columns shaded apart,,,,No letter. There is no overlap to see.
+s07-X100,"Hundredths, with no reason",,,,No letter. The slip asks how you know.
+s07-X100,"Tenths times tenths make hundredths, with no 100",,,,No letter. It does not show a 100.
+s07-X100,It is 36 hundredths,,,,No letter. It does not show a 100.
+s07-X100,There are two digits after the point,,,,No letter. It does not show a 100.
+s07-X101,"Whole numbers for the tenths, such as 3 for 0.3 or 40 and 3 for 4.3, not marked as tenths",,,E,Gives the wrong place unit.
+s07-X101,1.8 for 0.3 × 0.6,3*F(6;10),1.8,C,Calls a tenth times a tenth a tenth.
+s07-X101,"24 for 2.4, 6 for 0.6 or 18 for 0.18",,,E,Gives the wrong place unit.
+s07-X101,"111.8, or 12.8 with no product shown for 0.3 × 0.6",,,C,Calls a tenth times a tenth a tenth.
+s07-X101,10.18,,,H,Leaves out the new unit.
+s07-X101,12.8 with 0.18 in its part,,,A,Lines up the last digits.
+s07-X101,"1118, or a sum from whole-number side labels",,,E,Gives the wrong place unit.
+s07-X101,Only 4.3 and 2.6 on the sides,,,,No letter. The rectangle is not split.
+s07-X101,8.18 with no products shown,4*2+F(3;10)*F(6;10),8.18,,No letter. Two parts are left out.
+s07-X101,13.8,2*(F(43;10)+F(26;10)),13.8,,No letter. It is the distance around.
+s07-X102,100 groups in one whole,,,E,Gives the wrong place unit.
+s07-X102,0.5 or 0.05,5*F(1;10),0.5,D,Multiplies in place of dividing.
+s07-X102,"5, 50 or 5,000 for 5 ÷ 0.01, or 5 or 500 for 5 ÷ 0.1",,,E,Gives the wrong place unit.
+s07-X102,"5 ÷ 0.1 or its answer is greater, with any reason",,,D,Reads a bigger group as a bigger count.
+s07-X102,The number 10 with no drawing,,,,No letter. The slip asks for a drawing.
+s07-X102,One group of 0.1 alone,,,,No letter. The slip asks for all the groups.
+s07-X102,500 is more than 50,,,,No letter. It repeats the answer.
+s07-X102,More hundredths fit,,,,No letter. It repeats the answer.
+s07-X103,"4.5, or 45 when (a) does not show five groups",9*F(5;10),4.5,D,Multiplies in place of dividing.
+s07-X103,"1.8, 180 or 0.18",,,E,Gives the wrong place unit.
+s07-X103,"9 × 0.5, or half of 9, for the reason",,,D,Multiplies in place of dividing.
+s07-X103,9 is 90 hundredths,,,E,Gives the wrong place unit.
+s07-X103,Ten tenths with no groups shown,,,,No letter. The groups must show.
+s07-X103,Five groups,,,,No letter. The groups are not 0.5 each.
+s07-X103,"2, for one whole only",,,,No letter. It counts only one whole.
+s07-X103,18 groups of 0.5 fit in 9,,,,No letter. It repeats the answer.
+s07-X103,"18 × 0.5 = 9 alone, for the reason",,,,No letter. It is a check.
+s07-X103,"0.5 is small, so more fit",,,,No letter. It does not show the count.
+s07-X103,I moved the point,,,,No letter. It does not show the count.
+s07-X104,"25.2, 252 or 0.252",,,E,Gives the wrong place unit.
+s07-X104,22.68,F(756;100)*3,22.68,,No letter. It multiplies.
+s07-X104,Groups with no labels,,,,No letter. The slip asks for labels.
+s07-X104,One label for three groups,,,,No letter. The slip asks for a label on each group.
+s07-X104,Labels that are not equal,,,,No letter. The groups must be equal.
+s07-X104,25.2 × 3 = 7.56,F(252;10)*3,75.6,,No letter. It is not true.
+s07-X104,"7.56 × 3 = 22.68, for the check",,,,No letter. It does not multiply the answer.
+s07-X104,"An addition or a division, for the check",,,,No letter. The slip asks for a multiplication equation.
+s07-X105,0.0348,F(348;100)*F(1;100),0.0348,D,Multiplies in place of dividing.
+s07-X105,"34.8, 3,480, 3.48 or 0.348",,,E,Gives the wrong place unit.
+s07-X105,"348 tenths, or 10 hundredths in each whole",,,E,Gives the wrong place unit.
+s07-X105,"3.48 × 0.01, for the reason",,,D,Multiplies in place of dividing.
+s07-X105,348 groups of 0.01 fit in 3.48,,,,"No letter. It repeats the answer, and shows neither."
+s07-X105,I moved the point two places,,,,No letter. It does not show the count.
+s07-X105,"0.01 is one hundredth, or 0.01 is 1/100",,,,No letter. It does not show the count.
+s07-X105,"Hundredths are small, so many fit",,,,No letter. It does not show the count.
+s07-X105,34.8 × 0.01 = 3.48,F(348;10)*F(1;100),0.348,,No letter. It is not true.
+s07-X105,"3.48 × 100 = 348, for the check",,,,No letter. It does not multiply the answer.
+s07-X105,"A division, for the check",,,,No letter. The slip asks for a multiplication equation.
+s07-X107a,6.01,F(573;100)+F(28;100),6.01,A,Lines up the last digits.
+s07-X107a,7.53 or 7.153,,,H,Leaves out the new unit.
+s07-X107a,85.3,,,E,Gives the wrong place unit.
+s07-X107a,Ten tenths for one ten,,,E,Gives the wrong place unit.
+s07-X107a,Ten hundredths for one tenth,,,A,Lines up the last digits.
+s07-X107a,I carried the 1,,,,No letter. It names no place unit.
+s07-X107b,11.71,F(804;100)+F(367;100),11.71,J,"Takes a part for the total, or the total for a part."
+s07-X107b,5.63,,,B,Takes the smaller digit from the larger.
+s07-X107b,"5.37, 4.47 or 5.47",,,I,Does not lower the place that was opened.
+s07-X107b,43.7,,,E,Gives the wrong place unit.
+s07-X107b,One tenth for ten ones,,,E,Gives the wrong place unit.
+s07-X107b,One of the two trades alone,,,,No letter. The page asks for each trade.
+s07-X107c,4.8,,,C,Calls a tenth times a tenth a tenth.
+s07-X107c,48 or 0.048,,,E,Gives the wrong place unit.
+s07-X107c,"Yes, with any reason",,,F,Says that multiplying always makes more.
+s07-X107c,1.4,F(8;10)+F(6;10),1.4,,No letter. It adds.
+s07-X107c,No alone,,,,No letter. The page asks how you know.
+s07-X107c,Multiplying decimals makes less,,,,No letter. It is not always true.
+s07-X107c,0.6 is less than 0.8,,,,No letter. It does not tell why.
+s07-X107c,"0.6 is a decimal, not a whole number",,,,No letter. It does not show a size less than 1.
+s07-X107c,Tenths times tenths make hundredths,,,,No letter. It does not tell why.
+s07-X107d,"1.6, or 16 when (a) does not show two groups",8*F(2;10),1.6,D,Multiplies in place of dividing.
+s07-X107d,"4, 400 or 0.4",,,E,Gives the wrong place unit.
+s07-X107d,"8 × 0.2 or 8 × 2, for the reason",,,D,Multiplies in place of dividing.
+s07-X107d,8 is 80 hundredths,,,E,Gives the wrong place unit.
+s07-X107d,Ten tenths with no groups shown,,,,No letter. The groups must show.
+s07-X107d,Two groups,,,,No letter. The groups are not 0.2 each.
+s07-X107d,"5, for one whole only",,,,No letter. It counts only one whole.
+s07-X107d,40 groups of 0.2 fit in 8,,,,No letter. It repeats the answer.
+s07-X107d,"40 × 0.2 = 8 alone, for the reason",,,,No letter. It is a check.
+s07-X107d,"0.2 is small, so more fit",,,,No letter. It does not show the count.
+s07-X107d,I moved the point,,,,No letter. It does not show the count.
+s07-X107e,"16.8, 168 or 0.168",,,E,Gives the wrong place unit.
+s07-X107e,26.88,F(672;100)*4,26.88,,No letter. It multiplies.
+s07-X107e,16.8 × 4 = 6.72,F(168;10)*4,67.2,,No letter. It is not true.
+s07-X107e,"168 × 4 = 672, after an answer of 1.68",,,,No letter. It names no place unit.
+s07-X107e,"An addition or a division, for the check",,,,No letter. The page asks for a multiplication equation.
+s07-E3a,2.16,,,,No letter. The exact answer is not an estimate.
+s07-E3a,2 with no numbers,,,,No letter. The easier numbers are missing.
+s07-E3a,800 ÷ 4 = 200,,,,No letter. It names no place unit.
+s07-E3b,"21.6, 216 or 0.216",,,E,Gives the wrong place unit.
+s07-E3b,34.56,F(864;100)*4,34.56,,No letter. It multiplies.
+s07-E3c,21.6 × 4 = 8.64,F(216;10)*4,86.4,,No letter. It is not true.
+s07-E3c,"216 × 4 = 864, after an answer of 2.16",,,,No letter. It names no place unit.
+s07-E3c,2 × 4 = 8,,,,"No letter. It uses the estimate, not the answer."
+s07-E3c,8.64 × 4 = 34.56,,,,No letter. It does not multiply the answer.
+s07-E3c,An addition or a division,,,,No letter. The sheet asks for a multiplication equation.
+s07-E4a,The number 5 with no drawing,,,,No letter. The sheet asks for a drawing.
+s07-E4a,Ten tenths with no groups shown,,,,No letter. The groups must show.
+s07-E4a,Two groups,,,,No letter. The groups are not 0.2 each.
+s07-E4b,"1.4, or 14 when (a) does not show two groups",7*F(2;10),1.4,D,Multiplies in place of dividing.
+s07-E4b,"3.5, 350 or 0.35",,,E,Gives the wrong place unit.
+s07-E4b,"5, for one whole only",,,,No letter. It counts only one whole.
+s07-E4c,7 × 0.2 or 7 × 2,,,D,Multiplies in place of dividing.
+s07-E4c,7 is 70 hundredths,,,E,Gives the wrong place unit.
+s07-E4c,35 groups of 0.2 fit in 7,,,,No letter. It repeats the answer.
+s07-E4c,35 × 0.2 = 7 alone,,,,No letter. It is a check.
+s07-E4c,"0.2 is small, so more fit",,,,No letter. It does not show the count.
+s07-E4c,I moved the point,,,,No letter. It does not show the count.
+s07-E5a,4.32,,,,No letter. The exact answer is not an estimate.
+s07-E5a,6 with no numbers,,,,No letter. The easier numbers are missing.
+s07-E5b,"Whole numbers for the tenths, such as 7 for 0.7 or 20 and 7 for 2.7, not marked as tenths",,,E,Gives the wrong place unit.
+s07-E5b,Only 2.7 and 1.6 on the sides,,,,No letter. The rectangle is not split.
+s07-E5b,No side labels,,,,No letter. The sheet asks for labels.
+s07-E5c,4.2 for 0.7 × 0.6,,,C,Calls a tenth times a tenth a tenth.
+s07-E5c,"12 for 1.2, 7 for 0.7 or 42 for 0.42",,,E,Gives the wrong place unit.
+s07-E5c,One missing product,,,,No letter. The sheet asks for the product in each part.
+s07-E5d,"43.2, or 8.1 with no product shown for 0.7 × 0.6",,,C,Calls a tenth times a tenth a tenth.
+s07-E5d,3.32,,,H,Leaves out the new unit.
+s07-E5d,8.1 with 0.42 in its part,,,A,Lines up the last digits.
+s07-E5d,"432 or 0.432, or a sum from whole-number side labels",,,E,Gives the wrong place unit.
+s07-E5d,2.42 with no products shown,2+F(42;100),2.42,,No letter. Two parts are left out.
+s07-E5e,"Tenths, with any reason",,,C,Calls a tenth times a tenth a tenth.
+s07-E5e,Hundreds,,,E,Gives the wrong place unit.
+s07-E5e,Hundredths alone,,,,No letter. The sheet asks how you know.
+s07-E5e,There are two digits after the point,,,,No letter. It does not show a 100.
+s07-E5e,"0.7 × 0.6 = 0.42, for the reason",,,,No letter. It does not show a 100.
+s07-E5e,It is 42 hundredths,,,,No letter. It does not show a 100.
+s07-E5e,"7 × 6 = 42 small squares, with no 100",,,,No letter. It does not show a 100.
+s07-E6a,"Yes, with any reason",,,F,Says that multiplying always makes more.
+s07-E6a,No alone,,,,No letter. The sheet asks how you know.
+s07-E6a,Multiplying decimals makes less,,,,No letter. It is not always true.
+s07-E6a,0.7 is less than 0.9,,,,No letter. It does not tell why.
+s07-E6a,"0.7 is a decimal, not a whole number",,,,No letter. It does not show a size less than 1.
+s07-E6a,Tenths times tenths make hundredths,,,,No letter. It does not tell why.
+s07-E6b,6.3,,,C,Calls a tenth times a tenth a tenth.
+s07-E6b,63 or 0.063,,,E,Gives the wrong place unit.
+s07-E6b,1.6,F(7;10)+F(9;10),1.6,,No letter. It adds.
+sC-E108a,"Second row 3,132, last digit in the ones column",783*4,3132,GG,The tens row is written as ones.
+sC-E108a,"4,288 for the first row",,,KK,New tens and hundreds are dropped.
+sC-E108a,"28,220 for the second row",,,KK,New tens and hundreds are dropped.
+sC-E108a,Only one row,783*6,4698,LL,The tens part is left out.
+sC-E108a,"35,918 for the total",36018-100,35918,KK,A new hundred is dropped in the sum.
+sC-E108a,"31,320 alone for the total",783*40,31320,LL,The ones part is left out.
+sC-E108b,19,10+9,19,NN,The 100 groups are read as 10.
+sC-E108b,190,100+90,190,NN,The 9 groups are read as 90.
+sC-E108b,"1,009",1000+9,1009,NN,The zeros do not hold the right places.
+sC-E108b,316,100+216,316,MM,What is left is added as groups.
+sC-E108b,225,216+9,225,MM,What is left is counted as groups.
+sC-E108c,"24 × 19 = 2,616",,,NN,Forced to fit.
+sC-E108c,"24 × 190 = 2,616",,,NN,Forced to fit.
+sC-E108c,"24 × 1,009 = 2,616",,,NN,Forced to fit.
+sC-E108c,"24 × 316 = 2,616",,,MM,Forced to fit.
+sC-E108c,"24 × 225 = 2,616",,,MM,Forced to fit.
+sC-E108d,R,,,PP,"The volume is multiplied, and the base is the total."
+sC-E108d,S,1862-38,1824,PP,The base is taken from the volume.
+sC-E108e,"70,756",1862*38,70756,PP,The volume is multiplied by the base.
+sC-E108e,"1,824",1862-38,1824,PP,The base is taken from the volume.
+sC-E108e,382,40+342,382,MM,What is left is added as groups.
+sC-E108f,U,,,AA,No link between the two places.
+sC-E108f,V,,,AA,Reads 1/10 as much as 10 less.
+sC-E108g,1/10,F(1;10),1/10,AA,The link is turned around.
+sC-E108g,100,100,100,AA,The places are taken as two apart.
+sC-E108h,Ten tenths make one hundredth,,,AA,The link is turned around.
+sC-E108h,A hundredth is larger than a tenth,,,AA,The link is turned around.
+sC-E108h,The first 7 is called 7 hundredths,,,BB,The wrong place unit.
+sC-E108h,The second 7 is called 7 tenths,,,BB,The wrong place unit.
+sC-E108i,70.36,70+F(36;100),70.36,CC,The zero in the tenths is left out.
+sC-E108i,70.360,70+F(360;1000),70.36,CC,The zero is put at the end.
+sC-E108i,7.036,7+F(36;1000),7.036,CC,The zero in the ones is left out.
+sC-E108i,70.0036,70+F(36;10000),70.0036,BB,The last digit is past the thousandths.
+sC-E108j,Hundredths as the last word,205+F(74;100),205.74,BB,The wrong place unit.
+sC-E108j,"Tenths, ten thousandths, thousands or thousand as the last word, or no unit",,,BB,The wrong place unit.
+sC-E108j,Twenty-five and seventy-four thousandths,25+F(74;1000),25.074,CC,The zero in the tens is left out.
+sC-E108j,Seven hundredths four thousandths,,,BB,One number name is not made.
+sC-E108k,7 × (1/10),7*F(1;10),7/10,BB,The wrong place unit.
+sC-E108k,4 × (1/100),4*F(1;100),4/100,BB,The wrong place unit.
+sC-E108k,2 × 10,2*10,20,CC,The zero in the tens is left out.
+sC-E108k,5 × 10,5*10,50,CC,The zero in the tens is left out.
+sC-E108l,>,,,DD,418 is read as more than 42.
+sC-E108l,=,,,EE,Close numbers are called equal.
+sC-E108m,418 is more than 42,,,DD,Compares as whole numbers.
+sC-E108m,Fewer digits means larger,,,DD,Compares by length.
+sC-E108m,1 tenth is less than 2 tenths,,,BB,The wrong place unit.
+sC-E108n,> or <,,,EE,The zero at the end is thought to change the amount.
+sC-E108o,<,,,DD,The longer decimal is taken as larger.
+sC-E108o,=,,,EE,Close numbers are called equal.
+sC-E108p,26.4,F(264;10),26.4,JJ,The wrong digit is used.
+sC-E108p,26,26,26,JJ,Rounded to the ones.
+sC-E108p,26.35 or 26.34,,,JJ,Rounded to another place.
+sC-E108q,26.34,F(2634;100),26.34,FF,The last digit is dropped.
+sC-E108q,26.3 or 26.4,,,JJ,Rounded to another place.
+sC-E108r,0.03,F(3;100),0.03,BB,The wrong place unit.
+sC-E108r,0.3,F(3;10),0.3,BB,The wrong place unit.
+sC-E108r,3.000,3,3,BB,The thousandths are written as ones.
+sC-E108r,0.0003,F(3;10000),0.0003,BB,The last digit is past the thousandths.
+sC-E108s,10 beside 0.003,10,10,AA,The link is turned around.
+sC-X109a,"Second row 5,058 in the ones column",843*6,5058,GG,The tens row is written as ones.
+sC-X109a,A new ten or hundred dropped,,,KK,A new unit is not kept.
+sC-X109a,One row only,843*7,5901,LL,The tens part is left out.
+sC-X109a,843 × 6 beside the second row,843*6,5058,GG,The 60 is read as 6.
+sC-X109b,"3,816 × 36 = h",3816*36,137376,PP,The total is used as a side.
+sC-X109b,"36 ÷ 3,816 = h",,,PP,The total and the base are turned around.
+sC-X109b,"3,780",3816-36,3780,PP,The base is taken from the volume.
+sC-X109b,16,10+6,16,NN,The 100 groups are read as 10.
+sC-X109b,160,100+60,160,NN,The 6 groups are read as 60.
+sC-X109b,316,100+216,316,MM,What is left is added as groups.
+sC-X109c,19.88,19+F(88;100),19.88,CC,The zero in the tenths is left out.
+sC-X109c,19.0088,19+F(88;10000),19.0088,BB,The last digit is past the thousandths.
+sC-X109c,10,10,10,AA,The link is turned around.
+sC-X109c,"The same, or 1",1,1,AA,No link between the two places.
+sC-X109c,The places are turned around in the reason,,,AA,The link is turned around.
+sC-X109c,A wrong place name in the reason,,,BB,The wrong place unit.
+sC-X109d,> in the first,,,DD,The longer decimal is taken as larger.
+sC-X109d,= in the first,,,EE,Close numbers are called equal.
+sC-X109d,> or < in the second,,,EE,The zero at the end is thought to change the amount.
+sC-X109d,248 is more than 3,,,DD,Compares as whole numbers.
+sC-X109d,A wrong place unit in the reason,,,BB,The wrong place unit.
+sC-X109d,7.3 for the tenth,F(73;10),7.3,JJ,The wrong digit is used.
+sC-X109d,7.24,F(724;100),7.24,FF,The last digit is dropped.

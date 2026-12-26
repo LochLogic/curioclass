@@ -25,7 +25,7 @@ D: Source JOURNAL: Christopher Columbus; later abstract by Bartolomé de Las Cas
 
 E: Source CORTES: Hernán Cortés; presented by Nancy Fitch, Cortés Defends His Expedition, 1520; presentation 2004. [Reference](https://www.historians.org/resource/cortes-defends-his-expedition/). Original factual summary; no source image or modern wording reproduced.
 
-Source CORTES-DATE: Carmen Martínez Martínez, La Segunda relación de Hernán Cortés, 2020. [Reference](https://www.noticonquista.unam.mx/sites/default/files/2020-10/martinez-segunda-carta-de-relacion-final.pdf). Original factual summary; no source image or modern wording reproduced.
+Source CORTES-DATE: Hernán Cortés, second letter, October 30, 1520; Spanish text, University of Wisconsin Oshkosh. [Reference](https://www.uwosh.edu/faculty_staff/cortes/classes/Spring2004/364/Cortes.html). Original factual summary; no source image or modern wording reproduced.
 
 F: Source LOC: Library of Congress, Columbus and the Taíno, undated. [Reference](https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino). Original factual summary; no source image or modern wording reproduced.
 
@@ -33,7 +33,7 @@ Source CARTIER: Canadian Museum of History, Jacques Cartier 1534-1542, undated. 
 
 Source MEXICO: Benson Latin American Collection, University of Texas Libraries, Invasion of Mexico, undated. [Reference](https://collections.lib.utexas.edu/exhibits/a-new-spain/invasion-of-mexico). Original factual summary; no source image or modern wording reproduced.
 
-Source MAGELLAN: International Centre for Documentary Heritage, The first voyage of circumnavigation, 1519-1522, 2023. [Reference](https://www.unescoicdh.org/eng/print.php?code1=00000004&code2=00000075&listCnt=10&menukey=289&mod=view&no=121346). Original factual summary; no source image or modern wording reproduced.
+Source MAGELLAN: UNESCO, Memory of the World, First Voyage of Circumnavigation (1519-1522), undated. [Reference](https://www.unesco.org/en/memory-world/first-voyage-circumnavigation-fernao-de-magalhaes-and-juan-sebastian-elcano-1519-1522). Original factual summary; no source image or modern wording reproduced.
 
 G: Reserved selection s04-G78. Source NAHUA: Instituto de Docencia e Investigación Etnológica de Zacatecas, Equipo, undated. [Reference](https://www.idiezmacehualli.org/page5.html). Original factual summary; no source image or modern wording reproduced.
 

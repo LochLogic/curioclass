@@ -15,6 +15,8 @@ On day 16, review making equal rows from grade 2. Treat one row as a unit. Trace
 
 ## Materials and access
 
+Keep Teacher Key for Mixed Products in your folder. Reveal only the practiced facts after first answers.
+
 Use the mixed product bank, private fact strips, large paper squares or counters, a turnable practice card, narrated array practice cards and blank story cards. Draw dots on scrap or on a raised grid if needed. Keep pieces on the table. A partner can turn the card while the learner traces one row. Keep the response side of the story card covered until the first story is written.
 
 Hold day 20 cues privately until day 22. Keep fact and drawing evidence in the unit folder. Review grade 2 drawing explanations on day 20 before comparing array arguments.

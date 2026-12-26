@@ -41,7 +41,7 @@ Open the frog book to the tadpole and gills passage.
 
 ## Day 77
 
-**Write (s02-X77).** Invented for practice. Reader request: Explain what your partner helped you clarify about the frog's home. Ask: Write one sentence with a detail from a source.
+**Write (s02-X77).** Invented for practice. Reader request: Explain what your partner helped you clarify about the frog's home. Ask: Write one sentence with a detail from a source. Give its page or heading.
 
 **Write (s02-X77b).** Use the same request. Ask: Write the one repair you made today.
 

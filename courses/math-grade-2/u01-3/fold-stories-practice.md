@@ -26,5 +26,3 @@ Which explanation fits?
 My mark or drawing
 
 <div style="height: 1.15in; border: 1px solid;"></div>
-
-Invented for practice.

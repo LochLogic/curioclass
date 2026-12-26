@@ -1,0 +1,15 @@
+---
+piece: blank
+course: library-and-research-skills-grade-2
+unit: 3.1
+version: draft
+credit: Curio Class
+teacher_note: Back of the one day 16 page. Read every name and picture label aloud.
+---
+# Who made it? Why?
+
+The first line is done for you. Draw the other two.
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="100%" height="330" role="img" aria-label="Three makers on the left and three pictures on the right"><g fill="white" stroke="#183843" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="6" width="270" height="92" rx="6" fill="white" /><text x="139" y="44" font-family="Arial" font-size="23" fill="#102833" stroke="none" text-anchor="middle" font-weight="bold">Pond Museum</text><text x="139" y="76" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Two Kinds of Turtle</text><rect x="4" y="118" width="270" height="92" rx="6" fill="white" /><text x="139" y="156" font-family="Arial" font-size="23" fill="#102833" stroke="none" text-anchor="middle" font-weight="bold">Jo Pike</text><text x="139" y="188" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">The Singing Shell</text><rect x="4" y="230" width="270" height="92" rx="6" fill="white" /><text x="139" y="268" font-family="Arial" font-size="23" fill="#102833" stroke="none" text-anchor="middle" font-weight="bold">The seed shop</text><text x="139" y="300" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">Seeds for Sale</text><rect x="400" y="6" width="196" height="92" rx="6" fill="#cfe9f5" /><g transform="translate(498 44) scale(0.8)"><path d="M-40 28 V-26 h12 v8 h10 v-8 h12 v18 h12 v-18 h12 v8 h10 v-8 h12 V28Z" fill="#ffdf85" /><path d="M-8 28 V10 A8 8 0 0 1 8 10 V28Z" fill="white" /><path d="M0 -8 V-40 L20 -33 L0 -26" fill="#cfe9f5" /></g><text x="498" y="90" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">to tell a story</text><rect x="400" y="118" width="196" height="92" rx="6" fill="#cfe9f5" /><g transform="translate(498 156) scale(0.8)"><path d="M-36 -10 V28 H36 V-10" fill="none" /><path d="M-42 -10 L-34 -32 H34 L42 -10Z" fill="#ffdf85" /><rect x="-22" y="8" width="44" height="20" rx="2" fill="#cfe9f5" /></g><text x="498" y="202" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">to sell</text><rect x="400" y="230" width="196" height="92" rx="6" fill="#cfe9f5" /><g transform="translate(470 268) scale(0.8)"><ellipse cx="0" cy="-14" rx="14" ry="14" fill="#ffdf85"/><path d="M-26 26 Q0 -18 26 26 Z" fill="#cfe9f5" /><path d="M22 4 L46 -18" fill="none" /><rect x="46" y="-34" width="40" height="34" rx="2" fill="white" /><path d="M54 -24 h22 M54 -14 h16" fill="none" /></g><text x="498" y="314" font-family="Arial" font-size="20" fill="#102833" stroke="none" text-anchor="middle">to teach</text><path d="M274 52 L400 276" fill="none" stroke-width="4"/></g></svg></div>
+
+We made up these makers for practice.

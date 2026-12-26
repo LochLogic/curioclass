@@ -10,7 +10,7 @@ use: "Introduce essay components on day 24 and revisit selected snippets through
 days: "24 to 27"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: 2026-12-20
 ---
 
 <!-- reading-text:start -->
@@ -26,7 +26,7 @@ Their ideas about the form show different ways to keep track.
 
 ### Ed's concern
 
-Ed recalls a group leaving supplies in the hall. “No one on the hall committee could reach them,” he says.
+Ed recalls a group leaving supplies in the hall. “How would we tell somebody their time was up?” he asks.
 That experience explains why he looks for a pickup date on Maren's form.
 
 ## A second evidence group
@@ -50,3 +50,7 @@ It leaves room for people who may move.
 ## Use notes
 
 Show one component or evidence group at a time using the released “Broccoli” form scene. On day 24, look at what each component does and whether headings help an unfamiliar reader. Use plain margin labels by day 27.
+
+## Sources
+
+- Curio Class, *The Next Harvest*, “Broccoli,” 2026. Both quotations come from the shelf request.

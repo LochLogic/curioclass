@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 1
 credit: ours
-teacher_note: Keep covered until 2. Smoke drifts through an open window at Emi's school. The class holds story circle in another wing, away from that window. The air is cleaner there.
+teacher_note: Keep covered until 2. Smoke drifts through an open window at Emi's school. The class holds story circle in another wing, away from that window.
 ---
 
 # Day 45 · 2

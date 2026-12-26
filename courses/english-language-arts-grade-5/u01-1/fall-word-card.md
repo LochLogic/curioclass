@@ -5,7 +5,7 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Private word card
+# Word card
 
 unoccupied
 

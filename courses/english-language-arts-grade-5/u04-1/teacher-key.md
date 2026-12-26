@@ -13,7 +13,7 @@ Teacher only. Open the key after the initial work is collected. Use unrelated re
 
 Written exit. Table continued, Lakes, fresh and Rivers, freshwater column.
 
-In the freshwater grid, a whole cell represents one hundredth of all freshwater. Point to about 0.26 cell for fresh lakes and 0.006 cell for rivers. Label both and say that together these two surface stores fill less than one cell. Accept an inset or approximate marks with exact labels.
+One cell stands for one hundredth of all freshwater. Label fresh lakes 0.26 of a cell and rivers 0.006 of a cell. Together they occupy less than one cell, so only a small share lies in these readily reached surface stores. Accept approximate pointers with exact labels. Access alone does not establish drinking safety.
 
 - Error A. Fresh lakes fill 0.007 of a freshwater cell.
 
@@ -21,7 +21,7 @@ In the freshwater grid, a whole cell represents one hundredth of all freshwater.
 
 Written exit. Oral statement paragraph 2; both day 125 display captions.
 
-Warmer conditions and dry soils meant earlier, lower runoff, and managers responded basin by basin. The global grids use different wholes: the pale part of the all-water grid includes some salt water, so it cannot tell how much freshwater reaches a basin. Give two supported ideas using the speech and display.
+Warmer conditions and dry soils meant earlier, lower runoff, and managers responded basin by basin. The global grids use different wholes: the pale part of the all-water grid includes some salt water, so it cannot tell how much freshwater reaches a basin. Accept any two true ideas, one from the talk and one from the display, such as these.
 
 - Error A. All pale cells count freshwater.
 - Error AS. Low runoff made the western climate hotter.
@@ -30,7 +30,7 @@ Warmer conditions and dry soils meant earlier, lower runoff, and managers respon
 
 Written exit. A city water manager sentence 2; A federal researcher sentences 1 and 2.
 
-Both describe scarcity. Entsminger reports that southern Nevada used less water despite population growth. Stern emphasizes unusually dry years across western states. City savings and regional drought can happen at the same time.
+Both accounts concern water in a dry time, and their focus differs. Entsminger reports that southern Nevada used less water despite population growth. Stern emphasizes unusually dry years across western states. Saying that city savings and regional drought can happen together is welcome but not needed.
 
 - Error A. The city's population figures show how dry the western states were.
 - Error V. Both people gave accounts.
@@ -39,7 +39,7 @@ Both describe scarcity. Entsminger reports that southern Nevada used less water 
 
 Written exit. A farmer and rancher sentences 3–5; Colorado River Indian Tribes sentences 4–6.
 
-O'Toole's valley benefited from an earlier reservoir, evidence for improving storage. The nation's choice to leave farmland unused kept water in Lake Mead, evidence for voluntary conservation and its ability to make decisions about its own water.
+O'Toole's valley benefited from an earlier reservoir, evidence for improving storage. The nation's choice to leave farmland unused kept water in Lake Mead, evidence for voluntary conservation and its ability to make decisions about its own water. Any one point is enough for the farmland, such as voluntary agreements, the nation’s say over its water or wider participation.
 
 - Error A. The earlier reservoir shows leaving fields idle worked.
 - Error V. The accounts are O’Toole and Flores.
@@ -68,3 +68,23 @@ Independent check. Final sentence, contrast after retain.
 Keep or hold. Covered soil stays damp while bare soil loses water.
 
 - Error B. Very large.
+
+## Skills 124
+
+Dictate geologist and instruction with print covered. Then open the water table opening. Accept per·ma·nent, lasting all year or for a long time. Allow another sound division that keeps the word parts whole.
+
+## Skills 125
+
+Dictate structure and geology with print covered. Then open the water table opening. Accept es·ti·mate, a careful guess that is close but not exact. Allow another sound division that keeps the word parts whole.
+
+## Skills 126
+
+Dictate hydration and hydraulic with print covered. Then open the account openings. Accept es·tab·lish·ed, set up in a way that is official. Allow another sound division that keeps the word parts whole.
+
+## Skills 127
+
+Dictate aqueduct and hydropower with print covered. Then open accounts 127. Accept pro·duct·ive, able to grow or make a lot. Allow another sound division that keeps the word parts whole.
+
+## Skills 128
+
+Dictate hydrant and aquatics with print covered. Then open search 128. Accept re·cov·er·ed, got back so it could be used again. Allow another sound division that keeps the word parts whole.

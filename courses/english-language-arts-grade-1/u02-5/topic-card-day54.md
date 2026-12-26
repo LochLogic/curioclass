@@ -4,7 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Before copying, draw a low sun, long shadows in a field and a snowman in the three boxes. Read both bread lines with the same voice. Scan each picture choice and each sentence choice separately.
+teacher_note: Before copying, draw long shadows in a field, a low sun and a snowman in the three boxes. Read both bread lines with the same voice. Scan each picture choice and each sentence choice separately.
 ---
 # Two sentences
 

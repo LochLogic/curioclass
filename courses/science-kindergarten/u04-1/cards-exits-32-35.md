@@ -21,26 +21,26 @@ Prepare only the picture faces for children. Use bold outlines, no answer labels
 
 ## Day 33
 
-**Cards.** A sunflower being watered and a goat drinking at a trough.
-**Spoken 33a:** "Invented for practice. Cards: a sunflower being watered and a goat drinking at a trough. Tell me one thing both of them need."
-**Picture.** Two sunflower pots, both watered. One stands in the light and looks green. The other stands in a closed box and looks pale and bent.
-**Spoken 33b:** "Invented for practice. Two sunflower pots, both watered. One stands in the light. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well."
+**Cards.** A watering can tipped over a sunflower in a pot, with drops falling on the soil. A goat with its mouth in a trough of water.
+**Spoken 33a:** "Invented for practice. Two cards: a sunflower in a pot and a goat at a trough. Look at what is happening on each card. Tell me one thing both of them need."
+**Picture.** Two sunflower pots, both watered. One stands on a sunny windowsill and looks green. The other stands in a closed box, drawn with the front cut away, and looks pale and bent.
+**Spoken 33b:** "Invented for practice. Two sunflower pots, both watered. One stands on a windowsill. The other stands in a closed box. Look at how each one looks. Touch the pot that looks well. Then show me what that pot gets that the other pot does not."
 
 **Response.** Name the shared need and show it by gesture, picture or pointing to both uses. Then touch one pot and point out its surroundings.
 
 ## Day 34
 
 **Cards.** A goat eating grass and a sunflower being watered.
-**Spoken 34a:** "Invented for practice. Cards: a goat eating grass and a sunflower being watered. Touch the one that eats."
+**Spoken 34a:** "Invented for practice. Two cards: a goat and a sunflower. Look at what is happening on each card. Touch the one that eats."
 **Picture.** A cow with hay and a cat with fish. Cards: yes, no.
-**Spoken 34b:** "Invented for practice. A cow with hay and a cat with fish. Do the cow and the cat eat the same? Touch yes or no."
+**Spoken 34b:** "Invented for practice. Two cards: a cow and a cat, each with its food. Do the cow and the cat eat the same? Touch yes or no, then show me how you know."
 
 **Response.** Touch the eater. Next show a yes or no card and point out the two foods.
 
 ## Day 35
 
 **Picture.** A hillside. Cards: a bush in the open sun with full green leaves; a bush under a thick roof of branches with a few pale leaves; a chipmunk holding a seed; a hiker eating a sandwich.
-**Spoken 35a:** "Invented for practice. Two bushes on a hillside: one stands in the open sun with full green leaves, and one stands under a thick roof of branches with a few pale leaves. Touch the bush that gets the light it needs."
+**Spoken 35a:** "Invented for practice. Two bushes on a hillside. Look at where each bush stands and at its leaves. Touch the bush that gets the light it needs."
 **Spoken 35b:** "Invented for practice. Same hillside cards. The chipmunk eats seeds. Tell me what the hiker eats."
 
 **Response.** Touch one bush. Name the food and keep a finger on the food pictured.

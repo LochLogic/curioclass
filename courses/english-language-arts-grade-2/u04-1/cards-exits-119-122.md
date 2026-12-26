@@ -4,6 +4,7 @@ course: english-language-arts-grade-2
 unit: 4.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards, days 119 to 122
 
@@ -15,7 +16,7 @@ Mix the three pictures before numbering their places. Accept the arranged cards 
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 119 (s04-X119v2).** Reread aloud twice the winter part of the fable, from "One cold morning" to the end. Show the three picture cards in a mixed row: the ants handing out grain, the grasshopper asking, the grasshopper wrapping her wings. Say: "Put the pictures in the order the story tells."
+- **Day 119 (s04-X119v2).** Reread aloud twice the winter part of the fable, from "One cold morning" to the end. Show the three picture cards in a mixed row: the grasshopper wrapping her wings, the ants handing out grain, the grasshopper asking. Say: "Put the pictures in the order the story tells."
 - **Day 119 (s04-X119bv2).** Same part and pictures. Say: "Tell how you know the wings come last."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -28,7 +29,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 120 (s04-X120v2).** Reread aloud twice the summer talk, from "Come and sing with me!" to "Why should I worry?" Show two picture cards: the ant telling the grasshopper to store food; the ants opening their store in winter. Say: "A fable says: listen when a friend warns you. Mark the picture of the event that shows it."
+- **Day 120 (s04-X120v2).** Reread aloud twice the summer talk, from "Come and sing with me!" to "Why should I worry?" Show two picture cards: the ants opening their store in winter; the ant telling the grasshopper to store food. Say: "A fable says: listen when a friend warns you. Mark the picture of the event that shows it."
 - **Day 120 (s04-X120bv2).** Same part. Say: "Tell why that event teaches it."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
@@ -54,8 +55,8 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 122 (s04-X122v2).** Reread aloud twice the part where winter comes in each telling: the first telling, paragraph 7, then the second telling, paragraph 2. Show two picture cards: a cold wind blowing over a bare field; the ants handing out grain at their nest. Say: "Mark the picture that shows what is the same in both tellings."
-- **Day 122 (s04-X122bv2).** Same parts. Say: "Say what changes in that part."
+- **Day 122 (s04-X122v2).** Reread aloud twice the part where winter comes in each telling: the first telling, paragraph 7, then the second telling, paragraph 2. Show two picture cards: the ants handing out grain at their nest; a cold wind blowing over a bare field. Say: "Mark the picture that shows what is the same in both tellings."
+- **Day 122 (s04-X122bv2).** Same parts. Say: "Say one thing that is different in the two tellings of that part."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.
 

@@ -4,6 +4,7 @@ course: english-language-arts-grade-1
 unit: 2.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 # Exit cards and teacher key, section 2.1
 
@@ -13,7 +14,7 @@ Teacher copy. Keep the key covered. Prepare plain line drawings or loose strips 
 
 Topic exit, 10 minutes. 30 private turns of 15 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X34v2** Reread page 5 of Sky Patterns aloud: "The moon has a pattern too. Some nights it is round and bright. Some nights it is a thin curve. Then it grows round again." Show a class record card, a drawing of a thin moon and, a week later, a round moon, and read it aloud: "We saw a thin moon. Later we saw a round moon." Say: "Connect what we saw to the fact on the page. Use because or so." Show: fingers. Read three answers (1, we saw a moon; 2, it was cloudy; 3, the moon has a pattern); every child holds up 1, 2 or 3.
+**s02-X34v2** Reread page 5 of Sky Patterns aloud: "The moon has a pattern too. Some nights it is round and bright. Some nights it is a thin curve. Then it grows round again." Show a class record card, a drawing of a thin moon and, a week later, a round moon, and read it aloud: "We saw a thin moon. Later we saw a round moon." Say: "Connect what we saw to the fact on the page. Use because or so."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -23,7 +24,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X35v2** Reread two parts aloud. From the tale, page 5: "The Sun and the Moon climbed up to sit on the roof." From Sky Patterns, page 1: "The sky has the sun, the moon and the stars." Show two pictures: the Sun and the Moon on a roof, and children looking at the sky. Say: "Point to the picture that goes with the story words."
+**s02-X35v2** Reread two parts aloud. From the tale, page 5: "The Sun and the Moon climbed up to sit on the roof." From Sky Patterns, page 1: "The sky has the sun, the moon and the stars." Show two pictures: children looking at the sky, and the Sun and the Moon on a roof. Say: "Point to the picture that goes with the story words."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -45,7 +46,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**s02-X37v2** Reread the end of page 2 aloud, from "Build a very big compound" to "it must be huge." Show three pictures: the Sun listening to the Water, the fish, and the Sun asleep. Say: "Point to the picture that shows what the Sun could learn here."
+**s02-X37v2** Reread the end of page 2 aloud, from "Build a very big compound" to "it must be huge." Show three pictures: the fish, the Sun listening to the Water, and the Sun asleep. Say: "Point to the picture that shows what the Sun could learn here."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
@@ -57,7 +58,7 @@ Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets i
 
 **s02-X38av2** Reread page 3 of the tale aloud. Show three scene cards: the Sun and the Moon building the wall, the Moon smiling at the door, the Sun inviting the Water. Say: "Put the three scenes in order."
 
-**s02-X38bv2** Read page 3 again. Show two pictures: the Sun building the big compound he promised, and the Sun's small house. Say: "Point to the picture that shows a lesson this page could teach."
+**s02-X38bv2** Read page 3 again. Show two pictures: the Sun's small house, and the Sun building the big compound he promised. Say: "Point to the picture that shows a lesson this page could teach."
 
 Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 

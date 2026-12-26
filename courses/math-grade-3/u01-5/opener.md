@@ -17,4 +17,4 @@ Print one assessment bar sheet and answer stub per learner. Give an enlarged gra
 
 Review private Return and repair. Distribute the graph assessment feedback and day 20 cue in one packet. In Scales, expand one picture into its objects and rebuild equal increments. In Comparisons, align the bars, then bracket counts that must be joined. In Groups, use one array to review addends, labels, equal rows and what stays the same after turning. Use paper squares or drawn marks. Students work with a partner and exchange jobs, while you hear two students at 45 seconds each in each rotation. Keep the roster private, including any passes.
 
-Choose one fresh, independent transfer question for each learner. Keep keys covered until responses have been collected. Put a private cue and the actual hearing roster in the next unit's folder. Keep any missing evidence pending.
+Choose one fresh, independent transfer question for each learner. Prepare a private row from Teacher Key for My Next Try for each learner. Give it only after collecting first responses. Put a private cue and the actual hearing roster in the next unit's folder. Keep any missing evidence pending.

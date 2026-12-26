@@ -113,31 +113,31 @@ Wrong: The notebook story because every narrator is the poet. (x).
 
 ## s01-P1-5
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; September 4, the first gate try
 
-Prompt: Date a notice or labeled sketch for your notebook. Choose something ordinary or invented.
+Prompt: Name one small thing Ben notices in his first gate try. Then date a notice of your own about something ordinary or invented. You may use a labeled sketch.
 
-Answer: Any dated notice or labeled sketch; private, unjudged writing sample, no required personal disclosure.
+Answer: Ben notices the gate or its noise. Then any dated notice or labeled sketch; private, unjudged writing sample, no required personal disclosure.
 
-Look for: Ungraded folder work. Retain the actual dated response and any support; do not score or display it.
+Look for: Check the named detail against the first gate try. | Ungraded folder work. Retain the actual dated response and any support; do not score or display it.
 
-Samples: Any dated notice or labeled sketch; private, unjudged writing sample, no required personal disclosure. | A child is required to share a private family story.
+Samples: Ben notices the noise. Sept. 5: The tap drips on a spoon. | Ben notices a wheelbarrow.
 
-Wrong: A child is required to share a private family story. (x).
+Wrong: Ben notices a wheelbarrow. (O).
 
 ## s01-P1-6
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; September 4, the second gate try
 
-Prompt: Read sunset and robot. Mark their syllables. Check the spelling of latch in the reference.
+Prompt: In the second gate try, find the word that tells when Ben caught the gate. Mark its syllables. Then find the word that names the loose part. Check its spelling in the reference.
 
-Answer: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
+Answer: be/fore: be is an open syllable with a long vowel; fore ends with silent e. The loose part is the latch. Compare latch letter by letter with the reference.
 
-Look for: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference.
+Look for: be/fore: be is an open syllable with a long vowel; fore ends with silent e. The loose part is the latch. Compare latch letter by letter with the reference.
 
-Samples: sun/set are closed syllables; ro/bot begins with an open syllable. Compare latch letter by letter with the reference. | sunset has one syllable; ro has a short o.
+Samples: be/fore; latch | befor; lach
 
-Wrong: sunset has one syllable; ro has a short o. (H).
+Wrong: befor; lach (AL).
 
 ## s01-P1-7
 

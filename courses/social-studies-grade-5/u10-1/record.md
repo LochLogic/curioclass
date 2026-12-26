@@ -19,7 +19,7 @@ Exit tickets 147 ____ 148 ____ 149 ____ 150 ____ 151 ____ 152 ____
 
 P1 gain ____ contributors ____ beneficiaries ____ limit ____
 
-P2 audience ____ reason ____ P3 idea ____ readings ____
+P2 audience ____ reason ____ P3 idea and first meaning in topic ____ second ____
 
 P4 facts and readings for each question ____ ____
 
@@ -31,7 +31,7 @@ P8 credited detail and link by work ____ ____ ____
 
 P9 development ____ P10 claim ____ links ____ ____ ____
 
-P11 claim ____ test ____ improvement ____ response retained ____
+P11 claim ____ test ____ improvement ____
 
 P12 local ____ regional ____ global ____ predictions and limits ____
 

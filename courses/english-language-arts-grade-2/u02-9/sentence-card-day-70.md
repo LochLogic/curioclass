@@ -23,7 +23,7 @@ ______________________________
 
 ## 3
 
-Make your simple sentence longer with a detail.
+Make your simple sentence longer. Add a part that tells where, when or who was with Jo.
 
 ______________________________
 
@@ -35,7 +35,7 @@ ______________________________
 
 ## 5
 
-Write one compound sentence about Jo.
+Write one compound sentence about Jo. Join two whole sentences with and.
 
 ______________________________
 
@@ -47,6 +47,6 @@ ______________________________
 
 ## 7
 
-Write your longer compound sentence again with its two parts swapped.
+Write your longer compound sentence again with the parts in a different order.
 
 ______________________________

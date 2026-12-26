@@ -23,6 +23,6 @@ One change I would try: ________________________________________
 
 Day 155 exit only. Copy both sentences on the back if there is no recording.
 
-Two complete sentences ____   Result explained ____   Cue words silent ____
+Two complete sentences ____   Result explained ____
 
 File or speaker number ________

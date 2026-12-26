@@ -17,9 +17,11 @@ Identify moving traffic as the danger and safer school access as the purpose. Us
 
 A person seeking a hearing needs to know which officials have power and what rights could help them challenge unfair treatment.
 
+Note. Accept either half, powers or rights, when it is tied to the person's need.
+
 ## s05-X61
 
-National taxes could pay debts, but opponents feared losing state control.
+National taxes would let Congress pay debts without depending on the states. The others feared a stronger national government would take decisions away from the states.
 
 ## s05-X61b
 
@@ -27,7 +29,9 @@ Population gives the larger state more House seats. Equal Senate seats protect s
 
 ## s05-X62
 
-Accepting a disputed count let delegates with opposing demands agree to stay together.
+Some delegates wanted all enslaved people counted, to give more House seats to states that held people in slavery. Others opposed counting them. Neither side got its whole demand. Both accepted three-fifths so the states could stay together. Accept that others did not want seats to reward the forced trade in enslaved people.
+
+Note. Wilson's line copied from X62 earns no mark alone. The answer must give both demands and the reason for agreeing. The larger count was about power for the states that held people in slavery, not about helping the people counted. They had no vote and no say in the bargain. Agreement among delegates did not make it fair. This question does not score those points. If an answer says the larger count was meant to help enslaved people, or that agreeing made it fair, write a cue for day 63.
 
 ## s05-X62b
 
@@ -35,15 +39,19 @@ Compared with excluding enslaved people from the count, slaveholding states gain
 
 ## s05-X63
 
-Accept supported links, including elected council to republican government, binding officials to the oath, written limits to the detention safeguard, speaking to liberty, bridges to general welfare and hearings to justice. Excluding women contradicts equality. Justice is an aim, not an equal-rights guarantee.
+Accept supported links, including elected council to republican government, binding officials to the oath, written limits to the detention safeguard, speaking to liberty, bridges to general welfare and hearings to justice. Excluding women contradicts equality.
+
+Note. Not needed for credit: justice is an aim, not an equal-rights guarantee.
 
 ## s05-X63b
 
-The President promises faithful service and must preserve, protect and defend the Constitution.
+The President must still follow and protect the Constitution. The oath is a formal promise to serve faithfully and defend it, so the President's own wishes do not come first.
 
 ## s05-X64
 
-Congress makes the river law. Executive officials administer it. A court interprets and applies law to resolve the challenge.
+The legislative branch makes laws. Congress made the river law. The executive branch carries laws out. National officials put the river law to work. The judicial branch interprets laws in cases. The court decides the challenge.
+
+Note. Each mark needs the branch's name and its job. Copying the card alone earns no mark.
 
 ## s05-X65
 
@@ -51,11 +59,11 @@ The President chooses a nominee but needs Senate consent for this appointment. T
 
 ## s05-X66
 
-Federal regulates foreign trade. State licenses drivers. Local repairs pipes.
+Federal regulates foreign trade. State licenses drivers. Local repairs pipes. Accept national for federal.
 
 ## s05-X66b
 
-Voters replaced appointment with election. The officer still maintains pipes.
+The way of choosing changed. The council once appointed the supervisor and voters now elect the supervisor. The job stayed the same. Both supervisors took care of the pipes.
 
 ## s05-X67
 
@@ -71,11 +79,13 @@ The Ninth prevents the list from denying other rights people keep. The Tenth lim
 
 ## s05-X70
 
-Interruptions prompted turns for fair participation. Fatal fires prompted alarms for earlier warning. Requests such as the 1777 petition preceded protection against congressional interference with petitioning. No proof of direct causation or guaranteed relief.
+Interruptions prompted turns for fair participation. Fatal fires prompted alarms for earlier warning. Requests such as the 1777 petition came before a protection that keeps Congress from blocking requests to put wrongs right.
+
+Note. Not needed for credit: the petition does not prove what caused the amendment, and the right does not promise relief. Do not credit a claim that it does.
 
 ## s05-X71
 
-Jefferson tells Madison people deserve express guarantees against every government. Madison asks Congress to heed demands from constituents and ease public anxiety.
+Jefferson wrote privately to Madison. The letter gives his own view that a just government should state people's rights. Madison spoke to the House, which could act. The speech reports that many people had asked for amendments and that Congress could calm their worries. The letter shows one leader's principle. The speech shows public demand.
 
 ## s05-X72
 
@@ -87,19 +97,25 @@ From 1754 at left, offsets in years are war 0, independence 22, Articles agreed 
 
 ## s05-Q1
 
-Credit each supported link separately. Jury protects individual rights. Rejecting titles opposes official rank distinctions, an equality ideal. Supreme law binds judges under rule of law. Welfare names common well-being. Barring legislative punishment limits government. Elected lawmakers represent voters. Accept other justified links covering all six.
+1 General welfare. Government should serve everyone's well-being. 2 Representative democracy. Voters choose lawmakers to act for them. 3 Equality. No one gets a rank above others by title. 4 Limited government. Lawmakers may not punish a person without a trial. 5 Individual rights. A jury protects a person accused of a crime. 6 Rule of law. Even judges must follow the Constitution. Lines 4, 5 and 6 may trade principles when the explanation fits.
+
+Note. Credit each supported link separately.
 
 ## s05-Q1b
 
 Officials must swear or affirm support for the Constitution. Enslavement or unequal rights for women contradict full equality. Accept another documented exclusion.
 
+Note. The first mark needs the promise explained in the child's own words, such as officials must follow the Constitution. The P line copied alone does not explain it.
+
 ## s05-Q2
 
-Legislative makes law, executive carries it out, judicial interprets law in cases. The veto is an executive check, not the whole executive job.
+Legislative makes law, executive carries it out, judicial interprets law in cases. The veto is an executive check, not the whole executive job. Accept Congress, the President and the courts in place of the branch names.
 
 ## s05-Q2b
 
-Presidential veto checks Congress. Congressional override checks the President. Accept judicial review with a conditional constitutional limit. A hearing alone proves no invalidity.
+The President's veto is an executive check on Congress. It stops the bill unless Congress acts again. The override is a legislative check on the President. It passes the bill despite the veto. Accept judicial review with a conditional constitutional limit. A hearing alone proves no invalidity.
+
+Note. Two checks earn the two marks. Each needs the check and who it limits. Judicial review may replace either one. Lines copied from H with no limit named earn no mark.
 
 ## s05-Q3a
 
@@ -107,11 +123,11 @@ National Congress raises revenue. State sets schooling rules. Town provides loca
 
 ## s05-Q3b
 
-State legislatures once chose them and voters now elect them.
+State legislatures lost the power. Voters gained it.
 
 ## s05-Q3bd
 
-Senators still make national laws with the House.
+Senators still help make national laws. In both times a bill must pass the Senate as well as the House.
 
 ## s05-Q3c
 
@@ -123,7 +139,9 @@ Stronger national action could fix funding weakness but threatened state control
 
 ## s05-Q4b
 
-The demand threatened agreement, so the bargain helped retain states. Counting three-fifths of the enslaved population increased slaveholding states' House seats and presidential electors against a count excluding them. Enslavers gained power while enslaved people gained no vote or freedom.
+Davie warned that North Carolina would refuse union below that count, so the bargain helped keep states together. Counting three-fifths of the enslaved population gave slaveholding states more House seats than leaving them out. Enslavers gained power while enslaved people gained no vote or freedom.
+
+Note. Accept presidential electors as well as House seats. Do not require them. The record keeps one space for union and one for harm. Harm needs the enslavers' gain and what enslaved people did not gain.
 
 ## s05-Q5
 
@@ -131,21 +149,25 @@ Some women voted under state rules, as Cheston did. Women could own property, ye
 
 ## s05-Q6a
 
-Two-thirds of each house proposed. Legislatures in three-fourths of states ratified. No presidential approval.
+Two-thirds of each house proposed. Legislatures in three-fourths of states ratified. No presidential approval. Three-fourths of the states is enough for the state threshold.
 
 ## s05-Q6b
 
-1 First, press freedom. 2 Second, keep and bear arms. 3 Third, peacetime owner consent. 4 Fourth, reasonable searches and specific warrants. 5 Fifth, no double jeopardy. 6 Sixth, counsel or speedy public criminal trial. 7 Seventh, qualifying civil jury. 8 Eighth, no excessive bail. 9 Ninth, unlisted rights retained. 10 Tenth, undelegated powers not barred to states reserved to states or people. Judge each match separately. A missing warrant alone does not prove illegality.
+1 Fourth, reasonable searches and specific warrants. 2 Ninth, unlisted rights retained. 3 First, press freedom. 4 Eighth, no excessive bail. 5 Second, keep and bear arms. 6 Tenth, undelegated powers not barred to states reserved to states or people. 7 Sixth, counsel or speedy public criminal trial. 8 Third, peacetime owner consent. 9 Fifth, no double jeopardy. 10 Seventh, qualifying civil jury. Judge each match separately. A missing warrant alone does not prove illegality.
 
 ## s05-Q7a
 
-Broad orders risked searches without evidence. The amendment bars unreasonable searches and seizures and requires supported, specific warrants. Accept accurate explanations of a responsive limit.
+Broad orders let officers search without evidence. Probable cause and sworn support mean officers need a good reason before they get a warrant. Specifics mean a warrant must name the place, so officers cannot search anywhere they like.
+
+Note. One mark for the problem and one for two rules tied to it. Accept any two rules printed under IV.
 
 ## s05-Q7b
 
-A identifies general warrants as a danger. B reports calls for federal limits to prevent abuse and build trust. Give the comparison point for complementary findings.
+A names the danger of broad search orders, but it is a state document from 1776 and says nothing about the national government. B shows that states wanted limits on national power in 1789, but it never mentions searches. Together they give the danger and the demand for a national limit.
 
 Score the paragraph as one response. Count one point for each selected and attributed detail and one for reasoning supporting the claim.
+
+Note. Give the one comparison point when both are present.
 
 ## s05-Q7c
 
@@ -155,7 +177,9 @@ Score the paragraph as one response. Count one point for each selected and attri
 
 ## s05-Q7claim
 
-Accept any supported position such as limiting arbitrary federal searches.
+A supported position, such as limiting arbitrary federal searches.
+
+Note. The record has no separate space for the claim. Score it inside "reasoning for claim".
 
 ## s05-Q7find
 
@@ -181,11 +205,11 @@ Two-thirds of each house can override the veto.
 
 ## s05-R75-2
 
-One person's control cannot establish a national promise to everyone.
+One woman's case cannot show what was true for all women. Husbands generally controlled married women's property. The original Constitution did not guarantee women equal property rights.
 
 ## s05-R75-3
 
-Legislatures in three-fourths of states ratify, without presidential approval.
+Legislatures in three-fourths of the states must ratify it. The President does not need to approve because the President has no vote on amendments.
 
 ## s05-R75-3a
 
@@ -193,19 +217,21 @@ Two-thirds in each house.
 
 ## s05-R75-4
 
-Other rights people retain even when unlisted.
+The Ninth says that listing some rights does not cancel other rights people keep. A right missing from the list is not proof that people lost it.
 
 ## s05-R75-4b
 
-Peaceable assembly excludes violent attacks.
+The First Amendment protects peaceable assembly. Peaceable means without violence. A crowd that attacks people is outside the protection.
+
+Note. Accept peaceful for peaceable. Saying only that attacks are not protected turns the headline around and earns no mark.
 
 ## s05-R75-4c
 
-Those remaining powers, not a list of freedoms.
+The states or the people keep it, because the Constitution did not give it to Congress or forbid it to the states. The Tenth is about powers. It is not a list of freedoms.
 
 ## s05-R75-5
 
-A shows demand for protection. B supplies a concern that a limit could address.
+A shows that townspeople asked for the protection, but it gives no reason. B gives a reason, the fear that officers could silence people, but it does not show that the public asked.
 
 ## s05-R75-6
 
@@ -213,11 +239,15 @@ Accurate bands sharing 1926 through 1928 inclusive.
 
 ## s05-R75-7
 
-Equal state seats concerned the Senate. The separate population rule affected House seats and presidential electors.
+Equal state seats concerned the Senate. The Three-Fifths count was a separate rule for population and House seats.
+
+Note. Accept presidential electors too. Do not require them.
 
 ## s05-R75-7d
 
 The Three-Fifths count allocated representation without giving enslaved people votes.
+
+Note. Score the correction that enslaved people got no votes. A statement about House seats alone does not correct the label.
 
 ## s05-R75-7r
 
@@ -229,7 +259,7 @@ The Three-Fifths agreement strengthened enslavers without giving enslaved people
 
 ## s05-R75-8
 
-Election replaced appointment. Food inspection continued.
+The way of choosing changed. The council appointed the first inspector and voters elected the new one. The job of checking food stalls stayed the same.
 
 ## s05-R75-8c
 
@@ -237,11 +267,11 @@ Local government.
 
 ## s05-R75-9
 
-State sets the requirement and local staff apply it.
+Two levels share the work. The state government made the rule. The local government checked that the school followed it.
 
 ## s05-R75-11
 
-No. The specific authorization limits inspection to public bridges.
+No. The introduction states an aim and gives no power. The body lets the council inspect only public bridges.
 
 ## s05-R75-11a
 

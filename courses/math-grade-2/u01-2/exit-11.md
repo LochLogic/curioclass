@@ -27,5 +27,3 @@ My question  __________________________________________
 What is the answer to your question?
 
 My answer  ______
-
-Invented for practice.

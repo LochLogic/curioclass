@@ -4,9 +4,11 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold for day 29 Exit ticket. Print one half slip per student. Collect the first response.
+teacher_note: Release only in Exit ticket on day 29. Print one per student.
 ---
 # The tile in the wall
+
+Name: ____________________________    Date: ______________
 
 **A. Story.** Imani saved a chipped tile from the old reading room. In the rebuilt room, she set it into the wall at eye level where old readers could find it.
 
@@ -14,10 +16,10 @@ teacher_note: Hold for day 29 Exit ticket. Print one half slip per student. Coll
 
 **C. Plan caption.** Wall recess for a display tile. A separate beam carries the weight above it.
 
-What claim about rebuilding can you support with Imani’s choice and the builders’ evidence?
+**What claim about rebuilding can you support with Imani’s choice, the test note and the plan caption?**
 
-____________________________________________________________________________
+Put A, B or C beside each detail you use.
 
-____________________________________________________________________________
-
-____________________________________________________________________________
+| Claim and evidence |
+|---|
+| <br><br><br><br><br><br><br><br><br><br><br><br><br>&nbsp; |

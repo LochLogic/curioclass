@@ -131,4 +131,4 @@ Commit the plans, the filed reports and stamps.csv in one pull request (`Closes 
 in and every stamps.csv row from both sides kept; list the checks you ran and their results, the facts marked
 "browser check" or "from memory", and anything for the layer above.
 
-Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, data/docs-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.
+Never open (data/homes.csv kinds never-touch, state, blind; scripts/homes.py briefs keeps this line): .claude/, docs/Return/, Gemini/, Gemini.*, data/media-manifest.txt, any path containing ela-6, docs/reviews/*reconcile*.

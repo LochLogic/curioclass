@@ -1,0 +1,31 @@
+STATUS: PASS
+Line: section english-language-arts-grade-5 2.3
+
+Read in full: the section plan u02-3.md, its six pieces (opener, question-and-note, aspect-sort, discussion-record, cold-e-responses, cold-e-discussion-responses), the three days d052 to d054, and the layers above (s02.md rows for 52 to 54 and E, days.csv rows, items for X52 to X54 and A53/A54, handbacks, skills-sequence, DEFAULTS, ENGINES, texts 01, 02, 03 and packet E). Checks run before and after fixes. The plan agrees with days.csv (days, kinds, minutes 16 for 52 Teach and Together; 90 for 53 and 54), with the items it owns (53A to C, 54A to G), and with the unit plan's release rule for E. Pieces carry no keys. Two FIRM found, both fixed in the plan; one of them also needs the named items.csv change below.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u02-3.md:52 (section 3, day 52 stems) | FIRM | key | The printed stems of X52c ("for a possible frog decline") and X52d ("as possibly declining") hand the child the answer to X52e (the certainty word "possible"). The plan quoted them as data. | Plan now quotes the new stems (see Data fixes). Data must change to match. |
+| u02-3.md section 6, Days 52, 53 and 54 Word study | FIRM | other | The plan's guided lists contradicted all three day pages and put reserved Skills exit words into guided work the day before: day 52 mapped and dictated geologist (S53 exit word); day 53 mapped and dictated geographical and geology (S54 exit words). | Plan lines now read as the days do: 52 map geode, geometric, biological, geometry, construction, dictate geometric, construction, "The design is geometric."; 53 map geometric, geometry, biological, structure, geode, dictate geometry, structure, "We study geometry."; 54 dictate geologist, construct, "We met a geologist." (map list unchanged). |
+| u02-3.md "Live route for 54" | FIRM | one-adult | While the teacher hears one group per 7½-minute window, groups outside their window had no named work (only groups four to six did). | Added: a group outside its window rereads corrected notes and E and marks the line it will bring; after its window it completes the private discussion record. Same sentence added to d054. |
+| u02-3.md section 3, 52 exit | SOFT | content | Welcome is modeled as the weak result in Teach, then is the distractor in the exit, so it can be ruled out from the lesson. | Use a different pair of distractors in a later pass; not a stop. |
+| u02-3.md section 3, 54 live route | SOFT | timing | Live route gives D five minutes, the unit plan 54D says ten. Workable (two ideas and one conclusion). | none |
+| u02-3.md section 6, Day 54 Response | SOFT | other | The retry task ("flag a claim the March record supports and its limit") is in no printed item. Directions are read aloud, so it runs. | Name a short task sheet or print a line on side 2. |
+
+Counts: 3 FIRM (fixed; one needs the data change below), 3 SOFT.
+Items whose printed task or key changed: none by me. Requested (coordinator): s02-X52c, s02-X52d (below).
+Data fixes for the lead:
+1. items.csv s02-X52c stem: "Which heading would you use to find out whether frogs are declining?" (was "...for a possible frog decline?"). Key unchanged ("Coquí frogs, page 18.").
+2. items.csv s02-X52d stem: "Besides ground coquí, which kind of coquí do the survey results name as declining?" (was "...does that entry name as possibly declining?"). Key unchanged ("Tree-hole coquí.").
+3. items.csv s02-X52b stem (SOFT): "Which detail there answers who led the Río Abajo work?" (the paragraph also names federal staff leading the El Yunque work, so "the work" alone is ambiguous; sample wrong answer already assumes this).
+4. skills-sequence.csv day 52 row disagrees with items.csv: exit_spell "geology; geographic" and exit_split "geo|met|ric" against X52S1 "geography, geological" and X52S2 "geographical"; its together_words (geologist; geometry; geographer; geography; geological) and dictation_words (geologist; geography) contain the item exit words and S53's. Align the row to the items (exit_spell geography; geological, exit_split ge|o|graph|i|cal) and drop geography and geological from its guided lists.
+For the layer above (s02.md): row 52 "Written response" repeats the X52c and X52d giveaway (see unit reader below). Row 54G Below sample is "Moving markers makes the soil wetter" (B); items, plan and A54G use "The map proves August was drier".
+For the unit reader: s02.md line 105: change "for a possible frog decline" and "name as possibly declining" to the new X52c and X52d stems above. s02.md line 224: align the 54G Below sample with the data (or the reverse).
+For the layers below: none open. d052 to d054 changes: d054 live-route sentence; d053 Before class now says "Preview the hurricane extract privately; offer Recording a Quiet Plot." (the plan's "preview" was missing).
+Checked / not checked:
+- Checked: minutes (sum to 90, match check_min and opens_min), owned item ids and stems against plan quotes, E release rule (E1/E2 sentence one, E3 sentences one and two, rest at G), keys for 53A to C and 54G against packet E and 02, 03 text, role cards, handbacks and Tomorrow hand-offs 52 to 55, safety and the quiet-plot route.
+- Not checked: art (none), the live school pages behind the Welcome search, items outside 2.3, Skills routine boilerplate beyond what the days use.
+The read found 3 FIRM. Fixed and re-checked: 1 (plan stems; data change pending), 2 (plan word lists), 3 (plan and d054 live route).
+Checks after fixes: clean (daycheck 0 FAIL, unitplan PASS u02-3, dayshape no 2.3 line).
+
+<!-- read-hashes {"section:english-language-arts-grade-5:2.3": {"courses/english-language-arts-grade-5/u02-3/aspect-sort.md": "a2b3983dc3c8a992", "courses/english-language-arts-grade-5/u02-3/cold-e-discussion-responses.md": "c1effa898249d044", "courses/english-language-arts-grade-5/u02-3/cold-e-responses.md": "365ebce8cd60cf81", "courses/english-language-arts-grade-5/u02-3/discussion-record.md": "4c91d7f75a1083f8", "courses/english-language-arts-grade-5/u02-3/opener.md": "6fdf91be038d234c", "courses/english-language-arts-grade-5/u02-3/question-and-note.md": "787b8e8fc7c4ef42", "docs/courses/english-language-arts-grade-5/u02-3.md": "296df9499973899e"}} -->

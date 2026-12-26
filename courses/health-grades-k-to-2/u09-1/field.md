@@ -1,0 +1,13 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 9.1
+stretch: 9
+version: draft 1
+credit: ours
+teacher_note: Use separate stations for a goal, help, space, gear or thirst.
+---
+
+# School field day
+
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="180" viewBox="0 0 300 180" style="width:100%;height:auto;max-width:5.6in" role="img" aria-label="Picture cards" fill="none" stroke="#173b50" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="1.0" y="1" width="148.0" height="58" rx="5" stroke="#679096" stroke-width="1"/><g transform="translate(10.5 3.0) scale(1.125)"><path d="M17 14a7 7 0 1 0 14 0a7 7 0 1 0-14 0M13 31L20 23H28L35 31M20 23V34L16 43M28 23V34L32 43M20 34H28"/></g><g transform="translate(85.5 3.0) scale(1.125)"><path d="M6 9H42V21H6ZM4 28H44V34H4ZM10 34V42M38 34V42M12 21V28M36 21V28"/></g><rect x="151.0" y="1" width="148.0" height="58" rx="5" stroke="#679096" stroke-width="1"/><g transform="translate(198.0 3.0) scale(1.125)"><path d="M17 11a7 7 0 1 0 14 0a7 7 0 1 0-14 0M12 42V26Q24 13 36 26V42ZM20 22L24 32L29 22M21 32H27V38H21Z"/></g><rect x="1.0" y="61" width="148.0" height="58" rx="5" stroke="#679096" stroke-width="1"/><g transform="translate(10.5 63.0) scale(1.125)"><path d="M19 10a6 6 0 1 0 12 0a6 6 0 1 0-12 0M8 16L23 21L39 12M23 18V31L12 43M23 31L37 36L41 29"/></g><g transform="translate(85.5 63.0) scale(1.125)"><path d="M6 8H42V32H24L12 42V32H6ZM14 20H15M23 20H24M32 20H33"/></g><rect x="151.0" y="61" width="148.0" height="58" rx="5" stroke="#679096" stroke-width="1"/><g transform="translate(160.5 63.0) scale(1.125)"><path d="M5 44L17 5M43 44L31 5M24 42V32M24 25V16"/></g><g transform="translate(235.5 63.0) scale(1.125)"><path d="M19 10a6 6 0 1 0 12 0a6 6 0 1 0-12 0M8 16L23 21L39 12M23 18V31L12 43M23 31L37 36L41 29"/></g><rect x="1.0" y="121" width="148.0" height="58" rx="5" stroke="#679096" stroke-width="1"/><g transform="translate(10.5 123.0) scale(1.125)"><path d="M17 14a7 7 0 1 0 14 0a7 7 0 1 0-14 0M13 31L20 23H28L35 31M20 23V34L16 43M28 23V34L32 43M20 34H28"/></g><g transform="translate(85.5 123.0) scale(1.125)"><path d="M3 33a8 8 0 1 0 16 0a8 8 0 1 0-16 0M29 33a8 8 0 1 0 16 0a8 8 0 1 0-16 0M11 33L18 18H32L23 33H11M23 33L16 13H12H20M37 33L30 9H37"/></g><rect x="151.0" y="121" width="148.0" height="58" rx="5" stroke="#679096" stroke-width="1"/><g transform="translate(160.5 123.0) scale(1.125)"><path d="M17 14a7 7 0 1 0 14 0a7 7 0 1 0-14 0M13 31L20 23H28L35 31M20 23V34L16 43M28 23V34L32 43M20 34H28"/></g><g transform="translate(235.5 123.0) scale(1.125)"><path d="M9 17H39L35 43H13ZM12 28Q18 25 24 28T37 28M24 4Q15 14 24 14Q33 14 24 4"/></g></svg>

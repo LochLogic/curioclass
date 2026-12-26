@@ -11,7 +11,7 @@ For the teacher only.
 
 One teacher visits six tables of five. Each child gives one linked reason. Allow 20 seconds for the response and ten for a short note. Leave 30 seconds per table for moving. Give no feedback or points during the check.
 
-E1 lower above the hill, from sheets 1 and 2. E2 lower above the ridge, from sheet 4; circling sheets 4 and 5 also meets; the morning moon is accepted as a moon. E3 stars; on the day records the stars are not seen, not gone. An extra circle on sheet 3 (E1) or on the day records (E3) still meets. Error letters: A for E1, B and C for E2, D for E3.
+E1 lower above the hill, from sheet 1, sheet 2 or both. E2 lower above the ridge, from sheet 4; circling sheets 4 and 5 also meets; the morning moon is accepted as a moon. E3 stars; on the day records the stars are not seen, not gone. An extra circle on sheet 3 (E1) or on the day records (E3) still meets. Error letters: A for E1, B and C for E2, D for E3.
 
 
 Check the sun path from tree through roof to hill and the moon path from pole through barn to ridge. For the farm, look for visible stars on both clear dark nights and none visible by day. Require both night records as evidence. Record error D only for a claim that stars disappear by day. It never costs a core point.

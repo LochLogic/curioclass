@@ -9,17 +9,17 @@ credit: ours
 
 Oli for the remaining three pairs only. Then distribute both student panels. Read left to right, one row at a time. Both commit privately behind screens before speaking. Take both moves before names. No coaching.
 
-s03-E1c “Oli needs to fit a drawing into a folder. It sticks out. A teacher and a classmate are nearby.” “Show one move Oli could try.”
+s03-E1c “Oli needs to fit a drawing into a folder. It sticks out.” “Show one move Oli could try.”
 
-s03-E1d “Name someone Oli could ask.”
+s03-E1d Point and read evenly “Teacher. Classmate. Oli alone.” “Name someone Oli could ask.”
 
-s03-E2 “Inez puts red pencils with red, and blue with blue. Mark the part that shows the skill.” “What is Inez good at?”
+s03-E2 “Look at the picture of Inez. Mark the part that shows the skill.” “What is Inez good at?”
 
 s03-E3 “Both pages show Ren picking a bird picture and drawing it. A. I wonder how birds make a nest. I'll find out. B. This drawing will cover the tear in my page.” “Circle the page that shows Ren choosing something to learn about.”
 
 s03-E4a “Ari pulls a book out fast and bends its cover. The class game is about to start. The teacher asks children who damage books to stay and help fix them. A. The cover bent when I pulled the book. B. I found the book that way.” “Pick the words that tell how the cover bent.”
 
-s03-E4b “Game start. Later play. Cross out time or sketch a cost.” “Show what Ari might give up by telling.”
+s03-E4b “Game start. Later play. You can cross out or draw.” “Show what Ari might give up by telling.”
 
 s03-E5a “Jin wants to put a lid on a box of finished drawings. The lid keeps slipping. A classmate and the teacher are at the table.” “Draw how Jin could start.”
 

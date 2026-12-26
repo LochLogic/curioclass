@@ -25,4 +25,4 @@ Read every item aloud. Check each child's own simultaneous response before conti
 - Day 15 / Item s02-X15a: **Key:** fall slowly through the air. Wrong: make a garden look pretty is error D; dig into the soil has no letter.
 - Day 15 / Item s02-X15b: **Key:** thumb down; copy the wide flat wing shape, not the picture. Wrong: thumb up is error D.
 
-On days 13 and 15, after all responses are recorded, invite six short reasons as optional talk. Allow ten seconds per speaker. Note speakers separately. The thumb response belongs to every child.
+On days 13 and 15, after all responses are recorded, invite six short reasons as optional talk. Allow ten seconds per speaker. Note speakers separately. The thumb response belongs to every child. A reason is a note, not a step of the item: listen for the ears hearing and the legs moving on day 13, and for copying the wide flat shape on day 15.

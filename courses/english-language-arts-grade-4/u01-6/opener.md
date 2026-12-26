@@ -21,7 +21,11 @@ Essay structure is opening, two aspect sections, and a related ending. Inspect o
 
 ## Word work
 
-Day 20 establishes schwa as an unstressed vowel sound whose spelling must be checked, using pencil. Day 22 establishes stress as a syllable given greater emphasis: photograph/photography shifts stress; nation/national does not. Day 31 teaches scrib/script as writing; day 37 teaches tract as pulling through tractor/traction, after assessment collection. Familiar patterns and affixes are retrieved with a brief explanation when prior teaching is uncertain. Keep day 29 probe words off earlier practice.
+Use skills-key.md privately before class. Cut skills-paper.md into practice, spelling and daily boxes. Keep the two spelling lines separate from both practice and the printed word. Read the whole practice set aloud. Check a doubtful spelling by guide words. For a missed blend, return to the first lost sound, then blend again. A second miss goes to the small group. Use the current log to choose three readers with unopened passages. Keep their first reads private.
+
+Return spelling and word boxes in the next teaching Word work. Return both days 33 and 34 in day 37 Feedback. Keep actual oral evidence separate from written divisions.
+
+For days 23 to 26 choose trios who have yet to open the other profile. Hold its paragraphs 1 to 4 respectively for them. Keep the complete Frost and Dickinson profiles back until both day 26 responses are in. Use extra-records-key.md and convention-key.md privately. Issue the clean revision copy only after feedback.
 
 ## Errors and response
 
@@ -43,9 +47,11 @@ Day 20 establishes schwa as an unstressed vowel sound whose spelling must be che
 
 Return papers on dates in handbacks.csv. One earliest need receives five Opening minutes; others use one workshop group or independent choices. Days 18 and 28 reserve ten Return and repair minutes: five instruction, five correction. Reserve exit passages for their named task; use Williams career paragraphs for teaching. Day 19 collects a separate Rossetti inference, day 22 a fragment repair, and day 26 a relevance critique. Their extra-records pages print the exact stems. No teacher repair group runs during listening. Give written individual draft feedback after class, ready before revision.
 
+Day 27 slips. Has it: copy the changed words and add “Add a link” or “Exact word”. Part of it, a real change that misses the note or has no explanation: “Which note does this answer?” or “Tell what changed”. Not yet, only recopying, spelling fixes or no change: “Answer the note”. List names for day 28's group.
+
 ## Before class and materials
 
-Use exit-cards.md to select the daily reading leaf and matching half-sheet exit. Longer verse stays on its reading leaf, outside the half sheet. Print authorized reading leaves, current inspection cards, source tags, feedback sheet, lined folder pages, and record continuation. Teacher-only pieces: inspection-key.md and exit-key.md; section 1.6 also uses convention-key.md. Keep extra-records-key.md teacher-only too. Use u01-1/assessment-key.md for unit assessment components. Use administration.md and performance-figures.md in section 1.8 for the live scene. Read keys before class; keep them off student copies. Use pencils and dictionaries or a printed reference. A board replaces a projector. Paper figures replace performers. No visitor or recording is required.
+Print the current reading and half slip from exit-cards.md, inspection-cards.md and record.md. Keep inspection-key.md, exit-key.md and u01-1/assessment-key.md private. Set out pencils, folders, source tags and spelling references. Use convention-slips.md, convention-key.md and revision.md. File the first attempt with the later version.
 
 ## Evidence, access and care
 

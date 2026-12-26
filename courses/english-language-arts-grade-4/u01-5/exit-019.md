@@ -11,10 +11,14 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 19 reading.
+
 How does one detail support an inference about Dickinson's reasons for keeping poems?
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________

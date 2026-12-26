@@ -173,6 +173,7 @@ class Queue:
         where = '%s %s %s' % (template, course, detail)
         for k, f in (('COMMON', 'common.txt'), ('GATELINE', 'gate-line.txt')):
             mp[k] = fill(read(KIT / f).strip(), mp, where) if k in ('COMMON',) or gate else ''
+        mp['VOICE'] = fill(read(KIT / 'voice.txt').strip(), mp, where)
         mp['GRADENOTE'] = fill(grade_note(grade_token(course)), mp, where)
         mp['SUBJNOTE'] = fill(read(KIT / 'notes' / ('subject-%s.txt' % self.subj)).strip(), mp, where)
         if gate:

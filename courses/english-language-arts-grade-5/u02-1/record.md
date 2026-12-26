@@ -9,7 +9,7 @@ credit: ours
 
 Student ______________________________________
 
-Use one scale per judged component. Mark **2** when accurate, supported and complete, **1** when partly accurate or weakly supported, or **0** when missing or contradicted in work received. Leave a cell blank when evidence is pending. Date the first response and its independent correction. Keep the original and identify any support or alternative format. Score independent reading from the first unaided version. Mark actual speaking turns and the medium used. Leave retrieval and pupils' first-draft folder work unscored. Complete the closing verification from the corrected folio after day 80.
+Use one scale per judged component. For daily work, 2 means met, 1 partly met and 0 not yet. Mark **2** when accurate, supported and complete, **1** when partly accurate or weakly supported, or **0** when missing or contradicted in work received. Leave a cell blank when evidence is pending. Date the first response and its independent correction. Keep the original and identify any support or alternative format. Score independent reading from the first unaided version. Mark actual speaking turns and the medium used. Leave retrieval and pupils' first-draft folder work unscored. Complete the closing verification from the corrected folio after day 80.
 
 ## Exits and word records
 
@@ -48,6 +48,32 @@ Use one scale per judged component. Mark **2** when accurate, supported and comp
 | 73 | Exit suffix ____ ___ Score ___ | __________________ |
 | 74 | Exit suffix ____ ___ Score ___ | __________________ |
 | 75 | Exit suffix ____ ___ Score ___ | __________________ |
+
+## Skills tickets
+
+Use the same scale for each response. Leave check-day practice unscored.
+
+| Day | Component marks | Date and cue |
+|---|---|---|
+| 42 | X42S1 ___ X42S2 ___ | __________________ |
+| 43 | X43S1 ___ X43S2 ___ | __________________ |
+| 44 | X44S1 ___ X44S2 ___ | __________________ |
+| 45 | X45S1 ___ X45S2 ___ | __________________ |
+| 46 | X46S1 ___ X46S2 ___ | __________________ |
+| 47 | X47S1 ___ X47S2 ___ | __________________ |
+| 48 | X48S1 ___ X48S2 ___ | __________________ |
+| 50 | X50S1 ___ X50S2 ___ | __________________ |
+| 51 | X51S1 ___ X51S2 ___ | __________________ |
+| 52 | X52S1 ___ X52S2 ___ | __________________ |
+| 55 | X55S1 ___ X55S2 ___ | __________________ |
+| 56 | X56S1 ___ X56S2 ___ | __________________ |
+| 57 | X57S1 ___ X57S2 ___ | __________________ |
+| 59 | X59S1 ___ X59S2 ___ | __________________ |
+| 60 | X60S1 ___ X60S2 ___ | __________________ |
+| 61 | X61S1 ___ X61S2 ___ | __________________ |
+| 62 | X62S1 ___ X62S2 ___ | __________________ |
+| 63 | X63S1 ___ X63S2 ___ | __________________ |
+| 64 | X64S1 ___ X64S2 ___ | __________________ |
 
 ## Assessment records
 
@@ -96,4 +122,4 @@ Use one scale per judged component. Mark **2** when accurate, supported and comp
 - Return the day 75 discussion, last word probe and source note before day 76.
 - Return day 76 language work before day 77 and give the opening five minutes to correction.
 - Return day 77 revision feedback before day 78. Preserve the original typing record even if saving needs a correction.
-- Return day 78 and 79 evidence before day 80. Use the 25-minute response block for corrections, then score the corrected folio. The display and new image work are unscored.
+- Return day 78 and 79 evidence before day 80. Use the 25-minute response block for corrections, then score the corrected folio in the steps in the section 2.9 opener. An empty day 80 cell takes the earlier mark named there, unless a date for pending work stands beside it. The display and new image work are unscored.

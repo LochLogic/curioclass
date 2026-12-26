@@ -23,7 +23,7 @@ Teacher only. Keep apart from the child pieces (packet-check-1-day-46.md); never
   - Wrong: The title says who drew it. (error A, title taken for the maker)
 - **E2** asks: Copy the pond mark from the key. _______.
   - Answer: The wavy line.
-  - Wrong: The round blue mark looks like a pond. (error B, mark read by its look)
+  - Wrong: The round mark is the pond. (error B, mark read by its look)
 - **E3** asks: From the well, the shed is (circle) east / west.
   - Answer: East; with north at the top, east is to the right, and the shed is to the right of the well.
   - Wrong: The shed is west. (error C, east and west swapped)
@@ -41,13 +41,13 @@ Teacher only. Keep apart from the child pieces (packet-check-1-day-46.md); never
   - Answer: Every ocean paired with its water number. The Pacific takes both edge numbers.
   - Wrong: The Atlantic is beside the Pacific number. (error F, two oceans swapped)
 - **E8** asks: North America feature ___________.
-  - Answer: The Great Lakes, or another major feature the World Feature Atlas shows for North America.
+  - Answer: Any true land or water feature of North America, such as the Great Lakes, the Rocky Mountains, the Mississippi River, the St. Lawrence River or the Appalachian Mountains. It need not be in the World Feature Atlas. A country or a city alone is not yet seen.
   - Wrong: The Alps lie on North America. (error G, feature on the wrong continent)
 - **E9** asks: Europe feature ___________.
-  - Answer: The Alps, or another major feature the World Feature Atlas shows for Europe.
+  - Answer: Any true land or water feature of Europe, such as the Alps, the Danube river or the Aletsch Glacier. It need not be in the World Feature Atlas. A country or a city alone is not yet seen.
   - Wrong: The Andes lie on Europe. (error G, feature on the wrong continent)
 - **E10** asks: How do oceans help life on Earth?
-  - Answer: It holds most of Earth's water, water from it rises and falls again as rain, or it is a home for living things.
+  - Answer: One true way, such as: oceans are a home for living things; people get food from them; sea water rises and falls again as rain; they hold most of Earth's water; tiny ocean living things make oxygen we breathe; or ships carry food or goods people need.
   - Wrong: You can swim in it. (error H, a liking for a reason)
 - **E11** asks: Map maker ___________.
   - Answer: Curio Class, from the corner note.

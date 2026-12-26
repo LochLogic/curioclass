@@ -4,6 +4,8 @@ course: social-studies-grade-5
 unit: 7.1
 version: draft
 credit: Curio Class original, CC BY 4.0.
+audience: teacher
+teacher_note: Adult only. One private record per child. Never hand it to children.
 ---
 # Unit 7 | Daily evidence
 

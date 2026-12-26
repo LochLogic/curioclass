@@ -49,7 +49,7 @@ Take meaning in any language. Mark each part separately. Keep each later answer 
 
 **6** Any plausible feeling or effect of the words on Teo. No explanation required. Shown. Embarrassed. Not yet seen. There can be no hurt without touching.
 
-**7** Any trusted adult available at school. Shown. The counselor. Not yet seen. Only the children who laughed.
+**7** Any trusted adult available at school, or a friend who goes along to tell one. For a friend alone, ask privately “Who else could help?” and mark that answer. Shown. The counselor. Not yet seen. Only the children who laughed.
 
 **8a** Record the choice verbatim without rating. Either order works. Choice only. Make room first.
 

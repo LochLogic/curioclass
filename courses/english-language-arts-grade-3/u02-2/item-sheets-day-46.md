@@ -5,6 +5,7 @@ unit: 2.2
 version: draft, not yet taught
 credit: ours
 ---
+<!-- keyread: choices s02-A14 -->
 # Item sheets, day 46
 
 Print three sheets, each on its own page. Silent. Latona at the Pool is read alone from the text; if read aloud it is recorded as help. Print "invented for practice" in small letters at the foot of sheets 46B and 46C.
@@ -77,7 +78,7 @@ Each question below starts "Read the poem in the box." Print the poem once, in a
 
    ____________________________________________
 
-> Glossary: pool, a small body of still water; a game played on a table. Note: "The workers kicked mud into the pool."
+> Glossary: pool, a game played on a table; a small body of still water. Note: "The workers kicked mud into the pool."
 
 4. Use the glossary to write what pool means in the note.
 

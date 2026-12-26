@@ -1,0 +1,209 @@
+item_id,task,key,run,date,pages
+c1-F1,64fb4b118d1a36a1,a02e5f8c9a328c08,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-F1b,bfc55613aca0da5f,e2dba7f31ee76d20,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-F2,c989490cf7a32e0b,fae21b02f3c707ac,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-F2b,0b15262ca5f95c57,82f021fc0a568f3e,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-F3,4ad2805020bbc6a9,59590814b78351ec,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-F3b,0f1b9721be04edcd,ab479b9f6937e1dc,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-F4,92d9f7d3f116eed6,d315ef6cda7f50b8,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-F4b,9d67da92efc8339a,d315ef6cda7f50b8,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-K1,51b358d580b144ba,f86affa3e4a60849,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K1b,e4ce72c2bcb25ee8,13bd885faca61cc0,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K2,04ec8c57eb9aa1da,d691c55d0b4bf3a7,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-K2b,deedd3c680950cde,7e96e6308442cbfe,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-K3,6244aa3a40130d2b,1afc9edab3190e64,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K3b,528673fd01699462,0429b157a9bb694e,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K4,cd24a312e034e093,6480e9e4cbb31c9d,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K4b,38ef22d13d0aaa3f,6480e9e4cbb31c9d,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K5,768554de719aee7a,48dcd1edbc88e6c2,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-K5b,7a791286bfd336b7,9440e1fa5f23075e,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+c1-W1,a0a3ffae724d7490,99f6dcbe7c32673c,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-W1b,e0873baafd18ac1c,418549eef8bc3099,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-W2,7be6e7bd98327fb9,0b576221bc21f617,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-W2b,4fe9b23833bc8988,76d6b586b251c0cd,science-kindergarten-uc-20261222-2,2026-12-22,
+c1-W3,3a8573e576354308,4d6f17f526500da0,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-W3b,af18582600cfe3a7,749791d7ed142ef8,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-X31a,3eaf5d8cf9078126,44ac579dcca41e82,science-kindergarten-uc-20261223-1,2026-12-23,courses/science-kindergarten/u03-2/d031.md=be3b0c44298fc1c14.ea3a8d07851e5681
+c1-X31b,0ad82d8fcd185890,23b745b7d2cca48d,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-X31c,cfbd4403a9a57a44,db701092ed9bb5a1,science-kindergarten-uc-20261222-1,2026-12-22,
+c1-X31d,6282ed73d62b1f7d,5c25c7b66c7b7da9,science-kindergarten-uc-20261222-1,2026-12-22,
+c2-C1,04801bdd42318294,e9ec91f43f1d29b9,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-C2,ae010ddb03e47537,3709dc6e00c63189,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-C3,a52e792f4bb6be32,1ef3a83ba62f4f48,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-Cw,f5f3cdaae17e98ef,f938bb8be04b62ad,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-D1,a4c454d39e4c3c56,6841b1ae1c5211d8,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-D2,666bc2689e6d91cc,33613346f800bbae,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-D3,bf82f5aef94dad86,4eb402494b3b384d,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-Dw,44dfb589512232fd,b824526cba47aef3,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-M1,0ad286c5fa2fefea,58701dc19935c950,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-M2,44856ad8be961a30,5d3376099551989f,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-M3,ef7f66bb8a077695,3e7899e24fbe6223,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-Mw,61b4e544d611aa4c,63d9adbe20707640,science-kindergarten-uc-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-N1,17fcca6f76efbcac,a19032301a7bb29d,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-N2,8d37c365b30a677c,1fa0b25c592a62ce,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-N3,30b7bcf106bb4f57,4f3af79f6c529e73,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-N4,891a3532777524f7,cd33ccb9b038a3f2,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-Nw,7287d5b3c40da097,037b878894e9715a,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.037c85a1e8a2d03a
+c2-X64a,364a78b2a09e5c04,82e0d758366cd3b8,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.4a2c9ce14ae5b6f1
+c2-X64b,cf20ebb64798236b,1c6bb1fe7b0844cc,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.2db004af11444717
+c2-X64c,2c91c840bba808d5,3914c8bf10baa5ba,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.dee4419b5e3ec551
+c2-X64d,ae54fe9374ce1c66,19c5d66e08c4055f,science-kindergarten-uc-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-check-end.md=be3b0c44298fc1c14.8f462d830f9ed017
+s01-E1,f98c4db787344f2d,ed0061e9ca657e3c,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-1/cards-keep-change-watch.md=be3b0c44298fc1c14.ef7e2ba46cbe0244; courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-E2,45e5889b8091758c,774c2239d6027b41,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-E2b,6b9e44d1b2bb7bea,0c23d3fdf39fe5ba,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-E3,88a0a25f5289e022,f89680d9187628ea,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-E4,0386caab9a3fefe2,79de919b86cf7db6,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-E5,8c7d6adeedc5f5c6,f138461dcbc2d32e,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-E6,efbfb48db9004a28,cbfc06d2ec8e0d2d,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-2/response-mat.md=be3b0c44298fc1c14.79f3dcc2647684ed
+s01-X1,8dd61a36aa1c2838,1a9e72c5a7bb5be9,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.2b2eb4d466f379ed
+s01-X2,c93e23c4d1707503,9fb1d7c91dfb60d7,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.2b2eb4d466f379ed
+s01-X3,040ee3c570400fe3,aef5737a36fe20a9,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.2b2eb4d466f379ed
+s01-X4,d4b7cc38403b1389,c87a6df95b793d84,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.2b2eb4d466f379ed
+s01-X5,8936a07622e5b217,aa396be492c7a2c9,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-2/cards-exits-5-7.md=be3b0c44298fc1c14.fda9fd630391a81b
+s01-X6,bed7cdfb4e5f7fdd,ebe72c459f6b2397,science-kindergarten-u01-20261222-2,2026-12-22,courses/science-kindergarten/u01-2/cards-exits-5-7.md=be3b0c44298fc1c14.fda9fd630391a81b
+s01-X7,7d963e75c3ecb8ee,13ceb67a47a9f015,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-2/cards-exits-5-7.md=be3b0c44298fc1c14.fda9fd630391a81b
+s01-X9,5c486aaffeed4a37,61f851b77f275ca4,science-kindergarten-u01-20261223-1,2026-12-23,courses/science-kindergarten/u01-2/cards-day9-fresh.md=be3b0c44298fc1c14.f102dd47fe8bb95e
+s01-X9b,30d68f7c7a78d9bf,9eb681ae8d1b91fb,science-kindergarten-u01-20261222-1,2026-12-22,courses/science-kindergarten/u01-2/cards-day9-fresh.md=be3b0c44298fc1c14.f102dd47fe8bb95e
+s02-F1,96d889c147e7bcaa,0efb99961dbf1755,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-forecast.md=be3b0c44298fc1c14.e8d91d31f40bf3bc; courses/science-kindergarten/u02-2/mat-forecast.md=be3b0c44298fc1c14.1eacec1f20c2fe8a
+s02-F2a,d6b4a0c2c3bc1929,f95985ab6f1d82c8,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-forecast.md=be3b0c44298fc1c14.40b875f4321bd785; courses/science-kindergarten/u02-2/mat-forecast.md=be3b0c44298fc1c14.1eacec1f20c2fe8a
+s02-F2b,71c9e2da1b9d7516,2f53bd52d0bf9c9d,science-kindergarten-u02-20261222-2,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-forecast.md=be3b0c44298fc1c14.0101c957a9bfd88f; courses/science-kindergarten/u02-2/mat-forecast.md=be3b0c44298fc1c14.1eacec1f20c2fe8a
+s02-F3a,4ec38bb329b413bc,6bd4ba0d3c550a52,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-forecast.md=be3b0c44298fc1c14.40b875f4321bd785; courses/science-kindergarten/u02-2/mat-forecast.md=be3b0c44298fc1c14.1eacec1f20c2fe8a
+s02-F3b,82de324eec65fb3a,3b508db4a4dcc308,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-forecast.md=be3b0c44298fc1c14.40b875f4321bd785; courses/science-kindergarten/u02-2/mat-forecast.md=be3b0c44298fc1c14.1eacec1f20c2fe8a
+s02-W1a,b4487a944ef97733,7c8c6de86e0cbe8b,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-weather.md=be3b0c44298fc1c14.d94a26ad22337693; courses/science-kindergarten/u02-2/mat-weather.md=be3b0c44298fc1c14.f978a7827b8afeca
+s02-W1b,85d795641cdc03cc,e8215f96a1ec4fd8,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-weather.md=be3b0c44298fc1c14.cd978d8aff4010db; courses/science-kindergarten/u02-2/mat-weather.md=be3b0c44298fc1c14.f978a7827b8afeca
+s02-W2,6aff83cb10866170,b9ae67c640f9b63c,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-weather.md=be3b0c44298fc1c14.3849444c5b1e7093; courses/science-kindergarten/u02-2/mat-weather.md=be3b0c44298fc1c14.f978a7827b8afeca
+s02-W3a,c32cdc95590e53a3,7a7f8235293f8342,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-weather.md=be3b0c44298fc1c14.f4dfc39770ae07c1; courses/science-kindergarten/u02-2/mat-weather.md=be3b0c44298fc1c14.f978a7827b8afeca
+s02-W3b,62c230ed20686f1f,9b355bba0525f819,science-kindergarten-u02-20261222-2,2026-12-22,courses/science-kindergarten/u02-2/cards-assessment-weather.md=be3b0c44298fc1c14.eb818e8aa3041c90; courses/science-kindergarten/u02-2/mat-weather.md=be3b0c44298fc1c14.f978a7827b8afeca
+s02-X10,3c621b132ec2dc29,1d76fe1a6c642356,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-10-12.md=be3b0c44298fc1c14.548a4032f862e203
+s02-X11a,cad4e2ac858c4854,5d4d64eac5d50bb4,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-10-12.md=be3b0c44298fc1c14.548a4032f862e203
+s02-X11b,f7f41117d93e4cc3,9234ffe292b31260,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-10-12.md=be3b0c44298fc1c14.548a4032f862e203
+s02-X12,709b58e680509194,7955bf7921dde26b,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-10-12.md=be3b0c44298fc1c14.548a4032f862e203
+s02-X13,62d3718ac39e6afa,aba306c04c2e6e24,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-13-14.md=be3b0c44298fc1c14.99000f4856ce904b
+s02-X14a,1bbcceec5aaf67da,82431cda5dfda8da,science-kindergarten-u02-20261222-2,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-13-14.md=be3b0c44298fc1c14.df0547fc8b1306b7
+s02-X14b,28ef49206dc9159f,85061690a9bc61eb,science-kindergarten-u02-20261222-2,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-13-14.md=be3b0c44298fc1c14.c8ce8a222aff06c3
+s02-X14c,9d0651e4be431f61,3575f86392ec5eee,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-1/cards-exits-13-14.md=be3b0c44298fc1c14.4694318f64a0e0ef
+s02-X15,7325deb9f7fe83dd,88ecf8d811a9e287,science-kindergarten-u02-20261222-2,2026-12-22,courses/science-kindergarten/u02-2/cards-exits-15-17.md=be3b0c44298fc1c14.788fe8faa8272216
+s02-X16,5ab498127bfd233d,31c732ce3699645c,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-exits-15-17.md=be3b0c44298fc1c14.4d4a60a79fe9d244
+s02-X17a,08b664781c8ac27f,31f82caef0d5ebd8,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-exits-15-17.md=be3b0c44298fc1c14.bba4954efd1f4082
+s02-X17b,9ecb0958c288a172,a8469d2b40ea4529,science-kindergarten-u02-20261222-2,2026-12-22,courses/science-kindergarten/u02-2/cards-exits-15-17.md=be3b0c44298fc1c14.530212843def3fd9
+s02-X19a,8a60dcd9fc424752,d3d2619a077df5eb,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-exit-19.md=be3b0c44298fc1c14.74f26d75699a0b42
+s02-X19b,64a3d1a6d2f042e6,1321ceae8c3421ca,science-kindergarten-u02-20261222-1,2026-12-22,courses/science-kindergarten/u02-2/cards-exit-19.md=be3b0c44298fc1c14.9ccf610bbb088e89
+s03-M1a,7af9bc9b4c4704e4,c1ae1ce16b5eb3f0,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/d028.md=be3b0c44298fc1c14.c28639704b2df496; courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5; courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-M1b,b888570d05ea8a1a,f6fe8bbeb944e9cd,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/d028.md=be3b0c44298fc1c14.c28639704b2df496; courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5
+s03-M2,996730cd4bfe6710,4a332d4522feac45,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/d028.md=be3b0c44298fc1c14.c28639704b2df496; courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5; courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-M3a,6528e27a068cedf4,d072cbfd4644df2c,science-kindergarten-u03-20261222-3,2026-12-22,courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-M3b,8d76da83a5ba6f1f,b79486f5c992000c,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/d028.md=be3b0c44298fc1c14.c28639704b2df496; courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5; courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-P1a,6412de33567f1937,d848d361acac9e9c,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5
+s03-P1b,1f9387987a7e5947,8daa0a3efd365728,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/d027.md=be3b0c44298fc1c14.93acb4f59f303d1b; courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5; courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-P1c,6e644e30338a768e,244ccbeeaa3af125,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5; courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-P2a,a43ca3d04dd68073,29c01bb20f3dcce1,science-kindergarten-u03-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/d027.md=be3b0c44298fc1c14.93acb4f59f303d1b; courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5; courses/science-kindergarten/u03-2/mat-lane.md=be3b0c44298fc1c14.d2db18c4519e69b9
+s03-P2b,45456bd33093b6a6,1052e63d282a0c78,science-kindergarten-u03-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5
+s03-P2c,a4c7b7107a8dbb92,319e91aa919aa257,science-kindergarten-u03-20261222-2,2026-12-22,courses/science-kindergarten/u03-2/layout-lane.md=be3b0c44298fc1c14.a95eee0079b8f5a5
+s03-X20,734acc260f219e06,7598aaa02e91a874,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.7295c507cced82d4
+s03-X21,97d3a803b3f5cabe,8878350be776e6fe,science-kindergarten-u03-20261223-1,2026-12-23,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.0b8dfa5799a1e29c
+s03-X22a,467525ac9974b90b,9319d756bc40a88f,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.481057da3f485e23
+s03-X22b,5f15bc11fdc4d4ac,0eff3809120d6f5f,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.521ccac500d9f952
+s03-X22c,155357bb4d83aeba,0a40490a6c433fdc,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.fa8a7a7c418626d8
+s03-X23,a555a3bd52ae074f,1a3aed583d467daa,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.44a2d496ac549a60
+s03-X24a,7ea6ac58dba35f4a,85c1212086d61186,science-kindergarten-u03-20261223-1,2026-12-23,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.20e74eff7b0ac416
+s03-X24b,cd33482e30129d85,c1d3b1d8c7e6e1cc,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-1/cards-exits-20-24.md=be3b0c44298fc1c14.7fca794176efa5be
+s03-X25a,c38b6feef676b0cb,98a8aedc906f4f13,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/cards-exits-25-26.md=be3b0c44298fc1c14.09d3f423d5a285dd
+s03-X25b,05b76b3868b37643,7fdd458c6db632ec,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/cards-exits-25-26.md=be3b0c44298fc1c14.6582fe4044452914
+s03-X26a,45f038813e37b250,59de54e50e41da6d,science-kindergarten-u03-20261223-1,2026-12-23,courses/science-kindergarten/u03-2/cards-exits-25-26.md=be3b0c44298fc1c14.b692669d784291ba
+s03-X26b,12fafc0fc9719eaa,bd36d0105af47543,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/cards-exits-25-26.md=be3b0c44298fc1c14.84f94e936a0d8335
+s03-X28a,8a48b7de1f151079,0eda2215f10b0f0c,science-kindergarten-u03-20261223-2,2026-12-23,courses/science-kindergarten/u03-2/cards-exit-28.md=be3b0c44298fc1c14.8af994c0e2bfb9e7
+s03-X28b,9554de5c91b5debd,0bafe5b9d844e3d2,science-kindergarten-u03-20261222-1,2026-12-22,courses/science-kindergarten/u03-2/cards-exit-28.md=be3b0c44298fc1c14.b4793c0ce5b1eb2f
+s04-C1a,3e1d00870087237f,facc52dc3aad6753,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-C1b,b4ae78e43777d742,29e9332579605790,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-C2a,1a0154605269ac2a,5fe6e96784cd79dc,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-C2b,b5ecb0efbde2d2b8,2ee685cb63175a5d,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-C3a,3e7cbdc716e0f80d,6da55ddd5bbe4662,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-C3b,030af1ad3a37f6ac,e269ef9e13195654,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-C3c,f200aa3c211fa338,9ac9d6271a124b07,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-argument.md=be3b0c44298fc1c14.bd18a5ad3c88d893
+s04-M1a,323ec9746cd0aecb,f9cd79de5be94d69,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-model.md=be3b0c44298fc1c14.46e869352cce75e9
+s04-M1b,00518c018e7281cd,c4907c4c36c670cc,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-model.md=be3b0c44298fc1c14.46e869352cce75e9
+s04-M2a,ada614d3aeab43b3,6ed30f9580c7ecc8,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-model.md=be3b0c44298fc1c14.46e869352cce75e9
+s04-M2b,8c4e2aece427213e,f440d54ff1e16217,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-model.md=be3b0c44298fc1c14.46e869352cce75e9
+s04-M3a,2b5633d65e4322eb,8fa6e9537d2f5cc6,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-model.md=be3b0c44298fc1c14.46e869352cce75e9
+s04-M3b,d6b84e21a99d7c06,28a02056e295c32c,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-model.md=be3b0c44298fc1c14.46e869352cce75e9
+s04-N1a,7496edc81ecedd3c,1916d0e9bab8a004,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N1b,34ea889f04ce637a,74117510531ab09d,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N2a,617e63894a2c7d98,1c0508a467d177f1,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N2b,c0ce3013562545f4,c3f2c11244533dc1,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N3a,c608b542399d1edc,e936c49c05636dc3,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N3b,c34635471c8b594a,e5450e8b2926e9a9,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N4a,a6e982aa5a2ddf30,ed21e60d84d7eced,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-N4b,0e8f08288ae83802,d968b42e9c947ea6,science-kindergarten-u04-20261222-2,2026-12-22,courses/science-kindergarten/u04-3/mat-needs.md=be3b0c44298fc1c14.db506e0fca39346b
+s04-X32a,dd99cf84e686a2f9,71f6e42c4e9f0738,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.384a3d55d2170c5e
+s04-X32b,0ba23b4db21b28a3,3f25496b9809472e,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.56fa5dfe4c6e9d53
+s04-X33a,9b151b8e621ab0fb,9d8552d841421bcd,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.c40bebbb1c3f3236
+s04-X33b,b92ebeb70e4771eb,8ec2bb7b3af4f839,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.83070fa5b2cd0530
+s04-X34a,e3476ffc1f68a5e7,e19664924177c76c,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.f63332318e2243b5
+s04-X34b,2bc86b67aeffa567,5db897c3d3a94ebe,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.648a2bd84c0eef4b
+s04-X35a,422a1cc207736aa4,694cef041bcad3b5,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.28ce525cdc489141
+s04-X35b,eff8d20751478ad9,a1195aac54f2f904,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-1/cards-exits-32-35.md=be3b0c44298fc1c14.53c60199a38d8099
+s04-X36a,e017e31a9e310a6c,5887c5ee4ea51b28,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.adb4b2558142766f
+s04-X36b,7b4b7e126f51d305,102218f90fccd3a0,science-kindergarten-u04-20261222-2,2026-12-22,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.b894a236df016a12
+s04-X37a,e64df00273cd5b7e,b02e2fb95d14a913,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.0699af0e9e1c0663
+s04-X37b,e49126ad69256a33,5edc0f90ca7ae254,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.c2c5d343877e1730
+s04-X38a,77777d429fb00c0c,52400beca76f0e6c,science-kindergarten-u04-20261223-2,2026-12-23,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.635a5fe3d534bfac
+s04-X38b,2c2d23a1a09db4b6,96460dc6fd332cc0,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.788b0df58f27e026
+s04-X39a,c4a4490e97b3177b,9354a26e81e636e0,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.68a62ab9b5cbea68
+s04-X39b,c569a23d9bba48c7,5a82c23c5c35f0ea,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-2/cards-exits-36-39.md=be3b0c44298fc1c14.a1b456519d0257ad
+s04-X40a,585e7d21db208231,afbc52cf59c4d613,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/cards-exits-40-43.md=be3b0c44298fc1c14.f0f192eda47bc098
+s04-X40b,6d25d04c2822dba2,2c24debcd1edcfc5,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/cards-exits-40-43.md=be3b0c44298fc1c14.60a8ae6907ed800c
+s04-X43a,855a04b16fbb7fd6,4fcf0525b04086a2,science-kindergarten-u04-20261223-1,2026-12-23,courses/science-kindergarten/u04-3/cards-exits-40-43.md=be3b0c44298fc1c14.68de8ae7b5fe1603; courses/science-kindergarten/u04-3/d043.md=be3b0c44298fc1c14.499ccc07a4104fd2
+s04-X43b,066c4719164cf369,c7de16b2004fd433,science-kindergarten-u04-20261222-1,2026-12-22,courses/science-kindergarten/u04-3/cards-exits-40-43.md=be3b0c44298fc1c14.68de8ae7b5fe1603
+s05-D1a,8f1aa24a0e30bcd7,827d52bad56b30d3,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D1b,6e7999090e4f660a,4ff80c8660bf901a,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D2a,ca9c61fadee358dd,9c608d087e70e423,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D2b,a0a6eebe4b0d05a1,a13c252eb226f1e3,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D2c,f410980526dfa07b,290d7eea2945a469,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D2d,6d0cdfd39759a967,2c0c3eebe0b92b2d,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D3a,30d503624192a65e,060ca7270de55c2f,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-D3b,b6921c2410c84356,b247a811508d5c98,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-cover.md=be3b0c44298fc1c14.c3faf8c10060985a
+s05-W1a,c6979c79167b50c6,eab115392dd1138a,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W1b,0443dd536bc30762,d406f5c6f1a0d8d4,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W2a,42d1b71744e924b8,2066d3d002c1225b,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W2b,03f8263141c362d0,16bc62fa20417f73,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W2c,c7d8761f1cff85c2,9cd05f0487f74b00,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W2d,ef0b4f454eb83756,6b98f88f9774e60b,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W3a,6696d0556381f950,4bb1e5464e4ea285,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W3b,157d1be54ef2b9b9,31d8e44702b66729,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-W3c,07d20a7c55d98adf,e2cfdc4ab30ccc21,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/mat-warmth.md=be3b0c44298fc1c14.b90def3981886172
+s05-X44a,e29d54bd23cec126,538e4e7f88e920ce,science-kindergarten-u05-20261223-1,2026-12-23,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.403003d3c85d4f2c
+s05-X44b,1f15a63887830b34,ef32ac915c20d657,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.ad76da1821d0c854
+s05-X45a,f6ffd9eef58af4dc,99c2dad0b40284ed,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.b3b625614333919a
+s05-X45b,bb7b19e2eef25560,3f0e4c4b963571ac,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.20bcc2394a8a81b3
+s05-X46a,4489ff34e4d9ff29,9a6fabb365ee3cb9,science-kindergarten-u05-20261223-2,2026-12-23,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.b228787a307a3ea2
+s05-X46b,fcd6b14d0be9bac8,59da70d9a0e52f2a,science-kindergarten-u05-20261223-2,2026-12-23,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.15d033667ee7c8ab
+s05-X47a,2bb213251c0f9b2c,d2c8a7594b32bbc0,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.b226973bfab481c1
+s05-X47b,056d15e2616ff98c,201a2f74d1bfa7d0,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.1a734115b43772e1
+s05-X48a,73e791af565626ac,c9e3a92422d63528,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.ed1249063f7555ee
+s05-X48b,e4c69c50e7a5b9ec,b718966770ba8802,science-kindergarten-u05-20261223-2,2026-12-23,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.8791bf08d9915e81
+s05-X48c,f90910d9085e5a2e,3771a3c860bc7baa,science-kindergarten-u05-20261223-1,2026-12-23,courses/science-kindergarten/u05-1/cards-exits-44-48.md=be3b0c44298fc1c14.85db5b2f73d54275
+s05-X49a,90a37f1d01864970,f0006a1fca838f51,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.cdabee51d4c93fa7
+s05-X49b,0d0fc7157d2dd3c8,de9172b0ee108695,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.582a4f48ff02d1cb
+s05-X50a,7d6dc85a8ffd71fc,7db84fb17ed7180a,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.0167a5723e4a5400
+s05-X50b,e1da04bc9fdfa4de,25e0bbb9db5e9d97,science-kindergarten-u05-20261222-2,2026-12-22,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.00ca409c51eded5b
+s05-X51a,6a6dab4247263cdc,d3ec5e3337749447,science-kindergarten-u05-20261223-1,2026-12-23,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.3df3587a99ac221d
+s05-X51b,323943a7b084d41c,cc1122c5c6a86897,science-kindergarten-u05-20261223-1,2026-12-23,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.43d28872a81edcbe
+s05-X54a,4a0ec5e017b652b2,1aa4acbb9c8cdc8f,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.ffb652a11c4c1248
+s05-X54b,75c0a579e572e473,d9efab7366e3d96b,science-kindergarten-u05-20261222-1,2026-12-22,courses/science-kindergarten/u05-2/cards-exits-49-54.md=be3b0c44298fc1c14.ffb652a11c4c1248
+s06-T1a,266a2329d95f1b28,4cd02cffe9389bca,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/mat-response.md=be3b0c44298fc1c14.0a4863a4e0a87793; courses/science-kindergarten/u06-2/scene-shortcut.md=be3b0c44298fc1c14.6f7439a9bf736f63
+s06-T1b,9983b6bbff95645d,5e0323740c7dc895,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/mat-response.md=be3b0c44298fc1c14.0a4863a4e0a87793; courses/science-kindergarten/u06-2/scene-shortcut.md=be3b0c44298fc1c14.6f7439a9bf736f63
+s06-T2a,cb4461458bac9cd9,add4f57b96b8e047,science-kindergarten-u06-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/d060.md=be3b0c44298fc1c14.d9c750ea97147bd5; courses/science-kindergarten/u06-2/mat-response.md=be3b0c44298fc1c14.0a4863a4e0a87793
+s06-T2b,6f8a86fe02fbbc67,8b943a87189ec2c8,science-kindergarten-u06-20261222-2,2026-12-22,courses/science-kindergarten/u06-2/d060.md=be3b0c44298fc1c14.d9c750ea97147bd5; courses/science-kindergarten/u06-2/mat-response.md=be3b0c44298fc1c14.0a4863a4e0a87793
+s06-T3,a5f0483ffa5db98e,46a7f12f2648c19d,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/d060.md=be3b0c44298fc1c14.d9c750ea97147bd5; courses/science-kindergarten/u06-2/mat-response.md=be3b0c44298fc1c14.0a4863a4e0a87793; courses/science-kindergarten/u06-2/scene-shortcut.md=be3b0c44298fc1c14.6f7439a9bf736f63
+s06-X55a,f11516e8debebeda,db8d46fdcabf938e,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.d72f9a6f1b642673
+s06-X55b,b3c723efc64ce8c6,ab7e0342a1307dac,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.54fdacf423cfedc9
+s06-X56a,21b81a030e73954c,c6f04eeaaa68151e,science-kindergarten-u06-20261223-2,2026-12-23,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.edec6e0e6da322e6
+s06-X56b,baefac6833156c68,71f000b3e8bc1ed8,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.e82d8d26a4c0c2c7
+s06-X57a,ecc68408cb8777bb,89ae3b3bf660d1d2,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.f9dc9d378e7518f2
+s06-X57b,1fee4ca4b9709acc,bb4134fc48cd74cd,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.4a2d97f1b111ee04
+s06-X58a,a9de38fce3bbb110,3dcca04b836aa8c6,science-kindergarten-u06-20261223-2,2026-12-23,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.7a0994467a095369
+s06-X58b,37fc65b9d7388f7d,dcc66dd2c3f12161,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-1/cards-exits-55-58.md=be3b0c44298fc1c14.9b9aaaff00a842f1
+s06-X59a,33c5118801c7c847,b196d1ba0f9b0bd1,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-exits-59-61.md=be3b0c44298fc1c14.a134da2bcc6dbf96
+s06-X59b,3a00766310515ea0,b00ed7455cb0ff12,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-exits-59-61.md=be3b0c44298fc1c14.b2ae47beef877830
+s06-X61a,47a5f9f6d706e185,c0d052a2aa028cf9,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-exits-59-61.md=be3b0c44298fc1c14.f761b5ed46f376b6
+s06-X61b,be9f0e3fdf26e1aa,a68aa928e110aa5e,science-kindergarten-u06-20261222-1,2026-12-22,courses/science-kindergarten/u06-2/cards-exits-59-61.md=be3b0c44298fc1c14.f761b5ed46f376b6

@@ -27,7 +27,7 @@ body.student {font-size:18pt;line-height:1.18}
 <style>@page {size:8.5in 5.5in;margin:.32in} body.student h1 {font-size:20pt;margin:.16em 0}</style>
 
 <div class="u8">
-<p>Invented for practice.</p><p>Show a move that makes the rails equal.</p><svg xmlns="http://www.w3.org/2000/svg" width="468" viewBox="0 0 468 128" role="img" aria-label="Two rails of paper clips. The longer rail is above the shorter.">
+<p>Invented for practice.</p><p>Move clips until the rails are equal. Use all the clips.</p><svg xmlns="http://www.w3.org/2000/svg" width="468" viewBox="0 0 468 128" role="img" aria-label="Two equal-length rails of paper clips, one above the other.">
 <path d="M31,44 L457,44" stroke="#111" stroke-width="1.6" fill="none"/>
 <path d="M31,101 L457,101" stroke="#111" stroke-width="1.6" fill="none"/>
 <path d="M49,48v-16q0,-7 6,-7q6,0 6,7v17q0,5 -4,5q-4,0 -4,-5v-12" fill="white" stroke="#111" stroke-width="1.8"/>

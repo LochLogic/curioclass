@@ -5,7 +5,7 @@ unit: 2.2
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, day 19 (response, not scored)
+# Exit cards, day 19 (response)
 
 Two spoken questions at the end of day 19, asked of the whole class on a new page. They are response, not scored; they show whether the revision helped. Plain black line drawings on white, thick lines, no printed words except date numerals and the caption, no brand names. Do not reuse a picture from the June 21 page or the caption strips.
 

@@ -23,9 +23,9 @@ Not yet seen: Fits uneven groups at the row starts.
 - Error B. Treats unevenly filled starts as matching rows. Only assign when unequal counts are treated as equal groups.
 ### s08-X137b
 
-A row count ending at eight, such as 2, 4, 6, 8 with 8 in the count box.
+A count of the vanes row by row ending at eight, such as 2, 4, 6, 8 with 8 in the count box.
 
-Accept a running count, sum or matching group marks showing how the child counted their actual rows. Score their own rows if the arrangement is wrong. A bare numeral does not show a row count; unreadable groups leave it pending.
+Accept a running count, sum, numbered vanes or matching group marks showing how the child counted the vanes in their actual rows. Score their own rows if the arrangement is wrong. A bare numeral does not show a row count; unreadable groups leave it pending. Rows numbered 1 to 4 count the rows, not the vanes.
 
 Shown: Labels rows 2, 4, 6, 8 and writes 8 in the box.
 
@@ -69,11 +69,11 @@ Not yet seen: Selects two plus five for the stamps.
 - Error D. Chooses 10 + 10 for the whole array. Counts each object twice.
 ### s08-X139b
 
-Link a five to one row and a two to one column for the correct choices.
+Link each five to a different row and each two to a different column for the correct choices.
 
-Give credit for valid links to a full group of the chosen direction and addend size even when a full sum is wrong. If no numeral in a chosen sum can match a group, leave its link pending and code the choice on the prior item. Accept markings for all addends too.
+Look for a link from every addend of each chosen sum. Give credit for valid links to full groups of the chosen direction and addend size even when a full sum is wrong. If no numeral in a chosen sum can match a group, leave its link pending and code the choice on the prior item. Accept lines, loops or matching labels.
 
-Shown: Links a five to the lower row and a two to the rightmost column.
+Shown: Links the two fives to the two rows and the five twos to the five columns.
 
 Not yet seen: Links two to a diagonal pair instead of a complete column.
 
@@ -92,9 +92,9 @@ Not yet seen: Writes 5 + 5 = 10 using the two dimensions.
 - Error D. 50 after combining both directional totals. Counts each dot twice.
 ### s08-X140b
 
-Map each five to one different row, including the covered rows, or to a complete column on an accurate redraw.
+Map each five to one different row, including the covered rows, or to a different complete column, on a redraw or marked over the flap.
 
-Accept lines, numbering or another unambiguous mapping. If the equation omitted a group, rate the valid mappings of actual addends and keep the omission on the equation. With no equation, unambiguous disjoint whole groups can still show the structure.
+Accept lines, numbering or another unambiguous mapping, including clear column links with positions marked over the flap. If the equation omitted a group, rate the valid mappings of actual addends and keep the omission on the equation. With no equation, unambiguous disjoint whole groups can still show the structure.
 
 Shown: Maps the five addends to five distinct row ends.
 

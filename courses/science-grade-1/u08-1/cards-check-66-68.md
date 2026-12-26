@@ -44,6 +44,8 @@ For record completion read these cases aloud in order.
 
 ## Day 68
 
+## Teacher: day 68 repair and practice
+
 Use one row per child on the hand-off record. Leave spaces for original evidence, both revisions, sources, models and products, X68a to e, new evidence and a remaining need. Do not score new responses. Mark missing evidence separately.
 
 Review the closet views with two fingers for the second look. For each cue draw or reuse the named pictures. Read each comment to everyone without names. For complete work ask the child to add evidence. In groups one partner follows the pictures and one points to evidence, then swap.

@@ -8,6 +8,10 @@ teacher_note: Print two half slips per sheet. Issue this response space only wit
 ---
 # Day 113 exit ticket
 
+Passage sheet 01:444 and 05:66 and 106.
+
+Label each detail with its title and line.
+
 Choose a focus comparing Robinson and one other athlete.
 
 Focus _______________________________________________________

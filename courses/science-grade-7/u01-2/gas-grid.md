@@ -7,7 +7,7 @@ credit: ours
 ---
 # Which records conflict?
 
-Invented for practice. Read only. All comparisons use the same air, temperature and pressure.
+Invented for practice. Read the evidence columns without changing them. All comparisons use the same air, temperature and pressure.
 
 | Bag sample or candidate | Density against air | Burns | Keep, exclude or unknown | Evidence |
 | --- | --- | --- | --- | --- |

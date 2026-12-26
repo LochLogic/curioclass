@@ -280,7 +280,7 @@ yes to drafting the grade 4 math year spine.
 Yes to all eight picks.
 
 - Build first: Community Plot Planner, Fraction Wall Duel, Road Trip Logbook.
-- Teacher reader: Cory's mom, a grade 2 teacher. Cory asks her. (The pick was a grade 3 to 5 teacher; grade 2 is
+- Teacher reader: a grade 2 teacher. Cory asks her. (The pick was a grade 3 to 5 teacher; grade 2 is
   close enough for a first read, and she is someone who will say what she thinks.)
 - Rubric: EdReports K-8 math. Licence checked: all rights reserved, so docs/RUBRIC-MATH-K8.md links and
   summarises, and keeps no copy. Reading it added six gaps to the roadmap table.
@@ -1177,7 +1177,7 @@ oldest first, with the doc and section each came from. Where several docs held t
   which pairs, day swaps inside a unit) and lists them under "Settled by the expert"; the caller copies them into
   docs/reviews/DIGEST.md weekly for Cory to reverse if he wants. Why: to cut the number of small questions Cory is
   asked. (EXPERT.md, "What it settles, and what goes to Cory")
-- 2026-11-12, Cory: the teacher reader (Cory's mom) looked briefly at unit 11 and found no hard issues on the
+- 2026-11-12, Cory: the teacher reader looked briefly at unit 11 and found no hard issues on the
   surface; Cory judged that enough to build on and lifted the planning freeze, with a full teacher read still owed.
   Why: the brief read showed no hard issues, so the freeze set by the strategic review no longer needed to hold
   (later replaced by the 2026-11-13 build order, where the expert agent reads in the teacher's place). (HANDOFF,
@@ -2954,3 +2954,79 @@ lanes", "The lanes") and ENGINES.md.
 - **Accessibility scan skips tools, Curiosities and Recess for now** (Cory, 2026-12-20): they have not been worked
   yet; `scripts/a11y/scan.mjs` EXEMPT_PREFIXES drops /tools/ and /recess/, and later.csv L212 brings them back with
   the Beat Lab target-size fix when their pass starts.
+- **A Codex pass counts as final in the side subjects** (Cory, 2026-12-21: "Yes the codex pass can count as long as it's
+  marked. Fix all the real faults."): computer science, health and PE, library, SEL, ELD and CTE (not math, ELA,
+  science, social studies or arts). `chain.py carry --codex` records it as a final row of kind `codex`, never shown
+  as a Claude read (AGENTS.md, "Course chain"); Claude sample reads per subject follow (later.csv L220). Landed the
+  lane pull requests whose chain lock refused only for want of a final read.
+- **Unread side sections cut so their lane PRs land** (Cory, 2026-12-21, option A: "Cut those 8 sections and their
+  days for now"): PE K to 2 sections 10.1, 11.1, 12.1 and 14.1 and health 3 to 5 sections 1.1 and 2.1 and K to 2
+  9.1 and 11.1 had no passing read, so they and their days came out of PRs #1580 and #1839, kept on
+  `hold/physical-education-uncut-2026-12-21` and `hold/health-uncut-2026-12-21`; restored after the Codex reset
+  (later.csv L221). ELD #1581 stays open on its lane instead of being cut (L222).
+- **The ELA needs-text rule stays** (Cory, 2026-12-21, option B): at least 80 percent of a grade's questions must
+  need the text, spelling and talk items included; ELA grades 4 and 5 items are rewritten after the reset before PR
+  #1652 lands (later.csv L224). Leaving those item kinds out of the count was the alternative not taken.
+- **The forward plan** (Cory, 2026-12-21, in chat after the cleanroom review: "you now own this project", then "lets go
+  ahead and write it all up"): docs/pipeline/shared/plan-docs/2026-12-22-forward-plan.md, phased in ROADMAP "The way
+  forward". New lesson days do not pause; they get about half of each pool, because unused tokens are lost. The review
+  had advised a pause until classroom results.
+- **Tools are open again** (Cory, 2026-12-21): "that entire premise is open for change and no rules are firm". He wants
+  visual tools that go with lessons, serve teachers, parents, homeschoolers and tutors, are at least semi-fun, and are
+  high quality in content and graphics. A full study comes first; nothing is built, removed or reshaped until he
+  approves a design. This suspends the 2026-12-09 build order (ROADMAP Track 1).
+- **Two marketing gates** (Cory, 2026-12-21): tools may be promoted once the study names the ones that fit any design.
+  Courses keep the older rule. This changes the 2026-11-24 rule for tools only.
+- **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
+- **Correction, grade 4 math sub-ready days** (the lead, 2026-12-22, L42): one per unit and 9 units, so 9 a year. The
+  2026-11-12 naming entry's 18 is wrong; the glossary was right.
+- **Tool building waits for the unit plans** (Cory, 2026-12-22: "yes, keep tool building paused until the unit plans are
+  written"): keeps the 2026-12-09 wait. The other open picks in the combined tools study (lead/push-tools) are not answered.
+- **Math grade 2 unit 1 stays held** (Cory, 2026-12-22): until the teacher reader answers on the second draft; her
+  comments may come in over the next few days (later.csv L213).
+- **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
+  reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
+  most side subjects have had no blind key read to catch it.
+- **Answer keys before new units** (Cory, 2026-12-22: "please implement all your improvements and recommendations"): a
+  stream finishes the units it has started, then clears its answer keys before starting more. Narrows the 2026-12-11
+  rule that days do not wait for keys. A grade can land with keys open but is not called done.
+- **A Codex pass is final for landing only** (Cory, same answer): narrows the 2026-12-21 rule; the key pass decides done.
+- **Use the pool well by the reset, not quickly** (Cory, same answer): replaces the pace set earlier the same day.
+- **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
+  spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
+  the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.
+- **Course check days need their own key read** (the lead, 2026-12-22): a unit's key pass does not cover check questions
+  given on days that belong to no unit. About 1,250 of 1,720 had no read. They are read with `keyread.py pack <course> C`,
+  `keyread.py count` now shows them, and a course is not called done while any is unread. Found by the side stream.
+- **Two old photographs, kindergarten social studies unit 4** (Cory, 2026-12-22, card q-ssk-photos-1): yes to one file
+  each from the Library of Congress. Both are saved, under 0.3 MB. The Canned Goods key named shelves the picture does not
+  show, so a key about a picture is not passed until its reader has seen the picture.
+- **PE and arts marking words** (Cory, 2026-12-22, card q-pe-mark-words-1): the PE progression notes for kindergarten to
+  grade 2 change to "shown, shown with help or not yet seen", nothing else in them. The card counted 5 rows; there are 6.
+  Done with the next edit that reopens the PE scope (L240). The arts rows stay as they are for now.
+- **Units not written yet are skipped by plan.py** (the lead, 2026-12-22): a unit is skipped only when it has no
+  parts.csv row, every items.csv row it has is a readiness question, and it has no day page. The last day of a unit
+  gives readiness questions for the next, which made every day of the unwritten unit fail as "no exit question".
+- **Opus writes, Sonnet fixes** (the lead, 2026-12-22, on Cory's test): on new days, Opus left about 0.9 hard faults a
+  day. Sonnet left about 1.8, and 2.6 in a second section with ten added checks in its brief. Sonnet applies a reader's
+  exact list and does table and data edits. This replaces the plan to make Sonnet the main writer if it held up.
+- **A key fix is finished only when the pages it edited are reread** (the lead, 2026-12-22): PR 1892 landed key fixes on
+  pages whose small-change reads had not been filed, so 244 pages went back to "changed since read" and the dashboard fell.
+- **No train carries a written day with no read on file** (the lead, 2026-12-22): ten World Geography I days had only a
+  section read filed. The changed-page count misses such a page, so both lists are checked before a train opens.
+- **Marking after class** (the lead, 2026-12-22; Cory approved fixing ELA grade 4): about 15 minutes on an ordinary day for
+  thirty children. Scored long writing may take more; its marking is spread over evenings and the page says how long.
+  What a check shows is never cut to save minutes. All times are estimates until a teacher has tried them.
+- **Main may reuse a pull request's gate run** (Cory, 2026-12-23): only when every file is identical, the run is green and
+  under a day old, and it ran every gate. Otherwise every gate runs. Deploys upload only documents that changed (PR 1895).
+- **What counts as an answer given away** (Cory, 2026-12-23: "Adopt the rule"): a hard fault only when the child can copy
+  the answer to that same question, or it was just said. On a daily check with a new example or situation, notes, a class
+  model or a definition in view is a small point and never blocks a grade. Unit and course checks: notes away unless the
+  page says otherwise. Narrows the 2026-12-22 entry above. No retroactive work (Cory, same day): passed pages and keys
+  stand, and "put it away" lines already printed stay.
+- **Words a child reads** (Cory, 2026-12-14; written into the rules 2026-12-23): the K-2 "invented for practice" wording,
+  stems in a child's words, pieces named by title and a quick record beside the full one. The rule text sat in draft PR
+  1324 and never landed, though the build and grade 2 unit 1 followed it. LESSON-DAY.md "Words a child reads". New and
+  next-edited pages only.
+- **The next Codex push** (Lemay, 2026-12-24): Codex writes and Claude gives the final reads beside it, until Claude's weekly
+  pool reaches 92 percent, so little waits and Codex learns from the reads as it goes. Starts only on Lemay's word.

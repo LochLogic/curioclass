@@ -76,11 +76,13 @@ def links(write=False):
     import safe_write
     subj = {c['slug']: c['subject'] for c in course_pages.load()}
     out = []
+    links.read = 0
     for course in sorted(subj):
         d = DOCS / course
         for p in sorted(d.glob('s[0-9][0-9].md')) + sorted(d.glob('u[0-9][0-9]-[0-9]*.md')):
             if not PLAN.fullmatch(p.name):
                 continue
+            links.read += 1
             raw = p.read_bytes().decode('utf-8')
             nl = '\r\n' if '\r\n' in raw else '\n'
             text = raw.replace('\r\n', '\n')
@@ -214,7 +216,7 @@ def main(a):
     if a[:1] == ['links']:
         lines = links('--write' in a)
         print('\n'.join(lines))
-        print('plan links: %d plan(s) %s' % (len(lines), 'put right' if '--write' in a else 'missing or out of date'))
+        print('plan links: %d plan(s) read, %d %s' % (links.read, len(lines), 'put right' if '--write' in a else 'missing or out of date'))
         return 1 if lines and '--write' not in a else 0
     only = '--facts' in a
     a = [x for x in a if x != '--facts']

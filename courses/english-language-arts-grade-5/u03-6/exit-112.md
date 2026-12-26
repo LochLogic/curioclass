@@ -8,14 +8,18 @@ teacher_note: Print two half slips per sheet. Issue this response space only wit
 ---
 # Day 112 exit ticket
 
-What did Clemente ask reporters to change?
+Passage sheet 05:60 (last two sentences) and 100 (sentences 3 and 4).
+
+Use your own words. Label each note with its title and line.
+
+In your own words, what choice did Clemente want to make?
 
 Note _________________________________________________________
 
-Title _________________________ Line ______ Account _____________
+Title _________________________ Line ______
 
-How could people take part at the banquet, beyond watching the parade?
+Contrast that choice with participation at the banquet in your second note.
 
 Note _________________________________________________________
 
-Title _________________________ Line ______ Account _____________
+Title _________________________ Line ______

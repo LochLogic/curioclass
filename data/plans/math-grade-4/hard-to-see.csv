@@ -1,0 +1,161 @@
+day,idea,kind,note
+1,"When one side stays at 3, the area can only grow by a whole line of 3, so 20 is never reached.",moves,Students who think 20 works want to add two loose tiles.
+2,"The search can stop, because every rectangle with a longer side already showed up with its short side.",hidden,"The untested pairs are the ones already found, turned around."
+3,"A prime number is known by the tries that fail, not by one that works.",many tries,Students who stop at one or two failed tests guess right without a proof.
+4,"A close multiple does not fit: the last row comes up short, however near the number is.",picture is enough,A drawing with one short last row shows it.
+5,"The turns that touch one locker are its factors, though each turn is seen as multiples.",moves,The same marks are read across for one turn and down for one locker.
+6,An answer that comes quickly still needs a reason that proves it.,none,Students often know the answer and leave out the second multiple.
+7,Nothing new to picture. This is the unit assessment.,none,Students may draw their own rectangles.
+8,"A list is complete because every smaller side was tested, not because no more pairs come to mind.",many tries,This is the reason that most often needs a rewrite.
+9,"An amount past 1 still counts parts of one whole, not of both strips.",picture is enough,An outline around one strip settles it.
+10,A comparison of parts holds only when the two wholes are the same size.,hidden,The same-size whole is usually drawn and never said.
+11,Cutting a line leaves every point where it was.,moves,Watch the old mark stay while new marks appear.
+12,Two names can stand at one point because they tell the same distance.,hidden,"Students read a name as a place, not a length."
+13,A benchmark says which side a fraction is on without finding its exact distance.,picture is enough,One line with 1/2 and 1 shows it.
+14,"Every part is cut, so both numbers change and the amount does not.",moves,The new lines cross the shaded and unshaded parts alike.
+15,A denominator can be made when the old parts split evenly into it.,many tries,Trying 14 twentieths shows what does not fit.
+16,A true equation can sit beside a wrong reason.,hidden,Students judge the numbers and skip the sentences.
+17,The multiplier counts the new pieces in each old piece.,picture is enough,One cut part shows it.
+18,Grouping joins parts without moving the point.,moves,Darker marks leave the point fixed.
+19,"When both are on one side of 1/2, the benchmark no longer settles it.",many tries,The gap to 1 is a second step.
+20,Matching one number turns two comparisons into one.,picture is enough,A line in the finer parts shows it.
+21,A claim needs the model and the reason as well as the equation.,none,Students know the answer and leave out one piece.
+22,A common denominator is a number of parts both wholes can be cut into.,hidden,The list of multiples does not show the cuts.
+23,"The quickest way depends on the numbers, so look before renaming.",many tries,Several ways are right.
+25,"Fixing one idea means saying what was wrong, not copying the new answer.",none,The day has no new idea.
+26,A fraction past 1 is one small part counted over and over.,hidden,A drawn strip shows the same part again and again.
+27,"The number of boxes is one factor, and the label in a box is the other.",hidden,The tape keeps both in view.
+28,The count changes while the size of a part stays.,many tries,One example does not show the pattern.
+29,"Three groups of three fourths are nine fourths, with no new cuts.",moves,Folded strips are laid end to end.
+30,One tape can be grouped by pans or by fifths.,moves,A second color regroups the same tape.
+31,A total sits between two whole numbers that can be written in the same parts.,hidden,The whole numbers are renamed to compare.
+32,A new order is not a new group.,moves,A pencil slides along the strip to change the groups.
+33,Four fourths inside a sum make one more whole.,moves,A ring closes around four parts.
+34,Taking away and counting up find the same missing part.,moves,Two jumps go opposite ways on one line.
+35,One whole can be opened into parts without changing the amount.,moves,A tape is cut and one part is crossed out.
+36,Two ways give the same difference.,many tries,Several problems show when each way is quick.
+37,The exchanged whole leaves the count of wholes.,moves,A strip is folded and moved out of the wholes.
+38,"The missing number can be at the start, the middle or the end.",hidden,A tape shows which part is missing.
+39,One third of a short strip and one third of a long strip differ.,hidden,Strips of two lengths are taped to the board.
+40,A mark halfway between two fourths is an eighth.,moves,Students cut each fourth of an inch in half.
+41,"One dot is one object, and equal lengths stack.",many tries,Many records are plotted on one scale.
+42,The scale stays even where no dot falls.,hidden,Empty spaces on the line still count.
+43,Nothing new to picture. This is the unit assessment.,none,Students may draw their own strips.
+44,"A mistake is changed, not hidden.",none,The packet and a second color show the change.
+24,Nothing new to picture. This is the unit assessment.,none,Students may draw their own models.
+45,One column is the same space as ten small squares.,moves,Lines drawn across cut each column in ten.
+46,Tenths and hundredths can be joined only after renaming.,hidden,A shaded square shows both sizes of part.
+47,"A full square is a whole, and the sum goes on.",moves,A ring closes around the full square.
+48,"A dime is one tenth of a dollar, not one cent.",hidden,A column on a dollar square shows the value.
+49,Each place after the point names a size of part.,hidden,A chart sits beside the shaded square.
+50,Cutting every tenth keeps the amount.,moves,Lines cut the same shading into smaller parts.
+51,A decimal is a length counted in spaces from zero.,moves,A finger moves one space at a time.
+52,A larger decimal is not a larger piece of a different whole.,hidden,Two sheets of different sizes are drawn.
+53,One point can have many names.,many tries,Several names are matched to one mark.
+54,Nothing new to picture. This is the unit assessment.,none,Students may draw their own squares and lines.
+55,"A mistake is changed, not hidden.",none,The packet and a second color show the change.
+58,Ten of one unit and one of the next unit are the same amount.,moves,Ten dots are ringed and become one dot in the next column.
+59,A 0 holds a place that the words never say.,hidden,The chart shows the empty column.
+60,The same digit is worth a different amount in each place.,picture is enough,A chart shows each digit in its column.
+61,A digit one place to the left is worth ten times as much.,moves,One digit slides one column left.
+62,One comparison can be told with multiplication or with division.,none,Equations carry it.
+63,The same spaces stand for different amounts on a new line.,moves,One line whose end label changes.
+64,The first different place from the left decides.,hidden,Covering columns shows which place decides.
+65,Ordering three numbers can take a different place for each pair.,picture is enough,Numbers written one under the other.
+66,A number sits between two multiples of a place.,picture is enough,A line between the two multiples.
+67,The nearer multiple is the one a shorter distance away.,moves,Both distances are drawn and compared.
+68,Rounding up can make a new leading place.,moves,Counting one step past the last label.
+69,Rounding to a larger place hides a difference.,hidden,Two numbers round to the same value.
+70,A small 1 stands for ten of the unit to its right.,moves,Ten dots become one beside the written record.
+71,Opening one unit never changes the amount.,moves,One unit is crossed out and ten smaller ones are drawn.
+72,The same exchange works in every place.,many tries,Several long sums and differences.
+73,A zero can be opened only after the place to its left is opened.,moves,One opening at a time across the zeros.
+74,A rounded result tells whether an answer makes sense.,none,Two computations set side by side.
+75,The assessment shows what each student can do alone.,none,No new idea.
+76,A mistake can be changed once its cause is named.,picture is enough,A right example beside a wrong one.
+56,The check shows what each student can do alone.,none,No new idea.
+57,"One length can have many right names, and there is always room for another number between two numbers.",picture is enough,A strip or line cut into smaller equal parts.
+77,Times as many copies the whole first amount.,picture is enough,"A short row of dots, copied under itself."
+78,One multiplication equation holds two comparisons.,picture is enough,"Two tapes of the same length, cut in two ways."
+79,"The missing number can be one part, the number of copies or the whole.",picture is enough,One tape with a different number covered each time.
+80,"Each copy holds the same tens and ones, so the tens and the ones can be counted apart.",picture is enough,A tape with every part cut into tens and ones.
+81,The second step uses the answer from the first step.,picture is enough,"A tape for the first step, then an amount taken off."
+82,Ten copies of a digit fill one unit of the next place.,moves,Each digit is copied ten times and moves one place.
+83,"More small units fit in the same length, so the count is larger.",many tries,One strip stepped off with two units.
+84,One scale can carry kilometers and meters for the same distance.,picture is enough,A line with kilometers above and meters below.
+85,"One kilogram holds 1,000 grams, not 100.",hidden,A gram is too small to count out one by one.
+86,"The amount in the story is the whole tape, and the unknown is one part.",picture is enough,A tape of equal parts with the larger amount on the whole.
+87,Each foot or pound splits into a ten and some ones.,picture is enough,A tape with every part cut into 10 and 2.
+88,"A minute holds 60 seconds, so 3 minutes 20 seconds is not 320 seconds.",picture is enough,One bar of 60 for each minute and a short bar for the extra seconds.
+89,"Fourths added to fourths are still fourths, so only the count changes.",picture is enough,One hour line with two times laid end to end.
+90,Two amounts must be in the same unit before one can be fitted into the other.,picture is enough,"A line from 0 to 1,000 milliliters with four equal jumps of 250."
+91,"More jumps add more parts, but each part stays the same size.",moves,Equal jumps of a fraction move along a line and pass whole numbers.
+92,"When every side is copied 4 times, the perimeter is copied 4 times too.",many tries,"A small rectangle and one with every side 4 times as long, both traced."
+93,The edge stays the same length when it is counted in smaller units.,picture is enough,"A sign with its edge traced, and one line labeled in feet and in inches."
+94,The assessment shows what each student can do alone.,none,No new idea.
+95,A mistake can be changed once its cause is named.,picture is enough,A right example beside a wrong one.
+96,A feature can be true even though the rule never says it.,picture is enough,"Rows of 4 dots split into pairs, beside 4, 8, 12."
+97,The length of the repeat decides where a shape falls.,picture is enough,Nine shapes with place numbers and a box around each full repeat.
+98,The number of rows is a factor of every number in the pattern.,picture is enough,"Three rectangles with 5 rows, beside the table."
+99,Adding 9 puts in a ten and takes away a one.,picture is enough,A row of ten dots with one crossed out.
+100,A fact can be found from two smaller parts.,picture is enough,A 9 by 6 rectangle with one line.
+101,Each part of a cut rectangle has its own product.,picture is enough,Three rows of 24 squares with a line after 20.
+102,Every group has both the tens and the ones.,picture is enough,"Three groups of 27 as tens and ones, beside the rectangle."
+103,Every place-value part is multiplied.,picture is enough,A rectangle for 3 × 428 in three parts.
+104,Cutting both sides makes four regions.,picture is enough,"A 23 by 14 rectangle cut both ways, with two ten-by-ten squares."
+105,A place with zero needs no region.,picture is enough,"The list for 5 × 1,036 beside its rectangle."
+106,Each part of one number multiplies each part of the other.,picture is enough,A 44 by 25 rectangle with regions A to D.
+107,A small number in a short record is worth tens or hundreds.,picture is enough,"A list and a short record of 3 × 247, one color a product."
+108,An estimate tells if a product is a sensible size.,picture is enough,The exact product written beside the estimate.
+109,The assessment shows what each student can do alone.,none,No new idea.
+110,A mistake can be changed once its cause is named.,picture is enough,A right example beside a wrong one.
+113,"One quotient can count groups, or things in each group.",picture is enough,"35 dots shared by 5, beside 35 dots in rings of 5."
+114,"The products are near the total, and the tens count groups.",picture is enough,"A line with 210, 250 and 280, and the 30 and 40 above it."
+115,A missing side is a missing factor.,hidden,The top of 6 rows of 9 is covered.
+116,A ten that cannot be shared becomes 10 ones.,moves,"52 shared in 4 groups, with one ten broken."
+117,A hundred that cannot be shared becomes 10 tens.,moves,"524 shared in 4 groups, with what is left after each step."
+118,"Each partial quotient counts groups, and its amount is taken away.",picture is enough,The record for 645 ÷ 5 beside its rectangle.
+111,The check shows what each student can do alone.,none,No new idea.
+112,A digit that is gone can be found from the exchanges around it.,picture is enough,"The sum written in columns, with each new unit marked."
+119,A remainder as large as the divisor holds one more group.,moves,6 tiles left for 4 trays: one more goes in each tray.
+120,"One leftover can be left out, need one more group, or be the answer.",picture is enough,8 full vans and one van with 5 people.
+121,A zero in a quotient holds a place where each group gets none.,moves,"618 shared in 6 groups, with 1 ten that cannot go to 6 groups."
+122,A letter stands for a number we do not know yet.,picture is enough,"A tape of 4 parts of 35, with t under the whole tape."
+123,"Area covers the inside, and perimeter goes around all four sides.",moves,"A sheet of paper on a desk, and a string along its edges."
+124,An estimate checks an answer only when it comes from the story.,picture is enough,"About 220 jars, covered, then beside 230."
+125,An estimate can be a good number for the wrong thing.,picture is enough,700 beside groups 1 and 3 of the leaf table.
+126,The assessment shows what each student can do alone.,none,No new idea.
+127,"One mistake can be named, fixed and tried on new numbers.",picture is enough,A right example beside one that is not right.
+133,A full turn cut into 360 equal turns gives one degree.,moves,A ray on a paper circle turns one small step at a time.
+134,A protractor is read from the zero that lies on the starting ray.,moves,The finger starts at that zero and counts up to the other ray.
+135,"Lines that cross at 90 degrees are perpendicular, even when tilted.",moves,A paper corner is turned to fit a leaning crossing.
+136,The zero on the given ray picks the row used to sketch an angle.,moves,"Center mark on the vertex, count from zero, dot, then draw."
+137,"A measure tells the name: under 90, exactly 90 or over 90.",picture is enough,"89, 90 and 91 degrees side by side."
+146,Sides with no label still count in the distance around.,moves,A finger traces all four sides of a rhombus.
+147,Sides that match on a fold have the same length.,moves,A paper triangle folded on its line of symmetry.
+148,The assessment shows what each student can do alone.,none,No new idea.
+149,"One mistake can be named, fixed and tried on a new figure.",picture is enough,A right example beside one that is not right.
+128,"A line goes on past the edge of the paper, and a drawing cannot show that.",hidden,"Line EF with two arrows, beside a path that stops at the edge."
+129,"Two lines that lean toward each other meet, even when the drawing stops before they do.",hidden,"Lines c and d, drawn longer until they cross."
+130,"Each side of a shape is a part of a ray, so there is an angle at each corner.",hidden,A straight edge laid along two sides of a triangle.
+131,"Two angles are equal when their openings match, even if one is drawn with longer rays.",moves,"An angle on thin paper, laid vertex on vertex over the same angle with longer rays."
+132,The same angle is the same fraction of a turn on a small circle and on a large one.,moves,"A ray that turns around the center, and two circles that share one center."
+138,"An angle inside another one is already counted, so its measure is not added again.",hidden,
+139,"The two sides of a line make an angle of 180 degrees, though no corner shows.",moves,
+141,"Parallel sides never meet, even when drawn longer.",moves,Two sides of card 1 are drawn longer with a ruler.
+140,"One angle at a crossing is part of two straight angles, one on each line.",moves,
+142,Turning a triangle does not change its right angle.,moves,The drawing is turned with the paper corner still in the angle.
+143,A shape has every name whose whole meaning it meets.,picture is enough,The chart of names beside a traced card 2.
+144,Equal parts can fail to match when folded.,moves,"A leaf that matches, and a cut-out Z that does not."
+145,A shape can have more lines of symmetry than the first one found.,many tries,"Corners first, then the middles of the sides, on card 4."
+150,"The parts of a strip keep their size when strips are joined, so fourths stay fourths.",picture is enough,
+151,"2.6 is the same length as 2.60, so it is longer than 2.58 though it has fewer digits.",picture is enough,
+152,"One thousand opens into 10 hundreds, and one of those opens again before any ones can be taken.",moves,
+157,"To find 49 rows from 50 rows, one whole row is taken away, and not 1 or the other factor.",moves,A strip for one row at the edge of a rectangle for 20 rows of 45.
+158,"A check can come out true while the division is not finished, because the remainder still holds more groups.",hidden,"18 left over, drawn as 3 more groups of 6."
+159,"The same remainder can mean one more group, nothing to use, or the answer itself. The story decides.",many tries,"Counters in cars of 5, with 2 people left."
+160,"One equation can hold every step of a story, in the order that the steps happen.",picture is enough,"The book story, with each step under its part of the equation."
+153,The check shows what each student can do alone.,none,No new idea.
+154,The check shows what each student can do alone.,none,No new idea.
+155,"21/10 and 2.05 are lengths in two forms, so they can be compared only when both are hundredths.",picture is enough,210/100 beside 205/100 on the board.
+156,"A wrong answer often has right steps in it, and one step is what needs practice.",picture is enough,A right example beside one with a missing part or exchange.

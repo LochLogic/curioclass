@@ -15,4 +15,12 @@ A point is an idea an author wants readers to accept. A reason explains why the 
 
 When pupils treat account dates as different events, separate the writing date from the event. When a detail goes under the wrong point, test the connection in one branch. When a heard summary gives only the topic, identify the speaker's point, then add its reason and evidence. Use one Return priority for shared repair and return other cues on paper. Keep the day 101 script on the teacher copy and offer both reads to everyone.
 
-Print the account chart, blank argument map, source slips and the vocabulary record. Use the registered day 99 talk or released 01 lines 220 and 270. Use the C leaves only during the check. Preview the political setting and unequal treatment in transport, work and service. Keep attributions to the modern writer clear.
+Print the account chart, blank argument map, source slips and the vocabulary record. Use the registered day 99 talk or released 01 lines 220 and 270. Keep the C leaves sealed until the check. Preview the political setting and unequal treatment in transport, work and service. Keep attributions to the modern writer clear.
+
+Post these cues on day 101. After class write one beside a circled question on each set, or name one strong detail, 30 seconds with the record.
+
+| Part | Seconds each | Cue |
+|---|---|---|
+| A | 30, in class | “When was the damage?”, “What did both see?”, “What does each blame?” or “Which detail from each?” |
+| B, each question | 15, in class | “Which detail fits?” or “How would it help?” |
+| C, listening, each question | 20, after class | “What should change?”, “Why?” or “What did the speaker report?” |

@@ -2,7 +2,9 @@
 #
 # gate    every push to main and every pull request. Runs the gates on this commit and on the commit that is live now
 #         (the `live` tag; a pull request uses its base) side by side, then `gate.py compare`. A push to main runs
-#         every gate and keeps its run for pull requests based on that commit; a pull request that touches only course
+#         every gate, or takes the run of the pull request it came from when that run read exactly the same files
+#         (scripts/gate_reuse.py; "Run workflow" by hand always runs every gate), and keeps the run for pull requests
+#         based on that commit; a pull request that touches only course
 #         homes, progressions and read records runs only the gates that can see it (scripts/gate.py "Pull requests"). It fails only on NEW
 #         failing lines: the known debt does not block, anything worse does. New orphans (pieces no day leans on
 #         yet) are listed but never block: section runs write pieces before their days (orphan rule, 2026-12-01).
@@ -31,9 +33,10 @@ permissions:
 jobs:
   gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75   # a large train prints about 45 pages a minute after a 25 minute gate
     permissions:
       contents: read
+      actions: read         # only to take a merged pull request's own gate run (scripts/gate_reuse.py)
       pull-requests: read   # only to read the chain-override and scope-override labels
       issues: read          # only to read an outside pull request's issue (Outside scope)
     concurrency:
@@ -133,11 +136,20 @@ jobs:
           fi
       - name: Restore the base commit's full run (main's gate keeps one per commit)
         id: kept
-        if: github.event_name == 'pull_request' && steps.plan.outputs.mode == 'all'
+        if: steps.plan.outputs.mode == 'all'
         uses: actions/cache/restore@v4
         with:
           path: build/gates/kept
           key: gate-run-${{ steps.base.outputs.sha }}
+      - name: Take the pull request's run when it read exactly these files
+        # scripts/gate_reuse.py: same git tree, same gates, a green run from this repository. Any doubt: every gate runs.
+        id: reuse
+        if: github.event_name == 'push' && steps.plan.outputs.mode == 'all'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -X utf8 scripts/gate_reuse.py fetch --repo "$GITHUB_REPOSITORY" --sha "$GITHUB_SHA" \
+            --out build/gates/reused
       - name: Gate the base commit and this commit side by side
         # the base runs in its own worktree beside this commit (or comes from main's kept run), so the two take the
         # time of one
@@ -145,6 +157,7 @@ jobs:
           BASE: ${{ steps.base.outputs.sha }}
           MODE: ${{ steps.plan.outputs.mode }}
           HIT: ${{ steps.kept.outputs.cache-hit }}
+          REUSE: ${{ steps.reuse.outputs.hit }}
         run: |
           sel="--all"
           if [ "$MODE" = scoped ]; then
@@ -161,7 +174,12 @@ jobs:
             (cd "$RUNNER_TEMP/base" && python -X utf8 scripts/gate.py $sel --save base > "$RUNNER_TEMP/base.log" 2>&1) &
             bpid=$!
           fi
-          python -X utf8 scripts/gate.py $sel --save head || true
+          if [ "$REUSE" = true ]; then
+            rm -rf build/gates/head && mv build/gates/reused build/gates/head
+            echo "head: the pull request's own run of these files"
+          else
+            python -X utf8 scripts/gate.py $sel --save head || true
+          fi
           if [ -n "$bpid" ]; then
             wait "$bpid" || true
             echo "--- base run ---"; cat "$RUNNER_TEMP/base.log"
@@ -169,6 +187,17 @@ jobs:
           fi
       - name: New failures against the base
         run: python -X utf8 scripts/gate.py compare base head
+      - name: Mark this run with the files it read
+        if: github.event_name == 'pull_request' && steps.plan.outputs.mode == 'all'
+        run: python -X utf8 scripts/gate_reuse.py mark build/gates/head
+      - name: Keep this run for main (gate_reuse.py)
+        if: github.event_name == 'pull_request' && steps.plan.outputs.mode == 'all'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-run-head
+          path: build/gates/head
+          retention-days: 3
       - name: Print checks on the pages this pull request changes
         # scripts/print_check.py (Astra review, 2026-12-13): the gate never prints, and lesson.py's print checks
         # looked for Chrome only on the PC, so on GitHub they skipped without a word. This prints the changed days,
@@ -255,6 +284,7 @@ jobs:
           if grep -q Traceback lesson-build.log; then tail -40 lesson-build.log; exit 1; fi
       - run: python -X utf8 scripts/build_site.py --library --closet --courses
       - run: python -X utf8 scripts/check_site.py
+      - run: node scripts/test_message.mjs && node scripts/test_search.mjs dist/search-index.json
       - if: steps.secrets.outputs.ok == 'true'
         name: Upload new Front Office documents and pictures to R2
         env:
@@ -267,6 +297,9 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx wrangler deploy
+      - if: steps.secrets.outputs.ok == 'true'
+        name: Check the privacy page's promises on the live site
+        run: python -X utf8 scripts/check_live.py
       - if: steps.secrets.outputs.ok == 'true'
         name: Mark this commit as live
         run: |

@@ -17,9 +17,10 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 151 (s04-X151), individual slip.** Invented for practice. Letter: "A filter has a paper layer. A filter has a cloth layer." Source: "A foam layer in a small home filter catches bits." Ask: Write one sentence for the foam layer. Join it to the other filter facts with a link word.
 
-- **Day 151 (s04-X151b), Exit box.** Invented for practice. Envelope: "Water Group, 8 Elm Road, Maple Grove NH 03000." Ask: Write the last line again with its comma.
+- **Day 151 (s04-X151b), Exit box.** Invented for practice. Envelope: "Water Group, 8 Elm Road, Maple Grove NH 03000." Ask: Write the city, state and number again with the comma.
 
-- **Day 152 (s04-X152), individual slip.** Invented for practice. Reader: "I need the step's purpose before the invitation." Source: "Staff inspect a cover to find damage." Ask: Write one letter sentence that gives the purpose.
+<!-- keyread: choices s04-X152 -->
+- **Day 152 (s04-X152), individual slip.** Invented for practice. Reader: "I need the step's purpose before the invitation." Source: "Staff inspect a cover. They look for damage." Ask: Write one letter sentence that gives the purpose.
 
 - **Day 152 (s04-X152b), Exit box.** Invented for practice. Words: "cover" and "care". Ask: Write a sentence that says which word is an abstract noun.
 

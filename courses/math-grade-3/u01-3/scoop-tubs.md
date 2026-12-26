@@ -10,6 +10,8 @@ teacher_note: Distribute the choices only for the exit. Use one enlarged copy pe
 
 *invented for practice*
 
+One loop shows one tub. One dot shows one scoop.
+
 **I**
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 126" role="img" aria-label="Choice I: dots enclosed in loops" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">

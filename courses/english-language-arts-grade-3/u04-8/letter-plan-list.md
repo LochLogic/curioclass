@@ -30,6 +30,6 @@ One abstract noun I will use, and what idea it names: ____________________
 
 My closing sentence and invitation to ask one question: ________________________________________
 
-My singular and plural pairs ____________________
+My singular and plural pairs, one regular and one irregular: ____________________
 
 Check the city and state boundary before sharing.

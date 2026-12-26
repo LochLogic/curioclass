@@ -19,13 +19,13 @@ Day 9 has no exit card. Each card is marked by every child (circle, point or dra
 
 **Picture:** A left column of two puppets, Moss (round head) and Wren (a tall head with a curl). A right column of two reason pictures, in a different order: a quiet room with one child listening; a table with paper and crayons ready. Space for a line from each puppet to its reason.
 
-**Mark:** The teacher says: "Moss wants drawing first, because the paper is ready. Wren wants listening first, because the room is quiet." Draw a line from each puppet to its reason. **Spoken:** "How are their ideas alike or different?"
+**Mark:** The teacher points to each puppet while saying its name: "Moss wants drawing first, because the paper is ready. Wren wants listening first, because the room is quiet." Draw a line from each puppet to its reason. **Spoken:** "How are their ideas alike or different?"
 
 ## Day 8 exit card: the sand table
 
 **Picture:** Two children reaching for one blue bucket at a sand table. Beside the table a plain turn card shows two dots and an arrow. Below: three rule pictures in circles. (a) One child scoops with the blue bucket while the second child waits, pointing at the turn card. (b) The bucket on a high shelf. (c) Two hands pulling at one bucket from opposite sides.
 
-**Mark:** Circle the rule picture that helps. **Spoken:** "Which rule helps this group? Why do you think so?" Then a partner asks a why-question and the child answers.
+**Mark:** Circle the rule picture that helps. **Spoken:** "Why do you think that rule helps this group?" Then partners swap: each child asks why their partner thinks the rule helps, and answers in turn.
 
 ## Day 10 exit card: the museum
 

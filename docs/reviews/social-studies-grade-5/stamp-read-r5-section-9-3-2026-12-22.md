@@ -1,0 +1,6 @@
+STATUS: PASS
+Full read: the section plan, unit plan, sources, items and every piece in this node, with days 133 to 135 in full.
+Assessment and sequence: exits, keys, items, cards and daily-evidence.md agree. Classroom: every day totals 40 minutes and pieces match the material lines.
+Sensitivity and sources: organizing is shared work, not one hero, and laws are kept apart by what each covered. No hard fault. Points on days 133 and 135 are in SOFT-d.md.
+
+<!-- read-hashes {"section:social-studies-grade-5:9.3": {"courses/social-studies-grade-5/u09-3/guide-133-1.md": "b312abf509e96ad9", "courses/social-studies-grade-5/u09-3/guide-134-1.md": "f5df43bbb98e5c8c", "courses/social-studies-grade-5/u09-3/guide-135-1.md": "1b527801c21e00ef", "courses/social-studies-grade-5/u09-3/opener.md": "c60d20a943e694d7", "courses/social-studies-grade-5/u09-3/reading-133.md": "d3898656ef0f34b6", "courses/social-studies-grade-5/u09-3/reading-134.md": "19422a1bdbf64665", "courses/social-studies-grade-5/u09-3/reading-135.md": "cddb2580ca813476", "courses/social-studies-grade-5/u09-3/x133.md": "8f397c31f267ddd3", "courses/social-studies-grade-5/u09-3/x134.md": "20cd5274d2060277", "courses/social-studies-grade-5/u09-3/x135.md": "1eac641e6ba921e3", "docs/courses/social-studies-grade-5/u09-3.md": "848a162731f0f2c6"}} -->

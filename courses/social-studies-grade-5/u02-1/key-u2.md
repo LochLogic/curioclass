@@ -16,8 +16,8 @@ Different supported claims are accepted. Summaries are not quotations.
 
 ## Day 15
 
-- **X15a** asks: A made-up history display names buildings. It leaves their builders unnamed. Write two questions about Black work or freedom-seeking.
-  - Answer: Two answerable questions advancing the inquiry.
+- **X15a** asks: A made-up history display names buildings. It leaves out the Black people who built them. Write two new questions about these people's work or freedom. Do not copy a question from the board or today's page.
+  - Answer: Two new, answerable questions about these people's work or freedom. A copied board or page question does not meet the key.
   - Wrong: What color is our classroom? (error x, This response does not establish the intended distinction; no specific registered misconception is inferred)
 - **X15b** asks: Explain why answering those questions matters to the made-up display readers.
   - Answer: Readers recognize overlooked Black contributions or understand freedom-seeking.
@@ -38,7 +38,7 @@ Different supported claims are accepted. Summaries are not quotations.
   - Answer: Europe to Africa: manufactured goods; Africa to Americas: people forcibly transported, Middle Passage; Americas to Europe: plantation goods.
   - Wrong: People chose to migrate for work. (error B, Diagnose only if expressed. Europe to Africa: manufactured goods; Africa to Americas: people forcibly transported, Middle Passage; Americas to Europe: plantation goods)
   - Wrong: Every ship sailed all three links. (error J, Diagnose only if expressed. Europe to Africa: manufactured goods; Africa to Americas: people forcibly transported, Middle Passage; Americas to Europe: plantation goods)
-- **X17b** asks: Made-up ship note: Captives are held together below deck. The space is hot. Many become ill. Explain how two conditions help explain illness.
+- **X17b** asks: Made-up ship note: Captives are crowded together below deck and cannot leave. The space is hot. Many become ill. Explain how two conditions help explain illness.
   - Answer: Crowding and heat endanger health; confinement prevents escaping these conditions.
   - Wrong: They chose a comfortable trip. (error B, Diagnose only if expressed. Crowding and heat endanger health; confinement prevents escaping these conditions)
 
@@ -261,7 +261,7 @@ Different supported claims are accepted. Summaries are not quotations.
 
 ## Day 15
 
-- **P15-1** asks: Sort by laws, routes, or freedom: What did laws allow? What crossed the Atlantic? How did people gain freedom?
+- **P15-1** asks: Sort by laws, routes, or freedom: What did laws allow? What happened to people forced across the Atlantic? How did people gain freedom?
   - Answer: Laws; routes; freedom.
   - Wrong: All ask about maps. (error x, This response does not establish the intended distinction; no specific registered misconception is inferred)
 - **P15-2** asks: Choose the question answered by a property record: Who owned land? What caused ship illness?
@@ -275,7 +275,7 @@ Different supported claims are accepted. Summaries are not quotations.
   - Wrong: Father. (error I, Diagnose only if expressed. Mother)
 - **P16-2** asks: Place the three event slips beside their years on the timeline.
   - Answer: 1619 Virginia arrival; 1662 maternal law; 1667 baptism law.
-  - Wrong: 1667 arrival. (error A, Diagnose only if expressed. 1619 Virginia arrival; 1662 maternal law; 1667 baptism law)
+  - Wrong: 1667 arrival. (error x, Match each event label to its year)
 
 ## Day 17
 
@@ -350,10 +350,10 @@ Different supported claims are accepted. Summaries are not quotations.
 
 - **R1a** asks: Connect Europe, West Africa, and the Caribbean on the route sheet. Label English goods, forced transportation, and sugar on their routes.
   - Answer: Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe.
-  - Wrong: People moved voluntarily. (error B, Diagnostic only, teach as new on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe)
+  - Wrong: All arrows reversed. (error x, Diagnostic only, review on 16. Goods: Europe to West Africa. Enslaved people forced: West Africa to Caribbean. Sugar: Caribbean to Europe)
 - **R1b** asks: Explain why transporting enslaved people differs from shipping goods.
   - Answer: People have rights and were forced; goods are objects.
-  - Wrong: People moved voluntarily. (error B, Diagnostic only, teach as new on 16. People have rights and were forced; goods are objects)
+  - Wrong: People moved voluntarily. (error B, Diagnostic only, review on 16. People have rights and were forced; goods are objects)
 - **R2** asks: Use the made-up sheltered harbor map. Explain how it supports two shown jobs and attracts traders.
   - Answer: Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage.
   - Wrong: Water alone explains every job. (error H, Diagnostic only, teach as new on 16. Docking and sea access support ship repair and warehouse work; traders stop for repairs and storage)

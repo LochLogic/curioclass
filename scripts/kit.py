@@ -38,6 +38,11 @@ import subjects  # noqa: E402
 ROOT = subjects.ROOT
 KITS = ROOT / 'docs' / 'pipeline' / 'kits'
 LAYERS = ('unit',)                     # layers the kit renders briefs for (sections, days, keys: after the SS kit lock)
+ARTS_LAYERS = ('section', 'day')        # Arts and Music only, from the core kit (arts_brief.py, 2026-12-24)
+# (subject, layer) -> (pilot course, its layer issue): a pilot that is open to outside work, not the lead's. Arts
+# sections and days are Gemini's, proved on visual arts first (Lemay, 2026-12-24).
+OUTSIDE_PILOTS = {('arts', 'section'): ('visual-arts-grades-k-to-2', '176'),
+                  ('arts', 'day'): ('visual-arts-grades-k-to-2', '177')}
 ROLES = {'write': 'unit-write.md', 'read': 'unit-read.md', 'final': 'unit-read.md'}
 NEED = ('subject', 'words', 'family', 'adapter', 'progression', 'lens', 'rubric', 'controls', 'arc', 'facts')
 NEED_GENERIC = ('approach', 'standard', 'standards', 'hook', 'supq', 'claim', 'carried', 'sources', 'reads', 'checks',
@@ -120,6 +125,9 @@ def render(template, values, role):
 
 
 def brief(layer, role, course, units=()):
+    if layer in ARTS_LAYERS and profiles()[subject_of(course)]['adapter'] == 'arts':
+        import arts_brief
+        return arts_brief.brief(layer, role, course, units)
     if layer not in LAYERS:
         raise SystemExit('kit: no brief for layer %s yet (layers: %s)' % (layer, ', '.join(LAYERS)))
     if role not in ROLES:
@@ -190,6 +198,10 @@ def build_all(subject):
 def ready(subject, layer):
     """(yes, why): a layer's kit is ready when the layer has templates and the subject's profile passes the cheap
     checks (no builds; `kit.py check --build` and the gate build them)."""
+    if layer in ARTS_LAYERS and profiles().get(subject, {}).get('adapter') == 'arts':
+        import arts_brief
+        p = problems(subject) + arts_brief.missing()
+        return (not p), ('; '.join(p) if p else 'profile complete, files present, briefs render')
     if layer not in LAYERS:
         return False, 'the kit has no %s briefs yet' % layer
     p = problems(subject)
@@ -239,6 +251,11 @@ def self_test():
     assert not missing, 'section kit grade notes missing: %s' % missing
     import unit_skeleton as u
     assert u.SUBJECTS[:4] == ['social-studies', 'math', 'ela', 'science'] and u.PLAN_ONLY == ['arts']
+    for la in ARTS_LAYERS:
+        pc = OUTSIDE_PILOTS['arts', la][0]
+        assert ready('arts', la)[0] and not ready('library', la)[0]
+        for role in ('write', 'read'):
+            assert '{COURSE}' not in brief(la, role, pc, ['1']) and pc in brief(la, role, pc, ['1'])
     print('kit.py self-test: ok (%d profiles)' % len(pr))
     return 0
 

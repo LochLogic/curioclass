@@ -1,0 +1,43 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,On your own,5,W,Use the private mark and contrast during the named work. Check the fresh attempt.
+2,3,s01-X2,On your own,5,Q,Use the private mark and contrast during the named work. Check the fresh attempt.
+3,4,s01-X3,On your own,5,G,Use the private mark and contrast during the named work. Check the fresh attempt.
+4,5,s01-X4,On your own,5,H,Use the private mark and contrast during the named work. Check the fresh attempt.
+5,6,s01-X5,On your own,5,K,Use the private mark and contrast during the named work. Check the fresh attempt.
+6,7,s01-X6,On your own,5,X,Use the private mark and contrast during the named work. Check the fresh attempt.
+7,8,s01-X7,Teach,5,E,Use the private mark and contrast during the named work. Check the fresh attempt.
+8,9,s01-X8,On your own,2,Y,Use the private mark and contrast during the named work. Verify counts as part of screening the actual pair.
+9,10,s01-X9,On your own,5,V,Use the private mark and contrast during the named work. Check the fresh attempt.
+10,12,s01-X10,Return and repair,5,Z,Use the private mark and contrast during the named work. Check the fresh attempt.
+1,2,s01-R1,Warm-up,5,S,Shared readiness return. One studio table and one goal and decision demonstration.
+12,14,s01-B1,Readiness reteach,10,S,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
+1,2,s01-R2,Warm-up,,A,Shared readiness return. One studio table and one goal and decision demonstration.
+12,14,s01-B2,Readiness reteach,,A,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
+1,2,s01-R3,Teach,5,U,Shared readiness return. One studio table and one goal and decision demonstration.
+12,14,s01-B3,Readiness reteach,,X,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
+1,2,s01-R4,Teach,,V,Shared readiness return. One studio table and one goal and decision demonstration.
+12,14,s01-B4,Readiness reteach,,T,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
+11,12,s01-Q1,Groups,14,,Shared by Q1 through Q11. Two five-minute practice rounds and four minutes to check and regroup.
+11,12,s01-Q2,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q3,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q4,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q5,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q6,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q7,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q8,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q9,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q10,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q11,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
+8,9,ballot argument,Warm-up,3,,Written cue on each decision or data line. Rewrite by minute five during opening checks.
+9,10,decision and data revision,Warm-up,3,,Return written strips and immediately correct a line. Complete by minute five.
+2,10,goal steps,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+3,10,values decision,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+4,10,learner timeline,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+5,10,course plan,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+5,10,study log,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+9,10,study ratings,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+6,10,three sorts,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+7,10,grouping line,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+9,10,own decision,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+6,10,job evidence,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+12,13,s01-X12,On your own,3,,Open the private strip during map and compare. Use the letter cue to repair one line while others check their maps.

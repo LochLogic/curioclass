@@ -44,7 +44,7 @@ s01-A9,Do you have a sofa?,,,A,"a question about home, not the story"
 s01-A10,Jo pulls it out.,,,A,"the person who brings the flashlight, not the one who pulls"
 s01-A10,The sofa.,,,A,not a person in the story
 s01-A11v2,Kofi and Gran are in the kitchen.,,,D,a place from another text
-s01-A12v2,The basket hangs down. Then the bell rings.,,,E,the strap event is left out
+s01-A12v2,The basket hangs down. Then the bell rings.,,,E,only two events are shown
 s01-A13v2,"Gran tells page 12, because she laughs.",,,F,calls the acting character the teller
 s01-A14v2,Kofi says it.,,,F,gives the speech to the teller
 s01-A15v2,The basket has a flower.,,,C,a pictured detail with no word detail
@@ -88,7 +88,7 @@ s01-A47v2,The bell goes thunk. Then it rings.,,,E,the screwdriver events are lef
 s01-A48v2,"Gran tells page 9, because she talks.",,,F,calls the speaking character the teller
 s01-A49v2,Kofi says it.,,,F,gives the speech to the teller
 s01-A50v2,He smiles.,,,C,a pictured detail with no word detail
-s01-A51v2,word symbol on the red fact,,,AI,gives a picture fact to the words
+s01-A51v2,word symbol on the edge of the field fact,,,AI,gives a picture fact to the words
 s01-A52v2,It is red.,,,C,a pictured detail with no word detail
 s01-A53,speaks over a partner,,,AD,interrupts
 s01-A54,an unrelated new subject,,,AE,does not build on the partner's comment
@@ -97,6 +97,8 @@ s01-A56,asks again what the speaker already answered,,,AG,ignores the speaker's 
 s01-X21,It is a tray.,,,AA,a name with no fact
 s01-X21,The tray is blue.,,,C,a picture fact the words do not give
 s01-X21,It carries markers.,,,A,a detail that is not on the card
+s01-X21,the cat asleep on a chair,,,A,a picture with no tie to the card
+s01-X21,the books standing in a row,,,A,a picture with no tie to the card
 s01-X22,Its lid keeps dust inside.,,,AC,stops after the lid fact and does not close the job
 s01-X22,Chalk is for writing.,,,A,a detail that is not on the card
 s01-X23,It is good.,,,AA,a judgment with no fact
@@ -108,6 +110,8 @@ s01-X24,It is a good pocket.,,,AA,a judgment with no fact
 s01-X25,A new sheet is nice.,,,AA,a judgment with no fact
 s01-X25,The box is brown.,,,C,a picture fact the words do not give
 s01-X25,A lid would stop them.,,,A,a detail that is not on the card
+s01-X25,the longer sheet,,,A,a change that is not on the card
+s01-X25,the bluer sheet,,,C,a picture change the words do not support
 s01-X26,Make it nicer.,,,AA,a judgment with no fact
 s01-X26,Color it red.,,,C,a picture change with no fact behind it
 s01-X26,Make it bigger.,,,A,a change with no fact behind it
@@ -148,15 +152,15 @@ s02-X45,Ben planting seeds,,,J,guesses the last word from the picture (plants) i
 s02-X45,Ben humming,,,A,points to the first event
 s02-X46v2,Magpies.,,,B,gives the topic as the lesson
 s02-X46v2,The stars sleep all day.,,,E,a claim nothing on the page says
-s02-A6v2,"lake, roofs, morning",,,A,the first two events swapped
-s02-A7v2,The moon fell into the lake.,,,E,a detail the text does not give
-s02-A8v2,Magpies.,,,B,gives the topic as the message
-s02-A8v2,The stars are cold.,,,E,a claim the tale does not make
-s02-A9v2,bridge,,,C,takes an object name for a feeling word
+s02-A6v2,"one star, bright sky, full sky",,,A,the first two events swapped
+s02-A7v2,Mira flew up to the stars.,,,E,a detail the text does not give
+s02-A8v2,Grandma.,,,B,gives the topic as the message
+s02-A8v2,The sun goes down.,,,B,gives an event as the lesson
+s02-A9v2,blanket,,,C,takes an object name for a feeling word
 s02-A9v2,night,,,C,takes an object name for a feeling word
-s02-A9bv2,bridge,,,C,takes an object name for a feeling word
-s02-A10v2,sleepy,,,,"puts the touch sticker on a feeling word; record which, no error letter"
-s02-A11v2,the tale page,,,D,calls the tale factual because it names the sky
+s02-A9bv2,blanket,,,C,takes an object name for a feeling word
+s02-A10v2,happy,,,,"puts the touch sticker on a feeling word; record which, no error letter"
+s02-A11v2,the blanket story card,,,D,calls the tale factual because it names the sky
 s02-A12v2,They both name the sky.,,,D,"sorts by the topic named, not by what each text does"
 s02-A13,hop,,,L,drops the ending s
 s02-A14,jog,,,L,drops the ending s
@@ -172,8 +176,8 @@ s02-X54b,the card with no end mark,,,R,leaves off the sentence ending
 s02-A17,fill,,,L,drops the ending ed
 s02-A18,bzz,,,M,the vowel left out
 s02-A18,buz,,,M,the doubled final left off
-s02-A19v2,Because the sun walks across the sky.,,,E,a claim the page does not make
-s02-A20v2,The moon moved to two places.,,,E,a claim the page does not make
+s02-A19v2,the picture of a sun with legs walking,,,E,a claim the page does not make
+s02-A20v2,the picture of two round moons in two places,,,E,a claim the page does not make
 s02-A21,only a decorated border,,,O,decoration in place of a research contribution
 s02-A22,Jo likes clouds.,,,E,a claim neither source makes
 s02-A23,A description that has nothing to do with card M.,,,E,a statement the sources do not make
@@ -236,13 +240,14 @@ s02-X60a,an empty bright sky,,,E,a picture the notebook line does not support
 s02-X60b,Stars,,,H,"one word, not a finished sentence"
 s02-X62a,a lamp inside the moon,,,E,a claim the source line does not make
 s02-X62b,moon bright,,,H,a fragment
+s02-X62b,The moon is bright.,,,,"a finished sentence that leaves out the source line; record which, no error letter"
 s02-X62c,ana,,,Q,the name left in lowercase
 s02-X62d,no mark at the end,,,R,the sentence has no end mark
 s02-X62e,a border of stars,,,G,a drawing that does not help a listener
 s02-X63v2,"moon, star, sun down",,,A,the events in reverse order
 s02-X64av2,the plain moon above a hill,,,E,a real moon called imagined
 s02-X64b,Child hanging,,,H,a fragment
-s02-X65a,"card B, a bee is yellow, small and soft",,,F,"a list of facts, not events"
+s02-X65a,"card A, a bee is yellow, small and soft",,,F,"a list of facts, not events"
 s02-X65b,Fuzzy,,,H,"one word, not a finished sentence"
 s02-X66a,"in, then sit",,,A,the events in reverse order
 s02-X66b,"Lamp, child, step",,,F,"a list of words, not events"
@@ -318,23 +323,23 @@ s03-A19,I like birds. They are fun.,,,E,a liking in place of a fact
 s03-A19,A sparrow has a thick beak. It cracks seeds. And then...,,,F,a list with no closing
 s03-A20,"a border and a drawing, with no fact",,,G,decoration in place of a located fact
 s03-A21,it eats worms (a feeding claim no source makes),,,B,an unsupported feeding claim
-s03-A22v2,the soft ground alone,,,A,the place named as the main topic
-s03-A22v2,the heron's beak,,,A,a part this section does not name
+s03-A22v2,the water alone,,,A,the place named as the main topic
+s03-A22v2,the penguin's feet,,,A,a part the text does not tell about
 s03-A23v2,it flies high,,,B,a fact the part does not give
 s03-A24v2,the cover picture only,,,D,the cover picked in place of a text feature
 s03-A24bv2,the cover picture only,,,D,the cover picked in place of a text feature
 s03-A25,cub,,,x,reads the u short and ignores the final e
 s03-A26,thes,,,M,the final e left out
-s03-A27v2,the branch alone,,,A,a detail picked in place of the main topic
+s03-A27v2,the tree alone,,,A,a detail picked in place of the main topic
 s03-A28v2,the feathers keep it warm,,,B,a fact this part does not give
 s03-A29v2,the cover picture only,,,D,the cover picked in place of a text feature
 s03-A30,three parts in cupcake,,,H,"counts the vowel letters u, a and e instead of vowel sounds"
 s03-A31,"a word said from a picture or a guess, not blended",,,I,a word guessed instead of blended from its parts
 s03-A32,wave for waving,,,J,the ending left off when reading
-s03-A33,three parts in cupcake,,,H,"counts the vowel letters u, a and e instead of vowel sounds"
+s03-A33,three parts in flagpole,,,H,"counts the vowel letters a, o and e instead of vowel sounds"
 s03-A34,"a word said from a picture or a guess, not blended",,,I,a word guessed instead of blended from its parts
 s03-A35,rake for raking,,,J,the ending left off when reading
-s03-A36,three parts in cupcake,,,H,"counts the vowel letters u, a and e instead of vowel sounds"
+s03-A36,three parts in mudslide,,,H,"counts the vowel letters u, i and e instead of vowel sounds"
 s03-A37,"a word said from a picture or a guess, not blended",,,I,a word guessed instead of blended from its parts
 s03-A38,tape for taping,,,J,the ending left off when reading
 s03-A39,hat,,,x,picks the word with the short vowel sound
@@ -343,7 +348,7 @@ s03-A41,/kl/ as the first sound,,,L,the cluster taken as one sound
 s03-A42,/pl/ /u/ /mp/,,,L,two clusters taken as single sounds
 s03-A43,wav,,,x,reads the a short and ignores the final e
 s03-A44,wv,,,M,the vowels left out
-s03-A45,"reads said to rhyme with sad",,,O,a regular short-vowel reading of a mapped irregular word
+s03-A45,reads said to rhyme with sad,,,O,a regular short-vowel reading of a mapped irregular word
 s03-A46,th,,,M,the vowel left out
 s03-A47,drp,,,M,the vowels left out
 s03-A48,the words say the toes are brown,,,C,picture evidence treated as written information
@@ -447,7 +452,7 @@ s04-X131cv2,they are both about baby birds,,,S,a likeness given when a differenc
 s04-X132av2,the nest on a ledge with a check mark,,,AA,a picture of the other side's point
 s04-X132av2,the hawk with a pigeon,,,AA,a picture of a different page
 s04-X132bv2,hawks hunt pigeons,,,C,a fact from another page taken as this side's reason
-s04-X133av2,the same pictures under the wrong pages,,,C,a reason given to the wrong point
+s04-X133av2,the tree under Stay back and the parent bird under Nest boxes,,,C,a reason given to the wrong point
 s04-X133av2,a plain blue nest,,,C,an unrelated fact taken as a reason
 s04-X133bv2,there are few holes,,,C,the other point's reason
 s04-X133cv2,getting close scares the parents,,,C,the other point's reason
@@ -536,8 +541,8 @@ s04-A61,four in sailboat,,,U,vowel letters counted in place of vowel sounds
 s04-A62,says only sun for sunset,,,V,decoding stopped after the first part
 s04-A63,watches an adult publish,,,R,watching counted as a contribution
 s04-A64v2,both have brown hair,,,A,a look the stories do not give
-s04-A65v2,both wait for help,,,S,a likeness given when a difference was asked
-s04-A66v2,the helper takes the bird away in both,,,AB,an event these pages do not give
+s04-A65v2,both helpers take the bird to a center,,,S,a likeness given when a difference was asked
+s04-A66v2,the helper says the bird is all better,,,AB,something these pages do not say
 s04-A67,boat read with a short o,,,T,a vowel team misread as separate vowels
 s04-A68,four in sailboat,,,U,vowel letters counted in place of vowel sounds
 s04-A69,says only sun for sunset,,,V,decoding stopped after the first part
@@ -554,7 +559,7 @@ s04-A79,says only sun for sunset,,,V,decoding stopped after the first part
 s04-A80,I like blue.,,,B,a liking with no position or reason
 s04-A81,Birds are nice.,,,X,praise in place of facts
 s04-A82,names the Observatory as the whole topic,,,Y,a detail named as the main topic
-s04-A83,a note with no page named,,,W,a research fact with no named page
+s04-A83,a page with no note of the child's own,,,,no contribution to the shared question
 s04-A84,an unlabeled invented fact,,,W,a fact with no named source page
 s04-A85,a detail the account does not give (the boxes were put up in a park),,,AB,an event or detail the account does not give
 s04-X141a,the lid alone,,,Y,one detail taken for the whole topic
@@ -588,8 +593,8 @@ s04-X153av2,two children in green shirts,,,A,a look named where what the childre
 s04-X153av2,an empty gate,,,AA,a picture that does not return to the pages
 s04-X154av2,the nest box alone,,,Y,one detail taken for the whole topic
 s04-X154av2,the coat hook,,,AA,a picture that does not return to the pages
-s04-X125d,Nia pointing at the dove,,,x,the picture from the page before anyone phones
-s04-X125d,the woman with the dove,,,AC,the picture from the page after the phone call
+s04-X125d,Nia waiting,,,x,"the picture of waiting, not of the phone call"
+s04-X125d,the helper arriving,,,AC,the picture from after the phone call
 s04-X126c,pick the robin up,,,AB,an action the page never gives; Ms. Torres says stay back
 s04-X126c,give it water,,,AB,an action the page never gives; no food or water
 s04-X127d,all the words in one rush with no pause,,,x,the words are right but there is no phrasing
@@ -630,7 +635,7 @@ s04-X157cv2,Nia has curly hair,,,A,a look in place of what the children do
 s04-X157d,the page that repeats I like blue,,,B,a liking with no reason from the page
 c1-F76a,I have a sandbox at home,,,M,"an answer from the child own life, not from the card"
 c1-F76b,"says dig for pick, from the picture",,,A,a word from the picture or the first letter
-c1-F76b,"says ""thuh"" for the",,,F,a mapped word sounded out
+c1-F76b,"says ""t, h, e"" for the, one letter at a time",,,F,a mapped word sounded out
 c1-F76c,reads each word on its own at one pitch,,,B,word by word with no phrasing
 c1-F76d,leaves yaks and reads on,,,C,the misread word is left
 c1-F76e,reads chest as cheest,,,D,short vowel given its long sound
@@ -645,7 +650,7 @@ c1-F76m,writes dis,,,K,a mapped word spelled as it sounds
 c1-F76n,writes skuk,,,J,a sound is left out
 c1-F77a,We went camping once,,,M,"an answer from the child own life, not from the card"
 c1-F77b,"says nail for stick, from the picture",,,A,a word from the picture or the first letter
-c1-F77b,"says ""thuh"" for the",,,F,a mapped word sounded out
+c1-F77b,"says ""t, h, e"" for the, one letter at a time",,,F,a mapped word sounded out
 c1-F77c,reads each word on its own at one pitch,,,B,word by word with no phrasing
 c1-F77d,leaves jobs and reads on,,,C,the misread word is left
 c1-F77e,reads crush as cresh,,,D,the vowel is changed
@@ -660,32 +665,32 @@ c1-F77m,writes luk,,,K,a mapped word spelled as it sounds
 c1-F77n,writes stut,,,J,a sound is left out
 c2-F158a,I like the beach,,,M,"an answer from the child own life, not from the card"
 c2-F158b,"says water for foam, from the picture",,,A,a word from the picture or the first letter
-c2-F158b,"says ""wood"" with the sound of mood for would",,,F,a mapped word sounded out
+c2-F158b,"says ""off"" for of",,,F,a mapped word sounded out
 c2-F158c,reads each word on its own at one pitch,,,B,word by word with no phrasing
 c2-F158d,leaves games and reads on,,,C,the misread word is left
 c2-F158e,reads sheep as shep,,,R,the vowel team is read as a short vowel
 c2-F158f,reads raced as racked,,,S,the ending is added without the base keeping its sound
 c2-F158g,reads would to rhyme with mood,,,F,a mapped word sounded out as if regular
-c2-F158h,holds short for thigh because it has a th,,,G,vowel length judged by the length of the word
+c2-F158h,holds short for thigh because it is short to say,,,G,vowel length judged by the length of the word
 c2-F158i,says sint,,,H,a cluster sound is dropped
 c2-F158j,says /sh/ for the middle of sheep,,,I,the first sound given where the middle or last is asked
 c2-F158k,"taps four and says t, e, n, ch",,,H,a sound is dropped
-c2-F158l,writes crep,,,J,a sound is left out
+c2-F158l,writes crep,,,R,the vowel team is spelled as a short vowel
 c2-F158m,writes evry,,,K,a mapped word spelled as it sounds
 c2-F158n,writes cr,,,J,a sound is left out
 c2-F159a,We have a garden at home,,,M,"an answer from the child own life, not from the card"
 c2-F159b,"says fly for bug, from the picture",,,A,a word from the picture or the first letter
-c2-F159b,"says ""wood"" with the sound of mood for would",,,F,a mapped word sounded out
+c2-F159b,"says ""t, h, e"" for the, one letter at a time",,,F,a mapped word sounded out
 c2-F159c,reads each word on its own at one pitch,,,B,word by word with no phrasing
 c2-F159d,leaves globes and reads on,,,C,the misread word is left
 c2-F159e,reads peach as pech,,,R,the vowel team is read as a short vowel
 c2-F159f,reads racing as racking,,,S,the base does not keep its sound
 c2-F159g,reads would to rhyme with mood,,,F,a mapped word sounded out as if regular
-c2-F159h,holds long for cob because it has a b,,,G,vowel length judged by the length of the word
+c2-F159h,holds long for cob because it is short to say,,,G,vowel length judged by the length of the word
 c2-F159i,says gint,,,H,a cluster sound is dropped
 c2-F159j,says /p/ for the middle of peach,,,I,the first sound given where the middle or last is asked
 c2-F159k,"taps three and says p, u, k",,,H,a sound is dropped
-c2-F159l,writes drem,,,J,a sound is left out
+c2-F159l,writes drem,,,R,the vowel team is spelled as a short vowel
 c2-F159m,writes wud,,,K,a mapped word spelled as it sounds
 c2-F159n,writes y,,,J,a sound is left out
 c1-T77a,Do you have pliers at home?,,,M,"a question about the child, not the text"
@@ -698,7 +703,7 @@ c1-T77g,"spin, tin, frown",,,O,the events are reversed
 c1-T77h,Uncle Anan,,,N,the teller is mixed up with a character who speaks
 c1-T77i,Tavi,,,N,the speaker is mixed up with the teller
 c1-T77j,she is on a bicycle,,,N,"a picture object is named, not what it shows about feeling"
-c1-T77k,Tongs are the best.,,,P,"an opinion, not a naming"
+c1-T77k,It is shiny.,,,P,"an opinion, not a naming"
 c1-T77l,Tongs are fun.,,,P,an opinion where facts are asked
 c1-T77m,no last line,,,P,the piece has no closing
 c2-T159a,the blades,,,L,a detail named as the topic
@@ -716,7 +721,7 @@ c1-X78b,reads dusted as dust,,,E,the ending is dropped
 c1-X78c,the second reading one word at a time,,,B,word by word with no phrasing
 c1-X78d,a big hole for a tree,,,M,an answer the text does not give
 c2-X160a,reads steep as step,,,R,a long vowel spelling read as short
-c2-X160b,reads sun for sunset,,,T,the second part is not read
+c2-X160b,reads sun for sunfish,,,T,the second part is not read
 c2-X160c,both readings one word at a time,,,B,word by word with no phrasing
 c2-X160d,page 2,,,Q,the wrong line of the contents is read
 c2-X160e,a spade,,,U,an opinion with no reason
@@ -731,7 +736,7 @@ s02-X42v2,The clouds are gray.,,,B,a thing in the tale given as the lesson
 s02-X42v2,Zhinu was sleepy.,,,E,a claim nothing on the page says
 s02-X44v2,They are both about stars.,,,D,compares by the topic: both parts name a star
 s02-X50,The moth is nice.,,,E,"a feeling, not a question to find out"
-s02-X50,What color is the lamp?,,,G,a question the picture already answers
+s02-X50,Is the lamp on?,,,G,a question the picture already answers
 s02-X51v2,"Night comes, so the sun sets.",,,A,the two events reversed
 s02-X52,gives the fact card as what we saw,,,E,takes a source for what the class observed
 s02-X53,Up in the morning.,,,H,a fragment where a sentence is required

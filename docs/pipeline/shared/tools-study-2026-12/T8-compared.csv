@@ -1,0 +1,56 @@
+tool,state,review_says,review_basis,played_total_of_20,played_beyond,played_phone,passes_play_bar,comparison,stronger_evidence
+smoothie-lab,live,among the nine strongest; mechanic game,named in prose; no verdict per tool on file,20,4,3,yes,agree,both
+two-trains,live,among the nine strongest; mechanic game,named in prose; no verdict per tool on file,19,4,3,yes,agree,both
+concert-ticket-market,live,among the nine strongest,named in prose; no verdict per tool on file,19,4,3,yes,agree,both
+motion-graph-match,live,among the nine strongest; mechanic game,named in prose; no verdict per tool on file,18,4,3,yes,agree,both
+germ-spread-sim,live,among the nine strongest,named in prose; no verdict per tool on file,18,4,1,yes,agree on quality; playing found a wrong fact (flu shots and colds),played
+undo-machine,live,among the nine strongest; mechanic game,named in prose; no verdict per tool on file,17,4,3,yes,agree,both
+beat-lab,live,among the nine strongest,named in prose; no verdict per tool on file,17,4,1,yes,agree on a laptop; playing found it unusable on an upright phone,played
+poll-workshop,live,among the nine strongest,named in prose; no verdict per tool on file,16,4,3,no,play scored it one point under the bar; a one point gap means nothing,neither
+game-remix,live,among the nine strongest; its interpreter kept for a workbench,named in prose; no verdict per tool on file,16,4,3,no,play scored it one point under the bar; a one point gap means nothing,neither
+robot-dance,live,saved as a mechanic game,named in prose; no verdict per tool on file,20,4,4,yes,agree,both
+code-tracer,live,saved for a workbench,named in prose; no verdict per tool on file,19,4,3,yes,agree,both
+hamburger-paragraph,live,its write-your-own mode saved for a workbench,named in prose; no verdict per tool on file,19,3,2,yes,agree,both
+wonder-wall,live,its class board saved for a workbench,named in prose; no verdict per tool on file,13,2,1,no,"play scored the whole tool low; the review saves one part, so no clash",both
+nonsense-words,live,seed for the practice engine,named in prose; no verdict per tool on file,14,2,4,no,"play scored it low as a tool alone; the review wants its content, so no clash",both
+sight-words,live,seed for the practice engine,named in prose; no verdict per tool on file,14,2,4,no,"play scored it low as a tool alone; the review wants its content, so no clash",both
+habit-hero,live,named as weak,named in prose; no verdict per tool on file,14,2,1,no,agree,both
+safety-street,live,named as weak,named in prose; no verdict per tool on file,15,2,1,no,agree,both
+lunch-tray-builder,live,named as weak,named in prose; no verdict per tool on file,14,2,1,no,agree,both
+field-lines,live,the tool does the thinking,named in prose; no verdict per tool on file,16,4,3,no,"agree: under the bar, and playing found a misleading button",both
+outbreak-model,live,the tool does the thinking,named in prose; no verdict per tool on file,15,4,3,no,"partly agree: under the bar, but strong on what print cannot do",both
+decision-tree,live,the tool does the thinking,named in prose; no verdict per tool on file,18,4,3,yes,"disagree: play passed it. Who does the thinking can be read in code, so check it with a child",review
+moon-phase-model,live,catalogued grade 6 for a grade 8 skill; no seasons,named in prose; no verdict per tool on file,18,4,3,yes,play passed it but cannot judge the grade,review
+factor-forge,live,method and number range the grade 6 row does not use,named in prose; no verdict per tool on file,18,3,1,yes,play passed it but cannot judge the row,review
+label-detective,live,"opens on calories, which the health rows rule out",named in prose; no verdict per tool on file,20,4,1,yes,play gave it 20 but cannot judge the row,review
+ferris-wheel,live,matches a planned Algebra II need,named in prose; no verdict per tool on file,19,4,4,yes,agree,both
+beat-buddies,live,matches the music frame for K to 2,named in prose; no verdict per tool on file,16,3,1,no,"fits the course, but misses the bar and fails on a phone",both
+marching-band,live,useful but stops at 5 by 5,named in prose; no verdict per tool on file,18,3,4,yes,play passed it; the range limit is a fact in the code,review
+collision-lab,live,a grade 11 build of a grade 8 need,named in prose; no verdict per tool on file,17,4,4,yes,"play passed it, and also found it dense for a newcomer",both
+elements-inspector,live,partly meets a chemistry need,named in prose; no verdict per tool on file,16,3,3,no,play scored it one point under the bar,neither
+brand-builder,unpublished,"shelf, fun 2",record only,20,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+character-voice-booth,unpublished,"shelf, fun 2",record only,17,3,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+cipher-vault,unpublished,"shelf, fun 2",some code read,16,4,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+city-skyline-studio,unpublished,"shelf, fun 2",some code read,17,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+class-phone-call,unpublished,"shelf, fun 1",some code read,14,3,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+cooler-challenge,unpublished,"shelf, fun 2",record only,20,4,4,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+data-defenders,unpublished,"shelf, fun 2",record only,18,3,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+data-table-builder,unpublished,"rework, fun 1",record only,15,3,2,no,the review sees demand; play found it needs more work than most,both
+design-challenge-studio,unpublished,"shelf, fun 1",record only,16,4,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+design-fixer,unpublished,"shelf, fun 2",record only,18,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+design-the-study,unpublished,"shelf, fun 2",record only,19,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+energy-accountant,unpublished,"shelf, fun 1",record only,15,4,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+fire-lookout-triangles,unpublished,"shelf, fun 1",record only,18,4,3,yes,play passed it and gave 4 for beyond print; the review calls it a skinned quiz from its record only,played
+first-aid-responder,unpublished,"shelf, fun 1",some code read,18,3,3,yes,play passed it; the review calls it a skinned quiz and wants a medical review first,review
+grid-operator,unpublished,"shelf, fun 2",record only,17,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+levels-and-pathways,unpublished,"shelf, fun 2",record only,15,3,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+medical-test-paradox,unpublished,"rework, fun 2",some code read,18,4,4,yes,agree: worth finishing when a day asks,both
+music-history-radio,unpublished,"shelf, fun 2",record only,19,4,4,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+place-mood-makeover,unpublished,"shelf, fun 2",record only,20,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+rigid-motion-twins,unpublished,"rework, fun 2",record only,17,3,2,yes,agree: worth finishing when a day asks,both
+scarf-juggling-ladder,unpublished,"retire, fun 1",record only,14,3,4,no,agree it is weak; Cory: nothing is deleted,both
+sketchbook-process-journal,unpublished,"shelf, fun 1",record only,16,3,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+stage-lighting-plot,unpublished,"shelf, fun 2",record only,15,4,3,no,"agree: not strong, and no day asked for it on 2026-12-08",both
+up-the-watershed,unpublished,"shelf, fun 2",record only,17,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both
+which-way-is-down,unpublished,"rework, fun 2",record only,18,4,3,yes,agree: worth finishing when a day asks,both
+world-music-map,unpublished,"shelf, fun 2",record only,17,4,3,yes,"no clash: good to play, and no day asked for it on 2026-12-08",both

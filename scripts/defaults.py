@@ -26,7 +26,8 @@ SUBJECT = {'math': 'math', 'science': 'science', 'ela': 'English', 'social-studi
            # the chain run subjects (2026-12-11): frames.csv subject -> words
            'library': 'library and research skills', 'computer-science': 'computer science', 'health': 'health',
            'physical-education': 'physical education', 'sel': 'social and emotional learning',
-           'eld': 'English language development', 'cte': 'career education'}
+           'eld': 'English language development', 'cte': 'career education',
+           'arts': 'Arts and Music'}
 
 
 BAND_LABEL = {'k2': 'K2', '35': '35', '68': '68', '912': 'HS'}   # subjects.band_of id -> this file's block names
@@ -106,6 +107,14 @@ SUBJ = {
     'computer-science': [
         '**Every device task has an unplugged or paper path,** and devices, accounts and rooms follow the standard\'s '
         'rules (docs/courses/computer-science/STANDARD.md); no student shares personal data or makes an account.',
+    ],
+    'arts': [
+        '**Making comes first, and taste is never scored.** The check scores the technique and the look-fors the unit '
+        'plan names, never talent, neatness or whether the work is liked; the step card is withdrawn before the check.',
+        '**Set-up and clean-up have their own minutes** (docs/courses/arts/STANDARD.md 3.4), with a free or '
+        'found-material option for every supply, and the unit plan\'s safe-use rules on the teacher page.',
+        '**Nobody performs or shows alone unless they choose to.** Work is studied with its rights line; nothing sacred '
+        'or ceremonial is copied, worn or acted out (docs/courses/arts/APPROACH.md, Sensitive ground).',
     ],
     'health': [
         '**Sensitive units follow their opt-out and family-note rules;** no talk of weight, size or good and bad foods, '

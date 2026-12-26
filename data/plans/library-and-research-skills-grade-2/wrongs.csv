@@ -30,3 +30,178 @@ s01-X6c,Clay word list,,,A,Topic without needed evidence.
 s01-X6d,I like the picture.,,,B,Preference only.
 s01-X6d,It mentions clay.,,,A,Topic without needed evidence.
 s01-X6e,It touches the brush.,,,F,Incomplete or reversed relation.
+s02-X7,"Left, 552 BAK",,,A,Stops before the last two letters.
+s02-X7,"Right, 562 BEK",,,B,Right letters under the wrong number.
+s02-X8,Before F NEE,,,A,Does not compare the third letter.
+s02-X8,After F NEW,,,A,Does not compare the third letter.
+s02-X9,At the Pit by Lee Cole,,,E,Leaves the mismatched maker.
+s02-X9,Sol Park,,,E,Leaves out the title.
+s02-X10,A track with its ruler,,,D,Answers from the view that lacks the detail.
+s02-X10,I see two toes. Track in Stone by Di Moss,,,I,"Right view, wrong report."
+s02-X10,I see three toes. Track in Stone,,,E,Maker missing on an otherwise sound page.
+s02-E1,"First, 551 LAG",,,A,Misses the last letter.
+s02-E1,"Third, 560 LAK",,,B,Right letters under the wrong number.
+s02-E1,"Fourth, 560 LON",,,H,Matches the other entry.
+s02-E2,Second dig book,,,C,Repeats the same kind.
+s02-E2,Dictionary of rock words,,,D,"Gives meanings, not the place."
+s02-E3,"1, 2, 3, 4",,,A,Ignores the letters after T.
+s02-E4,Mud Marks,,,E,Maker missing.
+s02-E4,Mud Marks by Bo Vale,,,E,Unrelated maker.
+s02-E5,Right,,,F,Accepts the copied sentence as own words.
+s02-E6,Hand types,,,G,Continues with the box.
+s02-E6,"Close, then no blame",,,G,Leaves out telling an adult.
+s02-X12a,748 LIN,,,A,Misses the last letter.
+s02-X12a,784 LIM,,,B,Right letters under the wrong number.
+s02-X12a,748 LOW,,,H,Matches the other entry.
+s02-X12b,COT,,,A,Takes the first label shown.
+s02-X12c,Another bead book,,,C,Repeats the same kind.
+s02-X12c,A list of bead words,,,D,"Gives meanings, not the steps."
+s02-X12d,A tray,,,D,Uses the view that lacks the hole.
+s02-X12d,Circle,,,I,"Right view, wrong shape."
+s02-X12e,Wind Marks,,,E,Maker missing.
+s02-X12f,A bead hangs below the clasp. Chain Art by Uma Hill,,,F,Copies the sentence.
+s02-X12f,The bead is under the clasp.,,,E,Own words but no credit.
+s02-X12g,Add the photo,,,G,Continues with the box.
+s02-X12g,"Close, then no adult",,,G,Leaves out telling an adult.
+s03-X15,How big it is,,,A,Matches the note to the wrong question.
+s03-X15,"Where it lives, because I like ducks",,,B,"Right box, but the reason is a preference."
+s03-X16,Check a different pond,,,E,The other pond cannot tell about this one.
+s03-X16,Use seven,,,E,Settles on one count without a check.
+s03-X16,Count again tomorrow,,,E,Birds can come and go after the bell.
+s03-X17,Di Kay wants me to buy it,,,G,Names the person who drew the picture.
+s03-X17,Al wants to teach me to make stars,,,H,The page gives no steps to follow.
+s03-X18,Blue wins,,,E,Picks one report over the other.
+s03-X18,The flag changed at lunch. Flags,,,J,"Sound explanation, but no maker."
+s03-X18,Kit saw a flag. Flags by Kit Yu,,,K,"Full credit, but no link to the difference."
+s03-E1a,A place note under How many,,,A,Matches the note to the wrong question.
+s03-E1a,A count note under Where,,,A,Matches the note to the wrong question.
+s03-E1b,Because I like clocks,,,B,"A preference, not a link to the question."
+s03-E2a,two and three,,,D,"These are what differs, not what matches."
+s03-E2b,two,,,C,One side only.
+s03-E2b,three,,,C,One side only.
+s03-E2b,noon,,,D,A matching detail marked as a difference.
+s03-E2c,Use the first number.,,,E,Settles without a check.
+s03-E2c,Use the bigger number.,,,E,Settles without a check.
+s03-E3a,Ola,,,F,The child in the story.
+s03-E3a,the museum,,,L,Made the other work.
+s03-E3b,sell,,,H,Nothing is for sale.
+s03-E3b,teach,,,H,The blurb tells a tale.
+s03-E3c,Ivo Sol,,,G,Drew the picture only.
+s03-E3c,Ren Moss,,,L,Made the other work.
+s03-E3d,sell,,,H,Nothing is for sale.
+s03-E3d,tell a story,,,H,The page gives steps.
+s03-X20a,Color,,,A,Matches the note to the wrong question.
+s03-X20a,"Time, I like mornings",,,B,"Right box, but the reason is a preference."
+s03-X20b,wet,,,C,One side only.
+s03-X20b,North,,,D,North matches in both.
+s03-X20c,A photo of the post after school,,,E,The snow can change after the bell.
+s03-X20c,Pick the first report,,,E,Settles without a check.
+s03-X20d,Pip,,,F,The character.
+s03-X20d,Lou,,,G,Made the art only.
+s03-X20d,Kim,,,L,Made the other show.
+s03-X20e,To sell a brush,,,H,Nothing is for sale.
+s03-X20f,The paint pots stand in a row.,,,I,Copies the sentence.
+s03-X20g,Mel,,,J,Title missing.
+s03-X20h,Two lamps that look the same,,,K,Shows two lamps but not how the reports fit.
+s04-X21,What game do you play?,,,E,Leaves the garden topic.
+s04-X21,A wet pot!,,,H,Names a thing and asks for nothing.
+s04-X21,What would you ask? The puddle.,,,H,A topic with no missing information.
+s04-X22,The second asker,,,G,Names a person with no action.
+s04-X22,The first asker asked how to check the soil,,,J,The second asker asked that.
+s04-X23,The fence has stripes. School Flowers and Their Visitors by Curio Class,,,A,"True and credited, but it does not answer the class question."
+s04-X23,A sketch of the guard with no credit,,,B,"Fitting detail, but the source is missing."
+s04-X23,Guard around the stem. Practice gardener interview,,,I,The detail came from the book page.
+s04-X23,A drawing of a ball,,,K,Does not show what happened.
+s04-E1,Our sign is green,,,A,"True, but it does not answer the class question."
+s04-E1,Two findings and one credit,,,B,One source is missing.
+s04-E1,The two credits switched,,,I,Each finding names the other source.
+s04-E1,Water when dry beside a drawing of a ball,,,K,The picture matches neither finding.
+s04-E2,Great colors!,,,C,Praises the look.
+s04-E2,It went through the basket,,,L,The path goes around the basket.
+s04-E2,Tied it to a stake,,,L,"The page shows a guard, not a tie."
+s04-E3a,Our drawing is beautiful,,,D,"Rates the art, not a step."
+s04-E3b,Make our picture prettier,,,D,"Changes the art, not a step."
+s04-E4,Pretty picture,,,C,Praises the look.
+s04-E4,Dots mean beans,,,L,The dot marks peas.
+s04-E5a,What games do you play?,,,E,Leaves the trays.
+s04-E5a,The rows,,,H,Names a topic and asks for nothing.
+s04-E5b,"How do you tell the rows apart?, just after that was told",,,F,The reply already settled it.
+s04-E6,Our group helped,,,G,No person and no action.
+s04-E6,Names the wrong asker,,,J,Gives one child’s question to another.
+s04-X26a,A bell,,,A,"True in the note, but it does not show the support."
+s04-X26a,A vine with no fence,,,K,The picture leaves out what the note says.
+s04-X26b,Vine Watch,,,B,The maker is missing.
+s04-X26b,"Vine Watch, by the bell",,,I,The bell did not make the note.
+s04-X26c,What game do you like?,,,E,Leaves the tie.
+s04-X26c,What did you use?,,,F,The helper already said string.
+s04-X26c,String,,,H,Names a thing and asks for nothing.
+s04-X26d,Lovely sketch,,,C,Praises the look.
+s04-X26d,The vine broke,,,L,The note does not say that.
+s04-X26e,Nice lines,,,D,"Rates the art, not a step."
+s04-X26f,Recorder,,,G,A job name with no action.
+s04-X26f,Tied it,,,J,The other helper tied it.
+sC-E13-1a,Information book,,,A,"It might tell about bakers or bread, but not about this baker today."
+sC-E13-1a,Picture dictionary,,,A,"It shows what breakfast words mean, not what this baker ate."
+sC-E13-1b,I like the picture.,,,B,Liking only.
+sC-E13-1b,It is about food.,,,A,"On the topic, with no link to this baker."
+sC-E13-2a,Children’s encyclopedia,,,A,"It has animals, but not what came to this zoo this month."
+sC-E13-2a,Picture dictionary,,,A,"It shows animal words, not this month’s news."
+sC-E13-2b,It has animals.,,,A,"On the topic, with no link to this month."
+sC-E13-2b,I like zoos.,,,B,Liking only.
+sC-E13-3a,Information book,,,A,"It might tell about pools, but not the way through this town."
+sC-E13-3a,Children’s magazine,,,A,"It tells new stories, not where the streets go."
+sC-E13-3b,I like the colors.,,,B,Liking only.
+sC-E13-3b,It is about pools.,,,A,"On the topic, with no link to the streets."
+sC-E13-4,The ant has a leaf.,,,C,Tells instead of asking.
+sC-E13-4,What is this ant’s name?,,,D,No book could settle it.
+sC-E13-4,Do ants eat leaves?,,,E,Asks without a question word.
+sC-E13-5,Circle,,,D,No book could tell what I will dream.
+sC-X14a,Map,,,A,"It might show where a ferry goes, not what the word means."
+sC-X14a,Children’s magazine,,,A,"It has new stories, not word meanings."
+sC-X14b,I like that book.,,,B,Liking only.
+sC-X14b,It has boats.,,,A,"On the topic, with no link to a meaning."
+sC-X14c,Bicycles have wheels.,,,C,Tells instead of asking.
+sC-X14c,Which bicycle will I get when I grow up?,,,D,No book could settle it.
+sC-X14c,Do bicycles have bells?,,,E,Asks without a question word.
+sC-X14d,Which shoe will I lose tomorrow?,,,D,Still about what will happen to my own shoes.
+sC-X14d,I lost my shoe.,,,C,Tells instead of asking.
+sC-E27-1a,Map,,,F,"It shows places, not what a word means."
+sC-E27-1a,Children’s magazine,,,F,"It has new stories, not word meanings."
+sC-E27-1b,I like the flower.,,,G,Liking only.
+sC-E27-1b,It is about sewing.,,,F,"On the topic, with no link to a meaning."
+sC-E27-2a,Children’s encyclopedia,,,F,"It might tell about buses, but not where these stops are."
+sC-E27-2a,Picture dictionary,,,F,"It shows what bus means, not where the stops are."
+sC-E27-2b,It is about buses.,,,F,"On the topic, with no link to where the stops are."
+sC-E27-2b,I like maps.,,,G,Liking only.
+sC-E27-3,Big Hats,,,H,Maker missing.
+sC-E27-3,Rosa Finn,,,H,Title missing.
+sC-E27-3,Big Hats by Eve Hale,,,H,Joins a title to another book’s maker.
+sC-E27-4,"Fourth, 664 HAR",,,J,Misses the last letter.
+sC-E27-4,"First, 641 HAL",,,K,Right letters under the wrong number.
+sC-E27-4,"Second, 641 HAR",,,L,Matches the other entry.
+sC-E27-5a,Two o’clock to Who,,,M,A time note sent to the wrong question.
+sC-E27-5a,King and cook to When,,,M,A people note sent to the wrong question.
+sC-E27-5b,I like kings.,,,N,"A preference, not a link to the question."
+sC-E27-5b,Because it says king.,,,N,"Reads the note again, with no link to the question."
+sC-E27-6,four,,,O,One side only.
+sC-E27-6,six,,,O,One side only.
+sC-E27-6,Monday,,,P,A matching detail marked as a difference.
+sC-E27-7,Left,,,I,Accepts the copied sentence as own words.
+sC-X28a,Map,,,F,"It shows places, not how this cook learned."
+sC-X28a,Picture dictionary,,,F,"It shows what cook means, not how this one learned."
+sC-X28b,I like food.,,,G,Liking only.
+sC-X28b,It is about cooks.,,,F,"On the topic, with no link to this cook."
+sC-X28c,My Robot,,,H,Maker missing.
+sC-X28c,Cal Ives,,,H,Title missing.
+sC-X28d,Right,,,I,Accepts the copied sentence as own words.
+sC-X28e,"First, 636 DUK",,,J,Misses the last letter.
+sC-X28e,"Fourth, 798 DUN",,,K,Right letters under the wrong number.
+sC-X28e,"Third, 798 DUK",,,L,Matches the other entry.
+sC-X28f,Windmill to Who,,,M,A place note sent to the wrong question.
+sC-X28f,Bus driver to Where,,,M,A people note sent to the wrong question.
+sC-X28g,I like the lake.,,,N,"A preference, not a link to the question."
+sC-X28h,green,,,O,One side only.
+sC-X28h,nine,,,P,A matching detail marked as a difference.
+sC-X29a,I know more.,,,Q,Nothing is named. This is shown with help.
+sC-X29b,Good at it.,,,Q,"No action is told. With a step ringed, this is shown with help."
+sC-X29c,Nothing yet,,,Q,No wonder is shown yet.

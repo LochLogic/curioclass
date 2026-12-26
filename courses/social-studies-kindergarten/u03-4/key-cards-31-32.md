@@ -17,10 +17,12 @@ Teacher only. Keep this sheet apart from the pictures. Read each child's fixed m
 
 ## Day 32
 
-- E4 and E4b. Shelf between chart and sink, hooks left of door with sun up. Missing a reference is error E. Reversal is error F.
+- E4. Shelf between chart and sink. Next to both, or right of the chart and left of the sink, also meets. Both places must be named.
+- E4b. Hooks left of door with sun up. Pointing left with the left arrow counts.
+- For E4, missing a reference is error E. For E4b, left alone counts. For either, reversal is error F.
 - E5 and E5b. Door by the hooks. Any top-wall place is far from the door.
 - E6 and E6b. Room map, then a contrast between the room and all of Earth. An error about what the globe can show goes to Maps, error G.
-- E7 and E7b. Both show land and water. The map is flat and the globe round. Accept another accurate comparison.
+- E7 and E7b. Both show land and water. The map is flat and the globe round. The map shows all the land at once and the globe has to be turned also meets. Both show the whole Earth, so that is not a difference. Accept another accurate comparison.
 - E8 and E8b. The centers differ, South America and North America. Record H for help on E8 when correct. The land stayed put and the maker chose the center. Treating these as different Earths or moving land is error H. Put letters in the error column.
 
 ## Check 1 record sheet

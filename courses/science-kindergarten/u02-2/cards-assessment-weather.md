@@ -18,8 +18,8 @@ A day square for 4 September 2024 showing its afternoon record: a cloud, rain dr
 
 ## W1b: the rainy days of September
 
-Six rain squares in a row with date numerals: 4, 5, 15, 17, 21 and 22 September 2024.
-**Spoken:** "Here are the rainy days of that September, one square each. Touch each rainy day once, and say the last number."
+Rain squares in a row with date numerals: 4, 5, 15, 17, 21 and 22 September 2024.
+**Spoken:** "Here are the rainy days of that September, one square each. Touch each rainy day once and count aloud. How many rainy days are there?"
 
 ## W2: three days, morning and afternoon
 
@@ -28,6 +28,6 @@ Three day cards, 16, 17 and 18 September 2024, each with a morning panel and an 
 
 ## W3a and W3b: two months
 
-Two rows of rain squares. September: six squares (4, 5, 15, 17, 21 and 22). October: two squares (18 and 21 October 2024).
+Two rows of rain squares. September: squares dated 4, 5, 15, 17, 21 and 22. October: squares dated 18 and 21 October 2024. Both rows start at the same left edge.
 **W3a spoken:** "Here is the row of rainy days for September and the row for October. Which month has more rainy days? Touch it."
 **W3b spoken:** "Show me how you know."

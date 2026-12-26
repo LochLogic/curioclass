@@ -533,13 +533,13 @@ Shown: Adds missing dot and writes 8. | Not yet seen: Accepts seven dots without
 
 **Show.** Assigned half slip: nine square stamps in two rows and blank second mat; no supplied rings, links or unequal groups. New construction format, not link repair.
 
-**Say.** Draw just enough rings to give every stamp a partner.
+**Say.** Draw just enough rings to give every stamp a partner. Draw a line from each stamp to its ring.
 
-**Answer.** Nine rings, one per stamp, equal quantities.
+**Answer.** Nine rings, each stamp joined to one ring, in any arrangement.
 
-**Look for.** Creates matching set and indicates unique partners. Paper shows matching; unheard count explanations stay pending.
+**Look for.** Draws nine rings and joins each stamp to one ring, any arrangement. Paper shows matching; unheard count explanations stay pending.
 
-Shown: Nine rings, one linked/aligned to each stamp. | Not yet seen: Draws wide row of five rings and calls enough.
+Shown: Nine rings, each stamp joined to one ring. | Not yet seen: Draws wide row of five rings and calls enough.
 
 **Error D.** Spread replaces partners, unit 2 error B.
 
@@ -547,7 +547,7 @@ Shown: Nine rings, one linked/aligned to each stamp. | Not yet seen: Draws wide 
 
 **Show.** Assigned half slip: loose equal-print 8/0/4; trays four/eight/empty. Label-to-picture correspondence, no supplied wrong labels.
 
-**Say.** Match each loose label to its tray.
+**Say.** Match each loose label to its tray. Draw a line from each number.
 
 **Answer.** 0 to empty, 4 to four disks, 8 to eight disks.
 

@@ -8,9 +8,9 @@ teacher_note: Curio Class rendering. Issue only to the assigned group after clos
 ---
 # Retry G
 
-Convention records show organizers' demands. They cannot alone establish what officials later enforced. Historians need records of actions as well as demands.
+Convention records, 1860s. Black delegates met and demanded the right to vote. The records list their demands.
 
-Support a claim about this record's limits using one detail and a reasoning link.
+Can these records alone prove that officials agreed? Use one detail. Explain your reason.
 
 ____________________________________________
 

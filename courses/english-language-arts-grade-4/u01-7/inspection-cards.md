@@ -12,9 +12,10 @@ teacher_note: Print only the current day. Keep the inspection answer key separat
 
 Name: ____________________    Date: ____________________
 
-Choose the clearer image.
-A. A wet boot squeaks across the tile.
+Choose the clearer image that is true to November 18.
+A. One cart wheel squeaks at a crack.
 B. A thing moves somewhere.
+C. A wet boot squeaks at a crack.
 
 Response: ________________________________________
 
@@ -22,14 +23,13 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-In Hope, warm suggests comfort during trouble.
-Mark the false claim: The poem gives a measured temperature.
+In Hope, does warm suggest comfort or a measured temperature? Mark one.
 
 Response: ________________________________________
 
-Choose the line ending that holds attention on a sound.
-A. The loose shutter bangs / against the wall.
-B. The loose / shutter bangs against the wall.
+The hall card in February 14 has this line:
+The hall keeps ____ / on the other side.
+Find the missing line-end word. What does that line ending hold attention on?
 
 Response: ________________________________________
 
@@ -37,12 +37,13 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-Talk notes: a packed lunch, a creaking hinge, a gate sound.
-Cross out the detail that does not support the gate-sound topic.
+Talk topic: Ben's gate sound in September 4.
+Notes: a loose latch, a wet umbrella, a metal post.
+Check the entry. Cross out the detail that does not support the topic.
 
 Response: ________________________________________
 
-A diagram labels a gate hinge beside the line about its creak.
+A diagram shows a latch beside a metal post. Find the words in September 4 it helps explain.
 Choose its purpose: clarify the sound source or decorate an empty corner.
 
 Response: ________________________________________
@@ -51,14 +52,15 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
-Source note: This poem repeats its opening phrase.
-Explanation detail: My shoes cost less.
-Cross out the irrelevant detail.
+Explanation topic: how XXII breaks its lines.
+Detail 1: The word wheel ends a line.
+Detail 2: Chickens like the rain.
+Check the poem. Cross out the detail it does not support.
 
 Response: ________________________________________
 
 ## Day 31: retrieval
 
-Mark the main idea and its supporting detail in the presentation fragments.
+Check the presentation fragments against September 4. Mark the main idea and the detail from that entry that supports it.
 
 Response: ________________________________________

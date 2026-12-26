@@ -1,0 +1,30 @@
+Lessons from the final reads. Read this file at the start of every job: it changes during a run.
+
+What it is: the faults Claude's final reads keep finding, newest run first. Writers rule each one out before they stop. Contributor readers look here first. The lead adds a line when the same fault turns up in two sections, and lanes get it when they pull main. It is the one part of the kit that may change within a grade. It adds no new rule of its own: where it seems to differ from ENGINES.md, LESSON-DAY.md or voice.txt, follow those and say so in your last message.
+
+Answers given away
+1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
+2. On a daily check with a new example, notes, a class model or a definition in view are a small point and never fail a read. On a unit or course check they are away unless the page says otherwise. Page and key say the same thing about what is away.
+3. Never edit a page that has passed because of points 1 and 2.
+
+Keys
+4. A key never pays for repeating the teacher's words, for copying a list the student holds, or for a stereotype. Credit needs the particular thing the lesson taught.
+5. Every version of a task (each case, packet or text a student may be given) can earn every point. Solve each one before you stop.
+6. A "Meets" sample and the teacher's own model hold every piece the prompt asks for.
+7. A key in one section never contradicts a key in an earlier one. Search items.csv for the same place, person or idea.
+
+Minutes and marking
+8. Table every minute of the day, on both paths: set-up, passing out, moving, collecting, clean-up, and time to act on a miss. A safety step the plan requires has its own minutes.
+9. Writing time is set for a slow writer, not a quick one.
+10. Marking follows voice.txt point 6, counted honestly: about a minute for four short boxes. If a page cannot meet it, state the true number and why.
+11. Every collected paper comes back on a named day, before the student is scored on the same skill again. The day that hands it back says so on its own page.
+12. A student who still owes a paper has a named place and time to finish it, and does not see the answers first. The time on the day page matches the plan.
+
+Facts and people
+13. A claim is no stronger than its source, and the source is the page that was opened. If the page does not say it, cut it or say less.
+14. Slavery, conquest and forced work: say who did it, to whom, and how they were treated, as the source does. Never soften it into "worked" or "cleared land".
+15. A faith or people is spoken of as living today, in words its members would accept. Nothing sacred is acted out, copied as a craft or left out of the teacher's hands unread.
+16. A sensitive choice the plan does not settle goes to the lead, with the safer option on the page.
+
+Files
+17. Before using a script from an earlier job, read what it writes. Your last message lists every file you changed, and any outside your job is named first.

@@ -5,9 +5,9 @@ unit: 1.4
 version: draft, not yet taught
 credit: ours
 ---
-# Private fact observation card
+# Facts check card
 
-Adult copy. Use days 17 and 18 with different children. Wait for each oral reply before the next cue. Spend 60 seconds on the six bare answers, about 40 seconds on one method and about 20 seconds to log and switch.
+Adult copy. Use on days 17, 18 and 19 with different children. Wait for each oral reply before the next cue. Spend 60 seconds on the six bare answers, about 40 seconds on one method and about 20 seconds to log and switch.
 
 What is 7 + 1?
 

@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 4.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Use in the unscored panel and Response. Save one cue or pending flag.
+teacher_note: Use in the panel and Response. A partner fills it in. Save one cue or pending flag.
 ---
 # A note for the speaker
 

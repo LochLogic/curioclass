@@ -29,32 +29,36 @@ Wrong: Ben hopes that Mina takes his page. (O).
 
 ## s01-P9-1
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; December 19, stanza 4
 
-Prompt: Read sunset, pancake, and raincoat silently. Mark their chunks. Check each spelling.
+Prompt: Read December 19 silently. Find three words.
+1. The small dark part of the third drawing.
+2. The room whose window was drawn.
+3. What the shoe in the note was doing.
+Mark their chunks. Check each spelling.
 
-Answer: sun/set; pan/cake; rain/coat. Compare with the reference; familiar patterns only.
+Answer: cor/ner; class/room; squeak/ing. Compare with the reference; familiar patterns only.
 
-Look for: sun/set; pan/cake; rain/coat. Compare with the reference; familiar patterns only.
+Look for: cor/ner; class/room; squeak/ing. Compare with the reference; familiar patterns only.
 
-Samples: sun/set; pan/cake; rain/coat. Compare with the reference; familiar patterns only. | Ran cot for raincoat.
+Samples: cor/ner; class/room; squeak/ing | Classrom for classroom.
 
-Wrong: Ran cot for raincoat. (H).
+Wrong: Classrom for classroom. (H).
 
 ## s01-P9-2
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; December 19, stanza 5
 
-Prompt: mina reads. ben listens.
-Restore the sentence and name capitals.
+Prompt: Read December 19. Who thought empty space could invite people in? Write that name in the gap. Restore the missing capital.
+____ thought blank cards could help. ben agreed.
 
-Answer: Mina reads. Ben listens. Keep both periods; capitalize sentence starts and proper names.
+Answer: Mina thought blank cards could help. Ben agreed. Keep both periods; capitalize both proper names.
 
-Look for: Mina reads. Ben listens. Keep both periods; capitalize sentence starts and proper names.
+Look for: Mina thought blank cards could help. Ben agreed. Keep both periods; capitalize both proper names.
 
-Samples: Mina reads. Ben listens. Keep both periods; capitalize sentence starts and proper names. | mina reads. Ben listens.
+Samples: Mina thought blank cards could help. Ben agreed. | mina thought blank cards could help. Ben agreed.
 
-Wrong: mina reads. Ben listens. (V).
+Wrong: mina thought blank cards could help. Ben agreed. (V).
 
 ## s01-P9-3
 

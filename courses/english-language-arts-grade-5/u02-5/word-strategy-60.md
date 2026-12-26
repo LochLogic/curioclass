@@ -8,7 +8,7 @@ teacher_note: After the private oral turn, let each pupil keep the word list whi
 ---
 # Word strategy 60
 
-1. Which letters helped you pronounce a long word?
+1. Day 60. Which letter or letters gave you which sound?
 
    _______________________________________
 
@@ -16,6 +16,6 @@ teacher_note: After the private oral turn, let each pupil keep the word list whi
 
    _______________________________________
 
-3. Which word part helped you work out a meaning?
+3. Day 60. What does one meaningful part of your word mean?
 
    _______________________________________
