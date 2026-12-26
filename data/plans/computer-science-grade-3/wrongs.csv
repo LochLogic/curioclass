@@ -89,3 +89,36 @@ s02-P2,Bookings are always good.,,,D,Check vocabulary first. Code only the obser
 s02-P3,The button makes the arrow by itself.,,,E,Check vocabulary first. Code only the observed error.
 s02-P4,Only Sample Sketch.,,,F,Check vocabulary first. Code only the observed error.
 s02-E1,At the bell repeat three times [pack one beanbag]. I did that once total. Hot gets water and cool gets a jacket.,,,B,Only when the run shows a single pass.
+s02-P7-1,Keep it public.,,,x,Check the observed move against the case during practice.
+s02-P7-2,One clap.,,,B,Check the observed move against the case during practice.
+s02-P7-3,Is it morning?,,,x,Check the observed move against the case during practice.
+s02-P7-4,Take an umbrella.,,,x,Check the observed move against the case during practice.
+s02-P7-5,Take both the umbrella and hat in sunshine.,,,A,Check the observed move against the case during practice.
+s02-P7-6,Group the spoon with paper.,,,x,Check the observed move against the case during practice.
+s02-P7-7,Send the spoon with the key again.,,,x,Check the observed move against the case during practice.
+s02-P7-8,Cover only Pat Example.,,,F,Check the observed move against the case during practice.
+s02-P7-9,Send paper through both questions.,,,x,Check the observed move against the case during practice.
+s02-P7-10,Check paper against the lock too.,,,x,Check the observed move against the case during practice.
+s02-P8-1,The click makes the beat on its own.,,,E,Check the observed move against the case during practice.
+s02-P8-2,Pass the ball and move to the cone in one run.,,,A,Check the observed move against the case during practice.
+s02-P8-3,Both players stay still.,,,x,Check the observed move against the case during practice.
+s02-P8-4,Empty hands have no move.,,,C,Check the observed move against the case during practice.
+s02-P8-5,Right of the dot again.,,,x,Check the observed move against the case during practice.
+s02-P8-6,Take both items before going outside.,,,A,Check the observed move against the case during practice.
+s02-P8-7,Drop the move for empty hands.,,,C,Check the observed move against the case during practice.
+s02-P8-8,Test just the first start.,,,x,Check the observed move against the case during practice.
+s02-P9-1,The sender has no link to the router.,,,x,Check the observed move against the case during practice.
+s02-P9-2,Both starts give the same answer.,,,x,Check the observed move against the case during practice.
+s02-P9-3,Only the yes case has a move.,,,C,Check the observed move against the case during practice.
+s02-P9-4,Give just a yes move for the choice.,,,C,Check the observed move against the case during practice.
+s02-P9-5,Run the repeat only once despite a higher count.,,,B,Check the observed move against the case during practice.
+s02-P9-6,Use both moves during each trial.,,,A,Check the observed move against the case during practice.
+s02-P10-1,Both tokens get an equal chance because the rule sounds fair.,,,D,Check the observed move against the case during practice.
+s02-P10-2,Beck starts in square 2 while Ash is still there.,,,x,Check the observed move against the case during practice.
+s02-P10-3,Beck uses all four squares including the first.,,,x,Check the observed move against the case during practice.
+s02-P10-4,Ash loses the first minute of a reserved slot.,,,x,Check the observed move against the case during practice.
+s02-P10-5,Fastest is always best for everyone.,,,D,Check the observed move against the case during practice.
+s02-P10-6,Leave the second start without a move.,,,C,Check the observed move against the case during practice.
+s02-P10-7,The rule is fair to everyone.,,,D,Check the observed move against the case during practice.
+s02-P10-8,Beck is short just one minute.,,,x,Check the observed move against the case during practice.
+s02-P10-9,Both finish because Ash leaves two squares unused.,,,x,Check the observed move against the case during practice.
