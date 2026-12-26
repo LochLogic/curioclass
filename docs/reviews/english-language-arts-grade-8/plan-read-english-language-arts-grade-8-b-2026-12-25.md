@@ -85,3 +85,35 @@ All 21 teaching exits, both response transfers and the 32 assessment components 
 Packet F, the bean case and the Jewett passage have no earlier full use in the reviewed plans. The filtered title lookup for Jewett returned only Unit 5. Keep the limits on personal genetics, tests and reenactment. No unsafe activity found.
 
 The seven local reading manuscripts were available. The read boundary excludes the text-status and source CSVs, so registration, live source checks and rights clearance remain unverified. Upper-band placement remains pending under u05-6.md:208. Final printed totals, actual school appointments and assessment delivery cannot be certified from plans. No day pages were opened.
+
+## Fixes applied (2026-12-25)
+
+| Finding | Decision | Change or remaining work |
+|---|---|---|
+| 1 | Partly | s05 and 5.5 to 5.6 specify three 40-minute blocks on 154 for ten private teacher appointments each. School coverage and rooms require confirmation. Keep full talks pending without them. |
+| 2 | Applied | Packet P ends at “destinations identical.” P2 asks how far the comparison works and retains categories, routes, crop and boundary in the key. |
+| 3 | Applied | E144 uses two new live cuts of the log and interview. The editor’s decision, stress and sequence word differ from the published bulletins. |
+| 4 | Applied | E151 uses a newly held index sentence about impact with the corn example, a blank display panel and a fresh audience claim. Removed the explanatory note. |
+| 5 | Partly | Corrected daily counting and held excess loads including 133, 145 and 155. The unit’s whole-work requirements still need a decision against the shared 400-word cap. |
+| 6 | Applied | s05 describes the grade 7 links as planned only and requires local retrieval and modeling. |
+| 7 | Applied | M1 traces all four gene sentences. M3 and R2 distinguish composition, editing and the reported outcome. Each diagnostic sample identifies a concrete improvement. |
+| 8 | Applied | E156 has one assigned route with separate C, E, F, G, H, T and U actions and keys. G uses successor and a covered entry. |
+| 9 | Applied | E143 E checks rank, authorship, evidence and limits with a new C and W1 pairing. D keeps the narrower method judgment. |
+| 10 | Applied | E136 uses the editor’s adjoined claim in a credited W1 correction, with inference recorded before the entry. Preserved the opener. |
+| 11 | Partly | Retired the repeated G ticket. Keep E130 pending until the text owner supplies an unused g8-u5-01 paragraph, locator and cold role key. Preserve G for M1 and the other reserved selections. |
+| 12 | Applied | E131 practice maps processes and sorts labels. The ticket alone tests the scissors comparison’s reach. |
+| 13 | Applied | E142 repairs a faulty excerpt using three held lines. The original explanation remains the only complete scored composition. |
+| 14 | Applied | E152 returns from prefiled slips in the five submission minutes on 153. The correction stays separate from the locked product. |
+| 15 | Applied | Preserved twenty solo minutes on 131, 145, 146, 150 and 151. Moved conferences to optional exchanges, completed the time repair in the opening and retained both written cue rounds. |
+| 16 | Applied | Budgeted 30 minutes on each of evenings 142, 143 and 144 for individual contrasts on separate paper before 150. |
+| 17 | Applied | Revised the map and E136, E144 and E149 to make checked word meaning essential to a correction, media judgment or adapted introduction. |
+| 18 | Applied | Day 138 seals E138 before a five-minute folder finding using both observations, method and third source. Day 139 refines it. |
+| 19 | Applied | Both indexes and search matches now exclude held lines, terms and entries until release. |
+| 20 | Applied | Labeled category, amendment and data as written reviews at grade 1 day 3, grade 4 day 120 and grade 6 day 147. Updated the two missing ledger notes. |
+| 21 | Applied | Matched field 10 to the filed H1, B, C and L titles, locations, links and attribution boundaries. Separated filed manuscripts from pending checks. Source-row review stays with the data stage. |
+| 22 | Applied | M1 to M3 now use annotated audits, F1 and F2 linked judgments, L1 a narrated search and E156 one supported change per route. |
+| 23 | Applied | Recast E134, E135, E137, E139, E140, E145, E146, E148, E150 and E152 as single evidence-based products. |
+| 24 | Applied | Named supervised returns, receiving folders and alternatives before 144, 147, 152 and 157. Reserved a 25-minute research lab before 141. Electronic evidence remains open until observed. |
+| 25 | Applied | Replaced title comparison with writing, allowing 25 minutes plus a contiguous supervised 20-minute extension if needed. Preserve reading and issue E142 privately after sealing. |
+| 26 | Applied | Day 149 checks toxicologist against the field. Day 156 practices adaptable and reserves successor for G. |
+| 27 | Applied | Removed the stale section suggestion and standardized spelling in the three original examples. |
