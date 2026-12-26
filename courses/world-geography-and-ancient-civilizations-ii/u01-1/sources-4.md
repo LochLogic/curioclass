@@ -9,7 +9,7 @@ credit: Curio Class
 
 ## Two different measures
 
-South Asia population in the reporting agency’s regional series, rounded
+South Asia population, rounded, not counting Afghanistan and Pakistan
 
 2010 • 1.44 billion     2023 • 1.66 billion
 
@@ -32,6 +32,8 @@ North is up. The double line marks a national border.
 |  | ║ | District B • school |
 
 Two choices for housing at A • add floors above shops or build on fields.
+
+<div style="break-before:page"></div>
 
 ## South Asian town • invented for practice
 

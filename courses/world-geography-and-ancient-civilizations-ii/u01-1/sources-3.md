@@ -39,6 +39,8 @@ Urban share of world population, rounded by year using national definitions
 
 World Bank, world urban share. Curio Class summary.
 
+<div style="break-before:page"></div>
+
 ## Grid retry • invented
 
 | N / E | 31° | 32° | 33° |
