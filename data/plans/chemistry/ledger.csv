@@ -891,3 +891,149 @@ chemistry,u05-2,,case,new pour beside two checks of the same pour,Day 65 recall.
 chemistry,u05-3,,case,unrelated spreadsheet sum with the second entry raised by one,Day 69 cell reference demonstration.,planned,
 chemistry,u05-3,,case,time axis on a cooling trace and a missing gas region in a flask,Days 69 and 70 retrieval.,planned,
 chemistry,u05-4,,case,starred atom in a cluster split,Day 74 independent sort.,planned,
+chemistry,u06-1,,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-7 u02-1 day 24. Match the substance before comparing motion.,planned,no
+chemistry,u06-1,,term,kinetic energy: the energy of motion,review of science-grade-8 u01-3 day 12. Keep average energy distinct from crowding.,planned,no
+chemistry,u06-1,,term,collision: two things hit each other and push on each other,review of science-grade-8 u01-1 day 1. Extend contact to reacting partners.,planned,no
+chemistry,u06-1,,term,atom,review of science-grade-7 u01-4 day 18. Preserve each label.,planned,no
+chemistry,u06-1,,term,molecule,review of science-grade-7 u01-4 day 19. Follow intact groups.,planned,no
+chemistry,u06-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Check both particle drawings.,planned,no
+chemistry,u06-1,,term,regroup,review of science-grade-7 u01-3 day 15. Track existing atoms into different groups.,planned,no
+chemistry,u06-1,,term,dissolution: the process of dissolving,review of science-grade-6 u04-5 day 113. One influence on a fizz endpoint.,planned,no
+chemistry,u06-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-6 u02-1 day 21. Use the cool condition.,planned,no
+chemistry,u06-1,,term,variable: a condition that can change,review of science-grade-6 u02-1 day 21. Vary one condition per comparison.,planned,no
+chemistry,u06-1,,term,trial: one try of the same test,review of science-grade-6 u02-1 day 22. Start with fresh portions.,planned,no
+chemistry,u06-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Keep unresolved endpoints.,planned,no
+chemistry,u06-1,,term,volume: space occupied,review of science-grade-5 u01-1 day 3. Compare the same space in both drawings.,planned,no
+chemistry,u06-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25. Trace the destination of released energy.,planned,no
+chemistry,u06-1,,term,evaporation,review of science-grade-6 u04-1 day 92. Consider possible solvent loss.,planned,no
+chemistry,u06-1,,term,homeostasis,review of biology u01-3. planned only. Provide a new diagram of temperature regulation.,planned,no
+chemistry,u06-1,,term,feedback,review of biology u01-2. planned only. Supply the response and the change it opposes.,planned,no
+chemistry,u06-1,,term,endpoint,review of chemistry u02-2. planned only. Restate the event used to stop timing.,planned,no
+chemistry,u06-1,,term,proxy,review of chemistry u02-2. planned only. Distinguish indirect signals from product measurements.,planned,no
+chemistry,u06-1,,term,resolution,review of chemistry u05-2. planned only. Identify the display step before recording.,planned,no
+chemistry,u06-1,,term,precision,review of chemistry u05-2. planned only. Compare spread across repeats.,planned,no
+chemistry,u06-1,,term,independent trial,review of chemistry u05-2. planned only. Distinguish a fresh start from a second reading.,planned,no
+chemistry,u06-1,,term,reactant,review of chemistry u04-1. planned only. Identify the starting partners.,planned,no
+chemistry,u06-1,,term,product,review of chemistry u04-1. planned only. Track the amount formed.,planned,no
+chemistry,u06-1,,term,chemical reaction,review of chemistry u04-1. planned only. Check for regrouping.,planned,no
+chemistry,u06-1,,term,bond,review of chemistry u05-1. planned only. Show the link between atoms.,planned,no
+chemistry,u06-1,,term,energy diagram,review of chemistry u05-1. planned only. Rebuild the separated reference.,planned,no
+chemistry,u06-1,,term,bond energy,review of chemistry u05-1. planned only. Supply the input and release convention again.,planned,no
+chemistry,u06-1,,term,reaction system,review of chemistry u05-1. planned only. Trace solvent leaving an open system.,planned,no
+chemistry,u06-1,,term,concentration,review of science-grade-7 s02. planned only. Define locally as amount of one substance per volume.,planned,yes
+chemistry,u06-1,,term,reaction rate,Change in amount per unit time at fixed volume.,planned,yes
+chemistry,u06-1,,term,activation energy,Energy barrier for the modeled reaction.,planned,yes
+chemistry,u06-1,,term,encounter frequency,How often partners meet over a common time.,planned,yes
+chemistry,u06-1,,term,orientation,How the reacting partners face one another at contact.,planned,yes
+chemistry,u06-1,,term,rate constant,Identify only as a parameter distinct from stop time.,planned,no
+chemistry,u06-1,,term,dilution,Teacher-prepared vinegar comparison.,planned,no
+chemistry,u06-1,,term,acidity,Use verified percent labels only.,planned,no
+chemistry,u06-1,,term,scatter plot,Retrieve Algebra I axes and demonstrate one point.,planned,no
+chemistry,u06-1,,model,"particle-model: motion arrows, many speeds, average with temperature",review of science-grade-6 u02-4 day 36. Revisit the arrows before adding encounters.,planned,
+chemistry,u06-1,,model,duplicate a dot strip to vary particle count alone,review of science-grade-6 u02-4 day 39. Keep the relative speed distribution.,planned,
+chemistry,u06-1,,model,data-graph,review of chemistry u04-3. planned only. Build the progress axes locally.,planned,
+chemistry,u06-1,,model,energy-transfer,review of chemistry u05-1. planned only. Show motion and a path out.,planned,
+chemistry,u06-1,,model,system-model,review of chemistry u05-1. planned only. Draw the open cup boundary.,planned,
+chemistry,u06-1,,model,computational-model,review of chemistry u05-3. planned only. Recreate the changed-input test on paper.,planned,
+chemistry,u06-1,,model,counteracting feedback with a return arrow,review of biology u01-3. planned only. Give a new internal-temperature diagram.,planned,
+chemistry,u06-1,,model,cause-effect,Test warming and concentration separately.,planned,
+chemistry,u06-1,,model,stability-change in the factory trace,Leave the reason for the plateau open.,planned,
+chemistry,u06-1,,model,collision frames with encounter ticks and energy bands,Predict success from energy and alignment.,planned,
+chemistry,u06-1,,model,two complete product traces with a common endpoint,Separate time to a fixed amount from amount in an interval.,planned,
+chemistry,u06-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18. Keep the two anchor questions open.,planned,
+chemistry,u06-1,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-grade-7 u05-3 day 109. Plan two separate comparisons.,planned,
+chemistry,u06-1,,routine,"plan table with one change, controls and repeated trials",review of science-grade-6 u03-4 day 71. Choose the endpoint before trials.,planned,
+chemistry,u06-1,,routine,retain failed readings separately from invented fallback records,review of science-grade-5 u01-1 day 3. No measurement credit for supplied values.,planned,
+chemistry,u06-1,,routine,compare equal time windows and common speed scales before ranking motion,review of science-grade-6 u02-4 day 37. Compare the same particles.,planned,
+chemistry,u06-1,,routine,personal records from rotating reading jobs,review of chemistry u05-2. planned only. Each student reads both displays.,planned,
+chemistry,u06-1,,routine,personal evidence selection and revision,review of chemistry u05-4. planned only. Retain the first drawing and both sets of evidence.,planned,
+chemistry,u06-1,,routine,time from first contact through five seconds without new bubbles,Common endpoint after a successful pilot.,planned,
+chemistry,u06-1,,routine,individual rate synthesis with a dated change and private advice,Produce on day 80 and revise on day 82.,planned,
+chemistry,u06-1,,material,matched aspirin-free effervescent tablet quarters,First use on open trays under full protection.,planned,
+chemistry,u06-1,,material,two labeled vinegar dilutions and preweighed baking soda portions,Only the teacher dilutes and portions.,planned,
+chemistry,u06-1,,investigation,six open tablet trials at two starting temperatures,Three fresh trials per condition.,planned,
+chemistry,u06-1,,investigation,six open vinegar trials at two acidities,"Match volume, temperature and baking soda.",planned,
+chemistry,u06-1,,case,Bag A with baking soda and vinegar in a slack bag,review of chemistry u04-1. planned only. Recall only as a drawing. Use open cups here.,planned,
+chemistry,u06-1,,case,unfamiliar lattice and the final two-pack account,review of chemistry u05-4. planned only. Reopen the energy link only.,planned,
+chemistry,u06-1,,case,Two clocks and Factory shelf,Original tablet timing and ammonia plateau with invented fallback frames.,planned,
+chemistry,u06-1,,case,body temperature deviation and counteracting response,Supplied system only.,planned,
+chemistry,u06-1,,case,equal-volume gas threshold at different concentrations,Day 75 ticket only.,planned,
+chemistry,u06-1,,case,drop comparison on two new surfaces and a patch endpoint,Day 76 control review.,planned,
+chemistry,u06-1,,case,unequal tablet pieces in cool and warm water,Day 76 ticket only.,planned,
+chemistry,u06-1,,case,fresh start beside a rereading on a scale,Day 77 retrieval.,planned,
+chemistry,u06-1,,case,Clock strip,Six invented temperature and elapsed-time pairs for interrupted trials.,planned,
+chemistry,u06-1,,case,coated bead gas times in two baths,Day 77 ticket only.,planned,
+chemistry,u06-1,,case,new bonded cluster and Equal finish curves,Day 78 review and supplied progress evidence.,planned,
+chemistry,u06-1,,case,solid formation at fixed starting concentrations,Day 78 ticket only.,planned,
+chemistry,u06-1,,case,marked gas atom and Acid clock,Day 79 review and timestamped fallback.,planned,
+chemistry,u06-1,,case,colored product in the first 45 seconds,Day 79 ticket only.,planned,
+chemistry,u06-1,,case,spread over time and a mixing and surface confound,Day 80 review and model critique.,planned,
+chemistry,u06-1,,case,doubled concentration and disputed eventual amount,Day 80 ticket only.,planned,
+chemistry,u06-2,,term,"criterion: a way to check that a design meets the need, with something to count and a number",review of science-grade-7 u05-2 day 107. Separate the product target from the ceiling.,planned,no
+chemistry,u06-2,,term,constraint: a limit that the design must stay within,review of science-grade-7 u05-2 day 107. Hold the cost ceiling.,planned,no
+chemistry,u06-2,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21. Compare waiting and product.,planned,no
+chemistry,u06-2,,term,criteria,review of biology unit 9 (criteria). planned only. Give a fresh ranking task.,planned,no
+chemistry,u06-2,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-6 u02-1 day 20. Mark the receiver separately.,planned,no
+chemistry,u06-2,,term,condition: the stated input or setting of a test,review of science-grade-4 u05-3 day 86. Hold the other settings fixed.,planned,no
+chemistry,u06-2,,term,compression,review of chemistry u02-2. planned only. Reduce gas volume at fixed temperature.,planned,no
+chemistry,u06-2,,term,balanced equation,review of chemistry u04-1. planned only. Rebuild the ammonia clusters.,planned,no
+chemistry,u06-2,,term,coefficient,review of chemistry u04-1. planned only. Count whole reacting groups.,planned,no
+chemistry,u06-2,,term,atom inventory,review of chemistry u04-1. planned only. Verify the groups on both sides.,planned,no
+chemistry,u06-2,,term,endothermic,review of chemistry u05-1. planned only. Review the energy-absorbing direction.,planned,no
+chemistry,u06-2,,term,exothermic,review of chemistry u05-1. planned only. Review the energy-releasing direction.,planned,no
+chemistry,u06-2,,term,reversible reaction,Regrouping can occur in opposite directions.,planned,yes
+chemistry,u06-2,,term,forward reaction,Read the equation toward the designated products.,planned,yes
+chemistry,u06-2,,term,reverse reaction,Read back toward the original reactants.,planned,yes
+chemistry,u06-2,,term,equilibrium,Dynamic balance with ongoing equal forward and reverse rates.,planned,yes
+chemistry,u06-2,,term,yield,Here the product amount present at equilibrium.,planned,yes
+chemistry,u06-2,,term,Le Chatelier's principle,A shift can partially counter a disturbance.,planned,yes
+chemistry,u06-2,,term,catalyst,A lower barrier path both ways changes approach time.,planned,yes
+chemistry,u06-2,,term,plateau,A region where the amount levels off.,planned,yes
+chemistry,u06-2,,term,inventory,Groups present inside the chosen boundary.,planned,yes
+chemistry,u06-2,,term,approach time,Time to reach the indicated steady region.,planned,no
+chemistry,u06-2,,term,ammonia,Product in the supplied factory model.,planned,no
+chemistry,u06-2,,notation,⇌,Opposing reaction arrows.,planned,
+chemistry,u06-2,,model,design cycle for a heater with a separate target,"review of science-grade-7 u02-1 day 26. Review the cycle only, from criteria to a tested change.",planned,
+chemistry,u06-2,,model,design-cycle,Apply separate criteria to a factory system on paper.,planned,
+chemistry,u06-2,,model,system-model,review of chemistry u05-1. planned only. Redraw the boundary around the vessel and receiver.,planned,
+chemistry,u06-2,,model,stability-change,Opposing event rates explain unchanged amounts.,planned,
+chemistry,u06-2,,model,opposing reaction event counts and molecular inventories,One event can change multiple groups.,planned,
+chemistry,u06-2,,model,receiver and vessel after product withdrawal,Distinguish retained and collected product.,planned,
+chemistry,u06-2,,model,"separate ammonia temperature, compression and catalyst traces",Compare plateau height and time separately.,planned,
+chemistry,u06-2,,routine,predict before each covered event or condition frame,Reveal the next interval only after individual marks.,planned,
+chemistry,u06-2,,routine,separate direct intervention from later regrouping,Track one change at a time.,planned,
+chemistry,u06-2,,investigation,"matched ammonia record tests with feed, withdrawal, temperature, volume and catalyst changes",Independent paper comparisons only.,planned,
+chemistry,u06-2,,case,ammonia formation with two intact product clusters,review of chemistry u04-1. planned only. Extend to opposing directions.,planned,
+chemistry,u06-2,,case,crowded pair drawing and LM regrouping,Day 81 retrieval. Keep the transfer equation hidden.,planned,
+chemistry,u06-2,,case,seven-token ceiling with two output choices,Day 81 criteria retrieval.,planned,
+chemistry,u06-2,,case,bent and straight groups with three events each way,Day 81 ticket only.,planned,
+chemistry,u06-2,,case,collector crossing and separate nitrogen addition and ammonia withdrawal,Day 82 boundary comparison.,planned,
+chemistry,u06-2,,case,port withdrawal and partial product replacement,Day 82 ticket only.,planned,
+chemistry,u06-2,,case,release diagram with contracting ammonia reaction,Day 83 held conditions.,planned,
+chemistry,u06-2,,case,energy-absorbing gas expansion with competing times,Day 83 ticket only.,planned,
+chemistry,u06-3,,term,energy budget,review of chemistry u05-3. planned only. Show the input and use locally.,planned,no
+chemistry,u06-3,,term,input,review of chemistry u05-3. planned only. Distinguish the changed setting from its effect.,planned,no
+chemistry,u06-3,,term,output,review of chemistry u05-3. planned only. Compare results from the same starting feed.,planned,no
+chemistry,u06-3,,term,insulation,review of chemistry u05-2. planned only. Readiness only. Give no teaching before day 89.,planned,no
+chemistry,u06-3,,term,insulator,review of science-grade-7 u02-3 day 34. Unit 7 readiness only.,planned,no
+chemistry,u06-3,,term,feed,Reactant supplied to the process.,planned,no
+chemistry,u06-3,,model,claim-evidence-reasoning,review of science-grade-7 u01-4 day 18. Connect a ranked choice to a tested result.,planned,
+chemistry,u06-3,,model,consensus collision and opposing-rate account,Join the two board questions while keeping rate and yield separate.,planned,
+chemistry,u06-3,,model,ranked design tests with revised energy prices,"Test safety, cost, energy use and equilibrium amount independently.",planned,
+chemistry,u06-3,,routine,personal evidence selection and revision,review of chemistry u05-4. planned only. Collect both earlier products before transfer.,planned,
+chemistry,u06-3,,routine,four repair routes with a private parallel test,review of chemistry u05-4. planned only. Target one blocking idea first.,planned,
+chemistry,u06-3,,routine,one-condition design trial followed by a dated price revision,Retain both versions.,planned,
+chemistry,u06-3,,routine,score earlier evidence before returning unscored transfer drafts,Use one 28-point record after revision.,planned,
+chemistry,u06-3,,investigation,cooling versus compression with new cooling prices,Paper design test and refinement.,planned,
+chemistry,u06-3,,case,two-component budget and ammonia eligibility strips,Day 84 tests.,planned,
+chemistry,u06-3,,case,"safe feed, unsafe compression and unchanged catalyst amount",Day 84 ticket only.,planned,
+chemistry,u06-3,,case,revised bill and cooling cost above the cap,Day 85 challenge.,planned,
+chemistry,u06-3,,case,early cooling rejection reversed by equilibrium counts,Day 85 ticket only.,planned,
+chemistry,u06-3,,case,R2 and S2 first-minute production with separated energy reference,T1 transfer only.,planned,
+chemistry,u06-3,,case,X2 and Y2 equilibrium design with two feed additions,T2 transfer only.,planned,
+chemistry,u06-3,,case,new marked split cluster,Day 87 retrieval.,planned,
+chemistry,u06-3,,case,flowing stream with contacts and rebounds,Day 87 rate recheck.,planned,
+chemistry,u06-3,,case,light onset and a partial opening diagram,Day 87 evidence recheck.,planned,
+chemistry,u06-3,,case,collector shortfall with continuing events,Day 87 inventory recheck.,planned,
+chemistry,u06-3,,case,catalyst shipping deadline and revised contract,Day 87 design recheck.,planned,
+chemistry,u06-3,,case,matched cooling losses and a new covering comparison,Unit 7 readiness only.,planned,
