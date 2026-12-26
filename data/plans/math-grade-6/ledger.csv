@@ -1682,3 +1682,208 @@ math-grade-6,u07-6,,case,"E141 Q Find the vertical distance from (2, -10) to (2,
 math-grade-6,u07-6,,case,E141 R Does 6 satisfy x ≤ 6?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
 math-grade-6,u07-6,,case,E141 S Invented for practice. A ribbon is at most 9 meters long. Can it measure -2 meters?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
 math-grade-6,u07-6,,case,E141 T Invented for practice. Two signals start together and repeat every 4 and 6 minutes. When do they next coincide?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u08-1,,term,statistical question,Day 142. A question that expects variation and accounts for it in the answer.,planned,yes
+math-grade-6,u08-1,,term,variability,Day 142. How the observations differ.,planned,yes
+math-grade-6,u08-1,,term,observation,"Day 142. One recorded result, even when its value repeats.",planned,yes
+math-grade-6,u08-1,,term,dot plot,Day 143. A dot for each observation over its numerical position.,planned,yes
+math-grade-6,u08-1,,term,frequency,Day 143. How often a value occurs.,planned,yes
+math-grade-6,u08-1,,term,unit of measure,Day 143. The size counted in a measurement.,planned,yes
+math-grade-6,u08-1,,term,summary,Day 143. A short account of important features of a record.,planned,yes
+math-grade-6,u08-1,,term,categorical data,Day 143. Records grouped by labels such as finish.,planned,yes
+math-grade-6,u08-1,,term,numerical data,Day 143. Recorded counts or measurements.,planned,yes
+math-grade-6,u08-1,,term,distribution,Day 144. The values and how often they occur.,planned,yes
+math-grade-6,u08-1,,term,center,Day 144. A typical location in the distribution.,planned,yes
+math-grade-6,u08-1,,term,spread,Day 144. How far the values extend.,planned,yes
+math-grade-6,u08-1,,term,range,Day 144. Largest minus smallest.,planned,yes
+math-grade-6,u08-1,,term,shape,"Day 144. The overall pattern of the distribution, a new sense of shape.",planned,yes
+math-grade-6,u08-1,,term,cluster,Day 144. A bunch of observations close together.,planned,yes
+math-grade-6,u08-1,,term,peak,Day 144. A local high point in frequency.,planned,yes
+math-grade-6,u08-1,,term,gap,Day 144. An empty stretch between occupied positions.,planned,yes
+math-grade-6,u08-1,,term,tail,Day 144. A thinning end of a distribution.,planned,yes
+math-grade-6,u08-2,,term,histogram,Day 145. Bars show frequencies over adjoining numerical intervals.,planned,yes
+math-grade-6,u08-2,,term,bin,"Day 145. An interval grouping numerical values, including its low end and excluding its high end here.",planned,yes
+math-grade-6,u08-2,,term,symmetric,Day 146. The two halves match across a center.,planned,yes
+math-grade-6,u08-2,,term,skewed,Day 146. One tail stretches farther.,planned,yes
+math-grade-6,u08-3,,term,mean,Day 147. Total divided equally among the original places.,planned,yes
+math-grade-6,u08-3,,term,measure of center,Day 147. One number locating a typical value.,planned,yes
+math-grade-6,u08-3,,term,balance point,Day 148. The total distances to the left and right match.,planned,yes
+math-grade-6,u08-3,,term,measure of variability,Day 149. A number describing how much the observations vary.,planned,yes
+math-grade-6,u08-3,,term,mean absolute deviation,"Day 149. Average distance from the mean, including zero distances.",planned,yes
+math-grade-6,u08-1,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-1,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-1,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-1,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-2,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-2,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-2,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-3,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-3,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-3,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-3,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-1,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-3,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-1,,case,Lina’s lime panels,"review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. New practice mixture, supplied locally.",planned,
+math-grade-6,u08-3,,case,Lina’s lime panels,"review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. New practice mixture, supplied locally.",planned,
+math-grade-6,u08-1,,case,Noor’s purple strips,"review of math-grade-6 u02-1 [Noor’s purple strips]. planned only. New practice comparison, supplied locally.",planned,
+math-grade-6,u08-1,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-3,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-2,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-3,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-3,,term,percent,review of math-grade-6 u03-4 [percent]. planned only. Use the stated whole.,planned,no
+math-grade-6,u08-1,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-2,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-3,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-1,,model,Scaled picture key,review of math-grade-3 u01-1 [Scaled picture key]. Day 143. Rebuild the scale from the readiness graphs.,planned,
+math-grade-6,u08-1,,model,Zero-based equal-cell bars,review of math-grade-3 u01-1 [Zero-based equal-cell bars]. Day 143. Rebuild the scale from the readiness graphs.,planned,
+math-grade-6,u08-1,,term,category,review of math-grade-3 u01-1 [category]. Day 143. Rebuild the scale from the readiness graphs.,planned,no
+math-grade-6,u08-1,,term,bar graph,review of math-grade-3 u01-1 [bar graph]. Day 143. Rebuild the scale from the readiness graphs.,planned,no
+math-grade-6,u08-1,,term,scaled picture graph,review of math-grade-3 u01-1 [scaled picture graph]. Day 143. Rebuild the scale from the readiness graphs.,planned,no
+math-grade-6,u08-1,,term,data,review of math-grade-1 u01-2 [data]. Day 142. Answers we collect.,planned,no
+math-grade-6,u08-1,,term,line plot,review of math-grade-2 u03-3 [line plot]. Day 142. A row of number positions with a mark for each reading.,planned,no
+math-grade-6,u08-1,,model,dot-plot,review of math-grade-5 u09-2 [dot-plot]. planned only. Days 142 to 144. Rebuild the line and connect one dot to each recorded length.,planned,
+math-grade-6,u08-1,,term,data set,review of math-grade-5 u09-2 [data set]. planned only. Day 142. Gather all results including repeats.,planned,no
+math-grade-6,u08-1,,term,attribute,review of math-kindergarten u03-3 [attribute]. Day 143. A feature being recorded.,planned,no
+math-grade-6,u08-1,,model,number-line,review of math-grade-6 u07-1 [number-line]. planned only. Day 143. Supply equal spacing locally.,planned,
+math-grade-6,u08-1,,term,interval,review of math-grade-6 u07-1 [interval]. planned only. Day 143. Supply equal spacing locally.,planned,no
+math-grade-6,u08-1,,term,ruler,review of math-grade-2 u03-1 [ruler]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-1,,term,centimeter,review of math-grade-2 u03-1 [centimeter]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-1,,term,inch,review of math-grade-2 u03-2 [inch]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-1,,term,measurement,review of math-grade-2 u03-3 [measurement]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-2,,model,Zero-based equal-cell bars,review of math-grade-3 u01-1 [Zero-based equal-cell bars]. Day 145. Read the categorical scale before constructing bins.,planned,
+math-grade-6,u08-3,,model,place-value-chart,review of math-grade-5 u07-1 [place-value-chart]. Day 147. Label hundredths on a miss.,planned,
+math-grade-6,u08-3,,skill,Share a decimal and trade what is left,review of math-grade-5 u07-3 [Share a decimal and trade what is left]. Day 147. Divide the sum by two.,planned,
+math-grade-6,u08-3,,term,share,review of math-grade-5 u02-1 [share]. Day 147. Preserve the total when leveling.,planned,no
+math-grade-6,u08-3,,term,distance,review of math-grade-6 u07-2 [distance]. planned only. Day 149. Count unit spaces without a sign.,planned,no
+math-grade-6,u08-1,,investigation,Assorted offcuts,"Day 142. Measure to a centimeter or use 14, 18, 23.",planned,
+math-grade-6,u08-1,,routine,Match one slip to one dot,Day 143. Keep repeated readings visible.,planned,
+math-grade-6,u08-1,,material,Measurement slips,Day 143. Each slip carries one ruler reading.,planned,
+math-grade-6,u08-2,,model,histogram,"Day 145. Adjacent intervals, vertical counts from zero.",planned,
+math-grade-6,u08-2,,routine,Place each boundary slip once,Day 145. Assign the left endpoint to the bin starting there.,planned,
+math-grade-6,u08-3,,model,Leveled counter piles,Day 147. Preserve count and total when redistributing.,planned,
+math-grade-6,u08-3,,model,Distance strips from the mean,Day 149. Measure every span without signs.,planned,
+math-grade-6,u08-3,,routine,Match excess to shortage,Day 148. Compare total distances on both sides.,planned,
+math-grade-6,u08-3,,notation,MAD,Day 149. Mean absolute deviation.,planned,
+math-grade-6,u08-2,,term,frequency,review of math-grade-6 u08-1 [frequency]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,distribution,review of math-grade-6 u08-1 [distribution]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,center,review of math-grade-6 u08-1 [center]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,spread,review of math-grade-6 u08-1 [spread]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,shape,review of math-grade-6 u08-1 [shape]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,cluster,review of math-grade-6 u08-1 [cluster]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,gap,review of math-grade-6 u08-1 [gap]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,tail,review of math-grade-6 u08-1 [tail]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-3,,model,dot-plot,review of math-grade-6 u08-1 [dot-plot]. planned only. Use the local record in section 8.3.,planned,
+math-grade-6,u08-1,,case,Offcut questions,142. Sort fixed and variable edge records. Invented for practice.,planned,
+math-grade-6,u08-1,,case,Quarter-inch marks,"142. Unmarked retrieval, 1/2, 3/4, 3/4, 1 total 3 inches. Invented for practice.",planned,
+math-grade-6,u08-1,,case,Folds tabs and flaps,"143. Steps of five give 10, 20 and 30. Invented for practice.",planned,
+math-grade-6,u08-1,,case,Six paper bands,"143. Keep 16, 19, 16, 18, 20, 19 for day 154. Invented for practice.",planned,
+math-grade-6,u08-1,,case,Two peaks or one,144. Equal spans from 18 to 22. Invented for practice.,planned,
+math-grade-6,u08-1,,case,E142 Sticker plans,"Two plans and counts 2, 5, 8. Invented for practice.",planned,
+math-grade-6,u08-1,,case,E143 Color and length,"Four paired records, 1, 2, 2, 4. Invented for practice.",planned,
+math-grade-6,u08-1,,case,E144 Isolated nine,Six lengths with a peak at 3. Invented for practice.,planned,
+math-grade-6,u08-1,,case,Offcut openings,Section 8.1. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-1,,case,Section 8.1 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Papers in threes,"145. Retrieve 6, 12 and 15. Invented for practice.",planned,
+math-grade-6,u08-2,,case,Band widths at eighteen,"145. Read 7, 2, 4 and assign new widths across bins. Invented for practice.",planned,
+math-grade-6,u08-2,,case,Three grouped records,"146. Contrast paired heights, a left tail and an empty interval. Invented for practice.",planned,
+math-grade-6,u08-2,,case,E145 Touching strip bins,"Widths of three give counts 1, 2, 3. Invented for practice.",planned,
+math-grade-6,u08-2,,case,E146 Double gap,Bins of width two with two empty bins. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Grouping openings,Section 8.2. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Section 8.2 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Hundredths shared,147. Share 1.25 plus 2.75 over two places. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Missing counter pile,147. Level four places to six. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Missing balance dot,"148. Complete 16, 20, 23 with 25. Invented for practice.",planned,
+math-grade-6,u08-3,,case,Two-sided width card,"149 and 150. Distances from 18, then a high 26. Invented for practice.",planned,
+math-grade-6,u08-3,,case,E147 Four unequal piles,Share 20 counters. Invented for practice.,planned,
+math-grade-6,u08-3,,case,E148 Repeated shortages,"Balance 2, 2, 5. Invented for practice.",planned,
+math-grade-6,u08-3,,case,E149 Repeated long strips,"Mean 6 with distances 5, 1, 3, 3. Invented for practice.",planned,
+math-grade-6,u08-3,,case,E150 Two groups with mean six,Compare spreads 1 and 3. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Mean openings,Section 8.3. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Section 8.3 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Two peaks or one,review of math-grade-6 u08-1 [Two peaks or one]. planned only. Return the practice record.,planned,
+math-grade-6,u08-3,,case,Three grouped records,review of math-grade-6 u08-2 [Three grouped records]. planned only. Return the practice record.,planned,
+math-grade-6,u08-4,,term,median,"Day 151. The middle value in order, halfway between the middle two for an even count.",planned,yes
+math-grade-6,u08-4,,term,outlier,"Day 152. A reading unusually far from the main group, without a formal test.",planned,yes
+math-grade-6,u08-4,,term,quartile,"Day 153. Use the median of each half, excluding an odd central observation.",planned,yes
+math-grade-6,u08-4,,term,interquartile range,Day 153. Upper quartile minus lower quartile.,planned,yes
+math-grade-6,u08-4,,term,five-number summary,"Day 154. Minimum, lower quartile, median, upper quartile, maximum.",planned,yes
+math-grade-6,u08-4,,term,box plot,Day 154. A scaled picture of the five-number summary.,planned,yes
+math-grade-6,u08-4,,term,whisker,Day 154. A segment joining a box edge to an extreme. Its length can be zero.,planned,yes
+math-grade-6,u08-4,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-4,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-4,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-4,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-5,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-5,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-5,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-5,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-4,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-5,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-5,,case,Lina’s lime panels,"review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. New practice mixture, supplied locally.",planned,
+math-grade-6,u08-4,,case,Noor’s purple strips,"review of math-grade-6 u02-1 [Noor’s purple strips]. planned only. New practice comparison, supplied locally.",planned,
+math-grade-6,u08-4,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-5,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-4,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-5,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-4,,term,percent,review of math-grade-6 u03-4 [percent]. planned only. Use the stated whole.,planned,no
+math-grade-6,u08-4,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-5,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-4,,term,least to greatest,review of math-grade-5 u06-3 [least to greatest]. Day 151. Order the cards first.,planned,no
+math-grade-6,u08-4,,term,midpoint,review of math-grade-3 u06-4 [midpoint]. Day 151. Locate halfway on a span.,planned,no
+math-grade-6,u08-5,,routine,Four repair routes,review of math-grade-6 u05-4 [Four repair routes]. planned only. Day 157. Start from the first missed step.,planned,
+math-grade-6,u08-4,,routine,Remove paired ends,Day 151. Sort first and retain the middle.,planned,
+math-grade-6,u08-4,,model,Middle-half bracket,Day 153. Keep the inner width distinct from the full span.,planned,
+math-grade-6,u08-4,,model,box-plot,Day 154. Draw all five positions on a common scale.,planned,
+math-grade-6,u08-4,,notation,IQR,Day 153. Interquartile range.,planned,
+math-grade-6,u08-5,,investigation,Paper-strip report,Day 155. Preserve the single report through revision and day 159.,planned,
+math-grade-6,u08-4,,model,dot-plot,review of math-grade-6 u08-1 [dot-plot]. planned only. Use the local record in section 8.4.,planned,
+math-grade-6,u08-4,,term,mean,review of math-grade-6 u08-3 [mean]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-4,,term,mean absolute deviation,review of math-grade-6 u08-3 [mean absolute deviation]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-4,,term,symmetric,review of math-grade-6 u08-2 [symmetric]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-4,,term,skewed,review of math-grade-6 u08-2 [skewed]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-5,,model,dot-plot,review of math-grade-6 u08-1 [dot-plot]. planned only. Use the local record in section 8.5.,planned,
+math-grade-6,u08-5,,model,histogram,review of math-grade-6 u08-2 [histogram]. planned only. Use the local record in section 8.5.,planned,
+math-grade-6,u08-5,,model,box-plot,review of math-grade-6 u08-4 [box-plot]. planned only. Use the local record in section 8.5.,planned,
+math-grade-6,u08-5,,term,statistical question,review of math-grade-6 u08-1 [statistical question]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,observation,review of math-grade-6 u08-1 [observation]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,variability,review of math-grade-6 u08-1 [variability]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,distribution,review of math-grade-6 u08-1 [distribution]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,mean,review of math-grade-6 u08-3 [mean]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,mean absolute deviation,review of math-grade-6 u08-3 [mean absolute deviation]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,median,review of math-grade-6 u08-4 [median]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,interquartile range,review of math-grade-6 u08-4 [interquartile range]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-4,,case,Misplaced seventeen,151. Restore order on six cards. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Replace one end,152. Replace 22 by 62 or 18 by 3 in the original five. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Insert sixteen,153. Exclude the central card and later extend the ends. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Five landmarks on paper,154. Box from 13 to 19. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E151 Unsorted strip readings,Middle 7.5 centimeters. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E152 Compact and isolated sets,Centers 5.2 and 5 versus 5 and 2. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E153 Seven ordered readings,Quartiles 3 and 10. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E154 Symmetric ruler record,Box from 3 to 7. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Quartile openings,Section 8.4. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Section 8.4 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-5,,case,P1 Paper-strip report,155. Eight measurements with an isolated 24. Invented for practice.,planned,
+math-grade-6,u08-5,,case,F1 Fixed booklet and collection,156. Explain both questions. Invented for practice.,planned,
+math-grade-6,u08-5,,case,F2 Paired high bins,"156. Heights 1, 5, 5, 1. Invented for practice.",planned,
+math-grade-6,u08-5,,case,F3 Two displays on axes,156. Complete histogram and box plot from eight readings. Invented for practice.,planned,
+math-grade-6,u08-5,,case,F4 Four strip measures,"156. Centers 6, spreads 2 and 4. Invented for practice.",planned,
+math-grade-6,u08-5,,case,Report openings,Section 8.5. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-5,,case,Section 8.5 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 A triangle question,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 B triple at three,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 C color or length,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 D unequal gaps,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 E double five boundary,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 F three in one bin,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 G repeated twos,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 H two summary roles,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 I distance from four,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 J constant and varying triples,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 K order twelve three eight,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 L middle of five and eleven,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 M inner seven,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 N isolated twenty-eight,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 O box edges four and nine,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 P median label,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 R three different lengths,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 Q peak at five,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Six paper bands,review of math-grade-6 u08-1 [Six paper bands]. planned only. Return the practice record.,planned,
