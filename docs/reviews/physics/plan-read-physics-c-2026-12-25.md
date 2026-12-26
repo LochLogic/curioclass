@@ -91,3 +91,40 @@ Cold calculations agree on the coastal rates, ridge fits and crater normalizatio
 Filtered science ledger checks found written grade 6 rows for convection (46), controlled trials (71), layer order (93), crust and mantle (97), plate (100), uplift (103), reconstruction (109) and relative age (110). Grade 7 has the evidence routine (18) and rock cycle (143). Grade 8 has magnetic field (53), disk (101) and galaxy (102). The earlier Physics rows consulted are planned only. The day 124 schedule supports its consistent-laws look-back. No whole ledger, day pages or source CSVs were read.
 
 I checked source assignments against the unit lists and opened both linked lunar sample pages. The [Earth age and materials](https://pubs.usgs.gov/gip/geotime/age.html) browser check for Earth, Acasta and zircon is already pending in u10-1.md:197. No new refusal was encountered. I could not judge final page word counts, unmade readings or graphs, actual station and crater readings, room equipment or the receiving days after 155. No classroom timing trial is implied.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. Added the flank-rate comparison to the first scoring pair, prompt and sample.
+2. Applied. Separated the two five-minute repairs from the cited timeline work.
+3. Applied. Moved diameter comparison into Teach and budgeted all desk cues before revision.
+4. Applied. Routed E152 through private return and two distinct day 155 rounds when folded. Kept the comparison on file.
+5. Applied. Rebalanced retrieval, modeling, state repair and fourteen individual minutes.
+6. Applied. Added a reverse row with four five-million-year steps and separate interval and loss decisions.
+7. Applied. Replaced the repeated clock with a common-date audit yielding 33 and 32 million years. Preserved the theory judgment.
+8. Applied. Returned E135 with the folded sketch and gave G and H separate slots.
+9. Applied. Separated the 21-million-year closure calculation from motion and map prompts.
+10. Applied. Specified the reconstruction’s formation date and retained the 13-million-year discrepancy.
+11. Applied. Protected the range repair, timeline and crater preview.
+12. Applied. Consolidated follow-up outside the ten independent map and width minutes.
+13. Applied. Moved conversion into Groups and reallocated Share on all six days.
+14. Applied. Protected ten independent minutes on 139 and fourteen on 140 and 142.
+15. Applied. Separated support from individual work and delayed desk checks until revision started.
+16. Applied. Used the Earth track for retrieval and protected the second five minutes.
+17. Applied. Kept ten retrieval minutes, both blocks, fifteen individual minutes and the full R129.
+18. Applied. Added written private cues before both sittings and kept later teaching separate.
+19. Applied. Taught accumulation, preservation and uncertainty using equal squares before the unequal belts.
+20. Applied. Specified compression through the middle band and across the deeper reflector.
+21. Applied. Stated both current predictions and required a defense against the older clues.
+22. Applied. Kept both fits but used one rate and an axis check before the paired transfer.
+23. Applied. Required a conducting-flow mechanism and a limit on identification.
+24. Applied. Separated R129 and labeled each survey decision inside the original scoring pairs.
+25. Applied. Integrated the gap question and chronology and separated the eight scoring components and two short responses.
+26. Applied. Recast all seven teaching slips as single evidence-bearing products.
+27. Applied. Matched each main and alternate retry to a labeled decision and shape.
+28. Applied. Added both linked lunar basalt records and preserved the aliases in field 10.
+29. Applied. Qualified scheduled links and cited written grade 6 models with local materials.
+30. Applied. Identified grade 6 net-height and spreading reviews and named each extension.
+31. Applied. Required millimeter graduations, a separate adult wash place and the paper fallback.
+32. Applied. Supplied attributed original practice paragraphs, parallel table content and sketch instructions.
+33. Applied. Reserved supervised original-time makeup before feedback, including readiness before day 147.
+34. Applied. Cited the highland sample account for collision heating and withheld the technical label until E155.
