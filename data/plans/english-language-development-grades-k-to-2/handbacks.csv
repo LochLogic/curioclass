@@ -229,3 +229,24 @@ from_day,to_day,what,where,minutes,error,note
 453,455,sC-453a sC-453b sC-453c sC-453d sC-453w sC-453t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 454,455,sC-454t,Return,1,,Return second visit feedback privately. Mark only observed features.
 455,456,sC-455a sC-455b sC-455c sC-455d sC-455e sC-455f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+207,208,s09-X207,own,5,E,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+208,209,s09-X208,own,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. Echo the partner choice during Warm-up for D.
+209,210,s09-X209,Warm-up,5,D,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+210,211,s09-X210,Warm-up,5,C,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+211,212,s09-X211,Warm-up,5,C,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+212,213,s09-X212a s09-X212b,Warm-up,5,A,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+213,214,s09-X213,Warm-up,5,A,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+214,215,s09-X214,Warm-up,5,F,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+215,216,s09-X215,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+216,217,s09-X216,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+217,218,s09-X217,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+218,219,s09-X218,Warm-up,5,D,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+219,220,s09-X219,Warm-up,5,G,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+220,221,s09-X220,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+221,222,s09-X221a s09-X221b,Warm-up,5,H,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+222,223,s09-X222,own,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+223,226,s09-X223a s09-X223b,Test,5,A,Return during setup. Check cart features against preferences.
+223,226,s09-X223c,Link,5,B,Test the detail against the need.
+224,226,s09-I1a s09-I1b s09-I1c1 s09-I1c2 s09-I1d s09-I2 s09-I3,Return,2,,Privately return papers and visit feedback including early speakers. Route by first missing form.
+225,226,s09-I3b,Return,1,,Privately return papers and visit feedback including early speakers. Route by first missing form.
+226,228,s09-R226a s09-R226b s09-R226c s09-R226d,own,1,,Close repairs on 226. Preplace marked retries and observed reply cues in private folders for 228. Children find their cue while taking out their picture labels. No further group or public response.

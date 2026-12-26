@@ -709,3 +709,41 @@ s08-P200-2,Puts then after both actions.,,,M,Touch the start of the second actio
 s08-P201-2,Points to Ana after the change.,,,J,Match the new name to the portrait.
 s08-P202-2,Shows only the practice cape.,,,x,Use the retained reminder beside the trip.
 s08-P203-1,Indicates the nod.,,,x,Mime the wink once.
+s09-X207,Let’s hang the map.,,,E,"Which should go up, the map or the mural? Accept any open question about this choice."
+s09-X208,Poems alone.,,,B,"Either side with a reason. Yes, riddles let us guess. Or poems because we can say them together."
+s09-X208,My shoe is red.,,,D,"Either side with a reason. Yes, riddles let us guess. Or poems because we can say them together."
+s09-X209,I have a train.,,,D,"Respond to playing together. I agree, we can take turns driving. Or I disagree, some might wait."
+s09-X210,What time it is.,,,C,Where to hang the clock.
+s09-X211,Marks pear votes.,,,C,All five dots on the lower strip.
+s09-X212a,Marks the opinion bubble for the visible lid.,,,A,Fact with a mark on the lid.
+s09-X212b,Fact because the speaker says so.,,,A,Opinion with a mark on the bubble.
+s09-X213,It’s a fact because you said so.,,,A,It tells a preference. People can like different sounds.
+s09-X214,Use the big one because it stays still. Credit reasoning separately.,,,F,"The big mat stays still, so we should use it. Accept any clear fact-first link."
+s09-X215,Wall because both are red.,,,B,"Wall with empty hooks or equivalent relevant evidence, including full door hooks."
+s09-X216,Put it there because it’s a desk.,,,B,Use the back desk because we can plug it in there.
+s09-X217,Shelf because it’s blue.,,,B,Window because light comes in.
+s09-X218,Repeats Singing over peers.,,,D,You want singing. Let’s guess songs so we get both. Accept any reasoned uptake toward agreement even without consensus.
+s09-X219,Here so all see with no place shown.,,,G,Here so everyone sees becomes a door sketch with Star on door so all see. Any clear place and reason without the gesture.
+s09-X220,Clap with only I like it.,,,B,Either song with a matching reason. Echo because we can join after hearing it. Accept a revised vote. Count votes apart from language.
+s09-X221a,Marks a join but shows neither idea.,,,H,"A pictured choice and reason, such as saving paper to draw on. Accept a gap identified and repaired during the check."
+s09-X221b,Because is a long word.,,,H,Save scraps because we can draw on them. Because tells why. Accept so introducing a choice or noticing and repairing a gap.
+s09-X222,This jar because it’s a jar in both modes.,,,B,Same supported message in both modes. Use the whole jar because counters stay in. Accept a labeled sketch.
+s09-X223a,Opinion just because a speaker reported it.,,,A,Fact.
+s09-X223b,Fact because the speaker said it.,,,A,Opinion.
+s09-X223c,Table with only a heart.,,,B,Table with motion marks at easel. Accept any grounded link. Judge use separately from category marks.
+s09-I1a,Which book to read.,,,C,Where the extra return bin goes. Accept bin with a location question mark. Clarify a rug alone.
+s09-I1b,"Monday rug, six dots.",,,C,"Tuesday rug, four dots."
+s09-I1c1,Fact only on the speaker’s authority.,,,A,Fact linked to the Monday window dot.
+s09-I1c2,Fact because someone said so.,,,A,Opinion linked to personal taste such as a heart.
+s09-I1d,Window linked to larger rug counts.,,,B,"Link rug to larger rug counts on both days. Accept bracket, tracing or equivalent comparison."
+s09-I2,1 and 2 sink alone.,,,B,"1 and 2 sink sketch labeled more spills. 3 and 4 Keep it at the sink because there were four puddles there Monday. 5 and 6 Sink had more both days, even when cart had none. Accept other grounded proposals. Record class reason separately."
+s09-I2,3 and 4 sink is my favorite.,,,B,"1 and 2 sink sketch labeled more spills. 3 and 4 Keep it at the sink because there were four puddles there Monday. 5 and 6 Sink had more both days, even when cart had none. Accept other grounded proposals. Record class reason separately."
+s09-I2,5 and 6 sinks need towels.,,,B,"1 and 2 sink sketch labeled more spills. 3 and 4 Keep it at the sink because there were four puddles there Monday. 5 and 6 Sink had more both days, even when cart had none. Accept other grounded proposals. Record class reason separately."
+s09-I3,"My favorite, with no evidence.",,,B,"1 and 2 No, round. Kids wait here. 3 and 4 I disagree. Give round paper because five waited. 5 and 6 You chose square, but round ran out twice and five waited. Give round the tray. Accept other supported replies. Record evidence and uptake separately. On 223 reverse both names. Square needs paper, answer round."
+s09-I3,Let’s play cards.,,,D,"1 and 2 No, round. Kids wait here. 3 and 4 I disagree. Give round paper because five waited. 5 and 6 You chose square, but round ran out twice and five waited. Give round the tray. Accept other supported replies. Record evidence and uptake separately. On 223 reverse both names. Square needs paper, answer round."
+s09-I3b,"My favorite, with no evidence.",,,B,"1 and 2 No, square. Kids wait here. 3 and 4 I disagree. Give square paper because five waited. 5 and 6 You chose round, but square ran out twice and five waited. Give square the tray. Accept other supported replies. Record evidence and uptake separately."
+s09-I3b,Let’s play cards.,,,D,"1 and 2 No, square. Kids wait here. 3 and 4 I disagree. Give square paper because five waited. 5 and 6 You chose round, but square ran out twice and five waited. Give square the tray. Accept other supported replies. Record evidence and uptake separately."
+s09-R226a,Fact on the speaker’s word.,,,A,Opinion with heart or equivalent personal taste sign.
+s09-R226b,Fence because it’s a fence.,,,B,Fence with waving marks and movement label or equivalent.
+s09-R226c,Marks fence.,,,C,Hanging still on right.
+s09-R226d,I have a shed.,,,D,I disagree. It waved by the fence. Accept grounded uptake.

@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 9.1
+stretch: 9
+version: draft 1, not yet taught
+credit: Curio Class originals, CC BY 4.0.
+teacher_note: Use lower row as a weather chart. Separate the top cards for sorting.
+---
+# Check or like?
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6.6in;height:auto" viewBox="0 0 600 284" role="img" aria-label="Picture choices"><g stroke="#18384a" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="196" height="138" fill="white"/><g transform="translate(35 7) scale(1)"><circle cx="51" cy="36" r="29" fill="white"/><path d="M72 57L105 90"/></g><text x="100" y="129" font-family="Arial" font-size="24" text-anchor="middle" stroke="none" fill="#162d43">fact</text></g><g transform="translate(200 0) scale(1)"><rect x="2" y="2" width="196" height="138" fill="white"/><g transform="translate(35 7) scale(1)"><path d="M65 83L23 42C0 4 52 0 65 27C78 0 130 4 107 42Z"/></g><text x="100" y="129" font-family="Arial" font-size="24" text-anchor="middle" stroke="none" fill="#162d43">opinion</text></g><g transform="translate(400 0) scale(1)"><rect x="2" y="2" width="196" height="138" fill="white"/><g transform="translate(35 7) scale(1)"><path d="M20 89V45H55L46 65H20M110 89V45H71L63 65H110"/></g><text x="100" y="129" font-family="Arial" font-size="24" text-anchor="middle" stroke="none" fill="#162d43">broken</text></g><g transform="translate(0 142) scale(1)"><rect x="2" y="2" width="196" height="138" fill="white"/><g transform="translate(35 7) scale(1)"><path d="M30 10L18 40M70 10L58 40M110 10L98 40M55 49L43 79M91 49L79 79"/></g><text x="100" y="129" font-family="Arial" font-size="24" text-anchor="middle" stroke="none" fill="#162d43">rain</text></g><g transform="translate(200 142) scale(1)"><rect x="2" y="2" width="196" height="138" fill="white"/><g transform="translate(35 7) scale(1)"><path d="M8 26H88Q115 3 83 5M8 51H110Q133 70 101 73M7 75H63"/></g><text x="100" y="129" font-family="Arial" font-size="24" text-anchor="middle" stroke="none" fill="#162d43">wind</text></g><g transform="translate(400 142) scale(1)"><rect x="2" y="2" width="196" height="138" fill="white"/><g transform="translate(35 7) scale(1)"><circle cx="65" cy="47" r="26" fill="#ffca53"/><path d="M65 3V13M65 81V94M22 47H32M98 47H108"/></g><text x="100" y="129" font-family="Arial" font-size="24" text-anchor="middle" stroke="none" fill="#162d43">sun</text></g></g></svg></div>

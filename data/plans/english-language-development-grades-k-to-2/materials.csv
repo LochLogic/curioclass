@@ -412,3 +412,44 @@ story demonstration,203,203 204,section envelope,room,Plain sheet and pencil. Ke
 story retry,206,206,section envelope,group,Fresh blank paper for the closing group.,no
 story event boxes,189,189 190 191 192 193 194 195 196 197 198 199,private folder,student,map.md. Sketch or dictate. Cut spare boxes for sorting on 195.,no
 story rehearsal strips,186,186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 206,section envelope,pair,"frames.md. Separate lines. Give the first to all, the second to levels 3 to 6 in character. From 194 give line three to 1 and 2 and four to 3 to 6. Follow opener for removal.",no
+choice bench,207,207 208 209 210 211 212 213 214 215 216 217 218 219 220 221,teacher envelope,pair,bench.md. Read the model aloud. Cover before independent work.,no
+choice survey,211,211 212 213 214 215 217 226,teacher envelope,pair,survey.md. Trace one waiting figure per child from each place.,no
+choice bank,207,207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225,private folder,student,"bank.md. Uncover the first four on 207, through because on 208 and the rest on 214. Individual words only.",no
+choice games,207,207 208 209 210 216 218 219 220 221 222 223 226,teacher envelope,pair,games.md. Cover all but music and movement on 207. Separate the vote pair for retrieval on 208.,no
+choice helpers,208,208 210 211 212 213 214 215 217 219 220 223 224 225 226,teacher envelope,pair,helpers.md. Show the book helper alone after the vote. Mime placing the book on the shelf. Use wall with the wheelbarrow.,no
+choice rounds,211,211 212 213 214 223 226,teacher envelope,pair,rounds.md. Use lower row as a weather chart. Separate the top cards for sorting.,no
+choice shelf,215,215 216 217 226,teacher envelope,pair,shelf.md. Compare a leak over one shelf with a dry shelf.,no
+choice chart,208,208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 226,private folder,student,chart.md. Copy blank for each use. Keep a clean copy for grade 2.,no
+choice map,211,211 212 213 214 215,teacher envelope,pair,map.md. Add waiting and seat details together. Fold away on 215.,no
+choice strips,214,214 215 216 217 219 221 222,teacher envelope,pair,strips.md. Adult separates at borders. Use pictures from the bench reading alongside phrases. Keep from independent trials.,no
+bench reply frames,208,208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 226,teacher envelope,pair,frames.md. Separate at spaces between lines. Use the opener schedule.,no
+choice poster,219,219 220,teacher envelope,room,poster.md. Write a shared bench line. Cover a place word.,no
+choice sample,220,220 221,teacher envelope,pair,sample.md. Point only. Keep this ballot unmarked.,no
+choice recess,222,222 223,teacher envelope,pair,recess.md. Read aloud that drawing fits the small area and running needs more room.,no
+choice display,207,207,private folder,student,display.md. Keep covered until the ticket.,no
+choice reading,208,208,private folder,student,reading.md. Keep covered until the ticket.,no
+choice train,209,209,private folder,student,train.md. Keep covered until the ticket.,no
+choice clock,210,210,private folder,student,clock.md. Reveal after both voices. No topic label in advance.,no
+choice fruit,211,211,private folder,student,fruit.md. Keep covered until the ticket.,no
+choice lid,212,212,private folder,student,lid.md. Keep covered until the ticket.,no
+choice bell,213,213,private folder,student,bell.md. Keep covered until the ticket.,no
+choice mats,214,214,private folder,student,mats.md. Keep covered until the ticket.,no
+choice coats,215,215,private folder,student,coats.md. Keep covered until the ticket.,no
+choice lamp,216,216,private folder,student,lamp.md. Keep covered until the ticket.,no
+choice plant,217,217,private folder,student,plant.md. Keep covered until the ticket.,no
+choice trio,218,218,private folder,student,trio.md. Keep covered until the ticket.,no
+choice star,219,219,private folder,student,star.md. Keep covered until the ticket.,no
+choice songs,220,220,private folder,student,songs.md. Fold after linking a reason sketch to one song. Keep votes private.,no
+choice self,221,221 222 225,private folder,student,self.md. Keep this page. Fold the work under before the check.,no
+choice jars,222,222,private folder,student,jars.md. Keep covered until the ticket.,no
+choice sign,223,223,private folder,student,sign.md. Keep covered until the ticket.,no
+choice voices,224,224,private folder,student,voices.md. Give only these two location pictures and a blank space for 1a. Fold the response back.,no
+choice books,224,224,private folder,student,books.md. Reveal after 1a. Mask later rows and claims. Keep the record visible. Use separate marks or a sign in the space for proof.,no
+choice towel,224,224 225,private folder,student,towel.md. Show separately after books. Each dot is one puddle. Read even the empty row. Return unfinished without feedback.,no
+choice tray,224,224,teacher envelope,room,tray.md. Private listener card. Show this version alone.,no
+choice swap,223,223 225,teacher envelope,room,swap.md. Private listener card. Show this version alone.,no
+choice wind,226,226,private folder,student,wind.md. Give one group cue only. For spoken replies use the views alone.,no
+choice opener,207,207,teacher envelope,room,opener.md. Read before setting out the kit.,no
+choice family,207,207,private folder,student,family.md. Send home.,no
+choice record,207,207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226,teacher envelope,room,record.md. Keep private. File by child and tick the visit date once.,no
+choice kit,207,207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226,table basket,room,"Scrap boards, pencils, blank cover sheets, scraps, puppet and private folders. Adult cuts. Sketch extra copies as needed.",no
