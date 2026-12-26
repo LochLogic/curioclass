@@ -26,27 +26,27 @@ from_day,to_day,what,where,minutes,error,note
 21,22,s01-X21,Warm-up,1,G,A right answer to (a) is read aloud. The answer to (b) is read in the Launch after the new results. Students who chose by liking or missed a limit (error G) are the small group in the same Warm-up.
 22,23,s01-X22,Warm-up,2,G,A right answer is read aloud. Students who left out the limit (error G) are helped in the day 23 On your own part.
 22,23,s01-E4,Warm-up,2,G,"Each student reads the starred lines and writes one thing to mend. The page is mended and handed in on day 24, and it is scored after class on day 31."
-23,24,s01-X23,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip. The teacher stops beside each student who kept one design (error H) in the same Warm-up."
 22,23,s01-P22-1,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,23,s01-P22-2,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,23,s01-P22-3,Warm-up,0,,Side 1 of the day 22 page goes back with the written task on side 2. Its answers were given in class on day 22.
 22,24,s01-E4,Warm-up,6,G,"Each student mends the starred lines and hands the page in. A right ranking is read aloud in the Launch, after the page is collected."
+22,32,s01-E4 score,Warm-up,0,,The day 22 judgment goes back with a score. It was scored after class on day 31.
+23,24,s01-X23,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip. The teacher stops beside each student who kept one design (error H) in the same Warm-up."
 24,25,s01-X24,Warm-up,1,H,"A right answer is read aloud, and students mend their own slip."
 24,25,s01-E5,Warm-up,4,H,Each student mends the starred lines and hands the page in.
 24,25,s01-E1d,Warm-up,4,A,Each student mends the starred lines and hands the page in.
+24,32,s01-E5 score,Warm-up,0,,The day 24 joined cushion goes back with a score. It was scored after class on day 31.
 25,26,s01-E1,On your own,3,A,The paper goes back with one letter and one item number on it. Each student writes a better answer to one item on a new sheet. A right answer is read aloud in Partners.
 25,26,s01-E2,On your own,3,D,The paper goes back with one letter and one item number on it. A right answer is read aloud in Partners.
 25,26,s01-E3,On your own,3,E,The paper goes back with one letter and one item number on it. The two right graphs are shown in Partners.
+25,28,s01-E1 score,Warm-up,0,,Item 1 and the day 24 drawing go back with a score. They were scored after class on day 27.
+25,29,s01-E2 score,Warm-up,0,,Item 2 goes back with a score. It was scored after class on day 28.
+25,31,s01-E3 score,Warm-up,0,,Item 3 goes back with a score. Graph B was scored after class on day 29 and graph A on day 30.
 26,27,s01-X26,Warm-up,2,H,"The day 26 student page goes back. A right change with a test result is read aloud, and students mend their own. It is not scored. Side 2 stays on the page for days 28 and 32, and no answer to it is read yet."
 26,27,s01-P26-1,Warm-up,0,F,"It goes back on the same page. Its answer was shown in Partners on day 26. If Partners was left out, read the answer now."
 26,27,second box of the repair card,Warm-up,5,,"Item 3 on the same page. Students who still have the old mistake get five minutes with the teacher, while the others write one more reason for their design change. If Partners was left out on day 26, the right answers to E1, E2 and E3 are shown here, and students check the second box they did at home."
 26,28,s02-R1,unit 2 opening,10,,Students who missed the equal spacing or the different heights label two new waves. More than one third missing makes it whole class.
 26,32,s02-R2,unit 2 opening,10,,"Students who missed the light path trace a new lamp, mirror and eye with a new card in the way."
-25,28,s01-E1 score,Warm-up,0,,Item 1 and the day 24 drawing go back with a score. They were scored after class on day 27.
-25,29,s01-E2 score,Warm-up,0,,Item 2 goes back with a score. It was scored after class on day 28.
-25,31,s01-E3 score,Warm-up,0,,Item 3 goes back with a score. Graph B was scored after class on day 29 and graph A on day 30.
-22,32,s01-E4 score,Warm-up,0,,The day 22 judgment goes back with a score. It was scored after class on day 31.
-24,32,s01-E5 score,Warm-up,0,,The day 24 joined cushion goes back with a score. It was scored after class on day 31.
 27,28,s02-X27,Launch,2,I,"Not marked. One right model is read aloud, and students check that they have one part that was seen and one idea. Air that flies over (error I) goes on the question board under Gap."
 28,29,s02-X28,Warm-up,1,,"Not marked. The choice was shown on fingers on day 28. A right answer is read aloud with its reason, and students mend their own."
 28,29,s02-X28 choice C,On your own,5,B,Students who chose C because of the bigger move write what Mia changed and what she did not.
@@ -57,27 +57,27 @@ from_day,to_day,what,where,minutes,error,note
 31,32,s02-X31,Warm-up,2,,"Not marked. The choice was shown on fingers on day 31. A right answer is read aloud, and students mend their own. Look at any part (b) that was not seen on day 31."
 31,32,s02-X31 bell is still,On your own,5,A,"Students tap a cup with one grain of rice on it, and then draw the louder waveform."
 32,33,s02-X32,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
-33,34,s02-X33,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
-34,35,s02-X34,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
-35,36,s02-X35,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 32,33,s02-X32 small group,On your own,5,B,"Students who mixed up louder with faster, or gave no numbers, mark one vibration and then the distance from rest on two graphs."
+33,34,s02-X33,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 33,34,s02-X33 small group,On your own,5,J,Students who measured from the bottom to the top draw one arrow from rest to a top.
+34,35,s02-X34,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 34,35,s02-X34 small group,On your own,5,C,Students write what the bottom axis measures before they read a number.
 34,35,s02-X34 gave 3 centimeters,On your own,5,J,"They join the same small group, and draw one arrow from rest to a top."
+35,36,s02-X35,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 35,36,s02-X35 small group,On your own,5,B,Students mark the count on one card and the distance from rest on another. Those who wrote 12 scale one count up to a whole second.
 36,37,s02-X36,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 36,37,s02-X36 small group,On your own,5,B,Students who joined higher with farther mark the count on one graph and the distance from rest on another.
 37,38,s02-X37,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
-38,39,s02-X38,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
-39,40,s02-X39,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. The right drawing for day 39 is shown, and students mend their own."
-40,41,s02-X40,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
-41,42,s02-X41,Warm-up,1,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 37,38,s02-X37 did not use the change in the air,On your own,5,,They write what was in the jar beside each of the two readings.
 37,38,s02-X37 small group,On your own,5,I,They sit with the same group and follow one marked dot through four pictures.
+38,39,s02-X38,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 38,39,s02-X38 small group,On your own,5,I,"Students follow one marked dot through four pictures, and draw its whole path."
+39,40,s02-X39,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. The right drawing for day 39 is shown, and students mend their own."
 39,40,s02-X39 small group,On your own,5,I,"Students follow one marked dot through four pictures, draw its path, and say what goes all the way."
+40,41,s02-X40,Warm-up,2,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 40,41,s02-X40 lost the absorbed energy,On your own,2,H,They account for 8 units at a new wall.
 40,41,s02-X40 sent the particle along,On your own,3,I,"They sit with the same group, follow one marked dot through four pictures and draw its path."
+41,42,s02-X41,Warm-up,1,,"Not graded. Each sheet gets a pile or a short comment. A right answer is read aloud, and students mend their own."
 41,42,s02-X41 small group,On your own,5,I,"Students who sent air particles across the gap mend the air part of their model, and then do the row for hearing."
 42,43,s02-X42,Warm-up,1,,"Not graded. Three piles. A right answer is read aloud, and students mend their own."
 42,43,s02-X42 small group,Warm-up,4,F,"Students write a new path from a ringing bell to the brain, and draw a line where the shaking ends."
@@ -98,40 +98,43 @@ from_day,to_day,what,where,minutes,error,note
 46,48,s03-R3,Teach,2,,Checked in class on day 48.
 47,48,s02-E1a score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
 47,48,s02-E1b score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
-48,49,s02-E1c score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
-49,50,s02-E1d score,Warm-up,0,,"The score goes back the day after it is written, with the sheet for items 1 to 4."
-50,51,s02-E2 score,Warm-up,0,,"The score goes back the day after it is written, with the item 5 sheet."
-51,52,s02-P1 score,Warm-up,0,,"The score goes back the day after it is written, with the garden page."
 47,48,s03-X47,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
-48,49,s03-X48,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
-49,50,s03-X49,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
-50,51,s03-X50,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
-51,52,s03-X51,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 47,48,s03-X47 circles,Groups,10,A,"Students who wrote that the parts must touch, or whose arrow was missing or wrong, do the gap box on the repair card."
+47,51,s03-P47-5,On your own,2,,The speaker model page. Students add the arrow on the magnet.
+47,57,s03-P47-5,On your own,8,,"The speaker model page. Students add two fields, a boundary and energy that goes in and out."
+48,49,s02-E1c score,Warm-up,0,,Tell the score the day after it is written. The sheet for items 1 to 4 goes back on day 50.
+48,49,s03-X48,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 48,49,s03-X48 circles,On your own,5,A,"Students with a missing or wrong arrow draw two forces on a steel ball, one at a time."
+49,50,s02-E1d score,Warm-up,0,,"The score goes back the day after it is written, with the sheet for items 1 to 4."
+49,50,s03-X49,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 49,50,s03-X49 circles,On your own,5,E,They cover the row with the switch off in their own table. Students who said that the parts touched point to the gap in their drawing.
+50,51,s02-E2 score,Warm-up,0,,"The score goes back the day after it is written, with the item 5 sheet."
+50,51,s03-X50,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 50,51,s03-X50 circles,On your own,5,B,They rewrite their question with the frame “What happens to ___ when I change only ___?”
+51,52,s02-P1 score,Warm-up,0,,"The score goes back the day after it is written, with the garden page."
+51,52,s03-X51,Warm-up,2,,"Checked in class. A right drawing is shown or a right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 51,52,s03-X51 circles,On your own,5,A,"They draw two carts that push apart and two that pull together, with an arrow on each, and then energy bars for one of them."
+51,52,s03-P51-7,On your own,3,,The same page. Students add an energy source.
 52,53,s03-X52,Warm-up,2,,"Sorted into three piles after class on day 52. Not graded. A right answer is read aloud, and students mend their own."
 52,53,s03-X52 not yet pile,On your own,5,D,"One before-and-after picture, with a loop around the pair and two energy bars. Students who wrote that the coils must touch draw the gap first."
-47,51,s03-P47-5,On your own,2,,The speaker model page. Students add the arrow on the magnet.
-51,52,s03-P51-7,On your own,3,,The same page. Students add an energy source.
 53,54,s03-X53,Warm-up,2,,"Sorted into three piles after class on day 53. Not graded. A right answer is read aloud, and students mend their own. The right drawing is shown."
 53,54,s03-X53 not yet pile,On your own,5,A,"They draw the cart, the cardboard and the field that reaches through it, and say what the cardboard stops."
 54,55,s03-X54,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle. The right drawing is shown."
 54,55,s03-X54 circles,On your own,5,A,"They follow the arrows on their own map from N to S, and draw four arrows for a turned magnet. Students who said that something touched the needles point to the gap."
+54,55,"s03-P54-3 s03-P54-6 s03-P54-7 My field test, with a comment",Launch,1,,"One question about the weakness and the change, on boxes 3 and 4. Students finish box 4 on day 55."
+54,59,"magnetic field test, missing",On your own,16,,"Only a student who was absent on days 54 to 56, at the make-up table with a helper for the first eight minutes. The others do their own work, so the minutes do not add up."
+54,63,"magnetic field test, still missing",On your own,12,,"The second chance. The student writes the two questions first, in three minutes. The helper writes four sentences and leaves out the two questions. Box 4 may be finished on day 64."
 55,56,s03-X55,Warm-up,2,,"Sorted into three piles after class on day 55. Not graded. A right answer is read aloud, and students mend their own."
 55,56,s03-X55 not yet pile,On your own,5,E,"They read two lines from a test with a missing trial, and write one other thing that could have turned the needle."
 55,56,"My field test, not finished",On your own,6,,"Only the records that are not finished. They work while the not yet pile sits with the teacher, so the minutes do not add up. A student in both finishes the record first, beside the teacher."
 56,57,s03-X56,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 56,57,s03-X56 circles,On your own,5,,"They follow the arrows across each gap on their day 56 maps, and write “pull” or “push” beside each one."
+56,57,"My field test, with a score",Warm-up,1,,"Scored after class on day 56, 4 points. Students read it and compare it with the coil map. The teacher then collects it for day 66."
 57,58,s03-X57,Warm-up,2,,"Sorted into three piles after class on day 57. Not graded. A right answer is read aloud, and students mend their own."
 57,58,s03-X57 not yet pile,On your own,5,D,"They draw the path of the energy from the cell to the coil, and write why a pull becomes a push."
+57,66,"My field test, kept since day 57",Warm-up,0,,Checked in the same three minutes as the electric test. It has its score from day 56.
 58,59,s03-X58,Warm-up,2,,"Sorted into three piles after class on day 58. Not graded. A right answer is read aloud, and students mend their own. The right drawing is shown."
 58,59,s03-X58 not yet pile,On your own,5,D,The small group for day 59.
-47,57,s03-P47-5,On your own,8,,"The speaker model page. Students add two fields, a boundary and energy that goes in and out."
-54,55,"s03-P54-3 s03-P54-6 s03-P54-7 My field test, with a comment",Launch,1,,"One question about the weakness and the change, on boxes 3 and 4. Students finish box 4 on day 55."
-56,57,"My field test, with a score",Warm-up,1,,"Scored after class on day 56, 4 points. Students read it and compare it with the coil map. The teacher then collects it for day 66."
 59,60,s03-X59,Warm-up,2,,"Sorted into three piles after class on day 59. Not graded. A right answer is read aloud, and students mend their own."
 59,60,s03-X59 not yet pile,On your own,5,D,"They take one row from the lane, name the two things in the loop, and say what went down when the cart sped up."
 60,61,s03-X60,Warm-up,2,,"Sorted into three piles after class on day 60. Not graded. A right answer is read aloud, and students mend their own."
@@ -142,8 +145,6 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s03-X62 not yet pile,On your own,5,B,"They sort three results again, and say what stayed the same when the turns changed."
 63,64,s03-X63,Warm-up,2,,"Sorted into three piles after class on day 63. Not graded. A right answer is read aloud, and students mend their own."
 63,64,s03-X63 not yet pile,On your own,5,D,The small group for day 64.
-54,59,"magnetic field test, missing",On your own,16,,"Only a student who was absent on days 54 to 56, at the make-up table with a helper for the first eight minutes. The others do their own work, so the minutes do not add up."
-54,63,"magnetic field test, still missing",On your own,12,,"The second chance. The student writes the two questions first, in three minutes. The helper writes four sentences and leaves out the two questions. Box 4 may be finished on day 64."
 63,64,"magnetic field test, boxes 1 and 4",Warm-up,0,,"Only a student whose make-up test on day 63 was not finished. They have all six minutes, in place of the other work, and mend the exit ticket during Share. Scored after day 65."
 64,65,s03-X64,Warm-up,3,,"Checked in class. A right answer is read aloud, and students mend their own. Students who changed two things, or named nothing to look at, draw a circle."
 64,65,s03-X64 circles,On your own,5,B,"They mend Raj’s plan until only the cloth changes, and then finish box 4 of their own test."
@@ -151,15 +152,14 @@ from_day,to_day,what,where,minutes,error,note
 64,65,"My electric test, missing",On your own,11,,"Only a student who was absent on day 64, after three turns with the table in Groups. Boxes 1 to 3 in place of the speaker work, and then box 4. The others do their own work, so the minutes do not add up."
 65,66,s03-X65,Together,3,E,"Checked in class after the assessment. A right answer is read aloud, and students mend their own. Students who wrote that Zara can be sure draw a circle."
 65,66,"My electric test, with a score",Warm-up,3,,"Scored after class on day 65, 4 points. Students check that both records are whole. They mend one box in Together, and the score does not change."
-57,66,"My field test, kept since day 57",Warm-up,0,,Checked in the same three minutes as the electric test. It has its score from day 56.
 65,66,"My electric test, not finished",Together,10,,"Only a student who was absent on day 65, or on both days, at the side table with a helper. The others mend their records, so the minutes do not add up. Scored on the same night when it is finished."
 66,67,s03-M1,Warm-up,5,,"The new case, marked after class on day 66 with four ticks and one letter. A right answer to each part is read aloud, and students mend one part. The pages come back to the teacher, because M2 is on side 2. The letters choose the day 67 small group."
 66,67,s03-X65 circles,On your own,0,E,A circle adds a student to the small group only if there is room.
 66,67,s03-P66-1,Launch,0,,"Questions about a stronger pull, from students who finished early. Not scored."
 66,67,"My electric test, boxes 1, 3 and 4",On your own,10,,"Only a student who was absent on days 64 and 65. Written from the readings of day 66. Scored on the next night that has room, before day 73."
+66,67,"s03-X65, not checked yet",Warm-up,0,,"Only the helper from the side table on day 66, from a right answer on a card, in the same five minutes."
 66,68,s03-M2,Warm-up,3,,"Marked after class on day 67 with four ticks and one letter. Errors D, G and H are mended in the small group on day 68. The pages then go into the folder."
 66,73,My field test and My electric test,On your own,0,,The teacher keeps both records from day 66. Their scores count again on day 73.
-66,67,"s03-X65, not checked yet",Warm-up,0,,"Only the helper from the side table on day 66, from a right answer on a card, in the same five minutes."
 67,68,s03-X67,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. Those who wrote that the magnet makes energy, or whose plan still changes two things, draw a circle."
 67,68,s03-X67 circles,Groups,0,B D,"A circle for two changes sets the pads, and says what stays the same. A circle for made energy joins the small group in On your own."
 67,68,"M1 and M2, done on day 67",Warm-up,0,,"Only a student who was absent on day 66. Marked on the night of day 67. Mended in the same three minutes, with the M1 answer sheet for one done on day 67. A paper done on day 68 or later goes back the next day, and one done on day 72 goes back on day 74."
@@ -170,18 +170,26 @@ from_day,to_day,what,where,minutes,error,note
 71,72,s03-X71,Warm-up,2,F,"Checked in class. A right answer is read aloud, and students mend their own. Those who wrote that every drop is the same draw a circle, and look at their day 69 graph."
 71,72,"s03-P71-5 s03-P71-6 first drawing of Earth and a book, with a comment",On your own,1,C G,"One question on each drawing. Students mend it in the next four minutes. Those who put the energy in one thing, or more in the lower book, are the small group."
 72,74,s03-X72,Warm-up,2,,"Three piles after class on day 72. It goes back only on day 74, and nothing from it is read aloud on day 73."
-73,74,s03-T2 s03-T1 s03-T3 s03-T4 one letter and one item number,Warm-up,3,,"Students read the item with that number for two minutes, with pencils down, and the teacher collects both sheets in the next minute. No right answer is given. The other two minutes of the Warm-up are for the day 72 exit ticket."
 72,74,"M1 and M2, done on day 72",Warm-up,0,,"Only a student who wrote the day 66 check on day 72. It was marked that night, and goes back with the answer sheet for item 1."
-74,76,s03-X74,Respond,2,A E H,"Not marked. A right answer is read aloud at the start of Respond, and students mend their own."
-74,76,s03-P74-5 students who still have the old mistake,Respond,0,,A short list from day 74. It helps to choose the groups.
+73,74,s03-T2 s03-T1 s03-T3 s03-T4 one letter and one item number,Warm-up,3,,"Students read the item with that number for two minutes, with pencils down, and the teacher collects both sheets in the next minute. No right answer is given. The other two minutes of the Warm-up are for the day 72 exit ticket."
+73,74,"end-of-unit assessment, absent on day 73",On your own,0,,"The whole check from the bell, in another room or at a desk in the hall, with both records for item 1. Never in the room while the cards are out. Scored on the same nights as the others."
 73,76,s03-T1 s03-T3 for a student absent on days 73 and 74,Respond,36,,"Only a student who came back on day 75. In another room, in the first 36 minutes. Item 2 is collected before item 3 is handed out. The class does its own work, so the minutes do not add up."
 73,77,s03-T2 s03-T4 for a student absent on days 73 and 74,another room,14,,"The same student, with the two records for item 1. The class does its own work, so the minutes do not add up."
 73,78,s03-T1 score,Warm-up,1,,"Scored after class on days 74 and 77. Students hear their score, and no right answer is read."
 73,79,s03-T2 s03-T1 sheet 1,Warm-up,3,,"Goes back with both scores. Right answers to items 1 and 2 are read aloud. The two records go back too, into the folder."
 73,82,s03-T3 s03-T4 sheet 2,Warm-up,4,,"Goes back with both scores. Right drawings are shown, and a right argument is read aloud."
-73,74,"end-of-unit assessment, absent on day 73",On your own,0,,"The whole check from the bell, in another room or at a desk in the hall, with both records for item 1. Never in the room while the cards are out. Scored on the same nights as the others."
-74,75,"Fields repair card, for a student who took the check on day 74, or was absent on day 74 only",End of class,0,,"The card for the letter goes home. The answers to the first box are on the back. The day 72 exit ticket goes with it."
+74,75,"Fields repair card, for a student who took the check on day 74, or was absent on day 74 only",End of class,0,,The card for the letter goes home. The answers to the first box are on the back. The day 72 exit ticket goes with it.
+74,76,s03-X74,Respond,2,A E H,"Not marked. A right answer is read aloud at the start of Respond, and students mend their own."
+74,76,s03-P74-5 students who still have the old mistake,Respond,0,,A short list from day 74. It helps to choose the groups.
+74,76,s03-P74-1 s03-P74-2 s03-P74-3 s03-P74-4,Warm-up,0,,On side 1 of the same page as the exit ticket. Students keep it. Not marked.
 74,78,"Fields repair card, for a student absent on days 73 and 74",End of class,0,,"The card for the letter goes home, after all six rows of item 2 are scored on day 77. The answers to the first box are on the back. The day 72 exit ticket goes with it."
+75,76,c1-E75a c1-E75b c1-E75c c1-E75d,Warm-up,7,,"Students score their own Parts 1 and 2 from the answers on show, in pen. While the groups work, the teacher checks the last row of question 1 and graph B on every paper."
+75,76,c1-E75e,Groups,11,A,Scored on the night of day 75. The force repair card. It also takes error B. The three groups work at the same time.
+75,76,c1-E75f,Groups,0,C,"Scored on the night of day 75. The energy repair card, in the same 11 minutes."
+75,76,c1-E75g,Groups,0,D,"Scored on the night of day 75. The wave repair card, in the same 11 minutes."
+76,76,c1-X76,Exit ticket,1,C,"Neighbors mark it from the right answer, read aloud, and give it back. It is on side 1 of the readiness page, which is collected ten minutes later."
+76,78,s04-R1,Groups,7,,"Round 1, for the empty box named light."
+76,78,s04-R2,Groups,14,,"Rounds 2 and 3, for the empty boxes named turn and graph."
 77,78,s04-X77,Warm-up,2,A,"Checked in class. A right drawing is shown, and students mend their own. No circle, because it is a first idea. Error A is kept for day 88."
 77,79,s04-P77-4 first model,On your own,3,A,Students add the spin and the path around the Sun. Error A stays as an idea to test.
 77,81,s04-P77-5 question cards,Launch,9,,"Mixed with the day 80 cards, and sorted at the tables."
@@ -193,47 +201,39 @@ from_day,to_day,what,where,minutes,error,note
 80,81,s04-X80,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle."
 80,81,s04-X80 circles,On your own,5,,"Students who changed the hour and the date together take one row and one column of the table, and say what stays the same in each."
 81,82,s04-X81,Warm-up,2,C,"Checked in class. A right answer is read aloud, and students mend their own. Students with the mistake that the teacher names draw a circle. The circles choose the day 82 small group."
-75,76,c1-E75a c1-E75b c1-E75c c1-E75d,Warm-up,7,,"Students score their own Parts 1 and 2 from the answers on show, in pen. While the groups work, the teacher checks the last row of question 1 and graph B on every paper."
-75,76,c1-E75e,Groups,11,A,Scored on the night of day 75. The force repair card. It also takes error B. The three groups work at the same time.
-75,76,c1-E75f,Groups,0,C,"Scored on the night of day 75. The energy repair card, in the same 11 minutes."
-75,76,c1-E75g,Groups,0,D,"Scored on the night of day 75. The wave repair card, in the same 11 minutes."
-76,78,s04-R1,Groups,7,,"Round 1, for the empty box named light."
-76,78,s04-R2,Groups,14,,"Rounds 2 and 3, for the empty boxes named turn and graph."
-74,76,s03-P74-1 s03-P74-2 s03-P74-3 s03-P74-4,Warm-up,0,,On side 1 of the same page as the exit ticket. Students keep it. Not marked.
-76,76,c1-X76,Exit ticket,1,C,"Neighbors mark it from the right answer, read aloud, and give it back. It is on side 1 of the readiness page, which is collected ten minutes later."
-82,83,s04-X82,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
-83,84,s04-X83,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
-84,85,s04-X84,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
-85,86,s04-X85,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
-86,87,s04-X86,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
-82,83,s04-X82 not yet pile,On your own,5,C,"They move the pencil once more, and draw the axis at both positions."
-83,84,s04-X83 not yet pile,On your own,5,C,"They name the season in both halves for June, and compare their distances."
-84,85,s04-X84 not yet pile,On your own,5,C,"They read the two columns for Buenos Aires, and say which way each half leans."
-85,86,s04-X85 not yet pile,On your own,5,,"They compare two of their own patches, and name what changed."
-86,87,s04-X86 not yet pile,On your own,5,C,"They say what each column does to the ground, for one town."
 81,83,s04-P81-5 idea to test,On your own,4,C,Students write the idea again so that it fits the four lengths.
+82,83,s04-X82,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+82,83,s04-X82 not yet pile,On your own,5,C,"They move the pencil once more, and draw the axis at both positions."
+83,84,s04-X83,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+83,84,s04-X83 not yet pile,On your own,5,C,"They name the season in both halves for June, and compare their distances."
+84,85,s04-X84,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+84,85,s04-X84 not yet pile,On your own,5,C,"They read the two columns for Buenos Aires, and say which way each half leans."
+85,86,s04-X85,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+85,86,s04-X85 not yet pile,On your own,5,,"They compare two of their own patches, and name what changed."
 85,86,s04-P85-4 counts,On your own,4,,Used with the four new counts to find a mean.
+86,87,s04-X86,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
+86,87,s04-X86 not yet pile,On your own,5,C,"They say what each column does to the ground, for one town."
 87,88,s04-X87,Warm-up,2,C,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 87,88,s04-X87 not yet pile,On your own,5,C,"They move a pencil around a drawn Sun, and say what each half does in June and in December."
+87,89,s04-P87-6 Moon guess,On your own,8,A,"Students mend the guess with the light, the lit half and the path."
 88,89,s04-X88,Warm-up,2,A,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 88,89,s04-X88 not yet pile,On your own,5,A,"They look at the printed view of place 3, and put a finger on the Moon and one on Earth’s shadow."
+88,89,s04-P88-5 drawing from above,Teach,2,,"A right copy is held up. Students check places 2, 6 and 8."
 89,90,s04-X89,Warm-up,2,A,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 89,90,s04-X89 not yet pile,On your own,5,A,"They count around the drawing in quarters, and say each shape from new to new."
 90,91,s04-X90,Warm-up,2,B,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 90,91,s04-X90 not yet pile,On your own,5,B,"They look at the side drawings at both heights, and say each time if the Moon is in the shadow."
 91,92,s04-X91,Warm-up,2,,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 91,92,s04-X91 not yet pile,On your own,5,,"They read the fact about the white paper again, and say what the color alone can tell."
-87,89,s04-P87-6 Moon guess,On your own,8,A,"Students mend the guess with the light, the lit half and the path."
-88,89,s04-P88-5 drawing from above,Teach,2,,"A right copy is held up. Students check places 2, 6 and 8."
 92,93,s04-X92,Warm-up,2,,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 92,93,s04-X92 not yet pile,On your own,5,,"They compare the units of each color before and after the tub, and say if the tub added any red."
+92,93,s04-P92-6 idea about the air,On your own,3,,Students mend the idea with the numbers of the tubs.
 93,94,s04-X93,Warm-up,2,D,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 93,94,s04-X93 not yet pile,On your own,5,D,They draw one arrow for each place that the energy of the red light goes in tub 2.
 94,95,s04-X94,Warm-up,2,E F,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 94,95,s04-X94 not yet pile,On your own,5,E F,"They lay a finger on two tops of each wave, and say what changes with color and what changes with brightness."
 95,96,s04-X95,Warm-up,2,G H I,"Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 95,96,s04-X95 not yet pile,On your own,5,G H I,"They trace sunlight from the Sun to Earth, and draw particles that pass on a push, and a gap with none."
-92,93,s04-P92-6 idea about the air,On your own,3,,Students mend the idea with the numbers of the tubs.
 96,97,s04-X96,Together,5,,"After the check papers are collected. Sorted in three piles after class. A right answer is read aloud or shown, and students mend their own. No score."
 96,98,s04-X96 not yet pile,Warm-up,5,,"No small group on day 97, because it is a check. The teacher keeps the names, and they join the repair of day 98, in the same five minutes."
 97,98,s04-M1 s04-M2 one error letter,Warm-up,5,A B C D E F G H I,"One read of each paper on the night of day 97, about 30 seconds a student. The most serious letter chooses the repair. No score yet, and the repair does not change a score."
@@ -243,23 +243,109 @@ from_day,to_day,what,where,minutes,error,note
 98,99,s04-X98 circles,Partners,3,O Q,"They change both 4-centimeter lengths to kilometers, say which scale they used, and then number the masses. If more than a third of the class drew a circle, Share is used for the two scales."
 98,99,"cards, absent on day 96 or 98",Warm-up,3,,"A student who was absent on day 96 reads body Tarn with a groupmate while the exit tickets are mended, and mends the day 98 exit ticket in Share. A student who was absent on day 98 does the repair box in these minutes, and reads the card of day 98 in Share, after the check sheet is collected. A student who was absent on days 97 and 98 reads the day 98 card at the end of day 99."
 99,100,s04-P2,Warm-up,3,P,"One comment on each sheet, on the first thing that is missing. No score."
-99,101,s04-P2 mended,Warm-up,3,,"Students mend the sheet from the comment. Kept from day 102, and scored after day 106."
 99,100,s04-X99 circles,On your own,5,J K L,"Checked in class on day 99. They read the pattern in two rows of the four-moon record. The letters J, K and L are answered on day 100."
 99,100,"s04-P2, absent on day 99",On your own,0,,"On the first day back, 14 minutes from the bell in another room, with an adult who reads the sheet aloud. The comment is written that night, comes back at the next opening, and the sheet is mended by day 102."
+99,101,s04-P2 mended,Warm-up,3,,"Students mend the sheet from the comment. Kept from day 102, and scored after day 106."
+99,110,s04-P2 score,Warm-up,1,P,"Scored after day 106, up to 2 points, from the mended sheet."
 100,101,s04-X100,Warm-up,1,J K L,"Checked in class. A right answer is read aloud, and students mend their own. Students who made a named mistake draw a circle. The ticket goes into the folder."
 100,101,s04-X100 circles,On your own,5,J K L,"They find rows A and B, where only the first mass changed, and say what the pull did."
 100,101,"cards, absent on day 100",Warm-up,0,,"The student mends the check sheet of day 99 first, and then gets the four runs and reads the top half of the day 100 card in place of the magnet question. The half on paths waits until the exit ticket is collected."
 101,102,s04-X101,Warm-up,1,J L,"Checked in class. A right answer is read aloud, and students mend their own. The ticket goes into the folder."
 101,102,s04-X101 circles,Partners,4,J L,"They draw the next step of the Moon with no pull, and then with one, and fill in the table."
 101,102,"cards, absent on day 101",On your own,0,N,"While the class makes the storyboard, the student mends the check sheet, does tasks 4 and 5 of the day 101 page and reads side 2. The day 101 card takes the place of the exit ticket."
-102,104,s04-X102,Warm-up,0,L M N,"Checked in class. A right answer is read aloud, and students mend their own. The circles help to choose the groups of day 104."
 101,104,"make-up work, absent on day 101",Warm-up,0,,"In another room from the bell: the storyboard, 17 minutes, and then item 3 of the assessment, 10. Back for the exit ticket. The storyboard is scored after day 105, and item 3 after day 109."
+102,104,s04-X102,Warm-up,0,L M N,"Checked in class. A right answer is read aloud, and students mend their own. The circles help to choose the groups of day 104."
 102,104,"make-up work, absent on day 102",Warm-up,0,,"In another room from the bell: the storyboard, 17 minutes; the day 102 card, 6; the car door question, 2. Back for the exit ticket. Item 3 of the assessment takes the first ten minutes of day 105, and a repair card goes home after it."
+102,110,s04-P1,Warm-up,3,,"Scored after day 105, up to 6 points."
 103,104,"s04-T1 to s04-T4, one letter",Warm-up,3,,One letter and one item number at the top of sheet 2. No score and no right answer is given.
 103,104,"the whole assessment, absent on day 103",Warm-up,0,,In another room from the bell. The readiness page follows in the first ten minutes of day 105.
-102,110,s04-P1,Warm-up,3,,"Scored after day 105, up to 6 points."
-99,110,s04-P2 score,Warm-up,1,P,"Scored after day 106, up to 2 points, from the mended sheet."
 103,110,s04-T2 and s04-T3 scores,Warm-up,3,J K L M N,"Sheet 2, with right answers. Item 4 is scored after days 107 and 108, and item 3 after day 109."
-103,111,s04-T1 and s04-T4 scores,Warm-up,3,D I O P Q,"Sheet 1, with right answers. Item 1 is scored after day 106, and item 2 after day 110."
-104,106,"s05-R1, s05-R2",Groups,0,,Read after class on day 104. A tick in the box named inherited or water means that the idea is right. The empty boxes choose the groups.
 103,110,s04-P103-1,Warm-up,0,,"The question about space, at the end of sheet 2. Not scored. It goes back with sheet 2."
+103,111,s04-T1 and s04-T4 scores,Warm-up,3,D I O P Q,"Sheet 1, with right answers. Item 1 is scored after day 106, and item 2 after day 110."
+104,106,s04-X104 s04-P104-5,Groups,0,,"On side 1 of the readiness page. Right answers are shown on day 104, and students mend their own. Not marked."
+104,106,"s05-R1, s05-R2",Groups,0,,Read after class on day 104. A tick in the box named inherited or water means that the idea is right. The empty boxes choose the groups.
+105,106,s05-X105,Warm-up,0,A K,"Checked in class. The teacher shows a right drawing, and students mend their own. Students with only inside causes, or only outside causes, draw a circle. The ticket goes into the folder."
+105,106,s05-X105 circles,On your own,5,A K,They mark one inside cause and one outside cause. A student who came late goes first.
+105,106,"cards, absent on day 105",Warm-up,0,,"An adult reads the rule on people first. The student looks at the three drawings, and makes the first model in On your own in place of the two explanations. The exit case is read with its answer."
+105,106,s05-P105-1 s05-P105-2 s05-P105-3 s05-P105-4 s05-P105-5 s05-P105-6,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
+106,107,s05-X106,Warm-up,2,A,"Checked in class. A right answer is read aloud, and students mend their own. They read it once more, and it goes into the folder."
+106,107,s05-X106 circles,On your own,5,A,They sort the leaf edge and the holes of the tava family: one inherited trait and one effect of the place.
+106,107,"cards, absent on day 106",On your own,0,,"The two rounds go home on the page, with answers. The student writes one explanation before the two boxes. A student with an empty readiness box joins the small group."
+106,107,s05-P106-1 s05-P106-2 s05-P106-3 s05-P106-4 s05-P106-5 s05-P106-6 s05-P106-7 s05-P106-8 s05-P106-9,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
+107,108,s05-X107,Warm-up,2,,"Checked in class. A right answer is read aloud, and students mend their own. The ticket goes into the folder."
+107,108,s05-X107 circles,On your own,5,,"Students who wrote that quail B has more cells, or whose question no evidence could answer."
+107,108,"cards, absent on day 107",Partners,2,,A partner shows the cell sheet. The student writes one question for the board.
+107,108,s05-P107-1 s05-P107-2 s05-P107-3 s05-P107-4 s05-P107-5 s05-P107-6,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
+108,109,s05-X108,Warm-up,2,A,"Checked in class. A right answer is read aloud, and students mend their own. The ticket goes into the folder."
+108,109,s05-X108 circles,On your own,5,A,They draw the arrow from food to growth on the goat record.
+108,109,"cards, absent on day 108",Warm-up,0,,"The student reads the muscle table, and copies the two predictions in Launch. The exit case is read with its answer in On your own or at home."
+108,109,s05-P108-1 s05-P108-2 s05-P108-3 s05-P108-4 s05-P108-5 s05-P108-6 s05-P108-7,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
+109,110,s05-X109,Warm-up,0,K,"Checked in class. It lies inside the set of unit 4 papers, and goes into the folder with them."
+109,110,s05-X109 circles,On your own,5,K,"They read the lamb record again: same field, same milk, and still a gap. Then they add the arrow."
+109,110,"cards, absent on day 109",Share,0,,"The student reads the finished goat table. If the model has no arrows for food and exercise, the teacher helps to add them in On your own. The exit case is read with its answer."
+109,110,s05-P109-1 s05-P109-2 s05-P109-3 s05-P109-4 s05-P109-5 s05-P109-6 s05-P109-7 s05-P109-8,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
+110,111,s05-X110,Warm-up,0,A K,"Checked in class. A right answer is read aloud, and students mend their own. The ticket goes into the folder."
+110,111,s05-X110 circles,On your own,5,A K,"Students who chose different food for each family, or who named only food and exercise, or only the family."
+110,111,"cards, absent on day 110",On your own,0,,"The student reads the birth record, and adds it to the model. The unit 4 papers are handed back at the desk. The exit case is read with its answer."
+110,111,s05-P110-1 s05-P110-2 s05-P110-3 s05-P110-4 s05-P110-5 s05-P110-6,Warm-up,0,,Practice checked during class. Work stays in the unit folder for the next opening. No separate repair beyond the exit group.
+111,112,s05-X111,Warm-up,0,F,Private return. Check one link overnight. Use the next repair group.
+112,113,s05-X112,Warm-up,0,C,Private return. Check one link overnight. Use the next repair group.
+113,114,s05-X113,Warm-up,0,E,Private return. Check one link overnight. Use the next repair group.
+114,115,s05-X114,Warm-up,0,C,Private return. Check one link overnight. Use the next repair group.
+115,116,s05-X115,Warm-up,0,B,Private return. Check one link overnight. Use the next repair group.
+116,117,s05-X116,Warm-up,0,C,Private return. Check one link overnight. Use the next repair group.
+117,118,s05-X117,Warm-up,0,F,Private return. Check one link overnight. Use the next repair group.
+118,119,s05-T118,Warm-up,0,F,Check the prediction immediately after sampling. Return the written comparison privately with the next opening’s exit slips.
+118,119,s05-X118,Warm-up,0,F,Private return. Check one link overnight. Use the next repair group.
+119,120,s05-T119,Warm-up,0,F,Check the prediction immediately after sampling. Return the written comparison privately with the next opening’s exit slips.
+119,120,s05-X119,Warm-up,0,F J,Private return. Check one link overnight. Use the next repair group.
+120,121,absent on day 120,Check,0,,Supervise 30 minutes before the check. Give written comments before revision.
+120,122,s05-X120,Warm-up,0,F,Private return. Correct in another color in class. File privately.
+120,123,s05-P1 written feedback,Warm-up,5,,Read and flag one place. Return without changing it.
+120,129,s05-P1 revision,On your own,10,,Written comment after day 120. Date the revision. Collect once.
+120,129,s05-P2 revision,On your own,10,,Written comment after day 124. Date the revision. Collect once.
+120,129,s05-P3 revision,Exit ticket,5,,Written comment after day 125. Date the revision. Collect once.
+121,122,s05-M1 s05-M2 s05-M3 private tag,Warm-up,5,B C D E F,Begin repair. Finish in the first five minutes of Launch.
+121,122,absent on day 121,Warm-up,0,,Supervise 50 minutes separately before repair. Give 25 minutes for the paper route before day 123.
+121,124,s05-M1 score,Warm-up,2,,Score only. Keep answers private until revisions are in.
+121,128,s05-M2 score,Warm-up,2,,Score only. Keep answers private until revisions are in.
+121,129,s05-M3 score,Warm-up,2,,Score only. Keep answers private until revisions are in.
+122,123,s05-X122,Warm-up,0,L,Private return. Correct in another color in class. File privately.
+123,124,s05-X123,Warm-up,0,L,Private return. Correct in another color in class. File privately.
+124,125,s05-X124,Warm-up,0,M,Private return. Correct in another color in class. File privately.
+125,126,s05-X125,Warm-up,0,G,Private return. Correct in another color in class. File privately.
+126,127,s05-X126,Warm-up,0,G,Private return. Correct in another color in class. File privately.
+127,128,s05-X127,Warm-up,0,G,Private return. Correct in another color in class. File privately.
+128,129,s05-X128,Warm-up,0,K A,Private return. Correct in another color in class. File privately.
+129,130,s05-P1 s05-P2 s05-P3 evidence lines,Check,15,,"Five each, different ink, no score or edits."
+129,130,absent on day 129,Check,0,,Finish the commented revisions in 25 supervised minutes before assessment.
+129,131,s05-X129,Groups,0,H,Private return. Correct in another color in class. File privately.
+129,132,s05-P1 scores,Warm-up,2,,Return privately. Withhold answers from anyone still owing work.
+129,134,s05-P2 s05-P3 scores,Warm-up,2,,Return privately. Withhold answers from anyone still owing work.
+130,131,s05-P4 s05-P5 and revision priority tag,Groups,0,A B C D E F G H I J K,Take private route before group work.
+130,131,absent on day 130,Groups,0,,"Allow 50 minutes separately, then another 40 and 10 for response and readiness before day 133."
+130,135,s05-P4 scores,Warm-up,2,,Return privately. Withhold answers from anyone still owing work.
+130,138,s05-P5 scores,Warm-up,2,,Return privately. Withhold answers from anyone still owing work.
+131,132,s05-P131-1,Warm-up,0,G,Mend and file the assigned card in class before readiness. Return a private note on the inspected link with the P1 score. No new recheck.
+131,132,s05-P131-2,Warm-up,0,C,Mend and file the assigned card in class before readiness. Return a private note on the inspected link with the P1 score. No new recheck.
+131,132,s05-P131-3,Warm-up,0,F,Mend and file the assigned card in class before readiness. Return a private note on the inspected link with the P1 score. No new recheck.
+131,132,s05-P131-4,Warm-up,0,J,Mend and file the assigned card in class before readiness. Return a private note on the inspected link with the P1 score. No new recheck.
+131,133,s06-R1 s06-R2 s06-R3 s06-R4 s06-R5,Groups,0,,"Tick prerequisites privately, separating time scale from order."
+111,112,s05-P111-1 s05-P111-2 s05-P111-3 s05-P111-4 s05-P111-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+112,113,s05-P112-1 s05-P112-2 s05-P112-3 s05-P112-4 s05-P112-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+113,114,s05-P113-1 s05-P113-2 s05-P113-3 s05-P113-4 s05-P113-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+114,115,s05-P114-1 s05-P114-2 s05-P114-3 s05-P114-4 s05-P114-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+115,116,s05-P115-1 s05-P115-2 s05-P115-3 s05-P115-4 s05-P115-5 s05-P115-6 s05-P115-7 s05-P115-8,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+116,117,s05-P116-1 s05-P116-2 s05-P116-3 s05-P116-4 s05-P116-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+117,118,s05-P117-1 s05-P117-2 s05-P117-3 s05-P117-4 s05-P117-5 s05-P117-6,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+118,119,s05-P118-1 s05-P118-2 s05-P118-3 s05-P118-4 s05-P118-5 s05-P118-6,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+119,120,s05-P119-1 s05-P119-2 s05-P119-3 s05-P119-4 s05-P119-5 s05-P119-6,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+120,122,s05-P120-1 s05-P120-2 s05-P120-3,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+123,124,s05-P123-1 s05-P123-2 s05-P123-3 s05-P123-4,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+124,125,s05-P124-1 s05-P124-2 s05-P124-3 s05-P124-4,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+125,126,s05-P125-1 s05-P125-2 s05-P125-3 s05-P125-4 s05-P125-5,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+126,127,s05-P126-1 s05-P126-2 s05-P126-3 s05-P126-4,Warm-up,0,,Students check practice in class. It stays in the folder. No separate return.
+127,128,s05-P127-1 s05-P127-2 s05-P127-3 s05-P127-4 s05-P127-5,Warm-up,0,,Checked in class and filed by the student. No separate return.
+128,129,s05-P128-1 s05-P128-2 s05-P128-3 s05-P128-4,Warm-up,0,,Checked in class and filed by the student. No separate return.
+129,130,s05-P129-1 s05-P129-2 s05-P129-3 s05-P129-4,Check,0,,Checked in class and filed by the student. No separate return.
+131,132,s05-P131-5 s05-P131-6 s05-P131-7 s05-P131-8 s05-P131-9,Warm-up,0,,Checked in class and filed by the student. No separate return.
