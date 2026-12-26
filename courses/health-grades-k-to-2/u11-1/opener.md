@@ -19,10 +19,10 @@ Say “We made up these stories for practice. You can watch or pass. You can tal
 
 Point to the portraits. A family is a group of people who belong together. A caregiver looks after a child. Different means not all alike. Respect means treating each person as someone who matters. Welcome shows you're glad someone came. Include means letting someone take part.
 
-Model notice, choose, explain with the welcome step card. Offer “I see ___.” “I could say ___.” “That helps because ___.” Trade host and listener roles. With one child, take the other role. Put the story, frames, scraps and steps away before solo work.
+Model notice, choose, explain with the welcome step card. Offer “I see ___.” “I could say ___.” “That helps because ___.” Trade host and listener roles. With one child, take the other role. Put the story, scraps and steps away before solo work.
 
 ## Private work
 
-Read or sign every line. Enlarge or trace raised outlines. Accept sketches, gaze, pointing, familiar symbols and any language. Record dictated words exactly. Keep the next prompt covered. Allow 45 seconds per dictated response plus access time in a separate supervised period. Withhold feedback until all answers are secure. Repeat the six-minute repair for later responders.
+Read or sign every line. Enlarge or trace raised outlines. Accept sketches, gaze, pointing, familiar symbols and any language. Record dictated words exactly. Keep the next prompt covered. Allow 45 seconds per dictated response plus access time in a separate supervised period. Secure all library answers before returning slips privately at morning folder time before day 54. Withhold assessment feedback and the six-minute repair until all assessment answers are secure.
 
 Keep aisles clear. Pass papers at seats. Without copies, draw one panel at a time on the board and use folded scraps. Erase between scenes.

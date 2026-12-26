@@ -52,7 +52,9 @@ Require a judgment, evidence attributed to both sources, reasoning that distingu
 
 ## Day 49
 
-**Repair.** A bell maker could test the bell in the shop. Model only the missed check with the jetty. Trace origin to the harbor board in year 18. For authority, separate control of repairs from knowledge of every landing. For structure, underline the sweeping promise in a public notice. For context, link the promise to competition for crews. For support, the pilot records one landing. For timelines, draw equal year marks and run a ruler through both lanes from 17 to 21.
+**Repair.** A bell maker could test the bell in the shop. Model only the missed check, and model it on the bell notice. The origin is the maker’s own sale notice. The maker has authority on how the bell rings nearby, not far away. The structure is a promise with no test described. In context, the maker wants a sale. For support, seek a distant listener’s note.
+
+Students then use the same check on the jetty. Do not say these first. Origin leads to the harbor board in year 18. For authority, separate control of repairs from knowledge of every landing. For structure, look for the sweeping promise in a public notice. For context, link the promise to competition for crews. For support, the pilot records one landing. For timelines, draw equal year marks and run a ruler through both lanes from 17 to 21.
 
 **Independent work.** The owner benefits from sales. One payment cannot establish lasting color. Look for any assigned check tied to a detail and its consequence. The dye house and rope yard share years 28 through 32. A buyer’s record after repeated washing could test the promise. Look for a reason in the revision.
 

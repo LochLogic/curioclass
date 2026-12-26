@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1
 credit: ours
-teacher_note: Duplicate before use. Top pair for goal and effect, next for helper and role, then actions from left to right and last the check time.
+teacher_note: Day 49 draft only, not scored. Top pair for goal and effect, next for helper and role, then actions from left to right and last the check time.
 ---
 
 # My plan
