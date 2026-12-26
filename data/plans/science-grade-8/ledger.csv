@@ -607,48 +607,48 @@ science-grade-8,u05-1,110,case,"birth record of the cattle: 35.7, 37.0 and 40.1 
 science-grade-8,u05-1,110,case,"lamb pedigree: families P and Q in one field, with the same milk",invented for practice; circles are females and squares are males,written,
 science-grade-8,u05-1,110,model,"growth model with food, exercise and something passed on from the parents, each with its evidence","review of science-grade-8 u05-1 day 105, revised; goes to day 111",written,
 science-grade-8,u05-1,110,case,X110 exit: two rabbit families in one room,"exit only, never in practice; invented for practice",written,
-science-grade-8,u05-2,,term,"trait: a feature of a living thing, such as muscle size or coat color",review of science-grade-8 u05-1 day 105,planned,no
-science-grade-8,u05-2,,term,inherited: passed on from parents to their young,review of science-grade-8 u05-1 day 106,planned,no
-science-grade-8,u05-2,,term,"pedigree: a drawing with one circle for each plant or animal, and lines from two parents to their young",review of science-grade-8 u05-1 day 106,planned,no
-science-grade-8,u05-2,,term,offspring: the young,review of science-grade-3 u03-2 day 43,planned,no
-science-grade-8,u05-2,,term,"muscle cell: a long, thin cell",review of science-grade-8 u05-1 day 107,planned,no
-science-grade-8,u05-2,,term,cell: the smallest unit counted as alive,review of science-grade-6 u06-2 day 143,planned,no
-science-grade-8,u05-2,,term,cell wall: supports and shapes a plant cell,review of science-grade-6 u06-4 day 153,planned,no
-science-grade-8,u05-2,,term,cell membrane: controls what enters and leaves the cell,review of science-grade-6 u06-4 day 153,planned,no
-science-grade-8,u05-2,,term,chloroplast: the part of a plant cell where food is made,review of science-grade-7 u04-2 day 77,planned,no
-science-grade-8,u05-2,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,planned,no
-science-grade-8,u05-2,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,planned,no
-science-grade-8,u05-2,,term,mitochondria: where respiration that uses oxygen happens,review of science-grade-7 u03-4 day 62,planned,no
-science-grade-8,u05-2,,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u04-3 day 85,planned,
-science-grade-8,u05-2,,model,linked-unit molecule model for protein,review of science-grade-7 u03-1 day 43,planned,
-science-grade-8,u05-2,,term,conservation of atoms: count every kind separately,review of science-grade-7 u01-4 day 20,planned,no
-science-grade-8,u05-2,,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,planned,
-science-grade-8,u05-2,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
-science-grade-8,u05-2,,term,receptor: a part of the body that responds to one kind of input,review of science-grade-8 u02-4 day 42,planned,no
-science-grade-8,u05-2,,term,newton: the unit of force,review of science-grade-8 u01-2 day 8,planned,no
-science-grade-8,u05-2,,term,"scale for space: one centimeter for 10,000,000 kilometers",review of science-grade-8 u04-5 day 98,planned,no
-science-grade-8,u05-2,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,planned,
-science-grade-8,u05-2,,routine,"question board: each question can be answered by looking, counting or measuring",review of science-grade-8 u05-1 day 107,planned,
-science-grade-8,u05-2,,routine,"four questions for a comparison: what is compared, what is the same, what do the numbers show, what can this record not tell us",review of science-grade-8 u05-1 day 108,planned,
-science-grade-8,u05-2,,case,"lamb pedigree: families P and Q in one field, with the same milk",review of science-grade-8 u05-1 day 110,planned,
-science-grade-8,u05-2,,case,"three outlines of cattle, Groups 1, 2 and 3",review of science-grade-8 u05-1 day 105,planned,
-science-grade-8,u05-2,,model,"growth model with food, exercise and something passed on from the parents, each with its evidence",review of science-grade-8 u05-1 day 110,planned,
-science-grade-8,u05-2,,term,chromosome: a structure containing DNA that carries many genes,day 111,planned,yes
-science-grade-8,u05-2,,term,DNA: material that carries genetic information,day 111,planned,yes
-science-grade-8,u05-2,,term,"gene: a stretch of DNA, here with instructions for a protein",day 111,planned,yes
-science-grade-8,u05-2,,term,nucleus: the cell part containing the chromosomes in our models,day 112,planned,yes
-science-grade-8,u05-2,,term,organelle: a working part inside a cell,day 113,planned,yes
-science-grade-8,u05-2,,term,protein: a molecule that can do a job in a cell,day 113,planned,yes
-science-grade-8,u05-2,,term,mutation: a change in genetic material,day 115,planned,yes
-science-grade-8,u05-2,,term,"beneficial, harmful and neutral: helps, hurts or has no measured effect here",day 115,planned,yes
-science-grade-8,u05-2,,case,two cattle pedigrees overlaid on the three study groups by number of changed copies,day 111,planned,
-science-grade-8,u05-2,,model,"one pair with a matching gene site, one chromosome from each parent",day 111,planned,
-science-grade-8,u05-2,,model,whole animal and green leaf cells with part functions and exchange arrows,day 112,planned,
-science-grade-8,u05-2,,material,animal and leaf mats with eight movable part cards,day 112,planned,
-science-grade-8,u05-2,,investigation,trace food use and selective exchange on both cell mats,day 113,planned,
-science-grade-8,u05-2,,model,protein model with distinct arrows for instructions and matter,day 114,planned,
-science-grade-8,u05-2,,model,particle-model: tally the same labeled atoms in two arrangements,day 114,planned,
-science-grade-8,u05-2,,case,"muscle limit and hard births, contrasted with a flower protein retaining water",day 115,planned,
+science-grade-8,u05-2,111,term,"trait: a feature of a living thing, such as muscle size or coat color",review of science-grade-8 u05-1 day 105,written,no
+science-grade-8,u05-2,111,term,inherited: passed on from parents to their young,review of science-grade-8 u05-1 day 106,written,no
+science-grade-8,u05-2,111,term,"pedigree: a drawing with one circle for each plant or animal, and lines from two parents to their young",review of science-grade-8 u05-1 day 106,written,no
+science-grade-8,u05-2,111,term,offspring: the young,review of science-grade-3 u03-2 day 43,written,no
+science-grade-8,u05-2,113,term,"muscle cell: a long, thin cell",review of science-grade-8 u05-1 day 107,written,no
+science-grade-8,u05-2,112,term,cell: the smallest unit counted as alive,review of science-grade-6 u06-2 day 143,written,no
+science-grade-8,u05-2,112,term,cell wall: supports and shapes a plant cell,review of science-grade-6 u06-4 day 153,written,no
+science-grade-8,u05-2,112,term,cell membrane: controls what enters and leaves the cell,review of science-grade-6 u06-4 day 153,written,no
+science-grade-8,u05-2,112,term,chloroplast: the part of a plant cell where food is made,review of science-grade-7 u04-2 day 77,written,no
+science-grade-8,u05-2,112,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,written,no
+science-grade-8,u05-2,112,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,written,no
+science-grade-8,u05-2,112,term,mitochondria: where respiration that uses oxygen happens,review of science-grade-7 u03-4 day 62,written,no
+science-grade-8,u05-2,113,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u04-3 day 85,written,
+science-grade-8,u05-2,113,model,linked-unit molecule model for protein,review of science-grade-7 u03-1 day 43,written,
+science-grade-8,u05-2,114,term,conservation of atoms: count every kind separately,review of science-grade-7 u01-4 day 20,written,no
+science-grade-8,u05-2,111,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,written,
+science-grade-8,u05-2,112,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,written,no
+science-grade-8,u05-2,113,term,receptor: a part of the body that responds to one kind of input,review of science-grade-8 u02-4 day 42,written,no
+science-grade-8,u05-2,114,term,newton: the unit of force,review of science-grade-8 u01-2 day 8,written,no
+science-grade-8,u05-2,115,term,"scale for space: one centimeter for 10,000,000 kilometers",review of science-grade-8 u04-5 day 98,written,no
+science-grade-8,u05-2,116,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53,written,
+science-grade-8,u05-2,111,routine,"question board: each question can be answered by looking, counting or measuring",review of science-grade-8 u05-1 day 107,written,
+science-grade-8,u05-2,114,routine,"four questions for a comparison: what is compared, what is the same, what do the numbers show, what can this record not tell us",review of science-grade-8 u05-1 day 108,written,
+science-grade-8,u05-2,111,case,"lamb pedigree: families P and Q in one field, with the same milk",review of science-grade-8 u05-1 day 110,written,
+science-grade-8,u05-2,115,case,"three outlines of cattle, Groups 1, 2 and 3",review of science-grade-8 u05-1 day 105,written,
+science-grade-8,u05-2,111,model,"growth model with food, exercise and something passed on from the parents, each with its evidence",review of science-grade-8 u05-1 day 110,written,
+science-grade-8,u05-2,111,term,chromosome: a structure containing DNA that carries many genes,day 111,written,yes
+science-grade-8,u05-2,111,term,DNA: material that carries genetic information,day 111,written,yes
+science-grade-8,u05-2,111,term,"gene: a stretch of DNA, here with instructions for a protein",day 111,written,yes
+science-grade-8,u05-2,112,term,nucleus: the cell part containing the chromosomes in our models,day 112,written,yes
+science-grade-8,u05-2,113,term,organelle: a working part inside a cell,day 113,written,yes
+science-grade-8,u05-2,113,term,protein: a molecule that can do a job in a cell,day 113,written,yes
+science-grade-8,u05-2,115,term,mutation: a change in genetic material,day 115,written,yes
+science-grade-8,u05-2,115,term,"beneficial, harmful and neutral: helps, hurts or has no measured effect here",day 115,written,yes
+science-grade-8,u05-2,111,case,two cattle pedigrees overlaid on the three study groups by number of changed copies,day 111,written,
+science-grade-8,u05-2,111,model,"one pair with a matching gene site, one chromosome from each parent",day 111,written,
+science-grade-8,u05-2,112,model,whole animal and green leaf cells with part functions and exchange arrows,day 112,written,
+science-grade-8,u05-2,112,material,animal and leaf mats with eight movable part cards,day 112,written,
+science-grade-8,u05-2,113,investigation,trace food use and selective exchange on both cell mats,day 113,written,
+science-grade-8,u05-2,114,model,protein model with distinct arrows for instructions and matter,day 114,written,
+science-grade-8,u05-2,114,model,particle-model: tally the same labeled atoms in two arrangements,day 114,written,
+science-grade-8,u05-2,115,case,"muscle limit and hard births, contrasted with a flower protein retaining water",day 115,written,
 science-grade-8,u05-2,,case,"X111 to X116: tuft pedigree, glider tissues, dark leaf oval, rock grip, night hunter, fish or pond leaf","exit only, invented for practice",planned,
 science-grade-8,u05-2,,case,M1 and M2: bite forces and a light-use treatment with separate food supplies,"day 121 only, invented for practice",planned,
 science-grade-8,u05-3,,term,frequency: the number of whole vibrations in one second,review of science-grade-8 u02-2 day 34,planned,no
@@ -925,3 +925,35 @@ science-grade-8,u06-6,,routine,link the dated original and identify its evidence
 science-grade-8,u06-6,,case,"repair panels: lifting pads, cold coats, embryo bends, shifted totals, food placement, pollen and survivors","day 158, invented contrasts",planned,
 science-grade-8,u06-6,,case,"independent applications: two cliffs with fans, cheek pouches, collar rings, purple flower counts and sheltered eggs","day 158, invented, assign one",planned,
 science-grade-8,u06-6,,case,two different footprints without a known relationship,"day 158, invented look back",planned,
+science-grade-8,u05-2,111,case,split tile and a claim about the floor,invented for practice,written,
+science-grade-8,u05-2,111,notation,"bar labels track parent and chromosome, plus marks a changed copy",two distinct marks,written,
+science-grade-8,u05-2,111,skill,infer one chromosome from each parent from complete cattle families,one representative pair,written,
+science-grade-8,u05-2,111,case,birth record of the cattle,review of science-grade-8 u05-1 day 110,written,
+science-grade-8,u05-2,111,case,goats in three pens,review of science-grade-8 u05-1 day 109,written,
+science-grade-8,u05-2,111,case,tufted young with fork and possible partner tags,"exit only, invented for practice",written,
+science-grade-8,u05-2,112,case,ringing bell with sound leaving a boundary,invented for practice,written,
+science-grade-8,u05-2,112,model,one inherited pair inside a nucleus in a body cell,one representative pair,written,
+science-grade-8,u05-2,112,skill,explain how copying chromosomes preserves information as body cells divide,ordinary body cell model,written,
+science-grade-8,u05-2,112,case,glider wing and foot enlargements,"exit only, invented for practice",written,
+science-grade-8,u05-2,113,case,fox paw pressing soft ground,invented for practice,written,
+science-grade-8,u05-2,113,case,test particle stops after passing a leaf cell wall,invented for practice,written,
+science-grade-8,u05-2,113,model,structure and function of cell parts,review of science-grade-6 u06-2 day 144,written,
+science-grade-8,u05-2,113,notation,separate information and matter arrows on a muscle cell,label arrows by job,written,
+science-grade-8,u05-2,113,skill,use a stopping point and bending evidence to revise cell part functions,compare plant and animal,written,
+science-grade-8,u05-2,113,case,green leaf oval working when light stops,"exit only, invented for practice",written,
+science-grade-8,u05-2,114,case,spring pull reading in tenths of a newton,invented for practice,written,
+science-grade-8,u05-2,114,term,myostatin: a protein that normally limits muscle growth,"mechanism strip, teacher reference",written,no
+science-grade-8,u05-2,114,text,myostatin function and the later loin area table,separate the later averages from live scans,written,
+science-grade-8,u05-2,114,investigation,rearrange six selected atom labels and compare counts by kind,conservation only,written,
+science-grade-8,u05-2,114,skill,weigh cattle copy and area evidence separately from mechanism evidence,one protein function,written,
+science-grade-8,u05-2,114,case,burrower foot protein on smooth rock,"exit only, invented for practice",written,
+science-grade-8,u05-2,115,case,three centimeters on the space scale,invented for practice,written,
+science-grade-8,u05-2,115,skill,separate a possible gain from measured birth difficulty and a neutral test result,judge by outcome and setting,written,
+science-grade-8,u05-2,115,model,chromosome enlargement beside cattle outlines,scale does not predict body width,written,
+science-grade-8,u05-2,115,case,night hunter ear protein and steady catch,"exit only, invented for practice",written,
+science-grade-8,u05-2,116,case,magnet moving a clip across a gap through cloth,invented for practice,written,
+science-grade-8,u05-2,116,case,leaf protein helping sugar cross the membrane,invented for practice,written,
+science-grade-8,u05-2,116,model,two cell systems linked to inherited instructions and different protein jobs,cattle growth limit and leaf exchange,written,
+science-grade-8,u05-2,116,skill,revise a cattle arrow with measured evidence and a limit on causal inference,keep food and exercise,written,
+science-grade-8,u05-2,116,term,siblings: offspring with a parent in common,both parents shared in the cases here,written,no
+science-grade-8,u05-2,116,case,movement in a fish or food production in a green pond plant,"exit only, invented for practice",written,

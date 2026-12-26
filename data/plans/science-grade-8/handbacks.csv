@@ -331,3 +331,9 @@ from_day,to_day,what,where,minutes,error,note
 131,132,s05-P131-3,Warm-up,0,F,Mend and file the assigned card in class before readiness. Return a private note on the inspected link with the P1 score. No new recheck.
 131,132,s05-P131-4,Warm-up,0,J,Mend and file the assigned card in class before readiness. Return a private note on the inspected link with the P1 score. No new recheck.
 131,133,s06-R1 s06-R2 s06-R3 s06-R4 s06-R5,Groups,0,,"Tick prerequisites privately, separating time scale from order."
+111,112,s05-P111-1 s05-P111-2 s05-P111-3 s05-P111-4 s05-P111-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+112,113,s05-P112-1 s05-P112-2 s05-P112-3 s05-P112-4 s05-P112-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+113,114,s05-P113-1 s05-P113-2 s05-P113-3 s05-P113-4 s05-P113-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+114,115,s05-P114-1 s05-P114-2 s05-P114-3 s05-P114-4 s05-P114-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+115,116,s05-P115-1 s05-P115-2 s05-P115-3 s05-P115-4 s05-P115-5 s05-P115-6,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.
+116,117,s05-P116-1 s05-P116-2 s05-P116-3 s05-P116-4 s05-P116-5,Warm-up,0,,Students check practice during class and keep it in their folders. No separate return.

@@ -1211,3 +1211,34 @@ s05-P131-1,Different sizes prove different genes.,,,G,Match this misconception o
 s05-P131-2,The gene becomes shell.,,,C,Match this misconception only. Charge a slip once.
 s05-P131-3,The next litter must balance this one.,,,F,Match this misconception only. Charge a slip once.
 s05-P131-4,A famous name proves it.,,,J,Match this misconception only. Charge a slip once.
+s05-P111-1,Both are observations.,,,x,Check for the split as observed.
+s05-P111-2,Group 1 has one because it comes first.,,,x,Check for the middle group.
+s05-P111-3,Both plus bars must come from one parent.,,,x,Check for both origins for each calf.
+s05-P111-4,Only the parent with a plus contributed.,,,x,Check for one changed copy then two.
+s05-P111-5,The pair alone settles size.,,,A,Check for a dated pair on the inherited arrow.
+s05-P112-1,The energy stays inside the bell.,,,x,Check for outward sound energy across the boundary.
+s05-P112-2,Plants make food but never use it.,,,E,Check for making food with light.
+s05-P112-3,The cell needs only one parent’s bar.,,,x,Check for both parental labels.
+s05-P112-4,Only the animal needs mitochondria.,,,E,Check for three shared parts.
+s05-P112-5,Food enters through the nucleus.,,,x,Check for a source and use of food.
+s05-P113-1,Light enters the paw.,,,x,Check for pressure or contact.
+s05-P113-2,Chloroplasts do both jobs alone.,,,E,Check for chloroplasts make food.
+s05-P113-3,The wall controls all entry.,,,D,Check for membrane.
+s05-P113-4,The wall selects what enters because it is stiff.,,,D,Check for three shared jobs.
+s05-P113-5,The gene turns into muscle.,,,C,Check for stored gene instructions.
+s05-P114-1,6.5 grams.,,,x,Check for newtons.
+s05-P114-2,Less limiting means less growth.,,,x,Check for more growth possible.
+s05-P114-3,The sizes alone prove how the protein works.,,,x,Check for ordered copy counts.
+s05-P114-4,Only the total of six has to stay the same.,,,x,Check for each kind counted twice.
+s05-P114-5,The gene turns into a bigger muscle.,,,C,Check for a link and supporting evidence.
+s05-P115-1,Three million kilometers.,,,x,Check for 30 million kilometers.
+s05-P115-2,The change must hurt everyone.,,,B,Check for grower and possible gain.
+s05-P115-3,The change harms the flower in every setting.,,,B,Check for unchanged water holding.
+s05-P115-4,The gene turns into extra meat.,,,C,Check for gene and protein link.
+s05-P115-5,Cold must make the changed protein fail.,,,x,The student predicts failure outside the test conditions without evidence.
+s05-P115-6,The biggest muscles settle every decision.,,,x,Check for a measurable comparison.
+s05-P116-1,The magnet had to touch the clip.,,,x,Check for gap rules out direct touch.
+s05-P116-2,The nucleus is where all food enters.,,,x,Check for nuclear storage of inherited instructions.
+s05-P116-3,The leaf wall chooses what enters.,,,D,Check for stored instructions in each system.
+s05-P116-4,The birth weights prove genes alone set final size.,,,A,Check for dated change with gene and protein.
+s05-P116-5,Only animal cells use food.,,,E,Check for mitochondria in both cells.
