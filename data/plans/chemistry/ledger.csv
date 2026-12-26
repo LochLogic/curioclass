@@ -1436,3 +1436,126 @@ chemistry,u09-4,,investigation,observed rates and delayed impacts under differen
 chemistry,u09-4,,text,global annual temperature record,Days 125 to 128. Keep reference labels and credits.,planned,
 chemistry,u09-4,,text,2100 sea-level scenarios and persistence evidence,Days 125 to 128. Keep reference labels and credits.,planned,
 chemistry,u09-4,,text,2050 global sea-level table extract,Day 129. Reserve numerical rows.,planned,
+chemistry,u10-1,,routine,question board,review of science-grade-7 u01-2 day 10. Post one question per person and revisit after each evidence set.,planned,
+chemistry,u10-1,,term,carbon stock and carbon flow: stored amount against yearly rate,review of science-grade-7 u06-4 day 146. Use carbon units on boxes and carbon units per year on arrows.,planned,no
+chemistry,u10-1,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u06-4 day 146. Trace opposing arrows.,planned,no
+chemistry,u10-1,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80. Separate oxygen from the carbon total.,planned,no
+chemistry,u10-1,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62. Track the return to air.,planned,no
+chemistry,u10-1,,term,fossil fuel: carbon from living things buried and pressed over millions of years,review of science-grade-7 u06-4 day 143. Keep fuel in rock storage.,planned,no
+chemistry,u10-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58. Rebuild a quantitative version.,planned,no
+chemistry,u10-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out",review of science-grade-7 u02-1 day 25. Close the full carbon account.,planned,no
+chemistry,u10-1,,term,weathering: breaking rock material down,review of science-grade-6 u04-5 day 113. Trace rock carbon.,planned,no
+chemistry,u10-1,,term,dissolution: the process of dissolving,review of science-grade-6 u04-5 day 113. Connect the rock to water.,planned,no
+chemistry,u10-1,,term,carbon cycle,review of biology u04-2. planned only. Supply each path anew.,planned,no
+chemistry,u10-1,,term,carbon reservoir,review of biology u04-2. planned only. Define a store by the carbon held at an instant.,planned,no
+chemistry,u10-1,,term,flux,review of biology u04-2. planned only. Supply a labeled annual arrow.,planned,no
+chemistry,u10-1,,term,net change,review of biology u04-2. planned only. Subtract departures from arrivals.,planned,no
+chemistry,u10-1,,term,parts per million,review of biology u04-2. planned only. Provide conversion assumptions if Geometry moves.,planned,no
+chemistry,u10-1,,model,matter-cycle,"review of biology u04-2. planned only. Build a new diagram with ocean, soil, life, air and rock.",planned,
+chemistry,u10-1,,skill,read the response to an altered input,review of biology unit 10 [simulation]. planned only. Supply the rule on day 131.,planned,
+chemistry,u10-1,,model,computational-model,review of chemistry u05-3. planned only. Reconstruct the boundary calculation on paper.,planned,
+chemistry,u10-1,,routine,test a changed input after recording a prediction,review of chemistry u05-3. planned only. Compare initial and revised totals.,planned,
+chemistry,u10-1,,model,radiation and storage sketch,review of chemistry u09-1. planned only. Supply the energy record for day 131.,planned,
+chemistry,u10-1,,skill,use a common basis for quantities,review of chemistry u07-1. planned only. Restore the units on day 132.,planned,
+chemistry,u10-1,,term,combustion,review of chemistry u01-2. planned only. Track the fuel atoms into gas.,planned,no
+chemistry,u10-1,,term,carbonate,review of chemistry u03-2. planned only. Supply the dissolving rock record.,planned,no
+chemistry,u10-1,,model,particle account across a reaction,review of chemistry u04-1. planned only. Reinstate conserved atoms.,planned,
+chemistry,u10-1,,routine,individual revision from a private question,review of chemistry u09-2. planned only. Return day 134 work on day 135.,planned,
+chemistry,u10-1,,term,gigatonne,Day 132. A billion metric tons. Label the substance.,planned,yes
+chemistry,u10-1,,term,ocean uptake,Day 131. Carbon entering ocean water. State when the amount is net.,planned,yes
+chemistry,u10-1,,term,residence time,Day 132 optional comparison. Typical time in a store.,planned,yes
+chemistry,u10-1,,term,organic burial,Day 132. Storage of organic matter under sediment that delays its return.,planned,yes
+chemistry,u10-1,,term,gross flow,Day 132. Transfer in one direction before subtracting the opposing flow.,planned,yes
+chemistry,u10-1,,term,human activity,Day 132. Identify human fuel use on a transfer arrow.,planned,no
+chemistry,u10-1,,notation,gigatonnes of carbon per year times years,Day 133. Multiply the signed net rate by the duration.,planned,
+chemistry,u10-1,,model,five-reservoir carbon ledger with rock and fuel combined,Days 134 and 135. Count every internal loss again as a gain.,planned,
+chemistry,u10-1,,model,separate oxygen release and delayed organic return,Day 135. Trace fast and slow paths without adding oxygen to carbon mass.,planned,
+chemistry,u10-1,,routine,pair each loss with a receiver and recheck the closed total,Days 134 and 135. Use a paper prediction before revealing the calculation.,planned,
+chemistry,u10-1,,investigation,compare historical air growth with human emissions and test the carbon account,Days 131 to 135. Use chapters 7 and 9 with original process records.,planned,
+chemistry,u10-1,,text,historical budget guide and original carbon process strips,Days 131 and 132. Keep carbon mass separate from carbon dioxide mass.,planned,
+chemistry,u10-1,,case,historical global emissions gap and shared ocean and land uptake,"Day 131. Compare the same period, never a fixed share of one tank.",planned,
+chemistry,u10-1,,case,doubling 13 then 17 and updating 20 with 7 in and 4 out,Day 131 invented retrieval.,planned,
+chemistry,u10-1,,case,sealed terrarium with a seedling and only a soil arrow,E131 only. Invented.,planned,
+chemistry,u10-1,,case,six stores with separate rock and fuel process strips,Day 132. Invented teaching rates.,planned,
+chemistry,u10-1,,case,"coastal stores of 600, 80, 200, 1000 and 40 with people burning fuel",E132 only. Invented.,planned,
+chemistry,u10-1,,case,40 with eight entering and five leaving over two years,Day 133 invented retrieval at constant annual rates.,planned,
+chemistry,u10-1,,case,soil stock of 60 with three in and five out annually over three years,E133 only. Invented.,planned,
+chemistry,u10-1,,case,"air 310, ocean 920, soil 240, rock 760 and life 110",Day 134 invented individual product. Return for day 135 revision.,planned,
+chemistry,u10-1,,case,reciprocal two-year exchange from 70 with second starting stock unknown,E134 only. Invented.,planned,
+chemistry,u10-1,,case,"completed split of eighteen fuel units among air, land and ocean",Day 135 invented contrast.,planned,
+chemistry,u10-1,,case,nine released with four observed in air and two missing uptake arrows,E135 only. Invented.,planned,
+chemistry,u10-2,,term,concentration,review of chemistry u06-1. planned only. Compare ion numbers in equal volumes.,planned,no
+chemistry,u10-2,,term,acidity,review of chemistry u06-1. planned only. Supply a scale and particle sketch.,planned,no
+chemistry,u10-2,,term,carbonate,review of chemistry u03-2. planned only. Name the ion available for shell building.,planned,no
+chemistry,u10-2,,notation,negative powers of ten,review of chemistry u04-2. planned only. Supply the strip for both readiness repairs.,planned,
+chemistry,u10-2,,routine,two separate exponent repairs,review of chemistry u09-4. planned only. Use the two day 130 records.,planned,
+chemistry,u10-2,,term,scenario,review of chemistry u09-4. planned only. State the conditions for the comparison.,planned,no
+chemistry,u10-2,,term,baseline,review of chemistry u09-4. planned only. Supply each reference period.,planned,no
+chemistry,u10-2,,term,projection: an expected outcome that still needs observations,review of science-grade-6 u04-1 day 96. Label the future panel.,planned,no
+chemistry,u10-2,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123. Separate assumptions from model spread.,planned,no
+chemistry,u10-2,,term,"population: how many of one kind in one area, not body size",review of science-grade-7 u05-1 day 97. Compare mass with counts.,planned,no
+chemistry,u10-2,,term,salinity: how salty water is,review of science-grade-6 u03-7 day 85. Connect land ice to freshening.,planned,no
+chemistry,u10-2,,term,circulation: movement around a returning path,review of science-grade-6 u03-7 day 84. Treat a circulation change as possible.,planned,no
+chemistry,u10-2,,term,decomposer: breaks down dead things and waste,review of science-grade-7 u04-1 day 70. Connect thaw to carbon release.,planned,no
+chemistry,u10-2,,term,biomass,review of biology u04-1. planned only. Give mass of organisms in the stated group.,planned,no
+chemistry,u10-2,,term,atmosphere,review of biology u04-2. planned only. Identify the air in the drawing.,planned,no
+chemistry,u10-2,,term,biosphere,review of biology u04-2. planned only. Locate living parts.,planned,no
+chemistry,u10-2,,term,geosphere,review of biology u04-2. planned only. Identify solid Earth and soil.,planned,no
+chemistry,u10-2,,term,hydrosphere,review of biology u04-2. planned only. Identify the water store.,planned,no
+chemistry,u10-2,,model,system-model,"review of chemistry u09-3. planned only. Supply linked air, land, water and ice evidence.",planned,
+chemistry,u10-2,,routine,read the label and dates before comparing output,review of chemistry u09-4. planned only. Rebuild the evidence table.,planned,
+chemistry,u10-2,,model,data-graph,review of chemistry u09-4. planned only. Label both axes and compare on common dates.,planned,
+chemistry,u10-2,,term,pH,Day 136. Use a supplied scale with tenfold concentration steps.,planned,yes
+chemistry,u10-2,,term,ocean acidification,Day 136. Increasing acidity in water that can stay basic.,planned,yes
+chemistry,u10-2,,term,hydrogen ion,Day 136. A positive ion represented by a mark on the concentration drawing.,planned,yes
+chemistry,u10-2,,term,bicarbonate,Day 136. Show the product when carbonate accepts a hydrogen ion.,planned,yes
+chemistry,u10-2,,term,primary production,Day 137. Formation of organic matter by producers.,planned,yes
+chemistry,u10-2,,term,percentage point,Day 137. Difference between percentages.,planned,yes
+chemistry,u10-2,,term,standard deviation,Day 137. Measure of model spread around the mean.,planned,yes
+chemistry,u10-2,,term,model output,Day 137. A result produced under the stated rules and conditions.,planned,yes
+chemistry,u10-2,,term,carbon sink,Day 138. More carbon enters than leaves during the stated period.,planned,yes
+chemistry,u10-2,,term,cryosphere,Day 138. Frozen parts of Earth.,planned,yes
+chemistry,u10-2,,term,Earth system interaction,Day 138. Show which process changes in another sphere.,planned,no
+chemistry,u10-2,,notation,fractional pH gap and supplied concentration factor,Day 136. Magnitude and direction are separate.,planned,
+chemistry,u10-2,,model,"dissolved carbon dioxide, hydrogen ions and available carbonate",Day 136. Show the mechanism with particles on paper.,planned,
+chemistry,u10-2,,model,five-sphere carbon consensus with changes of process separated from matter transfers,Days 138 and 140. Label boundaries and evidence limits.,planned,
+chemistry,u10-2,,routine,distinguish the output quantity from a proposed biological outcome,Day 137. Require separate evidence for counts.,planned,
+chemistry,u10-2,,routine,recalculate the closed total before citing external model results,Day 140. Separate the arithmetic from the published claims.,planned,
+chemistry,u10-2,,investigation,test pathways from emissions to ocean chemistry and land storage against published results,Days 136 to 141. Keep the boundaries of different studies separate.,planned,
+chemistry,u10-2,,text,ocean concentration guide and original land process notes,Days 136 and 138. Unit field 10.,planned,
+chemistry,u10-2,,text,marine study regional reading guide and unchanged global figure 1A,Day 137. Reserve the global results for the exit.,planned,
+chemistry,u10-2,,text,scenario labels and regional warming guide,Day 139. Preserve full references and range definitions.,planned,
+chemistry,u10-2,,case,negative four against negative eight and negative eight to negative nine,Day 136 invented retries.,planned,
+chemistry,u10-2,,case,"three water records at pH 8.4, 8.3 and 7.4",E136 only. Invented.,planned,
+chemistry,u10-2,,case,regional marine production patterns beside a separate ocean uptake record,Day 137 practice. Exclude global low-emissions result.,planned,
+chemistry,u10-2,,case,global marine animal biomass under RCP2.6 without fishing,E137 only. Use the original result and spread.,planned,
+chemistry,u10-2,,case,"separate land returns, thawed soil and land ice freshening paths",Day 138. No combined transfer site.,planned,
+chemistry,u10-2,,case,two Canadian land estimates with southern Atlantic acidity projections,E138 only. Keep both uptake estimates and southern cells unseen.,planned,
+chemistry,u10-2,,case,rising annual pathway and one region under different assumptions,Day 139 practice. Withhold northern cells.,planned,
+chemistry,u10-2,,case,"intermediate projections for globe, Ontario and Quebec",E139 only. Supply ranges.,planned,
+chemistry,u10-2,,case,larger ocean transfer and a separate pair of evidence claims,Day 140. Written advice before day 141 revision.,planned,
+chemistry,u10-2,,case,Pacific acidity comparison beside falling positive emissions,E140 only. Chapter 7 and chapter 9.,planned,
+chemistry,u10-3,,routine,select earlier evidence and revise unscored transfers,review of chemistry u09-4. planned only. Allow the specified model for each item.,planned,
+chemistry,u10-3,,routine,four routes with one individual fresh case,review of chemistry u08-3. planned only. Choose one primary contrast.,planned,
+chemistry,u10-3,,model,internal movement on a three-store sketch,review of chemistry u05-3. planned only. Supply a boundary on day 143.,planned,
+chemistry,u10-3,,skill,distinguish observation from projection on a dated graph,review of chemistry u09-4. planned only. Supply a new time strip.,planned,
+chemistry,u10-3,,skill,"compare forecast limits across hazards using signs, timing and alternative paths",review of science-grade-6 u05-2 day 123. R1 checks one forecast and its timing limit.,planned,
+chemistry,u10-3,,term,deposit,review of science-grade-7 u06-4 day 143. R2 compares two formation histories.,planned,no
+chemistry,u10-3,,model,"closing account of atmosphere, seawater chemistry and biological limits",Day 141. Keep the table separate until the exit.,planned,
+chemistry,u10-3,,routine,align a whole-period source account with its annual graph,Day 141. Restore dates and substance units.,planned,
+chemistry,u10-3,,text,original historical account and graph guide,Day 141. Use chapter 9 and the consensus model.,planned,
+chemistry,u10-3,,text,reserved boreal and shelf exhibit guide with separate process cards,Item 2 only. Keep original credits and the composite boundary label.,planned,
+chemistry,u10-3,,case,annual graph beside a whole-period explanation of the emissions gap,Day 141 practice.,planned,
+chemistry,u10-3,,case,"twelve fuel units divided six, four and two",E141 only. Invented.,planned,
+chemistry,u10-3,,case,"fuel minus ten, soil minus two, life plus three and ocean plus four",Day 142 item 1 only. Invented closed transfer.,planned,
+chemistry,u10-3,,case,boreal vegetation and frozen ground beside basic shelf water,Day 142 item 2 only. Invented region with published northern and global output.,planned,
+chemistry,u10-3,,case,fuel loss eight with ocean two and soil and life one each,Day 143 fresh a only. Invented.,planned,
+chemistry,u10-3,,case,pH 8.5 to 7.5,Day 143 fresh b only. Invented.,planned,
+chemistry,u10-3,,case,plant uptake nine against eleven returned,Day 143 fresh c only. Invented.,planned,
+chemistry,u10-3,,case,two atmospheric curves from 120 with common removal of four,Day 143 fresh d only. Invented.,planned,
+chemistry,u10-3,,case,stock 90 with seven entering and two leaving over three years,Day 143 fresh e only. Invented.,planned,
+chemistry,u10-3,,case,global warming 1.6 and regional warming 3.2,Day 143 fresh f only. Invented.,planned,
+chemistry,u10-3,,case,twelve percent decline in total marine animal mass,Day 143 fresh g only. Invented.,planned,
+chemistry,u10-3,,case,sixteen removed with twelve returned and four buried,Day 143 fresh h only. Invented.,planned,
+chemistry,u10-3,,case,rising river marks and mapped floodplain path,Day 143 unit 11 R1 only. Invented.,planned,
+chemistry,u10-3,,case,coal by a buried wetland and absent from adjacent young volcanic rock,Day 143 unit 11 R2 only. Invented.,planned,

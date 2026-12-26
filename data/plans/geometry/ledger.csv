@@ -440,7 +440,7 @@ geometry,u02-1,,case,Day 32 evidence: opposite orientations at 40 degrees,Reserv
 geometry,u02-1,,case,broken outlines with two rays,Day 33 practice only. Keep the independent form separate.,planned,
 geometry,u02-1,,case,Day 33 evidence: 45 and 65 degrees on length 7,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-1,,case,equal spans with a folded vertex angle,Day 34 practice only. Keep the independent form separate.,planned,
-geometry,u02-1,,case,Day 34 evidence: ZQ and ZR with exterior angle XSU,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-1,,case,Day 34 evidence: QR locus and isosceles angles from one split,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-1,,case,joined strips with two distance witnesses,Day 35 practice only. Keep the independent form separate.,planned,
 geometry,u02-1,,case,Day 35 evidence: distinct or coincident third vertices over aligned bases,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-2,,case,braced frame with separated corners,Day 36 practice only. Keep the independent form separate.,planned,
@@ -450,9 +450,9 @@ geometry,u02-2,,case,Day 37 evidence: two crossings from AB length 10 with radiu
 geometry,u02-2,,case,sheared paper rectangle,Day 38 practice only. Keep the independent form separate.,planned,
 geometry,u02-2,,case,Day 38 evidence: HJKL classification and diagonal argument,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-2,,case,separate diagonal fragments,Day 39 practice only. Keep the independent form separate.,planned,
-geometry,u02-2,,case,Day 39 evidence: PQRS half equation and WXYZ crossing,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,Day 39 evidence: WXYZ nested diagonal tests at T,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-2,,case,changing one arc opening,Day 40 practice only. Keep the independent form separate.,planned,
-geometry,u02-2,,case,Day 40 evidence: OAP and OBP with arbitrary Y on XM,Reserved for independent work. Keep this case out of rehearsal.,planned,
+geometry,u02-2,,case,Day 40 evidence: OAP and OBP with arbitrary Y on line OP,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-3,,case,braced rhombus and two frames,Day 41 practice only. Keep the independent form separate.,planned,
 geometry,u02-3,,case,Day 41 evidence: WZE and YXF inset points,Reserved for independent work. Keep this case out of rehearsal.,planned,
 geometry,u02-3,,case,rectangle paragraph and arrow audit,Day 42 practice only. Keep the independent form separate.,planned,
@@ -573,7 +573,7 @@ geometry,u03-3,,investigation,height assumptions with a tilted post and uneven g
 geometry,u03-3,,investigation,compare shadow and sight-line assumptions,Day 64. Keep the two rehearsal targets separate. Invented for practice.,planned,
 geometry,u03-1,,case,map rectangle and four meters per centimeter,Day 49 practice only. Keep independent evidence separate.,planned,
 geometry,u03-1,,case,Day 49 evidence: displaced center O and additive triangle rival,Reserve for independent work. Do not reuse in practice or examples.,planned,
-geometry,u03-1,,case,seventeen million on a 23 centimeter strip,Day 50 practice only. Keep independent evidence separate.,planned,
+geometry,u03-1,,case,seventeen million with a 23 centimeter limit on a 27 centimeter strip,Day 50 practice only. Keep independent evidence separate.,planned,
 geometry,u03-1,,case,Day 50 evidence: 62 centimeter wall and three space readings,Reserve for independent work. Do not reuse in practice or examples.,planned,
 geometry,u03-1,,case,48 and 44 millimeter forward measurements,Day 51 practice only. Keep independent evidence separate.,planned,
 geometry,u03-1,,case,Day 51 evidence: 10 and 25 centimeter images with mixed factors,Reserve for independent work. Do not reuse in practice or examples.,planned,
@@ -585,7 +585,7 @@ geometry,u03-2,,case,mirrored outline at three fifths,Day 54 practice only. Keep
 geometry,u03-2,,case,Day 54 evidence: ordered triples and shift by eight and one,Reserve for independent work. Do not reuse in practice or examples.,planned,
 geometry,u03-2,,case,"14, 16, 22 triangle and its intermediate match",Day 55 practice only. Keep independent evidence separate.,planned,
 geometry,u03-2,,case,Day 55 evidence: universal converse for positive t,Reserve for independent work. Do not reuse in practice or examples.,planned,
-geometry,u03-2,,case,backward map with radii 22 and 11,Day 56 practice only. Keep independent evidence separate.,planned,
+geometry,u03-2,,case,concentric scaling with radii 22 and 11,Day 56 practice only. Keep independent evidence separate.,planned,
 geometry,u03-2,,case,Day 56 evidence: circle U to V and two rectangles,Reserve for independent work. Do not reuse in practice or examples.,planned,
 geometry,u03-2,,case,scale between two marked turns,Day 57 practice only. Keep independent evidence separate.,planned,
 geometry,u03-2,,case,Day 57 evidence: JKL and RST repair with 41 and 76 degrees,Reserve for independent work. Do not reuse in practice or examples.,planned,
@@ -613,7 +613,7 @@ geometry,u03-3,,case,E2 coordinate match and replacement vertex,Reserve for day 
 geometry,u03-3,,case,E3 arbitrary angles and E4 positive radii,Reserve for day 66.,planned,
 geometry,u03-3,,case,E5 strict interior points and numerical remainder,Reserve for day 66. E7 reads this same work.,planned,
 geometry,u03-3,,case,E6 five length labels and E8 TUV midpoint proof,Reserve for day 66.,planned,
-geometry,u03-3,,case,right triangle with legs 20 and 21 then reduction,Reserve for day 67 closing retrieval.,planned,
+geometry,u03-3,,case,right triangle with legs 12 and 35 enlarged by three halves,Reserve for day 67 closing retrieval.,planned,
 geometry,u03-3,,material,centimeter measuring tapes,Day 64. Two simultaneous shadow readings on the optional outdoor route. Use the indoor paper case if equipment is unavailable.,planned,
 geometry,u04-1,,term,equilateral triangle,"review of geometry u01-1 [equilateral triangle], planned only. Days 69 and 70. Show the fold and rebuild its properties.",planned,no
 geometry,u04-1,,term,square,"review of geometry u01-1 [square], planned only. Days 69 and 70. Show the fold and rebuild its properties.",planned,no
@@ -646,7 +646,7 @@ geometry,u04-1,,term,square root,"review of geometry u03-3 [square root], planne
 geometry,u04-1,,term,altitude,"review of geometry u03-3 [altitude], planned only. Days 68 to 72. Reconstruct the relationships on paper.",planned,no
 geometry,u04-1,,term,proportion,"review of geometry u03-3 [proportion], planned only. Days 68 to 72. Reconstruct the relationships on paper.",planned,no
 geometry,u04-1,,routine,align right corners before matching acute angles,"review of geometry u03-3 [align right corners before matching acute angles], planned only. Day 68. Pair corners before comparing quotients.",planned,
-geometry,u04-1,,case,right triangle with legs 20 and 21 then reduction,"review of geometry u03-3 [right triangle with legs 20 and 21 then reduction], planned only. Day 68. Return the earlier slip. Compare an enlargement without a score.",planned,
+geometry,u04-1,,case,right triangle with legs 12 and 35 enlarged by three halves,"review of geometry u03-3 [right triangle with legs 12 and 35 enlarged by three halves], planned only. Day 68. Return the earlier slip. Compare an enlargement without a score.",planned,
 geometry,u04-1,,term,Pythagorean theorem,"review of math-grade-8 s08 [Pythagorean theorem], planned only. Days 68 to 71. Rebuild the area relationship and mark estimated readings.",planned,no
 geometry,u04-1,,term,approximate,"review of math-grade-8 s08 [approximate], planned only. Days 68 to 71. Rebuild the area relationship and mark estimated readings.",planned,no
 geometry,u04-1,,term,dilation,"review of math-grade-8 s02 [dilation], planned only. Day 68. Draw center rays and show the same multiplier twice.",planned,no
@@ -788,3 +788,873 @@ geometry,u04-2,,case,cylinder of radius 3 and height 8 under doubling,Day 81 con
 geometry,u04-2,,case,R1 prism with a base-parallel slice,Day 81 unit 5 readiness only. Keep a separate unscored record.,planned,
 geometry,u04-2,,case,R2 circle with radius 5 and two measures,Day 81 unit 5 readiness only. Keep a separate unscored record.,planned,
 geometry,u04-2,,case,R3 cone with radius 2 and height 9 and sphere with radius 3,Day 81 unit 5 readiness only. Keep a separate unscored record.,planned,
+geometry,u05-1,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,cylinder,"review of geometry u02-3 [cylinder], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,radius,"review of geometry u02-3 [radius], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,diameter,"review of geometry u02-3 [diameter], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,volume,"review of geometry u02-3 [volume], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,model,cylinder with a usable fill line,"review of geometry u02-3 [cylinder with a usable fill line], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,case,paper tube radius 12 depth 14,"review of geometry u02-3 [paper tube radius 12 depth 14], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,term,dilation,"review of geometry u03-1 [dilation], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,center of dilation,"review of geometry u03-1 [center of dilation], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,parallel,"review of geometry u03-1 [parallel], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,model,center rays and a scale strip,"review of geometry u03-1 [center rays and a scale strip], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,routine,turn and trace,"review of geometry u03-1 [turn and trace], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,term,similar,"review of geometry u03-2 [similar], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,routine,match corresponding vertices,"review of geometry u03-2 [match corresponding vertices], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,case,R1 prism with a base-parallel slice,"review of geometry u04-2 [R1 prism with a base-parallel slice], planned only. Reconstruct paths and sections on days 82 to 84.",planned,
+geometry,u05-1,,term,cross section,"review of math-grade-7 s07 [cross section], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,prism,"review of math-grade-7 s07 [prism], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,pyramid,"review of math-grade-7 s07 [pyramid], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,semicircle,"review of math-grade-7 u03-1 [semicircle], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,cone,"review of math-grade-8 s06 [cone], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,sphere,"review of math-grade-8 s06 [sphere], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-1,,term,hemisphere,"review of math-grade-8 s06 [hemisphere], planned only. Reconstruct paths and sections on days 82 to 84.",planned,no
+geometry,u05-2,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,dilation,"review of geometry u03-1 [dilation], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,square with a diagonal fold,"review of geometry u04-1 [square with a diagonal fold], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,right triangle,"review of geometry u04-1 [right triangle], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,ratio-table,"review of geometry u04-2 [ratio-table], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,routine,request measurements before revealing readings,"review of geometry u04-2 [request measurements before revealing readings], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,routine,reverse lookup and forward check,"review of geometry u04-2 [reverse lookup and forward check], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,cylinder,"review of geometry u02-3 [cylinder], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,unit cube,review of math-grade-5 u01-1 [unit cube]. Recover scale factors on days 85 to 89.,planned,no
+geometry,u05-2,,term,layer,review of math-grade-5 u01-1 [layer]. Recover scale factors on days 85 to 89.,planned,no
+geometry,u05-2,,term,volume,review of math-grade-5 u01-1 [volume]. Recover scale factors on days 85 to 89.,planned,no
+geometry,u05-2,,term,surface area,"review of math-grade-6 u01-3 [surface area], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,area-model,"review of algebra-i s06 [area-model], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,quadratic,"review of algebra-i s06 [quadratic], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,function notation,"review of algebra-i u04-1 [function notation], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,domain,"review of algebra-i u04-1 [domain], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,model,function-table,"review of algebra-i u04-1 [function-table], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,model,graph-of-function,"review of algebra-i u04-2 [graph-of-function], planned only. Recover scale factors on days 85 to 89.",planned,
+geometry,u05-2,,term,graph,"review of algebra-i u02-2 [graph], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,inverse function,"review of algebra-i s04 [inverse function], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,square root,"review of algebra-i s07 [square root], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,ordered pair,"review of algebra-i s02 [ordered pair], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-2,,term,cube root,"review of math-grade-8 s08 [cube root], planned only. Recover scale factors on days 85 to 89.",planned,no
+geometry,u05-3,,term,cylinder,"review of geometry u02-3 [cylinder], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,radius,"review of geometry u02-3 [radius], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,diameter,"review of geometry u02-3 [diameter], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,volume,"review of geometry u02-3 [volume], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,similar triangles,"review of geometry u03-2 [similar triangles], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,Pythagorean theorem,"review of geometry u03-3 [Pythagorean theorem], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,triangle proportionality,"review of geometry u03-3 [triangle proportionality], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,parallel cut with two remainder pieces,"review of geometry u03-3 [parallel cut with two remainder pieces], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,tangent,"review of geometry u04-1 [tangent], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,angle-to-ratio table,"review of geometry u04-1 [angle-to-ratio table], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,inscribed,"review of geometry u04-2 [inscribed], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,limit,"review of geometry u04-2 [limit], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,lower bound,"review of geometry u04-2 [lower bound], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,inscribed polygons with bisected central triangles,"review of geometry u04-2 [inscribed polygons with bisected central triangles], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,case,R2 circle with radius 5 and two measures,"review of geometry u04-2 [R2 circle with radius 5 and two measures], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,case,R3 cone with radius 2 and height 9 and sphere with radius 3,"review of geometry u04-2 [R3 cone with radius 2 and height 9 and sphere with radius 3], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,routine,select a ratio from the known and wanted sides,"review of geometry u04-2 [select a ratio from the known and wanted sides], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,circumference,"review of math-grade-7 u03-1 [circumference], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,circle,"review of math-grade-7 u03-1 [circle], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,model,area-model,"review of math-grade-7 u03-1 [area-model], planned only. Review with layered solids on days 90 to 96.",planned,
+geometry,u05-3,,term,prism,"review of math-grade-7 s07 [prism], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,pyramid,"review of math-grade-7 s07 [pyramid], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,cross section,"review of math-grade-7 s07 [cross section], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,cone,"review of math-grade-8 s06 [cone], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,sphere,"review of math-grade-8 s06 [sphere], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,hemisphere,"review of math-grade-8 s06 [hemisphere], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,layer,review of math-grade-5 u01-1 [layer]. Review with layered solids on days 90 to 96.,planned,no
+geometry,u05-3,,term,liter,"review of math-grade-6 s03 [liter], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,kilogram,"review of math-grade-6 s03 [kilogram], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-3,,term,exponential,"review of algebra-i s05 [exponential], planned only. Review with layered solids on days 90 to 96.",planned,no
+geometry,u05-4,,model,cylinder with a usable fill line,"review of geometry u02-3 [cylinder with a usable fill line], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,volume,"review of geometry u02-3 [volume], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,density,"review of geometry u03-3 [density], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,constraint,"review of geometry u03-3 [constraint], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,model,usable play area and people per square meter,"review of geometry u03-3 [usable play area and people per square meter], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,case,ten by six play grid and forward capacity,"review of geometry u03-3 [ten by six play grid and forward capacity], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,model,ratio-table,"review of geometry u04-2 [ratio-table], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,routine,predict a dimension and revise against a reading,"review of geometry u04-2 [predict a dimension and revise against a reading], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,routine,request measurements before revealing readings,"review of geometry u04-2 [request measurements before revealing readings], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,routine,Private correction and fresh retry,"review of geometry u04-2 [Private correction and fresh retry], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,lower bound,"review of geometry u04-2 [lower bound], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,routine,Test each limit in its own column,"review of algebra-i u02-1 [Test each limit in its own column], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,estimate,"review of algebra-i u02-1 [estimate], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,open endpoint,"review of algebra-i u04-4 [open endpoint], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,filled endpoint,"review of algebra-i u04-4 [filled endpoint], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,domain,"review of algebra-i u04-4 [domain], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,piecewise function,"review of algebra-i s04 [piecewise function], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,step function,"review of algebra-i s04 [step function], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,absolute value,"review of algebra-i s04 [absolute value], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,model,graph-of-function,"review of algebra-i u04-2 [graph-of-function], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,model,function-table,"review of algebra-i u04-2 [function-table], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,square root,"review of algebra-i s07 [square root], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,surface area,"review of math-grade-6 u01-3 [surface area], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,model,net,"review of math-grade-6 u01-3 [net], planned only. Rebuild for modeling and response on days 97 to 102.",planned,
+geometry,u05-4,,term,net,"review of math-grade-6 u01-3 [net], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,scale,"review of math-grade-7 u01-2 [scale], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,origin,"review of math-grade-7 s02 [origin], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,model,"review of math-grade-8 s06 [model], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,cube root,"review of math-grade-8 s08 [cube root], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,unit rate,"review of math-grade-8 u02-2 [unit rate], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,liter,"review of math-grade-6 s03 [liter], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-4,,term,kilogram,"review of math-grade-6 s03 [kilogram], planned only. Rebuild for modeling and response on days 97 to 102.",planned,no
+geometry,u05-1,,term,solid of rotation,Day 82. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,axis,Day 82. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,plane region,Day 82. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,oblique,Day 83. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,ellipse,Day 83. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,cutting plane,Day 83. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,term,apex,Day 84. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-1,,model,paper region about an edge,Day 82. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-1,,model,plane across a solid outline,Day 83. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-1,,model,parallel layers on apex rays,Day 84. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-1,,material,paper spinner,Day 82. Offer the paper alternative.,planned,
+geometry,u05-1,,material,tabletop clay and thread,Day 83. Offer the paper alternative.,planned,
+geometry,u05-1,,investigation,two adjacent axes of one rectangle,Day 82. Introduce during guided work.,planned,
+geometry,u05-1,,investigation,change the cutting plane,Day 83. Introduce during guided work.,planned,
+geometry,u05-1,,investigation,align a stack of scaled layers,Day 84. Introduce during guided work.,planned,
+geometry,u05-1,,routine,trace a radial path before naming the solid,Day 82. Introduce during guided work.,planned,
+geometry,u05-1,,routine,draw a section face on,Day 83. Introduce during guided work.,planned,
+geometry,u05-1,,notation,distance from tip divided by full height,Day 84. Introduce during guided work.,planned,
+geometry,u05-2,,term,area scale factor,Day 85. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,term,volume scale factor,Day 87. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,term,square-root function,Day 86. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,term,cube-root function,Day 88. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-2,,notation,k² as area multiplier,Day 85. Introduce during guided work.,planned,
+geometry,u05-2,,notation,k³ as volume multiplier,Day 87. Introduce during guided work.,planned,
+geometry,u05-2,,notation,y = √x,Day 86. Introduce during guided work.,planned,
+geometry,u05-2,,notation,y = ∛x,Day 88. Introduce during guided work.,planned,
+geometry,u05-2,,model,unit cube array with hidden layers,Day 87. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-2,,investigation,rescale a partition in two directions,Day 85. Introduce during guided work.,planned,
+geometry,u05-2,,investigation,count hidden layers and check a cylinder by substitution,Day 87. Introduce during guided work.,planned,
+geometry,u05-2,,investigation,measure corresponding box edges,Day 89. Introduce during guided work.,planned,
+geometry,u05-2,,routine,reverse the measurement columns and check the power,Day 86. Introduce during guided work.,planned,
+geometry,u05-2,,routine,separate the physical branch from the mathematical graph,Day 88. Introduce during guided work.,planned,
+geometry,u05-2,,routine,identify the known factor before changing columns,Day 89. Introduce during guided work.,planned,
+geometry,u05-3,,term,circumscribed polygon,Day 90. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,Cavalieri's principle,Day 91. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,perpendicular height,Day 91. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,dissection,Day 93. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,term,composite solid,Day 96. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-3,,notation,C/2 times r,Day 90. Introduce during guided work.,planned,
+geometry,u05-3,,notation,B(1 − z/h)²,Day 94. Introduce during guided work.,planned,
+geometry,u05-3,,model,alternating disk wedges,Day 90. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,model,sheared card stack,Day 91. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,model,cube partition with a corner apex,Day 93. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,model,corresponding pyramid and cone sections,Day 94. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-3,,material,matching corner pyramid nets,Day 93. Offer the paper alternative.,planned,
+geometry,u05-3,,investigation,refine inner and outer regular polygons,Day 90. Introduce during guided work.,planned,
+geometry,u05-3,,investigation,slide corresponding layers sideways,Day 91. Introduce during guided work.,planned,
+geometry,u05-3,,investigation,assemble a cube from interchangeable corner pieces,Day 93. Introduce during guided work.,planned,
+geometry,u05-3,,routine,compare areas at all corresponding heights,Day 91. Introduce during guided work.,planned,
+geometry,u05-3,,routine,carry the unit through each product,Day 92. Introduce during guided work.,planned,
+geometry,u05-3,,routine,substitute a dimension back into the volume rule,Day 95. Introduce during guided work.,planned,
+geometry,u05-3,,routine,mark seams before adding or subtracting volumes,Day 96. Introduce during guided work.,planned,
+geometry,u05-4,,term,design,Day 97. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,idealization,Day 97. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,per unit,Day 98. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,mass density,Day 98. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,population density,Day 98. Define and use in diagrams or explanations.,planned,yes
+geometry,u05-4,,term,units,Day 98. Introduce during guided work.,planned,no
+geometry,u05-4,,model,open tray with a fixed base area,Day 97. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-4,,model,separate material and district quotients,Day 98. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-4,,model,closed container and measured prototype,Day 100. Tie the drawing to the calculation or argument.,planned,
+geometry,u05-4,,investigation,revise a tray under a material allowance,Day 97. Introduce during guided work.,planned,
+geometry,u05-4,,investigation,validate nominal capacity with independent readings,Day 100. Introduce during guided work.,planned,
+geometry,u05-4,,routine,put the requested quotient unit first,Day 98. Introduce during guided work.,planned,
+geometry,u05-4,,routine,interpret zero and one interval on each axis,Day 99. Introduce during guided work.,planned,
+geometry,u05-4,,routine,compare measured capacity with tolerance,Day 100. Introduce during guided work.,planned,
+geometry,u05-4,,notation,g/cm³ and residents/km²,Day 98. Introduce during guided work.,planned,
+geometry,u05-4,,notation,open and filled endpoints for step intervals,Day 99. Introduce during guided work.,planned,
+geometry,u05-3,,routine,recover height or area by reversing the volume calculation,Day 94. Introduce during guided work.,planned,
+geometry,u05-4,,routine,derive a root rule from a measured power,Day 99. Introduce during guided work.,planned,
+geometry,u05-1,,case,compare a long and short axis and scale a 4 by 5 cylinder,Day 82 practice only. Use invented measurements.,planned,
+geometry,u05-1,,case,Day 82 evidence: midpoint fold on a 26 by 17 rectangular slip,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-1,,case,single cuts of filled solids and three invented spans,Day 83 practice only. Use invented measurements.,planned,
+geometry,u05-1,,case,Day 83 evidence: hollow tube in three orientations,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-1,,case,three rectangular layers and a two-fifths section,Day 84 practice only. Use invented measurements.,planned,
+geometry,u05-1,,case,Day 84 evidence: off-center pentagon frame with heights 15 and 35,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,four regions for x plus 3 and a reduced parallelogram,Day 85 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 85 evidence: frame opening enlarged by five fourths,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,reverse the linear rule and bound the root of 30,Day 86 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 86 evidence: tile with area ratio 121 over 25,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,single unit to block and symbolic cylinder,Day 87 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 87 evidence: unit arrays with edge counts six and fifteen,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,signed table and twentyfold target,Day 88 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 88 evidence: display with volume factor 125 over 64,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-2,,case,box spans 24 and 36 and a missing table column,Day 89 practice only. Use invented measurements.,planned,
+geometry,u05-2,,case,Day 89 evidence: coated finial with coverage factor 81 over 49,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,radius 6 and joined cylinders of common height,Day 90 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 90 evidence: unequal seam on cylinder spanning 2.6 and height 23,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,Day 90 evidence: paired polygon gap and wedge annotations,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,shifted equal cards and matched rectangular bases,Day 91 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 91 evidence: red stripe with concealed stack tops,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,doubled sample and braced 45 degree prism,Day 92 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 92 evidence: oblique prism with base 38 and projection 7,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,corner solids and matching triangular faces,Day 93 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 93 evidence: ABCF ABEF ADEF exploded triangular prism,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,cone of radius 7 and matching areas at level four,Day 94 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 94 evidence: cone of radius 17 measured down from the tip,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,pyramid volume 324 and cone volume 84 pi,Day 95 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 95 evidence: vary the dimensions holding 775 pi fixed,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-3,,case,rotated taper and prism with pyramid roof,Day 96 practice only. Use invented measurements.,planned,
+geometry,u05-3,,case,Day 96 evidence: hemispherical hollow across 22 in cube of edge 26,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,open tray 28 by 5 by 4 with a shorter rim,Day 97 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 97 evidence: closed pair at limits 690 and 495,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,32 by 5 prism and district of 936 residents,Day 98 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 98 evidence: 0.32 liter cell with mass 896 grams,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 98 evidence: merged districts of 3750 and 2250 residents,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,shifted root graphs and a step at two,Day 99 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 99 evidence: signed displacement window from negative 125 to 125,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 99 evidence: four blank grids with unit step at zero,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,turn a prism to a different face,Day 100 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 100 evidence: square inside base seven and contents mass 1078 grams,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 100 evidence: closed storage design at 0.6 liter and measured prototype,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 100 evidence: nominal material and district projection with mass graph,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: six slice outlines and three rotations,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: six pyramids meeting at cube center,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: wedge area reconstruction,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: oblique cylinder with base area 20,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: two polygon bounds and common limit,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: general cone extension,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: four volume estimates and formulas,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 101 evidence: paired cone and pyramid scaling,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,four simultaneous correction tables,Day 102 practice only. Use invented measurements.,planned,
+geometry,u05-4,,case,Day 102 evidence: top-view chord width,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: oblique cone of base area 51,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: shifted root outputs zero and negative one,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: 0.14 liter label,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: perimeter to area bound,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: tube opening and clearance,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: equal groups of 840 residents,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u05-4,,case,Day 102 evidence: moving prism edge with area 74,Reserve for independent evidence. Keep out of examples and practice.,planned,
+geometry,u06-1,,term,function notation,"review of algebra-i u04-1 [function notation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,input,"review of algebra-i u04-1 [input], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,output,"review of algebra-i u04-1 [output], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,ordered pair,"review of algebra-i u04-1 [ordered pair], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,function,"review of algebra-i u04-1 [function], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,routine,Trace from each input,"review of algebra-i u04-1 [Trace from each input], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,distance,"review of math-grade-8 s08 [distance], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,right triangle,"review of math-grade-8 s08 [right triangle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,leg,"review of math-grade-8 s08 [leg], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,hypotenuse,"review of math-grade-8 s08 [hypotenuse], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,Pythagorean theorem,"review of math-grade-8 s08 [Pythagorean theorem], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,rigid transformation,"review of geometry u01-2 [rigid transformation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,translation,"review of geometry u01-2 [translation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,reflection,"review of geometry u01-2 [reflection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,image,"review of geometry u01-2 [image], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,sequence of transformations,"review of geometry u01-2 [sequence of transformations], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,horizontal stretch,"review of geometry u01-2 [horizontal stretch], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,origin,"review of geometry u01-2 [origin], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,routine,match corresponding vertices,"review of geometry u01-2 [match corresponding vertices], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,model,coordinate-plane,"review of geometry u01-2 [coordinate-plane], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,model,transformation,"review of geometry u01-2 [transformation], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,case,sliding quadrilateral and stretched slanted square,"review of geometry u01-2 [sliding quadrilateral and stretched slanted square], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,congruent,"review of geometry u02-1 [congruent], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,rigid motion,"review of geometry u02-1 [rigid motion], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,invariant,"review of geometry u02-1 [invariant], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,side-side-side,"review of geometry u02-1 [side-side-side], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,dilation,"review of geometry u03-1 [dilation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,model,center rays and a scale strip,"review of geometry u03-1 [center rays and a scale strip], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,similar,"review of geometry u03-2 [similar], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,tangent,"review of geometry u04-1 [tangent], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,model,function-table,"review of geometry u05-2 [function-table], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-1,,term,square root,"review of geometry u05-2 [square root], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,circle,"review of geometry u01-1 [circle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,center,"review of geometry u01-1 [center], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,radius,"review of geometry u01-1 [radius], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,equidistant,"review of geometry u01-1 [equidistant], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,compass,"review of geometry u01-1 [compass], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,straightedge,"review of geometry u01-1 [straightedge], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,reflection,"review of geometry u01-2 [reflection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,routine,transfer a length,"review of geometry u01-1 [transfer a length], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,model,area-model,"review of geometry u05-2 [area-model], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,case,four regions for x plus 3 and a reduced parallelogram,"review of geometry u05-2 [four regions for x plus 3 and a reduced parallelogram], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,term,area scale factor,"review of geometry u05-2 [area scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,square root,"review of geometry u05-2 [square root], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,circumference,"review of geometry u05-3 [circumference], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,parabola,"review of algebra-i s06 [parabola], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,axis of symmetry,"review of algebra-i s06 [axis of symmetry], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,vertex form,"review of algebra-i s06 [vertex form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,perfect square,"review of algebra-i s07 [perfect square], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,completing the square,"review of algebra-i s07 [completing the square], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,absolute value,"review of algebra-i u04-5 [absolute value], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,term,vertex,"review of algebra-i u04-5 [vertex], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-2,,routine,Check in the original equation,"review of algebra-i u04-2 [Check in the original equation], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-2,,term,Pythagorean theorem,"review of math-grade-8 s08 [Pythagorean theorem], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,translation,"review of geometry u01-2 [translation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,rotation,"review of geometry u01-2 [rotation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,routine,turn and trace,"review of geometry u01-2 [turn and trace], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-3,,term,unique parallel,"review of geometry u01-3 [unique parallel], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,converse,"review of geometry u02-1 [converse], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,rise,"review of geometry u04-1 [rise], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,run,"review of geometry u04-1 [run], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,slope triangle,"review of geometry u04-1 [slope triangle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,model,graph-of-function,"review of geometry u05-4 [graph-of-function], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-3,,term,domain,"review of geometry u05-2 [domain], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,square root,"review of geometry u05-2 [square root], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,slope,"review of algebra-i u02-2 [slope], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,rearrange,"review of algebra-i u02-2 [rearrange], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,literal equation,"review of algebra-i u02-2 [literal equation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,slope-intercept form,"review of algebra-i u02-3 [slope-intercept form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,standard form,"review of algebra-i u02-3 [standard form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,intercept,"review of algebra-i u02-3 [intercept], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,system of equations,"review of algebra-i u02-4 [system of equations], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,substitution,"review of algebra-i u02-4 [substitution], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,intersection,"review of algebra-i u02-4 [intersection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,point of intersection,"review of algebra-i u02-4 [point of intersection], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,solution of a system,"review of algebra-i u02-4 [solution of a system], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,routine,Replace and recover,"review of algebra-i u02-4 [Replace and recover], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-3,,term,parallel lines,"review of algebra-i u02-5 [parallel lines], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,coincident lines,"review of algebra-i u02-5 [coincident lines], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,horizontal line,"review of algebra-i u02-7 [horizontal line], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,vertical line,"review of algebra-i u02-7 [vertical line], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,vertex form,"review of algebra-i s06 [vertex form], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,minimum,"review of algebra-i u04-2 [minimum], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-3,,term,perpendicular,"review of math-grade-8 u02-1 [perpendicular], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,midpoint,"review of geometry u01-1 [midpoint], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,perpendicular,"review of geometry u01-1 [perpendicular], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,directed line segment,"review of geometry u01-2 [directed line segment], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,angle sum,"review of geometry u01-3 [angle sum], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,proof,"review of geometry u01-3 [proof], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,routine,proof chain,"review of geometry u01-3 [proof chain], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,routine,parallel transfer,"review of geometry u01-3 [parallel transfer], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,case,Day 25 evidence: E1 to E9 reserved forms and connected parallel proof,"review of geometry u01-3 [Day 25 evidence: E1 to E9 reserved forms and connected parallel proof], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,base angles,"review of geometry u02-1 [base angles], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,isosceles,"review of geometry u02-1 [isosceles], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,side-angle-side,"review of geometry u02-1 [side-angle-side], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,rectangle,"review of geometry u02-2 [rectangle], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,parallelogram,"review of geometry u02-2 [parallelogram], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,diagonal,"review of geometry u02-2 [diagonal], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,quadrilateral,"review of geometry u02-2 [quadrilateral], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,case,UV equivalence and JKL base angles,"review of geometry u02-3 [UV equivalence and JKL base angles], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,midsegment,"review of geometry u03-1 [midsegment], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,ratio,"review of geometry u03-1 [ratio], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,dilation,"review of geometry u03-1 [dilation], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,model,ratio-table,"review of geometry u03-1 [ratio-table], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,model,coordinate-plane,"review of geometry u03-1 [coordinate-plane], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,altitude,"review of geometry u03-3 [altitude], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,Pythagorean theorem,"review of geometry u03-3 [Pythagorean theorem], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,area,"review of geometry u03-3 [area], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,case,E6 five length labels and E8 TUV midpoint proof,"review of geometry u03-3 [E6 five length labels and E8 TUV midpoint proof], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,perimeter,"review of geometry u04-2 [perimeter], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,area scale factor,"review of geometry u05-2 [area scale factor], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,circumference,"review of geometry u05-3 [circumference], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,model,"review of geometry u05-4 [model], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,constraint,"review of geometry u05-4 [constraint], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,units,"review of geometry u05-4 [units], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,design,"review of geometry u05-4 [design], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,routine,Test each limit in its own column,"review of geometry u05-4 [Test each limit in its own column], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,routine,Private correction and fresh retry,"review of geometry u05-4 [Private correction and fresh retry], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,model,number-line,"review of algebra-i u04-5 [number-line], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,model,function-table,"review of algebra-i u04-7 [function-table], planned only. Reconstruct the idea on paper before using it.",planned,
+geometry,u06-4,,term,radius,"review of math-grade-8 u02-3 [radius], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-4,,term,pi,"review of math-grade-7 u03-1 [pi], planned only. Reconstruct the idea on paper before using it.",planned,no
+geometry,u06-1,,term,mapping,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,input point,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,output point,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,coordinate rule,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,translation rule,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-1,,term,reflection rule,Days 106 and 107. Connect each point to its single image.,planned,yes
+geometry,u06-2,,term,distance formula,Day 109. Name the squared-change relationship and the fixed-radius condition.,planned,yes
+geometry,u06-2,,term,circle equation,Day 109. Name the squared-change relationship and the fixed-radius condition.,planned,yes
+geometry,u06-2,,term,focus,Day 112. Use the fixed point and the fixed line to construct equal distances.,planned,yes
+geometry,u06-2,,term,directrix,Day 112. Use the fixed point and the fixed line to construct equal distances.,planned,yes
+geometry,u06-3,,term,point-slope form,Day 114. Relate the equation to signed changes from a known point.,planned,yes
+geometry,u06-3,,term,opposite reciprocal,Day 116. Turn a direction with both components nonzero.,planned,yes
+geometry,u06-4,,term,coordinate proof,Day 119. Choose axes and justify a general claim by algebra.,planned,yes
+geometry,u06-4,,term,directed segment,Day 120. Measure a fraction from a specified endpoint.,planned,yes
+geometry,u06-4,,term,partition,Day 120. Measure a fraction from a specified endpoint.,planned,yes
+geometry,u06-4,,term,weighted average,Day 120. Measure a fraction from a specified endpoint.,planned,yes
+geometry,u06-4,,term,median,Day 121. Use median in its triangle sense and show the common point.,planned,yes
+geometry,u06-4,,term,centroid,Day 121. Use median in its triangle sense and show the common point.,planned,yes
+geometry,u06-4,,term,concurrent,Day 121. Use median in its triangle sense and show the common point.,planned,yes
+geometry,u06-1,,notation,"T(x,y) and ordered images",Days 106 and 107. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,notation,"(-y,x) and (y,-x)",Days 106 and 107. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,routine,track the intermediate point before the second motion,Days 107 and 108. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,model,signed changes on turned axes,Day 107. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,notation,(x-h)²+(y-k)²=r²,Day 109. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,model,center-to-point right triangle,Day 109. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,routine,set both binomials to zero,Days 110 and 111. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,routine,undo both added corners,Days 110 and 111. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,investigation,focus folds and the moving perpendicular foot,Day 112. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,model,crease crossing at the perpendicular through a target,Day 112. Build the representation or method from the section plan.,planned,
+geometry,u06-2,,routine,mark the moving foot before squaring,Days 112 and 113. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,notation,y-k=m(x-h),Day 114. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,model,translated direction triangle,Days 115 and 116. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,model,turned direction triangle,Days 115 and 116. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,routine,establish the motion then use uniqueness,Days 115 and 116. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,routine,check direction and membership separately,Day 117. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,model,shared points on a circle and line,Day 118. Build the representation or method from the section plan.,planned,
+geometry,u06-3,,routine,restore both signs before plotting,Day 118. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,model,equal steps on a directed segment,Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,notation,A+t(B-A),Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,notation,AP:PB,Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,routine,mark the start before assigning weights,Day 120. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,model,vertex and opposite midpoint weights,Day 121. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,routine,cycle the vertex labels,Day 121. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,investigation,three altitude lines in one acute triangle,Day 122. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,model,fictional coordinate parcel grid,Day 124. Build the representation or method from the section plan.,planned,
+geometry,u06-4,,routine,test interior separation and unused area,Day 124. Build the representation or method from the section plan.,planned,
+geometry,u06-1,,case,translated hook triangles and distance readiness repair,Day 106 practice only. Keep independent evidence separate.,planned,
+geometry,u06-1,,case,Day 106 evidence: fixed Q and a reflected endpoint,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-1,,case,triangle with equal legs at negative horizontal inputs,Day 107 practice only. Keep independent evidence separate.,planned,
+geometry,u06-1,,case,Day 107 evidence: six left and seven up before clockwise turn,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-1,,case,separate maps on one square,Day 108 practice only. Keep independent evidence separate.,planned,
+geometry,u06-1,,case,Day 108 evidence: three functions with a vertical quadrupling,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,offsets against radius ten at four negative six,Day 109 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 109 evidence: diameter on row eleven,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,one expanded square beside a factored one,Day 110 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 110 evidence: scattered trinomials with constant 73,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,one missing corner with right side eleven,Day 111 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 111 evidence: disputed point at negative fourteen negative two,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,crease to a target at seven on the horizontal axis,Day 112 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 112 evidence: two rows crossing the right-opening trace,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-2,,case,an upward graph and a separate right-opening sketch,Day 113 practice only. Keep independent evidence separate.,planned,
+geometry,u06-2,,case,Day 113 evidence: transposed downward parabola,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,equivalent lines with intercept negative twenty-two,Day 114 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 114 evidence: detached arrow and point at negative eleven eight,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,translation with slope negative four ninths,Day 115 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 115 evidence: two arbitrary parallel rails and converse,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,counterclockwise turn of an arbitrary direction,Day 116 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 116 evidence: clockwise turn at the crossing and converse,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,test proposed perpendicular at four four,Day 117 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 117 evidence: two companions from axis intercepts,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-3,,case,negative diagonal and shifted radius root thirty-two,Day 118 practice only. Keep independent evidence separate.,planned,
+geometry,u06-3,,case,Day 118 evidence: sliding vertical through negative nine,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,sheared parallelogram and diagonal midpoints,Day 119 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 119 evidence: rectangle corners and a common circle,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,folded descending interval eighteen to two,Day 120 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 120 evidence: seven fourths remaining from U toward V,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,median triangle with peak at two six and cyclic weights,Day 121 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 121 evidence: three piece comparisons through three seven,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,acute altitude example at five five,Day 122 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 122 evidence: right corner with equal numerical measures,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,tilted rectangle measurement and proof critique,Day 123 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 123 evidence: E6 doubled-letter proof and E8 dated evidence index,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,two separate sample map scales,Day 124 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 124 evidence: E7 fictional eight by six parcel design,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E1 paired circle tasks,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E2 unrelated focus and line pairs,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E3 two slope proofs and four applications,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E4 diagonal and two horizontal counts,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E5 directed two to three from negative three two,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 125 evidence: E9a and E9b turn sequence and horizontal stretch,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,concurrent revision panels,Day 126 practice only. Keep independent evidence separate.,planned,
+geometry,u06-4,,case,Day 126 evidence: nearest point on row thirteen,"Reserve for independent work only. Also protect the alternate circle with center (4,-3) and radius 6, signed changes 15 and -8, quarter-turn slope product and student-chosen rays under horizontal tripling.",planned,
+geometry,u06-4,,case,Day 126 evidence: reverse slope from eleven over six,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: equidistant vertical at eleven,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: diameter on row negative twelve,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: return from negative thirteen,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: shift recovered from a turned origin,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: thirteen squares below 470,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u06-4,,case,Day 126 evidence: radius three and triangle angles 47 and 68,Reserve for independent work. No worked example or practice may use this case.,planned,
+geometry,u07-1,,term,arc,review of math-grade-4 u09-1 day 132 [arc]. Day 127. The part of the circle between the two rays.,planned,no
+geometry,u07-1,,term,straight angle,"review of math-grade-4 u09-3 day 139 [straight angle]. Day 127. Half of a full turn, 180 degrees.",planned,no
+geometry,u07-1,,term,protractor,review of math-grade-4 u09-2 day 134 [protractor]. Day 128. Measure the opening in degrees.,planned,no
+geometry,u07-1,,term,circumference,"review of math-grade-7 u03-1 [circumference], planned only. Day 127. Trace the boundary before finding its length.",planned,no
+geometry,u07-1,,term,angle sum,"review of math-grade-8 u01-4 [angle sum], planned only. Day 127. Rebuild a straight turn using triangle corners.",planned,no
+geometry,u07-1,,term,secant,"review of algebra-i u04-2 [secant], planned only. Day 129. Specify two distinct intersections with this circle.",planned,no
+geometry,u07-1,,term,circle,"review of geometry u01-1 [circle], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,radius,"review of geometry u01-1 [radius], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,diameter,"review of geometry u01-1 [diameter], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,center,"review of geometry u01-1 [center], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,chord,"review of geometry u01-1 [chord], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,vertex,"review of geometry u01-1 [vertex], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,equidistant,"review of geometry u01-1 [equidistant], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,midpoint,"review of geometry u01-1 [midpoint], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,perpendicular,"review of geometry u01-1 [perpendicular], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,term,inscribed,"review of geometry u01-1 [inscribed], planned only. Day 127. Reconstruct the wheel drawing with labeled distances.",planned,no
+geometry,u07-1,,case,radius fan and six-step rim,"review of geometry u01-1 [radius fan and six-step rim], planned only. Day 127. Rebuild as practice only.",planned,
+geometry,u07-1,,routine,label before reasons,"review of geometry u01-1 [label before reasons], planned only. Day 127. Put equal spans on the drawing before arguing.",planned,
+geometry,u07-1,,routine,proof chain,"review of geometry u01-3 [proof chain], planned only. Day 129. Check the order of the implications.",planned,
+geometry,u07-1,,term,base angles,"review of geometry u02-1 [base angles], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,isosceles,"review of geometry u02-1 [isosceles], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,side-angle-side,"review of geometry u02-1 [side-angle-side], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,side-side-side,"review of geometry u02-1 [side-side-side], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,congruent,"review of geometry u02-1 [congruent], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,reflection,"review of geometry u02-1 [reflection], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,if and only if,"review of geometry u02-1 [if and only if], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,converse,"review of geometry u02-1 [converse], planned only. Days 127 to 129. Rebuild each inference on its own figure.",planned,no
+geometry,u07-1,,term,Pythagorean theorem,"review of geometry u03-3 [Pythagorean theorem], planned only. Days 127 and 129. Recover squared lengths.",planned,no
+geometry,u07-1,,term,leg,"review of geometry u03-3 [leg], planned only. Days 127 and 129. Recover squared lengths.",planned,no
+geometry,u07-1,,term,hypotenuse,"review of geometry u03-3 [hypotenuse], planned only. Days 127 and 129. Recover squared lengths.",planned,no
+geometry,u07-1,,term,half-chord,"review of geometry u04-2 [half-chord], planned only. Day 127. Mark the midpoint first.",planned,no
+geometry,u07-1,,term,semicircle,"review of geometry u05-1 [semicircle], planned only. Day 128. Connect a diameter to a half turn.",planned,no
+geometry,u07-1,,term,circle equation,"review of geometry u06-2 [circle equation], planned only. Day 127. Label the squared distance.",planned,no
+geometry,u07-1,,model,center-to-point right triangle,"review of geometry u06-2 [center-to-point right triangle], planned only. Day 127. Tie the legs to the offsets and retain through day 129.",planned,
+geometry,u07-1,,model,shared points on a circle and line,"review of geometry u06-3 [shared points on a circle and line], planned only. Day 129. Use the equation without a graph.",planned,
+geometry,u07-1,,term,area,"review of geometry u06-4 [area], planned only. Days 127 and 129. Retrieve disk measure and split four corners into two triangles.",planned,no
+geometry,u07-1,,term,pi,"review of geometry u06-4 [pi], planned only. Days 127 and 129. Retrieve disk measure and split four corners into two triangles.",planned,no
+geometry,u07-1,,term,quadrilateral,"review of geometry u06-4 [quadrilateral], planned only. Days 127 and 129. Retrieve disk measure and split four corners into two triangles.",planned,no
+geometry,u07-1,,case,Day 126 evidence: radius three and triangle angles 47 and 68,"review of geometry u06-4 [Day 126 evidence: radius three and triangle angles 47 and 68], planned only. Day 127. Use prior preparation to choose a repair only.",planned,
+geometry,u07-1,,term,central angle,Day 127. An angle with its vertex at the center between two radii.,planned,yes
+geometry,u07-1,,term,minor arc,Day 127. The shorter arc between endpoints that are not opposite.,planned,yes
+geometry,u07-1,,term,major arc,Day 127. The longer arc between endpoints that are not opposite.,planned,yes
+geometry,u07-1,,term,inscribed angle,Day 128. The vertex is on the circle and both sides follow chords.,planned,yes
+geometry,u07-1,,term,intercepted arc,Day 128. For a rim angle trace between its chord endpoints away from the vertex.,planned,yes
+geometry,u07-1,,term,tangent,Day 128. A line meeting a circle at just one point. Distinguish the triangle ratio.,planned,yes
+geometry,u07-1,,term,circumscribed angle,Day 128. An angle between tangent segments from the same exterior point.,planned,yes
+geometry,u07-1,,term,reflex angle,Day 128. An opening greater than a straight angle but less than a full turn.,planned,yes
+geometry,u07-1,,term,point of tangency,Day 129. Where a tangent meets its circle.,planned,yes
+geometry,u07-1,,model,two drawn wheels with chords and spokes,Day 127. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-1,,investigation,compare spokes within each rim,Day 127. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-1,,case,radius four and isosceles vertex of 38 degrees,Day 127. Invented for practice only.,planned,
+geometry,u07-1,,case,horizontal cut at fifteen in the radius twenty-five circle,Day 127. Invented for practice only.,planned,
+geometry,u07-1,,case,Day 127 evidence: chords JK and JM with offset twelve and radius thirty-seven,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-1,,model,diameter through a moving rim vertex,Day 128. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-1,,routine,trace the arc away from the vertex,Day 128. Rehearse on paper before the independent response.,planned,
+geometry,u07-1,,investigation,compare sweeps with the center inside outside or on a side,Day 128. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-1,,case,124 degree sweep and 62 degree observation,Day 128. Invented for practice only.,planned,
+geometry,u07-1,,case,Day 128 evidence: oblique diameter LN and a third point nearer N,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-1,,model,perpendicular foot with reflected contact,Day 129. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-1,,investigation,extend a cropped line to expose a crossing,Day 129. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-1,,case,level line at nineteen on the radius nineteen circle,Day 129. Invented for practice only.,planned,
+geometry,u07-1,,case,Day 129 evidence: tangent pair from H with contact secant JK,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-1,,routine,test a contact by looking for a second point,Day 129. Rehearse on paper before the independent response.,planned,
+geometry,u07-1,,case,two wheels with different chords and spokes,Day 127. Invented for practice only.,planned,
+geometry,u07-1,,case,vertex of 46 and two base angles,Day 128. Invented for practice only.,planned,
+geometry,u07-1,,case,radius thirteen and offset five repair,Day 128. Invented for practice only.,planned,
+geometry,u07-1,,case,154 degree and semicircle arc repairs,Day 129. Invented for practice only.,planned,
+geometry,u07-1,,term,exterior angle,"review of math-grade-8 u01-4 [exterior angle], planned only. Day 128. Extend one side of a triangle past a vertex and use the adjacent outside angle.",planned,no
+geometry,u07-1,,term,right triangle,"review of geometry u03-3 [right triangle], planned only. Day 127. Check the square corner first.",planned,no
+geometry,u07-2,,term,quadrilateral,review of math-grade-4 u09-4 day 143 [quadrilateral]. Day 130. Mark four corners.,planned,no
+geometry,u07-2,,term,right angle,review of math-grade-4 u09-1 day 129 [right angle]. Day 132. Check the square corner.,planned,no
+geometry,u07-2,,term,supplementary,"review of math-grade-8 u02-3 [supplementary], planned only. Day 130. Rebuild a half turn.",planned,no
+geometry,u07-2,,term,precision,"review of algebra-i u03-2 [precision], planned only. Day 133. Compare openings and creases.",planned,no
+geometry,u07-2,,term,construction,"review of geometry u01-1 [construction], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,compass,"review of geometry u01-1 [compass], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,straightedge,"review of geometry u01-1 [straightedge], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,angle bisector,"review of geometry u01-1 [angle bisector], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,equidistant,"review of geometry u01-1 [equidistant], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,midpoint,"review of geometry u01-1 [midpoint], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,perpendicular,"review of geometry u01-1 [perpendicular], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,term,equilateral triangle,"review of geometry u01-1 [equilateral triangle], planned only. Days 131 to 133. Reconstruct with arcs or folds.",planned,no
+geometry,u07-2,,model,construction,"review of geometry u01-1 [construction], planned only. Days 131 to 133. Tie each crease to a distance condition.",planned,
+geometry,u07-2,,routine,transfer a length,"review of geometry u01-1 [transfer a length], planned only. Days 131 and 133. Preserve the radius.",planned,
+geometry,u07-2,,term,reflection,"review of geometry u02-1 [reflection], planned only. Days 131 and 132. Match the two triangles at a crease.",planned,no
+geometry,u07-2,,term,side-side-side,"review of geometry u02-1 [side-side-side], planned only. Days 131 and 132. Match the two triangles at a crease.",planned,no
+geometry,u07-2,,term,side-angle-side,"review of geometry u02-1 [side-angle-side], planned only. Days 131 and 132. Match the two triangles at a crease.",planned,no
+geometry,u07-2,,term,angle-side-angle,"review of geometry u02-1 [angle-side-angle], planned only. Days 131 and 132. Match the two triangles at a crease.",planned,no
+geometry,u07-2,,term,converse,"review of geometry u02-1 [converse], planned only. Days 131 and 132. Match the two triangles at a crease.",planned,no
+geometry,u07-2,,term,circle,"review of geometry u02-2 [circle], planned only. Days 131 to 133. Compare a vertex span with a side distance.",planned,no
+geometry,u07-2,,term,radius,"review of geometry u02-2 [radius], planned only. Days 131 to 133. Compare a vertex span with a side distance.",planned,no
+geometry,u07-2,,term,concurrent,"review of geometry u06-4 [concurrent], planned only. Days 131 and 132. Locate a point on three lines.",planned,no
+geometry,u07-2,,term,cyclic quadrilateral,Day 130. A quadrilateral with all four vertices on one circle.,planned,yes
+geometry,u07-2,,term,circumcenter,Day 131. The point equally far from the three vertices.,planned,yes
+geometry,u07-2,,term,circumcircle,Day 131. A circle through all three vertices.,planned,yes
+geometry,u07-2,,term,circumscribed circle,Day 131. The triangle's circumcircle.,planned,yes
+geometry,u07-2,,term,perpendicular foot,Day 132. The point where the perpendicular meets the line.,planned,yes
+geometry,u07-2,,term,incenter,Day 132. The common point of the internal angle bisectors.,planned,yes
+geometry,u07-2,,term,incircle,Day 133. A circle inside the triangle tangent to all three sides.,planned,yes
+geometry,u07-2,,term,inscribed circle,Day 133. The triangle's incircle.,planned,yes
+geometry,u07-2,,model,opposite arcs on a cyclic outline,Day 130. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-2,,investigation,compare opposite corners and partition the rim,Day 130. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-2,,case,cyclic reading pair 97 and 83,Day 130. Invented for practice only.,planned,
+geometry,u07-2,,case,Day 130 evidence: moving S between R and T across from F,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-2,,model,three side bisectors on extended paper,Day 131. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-2,,case,acute and obtuse peak positions,Day 131. Invented for practice only.,planned,
+geometry,u07-2,,case,Day 131 evidence: tilted right triangle with legs sixty and eighty millimeters,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-2,,routine,chain distances through the shared vertex,Day 131. Rehearse on paper before the independent response.,planned,
+geometry,u07-2,,model,drawn equal-distance ridges,Day 132. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-2,,investigation,fold one corner to compare perpendicular distances,Day 132. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-2,,case,Day 132 evidence: internal bisectors through U in triangle DPV,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-2,,routine,drop a perpendicular before transferring a radius,Day 133. Rehearse on paper before the independent response.,planned,
+geometry,u07-2,,case,irregular triangle with a marked inner center,Day 133. Invented for practice only.,planned,
+geometry,u07-2,,case,equilateral center comparison,Day 133. Invented for practice only.,planned,
+geometry,u07-2,,case,Day 133 evidence: sideways isosceles base one hundred height one hundred twenty millimeters,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-2,,case,116 degree contact quadrilateral repair,Day 130. Invented for practice only.,planned,
+geometry,u07-2,,case,triangle angles 53 and 72,Day 130. Invented for practice only.,planned,
+geometry,u07-2,,case,opposite angles 111 and 69 repair,Day 131. Invented for practice only.,planned,
+geometry,u07-2,,case,folded slanted segment without endpoints labeled,Day 131. Invented for practice only.,planned,
+geometry,u07-2,,case,bisected 86 degree angle,Day 132. Invented for practice only.,planned,
+geometry,u07-2,,case,off-line dot and crease through the dot,Day 133. Invented for practice only.,planned,
+geometry,u07-2,,term,inscribed angle,"review of geometry u07-1 [inscribed angle], planned only. Day 130. Recover the arc and contact arguments.",planned,no
+geometry,u07-2,,term,intercepted arc,"review of geometry u07-1 [intercepted arc], planned only. Day 130. Recover the arc and contact arguments.",planned,no
+geometry,u07-2,,term,central angle,"review of geometry u07-1 [central angle], planned only. Day 130. Recover the arc and contact arguments.",planned,no
+geometry,u07-2,,term,circumscribed angle,"review of geometry u07-1 [circumscribed angle], planned only. Day 130. Recover the arc and contact arguments.",planned,no
+geometry,u07-2,,term,tangent,"review of geometry u07-1 [tangent], planned only. Day 130. Recover the arc and contact arguments.",planned,no
+geometry,u07-2,,routine,trace the arc away from the vertex,"review of geometry u07-1 [trace the arc away from the vertex], planned only. Day 130. Match opposite arcs.",planned,
+geometry,u07-3,,term,degree,review of math-grade-4 u09-2 day 133 [degree]. Day 134. One of the 360 equal turns in a full turn.,planned,no
+geometry,u07-3,,term,sector,"review of math-grade-7 u03-2 [sector], planned only. Day 134. Trace the boundary between the spokes.",planned,no
+geometry,u07-3,,term,constant of proportionality,"review of math-grade-7 u02-1 [constant of proportionality], planned only. Day 137. Connect the multiplier to a fixed turn.",planned,no
+geometry,u07-3,,term,tree diagram,"review of math-grade-7 s08 [tree diagram], planned only. Day 143. Readiness only. Send evidence to day 144.",planned,no
+geometry,u07-3,,term,outcome,"review of math-grade-7 s08 [outcome], planned only. Day 143. Readiness only. Send evidence to day 144.",planned,no
+geometry,u07-3,,term,probability,"review of math-grade-7 s08 [probability], planned only. Day 143. Readiness only. Send evidence to day 144.",planned,no
+geometry,u07-3,,term,compound event,"review of math-grade-7 s08 [compound event], planned only. Day 143. Readiness only. Send evidence to day 144.",planned,no
+geometry,u07-3,,term,dilation,"review of math-grade-8 u02-1 [dilation], planned only. Day 136. Compare two radii about one center.",planned,no
+geometry,u07-3,,term,solve for,"review of algebra-i u02-2 [solve for], planned only. Days 134 and 135. Recover a missing quantity by reversing operations.",planned,no
+geometry,u07-3,,term,rearrange,"review of algebra-i u02-2 [rearrange], planned only. Days 134 and 135. Recover a missing quantity by reversing operations.",planned,no
+geometry,u07-3,,routine,Check in the original equation,"review of algebra-i u02-1 [Check in the original equation], planned only. Day 135. Verify the recovered radius.",planned,
+geometry,u07-3,,term,angle bisector,"review of geometry u01-1 [angle bisector], planned only. Days 135 and 138. Rebuild the two folds.",planned,no
+geometry,u07-3,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Days 135 and 138. Rebuild the two folds.",planned,no
+geometry,u07-3,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Day 136. Label the two lengths and their multiplier.",planned,no
+geometry,u07-3,,term,ratio,"review of geometry u03-1 [ratio], planned only. Day 136. Label the two lengths and their multiplier.",planned,no
+geometry,u07-3,,model,ratio-table,"review of geometry u03-1 [ratio-table], planned only. Day 136. Compare arc with radius. Release before day 139.",planned,
+geometry,u07-3,,term,similar,"review of geometry u03-2 [similar], planned only. Day 136. Match circles by moving the center and scaling.",planned,no
+geometry,u07-3,,term,Pythagorean theorem,"review of geometry u03-3 [Pythagorean theorem], planned only. Day 141. Mark the complete center-to-observer span.",planned,no
+geometry,u07-3,,term,leg,"review of geometry u03-3 [leg], planned only. Day 141. Mark the complete center-to-observer span.",planned,no
+geometry,u07-3,,term,hypotenuse,"review of geometry u03-3 [hypotenuse], planned only. Day 141. Mark the complete center-to-observer span.",planned,no
+geometry,u07-3,,term,area scale factor,"review of geometry u05-2 [area scale factor], planned only. Days 134 and 135. Check the power in inverse work.",planned,no
+geometry,u07-3,,term,square root,"review of geometry u05-2 [square root], planned only. Days 134 and 135. Check the power in inverse work.",planned,no
+geometry,u07-3,,model,alternating disk wedges,"review of geometry u05-3 [alternating disk wedges], planned only. Day 134. Recover the two whole measures.",planned,
+geometry,u07-3,,term,circumference,"review of geometry u05-3 [circumference], planned only. Days 134 to 141. Trace curved lengths and compare sections.",planned,no
+geometry,u07-3,,term,radius,"review of geometry u05-3 [radius], planned only. Days 134 to 141. Trace curved lengths and compare sections.",planned,no
+geometry,u07-3,,term,diameter,"review of geometry u05-3 [diameter], planned only. Days 134 to 141. Trace curved lengths and compare sections.",planned,no
+geometry,u07-3,,term,circle,"review of geometry u05-3 [circle], planned only. Days 134 to 141. Trace curved lengths and compare sections.",planned,no
+geometry,u07-3,,term,sphere,"review of geometry u05-3 [sphere], planned only. Days 134 to 141. Trace curved lengths and compare sections.",planned,no
+geometry,u07-3,,routine,carry the unit through each product,"review of geometry u05-3 [carry the unit through each product], planned only. Days 134 to 139. Check the dimension of each measure.",planned,
+geometry,u07-3,,term,estimate,"review of geometry u05-4 [estimate], planned only. Days 140 and 141. Check a design or identify a limit of the model.",planned,no
+geometry,u07-3,,term,idealization,"review of geometry u05-4 [idealization], planned only. Days 140 and 141. Check a design or identify a limit of the model.",planned,no
+geometry,u07-3,,term,model,"review of geometry u05-4 [model], planned only. Days 140 and 141. Check a design or identify a limit of the model.",planned,no
+geometry,u07-3,,term,units,"review of geometry u05-4 [units], planned only. Days 140 and 141. Check a design or identify a limit of the model.",planned,no
+geometry,u07-3,,term,design,"review of geometry u05-4 [design], planned only. Days 140 and 141. Check a design or identify a limit of the model.",planned,no
+geometry,u07-3,,routine,Private correction and fresh retry,"review of geometry u06-4 [Private correction and fresh retry], planned only. Day 143. Revise before independent transfer.",planned,
+geometry,u07-3,,term,arc length,Day 134. Distance measured along the boundary between marked points on the specified path.,planned,yes
+geometry,u07-3,,term,radian,Day 137. An angle unit given by an arc one radius long.,planned,yes
+geometry,u07-3,,term,unit circle,Day 137. A circle whose radius measures one unit.,planned,yes
+geometry,u07-3,,term,horizon,Day 141. The surface contact at the limit of straight sight in this model.,planned,yes
+geometry,u07-3,,model,folded disk with equal sector shares,Day 134. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-3,,routine,trace the boundary and shade the matching share,Day 134. Rehearse on paper before the independent response.,planned,
+geometry,u07-3,,notation,s = (d/360)2πr and A = (d/360)πr²,Day 134. Tie symbols to the labeled sweep and units.,planned,
+geometry,u07-3,,case,three eighths of a folded disk,Day 134. Invented for practice only.,planned,
+geometry,u07-3,,case,radius ten at seventy-two degrees,Day 134. Invented for practice only.,planned,
+geometry,u07-3,,case,Day 134 evidence: tripled radius-nine sector with an eighty-degree gap,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,120 degree sector with arc twelve pi,Day 135. Invented for practice only.,planned,
+geometry,u07-3,,routine,request a hidden sector measurement,Day 135. Rehearse on paper before the independent response.,planned,
+geometry,u07-3,,case,Day 135 evidence: paired areas twenty-four pi and one hundred fifty pi,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,investigation,straighten the string on equal turns and compare quotients,Day 136. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-3,,case,quarter turns with thirty and sixty millimeter radii,Day 136. Invented for practice only.,planned,
+geometry,u07-3,,case,Day 136 evidence: concentric tracks separated by h,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,model,unit-circle,Day 137. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-3,,material,precut radius-length string,Day 137. A marked flexible paper strip also works.,planned,
+geometry,u07-3,,investigation,count radius spans in a half turn,Day 137. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-3,,notation,θ = s/r and s = rθ,Day 137. Tie symbols to the labeled sweep and units.,planned,
+geometry,u07-3,,notation,2π radians = 360 degrees,Day 137. Tie symbols to the labeled sweep and units.,planned,
+geometry,u07-3,,case,Day 137 evidence: clockwise turn from the top dot on a unit circle,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,144 degree share and separate seven pi sixths,Day 138. Invented for practice only.,planned,
+geometry,u07-3,,case,Day 138 evidence: dial consistency for 250 degrees and five pi ninths,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,notation,A = r²θ/2,Day 139. Tie symbols to the labeled sweep and units.,planned,
+geometry,u07-3,,case,Ferris wheel radius twenty-four and period one hundred seconds,Day 139. Invented for practice only.,planned,
+geometry,u07-3,,case,Day 139 evidence: fabric and trim for a 225 degree fan,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Ren and Sol pizza slices by area per token,Day 140. Invented for practice only.,planned,
+geometry,u07-3,,case,equal pizza split for ten,Day 140. Invented for practice only.,planned,
+geometry,u07-3,,case,Day 140 evidence: mosaic budget from a 54 degree rim view,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,model,tangent sightline in a spherical cross section,Day 141. Connect the drawing to the written argument or measure.,planned,
+geometry,u07-3,,investigation,quadruple height on an invented planet,Day 141. Use individual records and compare mathematical reasons.,planned,
+geometry,u07-3,,case,thousand kilometer planet with heights 0.02 and 0.08,Day 141. Invented for practice only.,planned,
+geometry,u07-3,,case,Day 141 evidence: beam between two beacons above radius 450,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E1 two directions at T on circle O,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E2a and E2b 132 degree central sweep and tangents from P,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E2c diameter UV and rim point W,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E2d chord at distance three with radius five,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E3a and E3b unmarked triangles 6 8 11 and 5 7 9,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E4 cyclic ABCD with A at 76 degrees,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 142 evidence: E5 dilation and sectors at four pi sevenths,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,routine,four concurrent circle revision groups,Day 143. Rehearse on paper before the independent response.,planned,
+geometry,u07-3,,case,Day 143 evidence: inward from a 39 degree tangent opening,"Reserved for independent work. Also protect the straight-angle claim on a diameter, contact radius from marked I and fixed-angle area change from radius 8 to 12. Do not use in rehearsal.",planned,
+geometry,u07-3,,case,Day 143 evidence: offset from chord forty-eight radius twenty-six,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 143 evidence: added point M opposite 117 degree angle,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 143 evidence: sector of radius fifteen with arc eighteen,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,Day 143 evidence: N2 fair A to D spinner followed by card one or two,Reserved for independent work. Do not use in rehearsal.,planned,
+geometry,u07-3,,case,whole measures at radius eleven,Day 134. Invented for practice only.,planned,
+geometry,u07-3,,case,two scaled dimensions at factor five,Day 135. Invented for practice only.,planned,
+geometry,u07-3,,case,slide and scale radius twenty-one to twenty-eight,Day 136. Invented for practice only.,planned,
+geometry,u07-3,,case,scale thirty-six millimeters by five sixths,Day 137. Invented for practice only.,planned,
+geometry,u07-3,,case,quarter turn and separate sixty degree equivalence,Day 137. Invented for practice only.,planned,
+geometry,u07-3,,case,fold a paper corner in half,Day 138. Invented for practice only.,planned,
+geometry,u07-3,,case,three fifths length multiplier,Day 139. Invented for practice only.,planned,
+geometry,u07-3,,case,base angles of fifty-eight degrees,Day 140. Invented for practice only.,planned,
+geometry,u07-3,,case,150 degree conversion repair,Day 140. Invented for practice only.,planned,
+geometry,u07-3,,case,forty and forty-one right triangle,Day 141. Invented for practice only.,planned,
+geometry,u07-3,,case,rim angle of forty-one degrees repair,Day 141. Invented for practice only.,planned,
+geometry,u07-3,,case,whole measures at radius twenty-three,Day 143. Invented for practice only.,planned,
+geometry,u07-3,,term,right triangle,"review of geometry u03-3 [right triangle], planned only. Day 141. Locate the contact.",planned,no
+geometry,u07-3,,term,central angle,"review of geometry u07-1 [central angle], planned only. Days 140 to 143. Use the appropriate angle and contact proof.",planned,no
+geometry,u07-3,,term,inscribed angle,"review of geometry u07-1 [inscribed angle], planned only. Days 140 to 143. Use the appropriate angle and contact proof.",planned,no
+geometry,u07-3,,term,tangent,"review of geometry u07-1 [tangent], planned only. Days 140 to 143. Use the appropriate angle and contact proof.",planned,no
+geometry,u07-3,,term,intercepted arc,"review of geometry u07-1 [intercepted arc], planned only. Days 140 to 143. Use the appropriate angle and contact proof.",planned,no
+geometry,u07-3,,term,circumcircle,"review of geometry u07-2 [circumcircle], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
+geometry,u07-3,,term,incircle,"review of geometry u07-2 [incircle], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
+geometry,u07-3,,term,incenter,"review of geometry u07-2 [incenter], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
+geometry,u07-3,,term,circumcenter,"review of geometry u07-2 [circumcenter], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
+geometry,u07-3,,term,cyclic quadrilateral,"review of geometry u07-2 [cyclic quadrilateral], planned only. Days 142 and 143. Assess and repair the distinct center conditions.",planned,no
+geometry,u08-1,,term,probability,"review of math-grade-7 s08 [probability], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,chance,"review of math-grade-7 s08 [chance], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,probability model,"review of math-grade-7 s08 [probability model], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,outcome,"review of math-grade-7 s08 [outcome], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,event,"review of math-grade-7 s08 [event], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,sample space,"review of math-grade-7 s08 [sample space], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,compound event,"review of math-grade-7 s08 [compound event], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,equally likely,"review of math-grade-7 s08 [equally likely], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,uniform,"review of math-grade-7 s08 [uniform], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,trial,"review of math-grade-7 s08 [trial], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,observed frequency,"review of math-grade-7 s08 [observed frequency], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,relative frequency,"review of math-grade-7 s08 [relative frequency], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,organized list,"review of math-grade-7 s08 [organized list], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,term,tree diagram,"review of math-grade-7 s08 [tree diagram], planned only. Days 144 to 146. Recover meanings from visible paths and class tallies.",planned,no
+geometry,u08-1,,model,tree-diagram,"review of math-grade-7 s08 [tree-diagram], planned only. Day 144 rebuilds both stages. Day 146 links leaves to event fractions.",planned,
+geometry,u08-1,,case,Day 143 evidence: N2 fair A to D spinner followed by card one or two,"review of geometry u07-3 [Day 143 evidence: N2 fair A to D spinner followed by card one or two], planned only. Use only the existing diagnostic to choose the day 144 group.",planned,
+geometry,u08-1,,term,sector,"review of geometry u07-3 [sector], planned only. Day 144. Find a turn share from an angle.",planned,no
+geometry,u08-1,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Day 145. Fold endpoints together.",planned,no
+geometry,u08-1,,term,side-angle-side,"review of geometry u02-1 [side-angle-side], planned only. Day 146. Identify the angle between the known sides.",planned,no
+geometry,u08-1,,material,paper spinner,"review of geometry u05-1 [paper spinner], planned only. Day 144. Read the three equal sectors.",planned,
+geometry,u08-1,,term,subset,Day 144. Select outcomes of the space by a shared property.,planned,yes
+geometry,u08-1,,notation,P(event),Day 144. Read the chance of the named set of results.,planned,
+geometry,u08-1,,model,ordered outcome grid,Day 146. Match each row to a first branch and each entry to a path.,planned,
+geometry,u08-1,,routine,pair each first label with every allowed ending,Day 146. Audit a tree by rows of a list.,planned,
+geometry,u08-1,,routine,update the running share,Day 145. Carry forward both the hits and the trials.,planned,
+geometry,u08-1,,material,two-sided chance tokens,Days 144 and 145. Use paper alternatives and count the set back.,planned,
+geometry,u08-1,,material,opaque draw bag,Days 144 and 145. Use paper alternatives and count the set back.,planned,
+geometry,u08-1,,material,labeled category slips,Days 144 and 145. Use paper alternatives and count the set back.,planned,
+geometry,u08-1,,investigation,twenty paired coin tosses,Day 144. Pool ten trios and compare matches with a uniform model.,planned,
+geometry,u08-1,,investigation,repeated slip pairs with replacement,Day 145. Compare two batches and the cumulative tally.,planned,
+geometry,u08-1,,case,fair cube multiples of three in eleven of thirty rolls,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,U and V with an independent three-sector spin,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,120 degree turn share,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,matching ordered pairs with nine of twenty fallback,Day 144. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,Day 144 evidence: nine-stop dial with seven hits in 162 pairs,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-1,,case,folding a 74 millimeter segment,Day 145. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,J through N slip matches and two further hypothetical batches,Day 145. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,Day 145 evidence: ten lights in 26 trials with five active keys of thirteen,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-1,,case,five hits in ten and an eleventh trial,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,included 46 degrees with sides thirteen and seventeen,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,W through Z with endings zero through two,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,north or south with five gates,Day 146. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-1,,case,Day 146 evidence: P Q R code with an extra ending after R,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-2,,term,two-way table,"review of algebra-i u03-1 [two-way table], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,relative frequency,"review of algebra-i u03-1 [relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,joint frequency,"review of algebra-i u03-1 [joint frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,marginal frequency,"review of algebra-i u03-1 [marginal frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,joint relative frequency,"review of algebra-i u03-1 [joint relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,marginal relative frequency,"review of algebra-i u03-1 [marginal relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,conditional relative frequency,"review of algebra-i u03-1 [conditional relative frequency], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,association,"review of algebra-i u03-1 [association], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,categorical data,"review of algebra-i u03-1 [categorical data], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,cell,"review of algebra-i u03-1 [cell], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,margin,"review of algebra-i u03-1 [margin], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,row,"review of algebra-i u03-1 [row], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,term,column,"review of algebra-i u03-1 [column], planned only. Day 147. Reconstruct counts and shares from a category sort. No new Algebra I score.",planned,no
+geometry,u08-2,,model,two-way-table,"review of algebra-i u03-1 [two-way-table], planned only. Day 147. Connect margins to reference groups.",planned,
+geometry,u08-2,,routine,Cover outside the given group,"review of algebra-i u03-1 [Cover outside the given group], planned only. Day 147. Expose the eligible records before dividing.",planned,
+geometry,u08-2,,routine,"One tally per object, then audit the tray","review of math-grade-3 u01-1 [One tally per object, then audit the tray]. Day 147. Reconcile the four cells to the collection.",planned,
+geometry,u08-2,,term,perimeter,"review of geometry u06-4 [perimeter], planned only. Day 147. Recover side lengths from coordinates.",planned,no
+geometry,u08-2,,term,angle-angle,"review of geometry u03-2 [angle-angle], planned only. Day 148. Verify two corresponding angle pairs.",planned,no
+geometry,u08-2,,term,angle bisector,"review of geometry u01-1 [angle bisector], planned only. Day 149. Fold the rays together.",planned,no
+geometry,u08-2,,case,north or south with five gates,"review of geometry u08-1 [north or south with five gates], planned only. Day 147. Repair partial paths.",planned,
+geometry,u08-2,,term,subset,"review of geometry u08-1 [subset], planned only. Day 148. Select faces by a property.",planned,no
+geometry,u08-2,,term,conditional probability,Day 147. Name the chance within the group that remains.,planned,yes
+geometry,u08-2,,term,given,Day 147. Name the chance within the group that remains.,planned,yes
+geometry,u08-2,,term,union,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,intersection,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,complement,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,overlap,"Day 148. Locate both, either including both, and all outcomes outside a named event.",planned,yes
+geometry,u08-2,,term,addition rule,Day 149. Subtract one shared weight. Disjoint sets have zero overlap.,planned,yes
+geometry,u08-2,,term,mutually exclusive,Day 149. Subtract one shared weight. Disjoint sets have zero overlap.,planned,yes
+geometry,u08-2,,term,and,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,term,or,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,term,not,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,term,double counting,Days 148 and 149. Interpret familiar language in a finite outcome space.,planned,no
+geometry,u08-2,,notation,P(A or B) = P(A) + P(B) − P(A and B),Day 149. Count the shared region once.,planned,
+geometry,u08-2,,model,Venn diagram,Day 148. Use two loops inside a visible sample space.,planned,
+geometry,u08-2,,material,number cube,Day 147. Read six labeled faces or use a paper spinner.,planned,
+geometry,u08-2,,routine,pair the marks in the overlap,Day 149. Erase a single duplicate per shared result.,planned,
+geometry,u08-2,,case,opposite rectangle corners negative two three and five eight,Day 147. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,striped and plain triangles and circles with counts 3 6 5 6,Day 147. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,cube parity against a cut below four,Day 147. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,Day 147 evidence: 31 lanterns classified by position and tassels,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-2,,case,triangle angle sets 38 and 65 against 77 and 38,Day 148. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,even cube faces and faces above four,Day 148. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,odd numbers and multiples of three through ten,Day 148. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,Day 148 evidence: seven stamps with curls and dots,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-2,,case,folding a 94 degree angle,Day 149. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,decimal regions with weights 0.21 0.16 0.32 0.31,Day 149. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,disjoint cube faces below three and above five,Day 149. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-2,,case,Day 149 evidence: 41 badge report with borders pins and seven shared,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,term,coordinate proof,"review of geometry u06-4 [coordinate proof], planned only. Day 150. Compare opposite diagonal midpoints.",planned,no
+geometry,u08-3,,term,midpoint,"review of geometry u06-4 [midpoint], planned only. Day 150. Compare opposite diagonal midpoints.",planned,no
+geometry,u08-3,,term,area,"review of geometry u06-4 [area], planned only. Day 152. Find a triangle base and altitude on the grid.",planned,no
+geometry,u08-3,,term,scale factor,"review of geometry u03-1 [scale factor], planned only. Days 151 and 155. Multiply segment lengths.",planned,no
+geometry,u08-3,,term,inscribed angle,"review of geometry u07-1 [inscribed angle], planned only. Day 153. Read the intercepted arc.",planned,no
+geometry,u08-3,,term,perpendicular bisector,"review of geometry u01-1 [perpendicular bisector], planned only. Day 154. Find a line of equal distances.",planned,no
+geometry,u08-3,,term,sector,"review of geometry u07-3 [sector], planned only. Day 157. Rebuild a fractional turn.",planned,no
+geometry,u08-3,,routine,Private correction and fresh retry,"review of geometry u07-3 [Private correction and fresh retry], planned only. Day 157. Separate revision from the unscored transfer.",planned,
+geometry,u08-3,,case,even cube faces and faces above four,"review of geometry u08-2 [even cube faces and faces above four], planned only. Day 150. Restore only the missing copy or remove an extra one.",planned,
+geometry,u08-3,,term,conditional probability,"review of geometry u08-2 [conditional probability], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,given,"review of geometry u08-2 [given], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,overlap,"review of geometry u08-2 [overlap], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,addition rule,"review of geometry u08-2 [addition rule], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,union,"review of geometry u08-2 [union], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,complement,"review of geometry u08-2 [complement], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,term,intersection,"review of geometry u08-2 [intersection], planned only. Days 150 to 157. Restore meanings from diagrams and counts.",planned,no
+geometry,u08-3,,model,two-way-table,"review of geometry u08-2 [two-way-table], planned only. Day 151. Link to conditional notation. Compare with trees on day 154.",planned,
+geometry,u08-3,,routine,Cover outside the given group,"review of geometry u08-2 [Cover outside the given group], planned only. Days 151 to 154. Label the reference total.",planned,
+geometry,u08-3,,term,subset,"review of geometry u08-1 [subset], planned only. Day 155. Define which outcomes win.",planned,no
+geometry,u08-3,,model,tree-diagram,"review of math-grade-7 s08 [tree-diagram], planned only. Day 151. Attach conditional weights and multiply along a branch.",planned,
+geometry,u08-3,,term,independent events,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,dependent events,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,independence,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,joint probability,Day 150. Compare the probability of both events with the product of the two whole-space probabilities.,planned,yes
+geometry,u08-3,,term,multiplication rule,Day 151. Read a branch in the group left by the first event.,planned,yes
+geometry,u08-3,,term,without replacement,Day 151. Read a branch in the group left by the first event.,planned,yes
+geometry,u08-3,,term,base rate,"Day 153. Use only invented, impersonal screening counts.",planned,yes
+geometry,u08-3,,term,false positive,"Day 153. Use only invented, impersonal screening counts.",planned,yes
+geometry,u08-3,,term,fair game,Day 155. Equal winning probabilities in a two-player game with no ties.,planned,yes
+geometry,u08-3,,term,empirical distribution,Days 150 to 154. Teacher language for counts and weights.,planned,no
+geometry,u08-3,,term,reference group,Days 150 to 154. Teacher language for counts and weights.,planned,no
+geometry,u08-3,,term,branch probability,Days 150 to 154. Teacher language for counts and weights.,planned,no
+geometry,u08-3,,notation,P(A and B) = P(A)P(B),Day 150. This equality characterizes independence.,planned,
+geometry,u08-3,,notation,P(A given B) = P(A and B)/P(B),Day 151. Require a positive denominator.,planned,
+geometry,u08-3,,notation,P(A)P(B given A) = P(B)P(A given B),Day 151. Recover the joint probability from either positive starting group.,planned,
+geometry,u08-3,,routine,reverse the restriction and label each factor,Day 151. Keep the joint set fixed.,planned,
+geometry,u08-3,,routine,compare a trial log with the model,Day 154. Keep a sample conclusion local.,planned,
+geometry,u08-3,,routine,four concurrent probability revision groups,Day 157. Repair one step and transfer alone.,planned,
+geometry,u08-3,,model,weighted path tree,Day 151. Sum weights when different paths have different chances.,planned,
+geometry,u08-3,,material,blank game cards,Day 154. Students label four equal cards in each trio.,planned,
+geometry,u08-3,,investigation,tall and low dot game,Day 154. Seven draws with replacement per trio. Compare table and tree.,planned,
+geometry,u08-3,,investigation,three-toss rule revision and validation,Day 155. Independent assessment only. Keep written feedback for day 156.,planned,
+geometry,u08-3,,case,diagonal midpoints meeting at two five,Day 150. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,cube parity with four thresholds,Day 150. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 150 evidence: long ridged tile inventory of 77,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,length 44 at three quarters,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,80 fictional plants with 18 observed,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,eight signs with five arrows and three striped,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,three triangle and two square counters without replacement,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,park hill lake routes with one fork,Day 151. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 151 evidence: multiples of three and numbers above eight through fifteen,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,coordinate triangle with base nine and height six,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,high and low notes by round,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,shift opening counts 3 8 9 7,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,ink and pencil strokes 9 3 6 2,Day 152. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 152 evidence: fast runs and chimes across 49 records,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,146 degree intercepted arc,Day 153. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,500 fictional records with 60 flags including 40 cases,Day 153. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 153 evidence: 1000 fictional records with 18 and 98 positive flags,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,horizontal segment from negative seven to three at height four,Day 154. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,seven draws per trio and fallback 17 13 11 29,Day 154. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 154 evidence: star landings on jumps and slides,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,length 39 at two thirds,Day 155. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,ten regions split seven to three or five apiece,Day 155. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,independent coin and three-sector spinner with two winning pairs,Day 155. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 155 evidence: E0a three ordered tosses first heads and all matching,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 155 evidence: E0b union rule and six trial fallback,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 155 evidence: coin game stopping immediately on tails,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E1a and E1b four red and two blue labeled discs,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E2 sun moon shape counts 8 16 12 24,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E3 clay and morning workshop choices,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 156 evidence: E4a and E4b linked game and draw tests,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,135 degree sector fraction,Day 157. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,two starts four endings and missing path,Day 157. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,fourteen record margin repair,Day 157. Invented for practice. Keep separate from assessment.,planned,
+geometry,u08-3,,case,Day 157 evidence: even or below five on zero through ten,"Invented for practice. Reserve for independent evidence along with unequal red and blue branches, letter complement a through g, tied twelve-trial log and reversed shares on 24 tags.",planned,
+geometry,u08-3,,case,Day 157 evidence: wrapped and stamped parcels with changed condition,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 157 evidence: five numbered keys and four numbered rings,Invented for practice. Reserve for independent evidence.,planned,
+geometry,u08-3,,case,Day 157 evidence: 32 turns with thirteen left and sixteen scores,Invented for practice. Reserve for independent evidence.,planned,
