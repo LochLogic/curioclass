@@ -7,7 +7,7 @@ credit: ours
 ---
 # Follow the base
 
-Draw a height to the bottom side on the first copy. Turn the second copy and use its shortest side. Explain your choice of vertex. On a fresh sketch use base 14 and outside height 5 to find area.
+Draw a height to the bottom side on the first copy. Turn the second copy so its slanted shorter side is at the bottom and draw the height to that side. Explain your choice of vertex. On a fresh sketch use base 14 and outside height 5 to find the area.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="530" height="257" viewBox="0 0 530 257" style="max-width:100%;height:auto" role="img" aria-label=""><path d="M18 132h109l93 -91Z" fill="none" stroke="#172e42" stroke-width="1.7"/><path d="M273 132h109l93 -91Z" fill="none" stroke="#172e42" stroke-width="1.7"/></svg>
 

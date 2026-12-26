@@ -11,7 +11,7 @@ teacher_note: Keep B covered until the dated response to A. Read both at release
 
 ## Report A
 
-Invented for practice. The unbranched gas in T2 burned completely in excess oxygen. Infrared spectroscopy identified carbon dioxide by its light absorption pattern. A tentative explanation calls it the only product.
+Invented for practice. The unbranched C4H10 gas burned completely in excess oxygen. Infrared spectroscopy identified carbon dioxide by its light absorption pattern. A tentative explanation calls it the only product.
 
 Date your first account before lifting the cover.
 
