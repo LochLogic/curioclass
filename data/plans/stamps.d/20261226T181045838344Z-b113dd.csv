@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:physics:4,docs/courses/physics/s04.md,ee3d0adc879deee5,2026-12-26,docs/reviews/physics/stamp-read-physics-u4-delta-1226.md,Claude contributor read,pass,delta,,"ss:physics=docs/courses/physics/scope-and-sequence.md@8598f0c41fb1262b; data/plans/physics/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@0bf8ffc05d8191b2",,
