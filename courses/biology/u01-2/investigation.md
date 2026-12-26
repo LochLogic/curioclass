@@ -29,6 +29,10 @@ Keep private values off this page. Attach any dated changes.
 
 Day 7 change and remaining limit ______________________
 
+Conclusion from all readings, agreement and smallest step ______
+
+Claim if one reading were left out ______ Other explanation ______
+
 Written feedback ____________________________________
 
 Day 9 revision and reason ____________________________
