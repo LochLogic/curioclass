@@ -8,10 +8,10 @@ from_day,to_day,what,where,minutes,error,note
 4,5,s01-E1,repair,4,A,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For Q1 repair A with a question word or C with the three-way sort. Require a fresh researchable builder question for either."
 4,5,s01-E2,repair,0,B,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
 4,5,s01-E3,repair,0,D,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
-4,5,s01-E4,repair,0,E,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
-4,5,s01-E5,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
-4,5,s01-E6,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. Use future marbles for this chance sort only."
-4,5,s01-E7,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job."
+4,5,s01-E4,repair,0,E,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S1 (remembered count), give s01-X5g for E or F."
+4,5,s01-E5,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S2 (height), give s01-X5h for F or G."
+4,5,s01-E6,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S3 (future spin), give s01-X5f for C or G. Use future marbles for this chance sort only."
+4,5,s01-E7,repair,0,G,"Return during self-check. Two minutes for notebook corrections or park review, then two together and nine alone on the assigned job. For S4 (show year), give s01-X5h for F or G."
 5,6,s01-X5a,Warm-up,1,A,File before day 6. Return privately for the opening note check. One shared minute for all routes.
 5,6,s01-X5b,Warm-up,0,A,File before day 6. Return privately for the opening note check. One shared minute for all routes.
 5,6,s01-X5c,Warm-up,0,B,File before day 6. Return privately for the opening note check. One shared minute for all routes.
