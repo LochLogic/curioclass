@@ -17,7 +17,7 @@ Our seeds sprouted!
 
 Sender | Router | Network A | Network B | Reader
 
-Pass the news along the row. Trace each link on scrap.
+Walk one clear link, pass by hand and return. The reader starts the reply. Pass seated if needed. Trace each link on scrap.
 
 Network A [●─●] ─── Network B [●─●]
 
