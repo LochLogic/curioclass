@@ -229,3 +229,45 @@ from_day,to_day,what,where,minutes,error,note
 453,455,sC-453a sC-453b sC-453c sC-453d sC-453w sC-453t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 454,455,sC-454t,Return,1,,Return second visit feedback privately. Mark only observed features.
 455,456,sC-455a sC-455b sC-455c sC-455d sC-455e sC-455f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+207,208,s09-X207,own,5,E,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+208,209,s09-X208,own,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. Echo the partner choice during Warm-up for D.
+209,210,s09-X209,Warm-up,5,D,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+210,211,s09-X210,Warm-up,5,C,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+211,212,s09-X211,Warm-up,5,C,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+212,213,s09-X212a s09-X212b,Warm-up,5,A,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+213,214,s09-X213,Warm-up,5,A,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+214,215,s09-X214,Warm-up,5,F,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+215,216,s09-X215,Warm-up,5,B,"Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. If 216 folds into 217, return these charts and test the shelf reason in the first five minutes of 217."
+216,217,s09-X216,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. Only when 216 runs separately. With 216 folded in there is no ticket. Return 215 charts instead.
+217,218,s09-X217,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+218,219,s09-X218,Warm-up,5,D,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. In 20-minute periods return feedback at the opening and give the full five-minute repair during independent work.
+219,220,s09-X219,Warm-up,5,G,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+220,221,s09-X220,Warm-up,5,B,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form.
+221,222,s09-X221a s09-X221b,Warm-up,5,H,Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. In 20-minute periods reopen at the start of 222 and give the five-minute H repair during independent work.
+222,223,s09-X222,own,5,B,"Return privately or reopen kept work. Include unheard pairs in the scan. Contrast and retry the missed form. On 226 preplace unfinished tickets separately. Finish privately in the first five-minute rotation outside the teacher group before opening matching feedback, then resume rehearsal. In 20-minute periods start the solo sketch during rehearsal and give the 3:20 repair after visits. On short 226 use the first five free minutes outside visits for private completion."
+223,226,s09-X223a s09-X223b,Test,5,A,"Return during setup. Check cart features against preferences. On 226 preplace unfinished tickets separately. Finish privately in the first five-minute rotation outside the teacher group before opening matching feedback, then resume rehearsal. On short 226 complete privately outside visits before feedback. After visits run A alongside B, C and D."
+223,226,s09-X223c,Link,5,B,"Test the detail against the need. On 226 preplace unfinished tickets separately. Finish privately in the first five-minute rotation outside the teacher group before opening matching feedback, then resume rehearsal. On short 226 complete privately outside visits before feedback. After visits run B alongside A, C and D."
+224,226,s09-I1a s09-I1b s09-I1c1 s09-I1c2 s09-I1d s09-I2 s09-I3,Return,2,,Privately return papers and visit feedback including early speakers. Route by first missing form. In 20-minute periods include 222 and 223 visits. Open preplaced feedback with the other returns after the last visit on 226.
+225,226,s09-I3b,Return,1,,Privately return papers and visit feedback including early speakers. Route by first missing form. In 20-minute periods include the last five visits on 226. Give feedback at the common return after minute ten.
+226,228,s09-R226a s09-R226b s09-R226c s09-R226d,own,1,,Close repairs on 226. Preplace marked retries and observed reply cues in private folders for 228. Children find their cue while taking out their picture labels. No further group or public response.
+227,228,s10-X227a s10-X227b,own,4,A,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+228,229,s10-X228,Warm-up,5,E,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+229,230,s10-X229,Warm-up,5,A,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+230,231,s10-X230,Warm-up,5,G,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+231,232,s10-X231a s10-X231b,Warm-up,5,B,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+232,233,s10-X232,Warm-up,5,D,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+233,234,s10-X233a s10-X233b s10-X233c,Warm-up,5,C,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+234,235,s10-X234a s10-X234b,Warm-up,5,D,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+235,236,s10-X235,Warm-up,5,F,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+236,237,s10-X236a s10-X236b s10-X236c,Warm-up,5,E,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+237,238,s10-X237,Warm-up,5,B,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+238,239,s10-X238,Warm-up,5,B,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+239,240,s10-X239,Warm-up,5,G,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+240,241,s10-X240,Warm-up,5,D,Return privately or reopen kept work. Scan all retries. Hear previously unheard children first today. Use the parallel solo group for the other missed form.
+241,242,s10-X241,Warm-up,1,G,Use private picture cue and independent trace. Live follow-up on 245.
+228,229,s10-Q1 s10-Q2,own,1,,Retrieval retried on 228. Return private cue with picture labels.
+242,245,s10-X242,return,1,,Return mixed records. Route C or B to the matching repair.
+243,244,s10-I2a s10-I2b s10-I2c,Return,3,,Private written cue for light only. Revise independently before scoring on 244.
+243,245,s10-I1a s10-I1b s10-I1c s10-I1d1 s10-I1d2,return,1,,Return listening sheets including early group and revised light pages.
+244,245,s10-I3a1 s10-I3a2 s10-I3b1 s10-I3b2 s10-I3b3,return,1,,Give private talk feedback to all three groups. Finish missing turns before sharing.
+245,248,s10-R245a s10-R245c s10-R245b s10-R245d s10-R245e s10-R245f,Return,1,,Close repair on 245. Preplace private marked slips with the return folders on 248. No repair on 246. Record only heard speech.

@@ -709,3 +709,142 @@ s08-P200-2,Puts then after both actions.,,,M,Touch the start of the second actio
 s08-P201-2,Points to Ana after the change.,,,J,Match the new name to the portrait.
 s08-P202-2,Shows only the practice cape.,,,x,Use the retained reminder beside the trip.
 s08-P203-1,Indicates the nod.,,,x,Mime the wink once.
+s09-X207,Let’s hang the map.,,,E,"Which should go up, the map or the mural? Accept any open question about this choice."
+s09-X208,Poems alone.,,,B,"Either side with a reason. Yes, riddles let us guess. Or poems because we can say them together."
+s09-X208,My shoe is red.,,,D,"Either side with a reason. Yes, riddles let us guess. Or poems because we can say them together."
+s09-X209,I have a train.,,,D,"Respond to playing together. I agree, we can take turns driving. Or I disagree, some might wait."
+s09-X210,What time it is.,,,C,Where to hang the clock.
+s09-X211,Marks pear votes.,,,C,All five dots on the lower strip.
+s09-X212a,Marks the opinion bubble for the visible lid.,,,A,Fact with a mark on the lid.
+s09-X212b,Fact because the speaker says so.,,,A,Opinion with a mark on the bubble.
+s09-X213,It’s a fact because you said so.,,,A,It tells a preference. People can like different sounds.
+s09-X214,Use the big one because it stays still. Credit reasoning separately.,,,F,"The big mat stays still, so we should use it. Accept any clear fact-first link."
+s09-X215,Wall because both are red.,,,B,"Wall with empty hooks or equivalent relevant evidence, including full door hooks."
+s09-X216,Put it there because it’s a desk.,,,B,Use the back desk because we can plug it in there.
+s09-X217,Shelf because it’s blue.,,,B,Window because light comes in.
+s09-X218,Repeats Singing over peers.,,,D,You want singing. Let’s guess songs so we get both. Accept any reasoned uptake toward agreement even without consensus.
+s09-X219,Here so all see with no place shown.,,,G,Here so everyone sees becomes a door sketch with Star on door so all see. The child explains “I named the door instead of pointing.” Look for a clear place and reason without the gesture and an explanation of what changed for the visitor.
+s09-X220,Clap with only I like it.,,,B,Either song with a matching reason. Echo because we can join after hearing it. Accept a revised vote. Count votes apart from language.
+s09-X221a,Marks a join but shows neither idea.,,,H,"A pictured choice and reason, such as saving paper to draw on. Accept a gap identified and repaired during the check."
+s09-X221b,Because is a long word.,,,H,Save scraps because we can draw on them. Because tells why. Accept so introducing a choice or noticing and repairing a gap.
+s09-X222,This jar because it’s a jar in both modes.,,,B,Same supported message in both modes. Use the whole jar because counters stay in. Accept a labeled sketch.
+s09-X223a,Opinion just because a speaker reported it.,,,A,Fact.
+s09-X223b,Fact because the speaker said it.,,,A,Opinion.
+s09-X223c,Table with only a heart.,,,B,Table with motion marks at easel. Accept any grounded link. Judge use separately from category marks.
+s09-I1a,Which book to read.,,,C,Where the extra return bin goes. Accept bin with a location question mark. Clarify a rug alone.
+s09-I1b,"Monday rug, six dots.",,,C,"Tuesday rug, four dots."
+s09-I1c1,Fact only on the speaker’s authority.,,,A,Fact linked to the Monday window dot.
+s09-I1c2,Fact because someone said so.,,,A,Opinion linked to personal taste such as a heart.
+s09-I1d,Window linked to larger rug counts.,,,B,"Link rug to larger rug counts on both days. Accept bracket, tracing or equivalent comparison."
+s09-I2,1 and 2 sink alone.,,,B,"1 and 2 sink sketch labeled more spills. 3 and 4 Keep it at the sink because there were four puddles there Monday. 5 and 6 Sink had more both days, even when cart had none. Accept other grounded proposals. Record class reason separately."
+s09-I2,3 and 4 sink is my favorite.,,,B,"1 and 2 sink sketch labeled more spills. 3 and 4 Keep it at the sink because there were four puddles there Monday. 5 and 6 Sink had more both days, even when cart had none. Accept other grounded proposals. Record class reason separately."
+s09-I2,5 and 6 sinks need towels.,,,B,"1 and 2 sink sketch labeled more spills. 3 and 4 Keep it at the sink because there were four puddles there Monday. 5 and 6 Sink had more both days, even when cart had none. Accept other grounded proposals. Record class reason separately."
+s09-I3,"My favorite, with no evidence.",,,B,"1 and 2 No, round. Kids wait here. 3 and 4 I disagree. Give round paper because five waited. 5 and 6 You chose square, but round ran out twice and five waited. Give round the tray. Accept other supported replies. Record evidence and uptake separately. On 223 reverse both names. Square needs paper, answer round."
+s09-I3,Let’s play cards.,,,D,"1 and 2 No, round. Kids wait here. 3 and 4 I disagree. Give round paper because five waited. 5 and 6 You chose square, but round ran out twice and five waited. Give round the tray. Accept other supported replies. Record evidence and uptake separately. On 223 reverse both names. Square needs paper, answer round."
+s09-I3b,"My favorite, with no evidence.",,,B,"1 and 2 No, square. Kids wait here. 3 and 4 I disagree. Give square paper because five waited. 5 and 6 You chose round, but square ran out twice and five waited. Give square the tray. Accept other supported replies. Record evidence and uptake separately."
+s09-I3b,Let’s play cards.,,,D,"1 and 2 No, square. Kids wait here. 3 and 4 I disagree. Give square paper because five waited. 5 and 6 You chose round, but square ran out twice and five waited. Give square the tray. Accept other supported replies. Record evidence and uptake separately."
+s09-R226a,Fact on the speaker’s word.,,,A,Opinion with heart or equivalent personal taste sign.
+s09-R226b,Fence because it’s a fence.,,,B,Fence with waving marks and movement label or equivalent.
+s09-R226c,Marks fence.,,,C,Hanging still on right.
+s09-R226d,I have a shed.,,,D,I disagree. It waved by the fence. Accept grounded uptake.
+s09-P207-1,Tapping now.,,,x,Mime two taps and stop. Point to the finished action.
+s09-P207-2,Names no activity.,,,x,Offer both pictures with an open palm.
+s09-P208-1,Points away from both.,,,x,Show drawing and blocks. Wait for one selection.
+s09-P208-2,Blocks alone.,,,B,Trace from the choice to something it lets us do.
+s09-P208-3,Describes the voting picture.,,,C,Show just the helper shelving a book and mime the action.
+s09-P209-1,Signals a different choice.,,,x,Match a sign to the spoken choice.
+s09-P210-1,Points to the book helper.,,,C,Contrast the two jobs and follow the hands.
+s09-P210-2,Music.,,,C,Hide both place words to hear the repeated object.
+s09-P211-1,At a different weather symbol.,,,C,Locate the rain picture before tracing along the row.
+s09-P212-1,Says only that it is nice.,,,A,Touch a visible part another person can also find.
+s09-P213-1,Follows a different picture.,,,C,Locate wind before following the row.
+s09-P214-1,Points to a chair alone.,,,B,Show the weather and chair pictures. Connect the need to the weather.
+s09-P215-1,Because they are chairs.,,,B,Trace the open space after the chairs are stacked.
+s09-P215-2,Names no one connected to the seat.,,,B,Touch the waiting figures and mime sitting down.
+s09-P216-1,Only repeats blocks.,,,B,Mime stacking pieces to show a reason for choosing them.
+s09-P217-1,Because the cart has wheels.,,,B,Trace the open path beside the moved cart.
+s09-P218-1,Repeats the same sort without signaling a difference.,,,x,Use the game pictures and compare two possible sorts.
+s09-P219-1,Signals the same grouping.,,,x,Lay out games and helper pictures. Indicate a different grouping.
+s09-P219-2,Only names the bench.,,,G,Hide the pointing hand and find the missing place.
+s09-P220-1,Signals a different grouping.,,,x,Show two helpers and a matching group.
+s09-P221-1,Choose blocks.,,,H,Trace from because into the benefit.
+s09-P222-1,Choose the puzzle.,,,H,Follow because to the idea it introduces.
+s09-P223-1,Because drawing is my favorite.,,,B,Show the recess picture and follow the space it leaves.
+s09-P226-1,Describes a different helper.,,,C,Mime the cart action and follow the helper’s hands.
+s10-Q1,Rolling made the push.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-Q2,File before picking them up.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-X227a,What color is the box?,,,A,Check the intended meaning first. Use repair A on the record.
+s10-X227b,Put it in its spot before taking it out.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-X228,Pass before sorting.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-X228,Pass because it is a card.,,,F,Check the intended meaning first. Use repair F on the record.
+s10-X229,Color question.,,,A,Check the intended meaning first. Use repair A on the record.
+s10-X229,Still and silent for the first moment.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-X230,Quiet stopped the shaking.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-X230,Touch alone.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X231a,Calls hearing the cause.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-X231b,"When the tray shakes, we hear it.",,,B,Check the intended meaning first. Use repair B on the record.
+s10-X232,I touched it.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X232,I like it better.,,,D,Check the intended meaning first. Use repair D on the record.
+s10-X233a,Points to the still interval as the sounding moment.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-X233b,"It shook, with no link.",,,B,Check the intended meaning first. Use repair B on the record.
+s10-X233c,Repeats only shaking after hearing both.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X234a,Held because I like it.,,,D,Check the intended meaning first. Use repair D on the record.
+s10-X234b,Only says both were plucked.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X235,Because that is the rule.,,,F,Check the intended meaning first. Use repair F on the record.
+s10-X236a,Signal first.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-X236b,Teach the signal as the first action.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-X236c,I just spoke louder.,,,H,Check the intended meaning first. Use repair H on the record.
+s10-X237,Tap alone.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X237,Quiet made the hand stop the top.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-X238,"When is short, with no job named.",,,I,Check the intended meaning first. Use repair I on the record.
+s10-X238,Marks a bare time line as explaining why.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X239,Off view.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-X239,Marks observer seeing as the light source.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-X240,Only toy.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X240,Flap color as position evidence.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-X240,Flashlight prettier as comparison.,,,D,Check the intended meaning first. Use repair D on the record.
+s10-X241,Result alone.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-X241,Seeing made light.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-X242,Points to drum.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-X242,Only names flap in explanation.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-I1a,What color is the drum?,,,A,Check the intended meaning first. Use repair A on the record.
+s10-I1b,Tap alone twice.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-I1c,Rice moving instead.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-I1d1,Seeing itself.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-I1d2,Heard result itself.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-I2a,Shows toy with no change in seeing.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-I2b,Only lists seen results again.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-I2c,Flap better because I like it.,,,D,Check the intended meaning first. Use repair D on the record.
+s10-I3a1,Tap alone.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-I3a2,Bigger drum.,,,D,Check the intended meaning first. Use repair D on the record.
+s10-I3a2,Sound made it vibrate.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-I3b1,Tray before taking a picture.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-I3b2,Because it is the rule.,,,F,Check the intended meaning first. Use repair F on the record.
+s10-I3b3,Because the tray is fun.,,,F,Check the intended meaning first. Use repair F on the record.
+s10-R245a,What color is the strip?,,,A,Check the intended meaning first. Use repair A on the record.
+s10-R245c,Off alone.,,,C,Check the intended meaning first. Use repair C on the record.
+s10-R245b,Strip alone.,,,B,Check the intended meaning first. Use repair B on the record.
+s10-R245b,Strip caused speaker sound.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-R245d,Bigger flap wins.,,,D,Check the intended meaning first. Use repair D on the record.
+s10-R245e,Raise hand first.,,,E,Check the intended meaning first. Use repair E on the record.
+s10-R245f,Because hands go up.,,,F,Check the intended meaning first. Use repair F on the record.
+s10-P227-1,Because it is the gate.,,,F,Check the meaning privately and model the missing distinction.
+s10-P227-2,Only mentions the tap.,,,B,Check the meaning privately and model the missing distinction.
+s10-P228-1,Only the player holding the pile.,,,F,Check the meaning privately and model the missing distinction.
+s10-P229-1,Pass before turning a card.,,,E,Check the meaning privately and model the missing distinction.
+s10-P230-1,Chooses the drum color.,,,A,Check the meaning privately and model the missing distinction.
+s10-P231-1,The sound started the shaking.,,,G,Check the meaning privately and model the missing distinction.
+s10-P231-2,Only the time of the tap.,,,B,Check the meaning privately and model the missing distinction.
+s10-P232-1,Makes hearing the cause of motion.,,,G,Check the meaning privately and model the missing distinction.
+s10-P233-1,Indicates the tap action alone.,,,C,Check the meaning privately and model the missing distinction.
+s10-P234-1,Points only to the hand before contact.,,,C,Check the meaning privately and model the missing distinction.
+s10-P235-1,At the louder starting tap alone.,,,D,Check the meaning privately and model the missing distinction.
+s10-P236-1,Only the person who has just played.,,,F,Check the meaning privately and model the missing distinction.
+s10-P237-1,Pass the pile first.,,,E,Check the meaning privately and model the missing distinction.
+s10-P238-1,Names only the hand before the tap.,,,C,Check the meaning privately and model the missing distinction.
+s10-P239-1,Selects the result as its own reason.,,,G,Check the meaning privately and model the missing distinction.
+s10-P240-1,Names the observer outside.,,,C,Check the meaning privately and model the missing distinction.
+s10-P240-2,Names only a favorite setup.,,,D,Check the meaning privately and model the missing distinction.
+s10-P241-1,Picks the prettier flap.,,,D,Check the meaning privately and model the missing distinction.
+s10-P242-1,Selects the shut cover as the result.,,,G,Check the meaning privately and model the missing distinction.
+s10-P245-1,Because hiding is the rule.,,,F,Check the meaning privately and model the missing distinction.
