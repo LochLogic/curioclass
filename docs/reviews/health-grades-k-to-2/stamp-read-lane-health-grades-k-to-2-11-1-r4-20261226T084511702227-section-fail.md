@@ -1,0 +1,58 @@
+STATUS: FAIL
+Line: section health-grades-k-to-2 11.1
+
+I read the complete section plan, all ten non-day pieces, the complete unit plan, the applicable course rules and the supporting data. The family story, assessment scenarios, privacy safeguards and error-specific repairs are sound. One FIRM remains in the day 53 time allocation. The section implements a workable engine schedule that conflicts with the unit plan's explicit schedule. Resolving that conflict requires a decision at the higher layer. I found no FIRM in the assessment questions, their teaching sequence or their source support.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u11-1.md:63-68` | FIRM | timing | `s11.md:102` assigns 5 minutes to retrieval, 8 to reading and modeling, 7 to pairs, 3 to self-check, 5 to the exit and 2 to collection. That is 30 minutes with no separate individual application. The section instead assigns 5, 5, 2, 8, 5 and 5 minutes to its six engine parts. It cuts reading and guided modeling to 7 minutes, reduces the self-check to 2 and puts collection inside the exit. These are incompatible directions for the same day. Restoring the unit minutes while retaining the section's three-minute individual drawing would take 33 minutes. Even dropping the optional second partner round does not reconcile the two prescribed allocations. | Refer U6 to the lead for the schedule change specified below. Preserve the section's independent application, the whole-class check and both exit responses. Do not independently shorten those parts to restore the older allocation. |
+| `u11-1.md:61,65` | SOFT | engine | Preparation permits children to point to the large step card instead of copying one. Together then expects every child to hold up an individual card. The individual card exists in `materials.csv:270`, but the alternative preparation route does not explicitly supply it. | Add “Give a personal step card to anyone who will point instead of copying. Everyone raises their own card for the check.” |
+| `u11-1.md:61,81`; `materials.csv:271` | SOFT | content | The materials row specifies a fresh face card each time. The section and teaching pages use reusable cards with fresh response scraps. Both preserve privacy when handled properly, but the supply directions disagree. | Specify reusable, unmarked face cards with fresh private response scraps in the materials row and both preparation directions. |
+| `record.md:1-8,14-24` | SOFT | other | The written individual record separates the invitation and effect correctly. The generated class record defaults to 28 rows and one combined E53 column because its header lacks `rows` and `exitlooks` (`scripts/lesson.py:3705-3715,3750`). That makes the quick record less useful for the planned class of 30 and the two independent judgments. | Add `rows: 30` and `exitlooks: 53` to the record header. Retain the individual record and its separate retry notes. |
+| `u11-1.md:99`; `items.csv:525` | SOFT | content | Field 7 says “What might Grandma try after hearing Jo's host?” The actual practice row and field 6 say “What might Grandma try after hearing the host?” The action and expected answer agree. | Use the exact `s11-P53-12` stem in field 7. |
+| `u11-1.md:125`; `sources.csv:121,124` | SOFT | other | The Oregon reference is still labeled “Browser check” in the section although the ledger records verification and the cited page opens. The kinship reference's page 11 discusses school and housing barriers. The explicit example of aunts raising children appears on page 4. The current document also carries a 2026 copyright notice. | Replace the Oregon pending-check label with the verified reference, retaining the local-procedure caution. Point the kinship reference to page 4 and record its current edition information. |
+
+**Counts: 1 FIRM, 5 SOFT.**
+
+**Data fixes for the lead:**
+
+- `materials.csv:271`, `Respect face card`, change `note` to “faces.md. Reuse an unmarked card with fresh private response paper each time. Hide before evidence.”
+- `sources.csv:124`, `11F`, change the URL fragment to `#page=4`. Change `date` to `2026` and identify the copyright year in `note`. The current document supports the claim.
+- No item, wrong-answer, part, error-letter or handback row needs a substantive change.
+
+**For the layer above:**
+
+- `s11.md:102`, U6, requires reconciliation with the five-minute individual-work floor in `DEFAULTS.md:6` and `ENGINES.md:103`. The existing allocation consumes all 30 minutes and provides only three minutes of private reflection. Recommend replacing its allocation with “5 minutes for retrieval and passing materials, 5 for the read-aloud and model, 2 for guided practice and the individual card check, 8 for paired rehearsal and feedback, 5 for individual application and private reflection, and 5 for the exit ticket including collection and clearing.” Preserve the goal and evidence. This is an upstream decision because the existing specification cannot accommodate the individual-work floor as written.
+- `scope-and-sequence.md:45` labels unit 11 sensitive. Remove “(sensitive)” from that row. The same document at lines 59, 127 and 288, `frame.md:85,253`, and both day rows establish that unit 11 is ordinary. The reviewed section follows that settled rule.
+- `days.csv:57`, day 56, names groups from units 8 and 9 and the year-end check. The response rule in `scope-and-sequence.md:27` also requires remaining unit needs. Reconcile the note with `handbacks.csv:240-252` by specifying that the parallel groups also accommodate outstanding ordinary help and welcome steps from units 10 and 11, with the existing conflict arrangements. Preserve the restriction on sensitive content.
+
+**For the layers below:** Day 53 has two additional SOFT findings in its report. The schedule conflict and shared material directions are counted above only.
+
+**Checked / not checked:**
+
+- Read `u11-1.md`, `s11.md`, `opener.md`, `story.md`, `steps.md`, `faces.md`, `family.md`, `library.md`, `concert.md`, `drawing.md`, `retry.md` and `record.md`. Checked the SVG content against the scenes and prompts. Visual finish was outside this read.
+- Checked the relevant rows of `days.csv`, `items.csv`, `wrongs.csv`, `parts.csv`, `materials.csv`, `errors.csv`, `handbacks.csv`, `hard-to-see.csv`, `ledger.csv`, `sources.csv` and `source-map.csv`. Both bilingual family-note paragraphs reproduce the unit text. All seven exit and assessment stems appear verbatim on their respective response pieces.
+- Checked the teaching and answer exposure for each assessment item, using the section plan, the day 53 lesson, the story, the student materials and the assessment pieces.
+
+| Item | Where taught | Where the answer was sought and result |
+|---|---|---|
+| E53a | `d053.md:46-52,58-68` and `story.md:21-35` | The completed art-show sign models an invitation. `library.md:15-19` supplies a different situation and an empty sign. No library answer is supplied. |
+| E53b | `d053.md:48-52,66-68` | The model and listener practice connect words with access. `library.md:21-23` gives no explanation. The doubt about adults is a problem to resolve. |
+| 1 | `d053.md:46-52,64-68` | `concert.md:15-25` gives the visitors and seats. The two spoken offers require a choice. The inclusive answer is repeated only after collection of item 1. |
+| 2 | `story.md:23-33`, `d053.md:46-52` | The family portraits and caregiver explanation teach varied family relationships. The concert identifies the aunt. Neither the picture nor the repeated invitation supplies the required family or care reason. |
+| 3 | `d053.md:54,64-72` | The painting-table offer teaches participation. `drawing.md:15-19` and the two spoken replies require deciding which permits participation now. No correct reply is marked. |
+| 4a | `d053.md:48-52` | Possible reactions are taught in the art-show case. `drawing.md:23-25` contains no feeling choice or prescribed reaction. |
+| 4b | `d053.md:48-52,66-68` | The model connects an invitation to a possible reaction. `drawing.md:27-29` leaves the link blank. The child's fixed reply is legitimate evidence for explaining its effect. Either reply can support credit. |
+
+- Day 54 plan arithmetic works. Settle 3 + assessment 12 + private reflection and scan 7 + repair 6 + clearing 2 = 30 minutes. Assessment uses 2 + 1 + 3 + 2 + 1.5 + 1.5 + 1 = 12 minutes. The scan uses 30 × 6 seconds = 3 minutes, plus 30 seconds of directions and 3.5 minutes for reasons. Repair uses 2 minutes of modeling + four parallel 45-second turns + 1 minute of feedback = 6 minutes. The delayed route preserves the full repair after outstanding answers. Final marking uses 30 × 40 seconds = 20 minutes.
+- Checked the day 56 parallel welcome station. Two minutes of contrast + two 45-second turns + 90 seconds of feedback and retry = 5 minutes. The plan supplies separate time for conflicts and additional steps. The receiving day is unwritten.
+- Verified the family, peer and caring-communication foundations in [CDC HECAT 2021, Module SH](https://www.cdc.gov/healthy-youth/hecat/pdfs/hecat_module_sh.pdf), especially SH-1, SH-3 and SH-32. Checked the practice references against [SHAPE America National Health Education Standards](https://shapeamerica.org/standards/health/new-he-standards/). The material treats feeling welcome as a possible effect.
+- Verified the disclosure precautions against [Oregon guidance, PDF page 18](https://www.oregon.gov/oya/ResourcesProviders/What%20You%20Can%20Do%20About%20Child%20Abuse.pdf#page=18). Local reporting duties require local confirmation.
+- Checked the inclusion references from [Family Equality](https://familyequality.org/resource/advocating-for-your-family-in-the-classroom-starting-the-conversation/), [Pact](https://pactadopt.org/resources-for-teachers-creating-an-adoption-inclusive-learning-environment/) and the [Grandfamilies and Kinship Support Network](https://www.gksnetwork.org/wp-content/uploads/2022/07/General-Grandfamilies-Fact-Sheet-2022-FINAL-UPDATE.pdf#page=4). The unit's separate [2024 Grandfamilies Report](https://www.gu.org/app/uploads/2024/09/2024GrandfamiliesReport-FullReport-Final.pdf#page=40) was inaccessible through the web tool. Browser check remains for that reference.
+- Anticipated errors A, B and C are explicitly from memory in the plan and ledger. Classroom timing remains untested. No outside factual conclusion in this report depends solely on memory.
+- Both requested `dayshape.py report` commands passed with zero exceptions. `frame.py check health-grades-k-to-2` returned zero failures.
+- The filtered full `lesson.py check` stopped because the read-only sandbox provided no usable temporary directory. The course-specific check without print rendering returned zero failures across the section. Printed fit remains unchecked.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:health-grades-k-to-2:11.1": {"courses/health-grades-k-to-2/u11-1/concert.md": "4b6a7a1c7ec4e999", "courses/health-grades-k-to-2/u11-1/drawing.md": "aa0a3c279fda4e9f", "courses/health-grades-k-to-2/u11-1/faces.md": "b87626bb793c4baa", "courses/health-grades-k-to-2/u11-1/family.md": "b78943bb8ec8fe83", "courses/health-grades-k-to-2/u11-1/library.md": "8e031cc38120c355", "courses/health-grades-k-to-2/u11-1/opener.md": "9b5b2e5135f447e7", "courses/health-grades-k-to-2/u11-1/record.md": "58b56e0c4dc45a56", "courses/health-grades-k-to-2/u11-1/retry.md": "bb0cfb436aa38a3f", "courses/health-grades-k-to-2/u11-1/steps.md": "8d930dd0502d32af", "courses/health-grades-k-to-2/u11-1/story.md": "1f5d889dc22c79d8", "docs/courses/health-grades-k-to-2/u11-1.md": "965d65115454550a"}} -->
