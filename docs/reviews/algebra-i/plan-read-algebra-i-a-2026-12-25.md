@@ -124,3 +124,46 @@ The planned-only distinctions in the filtered math ledger matter. For example, g
 ## For the lower layers
 
 No day files or unrestricted data tables were read. The unit day lists supplied the goals. Days 60 to 62 are a separate course check. I could not verify that return, the actual day 84 receipt of the day 83 records, final printed word counts, undisclosed artwork or the live device workflow. At writing, check the 750 teacher and 450 student word caps, put one prompt on each response line, and keep the key, private device output and folded validation data hidden until students have recorded their answers.
+
+## Fixes applied (2026-12-25)
+
+- 1. Applied. Defined x as signed position in the carriage rule and construction.
+- 2. Applied. Counted each physical book once, allowing separate copies with one title.
+- 3. Applied. Adopted the seven counts and the second list with identical box marks but a different repeat.
+- 4. Applied. Replaced partial occupancy with any group that fits, including empty and full.
+- 5. Applied. Required a distance-based match and counterexample without naming the correct plot.
+- 6. Applied. Replaced the listed domain with a seven-block choice that includes passing.
+- 7. Applied. Changed E52 to a partial plot and underprediction test. Left curvature teaching on separate sketches and reserved the full judgment for R53.
+- 8. Applied. Kept regression entry on day 50 but compared individual gaps and totaled only the hand line.
+- 9. Applied. Scheduled E52 contrasts before twelve uninterrupted R53 minutes in every rotation slot.
+- 10. Applied. Added private reruns for invalid entries before day 57 feedback and a fresh day 59 computation with supervised overflow.
+- 11. Applied. Added a day 32 equal-step retry for the rational equation in M4a.
+- 12. Applied. Moved missing constructions to separate ten-minute sittings before class and protected both application blocks.
+- 13. Applied. Sequenced late E73 completion, cue during sorting, revision and remaining sorting within twenty minutes.
+- 14. Applied. Separated late E70 work from regular practice and moved its magnitude comparison into the exchange.
+- 15. Applied. Integrated the inequality into the common repair and made the first five minutes part of the twelve-minute prediction window.
+- 16. Applied. Protected full private slip time before the next return across section boundaries.
+- 17. Applied. Budgeted six and eight checks per student, 45 and 60 minutes, before the next reminders.
+- 18. Applied. Moved substitution modeling into Together and labeled the final five-minute calculator or hand verification.
+- 19. Applied. Made partners the listeners and reserved a teacher scan of all tests plus two speakers.
+- 20. Applied. Added separate rule-construction and line-classification alternatives inside the single retry.
+- 21. Applied. Used E57 feedback to break priority ties or supply a secure student's unscored example.
+- 22. Applied. Modeled a low-end shift and required a defended pair on a second sketch before independent work.
+- 23. Applied. Added two overlay readings bracketing 2.5 seconds and kept formula-generated tables private.
+- 24. Applied. Replaced the repeated rearrangement with a grouped-difference correction and substitution check.
+- 25. Applied. Used three preloaded readings with a swapped pair, reserving four fresh entries for D.
+- 26. Applied. Changed the day 68 line to d = 2t + 3 and retained both slope triangles.
+- 27. Applied. Removed the supplied input set and required a justified column restriction.
+- 28. Applied. Removed the two membership verdicts from the unit question.
+- 29. Applied. Made the M3 candidate neutral and required both substitutions.
+- 30. Applied. Specified integer dots and histogram bins spanning several possible counts.
+- 31. Applied. Added P for assuming one crossing and linked it to slope and intercept repairs.
+- 32. Applied. Marked range, squared distances, substitution, fit and endpoint reviews planned only and supplied their reconstruction.
+- 33. Applied. Added public formula references and source-row reminders in units 2 and 4. Named the temperature scales. Source rows remain with the lead.
+- 34. Applied. Separated readiness shapes and added owner reservations for E1, E4, E5 and E6.
+- 35. Applied. Placed row 1, 5, 6, 7 and 9 reservations at their owning sections.
+- 36. Applied. Separated A, P, G and N variants and restored the makeup paragraph break.
+- 37. Applied. Split independent responses and their shapes, including R2a and R2b. Integrated the E1 tally and question sort.
+- 38. Applied. Separated E9, M4, E1, E2, E5, E7 and R7 components. Integrated related solution checks under one scale.
+- 39. Applied. Separated E53 plots, E54 interpretations and E57 panels. Used annotated tables and prediction claims with one assigned retry.
+- 40. Applied. Made E64 a single translation record and separated other independent responses, including 7a and 7b within six minutes.
