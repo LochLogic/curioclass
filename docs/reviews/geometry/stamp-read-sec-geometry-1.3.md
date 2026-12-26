@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: section geometry 1.3
+RIPPLE: none
+
+Did every proof, construction, image, symmetry list, block count and readiness item, and checked every figure from its coordinates. Checked minutes, marking time, compass safety and the reading load of the sitting, now about 416 words. Fixed: end-of-unit prompts that were labels are whole questions; a side comparison on one transfer sheet was not printing; transfer and wall prompts in plain sentences. Soft: practice tasks have no item rows yet.
+
+<!-- read-hashes {"section:geometry:1.3": {"docs/courses/geometry/u01-3.md": "37b36ce3cc3dae1b", "courses/geometry/u01-3/figure-20.md": "595d9d6df3c96a2e", "courses/geometry/u01-3/figure-21.md": "177e9dfb376c745f", "courses/geometry/u01-3/figure-22.md": "cb8c89251ffd9056", "courses/geometry/u01-3/figure-23.md": "28439ea8e35b7c7a", "courses/geometry/u01-3/next-readiness.md": "f48371c1f160c33c", "courses/geometry/u01-3/opener.md": "2027c553413f36f6", "courses/geometry/u01-3/pattern.md": "1f5fcf0fc534f9cf", "courses/geometry/u01-3/reasoning.md": "fe1dba95118832ec", "courses/geometry/u01-3/targets.md": "509a6cdd17410609", "courses/geometry/u01-3/transfer-marks.md": "e2c92e118a5b5b02", "courses/geometry/u01-3/transfer-model.md": "ff641e45f0703aec", "courses/geometry/u01-3/transfer-motions.md": "738ee8ce5706b7cf", "courses/geometry/u01-3/transfer-reasons.md": "a72a2b66fbaf06e4", "courses/geometry/u01-3/wall.md": "600a157fbca1b854"}} -->
