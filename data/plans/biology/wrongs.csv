@@ -47,7 +47,7 @@ s01-P6-2,The push is equal so the responses must match.,,,x,Anticipated response
 s01-P6-3,Only the last position matters for recovery.,,,F,Anticipated response. Check the reasoning before giving feedback.
 s01-P7-1,"Late, in beats.",,,x,Anticipated response. Check the reasoning before giving feedback.
 s01-P7-2,Every change is still visible.,,,x,Anticipated response. Check the reasoning before giving feedback.
-s01-P7-3,Drop the field that looks different.,,,G,Anticipated response. Check the reasoning before giving feedback.
+s01-P7-3,Drop the field that looks different so the remaining readings prove the prediction.,,,G,Anticipated response. Check the reasoning before giving feedback.
 s01-P8-1,I can measure a fraction of a pore.,,,x,Anticipated response. Check the reasoning before giving feedback.
 s01-P8-2,The two large pushes change both.,,,x,Anticipated response. Check the reasoning before giving feedback.
 s01-P8-3,My pulse graph proves internal feedback.,,,E,Anticipated response. Check the reasoning before giving feedback.
