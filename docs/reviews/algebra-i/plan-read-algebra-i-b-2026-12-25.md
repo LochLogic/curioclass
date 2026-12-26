@@ -124,3 +124,54 @@ These findings need decisions in the unit plans. The section writer should retai
 ## For the lower layers
 
 No day-level discrepancies were judged. The Day 107 to 108 and Day 157 to 158 pickups, the Day 110 to 111 return and the unit 3 record require confirmation outside this set. Within the set, Day 130 leaves the retry in folders and Day 131 explicitly picks it up. Keep a missing product open until the learner has had feedback and revision.
+
+## Fixes applied (2026-12-25)
+
+- F01. Applied. Named all four outputs in the key. Q gives 15 and the exponential table gives 18.
+- F02. Applied. Extended E149 to a corrected derivation with sign and real-domain reasoning. Moved five synthesis minutes to the exit.
+- F03. Applied. Replaced paired critiques with a proof for r(v − 2), including the zero exception.
+- F04. Applied. Generated nonmonic candidates from the height rule and checked both weighted cross sums.
+- F05. Applied. Separated graph teaching and formula synthesis. Protected plotting and fifteen solo minutes on the two-repair path.
+- F06. Applied. Withheld starts on H and required unrounded transfer arithmetic on N.
+- F07. Applied. Scheduled both repairs before both coefficient investigations and made the comparison independent.
+- F08. Applied. Provided separate supervised time for the missed day 153 draft and slip, followed by a cue and private revision.
+- F09. Applied. Protected day 148 practice with a separate day 147 draft, slip, cue and revision route.
+- F10. Applied. Replaced competing makeup blocks with the section 6.6 supervised sitting and separate revisions.
+- F11. Applied. Required a justified half-retention comparison at the same start on the retained sketch.
+- F12. Applied. Withheld the square heading and required its construction from a border drawing.
+- F13. Applied. Withheld the last exponential entry and point for students to extend and use in the comparison.
+- F14. Applied. Required a vertex-form design from a peak and ground points, with clearance comparison and an untested assumption.
+- F15. Applied. Modeled whole-equation normalization on day 142 before the check and kept day 144 as rehearsal.
+- F16. Applied. Converted the exchange to solo continuation for students losing both slots, preserving day 114 higher powers.
+- F17. Applied. Protected three silent grouping minutes on days 100 and 101 and kept both tickets intact.
+- F18. Applied. Required all five methods across solvable boxes with student allocation except 2c.
+- F19. Applied. Identified unit 3 day 58 item 5 as planned only. Link a dated result when present and leave missing evidence open.
+- F20. Applied. Marked prior Algebra I and grade 8 reviews planned only throughout unit 7, including the grade 7 absolute error distinction.
+- F21. Applied. Rebuilt the planned plus-or-minus review with the two signed sixes.
+- F22. Applied. Marked the power law, coefficient sign and grouped division reviews planned only.
+- F23. Applied. Extended planned-only status to earlier Algebra I returns in sections 6.5 and 6.6.
+- F24. Applied. Included the distance, lamp and secant cases in planned-only review notes.
+- F25. Applied. Separated written grade 5 area work from planned turning-point and initial-value reviews.
+- F26. Applied. Allowed two individual drafting minutes before twelve minutes for thirty marked questions. Protected fifteen minutes for revision.
+- F27. Applied. Applied solo continuation whenever any learner loses both slots, including mixed class and group repairs.
+- F28. Applied. Closed the prediction box at minute twelve and reserved supervised completion before a private reveal.
+- F29. Applied. Added unordered trial squares around the rounding boundary while retaining thousandths and the graph check.
+- F30. Applied. Adopted the section's side n + 5 and loose tile in the unit key. Removed the obsolete E52 reference.
+- F31. Applied. Changed the E95 start to 96 and its anchors to 96, 72 and 54.
+- F32. Applied. Changed row 24 to doubling from four, with the first lead at round four and next gain 64.
+- F33. Applied. Reserved three times the doubling sequence for the assessment and recalculated both windows.
+- F34. Applied. Changed E147 to output 48 and candidates −8, 6 and 8 with only (6,48) viable.
+- F35. Applied. Changed M3 to 3x² + 14x + 8 and updated roots, checks, sample and sign error.
+- F36. Applied. Limited worked examples to field 4 and kept field 3 numbers private.
+- F37. Applied. Stopped the line example at numerical updates and generalized a separate retention sequence.
+- F38. Applied. Supplied the game table and notation. Separated plotting from a continuous-time audit.
+- F39. Applied. Used the complete practice window and assigned checkpoints, reserving first crossing and truncation for E102.
+- F40. Applied. Changed the proposed expansion to a faulty sign and required both second-row corrections.
+- F41. Applied. Kept day 143 and replaced all five day 144 repeats with new diagnostic tasks.
+- F42. Applied. Separated 1a and 1b and both 3a flight boxes within their original minutes and scale.
+- F43. Applied. Separated M2a to M2c, 1a and 1b, 2a to 2f and 7a and 7b, preserving all criteria.
+- F44. Applied. Combined rate, balance and payment placement in one annotated comparison.
+- F45. Applied. Integrated all four rules in one table with evidence for the change in each row.
+- F46. Applied. Connected exact roots and their distance in a single critique of a rounded display.
+- F47. Applied. Combined numerical trend tests and the limits of a debt-burden forecast in one critique.
+- F48. Applied. Required the signed-square upper bound and equality case alongside both neighboring values.
