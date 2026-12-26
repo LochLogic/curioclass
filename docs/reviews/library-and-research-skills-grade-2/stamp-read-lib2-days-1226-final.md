@@ -1,0 +1,10 @@
+STATUS: PASS
+RIPPLE: none
+
+Small-change read of days 7 to 12 and 21 to 26. No day page changed since its passing final read. Each section gained pieces:
+the mid-year check pages (2.1) and the year-end check pages (4.1), used on days 13, 14 and 27 to 29. The full reads of sections
+2.1 and 4.1 filed today went through these twelve days against the section plans and all their pieces, and found no hard fault.
+The new pieces are not used on these days, so nothing on them moves.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"day:library-and-research-skills-grade-2:7": {"courses/library-and-research-skills-grade-2/u02-1/d007.md": "4ce2866aeae50e5d"}, "day:library-and-research-skills-grade-2:8": {"courses/library-and-research-skills-grade-2/u02-1/d008.md": "318ffe500857440f"}, "day:library-and-research-skills-grade-2:9": {"courses/library-and-research-skills-grade-2/u02-1/d009.md": "19fa4c6318401e48"}, "day:library-and-research-skills-grade-2:10": {"courses/library-and-research-skills-grade-2/u02-1/d010.md": "3fac466e36f0b078"}, "day:library-and-research-skills-grade-2:11": {"courses/library-and-research-skills-grade-2/u02-1/d011.md": "813d87098bc79d59"}, "day:library-and-research-skills-grade-2:12": {"courses/library-and-research-skills-grade-2/u02-1/d012.md": "6a6ca0048683fb7d"}, "day:library-and-research-skills-grade-2:21": {"courses/library-and-research-skills-grade-2/u04-1/d021.md": "f68a54fd9bc2e9e7"}, "day:library-and-research-skills-grade-2:22": {"courses/library-and-research-skills-grade-2/u04-1/d022.md": "b76c6398dfe854ce"}, "day:library-and-research-skills-grade-2:23": {"courses/library-and-research-skills-grade-2/u04-1/d023.md": "e1e94c5094184f69"}, "day:library-and-research-skills-grade-2:24": {"courses/library-and-research-skills-grade-2/u04-1/d024.md": "cb994b85cdaa5bba"}, "day:library-and-research-skills-grade-2:25": {"courses/library-and-research-skills-grade-2/u04-1/d025.md": "ea46351d5e9a4a9a"}, "day:library-and-research-skills-grade-2:26": {"courses/library-and-research-skills-grade-2/u04-1/d026.md": "3275b82976d9ebe2"}} -->
