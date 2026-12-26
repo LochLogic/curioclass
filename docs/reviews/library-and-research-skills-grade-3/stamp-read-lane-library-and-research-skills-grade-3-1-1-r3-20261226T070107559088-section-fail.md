@@ -1,0 +1,49 @@
+STATUS: FAIL  
+Line: section library-and-research-skills-grade-3 1.1
+
+I read the complete section plan, all 13 accompanying pieces, the unit plan, the applicable frame and scope rules, and the relevant course data. The questioning sequence and assessment design are sound overall. Three FIRM findings remain concerning the notebook handoff, the opening retrieval repair and the source-set specification.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `u01-1.md:78-79,213-227` | FIRM | handoff | A child can have both an unresolved day 3 finding or credit error and a day 4 assessment miss. The plan promises notebook repair, but assigns each child one route through both repair parts, prioritizing the assessment. A child with J and B takes the label route and loses the notebook correction promised in `handbacks.csv:7`. | Give every child with an outstanding notebook error a protected correction opportunity after the visitor exchange, using the private feedback and original source. For example, use the first two minutes of return and repair for this correction while other children revisit the park. Then route by the assessment record. Keep the seven-minute notebook practice and castle exit for children whose remaining need is the notebook. |
+| `u01-1.md:133-137` | FIRM | ladder | The class reteach is conditional on more than ten children writing statements. `frame.md:126-129` also requires the whole reteach for a class that did not take grade 2 library. Such a class could produce ten or fewer statements and never get the prescribed supported instruction. | Add the no-grade-2 condition alongside the more-than-ten condition. Use the existing ten-minute allocation of 2 minutes in Warm-up, 4 in Together and 4 independently. State that the teacher leads the question-word reconstruction for the whole class on either trigger. |
+| `sources.md:11`, `u01-1.md:36,273` | FIRM | content | Unit field 10, `s01.md:101`, specifies a photographer's contribution to the six-source set. The actual first work is solely a Curio Class drawing about glue. All six works credit Curio Class. The photograph and its maker occur on the earlier hook only. The planned distinction between the photographer's observation and the illustrator's account disappears from the inquiry set. | Make the first folded work include the credited photograph as an observation alongside the new, separately credited glue-thread drawing. Explicitly distinguish photographed dew from illustrated glue. Keep the drawing and its finding hidden until selection. Update the source row and E3 guidance so credit follows the work actually used. |
+| `u01-1.md:38` | SOFT | key | The unsupported E3 sample says “It hears food coming,” while `items.csv:7` and `wrongs.csv:10` use “It listens for food.” They diagnose the same problem, but the teacher samples have drifted. | Use the exact unsupported sample and title from the item row in the section plan. |
+| `u01-1.md:242` | SOFT | handoff | The memory retry is described as the route for E. A child answering “Nobody can look this up” on S1 has F, although the relevant missed distinction is still remembered evidence. The record-based F/G route does not describe that child. | Route by original case first. Specify S1 E or F to the striped marble, S2/S4 F or G to the helper's record, and S3 C or G to future marbles. |
+| `u01-1.md:262`, `background.md:13-15`, `camel.md:13-15` | SOFT | content | The frame describes 150 to 300-word source passages and shorter alternatives. The standard background here is 24 words and the assessment passage is 43. The section promises shorter readings without identifying the actual alternative. The short texts themselves permit the assessed work. | Identify these as short introductions and the six backs as captions. Specify the two-source supported selection and how the adult reads it. Refer the passage-length conflict to the lead before expanding the assessment text. |
+| `u01-1.md:168-173` | SOFT | engine | The 15-minute independent heading includes 90 seconds of prediction talk and three minutes of alternating source access. The independent work still clears the floor, but counting the entire heading as solo work overstates it. | Identify the six writing minutes and four individual search minutes as the ten guaranteed independent minutes. Label the prediction exchange and alternating access as partner work within the project work period. |
+| `u01-1.md:249-253` | SOFT | lost | The planned day 2 trust sentence and day 3 answering-detail question are not consistently carried into the classroom directions. The underlying source judgment is practiced. | Add the trust sentence to day 2's supported talk and ask the answering-detail question during day 3's say-back. |
+
+**Counts: 3 FIRM, 5 SOFT.**
+
+**Data fixes for the lead:**
+
+- `sources.csv`, `source_id=1S1`: retain the original drawing's authorship and add the photograph's maker, source `1photo`, public-domain status and the distinction between dew and glue to the combined work's credit and provenance. Retain the original-work license separately.
+- `errors.csv`, stretch 1, letter A, `if_many`: add the whole-class instruction when the class has had no grade 2 library.
+- `handbacks.csv`, `what=s01-X3`, `note`: specify that outstanding notebook corrections occur after sharing even when an assessment miss determines the child's assigned retry.
+- `errors.csv`, stretch 1, letters I and J: distinguish the protected original correction from the seven-minute independent notebook route.
+
+**For the layer above:**
+
+- `frame.md:69-71` and `s01.md:39,101`: clarify whether the 150 to 300-word passage range applies to these brief inquiry introductions, captions and the prescribed assessment passage. The existing 43-word assessment passage is specified by the unit itself. If short introductions and source captions are intentional exceptions, state that explicitly and retain access to shorter supported selections. Do not lengthen the assessment silently.
+- `s01.md:64,83`: reconcile the original minute distributions with the engine-based sections when the unit layer next changes. The section uses desk preparation, embedded collection and optional practice in place of several separate setup and cleanup allocations. The actual lesson totals remain 35 minutes.
+
+**For the layers below:** Day 2 must carry the no-grade-2 reteach branch. Day 5 must protect the notebook handoff and supply matched home reteaching. Additional presentation and practice issues are in the days report.
+
+### Late leans
+
+- `g3-research-questions` → `ela:e3-short-research`: **(d) stands as written.** Library teaches question formation, evidence needs and source choice directly before ELA's later research project. The stand-alone spider inquiry requires no prior ELA project.
+
+**Checked / not checked:**
+
+- Read `lessons.txt` first. Read the complete section and unit plans, all 13 pieces, relevant course rules, standards parts, items, wrong answers, errors, materials, sources, source mapping, ledger entries and handbacks. Checked the English and Spanish family note.
+- Checked the embedded photograph and the factual content of the web, park, tracks, cycle and question-card drawings. No feeding scene or factual picture contradiction found.
+- Verified the fact references against [Eberhard's orb-web study, opening page](https://repository.si.edu/server/api/core/bitstreams/9409383e-e46f-4cd4-a57d-38c5b14ff466/content#page=2), [National Park Service, Jumping Spider](https://www.nps.gov/articles/000/jumping-spider.htm), [San Diego Zoo Wildlife Alliance, Camel](https://animals.sandiegozoo.org/animals/camel) and [Megan Casteel's public-domain photograph](https://www.fws.gov/media/spider-web-dew-drops). These support the animal facts and photograph credit. The glue drawing and dew photograph represent different phenomena.
+- The error predictions are explicitly identified as from memory. The pacing and classroom response estimates are untested design judgments. No outside factual finding in this report rests solely on memory.
+- Ran `dayshape.py shape`, both requested verbose reports, `frame.py check` and `school_year.py pack`. Frame had zero failures. Both shape reports flagged only `u02-1.md` day 8, outside this read.
+- Filtered `lesson.py check` returned zero failures for every section piece. Browser-dependent printing was disabled to preserve read-only operation. Physical pagination and slip fit were not verified.
+- Checked the standalone inquiry. No local town source packet was supplied for verification.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:library-and-research-skills-grade-3:1.1": {"courses/library-and-research-skills-grade-3/u01-1/background.md": "c2b9aba56cd16f1b", "courses/library-and-research-skills-grade-3/u01-1/camel.md": "643c1d142731602d", "courses/library-and-research-skills-grade-3/u01-1/cycle.md": "6a306b2624990885", "courses/library-and-research-skills-grade-3/u01-1/family.md": "992d48aca31553da", "courses/library-and-research-skills-grade-3/u01-1/opener.md": "b02c027c719d6e6d", "courses/library-and-research-skills-grade-3/u01-1/park.md": "fd11f061b7d3024d", "courses/library-and-research-skills-grade-3/u01-1/question.md": "23a18d76d08b1a5b", "courses/library-and-research-skills-grade-3/u01-1/record.md": "6a84fca8a58778e0", "courses/library-and-research-skills-grade-3/u01-1/reflection.md": "dc9014c7972844f6", "courses/library-and-research-skills-grade-3/u01-1/robots.md": "643466de645c9b2d", "courses/library-and-research-skills-grade-3/u01-1/sources.md": "80f502da253176e9", "courses/library-and-research-skills-grade-3/u01-1/starters.md": "49ade02830ff19a6", "courses/library-and-research-skills-grade-3/u01-1/tracks.md": "eee5db3e1b7919aa", "docs/courses/library-and-research-skills-grade-3/u01-1.md": "ac0386200c3e525d"}} -->
