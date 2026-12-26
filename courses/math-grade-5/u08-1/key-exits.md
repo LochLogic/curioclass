@@ -13,8 +13,8 @@ For the teacher only. Keep covered. Accept equivalent completed forms. Credit a 
 
 **X111** 10³. In 470,000 there are four ending zeros, one from 470 and three from multiplying by 1,000. 10 × 3 (A). 47,000 (B). Only three ending zeros. (B).
 
-**X112** 10². 246 centimeters. Two places left because 100 is ten times ten, or because each meter contains 100 centimeters. 2.4600 centimeters (C).
+**X112** 10². 246 centimeters. Two places left because 100 = 10 × 10 and each factor of ten shifts the digits one place left. Accept equivalent place-value reasoning. A correct conversion and shift with only the given equality as the reason goes in the nearly pile. 2.4600 centimeters (C).
 
 **X113** 68.4 ÷ 100 = 0.684 meters. Tens to tenths because dividing by 100 divides by ten twice. Accept 10² for 100. 6,840 meters (F).
 
-Require steps and labels where requested. A unit reason names size, fit or the given relationship. Sort complete, partial and missing evidence separately. Use day 116 for feedback only.
+Require steps and labels where requested. A reason for the choice of unit or operation names size, fit or the given relationship. Repeating that relationship alone does not explain the distance digits shift. Sort complete, partial and missing evidence separately. Use day 116 for feedback only.
