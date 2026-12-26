@@ -8,7 +8,7 @@ Open each sheet with `view`, naming the item with `--for`. The sheets of days 16
 
 | Item | What is open |
 |---|---|
-| s02-R1, s02-R4, s02-R5 | readiness-u02.md, in courses/world-history-i/u01-3/. Nothing more than the question. Given on day 15 |
+| s02-R1, s02-R4, s02-R5 | readiness-u02.md, in courses/world-history-i/u02-1/. Nothing more than the question. Given on day 15 |
 | s02-R2 | readiness-u02.md: an outline map of Asia with some lands named. Say where the line goes |
 | s02-R3 | readiness-u02.md: an outline map of the eastern Mediterranean. Say what is circled |
 | s02-R6 | readiness-u02.md: an outline map of Arabia. Say where each dot goes |
