@@ -9,7 +9,9 @@ credit: ours
 
 **National Assembly, August 1789, article 6.** “All citizens have the right to take part in making it, personally or through their representatives.” Here “it” means the law. Public domain, Curio Class translation.
 
-**Emergency government.** In September 1792 France became a republic. War with other states and fear of internal opposition put pressure on revolutionary government. In 1793 and 1794 the Committee of Public Safety exercised emergency powers. Revolutionary authorities executed people during the Terror.
+**From Assembly to republic.** In June 1789 members of the Third Estate met separately and called themselves the National Assembly. In September 1792 France became a republic. In January 1793 the National Convention had Louis XVI executed.
+
+**Emergency government.** War with other states and fear of internal opposition put pressure on revolutionary government. In 1793 and 1794 the Committee of Public Safety exercised emergency powers. Revolutionary authorities executed people during the Terror.
 
 Curio Class account after Bowe and Kordas and colleagues.
 

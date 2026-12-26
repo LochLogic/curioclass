@@ -9,7 +9,7 @@ credit: ours
 
 **Nineteenth century.** After Argentine independence in 1816, provincial caudillos competed for power. A caudillo could rely on personal military backing. In Mexico, silver miners faced unemployment early in the century. Powerful groups defended their privileges through political change.
 
-**El Salvador.** The move to private land ownership in 1881 displaced people who had used shared land. Coffee exports expanded. Britain used machines to produce goods in factories.
+**El Salvador.** In 1881 the government ended communal lands. Indigenous and mestizo farmers lost land they had shared, and many had to work for low pay on coffee estates. Mestizo means of Indigenous and European descent. Coffee exports expanded. Britain used machines to produce goods in factories.
 
 **Brazil.** Coffee became a major export. Enslavers forced people to labor. The Fundação Cultural Palmares describes escape from plantations and resistance in quilombos, communities of refuge. Brazil abolished slavery in 1888. France decreed abolition in its colonies in 1848.
 
