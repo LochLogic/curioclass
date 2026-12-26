@@ -76,3 +76,23 @@ s02-X12i,Throw it.,,,K,Use only for the demonstrated error.
 s02-X12j,Gold scarf because of the border.,,,L,Use only for the demonstrated error.
 s02-X12j,"Red hat, Show Log by the drama club.",,,M,Use only for the demonstrated error.
 s02-X12j,"Red scarf, Show Log.",,,N,Use only for the demonstrated error.
+s01-P2-2,Thick,,,B,Round 1. Red’s report gives the finish.
+s01-P2-2,I need to look it up,,,E,Round 2. I remember Red’s finish.
+s01-P2-2,Nobody can look this up,,,F,Round 2. I remember Red’s finish.
+s01-P2-3,Thick,,,B,Round 1. Gold’s report gives the path.
+s01-P2-3,I need to look it up,,,E,Round 2. I remember Gold’s path.
+s01-P2-3,Nobody can look this up,,,F,Round 2. I remember Gold’s path.
+s01-P2-4,Thick,,,B,Round 1. Blue’s report gives the finish.
+s01-P2-4,I know it,,,G,Round 2. I missed Blue’s finish.
+s01-P2-4,Nobody can look this up,,,F,Round 2. I missed Blue’s finish.
+s01-P2-5,Thin,,,H,Round 1. Red and Gold each record only their own path.
+s01-P2-5,I know it,,,G,Round 2. I missed Red’s path.
+s01-P2-5,Nobody can look this up,,,F,Round 2. I missed Red’s path.
+s01-P2-6,Thin,,,H,Round 1. Blue and Gold each record only their own path.
+s01-P2-6,I know it,,,G,Round 2. I missed Blue’s path.
+s01-P2-6,Nobody can look this up,,,F,Round 2. I missed Blue’s path.
+s01-P2-7,Thin,,,H,Round 1. Red and Blue each record only their own path.
+s01-P2-7,I know it,,,G,Round 2. I missed both paths.
+s01-P2-7,Nobody can look this up,,,F,Round 2. I missed both paths.
+s01-P2-8,I know it,,,G,Round 2. Tomorrow’s chance result has not happened.
+s01-P2-8,I need to look it up,,,C,Round 2. Tomorrow’s chance result has not happened.

@@ -1,17 +1,17 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1a,own,5,B,Return in Warm-up. Trace evidence together in the same five minutes.
-1,2,s01-X1b,own,0,H,Return in Warm-up. Trace evidence together in the same five minutes.
-2,3,s01-X2a,Warm-up,4,G,"Return both parts on the intact sheet. Replay evidence, then correct in Groups for one minute."
-2,3,s01-X2b,Warm-up,0,G,"Return both parts on the intact sheet. Replay evidence, then correct in Groups for one minute."
-2,3,s01-X2c,Warm-up,0,E,"Return both parts on the intact sheet. Replay evidence, then correct in Groups for one minute."
+1,2,s01-X1a,own,5,B,Return in Warm-up. Model for all in Together. Coach during five independent report minutes.
+1,2,s01-X1b,own,0,H,Return in Warm-up. Model for all in Together. Coach during five independent report minutes.
+2,3,s01-X2a,Warm-up,3,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
+2,3,s01-X2b,Warm-up,0,G,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
+2,3,s01-X2c,Warm-up,0,E,Return both parts together. Replay evidence in Warm-up. Coach during the first two minutes of question writing.
 3,4,s01-X3,settle,3,I,Private note before assessment. Put notebook away. Repair after sharing on day 5.
-4,5,s01-E1,repair,5,A,Return during self-check. Shared repair in Groups then eight minutes on your own.
-4,5,s01-E2,repair,0,B,Return during self-check. Shared repair in Groups then eight minutes on your own.
-4,5,s01-E3,repair,0,D,Return during self-check. Shared repair in Groups then eight minutes on your own.
-4,5,s01-E4,repair,0,E,Return during self-check. Shared repair in Groups then eight minutes on your own.
-4,5,s01-E5,repair,0,G,Return during self-check. Shared repair in Groups then eight minutes on your own.
-4,5,s01-E6,repair,0,G,Return during self-check. Shared repair in Groups then eight minutes on your own.
-4,5,s01-E7,repair,0,G,Return during self-check. Shared repair in Groups then eight minutes on your own.
+4,5,s01-E1,repair,4,A,Return during self-check. Four shared group minutes then nine independent minutes. For Q1 repair A with a question word or C with the three-way sort. Require a fresh researchable builder question for either.
+4,5,s01-E2,repair,0,B,Return during self-check. Four shared group minutes then nine independent minutes.
+4,5,s01-E3,repair,0,D,Return during self-check. Four shared group minutes then nine independent minutes.
+4,5,s01-E4,repair,0,E,Return during self-check. Four shared group minutes then nine independent minutes.
+4,5,s01-E5,repair,0,G,Return during self-check. Four shared group minutes then nine independent minutes.
+4,5,s01-E6,repair,0,G,Return during self-check. Four shared group minutes then nine independent minutes. Use future marbles for this chance sort only.
+4,5,s01-E7,repair,0,G,Return during self-check. Four shared group minutes then nine independent minutes.
 5,6,s01-X5a,Warm-up,1,A,File before day 6. Return privately for the opening note check. One shared minute for all routes.
 5,6,s01-X5b,Warm-up,0,A,File before day 6. Return privately for the opening note check. One shared minute for all routes.
 5,6,s01-X5c,Warm-up,0,B,File before day 6. Return privately for the opening note check. One shared minute for all routes.
