@@ -1,0 +1,24 @@
+material,made_day,used_days,kept_in,per,note,scored
+pencil,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,private folder,student,One per writer.,no
+notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 15,private folder,student,Use for private drafts and longer answers.,no
+record sheet,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15,teacher file,room,Keep private. Use separate diagnostic notes.,no
+exit slip,1,1 2 3 4 5 6 7 8 9 10 11 12 13 15 16,private folder,student,Half slip on days 1 to 13 and 15. On day 15 answer only the assigned transfer route. Return it on day 16.,no
+source sheet 1,1,1,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 2,2,2 3,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 3,3,3,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 4,4,4,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 5,5,5,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 6,6,6,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 7,7,7,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 8,8,8,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 9,9,9 10,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 10,10,10 11,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 11,11,11,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 12,12,12,private folder,student,One double-sided copy. Close before the slip.,no
+source sheet 13,13,13,private folder,student,One double-sided copy. Close before the slip.,no
+participation cards,2,2,private folder,student,Print on the reverse of source sheet 2. Cover the accounts until recall ends.,no
+assessment packet,14,14 15,private folder,student,Two double-sided sheets. Print student questions once with sources-14 facing questions 5 and 6. Return privately.,no
+repair sheet,15,15,private folder,student,Copy routes on front and independent records on back.,no
+readiness sheet,15,15 16 17,private folder,student,Separate half sheet. Hold until the last ten minutes. Return on day 16 and retain through day 17.,no
+retrieval notes,1,1 2 3,teacher file,room,Use notes.md for the unmarked opening probes.,no
+needs record,15,15 16 17,teacher file,room,Use needs.md to route separate repairs.,no
