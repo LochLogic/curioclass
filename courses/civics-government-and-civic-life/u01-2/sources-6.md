@@ -7,7 +7,7 @@ credit: ours
 ---
 # Limits across centuries
 
-**6A • Magna Carta, 1215, clause 39.** Before depriving a free person of land, the ruler owed lawful judgment by peers or action under the law of the land. Most people in England were villeins, unfree peasants bound to a lord.
+**6A • Magna Carta, 1215, clause 39.** Before depriving a free person of land, the ruler owed lawful judgment by peers or action under the law of the land. Many people in England were villeins, unfree peasants bound to a lord.
 
 Curio Class paraphrase. Online translation and British Library essay for reference only.
 
