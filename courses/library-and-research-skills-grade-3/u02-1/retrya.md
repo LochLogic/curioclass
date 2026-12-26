@@ -10,7 +10,7 @@ teacher_note: Give only the assigned slip.
 
 Made up for practice.
 
-A reader needs warm hats. The catalog missed “warm hats.” Tell the librarian a different way to ask for the same thing.
+A reader needs warm hats. A search for warm hats found nothing. Tell the librarian a different way to ask for the same thing.
 
 ____________________________________
 

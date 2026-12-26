@@ -17,7 +17,7 @@ Match every search word to a topic word in one entry. Singular and plural count.
 
 | Short name and title | Topic words | Label |
 |---|---|---|
-| AR • A Rabbit at Rest | rabbit, rest, snooze | 599 |
+| AR • A Rabbit at Rest | rabbit, rest | 599 |
 | SN • Stars at Night | star, night, sky | 523 |
 | MD • Making a Drum | make, drum | 786 |
 
@@ -41,7 +41,7 @@ Point to each area on the map.
 
 ---
 
-Fold back. After each round, check your work.
+Fold back. Check each plan with the map and your partner.
 
 1. Did you keep the first result and add a second place?
 2. Do all your words match?

@@ -10,7 +10,7 @@ teacher_note: Give only the assigned slip.
 
 Made up for practice.
 
-The catalog has no book about the word “scarf.” Suggest another kind of place to find its meaning.
+The catalog has no book about the word scarf. Suggest another kind of place to find its meaning.
 
 ____________________________________
 

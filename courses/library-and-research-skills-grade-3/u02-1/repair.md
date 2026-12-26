@@ -35,9 +35,25 @@ Match every search word to a topic word in one entry. Singular and plural count.
 
 Try garden path and garden trail.
 
-Do only your job. Circle the change or mark the hit. Find another resource or trace the label. Point to the destination or maker.
+Do your search job alone. Circle the change or mark the hit. Find another resource or trace the label. Point to the destination or maker.
 
-For safety, act out your scene with the sign. A scary page, a photo box or a lock covers it. Or separate the long word pieces or switch readers.
+For safety, act out your scene with the sign. A scary page, a photo box or a lock covers it. For a password choice, point to the harder one to guess, red or kitebeancupdrum. For turns, show a switch at the sign. Explain why.
+
+**My garden record**
+
+Log both tries and results. Add the area and destination with title and maker. Sketch your safety move and give a reason.
+
+First try and result _______________________________________
+
+Next try and result ________________________________________
+
+Area __________________ Destination _______________________
+
+Title and maker ___________________________________________
+
+Safety move and reason
+
+<br><br><br>
 
 ---
 

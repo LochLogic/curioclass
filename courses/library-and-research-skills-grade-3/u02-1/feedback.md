@@ -14,7 +14,7 @@ Follow Winter Tracks to 591. Look for flightless under Birds on Foot. Park path 
 
 ## Three runs
 
-Trace Leaf Prints to 560 VAL. Rabbit sleep misses. Rabbit snooze finds AR, 599. Add the reference shelf. Night sky finds SN, 523. Build drum misses. Make drum finds MD, 786. Construct drum misses. All three labels lead right.
+Trace Leaf Prints to 560 VAL. Rabbit sleep misses. Rabbit rest finds AR, 599. Sleeping is one way to rest. Add the reference shelf. Night sky finds SN, 523. Build drum misses. Make drum finds MD, 786. Construct drum misses. All three labels lead right.
 
 ## Four scenes
 
@@ -22,4 +22,4 @@ Close or cover and get adult help. Thank the reader without blame. Leave private
 
 ## Garden
 
-Path changes to trail. Only the second search finds the sign. Reference is another resource. Follow 712 right. The garden club points to the flower bed. Rehearse closing and telling, skipping the photo or protecting the lock. Separate flag, piano, root and mitten. Settle the paper device before giving up control.
+Path changes to trail. Only the second search finds the sign. Reference is another resource. Follow 712 right. The garden club points to the flower bed. Rehearse closing and telling, skipping the photo or protecting the lock. For guessing, kitebeancupdrum has four unrelated words and is longer than red. Check both tries, area, destination and credit to Garden Walk by the garden club. Look for a safety reason matching the move. Settle the paper device before giving up control.

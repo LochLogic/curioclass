@@ -4,19 +4,26 @@ course: library-and-research-skills-grade-3
 unit: 2.1
 version: draft
 credit: Curio Class
-teacher_note: Give only the assigned slip. Separate the two receipts before class.
+teacher_note: Give only the assigned slip. Cut at both rules. Give both searches and the results strip together.
 ---
 # One more try
 
 Made up for practice.
 
-film seats, no match
+**Search 1**   film seats
 
 ---
 
-movie seats, Seat Guide
+**Search 2**   movie seats
 
-Use both receipts. Make a log another reader can follow.
+---
+
+**Results**
+
+2   Seat Guide<br>
+1   no match
+
+Match the receipt numbers. Make a log with each search beside its result.
 
 ____________________________________
 
