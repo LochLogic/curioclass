@@ -201,3 +201,462 @@ biology,s10,,term,sustainability,progression row bio-biodiversity-simulation (HS
 biology,s10,,term,endangered species,progression row bio-biodiversity-simulation (HS-LS4-6; HS-ESS3-3; HS-ETS1-4),planned,
 biology,s10,,term,resource management,progression row bio-biodiversity-simulation (HS-LS4-6; HS-ESS3-3; HS-ETS1-4),planned,
 biology,s10,,term,scenario,progression row bio-biodiversity-simulation (HS-LS4-6; HS-ESS3-3; HS-ETS1-4),planned,
+biology,u01-1,,term,cell: the smallest unit counted as alive,review of science-grade-6 u06-2 day 143,planned,no
+biology,u01-1,,term,tissue: a group of similar cells,review of science-grade-6 u06-2 day 143,planned,no
+biology,u01-1,,term,organ: a body part with tissues working together,review of science-grade-6 u06-2 day 143,planned,no
+biology,u01-1,,term,organ system,review of science-grade-7 u03-5 day 63,planned,no
+biology,u01-1,,term,digestive system,review of science-grade-7 u03-5 day 63,planned,no
+biology,u01-1,,term,circulatory system,review of science-grade-7 u03-5 day 63,planned,no
+biology,u01-1,,term,respiratory system,review of science-grade-7 u03-5 day 63,planned,no
+biology,u01-1,,term,muscular system,review of science-grade-7 u03-5 day 63,planned,no
+biology,u01-1,,term,nervous system: nerves carry signals that tell muscles when to move,review of science-grade-7 u03-5 day 63,planned,no
+biology,u01-1,,term,absorb: small molecules cross the intestine lining into the blood,review of science-grade-7 u03-1 day 46,planned,no
+biology,u01-1,,term,nutrients as needed resources absorbed by intestine,review of science-grade-4 u06-4 day 109,planned,no
+biology,u01-1,,term,receptor: a part of the body that responds to one kind of input,review of science-grade-8 u02-4 day 42,planned,no
+biology,u01-1,,term,nerve and signal: the nerve carries an electrical signal to the brain,review of science-grade-8 u02-4 day 42,planned,no
+biology,u01-1,,term,response: action following processed information,review of science-grade-4 u06-2 day 99,planned,no
+biology,u01-1,,term,stimulus,"review of science-grade-8 s02, planned only. Supply the triggering change in the light diagram.",planned,yes
+biology,u01-1,,term,hierarchy,Day 2. Levels nested within larger levels.,planned,yes
+biology,u01-1,,term,interacting systems,Day 2. A job needs contributions from more than one system.,planned,yes
+biology,u01-1,,term,artery,Day 2 vessel evidence. Blood travels away from the heart.,planned,yes
+biology,u01-1,,term,elastic tissue,Day 2 vessel wall stretch and recoil.,planned,yes
+biology,u01-1,,term,smooth muscle,Day 2 vessel width.,planned,yes
+biology,u01-1,,term,pulse,Day 1. Beat felt in an artery.,planned,yes
+biology,u01-1,,term,heart rate,Day 1. Beats per minute on the runner graph.,planned,yes
+biology,u01-1,,term,leaf pore,Day 1. Opening in the leaf surface.,planned,yes
+biology,u01-1,,term,conductance,"Day 1. How readily gas passes, distinct from opening.",planned,yes
+biology,u01-1,,model,system boundary drawn around interacting parts,review of science-grade-8 u01-1 day 3,planned,
+biology,u01-1,,model,"system-model: sensory input, brain processing and action",review of science-grade-6 u06-1 day 136,planned,
+biology,u01-1,,model,cells within tissues within organs,review of science-grade-6 u06-2 day 143,planned,
+biology,u01-1,,model,structure and function: the shape fits the job,review of science-grade-6 u06-2 day 144,planned,
+biology,u01-1,,model,"solid and dashed model arrows: solid for a record, dashed for maybe",review of science-grade-7 u03-3 day 53,planned,
+biology,u01-1,,model,cause-effect and data-graph: evidence arrows from change over time,review of science-grade-6 u05-1 day 116,planned,
+biology,u01-1,,model,stability and change across different observation spans,review of science-grade-6 u04-1 day 93,planned,
+biology,u01-1,,model,"Ari last model: six systems, one muscle cell, matter arrows and a dashed energy arrow",review of science-grade-7 u03-5 day 66,planned,
+biology,u01-1,,model,foldout of five views of the runner and pea,Day 1. Revise structure-function and system-model with artery and absorption evidence on days 2 and 3.,planned,
+biology,u01-1,,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,planned,
+biology,u01-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18,planned,
+biology,u01-1,,routine,heading and labeled systems graphic,Day 3. Use separate arrows for matter and information.,planned,
+biology,u01-1,,case,runner heart rate and pea drying and rehydration,Day 1. Invented runner graph beside published pea evidence.,planned,
+biology,u01-1,,case,light cue to hand movement,"Day 1. New retrieval diagram, invented for practice.",planned,
+biology,u01-1,,case,"mixed muscle and stomach levels, leg nutrient sketch and lining cutaway",Day 1 readiness 1 and 3 only.,planned,
+biology,u01-1,,case,artery wall recoil and narrowing,Day 2 paired evidence revision.,planned,
+biology,u01-1,,case,water jet ring in an invented swimmer,E2 only.,planned,
+biology,u01-1,,case,arm lifting a book,"Day 3 worked pathway, invented for practice.",planned,
+biology,u01-1,,case,burrower feeding fan vessel sample,"E3 only, invented for practice.",planned,
+biology,u01-1,,text,pea drying and rehydration evidence,"Day 1 original summary of the leaf study, facts only.",planned,
+biology,u01-1,,text,artery tissue evidence card,Day 2. Original diagram from the vessel reference.,planned,
+biology,u01-1,,text,absorption card,Day 3. Nutrients and water.,planned,
+biology,u01-2,,model,system pathways for material and information,"review of biology u01-1, planned only. Restore the material route in the opening.",planned,
+biology,u01-2,,term,baseline: a starting record for comparison,review of science-grade-4 u04-1 day 59,planned,no
+biology,u01-2,,term,control: a matched comparison that leaves out the tested change,review of science-grade-5 u03-3 day 52,planned,no
+biology,u01-2,,term,variable: a condition that can change,review of science-grade-6 u05-2 day 120,planned,no
+biology,u01-2,,term,trial: one try of the same test,review of science-grade-6 u03-4 day 71,planned,no
+biology,u01-2,,term,"control and repeat: a pot or bag kept to compare with, and a trial run again",review of science-grade-7 u03-2 day 47,planned,no
+biology,u01-2,,term,"histogram: a display of counts in equal-width, touching number intervals kept in order",review of science-grade-6 u05-1 day 119,planned,no
+biology,u01-2,,term,interval: one equal-width step of a number scale in a histogram,review of science-grade-6 u05-1 day 119,planned,no
+biology,u01-2,,term,microscope: an instrument for viewing very small structures,review of science-grade-6 u06-2 day 141,planned,no
+biology,u01-2,,term,micrograph: an image made using a microscope,review of science-grade-6 u06-2 day 143,planned,no
+biology,u01-2,,term,partial pressure: a number that tells how much of one gas is there,review of science-grade-7 u03-4 day 61,planned,no
+biology,u01-2,,term,feedback,Day 4. A result affects what happens next in the system.,planned,yes
+biology,u01-2,,term,internal condition,Day 4. Distinguish from the response observed.,planned,yes
+biology,u01-2,,term,protocol,Day 4. Agreed steps and exceptions for an investigation.,planned,yes
+biology,u01-2,,term,resolution,Day 4. Smallest instrument step.,planned,yes
+biology,u01-2,,term,precision,"Day 4, revisited day 7. Agreement among repeated measurements.",planned,yes
+biology,u01-2,,term,accuracy,Day 4. Closeness to a trusted value.,planned,yes
+biology,u01-2,,term,dot plot,Day 5. One dot per reading on a number scale.,planned,yes
+biology,u01-2,,term,repeatability,Day 7. Whether the pattern recurs under the same conditions.,planned,yes
+biology,u01-2,,term,anomaly,Day 7. A result outside the expected pattern.,planned,yes
+biology,u01-2,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-grade-7 u05-3 day 109,planned,
+biology,u01-2,,routine,read adjacent numerical intervals on a supplied histogram,review of science-grade-6 u05-1 day 119,planned,
+biology,u01-2,,routine,"keep every reading, and pull again after a bad pull",review of science-grade-8 u03-5 day 68,planned,
+biology,u01-2,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
+biology,u01-2,,routine,individual proposal before shared protocol,Day 4. Keep the first draft unscored.,planned,
+biology,u01-2,,routine,"written advice, individual revision and observed repeat","Days 6 to 8. Rotate three roles, date the action and reason, retain original evidence.",planned,
+biology,u01-2,,routine,private counts and anonymous directions of change,Days 6 to 8. Seated timing or recording on a live trial can demonstrate execution.,planned,
+biology,u01-2,,routine,"keep, flag, check and repeat",Days 7 and 8. Keep the full series even when it conflicts with the prediction.,planned,
+biology,u01-2,,skill,construct dot plots and histograms from repeated observations,Day 5 teaches construction. Grade 6 science covered reading.,planned,
+biology,u01-2,,model,data-graph: matched stages with distributions and a trial key,"Days 5 and 8. Revise from variation, keep internal records separate.",planned,
+biology,u01-2,,model,stepped body feedback tables,"Days 4 to 8. Vary disturbance or response, compare internal and response traces.",planned,
+biology,u01-2,,investigation,voluntary light movement and wrist pulse recovery,"Days 4 to 8 default. Whole beats per 30 seconds, private. Compare with supplied carbon dioxide and breathing evidence.",planned,
+biology,u01-2,,investigation,matched pea openings under mild watering contrast,"Days 4 to 8 option. Matched light and temperature, teacher-prepared slides only.",planned,
+biology,u01-2,,text,paired pulse and pore procedures with missing-reading rules,Day 4 planning and day 6 execution.,planned,
+biology,u01-2,,text,"blood carbon dioxide, pulse and breathing rate series",Invented for practice. Keep separate from live trials.,planned,
+biology,u01-2,,text,pea water status and water loss record,Invented for practice. Pair with opening counts.,planned,
+biology,u01-2,,case,humidity change and animal vents,"E4 only, invented for practice.",planned,
+biology,u01-2,,case,worked pulse distributions and matched field counts,"Day 5 practice only, invented.",planned,
+biology,u01-2,,case,late pulse remains high on one of three trials,"E5 only, invented.",planned,
+biology,u01-2,,case,withheld final two positions in a revised repeat,E6 only. Reserve alternative anonymous strips for private or missing readings.,planned,
+biology,u01-2,,case,flow sensor interval conflict,"E7 only, invented for practice.",planned,
+biology,u01-2,,case,anonymous recovery series with unexpected third count,"Day 8 item 3 only. All students, including the pore route.",planned,
+biology,u01-2,,case,sealed prediction against final observation,"E8 only, live or separate invented final rows.",planned,
+biology,u01-3,,term,range,review of science-grade-3 u06-2 day 103,planned,no
+biology,u01-3,,term,homeostasis,Day 9. Internal conditions stay within limits.,planned,yes
+biology,u01-3,,term,set point,Day 9. Reference level distinct from the observed range.,planned,yes
+biology,u01-3,,term,negative feedback,Day 9. A response counteracts a deviation.,planned,yes
+biology,u01-3,,term,positive feedback,Day 10. A response reinforces the initiating change.,planned,yes
+biology,u01-3,,term,platelet,Day 10. Blood component that helps form a plug.,planned,yes
+biology,u01-3,,term,recruitment,Day 10. More platelets join locally.,planned,yes
+biology,u01-3,,term,cervix,"Day 12 in-context gloss only, opening of the uterus.",planned,no
+biology,u01-3,,model,counteracting feedback with a return arrow,"Day 9. Link supplied internal evidence to responses, distinguish observed from inferred.",planned,
+biology,u01-3,,model,reinforcing loop with local limits,"Day 10. Platelet recruitment, no molecular steps.",planned,
+biology,u01-3,,model,connected consensus model with an uncertainty mark,"Day 11. Integrate the five notebook views, reconstruct on assessment.",planned,
+biology,u01-3,,routine,two headed accounts with evidence-led revision,Days 9 and 11. Check all six explanatory writing features before transfer.,planned,
+biology,u01-3,,routine,repair by error group followed by individual recheck,"Day 13. Return the packet, revise and check a new case.",planned,
+biology,u01-3,,case,runner and pea regulation accounts,"review of biology u01-1, planned only. Supply the original evidence beside the new internal series.",planned,
+biology,u01-3,,model,separate class and supplied records,"review of biology u01-2, planned only. Supply the paired records on day 9.",planned,
+biology,u01-3,,case,animal salt removal and nerve control of a gland,"E9 only, invented.",planned,
+biology,u01-3,,case,platelet plug recruitment and limited spread,Day 10. Original non-graphic record.,planned,
+biology,u01-3,,text,local clotting sequence,Day 10. Translate the written record into a loop.,planned,
+biology,u01-3,,case,calling and venting an air chamber,"E10 only, invented.",planned,
+biology,u01-3,,case,wrapping stem with possible contact reinforcement,"Day 11 retrieval only, invented.",planned,
+biology,u01-3,,case,wind and a glider balance organ,"E11 only, invented.",planned,
+biology,u01-3,,case,"cold response, lung lining and calf transport","Day 12 item 1 only, invented.",planned,
+biology,u01-3,,case,cool-air and warm-air records with birth observations,"Day 12 item 2 only, invented.",planned,
+biology,u01-3,,text,cold mechanism evidence and matched sessions,"Day 12 packet only, invented observations.",planned,
+biology,u01-3,,text,stretch and contraction record through delivery,"Day 12 only, neutral language, invented observations.",planned,
+biology,u01-3,,case,moving tail heading,"Day 13 retrieval, invented.",planned,
+biology,u01-3,,case,tunneler pump and digging pad,"E13 systems only, invented.",planned,
+biology,u01-3,,case,"colony flashes and a screen, dry gust moisture band","E13 direction and stability strips only, invented.",planned,
+biology,u01-3,,case,truncated startle pulse and disputed field counts,"E13 evidence and reporting strips only, invented.",planned,
+biology,u01-3,,term,deviation,Day 9. Departure from a reference level.,planned,yes
+biology,u02-1,,term,cell: the smallest unit counted as alive,review of science-grade-6 u06-2 day 143,planned,no
+biology,u02-1,,term,tissue: a group of similar cells,review of science-grade-6 u06-2 day 143,planned,no
+biology,u02-1,,term,organ: a body part with tissues working together,review of science-grade-6 u06-2 day 143,planned,no
+biology,u02-1,,term,cell wall: supports and shapes a plant cell,review of science-grade-6 u06-4 day 153,planned,no
+biology,u02-1,,term,trait,review of science-grade-3 u04-4 day 79,planned,no
+biology,u02-1,,term,inherited,review of science-grade-3 u04-2 day 67,planned,no
+biology,u02-1,,term,DNA,Day 14. Material that carries inherited information.,planned,yes
+biology,u02-1,,term,chromosome,"review of science-grade-8 s05, planned only. Day 14 supplies a structure containing DNA.",planned,yes
+biology,u02-1,,term,nucleus,"review of science-grade-8 s05, planned only. Locate chromosomes in the pictured cell compartment.",planned,yes
+biology,u02-1,,term,gene,"review of science-grade-8 s05, planned only. Day 16 uses a stretch of DNA with instructions for a protein.",planned,yes
+biology,u02-1,,term,protein,"review of science-grade-8 s05, planned only. Days 14 and 16 supply the chain and its job.",planned,yes
+biology,u02-1,,term,growth conditions and inherited differences,"review of science-grade-8 s05, planned only. Supply examples before use on days 14 and 18.",planned,no
+biology,u02-1,,term,extraction,Day 15. Separating material from a sample.,planned,yes
+biology,u02-1,,term,base sequence,Day 16. Order of the bases represented by letters.,planned,yes
+biology,u02-1,,term,code,Day 16. Correspondence between ordered blocks and kinds of chain units.,planned,yes
+biology,u02-1,,term,amino acid: a small unit that protein chains are built from,review of science-grade-7 u03-2 day 51,planned,no
+biology,u02-1,,notation,DNA letter blocks and a separate chain symbol key,Day 16. Match in reading order. Never derive an unknown protein.,planned,
+biology,u02-1,,model,cells within tissues within organs,review of science-grade-6 u06-2 day 143,planned,
+biology,u02-1,,model,structure and function: the shape fits the job,review of science-grade-6 u06-2 day 144,planned,
+biology,u02-1,,model,"solid and dashed model arrows: solid for a record, dashed for maybe",review of science-grade-7 u03-3 day 53,planned,
+biology,u02-1,,model,particle storyboard: unseen parts retained across a visible change,review of science-grade-6 u03-5 day 73,planned,
+biology,u02-1,,model,cause-effect and data-graph: evidence arrows from change over time,review of science-grade-6 u05-1 day 116,planned,
+biology,u02-1,,model,stability and change across different observation spans,review of science-grade-6 u04-1 day 93,planned,
+biology,u02-1,,model,tissue boundaries and contributions,"review of biology u01-1, planned only. Give a new layered pump on day 14.",planned,
+biology,u02-1,,model,uncertainty in the systems account,"review of biology u01-3, planned only. Supply the evidence and open question.",planned,
+biology,u02-1,,model,first molecular-to-organism sketch,"Day 14, revise the information arrow and the chain material on day 17.",planned,
+biology,u02-1,,model,"base order, protein chain, surface fit and cell attachment",Days 16 and 17. Separate recorded links from predicted shape.,planned,
+biology,u02-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18,planned,
+biology,u02-1,,routine,observed or idea to test: mark a sentence O or T by whether someone saw or measured it,review of science-grade-8 u01-1 day 3,planned,
+biology,u02-1,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
+biology,u02-1,,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,
+biology,u02-1,,routine,flag a trial that disagrees with a prediction,"review of biology u01-2, planned only. Provide a fresh fastening record.",planned,
+biology,u02-1,,routine,check a proposed link across times and against an independent comparison,Days 16 and 17. State what must be assumed and what is still untested.,planned,
+biology,u02-1,,case,runner and pea views for the new cell sketch,"review of biology u01-1, planned only. Supply a comparison without notebook access.",planned,
+biology,u02-1,,case,axolotl limb outgrowth and return of structures,"Days 14 to 22. Non-graphic anchor, keep position open.",planned,
+biology,u02-1,,case,"layered pump, plant cutaway, growth pair and dissolved sample","Day 14 retrieval, revisit gaps on days 15 and 16.",planned,
+biology,u02-1,,case,regrown feeler with a stiff core and flexible covering,"E14 only, invented for practice.",planned,
+biology,u02-1,,case,cloudy liquid and a possible cause,Day 15 retrieval only.,planned,
+biology,u02-1,,investigation,recorded strawberry DNA extraction with a step log,"Day 15. Recorded route, no claim of hands-on execution.",planned,
+biology,u02-1,,text,captioned extraction record and illustrated fallback log,Day 15. Mark failed views and label invented substitutes.,planned,
+biology,u02-1,,case,Violet sequence and chain reading beside Amber threads,"E15 only, invented for practice.",planned,
+biology,u02-1,,case,varieties under matched light,Day 16 comparison repair.,planned,
+biology,u02-1,,case,axolotl attachment at two observation times,"Day 16 invented sequence rows, revisit on day 17.",planned,
+biology,u02-1,,text,independent beta-globin coding and chain comparison,"Day 16 only. Original account with an unnamed alternative, no health questions.",planned,
+biology,u02-1,,case,starred reverse strip with an end contact,"E16 only, invented for practice.",planned,
+biology,u02-1,,case,one disagreeing fastener reading,Day 17 retrieval only.,planned,
+biology,u02-1,,case,pond-cell waste removal with a predicted bend,"E17 only, invented for practice.",planned,
+biology,u02-2,,term,micrograph: an image made using a microscope,review of science-grade-6 u06-2 day 143,planned,no
+biology,u02-2,,term,"individual growth: the change in size or mass of one organism, not the count",review of science-grade-7 u05-3 day 110,planned,no
+biology,u02-2,,term,fertilized cell,Day 18. Starting cell of the modeled organism.,planned,yes
+biology,u02-2,,term,mitosis,Day 18. Separation of copied chromosomes into nuclei.,planned,yes
+biology,u02-2,,term,cell division,Day 18. One cell gives rise to two cells here.,planned,yes
+biology,u02-2,,term,daughter cell,Day 18. One of the new cells after division.,planned,yes
+biology,u02-2,,term,repair,Day 20. Restoring damaged tissue.,planned,yes
+biology,u02-2,,term,protein profile,Day 20. Record of the proteins detected in a cell.,planned,yes
+biology,u02-2,,term,differentiation,Day 20. Process by which cells become specialized.,planned,yes
+biology,u02-2,,term,specialized cell,Day 20. Cell suited to particular work.,planned,yes
+biology,u02-2,,term,stem cell,Day 20. Can renew its population and give rise to specialized cells.,planned,yes
+biology,u02-2,,model,replacement cells arise from existing cells,review of science-grade-6 u06-3 day 150,planned,
+biology,u02-2,,model,record repeated values as separate dots,"review of biology u01-2, planned only. Supply field labels and a plot on day 19.",planned,
+biology,u02-2,,model,signals along a pathway,"review of biology u01-1, planned only. Supply sensor and flap labels.",planned,
+biology,u02-2,,model,"copy before mitosis, complete sets after division",Days 18 and 19. Follow information through repeated divisions from a fertilized cell.,planned,
+biology,u02-2,,model,systems branches for replacement and differentiated work,Days 20 and 21. Link protein profiles to tissue jobs within the organism.,planned,
+biology,u02-2,,routine,whole-cell counting with separate uncertainty marks,Day 18. Recount by boundary and retain failed fields separately.,planned,
+biology,u02-2,,routine,count sentence into table and separate diagram into prose,Day 18. Carry field and count units into the table.,planned,
+biology,u02-2,,routine,audit DNA marks against a complete run,Day 19. Reveal one feedback row after each attempt.,planned,
+biology,u02-2,,investigation,onion root tip micrograph count,Day 18. Provided fields only. Use an invented drawn field on image failure.,planned,
+biology,u02-2,,case,watering within a variety and light comparison,"Day 18 growth retrieval and repair, invented.",planned,
+biology,u02-2,,case,clipped border on an onion root division field,"E18 only, invented schematic.",planned,
+biology,u02-2,,case,separate equal field readings and complete triangle and square runs,Day 19 practice only.,planned,
+biology,u02-2,,case,bud cell with a missing camera frame,"E19 only, invented for practice.",planned,
+biology,u02-2,,case,light sensor and moving flap,Day 20 retrieval only.,planned,
+biology,u02-2,,case,surface reinforcement and signal profiles during limb regrowth,Day 20 constructed axolotl comparison.,planned,
+biology,u02-2,,case,"Birch record, sticky coat and pressure sensing","E20 only, invented for practice.",planned,
+biology,u02-2,,case,reinforcing layer in a hollow organ,Day 21 retrieval only.,planned,
+biology,u02-2,,case,seedling stem repair and loss of fit,"Day 21 unscored drafts only, return on day 22 and revise on day 23.",planned,
+biology,u02-2,,case,intact tissue with equal gains and losses,"E21 only, invented for practice.",planned,
+biology,u02-3,,routine,"headings, graphic and evidence in explanatory writing","review of biology u01-3, planned only. Model again on day 22.",planned,
+biology,u02-3,,routine,trace a contribution from a drawing into its heading,"review of biology u01-1, planned only. Supply a pump diagram on day 23.",planned,
+biology,u02-3,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,planned,
+biology,u02-3,,routine,private feedback followed by a parallel strip,"review of biology u01-3, planned only. Sort by the first missing link.",planned,
+biology,u02-3,,case,runner slowing after a hill,"Day 22 retrieval only, invented graph.",planned,
+biology,u02-3,,model,"limb consensus linking chain, copying and distinct tissue tasks",Day 22. Keep spatial patterning open.,planned,
+biology,u02-3,,text,headed account of axolotl outgrowth and working tissues,Day 22 original writing model with labeled figure and a limit.,planned,
+biology,u02-3,,case,steering fringe supported by stiffening and sliding proteins,"E22 only, invented for practice.",planned,
+biology,u02-3,,case,pump filling a sac,Day 23 retrieval only.,planned,
+biology,u02-3,,case,light patch and selective Glow result,"E23 only, unscored margin revision.",planned,
+biology,u02-3,,case,"leaf repair, changed outer blocks and weaker fit",Day 24 item 1 only. Withhold both leaf sides until the check.,planned,
+biology,u02-3,,case,leaf development and replacement under blocked division,Day 24 item 2 only. Use the independent leaf packet.,planned,
+biology,u02-3,,case,growing pad repair and new cushioning ring,Day 25 group and individual practice respectively.,planned,
+biology,u02-3,,case,clear extract beside a separate letter reading,E25 information only.,planned,
+biology,u02-3,,case,rim daughters producing different fibers,E25 copies only.,planned,
+biology,u02-3,,case,dust trapping by a replaced lining,E25 function only.,planned,
+biology,u02-3,,term,atom,review of science-grade-7 u01-4 day 18,planned,no
+biology,u02-3,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18,planned,no
+biology,u02-3,,term,molecule,review of science-grade-7 u01-4 day 19,planned,no
+biology,u02-3,,term,conservation of atoms,review of science-grade-7 u01-4 day 20,planned,no
+biology,u02-3,,term,melting point,review of science-grade-7 u01-2 day 7,planned,no
+biology,u02-3,,term,new substance: material with different properties supported by controlled evidence,review of science-grade-7 u01-2 day 10,planned,no
+biology,u02-3,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58,planned,no
+biology,u02-3,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20,planned,
+biology,u02-3,,model,linked-unit molecule model with arrows where the pattern keeps going,review of science-grade-7 u03-1 day 43,planned,
+biology,u02-3,,case,"water formation from paired tokens, new direction","Day 25 readiness 1. Construct from atoms, no earlier splitting diagram.",planned,
+biology,u02-3,,case,two pure samples with different melting points,"Day 25 readiness 2, invented matched-pressure comparison.",planned,
+biology,u02-3,,case,repeated food cluster through animal and environmental stores,Day 25 readiness 3. Original blank path.,planned,
+biology,u03-1,,term,atom,review of science-grade-7 u01-4 day 18,planned,no
+biology,u03-1,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18,planned,no
+biology,u03-1,,term,molecule,review of science-grade-7 u01-4 day 19,planned,no
+biology,u03-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20,planned,no
+biology,u03-1,,term,melting point,review of science-grade-7 u01-2 day 7,planned,no
+biology,u03-1,,term,new substance: material with different properties supported by controlled evidence,review of science-grade-5 u03-3 day 52,planned,no
+biology,u03-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58,planned,no
+biology,u03-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
+biology,u03-1,,term,dry mass: the mass left after all the water has been dried out,review of science-grade-7 u04-1 day 73,planned,no
+biology,u03-1,,term,baseline: a starting record for comparison,review of science-grade-4 u04-1 day 59,planned,no
+biology,u03-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-5 u03-3 day 52,planned,no
+biology,u03-1,,term,tare: account for the empty tray before recording contents,review of science-grade-5 u02-5 day 35,planned,no
+biology,u03-1,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,planned,no
+biology,u03-1,,term,"glucose: a sugar that plants make, with carbon, hydrogen and oxygen atoms",review of science-grade-7 u04-1 day 74,planned,no
+biology,u03-1,,term,chloroplast: the part of a plant cell where food is made,review of science-grade-7 u04-2 day 77,planned,no
+biology,u03-1,,term,light energy in plant food making,review of science-grade-4 u06-3 day 105,planned,no
+biology,u03-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control",review of science-grade-7 u02-1 day 25,planned,no
+biology,u03-1,,term,reactant,"review of science-grade-7 s01, planned only. Day 28 supplies the starting substances.",planned,yes
+biology,u03-1,,term,product,"review of science-grade-7 s01, planned only. Day 28 labels what forms in the process.",planned,yes
+biology,u03-1,,term,fresh mass,Day 26. Mass with water still present.,planned,yes
+biology,u03-1,,term,cohort,Day 26. A group followed together.,planned,yes
+biology,u03-1,,term,chemical energy,Day 28. Energy associated with the arrangement of atoms in substances.,planned,yes
+biology,u03-1,,notation,"C, H and O with molecule counts and atom subscripts",Days 28 and 29. Read a supplied net equation only.,planned,
+biology,u03-1,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20,planned,
+biology,u03-1,,model,particle storyboard: unseen parts retained across a visible change,review of science-grade-6 u03-5 day 73,planned,
+biology,u03-1,,model,structure and function: the shape fits the job,review of science-grade-6 u06-2 day 144,planned,
+biology,u03-1,,model,cause-effect and data-graph: evidence arrows from change over time,review of science-grade-6 u05-1 day 116,planned,
+biology,u03-1,,model,stability and change across different observation spans,review of science-grade-6 u04-1 day 93,planned,
+biology,u03-1,,model,a drawing from cells to the work of the whole organism,"review of biology u02-1, planned only. Supply a new leaf boundary.",planned,
+biology,u03-1,,model,a count of atoms through a change and a return through environmental stores,"review of biology u02-3, planned only. Use the actual readiness responses or fresh paper tokens.",planned,
+biology,u03-1,,model,separate energy and matter routes through young plants,"Initial notebook on day 26, revise with gases on day 28 and count atoms on day 29.",planned,
+biology,u03-1,,model,photosynthesis input table,review of science-grade-7 u04-1 day 74,planned,
+biology,u03-1,,routine,question board: notices become questions,review of science-grade-6 u02-1 day 18,planned,
+biology,u03-1,,routine,fair test: change one thing and keep the rest the same,review of science-grade-8 u01-2 day 8,planned,
+biology,u03-1,,routine,individual comparison plan and group setup,"review of biology u01-2, planned only. Give a new three-cohort diagram.",planned,
+biology,u03-1,,routine,"visit log of treatment, elapsed minutes, visible change and failed readings",Days 27 to 38. Separate supplied and observed rows.,planned,
+biology,u03-1,,routine,follow printed exceptions for missing groups or spills,Day 27. Preserve comparisons before resuming.,planned,
+biology,u03-1,,routine,translate a plant account and check one atom column at a time,Day 29. Feedback after individual counts.,planned,
+biology,u03-1,,case,Pip puts the fish in the meadow and the grass in the dark forest,review of science-kindergarten u04-2 day 36,planned,
+biology,u03-1,,case,"bean seedling in the dark: dry mass of seed halves, shoot and root on days 0, 4 and 8",review of science-grade-7 u04-4 day 87,planned,
+biology,u03-1,,case,runner change and leaf pore evidence,"review of biology u01-1, planned only. Provide new retrieval records.",planned,
+biology,u03-1,,case,visible findings from an extract,"review of biology u02-1, planned only. New cloudy sample on day 29.",planned,
+biology,u03-1,,case,short bean comparison beside a separate longer gain,"Days 26 to 39, invented fallback for matched cohorts.",planned,
+biology,u03-1,,case,"token regrouping, property change and litter loop",Day 26 readiness repairs only.,planned,
+biology,u03-1,,case,"watering and shade controls, continuous leaf light and green stem sugar","Days 27 to 29 practice, invented.",planned,
+biology,u03-1,,case,rooting green cuttings with shared fresh gain,"E26 only, invented.",planned,
+biology,u03-1,,case,premature watering and a verified dry replacement lot,"E27 only, invented.",planned,
+biology,u03-1,,case,green wall lamp pulses behind a screen,"E28 only, invented.",planned,
+biology,u03-1,,case,single aquatic cell and complete net inventory,"E29 only, invented.",planned,
+biology,u03-1,,investigation,matched groups of ten with separate destructive baseline,"Days 26 to 38. Keep dry seed, dried sprout and final readings distinct.",planned,
+biology,u03-1,,text,seedling procedure and three-cohort visit record,Original paper alternative with matched labels and stop rules.,planned,
+biology,u03-2,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,planned,no
+biology,u03-2,,term,bond,Day 31. Connection holding atoms together.,planned,yes
+biology,u03-2,,term,net energy transfer,Day 31. Compare total release with the energy cost.,planned,yes
+biology,u03-2,,term,aerobic,Day 33. A process using oxygen.,planned,yes
+biology,u03-2,,term,anaerobic,Day 33. A process without oxygen use.,planned,yes
+biology,u03-2,,term,fermentation,Day 33. One way of getting energy from sugar without using oxygen.,planned,yes
+biology,u03-2,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60,planned,
+biology,u03-2,,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u04-3 day 85,planned,
+biology,u03-2,,model,chain and connection legend,"review of biology u02-1, planned only. Use a separate join drawing.",planned,
+biology,u03-2,,model,relative cost and release bars for food and oxygen becoming new products,Day 31. Revise the cell account with work and warmth.,planned,
+biology,u03-2,,model,energy moving onward beside returning carbon under contrasting oxygen conditions,Day 33. Revise the oxygen requirement.,planned,
+biology,u03-2,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
+biology,u03-2,,routine,retain a doubtful observation and mark the reason,"review of biology u01-2, planned only. Supply a new repeated reading.",planned,
+biology,u03-2,,routine,match observation times and signal an exception before proceeding,Day 32. Return advice on day 40. Distinguish record handling from execution.,planned,
+biology,u03-2,,investigation,open yeast comparison with a separate oxygen evidence record,Day 32. Paper procedure and observations when practical access fails.,planned,
+biology,u03-2,,material,open yeast comparison trays,Day 32. Contact-free paper alternative.,planned,
+biology,u03-2,,text,independent procedure and interrupted comparison log,P32. Concealed label branch and valid record.,planned,
+biology,u03-2,,case,bread dough and yeast evidence,review of science-grade-7 u03-5 day 67,planned,
+biology,u03-2,,case,dark germinating peas and reserve transfer to a shoot,"Day 30 retrieval and modeling, invented.",planned,
+biology,u03-2,,case,"nutrient vessel, repeated reading and uncertain pump diagrams","Days 30 to 33 retrieval only, invented.",planned,
+biology,u03-2,,case,waterlogged soil pockets beside oxygenated soil,"Day 33, invented for practice.",planned,
+biology,u03-2,,case,brief intense muscle contraction with oxygen insufficient for demand,"Day 33, invented, no exertion or disclosure.",planned,
+biology,u03-2,,case,stored bulb with differing inlet and outlet air,"E30 only, invented.",planned,
+biology,u03-2,,case,shuffled molecular joins and separations,"E31 only, invented.",planned,
+biology,u03-2,,case,visible yeast gas beside an oxygen-free instrument record,"E32 only, invented.",planned,
+biology,u03-2,,case,bacterial work through oxygen withdrawal and restoration,"E33 only, invented.",planned,
+biology,u03-3,,term,amino acid: a small unit that protein chains are built from,review of science-grade-7 u03-2 day 51,planned,no
+biology,u03-3,,term,protein chains assembled from small units,review of science-grade-7 u03-2 day 51,planned,no
+biology,u03-3,,term,element,Day 34. One kind of atom.,planned,yes
+biology,u03-3,,term,carbon-based molecule,Day 34. A molecule with a framework of carbon atoms.,planned,yes
+biology,u03-3,,term,tracer,Day 35. A distinguishable marker used to follow material.,planned,yes
+biology,u03-3,,term,isolated product,Day 36. A product separated from the rest of the sample.,planned,yes
+biology,u03-3,,term,net change,Day 37. Result after opposing flows are combined.,planned,yes
+biology,u03-3,,term,replicate,Day 38. An independent repeat under matched conditions.,planned,yes
+biology,u03-3,,term,resolution,"review of biology u01-2, planned only. Supply the balance step beside each mass.",planned,no
+biology,u03-3,,term,precision,"review of biology u01-2, planned only. Compare repeat readings directly.",planned,no
+biology,u03-3,,term,accuracy,"review of biology u01-2, planned only. Supply a reference value for comparison.",planned,no
+biology,u03-3,,model,linked-unit molecule model with arrows where the pattern keeps going,review of science-grade-7 u03-1 day 43,planned,
+biology,u03-3,,model,"solid and dashed model arrows: solid for a record, dashed for maybe",review of science-grade-7 u03-3 day 53,planned,
+biology,u03-3,,model,oxygen count for a leaf,review of science-grade-7 u04-3 day 85,planned,
+biology,u03-3,,model,full inventory through copying and a counting boundary,"review of biology u02-2, planned only. Give separate rows and a fresh field.",planned,
+biology,u03-3,,model,atom sources for new molecules and larger chains,"Days 34 to 36. Mark possible water inputs, nutrient nitrogen and sulfur, measured sugar carbon.",planned,
+biology,u03-3,,model,opposed oxygen flows and the observed slope,Day 37. Separate gross from net.,planned,
+biology,u03-3,,routine,mark each repeated reading on a plot,"review of biology u01-2, planned only. Provide axes and a repeated pair.",planned,
+biology,u03-3,,routine,trace destinations one frame at a time before revealing feedback,Day 35. Simulated and paper runs.,planned,
+biology,u03-3,,routine,inventory all harvested parts and flag losses,Day 36. Retain detached parts and match each label.,planned,
+biology,u03-3,,routine,compare dry differences with scale step and replicate spread,Day 38. Keep the short and longer records separate.,planned,
+biology,u03-3,,investigation,modeled sugar-carbon tracking and separate isolated-product evidence,"Days 35 and 36, supplied controls.",planned,
+biology,u03-3,,investigation,complete harvest and stable cooled mass comparison,Days 36 and 38. Teacher drying and repeated weighing only.,planned,
+biology,u03-3,,text,grass description and separate cohort graph,Day 38. Practice translation only.,planned,
+biology,u03-3,,text,"pond plant diagram, summary equations and two evidence continuations","First two panels on day 37, remaining panels day 38.",planned,
+biology,u03-3,,case,separated new shoot amino acids and unmarked controls,"Day 36 practice, invented.",planned,
+biology,u03-3,,case,pond plant and microbial records,"Days 37 to 40, unscored drafts only, invented.",planned,
+biology,u03-3,,case,sulfur requirement in a new tendril,"E34 only, invented.",planned,
+biology,u03-3,,case,root tip marker shifts from free units into a chain,"E35 only, invented.",planned,
+biology,u03-3,,case,old leaf claim for rosette growth,"E36 only, invented.",planned,
+biology,u03-3,,case,flat oxygen trace with independent consumption,"E37 only, invented.",planned,
+biology,u03-3,,case,three matched losses and unsorted tissue dispute,"E38 only, invented.",planned,
+biology,u03-4,,routine,organize the explanation around a figure and supporting observations,"review of biology u02-3, planned only. Model again using the harvest table.",planned,
+biology,u03-4,,routine,independent revision after written advice,"review of biology u01-2, planned only. Provide original logs and new advice.",planned,
+biology,u03-4,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,planned,
+biology,u03-4,,routine,preserve an initial account before revealing the next evidence,Day 42. Keep both versions of each explanation.,planned,
+biology,u03-4,,model,"seedling consensus linking reserves, gas flows, growth and evidence limits",Day 39. Withdraw before assessment.,planned,
+biology,u03-4,,text,moss culture prose and time table,"T39 only, invented. Retain both translation attempts.",planned,
+biology,u03-4,,text,two tank panels and staged community and colony records,Days 41 and 42. Withhold all assessment records.,planned,
+biology,u03-4,,case,unchanged dry mass with uptake and marked root products,"E39 only, invented.",planned,
+biology,u03-4,,case,pond growth alongside work under contrasting oxygen conditions,"Day 40 consolidation only, invented.",planned,
+biology,u03-4,,case,two buds with a shared leaf supply,"E40 only, invented.",planned,
+biology,u03-4,,case,"floating tank plant under bright, dim and dark treatments","Day 41 items 1 and 2 only, invented.",planned,
+biology,u03-4,,case,sediment exports to oxygenated water and carbon return to plant sugar,"Day 42 item 3 only, invented.",planned,
+biology,u03-4,,case,fungal colony and separate nitrogen and carbon labels,"Day 42 item 4 only, invented.",planned,
+biology,u03-4,,case,reserve record and growing petal,"Day 43 group and independent repair, invented.",planned,
+biology,u03-4,,case,"storage disk, moving fringe, whole seed coat and stopped clock","E43 only, four separate repair routes, invented.",planned,
+biology,u04-1,,term,food web: linked feeding routes from food to eater,review of science-grade-7 u03-4 day 58,planned,no
+biology,u04-1,,term,producer: makes its own food from matter around it and energy from light,review of science-grade-7 u04-1 day 70,planned,no
+biology,u04-1,,term,consumer: obtains food by eating other organisms or their parts,review of science-grade-5 u02-3 day 28,planned,no
+biology,u04-1,,term,decomposer: breaks down dead things and waste,review of science-grade-7 u04-1 day 70,planned,no
+biology,u04-1,,term,predator,review of science-grade-7 u05-4 day 115,planned,no
+biology,u04-1,,term,dry mass: the mass left after all the water has been dried out,review of science-grade-7 u04-1 day 73,planned,no
+biology,u04-1,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-7 u03-4 day 58,planned,no
+biology,u04-1,,term,"system boundary: what is inside, and where energy crosses",review of science-grade-8 u03-2 day 57,planned,no
+biology,u04-1,,term,joule: the unit of energy,review of science-grade-8 u01-3 day 12,planned,no
+biology,u04-1,,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,review of science-grade-7 u04-2 day 80,planned,no
+biology,u04-1,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",review of science-grade-7 u03-4 day 62,planned,no
+biology,u04-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20,planned,no
+biology,u04-1,,model,food-web model of separate feeding links and environmental inputs,review of science-grade-5 u02-3 day 28,planned,
+biology,u04-1,,model,scale-proportion using the scale labels on the two space strips,review of science-grade-8 u04-5 day 98,planned,
+biology,u04-1,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60,planned,
+biology,u04-1,,model,energy-transfer components distinguish sunlight input from outward warmth,review of science-grade-5 u02-5 day 34,planned,
+biology,u04-1,,model,particle storyboard: unseen parts retained across a visible change,review of science-grade-6 u02-1 day 18,planned,
+biology,u04-1,,routine,say which facts were measured and which come from a labeled model record,review of science-grade-8 u03-3 day 61,planned,
+biology,u04-1,,skill,compare a change with its start as a percent,review of science-grade-7 u05-2 day 106,planned,
+biology,u04-1,,routine,"question board for feeding, missing energy and moving carbon",review of biology u03-1; planned only,planned,
+biology,u04-1,,model,matter-cycle through a plant and back across its boundary,review of biology u03-1; planned only,planned,
+biology,u04-1,,case,dry sprig snapshot and a new shoot taking up carbon,review of biology u03-1; planned only,planned,
+biology,u04-1,,term,chemical energy,review of biology u03-1; planned only,planned,no
+biology,u04-1,,model,respiratory release of carbon beside outward heat,review of biology u03-2; planned only,planned,
+biology,u04-1,,case,dark sprout releasing carbon,review of biology u03-2; planned only,planned,
+biology,u04-1,,term,element,review of biology u03-3; planned only,planned,no
+biology,u04-1,,model,sources of nitrogen and carbon for growing tissue,review of biology u03-3; planned only,planned,
+biology,u04-1,,term,biomass,"day 47, living material in the specified area",planned,yes
+biology,u04-1,,term,standing stock,"day 47, amount present at a given time",planned,yes
+biology,u04-1,,term,production,"day 47, new material made or energy stored in it over an interval",planned,yes
+biology,u04-1,,term,detritus,"day 47, dead material and waste",planned,yes
+biology,u04-1,,term,net production,"day 48, production left after the producer’s own respiration",planned,yes
+biology,u04-1,,term,trophic level,"day 48, feeding position",planned,yes
+biology,u04-1,,term,herbivore,"day 48, an animal eating plant material",planned,yes
+biology,u04-1,,term,energy pyramid,"day 48, stacked production bars",planned,yes
+biology,u04-1,,term,transfer efficiency,"day 48, fraction of source production stored as growth at the next level",planned,yes
+biology,u04-1,,term,kilojoule,"day 48, a thousand joules",planned,yes
+biology,u04-1,,term,energy budget,"day 48, the input and its destinations over a stated interval",planned,yes
+biology,u04-1,,term,turnover,"day 50, rate of replacement",planned,yes
+biology,u04-1,,term,conservation of matter,"day 50, balance each element inside and across the boundary",planned,yes
+biology,u04-1,,case,historical Silver Springs production and standing biomass with imports,"day 47 to 50, unit field 10",planned,
+biology,u04-1,,text,original river study account and separate census and annual tables,"day 47 to 50, unit field 10",planned,
+biology,u04-1,,investigation,compare production and stocks and revise a bounded river web with energy evidence,day 47 to 50,planned,
+biology,u04-1,,case,"bank plant web, waste trace and two bounded support allocations","day 47, invented for practice",planned,
+biology,u04-1,,case,broken river mat drifting beyond the reach before decay,"day 47, exit only, invented for practice",planned,
+biology,u04-1,,case,independent tenth and fifth bars and one missing growth amount,"day 48, invented for practice",planned,
+biology,u04-1,,case,"imported leaf fragments, cave stream shredders and hunters","day 48, exit only, invented for practice",planned,
+biology,u04-1,,model,energy pyramid with a new whole at each feeding level,day 48,planned,
+biology,u04-1,,routine,translate a written river budget to bars and a visual comparison to percentages in words,day 48,planned,
+biology,u04-1,,case,"simplified river with 950 entering, altered heat and a separate dry census","day 47 to 49, invented for practice",planned,
+biology,u04-1,,model,"three destinations for production, with chemical energy still in detritus",day 49,planned,
+biology,u04-1,,case,meadow grazer budget with unreported waste and measured leftovers,"day 49, exit only, invented for practice",planned,
+biology,u04-1,,case,marked nitrogen and a separate four-element inventory audit,"day 50, invented for practice",planned,
+biology,u04-1,,model,fish production claim alongside a separate four-element balance,day 50,planned,
+biology,u04-1,,case,paired seasonal fish supplies and a marked food carbon balance,"day 50, exit only, invented for practice",planned,
+biology,u04-2,,term,carbon stock and carbon flow: stored amount against yearly rate,review of science-grade-7 u06-4 day 146,planned,no
+biology,u04-2,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u06-4 day 146,planned,no
+biology,u04-2,,model,carbon counters for air as a stock,review of science-grade-7 u06-4 day 146,planned,
+biology,u04-2,,model,"solid and dashed model arrows: solid for a record, dashed for maybe",review of science-grade-7 u03-3 day 53,planned,
+biology,u04-2,,term,sedimentary rock: here sediment packed and bound together,review of science-grade-6 u04-2 day 98,planned,no
+biology,u04-2,,routine,"ask a source three questions, and join two sources in one explanation",review of science-grade-8 u02-4 day 42,planned,
+biology,u04-2,,model,plant sugar as a chemical store supplied by sunlight,review of biology u03-1; planned only,planned,
+biology,u04-2,,case,green surface making food,review of biology u03-1; planned only,planned,
+biology,u04-2,,model,stored energy in products leaving the system,review of biology u03-2; planned only,planned,
+biology,u04-2,,term,net change,review of biology u03-3; planned only,planned,no
+biology,u04-2,,term,tracer,review of biology u03-3; planned only,planned,no
+biology,u04-2,,model,simultaneous uptake and release in a sunlit stem,review of biology u03-3; planned only,planned,
+biology,u04-2,,routine,link an explanatory heading and figure to the supporting record,review of biology u03-4; planned only,planned,
+biology,u04-2,,model,local food-web budget and separate inventories,review of biology u04-1; planned only,planned,
+biology,u04-2,,case,river study with outside inputs beside the air record,review of biology u04-1; planned only,planned,
+biology,u04-2,,term,carbon cycle,"day 51, routes between carbon stores",planned,yes
+biology,u04-2,,term,reservoir,"day 51, a carbon store here",planned,yes
+biology,u04-2,,term,flux,"day 51, transfer per unit time",planned,yes
+biology,u04-2,,term,biosphere,"day 51, living things",planned,yes
+biology,u04-2,,term,atmosphere,"day 51, air",planned,yes
+biology,u04-2,,term,hydrosphere,"day 51, water",planned,yes
+biology,u04-2,,term,geosphere,"day 51, rock and sediment in this model",planned,yes
+biology,u04-2,,term,parts per million,"day 51, proportion of molecules in dry air",planned,yes
+biology,u04-2,,term,biological transfer,"day 51 to 52, through life processes",planned,yes
+biology,u04-2,,term,physical transfer,"day 51 to 52, exchange at the air and water surface",planned,yes
+biology,u04-2,,term,geological transfer,"day 51 to 52, long storage and return through Earth processes",planned,yes
+biology,u04-2,,case,2018 and 2019 unadjusted monthly atmospheric carbon dioxide means,"day 51 to 54, unit field 10",planned,
+biology,u04-2,,text,original seasonal explanation with monthly air table,"day 51 and 53, unit field 10",planned,
+biology,u04-2,,case,"invented quarterly air series with a rise, fall and recovery","day 51, fallback only, invented for practice",planned,
+biology,u04-2,,investigation,test a seasonal carbon explanation against an independent local budget,day 51 to 55,planned,
+biology,u04-2,,routine,sketch the described trend and compare matching months on a plotted series,day 51,planned,
+biology,u04-2,,model,"system-model of carbon transfers among living things, air, water and rock",day 51,planned,
+biology,u04-2,,case,"cliff garden, washed leaves, pool organisms and old rock shelf","day 51, exit only, invented for practice",planned,
+biology,u04-2,,text,"process notes on roots, gas exchange, burial and deep release","day 52, unit field 10",planned,
+biology,u04-2,,model,"reservoir links classified by mechanism, evidence and timescale",day 52,planned,
+biology,u04-2,,case,sea inlet with an incorrect sugar arrow and wind-driven offshore transport,"day 52, exit only, invented for practice",planned,
+biology,u04-2,,case,carbon mark in mixed bark and a claim about a protein,"day 53, invented for practice",planned,
+biology,u04-2,,routine,"compare source footprints, intervals, quantities and limits",day 53,planned,
+biology,u04-2,,case,guide attributes a moving air sampler’s multi-valley decline to one river,"day 53, exit only, invented for practice",planned,
+biology,u04-2,,text,withheld historical note on imported food,"day 53, exit only, unit field 10",planned,
+biology,u04-2,,case,leaf losing gas and a revised heading,"day 54, invented for practice",planned,
+biology,u04-2,,model,linked class account of feeding shares and carbon paths at distinct scales,day 54,planned,
+biology,u04-2,,case,sealed dark litter boxes with heat exchange and different decomposer activity,"day 54, exit only, invented for practice",planned,
+biology,u04-2,,case,material leaving a fruit pile,"day 55, invented for practice",planned,
+biology,u04-2,,routine,read a budget entry to a process and a process back to a destination,day 55,planned,
+biology,u04-2,,case,bird growth fraction and marked seed carbon in new leaves,"day 55, exit only, invented for practice",planned,
+biology,u04-3,,model,feeding budgets and the independent matter account,review of biology u04-1; planned only,planned,
+biology,u04-3,,model,"carbon model with biological, physical and geological evidence",review of biology u04-2; planned only,planned,
+biology,u04-3,,case,unseen wetland with successive feeding budgets and a marked parcel,"day 56, item 1 only, invented for practice",planned,
+biology,u04-3,,case,"wetland plant, air exposure, burial and volcanic evidence","day 56, item 2 only, invented for practice",planned,
+biology,u04-3,,text,freshwater wetland records and observation panels,"day 56, assessment only, invented for practice",planned,
+biology,u04-3,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46,planned,
+biology,u04-3,,routine,private component feedback followed by an independent repair,review of biology u03-4; planned only,planned,
+biology,u04-3,,model,green shoot carbon source and separate light input,review of biology u03-1; planned only,planned,
+biology,u04-3,,case,"budget strip, fallen fruit, marked atoms, root release and green shoot","day 57, group repairs, invented for practice",planned,
+biology,u04-3,,case,hillside husks and an insect heat loop,"day 57, independent repair only, invented for practice",planned,
