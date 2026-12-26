@@ -18,3 +18,12 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E4,repair,2,I,Return before scoring. Same main repair and four shared rounds. Effects
 5,6,s01-E5,repair,0,J,Return before scoring. Same main repair and four shared rounds. Effects
 5,6,s01-E5,repair,0,K,Return before scoring. Same main repair and four shared rounds. Effects
+7,8,s02-X7,own,5,A,Cover the unused action and run both weathers.
+8,9,s02-X8,own,5,C,Restore one move per start.
+9,10,s02-X9,own,5,C,"Check the event, order, count and both starts. File for day 15."
+10,11,s02-X10,Set-up,1,D,Feedback only. Repair after the day 10 claim. Clear before the check.
+11,12,s02-E1,repair,2,A,"Return cards. Check start, order, repeats and both paths."
+11,12,s02-E2,repair,2,D,Compare the same people.
+11,12,s02-E3,repair,2,E,Insert software.
+11,12,s02-E4,repair,2,F,Find a place clue.
+12,13,s02-P1 s02-P2 s02-P3 s02-P4,Warm-up,1,,Return assigned fresh work privately.

@@ -4,3 +4,7 @@ E3-SYS-NT-14,connect,explain,Explain a path between devices for finding informat
 E3-SYS-SE-13,protect,judge,Judge identifying clues and adapt a post to its audience,1,1.1
 E3-SOC-ET-17,family,describe,Describe a family benefit and risk of new technology,1,1.1
 E3-SYS-IM-15,community,describe,Describe individual and community effects of a common system,1,1.1
+E3-ALG-PS-01,build,create,"Make runnable cards with an event, sequence, repeat and choice",2,2.1
+E3-ALG-IM-03,compare,compare,Compare the effects of two algorithms on people with different needs,2,2.1
+E3-SYS-HW-12,trace,describe,Describe the software instruction between input and output,2,2.1
+E3-SYS-SE-13,protect,judge,Identify clues to identity or location,2,2.1
