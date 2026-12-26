@@ -14,6 +14,7 @@ It is organized like a real supply closet, as shelves:
 | **Posters and Anchor Charts** | Anchor chart per topic (finished and fill-in), a small set of year-long posters per band | topic / band | D |
 | **Family Game Night** | Low-materials games to play at home, 2-3 per subject per grade | grade + subject | E |
 | **Break Box** | Screen-free 1-2 hour projects for kids home on school breaks, 30 per grade (the Break Box section below) | grade | Live |
+| **Brain Breaks** | Classroom resets of 30 seconds to 4 minutes, one card each (the Brain Breaks section below) | grade band | Live |
 | **Teaching map** | A visual map of topics, with tools and closet items as pins, and suggested unit trails | topic | F |
 | **Worksheets** | Authored print sheets, 40-50 per class, with keys (docs/WORKSHEETS-PLAN.md) | class | Pilot |
 | Worksheet Generator | Generated practice sheets with answer keys; 26 generators live 2026-11-04 at /closet/worksheets/make/ | skill and grade | Test group |
@@ -397,6 +398,29 @@ The `/standards/<code>/` page shows a small map of where the code's topics sit, 
 
 Done when: every topic appears on a region map, every region has a trail, and the map's shading matches the build
 board.
+
+---
+
+## Brain Breaks: a reset in the middle of class
+
+Asked for and approved by Lemay, 2026-12-25: 60 cards at `/closet/brain-breaks/`. A teacher picks one, runs it from the
+screen or a cut-out card, and is back to the lesson in 30 seconds to 4 minutes. Break Box is the other shelf: one to two
+hour projects for home.
+
+- **Spread:** 5 kinds (jokes, tongue twisters, call and response, leader games, stretch and calm) x 4 bands (K-2, 3-5,
+  6-8, 9-12) x 3 cards, one of each length: Quick (30 seconds), Short (1 to 2 minutes), Full (3 to 4 minutes).
+- **Every card:** no materials, a few short steps, a seated way, noise and space labels, and a landing line that brings
+  the class back. Times come from walking through the steps (the `walk` line) and are estimates until teachers try them.
+- **Rules:** nobody is ever out and anyone may pass. No required touching, and no jokes about people, bodies, families,
+  food at home, accents or groups. Calm cards never ask for closed eyes and make no health claims. No card promises
+  better focus or scores. Say each twister fast, slips included, before it goes in.
+- **Sources:** original where possible, otherwise traditional; the card's `source` line says which, and a familiar joke
+  is called familiar.
+- **Files:** `data/closet/brain-breaks/<id>.md`, checked by `scripts/check_brain_breaks.py`, which the site build runs.
+  `- setup || punchline` keeps the punchline closed on the card's page; the print pages show it.
+- **Spanish:** English only so far. Each card's `spanish` line says whether it translates; puns and twisters need new
+  ones written in Spanish.
+- **Next:** grow to about 100 cards if teachers like them, then a projector page that picks one.
 
 ---
 
