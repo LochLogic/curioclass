@@ -4,7 +4,7 @@ RIPPLE: none
 
 I read section 1.4 cold: the plan, its printed pieces and its rows. I worked every item before opening its key: the three intervals on day 15, both floats on day 16, all eleven parts of the two assessment sheets, the eleven fresh half slips for day 18, the class graph page and the two mounts. All keys hold. The scoring pairs come to 12 and 15 points in the plan, the record and the rows. Days 15 to 18 each come to 50 minutes, day 17 marking comes to 120, and the shorter-year version of day 14 also comes to 50. No carts run in this section. Invented records are labeled.
 
-Fixed: the day 16 exit, the prompts on both assessment sheets and ten of the eleven fresh slips now speak to a student in whole sentences, in the plan, the item rows, the printed slips and the unit plan. The rows of data on two slips now say what each number means. The two assessment sheets come to about 420 words together, inside the 450 the plan allows.
+Fixed: the day 16 exit, the prompts on both assessment sheets and ten of the eleven fresh slips now speak to a student in whole sentences, in the plan, the item rows, the printed slips and the unit plan. The rows of data on two slips now say what each number means. The two assessment sheets come to 442 words together, counting every number, inside the 450 the plan allows.
 
 Soft: the plan's own notes on day 17 repeat the list of shapes from its checks.
 
