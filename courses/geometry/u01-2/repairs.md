@@ -67,4 +67,4 @@ Use scratch paper. Try the move again on a different drawing.
 
 **AC** overlay a traced segment with its reflected image.
 
-**AD** A neighboring position replaces the matching one. Slide the crossing and check the same ray directions .
+**AD** slide one crossing onto the other and match the angles whose rays point the same way.

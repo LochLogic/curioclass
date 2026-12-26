@@ -1,0 +1,3 @@
+instrument,title,unit,days,mark,job,print_cannot,note
+circle-drawing-app,Offline circle drawing app,1.1,1,light,Show why a click produces a circle.,A live click draws a circle immediately.,Existing school software only. Use the printed strip if unavailable.
+teacher-browser,Teacher web browser,1.1,2,light,Show why opening a result helps answer a question.,A live search retrieves a page in response to the query.,Existing school software only. Use the printed strip if unavailable.

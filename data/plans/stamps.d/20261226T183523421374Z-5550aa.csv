@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:computer-science-grade-2,docs/courses/computer-science-grade-2/frame.md,81f7464080e3a8ba,2026-12-26,docs/reviews/computer-science-grade-2/stamp-read-cs2-frame-1226-final-delta.md,Claude final read,pass,delta,docs/courses/computer-science-grade-2/frame.md@ce81a9a849be6d95,prog:computer-science:2=data/progressions/computer-science.csv#2@645aa534727b1a5f,,final

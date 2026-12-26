@@ -11,7 +11,7 @@ teacher_note: Issue only this assigned branch. Print readiness on the reverse an
 
 K⁺   F⁻   ____________
 
-Extend a cropped potassium fluoride solid past one pair.
+The sheet shows one small piece of solid potassium fluoride. Continue the drawing to show how the ions are arranged in the rest of the solid.
 
 My independent response
 
