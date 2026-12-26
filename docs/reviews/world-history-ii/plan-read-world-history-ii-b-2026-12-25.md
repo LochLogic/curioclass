@@ -132,3 +132,62 @@ The section flags these three original selections at `u06-3.md:122`. Use the lab
 - `u06-3.md:122`, `s06.md:184`. [Nagasaki memoir](https://www.global-peace.go.jp/en/taikenki/en_taikenki_syousai.php?gbID=6). Yoshitomi Yasumi’s tunnel blackout.
 - `u06-3.md:122`, `s06.md:184`. [Hiroshima account](https://www.global-peace.go.jp/en/taikenki/en_taikenki_syousai.php?gbID=2251). Nagaishi Kazuko’s science teacher memory.
 - `u06-3.md:122`, `s06.md:186`. [2024 prize summary](https://www.nobelprize.org/prizes/peace/2024/summary/). Nihon Hidankyo’s award context.
+
+## Fixes applied (2026-12-25)
+
+1. **Applied** (FIRM, unit plan). Limited the Spain inference to non-interception. Dispatch does not establish receipt.
+2. **Applied** (FIRM, unit plan). Removed ready-made corrections and verdicts from the survey banks. Each scored cell requires an original link.
+3. **Applied** (FIRM, unit plan). Added the Meed archive biography, courier action and differentiated statutory scope to the four-cell model.
+4. **Applied** (FIRM, section plan). Converted optional partner time to solo work on the small-group path and retained the independent preview.
+5. **Applied** (FIRM, section plan). Provided 5 + 5 + 6 for both day 62 misses and protected the 18 individual minutes.
+6. **Applied** (FIRM, unit plan). E93 now requires a mapped political and economic comparison supported by a source check. Day 93 in days.csv and s07.md both require “Explain the rival worldviews of the United States and the Soviet Union and map how Europe split, from each side's own statements”.
+7. **Applied** (FIRM, unit plan). E105 weighs a dated credit shock against organizing and a domestic decision to explain timing. Day 105 in days.csv and s07.md both require “Answer the compelling question: weigh pressure inside the Soviet bloc against pressure from outside it”.
+8. **Applied** (FIRM, unit plan). E118 tests a claim against two dated apprenticeship outcomes and applicant shares. Day 118 in days.csv and s08.md both require “Trace what changed, for whom, and what stayed, from movement documents and opponents' arguments”.
+9. **Applied** (FIRM, unit plan). E62 uses an invented withdrawal diary, job and price pairs, ownership and a 1923 comparison. The UK pair stays sealed. Day 62 in days.csv and s05.md both require “Read unemployment and price data, German hyperinflation, and one bank-run account of families losing savings where deposits had no insurance”.
+10. **Applied** (FIRM, unit plan). Gave each of nine depth routes its own claim, effect and evidence limit. Day 100 in days.csv and s07.md both require “Study one development in depth, chosen across the European and wider-world options, and evaluate how it affected how the Cold War turned out”.
+11. **Applied** (FIRM, unit plan). E119 compares the stalled boycott to a binding appeal won at a cost. Day 119 in days.csv and s08.md both require “Answer the compelling question: which means of changing a society worked best?”.
+12. **Applied** (FIRM, section plan). Replaced the editorial verdict with a future-cooperation question and two neutral lead options.
+13. **Applied** (FIRM, section plan). Required a decision between confinement and murder, a dated site link and a limit on scale.
+14. **Applied** (FIRM, unit plan). Kept the interpretation of R and the material versus weapon distinction in the private key.
+15. **Applied** (FIRM, unit plan). Required the limit through 1928 and a later counterexample distinct from the international failures.
+16. **Applied** (FIRM, unit plan). Added prevention of monetary contraction to the dated retrospective policy response.
+17. **Applied** (FIRM, unit plan). Linked the January appointment to state enforcement and exclusion, distinguishing a slogan from law. Day 66 in days.csv and s05.md both require “Explain the Nazi rise during the Depression and the Nazi laws against Jews”.
+18. **Applied** (FIRM, unit plan). Reserved the Chilean decree dissolving Congress. Students infer who held power.
+19. **Applied** (FIRM, unit plan). Recast the adviser brief, political comparison, witness map and appeasement timeline. 4d uses separate policy gaps.
+20. **Applied** (FIRM, unit plan). Added a 389-word compact draft including labels and exact appeal extracts. Require a final count after layout.
+21. **Applied** (FIRM, section plan). Marked earlier course work planned only and supplied the day 58 fallback and independent context.
+22. **Applied** (FIRM, section plan). Routed E70 chronology, strategic effect, policy contrast and hindsight separately in supervised support.
+23. **Applied** (FIRM, section plan). Added B and I to the day 61 receiving sheet alongside J, with one priority per writer.
+24. **Applied** (FIRM, unit plan). The sitting assigns three different purposes across three methods. Day 119 retains nine links.
+25. **Applied** (FIRM, section plan). Required an inference from the advance across the canal relative to the control line.
+26. **Applied** (FIRM, unit plan). Shuffled campaign anchors and required dated goals and consequences with the famine mechanism.
+27. **Applied** (FIRM, section plan). Required one bounded rebuttal of denial using shared danger and witness limits at the site.
+28. **Applied** (FIRM, section plan). Both plans now reserve V then Z in successive five-minute slots, leaving fourteen alone.
+29. **Applied** (FIRM, section plan). Added component-based custody, agreement, arms and negotiated settlement variants for the ten-minute panel.
+30. **Applied** (FIRM, section plan). Added repayment and commemoration cases and routed the second application by gap.
+31. **Applied** (FIRM, unit plan). Matched goal, action, strategy and plan for each leader across the cover and two remaining profiles.
+32. **Applied** (FIRM, unit plan). Removed completed institutional explanations from P2 and required political decisions under comparable hardship.
+33. **Applied** (SOFT, section plan). Moved conference practice to a different action. E76 retains the coordinated timing and relief link.
+34. **Applied** (SOFT, section plan). Used single-issue board practice and a partial mismatch with written feedback. Held the complete banks and paired decision.
+35. **Applied** (SOFT, section plan). Added a withheld supply direction and required an inference before the thaw comparison.
+36. **Applied** (SOFT, section plan). Replaced milestone verdicts with dated legal and access descriptions tied to the sanctions claim.
+37. **Applied** (SOFT, section plan). Reserved integrated advice for E63 after an unscored claim sort and separate policy annotation.
+38. **Applied** (SOFT, section plan). Kept both readings and withheld each operational constraint until the battle transfer.
+39. **Applied** (SOFT, section plan). Labeled course returns planned only and identified the grade 5 democracy review.
+40. **Applied** (SOFT, section plan). Limited the earlier regional reference to the chosen focus and supplied context to all.
+41. **Applied** (SOFT, section plan). Routed E84 and E85 from actual slip evidence. Other marks come from practice or day 88.
+42. **Applied** (SOFT, unit plan). Unified occupation, life and hostility, and council judgments with separately keyed evidence fields.
+43. **Applied** (SOFT, unit plan). Recast six rivalry comparisons as explanations of scope, influence or divergent results.
+44. **Applied** (SOFT, unit plan). Matched both readiness products and the Ghana, pressure, map, exhibit and article tasks to one purpose each.
+45. **Applied** (SOFT, unit plan). Added compact component fields for Russian chronology, economic mechanisms and regime profiles.
+46. **Applied** (SOFT, unit plan). Used an annotated division map, comparative timelines, shorter regional instructions and separate purpose and limit spaces.
+47. **Partly** (SOFT, section plan). Budgeted 61 + 48 + 40 + 36 evidence words and counted chronology in labels. Final inserts still require a variant count.
+48. **Applied** (SOFT, section plan). Reallocated five optional minutes to annotations. Scan one row each and allow 30 minutes after class for remaining links.
+49. **Partly** (SOFT, unit plan). Held 4a and the sitting pending rights for the exact appeal. No permission or equivalent licensed rendering is established.
+50. **Applied** (SOFT, section plan). Added the UN South-South cooperation history as a second source. The veto record stays with the Security Council.
+51. **Applied** (SOFT, section plan). Split E88 into four minutes on the harbor evidence and one on the returned portfolio.
+52. **Applied** (SOFT, section plan). Passed both private flags before day 108. Keep slips and repairs for day 117.
+53. **Applied** (SOFT, section plan). The nurse observed the closure and the editor repeated it. Correct the mistaken attribution.
+54. **Applied** (SOFT, unit plan). Gave all four functions stable codes and explicit matches with an independent effect mark.
+55. **Applied** (SOFT, unit plan). Entered AA for correct date and wrong theater with a second locator. A remains separate.
+56. **Applied** (SOFT, section plan). E81 requires a single attributed account connecting the stated risk and the blast survivor’s perspective.
