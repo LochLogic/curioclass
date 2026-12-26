@@ -615,7 +615,7 @@ health-grades-k-to-2,u09-1,47,routine,help sort,"47. Sort reminders, ideas and g
 health-grades-k-to-2,u09-1,48,routine,habit match,48. Pair a habit and a possible benefit.,written,
 health-grades-k-to-2,u09-1,49,routine,goal rehearsal,"49. Order actions and coach an adjustment, then turn over the card.",written,
 health-grades-k-to-2,u09-1,46,material,game markers,46. Move paper players in separate spaces.,written,
-health-grades-k-to-2,u09-1,49,material,goal frame sheet,49. Blank drawing spaces and a private duplicate for the check.,written,
+health-grades-k-to-2,u09-1,49,material,goal frame sheet,49. Blank drawing spaces for the draft. Not scored and not used on 50.,written,
 health-grades-k-to-2,u09-1,46,text,cone game pressure line,46. Original picture prompt voiced by the adult.,written,
 health-grades-k-to-2,u09-1,46,text,safe play talk,46. Bilingual home task from unit field 9.,written,
 health-grades-k-to-2,u09-1,46,case,Nia at the cones,"46. Crowding, a pressure card and safe movement.",written,
@@ -630,12 +630,12 @@ health-grades-k-to-2,u09-1,48,case,Theo at club,"48 and 49. Model a goal before 
 health-grades-k-to-2,u09-1,48,case,Sam at story time,48. Sleep and attention match.,written,
 health-grades-k-to-2,u09-1,48,case,morning bell,E48 only. A goal for readiness at school.,written,
 health-grades-k-to-2,u09-1,49,case,outdoor club welcome,49. Pair practice on a kind act for a new member.,written,
-health-grades-k-to-2,u09-1,49,case,studio day plan,49 and 50. Reserve the independent product for items 1 to 3.,written,
+health-grades-k-to-2,u09-1,49,case,studio day plan,49. Uma's plan is the practiced draft. Day 50 uses Gus.,written,
 health-grades-k-to-2,u09-1,49,case,library play hour,E49 only. Water break with an empty cup.,written,
-health-grades-k-to-2,u09-1,,case,Jay at park day,Item 4 only. Before a scooter ride and later after a fall.,planned,
-health-grades-k-to-2,u09-1,,case,park chalk game,Item 5 only. Rules and a break.,planned,
-health-grades-k-to-2,u09-1,,case,Lee before a picnic,Item 6 only. A reason for rest or washing.,planned,
-health-grades-k-to-2,u09-1,,case,puppet parade,50. Response pictures after the check.,planned,
+health-grades-k-to-2,u09-1,50,case,Jay at park day,"50 item 4 only. A friend's missing helmet before a skateboard ride, then a sore knee.",written,
+health-grades-k-to-2,u09-1,50,case,park chalk game,"50 item 5 only. Squeezing, rushing and a water break.",written,
+health-grades-k-to-2,u09-1,50,case,Lee before a picnic,50 item 6 only. A reason for the reading tent or the sink.,written,
+health-grades-k-to-2,u09-1,50,case,puppet parade,50 response only. One panel for the missed step.,written,
 health-grades-k-to-2,u09-1,,case,school field day,56. Parallel repairs for goal steps or helping.,planned,
 health-grades-k-to-2,u09-1,46,term,ask,review of health-grades-k-to-2 u08-1 (planned only). 46. Request assistance when words do not solve the problem.; review of health-grades-k-to-2 u08-1,written,no
 health-grades-k-to-2,u09-1,47,term,grown-up,review of health-grades-k-to-2 u08-1 (planned only). 47. Identify an adult on duty.; review of health-grades-k-to-2 u08-1,written,no
@@ -1257,3 +1257,5 @@ health-grades-k-to-2,u12-1,60,routine,private face check,review of health-grades
 health-grades-k-to-2,u12-1,60,term,grown-up,review of health-grades-k-to-2 u08-1,written,no
 health-grades-k-to-2,u12-1,60,term,step,review of health-grades-k-to-2 u09-1,written,no
 health-grades-k-to-2,u12-1,61,none,End-of-unit check and retry for unit 12,No new instruction. The cases are reserved for this assessment and its response.,written,
+health-grades-k-to-2,u09-1,50,case,Gus has a busy week,50 items 1 to 3 only. Fresh plan with no card.,written,
+health-grades-k-to-2,u09-1,50,none,End-of-unit check and retry for unit 9,No new instruction. The cases are reserved for this assessment and its response.,written,
