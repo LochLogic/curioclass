@@ -1,0 +1,45 @@
+STATUS: FAIL
+Line: days social-and-emotional-learning-grades-k-to-2 73-75
+
+I read all three day files in order, the section plan and all 13 accompanying pieces, the unit plan, the applicable course rules and ledger rows, and the receiving handoffs. The three days teach the intended progression from pausing to interpreting two clues to considering another character's response. All three exits use fresh situations. Two FIRM findings remain on day 74, one of which also affects day 75. The days need a fix round before the final read.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| `d074.md:39,49–51` | FIRM | lost | The teacher hides the cards for the private replay. The first partner exchange then asks children to choose and perform a tool without restoring the pictured step card or assigning its use to the coach. `s08.md:21` requires partners to swap performer and coach with the pictured steps on day 74. `scope-and-sequence.md:15` specifies that the coach holds the card and points to each step. The coaching directions here cover only the face and event. | During the existing 30-second setup, reopen the calm-down card. In the first exchange, have the coach point to the stop and the performer's chosen tool as each is done. Swap roles after 45 seconds. Put the card aside for the two picture exchanges. |
+| `d074.md:20,63,89` and `d075.md:20,37,61,87` | FIRM | handoff | `u08-1.md:52` explicitly promises everyone a private picture cue. The paper days direct the teacher to sort the slips into piles and return them privately. Neither day's marking instructions put an individual cue on the slip. The next day's contrast and support group provide a repair slot, but a child receiving an unmarked slip gets no individual picture feedback. The same omission affects the relay drawings returned on day 76. Counted once where paper marking starts. | In both paper-day marking directions, have the teacher add a small picture cue to each completed slip during the existing 20-second review. On E74, mark the face and event symbols to show what was present or needs another try. On E75, use the action and teammate symbols. Return the marked slips privately before the contrast, keeping unfinished work separate until completed. |
+| `d074.md:61–63` and `d075.md:59–61` | SOFT | timing | Both directions allocate 120 seconds to drawing and 60 seconds to collection. That uses all 180 seconds before the spoken scene and prompt. The section plan's two-minute slip period can accommodate the reading, but the day wording promises the full two minutes for drawing afterward. | Specify 15 seconds to reveal and read, 105 seconds for a drawing, arranged symbols or dictation, and 60 seconds for collection. Keep the private extra-time provision. Apply the same division to the combined lesson's E74. |
+| `d075.md:20,39` | SOFT | handoff | The shortened-year replacement opening specifies all five minutes but omits the agreed partner reminder introduced in the ordinary opening. The opener still identifies the cue and its starting day, so the handoff remains recoverable. | At the end of the shortened opening's private clue scan, retain the sentence allowing mutually agreed use of “calm” during the day. |
+| `d075.md:69–73` | SOFT | other | The home lesson asks the adult to revisit Nico's eyebrows and torn kite. Its preparation directions supply the game and relay pictures only. `DEFAULTS.md:13` allows any home day to be skipped, so yesterday's kite drawing may be unavailable. | Add “Sketch worried brows and a torn kite if you skipped yesterday.” Use the same four-minute recall period. |
+
+**Counts:** 2 FIRM, 3 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 73 | 0 | 0 |
+| 74 | 2 | 1 |
+| 75 | 0 | 2 |
+
+Shared findings are counted on their first affected day.
+
+**Data fixes for the lead:** none.
+
+**For the layer above:** none. The existing section and unit plans support the fixes.
+
+**Checked / not checked:**
+
+- **Mechanical checks.** Both `dayshape.py report` commands completed. Their sole finding concerned section 3.2, day 27. No finding named section 8.1 or its days. `frame.py check` returned zero failures.
+- **Lesson check limitation.** The requested filtered `lesson.py check` stopped because the sandbox had no writable temporary directory. The repository's `lesson_course.py` fallback for days 73–75, with Chrome printing disabled, returned zero failures across the three days and 13 pieces. Its one NOTE about day 73 in day 75's plan is accounted for by the shortened-year directions at `d075.md:20`. Printed page counts and ticket fit remain unverified.
+- **Engine.** All three days use the correct `people-skill` sequence. Day 73 retrieves the pause at lines 35–39 and checks every hand-card choice at 47–53. Day 74 retrieves the routine and face clue at 35–39 and checks every point for the tear at 41–45. Day 75 retrieves both clues and a calm tool at 35–39 and checks every point for Kit at 41–45. All three specify teacher action on a miss.
+- **Individual work.** Each day has a three-minute independent block with a named task and a one-minute teacher intervention for the identified group. The remaining children work independently throughout. The group receives two minutes of unaided practice after coaching. This is consistent with the small-group provision in `ENGINES.md:35,70` and the planned day 73 arrangement at `u08-1.md:67`.
+- **Minutes and one adult.** Day 73 totals 4 + 3 + 2 + 5 + 3 + 3 = 20 minutes. Days 74 and 75 each total 5 + 2 + 5 + 2 + 3 + 3 = 20. Fifteen pairs work simultaneously. Day 73's two exchanges take 2 × 90 = 180 seconds, leaving 120 seconds for reversed choices. The main partner blocks on days 74 and 75 take 30 + 3 × 90 = 300 seconds. Their additional exchanges take 90 + 30 = 120 seconds. Six observed turns at 45 seconds allow 270 seconds within five minutes of rehearsal. The other pairs have assigned work.
+- **Observation and marking.** E73 uses 30 + 90 + 60 = 180 seconds. The simultaneous repeated performances give the teacher 90 ÷ 5 = 18 seconds per row of six, with unclear performances replayed before feedback. Each paper sort costs 30 × 20 = 600 seconds, or ten minutes. The six observed practice turns never substitute for the whole-class exit.
+- **Alternate schedules.** The kindergarten omission bridge totals 2 + 3 + 5 + 4 + 3 + 3 = 20. The weekly combined lesson totals 4 + 5 + 5 + 3 + 3 = 20, or 10 + 2.5 + 1.5 + 3 + 3 = 20 with the bridge. The shortened-year opening totals 1 + 1 + 2 + 1 = 5, and the replacement bus exchange takes 90 + 30 = 120 seconds. Each home lesson totals 4 + 8 + 3 = 15 minutes.
+- **E73, `s08-X73`.** The pause and performed choice are taught at `d073.md:43,51–53,57,61`, building on `d012.md:36,48`. Checked the tower, calm card, student mat, spoken prompt, home directions and `tent.md`. The zipper case gives no completed sequence. Performing the routine is the skill. The key accepts either tool and mime.
+- **E74, `s08-X74`.** The face-and-event link is taught at `d073.md:45,57` and `d074.md:39,45,51,59`. Checked the kite and bus pictures, loose symbols, student mat, spoken prompt, home directions and `bend.md`. The spectator's expression and float supply evidence. No caption or completed evidence marks are supplied. The key allows other fitting feelings.
+- **E75, `s08-X75`.** A deliberate choice and its effect on another character are taught at `d073.md:53,57,61` and `d075.md:43–49,57`. Checked the game, loose symbols, student mat, spoken prompt, home directions and `relay.md`. The teammate's face is hidden and both ending frames are blank. The key accepts plausible effects, including unwelcome ones.
+- **Handoffs and safety.** Checked day 72's closing direction, A and B on day 74, C on day 75 and D at `d076.md:35–39` against `handbacks.csv`. Checked the original scene records, pictured content, access alternatives, pass options, teacher-voiced distress and disclosure directions. No student is asked to disclose personal circumstances. No additional content or safety fault found.
+- **Sources and limits.** The instructional scenes are credited as Curio Class originals in `sources.csv` and `source-map.csv`. No outside research finding is claimed for these days, and the brief assigns no external source investigation for these scenes. No finding rests on memory. This was a source-file read, without a classroom trial, rendered-art review or independent translation review. No files were changed.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:73": {"courses/social-and-emotional-learning-grades-k-to-2/u08-1/d073.md": "5e2ece7775aeefba"}, "day:social-and-emotional-learning-grades-k-to-2:74": {"courses/social-and-emotional-learning-grades-k-to-2/u08-1/d074.md": "3de548f9813017e3"}, "day:social-and-emotional-learning-grades-k-to-2:75": {"courses/social-and-emotional-learning-grades-k-to-2/u08-1/d075.md": "a504523b3dc37e1b"}} -->
