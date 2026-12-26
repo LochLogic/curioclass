@@ -12,7 +12,7 @@ check: readiness
 
 ## Student
 
-For the teacher. Cover the board and put away the evidence sheet. Give five minutes per panel in the last ten minutes. Use the intestine drawing on panel 3. Keep the responses together for support tomorrow. No points.
+For the teacher. Cover the board. Put away the foldout. Turn the evidence sheet to side 2. Use the separate half slip for readiness 1, box B. Keep the intestine drawing visible for readiness 3. Give five minutes per panel in the last ten minutes. Collect each student's sheet and slip together privately for support tomorrow. No points.
 
 ## Items
 
