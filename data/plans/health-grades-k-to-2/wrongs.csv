@@ -500,8 +500,8 @@ s12-X58a,Just check for dirt.,,,D,Credit a feasible protective action for later 
 s12-X58b,It would look shiny.,,,A,Credit a sound link from the proposed move to less exposure. Mark the link separately and count a mistaken action only once.
 s12-X59,Skip it. Doctors are only for sick days.,,,G,Accept a reason for keeping routine care while well. The reason can imply the decision.
 s12-X59,Go because the chairs are blue.,,,A,Ask about the purpose of the visit.
-s12-X60a,Only the color matters. I will not pick.,,,A,"Accept either offered snack, including a clear point recorded by a scribe. Score the pick alone."
-s12-X60b,It is round.,,,A,Credit any plausible benefit of the child’s own pick during the wait. Accept a clear drawing. Do not score the choice again.
+s12-X60a,Only the color matters. I will not pick.,,,A,"Accept either offered snack, including a clear point recorded by a scribe. Record the pick alone for feedback."
+s12-X60b,It is round.,,,A,Credit any plausible benefit of the child’s own pick during the wait. Accept a clear drawing. Record the benefit separately for feedback.
 s12-E1a,Only the color matters. I will not pick.,,,A,"Accept either offered snack, including a clear point recorded by a scribe. Score the pick alone."
 s12-E1b,Banana because it is yellow.,,,A,Credit any plausible benefit of the child’s own pick for dancing after a color suggestion. Accept a clear drawing. Do not score the choice again.
 s12-E2,Dev slept.,,,B,"Accept a useful effect of sleep today, including alertness or energy."
