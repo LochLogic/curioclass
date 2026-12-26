@@ -15,7 +15,9 @@ On day 2 use the court writer to separate proximity from purpose. Contrast permi
 
 By day 4 each student needs six public records and two private choices. Use the gallery description in place of a scan. Never share private choices. A repost has a traceable origin. An expert’s reason matters more than a title.
 
-Send the family note on day 1. Put the four readiness items behind the half slip on a folded sheet, hidden until the last ten minutes. Return privately on day 2. Revisit the four gaps on days 6, 2, 3 and 14 plus 16, respectively. Use the first five minutes and five more during teaching for the first three repairs. Above ten misses use the whole class. Give written comments on all six inquiry dimensions across evenings 5 to 12. Return day 13.
+Send the family note on day 1. Put the four readiness items behind the half slip on a folded sheet, hidden until the last ten minutes. Return privately on day 2. Revisit the four gaps on days 6, 2, 3 and 14 plus 16, respectively. Use five warm-up minutes and five more during teaching for the first three repairs. Above ten misses use the whole class. Give written comments on all six inquiry dimensions across evenings 5 to 12. Return day 13.
+
+If day 1 makeups miss the opening repair, check and return them privately after class on day 2. Reserve ten supervised minutes later that day for anyone missing consent or the deputy question. Model consent and voters’ expectations about taxes for five minutes, practice permission versus agreement for three and retry the governor rule for two. Everyone else finishes at the bell.
 
 ## Before class
 

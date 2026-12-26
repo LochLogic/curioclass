@@ -52,7 +52,7 @@ Who counted in giving consent? Compare the formal rule with a demand for change,
 
 Miss: Two copies of the rule give both viewpoints.
 
-**s01-X4** independent check of backing. use bounded by sponsor purpose
+**s01-X4** independent check of backing. supported use based on sponsor purpose. limit on battle evidence
 
 Identify who backs the site through independent reporting. The commission helps explain later commemoration. Verify battle details separately.
 
@@ -63,6 +63,12 @@ Miss: The historian’s interest guarantees an accurate battle scene.
 Who can exercise power? Custom directs attention to existing voters, while natural rights raise claims beyond them. The same contrast matters for who could choose officers.
 
 Miss: Which year did Fiske write?
+
+**s01-P2-6** two distinct powers. two limits. audience or purpose linked to an inference
+
+Freemen elect the assembly, and the assembly prepares bills. The clauses establish neither universal voting nor automatic enactment. A public grant states authorized powers but cannot show how officials exercised them.
+
+Miss: The assembly could pass anything because voters chose it.
 
 **s01-P3-1** two question links. access, perspective and use for each
 
@@ -76,8 +82,8 @@ Each of eight entries needs a maker, date, gathered detail and possible use. Acc
 
 Miss: Eight copies of the same print count as eight entries.
 
-**s01-P4-2** checks applied to identifiable makers. two selection reasons. appraisal reason and use
+**s01-P4-2** identifiable origins and all five checks across the set. reason for each private selection. expert finding and consequence for a specific use
 
-A convention can establish formal rules, while a private writer conveys a concern. Distinct origins permit comparison but cannot alone establish results. The gallery explains omissions that limit use of Revere for sequence.
+I chose Pennsylvania’s 1776 declaration for the convention’s public statement of equality and Abigail Adams’s March 1776 letter from Braintree for a private objection to husbands’ power. The convention could state its principles, and Adams could describe her own concern. The declaration announces a principle while the letter presses a correspondent to act. Their independent origins allow comparison of claims, but neither confirms enforcement. The gallery identifies omitted crowd actions in Revere’s print, so I use it for persuasion and seek another account for the sequence.
 
 Miss: The gallery holds it so every detail is true.
