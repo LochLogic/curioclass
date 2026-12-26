@@ -1,0 +1,14 @@
+---
+piece: opener
+course: world-history-i
+unit: 4.2
+version: draft
+credit: Curio Class. Original tasks and summaries. See the course source register for credits and rights.
+---
+# Section 4.2 · What limited a ruler?
+
+Return the last warrior ticket before using the dated locator. Keep the Normandy account from day 31 available. Separate personal service from a claim over land. For day 56 print the chart with the four accounts on the back. Allow 30 extra minutes for written feedback. Flag each relationship. Return drafts privately on day 57.
+
+Use one source sheet and a separate evidence card with each ticket. Close practice before issuing the card. At home an adult handles distribution. Students may pass in public talk or use a scribe. No one reports personal beliefs or acts out religious practice.
+
+Sort tickets privately in ten minutes. Above one third missing a point, teach the class. Otherwise meet those students, even one. Give missing writers the full task time at school before feedback. Keep all answers private until everyone has responded.
