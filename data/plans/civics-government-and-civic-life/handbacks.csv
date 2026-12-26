@@ -1,0 +1,20 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1 s01-X1b s01-P1-1 s01-P1-2 s01-P1-3 s01-P1-4,warm-up,1,,"Return the two-sided slip privately, including the Exit box and the reminder of in-class notebook feedback. Students keep notebooks. Flag missing legal restraint (R) for the independent fee and permit cases during investigation, finishing in place of Partners after both A and G on the full day."
+2,3,s01-X2 s01-X2b s01-P2-1 s01-P2-2,warm-up,1,,"Return the two-sided slip privately, including the Exit box and the reminder of in-class notebook feedback. Students keep notebooks."
+3,4,s01-X3 s01-P3-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+4,5,s01-X4 s01-P4-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+5,6,s01-X5 s01-P5-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+6,7,s01-X6 s01-X6b s01-P6-1,warm-up,1,,"Return the two-sided slip privately, including the Exit box and the reminder of in-class notebook feedback. Students keep notebooks."
+7,8,s01-X7 s01-X7b s01-P7-1,warm-up,1,,"Return the two-sided slip privately, including the Exit box and the reminder of in-class notebook feedback. Students keep notebooks."
+8,9,s01-X8 s01-P8-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+9,10,s01-X9 s01-P9-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+10,11,s01-X10 s01-P10-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+11,12,s01-X11 s01-P11-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+12,13,s01-X12 s01-P12-1,warm-up,1,,Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks.
+13,14,s01-X13 s01-P13-1,warm-up,1,,"Return slips privately. Include a reminder of in-class notebook feedback on the same slip. Students keep notebooks. Carry E, J or P flags to day 15."
+13,15,s01-X13 repair flags,correction,10,,Revise with a concession and a limit during the same individual correction slot.
+14,15,s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6,Groups,5,,Return privately with a written focus. Then use ten minutes for parallel repairs.
+15,16,s02-N1 s02-N2,warm-up,1,,Return the two written prompts together before the repair. Keep N2 available for day 17.
+15,16,Consent group,own,10,,Use the corresponding readiness result. Teach all if more than a third missed it.
+15,17,War and settlement group,own,10,,Use the corresponding readiness result. Teach all if more than a third missed it.
+15,16,s01-P15-1 s01-P15-2 s01-P15-3 s01-P15-4 s01-P15-5,warm-up,1,,Return one marked transfer slip per writer with a reminder of the correction checked in class. Students keep their revisions.
