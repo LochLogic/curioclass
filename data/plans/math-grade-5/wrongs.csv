@@ -1383,3 +1383,35 @@ s09-P129-9,1/2 and 2,,,x,Uses a factor below one and exactly twice.
 s09-P130-6,3/8 for (a),F(3;8),3/8,x,Uses only the added part.
 s09-P130-7,3/11 is right,F(3;11),3/11,x,Names the part taken away.
 s09-M1b,"14,616 from writing the hundreds row one place too far right.",609*(4+20),14616,x,Writes the hundreds partial product in the tens position.
+s09-P131-1,2/12,F(2;12),1/6,x,Adds the denominators during multiplication.
+s09-P131-2,6,6,6,x,Takes six copies instead of all six rows.
+s09-P131-3,It grew.,,,H,Assumes any multiplication enlarges.
+s09-P131-4,Eight times as long.,,,x,Takes whole copies in place of eighths.
+s09-P131-5,Five,5,5,x,Counts the original groups.
+s09-P131-6,612 ones,306*2,612,K,Leaves the tens row in the ones place.
+s09-P131-7,More pieces mean more area.,,,x,Ignores the smaller size of each piece.
+s09-P132-1,6 + 1/3,6+F(1;3),19/3,x,Uses only one third across all six copies.
+s09-P132-2,2/28,F(2;28),1/14,B,Keeps only the original count of smaller pieces.
+s09-P132-3,4/9 keeps the value.,F(2+2;7+2),4/9,I,Uses addition to rename the fraction.
+s09-P132-4,No number works.,,,J,Expects even zero to grow.
+s09-P132-5,It always grows.,,,H,Assumes taking a product means taking more.
+s09-P132-6,Even an empty copy gets smaller.,,,x,Omits the positive start.
+s09-P134-1,0.482 is larger.,,,x,Uses the longer string of numerals.
+s09-P134-2,3/9,F(1+2;3+6),1/3,A,Adds the denominators.
+s09-P134-3,2/28,F(2;28),1/14,B,Keeps the old numerator.
+s09-P134-4,2 1/4,2+F(1;2)-F(1;4),9/4,C,Subtracts fractional parts in reverse order.
+s09-P134-5,3 liters for both.,6*F(1;2),3,D,Uses the smaller tank as the whole for both.
+s09-P134-6,Exactly 1.,,,E,Uses the estimate as the exact sum.
+s09-P134-7,One step.,,,F,Uses a single wide interval for three equal increments.
+s09-P134-8,2 liters.,1+1,2,G,Counts dots as liters.
+s09-P134-9,The factor must exceed one.,,,H,Assumes scaling always enlarges.
+s09-P134-10,4/9,F(2+2;7+2),4/9,I,Adds two to both counts.
+s09-P134-11,Past zero.,,,J,Treats two empty lengths as a positive length.
+s09-P134-12,612 ones,612,612,K,Uses ones for the tens row.
+s09-P134-13,"Yes, sixths already work.",,,L,Rejects a larger common multiple.
+s09-P134-14,All four match.,,,x,Overlooks the different numerator in fifteenths.
+s09-P134-15,13/20 liter,F(7;5)-F(3;4),13/20,x,Subtracts again instead of restoring the loss.
+s09-P134-16,2 liters,1+1,2,G,Counts the marks without reading their values.
+s09-P134-17,2/5 visible,F(2;5),2/5,x,Counts the hidden boxes.
+s09-P134-18,"1,248 for thirty copies",416*3,1248,K,Drops the tens place.
+s09-P134-19,Only the least works.,,,L,Confuses efficiency with validity.
