@@ -1,0 +1,221 @@
+item_id,shown,compute,value,error,note
+s01-X1a,Thick,,,B,Only one result.
+s01-X1b,Thin,,,H,Neither record suffices alone.
+s01-X2a,I know it,,,G,Check the departure record.
+s01-X2a,Nobody can look this up,,,F,Check the departure record.
+s01-X2b,I know it,,,G,The next random drop is still open.
+s01-X2b,I need to look it up,,,C,The next random drop is still open.
+s01-X2c,I need to look it up,,,E,You remember the action.
+s01-X2c,Nobody can look this up,,,F,You remember the action.
+s01-X3,It listens for food. A Jumping Spider’s Hunt by Curio Class.,,,I,Unsupported for the sample.
+s01-X3,It uses sight. Threads Like Spokes by Curio Class.,,,J,Wrong source for the sample.
+s01-E1,Camels have broad feet.,,,A,Statement.
+s01-E1,Which camel will be my favorite next year?,,,C,Future preference.
+s01-E2,Thick for hump contents.,,,B,One fact.
+s01-E2,Thin for comparing tracks in two exclusive logs.,,,H,Requires both.
+s01-E3,An animal book because the cover is pretty.,,,D,Appearance only.
+s01-E3,A tracks-only chart for hump contents.,,,K,No information about humps.
+s01-E4,I need to look it up,,,E,The count is remembered.
+s01-E4,Nobody can look this up,,,F,The count is remembered.
+s01-E5,I know it,,,G,Consult an animal reference for this unfamiliar height.
+s01-E5,Nobody can look this up,,,F,Consult an animal reference for this unfamiliar height.
+s01-E6,I know it,,,G,A particular future spin is unsettled.
+s01-E6,I need to look it up,,,C,A particular future spin is unsettled.
+s01-E7,I know it,,,G,Check the saved notices.
+s01-E7,Nobody can look this up,,,F,Check the saved notices.
+s01-X5a,The tunnel goes under a hill.,,,A,Statement.
+s01-X5b,The ends look different.,,,A,Statement.
+s01-X5c,Thick,,,B,One fact.
+s01-X5d,Thin,,,H,Two records.
+s01-X5e,Try a book because it looks bright.,,,D,Appearance.
+s01-X5e,Try the artist list because it gives names.,,,K,No path information.
+s01-X5f,It tells which color will come out.,,,C,Future chance.
+s01-X5g,I need to look it up. I need a book.,,,E,Overlooks memory.
+s01-X5h,Nobody can look this up. I missed the draw.,,,F,Overlooks the helper's record.
+s01-X5h,I know it. I think it was blue.,,,G,Guesses without checking the record.
+s01-X5i,"Tower across the field from the well, correct credit.",,,I,Wrong relation.
+s01-X5i,"Tower beside well, no credit.",,,J,Missing trace.
+s01-P1-1,I need to look it up,,,E,The visitor remembers the action.
+s01-P1-2,I know it is red.,,,G,A prediction is not evidence.
+s01-P1-3,I need to look it up,,,C,The future draw has no result yet.
+s01-P2-1,There are tracks in mud.,,,A,States a visible detail.
+s01-P3-1,The spider made it.,,,J,"Confuses the subject with the maker. On the town path, names the place shown instead of the credited maker."
+s01-P3-2,Yes,,,K,"The sketch shows color, not shade times."
+s01-P5-1,Yes,,,E,Overlooks a remembered route.
+s01-X5g,Nobody can look this up. There is no record.,,,F,Dismisses the remembered placement.
+s02-X6,Leave it in the puddle.,,,K,Use only for the demonstrated error.
+s02-X7,Kids travel school. Teachers for kids.,,,A,Use only for the demonstrated error.
+s02-X8,Autumn wreath again,,,B,Use only for the demonstrated error.
+s02-X8,Spring wreath,,,A,Use only for the demonstrated error.
+s02-X9,Give it back before lunch.,,,I,Use only for the demonstrated error.
+s02-X10,The shiny border proves it.,,,L,Use only for the demonstrated error.
+s02-X10,It rested in the band.,,,x,The claimed detail is not supported by the passage.
+s02-X10,"Flat stone, Pond Parade by Curio Class.",,,x,The title or maker does not lead back to the supporting passage.
+s02-E1,Bicycle horn,,,A,Use only for the demonstrated error.
+s02-E1,Flat bicycle tire twice,,,B,Use only for the demonstrated error.
+s02-E1,Catalog and catalog,,,D,Use only for the demonstrated error.
+s02-E1,"First try empty, second result missing.",,,C,Use only for the demonstrated error.
+s02-E2,West because the title starts with P.,,,E,Use only for the demonstrated error.
+s02-E3,Keep looking to see what it is.,,,F,Use only for the demonstrated error.
+s02-E4,Send my photo to get the drawing.,,,G,Use only for the demonstrated error.
+s02-E5a,Plum is harder because it is short.,,,H,Use only for the demonstrated error.
+s02-E5b,Whisper it to the friend.,,,I,Use only for the demonstrated error.
+s02-E6,Keep playing so it stays safe.,,,J,Use only for the demonstrated error.
+s02-E6,Toss it so my partner gets a turn.,,,K,Use only for the demonstrated error.
+s02-X12a,Sun hats,,,A,Use only for the demonstrated error.
+s02-X12a,Warm hats,,,B,Use only for the demonstrated error.
+s02-X12b,Film seats found nothing. Movie seats.,,,C,Use only for the demonstrated error.
+s02-X12c,Same catalog again.,,,D,Use only for the demonstrated error.
+s02-X12d,South because of the titles.,,,E,Use only for the demonstrated error.
+s02-X12e,Read the rest.,,,F,Use only for the demonstrated error.
+s02-X12f,Give the school name.,,,G,Use only for the demonstrated error.
+s02-X12g,Sun because it is easy.,,,H,Use only for the demonstrated error.
+s02-X12h,Share it.,,,I,Use only for the demonstrated error.
+s02-X12i,Keep going.,,,J,Use only for the demonstrated error.
+s02-X12i,Throw it.,,,K,Use only for the demonstrated error.
+s02-X12j,Gold scarf because of the border.,,,L,Use only for the demonstrated error.
+s02-X12j,"Red hat, Show Log by the drama club.",,,x,The claimed detail is not supported by the passage.
+s02-X12j,"Red scarf, Show Log.",,,x,The title or maker does not lead back to the supporting passage.
+s01-P2-2,Thick,,,B,Round 1. Red’s report gives the finish.
+s01-P2-2,I need to look it up,,,E,Round 2. I remember Red’s finish.
+s01-P2-2,Nobody can look this up,,,F,Round 2. I remember Red’s finish.
+s01-P2-3,Thick,,,B,Round 1. Gold’s report gives the path.
+s01-P2-3,I need to look it up,,,E,Round 2. I remember Gold’s path.
+s01-P2-3,Nobody can look this up,,,F,Round 2. I remember Gold’s path.
+s01-P2-4,Thick,,,B,Round 1. Blue’s report gives the finish.
+s01-P2-4,I know it,,,G,Round 2. I missed Blue’s finish.
+s01-P2-4,Nobody can look this up,,,F,Round 2. I missed Blue’s finish.
+s01-P2-5,Thin,,,H,Round 1. Red and Gold each record only their own path.
+s01-P2-5,I know it,,,G,Round 2. I missed Red’s path.
+s01-P2-5,Nobody can look this up,,,F,Round 2. I missed Red’s path.
+s01-P2-6,Thin,,,H,Round 1. Blue and Gold each record only their own path.
+s01-P2-6,I know it,,,G,Round 2. I missed Blue’s path.
+s01-P2-6,Nobody can look this up,,,F,Round 2. I missed Blue’s path.
+s01-P2-7,Thin,,,H,Round 1. Red and Blue each record only their own path.
+s01-P2-7,I know it,,,G,Round 2. I missed both paths.
+s01-P2-7,Nobody can look this up,,,F,Round 2. I missed both paths.
+s01-P2-8,I know it,,,G,Round 2. Tomorrow’s chance result has not happened.
+s01-P2-8,I need to look it up,,,C,Round 2. Tomorrow’s chance result has not happened.
+s01-P5-2,At noon. Pond log by the park team.,,,I,Noon is when the gate is shady.
+s01-P5-2,At dusk. Gate log by the park team.,,,J,"The time fits the pond, but the title credits the wrong log."
+s01-X3,Dew. A Web Up Close by Megan Casteel.,,,I,The familiar photo alone supplies no new finding.
+s01-E1,What is in the hump? What does the hump hold? What is inside the hump?,,,L,Three versions of the same request count once.
+s01-X5j,Where does the tunnel stop?,,,L,Repeats the request for the end location.
+s01-X5j,The tunnel runs under a hill.,,,A,Statement.
+s02-P6-1,The awning sketch shows the way.,,,x,Check the reasoning before assigning an error.
+s02-P6-2,Class board,,,I,Check the reasoning before assigning an error.
+s02-P6-3,The first reader keeps control.,,,J,Check the reasoning before assigning an error.
+s02-P7-1,551,,,x,Check the reasoning before assigning an error.
+s02-P7-2,The shade log alone.,,,x,Check the reasoning before assigning an error.
+s02-P7-3,Flying birds means the same.,,,A,Check the reasoning before assigning an error.
+s02-P7-4,Up because Park starts with P.,,,E,Check the reasoning before assigning an error.
+s02-P7-5,The sparkly cover proves it.,,,L,Check the reasoning before assigning an error.
+s02-P7-6,The gate made it.,,,x,Check the reasoning before assigning an error.
+s02-P8-1,Prints,,,x,Check the reasoning before assigning an error.
+s02-P8-2,560,,,x,Check the reasoning before assigning an error.
+s02-P8-3,Rabbit sleep twice.,,,B,Check the reasoning before assigning an error.
+s02-P8-4,Nothing returned.,,,x,Check the reasoning before assigning an error.
+s02-P8-5,Only MD noted.,,,C,Check the reasoning before assigning an error.
+s02-P8-6,It proves there are no books.,,,x,Check the reasoning before assigning an error.
+s02-P9-1,"Yes, it names the drum.",,,x,Check the reasoning before assigning an error.
+s02-P9-2,Keep listening.,,,F,Check the reasoning before assigning an error.
+s02-P9-3,Fill both in.,,,x,Check the reasoning before assigning an error.
+s02-P9-4,Ink because it is short.,,,H,Check the reasoning before assigning an error.
+s02-P9-5,Show it on the poster.,,,I,Check the reasoning before assigning an error.
+s02-P9-6,The first reader still holds it.,,,J,Check the reasoning before assigning an error.
+s02-P10-1,The class.,,,I,Check the reasoning before assigning an error.
+s02-P10-2,The drum.,,,x,Check the reasoning before assigning an error.
+s02-P10-3,It shows all the instructions inside.,,,x,Check the reasoning before assigning an error.
+s02-P10-4,The frog wrote it.,,,x,Check the reasoning before assigning an error.
+s02-P12-1,Nobody can find out.,,,x,Check the reasoning before assigning an error.
+s02-P12-2,Keep path twice.,,,B,Check the reasoning before assigning an error.
+s02-P12-3,Only garden path matches.,,,x,Check the reasoning before assigning an error.
+s02-P12-4,Hold on after the signal.,,,J,Check the reasoning before assigning an error.
+s02-P12-5,Garden trail found the sign. No first result.,,,C,Check the reasoning before assigning an error.
+sC-E13a,The snail moves.,,,A,Use the unit 1 meaning for this job.
+sC-E13a,Which path will be my favorite next year?,,,C,Use the unit 1 meaning for this job.
+sC-E13a,Where did it start? At what place did it begin?,,,L,Use the unit 1 meaning for this job.
+sC-E13b,Thick for the name of one body part.,,,B,Use the unit 1 meaning for this job.
+sC-E13b,Thin for a comparison requiring both separate films.,,,H,Use the unit 1 meaning for this job.
+sC-E13c,A guide with a shiny cover.,,,D,Use the unit 1 meaning for this job.
+sC-E13c,The film title alone shows every turn.,,,K,Use the unit 1 meaning for this job.
+sC-E13d,I know it,,,G,Use the unit 1 meaning for this job.
+sC-E13d,Nobody can look this up,,,F,Use the unit 1 meaning for this job.
+sC-E13e,I need to look it up,,,C,Use the unit 1 meaning for this job.
+sC-E13e,I know it,,,G,Use the unit 1 meaning for this job.
+sC-E13f,I need to look it up,,,E,Use the unit 1 meaning for this job.
+sC-E13f,Nobody can look this up,,,F,Use the unit 1 meaning for this job.
+sC-P14-1,No one can find out.,,,F,Use the unit 1 meaning for this job.
+sC-P14-2,The gate is at the park.,,,A,Use the unit 1 meaning for this job.
+sC-P14-2,Where is the gate located?,,,L,Use the unit 1 meaning for this job.
+sC-P14-3,Gate time is thick.,,,B,Use the unit 1 meaning for this job.
+sC-P14-3,The comparison is thin.,,,H,Use the unit 1 meaning for this job.
+sC-P14-4,The nicest cover.,,,D,Use the unit 1 meaning for this job.
+sC-P14-5,I know the result of the draw.,,,G,Use the unit 1 meaning for this job.
+sC-P14-6,Only the second result is recorded.,,,C,Use the unit 2 meaning for this job.
+sC-P14-7,Fiction because it starts with P.,,,E,Use the unit 2 meaning for this job.
+sC-P14-8,I keep reading.,,,F,Use the unit 2 meaning for this job.
+sC-P14-9,The gate has shade.,,,A,Use the unit 1 meaning for this job.
+sC-B14-1,What kind of clay did they use?,,,L,Use the unit 1 meaning for this job.
+sC-B14-1,The pot has a rim.,,,A,Use the unit 1 meaning for this job.
+sC-B14-1,Which pot will I like best next year?,,,C,Use the unit 1 meaning for this job.
+sC-B14-2,Thick.,,,B,Use the unit 1 meaning for this job.
+sC-B14-3,Thin.,,,H,Use the unit 1 meaning for this job.
+sC-B14-4,A guide because its cover shines.,,,D,Use the unit 1 meaning for this job.
+sC-B14-4,A diagram of the lamp shows opening time.,,,K,Use the unit 1 meaning for this job.
+sC-B14-5,Nobody can tell.,,,F,Use the unit 1 meaning for this job.
+sC-B14-5,I already know who won.,,,G,Use the unit 1 meaning for this job.
+sC-B14-6,I must look it up.,,,E,Use the unit 1 meaning for this job.
+sC-B14-6,No one can know the shape.,,,F,Use the unit 1 meaning for this job.
+sC-B14-7,A book lists what will land up.,,,C,Use the unit 1 meaning for this job.
+sC-B14-7,I already know the result.,,,G,Use the unit 1 meaning for this job.
+sC-B14-8,Small sofa again.,,,B,Use the unit 2 meaning for this job.
+sC-B14-8,Large sofa.,,,A,Use the unit 2 meaning for this job.
+sC-B14-9,Flute bag found Carry It.,,,C,Use the unit 2 meaning for this job.
+sC-B14-10,Check that catalog again.,,,D,Use the unit 2 meaning for this job.
+sC-B14-11,Right because Van starts with V.,,,E,Use the unit 2 meaning for this job.
+sC-B14-12,Study the scary words.,,,F,Use the unit 2 meaning for this job.
+sC-B14-13,Send the photo for the riddle.,,,G,Use the unit 2 meaning for this job.
+sC-B14-14,Mud because it is short.,,,H,Use the unit 2 meaning for this job.
+sC-B14-15,Write it for the helper.,,,I,Use the unit 2 meaning for this job.
+sC-B14-16,Keep using it alone.,,,J,Use the unit 2 meaning for this job.
+sC-B14-16,Slide it across the wet desk.,,,K,Use the unit 2 meaning for this job.
+sC-X14,Job 4. The shiny cover.,,,D,Use the unit 1 meaning for this job.
+sC-X14,Job 15. I would write the password on the note.,,,I,Use the unit 2 meaning. One assigned reply only.
+sC-X14,Job 16. I would keep the tablet for my own turn.,,,J,Use the unit 2 meaning. One assigned reply only.
+sC-X14,Job 16. Put it on the wet desk for the next reader.,,,K,Use the unit 2 meaning. One assigned reply only.
+s03-X15,Secondary,,,A,Mark this step only. Accept equivalent evidence.
+s03-X15,Pip Gray,,,B,Mark this step only. Accept equivalent evidence.
+s03-X16,I sat inside the hall.,,,H,Mark this step only. Accept equivalent evidence.
+s03-X16,My chair,,,I,Mark this step only. Accept equivalent evidence.
+s03-X17,Before the thunder we saw a flash.,,,H,Mark this step only. Accept equivalent evidence.
+s03-X17,Flash under where,,,I,Mark this step only. Accept equivalent evidence.
+s03-X18,Pretty picture,,,G,Mark this step only. Accept equivalent evidence.
+s03-X18,Read the log twice,,,D,Mark this step only. Accept equivalent evidence.
+s03-X18,Warm air rises in a storm.,,,H,Mark this step only. Accept equivalent evidence.
+s03-X18,Thunder under shelter location,,,I,Mark this step only. Accept equivalent evidence.
+s03-X18,Maker alone without link,,,K,Mark this step only. Accept equivalent evidence.
+s03-E1a,The printed photo is secondary,,,A,Mark this step only. Accept equivalent evidence.
+s03-E1b,Aunt Rosa made 3,,,B,Mark this step only. Accept equivalent evidence.
+s03-E1c,Sell a book in the letter,,,C,Mark this step only. Accept equivalent evidence.
+s03-E2a,At 9:15 it was still there.,,,D,Mark this step only. Accept equivalent evidence.
+s03-E2b,At 9:15 it was still there.,,,E,Mark this step only. Accept equivalent evidence.
+s03-E2c,"Yes, Eli repeats it at 9:15.",,,D,Mark this step only. Accept equivalent evidence.
+s03-E3,Yes,,,F,Mark this step only. Accept equivalent evidence.
+s03-E4,2 mentions a pond and 3 has dragonflies.,,,G,Mark this step only. Accept equivalent evidence.
+s03-E5a,Where does it sit? on both,,,I,Mark this step only. Accept equivalent evidence.
+s03-E5b,A little root hangs down into the water from each green piece.,,,H,Mark this step only. Accept equivalent evidence.
+s03-E5b,Surface under roots,,,I,Mark this step only. Accept equivalent evidence.
+s03-E5c,I like roots.,,,J,Mark this step only. Accept equivalent evidence.
+s03-E5d,Ren Cole alone,,,K,Mark this step only. Accept equivalent evidence.
+s03-X20a,Secondary,,,A,Mark this step only. Accept equivalent evidence.
+s03-X20b,Lou King,,,B,Mark this step only. Accept equivalent evidence.
+s03-X20c,Sell tickets,,,C,Mark this step only. Accept equivalent evidence.
+s03-X20d,Tess again,,,D,Mark this step only. Accept equivalent evidence.
+s03-X20e,I heard rain tap the round skylight.,,,E,Mark this step only. Accept equivalent evidence.
+s03-X20f,Above the skylight,,,F,Mark this step only. Accept equivalent evidence.
+s03-X20g,The cloth guide looks pretty.,,,G,Mark this step only. Accept equivalent evidence.
+s03-X20h,At the same show I heard tapping on the round skylight.,,,H,Mark this step only. Accept equivalent evidence.
+s03-X20i,When did it rain?,,,I,Mark this step only. Accept equivalent evidence.
+s03-X20j,I like stripes.,,,J,Mark this step only. Accept equivalent evidence.
+s03-X20k,Moe Nash,,,K,Mark this step only. Accept equivalent evidence.

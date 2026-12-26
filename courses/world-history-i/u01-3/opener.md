@@ -21,7 +21,7 @@ Read this once before day 11. Five days, 11 to 15. Students learn five checks on
 ## Before days 14 and 15
 
 - Make one set for each student: the student page, [the source sheet](source-sheet.md), and Papers [1](paper-1.md), [2](paper-2.md), [3](paper-3.md) and [4](paper-4.md).
-- Print [the two wall cards](wall-cards.md), one [strip](three-more-lanes.md) a student, and one [readiness sheet](readiness-u02.md) a student. Keep all of these out of sight until their day.
+- Print [the two wall cards](wall-cards.md), one [strip](three-more-lanes.md) a student, and one [readiness sheet](../u02-1/readiness-u02.md) a student. Keep all of these out of sight until their day.
 
 ## Day 13: map work still to make
 
