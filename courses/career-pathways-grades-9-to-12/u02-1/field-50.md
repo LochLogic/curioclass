@@ -32,5 +32,5 @@ Written cue __________ Correction and result __________
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • listing price
-- [ ] M [ ] N • three adjusted sales
+- [ ] M [ ] N • three comparable sales, correct mean and median, equal-weight estimate
 - [ ] M [ ] N • course → training → credential

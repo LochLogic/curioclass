@@ -29,6 +29,10 @@ Row 2 starting offer • California JC-536951 • Service Desk Technician, filin
 
 Field interview • Elka Torpey • January 2018 • US Bureau of Labor Statistics, public domain. Candy Alexander taught software users before training coworkers on a security tool. She advised organizations on protecting their systems.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Plot monthly counts and check the summary. B. Log requests for help and flag urgent ones.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Computing → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

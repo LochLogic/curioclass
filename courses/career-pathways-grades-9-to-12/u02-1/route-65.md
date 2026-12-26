@@ -15,10 +15,14 @@ Assistant to the budget aide • School course Civics after Intro Lab. Then 13 w
 
 Evening option adds 26 lab hours at no extra fee. Scheduled classes total 97 hours before extra labs. Compare load and access. Keep the turn log.
 
+Separate program practice. Show the calculation with units.
+
+[[s02-P17-4]]
+
 Job ______ Duty ______ Course ______ First credential ______ Measure and decision ______
 
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • scheduled plus extra lab hours
+- [ ] M [ ] N • class and lab hours from the correct year
 - [ ] M [ ] N • course → training → credential

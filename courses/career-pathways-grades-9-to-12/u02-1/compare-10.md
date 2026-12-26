@@ -29,6 +29,10 @@ Row 1 starting offer • California JC-541404 • Accountant Trainee, filing dat
 
 Field interview • Ryan Farrell • May 2023 • US Bureau of Labor Statistics, public domain. Jeremy Rosenthal took a 60-hour real estate licensing class. Before tours he checked properties for possible concerns, including equipment age.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Record sales and expenses. B. Check which rate zone contains an address.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Accounting → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

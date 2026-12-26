@@ -15,10 +15,14 @@ Assistant to the record auditor • School course Service Records after Intro La
 
 Evening option adds 18 lab hours at no extra fee. Scheduled classes total 89 hours before extra labs. Compare load and access. Keep the turn log.
 
+Separate program practice. Show the calculation with units.
+
+[[s02-P19-8]]
+
 Job ______ Duty ______ Course ______ First credential ______ Measure and decision ______
 
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • evening access decision
-- [ ] M [ ] N • scheduled plus extra lab hours
+- [ ] M [ ] N • practicum hours as a percent of all hours
 - [ ] M [ ] N • course → training → credential

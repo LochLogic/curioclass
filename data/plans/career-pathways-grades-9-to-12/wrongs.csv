@@ -953,3 +953,21 @@ s02-P19-3,B because Help appears.,,,F,A reaches Home using the keyboard. B traps
 s02-P14-7,Every opening adds a job.,,,A,"Use separate labeled scales in thousands. Software leads in 2025. User support declines from 750.6 to 724.4 despite 39.7 thousand annual openings, so openings need not be new jobs. Projections cannot guarantee hiring."
 s02-P19-4,The district manager measured the Snake River flow.,,,A,"The Tribe raised treaty impacts of dams in 2024. Reclamation reported 487,000 acre-feet of extra flow for water year 2024. Accept equivalent facts linked to the correct accounts."
 s02-P19-5,The schedule proves habitat recovered.,,,A,The Tribe identified a spawning habitat risk in 2025. The forest schedule lists restoration work in the plan that year. Accept equivalent facts linked to the correct accounts.
+s02-P14-8,Staff may be zero.,,,F,West is listed. Ten calls is a whole count from 0 to 60. Three staff is a whole count from 1 to 5.
+s02-P14-9,West takes twice as many calls.,,,A,Start at zero. At two calls per step East needs four steps and West five. Starting at six makes ten calls look like twice eight.
+s02-P14-10,235 is the base.,,,E,250 is the starting count and represents the whole.
+s02-P16-3,196 is the base.,,,E,175 is the starting count and represents the whole.
+s02-P19-6,330 is the base.,,,E,375 is the starting count and represents the whole.
+s02-P19-7,28 is the base.,,,E,32 is the starting count and represents the whole.
+s02-P15-5,11 weeks.,,,E,143 ÷ 11 = 13 weeks.
+s02-P16-4,75% remains.,,,E,18 hours remain. 18 ÷ 72 × 100 = 25%.
+s02-P17-4,48 hours.,,,A,34 + 19 = 53 hours in 2026.
+s02-P18-3,23 hours.,,,E,391 ÷ 23 = 17 paid hours.
+s02-P19-8,78% is practicum.,,,E,33 ÷ 150 × 100 = 22%.
+s02-P19-9,87% decrease.,,,E,The drop is $65. 65 ÷ 500 × 100 = 13%.
+s02-P14-11,"Circle 2, triangle 1.",,,F,"Circle 1, triangle 2. Record the actual response even if blank or incorrect."
+s02-P14-12,"Square 1, circle 0.",,,F,"Square 0, circle 1. Record the actual response even if blank or incorrect."
+s02-P15-6,"Moon 2, star 0.",,,F,"Moon 0, star 2. Record the actual response even if blank or incorrect."
+s02-P15-7,"Sun 0, moon 1.",,,F,"Sun 1, moon 0. Record the actual response even if blank or incorrect."
+s02-P15-8,"Blue 0, red 1.",,,F,"Blue 1, red 0. Record the actual response even if blank or incorrect."
+s02-P15-9,"Gold 1, blue 2.",,,F,"Gold 2, blue 1. Record the actual response even if blank or incorrect."

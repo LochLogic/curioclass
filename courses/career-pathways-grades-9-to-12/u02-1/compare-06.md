@@ -29,6 +29,10 @@ Row 1 starting offer • California JC-522645 • Graphic Designer I, filing dat
 
 Field interview • Ryan Farrell • September 2020 • US Bureau of Labor Statistics, public domain. Olivia Sloan changed majors and attended fashion school. She guided clothing for men and boys from initial ideas through production.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Place dates where readers can see them. B. Measure wall space between framed prints.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Design → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

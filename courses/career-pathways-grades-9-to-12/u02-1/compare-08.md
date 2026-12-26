@@ -27,6 +27,10 @@ Row 1 starting offer • Mountain Village, Colorado • Preschool Lead Teacher, 
 
 Field interview • Kathleen Green • October 2018 • US Bureau of Labor Statistics, public domain. Lisa Hann completed a master’s in deaf education with supervised practice. She taught vocabulary in American Sign Language.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Teach a new sorting rule. B. Record who attended each lesson.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Learning Lab → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

@@ -29,6 +29,10 @@ Row 2 starting offer • California JC-542970 • Environmental Scientist, filin
 
 Field interview • Elka Torpey • July 2017 • US Bureau of Labor Statistics, public domain. Jose Chavez studied ecology and natural resources. He helped visitors understand parks through tours and exhibits.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Find peak demand in hourly readings. B. Mark eroded stretches on a trail map.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Earth Systems → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

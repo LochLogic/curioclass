@@ -45,7 +45,7 @@ Confirm the day 12 notice before copying. At 18 students choose directly under s
 
 ## Teaching
 
-Model one unrelated fragment and withdraw it before independent work. Use the picture pairs and let every learner show one mark. A median divides ordered pay in half. Compare like periods within columns. Gross hours equal fee divided by hourly wage. For a percent change divide the difference by the starting amount. For percentage points subtract percentages. Use the federal table for national patterns only. Name missing evidence. The district is imaginary.
+Model one unrelated fragment and withdraw it before independent work. Use the picture pairs and let every learner show one mark. A median divides ordered pay in half. Compare like periods within columns. Gross hours equal fee divided by hourly wage. For grade 9 use the count model on 58, 18 and both replacements for 46. Repeat on day 19. Count changes • Book returns rise from 125 to 155. The gain is 30, so 30 ÷ 125 × 100 = 24% more. Visits fall from 200 to 134. The loss is 66, so 66 ÷ 200 × 100 = 33% fewer. Divide by the starting count because it represents the original whole. For percentage points subtract percentages. Use the federal table for national patterns only. Name missing evidence. The district is imaginary.
 
 Use the private feedback strip daily. Write one specific cue on the piece and plan before revision. Keep the original. Reserve supervised makeup time equal to missed work before scoring. Mark met or not yet by evidence alone. Keep language notes separate. For 30 students use simultaneous pairs at 45 seconds each or ten teaching trios. At home simulate both learners on paper. One projector can show the headings while folders stay closed.
 

@@ -11,18 +11,46 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
-Choose a row for your turn. Rule in each row gives tabs in order 2, 1, 0.
+Teacher master. Separate before distribution. Give each presenter only one private key and a planning strip. Copy each learner slip twice. Hold finals separately.
 
-1 triangle, circle, square • open circle and triangle • close square and circle
+## Presenter planning strip
 
-2 sun, moon, star • open moon and star • close sun and moon
+Plan privately. Point ______ Reason ______ Example ______
 
-3 red, gold, blue • open blue and red • close gold and blue
+Collect both openings in two minutes. Teach for six. Allow five for application. Hide examples. Use two for the new check, return and cue change.
 
-Two minutes to check, six to teach, five for application, two to check again. Draw a file and its tabs for each label.
+A before ______ after ______ B before ______ after ______
 
-Point ______ Reason ______ Example ______
+Evidence ______ Changed cue ______
 
-Learner A before ______ after ______ B before ______ after ______ Changed cue ______
+## Private keys • separate by turn
 
-Fold away until each check. Simulated learners for any row in printed question order. A opens 2,2 and closes 1,1. B opens 0,0 and closes 2,1.
+1 • triangle 2 tabs, circle 1, square 0.
+
+2 • sun 1 tab, moon 0, star 2.
+
+3 • red 0 tabs, gold 2, blue 1.
+
+## Opening slips • give only the current line
+
+1 • [[s02-P14-11]]
+
+2 • [[s02-P15-6]]
+
+3 • [[s02-P15-8]]
+
+## Final slips • release after teaching and application
+
+1 • [[s02-P14-12]]
+
+2 • [[s02-P15-7]]
+
+3 • [[s02-P15-9]]
+
+## Simulated responses • home or concurrent turns only
+
+Keep each turn separate. Open the first strip after the opening prompt. Open the second only after the final prompt. Read pairs in slip order.
+
+Opening • 1 A (2,2) B (0,0) • 2 A (1,2) B (0,1) • 3 A (1,2) B (2,0)
+
+Final • 1 A (0,1) B (0,2) • 2 A (1,0) B (2,0) • 3 A (2,1) B (2,0)

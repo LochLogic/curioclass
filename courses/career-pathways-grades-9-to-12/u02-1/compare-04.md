@@ -23,9 +23,17 @@ US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openi
 1. Machining • full-time shop shifts, sometimes nights. Madison College machine tooling diploma, 2 years, $14,282.42.
 2. Engineering • full-time factory or office analysis. East Texas A&M industrial engineering bachelor’s, 4 to 5 years, $4,448 per 12-credit term for residents.
 
-Row 1 starting offer • California JC-515104 • Machinist and Equipment Fabricator, filing date 5/1/2026. New hire, lowest base range $5,404/month before any leave exchange.
+Row 1 entry • City of Los Angeles, Apprentice Machinist 3764, February 13, 2026. Posted range $95,129 to $122,315 per year. Confirm starting pay. Temporary training lasts up to four years.
+
+One way to qualify is a documented year of high school or trade school machine tool or metal trade courses. Machine tool study includes shop safety and machine operation. Test invitations are limited. Hiring requires a California Class C license and a qualifying driving record. Compare the entry floor with the optional two-year diploma above. Its price covers the longer program. The bulletin gives no coursework price.
+
+Experienced hire • California JC-515104, May 1, 2026. Machinist and Equipment Fabricator starts at $5,404/month before any leave exchange. Exam bulletin 5168 requires two years of qualifying journey-level machining or tool and die experience.
 
 Field interview • Elka Torpey • March 2016 • US Bureau of Labor Statistics, public domain. Nick Schillaci learned beside experienced craftspeople after starting in a school-age shop job. His shop made custom doors and cabinets.
+
+## District duties • Curio Class, 2026, invented for practice
+
+A. Arrange workstations to reduce delays. B. Measure finished parts against the size limits.
 
 ## Practice district
 

@@ -9,7 +9,29 @@ credit: ours
 
 # Data Science & Artificial Intelligence
 
-Job card and memo by Curio Class, 2026, invented for practice.
+Practice table, job card and memo by Curio Class, 2026, invented for practice.
+
+Model • Each column has one rule. Desk allows East or West. Calls allow whole numbers from 0 to 60. Staff allows whole numbers from 1 to 5.
+
+| Desk | Calls | Staff |
+|---|---|---|
+| East | 8 | 2 |
+| West | 10 | 3 |
+
+East is listed. Eight whole calls fit 0 to 60. Two staff fit 1 to 5.
+
+[[s02-P14-8]]
+
+Each block spans two calls. Read right from the printed baseline.
+
+| Calls | Fair, start at 0 | Misleading, start at 6 |
+|---|---|---|
+| East | 0 ▮▮▮▮ 8 | 6 ▮ 8 |
+| West | 0 ▮▮▮▮▮ 10 | 6 ▮▮ 10 |
+
+[[s02-P14-9]]
+
+Cover the example. Now audit a simulated machine-made summary using three different measures.
 
 [[s02-P14-7]]
 
@@ -23,9 +45,7 @@ US Bureau of Labor Statistics, table 1.2, US employment projections, 2025 to 203
 
 Use a separate set of bars from zero for each column. Label each scale. Compare openings with projected changes in job counts.
 
-Invented memo • Software development leads employment in 2025. User support jobs will increase. Every projected opening is a new job.
-
-Model • One bar for 8 calls reaches 4 steps on a scale of 2 calls per step. Now chart three measures and test a summary against them. Cover this example.
+Simulated machine memo • Software development leads employment in 2025. User support jobs will increase. Every projected opening is a new job.
 
 Turn 1. Explain why accuracy matters.
 

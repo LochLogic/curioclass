@@ -13,7 +13,7 @@ Curio Class, 2026, invented for practice.
 
 Plan and teach a 15-minute lesson to a small group. Compare the two checks and revise from the results.
 
-Teach a sorting rule. Triangle files get two tabs, circles one, squares none. Use the lesson strip and different symbols each turn. Compare learner marks.
+Teach a file sorting rule. Plan privately with only your presenter strip. Rehearse with unrelated shapes. Keep your rule hidden until both opening slips are in.
 
 Model • Point, reason, example. Keep tabs visible so readers can locate files. A tab above the edge stays visible. Now teach a rule and revise a cue using two checks. Cover this example.
 
@@ -21,7 +21,7 @@ Turn 1. Explain why accuracy matters.
 
 Turn 2. Report what happened, what it means and what to do.
 
-Use the selected row of the teaching strip for the exact rule.
+Give learners just the opening slip. Collect it, teach the rule, then hide the model before issuing the final slip. Compare both learners’ marks.
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 

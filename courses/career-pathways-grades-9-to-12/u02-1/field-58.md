@@ -11,6 +11,10 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • Book returns rise from 125 to 155. The gain is 30, so 30 ÷ 125 × 100 = 24% more. Visits fall from 200 to 134. The loss is 66, so 66 ÷ 200 × 100 = 33% fewer. Divide by the starting count because it represents the original whole. Cover the model.
+
+[[s02-P14-10]]
+
 Plan and cost a menu for 100 with a prep timeline, allergen labels and a costed swap.
 
 Menu for 100. Each ten plates use one $31 base pack and one $12 dairy topping pack. Bean topping $15 replaces dairy. Label milk on original. Cap $490. Allow 39 minutes preparation then 14 packing before noon.

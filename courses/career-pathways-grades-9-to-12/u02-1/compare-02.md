@@ -29,6 +29,10 @@ Row 2 starting offer • California JC-538101 • Office Assistant (Typing), fil
 
 Field interview • Patricia Tate • April 2023 • US Bureau of Labor Statistics, public domain. Chris Teodoro used transition training to identify transferable skills. He planned project stages and helped teams address delays.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Set a price that covers costs. B. Check receipt numbers for duplicate entries.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Enterprise → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

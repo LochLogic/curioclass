@@ -27,6 +27,10 @@ Row 2 starting offer • California JC-543461 • Office Assistant (General), fi
 
 Field interview • Ryan Farrell • May 2026 • US Bureau of Labor Statistics, public domain. Wallace Sermons gained federal contracting experience while studying for graduate degrees. He explained state purchasing priorities to the public.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Allocate funds among town projects. B. Put dated documents in order for review.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Civics → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

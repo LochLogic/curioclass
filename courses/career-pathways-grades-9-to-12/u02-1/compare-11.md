@@ -27,6 +27,10 @@ Row 1 starting offer • California JC-535014 • Registered Nurse, filing date 
 
 Field interview • Ryan Farrell • August 2022 • US Bureau of Labor Statistics, public domain. Mikayla Trujillo gained experience managing peer cases and pursued state certification. She mentored young people in the community.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Book visits in available time slots. B. Check records for missing category codes.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Service Records → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

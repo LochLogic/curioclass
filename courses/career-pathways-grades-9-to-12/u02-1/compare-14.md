@@ -29,6 +29,10 @@ Row 2 starting offer • California JC-535717 • Warehouse Worker, journey leve
 
 Field interview • Ryan Farrell • May 2026 • US Bureau of Labor Statistics, public domain. Wallace Sermons learned procurement in federal contracting jobs. He helped state agencies work through purchasing problems.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Sequence stops to meet pickup times. B. Count cases and flag low stock.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Logistics → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

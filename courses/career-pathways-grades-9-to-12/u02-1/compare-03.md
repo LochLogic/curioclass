@@ -29,6 +29,10 @@ Row 1 starting offer • California JC-511393 • Recruitment Design and Marketi
 
 Field interview • Ryan Farrell • May 2023 • US Bureau of Labor Statistics, public domain. After retail work and a 60-hour licensing class, Jeremy Rosenthal worked with marketers on materials to attract real estate clients.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Estimate how much stock to order. B. Test whether a question nudges customers toward one answer.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Consumer Studies → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

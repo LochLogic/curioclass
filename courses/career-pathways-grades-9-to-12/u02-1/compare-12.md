@@ -29,6 +29,10 @@ Row 2 starting offer • California JC-507836 • Cook Specialist I, filing date
 
 Field interview • Steven Marcroft • December 2021 • US Bureau of Labor Statistics, public domain. Linda Berns learned to cook with her grandmother. She adapted menus to individual requests and catered events.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Price ingredients for a large meal. B. Track when each room is ready for guests.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Guest Services → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

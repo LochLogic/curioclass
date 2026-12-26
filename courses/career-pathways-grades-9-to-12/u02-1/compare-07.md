@@ -29,6 +29,10 @@ Row 1 starting offer • California JC-536908 • Carpenter I, journey level, fi
 
 Field interview • Ryan Farrell • July 2024 • US Bureau of Labor Statistics, public domain. Aaron Lussier learned through a four-year apprenticeship and worked with iron and steel on large projects.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Estimate the materials for a bench. B. Record equipment checks before each rental.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Technical Drawing → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.

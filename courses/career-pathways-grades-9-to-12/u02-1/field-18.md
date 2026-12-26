@@ -11,6 +11,10 @@ credit: ours
 
 Curio Class, 2026, invented for practice.
 
+Model • Book returns rise from 125 to 155. The gain is 30, so 30 ÷ 125 × 100 = 24% more. Visits fall from 200 to 134. The loss is 66, so 66 ÷ 200 × 100 = 33% fewer. Divide by the starting count because it represents the original whole. Cover the model.
+
+[[s02-P16-3]]
+
 Design and redesign a card bracket. Compare its measured failure loads with the requirement.
 
 Use a flat card between two equal card stacks a palm apart. Load the center one coin at a time. Aim for ten. Stop at buckle or fifteen. Keep span and load point fixed for redesign. Use trial sheet.

@@ -27,6 +27,10 @@ Row 1 starting offer • California JC-537718 • Agricultural Technician I, sea
 
 Field interview • Elsbeth Hamilton • June 2025 • US Bureau of Labor Statistics, public domain. Greg Hockerman studied animal and dairy science and interned in cattle genetics. He oversaw milking and herd care.
 
+## District duties • Curio Class, 2026, invented for practice
+
+A. Schedule seedling care before delivery. B. Record the harvest and expenses for each row.
+
 ## Practice district
 
 Curio Class, 2026, invented for practice. Intro Lab → Agricultural Science → supervised training. Day teams use written handoffs. Evening lab available after the same prerequisites.
