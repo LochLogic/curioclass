@@ -2,6 +2,14 @@ Lessons from the final reads. Read this file at the start of every job: it chang
 
 What it is: the faults Claude's final reads keep finding, newest run first. Writers rule each one out before they stop. Contributor readers look here first. The lead adds a line when the same fault turns up in two sections, and lanes get it when they pull main. It is the one part of the kit that may change within a grade. It adds no new rule of its own: where it seems to differ from ENGINES.md, LESSON-DAY.md or voice.txt, follow those and say so in your last message.
 
+The shape of the day (where the readers' own checks fail most)
+18. Before the children work alone, the teacher checks one try from every child, and the page says what the teacher does if many miss it. Walk each day through ENGINES.md for its kind and point to the line that meets each part.
+19. Time alone is time alone. Listening to a partner, a class decision, marking and clean-up do not count toward it.
+20. Before you stop, go through the unit plan, the frame and the section plan line by line and find each promise on a page: every routine, every exit goal, every return. Every question a child answers has its row in items.csv.
+21. A repair fixes the mistakes the exit can show, in a slot that is free. Two repairs never share one slot. The day before, the receiving day, the plan and handbacks.csv all say the same thing.
+22. When children take turns or the class rotates, multiply it out for the largest class, on every path, with the change time. If it does not fit, change the plan, not the sum.
+23. A fix goes everywhere the old wording stood: day page, student page, home page, key, section plan and ledger rows. Search for the old words, then read the fixed days once more from the top.
+
 Answers given away
 1. It is a hard fault only when the student can copy the answer to that same question: it was just said, or it is printed in the stem, the scene line or something the student holds.
 2. On a daily check with a new example, notes, a class model or a definition in view are a small point and never fail a read. On a unit or course check they are away unless the page says otherwise. Page and key say the same thing about what is away.
