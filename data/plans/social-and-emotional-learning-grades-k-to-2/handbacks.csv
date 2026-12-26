@@ -70,3 +70,12 @@ from_day,to_day,what,where,minutes,error,note
 69,72,s07-X69,return,1,,Open private folder and locate the move.
 70,72,s07-X70 s07-E1 s07-E2 s07-E3,return,1,,Return slip and watched steps including deferred turns. Practice 2 and 3 get immediate partner feedback only.
 71,72,s07-E4 s07-E5 s07-E6 s07-E7,return,2,,Match private page feedback to one group and distribute pictures.
+73,74,s08-X73,Warm-up,5,,Replay unclear turns first. Contrast naming and fixing with a performed tool.
+74,75,s08-X74,Warm-up,5,,Return captions and pair a face clue with an event.
+75,76,s08-X75,Warm-up,5,,Return drawings and switch to the other figure.
+76,77,s08-X76,Warm-up,5,,Return strips and clear before setting out tools.
+77,78,s08-X77,Warm-up,3,,Return messages privately and retry after the snow line.
+78,80,s08-E1 s08-E2 s08-E3 s08-E3b s08-E4,return,1,,Private return with page. Include deferred observations. Practice 1 to 3 has immediate feedback only. Never collect use flaps or identify votes.
+79,80,s08-E5 s08-E6 s08-E7 s08-E8 s08-E9 s08-E10,model,3,,Use private feedback from opening to model priority steps.
+80,80,s08-X80a s08-X80b s08-X80c s08-X80d s08-X80e s08-X80f s08-X80g,On your own: fresh try,0,,Return paper retries privately the same day after marking. Give performance feedback privately. Keep retries separate from the original assessment.
+78,79,s08-X78,Warm-up,1,,Return the marked map strip privately and put it away before assessment.
