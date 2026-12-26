@@ -5,7 +5,7 @@ unit: 12.1
 stretch: 12
 version: draft 1
 credit: ours
-teacher_note: Write choice, adult, options and pick on the backs in that order. Cover the last picture until the model. Turn all four down for Bo.
+teacher_note: Write choice, adult, options and pick in order on the backs of the teacher’s set only. Leave student backs blank. Cover the last picture until the model. Before Bo, hide the teacher’s set and all frames. Turn student strips blank side up.
 ---
 
 # My decision

@@ -13,7 +13,7 @@ Make a paper mouse peek out of your hand. “We made up these stories for practi
 
 Send Mouse talk on day 57. Use pictures only for food. Give the character a choice cleared by a grown-up. Welcome different tastes. Keep family choices, health and money private.
 
-On the full calendar, bring back Cover, Wash, Dry on day 58. On day 60 use the first three decision pictures, then uncover the pick. Turn the strip over for Bo. Hide all practice cues before independent work. Give private face checks after collection on both days.
+Full calendar. Reuse Cover, Wash, Dry on day 58. On day 60 reveal steps 1 to 3 before the pick. Before Bo, hide the labeled model and frames. Turn student strips blank side up. Clear cues before solo work. Both days, check faces privately after collection.
 
 Read or sign each new setting. Sketch only what the child sees there. Accept drawing, a few words, pointing on a familiar board or exact dictation in any language. Hold feedback until everyone has answered privately.
 
@@ -43,12 +43,12 @@ Replace the drum Warm-up. Set out folded story tickets, Mouse and fold cards and
 
 ### Day 60 if both days are skipped
 
-Set out all folded story tickets in place of Lee’s returns. Bring the Mouse and fold cards, Visit sort and vaccine pictures. Give each child a separate scrap for Lee.
+Preset folded story tickets, Mouse and fold cards, Visit sort, vaccine pictures and individual scraps for Lee.
 
 - **Warm-up, 5 minutes.** Keep Jo. Omit the visit reminder.
 - **Teach, 5 minutes.** In one minute show Ari at a planned visit. “A checkup lets a doctor check how Ari is growing even while Ari feels well. Dentists give checkups too.” Show the shield and give the vaccine explanation above. Hide both scenes. In minute two sketch Lee by the door. “Lee feels fine. Today is the planned visit to the doctor with a grown-up.” Ask [[s12-X59]]. Let each child draw a quick private message and fold it. Give Mara three minutes and keep Together for two.
-- **Partners, 8 minutes.** Set up in 30 seconds. Coach during Luz’s round. Keep 3 minutes for feedback and revision. For over 10 story tickets repeating the habit, model Sam’s rest and result (60 seconds), combine feedback and revision (45 each) and allow 30 for switching and coaching. Keep Bo’s unaided round. Clear pictures in 30 seconds. Move face check 2 here (30 seconds each for a private face and next step).
-- **On your own, 5 minutes.** Return every story ticket privately. Replace the visit group with children who repeated the habit (error B). They sketch Sam’s action and result and retry with Mouse. Others keep Bo’s task.
+- **Partners, 8 minutes.** Keep all 8 minutes. Set up (30 seconds). Coach during Luz’s round (90 seconds). Keep 3 minutes for feedback and revision. If over 10 repeated the habit, model Sam’s rest and result (60 seconds), combine feedback and revision (45 each), switch and coach (30). Keep Bo’s unaided round (90 seconds). Clear pictures (30). Give face check 2 (30 seconds each for private face and next step).
+- **On your own, 5 minutes.** Return every story ticket privately. Have children who repeated the habit (error B) match Sam’s rest to following the fold and direct Mouse to wash and play again (1 minute). Sketch both snack effects for Bo from memory and mark which guided the pick (4 minutes). Coach individuals on action versus result. Others spend all 5 minutes on Bo. Cover work.
 - **Exit ticket, 5 minutes.** Keep Teo’s full ticket. Collect Lee’s folded message with it. Allow ten extra minutes after class for Lee at 20 seconds each. Credit a reason to go for routine care even while well, such as checking growth. Keep the two marks for Teo separate from Lee’s mark. Return both tickets privately after day 61 collection. Send remaining sick-days-only answers (error G) or unrelated reasons (error A) to day 68.
 
 ### Teaching days in a 20-minute period
