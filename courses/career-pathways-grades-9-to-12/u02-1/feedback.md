@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -19,7 +19,16 @@ B • “Highest offer wins” beside “The lower offer fits the study window.�
 
 C • “Only a degree works” beside “This posting accepts a certificate.” Trace one requirement on each of two route strips. Replace an assumed step.
 
-D • “Only men can run this desk” beside “Either applicant has the required filing experience.” Mask names on two profiles. Match task evidence and expose the unsupported restriction.
+D • Fold and Send desk. Curio Class, 2026, invented for practice. The job requires experience filing records. A supervisor claims, “Only men can run this desk.”
+
+| Cover names | Experience |
+|---|---|
+| Maya | Filed order forms by customer name. |
+| Luis | Filed delivery receipts by date. |
+
+[[s02-P15-10]]
+
+Keep folded under until verification • “Either applicant has the required filing experience.”
 
 E • “The week’s total is the hourly amount” beside “Compare equal paid hours.” Circle the requested unit. Tag each quantity and rebuild the comparison.
 

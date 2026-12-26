@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -664,7 +664,7 @@ Day 17 / s02-X55 / First field / order-053 / Join a return with a separate level
 
 Day 17 / s02-X56 / First field / order-054 / Lines between 1 and 2 and between 4 and 5 enclose all three marks. Showing A, B, A matches all three turns, so pass. A border excluding 4 fails on B even with correct signals. Credit either verdict supported by the actual border, positions and signal trace. Credit equivalent supported actions under the printed conditions.
 
-Day 17 / s02-X57 / First field / order-055 / Draw five from each side at random. Check five plus five against ten. Credit equivalent supported actions under the printed conditions.
+Day 17 / s02-X57 / First field / order-055 / Use a fixed position rule on each shuffled list, independent of plot numbers. Mark five distinct plots per side and explain why the draw avoids preference. Verify equal coverage and 5 + 5 = 10. Accept equivalent fair selections. Sample response / I used the first five positions in each shuffle so no plot number was favored. Shaded 1, 8, 10, 11, 5. Open 1, 11, 7, 4, 5. Each side has five distinct plots. Equal shares and 5 + 5 = 10 meet both limits.
 
 Day 17 / s02-X58 / First field / order-056 / $70,000 + $1,500 − $400 = $71,100. The benchmark is 97 × $733 = $71,101. The $1 difference passes the $50 limit. Require both adjustments and the test. Credit equivalent supported actions under the printed conditions.
 
@@ -754,7 +754,7 @@ Day 19 / s02-X100 / First field / order-098 / Arrange or shift 16 units. On a ro
 
 ## Practice notes
 
-Readiness retry • 14 percent. District aide median only, hourly in 2025. Agriculture by task. Three gross hours.
+Readiness retry • 14 percent. No. The district median for aides was $16 per hour in 2025. The record does not establish an individual starting offer. Agriculture by task. Three gross hours.
 
 Label order • Four packs provide 172 usable sheets with 28 lost. Stock costs $116 and pay $52.50, total $168.50. Three packs fall short and five exceed the cap.
 

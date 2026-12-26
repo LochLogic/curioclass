@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -13,11 +13,28 @@ Curio Class, 2026, invented for practice.
 
 Reschedule paid hours to match the pattern of visitors.
 
-Morning/noon/late visits 42/68/31. Each desk handles 18 visits per hour. Nine paid single-hour posts start 3/3/3. Move posts then audit every interval for uncovered visits.
+Each paid post staffs one desk for one hour and covers up to 18 visits. Keep all nine posts.
 
-Turn 4. Sketch three ideas. Join two. Record your test and compare with the limit.
+**Visitor demand**
 
-Turn 5. Name a helpful condition. Try two learning methods on similar steps. Record effects and choose a next use.
+| Hour | Morning | Noon | Late |
+|---|---|---|---|
+| Visits expected | 42 | 68 | 31 |
+
+**Staffed capacity**
+
+| Hour | Morning | Noon | Late |
+|---|---|---|---|
+| Starting posts | 3 | 3 | 3 |
+| Visits covered at most | 54 | 54 | 54 |
+| Revised posts | ____ | ____ | ____ |
+| Revised capacity | ____ | ____ | ____ |
+
+Model • Match the same hour and units across displays. For a separate evening hour, demand is 40 visits. Two posts cover 2 × 18 = 36 visits. That leaves 4 uncovered. Cover this example.
+
+Turn 4. Sketch three ideas. Join two. [[s02-P17-5]]
+
+Turn 5. Name a helpful condition. Try two learning methods on similar steps. Record effects and choose a next use. [[s02-P18-4]]
 
 Work on the back. Show dated measure, units, decision and evidence. Keep both trials.
 
@@ -34,5 +51,5 @@ Written cue __________ Correction and result __________
 Teacher ticks one per line for today’s work. M = met, N = not yet.
 
 - [ ] M [ ] N • shift plan
-- [ ] M [ ] N • paid hours and visits
+- [ ] M [ ] N • nine paid hours and demand compared with capacity in all three hours
 - [ ] M [ ] N • course → training → credential

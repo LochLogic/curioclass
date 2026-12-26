@@ -3,7 +3,7 @@ piece: blank
 course: career-pathways-grades-9-to-12
 unit: 2.1
 stretch: 2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 
@@ -23,7 +23,9 @@ US Bureau of Labor Statistics • 2025 US annual medians. Projected annual openi
 1. Teaching • school classrooms, often ten months. Madison College early childhood education associate, 2 years, $10,891.20.
 2. Care • center supervision, sometimes irregular hours. Madison College child care services diploma, 1 year, $5,049.49.
 
-Row 1 starting offer • Mountain Village, Colorado • Preschool Lead Teacher, opened 12/15/2025. Hiring floor $27.91/hour, upper hiring rate $32.80. Bachelor’s preferred.
+Row 1 • Mountain Village, Colorado • Preschool Lead Teacher, opened 12/15/2025. Hiring range $27.91 to $32.80/hour. A related bachelor’s degree was preferred.
+
+Required • High school diploma or equivalent, Child Development Associate or another early childhood credential (at least Colorado Shines Level II), current CPR and first aid certification and a valid Colorado driver’s license. The Wisconsin associate program alone does not establish eligibility for this opening.
 
 Field interview • Kathleen Green • October 2018 • US Bureau of Labor Statistics, public domain. Lisa Hann completed a master’s in deaf education with supervised practice. She taught vocabulary in American Sign Language.
 

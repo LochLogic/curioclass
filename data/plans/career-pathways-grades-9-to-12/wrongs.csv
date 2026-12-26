@@ -918,7 +918,7 @@ s02-P19-2,I will use the newest number I can find.,,,F,"Accept a constraint and 
 s02-P20-1,Sam could just feel ready.,,,F,Sam could check whether a new worker completed a task from Sam’s directions. Accept an observable step toward training.
 s02-P20-2,Write the same words more neatly.,,,F,Replace the vague cost description with a documented charge from the invoice. Accept an equivalent checkable change.
 s02-P14-3,49%,,,E,"14%, from 49 divided by 350 times 100."
-s02-P14-4,Every new hire earns $16.,,,A,Aides in the district had median pay of $16 per hour in 2025.
+s02-P14-4,Every new hire earns $16.,,,A,No. The district median for aides was $16 per hour in 2025. The record does not establish an individual starting offer.
 s02-P14-5,Retail because nurseries sell plants.,,,F,"Agriculture, because the worker grows plants."
 s02-P14-6,63 hours.,,,E,"Three gross hours, $63 divided by $21 per hour."
 s02-P15-3,Three packs give 150 usable sheets.,,,H,"Four packs give 172 usable sheets and 28 lost. Stock costs $116, labor $52.50, total $168.50 within $181. Three yield only 129 usable sheets."
@@ -971,3 +971,6 @@ s02-P15-6,"Moon 2, star 0.",,,F,"Moon 0, star 2. Record the actual response even
 s02-P15-7,"Sun 0, moon 1.",,,F,"Sun 1, moon 0. Record the actual response even if blank or incorrect."
 s02-P15-8,"Blue 0, red 1.",,,F,"Blue 1, red 0. Record the actual response even if blank or incorrect."
 s02-P15-9,"Gold 1, blue 2.",,,F,"Gold 2, blue 1. Record the actual response even if blank or incorrect."
+s02-P15-10,Only men can file.,,,D,Filing orders by customer and receipts by date both show filing experience. Both applicants qualify regardless of gender.
+s02-P17-5,"Three posts each hour cover the daily total, so keep them.",,,F,"Starting capacity of 54 covers 42 and 31 but misses 14 at noon. Move one late post to noon. The 3, 4 and 2 posts total nine and cover 54, 72 and 36 visits against 42, 68 and 31."
+s02-P18-4,Only the total matters.,,,F,"For 3, 4 and 2 posts, 54 minus 42 leaves 12 places, 72 minus 68 leaves 4 and 36 minus 31 leaves 5. Nine paid hours cover every interval. Credit an accurate audit of the actual plan identifying any shortfall."
