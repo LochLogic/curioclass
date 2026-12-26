@@ -13,4 +13,4 @@ Invented for practice. Each table made eight draws.
 | --- | --- | --- | --- | --- | --- | --- |
 | Middle calves | 3 | 6 | 4 | 2 | 5 | 3 |
 
-Which safeguard would you need to check before trusting these draws? ________________________________________________________
+[[s05-P117-6]] ________________________________________________________

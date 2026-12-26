@@ -14,7 +14,11 @@ Invented for practice.
 | 1 | ________ | ________ | ________ |
 | 2 | ________ | ________ | ________ |
 
-What could make a bar more likely to be chosen? ____________
+**Day 118.** [[s05-P118-6]]
+
+**Day 119.** [[s05-P119-6]]
+
+Record your design check in your notebook.
 
 ## Sample strips to uncover after predicting
 
