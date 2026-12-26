@@ -15,9 +15,9 @@ Curio Class summary of a public domain petition.
 
 Curio Class account based on municipal history. Reference only.
 
-**7E • Connecticut, Fundamental Orders, 1639.** At gatherings to choose deputies, voters had to be admitted inhabitants who had taken a loyalty oath. Rules varied by place.
+**7E • Connecticut, Fundamental Orders, 1639.** At gatherings to choose deputies, voters had to be admitted inhabitants who had taken a loyalty oath. Rules varied by place. Women and enslaved people generally could not vote in the colonies.
 
-Curio Class summary of a public domain order.
+Curio Class summary of a public domain order and American Eras.
 
 **7C • William Blackstone, Commentaries I.1.** “without imprisonment or restraint, unless by due course of law”
 
