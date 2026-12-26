@@ -183,3 +183,128 @@ chemistry,s11,,term,extraction,progression row chem-resource-cost-benefit (HS-ES
 chemistry,s11,,term,recycling,progression row chem-resource-cost-benefit (HS-ESS3-2),planned,
 chemistry,s11,,term,reuse,progression row chem-resource-cost-benefit (HS-ESS3-2),planned,
 chemistry,s11,,term,reclamation,progression row chem-resource-cost-benefit (HS-ESS3-2),planned,
+chemistry,u01-1,,term,atom,review of science-grade-7 u01-4 day 18. Retained through regrouping.,planned,no
+chemistry,u01-1,,term,molecule,review of science-grade-7 u01-4 day 19. A separate group of atoms.,planned,no
+chemistry,u01-1,,term,conservation of atoms,review of science-grade-7 u01-4 day 20. Count every kind separately.,planned,no
+chemistry,u01-1,,term,regroup,review of science-grade-7 u01-3 day 15. Keep the same particles.,planned,no
+chemistry,u01-1,,term,chemical reaction,review of science-grade-7 u01-3 day 14. A new substance has a new property profile.,planned,no
+chemistry,u01-1,,term,property profile,review of science-grade-7 u01-2 day 7. Compare recorded properties.,planned,no
+chemistry,u01-1,,term,hydrogen and oxygen,review of science-grade-7 u01-4 day 18. Labels in the retrieval.,planned,no
+chemistry,u01-1,,term,charge,review of science-grade-8 u03-3 day 63. Same kinds repel and different kinds attract.,planned,no
+chemistry,u01-1,,term,"attract, repel",review of science-grade-8 u03-1 day 51. Pull toward each other or push apart across a gap.,planned,no
+chemistry,u01-1,,term,trait,review of science-grade-3 u03-2 day 43. Use the supplied sample definition.,planned,no
+chemistry,u01-1,,term,proportion,review of biology s07 [proportion]. planned only. Compare counts out of the same total.,planned,no
+chemistry,u01-1,,term,inference,review of science-grade-2 u02-3 [inference]. planned only. Supply a possible explanation beside what was observed.,planned,no
+chemistry,u01-1,,term,mass,review of science-grade-7 s01 [mass]. planned only. Supply the meaning for E1.,planned,no
+chemistry,u01-1,,term,contact force,review of science-grade-4 s01 [contact force]. planned only. Explain bulk resistance from outer regions.,planned,no
+chemistry,u01-1,,term,claim,review of science-grade-3 u03-3 day 52. Link to an observation.,planned,no
+chemistry,u01-1,,term,evidence,review of science-grade-3 u03-3 day 52. Use a supporting observation.,planned,no
+chemistry,u01-1,,model,particle-model,review of biology s03 [particle-model]. planned only. Supply particle diagrams before adding charge.,planned,
+chemistry,u01-1,,model,patterns,review of biology s07 [patterns]. planned only. Start with the invented sample record.,planned,
+chemistry,u01-1,,model,claim-evidence-reasoning,review of biology s08 [claim-evidence-reasoning]. planned only. Rebuild the link from observations.,planned,
+chemistry,u01-1,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",review of science-grade-7 u01-4 day 20. Count all labeled atoms.,planned,
+chemistry,u01-1,,routine,question board,"review of science-grade-7 u01-2 day 10. Group questions by structure, prediction and products.",planned,
+chemistry,u01-1,,term,element,review of biology s03 [element]. planned only. Supply proton identity on day 3.,planned,yes
+chemistry,u01-1,,term,nucleus,review of science-grade-8 s05 [nucleus]. planned only. Define the atomic center independently of any other sense.,planned,yes
+chemistry,u01-1,,term,proton,Positive nuclear particle.,planned,yes
+chemistry,u01-1,,term,neutron,Neutral nuclear particle.,planned,yes
+chemistry,u01-1,,term,electron,Negative particle outside the nucleus.,planned,yes
+chemistry,u01-1,,term,mass number,Proton and neutron total for the given atom.,planned,yes
+chemistry,u01-1,,term,atomic number,Proton count fixes table order.,planned,yes
+chemistry,u01-1,,term,periodic table,Model of repeating properties in proton order.,planned,yes
+chemistry,u01-1,,term,period,Horizontal row tied to occupied levels.,planned,yes
+chemistry,u01-1,,term,group,Vertical column of related elements.,planned,yes
+chemistry,u01-1,,term,energy level,"A ring represents a level, never a path.",planned,yes
+chemistry,u01-1,,term,valence electron,An outer electron in these main-group examples.,planned,yes
+chemistry,u01-1,,term,first ionization energy,Relative energy for first electron removal from a neutral gaseous atom.,planned,yes
+chemistry,u01-1,,term,shielding,Inner electrons reduce the nuclear pull felt by outer electrons.,planned,yes
+chemistry,u01-1,,term,reactivity,How readily a substance reacts under stated conditions.,planned,yes
+chemistry,u01-1,,term,ion,Charged particle after electron loss or gain here.,planned,yes
+chemistry,u01-1,,term,prediction,A forecast to test against a record.,planned,yes
+chemistry,u01-1,,term,observation,What the record reports.,planned,yes
+chemistry,u01-1,,notation,element symbol and formula subscript,Read atom labels and counts on day 1.,planned,
+chemistry,u01-1,,notation,mass label and particle charge signs,Day 2 distinguishes a count from a charge.,planned,
+chemistry,u01-1,,notation,raised ion charge,Day 5 gives charge size and sign.,planned,
+chemistry,u01-1,,model,periodic-table,Day 3 starts with proton order. Add outer counts and first removal on day 4.,planned,
+chemistry,u01-1,,model,charged atom with occupied levels and shielding,Revise the public drawing on day 5.,planned,
+chemistry,u01-1,,model,contact between approaching outer electron clouds,Keep nuclei apart on the page and desk inset.,planned,
+chemistry,u01-1,,routine,predict before the test,review of science-grade-3 u04-2 [predict before the test]. planned only. Commit before opening the paper fold.,planned,
+chemistry,u01-1,,material,reusable main-group table and folded charge panels,Issued on day 2.,planned,
+chemistry,u01-1,,material,large labeled paper atom counters,Reuse the class set for regrouping and charge balance.,planned,
+chemistry,u01-1,,case,"lithium, sodium and potassium in water beside unchanged neon",Anchor from the unit observation sources. No chemical work.,planned,
+chemistry,u01-1,,text,alkali and neon qualitative observation cards,No controlled rate claim.,planned,
+chemistry,u01-1,,case,two carbon dioxide molecules regrouped,Day 1 retrieval only.,planned,
+chemistry,u01-1,,case,C2H6 compared with C2H4 plus H2 and successive trait samples,Invented for practice. Day 1 retrieval.,planned,
+chemistry,u01-1,,case,sealed equal volumes of unequal mass with a deciding question,Invented for practice. E1 only.,planned,
+chemistry,u01-1,,case,water regrouping and partial charge regions,Day 2 retrieval and evidence work.,planned,
+chemistry,u01-1,,text,"positive, neutral and negative location clues",Day 2 class evidence cards.,planned,
+chemistry,u01-1,,case,neutral fluorine-19 reconstruction,E2 only.,planned,
+chemistry,u01-1,,case,boron through oxygen strip and two lithium nuclei,Day 3 order and position practice.,planned,
+chemistry,u01-1,,case,argon to potassium row break,E3 only.,planned,
+chemistry,u01-1,,case,period 2 pull and anchor outer counts,Day 4 reveal.,planned,
+chemistry,u01-1,,case,silicon and chlorine outer count and removal,E4 only.,planned,
+chemistry,u01-1,,case,sodium charge inset and two sheets in contact,Day 5 model explanation.,planned,
+chemistry,u01-1,,case,anonymous equal outer counts with unequal inner levels,Invented for practice. E5 only.,planned,
+chemistry,u01-2,,model,separate molecules and an extended crystal grid,review of science-grade-7 u01-4 day 19. Extend with electrical attraction.,planned,
+chemistry,u01-2,,model,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-7 u01-2 day 12. Day 10 gap argument.,planned,
+chemistry,u01-2,,term,crystal,review of science-grade-7 u01-4 day 19. Repeating arrangement.,planned,no
+chemistry,u01-2,,term,bond,review of biology s03 [bond]. planned only. Supply the distinct mechanisms.,planned,no
+chemistry,u01-2,,term,reactant,review of biology s03 [reactant]. planned only. Starting substance.,planned,no
+chemistry,u01-2,,term,product,review of biology s03 [product]. planned only. Substance formed.,planned,no
+chemistry,u01-2,,term,electron transfer,Electron loss and gain leave opposite ions.,planned,yes
+chemistry,u01-2,,term,ionic bond,Attraction between opposite ions.,planned,yes
+chemistry,u01-2,,term,covalent bond,Shared electrons attracted to both nuclei.,planned,yes
+chemistry,u01-2,,term,shared pair,Two electrons counted at both bonded atoms.,planned,yes
+chemistry,u01-2,,term,combustion,Burning in oxygen on the day 7 card.,planned,yes
+chemistry,u01-2,,term,product prediction,Use outer electrons to forecast a product before examining evidence.,planned,yes
+chemistry,u01-2,,term,double bond,Two shared pairs between the same atoms.,planned,yes
+chemistry,u01-2,,notation,"single, double and triple lines",One line per shared electron pair on day 7.,planned,
+chemistry,u01-2,,notation,reaction arrow and number before a formula,Day 10 reads yields and counts whole units.,planned,
+chemistry,u01-2,,model,charge balance in a repeating ionic array,Use a neutral collection to infer its simplest ratio.,planned,
+chemistry,u01-2,,model,outer dots and shared bond lines,Day 7 extends the particle model.,planned,
+chemistry,u01-2,,routine,"independent record, private cue, revision and selection","Start R on day 8. Return on day 10, revise on day 13, finalize on day 14 and select on day 15.",planned,
+chemistry,u01-2,,investigation,predict a gap before reading the discovery record,Day 9 paper model test. Qualify the evidence.,planned,
+chemistry,u01-2,,text,dry oxygen and lithium product panel,Invented for practice. Day 6.,planned,
+chemistry,u01-2,,case,lithium oxide in dry oxygen and doubled sets,Invented for practice. Day 6 ratio model.,planned,
+chemistry,u01-2,,case,X below Y and the aluminum oxide ratio,Invented for practice. E6 only.,planned,
+chemistry,u01-2,,case,lithium chloride array beside methane sharing,Day 7 structural contrast.,planned,
+chemistry,u01-2,,case,N2 and O2 shared pairs,Day 7 line and dot conversion.,planned,
+chemistry,u01-2,,case,nitrogen with hydrogen and magnesium with fluorine,E7 only.,planned,
+chemistry,u01-2,,case,lithium and sodium shielding and a chlorine molecule,"Day 8 feedback panels, separate comparisons.",planned,
+chemistry,u01-2,,case,"sulfur-32 table, bond and contact record",R reserved for day 8 independent work.,planned,
+chemistry,u01-2,,case,sulfur and selenium removal,E8 comparison only.,planned,
+chemistry,u01-2,,text,gap below aluminum and later gallium evidence,Day 9. Check the paired density evidence before printing.,planned,
+chemistry,u01-2,,case,gallium placement and a limit of prediction,Day 9 historical case.,planned,
+chemistry,u01-2,,case,Q and Z placement from hydrogen observations,Invented for practice. E9 only.,planned,
+chemistry,u01-2,,text,heated sodium and chlorine observation panel,Invented for practice. Day 10 prediction first.,planned,
+chemistry,u01-2,,case,sodium chloride ion record and conserved nuclei,Invented for practice. Day 10.,planned,
+chemistry,u01-2,,case,magnesium chloride correction of MgCl,Invented for practice. E10 only.,planned,
+chemistry,u01-2,,case,"magnesium and calcium water comparison, calcium oxide, HBr and SiH4",T1 only on day 15. Exclude from every example.,planned,
+chemistry,u01-3,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",review of science-grade-7 u03-4 day 60. Apply the counting routine to a different reacting system.,planned,
+chemistry,u01-3,,term,credible source,review of science-grade-7 u04-4 day 89. One we have good reason to trust.,planned,no
+chemistry,u01-3,,term,reliability,review of biology s09 [reliability]. planned only. Check methods and independent observations.,planned,no
+chemistry,u01-3,,term,state change,review of science-grade-7 u01-3 day 16. Day 16 readiness only.,planned,no
+chemistry,u01-3,,term,evaporation,review of science-grade-7 u01-4 day 21. Day 16 readiness only.,planned,no
+chemistry,u01-3,,routine,trace water particles through evaporation and condensation,review of science-grade-7 u01-3 day 16. Readiness uses the evaporation direction.,planned,
+chemistry,u01-3,,term,synthetic material,"review of science-grade-7 u04-4 day 88. Made by people through a chemical change, starting from natural resources.",planned,no
+chemistry,u01-3,,term,gas spectroscopy,Identify gases by light patterns in the supplied records.,planned,yes
+chemistry,u01-3,,term,detection limit,Smallest reliably distinguishable signal in these reports.,planned,yes
+chemistry,u01-3,,model,consensus periodic model,"Join the evidence link, particle model, patterns and table on day 14.",planned,
+chemistry,u01-3,,routine,compare test scope before revising an explanation,"Check conditions, methods and independent runs under consistent laws.",planned,
+chemistry,u01-3,,case,elemental carbon with excess oxygen,Invented for practice. Day 11 atom and bond record.,planned,
+chemistry,u01-3,,case,methane exhaust with an unused oxygen pair,"Invented for practice. E11 tracks the spectator and all bonds, distinct from the grade 7 incomplete draft.",planned,
+chemistry,u01-3,,case,ethene double bond against a methane expectation,Day 12 structure only.,planned,
+chemistry,u01-3,,case,propane overlay with a misplaced hydrogen pool,E12 only.,planned,
+chemistry,u01-3,,text,two gas reports at different oxygen supplies,Invented for practice. Day 13.,planned,
+chemistry,u01-3,,case,carbon dioxide in excess oxygen and carbon monoxide with restricted oxygen,Invented for practice. Day 13 revision.,planned,
+chemistry,u01-3,,case,XCl prediction and repeated XCl2 composition,Invented for practice. E13 only.,planned,
+chemistry,u01-3,,case,"U and V solid ratio, contact and revision",Invented for practice. E14 only.,planned,
+chemistry,u01-3,,case,unbranched C4H10 sharing and complete combustion,T2 only. Keep both reports sealed until day 15.,planned,
+chemistry,u01-3,,text,two fictional detector reports with a separate condensed water check,Invented for practice. T2 only.,planned,
+chemistry,u01-3,,case,boron-11 table address,Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,unlabeled group 1 strip oriented from water evidence,Invented for practice. Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,"potassium fluoride edge, HCl pair or carbon ring site",Day 16 parallel alternatives by bonding need.,planned,
+chemistry,u01-3,,case,O2 regrouped as O3 with a presence sensor,Invented for practice. Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,book and shelf supporting push,Day 16 parallel response only.,planned,
+chemistry,u01-3,,case,water particle motion and spacing through evaporation,Day 16 unit 2 readiness only.,planned,
+chemistry,u01-3,,case,factory cellulose transformed into a new fiber,Invented for practice. Day 16 unit 2 readiness only.,planned,
