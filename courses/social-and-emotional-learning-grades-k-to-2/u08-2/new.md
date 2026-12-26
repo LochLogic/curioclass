@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 8.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cover until the assigned turn. Read the prompt aloud.
+teacher_note: Keep behind the newcomer children's folders. Uncover it there at their turn. Read the prompt quietly to them alone.
 ---
 # Retry 6
 
