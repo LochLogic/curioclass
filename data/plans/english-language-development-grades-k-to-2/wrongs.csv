@@ -811,7 +811,7 @@ s10-I1a,What color is the drum?,,,A,Check the intended meaning first. Use repair
 s10-I1b,Tap alone twice.,,,B,Check the intended meaning first. Use repair B on the record.
 s10-I1c,Rice moving instead.,,,C,Check the intended meaning first. Use repair C on the record.
 s10-I1d1,Seeing itself.,,,G,Check the intended meaning first. Use repair G on the record.
-s10-I1d2,Heard result itself.,,,G,Check the intended meaning first. Use repair G on the record.
+s10-I1d2,Heard result itself or the tap alone.,,,G,Check the intended meaning first. Use repair G on the record.
 s10-I2a,Shows toy with no change in seeing.,,,B,Check the intended meaning first. Use repair B on the record.
 s10-I2b,Only lists seen results again.,,,B,Check the intended meaning first. Use repair B on the record.
 s10-I2c,Flap better because I like it.,,,D,Check the intended meaning first. Use repair D on the record.
