@@ -1,4 +1,5 @@
 title: The Secret Leader
+idea: One detective, one hidden leader, everyone in on it.
 kind: leader
 band: 6-8
 order: 3
@@ -15,9 +16,9 @@ source: Traditional circle game, changed so everyone stays in place.
 Tap a shoulder. Pat your legs. Roll your hands. Rub your chin. Snap. Nod slowly. Drum on air.
 
 ## What to do
-1. Ask for a detective. They face a wall. Point silently to a leader. Everyone else copies the leader.
+1. Ask for a detective, who faces a wall. Leaders volunteer with a thumb up on the desk. Point silently to one. "Everyone copies the leader. Do not stare at them. Watch someone who is watching."
 2. The leader starts a move. The detective turns around, walks the room and watches. The leader changes moves often. The detective gets three guesses.
-3. Tip for the class: do not stare at the leader. Watch someone who is watching.
+3. Ask the detective, "What gave it away?" Give both of them a quick round of applause.
 4. New detective, new leader. Play again.
 
 ## Seated way

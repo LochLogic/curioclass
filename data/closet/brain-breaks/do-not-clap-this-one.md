@@ -1,4 +1,5 @@
 title: Do Not Clap This One
+idea: Echo every rhythm except the secret one.
 kind: call
 band: 3-5
 order: 2

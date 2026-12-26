@@ -1,4 +1,5 @@
 title: The Silent Count
+idea: Count in silence, then one clap, all together.
 kind: call
 band: 9-12
 order: 1

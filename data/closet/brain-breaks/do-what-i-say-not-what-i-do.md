@@ -1,4 +1,5 @@
 title: Do What I Say, Not What I Do
+idea: Your words say nose. Your hand says elbow.
 kind: leader
 band: 3-5
 order: 1

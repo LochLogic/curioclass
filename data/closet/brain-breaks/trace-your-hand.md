@@ -1,4 +1,5 @@
 title: Trace Your Hand
+idea: Trace each finger slowly, up one side and down the other.
 kind: stretch
 band: 3-5
 order: 1

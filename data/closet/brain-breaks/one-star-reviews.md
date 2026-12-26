@@ -1,4 +1,5 @@
 title: One-Star Reviews
+idea: One-sentence reviews of the ceiling tile, the stapler and Monday.
 kind: jokes
 band: 9-12
 order: 3
@@ -22,7 +23,7 @@ source: Written for this card.
 1. Read a few examples in a serious voice.
 2. Say, "Pick anything in this room that belongs to the room. Name it, give it stars, explain in one sentence."
 3. Think alone, then try it on a neighbor.
-4. Hear up to seven, straight down a row or by volunteer. Keep it moving. No comments between them.
+4. Hear up to seven volunteers. Keep it moving. No comments between them.
 
 ## Seated way
 Already seated. Hold up fingers for the stars and let a partner read the review.

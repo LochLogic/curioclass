@@ -1,4 +1,5 @@
 title: Build the Beat
+idea: Each row adds a part until the room has a groove.
 kind: call
 band: 6-8
 order: 2

@@ -1,4 +1,5 @@
 title: Triple Dare
+idea: Short twisters that fall apart the third time.
 kind: twisters
 band: 3-5
 order: 1
@@ -9,7 +10,7 @@ noise: medium
 space: at desks
 goes: 8
 spanish: no: write new ones in Spanish
-source: "Toy boat" is traditional. The rest were written for this card.
+source: "Toy boat" is traditional, and the free throws and wristwatch lines are versions of familiar ones. The rest were written for this card.
 
 ## Use this: Use one each time
 - Toy boat.

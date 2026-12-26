@@ -1,4 +1,5 @@
 title: Layer, Drop, Return
+idea: A four-layer tabletop beat with a drop.
 kind: call
 band: 9-12
 order: 3

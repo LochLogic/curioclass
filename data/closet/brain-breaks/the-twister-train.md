@@ -1,4 +1,5 @@
 title: The Twister Train
+idea: Build a twister one word and one motion at a time.
 kind: twisters
 band: k-2
 order: 3

@@ -1,4 +1,5 @@
 title: Two Hands, Two Jobs
+idea: Two easy jobs that will not stay easy.
 kind: leader
 band: 9-12
 order: 1
@@ -14,7 +15,7 @@ source: Traditional coordination trick.
 ## Use this: Pick one each time
 - Right hand taps the desk. Left hand rubs a circle on it.
 - Right hand draws a square in the air. Left hand draws a circle.
-- Right hand counts 1, 2, 3. Left hand counts 1, 2.
+- Right hand taps the three corners of a triangle. Left hand taps side to side.
 - One hand gives a thumbs up while the other points. Trade, and trade again.
 
 ## What to do

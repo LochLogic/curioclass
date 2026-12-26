@@ -1,4 +1,5 @@
 title: Eight, Four, Two, One
+idea: Trade claps that shrink down to one.
 kind: call
 band: 6-8
 order: 1
@@ -23,4 +24,4 @@ You clap **8**, they clap **8**. You clap **4**, they clap **4**. **2** and **2*
 Already seated. Knock on the desk or tap two fingers in your palm.
 
 ## Landing line
-"That last clap was the start bell. Go."
+"Hands flat. That last clap was the start bell."

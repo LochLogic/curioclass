@@ -1,4 +1,5 @@
 title: One Move Behind
+idea: Copy the move before this one.
 kind: leader
 band: 6-8
 order: 2

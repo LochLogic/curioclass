@@ -1,4 +1,5 @@
 title: The Statue Shop
+idea: Freeze as a lighthouse, a pebble or a teapot.
 kind: leader
 band: k-2
 order: 1

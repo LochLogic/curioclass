@@ -1,4 +1,5 @@
 title: Turtle, Bunny, Rocket
+idea: Say a twister at turtle, bunny and rocket speed.
 kind: twisters
 band: k-2
 order: 2
@@ -14,10 +15,10 @@ source: Written for this card.
 ## Use this: Use two each time
 - Two tall turtles trot.
 - Quick quails quack.
-- Mice munch mushy muffins.
+- Mice make messy mittens.
 - Little lizards like lemons.
 - Busy bees bring bread.
-- Red rocket, round rocket.
+- Round rockets race.
 
 ## What to do
 1. Everyone stands. Show the three speeds: turtle is slow, bunny is quick, rocket is super fast.

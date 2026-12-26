@@ -1,4 +1,5 @@
 title: Animals at the Door
+idea: Three knock-knock jokes, and the class moves like each animal.
 kind: jokes
 band: k-2
 order: 2
@@ -9,15 +10,15 @@ noise: medium
 space: beside desks
 goes: 2
 spanish: no: the jokes are English sound-alikes
-source: The knock-knock pattern is traditional. The jokes were written for this card.
+source: Traditional pattern and familiar kinds of puns, reworded for this card.
 
 ## Use this: Use three jokes each time
-- Whale. *Whale who?* Whale you please let me in?
-- Seal. *Seal who?* Seal you at recess!
-- Toad. *Toad who?* Toad you I was coming over!
-- Otter. *Otter who?* Otter way! I am at the back door!
-- Lion. *Lion who?* Lion down on your doormat. So sleepy!
-- Fish. *Fish who?* Fish you would open this door!
+- Whale. *Whale who?* || Whale you please let me in?
+- Seal. *Seal who?* || Seal you at recess!
+- Toad. *Toad who?* || Toad you I was coming over!
+- Otter. *Otter who?* || Otter way! I am at the back door!
+- Lion. *Lion who?* || Lion down on your doormat. So sleepy!
+- Fish. *Fish who?* || Fish you would open this door!
 
 ## What to do
 1. Everyone stands behind a chair. Practice "Who's there?" once.

@@ -1,4 +1,5 @@
 title: Breaking News
+idea: Read a tangled headline like an anchor who never cracks.
 kind: twisters
 band: 9-12
 order: 2
@@ -20,7 +21,7 @@ source: Written for this card.
 - The chess chief's chef chose the cheaper cheese.
 
 ## What to do
-1. Put two headlines on the board. "You are the anchor. You never break, no matter what comes out of your mouth."
+1. Have two headlines on the board before you start. "You are the anchor. You never break, no matter what comes out of your mouth."
 2. Partners each read headline one, at news speed, in a news voice.
 3. Partners each read headline two. If you trip, say "We'll have more on that later" and go on.
 4. One or two volunteers deliver theirs to the room.
@@ -29,4 +30,4 @@ source: Written for this card.
 Already seated. A partner can read while you play the co-anchor and nod.
 
 ## Landing line
-"Now back to our regular programming."
+"That's the news. Page in front of you."

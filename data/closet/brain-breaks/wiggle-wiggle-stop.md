@@ -1,4 +1,5 @@
 title: Wiggle, Wiggle, Stop
+idea: A tiny echo chant that ends in a freeze.
 kind: call
 band: k-2
 order: 1
@@ -12,8 +13,8 @@ spanish: yes: easy to rewrite in Spanish
 source: Written for this card.
 
 ## Use this: The chant (you say it, they say it back)
-- I say hey! *(hey!)*
-- I say hop! *(hop!)*
+- Hey, hey, hey! *(hey, hey, hey!)*
+- Hop, hop, hop! *(hop, hop, hop!)*
 - Wiggle, wiggle! *(wiggle, wiggle!)*
 - Now we stop. *(now we stop.)*
 

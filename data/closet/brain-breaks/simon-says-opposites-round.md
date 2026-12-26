@@ -1,4 +1,5 @@
 title: Simon Says, Opposites Round
+idea: Simon says hands up, so hands go down.
 kind: leader
 band: 3-5
 order: 2
@@ -24,4 +25,4 @@ Stand tall / crouch low. Hands up / hands down. Look left / look right. Big smil
 Use the calls for hands, arms, eyes and faces only. "Stand tall" becomes "sit tall."
 
 ## Landing line
-"Simon says stand up and be as loud as you can." Wait for them to sit, silent. "Perfect."
+"Simon says stand up. Simon says look away from me." They sit, and they look at you. "Perfect."

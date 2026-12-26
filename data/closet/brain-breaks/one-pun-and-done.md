@@ -1,4 +1,5 @@
 title: One Pun and Done
+idea: Eight quick puns, with a whispered guess before each answer.
 kind: jokes
 band: 3-5
 order: 1
@@ -12,14 +13,14 @@ spanish: no: the puns only work in English
 source: Written for this card.
 
 ## Use this: Use one each time
-- Why did the pencil go home early? It was feeling dull.
-- Why is everyone friends with the stapler? It holds things together.
-- Why do people trust a ruler? It is always straight with them.
-- Why did the volcano say sorry? It blew up over nothing.
-- Why did the glue finish the whole marathon? It stuck with it.
-- Why was the top stair so proud? It was a step ahead.
-- Why did the red paint confess? It was caught red-handed.
-- Why is it hard to follow a tornado's story? It goes in circles.
+- Why did the pencil go home early? || It was feeling dull.
+- Why is everyone friends with the stapler? || It holds things together.
+- Why did the ruler win the election? || It was made to rule.
+- Why did the volcano say sorry? || It blew up over nothing.
+- Why did the glue finish the whole marathon? || It stuck with it.
+- Why was the top stair so proud? || It was a step ahead.
+- Why did the red paint confess? || It was caught red-handed.
+- Why is it hard to follow a tornado's story? || It goes in circles.
 
 ## What to do
 1. Read the question. Say, "Think, but do not shout."

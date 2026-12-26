@@ -1,4 +1,5 @@
 title: Grow Like a Tree
+idea: From a seed to a swaying tree and back to quiet.
 kind: stretch
 band: k-2
 order: 2

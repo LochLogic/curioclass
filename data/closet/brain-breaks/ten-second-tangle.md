@@ -1,4 +1,5 @@
-title: One Breath
+title: Ten-Second Tangle
+idea: Two or three words that get harder every time you repeat them.
 kind: twisters
 band: 6-8
 order: 1

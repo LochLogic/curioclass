@@ -1,4 +1,5 @@
 title: Question Beat, Answer Beat
+idea: You play a question, and each row invents the answer.
 kind: call
 band: 6-8
 order: 3

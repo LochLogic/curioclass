@@ -1,4 +1,5 @@
 title: Worst Joke Wins
+idea: Every row writes the worst punchline it can to the same question.
 kind: jokes
 band: 6-8
 order: 3

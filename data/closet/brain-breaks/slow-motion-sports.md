@@ -1,4 +1,5 @@
 title: Slow-Motion Sports
+idea: The winning goal, replayed as slowly as you can.
 kind: stretch
 band: 3-5
 order: 3
@@ -12,7 +13,7 @@ spanish: yes
 source: Written for this card.
 
 ## Use this: Replays to call
-The winning soccer kick. A long basketball shot. A dive to catch a ball. Skating across the ice. Throwing a snowball. Crossing the finish line.
+The winning soccer kick. A long basketball shot. Reaching way up for a fly ball. Skating across the ice. Throwing a snowball. Crossing the finish line.
 
 ## What to do
 1. "This is the slow-motion replay. No sound, and as slow as you can. Stay on your own spot."

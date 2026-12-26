@@ -1,4 +1,5 @@
 title: The Puddle Song
+idea: An echo song with rain, boots and one big splash.
 kind: call
 band: k-2
 order: 2

@@ -1,4 +1,5 @@
 title: The Cat Wakes Up
+idea: A sleepy stretching story from nap to nap.
 kind: stretch
 band: k-2
 order: 3

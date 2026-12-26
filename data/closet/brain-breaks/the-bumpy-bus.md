@@ -1,4 +1,5 @@
 title: The Bumpy Bus
+idea: Lean, bump, honk and wave from your chair.
 kind: leader
 band: k-2
 order: 3
@@ -16,7 +17,7 @@ source: Written for this card.
 - **Bump!** Bounce in your seat.
 - **Red light!** Freeze.
 - **Green light!** Roll your hands.
-- **Tunnel!** Duck and whisper "ooooh."
+- **Tunnel!** Hands over your head like a roof. Whisper "ooooh."
 - **Honk!** Everyone honks once.
 - **Wave!** Wave to the cows.
 

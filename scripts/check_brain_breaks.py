@@ -1,4 +1,4 @@
-r"""Check the Brain Breaks cards (data/closet/brain-breaks/<id>.md). SAMPLE SHELF: nothing on the site reads them yet.
+r"""Check the Brain Breaks cards (data/closet/brain-breaks/<id>.md). against docs/SUPPLY-CLOSET-PLAN.md (Brain Breaks).
 
     python scripts/check_brain_breaks.py              check every card, exit 1 on any problem
     python scripts/check_brain_breaks.py --self-test  break a good card in known ways and see each one caught
@@ -7,11 +7,17 @@ A card is "key: value" header lines, a blank line, then the ## parts: "Use this:
 twisters, song or calls), "What to do" (numbered steps), "Seated way", "Landing line". `walk` is the seconds each step
 takes and then the landing line, found by walking through the card; `seconds` is their sum and has to fit `length`.
 `goes` is how many times the card is fresh ("many" when it does not run out). `spanish` starts "yes" or "no: why".
-There are 5 kinds x 4 bands, 3 cards in each box, one of each length.
+A list line
+"- setup || punchline" keeps the punchline hidden on the card's page until the teacher opens it.
+There are 5 kinds x 4 bands, 3 cards in each box, one of each length. build_site.py uses load() for
+/closet/brain-breaks/ and runs problems() and set_problems(), so a bad card stops a closet build.
 """
-import re, sys
+import html, re, sys
 from collections import Counter
+from itertools import groupby
 from pathlib import Path
+
+import markdown
 
 ROOT = Path(__file__).resolve().parent.parent
 CARDS = ROOT / 'data' / 'closet' / 'brain-breaks'
@@ -21,8 +27,9 @@ BANDS = {'k-2': 'Grades K-2', '3-5': 'Grades 3-5', '6-8': 'Grades 6-8', '9-12': 
 LENGTHS = {'quick': (25, 35), 'short': (60, 120), 'full': (175, 240)}  # seconds, steps plus landing line
 NOISE = {'quiet', 'medium', 'loud'}
 SPACE = {'at desks', 'beside desks', 'open floor'}
-HEADER = ['title', 'kind', 'band', 'order', 'length', 'seconds', 'walk', 'noise', 'space', 'goes', 'spanish', 'source']
+HEADER = ['title', 'idea', 'kind', 'band', 'order', 'length', 'seconds', 'walk', 'noise', 'space', 'goes', 'spanish', 'source']
 PARTS = ['What to do', 'Seated way', 'Landing line']
+USE = 'Use this: '
 PER_BOX = 3
 WORDS = (60, 260)  # per card, so three fit on a printed page
 
@@ -39,7 +46,46 @@ def parse(text, name):
     c['parts'] = [(m.group(1).strip(), m.group(2).strip())
                   for m in re.finditer(r'^## ([^\n]+)\n(.*?)(?=^## |\Z)', body, re.M | re.S)]
     c['steps'] = re.findall(r'^\d+\. (.*)', dict(c['parts']).get('What to do', ''), re.M)
+    found = dict(c['parts'])
+    use = c['parts'][0] if c['parts'] and c['parts'][0][0].startswith(USE) else None
+    c['url'] = f'/closet/brain-breaks/{name}/'
+    c['use'] = use and dict(head=use[0][len(USE):], screen=use_html(use[1], True), paper=use_html(use[1], False),
+                            hidden='||' in use[1])
+    c['html'] = {k: markdown.markdown(found.get(k, '')) for k in PARTS}
+    c['time'] = clock(c.get('seconds', ''))
     return c
+
+
+def inline(text):
+    return re.sub(r'^<p>|</p>$', '', markdown.markdown(html.escape(text.strip(), quote=False)))
+
+
+def use_html(text, hide):
+    """The jokes, twisters or calls as HTML. On screen a punchline sits closed in <details>; on paper it follows its setup."""
+    out = []
+    for hidden, lines in groupby(text.splitlines(), lambda line: '||' in line):
+        if not hidden:
+            # A list and the plain line beside it need a blank line between them, or markdown runs them together.
+            runs = ['\n'.join(re.sub(r'^(?![-|]|$)(.*)', r'\1  ', line) for line in run)
+                    for _, run in groupby(lines, lambda line: line.startswith('- '))]
+            out.append(markdown.markdown('\n\n'.join(runs), extensions=['tables', 'sane_lists']))
+            continue
+        pairs = [[inline(p) for p in re.sub(r'^- ', '', line).split('||')] for line in lines]
+        if hide:
+            out += [f'<details class="brk-joke"><summary>{a}</summary><p>{b}</p></details>' for a, b in pairs]
+        else:
+            out.append('<ul>' + ''.join(f'<li>{a} <b>{b}</b></li>' for a, b in pairs) + '</ul>')
+    return '\n'.join(out)
+
+
+def clock(seconds):
+    """'30 seconds', '1\u00bd minutes': the time on a card, to the nearest half minute."""
+    if not seconds.isdigit():
+        return ''
+    halves = max(1, round(int(seconds) / 30))
+    if halves == 1:
+        return '30 seconds'
+    return f"{halves // 2}{'\u00bd' if halves % 2 else ''} minute{'' if halves == 2 else 's'}"
 
 
 def load():
@@ -62,7 +108,7 @@ def problems(c):
     if not re.match(r'yes\b|no: \S', c.get('spanish', 'yes')):
         say('spanish must start "yes" or "no: why"')
     found = [name for name, _ in c['parts']]
-    if found and found[0].startswith('Use this: '):
+    if found and found[0].startswith(USE):
         found = found[1:]
     if found != PARTS or not all(text for _, text in c['parts']):
         say(f'parts {found}')
@@ -76,6 +122,11 @@ def problems(c):
     lo, hi = LENGTHS.get(c.get('length'), (0, 9999))
     if not lo <= sum(walk) <= hi:
         say(f"{sum(walk)} seconds is not {c.get('length')} ({lo} to {hi})")
+    for line in c['body'].splitlines():
+        if '||' in line and not re.fullmatch(r'- [^|]*\S \|\| \S[^|]*', line):
+            say(f'hidden punchline line {line!r}')
+    if len(c.get('idea', '').split()) > 20:
+        say('idea over 20 words')
     words = len(re.findall(r"[A-Za-z0-9']+", c['body']))
     if not WORDS[0] <= words <= WORDS[1]:
         say(f'{words} words, want {WORDS[0]} to {WORDS[1]}')
@@ -105,7 +156,7 @@ def set_problems(cards):
 
 
 def self_test():
-    good = ('title: Test\nkind: jokes\nband: k-2\norder: 1\nlength: quick\nseconds: 30\nwalk: 10 10 5 5\n'
+    good = ('title: Test\nidea: A test.\nkind: jokes\nband: k-2\norder: 1\nlength: quick\nseconds: 30\nwalk: 10 10 5 5\n'
             'noise: quiet\nspace: at desks\ngoes: many\nspanish: yes\nsource: Written for this card.\n\n'
             '## What to do\n1. One.\n2. Two.\n3. Three ' + 'word ' * 60 + '\n\n## Seated way\nSit.\n\n'
             '## Landing line\n"Eyes here."\n')
@@ -117,10 +168,16 @@ def self_test():
             ('## Seated way\nSit.\n\n', '', 'parts'), ('Sit.', 'Sit \u2014 now.', 'dash'),
             ('Sit.', 'Curio says sit.', 'alone'), ('Sit.', 'Close your eyes.', 'closed eyes'),
             ('spanish: yes', 'spanish: no', 'spanish must'), ('goes: many', 'goes: lots', "goes 'lots'"),
+            ('Sit.', '- One || two || three', 'hidden punchline'), ('idea: A test.\n', '', 'no idea'),
             ('word ' * 60, 'word ', 'words, want')]:
         assert old in good, old
         found = problems(parse(good.replace(old, new), 'bad'))
         assert any(want in p for p in found), (want, found)
+    assert '<summary>Why?</summary><p>Because.</p>' in use_html('- Why? || Because.', True)
+    assert '<li>Why? <b>Because.</b></li>' in use_html('- Why? || Because.', False)
+    assert use_html('Sing.\n- One\n- Two\nAgain.', True).count('<li>') == 2, 'a list beside plain lines'
+    assert use_html('- One\nAgain.', True).endswith('<p>Again.  </p>')
+    assert [clock(s) for s in ('30', '60', '88', '210')] == ['30 seconds', '1 minute', '1\u00bd minutes', '3\u00bd minutes']
     full = {}
     for kind in KINDS:
         for band in BANDS:

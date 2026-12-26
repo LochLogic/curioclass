@@ -1,4 +1,5 @@
 title: One Quiet Minute
+idea: A minute with nothing to do and nothing to turn in.
 kind: stretch
 band: 9-12
 order: 2

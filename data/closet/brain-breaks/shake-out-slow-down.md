@@ -1,4 +1,5 @@
 title: Shake Out, Slow Down
+idea: Shake fast by the count, then rewind in slow motion.
 kind: stretch
 band: 3-5
 order: 2

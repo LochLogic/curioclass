@@ -1,4 +1,5 @@
 title: Mirror
+idea: Slow partner mirroring, then nobody leads.
 kind: leader
 band: 9-12
 order: 3

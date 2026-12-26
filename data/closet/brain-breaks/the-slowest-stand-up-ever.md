@@ -1,4 +1,5 @@
 title: The Slowest Stand-Up Ever
+idea: Take one whole minute to stand up.
 kind: stretch
 band: 6-8
 order: 3

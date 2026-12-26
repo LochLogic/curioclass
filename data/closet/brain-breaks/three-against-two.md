@@ -1,4 +1,5 @@
 title: Three Against Two
+idea: A rhythm that says how hard it is.
 kind: call
 band: 9-12
 order: 2

@@ -1,4 +1,5 @@
 title: Down the Row
+idea: A twister travels to the back of the row and home again.
 kind: twisters
 band: 6-8
 order: 2
@@ -20,8 +21,8 @@ source: Written for this card.
 
 ## What to do
 1. Teach the twister. Everyone says it twice together.
-2. The first person in every row says it once, then the next, all the way back. Rows go at the same time. If you trip, beep like a truck backing up and pass it on.
-3. Send it back to the front, faster. Say "pass" and it moves right along.
+2. The first person in every row says it once, then the next, all the way back. Not today? Say "pass" and it moves right along. Rows go at the same time. If you trip, beep like a truck backing up and pass it on.
+3. Send it back to the front, faster.
 4. The whole class says it once in perfect time.
 
 ## Seated way

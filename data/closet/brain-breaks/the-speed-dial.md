@@ -1,4 +1,5 @@
 title: The Speed Dial
+idea: Your arm is the dial, and the class keeps up.
 kind: twisters
 band: 3-5
 order: 2
@@ -9,7 +10,7 @@ noise: loud
 space: at desks
 goes: 5
 spanish: no: write new ones in Spanish
-source: Written for this card.
+source: The geese line is adapted from a traditional twister. The rest were written for this card.
 
 ## Use this: Use one each time
 - Sheriff Sherry shares sharp cheddar.

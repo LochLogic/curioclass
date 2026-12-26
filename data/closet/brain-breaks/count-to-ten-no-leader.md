@@ -1,4 +1,5 @@
 title: Count to Ten, No Leader
+idea: The room counts to ten with no plan and no signals.
 kind: leader
 band: 9-12
 order: 2

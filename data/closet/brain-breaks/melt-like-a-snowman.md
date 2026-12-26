@@ -1,4 +1,5 @@
 title: Melt Like a Snowman
+idea: Stand tall and frozen, then melt into a puddle.
 kind: stretch
 band: k-2
 order: 1

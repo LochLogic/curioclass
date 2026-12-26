@@ -1,4 +1,5 @@
 title: Clap It Back
+idea: You clap four beats, they clap them back.
 kind: call
 band: 3-5
 order: 1
@@ -12,7 +13,7 @@ spanish: yes: swap in Spanish words that fit each beat
 source: Written for this card.
 
 ## Use this: Pick two each time. A slash splits the four beats.
-- Big / bus / rolling / by. *(clap, clap, clap-clap, clap)*
+- Big / yellow / bus / stop. *(clap, clap-clap, clap, clap)*
 - Little / spider / climb / climb. *(clap-clap, clap-clap, clap, clap)*
 - Go / turtle / go / *rest*. *(clap, clap-clap, clap, silence)*
 - Penguins / slide / down the / hill. *(clap-clap, clap, clap-clap, clap)*

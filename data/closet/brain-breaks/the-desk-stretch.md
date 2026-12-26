@@ -1,4 +1,5 @@
 title: The Desk Stretch
+idea: Six easy stretches without leaving the chair.
 kind: stretch
 band: 6-8
 order: 2

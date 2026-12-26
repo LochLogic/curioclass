@@ -1,4 +1,5 @@
 title: All Hands on Deck
+idea: A ship, a captain and seven orders.
 kind: leader
 band: 3-5
 order: 3

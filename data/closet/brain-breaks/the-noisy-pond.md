@@ -1,4 +1,5 @@
 title: The Noisy Pond
+idea: An echo song that adds an animal each time, then goes to sleep.
 kind: call
 band: k-2
 order: 3

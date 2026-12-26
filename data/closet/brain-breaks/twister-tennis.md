@@ -1,4 +1,5 @@
 title: Twister Tennis
+idea: Two classic twisters, hit back and forth across the room.
 kind: twisters
 band: 3-5
 order: 3
@@ -16,7 +17,7 @@ source: Both traditional: "Peter Piper" was in print by 1813, and the woodchuck 
 - Peter Piper / picked a peck / of pickled peppers. / A peck of pickled peppers / Peter Piper picked. / If Peter Piper picked / a peck of pickled peppers, / where's the peck of pickled peppers / Peter Piper picked?
 
 ## What to do
-1. Split the room down the middle. Read the twister a piece at a time and have everyone repeat it.
+1. Have the twister on the board, with a slash between pieces. Split the room down the middle. Read the twister a piece at a time and have everyone repeat it.
 2. Play one slow game. Left side says a piece, right side says the next. Point to the side that is up.
 3. Switch who starts. Go a little faster.
 4. Go as fast as you can point. If it falls apart, everyone says "Net!" and starts over.

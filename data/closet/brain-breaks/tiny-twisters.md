@@ -1,4 +1,5 @@
 title: Tiny Twisters
+idea: Three and four word twisters for small mouths.
 kind: twisters
 band: k-2
 order: 1
@@ -14,7 +15,7 @@ source: Written for this card.
 ## Use this: Use one each time
 - Toads toss toast.
 - Three free trees.
-- Snails sniff snow.
+- Snails snack slowly.
 - Pink pigs blink.
 - Green frogs grin.
 - Blue bugs blow bubbles.

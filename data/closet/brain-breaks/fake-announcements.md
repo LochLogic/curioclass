@@ -1,4 +1,5 @@
 title: Fake Announcements
+idea: School announcements that make no sense. The class answers "Noted."
 kind: jokes
 band: 9-12
 order: 2
@@ -9,7 +10,7 @@ noise: quiet
 space: at desks
 goes: 2
 spanish: yes: all but "It is your move" and "lost and found" carry over as written
-source: Written for this card.
+source: The Time Travel Club and Procrastination Club lines are versions of familiar jokes. The rest were written for this card.
 
 ## Use this: Use four each time
 - The lost and found is missing. If found, please return it to the lost and found.

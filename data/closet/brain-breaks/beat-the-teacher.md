@@ -1,4 +1,5 @@
 title: Beat the Teacher
+idea: Rock, paper, scissors, the whole class against you.
 kind: leader
 band: 6-8
 order: 1

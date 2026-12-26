@@ -1,4 +1,5 @@
 title: Far, Near, Far
+idea: Look at something far, something near, then far again.
 kind: stretch
 band: 6-8
 order: 1

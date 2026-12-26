@@ -1,4 +1,5 @@
 title: Warm Up Like an Actor
+idea: Stage warm-ups to loosen up before anyone has to talk.
 kind: twisters
 band: 9-12
 order: 1
@@ -13,7 +14,7 @@ source: The first two are traditional stage warm-ups. The rest were written for 
 
 ## Use this: Use one each time
 - Red leather, yellow leather.
-- The lips, the teeth, the tip of the tongue.
+- Eleven benevolent elephants.
 - Irregular regalia.
 - Authentic synthetic aesthetics.
 - Literally literary.

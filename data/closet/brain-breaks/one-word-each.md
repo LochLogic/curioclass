@@ -1,4 +1,5 @@
 title: One Word Each
+idea: One long twister, one word per person, one steady beat.
 kind: twisters
 band: 6-8
 order: 3
@@ -12,7 +13,7 @@ spanish: no: write new ones in Spanish
 source: Written for this card.
 
 ## Use this: Use one each time
-- Bold Blake bought black boots, then broke both brown buckles by breakfast.
+- Bold Blake bought big blue boots, then broke both brass buckles by breakfast.
 - Seven swift swans swam smoothly south, singing several sweet summer songs.
 - Crafty Chris keeps crates of crayons, crickets and cracked keyboards.
 

@@ -1,4 +1,5 @@
 title: Simon Says, Everybody Stays
+idea: The classic, with nobody ever out.
 kind: leader
 band: k-2
 order: 2
