@@ -128,3 +128,59 @@ The [compass article](https://www.lancaster.ac.uk/jais/volume/docs/vol1/1_081-13
 ### Browser check
 
 - u06-3.md:30,151, E84. The [Cairo register table](https://knowledge.uchicago.edu/record/1186/files/MSR_XIX_2016_Borsch_Sabraa.pdf) was inaccessible in this read. The [alternate study](https://www.cambridge.org/core/books/abs/pandemic-disease-in-the-medieval-world/plague-depopulation-and-irrigation-decay-in-medieval-egypt/27D2F4DF4198D454A8202A28E987C1B5) did not substantiate 196 all-cause registrations on day 47 in 1419. Retain the section’s verification hold before typesetting. This is an access limit, not evidence of a wrong count.
+
+## Fixes applied (2026-12-25)
+
+- 1 applied. Defined a separate attributed S5 wage-law summary for A6 within its print allowance. Maps remain separate.
+- 2 applied. Reconciled E96 and A2. Require textile export evidence and distinguish later shipbuilding from unverified early ship and firearm sales.
+- 3 applied. Day 87 now checks six early evidence choices in 15 minutes for 30 writers. Protect five minutes to read feedback.
+- 4 applied. Replaced the sample with cited westbound sheep and eastbound tomato rows, conditional impacts, dated crossing data and a limit.
+- 5 applied. Restored E117 as a dated map with actors, estimates and source limits. The invented percentage is retrieval only.
+- 6 applied. E68 now requires a separate dated transmission hypothesis with gaps. Reduced practice to one site and a scale comparison.
+- 7 applied. E83 now maps a regional mortality estimate and a missing comparison alongside the route and trade inference.
+- 8 applied. E79 tests an outcome and an answered objection using invented toll and displacement evidence.
+- 9 applied. E65 contrasts institutional development at four centers over time with copying.
+- 10 applied. E67 requires four qualified mechanisms linked to uses and a chronology correction.
+- 11 applied. Separated the French grazing conflict from the limited-fiber ticket. English practice uses maintenance.
+- 12 applied. Day 82 uses separate source pairs for single dimensions before the full transfer.
+- 13 applied. E76 uses a blank dated comparison map. Collect the motive link separately.
+- 14 applied. One ten-minute case on each of 65 and 66 records readiness and the previous exit separately.
+- 15 applied. Days 64, 65 and 67 now protect thirteen minutes alone after guidance.
+- 16 applied. Moved the field model and source comparison on 69 and protected thirteen minutes alone on 69 and 70.
+- 17 applied. Days 75 to 78 use shorter exchanges and independent follow-up.
+- 18 applied. Days 81 and 82 protect thirteen individual minutes including an agency search on 81.
+- 19 applied. Days 83 to 85 use written or brief paired checks after thirteen minutes alone.
+- 20 applied. Moved guidance on 94 to 97 to protected pair time.
+- 21 applied. Day 98 moves the profit test into the extended individual block.
+- 22 applied. Day 99 gains three solo minutes. All read Dürer and write before the significance model on 100.
+- 23 applied. Moved guidance to the exchange period on 102, 103, 104 and 106.
+- 24 applied. Days 110 to 112 now protect all solo minutes and use pairs for guidance.
+- 25 applied. Days 113 to 116 reserve pair time for repair, including E112 if R3 takes the opening.
+- 26 applied. Days 117 to 121 reserve pair time for small groups or the second need, including a separate E116 slot.
+- 27 applied. Anchored preface in grade 5 days 7 and 8. Rosen is new here.
+- 28 applied. Day 102 uses grade 6 day 92 and day 16. Day 19 supports beliefs only.
+- 29 applied. Day 113 uses day 8’s keyed routes and scale with a fresh island key.
+- 30 partly. Original credited summaries govern this run. The brief conflicts with scope lines 106, 117, 128 and 139 and inherited chapter notes. Lead must reconcile them.
+- 31 applied. Replaced the export label with the forced movement of people from Ethiopia to Yemen.
+- 32 applied. Replaced the hiring question at both administrations and in s08 with a bounded payment and movement inference.
+- 33 applied. Added attributed Kongo actors, Portuguese traders and the distinction between participation and opposition to unauthorized seizures.
+- 34 applied. Protected written exchange and return on 107, even on the short path.
+- 35 applied. Kept both day 72 timeline entries when optional discussion drops.
+- 36 applied. Assigned A4 prose to the teacher and separated the two-minute recall check.
+- 37 applied. Recast the five tickets as bounded explanations with evidence requirements retained.
+- 38 applied. Changed the booklet to linked responses, the retry to a marked correction and both Roman cases to status inferences.
+- 39 applied. Recast the daily checks as annotated or bounded responses. Separated the motive strip and kept the earlier evidence requirements.
+- 40 applied. Recast E87, all seven assessment prompts and the retry around single products.
+- 41 applied. E96 is a production annotation. The dated community identity check precedes it.
+- 42 applied. Recast the maps and comparisons. Separated rivalry, northern work and naming checks.
+- 43 applied. Split the figure record and recast the chronology, tickets, booklet and revision as connected judgments.
+- 44 applied. Recast the chronology, expedition, crop and silver tasks. Collect the mission inference before E114.
+- 45 applied. Changed hiring, interpretation, memoir, law, resistance, spatial and revision prompts to bounded responses.
+- 46 applied. Combined E68’s two local uses with the dated map annotations.
+- 47 applied. Drafted an 81-word A1 panel including source credits, evidence and directions within 95 words.
+- 48 applied. Moved E121 guidance to Partners and protected the scored revision from E122 guidance.
+- 49 applied. Matched cloth evidence to the day 71 repair and added a private timing question on day 72.
+- 50 applied. Repaired attribution and proposal versus completion before the next comparison. All read Dürer.
+- 51 applied. Added the field-user, consent, mine, land and missing-beneficiary decisions to receiving cards.
+- 52 applied. Removed the five-name bank. Recall each maker independently.
+- 53 applied. E122 now corrects a misplaced gain using the fresh dye sketch and note.
