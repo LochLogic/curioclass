@@ -21,4 +21,4 @@ If partners agree too quickly, have one paraphrase the other’s idea and point 
 
 ## Content notes
 
-Keep the discussion on the fictional family. Leave personal finances and illness private. At home an adult can take the other role. Give private feedback on phrasing without comparing rates.
+Keep the discussion on the fictional family. The section 1.1 opener has a plain answer about Tribal fishing. Leave personal finances and illness private. At home an adult can take the other role. Give private feedback on phrasing without comparing rates.
