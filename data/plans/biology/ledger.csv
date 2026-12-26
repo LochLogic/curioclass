@@ -395,7 +395,7 @@ biology,u02-2,,case,light sensor and moving flap,Day 20 retrieval only.,planned,
 biology,u02-2,,case,surface reinforcement and signal profiles during limb regrowth,Day 20 constructed axolotl comparison.,planned,
 biology,u02-2,,case,"Birch record, sticky coat and pressure sensing","E20 only, invented for practice.",planned,
 biology,u02-2,,case,reinforcing layer in a hollow organ,Day 21 retrieval only.,planned,
-biology,u02-2,,case,seedling stem repair and loss of fit,"Day 21 unscored drafts only, return on day 22 and revise on day 23.",planned,
+biology,u02-2,,case,seedling stem repair and retained fit,"Day 21 unscored drafts only, return on day 22 and revise on day 23.",planned,
 biology,u02-2,,case,intact tissue with equal gains and losses,"E21 only, invented for practice.",planned,
 biology,u02-3,,routine,"headings, graphic and evidence in explanatory writing","review of biology u01-3, planned only. Model again on day 22.",planned,
 biology,u02-3,,routine,trace a contribution from a drawing into its heading,"review of biology u01-1, planned only. Supply a pump diagram on day 23.",planned,
@@ -548,7 +548,7 @@ biology,u03-4,,case,"floating tank plant under bright, dim and dark treatments",
 biology,u03-4,,case,sediment exports to oxygenated water and carbon return to plant sugar,"Day 42 item 3 only, invented.",planned,
 biology,u03-4,,case,fungal colony and separate nitrogen and carbon labels,"Day 42 item 4 only, invented.",planned,
 biology,u03-4,,case,reserve record and growing petal,"Day 43 group and independent repair, invented.",planned,
-biology,u03-4,,case,"storage disk, moving fringe, whole seed coat and stopped clock","E43 only, four separate repair routes, invented.",planned,
+biology,u03-4,,case,"storage disk, moving fringe, whole seed coat and stopped clock","E43 only, invented. Match H, E, M and L respectively. Other strips cover gas balance, light input, concurrent respiration, heat, work without oxygen, wet gain, bulk gain, foam and fiber tracing by letter.",planned,
 biology,u04-1,,term,food web: linked feeding routes from food to eater,review of science-grade-7 u03-4 day 58,planned,no
 biology,u04-1,,term,producer: makes its own food from matter around it and energy from light,review of science-grade-7 u04-1 day 70,planned,no
 biology,u04-1,,term,consumer: obtains food by eating other organisms or their parts,review of science-grade-5 u02-3 day 28,planned,no
@@ -579,7 +579,7 @@ biology,u04-1,,model,sources of nitrogen and carbon for growing tissue,review of
 biology,u04-1,,term,biomass,"day 47, living material in the specified area",planned,yes
 biology,u04-1,,term,standing stock,"day 47, amount present at a given time",planned,yes
 biology,u04-1,,term,production,"day 47, new material made or energy stored in it over an interval",planned,yes
-biology,u04-1,,term,detritus,"day 47, dead material and waste",planned,yes
+biology,u04-1,,term,detritus,review of science-grade-7 u04-5 day 91. Day 47 applies dead material and waste to river energy.,planned,yes
 biology,u04-1,,term,net production,"day 48, production left after the producer’s own respiration",planned,yes
 biology,u04-1,,term,trophic level,"day 48, feeding position",planned,yes
 biology,u04-1,,term,herbivore,"day 48, an animal eating plant material",planned,yes
@@ -603,7 +603,7 @@ biology,u04-1,,model,"three destinations for production, with chemical energy st
 biology,u04-1,,case,meadow grazer budget with unreported waste and measured leftovers,"day 49, exit only, invented for practice",planned,
 biology,u04-1,,case,marked nitrogen and a separate four-element inventory audit,"day 50, invented for practice",planned,
 biology,u04-1,,model,fish production claim alongside a separate four-element balance,day 50,planned,
-biology,u04-1,,case,paired seasonal fish supplies and a marked food carbon balance,"day 50, exit only, invented for practice",planned,
+biology,u04-1,,case,paired seasonal fish supplies and four-element balance,"day 50, exit only, invented for practice",planned,
 biology,u04-2,,term,carbon stock and carbon flow: stored amount against yearly rate,review of science-grade-7 u06-4 day 146,planned,no
 biology,u04-2,,term,cellular respiration and photosynthesis as carbon transfers,review of science-grade-7 u06-4 day 146,planned,no
 biology,u04-2,,model,carbon counters for air as a stock,review of science-grade-7 u06-4 day 146,planned,
@@ -659,7 +659,7 @@ biology,u04-3,,routine,"repair cards: one letter, one box with a group and one b
 biology,u04-3,,routine,private component feedback followed by an independent repair,review of biology u03-4; planned only,planned,
 biology,u04-3,,model,green shoot carbon source and separate light input,review of biology u03-1; planned only,planned,
 biology,u04-3,,case,"budget strip, fallen fruit, marked atoms, root release and green shoot","day 57, group repairs, invented for practice",planned,
-biology,u04-3,,case,hillside husks and an insect heat loop,"day 57, independent repair only, invented for practice",planned,
+biology,u04-3,,case,hillside husks and an insect heat loop,"Day 57, independent repair only, invented for practice. Use the hillside for B/G/D, marsh forecast for A/H/I and water plant loop for C/E/F.",planned,
 biology,u05-1,,term,"population: how many of one kind in one area, not body size",review of science-grade-7 u05-1 day 97,planned,no
 biology,u05-1,,model,"system model of people, land and living things: arrows from what gives or acts to what it affects, ? on untested links",review of science-grade-7 u05-1 day 98,planned,
 biology,u05-1,,model,"population counter model: six starters, two clips each to survive, one young for a pair with three clips each",review of science-grade-7 u05-3 day 109,planned,
@@ -1023,7 +1023,7 @@ biology,u07-2,,case,armor marker association and the missing lake pressure compa
 biology,u07-2,,case,J and K parental alternatives,Days 99 to 101 practice. Invented for practice.,planned,
 biology,u07-2,,case,nectar colony and tongue length,Days 99 to 101 practice. Invented for practice.,planned,
 biology,u07-2,,case,guard injury record without offspring,Days 99 to 101 practice. Invented for practice.,planned,
-biology,u07-2,,case,pod openers with the shortage removed,Days 99 to 101 practice. Invented for practice.,planned,
+biology,u07-2,,case,pod openers with fixed supply and changed access,Days 99 to 101 practice. Invented for practice.,planned,
 biology,u07-2,,case,scratch versus reproductive change,Days 99 to 101 practice. Invented for practice.,planned,
 biology,u07-2,,case,fallback plate cross,Days 99 to 101 practice. Invented for practice.,planned,
 biology,u07-2,,case,nesting cracks and head widths at equal survival,E99 to E101. Invented for practice.,planned,
@@ -1167,7 +1167,7 @@ biology,u08-1,,case,light for coral partners and different shore losses,Invented
 biology,u08-1,,case,striped adults with falling count and rising share,Invented for practice. Teaching only.,planned,
 biology,u08-1,,case,cavity nesters after forest removal,Invented for practice. Teaching only.,planned,
 biology,u08-1,,case,hunter removal by fishing,Invented for practice. Teaching only.,planned,
-biology,u08-1,,case,fertilizer runoff in a roadside meadow,Invented for practice. Teaching only.,planned,
+biology,u08-1,,case,sediment runoff in a roadside meadow,Invented for practice. Teaching only.,planned,
 biology,u08-1,,case,exposed feeding flats in drought,Invented for practice. Teaching only.,planned,
 biology,u08-1,,case,covered nests in a flood,Invented for practice. Teaching only.,planned,
 biology,u08-1,,text,physical breakdown and living contributions to soil,Day 115 original accounts. Unit field 10.,planned,
@@ -1362,9 +1362,9 @@ biology,u09-2,,case,required delivery versus average and a spring nesting visit,
 biology,u09-2,,investigation,version 1 controlled release or pollutant capture against the common failed run,Days 131 to 132. Conceal both feature outcomes. Invented for practice.,planned,
 biology,u09-2,,case,E128 screened and unscreened canals with equal fish gains,E128. Withhold for independent response. Invented for practice.,planned,
 biology,u09-2,,case,E129 boatyard materials and deliberate sinking of seaweed,E129. Withhold for independent response. Invented for practice.,planned,
-biology,u09-2,,case,"E130 predator eggs, native young and a depth-controlled intake",E130. Withhold for independent response. Invented for practice.,planned,
+biology,u09-2,,case,"E130 dredging, suspended sediment, habitat and two nesting returns",E130. Withhold for independent response. Invented for practice.,planned,
 biology,u09-2,,case,E131 bypass versus removal with interrupted supply,E131. Withhold for independent response. Invented for practice.,planned,
-biology,u09-2,,case,E132 weekly litter after two screen trials,E132. Withhold for independent response. Invented for practice.,planned,
+biology,u09-2,,case,E132 storm outlet trap litter and drainage trials,E132. Withhold for independent response. Invented for practice.,planned,
 biology,u09-3,,routine,"ask a source three questions, and join two sources in one explanation",review of science-grade-8 u02-4 day 42.,planned,
 biology,u09-3,,routine,"claim, evidence and reasoning in three lines",review of science-grade-8 u03-2 day 53.,planned,
 biology,u09-3,,term,trade-off: gaining on one criterion and losing on another,review of science-grade-8 u01-4 day 21.,planned,no
@@ -1399,7 +1399,7 @@ biology,u09-3,,case,autumn survey and a maintenance paraphrase,Day 138. Invented
 biology,u09-3,,case,E133 planted basin edges and land demand,E133. Withhold for independent response. Invented for practice.,planned,
 biology,u09-3,,case,E134 skyline and richness with tied access limits,E134. Withhold for independent response. Invented for practice.,planned,
 biology,u09-3,,case,E135 refuge diversion drying another reach,E135. Withhold for independent response. Invented for practice.,planned,
-biology,u09-3,,case,E136 withheld habitat access index,E136. Withhold for independent response. Invented for practice.,planned,
+biology,u09-3,,case,E136 withheld fisheries passages on crossing and counts,E136. Withhold for independent response. Invented for practice.,planned,
 biology,u09-3,,case,"E137 removal draft, screens and untreated reach",E137. Withhold for independent response. Invented for practice.,planned,
 biology,u09-3,,case,E138 bridge bid missing maintenance and access,E138. Withhold for independent response. Invented for practice.,planned,
 biology,u09-4,,routine,"repair cards: one letter, one box with a group and one box alone",review of science-grade-8 u02-4 day 46.,planned,
@@ -1420,7 +1420,7 @@ biology,u09-4,,case,fishing-place closure for savings,A4 short. Withhold for ind
 biology,u09-4,,case,"new lamp and visitors, restoration area and equal fish catches",Day 140. Invented for practice.,planned,
 biology,u09-4,,case,"parallel reach gains, nutrients and prey, binding cap on three costs",Day 140. Invented for practice.,planned,
 biology,u09-4,,case,"E140 mill wheel cleaning, fish claim and loose mounts",E140. Withhold for independent response. Invented for practice.,planned,
-biology,u09-4,,case,water demand for 40 then 60 households,R140. Withhold for independent response. Invented for practice.,planned,
+biology,u09-4,,case,water demand for 40 then 60 residents,R140. Withhold for independent response. Invented for practice.,planned,
 biology,u09-3,,text,Port Angeles Water Utility overview,Day 134. Source to check for the municipal drinking water and dry-season well record.,planned,
 biology,u10-1,,routine,question board: notices become questions,review of science-grade-6 u04-1 day 92,planned,
 biology,u10-1,,term,"use per person: the amount for each one, beside the number of people",review of science-grade-7 u06-4 day 144,planned,no
@@ -1433,7 +1433,7 @@ biology,u10-1,,term,"biodiversity: the variety of living things, compared here b
 biology,u10-1,,term,rate: change in a measurement each year,review of science-grade-6 u04-1 day 96,planned,no
 biology,u10-1,,term,"trend: a change in the long average of a record, told apart from year-to-year variation and from one event",review of science-grade-7 u06-1 day 131,planned,no
 biology,u10-1,,term,uncertainty: what the evidence cannot settle yet,review of science-grade-6 u05-2 day 123,planned,no
-biology,u10-1,,case,household withdrawal readiness slip,"review of biology u09-4, planned only. Day 141 supplies a garden contrast.",planned,
+biology,u10-1,,case,resident withdrawal readiness slip,"review of biology u09-4, planned only. Day 141 supplies a fresh per-resident contrast.",planned,
 biology,u10-1,,model,carry the balance after gains and losses into another interval,"review of biology u05-1, planned only. Start with a fresh colony.",planned,
 biology,u10-1,,model,an inherited difference can affect the number of surviving young,"review of biology u07-2, planned only. Provide the example again.",planned,
 biology,u10-1,,model,apply two successful features to a new monitoring problem,"review of biology u09-3, planned only. Day 141 provides both designs.",planned,
@@ -1460,7 +1460,7 @@ biology,u10-1,,notation,"equals sign, multiplication sign and relative cell addr
 biology,u10-1,,text,dated northern cod removals and survey series with uncertainty,"Days 141 and 144. Unit field 10, source to check.",planned,
 biology,u10-1,,text,"right whale record with known causes, injuries and unknowns","Days 141 and 148. Unit field 10, source to check.",planned,
 biology,u10-1,,case,northern cod decline and recovery evidence alongside right whale loss records,Day 141. Compare limits of the two records.,planned,
-biology,u10-1,,case,"garden withdrawals, declining colony and designs for harvest and injury",Day 141. Invented for practice.,planned,
+biology,u10-1,,case,"resident withdrawals, declining colony and designs for harvest and injury",Day 141. Invented for practice.,planned,
 biology,u10-1,,model,"coupled fish renewal, fleet effort, human supply and whale exposure diagram",Days 141 to 153. Preserve disputed arrows.,planned,
 biology,u10-1,,routine,"three board questions on fish recovery, whale injury and livelihoods",Day 141 onward. Update from each trial.,planned,
 biology,u10-1,,case,"park access, 50 fish step and two inlet docks with external shipments",Day 142. Invented for practice.,planned,
@@ -1506,7 +1506,7 @@ biology,u10-2,,case,patrol comparison and observer log of retrieval losses,Day 1
 biology,u10-2,,model,separate retrieval risk outside the soaking interval,Day 148. Distinguish observation from a supplied loss rule.,planned,
 biology,u10-2,,investigation,compare original and corrected survival with and without recovery of lines,Day 148. Preserve independent evidence and both versions.,planned,
 biology,u10-2,,case,E146 seal count after unmodeled rope deaths,Withhold for exit. Invented for practice.,planned,
-biology,u10-2,,case,E147 matched bay protections with delays or extra cost,Withhold for exit. Invented for practice.,planned,
+biology,u10-2,,case,E147 matched bay protections with a service floor and overlapping survival ranges,Withhold for exit. Invented for practice.,planned,
 biology,u10-2,,case,E148 gear-specific mortality from three trip totals,Withhold for exit. Invented for practice.,planned,
 biology,u10-3,,term,food web: linked feeding routes from food to eater,review of science-grade-7 u03-4 day 58,planned,no
 biology,u10-3,,term,prey: an animal hunted for food by a predator,review of science-grade-7 u05-4 day 115,planned,no
@@ -1525,7 +1525,7 @@ biology,u10-3,,term,species persistence,Day 149. Species still present at the en
 biology,u10-3,,term,compliance,Day 149. Following a rule.,planned,yes
 biology,u10-3,,term,copepods,Day 149. Diet link from the unit feeding record.,planned,no
 biology,u10-3,,text,North Atlantic right whale feeding account,"Day 149. Unit field 10, source to check.",planned,
-biology,u10-3,,case,marsh roots and shifting dock windows for 28 trips,Day 149. Invented for practice.,planned,
+biology,u10-3,,case,marsh roots and changing catch per trip on a fixed 28-trip schedule,Day 149. Invented for practice.,planned,
 biology,u10-3,,model,"separate feeding and overlap paths linking fleet effort, pay and whale survival",Day 149. No cod predation by whales.,planned,
 biology,u10-3,,investigation,test trip timing at fixed catch against overtime and whale exposure,Day 149. Trace interactions across systems.,planned,
 biology,u10-3,,routine,preserve a prediction before running each package,Days 149 to 152. Compare the result to that prediction.,planned,

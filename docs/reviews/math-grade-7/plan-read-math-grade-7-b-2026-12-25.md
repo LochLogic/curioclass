@@ -115,3 +115,46 @@ The unit plan owns the following findings. Resolve them there first, then mirror
 ## For the lower layers
 
 The course-level days are outside these sections. Confirm the day 118 return at day 120 and the day 157 slip at day 158 when those pages are written. The questioned days.csv rows reserve response or assessment time without naming those individual slips. Retain the day 120 readiness window.
+
+## Fixes applied (2026-12-25)
+
+1. **Applied.** A2 now specifies an equilateral triangle and a three-sided drawing. Both routes and the perimeter check remain.
+2. **Applied.** N2b accepts distribution or division first with matched steps and justification. Both substitution checks remain.
+3. **Applied.** E153 tests a disputed forecast from plain counts. The three stripe estimates remain 90, 120 and 150.
+4. **Applied.** Exit 111 requires constructing an addend and proving cancellation for every x before simplifying. The H contrast remains.
+5. **Applied.** E151 repairs visible selection and immediate replacement before two restored triples. Practice follows a sound procedure.
+6. **Applied.** Day 75 moves the clock model and scan into guided work. The 22 solo minutes retain 18 alone after both repairs.
+7. **Applied.** Day 127 uses the base-6 rotation as an independent second check, protecting all thirteen base-test minutes.
+8. **Applied.** Days 121, 123 and 124 split each repair into two guided and three independent minutes, leaving sixteen alone.
+9. **Applied.** Day 135 separates hidden-face and exterior checks with two guided minutes each and sixteen minutes alone.
+10. **Applied.** Day 149 marks an interval point, tests ordering with known extremes and identifies the separate practice dots.
+11. **Applied.** The R1 example explains the original sum, percent base, credit and equivalent product before comparing orders.
+12. **Applied.** P1 and P2 now include every decomposition, measurement, unit and total in their examples.
+13. **Applied.** A1 names both sets and the exclusion. The complete forecast example is labeled B2.
+14. **Applied.** Day 142 uses cumulative denominators 6 and 12 for one child and verifies the final shares total one.
+15. **Applied.** The 5, 6, 7 reference angles use unrounded values for tolerance and accept 44, 57 and 78 degrees.
+16. **Applied.** Exit 110 tests a disputed 11-packet order at a $30.25 inclusive cap with a solved graph and full count range.
+17. **Applied.** Exit 88 divides by three and ends at 0.25000… . N8 retains the separate eighths division.
+18. **Applied.** Day 130 places G in Teach. The first Share minute protects tool count, file checks and sealing.
+19. **Applied.** Day 129 rehearses local saving with assigned IDs. Six supervised overflow turns per device fit a separate 24-minute block before feedback.
+20. **Applied.** Day 139 protects fifteen independent minutes with two short guided starts and written reconstruction.
+21. **Applied.** Day 154 moves quartile modeling before release, limits guidance and keeps both halves of the judgment.
+22. **Applied.** Day 152 models and scans category scaling before the individual repair and protected prediction block.
+23. **Applied.** Day 153 requires the known-lot comparison and written category synthesis on both rotations.
+24. **Applied.** Day 143 assigns one guided priority. A second nesting need gets an independent strip and written retry.
+25. **Applied.** Day 87 scans the rate with divisor unit, 117 and the signed quotient −2.
+26. **Applied.** Day 91 records route-specific repair separately. All students verify an operation sign on the new balance.
+27. **Applied.** Exit 106 explicitly requires the written inequality, graph and explanation of counts.
+28. **Applied.** Day 74 records distinguishing and calculating signed difference and distance as production.
+29. **Applied.** Days 75, 79, 81 and 86 separate the individual check and exit into timed boxes on one slip.
+30. **Applied.** N6 separates zero division from the rate argument. N7 separates two two-minute operations on the same record.
+31. **Applied.** M2 and N2 separate the solves and checks with explicit times. Day 113 separates the sum and difference.
+32. **Applied.** Days 123, 130, 131 and 135 use supported comparisons. Additional size sketches are conditional on existence.
+33. **Applied.** Day 152 separates two records in five minutes. Day 157 links selection and frequency evidence in one stock claim.
+34. **Applied.** Sections 6.1 to 6.3 give each owned item a separate Shape note with one scoring location.
+35. **Applied.** Section 7.3 now reserves each of the six S1 and P2 views separately.
+36. **Applied.** Sections 8.1, 8.2 and 8.4 mark earlier grade 7 references planned only.
+37. **Applied.** Day 148 identifies distance between positions as the review and quartiles as the application.
+38. **Applied.** Added a teacher-only master with 86 striped and 114 plain IDs, draw grids, rehearsal and supervised completion.
+39. **Applied.** Every unit 6 and 8 section reserves unused ticket minutes under supervision with private return and answers withheld.
+40. **Applied.** Both instances in the day 111 partner direction now use canceling.
