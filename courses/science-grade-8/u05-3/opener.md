@@ -22,12 +22,14 @@ Draw from each parent separately. Replace and mix every card before another draw
 | Letter | Day and contrast | If many missed, use five minutes |
 |---|---|---|
 | C | Day 117. “The gene becomes tissue.” Instructions guide protein production. | In On your own restore the protein link on yesterday's model. |
-| F | Day 118. “One quarter orders the next four.” Random draws can repeat. | Pool the class tallies in the Warm-up. Use the next Warm-up on days 119 and 120 for a repeat miss. After X120 wait for day 122. |
-| I | Day 119. “A treated muscle passes on the edit.” The reproductive cells were unchanged. | During On your own trace the egg and sperm route. After day 119 use the day 120 Warm-up. |
-| J | Day 119. “A seal proves it.” The method may never have tested it. | During the day 120 Warm-up ask what the notice measured. Use a separate opening solo conference before the draft if another letter takes the Warm-up. |
+| F | Day 118. “One quarter orders the next four.” Random draws can repeat. | Pool the tallies in the Warm-up. For repeats use day 119’s graph review and day 120’s Warm-up to compare samples with predictions. After X120 wait for day 122. |
+| I | Day 119. “A treated muscle passes on the edit.” The reproductive cells were unchanged. | Replace Share reports with a guided comparison of all three readings. Trace muscle and reproductive paths separately. On the shorter path do this in the last five minutes of Launch. |
+| J | Day 119. “A seal proves it.” The method may never have tested it. | Use day 120’s Launch on either path. Compare the sales claim with the observation, then test an access claim against the crop proposal before releasing P3. |
 | B | Day 121 tag. “Every change hurts.” A change may leave function intact. | Day 122 compare two settings on a fresh card. |
 | D | Day 121 tag. “The wall selects.” The membrane controls exchange. | Day 122 trace the stopping point. |
 | E | Day 121 tag. “Leaves lack mitochondria.” Green cells use food too. | Day 122 restore respiration to the leaf. |
+
+For more than ten misses, show the wrong and repaired versions to everyone. Otherwise guide just that group through the same task.
 
 ## Private work
 

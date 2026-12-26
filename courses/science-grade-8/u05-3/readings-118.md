@@ -11,16 +11,16 @@ credit: ours
 
 US Food and Drug Administration
 
-Growers can select plants to cross. Scientists can also copy a gene into corn to resist insects or remove an unwanted gene.
+Growers choose plants to cross. Scientists can remove genes or copy a gene into corn for insect resistance.
 
 ## Gene therapy
 
 US National Library of Medicine
 
-A treatment can introduce a gene into cells to help fight disease.
+Adding a gene to cells can treat disease.
 
 ## Ethical issues in gene therapy
 
 US National Library of Medicine
 
-Somatic means in body cells. A change confined to those cells cannot pass to a patient’s children.
+Changes confined to somatic (body) cells cannot pass to children.
