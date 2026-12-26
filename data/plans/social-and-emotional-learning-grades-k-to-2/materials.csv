@@ -4,7 +4,7 @@ session log,1,1 2 3 4 5 6 7 8,unit 1 teacher folder,room,courses/social-and-emot
 first circle,1,1,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/readiness.md Keep covered until its turn.,no
 family note,8,8,unit 1 teacher folder,student,courses/social-and-emotional-learning-grades-k-to-2/u01-1/family.md Keep covered until its turn.,no
 helper pictures,1,1 2 3 4 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/helpers.md Keep covered until its turn.,no
-talk turn card,1,1 2 3 4 8 22 52,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
+talk turn card,1,1 2 3 4 8 22 52 82,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
 request cue,1,1 2,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/request.md Keep covered until its turn.,no
 zipper picture,2,2 3,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/zipper.md Keep covered until its turn.,no
 school stories,3,3,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/needs.md Keep covered until its turn.,no
@@ -238,7 +238,7 @@ Good choices teacher key,53,53 54 55 56 57 58 59 60 61 62 63 64,teacher file,roo
 Good choices / Buenas decisiones,64,64,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u06-1/family.md,no
 The Puzzle Table,53,53 54 55 56 57,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u06-1/puzzle.md,no
 The Crayon Spill,56,56,teacher file,student,courses/social-and-emotional-learning-grades-k-to-2/u06-1/spill.md,no
-Stop think choose,53,53 54 55 57 58 64,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u06-1/decision.md,no
+Stop think choose,53,53 54 55 57 58 64 82,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u06-1/decision.md,no
 Loose signs,53,53 54 55 56 57 58 59 60 61 62 63 64,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u06-1/bank.md,no
 My practice,55,55 58 60,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u06-1/sketch.md,no
 Which Game?,57,57 58 59,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u06-2/game.md,no
@@ -289,7 +289,7 @@ Old turns,65,65 66 68 69 70 71,teacher file,pair,courses/social-and-emotional-le
 Team cards,65,65 66 67 68 72,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u07-1/jobs.md,no
 Loose pictures,65,65 66 67 68 69 70 71 72,teacher file,student,courses/social-and-emotional-learning-grades-k-to-2/u07-1/bank.md,no
 Bridge kit,67,67,teacher file,group,courses/social-and-emotional-learning-grades-k-to-2/u07-1/kit.md,no
-Feedback and strength cards,68,68 69 72,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u07-2/feedback.md,no
+Feedback and strength cards,68,68 69 72 82,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u07-2/feedback.md,no
 Jobs and Strengths,68,68 69,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u07-2/strengths.md,no
 Team strengths,68,68 69,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u07-2/poster.md,no
 My next step,70,70 71,teacher file,student,courses/social-and-emotional-learning-grades-k-to-2/u07-2/private.md,no
@@ -321,7 +321,7 @@ team folders,65,65 66 67 68 69 70 71 72,table,student,"Privacy screen, pencils, 
 joining supplies,67,67,table,group,"Short tabs of tape, paper mats and supervised child-safe scissors or precuts.",no
 privacy screen,6,6,child folder,student,"The day's own student page, folded. Nothing extra to print.",no
 Calm together / Juntos en calma,80,80,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u08-1/family.md,no
-Character steps,73,73 74 75 76 77 78 79 80,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-1/record.md,no
+Character steps,73,73 74 75 76 77 78 79 80 81 82,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-1/record.md,no
 Calm lesson log,73,73 74 75 76 77 78 79 80,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-1/log.md,no
 Calm-down step card,73,73 74 75 76 77 78 79 80,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u08-1/calm.md,no
 The Wobbly Tower,73,73 74,teacher file,pair,courses/social-and-emotional-learning-grades-k-to-2/u08-1/tower.md,no
@@ -355,6 +355,11 @@ Retry 6,80,80,teacher file,room,courses/social-and-emotional-learning-grades-k-t
 My practice,80,80,private folder,student,courses/social-and-emotional-learning-grades-k-to-2/u08-2/self.md,no
 Calm teacher key 1,73,73 74 75,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-1/key1.md,no
 Calm teacher key 2,76,76 77 78 79 80,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-2/key2.md,no
-calm folders,73,73 74 75 76 77 78 79 80,class bin,student,"Screen, pencil, scrap paper, two paper figures and neutral covers. Day 78 add sign paper, leftovers, crayons and a class ballot box.",no
+calm folders,73,73 74 75 76 77 78 79 80 81 82,class bin,student,"Screen, pencil, scrap paper, two paper figures and neutral covers. Day 78 add sign paper, leftovers, crayons and a class ballot box.",no
 Flag reading order,79,79,teacher file,room,courses/social-and-emotional-learning-grades-k-to-2/u08-2/read79.md,no
 Glue sticks,79,79,class bin,student,Attach chosen picture words in each response box before covering it.,no
+Stage sheet,81,81 82,check folder,room,Private roster with Heard and one column per step. Discard with the saved calm column on day 82.,no
+Stage page,81,81 82,check folder,student,One pictured page in d081.md. Return under cover on day 82.,no
+Stage key,81,81,check folder,room,Teacher copy d081-key.html only.,no
+Retry pictures,82,82,check folder,room,Show one scene from d082.md. Cover the others.,no
+Retry key,82,82,check folder,room,Teacher copy d082-key.html only.,no
