@@ -12,7 +12,7 @@ Made-up catalog. Match every search word to a topic word in one entry. Singular 
 | Short name and title | Topic words | Shelf label | Entry by |
 |---|---|---|---|
 | TMT • The Magnet Tray | magnet, tray | 538 | Curio Class |
-| MR • Magnet Race | magnet, tray | FIC R | Curio Class |
+| MR • Magnet Race | magnet, tray | FIC C | Curio Class |
 
 ## Library map
 

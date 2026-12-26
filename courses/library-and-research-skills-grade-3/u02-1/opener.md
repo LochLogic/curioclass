@@ -17,7 +17,7 @@ Before class keep feedback.md in the teacher folder. Send the family note on day
 
 If a third session is lost, skip day 9. Use its password loan slip instead of the day 8 wreath slip. Return it on day 10. In the second minute of Teach, pairs clear the desk and switch control of the paper device at the shared closed catalog before taking individual copies.
 
-Choose the pond, tray or Moon folder in advance. Introduce the Moon set with “The near side faces Earth. The far side faces away.” For a tray inquiry use only the park hook. Keep inquiry pages sealed until day 10. A checked set keeps reading choices manageable and lets us inspect every page first. Use the pond pair if a folder is missing.
+Choose the pond, tray or Moon folder in advance. Introduce the Moon set with “The near side faces Earth. The far side faces away.” For a tray inquiry use only the park hook. Keep inquiry pages sealed until day 10. A checked set keeps reading choices manageable and lets us inspect every page first. If the chosen host packet is missing, use the Moon packet. If the Moon packet is unavailable, hand-copy the pond catalog, map and both passages from field 3 of the section plan, even if the printed pond folder is missing.
 
 ## Keep everyone safe
 
