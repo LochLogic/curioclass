@@ -11,3 +11,5 @@ day,idea,kind,note
 10,Why two matches can give different kinds of evidence,hidden,The same topic words can lead to a story and to a record of an observation.
 11,Why a search that finds nothing can still be accurate,hidden,"Judge the match against every topic word actually requested, including a correct empty result."
 12,Which part of a decision needs another try,hidden,Keep the original response visible beside the changed step and look for the difference.
+13,A short question can need two separate records.,hidden,Imagine covering one film and ask what a viewer could still establish.
+14,What changes when a piece of evidence goes missing,hidden,Cover one log to test what a comparison needs. Hide one result to see what the next reader loses.

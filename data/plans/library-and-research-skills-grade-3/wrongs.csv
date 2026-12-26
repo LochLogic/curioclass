@@ -132,3 +132,55 @@ s02-P12-2,Keep path twice.,,,B,Check the reasoning before assigning an error.
 s02-P12-3,Only garden path matches.,,,x,Check the reasoning before assigning an error.
 s02-P12-4,Hold on after the signal.,,,J,Check the reasoning before assigning an error.
 s02-P12-5,Garden trail found the sign. No first result.,,,C,Check the reasoning before assigning an error.
+sC-E13a,The snail moves.,,,A,Use the unit 1 meaning for this job.
+sC-E13a,Which path will be my favorite next year?,,,C,Use the unit 1 meaning for this job.
+sC-E13a,Where did it start? At what place did it begin?,,,L,Use the unit 1 meaning for this job.
+sC-E13b,Thick for the name of one body part.,,,B,Use the unit 1 meaning for this job.
+sC-E13b,Thin for a comparison requiring both separate films.,,,H,Use the unit 1 meaning for this job.
+sC-E13c,A guide with a shiny cover.,,,D,Use the unit 1 meaning for this job.
+sC-E13c,The film title alone shows every turn.,,,K,Use the unit 1 meaning for this job.
+sC-E13d,I know it,,,G,Use the unit 1 meaning for this job.
+sC-E13d,Nobody can look this up,,,F,Use the unit 1 meaning for this job.
+sC-E13e,I need to look it up,,,C,Use the unit 1 meaning for this job.
+sC-E13e,I know it,,,G,Use the unit 1 meaning for this job.
+sC-E13f,I need to look it up,,,E,Use the unit 1 meaning for this job.
+sC-E13f,Nobody can look this up,,,F,Use the unit 1 meaning for this job.
+sC-P14-1,No one can find out.,,,F,Use the unit 1 meaning for this job.
+sC-P14-2,The gate is at the park.,,,A,Use the unit 1 meaning for this job.
+sC-P14-2,Where is the gate located?,,,L,Use the unit 1 meaning for this job.
+sC-P14-3,Gate time is thick.,,,B,Use the unit 1 meaning for this job.
+sC-P14-3,The comparison is thin.,,,H,Use the unit 1 meaning for this job.
+sC-P14-4,The nicest cover.,,,D,Use the unit 1 meaning for this job.
+sC-P14-5,I know the result of the draw.,,,G,Use the unit 1 meaning for this job.
+sC-P14-6,Only the second result is recorded.,,,C,Use the unit 2 meaning for this job.
+sC-P14-7,Fiction because it starts with P.,,,E,Use the unit 2 meaning for this job.
+sC-P14-8,I keep reading.,,,F,Use the unit 2 meaning for this job.
+sC-P14-9,The gate has shade.,,,A,Use the unit 1 meaning for this job.
+sC-B14-1,What kind of clay did they use?,,,L,Use the unit 1 meaning for this job.
+sC-B14-1,The pot has a rim.,,,A,Use the unit 1 meaning for this job.
+sC-B14-1,Which pot will I like best next year?,,,C,Use the unit 1 meaning for this job.
+sC-B14-2,Thick.,,,B,Use the unit 1 meaning for this job.
+sC-B14-3,Thin.,,,H,Use the unit 1 meaning for this job.
+sC-B14-4,A guide because its cover shines.,,,D,Use the unit 1 meaning for this job.
+sC-B14-4,A diagram of the lamp shows opening time.,,,K,Use the unit 1 meaning for this job.
+sC-B14-5,Nobody can tell.,,,F,Use the unit 1 meaning for this job.
+sC-B14-5,I already know who won.,,,G,Use the unit 1 meaning for this job.
+sC-B14-6,I must look it up.,,,E,Use the unit 1 meaning for this job.
+sC-B14-6,No one can know the shape.,,,F,Use the unit 1 meaning for this job.
+sC-B14-7,A book lists what will land up.,,,C,Use the unit 1 meaning for this job.
+sC-B14-7,I already know the result.,,,G,Use the unit 1 meaning for this job.
+sC-B14-8,Small sofa again.,,,B,Use the unit 2 meaning for this job.
+sC-B14-8,Large sofa.,,,A,Use the unit 2 meaning for this job.
+sC-B14-9,Flute bag found Carry It.,,,C,Use the unit 2 meaning for this job.
+sC-B14-10,Check that catalog again.,,,D,Use the unit 2 meaning for this job.
+sC-B14-11,Right because Van starts with V.,,,E,Use the unit 2 meaning for this job.
+sC-B14-12,Study the scary words.,,,F,Use the unit 2 meaning for this job.
+sC-B14-13,Send the photo for the riddle.,,,G,Use the unit 2 meaning for this job.
+sC-B14-14,Mud because it is short.,,,H,Use the unit 2 meaning for this job.
+sC-B14-15,Write it for the helper.,,,I,Use the unit 2 meaning for this job.
+sC-B14-16,Keep using it alone.,,,J,Use the unit 2 meaning for this job.
+sC-B14-16,Slide it across the wet desk.,,,K,Use the unit 2 meaning for this job.
+sC-X14,Job 4. The shiny cover.,,,D,Use the unit 1 meaning for this job.
+sC-X14,Job 15. I would write the password on the note.,,,I,Use the unit 2 meaning. One assigned reply only.
+sC-X14,Job 16. I would keep the tablet for my own turn.,,,J,Use the unit 2 meaning. One assigned reply only.
+sC-X14,Job 16. Put it on the wet desk for the next reader.,,,K,Use the unit 2 meaning. One assigned reply only.
