@@ -992,3 +992,898 @@ math-grade-6,u05-4,,term,square meter,"review of math-grade-5 u03-5 day 39 [squa
 math-grade-6,u05-4,,term,standard algorithm,"review of math-grade-5 u05-2 day 60 [standard algorithm]. Review for the openings, independent record and response on days 93 to 95.",planned,no
 math-grade-6,u05-4,,term,sum,"review of math-grade-5 u07-1 day 91 [sum]. Review for the openings, independent record and response on days 93 to 95.",planned,no
 math-grade-6,u05-4,,term,trade,"review of math-grade-5 u07-1 day 91 [trade]. Review for the openings, independent record and response on days 93 to 95.",planned,no
+math-grade-6,u06-1,,routine,Show each answer on paper,review of math-grade-5 u07-3 [Show each answer on paper]. Use for every guided attempt. All thirty show their own records.,planned,
+math-grade-6,u06-1,,term,equation,review of math-grade-3 u07-4 [equation]. Day 96. Use equality to record the whole and its parts.,planned,no
+math-grade-6,u06-1,,term,unknown,review of math-grade-4 u03-2 [unknown]. Day 96. Identify the missing quantity before choosing a calculation.,planned,no
+math-grade-6,u06-1,,term,true,review of math-grade-1 u02-4 [true]. Day 97. Compare the two sides after replacing the letter.,planned,no
+math-grade-6,u06-1,,term,false,review of math-grade-1 u02-4 [false]. Day 97. Compare the two sides after replacing the letter.,planned,no
+math-grade-6,u06-1,,term,inequality,"review of math-grade-3 u06-3 [inequality]. Day 97. Test strict comparisons, including equal quantities.",planned,no
+math-grade-6,u06-1,,term,substitution,review of math-grade-3 u05-2 [substitution]. Day 97. Replace the letter and test the resulting statement.,planned,no
+math-grade-6,u06-1,,term,expression,review of math-grade-5 u03-1 [expression]. Day 96. Record five times a sum.,planned,no
+math-grade-6,u06-1,,term,parentheses,review of math-grade-5 u01-3 [parentheses]. Day 96. Keep the sum together before multiplying.,planned,no
+math-grade-6,u06-1,,term,evaluate,review of math-grade-5 u01-2 [evaluate]. Day 97. Find the value for each input.,planned,no
+math-grade-6,u06-1,,term,standard algorithm,review of math-grade-5 u05-2 [standard algorithm]. Day 96. Restore the flagged place or operation.,planned,no
+math-grade-6,u06-1,,term,numerator,review of math-grade-5 u03-5 [numerator]. Day 96. Count three of four equal parts.,planned,no
+math-grade-6,u06-1,,term,denominator,review of math-grade-5 u04-1 [denominator]. Day 96. Make four equal parts of twelve.,planned,no
+math-grade-6,u06-1,,term,substitute,review of math-grade-6 u01-1 [substitute]. planned only. Day 97. Put the chosen value in place of the letter.,planned,no
+math-grade-6,u06-1,,case,Lina’s clips and Noor’s sticks,review of math-grade-6 u04-1 [Lina’s clips and Noor’s sticks]. planned only. Day 96. Fresh grouping and unknown amounts. Invented for practice.,planned,
+math-grade-6,u06-1,,routine,Bracket the whole tape,review of math-grade-6 u04-2 [Bracket the whole tape]. planned only. Day 96. Span both pieces or all equal shares.,planned,
+math-grade-6,u06-1,,model,tape-diagram,review of math-grade-6 u04-3 [tape-diagram]. planned only. Days 96 and 99. Rebuild the whole to read the equation.,planned,
+math-grade-6,u06-1,,routine,Check the missing factor,review of math-grade-6 u04-3 [Check the missing factor]. planned only. Days 98 and 99. Multiply to recover the given product.,planned,
+math-grade-6,u06-1,,routine,Four repair routes,review of math-grade-6 u05-4 [Four repair routes]. planned only. Day 96. Return yesterday’s record and check only the flagged step.,planned,
+math-grade-6,u06-1,,term,quotient,review of math-grade-6 u05-4 [quotient]. planned only. Days 98 and 99. Distinguish the calculation from choosing equal operations.,planned,no
+math-grade-6,u06-1,,term,divisor,review of math-grade-6 u05-4 [divisor]. planned only. Days 98 and 99. Distinguish the calculation from choosing equal operations.,planned,no
+math-grade-6,u06-1,,term,benchmark percentage,review of math-grade-6 u03-3 [benchmark percentage]. planned only. Day 97. Use a half and a quarter.,planned,no
+math-grade-6,u06-1,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Days 96 to 99. Align places and check the magnitude.,planned,no
+math-grade-6,u06-1,,term,variable,Day 96. A letter standing for a number. On day 97 contrast an unknown with allowed inputs.,planned,yes
+math-grade-6,u06-1,,term,solve,Day 96. Find the value or values that make the equation true.,planned,yes
+math-grade-6,u06-1,,term,candidate,Day 97. A number to try in a statement.,planned,yes
+math-grade-6,u06-1,,term,solution,Day 97. An allowed number that makes the statement true.,planned,yes
+math-grade-6,u06-1,,term,set,Day 97. The collection of allowed numbers.,planned,yes
+math-grade-6,u06-1,,term,strict inequality,Day 97. A less-than or greater-than statement that excludes equality.,planned,yes
+math-grade-6,u06-1,,term,balanced,Day 98. Equal loads at the same distance from the center.,planned,yes
+math-grade-6,u06-1,,notation,A number beside a letter,Day 96. Read 6y as 6 times y.,planned,
+math-grade-6,u06-1,,notation,Braces around allowed inputs,Day 97. Test every listed number.,planned,
+math-grade-6,u06-1,,model,equation-balance,Day 98. Mark identical removals and equal partitions. Withdraw on day 99.,planned,
+math-grade-6,u06-1,,routine,Substitute and compare both sides,Day 97. Give each candidate its own line.,planned,
+math-grade-6,u06-1,,routine,Mark both operations,Days 98 and 99. Show the same change to both sides.,planned,
+math-grade-6,u06-1,,case,Two ribbons with a common total,"Day 96. Added six versus six equal pieces, each total 30 centimeters. Invented for practice.",planned,
+math-grade-6,u06-1,,case,Three grade 5 retrievals,"Day 96. Decimal sum 3.16, three quarters of twelve and five copies of a sum.",planned,
+math-grade-6,u06-1,,case,Mixed openings before equation work,"Days 96 to 99. Group sizes, benchmark, missing factor and fractional groups with the algorithm rotation.",planned,
+math-grade-6,u06-1,,case,Allowed multiples and separate trials,"Day 97. Six times three possible inputs, a strict boundary and a product with no listed solution.",planned,
+math-grade-6,u06-1,,case,Equal loads and fractional amounts,"Day 98. Subtract 2.5, partition 52 and rebuild fifths. Invented for practice.",planned,
+math-grade-6,u06-1,,case,Two missing operations,Day 98. Three eighths added or eight tenths as multiplier.,planned,
+math-grade-6,u06-1,,case,Nine equal shares and missing lines,Day 99. Compare strips with equal operations and verify the retry by multiplication.,planned,
+math-grade-6,u06-1,,case,E96 Invent a situation,Reserved. Added 4.25 gives 9.75. Draw and solve.,planned,
+math-grade-6,u06-1,,case,E97 Two signs and an expression,"Reserved. Test 0, 3 and 7 and explain the allowed set.",planned,
+math-grade-6,u06-1,,case,E98 Box on a level hanger,Reserved. Three unit weights with the box balance eleven. Invented for practice.,planned,
+math-grade-6,u06-1,,case,E99 Two original lengths,Reserved. Sevenths and 0.6 scaling. Invented for practice.,planned,
+math-grade-6,u06-1,,case,S1 Mixed candidates,Reserved for day 116. Product equality and strict upper bound.,planned,
+math-grade-6,u06-1,,case,S2 Strips of tiles,Reserved for day 116. Five tiles per strip. Invented for practice.,planned,
+math-grade-6,u06-1,,case,S3 Two lengths with equal operations,Reserved for day 116. Add 1.75 or take two fifths. Invented for practice.,planned,
+math-grade-6,u06-2,,routine,Show each answer on paper,review of math-grade-5 u07-3 [Show each answer on paper]. Use for every guided attempt. All thirty show their own records.,planned,
+math-grade-6,u06-2,,term,fraction,review of math-grade-5 u02-1 [fraction]. Day 100. Read a fraction as division.,planned,no
+math-grade-6,u06-2,,term,numerator,review of math-grade-5 u03-5 [numerator]. Day 100. Identify the amount divided.,planned,no
+math-grade-6,u06-2,,term,denominator,review of math-grade-5 u04-1 [denominator]. Day 100. Name the size of one group.,planned,no
+math-grade-6,u06-2,,term,dividend,review of math-grade-5 u05-3 [dividend]. Day 100. Keep the order when writing the division.,planned,no
+math-grade-6,u06-2,,term,divisor,review of math-grade-5 u05-3 [divisor]. Day 100. Keep the order when writing the division.,planned,no
+math-grade-6,u06-2,,term,quotient,review of math-grade-5 u07-3 [quotient]. Day 100. Interpret the result of division by a decimal.,planned,no
+math-grade-6,u06-2,,routine,Number talk with an unknown factor,review of math-grade-5 u05-3 [Number talk with an unknown factor]. Day 100. Compare group sizes at a fixed total.,planned,
+math-grade-6,u06-2,,routine,Check the missing factor,review of math-grade-6 u04-3 [Check the missing factor]. planned only. Day 100. Recover the numerator.,planned,
+math-grade-6,u06-2,,model,tape-diagram,review of math-grade-6 u04-3 [tape-diagram]. planned only. Days 100 and 102. Compare one group with the full span.,planned,
+math-grade-6,u06-2,,model,Percent tape,review of math-grade-6 u03-3 [Percent tape]. planned only. Day 102. Locate the whole print job.,planned,
+math-grade-6,u06-2,,routine,Align the whole with 100%,review of math-grade-6 u03-3 [Align the whole with 100%]. planned only. Day 102. Identify the whole before naming a part.,planned,
+math-grade-6,u06-2,,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 102. Convert to a multiplier before writing the equation.,planned,no
+math-grade-6,u06-2,,term,per hundred,review of math-grade-6 u03-3 [per hundred]. planned only. Day 102. Convert to a multiplier before writing the equation.,planned,no
+math-grade-6,u06-2,,term,100%,review of math-grade-6 u03-3 [100%]. planned only. Day 102. Convert to a multiplier before writing the equation.,planned,no
+math-grade-6,u06-2,,routine,Trace both scaling arrows,review of math-grade-6 u02-1 [Trace both scaling arrows]. planned only. Day 101. Triple each quantity.,planned,
+math-grade-6,u06-2,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Day 101. Compare 11 to 17 with 33 to 51.,planned,no
+math-grade-6,u06-2,,term,product,review of math-grade-6 u05-2 [product]. planned only. Day 101. Treat a grouped sum as one factor.,planned,no
+math-grade-6,u06-2,,term,factor,review of math-grade-6 u05-2 [factor]. planned only. Day 101. Treat a grouped sum as one factor.,planned,no
+math-grade-6,u06-2,,term,sum,review of math-grade-6 u05-1 [sum]. planned only. Day 101. Read two terms as a single sum.,planned,no
+math-grade-6,u06-2,,term,expression,review of math-grade-6 u01-1 [expression]. planned only. Day 101. Keep the entire quantity together.,planned,no
+math-grade-6,u06-2,,term,parentheses,review of math-grade-6 u01-1 [parentheses]. planned only. Day 101. Keep the entire quantity together.,planned,no
+math-grade-6,u06-2,,model,equation-balance,review of math-grade-6 u06-1 [equation-balance]. planned only. Day 103. Only student drawings on blank paper.,planned,
+math-grade-6,u06-2,,term,variable,review of math-grade-6 u06-1 [variable]. planned only. Days 100 to 103. Separate allowed inputs from solutions.,planned,no
+math-grade-6,u06-2,,term,solution,review of math-grade-6 u06-1 [solution]. planned only. Days 100 to 103. Separate allowed inputs from solutions.,planned,no
+math-grade-6,u06-2,,routine,Mark both operations,review of math-grade-6 u06-1 [Mark both operations]. planned only. Day 100. Recover the whole by equal division.,planned,
+math-grade-6,u06-2,,term,term,Day 101. A complete addend in the sum being read.,planned,yes
+math-grade-6,u06-2,,term,coefficient,Day 101. The numerical factor multiplying a variable in a term.,planned,yes
+math-grade-6,u06-2,,term,expand,Day 101. Write out contributions from copies of a group. Generalize on day 105.,planned,yes
+math-grade-6,u06-2,,notation,a over b,Day 100. Read the entire numerator divided by the nonzero denominator.,planned,
+math-grade-6,u06-2,,routine,Box a complete factor,Day 101. Mark the grouped factor before counting outer terms.,planned,
+math-grade-6,u06-2,,case,Quotient and percent openings,"Days 100 to 103. Restore a product, scale a ratio, find a quarter and count ninths.",planned,
+math-grade-6,u06-2,,case,Groups of eight tenths,Day 100. Measure 2.4 and link to the missing factor.,planned,
+math-grade-6,u06-2,,case,Partial groups in tenths,"Day 100. Seven tenths divided by three tenths, then half a group.",planned,
+math-grade-6,u06-2,,case,Two copies of a numeric sum,Day 101. Read 2(8 + 7) from the outside.,planned,
+math-grade-6,u06-2,,case,Three copies and ordered phrases,"Day 101. Count copies of k, name a starting amount and read separate quotients.",planned,
+math-grade-6,u06-2,,case,Lina’s cards and Noor’s labels,Day 102. Find a part and a rate. Invented for practice.,planned,
+math-grade-6,u06-2,,case,Poster and flyer orders,Day 102. Complete the 45 percent tape and test a proposed total. Invented for practice.,planned,
+math-grade-6,u06-2,,case,E100 Lettered quotient,Reserved. Divide 3.5 by 1.4 and justify the product relationship.,planned,
+math-grade-6,u06-2,,case,E101 Grouped product and quotient,Reserved. Write the expression from words and describe the structure.,planned,
+math-grade-6,u06-2,,case,E102 Paper roll,Reserved. Recover the full roll from 35 percent and 7.7 meters. Invented for practice.,planned,
+math-grade-6,u06-2,,case,M1 Additive statements,"Reserved for day 103. Test 0, 2 and 5. Section 6.1 owns the skill.",planned,
+math-grade-6,u06-2,,case,M2 Token packets,Reserved for day 103. Collect the expression before the equation. Invented for practice.,planned,
+math-grade-6,u06-2,,case,M3 Added and scaled lengths,Reserved for day 103. Add 2.35 or take three quarters. Invented for practice.,planned,
+math-grade-6,u06-2,,case,M4 Two ordered phrases,Reserved for day 103. Subtract from 19 and multiply a sum.,planned,
+math-grade-6,u06-2,,case,M5 Three outer terms,"Reserved for day 103. Read a grouped product, variable product and quotient.",planned,
+math-grade-6,u06-2,,case,S4 Order and grouping,Reserved for day 116. Subtract from 23 and triple a sum.,planned,
+math-grade-6,u06-2,,case,S5 Two outer terms,Reserved for day 116. Read a supplied sum and identify a coefficient after expansion.,planned,
+math-grade-6,u06-3,,routine,Show each answer on paper,review of math-grade-5 u07-3 [Show each answer on paper]. Use for every guided attempt. All thirty show their own records.,planned,
+math-grade-6,u06-3,,term,standard algorithm,review of math-grade-5 u05-2 [standard algorithm]. Day 104. Match the tens row to ten rows of the rectangle.,planned,no
+math-grade-6,u06-3,,term,partial product,review of math-grade-5 u07-2 [partial product]. Days 104 and 105. Match each partial product to its area.,planned,no
+math-grade-6,u06-3,,term,distribute,review of math-grade-5 u03-3 [distribute]. Day 105. Extend the earlier action to both terms and name the property.,planned,no
+math-grade-6,u06-3,,term,counterexample,review of math-grade-5 u10-2 [counterexample]. planned only. Day 104. Explain locally how a failed trial rules out agreement everywhere.,planned,yes
+math-grade-6,u06-3,,model,area-model,review of math-grade-6 u05-2 [area-model]. planned only. Days 104 to 107. From partial areas to common sides.,planned,
+math-grade-6,u06-3,,term,rectangle,review of math-grade-6 u05-2 [rectangle]. planned only. Day 104. Read the entire area or the areas in two pieces.,planned,no
+math-grade-6,u06-3,,term,area,review of math-grade-6 u05-2 [area]. planned only. Day 104. Read the entire area or the areas in two pieces.,planned,no
+math-grade-6,u06-3,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Day 104. Retrieve equal places within the retry.,planned,no
+math-grade-6,u06-3,,term,reciprocal,review of math-grade-6 u04-3 [reciprocal]. planned only. Day 106. Divide seven eighths by seven sixteenths.,planned,no
+math-grade-6,u06-3,,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 107. Recover a whole from a quarter.,planned,no
+math-grade-6,u06-3,,term,coefficient,review of math-grade-6 u06-2 [coefficient]. planned only. Days 105 and 106. Track which terms have the same variable.,planned,no
+math-grade-6,u06-3,,term,term,review of math-grade-6 u06-2 [term]. planned only. Days 105 and 106. Track which terms have the same variable.,planned,no
+math-grade-6,u06-3,,term,expand,review of math-grade-6 u06-2 [expand]. planned only. Days 105 and 106. Track which terms have the same variable.,planned,no
+math-grade-6,u06-3,,routine,Substitute and compare both sides,review of math-grade-6 u06-1 [Substitute and compare both sides]. planned only. Day 104. Test a claim on separate inputs.,planned,
+math-grade-6,u06-3,,term,equivalent,Day 104. Expressions that give the same number for every allowed input.,planned,yes
+math-grade-6,u06-3,,term,equivalent expressions,Day 104. Justify agreement for every allowed substitution.,planned,no
+math-grade-6,u06-3,,term,commutative,Day 104. Swap the order of addends or factors without changing the result.,planned,yes
+math-grade-6,u06-3,,term,associative,Day 104. Change grouping within a sum or a product without changing the result.,planned,yes
+math-grade-6,u06-3,,term,distributive property,Days 104 and 105. Multiply the shared side by every part and add the products.,planned,yes
+math-grade-6,u06-3,,term,like terms,"Day 105. Terms with the same variable part, or constants with constants.",planned,yes
+math-grade-6,u06-3,,term,common factor,Day 107. A factor shared by both terms.,planned,yes
+math-grade-6,u06-3,,term,factor,"Day 107. As a verb, rewrite a sum as a product.",planned,yes
+math-grade-6,u06-3,,routine,Check a claim about every input,Day 104. Look for a disagreement or justify all inputs with a property.,planned,
+math-grade-6,u06-3,,routine,Restore both subareas,Day 107. Multiply the common side by each remaining width.,planned,
+math-grade-6,u06-3,,case,Decimal trials and changed whole,Day 104. Diagnostic retries with aligned decimals.,planned,
+math-grade-6,u06-3,,case,Tens row and ordered words,Day 105. Use the tens row of 18 times 12 in a changed expression.,planned,
+math-grade-6,u06-3,,case,Sixteen rows and a changing width,Day 104. Split 23 times 16 into 230 and 138 before varying the width.,planned,
+math-grade-6,u06-3,,case,Agreement at two and disagreement at three,Day 104. Compare 3m + 12 with m + 16.,planned,
+math-grade-6,u06-3,,case,Moving a cut and joining strips,Day 105. Split 18 into 12 and 6. Collect 6t and 8t.,planned,
+math-grade-6,u06-3,,case,Two separate property records,Day 105. Complete a partition and reorder b terms around 14.,planned,
+math-grade-6,u06-3,,case,Independent expansion retries,Day 106. Compare recalled areas and repeated groups. Retry with 14(2c + 3).,planned,
+math-grade-6,u06-3,,case,Common side four,Day 107. Restore 12x and 20 from the shared height.,planned,
+math-grade-6,u06-3,,case,Two variable widths,Day 107. Rebuild 10a and 15b with side five.,planned,
+math-grade-6,u06-3,,case,Three possible common sides,"Day 107. Factor 16v + 40 using 2, 4 or 8.",planned,
+math-grade-6,u06-3,,case,E104 All values or one,Reserved. Defend distribution and reject proof from one match.,planned,
+math-grade-6,u06-3,,case,E105 Draw both regions,Reserved. Draw and explain 3(r + 11).,planned,
+math-grade-6,u06-3,,case,E106 Expand and collect,Reserved. Combine after expanding 2(4x + 9) + 3x.,planned,
+math-grade-6,u06-3,,case,E107 Shared side seven,Reserved. Factor 21r + 28 and justify.,planned,
+math-grade-6,u06-3,,case,S7 Three property directions,"Reserved for day 116. Expand, factor and combine.",planned,
+math-grade-6,u06-3,,case,S8 Two equivalence decisions,Reserved for day 116. Prove one pair and refute the other.,planned,
+math-grade-6,u06-4,,routine,Show each answer on paper,review of math-grade-5 u07-3 [Show each answer on paper]. Scan every guided result before independent work.,planned,
+math-grade-6,u06-4,,term,power of ten,review of math-grade-5 u08-1 [power of ten]. planned only. Day 108. Retrieve four tens. Show what each factor does before extending to another number.,planned,no
+math-grade-6,u06-4,,term,exponent,review of math-grade-5 u08-1 [exponent]. planned only. Day 108. Retrieve four tens. Show what each factor does before extending to another number.,planned,no
+math-grade-6,u06-4,,term,formula,review of math-grade-5 u01-2 [formula]. Day 109. Use the edge measurement in each cube formula.,planned,no
+math-grade-6,u06-4,,term,edge length,review of math-grade-5 u01-2 [edge length]. Day 109. Use the edge measurement in each cube formula.,planned,no
+math-grade-6,u06-4,,term,volume,review of math-grade-5 u01-1 [volume]. Days 109 and 110. Distinguish space inside from area on the outside.,planned,no
+math-grade-6,u06-4,,term,cubic unit,review of math-grade-5 u01-1 [cubic unit]. Days 109 and 110. Distinguish space inside from area on the outside.,planned,no
+math-grade-6,u06-4,,term,square unit,review of math-grade-5 u01-1 [square unit]. Days 109 and 110. Distinguish space inside from area on the outside.,planned,no
+math-grade-6,u06-4,,term,cube,review of math-grade-5 u01-1 [cube]. Days 109 and 110. Distinguish space inside from area on the outside.,planned,no
+math-grade-6,u06-4,,model,array,review of math-grade-5 u01-1 [array]. Day 108. Count the dots on a square face and remove the drawing on day 109.,planned,
+math-grade-6,u06-4,,term,surface area,review of math-grade-6 u01-3 [surface area]. planned only. Day 108 to 110. Match each power to a face or a solid.,planned,no
+math-grade-6,u06-4,,term,squared,review of math-grade-6 u01-3 [squared]. planned only. Day 108 to 110. Match each power to a face or a solid.,planned,no
+math-grade-6,u06-4,,term,cubed,review of math-grade-6 u01-3 [cubed]. planned only. Day 108 to 110. Match each power to a face or a solid.,planned,no
+math-grade-6,u06-4,,case,Separate square and stack,review of math-grade-6 u01-3 [Separate square and stack]. planned only. Day 108. Rebuild a square and six layers using a side of six.,planned,
+math-grade-6,u06-4,,routine,Estimate and retry a substitution,review of math-grade-6 u01-1 [Estimate and retry a substitution]. planned only. Day 110. Predict the size of a volume before computing.,planned,
+math-grade-6,u06-4,,term,substitute,review of math-grade-6 u01-1 [substitute]. planned only. Days 109 and 110. Replace the edge letter before multiplying.,planned,no
+math-grade-6,u06-4,,term,evaluate,review of math-grade-6 u01-1 [evaluate]. planned only. Days 109 and 110. Replace the edge letter before multiplying.,planned,no
+math-grade-6,u06-4,,term,estimate,review of math-grade-6 u01-1 [estimate]. planned only. Days 109 and 110. Replace the edge letter before multiplying.,planned,no
+math-grade-6,u06-4,,term,decimal,"review of math-grade-6 u05-1 [decimal]. planned only. Mixed openings, days 108 to 111.",planned,no
+math-grade-6,u06-4,,term,standard algorithm,"review of math-grade-6 u05-1 [standard algorithm]. planned only. Mixed openings, days 108 to 111.",planned,no
+math-grade-6,u06-4,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Day 108. Check 1584 divided by 24.,planned,no
+math-grade-6,u06-4,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Day 108. Triple both entries.,planned,no
+math-grade-6,u06-4,,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 109. Rename seventy-five hundredths.,planned,no
+math-grade-6,u06-4,,term,reciprocal,review of math-grade-6 u04-3 [reciprocal]. planned only. Day 110. Recover the number of tenths groups.,planned,no
+math-grade-6,u06-4,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Day 111. Find one equal share.,planned,no
+math-grade-6,u06-4,,term,factor,review of math-grade-6 u06-2 [factor]. planned only. Day 109. Distinguish the outside multiplier from the repeated base.,planned,no
+math-grade-6,u06-4,,term,coefficient,review of math-grade-6 u06-2 [coefficient]. planned only. Day 109. Distinguish the outside multiplier from the repeated base.,planned,no
+math-grade-6,u06-4,,term,expression,review of math-grade-6 u06-2 [expression]. planned only. Day 109. Distinguish the outside multiplier from the repeated base.,planned,no
+math-grade-6,u06-4,,routine,Box a complete factor,review of math-grade-6 u06-2 [Box a complete factor]. planned only. Day 109. Follow the grouping marks.,planned,
+math-grade-6,u06-4,,term,common factor,review of math-grade-6 u06-3 [common factor]. planned only. Days 108 and 111. Account for each unchanged factor or expose a change.,planned,no
+math-grade-6,u06-4,,term,equivalent expressions,review of math-grade-6 u06-3 [equivalent expressions]. planned only. Days 108 and 111. Account for each unchanged factor or expose a change.,planned,no
+math-grade-6,u06-4,,term,commutative,review of math-grade-6 u06-3 [commutative]. planned only. Days 108 and 111. Account for each unchanged factor or expose a change.,planned,no
+math-grade-6,u06-4,,term,associative,review of math-grade-6 u06-3 [associative]. planned only. Days 108 and 111. Account for each unchanged factor or expose a change.,planned,no
+math-grade-6,u06-4,,term,distributive property,review of math-grade-6 u06-3 [distributive property]. planned only. Days 108 and 111. Account for each unchanged factor or expose a change.,planned,no
+math-grade-6,u06-4,,term,counterexample,review of math-grade-6 u06-3 [counterexample]. planned only. Days 108 and 111. Account for each unchanged factor or expose a change.,planned,no
+math-grade-6,u06-4,,routine,Restore both subareas,review of math-grade-6 u06-3 [Restore both subareas]. planned only. Day 108. Return the day 107 slip.,planned,
+math-grade-6,u06-4,,routine,Check a claim about every input,review of math-grade-6 u06-3 [Check a claim about every input]. planned only. Day 111. Contrast numerical equality with a general rule.,planned,
+math-grade-6,u06-4,,term,power,Day 108. A number written with a base and exponent.,planned,yes
+math-grade-6,u06-4,,term,base,"Day 108. In a power with positive exponent, this is the factor that repeats.",planned,yes
+math-grade-6,u06-4,,term,order of operations,Day 109. Conventions for which part of a calculation to evaluate first.,planned,yes
+math-grade-6,u06-4,,notation,Nonzero base to exponent zero,Day 109. Step back through powers of six to one. Exclude zero to zero.,planned,
+math-grade-6,u06-4,,model,Nested dot collections,Day 108. Copy the whole previous group and label repeated factors. Withdraw day 109.,planned,
+math-grade-6,u06-4,,routine,Ring the repeated base,Day 109. Keep outside multipliers separate when expanding.,planned,
+math-grade-6,u06-4,,case,Four mixed openings before powers,"Days 108 to 111. Ratio scaling, benchmark percent, tenths groups and a unit rate beside algorithms.",planned,
+math-grade-6,u06-4,,case,Tenfold exchanges,Day 108. Retrieve 10^4 and 0.53 times 100.,planned,
+math-grade-6,u06-4,,case,Doubling dots and broken chain,Day 108. Recover sixteen between eight and thirty-two and a missing factor of three. Invented for practice.,planned,
+math-grade-6,u06-4,,case,Backwards from six squared,Day 109. Reach the zero exponent and compare powers with one third.,planned,
+math-grade-6,u06-4,,case,Two edges for two measures,Day 109. Volume with edge two and surface with edge three. Invented for practice.,planned,
+math-grade-6,u06-4,,case,Partial six-face calculations,Day 110. Fractional and decimal cubes with only one measure per edge. Invented for practice.,planned,
+math-grade-6,u06-4,,case,Missing quotient line,Day 110. Find the middle operation between the power and product.,planned,
+math-grade-6,u06-4,,case,An extra leading factor,"Day 111. Compare 48 with 144 and 54 with 324, then regroup factors of 128.",planned,
+math-grade-6,u06-4,,case,E108 Sevenfold dots,Reserved. Step four from a single dot. Invented for practice.,planned,
+math-grade-6,u06-4,,case,E109 Two decimal bases and an ordering,Reserved. Compare grouped and ungrouped products and order three powers.,planned,
+math-grade-6,u06-4,,case,E110 Decimal cube and operation tie,Reserved. Edge 0.6 centimeter and a separate numerical expression. Invented for practice.,planned,
+math-grade-6,u06-4,,case,E111 Sum of square powers,Reserved. Reject the claim that two copies of five squared equal five to the fourth.,planned,
+math-grade-6,u06-4,,case,S6 Fractional cube and numerical order,Reserved for day 116. Edge three halves centimeters. Invented for practice.,planned,
+math-grade-6,u06-4,,case,S9 Zero and two repeated products,Reserved for day 116. Zero exponent and fraction and decimal products.,planned,
+math-grade-6,u06-5,,routine,Show each answer on paper,review of math-grade-5 u07-3 [Show each answer on paper]. Check each row or point in view of everyone before solo work.,planned,
+math-grade-6,u06-5,,term,pattern,review of math-grade-5 u10-3 [pattern]. planned only. Day 112. Produce both lists locally and pair entries by position.,planned,no
+math-grade-6,u06-5,,term,rule,review of math-grade-5 u10-3 [rule]. planned only. Day 112. Produce both lists locally and pair entries by position.,planned,no
+math-grade-6,u06-5,,term,corresponding terms,review of math-grade-5 u10-3 [corresponding terms]. planned only. Day 112. Produce both lists locally and pair entries by position.,planned,no
+math-grade-6,u06-5,,term,relationship,review of math-grade-5 u10-3 [relationship]. planned only. Day 112. Produce both lists locally and pair entries by position.,planned,no
+math-grade-6,u06-5,,model,function-table,review of math-grade-5 u10-3 [function-table]. planned only. Day 112. Extend the two lists to chosen inputs and dependent outputs. Remove the supplied frame on day 115.,planned,
+math-grade-6,u06-5,,term,ordered pair,review of math-grade-5 u10-1 [ordered pair]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,term,x-axis,review of math-grade-5 u10-1 [x-axis]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,term,y-axis,review of math-grade-5 u10-1 [y-axis]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,term,coordinate,review of math-grade-5 u10-1 [coordinate]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,term,origin,review of math-grade-5 u10-1 [origin]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,term,first quadrant,review of math-grade-5 u10-1 [first quadrant]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,term,plot,review of math-grade-5 u10-1 [plot]. planned only. Days 112 and 113. Demonstrate across and up from zero before matching points.,planned,no
+math-grade-6,u06-5,,model,ratio-table,review of math-grade-6 u02-3 [ratio-table]. planned only. Days 112 and 113. Withdraw supplied ratio rows on day 113 and axes on day 115.,planned,
+math-grade-6,u06-5,,model,coordinate-plane,review of math-grade-6 u02-3 [coordinate-plane]. planned only. Days 112 and 113. Withdraw supplied ratio rows on day 113 and axes on day 115.,planned,
+math-grade-6,u06-5,,term,ratio table,review of math-grade-6 u02-3 [ratio table]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,term,row,review of math-grade-6 u02-3 [row]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,term,column,review of math-grade-6 u02-3 [column]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,term,table,review of math-grade-6 u02-3 [table]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,term,graph,review of math-grade-6 u02-3 [graph]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,term,point,review of math-grade-6 u02-3 [point]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,term,axis,review of math-grade-6 u02-3 [axis]. planned only. Days 112 and 113. Match units in each row to the two labeled axes.,planned,no
+math-grade-6,u06-5,,case,Two patterns from zero,review of math-grade-6 u02-3 [Two patterns from zero]. planned only. Day 112. Use increments four and twelve.,planned,
+math-grade-6,u06-5,,case,Cart readings,review of math-grade-6 u02-2 [Cart readings]. planned only. Day 113. Ten meters every two seconds. Invented for practice.,planned,
+math-grade-6,u06-5,,term,constant speed,review of math-grade-6 u02-2 [constant speed]. planned only. Day 113. Connect meters in a second to a multiplier.,planned,no
+math-grade-6,u06-5,,term,rate,review of math-grade-6 u02-2 [rate]. planned only. Day 113. Connect meters in a second to a multiplier.,planned,no
+math-grade-6,u06-5,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Day 113. Connect meters in a second to a multiplier.,planned,no
+math-grade-6,u06-5,,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 114. Retrieve one quarter of 92.,planned,no
+math-grade-6,u06-5,,term,standard algorithm,review of math-grade-6 u05-1 [standard algorithm]. planned only. Days 112 to 114. Divide and add decimals.,planned,no
+math-grade-6,u06-5,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Days 112 to 114. Divide and add decimals.,planned,no
+math-grade-6,u06-5,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Day 113. Divide 1932 by 28.,planned,no
+math-grade-6,u06-5,,term,equation,review of math-grade-6 u06-1 [equation]. planned only. Day 112. Name two quantities with units.,planned,no
+math-grade-6,u06-5,,term,variable,review of math-grade-6 u06-1 [variable]. planned only. Day 112. Name two quantities with units.,planned,no
+math-grade-6,u06-5,,term,common factor,review of math-grade-6 u06-3 [common factor]. planned only. Day 112. Distinguish adding two copies from multiplying.,planned,no
+math-grade-6,u06-5,,term,power,review of math-grade-6 u06-4 [power]. planned only. Day 112. Return the equality critique.,planned,no
+math-grade-6,u06-5,,term,independent variable,Day 112. The quantity chosen as input.,planned,yes
+math-grade-6,u06-5,,term,dependent variable,Day 112. The quantity whose value follows from the chosen input.,planned,yes
+math-grade-6,u06-5,,term,input,Day 112. A value put into a rule.,planned,yes
+math-grade-6,u06-5,,term,output,Day 112. The value the rule gives for that input.,planned,yes
+math-grade-6,u06-5,,routine,Trace a row to its point,Day 113. Follow the horizontal input scale and then the vertical output scale.,planned,
+math-grade-6,u06-5,,routine,Compare the start and one step,Day 113. Interpret the output at zero separately from the change per unit.,planned,
+math-grade-6,u06-5,,case,Three mixed relationship openings,"Days 112 to 114. Scale 13 to 17, read a cart rate and find a quarter before algorithm feedback.",planned,
+math-grade-6,u06-5,,case,Cold-cup observation,Day 112. Read a dated time and temperature pair only if the science day 19 record is available. Do not fit a rule.,planned,
+math-grade-6,u06-5,,case,Eight dollars per hour,Day 112. Fallback and equation work for zero through three hours. Invented for practice.,planned,
+math-grade-6,u06-5,,case,Three times and six more,Days 112 and 113. Contrast multiplication with a fixed addition and link to separate plots.,planned,
+math-grade-6,u06-5,,case,Two speed matches,Day 113. Sort rows for five and seven meters per second. Invented for practice.,planned,
+math-grade-6,u06-5,,case,Torn table and hidden start,Day 114. Restore the row before four and a vertical start of eleven.,planned,
+math-grade-6,u06-5,,case,Two ways to reach twelve,Day 114. Six times two and eight more than four.,planned,
+math-grade-6,u06-5,,case,E112 Steady printer,Reserved. Fifteen pages per minute with skipped inputs. Invented for practice.,planned,
+math-grade-6,u06-5,,case,E113 Robot path,Reserved. Use 2.4 meters per second across three views. Invented for practice.,planned,
+math-grade-6,u06-5,,case,E114 Two sparse displays,Reserved. Triple or add fourteen at inputs zero and three.,planned,
+math-grade-6,u06-5,,case,P1 Hourly comparison,Reserved for day 115. Two fictional tasks at 13.50 and 12 dollars per hour. Invented for practice.,planned,
+math-grade-6,u06-6,,routine,Four repair routes,review of math-grade-6 u05-4 [Four repair routes]. planned only. Day 117. Use one priority contrast and one independent retry.,planned,
+math-grade-6,u06-6,,term,standard algorithm,"review of math-grade-6 u05-1 [standard algorithm]. planned only. Days 115 to 117. Continue subtraction, multiplication and division.",planned,no
+math-grade-6,u06-6,,term,decimal,"review of math-grade-6 u05-1 [decimal]. planned only. Days 115 to 117. Continue subtraction, multiplication and division.",planned,no
+math-grade-6,u06-6,,term,unit rate,review of math-grade-6 u03-2 [unit rate]. planned only. Day 115. Interpret one hour without asking about actual income.,planned,no
+math-grade-6,u06-6,,term,percent,review of math-grade-6 u03-3 [percent]. planned only. Day 116. Find one tenth.,planned,no
+math-grade-6,u06-6,,term,reciprocal,review of math-grade-6 u04-3 [reciprocal]. planned only. Day 117. Count eighths.,planned,no
+math-grade-6,u06-6,,term,solution,review of math-grade-6 u06-1 [solution]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,term,candidate,review of math-grade-6 u06-1 [candidate]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,term,strict inequality,review of math-grade-6 u06-1 [strict inequality]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,term,variable,review of math-grade-6 u06-1 [variable]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,term,equation,review of math-grade-6 u06-1 [equation]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,term,unknown,review of math-grade-6 u06-1 [unknown]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,term,set,review of math-grade-6 u06-1 [set]. planned only. Days 116 and 117. Test each input and show changes to both sides.,planned,no
+math-grade-6,u06-6,,model,tape-diagram,review of math-grade-6 u06-1 [tape-diagram]. planned only. Day 117. Restore only for a matching repair.,planned,
+math-grade-6,u06-6,,model,equation-balance,review of math-grade-6 u06-1 [equation-balance]. planned only. Day 117. Restore only for a matching repair.,planned,
+math-grade-6,u06-6,,routine,Substitute and compare both sides,review of math-grade-6 u06-1 [Substitute and compare both sides]. planned only. Day 117. Annotate the assigned contrast.,planned,
+math-grade-6,u06-6,,routine,Mark both operations,review of math-grade-6 u06-1 [Mark both operations]. planned only. Day 117. Annotate the assigned contrast.,planned,
+math-grade-6,u06-6,,term,expression,review of math-grade-6 u06-2 [expression]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,term,term,review of math-grade-6 u06-2 [term]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,term,coefficient,review of math-grade-6 u06-2 [coefficient]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,term,sum,review of math-grade-6 u06-2 [sum]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,term,factor,review of math-grade-6 u06-2 [factor]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,term,quotient,review of math-grade-6 u06-2 [quotient]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,term,product,review of math-grade-6 u06-2 [product]. planned only. Days 116 and 117. Keep a grouped sum together.,planned,no
+math-grade-6,u06-6,,model,area-model,review of math-grade-6 u06-3 [area-model]. planned only. Day 117. Restore for a distribution repair only.,planned,
+math-grade-6,u06-6,,term,common factor,review of math-grade-6 u06-3 [common factor]. planned only. Days 116 and 117. Justify rewrites and all-value claims.,planned,no
+math-grade-6,u06-6,,term,like terms,review of math-grade-6 u06-3 [like terms]. planned only. Days 116 and 117. Justify rewrites and all-value claims.,planned,no
+math-grade-6,u06-6,,term,expand,review of math-grade-6 u06-3 [expand]. planned only. Days 116 and 117. Justify rewrites and all-value claims.,planned,no
+math-grade-6,u06-6,,term,equivalent,review of math-grade-6 u06-3 [equivalent]. planned only. Days 116 and 117. Justify rewrites and all-value claims.,planned,no
+math-grade-6,u06-6,,term,distributive property,review of math-grade-6 u06-3 [distributive property]. planned only. Days 116 and 117. Justify rewrites and all-value claims.,planned,no
+math-grade-6,u06-6,,term,base,review of math-grade-6 u06-4 [base]. planned only. Days 116 and 117. Check exponent scope and evaluation order.,planned,no
+math-grade-6,u06-6,,term,order of operations,review of math-grade-6 u06-4 [order of operations]. planned only. Days 116 and 117. Check exponent scope and evaluation order.,planned,no
+math-grade-6,u06-6,,term,power,review of math-grade-6 u06-4 [power]. planned only. Days 116 and 117. Check exponent scope and evaluation order.,planned,no
+math-grade-6,u06-6,,term,dependent variable,review of math-grade-6 u06-5 [dependent variable]. planned only. Days 115 and 117. Require consistent quantities and units.,planned,no
+math-grade-6,u06-6,,term,independent variable,review of math-grade-6 u06-5 [independent variable]. planned only. Days 115 and 117. Require consistent quantities and units.,planned,no
+math-grade-6,u06-6,,term,input,review of math-grade-6 u06-5 [input]. planned only. Days 115 and 117. Require consistent quantities and units.,planned,no
+math-grade-6,u06-6,,term,output,review of math-grade-6 u06-5 [output]. planned only. Days 115 and 117. Require consistent quantities and units.,planned,no
+math-grade-6,u06-6,,model,function-table,review of math-grade-6 u06-5 [function-table]. planned only. Day 115. Students construct their own displays. Day 117 restores one if needed.,planned,
+math-grade-6,u06-6,,model,coordinate-plane,review of math-grade-6 u06-5 [coordinate-plane]. planned only. Day 115. Students construct their own displays. Day 117 restores one if needed.,planned,
+math-grade-6,u06-6,,routine,Trace a row to its point,review of math-grade-6 u06-5 [Trace a row to its point]. planned only. Day 117. Read the axis scales.,planned,
+math-grade-6,u06-6,,case,P1 Hourly comparison,review of math-grade-6 u06-5 [P1 Hourly comparison]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S1 Mixed candidates,review of math-grade-6 u06-1 [S1 Mixed candidates]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S2 Strips of tiles,review of math-grade-6 u06-1 [S2 Strips of tiles]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S3 Two lengths with equal operations,review of math-grade-6 u06-1 [S3 Two lengths with equal operations]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S4 Order and grouping,review of math-grade-6 u06-2 [S4 Order and grouping]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S5 Two outer terms,review of math-grade-6 u06-2 [S5 Two outer terms]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S7 Three property directions,review of math-grade-6 u06-3 [S7 Three property directions]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S8 Two equivalence decisions,review of math-grade-6 u06-3 [S8 Two equivalence decisions]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S6 Fractional cube and numerical order,review of math-grade-6 u06-4 [S6 Fractional cube and numerical order]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,case,S9 Zero and two repeated products,review of math-grade-6 u06-4 [S9 Zero and two repeated products]. planned only. Reserved. Administer once and revise on day 117.,planned,
+math-grade-6,u06-6,,routine,Retain one comparison,Days 115 to 117. Keep the first attempt through the second sitting and judge the revision once.,planned,
+math-grade-6,u06-6,,routine,Match one retry to one marked step,Day 117. Close all earlier work before the changed case.,planned,
+math-grade-6,u06-6,,case,Three assessment window openings,"Days 115 to 117. Amount per one, ten percent and eighths with mixed algorithms.",planned,
+math-grade-6,u06-6,,case,Priority contrasts,Day 117. Assign one paired example from the error register. Label fictional cases invented for practice.,planned,
+math-grade-6,u06-6,,case,E117 A Test 2 and 5 in x + 6 = 11.,Reserved for the day 117 independent retry. Only 5 works because 8 differs from 11 and 11 equals 11.,planned,
+math-grade-6,u06-6,,case,E117 B Does 8 satisfy x < 8?,Reserved for the day 117 independent retry. No. Eight equals the boundary.,planned,
+math-grade-6,u06-6,,case,"E117 C Which inputs can you use in 9n if n belongs to {0, 2}?","Reserved for the day 117 independent retry. Both are allowed, giving 0 and 18.",planned,
+math-grade-6,u06-6,,case,E117 D Solve x + 5.2 = 9.6.,Reserved for the day 117 independent retry. Subtract 5.2 from both sides to get 4.4.,planned,
+math-grade-6,u06-6,,case,E117 E Invented for practice. A quarter of a length is 2.75 meters. Write and solve an equation for the ful,"Reserved for the day 117 independent retry. One fourth of x is 2.75, so x = 11 meters.",planned,
+math-grade-6,u06-6,,case,E117 F Write an expression for subtracting g from 31.,"Reserved for the day 117 independent retry. Start with 31, so 31 − g.",planned,
+math-grade-6,u06-6,,case,E117 G Name the outer terms of 6(z + 4) + 2.,Reserved for the day 117 independent retry. The terms are 6(z + 4) and 2. The inner sum stays together.,planned,
+math-grade-6,u06-6,,case,E117 H Evaluate 8w at w = 3.,Reserved for the day 117 independent retry. The product is 8 × 3 = 24.,planned,
+math-grade-6,u06-6,,case,E117 I Expand 9(t + 2).,"Reserved for the day 117 independent retry. Both terms receive 9, giving 9t + 18.",planned,
+math-grade-6,u06-6,,case,E117 J Factor 28z + 42.,"Reserved for the day 117 independent retry. For instance, dividing both terms by 14 gives 14(2z + 3). Accept other nontrivial common factors.",planned,
+math-grade-6,u06-6,,case,E117 K Combine like terms in 6v + v + 2.,Reserved for the day 117 independent retry. Seven copies and two fixed units give 7v + 2.,planned,
+math-grade-6,u06-6,,case,E117 L Are 3x + 10 and 10x + 3 equivalent?,Reserved for the day 117 independent retry. No. At zero they give 10 and 3. Accept any counterexample.,planned,
+math-grade-6,u06-6,,case,E117 M Evaluate 0.4^3.,Reserved for the day 117 independent retry. Three factors give 0.064.,planned,
+math-grade-6,u06-6,,case,E117 N Expand 5 × 4^2 into factors and give its value.,"Reserved for the day 117 independent retry. Only 4 repeats, so 5 × 4 × 4 = 80.",planned,
+math-grade-6,u06-6,,case,E117 O Evaluate 30 − 3 × 8.,Reserved for the day 117 independent retry. Find 24 first to get 6.,planned,
+math-grade-6,u06-6,,case,E117 P Time t is the input in d = 11t. Here d measures distance. Which variable is dependent?,Reserved for the day 117 independent retry. Distance d follows from time.,planned,
+math-grade-6,u06-6,,case,E117 Q Invented for practice. Plot 4 seconds and 26 meters on the time-then-distance axes.,"Reserved for the day 117 independent retry. On the printed grid move across 4 then up 26 to (4,26).",planned,
+math-grade-6,u06-6,,case,E117 R Give the starting point at input zero for y = x + 16.,"Reserved for the day 117 independent retry. Substitution gives (0,16).",planned,
+math-grade-6,u06-6,,case,E117 S Evaluate the fraction with 2.7 over 0.9.,Reserved for the day 117 independent retry. Dividing the numerator by the denominator gives 3. Print a stacked fraction.,planned,
+math-grade-6,u06-6,,case,E117 T Write an equation for 15 percent of x is 6.,Reserved for the day 117 independent retry. Fifteen hundredths gives 0.15x = 6.,planned,
+math-grade-6,u06-6,,case,E117 U Invented for practice. A ribbon is 25 centimeters long. One piece measures 7 centimeters. How long i,"Reserved for the day 117 independent retry. The unknown plus 7 is 25, so 18 centimeters remain.",planned,
+math-grade-6,u06-6,,case,E117 V Correct 3^2 + 3^2 = 3^4 using repeated factors.,Reserved for the day 117 independent retry. Two copies give 3 × 3 + 3 × 3 = 18. Four factors give 81. Write 2 × 3^2 = 18 or another true correction.,planned,
+math-grade-6,u07-1,,routine,Show each answer on paper,review of math-grade-5 u06-2 [Show each answer on paper]. Scan all responses and recheck a changed try before independent work.,planned,
+math-grade-6,u07-1,,model,number-line,review of math-grade-5 u06-2 [number-line]. Day 121 extends the scale through zero and reflects positions.,planned,
+math-grade-6,u07-1,,term,standard algorithm,review of math-grade-5 u05-2 [standard algorithm]. Opening practice with feedback. Use the grade 6 methods from sections 5.1 to 5.3.,planned,no
+math-grade-6,u07-1,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Review the quotient places during the mixed opening.,planned,no
+math-grade-6,u07-1,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Scale both given quantities during mixed practice.,planned,no
+math-grade-6,u07-1,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both given quantities during mixed practice.,planned,no
+math-grade-6,u07-1,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Read tags per sheet in the mixed opening.,planned,no
+math-grade-6,u07-1,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Day 120. Triple 5 to 17. Invented for practice.,planned,
+math-grade-6,u07-1,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Day 122. 52 tags on four equal sheets. Invented for practice.,planned,
+math-grade-6,u07-1,,case,Noor’s purple strips,review of math-grade-6 u02-1 [Noor’s purple strips]. planned only. Day 123. Double 11 to 17. Invented for practice.,planned,
+math-grade-6,u07-1,,routine,Trace both scaling arrows,review of math-grade-6 u02-1 [Trace both scaling arrows]. planned only. Day 120. Show one factor applied to each entry.,planned,
+math-grade-6,u07-1,,term,thousandth,"review of math-grade-5 u06-1 [thousandth]. Day 120. Review one of 1,000 equal parts.",planned,no
+math-grade-6,u07-1,,term,first place that differs,review of math-grade-5 u06-2 [first place that differs]. Day 120. Review left to right comparison and 6.385 as the midpoint.,planned,no
+math-grade-6,u07-1,,term,halfway,review of math-grade-5 u06-2 [halfway]. Day 120. Review left to right comparison and 6.385 as the midpoint.,planned,no
+math-grade-6,u07-1,,term,nearest hundredth,review of math-grade-5 u06-2 [nearest hundredth]. Day 120. Review left to right comparison and 6.385 as the midpoint.,planned,no
+math-grade-6,u07-1,,term,round,review of math-grade-5 u06-2 [round]. Day 120. Review left to right comparison and 6.385 as the midpoint.,planned,no
+math-grade-6,u07-1,,skill,Compare decimals by the first place that differs,review of math-grade-5 u06-2 [Compare decimals by the first place that differs]. Day 120. Unmarked decimal retrieval with aligned labels.,planned,
+math-grade-6,u07-1,,skill,Name the two neighbors and the halfway number,review of math-grade-5 u06-2 [Name the two neighbors and the halfway number]. Day 120. Unmarked decimal retrieval with aligned labels.,planned,
+math-grade-6,u07-1,,notation,Zeros at the end of a decimal,review of math-grade-5 u06-2 [Zeros at the end of a decimal]. Day 120. Read 0.47 as 0.470.,planned,
+math-grade-6,u07-1,,model,place-value-chart,review of math-grade-5 u06-2 [place-value-chart]. Use aligned place labels only to repair a day 120 miss.,planned,
+math-grade-6,u07-1,,term,least to greatest,review of math-grade-5 u06-3 [least to greatest]. Day 123. Place mixed labels into gaps.,planned,no
+math-grade-6,u07-1,,term,between,review of math-grade-5 u06-3 [between]. Day 123. Place mixed labels into gaps.,planned,no
+math-grade-6,u07-1,,term,horizontal,review of math-grade-5 u10-1 [horizontal]. planned only. Day 121. Supply both orientations and point out their increasing directions.,planned,no
+math-grade-6,u07-1,,term,vertical,review of math-grade-5 u10-1 [vertical]. planned only. Day 121. Supply both orientations and point out their increasing directions.,planned,no
+math-grade-6,u07-1,,term,above,review of math-kindergarten u03-1 [above]. Day 120. Relate location to signs.,planned,no
+math-grade-6,u07-1,,term,below,review of math-kindergarten u03-1 [below]. Day 120. Relate location to signs.,planned,no
+math-grade-6,u07-1,,term,zero,review of math-kindergarten u02-4 [zero]. Day 120. Extend zero to a reference and show it is neither positive nor negative.,planned,yes
+math-grade-6,u07-1,,term,order,review of math-kindergarten u02-5 [order]. Day 123. Read positions in increasing order.,planned,no
+math-grade-6,u07-1,,term,greater than,review of math-grade-3 u06-3 [greater than]. Day 122. Interpret familiar comparison symbols on the extended line.,planned,no
+math-grade-6,u07-1,,term,less than,review of math-grade-3 u06-3 [less than]. Day 122. Interpret familiar comparison symbols on the extended line.,planned,no
+math-grade-6,u07-1,,term,inequality,review of math-grade-3 u06-3 [inequality]. Day 122. Interpret familiar comparison symbols on the extended line.,planned,no
+math-grade-6,u07-1,,term,fraction,review of math-grade-3 u06-1 [fraction]. Day 121. Equal parts of one unit.,planned,no
+math-grade-6,u07-1,,term,denominator,review of math-grade-3 u06-1 [denominator]. Day 121. Equal parts of one unit.,planned,no
+math-grade-6,u07-1,,term,decimal,review of math-grade-4 u04-2 [decimal]. Day 121. Place tenths and hundredths on extended lines.,planned,no
+math-grade-6,u07-1,,term,point,review of math-grade-4 u09-1 [point]. Day 121. Mark one exact position.,planned,no
+math-grade-6,u07-1,,term,interval,review of math-grade-2 u03-1 [interval]. Day 120. Count spaces from the reference.,planned,no
+math-grade-6,u07-1,,term,meter,review of math-grade-2 u03-1 [meter]. Day 120. Count spaces from the reference.,planned,no
+math-grade-6,u07-1,,term,number line,review of math-grade-2 u04-1 [number line]. Day 121. Keep equal units through zero.,planned,no
+math-grade-6,u07-1,,term,positive,Day 120. Greater than zero.,planned,yes
+math-grade-6,u07-1,,term,negative,Day 120. Less than zero.,planned,yes
+math-grade-6,u07-1,,term,reference level,Day 120. The level chosen as zero.,planned,yes
+math-grade-6,u07-1,,term,sea level,Day 120. The zero reference for the supplied elevations.,planned,yes
+math-grade-6,u07-1,,term,elevation,Day 120. A signed height relative to a named level.,planned,yes
+math-grade-6,u07-1,,term,opposite,Day 121. The point equally far across zero. Zero is its own opposite.,planned,yes
+math-grade-6,u07-1,,term,integer,Day 121. A whole number or its opposite.,planned,yes
+math-grade-6,u07-1,,term,rational number,Day 121. A ratio of two integers with a nonzero denominator.,planned,yes
+math-grade-6,u07-1,,term,reflection,Day 121. Move to the matching point across zero.,planned,yes
+math-grade-6,u07-1,,notation,Signed readings,Day 120. Read + and - as directions from the reference.,planned,
+math-grade-6,u07-1,,notation,Opposite of an opposite,Day 121. Read the outer minus in -(-7/6) as a reflection.,planned,
+math-grade-6,u07-1,,material,tracing paper,Day 121. Use thin scrap to match distances.,planned,
+math-grade-6,u07-1,,material,paper number cards,Day 123. Students label torn scraps or use erasable marks.,planned,
+math-grade-6,u07-1,,routine,Fold through zero,Day 121. Trace two reflections on one strip.,planned,
+math-grade-6,u07-1,,routine,Turn up to right,Day 122. Rotate clockwise one quarter turn.,planned,
+math-grade-6,u07-1,,routine,Repair one gap,"Day 123. File a card, check the interval and retry.",planned,
+math-grade-6,u07-1,,case,Mixed openings before signs,"Days 120 to 123. Scale ratios, divide 2385 by 45, add, subtract and multiply decimals.",planned,
+math-grade-6,u07-1,,case,Four degrees each way,Day 120. Thermometer hook and signed readings. Invented for practice.,planned,
+math-grade-6,u07-1,,case,Decimal neighbors before signs,Day 120. Compare 0.407 and 0.47 and round 6.384.,planned,
+math-grade-6,u07-1,,case,Shelf below sea level,Day 120. Trace -15 and read -27 separately. Invented for practice.,planned,
+math-grade-6,u07-1,,case,Sixths at the fold,Day 121. Reflect 7/6 and read -1.35 vertically. Restore a unit.,planned,
+math-grade-6,u07-1,,case,Two turns on the strip,Day 121. Reflect -6.5 twice. Keep zero fixed.,planned,
+math-grade-6,u07-1,,case,Quarter turn of the thermometer,Day 122. Turn -7.5 and +1 clockwise. Invented for practice.,planned,
+math-grade-6,u07-1,,case,One missing tick,"Day 122. Read tenths, correct -2.4 and -0.4 and compare -3/10 with a mark.",planned,
+math-grade-6,u07-1,,case,Card gaps and a retry,Day 123. File -7/5 and -1.1 around -1.3 and retry with -13/10.,planned,
+math-grade-6,u07-1,,case,E120 Bridge sensors,Day 120. Reserve the twelve-meter pair and bridge reference. Invented for practice.,planned,
+math-grade-6,u07-1,,case,E121 Two orientations,Day 121. Reserve -1.75 and 2/3 with reflection.,planned,
+math-grade-6,u07-1,,case,E122 Tenths on a thermometer,Day 122. Reserve -3.2 and -2.6 degrees. Invented for practice.,planned,
+math-grade-6,u07-1,,case,E123 Four mixed labels,"Day 123. Reserve -1.2, -5/4, 0 and 3/8.",planned,
+math-grade-6,u07-2,,routine,Show each answer on paper,review of math-grade-5 u06-2 [Show each answer on paper]. Scan all responses and recheck a changed try before independent work.,planned,
+math-grade-6,u07-2,,model,number-line,review of math-grade-5 u06-2 [number-line]. Day 125 ties the span from zero to absolute value.,planned,
+math-grade-6,u07-2,,term,standard algorithm,review of math-grade-5 u05-2 [standard algorithm]. Opening practice with feedback. Use the grade 6 methods from sections 5.1 to 5.3.,planned,no
+math-grade-6,u07-2,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Review the quotient places during the mixed opening.,planned,no
+math-grade-6,u07-2,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Scale both given quantities during mixed practice.,planned,no
+math-grade-6,u07-2,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both given quantities during mixed practice.,planned,no
+math-grade-6,u07-2,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Read tags per sheet in the mixed opening.,planned,no
+math-grade-6,u07-2,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Day 126. Triple 13 to 27. Invented for practice.,planned,
+math-grade-6,u07-2,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Day 125. 68 tags on four equal sheets. Invented for practice.,planned,
+math-grade-6,u07-2,,term,distance,review of math-grade-2 u04-2 [distance]. Day 125. Count spaces as positive lengths.,planned,no
+math-grade-6,u07-2,,term,negative,review of math-grade-6 u07-1 [negative]. planned only. Read signs and interpret increasing position on day 124.,planned,no
+math-grade-6,u07-2,,term,positive,review of math-grade-6 u07-1 [positive]. planned only. Read signs and interpret increasing position on day 124.,planned,no
+math-grade-6,u07-2,,term,opposite,review of math-grade-6 u07-1 [opposite]. planned only. Read signs and interpret increasing position on day 124.,planned,no
+math-grade-6,u07-2,,term,reference level,review of math-grade-6 u07-1 [reference level]. planned only. Read signs and interpret increasing position on day 124.,planned,no
+math-grade-6,u07-2,,term,elevation,review of math-grade-6 u07-1 [elevation]. planned only. Read signs and interpret increasing position on day 124.,planned,no
+math-grade-6,u07-2,,term,order,review of math-grade-6 u07-1 [order]. planned only. Read signs and interpret increasing position on day 124.,planned,no
+math-grade-6,u07-2,,term,variable,review of math-grade-6 u06-1 [variable]. planned only. Day 126. Give b as a negative balance.,planned,no
+math-grade-6,u07-2,,term,balance,Day 124. A signed amount on the fictional record.,planned,yes
+math-grade-6,u07-2,,term,credit,Day 124. A positive balance in this record.,planned,yes
+math-grade-6,u07-2,,term,debt,Day 124. An amount owed.,planned,yes
+math-grade-6,u07-2,,term,absolute value,Day 125. The distance of a number from zero.,planned,yes
+math-grade-6,u07-2,,term,distance from zero,Day 125. Length of the segment from zero to the point.,planned,yes
+math-grade-6,u07-2,,term,magnitude,Day 125. Size without direction.,planned,yes
+math-grade-6,u07-2,,model,Balance and amount owed columns,Day 126. Connect a signed position to a length in dollars.,planned,
+math-grade-6,u07-2,,routine,Copy the span from zero,Day 125. Transfer a length to a scrap edge.,planned,
+math-grade-6,u07-2,,routine,Read one column at a time,Day 126. Separate the balance from the debt.,planned,
+math-grade-6,u07-2,,notation,Absolute value bars,Day 125. Read |-14| as distance from zero.,planned,
+math-grade-6,u07-2,,case,Mixed openings before magnitude,"Days 124 to 126. Review ratios with decimal division, whole division and decimal addition.",planned,
+math-grade-6,u07-2,,case,Lina and Noor read stall records,Day 124. Separate signed changes from a balance. Invented for practice.,planned,
+math-grade-6,u07-2,,case,Underwater segment and warmer end,Day 124. Read -26 to -20 meters and give a reading above -12.5 degrees separately. Invented for practice.,planned,
+math-grade-6,u07-2,,case,Folded length of fourteen,Day 125. Copy one span from zero and name it with bars.,planned,
+math-grade-6,u07-2,,case,Two possible game positions,Day 125. Given a span of 4.8 locate both ends. Invented for practice.,planned,
+math-grade-6,u07-2,,case,Missing stall entries,Day 126. Reconstruct -18 and -7 across columns. Interpret -38 and -25. Invented for practice.,planned,
+math-grade-6,u07-2,,case,E124 Balance and water surface,"Day 124. Reserve -31, -12 dollars and -9, -2 meters. Invented for practice.",planned,
+math-grade-6,u07-2,,case,E125 Drone and marker,Day 125. Reserve the opposite 10.5-meter positions. Invented for practice.,planned,
+math-grade-6,u07-2,,case,E126 Three elevation markers,"Day 126. Reserve -16.5, +8.25 and -5.5 meters. Invented for practice.",planned,
+math-grade-6,u07-3,,routine,Show each answer on paper,review of math-grade-5 u06-2 [Show each answer on paper]. Scan all responses and recheck a changed try before independent work.,planned,
+math-grade-6,u07-3,,model,number-line,review of math-grade-5 u06-2 [number-line]. Day 127 ties a strict sign to a ray. Withdraw markings on day 129.,planned,
+math-grade-6,u07-3,,term,standard algorithm,review of math-grade-5 u05-2 [standard algorithm]. Opening practice with feedback. Use the grade 6 methods from sections 5.1 to 5.3.,planned,no
+math-grade-6,u07-3,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Review the quotient places during the mixed opening.,planned,no
+math-grade-6,u07-3,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Scale both given quantities during mixed practice.,planned,no
+math-grade-6,u07-3,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both given quantities during mixed practice.,planned,no
+math-grade-6,u07-3,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Read tags per sheet in the mixed opening.,planned,no
+math-grade-6,u07-3,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Day 129. Make five batches of 11 to 19. Invented for practice.,planned,
+math-grade-6,u07-3,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Day 128. 92 tags on four equal sheets. Invented for practice.,planned,
+math-grade-6,u07-3,,term,rational number,review of math-grade-6 u07-1 [rational number]. planned only. Keep signed positions available for tests on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,integer,review of math-grade-6 u07-1 [integer]. planned only. Keep signed positions available for tests on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,opposite,review of math-grade-6 u07-1 [opposite]. planned only. Keep signed positions available for tests on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,negative,review of math-grade-6 u07-1 [negative]. planned only. Keep signed positions available for tests on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,positive,review of math-grade-6 u07-1 [positive]. planned only. Keep signed positions available for tests on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,absolute value,review of math-grade-6 u07-2 [absolute value]. planned only. Day 127 repair and day 130 evidence.,planned,no
+math-grade-6,u07-3,,term,magnitude,review of math-grade-6 u07-2 [magnitude]. planned only. Day 127 repair and day 130 evidence.,planned,no
+math-grade-6,u07-3,,term,variable,review of math-grade-6 u06-1 [variable]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,solution,review of math-grade-6 u06-1 [solution]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,candidate,review of math-grade-6 u06-1 [candidate]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,strict inequality,review of math-grade-6 u06-1 [strict inequality]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,equation,review of math-grade-6 u06-1 [equation]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,substitute,review of math-grade-6 u06-1 [substitute]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,term,substitution,review of math-grade-6 u06-1 [substitution]. planned only. Restore candidate testing on days 127 and 128.,planned,no
+math-grade-6,u07-3,,routine,Substitute and compare both sides,review of math-grade-6 u06-1 [Substitute and compare both sides]. planned only. Day 128. Try values in one equation before the ray.,planned,
+math-grade-6,u07-3,,term,inequality,review of math-grade-3 u06-3 [inequality]. Day 127. Extend comparisons to a variable and represent the full set.,planned,no
+math-grade-6,u07-3,,term,ray,review of math-grade-4 u09-1 [ray]. Day 127. Mark the boundary and show continuation in one direction.,planned,no
+math-grade-6,u07-3,,term,endpoint,review of math-grade-4 u09-1 [endpoint]. Day 127. Mark the boundary and show continuation in one direction.,planned,no
+math-grade-6,u07-3,,term,between,review of math-grade-5 u06-3 [between]. Day 128. Find another solution inside a gap.,planned,no
+math-grade-6,u07-3,,term,solution set,Day 127. All values that make the condition true.,planned,yes
+math-grade-6,u07-3,,term,boundary,Day 127. The value separating the two sides of this condition.,planned,yes
+math-grade-6,u07-3,,term,open circle,Day 127. A ring that excludes the marked value.,planned,yes
+math-grade-6,u07-3,,term,infinitely many,Day 128. No finite list contains them all.,planned,yes
+math-grade-6,u07-3,,term,at least,Day 129. The stated value or more.,planned,yes
+math-grade-6,u07-3,,term,at most,Day 129. The stated value or less.,planned,yes
+math-grade-6,u07-3,,term,closed circle,Day 129. A filled mark that includes the stated value.,planned,yes
+math-grade-6,u07-3,,term,inclusive boundary,Day 129. The boundary value itself qualifies.,planned,yes
+math-grade-6,u07-3,,notation,Strict solution rays,Day 127. Combine an open boundary with shading in the direction of solutions.,planned,
+math-grade-6,u07-3,,notation,Inclusive comparisons,Day 129. Read ≥ and ≤ from supplied conditions.,planned,
+math-grade-6,u07-3,,routine,Test the boundary and both sides,Day 127. Separate equality from direction.,planned,
+math-grade-6,u07-3,,routine,Split a solution gap,Day 128. Insert another rational point and repeat.,planned,
+math-grade-6,u07-3,,routine,Name the possible values first,Day 129. Distinguish counts from measurements.,planned,
+math-grade-6,u07-3,,model,Solution ray,Day 127. Show the full strict solution set on a signed line.,planned,
+math-grade-6,u07-3,,case,Mixed openings before solution sets,"Days 127 to 130. Use ratios with decimal subtraction, multiplication and division, then long division.",planned,
+math-grade-6,u07-3,,case,Missing end on a ray,Day 127. Test x > -6.5 and repair a separate ray for r < -8.2.,planned,
+math-grade-6,u07-3,,case,Game score limits,Day 127. Read a left ray from 14.5 and write a separate score condition above 26. Invented for practice.,planned,
+math-grade-6,u07-3,,case,Two candidates and a shrinking gap,Day 128. Contrast n + 5 = 11 with x > 2. Split the interval from 6 to 7.,planned,
+math-grade-6,u07-3,,case,Negative solution choices,Day 128. Choose examples for a < -6.1.,planned,
+math-grade-6,u07-3,,case,Container and counters,Day 129. Interpret a minimum fill of 12.8 liters and a maximum of five counters. Invented for practice.,planned,
+math-grade-6,u07-3,,case,Token marks and a temperature limit,Day 129. At least 17 whole tokens and a separate t ≤ -11.4. Invented for practice.,planned,
+math-grade-6,u07-3,,case,E127 Cold limit,Day 127. Reserve the condition below -0.75 degrees. Invented for practice.,planned,
+math-grade-6,u07-3,,case,E128 Fractional boundary trials,"Day 128. Reserve x > -3/2 with -2, -1.5 and -1.25.",planned,
+math-grade-6,u07-3,,case,E129 Model corridor,"Day 129. Reserve the 7.5-meter limit, graph and three trials. Invented for practice.",planned,
+math-grade-6,u07-3,,case,M1 Two reference pairs,Day 130. Reserve temperatures six degrees each way and elevations nine meters each way. Invented for practice.,planned,
+math-grade-6,u07-3,,case,M2 Fraction and reflections,Day 130. Reserve -5/2 with its opposite and zero.,planned,
+math-grade-6,u07-3,,case,M3 Negative decimal positions,Day 130. Reserve -0.8 and -1.6.,planned,
+math-grade-6,u07-3,,case,M4 Warmer reading,Day 130. Reserve -4.5 and -1.5 degrees. Invented for practice.,planned,
+math-grade-6,u07-3,,case,M5 Distances from sea level,Day 130. Reserve opposite elevations of 13 meters. Invented for practice.,planned,
+math-grade-6,u07-3,,case,M6 Balance and debt comparisons,Day 130. Reserve -42 and -16 dollars. Invented for practice.,planned,
+math-grade-6,u07-3,,case,M7 Two strict conditions,Day 130. Reserve limits -1.75 and 3.5 with both rays and tests. Invented for practice.,planned,
+math-grade-6,u07-3,,case,Two response openings,Days 131 and 132. Keep a separate assignment for day 129 errors. Invented for practice.,planned,
+math-grade-6,u07-4,,routine,Show each answer on paper,review of math-grade-5 u06-2 [Show each answer on paper]. Scan each response before moving on. Keep assessment work private.,planned,
+math-grade-6,u07-4,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Days 133 to 135. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-4,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Days 133 to 135. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-4,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Days 133 to 135. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-4,,term,standard algorithm,review of math-grade-6 u05-1 [standard algorithm]. planned only. Days 133 to 135. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-4,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Days 133 to 135. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-4,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Day 133. Scale both supplied measures together. Invented for practice.,planned,
+math-grade-6,u07-4,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Day 134. Find the share on one sheet. Invented for practice.,planned,
+math-grade-6,u07-5,,routine,Show each answer on paper,review of math-grade-5 u06-2 [Show each answer on paper]. Scan each response before moving on. Keep assessment work private.,planned,
+math-grade-6,u07-5,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Days 136 to 138. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-5,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Days 136 to 138. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-5,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Days 136 to 138. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-5,,term,standard algorithm,review of math-grade-6 u05-1 [standard algorithm]. planned only. Days 136 to 138. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-5,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Days 136 to 138. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-5,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Day 138. Scale both supplied measures together. Invented for practice.,planned,
+math-grade-6,u07-5,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Day 136. Find the share on one sheet. Invented for practice.,planned,
+math-grade-6,u07-6,,routine,Show each answer on paper,review of math-grade-5 u06-2 [Show each answer on paper]. Scan each response before moving on. Keep assessment work private.,planned,
+math-grade-6,u07-6,,term,ratio,review of math-grade-6 u02-1 [ratio]. planned only. Days 139 and 140. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-6,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Days 139 and 140. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-6,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Days 139 and 140. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-6,,term,standard algorithm,review of math-grade-6 u05-1 [standard algorithm]. planned only. Days 139 and 140. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-6,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Days 139 and 140. Use fresh numbers during the mixed opening.,planned,no
+math-grade-6,u07-6,,case,Lina’s lime panels,review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. Day 140. Scale both supplied measures together. Invented for practice.,planned,
+math-grade-6,u07-6,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Day 139. Find the share on one sheet. Invented for practice.,planned,
+math-grade-6,u07-4,,term,coordinate plane,"review of math-grade-5 u10-1 [coordinate plane]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,term,coordinate system,"review of math-grade-5 u10-1 [coordinate system]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,term,x-coordinate,"review of math-grade-5 u10-1 [x-coordinate]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,term,y-coordinate,"review of math-grade-5 u10-1 [y-coordinate]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,term,scale,"review of math-grade-5 u10-1 [scale]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,term,horizontal,"review of math-grade-5 u10-1 [horizontal]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,term,vertical,"review of math-grade-5 u10-1 [vertical]. planned only. Day 131. Give the axes, order and equal intervals locally.",planned,no
+math-grade-6,u07-4,,routine,Describe it so a partner can draw it,review of math-grade-5 u10-1 [Describe it so a partner can draw it]. planned only. Day 131. Give one move along each axis.,planned,
+math-grade-6,u07-4,,term,perpendicular,review of math-grade-4 u09-2 [perpendicular]. Day 131. Cross axes at a right angle.,planned,no
+math-grade-6,u07-4,,term,origin,review of math-grade-6 u06-5 [origin]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,ordered pair,review of math-grade-6 u06-5 [ordered pair]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,x-axis,review of math-grade-6 u06-5 [x-axis]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,y-axis,review of math-grade-6 u06-5 [y-axis]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,axis,review of math-grade-6 u06-5 [axis]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,first quadrant,review of math-grade-6 u06-5 [first quadrant]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,coordinate,review of math-grade-6 u06-5 [coordinate]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,plot,review of math-grade-6 u06-5 [plot]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,term,point,review of math-grade-6 u06-5 [point]. planned only. Day 131. Retrieve the first quadrant before extending the grid.,planned,no
+math-grade-6,u07-4,,routine,Trace a row to its point,"review of math-grade-6 u06-5 [Trace a row to its point]. planned only. Day 131. Trace (3, 2) from a row.",planned,
+math-grade-6,u07-4,,model,coordinate-plane,review of math-grade-6 u06-5 [coordinate-plane]. planned only. Days 131 to 135. Extend left and down. Withdraw supplied axes on day 135.,planned,
+math-grade-6,u07-4,,term,opposite,review of math-grade-6 u07-1 [opposite]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,positive,review of math-grade-6 u07-1 [positive]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,negative,review of math-grade-6 u07-1 [negative]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,reflection,review of math-grade-6 u07-1 [reflection]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,rational number,review of math-grade-6 u07-1 [rational number]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,integer,review of math-grade-6 u07-1 [integer]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,zero,review of math-grade-6 u07-1 [zero]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,term,interval,review of math-grade-6 u07-1 [interval]. planned only. Days 131 and 132. Extend a signed direction to each coordinate.,planned,no
+math-grade-6,u07-4,,routine,Fold through zero,review of math-grade-6 u07-1 [Fold through zero]. planned only. Day 132. Extend the fold to an axis.,planned,
+math-grade-6,u07-4,,term,absolute value,review of math-grade-6 u07-2 [absolute value]. planned only. Day 134. Distinguish joined and overlapping lengths.,planned,no
+math-grade-6,u07-4,,term,magnitude,review of math-grade-6 u07-2 [magnitude]. planned only. Day 134. Distinguish joined and overlapping lengths.,planned,no
+math-grade-6,u07-4,,term,distance,review of math-grade-6 u07-2 [distance]. planned only. Day 134. Distinguish joined and overlapping lengths.,planned,no
+math-grade-6,u07-4,,routine,Copy the span from zero,review of math-grade-6 u07-2 [Copy the span from zero]. planned only. Day 134. Compare the two strips.,planned,
+math-grade-6,u07-4,,case,Two response openings,review of math-grade-6 u07-3 [Two response openings]. planned only. Days 131 and 132. Keep E129 in its own day 131 slot.,planned,
+math-grade-6,u07-4,,routine,Test the boundary and both sides,review of math-grade-6 u07-3 [Test the boundary and both sides]. planned only. Days 131 and 132. Use only for the assigned response.,planned,
+math-grade-6,u07-4,,routine,Name the possible values first,review of math-grade-6 u07-3 [Name the possible values first]. planned only. Days 131 and 132. Use only for the assigned response.,planned,
+math-grade-6,u07-4,,model,number-line,review of math-grade-5 u06-2 [number-line]. Days 131 and 132. Retrieve directed locations on paper.,planned,
+math-grade-6,u07-4,,term,kilometer,review of math-grade-4 u06-2 [kilometer]. Day 133. Give the unit on the map.,planned,no
+math-grade-6,u07-4,,term,area,review of math-grade-3 u02-1 [area]. Day 135. Shade the region separately.,planned,no
+math-grade-6,u07-4,,term,square unit,review of math-grade-3 u02-1 [square unit]. Day 135. Shade the region separately.,planned,no
+math-grade-6,u07-4,,term,polygon,review of math-grade-6 u01-2 [polygon]. planned only. Day 135. Join in order and close.,planned,no
+math-grade-6,u07-4,,term,vertex,review of math-grade-6 u01-2 [vertex]. planned only. Day 135. Join in order and close.,planned,no
+math-grade-6,u07-4,,term,side length,review of math-grade-3 u02-2 [side length]. Day 135. Count linear units.,planned,no
+math-grade-6,u07-4,,term,perimeter,review of math-grade-3 u08-2 [perimeter]. Day 135. Trace the boundary.,planned,no
+math-grade-6,u07-4,,term,quadrant,Day 131. One of the four regions between the axes. Points on axes lie outside all four.,planned,yes
+math-grade-6,u07-4,,notation,"I, II, III, IV",Day 131. Number quadrants counterclockwise from the upper right.,planned,
+math-grade-6,u07-4,,model,Four-quadrant grid,Day 131. Tie both directions to signed entries. Fold for images on day 132. Withdraw axes on day 135.,planned,
+math-grade-6,u07-4,,routine,Join or cover the spans,Day 134. Find the common coordinate. Decide whether the two lengths meet or overlap.,planned,
+math-grade-6,u07-4,,case,Mixed openings before grid work,"Days 133 to 135. Decimal sum, difference and product with ratio reviews.",planned,
+math-grade-6,u07-4,,case,Plaza flag and axis dot,"Day 131. Place (6, -5) and read (-3, -6). Invented for practice.",planned,
+math-grade-6,u07-4,,case,Quarter steps and successive folds,"Day 132. Reflect (3.75, -1) through two mirrors in sequence.",planned,
+math-grade-6,u07-4,,case,"Stage, mat and drum",Day 133. Move the origin from stage to mat. Invented for practice.,planned,
+math-grade-6,u07-4,,case,Row strips and changing column,Day 134. Compare overlap with spans that meet at zero.,planned,
+math-grade-6,u07-4,,case,Pentagon and triangle on blank grids,Day 135. Join vertices and explain a selected leg.,planned,
+math-grade-6,u07-4,,case,Outline return,Day 136. Send the day 135 slot to section 7.5.,planned,
+math-grade-6,u07-4,,case,E131 Four sign variants,Reserved day 131. Use 1.5 and 2.5 in all four regions.,planned,
+math-grade-6,u07-4,,case,E132 Three images from a half-unit grid,"Reserved day 132. Start at (-2.5, 1.5).",planned,
+math-grade-6,u07-4,,case,E133 Two locations from the well,"Reserved day 133. K(-2, 1.5) and L(1, -2.5) in kilometers. Invented for practice.",planned,
+math-grade-6,u07-4,,case,E134 Two distances from pairs,Reserved day 134. Horizontal crossing 6.5 meters and vertical gap 5 meters. Invented for practice.,planned,
+math-grade-6,u07-4,,case,E135 Four corners across axes,Reserved day 135. Rectangle with sides 7 and 5 meters. Invented for practice.,planned,
+math-grade-6,u07-5,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Day 137. Use the whole-number algorithm.,planned,no
+math-grade-6,u07-5,,term,factor pair,"review of math-grade-4 u01-1 [factor pair]. Day 136. Rebuild with arrays for 18, multiples of 6 and the test for 19.",planned,no
+math-grade-6,u07-5,,term,multiple,"review of math-grade-4 u01-1 [multiple]. Day 136. Rebuild with arrays for 18, multiples of 6 and the test for 19.",planned,no
+math-grade-6,u07-5,,term,prime number,"review of math-grade-4 u01-1 [prime number]. Day 136. Rebuild with arrays for 18, multiples of 6 and the test for 19.",planned,no
+math-grade-6,u07-5,,term,composite number,"review of math-grade-4 u01-1 [composite number]. Day 136. Rebuild with arrays for 18, multiples of 6 and the test for 19.",planned,no
+math-grade-6,u07-5,,term,factor,"review of math-grade-4 u01-1 [factor]. Day 136. Rebuild with arrays for 18, multiples of 6 and the test for 19.",planned,no
+math-grade-6,u07-5,,model,Turnable multiplication array,review of math-grade-4 u01-1 [Turnable multiplication array]. Day 136. Test widths in order. Record each pair once.,planned,
+math-grade-6,u07-5,,model,Ordered search table,review of math-grade-4 u01-1 [Ordered search table]. Day 136. Test widths in order. Record each pair once.,planned,
+math-grade-6,u07-5,,model,array,review of math-grade-5 u01-1 [array]. Days 136 and 138. Show a shared side before using symbols.,planned,
+math-grade-6,u07-5,,term,common multiple,review of math-grade-5 u09-1 [common multiple]. planned only. Day 137. Supply two lists of positive landings.,planned,no
+math-grade-6,u07-5,,model,number-line,review of math-grade-5 u06-2 [number-line]. Day 137. Put both tracks on the same scale.,planned,
+math-grade-6,u07-5,,term,common factor,review of math-grade-6 u06-3 [common factor]. planned only. Days 136 and 138. Tie equal widths to products and reverse distribution.,planned,no
+math-grade-6,u07-5,,term,distributive property,review of math-grade-6 u06-3 [distributive property]. planned only. Days 136 and 138. Tie equal widths to products and reverse distribution.,planned,no
+math-grade-6,u07-5,,term,term,review of math-grade-6 u06-3 [term]. planned only. Days 136 and 138. Tie equal widths to products and reverse distribution.,planned,no
+math-grade-6,u07-5,,term,area,review of math-grade-6 u06-3 [area]. planned only. Days 136 and 138. Tie equal widths to products and reverse distribution.,planned,no
+math-grade-6,u07-5,,term,rectangle,review of math-grade-6 u06-3 [rectangle]. planned only. Days 136 and 138. Tie equal widths to products and reverse distribution.,planned,no
+math-grade-6,u07-5,,model,area-model,review of math-grade-6 u06-3 [area-model]. planned only. Day 136. Match common sides. Day 138. Withdraw supplied drawings after the comparison.,planned,
+math-grade-6,u07-5,,routine,Restore both subareas,review of math-grade-6 u06-3 [Restore both subareas]. planned only. Day 138. Multiply out to verify both terms.,planned,
+math-grade-6,u07-5,,term,parentheses,review of math-grade-6 u06-2 [parentheses]. planned only. Day 138. Check both terms inside the parentheses.,planned,no
+math-grade-6,u07-5,,term,sum,review of math-grade-6 u06-2 [sum]. planned only. Day 138. Check both terms inside the parentheses.,planned,no
+math-grade-6,u07-5,,term,product,review of math-grade-6 u06-2 [product]. planned only. Day 138. Check both terms inside the parentheses.,planned,no
+math-grade-6,u07-5,,case,Outline return,review of math-grade-6 u07-4 [Outline return]. planned only. Day 136. Check joined spans or trace the corner or boundary.,planned,
+math-grade-6,u07-5,,term,greatest common factor,Day 136. The greatest whole number that divides both inputs exactly.,planned,yes
+math-grade-6,u07-5,,term,least common multiple,Day 137. The smallest positive number that is a multiple of both inputs.,planned,yes
+math-grade-6,u07-5,,term,complete factoring,Day 138. Write the sum as a product with only 1 shared by the two inside terms.,planned,yes
+math-grade-6,u07-5,,notation,GCF,Day 136. Abbreviation for greatest common factor.,planned,
+math-grade-6,u07-5,,notation,LCM,Day 137. Abbreviation for least common multiple.,planned,
+math-grade-6,u07-5,,routine,Check the first positive meeting,Day 137. Start both tracks at zero and skip the shared start.,planned,
+math-grade-6,u07-5,,routine,Check inside the parentheses,Day 138. Test for a common factor greater than 1 after restoring both products.,planned,
+math-grade-6,u07-5,,case,Mixed openings before common factors and multiples,"Days 136 to 138. Use decimal division, whole division and addition.",planned,
+math-grade-6,u07-5,,case,Turn eighteen and test nineteen,Day 136. Rebuild factor pairs and classify 19. List positive multiples of 6 through 30.,planned,
+math-grade-6,u07-5,,case,Joined areas of eighteen and twenty-four,Day 136. Label width 6 beside 6(3 + 4).,planned,
+math-grade-6,u07-5,,case,Two widths for twenty-eight and forty-two,Day 136. Compare 7 and 14.,planned,
+math-grade-6,u07-5,,case,Jumps of six and nine,Day 137. Contrast the first landing at 18 with the later product.,planned,
+math-grade-6,u07-5,,case,Gapped tracks,Day 137. Fives with tens and threes with fours.,planned,
+math-grade-6,u07-5,,case,Tile strips and two repeating patterns,Day 138. Compare 24 + 36 with jumps of 5 and 7 minutes. Invented for practice.,planned,
+math-grade-6,u07-5,,case,Eleven rows and two forms of fifty-six,"Day 138. Check 33 and 55 dots, then compare products for 16 + 40.",planned,
+math-grade-6,u07-5,,case,E136 Widest two arrangements,"Reserved day 136. Areas 45 and 60, greatest shared width 15.",planned,
+math-grade-6,u07-5,,case,E137 First positive match from bare inputs,Reserved day 137. The least common multiple of 6 and 8 is 24.,planned,
+math-grade-6,u07-5,,case,E138 Counter packets and a separate sum,Reserved day 138. Make 16 packets from 32 and 48. Factor 40 + 56. Invented for practice.,planned,
+math-grade-6,u07-6,,routine,Four repair routes,review of math-grade-6 u06-6 [Four repair routes]. planned only. Day 141. Return both records before one changed card.,planned,
+math-grade-6,u07-6,,routine,Match one retry to one marked step,review of math-grade-6 u06-6 [Match one retry to one marked step]. planned only. Day 141. Return both records before one changed card.,planned,
+math-grade-6,u07-6,,term,opposite,review of math-grade-6 u07-1 [opposite]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,integer,review of math-grade-6 u07-1 [integer]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,rational number,review of math-grade-6 u07-1 [rational number]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,positive,review of math-grade-6 u07-1 [positive]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,negative,review of math-grade-6 u07-1 [negative]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,zero,review of math-grade-6 u07-1 [zero]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,sea level,review of math-grade-6 u07-1 [sea level]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,reflection,review of math-grade-6 u07-1 [reflection]. planned only. Days 140 and 141. Check reference levels and opposites.,planned,no
+math-grade-6,u07-6,,term,magnitude,review of math-grade-6 u07-2 [magnitude]. planned only. Days 139 to 141. Distinguish order from magnitude.,planned,no
+math-grade-6,u07-6,,term,absolute value,review of math-grade-6 u07-2 [absolute value]. planned only. Days 139 to 141. Distinguish order from magnitude.,planned,no
+math-grade-6,u07-6,,term,order,review of math-grade-6 u07-2 [order]. planned only. Days 139 to 141. Distinguish order from magnitude.,planned,no
+math-grade-6,u07-6,,term,balance,review of math-grade-6 u07-2 [balance]. planned only. Days 139 to 141. Distinguish order from magnitude.,planned,no
+math-grade-6,u07-6,,term,debt,review of math-grade-6 u07-2 [debt]. planned only. Days 139 to 141. Distinguish order from magnitude.,planned,no
+math-grade-6,u07-6,,term,distance,review of math-grade-6 u07-2 [distance]. planned only. Days 139 to 141. Distinguish order from magnitude.,planned,no
+math-grade-6,u07-6,,term,inequality,review of math-grade-6 u07-3 [inequality]. planned only. Days 140 and 141. Keep signed solutions and endpoint checks separate.,planned,no
+math-grade-6,u07-6,,term,variable,review of math-grade-6 u07-3 [variable]. planned only. Days 140 and 141. Keep signed solutions and endpoint checks separate.,planned,no
+math-grade-6,u07-6,,term,solution set,review of math-grade-6 u07-3 [solution set]. planned only. Days 140 and 141. Keep signed solutions and endpoint checks separate.,planned,no
+math-grade-6,u07-6,,term,infinitely many,review of math-grade-6 u07-3 [infinitely many]. planned only. Days 140 and 141. Keep signed solutions and endpoint checks separate.,planned,no
+math-grade-6,u07-6,,term,boundary,review of math-grade-6 u07-3 [boundary]. planned only. Days 140 and 141. Keep signed solutions and endpoint checks separate.,planned,no
+math-grade-6,u07-6,,term,ray,review of math-grade-6 u07-3 [ray]. planned only. Days 140 and 141. Keep signed solutions and endpoint checks separate.,planned,no
+math-grade-6,u07-6,,term,quadrant,review of math-grade-6 u07-4 [quadrant]. planned only. Day 139. Retain the original drawing.,planned,no
+math-grade-6,u07-6,,term,ordered pair,review of math-grade-6 u07-4 [ordered pair]. planned only. Day 139. Retain the original drawing.,planned,no
+math-grade-6,u07-6,,term,origin,review of math-grade-6 u07-4 [origin]. planned only. Day 139. Retain the original drawing.,planned,no
+math-grade-6,u07-6,,term,polygon,review of math-grade-6 u07-4 [polygon]. planned only. Day 139. Retain the original drawing.,planned,no
+math-grade-6,u07-6,,term,vertex,review of math-grade-6 u07-4 [vertex]. planned only. Day 139. Retain the original drawing.,planned,no
+math-grade-6,u07-6,,model,coordinate-plane,"review of math-grade-6 u07-4 [coordinate-plane]. planned only. Days 139 to 141. Draw independently, retain and revise once.",planned,
+math-grade-6,u07-6,,routine,Join or cover the spans,review of math-grade-6 u07-4 [Join or cover the spans]. planned only. Day 141. Restore the relevant span only for revision.,planned,
+math-grade-6,u07-6,,term,greatest common factor,review of math-grade-6 u07-5 [greatest common factor]. planned only. Days 140 and 141. Keep answers and reasons together.,planned,no
+math-grade-6,u07-6,,term,least common multiple,review of math-grade-6 u07-5 [least common multiple]. planned only. Days 140 and 141. Keep answers and reasons together.,planned,no
+math-grade-6,u07-6,,term,complete factoring,review of math-grade-6 u07-5 [complete factoring]. planned only. Days 140 and 141. Keep answers and reasons together.,planned,no
+math-grade-6,u07-6,,term,common factor,review of math-grade-6 u07-5 [common factor]. planned only. Days 140 and 141. Keep answers and reasons together.,planned,no
+math-grade-6,u07-6,,term,common multiple,review of math-grade-6 u07-5 [common multiple]. planned only. Days 140 and 141. Keep answers and reasons together.,planned,no
+math-grade-6,u07-6,,model,area-model,review of math-grade-6 u07-5 [area-model]. planned only. Days 139 to 141. Student drawings only before feedback.,planned,
+math-grade-6,u07-6,,model,array,review of math-grade-6 u07-5 [array]. planned only. Days 139 to 141. Student drawings only before feedback.,planned,
+math-grade-6,u07-6,,routine,Check the first positive meeting,review of math-grade-6 u07-5 [Check the first positive meeting]. planned only. Day 141. Use the assigned repair.,planned,
+math-grade-6,u07-6,,routine,Check inside the parentheses,review of math-grade-6 u07-5 [Check inside the parentheses]. planned only. Day 141. Use the assigned repair.,planned,
+math-grade-6,u07-6,,case,E138 Counter packets and a separate sum,review of math-grade-6 u07-5 [E138 Counter packets and a separate sum]. planned only. Day 141. Hand back the earlier slip before repairing F9.,planned,
+math-grade-6,u07-6,,model,number-line,review of math-grade-5 u06-2 [number-line]. Day 140. Draw scales and strict rays unaided.,planned,
+math-grade-6,u07-6,,term,scaled picture graph,review of math-grade-3 u01-1 [scaled picture graph]. Day 141. Readiness only. Retain for day 143.,planned,no
+math-grade-6,u07-6,,term,bar graph,review of math-grade-3 u01-1 [bar graph]. Day 141. Readiness only. Retain for day 143.,planned,no
+math-grade-6,u07-6,,term,key,review of math-grade-3 u01-1 [key]. Day 141. Readiness only. Retain for day 143.,planned,no
+math-grade-6,u07-6,,term,category,review of math-grade-3 u01-1 [category]. Day 141. Readiness only. Retain for day 143.,planned,no
+math-grade-6,u07-6,,model,Scaled picture key,review of math-grade-3 u01-1 [Scaled picture key]. Day 141. Independent construction before the day 143 rebuild.,planned,
+math-grade-6,u07-6,,model,Zero-based equal-cell bars,review of math-grade-3 u01-1 [Zero-based equal-cell bars]. Day 141. Independent construction before the day 143 rebuild.,planned,
+math-grade-6,u07-6,,case,End-window mixed openings,Days 139 and 140. Review a difference and a product.,planned,
+math-grade-6,u07-6,,case,P1 Courtyard plan,"Day 139. One packet for all placements, three reflections, three distances and the closed boundary. Invented for practice. Retain through day 141.",planned,
+math-grade-6,u07-6,,case,F1 Two pairs and their zeros,Day 140. Eight degrees and eleven meters in both directions. Invented for practice.,planned,
+math-grade-6,u07-6,,case,F2 Integer double reflection,Day 140. Start at -4 and include zero.,planned,
+math-grade-6,u07-6,,case,F3 Six rational positions,Day 140. Construct both scales. Retain the plane from P1.,planned,
+math-grade-6,u07-6,,case,F4 Negative sixths and thirds,Day 140. Compare -5/6 and -1/3 by position.,planned,
+math-grade-6,u07-6,,case,F5 Two negative quarter readings,Day 140. Compare -6.25 and -2.75 degrees Celsius. Invented for practice.,planned,
+math-grade-6,u07-6,,case,F6 Opposite elevations,Day 140. Both distances are 9.5 meters. Invented for practice.,planned,
+math-grade-6,u07-6,,case,F7 Two fictional debts,Day 140. Balances of -55 and -23 dollars. Invented for practice.,planned,
+math-grade-6,u07-6,,case,F8 Elevation and temperature limits,Day 140. Two conditions with limits -2.25 and 4.75. Invented for practice.,planned,
+math-grade-6,u07-6,,case,F9 Three distinct factor tasks,"Day 140. Use 72 and 96, 8 and 12, then 54 + 90.",planned,
+math-grade-6,u07-6,,case,Priority repair contrasts,Day 141. Use one marked step from the returned work.,planned,
+math-grade-6,u07-6,,case,R1 Scaled shape counts,"Day 141. Draw 8, 12 and 20 shapes at four per symbol. Invented for practice.",planned,
+math-grade-6,u07-6,,case,R2 Three paper counts,"Day 141. Display 12, 20 and 28 at four per interval. Compare twice. Invented for practice.",planned,
+math-grade-6,u07-6,,case,E141 A Invented for practice. Write the signed elevation seventeen meters below sea level.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 B What is the opposite of the opposite of -8.5?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 C Compare -2.8 and -2.3 by position.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 D Find the absolute value of -15.5.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 E Invented for practice. Balances are -81 and -37 dollars. Negative means owed. Which debt is greater?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 F Does -4.25 satisfy x > -4.25?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 G Graph x < -5.5.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 H Does 1.75 satisfy x > 1.5?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,"E141 I Plot (-1, 4.5).",Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,"E141 J Reflect (-6, 1) across the horizontal axis.",Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,"E141 K Find the horizontal distance from (-6.5, 3) to (1.5, 3).",Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,"E141 L Place -1.2, 0 and 0.4 on one line.",Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 M Factor 42 + 70 completely.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 N Find the least common multiple of 9 and 12.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 O Invented for practice. A rectangle measures 7 meters by 4 meters. How much edging goes around it?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 P Reflect zero across zero.,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,"E141 Q Find the vertical distance from (2, -10) to (2, -4).",Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 R Does 6 satisfy x ≤ 6?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 S Invented for practice. A ribbon is at most 9 meters long. Can it measure -2 meters?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u07-6,,case,E141 T Invented for practice. Two signals start together and repeat every 4 and 6 minutes. When do they next coincide?,Day 141. Reserved changed retry. Give this card only for the matching priority. Unscored.,planned,
+math-grade-6,u08-1,,term,statistical question,Day 142. A question that expects variation and accounts for it in the answer.,planned,yes
+math-grade-6,u08-1,,term,variability,Day 142. How the observations differ.,planned,yes
+math-grade-6,u08-1,,term,observation,"Day 142. One recorded result, even when its value repeats.",planned,yes
+math-grade-6,u08-1,,term,dot plot,Day 143. A dot for each observation over its numerical position.,planned,yes
+math-grade-6,u08-1,,term,frequency,Day 143. How often a value occurs.,planned,yes
+math-grade-6,u08-1,,term,unit of measure,Day 143. The size counted in a measurement.,planned,yes
+math-grade-6,u08-1,,term,summary,Day 143. A short account of important features of a record.,planned,yes
+math-grade-6,u08-1,,term,categorical data,Day 143. Records grouped by labels such as finish.,planned,yes
+math-grade-6,u08-1,,term,numerical data,Day 143. Recorded counts or measurements.,planned,yes
+math-grade-6,u08-1,,term,distribution,Day 144. The values and how often they occur.,planned,yes
+math-grade-6,u08-1,,term,center,Day 144. A typical location in the distribution.,planned,yes
+math-grade-6,u08-1,,term,spread,Day 144. How far the values extend.,planned,yes
+math-grade-6,u08-1,,term,range,Day 144. Largest minus smallest.,planned,yes
+math-grade-6,u08-1,,term,shape,"Day 144. The overall pattern of the distribution, a new sense of shape.",planned,yes
+math-grade-6,u08-1,,term,cluster,Day 144. A bunch of observations close together.,planned,yes
+math-grade-6,u08-1,,term,peak,Day 144. A local high point in frequency.,planned,yes
+math-grade-6,u08-1,,term,gap,Day 144. An empty stretch between occupied positions.,planned,yes
+math-grade-6,u08-1,,term,tail,Day 144. A thinning end of a distribution.,planned,yes
+math-grade-6,u08-2,,term,histogram,Day 145. Bars show frequencies over adjoining numerical intervals.,planned,yes
+math-grade-6,u08-2,,term,bin,"Day 145. An interval grouping numerical values, including its low end and excluding its high end here.",planned,yes
+math-grade-6,u08-2,,term,symmetric,Day 146. The two halves match across a center.,planned,yes
+math-grade-6,u08-2,,term,skewed,Day 146. One tail stretches farther.,planned,yes
+math-grade-6,u08-3,,term,mean,Day 147. Total divided equally among the original places.,planned,yes
+math-grade-6,u08-3,,term,measure of center,Day 147. One number locating a typical value.,planned,yes
+math-grade-6,u08-3,,term,balance point,Day 148. The total distances to the left and right match.,planned,yes
+math-grade-6,u08-3,,term,measure of variability,Day 149. A number describing how much the observations vary.,planned,yes
+math-grade-6,u08-3,,term,mean absolute deviation,"Day 149. Average distance from the mean, including zero distances.",planned,yes
+math-grade-6,u08-1,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-1,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-1,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-1,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-2,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-2,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-2,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-3,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-3,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-3,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-3,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-1,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-3,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-1,,case,Lina’s lime panels,"review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. New practice mixture, supplied locally.",planned,
+math-grade-6,u08-3,,case,Lina’s lime panels,"review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. New practice mixture, supplied locally.",planned,
+math-grade-6,u08-1,,case,Noor’s purple strips,"review of math-grade-6 u02-1 [Noor’s purple strips]. planned only. New practice comparison, supplied locally.",planned,
+math-grade-6,u08-1,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-3,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-2,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-3,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-3,,term,percent,review of math-grade-6 u03-4 [percent]. planned only. Use the stated whole.,planned,no
+math-grade-6,u08-1,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-2,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-3,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-1,,model,Scaled picture key,review of math-grade-3 u01-1 [Scaled picture key]. Day 143. Rebuild the scale from the readiness graphs.,planned,
+math-grade-6,u08-1,,model,Zero-based equal-cell bars,review of math-grade-3 u01-1 [Zero-based equal-cell bars]. Day 143. Rebuild the scale from the readiness graphs.,planned,
+math-grade-6,u08-1,,term,category,review of math-grade-3 u01-1 [category]. Day 143. Rebuild the scale from the readiness graphs.,planned,no
+math-grade-6,u08-1,,term,bar graph,review of math-grade-3 u01-1 [bar graph]. Day 143. Rebuild the scale from the readiness graphs.,planned,no
+math-grade-6,u08-1,,term,scaled picture graph,review of math-grade-3 u01-1 [scaled picture graph]. Day 143. Rebuild the scale from the readiness graphs.,planned,no
+math-grade-6,u08-1,,term,data,review of math-grade-1 u01-2 [data]. Day 142. Answers we collect.,planned,no
+math-grade-6,u08-1,,term,line plot,review of math-grade-2 u03-3 [line plot]. Day 142. A row of number positions with a mark for each reading.,planned,no
+math-grade-6,u08-1,,model,dot-plot,review of math-grade-5 u09-2 [dot-plot]. planned only. Days 142 to 144. Rebuild the line and connect one dot to each recorded length.,planned,
+math-grade-6,u08-1,,term,data set,review of math-grade-5 u09-2 [data set]. planned only. Day 142. Gather all results including repeats.,planned,no
+math-grade-6,u08-1,,term,attribute,review of math-kindergarten u03-3 [attribute]. Day 143. A feature being recorded.,planned,no
+math-grade-6,u08-1,,model,number-line,review of math-grade-6 u07-1 [number-line]. planned only. Day 143. Supply equal spacing locally.,planned,
+math-grade-6,u08-1,,term,interval,review of math-grade-6 u07-1 [interval]. planned only. Day 143. Supply equal spacing locally.,planned,no
+math-grade-6,u08-1,,term,ruler,review of math-grade-2 u03-1 [ruler]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-1,,term,centimeter,review of math-grade-2 u03-1 [centimeter]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-1,,term,inch,review of math-grade-2 u03-2 [inch]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-1,,term,measurement,review of math-grade-2 u03-3 [measurement]. Day 142. Review equal steps for each reading.,planned,no
+math-grade-6,u08-2,,model,Zero-based equal-cell bars,review of math-grade-3 u01-1 [Zero-based equal-cell bars]. Day 145. Read the categorical scale before constructing bins.,planned,
+math-grade-6,u08-3,,model,place-value-chart,review of math-grade-5 u07-1 [place-value-chart]. Day 147. Label hundredths on a miss.,planned,
+math-grade-6,u08-3,,skill,Share a decimal and trade what is left,review of math-grade-5 u07-3 [Share a decimal and trade what is left]. Day 147. Divide the sum by two.,planned,
+math-grade-6,u08-3,,term,share,review of math-grade-5 u02-1 [share]. Day 147. Preserve the total when leveling.,planned,no
+math-grade-6,u08-3,,term,distance,review of math-grade-6 u07-2 [distance]. planned only. Day 149. Count unit spaces without a sign.,planned,no
+math-grade-6,u08-1,,investigation,Assorted offcuts,"Day 142. Measure to a centimeter or use 14, 18, 23.",planned,
+math-grade-6,u08-1,,routine,Match one slip to one dot,Day 143. Keep repeated readings visible.,planned,
+math-grade-6,u08-1,,material,Measurement slips,Day 143. Each slip carries one ruler reading.,planned,
+math-grade-6,u08-2,,model,histogram,"Day 145. Adjacent intervals, vertical counts from zero.",planned,
+math-grade-6,u08-2,,routine,Place each boundary slip once,Day 145. Assign the left endpoint to the bin starting there.,planned,
+math-grade-6,u08-3,,model,Leveled counter piles,Day 147. Preserve count and total when redistributing.,planned,
+math-grade-6,u08-3,,model,Distance strips from the mean,Day 149. Measure every span without signs.,planned,
+math-grade-6,u08-3,,routine,Match excess to shortage,Day 148. Compare total distances on both sides.,planned,
+math-grade-6,u08-3,,notation,MAD,Day 149. Mean absolute deviation.,planned,
+math-grade-6,u08-2,,term,frequency,review of math-grade-6 u08-1 [frequency]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,distribution,review of math-grade-6 u08-1 [distribution]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,center,review of math-grade-6 u08-1 [center]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,spread,review of math-grade-6 u08-1 [spread]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,shape,review of math-grade-6 u08-1 [shape]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,cluster,review of math-grade-6 u08-1 [cluster]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,gap,review of math-grade-6 u08-1 [gap]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-2,,term,tail,review of math-grade-6 u08-1 [tail]. planned only. Use the local record in section 8.2.,planned,no
+math-grade-6,u08-3,,model,dot-plot,review of math-grade-6 u08-1 [dot-plot]. planned only. Use the local record in section 8.3.,planned,
+math-grade-6,u08-1,,case,Offcut questions,142. Sort fixed and variable edge records. Invented for practice.,planned,
+math-grade-6,u08-1,,case,Quarter-inch marks,"142. Unmarked retrieval, 1/2, 3/4, 3/4, 1 total 3 inches. Invented for practice.",planned,
+math-grade-6,u08-1,,case,Folds tabs and flaps,"143. Steps of five give 10, 20 and 30. Invented for practice.",planned,
+math-grade-6,u08-1,,case,Six paper bands,"143. Keep 16, 19, 16, 18, 20, 19 for day 154. Invented for practice.",planned,
+math-grade-6,u08-1,,case,Two peaks or one,144. Equal spans from 18 to 22. Invented for practice.,planned,
+math-grade-6,u08-1,,case,E142 Sticker plans,"Two plans and counts 2, 5, 8. Invented for practice.",planned,
+math-grade-6,u08-1,,case,E143 Color and length,"Four paired records, 1, 2, 2, 4. Invented for practice.",planned,
+math-grade-6,u08-1,,case,E144 Isolated nine,Six lengths with a peak at 3. Invented for practice.,planned,
+math-grade-6,u08-1,,case,Offcut openings,Section 8.1. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-1,,case,Section 8.1 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Papers in threes,"145. Retrieve 6, 12 and 15. Invented for practice.",planned,
+math-grade-6,u08-2,,case,Band widths at eighteen,"145. Read 7, 2, 4 and assign new widths across bins. Invented for practice.",planned,
+math-grade-6,u08-2,,case,Three grouped records,"146. Contrast paired heights, a left tail and an empty interval. Invented for practice.",planned,
+math-grade-6,u08-2,,case,E145 Touching strip bins,"Widths of three give counts 1, 2, 3. Invented for practice.",planned,
+math-grade-6,u08-2,,case,E146 Double gap,Bins of width two with two empty bins. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Grouping openings,Section 8.2. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Section 8.2 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Hundredths shared,147. Share 1.25 plus 2.75 over two places. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Missing counter pile,147. Level four places to six. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Missing balance dot,"148. Complete 16, 20, 23 with 25. Invented for practice.",planned,
+math-grade-6,u08-3,,case,Two-sided width card,"149 and 150. Distances from 18, then a high 26. Invented for practice.",planned,
+math-grade-6,u08-3,,case,E147 Four unequal piles,Share 20 counters. Invented for practice.,planned,
+math-grade-6,u08-3,,case,E148 Repeated shortages,"Balance 2, 2, 5. Invented for practice.",planned,
+math-grade-6,u08-3,,case,E149 Repeated long strips,"Mean 6 with distances 5, 1, 3, 3. Invented for practice.",planned,
+math-grade-6,u08-3,,case,E150 Two groups with mean six,Compare spreads 1 and 3. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Mean openings,Section 8.3. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-3,,case,Section 8.3 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-2,,case,Two peaks or one,review of math-grade-6 u08-1 [Two peaks or one]. planned only. Return the practice record.,planned,
+math-grade-6,u08-3,,case,Three grouped records,review of math-grade-6 u08-2 [Three grouped records]. planned only. Return the practice record.,planned,
+math-grade-6,u08-4,,term,median,"Day 151. The middle value in order, halfway between the middle two for an even count.",planned,yes
+math-grade-6,u08-4,,term,outlier,"Day 152. A reading unusually far from the main group, without a formal test.",planned,yes
+math-grade-6,u08-4,,term,quartile,"Day 153. Use the median of each half, excluding an odd central observation.",planned,yes
+math-grade-6,u08-4,,term,interquartile range,Day 153. Upper quartile minus lower quartile.,planned,yes
+math-grade-6,u08-4,,term,five-number summary,"Day 154. Minimum, lower quartile, median, upper quartile, maximum.",planned,yes
+math-grade-6,u08-4,,term,box plot,Day 154. A scaled picture of the five-number summary.,planned,yes
+math-grade-6,u08-4,,term,whisker,Day 154. A segment joining a box edge to an extreme. Its length can be zero.,planned,yes
+math-grade-6,u08-4,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-4,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-4,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-4,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-5,,routine,Show each answer on paper,review of math-grade-5 u01-1 [Show each answer on paper]. Visible individual responses before proceeding.,planned,
+math-grade-6,u08-5,,term,unit rate,review of math-grade-6 u02-2 [unit rate]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-5,,term,long division,review of math-grade-6 u05-3 [long division]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-5,,term,standard algorithm,review of math-grade-6 u05-4 [standard algorithm]. planned only. Mixed opening with complete local givens.,planned,no
+math-grade-6,u08-4,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-5,,term,equivalent ratios,review of math-grade-6 u02-1 [equivalent ratios]. planned only. Scale both quantities in the opening.,planned,no
+math-grade-6,u08-5,,case,Lina’s lime panels,"review of math-grade-6 u02-1 [Lina’s lime panels]. planned only. New practice mixture, supplied locally.",planned,
+math-grade-6,u08-4,,case,Noor’s purple strips,"review of math-grade-6 u02-1 [Noor’s purple strips]. planned only. New practice comparison, supplied locally.",planned,
+math-grade-6,u08-4,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-5,,case,Four tags,review of math-grade-6 u02-2 [Four tags]. planned only. Reuse the name for a rate reminder only. Supply new counts.,planned,
+math-grade-6,u08-4,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-5,,term,how many groups,review of math-grade-6 u04-2 [how many groups]. planned only. Brief fraction retrieval.,planned,no
+math-grade-6,u08-4,,term,percent,review of math-grade-6 u03-4 [percent]. planned only. Use the stated whole.,planned,no
+math-grade-6,u08-4,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-5,,term,decimal,review of math-grade-6 u05-1 [decimal]. planned only. Apply place value in a short untimed calculation.,planned,no
+math-grade-6,u08-4,,term,least to greatest,review of math-grade-5 u06-3 [least to greatest]. Day 151. Order the cards first.,planned,no
+math-grade-6,u08-4,,term,midpoint,review of math-grade-3 u06-4 [midpoint]. Day 151. Locate halfway on a span.,planned,no
+math-grade-6,u08-5,,routine,Four repair routes,review of math-grade-6 u05-4 [Four repair routes]. planned only. Day 157. Start from the first missed step.,planned,
+math-grade-6,u08-4,,routine,Remove paired ends,Day 151. Sort first and retain the middle.,planned,
+math-grade-6,u08-4,,model,Middle-half bracket,Day 153. Keep the inner width distinct from the full span.,planned,
+math-grade-6,u08-4,,model,box-plot,Day 154. Draw all five positions on a common scale.,planned,
+math-grade-6,u08-4,,notation,IQR,Day 153. Interquartile range.,planned,
+math-grade-6,u08-5,,investigation,Paper-strip report,Day 155. Preserve the single report through revision and day 159.,planned,
+math-grade-6,u08-4,,model,dot-plot,review of math-grade-6 u08-1 [dot-plot]. planned only. Use the local record in section 8.4.,planned,
+math-grade-6,u08-4,,term,mean,review of math-grade-6 u08-3 [mean]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-4,,term,mean absolute deviation,review of math-grade-6 u08-3 [mean absolute deviation]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-4,,term,symmetric,review of math-grade-6 u08-2 [symmetric]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-4,,term,skewed,review of math-grade-6 u08-2 [skewed]. planned only. Use the local record in section 8.4.,planned,no
+math-grade-6,u08-5,,model,dot-plot,review of math-grade-6 u08-1 [dot-plot]. planned only. Use the local record in section 8.5.,planned,
+math-grade-6,u08-5,,model,histogram,review of math-grade-6 u08-2 [histogram]. planned only. Use the local record in section 8.5.,planned,
+math-grade-6,u08-5,,model,box-plot,review of math-grade-6 u08-4 [box-plot]. planned only. Use the local record in section 8.5.,planned,
+math-grade-6,u08-5,,term,statistical question,review of math-grade-6 u08-1 [statistical question]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,observation,review of math-grade-6 u08-1 [observation]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,variability,review of math-grade-6 u08-1 [variability]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,distribution,review of math-grade-6 u08-1 [distribution]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,mean,review of math-grade-6 u08-3 [mean]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,mean absolute deviation,review of math-grade-6 u08-3 [mean absolute deviation]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,median,review of math-grade-6 u08-4 [median]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-5,,term,interquartile range,review of math-grade-6 u08-4 [interquartile range]. planned only. Use the local record in section 8.5.,planned,no
+math-grade-6,u08-4,,case,Misplaced seventeen,151. Restore order on six cards. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Replace one end,152. Replace 22 by 62 or 18 by 3 in the original five. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Insert sixteen,153. Exclude the central card and later extend the ends. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Five landmarks on paper,154. Box from 13 to 19. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E151 Unsorted strip readings,Middle 7.5 centimeters. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E152 Compact and isolated sets,Centers 5.2 and 5 versus 5 and 2. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E153 Seven ordered readings,Quartiles 3 and 10. Invented for practice.,planned,
+math-grade-6,u08-4,,case,E154 Symmetric ruler record,Box from 3 to 7. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Quartile openings,Section 8.4. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Section 8.4 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-5,,case,P1 Paper-strip report,155. Eight measurements with an isolated 24. Invented for practice.,planned,
+math-grade-6,u08-5,,case,F1 Fixed booklet and collection,156. Explain both questions. Invented for practice.,planned,
+math-grade-6,u08-5,,case,F2 Paired high bins,"156. Heights 1, 5, 5, 1. Invented for practice.",planned,
+math-grade-6,u08-5,,case,F3 Two displays on axes,156. Complete histogram and box plot from eight readings. Invented for practice.,planned,
+math-grade-6,u08-5,,case,F4 Four strip measures,"156. Centers 6, spreads 2 and 4. Invented for practice.",planned,
+math-grade-6,u08-5,,case,Report openings,Section 8.5. Mixed review in field 8. Invented for practice.,planned,
+math-grade-6,u08-5,,case,Section 8.5 repair contrasts,Field 4. Practice only. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 A triangle question,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 B triple at three,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 C color or length,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 D unequal gaps,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 E double five boundary,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 F three in one bin,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 G repeated twos,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 H two summary roles,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 I distance from four,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 J constant and varying triples,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 K order twelve three eight,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 L middle of five and eleven,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 M inner seven,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 N isolated twenty-eight,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 O box edges four and nine,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 P median label,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 R three different lengths,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-5,,case,E157 Q peak at five,Day 157. Reserved independent retry. Invented for practice.,planned,
+math-grade-6,u08-4,,case,Six paper bands,review of math-grade-6 u08-1 [Six paper bands]. planned only. Return the practice record.,planned,

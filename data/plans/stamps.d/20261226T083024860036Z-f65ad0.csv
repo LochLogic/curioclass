@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:world-history-i:8,docs/courses/world-history-i/s08.md,7b222022e933dff3,2026-12-26,docs/reviews/world-history-i/stamp-read-world-history-i-units-4-10-plan-repair-delta.md,Claude contributor read,pass,delta,,"ss:world-history-i=docs/courses/world-history-i/scope-and-sequence.md@925355cc8b10b1bd; data/plans/world-history-i/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@eb5bdda2afe7159f",,
