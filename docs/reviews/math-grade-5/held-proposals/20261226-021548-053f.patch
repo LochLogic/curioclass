@@ -1,0 +1,12 @@
+diff --git a/courses/math-grade-5/u08-1/quick-record.md b/courses/math-grade-5/u08-1/quick-record.md
+index 7301ebe724..08e9dd4e3f 100644
+--- a/courses/math-grade-5/u08-1/quick-record.md
++++ b/courses/math-grade-5/u08-1/quick-record.md
+@@ -4,6 +4,7 @@ course: math-grade-5
+ unit: 8.1
+ version: draft, not yet taught
+ credit: ours
++audience: teacher
+ ---
+ # Unit 8 exit record
+ 
