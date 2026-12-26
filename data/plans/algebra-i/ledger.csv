@@ -597,3 +597,246 @@ algebra-i,u03-5,,case,Retry zero sum,"0,1,2 with 3,3,9 against 3x + 2.",planned,
 algebra-i,u03-5,,case,Retry dispatch delay,Observed order volume and delay with coefficient −0.86.,planned,
 algebra-i,u03-5,,case,Retry increasing cloud,"4,8,12 with 16,23,31. Defend the direction.",planned,
 algebra-i,u03-5,,case,Retry measured lengths,Use 1.8t + 9 for 4 to 12 seconds and the assigned limit.,planned,
+algebra-i,u04-1,,term,function,review of math-grade-8 unit 6 [function]. planned only. Retrace the starting value and every possible destination on day 63.,planned,no
+algebra-i,u04-1,,term,input,review of math-grade-8 unit 6 [input]. planned only. Retrace the starting value and every possible destination on day 63.,planned,no
+algebra-i,u04-1,,term,output,review of math-grade-8 unit 6 [output]. planned only. Retrace the starting value and every possible destination on day 63.,planned,no
+algebra-i,u04-1,,term,exactly one,review of math-grade-8 unit 6 [exactly one]. planned only. Retrace the starting value and every possible destination on day 63.,planned,no
+algebra-i,u04-1,,term,ordered pair,review of math-grade-8 unit 6 [ordered pair]. planned only. Retrace the starting value and every possible destination on day 63.,planned,no
+algebra-i,u04-1,,term,graph of a function,review of math-grade-8 unit 6 [graph of a function]. planned only. Retrace the starting value and every possible destination on day 63.,planned,no
+algebra-i,u04-1,,model,function-table,review of math-grade-8 unit 6 [function-table]. planned only. Rebuild headings before connecting entries to notation.,planned,
+algebra-i,u04-1,,model,coordinate-plane,review of algebra-i u02-2 [coordinate-plane]. planned only. Label a lamp reading with seconds first.,planned,
+algebra-i,u04-1,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Check whether the boundary belongs before testing the direction.,planned,no
+algebra-i,u04-1,,term,formula,review of algebra-i u02-2 [formula]. planned only. Solve for an input and test a pair.,planned,no
+algebra-i,u04-1,,model,scatter-plot,review of algebra-i u03-4 [scatter-plot]. planned only. Keep the earlier record for days 79 and 80 without using it as a function.,planned,
+algebra-i,u04-1,,term,domain,Day 63. The set of allowed inputs.,planned,yes
+algebra-i,u04-1,,term,range,Day 63. The set of attained outputs. Distinguish the statistical measure of spread.,planned,yes
+algebra-i,u04-1,,term,function notation,Day 64. Name the function and put the input in parentheses to identify the output.,planned,yes
+algebra-i,u04-1,,notation,f(x) and y = f(x),"Days 64 and 65. Connect a table row and point to an output, then compare outputs with = and >.",planned,
+algebra-i,u04-1,,model,Arrow diagram,Day 63. Give each allowed starting value its own place and draw all assignments.,planned,
+algebra-i,u04-1,,routine,Trace from each input,"Test one direction by starting at each input, then change starting sides and test again.",planned,
+algebra-i,u04-1,,case,Battery snapshots,"Hours and percent (0,96), (1,84), (2,84). Reverse from 84.",planned,
+algebra-i,u04-1,,case,Parking charge,Use 3t + 2 for nonnegative hours. Compare 14 and 26 dollars on day 65.,planned,
+algebra-i,u04-1,,case,Temperature conversion,Use F = 1.8C + 32 in the day 63 hook.,planned,
+algebra-i,u04-1,,case,Shared six retrieval,"Three pairs (1,6), (2,6), (3,9) after the hook.",planned,
+algebra-i,u04-1,,case,Two lamp displays,"At seconds 2 and 4 use f readings 16,13 and g readings 23,19.",planned,
+algebra-i,u04-1,,case,E63 two dial settings,Reserve 1 and 2 giving 2 and 5 liters. Justify both directions.,planned,
+algebra-i,u04-1,,case,E64 remaining ribbon,"Reserve three seconds and 17 centimeters, then R(6) = 8.",planned,
+algebra-i,u04-1,,case,E65 equal tank readings,"Reserve times 2,4,6 with liters 14,20,14.",planned,
+algebra-i,u04-2,,case,Row of joined squares,review of algebra-i u02-1 [Row of joined squares]. planned only. Count an initial four and three more for each added square.,planned,
+algebra-i,u04-2,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Use the given rule to test the candidate and then check admissibility.,planned,
+algebra-i,u04-2,,model,function-table,review of algebra-i u02-1 [function-table]. planned only. Tie edge counts to S(n) on day 66.,planned,
+algebra-i,u04-2,,model,Paired operation arrows,review of algebra-i u02-2 [Paired operation arrows]. planned only. Make equal moves in reverse operation order.,planned,
+algebra-i,u04-2,,model,equation-balance,review of algebra-i u02-2 [equation-balance]. planned only. Make equal moves in reverse operation order.,planned,
+algebra-i,u04-2,,case,Marker crossing zero,review of algebra-i u02-3 [Marker crossing zero]. planned only. Day 67. Plot the seven-second motion from negative 24 at six centimeters per second.,planned,
+algebra-i,u04-2,,model,graph-of-function,review of algebra-i u02-3 [graph-of-function]. planned only. Compare the hand segment with predicted coordinates.,planned,
+algebra-i,u04-2,,model,coordinate-plane,review of algebra-i u02-2 [coordinate-plane]. planned only. Use different axis units for the feature annotations.,planned,
+algebra-i,u04-2,,term,intercept,review of algebra-i u02-3 [intercept]. planned only. Label the axis and quantity at a crossing.,planned,no
+algebra-i,u04-2,,term,initial value,review of algebra-i u02-3 [initial value]. planned only. Label the axis and quantity at a crossing.,planned,no
+algebra-i,u04-2,,term,equivalent equations,review of algebra-i u02-2 [equivalent equations]. planned only. Explain why equal operations preserve the answer.,planned,no
+algebra-i,u04-2,,term,justify,review of algebra-i u02-2 [justify]. planned only. Explain why equal operations preserve the answer.,planned,no
+algebra-i,u04-2,,term,slope,review of math-grade-8 unit 3 [slope]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,slope triangle,review of math-grade-8 unit 3 [slope triangle]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,rise,review of math-grade-8 unit 3 [rise]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,run,review of math-grade-8 unit 3 [run]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,linear relationship,review of math-grade-8 unit 3 [linear relationship]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,rate of change,review of math-grade-8 unit 3 [rate of change]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,vertical intercept,review of math-grade-8 unit 3 [vertical intercept]. planned only. Rebuild the similar triangles and both units during day 68 retrieval.,planned,no
+algebra-i,u04-2,,term,increasing,review of math-grade-8 unit 6 [increasing]. planned only. Read the direction as the input increases and recover the rule.,planned,no
+algebra-i,u04-2,,term,decreasing,review of math-grade-8 unit 6 [decreasing]. planned only. Read the direction as the input increases and recover the rule.,planned,no
+algebra-i,u04-2,,term,linear function,review of math-grade-8 unit 6 [linear function]. planned only. Read the direction as the input increases and recover the rule.,planned,no
+algebra-i,u04-2,,term,similar,review of math-grade-8 unit 2 [similar]. planned only. Match vertical and horizontal sides of the two triangles.,planned,no
+algebra-i,u04-2,,term,evaluate,review of math-grade-6 unit 6 [evaluate]. planned only. Substitute an allowed input to obtain the corresponding value.,planned,yes
+algebra-i,u04-2,,term,maximum,Highest attained output on the stated interval.,planned,yes
+algebra-i,u04-2,,term,minimum,Lowest attained output on the stated interval.,planned,yes
+algebra-i,u04-2,,term,turning point,Here the graph changes from rising to falling or falling to rising.,planned,yes
+algebra-i,u04-2,,term,interval,"review of math-grade-3 u07-2 day 122 [interval]. Extend measured intervals to sets of inputs. Inputs between two bounds, with inclusion indicated separately.",planned,yes
+algebra-i,u04-2,,term,average rate of change,Divide signed output change by elapsed input units.,planned,yes
+algebra-i,u04-2,,term,secant,Line through two distinct points on a graph.,planned,yes
+algebra-i,u04-2,,term,horizontal intercept,A point on the graph where the output is zero.,planned,yes
+algebra-i,u04-2,,notation,"[a,b]",Day 68. Include the two indicated bounds and every real input between them.,planned,
+algebra-i,u04-2,,model,Secant through endpoints,Join two endpoint readings across the valley before calculating average change.,planned,
+algebra-i,u04-2,,case,Separate recovery equation,"Use 6x + 11 and outputs 77,95,101 independently of construction.",planned,
+algebra-i,u04-2,,case,Length in twelve seconds,"L(t) = 4t + 11 over zero to twelve seconds. Test outputs 47,63,55.",planned,
+algebra-i,u04-2,,case,Two triangles retrieval,"Seconds and centimeters (0,2), (2,6), (4,10). Unit requires these points again within E71.",planned,
+algebra-i,u04-2,,case,Signed position through zero,"Trace (0,-16), (6,-10), (13,4) and distinguish sign from direction.",planned,
+algebra-i,u04-2,,case,Separate peak,Mark height 9 at time 4 without treating height as time.,planned,
+algebra-i,u04-2,,case,Valley secant,"Connect (10,31), (12,19), (16,49) and take the full rate.",planned,
+algebra-i,u04-2,,case,Rule rate rehearsal,Use 5t - 19 from 10 to 16 after closing the table.,planned,
+algebra-i,u04-2,,case,E66 real input device,Reserve twice the input plus seven with output 25.,planned,
+algebra-i,u04-2,,case,E67 bounded rental,"Reserve 5h + 8 for zero through ten hours, input 4 and output 43.",planned,
+algebra-i,u04-2,,case,E68 depth graph,"Reserve the peak at (3,7) between (0,1) and (6,0).",planned,
+algebra-i,u04-3,,routine,Align scales before comparing,review of algebra-i u02-3 [Align scales before comparing]. planned only. Set common axes before reading the intersection.,planned,
+algebra-i,u04-3,,routine,Refine a graphical estimate,review of algebra-i u02-4 [Refine a graphical estimate]. planned only. Locate the interval first and then add half steps.,planned,
+algebra-i,u04-3,,term,intersection,review of algebra-i u02-4 [intersection]. planned only. Check both outputs at one input.,planned,no
+algebra-i,u04-3,,term,point of intersection,review of algebra-i u02-4 [point of intersection]. planned only. Check both outputs at one input.,planned,no
+algebra-i,u04-3,,model,coordinate-plane,review of algebra-i u02-2 [coordinate-plane]. planned only. Trace the shared input and height separately.,planned,
+algebra-i,u04-3,,term,magnitude,review of math-grade-6 unit 7 [magnitude]. planned only. Compare the sizes of rates regardless of direction.,planned,no
+algebra-i,u04-3,,term,constant,review of math-grade-8 unit 6 [constant]. planned only. Draw the flat part of a signal from its description.,planned,no
+algebra-i,u04-3,,term,sketch,review of math-grade-8 unit 6 [sketch]. planned only. Draw the flat part of a signal from its description.,planned,no
+algebra-i,u04-3,,model,Secant through endpoints,"review of algebra-i u04-2 [Secant through endpoints]. planned only. Connect table, formula and graphical estimates. Remove supplied tables on day 70.",planned,
+algebra-i,u04-3,,term,average rate of change,review of algebra-i u04-2 [average rate of change]. planned only. Use distinct endpoints in the same order.,planned,no
+algebra-i,u04-3,,term,interval,review of algebra-i u04-2 [interval]. planned only. Use distinct endpoints in the same order.,planned,no
+algebra-i,u04-3,,notation,(f(b) - f(a))/(b - a),"Name both changes, using a < b.",planned,
+algebra-i,u04-3,,notation,f(x) = g(x),Day 71. Read the solution as the horizontal coordinate of a common point.,planned,
+algebra-i,u04-3,,routine,Mark the common vertical slice,Trace both graphs at one input and compare the heights.,planned,
+algebra-i,u04-3,,case,Four-minute drop,From 83 to 63 units between minutes 11 and 15.,planned,
+algebra-i,u04-3,,case,Unequal degree intervals,"At seconds 12,15,20 use degrees 16,31,32.",planned,
+algebra-i,u04-3,,case,Separate symbolic change,Use 7x - 23 between 11 and 17.,planned,
+algebra-i,u04-3,,case,Low position and comparison rule,"Valley (10,-7), (12,-15), (16,-3). Compare on [11,14] with 2t - 37.",planned,
+algebra-i,u04-3,,case,Signal with a plateau,"Rise from -18 to 6 over minutes 9 through 15, then hold through 17.",planned,
+algebra-i,u04-3,,case,Two rising distances,"Graphs of 4t + 2 and 2t + 7 intersect at (2.5,12).",planned,
+algebra-i,u04-3,,case,Unmarked rising meeting,"Use (10,17) to (18,41) and (10,25) to (18,33).",planned,
+algebra-i,u04-3,,case,E69 common interval,"Reserve 28 - 2t and table (1,30), (4,21), (6,17) for [1,4].",planned,
+algebra-i,u04-3,,case,E70 shelf sketch,"Reserve (0,-2), (2,4), (5,-2) and g(t) = t + 1. Revise day 71 without scoring.",planned,
+algebra-i,u04-3,,case,E71 opposite slopes,"Reserve the pair of segments meeting at (2,6). Compare magnitudes.",planned,
+algebra-i,u04-4,,term,function,review of math-grade-8 unit 6 [function]. planned only. Reconstruct the test from conflicting readings at 2.,planned,no
+algebra-i,u04-4,,term,domain,review of algebra-i u04-1 [domain]. planned only. Trace projections and test whether the extreme outputs occur.,planned,no
+algebra-i,u04-4,,term,range,review of algebra-i u04-1 [range]. planned only. Trace projections and test whether the extreme outputs occur.,planned,no
+algebra-i,u04-4,,model,number-line,review of algebra-i u02-6 [number-line]. planned only. Check equality after tracing inputs onto the horizontal scale.,planned,
+algebra-i,u04-4,,routine,Compare the two sides of an endpoint,review of algebra-i u02-6 [Compare the two sides of an endpoint]. planned only. Try equality and an input just inside the limit.,planned,
+algebra-i,u04-4,,model,coordinate-plane,review of algebra-i u02-2 [coordinate-plane]. planned only. Compare discrete points to a segment.,planned,
+algebra-i,u04-4,,term,endpoint,review of math-grade-4 u09-1 [endpoint]. Use a segment end on a graph and then test membership separately.,planned,no
+algebra-i,u04-4,,term,discrete,Here allowed counts occur at separate marks.,planned,yes
+algebra-i,u04-4,,term,continuous,Here every intermediate real input is allowed.,planned,yes
+algebra-i,u04-4,,term,reasonable input,A value consistent with the setting and stated limits.,planned,yes
+algebra-i,u04-4,,term,open endpoint,The marked end is excluded.,planned,yes
+algebra-i,u04-4,,term,filled endpoint,The marked end is included.,planned,yes
+algebra-i,u04-4,,model,Projection onto each axis,Read all horizontal positions and all attained heights separately.,planned,
+algebra-i,u04-4,,routine,Trace across for another point,"Before excluding a height, check whether the graph attains it elsewhere.",planned,
+algebra-i,u04-4,,case,Conflicting readings at two,"Test (0,3), (2,5), (2,8) during retrieval.",planned,
+algebra-i,u04-4,,case,Wheel turns and button clicks,Twelve points per unit. Restrict turns to 1 <= x < 6 and clicks to integers 2 through 5.,planned,
+algebra-i,u04-4,,case,Light with shared endpoint height,"Connect (2,17), (5,29), (8,17). Exclude only the last point.",planned,
+algebra-i,u04-4,,case,Rising signal with open start,"From excluded (11,23) to included (15,39).",planned,
+algebra-i,u04-4,,case,E72 notebooks and ribbon,Reserve two domains with limits zero and nine.,planned,
+algebra-i,u04-4,,case,E73 draining record,Reserve v = 5 - t from zero inclusive to five exclusive. Day 74 revision only.,planned,
+algebra-i,u04-5,,term,piecewise function,A rule uses different expressions on different parts of the domain.,planned,yes
+algebra-i,u04-5,,term,step function,The graph stays level on each of its successive intervals.,planned,yes
+algebra-i,u04-5,,term,vertex,Here the two rays of the absolute value graph meet at a turn.,planned,yes
+algebra-i,u04-5,,notation,Absolute value bars,Read the length of the enclosed difference from zero.,planned,
+algebra-i,u04-5,,model,Step graph,Use open and filled circles to settle the output at a join.,planned,
+algebra-i,u04-5,,model,Distance graph,Extend paired equal lengths to two rays on day 76. Remove the supplied line on day 78.,planned,
+algebra-i,u04-5,,routine,Fold at the target,Match positions with equal separation from the crease.,planned,
+algebra-i,u04-5,,routine,Test the inside for zero,Locate a horizontal translation before tracing the rays.,planned,
+algebra-i,u04-5,,case,Sloping strip and level ray,Use 2x + 1 through 6 and 19 beyond 6. Exchange the first strip for height 13.,planned,
+algebra-i,u04-5,,case,Folded guesses,"Target 27. Fold 23 onto 31 and complete the point opposite (25,2).",planned,
+algebra-i,u04-5,,case,Separate distance slides,"Move the parent right seven, left nine or down four separately.",planned,
+algebra-i,u04-5,,case,E74 two fee bands,Reserve the jump at one hour from three to six dollars. Practice only.,planned,
+algebra-i,u04-5,,case,R75 paper sorter,"Reserve widths through 5,11,16. Revise day 76 and score only the revision on day 82.",planned,
+algebra-i,u04-5,,case,E75 three guessing distances,"Reserve guesses 9,12,17 relative to 14.",planned,
+algebra-i,u04-5,,case,E76 negative landmark,Reserve the mark at negative two and the added three. Practice only.,planned,
+algebra-i,u04-5,,term,absolute value,review of math-grade-6 unit 7 [absolute value]. planned only. Count intervals before writing bars.,planned,no
+algebra-i,u04-5,,term,distance from zero,review of math-grade-6 unit 7 [distance from zero]. planned only. Count intervals before writing bars.,planned,no
+algebra-i,u04-5,,term,translation,review of math-grade-8 unit 1 [translation]. planned only. Follow one point as the graph slides.,planned,no
+algebra-i,u04-5,,term,boundary,review of algebra-i u02-6 [boundary]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,term,inequality,review of algebra-i u02-6 [inequality]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,model,number-line,review of algebra-i u02-6 [number-line]. planned only. Rebuild from the join or the distance sketch.,planned,
+algebra-i,u04-5,,routine,Compare the two sides of an endpoint,review of algebra-i u02-6 [Compare the two sides of an endpoint]. planned only. Rebuild from the join or the distance sketch.,planned,
+algebra-i,u04-5,,term,real number,review of algebra-i u02-3 [real number]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,model,coordinate-plane,review of algebra-i u02-2 [coordinate-plane]. planned only. Rebuild from the join or the distance sketch.,planned,
+algebra-i,u04-5,,term,open endpoint,review of algebra-i u04-4 [open endpoint]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,term,filled endpoint,review of algebra-i u04-4 [filled endpoint]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,term,domain,review of algebra-i u04-4 [domain]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,term,range,review of algebra-i u04-4 [range]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,term,interval,review of algebra-i u04-2 [interval]. planned only. Rebuild from the join or the distance sketch.,planned,no
+algebra-i,u04-5,,routine,Mark the common vertical slice,review of algebra-i u04-3 [Mark the common vertical slice]. planned only. Rebuild from the join or the distance sketch.,planned,
+algebra-i,u04-5,,case,Light with shared endpoint height,review of algebra-i u04-4 [Light with shared endpoint height]. planned only. Rebuild from the join or the distance sketch.,planned,
+algebra-i,u04-5,,case,Interval sort,"Test 4, 5.9, 6 and 6.1 against the two original strips.",planned,
+algebra-i,u04-6,,term,inverse function,Each attained output is sent back to its unique original input.,planned,yes
+algebra-i,u04-6,,term,undo,Reverse an operation to recover the previous value.,planned,yes
+algebra-i,u04-6,,term,swap,Exchange the roles of the two quantities after checking unique recovery.,planned,yes
+algebra-i,u04-6,,term,calibration,Here matched settings and readings connect two scales.,planned,yes
+algebra-i,u04-6,,model,Reverse scale,An interval of readings determines an interval of settings.,planned,
+algebra-i,u04-6,,routine,Match equivalent equation cards,Justify each move on both sides before reversing the sequence.,planned,
+algebra-i,u04-6,,case,Five copies and nine,Day 77 retrieve 5x + 9 = 34 and isolate the input for arbitrary y.,planned,
+algebra-i,u04-6,,case,Double after subtracting,Reverse the outer doubling in 2(x - 18).,planned,
+algebra-i,u04-6,,case,Grouped scale changes,Reverse eight groups of x plus thirteen and ten groups of a minus seventeen.,planned,
+algebra-i,u04-6,,case,Two card chains,Match y = 3x + 9 and w = 13 - 2r to separate equivalent steps.,planned,
+algebra-i,u04-6,,case,Reading to setting,Use 2y - 19 from 16 through 24 millimeters.,planned,
+algebra-i,u04-6,,case,E77 conversion from A to B,Reserve 4x + 12 and the two units.,planned,
+algebra-i,u04-6,,case,R78 carriage display,Reserve the mark at four plus one centimeter. Revise day 79 before scoring day 82.,planned,
+algebra-i,u04-6,,case,E78 output twenty-four,Reserve 7x - 11 with output 24.,planned,
+algebra-i,u04-6,,case,E79 calibration pairs,"Reserve (0,4),(2,10),(4,16) and thirteen centimeters.",planned,
+algebra-i,u04-6,,term,one solution,review of math-grade-8 unit 5 [one solution]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,linear function,review of math-grade-8 unit 6 [linear function]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,equivalent equations,review of algebra-i u02-2 [equivalent equations]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,rearrange,review of algebra-i u02-2 [rearrange]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,model,equation-balance,review of algebra-i u02-2 [equation-balance]. planned only. Trace quantities backward and verify each step.,planned,
+algebra-i,u04-6,,model,Paired operation arrows,review of algebra-i u02-2 [Paired operation arrows]. planned only. Trace quantities backward and verify each step.,planned,
+algebra-i,u04-6,,routine,Group before dividing,review of algebra-i u02-3 [Group before dividing]. planned only. Trace quantities backward and verify each step.,planned,
+algebra-i,u04-6,,routine,Check in the original equation,review of algebra-i u02-1 [Check in the original equation]. planned only. Trace quantities backward and verify each step.,planned,
+algebra-i,u04-6,,case,Marker crossing zero,review of algebra-i u02-3 [Marker crossing zero]. planned only. Trace quantities backward and verify each step.,planned,
+algebra-i,u04-6,,model,scatter-plot,review of algebra-i u03-2 [scatter-plot]. planned only. Rebuild a hand fit from the original pairs.,planned,
+algebra-i,u04-6,,case,Offset gauge,review of algebra-i u03-2 [Offset gauge]. planned only. Rebuild a hand fit from the original pairs.,planned,
+algebra-i,u04-6,,term,line of fit,review of algebra-i u03-2 [line of fit]. planned only. Rebuild a hand fit from the original pairs.,planned,no
+algebra-i,u04-6,,term,intercept,review of algebra-i u03-2 [intercept]. planned only. Rebuild a hand fit from the original pairs.,planned,no
+algebra-i,u04-6,,term,scatter plot,review of algebra-i u03-2 [scatter plot]. planned only. Rebuild a hand fit from the original pairs.,planned,no
+algebra-i,u04-6,,case,Battery snapshots,review of algebra-i u04-1 [Battery snapshots]. planned only. Test uniqueness in reverse.,planned,
+algebra-i,u04-6,,model,Arrow diagram,review of algebra-i u04-1 [Arrow diagram]. planned only. Trace quantities backward and verify each step.,planned,
+algebra-i,u04-6,,term,input,review of algebra-i u04-1 [input]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,output,review of algebra-i u04-1 [output]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,domain,review of algebra-i u04-4 [domain]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,range,review of algebra-i u04-4 [range]. planned only. Trace quantities backward and verify each step.,planned,no
+algebra-i,u04-6,,term,absolute value,review of algebra-i u04-5 [absolute value]. planned only. Reconstruct independently on day 78.,planned,no
+algebra-i,u04-6,,term,vertex,review of algebra-i u04-5 [vertex]. planned only. Reconstruct independently on day 78.,planned,no
+algebra-i,u04-6,,model,Distance graph,review of algebra-i u04-5 [Distance graph]. planned only. Reconstruct independently on day 78.,planned,
+algebra-i,u04-7,,term,percentage point,Measure a difference between percentages on the original percent scale.,planned,yes
+algebra-i,u04-7,,routine,Compare on the common domain,After revising each limit mark where both choices still qualify.,planned,
+algebra-i,u04-7,,model,Two graphs with separate caps,Trace each line only as far as its own eligible inputs.,planned,
+algebra-i,u04-7,,case,Unequal battery intervals,"Hours 1,3,6 give 94,82,64 percent. Test 100 - 6t at hour eighteen.",planned,
+algebra-i,u04-7,,case,E80 later battery test,"Reserve hours 0,2,4 with 90,70,50 and later (6,35).",planned,
+algebra-i,u04-7,,case,E81 project bonuses,"Reserve 12h and 8h + 80, the validation at 25 and the cap of 360. Revise day 82.",planned,
+algebra-i,u04-7,,case,Assessment R and Q,Reserve shared eight and conflicting readings for input one.,planned,
+algebra-i,u04-7,,case,Assessment notation tank,Reserve 42 - 3t with inputs five and seven.,planned,
+algebra-i,u04-7,,case,Assessment two tank rates,"Reserve 60 - 4t and observations 34,28,16 for separate intervals.",planned,
+algebra-i,u04-7,,case,Assessment sealed packets,Reserve twelve packets with four cards apiece.,planned,
+algebra-i,u04-7,,case,Assessment rental reversal,Reserve 6t + 15 up to eight hours and target 45.,planned,
+algebra-i,u04-7,,case,Assessment temperature sketch,"Reserve signed readings -6,9,-3 at hours 0,5,9.",planned,
+algebra-i,u04-7,,case,Assessment snow graph,"Reserve vertices (0,18),(4,6),(8,2). Read only from the graph at one and seven.",planned,
+algebra-i,u04-7,,case,Assessment two translations,"Reserve the pair of vertices (6,2) and (-3,-1).",planned,
+algebra-i,u04-7,,case,Assessment distance equality,Reserve 3x + 2 and 9 - x for estimation near 1.75.,planned,
+algebra-i,u04-7,,case,Retry shared four,"Only judge the forward relation on (1,4),(2,4),(3,9).",planned,
+algebra-i,u04-7,,case,Retry two directions,"Reserve (1,7),(3,7),(5,12).",planned,
+algebra-i,u04-7,,case,Retry liters and minutes,Interpret and plot the reading at minute three for 4t + 6.,planned,
+algebra-i,u04-7,,case,Retry signed height,"Reserve (0,-3),(2,3),(5,0) with one diagnosed feature.",planned,
+algebra-i,u04-7,,case,Retry count limit,Use whole items from zero through seven.,planned,
+algebra-i,u04-7,,case,Retry open stop,Use elapsed time below seven from a closed zero.,planned,
+algebra-i,u04-7,,case,Retry charge graph,Reserve a jump from two to five at hour three through six.,planned,
+algebra-i,u04-7,,case,Retry raised vertex,Reserve distance from five plus two.,planned,
+algebra-i,u04-7,,case,Retry sixteen added,Reserve 4x + 16 at output forty.,planned,
+algebra-i,u04-7,,case,Retry agreement,Reserve 2x + 3 and 15 - x.,planned,
+algebra-i,u04-7,,case,Unit 5 growing strip,Reserve sixty centimeters growing twenty percent with multiplier.,planned,
+algebra-i,u04-7,,case,Unit 5 shrinking strip,Reserve ninety centimeters losing thirty percent with multiplier.,planned,
+algebra-i,u04-7,,term,percent increase,review of math-grade-7 unit 4 [percent increase]. planned only. Reserve single changes for readiness.,planned,no
+algebra-i,u04-7,,term,percent decrease,review of math-grade-7 unit 4 [percent decrease]. planned only. Reserve single changes for readiness.,planned,no
+algebra-i,u04-7,,model,tape-diagram,review of math-grade-7 unit 4 [tape-diagram]. planned only. Reserve single changes for readiness.,planned,
+algebra-i,u04-7,,term,exactly one,review of math-grade-8 unit 6 [exactly one]. planned only. Rebuild limits and compare evidence at a common input.,planned,no
+algebra-i,u04-7,,routine,Align scales before comparing,review of algebra-i u02-3 [Align scales before comparing]. planned only. Rebuild limits and compare evidence at a common input.,planned,
+algebra-i,u04-7,,routine,Test each limit in its own column,review of algebra-i u02-6 [Test each limit in its own column]. planned only. Rebuild limits and compare evidence at a common input.,planned,
+algebra-i,u04-7,,case,Offset gauge,review of algebra-i u03-2 [Offset gauge]. planned only. Recover the model test from labeled observations.,planned,
+algebra-i,u04-7,,model,scatter-plot,review of algebra-i u03-2 [scatter-plot]. planned only. Recover the model test from labeled observations.,planned,
+algebra-i,u04-7,,term,linear model,review of algebra-i u03-2 [linear model]. planned only. Recover the model test from labeled observations.,planned,no
+algebra-i,u04-7,,term,predict,review of algebra-i u03-2 [predict]. planned only. Recover the model test from labeled observations.,planned,no
+algebra-i,u04-7,,term,slope,review of algebra-i u03-2 [slope]. planned only. Recover the model test from labeled observations.,planned,no
+algebra-i,u04-7,,case,Hidden dial reading,review of algebra-i u03-5 [Hidden dial reading]. planned only. Recover the model test from labeled observations.,planned,
+algebra-i,u04-7,,routine,"Cover, predict and uncover","review of algebra-i u03-5 [Cover, predict and uncover]. planned only. Recover the model test from labeled observations.",planned,
+algebra-i,u04-7,,routine,Private correction and fresh retry,review of algebra-i u03-5 [Private correction and fresh retry]. planned only. Recover the model test from labeled observations.,planned,
+algebra-i,u04-7,,case,Battery snapshots,review of algebra-i u04-1 [Battery snapshots]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,term,function notation,review of algebra-i u04-1 [function notation]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
+algebra-i,u04-7,,term,ordered pair,review of algebra-i u04-1 [ordered pair]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
+algebra-i,u04-7,,model,function-table,review of algebra-i u04-1 [function-table]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,routine,Trace from each input,review of algebra-i u04-1 [Trace from each input]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,case,Valley secant,review of algebra-i u04-2 [Valley secant]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,case,Two rising distances,review of algebra-i u04-3 [Two rising distances]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,term,average rate of change,review of algebra-i u04-3 [average rate of change]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
+algebra-i,u04-7,,routine,Mark the common vertical slice,review of algebra-i u04-3 [Mark the common vertical slice]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,term,domain,review of algebra-i u04-4 [domain]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
+algebra-i,u04-7,,term,range,review of algebra-i u04-4 [range]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
+algebra-i,u04-7,,case,Light with shared endpoint height,review of algebra-i u04-4 [Light with shared endpoint height]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,case,Sloping strip and level ray,review of algebra-i u04-5 [Sloping strip and level ray]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,case,Folded guesses,review of algebra-i u04-5 [Folded guesses]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,case,Double after subtracting,review of algebra-i u04-6 [Double after subtracting]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,
+algebra-i,u04-7,,term,inverse function,review of algebra-i u04-6 [inverse function]. planned only. Use for review only. Reserve fresh evidence for the check and retry.,planned,no
+algebra-i,u04-7,,case,Negative rise repair,Contrast a rise from negative eighteen to negative twelve with positive height.,planned,
+algebra-i,u04-7,,case,Axis order recall,"Read the input in (31,87) while sorting returned work.",planned,
