@@ -27,3 +27,5 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E3,repair,2,E,Insert software.
 11,12,s02-E4,repair,2,F,Find a place clue.
 12,13,s02-P1 s02-P2 s02-P3 s02-P4,Warm-up,1,,Return assigned fresh work privately.
+11,12,s02-E1,repair,0,B,Same two-minute card run as the first repair. Count each pass.
+11,12,s02-E1,repair,0,C,Same two-minute card run as the first repair. Try both starts.

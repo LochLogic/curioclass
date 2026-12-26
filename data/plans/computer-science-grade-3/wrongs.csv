@@ -122,3 +122,18 @@ s02-P10-6,Leave the second start without a move.,,,C,Check the observed move aga
 s02-P10-7,The rule is fair to everyone.,,,D,Check the observed move against the case during practice.
 s02-P10-8,Beck is short just one minute.,,,x,Check the observed move against the case during practice.
 s02-P10-9,Both finish because Ash leaves two squares unused.,,,x,Check the observed move against the case during practice.
+s02-E1,"At the bell repeat three times [pack one beanbag]. If hot, add water. Stop.",,,C,The cool case has no extra supply.
+s02-P1,"At curtain rise enter. Repeat four steps, but stop after the first step. If quiet wave, otherwise call hello.",,,B,Look for a single pass despite the count.
+s02-P1,"At curtain rise enter. Repeat four times [step]. If quiet, wave. Stop.",,,C,There is no greeting for a noisy crowd.
+s02-E1,"Repeat three times [pack one beanbag]. If hot pack water, otherwise pack a jacket.",,,x,Missing start signal. Point to the moment the run starts.
+s02-P1,"Enter. Repeat four times [step]. Wave if quiet, otherwise call hello.",,,x,Missing start signal. Point to the moment the run starts.
+s02-E1,At the bell close the empty bag. Pack three beanbags into the closed bag.,,,x,Find the first step that cannot happen in this order.
+s02-P1,At curtain rise take four steps before entering. Then greet the crowd.,,,x,Find the first step that cannot happen in this order.
+s02-P12-1,Choose turns for a bag with both extras.,,,x,Match the displayed mistake to the task. For the double supply use round one.
+s02-P12-2,The finger shows the larger lake.,,,x,Look for the output part. Accept a screen drawing.
+s02-P12-3,Pack both extras every time.,,,A,"Check order, count and just the matching extra on each run."
+s02-P12-4,A list is always fair.,,,D,Look for a reason for each outcome.
+s02-P12-5,The key alone prints it.,,,E,Look for an instruction tied to the press.
+s02-P12-6,Just Paper Moon School.,,,F,Check both places and leave the hobby alone.
+s02-P12-7,One beanbag in each bag despite the new count.,,,B,Change only the repeat count and trace the two weather cases.
+s02-P12-8,I picked the bend because I like it.,,,x,Check the drawn lengths rather than preference.

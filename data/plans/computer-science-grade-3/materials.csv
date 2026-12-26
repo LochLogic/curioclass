@@ -1,5 +1,5 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6,private folder,student,Include scrap and a cover.,no
+pencil,1,1 2 3 4 5 6 11 12,private folder,student,Include scrap and a cover.,no
 family note,1,1,private folder,student,Send home.,no
 class record,1,1 2 3 4 5 6,teacher cabinet,room,Keep private.,no
 drawing device,1,1,teacher cabinet,pair,Optional offline trial.,no
@@ -14,11 +14,15 @@ check pictures,5,5 6,private folder,student,Keep with original assessment.,no
 sort key,5,5,private folder,student,Withhold until finished.,no
 station sheet,6,6,private folder,student,Fold into four panels.,no
 fresh panels,6,6 7,private folder,student,Return privately in folders.,no
-desk kit,7,7 8 9 10,private folder,pair,"Large paper tokens, pencils, blank cards, covers and textured strips.",no
-path slips,7,7 8 9 10,private folder,student,Half slips. Return next meeting.,no
-path record,7,7 8 9 10,teacher cabinet,room,Keep the code list separate.,no
+desk kit,7,7 8 9 10 11 12,private folder,pair,"Large paper tokens, pencils, blank cards, covers and textured strips.",no
+path slips,7,7 8 9 10 11,private folder,student,Half slips. Return next meeting.,no
+path record,7,7 8 9 10 11 12,teacher cabinet,room,Keep the code list separate.,no
 path note,7,7,private folder,student,Send home.,no
 morning sheet,7,7 8,private folder,student,Morning and sort back to back.,no
 game sheet,8,8,private folder,student,Game and square back to back.,no
 coded sets,9,9 10 15,private folder,pair,File by code after feedback and retest.,no
 route sheet,10,10,private folder,student,Station and garden back to back.,no
+field cards,11,11 12 20,private folder,student,Blank cards for the solo build. Return with feedback and keep eligible sets by author code for day 20.,no
+midyear sheet,11,11 12,private folder,student,Use both sides. Return in the closed folder with the cards.,no
+retry sheet,12,12 13,private folder,student,Issue only assigned panels. Keep fresh cards inside. Return with feedback.,no
+notice slips,12,12 13,private folder,student,One half slip per assigned child. Return in closed folders.,no
