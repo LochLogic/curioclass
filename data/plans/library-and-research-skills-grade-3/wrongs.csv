@@ -30,9 +30,9 @@ s01-X5d,Thin,,,H,Two records.
 s01-X5e,Try a book because it looks bright.,,,D,Appearance.
 s01-X5e,Try the artist list because it gives names.,,,K,No path information.
 s01-X5f,It tells which color will come out.,,,C,Future chance.
-s01-X5g,I need a book.,,,E,Overlooks memory.
-s01-X5h,Nowhere.,,,F,Record exists.
-s01-X5h,I just know it was blue.,,,G,Guess.
+s01-X5g,I need to look it up. I need a book.,,,E,Overlooks memory.
+s01-X5h,Nobody can look this up. I missed the draw.,,,F,Overlooks the helper's record.
+s01-X5h,I know it. I think it was blue.,,,G,Guesses without checking the record.
 s01-X5i,"Tower across the field from the well, correct credit.",,,I,Wrong relation.
 s01-X5i,"Tower beside well, no credit.",,,J,Missing trace.
 s01-P1-1,I need to look it up,,,E,The visitor remembers the action.
@@ -42,3 +42,4 @@ s01-P2-1,There are tracks in mud.,,,A,States a visible detail.
 s01-P3-1,The spider made it.,,,J,Confuses the subject with the maker.
 s01-P3-2,Yes,,,K,"The sketch shows color, not shade times."
 s01-P5-1,Yes,,,E,Overlooks a remembered route.
+s01-X5g,Nobody can look this up. There is no record.,,,F,Dismisses the remembered placement.

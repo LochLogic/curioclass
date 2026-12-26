@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-3
 unit: 1.1
 version: draft
 credit: Curio Class
-teacher_note: Day 4 only. Read before the question sheet. Leave this reading available.
+teacher_note: Day 4 only. This reading appears above the questions on sheet 1. Collect it with the questions before the sort.
 ---
 # A Camel in Hot Sand
 
