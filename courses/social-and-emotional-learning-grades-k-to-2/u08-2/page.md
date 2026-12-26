@@ -1,0 +1,11 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 8.2
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Fold into six spaces. Read across from the top left. Cover all but the current box. Last bubble is for Lee.
+---
+# Lee at work
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:4px"><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg></div><div style="display:grid;grid-template-columns:1fr 1fr"><svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 180 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="176" height="101" fill="white"/></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="680" height="210" viewBox="0 0 340 105" style="width:100%;height:auto"><g stroke="#173347" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="2" y="2" width="336" height="101" fill="white"/><path d="M22 100v-14q23 -36 46 0v14" fill="#aadada"/><circle cx="45" cy="45" r="27" fill="#173347"/><path d="M60 87H124V65H82Z M71 77L95 49" fill="#aadada"/><path d="M108 81L148 68 332 68V9H151V58Z" fill="none"/></g></svg></div>
