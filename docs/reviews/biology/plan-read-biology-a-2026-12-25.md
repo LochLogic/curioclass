@@ -118,3 +118,48 @@ Filtered written ledger anchors include grade 8 days 3 and 42 for observation an
 ## For the lower layers
 
 No day files or source CSVs were inspected. Actual print density, unseen diagrams, equipment and local safety readiness, final source rows, practical execution and classroom pacing remain unverified. Nothing in this read authorizes practical work without the controls named in the plans. Keep constructed records labeled in print and aloud. Carry the distinctions between a supplied record, an observation and a scored performance into the day pages and keys.
+
+## Fixes applied (2026-12-25)
+
+1. Applied. E50 now requires outputs of 17 C, 28 O, 34 H and 5 N beside the seasonal argument.
+2. Applied. Day 38 gives three minutes to the common demonstration, ten to rotation and two to the caption.
+3. Applied. Item 1 requires each of the three disruption predictions in its own caption.
+4. Applied. Day 21 gives each draft 20 independent minutes between the opening and E21.
+5. Applied. Day 39 gives I and M five minutes each before synthesis and T39.
+6. Applied. E43 now routes all 13 letters to distinct unseen checks.
+7. Applied. E57 matches hillside, marsh or water plant evidence to the original failed link.
+8. Applied. E36 excludes old leaves and exports as marked sources and limits the inference to some carbon.
+9. Applied. The petal record identifies the sole labeled source and the negative control.
+10. Applied. E7 requires a justified interval, repeat comparison and resolution limit.
+11. Applied. The readiness makeup has ten supervised minutes before instruction on day 2.
+12. Applied. Day 32 retains the dated tray visit, fallback and cleanup.
+13. Partly. Qualified the handoff and retrieval guidance using written grade 7 days 62 and 80 and grade 8 day 38. Scope line 73 and day 25 and 26 source notes still require owner correction before regenerating unit lists.
+14. Applied. Unit 4 now specifies a transfer of 100 from 500 units of production.
+15. Applied. P32 records independent decisions, mode, shared readings and witnessed actions separately.
+16. Applied. Separated missed first trials from repeats and reserved minutes 12 to 17 on day 8.
+17. Applied. Day 18 files during Share after both five-minute contrasts.
+18. Applied. Owed daily slips get private supervised time before feedback on days 3 to 11 and 13.
+19. Applied. Moved remaining readiness support out of Teach and added the signal and narrowing check to day 3.
+20. Applied. G uses day 9 Warm-up only.
+21. Applied. Short-path day 25 returns E22 and routes its miss to E.
+22. Applied. Day 40 protects both feedback slots and the board, with 30 minutes of revision plus E40 and all six writing features.
+23. Applied. The unit sample distinguishes plant carbon loss from chamber increase and compares dark and dim mass changes.
+24. Applied. E25 credits direction from the model and the specific match from the reading.
+25. Applied. Changed the stem jobs, counts and retained fit in the unit packet, draft and ledger.
+26. Applied. Grass uses a reusable frame distinct from the notebook plot and caption.
+27. Applied. E4 requires a fair comparison across two- and three-minute sampling windows.
+28. Applied. Practice repairs incomplete columns before E29’s complete inventory.
+29. Applied. E32 explicitly contrasts gas identity and oxygen status across methods.
+30. Applied. E53 reuses the applicable boundary and reserves the sampler, with a no-import alternate.
+31. Applied. Separated readiness, disruption, feedback and investigation prompts within the existing records.
+32. Applied. Aligned E17, E18, leaf response spaces and both copies of readiness.
+33. Applied. Separated translation, uncertainty, tank and staged revision fields and embedded the E33 limit.
+34. Applied. Separated wetland evidence rows, model, overlay and caption without changing weights.
+35. Applied. Unified the feeler, inheritance and inlet tasks and made respiratory return explicit.
+36. Applied. Each response now uses one nested route, annotated growth claim or boundary diagram.
+37. Applied. Identified grade 7 detritus as review before the energy extension.
+38. Applied. Updated the detritus ledger note through the ledger command.
+39. Applied. Marked grade 8 s05 planned only and credited grade 6 wall review.
+40. Applied. Qualified planned biology and grade 7 returns separately from the written leaf model.
+41. Applied. Collected the clotting annotations before E10.
+42. Applied. Sealed a parallel fallback prediction and opened only the matching one.
