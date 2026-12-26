@@ -13,4 +13,4 @@ credit: Curio Class. Original tasks and summaries. See the course source registe
 
 **Later events** · History survey. Mongol forces withdrew after fighting and a storm in 1274. In 1281 another expedition failed when a storm scattered ships. What evidence would distinguish an attack from lasting rule? ____
 
-**An audience** · Tourism Agency account of Kencho-ji. Lanxi Daolong, a 13th-century Zen teacher, set out guidance for a monastic community in *Sermon and Regulations*. Who might use his brush writing? Cite a feature. ____
+**An audience** · The Kyushu National Museum catalog credits *Sermon and Regulations* to Lanxi Daolong, a 13th-century Zen teacher. Two ink scrolls survive at Kencho-ji. One contains a sermon and the other contains regulations. Who might use his brush writing? Cite a feature. ____
