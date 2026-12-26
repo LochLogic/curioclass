@@ -19,4 +19,4 @@ Teacher only. Keep covered. Accept equivalent answers. Follow through from the s
 
 **M1a** 2,816 + 42,240 = 45,056. | 7,040 (K)
 
-**M1b** 2,436 + 0 + 121,800 = 124,236. The zero row may be implicit. | 14,616 by placing twenty tens as twenty ones. (K)
+**M1b** 2,436 + 0 + 121,800 = 124,236. The zero row may be implicit. | 14,616 from writing the hundreds row one place too far right.
